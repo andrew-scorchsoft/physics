@@ -10,6 +10,8 @@ Squeeze enough mass into a small enough star and it collapses. The limit depends
 
 **No specialist has checked this.** The proof assumes a star that doesn't rotate, made of a perfect fluid, whose phase changes happen quickly.
 
+**Version 2, 26 December 2026.** The second program has now finished all 16 caps between 1/3 and 1, with no failures. Only the paper's list of checks changed. Nobody has reviewed Section 5, on gas clouds and light rings, because it was added after the last review.
+
 ## Check it
 
 You need g++, Python 3.11 or later, NumPy and SciPy. The interval code needs a processor and compiler that respect rounding modes, so keep the compiler options in the script.
@@ -37,6 +39,6 @@ cd proof
 
 1. **Proposition 3.** It carries the whole argument. Check that every state the completed star passes through is covered.
 2. **Lemma 4.** It takes the limit from 0.27074 to the exact value.
-3. **The programs.** `sharp2.cpp` and `sharp3.cpp` do the main check. The rebuild covers 0.27074 at a cap of 1/3, but not the exact value.
+3. **The programs.** `sharp2.cpp` and `sharp3.cpp` do the main check. The rebuild covers every cap in the table, but at 1/3 it checks 0.27074 and not the exact value.
 
 One stable star above a value in Table 1 would show that something is wrong.
