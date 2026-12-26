@@ -2,7 +2,7 @@
 
 # Gravitational waves and dense stars
 
-50 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+49 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
@@ -105,6 +105,7 @@
 - **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
 - **What would settle it:** A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated.
 - **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2406.19044](https://arxiv.org/abs/2406.19044)
 
 <a id="q0559"></a>
 ### Q0559 · How do pairs of giant black holes cross the last few light years?
@@ -318,16 +319,6 @@
 - **The question:** Pulsars blow glowing bubbles of fast particles, such as the Crab Nebula. The particles behind the radio glow could stream out of the pulsar today, be left over from its youth, or gain speed somewhere else in the bubble. Which is right?
 - **In the authors' words:** "The open problems concern the exact origin of the low-energy emitting particles, that can be either continuously injected in the nebula" [1610.07956](https://arxiv.org/abs/1610.07956) (2016), Summary and conclusions.
 - **What would settle it:** Three-dimensional simulations of each option compared with radio maps and with how the glow changes over the years.
-- **Is it still open?** Later papers not checked yet. 
-
-<a id="q0670"></a>
-### Q0670 · Do gravitational waves show a mass range where stars cannot make black holes?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** Very heavy stars should blow themselves apart and leave nothing, so black holes from about 50 to 120 times the Sun's mass should be rare. Heavier ones would come from earlier mergers and spin in a telltale way. Is this pattern really in the data?
-- **In the authors' words:** "PISN mass gap and a population of hierarchical mergers remains elusive" [2406.19044](https://arxiv.org/abs/2406.19044) (2024), Abstract or front matter.
-- **What would settle it:** A study of the public merger catalogue showing whether black holes above a certain mass have the spins expected of merger remnants, whatever the model used.
 - **Is it still open?** Later papers not checked yet. 
 
 <a id="q0671"></a>
