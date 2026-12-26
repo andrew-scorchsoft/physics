@@ -45,10 +45,10 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](../../explorations/thousand-directions/territories/T15.md#t15-20) | 58 | 4 | 2 | False |
-| [T05-121 · One number for how much blur gravity can hide](../../explorations/thousand-directions/territories/T05.md#t05-121) | 40 | 5 | 1 | False |
+| [T05-129 · One number for how much blur gravity can hide](../../explorations/thousand-directions/territories/T05.md#t05-129) | 40 | 5 | 1 | False |
 | [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
-| [T05-118 · How quickly can classical gravity's noise fade between a still field and a wave?](../../explorations/thousand-directions/territories/T05.md#t05-118) | 40 | 5 | 1 | False |
-| [T05-120 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-120) | 40 | 5 | 1 | Held up |
+| [T05-126 · How quickly can classical gravity's noise fade between a still field and a wave?](../../explorations/thousand-directions/territories/T05.md#t05-126) | 40 | 5 | 1 | False |
+| [T05-128 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-128) | 40 | 5 | 1 | Held up |
 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |
 | [T15-106 · Can a horizon with area steps still have memory?](../../explorations/thousand-directions/territories/T15.md#t15-106) | 40 | 4 | 1 | Already published |
 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](../../explorations/thousand-directions/territories/T15.md#t15-103) | 40 | 5 | 1 | Held up |

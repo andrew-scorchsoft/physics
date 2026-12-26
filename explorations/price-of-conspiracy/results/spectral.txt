@@ -1,0 +1,21 @@
+n=2 m=1: top eigenvalue 1.000000, second 0.000000, formula 0.000000. Best value 0.9111. Largest (value - bound at that strategy's own consistency) 0.0000
+n=2 m=2: top eigenvalue 1.000000, second 1.000000, formula 1.000000. Best value 1.0000. Largest (value - bound at that strategy's own consistency) 0.0000
+n=3 m=1: top eigenvalue 1.000000, second 0.000000, formula 0.000000. Best value 0.8756. Largest (value - bound at that strategy's own consistency) 0.0000
+n=3 m=2: top eigenvalue 1.000000, second 0.444444, formula 0.444444. Best value 0.8667. Largest (value - bound at that strategy's own consistency) -0.0193
+n=3 m=3: top eigenvalue 1.000000, second 1.000000, formula 1.000000. Best value 1.0000. Largest (value - bound at that strategy's own consistency) 0.0000
+
+max of omega(2m,m)*2^m, using the closed form, m=1..200: 6.873
+half-overlap game, largest bound*2^(n/2), n even to 400: 5.873  first n with bound below 1: 6
+n=  6 m=  3 classical <= 6.073e-01  bits   0.72   CHSH  0.28  squares  0.51
+n=  9 m=  4 classical <= 2.588e-01  bits   1.95   CHSH  0.42  squares  0.76
+n= 15 m=  7 classical <= 3.577e-02  bits   4.81   CHSH  0.69  squares  1.27
+n= 20 m= 10 classical <= 6.565e-03  bits   7.25   CHSH  0.93  squares  1.70
+n= 30 m= 15 classical <= 2.057e-04  bits  12.25   CHSH  1.39  squares  2.55
+n= 45 m= 22 classical <= 1.108e-06  bits  19.78   CHSH  2.08  squares  3.82
+n= 60 m= 30 classical <= 6.279e-09  bits  27.25   CHSH  2.78  squares  5.10
+n= 90 m= 45 classical <= 1.953e-13  bits  42.22   CHSH  4.16  squares  7.65
+n=120 m= 59 classical <= 5.961e-18  bits  57.22   CHSH  5.55  squares 10.20
+pairs for 1e-5: 39  magic squares one after another: 196
+error 0.001: 1e-5 and 99% wins at n=54, t=1. 30 pairs give 11.69 bits (t=0) against CHSH 1.37, 60 pairs give 25.34 bits (t=0) against CHSH 2.75
+error 0.01: 1e-5 and 99% wins at n=82, t=3. 30 pairs give 8.23 bits (t=0) against CHSH 1.26, 60 pairs give 16.82 bits (t=1) against CHSH 2.51
+error 0.02: 1e-5 and 99% wins at n=135, t=7. 30 pairs give 5.69 bits (t=0) against CHSH 1.13, 60 pairs give 12.15 bits (t=1) against CHSH 2.26

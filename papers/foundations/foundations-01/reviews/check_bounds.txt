@@ -1,0 +1,33 @@
+== Theorem 3 as printed
+omega(60,20) closed form 3.565416503699916e-06 bits 18.097497950516484
+max over m of omega(3m,m)*2^m 3.7386127875258306
+pairs for 1e-5: cubic 56  closed form 56
+== Corollary 6
+overlap chance limit 0.4194224417951077
+omega(n,n/2)/0.419*2^(n/4): [(6, 6.75), (8, 7.12), (10, 6.955), (12, 6.834), (14, 6.747), (20, 6.611), (60, 6.536)]
+printed bound 8*2^(-n/4): [(6, 2.828), (8, 2.0), (10, 1.414), (12, 1.0), (14, 0.707)]
+Bankston Prop 2, spectral ratio of G_w at distance n/2 vs 2^(-n/2): [(4, 1.0), (6, 1.0), (8, 1.0), (10, 1.0), (20, 1.0), (40, 1.0)]
+sharper bound for the half-overlap game, times 2^(n/2): [(4, 4.0, 1.0), (6, 4.934, 0.6168), (8, 5.368, 0.3355), (10, 5.611, 0.1753), (12, 5.739, 0.0897), (20, 5.864, 0.0057), (60, 5.873, 0.0)]
+== Same idea for the game of Theorem 3
+9 printed 0.411 (m=3, 1.28 bits)   spectral 0.259 (m=4, 1.95 bits) nu*2^(n-m)=1.704
+12 printed 0.217 (m=4, 2.20 bits)   spectral 0.101 (m=6, 3.31 bits) nu*2^(n-m)=1.909
+15 printed 0.111 (m=5, 3.17 bits)   spectral 0.0358 (m=7, 4.81 bits) nu*2^(n-m)=1.961
+20 printed 0.036 (m=6, 4.80 bits)   spectral 0.00657 (m=10, 7.25 bits) nu*2^(n-m)=1.994
+30 printed 0.00356 (m=10, 8.13 bits)   spectral 0.000206 (m=15, 12.25 bits) nu*2^(n-m)=2.000
+39 printed 0.000445 (m=13, 11.13 bits)   spectral 8.86e-06 (m=19, 16.78 bits) nu*2^(n-m)=2.000
+40 printed 0.00035 (m=13, 11.48 bits)   spectral 6.43e-06 (m=20, 17.25 bits) nu*2^(n-m)=2.000
+60 printed 3.48e-06 (m=20, 18.13 bits)   spectral 6.28e-09 (m=30, 27.25 bits) nu*2^(n-m)=2.000
+pairs for 1e-5, spectral: 39
+half-overlap game, even n for 1e-5: 40
+== Noise
+1% errors, printed bound (n,t): (170, 5)
+1% errors, spectral bound with nu<=2.2*2^(m-n) (n,t): (82, 3)
+60 pairs 1% bits (8.928449026696219, 0)
+CHSH per pair 0.046273846853406894 x60 2.776430811204414  1% noise x60 2.513053831033642
+== Others: 113 squares 9.43688779875094e-06 112: 1.0454405304176338e-05 Lau bits/pair 0.0875433532790457 magic square bits/pair 0.08496250072115619 ratios 3.9232994615744787 7.203493031156794
+proved sequentially-optimal magic square pairs for 1e-5 (8/9 per game): 196
+== Table 1
+Rauch 66 43.19318200305961
+Giustina 101 76.96554727627293
+Handsteiner 107 82.79903626897422
+Storz 358 330.314338687248

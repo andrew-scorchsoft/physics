@@ -1,0 +1,36 @@
+# noise_check.py
+no noise                                                n=20 win 1.000 +- 0.000  gates 209  layers 14.2
+A                                                       n=16 win 0.660 +- 0.003  gates 135  layers 11.4
+A                                                       n=20 win 0.519 +- 0.003  gates 210  layers 14.0
+A                                                       n=24 win 0.394 +- 0.002  gates 297  layers 16.6
+A                                                       n=30 win 0.236 +- 0.002  gates 464  layers 20.6
+B                                                       n=16 win 0.716 +- 0.003  gates 135  layers 11.4
+B                                                       n=20 win 0.597 +- 0.002  gates 209  layers 14.2
+B                                                       n=24 win 0.475 +- 0.003  gates 295  layers 16.5
+B                                                       n=30 win 0.312 +- 0.002  gates 466  layers 20.6
+A with half the idle error                              n=20 win 0.647 +- 0.003  gates 210  layers 14.0
+A without idle error                                    n=20 win 0.804 +- 0.002  gates 209  layers 14.2
+A, linear idle 5e-4 plus coherent 0.7e-4*L^2 (no echo)  n=20 win 0.263 +- 0.004  gates 210  layers 14.0
+
+# game_check.py
+q=2: operator identities True; winnable 3x3 blocks 0 of 1
+q=4: operator identities True; winnable 3x3 blocks 0 of 100
+q=8: operator identities True; winnable 3x3 blocks 0 of 7056
+N=3: counting allows 8/9; box gives 1.540
+N=5: counting allows 20/25; box gives 1.137
+N=9: counting allows 52/81; box gives 0.828
+N=17: counting allows 150/289; box gives 0.608
+q=4: Theorem 3 strategy wins 20/25, promised 15
+q=16: Theorem 3 strategy wins 136/289, promised 85
+
+# extras.py
+bits per ideal CHSH 0.046273846853406894  per ideal square 0.16992500144231237
+caps at 20 pairs [0.153, 0.2485, 0.4098, 0.5501, 0.7913]  evidence at 45, 55, 65%: [2.27, 3.0, 3.78]
+A, idle on every qubit {48: (0.751, 288.0), 60: (0.7, 360.0), 94: (0.543, 658.0)} measured .79 .78 .64
+A, idle only once entangled {48: (0.827, 110.0), 60: (0.803, 122.0), 94: (0.694, 220.0)} measured .79 .78 .64
+B {48: (0.854, 288.0), 60: (0.824, 360.0), 94: (0.735, 658.0)} measured .79 .78 .64
+20 pairs, idle time per layer x0.25, linear plus coherent (0.6971, 0.0032269955066594083)
+20 pairs, idle time per layer x0.5, linear plus coherent (0.5534749999999999, 0.004372211611415899)
+20 pairs, idle time per layer x0.75, linear plus coherent (0.40099999999999997, 0.005135416244083825)
+ten magic squares: 1.51  twenty: 3.02
+ten magic squares: 1.42  twenty: 2.84

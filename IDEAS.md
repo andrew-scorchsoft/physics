@@ -25,7 +25,7 @@ Agents noticed these while working on something else, so they come with context 
 | 67 | [T02-105 · Can you average two strings? A six-particle test for blended amplitudes](explorations/thousand-directions/territories/T02.md#t02-105) | explorations/wave-1/t02-05 | Not started |
 | 65 | [T02-104 · Does banning every Levi-Civita term bring the string back at half supersymmetry?](explorations/thousand-directions/territories/T02.md#t02-104) | explorations/wave-1/t02-05 | Not started |
 | 65 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](explorations/thousand-directions/territories/T05.md#t05-107) | explorations/wave-1/t05-34 | Active |
-| 65 | [T05-117 · How much friction would hide classical gravity's heat, and would we have seen it?](explorations/thousand-directions/territories/T05.md#t05-117) | T05-113 | Not started |
+| 65 | [T05-125 · How much friction would hide classical gravity's heat, and would we have seen it?](explorations/thousand-directions/territories/T05.md#t05-125) | T05-113 | Not started |
 | 65 | [T06-101 · Does the supersymmetric correction also spare spinning charged horizons?](explorations/thousand-directions/territories/T06.md#t06-101) | explorations/wave-1/t06-07 | Not started |
 | 65 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](explorations/thousand-directions/territories/T17.md#t17-102) | explorations/wave-1/t17-01 | Active |
 | 63 | [T04-101 · Can any honest random walk ever look lower-dimensional than the space it lives in?](explorations/thousand-directions/territories/T04.md#t04-101) | explorations/wave-1/t04-01 | Not started |
@@ -34,14 +34,14 @@ Agents noticed these while working on something else, so they come with context 
 | 62 | [T05-104 · If time dilation is really fast stopping and starting, how fast must it flicker?](explorations/thousand-directions/territories/T05.md#t05-104) | explorations/wave-1/t05-101 | Not started |
 | 61 | [T05-103 · Chunky convex masses cannot be entangled by minimal classical gravity in any layout](explorations/thousand-directions/territories/T05.md#t05-103) | explorations/wave-1/t05-01 | Not started |
 | 60 | [T18-102 · A complete stability rule for the left-right model with triplets](explorations/thousand-directions/territories/T18.md#t18-102) | explorations/wave-1/t18-25 | Not started |
-| 59 | [T05-115 · Does any classical gravity make nuclei jump by themselves?](explorations/thousand-directions/territories/T05.md#t05-115) | T05-113 | Not started |
+| 59 | [T05-123 · Does any classical gravity make nuclei jump by themselves?](explorations/thousand-directions/territories/T05.md#t05-123) | T05-113 | Not started |
 | 59 | [T05-102 · The exact tilt at which classical gravity starts to entangle solid bodies](explorations/thousand-directions/territories/T05.md#t05-102) | explorations/wave-1/t05-01 | Not started |
 | 59 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](explorations/thousand-directions/territories/T15.md#t15-105) | T15-45 | Done |
 | 59 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](explorations/thousand-directions/territories/T18.md#t18-103) | explorations/wave-1/t18-25 | Active |
 | 58 | [T12-101 · Can a classical system that gives up no work copy a vacuum's three-point functions?](explorations/thousand-directions/territories/T12.md#t12-101) | explorations/wave-1/t18-01 | Not started |
 | 57 | [T05-110 · What must a classical spacetime's noise look like, in one map?](explorations/thousand-directions/territories/T05.md#t05-110) | T05-16 | Not started |
 | 57 | [T06-102 · Does any real correction to Einstein-Maxwell theory survive aligned tides of every strength?](explorations/thousand-directions/territories/T06.md#t06-102) | explorations/wave-1/t06-07 | Not started |
-| 57 | [T05-119 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-119) | T05-112 | Not started |
+| 57 | [T05-127 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-127) | T05-112 | Not started |
 | 56 | [T19-101 · Prove that fast twin stars can't hide 1.4 suns when sound stays below 1/3](explorations/thousand-directions/territories/T19.md#t19-101) | D04 | Not started |
 | 55 | [T12-102 · One classical field that copies every three-point function of an interacting vacuum](explorations/thousand-directions/territories/T12.md#t12-102) | explorations/wave-1/t18-01 | Not started |
 | 55 | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
@@ -53,21 +53,29 @@ Agents noticed these while working on something else, so they come with context 
 | 53 | [T19-102 · Prove that the least squeezable star is the most compact one](explorations/thousand-directions/territories/T19.md#t19-102) | D04 | Not started |
 | 53 | [T19-103 · What would a population of second-branch impostors look like?](explorations/thousand-directions/territories/T19.md#t19-103) | D04 | Not started |
 | 52 | [T15-102 · A causality test that does not depend on how close the wave is to the barrier top](explorations/thousand-directions/territories/T15.md#t15-102) | explorations/ligo/corrections | Not started |
-| 51 | [T05-114 · Which quiet thing in nature limits blurred classical gravity best?](explorations/thousand-directions/territories/T05.md#t05-114) | T05-113 | Not started |
-| 47 | [T05-116 · Does the noise in postquantum gravity really grow at short distances?](explorations/thousand-directions/territories/T05.md#t05-116) | T05-113 | Not started |
+| 51 | [T05-122 · Which quiet thing in nature limits blurred classical gravity best?](explorations/thousand-directions/territories/T05.md#t05-122) | T05-113 | Not started |
+| 47 | [T05-124 · Does the noise in postquantum gravity really grow at short distances?](explorations/thousand-directions/territories/T05.md#t05-124) | T05-113 | Not started |
 | 44 | [T05-111 · Can noisy classical gravity get stronger at short distances?](explorations/thousand-directions/territories/T05.md#t05-111) | T05-16 | Not started |
 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Done |
-| 40 | [T05-121 · One number for how much blur gravity can hide](explorations/thousand-directions/territories/T05.md#t05-121) | T05-112 | Done |
+| 40 | [T05-129 · One number for how much blur gravity can hide](explorations/thousand-directions/territories/T05.md#t05-129) | T05-112 | Done |
 | 40 | [T15-104 · Does an evenly stepped horizon have to scramble?](explorations/thousand-directions/territories/T15.md#t15-104) | T15-45 | Done |
-| 40 | [T05-118 · How quickly can classical gravity's noise fade between a still field and a wave?](explorations/thousand-directions/territories/T05.md#t05-118) | T05-112 | Done |
-| 40 | [T05-120 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](explorations/thousand-directions/territories/T05.md#t05-120) | T05-112 | Done |
+| 40 | [T05-126 · How quickly can classical gravity's noise fade between a still field and a wave?](explorations/thousand-directions/territories/T05.md#t05-126) | T05-112 | Done |
+| 40 | [T05-128 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](explorations/thousand-directions/territories/T05.md#t05-128) | T05-112 | Done |
 | 40 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Done |
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
+| Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
+| Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
+| Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-105 · Is entanglement still the exact price when the two settings are independent?](explorations/thousand-directions/territories/T11.md#t11-105) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-106 · Play the Clifford game on a real quantum computer](explorations/thousand-directions/territories/T11.md#t11-106) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-107 · How much of the entanglement can a Bell test with independent settings use?](explorations/thousand-directions/territories/T11.md#t11-107) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-108 · Is the compactness limit the same for slow phase changes, at every sound speed cap?](explorations/thousand-directions/territories/T15.md#t15-108) | D12 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
+| Not scored yet | [T17-105 · Matter on the space of metrics can't be ordinary matter unless you add a second symmetry by hand](explorations/thousand-directions/territories/T17.md#t17-105) | explorations/geometric-unity | Not started |
+| Not scored yet | [T17-106 · A disguised third family always brings a crowd that the Higgs boson would have noticed](explorations/thousand-directions/territories/T17.md#t17-106) | explorations/geometric-unity | Not started |
 | Not scored yet | [T19-104 · Can two horizons hide different areas in the same theory?](explorations/thousand-directions/territories/T19.md#t19-104) | D06 | Done |
 | Not scored yet | [T19-105 · Can any finite list of shear readings determine the area with analytic matter laws?](explorations/thousand-directions/territories/T19.md#t19-105) | T19-104 | Done |
 | Not scored yet | [T19-106 · Do stable charged horizons still hide entropy from finite shear observations?](explorations/thousand-directions/territories/T19.md#t19-106) | T19-105 | Done |
@@ -433,7 +441,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 216 | 65 | [T01-03 · A closed-form gravity amplitude with a negative leading coefficient](explorations/thousand-directions/territories/T01.md#t01-03) | Core bet | Not started |
 | 217 | 65 | [T01-37 · Do exponential ghost-free gravity models pass the graviton-pole test?](explorations/thousand-directions/territories/T01.md#t01-37) | Quick win | Not started |
 | 218 | 65 | [T02-07 · Anti-de Sitter space has no room for the infinite-spin rival](explorations/thousand-directions/territories/T02.md#t02-07) | Quick win | Not started |
-| 219 | 65 | [T05-117 · How much friction would hide classical gravity's heat, and would we have seen it?](explorations/thousand-directions/territories/T05.md#t05-117) | Quick win | Not started |
+| 219 | 65 | [T05-125 · How much friction would hide classical gravity's heat, and would we have seen it?](explorations/thousand-directions/territories/T05.md#t05-125) | Quick win | Not started |
 | 220 | 65 | [T05-29 · Classical gravity loses the explanation for why everything falls alike](explorations/thousand-directions/territories/T05.md#t05-29) | Quick win | Not started |
 | 221 | 65 | [T05-60 · Forces made from entropy do not add up pairwise](explorations/thousand-directions/territories/T05.md#t05-60) | Quick win | Not started |
 | 222 | 65 | [T07-35 · Causality caps baryon violation by ordinary scattering](explorations/thousand-directions/territories/T07.md#t07-35) | Quick win | Not started |
@@ -745,7 +753,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 528 | 59 | [T01-36 · Quadratic gravity lies outside every gravitational positivity theorem](explorations/thousand-directions/territories/T01.md#t01-36) | Core bet | Not started |
 | 529 | 59 | [T01-70 · The first smeared gravity limit for a single fermion](explorations/thousand-directions/territories/T01.md#t01-70) | Core bet | Not started |
 | 530 | 59 | [T04-35 · Hidden ghosts inside pure-gravity regular black holes](explorations/thousand-directions/territories/T04.md#t04-35) | Core bet | Not started |
-| 531 | 59 | [T05-115 · Does any classical gravity make nuclei jump by themselves?](explorations/thousand-directions/territories/T05.md#t05-115) | Core bet | Not started |
+| 531 | 59 | [T05-123 · Does any classical gravity make nuclei jump by themselves?](explorations/thousand-directions/territories/T05.md#t05-123) | Core bet | Not started |
 | 532 | 59 | [T05-18 · The vector sector breaks probability at the next order of postquantum gravity](explorations/thousand-directions/territories/T05.md#t05-18) | Core bet | Not started |
 | 533 | 59 | [T05-50 · Relativistic action at a distance can fake the entanglement signal in every planned layout](explorations/thousand-directions/territories/T05.md#t05-50) | Core bet | Not started |
 | 534 | 59 | [T05-59 · Entropic gravity drags the Moon unless its bath is hotter than any known particle](explorations/thousand-directions/territories/T05.md#t05-59) | Core bet | Not started |
@@ -916,7 +924,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 699 | 57 | [T03-23 · A ceiling for fake wormhole signals from commuting Hamiltonians](explorations/thousand-directions/territories/T03.md#t03-23) | Core bet | Not started |
 | 700 | 57 | [T03-30 · How big a patch of a closed universe encodes all of it?](explorations/thousand-directions/territories/T03.md#t03-30) | Quick win | Not started |
 | 701 | 57 | [T04-33 · Settle the mass inflation dispute with one invariant](explorations/thousand-directions/territories/T04.md#t04-33) | Quick win | Not started |
-| 702 | 57 | [T05-119 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-119) | Quick win | Not started |
+| 702 | 57 | [T05-127 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-127) | Quick win | Not started |
 | 703 | 57 | [T05-30 · Quarks and leptons still need their exact charges if gravity is classical](explorations/thousand-directions/territories/T05.md#t05-30) | Quick win | Not started |
 | 704 | 57 | [T05-64 · Black hole decoherence is stronger than the classical-gravity floor near the horizon](explorations/thousand-directions/territories/T05.md#t05-64) | Quick win | Not started |
 | 705 | 57 | [T07-09 · Fixing SU(5) fermion masses with a 45 opens a charge-breaking vacuum](explorations/thousand-directions/territories/T07.md#t07-09) | Quick win | Not started |
@@ -1144,7 +1152,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 927 | 51 | [T02-23 · A linear programme for the cosmological constant of non-supersymmetric strings](explorations/thousand-directions/territories/T02.md#t02-23) | Core bet | Not started |
 | 928 | 51 | [T03-20 · Does the method that 'predicts' three-dimensional space pass an exact test?](explorations/thousand-directions/territories/T03.md#t03-20) | Core bet | Not started |
 | 929 | 51 | [T04-36 · Do Planck-mass white hole remnants survive the light falling on them?](explorations/thousand-directions/territories/T04.md#t04-36) | Core bet | Not started |
-| 930 | 51 | [T05-114 · Which quiet thing in nature limits blurred classical gravity best?](explorations/thousand-directions/territories/T05.md#t05-114) | Core bet | Not started |
+| 930 | 51 | [T05-122 · Which quiet thing in nature limits blurred classical gravity best?](explorations/thousand-directions/territories/T05.md#t05-122) | Core bet | Not started |
 | 931 | 51 | [T07-41 · Seeing n to e- pi+ would mean a light leptoquark](explorations/thousand-directions/territories/T07.md#t07-41) | Core bet | Not started |
 | 932 | 51 | [T10-41 · Certify a symmetric mass gap for chiral charges in an infinite chain](explorations/thousand-directions/territories/T10.md#t10-41) | Core bet | Not started |
 | 933 | 51 | [T12-50 · No local recipe can measure the entropy of a lumpy gravitational field](explorations/thousand-directions/territories/T12.md#t12-50) | Core bet | Not started |
@@ -1191,7 +1199,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 974 | 48 | [T20-39 · Prime-number music sets how hidden dimensions talk to each other](explorations/thousand-directions/territories/T20.md#t20-39) | Quick win | Not started |
 | 975 | 48 | [T15-36 · Which published 'ruled out' claims about dense matter survive a hostile equation of state?](explorations/thousand-directions/territories/T15.md#t15-36) | Core bet | Not started |
 | 976 | 48 | [T18-21 · A zoo of black hole throats that fools every standard solver](explorations/thousand-directions/territories/T18.md#t18-21) | Building block | Not started |
-| 977 | 47 | [T05-116 · Does the noise in postquantum gravity really grow at short distances?](explorations/thousand-directions/territories/T05.md#t05-116) | Core bet | Not started |
+| 977 | 47 | [T05-124 · Does the noise in postquantum gravity really grow at short distances?](explorations/thousand-directions/territories/T05.md#t05-124) | Core bet | Not started |
 | 978 | 47 | [T12-08 · A universal window for the Page time, whatever particles exist](explorations/thousand-directions/territories/T12.md#t12-08) | Quick win | Not started |
 | 979 | 46 | [T05-37 · Mean-field gravity cannot signal unless the lab is heavier than a computable mass](explorations/thousand-directions/territories/T05.md#t05-37) | Core bet | Not started |
 | 980 | 46 | [T09-18 · An exactly solvable scattering theory with Haagerup symmetry](explorations/thousand-directions/territories/T09.md#t09-18) | Core bet | Not started |
@@ -1222,7 +1230,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 1005 | 40 | [T03-07 · Settle the six orphan entropy vectors of the six-party problem](explorations/thousand-directions/territories/T03.md#t03-07) | Quick win | Not started |
 | 1006 | 40 | [T04-01 · Positive probability forbids short-distance dimensional reduction, at every scale](explorations/thousand-directions/territories/T04.md#t04-01) | Quick win | Done |
 | 1007 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | Quick win | Done |
-| 1008 | 40 | [T05-121 · One number for how much blur gravity can hide](explorations/thousand-directions/territories/T05.md#t05-121) | Quick win | Done |
+| 1008 | 40 | [T05-129 · One number for how much blur gravity can hide](explorations/thousand-directions/territories/T05.md#t05-129) | Quick win | Done |
 | 1009 | 40 | [T05-33 · Lorentz-covariant memoryless classical gravity makes empty space glow](explorations/thousand-directions/territories/T05.md#t05-33) | Quick win | Not started |
 | 1010 | 40 | [T15-104 · Does an evenly stepped horizon have to scramble?](explorations/thousand-directions/territories/T15.md#t15-104) | Quick win | Done |
 | 1011 | 40 | [T17-03 · No single multiplet of gravity-plus-forces holds exactly three families](explorations/thousand-directions/territories/T17.md#t17-03) | Quick win | Not started |
@@ -1232,8 +1240,8 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 1015 | 40 | [T03-40 · Einstein gravity does not minimise the entropy of a corner](explorations/thousand-directions/territories/T03.md#t03-40) | Quick win | Not started |
 | 1016 | 40 | [T05-03 · Classical Newtonian gravity can never cause a CHSH Bell violation](explorations/thousand-directions/territories/T05.md#t05-03) | Quick win | Not started |
 | 1017 | 40 | [T05-05 · Two solid spheres are safe from classical-gravity entanglement in every direction](explorations/thousand-directions/territories/T05.md#t05-05) | Quick win | Not started |
-| 1018 | 40 | [T05-118 · How quickly can classical gravity's noise fade between a still field and a wave?](explorations/thousand-directions/territories/T05.md#t05-118) | Quick win | Done |
-| 1019 | 40 | [T05-120 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](explorations/thousand-directions/territories/T05.md#t05-120) | Quick win | Done |
+| 1018 | 40 | [T05-126 · How quickly can classical gravity's noise fade between a still field and a wave?](explorations/thousand-directions/territories/T05.md#t05-126) | Quick win | Done |
+| 1019 | 40 | [T05-128 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](explorations/thousand-directions/territories/T05.md#t05-128) | Quick win | Done |
 | 1020 | 40 | [T05-51 · A classical oscillator passes the single-interferometer revival test](explorations/thousand-directions/territories/T05.md#t05-51) | Quick win | Not started |
 | 1021 | 40 | [T06-01 · Do four-derivative corrections shift the tidal exponents of extremal Reissner-Nordstrom, or not?](explorations/thousand-directions/territories/T06.md#t06-01) | Quick win | Not started |
 | 1022 | 40 | [T06-29 · Which black holes have no tidal response at all?](explorations/thousand-directions/territories/T06.md#t06-29) | Quick win | Not started |

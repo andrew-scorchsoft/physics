@@ -1,0 +1,8 @@
+Pairs for classical chance <= 1e-5, no noise: 56
+Same with Pauli error 0.001 per pair, winning at least 99% of the time (n, t): (80, 1)
+Same with Pauli error 0.01 per pair, winning at least 99% of the time (n, t): (170, 5)
+Same with Pauli error 0.02 per pair, winning at least 99% of the time (n, t): (371, 14)
+Chance that the overlap is exactly M is at least 0.41942 inverse 2.3842
+largest (1/pr)*omega(n,n/2)*2^(n/4), n even up to 400: 7.112
+same, eps not capped at 1, n >= 8: 7.547
+113 magic squares: 9.43688779875094e-06

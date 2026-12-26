@@ -986,7 +986,7 @@ outcome = "No, not on its own, but for a simpler reason than the claim. If Newto
 prior_check = "Searched INSPIRE's citing lists, arXiv and the web on 26 December 2026. The floor is Tilloy and Diosi (1706.01856), the trade-off 2203.01982, the copper limit Vinante and Ulbricht (2109.14980), who already found a least blur of 4.6 picometres. The wave squeeze is in outline in gr-qc/9302028. We found no earlier limit on this noise from exciting carbon-12, or the wave product."
 
 [[idea]]
-id = "T05-114"
+id = "T05-122"
 title = "Which quiet thing in nature limits blurred classical gravity best?"
 claim = "Spontaneous excitation of cold matter between 1 and 100 micrometres in wavelength closes the last gap for blurred classical gravity with quiet waves, below the 37 micrometres that force tests allow."
 why = "It would join the bound from quiet atoms to the bound from force tests, and leave only waves that don't gravitate."
@@ -1003,7 +1003,7 @@ scorer_notes = ["A bounded survey with a named method, but it needs level noise 
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
-id = "T05-115"
+id = "T05-123"
 title = "Does any classical gravity make nuclei jump by themselves?"
 claim = "If matter feels a classical metric in the usual way, and Einstein's response holds at 10^-14 metres, every deuteron must break up faster than 10^-21 per second, about 10^14 times above what heavy water allows, whatever the noise."
 why = "It uses no wave energy and no cosmology, so it would test classical gravity's waves alone."
@@ -1020,7 +1020,7 @@ scorer_notes = ["Mostly overtaken by our carbon-12 floor, which is larger and re
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
-id = "T05-116"
+id = "T05-124"
 title = "Does the noise in postquantum gravity really grow at short distances?"
 claim = "At one loop, with the pole rule that makes the noise positive, the couplings of postquantum gravity don't run as a sign-flipped copy of quantum quadratic gravity, and the strength for real waves doesn't run at all."
 why = "The authors rest two opposite hopes on this running, and it hasn't been calculated."
@@ -1037,7 +1037,7 @@ scorer_notes = ["The question is real and the authors leave it open, but a scala
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
-id = "T05-117"
+id = "T05-125"
 title = "How much friction would hide classical gravity's heat, and would we have seen it?"
 claim = "Any friction strong enough to hide 0.049 watts per kilogram in copper below a thousandth of a kelvin, and that couples to mass, would already show up as damping in vibrating solids or free atoms."
 why = "Friction is the one way out that keeps gravity's pull unchanged. Closing it would leave only a change to gravity at short range."
@@ -1054,7 +1054,7 @@ scorer_notes = ["Cheap, and probably right, but not by the route given: the drag
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
-id = "T05-118"
+id = "T05-126"
 status = "done"
 title = "How quickly can classical gravity's noise fade between a still field and a wave?"
 claim = "For noise that is positive and causal in the cosmic rest frame, no smooth kernel drops by the 10^16 needed between a pattern at rest in the lab and a light-speed wave of the same wavelength, while meeting LISA Pathfinder's limit at millihertz."
@@ -1078,7 +1078,7 @@ prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web
 no_prediction = "It's about which noise functions are allowed, not what nature does."
 
 [[idea]]
-id = "T05-119"
+id = "T05-127"
 title = "Does the Galaxy turn classical gravity's noise into light?"
 claim = "If short gravitational waves made by the noise don't gravitate, infrared sky surveys still rule out blur below about 3 micrometres, because the Galaxy's magnetic field turns some of the waves into light."
 why = "It tests the one escape that the energy argument can't touch."
@@ -1095,7 +1095,7 @@ scorer_notes = ["Half done: the published-model calculation it asks for already 
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
-id = "T05-120"
+id = "T05-128"
 status = "done"
 title = "LISA Pathfinder and LIGO already contradict unblurred classical gravity"
 claim = "With mass in atomic nuclei and noise that is equally strong at every scale, the two-constant theory makes LISA Pathfinder's cubes jitter so much that it would need about 10^30 times more noise than LIGO allows."
@@ -1119,7 +1119,7 @@ prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web
 no_prediction = "It compares limits that have already been measured."
 
 [[idea]]
-id = "T05-121"
+id = "T05-129"
 status = "done"
 title = "One number for how much blur gravity can hide"
 claim = "Published torsion-balance data force at least half of Newton's pull to survive at a wavenumber of 10 per millimetre, for every blur shape that is never negative in wavenumber."

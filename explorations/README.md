@@ -16,6 +16,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
 | [critical-cloud](critical-cloud) | How tightly a gas cloud can be packed before it collapses | Done. The limit is proved, and refereed by AI. A prediction is waiting for a test |
 | [all-caps](all-caps) | The most compact stable star, for every limit on the speed of sound | Done. A computer-assisted proof of a 2018 conjecture, checked by AI |
+| [price-of-conspiracy](price-of-conspiracy) | What it costs to fake a Bell test with hidden variables that know the settings | Done. Two theorems, refereed by AI, and [a paper](../papers/foundations/foundations-01) |
+| [geometric-unity](geometric-unity) | Two quick checks on matter living on the space of all metrics | Two questions logged |
 
 ## Start a new one
 
