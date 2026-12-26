@@ -1,0 +1,733 @@
+# T05 Must gravity be quantum?. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T05-01"
+status = "active"
+title = "Two flat plates shifted sideways can be entangled by unsmeared classical gravity"
+claim = "In the least noisy classical-gravity model (Diosi-Penrose kernel, no smearing), two disjoint uniform discs facing each other across a gap one tenth of their radius, each superposed sideways by about one radius, become entangled. The published no-entanglement theorem covers only shifts along the line joining the masses."
+why = "Shows that gravity-made entanglement with intact Newtonian force need not prove gravity is quantum. It would correct how the flagship test is read."
+first = "Evaluate G = self energy change / cross energy change from disc form factors. A rough run gave G = 1.37 at gap = thickness = 0.1R, below the threshold of 1.414. Redo with interval arithmetic and check the partial transpose."
+kill = "Interval bound gives G >= sqrt(2) for every disjoint disc pair, or the partial transpose stays positive for all times at G < sqrt(2)."
+closest = "arXiv 2611.38148 (plane theorem, collinear shifts); Trillo and Navascues 2411.02287 (sideways, smeared point masses). Extended plates not seen in a short search."
+descendant = false
+helps = ["T11", "T18", "T20"]
+scores = [3, 5, 5, 4, 4, 3, 3, 3]
+scorer_notes = ["Opened 2611.38148: theorem covers only collinear shifts, threshold sqrt2, though its corollary reads wider. Thin close discs push G towards 1; claim looks true.", "Reproduced: G=1.373 for the stated discs, below 1.414; thinner discs give 1.25. Contradicts the broad reading of 2611.38148's plane theorem. Sideways smeared point masses already entangle in 2411.02287.", "My form-factor integral gives ratio 1.373, below root 2, so it's true. 2611.38148 proves only collinear shifts though its abstract says any plane separation; 2411.02287 needs small gaps. Real correction, experimentally remote."]
+
+[[idea]]
+id = "T05-02"
+title = "Classical gravity has a hard ceiling on how much two-path entanglement it can make"
+claim = "For two masses each in an equal two-path superposition, no continuous Markovian classical-gravity model, with any geometry, noise kernel or smearing, can give negativity above about 0.0813, against 0.5 for quantum gravity."
+why = "One measured number would exclude the whole class at once, closing the smearing and geometry loopholes together. That makes entanglement tests mean something."
+first = "Use Cauchy-Schwarz in k-space to show local noise >= entangling rate for any smearing, then maximise the two-qubit partial transpose over time. A quick run gave 0.0813 at equality."
+kill = "A kernel, smearing or unequal-mass geometry obeying the decoherence-diffusion trade-off that gives a larger negativity from the same initial state."
+closest = "arXiv 2611.38148 and 2603.26075 give yes/no thresholds, not a ceiling that we saw; 2501.16253 quantifies one model. Partly searched."
+descendant = false
+helps = ["T11", "T16", "T18"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Opened 2611.38148 abstract: gives conditions, no negativity ceiling; 2501.16253 treats one model. Small, near-provable optimisation with experimental use.", "I reproduced 0.0813, reached with fully correlated noise; independent noise gives zero. 2611.38148 already bars plane-separated entanglement and treats smearing, but states a threshold, not this ceiling.", "I reproduced 0.0813 at equal noise and rate with fully correlated noise. 2611.38148 Appendix B has the eigenvalue formula but no ceiling. Continuous Markovian models only, so it doesn't cover all classical gravity."]
+
+[[idea]]
+id = "T05-03"
+title = "Classical Newtonian gravity can never cause a CHSH Bell violation"
+claim = "Starting from any product state of two two-path masses, no continuous Markovian classical-gravity model obeying the noise trade-off ever produces a state that violates the CHSH inequality."
+why = "Would separate two questions now blurred together: seeing some entanglement, and seeing entanglement strong enough to exclude classical spacetime."
+first = "Take the noise-saturated two-qubit map and apply the Horodecki criterion for equal superpositions (a quick run stayed at exactly 2), then scan all product inputs and attempt a proof."
+kill = "One product input, geometry and time with the Horodecki quantity above 1."
+closest = "Horodecki CHSH criterion is standard; its use on trade-off-saturating classical gravity is unsearched."
+descendant = false
+helps = ["T11", "T18"]
+scores = [2, 5, 4, 4, 1, 3, 2, 2]
+scorer_notes = ["Continuous Markovian classical-quantum gravity acts as local operations plus classical communication, so product states stay separable and cannot violate CHSH."]
+settled = true
+
+[[idea]]
+id = "T05-04"
+title = "Interlocking combs entangle under minimal classical gravity even along the joining line"
+claim = "There are two disjoint rigid solids, interleaved like comb teeth and shifted along the line joining them, that minimal unsmeared classical gravity entangles. So the separating-plane condition in the published theorem cannot simply be replaced by 'the bodies never overlap'."
+why = "Pins down which notion of locality the no-entanglement result really uses. A building block for reading experiments, not unification itself."
+first = "Model teeth as thin rods in a periodic array, compute self and cross energies by Fourier sums, and lower tooth spacing until G drops below sqrt(2)."
+kill = "A proof that G >= sqrt(2) for all pairs of bodies with disjoint supports in all four branches."
+closest = "arXiv 2611.38148 proves plane separation is sufficient; whether it is needed looks unsearched."
+descendant = false
+helps = ["T11", "T18"]
+scores = [2, 3, 4, 5, 3, 2, 4, 2]
+scorer_notes = ["An explicit geometry would be a clean counterexample to dropping plane separation in 2611.38148. Narrow, but either outcome is useful."]
+
+[[idea]]
+id = "T05-05"
+title = "Two solid spheres are safe from classical-gravity entanglement in every direction"
+claim = "For two equal uniform non-overlapping spheres, minimal unsmeared classical gravity never entangles them, whatever the sizes and directions of the two displacement vectors, provided all four branch positions are disjoint."
+why = "Tells experimenters that spherical masses give a clean verdict in any layout. Protects the standard proposal from the sideways-plate loophole."
+first = "Write G with the exact sphere-sphere energy, reduce to a five-parameter minimisation, and certify G >= sqrt(2) by interval branch and bound."
+kill = "Any displacement pair and distance with G < sqrt(2) and no overlapping branches."
+closest = "arXiv 2611.38148 covers collinear shifts perpendicular to the plane. General directions for spheres are unsearched."
+descendant = false
+helps = ["T18", "T16"]
+scores = [2, 4, 4, 5, 3, 2, 4, 3]
+scorer_notes = ["Low-dimensional interval problem that fits the machine. Natural extension of 2611.38148 with modest reach."]
+
+[[idea]]
+id = "T05-06"
+title = "The classical noise floor is higher than separability needs, by exactly the square root of three"
+claim = "For identical bodies separated by a plane and shifted along their joining line, a fraction 1/sqrt(3) (about 58%) of the minimal Diosi-Penrose decoherence already prevents entanglement, and that fraction cannot be lowered for the whole class of bodies."
+why = "A sharp constant says how much an experiment must beat the floor before entanglement becomes unavoidable. A building block for noise-based tests."
+first = "Rates scale linearly with noise, so scaling by f gives f^2 (G^2 - 1) >= 1. The published G >= 2 then gives f = 1/sqrt(3). Search body shapes for a sequence with G tending to 2."
+kill = "A lower bound G >= 2 + c with c > 0 for all plane-separated bodies, which would show the constant is not sharp."
+closest = "arXiv 2611.38148 proves G >= 2; optimality of that constant not seen, unsearched beyond the main text."
+descendant = false
+helps = ["T18"]
+scores = [2, 3, 4, 4, 3, 2, 2, 1]
+scorer_notes = ["Follows from 2611.38148; optimality of the constant 2 needs a body sequence and matters only for a small factor."]
+
+[[idea]]
+id = "T05-07"
+title = "Many masses: pairwise safe, collectively entangled by classical gravity"
+claim = "There is a finite number N of point-like masses in two interleaved sublattices such that minimal classical gravity leaves every pair separable for all time, yet the two sublattices as wholes become entangled."
+why = "Two-body no-entanglement theorems would then not extend to crystals or condensates, which are the systems many experiments plan to use."
+first = "Build the commuting dephasing map for N path qubits with ball radius a and spacing b; test the bipartite partial transpose for N = 4 to 12 with GHZ-like sublattice inputs."
+kill = "Proof that pairwise G >= sqrt(2) implies separability across every bipartition, or no violation up to a self-energy scaling bound for all N."
+closest = "Pair results in 2611.38148 and 2603.26075. Multipartite version unsearched."
+descendant = false
+helps = ["T10", "T11", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["2611.38148 proves no entanglement only for masses separable by a plane, so interleaved lattices are a real gap. Outcome uncertain, calculation small."]
+
+[[idea]]
+id = "T05-08"
+title = "If gravity conserves total momentum exactly, Newtonian attraction must entangle"
+claim = "Any Markovian, position-diagonal, two-body dynamics that gives Newton's law on average and commutes with total momentum entangles some product state, however strong its noise. So a non-entangling Markovian gravity must break momentum conservation."
+why = "Turns a deep choice into a testable pair: give up exact momentum conservation or accept entangling gravity."
+first = "Conservation forces jump operators to depend only on x1 - x2. Show a decoherence-free pair of branches then survives, and check the partial transpose at short times."
+kill = "An explicit momentum-conserving, Newton-on-average Lindblad generator that keeps all product states separable."
+closest = "Feng, Marletto and Vedral 2311.08971 (conservation laws and non-classicality); general generator in 2603.26075. This exact form not seen."
+descendant = false
+helps = ["T11", "T17", "T16"]
+scores = [3, 5, 5, 5, 2, 3, 3, 3]
+scorer_notes = ["Appears true with a short partial-transpose proof; Fabiano et al 2603.26075 footnote 5 already covers quadratic x1-x2 noise.", "Checked: branches at equal separation stay coherent, so the partial transpose turns negative whenever V'' is non-zero. Short true proof. Near-corollary of 2603.26075's noise floor; 2311.08971 and 2301.08378 make related conservation claims.", "True: translated branches keep coherence while Newton's curvature gives a negative transpose. Nearly a corollary of 2603.26075, where non-entangling needs nonzero single-body noise. Classical fields can carry the momentum, so payoff is limited."]
+
+[[idea]]
+id = "T05-09"
+title = "Memory cannot dodge the noise floor in steady state"
+claim = "For any linear, stationary, Gaussian classical mediator, with arbitrary memory, the force-noise spectra on two masses satisfy sqrt(S1 S2) >= 2 hbar /chi_12/ at every frequency (up to a fixed convention factor), where chi_12 is the mutual force response."
+why = "Removes the main loophole, non-Markovian classical gravity, and states the test in units an instrument reports."
+first = "Require commuting mediator variables, impose positivity of the joint output covariance for all quantum inputs at each frequency, and take the Schur complement."
+kill = "A stationary completely positive classical mediator, checked numerically with two oscillators, whose noise is below the bound at some frequency."
+closest = "Kafri-Taylor bound; 2611.38148 conjectures a non-Markovian extension; 2603.29230 uses memory kernels. No proof seen, lightly searched."
+descendant = false
+helps = ["T16", "T18", "T11"]
+scores = [3, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["2611.38148 leaves non-Markovian extension as conjecture; frequency-domain positivity should give a short proof covering all linear classical mediators.", "Measurement-plus-feedback sanity check gives a frequency-by-frequency product bound, so likely provable. Markovian version is published (1311.4558, 2603.26075); 2611.38148 only conjectures the memory case. Instrument-ready form.", "2501.13030 Appendix E treats only transient memory and 2611.38148 leaves non-Markovian models as conjecture. Frequency-wise bound looks provable with standard linear-response positivity, limited to stationary Gaussian mediators."]
+
+[[idea]]
+id = "T05-11"
+title = "Jumping classical gravity obeys the same floor as diffusing gravity"
+claim = "Classical-quantum Newtonian models in which the field changes by finite jumps still give plane-separated, unsmeared rigid masses no entanglement, for every jump distribution that reproduces Newton's force on average."
+why = "Closes the second loophole left open in the 2026 theorem. Then the no-entanglement result covers all Markovian classical gravity."
+first = "Write the jump generator's reduced matter map, bound its pair decoherence below using the classical-quantum Cauchy-Schwarz condition, and compare with the entangling phase."
+kill = "One explicit jump distribution whose partial transpose goes negative for spheres in the standard layout."
+closest = "arXiv 2611.38148 conjectures it in its conclusions; 2203.01332 classifies the two types of dynamics. No proof seen."
+descendant = false
+helps = ["T11", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Completes the no-entanglement result for Markovian classical gravity. Jump noise beyond Gaussian needs a new bound; conjectured in 2611.38148.", "Already conjectured in 2611.38148, which also argues small jumps approach diffusion. Local measurement-and-feedback jumps cannot entangle, so probably true; arbitrary field jumps need care.", "2611.38148 (opened) only expects its theorem to extend to jumping models. Useful gap closure with a clear counterexample test, but a bound for every jump distribution may need new inequalities."]
+
+[[idea]]
+id = "T05-12"
+title = "Friction cannot lower the entanglement noise threshold"
+claim = "Allowing momentum-dependent jump operators, which add friction, never lets a Newton-on-average two-oscillator model stay non-entangling with total momentum noise below the published threshold for position-only operators."
+why = "The 2026 minimal-noise theorem assumes position-only operators. If friction evades it, noise searches prove less than claimed."
+first = "For quadratic generators, write the matrix inequality for separability preservation and minimise the noise trace by semidefinite programming; extract the dual certificate."
+kill = "A feasible friction model with noise strictly below 2 hbar G m1 m2 / d^3 scale threshold, confirmed by simulating Gaussian states."
+closest = "Fabiano, Fujita, Matsumura and Carney 2603.26075, whose section I assumes L depends only on positions and calls relaxing it easy. Result not seen."
+descendant = false
+helps = ["T18", "T16", "T11"]
+scores = [2, 4, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["2603.26075 assumes position-only operators, calls relaxing easy. Friction leaves the momentum-block positivity condition untouched, so a short Gaussian proof looks likely.", "2603.26075 assumes position-only operators and says relaxing it is easy, so this fills an admitted gap. Gaussian semidefinite programme with a dual certificate. Extends one theorem only.", "2603.26075 (opened) assumes position-only operators and calls relaxing it easy. A small semidefinite programme with dual certificate settles the Gaussian case; momentum-block Schur argument suggests friction can't help."]
+
+[[idea]]
+id = "T05-13"
+title = "Thermalising classical gravity would drag binary pulsars out of orbit"
+claim = "If the minimal classical-gravity noise is balanced by friction so that matter relaxes to one universal temperature T, binary pulsar timing requires T above about 10^14 K. So this fix for runaway heating is not physically useful."
+why = "Classical gravity needs noise, and noise heats. This closes the simplest escape, detailed balance with a lukewarm bath."
+first = "Friction rate is about (4 pi/3) hbar G rho / (2kT): about 2e-4 per second for a neutron star at 2.7 K. Convert it to a period derivative for two measured binaries."
+kill = "A momentum-conserving friction form consistent with the floor whose orbital drag is suppressed enough to allow T below 10^6 K."
+closest = "Layton and Miller 2504.10587 (thermal hybrid dynamics, no gravity application); dissipative collapse models. Pulsar bound not found in one search."
+descendant = false
+helps = ["T12", "T13", "T16"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Quick estimate, but rests on fluctuation-dissipation form and rest frame. Momentum-conserving friction could greatly weaken orbital drag."]
+
+[[idea]]
+id = "T05-14"
+title = "No universal temperature works for both dense and dilute matter"
+claim = "A Newtonian classical-gravity model at the noise floor with exact detailed balance, translation covariance and body-independent temperature cannot also conserve the total momentum of an isolated binary."
+why = "Tests whether thermodynamics and classical spacetime are compatible at all in the simplest limit."
+first = "Write the KMS-symmetric Lindblad generators with density-operator couplings, impose [L,P]=0 on two bodies, and solve the resulting linear constraints for a truncated momentum basis."
+kill = "An explicit generator satisfying all four conditions, verified on two bodies."
+closest = "Layton and Miller 2504.10587 gives general conditions. The Newtonian version is unsearched."
+descendant = false
+helps = ["T12", "T11"]
+scores = [3, 4, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Likely true because diffusion noise kicks total momentum; short algebra, but adding momentum-dependent couplings may rescue it."]
+
+[[idea]]
+id = "T05-15"
+title = "Running couplings cannot rescue postquantum gravity from its 100-metre problem"
+claim = "With the published one-loop running, the noise coupling of postquantum gravity changes by far less than one part in a million between 1 mm and 100 m. So asymptotic freedom does not evade the flat-space gravitational-wave energy bound that otherwise excludes the theory."
+why = "A named escape route for the leading classical-gravity theory would be closed, leaving only expansion or nonlinear effects."
+first = "Take the beta functions in Grudka et al., set alpha near 10^67 to 10^71, integrate over the scale factor of 10^5, and compare with the change needed."
+kill = "The integrated running lowers the high-frequency noise by enough to satisfy the energy-density bound with a cut-off below 1 mm."
+closest = "Oppenheim and Sajjad 2605.05375 section V name running as the escape; Grudka et al. 2402.17844 give the flow. Explicit check not seen."
+descendant = false
+helps = ["T04", "T14", "T18"]
+scores = [2, 5, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Short logarithmic running integral closes an escape named in 2605.05375; decisive for one theory, dependent on the published beta function.", "2605.05375 names running as an escape and gives the 100 m cut-off. Integrating known beta functions of 2402.17844 takes hours. Closes one of three listed escapes, so the theory survives.", "2605.05375 does name asymptotic freedom as escape and a 100 m cutoff. With coupling near 1e-67 the logarithmic running is obviously negligible, so it's a safe but small closure; nonlinear and matter escapes remain."]
+
+[[idea]]
+id = "T05-16"
+title = "Extra radiation at nucleosynthesis limits classical gravity better than LIGO"
+claim = "If postquantum gravity's stochastic gravitational waves keep their predicted f^3 spectrum up to a millimetre cut-off, the measured number of light species at nucleosynthesis and in the microwave background rules out every noise coupling allowed by matter-wave coherence, even with cosmic expansion included."
+why = "Would close the remaining four-decade window for the leading relativistic theory of classical spacetime, or show exactly which assumption keeps it alive."
+first = "Solve the stochastic wave equation for tensor modes in a radiation-era background with the noise as source, then integrate the energy above horizon scale."
+kill = "Energy fraction below the Delta N_eff limit for some coupling between 10^-71 and 10^-67 with a 1 mm cut-off."
+closest = "2605.05375 (flat estimate, says expansion needs doing); toy-model work with a stochastic Klein-Gordon field cited there. N_eff version unsearched."
+descendant = false
+helps = ["T14", "T13", "T04"]
+scores = [3, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["2605.05375 already bounds the stochastic wave energy in an FLRW background; result hangs on the assumed millimetre cut-off."]
+
+[[idea]]
+id = "T05-17"
+title = "Frame-dragging data already limit noise in the vector part of spacetime"
+claim = "Published Gravity Probe B gyroscope residuals or LAGEOS orbit residuals give a finite upper bound on white noise in the vector metric mode of postquantum gravity, and it is weaker than the LISA Pathfinder scalar bound by at least ten orders of magnitude."
+why = "Fills the least tested sector of the leading classical-gravity theory. Mostly a map of what remains unseen."
+first = "Turn a white vector-noise source into a gyroscope precession random walk, insert the quoted drift errors and mission length, and express it in the paper's coupling."
+kill = "The predicted precession noise is cut-off dominated, so no bound independent of the cut-off exists."
+closest = "2605.05375 says no experiment places a significant bound on this mode. No gyroscope calculation seen."
+descendant = false
+helps = ["T16", "T13"]
+scores = [2, 4, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Order-of-magnitude conversion; vector noise is probably cut-off dependent, and a bound ten orders weaker constrains little."]
+
+[[idea]]
+id = "T05-18"
+title = "The vector sector breaks probability at the next order of postquantum gravity"
+claim = "When the linearised action is expanded one order further, the coupling between the vector constraint and the scalar mode gives transition weights that are not normalisable, for every choice of the two couplings in the allowed window."
+why = "Moonshot. It would show that the only covariant theory of classical spacetime on offer fails internally, a strong argument that spacetime must be quantum."
+first = "First lemma: for one plane-wave pair, compute the cubic vector-scalar vertex and test whether completing the square leaves a negative quadratic form."
+kill = "The vector mode can be integrated out exactly at cubic order, leaving a positive semidefinite action."
+closest = "2605.05375 lists this order as an open question and shows positivity only on dynamical linear modes. Unsearched otherwise."
+descendant = false
+helps = ["T17", "T04", "T09"]
+scores = [4, 3, 3, 4, 3, 4, 3, 2]
+scorer_notes = ["Computable cubic vertex, but truncated perturbative positivity failure does not kill the full theory; higher terms can restore it."]
+
+[[idea]]
+id = "T05-19"
+title = "One-loop corrections push hybrid theories out of the allowed positivity region"
+claim = "In a scalar field theory where a classical field couples to a quantum one and the decoherence-diffusion trade-off is saturated at one scale, one-loop running violates the trade-off at some other scale unless the coupling vanishes."
+why = "If renormalisation and probability conservation conflict, renormalisable classical gravity loses its main selling point."
+first = "Write the doubled-field path integral with quartic coupling in four dimensions, compute the running of noise, decoherence and back-reaction, and track their ratio."
+kill = "The ratio D0 D2 / D1^2 is constant or increases in both directions of the flow."
+closest = "Grudka et al. 2402.17844 flag whether renormalisation preserves complete positivity as open. Later work not exhaustively searched."
+descendant = false
+helps = ["T09", "T04", "T18"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["2402.17844 leaves complete positivity under renormalisation open; doable one-loop calculation, though scheme and saturation choices blur the verdict."]
+
+[[idea]]
+id = "T05-20"
+title = "Sodium clusters shrink the window for classical gravity from below"
+claim = "Published interference of large sodium clusters raises the matter-wave lower limit on postquantum gravity's scalar noise coupling by at least a factor of ten over the molecule-based value of about 10^-71, once cluster size and grating geometry are included."
+why = "Squeezes the leading classical-gravity theory between two real data sets. Modest but definite."
+first = "Rebuild the published molecular limit from mass, path separation, time and contrast. Then insert the cluster parameters and error bars from the paper's public tables."
+kill = "The recomputed limit moves by less than a factor of ten."
+closest = "2605.05375 uses a molecular bound from earlier work; cluster interferometry has been reported by the Vienna group. Combination unsearched."
+descendant = false
+helps = ["T16", "T11"]
+scores = [3, 4, 4, 3, 3, 3, 2, 2]
+scorer_notes = ["No cluster version of the Oppenheim et al. molecular limit found; simple recomputation, though the bound depends on the noise kernel chosen."]
+
+[[idea]]
+id = "T05-22"
+title = "Short-range force data push gravity's smearing length below a tenth of a millimetre"
+claim = "For every positive, normalised, spherically symmetric smearing of mass, published torsion-balance limits on departures from the inverse-square law force the root-mean-square smearing length below 0.1 mm, compared with 1.7 mm from sphere-only data."
+why = "The smearing length sets the least possible noise of classical gravity. Tightening it raises that target and brings a decisive noise test closer."
+first = "Treat smearing as a positive spectral function, compute the torque pattern for the published pendulum geometry, and maximise the length by linear programming against residual errors."
+kill = "A positive smearing with length above 0.1 mm that fits every published residual."
+closest = "2611.38148 gets 1.7 mm and says plate geometries need careful modelling. Not seen done."
+descendant = false
+helps = ["T16", "T13", "T18"]
+scores = [3, 3, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Linear programme against public residuals is good; 2611.38148 already discusses Gaussian torsion-balance limits, and published residual geometry adds modelling risk."]
+
+[[idea]]
+id = "T05-23"
+title = "Cross-noise between two masses is a sharper fingerprint than the noise itself"
+claim = "At the minimal classical floor, the cross-spectrum of random forces on two masses is fixed by the Newtonian gradient between them with no free parameter, and no thermal, electrostatic or seismic source in a stated model can reproduce its distance and orientation dependence."
+why = "Gives a parameter-free signature that averages down with time. Could turn an amplitude target five decades away into a correlation search."
+first = "Derive S_12 from D(k) = 4 pi G hbar / k^2 for spheres and plates, then compute integration time for two pendulums at the best published noise."
+kill = "The needed integration time exceeds 100 years at all published noise levels, or a gravity-gradient noise model gives the same angular pattern."
+closest = "Correlated noise appears in 2603.26075 as a parameter beta. A parameter-free cross-spectrum test was not seen."
+descendant = false
+helps = ["T16", "T15"]
+scores = [2, 3, 2, 3, 2, 3, 2, 2]
+scorer_notes = ["Correlated noise already in 2603.26075; the floor is far below sensitivity and Newtonian gravity-gradient noise can share the pattern."]
+
+[[idea]]
+id = "T05-25"
+title = "A symmetry cannot mix a classical field with a quantum one"
+claim = "If a group of reversible symmetries acts irreducibly on a set of field operators that contains both a commuting (classical) field and a non-commuting one, no consistent dynamics exists. So any reversible symmetry that turns gravity's field into a matter or gauge field forces gravity to be quantum."
+why = "Classical gravity would then be incompatible with every theory that unifies gravity with another force by symmetry. A direct link between two big questions."
+first = "Prove the lemma: automorphisms preserve the centre of the operator algebra, so an irreducible multiplet lies wholly inside or outside it. Then list the assumptions physics adds."
+kill = "A finite-dimensional classical-quantum algebra with an automorphism sending a central element to a non-central one, or irreducibility failing in every physical case."
+closest = "The algebra fact is elementary. Its use as a unification filter is unsearched; one web search on symmetry mixing found nothing direct."
+descendant = false
+helps = ["T17", "T07", "T02"]
+scores = [3, 5, 3, 5, 2, 3, 2, 3]
+scorer_notes = ["Lemma is elementary and right; force comes from physical assumptions. Galley-Giacomini-Selby 2023 is the closest irreversibility theorem.", "Automorphisms preserve the centre: textbook algebra, so the lemma is immediate. All weight sits on assuming the unifying symmetry acts irreducibly on observables, which can be denied. Closest 2311.08971, 2208.05020.", "Automorphisms preserve the centre: elementary. All the content sits in assuming an irreducible algebra automorphism, which hybrid theories can refuse. Nearby no-gos: 2301.10261, 2012.01441; escape example 2609.31209."]
+
+[[idea]]
+id = "T05-26"
+title = "Kaluza-Klein unification fails if spacetime is classical"
+claim = "In five-dimensional gravity on a circle, a classical commuting metric makes the four-dimensional photon field commute, which contradicts measured photon antibunching. Keeping the photon quantum and the four-dimensional metric classical breaks five-dimensional coordinate symmetry at quadratic order."
+why = "Any theory where light is a piece of geometry needs quantum geometry. Known photon data then speak to gravity."
+first = "Expand the five-dimensional transformation of g_mn and A_m to quadratic order and show the bracket of two photon-type transformations generates a photon stress term in the metric."
+kill = "A five-dimensionally covariant bracket with central g_mn and non-central A_m."
+closest = "Kaluza-Klein reduction is textbook. This use of it is unsearched beyond one query that found nothing direct."
+descendant = false
+helps = ["T17", "T02", "T16"]
+scores = [2, 3, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["First half is a tautology; the zero-mode sector keeps full 4D covariance plus U(1), so the claimed clash needs massive modes."]
+
+[[idea]]
+id = "T05-27"
+title = "Local supersymmetry leaves no room for a classical metric"
+claim = "In four-dimensional N=1 supergravity coupled to quantum matter, if the metric commutes with all operators then its supersymmetry variation forces the gravitino bilinears, and through them the matter supercurrent, to commute too. So classical gravity and local supersymmetry are incompatible."
+why = "Moonshot. It would tie the quantum nature of gravity to supersymmetry, covering most string-derived theories."
+first = "First lemma, one day: apply two supersymmetry variations to a central vierbein in linearised supergravity with one free chiral multiplet and see whether the supercurrent must vanish."
+kill = "A closed linearised algebra with central vierbein and a non-trivial quantum chiral multiplet."
+closest = "Classical-quantum supergravity is unsearched. Rests on the elementary centre-preservation lemma."
+descendant = false
+helps = ["T02", "T17"]
+scores = [4, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Short central-element algebra could work, but published hybrid theories evade by non-derivation dynamics; assumptions may do all the work."]
+
+[[idea]]
+id = "T05-29"
+title = "Classical gravity loses the explanation for why everything falls alike"
+claim = "There is a completely positive, renormalisable-by-power-counting classical-quantum model of Newtonian gravity whose coupling differs between two matter species. So the soft-graviton proof of the equivalence principle has no classical counterpart."
+why = "Shows a real cost of classical gravity: universality of free fall becomes an input, not a consequence of consistency."
+first = "Write the two-species density-coupled generator with couplings g1 and g2, check the trade-off matrix, then check gauge invariance of the linearised relativistic version."
+kill = "Linearised diffeomorphism invariance or complete positivity forces g1 = g2."
+closest = "Weinberg's soft-graviton argument is the quantum comparison. The classical-quantum question is unsearched."
+descendant = false
+helps = ["T01", "T16", "T17"]
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Newtonian model trivially allows two couplings; stress conservation likely forces universality in classical linearised gravity too, weakening the conclusion."]
+
+[[idea]]
+id = "T05-30"
+title = "Quarks and leptons still need their exact charges if gravity is classical"
+claim = "The rule that Standard Model hypercharges sum to zero, from the mixed gauge-gravity anomaly, still holds when the metric is a classical stochastic field. The rule cannot be waived by adding metric noise or decoherence."
+why = "Keeps a famous hint about unified charges valid whether or not gravity is quantum. A quick, useful lemma."
+first = "Compute the anomalous divergence of the current on a fixed metric, average over a metric ensemble with non-zero curvature-dual correlation, and include the Lindblad term."
+kill = "A completely positive noise term whose average exactly cancels the anomalous variation for non-zero charge sum."
+closest = "The mixed anomaly condition is textbook. Anomalies in open quantum systems are an active topic; this version is unsearched."
+descendant = false
+helps = ["T08", "T07", "T17"]
+scores = [2, 4, 3, 4, 2, 2, 3, 2]
+scorer_notes = ["Anomaly holds on every background metric, so averaging cannot rescue it; close to textbook with a Lindblad footnote."]
+
+[[idea]]
+id = "T05-31"
+title = "Gravity cannot be half quantum"
+claim = "No Lorentz-covariant linear theory has quantum transverse gravitational waves together with a strictly commuting Newtonian potential sourced by quantum matter. The split fails under a boost at first order in velocity."
+why = "Moonshot. Rules out the compromise where gravitons exist but the static field is classical, and links tabletop tests to graviton tests."
+first = "First lemma: boost the linearised field operators with a moving source, compute commutators of the boosted Newtonian potential, and find where the transverse commutator leaks in."
+kill = "A gauge-invariant classical part that stays commuting in every frame while the transverse modes satisfy canonical commutators."
+closest = "Belenchia et al. and Danielson et al. link the static field to radiation in thought experiments. An algebraic no-go in this form is unsearched."
+descendant = false
+helps = ["T17", "T01", "T11"]
+scores = [4, 3, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Real target, but 'strictly commuting' potential sourced by operators is ambiguous; constrained-field commutators already blur the split in ordinary linear gravity.", "Boost mixing makes it plausible, but in Coulomb-type gauge the potential is already an operator of matter, so 'strictly commuting' needs care. Carney 2108.06320 argues unitarity plus Lorentz invariance force gravitons.", "Closest 2108.06320 (Carney) and 2012.01441 argue potential plus Lorentz invariance needs gravitons. 'Strictly commuting' yet sourced by quantum matter is ill-defined, so rescues are easy."]
+
+[[idea]]
+id = "T05-32"
+title = "A theory with a conformal boundary cannot have a classical bulk metric"
+claim = "If a gravity theory has a dual conformal field theory with finite central charge and a boundary value of the metric that sources the stress tensor, then bulk metric operators cannot all commute, even allowing irreversible bulk dynamics that leave the boundary theory unitary."
+why = "Moonshot. Joins holography to the classical-gravity debate: anyone who accepts a dual description must accept quantum spacetime."
+first = "Use the stress-tensor Ward identity: its commutator is fixed by the central charge and is non-zero. Map the near-boundary metric coefficient to it."
+kill = "A boundary theory with positive central charge whose bulk-reconstructed metric operators commute at leading and first subleading order."
+closest = "Large-N factorisation makes the metric nearly classical; the exact statement is close to folklore. No direct paper found in one search."
+descendant = false
+helps = ["T03", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Stress-tensor commutator at finite central charge makes it nearly immediate; folklore, and it presupposes a quantum dual theory."]
+
+[[idea]]
+id = "T05-33"
+title = "Lorentz-covariant memoryless classical gravity makes empty space glow"
+claim = "Any Markovian, Lorentz-invariant noise coupled linearly to the full stress tensor of a free photon field creates photons from the vacuum at a rate per volume that diverges, or, once cut off at the X-ray smearing limit, exceeds the measured cosmic background light."
+why = "Moonshot. Would remove memoryless relativistic classical gravity using the darkness of the sky."
+first = "First lemma: compute the pair-creation rate from the noise kernel evaluated at timelike momentum, fold in the stress-tensor spectral density for photons, and integrate over cosmic time."
+kill = "The kernel implied by the trade-off vanishes on all timelike momenta, or the rate falls below the background light with a 0.5 nm cut-off."
+closest = "Bedingham and Pearle 1906.11510 (particle production); 2507.06954 avoids it with memory. This gravity version and data comparison not seen."
+descendant = false
+helps = ["T13", "T14", "T09"]
+scores = [4, 3, 3, 4, 3, 4, 3, 3]
+scorer_notes = ["Lorentz-invariant white noise is known to heat the vacuum (Bedingham-Pearle); gravity and photon version plausible, but cut-off breaks covariance and blurs exclusion."]
+
+[[idea]]
+id = "T05-34"
+status = "active"
+title = "Finite heating, Lorentz symmetry and Newton's force: pick two"
+claim = "No Gaussian classical-quantum theory of a linearised metric can be Lorentz invariant, reproduce Newton's attraction between slow masses, and give a finite heating rate to a free relativistic particle without a preferred frame or a frequency cut-off."
+why = "Moonshot. A no-go of this strength would end relativistic classical gravity as a fundamental theory."
+first = "First lemma: for a scalar Yukawa analogue with invariant kernels depending only on p squared, compute the energy gain rate of a particle at rest and test it for convergence."
+kill = "One invariant, positive kernel pair that satisfies the trade-off, gives a 1/r force and finite heating in the scalar analogue."
+closest = "Diosi's 2026 Vienna talk argues no sensible covariant noise exists; 2507.06954 offers a non-Markovian route without gravity. Theorem not seen."
+descendant = false
+helps = ["T17", "T09", "T01"]
+scores = [4, 2, 3, 4, 3, 4, 4, 3]
+scorer_notes = ["Carney-Matsumura 2412.04839 covers only constant kernels and disclaims generality; 2507.06954 has no gravity. Scalar lemma is a checkable integral.", "Relativistic Markovian obstruction is argued by Diosi 2404.07723, and 2512.19346 names vacuum heating. The no-go needs classes of non-white kernels closed off, which is the hard part.", "Lorentz-invariant white noise giving infinite heating is long known in collapse models (2310.14969 review); 2511.10738 does the stochastic Klein-Gordon toy. The all-kernel gravity theorem is new but hard; non-Markovian escape 2507.06954."]
+
+[[idea]]
+id = "T05-35"
+title = "Demanding no faster-than-light signals fixes the classical noise floor"
+claim = "In the two-observer thought experiment where one mass's superposition is read out by a distant one, the least classical gravitational noise that prevents faster-than-light signalling is, up to a pure number, the same as the floor set by complete positivity."
+why = "Moonshot. Would derive the cost of classical gravity from relativity alone, without assuming the full hybrid formalism."
+first = "First lemma: model observer B as a Gaussian probe, compute the which-path information gained in light-crossing time, and minimise the noise that keeps observer A's coherence unaffected."
+kill = "The no-signalling noise falls below the positivity floor by a power of distance or time, so the two conditions differ in kind."
+closest = "Belenchia et al. 2018 thought experiment; 'Three little paradoxes' 2201.10452 disputes its reading. Noise-floor version unsearched."
+descendant = false
+helps = ["T01", "T11", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Deep if true, but Gaussian-probe model choices decide the noise floor; thought experiment readings are already disputed.", "Good question, but the answer depends on how the probe and readout are modelled. 2601.03214 disputes what the paradox proves; 2501.13030 already ties local classical gravity to a noise bound.", "Scaling agreement is likely by dimensional analysis, and the pure number absorbs mismatch. The trade-off is in 2203.01982 and the paradox reading is disputed (2201.10452). Probe-dependent."]
+
+[[idea]]
+id = "T05-36"
+title = "Rotating masses with the same density: classical gravity still decoheres them, barely"
+claim = "For two superposed states of a ring with equal mass density but opposite mass flow, the gravitomagnetic part of a completely positive classical gravity gives a non-zero minimum decoherence rate, and for the largest reported superconducting persistent-current states it is below 10^-30 per second."
+why = "Shows whether density-only collapse models miss a sector, and how far any test is from seeing it. Mostly a map of blindness."
+first = "Take the linearised momentum-density coupling, apply the trade-off to the vector potential, and evaluate the self-energy difference of opposite electron flows."
+kill = "The vector trade-off allows zero decoherence for divergence-free mass currents, or the rate exceeds 10^-30 per second."
+closest = "Post-Newtonian collapse model 2605.12172 has a gravitomagnetic term. Persistent-current estimate unsearched."
+descendant = false
+helps = ["T11", "T16"]
+scores = [2, 3, 3, 3, 3, 1, 2, 1]
+scorer_notes = ["Order-of-magnitude estimate of an unobservably tiny rate; vector trade-off is model dependent."]
+
+[[idea]]
+id = "T05-37"
+title = "Mean-field gravity cannot signal unless the lab is heavier than a computable mass"
+claim = "The faster-than-light signalling protocol usually held against mean-field Newtonian gravity fails for any pair of bodies below a definite mass-time product, once wave spreading and collisions with residual gas at 1 mK are included. Above it, the protocol works in principle."
+why = "Turns a slogan against semiclassical gravity into an inequality, so we know when the objection really applies."
+first = "Simulate entangled spins steering one mass between a mixture and a superposition, evolve the Schrodinger-Newton equation, and compute distinguishability against light-crossing time."
+kill = "The protocol beats light for arbitrarily small masses, or never beats it for any mass."
+closest = "Gisin-type signalling arguments are standard; 2201.10452 disputes the relativistic case. A quantitative threshold is unsearched."
+descendant = false
+helps = ["T11", "T16"]
+scores = [2, 3, 2, 2, 2, 3, 2, 2]
+scorer_notes = ["Threshold depends on protocol, gas and trap choices, so test is adjustable; signalling argument itself is standard."]
+
+[[idea]]
+id = "T05-41"
+title = "Semiclassical static stars run away unless quantum-field corrections are truncated"
+claim = "Every static star solution of the semiclassical Einstein equation with a conformal field, solved without reducing its order, has a linear radial mode growing on roughly the Planck time for all signs of the two curvature-squared constants."
+why = "If true, full semiclassical gravity cannot describe ordinary stars, so it is only a truncated approximation."
+first = "Linearise around flat space plus a weak star with nonlocal kernel terms, write the dispersion relation, and count unstable roots with the argument principle."
+kill = "One choice of constants with no unstable root for the weak-field star."
+closest = "Flat-space instabilities are classic (Horowitz, Wald and others); the order-reduction programme answers them. The star version for all signs is unsearched."
+descendant = false
+helps = ["T06", "T15", "T12"]
+scores = [2, 3, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Largely inherited from known flat-space runaways (Horowitz, Wald, Suen); high-frequency modes barely notice a weak star."]
+
+[[idea]]
+id = "T05-42"
+title = "Penrose's collapse rule has only one consistent dynamics, and X-rays already test it"
+claim = "If every pair of branches decays at Penrose's rate E_G/hbar, and evolution is Markovian, linear and translation covariant, then the dynamics is exactly the Diosi-Penrose equation. So X-ray limits do apply to Penrose's criterion under those assumptions."
+why = "A 2026 review argues X-ray data miss Penrose's own proposal. This would settle which assumption must be dropped."
+first = "Show E_G between branches is a conditionally negative definite function, so its exponential is a valid dephasing kernel, then prove uniqueness by Schoenberg and Lindblad-Holevo theorems."
+kill = "A second linear, Markovian, covariant generator with the same pairwise rates but no added momentum diffusion."
+closest = "arXiv 2610.35608 says X-ray tests do not independently test Penrose's criterion. The uniqueness proof is unsearched."
+descendant = false
+helps = ["T11", "T16", "T18"]
+scores = [3, 4, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["Short Schoenberg-Holevo proof under stated assumptions; 2610.35608 notes the dynamics gap but gives no uniqueness. Friction terms are the weak spot.", "Mostly standard Holevo covariance: assume Markovian, linear, covariant and Diosi-Penrose follows. 2610.35608 already limits X-ray exclusions to Markovian dynamics, and colour noise stays the obvious escape.", "2610.35608 says the X-ray data don't test Penrose's criterion without a dynamics; this supplies the missing implication. Ingredients (Holevo, Schoenberg) are standard, and dropping Markovianity remains an easy exit."]
+
+[[idea]]
+id = "T05-43"
+title = "Coloured noise cannot fully hide gravity-linked collapse"
+claim = "For Diosi-Penrose collapse with any noise correlation time and any dissipation temperature, X-ray, LISA Pathfinder and cantilever data together still require a smearing length above 10^-14 m. No joint choice frees the original nuclear-size version."
+why = "Tests the last refuge of the natural, parameter-free version of gravity-made collapse using data already published."
+first = "Write the X-ray and force-noise responses with a filter in frequency and a dissipation parameter, then scan the joint space with profile likelihoods."
+kill = "A correlation time and temperature for which nuclear-size smearing passes every published limit."
+closest = "2610.35608 notes coloured and dissipative versions stay open; XENONnT treats white noise only. A joint scan was not found."
+descendant = false
+helps = ["T11", "T16"]
+scores = [2, 4, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Joint scan of published limits is doable; low-frequency noise filter may well free X-rays, though force noise remains. Data modelling heavy."]
+
+[[idea]]
+id = "T05-44"
+title = "Collapse that solves the measurement problem needs a narrow smearing length"
+claim = "Requiring gravity-linked collapse to localise a visible dust grain displaced by its own diameter within human perception time, while passing X-ray limits, confines Diosi-Penrose smearing to less than four decades. Models at the allowed upper edge fail to localise it."
+why = "Separates two jobs often merged: being a consistent classical gravity, and explaining why we see definite outcomes."
+first = "Compute self-energy differences for grains of 1 to 100 micrometres versus smearing length, and mark where the collapse time crosses 0.01 to 1 second."
+kill = "The allowed range spans more than four decades for every reasonable grain size and time in the stated ranges."
+closest = "Figurato et al. 2406.18494 study collapse effectiveness and suggest an upper limit near 10^6 angstroms. Check overlap before starting."
+descendant = false
+helps = ["T11"]
+scores = [1, 4, 3, 2, 2, 2, 2, 2]
+scorer_notes = ["Easy integral, but range depends on chosen grain size and perception time; Figurato 2406.18494 largely covers it."]
+
+[[idea]]
+id = "T05-45"
+title = "Energy-neutral gravitational collapse must break free fall or translation symmetry"
+claim = "Any modification of Diosi-Penrose dynamics that keeps mean energy of a free particle constant for all states must make particles with different internal composition fall differently, or break translation covariance."
+why = "Links the energy problem of gravity-linked collapse to the equivalence principle, which satellites test very well."
+first = "Classify covariant generators with quadratic momentum dependence, impose zero mean energy gain for all Gaussian states, and compute the centre-of-mass acceleration."
+kill = "An explicit covariant generator with constant mean energy and universal acceleration for composites."
+closest = "Energy non-conservation limits exist for collapse models. This energy-versus-free-fall trade is unsearched."
+descendant = false
+helps = ["T16", "T11"]
+scores = [2, 4, 3, 5, 3, 3, 3, 2]
+scorer_notes = ["Finite algebraic classification, but zero energy gain for all states may leave no nontrivial covariant generator, making the claim vacuous."]
+
+[[idea]]
+id = "T05-46"
+title = "The hybrid model that entangles through a classical oscillator hides a quantum phase"
+claim = "In the hybrid van Hove model reported to entangle two spins through a classical mediator, removing the unobservable phase of the mediator's classical wavefunction after each short time step destroys all the entanglement. So the mediator is not classical in the operational sense."
+why = "Decides whether a fresh published counterexample to 'entanglement proves quantum gravity' really is one."
+first = "Rebuild the two-spin, one-oscillator solution, insert a phase-averaging channel in phase space N times, and follow concurrence as N grows."
+kill = "Concurrence tends to a non-zero limit as the phase averaging becomes continuous."
+closest = "Ulbricht, Bermudez Manjarres and Reginatto 2601.21555. No reply using phase averaging seen in a brief search."
+descendant = false
+helps = ["T11", "T17"]
+scores = [3, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Small solvable model tests a fresh claimed loophole decisively; whether phase averaging is a fair demand remains arguable."]
+
+[[idea]]
+id = "T05-47"
+title = "The smallest set of assumptions behind 'entanglement means non-classical gravity'"
+claim = "Among five assumptions (mediation, local coupling, simplex state space, linear evolution on mixtures, and local tomography of the masses), exactly three are needed for the no-entanglement theorem, and dropping any one of those three admits an explicit entangling toy model."
+why = "Published theorems disagree because their premises differ. A complete table would end much of the argument."
+first = "Encode small convex state spaces (bits, boxes, rebits) with mediated maps, and search by linear programming for entangling dynamics under each subset of assumptions."
+kill = "A subset ordering that has no unique minimal set, or a needed assumption with no counterexample model."
+closest = "Galley, Giacomini and Selby 2012.01441; Di Biagio 2511.02683. Machine enumeration of all subsets not seen."
+descendant = false
+helps = ["T11", "T17", "T18"]
+scores = [3, 3, 2, 4, 3, 3, 3, 2]
+scorer_notes = ["2012.01441 and 2511.02683 cover much of this. Minimal set depends on how assumptions are formalised."]
+
+[[idea]]
+id = "T05-48"
+title = "If gravity entangles reversibly and is locally measurable, it must be a quantum system"
+claim = "A mediator that entangles two qubits by reversible, continuous, local interactions, and whose joint states with matter are fixed by local measurements, must contain a full qubit. No non-quantum alternative theory of the mediator exists."
+why = "Moonshot. Would upgrade 'gravity is not classical' to 'gravity is quantum', which no entanglement test alone can now claim."
+first = "First lemma: take d-dimensional ball state spaces for the mediator and use Lie-algebra classification to test which d admit an entangling reversible coupling to two qubits."
+kill = "A mediator with a non-quantum ball or other state space that entangles two qubits reversibly."
+closest = "Masanes-Mueller style results single out d = 3 for direct interaction; 2012.01441 shows only non-classicality for mediators. Mediated case unsearched."
+descendant = false
+helps = ["T11", "T17"]
+scores = [4, 2, 3, 4, 3, 4, 3, 2]
+scorer_notes = ["Galley-Giacomini-Selby 2012.01441 exhibits non-quantum mediators; adding continuity and local tomography may exclude them. Ball lemma tractable, general theorem hard.", "High payoff, but ball state spaces are far from all theories, and the assumptions do much of the work. Krumm-Mueller 1804.05736 already singles out d=3 for reversible circuits; 2012.01441 gives non-classicality only.", "1111.4060 proves only three-dimensional balls entangle directly; mediated mixed-dimension case not found. The ball lemma is doable, but 'no non-quantum theory exists' for all state spaces is far bigger."]
+
+[[idea]]
+id = "T05-49"
+title = "Hot quantum gravity never turns into classical gravity by heating alone"
+claim = "If two masses couple linearly to a quantum harmonic mediator at any finite temperature, far from resonance and with weak damping, they still become entangled. Entanglement vanishes only when the product of temperature and dissipative response passes the reactive response divided by a fixed constant."
+why = "Gives one formula separating quantum from effectively classical gravity, useful for emergent and entropic models."
+first = "Solve two oscillators coupled through a damped thermal mode exactly with Gaussian covariance matrices, and compare the boundary with the fluctuation-dissipation theorem."
+kill = "Entanglement lost at a finite temperature as damping tends to zero."
+closest = "Thermal-mediator gates in trapped ions show temperature insensitivity. A gravity threshold in response-function form is unsearched."
+descendant = false
+helps = ["T12", "T10", "T11"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Solvable Gaussian model with explicit kill; low-damping temperature insensitivity is familiar from ion gates, the fixed-constant threshold formula is the new part."]
+
+[[idea]]
+id = "T05-50"
+title = "Relativistic action at a distance can fake the entanglement signal in every planned layout"
+claim = "A time-symmetric direct-interaction theory with no gravitational field state gives the same entangling phase as quantum gravity at every conservative order computed. The first difference is path information carried off by radiation, at order 2.5 in the post-Newtonian count, and it is below 10^-30 per run in every published two-mass layout."
+why = "Shows that what entanglement excludes is mediation by a classical field, not every theory without a quantum field."
+first = "Take the time-symmetric two-body action through second post-Newtonian order, compute the branch phases, then compute the branch-dependent number of gravitons emitted for each published layout's masses, separations and timings."
+kill = "A conservative-order branch phase that differs and can't be removed by a coordinate change, or a published layout whose radiated path information exceeds 10^-30 per run."
+closest = "Di Biagio 2511.02683 argues that entanglement alone can't settle the matter and asks for quantitative comparisons. An order-by-order comparison with the first difference sized is unsearched."
+descendant = false
+helps = ["T11", "T17"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Conservative-order equality is nearly automatic from the Fokker action; the new part is a tiny radiation estimate. Sharpens what entanglement excludes."]
+
+[[idea]]
+id = "T05-51"
+title = "A classical oscillator passes the single-interferometer revival test"
+claim = "The loss and return of atom-interferometer contrast proposed as evidence that gravity can entangle is reproduced, within one per cent at every time in one period, by a classical random oscillator pushed by the atom's average position plus trade-off noise."
+why = "Tests a cheaper route to quantum gravity against its dullest rival before anyone builds it."
+first = "Simulate the hybrid atom plus classical oscillator master equation at the published proposal's parameters, and fit the initial spread and noise."
+kill = "The best completely positive classical model misses the revival by more than one per cent for all parameters."
+closest = "Carney, Muller and Taylor proposed the test; criticisms exist in the literature. Trade-off-limited rival fit not checked by search."
+descendant = false
+helps = ["T11", "T16", "T18"]
+scores = [2, 5, 4, 3, 1, 2, 3, 2]
+scorer_notes = ["Ma et al 2111.00936 and Streltsov et al 2111.04570 already show classical oscillator and LOCC channels reproduce the revivals."]
+settled = true
+
+[[idea]]
+id = "T05-52"
+title = "Non-Gaussian condensates do not prove gravity is quantum"
+claim = "The fourth-order signal in a single condensate proposed as a signature of quantum gravity can be matched by a completely positive classical gravity whose noise is non-Gaussian, without breaking current force-noise limits."
+why = "Another proposed test that needs only one system, not entanglement. If a classical rival passes, the claim must be narrowed."
+first = "Write the single-mode condensate moment equations with a jump-type classical field, then maximise the fourth cumulant subject to trade-off and measured heating limits."
+kill = "The maximum classical cumulant stays below ten per cent of the quantum prediction for all allowed jump distributions."
+closest = "Howl et al. proposed non-Gaussianity as a signature; its assumptions exclude some noise. A jump-model rival is unsearched."
+descendant = false
+helps = ["T11", "T18"]
+scores = [3, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Useful rival to Howl et al., but result hinges on jump model and chosen heating limits, so either answer can be rescued."]
+
+[[idea]]
+id = "T05-53"
+title = "Adaptive statistics halve the data needed for a gravity entanglement claim"
+claim = "For two-path masses with realistic decoherence, the best adaptive likelihood-ratio test excludes all separable states at five sigma with at most half the runs needed by the best fixed linear witness, whenever negativity is below 0.05."
+why = "Makes any claimed detection cheaper and more honest about finite data. An experimental tool, not a theory of gravity."
+first = "Compute the relative entropy between the noisy state and the nearest separable state by semidefinite programming, optimised over local measurements, and compare with witness variance."
+kill = "The optimal exponent is less than twice the fixed witness exponent over the stated noise range."
+closest = "Witness optimisation for this experiment exists in several papers. A relative-entropy bound was not specifically searched."
+descendant = false
+helps = ["T11", "T16", "T18"]
+scores = [1, 4, 4, 4, 2, 2, 2, 2]
+scorer_notes = ["Standard hypothesis-testing calculation for a tool; factor of two depends on the witness and noise model chosen."]
+
+[[idea]]
+id = "T05-55"
+title = "Electromagnetism fails the classical-field test by a measurable margin today"
+claim = "Existing trapped-ion entanglement data violate the noise floor that a classical electrostatic field would need by at least three orders of magnitude, using exactly the inequality proposed for gravity."
+why = "A positive control. If the method cannot show that a force we know is quantum is quantum, it should not be trusted for gravity."
+first = "Replace G m1 m2 by the Coulomb coupling, insert published ion heating rates, spacings and trap frequencies, and compute the ratio to the threshold."
+kill = "Published heating rates sit above the electrostatic classical floor, so existing ions do not pass the test."
+closest = "Threshold from 2603.26075 and Kafri-Taylor. A worked electromagnetic control with ion data not seen, lightly searched."
+descendant = false
+helps = ["T16", "T18", "T11"]
+scores = [2, 4, 3, 4, 3, 2, 4, 3]
+scorer_notes = ["Useful positive control for 2603.26075-type thresholds; expected to pass easily because trapped ions already entangle through Coulomb forces."]
+
+[[idea]]
+id = "T05-57"
+title = "Primordial gravitational waves would not prove quantum gravity"
+claim = "Moderately tuned classical metric noise obeying the decoherence-diffusion trade-off during inflation can give a nearly scale-invariant tensor spectrum at any detectable level, while staying below today's laboratory and LIGO noise limits."
+why = "Moonshot. Decides whether a detection of primordial B-modes tests quantum gravity at all, a claim often made."
+first = "First lemma: solve the stochastic tensor mode equation on de Sitter with constant noise coupling and check whether power freezes at large scales with tilt near zero."
+kill = "Constant-coupling noise gives a blue or growing spectrum, and the running required to fix it exceeds what one-loop flow allows."
+closest = "Krauss and Wilczek argued B-modes imply quantised gravity; 2601.13053 treats classical stochastic inflation. This noise-floor version not seen."
+descendant = false
+helps = ["T14", "T04", "T13"]
+scores = [4, 3, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["de Sitter noise plausibly freezes scale-invariantly; Ashoorioon-Dev-Mazumdar 1211.4678 omit noise. Free diffusion function makes rescue easy."]
+
+[[idea]]
+id = "T05-58"
+title = "Stochastic spacetime makes negative dark matter half the time"
+claim = "In postquantum gravity's proposed phantom dark matter, Gaussian noise in the energy constraint creates regions of negative effective density with variance too large, on galaxy-void scales, for published weak-lensing void profiles unless a positive mean is put in by hand."
+why = "Tests the boldest cosmological claim of classical gravity: that spacetime noise replaces dark matter."
+first = "Evolve the constraint violation on a dust background, compute the smoothed density distribution at 20 megaparsecs, and compare with measured lensing amplitude in voids."
+kill = "The predicted variance at void scales is below the observed one after matching the microwave-background dark matter density."
+closest = "PRD 113, 103521 (2026) (phantom dark matter from noise); Hertzberg and Loeb 2404.13037 criticise the idea. Void test not seen."
+descendant = false
+helps = ["T13", "T14"]
+scores = [2, 3, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Testable against void lensing, but the theory's noise normalisation and coarse-graining can be adjusted to escape."]
+
+[[idea]]
+id = "T05-59"
+title = "Entropic gravity drags the Moon unless its bath is hotter than any known particle"
+claim = "In the 2025 microscopic models where Newton's force comes from a thermal mediator, the friction demanded by the fluctuation-dissipation theorem shifts the Moon's orbit beyond laser-ranging limits unless the bath temperature or relaxation rate lies outside a finite, computable region."
+why = "Moves gravity-as-entropy from slogan to orbit data. Friction and noise are linked, so evading one exposes the other."
+first = "Extract the mediator response function from the published model, compute zero-frequency friction and noise for Earth and Moon, and overlay laser-ranging and satellite noise limits."
+kill = "The model's friction vanishes identically at zero frequency for relative motion, leaving no orbital effect."
+closest = "Carney, Karydas, Scharnhorst, Singh and Taylor 2502.17575 discuss noise and some observations. Read it first; lunar friction bound unsearched."
+descendant = false
+helps = ["T12", "T13", "T16"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Tests a published entropic model, but 2502.17575 already treats noise limits and the surviving region leaves free parameters."]
+
+[[idea]]
+id = "T05-60"
+title = "Forces made from entropy do not add up pairwise"
+claim = "The microscopic entropic-gravity models that give Newton's law for two bodies give, for three bodies, an extra non-additive force of relative size at least the interaction energy over the bath's thermal energy. Published three-body or lunar data limit it."
+why = "Superposition of Newtonian forces is tested superbly. It may kill entropic models without any quantum experiment."
+first = "Compute the mediator free energy for three sources exactly in the published local model, subtract the pair terms, and expand in the coupling."
+kill = "The three-body free energy is exactly pairwise additive in the published Newtonian limit."
+closest = "arXiv 2502.17575 derives the two-body law. Three-body non-additivity not seen; needs a check of its appendices."
+descendant = false
+helps = ["T12", "T16", "T13"]
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["2502.17575 truncates the local model at second order, so three-body terms exist; its non-local model is pairwise by construction."]
+
+[[idea]]
+id = "T05-61"
+title = "A classical black hole horizon cannot sit in equilibrium with quantum matter"
+claim = "In linearised classical-quantum gravity, the metric noise allowed by LIGO limits is too small and has the wrong frequency shape to balance ringdown damping at the Hawking temperature. So a black hole with classical geometry has no equilibrium state with quantum matter."
+why = "Moonshot. Would make black hole thermodynamics itself evidence for quantum spacetime."
+first = "First lemma: for one damped ringdown mode, compute the noise the fluctuation-dissipation theorem demands at the Hawking temperature and compare with the f^3 noise source."
+kill = "Metric noise and matter feedback together satisfy the fluctuation-dissipation relation for one consistent choice of coupling."
+closest = "Layton and Miller 2504.10587 on hybrid equilibrium; noise limits in 2605.05375. The horizon version not found in one search."
+descendant = false
+helps = ["T12", "T06", "T17"]
+scores = [4, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["No horizon version found; Layton-Miller treat simple hybrids. First lemma is short, but LIGO-band limits extrapolated to ringdown scales weaken it."]
+
+[[idea]]
+id = "T05-62"
+title = "Classical spacetime noise breaks the generalised second law unless its size is fixed"
+claim = "For a large black hole in classical-quantum gravity, random metric diffusion lowers horizon area plus outside entropy on average over some time interval, unless the noise coupling takes one value set by the Hawking temperature."
+why = "Moonshot. The second law would then choose the noise, and laboratory limits could contradict that choice and exclude classical gravity."
+first = "First lemma: in a spherical model with mass as a random variable, compute the average change of M^2 plus radiation entropy to second order in the noise."
+kill = "The averaged area term is positive for all noise strengths, because the variance of M always adds to mean M^2."
+closest = "Horizon fluctuation trade-off 2605.26214 uses quantum matter noise. The hybrid second-law test was not found."
+descendant = false
+helps = ["T12", "T17"]
+scores = [4, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["High payoff if noise were fixed, but variance of mass likely keeps mean area growing, and the spherical model is rescuable."]
+
+[[idea]]
+id = "T05-63"
+title = "Classical gravity records more about matter than black hole entropy allows"
+claim = "At the minimum noise floor, a classical gravitational field gains information about a body's mass distribution at about one Bekenstein-Hawking entropy (of a hole of equal mass) per light-crossing time. Summed over a star's life, this record exceeds the covariant entropy bound for the region."
+why = "Moonshot. Sets classical spacetime against entropy bounds, the best-supported hint about quantum gravity."
+first = "First lemma: compute the continuous-measurement information rate for the mass-density record of a uniform ball at the floor, mode by mode, and check whether it is finite."
+kill = "The information rate, limited to the body's actual quantum state, saturates far below the bound because repeated records are redundant."
+closest = "Entropy bounds (Bousso) and continuous-measurement information theory are standard. The combination is unsearched."
+descendant = false
+helps = ["T12", "T03", "T17"]
+scores = [4, 2, 2, 2, 3, 3, 2, 2]
+scorer_notes = ["Record is redundant and stored in unbounded classical field variables, so comparison with entropy bounds is likely ill-posed or falls short."]
+
+[[idea]]
+id = "T05-64"
+title = "Black hole decoherence is stronger than the classical-gravity floor near the horizon"
+claim = "For a mass superposed close to a black hole, the decoherence that quantum gravity attributes to soft gravitons crossing the horizon exceeds the minimum decoherence of classical gravity only inside a definite radius. Farther out, classical gravity decoheres more."
+why = "Compares quantum and classical gravity in the one setting where both predict unavoidable decoherence."
+first = "Take the published horizon decoherence rate for mass superpositions, compute the flat-space floor for the same source size, and solve for the crossover radius."
+kill = "No crossover outside the horizon for any source size smaller than the hole."
+closest = "Danielson, Satishchandran and Wald 2205.06279 and follow-ups. A comparison with the hybrid floor was not seen."
+descendant = false
+helps = ["T12", "T11"]
+scores = [2, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Simple comparison of two known rates, but the hybrid floor depends on smearing length and noise kernel, so the crossover moves with parameters."]
+
+[[idea]]
+id = "T05-65"
+title = "Classical gravity would erase interference in Planck-energy collisions"
+claim = "If the noise floor holds for fast particles, two particles scattering gravitationally at centre-of-mass energy above the Planck energy lose phase coherence before the gravitational phase reaches one radian. So the smooth small-angle scattering found in every known quantum gravity theory cannot arise from classical gravity."
+why = "Moonshot. Gives a high-energy dividing line between quantum and classical gravity, linked to scattering-amplitude work."
+first = "First lemma: boost the trade-off to the shock-wave limit and compare the decoherence exponent with the phase G s log(b)/hbar for two impact-parameter branches."
+kill = "The boosted floor scales more slowly with energy than the phase, so coherence survives at large s."
+closest = "Eikonal gravity ('t Hooft; Amati, Ciafaloni and Veneziano) is standard. Classical-quantum version unsearched."
+descendant = false
+helps = ["T01", "T02", "T09"]
+scores = [4, 2, 3, 2, 3, 3, 2, 2]
+scorer_notes = ["No agreed relativistic classical-quantum gravity exists to boost, so the conclusion rests on an assumed extrapolation of the Newtonian noise floor."]

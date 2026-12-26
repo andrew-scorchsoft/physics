@@ -1,0 +1,587 @@
+# T13 Dark matter, dark energy and modified gravity. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T13-01"
+title = "Passing gravitational waves would wreck braided dark energy that crosses the phantom line"
+claim = "In Horndeski gravity with light-speed gravitational waves and a constant Planck mass, any stable model that follows DESI's best-fit w0-wa expansion needs a peak braiding /alpha_B/ of at least 0.03 (0.015 in the convention of Creminelli et al.). That exceeds the level of about 0.01 at which waves from ordinary black hole binaries make the field unstable."
+why = "It would remove the main single-field way to have a genuine phantom crossing, leaving a changing strength of gravity or a dark force. That narrows how gravity and dark energy can join."
+first = "Minimise max/alpha_B/ subject to the no-gradient condition, a linear program. A rough run gave 0.030 to 0.051 for the published DESI fits. Repeat on the public chains, then redo the instability threshold at each redshift."
+kill = "A stable alpha_B(t) for a DESI best fit that stays below the redshift-dependent instability threshold (both in one convention), or a threshold above 0.05 once recomputed."
+closest = "Creminelli et al. 1910.14035 (threshold); Cataneo 2512.13691 (crossing with braiding); 2406.12576 disputes the usual proof. One search found no paper joining them."
+descendant = false
+helps = ["T01", "T14", "T15", "T17", "T18"]
+scores = [2, 4, 4, 3, 4, 4, 3, 3]
+scorer_notes = ["No paper found joining Creminelli 1910.14035 instability with DESI crossing (2512.13691, 2606.20794); margin is thin and threshold estimate rough."]
+
+[[idea]]
+id = "T13-02"
+title = "Without braiding, a phantom crossing forces the Planck mass to grow by at least two per cent"
+claim = "In luminal Horndeski gravity with negligible braiding, every stable history matching DESI's best-fit w0-wa expansion needs the squared Planck mass to rise by at least 2 to 4% between the microwave background era and today. Standard sirens beyond redshift 2 would then look at least 1% too near or too far."
+why = "It gives the price of the second exit for phantom dark energy: gravity itself must have weakened, by an amount future sirens can check."
+first = "With alpha_B = 0 the gradient condition is a first-order inequality for M^2(t). Solve for the smallest total rise; a greedy run gave 2.2 to 3.8%. Prove greedy is optimal by a comparison argument."
+kill = "A stable history with zero braiding and total rise below 1% that still tracks any DESI DR2 best fit, or a non-monotone M^2(t) that beats the greedy solution."
+closest = "Ye and co-workers on non-minimally coupled gravity after DESI; Wolf et al. (2025) on fifth forces in such models. The minimum itself looks unsearched."
+descendant = false
+helps = ["T01", "T15", "T16", "T17"]
+scores = [2, 4, 3, 4, 3, 3, 4, 2]
+scorer_notes = ["Greedy value already in hand and comparison proof plausible; related scans 2512.13691 treat braiding instead. Minimum depends on best-fit history."]
+
+[[idea]]
+id = "T13-03"
+title = "Every single-scalar route to a phantom crossing already breaks a published bound"
+claim = "No theory with one scalar and second-order or degenerate equations, with light-speed gravitational waves that neither decay nor destabilise the scalar, can follow DESI's best-fit crossing with untouched dark matter while keeping the time variation of Newton's constant within lunar ranging and pulsar limits."
+why = "If DESI's crossing is real, this forces a dark force, several fields or preferred time slices. It is a near no-go for one-field changes to gravity."
+first = "Lemma one: put the wave-decay limit on alpha_H and the wave-instability limit on alpha_B into the gradient condition, then solve for the least drift in G at redshift 0 allowed by each DESI fit."
+kill = "A least-drift history that puts all the Planck mass change before redshift 0.3 and passes ranging, pulsar and early-universe G limits. That already looks possible, so lemma one could fail within a day."
+closest = "Creminelli et al. 1809.03484 and 1910.14035; no-go claims in 2601.17873 and 2610.14354 cover narrower classes. The combined statement was not found."
+descendant = false
+helps = ["T01", "T15", "T16", "T17"]
+scores = [3, 2, 3, 2, 3, 4, 3, 2]
+scorer_notes = ["Entry itself expects a late Planck-mass drift to evade it; crowded field, depends on fits and priors."]
+
+[[idea]]
+id = "T13-04"
+title = "Well-tempered gravity cannot hide a huge vacuum energy without tripping the gravitational wave bound"
+claim = "Every 'well-tempered' Horndeski model with light-speed waves, in which the scalar cancels an arbitrarily large vacuum energy but still allows a matter era, has /alpha_B/ above 0.1 at some redshift below 1, so ordinary black hole binaries destabilise it."
+why = "Explaining why vacuum energy barely gravitates is the hardest clash between quantum theory and gravity. This would close one of the few published escape routes."
+first = "Take the degeneracy equations that define the class, express alpha_B through H, its derivative and the free function, and evaluate it on a matter-to-de Sitter history. Reproduce one published example first."
+kill = "One member with a viable matter era, positive kinetic term and /alpha_B/ below 0.01 throughout redshift 0 to 1."
+closest = "Appleby and Linder 1805.00470 and 1812.05480; threshold in Creminelli et al. 1910.14035. A search found no paper combining the two."
+descendant = false
+helps = ["T01", "T04", "T14", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Closest are 1812.05480 and 1910.14035; no combined paper found. Algebraic test on a defined class; free functions may evade it.", "Threshold in 1910.14035 applies to the cubic braiding part; 2009.01720 has well-tempered families with alpha_B tied to alpha_M and no such term, a likely escape. Papers not combined before.", "Appleby-Linder 1812.05480 and 2009.01720 don't apply the wave-instability limit. Free functions make 'every model' hard to prove, though one member with small braiding ends it."]
+
+[[idea]]
+id = "T13-05"
+title = "An exact curve links how gravity bends light to how it pulls matter"
+claim = "In the quasi-static limit of luminal Horndeski gravity, (M^2 (mu - Sigma))^2 = alpha_M^2 (M^2 mu - 1)/(2 D), where D > 0 is the kinetic term times sound speed squared. So lensing and growth strengths can differ only if the Planck mass is running, and Sigma can never fall below (1 - alpha_M^2/(8D))/M^2."
+why = "It replaces a statistical correlation seen in random scans with a theorem, so one lensing and growth measurement bounds the running of gravity's strength directly."
+first = "Substitute the quasi-static expressions for mu and Sigma at light-speed waves, eliminate braiding symbolically and complete the square. Check on f(R), Brans-Dicke and a braided model."
+kill = "Any stable luminal model whose exact linear solution breaks the relation by more than the expected order (aH/k)^2 correction."
+closest = "Pogosian and Silvestri (2016); Peirone et al. 1712.00444; de Boe et al. 2403.13096. All use sampling or sign rules; this closed form is unsearched."
+descendant = false
+helps = ["T01", "T15", "T18"]
+scores = [2, 5, 4, 5, 2, 3, 2, 3]
+scorer_notes = ["I checked the algebra: it follows in one line from published quasi-static mu and Sigma (2011.01517). True, useful, small.", "Verified by hand: two lines of algebra from the standard quasi-static mu and Sigma, including the Sigma minimum. Useful but implicit in 1712.00444 and earlier formulas; the quasi-static limit restricts it.", "I verified it: two lines of algebra from the standard quasi-static formulas used in 1712.00444. D is unmeasured, so data don't bound the running directly as claimed."]
+
+[[idea]]
+id = "T13-06"
+title = "Plain Brans-Dicke gravity breaks the popular sign rule for modified gravity"
+claim = "The conjecture (mu-1)(Sigma-1) >= 0 for stable Horndeski theories fails in a massless thawing Brans-Dicke model, with couplings measured relative to their early value, whenever 1 < M^2 < 1 + alpha_M^2/(2D). For constant coupling omega the window opens and lasts at most about half an e-fold."
+why = "A building block. Surveys use the rule to argue that an observed sign mismatch would kill the whole theory class; a simple counterexample would stop a false exclusion."
+first = "Write mu = (1 + alpha_M^2/(2D))/M^2 and Sigma = 1/M^2, choose a potential that releases the field at redshift 1, and integrate the background and full linear perturbations."
+kill = "The full linear solution keeps both couplings on the same side of 1 for every release time and every stated normalisation of early gravity."
+closest = "Pogosian and Silvestri (2016); 1712.00444; 2107.12992 calls violations conspiratorial. Normalisation loophole not seen discussed; only partly searched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [1, 5, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Simple counterexample to the Pogosian-Silvestri sign rule, resting on normalisation of the Planck mass; short window and small effect."]
+
+[[idea]]
+id = "T13-07"
+title = "If gravity makes structure grow slowly, standard sirens must see it too"
+claim = "In every stable one-scalar theory with light-speed waves whose local gravity is screened, quasi-static growth strength measured against the laboratory value of G obeys mu(z) >= [d_GW(z)/d_EM(z)]^2. So growth weakened by x% at redshift z forces gravitational wave distances to be shorter than light distances by at least x/2%."
+why = "It ties galaxy surveys to gravitational wave detectors with an inequality, so either dataset could rule out the class without choosing a model."
+first = "Combine mu >= M(0)^2/M(z)^2, from the no-ghost and no-gradient conditions, with d_GW/d_EM = M(0)/M(z). Then insert published growth fits and siren limits to see how far apart they are."
+kill = "A stable luminal model with screened local gravity and mu below M(0)^2/M(z)^2 on quasi-static scales, or screening that shifts laboratory G or d_GW at first order."
+closest = "Amendola et al. on direct detection of a running Planck mass; Linder's 'no slip' and 'no run' gravity. Shares its first step with T13-05. The one-sided siren inequality is unsearched."
+descendant = false
+helps = ["T01", "T15", "T18"]
+scores = [2, 5, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Both ingredients known (Linder 1801.01503, 2003.10453); no source states the inequality. Weak point is whether screened laboratory G tracks M(0).", "Follows in lines from mu at least M(0)^2/M^2 plus the distance ratio in 2108.11526. One-sided test is useful, but needs laboratory G equal to today's Planck mass; both data sets are far too weak now.", "One-line combination of known stability and distance formulas; Romano 2504.04574 already links these observables in closed form. Current siren errors are far larger than the effect."]
+
+[[idea]]
+id = "T13-08"
+title = "Shallow gravity wells at low redshift need gravity to have weakened recently"
+claim = "Explaining the low Weyl potential reported by Dark Energy Survey lensing near redshift 0.3 to 0.5 with stable luminal Horndeski gravity requires the squared Planck mass to have grown by more than 3% since redshift 1, faster than lunar ranging allows for an unscreened Planck mass today."
+why = "It asks whether a reported lensing anomaly can be modified gravity at all, or has to be dark matter physics or systematics."
+first = "Take the published Weyl potential bins, apply Sigma >= (1 - alpha_M^2/(8D))/M^2 together with stability, and minimise total Planck mass growth over smooth histories by dynamic programming."
+kill = "A stable history that fits all the bins within 1 sigma with under 1% growth or with its drift finished by redshift 0.1."
+closest = "Tutusaus, Bonvin and Grimm on the DES Weyl potential; this repo holds averages of their chains. The stability inversion is unsearched."
+descendant = true
+helps = ["T16", "T19"]
+scores = [2, 3, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Depends on a mild lensing anomaly, quasi-static formulae and bias modelling. Systematics would mimic it, and screening evades lunar ranging."]
+
+[[idea]]
+id = "T13-09"
+title = "Galaxy warps already exclude the dark force that DESI's best-fit crossing requires"
+claim = "An unscreened scalar force strong enough to fake DESI's best-fit crossing (coupling at least 0.047 to 0.058, so an extra pull of 0.44 to 0.67% of gravity between dark matter particles) exceeds the galaxy warp ceiling of about 0.17%. For all three supernova combinations the best-fit crossing is excluded at 95% or more."
+why = "It would close the dark force exit for an apparent crossing with today's data, pushing any real signal towards changed gravity."
+first = "Take the published potential-independent lower bound, rebuild its posterior from public DESI chains, convert to force by 2 beta^2, and multiply by the repo's refitted warp likelihood for 3,968 discs."
+kill = "The joint posterior leaves more than 5% probability for the crossing region, or a warp ceiling above 0.7% once disc response and environment errors are widened."
+closest = "arXiv 2611.12792 (lower bound); Desmond and Ferreira 2026 (warps; reanalysed here as C11). Whether anyone has multiplied the two is unsearched."
+descendant = true
+helps = ["T16", "T17", "T19"]
+scores = [2, 4, 3, 3, 3, 3, 3, 1]
+scorer_notes = ["Multiplying two likelihoods is easy; warp ceiling depends heavily on disc and environment modelling, so exclusion is adjustable."]
+
+[[idea]]
+id = "T13-10"
+title = "A dark force that switches off by today still leaves a lensing scar"
+claim = "For every canonical scalar coupled to dark matter that reproduces DESI's best-fit expansion but whose coupling vanishes at redshift 0, the ratio of lensing amplitude to its standard value falls by at least 3% somewhere between redshift 0.3 and 1."
+why = "Present-day force tests can be dodged by a coupling that fades. This asks whether the past still gives it away, which decides if the dark force exit can ever be closed."
+first = "Treat the coupling history as a control. Fix H(z), integrate field, dark matter mass and linear growth, and minimise the largest lensing change by dynamic programming; confirm with a modified CLASS run."
+kill = "A coupling history that vanishes today, matches H(z) and keeps the lensing change below 1% at all redshifts from 0.2 to 2."
+closest = "2611.12792 estimates a few per cent lensing deficit for constant coupling; La Penna et al. 2601.05235. The fading-coupling minimum is not claimed there as far as the abstract shows."
+descendant = false
+helps = ["T16", "T18"]
+scores = [2, 4, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Well-posed optimal control problem, but the 3% threshold is a guess and the scope is one family of coupled models."]
+
+[[idea]]
+id = "T13-11"
+title = "Adding more fields cannot make a fake phantom crossing cheaper"
+claim = "The minimum dark force needed for a given apparent phantom crossing, known for one canonical scalar, is exactly the same for any number of scalars on any curved positive field space, with the coupling replaced by the length of the coupling vector. Field-space curvature never lowers it."
+why = "It would turn a one-field bound into a statement about essentially all light-scalar dark sectors, including string-inspired ones."
+first = "Dark matter mass change is the line integral of the coupling along the path; Cauchy-Schwarz bounds it by coupling length times distance, and expansion history fixes total kinetic energy. Write out the proof."
+kill = "A two-field example on a hyperbolic field space with the same H(z) and a smaller coupling vector, found by direct integration."
+closest = "arXiv 2611.12792 proves the one-field bound; its abstract does not mention several fields. Full text not checked."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [2, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["2611.12792 treats one field, no multifield mention found in its text; Cauchy-Schwarz extension short and probably right."]
+
+[[idea]]
+id = "T13-12"
+title = "Losing dark matter mass must puff up old haloes by the tenth power"
+claim = "If dark matter particles lose mass slowly, a self-gravitating halo keeps its orbital actions, so its size grows as m^-3 and its density falls as m^10. Any DESI crossing faked this way lowers the inner density of haloes assembled before redshift 3 by at least 20% by today, beyond the direct 1% per 1% mass loss."
+why = "It turns a tiny change in cosmic expansion into a large effect in dwarf galaxies, giving an independent test of dark matter and dark energy exchanging energy."
+first = "Prove the scaling from conserved actions, check it with a small N-body halo whose particle mass drifts by 5%, then apply the least mass loss after redshift 3 allowed by DESI's H(z)."
+kill = "N-body scaling differs from the tenth power by more than 1 in the exponent, or DESI-compatible histories exist with under 2% mass loss after redshift 3."
+closest = "Baldi's coupled dark energy simulations found less concentrated haloes; 2611.12792 gives the mass loss. The m^10 law and dwarf test are unsearched."
+descendant = false
+helps = ["T15", "T18", "T20"]
+scores = [2, 3, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Exponent follows for momentum-conserving mass drift; decays keeping velocity give a different power, and baryonic cores mimic the dwarf signal."]
+
+[[idea]]
+id = "T13-13"
+title = "Only dark matter is rich enough to pay for a fake phantom crossing"
+claim = "To mimic DESI's best-fit crossing without breaking the null energy condition, some conserved component must have given up at least 4% of the matter density. Neutrinos within laboratory mass limits, all radiation, and the baryons counted by nucleosynthesis and later censuses are each too small to supply it alone."
+why = "It pins the anomaly to dark matter, not just 'something', which tells model builders which sector must talk to dark energy."
+first = "From published w0-wa fits compute the least dust deficit that makes the remainder obey w >= -1. A rough run gave 4.4 to 8.4%. Compare with each component's density budget and its error."
+kill = "A best fit within DESI's 68% region that needs under 1% of the matter density, or a baryon census that still allows a 4% drop."
+closest = "2611.12792 gives 5 to 7% for scalar-coupled dark matter. Mass-varying neutrino papers discuss acceleration, not this budget. Unsearched as a reservoir test."
+descendant = false
+helps = ["T08", "T16"]
+scores = [1, 5, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Simple budget arithmetic from fitted w0-wa; 2611.12792 already gives 5 to 7% for dark matter."]
+
+[[idea]]
+id = "T13-14"
+title = "Quantum corrections make fermion dark matter an absurd source for DESI's crossing"
+claim = "If fermion dark matter loses at least 5% of its mass to fake the crossing, its one-loop vacuum energy shifts by more than the whole dark energy density unless the particle is lighter than about 12 meV. Packing limits in dwarf galaxies need about 100 eV or more, so the cancellation must hold to better than 1 part in 10^15."
+why = "It joins quantum field theory, dark matter and dark energy: a confirmed crossing would point to bosonic or symmetry-protected dark matter, or to modified gravity."
+first = "Evaluate the one-loop potential shift 4 m^4/(64 pi^2) times the logarithmic mass change along the least-coupling history, minimise over renormalisation choices of a quartic polynomial, and compare with rho_DE."
+kill = "A technically natural fermion model (for example with a shift or supersymmetric structure) whose residual shift stays below rho_DE at 100 eV."
+closest = "2508.19101 rules out one scalar dark matter coupling and allows fermions; D'Amico et al. (2016) on dark monodromies. The use of the DESI minimum is unsearched."
+descendant = false
+helps = ["T02", "T08", "T09", "T17"]
+scores = [2, 4, 2, 4, 2, 3, 2, 2]
+scorer_notes = ["Arithmetic is right but the argument repeats D'Amico et al. 2016 dark-loop tuning; fine tuning is not exclusion."]
+
+[[idea]]
+id = "T13-15"
+title = "A dark dimension's size cannot be both dark energy and the dark matter mass dial"
+claim = "In the simplest dark dimension, where one micron-sized extra dimension sets both the dark energy and the mass of its graviton dark matter, making its size roll gives a dark matter coupling of about 1.2, not the 0.05 fitted to DESI. The extra dark force would be about three times gravity."
+why = "It tests a leading string-motivated picture that joins dark matter and dark energy, using only the fixed kinetic term of the extra dimension."
+first = "Reduce five-dimensional gravity on a circle, normalise the size field, read off how graviton masses depend on it, and compare with the fitted value and with published dark force limits."
+kill = "A warped or localised version, still with masses tied to dark energy, whose computed coupling is below 0.1; or the authors' field turning out not to be the size at all."
+closest = "Bedroya, Obied, Vafa and Wu 2507.03090 fit c' near 0.05 and discuss the field range. Their explanation of the small value must be read first."
+descendant = false
+helps = ["T02", "T16", "T17"]
+scores = [3, 4, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Radion coupling 1.22 is textbook; Bedroya et al 2507.03090 already allow a field that leaves the diameter fixed, so the kill partly fires."]
+
+[[idea]]
+id = "T13-16"
+title = "Matter leaking one way into the vacuum always looks phantom and never crosses"
+claim = "If matter turns irreversibly into vacuum energy at any rate, the dark energy inferred by assuming conserved matter obeys 1 + w = -deficit/density, so it is phantom at every moment and can never rise above w = -1. This covers energy-losing unimodular gravity and black holes that act as vacuum energy."
+why = "Several proposals linking quantum gravity to dark energy share this one flaw. DESI's reported present-day w above -1 would rule out the pure version of all of them together."
+first = "Differentiate the effective density: rho_eff' = 3 times the matter deficit. Then fit the best non-negative leak rate to DESI DR2 distances with a CMB prior by convex optimisation."
+kill = "A one-way leak with a constant-density product that gives w > -1 at some redshift, or a leak model fitting DESI within 1 unit of chi-squared of w0-wa."
+closest = "Ahlen et al. on cosmologically coupled black holes and DESI; unimodular diffusion papers by Perez, Sudarsky and others. The joint no-crossing lemma is unsearched."
+descendant = false
+helps = ["T04", "T05", "T12", "T17"]
+scores = [2, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Lemma holds only if matter is anchored early; anchoring today flips the sign. Das-Corasaniti-Khoury already covers the interacting phantom effect."]
+
+[[idea]]
+id = "T13-17"
+title = "Decaying dark matter always imitates phantom dark energy, never the DESI shape"
+claim = "For dark matter decaying into dark radiation at any constant rate alongside a cosmological constant, an observer assuming conserved matter infers w < -1 at all times after matter creation. It never crosses the line, because the average redshift loss of the decay products always stays below three quarters."
+why = "A clean theorem that removes a popular dark matter explanation of evolving dark energy, leaving exchange with a rolling field as the main one."
+first = "Show (4/3) radiation < deficit: the ratio is an average of a(t')/a(t), at most 2/3 in the radiation era and falling after. Write the inequality for any expansion growing at least as fast as t^(1/2)."
+kill = "A constant decay rate and standard expansion giving 1 + w > 0 at any redshift below 1000 in direct integration."
+closest = "Many fits of decaying dark matter to CMB and BAO data exist. The sign theorem was not seen but no dedicated search was done."
+descendant = false
+helps = ["T08", "T14", "T18"]
+scores = [1, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Average redshift factor is at most 2/3, below 3/4, so theorem is a few lines; depends on early-time matter normalisation."]
+
+[[idea]]
+id = "T13-18"
+title = "One dark fluid cannot do both jobs if DESI's crossing is real"
+claim = "No single dark fluid whose pressure depends only on its density can reproduce DESI's best-fit expansion. The total dark pressure rises while density falls during the crossing, so the squared sound speed is negative and structure blows up on galaxy scales within a fraction of a Hubble time."
+why = "It rules out a whole family that merges dark matter and dark energy into one substance, without choosing a formula for the fluid."
+first = "Compute dp/d(rho) along each published w0-wa history from the total dark sector, find where its sign turns negative, and integrate the growth of a 1 Mpc mode there."
+kill = "A DESI-compatible history in the 95% region with dp/d(rho) between 0 and the clustering limit of about 1e-5 at every redshift below 3."
+closest = "Sandvik et al. (2004) on the end of unified dark matter, for Chaplygin gas. The arbitrary-function version with DESI is unsearched."
+descendant = false
+helps = ["T10", "T14", "T17"]
+scores = [2, 5, 4, 4, 2, 2, 2, 2]
+scorer_notes = ["Nearly immediate from sign of dp/drho; unified dark fluid sound-speed trouble known since Sandvik 2004."]
+
+[[idea]]
+id = "T13-22"
+title = "The standard software shortcut for phantom crossing is safe to half a chi-squared unit"
+claim = "Replacing the usual shortcut for crossing w = -1 in CAMB and CLASS (the PPF recipe) with exact stable two-field and braided-gravity models of the same expansion history shifts the total Planck chi-squared by under 0.5 at DESI's best fit, provided the extra fields' sound speed is at least 0.1."
+why = "A building block. Published evidence for evolving dark energy leans on this recipe, so its error should be known, with the exact range where it fails."
+first = "Compute large-angle temperature spectra for one history three ways: PPF, two decoupled fluids tuned to it, and a braided model in hi_class. Difference them, then rescore with a public low-multipole likelihood."
+kill = "A stable exact model with sound speed above 0.1 and the same expansion shifting chi-squared by over 2."
+closest = "Fang, Hu and Lewis (2008) introduced the recipe and tested it on some models. A DESI-era audit with braided models is unsearched."
+descendant = false
+helps = ["T14", "T18"]
+scores = [1, 4, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Practical software audit; the recipe was validated at release, and the clause 'same history' is achievable in hi_class."]
+
+[[idea]]
+id = "T13-23"
+title = "The best healthy dark energy of any shape barely beats a cosmological constant"
+claim = "Among all dark energy densities that never increase with time (any function at all, no formula assumed), the best fit to DESI DR2 distances plus a compressed Planck prior improves on flat standard cosmology by less than 2 units of chi-squared, with a certified global optimum."
+why = "It would show the DESI signal is wholly a signal of energy condition violation or matter exchange, so ordinary rolling fields gain nothing from it."
+first = "Discretise the density as a non-increasing step function, note distances are convex in it, and bound the chi-squared by branch and bound with interval arithmetic. Plant a known quintessence signal first."
+kill = "One explicit non-increasing density with an improvement above 2 on the same data."
+closest = "DESI's non-parametric papers and Gaussian process reconstructions sample such histories; none seen gives a certified optimum over the full class."
+descendant = false
+helps = ["T02", "T14", "T18"]
+scores = [2, 4, 4, 4, 3, 4, 4, 3]
+scorer_notes = ["Decisive convex-type fit. DESI quintessence fits already show little gain; the certificate over all non-increasing densities is new, but the threshold of 2 is delicate."]
+
+[[idea]]
+id = "T13-24"
+title = "How small a mistake in one DESI distance would erase the phantom signal?"
+claim = "The smallest shift of DESI DR2's distance measurements, in units of their own errors, that makes a never-increasing dark energy density fit as well as free w0-wa is confined to two redshift bins and totals under 2.5 standard deviations."
+why = "It says plainly what the case for new gravity rests on, and which measurement DESI's next release needs to repeat."
+first = "Solve for the minimum-norm data shift that closes the chi-squared gap, using the published covariance and a CMB prior, and then the sparsest such shift by checking every pair of bins."
+kill = "The minimum shift exceeds 3.5 sigma or needs four or more redshift bins."
+closest = "DESI's own robustness tests drop bins one at a time. The minimum-norm version is unsearched."
+descendant = false
+helps = ["T14", "T18"]
+scores = [1, 5, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Likely false: minimum shift norm is about root of the 12.5 chi-squared gap, near 3.5 sigma. Bin-removal studies exist (2504.04417)."]
+
+[[idea]]
+id = "T13-25"
+title = "Any healthy dark energy slows the growth of structure compared with a constant"
+claim = "In flat general relativity with today's matter density fixed, every smooth dark energy with w(z) >= -1, however it varies, gives total linear growth since recombination no larger than a cosmological constant does. Dark energy that only ever has w <= -1 gives no less."
+why = "A building block: a proved sign lets growth data test the energy condition directly, without a parametrised history."
+first = "Turn the growth equation into a first-order (Riccati) equation in scale factor, compare solutions using the ordering of matter fractions, and test the conjectured sign on 10^5 random step histories."
+kill = "One w(z) >= -1 history, found numerically and confirmed at high precision, with more total growth than the constant."
+closest = "Growth index expansions by Linder and by Wang and Steinhardt give this for constant w. A proof for arbitrary histories is unsearched."
+descendant = false
+helps = ["T06", "T14", "T18"]
+scores = [1, 5, 4, 5, 3, 3, 2, 3]
+scorer_notes = ["True by one-line comparison: growth system has positive coefficients decreasing in expansion rate. Only constant-w statements found in search."]
+
+[[idea]]
+id = "T13-26"
+title = "Lumpy dust that never recollapses cannot make the universe seem to accelerate"
+claim = "For irrotational dust patches with a common age, none of which has begun to collapse and which exchange no matter, the volume-averaged expansion never accelerates, whatever the mix of densities. Apparent acceleration from averaging therefore needs a share of space in collapsing regions, and the least share can be computed."
+why = "It draws a sharp line under the idea that ordinary gravity plus structure mimics dark energy, so new physics isn't needed."
+first = "With h = Ht and q-term g(h) for open dust, show the mean of g plus twice the variance of h is at most 0. A linear program over all mixtures gave a maximum of zero. Turn it into a concavity proof."
+kill = "Any mixture of open or flat dust patches with positive averaged acceleration, or a flaw in the concavity step."
+closest = "Buchert's averaging equations; Rasanen (2006) showed collapsing regions matter. A theorem with this exact boundary is unsearched."
+descendant = false
+helps = ["T06", "T14", "T18"]
+scores = [1, 5, 5, 5, 3, 2, 2, 2]
+scorer_notes = ["Two-line inequality on open-dust mixtures, checked true for the simplest one. Rasanen 2006 gives the heuristic; stays inside a toy average of patches."]
+
+[[idea]]
+id = "T13-27"
+title = "No lumpy universe obeying the energy condition can fake a phantom crossing"
+claim = "In any spacetime, with no symmetry assumed, where gravity is Einstein's, total energy obeys the null energy condition and cold matter is conserved, the light-focusing equation forbids the pair of transverse and radial distances that DESI's best fit describes, along every line of sight carrying the average matter density."
+why = "It would lift the DESI question out of model fitting: a confirmed crossing would mean Einstein gravity, matter conservation or the energy condition fails."
+first = "Lemma one: rewrite the focusing equation using only transverse distance and radial expansion rate versus redshift, and check whether shear and redshift distortions can enter with the helpful sign."
+kill = "An explicit inhomogeneous dust-plus-constant solution (Lemaitre-Tolman or Szekeres) reproducing the crossing distances for a typical line of sight."
+closest = "Focusing and distance theorems by Weinberg, Ellis, Rasanen and others; FLRW consistency tests by Clarkson et al. This inequality is unsearched."
+descendant = false
+helps = ["T06", "T14", "T17"]
+scores = [3, 3, 4, 4, 3, 4, 3, 2]
+scorer_notes = ["Focusing argument looks provable; Caldwell-Linder 2511.07526 shows matter-density misestimate fakes crossing, so the average-density assumption carries the weight."]
+
+[[idea]]
+id = "T13-28"
+title = "Pure momentum exchange cannot suppress structure below a fixed floor"
+claim = "If dark matter and dark energy exchange momentum but no energy, on a background with w >= -1 inside DESI's 95% region, no coupling strength or velocity dependence can lower today's clustering amplitude by more than 8%. The limit is set by the kinetic energy of the dark energy alone."
+why = "It limits the quietest kind of dark sector interaction, one that hides from expansion data and local force tests."
+first = "In the strong-drag limit dark matter gains inertia proportional to the field's kinetic energy. Solve the growth equation there, maximise suppression over coupling histories by optimal control, and compare with published runs."
+kill = "A coupling on an allowed background giving over 8% suppression with stable perturbations."
+closest = "Farhan 2603.07879 reports saturation in one model; Cruickshank et al. 2512.11639; Pookkillath and Tsujikawa 2607.26447. The class-wide limit is unsearched."
+descendant = false
+helps = ["T14", "T18"]
+scores = [2, 3, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Strong-drag growth optimisation is tractable, but 8% figure depends on background priors and stable-perturbation choices."]
+
+[[idea]]
+id = "T13-29"
+title = "A dark force can copy modified gravity's lensing and growth, but baryons give it away"
+claim = "For any quasi-static luminal Horndeski history there is a standard-gravity model with a force acting only on dark matter that has identical total matter growth and lensing at first order. The two must differ in the baryon to dark matter density ratio, by at least one tenth of the fractional change in growth strength."
+why = "Surveys hope to detect changed gravity. This says exactly which extra measurement separates a new law of gravity from a new force in the dark sector."
+first = "Write two-fluid growth equations, solve for the dark-only force that matches total growth, then minimise the leftover relative density between baryons and dark matter over all allowed histories."
+kill = "An exact impostor whose baryon to dark matter ratio also matches to better than 1% of the growth change."
+closest = "Bonvin, Castello, Grimm and co-workers on separating dark forces from modified gravity using gravitational redshift. The baryon-ratio minimum is unsearched."
+descendant = false
+helps = ["T16", "T17", "T18"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Dark force and modified gravity degeneracy is known (Bonvin and co-workers); the baryon-ratio floor is new but its one-tenth constant is arbitrary."]
+
+[[idea]]
+id = "T13-30"
+title = "A dark force from any hidden sector must fade with distance relative to gravity"
+claim = "Any linear scalar force between static dark matter lumps, produced by any unitary Lorentz-invariant hidden sector (particles, strongly coupled fields or extra dimensions), has a strength relative to gravity that never increases with distance. In Fourier space mu(k) - 1 is a positive sum of k^2/(k^2 + s)."
+why = "One measured rise of the force with distance would rule out every hidden sector of this kind at once, whatever its contents."
+first = "Use the positive spectral representation of the two-point function to write the potential as a positive sum of Yukawas, and differentiate. Then state exactly how the expanding background weakens the proof."
+kill = "A unitary linear hidden sector with positive spectral density whose static force ratio rises over some range of distances."
+closest = "Spectral representations are textbook, as are extra-dimension examples. The stated cosmological test on mu(k) is unsearched."
+descendant = false
+helps = ["T01", "T03", "T09", "T16"]
+scores = [2, 5, 3, 4, 2, 3, 2, 3]
+scorer_notes = ["Textbook positive spectral sum; monotonic mu(k) follows at once. Expanding background weakens it, and known fifth-force models already show it."]
+
+[[idea]]
+id = "T13-31"
+title = "Forces that fall slower than the inverse square carry signals faster than light"
+claim = "In any theory with a single scalar and action P(X), a static spherical field whose force falls as 1/r^n has radial signals with speed squared exactly 2/n. Every force of this kind that falls more slowly than gravity, including the 1/r force used to replace dark matter, is therefore superluminal."
+why = "It turns separate complaints about particular models into one formula, linking galaxy phenomenology to causality."
+first = "Gauss's law gives P_X proportional to r^(n-2); the radial sound speed is 1 + dlnP_X/dln(phi'). Prove it in three lines and check against the known MOND scalar and a K-mouflage profile."
+kill = "A P(X) solution with n < 2 and radial speed at or below light speed, or the general formula turning up in Bruneton and Esposito-Farese."
+closest = "Bruneton and Esposito-Farese (2007) found superluminal MOND scalars. The general 2/n statement may be there or in k-essence papers; check first."
+descendant = false
+helps = ["T01", "T17", "T18"]
+scores = [1, 5, 4, 5, 2, 3, 1, 1]
+scorer_notes = ["Three-line derivation is right, but nearly immediate from known k-essence speeds; Bruneton and Esposito-Farese found the 1/r case."]
+
+[[idea]]
+id = "T13-32"
+title = "Causality lets kinetic screening work only if the theory fails at galaxy-sized scales or larger"
+claim = "Hiding a gravity-strength force by a (gradient)^4 term needs the sign that scattering bounds forbid, apart from a small gravitational allowance. Using that allowance, screening at acceleration g requires new physics at wavelengths longer than about c^2/g: 500 parsecs at Earth's orbit, beyond the Hubble radius in galaxy outskirts."
+why = "It would show a whole way of hiding light scalars, common in unified and dark energy models, conflicts with causality in gravity."
+first = "Take the published gravitational bound on the coefficient, about -1/(Mpl^2 M^2) with its logarithm, insert the field gradient beta g Mpl, and solve for the cutoff M. State the graviton pole assumption."
+kill = "A screening profile led by higher powers with a zero quartic coefficient that passes every known bound with a cutoff shorter than 1 km."
+closest = "Positivity papers on flat-space P(X); gravity-corrected bounds by Caron-Huot et al. and Tokuda et al. The c^2/g scale was not found in one search."
+descendant = false
+helps = ["T01", "T09", "T16", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["One-line estimate holds, but 2107.00010 already shows the quartic sign conflict and odd-power models that screen while passing bounds."]
+
+[[idea]]
+id = "T13-33"
+title = "No causal scalar field can replace dark matter around galaxies"
+claim = "No local, Lorentz-invariant theory of one scalar plus general relativity, with a stable vacuum and signals never faster than light on static backgrounds, can give a point mass an outer force that falls more slowly than the inverse square over more than a factor of 10 in distance."
+why = "It would mean flat rotation curves need real extra matter or broken Lorentz symmetry, separating two very different routes to unifying gravity with the dark sector."
+first = "Lemma one: extend the 2/n speed formula from P(X) to include cubic Galileon terms, and see whether braiding can bring the radial speed down to light speed while the force still falls slowly."
+kill = "One P(X) plus G(X) box-phi action with a stable vacuum, hyperbolic subluminal perturbations and force index below 2 over a decade in radius."
+closest = "Bruneton and Esposito-Farese (2007) for MOND-like fields; Nicolis, Rattazzi and Trincherini (2009) for Galileons. A joint theorem was not searched for."
+descendant = false
+helps = ["T01", "T06", "T17"]
+scores = [3, 2, 3, 3, 3, 4, 4, 2]
+scorer_notes = ["Class is too wide: scalar clouds with their own stress energy may evade it. MOND-like P(X) superluminality is known from Bruneton and Esposito-Farese."]
+
+[[idea]]
+id = "T13-34"
+title = "Ordinary matter alone, through any healthy linear response, cannot replace dark matter"
+claim = "No modification of gravity in which the lensing field responds linearly to baryons, through a kernel with a positive spectral decomposition and no initial conditions of its own, can turn the strongly rippled baryon pattern of the early universe into the nearly smooth one seen by galaxy surveys."
+why = "It would say, independent of any model, that dark matter is a thing with its own state, not a change in gravity's law. That's a basic fact any unified theory must include."
+first = "Lemma one: for static kernels, positive sums of k^2/(k^2+s) are monotone, so they can't cancel baryon ripples. Test the amplitude with CAMB baryon-only spectra. Then allow retarded memory."
+kill = "A positive kernel with time memory that reduces the ripples to the observed 5 to 10% level without adding a dust-like field."
+closest = "Pardo and Spergel 2007.00555 derived the needed kernel; Deffayet and Woodard show a nonlocal model that works. The positivity obstruction was not found."
+descendant = false
+helps = ["T01", "T04", "T09", "T17"]
+scores = [3, 3, 3, 3, 3, 4, 3, 2]
+scorer_notes = ["Static lemma is easy; retarded memory kernels are the real case and may evade it, as Deffayet-Woodard models suggest."]
+
+[[idea]]
+id = "T13-35"
+title = "A chameleon felt only by dark matter is too short-ranged to shape the cosmos"
+claim = "If a self-screening scalar couples only to dark matter and meets the galaxy warp limit through thin-shell screening of ordinary haloes, its range at average cosmic density is below 3 Mpc. It then changes linear growth at wavenumber 0.1 h/Mpc by under 1%."
+why = "The classic chameleon no-go assumed coupling to ordinary matter. This closes, or opens, the dark-only loophole that DESI-era models rely on."
+first = "Redo the thin-shell argument with the dark matter potential of a 10^12 solar mass halo, take the largest range allowed by the warp force limit, and compute linear growth."
+kill = "A runaway potential with a range above 10 Mpc that still screens haloes hosting the warp sample to below 0.17%."
+closest = "Wang, Hui and Khoury 1208.4612 (no-go for matter-coupled fields); Desmond and Ferreira for warps. The dark-only version is unsearched."
+descendant = true
+helps = ["T16", "T17", "T19"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Quick extension of Wang-Hui-Khoury to dark-only coupling; probably true, but self-screening details and runaway shapes leave wriggle room."]
+
+[[idea]]
+id = "T13-36"
+title = "No MOND formula of any shape satisfies both Cassini and galaxy rotation curves"
+claim = "In the quasi-linear version of MOND, for every monotone interpolating function, not just the usual families, the least Solar System quadrupole compatible with the observed rotation curve relation (within its quoted systematic error) exceeds Cassini's 95% limit."
+why = "MOND's appeal is a universal law tied to a cosmic acceleration scale. A function-free exclusion would stop the endless swapping of formulas."
+first = "The quadrupole is linear in the interpolating function for a given Galactic field, so minimise it by linear programming under rotation curve bands from SPARC. Read an exclusion certificate from the dual solution."
+kill = "A monotone function inside the bands with quadrupole under the Cassini limit for a Galactic field between 1.6 and 2.4 x 10^-10 m/s^2."
+closest = "Desmond, Hees and Famaey (2024) found the tension for specific families; Hees et al. (2014) for Cassini. A linear programming certificate is unsearched."
+descendant = false
+helps = ["T16", "T18"]
+scores = [2, 4, 4, 4, 3, 4, 3, 2]
+scorer_notes = ["Linear programme is right; Desmond-Hees-Famaey 2401.04796 used families only. Very sharp transitions may evade; galactic systematics matter.", "Quadrupole is linear in the function, so a linear programme is right. Tension is already strong: 2401.04796 and Park et al. 2602.17884 (3 to 15 sigma). New part is function-free; rotation-curve systematics matter.", "2401.04796 and 2602.17884 use parametric families; linear programme over all monotone functions is a real advance. Answer hinges on rotation-curve systematics, since MIGHTEE data relax the tension (2612.15663)."]
+
+[[idea]]
+id = "T13-37"
+title = "One mass scale cannot fix clusters and leave galaxy lensing alone in relativistic MOND"
+claim = "In Aether-Scalar-Tensor theory, no single value of its scalar mass parameter supplies at least half the missing mass inside 1 Mpc of X-ray clusters and also keeps weak lensing around isolated galaxies within the published 95% band out to 1 Mpc."
+why = "This theory is the best-developed gravity-only rival to dark matter that fits the microwave background, so a clean failure or success matters."
+first = "Solve the static spherical equations for a galaxy and a cluster with the same parameters, scan mass parameter and boundary value of the clock field, and compare with the published lensing points."
+kill = "A parameter value that passes both, with the boundary field set by a stated environment rule, not tuned object by object."
+closest = "Durakovic and Skordis 2312.00889 (clusters); Mistele, McGaugh and Hossenfelder 2301.03499 (galaxy lensing). A joint scan was not found."
+descendant = false
+helps = ["T04", "T17"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Useful joint scan of cluster and lensing data in AeST; boundary-field freedom and data modelling leave rescue room."]
+
+[[idea]]
+id = "T13-38"
+title = "The field that replaces dark matter in khronon gravity breaks down when galaxies form"
+claim = "In the relativistic khronon theory that fits both the microwave background and MOND, spherical collapse of a galaxy-sized overdensity drives the khronon's gradient to infinity in finite time, before the region virialises. The theory then needs new physics exactly where galaxies form."
+why = "Dark matter particles can pass through one another; a single field cannot. This tests whether a field can do that job at all."
+first = "Derive the spherically symmetric equations from the published action and evolve a cold overdensity with a 1D finite-volume code, doubling resolution to separate real blow-up from grid error."
+kill = "Smooth evolution through virialisation with converged gradients, thanks to the spatial-gradient term in the action."
+closest = "Blanchet and Skordis 2404.06584; caustics in mimetic matter by Babichev and Ramazanov. A search for khronon caustics found nothing."
+descendant = false
+helps = ["T04", "T06", "T17"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Search found no khronon collapse work; k-essence caustics are well known. Gradient terms matter and 1D code is feasible."]
+
+[[idea]]
+id = "T13-39"
+title = "The covariant version of emergent gravity hides a ghost"
+claim = "The published covariant Lagrangian for Verlinde's emergent gravity, a vector whose symmetrised gradient enters to the three-halves power, has at least one negative-energy mode around its de Sitter solution for every sign and value of its mass term."
+why = "Emergent gravity claims dark matter effects follow from quantum information in spacetime. Its only concrete field theory should at least be stable."
+first = "Expand the action to second order around the background vector, split into scalar, vector and tensor parts, integrate out constraints symbolically and read the signs of the kinetic matrix."
+kill = "A parameter range in which all propagating modes have positive kinetic and gradient terms at high momentum."
+closest = "Hossenfelder (2017) gave the covariant form; Dai and Stojkovic (2017) criticised the original derivation. A full mode count is unsearched."
+descendant = false
+helps = ["T03", "T04", "T17"]
+scores = [2, 4, 4, 4, 2, 2, 3, 1]
+scorer_notes = ["Dai-Stojkovic 1706.07854 already found the corrected de Sitter solution unstable; a ghost count adds little to a sidelined model."]
+
+[[idea]]
+id = "T13-40"
+title = "If galaxies' acceleration scale comes from the cosmic horizon, old galaxies say otherwise"
+claim = "An acceleration scale proportional to the Hubble rate H(z), as emergent and horizon-based gravity suggest, is disfavoured by at least 10 units of chi-squared against a constant scale, using published rotation curves and lens galaxies between redshift 0.5 and 2.5 with free gas masses."
+why = "The match between galaxy accelerations and the cosmic expansion rate is the main hint that dark matter effects come from quantum gravity at the horizon."
+first = "Fix the sample, gas-fraction prior and pressure-support formula in writing before fitting. Fit the baryonic mass to speed relation with speed scaling as E(z)^(1/4) or constant, and recover both laws from mock galaxies first."
+kill = "The two laws differ by under 10 units of chi-squared once gas mass and pressure support are marginalised, the H(z) version wins, or the ranking flips between two standard pressure-support formulas."
+closest = "Milgrom 1703.06110 used six discs to exclude a scale about four times larger at redshift 2, not the factor of three from H(z). Newer evolving-scale fits exist and must be read first. No joint test seen."
+descendant = false
+helps = ["T03", "T04", "T12"]
+scores = [2, 4, 3, 2, 1, 3, 3, 1]
+scorer_notes = ["arXiv:2609.38796 already runs this test: constant scale excluded at 5.3 sigma, H(z) tracking preferred. Claim's ranking is contradicted."]
+settled = true
+
+[[idea]]
+id = "T13-41"
+title = "Conformal gravity's fixed expansion history fails DESI outright"
+claim = "The one-parameter expansion law of Mannheim's conformal gravity, a renormalisable rival to Einstein's theory, fits DESI DR2 distances at least 20 units of chi-squared worse than flat standard cosmology, even with the sound horizon left completely free."
+why = "Few quantum-friendly replacements for general relativity predict anything this rigid about cosmology. Passing or failing here is informative either way."
+first = "Code the published H(z) with open curvature, compute the 13 DESI distances with their covariance, and minimise over its deceleration parameter and one overall scale."
+kill = "A minimum within 6 units of the standard fit."
+closest = "Mannheim's papers fit supernova data well; earlier groups tested it with older expansion rate data. A DESI DR2 test is unsearched."
+descendant = false
+helps = ["T04", "T17"]
+scores = [3, 5, 4, 3, 3, 3, 3, 1]
+scorer_notes = ["Easy fit with public data. Already disfavoured: 1711.10369 finds delta chi-squared 48 against it from quasars and bursts. No DESI DR2 test found."]
+
+[[idea]]
+id = "T13-42"
+title = "Hidden companions can imitate every wide-binary gravity anomaly seen so far"
+claim = "There is a distribution of unseen third stars, with a total hidden fraction under 50% and periods consistent with nearby star surveys, that reproduces under Newtonian gravity the full sky-projected velocity distribution claimed as a MOND signal at separations of 2,000 to 30,000 AU."
+why = "Wide binaries are billed as the cleanest test of gravity without dark matter. This finds what evidence can and cannot count."
+first = "Simulate Newtonian triples on a grid of mass ratio, period and eccentricity, then solve a linear feasibility problem for non-negative weights matching the published binned velocities. Plant a true MOND sample first."
+kill = "The linear program is infeasible with margin, giving a certificate that no such population works; or feasible weights clash with radial velocity limits."
+closest = "Cookson et al. 2602.24035 (null result); 2607.14450 (claims confirmation); Saad and Ting 2603.11015. An all-populations feasibility test was not seen."
+descendant = false
+helps = ["T16", "T18"]
+scores = [2, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Linear feasibility test is decisive with certificate, but binned published data and observational selection must be modelled; triples impostor widely discussed."]
+
+[[idea]]
+id = "T13-43"
+title = "Rotated microwave light is too much for a minimal grand unified dark energy axion"
+claim = "If one axion-like field is both DESI's thawing dark energy and the cause of the reported rotation of microwave polarisation by about 0.3 degrees, its photon anomaly coefficient must exceed 8/3, the minimal grand unified value, for every cosine potential and starting angle allowed by the data."
+why = "It links dark energy to the unification of forces: the same number that fixes axion couplings in grand unified theories sets the size of the rotation."
+first = "Rotation is coefficient times alpha times angle travelled over 4 pi, so 0.3 degrees needs a product near 9. Integrate the field over all DESI-allowed histories and take the largest angle travelled since recombination."
+kill = "An allowed history with coefficient at or below 8/3, or the measured rotation falling below 0.15 degrees once instrument angles are recalibrated."
+closest = "Agrawal, Nee and Reig (2022) on axion couplings in grand unified theories; Minami and Komatsu (2020). The combination with DESI thawing is unsearched."
+descendant = false
+helps = ["T07", "T02", "T14", "T16"]
+scores = [2, 4, 3, 3, 2, 2, 3, 1]
+scorer_notes = ["2504.17638 already fits one axion to DESI plus birefringence; Agrawal-Nee-Reig already forbid light photon-coupled axions in simple groups."]
+
+[[idea]]
+id = "T13-44"
+title = "The million-solar-mass lens object has a shape no settled round halo can have"
+claim = "The best-fitting models of the dark object in JVAS B1938+666 that pair a central point mass with a sharp-edged extended part include shapes whose 3D density rises outwards. No spherical halo of collisionless particles with isotropic orbits can have such a shape, and the best legal one fits measurably worse."
+why = "A building block. It tells dark matter theorists which published fits are physically possible before they tune a particle model to them."
+first = "Deproject each published parametric profile, apply Eddington's formula for the particle energy distribution, and look for negative values. Repeat with interval bounds over the quoted parameter errors."
+kill = "All the favoured published profiles have non-negative energy distributions within their one sigma parameter ranges."
+closest = "Powell et al. 2510.07382 and the Vegetti et al. companion paper; Zhang and Yu 2606.12909. A distribution function check was not found; exact profiles must be read."
+descendant = false
+helps = ["T15", "T18"]
+scores = [1, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Eddington inversion of published profiles is quick, but rising-density fits are plainly unphysical for isotropic orbits; anisotropy or baryons escape."]
+
+[[idea]]
+id = "T13-45"
+title = "One compact lens object sets a dark matter mass limit that ignores how haloes form"
+claim = "Because collisionless flow can never raise the peak phase-space density, the mass inside about 100 parsecs of the B1938+666 object requires a thermal-relic fermion to weigh at least 1 keV. The limit holds for any formation history, tidal stripping or environment."
+why = "Usual warm dark matter limits need simulations of structure formation. This gives one that depends only on phase-space conservation and one mass measurement."
+first = "Lower-bound the peak phase-space density needed to hold the measured projected mass, minimising over all spherical equilibria by linear programming, and compare with the relic Fermi-Dirac maximum."
+kill = "The minimum over equilibria falls below 0.3 keV, or the object's mass-within-radius error spans a factor of 10."
+closest = "Tremaine and Gunn (1979); Boyarsky et al. (2009) and Alvey et al. 2010.03572 for dwarf galaxies. Use on lensing perturbers is unsearched."
+descendant = false
+helps = ["T08", "T18"]
+scores = [1, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Clean linear programme, but mass within one projected radius is weak; crude phase-space estimate is near 1 keV, so claim sits on a knife edge."]
+
+[[idea]]
+id = "T13-47"
+title = "Two kinds of dark matter scattering with the same 'effective' strength collapse at different times"
+claim = "The widely used rule that one velocity-averaged cross-section fixes when a self-interacting halo core collapses fails by over 30% for some elastic cross-sections consistent with published dwarf and cluster fits, when tested in the standard conducting-fluid model."
+why = "A building block. Mappings from particle models to lensing and dwarf data all use this rule, so its failure range matters."
+first = "Write a 1D conducting-fluid halo code, reproduce the published collapse time for constant scattering, then compare steep, Rutherford-like and resonant scattering tuned to equal effective strength."
+kill = "All tested velocity dependences within published fits agree on collapse time to better than 15%."
+closest = "Yang and Yu (2022) and Outmezguine et al. (2023) propose near-universal evolution and test some cases. A targeted worst-case search was not seen."
+descendant = false
+helps = ["T10", "T18"]
+scores = [1, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Standard fluid code; velocity-dependent departures from universality already partly tested by Yang-Yu and Outmezguine et al."]
+
+[[idea]]
+id = "T13-48"
+title = "There is a fastest possible dark matter core collapse, and it limits early black hole seeds"
+claim = "In the conducting-fluid model, no elastic dark matter scattering, of any strength or velocity dependence, can collapse a halo of standard profile in under a fixed multiple of its central orbital time. Collapse by redshift 8 then needs a halo concentration at least three times the average for its mass."
+why = "It tests, for all cross-sections at once, the idea that dark matter's own forces made the first massive black holes."
+first = "Heat conduction peaks between the thin and dense scattering limits. Maximise conductivity at each point and time, evolve with that upper envelope, and read off a collapse time that no real scattering law beats."
+kill = "A cross-section in the same fluid code that collapses faster than the envelope solution, or a minimum so short that average haloes collapse by redshift 8."
+closest = "Balberg, Shapiro and Inagaki (2002); Feng, Yu and Zhong (2021) on black hole seeds. An upper-envelope bound over all scattering laws is unsearched."
+descendant = false
+helps = ["T10", "T14", "T15"]
+scores = [1, 3, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["Envelope over conductivities needn't bound nonlinear collapse time rigorously; conclusion rests on the fluid model's calibrations."]
+
+[[idea]]
+id = "T13-49"
+title = "Gravity as the weakest force nearly closes the window for charged dark matter"
+claim = "If dark matter is a neutral mix of particles carrying a new long-range charge at or above the weak gravity floor (charge force at least equal to gravity), plasma instabilities in merging clusters stop the two haloes passing through each other once charge exceeds 10 times that floor. Only one decade in charge remains."
+why = "A quantum gravity principle sets the floor and colliding clusters set the ceiling. If they met, long-range dark charge carried by dark matter would be excluded."
+first = "Lemma one: solve the linear dispersion relation for two warm counter-streaming neutral dark plasmas at Bullet Cluster density and speed, and count growth times during one crossing versus charge."
+kill = "Fewer than 10 growth times at 10 times the floor for all wave directions, or saturation at field levels too weak to slow the haloes."
+closest = "Ackerman et al. (2009), Heikinheimo et al. (2015) and Lasenby (2020) on dark plasma instabilities. Framing against the weak gravity floor is unsearched."
+descendant = false
+helps = ["T02", "T08", "T10", "T17"]
+scores = [3, 4, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Quick growth-rate estimate, but slowing the haloes needs nonlinear simulation; Lasenby 2020 already covers near-gravitational-strength charges."]

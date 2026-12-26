@@ -1,0 +1,563 @@
+# T18 Certified computation, conjecture breaking and impostor tests. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T18-01"
+status = "active"
+title = "Can any three-point measurement prove something is quantum?"
+claim = "For any finite set of observables, all symmetrised correlators up to third order, plus every causal response function up to second order, can be reproduced by a causal classical system driven by noise. So no two- or three-point test, even one using the thermal (KMS) relations, can certify a quantum field, a graviton or a horizon."
+why = "Would sort many proposed quantum gravity signatures in one stroke: those below fourth order can't distinguish quantum from classical randomness."
+first = "Without responses it follows because a non-negative cubic polynomial is really quadratic. Add responses in discrete time with two time steps and one drive, and build the adapted classical process explicitly."
+kill = "A consistent quantum three-point data set, with its response functions, for which an exact linear programme shows that no causal classical process exists at two or three time steps."
+closest = "Bednorz and Belzig, 'Fourth moments reveal the negativity of the Wigner function', covers moments without response functions. The version with causal response is unsearched."
+descendant = false
+helps = ["T03", "T05", "T12", "T14", "T16"]
+scores = [3, 4, 4, 4, 3, 4, 4, 4]
+scorer_notes = ["Bednorz-Belzig covers third moments without responses. Adding causal responses looks new, provable in small discrete cases, and sorts many quantum signature proposals.", "Moment part is published: Bednorz et al. 1308.4239 show up to third order is classically reproducible. Adding causal response is new and probably true. Dichotomic tests such as Leggett-Garg fall outside it.", "Closest 1308.4239 already shows third-order correlators generally can't violate classical bounds. Adding causal responses is the new part and looks provable. KMS and state-dependent contextuality need care."]
+
+[[idea]]
+id = "T18-02"
+title = "One dull noise model against thirty claimed quantum gravity signatures"
+claim = "At least 15 of 30 published signatures of quantum gravity, horizons or holography depend only on Gaussian data (two-point functions and linear response). A single programme can therefore output, for each one, a classical noisy linear system that passes the published criterion."
+why = "Shows which signatures are worth measuring. A signature that dull noise passes can't tell us how gravity and quantum matter fit together."
+first = "Fix the 30 papers in advance from five subject areas. Write each criterion as a function of correlators, then build the classical covariance and response with matrix positivity checks."
+kill = "Fewer than 15 criteria are Gaussian-only, or the constructed classical model fails the paper's own stated threshold in enough cases to bring the count below 15."
+closest = "Our G04B did this for our own G03 check. Hall and Reginatto (1707.07974) argue it for two gravity witnesses. A cross-field battery is unsearched."
+descendant = false
+helps = ["T03", "T05", "T12", "T14", "T16"]
+scores = [2, 3, 3, 3, 3, 3, 2, 3]
+scorer_notes = ["Worthwhile survey, but sorting 30 papers rests on judgement and 15 is an arbitrary threshold."]
+
+[[idea]]
+id = "T18-03"
+title = "Four-point data that look classical to the standard test but aren't"
+claim = "There is an explicit two-mode quantum state for which the symmetrised moments of x1, p1 and x2 up to fourth order strictly pass the usual moment-matrix positivity test, yet no classical probability distribution has them. With only two observables, such as x and p of one mode, this can never happen."
+why = "A building block for witnesses. It would show that the standard semidefinite 'could this be classical?' check gives false reassurance from three observables on."
+first = "Take non-negative quartics in three variables that aren't sums of squares. Minimise their Weyl-ordered expectation by semidefinite programming in a truncated Fock space, with the moment matrix kept positive."
+kill = "A proof that uncertainty relations force every quantum fourth-order moment set passing the matrix test to be classical, or no violation for ten such quartics as the truncation grows."
+closest = "Hilbert's 1888 theorem on sums of squares; Bednorz and Belzig on fourth moments. The physical three-observable example is unsearched."
+descendant = false
+helps = ["T05", "T11", "T12", "T14"]
+scores = [1, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Good semidefinite search with exact certificate; 2403.09807 does the analogous hidden nonclassicality for P-functions, not Weyl moments."]
+
+[[idea]]
+id = "T18-04"
+title = "Does the 'space from entanglement' recipe find space in ordinary classical noise?"
+claim = "The published recipe that turns mutual information into distances and then embeds them gives equally good low-dimensional geometry for samples of a classical Ising magnet above its critical temperature as for the quantum states it was designed for, by the recipe's own error measure."
+why = "If true, a smooth emergent geometry from this recipe shows only short-range correlation, not quantum gravity."
+first = "Compute mutual information between blocks of a 2D classical Ising model by transfer matrix, apply the published distance function and multidimensional scaling, and compare the embedding error with a free-fermion state."
+kill = "The classical model's embedding error is at least twice the quantum one at matched correlation length, for all three block sizes tested."
+closest = "Cao, Carroll and Michalakis, 'Space from Hilbert Space' (1606.08444). A classical control is unsearched."
+descendant = false
+helps = ["T03", "T04", "T10", "T12"]
+scores = [2, 5, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Cheap, useful control on 1606.08444; success likely since classical mutual information also decays with distance. Factor-two threshold is arbitrary."]
+
+[[idea]]
+id = "T18-05"
+title = "How far does 'gravity from entanglement' get with no quantum mechanics in it?"
+claim = "In the derivation of linearised Einstein equations from the first law of entanglement, every step but one holds for a classical statistical field with Shannon entropy. The only step that fails is the boost form of the ball's modular Hamiltonian, and no classical nearest-neighbour Gaussian field can supply it."
+why = "Would isolate the exact quantum ingredient in the entropy route to gravity, rather than crediting the whole argument to entanglement."
+first = "List the derivation's inputs. For a lattice Gaussian Markov field, compute the marginal on an interval exactly and compare minus its logarithm with the required parabolic weight."
+kill = "A second step that provably fails classically, or a classical Gaussian Markov field whose modular Hamiltonian tends to the parabolic boost form in the continuum limit."
+closest = "Faulkner, Guica, Hartman, Myers and Van Raamsdonk (1312.7856). The classical, step-by-step audit is unsearched."
+descendant = false
+helps = ["T03", "T12", "T17"]
+scores = [2, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Markov marginals have local bulk weights, so claim is near provable; audit of one derivation step rather than a constraint on gravity."]
+
+[[idea]]
+id = "T18-06"
+title = "Would a fake symmetry equation also produce bootstrap kinks?"
+claim = "If the conformal blocks in the crossing equation are replaced by smoothly deformed fake blocks that belong to no theory, the resulting exclusion curves still show at least one kink as sharp as the 3D Ising one in more than a quarter of 100 random deformations."
+why = "Kinks are often read as signs of real theories. This gives the false positive rate for that inference, including in searches for theories dual to gravity."
+first = "Run a small linear programme (about 10 derivatives) for the one-correlator bound. Confirm it shows the known 3D Ising kink, define kink sharpness by a second-difference ratio, then deform the blocks at random."
+kill = "Fewer than 5 of 100 fake systems show a kink at the pre-set sharpness, while the true system does at the same truncation."
+closest = "El-Showk and others on the 3D Ising kink. A null test with false blocks is unsearched."
+descendant = false
+helps = ["T01", "T02", "T03", "T09"]
+scores = [2, 4, 4, 3, 3, 4, 4, 4]
+scorer_notes = ["Useful missing null test for bootstrap kinks; outcome depends on the chosen deformation family and sharpness measure."]
+
+[[idea]]
+id = "T18-08"
+title = "Are 'universal relations' in physics just what smooth averages do?"
+claim = "Pick two positive weighting functions at random and apply them to random monotone density profiles. In at least half of cases with overlapping weights, the two averages obey a one-curve relation with under 3% scatter. Near-universality like the I-Love-Q relation is thus common, not a sign of a hidden principle."
+why = "Sets the bar for reading meaning into near-universal ratios in neutron stars, fluids or black branes."
+first = "Generate 1,000 monotone profiles and 200 weight pairs, normalise by total mass and size, fit a smooth curve and record scatter. Compare with I-Love-Q computed from standard equations of state."
+kill = "Fewer than 10% of overlapping weight pairs reach 3% scatter, or real stars are at least ten times tighter than the matched random pairs."
+closest = "Yagi and Yunes on I-Love-Q and its proposed explanations. A random-functional null model is unsearched."
+descendant = false
+helps = ["T03", "T10", "T15", "T20"]
+scores = [1, 5, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Easy null model and useful warning, but answer depends on ensembles of profiles and weights chosen."]
+
+[[idea]]
+id = "T18-09"
+title = "Can two different theories share every number the duality test checks?"
+claim = "There are two four-dimensional superconformal gauge theories, with different local operator algebras and no known duality, whose superconformal indices agree through 12 orders and whose anomalies all match. If so, 'the indices agree' isn't enough evidence for a duality."
+why = "A moonshot about proof standards. Dualities underpin much of string theory and holography, and their usual evidence has never been given an error rate."
+first = "Generate indices to six orders for all SU(2) and Sp(4) theories with small matter content, group equal ones, and check that known dual pairs fall together."
+kill = "Every equal-index, equal-anomaly pair in the scan turns out to be a known duality, a different global form, or distinct at a higher order."
+closest = "Cho, Maruyoshi, Nardoni and Song scan a large landscape of small gauge theories. A search aimed at index impostors is unsearched."
+descendant = false
+helps = ["T02", "T03", "T09"]
+scores = [2, 3, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Distler-Ergun-Shehper 2012.15249 find index differences at arbitrarily high order, so 12-order agreement is plausible; proving non-duality is the weak step."]
+
+[[idea]]
+id = "T18-10"
+title = "Ordinary matter passes every gravity test that is too coarse"
+claim = "Take N decoupled copies of any unitary conformal field theory and only copy-symmetric sums, normalised to unit two-point function. For every k and error e, some N makes all their correlators up to k points agree within e with the leading large-N form of a theory with an Einstein gravity dual. Any valid test must resolve 1/N effects or use a number of operators that grows with N."
+why = "It would explain why impostors keep appearing, and tells anyone claiming a gravity signature the precision they must reach before the claim means anything."
+first = "First lemma, k = 4: show the connected part is 1/N times the single-copy value, then bound all cumulants for general k. Next ask if copies can also match graviton exchange at order 1/N, using conformal block sums."
+kill = "A test with a fixed number of copy-symmetric operators and fixed error that separates the copies from an Einstein dual with the same operator dimensions as N grows."
+closest = "Heemskerk, Penedones, Polchinski and Sully, 'Holography from Conformal Field Theory', study when a bulk dual does follow. Large-N factorisation is textbook; the statement as a limit on tests is unsearched."
+descendant = false
+helps = ["T03", "T09", "T12", "T17"]
+scores = [2, 4, 3, 5, 2, 3, 2, 3]
+scorer_notes = ["Large-copy factorisation is textbook, making the claim nearly automatic; useful warning rather than discovery."]
+
+[[idea]]
+id = "T18-11"
+title = "A conjecture-breaking league with a known miss rate"
+claim = "Of 100 published inequalities supported only by numerical scans, one fixed optimiser breaks at least three. The same optimiser finds at least 90% of 100 planted false versions, each loosened so that it fails by 1%."
+why = "A building block. Territories keep relying on 'no counterexample was found', and this turns that phrase into a measured probability."
+first = "Collect the inequalities with a computable objective of at most 50 parameters. Wrap each in one interface and run CMA-ES plus gradient restarts on the planted versions first, with a fixed budget."
+kill = "The optimiser breaks two or fewer at 90% or better planted detection. If planted detection is below 90%, the claim fails at the first stage."
+closest = "Georgiev, Gomez-Serrano, Tao and Wagner (2511.02864) ran one evolutionary tool on 67 mathematics problems. A physics league with planted failures is unsearched."
+descendant = false
+helps = ["T01", "T03", "T06", "T10", "T11", "T15"]
+scores = [1, 2, 4, 4, 3, 3, 3, 5]
+scorer_notes = ["Good shared tool, but coding 100 inequalities is heavy and 'at least three' is arbitrary. Violations would be checkable."]
+
+[[idea]]
+id = "T18-13"
+title = "How often do searches for counterexamples miss one that is there?"
+claim = "Evolutionary searches over unknown functions miss more than half of planted counterexamples narrower than 5% of the function's range, even when the violation is over 1%. This holds for our star search R23 and for two rebuilt searches, over inflation potentials and over spectral densities, at their original budgets."
+why = "Many entries here lean on 'we searched and found nothing'. A measured detection rate turns that into a number, and decides whether R23 means anything."
+first = "Start with R23: allow sound speed up to 1.1 in a hidden narrow density window so a known star beats 0.354 by 0.005. Hide 100 windows, run opt.py unchanged, and plot detection against window width. Then repeat on the other two."
+kill = "Any of the three searches finds at least 80 of 100 planted narrow failures within its original budget."
+closest = "Our R23 and explorations/star-compactness. Test-function benchmarks for optimisers are common, but no published detection rate for physics counterexample searches is known to us; unsearched."
+descendant = true
+helps = ["T15", "T19", "T06"]
+scores = [1, 4, 4, 3, 3, 2, 3, 3]
+scorer_notes = ["Simple planted-failure benchmark, mainly about our own searches; result depends strongly on chosen budgets."]
+
+[[idea]]
+id = "T18-14"
+title = "Can a machine conjecture a new law from a table of exact black holes?"
+claim = "A conjecture generator fed only a table of 500 exact black hole solutions finds an inequality among mass, charge, spin, area, temperature, volume and curvature that holds for all 500, isn't implied by known inequalities, and can then be proved for a stated matter class."
+why = "A moonshot. New general inequalities are rare, and each limits which gravity theories can exist."
+first = "First lemma: from the same table, the generator must rediscover the reverse isoperimetric inequality within a day, by linear programming over products of powers."
+kill = "The generator misses the planted known inequality, or every survivor out of the top 50 fails on 200 held-out solutions or reduces to known results."
+closest = "Cvetic, Gibbons, Kubiznak and Pope proposed the reverse isoperimetric inequality by hand. Automated conjecturing exists in graph theory. For black holes, unsearched."
+descendant = false
+helps = ["T02", "T06", "T12", "T17"]
+scores = [2, 2, 3, 4, 3, 3, 2, 3]
+scorer_notes = ["Monomial search will mostly rediscover trivial scaling relations; a new provable inequality within days is unlikely."]
+
+[[idea]]
+id = "T18-15"
+title = "When numerical bootstrap answers are too good to be true"
+claim = "For at least one polynomial potential in quantum mechanics, double-precision solvers report the exact ground energy at a truncation where the exact-arithmetic semidefinite bound is strictly lower, by more than 1%. The apparent fast convergence is made by rounding error."
+why = "A building block: positivity and matrix-model bounds rely on such solvers, and a bound that is too strong would wrongly exclude theories."
+first = "Solve the moment problem for quartic, double-well and sextic oscillators at each level, first in double precision and then at 200 digits, and compare both with a rational dual certificate."
+kill = "For 20 potentials and all levels up to size 15, double-precision and certified optimal values agree to six digits wherever the solver reports success."
+closest = "Waki, Nakata and Muramatsu found this 'strange behaviour' in polynomial optimisation. The quantum-mechanical bootstrap version is unsearched."
+descendant = false
+helps = ["T01", "T03", "T09", "T10", "T11"]
+scores = [1, 4, 4, 4, 3, 3, 3, 4]
+scorer_notes = ["Known solver artefact (Waki et al.) carried to quantum mechanics; easy exact test with useful warnings, precision problems already noted in bootstrap papers."]
+
+[[idea]]
+id = "T18-16"
+title = "Why some gravity bounds can't be rounded into proofs"
+claim = "For linear programmes with a graviton pole, the dual problem in the usual polynomial basis has no strictly feasible point. Rounding a floating-point solution to rationals then fails at any precision, unless one named endpoint condition is first built into the basis."
+why = "Decides whether exact certificates for gravitational positivity bounds are routine or need new preparation. It serves the core question of which low-energy theories gravity allows."
+first = "Take the published one-scalar problem in six dimensions with 6 to 10 smearing functions. Compute the face of the feasible set exactly and test for an interior point using rational linear algebra."
+kill = "An explicit rational functional that is strictly positive on the whole spectrum in the unmodified basis, including at zero impact parameter and infinite spin."
+closest = "Caron-Huot, Mazac, Rastelli and Simmons-Duffin (2102.08951); Naceur and others on rational rounding (2512.17713). The feasibility question is unsearched."
+descendant = false
+helps = ["T01", "T02", "T09"]
+scores = [3, 3, 4, 5, 3, 2, 3, 4]
+scorer_notes = ["Exact facial-structure question decides whether gravity bounds can be certified; six-dimensional test fits, infinite-spin limits are the risk."]
+
+[[idea]]
+id = "T18-17"
+title = "Do published amplitude bounds survive when every spin is checked?"
+claim = "Of ten published dispersive or S-matrix bounds computed with a finite spin cut-off, at least two change in their last quoted digit when positivity is certified for all spins with exact large-spin tails."
+why = "These bounds say which theories of gravity and matter are allowed. A bound that holds only up to spin 40 isn't yet a bound."
+first = "Reproduce each small published functional, isolate its large-spin asymptotic polynomial, and certify the sign of the tail with exact root counting and the rest with interval arithmetic."
+kill = "At least nine of the ten functionals, or a shift smaller than their last quoted digit, pass the all-spin certificate."
+closest = "Reehorst (2610.20701) closes these loopholes for the 3D Ising conformal bootstrap. The flat-space amplitude audit is unsearched."
+descendant = false
+helps = ["T01", "T02", "T09", "T17"]
+scores = [2, 2, 3, 4, 3, 3, 3, 4]
+scorer_notes = ["Reproducing ten functionals is heavy when authors rarely publish them; good certification tool, mild claim."]
+
+[[idea]]
+id = "T18-18"
+title = "One short checker for ten bounds from five fields"
+claim = "A single 200-line exact-arithmetic checker, containing no physics, can verify at least ten published numerical bounds drawn from five territories, once each is written as a rational positive matrix plus linear identities, losing at most 1% of each bound's value."
+why = "A building block. It would let any stranger check bounds on amplitudes, spin systems, Bell tests and lattice models without trusting an AI."
+first = "Define a file format (rational matrices, linear map, claimed value). Write the checker with exact LDL factorisation and fill in one easy case per field: a Bell value, a spin chain, an oscillator, a positivity bound."
+kill = "Fewer than ten targets fit within the 1% loss and a 100 MB certificate, or any planted corrupted certificate is accepted."
+closest = "Naceur, Wang, Magron and Acin (2512.17713) certify quantum bounds by rational rounding. A cross-field format with an adversarial test is unsearched."
+descendant = false
+helps = ["T01", "T03", "T09", "T10", "T11", "T20"]
+scores = [1, 4, 3, 5, 2, 3, 2, 5]
+scorer_notes = ["Good infrastructure, mostly engineering; rational rounding of semidefinite certificates is established (Naceur et al 2512.17713)."]
+
+[[idea]]
+id = "T18-19"
+title = "Every strictly stable radial problem has a finite algebraic certificate"
+claim = "If a one-channel radial perturbation problem has a potential rational in r, regular singular ends and a positive gap, then a rational S-deformation function proves its stability through one polynomial inequality. At exact marginality no such rational certificate need exist."
+why = "A building block: stability of black holes, stars and branes could be settled by exact algebra that anyone can check, without trusting a differential equation solver."
+first = "Prove existence by approximating the logarithmic derivative of the ground state in a weighted norm at both ends. Then compute certificates for tensor modes of Schwarzschild in 5 to 10 dimensions."
+kill = "A rational potential with a strictly positive gap for which no rational function satisfies the deformed inequality at one of the singular ends."
+closest = "Kimura and Tanahashi on numerical S-deformations for black hole stability. The rational existence theorem is unsearched."
+descendant = false
+helps = ["T03", "T06", "T12", "T15", "T19"]
+scores = [1, 4, 4, 5, 3, 3, 3, 4]
+scorer_notes = ["Riccati strictness plus rational approximation should give a proof; widely reusable exact stability certificates. Endpoint behaviour is the only real risk.", "Kimura-Tanaka 1805.08625 prove a regular deformation exists for stable cases with freedom to vary it; the rational step is approximation plus end-point care. Useful tool, modest theorem.", "Kimura-Tanaka 1805.08625 prove regular S-deformations exist; rational version looks new. But asymptotically flat Schwarzschild modes have no positive gap, so the entry's own first example falls outside the theorem."]
+
+[[idea]]
+id = "T18-20"
+title = "Are the public black hole ringing tables right in every digit?"
+claim = "Interval enclosures of Leaver's continued fractions show that at least one frequency in a widely used public table of Kerr quasinormal modes, with overtone number up to 7 and angular number up to 4, is wrong in a printed digit or assigned to the wrong branch."
+why = "Building block for gravitational-wave tests of Einstein's theory, which compare data with these numbers."
+first = "Bound the continued-fraction tail analytically, then enclose each root with a complex interval Newton step in Arb, starting from the table value for spins 0 to 0.99."
+kill = "Every entry in the chosen range is certified to its printed precision, with overtone branches tracked by certified continuation from zero spin."
+closest = "Berti's public ringdown tables; Stein's qnm package (1908.10377); Cook and Zalutskiy on overtones near special frequencies. A certified audit is unsearched."
+descendant = false
+helps = ["T06", "T12", "T15"]
+scores = [1, 4, 4, 5, 3, 2, 3, 3]
+scorer_notes = ["Certified Leaver roots are feasible; likely finding concerns known trouble near algebraically special modes. No unification content."]
+
+[[idea]]
+id = "T18-21"
+title = "A zoo of black hole throats that fools every standard solver"
+claim = "There is a set of 20 smooth radial stability problems with known answers on which LSODA, Radau, a Chebyshev eigenvalue method and the LDL pivot count each give a wrong number of unstable modes at default settings at least once, while an interval Pruefer-angle count is never wrong."
+why = "A building block that says which published 'stable' or 'unstable' verdicts need rechecking."
+first = "Build potentials backwards from chosen ground states so that mode counts are exact. Include long throats and near-marginal wells taken from our own recorded numerical traps."
+kill = "Any one of the four standard methods gets all 20 right at default settings, or the interval method returns a wrong certified count."
+closest = "Our DEAD-ENDS note on numerical traps. A public adversarial set for radial stability solvers is unsearched."
+descendant = true
+helps = ["T03", "T06", "T10", "T15", "T19"]
+scores = [1, 3, 2, 4, 3, 2, 2, 4]
+scorer_notes = ["Hand-built adversarial set can be tuned until it succeeds, so test is weak; modest reuse."]
+
+[[idea]]
+id = "T18-22"
+title = "Certify the one unstable direction of the electroweak sphaleron"
+claim = "At the measured Higgs mass and with the weak mixing angle set to zero, interval arithmetic proves that the standard sphaleron exists and has exactly one spherically symmetric negative mode, with its energy enclosed to four digits."
+why = "The sphaleron links gauge topology to the matter excess. The same coupled-channel tool then serves coloured black holes and gauge-field solitons."
+first = "Solve the two radial profile equations with a Chebyshev series and bound the error by a radii-polynomial argument. Count negative modes through the matrix Riccati equation in intervals."
+kill = "The certified count is different from one, or the contraction bound fails at every resolution up to 400 modes, showing the method can't handle the singular ends."
+closest = "Yaffe (1989) computed SU(2)-Higgs static solutions and the bifurcation at heavy Higgs mass numerically. A rigorous version is unsearched."
+descendant = false
+helps = ["T06", "T08", "T14", "T09"]
+scores = [1, 3, 3, 5, 3, 2, 2, 3]
+scorer_notes = ["Rigorous computer proof of an accepted numerical fact; singular ends are hard but manageable, physics payoff small."]
+
+[[idea]]
+id = "T18-23"
+title = "Prove what replaces the horizon when a star's vacuum energy is included"
+claim = "In spherical symmetry with the two-dimensional (Polyakov) approximation to vacuum energy, interval arithmetic proves that the static, asymptotically flat solution outside a mass M has no horizon. It has a throat at a certified radius just outside 2GM/c^2 instead, for every mass in an explicit open range."
+why = "Tests a real clash between gravity and quantum matter, though only in a reduced model. The horizon would be an accident of ignoring vacuum energy."
+first = "Write the published field equations as a first-order system in compact variables, enclose the solution from large radius inwards with validated Taylor steps, and certify where the radius derivative vanishes."
+kill = "The certified enclosure reaches a horizon first, or the throat vanishes for some mass in the claimed open range."
+closest = "Arrechea, Barcelo, Carballo-Rubio and Garay (1911.03213) find this throat numerically and analytically. A computer-assisted proof is unsearched."
+descendant = false
+helps = ["T04", "T05", "T06", "T12"]
+scores = [2, 3, 4, 5, 2, 2, 2, 2]
+scorer_notes = ["Certifies a result Arrechea et al 1911.03213 already derived; rigorous but only within the reduced Polyakov model."]
+
+[[idea]]
+id = "T18-24"
+title = "How close must two black holes be to share one horizon? Certified digits"
+claim = "For two equal momentarily resting black holes (Brill-Lindquist data), a common apparent horizon exists below a critical separation near 1.53 total bare masses. Its value can be enclosed to four digits by a computer-assisted proof of existence below and non-existence above."
+why = "A building block. The same certified minimal-surface solver applies to horizons, entanglement surfaces in holography and trapped-surface claims."
+first = "Reproduce the critical value with an axisymmetric geodesic shooting code. Certify one surface just below with interval Newton, then rule out surfaces above by a foliation of positive expansion."
+kill = "No foliation with positive mean curvature can be found within 1% above the critical value, or the certified bracket excludes the published number."
+closest = "Brill and Lindquist (1963) and later numerical studies of marginally trapped surfaces in binaries. A certified threshold is unsearched."
+descendant = false
+helps = ["T03", "T06", "T12", "T15"]
+scores = [1, 3, 3, 5, 3, 2, 2, 3]
+scorer_notes = ["Known number, new certificate; excluding surfaces above threshold needs a foliation within a delicate 1% window."]
+
+[[idea]]
+id = "T18-25"
+status = "active"
+title = "Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?"
+claim = "Of ten published necessary-and-sufficient vacuum stability criteria for extended Higgs sectors (two and three doublets, triplets, left-right, extra singlets), at least two admit an explicit rational counterexample once mass and cubic terms are included as the paper states."
+why = "Vacuum stability is a gate every unified model must pass. A wrong gate wrongly rules models in or out."
+first = "Plant two known failures: the 2006 two-doublet criterion and the first triplet seesaw criterion. Then hunt for counterexamples by polynomial optimisation and confirm each in exact rational arithmetic."
+kill = "At most one criterion fails, with both planted errors found, and the rest pass an exact quantifier elimination or sum-of-squares proof."
+closest = "Tooby-Smith (2603.08139) found the two-doublet error in Lean. Bonilla, Fonseca and Valle (1508.02323) corrected the triplet case. The wider audit is unsearched."
+descendant = false
+helps = ["T07", "T08", "T13", "T17"]
+scores = [2, 4, 4, 5, 3, 3, 3, 4]
+scorer_notes = ["Likely true given softly-broken pitfall already flagged by Ivanov-Vazao (JHEP 2020). Exact counterexamples and reusable checker are valuable."]
+
+[[idea]]
+id = "T18-26"
+title = "Where sums of squares stop proving that a Higgs vacuum is stable"
+claim = "Every stable quartic potential for two Higgs doublets has a sum-of-squares proof, but with three doublets there is an explicit stable quartic potential that has none. Three doublets is therefore the first case where the standard certificate can fail."
+why = "A building block for grand unified and flavour models: it says when a failed certificate means real instability and when it means nothing."
+first = "Two doublets reduce to a quadratic form on a cone, where the S-lemma applies. For three, minimise over rank-two positive 3x3 matrices, starting from Choi's positive but not sum-of-squares form."
+kill = "A proof that all stable three-doublet quartics are sums of squares, or a stable two-doublet quartic whose exact dual certificate shows it isn't one."
+closest = "Choi's biquadratic form and copositivity work by Kannike. The three-doublet gap is unsearched."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [2, 4, 5, 5, 1, 3, 2, 3]
+scorer_notes = ["2611.01997 gives an exact non-negative three-doublet potential with no sum-of-squares proof; two-doublet case follows from S-lemma."]
+settled = true
+
+[[idea]]
+id = "T18-27"
+title = "Which assumptions do formalised physics theorems never use?"
+claim = "In the public Lean libraries for physics and quantum information, at least 10% of theorems with three or more hypotheses still hold with one hypothesis deleted, and in at least five the deleted one is a physical assumption rather than a technical one."
+why = "Finding a needless physical assumption widens a theorem at no cost. No-go theorems about unification stand or fall by such assumptions."
+first = "Clone the libraries, run the unused-argument linter, then delete each remaining hypothesis in turn and recompile. Classify the survivors as physical or technical by a rule fixed beforehand."
+kill = "Fewer than 3% of eligible theorems have a removable hypothesis, or none of the removable ones is physical."
+closest = "Physlib and Lean-QuantumInfo are the main libraries; Lean's standard linter catches the trivial cases. A physics-wide scan is unsearched."
+descendant = false
+helps = ["T11", "T17", "T03", "T09"]
+scores = [1, 4, 4, 4, 3, 2, 2, 3]
+scorer_notes = ["Mechanical scan, hours of recompiling; classification of physical hypotheses is a judgement and payoff is indirect."]
+
+[[idea]]
+id = "T18-28"
+title = "Three particles are enough to force gravity to treat everything alike"
+claim = "Weinberg's soft-graviton argument can be machine-checked from five named assumptions. Three external momenta, no two parallel, already force equal couplings at spin 2 and zero couplings at every spin of 3 or more. The spin-3 result fails if any two momenta are parallel."
+why = "Puts the equivalence principle and the ban on long-range higher-spin forces on one checked algebraic lemma, ready for auditing no-go theorems."
+first = "Prove by hand that tensor powers of pairwise non-parallel vectors are independent, handle the trace terms from gauge parameters, then state it in Lean over the rationals."
+kill = "An explicit set of three non-parallel on-shell momenta with non-zero spin-3 couplings, or unequal spin-2 couplings, that satisfies the soft gauge condition."
+closest = "Weinberg's 1964-65 soft theorem papers. A formalised version with the minimal number of legs is unsearched."
+descendant = false
+helps = ["T01", "T05", "T09", "T17"]
+scores = [2, 5, 4, 5, 2, 2, 2, 3]
+scorer_notes = ["Weinberg's theorem with simple Veronese linear algebra; formalising is easy and checkable, but physics is textbook."]
+
+[[idea]]
+id = "T18-29"
+title = "Can a computer list every way massless particles can interact?"
+claim = "With at most two species at each helicity up to 2, exact algebra on the four-particle factorisation test leaves only gravity, Yang-Mills, scalars, Yukawa matter, supergravity and their known combinations. Any extra solution found would be a new candidate way to join gravity with other forces."
+why = "A moonshot. It would turn 'gravity and gauge theory are the only options' from folklore into a finite, checkable list."
+first = "First lemma: with three spin-1 species and one spin-2, the code must return exactly the Jacobi identity and one universal gravitational coupling, using Groebner bases over the rationals."
+kill = "A solution outside the list that also passes a five-particle check, or the planted first lemma returning anything but the two known conditions."
+closest = "Benincasa and Cachazo (0705.4305); McGady and Rodina (1311.2937) treat single exchanges. The exhaustive multi-species list is unsearched."
+descendant = false
+helps = ["T01", "T07", "T08", "T09", "T17"]
+scores = [3, 3, 4, 4, 2, 4, 3, 4]
+scorer_notes = ["Mostly known from Benincasa-Cachazo and McGady-Rodina; exhaustive exact list useful, but higher-derivative and dilaton couplings may spoil the wording."]
+
+[[idea]]
+id = "T18-30"
+title = "A logic solver for every no-go theorem against unification"
+claim = "Write twelve published no-go theorems against joining gravity with gauge forces as logical implications, using only hypotheses quoted from the papers. At least one maximal set of assumptions that all twelve allow, and that keeps gravity and gauge forces, matches no published theory and breaks no further published theorem."
+why = "A moonshot. It would map the surviving routes to unification and point at one nobody has tried."
+first = "First lemma: two agents separately encode Weinberg-Witten, Coleman-Mandula and its supersymmetric extension. The encodings must agree and recover holography, supergravity and Kaluza-Klein theory as escapes. Freeze them before adding the rest."
+kill = "With the encoding frozen, every surviving maximal set is matched to a published theory or ruled out by another published theorem. If a known theory comes out impossible, the run is void and doesn't count as support."
+closest = "Reviews of evading Weinberg-Witten and Coleman-Mandula exist. A solver-based map across many theorems is unsearched."
+descendant = false
+helps = ["T02", "T05", "T07", "T17", "T20"]
+scores = [4, 2, 2, 2, 2, 3, 3, 3]
+scorer_notes = ["Encoding theorems as logic is judgement-laden; an unmatched surviving set mostly reflects missing hypotheses, so the test is weak."]
+
+[[idea]]
+id = "T18-31"
+title = "Allowed theories can't be fenced in by finitely many inequalities"
+claim = "For tree-level completions in four dimensions, the exact allowed region of the first few low-energy couplings of a massless scalar has infinitely many corners, one for each large even spin. No finite list of polynomial inequalities, however clever, can describe it exactly."
+why = "Would show that the search for a final short list of consistency rules on low-energy theories must fail, and so what a complete answer has to look like."
+first = "Start with the forward-limit version, where the region is a convex hull over integer spins, and prove that infinitely many spins give corners. Then add the first crossing constraint and test the corners exactly."
+kill = "A proof that crossing symmetry removes all but finitely many corners, giving an explicit finite list of polynomial inequalities for the first three couplings."
+closest = "Caron-Huot and Van Duong, 'Extremal Effective Field Theories'; Arkani-Hamed, Huang and Huang, 'The EFT-Hedron'. The non-semialgebraic claim is unsearched."
+descendant = false
+helps = ["T01", "T02", "T09", "T17"]
+scores = [3, 3, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Forward version is near-immediate from convex hulls; crossing version is the real, uncertain step. Exact corners would be checkable."]
+
+[[idea]]
+id = "T18-32"
+title = "One complex-analysis lemma behind chaos bounds and causality bounds"
+claim = "For chaos correlators measured at n times, the full set of allowed values is given by positivity of one n-by-n Nevanlinna-Pick matrix, and the known limit on chaos growth is its n = 1 limit. The same matrix with changed variables gives forward positivity bounds on scattering."
+why = "A moonshot at one shared origin for two of the sharpest limits relating quantum theory to gravity: fast scrambling and causality."
+first = "First lemma: map the strip to a disc, build the 2-by-2 Pick matrix for a bounded analytic correlator and show that its coincident limit is exactly the 2 pi T growth bound."
+kill = "The 2-by-2 matrix fails to give the chaos bound, or an SYK correlator known at large N violates its positivity, or scattering needs an assumption with no counterpart."
+closest = "Maldacena, Shenker and Stanford's proof uses the n = 1 case. Kundu, 'Extremal chaos' and 'Subleading bounds on chaos', gives moment versions. The finite-data form is unsearched."
+descendant = false
+helps = ["T01", "T03", "T09", "T10", "T12"]
+scores = [3, 4, 3, 5, 3, 3, 2, 3]
+scorer_notes = ["Pick matrix gives the full finite-time bound easily; Schwarz-Pick already used (1809.05331). Link to scattering positivity is mostly shared mathematics."]
+
+[[idea]]
+id = "T18-33"
+title = "Can adding gravity's observer unlock forbidden quantum correlations?"
+claim = "Without gravity, hyperfinite local algebras give only Bell correlations that finite systems can approximate (known). Dressing them with an observer's clock and the symmetries of a static patch leaves that set unchanged. So does dressing the global algebra with the full de Sitter group, even though that group isn't amenable, the usual condition for safety."
+why = "If true, this simple model of gravity can't show up in any Bell-type experiment. If false, gravity would allow correlations that ordinary matter can't produce."
+first = "First lemma: clock translations times rotations form an amenable group, so the crossed product stays hyperfinite. Then use the unitary action on the global algebra to split off the group's own algebra and check that it is hyperfinite."
+kill = "A physically used dressed algebra, with its commutant, shown not to be hyperfinite, or a correlation table it allows that isn't a limit of finite-dimensional tables."
+closest = "Scholz and Werner 0812.4305 (case without gravity); MIP*=RE 2001.04383; Witten, 'Gravity and the crossed product'. One search found nothing joining Bell correlations to gravity's crossed products."
+descendant = false
+helps = ["T03", "T09", "T11", "T12", "T17"]
+scores = [3, 4, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Looks provable: Connes' injectivity results plus Scholz-Werner 0812.4305 nearly give it. Two searches found no Bell link to gravitational crossed products.", "Looks like a corollary: Connes shows connected Lie group algebras are hyperfinite, and dressing the full algebra just tensors that in. Closest: 0812.4305 and de Sitter algebra 2206.10780. A toy model, not gravity.", "Provable: B(H) crossed by a unitary action is B(H) tensor L(G), and connected groups give injective algebras. Combines Scholz-Werner 0812.4305 with CLPW 2206.10780. The expected null answer limits its reach."]
+
+[[idea]]
+id = "T18-34"
+title = "A machine that turns 'it is stable' into 'so it can't look like that'"
+claim = "Given any radial system with free potentials, linear programming over trial functions automatically returns the best pointwise limit implied by stability. It rediscovers our chaos-speed formula in G07 and produces a new, provable limit in at least two unrelated systems, such as boson stars and superconducting vortices."
+why = "A moonshot for method: one engine making structural theorems about gravity with matter, instead of one clever argument at a time."
+first = "First lemma: discretise G07's second variation, treat the potential's curvature as the unknown, and check that the dual linear programme returns the known optimal trial function."
+kill = "The engine doesn't recover G07's exact formula to six digits, or its outputs for five other systems are all weaker than known results or trivially true."
+closest = "Our G07 proof (R19, R20). Occupation-measure methods in optimal control are the nearest general tool. This use is unsearched."
+descendant = true
+helps = ["T03", "T06", "T10", "T15", "T19"]
+scores = [2, 3, 3, 4, 3, 3, 3, 5]
+scorer_notes = ["Useful engine if it works, but trial-function bounds are nonlinear in general and 'new limits in two systems' is loosely defined."]
+
+[[idea]]
+id = "T18-35"
+title = "Which famous formulas for constants beat blind luck?"
+claim = "Take 25 published closed-form formulas for constants and mass ratios, including Koide's. Counting every formula of equal or lower complexity in one fixed grammar, at most one of the 25 has an expected number of chance matches below 0.01 at its stated precision."
+why = "Gives an honest price for numerical coincidences, so the project neither chases them nor dismisses a real one."
+first = "Fix the grammar (small integers, pi, roots, four operations) and a complexity score before looking. Enumerate values up to each formula's complexity and count matches in shuffled target values."
+kill = "Two or more formulas have expected chance matches below 0.01 under the fixed grammar and under one rival grammar chosen in advance."
+closest = "Papers on numerical alchemy with the fine structure constant exist (1009.1711). A common calibrated ledger is unsearched."
+descendant = false
+helps = ["T07", "T08", "T16", "T20"]
+scores = [1, 4, 3, 3, 2, 2, 2, 2]
+scorer_notes = ["Cheap calibration, but answer depends on grammar and complexity score; similar base-rate studies of Koide and alpha exist."]
+
+[[idea]]
+id = "T18-36"
+title = "Are published exact constants backed by enough digits?"
+claim = "Among 100 constants in high-energy theory identified by integer-relation fits (PSLQ), at least three were published with fewer digits than their basis size and coefficient size need for a safe identification, and at least one of those is wrong at higher precision."
+why = "A building block. Exact numbers guide claims about string corrections, amplitudes and fixed points, so a false match misleads later work."
+first = "For each case compute basis size times log of largest coefficient and compare it with the digits quoted. Recompute the risky ones to 100 digits with mpmath and rerun PSLQ."
+kill = "All 100 meet the safe-digit rule, or every risky identification survives a recomputation to at least 60 digits."
+closest = "Bailey and Broadhurst on integer-relation detection give the safe-digit rule. An audit of physics uses is unsearched."
+descendant = false
+helps = ["T02", "T04", "T09"]
+scores = [1, 3, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Statistical claim about a hand-picked sample; few published fits lack digits, and finding one wrong is unlikely. Recomputing the risky cases is slow."]
+
+[[idea]]
+id = "T18-37"
+title = "How often does a published physics formula fail a computer check?"
+claim = "In a random sample of 200 displayed closed-form results from gravity and field theory papers on arXiv, each with a checkable consequence such as a derivative, limit or equation of motion, at least 5% contain an error that changes the stated consequence, not just a typo."
+why = "Building block: it says how much of the literature an AI programme can safely build on without rederiving it."
+first = "Fix the sampling rule by arXiv number. Encode each formula twice, by separate agents, test it with SymPy and high-precision numerics, and seed 20 planted errors to measure detection."
+kill = "The 95% upper limit on the rate of consequential errors, corrected for planted-error detection, is below 5%."
+closest = "SPOT (2505.11855) and FLAWS (2511.21843) benchmark error finding in papers generally. A base rate for theoretical physics formulas is unsearched."
+descendant = false
+helps = ["T01", "T06", "T13", "T17", "T19"]
+scores = [1, 3, 3, 2, 3, 4, 3, 4]
+scorer_notes = ["Useful base rate, but 200 double encodings and judging consequential errors is laborious; result depends on sampling and judgement."]
+
+[[idea]]
+id = "T18-38"
+title = "AI referees miss sign errors until they are made to compute"
+claim = "Given 100 real derivations with one planted sign or factor error each, AI agents that only read find fewer than half. The same agents, when required to test each step numerically, find at least 80%, with false alarms on clean derivations below 10%."
+why = "A building block for every other direction here, because AI is proposing and checking the whole programme."
+first = "Pick 100 short derivations from papers after the model's training cut-off, plant one error in half of them by a fixed rule, and score both protocols blind to which are planted."
+kill = "Reading alone finds 70% or more, or enforced computing gains less than 10 percentage points, with the paired difference tested by McNemar's test."
+closest = "FLAWS (2511.21843) and SPOT (2505.11855) test reading. The paired read-versus-compute trial for physics derivations is unsearched."
+descendant = false
+helps = ["T17", "T19", "T01", "T09"]
+scores = [1, 3, 4, 3, 3, 3, 3, 4]
+scorer_notes = ["Feasible paired trial, useful for programme; not physics, and depends on model and planted-error style."]
+
+[[idea]]
+id = "T18-39"
+title = "Ten AI referees may be worth fewer than two"
+claim = "On physics questions with certified answers, separate runs of one AI model family give the same wrong answer at least five times as often as independent errors would. A majority vote of ten therefore performs no better than two truly independent checkers."
+why = "Tells the project how much its own unanimous votes are worth. No bearing on nature itself, but it guards every claim we make."
+first = "Write 150 short questions whose answers come with exact certificates. Run ten isolated agents on each, record wrong answers verbatim, and compute agreement against a shuffled baseline."
+kill = "Agreement on identical wrong answers is under twice the independent baseline, or the ten-run vote matches the accuracy that five independent checkers would have."
+closest = "Correlated errors across language models have been studied in general benchmarks. The effective-referee number for physics is unsearched."
+descendant = false
+helps = ["T17", "T19", "T20"]
+scores = [1, 4, 4, 3, 2, 3, 3, 4]
+scorer_notes = ["Correlated language-model errors already documented; physics version useful for method, says nothing about physics itself."]
+
+[[idea]]
+id = "T18-40"
+title = "A solver with no physics knowledge against physics exams for AI"
+claim = "A programme that uses only the units of the given quantities, simple limits and a list of common number factors gets at least 15% of closed-form final-answer questions right on a public theoretical physics benchmark, within five guesses."
+why = "Building block: scores on such tests are being used to judge whether AI can do real theory, so we need the score a non-thinker gets."
+first = "Take the symbolic-answer questions from one openly licensed benchmark. Solve for unit-consistent power products, enumerate prefactors by frequency in textbooks, and rank five guesses."
+kill = "The dull solver scores under 5% in five guesses on at least 100 eligible questions."
+closest = "TPBench and PRL-Bench (2604.15411) are candidate targets, and 2609.13009 regrades benchmarks. A dimensional-analysis baseline is unsearched."
+descendant = false
+helps = ["T17", "T20"]
+scores = [1, 5, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Easy baseline with a stated failure; useful methodology but no physics content and benchmark choice matters."]
+
+[[idea]]
+id = "T18-41"
+title = "How many 'new' black holes are old ones in new coordinates?"
+claim = "Of 40 exact solutions announced as new since 2010 in Einstein gravity with a scalar or Maxwell field, at least two are locally identical to an older known solution, shown by an explicit change of coordinates."
+why = "Building block: a clean catalogue is needed before anyone draws general conclusions from the known solutions of gravity with matter."
+first = "Compute five scalar curvature and matter invariants for each static or stationary solution. Eliminate the coordinates to get invariant relations, match them against a reference list, then build the map."
+kill = "All 40 have invariant relations that no reference solution shares, with two planted disguised copies of known solutions correctly caught."
+closest = "The Cartan-Karlhede algorithm is the standard method, and Delgaty and Lake audited perfect-fluid solutions in 1998. This modern audit is unsearched."
+descendant = false
+helps = ["T02", "T04", "T06", "T12"]
+scores = [1, 2, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Likely true, since rediscovered solutions are common; explicit maps are verifiable, but collecting 40 metrics and matching invariants takes work."]
+
+[[idea]]
+id = "T18-42"
+title = "Different names, same universe: finding duplicate dark energy models"
+claim = "Among 40 published dark energy, dark force and modified gravity models, at least five pairs with different stories give identical expansion history and identical linear growth and lensing functions after a change of variables. No current large-scale survey analysis of linear data can separate them."
+why = "Shrinks the crowded list of late-universe models and shows which claimed rivals to standard gravity are really distinct."
+first = "Write each model in the standard set of time-dependent linear functions. Eliminate the field with computer algebra and compare the reduced equations, checking matches numerically in one Boltzmann code."
+kill = "Fewer than two exact pairs exist at linear order, after a planted field-redefined copy is recognised."
+closest = "The effective field theory of dark energy provides the common language, and pairwise equivalences are known. A systematic duplicate search is unsearched."
+descendant = false
+helps = ["T13", "T14", "T17", "T19"]
+scores = [2, 3, 3, 3, 3, 3, 2, 3]
+scorer_notes = ["EFT of dark energy makes degeneracies expected; exact pairs may be trivial field redefinitions, and translating 40 models is slow."]
+
+[[idea]]
+id = "T18-43"
+title = "Models alive in their own field but already dead in another"
+claim = "Of 30 currently cited dark-sector, inflation or unified models with a stated benchmark point, at least three violate at that very point a proved limit from another field, such as positivity, vacuum stability, anomaly matching or a causality condition, that neither the model paper nor its follow-ups mention."
+why = "Kills models by joining two literatures, which is the kind of link between fields that unification needs."
+first = "Fix ten limits as code with their assumptions listed. Pick models by citation rule, plug in their benchmark numbers, and check each assumption before counting a violation."
+kill = "Two or fewer models violate a limit whose assumptions they satisfy. One planted dead model must be caught."
+closest = "Single cases are known, such as positivity against galileons. A blind cross-literature sweep is unsearched."
+descendant = false
+helps = ["T01", "T07", "T08", "T13", "T14", "T17"]
+scores = [3, 2, 3, 2, 2, 3, 3, 3]
+scorer_notes = ["Useful sweep, but assumption-checking is judgement-heavy and threshold of three is arbitrary; finding dead models is likely but individually minor."]
+
+[[idea]]
+id = "T18-44"
+title = "Do public likelihoods mean what their error bars say?"
+claim = "Of ten public compressed likelihoods used to test new physics (galaxy distances, supernovae, neutron star radii, clocks, rotation curves), at least three contain the true value less than 60% of the time when they claim 68%, for mock data drawn from the published error model plus its own stated systematic terms."
+why = "Building block: many claims of dark energy change or new forces rest on two or three sigma from these files."
+first = "Freeze ten datasets and one simple model each. Generate 2,000 mocks per dataset, rerun the published fitting recipe, and count coverage, with a correct Gaussian case as control."
+kill = "Fewer than three of the ten fall below 60% coverage, while a planted likelihood with errors cut by 30% is flagged."
+closest = "Coverage checks exist inside single collaborations. A uniform cross-field audit of the compressed files is unsearched."
+descendant = false
+helps = ["T13", "T15", "T16", "T14", "T19"]
+scores = [1, 3, 3, 3, 3, 4, 3, 4]
+scorer_notes = ["Useful audit, but mocks drawn from the likelihood's own error model should nearly cover by construction, so three failures unlikely."]
+
+[[idea]]
+id = "T18-45"
+title = "Hide a unified theory in toy universes and see if AI can find it"
+claim = "Given only low-energy data from 20 toy universes with a secretly planted unified gauge group and 20 with none, an AI agent team names the right group in at least 8 and claims unification in at most 2 of the empty ones."
+why = "A moonshot at the project's own premise. If agents can't find unification when it is there, or see it when it isn't, their claims about nature mean little."
+first = "First lemma: make five universes with two-loop running, threshold noise and realistic errors, and compute the best possible score by Bayesian model comparison. If that is below 40%, the test is hopeless."
+kill = "Fewer than 8 of 20 planted groups are found, or more than 2 of 20 empty universes draw a unification claim, under rules fixed before unblinding."
+closest = "DiscoverPhysics (2605.26087) hides altered laws in simulated worlds. Planted gauge unification with empty controls is unsearched."
+descendant = false
+helps = ["T07", "T08", "T17", "T20"]
+scores = [2, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Good benchmark idea; the 8 of 20 threshold is arbitrary and success depends on how generously the universes are designed."]

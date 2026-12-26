@@ -1,0 +1,591 @@
+# T08 Why this particle content?. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T08-01"
+title = "Where spacetime ends, electroweak symmetry must break"
+claim = "For free Standard Model fermions, with any number of families, no linear energy-conserving boundary condition preserves the full gauge algebra. The largest gauge subalgebra that any such boundary can preserve is SU(3) x U(1)em, of dimension 9. So the unbroken forces we see are exactly the largest set that a simple edge of space allows."
+why = "Quantum gravity is widely expected to allow spacetime to end. This says which forces can survive at a simple edge, and gives a structural reason for which ones stay unbroken in nature."
+first = "Prove a linear boundary condition needs an invariant symmetric pairing on the fermion representation. Then list all subalgebras of su(3)+su(2)+u(1) with dimension 9 or more and test each one by exact linear algebra."
+kill = "An explicit linear boundary condition with zero normal current that preserves a subalgebra of dimension 10 or more, or a different subalgebra of dimension 9 that also works."
+closest = "Smith and Tong 1912.01602 say it isn't known how to place the Standard Model on a manifold with boundary while keeping electroweak symmetry. The maximal-subgroup question looks unanswered."
+descendant = false
+helps = ["T09", "T10", "T17", "T20"]
+scores = [2, 5, 5, 5, 3, 3, 3, 2]
+scorer_notes = ["Hand check supports it: reality needs full su(3), then only a multiple of Q works. Smith-Tong 1912.01602 leave question open.", "Rattazzi-Redi 0908.4150 already says boundaries break a chiral group to its maximal vector subgroup, naming SU(3)xU(1) for the Standard Model. Extra families don't help: SU(3)xSU(2) leaves (3,2) unpaired.", "An invariant symmetric pairing is just a Majorana or Dirac mass, so this repeats that SU(3)xU(1)em is the largest vectorlike subgroup. Smith-Tong 1912.01602 pose the harder interacting question, untouched here."]
+doubt = "Rattazzi-Redi 0908.4150 already says boundaries break a chiral group to its maximal vector subgroup, naming SU(3)xU(1) for the Standard Model. Extra families don't help: SU(3)xSU(2) leaves (3,2) unpaired."
+
+[[idea]]
+id = "T08-02"
+title = "A discrete gauge symmetry can't give a good axion without domain walls"
+claim = "In any one-field axion model where the fermions get mass from that field and a gauged Z_N has its QCD anomaly cancelled by those fermions alone, the lowest-dimension operator breaking Peccei-Quinn symmetry has dimension at most the domain wall number. Solving the quality problem with f above 4 x 10^8 GeV then needs at least nine walls."
+why = "Links two problems usually treated separately. If gravity breaks global symmetries, the cheapest protection for the axion makes a cosmological wall problem, which restricts how strong CP is solved."
+first = "Write the Z_N-QCD anomaly condition: field charge q times the wall number must vanish mod N. The lowest invariant power N/gcd(q,N) then divides the wall number. Prove it, then test on 1,000 random charge sets."
+kill = "One explicit charge assignment meeting the stated assumptions whose lowest allowed Peccei-Quinn breaking operator has dimension above a non-zero domain wall number."
+closest = "Babu, Gogoladze and Wang hep-ph/0212339 use Green-Schwarz cancellation instead. 2510.17370 and 2602.12345 discuss discrete symmetries and walls. This inequality was not seen in one search."
+descendant = false
+helps = ["T14", "T17", "T07", "T13"]
+scores = [2, 5, 4, 5, 2, 3, 2, 2]
+scorer_notes = ["Short divisibility proof; 2602.12345 already states wall number must be a multiple of the reduced order, nearly the lemma.", "One-line divisibility proof, correct under its assumptions. The usual link between Z_N protection and wall number is familiar (hep-ph/0212339, 2605.29370). Extra scalars, Green-Schwarz terms or pre-inflation breaking all evade it.", "2312.07650 eqs. 7-10 already derive that the wall number is a multiple of N/gcd(q,N), the first invariant power. It also shows those vacua are gauge-equivalent, weakening the nine-wall conclusion."]
+doubt = "2312.07650 eqs. 7-10 already derive that the wall number is a multiple of N/gcd(q,N), the first invariant power. It also shows those vacua are gauge-equivalent, weakening the nine-wall conclusion."
+
+[[idea]]
+id = "T08-03"
+title = "Gravity alone keeps B-L modulo six, so it can't make neutrinos Majorana"
+claim = "In the three-family Standard Model without right-handed neutrinos, every closed spin manifold with any Standard Model gauge bundle changes B-L by a multiple of six. So smooth gravitational instantons of this type can never generate the two-unit operator that gives neutrinos Majorana masses. With one family, they could."
+why = "A clean link between gravity, the family number and neutrino mass. It says which gravitational effect can't be the source of neutrino mass."
+first = "Compute the B-L index with the Atiyah-Singer theorem: mixed gauge parts cancel, leaving families times the Dirac index, which is even on closed spin four-manifolds by Rokhlin's theorem."
+kill = "A closed spin four-manifold with an allowed Standard Model bundle, including Z6-quotient bundles, whose net B-L change is not divisible by six."
+closest = "Putrov and Wang 2302.14862 on B-L and the gravitational anomaly; Dvali and Funcke on neutrino masses from gravity. The mod-six selection rule applied to the Weinberg operator is unsearched beyond one query."
+descendant = false
+helps = ["T12", "T17", "T04", "T20"]
+scores = [3, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Index plus Rokhlin gives a two-line proof; Putrov-Wang 2302.14862 and Wang 2501.00607 hold the ingredients, not this selection rule. Restricted to closed spin manifolds.", "Essentially published: Byakti et al. 1707.03837, section 3.2, finds lepton number's K3 anomaly is 6, so Z6 survives, and notes no Majorana mass. Rokhlin only generalises it. Non-compact and non-spin cases remain.", "Index argument is right and short. But closed spin manifolds exclude the Eguchi-Hanson backgrounds where lepton violation is claimed (1808.01796, 2509.22788), so 'gravity can't' is oversold. Putrov-Wang 2302.14862 close."]
+doubt = "Essentially published: Byakti et al. 1707.03837, section 3.2, finds lepton number's K3 anomaly is 6, so Z6 survives, and notes no Majorana mass. Rokhlin only generalises it. Non-compact and non-spin cases remain."
+
+[[idea]]
+id = "T08-04"
+title = "Can one family have a gauge-protected stable proton?"
+claim = "With a single family, any anomaly-free, family-independent discrete gauge symmetry must allow the operator QQQL, so it can't forbid proton decay. With n families, protection is possible exactly when n is at least two. Stable matter protected by a gauge symmetry therefore needs family replication."
+why = "Gives a consistency-based use for having more than one family. It doesn't pick three, and it says so."
+first = "Note that for one family the SU(2) instanton vertex is QQQL itself, so an anomaly-free charge must leave it neutral. For n of two or more, build an explicit Z_n example and check every anomaly including gravity."
+kill = "An anomaly-free family-independent discrete symmetry for one family that forbids QQQL without new light fermions, or proof that no n = 2 example passes the full anomaly test."
+closest = "Ibanez and Ross on discrete gauge anomalies and baryon triality. The one-family no-go may be implicit there; unsearched in this form."
+descendant = false
+helps = ["T07", "T17", "T12"]
+scores = [2, 5, 4, 5, 2, 3, 2, 2]
+scorer_notes = ["One-line anomaly argument, correct. Koren 2204.01741 already notes anomaly-free baryon-plus-lepton subgroup forbids proton decay only for more than one generation."]
+
+[[idea]]
+id = "T08-05"
+title = "Six-dimensional anomaly argument for three families under modern rules"
+claim = "In the six-dimensional Standard Model, the known condition that the family number is a multiple of three survives for all four global forms of the gauge group (quotients by 1, Z2, Z3 and Z6), but is removed as soon as one self-dual tensor field with integer couplings joins the anomaly cancellation."
+why = "This is one of the very few arguments that singles out three. Knowing its exact escape route tells us how much to trust it."
+first = "Write the eight-form anomaly polynomial with exact rationals for each quotient, then test integrality on a generating set of bundles and add a factorised tensor term with an integer lattice."
+kill = "The multiple-of-three condition fails for one quotient without any tensor, or an integrality proof shows that a tensor can't relax it."
+closest = "Dobrescu and Poppitz hep-ph/0102010; Davighi and Lohitsiri on six-dimensional anomalies and bordism. The quotient-by-quotient table with tensors is unsearched."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [2, 3, 4, 4, 2, 2, 3, 2]
+scorer_notes = ["Clear exact arithmetic, but six-dimensional anomalies and tensors are largely worked out (Dobrescu-Poppitz, Davighi-Lohitsiri); quotient bundles need care."]
+
+[[idea]]
+id = "T08-06"
+title = "Is three the last family number with a metastable vacuum?"
+claim = "Keep the measured couplings at the top mass and add complete families with negligible Yukawa couplings at 10 TeV. At three-loop running, the Higgs potential is metastable for the observed three families and absolutely stable up to the Planck scale for four, five, six or seven. Gauge couplings blow up below the Planck scale from eight."
+why = "Tests whether the odd near-instability of our vacuum is tied to the family number. Our one-loop-plus check gives a marginal yes at four, so better running decides it."
+first = "Run three-loop equations with n-dependent gauge coefficients, two-loop matching at the top mass, and scan the 2 sigma box of top mass, strong coupling and Higgs mass."
+kill = "The quartic coupling still goes negative below the Planck scale for four families at central inputs, or changes sign within 1 sigma of them."
+closest = "Buttazzo et al. 1307.3536 for the three-family case; studies of vector-like fermions and vacuum stability exist. The count as a function of family number is unsearched."
+descendant = false
+helps = ["T04", "T07", "T14"]
+scores = [1, 5, 4, 3, 3, 2, 3, 1]
+scorer_notes = ["Standard three-loop running settles it quickly, but the count depends on an arbitrary 10 TeV scale and says little about why three."]
+
+[[idea]]
+id = "T08-07"
+title = "Total asymptotic freedom sets a minimum number of families"
+claim = "In Pati-Salam theory with the smallest scalar content that breaks it to the Standard Model and gives fermion masses, demanding that all gauge, Yukawa and quartic couplings fade away at high energy gives a lower limit on the family number. That limit is above three, so exactly three families always need extra vector-like matter."
+why = "Asymptotic freedom is usually read as an upper limit on families. A lower limit from the scalar sector would be a new, sharp constraint on unified theories valid to infinite energy."
+first = "Get one-loop beta functions for scalars (4,1,2)+(1,2,2), turn the fixed-flow conditions into polynomial equations, and solve them exactly for each family number from 1 to the loss of gauge freedom."
+kill = "A real, stable fixed-flow solution at three families with no extra fermions, or no solution at any family number."
+closest = "Giudice, Isidori, Salvio and Strumia 1412.2769; Pelaggi, Strumia and Vignali 1507.06848, who found trinification needs three families plus extra fermions. A minimum-family theorem is unsearched."
+descendant = false
+helps = ["T07", "T04", "T17"]
+scores = [3, 4, 4, 4, 2, 3, 4, 2]
+scorer_notes = ["One-loop algebra is standard; Giudice et al. and Holdom-Ren-Zhang 1412.5540 already built such Pati-Salam models, so check overlap first."]
+
+[[idea]]
+id = "T08-08"
+title = "Gravity's positivity limit on the lightest charged particle"
+claim = "Under the usual assumption that the graviton pole costs nothing beyond Planck-suppressed corrections, light-by-light scattering in the Standard Model up to 10^16 GeV forces the lightest charged fermion to be heavier than one thousandth of the electron mass. So gravity forbids arbitrarily small charged Yukawa couplings."
+why = "Would tie a fermion mass, the least understood part of the Standard Model, directly to gravity. The graviton-pole assumption is doing real work and may fail."
+first = "Reproduce the published cut-off for the real electron mass from the one-loop amplitudes, then vary the electron mass at fixed cut-off and solve for the smallest value allowed."
+kill = "The published cut-off can't be reproduced, or the lower limit is below a thousandth of the electron mass, or it changes sign within the allowed range of the unknown Regge term."
+closest = "Aoki, Loc, Noumi and Tokuda 2104.09682 compute the cut-off at the known electron mass. Turning it round into a Yukawa floor was not found in one search."
+descendant = false
+helps = ["T01", "T02", "T17"]
+scores = [3, 5, 2, 3, 2, 2, 2, 2]
+scorer_notes = ["Follows by scaling 2104.09682's cut-off with electron mass; unknown Regge term can rescue or kill it, so test is soft."]
+
+[[idea]]
+id = "T08-09"
+title = "Preon theories whose bound states are exactly three families"
+claim = "No asymptotically free chiral SU(N) gauge theory with N up to 8, with fermions in the fundamental, symmetric and antisymmetric representations, has massless three-fermion bound states that match all anomalies of an embedded Standard Model group and form exactly three families with no exotics."
+why = "Compositeness would explain replication without a flavour group. A complete finite search would either close the simplest version or hand over a candidate."
+first = "List the anomaly-free theories, build the three-fermion composites and solve 't Hooft matching as an integer program. First recover the known Bars-Yankielowicz and Georgi-Glashow solutions, and publish how many theories match at all. Then filter for three families."
+kill = "One theory in the list with a non-negative integer solution giving three chiral families and no other chiral states. Failure to recover the known solutions voids the search."
+closest = "Bars-Yankielowicz and Georgi-Glashow chiral models; Bolognesi, Konishi and Luzi on their dynamics. A systematic three-family search in this form is unsearched."
+descendant = false
+helps = ["T09", "T10", "T07", "T18"]
+scores = [3, 2, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Finite integer search with known solutions to recover, but matching alone doesn't settle dynamics and embeddings multiply choices."]
+
+[[idea]]
+id = "T08-10"
+title = "Lie superalgebras and three families"
+claim = "No real form of a simple Lie superalgebra of total dimension at most 300 has an odd part that, under the Lorentz algebra times the Standard Model algebra, contains three chiral families of left-handed fermions without matching mirror fermions."
+why = "A no-go for a favourite unification idea: putting gravity, forces and matter in one algebra. It would extend the known E8 obstruction to the whole family of super versions."
+first = "Use the classification of simple superalgebras. For each, list embeddings of sl(2,C) times the Standard Model algebra in the even part, and compare left-handed content with its conjugate."
+kill = "One embedding with a net chirality of exactly three families. The code must first reproduce the published E8 no-go as a check."
+closest = "Distler and Garibaldi proved there is no such embedding in E8. The extension to superalgebras is unsearched."
+descendant = false
+helps = ["T17", "T07", "T18"]
+scores = [3, 5, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Classification makes it short: sl(m/n), osp odd parts are self-dual, strange P(n) needs one check. No published superalgebra version found.", "Quick argument: odd part is self-dual for all basic and strange-Q cases, hence vectorlike; P(n) also pairs up; Cartan types are too small. So true and easy. Extends Distler-Garibaldi 0905.2658.", "Closest 0905.2658 (E8 only). Finite classification, but p(n) and W(n) odd parts are genuinely chiral, so the search could fail or find a loophole. Many real forms to list."]
+
+[[idea]]
+id = "T08-11"
+title = "Auditing the framing-anomaly argument for three families"
+claim = "The argument that 24 units of central charge force three families fails without one extra assumption: that no invertible gapped hidden sector is present. Adding a hidden sector carrying a multiple of 8 units makes every family number consistent, so the argument fixes the family number only modulo that choice."
+why = "The argument is one of the most striking recent explanations of three. An exact statement of its hidden assumption is worth having either way."
+first = "Rewrite the published chain of reasoning as a list of bordism invariants, compute each for n families, and add E8-type invertible sectors to see which congruences survive."
+kill = "A proof within the published assumptions that such hidden sectors are forbidden or change low-energy physics, which would make three a real prediction."
+closest = "Work by Juven Wang and collaborators on the family puzzle, c = 24 and framing anomalies. We haven't opened a rebuttal; unsearched."
+descendant = false
+helps = ["T17", "T02", "T10"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["E8 invertible sectors shift c by 8, so the loophole is plausible, but the result depends on how the argument's assumptions are read."]
+
+[[idea]]
+id = "T08-12"
+title = "Can gravity's own chirality make the matter excess?"
+claim = "With the present limit on primordial gravitational waves (tensor ratio below 0.036) and any cut-off at or below the Planck scale, the baryon excess made from lopsided gravitational waves through the lepton-number gravity anomaly falls short of the observed value by at least a factor of 100 in every single-field model with a Chern-Simons coupling."
+why = "This is the one route where gravity by itself makes matter, because the Standard Model has three left-handed neutrinos with no partners. A general bound would settle whether it can work."
+first = "Reproduce the original estimate, then maximise the lepton number over all coupling histories using the wave amplitude and ghost-free conditions as constraints in a one-dimensional optimisation."
+kill = "A ghost-free coupling history within the tensor limit that gives the observed asymmetry, 9 x 10^-11, with the integral dominated below the cut-off."
+closest = "Alexander, Peskin and Sheikh-Jabbari on gravitational leptogenesis; Caldwell and Devulder on gauge-field versions. A coupling-independent maximum is unsearched."
+descendant = false
+helps = ["T14", "T01", "T12"]
+scores = [2, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Suppression widely argued since Alexander-Peskin-Sheikh-Jabbari; 'every history' meets reheating and cut-off loopholes such as a stiff era."]
+
+[[idea]]
+id = "T08-13"
+title = "Fluxed gravitational instantons and axion quality"
+claim = "On Eguchi-Hanson space, every hypercharge flux allowed by the Standard Model gives fermion zero modes in all three families, so the axion potential these instantons make is suppressed by small Yukawa couplings from each family. The resulting shift of the strong CP angle stays under 10^-10 for axion scales up to 10^12 GeV."
+why = "Asks whether replication of light families shields the axion from gravity. If so, flavour and the strong CP problem are linked through quantum gravity."
+first = "Compute the index for each multiplet on Eguchi-Hanson space with boundary terms, for each allowed flux, in exact arithmetic. Then close the zero modes with measured Yukawa couplings."
+kill = "One allowed flux with no zero modes that couples to the axion, or an induced angle above 10^-10 at the smallest consistent instanton size."
+closest = "Papers on gravitational and 'coloured' gravitational instantons and the axion exist. The per-family zero-mode count with hypercharge flux is unsearched."
+descendant = false
+helps = ["T04", "T12", "T17"]
+scores = [2, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Index is easy and identical per family. Charged gravitational instantons (Arunasalam-Kobakhidze) are close; the size cut-off makes the angle bound adjustable."]
+
+[[idea]]
+id = "T08-14"
+title = "Does unification destroy the vacuum-energy cancellation at three families?"
+claim = "The Boyle-Turok cancellation needs exactly four two-component fermions per gauge boson. Among unified groups with whole Standard Model families of 16, SO(10), E6, Pati-Salam and left-right symmetry never satisfy it, and SU(5) does only with six families. So with three families the idea is incompatible with these unified groups."
+why = "The proposal is a rare claimed reason for three families. This shows it can't be combined with standard unification without extra matter chosen to fit."
+first = "Solve the three linear conditions with exact rationals, confirm they collapse to one rule, then test each group's gauge boson and fermion counts."
+kill = "A listed group for which three families satisfy all three conditions without extra fermions, or an error in the collapse to one rule."
+closest = "Boyle and Turok 2110.06258 and 2302.00344; a 2026 critique, 2603.05683, attacks the ghosts instead. The unification angle was not seen; unsearched."
+descendant = false
+helps = ["T07", "T17", "T04"]
+scores = [2, 5, 3, 5, 3, 2, 2, 1]
+scorer_notes = ["Counting arithmetic is right and quick; Boyle-Turok 2110.06258 text never mentions GUTs. Constrains one speculative proposal, so modest payoff."]
+
+[[idea]]
+id = "T08-16"
+title = "How special is the Standard Model among small chiral theories?"
+claim = "List every anomaly-free chiral gauge theory of rank at most four with at most 16 left-handed fermions in one irreducible set. Fewer than 5% have all three of these features: charges fixed by anomalies up to scale, every fermion able to gain mass from a single scalar, and a leftover unbroken long-range force."
+why = "Turns 'why this content?' into a measured base rate. A high fraction would mean the content needs little explaining."
+first = "Enumerate gauge algebras and small representations, solve gauge, gravitational and SU(2) global anomaly conditions with integer arithmetic, and check the three features by group theory."
+kill = "The fraction is 5% or more, or the Standard Model family fails to appear in the output, which would show that the enumeration is broken."
+closest = "Geng and Marshak, and Foot et al., on uniqueness of the family. 'Grand-unification Theory Atlas' 2507.06368 is a recent relative. The base rate itself is unsearched."
+descendant = false
+helps = ["T07", "T17", "T18"]
+scores = [2, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Finite enumeration is doable, but the 5% threshold depends on the chosen measure and charge normalisation; Allanach-type atlases are close."]
+
+[[idea]]
+id = "T08-17"
+title = "Do modern anomaly rules say anything new about the family number?"
+claim = "For every family-independent Z_N gauge symmetry of the Standard Model with right-handed neutrinos, N up to 36, the full modern (Dai-Freed) anomaly conditions limit the family number no more than the older instanton conditions of Ibanez and Ross do. So the newer topology adds no new reason for three families in this class."
+why = "Closes off, or finds, a topological explanation of three families among the simplest discrete symmetries."
+first = "Compute perturbative and Dai-Freed anomalies for each charge vector using published bordism formulae in exact integer arithmetic, and tabulate the allowed n."
+kill = "One symmetry in range where the older conditions allow a family number that the full conditions forbid."
+closest = "Garcia-Etxebarria and Montero 1808.00009 derive Dai-Freed conditions, including one needing multiples of three; Wan and Wang studied Z4 cases. A complete old-versus-new table is unsearched."
+descendant = false
+helps = ["T17", "T07", "T18"]
+scores = [2, 5, 4, 5, 2, 2, 3, 2]
+scorer_notes = ["1808.00009's mod-9 condition for Z3 already exceeds old mod-3 rule for a lone charged neutrino, so claim probably false.", "Finite table. 1808.00009 already finds baryon triality needs multiples of three and beats linear Ibanez-Ross; with SU(2) instanton condition included the old rules seem to match. 'Older conditions' needs defining.", "Garcia-Etxebarria-Montero 1808.00009 and Hsieh 1808.02881 already compare with Ibanez-Ross and find the triality family constraint. Only a finite table remains, though it is exact and quick."]
+
+[[idea]]
+id = "T08-18"
+title = "Would a fractional charge rule out simple-group unification?"
+claim = "SU(7) is the smallest simple, simply connected gauge group with anomaly-free chiral matter that contains three Standard Model families and yet allows an isolated particle of fractional electric charge. For every smaller group, the low-energy gauge group must be the Z6 quotient, so one such particle would rule them all out."
+why = "Makes a single discovery decisive for a named list of unified theories, using only the global form of the gauge group."
+first = "List embeddings of the Standard Model algebra in all simple groups of rank up to six, find the kernel of each embedding, and check chiral family content by branching rules."
+kill = "A smaller group with three chiral families whose kernel is not Z6, or proof that SU(7) has no such anomaly-free example."
+closest = "Li and Wilczek on the price of fractional charge, and 1980s SU(7) models with fractional charges; recent work on the Z6 quotient, such as 2309.03937. The minimality claim is unsearched."
+descendant = false
+helps = ["T07", "T16", "T17"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Finite group-theory enumeration with sharp counterexample; Li-Wilczek and old SU(7) models are close, minimality itself looks unstated."]
+
+[[idea]]
+id = "T08-19"
+title = "Families from antisymmetric matter: which number is favoured?"
+claim = "Take SU(N) theories, N from 5 to 21, with matter in antisymmetric representations at any multiplicity. Among irreducible anomaly-free sets that also keep the gauge force asymptotically free, three is the most common net family number above one."
+why = "Georgi's 1979 idea is the cleanest group-theory source of family number. This asks if three is typical, not just possible."
+first = "Enumerate signed multiplicities with exact integer anomalies, filter by the one-loop gauge coefficient, and count families by branching to SU(5). Our quick run, without the freedom filter, found SU(11) is the only no-repeat case giving three."
+kill = "Two, four or any other number above one is at least as common as three in the complete list."
+closest = "Georgi 1979, 'Towards a grand unified theory of flavor', later SU(N) family models, and the 2025 atlas 2507.06368. This histogram with the freedom filter is unsearched."
+descendant = false
+helps = ["T07", "T17"]
+scores = [2, 4, 5, 4, 3, 2, 3, 2]
+scorer_notes = ["Finite exact enumeration with clean failure; two families probably beat three. Family models by Georgi and Frampton make area familiar."]
+
+[[idea]]
+id = "T08-20"
+title = "The 331 explanation of three families forbids only one family"
+claim = "In SU(3) x SU(3) x U(1) models, if lepton families may sit in different representations, as quark families already do, anomaly-free solutions exist for every number of families except one, at every value of the model's charge parameter. Three is singled out only by assuming that all lepton families are alike."
+why = "These models are often advertised as explaining the family number. The audit states exactly which input does the work."
+first = "With k the difference between triplet and antitriplet quark families, the lepton difference must be 3k. Show k = 0 works for even numbers and k = 1 or -1 for odd numbers from three up. Then check all six anomaly sums symbolically."
+kill = "A family number above one, or a value of the charge parameter, for which some anomaly sum can't be cancelled with whole Standard Model families."
+closest = "arXiv:2506.16693 lists two-family and three-family sets for any charge parameter in a flipped trinification model. Ponce, Florez and Sanchez classified 331 sets for some charges. The all-numbers statement wasn't seen; not fully searched."
+descendant = false
+helps = ["T07", "T17"]
+scores = [2, 5, 4, 5, 1, 2, 3, 2]
+scorer_notes = ["One-family anomaly-free 331 models from the E6 27 exist: Ponce-Florez hep-ph/0103100, Sanchez-Ponce-Martinez hep-ph/0103244. The 'except one' claim fails."]
+settled = true
+
+[[idea]]
+id = "T08-21"
+title = "Massless-quark solution of strong CP and the family number"
+claim = "The scheme that solves strong CP by joining colour to a gauged SU(n) family group, using small instantons with fractional charge, works only if the family number shares a factor with the number of colours. For three colours that means three, six or nine families, and among family groups up to SU(9) no other mechanism fills the gaps."
+why = "Would make a solution of the strong CP problem depend on having three families, a rare link between two puzzles."
+first = "For each n up to 9, find the centre quotient acting trivially on the quarks, list fractional instanton charges, and check whether they break the unwanted chiral symmetry down to a harmless one."
+kill = "A consistent version with a family number not divisible by three, or an anomaly that kills the three-family case."
+closest = "Cordova, Hong and Koren, 'Non-invertible Peccei-Quinn symmetry and the massless quark solution', 2402.12453, note the three-by-three coincidence. The full n scan is unsearched."
+descendant = false
+helps = ["T07", "T09", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 2, 2]
+scorer_notes = ["Cordova-Hong-Koren 2402.12453 already tie it to matching families and colours; common-factor condition is simple centre arithmetic."]
+
+[[idea]]
+id = "T08-22"
+title = "Largest family symmetry you can gauge without new fermions"
+claim = "With only the 45 known fermion states, no SU(3) family symmetry that acts on leptons can be gauged alongside the Standard Model. The largest semisimple family symmetry has dimension 11: SU(3) acting on quarks times an SU(2) acting on leptons. Adding three right-handed neutrinos allows SU(3) on leptons too."
+why = "Would mean that a fully gauged explanation of three-fold replication already predicts right-handed neutrinos, and so a route to neutrino mass."
+first = "List subgroups of U(3)^5 up to conjugation, compute all cubic, mixed hypercharge, gravitational and SU(2) global anomalies exactly, and sort by dimension."
+kill = "An anomaly-free semisimple family group of dimension above 11 acting on the 45 states, or an SU(3) that acts non-trivially on leptons."
+closest = "Allanach, Gripaios and Tooby-Smith on semisimple extensions of the Standard Model algebra. The maximal case without right-handed neutrinos is unsearched."
+descendant = false
+helps = ["T07", "T17"]
+scores = [2, 5, 5, 5, 2, 2, 2, 2]
+scorer_notes = ["Hand check of cubic and hypercharge conditions supports 11 and the lepton no-go; Allanach et al. 2104.14555 assume three singlets.", "By hand: colour-weighted cubic and hypercharge sums forbid lepton SU(3), leaving 11 dimensions. That gauged lepton SU(3) needs right-handed neutrinos is old (Yanagida 1979); catalogue in 2104.14555.", "Kribs hep-ph/0304256 already shows gauged SU(3) family symmetry needs right-handed neutrinos by an odd-sum argument. My check agrees; the dimension-11 maximum is a small addition."]
+
+[[idea]]
+id = "T08-23"
+title = "Are popular discrete flavour models secretly anomalous?"
+claim = "Take the 30 most-cited lepton-mixing models based on A4, S4 or Delta(27). In more than half, the full finite flavour group, with its extra cyclic factors, has an uncancelled QCD, electroweak or gravitational anomaly, so it can't be an exact gauge symmetry without extra matter the papers don't mention."
+why = "Quantum gravity is expected to allow only gauged symmetries. This tests how many flavour explanations survive that demand."
+first = "Code published anomaly formulae for finite groups, feed in each paper's charge table, and record failures. Check first on one model whose anomaly status is already published."
+kill = "Fifteen or fewer of the 30 fail, or the code disagrees with the published test case."
+closest = "Talbert's 'Pocket formulae for non-Abelian discrete anomaly freedom' and Gripaios on anomalies of finite groups. A model-by-model audit is unsearched."
+descendant = false
+helps = ["T17", "T02", "T18"]
+scores = [2, 3, 3, 3, 3, 2, 3, 3]
+scorer_notes = ["Formulae exist, but hand-coding 30 models is slow and anomalies can be cancelled by heavy matter, blunting the verdict."]
+
+[[idea]]
+id = "T08-24"
+title = "Survivors of the JUNO cut: symmetry or luck?"
+claim = "Scan every finite subgroup of SU(3) up to order 2,000 as a lepton flavour group. The number of predicted mixing patterns that still agree with JUNO and global neutrino data is no larger than the number expected by drawing the same number of mixing matrices at random from the uniform distribution."
+why = "If true, the match between small groups and neutrino mixing isn't evidence for a flavour symmetry. That is a base rate the field needs."
+first = "Generate the groups and their residual-symmetry mixing patterns (known infinite series cover most), count distinct patterns within 3 sigma, and compare with Haar-random draws."
+kill = "Survivors exceed the random expectation at more than 99% confidence after removing duplicates."
+closest = "2511.19408 finds which A4, S4 and A5 patterns survive JUNO. Earlier group scans exist, for example by Yao and Ding. A random-matrix null test is unsearched."
+descendant = false
+helps = ["T18", "T16"]
+scores = [2, 3, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Known group lists make the scan finite and the null test clear; priors on residual symmetry choices blur 'number of patterns'."]
+
+[[idea]]
+id = "T08-25"
+title = "Placebo test for modular flavour models"
+claim = "Fit the smallest-parameter modular lepton models (weights up to 6, levels 3 to 5) to scrambled neutrino and charged-lepton data drawn from an anarchic prior. The best of them fits at least 5% of the fake universes as well as it fits the real one."
+why = "Modular symmetry is a leading string-inspired theory of flavour. A placebo test shows whether its good fits mean anything."
+first = "Pick six published models, reproduce one published fit, then refit each to 1,000 fake data sets with the same relative errors using global optimisation."
+kill = "Fewer than 1% of placebo data sets are fitted as well as the real data by the best model, after counting all six attempts."
+closest = "Feruglio 2017 started the field, and many fits followed. We know of no published placebo test; unsearched."
+descendant = false
+helps = ["T02", "T18", "T20"]
+scores = [2, 4, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Good placebo test with cheap fits. Scrambling prior and choice of six models affect the 5% threshold."]
+
+[[idea]]
+id = "T08-26"
+title = "Do any flavour theories beat a lookup table?"
+claim = "Count, in bits, the cost of stating a model's structure and parameters plus its misfit. Then no published flavour model with a fit to all quark and lepton masses and mixings beats the simple list of measured values by more than 10 bits."
+why = "Gives one fair score for theories of flavour, so future proposals can be judged by compression instead of taste."
+first = "Fix a public code for groups, charges and real parameters in advance, encode ten published models with complete fits, and compute total description lengths at current experimental precision."
+kill = "One of the ten saves more than 10 bits under the fixed code and under one alternative code chosen before scoring."
+closest = "Bayesian comparisons of a few flavour models exist, and 2605.09651 studies chance for Koide's formula. A description-length league table is unsearched."
+descendant = false
+helps = ["T18", "T07", "T20"]
+scores = [2, 4, 3, 2, 3, 2, 3, 2]
+scorer_notes = ["Outcome rests on coding choices for structure; amusing audit, weak physics constraint."]
+
+[[idea]]
+id = "T08-27"
+title = "Is the down-quark to lepton mass pattern a coincidence?"
+claim = "Run down-type quark and charged-lepton masses to 2 x 10^16 GeV. Among all triples of simple ratios built from 1, 2, 3 and 4, at least 5% match the three mass ratios as well as the famous pattern (1, 1/3, 3) does, once running and threshold uncertainties up to 10% are allowed."
+why = "This pattern is among the best-known hints for grand unification. A proper base rate says how strong a hint it is."
+first = "Use published running masses with two-loop evolution, define the finite set of ratio triples in advance, and rank all of them by fit."
+kill = "Fewer than 1% of the triples fit as well as the famous pattern."
+closest = "Georgi and Jarlskog 1979; Antusch and Maurer on alternative unified mass ratios. A full look-elsewhere count is unsearched."
+descendant = false
+helps = ["T07", "T18"]
+scores = [2, 5, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Quick, preset count; result depends on the 10% threshold tolerance and the choice of ratio family. A base rate, not new physics."]
+
+[[idea]]
+id = "T08-28"
+title = "Does V_ub test random-charge flavour models at all?"
+claim = "In Froggatt-Nielsen models with complex Gaussian order-one coefficients, the ratio /V_ub/ / (/V_us/ /V_cb/) has the same median, within 20%, for every charge choice that gives realistic hierarchies, and the measured value near 0.4 lies in the central 68% range for all of them. So it can't tell these models apart."
+why = "Shows which numbers in quark mixing carry information about flavour and which are automatic."
+first = "Sample 10^6 random matrices for each of about 50 charge assignments, compute the ratio, and derive its limiting distribution analytically for strong hierarchy."
+kill = "Two realistic charge choices whose medians differ by more than 50%, or the measured value outside the central 95% range for one of them."
+closest = "Von Gersdorff 1705.05430 on hierarchies from random matrices, and other Froggatt-Nielsen scans. The universality of this ratio is unsearched."
+descendant = false
+helps = ["T18", "T07"]
+scores = [1, 5, 4, 4, 2, 2, 3, 1]
+scorer_notes = ["Easy Monte Carlo; the charge cancellation in V_ub/(V_us V_cb) is textbook Froggatt-Nielsen, leaving only universality of the distribution."]
+
+[[idea]]
+id = "T08-29"
+title = "Quark mixing from least entanglement: prediction or side effect?"
+claim = "The published link between small quark mixing and minimal entanglement in fermion scattering is mostly automatic. For random fermion mass spectra with similar hierarchies, minimising the same entanglement measure gives angles as close to the measured ones, relative to chance, in at least 20% of trials."
+why = "Tests a bold claim that quantum information fixes the pattern of matter, using an impostor test."
+first = "Reproduce the published entanglement minimum for the measured masses, then repeat with 2,000 random spectra and compare to a pre-set closeness score."
+kill = "Fewer than 2% of random spectra do as well as the real one, which would make the link worth serious study."
+closest = "Thaler and Trifinopoulos on flavour patterns and quantum entanglement. We know of no random-spectrum test; unsearched."
+descendant = false
+helps = ["T11", "T18", "T20"]
+scores = [2, 4, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Clean impostor test of a published entanglement-flavour claim; both outcomes useful, though 2 to 20% leaves an undecided zone."]
+
+[[idea]]
+id = "T08-30"
+title = "Is the dark energy and neutrino mass coincidence surprising?"
+claim = "Build every energy scale of the form v^a M^b with small rational exponents, times Standard Model couplings to powers up to two. In at least 30% of trials with a dark energy scale drawn evenly in its logarithm over the same range, one of these scales lands as near to it as the neutrino mass does to the real one."
+why = "This coincidence is often used to argue for a common origin of dark energy and neutrino mass. A base rate says how much weight it deserves."
+first = "Fix the list of allowed expressions in advance, generate all distinct values, and measure what share of the logarithmic range lies within the observed distance of one."
+kill = "The covered share is under 5% for the pre-set list, which would make the coincidence unlikely to be luck."
+closest = "Many papers note the coincidence, including mass-varying neutrino models. A pre-registered count of this kind is unsearched."
+descendant = false
+helps = ["T13", "T14", "T18"]
+scores = [1, 5, 3, 4, 3, 1, 3, 2]
+scorer_notes = ["Trivial to compute; answer depends on the chosen expression list, so it persuades few."]
+
+[[idea]]
+id = "T08-32"
+title = "A certified proof that the Higgs quartic coupling turns negative"
+claim = "With the published three-loop equations and two-loop matching, and treating missing orders as a stated error band, interval arithmetic proves that the quartic coupling is negative somewhere below 10^18 GeV for every point in the 1 sigma box of top mass, strong coupling and Higgs mass."
+why = "Replaces plots with a certificate for a fact that many quantum gravity arguments take as input."
+first = "Code the equations in a validated ODE solver, cover the input box with sub-boxes, and prove the sign in each. Compare with a standard high-precision run."
+kill = "One sub-box where the enclosure proves the quartic stays positive all the way to 10^18 GeV."
+closest = "Buttazzo et al. 1307.3536 and later updates give floating-point versions. An interval-arithmetic certificate is unsearched."
+descendant = false
+helps = ["T18", "T04", "T14"]
+scores = [1, 4, 3, 5, 3, 3, 3, 3]
+scorer_notes = ["Result known in floating point (Buttazzo et al); certificate straightforward, though the theory band may leave one-sigma corners undecided."]
+
+[[idea]]
+id = "T08-33"
+title = "Can Planck-scale physics quietly shorten the vacuum's life?"
+claim = "Take any weakly coupled completion with one heavy scalar of mass above 10^17 GeV and a potential bounded below. Integrating it out can never cut the electroweak vacuum's lifetime below the age of the universe unless the full potential already has a second deep minimum along the heavy field direction."
+why = "Decides whether low-energy vacuum lifetime estimates can be trusted without knowing quantum gravity, or whether they are hostage to it."
+first = "Compute two-field bounce solutions for the full potential and for its effective version, reproduce one published fast-decay example, then search the coupling space for a violation."
+kill = "One bounded two-field potential with no extra deep minimum and a decay time below the age of the universe."
+closest = "Branchina, Messina and Sher 1408.5302 show large effects from added operators, and 1806.11059 looks at protection. The one-heavy-scalar no-go is unsearched."
+descendant = false
+helps = ["T01", "T14", "T02"]
+scores = [2, 3, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Two-field bounce search can yield a counterexample, though 'no second deep minimum' is slippery when the Standard Model potential already has one."]
+
+[[idea]]
+id = "T08-34"
+title = "Exactly one way for the vacuum to decay, whatever the curvature coupling"
+claim = "The gravitating Higgs bounce has exactly one negative mode for every non-minimal curvature coupling between -10 and 10, once the constraint is treated correctly. The proof carries over this repository's zero-crossing count: the bounce's field derivative has no interior zero, so there is just one unstable direction."
+why = "A decay rate only makes sense with exactly one negative mode. It is a building block, not a unification claim."
+first = "Write the reduced fluctuation operator with curvature coupling, find the bounce by shooting, and count negative modes by Sturm oscillation for a grid of couplings."
+kill = "A coupling in the range with zero, two or more negative modes in the gauge-invariant operator, confirmed at two resolutions."
+closest = "R16 and G06 here. Lavrelashvili and others studied negative modes with gravity, and Rajantie and Stopyra the coupled Higgs bounce. The full range is unsearched."
+descendant = true
+helps = ["T19", "T14", "T06"]
+scores = [2, 3, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Finite Sturm count, but negative-mode results depend on gauge reduction and sign flips of the kinetic factor; a proof over the whole range is uncertain."]
+
+[[idea]]
+id = "T08-35"
+title = "Least extra matter that makes the Planck-scale Higgs prediction work"
+claim = "Demanding a zero quartic coupling at the Planck scale predicts a Higgs a few GeV too heavy with today's top mass. One vector-like quark doublet with the usual hypercharge and no Yukawa couplings, anywhere between 2 and 100 TeV, lowers the prediction to within 1 sigma of 125.2 GeV, and no smaller addition of charged fermions does."
+why = "Asymptotic safety and other quantum gravity ideas make this boundary condition. This says exactly what else they would need."
+first = "Run two- and three-loop equations downwards from zero quartic at the Planck scale for each small vector-like multiplet, ordered by its contribution to the gauge running."
+kill = "A smaller multiplet also reaches 1 sigma, or the quark doublet misses by more than 2 sigma everywhere in that mass range."
+closest = "Shaposhnikov and Wetterich 2009 made the prediction, and many extensions exist. The ordered minimal list with current inputs is unsearched."
+descendant = false
+helps = ["T04", "T07"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Standard running, but result hinges on top mass, strong coupling and matching choices; many vector-like extensions studied."]
+
+[[idea]]
+id = "T08-36"
+title = "Why is there a photon? Counting vacua with several Higgs doublets"
+claim = "For random Higgs potentials with N doublets that are bounded below and have a broken vacuum, the fraction whose deepest vacuum keeps electromagnetism unbroken falls steadily with N, from about a half at N = 2 to below 10% at N = 4. A massless photon is therefore evidence for few Higgs doublets."
+why = "Connects the simplest fact about light to the unexplained choice of one Higgs doublet."
+first = "Sample quartics from a basis-independent Gaussian prior, test boundedness, and find global minima by polynomial solving for N = 2 and many-start descent for N = 3 and 4."
+kill = "The fraction stays above 30% at N = 4, or doesn't fall with N, under two different basis-independent priors."
+closest = "Barroso, Ferreira and Santos on neutral versus charge-breaking vacua in two-doublet models. The scaling with N is unsearched."
+descendant = false
+helps = ["T07", "T18", "T14"]
+scores = [1, 5, 3, 3, 2, 2, 2, 2]
+scorer_notes = ["Easy sampling, but fraction depends on the prior and says nothing firm about why photons exist. No published count found."]
+
+[[idea]]
+id = "T08-38"
+title = "Low-energy data can fix the sign of the matter excess in principle"
+claim = "If the full dimension-five and dimension-six neutrino operators are known, the type I seesaw with three heavy neutrinos is determined uniquely, up to signs. So the sign of the lightest heavy neutrino's CP asymmetry follows. But the needed relative accuracy grows at least as the square of the heavy mass ratio."
+why = "Overturns the common summary that low-energy physics can't determine leptogenesis, and prices the exception honestly."
+first = "Write the dimension-six matrix as W'W and take its square root. The dimension-five matrix then reduces to a symmetric matrix whose Takagi form gives the heavy masses. Then compute the error growth."
+kill = "Two different non-degenerate heavy sectors with identical dimension-five and dimension-six matrices, or an error growth weaker than claimed."
+closest = "Broncano, Gavela and Jenkins 2003 counted parameters; Yu and Zhou 2203.10121 compared invariants. A closed inverse with an error law is unsearched."
+descendant = false
+helps = ["T07", "T14", "T20"]
+scores = [2, 4, 4, 4, 2, 2, 2, 2]
+scorer_notes = ["Broncano, Gavela and Jenkins already show dimension-five and six coefficients determine the seesaw; only error growth is new."]
+
+[[idea]]
+id = "T08-39"
+title = "What it costs to beat the leptogenesis mass limit"
+claim = "In the type I seesaw with heavy masses separated by at least a factor of 10, the lightest neutrino's CP asymmetry exceeds the Davidson-Ibarra value by a relative amount no larger than a fixed number times the tree-level cancellation in the light neutrino masses times the squared mass ratio M1/M2."
+why = "Turns a loophole into a trade-off curve, so the lower limit on the heavy neutrino mass holds unless a stated tuning is accepted."
+first = "Expand the loop functions to second order in M1/M2, use the Casas-Ibarra form, bound the extra term with matrix norms, and test on 10^6 random models."
+kill = "A model with mass ratio 10 or more that breaks the bound for every constant below 100."
+closest = "Davidson and Ibarra 2002; Hambye et al. on evading the bound; 2602.04772 on a recent non-resonant version. This inequality is not something we've seen; unsearched in detail."
+descendant = false
+helps = ["T14", "T07"]
+scores = [1, 4, 4, 4, 2, 2, 3, 1]
+scorer_notes = ["Hambye et al. already give the higher-order loophole; bounding the constant is a modest matrix-norm exercise."]
+
+[[idea]]
+id = "T08-41"
+title = "Discrete symmetry behind the CPT-symmetric universe's dark matter"
+claim = "The dark matter candidate in the CPT-symmetric universe, a stable right-handed neutrino of about 5 x 10^8 GeV, can be protected by a simple gauged Z2 acting on that neutrino alone, but not by any subgroup of the Z4 made from B-L and hypercharge if the other two neutrinos get ordinary seesaw masses."
+why = "Checks whether a very economical proposal about cosmic origins survives the rule that exact symmetries must be gauged."
+first = "Compute spin and spin-Z4 anomaly indices for each charge assignment, then list every coupling the symmetry allows and look for a decay route."
+kill = "An uncancelled anomaly in the simple Z2 case, or a B-L-derived assignment that stabilises one neutrino and still gives two light neutrino masses."
+closest = "Boyle, Finn and Turok on the CPT-symmetric universe; mod-16 anomalies from Garcia-Etxebarria and Montero 1808.00009. The combination is unsearched."
+descendant = false
+helps = ["T14", "T13", "T17"]
+scores = [2, 4, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Z2 on a neutral fermion has no 4D spin anomaly, so half is nearly automatic; B-L part is a short enumeration."]
+
+[[idea]]
+id = "T08-42"
+title = "Only the leptoquark that decays protons can build all three masses at one loop"
+claim = "Start with rank-one mass matrices for up quarks, down quarks and charged leptons and add one scalar leptoquark. The up-quark matrix reaches rank three at one loop only for S1, and only if S1 also couples to quark pairs, which makes protons decay. If baryon number is conserved, every single leptoquark stops at rank two at one loop."
+why = "Tests a classic idea for the mass hierarchy as a theorem about matrix rank, and ties the escape route to proton decay."
+first = "For each scalar leptoquark, list the one-loop mass diagrams, including quark-pair couplings, and bound the rank of their sum. Confirm with random exact rational matrices, then find the first loop order that gives rank three."
+kill = "A baryon-conserving single leptoquark with a one-loop diagram that lifts the up matrix to rank three, or another leptoquark besides S1 that does it with quark-pair couplings."
+closest = "Weinberg 2020, 'Models of lepton and quark masses', on radiative hierarchies, and later leptoquark versions. The rank theorem is unsearched."
+descendant = false
+helps = ["T07", "T18"]
+scores = [1, 5, 5, 5, 3, 2, 3, 2]
+scorer_notes = ["Finite diagram list and exact rank checks. Sharp and quick, though it depends on rank-one starting assumption and one-loop order."]
+
+[[idea]]
+id = "T08-43"
+title = "Can an Abelian symmetry solve strong CP down to dimension six?"
+claim = "No assignment of Z_N charges with N up to 12 to the three quark families, one Higgs doublet and one CP-breaking singlet keeps the quark mass determinant real through all operators of dimension six, while still giving six non-zero quark masses and a non-zero CP phase in the mixing matrix."
+why = "Measures whether the simplest axion-free solutions can survive generic effects from quantum gravity."
+first = "Enumerate charge vectors up to relabelling, build the allowed textures order by order, and test whether the phase of the determinant vanishes identically by symbolic algebra."
+kill = "One charge assignment that passes every condition. The search must first recover a known texture whose determinant is real at leading order."
+closest = "Feruglio et al. 2406.01689 give general conditions and local U(1) examples; Liang and Yanagida 2505.05142 use non-invertible rules. The finite Z_N search is unsearched."
+descendant = false
+helps = ["T17", "T07", "T18"]
+scores = [2, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Finite symbolic enumeration; Feruglio et al 2406.01689 nearest, no finite Z_N scan found. N cut-off limits meaning."]
+
+[[idea]]
+id = "T08-44"
+title = "Does taking the volume to infinity first remove strong CP violation?"
+claim = "In the massive two-flavour Schwinger model on a lattice, the CP-odd fermion density at large volume depends on the angle theta-bar, and gives the same limit for open and periodic boundaries. So the claimed cure of the strong CP problem by reordering limits fails in a theory where every step can be computed."
+why = "Settles, in a solvable model, whether the strong CP problem exists at all. That decides if axions are needed."
+first = "Remove the gauge field exactly, diagonalise or use matrix product states for up to 60 sites at five angles, and extrapolate in volume and spacing for both boundaries."
+kill = "The CP-odd density extrapolates to zero for all angles in either boundary choice, or the two choices disagree beyond the errors."
+closest = "Ai, Cruz, Garbrecht and Tamarit argue that the limit order removes CP violation; quantum rotor studies reply. A two-flavour Hamiltonian test with both boundaries is unsearched."
+descendant = false
+helps = ["T09", "T17", "T10"]
+scores = [2, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Theta dependence of the massive Schwinger model has been known since Coleman, with DMRG studies such as 2407.11391. Two-dimensional outcome will not settle QCD."]
+
+[[idea]]
+id = "T08-45"
+title = "Gapping one whole family without breaking any force"
+claim = "Put one Standard Model family with a right-handed neutrino at a single point: 16 fermion modes, 65,536 states. The gauge-invariant four-fermion operators that conserve B-L are enough on their own to give a unique, gauge-neutral ground state with a gap. No six-fermion terms are needed."
+why = "A small, exact test of the idea that a complete family is special because interactions can gap it. Needed for any lattice version of the Standard Model."
+first = "Build all invariant quartic operators as sparse matrices, restrict to gauge-neutral sectors, and maximise the gap over real couplings by gradient search plus exact diagonalisation."
+kill = "Every combination of quartic invariants leaves a degenerate or charged ground state, shown by an exact symmetry argument."
+closest = "Fidkowski and Kitaev's mod-8 result, You, BenTov and Xu 1402.4151, and later symmetric mass generation work. The Standard Model charge version is unsearched."
+descendant = false
+helps = ["T10", "T17", "T20"]
+scores = [2, 5, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Sector-wise diagonalisation is feasible; many B-L-conserving quartics exist, so likely true. One-site gap only; no closest match in 2009.05037.", "Exact small calculation, 65,536 states. A single-site gap says little about four dimensions. Closest: Razamat-Tong 2009.05037, You-BenTov-Xu 1402.4151; Standard Model quartic-only version not found.", "Trivially true: minus N(N-1) is a gauge-invariant, B-L conserving quartic whose unique ground state is the filled, neutral 16-fermion state with a gap. So it says nothing about a special family."]
+doubt = "Trivially true: minus N(N-1) is a gauge-invariant, B-L conserving quartic whose unique ground state is the filled, neutral 16-fermion state with a gap. So it says nothing about a special family."
+
+[[idea]]
+id = "T08-46"
+title = "Do algebraic three-family constructions give 48 independent chiral states?"
+claim = "In published constructions of three families from sedenions, Clifford algebra Cl(8) or triality, at least one of two things fails in each case: the 48 states are not all linearly independent, or the weak force does not act on left-handed states only. No published version passes both tests."
+why = "Gives these popular unification ideas a fair, mechanical entry exam instead of an argument."
+first = "Rebuild the matrices from three published papers in exact arithmetic, compute the rank of the claimed state space, and test the action of the weak generators."
+kill = "One published construction that gives rank 48, correct charges and purely left-handed weak interactions."
+closest = "Papers by Gresnigt, Furey, Dixon and collaborators on division algebras and three generations. A common rank and chirality audit is unsearched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 4, 3, 5, 3, 2, 3, 2]
+scorer_notes = ["Exact rank checks are easy, but many papers omit weak SU(2), so failure depends on which claims are audited."]
+
+[[idea]]
+id = "T08-47"
+title = "A dimension-six fingerprint for every simple origin of neutrino mass"
+claim = "Integrating out any tree-level source of neutrino mass (heavy singlets, scalar triplets or fermion triplets, in any number) leaves Higgs-lepton and four-lepton operators whose flavour-diagonal parts lie in one polyhedral cone. The cone has three extreme rays, one per seesaw type, so a point outside it rules out all three."
+why = "Turns the origin of neutrino mass into a geometric test that doesn't depend on heavy masses or couplings."
+first = "Take the published tree-level matching for each seesaw type, write the coefficients as sums of squares, and compute the cone and its dual inequalities exactly."
+kill = "A mixture of the three types that lands outside the cone, or cones that overlap so much that no inequality separates anything."
+closest = "Abada et al. 2007 on low-energy effects of seesaw types, and tree-level matching dictionaries. The cone and its dual tests are unsearched."
+descendant = false
+helps = ["T01", "T16", "T18"]
+scores = [2, 5, 3, 5, 2, 3, 3, 2]
+scorer_notes = ["Almost follows from known tree-level signs as sums of squares; Li-Zhou 2202.12907 did the dimension-eight cone. Easy, modest."]
+
+[[idea]]
+id = "T08-48"
+title = "Do random solutions or patterned ones dominate flavour charge space?"
+claim = "Count anomaly-free U(1) charge assignments for three families with right-handed neutrinos and charges up to Q. For large Q the count grows as Q^9, as a simple dimension count suggests, and solutions lying in linear families make up a vanishing share. So most allowed charge patterns have no simple reason behind them."
+why = "Says how strongly anomaly cancellation constrains flavour, and brings number theory to bear on it."
+first = "Eliminate the four linear conditions, count integer points on the remaining quadric and cubic for Q up to about 10, and find the largest linear subspaces exactly."
+kill = "A linear family of dimension nine or more, or a fitted growth power that differs from nine by more than 0.5 with stable errors."
+closest = "Allanach, Davighi and Melville's 'Anomaly-free Atlas' 1812.04602 lists solutions; Costa, Dobrescu and Fox 1905.13729 solve the general equations. The growth law is unsearched."
+descendant = false
+helps = ["T20", "T17", "T18"]
+scores = [1, 4, 3, 4, 3, 2, 3, 1]
+scorer_notes = ["Dimension count gives nine and linear families look smaller; convergence of a fitted power near Q=10 is doubtful."]
+
+[[idea]]
+id = "T08-49"
+title = "Can flavour be unified below 100 TeV?"
+claim = "Take the published list of semisimple anomaly-free extensions of the Standard Model algebra that act on families. If each breaks at or below 100 TeV with the smallest scalars that do the job, fewer than 10% can match the measured gauge couplings there and stay weakly coupled up to the Planck scale."
+why = "Flavour-unified forces near the energy frontier are a live idea. A finite list and a clear test show which versions are even possible."
+first = "For each algebra, compute the tree-level matching of couplings, solve for the high-energy values, add one-loop running with minimal scalars, and record failures."
+kill = "10% or more of the list passes both tests."
+closest = "Allanach, Gripaios and Tooby-Smith classified the algebras; Davighi and co-workers studied electroweak flavour unification. The coupling-matching sieve is unsearched."
+descendant = false
+helps = ["T07", "T04"]
+scores = [2, 4, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Finite published list and simple matching arithmetic; 'smallest scalars' is a choice and the 10% cut is arbitrary."]

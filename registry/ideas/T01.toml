@@ -1,0 +1,835 @@
+# T01 Causality, unitarity and positivity limits on gravity's low-energy theory. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T01-01"
+title = "An exact rational certificate for one gravitational positivity bound"
+claim = "For one massless scalar plus gravity in D=6, tree level, with the graviton pole kept and smeared and two subtractions, there is a dual functional with rational coefficients that proves g2*M^2/(8 pi G) >= -c, with c within 5% of the published floating-point value."
+why = "A building block, not a unification result. It turns the field's basic numerical bound into a theorem, conditional on stated axioms, that anyone can check."
+first = "Reproduce the published D=6 bound with a small polynomial smearing basis, round the dual to rationals, then prove positivity in mass and spin with interval arithmetic plus a large-spin tail estimate."
+kill = "No rational functional within 5% survives the interval check for all masses and spins using up to 20 basis functions, or the published value itself fails to reproduce."
+closest = "Caron-Huot, Mazac, Rastelli and Simmons-Duffin, Sharp Boundaries for the Swampland (2102.08951), gives floating-point bounds. Exact version: unsearched."
+descendant = false
+helps = ["T02", "T09", "T18"]
+scores = [2, 3, 3, 5, 3, 3, 2, 4]
+scorer_notes = ["Solid certificate project based on 2102.08951. Two-variable positivity with large-spin tail and smeared Bessel functions is the uncertain step."]
+
+[[idea]]
+id = "T01-02"
+title = "Is the stronger D=5 graviton-pole bound real or a basis artefact?"
+claim = "The slightly stronger D=5 bounds reported from sampling the graviton pole, compared with smearing over it, disappear once the smearing basis is enlarged. Both methods, with the pole kept and two subtractions, then converge to the same number within 1%."
+why = "Building block. If the gap is real, smearing throws information away and every published D=5 gravity bound could be tightened. If not, two methods confirm each other."
+first = "Code both methods for the lowest coefficient g2 in D=5 on the same spin and mass grid. Extrapolate each in basis size and add non-polynomial smearing functions that are singular at zero momentum."
+kill = "The two extrapolated values stay apart by more than 1% with overlapping spin cut-offs and verified positivity between grid points."
+closest = "Sampling the Graviton Pole and Deprojecting the Swampland (2604.15235) reports the D=5 gap. We know of no resolution; follow-ups unsearched."
+descendant = false
+helps = ["T02", "T09", "T18"]
+scores = [2, 3, 3, 3, 3, 2, 3, 4]
+scorer_notes = ["Useful method check of 2604.15235, but extrapolating two semidefinite programmes to 1% in D=5 on four cores is uncertain."]
+
+[[idea]]
+id = "T01-03"
+title = "A closed-form gravity amplitude with a negative leading coefficient"
+claim = "There is an explicit closed-form tree amplitude for identical massless scalars in D=6 with a graviton pole, crossing symmetry, only positive residues and growth below s^2 at fixed negative t, whose (d phi)^4 coefficient g2 is strictly negative."
+why = "Numerics say gravity permits slightly negative g2. An explicit example would show the graviton-pole loophole is really usable, not just an artefact of the proof method."
+first = "Take Gamma-function amplitudes with a graviton pole plus satellite terms, expand g2, and scan satellite coefficients by linear programming with exact residue checks through level 20."
+kill = "Within the ansatz every amplitude with g2 < 0 has a negative residue at level 20 or below, certified by an exact dual certificate for the whole family."
+closest = "Hamada et al., On (Scalar QED) Gravitational Positivity Bounds (2301.01999), estimates negativity in Reggeised amplitudes. Exact strictly negative example: unsearched."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [3, 3, 3, 5, 3, 3, 4, 3]
+scorer_notes = ["Tokuda et al. 2007.15009 and 2301.01999 estimate negativity, none gives an exact example. Exactly checkable, but failure only covers one ansatz."]
+
+[[idea]]
+id = "T01-04"
+title = "Do three infrared-safe versions of 4D gravity bounds contradict each other?"
+claim = "For one shift-symmetric scalar plus gravity in D=4, there are values (g2, g3) allowed by one published infrared-safe treatment of the graviton pole and excluded by another, even after matching energy resolution, wall separation and impact-parameter cut-off to one length."
+why = "We live in four dimensions, where the pole gives infrared logs. If safe treatments disagree, a 4D bound describes an observable, not the theory, and claims about nature need rewording."
+first = "Extract the bounds from the energy-resolution, parallel-wall and long-distance cut-off methods, write each as g2 >= -(8 pi G/M^2)(a log(ML)+b), and tabulate a and b at equal L."
+kill = "All three give the same a, and the differences in b can be absorbed by rescaling L by a factor between 1/3 and 3 for g2 and g3 together."
+closest = "Positivity with Long-Range Interactions (2512.13780), Infrared-Finite Positivity Bounds in 4D Gravity (2610.19149), 2102.08951. Three-way comparison: unsearched."
+descendant = false
+helps = ["T09", "T16", "T17", "T18"]
+scores = [3, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Useful head-to-head of 2512.13780, 2610.19149 and 2102.08951 methods; mapping three regulators to one length is the soft step."]
+
+[[idea]]
+id = "T01-05"
+title = "Can the parallel-wall gravity bound be pushed below 4.53?"
+claim = "In the published 4D bound between two parallel walls, where the graviton pole is kept and regulated by the walls, the leading coefficient 4.53 is not optimal. An admissible smearing kernel, positive on both physical cuts, gives a value below 4.0."
+why = "Building block. It would sharpen the cleanest infrared-finite gravity bound in four dimensions, the setting closest to the real world."
+first = "Rebuild the published kernel and its 4.53, then optimise over a larger family of positive semidefinite kernels with a small semidefinite programme using the ISO(1,2) symmetry."
+kill = "A dual (primal amplitude) solution shows no kernel in the stated class can beat 4.53 by more than 1%."
+closest = "Infrared-Finite Positivity Bounds in 4D Gravity (2610.19149) states 4.53 at leading order in Newton's constant. Optimality: unsearched."
+descendant = false
+helps = ["T09", "T18"]
+scores = [2, 3, 3, 4, 3, 2, 2, 3]
+scorer_notes = ["2610.19149 abstract gives 4.53 without claiming optimality. Improvement is plausible, but it refines one regulated number; full kernel must be rebuilt."]
+
+[[idea]]
+id = "T01-06"
+title = "One universal number multiplies the infrared logarithm in 4D gravity bounds"
+claim = "With the 4D graviton pole kept, every positive smearing functional whose support reaches zero momentum gives g2 >= -(8 pi G/M^2)(a log(1/(M p_min)) + b), and the best possible a is a single computable number, the same for scalars, photons and gravitons."
+why = "It would separate what gravity really imposes in four dimensions from what the regulator adds, for all matter types at once."
+first = "Solve the small-momentum asymptotic dual problem: positivity at large mass and fixed impact parameter becomes a condition on a two-dimensional Hankel transform. Find the extremal function analytically."
+kill = "The extremal values of a for external scalar and photon helicity states differ by more than numerical error, or the extremum is not attained because a can be driven to zero."
+closest = "2102.08951 finds the D=4 logarithm; 2501.17949 discusses infrared logs with graviton loops. Universality across spins: unsearched."
+descendant = false
+helps = ["T09", "T12", "T18"]
+scores = [3, 3, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Well-posed extremal problem; 2102.08951 has the logarithm with a non-optimal coefficient. Universality across helicities uncertain."]
+
+[[idea]]
+id = "T01-07"
+title = "How many exotic species does it take to break graviton-loop rescue?"
+claim = "N scalars with non-minimal photon couplings drive the photon's four-derivative coefficients negative. With the pole kept and graviton loops included, the smeared one-loop sum rule first fails at N*G*Lambda^2 = c, and c is larger than the limit from the dispersive species bound."
+why = "If true, consistency of loops and the cap on particle species are one condition seen twice. If false, negative running is an independent limit on matter coupled to gravity."
+first = "Take the published beta functions and infrared loop terms, insert N species, smear with a D=5 style functional and an explicit 4D cut-off, and solve for the crossing value of N."
+kill = "The computed c is below the species limit derived in the same normalisation, for every admissible kernel in a ten-function basis."
+closest = "Negative running of gravitational positivity (2603.15755) argues the species bound rescues positivity parametrically; 2408.06440 gives the species bound. Numerical comparison: unsearched."
+descendant = false
+helps = ["T04", "T08", "T17"]
+scores = [3, 3, 2, 3, 3, 2, 3, 2]
+scorer_notes = ["Order-one comparison depends on species-bound normalisation, cut-off and kernel basis, so the kill can be adjusted away; 2603.15755 has the parametric version."]
+
+[[idea]]
+id = "T01-08"
+title = "Does the electron really force new physics below 10^16 GeV?"
+claim = "The reported tension between QED plus gravity and positivity, a term of order -alpha*G/m_e^2, comes from subtracting the graviton pole at exactly forward angles. Keep the pole and smear up to momentum M and the term becomes of order -alpha*G*log/M^2, so the implied cut-off near 10^16 GeV disappears."
+why = "This term underlies published limits on the Standard Model and dark sectors from quantum gravity. Removing it would withdraw a class of claimed links between gravity and particle physics."
+first = "Compute the electron-loop correction to one-graviton exchange, F(t)/t, at all t. Insert it into the D=5 and D=6 smeared sum rules, where no infrared cut-off is needed, and take m_e/M to zero."
+kill = "The optimal smeared bound still contains a term growing like 1/m_e^2 as m_e/M goes to zero, in D=5 or D=6."
+closest = "Alberte et al., QED positivity bounds (2012.05798); 2104.09682; Caron-Huot and Tokuda, String loops and gravitational positivity bounds (2406.07606). Smeared version of the cut-off: unsearched."
+descendant = false
+helps = ["T08", "T13", "T16", "T17"]
+scores = [3, 3, 4, 3, 3, 4, 4, 4]
+scorer_notes = ["Finite-t smearing should soften the 1/m_e^2 term. Close: 2012.05798, 2104.09682, 2205.13332. D=5,6 test is decisive but D=4 extrapolation remains."]
+
+[[idea]]
+id = "T01-09"
+title = "Which dark-sector limits from gravity survive keeping the graviton pole?"
+claim = "Of four published limits (dark photon coupling floor, millicharged dark matter, Higgs-portal dark matter, electroweak cut-off), at least three weaken by more than a factor of 10^3 when the pole-subtraction assumption is replaced by smearing with the pole kept."
+why = "It tells phenomenologists which claimed quantum gravity limits on dark matter depend on one unproved assumption about high-energy gravity."
+first = "For each paper, isolate the infrared term that sets the limit, recompute it with a finite-t form factor inside one common smearing functional, and list old and new limits side by side."
+kill = "Two or more of the four limits change by less than a factor of 10 under the same functional."
+closest = "2205.12835, 2405.04454, 2504.16525, 2312.09132, with caveats set out in 2305.10058. A common re-derivation with the pole kept: unsearched."
+descendant = false
+helps = ["T08", "T13", "T16", "T18"]
+scores = [3, 3, 3, 3, 3, 3, 4, 3]
+scorer_notes = ["Useful re-derivation across four papers, but common four-dimensional smearing functional and infrared cut-off choices leave room to argue."]
+
+[[idea]]
+id = "T01-10"
+title = "Does an axion's photon coupling push its own self-interaction negative?"
+claim = "For a massless axion with photon coupling g and gravity, the one-graviton-one-photon loop runs the axion's four-derivative coefficient towards negative values in the infrared once g*M_P exceeds a calculable number of order one, while the smeared one-loop bound with the pole kept is still obeyed."
+why = "Axions are the commonest messenger between string theory and experiment. This checks whether loops add any gravity-based limit on their photon coupling."
+first = "Compute the ultraviolet-divergent part of the axion four-point amplitude at order g^2*G and g^4 with two-particle cuts (axion, photon and graviton intermediate states), using four-dimensional spinor helicity."
+kill = "The beta function has no negative g^2*G term in any helicity cut, or the sign change needs g*M_P above 100."
+closest = "2603.15755 covers shift-symmetric scalars, photons and gravitons with non-minimal vertices and may already contain this case: open it first. 2611.17408 treats a dilaton."
+descendant = false
+helps = ["T08", "T13", "T14"]
+scores = [3, 4, 3, 4, 2, 2, 3, 2]
+scorer_notes = ["2603.15755 gives negative running from non-minimal three-point couplings of scalars and photons at Planck-suppressed order; the axion case is nearly contained."]
+
+[[idea]]
+id = "T01-11"
+title = "Close the J=2 gap in half-completeness"
+claim = "For massless SU(2) isospin-2 scalars coupled to gravity, no tree amplitude with a graviton pole, two subtractions, crossing and positivity has massive exchanges limited to isospin 0, 1 and 2. At least one state of isospin 3 or 4 is required."
+why = "It moves 'gravity demands every charge' closer to a theorem from causality and unitarity alone, for a case the latest paper leaves open."
+first = "Set up the smeared sum rules in D=5 for the five crossing channels of isospin 2, set the j=3 and j=4 spectral densities to zero, and search for a dual functional by linear programming."
+kill = "An explicit amplitude or a converged primal spectral density with only j<=2 satisfies all sum rules to spin 60 and a tail check."
+closest = "Half-Completeness from Standard Gravitational Dispersion Relations (2610.31665) says existence for J>=2 is open; Gravity as a Color Detector (2612.25053) assumes angular averaging."
+descendant = false
+helps = ["T02", "T08", "T17"]
+scores = [3, 3, 4, 3, 4, 2, 4, 2]
+scorer_notes = ["2610.31665 opened: it explicitly leaves lower-only spectra for J of two or more open. Smeared functional convergence is the risk."]
+
+[[idea]]
+id = "T01-13"
+title = "Does gravity force an endless doubling of electric charge?"
+claim = "For a massless complex scalar of charge q coupled to gravity in D=5, tree-level consistency with the pole kept forces an exchanged state of charge 2q below a mass kM. Repeating with that state as external gives a chain q, 2q, 4q whose mass ratios stay bounded at every step."
+why = "It would derive a tower of charged particles, a central swampland idea, from causality and unitarity instead of string examples."
+first = "Bound the lightest charge-2q state relative to the lightest neutral one in the massless problem. First lemma: rewrite the smeared positivity conditions for one massive external leg pair and test feasibility."
+kill = "The lemma fails: with massive external states the graviton-pole functional loses positivity for every kernel in a 15-function basis, or an explicit solution has no charge-4q state."
+closest = "Spectral Constraints on Theories of Colored Particles and Gravity (2411.04857); 2610.31665. Iterated chain with mass ratios: unsearched."
+descendant = false
+helps = ["T02", "T07", "T08", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Interesting charge tower, but massive external legs break known smeared functionals; first lemma likely fails or stays inconclusive."]
+
+[[idea]]
+id = "T01-14"
+title = "Can four-point consistency alone rule out a global symmetry in gravity?"
+claim = "There is an explicit tree amplitude for a massless complex scalar carrying an exactly conserved charge, with a graviton pole but no photon pole, that satisfies crossing, positivity and two subtractions. So four-point tests can never prove that gravity forbids global symmetries."
+why = "'No global symmetries' is the most trusted quantum gravity rule. This settles whether the simplest S-matrix route could ever prove it."
+first = "First lemma: start from a closed-string-type amplitude, set the photon residue to zero by adding satellite terms, and check all residues in both charge channels exactly through level 12."
+kill = "A dual functional shows that a graviton pole without a photon pole is infeasible in D=5. That would be the more exciting outcome."
+closest = "2411.04857 shows the graviton must be a singlet; 2610.31665 constrains spectra. Existence of a photon-free example: unsearched."
+descendant = false
+helps = ["T02", "T03", "T12", "T17"]
+scores = [3, 5, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["Tree-level type IIB axio-dilaton four-point amplitude looks like a ready example: U(1) conserved, graviton pole, no photon pole.", "Already answered: type IIB axio-dilaton four-point amplitude conserves U(1), has t and u graviton poles and no photon pole. Written out in Guerrieri, Penedones, Vieira 2102.02847. The no-go moral is inflated.", "Nearly immediate: the axio-dilaton Virasoro-Shapiro component s^4 Gammas has t-pole residue s^2, graviton and no photon. 2411.04857 already says its sum rules can't tell global from gauged; see 2610.31665."]
+doubt = "Already answered: type IIB axio-dilaton four-point amplitude conserves U(1), has t and u graviton poles and no photon pole. Written out in Guerrieri, Penedones, Vieira 2102.02847. The no-go moral is inflated."
+
+[[idea]]
+id = "T01-15"
+title = "Do causality and running count particle species with the same weights?"
+claim = "The dispersive cap on species, summed over scalars, Weyl fermions and vectors, weights them in a ratio different from the 1:3:12 ratio by which they change the graviton propagator, because high spins enter the smeared one-loop sum rule with the pole kept."
+why = "The scale where gravity must change depends on matter content. A spin-dependent weight gives a sharper cut-off for the Standard Model and for grand unified field contents."
+first = "Compute the one-loop imaginary part of scalar scattering through gravitons into scalars, fermions and vectors, project onto partial waves, and evaluate the published species functional on each."
+kill = "The three functional values are in ratio 1:3:12 within 2%, which would show that only the propagator correction matters."
+closest = "Gravity and a universal cutoff for field theory (2408.06440) derives the bound at order-one accuracy. Exact spin weights: check that paper first; otherwise unsearched."
+descendant = false
+helps = ["T04", "T07", "T08", "T12"]
+scores = [3, 3, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Precise spin-weight question on 2408.06440; unequal weights very likely, but functional choice and graviton pole muddy the ratio."]
+
+[[idea]]
+id = "T01-16"
+title = "How much can a light dilaton loosen the Gauss-Bonnet causality limit?"
+claim = "In D=5 graviton scattering with the pole kept, allowing a massless scalar with arbitrary coupling to the Gauss-Bonnet term weakens the upper limit on the Gauss-Bonnet coefficient by a finite factor below 3, not without limit."
+why = "Every string theory has a dilaton, so a bound that ignores it may not apply to them. A finite factor makes the constraint usable for realistic theories."
+first = "Add a scalar pole of free positive residue to the published D=5 graviton sum rules and re-run the linear programme for the Gauss-Bonnet coefficient against the mass of the first massive state."
+kill = "The bound grows without limit as the scalar residue increases, at fixed spin cut-off and after extrapolation."
+closest = "Camanho, Edelstein, Maldacena and Zhiboedov (1407.5597); Caron-Huot et al. (2201.06602, 2205.01495). Dilaton factor: unsearched, may sit in the last one."
+descendant = false
+helps = ["T02", "T03", "T19"]
+scores = [3, 3, 3, 3, 3, 3, 4, 3]
+scorer_notes = ["Useful for real string theories; programme reproduction with free scalar pole is the hard part. 2304.01259 does scalar-Gauss-Bonnet only in four dimensions."]
+
+[[idea]]
+id = "T01-17"
+title = "Is the allowed region for parity-violating cubic gravity a disc?"
+claim = "In D=4, with the pole kept and an infrared cut-off, the allowed region for the parity-even and parity-odd cubic curvature couplings is exactly a disc when only equal-helicity-pair amplitudes are used, but stops being one when all helicity amplitudes are combined."
+why = "It tells gravitational-wave searches whether left-right asymmetric gravity is limited more tightly than ordinary corrections, using consistency alone."
+first = "Track each amplitude's phase under rotating the graviton helicities. Show the ++-- system depends only on the modulus, then add +++- and ++++ sum rules and test two phases of equal modulus."
+kill = "The mixed system gives the same radius for phases 0, 45 and 90 degrees within the functional's certified error."
+closest = "2201.06602 treats cubic couplings in D=4; Gruzinov and Kleban (hep-th/0612015) treat quartic ones. Shape of the parity-odd region: unsearched."
+descendant = false
+helps = ["T09", "T14", "T15"]
+scores = [2, 3, 4, 3, 3, 2, 3, 3]
+scorer_notes = ["Phase test is sharp, but 4D cut-off and functional errors matter. Parity-odd bounds exist for scalar-tensor (2410.09794), not this region."]
+
+[[idea]]
+id = "T01-18"
+title = "Do any published photon-curvature causality limits depend on field variables?"
+claim = "At least one published time-delay limit on the four-derivative couplings of photons and gravity in D=4 is not invariant under field redefinition, and changes by more than a factor of 2 when written in the two combinations that appear in scattering amplitudes with the pole kept."
+why = "Building block. Limits that change with field variables are not physics. A clean dictionary lets causality, black hole and amplitude results be compared."
+first = "Write the full four-derivative Einstein-Maxwell basis, apply the general metric redefinition symbolically, and re-express every limit in 1810.03637, 2312.17328 and 2112.05054 through invariants."
+kill = "Every limit in the audited list depends only on the invariant combinations, up to terms beyond its stated order."
+closest = "1810.03637, 2312.17328, 2203.08164. Systematic basis audit: unsearched."
+descendant = false
+helps = ["T06", "T12", "T17", "T18"]
+scores = [2, 4, 3, 4, 3, 3, 3, 4]
+scorer_notes = ["Useful symbolic dictionary; many authors already use invariant combinations, so claimed factor of two may not appear."]
+
+[[idea]]
+id = "T01-19"
+title = "A stopwatch test for faster-than-light signals in 4D gravity"
+claim = "In D=4, two static observers at finite distance exchanging a round trip past a black hole define a coordinate-free time advance by proper time. For quartic-curvature corrections of the sign forbidden by positivity with the pole kept, a resolvable advance exists; for the allowed sign it never does."
+why = "Asymptotic light cones cannot constrain 4D gravity. A finite, invariant experiment could restore a causality test in the dimension that matters."
+first = "Build the effective metric seen by short gravitational waves on Schwarzschild to first order, integrate the radial and grazing round trips, and compare the advance with one period at the cut-off frequency."
+kill = "No impact parameter outside the strong-coupling region gives an advance above one period for the forbidden sign, or the allowed sign also gives one."
+closest = "2605.00089 shows no asymptotic advance in D=4 and suggests finite-distance definitions; 2112.05054 and 2112.05031 use infrared causality. Proper-time version: unsearched."
+descendant = false
+helps = ["T05", "T06", "T15"]
+scores = [3, 3, 4, 3, 2, 3, 3, 3]
+scorer_notes = ["Integration is simple; 2112.05031 already does resolvable advances for black-hole corrections in 4D, so partly known."]
+
+[[idea]]
+id = "T01-20"
+title = "Do cubic-curvature corrections secretly predict a laboratory fifth force?"
+claim = "If a cubic curvature correction exists with length L and the completion is tree level with the graviton pole kept, the new massive states that restore causality must also couple to ordinary matter, giving a static force of at least c times gravity at range L or shorter, with c above 0.01."
+why = "It would link black hole tests of gravity to torsion balances: kilometre-size corrections searched for in mergers would already be excluded on the laboratory bench."
+first = "First lemma: treat matter-graviton scattering with one cubic vertex. Write the mixed t-channel sum rule and test whether exchanges coupled only to gravitons can cancel the time advance seen by a scalar probe."
+kill = "The lemma fails: an explicit exchange tower with zero coupling to static matter satisfies the full mixed scalar-graviton system."
+closest = "2201.06602 notes the required higher-spin states; 1704.01590 discusses soft completions evading short-range tests. Mixed-system lower bound on the force: unsearched."
+descendant = false
+helps = ["T15", "T16", "T17"]
+scores = [3, 2, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["Real link to laboratory data, but nothing obvious forces matter coupling of the tower; mixed spinning sum rules are hard.", "Sources with cubic vertices need the causality-restoring tower to couple to matter, so parametric claim is plausible. A static-force coefficient above 0.01 needs hard mixed spinning sum rules. Closest 2201.06602, 1704.01590.", "Important if true, but the 0.01 floor is a guess and soft or graviton-only completions (1704.01590) are natural escapes. Closest 1407.5597, 2201.06602, 2212.01942. Mixed bootstrap with graviton pole is hard."]
+
+[[idea]]
+id = "T01-21"
+title = "Does the sign of nature's cubic curvature term reveal the lightest neutrino?"
+claim = "Integrating out Standard Model particles gives an equal-helicity cubic curvature coefficient proportional to the sum over states of (-1)^F/m^2. Its sign is set by the lightest massive neutrino, flips if one real scalar is lighter than about 0.7 times the lightest Majorana neutrino, and its size obeys causality limits (pole kept)."
+why = "A small definite fact about the gravity theory we actually have below the neutrino mass. Mainly a building block and a sanity check on causality limits."
+first = "Take the known one-loop all-plus graviton amplitudes for massive spins 0, 1/2 and 1, sum measured masses with the unknown lightest neutrino mass, and compare with the smeared 4D cubic bound."
+kill = "The one-loop coefficient is not proportional to (-1)^F times the number of states for all three spins, or the correct threshold mass ratio differs from the claim."
+closest = "Massive-loop graviton amplitudes appear in 2103.12728. The neutrino sign statement: unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [2, 5, 2, 4, 2, 2, 2, 2]
+scorer_notes = ["Spin-counting sum over inverse mass squared is known; sign statement is arithmetic and hopelessly unobservable."]
+
+[[idea]]
+id = "T01-22"
+title = "Do two photons allow a worse weak-gravity violation than one?"
+claim = "In D=4 with two U(1) fields and gravity, the pole kept and an infrared cut-off, the largest consistent violation of the black-hole weak gravity inequality in any dyonic direction is no bigger than the published single-photon value."
+why = "The weak gravity conjecture ties gravity to the other forces. This shows whether hidden photons, common in unified models, make it easier to violate."
+first = "Extend the published single-photon sum rules to a 2x2 flavour system, minimise the extremality combination over charge directions, and check one direction against the known one-photon limit."
+kill = "One charge direction gives a minimum more than 5% below the single-photon value in the same basis and at the same infrared cut-off."
+closest = "Henriksson et al., Bounding Violations of the Weak Gravity Conjecture (2203.08164); 2006.06696 shows positivity alone is insufficient beyond one photon. Two-photon number: unsearched."
+descendant = false
+helps = ["T02", "T12", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Follows 2203.08164. Mixed-flavour graviton-pole sum rules with infrared cut-off are delicate, and one numerical optimum depends on truncation."]
+
+[[idea]]
+id = "T01-23"
+title = "At what charge does a spinning extremal horizon switch from smooth to singular?"
+claim = "For corrections generated by loops of charged particles, whose signs agree with positivity assuming the subtracted-pole form, the tidal exponent shift of extremal Kerr-Newman horizons changes sign at one critical charge-to-spin ratio strictly between Kerr and Reissner-Nordstrom."
+why = "Extremal horizons magnify quantum corrections. A sign change would mark which black holes can stay regular in a causal low-energy theory."
+first = "Solve the axisymmetric deformation eigenvalue problem on the corrected near-horizon geometry at first order with a spectral code, checking the published Kerr and Reissner-Nordstrom endpoints."
+kill = "The shift has the same sign for all ratios from 0 to 1 on a converged 50-point grid, or crosses zero more than once."
+closest = "Horowitz et al. (2303.07358) for Kerr; Deformations of Extremal Black Holes and the UV (2408.05549); 2605.30411 with axions. The critical ratio: unsearched."
+descendant = false
+helps = ["T06", "T12", "T15"]
+scores = [2, 3, 4, 3, 2, 2, 3, 1]
+scorer_notes = ["Horowitz et al. 2403.00051 already treat Kerr-Newman, a paper the entry misses; its stronger charged effect may bypass the exponent shift."]
+
+[[idea]]
+id = "T01-24"
+title = "Is black hole entropy a stronger filter than scattering?"
+claim = "Requiring positive entropy shifts at fixed mass, charge and spin for the whole Kerr-Newman family gives a cone of four-derivative couplings that lies strictly inside the cone from photon-graviton dispersion relations when the pole is simply dropped."
+why = "It would show thermodynamics carrying information beyond causality and unitarity, or show that the entropy argument asks too much."
+first = "Use the Euclidean on-shell action on uncorrected Kerr-Newman to get entropy shifts for each invariant coupling, scan charge and spin exactly, and compute the cone's extreme rays."
+kill = "The dispersion cone lies inside the entropy cone, or a known healthy completion with only heavy tree-level states falls outside the entropy cone."
+closest = "Cheung, Liu and Remmen (1801.08546) use charged black holes; 2203.08164 gives the amplitude side. Full charge-and-spin comparison: unsearched."
+descendant = false
+helps = ["T12", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Cheung-Liu-Remmen 1903.09156 already derive entropy bounds from rotating dyonic black holes; only the cone comparison remains and pole-dropping is ambiguous."]
+
+[[idea]]
+id = "T01-25"
+title = "Gravity sets no upper limit on the axion-photon coupling at tree level"
+claim = "Including all axion, photon and graviton two-body scatterings at tree level, with the pole kept and two subtractions, the ratio of the axion-photon coupling to its gravitational size has no finite upper bound: an explicit consistent amplitude family exists for every value."
+why = "Axion searches would like a theoretical target. This would show that causality at tree level alone cannot supply one, so extra swampland input is essential."
+first = "Set up the mixed axion-photon-graviton sum rules in D=4 with an infrared cut-off, normalise by the graviton pole, and maximise the coupling. Then seek the matching explicit axio-dilaton style amplitude."
+kill = "A dual functional gives a finite maximum for the ratio that is stable as the spin and mass cut-offs rise."
+closest = "Duality and Axionic Weak Gravity (2004.13721) uses duality input. Mixed bootstrap with the pole kept: unsearched."
+descendant = false
+helps = ["T02", "T08", "T13", "T16"]
+scores = [3, 2, 3, 3, 3, 3, 4, 3]
+scorer_notes = ["Unboundedness needs an explicit four-dimensional amplitude family with graviton pole and infrared control; dual numerics are hard on this machine."]
+
+[[idea]]
+id = "T01-26"
+title = "Can the graviton-pole loophole flip the axion wormhole test?"
+claim = "The slack in the axion's four-derivative coefficient allowed once the graviton pole is kept, of order -8 pi G/M^2, is too small to reverse the sign of the correction to the wormhole action-to-charge ratio for any wormhole throat larger than 3/M."
+why = "The axion form of the weak gravity conjecture rests on that sign. This checks whether its low-energy derivation survives an honest treatment of the pole."
+first = "Compute the first-order action shift of the Euclidean axion wormhole from all four-derivative terms, in a field basis with only (d a)^4 left, and insert the most negative smeared value."
+kill = "At a throat radius of 3/M or more the most negative allowed coefficient makes the shift change sign, in D=4 with any infrared cut-off up to 10^3/M."
+closest = "2004.13721 treats the axion-dilaton case with positivity plus duality. Effect of the pole slack: unsearched."
+descendant = false
+helps = ["T02", "T05", "T12"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Clear first-order sign test; four-dimensional infrared logarithm and field-basis choices add uncertainty. Extends 2004.13721."]
+
+[[idea]]
+id = "T01-27"
+title = "Is the curvature of scalar field space limited by causality with gravity?"
+claim = "For two massless scalars with a hyperbolic or spherical field space coupled to gravity in D=5, tree-level twice-subtracted sum rules with the pole kept put no limit on the curvature in Planck units, since it enters only at linear order in energy. One extra subtraction-free sum rule limits it."
+why = "Field-space geometry is where string models, inflation and dark energy meet. This says exactly which assumption a curvature limit needs."
+first = "Expand the two-flavour amplitude, show that curvature drops out of every twice-subtracted sum rule at fixed t, then add the once-subtracted antisymmetric channel and compute its sign."
+kill = "A finite two-sided bound on the curvature appears from twice-subtracted rules alone, or the extra rule gives none."
+closest = "Sigma-model sum rules without gravity are old; swampland field-space statements exist. The version with a graviton pole: unsearched."
+descendant = false
+helps = ["T02", "T13", "T14", "T17"]
+scores = [2, 4, 4, 4, 3, 3, 2, 2]
+scorer_notes = ["Negative half is near-immediate power counting; the extra subtraction-free sum rule fails with graviton exchange unless assumed, weakening the payoff."]
+
+[[idea]]
+id = "T01-28"
+title = "Does our v12 dark-sector model obey causality limits with gravity?"
+claim = "In the v12 entangled-pair model, the four-derivative self-interactions computed from its own microscopic pair gap have the sign and size allowed by the smeared two-scalar bound with the graviton pole kept, for every coupling at which its sound speeds have been tuned to one."
+why = "A test of our own model against a rule any fundamental theory should meet. Failure would show it needs new physics below its stated gap."
+first = "Carry the v12 slow expansion to fourth order in time and space derivatives, tune the lattice anisotropy away, convert to invariant couplings, and compare with bounds using the pair gap as cut-off."
+kill = "A flavour direction has a four-derivative coefficient below the smeared limit at the v12 benchmark, or the terms cannot be made Lorentz invariant at this order, making the test inapplicable."
+closest = "Our DS12 paper derives only the two-derivative terms; bounds from 2102.08951. Not done for this model."
+descendant = true
+helps = ["T13", "T19"]
+scores = [2, 3, 3, 3, 3, 1, 2, 1]
+scorer_notes = ["Test of a single in-house model, and Lorentz-invariance tuning may make the bound inapplicable."]
+
+[[idea]]
+id = "T01-31"
+title = "How does massive-gravity trouble fade when an ordinary graviton is present?"
+claim = "In a theory with a massless graviton and a massive spin-2 particle of mass m mixed by a small angle x, keeping the massless pole, the highest consistent cut-off scales as m*x^(-p) with one computable positive p. At zero mixing the known cut-off of about 10m is not recovered smoothly."
+why = "Massive spin-2 particles appear as dark matter and in extra dimensions. This says when they can exist without a tower close behind."
+first = "Write the helicity-0 four-point amplitude of the massive state with both spin-2 exchanges, apply finite-t bounds at x = 0.3, 0.1, 0.03, and fit the exponent."
+kill = "The cut-off is independent of mixing within 10% over that range, or does not follow a single power."
+closest = "Massive Gravity is not Positive (2304.02550) without a massless graviton; Beyond Amplitudes' Positivity and the Fate of Massive Gravity (1710.02539). Bigravity version: partly searched only."
+descendant = false
+helps = ["T13", "T16", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Finite-t positivity with a massless pole in four dimensions has infrared trouble, and a single power law may be an artefact of three points."]
+
+[[idea]]
+id = "T01-32"
+title = "Does supergravity stay on the edge when the graviton pole is kept?"
+claim = "For a light massive spin-3/2 particle with gravity, replacing the published assumption that the graviton pole can be discarded by smearing with the pole kept leaves the supergravity point inside the allowed region instead of on its boundary, and changes the m^6/M_P^6 volume scaling."
+why = "Consistency seems to force supergravity on light spin-3/2 particles. This checks how firmly, using the more honest assumption."
+first = "Reproduce the published tree-level region at one small mass, then replace its forward-style inequalities by a D=4 smeared set with infrared cut-off, and recompute the volume at five masses."
+kill = "The supergravity point remains on the boundary and the fitted volume exponent stays 6 within 0.2."
+closest = "Positivity in Massive Spin-3/2 EFTs and the Planck-Suppressed Neighbourhood of Supergravity (2605.11072); (Super) Gravity from Positivity (2507.12535). Pole-kept version: unsearched."
+descendant = false
+helps = ["T02", "T08", "T17"]
+scores = [2, 2, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Needs a full rebuild of two spin-3/2 positivity papers with new smeared sum rules; narrow gain."]
+
+[[idea]]
+id = "T01-33"
+title = "One small extra dimension cures the infrared problem of 4D gravity bounds"
+claim = "If one extra dimension of radius R exists, then for cut-off M above 1/R the tower of massive gravitons turns the 4D infrared logarithm in the (d phi)^4 bound into a finite term set by the 5D Planck mass, so g2 >= -c/(M5^3 M) with c within 10% of the pure 5D value once MR > 100."
+why = "It would give the first regulator-free gravity limits for micron-size extra dimension scenarios, with an actual number to compare with particle physics."
+first = "Sum the Kaluza-Klein graviton t-channel poles for brane scalars, put the sum in the smeared sum rule, and solve the linear programme for MR = 1, 10, 100, 1000."
+kill = "The zero-mode logarithm still dominates at MR = 1000, or the limit c differs from the 5D value by more than 10% because brane states break momentum conservation."
+closest = "2007.12667 studies compactification and the pole; 5D bounds in 2102.08951. Brane scattering with the full tower: unsearched."
+descendant = false
+helps = ["T02", "T13", "T16"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["4D zero mode still gives a logarithm as p_min goes to zero, and brane exchange differs from 5D bulk; claim probably fails."]
+
+[[idea]]
+id = "T01-34"
+title = "Are scalar-hair black holes ruled out, or only by a dropped pole?"
+claim = "Published n-to-n positivity limits that exclude most scalar-Gauss-Bonnet models of spontaneously scalarised black holes become empty for at least one standard scalarisation model once each graviton pole is kept with its allowed negativity."
+why = "A strong claim against a popular class of modified gravity rests on how multi-particle graviton exchange is treated."
+first = "Re-derive the published six-point limit, isolate terms of order G/M^2 that forward subtraction removes, and evaluate both sides for the quadratic and exponential coupling functions."
+kill = "The gravitational terms are below 1% of the bound for every standard scalarisation model with black holes of 3 to 100 solar masses."
+closest = "The shape of Scalar Gauss-Bonnet Gravity (2106.08344) sets the limits. A check of the pole's effect: unsearched."
+descendant = false
+helps = ["T06", "T13", "T15"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Worthwhile audit of 2106.08344, but higher-point graviton-pole subtraction isn't established, so the answer may stay ambiguous."]
+
+[[idea]]
+id = "T01-35"
+title = "Parity-odd and parity-even scalar-curvature couplings obey the same limits"
+claim = "For a massless scalar coupled linearly to the Gauss-Bonnet term (a) and the Pontryagin term (b) in D=4, every 2-to-2 tree-level dispersive limit at order a^2, ab, b^2, pole kept, depends only on a^2+b^2. The first violation comes from adding a cubic curvature vertex."
+why = "One short symmetry proof would transfer all consistency limits between two theories that are tested separately with gravitational waves."
+first = "Assign helicity phases h+ -> e^(it)h+, h- -> e^(-it)h-, combine a+ib with phase 2t, and check each of the six independent four-point tree amplitudes for covariance."
+kill = "One tree amplitude at this order carries a phase mismatch that external-state rephasing cannot remove."
+closest = "2604.07332 bounds dynamical Chern-Simons; 2410.10973 scalar Gauss-Bonnet. The transfer rule: unsearched, though duality rotations are familiar in amplitudes."
+descendant = false
+helps = ["T14", "T15", "T17"]
+scores = [2, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Phase counting settles it within a day; mixed scalar-graviton helicity amplitudes may spoil covariance, and the parity link is partly familiar."]
+
+[[idea]]
+id = "T01-36"
+title = "Quadratic gravity lies outside every gravitational positivity theorem"
+claim = "In renormalisable quadratic gravity, one-loop scalar scattering at fixed negative t grows at least as fast as s^2, whichever prescription is used for the ghost. So the twice-subtracted rule that must rebuild the graviton pole from positive cross-sections fails, by a computable amount."
+why = "It draws a hard line between a leading non-string candidate for quantum gravity and the axioms behind swampland limits."
+first = "Compute the tree and leading-log one-loop amplitude at fixed t from the quadratic-gravity propagator. Compare the contour arc at infinity with 8 pi G/(-t) for standard, Lee-Wick and fakeon rules."
+kill = "Resummed leading logs give growth slower than s^2 at fixed t<0 in one prescription, so the sum rule can hold."
+closest = "Causality constraints in Quadratic Gravity (2107.07424); Infra-red enhanced loops in quadratic gravity (2507.08803). Arc computation by prescription: unsearched."
+descendant = false
+helps = ["T04", "T12", "T17"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Tree exchange already grows as s^2, so sum rule trouble is plausible; prescriptions and resummation leave room to rescue."]
+
+[[idea]]
+id = "T01-37"
+title = "Do exponential ghost-free gravity models pass the graviton-pole test?"
+claim = "In infinite-derivative gravity with exponential form factors, the crossing-symmetric tree amplitude for scalars has a graviton pole but breaks two-subtraction boundedness in at least one complex direction, and its low-energy coefficients (g2, g3, g4) fall outside the smeared allowed region in D=5."
+why = "These models are sold as ghost-free and finite. A coefficient-level failure would exclude them whatever is assumed about their high-energy contour rules."
+first = "Expand the exact tree amplitude for form factors exp(-box/L^2) and exp(box^2/L^4), read off g2 to g4, and test membership with a verified dual functional over all possible cut-offs M."
+kill = "For one published entire form factor the coefficients lie inside the allowed region for some M between 0.1L and 10L (in energy units)."
+closest = "2102.08951 supplies the bounds. Causality studies of nonlocal gravity exist, but this coefficient-level test is unsearched."
+descendant = false
+helps = ["T04", "T06", "T17"]
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Exponential growth in some direction is immediate; D=5 coefficient test against 2102.08951 is doable but assumptions already fail by growth."]
+
+[[idea]]
+id = "T01-38"
+title = "Can asymptotically safe amplitudes rebuild the graviton pole?"
+claim = "No amplitude of the form s^2*F(t)/t plus crossings, with a real form factor F that softens gravity at large negative t but no Regge growth in s, satisfies a twice-subtracted dispersion relation with positive spectral density. Published asymptotic-safety form factors all belong to this class."
+why = "It would force a choice: asymptotically safe gravity must Reggeise like strings, or abandon one of the axioms behind positivity limits."
+first = "First lemma: at fixed negative t the arc integral of s^2*F(t)/t is non-zero, so the pole must come from the arc. Prove it for all meromorphic F, then test the published numerical form factors."
+kill = "One published form factor yields an amplitude below s^2 at fixed t in a finite t interval with positive partial waves to spin 40."
+closest = "Form Factors in Asymptotically Safe Quantum Gravity (2210.16072); 2405.08862 and 2405.08860 compare Wilson coefficients. Pole sum-rule no-go: unsearched."
+descendant = false
+helps = ["T04", "T12", "T17"]
+scores = [3, 4, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Without Regge growth s^2 F(t)/t trivially breaks two subtractions; real content is whether published form factors commit to that class."]
+
+[[idea]]
+id = "T01-39"
+title = "How does the highest allowed cut-off fall with the number of particle species?"
+claim = "With linearised unitarity imposed and the graviton pole kept in D=5, the largest cut-off in Planck units for N identical shift-symmetric scalars falls as N^(-1/3) for large N, with corrections below 10% already at N=10."
+why = "This would derive the 'species scale', a key idea about when gravity breaks down, as an actual inequality from unitarity with a number in front."
+first = "Reproduce the published N=1 limit M/M_P of about 7.8, add an O(N) flavour structure to the sum rules, and compute N = 2, 5, 10, 30."
+kill = "The fitted exponent for N from 10 to 30 differs from -1/3 by more than 0.05 after extrapolating spin and grid cut-offs."
+closest = "2604.15235 gives the D=5 N=1 limit; 2408.06440 a loop-level species bound. Large-N non-projective scaling: unsearched."
+descendant = false
+helps = ["T02", "T04", "T08", "T17"]
+scores = [3, 2, 4, 3, 2, 3, 3, 3]
+scorer_notes = ["Derives species scale as sharp inequality, but 2408.06440 already gives parametric bound; numerical extrapolation at large N is demanding.", "Caron-Huot and Li 2408.06440 already derive the species bound from unitarity and dispersion relations. This only adds the D=5 constant to 2604.15235's 7.8, with heavy large-spin numerics and extrapolated exponents.", "Caron-Huot and Li 2408.06440 already derive G Lambda^(d-2) N <= O(1), which fixes the N^(-1/3) scaling in D=5. Remaining number needs a heavy flavoured non-projective bootstrap."]
+
+[[idea]]
+id = "T01-40"
+title = "How much does unavoidable graviton production lower the gravity cut-off?"
+claim = "In D=4, adding the minimally coupled two-scalar-to-two-graviton channel to the published full-unitarity limit lowers the largest allowed cut-off of a shift-symmetric scalar theory by at least 10%, using the same treatment of the graviton pole and infrared running."
+why = "A universal ceiling on any scalar theory coupled to gravity. Including forced graviton production makes it apply to nature rather than a truncated model."
+first = "Reproduce the published maximum, add the tree-level inelastic partial waves as a fixed deficit in /S/, and re-optimise."
+kill = "The maximum shifts by less than 1%, or the published value cannot be reproduced to 5%."
+closest = "Scalar weak gravity bound from full unitarity (2502.10375). Inelastic extension: unsearched."
+descendant = false
+helps = ["T08", "T09", "T14"]
+scores = [3, 3, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Extends 2502.10375, but treating inelasticity as fixed deficit with infrared-divergent graviton channels is delicate and scheme dependent."]
+
+[[idea]]
+id = "T01-41"
+title = "Does the bootstrap find black holes growing at the right rate in other dimensions?"
+claim = "The published D=6 upper limit on the size of a black absorbing disc has edge spin growing near the Schwarzschild rate. The same method, with the pole kept and the eikonal region fixed, gives s^(3/4) in D=5 and s^(5/8) in D=7 within 0.05 in the exponent."
+why = "Black hole production emerging from causality and unitarity alone would be a striking link between low-energy gravity and quantum scattering."
+first = "Rebuild the D=6 calculation on a coarse spin grid, confirm its exponent of about 0.7, then change the partial-wave measure and eikonal phase for D=5 and D=7."
+kill = "Either new exponent misses by more than 0.05 after grid extrapolation, or the D=6 benchmark does not reproduce."
+closest = "Bootstrapping 'black holes' at low impact parameter (2607.05503) reports about 0.7 in D=6 against an expected 2/3. Other dimensions: unsearched."
+descendant = false
+helps = ["T03", "T06", "T12"]
+scores = [3, 2, 3, 2, 3, 3, 2, 2]
+scorer_notes = ["Rebuilding the 2607.05503 bootstrap in new dimensions is heavy, and 0.7 against 2/3 already strains a 0.05 tolerance."]
+
+[[idea]]
+id = "T01-42"
+title = "Equality of free fall from dispersion relations alone"
+claim = "For two scalar species with massless spin-2 couplings k1 and k2, the twice-subtracted sum rules for 11, 12 and 22 scattering with the pole kept force k1 = k2 in D=5 without assuming gauge invariance or soft theorems. With only one massless spin-2 field no unequal solution exists."
+why = "The equivalence principle would follow from causality and unitarity of scattering by themselves, removing one independent assumption from gravity."
+first = "First lemma: the pole matrix (k1^2, k1k2, k2^2) is always positive, so positivity cannot do it alone. Test whether crossing the 12 channel, or consistency of 11 to 22, gives an extra condition."
+kill = "An explicit positive spectral density with k1 = 2k2 satisfies all mixed sum rules to spin 40 with a controlled tail."
+closest = "Weinberg's soft-graviton argument proves equality another way; 2411.04857 shows the graviton is a singlet. Dispersive proof: unsearched."
+descendant = false
+helps = ["T05", "T16", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Probably false: scalar 11, 12, 22 exchange fixes only products of couplings, so unequal solutions seem likely; Weinberg already gives equality."]
+
+[[idea]]
+id = "T01-44"
+title = "Is gravity's permitted negativity always too small to see?"
+claim = "For a shift-symmetric scalar with kinetic term X + g2*X^2 and g2 = -c*8 pi G/M^2 at the smeared limit with the pole kept, no classical background within validity (gradients below M, curvature below M^2) gives a signal advance over gravity's light cone exceeding 1/M."
+why = "It would unite two languages: 'causality on backgrounds' and 'positivity of scattering' would permit exactly the same negativity when gravity acts."
+first = "Bound the advance integral by the gravitational focusing the same background energy causes, using the null Raychaudhuri equation in spherical and plane-wave symmetry."
+kill = "One regular background, such as a scalar star or stacked pulses, gives an advance above 3/M while every local invariant stays within validity."
+closest = "2309.04534 shows stacked shockwaves are unresolvable; 2112.05031 sets out infrared causality. General inequality for this scalar: unsearched."
+descendant = false
+helps = ["T06", "T12", "T13", "T14"]
+scores = [3, 2, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Search for a violating background is possible, but general inequality is open and order-one factors decide the verdict."]
+
+[[idea]]
+id = "T01-45"
+title = "How big can the regular core of a pure-gravity black hole be?"
+claim = "In D=5, regular black holes built from an infinite tower of quasi-topological curvature terms with length L need new massive states below about k/L, with k of order one, because the four-graviton amplitude with the pole kept limits the Gauss-Bonnet part. So the smooth core lies where the theory has already failed."
+why = "These solutions claim to cure singularities with gravity alone. The test says whether causality lets the claimed cure operate where it is used."
+first = "Take the published coupling sequences, extract the Gauss-Bonnet and on-shell quartic coefficients, apply the D=5 smeared bound on the first massive state, and compare 1/M with the core radius."
+kill = "A published coupling sequence passes the D=5 bounds with 1/M smaller than a tenth of the core radius."
+closest = "Bueno, Cano and Hennigar's regular black holes from pure gravity give the solutions; 2201.06602 and 2205.01495 the bounds. Combination: unsearched."
+descendant = false
+helps = ["T04", "T06", "T12"]
+scores = [3, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Direct combination of published couplings and D=5 bounds; 2611.15795 touches positivity but not core size. Tower-scale answer may be near order-one ambiguity."]
+
+[[idea]]
+id = "T01-46"
+title = "Gravity's loophole in the inflation sound-speed rule"
+claim = "When the graviton pole is kept, a single-field inflation model with a (d phi)^4 term may have scalar perturbations faster than light by at most about epsilon*H^2/M^2, so wrong-sign equilateral non-Gaussianity above that size remains forbidden if flat-space bounds apply at M much greater than H."
+why = "It says how much a measured wrong-sign signal would challenge basic principles, once gravity's own loophole is allowed for."
+first = "Insert the smeared 4D limit on g2 with infrared scale H into the standard relations for sound speed and non-Gaussianity, and maximise over background speeds within validity."
+kill = "The maximum exceeds epsilon*H^2/M^2 by more than a factor of 100 for some allowed background, or curvature corrections of order H/M dominate the slack."
+closest = "2310.02490 and 2512.20706 seek positivity directly for cosmological correlators. Size of the graviton-pole loophole here: unsearched."
+descendant = false
+helps = ["T13", "T14"]
+scores = [2, 4, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Mostly a power-counting insertion of the known smeared g2 bound; flat-space bounds at horizon scale are an assumption that can rescue it."]
+
+[[idea]]
+id = "T01-47"
+title = "Causality fixes the sign of a black hole's squeezability"
+claim = "For quartic-curvature corrections in D=4 inside the positivity cone (two non-negative couplings and one parity-odd coupling limited by them, with the graviton pole handled as published), at least one of the electric and magnetic quadrupole Love numbers of a Schwarzschild black hole has a definite sign."
+why = "Black holes in Einstein's theory have zero response. A fixed sign would let one future measurement test causality of quantum corrections in principle."
+first = "Take the published first-order Love numbers for each quartic operator, write them as linear forms on the cone, and test the sign at its extreme rays. Recompute one entry independently."
+kill = "Both Love numbers take both signs within the cone, or the sign depends on the field variables used."
+closest = "Cardoso, Kimura, Maselli and Senatore (1808.08962) compute the numbers; Running Love Numbers (2501.18684) adds loops. Cone analysis: unsearched."
+descendant = false
+helps = ["T06", "T12", "T15"]
+scores = [2, 5, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Linear forms on a small cone using published numbers. Related: 2211.14325, 2601.20962 for charged cases; no neutral quartic cone analysis found."]
+
+[[idea]]
+id = "T01-48"
+title = "What becomes of the graviton-pole loophole on a small circle?"
+claim = "For 4D gravity on a circle of circumference L, the lower limit on (d phi)^4 for zero modes runs continuously from strictly zero in the 3D limit ML << 1 to the 4D logarithmic value when ML >> 1. So the published 'strict positivity from compactification' argument holds only below a computable ML."
+why = "It settles a dispute about whether gravity really allows negative coefficients, a point every quantum gravity positivity claim depends on."
+first = "Sum graviton images on the circle, put the exact exchange into the smeared 3D-kinematics sum rule, and solve a one-parameter linear programme in ML from 0.1 to 100."
+kill = "The lower limit does not approach zero as ML goes to zero, or fails to grow with log(ML) at large ML."
+closest = "Positivity Bounds and the Massless Spin-2 Pole (2007.12667) criticises the compactification argument used in 1902.03250. Interpolating bound: unsearched."
+descendant = false
+helps = ["T02", "T09", "T17"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Computable interpolation resolving dispute between 1902.03250 and 2007.12667; the qualitative answer is anticipated there, but no quantitative bound found."]
+
+[[idea]]
+id = "T01-49"
+title = "Does a common gravitational origin of light shrink the allowed couplings?"
+claim = "Four-derivative couplings of 4D photon, scalar and graviton obtained by putting 5D pure gravity on a circle obey limits (pole kept in 5D) strictly stronger than the direct 4D limits for the same fields: they fill less than half the 4D allowed range along at least one direction."
+why = "It asks directly whether unification leaves a fingerprint: a low-energy pattern that a merely consistent theory need not show."
+first = "Reduce the 5D Gauss-Bonnet and cubic terms on a circle, map them to on-shell 4D invariants, and compare with a direct D=4 mixed-system bound at matched infrared cut-off."
+kill = "Every direction of the reduced region touches the 4D boundary within numerical error, so a 5D origin leaves no fingerprint at this order."
+closest = "5D pure-gravity bounds in 2205.01495; Einstein-Maxwell bounds in 2203.08164. Comparison as a unification test: unsearched."
+descendant = false
+helps = ["T02", "T07", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Good fingerprint question, but matching infrared cut-offs and direct 4D mixed bounds is heavy numerics."]
+
+[[idea]]
+id = "T01-51"
+title = "When may a charged heavy vector have the 'wrong' magnetism?"
+claim = "With photon and graviton exchange both kept, a charged massive spin-1 particle with magnetic ratio g different from 2 can stay point-like up to near the Planck scale only if its charge-to-mass ratio is no bigger than gravity's (the extremal value, up to a computed factor). Kaluza-Klein charge with g=1 sits in this window."
+why = "It would explain why the W boson has g=2 while particles of an extra dimension have g=1: a sharp marker separating two routes to unification."
+first = "Compute the eikonal phase matrix of a charged vector passing a fast source with charge and mass, as a function of g, and find where an eigenvalue turns negative."
+kill = "A negative phase appears for g=1 at the Kaluza-Klein charge-to-mass ratio, or no negative phase appears for g=1 at much larger charge."
+closest = "Causality limits on g without gravity, and g=1 for Kaluza-Klein modes, are known. Combined threshold: unsearched beyond a quick abstract search."
+descendant = false
+helps = ["T07", "T08", "T16", "T17"]
+scores = [3, 3, 4, 4, 3, 4, 3, 2]
+scorer_notes = ["Attractive link between g and charge-to-mass ratio; eikonal matrix computable, but the point-like cutoff argument is subtle. No combined threshold found."]
+
+[[idea]]
+id = "T01-52"
+title = "Anomaly cancellation from causality rather than gauge symmetry"
+claim = "For an effective theory of a photon with an uncancelled cubic charge anomaly, twice-subtracted sum rules for photon scattering, graviton pole kept, fail at an energy equal to the known anomaly cut-off up to a computable factor. Setting the anomaly to zero removes the failure."
+why = "The Standard Model's charges are fixed by anomaly cancellation. Deriving it from scattering axioms would tie particle content to the same rules that constrain gravity."
+first = "First lemma: in the longitudinal-mode description, compute the photon amplitude from two anomalous triangles joined by the would-be Goldstone and check whether its s^2 or s^3 coefficient has the wrong sign."
+kill = "The two-triangle amplitude has the allowed sign in all helicity channels, so positivity never notices the anomaly."
+closest = "Preskill's cut-off for anomalous gauge theories is the target number. A dispersive derivation with gravity: unsearched."
+descendant = false
+helps = ["T07", "T08", "T09", "T17"]
+scores = [3, 2, 3, 3, 3, 4, 3, 2]
+scorer_notes = ["Attractive link, but anomalous longitudinal amplitudes are loop-level and gauge-cutoff physics is known without gravity. Sign lemma may simply not see it.", "Strong idea, but the first lemma mixes loop-level running cuts, mass and graviton pole, so sign may be ambiguous. Closest 2411.14422, which bootstraps the mixed chiral-gravitational anomaly causality cutoff.", "Goldstone exchange usually has the allowed sign, so positivity may miss the anomaly. Close: 2411.14422 couldn't bound U(1)-gravitational anomalies without dynamical gravitons. Rediscovering Preskill's cut-off is weaker than deriving cancellation."]
+
+[[idea]]
+id = "T01-53"
+title = "Does classical gravity break scattering unitarity by a fixed amount?"
+claim = "Any model where gravity is a classical field causing noise and decoherence gives a two-particle scattering map whose departure from a unitary S-matrix at order G^2 has a positive minimum set by the graviton-pole phase at each impact parameter. So such models violate the assumptions of positivity bounds, not their conclusions."
+why = "It places the 'must gravity be quantum?' question inside the scattering framework, giving one number that separates the two camps."
+first = "First lemma: in a linear two-oscillator or fixed-momentum model, compute loss of purity after a pass that produces the Newtonian phase, minimising over allowed noise kernels."
+kill = "A noise kernel obeying complete positivity gives zero purity loss at fixed Newtonian phase, or the minimum vanishes once the short-distance cut-off is removed."
+closest = "Decoherence-diffusion trade-offs for classical gravity are published. Recasting them as an S-matrix unitarity deficit: unsearched."
+descendant = false
+helps = ["T05", "T11", "T17"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Decoherence-diffusion trade-off (2203.01982) supplies most content; recasting as S-matrix deficit is modest, minimum may depend on cut-off."]
+
+[[idea]]
+id = "T01-55"
+title = "Can gravity switch off below 20 micrometres without visible particles?"
+claim = "If graviton exchange between ordinary particles softens at momenta above 1/(20 micrometres), the pole sum rule at tree level with two subtractions requires spin-3-or-higher states near 0.01 eV whose coupling to matter is at least gravitational strength, enough to alter already published force data."
+why = "Softened gravity is one of few direct ideas for a small vacuum energy. This could close it, or give its first consistent amplitude."
+first = "First lemma: with form factor F(t) falling by half at the softening scale, show from the smeared sum rule that some spectral weight must lie below a few times that scale and bound its total coupling."
+kill = "An explicit positive spectral density softens the static force at 20 micrometres while adding less than 1% to it at 50 micrometres and using no spin above 2."
+closest = "Sundrum, Fat Gravitons, the Cosmological Constant and Sub-millimeter Tests (hep-th/0306106). Dispersive test: unsearched."
+descendant = false
+helps = ["T08", "T13", "T16", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Four-dimensional graviton-pole infrared trouble and form-factor freedom blunt the sum rule; an explicit low-spin spectral density may evade it."]
+
+[[idea]]
+id = "T01-56"
+title = "A machine-checked proof that gravity needs unlimited spin"
+claim = "The statement 'a tree amplitude with a graviton pole, two subtractions at fixed t and positive partial waves must exchange states of unbounded spin' can be proved in Lean from at most eight named assumptions, and an explicit counterexample exists when the subtraction assumption alone is dropped."
+why = "Building block. It fixes, beyond argument, which axioms push gravity towards string-like towers, and which one an alternative theory must give up."
+first = "Write the pencil proof: finitely many spins give a t-polynomial at each mass, so the sum cannot diverge at t=0 without infinite mass support. Then formalise the Gegenbauer bound for one dimension."
+kill = "The pencil statement is false as worded, for example because infinitely many masses with bounded spin can also make the pole."
+closest = "The argument is folklore in dispersion papers such as 2410.21499. Formalised version: unsearched."
+descendant = false
+helps = ["T02", "T04", "T17", "T18"]
+scores = [3, 4, 3, 5, 2, 3, 2, 4]
+scorer_notes = ["Argument is sound (P_J tends to 1 at large mass) but folklore; formalising is useful, not surprising."]
+
+[[idea]]
+id = "T01-57"
+title = "Do ordinary particles explore only a sliver of allowed photon-gravity couplings?"
+claim = "All one-loop completions by particles of spin 0, 1/2 and 1 with any masses and charges fill less than 10% of the volume of the D=4 four-derivative photon-graviton region allowed by dispersion relations with the pole kept, at infrared cut-off ML = 1000."
+why = "A small sliver means bounds from causality alone are far looser than real physics, so extra principles are needed to reach a unique theory."
+first = "Tabulate published loop coefficients for each spin, take their convex cone after adding gravity-only terms, and compute volume ratios against the reproduced dispersive region."
+kill = "The cone fills more than 10%, or its volume fraction depends on ML so strongly that no single statement holds from ML = 100 to 10^4."
+closest = "2103.12728 shows a similar sliver for pure graviton scattering; 2404.07254 gives loop coefficients; 2203.08164 the region. Photon-graviton fraction: unsearched."
+descendant = false
+helps = ["T02", "T07", "T12"]
+scores = [3, 3, 3, 3, 3, 2, 3, 3]
+scorer_notes = ["Ten per cent volume fraction depends on cut-off and gravity-only terms; rebuilding the dispersive region is the hard step."]
+
+[[idea]]
+id = "T01-58"
+title = "Is the graviton's Regge trajectory forced to be convex?"
+claim = "For tree-level amplitudes with a graviton pole and positive partial waves, the leading trajectory j(t) through j(0)=2 is non-decreasing and convex from t=0 to the first massive state, which limits the possible size of negative (d phi)^4 coefficients in terms of j'(0) alone."
+why = "It would turn a vague fear, that unknown high-energy behaviour spoils the bounds, into one inequality with one measurable input."
+first = "Prove convexity of log Im A(s,t) in t from positive Legendre expansions, pass to the large-s limit, then insert the trajectory into the pole-cancelling sum rule and solve for g2."
+kill = "An explicit positive amplitude has j''(0) < 0, or two amplitudes share j'(0) but differ without limit in the most negative g2."
+closest = "Constraints on Regge behaviour from IR physics (2212.04975); Gravitational positivity bounds (2007.15009). Convexity of trajectories is classic; this use of it: unsearched."
+descendant = false
+helps = ["T02", "T04", "T09"]
+scores = [3, 3, 4, 4, 2, 3, 3, 3]
+scorer_notes = ["Convexity of the leading trajectory is classic (Caron-Huot et al. 2016); the massless-pole range and g2 bound are the uncertain new part."]
+
+[[idea]]
+id = "T01-60"
+title = "Where does the entropy proof of positivity fail once gravity is on?"
+claim = "The published relative-entropy derivation of positive higher-derivative coefficients gives the wrong sign for QED plus gravity when gravity's order -alpha*G/m^2 term dominates. The single step that fails is the assumed absence of terms linear in the background source."
+why = "Information-theory proofs of consistency limits are attractive because they skip the graviton pole. This finds out whether they may be trusted there."
+first = "Apply the published inequality to one-loop QED plus gravity with charge small enough that the gravitational term dominates, using the heat-kernel effective action, and track each inequality."
+kill = "The inequality holds with the gravitational terms included at every charge-to-mass ratio, or the authors already list this case as excluded."
+closest = "Entropy constraints on effective field theory (2201.00931) and EFT in light of relative entropy (2211.08065). This failure test: read both first; otherwise unsearched."
+descendant = false
+helps = ["T03", "T11", "T12", "T17"]
+scores = [3, 3, 3, 3, 2, 2, 3, 2]
+scorer_notes = ["Cao-Ueda 2201.00931 already state the conditions: linear term vanishing and light-field loops not dominant, so much of the diagnosis is published."]
+
+[[idea]]
+id = "T01-61"
+title = "Hidden matter can only make short-distance gravity stronger"
+claim = "For any unitary Lorentz-invariant matter coupled minimally to gravity, the correction from its stress-tensor vacuum polarisation makes the static force between two slow masses more attractive at every separation. No hidden sector, at any coupling, can weaken gravity this way."
+why = "It turns a sign seen in a torsion-balance experiment into a model-independent statement about what kind of new physics is present."
+first = "Write the stress-tensor two-point function in spin-2 and spin-0 spectral densities, attach two graviton propagators and static sources, and check the sign of each contribution including contact terms."
+kill = "The spin-0 density contributes with negative sign to the static force, or contact terms allow either sign at non-zero separation."
+closest = "One-loop massless results for scalars, neutrinos and photons all have this sign. General spectral theorem: unsearched, possibly known in brane-world literature."
+descendant = false
+helps = ["T05", "T08", "T13", "T16"]
+scores = [3, 5, 4, 4, 2, 3, 2, 2]
+scorer_notes = ["True by positive spin-2 and spin-0 spectral densities; short proof, mostly implicit in Duff-Liu type work and 2010.04729 formulae.", "Published: Dvali, Folkerts and Germani 1006.0984 use the positive spin-2 and spin-0 spectral decomposition to show ghost-free weak gravity never becomes weaker than GR; 2610.25994 restates it for Yukawa terms.", "Both spin projections add positively, so nearly immediate from the spectral form. Loop corrections with positive weights are in 2509.02801 and gr-qc/9310024. Vacuum polarisation only, and no measurable new effect."]
+doubt = "Published: Dvali, Folkerts and Germani 1006.0984 use the positive spin-2 and spin-0 spectral decomposition to show ghost-free weak gravity never becomes weaker than GR; 2610.25994 restates it for Yukawa terms."
+
+[[idea]]
+id = "T01-64"
+title = "Which wrong signs in a string amplitude can a standard positivity check not see?"
+claim = "In the ten-dimensional closed-string four-graviton amplitude, flipping the sign of any one residue at mass level four or higher leaves low-energy coefficients that still pass a standard positivity check (20 functionals, spins to 40, graviton pole kept), while a flip at level one is always caught."
+why = "Building block. 'This theory passes all bounds' means little until we know which violations the bounds can see. The faults are fixed by an exact amplitude, not chosen by us."
+first = "Compute exact residues level by level, flip one sign at a time, recompute the low-energy coefficients exactly, and solve the membership linear programme. Control: the untouched amplitude must pass."
+kill = "A single flip at level four or higher is flagged, or some flip at level one is missed, with the result unchanged when the solver precision is doubled."
+closest = "We know of no such benchmark for gravitational positivity codes; unsearched."
+descendant = false
+helps = ["T02", "T09", "T17", "T18"]
+scores = [2, 4, 3, 4, 3, 2, 3, 4]
+scorer_notes = ["Useful sensitivity benchmark, runnable as a linear programme, but results depend on the chosen 20 functionals and one amplitude."]
+
+[[idea]]
+id = "T01-66"
+title = "Does causality say how deformed a spinning object must be, given its size?"
+claim = "A spinning body of spin length a and quadrupole coefficient C (C=1 for a Kerr black hole) can respect graviton time delay, pole kept, only if its physical radius R satisfies /C-1/*a^2 <= k*R^2 with a universal k near one. So point-like spinning bodies must match Kerr."
+why = "It would explain why black holes are gravity's simplest objects, and give a check using ordinary neutron stars."
+first = "First lemma: compute the eikonal phase for a graviton passing a linearised spinning source with free C, and find the impact parameter at which one polarisation gains time."
+kill = "No polarisation gains time for any C at any impact parameter above the Schwarzschild radius, or published neutron star values of C and R break the inequality for every k below 10."
+closest = "Kerr as minimal coupling is well known in amplitudes, and neutron star C values are tabulated. Causality-radius inequality: unsearched."
+descendant = false
+helps = ["T06", "T15", "T17"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Leading eikonal largely preserves helicity, so the first lemma may show no gain; free k makes the bound easy to rescue."]
+
+[[idea]]
+id = "T01-67"
+title = "How wrong are gravity limits when the scattered particle can decay?"
+claim = "For an unstable external particle of width w and mass m, such as a dark photon, the smeared gravitational sum rule with the pole kept holds up to a relative correction k*w/m with a computable k below 10. Published dark-photon limits therefore survive for w/m below 0.01."
+why = "Building block: closes a caveat stated in the phenomenology literature so that limits on decaying dark matter candidates mean something definite."
+first = "Embed the unstable particle as an intermediate resonance in stable 4-to-4 scattering in a solvable model, extract the residue on the complex pole, and compare its sum rule with the stable one."
+kill = "The correction scales as a power of w/m smaller than one, or diverges with the smearing width."
+closest = "2305.10058 flags finite decay width as an open subtlety. Quantified correction: unsearched."
+descendant = false
+helps = ["T08", "T09", "T13"]
+scores = [2, 2, 3, 3, 3, 2, 3, 3]
+scorer_notes = ["Correction depends on production set-up and model; k below 10 is guesswork, real calculation of 4-to-4 residue is awkward."]
+
+[[idea]]
+id = "T01-68"
+title = "Does the exact 4D long-range gravity amplitude fall fast enough?"
+claim = "The leading 4D eikonal amplitude, all orders in G*s, has size s^2 at each fixed t, but after smearing over a compact momentum interval away from zero it falls as s^2 times an inverse power of G*s. So twice-subtracted sum rules hold for it despite the 4D infrared problem."
+why = "Every 4D gravity limit assumes this fall-off. A proof for the known long-distance part would remove one of the field's softest assumptions."
+first = "Write the amplitude as a phase t^(-iGs) times Gamma functions, integrate by parts against a smooth kernel, and bound the endpoint terms; then check numerically at G*s up to 1000."
+kill = "The smeared amplitude does not fall below s^2, or falls only for kernels that cannot also be positive functionals."
+closest = "Gravitational Regge bounds (2202.08280) covers higher dimensions; 2501.17949 assumes eikonal behaviour in D=4. This explicit lemma: unsearched."
+descendant = false
+helps = ["T09", "T17", "T18"]
+scores = [2, 5, 3, 4, 2, 2, 2, 3]
+scorer_notes = ["Smoothly smearing t^(-iGs) away from zero is elementary stationary phase; useful sum-rule kernels reach t=0, where the real difficulty stays."]
+
+[[idea]]
+id = "T01-70"
+title = "The first smeared gravity limit for a single fermion"
+claim = "For one massless Weyl fermion with gravity in D=4, pole kept and infrared cut-off L, the coefficient of the leading four-fermion eight-dimensional operator satisfies a finite lower bound -(8 pi G/M^2)(a log(ML)+b), with b more negative than for a scalar in the same normalisation."
+why = "All known matter is fermionic. The limit also applies to the goldstino, linking gravity's loophole to the scale of supersymmetry breaking."
+first = "Build the single helicity amplitude, its crossing relations and rotation-function partial waves, reuse the scalar smearing kernels, and solve the linear programme to spin 60."
+kill = "No finite functional exists for the fermion helicity system, or b equals the scalar value within numerical error."
+closest = "Scalar case in 2102.08951, photon in 2203.08164, massive spin-3/2 with pole dropped in 2605.11072. Weyl fermion with pole: quick search found none."
+descendant = false
+helps = ["T02", "T08", "T09"]
+scores = [3, 3, 3, 3, 3, 3, 2, 3]
+scorer_notes = ["Sensible spinning extension of 2102.08951 and 2203.08164. Numerics standard but four-dimensional infrared cut-off and helicity crossing need care."]
+
+[[idea]]
+id = "T01-71"
+title = "Galileon dark energy needs new particles at the Hubble scale"
+claim = "For an exactly shift-symmetric galileon with strong scale (M_P H0^2)^(1/3) and gravity, the smeared limit with the graviton pole kept forces the stu coefficient below k*G/M^4, so new states must appear at M <= 10 H0 at tree level in any standard completion, far below its assumed cut-off."
+why = "It would show that a whole mechanism for cosmic acceleration cannot come from an ordinary causal, unitary quantum gravity theory."
+first = "Compute the galileon four-point amplitude, g2 = 0 and g3 of order 1/(M_P^2 H0^4), insert it in the D=4 mixed (g2, g3) region with infrared scale H0, and solve for M."
+kill = "The bound still allows M above 100 H0 for order-one galileon couplings, or minimal gravity mixing generates a g2 large enough to relax it."
+closest = "1902.03250 and 1710.02539 limit galileons dropping or avoiding the pole; 2102.08951 gives (g2, g3) with it. This Hubble-scale statement: unsearched."
+descendant = false
+helps = ["T13", "T14", "T17"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Estimate M^4 ~ H0^4 follows from known D=4 g3 bound; earlier galileon papers drop the pole. Infrared logarithm needs care."]
+
+[[idea]]
+id = "T01-72"
+title = "Remove the infrared logarithm from 4D cubic gravity limits"
+claim = "The published D=4 upper limit on the cubic curvature coupling, which contains an unresolved infrared logarithm from the graviton pole, can be replaced by a finite cut-off-free number by using reflecting-wall kinematics or finite energy resolution for external gravitons."
+why = "Pure 4D gravity is the case that matters for black holes. A finite limit would be the first log-free consistency statement about it."
+first = "Extend the published wall construction from scalars to graviton helicity states: build the wall-symmetric combination of ++-- amplitudes and test positivity of its kernel on both cuts."
+kill = "Reflected graviton helicity mixing destroys positivity on one cut for every kernel in a 12-function family, with an exact certificate of failure."
+closest = "2201.06602 gives the logarithmic limit; 2610.19149 regulates low-energy gravitons for external scalars only. External gravitons: unsearched."
+descendant = false
+helps = ["T09", "T12", "T15"]
+scores = [3, 2, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Important missing case, but helicity mixing at a wall is a new construction; 2201.06602 has the logarithm."]
+
+[[idea]]
+id = "T01-73"
+title = "Which way may matter's light cone tilt relative to gravity's?"
+claim = "A scalar coupled to ordinary matter through its gradients (disformal coupling D) must have the sign that keeps matter inside gravity's light cone, except for a pole-allowed violation /D/ <= k*G/M^2. For M above 10^8 Hubble that exception is below the GW170817 speed limit of about 10^-15."
+why = "It turns a scattering principle into a sign prediction for gravitational-wave versus light speed in dark energy models."
+first = "Match the coupling to scalar-photon and scalar-fermion forward amplitudes, apply smeared bounds with the pole kept, and convert to a speed difference with field speed of order H*M_P."
+kill = "The opposite sign is allowed at a size that produces a speed difference above 10^-15 for M above 10^8 Hubble, or the sign depends on photon helicity."
+closest = "Forward-limit positivity for scalar-matter operators exists for freeze-in dark matter (2308.14629). Disformal sign with the graviton pole: unsearched."
+descendant = false
+helps = ["T13", "T15", "T16"]
+scores = [3, 3, 3, 3, 2, 3, 3, 3]
+scorer_notes = ["de Rham, Melville and Noller 2103.06855 already tie scalar-matter positivity to gravitational-wave speed sign; only pole allowance is new."]
+
+[[idea]]
+id = "T01-74"
+title = "How much supersymmetry closes the graviton-pole loophole?"
+claim = "The negative values of the leading four-scalar coefficient that gravity permits vanish exactly when the theory has at least 8 supercharges in D=4, because supersymmetry then improves high-energy fall-off by two powers. With 4 supercharges a non-zero negative window remains."
+why = "It locates the least supersymmetry at which gravity's consistency rules become sharp, helping to explain why string bounds are so clean."
+first = "Write superamplitude prefactors for scalars in chiral and vector or hyper multiplets with minimal supergravity exchange, count powers extracted, and recompute the smeared bound for each case."
+kill = "The window stays open for some 8-supercharge multiplet, or already closes with 4."
+closest = "Sharp results for maximal supersymmetry are published; half-maximal in 2606.09980. Threshold count in D=4: unsearched."
+descendant = false
+helps = ["T02", "T07", "T09"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Eight supercharges seem to extract one power, not two, and D=4 infrared logs blur the bound; likely false as stated."]
+
+[[idea]]
+id = "T01-75"
+title = "Must gravity create particles? A numerical floor on inelasticity"
+claim = "In D=5, no crossing-symmetric 2-to-2 amplitude with a graviton pole and two subtractions can be purely elastic. Over any energy decade starting above the cut-off, the average inelastic share of the partial-wave cross-section is at least 1%."
+why = "Particle production in gravity is what becomes black hole formation. A floor derived from axioms alone would be a first step to showing it is unavoidable."
+first = "First lemma: impose /S_J/ = 1 for all spins below a cut-off energy with the eikonal phase at large spin, and test by a primal numerical scan whether the pole sum rule and null constraints can still hold."
+kill = "The scan finds a purely elastic solution, stable under refinement of spin and energy grids, satisfying every constraint to 10^-4."
+closest = "Aks's classic theorem says scattering implies production in gapped theories; 2607.05503 bounds absorption from above. A lower bound with gravity: unsearched."
+descendant = false
+helps = ["T05", "T09", "T12"]
+scores = [3, 2, 3, 2, 3, 4, 3, 3]
+scorer_notes = ["Non-linear primal problem with eikonal tail; one per cent is arbitrary and finite grids cannot prove a floor."]

@@ -23,7 +23,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See how everything connects | [MAP.md](MAP.md) |
 | Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
 | See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
-| Pick up a research question | [DIRECTIONS.md](DIRECTIONS.md) |
+| Browse 1,000 ranked ideas for what's next | [IDEAS.md](IDEAS.md) |
+| Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
 | Find the data and who made it | [DATA.md](DATA.md) |
 | Look up a word | [GLOSSARY.md](GLOSSARY.md) |
 | Tell us we're wrong | [CONTRIBUTING.md](CONTRIBUTING.md) |
@@ -75,7 +76,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ## What we might try next
 
-These are the five highest scores out of 35.
+We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table below is the older list, which only covers questions that grew out of our own results. These are its five highest scores out of 35.
 
 <!-- directions:start -->
 | Score | Direction | Status | The question |

@@ -1,0 +1,617 @@
+# T15 Compact stars, dense matter and gravitational-wave data. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T15-01"
+title = "Can one neutron star ever show that vacuum energy gravitates?"
+claim = "No. For every star whose core has a jump in vacuum energy, there's an ordinary barotropic equation of state with no jump that gives the same mass, radius, moment of inertia, tidal Love number and light ring, because Einstein's equations see only the total p and epsilon. Any test needs a baryon-counting input, such as binding energy or a QCD value for pressure against chemical potential."
+why = "Neutron stars are advertised as a test of the cosmological constant problem. This says exactly which extra input makes that a test and which published signals are impostors."
+first = "Rewrite the shifted star as p(epsilon), including the junction jump, and check the TOV, l=2 static tide and slow-rotation equations use only that function. Then list which observables see baryon number."
+kill = "One static observable from Csaki et al. or Ventagli et al. that differs between a vacuum-shift star and its relabelled barotropic twin at the same mass, beyond solver error."
+closest = "Csaki et al. 1802.04813 and Ventagli et al. 2404.19012 study the signals. No impostor theorem seen in one search."
+descendant = false
+helps = ["T17", "T13", "T18"]
+scores = [2, 5, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["True almost by definition, since vacuum jump is a first-order transition; constant shift also leaves baryon count matched, so the second half is doubtful."]
+
+[[idea]]
+id = "T15-02"
+title = "A QCD pressure ceiling for real neutron star matter, without knowing its proton fraction"
+claim = "In two-flavour QCD, cold neutral beta-equilibrated matter obeys P(mu_B) <= P_iso(quark mu = mu_B/3), the lattice isospin pressure. Charge neutrality minimises P_QCD + P_electron over electron chemical potential, so the neutral pressure can't exceed the value at zero electron chemical potential, where the known symmetric-matter inequality applies."
+why = "A building block. It carries an exact QCD inequality from unphysical symmetric matter to the matter in real stars, removing an unknown the original authors named."
+first = "Write the two-line convexity proof: P is convex in mu_e and neutrality is dP/dmu_e = 0. Add muons. State the strange quark case separately, since it needs a 2+1 flavour phase-quenched pressure that may not exist."
+kill = "A sign or convexity error, or an explicit solvable model (free quarks plus electrons, or NJL) where neutral pressure exceeds the symmetric value at the same mu_B."
+closest = "Fujimoto and Reddy 2310.09427 say the neutral case needs an unknown mu_I(mu_B). NPLQCD 2406.09273 bounds symmetric matter. This short step wasn't seen in two searches."
+descendant = false
+helps = ["T09", "T18", "T19"]
+scores = [1, 5, 5, 5, 4, 3, 2, 3]
+scorer_notes = ["Convexity step is right and very short; Fujimoto-Reddy 2310.09427 says unknown mu_I blocks it. Bound may be weak in practice.", "Proof holds: neutrality minimises total pressure over electron potential, so neutral pressure is at most the symmetric value. 2310.09427 and 2309.15149 don't take this step. Two flavours only; no unification content.", "Fujimoto-Reddy 2310.09427 (opened) say the neutral case needs unknown mu_I; the convexity step removes it and is correct.. No unification content; strange quarks not covered."]
+
+[[idea]]
+id = "T15-03"
+title = "How much negative trace anomaly can QCD afford?"
+claim = "The integral of (epsilon - 3P)/P over ln(mu), from any mu_1 up to the perturbative regime, equals the log of the ratio of P/mu^4 at the two ends. So lattice isospin pressure at mu_1 and perturbative QCD at the top fix a hard floor for the total negative trace anomaly in baryon matter, and the floor is above -0.5 for quark mu_1 >= 400 MeV."
+why = "It turns the conjecture that dense matter never has pressure above a third of its energy density into a budget with numbers from QCD itself."
+first = "Derive d ln(P/mu^4)/d ln mu = (epsilon - 3P)/P, then insert the published NPLQCD pressure band and a two-flavour perturbative pressure at mu_B = 2.6 GeV, so flavours match, with errors carried through."
+kill = "The computed floor is below -0.5 at 400 MeV with the central published inputs, so the budget is too loose to use."
+closest = "Fujimoto, Fukushima, McLerran and Praszalowicz proposed the positive trace anomaly. NPLQCD 2406.09273 gives the pressure. The budget form is unsearched."
+descendant = false
+helps = ["T09", "T19"]
+scores = [1, 4, 3, 4, 3, 3, 2, 2]
+scorer_notes = ["Identity is a one-line thermodynamic rewrite, so only the number is new; limited by perturbative error at 2.6 GeV."]
+
+[[idea]]
+id = "T15-04"
+title = "Does QCD alone guarantee that 1.4 solar mass neutron stars can exist?"
+claim = "Chiral effective theory below 1.1 times nuclear density, causality, and the lattice isospin pressure ceiling together force the maximum neutron star mass above 1.4 solar masses, with no astronomical data used at all."
+why = "A moonshot: a lower limit on the largest star made of ordinary matter, derived from the strong force and gravity only. The usual limits all run the other way."
+first = "First lemma: minimise the maximum mass over piecewise equations of state obeying P(mu) <= P_iso(mu). Start with one strong first-order jump at 1.1 nuclear density, the likely worst case."
+kill = "One causal equation of state inside the pressure ceiling and the chiral band whose heaviest stable star is below 1.4 solar masses."
+closest = "Fujimoto and Reddy 2310.09427 exclude very soft matter but no mass floor was seen in our search. Strange quarks aren't covered by present lattice data, a real gap."
+descendant = false
+helps = ["T09", "T19", "T20"]
+scores = [1, 4, 5, 4, 3, 4, 3, 2]
+scorer_notes = ["Probably false: an early strong jump inside the loose isospin ceiling should give a light maximum mass, found in an hour.", "Ceiling from 2310.09427 is roughly free-quark pressure, far above nuclear pressure, so a strong jump may give stars well under 1.4. Interesting inverse limit, but strange quarks are uncovered.", "Closest 2310.09427 bounds density, no mass floor. My bag-type estimate lands near 1.5 solar masses, so it's truly undecided. Strange quarks fall outside the lattice ceiling, weakening 'QCD alone'."]
+
+[[idea]]
+id = "T15-05"
+title = "Do published merger-simulation tables break the QCD inequality?"
+claim = "At least one general-purpose equation of state table in the CompOSE database, used in published merger or supernova simulations, has cold symmetric-matter pressure above the lattice isospin ceiling at a density its own heaviest star reaches."
+why = "A plain audit. If true, some published predictions rest on matter that QCD forbids. If false, the inequality adds little in practice, which is also worth knowing."
+first = "Download the CompOSE tables with symmetric-matter slices, extract P(mu_B) at the lowest temperature, and compare with the NPLQCD 2-sigma upper band. Plant a deliberately soft table to test the pipeline."
+kill = "All tables with symmetric slices sit under the upper band at every density up to their own maximum-mass centre."
+closest = "NPLQCD 2406.09273 and Fujimoto and Reddy 2310.09427 compare with a few models. A full table audit is unsearched."
+descendant = false
+helps = ["T18", "T09"]
+scores = [1, 4, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Straight audit with public tables; closest 2406.09273 and 2310.09427. No unification content, depends on table coverage and band."]
+
+[[idea]]
+id = "T15-06"
+title = "The perturbative QCD cap on compactness isn't one third"
+claim = "With a chiral crust to about 1.1 nuclear density, causality, perturbative QCD at 2.6 GeV and a maximum mass of at least 2 suns, the largest compactness GM/(Rc^2) of a radially stable star is above 0.34, not 1/3. A strong early phase transition followed by near-causal matter reaches it."
+why = "It decides whether QCD rules out neutron stars with a light ring outside them, or whether radius data must do that job."
+first = "Rough scratch runs of ours found M = 2.05 suns at C = 0.346 passing the density-pressure matching test. Redo with a proper crust, published N3LO bands and radial mode tests, then optimise."
+kill = "With the published perturbative band and radial stability imposed, a global search finds nothing above C = 0.3334."
+closest = "Rezzolla and Ecker 2510.12870 give 1/3 but say evasion is possible. Saha and Mallick 2410.21877 quote up to 0.354 in limits. Both need opening first."
+descendant = true
+helps = ["T19", "T06"]
+scores = [1, 4, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Constructive counterexample to the one-third cap; Rezzolla-Ecker already admits evasion. Depends on the QCD matching prescription."]
+
+[[idea]]
+id = "T15-07"
+title = "The exact sound-speed cap that would forbid light rings around neutron stars"
+claim = "A stable fluid star with sound speed squared capped at s can have a light ring outside its surface only if s is above 0.721 (light speed = 1). So a proposed transport cap of 0.781 leaves a real but thin window, with compactness between 1/3 and 0.339."
+why = "It ties a microscopic property of dense QCD to a yes or no question about spacetime. If matter obeys a cap below 0.721, no fluid star can mimic a black hole's photon ring."
+first = "We found 0.721 by a quick solve of p = s(epsilon - eps0) at maximum mass. Repeat with a second solver, then search over varying sound-speed profiles under each cap."
+kill = "A stable star with sound speed squared always at or below 0.72 and compactness above 1/3."
+closest = "Hippert, Noronha and Romatschke propose the 0.781 cap. Koranda, Stergioulas and Friedman give the linear family. The threshold 0.721 is unsearched."
+descendant = true
+helps = ["T19", "T06", "T09"]
+scores = [1, 5, 4, 3, 2, 2, 2, 2]
+scorer_notes = ["Urbano-Veermae 1810.07137 already plots maximum compactness against sound speed with the photon-sphere region; threshold near 0.7 reads off it."]
+
+[[idea]]
+id = "T15-08"
+title = "How compact can a star be if its trace anomaly never goes negative?"
+claim = "A radially stable star of causal fluid with p <= epsilon/3 everywhere has compactness of at most 0.313. So any star measured above that value would prove a negative trace anomaly, whatever its equation of state."
+why = "It gives observers one number that would settle a debated property of dense QCD. Known pulsars sit near 0.25, so the test isn't passed yet."
+first = "Quick runs with epsilon = eps0 + p, then epsilon = 3p, give 0.313 at maximum mass. Search other profiles with evolutionary and optimal-control methods, with a radial stability check."
+kill = "A stable causal star with p <= epsilon/3 throughout and compactness above 0.315."
+closest = "Cai and Li 2406.05025 relate compactness and the trace anomaly by scaling. A sharp extremal value under radial stability is unsearched."
+descendant = false
+helps = ["T19", "T09"]
+scores = [1, 4, 4, 3, 2, 3, 3, 1]
+scorer_notes = ["Near Rezzolla-Ecker 2510.12870 (1/3 bound) and Cai-Li; the 0.313 extremal value unseen. Easy TOV optimisation, not a proof."]
+
+[[idea]]
+id = "T15-09"
+title = "Can collisionless matter hold a light ring and stay stable?"
+claim = "No radially stable, isotropic, self-gravitating cloud of collisionless particles (an Einstein-Vlasov state) has a light ring, even though such matter always has a non-negative trace anomaly and unstable shells can be far more compact than fluid stars."
+why = "A serious bet. Compact dark matter clumps are proposed black hole impostors. This would remove the collisionless ones without choosing a particle."
+first = "Build isotropic polytropic and King-type sequences, find each stability boundary from the binding-energy maximum and a particle-in-cell or operator test, and record the largest 2m(r)/r."
+kill = "One isotropic state with 3m(r)/r >= 1 at some radius that passes a linear radial stability test in two methods."
+closest = "Andreasson proved a sharp compactness bound of 8/9 for 2M/R. Gunther, Straub and Rein studied stability numerically. The light-ring question is unsearched."
+descendant = false
+helps = ["T06", "T13"]
+scores = [2, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Well-posed scan; no light-ring result found, Rein's review covers instability at high redshift. Claim likely true."]
+
+[[idea]]
+id = "T15-10"
+title = "Would a neutron star with a light ring actually ring like one?"
+claim = "No causal, radially stable fluid star has an axial trapped mode with quality factor above 10 for l = 2 to 5. Its light ring sits so close to the surface (compactness at most 0.354) that waves leak out within a few cycles."
+why = "It says whether fluid stars could ever produce the long-lived echoes used to argue for horizonless objects, or feed the proposed light-ring instability."
+first = "Solve the Regge-Wheeler equation inside the maximum-mass star with p = epsilon - eps0, find outgoing modes by continued fractions and check with a time evolution. Test on constant-density stars first."
+kill = "A computed mode with real over twice imaginary frequency above 10 for l <= 5 in a stable causal star."
+closest = "Chandrasekhar and Ferrari found trapped modes for constant-density stars. The causal, stable version of the claim is unsearched."
+descendant = true
+helps = ["T06", "T12"]
+scores = [1, 5, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Quick Regge-Wheeler calculation; claim probably true because the causal cap leaves only a shallow trap. Astrophysical payoff only."]
+
+[[idea]]
+id = "T15-11"
+title = "An echo that arrives too late can't come from ordinary matter"
+claim = "For any radially stable causal fluid star, the round-trip light time from its centre to the light ring is at most 23 GM/c^3. So a gravitational-wave echo delayed by more than 23 GM/c^3 rules out every such star, with no equation of state assumed."
+why = "A clean no-go for a class of black hole impostors. It leaves only exotic matter or changed gravity for late echoes."
+first = "We get 22.6 for the most compact linear star in one quick integration. Maximise the travel time over causal equations of state with the radial stability test on, using the same search as for compactness."
+kill = "A stable causal star with a light ring and a round trip above 23 GM/c^3."
+closest = "Urbano and Veermae 1810.07137 discuss echoes from ultracompact stars and causality. Whether they give this ceiling must be checked first."
+descendant = true
+helps = ["T06", "T12", "T19"]
+scores = [2, 4, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Urbano and Veermae 1810.07137 cover causal-star echoes; a maximal delay ceiling was not seen. One counterexample star kills it."]
+
+[[idea]]
+id = "T15-12"
+title = "Adding dark matter can't beat the compactness record of a single fluid"
+claim = "If two causal fluids interact only through gravity and the combined star is radially stable, then the single barotropic fluid with the same total p and epsilon profile is causal and also stable. So every compactness limit for stable causal one-fluid stars holds unchanged for two-fluid stars."
+why = "It removes a loophole: a very compact object couldn't be explained away as a neutron star with a dark core."
+first = "Prove the lemma: at fixed combined displacement, minimising the two-fluid compression energy gives the harmonic mean of the sound speeds, which is the slope of the total profile. Check metric terms in Chandrasekhar's form."
+kill = "A two-fluid star that passes the coupled radial mode test while its one-fluid twin has a growing mode, or total compactness above 0.3541."
+closest = "Equivalence of stability criteria for multifluid stars is in 2512.01640 and 2512.01641. The reduction to one fluid wasn't found in our search."
+descendant = false
+helps = ["T19", "T13", "T06"]
+scores = [1, 4, 5, 4, 4, 3, 3, 3]
+scorer_notes = ["Harmonic-mean lemma looks right and short. 2210.13697 sees the causal cap numerically for two fluids; no reduction proof found."]
+
+[[idea]]
+id = "T15-13"
+title = "How many stars does it take to expose a dark core?"
+claim = "One star is never enough. A two-fluid star with gravity-only coupling has the same total mass, outer radius and static tidal Love number as a one-fluid star with a causal barotropic equation of state. The dark core shows only when at least two stars fail to fit on one curve, or when visible and total radii differ."
+why = "It sets an honest standard for claims that single neutron star events reveal dark matter, and links dark sector searches to a proof."
+first = "Show the static l=2 tide equation depends on the fluids only through total p, epsilon and the sum of (eps_i+p_i)/c_i^2, which equals the slope along the profile. Verify on one published dark-admixed model."
+kill = "A numerical two-fluid Love number that differs from the relabelled one-fluid star by more than 0.1%."
+closest = "Several papers, such as 2207.02433, define an effective two-fluid sound speed. A stated degeneracy theorem wasn't found in one search."
+descendant = false
+helps = ["T13", "T18"]
+scores = [1, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["True by short algebra: the summed (eps+p)/c^2 equals the profile slope. Closest 2207.02433 and 2512.07105; no exact theorem found."]
+
+[[idea]]
+id = "T15-14"
+title = "Can a new form of matter ever make the heaviest star heavier?"
+claim = "If two equations of state agree below 1.5 times nuclear density and one has higher pressure at every baryon chemical potential above it, as any new species or phase that is truly preferred must, then the one with higher pressure has the lower maximum mass."
+why = "It would turn the hyperon puzzle, dark baryons and quark onset into one theorem: new physics in stars always costs mass unless repulsion changes the old matter too."
+first = "Sample pairs of causal equations of state ordered in P(mu) with a shared crust, solve for both maximum masses, and hunt for a reversed pair. If none, try a proof from mass minimisation at fixed baryon number."
+kill = "One ordered pair with a shared crust in which the higher-pressure matter supports a heavier star."
+closest = "Hybrid stars heavier than hadronic parents are published, but may ignore a return to hadronic matter. The theorem as stated is unsearched."
+descendant = false
+helps = ["T13", "T09", "T20"]
+scores = [1, 5, 5, 4, 3, 2, 3, 1]
+scorer_notes = ["Quick TOV test found reversed pair: cs2=1/3 matter, density jump 1.5, then cs2=1, gives 0.0532 versus 0.0517."]
+
+[[idea]]
+id = "T15-15"
+title = "Does 'stiffer at every pressure' always mean 'heavier'?"
+claim = "If epsilon_A(p) <= epsilon_B(p) at every pressure, with both causal, then the maximum mass of A is at least that of B. The Rhoades-Ruffini limit would then be a special case of a comparison theorem for the TOV equation."
+why = "A building block. It would let one computed star bound a whole infinite class of equations of state, which many mass limits quietly assume."
+first = "Compute the first-order response of maximum mass to a narrow bump in epsilon(p) across the star. The theorem needs that kernel to have one sign. Do it for three very different backgrounds."
+kill = "The response kernel changes sign for any background, giving an explicit pair with the order reversed."
+closest = "Rhoades and Ruffini 1974 and Hartle 1978 treat the extremal case. The general comparison statement is unsearched."
+descendant = false
+helps = ["T18", "T19", "T06"]
+scores = [1, 4, 5, 4, 3, 3, 3, 3]
+scorer_notes = ["Sharp sign test of one response kernel, runs in hours. A search found only empirical stiffness statements, no comparison theorem."]
+
+[[idea]]
+id = "T15-16"
+title = "The fixed sound-speed budget of dense matter"
+claim = "Averaged over the log of density from 1.1 to 40 times nuclear density, sound speed squared is 0.27 +/- 0.02, fixed by QCD at both ends. So matter that stays above 1/3 from twice nuclear density to six times it must average below 0.30 beyond that."
+why = "It replaces arguments about whether sound beats 1/3 with simple accounting: any stiff stretch has to be paid for by a soft one."
+first = "Use d ln mu = c_s^2 d ln n, insert published chiral values near 1.1 nuclear density and the perturbative N3LO density at mu_B = 2.6 GeV, and propagate both error bands."
+kill = "The published bands move the average outside 0.25 to 0.29, or the six-times-density average can reach 0.30 or more."
+closest = "Komoltsev and Kurkela use related integral constraints on pressure. The one-number average may be implicit there. Unsearched in this form."
+descendant = false
+helps = ["T09", "T18"]
+scores = [1, 5, 3, 4, 2, 3, 2, 2]
+scorer_notes = ["Pure accounting identity; arithmetic checks near 0.27, but Komoltsev-Kurkela constraints already contain it."]
+
+[[idea]]
+id = "T15-17"
+title = "Is 'sound can't beat light' a theorem in dense quantum matter?"
+claim = "In any relativistic quantum field theory with a scale-invariant high-energy limit and a stable ground state at finite density, the static compressibility obeys dp/depsilon <= 1. It follows from microcausality and positivity of the conserved-current correlator, not from assuming a causal fluid."
+why = "A moonshot. Nearly every limit on neutron stars rests on this assumption, and old models claim to break it. A proof would put those limits on the same footing as particle physics."
+first = "First lemma: write the static susceptibility as a dispersive integral of the density correlator at finite chemical potential and test the inequality in the free Fermi gas and a weakly coupled superfluid."
+kill = "A microcausal, stable model with a scale-invariant high-energy limit and dp/depsilon above 1, or the dispersive integral has the wrong sign in the free gas."
+closest = "Microcausality in non-Lorentz-invariant states: 2502.04215, and Creminelli et al. on broken boosts. Bludman and Ruderman gave early counterexample claims."
+descendant = false
+helps = ["T09", "T10", "T01", "T19"]
+scores = [2, 2, 3, 3, 3, 5, 4, 4]
+scorer_notes = ["Important if proved, but dispersive sum rules at finite density need contact-term control, and static susceptibility needs a lower bound positivity rarely gives."]
+
+[[idea]]
+id = "T15-18"
+title = "What radius drop between two pulsars proves a near phase transition?"
+claim = "If a 2.0 solar mass star is more than 2 km smaller than a 1.4 solar mass star, and both lie on one connected branch, then sound speed squared must fall below 0.1 somewhere between 1.1 nuclear density and the centre of the heavier star."
+why = "It gives NICER-type radius pairs a definite reading: when a difference in size really means a near first-order change in matter."
+first = "Fix a chiral crust, impose causality and c_s^2 >= 0.1, and maximise R(1.4) - R(2.0) with an optimal-control search over the sound-speed profile. Cross-check with random sampling."
+kill = "A smooth causal equation of state with c_s^2 always at or above 0.1 that gives a drop of more than 2 km."
+closest = "Kurkela and Malik 2606.25186 bound how much larger the heavier star can be. The opposite direction with a sound-speed floor wasn't seen."
+descendant = false
+helps = ["T19", "T09"]
+scores = [1, 4, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["Well-posed extremal problem with single-counterexample kill; closest 2606.25186 treats the opposite sign. Pure star physics."]
+
+[[idea]]
+id = "T15-19"
+title = "Is the light, small star HESS J1731-347 actually a problem?"
+claim = "At the published central values (0.77 suns, 10.4 km), no equation of state that follows the published chiral effective theory band to 1.5 times nuclear density, is causal, and supports 2 solar masses can reproduce the star, but the 1-sigma upper edge of the radius can."
+why = "A quick check on a much-quoted hint of exotic matter. The result says whether the star needs new physics or just a slightly larger radius."
+first = "Minimise R(0.77) over causal equations of state above 1.5 nuclear density with a 2-solar-mass constraint, using the soft edge of a published chiral band. Repeat for a 1.1 density limit."
+kill = "A valid equation of state at the central values, or none at the 1-sigma upper radius."
+closest = "Doroshenko et al. 2022 report the star and many papers fit it with quark matter. A worst-case feasibility map is unsearched."
+descendant = false
+helps = ["T13", "T08"]
+scores = [1, 4, 4, 3, 2, 2, 3, 2]
+scorer_notes = ["Straight optimisation over equations of state; many papers on this star, and its mass estimate is itself contested."]
+
+[[idea]]
+id = "T15-20"
+title = "The tidal reading that would prove a sub-solar object isn't a star"
+claim = "No neutron or hybrid star below 0.9 solar masses can have a tidal deformability under 150, given nuclear theory up to 1.1 times nuclear density, causality and a maximum mass of at least 2 suns. A smaller value would point to a primordial black hole or an exotic object."
+why = "Sub-solar black holes would be new physics from the early universe. This gives gravitational-wave searches a rejection line that doesn't trust any one matter model."
+first = "Minimise the Love number at 0.9 suns over equations of state with a strong early phase transition then causal matter, holding maximum mass at 2 suns. Check a random search can recover the optimum."
+kill = "One allowed equation of state with deformability below 150 at a mass of 0.9 suns or less."
+closest = "Van Oeveren and Friedman 1701.03797 bound deformability from above. Papers on sub-solar searches use fixed tables. The worst case is unsearched."
+descendant = true
+helps = ["T14", "T13", "T19"]
+scores = [1, 4, 4, 3, 2, 3, 4, 2]
+scorer_notes = ["Optimisation is tractable and sharp. Russo-Urbano 2512.19519 already gives a causal lower tidal limit; crust-anchored hybrid version remains."]
+
+[[idea]]
+id = "T15-21"
+title = "The worst possible failure of the I-Love relation"
+claim = "Over every causal, radially stable cold equation of state, including strong phase transitions, the moment of inertia at fixed tidal deformability between 10 and 1,000 varies by less than 10% in total."
+why = "Tests of gravity with neutron stars treat this relation as exact. A true worst-case width says how small a deviation from general relativity could ever be claimed."
+first = "Set up an adversarial search: maximise and minimise I at fixed deformability over sound-speed profiles with 12 steps and up to two density jumps. Validate by recovering published 1% scatter for smooth tables."
+kill = "Two allowed equations of state with the same deformability in that range and moments of inertia more than 10% apart."
+closest = "Yagi and Yunes 1303.1528, Silva and Yunes 1710.00919, and asymptotic analysis in 2608.19939. No worst-case bound turned up in one search."
+descendant = false
+helps = ["T13", "T18", "T05"]
+scores = [1, 5, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Silva-Yunes 1710.00919 finds 1 percent scatter; 1712.01715 reports violation with phase transitions. Adversarial search is quick and useful, but says nothing on unification."]
+
+[[idea]]
+id = "T15-22"
+title = "Can an ordinary star have a negative tidal response?"
+claim = "Every static, perfect-fluid star with dp/depsilon >= 0 and a regular centre has a strictly positive electric quadrupole Love number, whether or not it's radially stable. A negative value would therefore prove anisotropic stress, exotic matter or changed gravity."
+why = "It turns the sign of one measurable number into a matter-independent test, and separates fluids from gravastars and boson-star exotica."
+first = "Write the static tide as a Riccati equation for y(r). Show by comparison with the vacuum solution that y(R) stays below the value where the Love number changes sign. Test on 10,000 random stars first."
+kill = "A regular fluid star with non-decreasing p(epsilon) and a negative computed quadrupole Love number."
+closest = "Damour and Nagar and Binnington and Poisson derive the equations. Negative values are known for some exotic objects. A sign theorem is unsearched."
+descendant = true
+helps = ["T06", "T19", "T01"]
+scores = [1, 4, 5, 4, 3, 4, 4, 2]
+scorer_notes = ["No proof found; 2611.33285 only bounds the static value below by a negative number. Sturm comparison looks workable, one counterexample kills it."]
+
+[[idea]]
+id = "T15-23"
+title = "Dissipation without tidal response: a fingerprint only horizons can have?"
+claim = "Any body made of causal, passive matter whose tidal response dies off at high frequency has a static Love number at least (2/pi) times the integral of its absorption over frequency. So measuring tidal heating with a Love number below that floor rules out all such matter. Black holes escape only through a term matter can't have."
+why = "A moonshot: it would make 'has a horizon' a testable inequality between two measured numbers rather than a fit to one model."
+first = "First lemma: identify what lets the black hole absorb yet have zero static response in the same dispersion relation. Test with a Schwarzschild scalar response computed in closed form."
+kill = "The lemma fails: the black hole term can also be produced by a passive fluid star in full relativity, shown by one computed example."
+closest = "Response bounds are in 2609.36025, 2607.26686 and 2610.08546. The heating against Love floor as a horizon test wasn't seen in the abstracts."
+descendant = false
+helps = ["T01", "T12", "T06", "T03"]
+scores = [2, 3, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["Sum rule is elementary; horizon escape clause depends on frequency-dependent matching and logs, and heating isn't measured over all frequencies."]
+
+[[idea]]
+id = "T15-24"
+title = "Do gravitational-wave tails spoil the causality bound on dynamical tides?"
+claim = "For neutron stars above compactness 0.2, backscattered waves add logarithmic and non-analytic terms to the tidal response at the same order as the published Schwarz-Pick bound's margin, so the bound as stated isn't safe there without subtracting the tail."
+why = "Causality bounds on stars are being used as first-principles facts. This checks the assumption that the star's response can be separated from gravity's own."
+first = "Compute the full l=2 response of one n=1 polytrope through second and third order in frequency, extract the tail terms, and compare their size with the distance to saturation."
+kill = "The tail terms cancel or stay under a tenth of the margin for all compactness up to 0.3."
+closest = "Kehagias and Riotto 2610.08546 claim saturation within a few percent. CompactHedron 2609.36025 discusses dissipation. The full papers need opening on tails."
+descendant = false
+helps = ["T01", "T06"]
+scores = [1, 3, 3, 3, 1, 2, 3, 2]
+scorer_notes = ["McLoughlin-Solon 2611.33285 already shows the Kehagias-Riotto bound fails above compactness 0.2 because of running logs, and gives the corrected bound."]
+settled = true
+
+[[idea]]
+id = "T15-25"
+title = "Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?"
+claim = "The published GW250114 ringdown limit on the scalar Gauss-Bonnet coupling is weaker than the value at which infrared causality puts the theory's cut-off below the ringdown frequency. So the limit excludes only models that had already stopped being valid."
+why = "It says whether today's black hole spectroscopy tests a real rival to general relativity or only an inconsistent one."
+first = "Open both papers, convert them to one coupling convention, and compare the published 90% coupling limit with the cut-off curve at the remnant's mass and frequency."
+kill = "In matched units the quoted limit lies at least a factor of 2 inside the region where the cut-off exceeds the ringdown frequency."
+closest = "Causality cut-off for scalar Gauss-Bonnet gravity: 2410.10973. GW250114 analyses with this theory exist. A direct comparison wasn't found."
+descendant = false
+helps = ["T01", "T17"]
+scores = [3, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Causality cut-off 2410.10973 and GW250114 limits exist; one unit-matched comparison settles it, though order-one cut-off choices soften it."]
+
+[[idea]]
+id = "T15-26"
+title = "The highest note ordinary matter can play"
+claim = "The fundamental quadrupole mode of any stable causal non-rotating fluid star has M times angular frequency below 0.25 (G = c = 1), clearly under the 0.374 of a non-rotating black hole. So a slowly rotating object ringing above 0.25 isn't a fluid star."
+why = "A matter-independent line between stars and black holes in the one quantity detectors measure best."
+first = "Compute full-relativity l=2 fundamental modes for the linear causal family up to maximum compactness, benchmark against published polytrope tables, then search other causal profiles."
+kill = "A stable causal star with a fundamental mode at or above 0.25."
+closest = "Universal fits: Zhao and Lattimer 2204.03037, and bands in 1804.05155. A proved or worst-case ceiling wasn't found."
+descendant = false
+helps = ["T06", "T19", "T18"]
+scores = [1, 4, 3, 3, 3, 3, 3, 1]
+scorer_notes = ["Standard mode code, clear counterexample target; numerical search only, and fits already place f-modes near 0.2."]
+
+[[idea]]
+id = "T15-27"
+title = "Which matter releases the most energy when it becomes a star?"
+claim = "At fixed compactness, the fractional binding energy (baryon mass minus gravitational mass, over gravitational mass) is largest for incompressible matter among all fluid stars whose density never rises outwards."
+why = "Binding energy links baryon number to gravitational mass. A ceiling limits supernova neutrino energy and helps test whether binding energy itself gravitates normally."
+first = "Prove the Newtonian case by rearrangement, where polytropes give (3-n)/(5-n) times compactness. Then test 5,000 random relativistic stars against the constant-density formula."
+kill = "A star with non-increasing density and higher fractional binding than the constant-density star at equal compactness."
+closest = "Lattimer and Yahil and Lattimer and Prakash give empirical binding formulas. An extremal theorem is unsearched."
+descendant = false
+helps = ["T06", "T16", "T05"]
+scores = [1, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Plausible rearrangement theorem with easy counterexample search; relativistic proof less certain and reach modest."]
+
+[[idea]]
+id = "T15-28"
+title = "One moment of inertia, one certain radius limit"
+claim = "Among slowly rotating fluid stars with density that never rises outwards, constant density gives the largest moment of inertia at fixed mass and radius. A measured moment of inertia for pulsar J0737-3039A then gives a minimum radius with no equation of state assumed."
+why = "A small, exact tool that turns an expected pulsar measurement into a model-free radius bound, useful in tests of gravity."
+first = "Write Hartle's frame-dragging equation as a variational problem and look for a sign-definite comparison. In parallel, compute the ratio for 5,000 random density profiles."
+kill = "A non-increasing density profile whose moment of inertia exceeds the constant-density value at the same mass and radius."
+closest = "Lattimer and Schutz fit this relation empirically. Sabbadini and Hartle studied extremal bounds in the 1970s and must be checked first."
+descendant = false
+helps = ["T06", "T16"]
+scores = [1, 5, 4, 5, 1, 3, 2, 2]
+scorer_notes = ["Sabbadini-Hartle (Annals of Physics 1977; Physics Reports 1978) already give optimum bounds at given mass and radius; recalled, abstract not reopened."]
+settled = true
+
+[[idea]]
+id = "T15-29"
+title = "Can slow reactions make a star more compact than 0.354?"
+claim = "Yes. If phase changes or nuclear reactions are too slow to follow a pulsation, a star can stay stable past the usual maximum mass. Some such star has a causal equilibrium equation of state, a causal frozen sound speed, no growing radial mode, and compactness above 0.3541."
+why = "The 0.354 limit is used to say what must be a black hole. This tests whether it hides an assumption about reaction speed."
+first = "Take causal matter with one or two density jumps, apply the published slow-conversion junction condition, follow the sequence past the turning point and record compactness and the lowest mode."
+kill = "A search over jump size and position never exceeds 0.3541, or a proof shows frozen matter obeys the same limit."
+closest = "Slow-conversion stable branches are published (Pereira et al., Lugones and others). A test against the causal compactness limit is unsearched."
+descendant = true
+helps = ["T19", "T06"]
+scores = [1, 5, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Likely true but marginal: compactness still rises just past maximum mass for near-causal matter; extends Pereira-Lugones slow branches."]
+
+[[idea]]
+id = "T15-30"
+title = "Do boson stars need self-binding to imitate black holes?"
+claim = "Any radially stable, non-rotating boson star with a light ring must have a potential that would hold it together without gravity: V//phi/^2 dips below its vacuum value, so flat-space Q-balls exist. Purely repulsive self-interaction can never do it."
+why = "It narrows which particle physics can make horizonless black hole impostors to theories with an attractive, multi-term potential."
+first = "Scan ground states for potentials with V//phi/^2 >= m^2 everywhere, using a flexible spline family, and maximise compactness on the stable branch. Recover the known 0.158 quartic limit first."
+kill = "A stable boson star with a light ring and V//phi/^2 at or above the mass squared at every field value."
+closest = "Colpi et al. for quartic stars, solitonic stars from Friedberg, Lee and Pang, and long-lived thin-shell examples in 2504.17775. The necessity claim is unsearched."
+descendant = false
+helps = ["T06", "T13", "T17"]
+scores = [1, 5, 5, 4, 1, 3, 4, 2]
+scorer_notes = ["Likely false: V/phi^2 = m^2 then a steep wall mimics P=rho-rho0, compactness 0.354, giving a light ring. Quick counterexample test.", "False and published. Pitz and Schaffner-Bielich 2308.01254: repulsive phi^n stars reach compactness 0.354 with light rings. My fluid-limit check of mass term plus /phi/^40 gives 0.342 at maximum mass, above 1/3.", "False. Mass term plus repulsive phi^n reaches compactness 0.354 at large n with a photon ring outside: Pitz and Schaffner-Bielich 2308.01254. My TOV check at n=60 gives 0.347 at maximum mass."]
+settled = true
+
+[[idea]]
+id = "T15-31"
+title = "A star solver that comes with a proof"
+claim = "Interval arithmetic can certify, for the matched causal equation of state, that the maximum mass lies in an interval narrower than 0.01 solar masses and that the star there has no unstable radial mode, in under an hour on four cores."
+why = "A building block. Mass, compactness and tidal limits elsewhere rest on floating-point runs. A certified solver lets a stranger check them."
+first = "Write the enthalpy form of the TOV and Riccati equations in python-flint or CAPD, bound the centre by a Taylor series and the surface by a monotone argument, and test on the exact constant-density star."
+kill = "The enclosure can't be made narrower than 0.01 solar masses, or it fails to contain the exact constant-density answer."
+closest = "Validated integration of ODEs is standard. A certified TOV maximum mass or mode count wasn't searched for."
+descendant = false
+helps = ["T18", "T19", "T06", "T13"]
+scores = [1, 4, 3, 5, 3, 2, 2, 4]
+scorer_notes = ["Doable with validated ODEs; the physics is unchanged, value lies in the reusable certified solver."]
+
+[[idea]]
+id = "T15-32"
+title = "How solid is the 2.2 to 2.3 solar mass ceiling from GW170817?"
+claim = "The published upper limits on the non-rotating maximum mass rise above 2.5 suns once the ratio of rotating to non-rotating maximum mass, and the remnant's assumed fate, are varied over all causal equations of state instead of the usual 1.2."
+why = "Several claims about mass-gap objects and dense QCD lean on this ceiling. The audit says how much of it is data and how much is habit."
+first = "List each published derivation's inputs, compute the uniform-rotation mass ratio with the public RNS code for extreme causal and hybrid models, and push the extremes through each formula."
+kill = "Every formula stays at or below 2.5 suns across all causal models tried, with the same observed inputs."
+closest = "Margalit and Metzger, Rezzolla, Most and Weih, and Ruiz, Shapiro and Tsokaros set limits from 2.16 to 2.3. The worst-case ratio audit is unsearched."
+descendant = false
+helps = ["T18", "T13"]
+scores = [1, 4, 4, 3, 2, 3, 3, 2]
+scorer_notes = ["Shibata 2019 and others already varied remnant fate and rotation ratio. Useful audit, but mainly relaxes known assumptions."]
+
+[[idea]]
+id = "T15-33"
+title = "The fastest that nuclear reactions can calm a merged neutron star"
+claim = "In any reacting fluid the energy lost per cycle by a sound wave is at most 2 pi times (cinf^2 - c0^2)/(2 c0 cinf), where c0 and cinf are the equilibrium and frozen sound speeds. With cinf at light speed and c0^2 = 0.3, losing a factor e in energy takes at least a quarter of a cycle, and published weak-reaction damping in mergers is over 10 times slower than that."
+why = "A building block: a ceiling on bulk viscous damping that needs no reaction rates, only causality."
+first = "Write the complex modulus c0^2 + (cinf^2 - c0^2)(-i w tau)/(1 - i w tau), maximise its loss angle over w tau (we get tangent 0.64 for these speeds), and compare with published weak-reaction bulk viscosities."
+kill = "A causal reacting fluid that loses more per cycle than the formula, or a published microscopic rate within a factor of 10 of the ceiling."
+closest = "Alford et al. on weak-reaction bulk viscosity. Causality of bulk-viscous theories in 1901.06701. The rate-free ceiling is unsearched."
+descendant = false
+helps = ["T10", "T12"]
+scores = [1, 5, 3, 4, 2, 2, 2, 2]
+scorer_notes = ["Ceiling is the textbook maximum loss tangent of a single relaxation process (Zener, Landau-Lifshitz); only the merger comparison is new."]
+
+[[idea]]
+id = "T15-35"
+title = "A nucleon-only star that passes the quark-core test"
+claim = "There is a relativistic mean-field model with nucleons and leptons only that meets current nuclear, 2-solar-mass, tidal and NICER limits, and still satisfies the published near-conformal criterion in the core of its heaviest star. So the criterion isn't evidence for quark matter by itself."
+why = "An impostor test. A widely repeated claim says heavy neutron stars contain quark cores. This checks whether dull matter passes the same test."
+first = "Implement the published conformal-distance measure, evaluate it on public nucleonic tables, then vary density-dependent couplings of one mean-field family to minimise it at the maximum-mass centre."
+kill = "No nucleon-only model in three mean-field families passes the criterion while meeting all the listed data at 2 sigma."
+closest = "Annala et al. 2020 and 2023 set the criterion. Critiques exist but haven't been searched here."
+descendant = false
+helps = ["T18", "T09"]
+scores = [1, 5, 4, 3, 1, 3, 3, 1]
+scorer_notes = ["Density-dependent mean-field study with delta meson (2412.04946) already has posterior region with d_c below 0.2; reviews concede near-conformal need not mean deconfined."]
+settled = true
+
+[[idea]]
+id = "T15-36"
+title = "Which published 'ruled out' claims about dense matter survive a hostile equation of state?"
+claim = "Of ten well-cited claims that neutron star data exclude some matter, phase or gravity model, at least three fail when their prior family is replaced by the full set of causal equations of state allowed by the same data."
+why = "A building block for trust. Many claims about gravity and dark sectors rest on a chosen family of curves that nobody attacked."
+first = "Pick the ten claims by a written citation rule, encode each as an optimisation problem, and search for a causal counterexample. Plant two claims known to be false to measure the detection rate."
+kill = "Fewer than three claims fail after the optimiser has found both planted false claims."
+closest = "Prior-sensitivity studies such as Legred et al. exist for sound speed. A cross-claim adversarial audit is unsearched."
+descendant = false
+helps = ["T18", "T13", "T17"]
+scores = [1, 3, 2, 3, 3, 3, 3, 3]
+scorer_notes = ["Audit with threshold of three failures and discretionary choice of claims; heavy encoding and no single decisive outcome."]
+
+[[idea]]
+id = "T15-37"
+title = "Closing the scalarised neutron star window for every kind of matter"
+claim = "For massless scalar-tensor gravity of the Damour-Esposito-Farese type with beta <= -4.8, no causal equation of state supporting 2 solar masses satisfies all published binary pulsar limits on the scalar charge at once."
+why = "Extra scalars appear in most unified theories. Existing exclusions use a menu of matter models, so this asks whether matter could be hiding the effect."
+first = "Solve scalar-tensor stars on a grid, take published charge limits for pulsars across the mass range, and search for the equation of state that minimises the worst violation at each beta."
+kill = "One causal equation of state with maximum mass above 2 suns that evades every published charge limit at beta = -4.8."
+closest = "Zhao et al. 2201.03771 and Anderson, Freire and Yunes 1901.00938 use listed equations of state. The worst-case version wasn't found."
+descendant = false
+helps = ["T13", "T16", "T02"]
+scores = [2, 3, 4, 3, 2, 3, 4, 2]
+scorer_notes = ["Zhao et al. 2201.03771 nearly closed the window for listed equations of state; worst-case search is new but mass and data modelling matter."]
+
+[[idea]]
+id = "T15-38"
+title = "Can general relativity fake a modified-gravity star?"
+claim = "For a massive scalar that escapes pulsar limits, with coupling beta = -6, inverting the star's mass-radius curve as if gravity were Einstein's gives a causal impostor equation of state, but its predicted tidal deformability is wrong by more than 10% at some mass. So radius and tide data together can break the disguise."
+why = "It decides whether neutron stars can test gravity at all without independent knowledge of matter."
+first = "Compute the scalarised mass-radius and tidal curves for one table, run Lindblom's inversion in general relativity, and compare tidal deformabilities along the branch."
+kill = "The impostor matches tidal deformability within 10% at every mass, or it isn't causal, which would itself expose the scalar."
+closest = "Lindblom's inversion is standard. Tides in scalar-tensor gravity: 2308.11323. The combined impostor test is unsearched."
+descendant = false
+helps = ["T13", "T18", "T17"]
+scores = [2, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Tide versus radius degeneracy breaking is expected and equation-of-state dependent; single table and coupling limits reach."]
+
+[[idea]]
+id = "T15-39"
+title = "Which scalar forces can only neutron stars see?"
+claim = "In the space of scalar couplings to gluons, quark masses, electrons and light, pulsar tests beat the MICROSCOPE satellite and Cassini only within an angle of 1e-6 radians around exactly universal coupling. String-type dilatons with generic order-one couplings are never first seen in pulsars."
+why = "It tells unified-theory builders which of their light scalars pulsar timing can and can't reach."
+first = "Take published dilaton charge formulas, add neutron star sensitivities, and compare limits from MICROSCOPE, Cassini and the triple pulsar J0337+1715 across coupling directions."
+kill = "The pulsar-led cone is wider than 1e-6 radians for a massless scalar with weak-field sensitivities."
+closest = "Damour and Donoghue give the charges. Triple pulsar test by Archibald et al. and Voisin et al. A coupling-space map like this is unsearched."
+descendant = false
+helps = ["T16", "T02", "T13"]
+scores = [1, 5, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Simple comparison of published limits. The cone width follows by rough estimate, and strong-field scalarisation escapes the stated assumptions."]
+
+[[idea]]
+id = "T15-40"
+title = "Can stars plus QCD show that the strong force's vacuum energy gravitates?"
+claim = "Suppose the jump in QCD vacuum energy between normal and quark matter didn't gravitate. Then no thermodynamic P(mu) that meets chiral theory at low density, the lattice ceiling and perturbative QCD at high density could give both a 2-solar-mass star and the GW170817 tidal limit for a jump above (200 MeV)^4."
+why = "A moonshot on the cosmological constant problem. QCD fixes thermodynamic pressure on its own, so stars can in principle compare it with the pressure that gravitates."
+first = "First lemma: with a fixed 200 MeV jump removed from the TOV source only, test by optimisation whether any allowed P(mu) fits both data points. If one fits easily, the idea stops."
+kill = "One admissible P(mu) for which stars with a non-gravitating jump of that size meet both limits."
+closest = "Csaki et al. 1802.04813 and Ventagli et al. 2404.19012 assume vacuum energy gravitates. This reversed test wasn't seen in one search."
+descendant = false
+helps = ["T17", "T13", "T14"]
+scores = [2, 4, 4, 3, 3, 3, 2, 2]
+scorer_notes = ["Optimisation over P(mu) will probably find an easy fit and stop the idea quickly; non-gravitating jump conflicts with stress conservation unless specified."]
+
+[[idea]]
+id = "T15-41"
+title = "Which modified gravities are just ordinary matter in disguise inside a star?"
+claim = "Rastall gravity, energy-momentum-squared gravity, gravity with a density-dependent G(epsilon) and Lambda(epsilon), and Eddington-inspired Born-Infeld gravity all give static stars whose mass, radius and tidal Love number equal those of a general-relativity star with a relabelled barotropic equation of state. No set of such readings alone can detect any of them."
+why = "It would retire a stream of papers that claim neutron star tests of these theories, and shows what any real test must add."
+first = "For each theory write the exterior metric and the interior equations as Einstein's equations with an effective fluid. Check that the l=2 static perturbation also maps, using one numerical star per theory."
+kill = "One of the four theories gives a tidal Love number that differs from its relabelled star by more than solver error."
+closest = "Visser argued Rastall gravity is equivalent to Einstein's. Delsate and Steinhoff did similar for Born-Infeld gravity. A joint theorem including tides is unsearched."
+descendant = false
+helps = ["T17", "T13", "T04", "T18"]
+scores = [2, 4, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Piecewise known: Visser for Rastall, Delsate-Steinhoff for Born-Infeld, matter-type equivalence for energy-momentum-squared; only joint tidal statement remains."]
+
+[[idea]]
+id = "T15-42"
+title = "If every star has zero scalar charge, what can the extra scalar be?"
+claim = "Suppose a massless scalar joins gravity and every neutron star, for every equation of state, has exactly zero scalar charge. Then its action has a shift symmetry and couples to curvature only through a topological density. Every other massless scalar gives some star a charge, so pulsars can see it."
+why = "A moonshot classification: it says which extra massless fields from unified theories could hide from binary pulsars for ever, and shows black holes are the only place left to look."
+first = "First lemma: expand the scalar charge in stellar compactness for a general two-derivative-order coupling function and show the first two orders vanish for all density profiles only in the shift-symmetric case."
+kill = "An action outside the shift-symmetric topological class whose scalar charge vanishes for all density profiles at the first two orders."
+closest = "Yagi, Stein and Yunes showed that stars have no charge in shift-symmetric Gauss-Bonnet and similar theories. The converse statement is unsearched. Theories with only scalarised branches need care."
+descendant = false
+helps = ["T17", "T02", "T16", "T01"]
+scores = [2, 4, 4, 4, 1, 2, 3, 2]
+scorer_notes = ["False as stated: Lehebel, Babichev and Charmousis 1706.04989 prove zero star charge in wider shift-symmetric Horndeski, including non-topological curvature couplings."]
+settled = true
+
+[[idea]]
+id = "T15-45"
+title = "Does a clean ringdown already rule out sharp area steps?"
+claim = "If black hole area comes in equal steps of 8 pi Planck areas and absorption lines are narrower than their spacing, the horizon must return a delayed pulse about 25 GM/c^3 after merger. The published GW250114 residual is small enough to exclude the first pulse, so either steps are smaller or lines overlap."
+why = "A moonshot. It would turn a famous idea from quantum gravity into something one loud event can reject."
+first = "First lemma: prove any causal absorber with an evenly spaced comb of lines returns pulses at 2 pi over the spacing, and get the smallest first-pulse amplitude as line width grows. Add spin."
+kill = "At the remnant's spin, natural line widths exceed the spacing, or the minimum pulse is below the published residual."
+closest = "Cardoso, Foit and Kleban 1902.10164 propose such echoes, and Coates, Volkel and Kokkotas discuss line widths. A GW250114 limit wasn't found."
+descendant = false
+helps = ["T04", "T12", "T01"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Comb-to-pulse lemma is sound; Cardoso-Foit-Kleban proposed it. Width overlap and minimum pulse amplitude leave wiggle room against GW250114."]
+
+[[idea]]
+id = "T15-46"
+title = "What would it take to fail the black hole area test?"
+claim = "For two equal, non-spinning holes and a remnant spin of 0.68, the area law can fail only if more than about 24% of the mass is radiated, about five times what general relativity predicts. So passing the test limits energy loss, and says almost nothing about horizons or entropy."
+why = "An impostor test. The area law is often presented as evidence for black hole entropy. This shows what else would pass."
+first = "Use the Kerr area formula to get the radiated-mass threshold as a function of spins and mass ratio, then overlay published GW250114 masses and spins and energy limits from other theories."
+kill = "The threshold at GW250114's published masses and spins is below 10% radiated energy."
+closest = "GW250114 area test: 2509.08054. Vangstein and Moore 2610.36162 show a boson star binary can pass. The simple energy threshold may be in either."
+descendant = false
+helps = ["T12", "T18", "T06"]
+scores = [1, 5, 3, 5, 2, 3, 2, 2]
+scorer_notes = ["One-line Kerr area algebra gives 24%, so claim is true; variant of Hawking's 29% bound with little left to discover."]
+
+[[idea]]
+id = "T15-47"
+title = "Can new physics at one kilometre hide from every laboratory?"
+claim = "A scalar with mass near 1/(1 km) that couples only to the square of spacetime curvature generates the quartic-curvature operators allowed by causality, changes stellar black hole ringing by at least 1%, and still evades all published short-range force and equivalence tests, even after quantum loops with gravitons are included."
+why = "A moonshot. It decides whether black hole ringdown could ever see a consistent correction to Einstein gravity."
+first = "First lemma: compute the force between two 1 kg masses from the curvature-squared source, then the loop-induced linear coupling to matter, and compare with published fifth-force limits at 1 km."
+kill = "The loop-induced coupling exceeds the published 1 km limit, or causality caps the ringdown shift below 1%."
+closest = "Endlich, Gorbenko, Huang and Senatore built such a theory. Causality limits: 2205.08551 and 2401.05524. The loop-coupling check is unsearched."
+descendant = false
+helps = ["T01", "T16", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Loop-induced matter coupling depends on the cut-off, and causality probably already caps the ringdown shift; estimates may not decide."]
+
+[[idea]]
+id = "T15-48"
+title = "When does the lightest merger beat the loudest one?"
+claim = "For quartic-curvature corrections with a fixed length scale, the published inspiral limits from binaries of total mass under 10 suns are stronger than any 5% ringdown measurement of a 60-solar-mass remnant. Ringdown would need better than 0.01% precision to compete."
+why = "It tells observers where consistent corrections to gravity would show first, and stops effort going to the wrong events."
+first = "Take published inspiral phase limits for a light event, map them to the length scale of the quartic operators, and convert that length to a frequency shift for the heavy remnant using published coefficients."
+kill = "The converted ringdown shift for the 60-solar-mass remnant is above 0.01% at the light event's limit."
+closest = "Sennett, Brito, Buonanno, Gorbenko and Senatore constrained these operators with light events. The direct precision comparison may be partly there."
+descendant = false
+helps = ["T01", "T17"]
+scores = [2, 4, 4, 3, 3, 3, 2, 2]
+scorer_notes = ["Pure scaling (length/M)^6 with published coefficients; probably true and partly in Sennett et al., but the 0.01% threshold is a clean check."]
+
+[[idea]]
+id = "T15-49"
+title = "Does the second law limit how much entropy matter can carry?"
+claim = "For fluid with p = epsilon - eps0 and entropy density s = a sqrt(epsilon), requiring that collapse of every stable star into a black hole raises entropy forces a <= k/sqrt(G) with a finite k. All known quantum matter with a cut-off below the Planck scale obeys it by itself."
+why = "A moonshot: a universal entropy ceiling on matter derived from gravity, tying dense matter, black hole entropy and the number of particle species together."
+first = "First lemma: compute S divided by black hole entropy for the stable causal stars and show it's independent of eps0. That fixes k in one afternoon. Then test free fields with many species."
+kill = "The ratio depends on eps0, or ordinary matter with N species below the species cut-off violates the bound."
+closest = "Stiff fluids with area-scaling entropy appear in Banks and Fischler's work. Species bounds are by Dvali. This stellar route is unsearched."
+descendant = false
+helps = ["T12", "T02", "T03", "T17"]
+scores = [3, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Scaling makes the ratio independent of eps0, so k is easy; the universal claim about all matter is looser and rescuable by species counting."]
+
+[[idea]]
+id = "T15-50"
+title = "A guaranteed limit on how much surroundings can change a ringdown"
+claim = "If a small positive bump of height e is added to the Regge-Wheeler potential outside 10 GM/c^2, the waveform up to time t changes by at most K e t in energy norm, with an explicit computable K, even when the quasinormal frequencies move by order one."
+why = "A building block. It separates a real failure of general relativity from harmless mathematical sensitivity, for any small environment."
+first = "Prove it with Duhamel's formula and the conserved energy, compute K for l=2, and check against time evolutions with published bumps that destabilise the fundamental mode."
+kill = "A numerical evolution with a small bump violates the bound, or K is so large that a 1e-6 bump permits an order-one change by 50 GM/c^3."
+closest = "Pseudospectrum review 2308.16227. Berti et al. argued prompt ringdown is stable using numerics. An explicit constant is unsearched."
+descendant = false
+helps = ["T06", "T12", "T18"]
+scores = [1, 5, 3, 4, 3, 3, 2, 3]
+scorer_notes = ["Duhamel plus conserved energy gives it almost at once; useful but expected, and time-domain stability is already accepted."]

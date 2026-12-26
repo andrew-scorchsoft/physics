@@ -1,0 +1,704 @@
+# T07 Grand unification of the forces. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T07-01"
+title = "One-loop gauge fields pick E8 to E7 to E6 to SO(10) with no free choice"
+claim = "For an adjoint scalar of E8, E7 or E6, the renormalisable potential can't choose a breaking direction, because these groups have no independent quartic invariant. The one-loop gauge potential then has its unique global minimum at E7xU(1), E6xU(1) and SO(10)xU(1) respectively, whatever the couplings."
+why = "It would turn a guessed breaking chain into a derived one. It's only the adjoint route, and E7 and E8 have no chiral matter in four dimensions, so it narrows rather than solves unification."
+first = "Minimise the sum over roots of (a.x)^4 ln (a.x)^2 on the unit sphere in each Weyl chamber, then prove it with interval arithmetic or a convexity argument on the chamber's rays."
+kill = "Any point in a Weyl chamber with a lower value than the claimed ray, or a scalar-loop term that depends on direction at the same order."
+closest = "Unsearched. Our quick random-start minimisation while drafting agreed with the claim. Coleman-Weinberg work on SU(5) from the 1980s is the nearest thing we know of."
+descendant = false
+helps = ["T02", "T08", "T17", "T20"]
+scores = [2, 5, 5, 5, 3, 2, 2, 2]
+scorer_notes = ["Correct invariant theory, quickly certified in Weyl chambers. Search found chains assumed (2402.02371), not derived; adjoint route has limited realism.", "My 300-start minimisation gives stabilisers E7, E6 and SO(10), as claimed. Clean and certifiable, but adjoint-only and mostly non-chiral. Closest 1203.1048 (Casimir minima) and hep-th/0001079; neither does this one-loop potential.", "My 150-start minimisation confirms E7, E6 and SO(10) as global minima. Certifying is easy. But adjoint-only, and E8/E7 have no chiral matter. Chain assumed in 2402.02371; no one-loop derivation found."]
+
+[[idea]]
+id = "T07-02"
+title = "Can Planck-scale physics change how E6 breaks? The answer looks like no"
+claim = "Adding every Planck-suppressed term up to dimension six, with coefficients up to 1, to the one-loop potential of an E6 adjoint leaves SO(10)xU(1) as the global minimum for any breaking scale below 0.03 Planck masses. The degree-5 term helps, because its extremes lie along that same direction."
+why = "A unified vacuum that unknown gravity effects can't move is rare. It would make the loop-chosen E6 chain a firm starting point for matching gravity to the other forces."
+first = "Write the degree-5 and degree-6 invariants as traces over the 27, add them to the one-loop sum over roots, and prove the ordering of minima over the Weyl chamber by interval arithmetic."
+kill = "Any sign and size of coefficient within the box that gives a deeper vacuum elsewhere at a breaking scale below 0.03 Planck masses."
+closest = "Unsearched. A quick numerical check while drafting supports it with the dimension-five and single-trace dimension-six terms, and failed between 0.03 and 0.1. arXiv:0809.3953 treats gauge kinetic terms instead."
+descendant = false
+helps = ["T02", "T04", "T17"]
+scores = [2, 4, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Finite certified optimisation with draft support; narrow to one E6 adjoint and a coefficient box."]
+
+[[idea]]
+id = "T07-03"
+title = "One rule from SO(10) down: do gauge loops alone choose SU(5) and then the Standard Model?"
+claim = "With the second quartic coupling of an adjoint set to zero at the scale of the heaviest gauge boson, the one-loop gauge potential sends SO(10) to SU(5)xU(1) and SU(5) to SU(3)xSU(2)xU(1), and this survives moving the matching scale by a factor of 3 and adding two-loop terms."
+why = "MOONSHOT. With the E8, E7 and E6 case it would give a single rule running down to our own group. The boundary condition is an assumption and must be stated loudly."
+first = "First lemma: minimise the root sum for SO(10) and SU(5), then map the band of second quartic coupling and scale in which the claimed vacuum stays deepest."
+kill = "The winning vacuum changes when the matching scale moves by less than a factor of 3, or two-loop gauge terms flip the order."
+closest = "The SU(5) Coleman-Weinberg case is old and known to depend on couplings. A chain-wide statement is unsearched. Our drafting check found the claimed minima at one loop."
+descendant = false
+helps = ["T04", "T08", "T17"]
+scores = [2, 4, 3, 3, 2, 2, 2, 1]
+scorer_notes = ["Boundary condition is chosen by hand and Coleman-Weinberg vacua are known to depend on it; scale test is easy."]
+
+[[idea]]
+id = "T07-04"
+title = "Does the SO(10) 126 ever pick a vacuum outside Michel's list?"
+claim = "For a renormalisable potential built from one 126 of SO(10), some couplings that are bounded below give a global minimum whose unbroken group isn't one of the 126's maximal little groups."
+why = "The 126 gives neutrinos their heavy masses in most SO(10) models. Knowing its true vacua says which chains the simplest version can start."
+first = "Code all independent quartic invariants of the 126, minimise over 252 real fields from many starts, and read off the unbroken group from the rank of the gauge boson mass matrix."
+kill = "An exact certificate, or an exhaustive orbit-space argument, showing every bounded potential has its minimum on a maximal little group."
+closest = "Chang and Kumar studied SO(10) with a 210 and the Michel conjecture in the 1980s. For the 126, reviews quote only an SU(5) minimum at positive couplings. Not fully searched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 3, 3, 4, 3, 2, 3, 3]
+scorer_notes = ["Finding one non-maximal vacuum is a feasible search, but 252-field minimisation gives messy stabilisers and near-degenerate orbits."]
+
+[[idea]]
+id = "T07-05"
+title = "Standard stability checks on the 45+126 SO(10) model miss runaway directions"
+claim = "There are quartic couplings for which the SO(10) 45+126 potential is positive along every Standard-Model-singlet direction but negative along a direction that breaks colour or electric charge."
+why = "This is the best-studied minimal SO(10) model. Published viable regions could contain points whose potential has no bottom."
+first = "Build the quartic polynomial in all 297 real fields, fix couplings positive on the singlet slice, then minimise on the unit sphere with gradient descent from random starts."
+kill = "A sum-of-squares certificate that positivity on the singlet slice implies positivity everywhere. The search must first find a planted runaway."
+closest = "arXiv:2304.14227 maps viable regions of this model. arXiv:2607.25171 found hidden instabilities of a similar kind in SU(5) with 24+15. This exact claim is unsearched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Explicit runaway point would be checkable; earlier work (0912.1796) tested only selected directions. Relevance needs couplings in the viable region."]
+
+[[idea]]
+id = "T07-06"
+title = "Exact certificate that 16+45 SO(10) can't start through Pati-Salam"
+claim = "For every tree-level SO(10) potential with a 16 and a 45 that is bounded below, the Pati-Salam-type stationary points lie strictly above another vacuum, and this has an exact algebraic proof covering all couplings, not a scan."
+why = "It turns a numerical exclusion of a popular first step into a theorem. It covers one model class only."
+first = "Write vacuum energies on each stratum as rational functions of the couplings, then prove the ordering with a Positivstellensatz certificate rounded to rationals."
+kill = "One bounded coupling point, exact in rationals, at which the Pati-Salam-type vacuum is deepest."
+closest = "Held, Kwapisz and Sartore, arXiv:2204.03001, report that these minima are never the deepest. We haven't seen an exact certificate."
+descendant = false
+helps = ["T04", "T17", "T18"]
+scores = [2, 3, 4, 5, 3, 2, 4, 2]
+scorer_notes = ["2204.03001 reports it numerically; exact certificate is new, but Positivstellensatz over all couplings may be heavy."]
+
+[[idea]]
+id = "T07-07"
+title = "Can one 75 of SU(5) make our vacuum the deepest one?"
+claim = "With a single real 75 and a general renormalisable potential, the Standard Model vacuum is the global minimum on an open region of couplings, and that region has an exact boundary given by one inequality between ratios of couplings."
+why = "The 75 is the standard way to keep the Higgs light without fine-tuning. The scheme fails if its vacuum isn't stable."
+first = "Construct the cubic and quartic invariants of the 75 as four-index tensors, then compare the Standard Model energy with random-start minimisation over all 75 fields."
+kill = "For all bounded couplings tested, a deeper vacuum exists, backed by an analytic proof along one competing direction."
+closest = "SU(5) breaking by a 75 was studied in the 1980s; we haven't opened those papers. An exact global statement with an algebraic boundary is unsearched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 4, 3, 4, 1, 2, 2, 2]
+scorer_notes = ["Cummins and King 1986 (J Phys A 19, 161) and Doresic-Meljanac 1991 already give parameter regions with Standard Model absolute minimum."]
+settled = true
+
+[[idea]]
+id = "T07-08"
+title = "How much SU(5) parameter space does a long-lived false vacuum win back?"
+claim = "For SU(5) with a 24 including its cubic term, the couplings where our vacuum isn't deepest but outlives the universe add at least 20% to the area where it is deepest, for quartic couplings between 0.01 and 1."
+why = "Papers throw away false vacua or ignore them. This number says whether that habit matters."
+first = "Solve the bounce equation along the straight and curved paths to SU(4)xU(1), using a multi-field shooting or path-deformation code, and require action above about 400."
+kill = "The added area is under 20% once multi-field paths are optimised and results are stable under grid refinement."
+closest = "Tree-level SU(5) adjoint vacua are textbook material. Our search found no paper giving this lifetime map. Lightly searched only."
+descendant = false
+helps = ["T08", "T14", "T18"]
+scores = [2, 4, 4, 3, 3, 2, 2, 2]
+scorer_notes = ["Standard bounce scan; the 20% figure depends on chosen coupling box, so it says little about SU(5) generally."]
+
+[[idea]]
+id = "T07-09"
+title = "Fixing SU(5) fermion masses with a 45 opens a charge-breaking vacuum"
+claim = "In SU(5) with 24, 5 and 45 scalars, perturbative potentials that reproduce the measured down-quark and lepton mass ratios include a sizeable region where a vacuum breaking electric charge or colour is deeper than ours."
+why = "The 45 is the usual cure for the wrong mass relation. If it destabilises the vacuum, the cure costs something definite."
+first = "Take the doublet mixing needed for the fermion masses, sample bounded potentials, and minimise over all 124 real scalar fields rather than only the neutral ones."
+kill = "No deeper charge- or colour-breaking vacuum in a search that recovers planted ones, plus a proof for the leading quartic structure."
+closest = "arXiv:2402.15124 covers unification and proton decay with a 45 but, from its abstract, not this. A vacuum test in the full field space is unsearched."
+descendant = false
+helps = ["T08", "T17", "T18"]
+scores = [2, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Feasible 124-field minimisation; region size depends on sampling and avoidable by choosing couplings."]
+
+[[idea]]
+id = "T07-10"
+title = "Count every supersymmetric vacuum of minimal renormalisable SO(10)"
+claim = "The SUSY SO(10) superpotential with 210+126+126bar+10 has isolated zero-energy vacua, or vacuum moduli, that aren't reached from any Standard-Model-singlet field configuration."
+why = "Standard papers solve a cubic on a small slice. Extra vacua would change the cosmology of the model and the claim that its vacuum list is complete."
+first = "Solve the F-term equations on slices fixed by smaller subgroups such as SU(3)xU(1) and SU(2)xSU(2), using numerical algebraic geometry, and check D-flatness."
+kill = "All solutions on every slice tested turn out to be gauge copies of the published singlet vacua."
+closest = "The singlet-slice analysis is in hep-ph/0402122 and hep-ph/0306242. A search beyond the slice is unsearched as far as we know."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [2, 3, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Well-defined algebra and exact witnesses, but full F-term system is huge and only slices are tested, so completeness stays open."]
+
+[[idea]]
+id = "T07-11"
+title = "Pati-Salam's own vacuum: when does it break colour instead?"
+claim = "In the renormalisable Pati-Salam model with (10bar,1,3) and (1,2,2) scalars, the set of bounded couplings whose global minimum is the Standard Model group is exactly described by a finite list of polynomial inequalities, and one of them isn't implied by local stability."
+why = "Pati-Salam unifies quarks and leptons without fast proton decay. A true-vacuum test cuts its parameter space for good."
+first = "Treat the (10bar,1,3) as three symmetric 4x4 complex matrices, reduce by gauge rotations, and list the stationary strata by symbolic algebra."
+kill = "Local stability of the Standard Model point is shown to imply global stability for all bounded couplings."
+closest = "Left-right triplet potentials have been analysed, e.g. arXiv:1811.06869, and copositivity conditions exist for them. The Pati-Salam version is unsearched."
+descendant = false
+helps = ["T08", "T13", "T17"]
+scores = [2, 2, 3, 5, 3, 2, 3, 2]
+scorer_notes = ["Full global-minimum strata for (10bar,1,3) plus bidoublet are algebraically heavy; result narrows one model only."]
+
+[[idea]]
+id = "T07-12"
+title = "Tree-level SO(2n) adjoints allow only two vacua, so loops must do the rest"
+claim = "For every SO(2n) with n from 5 to 9 and an adjoint plus one spinor, tree-level potentials without tachyons allow only two unbroken groups in the adjoint direction, and one-loop corrections then open at least one further stable vacuum in each case."
+why = "SO(10) needed loops to rescue its realistic vacua. This asks if that was luck or a rule for larger unified groups."
+first = "Diagonalise the tree-level scalar mass matrix on each adjoint stratum for general n, then add the one-loop gauge contribution to the would-be massless modes."
+kill = "A third tree-level stable stratum for some n, or an n where loops can't make any extra vacuum stable at perturbative couplings."
+closest = "Bertolini, Di Luzio and Malinsky found the SO(10) 45 rescue around 2010, and tree-level patterns go back to L.-F. Li in 1974. The general-n claim is unsearched."
+descendant = false
+helps = ["T04", "T08", "T17"]
+scores = [2, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Tree part follows Li 1974 and Bertolini et al.; loop extension to larger n is routine algebra with modest realism."]
+
+[[idea]]
+id = "T07-13"
+title = "How rare is our vacuum? The volume of coupling space that gives the Standard Model"
+claim = "With quartic couplings drawn uniformly from the perturbative-unitarity region, the Standard Model gauge group is the unbroken group of the global minimum in under 5% of bounded potentials, for each of SU(5) with 24+5+45 and SO(10) with 45+16 and 54+16."
+why = "A base rate for 'unification naturally gives our world'. It depends on the measure, so report several."
+first = "Sample couplings, minimise globally in the full field space, classify the unbroken group by gauge mass matrix rank and roots, and repeat with two other measures."
+kill = "The fraction exceeds 5% for any of the three models under all three stated measures."
+closest = "arXiv:2204.03001 maps breaking patterns for 16+45 from Planck-scale starting couplings. A cross-model volume comparison is unsearched."
+descendant = false
+helps = ["T02", "T08", "T18"]
+scores = [1, 4, 3, 3, 3, 2, 2, 1]
+scorer_notes = ["Measure-dependent volume count; vacuum fraction says little about nature."]
+
+[[idea]]
+id = "T07-14"
+title = "Can a unified symmetry stay broken in a hot universe once loops are done properly?"
+claim = "In SU(5) with 24, 5 and 45 scalars, no potential that is bounded below and inside tree-level unitarity limits keeps the 24's thermal mass negative at high temperature once gauge and resummed corrections are included."
+why = "Symmetry staying broken when hot would avoid making monopoles at all. This decides if that escape exists in the simplest realistic case."
+first = "Write the thermal masses as linear functions of the couplings, impose boundedness as copositive constraints, and minimise the 24's thermal mass by linear or conic programming."
+kill = "One explicit coupling point meeting all constraints with a negative thermal mass that survives next-order resummation."
+closest = "Weinberg noted symmetry non-restoration in 1974, and Dvali, Melfo and Senjanovic applied it to monopoles in the 1990s. A certified no-go with unitarity limits is unsearched."
+descendant = false
+helps = ["T14", "T17", "T18"]
+scores = [2, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Bimonte-Lozano found next-order corrections undermine non-restoration; boundedness with a 45 is hard to impose exactly."]
+
+[[idea]]
+id = "T07-15"
+title = "Do the viable points of minimal SO(10) break scattering unitarity?"
+claim = "Every published 45+126 SO(10) benchmark without tachyons has a quartic coupling combination whose tree-level s-wave scattering amplitude above the unification scale exceeds 1/2."
+why = "The minimal model lives in a narrow window. If unitarity closes it, the most predictive non-supersymmetric SO(10) model goes."
+first = "Build the two-scalar scattering matrix from the quartic couplings, block-diagonalise by SO(10) channel, and evaluate it at benchmark points from the literature."
+kill = "A published benchmark with every channel eigenvalue below 1/2 across the decade above the unification scale."
+closest = "arXiv:2304.14227 discusses perturbativity trouble. arXiv:2403.12914 gives gauge-driven unitarity limits for GUT multiplets. The quartic channel test is unsearched."
+descendant = false
+helps = ["T01", "T17", "T18"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Easy matrix test, though 'every benchmark' is likely false because published points are already chosen for perturbativity (2304.14227)."]
+
+[[idea]]
+id = "T07-16"
+title = "No ordinary four-dimensional GUT is complete without gravity"
+claim = "With exactly three chiral families and no other fermions, no non-supersymmetric SU(5), SO(10) or E6 model with at most four scalar multiplets that can break it to the Standard Model has all its gauge, Yukawa and quartic couplings asymptotically free together at one loop."
+why = "MOONSHOT. It would say that joining the forces this way always needs something new at high energy, with gravity the obvious candidate."
+first = "First lemma: use T09-41's averaged bound on breaking fields the three families can't couple to (24, 75; 45, 54, 210; 78, 650). Then add Yukawas for the 126 and 351', and check SO(10) with a 45 and two 126s, where the gauge coefficient is small enough to slip through."
+kill = "One model in the class with a real, bounded-below, UV-attractive fixed-ratio solution for every coupling."
+closest = "arXiv:2605.08294 finds free SU(5) models with a scalar 5 plus extra vector-like families, but none with a single 24. Cheng, Eichten and Li (1974) began the subject. The no-extra-fermion theorem was not seen in a short search."
+descendant = false
+helps = ["T04", "T09", "T17"]
+scores = [3, 2, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["1412.2769 already needed vector-like matter for SU(5), supporting it; full SO(10) and E6 quartic systems are laborious but checkable.", "Sharp counterexample test, but many scalar sets, embeddings and Yukawas to exhaust. 2605.08294 already finds no free SU(5) with one generation and an adjoint. 'Needs gravity' in the title is inflated.", "Closest 2605.08294, 1705.00751, 1412.5540. Up to four multiplets with every Yukawa and quartic is a large, hard search. Failure of one-loop freedom doesn't show gravity is needed; title oversells."]
+
+[[idea]]
+id = "T07-17"
+title = "Does the coupling blow up before gravity takes over in SUSY SO(10)?"
+claim = "In every renormalisable supersymmetric SO(10) model with 126+126bar that breaks to the Standard Model, the one-loop gauge coupling diverges below the scale at which the field content's own graviton self-energy reaches order one."
+why = "If so, these models fail on their own before quantum gravity can help. If not, the failure is hidden behind gravity and they're only incomplete."
+first = "List the allowed Higgs sets, compute each beta coefficient and pole position, and compare with the graviton self-energy sum over spins using the published coefficients."
+kill = "One listed model whose gravitational scale is below its Landau pole, for unification between 1 and 3 times 10^16 GeV."
+closest = "arXiv:0809.3953 discusses large GUT multiplets lowering the gravity scale, and the Landau pole near 10^17 GeV is well known. The comparison across all models is unsearched."
+descendant = false
+helps = ["T02", "T04", "T17"]
+scores = [2, 5, 3, 4, 2, 2, 2, 2]
+scorer_notes = ["Quick estimate puts poles near 1e17 GeV and the species scale above 1e18, so true but nearly obvious."]
+
+[[idea]]
+id = "T07-18"
+title = "No supersymmetric SO(10) theory with a 126 flows from a healthy fixed point"
+claim = "For SO(10) with three 16s, a 126 pair and any other multiplets up to dimension 210, no superpotential gives an interacting high-energy fixed point obeying the a-theorem, operator unitarity limits and collider positivity while flowing to the unified model."
+why = "MOONSHOT. It would close the last field-theory-only completion of renormalisable SUSY SO(10), leaving strings or gravity."
+first = "First lemma: run a-maximisation for the minimal 210+126+126bar+10 model over all subsets of cubic couplings and test the a-theorem inequality for each."
+kill = "One superpotential whose fixed point passes a_UV > a_IR, all dimension limits and positivity."
+closest = "Martin and Wells set the method in 2000, and Bajc and Sannino studied asymptotically safe SUSY GUTs in 2016, finding candidate fixed points. Check their caveats first."
+descendant = false
+helps = ["T02", "T04", "T09"]
+scores = [3, 1, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["All multiplets to dimension 210 and all superpotentials is far too large; Bajc-Sannino report candidate fixed points."]
+
+[[idea]]
+id = "T07-19"
+title = "Is five-dimensional 'asymptotic unification' inside its own range of validity?"
+claim = "In published 5D SO(10) models where couplings meet only at infinite energy, the two-loop five-dimensional contribution at the claimed gauge fixed point is at least as large as the one-loop term that creates it."
+why = "These models replace a meeting point with a fixed point. If the fixed point sits outside perturbation theory, its unification is assumed, not shown."
+first = "Take the one-loop fixed point from arXiv:2505.08068, include the colour factor, and compute the two-loop power-law term in two regulators."
+kill = "The two-loop to one-loop ratio at the fixed point is below 0.3 in both regulators."
+closest = "arXiv:2505.08068 (5D SO(10)) and earlier SU(5) work by Cacciapaglia and co-workers. General doubts about 5D fixed points exist. This specific audit is unsearched."
+descendant = false
+helps = ["T04", "T09", "T17"]
+scores = [3, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Useful audit of a published unified class, but two-loop power-law terms are scheme dependent, so verdict can be argued away."]
+
+[[idea]]
+id = "T07-21"
+title = "One kind of extra particle can't rescue simple unification"
+claim = "Adding any number of copies of a single Standard Model multiplet from an SU(5) representation up to dimension 75, all at one mass, never gives one-loop unification above 3x10^15 GeV. The best case reaches about 2.4x10^15 GeV, whatever the copies' mass or number."
+why = "It's a clean theorem behind much guesswork. With proton limits, a grand desert needs at least two new species or split heavy masses."
+first = "Solve the three linear matching equations for each multiplet. The unification scale depends only on the multiplet's beta direction, so the list is finite."
+kill = "One multiplet in the list that unifies above 3x10^15 GeV at one loop with a positive coupling."
+closest = "arXiv:1812.08521 treats one or two light multiplets in SU(5). Our drafting scan supports the claim. The 'copies don't matter' theorem is likely known in parts; unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [2, 5, 4, 5, 2, 2, 2, 2]
+scorer_notes = ["Finite one-loop table; copy independence is elementary and light-multiplet unification scans such as 1812.08521 cover much."]
+
+[[idea]]
+id = "T07-22"
+title = "Which two-multiplet SU(5) models can Hyper-K never kill?"
+claim = "Among SU(5) models made realistic by at most two extra irreducible multiplets up to dimension 75, at least one keeps all new particles above 10 TeV, unifies at two loops, and allows a proton lifetime above 2x10^35 years."
+why = "It says whether the next proton decay experiment can finish simple SU(5) or not. A 'no' would make Hyper-K decisive."
+first = "For each model, maximise the unification scale by linear programming over the logs of all split masses, then recheck winners at two loops."
+kill = "Dual certificates bounding every listed model below 2x10^35 years or forcing a new state below 10 TeV."
+closest = "hep-ph/0504276, hep-ph/0606062 and arXiv:2402.19224 treat individual minimal extensions. A complete certified list is unsearched."
+descendant = false
+helps = ["T08", "T16", "T17", "T18"]
+scores = [2, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Linear programming fits, but the existence claim is probably easily true with dimension-75 splittings, so little is narrowed."]
+
+[[idea]]
+id = "T07-23"
+title = "The exact mass spread each SO(10) breaking chain needs"
+claim = "For at least one single-intermediate-scale SO(10) chain, no heavy spectrum with all masses within a factor of 10 of their own breaking scale fits the measured couplings and the Super-Kamiokande p to e+ pi0 limit, and a linear-programming dual proves it."
+why = "It replaces 'threshold effects might fix it' with one exact number per chain, so chains can be ruled out properly."
+first = "Fix each chain's heavy multiplets, write matching as linear equations in log masses, minimise the largest spread, and export rational dual vectors."
+kill = "Every single-intermediate chain has a valid spectrum with spread under 10, confirmed at two loops."
+closest = "arXiv:1911.11411 studies thresholds in single-intermediate-scale models with random sampling, and arXiv:2106.15634 studies many chains. Exact minimum spreads are unsearched."
+descendant = false
+helps = ["T14", "T17", "T18"]
+scores = [3, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["1911.11411 ranks the chains by random thresholds; linear programme gives exact answer. Factor-ten freedom is generous, claim may fail.", "Linear in log masses, so exact certificates are feasible. 1911.11411 ranks the seven chains by sampled thresholds and 1808.10329 already excludes one chain, so the claim may be mild. Factor 10 is a choice.", "1911.11411 ranks the seven chains by needed threshold size and 1901.05867 finds one chain not saved with ratios 0.1 to 10. Dual certificates are new; the claim itself is nearly known."]
+
+[[idea]]
+id = "T07-24"
+title = "Unification without new particles would predict fractional electric charge"
+claim = "The Standard Model alone unifies near 10^17 GeV if hypercharge is normalised by about 1.29 instead of 5/3. Any simple group containing SU(3), SU(2) at equal strength and that normalisation must contain colour-singlet states of fractional electric charge."
+why = "It ties a pure running-coupling fact to a testable particle property. No fractional charges would then mean no desert unification of this kind."
+first = "Prove that integer-charged singlets force the normalisation to be 5/3 plus a non-negative amount, using the hypercharge coweight in a simple group."
+kill = "An explicit simple-group embedding with normalisation between 1.25 and 1.33 and only integer-charged colour singlets."
+closest = "Schellekens proved a string version around 1990: integer charges at level one need at least 5/3. A field-theory version for simple groups is unsearched."
+descendant = false
+helps = ["T02", "T08", "T16", "T17"]
+scores = [3, 5, 5, 5, 3, 3, 3, 2]
+scorer_notes = ["Two-line coweight-norm proof gives 5/3 for simply connected groups. Known in strings (Schellekens, hep-th/9510223); other global forms need care.", "I get a short proof: integer charge makes the coweight's norm even, forcing normalisation 5/3 plus multiples of 4. Field-theory analogue of Schellekens; string version discussed in hep-th/9510223. Desert premise is optional.", "Coroot-lattice norm argument gives it: next norm below two is impossible. String version by Schellekens; hep-th/9510223 links integrality to k_Y, hep-ph/0608181 has k near 5/4. Group-theory version modest."]
+
+[[idea]]
+id = "T07-25"
+title = "How special is supersymmetric coupling unification, honestly?"
+claim = "Among all sets of up to five new Standard Model multiplets with dimensions no larger than (8,3), placed at one mass between 0.5 and 10 TeV, more than 1% unify at least as accurately as the MSSM and above 10^16 GeV."
+why = "Coupling unification is the main evidence quoted for supersymmetric GUTs. A base rate says how much it's worth."
+first = "Enumerate the multisets, compute one-loop beta shifts, score the mismatch at the best scale, and count how many match or beat the MSSM's."
+kill = "The fraction is at or below 1% under both a flat count and a count weighted against large multiplets."
+closest = "Peskin-style estimates of accidental unification exist in lectures and there are many scans. A full count with a stated null is unsearched."
+descendant = false
+helps = ["T08", "T17", "T18", "T20"]
+scores = [2, 5, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Finite enumeration settles it in hours; many scans exist (e.g. 13 vector-like models), but a stated base rate was not found.", "My rough one-loop count gives about 0.1 to 0.2%, so the claim probably fails, and the number depends on the allowed hypercharges and weights. Closest scans: 1910.00847 and 2112.11742.", "Clean count. My quick one-loop sample at 1 TeV gave about 0.1%, so the 1% claim is probably false, which would favour the supersymmetric case. Herms-Ruhdorfer 2408.11089 is a related base-rate study."]
+
+[[idea]]
+id = "T07-26"
+title = "Planck-suppressed operators are too weak to rescue minimal SU(5)"
+claim = "In SU(5) broken by a 24 alone, with Standard Model running, gauge kinetic operators up to second order in the 24, with coefficients no larger than 1 and the reduced Planck mass as cut-off, can't make the couplings meet below 3x10^17 GeV, even if the heavy scalars are split in mass by a factor of 1,000."
+why = "Gravity is often invoked to repair minimal unification. This says a cut-off well below the Planck mass is needed, so the repair is not a gravity effect."
+first = "Treat the operators as box constraints on the three inverse couplings and solve for reachable scales by linear programming. A one-loop draft gives a floor near 6x10^17 GeV. Repeat at two loops with an exact dual certificate."
+kill = "One coefficient set inside the box, with splittings up to 1,000, that matches the measured couplings below 3x10^17 GeV at two loops."
+closest = "arXiv:2402.19224 rescues minimal SU(5) near 10^14 GeV with a cut-off only 10 to 100 times higher. arXiv:0809.3953 shows such operators can upset unification. The certified floor for a Planck cut-off is unsearched."
+descendant = false
+helps = ["T01", "T02", "T16"]
+scores = [3, 5, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Calmet-Hsu-Reeb 0911.0415 gives floors near 3e16 to 5e17 with 24+75; the certified 24-only version is new, quick and sharp.", "Linear programme with a certificate; size of shift at v/M_Pl near 0.1-0.3 makes the floor plausible. Answer depends on operator normalisation. Closest 0911.0415, 0809.3953 and 2402.19224.", "Linear programme is easy and the floor plausible, but it depends on the coefficient cap, cut-off and splitting chosen by hand. Closest 2402.19224, 0809.3953, 2603.22418."]
+
+[[idea]]
+id = "T07-27"
+title = "Independent audit of the published SO(10) running-coupling tables"
+claim = "At least one widely used published table of two-loop beta coefficients or one-loop matching constants for non-supersymmetric SO(10) breaking chains contains an error that shifts its unification scale by more than 10%."
+why = "A building block. Every proton-lifetime and cosmic-string forecast for SO(10) rests on these tables."
+first = "Recompute coefficients from group theory with exact fractions for each chain and scalar set in arXiv:2106.15634 and its sources, then rerun the couplings."
+kill = "All coefficients checked in at least three source papers agree, or every disagreement shifts the scale by under 10%."
+closest = "Bertolini, Di Luzio and Malinsky corrected earlier tables around 2009. A systematic recheck of the later 2020s tables is unsearched."
+descendant = false
+helps = ["T14", "T16", "T17", "T18"]
+scores = [2, 3, 3, 5, 3, 2, 2, 3]
+scorer_notes = ["Exact recomputation is easy; a 10% shift in a widely used recent table is a gamble, and matching conventions blur errors."]
+
+[[idea]]
+id = "T07-28"
+title = "Is SU(5) with a fermion 24 already dead?"
+claim = "In SU(5) with one extra fermion 24 and no Planck-suppressed gauge kinetic operators, the current proton lifetime limit and the collider limit on weak triplet fermions together leave no allowed two-loop spectrum with colour octets lighter than the unification scale."
+why = "The model explains neutrino masses and unification with one addition, and it predicts light triplets. It's one of the few GUTs that a collider can finish off."
+first = "Scan the weak triplet, octet and leptoquark masses at two loops, maximise the triplet mass under the lifetime limit, and compare with the published LHC limit near 1 TeV."
+kill = "One spectrum with the triplet above the LHC limit and a lifetime above 2.4x10^34 years."
+closest = "Bajc and Senjanovic proposed the model in 2006, and arXiv:2402.19224 revisits it. The combined 2026 status needs opening their update first."
+descendant = false
+helps = ["T08", "T16"]
+scores = [3, 3, 4, 3, 2, 3, 3, 2]
+scorer_notes = ["Triplet bound already known (Dorsner-Fileviez Perez hep-ph/0612216, Bajc-Senjanovic); the two-loop 2026 update is a real scan but may be done in 2402.19224."]
+
+[[idea]]
+id = "T07-29"
+title = "The proton decay limit no choice of flavour can escape"
+claim = "Allowing arbitrary unitary flavour mixing, the published limits on all two-body nucleon decays still force the SU(5)-type gauge boson mass above 5x10^13 GeV times the square root of the unified coupling over 1/40, proved by an exact lower bound over all mixings."
+why = "Limits quoted at 10^15 to 10^16 GeV assume simple flavour. This gives the floor every SU(5) model must obey."
+first = "Write each rate as a quadratic form in mixing matrix entries, collect all channel limits and lattice matrix elements, and bound the minimum by semidefinite relaxation."
+kill = "An explicit set of unitary matrices that passes every published channel limit below the claimed mass."
+closest = "hep-ph/0410198 and arXiv:2402.19224 show most decays can be rotated away and give a rough floor. arXiv:2406.06861 studies flavour directions. A certified floor is unsearched."
+descendant = false
+helps = ["T08", "T16", "T17", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["hep-ph/0410198 gives a rough flavour-independent floor; a certified one is new but relaxation tightness and channel inputs are uncertain."]
+
+[[idea]]
+id = "T07-30"
+title = "Two-pion proton decay closes a hiding place in one-pion decay"
+claim = "There is a combination of the four lepton-quark operators for which p to e+ pi0 cancels at leading chiral order, yet p to e+ pi0 pi0 doesn't. The 2026 two-pion limit then gives a stronger bound on that combination than the one-pion limit does."
+why = "It would find a real use for a new dataset and make unified-model limits harder to evade."
+first = "Compute both amplitudes in leading-order baryon chiral perturbation theory, find the cancelling direction, and integrate the three-body rate with the published limit of 7.2x10^33 years."
+kill = "The two-pion amplitude vanishes along the same direction, or its bound there is weaker than the one-pion bound with next-order corrections of 30%."
+closest = "arXiv:2604.10975 is the Super-Kamiokande two-pion search. Whether the paper or a theory follow-up makes this point is unsearched."
+descendant = false
+helps = ["T16", "T09"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Leading-order chiral calculation in a day; likely true, though eta, photon and neutron modes already close that direction more strongly."]
+
+[[idea]]
+id = "T07-31"
+title = "The isospin rule that every heavy-boson proton decay must obey"
+claim = "For any dimension-six baryon-violating operator, the rate for n to e+ pi- is twice that for p to e+ pi0 to within 10% after isospin breaking and electromagnetic corrections. A larger measured deviation would rule out all standard GUT gauge and scalar exchange at once."
+why = "It turns two detector channels into a model-independent test of the whole heavy-particle picture."
+first = "Prove the tree-level ratio from the isospin-1/2 nature of the operators, then add quark-mass, phase-space and pion-photon corrections from chiral perturbation theory."
+kill = "Calculated corrections exceed 10% for some allowed operator combination without a near-cancellation of the leading amplitude."
+closest = "The factor of two goes back to Weinberg and to Wilczek and Zee in 1979. A stated error budget for it is unsearched."
+descendant = false
+helps = ["T16", "T17"]
+scores = [2, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Factor two is a 1979 isospin result; only the error budget is new. Near-cancelling operator combinations provide an escape clause."]
+
+[[idea]]
+id = "T07-32"
+title = "Muon spin in proton decay can identify the unified group's gauge boson"
+claim = "About 150 clean events of p to mu+ pi0 would separate a purely left-handed from a purely right-handed muon at three standard deviations in a water detector, including muon depolarisation. That handedness distinguishes scalar-dominated from gauge-dominated decay in minimal SU(5)."
+why = "A few events of proton decay would show unification exists. This asks what they'd say about which kind."
+first = "Compute muon polarisation for each operator, the decay-positron asymmetry of 1/3 cos theta, a depolarisation factor, and the events needed."
+kill = "More than 150 events are needed with realistic depolarisation, or minimal SU(5) gauge and scalar exchange give the same muon handedness."
+closest = "Polarisation in proton decay was discussed decades ago. We haven't found a modern event count, but this is lightly searched."
+descendant = false
+helps = ["T16"]
+scores = [2, 5, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["Simple statistics give order 100 events, so true or near it, but Hyper-K will never collect 150 clean events."]
+
+[[idea]]
+id = "T07-33"
+title = "A forbidden range for neutrino against positron modes in minimal SO(10)"
+claim = "In non-supersymmetric SO(10) with 10+126 Yukawa couplings fitted to all fermion masses, the ratio of p to anti-neutrino pi+ over p to e+ pi0 from gauge bosons must lie in a finite interval, and pure flipped SU(5) lies outside it."
+why = "It gives a single ratio that could separate two ways of unifying the forces."
+first = "Sample symmetric Yukawa fits, compute the mixing matrices entering both gauge-boson types, and vary the heavy boson mass ratio freely."
+kill = "The allowed interval contains the flipped SU(5) value for some fit within three standard deviations of the fermion data."
+closest = "Branching ratio studies exist for flipped SU(5) and for SO(10) fits, including arXiv:1507.06712. This overlap test is unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Doable fit scan; overlap depends on fermion mixing freedom, and flipped SU(5) ratios are already well studied."]
+
+[[idea]]
+id = "T07-34"
+title = "An impostor for grand unification: proton decay with no unified group"
+claim = "Two scalar leptoquarks added to the Standard Model, with no unified gauge group, reproduce every two-body nucleon decay rate and lepton handedness of SU(5) gauge boson exchange exactly at leading order."
+why = "If true, no pattern of proton decay alone can prove unification. Then you'd need the couplings, monopoles or something else."
+first = "Fierz-transform the two SU(5) gauge operators into scalar form for first and second families and solve for couplings that also cancel the unwanted scalar operators."
+kill = "A sum rule among nucleon decay rates that SU(5) exchange obeys and no two-scalar model can satisfy."
+closest = "The Fierz relation is standard, and scalar-mediated proton decay is well studied. An exact mimic with a minimal number of scalars is unsearched."
+descendant = false
+helps = ["T05", "T17", "T18"]
+scores = [2, 5, 4, 5, 2, 3, 4, 2]
+scorer_notes = ["One-family Fierz equivalence is standard; with two families the flavour matrix has rank two, so one scalar pair probably fails."]
+
+[[idea]]
+id = "T07-35"
+title = "Causality caps baryon violation by ordinary scattering"
+claim = "At dimension eight, the coefficient of any four-fermion operator that changes baryon number is bounded by the geometric mean of two baryon-conserving dimension-eight coefficients, from positivity for mixed quark-lepton states, ignoring gravity and the massless photon pole."
+why = "MOONSHOT. It would apply to every heavy completion, unified or not, and link proton decay to other processes by first principles."
+first = "First lemma: test the inequality on one-scalar and one-X-boson exchange. Then write forward scattering of superposed quark and antilepton states and demand a positive semidefinite matrix."
+kill = "A tree-level ultraviolet model, such as one X boson or one scalar, whose computed coefficients violate the inequality."
+closest = "arXiv:2011.12855 applies positivity to flavour, and Remmen and Rodd did related flavour bounds. Our search found nothing on baryon-violating operators."
+descendant = false
+helps = ["T01", "T09", "T17"]
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Follows quickly from Remmen-Rodd style flavour superposition; no baryon-violating version found, but dimension-six decay limits dominate in practice."]
+
+[[idea]]
+id = "T07-36"
+title = "Could measurements ever prove that SU(5)'s heavy boson exists?"
+claim = "The dimension-eight four-fermion coefficients produced by the SU(5) X boson form an extreme ray of the cone allowed by positivity. So no mixture of other spin-0 and spin-1 particles can produce the same pattern, and exact data would identify it."
+why = "It asks if unification can in principle be read from low-energy data alone. Real data are hopelessly far from this, so it's a structural result."
+first = "Project the X exchange onto one-family Standard Model four-fermion operators, then test extremality with an exact linear or semidefinite program against all other exchanges."
+kill = "An explicit positive combination of other exchanges that gives the same coefficient vector."
+closest = "Zhang and Zhou's convex-geometry approach to the Standard Model effective theory is the method. Its use for GUT gauge bosons is unsearched."
+descendant = false
+helps = ["T01", "T09", "T17"]
+scores = [2, 4, 4, 5, 2, 2, 2, 2]
+scorer_notes = ["Exact cone test works, but Zhang-Zhou extremality papers already classify such rays; the unified application is a small step."]
+
+[[idea]]
+id = "T07-37"
+title = "A rigorous ceiling on the proton decay matrix element without a lattice"
+claim = "Positivity of the correlator of the three-quark operator, plus perturbative QCD with stated errors, bounds the proton decay constant alpha from above by at most twice its lattice value of about 0.013 GeV^3."
+why = "MOONSHOT. All unified-model limits pass through one lattice number. An independent bound would check it, though it doesn't replace the lower limit that exclusions need."
+first = "First lemma: use the measured proton mass as the lowest state and optimise a positive weight function on known perturbative and condensate terms, giving a finite bound."
+kill = "The optimised ceiling exceeds ten times the lattice value, or the perturbative error swamps the bound at every scale."
+closest = "Ioffe-type QCD sum rules estimate such constants, and lattice values come from RBC/UKQCD work. A linear-programming bound of this kind is unsearched."
+descendant = false
+helps = ["T09", "T16", "T18"]
+scores = [1, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Borel or linear-programming ceiling is easy to compute, but factor two is optimistic and an upper limit does not help exclusions."]
+
+[[idea]]
+id = "T07-38"
+title = "Is there any 10 TeV hiding place for minimal supersymmetric SU(5)?"
+claim = "In renormalisable minimal supersymmetric SU(5), no choice of superpartner masses below 10 TeV, sfermion mixing and trilinear terms satisfies the p to K+ neutrino limit, the 125 GeV Higgs mass and coupling unification with couplings below 4 pi."
+why = "The model has been declared dead and revived several times. A complete search with a stated boundary would settle this version."
+first = "Maximise the triplet Higgs mass from matching, then minimise the decay amplitude over soft terms by constrained optimisation, starting from a known published survivor."
+kill = "One explicit spectrum passing all constraints, verified with a second code."
+closest = "Murayama and Pierce argued for exclusion in 2002, Bajc, Fileviez Perez and Senjanovic disagreed, and arXiv:2109.12505 gives lifetime limits. This box is unsearched."
+descendant = false
+helps = ["T08", "T16"]
+scores = [2, 2, 4, 3, 2, 3, 3, 2]
+scorer_notes = ["Long-disputed model; survivors with tuned sfermion mixing exist, and proving absence over the whole soft-term box is not feasible, only finding a survivor."]
+
+[[idea]]
+id = "T07-39"
+title = "The lightest a coloured Higgs can be in realistic SU(5)"
+claim = "In non-supersymmetric SU(5) with 5 and 45 scalars fitted to fermion masses, some coloured scalar capable of proton decay can sit below 10^10 GeV without violating any nucleon decay limit and without tuning Yukawa entries by more than 1 part in 100."
+why = "The usual limit of about 10^11 to 10^12 GeV assumes minimal Yukawas. A light one would change coupling running and searches."
+first = "Parametrise the 5 and 45 Yukawas that give the observed masses, minimise the scalar decay rates over the free parameters and record the tuning."
+kill = "The minimum allowed mass stays above 10^10 GeV for all fits at the stated tuning, shown by a relaxation bound."
+closest = "arXiv:2402.15124 studies the coloured part of a 45, and arXiv:2611.03783 argues for a light colour triplet in another setting. Read both first."
+descendant = false
+helps = ["T08", "T16"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Flavour freedom in triplet decay is well studied (Dorsner and others). Tuning measure and fit choices blur the verdict."]
+
+[[idea]]
+id = "T07-40"
+title = "Can SO(10) give neutrons that turn into antineutrons and still unify?"
+claim = "In SO(10) with 45+126+10 scalars, no spectrum with splittings under a factor of 30 gives a neutron-antineutron oscillation time below 10^10 seconds, coupling unification and an allowed proton lifetime together."
+why = "Oscillation experiments are sometimes sold as unification tests. This says whether the minimal model could ever produce a signal."
+first = "Keep the colour sextet scalars from the 126 light, compute the running by linear programming over log masses, and use published hadronic matrix elements for the rate."
+kill = "One spectrum satisfying all three conditions at two loops."
+closest = "Babu and Mohapatra studied coupling unification with observable oscillation around 2012. A bound with capped thresholds is unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [3, 3, 4, 3, 2, 3, 3, 2]
+scorer_notes = ["Babu-Mohapatra 2012 found light-sextet unification with observable oscillation; capped-threshold version is a workable scan but definition-dependent."]
+
+[[idea]]
+id = "T07-41"
+title = "Seeing n to e- pi+ would mean a light leptoquark"
+claim = "In SO(10) with B-L broken by a 126, a rate for n to e- pi+ within reach of 10^35 years needs a coloured scalar doublet with hypercharge 1/6 lighter than 10^12 GeV, given perturbative couplings and coupling unification."
+why = "This decay breaks B-L, so it probes the neutrino mass scale rather than the unification scale. It could tell which step in the chain is broken where."
+first = "Match the dimension-seven operator to tree-level scalar exchange in the 126 and 10, bound the couplings by unitarity, and invert the rate for the scalar masses."
+kill = "An allowed spectrum with that rate and every such scalar above 10^12 GeV."
+closest = "Babu and Mohapatra discussed B-L-violating nucleon decay in SO(10) around 2012. The sharp mass ceiling is unsearched."
+descendant = false
+helps = ["T08", "T16"]
+scores = [2, 3, 3, 3, 2, 2, 3, 2]
+scorer_notes = ["Babu-Mohapatra 2012 already require a light (3,2,1/6) scalar for this decay; the ceiling depends on couplings and the spectrum scan."]
+
+[[idea]]
+id = "T07-42"
+title = "The Higgs boson's falling self-coupling as a test of unified potentials"
+claim = "If the running Higgs self-coupling is still negative at the lowest unified breaking scale, any bounded-below tree-level completion there must contain a heavy singlet or triplet whose squared portal coupling exceeds a computable minimum. SO(10) with 45+126+10 can meet it only for part of its breaking chains."
+why = "It would link a number measured at the LHC to the shape of a unified potential."
+first = "Show that tree-level exchange always lowers the low-energy quartic, compute the running value at each chain's scale, and bound the needed portals with unitarity."
+kill = "All listed chains can supply the needed shift, or loop matching alone supplies it."
+closest = "Elias-Miro and co-workers showed heavy scalars can stabilise the Higgs in 2012, and arXiv:2604.11851 links Higgs couplings to SO(10). The chain filter is unsearched."
+descendant = false
+helps = ["T08", "T17"]
+scores = [2, 3, 3, 3, 2, 3, 2, 2]
+scorer_notes = ["Tree-level threshold stabilisation is known from Elias-Miro et al.; many SO(10) portals and loop matching blur the chain filter."]
+
+[[idea]]
+id = "T07-44"
+title = "Every simple-group monopole scatters one particle into fractions"
+claim = "For each breaking of Spin(10) or E6 by scalars, the smallest-charge monopole has at least four Weyl doublets per family in its core SU(2). So an incoming single massless s-wave fermion never has an ordinary integer-number final state."
+why = "The outgoing-state puzzle is a live problem. This says whether it's a quirk of SU(5) or built into unified theories."
+first = "Compute the SU(2) index of each minimal coweight on the 16 and the 27, count doublets, and apply the standard s-wave scattering map 1 - 2/n."
+kill = "A minimal monopole in some chain with exactly two Weyl doublets per charge sector, giving an ordinary final state."
+closest = "arXiv:2309.00680, 2312.17746 and 2610.40779 discuss the puzzle, partly for minimal SU(5). A scan over chains is unsearched."
+descendant = false
+helps = ["T09", "T10", "T17"]
+scores = [2, 5, 3, 5, 2, 2, 2, 2]
+scorer_notes = ["Nearly immediate: minimal coroots all give index 2 on the 16 and 3 on the 27, hence four or six doublets."]
+
+[[idea]]
+id = "T07-45"
+title = "A one-line test for which in-between phases destroy monopoles"
+claim = "An intermediate phase with gauge group H' inside the Standard Model group confines every grand-unified monopole if and only if the unbroken group has no U(1) with non-zero hypercharge part. This follows from the map between fundamental groups, for any simple unified group."
+why = "It says exactly which early-universe phases can cure the monopole problem without inflation."
+first = "Prove that a monopole is unconfined only if its loop class lifts to H', then list all subgroups of the Standard Model group and evaluate the map for each."
+kill = "A subgroup with zero hypercharge part that leaves a monopole unconfined, or one with a hypercharge part that confines all of them."
+closest = "The Langacker-Pi mechanism (1980) breaks electromagnetism. arXiv:2606.12874 uses SO(3)xSO(2). A general criterion may be known to experts; unsearched."
+descendant = false
+helps = ["T14", "T17"]
+scores = [2, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Homotopy lifting argument gives short proof, basically yes since the target group is torsion-free; experts may know it."]
+
+[[idea]]
+id = "T07-46"
+title = "Three families from monopoles of one unified group"
+claim = "No breaking of a simple group of rank up to 8 to the Standard Model group gives a set of stable monopoles whose magnetic charges match three copies of one particle family under the dual group. One copy is the most that occurs."
+why = "MOONSHOT. The stable SU(5) monopoles famously mirror one family. If three copies did appear, matter itself might be a dual description of unified magnetism."
+first = "First lemma: reproduce the one-family match for SU(5) from the coroot lattice and the pairwise stability rule, then run Spin(10) and E6."
+kill = "A rank-8 or smaller breaking pattern whose stable set contains three copies, which would be the exciting outcome."
+closest = "Vachaspati's 1990s work on the 'dual standard model', and later work with Liu on families using product groups. A simple-group scan is unsearched."
+descendant = false
+helps = ["T08", "T09", "T17"]
+scores = [3, 3, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Finite lattice scan, but stability rules for non-BPS monopoles need potential assumptions; Vachaspati and Liu cover the single-family idea."]
+
+[[idea]]
+id = "T07-47"
+title = "Do SU(5) double monopoles hold together outside the ideal limit?"
+claim = "The charge-two SU(5) monopole is lighter than two single ones over a definite range of scalar triplet and octet masses, and the published boundary based on long-range forces is wrong by more than 20% when both masses are within a factor of 3 of the gauge boson mass."
+why = "Which monopoles survive fixes what relics a unified theory leaves behind. It's a building block for monopole searches and the dual-model idea."
+first = "Solve the spherically symmetric charge-one and charge-two radial equations with collocation, compare energies, and map where the difference changes sign."
+kill = "The computed boundary agrees with the long-range-force estimate within 20% everywhere tested."
+closest = "Gardner and Harvey analysed the stability of multiply charged SU(5) monopoles in 1984. A modern numerical boundary is unsearched."
+descendant = false
+helps = ["T06", "T14", "T18"]
+scores = [1, 4, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Standard radial boundary-value problem; Gardner-Harvey 1984 covers the physics, so only the 20% correction to the boundary is new."]
+
+[[idea]]
+id = "T07-51"
+title = "Axion light coupling: the values simple unification forbids but Pati-Salam allows"
+claim = "For Pati-Salam with its Z2 quotient and domain-wall number one, the ratio E/N of axion couplings can only be 2/3 plus an integer, while simple groups containing SU(5) allow only 8/3. A precise measured ratio such as 5/3 or 11/3 would exclude every simple group."
+why = "An axion detection would then test whether the forces come from one group or from several."
+first = "Express electric charge through T3L, T3R and T15, assign integer anomaly coefficients to each factor, and include fractional instantons allowed by the Z2 quotient."
+kill = "A consistent Pati-Salam model outside the set, or a simple group giving something other than 8/3 without extra axion mixing."
+closest = "Agrawal, Nee and Reig (2022) treated axion couplings in GUTs and fixed 8/3 for simple groups. The Pati-Salam set may be in follow-ups; unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [3, 3, 3, 4, 2, 2, 3, 2]
+scorer_notes = ["Quantisation by global gauge group largely follows known E/N results and Agrawal-Nee-Reig; axion mixing can evade the experimental exclusion."]
+
+[[idea]]
+id = "T07-52"
+title = "Can non-invertible selection rules keep the Higgs light in a 4D GUT?"
+claim = "No fusion-algebra selection rule that commutes with SU(5) and is respected by all renormalisable couplings can allow a heavy coloured triplet mass while forbidding the doublet mass, for scalars 5, 24, 45 and 75, unless a missing-partner structure already does so."
+why = "MOONSHOT. It asks if the newest type of symmetry evades an old no-go about unified Higgs fields. A single working example would matter a lot."
+first = "First lemma: show the doublet and triplet mass terms from 5, 5bar and 24 always carry the same label. Then enumerate small fusion rings and compute mass-matrix ranks with 45 and 75 added."
+kill = "One assignment with full triplet rank, reduced doublet rank and no missing-partner representation content."
+closest = "arXiv:2506.10241 uses such selection rules in supersymmetric models with SU(5) and SO(10) assignments. Fallbacher, Ratz and Vaudrevange (2011) gave a no-go for R symmetry."
+descendant = false
+helps = ["T02", "T08", "T17"]
+scores = [3, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["If the rule commutes with SU(5), doublet and triplet share labels, so the no-go is nearly built in; 45 and 75 ranks need enumeration."]
+
+[[idea]]
+id = "T07-53"
+title = "What would an unbroken SU(5) with three families do?"
+claim = "For strongly coupled SU(5) with three copies of 5bar+10 and no scalars, no set of massless composites built from three or five fermions, with multiplicities up to 3, matches the 't Hooft anomalies of the full flavour symmetry. So that symmetry must break."
+why = "MOONSHOT. If SU(5) had to break its own flavour symmetry by itself, scalars might not be needed to break unified groups."
+first = "First lemma: list the three-fermion composites with their flavour representations and solve the anomaly equations as an integer program."
+kill = "An integer solution to all anomaly equations inside the stated composite list."
+closest = "Dimopoulos, Raby and Susskind (1980) studied one-family matching, and Bolognesi, Konishi and co-workers study such theories now. This exhaustive case is unsearched."
+descendant = false
+helps = ["T08", "T09", "T10"]
+scores = [2, 4, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Clean finite integer program with exact anomalies; excluding a composite list doesn't show symmetry breaking dynamically."]
+
+[[idea]]
+id = "T07-54"
+title = "Extra-dimensional SU(5): how much matter to reach our vacuum?"
+claim = "For SU(5) on a circle with mirror identification, the one-loop potential for the hidden gauge-field direction has its global minimum at the Standard Model group only if the net bulk matter count exceeds a computable integer, which rules out the case with three bulk families alone."
+why = "This is the leading way to break a unified group without big scalar multiplets. The result says when it chooses our world by itself."
+first = "Sum the standard one-loop Fourier series for each bulk field, sample all inequivalent boundary conditions, and minimise over the two Wilson-line phases."
+kill = "The Standard Model phase is the global minimum with exactly three bulk families and gauge fields only."
+closest = "Haba, Hosotani and Kawamura classified boundary conditions for such SU(N) models around 2003-04. The claimed integer threshold is unsearched."
+descendant = false
+helps = ["T02", "T08", "T14"]
+scores = [2, 4, 4, 4, 2, 2, 3, 2]
+scorer_notes = ["Standard one-loop orbifold sum; Haba-Hosotani-Kawamura type papers already mapped SU(5) vacua against bulk matter, leaving only the threshold count."]
+
+[[idea]]
+id = "T07-55"
+title = "Causality limits how much gravity can blur unification"
+claim = "With graviton exchange included and the graviton pole handled by smeared dispersion relations, the operator that lets a 24 split the SU(5) gauge couplings has a coefficient no larger than order one in Planck units times a logarithm, unless new states lie below the unification scale."
+why = "MOONSHOT. It would turn 'gravity might shift the couplings' into a hard limit, and decide if minimal SU(5) can be rescued that way."
+first = "First lemma: compute the tree-level amplitude of two gauge bosons and two 24 scalars with the operator and graviton exchange, and find the sign of its contact term."
+kill = "The amplitude gives no sign constraint on the operator at any order, or a causal completion with a parametrically larger coefficient."
+closest = "Caron-Huot and Li (arXiv:2408.06440) bound matter content with gravity. Bounds on scalar-photon couplings exist. Use on GUT kinetic operators is unsearched."
+descendant = false
+helps = ["T01", "T02", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Good target, but dimension-five operator enters squared and with graviton exchange, so a clean sharp bound is uncertain."]
+
+[[idea]]
+id = "T07-57"
+title = "Is SO(10) the only two-scalar unified theory that passes three basic tests?"
+claim = "Among SU(5), SU(6) and SO(10) with three chiral families and exactly two scalar multiplets of dimension up to 126, only SO(10) models pass three tests at one point in coupling space: ours is the deepest tree-level vacuum, the measured couplings unify with the heavy masses that potential gives, and the proton limit holds."
+why = "MOONSHOT. A short surviving list would make 'which unified theory?' a finite question. Neutrino and fermion masses are left out at this stage."
+first = "First lemma: list two-scalar sets for SU(5) and SU(6) that can reach the Standard Model group at a global tree-level minimum, starting with 24+5 and 75+5. Then compute heavy masses and run the couplings."
+kill = "One SU(5) or SU(6) model passing all three tests, or no SO(10) model passing them. The search must first recover the known failure of SU(5) with 24+5."
+closest = "Reviews list chains and minimal models one group at a time. A joint filter using global vacua and self-consistent thresholds across groups is unsearched."
+descendant = false
+helps = ["T04", "T08", "T17", "T18"]
+scores = [3, 2, 3, 3, 3, 3, 4, 3]
+scorer_notes = ["Probably false: SU(5) with 24+45 has light states that can unify. Global vacuum plus threshold filter across groups is heavy work."]
+
+[[idea]]
+id = "T07-58"
+title = "Three equal groups instead of one: can trinification do the whole job?"
+claim = "The Z3-symmetric SU(3)^3 model with two scalar 27s, whose gauge bosons don't cause proton decay, fits the three couplings and all charged fermion mass ratios, and still predicts scalar-driven nucleon decay faster than 10^36 years."
+why = "If a product group with a swap symmetry fits as well as a simple group, coupling unification says less about a single force than is claimed."
+first = "Fit masses with the two Yukawa matrices, run couplings with split 27 thresholds, and minimise the scalar decay rate over allowed scalar masses and mixings."
+kill = "A fit with nucleon lifetime above 10^36 years in every channel, or no fit to masses and couplings at all."
+closest = "arXiv:2305.16398 studies trinification from E6. Two-27 trinification models go back to the 1980s and 2000s. The lifetime ceiling is unsearched."
+descendant = false
+helps = ["T08", "T16", "T17"]
+scores = [2, 2, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["Large fit with many scalar thresholds; lifetime ceiling depends on tuned scalar masses, so one good fit probably breaks it."]
+
+[[idea]]
+id = "T07-59"
+title = "Loop-only scalar masses in E6 give a nearly parameter-free spectrum"
+claim = "In E6 broken by one adjoint, the 45 scalars of SO(10) left massless at tree level gain positive one-loop gauge masses of 20% to 30% of the heavy gauge boson mass for unified couplings between 1/40 and 1/25. The ratio depends on nothing else at this order except matter Yukawa couplings."
+why = "Unified models usually drown in free heavy masses. This one would fix some of them, so its coupling prediction could truly fail."
+first = "Expand the one-loop gauge potential to second order around the SO(10)xU(1) direction, check it in two gauges, and add the two-point corrections."
+kill = "A negative squared mass, or a ratio that leaves the stated range when momentum-dependent one-loop corrections are included."
+closest = "The same mechanism for SO(10)'s light scalars is in arXiv:1611.01021. The E6 adjoint case is unsearched; a quick drafting calculation gave 22% to 28%."
+descendant = false
+helps = ["T08", "T17"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["E6 adjoint lacks an independent quartic, so masses are truly loop-made. Definite calculation, close to the 1611.01021 method."]
+
+[[idea]]
+id = "T07-60"
+title = "Which Pati-Salam models can't decay the proton at all?"
+claim = "A renormalisable Pati-Salam model with the usual fermions conserves baryon number to all orders in perturbation theory exactly when its scalar set avoids a short explicit list of multiplet combinations, and the set (4,1,2)+(1,2,2)+(15,1,1) avoids it."
+why = "It separates quark-lepton unification from proton decay. Then only gravity or a larger group could make protons decay in the safe models."
+first = "Find the global U(1) charges of each scalar set by integer linear algebra on all gauge-invariant couplings, then combine with B-L after breaking."
+kill = "A one- or two-loop diagram giving nucleon decay in a set predicted safe, or a set on the list with an unbroken baryon number."
+closest = "It's folklore that minimal Pati-Salam keeps the proton stable. A complete list by scalar content is unsearched."
+descendant = false
+helps = ["T08", "T12", "T16", "T17"]
+scores = [2, 4, 4, 4, 2, 2, 3, 3]
+scorer_notes = ["Integer charge algebra settles most of it; stable minimal Pati-Salam is folklore, so only the full list is new."]

@@ -64,7 +64,7 @@ def pages():
     n = len(IDEAS)
     o = [NOTE + f"# {n:,} directions, ranked\n",
          "What should we try next if the goal is to help unify physics? A panel of AI agents, one for each field, debated how to score ideas, proposed 1,100, argued over which to cut and scored the rest.\n",
-         f"> [!NOTE]\n> **The scores are AI judgement calls, not measurements.** Treat totals within 4 points as equal. Most novelty scores are guesses until someone searches the literature, and no physicist has reviewed the list.\n",
+         f"> [!NOTE]\n> **The scores are AI judgement calls, not measurements.** When three agents scored the same idea, their totals typically differed by 8 points, so small gaps mean nothing. Only 120 ideas had a proper literature search, and no physicist has reviewed the list.\n",
          f"[How the debate went]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score]({HOME}/README.md#add-an-idea-or-challenge-a-score)\n"]
     late = [i for i in RANK if "spotted_in" in i]
     if late or INBOX:
@@ -95,6 +95,7 @@ def pages():
                   f'- **Claim to test:** {i["claim"]}', f'- **Why it matters:** {i["why"]}', f'- **First step:** {i["first"]}', f'- **What would kill it:** {i["kill"]}', f'- **Closest work:** {i["closest"]}',
                   "- **Scores:** " + ", ".join(f'{c["name"].lower()} {x}' for c, x in zip(CRIT, i["scores"]))]
             if i.get("settled"): o.append("- **Capped at 40:** a scorer or a later search judged this already settled.")
+            if "doubt" in i: o.append(f'- **One scorer thinks this is already settled:** {i["doubt"]}')
             if "spotted_in" in i: o.append(f'- **Spotted in:** {i["spotted_in"]}. {i["spark"]}')
             for old, c in i["history"]: o.append(f'- **Score challenged on {c["date"]} by {c["by"]}:** {total({**i, "scores": old})} became {total({**i, "scores": c["scores"]})}. {c["why"]}')
             if "prior_check" in i: o.append(f'- **Search for earlier work:** {i["prior_check"]}')

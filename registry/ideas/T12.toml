@@ -1,0 +1,642 @@
+# T12 Horizon thermodynamics and black hole information. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T12-01"
+title = "Two opposite processes force black hole entropy to grow exactly like area"
+claim = "If horizon entropy in Einstein gravity is a function f(A) alone, the generalised second law rules out every pure power law f = cA^p with p not equal to 1. Reversible merging of two static holes needs f(A1+A2) >= f(A1)+f(A2), which kills p < 1. Hawking emission caps the slope f'(A), which kills p > 1."
+why = "Would remove a whole published family of 'generalised' horizon entropies using only the second law, and shows why gravity's entropy law is rigid."
+first = "Use the exact Bach-Weyl two-hole solution. As the gap closes, each area tends to 16 pi m_i(m1+m2), so the areas add up exactly. Then insert Page's emission entropy to bound f'."
+kill = "An error in the area sum, unavoidable irreversibility in slow merging that does not vanish as speed goes to zero, or a p not equal to 1 passing both tests at every size."
+closest = "Bekenstein 1973 argued for area by merging; Costa and Perry on two-hole thermodynamics; 'Killing Horizons: Entropy Super-Additivity' (1806.11134). The two-sided theorem was not found in one search."
+descendant = false
+helps = ["T17", "T13", "T18", "T04"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Bach-Weyl area sum checks out; superadditivity plus emission cap is a short proof. Related 2209.11683, 1806.11134; no two-sided theorem found.", "Both halves pass a quick check: strut merger is area-additive, emission caps slope. Loophole: non-additive total entropy. Closest: super-additivity 1806.11134; Barrow second-law study 2005.08258 is cosmological only.", "Area sum in the strut limit is right and slope bound kills p>1. Literature (2005.08258, 2205.04138) only tests cosmological second law. Lossless slow merger is the uncertain step; mostly sharpens Bekenstein's old argument."]
+
+[[idea]]
+id = "T12-02"
+title = "Do charged black holes still merge reversibly?"
+claim = "Two static black holes with the same charge-to-mass ratio, below extremality, can be brought together slowly with zero area increase in the contact limit. With different ratios, the area increase has a strictly positive minimum fixed by the mismatch in electric potential."
+why = "Tells us which conserved charges cost entropy to combine. That is needed before the second law can limit entropy formulas in theories with several forces."
+first = "Generate the equal-ratio pair from the Bach-Weyl solution with a Harrison transformation and take the zero-gap area sum. Then use the known unequal double Reissner-Nordstrom solution."
+kill = "A non-zero area gap in the equal-ratio family, or an unequal pair whose areas add exactly at contact."
+closest = "Exact double Reissner-Nordstrom solutions by Alekseev and Belinski and by Manko. The reversibility question is unsearched."
+descendant = false
+helps = ["T06", "T17"]
+scores = [2, 4, 4, 4, 3, 2, 2, 1]
+scorer_notes = ["Exact solutions exist; Krtous-Zelnikov 1909.13467 has charged-pair thermodynamics. Neutral rods already sum exactly at contact, so equal-ratio half likely easy."]
+
+[[idea]]
+id = "T12-03"
+title = "Exactly how wrong must Hawking's pair state be to save information?"
+claim = "If each emission step makes one pair of qubits, horizon radiation entropy can fall in that step only if the pair's overlap with Hawking's maximally entangled state is below 0.8107, the root of h(F)+(1-F)log2(3) = 1. The number is sharp: an explicit unitary model falls at any lower overlap."
+why = "Replaces 'order-one corrections are needed' with the exact price of unitarity, a test any proposed resolution must pass."
+first = "Use strong subadditivity to reduce to S(pair) > S(inner member), then show by twirling that Werner states are optimal. Build the matching unitary model on 10 to 14 qubits."
+kill = "A state with overlap above 0.8107 whose entropy falls, or a proof that no unitary model reaches the threshold."
+closest = "Mathur 2009 (0909.1038) and its generalisation (1305.4280) give bounds for small corrections. An exact fidelity threshold was not found in one search."
+descendant = false
+helps = ["T11", "T17", "T03"]
+scores = [2, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Convexity of coherent information plus twirling proves it quickly; 0.8107 is the known Werner hashing threshold, new only in this use.", "Root 0.81071 confirmed; strong subadditivity plus twirling proves it in a page. It is the Werner hashing threshold reused. Closest 1908.09669, 1312.2176 and 1305.4280 give bounds, no fidelity threshold.", "Threshold is the known hashing number (Werner fidelity 0.8107); strong subadditivity plus twirling proves it. Applies only to Mathur's pair model. Closest 0909.1038, 1305.4280; threshold not seen there."]
+
+[[idea]]
+id = "T12-04"
+title = "The least energy a unitary black hole must show an infalling observer"
+claim = "For a thermal pair of Hawking modes, keep the outside mode exactly thermal but require that the pair no longer raises the radiation entropy. The least extra energy in infalling modes is then attained by a Gaussian state and is at least a fixed number times the Hawking temperature per mode."
+why = "Puts a floor under firewall-type disturbances for any theory that keeps quantum theory unitary and the outside radiation unchanged."
+first = "Write the two-mode covariance matrix with one marginal fixed. Minimise the Unruh-mode energy subject to S(bc) >= S(c), then test non-Gaussian states numerically in a truncated Fock space."
+kill = "The minimum energy is zero for some frequency range, or a non-Gaussian state beats the Gaussian optimum."
+closest = "Braunstein, Pirandola and Zyczkowski on energetic curtains; Almheiri, Marolf, Polchinski and Sully 2012. This constrained optimum is unsearched."
+descendant = false
+helps = ["T11", "T03", "T05"]
+scores = [2, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Small constrained Gaussian problem, quickly decided. The per-mode floor probably vanishes at high frequency, where thermal occupation is exponentially small."]
+
+[[idea]]
+id = "T12-05"
+title = "A speed limit on shrinking a black hole without waste"
+claim = "Reducing a horizon's entropy by dS in time t, through c independent massless one-dimensional channels at temperature T, wastes entropy of at least 3 dS^2/(pi c T t). The bound follows from the strengthened two-dimensional quantum null energy condition and is reached by a steady thermal flow."
+why = "Adds a finite-time law to the generalised second law. The particle content of nature enters directly, as the number of channels."
+first = "Integrate 2 pi T_vv >= S'' + (6/c) S'^2 along the horizon with the boost weighting, then check the constant with Gaussian states of a chiral boson."
+kill = "A state of a chiral free field that wastes less entropy than the bound, or an end-point term that spoils the integration."
+closest = "The strengthened two-dimensional null energy condition is due to Wall and others; Wall proved the generalised second law. The finite-time version is unsearched."
+descendant = false
+helps = ["T11", "T10", "T18"]
+scores = [2, 4, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["2610.03576 already derives sharp energy bounds for entropy excursions of fixed duration in 2D CFT; the finite-time horizon reading is a small step."]
+
+[[idea]]
+id = "T12-06"
+title = "Two papers disagree on how a fast-spinning black hole dies: settle it"
+claim = "For neutral near-extremal Kerr holes, quantum fluctuations of the throat change the total photon plus graviton luminosity by a fraction that falls as a power of 1/entropy. They never slow evaporation by 10% once the entropy exceeds 1,000, because superradiant modes carry the power."
+why = "Decides whether quantum gravity effects in the throat matter for uncharged spinning holes at all, or only for charged ones."
+first = "Compute extremal Kerr emission for spins 1 and 2 from the Teukolsky equation. Insert the published Schwarzian rate formulas channel by channel and compare totals."
+kill = "A channel sum in which corrected and uncorrected total power differ by more than 10% at an entropy above 1,000."
+closest = "arXiv:2601.06720 suggests slower late evaporation; arXiv:2512.18895 argues superradiant modes dominate and the rate is semiclassical. No resolution found."
+descendant = false
+helps = ["T15", "T14"]
+scores = [3, 4, 4, 4, 2, 4, 4, 2]
+scorer_notes = ["Real disagreement: 2512.18895 argues semiclassical superradiance dominates, 2601.06720 the opposite. Teukolsky channel sum decides; the claim itself follows the former."]
+
+[[idea]]
+id = "T12-07"
+title = "Which unified theory would leave a tiny black hole spinning?"
+claim = "A hot black hole radiating all the massless fields of SO(10) with 10, 45 and 126 Higgs fields tends to a non-zero final spin, while one radiating minimal SU(5) content spins down to zero."
+why = "A thought-experiment fingerprint: the number of Higgs scalars in a unified theory decides the fate of every black hole hotter than the unification scale."
+first = "Compute the mass and spin loss functions for spins 0, 1/2, 1 and 2 near zero spin with the Teukolsky equation. Weight them by the field counts and find the sign of d ln(a/M)/d ln M."
+kill = "The SO(10) sum still drives the spin to zero, or the SU(5) sum does not, once the computed loss functions are converged to 1%."
+closest = "Taylor, Chambers and Hiscock (gr-qc/9801044) find 32 scalars are needed beside one graviton, one photon and three spin-1/2 fields. Unified contents are unsearched."
+descendant = false
+helps = ["T07", "T14", "T08"]
+scores = [1, 5, 5, 3, 3, 2, 3, 2]
+scorer_notes = ["Sharp sign of a finite sum; rough counting puts SO(10) near the threshold. Taylor-Chambers-Hiscock method, GUT content only a thought experiment."]
+
+[[idea]]
+id = "T12-08"
+title = "A universal window for the Page time, whatever particles exist"
+claim = "For any mixture of free massless particles with spins 0, 1/2, 1, 3/2 and 2, the entropy radiated by a Schwarzschild hole divided by the entropy it loses lies between the lowest and highest single-spin values. The Page time therefore lies in a fixed narrow window of the lifetime."
+why = "Shows that no unified particle content can shift the information timetable of a neutral hole much. A small but certain result."
+first = "Prove it as a weighted-average inequality. Then compute the five single-spin ratios with greybody factors and rigorous error bounds."
+kill = "A single-spin ratio at or below 1, or a mixture outside the window (possible only if the weighted-average step fails)."
+closest = "Page 1983 and 2013 computed the photon and graviton case, about 1.48. The all-content window is unsearched."
+descendant = false
+helps = ["T18", "T03", "T14"]
+scores = [1, 4, 2, 4, 2, 2, 1, 2]
+scorer_notes = ["Mediant inequality makes the window trivially true; only the five Page ratios need computing, and Page did the main cases."]
+
+[[idea]]
+id = "T12-09"
+title = "Can a dying black hole emit more entropy than it ever had?"
+claim = "A hole starting close to maximal spin and radiating only photons and gravitons first grows in horizon entropy. At its Page time the radiation already holds more entropy than the hole's starting Bekenstein-Hawking entropy."
+why = "Shows the usual Page curve picture, a steadily falling ceiling, fails for the spinning holes nature makes. Any information argument must use the right ceiling."
+first = "Integrate Page's spin-down equations from a/M = 0.999 with computed Teukolsky rates, adding emitted entropy mode by mode until it meets the horizon entropy."
+kill = "The entropies cross at a value below the initial horizon entropy for every starting spin."
+closest = "Page 1976 on rotating holes; Nian on Kerr evaporation and the Page curve. The specific inequality is unsearched."
+descendant = false
+helps = ["T03", "T15", "T18"]
+scores = [2, 4, 5, 3, 3, 3, 4, 2]
+scorer_notes = ["Decisive spin-down integration; rough estimate says crossing falls below initial entropy, so likely a clean refutation."]
+
+[[idea]]
+id = "T12-10"
+title = "A memory-burdened black hole must be an almost perfect mirror"
+claim = "If memory burden cuts thermal emission by a factor of S^-k while the hole keeps its temperature, the generalised second law forces absorption at the same frequencies to fall by the same factor. Models that suppress emission but keep normal accretion allow a cyclic engine that lowers total entropy."
+why = "Turns a popular idea about quantum black holes into something the second law can check, and changes predictions for light primordial holes as dark matter."
+first = "Place the hole in a box of radiation just above and just below its temperature. Compute entropy change per cycle with separate emission and absorption factors."
+kill = "A consistent out-of-equilibrium emission law with suppressed emission, normal absorption and non-negative entropy change in every cycle."
+closest = "Dvali and collaborators proposed memory burden; Ong (2610.18997) classifies mechanisms. Detailed-balance consequences are unsearched."
+descendant = false
+helps = ["T13", "T14", "T17"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Kirchhoff-type argument is sound and no detailed-balance memory-burden paper was found. Out-of-equilibrium emission laws offer an easy rescue."]
+
+[[idea]]
+id = "T12-11"
+title = "An analogue 'Page curve' that needs no horizon"
+claim = "The rise and fall of entanglement reported for an XY spin chain with a built-in horizon also appears, with the same height to within 10%, when the position-dependent couplings are replaced by uniform couplings of the same total length."
+why = "An impostor test. If a horizon-free chain passes, that curve says nothing about black hole information."
+first = "Rebuild the chain with free-fermion correlation matrices, reproduce the published entropy curve, then rerun with uniform and with random smooth couplings."
+kill = "The uniform chain shows no turnover, or its peak differs by more than 10% while the horizon chain matches the paper."
+closest = "arXiv:2602.07043 reports Page-curve-like behaviour in an XY chain. A horizon-free control was not seen in the abstract; the full text must be opened."
+descendant = false
+helps = ["T18", "T10", "T03"]
+scores = [1, 5, 5, 4, 3, 2, 3, 2]
+scorer_notes = ["Quick free-fermion control on 2602.07043's ten-site chain; uniform run not seen in search. Narrow debunk."]
+
+[[idea]]
+id = "T12-12"
+title = "What a Page curve cannot tell you: a recovery test that free particles fail"
+claim = "A quadratic fermion system emitting into a lead can match the Page curve of a random unitary model to 5%, yet after the Page time a dropped-in qubit cannot be recovered from a few extra emitted modes. Recovery error stays above a fixed constant however many modes the hole had."
+why = "Separates two things often treated as one: entropy that returns to zero, and information that comes back quickly."
+first = "Compute coherent information between a reference qubit and the radiation with Gaussian methods for 20 to 200 modes. Compare with random-circuit results."
+kill = "A free model whose recovery error falls to zero with system size using a fixed number of late modes."
+closest = "Hayden and Preskill 2007; Kehrein's solvable free-fermion Page curve model. The joint no-go is unsearched."
+descendant = false
+helps = ["T10", "T11", "T03", "T18"]
+scores = [2, 4, 3, 3, 2, 2, 2, 2]
+scorer_notes = ["Gaussian dynamics not scrambling is widely expected; numerics easy, little surprise, and only one class of free models tested."]
+
+[[idea]]
+id = "T12-13"
+title = "How small an error would fake Hawking entanglement in a sonic black hole?"
+claim = "The published entanglement signal in the rubidium sonic black hole disappears if the assumed zero-temperature static structure factor is wrong by less than 15% at the relevant momenta, so a classical noisy phonon state fits the same density correlations."
+why = "Decides whether the best laboratory evidence for quantum Hawking pairs rests on the data or on an assumed calibration."
+first = "Digitise the published correlation spectra and refit the pair-correlation inequality while scaling the structure factor. Find the smallest change that gives a positive classical distribution."
+kill = "No scaling below 15% removes the violation, once published error bars are included."
+closest = "Steinhauer (1510.00621) and follow-up comments on that analysis. This exact threshold is unsearched."
+descendant = false
+helps = ["T18", "T10", "T16"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Leonhardt and others already questioned this analysis; digitised data and error bars make the 15% threshold soft."]
+
+[[idea]]
+id = "T12-14"
+title = "Sound horizons have a temperature but no first law"
+claim = "For steady one-dimensional flows through a sonic horizon, there is no universal function S of horizon data with dE = T dS for every barotropic fluid. Equations of state exist whose heat form fails the integrability condition."
+why = "Separates what any horizon does, which is radiate, from what only gravity does, which is to have entropy. This limits what analogue experiments can teach."
+first = "Take a two-parameter family of transonic flows. Write energy flux and Hawking temperature in terms of horizon data and test whether dE/T is closed."
+kill = "An integrating factor that works for all barotropic fluids tried, giving a universal acoustic entropy."
+closest = "Visser's 'Hawking radiation without black hole entropy' makes the conceptual point. The universal integrability no-go is unsearched."
+descendant = false
+helps = ["T10", "T18", "T17"]
+scores = [2, 4, 3, 5, 2, 2, 3, 1]
+scorer_notes = ["Two-parameter flows always admit an integrating factor, so universality carries the claim; Visser already made the main point."]
+
+[[idea]]
+id = "T12-16"
+title = "A microstate count that an inconsistent theory also passes"
+claim = "The wormhole count of black hole microstates built from dust shells gives exp(A/4G) at leading order even when the matter has an uncancelled gauge anomaly. The first place the inconsistency can appear is the one-loop factor."
+why = "Tests whether this celebrated derivation of black hole entropy can tell a real unified theory from an impossible one."
+first = "Rewrite the leading-order Gram matrix moments with their stated inputs and list what they depend on. Then add the anomalous phase of charged chiral fields on the wormhole background."
+kill = "The anomaly changes the leading moments, for example by making the overlaps undefined or by giving the Gram matrix a negative eigenvalue at leading order."
+closest = "Balasubramanian, Lawrence, Magan and Sasieta (2212.08623) and 2401.08775 claim independence from matter content. The anomaly test is unsearched."
+descendant = false
+helps = ["T17", "T02", "T03", "T08"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Leading count is already advertised as matter-independent, so the claim nearly follows; defining the anomalous overlap consistently is the hard step."]
+
+[[idea]]
+id = "T12-17"
+title = "Only extended supersymmetry can make quantum entropy corrections charge-blind"
+claim = "In four-dimensional gravity with at most one massless gravitino and any number of minimally coupled spin 0, 1/2 and 1 fields, the logarithmic correction to Kerr-Newman entropy must depend on the charge-to-mass ratio. The needed cancellation of the c-type anomaly coefficient has no solution."
+why = "Links the particle content of a unified theory to whether its black hole entropy can be a pure topological number, as string counting gives in special cases."
+first = "Collect published heat-kernel coefficients on Einstein-Maxwell backgrounds and solve the integer linear equation c = 0 in exact fractions."
+kill = "A non-negative integer field content with zero or one gravitino and c = 0."
+closest = "Charles and Larsen found c vanishes with two or more supersymmetries. Logarithms in JHEP 03 (2026) 151. The N <= 1 no-go is unsearched."
+descendant = false
+helps = ["T02", "T07", "T04"]
+scores = [2, 5, 4, 5, 1, 2, 2, 2]
+scorer_notes = ["Karan-Panda 2012.12227 Table 4 gives c=0 for matter-coupled non-minimal N=1; purely minimal version is one-line arithmetic."]
+settled = true
+
+[[idea]]
+id = "T12-18"
+title = "Can a unified theory's own particles generate all of gravity?"
+claim = "In one-loop induced gravity with finite vacuum energy and finite Newton constant, bosonic and fermionic states must balance. With three generations and no extra fermions, no SO(10) or E6 Higgs sector that breaks the group can satisfy the balance; SU(5) can, but only with a short explicit list of scalars."
+why = "Tests Sakharov's idea that gravity is a by-product of matter on real unified theories, by exact counting."
+first = "Count states: SO(10) has 96 fermionic and 90 gauge states, leaving only 6 scalars; E6 has 162 and 156. List scalar contents and add the curvature sum rule with free couplings."
+kill = "A symmetry-breaking SO(10) or E6 scalar sector with exactly the allowed number of states."
+closest = "Sakharov 1967; Frolov and Fursaev on induced gravity and black hole entropy. Application to unified groups is unsearched."
+descendant = false
+helps = ["T07", "T17", "T04"]
+scores = [2, 5, 3, 5, 3, 2, 2, 1]
+scorer_notes = ["Six scalars obviously cannot break SO(10), so true by counting; ignores ghosts, gravitons and extra singlets, so weak on nature."]
+
+[[idea]]
+id = "T12-19"
+title = "Does slow merging clash with quantum corrections to black hole entropy?"
+claim = "A correction +c ln(A) to entropy, with c > 0, would lower total entropy when two holes merge reversibly. The Hawking radiation emitted during any merger slow enough to be reversible always more than repays this, for every c generated by known particles."
+why = "Checks that the second law survives the first quantum correction, and could turn into a sign constraint on particle content if it fails."
+first = "Use the exact two-hole solution to find excess area against merger time. Add Hawking emission entropy over that time, minimise the total and compare with c ln(A1 A2/A)."
+kill = "A merger time at which total entropy falls by more than one unit for the photon plus graviton value of c."
+closest = "Sen 2012 (1205.0971) for the logarithms; Bekenstein on slow processes. The combination is unsearched."
+descendant = false
+helps = ["T02", "T04", "T17"]
+scores = [2, 4, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Likely true by parametric counting: slow mergers radiate vastly more entropy than a logarithm; the exact solutions for uncharged holes are strained."]
+
+[[idea]]
+id = "T12-20"
+title = "Soft gravitons are too few to carry a black hole's information"
+claim = "The total von Neumann entropy of gravitons with wavelength longer than ten times the hole, emitted as memory of a neutral Schwarzschild evaporation, grows at most like a power of ln S. It can't purify Hawking radiation, whose entropy is of order S."
+why = "Tests a specific proposal that low-energy gravitons restore unitarity, using only standard gravity."
+first = "Apply Weinberg's soft factor to a random sequence of S emissions at energy 1/M. Integrate soft quanta down to one over the lifetime and bound their entropy by the thermal maximum at that number and bandwidth."
+kill = "The count grows as a positive power of S, or correlated emission adds coherently enough to reach order S."
+closest = "Strominger's 2017 proposal on black hole information; Mirbabayi and Porrati, Bousso and Porrati on soft hair. This count is unsearched."
+descendant = false
+helps = ["T01", "T03", "T11"]
+scores = [2, 5, 4, 4, 1, 3, 3, 2]
+scorer_notes = ["Already published: Gomez and Zell 1707.08580 Eq. (21) give soft-mode entropy at most ln N after N Hawking quanta, so cannot purify."]
+settled = true
+
+[[idea]]
+id = "T12-21"
+title = "Hot early universe versus gravity's invisible coupling"
+claim = "The four-dimensional Gauss-Bonnet term changes no equation of motion but shifts black hole entropy by a constant. If the universe was ever at 10^15 GeV, thermal nucleation of small black holes limits that positive shift to below about 10^7, because each added unit multiplies the rate by e."
+why = "Bounds a coupling that no classical test can see and that unified theories generate, using the hot early universe."
+first = "Take the Gross-Perry-Yaffe flat-space nucleation rate, multiply by exp(entropy shift), integrate over the radiation era and demand less than one hole per Hubble volume."
+kill = "The boundary or horizon prescription makes the shift cancel between the hole and the thermal background, leaving the rate unchanged."
+closest = "Liska and Kubiznak (2611.12698) on its role in the Hawking-Page transition; bounds from GW150914 (2201.08700). The nucleation bound is unsearched."
+descendant = false
+helps = ["T14", "T02", "T07"]
+scores = [3, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Parikh 0909.3307 already gives Gauss-Bonnet enhanced nucleation, thermal case included; numerical bound new but assumes high reheating and horizon prescription."]
+
+[[idea]]
+id = "T12-22"
+title = "When quantum focusing fails, does the second law fail with it?"
+claim = "The explicit two-dimensional counterexamples to the original quantum focusing conjecture still satisfy both the generalised second law on every causal horizon and the integrated quantum Bousso bound. No state in that family breaks either."
+why = "Tells us which quantum-gravity entropy principle is fundamental and which is an over-strong guess."
+first = "Reconstruct the dilaton gravity counterexamples, compute generalised entropy along all null rays, and scan the family's parameters for a decrease in the integrated versions."
+kill = "One member of the family with a decrease of generalised entropy on a causal horizon or a broken integrated bound."
+closest = "arXiv:2510.13961 gives the counterexamples and supports restricted focusing. Whether it also checks these two laws must be read first."
+descendant = false
+helps = ["T03", "T06", "T17"]
+scores = [2, 4, 4, 3, 2, 3, 3, 2]
+scorer_notes = ["2510.13961 proves restricted focusing in the same JT models, which with Wall's argument probably already implies both laws."]
+
+[[idea]]
+id = "T12-23"
+title = "Does quantum focusing know the length of a string?"
+claim = "In heterotic string gravity above four dimensions, the shortest averaging length that stops the Gauss-Bonnet term from violating quantum focusing is at most the string length times a pure number below 10, with no dependence on the string coupling."
+why = "Would show that an entropy principle in low-energy gravity predicts where strings must take over."
+first = "Insert the known heterotic Gauss-Bonnet coefficient into the published smeared-focusing condition and evaluate the minimum length for free fields in five to ten dimensions."
+kill = "The minimum length scales with the coupling or the Planck length instead of the string length, or it diverges."
+closest = "Fu, Koeller and Marolf on violations in five or more dimensions; 2405.01296 derives a cutoff by smearing. The string comparison is unsearched."
+descendant = false
+helps = ["T02", "T01", "T17"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Plugging heterotic coefficient into 2405.01296 is quick; scaling with string length nearly follows by dimensions, leaving only the number."]
+
+[[idea]]
+id = "T12-24"
+title = "Is the second law blind to the sign that causality fixes?"
+claim = "In gravity with a scalar whose action has an added term alpha(d phi)^4, a rolling background gives waves and gravity different horizons. An engine using the two temperatures never beats the entropy added by the rolling field falling in, for either sign of alpha, throughout the low-energy regime."
+why = "Would show that thermodynamics and causality are independent filters on quantum corrections, so neither can replace the other."
+first = "Solve the steady rolling scalar on Schwarzschild at first order in alpha. Find the sound horizon temperature, maximum engine power and background infall entropy rate, then take the ratio."
+kill = "The ratio exceeds 1 for negative alpha but not for positive alpha inside the regime of validity, giving a second-law proof of positivity."
+closest = "Dubovsky and Sibiryakov 2006; Hollands, Kovacs and Reall on the second law in effective theory. The sign comparison is unsearched."
+descendant = false
+helps = ["T01", "T17", "T13"]
+scores = [3, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Engine power is hbar-suppressed against classical infall, so the claim looks nearly automatic; the sign comparison is new but the bound is weak."]
+
+[[idea]]
+id = "T12-25"
+title = "Does the second law force everything to share one speed of light?"
+claim = "In any theory where two interacting particle species have different top speeds and a stationary black hole exists with finite energy, there is a cycle that lowers total entropy, even after the preferred-frame field reacts. So horizon thermodynamics alone requires a common limiting speed."
+why = "Would explain why light, matter and gravity share one speed, a precondition for any unification, without assuming Lorentz symmetry."
+first = "First lemma, one day: in Einstein-aether theory at small coupling, compute first-order backreaction of a two-temperature engine and test whether it stays positive over a cycle."
+kill = "The preferred-frame field absorbs energy at a rate that cancels the engine's gain at first order for general couplings."
+closest = "Dubovsky and Sibiryakov 2006; Jacobson and Wall on Lorentz symmetry and black hole thermodynamics; later work on dynamical obstructions to such engines."
+descendant = false
+helps = ["T10", "T16", "T17", "T20"]
+scores = [4, 1, 2, 2, 2, 4, 3, 2]
+scorer_notes = ["Follows Dubovsky-Sibiryakov, Eling et al and Benkel et al; all-theories claim out of reach, universal-horizon entropy lets it be rescued."]
+
+[[idea]]
+id = "T12-26"
+title = "Can thermodynamics derive Maxwell's equations as well as Einstein's?"
+claim = "Applying heat balance dQ = T dS to every local horizon in five dimensions, with area entropy and a circular extra dimension, gives gravity, Maxwell and scalar equations with fixed relative strengths. Doing it in four dimensions with an added electric work term leaves the electromagnetic Lagrangian undetermined."
+why = "Tests whether the thermodynamic route to gravity can also fix a gauge force, or whether that only happens if the force is geometry."
+first = "Reduce the five-dimensional local heat balance on a circle symbolically. Separately, repeat the four-dimensional version for a general nonlinear Lagrangian L(F^2)."
+kill = "The four-dimensional heat balance alone forces L to be linear in F^2, or the five-dimensional version misses one of the reduced equations."
+closest = "Jacobson 1995; thermodynamic derivations in Kaluza-Klein settings may exist and need searching. The contrast claimed here is unsearched."
+descendant = false
+helps = ["T17", "T07", "T20"]
+scores = [2, 4, 3, 4, 2, 2, 2, 2]
+scorer_notes = ["Largely follows from Jacobson plus standard circle reduction; the four-dimensional half is expected since any conserved stress tensor passes."]
+
+[[idea]]
+id = "T12-27"
+title = "The Higgs field may break the derivation of gravity from entanglement"
+claim = "For a ball of vacuum disturbed by a Higgs-like free scalar in a coherent state, the entanglement term of order mass^2 phi^2 R^4 ln(R) can't be absorbed into any position-dependent cosmological constant that is the same for all ball sizes. The entanglement-equilibrium derivation of Einstein's equation then fails for such matter."
+why = "A clean test of whether real particle content, not idealised conformal matter, is compatible with gravity emerging from entanglement."
+first = "Compute the first-order entropy change of small balls for a massive scalar from the known relevant-operator formula. Fit the leftover to a local scalar term at two radii."
+kill = "The logarithm cancels in the total generalised entropy after Newton's constant is renormalised."
+closest = "Jacobson 2015; Casini, Galante and Myers 2016 and Speranza 2016 on relevant operators. The Higgs-specific no-absorption lemma is unsearched."
+descendant = false
+helps = ["T03", "T08", "T17"]
+scores = [3, 4, 3, 3, 1, 3, 2, 2]
+scorer_notes = ["Speranza 1602.01380 section 5.1 already finds logarithmic terms need ball-size-dependent Lambda and flags coherent states as failing."]
+settled = true
+
+[[idea]]
+id = "T12-28"
+title = "Squash the ball: does entanglement equilibrium survive for ellipsoids?"
+claim = "If small ellipsoids, not only round balls, had to maximise entropy at fixed volume in a vacuum gravitational wave, their area change would contain a term linear in the Weyl tensor at the same order as the ball's Ricci term. No local matter entropy cancels it, so the principle can't hold for ellipsoids."
+why = "Our earlier result shows spheres miss the Weyl tensor. This asks whether adding shapes completes the story or breaks it."
+first = "Extend the repo's small-sphere area expansion to ellipsoids in Riemann normal coordinates at fixed volume, using the exact plane wave as a check."
+kill = "The Weyl term vanishes at that order for all ellipsoids, or the vacuum entanglement of the ellipsoid supplies exactly the opposite term."
+closest = "Our R08 (paper G01); Jacobson 2015 used balls only. The ellipsoid version is unsearched."
+descendant = true
+helps = ["T03", "T19", "T17"]
+scores = [2, 4, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Linear Weyl term is easy, but shape-dependent vacuum entanglement could be redefined to cancel it."]
+
+[[idea]]
+id = "T12-29"
+title = "Strange-entropy cosmologies are secretly one known class of gravity theories"
+claim = "Any cosmology built by applying heat balance to the apparent horizon with entropy S(A) has the same Friedmann equation as a quasi-topological-type gravity in which static black holes have exactly that S(A). So each such model also predicts a specific modified black hole."
+why = "Turns a loose family of dark energy models into real theories that can be tested, or killed, with black hole stability and merger rules."
+first = "Write 8 pi G rho/3 = h(H^2) from heat balance, giving h' = 4G S'(A) at A = 4 pi/H^2. Compute the Wald entropy of f = 1 - r^2 psi with h(psi) proportional to M/r^3 and compare."
+kill = "The two entropies differ for some S(A), or no covariant action in five or more dimensions gives the required h."
+closest = "Quasi-topological cosmology thermodynamics (1306.4510); Barrow cosmology (2102.06550, 2504.12205). The general identity was not found."
+descendant = false
+helps = ["T13", "T04", "T06"]
+scores = [2, 5, 4, 5, 2, 3, 2, 3]
+scorer_notes = ["Quick algebra gives S'(A)=h'/4G for black holes and cosmology alike, so the identity looks true. Closest 1306.4510; non-analytic S(A) may lack an action.", "Checked by hand: both sides give h'=4G S'(A), true. 2509.00137 already lists the Wald entropy for arbitrary h and Friedmann equation from the same function, so a corollary, though useful.", "Two-line identity: both routes give dS = 2 pi r h'(1/r^2) dr/G. Special case already in 1306.4510. General S(A) version is modest, and four-dimensional actions need extra structure."]
+
+[[idea]]
+id = "T12-31"
+title = "Does the second law fail when the observer's clock is very quantum?"
+claim = "In the crossed-product description of a horizon, generalised entropy with an observer whose energy spread is of order the temperature can decrease between two cuts, although it can't when the spread is large."
+why = "Settles a question left open by recent papers: is the second law exact in quantum gravity, or only true for nearly classical observers?"
+first = "Model a chiral free fermion on a half-line with a Gaussian clock state and discretise the modular flow. Compute the exact crossed-product entropy for nested cuts as the clock width varies."
+kill = "A proof that the trace inclusion makes entropy monotonic for every clock state, or a scan with no decrease beyond numerical error at any width."
+closest = "Faulkner and Speranza (2405.00847) say they can't determine whether the law holds beyond leading order; Kirklin studies related questions."
+descendant = false
+helps = ["T11", "T03", "T05"]
+scores = [3, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Kirklin 2412.01903 already proves a modified law to all orders with a free-energy correction, leaving only the unmodified version's failure."]
+
+[[idea]]
+id = "T12-32"
+title = "Can two observers disagree on whether entropy went up?"
+claim = "There is a finite-dimensional model with two quantum clocks and one gauge constraint in which the entropy change between the same two events is positive relative to one clock and negative relative to the other, with both clocks ideal enough to order the events with 99% certainty."
+why = "Tests whether the arrow of time from horizon entropy is a fact or depends on who is looking."
+first = "Take three small systems with a total-energy constraint, use perspective-neutral reduction to each clock, and search states with a random then gradient optimiser."
+kill = "A proof, or a saturated numerical bound, that both changes share a sign whenever the clocks order the events reliably."
+closest = "De Vuyst, Eccles, Hoehn and Kirklin (2412.15502) show gravitational entropy is observer-dependent. Opposite signs of change are unsearched."
+descendant = false
+helps = ["T11", "T05", "T03"]
+scores = [2, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Small optimisation; example very likely exists. De Vuyst et al. already show observer-dependent entropy, so only the sign flip is new."]
+
+[[idea]]
+id = "T12-33"
+title = "How many different black hole entropies always increase?"
+claim = "In vacuum gravity with four-derivative and six-derivative corrections, the second law at quadratic order leaves at least a one-parameter family of inequivalent dynamical entropies that agree for all stationary holes. The law doesn't select a unique entropy."
+why = "If the second law can't pick the entropy, microscopic theories must. That is a clear statement of what thermodynamics leaves undetermined."
+first = "Add boost-weight-zero terms quadratic in positive-weight quantities to the Hollands-Kovacs-Reall entropy and test, term by term, whether the increase survives to the same order."
+kill = "Every such addition is removable by field redefinition or breaks the increase at quadratic order."
+closest = "Hollands, Kovacs and Reall; Hollands, Wald and Zhang; Davies and Reall (2312.07659). The uniqueness count is unsearched."
+descendant = false
+helps = ["T01", "T06", "T17"]
+scores = [3, 3, 4, 5, 3, 3, 4, 2]
+scorer_notes = ["Sharp algebraic question with explicit counterexample output; known quadratic-order ambiguities suggest true, though field redefinitions are laborious to control."]
+
+[[idea]]
+id = "T12-34"
+title = "Magnetic black holes may lose their famous bright glow when cold"
+claim = "A magnetic hole of charge q shines through about q channels of charged fermions, but each quantum carries angular momentum near q/2. Below a temperature of order the gauge coupling squared over the radius, the rotational cost blocks single emission, so the order-q enhancement disappears before the throat turns fully quantum."
+why = "Corrects the expected lifetime of the magnetic relics that unified theories predict, and joins quantum throat physics to monopole physics."
+first = "Compute rotational energy J(J+1)/(2I) for a near-extremal magnetic hole, compare with temperature at J = (q-1)/2, then insert SU(2) rotor states into the emission rate."
+kill = "The outgoing field modes screen the recoil so that the one-particle matrix element between J = 0 and J = (q-1)/2 states costs no energy."
+closest = "Maldacena (JHEP 04 (2021) 079) for the enhancement; 2411.03447 for charged evaporation. The rotational block was not found in one search."
+descendant = false
+helps = ["T07", "T14", "T15", "T06"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Rotor gap scales as gauge coupling squared over radius, so estimate holds; search found related throat papers, not this block. Screening is the risk."]
+
+[[idea]]
+id = "T12-35"
+title = "A realistic island: the magnetic black hole in ordinary flat space"
+claim = "For a large magnetic hole with q massless charged fermion modes in flat four-dimensional gravity, those modes alone fix the Page time to relative accuracy 1/q. The entropy island sits outside the horizon at a depth set by two-dimensional formulas, with no reservoir and no graviton mass added by hand."
+why = "Gives the dispute over massive gravitons a concrete four-dimensional case where each side must say what an outside detector sees."
+first = "Extremise area plus two-dimensional entropy with c = q on the near-extremal magnetic background. Compare graviton and photon entropy flux with the fermion flux."
+kill = "Graviton or photon entropy flux exceeds a fraction 1/q of the fermion flux before the Page time, or no extremum exists."
+closest = "Island papers in two dimensions and Maldacena on magnetic holes; dispute in 2506.04311 and 2602.06543. This case needs a search."
+descendant = false
+helps = ["T03", "T07"]
+scores = [3, 2, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Good concrete setting, but flat-space gravity outside and charged-mode escape make the island ambiguous, and evaporation rates need real modelling."]
+
+[[idea]]
+id = "T12-36"
+title = "Can an island hide from gravity's energy measurement?"
+claim = "Any operator supposedly confined to an entropy island must commute with the total energy measured far away, up to an error no smaller than the state's own recurrence overlap /<psi/exp(-iHt)/psi>/. With massless gravitons, islands therefore encode only states whose energy spread exceeds an explicit threshold."
+why = "Would turn the dispute on whether islands need a massive graviton into a number that either allows or forbids them in the real world."
+first = "First lemma, one day: in finite dimensions, minimise the commutator of a state-dressed operator with H over a small code subspace and compare with the overlap bound."
+kill = "A state-dressed operator with commutator error parametrically below the recurrence overlap for a generic Hamiltonian."
+closest = "Geng, Karch, Raju, Randall and others (2602.06543) against 2506.04311; work on state-dressed gravitational observables. This trade-off is unsearched."
+descendant = false
+helps = ["T03", "T11", "T05", "T17"]
+scores = [4, 2, 2, 2, 3, 3, 2, 3]
+scorer_notes = ["Finite-dimensional lemma is runnable, but the step to gravity islands is loose; recurrence overlap bound looks easy to evade by dressing choice."]
+
+[[idea]]
+id = "T12-37"
+title = "No lattice can make a black hole glow with only left-handed neutrinos"
+claim = "On any static, local, quadratic lattice whose long-distance limit is a horizon, outgoing Hawking modes arise from ingoing lattice modes, and the net chirality of emission is zero for each charge. A black hole that radiates Standard Model neutrinos with no mirror partners then needs strong interactions or non-local physics at the horizon."
+why = "Joins two deep puzzles, where Hawking quanta come from and why nature is left-handed, into one possible no-go for discrete spacetime."
+first = "First lemma, one day: for a one-dimensional chiral lattice band with varying tilt, count left and right crossings and prove their winding matches across the horizon."
+kill = "A strictly local free lattice model with a horizon and net chiral thermal flux in the continuum limit."
+closest = "Corley and Jacobson on lattice black holes; the Nielsen-Ninomiya theorem. The horizon version is unsearched."
+descendant = false
+helps = ["T10", "T04", "T08", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Real no-go target for discrete horizons; one-dimensional winding lemma easy, extension to continuum limit and general lattices uncertain.", "Vague on interactions and four dimensions; quadratic only. 2204.06583 already ties lattice horizons to Nielsen-Ninomiya and extra lattice modes. The one-dimensional lemma is nearly that theorem again.", "Closest 2204.06583 already names Nielsen-Ninomiya as the obstacle for lattice Hawking models and works round it. One-dimensional winding lemma is reachable; general static horizon and massive partners are not settled."]
+
+[[idea]]
+id = "T12-39"
+title = "Does a magnetic remnant need a right-handed neutrino to stay unitary?"
+claim = "For the smallest magnetic hole in the Standard Model, the light two-dimensional fermion modes with 15 states per generation admit a boundary condition that preserves every gauge symmetry and is unitary. Adding a right-handed neutrino only changes which global symmetries survive."
+why = "Asks whether black hole unitarity demands the sixteenth particle that SO(10) unification predicts."
+first = "First lemma, one day: list charges of incoming and outgoing lowest-Landau modes for one generation and search for integer orthogonal matrices that define gauge-preserving boundary states."
+kill = "Anomaly matching of incoming and outgoing charges fails for 15 states but works for 16."
+closest = "Callan and Rubakov; Smith and Tong on boundary states for chiral symmetries; van Beest and others on monopole scattering. The black hole version is unsearched."
+descendant = false
+helps = ["T07", "T08", "T09", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Right-handed neutrino is neutral, so has no lowest-Landau modes and drops out; answer nearly automatic. van Beest et al. is close."]
+
+[[idea]]
+id = "T12-41"
+title = "Does a collapsing shell really tunnel into a horizonless state?"
+claim = "In five-dimensional gravity on a circle, the Euclidean action for a thin collapsing shell to become a smooth horizonless bubble of the same mass is larger than half its would-be horizon entropy. The number of final states then can't compensate, and this fuzzball route to unitarity fails for neutral shells."
+why = "Puts a number on the claim that strings and extra dimensions stop horizons forming, instead of assuming order-one factors help."
+first = "First lemma, one day: find the lowest-action thin-wall path between shell and bubble in a two-variable reduction and compare its action with A/4G at one mass."
+kill = "A path with action below half the horizon entropy whose endpoint has the right mass and is smooth."
+closest = "Mathur's tunnelling estimates; Kraus and Mathur; Bena, Mayerson, Puhm and Vercnocke on tunnelling into microstates. The neutral circle case is unsearched."
+descendant = false
+helps = ["T02", "T06", "T14"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Interesting test, but thin-shell path in two variables gives only an upper estimate of least action, so cannot establish the claim."]
+
+[[idea]]
+id = "T12-42"
+title = "An exact ceiling on the number of particle species from the second law"
+claim = "In semiclassical gravity valid down to length L, the generalised second law with N light species fails unless N is at most a computable constant times L^2/G. The constant from spherical evaporation is within a factor of 10 of the usual estimate, and holds without assuming anything about quantum gravity."
+why = "Would make the 'too many particles weaken gravity' argument rigorous and testable on large unified theories."
+first = "First lemma, one day: in two-dimensional dilaton gravity with N matter fields, find the horizon size at which generalised entropy first decreases, as a function of N."
+kill = "Entropy never decreases for any N because quantum backreaction moves the horizon first."
+closest = "Dvali and Redi on species; Bekenstein on species and entropy bounds (gr-qc/9307035). A second-law derivation with a constant is unsearched."
+descendant = false
+helps = ["T02", "T07", "T17", "T04"]
+scores = [4, 2, 2, 3, 3, 4, 3, 3]
+scorer_notes = ["Backreaction usually preserves the generalised second law semiclassically, so the claimed failure at large N is doubtful; the two-dimensional lemma is runnable.", "Kill can be excused by backreaction, and the constant rests on evaporation modelling. A second-law link to species is already quoted in 0907.5516; two-dimensional lemma does not fix the 4D constant.", "No second-law derivation with a constant found; 2D large-N models (hep-th/0303067) are nearest. The kill admits backreaction rescue, and the factor-10 constant depends on the cutoff definition."]
+
+[[idea]]
+id = "T12-43"
+title = "Too many particles would blur away black hole spectral lines"
+claim = "If horizon area comes in equal steps, a Schwarzschild hole radiates in sharp lines. With all Standard Model species light the natural width stays below the line spacing. With the field content of SO(10) and a 126 Higgs the width exceeds the spacing, so area quantisation becomes invisible in principle."
+why = "Connects a proposed quantum property of horizons to the size of the unified particle spectrum."
+first = "Compute emission rates per species with greybody factors, set width equal to the total emission rate and compare with the step frequency for the common area-step proposals."
+kill = "The width stays below the spacing for the SO(10) content, or already exceeds it for the Standard Model."
+closest = "Bekenstein and Mukhanov 1995; Hod's ln 3 proposal. The dependence on unified field content is unsearched."
+descendant = false
+helps = ["T07", "T04", "T15"]
+scores = [1, 5, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["Step-dependent: rough rates put ln 3 lines already overlapping for Standard Model, while 8 pi lines stay separate even with a 126."]
+
+[[idea]]
+id = "T12-44"
+title = "Does the proposed relaxation speed limit single out string-like black holes?"
+claim = "For charged dilaton black holes with coupling a, some scalar, electromagnetic or gravitational ringing mode obeys the damping bound (rate at most pi T) at every charge if and only if a is at least a critical value. That value lies strictly between 0 and the string value a = 1."
+why = "Tests a proposed universal quantum limit on how fast horizons settle, across a family joining Einstein-Maxwell theory to string theory."
+first = "Compute the least-damped modes with a continued-fraction or spectral method for a from 0 to 1.5 as charge approaches its limit. Validate on Reissner-Nordstrom."
+kill = "The bound holds for all a including near-extremal a = 0, or it fails for some a >= 1."
+closest = "Hod's bound; the weak gravity review (2201.08380) notes Reissner-Nordstrom's coupled modes break it. The dilaton scan is unsearched."
+descendant = false
+helps = ["T02", "T15", "T06"]
+scores = [2, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Standard mode calculation with clean yes/no; search found dilaton mode papers, no bound scan. Bound already fails for Reissner-Nordstrom, weakening universality."]
+
+[[idea]]
+id = "T12-45"
+title = "Certified emission tables for spinning black holes"
+claim = "Page's 1976 numbers for power, particle number and spin loss from Schwarzschild and Kerr holes, for spins 1/2, 1 and 2, are correct to every printed digit when recomputed with interval arithmetic. The same code gives verified values for spins 0 and 3/2."
+why = "Every evaporation, Page curve and primordial black hole entry uses these numbers, and nobody seems to publish them with guaranteed errors."
+first = "Solve the Teukolsky radial equation by the Mano-Suzuki-Takasugi series in ball arithmetic. Bound the tails in frequency and angular number, starting with a/M = 0."
+kill = "An interval that excludes one of Page's printed digits."
+closest = "Page 1976; the BlackHawk code (not certified). A certified version is unsearched."
+descendant = false
+helps = ["T18", "T14", "T13", "T19"]
+scores = [1, 4, 4, 5, 3, 3, 3, 4]
+scorer_notes = ["Doable certified table reused by evaporation work; Kerr sums are heavier, and Page's digits probably fail somewhere harmlessly."]
+
+[[idea]]
+id = "T12-46"
+title = "Do string theory's black hole counts ever go negative?"
+claim = "In the CHL models built from K3 x T2 by symplectic orbifolds of order 2, 3, 5 and 7, every single-centred dyon index with charge discriminant up to 1,000 has the sign needed for a true count of black hole states. The wrong signs known in type II orbifolds of the six-torus don't appear."
+why = "A string vacuum whose index failed this would contradict the horizon picture of entropy. It is a sharp consistency test between counting and geometry."
+first = "Expand the inverse Siegel forms with exact integers and use Sen's contour choice to remove two-centred states. First recover the published K3 x T2 tables and the known wrong signs in the order 2 torus orbifold as a planted failure."
+kill = "One single-centred index with the wrong sign, confirmed by a second contour method."
+closest = "Chattopadhyaya and David 1810.12060 found violations in Z2 and Z3 torus orbifolds; 2303.03913 studies average signs for K3 orbifolds; Bringmann and Murthy proved cases. The extended exact range is unsearched."
+descendant = false
+helps = ["T02", "T18", "T17"]
+scores = [2, 4, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["Exact-integer computation with a planted failure; extends Chattopadhyaya-David 1810.12060. Likely passes, so mainly finite evidence."]
+
+[[idea]]
+id = "T12-47"
+title = "How many spacetimes must be added up to get a whole number of microstates?"
+claim = "For the one-eighth supersymmetric black holes of maximal supergravity with charge invariant D, the sum over saddles in Rademacher's formula rounds to the exact integer after at most C sqrt(D) terms, with an explicit C below 5. It never does so after fewer than ln(D) terms once D exceeds 100."
+why = "Measures how much of the discreteness of quantum gravity is hidden in tiny contributions a semiclassical observer would ignore."
+first = "Generate exact coefficients of the weight -5/2 vector-valued form to D = 10,000, sum the series in ball arithmetic and record the first permanently correct rounding."
+kill = "A value of D below 10,000 needing more than 5 sqrt(D) terms, or one above 100 needing fewer than ln(D)."
+closest = "Dabholkar, Gomes and Murthy on this exact count; Rademacher-type error bounds in number theory. The saddle-count question is unsearched."
+descendant = false
+helps = ["T18", "T02", "T03"]
+scores = [1, 5, 5, 5, 3, 2, 2, 2]
+scorer_notes = ["Exact coefficients and ball arithmetic settle it in a day. Asymptotics already suggest the answer; saddle count is not a physical observable.", "My size estimate gives about 3 terms at D=103 against ln D=4.6, so the lower bound probably fails; the upper bound is loose. Term size follows from Bessel asymptotics (1610.00466, 0908.0039). Little physics.", "False as stated. My exact Rademacher sums: D=103 and D=115 round correctly from one term on, D=112 and D=352 from two, all below ln D. Only the sqrt(D) upper half survives. Closest 1404.0033, 1709.06579."]
+doubt = "False as stated. My exact Rademacher sums: D=103 and D=115 round correctly from one term on, D=112 and D=352 from two, all below ln D. Only the sqrt(D) upper half survives. Closest 1404.0033, 1709.06579."
+
+[[idea]]
+id = "T12-49"
+title = "Does unitary evaporation really need a last gasp of negative energy?"
+claim = "In two dimensions a pure final state forces a burst of negative energy near the end of evaporation. With any fixed frequency-dependent scattering barrier, as every real four-dimensional hole has, there are unitary Gaussian emission histories whose outgoing energy flux at infinity is never negative."
+why = "Decides whether a commonly quoted sign of information recovery is universal or an artefact of removing the scattering barrier."
+first = "Take a moving-mirror chiral field, add a partial beam splitter in frequency space, and optimise the mirror path to remove negative flux while keeping the final entropy zero."
+kill = "A proof, or a converged optimisation bound, that negative flux persists for every non-zero barrier."
+closest = "Bianchi and Smerlak 2014 on entanglement and negative flux in two dimensions; moving-mirror papers by Good and others. The barrier case is unsearched."
+descendant = false
+helps = ["T18", "T03", "T11"]
+scores = [3, 3, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Bianchi-Smerlak flux theorem does not cover barriers; optimisation feasible but toy mirror plus filter may not model a hole."]
+
+[[idea]]
+id = "T12-50"
+title = "No local recipe can measure the entropy of a lumpy gravitational field"
+claim = "No scalar built algebraically from the Weyl tensor and a unit time direction integrates to one quarter of the horizon area for every Schwarzschild mass and also never decreases in every collapsing spherical dust model with a growing density contrast."
+why = "Penrose's idea that gravity's own entropy explains the arrow of time needs such a measure. This would show that simple local versions fail."
+first = "Use scaling to fix the allowed power of the Weyl scalar, choose the integration rule used in published proposals, then test monotonicity on Lemaitre-Tolman-Bondi dust with one numerical family."
+kill = "One local function that passes both the area normalisation and the dust test over the scanned family."
+closest = "Clifton, Ellis and Tavakol 2013 proposed a measure; several tests in dust models exist and must be read. The no-go for the class is unsearched."
+descendant = false
+helps = ["T14", "T06", "T17"]
+scores = [2, 3, 3, 3, 3, 2, 2, 1]
+scorer_notes = ["No-go for a loosely defined class; integration rule and time direction leave room to rescue. Clifton-Ellis-Tavakol nearby."]
+
+[[idea]]
+id = "T12-52"
+title = "Does the gauge-theory copy of Hawking radiation survive spin?"
+claim = "The recent derivation of Hawking's spectrum by 'squaring' a gauge-theory amplitude does not extend to spinning collapse at finite order in spin. The squared amplitude gives the Schwarzschild temperature at every fixed order, and the Kerr temperature needs an infinite resummation that the copy rule doesn't fix."
+why = "Tests how far the idea that gravity is two copies of gauge theory reaches into quantum horizon physics, a direct link between forces."
+first = "Reproduce the published Vaidya phase, then add the root-Kerr source to second order in spin. Read off the logarithmic phase coefficient and compare with the expanded Kerr temperature."
+kill = "The order spin-squared coefficient matches the Kerr temperature expansion with no extra input."
+closest = "arXiv:2510.25852, 2510.25866 and 2511.01832 for the non-spinning case. The spinning case was not seen in those abstracts."
+descendant = false
+helps = ["T09", "T01", "T20", "T17"]
+scores = [2, 3, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["2510.25852, 2510.25866 and 2511.01832 cover only non-spinning collapse; finite-order expansion claim risks being about bookkeeping."]
+
+[[idea]]
+id = "T12-53"
+title = "The Higgs field makes textbook black hole entropy wobble"
+claim = "If the Higgs couples to curvature as in Higgs inflation, Wald's entropy of a hole swallowing a Higgs wave falls at first order in the wave, by an amount set by the coupling times the vacuum value. The newer dynamical entropy cancels the fall exactly at that order and first increases at second order."
+why = "A concrete Standard Model example showing which definition of horizon entropy the second law picks out when matter and curvature mix."
+first = "Evolve a small Higgs pulse on Schwarzschild in one dimension. Evaluate Wald entropy and the Hollands-Wald-Zhang correction, then compare with the Einstein-frame area."
+kill = "The first-order fall is absent, or the corrected entropy still falls at first order."
+closest = "Hollands, Wald and Zhang on dynamical entropy; 2412.00647 on scalar-tensor theories from the Einstein frame probably implies part of this, so read it first."
+descendant = false
+helps = ["T08", "T14", "T06"]
+scores = [2, 4, 3, 4, 2, 2, 2, 2]
+scorer_notes = ["First-order cancellation follows from the general Hollands-Wald-Zhang first law and 2412.00647; only an explicit Higgs-coupling example is left."]
+
+[[idea]]
+id = "T12-54"
+title = "The second law does not need gravity to be the weakest force"
+claim = "In gravity plus electromagnetism with no charged particles light enough for extremal holes to decay, every process built from merging, slow lowering and Hawking emission of the stable charged remnants obeys the generalised second law. So no thermodynamic proof of the weak gravity conjecture exists at this level."
+why = "Separates two arguments often run together and says what extra assumption a proof of the conjecture would need."
+first = "Bound the thermal partition function of all charged remnants in a box, allowing for the tiny level gap near extremality. Check entropy in the merging and lowering cycles."
+kill = "A cycle using stable extremal holes that lowers total entropy, or a remnant partition function that diverges at finite temperature below the Planck scale."
+closest = "Banks, Johnson and Shomer on remnants; Hod's relaxation-bound argument, discussed in the review 2201.08380. This cycle analysis is unsearched."
+descendant = false
+helps = ["T02", "T01", "T17"]
+scores = [3, 2, 3, 2, 3, 3, 2, 2]
+scorer_notes = ["'Every process' is too broad and remnant counting (Banks-Johnson-Shomer) is known; hard to finish or check."]
+
+[[idea]]
+id = "T12-55"
+title = "Can a lone spinning black hole rocket itself by evaporating?"
+claim = "With free Standard Model fields, an uncharged Kerr hole has exactly zero average recoil along its spin axis even though neutrinos are emitted asymmetrically, because antineutrinos carry equal momentum the other way. Any recoil first appears at an order containing CP violation."
+why = "Shows which symmetry of particle physics a black hole's motion would reveal, and corrects a tempting but false expectation. A building block only."
+first = "Combine Kerr's reflection symmetry with charge-parity symmetry on the emission density matrix. Check numerically with spin-1/2 Teukolsky angular fluxes for both helicities."
+kill = "A non-zero sum of neutrino and antineutrino axial momentum in the free-field calculation."
+closest = "Vilenkin 1979 on parity-violating neutrino emission from rotating holes. The recoil theorem is unsearched."
+descendant = false
+helps = ["T08", "T14", "T16"]
+scores = [1, 5, 4, 5, 3, 2, 2, 1]
+scorer_notes = ["Reflection symmetry times CP gives the cancellation at once; tidy, true and minor. Vilenkin 1979 is the closest."]
