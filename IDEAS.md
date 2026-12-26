@@ -15,17 +15,17 @@ Agents noticed these while working on something else, so they come with context 
 
 | Score | Direction | Spotted in | Status |
 | ---: | --- | --- | --- |
-| 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | explorations/wave-1/t02-02 | Not started |
-| 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | explorations/wave-1/t02-05 | Not started |
-| 73 | [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](explorations/thousand-directions/territories/T05.md#t05-106) | explorations/wave-1/t05-34 | Not started |
+| 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | explorations/wave-1/t02-02 | Active |
+| 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | explorations/wave-1/t02-05 | Active |
+| 73 | [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](explorations/thousand-directions/territories/T05.md#t05-106) | explorations/wave-1/t05-34 | Active |
 | 69 | [T17-103 · A blurred graviton must be big, or talk loudly to its slower-spinning partners](explorations/thousand-directions/territories/T17.md#t17-103) | explorations/wave-1/t17-28 | Not started |
-| 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | explorations/wave-1/t17-01 | Not started |
+| 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | explorations/wave-1/t17-01 | Active |
 | 68 | [T18-101 · Do pushes help at fourth order if the classical rival must obey mechanics?](explorations/thousand-directions/territories/T18.md#t18-101) | explorations/wave-1/t18-01 | Not started |
 | 67 | [T02-105 · Can you average two strings? A six-particle test for blended amplitudes](explorations/thousand-directions/territories/T02.md#t02-105) | explorations/wave-1/t02-05 | Not started |
 | 65 | [T02-104 · Does banning every Levi-Civita term bring the string back at half supersymmetry?](explorations/thousand-directions/territories/T02.md#t02-104) | explorations/wave-1/t02-05 | Not started |
-| 65 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](explorations/thousand-directions/territories/T05.md#t05-107) | explorations/wave-1/t05-34 | Not started |
+| 65 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](explorations/thousand-directions/territories/T05.md#t05-107) | explorations/wave-1/t05-34 | Active |
 | 65 | [T06-101 · Does the supersymmetric correction also spare spinning charged horizons?](explorations/thousand-directions/territories/T06.md#t06-101) | explorations/wave-1/t06-07 | Not started |
-| 65 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](explorations/thousand-directions/territories/T17.md#t17-102) | explorations/wave-1/t17-01 | Not started |
+| 65 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](explorations/thousand-directions/territories/T17.md#t17-102) | explorations/wave-1/t17-01 | Active |
 | 63 | [T04-101 · Can any honest random walk ever look lower-dimensional than the space it lives in?](explorations/thousand-directions/territories/T04.md#t04-101) | explorations/wave-1/t04-01 | Not started |
 | 62 | [T02-101 · Must every weakly coupled theory of gravity with maximal supersymmetry have a dilaton?](explorations/thousand-directions/territories/T02.md#t02-101) | explorations/wave-1/t02-02 | Not started |
 | 62 | [T05-105 · How much must classical gravity break Lorentz symmetry to drag frames?](explorations/thousand-directions/territories/T05.md#t05-105) | explorations/wave-1/t05-34 | Not started |
@@ -33,7 +33,7 @@ Agents noticed these while working on something else, so they come with context 
 | 61 | [T05-103 · Chunky convex masses cannot be entangled by minimal classical gravity in any layout](explorations/thousand-directions/territories/T05.md#t05-103) | explorations/wave-1/t05-01 | Not started |
 | 60 | [T18-102 · A complete stability rule for the left-right model with triplets](explorations/thousand-directions/territories/T18.md#t18-102) | explorations/wave-1/t18-25 | Not started |
 | 59 | [T05-102 · The exact tilt at which classical gravity starts to entangle solid bodies](explorations/thousand-directions/territories/T05.md#t05-102) | explorations/wave-1/t05-01 | Not started |
-| 59 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](explorations/thousand-directions/territories/T18.md#t18-103) | explorations/wave-1/t18-25 | Not started |
+| 59 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](explorations/thousand-directions/territories/T18.md#t18-103) | explorations/wave-1/t18-25 | Active |
 | 58 | [T12-101 · Can a classical system that gives up no work copy a vacuum's three-point functions?](explorations/thousand-directions/territories/T12.md#t12-101) | explorations/wave-1/t18-01 | Not started |
 | 57 | [T06-102 · Does any real correction to Einstein-Maxwell theory survive aligned tides of every strength?](explorations/thousand-directions/territories/T06.md#t06-102) | explorations/wave-1/t06-07 | Not started |
 | 55 | [T12-102 · One classical field that copies every three-point function of an interacting vacuum](explorations/thousand-directions/territories/T12.md#t12-102) | explorations/wave-1/t18-01 | Not started |
@@ -77,7 +77,7 @@ Work gets picked from these four lists, not from the overall ranking. Otherwise 
 | Score | Direction | Status |
 | ---: | --- | --- |
 | 67 | [T02-19 · Hidden supersymmetry: must tachyon-free graviton scattering obey supersymmetric relations?](explorations/thousand-directions/territories/T02.md#t02-19) | Not started |
-| 63 | [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](explorations/thousand-directions/territories/T05.md#t05-48) | Not started |
+| 63 | [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](explorations/thousand-directions/territories/T05.md#t05-48) | Active |
 | 62 | [T02-08 · How weak can gravity be next to a gauge force at tree level?](explorations/thousand-directions/territories/T02.md#t02-08) | Not started |
 | 62 | [T02-101 · Must every weakly coupled theory of gravity with maximal supersymmetry have a dilaton?](explorations/thousand-directions/territories/T02.md#t02-101) | Not started |
 | 62 | [T02-17 · Is a massless scalar forced by the first stringy correction to gravity?](explorations/thousand-directions/territories/T02.md#t02-17) | Not started |
@@ -117,10 +117,10 @@ Work gets picked from these four lists, not from the overall ranking. Otherwise 
 | Score | Direction | Status |
 | ---: | --- | --- |
 | 79 | [T07-24 · Unification without new particles would predict fractional electric charge](explorations/thousand-directions/territories/T07.md#t07-24) | Not started |
-| 78 | [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](explorations/thousand-directions/territories/T05.md#t05-08) | Not started |
+| 78 | [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](explorations/thousand-directions/territories/T05.md#t05-08) | Active |
 | 77 | [T17-63 · Every anomaly-free particle family is a stack of SO(10) families](explorations/thousand-directions/territories/T17.md#t17-63) | Not started |
 | 77 | [T17-64 · Is every consistent chiral force theory a slice of spinors?](explorations/thousand-directions/territories/T17.md#t17-64) | Not started |
-| 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | Not started |
+| 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | Active |
 | 76 | [T03-44 · Entropy forces a holographic space to have an infinitely distant edge](explorations/thousand-directions/territories/T03.md#t03-44) | Not started |
 | 76 | [T04-22 · The zero-action loophole in the causal set path integral](explorations/thousand-directions/territories/T04.md#t04-22) | Not started |
 | 76 | [T09-41 · An averaging inequality that forbids complete asymptotic freedom for big Higgs fields](explorations/thousand-directions/territories/T09.md#t09-41) | Not started |
@@ -137,7 +137,7 @@ Work gets picked from these four lists, not from the overall ranking. Otherwise 
 | Score | Direction | Status |
 | ---: | --- | --- |
 | 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Done |
-| 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | Not started |
+| 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | Active |
 | 70 | [T17-06 · Do unified curvature-squared actions ever land on the ghost-free list?](explorations/thousand-directions/territories/T17.md#t17-06) | Not started |
 | 69 | [T02-34 · Exact certificates that classical de Sitter on group manifolds always has a tachyon](explorations/thousand-directions/territories/T02.md#t02-34) | Not started |
 | 69 | [T06-13 · Can clever charge layouts beat the supergravity entropy bound?](explorations/thousand-directions/territories/T06.md#t06-13) | Not started |
@@ -148,7 +148,7 @@ Work gets picked from these four lists, not from the overall ranking. Otherwise 
 | 68 | [T02-24 · Why non-supersymmetric heterotic extrema are never minima: a trace theorem](explorations/thousand-directions/territories/T02.md#t02-24) | Not started |
 | 68 | [T12-33 · How many different black hole entropies always increase?](explorations/thousand-directions/territories/T12.md#t12-33) | Not started |
 | 68 | [T14-19 · Can classical randomness fake the quantum phase relations of inflation?](explorations/thousand-directions/territories/T14.md#t14-19) | Not started |
-| 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | Not started |
+| 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | Active |
 | 67 | [T01-51 · When may a charged heavy vector have the 'wrong' magnetism?](explorations/thousand-directions/territories/T01.md#t01-51) | Not started |
 | 67 | [T02-105 · Can you average two strings? A six-particle test for blended amplitudes](explorations/thousand-directions/territories/T02.md#t02-105) | Not started |
 
@@ -185,11 +185,11 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | ---: | ---: | --- | --- | --- |
 | 1 | 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Core bet | Done |
 | 2 | 79 | [T07-24 · Unification without new particles would predict fractional electric charge](explorations/thousand-directions/territories/T07.md#t07-24) | Quick win | Not started |
-| 3 | 78 | [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](explorations/thousand-directions/territories/T05.md#t05-08) | Quick win | Not started |
+| 3 | 78 | [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](explorations/thousand-directions/territories/T05.md#t05-08) | Quick win | Active |
 | 4 | 77 | [T17-63 · Every anomaly-free particle family is a stack of SO(10) families](explorations/thousand-directions/territories/T17.md#t17-63) | Quick win | Not started |
 | 5 | 77 | [T17-64 · Is every consistent chiral force theory a slice of spinors?](explorations/thousand-directions/territories/T17.md#t17-64) | Quick win | Not started |
-| 6 | 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | Core bet | Not started |
-| 7 | 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | Quick win | Not started |
+| 6 | 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | Core bet | Active |
+| 7 | 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | Quick win | Active |
 | 8 | 76 | [T03-44 · Entropy forces a holographic space to have an infinitely distant edge](explorations/thousand-directions/territories/T03.md#t03-44) | Quick win | Not started |
 | 9 | 76 | [T04-22 · The zero-action loophole in the causal set path integral](explorations/thousand-directions/territories/T04.md#t04-22) | Quick win | Not started |
 | 10 | 76 | [T09-41 · An averaging inequality that forbids complete asymptotic freedom for big Higgs fields](explorations/thousand-directions/territories/T09.md#t09-41) | Quick win | Not started |
@@ -203,7 +203,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 18 | 74 | [T17-02 · Only three kinds of simple group can join Lorentz symmetry to chiral matter](explorations/thousand-directions/territories/T17.md#t17-02) | Quick win | Not started |
 | 19 | 74 | [T02-25 · No smooth quotient rescues the Sugimoto-type AdS3 x S7 vacuum](explorations/thousand-directions/territories/T02.md#t02-25) | Quick win | Not started |
 | 20 | 73 | [T01-14 · Can four-point consistency alone rule out a global symmetry in gravity?](explorations/thousand-directions/territories/T01.md#t01-14) | Quick win | Not started |
-| 21 | 73 | [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](explorations/thousand-directions/territories/T05.md#t05-106) | Quick win | Not started |
+| 21 | 73 | [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](explorations/thousand-directions/territories/T05.md#t05-106) | Quick win | Active |
 | 22 | 73 | [T07-26 · Planck-suppressed operators are too weak to rescue minimal SU(5)](explorations/thousand-directions/territories/T07.md#t07-26) | Quick win | Not started |
 | 23 | 73 | [T08-10 · Lie superalgebras and three families](explorations/thousand-directions/territories/T08.md#t08-10) | Quick win | Not started |
 | 24 | 73 | [T17-05 · A healthy force can't leave Lorentz symmetry unbroken inside a bigger gauge group](explorations/thousand-directions/territories/T17.md#t17-05) | Quick win | Not started |
@@ -285,7 +285,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 100 | 68 | [T08-07 · Total asymptotic freedom sets a minimum number of families](explorations/thousand-directions/territories/T08.md#t08-07) | Quick win | Not started |
 | 101 | 68 | [T12-33 · How many different black hole entropies always increase?](explorations/thousand-directions/territories/T12.md#t12-33) | Core bet | Not started |
 | 102 | 68 | [T14-19 · Can classical randomness fake the quantum phase relations of inflation?](explorations/thousand-directions/territories/T14.md#t14-19) | Core bet | Not started |
-| 103 | 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | Core bet | Not started |
+| 103 | 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | Core bet | Active |
 | 104 | 68 | [T09-35 · A matrix potential whose lowest energy positivity can never find](explorations/thousand-directions/territories/T09.md#t09-35) | Quick win | Not started |
 | 105 | 68 | [T03-03 · Break or prove the multi-entropy sandwich for three-party mixed states](explorations/thousand-directions/territories/T03.md#t03-03) | Quick win | Not started |
 | 106 | 68 | [T12-09 · Can a dying black hole emit more entropy than it ever had?](explorations/thousand-directions/territories/T12.md#t12-09) | Quick win | Not started |
@@ -392,7 +392,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 207 | 65 | [T02-104 · Does banning every Levi-Civita term bring the string back at half supersymmetry?](explorations/thousand-directions/territories/T02.md#t02-104) | Core bet | Not started |
 | 208 | 65 | [T03-35 · Tensor networks miss gravity's Renyi entropy by exactly pi/6 minus (3/4) ln 2](explorations/thousand-directions/territories/T03.md#t03-35) | Core bet | Not started |
 | 209 | 65 | [T03-38 · Is there any healthy way to put quantum gravity in a finite box?](explorations/thousand-directions/territories/T03.md#t03-38) | Core bet | Not started |
-| 210 | 65 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](explorations/thousand-directions/territories/T05.md#t05-107) | Core bet | Not started |
+| 210 | 65 | [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](explorations/thousand-directions/territories/T05.md#t05-107) | Core bet | Active |
 | 211 | 65 | [T06-12 · The Penrose inequality with quantum-corrected entropy picks out the causal sign](explorations/thousand-directions/territories/T06.md#t06-12) | Core bet | Not started |
 | 212 | 65 | [T10-26 · How nearly 1/r can a force from strongly interacting critical matter be?](explorations/thousand-directions/territories/T10.md#t10-26) | Core bet | Not started |
 | 213 | 65 | [T11-01 · Relativity stops collapse models hiding behind slow noise](explorations/thousand-directions/territories/T11.md#t11-01) | Core bet | Not started |
@@ -418,7 +418,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 233 | 65 | [T11-39 · Some published neutrino decoherence limits describe impossible physics](explorations/thousand-directions/territories/T11.md#t11-39) | Quick win | Not started |
 | 234 | 65 | [T12-05 · A speed limit on shrinking a black hole without waste](explorations/thousand-directions/territories/T12.md#t12-05) | Quick win | Not started |
 | 235 | 65 | [T14-38 · Do known string corrections soften the big bang?](explorations/thousand-directions/territories/T14.md#t14-38) | Quick win | Not started |
-| 236 | 65 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](explorations/thousand-directions/territories/T17.md#t17-102) | Quick win | Not started |
+| 236 | 65 | [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](explorations/thousand-directions/territories/T17.md#t17-102) | Quick win | Active |
 | 237 | 65 | [T17-12 · The published 'renormalisable' four-U(1) gravity needs a new term at one loop](explorations/thousand-directions/territories/T17.md#t17-12) | Quick win | Not started |
 | 238 | 65 | [T17-19 · How weak must a force coupled to the square root of mass be?](explorations/thousand-directions/territories/T17.md#t17-19) | Quick win | Not started |
 | 239 | 65 | [T20-11 · Particle charges that pass every clock-arithmetic test but can't exist](explorations/thousand-directions/territories/T20.md#t20-11) | Quick win | Not started |
@@ -472,7 +472,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 287 | 64 | [T19-18 · How fast charge diffuses is limited by the speed of sound](explorations/thousand-directions/territories/T19.md#t19-18) | Quick win | Not started |
 | 288 | 64 | [T19-45 · How many moving observers does it take to see curvature in extra dimensions?](explorations/thousand-directions/territories/T19.md#t19-45) | Quick win | Not started |
 | 289 | 64 | [T20-50 · Three heavy messengers are enough to write all quark masses and mixings](explorations/thousand-directions/territories/T20.md#t20-50) | Quick win | Not started |
-| 290 | 63 | [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](explorations/thousand-directions/territories/T05.md#t05-48) | Moonshot | Not started |
+| 290 | 63 | [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](explorations/thousand-directions/territories/T05.md#t05-48) | Moonshot | Active |
 | 291 | 63 | [T01-26 · Can the graviton-pole loophole flip the axion wormhole test?](explorations/thousand-directions/territories/T01.md#t01-26) | Core bet | Not started |
 | 292 | 63 | [T02-13 · Ultrasoft amplitudes with extra zeros: is the 'strings from almost nothing' minimality assumption needed?](explorations/thousand-directions/territories/T02.md#t02-13) | Core bet | Not started |
 | 293 | 63 | [T03-28 · Do string-net codes know the angle at which two surfaces cross?](explorations/thousand-directions/territories/T03.md#t03-28) | Core bet | Not started |
@@ -785,7 +785,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 600 | 59 | [T13-44 · The million-solar-mass lens object has a shape no settled round halo can have](explorations/thousand-directions/territories/T13.md#t13-44) | Quick win | Not started |
 | 601 | 59 | [T14-25 · The razor's edge between inflating and collapsing](explorations/thousand-directions/territories/T14.md#t14-25) | Quick win | Not started |
 | 602 | 59 | [T15-27 · Which matter releases the most energy when it becomes a star?](explorations/thousand-directions/territories/T15.md#t15-27) | Quick win | Not started |
-| 603 | 59 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](explorations/thousand-directions/territories/T18.md#t18-103) | Quick win | Not started |
+| 603 | 59 | [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](explorations/thousand-directions/territories/T18.md#t18-103) | Quick win | Active |
 | 604 | 59 | [T18-27 · Which assumptions do formalised physics theorems never use?](explorations/thousand-directions/territories/T18.md#t18-27) | Quick win | Not started |
 | 605 | 59 | [T18-39 · Ten AI referees may be worth fewer than two](explorations/thousand-directions/territories/T18.md#t18-39) | Building block | Not started |
 | 606 | 59 | [T19-16 · Sound sets no ceiling on chaos: at any sound speed it can reach the conformal value](explorations/thousand-directions/territories/T19.md#t19-16) | Quick win | Not started |

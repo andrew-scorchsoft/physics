@@ -604,6 +604,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T18-103"
+status = "active"
 title = "Do published left-right benchmark points and scans survive the corrected stability rule?"
 claim = "At least one published benchmark point or plotted allowed region for left-right models with triplets, chosen using the 1907.07153 list, has a quartic potential with no floor."
 why = "A wrong list matters only if someone used it on couplings where it fails. This turns a mathematical error into a statement about actual models on the way to SO(10)."

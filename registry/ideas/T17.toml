@@ -792,6 +792,7 @@ settled = true
 
 [[idea]]
 id = "T17-101"
+status = "active"
 title = "Can an SL-type group join gravity, forces and three families without anomalies?"
 claim = "No anomaly-free set of rank-1 and rank-2 antisymmetric or symmetric multiplets of SL(n,C) or SU(p,q) containing Lorentz symmetry times the Standard Model leaves exactly three net spin-half families and nothing else unpaired, unless the families are three copies put in by hand."
 why = "SL/SU type is the only simple class left once SO(p,q) is limited to 14 dimensions and E6 is excluded. This would finish the classification at low rank."
@@ -809,6 +810,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T17-102"
+status = "active"
 title = "Do complex rotation groups such as SO(14,C) allow more than one family per spinor?"
 claim = "Regard SO(n,C) as a real group containing SL(2,C) times the Standard Model group. If the unpaired matter is a non-zero number of standard families and nothing else, then n = 14 and no irreducible multiplet holds three families."
 why = "It is the one orthogonal case left open by the T17-01 theorem, and published gravity-plus-forces models use SO(1,9,C). It would complete the orthogonal classification."

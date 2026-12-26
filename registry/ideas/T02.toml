@@ -630,6 +630,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T02-102"
+status = "active"
 title = "Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?"
 claim = "If the stripped four-graviton amplitude obeys an unsubtracted fixed-t dispersion relation for small negative t only, with a mass gap, then g2 = 0 forces every massive coupling to two gravitons to vanish. So no tree-level completion of 11D supergravity exists."
 why = "Removes the one extra assumption that separates 'the string's amplitude fails in 11D' from 'M-theory has no weak coupling at all'."
@@ -647,6 +648,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T02-103"
+status = "active"
 title = "Is twelve supercharges enough to force the open string?"
 claim = "Planar gluon theories with twelve linearly realised supercharges, the N=4 particle content and no Levi-Civita term in the six-scalar amplitude Z1 still obey g^2 a20 = (2/5) a00^2 at order Tr D^4F^4."
 why = "Sixteen supercharges fix this number and eight leave it completely free. Finding where the switch happens says how much symmetry the 'string theory is inevitable' argument really needs."
