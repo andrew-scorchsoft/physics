@@ -18,6 +18,16 @@ d = (U-u)/(U-1)
 assert zero(K(u)-(1-d)*K(U)-d*(S**2+3*S*C+4*C**2)), 'comparison (6)'
 F = 1-1/u; P1 = (sp.diff(F, u)*up+sp.diff(F, v)*vp+3*F).subs(k, 1)
 assert zero(u*P1/(v*F-P1)-(2*u-v)/(v-2)), 'isothermal mode'
+# sharpness: completing the square around f0 = 1-1/U, n0 = 2U-v on the isothermal curve
+g, gp = sp.symbols('g gp')
+f0, n0 = F, 2*u-v; Dk = lambda e: D(e).subs(k, 1)
+h1 = (gp*f0-g*Dk(f0))/f0**2
+assert zero(u*((gp+3*g)**2-4*v*g**2)-u*f0**2*h1**2-(u*g**2*n0/f0+2*g*gp*n0/f0+g**2*Dk(n0/f0))), 'sharpness'
+# the pulsation equation at zero frequency, straight from the force balance on a shell
+r, G, e = sp.symbols('r G epsilon'); mm = sp.Symbol('mm'); xi = sp.Function('xi')(r); DP = sp.Function('DP')(r); rho = sp.Function('rho')(r)
+# d(P)/dm = -G m/(4 pi r^4) on every shell, so d(DP)/dr = 4 pi r^2 rho * (4 G m xi/(4 pi r^5)) = -4 P_r xi/r
+lhs = 4*sp.pi*r**2*rho*sp.diff(-G*mm/(4*sp.pi*(r+e*xi)**4), e).subs(e, 0)
+assert zero(lhs-(-4*(-G*mm*rho/r**2)*xi/r)), 'force balance sign'
 c = 3-v-u-U-U*(3-v-U)/(U-1)
 assert zero(u*(3-v-u)-(u-1)/(U-1)*U*(3-v-U)-c*(u-U)), 'Lemma 1'
 print('algebra: all identities hold; discriminant', sp.discriminant(Y**2+3*Y+4, Y))
