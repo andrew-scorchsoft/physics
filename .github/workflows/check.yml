@@ -1,5 +1,9 @@
 name: Check
-on: [push, pull_request]
+# Not on every push: agents save half-finished work often, and each failure emails the owner.
+on:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
   contents: read
 jobs:
