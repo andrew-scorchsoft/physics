@@ -575,7 +575,7 @@ where = "Cosmic censorship: From Penrose to"
 year = 2022
 cites = 34
 settled_by = "A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions."
-also = ["2005.07032", "gr-qc/9808043", "2505.17220", "2501.13180", "1604.06465"]
+also = ["2005.07032", "gr-qc/9808043", "2505.17220", "2501.13180", "1604.06465", "2001.11156"]
 state = "open"
 state_note = "Searched for generic proofs or stable counterexamples. 2607.07134 builds naked singularities with scalar matter without symmetry, and 2605.16235 finds some stable only for limited-smoothness data. The generic question stays open."
 looked = "2026-12-26"
@@ -1505,3 +1505,34 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q1049"
+title = "Would collapsing matter settle into a black hole with no singularity and no heat?"
+question = "One modified theory of gravity gives black holes with a smooth centre and zero temperature. That could avoid the instabilities that trouble other smooth models. Does real collapse end there, and do slow-growing disturbances at the horizon ruin it?"
+quote = "whether extremal regular BHs are the stable endpoint of collapse; (ii) whether they exhibit the Aretakis instability and its possible endpoint"
+paper = "2508.00686"
+where = "Abstract or front matter"
+year = 2025
+cites = 40
+settled_by = "Computer simulations of collapse in this theory, run long enough to show a stable end state or a growing instability."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1065"
+title = "Is the inner boundary of a real spinning black hole always violent?"
+question = "Inside a slightly disturbed spinning black hole there is an inner horizon, beyond which the future can't be predicted. It's proved that this boundary exists. It should also be singular enough to stop physics continuing past it. Is it, for typical disturbances in empty space?"
+quote = "Whether this Cauchy horizon is weakly singular or not is still open"
+paper = "2001.11156"
+where = "Introduction"
+year = 2020
+cites = 33
+settled_by = "A proof that typical disturbances make curvature blow up along the boundary, or a family of them for which it stays gentle."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "who proved that the Cauchy horizon of small perturbations of Kerr is always non-empty"

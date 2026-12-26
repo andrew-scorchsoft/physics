@@ -2,7 +2,7 @@
 
 # Quantum information and physics
 
-36 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+38 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0102"></a>
 ### Q0102 · Do holographic entropy rules still apply when spacetime is changing?
@@ -435,4 +435,24 @@
 - **The question:** Some quantum states look highly entangled but aren't, and no practical computation can tell. If holography is right, that makes the shape of space hard to read from its twin quantum theory. But the known examples hold so much energy that they might collapse into black holes, so do low-energy examples exist?
 - **In the authors' words:** "A natural open question is if our pseudoentanglement construction can be improved so that the pseudoentangled boundary state is also low-energy with respect to a given Hamiltonian." [2411.04978](https://arxiv.org/abs/2411.04978) (2024), Discussion sec:discussion.
 - **What would settle it:** A construction of such states with energy below the black hole threshold, or an efficient test that detects them.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1059"></a>
+### Q1059 · Can any quantum link that beats Bell's test be turned into a secret code?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Two people can share a secret key using untrusted devices if their results break Bell's limit. In the standard method, where both announce their settings, some such results are useless. If only one person announces theirs, does every Bell-breaking link give a key?
+- **In the authors' words:** "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime" ... "Whether a secure key can be distilled from all nonlocal correlations using these protocols is an open question that deserves further investigation." [2103.02639](https://arxiv.org/abs/2103.02639) (2021), Abstract or front matter.
+- **What would settle it:** A key rate above zero proved for all Bell-breaking results, or a specific one for which an attack leaves no key.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1063"></a>
+### Q1063 · Is a strange quantum feature essential for a fully error-proof quantum computer?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** No single error-correcting code allows every operation in the safest, piece-by-piece way, so designers switch between codes. In one widely used family, any scheme that manages it must show contextuality: results can't be read as facts fixed in advance. Is this true of every such scheme?
+- **In the authors' words:** "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching" ... "The general case remains open" [2502.02553](https://arxiv.org/abs/2502.02553) (2025), Necessity of Strong Contextuality for Universal Transversal Gates from Code-Swit.
+- **What would settle it:** A proof for all switching schemes, or one scheme with every operation and no contextuality.
 - **Is it still open?** Later papers not checked yet.

@@ -2,7 +2,7 @@
 
 # The early universe
 
-55 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+61 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0506"></a>
 ### Q0506 · Is the strength of electromagnetism slightly different across the sky?
@@ -73,6 +73,7 @@
 - **In the authors' words:** "Certain violations of statistical isotropy or other anomalies on large scales in the CMB have also been reported" ... "if they are due to systematic effects, or if they are statistical flukes" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), Shortcomings of the CDM model.
 - **What would settle it:** A single test of all the oddities, fixed in advance and corrected for having looked in many places, applied to polarisation and lensing data not used to find them.
 - **Is it still open?** 2602.10178 disputes a claimed joint detection because the tests were picked after the fact. 2612.10516 traces one oddity to weak large-scale power. We found no pre-fixed joint test on polarisation and lensing. Looked on 2026-12-26.
+- **Also named in:** [astro-ph/0508047](https://arxiv.org/abs/astro-ph/0508047), [1004.5602](https://arxiv.org/abs/1004.5602)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. First calculation: fix one joint statistic on simulations, then apply it to public Planck polarisation and lensing maps.
 - **Later papers opened:** [2602.10178](https://arxiv.org/abs/2602.10178), [2612.10516](https://arxiv.org/abs/2612.10516)
 
@@ -234,7 +235,7 @@
 - **In the authors' words:** "Probabilities in eternal inflation are traditionally defined as limiting frequency distributions, but a unique and unambiguous probability measure remains elusive" [2205.11524](https://arxiv.org/abs/2205.11524) (2022), Abstract or front matter.
 - **What would settle it:** A rule derived from quantum gravity or from basic principles that gives finite odds, avoids known paradoxes and makes a testable prediction.
 - **Is it still open?** We searched for newer measures. 2205.09772 proposes a local quantum-gravity measure, and 2605.27107 (May 2026) still calls the measure problem unsolved. Looked on 2026-12-26.
-- **Also named in:** [2308.09736](https://arxiv.org/abs/2308.09736), [2302.04962](https://arxiv.org/abs/2302.04962)
+- **Also named in:** [2308.09736](https://arxiv.org/abs/2308.09736), [2302.04962](https://arxiv.org/abs/2302.04962), [2106.12590](https://arxiv.org/abs/2106.12590), [0706.1691](https://arxiv.org/abs/0706.1691)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 2, do physicists want it? 5, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 3. Famous problem with no agreed idea of what a right answer would look like.
 - **Later papers opened:** [2205.09772](https://arxiv.org/abs/2205.09772), [2605.27107](https://arxiv.org/abs/2605.27107)
 
@@ -681,4 +682,65 @@
 - **The question:** In blow-up inflation, the early universe is driven by the shrinking of a small bump in string theory's hidden dimensions. Quantum corrections from strings on nearby branes seem to make the energy too steep. If a different kind of brane, called a Euclidean D3-brane, does the work, do those corrections go away?
 - **In the authors' words:** "will address the eta problem of blow-up inflation remains an open question that could be resolved by direct computation" [1404.2601](https://arxiv.org/abs/1404.2601) (2014), Blow-up Inflation.
 - **What would settle it:** A string calculation of the correction with Euclidean D3-branes in place of the usual ones, giving its size.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1026"></a>
+### Q1026 · Do basic principles limit inflation when its fields ripple at different speeds?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Causality and conservation of probability limit which low-energy theories can come from a sensible high-energy one. The usual argument assumes that all ripples share one top speed. During inflation, different fields can ripple at different speeds. Is there a version that still works?
+- **In the authors' words:** "arguably the most pressing open question is to determine whether positivity arguments can be constructed in theories with multiple distinct speeds of sound" [2210.10791](https://arxiv.org/abs/2210.10791) (2022), Conclusions.
+- **What would settle it:** A derived set of limits for two fields with different ripple speeds, tested on a model whose full theory is known.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1050"></a>
+### Q1050 · Could ancient magnetic fields explain why two measures of cosmic expansion disagree?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Magnetic fields from the early universe would clump ordinary matter before the first atoms formed. Atoms would then form sooner, shrinking the ruler used to measure expansion. Is the effect large enough to bring the two measurements together without spoiling other data?
+- **In the authors' words:** "it remains an open question whether PMFs will play a key role in resolving the Hubble tension" [2307.05475](https://arxiv.org/abs/2307.05475) (2023), Introduction.
+- **What would settle it:** Full simulations of the clumping and atom formation, fed into a joint fit of the microwave background, galaxy maps and supernovae.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2503.09599](https://arxiv.org/abs/2503.09599), [2105.03003](https://arxiv.org/abs/2105.03003)
+
+<a id="q1051"></a>
+### Q1051 · Is a mismatch between two sky surveys misleading us about inflation?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A number called the spectral index says how the size of early ripples depends on scale, and it tests models of inflation. Its best value shifts when galaxy distance data are added to the microwave background, because the two disagree slightly. Is the shift real, an error in one dataset, or new physics?
+- **In the authors' words:** "The resolution of the BAO-CMB tension remains an open question, and so too does the fate of" [2507.12459](https://arxiv.org/abs/2507.12459) (2025), Discussion.
+- **What would settle it:** A joint reanalysis that splits both datasets into parts and finds which one drives the shift.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1052"></a>
+### Q1052 · Can inflation start in a universe that is already very lumpy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Inflation is meant to explain why the universe is so smooth, yet many calculations begin with a nearly smooth patch. Simulations with uneven starts look hopeful but cover few cases. Which kinds of lumpy beginning still lead to inflation, and how typical are they?
+- **In the authors' words:** "the major challenge left for inflation is to better determine the conditions under which it can naturally start from highly inhomogeneous initial conditions" [1902.03951](https://arxiv.org/abs/1902.03951) (2019), Conclusions.
+- **What would settle it:** A broad set of simulations in full gravity, or a theorem, giving a clear condition on the starting lumpiness for each type of model.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1053"></a>
+### Q1053 · Can particles that exist only in an expanding universe interact with each other?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** An expanding universe allows 'partially massless' particles, a halfway house between massive and massless that can't exist in flat space. They would leave a recognisable pattern in the early universe. Can they have consistent interactions, or are they ruled out?
+- **In the authors' words:** "Whether consistent interacting theories of those PM fields (beyond gravity and gauge theory) exist remains an open problem" [1910.14051](https://arxiv.org/abs/1910.14051) (2019), Higher-spin exchange.
+- **What would settle it:** A complete interacting theory with no negative probabilities, or a theorem that excludes every kind.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1067"></a>
+### Q1067 · How hot did the universe get after inflation if its fields were badly clumped?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** After inflation, its energy had to turn into a hot soup of particles. In many models the field first breaks into dense clumps, and then the usual temperature estimate doesn't apply. The temperature affects how inflation is tested and how matter was made. How is it calculated?
+- **In the authors' words:** "The calculation of the reheating temperature in such models with highly inhomogeneous scalar field configurations remains an open challenge." [1907.04402](https://arxiv.org/abs/1907.04402) (2019), Non-perturbative effects.
+- **What would settle it:** A calculation that follows the clumps until heat balance is reached and gives a temperature with an error estimate for one standard model.
 - **Is it still open?** Later papers not checked yet.

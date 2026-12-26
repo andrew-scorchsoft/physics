@@ -688,3 +688,35 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q1059"
+title = "Can any quantum link that beats Bell's test be turned into a secret code?"
+question = "Two people can share a secret key using untrusted devices if their results break Bell's limit. In the standard method, where both announce their settings, some such results are useless. If only one person announces theirs, does every Bell-breaking link give a key?"
+quote = "Whether a secure key can be distilled from all nonlocal correlations using these protocols is an open question that deserves further investigation."
+paper = "2103.02639"
+where = "Abstract or front matter"
+year = 2021
+cites = 49
+settled_by = "A key rate above zero proved for all Bell-breaking results, or a specific one for which an attack leaves no key."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime"
+
+[[problem]]
+id = "Q1063"
+title = "Is a strange quantum feature essential for a fully error-proof quantum computer?"
+question = "No single error-correcting code allows every operation in the safest, piece-by-piece way, so designers switch between codes. In one widely used family, any scheme that manages it must show contextuality: results can't be read as facts fixed in advance. Is this true of every such scheme?"
+quote = "The general case remains open"
+paper = "2502.02553"
+where = "Necessity of Strong Contextuality for Universal Transversal Gates from Code-Swit"
+year = 2025
+cites = 7
+settled_by = "A proof for all switching schemes, or one scheme with every operation and no contextuality."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching"

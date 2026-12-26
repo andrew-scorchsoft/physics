@@ -85,6 +85,7 @@
 - **In the authors' words:** "Finding better bootstrap constraints on the QCD conformal window is an interesting open problem" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Theories with 3d N.
 - **What would settle it:** A rigorous lower limit on the number of quark types from consistency of the scale-free theory that is close to the lattice estimates.
 - **Is it still open?** Bootstrap work bounds related quantities only: 1605.04052 limits the mass exponent for eight flavours. Lattice papers 2611.30669, 2611.18828 and 2608.23674 still give conflicting estimates. Looked on 2026-12-26.
+- **Also named in:** [2203.08117](https://arxiv.org/abs/2203.08117), [2005.01721](https://arxiv.org/abs/2005.01721)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. Existing bootstrap bounds are weak and the extra assumptions needed aren't known.
 - **Later papers opened:** [1605.04052](https://arxiv.org/abs/1605.04052), [2005.01721](https://arxiv.org/abs/2005.01721), [2611.30669](https://arxiv.org/abs/2611.30669), [2611.18828](https://arxiv.org/abs/2611.18828), [2608.23674](https://arxiv.org/abs/2608.23674), [2602.14489](https://arxiv.org/abs/2602.14489)
 
@@ -197,6 +198,7 @@
 - **In the authors' words:** "one of the fundamental open questions is whether a boundary between the quark-matter (Higgs) and nuclear-matter (confinement) phases actually exists" [2109.07600](https://arxiv.org/abs/2109.07600) (2021), Phase structure of QCD matter.
 - **What would settle it:** A quantity that must jump between the two phases, computed in a controlled model, or an explicit smooth path between them.
 - **Is it still open?** Model studies split: 2303.02129 supports a smooth change, 2411.03676 finds a transition only on the vortices, and 2007.08539 argued for a sharp boundary. Not settled for real quark matter. Looked on 2026-12-26.
+- **Also named in:** [2401.17489](https://arxiv.org/abs/2401.17489), [2303.02129](https://arxiv.org/abs/2303.02129)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 3. A sharp order parameter in real quark matter isn't agreed; models give both answers.
 - **Later papers opened:** [2303.02129](https://arxiv.org/abs/2303.02129), [2312.16898](https://arxiv.org/abs/2312.16898), [2411.03676](https://arxiv.org/abs/2411.03676), [2007.08539](https://arxiv.org/abs/2007.08539)
 

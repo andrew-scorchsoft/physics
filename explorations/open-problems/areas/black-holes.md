@@ -2,7 +2,7 @@
 
 # Black holes
 
-79 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+81 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0033"></a>
 ### Q0033 · Does a discrete spacetime give black holes the right entanglement entropy?
@@ -309,7 +309,7 @@
 - **In the authors' words:** "The status of the weak cosmic censorship conjecture(s) in any reasonable form is open" [2205.01680](https://arxiv.org/abs/2205.01680) (2022), Cosmic censorship: From Penrose to.
 - **What would settle it:** A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions.
 - **Is it still open?** Searched for generic proofs or stable counterexamples. 2607.07134 builds naked singularities with scalar matter without symmetry, and 2605.16235 finds some stable only for limited-smoothness data. The generic question stays open. Looked on 2026-12-26.
-- **Also named in:** [2005.07032](https://arxiv.org/abs/2005.07032), [gr-qc/9808043](https://arxiv.org/abs/gr-qc/9808043), [2505.17220](https://arxiv.org/abs/2505.17220), [2501.13180](https://arxiv.org/abs/2501.13180), [1604.06465](https://arxiv.org/abs/1604.06465)
+- **Also named in:** [2005.07032](https://arxiv.org/abs/2005.07032), [gr-qc/9808043](https://arxiv.org/abs/gr-qc/9808043), [2505.17220](https://arxiv.org/abs/2505.17220), [2501.13180](https://arxiv.org/abs/2501.13180), [1604.06465](https://arxiv.org/abs/1604.06465), [2001.11156](https://arxiv.org/abs/2001.11156)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 4, do physicists want it? 5, how sure are we that it's open? 5, suits ai agents 1, worth it even if we fall short 3. A famous conjecture that has defeated decades of work; agents can't settle the generic case.
 - **Later papers opened:** [2607.07134](https://arxiv.org/abs/2607.07134), [2605.16235](https://arxiv.org/abs/2605.16235), [2204.09891](https://arxiv.org/abs/2204.09891)
 - **Note from the check:** Very broad, famous question.
@@ -946,4 +946,24 @@
 - **The question:** In five-dimensional supergravity, space can contain bubbles held up by magnetic-like flux, without any horizon. A proof shows many steady solutions exist, but they may need fake struts to stop them collapsing. Can the numbers be tuned to remove every strut?
 - **In the authors' words:** "The question of whether the solitons produced by this corollary can be balanced to cure all conical singularities, remains open." [1904.12425](https://arxiv.org/abs/1904.12425) (2019), Statement of Main Results.
 - **What would settle it:** A solution without struts or supersymmetry found numerically, or a proof that some strut always remains.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1049"></a>
+### Q1049 · Would collapsing matter settle into a black hole with no singularity and no heat?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One modified theory of gravity gives black holes with a smooth centre and zero temperature. That could avoid the instabilities that trouble other smooth models. Does real collapse end there, and do slow-growing disturbances at the horizon ruin it?
+- **In the authors' words:** "whether extremal regular BHs are the stable endpoint of collapse; (ii) whether they exhibit the Aretakis instability and its possible endpoint" [2508.00686](https://arxiv.org/abs/2508.00686) (2025), Abstract or front matter.
+- **What would settle it:** Computer simulations of collapse in this theory, run long enough to show a stable end state or a growing instability.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1065"></a>
+### Q1065 · Is the inner boundary of a real spinning black hole always violent?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Inside a slightly disturbed spinning black hole there is an inner horizon, beyond which the future can't be predicted. It's proved that this boundary exists. It should also be singular enough to stop physics continuing past it. Is it, for typical disturbances in empty space?
+- **In the authors' words:** "who proved that the Cauchy horizon of small perturbations of Kerr is always non-empty" ... "Whether this Cauchy horizon is weakly singular or not is still open" [2001.11156](https://arxiv.org/abs/2001.11156) (2020), Introduction.
+- **What would settle it:** A proof that typical disturbances make curvature blow up along the boundary, or a family of them for which it stays gentle.
 - **Is it still open?** Later papers not checked yet.

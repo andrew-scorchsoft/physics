@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-114 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+123 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0429"></a>
 ### Q0429 · Are Einstein's gravity and string theory the only simple graviton theories?
@@ -87,6 +87,7 @@
 - **In the authors' words:** "proponents of this idea should then commit to demonstrating a proof of principle, as it is a highly non-trivial thing to ask from the theory of gravity" [2205.05708](https://arxiv.org/abs/2205.05708) (2022), The Electroweak Hierarchy Problem.
 - **What would settle it:** A solvable theory of gravity with a light scalar particle whose mass isn't pushed up by gravity, or a general argument against one.
 - **Is it still open?** Searched for a solvable gravity theory with a naturally light scalar. 2209.03305 offers an argument from causal regions, not a worked example. Looked on 2026-12-26.
+- **Also named in:** [2110.05175](https://arxiv.org/abs/2110.05175)
 - **Scores:** step towards unification 5, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. A worked example would change what people expect of gravity and the Higgs. Known two-dimensional toy models exist, but going further has no clear method.
 - **Later papers opened:** [2209.03305](https://arxiv.org/abs/2209.03305)
 
@@ -1383,4 +1384,96 @@
 - **The question:** Causal set theory grows spacetime point by point using random rules. In some rules, single points appear that every other point lies before or after, like the pinch between one universe and the next. Which rules give endless pinches, and which give none?
 - **In the authors' words:** "The question then arises of which csg models have posts: this is currently an open problem, but it is possible to suggest an answer." [1510.05612](https://arxiv.org/abs/1510.05612) (2015), Growth processes.
 - **What would settle it:** A proved condition on a rule's numbers that decides whether such pinch points keep appearing.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1027"></a>
+### Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?
+- **In the authors' words:** "which demands a positive time delay" ... "whether locality and asymptotic causality imply each other" [2412.08634](https://arxiv.org/abs/2412.08634) (2024), Abstract or front matter.
+- **What would settle it:** A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1028"></a>
+### Q1028 · Does asymptotically safe gravity respect cause and effect and conserve probability?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Asymptotic safety says gravity stays well behaved because its strengths settle to fixed values at very high energy. There is good evidence that such a point exists. It isn't known whether the low-energy physics it leads to passes the tests that causality and conservation of probability impose.
+- **In the authors' words:** "There is a critical open question, namely whether the theory is physically viable in that it respects causality and unitarity." [2405.08862](https://arxiv.org/abs/2405.08862) (2024), Abstract or front matter.
+- **What would settle it:** The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1031"></a>
+### Q1031 · Why do some gravity theories avoid infinities that nothing seems to forbid?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum gravity calculations usually give infinite answers. Two theories with extra supersymmetry stay finite at three and four loops, meaning high levels of precision, where symmetry seemed to allow an infinity. What cancels it, and does the cancellation go on?
+- **In the authors' words:** "supergravity at four loops are ultraviolet finite" ... "No satisfactory standard-symmetry explanation has been found as yet for these cases, despite some effort." [1510.03448](https://arxiv.org/abs/1510.03448) (2015), Introduction.
+- **What would settle it:** A symmetry or structural argument that predicts exactly which infinities vanish, checked against the explicit calculations.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2102.11390](https://arxiv.org/abs/2102.11390)
+
+<a id="q1037"></a>
+### Q1037 · Must gravity in three dimensions have states just below its safe black hole range?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum gravity in a three-dimensional box is described by a two-dimensional theory. At high enough energy, its number of states follows a universal black hole formula. Just above the lightest black hole there is a middle range that isn't understood. Must every such theory have at least one state there?
+- **In the authors' words:** "it is an open question whether there must be any states at all within this window" [1903.06272](https://arxiv.org/abs/1903.06272) (2019), 3d gravity and summary of existing bounds.
+- **What would settle it:** A proof from consistency rules that the range can't be empty, or an example theory in which it is.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1040"></a>
+### Q1040 · Does gravity have a magnetic partner to its newly found electric-like symmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Electromagnetism has a pair of symmetries that act on lines, one electric and one magnetic, and they explain much of its behaviour. A similar electric-like symmetry has been proposed for gravity. What is its magnetic partner, if there is one?
+- **In the authors' words:** "constructing the magnetic counterpart of our gravitational one-form symmetry stands as an open question" [2608.28736](https://arxiv.org/abs/2608.28736) (2026), Future Directions.
+- **What would settle it:** An explicit conserved operator that measures the magnetic charge and works in full, not just weak, gravity, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1054"></a>
+### Q1054 · Do hidden choices in loop quantum cosmology change what we'd see in the sky?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Loop quantum cosmology replaces the Big Bang with a bounce. Building it involves choices that ordinary physics doesn't settle, and different ones give different bounces. Do they lead to different patterns in the oldest light, or does the difference wash out?
+- **In the authors' words:** "It remains open whether the differences between the regularization prescriptions survive the bounce and the projection onto an observable CMB quantity." [2610.37790](https://arxiv.org/abs/2610.37790) (2026), Introduction.
+- **What would settle it:** One consistent calculation of the polarisation pattern for all three main versions, with the same inflation model and starting state.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1056"></a>
+### Q1056 · Can particles interact on a fuzzy spacetime without breaking relativity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum physics and gravity together suggest that points in spacetime can't be located exactly. A model of such fuzzy spacetime treats every steady observer alike as long as particles don't interact. Can interactions, including those of light and gluons, be added without spoiling that?
+- **In the authors' words:** "It is a deep open problem whether it is possible to define interactions of quantum fields on QST in such a way as to preserve Lorentz and gauge invariance." [1906.05855](https://arxiv.org/abs/1906.05855) (2019), Outlook.
+- **What would settle it:** An explicit interaction that respects both relativity and the symmetry behind the forces, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [1501.03298](https://arxiv.org/abs/1501.03298)
+
+<a id="q1066"></a>
+### Q1066 · Which purely topological theories can sit beneath a theory of gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** At very low energy, some theories contain no particles and depend only on how space is connected. Some of these turn up in string theory, while others seem impossible once gravity is included. What rule separates the allowed ones from the forbidden?
+- **In the authors' words:** "the pure 5d CS theory should be in the Swampland, while BF is not" ... "We leave the interesting question of the Swampland of low-energy tQFT's for future work." [2008.11729](https://arxiv.org/abs/2008.11729) (2020), Modulo 8 periodicity in d=8.
+- **What would settle it:** A stated rule that agrees with every known string example and rules out specific topological theories.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1069"></a>
+### Q1069 · Do different ways of getting time from clocks still agree when things interact?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In quantum gravity, time may not be basic and must be read off from a clock inside the system. Several methods for doing this agree when the clock and everything else ignore each other. Gravity acts on everything, clocks included. Do the methods still agree when there are interactions?
+- **In the authors' words:** "it is unclear to what extent this equivalence is affected by non-zero interactions" [2603.08845](https://arxiv.org/abs/2603.08845) (2026), Discussion and conclusion.
+- **What would settle it:** A simple model with an interacting clock, worked out exactly in each method and compared.
 - **Is it still open?** Later papers not checked yet.

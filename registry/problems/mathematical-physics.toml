@@ -985,7 +985,7 @@ where = "Results"
 year = 2015
 cites = 526
 settled_by = "A mathematical proof that the allowed region shrinks to one point, or a second theory with the same symmetry and knobs."
-also = []
+also = ["2509.02779", "2610.20701"]
 state = "open"
 state_note = "Searched for uniqueness proofs. 2612.37258 proposes an extremal principle that selects the Ising model, and 2610.20701 gives certified numerical bounds under stated spectrum assumptions; neither proves uniqueness."
 looked = "2026-12-26"
@@ -1876,3 +1876,65 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q1044"
+title = "Can a quantum counting formula be extended to mirror images of three-dimensional shapes?"
+question = "Some three-dimensional shapes have an attached series of whole numbers that also counts states in a quantum theory. The formula works for one class of shapes but breaks down for their mirror images. Is there a consistent definition that covers both?"
+quote = "For orientation-reversed manifolds, however, the known formulas fail to produce"
+paper = "2610.00516"
+where = "Abstract or front matter"
+year = 2026
+cites = 2
+settled_by = "A definition for mirror images that gives a proper series, doesn't depend on how the shape is described and agrees with known examples."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "is well understood for negative-definite plumbed three-manifolds"
+
+[[problem]]
+id = "Q1045"
+title = "Can it be proved that quarks stay trapped as the simulation grid gets finer?"
+question = "On a grid, quarks are trapped if a loop drawn in spacetime costs an amount that grows with its area. This is proved when the force on the grid is strong. The real world corresponds to the weak setting. Can the area rule be proved there for the strong force in four dimensions?"
+quote = "Proving that the area law holds at weak coupling remains a largely open problem above dimension two"
+paper = "2006.16229"
+where = "Introduction"
+year = 2020
+cites = 27
+settled_by = "A mathematical proof of the area rule at weak grid coupling for a non-abelian theory, first in three dimensions and then in four."
+also = ["2406.16881"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1057"
+title = "Does every state in a quantum field theory end up as separate particles?"
+question = "Physicists assume that, long after a collision, everything is just particles flying apart. In ordinary quantum mechanics this can be proved. In relativistic quantum field theory there's no general proof, even when forces are short-ranged. Is it true, and what conditions does it need?"
+quote = "the completeness of the particle interpretation in quantum field theory is still an open problem, even in the case of short range forces"
+paper = "math-ph/0011044"
+where = "Particle analysis"
+year = 2000
+cites = 18
+settled_by = "A proof for a class of interacting theories at all energies, or a sound theory with states that never become particles."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1064"
+title = "Do vast swarms of stars really follow the smooth equation used to model them?"
+question = "Galaxies and dark matter are modelled by the Vlasov-Poisson equation, which replaces countless particles with a smooth cloud. It has been derived from particles attracting by gravity only if the forces on them never get too large. Does that condition hold for typical starting arrangements?"
+quote = "whether it is satisfied for generic initial data or not, remains an open problem"
+paper = "1703.07363"
+where = "Final remarks"
+year = 2017
+cites = 5
+settled_by = "A proof that close encounters stay harmless for almost all starting arrangements, or a typical case where the smooth equation fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "a priori bound on the microscopic forces"

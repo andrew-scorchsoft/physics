@@ -663,7 +663,7 @@ where = "Bootstrapping critical gauge theories"
 year = 2023
 cites = 111
 settled_by = "A numerical bootstrap or lattice result that brackets the critical number, starting with whether it is above or below four two-component electrons."
-also = ["1805.04405"]
+also = ["1805.04405", "2509.02779"]
 state = "partly"
 state_note = "2107.09020 uses consistency rules to argue that two electron types do not give the scale-free state. 2410.05366 and 2612.19013 describe how the symmetry breaks. No rigorous bracket on the critical number was found."
 looked = "2026-12-26"
@@ -684,7 +684,7 @@ where = "3-state Potts model: toward the upper critical dimension"
 year = 2023
 cites = 111
 settled_by = "Bootstrap bounds that exclude every scale-free theory with this symmetry and the right number of tunable parameters."
-also = []
+also = ["2509.02779"]
 state = "partly"
 state_note = "2210.09091 finds the gradual version disappears near 2.5 dimensions, but not by proof. 2407.15497 finds a scale-free state with this symmetry in three dimensions, though not the magnet's transition."
 looked = "2026-12-26"
@@ -805,7 +805,7 @@ where = "Introduction"
 year = 2025
 cites = 14
 settled_by = "A small allowed region for the cubic theory with error bars fine enough to separate it from the fully symmetric one."
-also = []
+also = ["2203.08117"]
 state = "partly"
 state_note = "2604.24840 isolates the cubic state in a small quantum simulation and gives its scaling numbers. We found no small allowed region with strict error bars."
 looked = "2026-12-26"
@@ -943,7 +943,7 @@ where = "Introduction"
 year = 2022
 cites = 57
 settled_by = "A proof that the theorem holds for all theories without this kind of line charge, or a counterexample."
-also = []
+also = ["1602.07982"]
 state = "open"
 state_note = "2309.03264 links missing currents to charged line-like objects in one known case. We found no general proof and no counterexample."
 looked = "2026-12-26"
@@ -1117,7 +1117,7 @@ where = "Introduction and summary of results"
 year = 2021
 cites = 25
 settled_by = "A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can."
-also = []
+also = ["2201.02190"]
 state = "open"
 state_note = "Evidence but no proof: a phase transition in deformed SU(2) theory (2001.00023), a large-N study (2207.11162) and an expansion method (2107.00342). No lattice or bootstrap confirmation was found."
 looked = "2026-12-26"
@@ -1152,6 +1152,160 @@ where = "Non-perturbative corrections to the variance"
 year = 2022
 cites = 88
 settled_by = "A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1033"
+title = "Is there a critical state of matter that needs no tuning at all?"
+question = "Most critical points need a knob, such as temperature, set exactly right. Consistency rules for electron-like particles in three dimensions show an unexplained jump that could be a 'dead-end' theory, where nothing can push the system away. Is it a real theory, or a quirk of the method?"
+quote = "CFT remains open and merits further study"
+paper = "2203.08117"
+where = "3d Fermionic Models"
+year = 2022
+cites = 90
+settled_by = "A higher-precision or multi-quantity calculation that either isolates the theory in a small region or makes the jump disappear."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "effect couldn't fully explain the feature"
+
+[[problem]]
+id = "Q1034"
+title = "What is the simplest supersymmetric scale-free theory in four dimensions?"
+question = "Consistency rules for supersymmetric theories in four dimensions show a mysterious kink in their limits. In other cases kinks like this mark a real theory. Which theory, if any, sits here, and is it the simplest one?"
+quote = "Another intriguing target is a mysterious kink which appears in the bootstrap bound on the leading non-chiral operator appearing in the chiral-antichiral OPE."
+paper = "2203.08117"
+where = "4d Gauge Theories"
+year = 2022
+cites = 90
+settled_by = "A known construction whose properties match the kink, or sharper calculations that show the kink isn't a real theory."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1035"
+title = "Can we pin down a flat critical system that has no hidden regularity?"
+question = "Nearly all exactly solved two-dimensional critical systems are 'rational', meaning they are built from finitely many blocks. Three linked copies of a simple magnet, the three-state Potts model, seem to flow to one that isn't. Can this be proved?"
+quote = "It seems likely that this IR CFT is irrational, although this has not been proven yet."
+paper = "2509.02779"
+where = "1984 - Belavin, Polyakov, Zamolodchikov"
+year = 2025
+cites = 13
+settled_by = "A proof that the final state has infinitely many basic blocks and no larger hidden symmetry, or the discovery of such a symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "without the rationality assumption, i.e. for infinitely many Virasoro primaries"
+
+[[problem]]
+id = "Q1036"
+title = "In six dimensions, is zooming out always a one-way trip?"
+question = "In two and four dimensions, a number called a always falls as you look at a quantum theory at larger scales, so the trip can't be undone. The same is expected in six dimensions, where some of the strangest theories from string theory live. There is strong evidence for some special supersymmetric theories. Can it be proved in general?"
+quote = "it is still an open problem to establish the"
+paper = "1912.09479"
+where = "Supersymmetry and the a-theorem"
+year = 2019
+cites = 11
+settled_by = "A general proof in six dimensions, or an explicit flow between two sound theories where the number goes up."
+also = ["1506.03807"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The classification of 6d SCFTs has provided strong evidence for the"
+
+[[problem]]
+id = "Q1038"
+title = "In three dimensions, when does scale symmetry guarantee the larger conformal symmetry?"
+question = "Critical points look the same at every zoom level. Most also have conformal symmetry, a larger one that preserves angles, and precise predictions for real magnets rely on it. In three dimensions, which conditions guarantee that the larger symmetry comes too?"
+quote = "the appropriate conditions are not known, but conformal invariance appears in many examples"
+paper = "1602.07982"
+where = "Landmarks in the Space of QFTs"
+year = 2016
+cites = 509
+settled_by = "A proof from a stated list of conditions, together with examples that show what goes wrong when one is dropped."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it has been proven that Lorentz-invariance and unitarity are sufficient conditions"
+
+[[problem]]
+id = "Q1041"
+title = "Does an ordinary calculation secretly know when a material will superconduct?"
+question = "Step-by-step calculations for electrons in a metal never show the energy gap that makes a superconductor, however far they go. The conjecture is that the gap sets how fast the series blows up. This works in solvable one-dimensional models. Is it true in general, including in three dimensions?"
+quote = "we conjectured that this gap determines the large order behavior of conventional many-body perturbation theory"
+paper = "2006.05131"
+where = "text"
+year = 2020
+cites = 24
+settled_by = "High-order series for models that aren't exactly solvable, compared with their known gap."
+also = ["2209.15386"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1042"
+title = "How do you calculate effects that step-by-step methods always miss, from scratch?"
+question = "In theories like that of the strong force, the usual series diverges, and extra tiny terms must be added to get exact answers. We can sometimes guess these from the way the series fails, or read them from exact solutions. Is there a direct rule for calculating them?"
+quote = "a crucial open question will be to find a generalization of perturbation theory which makes it possible to calculate the trans-series from first principles"
+paper = "2108.02647"
+where = "Conclusions"
+year = 2021
+cites = 61
+settled_by = "A general recipe that reproduces the known extra terms in solvable models without using their exact solutions, and then works in one that isn't solvable."
+also = ["2006.05131", "2209.15386", "2112.13999"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1043"
+title = "Why does decoding a runaway series work in one theory but not its twin?"
+question = "Resurgence is a way to recover hidden physics from a series that never settles down. In two similar solvable two-dimensional theories, it succeeds in one and fails in the other when the number of fields is large. What makes the difference?"
+quote = "It would be also important to understand why resurgence seems to be so successful in the PCF model"
+paper = "2108.02647"
+where = "Conclusions"
+year = 2021
+cites = 61
+settled_by = "A stated mathematical property that holds in the first model, fails in the second and correctly predicts the outcome in a third."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1047"
+title = "Is there an exact test for whether quarks are trapped when matter is hot?"
+question = "Ordinary tests for trapped quarks fail once pairs of quarks can pop out of empty space. A newer test asks whether pulling charges apart always costs more energy with distance. It should fail in very hot matter, but nobody has found the quantity that shows this. Does one exist?"
+quote = "thereby demonstrating a sharp separation between the confinement and high temperature phases of QCD, is at present an open problem"
+paper = "1708.08979"
+where = "Finite temperature"
+year = 2017
+cites = 46
+settled_by = "A calculable quantity that simulations show changing sharply between cold and very hot matter."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1048"
+title = "How strongly do quark-like masses run at the edge of scale-free behaviour?"
+question = "With enough kinds of quark, a strong force stops trapping them and looks the same at every scale. One number, the mass anomalous dimension, says how fast masses change with scale. Its value just before trapping sets in decides whether some theories of a composite Higgs can work. What is it?"
+quote = "An open question relating to the loss of conformality in the CBZ fixed points is the anomalous mass dimension"
+paper = "2005.01721"
+where = "Bounds near the critical flavor number"
+year = 2020
+cites = 57
+settled_by = "Agreement between grid simulations, consistency bounds and series methods on its value for one theory at the edge."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

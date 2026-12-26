@@ -392,6 +392,7 @@
 - **In the authors' words:** "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level" ... "the existence of a double copy relation at loop levels is currently a completely open question" [2202.08475](https://arxiv.org/abs/2202.08475) (2022), Open problems.
 - **What would settle it:** A one-loop graviton result in anti-de Sitter space written as a square of gluon results, or a proof that no such form exists.
 - **Is it still open?** Searched for one-loop double copy in anti-de Sitter space in several wordings, on INSPIRE and the web. Only tree-level results turned up. Looked on 2026-12-26.
+- **Also named in:** [2608.23686](https://arxiv.org/abs/2608.23686)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2. Clear test, but one-loop graviton results in curved space are hard to bring to a comparable form.
 
 <a id="q0086"></a>

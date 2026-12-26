@@ -1872,7 +1872,7 @@ where = "The Electroweak Hierarchy Problem"
 year = 2022
 cites = 136
 settled_by = "A solvable theory of gravity with a light scalar particle whose mass isn't pushed up by gravity, or a general argument against one."
-also = []
+also = ["2110.05175"]
 state = "open"
 state_note = "Searched for a solvable gravity theory with a naturally light scalar. 2209.03305 offers an argument from causal regions, not a worked example."
 looked = "2026-12-26"
@@ -2182,6 +2182,144 @@ where = "Growth processes"
 year = 2015
 cites = 10
 settled_by = "A proved condition on a rule's numbers that decides whether such pinch points keep appearing."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1027"
+title = "Does 'gravity must not let you beat light' guarantee tame high-energy collisions?"
+question = "One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?"
+quote = "whether locality and asymptotic causality imply each other"
+paper = "2412.08634"
+where = "Abstract or front matter"
+year = 2024
+cites = 16
+settled_by = "A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "which demands a positive time delay"
+
+[[problem]]
+id = "Q1028"
+title = "Does asymptotically safe gravity respect cause and effect and conserve probability?"
+question = "Asymptotic safety says gravity stays well behaved because its strengths settle to fixed values at very high energy. There is good evidence that such a point exists. It isn't known whether the low-energy physics it leads to passes the tests that causality and conservation of probability impose."
+quote = "There is a critical open question, namely whether the theory is physically viable in that it respects causality and unitarity."
+paper = "2405.08862"
+where = "Abstract or front matter"
+year = 2024
+cites = 28
+settled_by = "The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1031"
+title = "Why do some gravity theories avoid infinities that nothing seems to forbid?"
+question = "Quantum gravity calculations usually give infinite answers. Two theories with extra supersymmetry stay finite at three and four loops, meaning high levels of precision, where symmetry seemed to allow an infinity. What cancels it, and does the cancellation go on?"
+quote = "No satisfactory standard-symmetry explanation has been found as yet for these cases, despite some effort."
+paper = "1510.03448"
+where = "Introduction"
+year = 2015
+cites = 82
+settled_by = "A symmetry or structural argument that predicts exactly which infinities vanish, checked against the explicit calculations."
+also = ["2102.11390"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "supergravity at four loops are ultraviolet finite"
+
+[[problem]]
+id = "Q1037"
+title = "Must gravity in three dimensions have states just below its safe black hole range?"
+question = "Quantum gravity in a three-dimensional box is described by a two-dimensional theory. At high enough energy, its number of states follows a universal black hole formula. Just above the lightest black hole there is a middle range that isn't understood. Must every such theory have at least one state there?"
+quote = "it is an open question whether there must be any states at all within this window"
+paper = "1903.06272"
+where = "3d gravity and summary of existing bounds"
+year = 2019
+cites = 95
+settled_by = "A proof from consistency rules that the range can't be empty, or an example theory in which it is."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1040"
+title = "Does gravity have a magnetic partner to its newly found electric-like symmetry?"
+question = "Electromagnetism has a pair of symmetries that act on lines, one electric and one magnetic, and they explain much of its behaviour. A similar electric-like symmetry has been proposed for gravity. What is its magnetic partner, if there is one?"
+quote = "constructing the magnetic counterpart of our gravitational one-form symmetry stands as an open question"
+paper = "2608.28736"
+where = "Future Directions"
+year = 2026
+cites = 2
+settled_by = "An explicit conserved operator that measures the magnetic charge and works in full, not just weak, gravity, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1054"
+title = "Do hidden choices in loop quantum cosmology change what we'd see in the sky?"
+question = "Loop quantum cosmology replaces the Big Bang with a bounce. Building it involves choices that ordinary physics doesn't settle, and different ones give different bounces. Do they lead to different patterns in the oldest light, or does the difference wash out?"
+quote = "It remains open whether the differences between the regularization prescriptions survive the bounce and the projection onto an observable CMB quantity."
+paper = "2610.37790"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "One consistent calculation of the polarisation pattern for all three main versions, with the same inflation model and starting state."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1056"
+title = "Can particles interact on a fuzzy spacetime without breaking relativity?"
+question = "Quantum physics and gravity together suggest that points in spacetime can't be located exactly. A model of such fuzzy spacetime treats every steady observer alike as long as particles don't interact. Can interactions, including those of light and gluons, be added without spoiling that?"
+quote = "It is a deep open problem whether it is possible to define interactions of quantum fields on QST in such a way as to preserve Lorentz and gauge invariance."
+paper = "1906.05855"
+where = "Outlook"
+year = 2019
+cites = 5
+settled_by = "An explicit interaction that respects both relativity and the symmetry behind the forces, or a proof that none exists."
+also = ["1501.03298"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1066"
+title = "Which purely topological theories can sit beneath a theory of gravity?"
+question = "At very low energy, some theories contain no particles and depend only on how space is connected. Some of these turn up in string theory, while others seem impossible once gravity is included. What rule separates the allowed ones from the forbidden?"
+quote = "We leave the interesting question of the Swampland of low-energy tQFT's for future work."
+paper = "2008.11729"
+where = "Modulo 8 periodicity in d=8"
+year = 2020
+cites = 171
+settled_by = "A stated rule that agrees with every known string example and rules out specific topological theories."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the pure 5d CS theory should be in the Swampland, while BF is not"
+
+[[problem]]
+id = "Q1069"
+title = "Do different ways of getting time from clocks still agree when things interact?"
+question = "In quantum gravity, time may not be basic and must be read off from a clock inside the system. Several methods for doing this agree when the clock and everything else ignore each other. Gravity acts on everything, clocks included. Do the methods still agree when there are interactions?"
+quote = "it is unclear to what extent this equivalence is affected by non-zero interactions"
+paper = "2603.08845"
+where = "Discussion and conclusion"
+year = 2026
+cites = 3
+settled_by = "A simple model with an interacting clock, worked out exactly in each method and compared."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

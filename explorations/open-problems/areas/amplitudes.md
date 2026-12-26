@@ -2,7 +2,7 @@
 
 # Particle scattering and its rules
 
-45 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+53 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0209"></a>
 ### Q0209 · Does black hole formation close the gap between consistency limits and string theory?
@@ -63,7 +63,7 @@
 - **In the authors' words:** "Here we conjecture that this duality persists to all quantum loop orders" [1004.0476](https://arxiv.org/abs/1004.0476) (2010), Abstract or front matter.
 - **What would settle it:** A proof that the arrangement exists at every loop order, or a specific amplitude for which it provably cannot.
 - **Is it still open?** For pure gluons, local arrangements are ruled out at two loops with four gluons (2309.16558) and, in a preprint, at one loop with six (2609.10693). The double copy still works with extra correction terms (2108.03030). Supersymmetric theories remain unproven. Looked on 2026-12-26.
-- **Also named in:** [1901.08563](https://arxiv.org/abs/1901.08563)
+- **Also named in:** [1901.08563](https://arxiv.org/abs/1901.08563), [2204.06547](https://arxiv.org/abs/2204.06547), [2102.11390](https://arxiv.org/abs/2102.11390)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 5. Famous gravity-gauge link. Ruled out in local pure-gluon form; supersymmetric cases need very large loop computations.
 - **Later papers opened:** [2309.16558](https://arxiv.org/abs/2309.16558), [2609.10693](https://arxiv.org/abs/2609.10693), [2108.03030](https://arxiv.org/abs/2108.03030), [2608.05973](https://arxiv.org/abs/2608.05973)
 - **Note from the check:** The strong form looks false for pure gluon theory; the answer depends on whether non-local pieces are allowed.
@@ -125,6 +125,7 @@
 - **In the authors' words:** "it is not yet known whether the same language gives a complete description of generic non-self-dual, loop-level gravitational scattering" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), Twistor methods.
 - **What would settle it:** A twistor formula for a mixed-handed graviton amplitude at one loop or beyond that agrees with the standard result.
 - **Is it still open?** Searched twistor gravity at loop level. 2611.12096 gives two-loop gravity amplitudes with a chiral fermion, but only when all gravitons share one handedness. No mixed-handed twistor loop formula found. Looked on 2026-12-26.
+- **Also named in:** [2204.06547](https://arxiv.org/abs/2204.06547)
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. Big prize, but mixed-handed loop amplitudes have resisted twistor methods for decades.
 - **Later papers opened:** [2611.12096](https://arxiv.org/abs/2611.12096)
 
@@ -185,7 +186,7 @@
 - **In the authors' words:** "A natural expectation is that the kinematic Jacobi identities are due to an infinite-dimensional Lie algebra" ... "Finding a complete description of such an algebra remains an open challenge" [2203.13013](https://arxiv.org/abs/2203.13013) (2022), Conclusions.
 - **What would settle it:** An explicit algebra whose rules generate the motion parts of gluon amplitudes for any number of particles in the full theory.
 - **Is it still open?** At tree level, 2111.15649 gives an explicit algebra and all numerators for any number of gluons, and 2612.22944 gives Lagrangians that generate them. Loops, and a clear meaning for the symmetry, remain open. Looked on 2026-12-26.
-- **Also named in:** [1708.07056](https://arxiv.org/abs/1708.07056), [2612.21964](https://arxiv.org/abs/2612.21964), [2306.13687](https://arxiv.org/abs/2306.13687)
+- **Also named in:** [1708.07056](https://arxiv.org/abs/1708.07056), [2612.21964](https://arxiv.org/abs/2612.21964), [2306.13687](https://arxiv.org/abs/2306.13687), [2608.28736](https://arxiv.org/abs/2608.28736)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 5, how sure are we that it's open? 2, suits ai agents 4, worth it even if we fall short 4. Tree level is solved; extending the algebra to loops has resisted several strong groups.
 - **Later papers opened:** [2111.15649](https://arxiv.org/abs/2111.15649), [2403.04614](https://arxiv.org/abs/2403.04614), [2612.22944](https://arxiv.org/abs/2612.22944), [2508.17933](https://arxiv.org/abs/2508.17933)
 - **Note from the check:** The tree-level answer (2111.15649) is older than the source.
@@ -212,6 +213,7 @@
 - **In the authors' words:** "genuine five-point contact terms begin to contribute" ... "These terms remain unknown, and no systematic method for constructing them for the Kerr black hole at the point of writing exists" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Conclusions and Outlook.
 - **What would settle it:** A method that produces these five-point terms and agrees with the exact equation for waves around a spinning black hole (the Teukolsky equation).
 - **Is it still open?** 2610.40101 fixes the simpler four-point contact terms to sixth order from black hole perturbation theory, but not the five-point ones asked about. 2608.18218 covers five points only at low spin. Looked on 2026-12-26.
+- **Also named in:** [2005.03071](https://arxiv.org/abs/2005.03071), [2608.28736](https://arxiv.org/abs/2608.28736)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 4. Specialist teams are extracting these terms from black hole perturbation theory; five points is a large step.
 - **Later papers opened:** [2603.04214](https://arxiv.org/abs/2603.04214), [2610.40101](https://arxiv.org/abs/2610.40101), [2608.18218](https://arxiv.org/abs/2608.18218), [2512.24549](https://arxiv.org/abs/2512.24549)
 
@@ -336,6 +338,7 @@
 - **In the authors' words:** "the optimal S-matrices at this point of the Matrioska choose to" ... "Would be fascinating to find out what these states are in case they have a physical meaning" [2404.10812](https://arxiv.org/abs/2404.10812) (2024), Discussion.
 - **What would settle it:** A larger calculation that includes the extra state and compares it with computer simulations of the force tube.
 - **Is it still open?** Searched flux tube bootstrap and lattice work. The source paper's extra state has not been followed up in anything we found. Lattice spectra (2411.03435) are described with only the known ripples and one axion. Looked on 2026-12-26.
+- **Also named in:** [1906.08098](https://arxiv.org/abs/1906.08098)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. First calculation: rebuild the flux tube bootstrap at the extreme point and add the extra state to spectrum predictions.
 - **Later papers opened:** [2602.15097](https://arxiv.org/abs/2602.15097), [2411.03435](https://arxiv.org/abs/2411.03435)
 
@@ -409,6 +412,7 @@
 - **In the authors' words:** "they do not respect the detailed analytic structure of the scattering amplitude" ... "what is the relationship between the solutions to the" [2601.22145](https://arxiv.org/abs/2601.22145) (2026), Space of solutions.
 - **What would settle it:** Solutions of the strict equations that approach the known extreme values, or a gap showing that the extremes are not physical.
 - **Is it still open?** Searched strict-unitarity and neural bootstrap papers. 2607.24922 builds other fully unitary examples. Nothing found shows strict solutions approaching the known extreme values. Looked on 2026-12-26.
+- **Also named in:** [2303.08839](https://arxiv.org/abs/2303.08839), [2006.08221](https://arxiv.org/abs/2006.08221)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 5, suits ai agents 3, worth it even if we fall short 3. First calculation: iterate the strict unitarity equations in low dimensions towards known extreme amplitudes. Convergence is delicate.
 - **Later papers opened:** [2601.22145](https://arxiv.org/abs/2601.22145), [2607.24922](https://arxiv.org/abs/2607.24922)
 
@@ -553,4 +557,85 @@
 - **The question:** Gluon collision formulas arranged in a special way can be squared to give graviton collisions. The arrangement is known up to four rounds of quantum correction, but nobody has found it at five or six. Does it exist there?
 - **In the authors' words:** "known at the four-point level through four loops and for five-point amplitudes at least through two loops" ... "finding the corresponding Jacobi-satisfying numerators remains a technically difficult open problem" [2211.00638](https://arxiv.org/abs/2211.00638) (2022), Introduction.
 - **What would settle it:** An explicit five-loop arrangement found by computer algebra, or a proof that the needed equations have no solution.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1020"></a>
+### Q1020 · Can particle collision odds be read off as the volume of a shape?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In one highly symmetric theory, collision formulas can be computed from a geometric object called the amplituhedron. In simple cases there is a partner shape, the dual, whose volume is the answer. Does a dual exist for the whole amplituhedron, and what is it?
+- **In the authors' words:** "The dual amplituhedron has been also studied from different perspectives but the actual construction is still a big open question." [2203.13018](https://arxiv.org/abs/2203.13018) (2022), Positive geometry of chiral integrals and the dual Amplituhedron.
+- **What would settle it:** An explicit dual shape whose volume gives the known collision formulas, or a proof that none can exist.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1021"></a>
+### Q1021 · Do many-particle consistency rules rule out one last rival to string theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A family of formulas deforms string theory's collision formulas with one unknown function. New rules linking collisions of 4, 5, 6 and more particles force that function to vanish at the lowest three mass levels. Does it vanish at every level, leaving only string theory?
+- **In the authors' words:** "regardless of the enhanced degeneracy of this model, and offers further evidence for the rigidity of string theory" ... "but we leave the investigation of this possibility to future work" [2505.05553](https://arxiv.org/abs/2505.05553) (2025), Deformed Worldsheet Amplitudes.
+- **What would settle it:** The same matrix conditions worked out to higher levels, ending in a proof for all levels or a surviving rival.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1022"></a>
+### Q1022 · Do checks on many-particle collisions rule out the most elastic theories?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some collision formulas pass every known two-particle test while making as few new particles as the method allows. They sit very close to the edge of what is allowed, but seem slightly non-local, meaning that things act on each other across a gap. Do the rules for collisions with more particles exclude them?
+- **In the authors' words:** "We expect that the 2QE amplitudes could be excluded using multi-particle unitarity and it would be very interesting to show this explicitly." [2303.08839](https://arxiv.org/abs/2303.08839) (2023), Open directions.
+- **What would settle it:** A computed violation of probability conservation in a process with extra particles, or an explicit consistent completion.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1023"></a>
+### Q1023 · Can a full graviton collision formula be built that conserves probability?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A numerical method builds collision formulas for simple particles by repeatedly enforcing conservation of probability and the symmetry between the different ways to view a collision. Can it be made to work for gravitons, including the long-range behaviour that gravity must have when particles pass far apart?
+- **In the authors' words:** "Turning to gravity, it would be very interesting to construct quasi-elastic amplitudes in this case as well." ... "These tentative amplitudes would be both crossing-symmetric and eikonalize correctly." [2303.08839](https://arxiv.org/abs/2303.08839) (2023), Open directions.
+- **What would settle it:** A converged numerical graviton formula that meets both conditions and matches gravity at long range, or a clear reason why the method fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1024"></a>
+### Q1024 · Are particle collision formulas as smooth as physicists assume?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Modern limits on particle theories assume 'maximal analyticity': collision formulas are smooth functions except where real particles can be made. This fits everything checked so far for the lightest particles, but even the proof order by order has a gap. Can it be proved, or does some theory break it?
+- **In the authors' words:** "However it is important to keep in mind that it has not been proven." ... "The original attempts to prove maximal analyticity in perturbation theory were later found to have a loophole" [2006.08221](https://arxiv.org/abs/2006.08221) (2020), Analyticity.
+- **What would settle it:** A complete proof, at least at every order of the step-by-step expansion, or an explicit diagram or theory with an extra singularity.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2303.08839](https://arxiv.org/abs/2303.08839)
+
+<a id="q1025"></a>
+### Q1025 · Is there a proven limit on graviton collisions in our four dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many limits on low-energy physics with gravity assume that graviton collision strength grows more slowly than energy to the fourth power. This has been derived when spacetime has more than four dimensions. In four, gravity's long reach spoils the argument. Does the limit still hold for a suitable, finite quantity?
+- **In the authors' words:** "has to be regarded as an extra assumption at this stage" ... "we do not want to make such beforehand assumption on the UV behavior of the scattering amplitude" [2205.13332](https://arxiv.org/abs/2205.13332) (2022), Dispersions relations with graviton exchange.
+- **What would settle it:** A derivation for a well-defined four-dimensional quantity, or a consistent example that grows faster.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1029"></a>
+### Q1029 · Is an electrically charged black hole the 'square' of something simpler?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many solutions of gravity can be built from two copies of a theory like electromagnetism. This 'double copy' is not known to work for pure gravity plus ordinary light, whose spinning charged black hole is the Kerr-Newman solution. Do that theory's collision formulas split into two simpler halves?
+- **In the authors' words:** "Whether or not the black hole can be understood as a double copy follows directly from whether or not the relevant Einstein-Maxwell scattering amplitudes can be understood as a double copy, which is an open question." [2109.07866](https://arxiv.org/abs/2109.07866) (2021), Not quite Weyl double copy for Kerr-Newman.
+- **What would settle it:** A pair of simpler theories that reproduces its collision formulas, or a proof at some number of particles that no pair can.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1030"></a>
+### Q1030 · Does every gluon tunnelling event have a matching curved space?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Instantons are exact solutions of the strong force's equations that describe quantum tunnelling. Gravity has similar exact solutions. The double copy, which turns gluon physics into gravity, links some of the two sets. Does it link every one?
+- **In the authors' words:** "Whether every non-abelian instanton has a gravitational double copy remains an open question." [2608.23686](https://arxiv.org/abs/2608.23686) (2026), Non-perturbative self-dual solutions.
+- **What would settle it:** A map that works for all of them, or one instanton shown to have no gravitational partner.
 - **Is it still open?** Later papers not checked yet.

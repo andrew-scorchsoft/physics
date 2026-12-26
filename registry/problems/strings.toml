@@ -2186,3 +2186,34 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "This tension between lowering the dS coefficient and the presence of tachyons is reminiscent of the refined dS conjecture"
+
+[[problem]]
+id = "Q1039"
+title = "Does special arithmetic reveal which string theory shapes can be solved exactly?"
+question = "A few of the hidden shapes in string theory give theories that can be solved exactly. An old conjecture says these are shapes with an unusual number symmetry called complex multiplication. Counterexamples show that it's false as stated. Is there a corrected version that is true?"
+quote = "it is still an open question whether some refinement might work at least in some class of higher dimensional CYs"
+paper = "2605.30418"
+where = "Concluding remarks and Outlook"
+year = 2026
+cites = 2
+settled_by = "A precise revised statement that is proved, or that survives a check of every known solvable case in one class of shapes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1055"
+title = "Does every string theory universe decay before it fills with chance observers?"
+question = "If a universe lasts long enough, random fluctuations could make more fleeting observers than evolution does, and then we couldn't trust our own memories. One escape is for every such universe to decay first. Does string theory's huge collection of universes obey this rule?"
+quote = "Whether such conditions are satisfied in the string landscape remains an open question."
+paper = "2106.12590"
+where = "Quasi-equilibrium eternal inflation"
+year = 2021
+cites = 17
+settled_by = "Lower limits on decay rates for well-understood families of string universes, compared with the rate for chance observers, or one long-lived counterexample."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "should have a larger decay rate than the fastest BB production rate"

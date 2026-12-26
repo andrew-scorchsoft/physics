@@ -98,7 +98,7 @@
 - **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
 - **What would settle it:** A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated.
 - **Is it still open?** A cut-off is seen in public data, but its place is disputed: near 44 solar masses in 2509.04637, about 68 in 2510.22698, with a new low-spin group between. Catalogue papers 2605.27226 and 2612.23189 still find steepening, not one agreed edge. Looked on 2026-12-26.
-- **Also named in:** [2406.19044](https://arxiv.org/abs/2406.19044)
+- **Also named in:** [2406.19044](https://arxiv.org/abs/2406.19044), [2506.09154](https://arxiv.org/abs/2506.09154), [1910.12874](https://arxiv.org/abs/1910.12874)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: refit masses and spins in the public catalogue. Very crowded, with results that depend on the model.
 - **Later papers opened:** [2509.04637](https://arxiv.org/abs/2509.04637), [2510.22698](https://arxiv.org/abs/2510.22698), [2605.27226](https://arxiv.org/abs/2605.27226), [2612.23189](https://arxiv.org/abs/2612.23189), [2612.23941](https://arxiv.org/abs/2612.23941), [2607.22011](https://arxiv.org/abs/2607.22011)
 
@@ -395,7 +395,7 @@
 - **In the authors' words:** "This is the basis for hypothesizing the LMG in the astrophysical mass distribution" ... "it is still unclear whether the existence of such a gap is supported by any solid theoretical or observational evidence" [2311.06061](https://arxiv.org/abs/2311.06061) (2023), Astrophysical implications of the new events.
 - **What would settle it:** A joint study of public merger data and X-ray binary masses that allows for selection effects and measurement errors in both.
 - **Is it still open?** 2507.09099 finds no gap in merger data, with a peak at the low end of black hole masses; 2612.23189 updates the data. A joint study with X-ray binaries and their selection effects was not found. Looked on 2026-12-26.
-- **Also named in:** [2301.07780](https://arxiv.org/abs/2301.07780)
+- **Also named in:** [2301.07780](https://arxiv.org/abs/2301.07780), [2202.01903](https://arxiv.org/abs/2202.01903), [2112.10237](https://arxiv.org/abs/2112.10237), [2607.05972](https://arxiv.org/abs/2607.05972)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 4. First calculation: hierarchical fit of public merger and X-ray binary masses with selection. Large collaborations already work on it.
 - **Later papers opened:** [2507.09099](https://arxiv.org/abs/2507.09099), [2612.23189](https://arxiv.org/abs/2612.23189)
 

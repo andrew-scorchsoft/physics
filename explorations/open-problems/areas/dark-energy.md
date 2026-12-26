@@ -2,7 +2,7 @@
 
 # Dark energy and modified gravity
 
-25 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+26 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0529"></a>
 ### Q0529 · Does a new cure for the vacuum energy problem hide an unstable particle?
@@ -74,6 +74,7 @@
 - **In the authors' words:** "An important open question in interacting DM/DE models is in which direction is transferred the energy" [1603.08299](https://arxiv.org/abs/1603.08299) (2016), On the direction of the interaction..
 - **What would settle it:** A joint fit to public expansion and galaxy growth data that lets the flow run either way or change sign, with a check from heat and entropy arguments.
 - **Is it still open?** 2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction. Looked on 2026-12-26.
+- **Also named in:** [2509.04495](https://arxiv.org/abs/2509.04495)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 4. First calculation: sign-free joint fit to public supernova, BAO and growth data. Crowded, and data can't yet decide.
 - **Later papers opened:** [2506.18477](https://arxiv.org/abs/2506.18477), [2612.08161](https://arxiv.org/abs/2612.08161), [2612.13793](https://arxiv.org/abs/2612.13793)
 
@@ -185,6 +186,7 @@
 - **In the authors' words:** "How does one account for such many particle systems?" ... "The answer is not known and given the role of non-linearities in the Vainshtein mechanism the problem may well be very complicated" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), From strong coupling to  the Vainshtein mechanism.
 - **What would settle it:** A proof or simulation that gives the shielded region of many bodies in terms of their masses and spacing, including the full theory's corrections.
 - **Is it still open?** 1209.3364 and 1905.07340 solve two bodies and find the shielding does not simply add. 1408.4759 shows shape matters. We found no general rule for many bodies. Looked on 2026-12-26.
+- **Also named in:** [1905.09687](https://arxiv.org/abs/1905.09687)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: solve cubic Galileon screening for many point masses on a grid. Useful only for one theory family.
 - **Later papers opened:** [1905.07340](https://arxiv.org/abs/1905.07340), [1209.3364](https://arxiv.org/abs/1209.3364), [1408.4759](https://arxiv.org/abs/1408.4759), [1306.3219](https://arxiv.org/abs/1306.3219), [2003.02648](https://arxiv.org/abs/2003.02648)
 - **Note from the check:** Two-body results of 2012 are in part a repeat of the question.
@@ -312,3 +314,13 @@
 - **Is it still open?** 2611.38373 states it has no mechanism for the mirror matter if made after the light elements formed. 2502.14981 makes mirror matter much earlier, for another purpose. We found no late mechanism. Looked on 2026-12-26.
 - **Scores:** step towards unification 1, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 2. Model-building repair for one dark-energy idea, raised only by its source.
 - **Later papers opened:** [2611.38373](https://arxiv.org/abs/2611.38373), [2502.14981](https://arxiv.org/abs/2502.14981)
+
+<a id="q1032"></a>
+### Q1032 · Are any theories of dark energy secretly a 'square' of simpler ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The double copy builds gravity from two copies of a simpler theory, and it links a growing web of theories. Some dark energy models add a field to gravity to speed up the expansion of the universe. Do any of these models belong to the web?
+- **In the authors' words:** "those that drive the accelerated expansion at late times" ... "Whether these theories are within the web of theories related through double-copy relations is an open question." [2204.06547](https://arxiv.org/abs/2204.06547) (2022), Double Copy and Cosmology.
+- **What would settle it:** Collision formulas for the leading dark energy models tested for whether they split into two simpler halves.
+- **Is it still open?** Later papers not checked yet.

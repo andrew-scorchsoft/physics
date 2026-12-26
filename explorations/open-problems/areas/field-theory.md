@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-59 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+69 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0476"></a>
 ### Q0476 · Why does a space-based helium experiment disagree with exact theory?
@@ -48,6 +48,7 @@
 - **In the authors' words:** "A still open question is whether non-supersymmetric ones exist." ... "Investigations in this direction have been done mostly using the" [2109.02662](https://arxiv.org/abs/2109.02662) (2021), Introduction and summary of results.
 - **What would settle it:** A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can.
 - **Is it still open?** Evidence but no proof: a phase transition in deformed SU(2) theory (2001.00023), a large-N study (2207.11162) and an expansion method (2107.00342). No lattice or bootstrap confirmation was found. Looked on 2026-12-26.
+- **Also named in:** [2201.02190](https://arxiv.org/abs/2201.02190)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 4. A clean yes or no, but it needs large lattice runs or a hard bootstrap. Matters mainly for field theory in five dimensions.
 - **Later papers opened:** [2001.00023](https://arxiv.org/abs/2001.00023), [2207.11162](https://arxiv.org/abs/2207.11162), [2107.00342](https://arxiv.org/abs/2107.00342)
 
@@ -72,7 +73,7 @@
 - **In the authors' words:** "it is believed that the theories will flow to an IR CFT at large" ... "Determining the precise extent of the conformal window of these theories" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), Bootstrapping critical gauge theories.
 - **What would settle it:** A numerical bootstrap or lattice result that brackets the critical number, starting with whether it is above or below four two-component electrons.
 - **Is it still open?** 2107.09020 uses consistency rules to argue that two electron types do not give the scale-free state. 2410.05366 and 2612.19013 describe how the symmetry breaks. No rigorous bracket on the critical number was found. Looked on 2026-12-26.
-- **Also named in:** [1805.04405](https://arxiv.org/abs/1805.04405)
+- **Also named in:** [1805.04405](https://arxiv.org/abs/1805.04405), [2509.02779](https://arxiv.org/abs/2509.02779)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. Wanted by lattice, bootstrap and materials groups; strong teams have pushed the numerics with only partial brackets.
 - **Later papers opened:** [2107.09020](https://arxiv.org/abs/2107.09020), [2410.05366](https://arxiv.org/abs/2410.05366), [2612.19013](https://arxiv.org/abs/2612.19013)
 - **Note from the check:** 2107.09020 is older than the source.
@@ -368,6 +369,7 @@
 - **In the authors' words:** "It is a long-standing question to determine to what extent, or under what conditions, this theorem holds in Quantum Field Theory" [2205.03412](https://arxiv.org/abs/2205.03412) (2022), Introduction.
 - **What would settle it:** A proof that the theorem holds for all theories without this kind of line charge, or a counterexample.
 - **Is it still open?** 2309.03264 links missing currents to charged line-like objects in one known case. We found no general proof and no counterexample. Looked on 2026-12-26.
+- **Also named in:** [1602.07982](https://arxiv.org/abs/1602.07982)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3. A general proof needs axiomatic field theory. No obvious first calculation beyond hunting for a counterexample among free fields.
 - **Later papers opened:** [2309.03264](https://arxiv.org/abs/2309.03264)
 - **Note from the check:** 2309.03264 is by the same authors as the source.
@@ -552,6 +554,7 @@
 - **In the authors' words:** "It would be desirable to isolate the cubic theory in an island for high-precision study with the numerical conformal bootstrap" [2507.05338](https://arxiv.org/abs/2507.05338) (2025), Introduction.
 - **What would settle it:** A small allowed region for the cubic theory with error bars fine enough to separate it from the fully symmetric one.
 - **Is it still open?** 2604.24840 isolates the cubic state in a small quantum simulation and gives its scaling numbers. We found no small allowed region with strict error bars. Looked on 2026-12-26.
+- **Also named in:** [2203.08117](https://arxiv.org/abs/2203.08117)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 2, worth it even if we fall short 2. Needs very large bootstrap runs beyond four cores.
 - **Later papers opened:** [2604.24840](https://arxiv.org/abs/2604.24840)
 
@@ -576,6 +579,7 @@
 - **In the authors' words:** "The 3-state Potts model has a second-order phase transition in" ... "It would be interesting to get a bootstrap proof of this fact, ruling out the existence of" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), 3-state Potts model: toward the upper critical dimension.
 - **What would settle it:** Bootstrap bounds that exclude every scale-free theory with this symmetry and the right number of tunable parameters.
 - **Is it still open?** 2210.09091 finds the gradual version disappears near 2.5 dimensions, but not by proof. 2407.15497 finds a scale-free state with this symmetry in three dimensions, though not the magnet's transition. Looked on 2026-12-26.
+- **Also named in:** [2509.02779](https://arxiv.org/abs/2509.02779)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 2. A bootstrap exclusion may be impossible, since a scale-free state with this symmetry has been found.
 - **Later papers opened:** [2210.09091](https://arxiv.org/abs/2210.09091), [2407.15497](https://arxiv.org/abs/2407.15497), [2501.14320](https://arxiv.org/abs/2501.14320)
 - **Note from the check:** 2210.09091 is older than the source. 2407.15497 means a full exclusion may be impossible.
@@ -719,4 +723,107 @@
 - **The question:** Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?
 - **In the authors' words:** "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action" [2201.05093](https://arxiv.org/abs/2201.05093) (2022), Non-perturbative corrections to the variance.
 - **What would settle it:** A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1033"></a>
+### Q1033 · Is there a critical state of matter that needs no tuning at all?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Most critical points need a knob, such as temperature, set exactly right. Consistency rules for electron-like particles in three dimensions show an unexplained jump that could be a 'dead-end' theory, where nothing can push the system away. Is it a real theory, or a quirk of the method?
+- **In the authors' words:** "effect couldn't fully explain the feature" ... "CFT remains open and merits further study" [2203.08117](https://arxiv.org/abs/2203.08117) (2022), 3d Fermionic Models.
+- **What would settle it:** A higher-precision or multi-quantity calculation that either isolates the theory in a small region or makes the jump disappear.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1034"></a>
+### Q1034 · What is the simplest supersymmetric scale-free theory in four dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Consistency rules for supersymmetric theories in four dimensions show a mysterious kink in their limits. In other cases kinks like this mark a real theory. Which theory, if any, sits here, and is it the simplest one?
+- **In the authors' words:** "Another intriguing target is a mysterious kink which appears in the bootstrap bound on the leading non-chiral operator appearing in the chiral-antichiral OPE." [2203.08117](https://arxiv.org/abs/2203.08117) (2022), 4d Gauge Theories.
+- **What would settle it:** A known construction whose properties match the kink, or sharper calculations that show the kink isn't a real theory.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1035"></a>
+### Q1035 · Can we pin down a flat critical system that has no hidden regularity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Nearly all exactly solved two-dimensional critical systems are 'rational', meaning they are built from finitely many blocks. Three linked copies of a simple magnet, the three-state Potts model, seem to flow to one that isn't. Can this be proved?
+- **In the authors' words:** "It seems likely that this IR CFT is irrational, although this has not been proven yet." ... "without the rationality assumption, i.e. for infinitely many Virasoro primaries" [2509.02779](https://arxiv.org/abs/2509.02779) (2025), 1984 - Belavin, Polyakov, Zamolodchikov.
+- **What would settle it:** A proof that the final state has infinitely many basic blocks and no larger hidden symmetry, or the discovery of such a symmetry.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1036"></a>
+### Q1036 · In six dimensions, is zooming out always a one-way trip?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In two and four dimensions, a number called a always falls as you look at a quantum theory at larger scales, so the trip can't be undone. The same is expected in six dimensions, where some of the strangest theories from string theory live. There is strong evidence for some special supersymmetric theories. Can it be proved in general?
+- **In the authors' words:** "The classification of 6d SCFTs has provided strong evidence for the" ... "it is still an open problem to establish the" [1912.09479](https://arxiv.org/abs/1912.09479) (2019), Supersymmetry and the a-theorem.
+- **What would settle it:** A general proof in six dimensions, or an explicit flow between two sound theories where the number goes up.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [1506.03807](https://arxiv.org/abs/1506.03807)
+
+<a id="q1038"></a>
+### Q1038 · In three dimensions, when does scale symmetry guarantee the larger conformal symmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Critical points look the same at every zoom level. Most also have conformal symmetry, a larger one that preserves angles, and precise predictions for real magnets rely on it. In three dimensions, which conditions guarantee that the larger symmetry comes too?
+- **In the authors' words:** "it has been proven that Lorentz-invariance and unitarity are sufficient conditions" ... "the appropriate conditions are not known, but conformal invariance appears in many examples" [1602.07982](https://arxiv.org/abs/1602.07982) (2016), Landmarks in the Space of QFTs.
+- **What would settle it:** A proof from a stated list of conditions, together with examples that show what goes wrong when one is dropped.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1041"></a>
+### Q1041 · Does an ordinary calculation secretly know when a material will superconduct?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Step-by-step calculations for electrons in a metal never show the energy gap that makes a superconductor, however far they go. The conjecture is that the gap sets how fast the series blows up. This works in solvable one-dimensional models. Is it true in general, including in three dimensions?
+- **In the authors' words:** "we conjectured that this gap determines the large order behavior of conventional many-body perturbation theory" [2006.05131](https://arxiv.org/abs/2006.05131) (2020), text.
+- **What would settle it:** High-order series for models that aren't exactly solvable, compared with their known gap.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2209.15386](https://arxiv.org/abs/2209.15386)
+
+<a id="q1042"></a>
+### Q1042 · How do you calculate effects that step-by-step methods always miss, from scratch?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In theories like that of the strong force, the usual series diverges, and extra tiny terms must be added to get exact answers. We can sometimes guess these from the way the series fails, or read them from exact solutions. Is there a direct rule for calculating them?
+- **In the authors' words:** "a crucial open question will be to find a generalization of perturbation theory which makes it possible to calculate the trans-series from first principles" [2108.02647](https://arxiv.org/abs/2108.02647) (2021), Conclusions.
+- **What would settle it:** A general recipe that reproduces the known extra terms in solvable models without using their exact solutions, and then works in one that isn't solvable.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2006.05131](https://arxiv.org/abs/2006.05131), [2209.15386](https://arxiv.org/abs/2209.15386), [2112.13999](https://arxiv.org/abs/2112.13999)
+
+<a id="q1043"></a>
+### Q1043 · Why does decoding a runaway series work in one theory but not its twin?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Resurgence is a way to recover hidden physics from a series that never settles down. In two similar solvable two-dimensional theories, it succeeds in one and fails in the other when the number of fields is large. What makes the difference?
+- **In the authors' words:** "It would be also important to understand why resurgence seems to be so successful in the PCF model" [2108.02647](https://arxiv.org/abs/2108.02647) (2021), Conclusions.
+- **What would settle it:** A stated mathematical property that holds in the first model, fails in the second and correctly predicts the outcome in a third.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1047"></a>
+### Q1047 · Is there an exact test for whether quarks are trapped when matter is hot?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Ordinary tests for trapped quarks fail once pairs of quarks can pop out of empty space. A newer test asks whether pulling charges apart always costs more energy with distance. It should fail in very hot matter, but nobody has found the quantity that shows this. Does one exist?
+- **In the authors' words:** "thereby demonstrating a sharp separation between the confinement and high temperature phases of QCD, is at present an open problem" [1708.08979](https://arxiv.org/abs/1708.08979) (2017), Finite temperature.
+- **What would settle it:** A calculable quantity that simulations show changing sharply between cold and very hot matter.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1048"></a>
+### Q1048 · How strongly do quark-like masses run at the edge of scale-free behaviour?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** With enough kinds of quark, a strong force stops trapping them and looks the same at every scale. One number, the mass anomalous dimension, says how fast masses change with scale. Its value just before trapping sets in decides whether some theories of a composite Higgs can work. What is it?
+- **In the authors' words:** "An open question relating to the loss of conformality in the CBZ fixed points is the anomalous mass dimension" [2005.01721](https://arxiv.org/abs/2005.01721) (2020), Bounds near the critical flavor number.
+- **What would settle it:** Agreement between grid simulations, consistency bounds and series methods on its value for one theory at the edge.
 - **Is it still open?** Later papers not checked yet.

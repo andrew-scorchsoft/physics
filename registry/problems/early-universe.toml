@@ -260,7 +260,7 @@ where = "Shortcomings of the CDM model"
 year = 2011
 cites = 4769
 settled_by = "A single test of all the oddities, fixed in advance and corrected for having looked in many places, applied to polarisation and lensing data not used to find them."
-also = []
+also = ["astro-ph/0508047", "1004.5602"]
 state = "open"
 state_note = "2602.10178 disputes a claimed joint detection because the tests were picked after the fact. 2612.10516 traces one oddity to weak large-scale power. We found no pre-fixed joint test on polarisation and lensing."
 looked = "2026-12-26"
@@ -917,7 +917,7 @@ where = "Abstract or front matter"
 year = 2022
 cites = 16
 settled_by = "A rule derived from quantum gravity or from basic principles that gives finite odds, avoids known paradoxes and makes a testable prediction."
-also = ["2308.09736", "2302.04962"]
+also = ["2308.09736", "2302.04962", "2106.12590", "0706.1691"]
 state = "open"
 state_note = "We searched for newer measures. 2205.09772 proposes a local quantum-gravity measure, and 2605.27107 (May 2026) still calls the measure problem unsolved."
 looked = "2026-12-26"
@@ -1077,6 +1077,96 @@ where = "Blow-up Inflation"
 year = 2014
 cites = 689
 settled_by = "A string calculation of the correction with Euclidean D3-branes in place of the usual ones, giving its size."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1026"
+title = "Do basic principles limit inflation when its fields ripple at different speeds?"
+question = "Causality and conservation of probability limit which low-energy theories can come from a sensible high-energy one. The usual argument assumes that all ripples share one top speed. During inflation, different fields can ripple at different speeds. Is there a version that still works?"
+quote = "arguably the most pressing open question is to determine whether positivity arguments can be constructed in theories with multiple distinct speeds of sound"
+paper = "2210.10791"
+where = "Conclusions"
+year = 2022
+cites = 27
+settled_by = "A derived set of limits for two fields with different ripple speeds, tested on a model whose full theory is known."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1050"
+title = "Could ancient magnetic fields explain why two measures of cosmic expansion disagree?"
+question = "Magnetic fields from the early universe would clump ordinary matter before the first atoms formed. Atoms would then form sooner, shrinking the ruler used to measure expansion. Is the effect large enough to bring the two measurements together without spoiling other data?"
+quote = "it remains an open question whether PMFs will play a key role in resolving the Hubble tension"
+paper = "2307.05475"
+where = "Introduction"
+year = 2023
+cites = 17
+settled_by = "Full simulations of the clumping and atom formation, fed into a joint fit of the microwave background, galaxy maps and supernovae."
+also = ["2503.09599", "2105.03003"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1051"
+title = "Is a mismatch between two sky surveys misleading us about inflation?"
+question = "A number called the spectral index says how the size of early ripples depends on scale, and it tests models of inflation. Its best value shifts when galaxy distance data are added to the microwave background, because the two disagree slightly. Is the shift real, an error in one dataset, or new physics?"
+quote = "The resolution of the BAO-CMB tension remains an open question, and so too does the fate of"
+paper = "2507.12459"
+where = "Discussion"
+year = 2025
+cites = 118
+settled_by = "A joint reanalysis that splits both datasets into parts and finds which one drives the shift."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1052"
+title = "Can inflation start in a universe that is already very lumpy?"
+question = "Inflation is meant to explain why the universe is so smooth, yet many calculations begin with a nearly smooth patch. Simulations with uneven starts look hopeful but cover few cases. Which kinds of lumpy beginning still lead to inflation, and how typical are they?"
+quote = "the major challenge left for inflation is to better determine the conditions under which it can naturally start from highly inhomogeneous initial conditions"
+paper = "1902.03951"
+where = "Conclusions"
+year = 2019
+cites = 127
+settled_by = "A broad set of simulations in full gravity, or a theorem, giving a clear condition on the starting lumpiness for each type of model."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1053"
+title = "Can particles that exist only in an expanding universe interact with each other?"
+question = "An expanding universe allows 'partially massless' particles, a halfway house between massive and massless that can't exist in flat space. They would leave a recognisable pattern in the early universe. Can they have consistent interactions, or are they ruled out?"
+quote = "Whether consistent interacting theories of those PM fields (beyond gravity and gauge theory) exist remains an open problem"
+paper = "1910.14051"
+where = "Higher-spin exchange"
+year = 2019
+cites = 341
+settled_by = "A complete interacting theory with no negative probabilities, or a theorem that excludes every kind."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1067"
+title = "How hot did the universe get after inflation if its fields were badly clumped?"
+question = "After inflation, its energy had to turn into a hot soup of particles. In many models the field first breaks into dense clumps, and then the usual temperature estimate doesn't apply. The temperature affects how inflation is tested and how matter was made. How is it calculated?"
+quote = "The calculation of the reheating temperature in such models with highly inhomogeneous scalar field configurations remains an open challenge."
+paper = "1907.04402"
+where = "Non-perturbative effects"
+year = 2019
+cites = 217
+settled_by = "A calculation that follows the clumps until heat balance is reached and gives a temperature with an error estimate for one standard model."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

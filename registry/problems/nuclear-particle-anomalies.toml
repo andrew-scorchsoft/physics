@@ -806,3 +806,18 @@ latest = ["1903.08900", "1910.12627"]
 scores = [1, 3, 5, 2, 4, 3, 4]
 scorers = 1
 score_note = "First calculation: variational five-body energies at critical strength. Heavy but clean, and it only concerns few-body physics."
+
+[[problem]]
+id = "Q1046"
+title = "Could a hidden conducting layer inside neutron stars leave a visible sign?"
+question = "Deep inside a neutron star, matter may change into a form where quarks pair up. New arguments say the boundary between the two must carry special surface particles that conduct heat in an unusual sideways manner. Would this change how the star cools, spins or shakes?"
+quote = "It is an interesting open question whether such anomalous surface layers inside dense stars have observable consequences."
+paper = "2312.16898"
+where = "Implications for the QCD Phase Diagram and Neutron Stars"
+year = 2023
+cites = 27
+settled_by = "A calculated size for the layer's effect on cooling, spin or vibration, compared with what telescopes can measure."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

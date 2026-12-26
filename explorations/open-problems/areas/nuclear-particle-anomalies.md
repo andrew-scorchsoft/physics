@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-41 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+42 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0313"></a>
 ### Q0313 · What made the extra electron-like flashes in the MiniBooNE neutrino experiment?
@@ -502,3 +502,13 @@
 - **Is it still open?** Searched for three-body weak decays worked out from quark theory. Found only fits and rescattering models with adjustable constants, such as 2408.11454. No calculation without fitted inputs turned up. Looked on 2026-12-26.
 - **Scores:** step towards unification 1, chance of real progress by ai agents 1, clear finish line 2, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 1, worth it even if we fall short 2. No method exists to compute three-body decays from quark theory, and the goal is vague.
 - **Later papers opened:** [2408.11454](https://arxiv.org/abs/2408.11454)
+
+<a id="q1046"></a>
+### Q1046 · Could a hidden conducting layer inside neutron stars leave a visible sign?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Deep inside a neutron star, matter may change into a form where quarks pair up. New arguments say the boundary between the two must carry special surface particles that conduct heat in an unusual sideways manner. Would this change how the star cools, spins or shakes?
+- **In the authors' words:** "It is an interesting open question whether such anomalous surface layers inside dense stars have observable consequences." [2312.16898](https://arxiv.org/abs/2312.16898) (2023), Implications for the QCD Phase Diagram and Neutron Stars.
+- **What would settle it:** A calculated size for the layer's effect on cooling, spin or vibration, compared with what telescopes can measure.
+- **Is it still open?** Later papers not checked yet.

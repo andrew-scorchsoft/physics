@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-96 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+100 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0199"></a>
 ### Q0199 · Can a limited amount of flux ever fix a very large number of fields?
@@ -492,6 +492,7 @@
 - **In the authors' words:** "give further evidence for the conjecture that the 3d Ising CFT is the unique" ... "It would be very interesting to prove these conjectures analytically, perhaps by showing that the island in figure shrinks to a point as" [1502.02033](https://arxiv.org/abs/1502.02033) (2015), Results.
 - **What would settle it:** A mathematical proof that the allowed region shrinks to one point, or a second theory with the same symmetry and knobs.
 - **Is it still open?** Searched for uniqueness proofs. 2612.37258 proposes an extremal principle that selects the Ising model, and 2610.20701 gives certified numerical bounds under stated spectrum assumptions; neither proves uniqueness. Looked on 2026-12-26.
+- **Also named in:** [2509.02779](https://arxiv.org/abs/2509.02779), [2610.20701](https://arxiv.org/abs/2610.20701)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 5, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 2. Rigorous uniqueness from crossing equations is a famous target with no analytic handle.
 - **Later papers opened:** [2612.37258](https://arxiv.org/abs/2612.37258), [2610.20701](https://arxiv.org/abs/2610.20701)
 
@@ -1166,4 +1167,45 @@
 - **The question:** An Einstein space is one whose curvature is evenly balanced, like empty space with vacuum energy. The four-sphere matters because it's the leading shape in the quantum state count of an expanding universe. In many other dimensions, spheres can be bent into other balanced shapes, but is that possible in four?
 - **In the authors' words:** "it is not yet known whether there exists any Einstein metric other than the round four-sphere" [2309.02480](https://arxiv.org/abs/2309.02480) (2023), Introduction.
 - **What would settle it:** A proof that only the round shape works, or a second balanced shape found by computer and then confirmed.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1044"></a>
+### Q1044 · Can a quantum counting formula be extended to mirror images of three-dimensional shapes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some three-dimensional shapes have an attached series of whole numbers that also counts states in a quantum theory. The formula works for one class of shapes but breaks down for their mirror images. Is there a consistent definition that covers both?
+- **In the authors' words:** "is well understood for negative-definite plumbed three-manifolds" ... "For orientation-reversed manifolds, however, the known formulas fail to produce" [2610.00516](https://arxiv.org/abs/2610.00516) (2026), Abstract or front matter.
+- **What would settle it:** A definition for mirror images that gives a proper series, doesn't depend on how the shape is described and agrees with known examples.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1045"></a>
+### Q1045 · Can it be proved that quarks stay trapped as the simulation grid gets finer?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** On a grid, quarks are trapped if a loop drawn in spacetime costs an amount that grows with its area. This is proved when the force on the grid is strong. The real world corresponds to the weak setting. Can the area rule be proved there for the strong force in four dimensions?
+- **In the authors' words:** "Proving that the area law holds at weak coupling remains a largely open problem above dimension two" [2006.16229](https://arxiv.org/abs/2006.16229) (2020), Introduction.
+- **What would settle it:** A mathematical proof of the area rule at weak grid coupling for a non-abelian theory, first in three dimensions and then in four.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2406.16881](https://arxiv.org/abs/2406.16881)
+
+<a id="q1057"></a>
+### Q1057 · Does every state in a quantum field theory end up as separate particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Physicists assume that, long after a collision, everything is just particles flying apart. In ordinary quantum mechanics this can be proved. In relativistic quantum field theory there's no general proof, even when forces are short-ranged. Is it true, and what conditions does it need?
+- **In the authors' words:** "the completeness of the particle interpretation in quantum field theory is still an open problem, even in the case of short range forces" [math-ph/0011044](https://arxiv.org/abs/math-ph/0011044) (2000), Particle analysis.
+- **What would settle it:** A proof for a class of interacting theories at all energies, or a sound theory with states that never become particles.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1064"></a>
+### Q1064 · Do vast swarms of stars really follow the smooth equation used to model them?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Galaxies and dark matter are modelled by the Vlasov-Poisson equation, which replaces countless particles with a smooth cloud. It has been derived from particles attracting by gravity only if the forces on them never get too large. Does that condition hold for typical starting arrangements?
+- **In the authors' words:** "a priori bound on the microscopic forces" ... "whether it is satisfied for generic initial data or not, remains an open problem" [1703.07363](https://arxiv.org/abs/1703.07363) (2017), Final remarks.
+- **What would settle it:** A proof that close encounters stay harmless for almost all starting arrangements, or a typical case where the smooth equation fails.
 - **Is it still open?** Later papers not checked yet.

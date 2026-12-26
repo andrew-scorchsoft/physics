@@ -2,7 +2,7 @@
 
 # String theory and supergravity
 
-115 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+117 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0420"></a>
 ### Q0420 · Do a few basic rules single out string theory uniquely?
@@ -1376,4 +1376,24 @@
 - **The question:** An accelerating universe needs a gentle slope in the energy of string theory's fields. In F-theory examples, making the slope gentler seems to bring in a direction where the field is unstable. Is there a definite trade-off, and how gentle can a stable slope be?
 - **In the authors' words:** "This tension between lowering the dS coefficient and the presence of tachyons is reminiscent of the refined dS conjecture" ... "It would be interesting to quantify this relation as a way of testing this refined version and to check how much one can lower the dS coefficient while avoiding the presence of the tachyon." [2209.11821](https://arxiv.org/abs/2209.11821) (2022), Subleading terms of the potential.
 - **What would settle it:** A systematic scan of the known energy formulas that maps the lowest slope against the worst instability.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1039"></a>
+### Q1039 · Does special arithmetic reveal which string theory shapes can be solved exactly?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A few of the hidden shapes in string theory give theories that can be solved exactly. An old conjecture says these are shapes with an unusual number symmetry called complex multiplication. Counterexamples show that it's false as stated. Is there a corrected version that is true?
+- **In the authors' words:** "it is still an open question whether some refinement might work at least in some class of higher dimensional CYs" [2605.30418](https://arxiv.org/abs/2605.30418) (2026), Concluding remarks and Outlook.
+- **What would settle it:** A precise revised statement that is proved, or that survives a check of every known solvable case in one class of shapes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1055"></a>
+### Q1055 · Does every string theory universe decay before it fills with chance observers?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If a universe lasts long enough, random fluctuations could make more fleeting observers than evolution does, and then we couldn't trust our own memories. One escape is for every such universe to decay first. Does string theory's huge collection of universes obey this rule?
+- **In the authors' words:** "should have a larger decay rate than the fastest BB production rate" ... "Whether such conditions are satisfied in the string landscape remains an open question." [2106.12590](https://arxiv.org/abs/2106.12590) (2021), Quasi-equilibrium eternal inflation.
+- **What would settle it:** Lower limits on decay rates for well-understood families of string universes, compared with the rate for chance observers, or one long-lived counterexample.
 - **Is it still open?** Later papers not checked yet.
