@@ -39,7 +39,7 @@ So we picked by four tests, before any scoring:
 | [Q0282](q0282/SCREEN.md) | Dropped | It follows in a paragraph from the source paper's own conjecture, and it would tell us little |
 | [Q0214](q0214/SCREEN.md) | **Active** | [A hidden rule](q0214/anomaly/REPORT.md) forces an even number when a certain Q8 symmetry is present, and it [survived a referee](referee-parity/REPORT.md) with changes. Two [models with an odd number](q0214/orbifold/REPORT.md), 7 and 11, don't have that symmetry, so they don't clash with it. They're now being rebuilt from scratch by another agent |
 | [Q0031](q0031/SCREEN.md) | **Active** | The answer looks like yes: a stable example turned up in the search. Next is a proof, then a test on actual random webs |
-| [Q0059](q0059/SCREEN.md) | **With a referee** | The main point, that rare webs can carry the sum, [was published in October 2026](https://doi.org/10.5281/zenodo.23128024). We add [two proofs](q0059/solve/REPORT.md) that the published suppression argument fails for some kinds of web. The typical kind is still open |
+| [Q0059](q0059/SCREEN.md) | **Done, partly answered** | The published threshold isn't sharp. The main point, that rare webs can carry the sum, [was published in October 2026](https://doi.org/10.5281/zenodo.23128024). We add [two proofs](q0059/solve/REPORT.md) that the published suppression argument fails for some kinds of web, and they [survived an AI referee](referee-layers/REPORT.md). The typical kind is still open |
 
 ## How we work
 

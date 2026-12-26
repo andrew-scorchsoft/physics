@@ -1,12 +1,12 @@
 # Q0059: are layered causal sets really cancelled out?
 
-Checked 26 December 2026. All proofs here are written by one AI agent. No referee and no specialist has checked them. Nothing here meets the bar for a real step forward in physics.
+Checked 26 December 2026. One AI agent wrote the proofs. [A second AI agent refereed them](../../referee-layers/REPORT.md) line by line, and both theorems survived. No specialist has checked them. We've made the four fixes the referee asked for. Nothing here meets the bar for a real step forward in physics.
 
 ## Short answer
 
 The published argument shows that a *typical* layered causal set has a simple action. It doesn't show that the *whole sum* over layered sets cancels, because rare members can carry the sum. That criticism was already published (section 2). What we add is two proofs:
 
-1. **Two layers, each causal set counted once.** The sum grows like e^{cn²} at every coupling in the first claimed suppression window. We give the exact rate. This settles a conjecture left open in a December 2026 preprint.
+1. **Two layers, each causal set counted once.** The sum grows like e^{cn²} at every coupling in the window π/3 ≤ β ≤ 2π/3 (at two of them the proof has a gap, see section 4.2). The papers' stated condition covers only part of that window, 1.054 < β < π/2. We give the exact rate. This settles a conjecture left open in a December 2026 preprint.
 2. **Three layers, full 4D action, labelled counting.** For some fixed layer proportions the sum over *all* such sets grows like e^{κn²}. These proportions are long and thin (a very large top layer). They are **not** the 1:2:1 proportions of a typical causal set. For 1:2:1 the question is still open.
 
 Relative to the *number* of layered sets, all these sums are still heavily suppressed. That part of the published picture stands.
@@ -37,6 +37,7 @@ None of these is peer reviewed, as far as we could see.
 | Anonymous, 2 Dec 2026, [zenodo.24751936](https://doi.org/10.5281/zenodo.24751936) | Two layers under four weightings. Labelled, natural and 1/\|Aut\| all have zero quadratic rate, for almost every coupling. Each-once grows at β = π/2 and, infinitely often, on sets of couplings of positive measure. **Conjecture 7 (open there):** each-once grows for every coupling in the window |
 | Rozhkov, 6 Dec 2026, [zenodo.24890587](https://doi.org/10.5281/zenodo.24890587) | 1:2:1, full action, at β = π/2: grows at least exponentially along subsequences |
 | Vi, 14 Dec 2026, [zenodo.25191827](https://doi.org/10.5281/zenodo.25191827) | 1:2:1, full action: suppressed relative to the count |
+| He, 10 Dec 2026, zenodo.25042708 (since deleted; abstract at DataCite, 10.5281/zenodo.25042706) | 1:2:1, full action: claims the published rate fails for a range of couplings, which isn't the same as growth. Zenodo removed the record, marked as spam. We've read only the abstract |
 | Canli, Dec 2026, GitHub (quantavane) | All orders: \|Z\| ≤ 2^{-cn²} × count, with a Lean proof |
 
 Our Theorem 2 follows Kaneko's suggested route. We supply the stability estimate for the full action.
@@ -68,7 +69,7 @@ So for labelled two-layer sets the total stays well below the n! labels of a *si
 
 Let H_n be the sum over all causal sets with n elements and at most two layers, each once. Write g_r = |1+z^r|^{1/r}.
 
-**Theorem 1 (PROVED, no referee yet).** For every β with π/3 ≤ β ≤ 2π/3,
+**Theorem 1 (PROVED, refereed by an AI agent, except where g_2 = g_3).** For every β with π/3 ≤ β ≤ 2π/3,
 
   lim n^{−2} log|H_n| = ¼ log G,  G = max(g_2, g_3) ≥ 1.2148.
 
@@ -87,6 +88,8 @@ G = g_3 for β/π below 0.38208 or above 0.61792, and G = g_2 between. This prov
 **Step 5: terms with p, q ≥ 1 are small.** Let X = (n/2)^{1/R}(1+o(1)). The weight of p fixed points is at most C·X^p/p! times that of none. The sum Σ_{p,q≥1} X^{p+q}|ζ|^{pq}/(p!q!) is at most e^{|ζ|X + O(log²X)}. (Split at p = C log X. Below it bound X^p directly. Above it X|ζ|^p ≤ 1.) The p = 0 terms alone give about e^X/R, which is far larger.
 
 **Step 6: other cycle lengths are small.** Let a_R(k) be the fraction of permutations of k things with τ^R = 1. Then k·a_R(k) = a_R(k−1) + a_R(k−R), so a_R(k−μ) ≤ k^μ a_R(k). If σ has μ elements in cycles of other lengths and τ has ν, then every pair involving them loses a factor ρ, because R is prime. The loss is at least ρ^{(μk+νm)/2}. The gain in weight is at most n^{μ+ν}. With m, k ≥ n/4 the total is e^{−cn} relative.
+
+**Gap at the tie.** The next paragraph covers only the two couplings where g_2 = g_3. The referee found it incomplete: the leftover elements could sit in cycles of length 4 or more. The referee's report has a repair, but nobody has checked that. So treat Theorem 1 as unproved at those two couplings.
 
 At the tie g_2 = g_3, 2-cycles are not penalised against 2-cycles, but they are against 3-cycles, since lcm = 6. If at least n/10 elements on each side are in 3-cycles, the penalty argument works as before. If not, some side has at least of order n elements in cycles of length 1 or 2 where the main term has 3-cycles. The weight 1/∏(i^{x_i}x_i!) is then smaller by n^{−cn}. That beats any e^{O(n)}.
 
@@ -117,7 +120,7 @@ For fixed two-layer sizes, labelled, the sum is exactly (1+z)^{mk}. The threshol
 
 Let W(a,b,c) be the sum over all three-layer orders with given layers: a tops, b middles, c bottoms. The labelled sum is W times n!/(a!b!c!).
 
-**Theorem 2 (PROVED, no referee yet).** Take any β with |1+z| ≤ 1 and z⁸ ≠ 1. This excludes only β = 3π/8, π/2 and 5π/8. There is s0(β), and for each s ≥ s0 a K0(s,β), such that for K ≥ K0, with b = sc and a = Kc, as c → ∞
+**Theorem 2 (PROVED, refereed by an AI agent).** Take any β with |1+z| ≤ 1 and z⁸ ≠ 1. This excludes only β = 3π/8, π/2 and 5π/8. There is s0(β), and for each s ≥ s0 a K0(s,β), such that for K ≥ K0, with b = sc and a = Kc, as c → ∞
 
   W(a,b,c) = [b!/(s!)^c] z^b h(s)^{ac} (1+o(1)),
 
@@ -204,7 +207,8 @@ Manifold-like sets are few. By Warren's theorem at most (Cn)^{dn} = e^{O(n log n
 | Layered sums are tiny compared with the number of layered sets | Stands (Vi, Canli, Anonymous) |
 | "suppresses all of the three-layer causal sets except possibly a set of measure zero" (2311.18238 s.2.1) | Stands as worded. But the exceptions carry the sum in Theorem 2's shapes. The authors flag these "sparse" sets themselves, and say their analysis doesn't cover them |
 | So the path sum over such a class is super-exponentially small | Doesn't follow. False for the full class at Theorem 2's proportions. Open at 1:2:1 |
-| "our results also hold for unlabelled causal sets", by the n! argument (2311.18238); a symmetry weight "will not affect our conclusions" (1709.00064) | False for two layers in the first window (Theorem 1) |
+| "our results also hold for unlabelled causal sets", by the n! argument (2311.18238) | That paper's theorem about typical sets stands. Going from labelled to unlabelled fails for the two-layer path sum (Theorem 1) |
+| A symmetry weight "will not affect our conclusions" (1709.00064) | False for two layers if each causal set counts once, where they claim suppression (Theorem 1). They do flag "subtleties" about labels |
 | Suppression "whenever ℓ > ℓ0" | False for exact two-layer sums. It comes in windows |
 
 2009.07623 deserves credit here. It says that "even to leading order in n, subtle cancellations of the phases are important", and it gives its own unsuppressed example ("KR + dust").
