@@ -2,7 +2,7 @@
 
 # Dark energy and modified gravity
 
-2 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+3 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0009"></a>
 ### Q0009 · Can randomly varying dark energy ease two cosmic mismatches at once?
@@ -22,4 +22,14 @@
 - **The question:** Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?
 - **In the authors' words:** "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), The 1987 prediction for.
 - **What would settle it:** A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0181"></a>
+### Q0181 · Does everything fall at the same rate in the dark bubble universe?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?
+- **In the authors' words:** "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Localising gravity.
+- **What would settle it:** A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

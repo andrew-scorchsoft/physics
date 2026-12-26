@@ -30,3 +30,18 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0181"
+title = "Does everything fall at the same rate in the dark bubble universe?"
+question = "In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?"
+quote = "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors"
+paper = "2612.31519"
+where = "Localising gravity"
+year = 2026
+cites = 0
+settled_by = "A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

@@ -25,12 +25,14 @@ for f in sorted(Path(sys.argv[2]).glob("*.jsonl")):
         if not p or int(k) >= len(p["hits"]): refused.append((d["hit"], "no such sentence")); continue
         h = p["hits"][int(k)]; have, want = " ".join(norm(h["quote"])), " ".join(norm(d["quote"]))
         if want not in have or len(want.split()) < 5: refused.append((d["hit"], "words not in the paper")); continue
+        c = " ".join(norm(d.get("context", "")))
+        if c and c not in " ".join(norm(h["before"])) and c not in " ".join(norm(h["after"])): refused.append((d["hit"], "context not in the paper")); continue
         if len(d["quote"].split()) > 45: refused.append((d["hit"], "quote too long")); continue
         if d["area"] not in AREAS: refused.append((d["hit"], "unknown area")); continue
         if (a, d["title"]) in seen: continue
         seen.add((a, d["title"])); i = old.get((a, d["title"]))
         if not i: n += 1; i = f"Q{n:04d}"
-        rows.append(dict(id=i, title=d["title"], question=d["question"], quote=d["quote"], paper=a, where=h["where"][:80] or "text", year=int(p["year"] or 0), cites=p["cites"], settled_by=d["settled_by"], also=[x for x in d.get("also", []) if x != a], state=d.get("state", "unclear"), state_note=d.get("state_note", "Later papers not checked yet."), looked=d.get("looked", "2026-12-26"), area=d["area"], **{k: d[k] for k in ("scores", "score_note") if k in d}))
+        rows.append(dict(id=i, title=d["title"], question=d["question"], quote=d["quote"], paper=a, where=h["where"][:80] or "text", year=int(p["year"] or 0), cites=p["cites"], settled_by=d["settled_by"], also=[x for x in d.get("also", []) if x != a], state=d.get("state", "unclear"), state_note=d.get("state_note", "Later papers not checked yet."), looked=d.get("looked", "2026-12-26"), area=d["area"], **{k: d[k] for k in ("context",) if d.get(k)}))
 for a, name in AREAS.items():
     g = sorted((r for r in rows if r["area"] == a), key=lambda r: r["id"])
     if g: (ROOT / f"registry/problems/{a}.toml").write_text(f"[area]\nname = {q(name)}\n" + "".join("\n[[problem]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in r.items() if k != "area") for r in g))

@@ -2,7 +2,7 @@
 
 # The early universe
 
-3 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+5 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
@@ -32,4 +32,24 @@
 - **The question:** Loop quantum cosmology applies the ideas of loop quantum gravity to a perfectly even universe and finds a bounce in place of the Big Bang. The simplification is made before quantising. Does the full theory give the same bounce when it describes a universe that is even on large scales?
 - **In the authors' words:** "the connection between LQC and the full theory of LQG has been a long-term open problem" [2101.07659](https://arxiv.org/abs/2101.07659) (2021), Introduction.
 - **What would settle it:** Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0216"></a>
+### Q0216 · Could string theory let a universe grow as a bubble out of nothing?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?
+- **In the authors' words:** "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
+- **What would settle it:** An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0217"></a>
+### Q0217 · Which rule gives the correct odds for a universe appearing from nothing?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
+- **In the authors' words:** "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
+- **What would settle it:** A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

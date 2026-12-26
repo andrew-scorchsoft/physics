@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-4 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+8 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -42,4 +42,44 @@
 - **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
 - **In the authors' words:** "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
 - **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0099"></a>
+### Q0099 · How entangled is a quantum theory once its smallest scales are deformed?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?
+- **In the authors' words:** "there is still an open question to calculate the correlation function and entanglement entropy in" [2301.04435](https://arxiv.org/abs/2301.04435) (2023), Introduction.
+- **What would settle it:** An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0153"></a>
+### Q0153 · Is the strong nuclear force secretly a theory of strings?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?
+- **In the authors' words:** "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics" [2612.17330](https://arxiv.org/abs/2612.17330) (2026), Introduction.
+- **What would settle it:** A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0172"></a>
+### Q0172 · Why can a troublesome phase be ignored when simulating black holes on computers?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?
+- **In the authors' words:** "it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
+- **What would settle it:** A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0222"></a>
+### Q0222 · What overall shape is formed by all versions of certain scale-free theories?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?
+- **In the authors' words:** "concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
+- **What would settle it:** A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

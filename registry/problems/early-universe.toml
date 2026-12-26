@@ -45,3 +45,33 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0216"
+title = "Could string theory let a universe grow as a bubble out of nothing?"
+question = "A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?"
+quote = "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question"
+paper = "2310.06021"
+where = "The ETW brane"
+year = 2023
+cites = 30
+settled_by = "An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0217"
+title = "Which rule gives the correct odds for a universe appearing from nothing?"
+question = "The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?"
+quote = "can be implemented and shown to produce a positive exponent"
+paper = "2310.06021"
+where = "Creation/decay rates"
+year = 2023
+cites = 30
+settled_by = "A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

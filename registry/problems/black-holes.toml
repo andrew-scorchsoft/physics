@@ -135,3 +135,153 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0115"
+title = "Does one unique quantum state describe a self-dual black hole?"
+question = "A special mathematical black hole, called self-dual Taub-NUT, has been written as a quantum state in a two-dimensional celestial theory. The state gives the right average gravitational field, but other states might too. Which extra conditions pick out just one?"
+quote = "we do not know to what extent"
+paper = "2302.06661"
+where = "Metric from Quantum State"
+year = 2023
+cites = 49
+settled_by = "A proof that the symmetry conditions leave one state, or a second state giving the same field."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0133"
+title = "Does a black hole's hologram know what lies beyond its inner horizon?"
+question = "Spinning and charged black holes have a second, inner horizon, beyond which Einstein's equations no longer predict what happens. A holographic theory at the edge should describe the whole black hole. Does it hold any information about the region past the inner horizon?"
+quote = "It remains an open question if the region beyond the inner horizon is accessible to the boundary CFT(s)"
+paper = "2407.15949"
+where = "Introduction"
+year = 2024
+cites = 1
+settled_by = "A boundary formula for a field beyond the inner horizon, or a proof that boundary data leave it undetermined."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0161"
+title = "Which exact quantum states match black-hole-like geometries made of many bubbles?"
+question = "Some solutions of string theory look like black holes from afar but end in a smooth set of bubbles with no horizon. Each should match one pure state of a two-dimensional quantum theory, the D1-D5 theory. Which states are they?"
+quote = "we currently have no proof of this"
+paper = "2204.13113"
+where = "Overview"
+year = 2022
+cites = 135
+settled_by = "A dictionary giving the matching state for at least one such solution, checked by computing the same correlation function on both sides."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0162"
+title = "Can smooth solutions capture the states that hold most of a black hole's entropy?"
+question = "Most of a black hole's states in string theory come from strands joined into very long loops, called twisted sectors. Known horizon-free solutions show the right energy scale but not these states' own vibrations. Can such vibrations be written as solutions of gravity?"
+quote = "A major open problem is how to access coherent twisted-sector excitations of microstate geometries"
+paper = "2204.13113"
+where = "Multi-bubbled geometries"
+year = 2022
+cites = 135
+settled_by = "Explicit smooth solutions whose dual states carry these long-loop vibrations, or an argument that classical gravity cannot show them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0163"
+title = "Can every state of a three-charge black hole be approached by classical solutions?"
+question = "For a simpler two-charge system, every quantum state can be approached using solutions of string theory's version of gravity. Is this also true of the three-charge black holes, whose horizons are large? If so, how densely do the classical solutions fill the space of states?"
+quote = "it is natural to ask if these could also all be approached through solutions in classical supergravity"
+paper = "2204.13113"
+where = "Sampling and supporting microstructure"
+year = 2022
+cites = 135
+settled_by = "A count of states reachable by classical solutions compared with the known entropy, at leading order for large charges."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0164"
+title = "Would horizonless stand-ins for real black holes have the same gravitational shape?"
+question = "A black hole's gravitational shape is captured by numbers called multipole moments. For special charged black holes, horizon-free string solutions approach the same numbers. Is this also true for solutions that mimic ordinary Schwarzschild and spinning Kerr black holes?"
+quote = "or is rather a universal feature that will apply also to microstates geometries for the Schwarzschild and Kerr black holes"
+paper = "2204.13113"
+where = "Multipole moments, shadows and echoes"
+year = 2022
+cites = 135
+settled_by = "Multipole moments computed for horizon-free solutions close to Schwarzschild or Kerr, showing agreement or a definite gap."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0165"
+title = "Can bubbles in space and in the extra dimensions be treated together?"
+question = "Horizon-free solutions replace a black hole with changes in the shape of space. Counting arguments suggest most of the states come from changes in the hidden dimensions, which existing supersymmetric solutions keep fixed. Can one solution let both change at once?"
+quote = "put the topological transitions in the compactification manifold and the space-time on the same footing"
+paper = "2204.13113"
+where = "Overview"
+year = 2022
+cites = 135
+settled_by = "Explicit supersymmetric solutions with changing extra dimensions and space, with a count of the states they describe."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0170"
+title = "Can the holographic theory count the states of an ordinary-sized black hole?"
+question = "In holography, a black hole in curved space is a hot state of a quantum theory without gravity. Calculations work best for large or highly symmetric black holes. Can the same theory give the entropy of one much smaller than the curvature of space, which is nearly like a black hole in flat space?"
+quote = "it would be interesting to compute the entropy of a small Schwarzschild black hole, much smaller than the radius of"
+paper = "hep-th/9905111"
+where = "D-Branes"
+year = 1999
+cites = 6393
+settled_by = "A calculation in the boundary theory giving the entropy of a small ten-dimensional black hole, including its known power of energy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0193"
+title = "Are separate families of energy levels in a supersymmetric black hole model truly independent?"
+question = "A solvable model called N=2 SYK behaves like a supersymmetric black hole. Its energy levels split into families labelled by charge. Theory says different families should behave like unrelated random matrices. Does a careful simulation confirm there is no correlation between them?"
+quote = "A more precise verification of this claim in an SYK simulation is an open problem"
+paper = "2305.19438"
+where = "Check By Simulation of =2 SYK"
+year = 2023
+cites = 74
+settled_by = "A simulation measuring the correlations between families for several system sizes, with errors small enough to compare with random matrix theory."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0197"
+title = "What marks a black hole's horizon in its description without gravity?"
+question = "Holography describes a black hole as hot matter in a theory with no gravity. In gravity, the horizon is a clear boundary of no return. What precise property of the hot matter tells you where that boundary is, and whether something has crossed it?"
+quote = "It would be interesting to understand more precisely what the horizon means from the gauge theory point of view"
+paper = "hep-th/9711200"
+where = "Abstract or front matter"
+year = 1997
+cites = 23039
+settled_by = "A quantity defined only in the boundary theory that locates the horizon for a black hole changing in time, checked against the gravity answer."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

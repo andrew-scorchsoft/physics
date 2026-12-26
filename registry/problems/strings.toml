@@ -45,3 +45,573 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0106"
+title = "What does string theory say about entanglement beyond the first quantum correction?"
+question = "The entropy of a region in a holographic theory is an area plus the entanglement of fields inside. Rules for further corrections rest on assumptions about quantum gravity. Can string theory give the next terms directly?"
+quote = "one can use string theoretic considerations to pin down explicitly a perturbative expansion of"
+paper = "1609.01287"
+where = "Implications of the bulk replica construction"
+year = 2016
+cites = 431
+settled_by = "A string calculation of the next correction in one example, matched to the boundary theory's entropy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0137"
+title = "Do hidden string loop effects spoil control of the extra dimensions' size?"
+question = "In string theory the size of the extra dimensions is fixed by small corrections to an otherwise flat energy landscape. A correction shrinking as the volume to the power -7/3 would beat the ones usually relied on, and it has been excluded only at lowest order. Does it appear once string loops are included?"
+quote = "it is an open question whether they may occur at higher string loops"
+paper = "2310.20559"
+where = "Perturbative corrections"
+year = 2023
+cites = 88
+settled_by = "A loop calculation of this term in the energy, or a general argument that it vanishes at every loop order."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0138"
+title = "Does the ten-dimensional picture of a leading string vacuum model stay finite?"
+question = "The KKLT recipe for string vacua relies on a quantum effect on branes called gaugino condensation. Its description in all ten dimensions matches the four-dimensional one, but terms confined to the branes appear to become infinite. Do these infinities cancel in a consistent treatment?"
+quote = "The question of localized divergences in this setting remains open"
+paper = "2310.20559"
+where = "Ten-dimensional description"
+year = 2023
+cites = 88
+settled_by = "A ten-dimensional calculation showing that the infinite terms on the branes cancel, or that they do not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0139"
+title = "Can effects of tiny branes at a singularity lift a string vacuum's energy?"
+question = "One proposal raises the energy of a string vacuum to a positive value using quantum effects that depend on the string coupling field, instead of adding an anti-brane. No explicit string model does this yet. Can one be built that meets every consistency condition?"
+quote = "It would be interesting to search for such a model since it works in a way very similar to the anti-D3-brane uplift"
+paper = "2310.20559"
+where = "Other uplifting mechanisms"
+year = 2023
+cites = 88
+settled_by = "A fully specified compact string model with this uplift and all consistency conditions met, or an argument that none can exist."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0141"
+title = "Is there a largest electric charge that string theory allows?"
+question = "String constructions can produce particles with charges larger than one basic unit, but only up to some record value so far. Is there an upper limit on the charge a massless particle can carry in F-theory models, and what is it?"
+quote = "Establishing bounds on the maximal possible charge is an open problem"
+paper = "2401.01939"
+where = "Chiral Spectrum"
+year = 2024
+cites = 65
+settled_by = "A proof of a sharp upper bound together with a model that reaches it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0154"
+title = "Which brane produces the last unexplained effect in a two-dimensional gauge theory?"
+question = "A two-dimensional cousin of the strong force can be rewritten as a string theory. One kind of its exponentially small effects has been matched to a wrapped brane, but another, the 'real instanton', has not. What condition at the string's edge gives its exact size?"
+quote = "Identifying the corresponding worldsheet boundary condition to reproduce the real instanton action remain an open problem"
+paper = "2612.17330"
+where = "Concluding remarks"
+year = 2026
+cites = 0
+settled_by = "A string boundary condition whose calculated action equals the known gauge theory value."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0156"
+title = "Is the more complicated version of string duality an exact equivalence?"
+question = "T-duality says a string cannot tell a small circle from a large one. A version for spaces with more complicated symmetries, called non-abelian T-duality, works as a way to create new solutions. Are the original and dual spaces fully equivalent for quantum strings?"
+quote = "in both approaches the full equivalence of the original and dual theory have not been established"
+paper = "1811.11203"
+where = "Comments on non-abelian T-duality"
+year = 2018
+cites = 134
+settled_by = "A proof that both descriptions give the same quantum theory on every worldsheet shape, or a quantity that differs between them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0157"
+title = "How does a quantum string move on a doughnut filled with magnetic-like flux?"
+question = "One of the simplest string backgrounds is a three-dimensional doughnut threaded by H-flux, a string version of a magnetic field. Even there, the string's equation is not an ordinary wave equation. What are its quantum states, and do they confirm the expected dual space?"
+quote = "In general it is not known how to quantise this theory and deduce the momentum and winding modes"
+paper = "1811.11203"
+where = "Global properties"
+year = 2018
+cites = 134
+settled_by = "A consistent quantum spectrum on the flux-filled doughnut, at least order by order in the flux, that settles the size of the dual circle."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0158"
+title = "Does a strange non-geometric brane come from an ordinary ten-dimensional space?"
+question = "Going round some string objects, such as the 5^2_2-brane, space returns to itself only after a string duality swaps large and small. Two similar objects arise from well-understood ten-dimensional geometries. Is there a genuine ten-dimensional origin for this one?"
+quote = "a ten-dimensional origin similarly to the two examples discussed above is not known"
+paper = "1811.11203"
+where = "The 5^2_2-brane"
+year = 2018
+cites = 134
+settled_by = "An explicit ten-dimensional solution that reduces to this brane, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0159"
+title = "How common are string vacua that meet every KKLT requirement?"
+question = "The KKLT recipe for a string vacuum needs three things at once: a tiny flux energy, enough quantum effects to fix every size, and a solution where the calculation can be trusted. Some examples exist. What fraction of the known extra-dimensional shapes meet all three?"
+quote = "determine how widely these requirements are fulfilled in ensembles of flux compactifications on Calabi-Yau orientifolds"
+paper = "2107.09064"
+where = "Introduction"
+year = 2021
+cites = 138
+settled_by = "A systematic count over a defined set of shapes, with corrections checked, giving a success rate and what drives it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0160"
+title = "Do string corrections stay finite when tiny curves in the extra dimensions shrink away?"
+question = "Vacua with a very small negative cosmological constant have been built in regions where some curves in the extra dimensions are about string size. The argument assumes that no correction becomes infinite as such a curve shrinks to zero with branes present. Can this be proved?"
+quote = "We leave this interesting task for future work"
+paper = "2107.09064"
+where = "Corrections beyond string tree level"
+year = 2021
+cites = 138
+settled_by = "A calculation of the corrections at the next order in the string coupling showing they stay finite as the curve shrinks, or that they do not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0175"
+title = "Does the leading recipe for an expanding string universe collapse into a singularity?"
+question = "The KKLT recipe adds an anti-brane to a strongly warped region of the extra dimensions to give positive vacuum energy. In many models the warping seems to spread and create a singular region. A cure has been proposed, but its corrections are large. Does the recipe survive them?"
+quote = "it is unclear whether the KKLT effective field theory is safe from these corrections"
+paper = "2305.01722"
+where = "New arguments in favor of stringy de Sitter?"
+year = 2023
+cites = 99
+settled_by = "An explicit ten-dimensional solution, with corrections under control, in which the singular region is resolved and the vacuum remains, or an argument that rules this out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0176"
+title = "Are the extra switches found in ten-dimensional string theory real or forbidden?"
+question = "The mathematics of type IIB string theory allows several extra on-off style settings, called discrete theta angles, that change the theory only on unusual spacetime shapes. Do consistent theories exist with these switched on, or does quantum gravity forbid them?"
+quote = "It remains an important open question to elucidate whether these and other"
+paper = "2302.00007"
+where = "Conclusions and future directions"
+year = 2023
+cites = 89
+settled_by = "A string construction with one of the angles switched on, or an inconsistency that excludes it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0177"
+title = "What physics lives on string theory's newly predicted reflection brane?"
+question = "A conjecture that quantum gravity has no exact global labels predicts a new object in type IIB string theory, the reflection 7-brane. Going round it reverses the string's own orientation. Which particles and forces live on it?"
+quote = "whose worldvolume theory is hard to identify"
+paper = "2302.00007"
+where = "Fibration generators"
+year = 2023
+cites = 89
+settled_by = "A description of the brane's massless fields that passes anomaly checks and reproduces its known duality behaviour."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0178"
+title = "What object can end spacetime on an eight-dimensional Bott manifold?"
+question = "Quantum gravity is expected to let any shape of extra dimensions be ended by some boundary or object. For a special eight-dimensional shape called the Bott manifold, the object needed in type IIB string theory would break supersymmetry, and its nature is unknown. What is it?"
+quote = "It would be very interesting to elucidate the physics of the corresponding non-supersymmetric defect"
+paper = "2302.00007"
+where = "Codimension-nine defects"
+year = 2023
+cites = 89
+settled_by = "A worldsheet or supergravity description of the object with a finite, calculable tension."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0182"
+title = "Can small extra dimensions stay stable without supersymmetry until a bubble forms?"
+question = "The dark bubble picture needs a five-dimensional space with very small extra dimensions and no supersymmetry. It must decay by making bubbles, and not by some faster instability. The simplest controlled examples fail this test. Does any other pass?"
+quote = "so it is an open question whether more elaborate ones can be stable enough for brane nucleation to remain the dominant decay channel"
+paper = "2612.31519"
+where = "Co-dimensionality"
+year = 2026
+cites = 0
+settled_by = "An explicit solution with a full check of small vibrations showing none grow, and bubble formation as the fastest decay."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0185"
+title = "How does the graviton's partner gain mass in a string theory with broken supersymmetry?"
+question = "In the ten-dimensional Sugimoto model, supersymmetry is broken by branes at the string scale. The gravitino should then absorb a massless particle and become heavy, much as the W boson does with the Higgs field. But the model has no flat resting state. How does this work in detail?"
+quote = "a complete understanding of the super-Higgs mechanism in this ten-dimensional context remains elusive"
+paper = "2107.02814"
+where = "The Sugimoto model: brane supersymmetry breaking"
+year = 2021
+cites = 47
+settled_by = "A full calculation of the gravitino's spectrum on the model's true curved background, showing which fields it absorbs."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0186"
+title = "Do strings become light at the far edges of theories without supersymmetry?"
+question = "A conjecture says that whenever a field in quantum gravity is pushed infinitely far, some string-like object that sources an axion field becomes tensionless. The evidence comes from supersymmetric theories. Does the rule survive without supersymmetry?"
+quote = "holds also in non-supersymmetric settings"
+paper = "2107.02814"
+where = "Relations to swampland conjectures"
+year = 2021
+cites = 47
+settled_by = "A check across the known tachyon-free string theories without supersymmetry, finding such strings in each limit or a clear exception."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0187"
+title = "Where does the simplest string theory settle when its instability plays out?"
+question = "The original string theory contains a tachyon, a field sitting on top of an energy hill. The matching problem for open strings was solved by finding the bottom of the hill. Does the closed string's hill have a bottom, and what does spacetime look like there?"
+quote = "whether there exists such a vacuum remains an open problem for bosonic closed string theory"
+paper = "2212.06187"
+where = "Low-lying spectrum and NLSMs"
+year = 2022
+cites = 314
+settled_by = "A solution of closed string field theory giving the end state and its energy, or a proof that there is none."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0188"
+title = "Is there a calm string vacuum without supersymmetry that loop corrections do not disturb?"
+question = "Every known string theory without supersymmetry either has a tachyon, which signals instability, or is pushed by quantum loops so that its fields roll away. Is there one with neither problem in flat space?"
+quote = "It is not known how to obtain a non-supersymmetric theory from perturbative string theory that does not have either tachyons or rolling problems"
+paper = "2212.06187"
+where = "Model building"
+year = 2022
+cites = 314
+settled_by = "An explicit model with no tachyon and vanishing vacuum energy at every loop order that can be tested, or a no-go theorem."
+also = ["2406.00129"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0190"
+title = "Can gravity with doubled supersymmetry exist with no other matter at all?"
+question = "Pure N=2 supergravity in four dimensions has only the graviton, its partners and one photon-like field. It looks fine at low energy, but no string construction gives it. Is it impossible once quantum gravity is taken into account in full?"
+quote = "It would be interesting to verify or disprove this"
+paper = "hep-th/0509212"
+where = "Abstract or front matter"
+year = 2005
+cites = 1390
+settled_by = "A string construction of the theory, or a proof that it breaks a basic consistency rule."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0195"
+title = "Can strings live consistently where the usual gravity equations are slightly relaxed?"
+question = "A string's classical symmetries allow backgrounds that solve a looser set of equations, called generalised supergravity. Strings also need scale symmetry to survive quantum effects. Does it survive here at every loop order, with a sensible string interaction strength?"
+quote = "the full consistency of string theory in generalized supergravity backgrounds is an open problem"
+paper = "1912.02553"
+where = "Weyl invariance of string theory on generalized supergravity backgrounds."
+year = 2019
+cites = 26
+settled_by = "A worldsheet calculation at two or more loops on such a background showing scale symmetry kept or lost."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0196"
+title = "How do M-theory's first corrections look after seven dimensions are curled up?"
+question = "M-theory adds corrections to Einstein's gravity that contain eight derivatives. To test holography for black holes in four dimensions, those terms must be reduced over a curved seven-dimensional space. So far the result is inferred from the dual quantum theory. Can it be derived directly?"
+quote = "it is not known how to reduce these eight-derivative terms to four-dimensions for"
+paper = "2106.04581"
+where = "Introduction"
+year = 2021
+cites = 121
+settled_by = "A direct reduction over a seven-dimensional space giving the four-derivative coefficients already predicted by the dual theory."
+also = ["2505.21633"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0200"
+title = "How do you build a quantum theory of vibrating membranes?"
+question = "Strings become quantum objects in a well-understood way. M-theory instead contains membranes and other higher-dimensional branes, whose vibrations seem to have a continuous range of energies and resist the same treatment. Is there a direct quantum theory of a single brane, and what is its energy spectrum?"
+quote = "since we do not know how to quantize the"
+paper = "2309.11554"
+where = "Emerging Theories"
+year = 2023
+cites = 34
+settled_by = "A definition that keeps all the symmetries in eleven dimensions and reproduces known facts, such as the graviton appearing among the states."
+also = ["2409.06794"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0203"
+title = "How strongly do tides act on the special plane in an M-theory universe?"
+question = "A new model aims to get an accelerating universe from M-theory. One check assumes that a mirror-like object in it, called an OM5 plane, reacts to tidal gravity with a strength of ordinary size. That number has not been worked out. What is it?"
+quote = "The microscopic tidal coefficient is unknown"
+paper = "2612.30255"
+where = "Insensitivity of the volume barrier to higher dimension operators"
+year = 2026
+cites = 0
+settled_by = "A calculation of the leading tidal coupling of the plane, for example from graviton scattering off it, set against the model's assumed size."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0204"
+title = "Can type IIB string theory have extra dimensions far smaller than its universe?"
+question = "Type IIA string theory appears to have solutions whose hidden dimensions can be made as small as you like compared with the visible universe. No matching four-dimensional solutions are known in type IIB. Is there an obstacle that rules them all out?"
+quote = "whether our arguments can be generalised to a full no-go theorem in type IIB"
+paper = "2107.00019"
+where = "Conclusions"
+year = 2021
+cites = 96
+settled_by = "A proof covering all standard ingredients in type IIB, or one explicit solution with weak coupling and large hidden volumes."
+also = ["2311.12105"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0205"
+title = "Do universes with tiny hidden dimensions survive close to their orientifold planes?"
+question = "A family of string solutions called DGKT has extra dimensions far smaller than the size of its universe. They include orientifold planes, mirror-like objects near which the approximation fails. Does the solution join smoothly onto the known behaviour close to such a plane?"
+quote = "It would be important to understand better what happens in this near-source region"
+paper = "2107.00019"
+where = "Conclusions"
+year = 2021
+cites = 96
+settled_by = "A solution valid near and far from the planes, or a proof that the two regions cannot be joined."
+also = ["2311.12105"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0206"
+title = "Are string universes with tiny extra dimensions stable without supersymmetry?"
+question = "M-theory seems to have solutions with a negative vacuum energy, no supersymmetry and hidden dimensions much smaller than the visible universe. A conjecture says all vacua of this kind must decay. Do these ones, and by what process?"
+quote = "it is a priori not clear whether the non-supersymmetric ones are stable, and it would be interesting to analyse this further"
+paper = "2107.00019"
+where = "Conclusions"
+year = 2021
+cites = 96
+settled_by = "The energies of all candidate membranes and bubbles in these vacua, showing an open decay route or none."
+also = ["2311.12105"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0208"
+title = "Which branes really make up three-dimensional universes with tiny hidden dimensions?"
+question = "New solutions describe a three-dimensional universe whose hidden dimensions are very small. The branes that create it have been smeared evenly over the hidden space to make the equations manageable. Does a solution exist with every brane in a definite place?"
+quote = "localised microscopic realisation, with branes localised also in the internal space, remains an open question"
+paper = "2612.22035"
+where = "The transition region"
+year = 2026
+cites = 0
+settled_by = "A solution with fully localised branes that tends to the same three-dimensional universe, or an obstruction to one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0211"
+title = "What walls can string theory put around a region of space?"
+question = "Some approaches to quantum gravity surround part of space with a wall, so that the inside can be described by a theory on the wall. It is unclear which walls string theory or M-theory allows, above all in an expanding universe. What is the full list?"
+quote = "including in the case of positive cosmological constant -- is an important open problem"
+paper = "2212.00588"
+where = "Summary"
+year = 2022
+cites = 39
+settled_by = "A classification of allowed walls with their edge conditions, or an explicit consistent wall inside an expanding universe."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0212"
+title = "Does the matrix version of M-theory truly obey Einstein's relativity in eleven dimensions?"
+question = "A proposal defines M-theory by the quantum mechanics of very large matrices. Most of the symmetries of eleven-dimensional spacetime are visible, but one kind of change of speed, along a special direction, mixes different matrix sizes. Does the symmetry appear as the matrices become infinitely large?"
+quote = "longitudinal boost invariance is the key problem in our model"
+paper = "hep-th/9610043"
+where = "Abstract or front matter"
+year = 1996
+cites = 3459
+settled_by = "A proof that scattering in the matrix theory depends only on relativity-invariant quantities in the large size limit, or a calculated violation."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0213"
+title = "Must every simple string universe contain one particular set of particles?"
+question = "When string theory is curled up on a smooth shape with eight supersymmetries left, one group of fields, the universal hypermultiplet, always appears. Some unusual constructions avoid it. Which other features thought to be universal come only from studying smooth shapes?"
+quote = "whether the universal hypermultiplet is an unavoidable feature of consistent QG or an artifact of geometric compactification"
+paper = "2309.15152"
+where = "Introduction"
+year = 2023
+cites = 40
+settled_by = "A classification of these theories with and without the fields, or a principle saying when they must be present."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0214"
+title = "Why do these five-dimensional string theories always have an even number of forces?"
+question = "In known five-dimensional string models with no neutral matter fields of one type, called hypermultiplets, the number of photon-like fields is always even and never above 22. No reason is known. Is this a law of quantum gravity or an accident of the examples?"
+quote = "explain why the evenness of rank as well as the bound on the rank of the vector multiplet is a universal feature of theories with no hypers in 5d"
+paper = "2309.15152"
+where = "5d freely acting  Z"
+year = 2023
+cites = 40
+settled_by = "A proof of the pattern from consistency conditions, or a model with an odd number or a larger one."
+also = ["2406.00129"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0215"
+title = "What is the smallest possible string theory in five dimensions with eight supersymmetries?"
+question = "In known five-dimensional string models with this amount of supersymmetry, the number of photon-like fields plus the number of neutral matter multiplets is at least three. Can it be two, one or zero?"
+quote = "It would be interesting to understand if examples with"
+paper = "2309.15152"
+where = "5d freely acting  Z"
+year = 2023
+cites = 40
+settled_by = "A model with a total below three, or a proof that three is the minimum."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0218"
+title = "What is the full list of six-dimensional string universes with sixteen supersymmetries?"
+question = "With this much supersymmetry the possible string theories are tightly limited and a complete list looks reachable. New isolated examples, called string islands, were found recently. How many are there in six dimensions, for the type called (1,1)?"
+quote = "string vacua remains an open problem"
+paper = "2502.19468"
+where = "Abstract or front matter"
+year = 2025
+cites = 15
+settled_by = "A complete list with a proof that consistency conditions allow nothing else."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0219"
+title = "How does flipping a hidden switch in string theory make some strings disappear?"
+question = "Some six-dimensional string theories have an on-off setting called a discrete theta angle. Theory predicts that when it is on, certain strings can no longer exist alone and must be confined in groups. By what process does this happen?"
+quote = "We leave an analysis of how this occurs for future work"
+paper = "2502.19468"
+where = "Effect on the fundamental string charge lattice"
+year = 2025
+cites = 15
+settled_by = "A calculation showing the extra tension or attached object that confines these strings when the angle is on."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0221"
+title = "Do three-dimensional string universes with one supersymmetry survive small string corrections?"
+question = "The heterotic string on a seven-dimensional shape called a G2 manifold gives a flat three-dimensional universe with the least supersymmetry. With so little protection, corrections from the string's size may destroy the solution. Do any such universes survive beyond the first correction?"
+quote = "we do not deal with this question but it would be interesting to pursue in the future"
+paper = "2409.13080"
+where = "Introduction"
+year = 2024
+cites = 8
+settled_by = "A calculation of the vacuum energy at the next order, or a proof that corrected solutions exist for some G2 shapes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0223"
+title = "Can slowly running corrections alone make the hidden dimensions naturally large?"
+question = "Quantum corrections can depend on the logarithm of the extra dimensions' volume. If they are added up properly, they might fix that volume at an exponentially large value while everything stays weakly coupled. Does any real string model do this?"
+quote = "It would be very interesting to achieve explicit string realizations of this scenario"
+paper = "2310.20559"
+where = "LVS"
+year = 2023
+cites = 88
+settled_by = "An explicit string model with these logarithms calculated and summed, showing a stable minimum at large volume."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

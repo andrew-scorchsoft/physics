@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-7 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+25 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
@@ -72,4 +72,185 @@
 - **The question:** The Page metric is a smooth closed four-dimensional solution of Einstein's equations that contributes to gravity's sum over histories. One unstable way of deforming it has been found, but only one type of deformation was searched. Is it the only one, which would make its contribution real and positive?
 - **In the authors' words:** "It would be interesting to show either analytically or numerically that there is a single unstable tensor mode in the geometry" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), Rotating black holes and the Page metric.
 - **What would settle it:** A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0077"></a>
+### Q0077 · How do you add up infinitely many particles' effects on a black hole's entropy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Small corrections to black hole entropy contain a logarithm that any full theory must get right. In M-theory every one of an infinite set of particles contributes, and the plain sum is infinite. Is there a justified rule for giving it a finite value?
+- **In the authors' words:** "We do not know of a rigorous way to regularize the infinite sums on the right-hand side" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Q^1,1,1.
+- **What would settle it:** A summation rule derived from the eleven-dimensional theory that reproduces the logarithms already known from the dual quantum theory.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0079"></a>
+### Q0079 · What exactly is being minimised when holographic charges are found without solving the equations?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Key numbers of some quantum theories can be found by making a simple formula stationary, without solving the gravity equations for the matching extra dimensions. For well-studied cases it is known which shapes the formula compares. What are they for these more general cases?
+- **In the authors' words:** "It would be very interesting to determine the precise class of geometries that we are extremizing over when we partially go on-shell" [2308.11701](https://arxiv.org/abs/2308.11701) (2023), Discussion.
+- **What would settle it:** A definition of the set of shapes, with a proof that the formula's stationary points are the true solutions.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0080"></a>
+### Q0080 · Do the spaces behind many new holographic predictions actually exist?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A shortcut called equivariant localisation gives exact numbers for many curved spaces using only their overall shape. It does not show that the spaces solve the gravity equations. Which of these shapes really carry a solution?
+- **In the authors' words:** "thus providing results for new supergravity solutions, just assuming that they exist" [2308.11701](https://arxiv.org/abs/2308.11701) (2023), Introduction.
+- **What would settle it:** An existence theorem with a testable condition on the shape, or numerical solutions for examples in each class.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0090"></a>
+### Q0090 · Are N=4 theory's exact energy equations truly a quantised version of a string?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The quantum spectral curve gives exact energies in N=4 super Yang-Mills. It looks like the quantum form of a curve that solves the matching classical string, just as Schrödinger's equation refines Newton's laws. Can that be made exact and proved?
+- **In the authors' words:** "It would be highly interesting to make this statement more precise or even prove it" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), Classical limit and spectral curve.
+- **What would settle it:** A derivation of the exact equations by quantising the classical string curve, with every condition obtained and not assumed.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0091"></a>
+### Q0091 · Which exact equations solve the more twisted cousins of N=4 theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some changes to N=4 super Yang-Mills appear to keep it exactly solvable, including the dipole deformation, which makes the theory non-local. A 2019 review lists the exact energy equations for these as unknown. What are they?
+- **In the authors' words:** "SYM for which integrability persists but QSC is not yet known" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), Conclusion.
+- **What would settle it:** Equations for a deformed theory that reproduce its known weak-coupling energies and its classical string limit.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0092"></a>
+### Q0092 · Can N=4 theory's quantum states be split into independent one-variable pieces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many solvable systems become simple in special coordinates, where a complicated wave function becomes a product of one-variable functions. The hydrogen atom is an example. Do such coordinates exist for N=4 super Yang-Mills at any coupling, and what are they?
+- **In the authors' words:** "the basis realising the separation of variables (SoV) remains unknown in" [2103.15800](https://arxiv.org/abs/2103.15800) (2021), Abstract or front matter.
+- **What would settle it:** An explicit set of coordinates in which the states factorise, shown to reproduce a known correlation function.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0111"></a>
+### Q0111 · Does Einstein's theory force the distant past and distant future to match up?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** New symmetries of gravity rest on an assumption: fields arriving from the far past match those leaving to the far future, at opposite points of the sky. For general colliding bodies this is assumed, not derived. Does it follow from Einstein's equations alone?
+- **In the authors' words:** "the question of matching conditions in asymptotically flat spacetimes is extremely delicate and several important questions remain open" [2310.12922](https://arxiv.org/abs/2310.12922) (2023), On matching conditions.
+- **What would settle it:** A proof starting from incoming gravitational wave data for a broad class of spacetimes, or a solution that breaks the matching.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0113"></a>
+### Q0113 · How smooth are the correlation functions of a theory on the night sky?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In celestial holography, flat-space physics becomes correlation functions on a sphere. In simple cases these are not ordinary functions but distributions, with spikes like a delta function. Which general rules of smoothness do they obey, and how do these reflect cause and effect in spacetime?
+- **In the authors' words:** "it would be interesting to clarify their analyticity properties more generally" [2301.01810](https://arxiv.org/abs/2301.01810) (2023), Conclusions.
+- **What would settle it:** A theorem stating where these functions are smooth, derived from the basic rules for the fields in flat space.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0118"></a>
+### Q0118 · Are gravity's many infinite symmetry algebras really one algebra?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Studies of soft gravitons, twistors, curved space and higher-spin fields have all found infinite algebras related to w(1+infinity). They agree in the simplest limit. Beyond it, are they versions of a single structure or separate ones?
+- **In the authors' words:** "whether these constructions are different presentations of one celestial symmetry algebra or distinct protected subsectors" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), Symmetries and protected sectors.
+- **What would settle it:** Explicit maps between the algebras with all deformations included, or an invariant that tells two of them apart.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0123"></a>
+### Q0123 · Can waves on every symmetric space be broken into basic building blocks?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Fourier analysis splits any sound into pure tones. The same idea works on some curved spaces with symmetry, where the tones are irreducible representations of a group. For general spaces formed as a quotient of two groups, the full list of tones and their weights is not known. What is it?
+- **In the authors' words:** "Without further conditions this is still an open problem" [2311.08736](https://arxiv.org/abs/2311.08736) (2023), Basic ingredients.
+- **What would settle it:** A general decomposition formula with proved weights for a class of spaces wider than the reductive symmetric ones.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0147"></a>
+### Q0147 · Does one round of loops always break these unusual selection rules to simplest form?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some theories forbid certain processes because of rules for combining particles that do not come from an ordinary symmetry. For the rules built from the group SU(N) at level k, computer checks up to N and k equal to 7 show that one loop weakens them to an ordinary Z_N symmetry. Is this true for all N and k?
+- **In the authors' words:** "It would be interesting to understand whether this pattern persists more generally" [2402.00105](https://arxiv.org/abs/2402.00105) (2024), Conjugate pair lengths.
+- **What would settle it:** A proof for every N and k using the known combination rules, or a counterexample beyond 7.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0152"></a>
+### Q0152 · What is string theory's smallest possible first correction to gravity in five dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Compactify string theory to five dimensions and the first correction to Einstein's gravity depends on 42 adjustable fields. A computer search found a low point of about -0.0205 for its coefficient. Is that the lowest value anywhere?
+- **In the authors' words:** "We do not know whether it is the global one" [2612.37743](https://arxiv.org/abs/2612.37743) (2026), String Theory minima.
+- **What would settle it:** A proof that this point is the global minimum of the known symmetric function, or a point with a lower value.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0174"></a>
+### Q0174 · Can a curved shape ring at any pitch while its curvature stays fixed?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Every closed shape has a lowest note, set by an equation like the one for a drum. For the special shapes called Einstein spaces with fixed positive curvature, no family is known whose lowest note rises without limit. Is there a ceiling in each dimension? If not, string theory could hide its extra dimensions far better.
+- **In the authors' words:** "we do not know of positively curved Einstein geometries for which the first eigenvalue of the (generalised) Laplace operator can be tuned arbitrarily high" [2305.01722](https://arxiv.org/abs/2305.01722) (2023), Ads with scale separation from supergravity/strings?.
+- **What would settle it:** A proof of an upper limit on the lowest eigenvalue in a given dimension, or a sequence of spaces that breaks every limit.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0179"></a>
+### Q0179 · How do spinning shapes combine in high dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Shapes that can carry spinning particles are grouped into classes called spin bordism classes, which control anomalies in string theory. Multiplying two shapes gives another. The full multiplication table is known only in low dimensions. What is it in general?
+- **In the authors' words:** "In high dimensions, determining the complete ring structure on" [2302.00007](https://arxiv.org/abs/2302.00007) (2023), Multiplicative structure.
+- **What would settle it:** A complete set of generators and relations for the spin bordism ring, or an algorithm proved to give them in any dimension.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0189"></a>
+### Q0189 · Is the number of possible shapes for string theory's hidden dimensions finite?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many string models curl up six extra dimensions into a Calabi-Yau threefold. Huge lists exist, and their measures of complexity, the Hodge numbers, stop at around 500. Is the number of such shapes, up to smooth deformation, finite?
+- **In the authors' words:** "it is unclear whether the number of Calabi--Yau threefolds is even finite" [2212.06187](https://arxiv.org/abs/2212.06187) (2022), Examples of Calabai--Yau manifolds.
+- **What would settle it:** A proof of finiteness with a bound on the Hodge numbers, or an infinite family of different shapes.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Also named in:** [hep-th/0509212](https://arxiv.org/abs/hep-th/0509212)
+
+<a id="q0198"></a>
+### Q0198 · Are there only finitely many isolated, exactly balanced string vacua of one kind?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some string vacua sit at special points where several geometric conditions hold at once, called Hodge vacua. Mathematicians have proved a finiteness result for whole families of such points. Is the number of isolated ones also finite, without fixing the amount of flux first?
+- **In the authors' words:** "the statement for isolated points, which is the case of interest for us, is still a wide open problem" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), Recounting flux vacua.
+- **What would settle it:** A proof of finiteness for isolated points in families of high enough complexity, or an infinite set of them.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0199"></a>
+### Q0199 · Can a limited amount of flux ever fix a very large number of fields?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Fluxes in the extra dimensions can pin down the fields that set their shape, but total flux is limited. The tadpole conjecture says the flux needed grows in proportion to the number of fields. In this mathematical form, too many fields for the flux always leaves some direction free. Is it true?
+- **In the authors' words:** "We conjecture that for certain positive constants" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), A generalized tadpole conjecture for the Hodge locus.
+- **What would settle it:** A proof with explicit constants, or a family of shapes where bounded flux pins every field.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0201"></a>
+### Q0201 · Is there one principle that generates every allowed string geometry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** As the shape of the extra dimensions changes, certain integrals over it must change in a restricted way, called horizontality. A known 'least action' rule captures this only near the edges of the space of shapes. Is there one rule that gives the full restriction everywhere?
+- **In the authors' words:** "it would be desirable to formulate an action principle which encodes the full horizontality conditions of the period map" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), An action principle for horizontality.
+- **What would settle it:** An explicit action whose equations are equivalent to the full condition, tested on a known family of shapes.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

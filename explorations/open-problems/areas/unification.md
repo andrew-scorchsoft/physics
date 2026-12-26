@@ -2,7 +2,7 @@
 
 # Unifying the forces
 
-4 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+7 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0020"></a>
 ### Q0020 · Does quantum gravity strengthen or weaken the Higgs field's couplings?
@@ -44,4 +44,34 @@
 - **The question:** Requiring sensible probabilities in quantum gravity limits an axion's decay constant, which controls how weakly it interacts. For the axion of the strong force, the limit depends on the energy at which gluon tunnelling is evaluated. Can that be taken up to the grand unification energy, making the limit about ten times tighter?
 - **In the authors' words:** "It would be interesting to understand whether this scale can be pushed all the way up to the GUT scale" [2605.05305](https://arxiv.org/abs/2605.05305) (2026), Discussion.
 - **What would settle it:** Building wormhole solutions with Standard Model fields switched on and checking whether the positivity problem persists at that scale.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0143"></a>
+### Q0143 · Do quantum gravity's links between large and small scales explain the light Higgs?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Higgs boson is far lighter than simple estimates suggest. Quantum gravity appears to tie very high energies to very low ones, which ordinary field theory does not do. Can that link give a definite reason for the Higgs mass being small?
+- **In the authors' words:** "In what way this UV/IR mixing concretely addresses the electroweak hierarchy problem remains to be explored" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), THE STANDARD MODEL AND QUANTUM GRAVITY.
+- **What would settle it:** A calculation in a string model showing the Higgs mass held down by this link, with a stated numerical relation.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0180"></a>
+### Q0180 · Does a consistent theory of everything need supersymmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Supersymmetry pairs every particle of matter with a force-like partner, and most controlled string calculations use it. No partners have been found. Can string theory be fully consistent and stable without supersymmetry at any energy, or is it needed at some scale?
+- **In the authors' words:** "whether it is ultimately required for consistency remains unclear" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Non-supersymmetric strings and the type 0'B model.
+- **What would settle it:** A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0184"></a>
+### Q0184 · Does quantum gravity predict the energy at which supersymmetry breaks?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If supersymmetry exists, it is broken at some unknown energy. Consistency rules for quantum gravity already link several quantities in particle physics. Do they also fix or limit this energy, for instance through the mass of the graviton's partner, the gravitino?
+- **In the authors' words:** "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), Supersymmetry breaking and towers of states.
+- **What would settle it:** An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

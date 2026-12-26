@@ -59,7 +59,7 @@ def pages():
         for p in g + rest:
             q += [f'<a id="{p["id"].lower()}"></a>', f'### {p["id"]} · {p["title"]}\n',
                   f'**{f"{total(p)} out of 100 · rank {place[p["id"]]}" if p["id"] in place else "Not ranked"} · {OPEN[p["state"]]} · {WORK[p.get("status", "unexplored")]}**\n',
-                  f'- **The question:** {p["question"]}', f'- **In the authors\' words:** "{p["quote"]}" {arx(p["paper"])} ({p["year"]}), {p["where"]}.', f'- **What would settle it:** {p["settled_by"]}',
+                  f'- **The question:** {p["question"]}', f'- **In the authors\' words:** {chr(34) + p["context"] + chr(34) + " ... " if p.get("context") else ""}"{p["quote"]}" {arx(p["paper"])} ({p["year"]}), {p["where"]}.', f'- **What would settle it:** {p["settled_by"]}',
                   f'- **Is it still open?** {p["state_note"]} Looked on {p["looked"]}.']
             if p.get("also"): q.append("- **Also named in:** " + ", ".join(map(arx, p["also"])))
             if "scores" in p: q.append("- **Scores:** " + ", ".join(f'{c["name"].lower()} {x}' for c, x in zip(CRIT, p["scores"])) + (f'. {p["score_note"]}' if p.get("score_note") else ""))

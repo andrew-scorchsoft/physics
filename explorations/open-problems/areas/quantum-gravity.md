@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-33 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+42 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
@@ -338,4 +338,96 @@
 - **The question:** Wormhole contributions explain several puzzles about black hole information in simple models of gravity. When ordinary matter is added without supersymmetry, very narrow wormholes make the sums infinite. What physical effect cures this?
 - **In the authors' words:** "such loop corrections result in a well-known divergence for wormholes of higher genus whose regularization is still not understood" [2307.13051](https://arxiv.org/abs/2307.13051) (2023), Introduction.
 - **What would settle it:** A controlled model of two-dimensional gravity with matter in which the narrow-wormhole contributions are finite and match a definite quantum system.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0084"></a>
+### Q0084 · What simple rules make wormholes harmless in quantum gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Wormholes joining separate universes seem to make their physics depend on each other. One view is that they only describe an average over separate worlds, each with ordinary independent physics. Which basic rules for adding up spacetimes guarantee this?
+- **In the authors' words:** "simple axioms (say, regarding spacetime wormholes) that would allow us to take a general non-factorizing path integral and to write it as a direct sum" [2310.02189](https://arxiv.org/abs/2310.02189) (2023), Future directions.
+- **What would settle it:** A short set of rules with a proof that any theory obeying them splits into independent sectors, and an example showing each rule is needed.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0104"></a>
+### Q0104 · Can a shortcut through space ever beat light on the edge?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A theorem says that in Einstein's gravity with ordinary matter, no signal through the inside of a holographic space can beat one travelling along its edge. The dual theory needs this to keep cause before effect. Which other theories of gravity obey it?
+- **In the authors' words:** "Extensions of the statement to other forms of gravitational dynamics are unknown" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
+- **What would settle it:** A proof for a stated class of modified gravity theories, or a solution in which the inside route is faster.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0120"></a>
+### Q0120 · Is there a complete example of holography for a universe like ours?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The best-understood examples of holography need space to curve inwards like a saddle. Our universe is close to flat and expanding. Is there a definite quantum theory with one dimension fewer that is exactly equal to gravity in a space that is not saddle-like at large distances?
+- **In the authors' words:** "A concrete realization of this duality in any but asymptotically negatively curved backgrounds remains an important open problem" [2107.02075](https://arxiv.org/abs/2107.02075) (2021), Introduction.
+- **What would settle it:** A boundary theory defined without gravity whose results match graviton scattering or black hole entropy in such a space.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Also named in:** [2504.10291](https://arxiv.org/abs/2504.10291), [2606.24285](https://arxiv.org/abs/2606.24285)
+
+<a id="q0150"></a>
+### Q0150 · Is every vacuum without supersymmetry doomed to decay into nothing?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a 'bubble of nothing', the extra dimensions shrink away and leave a hole in spacetime that expands. A conjecture says the geometry always allows this. Does the energy balance always favour it too, so that every vacuum without supersymmetry decays?
+- **In the authors' words:** "Of course the latter condition is crucial and not proven up to date" [2311.12105](https://arxiv.org/abs/2311.12105) (2023), Decay to nothing.
+- **What would settle it:** A general proof that the bubble can always form, or a vacuum without supersymmetry in which every such bubble is forbidden.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0167"></a>
+### Q0167 · How can string theory add up spacetimes that don't solve its own equations?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum gravity should add up all possible shapes of spacetime. String theory's standard method works only on shapes that already solve its equations. Is there a consistent way for it to include all the others?
+- **In the authors' words:** "we do not know even in principle how to include non-saddle geometries, since these do not correspond to consistent worldsheet theories" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Computing string partition functions.
+- **What would settle it:** A definition of the string path integral away from solutions that reproduces a known exact answer in a solvable case.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0183"></a>
+### Q0183 · Must gravity always be the weakest force?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The weak gravity conjecture says that any electric-type force coupled to gravity must include a particle on which the force beats gravity. It holds in every string example checked. Can it be proved from basic principles such as causality, or from black holes?
+- **In the authors' words:** "there are some subtleties and potential loopholes in these arguments and a rigorous proof is still an open question" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), The Weak Gravity Conjecture and beyond.
+- **What would settle it:** A proof from stated principles without loopholes, or a consistent theory of gravity that breaks the rule.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Also named in:** [hep-th/0601001](https://arxiv.org/abs/hep-th/0601001)
+
+<a id="q0191"></a>
+### Q0191 · Can a theory of quantum gravity have a dial that nothing sets?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In string theory, every constant of nature is the value of some field, so it could in principle vary from place to place. A conjecture says this must be true of any theory of quantum gravity: no truly fixed, freely chosen numbers. Can that be proved?
+- **In the authors' words:** "We conjecture that such gravitational theories cannot exist as a fully consistent quantum gravitational theory" [hep-th/0605264](https://arxiv.org/abs/hep-th/0605264) (2006), Abstract or front matter.
+- **What would settle it:** A proof from general principles for spacetimes of four or more dimensions, or a consistent theory with a free parameter that is not a field.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0192"></a>
+### Q0192 · Do new light particles always appear when a field is pushed very far?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The distance conjecture says that moving a field a long way in a theory of gravity always makes an infinite set of particles light, so the original description fails. It holds in many string examples. Can it be derived without assuming string theory?
+- **In the authors' words:** "the points near infinity are points where a tower of massless modes appear" [hep-th/0605264](https://arxiv.org/abs/hep-th/0605264) (2006), Abstract or front matter.
+- **What would settle it:** A proof from general principles that fixes the slowest allowed rate, or a counterexample.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0207"></a>
+### Q0207 · What rule truly links the size of vacuum energy to light particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The anti-de Sitter distance conjecture says that as negative vacuum energy tends to zero, an infinite set of particles becomes light at a fixed rate. Some string solutions break the strongest version, and others may break a refined one. What is the correct statement?
+- **In the authors' words:** "The correct formulation of the ADC is therefore an open question" [2107.00019](https://arxiv.org/abs/2107.00019) (2021), Conclusions.
+- **What would settle it:** A precise rule that every controlled string solution obeys, with a reason from general principles or from the dual boundary theory.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

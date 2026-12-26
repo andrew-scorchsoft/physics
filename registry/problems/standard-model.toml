@@ -1,0 +1,32 @@
+[area]
+name = "Gaps in the Standard Model"
+
+[[problem]]
+id = "Q0140"
+title = "What formula fixes how matter particles are normalised in string theory?"
+question = "To predict particle masses from string theory you need the Kähler potential, the function that sets the strength of each matter field's motion term. It is known in simple cases only. What is its general form once the matter fields are included?"
+quote = "potential including the chiral fields of the compactification remains as an open problem"
+paper = "2401.01939"
+where = "Yukawa Couplings"
+year = 2024
+cites = 65
+settled_by = "A derived general formula that agrees with direct string calculations in the cases already solved."
+also = ["2310.20559"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0142"
+title = "Can string theory fully realise supersymmetry breaking that isn't carried by gravity?"
+question = "If supersymmetry is real, something must pass its breaking on to ordinary particles. Two alternatives to gravity, called gauge mediation and anomaly mediation, have been sketched in string theory but not completed with every extra field fixed. Can either be built in full?"
+quote = "but their full realization remains an open problem"
+paper = "2401.01939"
+where = "MSSM and Supersymmetry Breaking"
+year = 2024
+cites = 65
+settled_by = "One explicit string model with all fields fixed in which gauge or anomaly mediation dominates, or a proof that this cannot happen."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

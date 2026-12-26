@@ -2,7 +2,7 @@
 
 # Black holes
 
-9 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+19 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
@@ -92,4 +92,104 @@
 - **The question:** The Gibbons-Hawking recipe finds black hole entropy by evaluating gravity on a smooth geometry in imaginary time. For some supersymmetric black holes it gives exact whole numbers of states, yet no states are ever listed. Why does it work?
 - **In the authors' words:** "why the Gibbons-Hawking prescription yields an actual count over states is unclear" [2307.13051](https://arxiv.org/abs/2307.13051) (2023), Discussion.
 - **What would settle it:** A derivation showing step by step how the geometric calculation equals the dimension of an explicit space of states.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0115"></a>
+### Q0115 · Does one unique quantum state describe a self-dual black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A special mathematical black hole, called self-dual Taub-NUT, has been written as a quantum state in a two-dimensional celestial theory. The state gives the right average gravitational field, but other states might too. Which extra conditions pick out just one?
+- **In the authors' words:** "we do not know to what extent" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Metric from Quantum State.
+- **What would settle it:** A proof that the symmetry conditions leave one state, or a second state giving the same field.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0133"></a>
+### Q0133 · Does a black hole's hologram know what lies beyond its inner horizon?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Spinning and charged black holes have a second, inner horizon, beyond which Einstein's equations no longer predict what happens. A holographic theory at the edge should describe the whole black hole. Does it hold any information about the region past the inner horizon?
+- **In the authors' words:** "It remains an open question if the region beyond the inner horizon is accessible to the boundary CFT(s)" [2407.15949](https://arxiv.org/abs/2407.15949) (2024), Introduction.
+- **What would settle it:** A boundary formula for a field beyond the inner horizon, or a proof that boundary data leave it undetermined.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0161"></a>
+### Q0161 · Which exact quantum states match black-hole-like geometries made of many bubbles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some solutions of string theory look like black holes from afar but end in a smooth set of bubbles with no horizon. Each should match one pure state of a two-dimensional quantum theory, the D1-D5 theory. Which states are they?
+- **In the authors' words:** "we currently have no proof of this" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
+- **What would settle it:** A dictionary giving the matching state for at least one such solution, checked by computing the same correlation function on both sides.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0162"></a>
+### Q0162 · Can smooth solutions capture the states that hold most of a black hole's entropy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Most of a black hole's states in string theory come from strands joined into very long loops, called twisted sectors. Known horizon-free solutions show the right energy scale but not these states' own vibrations. Can such vibrations be written as solutions of gravity?
+- **In the authors' words:** "A major open problem is how to access coherent twisted-sector excitations of microstate geometries" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multi-bubbled geometries.
+- **What would settle it:** Explicit smooth solutions whose dual states carry these long-loop vibrations, or an argument that classical gravity cannot show them.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0163"></a>
+### Q0163 · Can every state of a three-charge black hole be approached by classical solutions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** For a simpler two-charge system, every quantum state can be approached using solutions of string theory's version of gravity. Is this also true of the three-charge black holes, whose horizons are large? If so, how densely do the classical solutions fill the space of states?
+- **In the authors' words:** "it is natural to ask if these could also all be approached through solutions in classical supergravity" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Sampling and supporting microstructure.
+- **What would settle it:** A count of states reachable by classical solutions compared with the known entropy, at leading order for large charges.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0164"></a>
+### Q0164 · Would horizonless stand-ins for real black holes have the same gravitational shape?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A black hole's gravitational shape is captured by numbers called multipole moments. For special charged black holes, horizon-free string solutions approach the same numbers. Is this also true for solutions that mimic ordinary Schwarzschild and spinning Kerr black holes?
+- **In the authors' words:** "or is rather a universal feature that will apply also to microstates geometries for the Schwarzschild and Kerr black holes" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multipole moments, shadows and echoes.
+- **What would settle it:** Multipole moments computed for horizon-free solutions close to Schwarzschild or Kerr, showing agreement or a definite gap.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0165"></a>
+### Q0165 · Can bubbles in space and in the extra dimensions be treated together?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Horizon-free solutions replace a black hole with changes in the shape of space. Counting arguments suggest most of the states come from changes in the hidden dimensions, which existing supersymmetric solutions keep fixed. Can one solution let both change at once?
+- **In the authors' words:** "put the topological transitions in the compactification manifold and the space-time on the same footing" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
+- **What would settle it:** Explicit supersymmetric solutions with changing extra dimensions and space, with a count of the states they describe.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0170"></a>
+### Q0170 · Can the holographic theory count the states of an ordinary-sized black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In holography, a black hole in curved space is a hot state of a quantum theory without gravity. Calculations work best for large or highly symmetric black holes. Can the same theory give the entropy of one much smaller than the curvature of space, which is nearly like a black hole in flat space?
+- **In the authors' words:** "it would be interesting to compute the entropy of a small Schwarzschild black hole, much smaller than the radius of" [hep-th/9905111](https://arxiv.org/abs/hep-th/9905111) (1999), D-Branes.
+- **What would settle it:** A calculation in the boundary theory giving the entropy of a small ten-dimensional black hole, including its known power of energy.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0193"></a>
+### Q0193 · Are separate families of energy levels in a supersymmetric black hole model truly independent?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A solvable model called N=2 SYK behaves like a supersymmetric black hole. Its energy levels split into families labelled by charge. Theory says different families should behave like unrelated random matrices. Does a careful simulation confirm there is no correlation between them?
+- **In the authors' words:** "A more precise verification of this claim in an SYK simulation is an open problem" [2305.19438](https://arxiv.org/abs/2305.19438) (2023), Check By Simulation of =2 SYK.
+- **What would settle it:** A simulation measuring the correlations between families for several system sizes, with errors small enough to compare with random matrix theory.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0197"></a>
+### Q0197 · What marks a black hole's horizon in its description without gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Holography describes a black hole as hot matter in a theory with no gravity. In gravity, the horizon is a clear boundary of no return. What precise property of the hot matter tells you where that boundary is, and whether something has crossed it?
+- **In the authors' words:** "It would be interesting to understand more precisely what the horizon means from the gauge theory point of view" [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200) (1997), Abstract or front matter.
+- **What would settle it:** A quantity defined only in the boundary theory that locates the horizon for a black hole changing in time, checked against the gravity answer.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

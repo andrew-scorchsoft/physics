@@ -495,3 +495,138 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0084"
+title = "What simple rules make wormholes harmless in quantum gravity?"
+question = "Wormholes joining separate universes seem to make their physics depend on each other. One view is that they only describe an average over separate worlds, each with ordinary independent physics. Which basic rules for adding up spacetimes guarantee this?"
+quote = "simple axioms (say, regarding spacetime wormholes) that would allow us to take a general non-factorizing path integral and to write it as a direct sum"
+paper = "2310.02189"
+where = "Future directions"
+year = 2023
+cites = 46
+settled_by = "A short set of rules with a proof that any theory obeying them splits into independent sectors, and an example showing each rule is needed."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0104"
+title = "Can a shortcut through space ever beat light on the edge?"
+question = "A theorem says that in Einstein's gravity with ordinary matter, no signal through the inside of a holographic space can beat one travelling along its edge. The dual theory needs this to keep cause before effect. Which other theories of gravity obey it?"
+quote = "Extensions of the statement to other forms of gravitational dynamics are unknown"
+paper = "1609.01287"
+where = "Criteria for geometric duals"
+year = 2016
+cites = 431
+settled_by = "A proof for a stated class of modified gravity theories, or a solution in which the inside route is faster."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0120"
+title = "Is there a complete example of holography for a universe like ours?"
+question = "The best-understood examples of holography need space to curve inwards like a saddle. Our universe is close to flat and expanding. Is there a definite quantum theory with one dimension fewer that is exactly equal to gravity in a space that is not saddle-like at large distances?"
+quote = "A concrete realization of this duality in any but asymptotically negatively curved backgrounds remains an important open problem"
+paper = "2107.02075"
+where = "Introduction"
+year = 2021
+cites = 392
+settled_by = "A boundary theory defined without gravity whose results match graviton scattering or black hole entropy in such a space."
+also = ["2504.10291", "2606.24285"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0150"
+title = "Is every vacuum without supersymmetry doomed to decay into nothing?"
+question = "In a 'bubble of nothing', the extra dimensions shrink away and leave a hole in spacetime that expands. A conjecture says the geometry always allows this. Does the energy balance always favour it too, so that every vacuum without supersymmetry decays?"
+quote = "Of course the latter condition is crucial and not proven up to date"
+paper = "2311.12105"
+where = "Decay to nothing"
+year = 2023
+cites = 67
+settled_by = "A general proof that the bubble can always form, or a vacuum without supersymmetry in which every such bubble is forbidden."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0167"
+title = "How can string theory add up spacetimes that don't solve its own equations?"
+question = "Quantum gravity should add up all possible shapes of spacetime. String theory's standard method works only on shapes that already solve its equations. Is there a consistent way for it to include all the others?"
+quote = "we do not know even in principle how to include non-saddle geometries, since these do not correspond to consistent worldsheet theories"
+paper = "2102.12355"
+where = "Computing string partition functions"
+year = 2021
+cites = 103
+settled_by = "A definition of the string path integral away from solutions that reproduces a known exact answer in a solvable case."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0183"
+title = "Must gravity always be the weakest force?"
+question = "The weak gravity conjecture says that any electric-type force coupled to gravity must include a particle on which the force beats gravity. It holds in every string example checked. Can it be proved from basic principles such as causality, or from black holes?"
+quote = "there are some subtleties and potential loopholes in these arguments and a rigorous proof is still an open question"
+paper = "2107.00087"
+where = "The Weak Gravity Conjecture and beyond"
+year = 2021
+cites = 249
+settled_by = "A proof from stated principles without loopholes, or a consistent theory of gravity that breaks the rule."
+also = ["hep-th/0601001"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0191"
+title = "Can a theory of quantum gravity have a dial that nothing sets?"
+question = "In string theory, every constant of nature is the value of some field, so it could in principle vary from place to place. A conjecture says this must be true of any theory of quantum gravity: no truly fixed, freely chosen numbers. Can that be proved?"
+quote = "We conjecture that such gravitational theories cannot exist as a fully consistent quantum gravitational theory"
+paper = "hep-th/0605264"
+where = "Abstract or front matter"
+year = 2006
+cites = 1461
+settled_by = "A proof from general principles for spacetimes of four or more dimensions, or a consistent theory with a free parameter that is not a field."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0192"
+title = "Do new light particles always appear when a field is pushed very far?"
+question = "The distance conjecture says that moving a field a long way in a theory of gravity always makes an infinite set of particles light, so the original description fails. It holds in many string examples. Can it be derived without assuming string theory?"
+quote = "the points near infinity are points where a tower of massless modes appear"
+paper = "hep-th/0605264"
+where = "Abstract or front matter"
+year = 2006
+cites = 1461
+settled_by = "A proof from general principles that fixes the slowest allowed rate, or a counterexample."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0207"
+title = "What rule truly links the size of vacuum energy to light particles?"
+question = "The anti-de Sitter distance conjecture says that as negative vacuum energy tends to zero, an infinite set of particles becomes light at a fixed rate. Some string solutions break the strongest version, and others may break a refined one. What is the correct statement?"
+quote = "The correct formulation of the ADC is therefore an open question"
+paper = "2107.00019"
+where = "Conclusions"
+year = 2021
+cites = 96
+settled_by = "A precise rule that every controlled string solution obeys, with a reason from general principles or from the dual boundary theory."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

@@ -60,3 +60,63 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0099"
+title = "How entangled is a quantum theory once its smallest scales are deformed?"
+question = "The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?"
+quote = "there is still an open question to calculate the correlation function and entanglement entropy in"
+paper = "2301.04435"
+where = "Introduction"
+year = 2023
+cites = 21
+settled_by = "An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0153"
+title = "Is the strong nuclear force secretly a theory of strings?"
+question = "The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?"
+quote = "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics"
+paper = "2612.17330"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0172"
+title = "Why can a troublesome phase be ignored when simulating black holes on computers?"
+question = "Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?"
+quote = "it should be related to supersymmetry, although the actual mechanism has not been understood yet"
+paper = "1604.05421"
+where = "Dynamical fermion, sign problem and RHMC"
+year = 2016
+cites = 43
+settled_by = "A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0222"
+title = "What overall shape is formed by all versions of certain scale-free theories?"
+question = "Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?"
+quote = "concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime"
+paper = "2612.31479"
+where = "Conclusion"
+year = 2026
+cites = 1
+settled_by = "A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

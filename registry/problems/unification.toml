@@ -60,3 +60,48 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0143"
+title = "Do quantum gravity's links between large and small scales explain the light Higgs?"
+question = "The Higgs boson is far lighter than simple estimates suggest. Quantum gravity appears to tie very high energies to very low ones, which ordinary field theory does not do. Can that link give a definite reason for the Higgs mass being small?"
+quote = "In what way this UV/IR mixing concretely addresses the electroweak hierarchy problem remains to be explored"
+paper = "2401.01939"
+where = "THE STANDARD MODEL AND QUANTUM GRAVITY"
+year = 2024
+cites = 65
+settled_by = "A calculation in a string model showing the Higgs mass held down by this link, with a stated numerical relation."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0180"
+title = "Does a consistent theory of everything need supersymmetry?"
+question = "Supersymmetry pairs every particle of matter with a force-like partner, and most controlled string calculations use it. No partners have been found. Can string theory be fully consistent and stable without supersymmetry at any energy, or is it needed at some scale?"
+quote = "whether it is ultimately required for consistency remains unclear"
+paper = "2612.31519"
+where = "Non-supersymmetric strings and the type 0'B model"
+year = 2026
+cites = 0
+settled_by = "A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0184"
+title = "Does quantum gravity predict the energy at which supersymmetry breaks?"
+question = "If supersymmetry exists, it is broken at some unknown energy. Consistency rules for quantum gravity already link several quantities in particle physics. Do they also fix or limit this energy, for instance through the mass of the graviton's partner, the gravitino?"
+quote = "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet"
+paper = "2107.00087"
+where = "Supersymmetry breaking and towers of states"
+year = 2021
+cites = 249
+settled_by = "An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
