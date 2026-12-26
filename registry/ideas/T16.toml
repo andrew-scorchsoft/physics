@@ -613,6 +613,7 @@ scorer_notes = ["Nearly foregone: best neutron limit (PRL 130, 201401) sits well
 
 [[idea]]
 id = "T16-101"
+status = "active"
 title = "Does the sharpest short-range test leave any room for gravity that fades close up?"
 claim = "Fitted to the 2020 University of Washington torsion-balance data, Sundrum's fat graviton must be smaller than 0.06 mm, down from the 0.098 mm limit set with 2006 data. That still leaves part of the range above 0.02 mm that would explain why empty space weighs so little."
 why = "It's one of the few ideas linking quantum gravity to dark energy that a tabletop test can finish off."

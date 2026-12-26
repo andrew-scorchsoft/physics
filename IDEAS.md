@@ -42,7 +42,7 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Done |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T13-102 · Can a second force that treats gas and stars differently replace dark matter?](explorations/thousand-directions/territories/T13.md#t13-102) | explorations/one-force | Not started |
-| Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Not started |
+| Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Active |
 
 ## Challenged scores
 
