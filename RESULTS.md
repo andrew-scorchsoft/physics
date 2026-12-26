@@ -80,7 +80,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
-| [R69](#r69) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
+| [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 
 ## Details
 
@@ -503,7 +503,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster.**
 
 - **Why:** Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637.
-- **Weak point:** Heat in solids is a far stronger test (R69), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
+- **Weak point:** Heat in solids is a far stronger test (R71), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
 - **Source:** [notes](explorations/ligo/classical)
 
 <a id="r45"></a>
@@ -615,8 +615,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028).
 - **Source:** [notes](explorations/ligo/blur)
 
-<a id="r69"></a>
-### R69 · 🔢 Numerical
+<a id="r71"></a>
+### R71 · 🔢 Numerical
 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10.**
 

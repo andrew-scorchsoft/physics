@@ -365,7 +365,7 @@ exploration = "explorations/ligo/classical"
 status = "numerical"
 claim = "If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster."
 why = "Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637."
-weak = "Heat in solids is a far stronger test (R69), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made."
+weak = "Heat in solids is a far stronger test (R71), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made."
 
 [[result]]
 id = "R45"
@@ -465,7 +465,7 @@ why = "Quiet noise makes matter jitter, and loud noise makes too many waves. The
 weak = "It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028)."
 
 [[result]]
-id = "R69"
+id = "R71"
 exploration = "explorations/ligo/classical"
 status = "numerical"
 claim = "If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10."
