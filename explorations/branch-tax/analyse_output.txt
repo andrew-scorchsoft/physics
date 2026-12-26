@@ -1,0 +1,87 @@
+two-qubit error, May 1-9 (interleaved): 1.568e-03 +- 5.2e-05 (repeats only 3.8e-05); paper 1.57(5)e-3
+two-qubit error, 2024_05_20 set:        1.280e-03 +- 8.4e-05; paper 1.28(8)e-3
+memory error, 2024_05_20 set (N=56):    5.036e-04 +- 2.5e-05
+  by day: 1.65(0.16) 1.65(0.12) 1.51(0.13) 1.59(0.12) 1.35(0.12) 1.62(0.14) 1.60(0.15)
+readout error, 2024_05_20 set: 1.494e-03 +- 9.7e-05; paper 1.47(9)e-3
+memory error per qubit per layer from Transport_1QRB (resample circuits); all-right fraction vs what independent qubits would give
+  N=16 main  1.53e-04 +- 3.5e-05 | 0.97/0.97 0.99/0.99 0.90/0.89 0.93/0.92 0.83/0.83 0.83/0.79
+  N=24 main  2.51e-04 +- 4.3e-05 | 0.95/0.95 0.89/0.90 0.82/0.83 0.81/0.76 0.78/0.73 0.56/0.53
+  N=32 main  4.19e-04 +- 4.4e-05 | 0.96/0.95 0.88/0.87 0.68/0.62 0.56/0.54 0.55/0.47 0.39/0.28
+  N=40 verif 4.63e-04 +- 5.3e-05 | 0.95/0.95 0.71/0.68 0.60/0.52 0.44/0.36 0.38/0.29 0.29/0.18
+  N=40 main  4.09e-04 +- 4.8e-05 | 0.91/0.91 0.76/0.73 0.67/0.66 0.55/0.51 0.42/0.31 0.29/0.22
+  N=48 main  4.10e-04 +- 4.9e-05 | 0.87/0.86 0.76/0.69 0.54/0.51 0.37/0.33 0.32/0.23 0.21/0.16
+  N=56 main  3.97e-04 +- 2.8e-05 | 0.85/0.83 0.66/0.62 0.52/0.45 0.35/0.37 0.27/0.24 0.20/0.10
+circuit-to-circuit scatter: chi2/df = 1.128 (df 980; 1 = pure counting noise)
+
+TEST 1: e1 (growth of error per gate with qubit number, per 16 qubits)
+1A as in the plan (fit)                                     8.62e-07 +- 4.6e-05  z= 0.02  95% upper  7.70e-05 (safer 7.70e-05) chi2 56.4, 17 df
+1A as in the plan (bootstrap)                               8.62e-07 +- 4.8e-05  z= 0.02  95% upper  7.90e-05 (safer 7.90e-05) bootstrap 95th centile 8.03e-05
+   a, e0 = [-0.00077304  0.00326464] [6.08922220e-04 9.80021899e-05]
+1B measured memory taken out (fit)                         -6.16e-05 +- 7.2e-05  z=-0.86  95% upper  5.66e-05 (safer 1.18e-04) chi2 24.3, 17 df
+1B measured memory taken out (bootstrap)                   -6.16e-05 +- 7.0e-05  z=-0.88  95% upper  5.34e-05 (safer 1.15e-04) bootstrap 95th centile 5.46e-05
+   a, e0 = [-0.00086819  0.00205584] [0.00061581 0.00011127]
+1C as 1B, later N=40 set has its own rate (fit)            -5.89e-05 +- 7.2e-05  z=-0.82  95% upper  5.97e-05 (safer 1.19e-04) chi2 24.1, 16 df
+1C as 1B, later N=40 set has its own rate (bootstrap)      -5.89e-05 +- 7.0e-05  z=-0.84  95% upper  5.60e-05 (safer 1.15e-04) bootstrap 95th centile 5.78e-05
+1A with own rate for later N=40 set (fit)                   1.50e-04 +- 5.0e-05  z= 3.01  95% upper  2.32e-04 (safer 2.32e-04) chi2 20.4, 16 df
+1A with own rate for later N=40 set (bootstrap)             1.50e-04 +- 4.9e-05  z= 3.09  95% upper  2.30e-04 (safer 2.30e-04) bootstrap 95th centile 2.31e-04
+1A without the later N=40 set (fit)                         1.64e-04 +- 5.1e-05  z= 3.22  95% upper  2.47e-04 (safer 2.47e-04) chi2 9.7, 10 df
+1A without the later N=40 set (bootstrap)                   1.64e-04 +- 4.9e-05  z= 3.35  95% upper  2.44e-04 (safer 2.44e-04) bootstrap 95th centile 2.45e-04
+1A without depth 24 (fit)                                   2.65e-05 +- 4.9e-05  z= 0.54  95% upper  1.07e-04 (safer 1.07e-04) chi2 54.2, 16 df
+1A without depth 24 (bootstrap)                             2.65e-05 +- 5.0e-05  z= 0.53  95% upper  1.09e-04 (safer 1.09e-04) bootstrap 95th centile 1.11e-04
+1A, N >= 40 only (fit)                                     -2.18e-04 +- 6.5e-05  z=-3.37  95% upper -1.12e-04 (safer 1.06e-04) chi2 29.1, 14 df
+1A, N >= 40 only (bootstrap)                               -2.18e-04 +- 6.8e-05  z=-3.22  95% upper -1.07e-04 (safer 1.11e-04) bootstrap 95th centile -1.04e-04
+1A, N <= 40 only (fit)                                      4.52e-04 +- 1.0e-04  z= 4.51  95% upper  6.17e-04 (safer 6.17e-04) chi2 21.0, 8 df
+1A, N <= 40 only (bootstrap)                                4.52e-04 +- 9.6e-05  z= 4.72  95% upper  6.10e-04 (safer 6.10e-04) bootstrap 95th centile 6.09e-04
+1B without the later N=40 set (fit)                        -4.86e-05 +- 7.3e-05  z=-0.67  95% upper  7.07e-05 (safer 1.19e-04) chi2 13.8, 10 df
+1B without the later N=40 set (bootstrap)                  -4.86e-05 +- 7.0e-05  z=-0.70  95% upper  6.62e-05 (safer 1.15e-04) bootstrap 95th centile 6.61e-05
+1B N >= 40 only (fit)                                       6.00e-05 +- 1.6e-04  z= 0.38  95% upper  3.21e-04 (safer 3.21e-04) chi2 19.0, 14 df
+1B N >= 40 only (bootstrap)                                 6.00e-05 +- 1.6e-04  z= 0.38  95% upper  3.18e-04 (safer 3.18e-04) bootstrap 95th centile 3.26e-04
+1B N <= 40 only (fit)                                      -2.34e-04 +- 1.5e-04  z=-1.57  95% upper  1.11e-05 (safer 2.45e-04) chi2 13.3, 8 df
+1B N <= 40 only (bootstrap)                                -2.34e-04 +- 1.4e-04  z=-1.67  95% upper -3.78e-06 (safer 2.30e-04) bootstrap 95th centile -8.64e-06
+
+TEST 2: error per gate beyond the parts
+  May 1-9 parts
+   N=56: slope per gate 3.146e-03 +- 9.8e-05 (boot 1.0e-04); parts predict 3.156e-03 +- 1.1e-04; at G=0: -0.010 +- 0.041
+   2A excess per gate, N=56                                -9.55e-06 +- 1.5e-04  z=-0.06  95% upper  2.32e-04 (safer 2.42e-04) 
+      = per qubit per layer: -4.77e-06, 95% upper 1.21e-04
+   N=40: slope per gate 3.718e-03 +- 1.8e-04 (boot 2.1e-04); parts predict 3.356e-03 +- 1.7e-04; at G=0: -0.089 +- 0.046
+   2A excess per gate, N=40                                 3.62e-04 +- 2.7e-04  z= 1.32  95% upper  8.13e-04 (safer 8.13e-04) 
+  2024_05_20 parts
+   N=56: slope per gate 3.146e-03 +- 9.8e-05 (boot 1.0e-04); parts predict 3.116e-03 +- 1.3e-04; at G=0: -0.010 +- 0.041
+   2A excess per gate, N=56                                 2.97e-05 +- 1.6e-04  z= 0.18  95% upper  2.98e-04 (safer 2.98e-04) 
+   N=40: slope per gate 3.718e-03 +- 1.8e-04 (boot 2.1e-04); parts predict 2.995e-03 +- 1.9e-04; at G=0: -0.089 +- 0.046
+   2A excess per gate, N=40                                 7.23e-04 +- 2.9e-04  z= 2.53  95% upper  1.19e-03 (safer 1.19e-03) 
+  2B: all settings, constant excess x per gate, readout and depth shift put in
+   2B x (shift 1.12 layers)                                -1.44e-05 +- 8.3e-05  z=-0.17  95% upper  1.22e-04 (safer 1.37e-04) chi2 24.7, 19 df
+   2B x (no shift: pure gate counting)                     -2.55e-04 +- 8.9e-05  z=-2.86  95% upper -1.09e-04 (safer 1.47e-04) chi2 38.3, 19 df
+   2B x (readout from 2024_05_20)                          -1.78e-05 +- 8.3e-05  z=-0.21  95% upper  1.19e-04 (safer 1.37e-04) chi2 24.7, 19 df
+   2B growing part t in t*N/56, with constant x free       -1.03e-04 +- 2.4e-04  z=-0.43  95% upper  2.88e-04 (safer 3.91e-04) chi2 24.5, 18 df
+   2B growing part t in t*N/56, no constant excess         -3.31e-05 +- 9.8e-05  z=-0.34  95% upper  1.28e-04 (safer 1.61e-04) chi2 24.6
+    parts-only prediction against data:
+      N=16 d=12 main  data 0.784 +- 0.013  parts 0.791
+      N=24 d=12 main  data 0.650 +- 0.015  parts 0.677
+      N=32 d=12 main  data 0.576 +- 0.016  parts 0.544
+      N=40 d=12 main  data 0.501 +- 0.016  parts 0.471
+      N=40 d= 8 later data 0.600 +- 0.015  parts 0.594
+      N=40 d=10 later data 0.518 +- 0.016  parts 0.520
+      N=40 d=12 later data 0.476 +- 0.016  parts 0.454
+      N=40 d=14 later data 0.374 +- 0.015  parts 0.397
+      N=40 d=16 later data 0.305 +- 0.015  parts 0.347
+      N=40 d=18 later data 0.289 +- 0.014  parts 0.304
+      N=40 d=20 later data 0.261 +- 0.014  parts 0.266
+      N=48 d=12 main  data 0.413 +- 0.016  parts 0.405
+      N=56 d= 8 main  data 0.489 +- 0.016  parts 0.501
+      N=56 d=10 main  data 0.409 +- 0.016  parts 0.420
+      N=56 d=12 main  data 0.387 +- 0.015  parts 0.352
+      N=56 d=14 main  data 0.287 +- 0.014  parts 0.295
+      N=56 d=16 main  data 0.248 +- 0.014  parts 0.247
+      N=56 d=18 main  data 0.206 +- 0.013  parts 0.207
+      N=56 d=20 main  data 0.172 +- 0.012  parts 0.174
+      N=56 d=24 main  data 0.121 +- 0.005  parts 0.122
+
+TEST 3: G-squared term
+  N=56 c2 (fit)                                             7.10e-07 +- 7.7e-07  z= 0.92  95% upper  1.98e-06 (safer 1.98e-06) chi2 5.9, 5 df
+  N=56 c2 (bootstrap)                                       7.10e-07 +- 7.7e-07  z= 0.92  95% upper  1.98e-06 (safer 1.98e-06) 
+    at depth 24 (G=672) the limit is an extra 1.3e-03 per gate, or 0.89 in -ln F of 2.11
+  N=40 c2 (fit)                                            -1.17e-06 +- 2.6e-06  z=-0.44  95% upper  3.17e-06 (safer 4.34e-06) chi2 8.2, 4 df
+  N=40 c2 (bootstrap)                                      -1.17e-06 +- 3.0e-06  z=-0.39  95% upper  3.73e-06 (safer 4.90e-06) 

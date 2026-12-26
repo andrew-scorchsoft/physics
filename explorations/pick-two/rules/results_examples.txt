@@ -1,0 +1,46 @@
+
+Fusion {x,y},{y,z} -> {x,z} on a path of 3 edges
+  complete histories 2, conflicts True, different causal graphs 1 (counting parallel links 1), different end states 1, agree with shared past held fixed: True
+    2 histories, e.g. links [(0, 3, 1)] events 2, ways to order each: 1
+
+Same rule, path of 4 edges
+  complete histories 5, conflicts True, different causal graphs 2 (counting parallel links 2), different end states 1, agree with shared past held fixed: False
+    1 histories, e.g. links [(0, 5, 1), (2, 5, 1)] events 3, ways to order each: 2
+    4 histories, e.g. links [(0, 10, 1), (10, 11, 1)] events 3, ways to order each: 1
+
+  path length: histories, different causal graphs, different end states
+    2: 1, 1
+    3: 2, 1
+    4: 5, 2
+    5: 14, 3
+    6: 42, 6
+    7: 132, 11
+    8: 429, 23
+
+Outcome held in labels only: D+L -> l, D+R -> r
+  complete histories 2, conflicts True, different causal graphs 1 (counting parallel links 1), different end states 2, agree with shared past held fixed: True
+    2 histories, e.g. links [] events 1, ways to order each: 1
+
+Mass goes to the short arm or the long arm
+  complete histories 2, conflicts True, different causal graphs 1 (counting parallel links 1), different end states 2, agree with shared past held fixed: False
+    2 histories, e.g. links [(0, 1, 1), (0, 2, 1), (1, 16, 1), (2, 3, 1), (3, 4, 1), (4, 5, 1), (5, 14, 1), (14, 15, 1), (16, 17, 1), (17, 18, 1), (18, 19, 2), (19, 20, 2)] events 13, ways to order each: 924
+  shared past: [(0, 1), (0, 2), (2, 3), (3, 4)] symmetries of it: 1
+  same graph counting parallel links: True ; same with shared past fixed: False
+  double links after the short arm: 2  after the long arm: 0
+  double links after the short arm: 0  after the long arm: 2
+
+One rule {z,z},{x,z} -> {z,p},{q,x} from {0,0},{1,1},{1,1},{1,1},{1,0}
+  complete histories 12, conflicts True, different causal graphs 1 (counting parallel links 1), different end states 1, agree with shared past held fixed: False
+    12 histories, e.g. links [(0, 13, 1)] events 3, ways to order each: 3
+   events [(0, [(0, 0), (1, 0)]), (1, [(1, 1), (1, 1)]), (13, [(1, 1), (('n', 0, 'q'), 1)])] links [(0, 13)]
+   events [(0, [(0, 0), (1, 0)]), (1, [(1, 1), (1, 1)]), (15, [(1, 1), (('n', 1, 'q'), 1)])] links [(1, 15)]
+   shared events: [0, 1]
+
+Before completion
+  complete histories 2, conflicts True, different causal graphs 2 (counting parallel links 2), different end states 2, agree with shared past held fixed: False
+    1 histories, e.g. links [] events 1, ways to order each: 1
+    1 histories, e.g. links [(1, 2, 1), (1, 3, 1)] events 3, ways to order each: 2
+
+After adding X <-> Z1,Z2 (every branch can now rejoin): different causal graphs up to depth 8: 2
+   events at each depth: [1, 2, 1, 1, 1, 1, 1, 1]
+   events at each depth: [1, 1, 1, 1, 1, 1, 1, 1]

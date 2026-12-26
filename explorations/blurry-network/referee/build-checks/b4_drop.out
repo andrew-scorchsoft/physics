@@ -1,0 +1,22 @@
+2+1 averaging bound, Lam=5: largest eigenvalue found 0.3286 <= pi/Lam = 0.6283
+2+1 averaging bound, Lam=10: largest eigenvalue found 0.2094 <= pi/Lam = 0.3142
+check share formula: Gaussian average of overlaps 0.5690313354424495 from share 0.569031335441561
+T=4 Y=4 beta=0.132 e=0.02: D >= 1.04e-03 e^(2h) (np.float64(0.1372205948368677), np.float64(0.3553237277427491))
+T=4 Y=4 beta=0.132 e=0.05: D >= 5.76e-04 e^(2h) (np.float64(0.12236438345972853), np.float64(0.40989102009236866))
+T=4 Y=4 beta=0.132 e=0.1: D >= 2.01e-04 e^(2h) (np.float64(0.0901467975058035), np.float64(0.4641111254466871))
+T=4 Y=4 beta=0.132 e=0.2: D >= 1.25e-05 e^(2h) (np.float64(0.04362913319562065), np.float64(0.5687827642787779))
+T=10 Y=4 beta=0.053 e=0.02: D >= 1.81e-03 e^(2h) (np.float64(0.1725630627195344), np.float64(0.4383997089186458))
+T=10 Y=4 beta=0.053 e=0.05: D >= 1.10e-03 e^(2h) (np.float64(0.15388049295880948), np.float64(0.4855423498238483))
+T=10 Y=4 beta=0.053 e=0.1: D >= 4.59e-04 e^(2h) (np.float64(0.11777874867246216), np.float64(0.5359395616452912))
+T=10 Y=4 beta=0.053 e=0.2: D >= 5.26e-05 e^(2h) (np.float64(0.06392305006544104), np.float64(0.6338790173089964))
+T=20 Y=4 beta=0.027 e=0.02: D >= 2.16e-03 e^(2h) (np.float64(0.1725630627195344), np.float64(0.4383997089186458))
+T=20 Y=4 beta=0.027 e=0.05: D >= 1.35e-03 e^(2h) (np.float64(0.15987172439527136), np.float64(0.4997028252026871))
+T=20 Y=4 beta=0.027 e=0.1: D >= 5.88e-04 e^(2h) (np.float64(0.13207821994458216), np.float64(0.5719622773693721))
+T=20 Y=4 beta=0.027 e=0.2: D >= 7.84e-05 e^(2h) (np.float64(0.07447488662118526), np.float64(0.666056287029335))
+finite 2+1 model at h=3.5 (e^h=33): cut L, D, D/e^h, weight kept, homomorphism error e on own states, |overlap| after null rotations 3e^-h, 10e^-h
+  L=   4 D=   9 0.27 kept 0.762 e=0.857 overlaps 0.958 0.607
+  L=   8 D=  17 0.51 kept 0.893 e=0.809 overlaps 0.880 0.366
+  L=  16 D=  33 1.00 kept 0.973 e=0.699 overlaps 0.764 0.389
+  L=  32 D=  65 1.96 kept 0.998 e=0.553 overlaps 0.729 0.380
+  L=  64 D= 129 3.90 kept 1.000 e=0.364 overlaps 0.729 0.379
+  L= 128 D= 257 7.76 kept 1.000 e=0.166 overlaps 0.729 0.379

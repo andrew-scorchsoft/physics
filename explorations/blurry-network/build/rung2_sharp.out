@@ -1,0 +1,13 @@
+var of one reading: Wick 0.068310, thermal formula n(n+1) 0.068310
+sharp-edged sum of n ticks, spacing tau: relative spread (Wick | momentum), fitted power
+ tau=0.5: n=10: 1.61180|1.61180; n=40: 0.35582|0.35582; n=160: 0.08851|0.08851; n=640: 0.02212|0.02212; n=2560: 0.00553|nan; power in n -1.000; spread*sqrt(n)=0.2798
+ tau=4.0: n=10: 0.64888|0.64888; n=40: 0.28614|0.28614; n=160: 0.13787|0.13787; n=640: 0.06827|0.06827; n=2560: 0.03405|nan; power in n -0.502; spread*sqrt(n)=1.7229
+ tau=10.0: n=10: 1.29515|1.29515; n=40: 0.64792|0.64792; n=160: 0.32400|0.32400; n=640: 0.16201|0.16201; n=2560: 0.08100|nan; power in n -0.500; spread*sqrt(n)=4.0985
+smooth Gaussian window of length L (sd), spacing tau: relative spread, power in L
+ tau=0.5: L=8: 1.087e-01|1.087e-01; L=16: 2.782e-02|2.782e-02; L=32: 6.995e-03|6.995e-03; L=64: 1.751e-03|nan; L=128: 4.380e-04|nan; last power -2.00
+ tau=2.0: L=8: 4.750e-01|4.750e-01; L=16: 3.225e-01|3.225e-01; L=32: 2.263e-01|2.263e-01; L=64: 1.597e-01|nan; L=128: 1.129e-01|nan; last power -0.50
+ tau=4.0: L=8: 7.125e-01|7.125e-01; L=16: 4.687e-01|4.687e-01; L=32: 3.253e-01|3.253e-01; L=64: 2.289e-01|nan; L=128: 1.617e-01|nan; last power -0.50
+4-D region of size L (Gaussian weight): relative spread of int(1+phi) against L
+ m=0: ['7.96e-02', '3.98e-02', '1.99e-02', '9.95e-03']  powers ['-1.00', '-1.00', '-1.00']
+ m=0.5: ['5.91e-02', '1.69e-02', '1.45e-03', '1.31e-06']  powers ['-1.80', '-3.55', '-10.11']
+ sprinkling of density 1: spread = V^(-1/2) ~ L^-2 exactly

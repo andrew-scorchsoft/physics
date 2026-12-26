@@ -1,0 +1,17 @@
+contour {'a': 0.5, 'bs': 0.5}  K = (0.03766-0.97195j)  power at rest: loop (1.89091+0.00448j)  Collins formula 1.88889
+contour {'a': 0.3, 'bs': 0.35}  K = (0.04264-0.96568j)  power at rest: loop (1.89017+0.00507j)  Collins formula 1.88889
+L2: legs at +r and -r, two contours
+  gauss  r=0.05 [2.0115-0.0854j 2.0093-0.0825j]  at rest 2.0
+  gauss  r=0.20 [2.0196-0.4004j 2.019 -0.3956j]  at rest 2.0
+  gauss  r=0.50 [1.9357-1.089j  1.9393-1.0803j]  at rest 2.0
+  gauss  r=1.00 [1.3273-1.9944j 1.3396-1.9833j]  at rest 2.0
+  power  r=0.05 [1.8989-0.074j  1.8973-0.0719j]  at rest 1.8889
+  power  r=0.20 [1.9234-0.3443j 1.9231-0.3403j]  at rest 1.8889
+  power  r=0.50 [1.9268-0.986j 1.9299-0.978j]  at rest 1.8889
+  power  r=1.00 [1.4384-1.9911j 1.45  -1.9794j]  at rest 1.8889
+  mix    r=0.05 [2.5172-0.142j  2.5119-0.1357j]  at rest 2.5
+  mix    r=0.20 [2.4346-0.6658j 2.4328-0.657j ]  at rest 2.5
+  mix    r=0.50 [1.942 -1.5123j 1.9479-1.5009j]  at rest 2.5
+  mix    r=1.00 [0.9275-1.9781j 0.9422-1.9692j]  at rest 2.5
+L1 full boost average, growing pieces dropped: <sinh^2> = -3/4  factor = 0
+L1 fermion one-loop speed shift (scalar leg uncut), energy integral: 0
