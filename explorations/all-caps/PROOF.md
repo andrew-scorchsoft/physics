@@ -90,7 +90,7 @@ At a density jump `zeta` may jump. Since `d(1/b) = (g/b) d mu` there, the least 
 
 **Definitions.** A displacement is *allowed* if `xi -> 0` at the centre and `int b psi^2 d mu`, `int b Gam zeta^2 dx` and the kinetic norm `int K_w zeta^2 dr` are finite. A star is *unstable* if `W < 0` for some allowed displacement, *strictly stable* if `W > 0` for every one that isn't zero, and *marginal* if `W >= 0` with `W = 0` for some displacement that isn't zero.
 
-Linear motion conserves kinetic energy plus `W`. `Q/K_w = e^(2nu - 2 lam)[...]` is bounded, because `nu_r/r` is. So `W` is bounded below by a multiple of the kinetic norm, and by the standard energy principle `W < 0` gives a perturbation that grows exponentially. Theorem A doesn't use this. It uses only the definition of unstable below.
+Linear motion conserves kinetic energy plus `W`. `Q/K_w = e^(2nu - 2 lam)[...]` is bounded, because `nu_r/r` is. So `W` is bounded below by a multiple of the kinetic norm, and by the standard energy principle `W < 0` gives a perturbation that grows exponentially. Theorem A doesn't use this. It uses only the definition of unstable above.
 
 ### The mode
 
