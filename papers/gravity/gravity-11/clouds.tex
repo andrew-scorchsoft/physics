@@ -34,17 +34,17 @@
 {\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
 How tightly can a\\gas cloud be packed?\par}
 \vspace{4mm}
-{\sffamily\Large\color{teal}The critical Bonnor--Ebert sphere\\is the most compact cloud that can survive\par}
+{\sffamily\Large\color{teal}No stable cloud is packed more tightly\\than the critical Bonnor--Ebert sphere\par}
 \vspace{5mm}
 {\large Andrew Ward\par}
 \vspace{6mm}
-Stars form when cold clouds of gas collapse under their own weight. In the 1950s Bonnor~\cite{bonnor} and Ebert worked out how tightly a cloud can be packed before that happens, if all of its gas is at one temperature. Real clouds are less tidy. They can be warmer outside than in, layered, or change phase. Could some clever arrangement hold up a tighter cloud?
+Stars form when cold clouds of gas collapse under their own weight. In the 1950s Bonnor~\cite{bonnor} and Ebert~\cite{ebert} worked out how tightly a cloud can be packed before that happens, if all of its gas is at one temperature. Real clouds are less tidy. They can be warmer outside than in, layered, or change phase. Could some clever arrangement hold up a tighter cloud?
 
-We prove that it can't. Suppose the squared speed of sound never exceeds $s^2$ anywhere in a round, still cloud of mass $M$ and radius $R$. If the cloud isn't unstable, then
+We prove that it can't, if packing is measured against the fastest sound in the cloud. Suppose the squared speed of sound never exceeds $s^2$ anywhere in a round, still cloud of mass $M$ and radius $R$. If the cloud isn't unstable, then
 \[
  \boxed{\;\frac{GM}{Rs^2}\le2.4345\ldots\;}
 \]
-and only the critical Bonnor--Ebert cloud reaches the limit. The proof is short and needs no computer. With a computer's help, we also show that the same limit holds when the gas is layered and doesn't respond to a squeeze in the way its layers suggest.
+and only the critical Bonnor--Ebert cloud reaches the limit. The proof is short and needs no computer. With a computer's help, we also show that the same limit holds when the gas is layered and doesn't respond to a squeeze in the way its layers suggest, as long as $s^2$ also caps how pressure changes with density from layer to layer.
 
 For molecular gas that stays at 10~K, the limit is about 20 Suns of gas for each parsec of radius.
 
@@ -64,12 +64,12 @@ A cloud with $\D P/\D\rho=s^2$ throughout is \emph{isothermal}. Up to scale ther
 \]
 \emph{where $\rho_R>0$ is the density just inside the surface. If the outside pressure $P_{\rm ext}$ is positive and the cap holds down to zero pressure, then also $M\le1.18223\,s^4/(G^3P_{\rm ext})^{1/2}$. This is the Bonnor--Ebert mass.}
 
-For smooth matter, the first part of Theorem~2 is a result of Cabrera Iglesias~\cite{cab}, and the rest follows quickly from the same curve.
+For smooth matter, the first part of Theorem~2 is the weak-gravity case of a theorem by Cabrera Iglesias~\cite{cab} about relativistic stars. The rest follows quickly from the same curve.
 
 \textbf{Theorem 3 (computer-assisted).} \emph{Theorem~1's limit still holds if each piece of gas resists squeezing with its own squared sound speed $0<c_{\rm ad}^2\le s^2$, whatever the static slope, and if matter at a jump converts at once or not at all. The static cloud must satisfy $P(r_1)-P(r_2)\le s^2[\rho(r_1)-\rho(r_2)]$ for all $r_1<r_2$.}
 
 \begin{minipage}{\linewidth}\centering\includegraphics[width=.86\linewidth]{packing.pdf}\par\raggedright
-\figcap{1}{Clouds followed from the centre (top left) outwards. The teal curve is gas at one temperature, up to the critical radius. Beyond it that cloud is unstable (dashed). The red curves are four clouds with softer gas or a soft layer. Each becomes unstable at its cross. By Lemma~1 none of them can rise above the teal curve, and by Theorem~1 none can get past the dashed line without becoming unstable.}
+\figcap{1}{Clouds followed from the centre (top left) outwards. The teal curve is gas at one temperature, up to the critical radius. Beyond it that cloud is unstable (grey dashes). The red curves are four clouds with softer gas or a soft layer. Each becomes unstable at its cross. By Lemma~1 none of them can rise above the teal curve, and by Theorem~1 none can get past the vertical dashed line without becoming unstable.}
 \end{minipage}
 
 \section{Proof of Theorem 1}
@@ -84,7 +84,7 @@ Describe softness by a measure $\mu$ on $x$ with $v\,\D\mu=-\D\ln\rho$. Where $\
 At a jump, products with $\D\mu$ mean the limit of steep, smooth steps. At the centre $u\to3$ and $v\to0$, and $0<u\le3$.
 
 \sub{Step 1. Every cloud lies on or below the isothermal curve}
-With $\mu=x$, (\ref{st}) is a single curve $u=U(v)$ with $U'=U(3-v-U)$. On it $v$ rises and $U$ falls from 3 until $U=1$, at $v_{\max}>2$. Indeed $U+v>3$ near the centre and stays so while $U>1$, because $(U+v)'=v(U-1)$ where $U+v=3$. And $U$ must reach 1, since the only fixed point with $v>0$ is the focus $(2,1)$. Along the way $2U-v$ falls from 6 to $2-v_{\max}<0$, so it vanishes once, at $v_\ast$, and $2<v_\ast<v_{\max}$.
+With $\mu=x$, (\ref{st}) is a single curve $u=U(v)$ with $U'=U(3-v-U)$. On it $v$ rises and $U$ falls from 3 until $U=1$, at $v_{\max}>2$. Indeed $U+v>3$ near the centre and stays so while $U>1$, because $(U+v)'=v(U-1)$ where $U+v=3$. And $U$ must reach 1. A large $v$ would drive it there, so $v$ can't grow without limit, and the only fixed point with $v>0$ is the focus $(2,1)$, which nothing reaches while $v$ only rises. Along the way $2U-v$ falls from 6 to $2-v_{\max}<0$, so it vanishes once, at $v_\ast$, and $2<v_\ast<v_{\max}$.
 
 \textbf{Lemma 1.} \emph{$u\le U(v)$ up to the first radius where $v=v_\ast$.}
 
@@ -105,14 +105,15 @@ Softness affects the mode only through $u$. Both $n$ and $q$ are continuous at a
 \begin{equation}\label{t}
  t'=-K(u,t),\qquad K=\sin^2t+(1+2u)\sin t\cos t+4u\cos^2t .
 \end{equation}
-At the centre $u=3$, and the regular mode is the one with $n=-3q$. So $t$ starts at $-\arctan3$, and solutions near there are drawn together at rate $-1$. Where $\sin t=0$, $K=4u>0$, so $t$ leaves $(-\pi,0)$ only downwards.
+At the centre $u=3$, and the regular mode is the one with $n=-3q$. So $t$ starts at $-\arctan3$, and solutions near there are drawn together at rate $-1$ as $x$ grows, so exactly one stays near there as $x\to-\infty$. Where $\sin t=0$, $K=4u>0$, so $t$ leaves $(-\pi,0)$ only downwards.
 
 \sub{Step 3. If $n$ vanishes before the surface, the cloud is unstable}
 Up to a positive factor, the second variation of the energy plus $P_{\rm ext}$ times the volume is
 \begin{equation}\label{W}
- W[f]=\int mu\,(p^2\,\D\mu-4vf^2\,\D x).
+ W[f]=\int mu\,(p^2\,\D\mu-4vf^2\,\D x),
 \end{equation}
-A cloud is \emph{unstable} if $W<0$ for some displacement with $\xi\to0$ at the centre and finite energy, \emph{strictly stable} if $W>0$ for all that aren't zero, and \emph{marginal} otherwise. Along the zero mode $\D(mnf)=mu(p^2\D\mu-4vf^2\D x)$, and $mnf\to0$ at the centre. So $W=0$ up to a point where $n=0$. Beyond that point use $f\propto r^{-3}$, which changes no density. It adds $-4\int muvf^2\D x$, which is negative if the point is inside the cloud, as $f=q/v\ne0$ there. If the softness is unbounded at the centre, subtract a small multiple of $r^{-3}$ from $f$ outside a tiny radius and set $f=0$ inside it. The change in $W$ tends to zero with that radius.
+where $\D f=p\,\D\mu-3f\,\D x$ defines $p$ for any displacement.
+A cloud is \emph{unstable} if $W<0$ for some displacement with $\xi\to0$ at the centre and finite energy, \emph{strictly stable} if $W>0$ for all that aren't zero, and \emph{marginal} otherwise. Along the zero mode $\D(mnf)=mu(p^2\D\mu-4vf^2\D x)$, and $mnf\to0$ at the centre. So $W=0$ up to a point where $n=0$. Beyond that point use $f\propto r^{-3}$, which changes no density. It adds $-4\int muvf^2\D x$, which is negative if the point is inside the cloud, as $f=q/v\ne0$ there. If the softness is unbounded at the centre, $\xi$ may not tend to 0. Then pick a tiny radius $e$, use $f-f(e)(e/r)^3$ outside it and 0 inside. This leaves $p$ alone outside $e$, and the change in $W$ tends to zero with $e$, because $r^2f\to0$.
 
 \sub{Step 4. The comparison}
 Differentiating along the isothermal family gives its mode exactly: $f=1-1/U$, so
@@ -149,9 +150,9 @@ So these clouds are strictly stable, with packing as close to $v_\ast$ as desire
 Let $D$ be the region $v\le v_{\max}$, $u\le U(v)$. While $v<v_{\max}$, Lemma~1's inequality keeps the cloud in $D$. If $v$ reaches $v_{\max}$ then $u\le1$ there. If $u<1$, $v$ falls. If $u=1$, then $\D u\le(2-v_{\max})\,\D x<0$ and $v$ falls just after. So the cloud never leaves $D$, which is the first claim. At the surface $4\pi G^3M^2\rho_R/s^6=v^3u\le v^3U(v)$. Along the isothermal curve $(v^3U)'=v^3U(2U-v)$, so the right side is largest at $v_\ast$. That gives the second claim. If the cap holds down to zero pressure, $\rho_R\ge P_{\rm ext}/s^2$, which gives the third. $\square$
 
 \section{Gas that doesn't follow one pressure law}
-Theorem~1 ties the way the gas responds to the way the cloud is built. Real gas needn't obey that. Layers may have different make-up, and a phase change may be too slow to happen during a wobble. Theorem~3 removes the link. Only the upper limit $s^2$ on each remains.
+Theorem~1 ties the way the gas responds to the way the cloud is built. Real gas needn't obey that. Layers may have different make-up, and a phase change may be too slow to happen during a wobble. Theorem~3 removes the link. What remains is that $s^2$ caps both how the cloud is built and how it responds.
 
-\emph{Proof.} Unstable now means that $W<0$ for some allowed displacement, where $\xi$ is continuous at a jump if matter doesn't convert there. For any continuous $f$,
+\emph{Proof.} Unstable now means that $W<0$ for some allowed displacement. If matter doesn't convert at a jump, $\xi$ is continuous there. If it converts at once, $\xi$ may jump, and $W$ gains a term proportional to the square of that jump. We only need displacements that don't jump, where that term is zero. For any continuous $f$,
 \[
  W[f]=\int mu\Big[\frac{c_{\rm ad}^2}{s^2}(f'+3f)^2-4vf^2\Big]\D x\ \le\ W_s[f]=\int mu\big[(f'+3f)^2-4vf^2\big]\D x .
 \]
@@ -179,21 +180,25 @@ So $I\ge0$ follows from two inequalities in $v$ alone, on $0<v\le v_\ast$:
 \[
  \frac{L_0}v>0,\qquad \frac{(c+B_0/U)^2}U>v\,\frac{\D c}{\D v}.
 \]
-A computer checks both with interval arithmetic, which bounds every rounding error. Then $D=B-\beta$ obeys $\D D\le aD\,\D x-I\,\D x$, where $a=6-u-(B+\beta)/u$. Extra softness only helps, because it lowers $u$ and $c\ge0$. At the centre $D\to0$ and $a\to-3$, so $D\le0$ as in Lemma~1.
+A computer checks both with interval arithmetic, which bounds every rounding error. It first traps $U(v)$ between two polynomials, and it also checks that $H>0$, so $c\ge0$. Then $D=B-\beta$ obeys $\D D\le aD\,\D x-I\,\D x$, where $a=6-u-(B+\beta)/u$. Until $B$ vanishes, $B$ and $\beta$ are at least 0, so $a\le6$. Extra softness only helps, because it lowers $u$ and $c\ge0$. At the centre $D\to0$ and $a\to-3$, so $D\le0$ as in Lemma~1.
 
-If $GM/(Rs^2)>v_\ast$, then at the first radius with $v=v_\ast$ we have $B\le\beta=0$. So $B$ has vanished inside, and the cloud is unstable. In the case of equality $D=0$ at $R$. Where $v>2$, $u$ can't climb back through 1, because $\D u\le(2-v)\,\D x<0$ there. So $u\ge1$ just inside $R$, or else $v$ would be falling. Then $a$ is bounded near $R$, and $D(R)=0$ forces $I=0$. So $w=0$ throughout, and the cloud is isothermal. $\square$
+If $GM/(Rs^2)>v_\ast$, then at the first radius with $v=v_\ast$ we have $B\le\beta=0$. So $B$ has vanished inside, and the cloud is unstable. Now suppose $GM/(Rs^2)=v_\ast$ and the cloud isn't unstable. Then $v=v_\ast$ first happens at $R$, and $B$ hasn't vanished before that, so $B(R)=0=\beta$ and $D(R)=0$. Where $v>2$, $u$ can't climb back through 1, because $\D u\le(2-v)\,\D x<0$ there. So $u\ge1$ just inside $R$, or else $v$ would be falling. Then $a$ is bounded near $R$, and $D(R)=0$ forces $I=0$. So $w=0$ throughout, and the cloud is isothermal. $\square$
 
 \section{What it means for real clouds}
 \sub{The temperature that counts}
-For gas at temperature $T$ that sheds heat quickly, $s^2=kT/\bar m$, where $\bar m$ is the mean mass of a particle. With $\bar m=2.33$ hydrogen masses and $T=10$~K the limit is 20.0 Suns per parsec, and it grows in proportion to $T$. If the temperature doesn't fall outwards, use the hottest gas in the cloud. No arrangement of layers gets round that.
+For gas at temperature $T$ that sheds heat quickly, $s^2=kT/\bar m$, where $\bar m$ is the mean mass of a particle. With $\bar m=2.33$ hydrogen masses and $T=10$~K the limit is 20.0 Suns per parsec, and it grows in proportion to $T$. If all the gas has one make-up and its temperature doesn't fall outwards, use the hottest gas in the cloud. No arrangement of temperatures like that gets round the limit.
 
-Gas that can't shed heat resists a squeeze more: $c_{\rm ad}^2=\gamma kT/\bar m$. If the gas has one temperature and one make-up, the limit rises by the factor $\gamma$. For $\gamma=\tfrac53$ and 10~K that's 33.4 Suns per parsec. An average temperature won't do instead. A ball of constant density with no outside pressure has $GM/R$ equal to 5 times the average of $kT/\bar m$.
+If the make-up varies, it's $kT/\bar m$ that mustn't fall outwards, and its largest value counts. That condition matters. Take gas at one temperature and put an outer layer on it whose particles are twice as heavy. In our calculations it passes the radial test up to $GM/R=2.58\,kT/\bar m$ of the light gas. The cap in Theorem~3 rules it out, and such a cloud would tend to overturn.
+
+Gas that can't shed heat resists a squeeze more: $c_{\rm ad}^2=\gamma kT/\bar m$. Then $s^2$ must be at least the largest $\gamma kT/\bar m$ in the cloud. But a cloud with one temperature and one make-up gains little. Theorem~2 still holds it to $2.5176\,kT/\bar m$ however it responds, which is 20.7 Suns per parsec at 10~K.
+
+An average temperature won't do in place of the largest. A ball of constant density with no outside pressure has $GM/R$ equal to 5 times the average of $kT/\bar m$. That ball lies outside our theorems, because its pressure falls while its density doesn't. It only shows that an average is the wrong measure.
 
 \sub{A test}
-The limit counts only gas pressure. Spin, turbulence and magnetic fields all help to hold real clouds up. So the prediction is this: \emph{a round, starless core with more than about 20 Suns of gas per parsec at 10~K is either collapsing or held up by something besides gas pressure.} Astronomers who use the Bonnor--Ebert limit expect much the same, so a pass wouldn't favour us. Masses measured from dust are often uncertain by a factor of about two, so only extreme cores would test it. We wrote this down before looking at any survey.
+The limit counts only gas pressure. Spin, turbulence and magnetic fields all help to hold real clouds up. So the prediction is this: \emph{take a round, starless core of one make-up, whose hottest gas is at 10~K and whose temperature doesn't fall outwards. If it has more than about 20 Suns of gas per parsec, it can't sit in stable balance on gas pressure alone.} This assumes that it sheds heat quickly. Astronomers who use the Bonnor--Ebert limit expect much the same, so a pass wouldn't favour us. Masses measured from dust are often uncertain by a factor of about two, so only extreme cores would test it. We wrote this down before looking at any survey.
 
 \sub{The link to neutron stars}
-Our G08 paper~\cite{g08} noticed that the most compact neutron star with slow sound turns into the critical gas cloud as gravity weakens, and asked whether that cloud is the most compact too. Theorem~1 says yes. The companion paper~\cite{g10} takes the comparison of Step~4 back to Einstein's gravity, and proves the limit for every cap on the speed of sound.
+Our G08 paper~\cite{g08} noticed that the most compact neutron star with slow sound turns into the critical gas cloud as gravity weakens, and asked whether that cloud is the most compact too. Theorem~1 says yes. The companion paper~\cite{g10} takes the comparison of Step~4 back to Einstein's gravity. It gives a computer-assisted proof of the limit for every cap up to light speed.
 
 \section{How we checked it}
 All the checkers were AI agents, and none is a specialist.
@@ -201,11 +206,12 @@ All the checkers were AI agents, and none is a specialist.
 \begin{tabular}{@{}p{.22\linewidth}p{.72\linewidth}@{}}\toprule
 Check&Result\\\midrule
 Blind solver&Given only the question, it found the same limit and its own proof, in different variables. Its proof hinges on an equivalent positive quadratic.\\
-Two referees, Theorems 1 and 2&No fatal error. They found one wrong sign in a displayed equation, one false side remark and several missing steps, all fixed. Their own stability tests agreed in 69 of 69 cases.\\
+First two referees&Checked Theorems~1 and~2. No fatal error. They found one wrong sign in a displayed equation, one false side remark and several missing steps, all fixed. Their own stability tests agreed in 69 of 69 cases.\\
 Referee, Theorem 3&No fatal error. It rebuilt the computer step with different software, and both inequalities hold. It found three small gaps, now filled.\\
-Two later readers&Read only the changes. They closed two more small gaps. Every proof step now stands.\\
-Attack&15.9 million layered clouds in one search and about 5 million in another. None is a counterexample.\\
-Control&With $c=0$ the first inequality of Section~4 fails, as it should.\\\bottomrule
+Two later readers&Read only the changes. They closed two more small gaps, and found a false remark about gas that can't shed heat, which no proof used.\\
+Attack&15.9 million layered clouds in one search and about 5 million in another. None is a counterexample. The agents that ran these searches reported the counts, and we kept no logs.\\
+Cold reader&Given only this paper, it re-derived every equation and found nothing fatal. It did find two false statements about real clouds in Section~5, one on the first page, and several steps cut too short. We've fixed them, and another fresh reader is checking the new text.\\
+Control&With $c=0$ the first inequality of Section~4 fails, so the program can say no.\\\bottomrule
 \end{tabular}
 \end{center}
 
@@ -217,15 +223,15 @@ Control&With $c=0$ the first inequality of Section~4 fails, as it should.\\\bott
 \end{itemize}
 
 \section{Earlier work}
-\textbf{Clouds at one temperature.} Bonnor~\cite{bonnor} and Ebert found the critical cloud. Lombardi and Bertin~\cite{lb} extend Bonnor's condition to clouds of any shape, still at one temperature.
+\textbf{Clouds at one temperature.} Bonnor~\cite{bonnor} and Ebert~\cite{ebert} found the critical cloud. Lombardi and Bertin~\cite{lb} extend Bonnor's condition to clouds of any shape, still at one temperature.
 
-\textbf{Other pressure laws.} McKee and Holliman~\cite{mh} and Curry and McKee~\cite{cm} find that the Bonnor--Ebert mass is the largest within some families of polytropes. McKee and Holliman also let the response differ from the static slope. Lin, Wang and Zhu~\cite{lwz} have a stability theory for layered gas that resists convection. We didn't find a limit of this kind in it.
+\textbf{Other pressure laws.} McKee and Holliman~\cite{mh} and Curry and McKee~\cite{cm} find that the Bonnor--Ebert mass is the largest within some families of polytropes. For a cloud with a hotter envelope at one temperature, Curry and McKee already found that the mass can't pass the Bonnor--Ebert mass of the envelope. McKee and Holliman also let the response differ from the static slope. Lin, Wang and Zhu~\cite{lwz} have a stability theory for layered gas that resists convection. We didn't find a limit of this kind in it.
 
-\textbf{The limit without stability.} Cabrera Iglesias~\cite{cab} proves $v_{\max}$ for smooth matter by comparing with the isothermal curve at equal $m/r$, as in Lemma~1. That work makes no claim about stability.
+\textbf{The limit without stability.} Cabrera Iglesias~\cite{cab} proves the limit for smooth relativistic stars, which gives $v_{\max}$ in weak gravity, by comparing with the isothermal curve at equal $m/r$, as in Lemma~1. That work makes no claim about stability.
 
-\textbf{Neutron stars.} Urbano and Veerm\"ae~\cite{uv} conjecture that the stiffest matter gives the most compact star for any cap on sound. Theorem~1 is the weak-gravity limit of that. For sound up to light speed, Maeda~\cite{maeda} proved it with an approach close to our Theorem~3: a mode equation free of the density's derivative, and a comparison with a fitted correction.
+\textbf{Neutron stars.} Urbano and Veerm\"ae~\cite{uv} conjecture that the stiffest matter gives the most compact star for any cap on sound. Theorem~1 is the weak-gravity limit of that. For sound up to light speed, Maeda~\cite{maeda} gave a computer-assisted proof with an approach close to our Theorem~3: a mode equation free of the density's derivative, and a comparison with a fitted correction.
 
-\textbf{What we add} is the limit for stable clouds, its proof and its extension to layered gas. We found no earlier proof or statement of it for gas clouds in Zenodo, arXiv, OpenAlex, Crossref, GitHub and the web on 26 December 2026. The thinnest part of the search was the mathematics of the Gelfand problem, which describes the same clouds in other words. We couldn't read Ebert's 1955 paper, or the books by Chandrasekhar and Horedt.
+\textbf{What we add} is a proof of the limit for stable clouds, and a computer-assisted extension to layered gas. We found no earlier proof in Zenodo, arXiv, OpenAlex, Crossref, GitHub and the web on 26 December 2026. The thinnest part of the search was the mathematics of the Gelfand problem, which describes the same clouds in other words. We read Bonnor's paper only in part, and couldn't read Ebert's 1955 paper or the books by Chandrasekhar and Horedt.
 
 \sub{Reproducibility}
 The \TeX{} source is at \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-11}{github.com/andrew-scorchsoft/physics}. The \texttt{README} there links to the longer proofs, the checking programs and the referees' code.
@@ -235,6 +241,7 @@ The \TeX{} source is at \href{https://github.com/andrew-scorchsoft/physics/tree/
 \small
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}
 \bibitem{bonnor} W. B. Bonnor, \emph{Boyle's law and gravitational instability}, Mon. Not. R. Astron. Soc. \textbf{116}, 351 (1956).
+\bibitem{ebert} R. Ebert, Z. Astrophys. \textbf{37}, 216 (1955), as cited in~\cite{cm}. Not read.
 \bibitem{uv} A. Urbano and H. Veerm\"ae, \emph{On gravitational echoes from ultracompact exotic stars}. \arx{1810.07137}.
 \bibitem{cab} E. Cabrera Iglesias, \emph{A uniformly sharp Lane--Emden envelope for response-bounded relativistic fluid spheres}. \zen{23740962}.
 \bibitem{g08} A. Ward, \emph{How compact can a star be if sound is slow?}, Gravity 08. \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-08}{github.com/andrew-scorchsoft/physics}.

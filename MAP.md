@@ -27,6 +27,8 @@ flowchart TD
     G06B["G06B<br/>Horizon area"]
     G07["G07<br/>Sound and chaos"]
     G08["G08<br/>Star limit"]
+    G10["G10<br/>Every sound limit"]
+    G11["G11<br/>Gas clouds"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -44,6 +46,9 @@ flowchart TD
   G05 --> G06B
   G05 --> G07
   G07 --> G08
+  G08 --> G10
+  G11 --> G10
+  G08 --> G11
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

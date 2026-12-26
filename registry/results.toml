@@ -458,6 +458,7 @@ why = "We miscopied the force formula, with the cube in the wrong place. A refer
 
 [[result]]
 id = "R65"
+paper = "G11"
 exploration = "explorations/critical-cloud"
 status = "proved"
 checked = "blind"
@@ -467,6 +468,7 @@ weak = "No specialist has checked it. It's the weak-gravity end of a published c
 
 [[result]]
 id = "R66"
+paper = "G11"
 exploration = "explorations/critical-cloud"
 status = "proved"
 checked = "again"
@@ -479,7 +481,7 @@ id = "R67"
 exploration = "explorations/critical-cloud"
 status = "false"
 claim = "For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma."
-why = "Only if the gas has one temperature and one composition. A ball of constant density reaches 5 on average, above 4.06. Two referees caught it. R65 and R66 don't use it."
+why = "A ball of constant density reaches 5 on average, above 4.06. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it."
 
 [[result]]
 id = "R68"
@@ -499,9 +501,10 @@ weak = "It needs equal strength over 17 powers of ten in distance, which the the
 
 [[result]]
 id = "R72"
+paper = "G10"
 exploration = "explorations/all-caps"
 status = "proved"
 checked = "again"
 claim = "Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows."
-why = "This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. Two referees re-derived the hand part."
+why = "This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. One referee re-derived the whole hand part, and a second read what changed after that."
 weak = "No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps."

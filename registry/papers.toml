@@ -211,3 +211,31 @@ verdict = "A computer-assisted proof of one case of a recognised conjecture, for
 builds_on = ["G07"]
 ai = "Claude"
 checks = "Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found."
+
+[[paper]]
+id = "G10"
+title = "The most compact stable star is made of the stiffest matter"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-10"
+pdf = "the-most-compact-stable-star.pdf"
+summary = "Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star."
+verdict = "A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes."
+builds_on = ["G08", "G11"]
+ai = "Claude"
+checks = "Being checked: a fresh AI reader has the finished paper."
+
+[[paper]]
+id = "G11"
+title = "How tightly can a gas cloud be packed?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-11"
+pdf = "how-tightly-can-a-gas-cloud-be-packed.pdf"
+summary = "If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s."
+verdict = "A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it."
+builds_on = ["G08"]
+ai = "Claude"
+checks = "Being checked: a fresh AI reader has the corrected paper."

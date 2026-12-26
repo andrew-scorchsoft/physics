@@ -17,7 +17,9 @@ Take a static ball of gas in Newtonian gravity with finite central density and c
 
 So at a fixed `s`, it doesn't matter whether the layers have the same composition, or how the response compares with the static slope.
 
-**Take care with what `s` is.** Gas that can't shed heat responds with `c_ad^2 = gamma c_T^2`, where `c_T` is the local isothermal sound speed. So `s^2` must be at least the largest `gamma c_T^2` in the cloud, and it must also cap how the cloud is built. If all the gas has one temperature and one composition, so that `c_T` and `gamma` are the same everywhere, `s^2 = gamma c_T^2` does both, and the bound becomes `GM/(R c_T^2) <= gamma v*`. No cloud reaches that if `gamma > 1`, because equality needs `dP/drho = s^2`. If the temperature varies, the bound can fail when `c_T^2` is an average over the cloud. A ball of constant density with no outside pressure has `GM/(R <c_T^2>) = 5`.
+**Take care with what `s` is.** Gas that can't shed heat responds with `c_ad^2 = gamma c_T^2`, where `c_T` is the local isothermal sound speed. So `s^2` must be at least the largest `gamma c_T^2` in the cloud, and it must also cap how the cloud is built. If all the gas has one temperature and one composition, so that `c_T` and `gamma` are the same everywhere, `s^2 = gamma c_T^2` does both, and the bound becomes `GM/(R c_T^2) <= gamma v*`. That's true but no use if `gamma > 1`: the static cloud is isothermal, so Theorem 2 already holds it to `GM/(R c_T^2) <= 2.5176`. If the temperature varies, the bound can fail when `c_T^2` is an average over the cloud. A ball of constant density with no outside pressure has `GM/(R <c_T^2>) = 5`.
+
+**The condition on the static cloud is needed.** Take gas at one temperature that sheds heat at once, with an outer layer whose particles are heavier. It responds with `c_ad^2 <= s^2` everywhere, but density jumps up at the layer. It passes our radial test up to `GM/(R s^2) = 2.48`, `2.58` and `2.72` for particles 1.2, 2 and 50 times as heavy ([layers.py](scripts/layers.py)). It would tend to overturn. A cold reader of the paper found this.
 
 ## Proof
 

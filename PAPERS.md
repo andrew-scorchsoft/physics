@@ -216,3 +216,31 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **AI used:** Claude
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
+
+<a id="g10"></a>
+## G10 · The most compact stable star is made of the stiffest matter
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-10/the-most-compact-stable-star.pdf) · [Source and files](papers/gravity/gravity-10)
+
+Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star.
+
+**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes.
+
+- **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
+- **Results:** [R72](RESULTS.md#r72)
+- **AI used:** Claude
+- **Checks so far:** Being checked: a fresh AI reader has the finished paper.
+
+<a id="g11"></a>
+## G11 · How tightly can a gas cloud be packed?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-11/how-tightly-can-a-gas-cloud-be-packed.pdf) · [Source and files](papers/gravity/gravity-11)
+
+If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s.
+
+**Verdict:** A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it.
+
+- **Builds on:** [G08](PAPERS.md#g08)
+- **Results:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
+- **AI used:** Claude
+- **Checks so far:** Being checked: a fresh AI reader has the corrected paper.
