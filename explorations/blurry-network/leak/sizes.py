@@ -2,6 +2,7 @@
 import numpy as np
 from numpy.polynomial.legendre import leggauss
 g2 = 4*np.pi/137.036; b = g2/6/np.pi**2           # coupling as strong as electromagnetism
+# The referee found that 5e-21 is the wrong limit for this model. See REPORT.md.
 print('g^2/6pi^2 =', b, '  speed shift, Gaussian cutoff, no blur =', 2*b/4, ' over 5e-21 =', 2*b/4/5e-21)
 # kinetic term changes sign when (xi/2)<cosh^2> = 1
 from average import ball_factor

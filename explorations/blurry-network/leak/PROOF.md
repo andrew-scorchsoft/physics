@@ -1,5 +1,7 @@
 # Workings: does blur stop the frame leaking?
 
+**Read this first.** A [referee](../referee/REFEREE.md) checked this file. The algebra holds, but these points below are wrong or go too far: the use of 5×10⁻²¹ as the limit (it's for electrons outrunning light, and here light outruns electrons); "any number of loops" in Theorem 1 (one loop only, to first order); "L drops out" (only for regions much bigger than the cutoff length); and the limits drawn from the decay in section 3 (the model has broken down there). [REPORT.md](REPORT.md) has the corrected version.
+
 26 December 2026. Written by one agent. Nobody else has checked it, and no specialist has read it. [REPORT.md](REPORT.md) gives the plain version.
 
 **Set-up.** Signature (+,-,-,-), c = 1. A scalar couples to a fermion with strength g (Yukawa). Pi(p) is the scalar's self-energy, defined by E^2 - **p**^2 - m^2 - Pi = 0. A *frame* is a unit future timelike vector u. The *leak* is xi = d^2Pi/d(p0)^2 + d^2Pi/d(p1)^2 at p = 0, as in Collins et al. ([gr-qc/0403053](https://arxiv.org/abs/gr-qc/0403053), appendix). It's zero if Pi is Lorentz invariant, and it changes the scalar's speed by a factor 1 + xi/4. We use the unit

@@ -1,5 +1,7 @@
 # Proofs: what a blurry network can't do
 
+**Read this first.** A [referee](../referee/REFEREE.md) checked this file. The coin toss needs three or more observers and doesn't rule out linked answers from one shared device. "Contradict" in Theorem 3 should read "both say yes when asked in turn". Theorem 4 is for 3+1 dimensions. "2.9h qubits" isn't a fair measure of cost. [REPORT.md](REPORT.md) has the corrected version.
+
 Status: written on 26 December 2026 by the no-go agent. Nobody else has checked these proofs. Numbers come from `checks.py`.
 
 **Words.** G is the connected Poincaré group in n+1 dimensions, with n >= 2 unless stated. W is a state, a rule that gives averages. A *net* gives each bounded region O an algebra A(O) with a unit, and O1 inside O2 implies A(O1) inside A(O2). *Covariant* means symmetries a_g of the whole algebra take A(O) to A(gO). *Local* means algebras of space-like separated regions commute. "Links", rapidity h and w = tanh(h/2) are as in [the earlier proof](../../pick-two/quantum/PROOF.md).
