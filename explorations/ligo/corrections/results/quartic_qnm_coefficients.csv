@@ -1,0 +1,13 @@
+operator_polarity,spin,re_M_domega,im_M_domega,source
+quartic_1_plus,0.0,-0.166140,-0.244370,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_1_plus,0.6,-1.319023,0.164928,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_1_plus,0.7,-1.933059,0.311959,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_1_minus,0.0,-0.079381,-0.057608,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_1_minus,0.6,-0.324012,-0.639386,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_1_minus,0.7,-0.896920,-1.076120,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_plus,0.0,0.000000,0.000000,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_plus,0.6,-0.670017,-0.179041,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_plus,0.7,-1.588296,-0.107756,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_minus,0.0,-0.199010,-0.352320,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_minus,0.6,-1.338610,-0.724770,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"
+quartic_2_minus,0.7,-1.749561,-0.867504,"evaluated from the l=m=2 n=0 fits of 2409.04517, github.com/pacmn91/BeyondKerrQNM"

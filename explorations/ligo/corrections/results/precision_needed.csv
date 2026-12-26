@@ -1,0 +1,9 @@
+theory,criterion,alpha_max,sigma_f220_needed,snr_needed_scaled_from_GW230927
+sGB axial,one cycle,0.00066,1.4e-07,1.1e+07
+sGB axial,packet,0.27,0.023,68
+sGB polar,one cycle,0.00066,8.9e-07,1.7e+06
+sGB polar,packet,0.27,0.14,11
+dCS axial,one cycle,0.00066,1.1e-06,1.4e+06
+dCS axial,packet,0.27,0.18,8.5
+dCS polar,one cycle,0.00066,4.8e-07,3.2e+06
+dCS polar,packet,0.27,0.077,20
