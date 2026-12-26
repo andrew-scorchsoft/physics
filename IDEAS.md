@@ -56,6 +56,14 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | T05-112 | Active |
+| Not scored yet | [T05-114 · Which quiet thing in nature limits blurred classical gravity best?](explorations/thousand-directions/territories/T05.md#t05-114) | T05-113 | Not started |
+| Not scored yet | [T05-115 · Does any classical gravity make nuclei jump by themselves?](explorations/thousand-directions/territories/T05.md#t05-115) | T05-113 | Not started |
+| Not scored yet | [T05-116 · Does the noise in postquantum gravity really grow at short distances?](explorations/thousand-directions/territories/T05.md#t05-116) | T05-113 | Not started |
+| Not scored yet | [T05-117 · How much friction would hide classical gravity's heat, and would we have seen it?](explorations/thousand-directions/territories/T05.md#t05-117) | T05-113 | Not started |
+| Not scored yet | [T05-118 · How quickly can classical gravity's noise fade between a still field and a wave?](explorations/thousand-directions/territories/T05.md#t05-118) | T05-112 | Not started |
+| Not scored yet | [T05-119 · Does the Galaxy turn classical gravity's noise into light?](explorations/thousand-directions/territories/T05.md#t05-119) | T05-112 | Not started |
+| Not scored yet | [T05-120 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](explorations/thousand-directions/territories/T05.md#t05-120) | T05-112 | Not started |
+| Not scored yet | [T05-121 · One number for how much blur gravity can hide](explorations/thousand-directions/territories/T05.md#t05-121) | T05-112 | Not started |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T15-108 · Is the compactness limit the same for slow phase changes, at every sound speed cap?](explorations/thousand-directions/territories/T15.md#t15-108) | D12 | Not started |
