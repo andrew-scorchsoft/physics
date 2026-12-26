@@ -22,7 +22,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [plasma-shear](plasma-shear) | Whether hot gluons lose energy the way a black hole does | Closed. A loose cap on viscosity, too weak to test gravity models |
 | [pick-two](pick-two) | Whether networks like Wolfram's can obey relativity | Finished. Not exactly, but perhaps at large scales |
 | [branch-tax](branch-tax) | Whether many quantum branches cost a quantum computer accuracy | Finished. No sign of it at 56 qubits |
-| [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | In progress |
+| [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | Finished for now. Not in any version we could calculate |
 
 ## Start a new one
 

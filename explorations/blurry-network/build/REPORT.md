@@ -1,16 +1,16 @@
 # Can we build a blurry network that obeys relativity?
 
-Builder's report, 26 December 2026. Arguments are in [PROOF.md](PROOF.md). **No one else has checked them. Nothing here meets the breakthrough bar.**
+Builder's report, 26 December 2026. Arguments are in [PROOF.md](PROOF.md). Corrected after a [referee's report](../referee/REFEREE-BUILD.md). The referee didn't check the clock or volume figures. **Nothing here meets the breakthrough bar.**
 
 **Rung reached: 2, but only by borrowing ordinary spacetime.** Rung 3 fails exactly. A near version works for statistics, not for boosts.
 
 ## Rung 1: easy, and not really a network
 
-- In a free field's vacuum, each observer can have their own counter with values 0, 1, 2, ... and a mean of 1/sqrt(pi) - 1/2 = 0.064. All observers get the same statistics (PROVED).
-- "No longer for you than for me?" has chance 1/2 for each of three observers, so the sum is 3/2. It gets there because two observers can both be right (31% of the time at 0.9c), which can't happen for one shared link.
+- In a free field's vacuum, each observer can have their own counter with values 0, 1, 2, ... and a mean of 1/sqrt(pi) - 1/2 = 0.064, for a massless field in 3+1 dimensions with one choice of smearing. All observers get the same statistics (PROVED).
+- "No longer for you than for me?" has chance 1/2 for each of three observers, so the sum is 3/2. That's for the smooth reading before rounding. For the whole-number counts it's about 2.8, because most comparisons are ties. It gets there because two observers can both be right (31% of the time at 0.9c), which can't happen for one shared link.
 - This is a relabelled field: the observers read different things, and an ordinary random field gives the same chances.
 - **The escape in the brief is empty (PROVED).** If E_i + E_j <= 1 and the state is symmetric, each answer is a pure coin toss, linked to nothing measurable.
-- **A blurry link can't be a vector (PROVED, with technical conditions).** If its duration follows t = u.x, even as non-commuting operators, then in a symmetric state it's 0.
+- **A blurry link can't be a vector (PROVED, and the referee has a shorter proof).** If its duration follows t = u.x, even as non-commuting operators, then in a symmetric state it's 0.
 
 ## Rung 2: sharp, but distance was put in by hand
 
@@ -29,15 +29,15 @@ Volumes scatter as L^(-d), where d is the field's scaling dimension (KNOWN). A s
 | What must hold | States needed per link | Status |
 | --- | --- | --- |
 | Exact symmetry, small regions inside finite larger ones | Impossible, even if regions move | PROVED |
-| Continuous boosts, nearly right on every state (error under 0.246) | Impossible: they'd do nearly nothing | PROVED |
-| Boosts right only on the link's own states, up to rapidity h | At least a constant times (k0 e^h)^2 | PROVED, if one family of null rotations acts exactly |
-| Only the statistics between pairs of observers, to error e | Grows as h/e^2 | PROVED, KNOWN method |
+| Continuous boosts, nearly right on every state (small error) | Impossible: they'd do nearly nothing | PROVED, KNOWN in substance (Kazhdan) |
+| Boosts right only on the link's own states, up to rapidity h | At least a constant times (k0 e^h)^2 | PROVED, if one family of null rotations acts exactly. The referee has a proof without that condition, which nobody else has checked |
+| Only the statistics between pairs of observers, to error e | Grows as h/e^2 | Enough: PROVED, KNOWN method. Necessary, up to a log: from a theorem of Alon's |
 
 Here 1/k0 is the smallest null rotation the link notices, so it measures blur.
 
-**Blur doesn't beat exp(2h) for boosts.** It only divides the cost by the blur squared. Keeping low spins alone grows the same way (NUMERICAL): 0.44 e^(2h) states for a 10% loss, or 0.0006 e^(2h) for a very blurry link.
+**For boosts, the number of states still grows like exp(2h).** Blur divides it by the blur squared. States aren't links, though: exp(2h) states need only about 2.9h qubits, while exp(2h) definite links need that many bits. So this doesn't say blur costs as much as definite links. Keeping low spins alone grows the same way (NUMERICAL): 0.44 e^(2h) states for a 10% loss, or 0.0006 e^(2h) for a very blurry link.
 
-**It does beat it for statistics.** At rapidity 20 and error 0.1, 280,000 states are enough, against at least 7 x 10^13 for real boosts. So a finite link can look relativistic to every pair of observers up to a very high speed. But the boosts themselves don't survive. In a test with 100 states, typical errors stayed near 0.1 from h = 2 to 4, while the best possible boost fell from 0.97 to 0.53 (1 is perfect).
+**Statistics need fewer states.** At rapidity 20 and error 0.1, 280,000 states are enough, against at least 7 x 10^13 for real boosts. So a finite link can look relativistic to every pair of observers up to a very high speed. But the boosts themselves don't survive. In a test with 100 states, typical errors stayed near 0.1 from h = 2 to 4, while the best possible boost fell from 0.97 to 0.53 (1 is perfect).
 
 **The dull explanation:** a space can hold exponentially many nearly perpendicular states, and an error e hides small overlaps. This "overlapping qubits" idea (arXiv:1701.01062) has already been used to imitate de Sitter space (arXiv:2304.02673).
 
@@ -51,5 +51,5 @@ Here 1/k0 is the smallest null rotation the link notices, so it measures blur.
 
 - **Ruled out:** blurry links that are still shared vectors, and continuous boosts that nearly work on every finite-system state.
 - **Left:** finite states with symmetry only in simple statistics. The symmetry would fail for very complex measurements, not at high energy. Rung 4 is untested.
-- **Gaps:** the bound assumes one family of null rotations acts exactly. The statistics model covers one link at one event, with no motion or distances.
+- **Gaps:** the statistics model covers one link at one event, with no motion or distances.
 - **Observable:** nothing yet.

@@ -1,5 +1,7 @@
 # Building a blurry network: proofs
 
+**Read this first.** A [referee](../referee/REFEREE-BUILD.md) checked sections 1, 2, 5 and 6. The sum of 3/2 is for the smooth reading, not the rounded counts (2.8). In Theorem 5, K grows under the opposite boost to the one written. Theorem 4's 0.246 isn't a real limit. [REPORT.md](REPORT.md) has the corrected version.
+
 Written on 26 December 2026 by the builder agent. **Nobody else has checked these proofs.** Numbers come from `rung1_field.py`, `rung2_sharp.py`, `rung3_states.py` and `rung3_statistics.py`, with their output in the `.out` files.
 
 **Notation.** As in [../../pick-two/quantum/PROOF.md](../../pick-two/quantum/PROOF.md), called "Q" here. An observer u is a forward unit vector. Rapidity is r or h. n(x) is the null rotation of size x about a fixed light ray, and b(t) is the boost of rapidity t along it, so b(t) n(x) b(-t) = n(e^t x). In 3+1, x is a complex number, and turns about the ray change its phase.

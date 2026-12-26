@@ -1,0 +1,11 @@
+mean count 0.06418958354775639 target 0.06418958354775628
+v=0.81: closed C=0.6836 mine=0.6836; counts: chance of a tie 0.8669, chance N_u<=N_o 0.9334, three-observer sum 2.8003 (not 1.5)
+v=0.9: closed C=0.5423 mine=0.5423; counts: chance of a tie 0.8737, chance N_u<=N_o 0.9368, three-observer sum 2.8105 (not 1.5)
+v=0.99: closed C=0.2037 mine=0.2037; counts: chance of a tie 0.8843, chance N_u<=N_o 0.9422, three-observer sum 2.8265 (not 1.5)
+v=0.9999: closed C=0.0220 mine=0.0220; counts: chance of a tie 0.8862, chance N_u<=N_o 0.9431, three-observer sum 2.8293 (not 1.5)
+B3 threshold e* 0.24600581988541773 at s= 1.0756069949205427
+ e=0.01: null rotation bound s1=0.030, all-boost bound 4s1+3e=0.150 (2 is no information); contraction proof gives 0.030
+ e=0.05: null rotation bound s1=0.151, all-boost bound 4s1+3e=0.753 (2 is no information); contraction proof gives 0.150
+ e=0.1: null rotation bound s1=0.307, all-boost bound 4s1+3e=1.529 (2 is no information); contraction proof gives 0.300
+ e=0.2: null rotation bound s1=0.682, all-boost bound 4s1+3e=3.326 (2 is no information); contraction proof gives 0.600
+ e=0.245: null rotation bound s1=1.022, all-boost bound 4s1+3e=4.824 (2 is no information); contraction proof gives 0.735

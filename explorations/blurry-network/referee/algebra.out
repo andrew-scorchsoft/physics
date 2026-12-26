@@ -1,0 +1,18 @@
+N1 two observers: averages 0.4999999999999999 0.4999999999999999  |(E-1/2)W| = 0.49999999999999994 (0 would be a coin)
+N1 joint device: marginals 0.5 0.5  P(both yes)= 0  but <E1 E2>=0.25: the coins are perfectly anticorrelated
+  cycle 3 only solution is 1/2: True
+  cycle 4 only solution is 1/2: False
+  cycle 5 only solution is 1/2: True
+  cycle 6 only solution is 1/2: False
+  cycle 7 only solution is 1/2: True
+N2 n=3 bound 0.031250 simplex 0.031250
+N2 n=4 bound 0.055556 simplex 0.055556
+N2 n=6 bound 0.080000 simplex 0.080000
+N2 n=10 bound 0.098765 simplex 0.098765
+N2 smallest max-pair in 30000 random triples 0.05164913439841 >= 1/32 = 0.03125
+N4 h=3 overlap average a=0.08968, h^2/sinh^2 h=0.08968
+   e=0.1: need J=13, states 197; exp(2h)ln^2(1/e)/16=134
+   e=0.01: need J=24, states 626; exp(2h)ln^2(1/e)/16=535
+N4 h=5 overlap average a=0.00454, h^2/sinh^2 h=0.00454
+   e=0.1: need J=97, states 9605; exp(2h)ln^2(1/e)/16=7299
+   e=0.01: need J=184, states 34226; exp(2h)ln^2(1/e)/16=29196

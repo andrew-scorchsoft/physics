@@ -1,6 +1,6 @@
 # Brief: can a network that's blurry about its own links obey relativity?
 
-26 December 2026 (T04-104). A draft. Nothing here is checked unless it says so.
+26 December 2026 (T04-104). The first draft, kept as written. Some guesses were wrong: the escape below turned out to be a coin toss, and "nearly" was too loose. See [README.md](README.md) for what we found.
 
 **What we know.** If all observers judge the same definite links, a finite average number of links per event can't be Lorentz invariant in 2+1 dimensions or more. Three observers above 0.8c, at 120 degrees, are enough: at most one finds a given link no longer-lasting than an observer at rest does, but symmetry needs an average of 3/2 or more. Superposing networks doesn't help. See [the proof](../pick-two/quantum/PROOF.md), sections 1 to 3.
 
