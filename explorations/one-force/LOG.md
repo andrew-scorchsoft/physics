@@ -40,3 +40,8 @@ Take the pull that visible matter can't explain and call it the second force. If
 - a near 0.5 would mean a force that doesn't add up: four times the mass for twice the pull. Tully and Fisher's rule already suggests this, so expect it.
 - Controls: plant a = 1 and a = 0.5 with realistic errors and recover both.
 - Second method: compare pairs of galaxies at matching radii, with no fitted curve.
+
+## Results for F and the Solar System (refereeing under way)
+
+- **Second force:** extra pull grows as mass^0.42 (0.34 to 0.48); matched pairs give 0.40 (0.32 to 0.47). A planted additive force came back as 0.89 +- 0.06 and a planted 0.5 as 0.41 +- 0.05, so the method reads about 0.1 low. An additive force from visible matter is excluded. A square-root rule fits.
+- **Solar System, with sourced densities:** galaxy fits applied point by point change the Sun's pull at Saturn by 10^-5 to a factor of 3.8. The cluster fits pass if dust counts, but fail on gas alone. The 2016 paper already speculated about averaging over "tens of astronomical units or larger". A sharp averaging ball must reach past Saturn (9.6 AU); a bell curve needs only 1 to 2 AU.
