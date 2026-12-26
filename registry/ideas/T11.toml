@@ -694,3 +694,17 @@ helps = ["T18"]
 spotted_in = "explorations/price-of-conspiracy"
 spotted_by = "session agent, 26 December 2026"
 spark = "Our game meets the condition for reaching half, yet a referee found a classical strategy that caps it at a quarter for every second size. So the two proofs don't meet, and either could be the weak one."
+
+[[idea]]
+id = "T11-108"
+title = "Is there a hidden tax on having many quantum branches?"
+claim = "In published runs on 40 to 98 qubits, any extra error that grows with the number of branches, beyond what the separately measured gate, memory and readout errors explain, is below 0.1% per qubit per layer of gates."
+why = "Wolfram expects that pulling many threads of history back into one answer costs as much as the quantum speed-up saves. If that cost shows up as lost accuracy, big machines should do worse than their parts predict. A number would let anyone say how much room is left."
+first = "Take the published success rates of mirrored random circuits on Quantinuum's H2 (2406.02501) and Helios (2511.05465). Fit the measured part errors plus one extra term that grows with qubits and depth, and quote the largest extra term allowed."
+kill = "The published error bars on the separate parts are too wide to limit the extra term below 0.1%, or the fit needs an extra term above it."
+closest = "2511.05465, section III, already finds 98-qubit results consistent with its part-by-part errors, but puts no limit on an extra term. Gorard, Complex Systems 29(2), 2020, section 2, predicts no quantum speed-up after coarse-graining. Both opened."
+descendant = false
+helps = ["T04", "T05"]
+spotted_in = "Andrew's question about Wolfram and quantum computers"
+spotted_by = "Session agent reading the Wolfram model papers"
+spark = "The Helios paper says its part errors predict its 98-qubit results. That's close to a direct test for a hidden cost, and the numbers are public."

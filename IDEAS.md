@@ -87,6 +87,7 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T11-105 · Is entanglement still the exact price when the two settings are independent?](explorations/thousand-directions/territories/T11.md#t11-105) | explorations/price-of-conspiracy | Done |
 | Not scored yet | [T11-106 · Play the Clifford game on a real quantum computer](explorations/thousand-directions/territories/T11.md#t11-106) | explorations/price-of-conspiracy | Done |
 | Not scored yet | [T11-107 · How much of the entanglement can a Bell test with independent settings use?](explorations/thousand-directions/territories/T11.md#t11-107) | explorations/price-of-conspiracy | Not started |
+| Not scored yet | [T11-108 · Is there a hidden tax on having many quantum branches?](explorations/thousand-directions/territories/T11.md#t11-108) | Andrew's question about Wolfram and quantum computers | Not started |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-108 · Is the compactness limit the same for slow phase changes, at every sound speed cap?](explorations/thousand-directions/territories/T15.md#t15-108) | D12 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
