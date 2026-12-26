@@ -753,7 +753,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed.
+- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed. Larger gaps were already known for uncharged examples, but those are unstable (Mohsenvand 2612.01537v2, Sections XXII and XXIII). What we add is charge with linear stability.
 - **Source:** [notes](explorations/stable-shear)
 
 <a id="r74"></a>
@@ -803,7 +803,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm.
+- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r81"></a>
@@ -813,5 +813,5 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption.
+- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's equation 180. We add the matching limits.
 - **Source:** [G12](PAPERS.md#g12)

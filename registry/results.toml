@@ -570,7 +570,7 @@ status = "conditional"
 checked = "read"
 claim = "Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta."
 why = "Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve."
-weak = "Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed."
+weak = "Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed. Larger gaps were already known for uncharged examples, but those are unstable (Mohsenvand 2612.01537v2, Sections XXII and XXIII). What we add is charge with linear stability."
 
 [[result]]
 id = "R74"
@@ -615,7 +615,7 @@ status = "conditional"
 checked = "read"
 claim = "One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows."
 why = "Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum."
-weak = "Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm."
+weak = "Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster."
 
 [[result]]
 id = "R81"
@@ -624,4 +624,4 @@ status = "conditional"
 checked = "read"
 claim = "With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record."
 why = "Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction."
-weak = "The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption."
+weak = "The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's equation 180. We add the matching limits."
