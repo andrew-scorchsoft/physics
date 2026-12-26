@@ -34,7 +34,9 @@ So we picked by four tests, before any scoring:
 | --- | --- | --- |
 | [Q0070](q0070/SCREEN.md) | Dropped, KNOWN | Answered on Zenodo and GitHub in October and November 2026: there's exactly one. Our own numerical check agrees |
 | [Q0232](q0232/SCREEN.md) | Dropped | The source paper already proves the careful version. The general version looks false, though nobody has refereed our counterexamples |
-| Q0031, Q0059, Q0097, Q0214, Q0282, Q0389 | Being searched | |
+| [Q0097](q0097/SCREEN.md) | Dropped, FALSE | A flat strip in four dimensions breaks the rule, using published formulas. Only one agent has checked the argument |
+| [Q0389](q0389/SCREEN.md) | Dropped as worded | The answer looks like no: single points on the edge can't make two particles flying apart. Most of this was published in autumn 2026. A small question is left over |
+| Q0031, Q0059, Q0214, Q0282 | Being searched | |
 
 ## How we work
 
