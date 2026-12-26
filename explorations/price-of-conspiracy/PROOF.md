@@ -1,6 +1,6 @@
 # Proofs
 
-Written by AI on 26 December 2026. **No specialist has read any of it.** See README.md for how it was checked and what was already known. **Theorems A and B are KNOWN.** Theorems C and D are ours as far as we can tell, and E we haven't found stated. Logs are base 2 and entropies are in bits, unless we write ln.
+Written by AI on 26 December 2026. **No specialist has read any of it.** See README.md for how it was checked and what was already known. **Theorems A and B are KNOWN, and so are the game in section 6 and the fact that its classical value falls exponentially** (Bankston, [2212.09933](https://arxiv.org/abs/2212.09933)). We found no earlier example of Theorems C and D, of the explicit bounds in section 6, or of E. Logs are base 2 and entropies are in bits, unless we write ln.
 
 ## 0. Setting
 
@@ -155,6 +155,8 @@ Let s be the full list of settings in an experiment and o the full list of outco
 
 ## 6. Theorem F: a one-run test with Clifford operations only
 
+**Credit.** We found this game before we found that Leon Bankston had published it in 2022, in "Hidden Variables for Pauli Measurements" ([2212.09933](https://arxiv.org/abs/2212.09933)). The Pauli Agreement Game there is C(n,1), and the game Z_{n/2} is C(n,n/2) with the overlap required to be exactly M. That paper proves the quantum value is 1 and the classical value of Z_{n/2} is below ε^n for some ε in (0,1), using the general parallel repetition theorem. It says that step is what limits the result, and asks: "Is there a better way to bound" it? What we add is an explicit bound at every size, from the fourth moment.
+
 A **stabiliser basis** of N qubits is the joint eigenbasis of a maximal commuting set L of Pauli products. L has 2^N elements up to sign, counting the identity, and is a Lagrangian subspace of F_2^{2N}. It has 2^N joint eigenstates φ, each giving a sign s(P) = ⟨φ|P|φ⟩ = ±1 to every P in L. Put d = 2^N.
 
 ### 6.1 One state from every basis: the average is almost featureless
@@ -216,6 +218,10 @@ For n = 3m, N = 2m+1 and ε_N ≤ √15 · 2^{-m-1/2} · (d+1)/(d-1) ≤ 2.74 ·
 **So a single run with n pairs gives about n/3 - 2 bits of evidence**, or as many bits of conspiracy. The best split at 60 pairs is m = 20, with ω < 3.6 × 10^{-6}. (Solving the cubic in Lemma F1 instead of using √15 gives 3.48 × 10^{-6}, which is what `scripts/clifford.py` prints.) The bound says nothing when n - m ≤ 3. Sixty pairs used one at a time in ideal CHSH tests give 2.8 bits on average, and in 30 ideal magic square games at most 5.1. So the gain is a constant factor, about 7 over CHSH and 4 over the magic square, not a new kind of growth.
 
 **The catch: the settings are correlated.** Both questions contain M, so the two setting generators must share randomness in advance. Two independent generators can't run this test, though they can run CHSH or the magic square.
+
+**Corollary F4 (Bankston's question).** *For even n, let Z be the game where (x,y) is uniform over pairs of maximal commuting sets that share exactly n/2 independent products, and the players must agree on all the shared ones. Its classical value is below 8 · 2^{-n/4}. Also, for any sign rule on n qubits, if m_w is the chance of the rarer sign for w, the average of m_w(1-m_w) is at least (1 - ε_n)/4.*
+
+**Proof.** In C(n,n/2), given M, x and y are independent random Lagrangians of a space with N' = n/2 qubits. They meet only in 0 with probability Π_{i≤N'} 1/(1+2^{-i}) > 0.4194. Given that, (x,y) has the distribution of Z and the winning rule is the same. So the value of Z is at most ω(n,n/2)/0.4194. Putting in ε_{n/2+1} ≤ √15 · 2^{-(n/2+1)/2}(d+1)/(d-1) gives at most 7.6 · 2^{-n/4} for n ≥ 8, and for n < 8 the claim is empty. The second part is Corollary F2, since ψ² = 1 - 4m_w(1-m_w). ∎
 
 ### 6.3 Noise
 
