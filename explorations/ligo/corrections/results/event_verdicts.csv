@@ -1,0 +1,14 @@
+event,theory,phase,alpha,ratio_min_all_gamma,ratio_max_all_gamma,verdict_all_gamma,ratio_min_reflected,ratio_max_reflected,verdict_reflected,alphamax_over_alpha_min,alphamax_over_alpha_max,verdict_waves_up_to_Lambda
+GW230927_153832,sGB axial,ringdown,0.488,0.0085,4.5,undecided,0.88,4.5,undecided,1e-05,2.7,undecided
+GW230927_153832,sGB polar,ringdown,0.195,0.021,11,undecided,1.4,11,undecided,2.5e-05,6.9,undecided
+GW230927_153832,dCS axial,ringdown,0.173,0.024,13,undecided,1.5,13,undecided,2.8e-05,7.7,undecided
+GW230927_153832,dCS polar,ringdown,0.265,0.016,8.3,undecided,1.3,8.3,undecided,1.8e-05,5.1,undecided
+GW250114_082203,dCS axial,ringdown,0.213,0.019,10,undecided,1.3,10,undecided,2.3e-05,6.3,undecided
+GW250114_082203,dCS polar,ringdown,0.33,0.013,6.7,undecided,1,6.7,undecided,1.5e-05,4.1,undecided
+GW250114_082203,sGB axial,ringdown,0.261,0.016,8.4,undecided,1.3,8.4,undecided,1.9e-05,5.1,undecided
+GW250114_082203,sGB polar,ringdown,0.104,0.04,21,undecided,2,21,undecided,4.7e-05,13,undecided
+GW230529_181500,sGB,inspiral,0.0197,1.1,6e+02,undecided,22,6e+02,inside,0.00025,68,undecided
+GW230627_015337,sGB,inspiral,0.105,0.31,1.6e+02,undecided,16,1.6e+02,inside,4.6e-05,13,undecided
+GW190814,sGB,inspiral,0.217,0.74,3.9e+02,undecided,48,3.9e+02,inside,2.2e-05,6.2,undecided
+GW150914,sGB,inspiral,0.52,0.062,34,undecided,8.2,34,inside,9.4e-06,2.6,undecided
+GW241127_061008,sGB,inspiral,0.5,0.065,35,undecided,8.1,35,inside,9.8e-06,2.7,undecided

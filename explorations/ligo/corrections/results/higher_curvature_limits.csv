@@ -1,6 +1,6 @@
-event,operator,length_km,mass_suns,length_over_GM,cap_over_GM,ratio,verdict,source
-GWTC-3 combined ringdown,cubic,34.3,60,0.39,0.07,5.3,outside,2411.17893 text; 60 suns is our stand-in mass
-GW150914 and GW200129 ringdown,cubic,38.2,60,0.43,0.07,5.9,outside,2205.05132 text; 60 suns is our stand-in mass
-GWTC-3 combined ringdown,quartic-1,35.0,60,0.40,0.64,0.6,marginal,2411.17893 text; 60 suns is our stand-in mass
-GW150914 and GW200129 ringdown,quartic-1,51.3,60,0.58,0.64,0.9,marginal,2205.05132 text; 60 suns is our stand-in mass
-GW230627_015337 inspiral,quartic-1,18.3,5.73,2.16,0.64,3.4,outside,2610.36728 table; smaller black hole mass from total 14.14 and eta 0.241
+event,operator,length_km,mass_suns,length_over_GM,cap_over_GM_at_gamma0.9,ratio,source
+GWTC-3 combined ringdown,cubic,34.3,60,0.39,0.07,5.3,2411.17893 text; 60 suns is our stand-in mass
+GW150914 and GW200129 ringdown,cubic,38.2,60,0.43,0.07,5.9,2205.05132 text; 60 suns is our stand-in mass
+GWTC-3 combined ringdown,quartic-1,35.0,60,0.40,0.64,0.6,2411.17893 text; 60 suns is our stand-in mass
+GW150914 and GW200129 ringdown,quartic-1,51.3,60,0.58,0.64,0.9,2205.05132 text; 60 suns is our stand-in mass
+GW230627_015337 inspiral,quartic-1,18.3,5.73,2.16,0.64,3.4,2610.36728 table; smaller black hole mass from total 14.14 and eta 0.241

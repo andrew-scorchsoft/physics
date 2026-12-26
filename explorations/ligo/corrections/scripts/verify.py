@@ -31,17 +31,17 @@ rows=[]
 for l,g,aj in ((30,.9,.1),(30,.9,1),(30,.9,10),(30,.9,30),(100,.9,30)):
     J=l*(l+1.); a=aj/J; wg,dd=wdT(l,g,a); q=delay(V0,lambda x,J,w:dV0_paper(x,J,w,True),l,g)[1]*a*a; c=-C(g,l)*wg*a
     rows.append((l,g,'%.4g'%a,aj,'%.5g'%dd.min(),'%.5g'%q,'%.5g'%c)); print('   ',rows[-1])
-save('sgb_direct_check.csv','l gamma alpha alpha_J direct second_order_formula first_order_mixing'.split(),rows)
+save('sgb_direct_check.csv','l gamma alpha alpha_J largest_advance_of_any_fixed_mixed_packet_vs_GR published_second_order_formula first_order_mixing'.split(),rows)
 check('direct / second-order formula at alpha J=30',float(rows[-1][4])/float(rows[-1][5]),.12,.14)
 check('direct / first-order at alpha J=30',float(rows[-1][4])/float(rows[-1][6]),.98,1.01)
 wg,dd=wdT(212,.9,1/38.797**2); check('direct omega dT at corrected crossing',dd.min(),-1.01,-.99)
 
-# 4. corrected bound: alpha_max=(kappa/(C eps))^2 ; kappa=1 (paper) or 2/(1-gamma) (packet that fits under the barrier)
+# 4. corrected bound: alpha_max=(kappa/(C eps))^2 ; kappa=1: advance of 1/omega, about a sixth of a cycle (paper) or 2/(1-gamma) (packet that fits under the barrier)
 rows=[]
-for g in (.3,.5,.7,.8,.9,.95):
+for g in (.3,.5,.7,.8,.9,.95,.99):
     c=C(g); k=2/(1-g)
     for e in (1,.5): rows.append((g,e,'%.4g'%c,'%.3g'%(1/(c*e)**2),'%.3g'%((k/(c*e))**2),'%.3g'%(1/(c*e)),'%.3g'%(k/(c*e))))
-save('sgb_corrected_bound.csv','gamma eps C alpha_max_one_cycle alpha_max_packet length_over_GM_one_cycle length_over_GM_packet'.split(),rows)
+save('sgb_corrected_bound.csv','gamma eps C alpha_max_one_over_omega alpha_max_packet length_over_GM_one_over_omega length_over_GM_packet'.split(),rows)
 C9=C(.9); check('corrected bound, same settings',1/C9**2,6.4e-4,6.8e-4)
 
 # 5. published scalar limits against the highest frequency the theory may keep, omega_c GM = kappa/(C alpha), alpha=sqrt(zeta)
@@ -63,11 +63,10 @@ ev=[('GW230927_153832','sGB axial','ringdown',14.3,.238,f220,'2607.19293 table m
     ('GW150914','sGB','inspiral',11.44,.270,isco(1,2),'2612.13577 table I'),
     ('GW241127_061008','sGB','inspiral',12.1,.25,isco(1,2),'2607.19293 table map_to_tgr')]
 rows=[]
-def verdict(r): return 'inside' if r>2 else 'outside' if r<.5 else 'marginal'
 for n,t,ph,s,zz,wu,src in ev:
     a=zz**.5; lo=1/(C9*a)/wu; hi=20/(C9*a)/wu
-    rows.append((n,t,ph,s,'%.3g'%zz,'%.3g'%a,'%.3g'%wu,'%.2g'%lo,'%.2g'%hi,verdict(lo),verdict(hi),'%.0f'%((a/1.1e-5)**.5),'%.0f'%((a*C9**2)**.5),src)); print('   ',rows[-1][:-1])
-save('scalar_limits.csv','event theory phase sqrt_alpha_km zeta alpha omega_used_GM cutoff_over_used_one_cycle cutoff_over_used_packet verdict_one_cycle verdict_packet length_over_published_bound length_over_corrected_bound source'.split(),rows)
+    rows.append((n,t,ph,s,'%.3g'%zz,'%.3g'%a,'%.3g'%wu,'%.2g'%lo,'%.2g'%hi,'%.0f'%((a/1.1e-5)**.5),'%.0f'%((a*C9**2)**.5),src)); print('   ',rows[-1][:-1])
+save('scalar_limits.csv','event theory phase sqrt_alpha_km zeta alpha omega_used_GM cutoff_over_used_one_over_omega_gamma0.9 cutoff_over_used_packet_gamma0.9 length_over_published_bound length_over_corrected_bound_gamma0.9 source'.split(),rows)
 
 # 6. T15-48: quartic shift of a 60-sun remnant (coefficients: github.com/pacmn91/BeyondKerrQNM, 2409.04517, l=m=2 n=0 fits)
 def fit(n,chi):
@@ -88,7 +87,7 @@ check('largest',max(big),.027,.029)
 # 7. ringdown precision needed for the limit itself to sit inside; independent of mass
 rows=[]
 for t,c in (('sGB axial',.238/.077),('sGB polar',.038/.077),('dCS axial',.030/.077),('dCS polar',.070/.077)):
-    for nm,am in (('one cycle',1/C9**2),('packet',(20/C9)**2)):
+    for nm,am in (('1/omega, gamma 0.9',1/C9**2),('packet, gamma 0.9',(20/C9)**2)):
         sg=am**2/c; rows.append((t,nm,'%.2g'%am,'%.2g'%sg,'%.2g'%(1.54/sg)))
 save('precision_needed.csv','theory criterion alpha_max sigma_f220_needed snr_needed_scaled_from_GW230927'.split(),rows)
 for r in rows: print('   ',r)
@@ -100,6 +99,16 @@ for n,op,L,m,cap,src in (('GWTC-3 combined ringdown','cubic',34.3,60,2.8e-5**.25
     ('GWTC-3 combined ringdown','quartic-1',35.0,60,.07**(1/6),'2411.17893 text; 60 suns is our stand-in mass'),
     ('GW150914 and GW200129 ringdown','quartic-1',51.3,60,.07**(1/6),'2205.05132 text; 60 suns is our stand-in mass'),
     ('GW230627_015337 inspiral','quartic-1',18.3,5.73,.07**(1/6),'2610.36728 table; smaller black hole mass from total 14.14 and eta 0.241')):
-    x=L/m/KM; rows.append((n,op,L,m,'%.2f'%x,'%.2f'%cap,'%.1f'%(x/cap),'inside' if x<cap/2 else 'outside' if x>2*cap else 'marginal',src)); print('   ',rows[-1][:-1])
-save('higher_curvature_limits.csv','event operator length_km mass_suns length_over_GM cap_over_GM ratio verdict source'.split(),rows)
+    x=L/m/KM; rows.append((n,op,L,m,'%.2f'%x,'%.2f'%cap,'%.1f'%(x/cap),src)); print('   ',rows[-1][:-1])
+save('higher_curvature_limits.csv','event operator length_km mass_suns length_over_GM cap_over_GM_at_gamma0.9 ratio source'.split(),rows)
+
+# 9. dependence on gamma, and the event verdicts (gamma_scan.py, event_scan.py)
+import runpy
+runpy.run_path(os.path.join(HERE,'gamma_scan.py'),run_name='__main__'); runpy.run_path(os.path.join(HERE,'event_scan.py'),run_name='__main__')
+T={float(q['gamma']):q for q in csv.DictReader(open(os.path.join(OUT,'gamma_scan.csv')))}
+check('gamma 0.99, corrected (referee 4.9e-6)',float(T[.99]['fixed_mixture_alpha']),4.8e-6,5.0e-6)
+check('gamma 0.9, eigenchannel (referee 7.5e-4)',float(T[.9]['eigenchannel_alpha']),7.3e-4,7.7e-4)
+check('smallest corrected/published at one gamma',min(1/float(q['published_over_fixed']) for q in T.values()),30,36)
+E_=list(csv.DictReader(open(os.path.join(OUT,'event_verdicts.csv'))))
+check('verdicts that survive every gamma and both tests',sum(q['verdict_all_gamma']!='undecided' for q in E_),0,0)
 print('ALL PASS' if ok else 'SOMETHING FAILED')
