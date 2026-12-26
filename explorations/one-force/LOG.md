@@ -1,0 +1,24 @@
+# Log
+
+## 26 December 2026: written before running anything
+
+Andrew's question, split into versions that can each fail:
+
+| | Version | What would kill it |
+| --- | --- | --- |
+| A | Gravity between two bits of matter switches off closer than some length | A lab test that sees normal gravity at that length. Whatever is left is the allowed window |
+| B | Matter has to be touching, or nearly, for gravity to act | Any normal gravity across an empty gap |
+| C | Only objects above some size feel gravity | A single particle that falls |
+| D | Sparse matter gravitates differently from packed matter, and that explains galaxies | (1) The effect has the wrong sign. (2) Something other than density sorts the galaxy data better. (3) The Solar System would show it |
+| E | One force looks different at different scales, in steps | Steps that would have been seen, or a clash with how known forces behave |
+
+**Galaxy test, fixed in advance.** SPARC rotation curves. Quality 1 or 2, inclination at least 30 degrees, speed error under 10%, starlight mass-to-light ratios 0.5 (disc) and 0.7 (bulge). For each point take the mass discrepancy, observed pull over pull from visible matter. Sort the points by g/R^p, where g is the visible pull and R the radius.
+
+- p = 0 sorts by pull. p = 1 sorts by average density inside R. p = -1 sorts by depth of the gravity well. Radius alone is run separately.
+- Score: scatter of log discrepancy about a smooth curve, fitted with whole galaxies left out.
+- Error bars: resample whole galaxies.
+- **Density version survives** if the best p is within its error of 1. **It fails** if p = 1 is excluded at 95%.
+- **Control:** fake galaxies with a density rule planted, and with a pull rule planted, using realistic errors. The method must recover p near 1 and near 0.
+- We expect p near 0, because this is close to a known result (McGaugh 2004). This is a check, not a discovery.
+
+**Solar System test, fixed in advance.** Use the published threshold density and formula of refracted gravity. If measured densities at Saturn give a change in the Sun's pull larger than the tracking limits, the version that uses the raw local density fails.
