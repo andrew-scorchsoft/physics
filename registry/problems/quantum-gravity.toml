@@ -291,8 +291,8 @@ looked = "2026-12-26"
 context_after = "it can be used to find the discrete Ricci curvature and hence the action"
 latest = ["1510.04656", "1510.04665", "2007.13192"]
 scores = [3, 3, 5, 4, 3, 4, 4]
-scorers = 4
-score_note = "First calculation: average the discrete operator on sprinklings into black hole and cosmological spacetimes. A general proof would secure a main causal set result."
+scorers = 5
+score_note = "Check the averaged operator beyond small regions in curved examples, then extend the proof. Underpins the causal set action."
 
 [[problem]]
 id = "Q0034"
@@ -1957,6 +1957,9 @@ state = "open"
 state_note = "2409.17099 and 2603.25084 still build spinning versions with the Newman-Janis trick, and 2207.03797 says a consistent construction is lacking. No solution derived from the theory's own equations found."
 looked = "2026-12-26"
 latest = ["2603.25084", "2409.17099", "2207.03797"]
+scores = [3, 2, 3, 4, 5, 3, 3]
+scorers = 1
+score_note = "Repeatedly named and still unsolved. Axisymmetric effective equations are hard, and the answer depends on which loop model you trust."
 
 [[problem]]
 id = "Q0951"
@@ -1973,6 +1976,9 @@ state = "partly"
 state_note = "2302.10989 finds signs that the bound for a shift-symmetric scalar is a truncation artefact when more interactions are kept. We found no matching result for realistic matter with fermions and gauge fields."
 looked = "2026-12-26"
 latest = ["2302.10989", "2212.07456"]
+scores = [3, 3, 3, 3, 3, 4, 4]
+scorers = 1
+score_note = "Enlarge the matter interactions with fermions and gauge fields and watch the bound. Every truncation can still be disputed."
 
 [[problem]]
 id = "Q0954"
@@ -1990,6 +1996,9 @@ state_note = "1710.02457 finds the same one-loop action in two formulations, and
 looked = "2026-12-26"
 context = "The unimodularity condition is imposed differently from the procedure we adopt in this work"
 latest = ["1710.02457", "2105.13886", "2107.01371", "2610.03479"]
+scores = [2, 3, 4, 3, 2, 4, 2]
+scorers = 1
+score_note = "Compare one-loop scattering across the main prescriptions. Most hints say they agree, so the likely answer changes little."
 
 [[problem]]
 id = "Q0955"
@@ -2006,6 +2015,9 @@ state = "open"
 state_note = "Searched Hadamard conditions with background-independent and loop approaches. 2606.22767 examines why the short-distance rule is used on fixed spacetimes, and 2610.31214 builds states for linearised gravity. No full quantum gravity version found."
 looked = "2026-12-26"
 latest = ["2606.22767", "2610.31214"]
+scores = [3, 1, 2, 4, 4, 2, 3]
+scorers = 1
+score_note = "Deep question about which quantum spacetimes are physical, but no agreed theory of states to test a rule in."
 
 [[problem]]
 id = "Q0956"
@@ -2024,6 +2036,9 @@ looked = "2026-12-26"
 context = "a reasonable expectation that this constraint action does display propagation"
 latest = ["2606.18397", "2604.14067", "2603.29839"]
 flag = "Self-contained numerical check with new tools available."
+scores = [4, 4, 4, 3, 4, 5, 4]
+scorers = 1
+score_note = "Diagonalise the four-way volume operator and test whether the key matrix elements vanish. Bears on a basic objection to loop gravity."
 
 [[problem]]
 id = "Q0957"
@@ -2041,6 +2056,9 @@ state_note = "2312.15505 already gives a covariant dust model with no singularit
 looked = "2026-12-26"
 latest = ["2412.18054", "2312.15505", "2412.17678"]
 flag = "An older paper avoids the singularity for dust, so the premise depends on the model."
+scores = [2, 4, 4, 3, 3, 4, 3]
+scorers = 1
+score_note = "Integrate spherical collapse with pressure in the published covariant models. Runs quickly, but applies to one model family."
 
 [[problem]]
 id = "Q0958"
@@ -2058,6 +2076,9 @@ state_note = "2601.18618 continues the collapse past shell crossings as a thin s
 looked = "2026-12-26"
 latest = ["2601.18618", "2505.01846", "2605.07848"]
 flag = "Disputed between methods."
+scores = [2, 3, 3, 3, 2, 3, 3]
+scorers = 1
+score_note = "Evolve uneven dust with a shock-capturing code. Methods already disagree, so another run may not settle it."
 
 [[problem]]
 id = "Q0959"
@@ -2074,6 +2095,9 @@ state = "open"
 state_note = "No derivation of Einstein's equations from causal set dynamics found. 2610.36695 proves curvature can be recovered from order and counting for points scattered in a fixed spacetime, which is about geometry, not dynamics."
 looked = "2026-12-26"
 latest = ["2610.36695"]
+scores = [4, 1, 3, 4, 4, 2, 4]
+scorers = 1
+score_note = "The core question for discrete spacetime, but there is no accepted quantum dynamics to take a limit of."
 
 [[problem]]
 id = "Q0960"
@@ -2092,6 +2116,9 @@ looked = "2026-12-26"
 context = "there are indications that the case"
 latest = ["2404.11670", "2307.04150"]
 flag = "Self-contained calculation; a triple pattern was already doubted there on qualitative grounds."
+scores = [2, 5, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "A finite count by integration or point sprinkling on a flat horizon. Clear answer, but only one candidate pattern in one approach."
 
 [[problem]]
 id = "Q0962"
@@ -2109,6 +2136,9 @@ state_note = "Searched sequential growth with sprinkling and Minkowski space. Th
 looked = "2026-12-26"
 context = "random causal set whose distribution is that of a Poisson process in (to be specific) the future light cone of a point in"
 latest = ["1510.05612"]
+scores = [2, 3, 5, 2, 4, 4, 2]
+scorers = 1
+score_note = "Compare probabilities of small starting patterns with those growth rules allow, then prove a mismatch. Clean, but toy dynamics."
 
 [[problem]]
 id = "Q0963"
@@ -2126,6 +2156,9 @@ state_note = "2612.06899 compares distance estimators on a suite of test spaceti
 looked = "2026-12-26"
 context = "approaches to deriving quantum dynamics, etc.), there remain many details still to be clarified"
 latest = ["2612.06899", "2610.36695", "2610.03247"]
+scores = [2, 5, 3, 2, 3, 5, 5]
+scorers = 1
+score_note = "Code the published recipes and run them on common sprinklings. Certain to produce something useful, unlikely to change minds."
 
 [[problem]]
 id = "Q0964"
@@ -2142,6 +2175,9 @@ state = "partly"
 state_note = "2501.17930 proves for frozen (quenched) causal triangulations that magnet exponents match the flat lattice, and 2504.01134 studies the interacting model approximately. No exact solution with matter acting back on geometry found."
 looked = "2026-12-26"
 latest = ["2501.17930", "2504.01134"]
+scores = [2, 2, 5, 3, 3, 3, 2]
+scorers = 1
+score_note = "Clean target, but matter on causal triangulations has resisted exact methods for decades. Two dimensions only."
 
 [[problem]]
 id = "Q0965"
@@ -2158,6 +2194,9 @@ state = "partly"
 state_note = "2601.23197 finds the Kontsevich-Segal-Witten rule matches index convergence in AdS5, but 2609.35961 finds its full version too strict, and 2605.08335 proposes a weaker one. No rule derived from the sum itself."
 looked = "2026-12-26"
 latest = ["2601.23197", "2609.35961", "2605.08335"]
+scores = [3, 3, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "Test proposed saddle rules by contour analysis in exactly solved cases. Rules out fakes across black holes and cosmology."
 
 [[problem]]
 id = "Q0971"
@@ -2175,6 +2214,9 @@ state_note = "Searched reduced and Dirac quantisation with gravity, waves and in
 looked = "2026-12-26"
 latest = []
 flag = "No recent paper opened on this question."
+scores = [3, 3, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Compare both routes in cylindrical or polarised Gowdy waves. One model would help but not settle full gravity."
 
 [[problem]]
 id = "Q1017"
@@ -2191,6 +2233,9 @@ state = "open"
 state_note = "2606.00311 studies the spectrum used for the cut and 2602.16782 gives a covariant spectral entropy method. We found no rule from the web alone tested in several curved cases."
 looked = "2026-12-26"
 latest = ["2606.00311", "2602.16782", "2212.13586"]
+scores = [3, 3, 3, 4, 4, 4, 4]
+scorers = 1
+score_note = "Compute spectra on sprinkled black hole and de Sitter regions and test candidate cut rules. Partial tables would help."
 
 [[problem]]
 id = "Q1019"
@@ -2208,6 +2253,9 @@ state_note = "Rules equivalent to fixed-probability percolation have endless pin
 looked = "2026-12-26"
 latest = ["1510.05612", "2212.01149", "gr-qc/0209020"]
 flag = "The partial results are older than the source; the conjectured threshold is explicit."
+scores = [2, 4, 5, 2, 3, 4, 2]
+scorers = 1
+score_note = "Simulate growth rules around the conjectured threshold, then try a Borel-Cantelli proof. Clean, but one toy dynamics."
 
 [[problem]]
 id = "Q1027"

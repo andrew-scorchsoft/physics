@@ -1369,6 +1369,9 @@ state_note = "2507.12650 builds saddles with bubbles and 2603.18138 gives a fine
 looked = "2026-12-26"
 context_after = "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral"
 latest = ["2507.12650", "2603.18138", "2602.13702"]
+scores = [3, 3, 4, 2, 4, 3, 4]
+scorers = 1
+score_note = "Expand one known exact index and match terms to saddle actions. Shows whether horizonless shapes belong in gravity's sum."
 
 [[problem]]
 id = "Q0967"
@@ -1386,6 +1389,9 @@ state_note = "2610.12550, a recent preprint, derives the OSV formula for N=2 sup
 looked = "2026-12-26"
 context = "will be necessary to reproduce the sum in the Rademacher expansion"
 latest = ["2610.12550", "2211.06873"]
+scores = [3, 2, 4, 3, 2, 3, 3]
+scorers = 1
+score_note = "Would test gravity's exact counting more widely, but the half-supersymmetric measure is hard and others are active on it."
 
 [[problem]]
 id = "Q0968"
@@ -1402,6 +1408,9 @@ state = "partly"
 state_note = "2507.07166 finds multicentre saddles of the gravitational index in flat four-dimensional supergravity that account for wall-crossing jumps. We found no full comparison with the exact N=4 two-centre formula."
 looked = "2026-12-26"
 latest = ["2507.07166", "2610.12550"]
+scores = [2, 2, 5, 3, 2, 3, 2]
+scorers = 1
+score_note = "Exact target exists, but the localised two-centre gravity calculation is technical and much of the story is known."
 
 [[problem]]
 id = "Q0970"
@@ -1419,6 +1428,9 @@ state_note = "No general proof or precise statement found. 2607.15761 reports co
 looked = "2026-12-26"
 latest = ["2607.15761", "2611.13266", "2607.00390"]
 flag = "Badly put until the mass and hoop are defined."
+scores = [2, 2, 2, 4, 4, 3, 4]
+scorers = 1
+score_note = "Widely cited, but the outcome hinges on which mass and hoop you choose. No agreed statement to prove."
 
 [[problem]]
 id = "Q0972"
@@ -1435,6 +1447,9 @@ state = "partly"
 state_note = "2203.01331 derives the near-BPS spectrum, including a gap, from the gravity path integral with an N=2 super-Schwarzian mode. We found no derivation from the strongly coupled field theory of why the simple formula works."
 looked = "2026-12-26"
 latest = ["2203.01331"]
+scores = [3, 2, 3, 4, 2, 2, 3]
+scorers = 1
+score_note = "Important puzzle about why weak-coupling counting works, but no clear first calculation at strong coupling."
 
 [[problem]]
 id = "Q0973"
@@ -1452,6 +1467,9 @@ state_note = "Searched citers and several phrasings; no calculation with the ful
 looked = "2026-12-26"
 context_after = "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action"
 latest = ["2303.17621", "2501.14516"]
+scores = [3, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Evaluate Wald entropy with the known third-order nonlocal form factors. A finite if messy test of quantum-corrected horizons."
 
 [[problem]]
 id = "Q0975"
@@ -1468,6 +1486,9 @@ state = "partly"
 state_note = "2004.13857 builds replica wormholes in the flat-space RST model only locally near the surface. 2603.09763 solves the replica deformation globally to first order near n=1 for its eternal black hole. Finite n and evaporating holes remain."
 looked = "2026-12-26"
 latest = ["2004.13857", "2603.09763", "2607.24883"]
+scores = [3, 3, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "Solve the replica equations numerically at finite n in flat-space dilaton gravity. Extends a central result, though most expect success."
 
 [[problem]]
 id = "Q0976"
@@ -1484,6 +1505,9 @@ state = "open"
 state_note = "2612.08194 and 2607.16216 explore holographic links between the two conditions, and 2401.07866 tests excited scalar fields. None proves why the limits agree for a general field profile."
 looked = "2026-12-26"
 latest = ["2612.08194", "2607.16216", "2401.07866"]
+scores = [4, 3, 4, 4, 4, 4, 4]
+scorers = 1
+score_note = "Solve static charged fields for new profiles and matter types, looking for limits that separate. Joins two major conjectures."
 
 [[problem]]
 id = "Q0977"
@@ -1500,6 +1524,9 @@ state = "partly"
 state_note = "2606.20314 finds the glow stops near the scrambling time in a nonlocal toy model inspired by string field theory, and 2604.04774 finds very long evaporation in a noncommutative model. Neither is a calculation in full string theory."
 looked = "2026-12-26"
 latest = ["2606.20314", "2604.04774"]
+scores = [3, 1, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Would change the information puzzle, but no full theory can yet compute late radiation from a collapsing hole."
 
 [[problem]]
 id = "Q1007"

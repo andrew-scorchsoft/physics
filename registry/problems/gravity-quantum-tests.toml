@@ -118,8 +118,8 @@ looked = "2026-12-26"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
 latest = ["2203.01332", "2301.10261"]
 scores = [5, 2, 4, 4, 3, 3.5, 4]
-scorers = 4
-score_note = "A classification would show whether gravity can stay classical. Known no-go theorems help, but full general relativity makes the proof hard."
+scorers = 5
+score_note = "A full classification would decide whether classical gravity is viable at all. Covariance and the everyday limit are hard to impose."
 
 [[problem]]
 id = "Q0286"
@@ -177,9 +177,9 @@ state_note = "2607.20107 solves graviton to sound conversion in a resonant bar, 
 looked = "2026-12-26"
 context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
 latest = ["2607.20107", "1903.04843"]
-scores = [2, 4, 3.5, 2, 3, 3, 3]
-scorers = 4
-score_note = "First calculation: put published phonon, magnon and photon conversion rates on one footing and add losses. Doable, though detection stays remote."
+scores = [2, 3.5, 3.5, 2, 2.5, 3, 3]
+scorers = 5
+score_note = "Rate estimates for phonons and magnons under matched conditions are doable. Mostly refines detector choice."
 
 [[problem]]
 id = "Q0292"
@@ -412,6 +412,9 @@ state = "open"
 state_note = "Searched for direct-action forms of general relativity. 2607.21649 reviews the Hoyle-Narlikar theory and 2607.08134 discusses the idea conceptually. Neither gives a full direct-action version of general relativity with waves, or a no-go."
 looked = "2026-12-26"
 latest = ["2607.21649", "2607.08134"]
+scores = [4, 3, 4, 2, 4, 3, 4]
+scorers = 1
+score_note = "Attempt a second-order symmetric-propagator action and test the absorber condition. A no-go or success changes how entanglement tests are read."
 
 [[problem]]
 id = "Q0936"
@@ -428,6 +431,9 @@ state = "partly"
 state_note = "2412.08402 proves a well-posed starting problem for a special class, and 2604.01047 studies linear instability. The conjecture of 2205.11671 for an ordinary quantum field without extra symmetry still has no proof that we found."
 looked = "2026-12-26"
 latest = ["2412.08402", "2604.01047", "2205.11671"]
+scores = [3, 3, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Test the conjecture for perturbations of flat space with one massive field, then a cosmology. Matters for semiclassical gravity's predictive power."
 
 [[problem]]
 id = "Q0937"
@@ -445,6 +451,9 @@ state_note = "2406.01498 gives a condition on a single surface meant to capture 
 looked = "2026-12-26"
 context_after = "The upcoming work shows that it is in principle possible to prescribe initial data for a Klein-Gordon field"
 latest = ["2406.01498", "2412.08402", "2205.11671"]
+scores = [3, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "Repeatedly named gap in semiclassical gravity, but needs hard analysis on changing spacetimes, not computation."
 
 [[problem]]
 id = "Q0938"
@@ -461,6 +470,9 @@ state = "open"
 state_note = "Searched order reduction and runaway solutions in semiclassical stars. 2607.11737 was the closest recent paper opened. No halfway reduction with second-order equations, or proof against one, was found."
 looked = "2026-12-26"
 latest = ["2607.11737"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Write the general partially reduced tensor and impose conservation and second order. Algebra fits well, but interest is specialised."
 
 [[problem]]
 id = "Q0939"
@@ -477,6 +489,9 @@ state = "partly"
 state_note = "2512.17789 renormalises stress-energy fluctuations and gives a criterion that some squeezed states fail. 2605.24103 proposes a test where the shortcut breaks. Neither proves a bound on the error against full quantum gravity."
 looked = "2026-12-26"
 latest = ["2512.17789", "2605.24103", "2509.02051"]
+scores = [3, 3, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "Compare average-sourced and fully quantum evolution in a linearised model for several states. The general error bound is harder."
 
 [[problem]]
 id = "Q0940"
@@ -494,6 +509,9 @@ state_note = "1912.07093 proposes a different uncertainty rule that avoids the m
 looked = "2026-12-26"
 context = "have been derived for point particles and not for centre of mass (COM) modes of multi-particle objects"
 latest = ["1912.07093", "1908.11164", "2510.00057"]
+scores = [3, 3, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Derive centre-of-mass scaling for one deformed many-particle theory. It decides what pendulum limits mean, though deformations differ."
 
 [[problem]]
 id = "Q0941"
@@ -510,6 +528,9 @@ state = "open"
 state_note = "No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only."
 looked = "2026-12-26"
 latest = ["2511.02683", "2401.14342", "2612.39828"]
+scores = [4, 3, 3, 4, 4, 3, 4]
+scorers = 1
+score_note = "Redo the two-mass phase with modified propagators from several theories. Likely differences are tiny, but a side-by-side table is wanted."
 
 [[problem]]
 id = "Q0942"
@@ -527,6 +548,9 @@ state_note = "2610.35253 proposes a phase witness that isolates the commutator o
 looked = "2026-12-26"
 context = "the conclusion is that the field must have at least two non-commuting observables"
 latest = ["2610.35253", "2606.03671"]
+scores = [3, 3, 2, 3, 2, 3, 3]
+scorers = 1
+score_note = "First step: commutators of gauge-invariant linearised fields between two masses. Useful, but several pairs could qualify."
 
 [[problem]]
 id = "Q0943"
@@ -543,6 +567,9 @@ state = "open"
 state_note = "No consistent covariant derivation or no-go proof found. 1910.06473 discusses failure of energy conservation in semiclassical schemes, and 2302.10235 gives a related set of semiclassical equations without a full covariant derivation."
 looked = "2026-12-26"
 latest = ["2302.10235", "1910.06473", "1902.02188"]
+scores = [3, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "Derive the guided equations in a symmetric model and check energy conservation. A no-go would close one route to classical gravity."
 
 [[problem]]
 id = "Q1018"
@@ -561,3 +588,6 @@ looked = "2026-12-26"
 context = "we might consider a straightforward electrostatic analogue of TD's equation"
 latest = ["2203.01982"]
 flag = "The general trade-off in 2203.01982 may make this a short calculation."
+scores = [3, 4, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "Apply the decoherence and diffusion trade-off to charge and compare with atomic data. Shows how special gravity must be."

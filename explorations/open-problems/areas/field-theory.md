@@ -7,7 +7,7 @@
 <a id="q0476"></a>
 ### Q0476 · Why does a space-based helium experiment disagree with exact theory?
 
-**72 out of 100 · rank 50 · Still open · Not started**
+**72 out of 100 · rank 54 · Still open · Not started**
 
 - **The question:** Superfluid helium was measured in orbit to find how its heat capacity spikes at the transition. Simulations and rigorous bounds agree with each other and disagree with the result by many error bars. Was the data analysis at fault, or is something physical missing?
 - **In the authors' words:** "decisively rules out the experimental measurement" ... "It would be interesting to perform a new statistical analysis of the experimental data to understand if the experimental error was perhaps underestimated" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), Application to the O(2) model: the  controversy resolved.
@@ -19,7 +19,7 @@
 <a id="q0491"></a>
 ### Q0491 · Is there only one theory with the most supersymmetry in four dimensions?
 
-**69 out of 100 · rank 95 · Still open · Not started**
+**69 out of 100 · rank 106 · Still open · Not started**
 
 - **The question:** The best-understood gluon theory has the largest amount of supersymmetry possible without gravity. Every known theory with that much symmetry is a version of it. Can it be proved that no others exist, including ones without a usual formula?
 - **In the authors' words:** "SYM is believed to be, even if it is not yet proved, the unique theory with the maximal possible amount of supersymmetry in four dimensions" [2107.10097](https://arxiv.org/abs/2107.10097) (2021), Operators and~Spectrum.
@@ -30,7 +30,7 @@
 <a id="q0515"></a>
 ### Q0515 · Is the standard formula for the decay of empty space complete?
 
-**66 out of 100 · rank 163 · Still open · Not started**
+**66 out of 100 · rank 181 · Still open · Not started**
 
 - **The question:** The rate at which an unstable vacuum decays is found from one special solution called the bounce. In a chain of weakly linked quantum systems this gives a wrong answer unless solutions with complex-valued time are added. Do they also matter in the smooth limit used for our universe?
 - **In the authors' words:** "This example shows that the bounce alone need not determine the decay rate" ... "whether additional contributions arise there is an open question" [2612.17589](https://arxiv.org/abs/2612.17589) (2026), Conclusion.
@@ -42,7 +42,7 @@
 <a id="q0907"></a>
 ### Q0907 · Can five-dimensional quantum theories stay self-similar without supersymmetry?
 
-**66 out of 100 · rank 184 · Still open · Not started**
+**66 out of 100 · rank 207 · Still open · Not started**
 
 - **The question:** In five dimensions, forces like those of the Standard Model normally stop making sense at high energy. With supersymmetry, special theories exist that look the same at every scale and avoid the problem. Are there any without supersymmetry?
 - **In the authors' words:** "A still open question is whether non-supersymmetric ones exist." ... "Investigations in this direction have been done mostly using the" [2109.02662](https://arxiv.org/abs/2109.02662) (2021), Introduction and summary of results.
@@ -55,7 +55,7 @@
 <a id="q0546"></a>
 ### Q0546 · Does relabelling the fields change the physics when spacetime is curved?
 
-**64 out of 100 · rank 227 · Partly solved · Not started**
+**64 out of 100 · rank 253 · Partly solved · Not started**
 
 - **The question:** In flat space it is proved that rewriting a theory in new variables leaves every collision result unchanged. Theories of modified gravity rely on the same trick in curved space, where even the idea of a collision is harder to define. Does the result still hold?
 - **In the authors' words:** "both frames should be equivalent at least where the field re-definition is well defined" ... "there is no proof that field re-definitions leave the S-matrix invariant in curved spacetimes" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Small-scale Effects in f() Theories.
@@ -67,7 +67,7 @@
 <a id="q0473"></a>
 ### Q0473 · How many kinds of electron keep two-dimensional light the same at every scale?
 
-**64 out of 100 · rank 241 · Partly solved · Not started**
+**64 out of 100 · rank 275 · Partly solved · Not started**
 
 - **The question:** In two space dimensions, light coupled to many kinds of massless electron looks the same at every scale. With few kinds, the electrons may gain mass instead. What is the smallest number that keeps the scale-free state?
 - **In the authors' words:** "it is believed that the theories will flow to an IR CFT at large" ... "Determining the precise extent of the conformal window of these theories" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), Bootstrapping critical gauge theories.
@@ -81,7 +81,7 @@
 <a id="q0431"></a>
 ### Q0431 · What limits does causality set on metals and superconductors?
 
-**63 out of 100 · rank 253 · Still open · Not started**
+**63 out of 100 · rank 290 · Still open · Not started**
 
 - **The question:** Because no signal can outrun light, the electric and magnetic response of insulating materials must obey strict inequalities. Metals and superconductors have extra slow motions that break the argument. What inequalities replace them?
 - **In the authors' words:** "In this paper, we restrict ourselves to cases in which there is no singularity at the origin" ... "where at low energies there is no other dynamical degree of freedom than photons and leave other" [2405.09614](https://arxiv.org/abs/2405.09614) (2024), Bounds on the low-energy behavior.
@@ -93,7 +93,7 @@
 <a id="q0417"></a>
 ### Q0417 · Is there a physical theory with the exotic Haagerup symmetry?
 
-**63 out of 100 · rank 259 · Partly solved · Not started**
+**63 out of 100 · rank 296 · Partly solved · Not started**
 
 - **The question:** The Haagerup symmetry is a strange pattern from pure mathematics that comes from no ordinary group. Computer studies of particle chains hint at a critical system that has it. What is that system, and what are its exact properties?
 - **In the authors' words:** "CFTs with Haagerup fusion category may arise from the continuum limit of lattice models" ... "the detailed properties of these CFTs remain unknown" [2408.13132](https://arxiv.org/abs/2408.13132) (2024), Conclusion and future directions.
@@ -106,7 +106,7 @@
 <a id="q0498"></a>
 ### Q0498 · What comes out when an electron hits a magnetic monopole that can change state?
 
-**62 out of 100 · rank 269 · Partly solved · Not started**
+**62 out of 100 · rank 306 · Partly solved · Not started**
 
 - **The question:** Massless electrons scattering off a magnetic monopole seem to come out as strange fractional states, which new symmetry ideas explain. This assumes that the monopole is infinitely heavy and has no low-energy inner states. What happens for a more realistic one?
 - **In the authors' words:** "the monopole is infinitely heavy and has an internal gap" ... "It would be interesting to reconsider the problem when this is not true, for instance, if there are normalizable zero modes" [2306.07318](https://arxiv.org/abs/2306.07318) (2023), Additional Open Questions.
@@ -119,7 +119,7 @@
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
 
-**62 out of 100 · rank 272 · Partly solved · Not started**
+**62 out of 100 · rank 311 · Partly solved · Not started**
 
 - **The question:** Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?
 - **In the authors' words:** "We certainly have not proven that no such choice could work" ... "Hilbert spaces with the desired properties for scattering theory" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
@@ -128,22 +128,21 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. A real gap in quantum gravity scattering, but it's a hard functional-analysis theorem over all measures.
 - **Later papers opened:** [2402.00102](https://arxiv.org/abs/2402.00102), [2612.31500](https://arxiv.org/abs/2612.31500), [2402.18637](https://arxiv.org/abs/2402.18637)
 
-<a id="q0060"></a>
-### Q0060 · What is the right way to compute interactions on discrete spacetime?
+<a id="q0412"></a>
+### Q0412 · Can interacting photons have a still larger hidden symmetry?
 
-**62 out of 100 · rank 285 · Still open · Not started**
+**62 out of 100 · rank 324 · Still open · Not started**
 
-- **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
-- **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
-- **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
-- **Is it still open?** 2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3.5. First calculation: evaluate both series on sprinkled causal sets and compare with the known continuum result. Finite, but inside one approach.
-- **Later papers opened:** [2611.38386](https://arxiv.org/abs/2611.38386)
+- **The question:** Each step up in a family of hidden symmetries forces more special interactions among photon-like fields. The first step has been worked out, and no interacting theory is known for the later ones. Do any exist?
+- **In the authors' words:** "It would be interesting to extend our algebraic analysis beyond level one of the vector tree" ... "there are no known interacting theories of gauge fields with such symmetries" [2611.38141](https://arxiv.org/abs/2611.38141) (2026), Conclusions and Future Directionssec:Conclusions.
+- **What would settle it:** An explicit interacting theory with a higher symmetry of this family, or a proof that the algebra allows only free photons.
+- **Is it still open?** The source is from November 2026 with no citing papers yet. We searched for interacting theories with higher symmetry in this family and found none. Looked on 2026-12-26.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4.5, worth it even if we fall short 3. Extend the published algebra analysis one level and solve closure conditions. Pure algebra, but narrow interest.
 
 <a id="q0469"></a>
 ### Q0469 · Is one kind of wound-up gluon loop always lighter than its partner?
 
-**62 out of 100 · rank 293 · Still open · Not started · Others may be racing for it**
+**62 out of 100 · rank 332 · Still open · Not started · Others may be racing for it**
 
 - **The question:** In a small twisted box, loops of gluon field wrapped around the box come in two types whose masses split at the first quantum correction. The split is proved positive for seven grid sizes up to 16. Is it positive for every size?
 - **In the authors' words:** "over the evaluated sizes and the last two are close to" ... "Motivated by this numerical pattern, we conjecture that" [2612.00849](https://arxiv.org/abs/2612.00849) (2026), Polarization splitting and physical observables.
@@ -155,7 +154,7 @@
 <a id="q0478"></a>
 ### Q0478 · Can consistency rules be applied to lines of force as well as points?
 
-**61 out of 100 · rank 309 · Partly solved · Not started**
+**61 out of 100 · rank 348 · Partly solved · Not started**
 
 - **The question:** A powerful method finds the properties of scale-free theories from consistency of point-like measurements. In theories with a force like electromagnetism, the natural objects are lines or loops of force. What are the equivalent consistency rules for loops?
 - **In the authors' words:** "consider correlators involving open or closed Wilson lines, although formulating a conformal bootstrap program for these observables is a wide open problem" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), Bootstrapping the flavor currents.
@@ -165,21 +164,10 @@
 - **Later papers opened:** [2609.04041](https://arxiv.org/abs/2609.04041)
 - **Note from the check:** 2609.04041 is a recent preprint.
 
-<a id="q0412"></a>
-### Q0412 · Can interacting photons have a still larger hidden symmetry?
-
-**61 out of 100 · rank 318 · Still open · Not started**
-
-- **The question:** Each step up in a family of hidden symmetries forces more special interactions among photon-like fields. The first step has been worked out, and no interacting theory is known for the later ones. Do any exist?
-- **In the authors' words:** "It would be interesting to extend our algebraic analysis beyond level one of the vector tree" ... "there are no known interacting theories of gauge fields with such symmetries" [2611.38141](https://arxiv.org/abs/2611.38141) (2026), Conclusions and Future Directionssec:Conclusions.
-- **What would settle it:** An explicit interacting theory with a higher symmetry of this family, or a proof that the algebra allows only free photons.
-- **Is it still open?** The source is from November 2026 with no citing papers yet. We searched for interacting theories with higher symmetry in this family and found none. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 3. First calculation: impose the level-two algebra on photon amplitudes and solve order by order. Clean, but the source is new and uncited.
-
 <a id="q0316"></a>
 ### Q0316 · How do magnetic monopoles affect axions once electrons are included?
 
-**61 out of 100 · rank 319 · Partly solved · Not started**
+**61 out of 100 · rank 359 · Partly solved · Not started**
 
 - **The question:** Short-lived quantum monopoles, particles with a single magnetic pole, can give an axion some energy and mass. If charged particles such as electrons had no mass, that effect should vanish completely. How does the calculation produce this, and how large is the effect for charged particles with real masses?
 - **In the authors' words:** "It still remains to be shown how to incorporate the fermions in the computation of dyonic loops, which could reproduce this special limit" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axion potential from virtual magnetic-monopole loops.
@@ -191,7 +179,7 @@
 <a id="q0475"></a>
 ### Q0475 · What is the mystery theory found by a search for cubic magnets?
 
-**61 out of 100 · rank 332 · Still open · Not started**
+**61 out of 100 · rank 373 · Still open · Not started**
 
 - **The question:** A numerical search for scale-free theories with the symmetry of a cube shows a sharp corner that does not match the known cubic magnet. It has been named the 'Platonic' theory. Does it exist, and what fields is it made of?
 - **In the authors' words:** "the Platonic CFT might have a larger symmetry and its Lagrangian description may involve more than five scalar fields" ... "It would be interesting to clarify this issue" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), Multiscalar CFTs.
@@ -203,7 +191,7 @@
 <a id="q0153"></a>
 ### Q0153 · Is the strong nuclear force secretly a theory of strings?
 
-**60 out of 100 · rank 354 · Still open · Not started**
+**60 out of 100 · rank 396 · Still open · Not started**
 
 - **The question:** The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?
 - **In the authors' words:** "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics" [2612.17330](https://arxiv.org/abs/2612.17330) (2026), Introduction.
@@ -212,10 +200,22 @@
 - **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3. Decades-old grand goal with no candidate theory to calculate from.
 - **Later papers opened:** [2506.21663](https://arxiv.org/abs/2506.21663), [2512.00861](https://arxiv.org/abs/2512.00861)
 
+<a id="q0060"></a>
+### Q0060 · What is the right way to compute interactions on discrete spacetime?
+
+**60 out of 100 · rank 419 · Still open · Not started**
+
+- **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
+- **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
+- **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
+- **Is it still open?** 2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. Compute both formulas on two-dimensional sprinklings at one order and compare with the continuum. Small, clear and little asked for.
+- **Later papers opened:** [2611.38386](https://arxiv.org/abs/2611.38386)
+
 <a id="q0283"></a>
 ### Q0283 · Which measures of entanglement can only shrink as you zoom out?
 
-**60 out of 100 · rank 389 · Still open · Not started**
+**60 out of 100 · rank 440 · Still open · Not started**
 
 - **The question:** Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?
 - **In the authors' words:** "the resulting constraint on the parameter space is essentially the same in any odd dimension" ... "this entropy coefficient is not known to obey irreversibility theorems, except for" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Higher dimensions.
@@ -227,7 +227,7 @@
 <a id="q0494"></a>
 ### Q0494 · What are the rules for combining energy detectors in collisions?
 
-**60 out of 100 · rank 394 · Still open · Not started**
+**60 out of 100 · rank 445 · Still open · Not started**
 
 - **The question:** The energy flowing into a distant detector is described by an operator stretched along a light ray. When two detectors are brought close, their product should be replaceable by a sum of single ones. Which operators appear, and does the order of combining matter?
 - **In the authors' words:** "Developing a better understanding of the space of light-ray operators and associativity of the light-ray OPE is an important open problem" [2202.11012](https://arxiv.org/abs/2202.11012) (2022), Energy conditions, light-ray operators, and event shapes.
@@ -239,7 +239,7 @@
 <a id="q0037"></a>
 ### Q0037 · What are the odds of each result when measuring a quantum field's energy?
 
-**59 out of 100 · rank 424 · Partly solved · Not started**
+**59 out of 100 · rank 478 · Partly solved · Not started**
 
 - **The question:** For simple measurements of a free quantum field, knowing all the averages fixes the probability of each result. For quantities such as energy density the averages grow too fast for the usual theorem to apply. How are the probabilities then determined?
 - **In the authors' words:** "Determining the probability distribution for general, nonlinear observables remains an open problem" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Algebraic scattering theory.
@@ -252,7 +252,7 @@
 <a id="q0344"></a>
 ### Q0344 · Can every measurable quantity be written using only label-free combinations?
 
-**59 out of 100 · rank 426 · Still open · Not started**
+**59 out of 100 · rank 480 · Still open · Not started**
 
 - **The question:** Particle theories contain arbitrary choices of labels that no experiment can see. Certain combinations of their numbers, called basis invariants, do not depend on those choices. Is there a general recipe that writes any measurable rate in terms of them alone?
 - **In the authors' words:** "presently it is unclear how basis invariants can, in general, be related to all possible physical observables of a theory" [2308.00019](https://arxiv.org/abs/2308.00019) (2023), Discussion and Comments.
@@ -264,7 +264,7 @@
 <a id="q0466"></a>
 ### Q0466 · Why do two opposite kinds of wall give equal and opposite quantum shifts?
 
-**59 out of 100 · rank 434 · Still open · Not started**
+**59 out of 100 · rank 489 · Still open · Not started**
 
 - **The question:** For a gluon theory in a curved box with electric-type or magnetic-type walls, the first quantum shift of a key wall operator has the same size and opposite sign. Is this an accident of the first step or a sign of a hidden relation?
 - **In the authors' words:** "Interestingly enough, the leading corrections and are equal and opposite" ... "We do not know if this is a mere coincidence of the leading contribution or if there is some mechanism explaining this relation" [2407.06268](https://arxiv.org/abs/2407.06268) (2024), Application to YM.
@@ -276,7 +276,7 @@
 <a id="q0462"></a>
 ### Q0462 · Can a solvable model of quark trapping include realistic quarks?
 
-**58 out of 100 · rank 465 · Still open · Not started**
+**58 out of 100 · rank 523 · Still open · Not started**
 
 - **The question:** A clever twist makes quark trapping solvable by hand when the number of quark types is a multiple of the number of colours and all have equal mass. The real world has three colours and very unequal quarks. Can the method be extended?
 - **In the authors' words:** "At the moment, it is not known how to generalize this to" ... "is part of a general framework called" [2111.10423](https://arxiv.org/abs/2111.10423) (2021), QCD(F) and ``colour-flavour-center'' symmetry..
@@ -288,7 +288,7 @@
 <a id="q0482"></a>
 ### Q0482 · Do new critical states exist that approximation methods cannot see?
 
-**58 out of 100 · rank 466 · Still open · Not started**
+**58 out of 100 · rank 524 · Still open · Not started**
 
 - **The question:** One approximate method predicts extra scale-free states of magnets with many spin directions, just below three dimensions. They do not show up in the standard step-by-step expansion. Are they real?
 - **In the authors' words:** "one reaches another new non-perturbative fixed-point" ... "It would be very interesting to study these putative non-perturbative CFTs with the bootstrap" [2501.18711](https://arxiv.org/abs/2501.18711) (2025), Tricritical O(n).
@@ -300,7 +300,7 @@
 <a id="q0844"></a>
 ### Q0844 · How do you calculate collisions that make magnetic monopoles?
 
-**58 out of 100 · rank 481 · Partly solved · Not started**
+**58 out of 100 · rank 539 · Partly solved · Not started**
 
 - **The question:** Many unified theories predict monopoles, particles with a single magnetic pole. Their force is so strong that the usual step-by-step method of particle physics fails, so searches rely on rough guesses for how often colliders would make them. Is there a consistent way to calculate this?
 - **In the authors' words:** "It has not yet proved possible to develop generally consistent schemes for calculating processes involving real or virtual magnetically charged particles." [hep-ex/0602040](https://arxiv.org/abs/hep-ex/0602040) (2006), Eikonal approximation.
@@ -313,7 +313,7 @@
 <a id="q0904"></a>
 ### Q0904 · What rules govern the soft particles left by broken supersymmetry on a grid?
 
-**58 out of 100 · rank 489 · Still open · Not started**
+**58 out of 100 · rank 548 · Still open · Not started**
 
 - **The question:** When supersymmetry breaks, it must leave behind a matter particle that costs almost no energy to excite. Grid models of electrons with exact supersymmetry show such particles, but their energies are only known roughly, model by model. Is there one general theory that predicts how their energy depends on momentum?
 - **In the authors' words:** "It would be a very interesting open problem to pursue this direction and construct a systematic theory for low-energy" [2308.03346](https://arxiv.org/abs/2308.03346) (2023), Dispersion of NG fermions.
@@ -325,7 +325,7 @@
 <a id="q0044"></a>
 ### Q0044 · In four dimensions, does scale symmetry always bring conformal symmetry?
 
-**57 out of 100 · rank 498 · Partly solved · Not started**
+**57 out of 100 · rank 558 · Partly solved · Not started**
 
 - **The question:** A theory that looks the same at every zoom level often has a larger symmetry, called conformal symmetry, which preserves angles. In two dimensions this is proved under standard conditions. Is it always true in four dimensions for theories with sensible probabilities, even when interactions are strong?
 - **In the authors' words:** "it has not been established nonperturbatively that scale invariance implies conformal invariance in a unitary theory" [2612.09887](https://arxiv.org/abs/2612.09887) (2026), Spectral representation and the main theorem.
@@ -338,7 +338,7 @@
 <a id="q0501"></a>
 ### Q0501 · How do quantum effects spoil symmetries that cannot be undone?
 
-**57 out of 100 · rank 500 · Partly solved · Not started**
+**57 out of 100 · rank 560 · Partly solved · Not started**
 
 - **The question:** Ordinary symmetries can suffer 'anomalies', and each one is fully described by a simple theory in one higher dimension. Newer symmetries that cannot be undone also have anomalies, but the matching description is missing. What replaces it?
 - **In the authors' words:** "because the notion of background fields for non-invertible symmetries is still poorly understood, a systematic understanding of this AnomTFT is lacking" [2301.07112](https://arxiv.org/abs/2301.07112) (2023), Anomalies of non-invertible symmetries.
@@ -348,10 +348,33 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 1, clear finish line 2, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. Many groups want it, but a general mathematical definition is a long programme.
 - **Later papers opened:** [2308.11706](https://arxiv.org/abs/2308.11706), [2612.39100](https://arxiv.org/abs/2612.39100)
 
+<a id="q1003"></a>
+### Q1003 · Must every adjustable four-dimensional theory have a strong-weak mirror symmetry?
+
+**57 out of 100 · rank 575 · Still open · Not started**
+
+- **The question:** Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?
+- **In the authors' words:** "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action" [2201.05093](https://arxiv.org/abs/2201.05093) (2022), Non-perturbative corrections to the variance.
+- **What would settle it:** A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry.
+- **Is it still open?** Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. Interesting structural question within supersymmetric theories. A counterexample search has no obvious finite scope.
+
+<a id="q0950"></a>
+### Q0950 · Is the simplest theory of fermions extreme in a wider sense?
+
+**57 out of 100 · rank 584 · Still open · Not started**
+
+- **The question:** In one-dimensional quantum theories, consistency rules limit the gap to the first new state, and non-interacting fermions hold the record. The authors guess this still holds when the two ways of splitting a collision may contain different states. Is that right?
+- **In the authors' words:** "We conjecture that the s-channel gap in this more general problem is still maximized by the fermionic mean field theory" [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Functionals for a generalized crossing equation.
+- **What would settle it:** A proof using an explicit extremal functional, or a numerical search that finds a larger gap.
+- **Is it still open?** Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found. Looked on 2026-12-26.
+- **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2. Run a one-dimensional numerical bootstrap with unequal channels and look for larger gaps. Clean but purely internal to the subject.
+- **Later papers opened:** [2307.01257](https://arxiv.org/abs/2307.01257)
+
 <a id="q0332"></a>
 ### Q0332 · Can confinement in extra dimensions trap light on a surface we live on?
 
-**56 out of 100 · rank 531 · Partly solved · Not started**
+**56 out of 100 · rank 595 · Partly solved · Not started**
 
 - **The question:** Gravity may look weak because it spreads into extra dimensions while light and matter stay on a surface. One way to trap light is for the space outside to confine, as the strong force confines quarks. Does that kind of confinement happen in five or six dimensions, and does it leave ordinary light on the surface?
 - **In the authors' words:** "we do not know how confinement works in a higher dimensional theory" ... "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap" [hep-ph/9803315](https://arxiv.org/abs/hep-ph/9803315) (1998), Localization of Gauge Fields.
@@ -363,7 +386,7 @@
 <a id="q0500"></a>
 ### Q0500 · Does every symmetry of a quantum theory have a conserved current?
 
-**56 out of 100 · rank 532 · Still open · Not started**
+**56 out of 100 · rank 596 · Still open · Not started**
 
 - **The question:** Noether's theorem says that each continuous symmetry gives something conserved that flows from place to place. In quantum theory this can fail, for example when lines of force also carry the symmetry's charge. What are the exact conditions for it to hold?
 - **In the authors' words:** "It is a long-standing question to determine to what extent, or under what conditions, this theorem holds in Quantum Field Theory" [2205.03412](https://arxiv.org/abs/2205.03412) (2022), Introduction.
@@ -377,7 +400,7 @@
 <a id="q0792"></a>
 ### Q0792 · Can a measure of spreading tell chaotic quantum fields from orderly ones?
 
-**56 out of 100 · rank 547 · Partly solved · Not started**
+**56 out of 100 · rank 614 · Partly solved · Not started**
 
 - **The question:** Krylov complexity tracks how far a simple operation spreads through a quantum system as time passes. In small systems it helps to separate chaotic from exactly solvable behaviour, but in quantum field theory the usual signal can look the same for both. Is there a finer version that works?
 - **In the authors' words:** "Whether and how precisely Krylov complexity distinguishes chaotic from integrable QFTs remains an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Epilogue.
@@ -386,10 +409,22 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 2, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. First calculation: compare Lanczos coefficients in truncated chaotic and solvable two-dimensional field theories. The measure remains loosely defined.
 - **Later papers opened:** [2609.02228](https://arxiv.org/abs/2609.02228), [2603.19359](https://arxiv.org/abs/2603.19359), [2503.10753](https://arxiv.org/abs/2503.10753)
 
+<a id="q0483"></a>
+### Q0483 · Which exactly solved flat systems have higher-dimensional relatives?
+
+**56 out of 100 · rank 615 · Partly solved · Not started**
+
+- **The question:** Hundreds of critical systems are solved exactly on a flat sheet. Some, like the Ising magnet, are members of a family that continues into higher dimensions. Which of the others are, and which exist only in two?
+- **In the authors' words:** "A collection of perturbative fixed-points of this class, based on discrete subgroups of" ... "is increased, and likewise which two-dimensional CFTs belong to families of CFTs extending above" [2501.18711](https://arxiv.org/abs/2501.18711) (2025), Multicritical models.
+- **What would settle it:** A criterion or a set of matched calculations near three dimensions that assigns or denies each solved system a family.
+- **Is it still open?** 2410.11714, 2510.19085 and 2611.39085 give field descriptions for several more families of flat systems. 2603.27031 finds the pattern fails for some. We found no general criterion. Looked on 2026-12-26.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 2.5, clear finish line 2, do physicists want it? 3.5, how sure are we that it's open? 3, suits ai agents 3.5, worth it even if we fall short 4. Work through the solved list with symmetry and epsilon expansions. Cataloguing helps, but a general criterion is unclear.
+- **Later papers opened:** [2410.11714](https://arxiv.org/abs/2410.11714), [2510.19085](https://arxiv.org/abs/2510.19085), [2611.39085](https://arxiv.org/abs/2611.39085), [2609.10972](https://arxiv.org/abs/2609.10972), [2603.27031](https://arxiv.org/abs/2603.27031)
+
 <a id="q0454"></a>
 ### Q0454 · When do pairs of quantum tunnelling events cancel out exactly?
 
-**55 out of 100 · rank 584 · Still open · Not started**
+**55 out of 100 · rank 656 · Still open · Not started**
 
 - **The question:** Tunnelling events can bind into pairs that explain how quarks are trapped in simplified theories. In several supersymmetric examples a pattern decides if the pair counts or vanishes, depending only on how many special zero-energy modes each has. Is the pattern a general law?
 - **In the authors' words:** "we conjecture that whenever the constituents of a molecule are complementary BPS objects, which preserve complementary halves of the supersymmetry" [2612.23800](https://arxiv.org/abs/2612.23800) (2026), Conclusions.
@@ -401,7 +436,7 @@
 <a id="q0099"></a>
 ### Q0099 · How entangled is a quantum theory once its smallest scales are deformed?
 
-**55 out of 100 · rank 589 · Partly solved · Not started**
+**55 out of 100 · rank 661 · Partly solved · Not started**
 
 - **The question:** The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?
 - **In the authors' words:** "there is still an open question to calculate the correlation function and entanglement entropy in" [2301.04435](https://arxiv.org/abs/2301.04435) (2023), Introduction.
@@ -413,7 +448,7 @@
 <a id="q0518"></a>
 ### Q0518 · Is a particle's mass hidden in a series that seems to miss it?
 
-**55 out of 100 · rank 593 · Partly solved · Not started**
+**55 out of 100 · rank 666 · Partly solved · Not started**
 
 - **The question:** In some theories, massless ingredients produce a massive particle, an effect invisible in the usual step-by-step series. An idea called resurgence says that the way the series diverges encodes the missing mass. Is this true for a simple two-dimensional cousin of the strong force?
 - **In the authors' words:** "We conjecture that the mass gap is a resurgent function, at least in the small" [1210.2423](https://arxiv.org/abs/1210.2423) (2012), Conclusion: Towards a non-perturbative continuum  definition of QFT.
@@ -425,7 +460,7 @@
 <a id="q0340"></a>
 ### Q0340 · Does anything measurable depend on the strong force's overall twists?
 
-**54 out of 100 · rank 614 · Unclear · Not started**
+**54 out of 100 · rank 687 · Unclear · Not started**
 
 - **The question:** The puzzle of the strong force's hidden angle rests on sorting its fields by how many times they wind around space as a whole. Some physicists argue that local fluctuations explain all the data, so the sorting may be an extra assumption. Is there any quantity that truly needs it?
 - **In the authors' words:** "It would be particularly valuable to identify an observable, if one exists, whose description genuinely requires the global topological classification" [2601.07165](https://arxiv.org/abs/2601.07165) (2026), Open questions and outlook.
@@ -437,7 +472,7 @@
 <a id="q0463"></a>
 ### Q0463 · What traps quarks when single magnetic tunnelling events cancel out?
 
-**54 out of 100 · rank 622 · Still open · Not started**
+**54 out of 100 · rank 696 · Still open · Not started**
 
 - **The question:** In a solvable gluon theory, quarks are trapped by a gas of magnetic tunnelling events. At one special value of a hidden angle these cancel, and doubly charged composites must take over. What exactly are they, and how strong is their effect?
 - **In the authors' words:** "The nature of these objects is very interesting and is not understood in complete detail" [2111.10423](https://arxiv.org/abs/2111.10423) (2021), =: spontaneous breaking of parity..
@@ -446,22 +481,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 2. First calculation: quasi-zero-mode integral for doubly charged pairs at the special angle, checked against lattice values.
 - **Later papers opened:** [1212.1238](https://arxiv.org/abs/1212.1238)
 
-<a id="q0483"></a>
-### Q0483 · Which exactly solved flat systems have higher-dimensional relatives?
-
-**54 out of 100 · rank 627 · Partly solved · Not started**
-
-- **The question:** Hundreds of critical systems are solved exactly on a flat sheet. Some, like the Ising magnet, are members of a family that continues into higher dimensions. Which of the others are, and which exist only in two?
-- **In the authors' words:** "A collection of perturbative fixed-points of this class, based on discrete subgroups of" ... "is increased, and likewise which two-dimensional CFTs belong to families of CFTs extending above" [2501.18711](https://arxiv.org/abs/2501.18711) (2025), Multicritical models.
-- **What would settle it:** A criterion or a set of matched calculations near three dimensions that assigns or denies each solved system a family.
-- **Is it still open?** 2410.11714, 2510.19085 and 2611.39085 give field descriptions for several more families of flat systems. 2603.27031 finds the pattern fails for some. We found no general criterion. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 2.5, clear finish line 2, do physicists want it? 3.5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: match candidate field descriptions for a few more minimal models. No agreed criterion, so progress comes case by case.
-- **Later papers opened:** [2410.11714](https://arxiv.org/abs/2410.11714), [2510.19085](https://arxiv.org/abs/2510.19085), [2611.39085](https://arxiv.org/abs/2611.39085), [2609.10972](https://arxiv.org/abs/2609.10972), [2603.27031](https://arxiv.org/abs/2603.27031)
-
 <a id="q0464"></a>
 ### Q0464 · Can pure consistency rules show how gluons become trapped?
 
-**54 out of 100 · rank 631 · Partly solved · Not started**
+**54 out of 100 · rank 705 · Partly solved · Not started**
 
 - **The question:** Putting a gluon theory in a curved box called anti-de Sitter space turns quark trapping into a question about the theory on the box walls. As the box grows, one type of wall must stop being possible, and there are a few ways this can happen. Can consistency rules pick one?
 - **In the authors' words:** "it would be extremely interesting to see if the conformal bootstrap might be used to rigorously assess which scenarios are consistent" ... "Recent progress in the study of four-point functions of non-abelian conserved currents in 3d make this direction feasible in the near future" [2407.06268](https://arxiv.org/abs/2407.06268) (2024), Conclusion.
@@ -474,7 +497,7 @@
 <a id="q0465"></a>
 ### Q0465 · What does it mean for quarks to be 'trapped' in a curved box?
 
-**54 out of 100 · rank 632 · Still open · Not started**
+**54 out of 100 · rank 706 · Still open · Not started**
 
 - **The question:** In flat space, trapped quarks feel a force that never fades with distance. In a curved box all distances behave differently and that test fails. A new test says that trapping starts when one kind of wall can no longer exist: is it the same thing as the modern symmetry test?
 - **In the authors' words:** "the one conjectured in our paper is one of these: confinement in AdS is characterized by the absence of the" ... "It would be important to understand how this definition is related to the usual one in terms of one-form symmetries" [2407.06268](https://arxiv.org/abs/2407.06268) (2024), Conclusion.
@@ -486,7 +509,7 @@
 <a id="q0487"></a>
 ### Q0487 · Why do real critical systems sit at the very edge of what is allowed?
 
-**54 out of 100 · rank 633 · Still open · Not started**
+**54 out of 100 · rank 707 · Still open · Not started**
 
 - **The question:** Consistency rules allow a region of possible scale-free theories. The magnet model in three dimensions sits right at a corner of that region, as if nature were optimising something. Which theories do this, and why?
 - **In the authors' words:** "which CFTs are described by spectra which are extremal with respect to some extremization condition" ... "empirically this seems to be the case for a variety of interesting CFTs including the 3d Ising and" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Spectrum extraction.
@@ -499,7 +522,7 @@
 <a id="q0794"></a>
 ### Q0794 · How hard is it to build a general state of an interacting quantum field?
 
-**54 out of 100 · rank 638 · Still open · Not started**
+**54 out of 100 · rank 712 · Still open · Not started**
 
 - **The question:** Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?
 - **In the authors' words:** "live within the same conformal family; the extension to a larger family of CFT states is still an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Circuits in the conformal group in d 2 sec.cft.
@@ -511,7 +534,7 @@
 <a id="q0459"></a>
 ### Q0459 · How do you count each gluon configuration exactly once?
 
-**54 out of 100 · rank 644 · Still open · Not started**
+**54 out of 100 · rank 719 · Still open · Not started**
 
 - **The question:** Calculations with gluons must pick one description from many equivalent ones. The usual rule accidentally keeps several copies of the same configuration, which matters most at low energy, where quarks are trapped. Is there a practical rule that keeps exactly one?
 - **In the authors' words:** "relates to the Gribov copy problem which remains an open problem to date" [2404.06118](https://arxiv.org/abs/2404.06118) (2024), Lattice Results.
@@ -523,7 +546,7 @@
 <a id="q0489"></a>
 ### Q0489 · What causes sudden jumps in the limits on critical electron systems?
 
-**53 out of 100 · rank 671 · Partly solved · Not started**
+**53 out of 100 · rank 747 · Partly solved · Not started**
 
 - **The question:** Numerical limits on scale-free theories with electron-like particles jump abruptly in places with no known theory nearby. Do unknown theories sit at the jumps, or is it a mathematical effect in which many operators rearrange at once?
 - **In the authors' words:** "reaches marginality and at smaller values of" ... "Understanding the mechanism behind these jumps is an important open problem" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Gross-Neveu-Yukawa models.
@@ -536,7 +559,7 @@
 <a id="q0496"></a>
 ### Q0496 · Which quantum theories cannot be given an edge?
 
-**52 out of 100 · rank 691 · Partly solved · Not started**
+**52 out of 100 · rank 768 · Partly solved · Not started**
 
 - **The question:** Some quantum theories refuse to end at a wall, because certain hidden mismatches called anomalies have nowhere to go. No anomaly means that one known obstruction is gone, but a wall may still be impossible. What is the exact condition?
 - **In the authors' words:** "It is an open problem to determine when a quantum field theory can be placed on a manifold with a boundary" [2306.07318](https://arxiv.org/abs/2306.07318) (2023), text.
@@ -548,7 +571,7 @@
 <a id="q0484"></a>
 ### Q0484 · How exactly do real magnets with cubic crystals behave at their critical point?
 
-**52 out of 100 · rank 695 · Partly solved · Not started**
+**52 out of 100 · rank 774 · Partly solved · Not started**
 
 - **The question:** Most magnets sit on a cubic crystal, which nudges them towards a cubic type of critical behaviour. It is almost identical to the perfectly symmetric type, and precise numbers for it are missing. Can consistency rules pin it down?
 - **In the authors' words:** "It would be desirable to isolate the cubic theory in an island for high-precision study with the numerical conformal bootstrap" [2507.05338](https://arxiv.org/abs/2507.05338) (2025), Introduction.
@@ -561,7 +584,7 @@
 <a id="q0471"></a>
 ### Q0471 · How do massless quarks gain mass as a curled-up dimension grows?
 
-**52 out of 100 · rank 710 · Still open · Not started**
+**52 out of 100 · rank 789 · Still open · Not started**
 
 - **The question:** In a gluon theory with special quarks, a small curled-up dimension leaves the quarks massless and a large one gives them mass. The switch happens at zero temperature and without freeing the quarks. Is it sudden or gradual?
 - **In the authors' words:** "quantum phase transition at absolute zero temperature, induced solely due to quantum fluctuations" ... "We do not know the order of the phase transition" [0709.3269](https://arxiv.org/abs/0709.3269) (2007), Chiral symmetry realizations.
@@ -573,7 +596,7 @@
 <a id="q0474"></a>
 ### Q0474 · Can it be proved that a three-way magnet must switch suddenly?
 
-**50 out of 100 · rank 749 · Partly solved · Not started**
+**50 out of 100 · rank 828 · Partly solved · Not started**
 
 - **The question:** In a magnet whose atoms choose among three states, the change to order is gradual on a flat sheet but sudden in a solid block, according to simulations. Can pure consistency rules prove that no gradual version exists in three dimensions?
 - **In the authors' words:** "The 3-state Potts model has a second-order phase transition in" ... "It would be interesting to get a bootstrap proof of this fact, ruling out the existence of" [2311.15844](https://arxiv.org/abs/2311.15844) (2023), 3-state Potts model: toward the upper critical dimension.
@@ -587,7 +610,7 @@
 <a id="q0461"></a>
 ### Q0461 · Is quark release sudden or gradual in a solvable gluon theory?
 
-**50 out of 100 · rank 750 · Partly solved · Not started**
+**50 out of 100 · rank 829 · Partly solved · Not started**
 
 - **The question:** On a tiny circle, the melting that frees quarks can be described by a flat gas of electric and magnetic charges. With two colours the change is gradual, as in the full theory. Does the gas give a sudden change with three or more colours, as the full theory does?
 - **In the authors' words:** "deconfinement transition is smoothly connected to the pure-YM one" ... "the order of the transition in the 2d electric-magnetic Coulomb gas describing dYM for" [2111.10423](https://arxiv.org/abs/2111.10423) (2021), Qualitative picture of the small-L, finite-T deconfinement transition on R^2  S^.
@@ -600,7 +623,7 @@
 <a id="q0416"></a>
 ### Q0416 · What real systems lie behind a set of mystery scattering formulas?
 
-**50 out of 100 · rank 753 · Still open · Not started**
+**50 out of 100 · rank 832 · Still open · Not started**
 
 - **The question:** Searching for all collision rules that obey an unusual symmetry gives pairs of extreme solutions that differ by a sign. One of each pair is a known two-dimensional theory. What theory, if any, is the other?
 - **In the authors' words:** "these amplitudes describe known theories" ... "The physical models for their minus sign counterparts are not known" [2408.13132](https://arxiv.org/abs/2408.13132) (2024), A_n category.
@@ -612,7 +635,7 @@
 <a id="q0460"></a>
 ### Q0460 · Does a solvable tiny-circle version of quark trapping match the real thing?
 
-**49 out of 100 · rank 771 · Still open · Not started**
+**49 out of 100 · rank 850 · Still open · Not started**
 
 - **The question:** If one direction of space is curled into a tiny circle, some gluon theories trap quarks in a way that can be worked out by hand. It is hoped that nothing sudden happens as the circle grows to full size. Can this be proved without supersymmetry?
 - **In the authors' words:** "is largely conjectural, with evidence based on comparisons with lattice data or on other expectations, such as consistency with anomalies" ... "continuity in most of the theories we discuss, apart from SYM, is not known" [2111.10423](https://arxiv.org/abs/2111.10423) (2021), Why   study small-L theories? In lieu of conclusion..
@@ -624,7 +647,7 @@
 <a id="q0393"></a>
 ### Q0393 · Can light scattering off electrons stay finite if space is fuzzy?
 
-**49 out of 100 · rank 776 · Still open · Not started**
+**49 out of 100 · rank 856 · Still open · Not started**
 
 - **The question:** If coordinates of space do not commute, photons interact with each other directly. This makes light scattering straight ahead off an electron come out infinite, and the electron mass does not cure it as it does in ordinary theory. Is there a natural cure inside the theory?
 - **In the authors' words:** "how this singularity, due to the t-channel photon propagator generated by the triple photon coupling, could be naturally regularized within NCQED" [2209.06636](https://arxiv.org/abs/2209.06636) (2022), Collinear divergences of Compton scattering.
@@ -636,7 +659,7 @@
 <a id="q0172"></a>
 ### Q0172 · Why can a troublesome phase be ignored when simulating black holes on computers?
 
-**48 out of 100 · rank 788 · Partly solved · Not started**
+**48 out of 100 · rank 868 · Partly solved · Not started**
 
 - **The question:** Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?
 - **In the authors' words:** "The reason behind it is the absence of the correlation between the phase and observables" ... "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
@@ -648,7 +671,7 @@
 <a id="q0302"></a>
 ### Q0302 · How do you write coordinate-free laws for fluids with large random kicks?
 
-**47 out of 100 · rank 805 · Partly solved · Not started**
+**47 out of 100 · rank 886 · Partly solved · Not started**
 
 - **The question:** Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?
 - **In the authors' words:** "also unsolved problem of keeping this "general covariance" in hydrodynamics in a regime where fluctuations are not negligible" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
@@ -660,7 +683,7 @@
 <a id="q0458"></a>
 ### Q0458 · How does the force between quarks depend on their total charge?
 
-**45 out of 100 · rank 837 · Partly solved · Not started**
+**45 out of 100 · rank 918 · Partly solved · Not started**
 
 - **The question:** In theories with many colours, different bundles of quarks pull on each other through tubes of different strength. Two simple formulas compete, one based on charge squared and one shaped like a sine. Which one, if either, is exact?
 - **In the authors' words:** "While the precise form of the N-ality dependence is not known there are several models widely used in the literature" [2109.07600](https://arxiv.org/abs/2109.07600) (2021), Fundamental properties of the string tension.
@@ -673,7 +696,7 @@
 <a id="q0470"></a>
 ### Q0470 · Do glueballs start life as pairs of wrapped-up gluon loops?
 
-**40 out of 100 · rank 874 · Still open · Not started**
+**40 out of 100 · rank 955 · Still open · Not started**
 
 - **The question:** A glueball is a particle made only of gluons. In a small twisted box, a similar particle can be shown to be two wrapped gluon loops weakly bound together. Does it turn into a real glueball as the box grows?
 - **In the authors' words:** "The effect of center vortices on the binding remains to be determined" ... "persists toward large volume and connects to an ordinary four-dimensional glueball is a further spectral question" [2612.00849](https://arxiv.org/abs/2612.00849) (2026), Summary and outlook.
@@ -684,7 +707,7 @@
 <a id="q0222"></a>
 ### Q0222 · What overall shape is formed by all versions of certain scale-free theories?
 
-**39 out of 100 · rank 882 · Still open · Not started**
+**39 out of 100 · rank 963 · Still open · Not started**
 
 - **The question:** Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?
 - **In the authors' words:** "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
@@ -704,27 +727,6 @@
 - **Is it still open?** The guess is false for a free massless scalar field. gr-qc/0208045 builds states whose energy density is uniformly negative throughout the chosen region at one instant, and as negative as you like. Looked on 2026-12-26.
 - **Later papers opened:** [gr-qc/0208045](https://arxiv.org/abs/gr-qc/0208045), [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052)
 - **Note from the check:** Answered in 2002; the guess is a footnote in the source.
-
-<a id="q0950"></a>
-### Q0950 · Is the simplest theory of fermions extreme in a wider sense?
-
-**Not ranked · Still open · Not started**
-
-- **The question:** In one-dimensional quantum theories, consistency rules limit the gap to the first new state, and non-interacting fermions hold the record. The authors guess this still holds when the two ways of splitting a collision may contain different states. Is that right?
-- **In the authors' words:** "We conjecture that the s-channel gap in this more general problem is still maximized by the fermionic mean field theory" [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Functionals for a generalized crossing equation.
-- **What would settle it:** A proof using an explicit extremal functional, or a numerical search that finds a larger gap.
-- **Is it still open?** Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found. Looked on 2026-12-26.
-- **Later papers opened:** [2307.01257](https://arxiv.org/abs/2307.01257)
-
-<a id="q1003"></a>
-### Q1003 · Must every adjustable four-dimensional theory have a strong-weak mirror symmetry?
-
-**Not ranked · Still open · Not started**
-
-- **The question:** Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?
-- **In the authors' words:** "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action" [2201.05093](https://arxiv.org/abs/2201.05093) (2022), Non-perturbative corrections to the variance.
-- **What would settle it:** A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry.
-- **Is it still open?** Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found. Looked on 2026-12-26.
 
 <a id="q1033"></a>
 ### Q1033 · Is there a critical state of matter that needs no tuning at all?

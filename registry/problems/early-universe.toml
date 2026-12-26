@@ -366,9 +366,9 @@ state = "open"
 state_note = "2205.06065 and 2012.03705 build models with sharp turns that make black holes. Lattice studies such as 2403.12811 and 2607.01780 cover other models. We found no lattice study of a sharp turn."
 looked = "2026-12-26"
 latest = ["2205.06065", "2012.03705", "2403.12811", "2607.01780"]
-scores = [1.5, 2.5, 3, 4, 4, 2.5, 3.5]
-scorers = 4
-score_note = "Needs lattice simulations of strongly interacting ripples far into the tail. Concerns one way of making early black holes."
+scores = [1.5, 2.5, 3.5, 4, 4, 2.5, 3.5]
+scorers = 5
+score_note = "Run a modest two-field lattice through a sharp turn. Helps decide which inflation models make black holes."
 
 [[problem]]
 id = "Q0587"
@@ -449,9 +449,9 @@ looked = "2026-12-26"
 context = "why the volume average of the compaction function has a critical threshold which does not depend on the profile"
 latest = ["2405.05208", "2612.11403", "2510.02006", "2410.03451"]
 flag = "Newer results suggest the rule is only approximate"
-scores = [1.5, 3, 3, 3.5, 2, 3, 4]
-scorers = 4
-score_note = "First calculation: spherical collapse runs over many density shapes. Newer papers already suggest the rule is only approximate."
+scores = [1.5, 3, 3.5, 3.5, 2, 3, 4]
+scorers = 5
+score_note = "Simulate spherical collapse for unusual profiles and measure the spread. Recent papers already suggest the rule is approximate."
 
 [[problem]]
 id = "Q0603"
@@ -883,9 +883,9 @@ state_note = "2512.04986 and 2606.30087 study black holes and relics from flat s
 looked = "2026-12-26"
 context = "If eternal inflation is a problem, this sets limits on model building"
 latest = ["2512.04986", "2606.30087", "2602.08338"]
-scores = [2, 4, 4, 2, 4.5, 4, 3]
-scorers = 4
-score_note = "First calculation: scan flat-spot shapes and apply the published endless inflation test. Quick, but it stays inside one family of models."
+scores = [2, 4, 4, 2, 4, 4, 3]
+scorers = 5
+score_note = "Scan flat-spot potentials with a stochastic eternal-inflation test. Runs on this machine, though it mainly concerns one inflation scenario."
 
 [[problem]]
 id = "Q0630"
@@ -942,9 +942,9 @@ state_note = "2307.13614 finds upward jumps allowed with rates that fit detailed
 looked = "2026-12-26"
 context_after = "For most of our analysis we will remain agnostic about the nature of transition rates"
 latest = ["2307.13614", "2608.00159", "2612.02575"]
-scores = [3, 2, 4, 3, 2, 2.5, 3]
-scorers = 4
-score_note = "Matters for which universes are common. Several recent papers already recover the usual rate, and definitions of the process are disputed."
+scores = [3, 2, 3.5, 3, 2, 2.5, 3]
+scorers = 5
+score_note = "Matters for how vacua are weighted, but the calculation rests on disputed path integral choices and recent papers mostly agree."
 
 [[problem]]
 id = "Q0633"
@@ -1082,6 +1082,9 @@ state = "open"
 state_note = "2502.14953 and the overview 2604.07288 treat loop corrections as generally present and build inflation from them. We found no string calculation of the correction with Euclidean D3-branes."
 looked = "2026-12-26"
 latest = ["2604.07288", "2502.14953"]
+scores = [2, 1, 4, 3, 4, 2, 2]
+scorers = 1
+score_note = "Needs a real string loop calculation in a warped, fluxed setting. Affects one inflation model."
 
 [[problem]]
 id = "Q1026"

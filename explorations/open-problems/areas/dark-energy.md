@@ -7,7 +7,7 @@
 <a id="q0529"></a>
 ### Q0529 · Does a new cure for the vacuum energy problem hide an unstable particle?
 
-**73 out of 100 · rank 41 · Still open · Not started**
+**73 out of 100 · rank 44 · Still open · Not started**
 
 - **The question:** A recent proposal uses an extra dimension with its own preferred slices to stop vacuum energy from bending our universe. It is healthy for weak ripples. Does an unwanted, negative-energy particle appear once ripples affect each other?
 - **In the authors' words:** "non-linear interactions do not reintroduce the additional scalar degree of freedom, analogous to the" ... "We leave such an analysis for future work" [2608.12460](https://arxiv.org/abs/2608.12460) (2026), Linearised perturbations and massive gravitons.
@@ -19,7 +19,7 @@
 <a id="q0520"></a>
 ### Q0520 · Is there a natural theory in which dark energy crosses the forbidden line?
 
-**70 out of 100 · rank 78 · Partly solved · Not started**
+**70 out of 100 · rank 87 · Partly solved · Not started**
 
 - **The question:** New galaxy maps hint that dark energy once grew denser as space expanded and now thins out. Simple theories cannot make that switch without going unstable. Is there one that can, without many extra ingredients?
 - **In the authors' words:** "can be constructed to cross the phantom divide in the way suggested by data remains an open question" [2503.14743](https://arxiv.org/abs/2503.14743) (2025), Is there evidence for phantom crossing?.
@@ -32,7 +32,7 @@
 <a id="q0531"></a>
 ### Q0531 · Is there a loophole in the proof that vacuum energy cannot tune itself away?
 
-**69 out of 100 · rank 84 · Partly solved · Not started**
+**69 out of 100 · rank 94 · Partly solved · Not started**
 
 - **The question:** Theorems say no simple field can adjust itself to cancel the energy of empty space and leave gravity as we see it. They do not cover theories that hide new forces near matter through strong self-interaction. Do those escape, or can the theorems be extended?
 - **In the authors' words:** "Whether the no-go arguments can be generalised to this case remains to be seen" ... "screening comes with its own set of problems pertaining to its UV sensitivity in the non-linear regime" [2210.06810](https://arxiv.org/abs/2210.06810) (2022), Loopholes.
@@ -44,7 +44,7 @@
 <a id="q0536"></a>
 ### Q0536 · Do our cosmic distance markers change behaviour in the nearby universe?
 
-**69 out of 100 · rank 100 · Partly solved · Not started**
+**69 out of 100 · rank 113 · Partly solved · Not started**
 
 - **The question:** Some analyses find a jump in the properties of the pulsing stars and exploding stars used to measure distance, at a certain distance from us. If it is real, the clash over the expansion rate might vanish. Is it new physics, a data problem or chance?
 - **In the authors' words:** "there is also some evidence supporting the existence of the local void model" ... "The reasons for the transition of the Cepheid parameters and the" [2302.05709](https://arxiv.org/abs/2302.05709) (2023), Evidence of New Physics Beyond the CDM.
@@ -56,7 +56,7 @@
 <a id="q0009"></a>
 ### Q0009 · Can randomly varying dark energy ease two cosmic mismatches at once?
 
-**66 out of 100 · rank 156 · Partly solved · Not started**
+**66 out of 100 · rank 174 · Partly solved · Not started**
 
 - **The question:** Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?
 - **In the authors' words:** "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other" ... "Therefore it would be very interesting to see if Everpresent $\Lambda$ can alleviate both at the same time" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), The S_8 (or _8) Tension.
@@ -68,7 +68,7 @@
 <a id="q0523"></a>
 ### Q0523 · If dark matter and dark energy trade energy, which one gains?
 
-**66 out of 100 · rank 177 · Partly solved · Not started**
+**66 out of 100 · rank 200 · Partly solved · Not started**
 
 - **The question:** The two dark parts of the universe might exchange energy. Does dark energy turn into dark matter, or the other way round, and is there any sign of either in the data?
 - **In the authors' words:** "An important open question in interacting DM/DE models is in which direction is transferred the energy" [1603.08299](https://arxiv.org/abs/1603.08299) (2016), On the direction of the interaction..
@@ -81,7 +81,7 @@
 <a id="q0533"></a>
 ### Q0533 · Can an extra dimension absorb vacuum energy and still match our world?
 
-**65 out of 100 · rank 196 · Partly solved · Not started**
+**65 out of 100 · rank 220 · Partly solved · Not started**
 
 - **The question:** If our universe is a sheet in a larger space, vacuum energy might bend the extra dimension and leave our space flat. One holographic version avoids earlier infinities. Does it also give normal gravity, normal particles and a sensible expansion?
 - **In the authors' words:** "It avoids problems with naked bulk singularities, which plagued earlier co-dimension one self-tuning models" ... "it remains to be seen if it can provide a viable phenomenology in the presence of self-tuning" [2210.06810](https://arxiv.org/abs/2210.06810) (2022), Outlook.
@@ -94,7 +94,7 @@
 <a id="q0548"></a>
 ### Q0548 · Can conformal gravity explain the spots in the Big Bang's afterglow?
 
-**65 out of 100 · rank 212 · Still open · Not started**
+**65 out of 100 · rank 238 · Still open · Not started**
 
 - **The question:** Conformal gravity looks the same after any local stretching of space, and claims to need no dark matter or dark energy. It has not been shown to give the right size on the sky for the spots in the afterglow. Can it?
 - **In the authors' words:** "a fully consistent and complete analysis of their cosmology is still lacking" ... "it is unclear how the correct angular diameter distance for the CMB can be obtained" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), Other topics.
@@ -106,7 +106,7 @@
 <a id="q0035"></a>
 ### Q0035 · Can randomly fluctuating dark energy vary from place to place consistently?
 
-**64 out of 100 · rank 218 · Still open · Not started**
+**64 out of 100 · rank 244 · Still open · Not started**
 
 - **The question:** Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?
 - **In the authors' words:** "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), The 1987 prediction for.
@@ -118,19 +118,19 @@
 <a id="q0540"></a>
 ### Q0540 · Is a small hint of modified gravity in galaxy maps real?
 
-**64 out of 100 · rank 226 · Partly solved · Not started**
+**64 out of 100 · rank 252 · Partly solved · Not started**
 
 - **The question:** When dark energy may change, new galaxy maps mildly prefer gravity that differs from Einstein's. The size of the hint depends on which data are included. Is it a sign of new physics, or of a flaw in the data or the fitting method?
 - **In the authors' words:** "This preference is more pronounced in the absence of lensing constraints" ... "More work is needed to explore the origin of such departure from GR and whether it is due to unknown systematic effects or new physics" [2411.12026](https://arxiv.org/abs/2411.12026) (2024), Conclusions.
 - **What would settle it:** A reanalysis of public data that swaps early-universe and lensing sets one at a time and tests the method on fake universes that obey Einstein's gravity.
 - **Is it still open?** The source itself shows that one lensing-related hint vanishes with newer Planck data. 2606.23936 shows how fitting choices can shift results. We found no full swap-and-test study of the changing dark energy case. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 2.5, suits ai agents 3, worth it even if we fall short 4. Public data and a clear swap test, starting with a fit to compressed likelihoods. Full lensing chains strain 4 cores and others are on it.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 2.5, suits ai agents 3, worth it even if we fall short 4. Swap Planck and lensing data in public chains and test on mock universes. Useful, though compute is tight and a fluke is likely.
 - **Later papers opened:** [2411.12026](https://arxiv.org/abs/2411.12026), [2609.21912](https://arxiv.org/abs/2609.21912), [2606.23936](https://arxiv.org/abs/2606.23936), [2612.35347](https://arxiv.org/abs/2612.35347)
 
 <a id="q0535"></a>
 ### Q0535 · Can it be proved that early new physics alone cannot fix the expansion mismatch?
 
-**64 out of 100 · rank 240 · Partly solved · Not started**
+**64 out of 100 · rank 273 · Partly solved · Not started**
 
 - **The question:** Seven separate hints suggest that no change to the universe before the first atoms can fully explain why nearby measurements give a faster expansion. Can the hints be turned into a firm rule, and what would it assume?
 - **In the authors' words:** "will ultimately require more than just early-time new physics alone" ... "My claim is not based on a proof in a strict sense, but rather on a number of independent hints" [2308.16628](https://arxiv.org/abs/2308.16628) (2023), Conclusions.
@@ -143,7 +143,7 @@
 <a id="q0528"></a>
 ### Q0528 · Do tiny ripples in spacetime add up to a huge push on the universe?
 
-**61 out of 100 · rank 301 · Still open · Not started**
+**61 out of 100 · rank 340 · Still open · Not started**
 
 - **The question:** Even if the average energy of empty space were cancelled, its fluctuations and gravity's own would feed back through Einstein's equations. The terms have opposite signs. Do they cancel, or do they spoil any solution to the dark energy puzzle?
 - **In the authors' words:** "a first test is to calculate these terms together in a concrete model and determine how much survives their cancellation" [2612.09813](https://arxiv.org/abs/2612.09813) (2026), Conclusions and discussions.
@@ -155,7 +155,7 @@
 <a id="q0551"></a>
 ### Q0551 · Can a changing cone angle in extra dimensions cancel vacuum energy?
 
-**61 out of 100 · rank 311 · Partly solved · Not started**
+**61 out of 100 · rank 350 · Partly solved · Not started**
 
 - **The question:** If our world is a thin sheet in a space with two extra dimensions, its energy can pull that space into a cone and leave our own space flat. The cone's angle was assumed to be fixed. If the angle can change from place to place, does the trick work better?
 - **In the authors' words:** "energy between bulk and brane, and an effective four dimensional Newton's" ... "it would be very interesting to study the role varying" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), Co-dimension two branes in EGB gravity.
@@ -168,7 +168,7 @@
 <a id="q0522"></a>
 ### Q0522 · Can twisted-space gravity start the universe with ordinary, smooth ripples?
 
-**59 out of 100 · rank 421 · Still open · Not started**
+**59 out of 100 · rank 475 · Still open · Not started**
 
 - **The question:** Some theories describe gravity by the twisting of space instead of its curving. To be tested against the Big Bang's afterglow they need sensible starting ripples that stay finite at early times. Do such ripples exist in the nonlinear versions?
 - **In the authors' words:** "the existence of a nontrivial regular adiabatic mode has not been established by these conditions" ... "It requires solving the full finite-wavelength system with consistent primordial data" [2612.35398](https://arxiv.org/abs/2612.35398) (2026), Primordial modes and observables.
@@ -180,7 +180,7 @@
 <a id="q0550"></a>
 ### Q0550 · Does a hidden force hide around lumpy objects as around one point?
 
-**58 out of 100 · rank 468 · Partly solved · Not started**
+**58 out of 100 · rank 526 · Partly solved · Not started**
 
 - **The question:** Some gravity theories add a force that switches itself off near heavy objects. The effect does not simply add up, so many small bodies may not act like one big one. How large is the shielded region around a real, lumpy object such as a galaxy?
 - **In the authors' words:** "How does one account for such many particle systems?" ... "The answer is not known and given the role of non-linearities in the Vainshtein mechanism the problem may well be very complicated" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), From strong coupling to  the Vainshtein mechanism.
@@ -194,7 +194,7 @@
 <a id="q0521"></a>
 ### Q0521 · Why would early dark energy show up at exactly the right moment?
 
-**58 out of 100 · rank 477 · Partly solved · Not started**
+**58 out of 100 · rank 535 · Partly solved · Not started**
 
 - **The question:** A short burst of extra energy before the first atoms formed could ease the clash over how fast the universe expands. It must peak just when matter overtook radiation. What would set that timing?
 - **In the authors' words:** "why does the EDE contribution become significant precisely close to matter-radiation equality, when it is most impactful on the CMB?" [2302.09032](https://arxiv.org/abs/2302.09032) (2023), A second cosmic coincidence problem.
@@ -206,7 +206,7 @@
 <a id="q0524"></a>
 ### Q0524 · Can two linked dark energy fields explain why we live at a special time?
 
-**57 out of 100 · rank 504 · Partly solved · Not started**
+**57 out of 100 · rank 564 · Partly solved · Not started**
 
 - **The question:** Dark energy and matter are about equal today, though they change very differently. Models with two linked fields have been solved only for one simple kind of energy curve. Does any other curve lead naturally to today's balance?
 - **In the authors' words:** "For the case of arbitrary coupled potentials beyond the exponential case, this problem remains open" [1712.03107](https://arxiv.org/abs/1712.03107) (2017), Interacting potentials.
@@ -219,7 +219,7 @@
 <a id="q0532"></a>
 ### Q0532 · Can a self-adjusting theory of gravity reproduce the whole history of the universe?
 
-**56 out of 100 · rank 540 · Partly solved · Not started**
+**56 out of 100 · rank 606 · Partly solved · Not started**
 
 - **The question:** The theory called Fab Four can cancel vacuum energy, and can copy the eras ruled by radiation, by matter and by acceleration one at a time. Is there one version that passes through all three in order?
 - **In the authors' words:** "Fab-4 can reproduce individual cosmological epochs, but it remains to be seen if they can be stitched together" [2210.06810](https://arxiv.org/abs/2210.06810) (2022), Conclusions - You can't always get what you want, or can you?.
@@ -232,7 +232,7 @@
 <a id="q0545"></a>
 ### Q0545 · What underlying principle gives a gravity theory whose memory drives cosmic acceleration?
 
-**55 out of 100 · rank 594 · Still open · Not started**
+**55 out of 100 · rank 667 · Still open · Not started**
 
 - **The question:** One theory speeds up the universe by giving gravity a long memory and a tiny mass scale. Its equations of motion are simple, but nobody knows the single master formula, or action, from which they should come. Does one exist?
 - **In the authors' words:** "The Deser--Woodard model does not contain any extra scale" ... "massive gravity has simple equations of motion and a possibly complicated non-linear action, which is still unknown" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), IR Nonlocal Gravity.
@@ -244,7 +244,7 @@
 <a id="q0534"></a>
 ### Q0534 · Can one early change and one late change fix both cosmic mismatches?
 
-**54 out of 100 · rank 623 · Partly solved · Not started**
+**54 out of 100 · rank 697 · Partly solved · Not started**
 
 - **The question:** The universe seems to expand faster than early data predict, and to be less clumpy. New physics before the first atoms may help with the first, and friction between dark matter and dark energy with the second. Do the two fixes work together or undo each other?
 - **In the authors' words:** "proposed DM-DE scattering as a potential solution to the" ... "It would be interesting to further combine this model with a decoupled successful early-time model" [2308.16628](https://arxiv.org/abs/2308.16628) (2023), Reflections on promising scenarios moving forward.
@@ -256,7 +256,7 @@
 <a id="q0539"></a>
 ### Q0539 · How is mass spread out in the galaxies that act as cosmic lenses?
 
-**53 out of 100 · rank 678 · Partly solved · Not started**
+**53 out of 100 · rank 754 · Partly solved · Not started**
 
 - **The question:** When a galaxy bends a quasar's light into several images, the delays between them give the expansion rate of the universe. The answer shifts with how the lens galaxy's mass is assumed to be arranged. What is the right arrangement?
 - **In the authors' words:** "knowledge of the foreground and lens mass distributions" ... "The mass distribution problem is not settled and has a significant role in the inference of" [2103.01183](https://arxiv.org/abs/2103.01183) (2021), (Astrophysical) Model-Dependent:.
@@ -269,7 +269,7 @@
 <a id="q0181"></a>
 ### Q0181 · Does everything fall at the same rate in the dark bubble universe?
 
-**51 out of 100 · rank 719 · Partly solved · Not started**
+**51 out of 100 · rank 798 · Partly solved · Not started**
 
 - **The question:** In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?
 - **In the authors' words:** "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Localising gravity.
@@ -281,7 +281,7 @@
 <a id="q0537"></a>
 ### Q0537 · What simple law would give dark energy that rises and falls?
 
-**46 out of 100 · rank 817 · Partly solved · Not started**
+**46 out of 100 · rank 898 · Partly solved · Not started**
 
 - **The question:** Reconstructions that assume no formula suggest that the expansion history may wiggle in a way that no steady trend can copy. Is there a simple dark energy law with this shape, and do the data truly prefer it?
 - **In the authors' words:** "Presumably, once fitted back to DESI data, such models should perform significantly better than both" ... "We defer these issues to future work" [2408.02365](https://arxiv.org/abs/2408.02365) (2024), Conclusions.
@@ -293,7 +293,7 @@
 <a id="q0525"></a>
 ### Q0525 · Does dark energy set by the size of the horizon ripple during inflation?
 
-**44 out of 100 · rank 847 · Partly solved · Not started**
+**44 out of 100 · rank 928 · Partly solved · Not started**
 
 - **The question:** Holographic dark energy says the energy of empty space is fixed by how far we can ever see. During the early burst of expansion its amount should jitter. How large are those ripples, and would they spoil the observed pattern in the sky?
 - **In the authors' words:** "It is assumed that HDE does not have density fluctuations" ... "the quantum fluctuation of HDE during inflation is not yet known" [1612.00345](https://arxiv.org/abs/1612.00345) (2016), Inflation.
@@ -306,7 +306,7 @@
 <a id="q0538"></a>
 ### Q0538 · What would fill a hidden mirror world with the right amount of matter?
 
-**42 out of 100 · rank 861 · Still open · Not started**
+**42 out of 100 · rank 942 · Still open · Not started**
 
 - **The question:** A mirror copy of our particles could change the early universe's clock and explain the faster expansion measured nearby. The data need this mirror world to hold a precise amount of ordinary-like matter. What process would make that amount?
 - **In the authors' words:** "The requirement that we cannot meet is the mirror baryon content" ... "The symmetry needs the baryon loading of the mirror plasma to equal the visible one" [2611.38373](https://arxiv.org/abs/2611.38373) (2026), The open problem: mirror baryons.

@@ -469,9 +469,9 @@ state = "open"
 state_note = "Searched for F-theory Yukawa coefficients calculated from geometry. We found no explicit geometry in which every coefficient is computed and compared with the masses."
 looked = "2026-12-26"
 latest = ["2407.06618"]
-scores = [3.5, 2, 4, 3, 4, 3.5, 2.5]
-scorers = 4
-score_note = "Masses with no free choices would be a big step, but nobody can compute every coefficient in a global model."
+scores = [3.5, 1.5, 4, 2.5, 4, 3, 2.5]
+scorers = 5
+score_note = "Masses from geometry would matter greatly, but needs an explicit global model with computed wave normalisations. Far beyond days."
 
 [[problem]]
 id = "Q0376"
@@ -800,6 +800,9 @@ state = "partly"
 state_note = "2601.16731 proposes that the weak scale could be predicted from a scaling solution of quantum gravity. It depends on assumptions and is not an established calculation with a unique value."
 looked = "2026-12-26"
 latest = ["2601.16731", "2212.07456"]
+scores = [5, 2, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "A predicted weak scale would link gravity and particle physics directly, but flow calculations depend on disputed approximations."
 
 [[problem]]
 id = "Q0953"
@@ -817,6 +820,9 @@ state_note = "2207.09817 follows the Standard Model with asymptotically safe gra
 looked = "2026-12-26"
 context = "it is not clear whether or not the SM Higgs potential remains stable when coupled to asymptotically safe gravity"
 latest = ["2207.09817", "2107.07949"]
+scores = [3, 3, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Run published gravity-corrected flows for the full Higgs potential. Links gravity to collider numbers, though truncations are contested."
 
 [[problem]]
 id = "Q1013"
@@ -834,3 +840,6 @@ state_note = "2506.15482 says no compact G2 space with isolated conical singular
 looked = "2026-12-26"
 context = "This construction is very elegant, but like Joyce's construction produces smooth"
 latest = ["2506.15482"]
+scores = [3, 1, 5, 4, 5, 2, 2]
+scorers = 1
+score_note = "Essential for realistic particles from M-theory, but it needs a hard existence proof that geometers have chased for decades."

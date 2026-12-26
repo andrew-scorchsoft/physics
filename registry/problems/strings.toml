@@ -1890,6 +1890,9 @@ state = "open"
 state_note = "2112.04503 finds instanton breaking is tiny enough in many string models, but not that instantons are the only source. No explicit construction or general argument was found."
 looked = "2026-12-26"
 latest = ["2112.04503"]
+scores = [3, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Touches axions and symmetry breaking in string theory, but excluding every other breaking source is hard in any construction."
 
 [[problem]]
 id = "Q0987"
@@ -1907,6 +1910,9 @@ state_note = "Searched complex energies, closed timelike curves and solvable def
 looked = "2026-12-26"
 latest = []
 flag = "No decisive recent paper opened."
+scores = [3, 2, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "Touches causality in string theory, but no complete candidate theory exists to compute with."
 
 [[problem]]
 id = "Q0989"
@@ -1924,6 +1930,9 @@ state_note = "2603.07451 treats many dimensions near the string temperature, and
 looked = "2026-12-26"
 context = "we can compute the ADM mass both for large black holes"
 latest = ["2603.07451", "2509.02905", "2612.03172"]
+scores = [3, 2, 4, 4, 4, 3, 3]
+scorers = 1
+score_note = "Long-standing link between strings and black holes, but no controlled equations cover the middle in ordinary dimensions."
 
 [[problem]]
 id = "Q0990"
@@ -1958,6 +1967,9 @@ state_note = "Six-particle terms now exist: 2612.25096 gives the couplings and c
 looked = "2026-12-26"
 latest = ["2612.25096", "2512.10746"]
 flag = "The input needed was published in December 2026, so this looks ready to test."
+scores = [3, 4, 5, 2, 5, 5, 4]
+scorers = 1
+score_note = "Match the newly published six-particle couplings to every twelve-dimensional form by linear algebra. Finite, timely and decisive for the idea."
 
 [[problem]]
 id = "Q0993"
@@ -1975,6 +1987,9 @@ state_note = "Searched Galileons with string constructions and consistency limit
 looked = "2026-12-26"
 latest = []
 flag = "No recent paper opened on this question."
+scores = [3, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "A firm exclusion would affect cosmological models, but nobody agrees how approximate the symmetry may be."
 
 [[problem]]
 id = "Q0994"
@@ -1992,6 +2007,9 @@ state_note = "2112.04514 gives a non-singular solution of the puffed-up shell in
 looked = "2026-12-26"
 context = "the most compelling course is to exhibit the corresponding non-singular solution (or show that none exists)"
 latest = ["2112.04514", "2106.14580"]
+scores = [4, 2, 4, 5, 3, 3, 4]
+scorers = 1
+score_note = "Bears on the leading string route to an expanding universe, but localised solutions need hard coupled equations."
 
 [[problem]]
 id = "Q0995"
@@ -2008,6 +2026,9 @@ state = "partly"
 state_note = "2302.12117 computes the one-loop correction to the gravity term for general Calabi-Yau orientifolds. 2601.08973 says the one-loop change to the moduli definitions will appear elsewhere, so the full correction is unfinished."
 looked = "2026-12-26"
 latest = ["2302.12117", "2601.08973"]
+scores = [3, 1, 4, 4, 2, 2, 2]
+scorers = 1
+score_note = "Matters for string inflation and moduli fixing, but a smooth-shape string loop calculation is out of reach here."
 
 [[problem]]
 id = "Q0996"
@@ -2024,6 +2045,9 @@ state = "open"
 state_note = "2502.14951 and 2603.04494 relate the spacing to magnetic charges and symmetry structure. We found no universal limit and no family of examples where it grows without end."
 looked = "2026-12-26"
 latest = ["2603.04494", "2502.14951"]
+scores = [4, 3, 4, 5, 4, 5, 4]
+scorers = 1
+score_note = "Scan orbifold string models for the largest charge spacing. Any growing family or limit would change what weak gravity demands."
 
 [[problem]]
 id = "Q0997"
@@ -2041,6 +2065,9 @@ state_note = "2611.38944 builds a smooth candidate with small hidden dimensions,
 looked = "2026-12-26"
 context = "A table of all superconformal algebras in"
 latest = ["2611.38944", "2512.11031", "2605.07464"]
+scores = [4, 2, 4, 4, 5, 3, 3]
+scorers = 1
+score_note = "Central to whether string theory can give four large dimensions. Disputed, and a fully trusted solution is hard."
 
 [[problem]]
 id = "Q0998"
@@ -2058,6 +2085,9 @@ state_note = "2503.00107 confirms the pattern to the next order in some computab
 looked = "2026-12-26"
 context = "taking into account the large warping associated to decompactifying to a running solution"
 latest = ["2503.00107"]
+scores = [3, 3, 5, 3, 4, 3, 2]
+scorers = 1
+score_note = "Solve the light spectrum numerically on the known warped nine-dimensional background. A failure would break a widely used rule."
 
 [[problem]]
 id = "Q1001"
@@ -2075,6 +2105,9 @@ state_note = "2012.01437 finds a related forced enlargement in many geometric mo
 looked = "2026-12-26"
 context_after = "These issues lead to various families of swampland theories that cannot be realized in F-theory"
 latest = ["2012.01437"]
+scores = [3, 2, 5, 3, 4, 4, 3]
+scorers = 1
+score_note = "Clean test of whether strings are forced on us in six dimensions, but no general grip on the string's worldsheet theory."
 
 [[problem]]
 id = "Q1002"
@@ -2093,6 +2126,9 @@ looked = "2026-12-26"
 context = "this condition applies only to massless fields and is therefore much stronger"
 latest = []
 flag = "No recent paper opened on this question."
+scores = [4, 2, 4, 4, 4, 4, 4]
+scorers = 1
+score_note = "Asks whether consistency alone selects string theory. The usual string-probe tests are passed, so a new test must be invented."
 
 [[problem]]
 id = "Q1005"
@@ -2109,6 +2145,9 @@ state = "partly"
 state_note = "2612.27370, a December 2026 preprint, proves positivity theorems for five-dimensional supergravity that imply a basis with non-negative Chern-Simons couplings. Physical reasons for the other geometric rules were not found."
 looked = "2026-12-26"
 latest = ["2612.27370"]
+scores = [3, 2, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "Separates geometry from genuine quantum gravity laws. Examples can be searched, but a physical derivation has no obvious starting point."
 
 [[problem]]
 id = "Q1008"
@@ -2127,6 +2166,9 @@ looked = "2026-12-26"
 context = "if one needs non-BPS states to satisfy its convex hull condition"
 latest = ["2108.08309", "2212.09758"]
 flag = "Protected particles do not form towers in every direction, so the answer depends on which version is asked."
+scores = [3, 3, 4, 4, 3, 4, 4]
+scorers = 1
+score_note = "Compare black hole charge directions with protected curve counts across Calabi-Yau examples. The answer depends on which version is meant."
 
 [[problem]]
 id = "Q1009"
@@ -2144,6 +2186,9 @@ state_note = "2309.14440 computes five-brane corrections to this space in the on
 looked = "2026-12-26"
 context = "can only happen once all corrections, including those which come from NS5-branes, are taken into account at all orders"
 latest = ["2309.14440", "2511.01038"]
+scores = [2, 2, 4, 3, 3, 3, 2]
+scorers = 1
+score_note = "Clear mathematical target, but summing all five-brane effects for a rigid shape is beyond current methods."
 
 [[problem]]
 id = "Q1010"
@@ -2162,6 +2207,9 @@ looked = "2026-12-26"
 context = "some example calculations of masses, suggest a gapped Hessian"
 latest = ["2611.10116", "2612.30255"]
 flag = "Recent preprints pointing in different directions."
+scores = [3, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "A stable example would matter for expanding universes, but the warped seven-dimensional spectrum is a heavy, delicate calculation."
 
 [[problem]]
 id = "Q1011"
@@ -2179,6 +2227,9 @@ state_note = "The source 1908.09916 leaves the sign choice. 2609.10272 studies s
 looked = "2026-12-26"
 context = "The latter group is isomorphic to"
 latest = ["1908.09916", "2609.10272"]
+scores = [3, 2, 4, 3, 4, 3, 2]
+scorers = 1
+score_note = "Fixes part of M-theory's definition, but the comparison needs delicate topology and a trusted one-sided dual."
 
 [[problem]]
 id = "Q1012"
@@ -2196,6 +2247,9 @@ state_note = "The source 2504.06985 found the candidates. No later paper applyin
 looked = "2026-12-26"
 context_after = "In this paper we have taken the first steps towards identifying possible alternative end-of-the-world boundary conditions"
 latest = ["2504.06985"]
+scores = [3, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Extend the anomaly search over groups and fermion content. A new M-theory boundary would matter, though proof it exists is hard."
 
 [[problem]]
 id = "Q1014"
@@ -2213,6 +2267,9 @@ state_note = "2610.04858 scans 200 flux choices for one shape and finds 96% of e
 looked = "2026-12-26"
 context = "This tension between lowering the dS coefficient and the presence of tachyons is reminiscent of the refined dS conjecture"
 latest = ["2610.04858", "2609.03001", "2209.11821"]
+scores = [3, 4, 3, 3, 2, 5, 4]
+scorers = 1
+score_note = "Scan published F-theory potentials for slope against worst instability. Fits the machine and informs the de Sitter debate."
 
 [[problem]]
 id = "Q1039"

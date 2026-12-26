@@ -924,9 +924,9 @@ state = "open"
 state_note = "Searched for minimum two-point functions at fixed energy. 2508.02895 proposes a related monotonic rule for heavy states, but no general proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2508.02895"]
-scores = [2.5, 4, 4, 2, 5, 4, 3.5]
-scorers = 4
-score_note = "First calculation: compare geodesic lengths for shells and stars with a black hole of equal mass. A counterexample search is cheap."
+scores = [2.5, 4, 4, 2, 4.5, 4, 3.5]
+scorers = 5
+score_note = "Compare two-point functions in stars, shells and black holes at equal energy, seeking a counterexample. Runs easily."
 
 [[problem]]
 id = "Q0237"
@@ -1355,8 +1355,8 @@ state_note = "Searched for tripartite holographic codes and multi-entropy codes.
 looked = "2026-12-26"
 latest = ["2609.38815", "2606.04470"]
 scores = [2.5, 2, 3, 3, 4, 3, 3]
-scorers = 4
-score_note = "Would tie three-party entropy to codes, but the right definition is missing and there's no first calculation beyond toy tensor networks."
+scorers = 5
+score_note = "Interesting code question. Small stabiliser examples can be tried, but the right definition is itself unknown."
 
 [[problem]]
 id = "Q0784"
@@ -1612,6 +1612,10 @@ state = "open"
 state_note = "2610.31413 still quotes the best proved limit as c/8.5 and the numerical one as about c/9.1. No argument replacing the geometric trick was found."
 looked = "2026-12-26"
 latest = ["2610.31413"]
+scores = [3, 2, 5, 3, 5, 4, 3]
+scorers = 1
+score_note = "Look for a better extremal functional or geometric averaging. Numbers are clear, but experts have failed to prove the gap."
+race = true
 
 [[problem]]
 id = "Q0969"
@@ -1629,6 +1633,9 @@ state_note = "2510.01099, 2609.10684 and 2610.37776 study related deformations, 
 looked = "2026-12-26"
 context = "Similar ideas have been pursued in other dimensions"
 latest = ["2510.01099", "2609.10684", "2610.37776"]
+scores = [3, 1, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Would give holography with a finite wall in our dimensions, but controlling the infinities has beaten experts for years."
 
 [[problem]]
 id = "Q0974"
@@ -1646,6 +1653,9 @@ state_note = "2609.16113 finds when gravity's sum can be read as an average, and
 looked = "2026-12-26"
 context = "There has not been any entirely satisfactory resolution to this puzzle."
 latest = ["2609.16113", "2611.23392", "2602.15120"]
+scores = [5, 1, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Would settle whether quantum gravity means one theory or an average, but exact wormhole cancellation in string theory is out of reach."
 
 [[problem]]
 id = "Q0978"
@@ -1663,6 +1673,9 @@ state_note = "2609.35495 finds the pole structure for any number of strings from
 looked = "2026-12-26"
 context = "is understood from the dual CFT perspective"
 latest = ["2609.35495", "2404.07296"]
+scores = [2, 3, 5, 3, 3, 5, 2]
+scorers = 1
+score_note = "Compute the remaining residues in the twin theory by perturbation theory and compare. Finite algebra in one well-studied example."
 
 [[problem]]
 id = "Q0980"
@@ -1679,6 +1692,9 @@ state = "partly"
 state_note = "2009.11595 works out cubic theories and shows that different splittings disagree. 2410.18314 avoids the splitting problem for one brane-world setting. No general derivation tested against a known field theory found."
 looked = "2026-12-26"
 latest = ["2009.11595", "2410.18314"]
+scores = [3, 3, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "Derive the cubic splitting perturbatively and test on a solvable theory. Useful tool, though field redefinitions blur what is right."
 
 [[problem]]
 id = "Q0981"
@@ -1695,6 +1711,9 @@ state = "partly"
 state_note = "2404.01113 and 2512.14818 give subtraction recipes, for gravity on hyperbolic slices and for scalar fields with scattering data. No agreed, unambiguous recipe reproducing gravitational scattering in general was found."
 looked = "2026-12-26"
 latest = ["2404.01113", "2512.14818", "2612.11897"]
+scores = [3, 2, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "Would put flat-space holography on firm ground, but recipes compete and full gravity is hard."
 
 [[problem]]
 id = "Q0982"
@@ -1712,6 +1731,9 @@ state_note = "Searched celestial central charge with dimension, and citers of 24
 looked = "2026-12-26"
 context = "at least up to the largest value we checked"
 latest = ["2412.09485"]
+scores = [3, 3, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "Compute a second charge measure for the four-dimensional hologram and compare. Finite, though raised mainly by one paper."
 
 [[problem]]
 id = "Q0983"
@@ -1729,6 +1751,9 @@ state_note = "Searched static patches, finite entropy, symmetry breaking and ave
 looked = "2026-12-26"
 context = "although the coarse grained spectra must be the same to insure a universal semiclassical limit"
 latest = ["2512.13650"]
+scores = [3, 2, 2, 3, 4, 3, 3]
+scorers = 1
+score_note = "No accepted model of de Sitter space to compute in, so any toy answer would be argued over."
 
 [[problem]]
 id = "Q0984"
@@ -1746,6 +1771,9 @@ state_note = "2212.10065 and 2112.11437 recover the metric in special cases, and
 looked = "2026-12-26"
 context = "To completely determine the bulk geometry, one also needs to know the conformal factor."
 latest = ["2610.38887", "2212.10065", "2112.11437"]
+scores = [3, 2, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "Real link between edge data and bulk shape, but no obvious general route once extra dimensions enter."
 
 [[problem]]
 id = "Q0985"
@@ -1763,6 +1791,9 @@ state_note = "2512.24490 settles questions for tree graphs and 2601.19979 uses a
 looked = "2026-12-26"
 context = "it suffices to find straddling geodesics forming a graph that cannot be embedded onto"
 latest = ["2512.24490", "2601.19979"]
+scores = [2, 4, 5, 2, 4, 5, 3]
+scorers = 1
+score_note = "Search small graphs by computer for data with no planar network and no certificate. Clear counterexample hunt, narrow topic."
 
 [[problem]]
 id = "Q0986"
@@ -1779,6 +1810,9 @@ state = "open"
 state_note = "2508.14478 only constrains its formula using these inequalities. 2511.16098 reports that a different, geodesic definition always violates the boosted version in the static patch, so the moving case is the natural test."
 looked = "2026-12-26"
 latest = ["2508.14478", "2511.16098"]
+scores = [2, 5, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "Search numerically over boosted region pairs for a violation. A single failure settles it, though only for one proposal."
 
 [[problem]]
 id = "Q0991"
@@ -1795,6 +1829,9 @@ state = "open"
 state_note = "The source 2312.13370 leaves the far end of the family unresolved. 2407.11593 adds black holes across the same family but does not settle the endpoint. No later answer found."
 looked = "2026-12-26"
 latest = ["2312.13370", "2407.11593"]
+scores = [3, 2, 4, 2, 4, 3, 2]
+scorers = 1
+score_note = "Tests the distance conjecture for field theories. The far end is strongly coupled in both pictures, so no easy handle."
 
 [[problem]]
 id = "Q1015"
@@ -1812,3 +1849,6 @@ state_note = "2609.39930 builds partition functions with whole-number degeneraci
 looked = "2026-12-26"
 context = "these would be theories of 'pure\" 3D gravity, consisting only of gravitons and BTZ black holes"
 latest = ["2609.39930", "2610.31413"]
+scores = [4, 1, 4, 5, 3, 2, 2]
+scorers = 1
+score_note = "A central question about whether gravity can stand alone, but famous, hard and pursued by strong groups."

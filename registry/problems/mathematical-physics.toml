@@ -449,8 +449,8 @@ looked = "2026-12-26"
 context = "The latter states that, under similar conditions, the number of points in"
 latest = ["2609.19262", "2311.09295", "2404.12422"]
 scores = [2.5, 1, 5, 3, 4, 2, 2]
-scorers = 4
-score_note = "A wide open finiteness problem at the edge of modern geometry. Computer searches can only collect examples."
+scorers = 5
+score_note = "Deep finiteness question for algebraic geometers. Listing examples would not approach a proof."
 
 [[problem]]
 id = "Q0199"
@@ -1091,9 +1091,9 @@ looked = "2026-12-26"
 context = "Non-vacuum blocks should likewise have an asymptotic series in"
 latest = ["2412.04387", "2508.19059"]
 flag = "Overlaps with Q0510 (same source)."
-scores = [2, 5, 5, 2, 4, 5, 3.5]
-scorers = 4
-score_note = "First calculation: high-order recursion for several blocks and a Borel analysis of the growth. Very doable, but purely two-dimensional."
+scores = [1.5, 5, 4.5, 2, 3.5, 5, 3]
+scorers = 5
+score_note = "Run the known recursion to high order and find the Borel poles. Easy to do, but purely two-dimensional mathematics."
 
 [[problem]]
 id = "Q0512"
@@ -1800,6 +1800,9 @@ state_note = "2609.00876 shows singularities are improbable when the interacting
 looked = "2026-12-26"
 context = "An existence question arises in many physical theories and is often remarkably difficult"
 latest = ["2609.00876", "2609.00793"]
+scores = [1, 1, 5, 3, 4, 2, 2]
+scorers = 1
+score_note = "A long-standing measure-zero proof in classical mechanics. Experts are active, and it says nothing about unification."
 
 [[problem]]
 id = "Q0948"
@@ -1816,6 +1819,9 @@ state = "open"
 state_note = "2606.13771 applies bootstrap-style semidefinite bounds to lattices and gets sharp cases in 2, 4, 8 and 24 dimensions. It is not an exact map between stronger packing bounds and stronger quantum-theory bounds."
 looked = "2026-12-26"
 latest = ["2606.13771", "2205.00025"]
+scores = [2, 3, 3, 3, 4, 4, 3]
+scorers = 1
+score_note = "Compare three-point packing bounds with spinning modular constraints in small cases. Elegant link, limited effect on real gravity."
 
 [[problem]]
 id = "Q0961"
@@ -1850,6 +1856,9 @@ state = "partly"
 state_note = "2604.19731 ties the jump structure to wall-crossing of Donaldson-Thomas counts and matches values for local P2. The review 2611.15480 still calls the general relation conjectural. No non-integer example found."
 looked = "2026-12-26"
 latest = ["2604.19731", "2611.15480"]
+scores = [2, 3, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "Compute high-precision resurgence for a new geometry and look for non-integers. Finite, but stays within topological strings."
 
 [[problem]]
 id = "Q1004"
@@ -1868,6 +1877,10 @@ looked = "2026-12-26"
 context = "we only need the nef condition in order to get a supergravity string in the geometric setting"
 latest = ["2603.11173"]
 flag = "Long-standing question in algebraic geometry."
+scores = [2, 2, 5, 3, 4, 4, 2]
+scorers = 1
+score_note = "Search nontoric Calabi-Yau shapes for a nef class without sections. Decades old, and the easy cases already pass."
+race = true
 
 [[problem]]
 id = "Q1006"
@@ -1885,6 +1898,10 @@ state_note = "2605.24859 classifies closed four-dimensional Einstein spaces with
 looked = "2026-12-26"
 latest = ["2605.24859", "1801.10305"]
 flag = "A claimed two-symmetry result, 2610.12210, carries a withdrawal request, so it was not used."
+scores = [2, 1, 5, 4, 4, 3, 2]
+scorers = 1
+score_note = "Famous geometry problem. Numerical flows could search low-symmetry shapes, but success is very unlikely."
+race = true
 
 [[problem]]
 id = "Q1044"

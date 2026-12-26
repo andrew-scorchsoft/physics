@@ -77,9 +77,9 @@ state_note = "2611.38386 proves several causal set field theory approaches are e
 looked = "2026-12-26"
 context = "one sees that the series does not terminate, unlike the finite series of"
 latest = ["2611.38386"]
-scores = [2, 3.5, 4, 1.5, 4, 4, 3.5]
-scorers = 4
-score_note = "First calculation: evaluate both series on sprinkled causal sets and compare with the known continuum result. Finite, but inside one approach."
+scores = [2, 3.5, 4, 1.5, 4, 4, 3]
+scorers = 5
+score_note = "Compute both formulas on two-dimensional sprinklings at one order and compare with the continuum. Small, clear and little asked for."
 
 [[problem]]
 id = "Q0099"
@@ -327,9 +327,9 @@ state_note = "The source is from November 2026 with no citing papers yet. We sea
 looked = "2026-12-26"
 context_after = "there are no known interacting theories of gauge fields with such symmetries"
 latest = []
-scores = [2, 3.5, 4, 1, 5, 4, 3]
-scorers = 4
-score_note = "First calculation: impose the level-two algebra on photon amplitudes and solve order by order. Clean, but the source is new and uncited."
+scores = [2, 3.5, 4, 1, 5, 4.5, 3]
+scorers = 5
+score_note = "Extend the published algebra analysis one level and solve closure conditions. Pure algebra, but narrow interest."
 
 [[problem]]
 id = "Q0416"
@@ -791,9 +791,9 @@ state_note = "2410.11714, 2510.19085 and 2611.39085 give field descriptions for 
 looked = "2026-12-26"
 context = "A collection of perturbative fixed-points of this class, based on discrete subgroups of"
 latest = ["2410.11714", "2510.19085", "2611.39085", "2609.10972", "2603.27031"]
-scores = [2, 2.5, 2, 3.5, 3, 3, 4]
-scorers = 4
-score_note = "First calculation: match candidate field descriptions for a few more minimal models. No agreed criterion, so progress comes case by case."
+scores = [2, 2.5, 2, 3.5, 3, 3.5, 4]
+scorers = 5
+score_note = "Work through the solved list with symmetry and epsilon expansions. Cataloguing helps, but a general criterion is unclear."
 
 [[problem]]
 id = "Q0484"
@@ -1142,6 +1142,9 @@ state = "open"
 state_note = "Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found."
 looked = "2026-12-26"
 latest = ["2307.01257"]
+scores = [1, 3, 5, 2, 4, 4, 2]
+scorers = 1
+score_note = "Run a one-dimensional numerical bootstrap with unequal channels and look for larger gaps. Clean but purely internal to the subject."
 
 [[problem]]
 id = "Q1003"
@@ -1158,6 +1161,9 @@ state = "open"
 state_note = "Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found."
 looked = "2026-12-26"
 latest = []
+scores = [2, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "Interesting structural question within supersymmetric theories. A counterexample search has no obvious finite scope."
 
 [[problem]]
 id = "Q1033"

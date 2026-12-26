@@ -254,9 +254,9 @@ state_note = "The source is from December 2026 and nothing cites it yet. Six-poi
 looked = "2026-12-26"
 context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"
 latest = ["2612.39162", "2610.02124"]
-scores = [3, 3, 5, 1.5, 5, 4, 3]
-scorers = 4
-score_note = "First calculation: solve six-point factorisation conditions order by order for photon-like forces. Finite algebra testing how far symmetry fixes string theory."
+scores = [2.5, 3, 4.5, 1.5, 5, 4, 3]
+scorers = 5
+score_note = "Solve the six-point duality constraints order by order in computer algebra. Finite, but one ansatz-bound string relation."
 
 [[problem]]
 id = "Q0387"
@@ -548,9 +548,9 @@ looked = "2026-12-26"
 context_after = "A natural next step in this direction would be to revisit modified crossing rules in Chern-Simons-matter theories"
 latest = ["2210.07272"]
 flag = "The proposal predates the source"
-scores = [2, 2, 4, 3, 3, 3.5, 3]
-scorers = 4
-score_note = "Deriving the conjectured crossing rule needs new theory rather than computing. Matters mainly for two-dimensional systems."
+scores = [2, 2, 4, 3, 2.5, 3.5, 3]
+scorers = 5
+score_note = "A concrete proposal already matches known results. A symmetry derivation would help, but only for flat-world particles."
 
 [[problem]]
 id = "Q0421"
@@ -871,6 +871,9 @@ looked = "2026-12-26"
 context_after = "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes"
 latest = ["2608.05973", "2612.39333"]
 flag = "Now reachable: the needed integrals were published in December 2026."
+scores = [3, 2, 5, 4, 4, 3, 4]
+scorers = 1
+score_note = "Well-wanted formula and the integrals now exist, but assembling the six-point amplitude is heavy for four cores."
 
 [[problem]]
 id = "Q1000"
@@ -888,6 +891,9 @@ state_note = "No five-loop four-gluon form or no-go proof found. 2609.10693 show
 looked = "2026-12-26"
 context = "known at the four-point level through four loops and for five-point amplitudes at least through two loops"
 latest = ["2609.10693", "2608.05973"]
+scores = [3, 2, 5, 4, 4, 4, 3]
+scorers = 1
+score_note = "Clear and widely wanted, but the ansatz is enormous and experts with clusters have stalled."
 
 [[problem]]
 id = "Q1020"

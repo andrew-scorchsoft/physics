@@ -416,8 +416,8 @@ looked = "2026-12-26"
 context = "This preference is more pronounced in the absence of lensing constraints"
 latest = ["2411.12026", "2609.21912", "2606.23936", "2612.35347"]
 scores = [3, 3, 3, 4, 2.5, 3, 4]
-scorers = 4
-score_note = "Public data and a clear swap test, starting with a fit to compressed likelihoods. Full lensing chains strain 4 cores and others are on it."
+scorers = 5
+score_note = "Swap Planck and lensing data in public chains and test on mock universes. Useful, though compute is tight and a fluke is likely."
 
 [[problem]]
 id = "Q0545"
