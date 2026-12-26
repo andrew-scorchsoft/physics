@@ -35,6 +35,13 @@ R = np.array([[num(x) for x in l] for l in L[3:] if len(l) == 6]); fp = np.where
 dd, i6 = cKDTree(unit(c['RAJ2000'][fp], c['DEJ2000'][fp])).query(unit(R[:, 0], R[:, 1])); q = dd < np.radians(5/3600); i6 = fp[i6[q]]; R = R[q]
 for nm, v in [('own redshift', R[:, 2]), ('group redshift', np.where(np.isfinite(R[:, 3]), R[:, 3], R[:, 2]))]:
     y6 = c['DMfp'][i6]-dm(v/C); g6 = np.isfinite(y6+R[:, 4]) & (abs(y6) < 2); b, e = ols(y6[g6], R[g6, 4][:, None]); out('4', f'6dF galaxies: the same coefficient, using {nm}', f'{b[1]:+.3f}, leftover scatter {mad(e):.4f} mag (n={g6.sum()})')
+# the published group table built from those distances
+G = {}
+for l in open(f'{DATA}/other/cf4g.tsv'):
+    q = l.rstrip('\n').split('\t')
+    if q[0].strip().isdigit(): G[int(q[0])] = (int(q[1]), num(q[2]))
+o1 = np.array([G.get(int(float(a)), (0, np.nan)) for a in T[:, 0]]); q = (o1[:, 0] == 1); y1 = o1[:, 1]-dm(f('zcmb')); q &= np.isfinite(y1) & (abs(y1) < 2); b, e = ols(y1[q], f('logdist_corr')[q][:, None])
+out('4', 'group table, groups holding one SDSS galaxy: the same coefficient', f'{b[1]:+.3f}, leftover scatter {mad(e):.4f} mag (n={q.sum()})')
 # the same check without the source catalogue: at a fixed redshift, star speed and surface brightness a bigger-looking galaxy must be nearer
 et = np.where((d['velDisp'] > 70) & (d['velDisp'] < 420))[0]; w = np.where(np.isfinite(c['DMfp']) & (c['Vcmb'] > 6000))[0]
 dd, i = cKDTree(unit(d['ra'][et], d['dec'][et])).query(unit(c['RAJ2000'][w], c['DEJ2000'][w])); q = dd < np.radians(3/3600); w = w[q]; i = et[i[q]]; zc = c['Vcmb'][w]/C

@@ -84,12 +84,16 @@ def samples(D, names, n=1200):
     return out, cal
 
 
-def kuiper(phase, ref):
-    """Kuiper's V between a circular sample and a reference sample."""
-    a, b = np.sort(phase), np.sort(ref)
-    g = np.concatenate([a, b])
-    d = np.searchsorted(a, g, 'right') / len(a) - np.searchsorted(b, g, 'right') / len(b)
-    return d.max() - d.min()
+def ecdf_gaps(x, ref_sorted):
+    """Largest excess and largest deficit of the sample's running total against the reference."""
+    u = np.searchsorted(ref_sorted, np.sort(x)) / len(ref_sorted)
+    i = np.arange(len(x))
+    return np.max((i + 1) / len(x) - u), np.max(u - i / len(x))
+
+
+def kuiper(phase, ref_sorted):
+    """Kuiper's V between a circular sample and a (sorted) reference sample."""
+    return sum(ecdf_gaps(phase, ref_sorted))
 
 
 def mc_p(obs, null, side='high'):
