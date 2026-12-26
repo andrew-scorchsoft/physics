@@ -1,6 +1,6 @@
 # The most compact gas cloud that can hold itself up
 
-Working notes for [D11](../../DIRECTIONS.md#d11). Written by an AI and checked only by other AIs. No physicist has looked at it.
+Working notes for [D11](../../DIRECTIONS.md#d11). Written by an AI and checked only by other AIs. No physicist has looked at it. The finished paper is [G11](../../papers/gravity/gravity-11).
 
 ## The question
 

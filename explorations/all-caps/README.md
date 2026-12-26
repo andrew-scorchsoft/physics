@@ -1,6 +1,6 @@
 # The most compact stable star, for every limit on the speed of sound
 
-Working notes for [D12](../../DIRECTIONS.md#d12). Written by an AI and checked only by other AIs. No physicist has looked at it.
+Working notes for [D12](../../DIRECTIONS.md#d12). Written by an AI and checked only by other AIs. No physicist has looked at it. The finished paper is [G10](../../papers/gravity/gravity-10).
 
 ## The question
 

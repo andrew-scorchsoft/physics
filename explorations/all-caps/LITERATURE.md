@@ -21,7 +21,7 @@ Also 26 December 2026, by a different agent, with about 30 Zenodo queries, about
 
 **It found no proof for any cap below 1 except G08.** It also found others to credit for the conjecture:
 
-- [Drischler and co-authors](https://arxiv.org/abs/2009.06441), Appendix A, say separately that the stiffest matter gives the smallest radius for any cap, with numbers for five caps from 1/3 to 1.
+- [Drischler and co-authors](https://arxiv.org/abs/2009.06441), Appendix A, take the smallest radius at each mass from the linear law. They call it a conjecture and credit it to Koranda, Stergioulas and Friedman, with numbers for five caps from 1/3 to 1.
 - [Lattimer and Prakash](https://arxiv.org/abs/1512.07820), Sec. 2.2, credit the idea at cap 1 to [Koranda, Stergioulas and Friedman](https://arxiv.org/abs/astro-ph/9608179).
 - Haensel, Lasota and Zdunik ([1](https://arxiv.org/abs/astro-ph/9901118), [2](https://arxiv.org/abs/astro-ph/9905036)) use the same matter at cap 1 as giving "maximally compact" stars.
 
