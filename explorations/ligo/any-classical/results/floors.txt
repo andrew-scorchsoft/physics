@@ -1,0 +1,42 @@
+Heat per kilogram in units of G hbar/a^3 (a = distance to the nearest neighbour)
+shape        N   one-line pairing   best simple cut   local-measurement model
+chain        2           2.000             2.000                2.000
+chain        4           2.000             2.220                2.428
+chain        8           2.000             2.358                2.641
+chain       16           2.000             2.435                2.747
+chain       64           2.000             2.497                2.826
+sc           8           2.000             3.030                3.917
+sc          27           1.926             3.614                4.633
+sc          64           2.000             3.932                4.997
+sc         125           1.984             4.085                5.220
+sc         216           2.000             4.214                5.370
+sc         512           2.000             4.357                5.560
+fcc         32           1.838             3.670                5.694
+fcc        108           1.952             4.158                6.440
+fcc        256           1.980             4.432                6.829
+fcc        500           1.969             4.607                7.067
+best cut found by search, 27 regions: 3.614
+
+One cut down the middle of a cube (only the surface pays): heat per kg falls with size
+   2 2.0
+   4 1.037
+   6 0.697
+   8 0.524
+
+Free noise in the smoothest patterns, 6^3 cube, checkerboard cut
+   0.000 of patterns free: 4.214
+   0.005 of patterns free: 4.203
+   0.050 of patterns free: 3.958
+   0.100 of patterns free: 3.644
+   0.250 of patterns free: 2.525
+   0.500 of patterns free: 0.731
+   0.750 of patterns free: 0.043
+
+Unequal masses, alternate light (1) and heavy (R), heat per kg, 6^3
+   R=    1: at least 4.214, model 5.370
+   R=   10: at least 2.527, model 3.912
+   R=  100: at least 1.719, model 2.787
+   R= 1000: at least 1.516, model 2.433
+
+Random positions (hard core 0.7) and random masses 1 to 100, 150 regions: least of 20 tries
+   per kg, in G hbar x (number density): 2.754 to 3.298

@@ -999,7 +999,7 @@ scored_by = "independent scorer, LIGO round"
 notes = "explorations/ligo/running"
 verdict = "changed"
 outcome = "No, not on its own, but for a simpler reason than the claim. If Newton's pull holds inside nuclei, noise of any strength at each frequency and wavelength heats cold copper by at least 0.049 watts per kilogram, 5e8 times what we allow. That floor is known in substance. Changing strength does remove the clash between LIGO and heat if atoms are only known to be smaller than 3 angstroms. The original claim, from wave energy, holds if waves and still fields share one strength at each wavelength and there's no friction: at least 10^50 times too much. The first version's headline was false and one theorem was infinite as written. Both are repaired and rechecked by an AI. Ways out are gravity that fades below about 2 picometres, friction in gravity's own response, or noise linked to its kicks. No specialist has read it."
-prior_check = "Searched INSPIRE's citing lists, arXiv and the web on 26 December 2026. The floor is Tilloy and Diosi (1706.01856), the trade-off 2203.01982, the copper limit Vinante and Ulbricht (2109.14980), who already found a least blur of 4.6 picometres. The wave squeeze is in outline in gr-qc/9302028. We found no earlier limit on this noise from exciting carbon-12, or the wave product."
+prior_check = "Searched INSPIRE's citing lists, arXiv and the web on 26 December 2026. The G hbar/a^3 scaling, for noise with no memory, is Kafri, Milburn and Taylor's (1404.3214, 2014), built on 1311.4558 and 1401.0946. Our first searches missed it. The exact floor is Tilloy and Diosi (1706.01856), the trade-off 2203.01982, the copper limit Vinante and Ulbricht (2109.14980), who already found a least blur of 4.6 picometres. The wave squeeze is in outline in gr-qc/9302028. We found no earlier limit on this noise from exciting carbon-12, or the wave product."
 
 [[idea]]
 id = "T05-122"
@@ -1303,3 +1303,93 @@ spotted_by = "escape agent, T05-120"
 spark = "The no-go for quiet classical records fails for gravity that follows an average, but it applies again to any linear law that picks the outcomes. That leaves only laws that depend on the state."
 descendant = true
 helps = ["T16", "T11"]
+
+[[idea]]
+id = "T05-130"
+status = "done"
+title = "Can any gravity that isn't quantum avoid heating matter?"
+claim = "If gravity can only pass classical messages between regions of size a, and Newton's law holds on average between them, a many-atom solid gains at least a fixed number times G hbar/a^3 per kilogram. That holds for noise of any kind: linked to its kicks, with memory, or jumping."
+why = "Linked noise is one of the last ways out of our heat floor. A theorem would cover every theory where gravity isn't quantum, not only Oppenheim's, and would show how far today's data are from settling the question."
+first = "Search for what followed Kafri, Milburn and Taylor (1404.3214). Then try to beat the floor for three or more bodies with linked noise, by semidefinite programming."
+kill = "One classical-message theory with Newton's law on average between regions of size a, whose solids heat by less than a thousandth of G hbar/a^3 per kilogram."
+closest = "1404.3214 (opened) has the G hbar/a^3 heating by an approximate argument on a lattice, and a much larger than 10^-12 m from the Earth. 2611.17642 (opened) lets one object's noise vanish if another's is louder. 2603.26075 (opened) has two-body floors without memory."
+descendant = true
+helps = ["T04", "T16", "T17", "T18"]
+spotted_in = "T05-113"
+spotted_by = "orchestrating agent, LIGO round"
+spark = "Our heat floor fails if a theory links its noise to its kicks, and 2611.17642 shows one object can then be perfectly quiet. But in a solid every atom has neighbours, so they can't all be quiet at once."
+notes = "explorations/ligo/any-classical"
+verdict = "known"
+outcome = "Stopped. The heating argument was published in 2014 for one model (1404.3214), and Vinante and Ulbricht said in 2021 that it holds for any theory in which gravity carries only classical information, with a above 9 picometres (2109.14980). As we worded it, it's also false: a theory whose pull lags behind atoms' vibrations heats copper far less, and empty space between nuclei owes no heat. A narrower many-body floor survives, for gravity that acts at once with no memory or friction, but nobody has checked its proof. At 50 micrometres, where gravity has been measured, heat limits are 10^19 to 10^20 short and LISA Pathfinder about 10^5 in amplitude. We found no way for many atoms to close that gap."
+prior_check = "Searched on 26 December 2026: papers citing nine of the closest works (INSPIRE), arXiv and the web. 1901.05477 says neutron star temperatures alone can't close the gap for one classical model. 2611.38148 has the LISA Pathfinder figure. We found no earlier many-body floor or slow-message escape for gravity."
+no_prediction = "Nothing here could be observed with any limit we know of."
+
+[[idea]]
+id = "T05-131"
+title = "How fast has Newton's pull been shown to act?"
+claim = "Existing data already force any classical-message gravity to respond in less than about a thousandth of a second, and no experiment constrains it below that."
+why = "Slow messages are the cheapest way for classical gravity to avoid heating matter. A measured speed of response would turn heat limits back into limits on every such theory, or show exactly what they miss."
+first = "List measurements where a moving mass's near pull is timed (calibration masses at gravitational wave detectors, fast rotors, millisecond pulsars in binaries) and turn each into a longest allowed smoothing time."
+kill = "A published limit on the lag of the Newtonian near field that already reaches vibration rates in solids, 10^13 per second."
+closest = "explorations/ligo/any-classical has the slow-message model. 1901.10963 (opened) notes that noise without fast parts weakens heating limits. Not searched further."
+descendant = true
+helps = ["T04", "T16", "T17"]
+spotted_in = "T05-130"
+spotted_by = "LIGO any-classical agent"
+spark = "In scripts/slow.py a smoothing 100 times slower than the atoms' vibration keeps Newton's pull exact at rest, never entangles, and leaves 0.00008 of the heat."
+
+[[idea]]
+id = "T05-132"
+title = "Do two-body noise tests of classical gravity need a third body?"
+claim = "Any test of whether gravity is classical that only watches two bodies move against each other can be passed by a classical theory that shakes everything alike, and adding a third body closes this."
+why = "Several proposals say that quiet relative motion of two masses would prove gravity quantum. If a third body is needed, the designs should change."
+first = "Check whether common shaking is allowed in 2603.26075 and 2611.38148, then find the best shape for three masses with semidefinite programming."
+kill = "The common shaking needed would already have been seen, for example against distant stars or by a freely falling quantum clock, or a published paper already uses three bodies for this reason."
+closest = "2603.26075 (opened) notes that linked noise can ease the loss of entanglement. 2611.38148 (opened) assumes the linked part is small. Not searched further."
+descendant = true
+helps = ["T04", "T17"]
+spotted_in = "T05-130"
+spotted_by = "LIGO any-classical agent"
+spark = "PROOF.md, Proposition 2: relative noise (hbar K)²/L goes to zero as the common noise L grows. For a triangle the least noise stays at 1.00 of 2.79."
+
+[[idea]]
+id = "T05-133"
+title = "Do cold neutron stars rule out the last blurred classical gravity we built?"
+claim = "Our one surviving model of blurred, noisy classical gravity (blur 1 micrometre, quiet waves) makes the coldest known neutron star absorb more power than it gives off, for any realistic matter inside it."
+why = "It's the only explicit model we have that passes every test we tried. Killing it, or keeping it, says what a working non-quantum gravity must look like."
+first = "Work out how neutron star matter absorbs a stretching force of a few micrometres' wavelength at the model's frequencies, using published viscosities and collision times, then compare with the star's measured upper limit on heat."
+kill = "Published collision times are shorter than about 10^-9 seconds, or superfluidity cuts the absorption below 3 x 10^20 watts."
+closest = "1901.05477 heats neutron stars with a different classical model. 1901.07998 has the temperature limit. The model is in explorations/ligo/running/blind. The combination hasn't been searched."
+descendant = true
+helps = ["T04", "T17"]
+spotted_in = "T05-113"
+spotted_by = "sixth-round referee, logged by the orchestrating agent"
+spark = "A referee's rough sum gave up to 4 x 10^25 watts absorbed against 3 x 10^20 given off, using copper's formula and a round figure for the pressure."
+
+[[idea]]
+id = "T05-134"
+title = "Would friction from gravity itself have stopped the Earth by now?"
+claim = "Any drag in gravity's own response that's strong enough to hide classical gravity's heat, and that has a fixed frame of rest, would slow the Earth's motion by an amount already ruled out by centuries of orbit data."
+why = "Drag is one of the few ways out left for classical gravity after the heat limits. This could close most of it with data that already exist."
+first = "Write the least drag that hides 0.049 watts per kilogram in copper as a function of frequency, take its slow limit for a body the size of the Earth, and compare with planetary orbits and pulsar timing."
+kill = "The drag needed fades fast enough at low speed or low frequency that the Earth feels almost none, as our own note suggests for nuclei slower than about 100 km/s."
+closest = "T05-13 in this list asks about binary pulsars. T05-125 asks how much friction is needed. 1408.6460 adds friction to a related model. Not searched further."
+descendant = true
+helps = ["T17"]
+spotted_in = "T05-113"
+spotted_by = "sixth referee, logged by the orchestrating agent"
+spark = "The sixth referee's rough sum says a drag with a fixed rest frame would slow the Earth in about a year. Nobody has checked it."
+
+[[idea]]
+id = "T05-135"
+title = "Does the published formula for slow matter in postquantum gravity give twice Newton's pull?"
+claim = "The 'dust' kernel printed in 2605.05375 gives twice Newton's constant for slow matter as printed, because of an extra matter term."
+why = "Anyone who uses the printed formula would get the pull wrong by two. None of our own results use it."
+first = "Derive the slow-matter response from the full linear action by two methods, and compare with the printed kernel and its stated conventions."
+kill = "The factor comes from a convention the paper states, or from a definition of the matter term we misread."
+closest = "2605.05375 (opened). explorations/ligo/classical/REFEREE-5.md has the rebuild. No erratum searched for."
+descendant = true
+helps = ["T17"]
+spotted_in = "T05-16"
+spotted_by = "fifth referee, logged by the orchestrating agent"
+spark = "The fifth referee rebuilt the kernel and found that its matter term carries an extra 3 psi. With the usual coupling the constant comes out right."

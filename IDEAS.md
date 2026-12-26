@@ -83,6 +83,12 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-120 · Can non-quantum gravity live with quantum matter and still leave empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-120) | explorations/wave-2/t05-107 | Done |
 | Not scored yet | [T05-121 · Can one universal rule for quantum outcomes keep empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-121) | explorations/quiet-vacuum | Not started |
+| Not scored yet | [T05-130 · Can any gravity that isn't quantum avoid heating matter?](explorations/thousand-directions/territories/T05.md#t05-130) | T05-113 | Done |
+| Not scored yet | [T05-131 · How fast has Newton's pull been shown to act?](explorations/thousand-directions/territories/T05.md#t05-131) | T05-130 | Not started |
+| Not scored yet | [T05-132 · Do two-body noise tests of classical gravity need a third body?](explorations/thousand-directions/territories/T05.md#t05-132) | T05-130 | Not started |
+| Not scored yet | [T05-133 · Do cold neutron stars rule out the last blurred classical gravity we built?](explorations/thousand-directions/territories/T05.md#t05-133) | T05-113 | Not started |
+| Not scored yet | [T05-134 · Would friction from gravity itself have stopped the Earth by now?](explorations/thousand-directions/territories/T05.md#t05-134) | T05-113 | Not started |
+| Not scored yet | [T05-135 · Does the published formula for slow matter in postquantum gravity give twice Newton's pull?](explorations/thousand-directions/territories/T05.md#t05-135) | T05-16 | Not started |
 | Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
 | Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |

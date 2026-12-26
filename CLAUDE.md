@@ -44,7 +44,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **Before you call anything new**
 - Check whether someone got there first, every time. Search again once you have the final result, because it's rarely the claim you started with.
-- Search for the idea, not just our words for it: other names, other fields, the general theorem it might be a case of, and papers that cite the closest one. Include arXiv, GitHub and the last few weeks.
+- Search for the idea, not just our words for it: other names, other fields, the general theorem it might be a case of, papers that cite the closest one, and the papers it cites. Include arXiv, GitHub and the last few weeks.
 - Open the closest papers and say exactly what they have and what we add. If one has it, credit it, mark ours KNOWN and move on.
 - Write "we found no earlier example", with what you searched and when. Never write "first", "new" or "novel" on its own.
 
