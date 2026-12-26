@@ -80,6 +80,7 @@
 - **In the authors' words:** "would not be that relevant for the issue of information loss and the S-matrix would be unitary" ... "Although the consensus in LQG favors this possibility, this issue is open" [2301.01309](https://arxiv.org/abs/2301.01309) (2023), Discussion.
 - **What would settle it:** A calculation of the full evolution from collapse to final radiation, showing whether the final state is pure for distant observers.
 - **Is it still open?** 2411.03125 argues that the black-to-white hole picture keeps information, and 2510.11921 uses islands on loop-inspired holes. Neither abstract reports a full collapse-to-radiation calculation with a pure final state. Looked on 2026-12-26.
+- **Also named in:** [2502.04252](https://arxiv.org/abs/2502.04252)
 - **Later papers opened:** [2411.03125](https://arxiv.org/abs/2411.03125), [2510.11921](https://arxiv.org/abs/2510.11921)
 
 <a id="q0052"></a>
@@ -212,6 +213,7 @@
 - **In the authors' words:** "It would be interesting to understand more precisely what the horizon means from the gauge theory point of view" [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200) (1997), Abstract or front matter.
 - **What would settle it:** A quantity defined only in the boundary theory that locates the horizon for a black hole changing in time, checked against the gravity answer.
 - **Is it still open?** 2408.12642 defines horizons through nested boundary algebras and applies this to hot gauge theory. 1605.01070 rebuilds the outside geometry from boundary data. We found no check for a black hole changing in time. Looked on 2026-12-26.
+- **Also named in:** [2603.12199](https://arxiv.org/abs/2603.12199)
 - **Later papers opened:** [2408.12642](https://arxiv.org/abs/2408.12642), [1605.01070](https://arxiv.org/abs/1605.01070)
 
 <a id="q0224"></a>
@@ -331,7 +333,7 @@
 - **In the authors' words:** "The status of the weak cosmic censorship conjecture(s) in any reasonable form is open" [2205.01680](https://arxiv.org/abs/2205.01680) (2022), Cosmic censorship: From Penrose to.
 - **What would settle it:** A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions.
 - **Is it still open?** Searched for generic proofs or stable counterexamples. 2607.07134 builds naked singularities with scalar matter without symmetry, and 2605.16235 finds some stable only for limited-smoothness data. The generic question stays open. Looked on 2026-12-26.
-- **Also named in:** [2005.07032](https://arxiv.org/abs/2005.07032), [gr-qc/9808043](https://arxiv.org/abs/gr-qc/9808043), [2505.17220](https://arxiv.org/abs/2505.17220), [2501.13180](https://arxiv.org/abs/2501.13180)
+- **Also named in:** [2005.07032](https://arxiv.org/abs/2005.07032), [gr-qc/9808043](https://arxiv.org/abs/gr-qc/9808043), [2505.17220](https://arxiv.org/abs/2505.17220), [2501.13180](https://arxiv.org/abs/2501.13180), [1604.06465](https://arxiv.org/abs/1604.06465)
 - **Later papers opened:** [2607.07134](https://arxiv.org/abs/2607.07134), [2605.16235](https://arxiv.org/abs/2605.16235), [2204.09891](https://arxiv.org/abs/2204.09891)
 - **Note from the check:** Very broad, famous question.
 

@@ -47,7 +47,7 @@
 - **In the authors' words:** "A central open question is whether spin foams have a continuum limit that removes this ambiguity, and which theory this limit describes" [2612.40411](https://arxiv.org/abs/2612.40411) (2026), Introduction.
 - **What would settle it:** Showing that a spin foam model has a well-defined refinement limit and computing its long-distance behaviour.
 - **Is it still open?** Searched spin foam continuum and refinement papers. 2603.16999 calls the continuum limit a central open problem and proves a no-go result for some strong notions of it. Looked on 2026-12-26.
-- **Also named in:** [2104.04394](https://arxiv.org/abs/2104.04394), [1703.09149](https://arxiv.org/abs/1703.09149)
+- **Also named in:** [2104.04394](https://arxiv.org/abs/2104.04394), [1703.09149](https://arxiv.org/abs/1703.09149), [2207.02881](https://arxiv.org/abs/2207.02881)
 - **Later papers opened:** [2603.16999](https://arxiv.org/abs/2603.16999), [2612.40411](https://arxiv.org/abs/2612.40411)
 
 <a id="q0017"></a>
@@ -103,7 +103,7 @@
 - **In the authors' words:** "there is a reasonable chance that the lattice theory, apart from a IR limit, also has a non-trivial UV limit, but clearly the quality of the data is such that this is not settled yet" [2408.07808](https://arxiv.org/abs/2408.07808) (2024), Discussion.
 - **What would settle it:** Larger simulations near the phase boundaries that show scaling to zero block size with stable critical exponents, or its absence.
 - **Is it still open?** Searched CDT scaling and fixed points. 2411.02330 shows how to identify the ultraviolet limit with the functional method's, but no simulation found that confirms a continuum limit with stable exponents. Looked on 2026-12-26.
-- **Also named in:** [1905.08669](https://arxiv.org/abs/1905.08669)
+- **Also named in:** [1905.08669](https://arxiv.org/abs/1905.08669), [2303.13120](https://arxiv.org/abs/2303.13120)
 - **Later papers opened:** [2411.02330](https://arxiv.org/abs/2411.02330)
 
 <a id="q0024"></a>
@@ -115,6 +115,7 @@
 - **In the authors' words:** "it is unclear to us if this can be directly compared to the corresponding critical exponent obtained using the FRG approach" ... "we do not know the precise connection between our correlation length" [2408.07808](https://arxiv.org/abs/2408.07808) (2024), The putative UV limit.
 - **What would settle it:** A derived or measured map between the two scales, tested by both methods giving the same value for one physical quantity.
 - **Is it still open?** 2411.02330 uses a two-point function to define a correlation length and match the infrared and ultraviolet limits of CDT to those of the functional method. No quantity found on which both methods agree numerically. Looked on 2026-12-26.
+- **Also named in:** [2411.00938](https://arxiv.org/abs/2411.00938)
 - **Later papers opened:** [2411.02330](https://arxiv.org/abs/2411.02330)
 
 <a id="q0026"></a>
@@ -149,7 +150,7 @@
 - **In the authors' words:** "this construction requires a number of choices in the gravitational part of the quantum Hamiltonian constraint, and the physical meaning and implications of these choices still remain unclear" ... "these choices led to well-defined quantum constraints that could be imposed without anomalies" [2104.04394](https://arxiv.org/abs/2104.04394) (2021), Discussion.
 - **What would settle it:** Constructing an operator for real spacetime gravity whose algebra matches the classical one, and showing how much freedom is left.
 - **Is it still open?** Searched constraint algebra and anomaly papers. An exact, anomaly-free quantisation exists only for the simpler Euclidean U(1)^3 model (2207.08302). None found for full Lorentzian gravity. Looked on 2026-12-26.
-- **Also named in:** [gr-qc/9710008](https://arxiv.org/abs/gr-qc/9710008)
+- **Also named in:** [gr-qc/9710008](https://arxiv.org/abs/gr-qc/9710008), [1908.10600](https://arxiv.org/abs/1908.10600), [1905.00001](https://arxiv.org/abs/1905.00001)
 - **Later papers opened:** [2207.08302](https://arxiv.org/abs/2207.08302), [2207.08299](https://arxiv.org/abs/2207.08299)
 
 <a id="q0031"></a>
@@ -239,6 +240,7 @@
 - **In the authors' words:** "is supported by a variety of arguments from black-hole physics, string theory and holography, and it would be interesting to explore this foundational issue further in the direction that we have outlined in this paper" [2107.06897](https://arxiv.org/abs/2107.06897) (2021), Conclusions.
 - **What would settle it:** Showing that symmetry-breaking terms are always produced in asymptotically safe gravity with matter, or that an exact global symmetry survives.
 - **Is it still open?** 2110.09566 proves shift-symmetric scalar interactions form a closed set under the flow, so that symmetry can survive there. 2012.07868 finds evidence against Z_n symmetries with n above 4. Black hole and topology effects remain unsettled (2407.09595). Looked on 2026-12-26.
+- **Also named in:** [2009.13543](https://arxiv.org/abs/2009.13543), [2212.07456](https://arxiv.org/abs/2212.07456)
 - **Later papers opened:** [2110.09566](https://arxiv.org/abs/2110.09566), [2012.07868](https://arxiv.org/abs/2012.07868), [2407.09595](https://arxiv.org/abs/2407.09595)
 
 <a id="q0050"></a>
@@ -261,6 +263,7 @@
 - **In the authors' words:** "In particular, the meaning of $\gamma$ is unclear" [gr-qc/9710008](https://arxiv.org/abs/gr-qc/9710008) (1997), Physical.
 - **What would settle it:** A prediction that depends on the number and can be measured, or a proof that it drops out of every physical result.
 - **Is it still open?** Searched Immirzi parameter papers, including running (1402.4854) and black hole entropy. 2508.18324 claims to derive its value while 2612.40411 finds it drops out in one limit. No agreed answer. Looked on 2026-12-26.
+- **Also named in:** [2005.02208](https://arxiv.org/abs/2005.02208)
 - **Later papers opened:** [1402.4854](https://arxiv.org/abs/1402.4854), [2508.18324](https://arxiv.org/abs/2508.18324), [2612.40411](https://arxiv.org/abs/2612.40411)
 
 <a id="q0056"></a>
@@ -283,7 +286,7 @@
 - **In the authors' words:** "Understanding in what precise sense the continuum limits of such discrete causal sets are smooth Lorentzian manifolds is one of the major challenges within the causal set program" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Connecting discrete and continuous worlds: causal sets versus Lorentzian manifol.
 - **What would settle it:** A precise convergence theorem showing that causal sets approach a unique smooth spacetime, with clear conditions.
 - **Is it still open?** 2607.05840 proves that two well-conditioned embeddings of one causal set are nearly isometric, with an explicit error that vanishes at high density, and that random sprinklings almost surely qualify. 2507.01907 proves a related probabilistic version. Looked on 2026-12-26.
-- **Also named in:** [2405.14059](https://arxiv.org/abs/2405.14059)
+- **Also named in:** [2405.14059](https://arxiv.org/abs/2405.14059), [2009.02951](https://arxiv.org/abs/2009.02951)
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840), [2507.01907](https://arxiv.org/abs/2507.01907), [2503.01719](https://arxiv.org/abs/2503.01719)
 - **Note from the check:** Recent preprint, not independently checked. 2503.01719 shows one way of stating the conjecture is false, so the wording of the definition matters.
 
@@ -296,6 +299,7 @@
 - **In the authors' words:** "We do not know whether these limits are sharp" ... "so two-layer causal sets are suppressed by a factor of order" [2405.14059](https://arxiv.org/abs/2405.14059) (2024), Suppression of ``bad'' causal sets.
 - **What would settle it:** An exact asymptotic evaluation of the sum over two-layer sets just below the threshold, or an improved bound.
 - **Is it still open?** Searched layered-set suppression and papers citing the source. 2311.18238 completes the proof of suppression above an order-one multiple of the Planck scale. Nothing found that settles what happens below the bound. Looked on 2026-12-26.
+- **Also named in:** [1902.00391](https://arxiv.org/abs/1902.00391)
 - **Later papers opened:** [2311.18238](https://arxiv.org/abs/2311.18238)
 
 <a id="q0061"></a>

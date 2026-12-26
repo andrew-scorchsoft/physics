@@ -346,7 +346,7 @@
 - **In the authors' words:** "sub-stringy distances to the O-plane sources where the curvature and the dilaton diverge and string corrections blow up" ... "It would be important to understand better what happens in this near-source region" [2107.00019](https://arxiv.org/abs/2107.00019) (2021), Conclusions.
 - **What would settle it:** A solution valid near and far from the planes, or a proof that the two regions cannot be joined.
 - **Is it still open?** 2003.06274 gives localised solutions at leading order, and 2611.31660 finds the next corrections consistent, even where planes cross. 2611.38944 avoids crossings altogether. The region right next to the planes is still unresolved. Looked on 2026-12-26.
-- **Also named in:** [2311.12105](https://arxiv.org/abs/2311.12105)
+- **Also named in:** [2311.12105](https://arxiv.org/abs/2311.12105), [1906.05225](https://arxiv.org/abs/1906.05225)
 - **Later papers opened:** [2611.38944](https://arxiv.org/abs/2611.38944), [2611.31660](https://arxiv.org/abs/2611.31660), [2202.13431](https://arxiv.org/abs/2202.13431), [2003.06274](https://arxiv.org/abs/2003.06274)
 
 <a id="q0206"></a>
@@ -969,7 +969,7 @@
 - **In the authors' words:** "Despite the tight web of hints and consistency checks like these, actually formulating M-theory remains an open problem" [2008.08544](https://arxiv.org/abs/2008.08544) (2020), Introduction and overview.
 - **What would settle it:** A full quantum theory built on that rule that gives a known M-theory result it wasn't designed to give, or a condition it gets wrong.
 - **Is it still open?** Later papers not checked yet. 
-- **Also named in:** [1904.10207](https://arxiv.org/abs/1904.10207), [2002.07737](https://arxiv.org/abs/2002.07737)
+- **Also named in:** [1904.10207](https://arxiv.org/abs/1904.10207), [2002.07737](https://arxiv.org/abs/2002.07737), [1903.02834](https://arxiv.org/abs/1903.02834)
 
 <a id="q0915"></a>
 ### Q0915 · Is a simpler theory really a slice of ten-dimensional supergravity?

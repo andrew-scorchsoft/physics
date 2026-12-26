@@ -58,7 +58,7 @@
 - **In the authors' words:** "a rigorous proof of all holographic entropy inequalities in a general bulk spacetime without any topological or geometrical restrictions remains an open question" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Conclusion and discussion.
 - **What would settle it:** A general proof for changing spacetimes, or one that breaks a known inequality.
 - **Is it still open?** 2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found. Looked on 2026-12-26.
-- **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
+- **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287), [2203.07117](https://arxiv.org/abs/2203.07117)
 - **Later papers opened:** [2407.07165](https://arxiv.org/abs/2407.07165), [2601.09987](https://arxiv.org/abs/2601.09987), [2602.04888](https://arxiv.org/abs/2602.04888), [2601.09989](https://arxiv.org/abs/2601.09989), [2508.21823](https://arxiv.org/abs/2508.21823), [2502.09894](https://arxiv.org/abs/2502.09894)
 
 <a id="q0105"></a>

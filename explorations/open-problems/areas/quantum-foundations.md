@@ -59,6 +59,7 @@
 - **In the authors' words:** "it would be important to understand if, in the continuum limit, one can get rid of the divergences which plague the relativistic CSL model" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Generalizations of the CSL model and relativistic models.
 - **What would settle it:** A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return.
 - **Is it still open?** Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found. Looked on 2026-12-26.
+- **Also named in:** [0711.0035](https://arxiv.org/abs/0711.0035)
 - **Later papers opened:** [2507.06954](https://arxiv.org/abs/2507.06954), [2610.10980](https://arxiv.org/abs/2610.10980), [2012.02627](https://arxiv.org/abs/2012.02627), [2506.07959](https://arxiv.org/abs/2506.07959)
 
 <a id="q0309"></a>

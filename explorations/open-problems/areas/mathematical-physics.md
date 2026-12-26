@@ -58,6 +58,7 @@
 - **In the authors' words:** "even though the exact value of $\beta_d$ is unknown, by knowing that it is smaller than one" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Proper times in Minkowski spacetimes.
 - **What would settle it:** A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it.
 - **Is it still open?** Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found. Looked on 2026-12-26.
+- **Also named in:** [1510.05612](https://arxiv.org/abs/1510.05612)
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
 - **Note from the check:** Maths literature on random partial orders was only lightly searched.
 

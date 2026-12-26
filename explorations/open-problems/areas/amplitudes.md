@@ -206,6 +206,7 @@
 - **In the authors' words:** "Here we conjecture that this duality persists to all quantum loop orders" [1004.0476](https://arxiv.org/abs/1004.0476) (2010), Abstract or front matter.
 - **What would settle it:** A proof that the arrangement exists at every loop order, or a specific amplitude for which it provably cannot.
 - **Is it still open?** For pure gluons, local arrangements are ruled out at two loops with four gluons (2309.16558) and, in a preprint, at one loop with six (2609.10693). The double copy still works with extra correction terms (2108.03030). Supersymmetric theories remain unproven. Looked on 2026-12-26.
+- **Also named in:** [1901.08563](https://arxiv.org/abs/1901.08563)
 - **Later papers opened:** [2309.16558](https://arxiv.org/abs/2309.16558), [2609.10693](https://arxiv.org/abs/2609.10693), [2108.03030](https://arxiv.org/abs/2108.03030), [2608.05973](https://arxiv.org/abs/2608.05973)
 - **Note from the check:** The strong form looks false for pure gluon theory; the answer depends on whether non-local pieces are allowed.
 

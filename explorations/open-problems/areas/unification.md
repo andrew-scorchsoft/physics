@@ -25,7 +25,7 @@
 - **In the authors' words:** "consistent QG theory is an open question" ... "According to the String Lamppost Principle, all such" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Introduction.
 - **What would settle it:** A proof that general consistency rules leave only string theory's set, or a consistent quantum gravity whose low-energy theory lies outside it.
 - **Is it still open?** Agreement with string theory has been tested in some highly supersymmetric or high-dimensional cases, for example bounds in six dimensions (2411.19155). 2612.25350 finds asymptotic safety breaks a swampland rule. No general proof found. Looked on 2026-12-26.
-- **Also named in:** [2107.06897](https://arxiv.org/abs/2107.06897)
+- **Also named in:** [2107.06897](https://arxiv.org/abs/2107.06897), [2102.01111](https://arxiv.org/abs/2102.01111), [2502.12290](https://arxiv.org/abs/2502.12290)
 - **Later papers opened:** [2411.19155](https://arxiv.org/abs/2411.19155), [2612.25350](https://arxiv.org/abs/2612.25350)
 
 <a id="q0045"></a>

@@ -184,6 +184,7 @@
 - **In the authors' words:** "to be unique given the features of the model that have already been deduced from the bulk analysis" ... "It would be interesting to compute such correlators and test this expectation" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
 - **What would settle it:** The same three- and four-point functions calculated on both sides, beyond those used to set up the proposal.
 - **Is it still open?** 2504.20227 matches three-point functions for the superstring at second order in the deformation, and 2510.15732 matches part of the four-point functions. A complete match was not found. Looked on 2026-12-26.
+- **Also named in:** [2404.07296](https://arxiv.org/abs/2404.07296)
 - **Later papers opened:** [2504.20227](https://arxiv.org/abs/2504.20227), [2510.15732](https://arxiv.org/abs/2510.15732), [2312.05317](https://arxiv.org/abs/2312.05317)
 
 <a id="q0096"></a>

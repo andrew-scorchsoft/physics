@@ -34,6 +34,7 @@
 - **In the authors' words:** "the connection between LQC and the full theory of LQG has been a long-term open problem" [2101.07659](https://arxiv.org/abs/2101.07659) (2021), Introduction.
 - **What would settle it:** Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase.
 - **Is it still open?** A bounce appears in the one-vertex model of quantum-reduced loop gravity (2604.00999), and a spin foam model on two hypercubes resembles one (2402.07984). Neither is the full theory with controlled errors. Looked on 2026-12-26.
+- **Also named in:** [1906.02759](https://arxiv.org/abs/1906.02759), [1910.04710](https://arxiv.org/abs/1910.04710)
 - **Later papers opened:** [2604.00999](https://arxiv.org/abs/2604.00999), [2402.07984](https://arxiv.org/abs/2402.07984)
 
 <a id="q0216"></a>
