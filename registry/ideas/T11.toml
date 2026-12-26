@@ -645,6 +645,7 @@ spark = "DEAD-ENDS.md there drops this game because a second-moment bound was to
 
 [[idea]]
 id = "T11-105"
+status = "active"
 title = "Is entanglement still the exact price when the two settings are independent?"
 claim = "For many copies of a pure entangled state, the most Bell evidence per copy is still the entanglement entropy when each side picks its setting independently."
 why = "Van Dam, Gill and Grunwald regarded independent settings as the right case, and it's how careful Bell tests are run. Our proof needs correlated settings."
@@ -659,6 +660,7 @@ spark = "A reviewer noticed that our lower bound uses strongly correlated settin
 
 [[idea]]
 id = "T11-106"
+status = "active"
 title = "Play the Clifford game on a real quantum computer"
 claim = "A current machine can win the hidden-measurement game often enough on 15 to 30 pairs to give more evidence per run than ideal CHSH tests on the same pairs."
 why = "Published Bell tests on quantum computers build up evidence over many runs. Here one run could carry several bits."
