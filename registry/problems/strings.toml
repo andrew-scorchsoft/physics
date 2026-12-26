@@ -1562,3 +1562,315 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "the relation between the topological string free energy and the prepotential of the supergravity effective action"
+
+[[problem]]
+id = "Q0947"
+title = "Can string theory have a symmetry broken only by quantum tunnelling?"
+question = "Quantum gravity is thought to forbid exact global symmetries, and an axion can only solve the strong force's puzzle if its near-symmetry is broken extremely weakly. Tunnelling events called instantons could do the breaking. Is there any string universe where instantons are the only thing that breaks such a symmetry?"
+quote = "with all charges on the right-hand side continuously deformable into one another, appears to be an open question"
+paper = "2012.00009"
+where = "Chiral Fermions"
+year = 2020
+cites = 142
+settled_by = "An explicit string construction, or an argument that another kind of breaking always appears as well."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0987"
+title = "Do time loops in string theory make sense of impossible energies?"
+question = "Some solvable changes to a two-dimensional quantum theory give energies that are complex numbers, which seems to be nonsense. Their gravity twins contain paths that loop back in time at just the same point. Does string theory remove both problems, or must such theories be thrown out?"
+quote = "It would be interesting to understand this connection better, and see if holography sheds any light on the fate of CTC's in string theory and field theory."
+paper = "1905.00051"
+where = "Abstract or front matter"
+year = 2019
+cites = 120
+settled_by = "A complete, probability-conserving version of one such theory, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0989"
+title = "How does a black hole turn into a cloud of string?"
+question = "As a small black hole in string theory heats up towards the string's top temperature, it should turn smoothly into a tangle of vibrating strings. Its mass is known in the two extremes, a large black hole and a string-sized one. What happens in between, and is the change smooth?"
+quote = "The interpolating behavior remains an open problem."
+paper = "2210.12033"
+where = "Relation to large Euclidean black holes"
+year = 2022
+cites = 33
+settled_by = "An exact or numerical solution of the string equations that follows the mass between the two extremes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we can compute the ADM mass both for large black holes"
+
+[[problem]]
+id = "Q0990"
+title = "What is string theory's full first correction to gravity in ten dimensions?"
+question = "String theory corrects Einstein's gravity at strong curvature. The part made only of curvature has been known for decades, but the matching terms for the other fields are still incomplete, and results for black holes and extra dimensions need them. What are all the terms?"
+quote = "The completion with the dilaton and with the RR fields is still not known."
+paper = "1912.10974"
+where = "Introduction"
+year = 2019
+cites = 44
+settled_by = "The complete set of terms, checked by five- and six-particle string collisions and by string theory's duality symmetry."
+also = ["2306.02862"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0992"
+title = "Does one kind of string theory secretly live in twelve dimensions?"
+question = "Type IIB string theory has a symmetry that looks like the shape symmetry of two hidden extra dimensions. Its first correction to gravity can be written in twelve-dimensional form when four particles collide but not for five. Do six or more particles restore the pattern, or kill the idea?"
+quote = "but at five points a U(1)-preserving obstruction appears, whose fate at higher points remains open"
+paper = "2512.10746"
+where = "Concluding Remarks and Outlook"
+year = 2025
+cites = 1
+settled_by = "The first-correction terms worked out for six particles and compared with every possible twelve-dimensional form."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0993"
+title = "Can string theory produce a Galileon, a field with an unusual extra symmetry?"
+question = "Galileons are fields used to modify gravity and to drive the early or late expansion of the universe. They have a special symmetry under tilting the field in space and time. Does any string theory construction give one, or do basic principles forbid it?"
+quote = "No candidate for an ultraviolet completion of a Galileon model in string theory has been proposed, and whether one exists is an open question."
+paper = "1404.2601"
+where = "Non-Gaussianity"
+year = 2014
+cites = 689
+settled_by = "A string construction with an approximate Galileon symmetry, or a consistency argument that excludes it once gravity is included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0994"
+title = "Do anti-branes in string universes really cause a harmless singularity?"
+question = "A leading recipe for an expanding string universe adds anti-branes, which make the surrounding fields infinite at their position. They might puff up into a small shell and smooth this out. Is there a full solution showing that when many anti-branes are present?"
+quote = "and obtaining the corresponding solution is a difficult open problem"
+paper = "1404.2601"
+where = "SUSY Breaking from Antibranes"
+year = 2014
+cites = 689
+settled_by = "A numerical or exact solution with the anti-branes at one place that shows a smooth shell, or shows that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the most compelling course is to exhibit the corresponding non-singular solution (or show that none exists)"
+
+[[problem]]
+id = "Q0995"
+title = "What is the leading quantum correction to the size of hidden dimensions?"
+question = "In many string universes the hidden dimensions' size and shape are fixed by small corrections, and some inflation models depend on their exact form. The first string loop correction is known for simple folded doughnut shapes and only guessed for general ones. What is it for a general shape?"
+quote = "giving an explicit characterization of this leading string loop correction remains an open problem"
+paper = "1404.2601"
+where = "Perturbative Corrections"
+year = 2014
+cites = 689
+settled_by = "A string calculation or duality argument that gives the correction for at least one smooth curved shape and tests the guess."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0996"
+title = "How rare can the particles demanded by weak gravity be?"
+question = "One version of 'gravity is the weakest force' says that light enough particles exist for a regular fraction of all charges, say every second or third. In every string example the spacing is small. Is there a universal limit on the spacing, or can it be as large as you like?"
+quote = "constraining the index of the sublattice is one of the most important open questions of research in the WGC"
+paper = "2102.01111"
+where = "Phenomenological Implications"
+year = 2021
+cites = 592
+settled_by = "A proof of a limit on the spacing, or a family of string universes where it grows without end."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0997"
+title = "Can a minimally supersymmetric universe have extremely small hidden dimensions?"
+question = "In negatively curved universes with supersymmetry, a neat argument shows the hidden dimensions can't be made endlessly smaller than the universe. It relies on a force that comes with supersymmetry. In four dimensions with the least supersymmetry that force is missing, so is it possible there?"
+quote = "there is a single case shaded in yellow, where the arguments in this note do not work, but we do not know of an embedding in quantum gravity, either"
+paper = "2212.01697"
+where = "Examples where extreme scale separation is excluded"
+year = 2022
+cites = 50
+settled_by = "A fully trusted string solution of this kind, or a new argument that covers the missing case."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "A table of all superconformal algebras in"
+
+[[problem]]
+id = "Q0998"
+title = "Does a neat rule for string theory's limits survive in its hardest corner?"
+question = "In far corners of string theory's settings, endless particles become light and gravity gets quantum at lower energy, and the two rates obey one simple equation in every case checked. One corner of a nine-dimensional theory has strongly warped space, so the rates there aren't known. Does the equation still hold?"
+quote = "whether the pattern is fulfilled in this particular asymptotic direction remains open and is left for future investigation"
+paper = "2409.10003"
+where = "Heterotic string theory in 9d"
+year = 2024
+cites = 22
+settled_by = "A direct calculation of the light particles and the quantum gravity scale in that corner."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "taking into account the large warping associated to decompactifying to a running solution"
+
+[[problem]]
+id = "Q1001"
+title = "Why must some six-dimensional worlds contain a strong-type force?"
+question = "In six-dimensional string universes, a string-like object with strong enough negative self-interaction always comes with a force like the strong one, or a bigger one. String geometry explains it. Can it be shown without strings, from quantum consistency with gravity alone?"
+quote = "this has not been proven purely from consistency considerations arising from coupling the low-energy theory to quantum gravity"
+paper = "1901.02012"
+where = "Positivity cone and anomaly lattice related swampland issues"
+year = 2019
+cites = 45
+settled_by = "A proof from the theory living on the string-like object, or a consistent gravity theory that breaks the rule."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "These issues lead to various families of swampland theories that cannot be realized in F-theory"
+
+[[problem]]
+id = "Q1002"
+title = "Are some six-dimensional theories truly forbidden, or only missing from string theory?"
+question = "Certain six-dimensional theories with gravity pass every known test but don't appear in string theory. One has the force group SU(24) and only one type of matter, which leaves some charges unused among massless particles. Is there a hidden inconsistency, or are they real theories that strings miss?"
+quote = "It would be interesting to understand whether this condition is truly a universal constraint"
+paper = "1901.02012"
+where = "The swampland for generic matter"
+year = 2019
+cites = 45
+settled_by = "A new consistency test that rules out the SU(24) example, or a construction that realises it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "this condition applies only to massless fields and is therefore much stronger"
+
+[[problem]]
+id = "Q1005"
+title = "Can physics explain extra rules that geometry puts on five-dimensional gravity?"
+question = "Five-dimensional gravity theories from M-theory obey rules set by the hidden shape. Some follow from the requirement that probabilities stay positive on string-like objects, but others have no known physical reason. Are the others also general laws or only features of these shapes?"
+quote = "we find additional constraints for the effective 5d supergravity theories that we do not know their origin in terms of unitarity constraints on the monopole strings"
+paper = "2004.14401"
+where = "Introduction"
+year = 2020
+cites = 75
+settled_by = "A physical derivation of each extra rule, or a consistent theory that breaks one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1008"
+title = "Can the simplest charged particles always discharge a black hole?"
+question = "If gravity is the weakest force, charged black holes must be able to decay into particles. In string universes with some supersymmetry, special protected particles do the job in the examples checked. Are they always enough, for every direction in charge?"
+quote = "it is an important open problem to show this generally"
+paper = "2011.08854"
+where = "Conclusions"
+year = 2020
+cites = 55
+settled_by = "A proof from the geometry of the hidden dimensions, or a shape where protected particles leave a gap."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "if one needs non-BPS states to satisfy its convex hull condition"
+
+[[problem]]
+id = "Q1009"
+title = "Does the space of string theory's settings have a hole in it?"
+question = "When string theory's hidden dimensions form a Calabi-Yau shape, one part of the space of settings is still not known exactly. The first corrections give it a singular point that shouldn't be there. Do tunnelling effects from five-dimensional branes smooth it out?"
+quote = "Since this goal has not been achieved yet, this resolution problem remains open."
+paper = "1111.2892"
+where = "Moduli space metric"
+year = 2011
+cites = 71
+settled_by = "The exact shape of this space for one Calabi-Yau case, with all brane effects included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "can only happen once all corrections, including those which come from NS5-branes, are taken into account at all orders"
+
+[[problem]]
+id = "Q1010"
+title = "Is a negatively curved M-theory recipe for an expanding universe stable?"
+question = "One proposal gets an expanding universe from M-theory by curling seven dimensions into a negatively curved shape, using the quantum pull of empty space. Estimates suggest that every way of deforming it costs energy, but only a few have been checked. Is that true for a real example?"
+quote = "It would be interesting to test this further and compute the Hessian in specific examples."
+paper = "2104.13380"
+where = "Discussion and Future directions"
+year = 2021
+cites = 66
+settled_by = "A computed list of deformation energies for one explicit seven-dimensional shape, all positive or with an unstable one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "some example calculations of masses, suggest a gapped Hessian"
+
+[[problem]]
+id = "Q1011"
+title = "Which of two versions of M-theory works on one-sided spaces?"
+question = "M-theory should make sense on spaces that, like a Mobius strip, have no fixed left and right. Its quantum inconsistencies are now known to cancel there, but the cancellation seems to leave a two-way choice of sign. What principle fixes the choice, or are both real theories?"
+quote = "Since this group is nonzero, the problem of setting the quantum integrand remains open."
+paper = "1908.09916"
+where = "Introduction"
+year = 2019
+cites = 58
+settled_by = "A physical test, such as agreement with a string theory on a one-sided space, that picks one sign."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The latter group is isomorphic to"
+
+[[problem]]
+id = "Q1012"
+title = "Does M-theory have more than one kind of end-of-the-world wall?"
+question = "M-theory's eleven-dimensional space can end on a wall that carries a force group called E8, with supersymmetry. A computer search found other sets of wall particles, for example with the group G2, that pass some quantum consistency tests without supersymmetry. Is any of them a real wall?"
+quote = "but we do not know whether this is the only possibility"
+paper = "2504.06985"
+where = "Conclusions"
+year = 2025
+cites = 10
+settled_by = "A wider search with every consistency test applied, and a string theory limit that shows the wall exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "In this paper we have taken the first steps towards identifying possible alternative end-of-the-world boundary conditions"
+
+[[problem]]
+id = "Q1014"
+title = "Can string theory's energy slopes be gentle without being unstable?"
+question = "An accelerating universe needs a gentle slope in the energy of string theory's fields. In F-theory examples, making the slope gentler seems to bring in a direction where the field is unstable. Is there a definite trade-off, and how gentle can a stable slope be?"
+quote = "It would be interesting to quantify this relation as a way of testing this refined version and to check how much one can lower the dS coefficient while avoiding the presence of the tachyon."
+paper = "2209.11821"
+where = "Subleading terms of the potential"
+year = 2022
+cites = 77
+settled_by = "A systematic scan of the known energy formulas that maps the lowest slope against the worst instability."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "This tension between lowering the dS coefficient and the presence of tachyons is reminiscent of the refined dS conjecture"

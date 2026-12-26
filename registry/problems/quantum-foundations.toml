@@ -146,10 +146,11 @@ year = 2020
 cites = 183
 settled_by = "A proof that turns one limit into the other, or a demonstration that the two arguments can't be linked."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for links between coarse-grained and six-level limits and found only older papers. The six-level limit of three now has a proof (2611.06917), but nothing found ties it to the coarse-grained case."
+looked = "2026-12-26"
 context = "since the systems of even dimension behave like the continuous ones"
+latest = ["2611.06917"]
 
 [[problem]]
 id = "Q0729"
@@ -162,9 +163,10 @@ year = 2025
 cites = 84
 settled_by = "A derivation from a realistic model of a spin measurement, with predictions for fast particle pairs that separate the rival formulas."
 also = ["2008.03317"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for detector-based derivations of relativistic spin. A 2012 paper derives one for Stern-Gerlach magnets (1208.6434), but no agreement or test that separates the rival formulas was found."
+looked = "2026-12-26"
+latest = ["1208.6434", "2406.04402"]
 
 [[problem]]
 id = "Q0732"
@@ -177,10 +179,11 @@ year = 2026
 cites = 0
 settled_by = "A proof for all two-qubit states, or a state where only a generalised measurement shows steering."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.27757 proves ordinary measurements suffice for all qubit pairs whose halves look fully random. For other qubit pairs it gives only a sufficient condition. Preprint."
+looked = "2026-12-26"
 context = "the existence of an LHS model for all projective measurements implies the existence of one for all POVMs"
+latest = ["2607.27757", "2612.03902"]
 
 [[problem]]
 id = "Q0733"
@@ -193,9 +196,11 @@ year = 2026
 cites = 0
 settled_by = "A classical model covering all measurements up to the same noise level, or a Bell violation using a generalised measurement beyond it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2612.41286 proves that, for a maximally entangled qubit pair mixed with white noise, generalised measurements reveal nothing beyond standard ones at the threshold. Computer-assisted preprint, days old."
+looked = "2026-12-26"
+latest = ["2612.41286", "2612.28059"]
+flag = "Solved for white noise, which is how the question is worded."
 
 [[problem]]
 id = "Q0734"
@@ -208,9 +213,10 @@ year = 2026
 cites = 0
 settled_by = "Good upper and lower bounds on the share of two-qubit states that are nonlocal but never break the CHSH limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the share of nonlocal states that CHSH misses. The source (2612.28059) found none in its sample and left about 10% of states undecided. No better bounds found."
+looked = "2026-12-26"
+latest = ["2612.28059"]
 
 [[problem]]
 id = "Q0735"
@@ -223,9 +229,11 @@ year = 2021
 cites = 278
 settled_by = "A quantum set-up with two outcomes each that beats every classical model, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2605.00981 gives a quantum set-up in the triangle with no inputs and two outcomes that no classical model matches. The quantum model reproduces the target to machine precision, so part of it is numerical."
+looked = "2026-12-26"
+latest = ["2605.00981"]
+flag = "Preprint with a numerical step."
 
 [[problem]]
 id = "Q0736"
@@ -238,10 +246,11 @@ year = 2021
 cites = 278
 settled_by = "An explicit quantum realisation of the device, or a proof that quantum theory stays strictly below the cap."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2305.03745 shows by quantum inflation that no quantum triangle reaches this device's value: quantum stays below 0.4067, against a cap of 0.4142. The bound comes from a computer optimisation."
+looked = "2026-12-26"
 context = "a unique building block composed of a nonlocal source and a measurement device"
+latest = ["2305.03745"]
 
 [[problem]]
 id = "Q0737"
@@ -254,9 +263,10 @@ year = 2021
 cites = 278
 settled_by = "A finite, computable set of conditions proved to be exact for some network with a loop, such as the triangle, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for exact no-signalling limits in the triangle. Only outer bounds and a conjecture for the classical symmetric set were found (2503.16654). No exact no-signalling set or impossibility proof."
+looked = "2026-12-26"
+latest = ["2503.16654", "2305.03745"]
 
 [[problem]]
 id = "Q0738"
@@ -269,9 +279,10 @@ year = 2024
 cites = 20
 settled_by = "A proof for all dimensions, or a clashing set of measurements that never breaks a Bell inequality with any number of people."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.14421 shows incompatible measurements in every dimension give nonlocality when the inputs are quantum states. For ordinary Bell tests beyond qubits, no proof or counterexample was found."
+looked = "2026-12-26"
+latest = ["2508.14421", "2403.10564"]
 
 [[problem]]
 id = "Q0739"
@@ -284,10 +295,11 @@ year = 2024
 cites = 20
 settled_by = "An explicit family of states proved to work for every clashing set of qubit measurements, or a set for which that family fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for explicit states, including GHZ and Dicke states, that work for every clashing qubit set. Found none; the source (2403.10564) proves only that some state exists."
+looked = "2026-12-26"
 context_after = "Can they be restricted to specific known families of states, such as GHZ states or Dicke states?"
+latest = ["2403.10564"]
 
 [[problem]]
 id = "Q0740"
@@ -300,9 +312,10 @@ year = 2013
 cites = 2995
 settled_by = "A proof that quantum theory violates every non-trivial two-person face, or an example it respects."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "One class is settled: faces where one party has two settings with two and any number of outcomes are all violated by two qubits (2612.25647, recent preprint). The general two-party case isn't proved."
+looked = "2026-12-26"
+latest = ["2612.25647", "2004.07673"]
 
 [[problem]]
 id = "Q0741"
@@ -315,10 +328,12 @@ year = 2013
 cites = 2995
 settled_by = "Matching upper and lower bounds from a classical model and an explicit Bell inequality."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A December 2026 preprint proves the threshold is exactly 1/K_G(3), even for generalised measurements (2612.41286). The number itself is still only known between bounds."
+looked = "2026-12-26"
 context = "extended the result of Werner to the most general (non-sequential) quantum measurements"
+latest = ["2612.41286", "2612.28059"]
+flag = "Now equals finding Grothendieck's constant of order three."
 
 [[problem]]
 id = "Q0742"
@@ -331,9 +346,10 @@ year = 2013
 cites = 2995
 settled_by = "A proof covering all entangled states, or an entangled state with a classical model for any number of copies."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Two independent December 2026 preprints prove it for every distillable state, which covers all entangled qubit pairs (2612.24527, 2612.26335). Bound entangled states are still not covered."
+looked = "2026-12-26"
+latest = ["2612.24527", "2612.26335"]
 
 [[problem]]
 id = "Q0743"
@@ -346,9 +362,10 @@ year = 2013
 cites = 2995
 settled_by = "A proof of the exact value, or much tighter bounds on both sides."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The exact value is unknown, but 2026 preprints narrowed the bounds: at least 6 pi/11, about 1.7136 (2608.11195), and at most about 1.7799 (2610.24417)."
+looked = "2026-12-26"
+latest = ["2608.11195", "2609.20074", "2610.24417"]
 
 [[problem]]
 id = "Q0744"
@@ -361,10 +378,11 @@ year = 2013
 cites = 2995
 settled_by = "An exact one-bit protocol for every two-qubit pure state, or a proof that some state needs more."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Weakly entangled pairs need only one bit, and one three-valued message works for every pair (2207.12457). One bit for all pairs has only numerical support, and no later proof was found."
+looked = "2026-12-26"
 context = "A case of particular interest is that of partially entangled qubit states"
+latest = ["2207.12457", "2308.10771"]
 
 [[problem]]
 id = "Q0745"
@@ -377,9 +395,10 @@ year = 2013
 cites = 2995
 settled_by = "A proof for all pure states and any number of particles, or a state whose results always split into smaller groups."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2612.27125 proves that every pure state entangled across the whole group shows genuine group nonlocality from single-copy local measurements, for any finite dimension. Recent preprint, read at abstract level."
+looked = "2026-12-26"
+latest = ["2612.27125", "2510.13296"]
 
 [[problem]]
 id = "Q0746"
@@ -392,10 +411,11 @@ year = 2022
 cites = 8
 settled_by = "Another game where the two norms are proved equal, or a proof that CHSH-type games are the only ones."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for later work on the two norms. The source (2205.12668) proves only CHSH-type games meet its sufficient condition, which isn't the same as the norms never matching. No follow-up found."
+looked = "2026-12-26"
 context = "cannot be shown to be equal using a simple chain of inequalities"
+latest = ["2205.12668"]
 
 [[problem]]
 id = "Q0752"
@@ -408,9 +428,10 @@ year = 2024
 cites = 76
 settled_by = "A proof that the classical relabelling picture covers imperfect frames, or an example with no classical counterpart."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Small, imperfect frames do behave differently: 2512.19343 finds back-reaction and restricted states, and 2612.29554 finds extra information. Neither says whether a classical relabelling picture can cover them."
+looked = "2026-12-26"
+latest = ["2512.19343", "2612.29554"]
 
 [[problem]]
 id = "Q0754"
@@ -423,9 +444,10 @@ year = 2026
 cites = 0
 settled_by = "A recipe that turns every allowed measurement into a sequence of relative ones, or an example that no sequence can produce."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for ways to build every measurement from relative steps with an imperfect clock. The source (2612.29554) shows sequences give some extra information, but not every case. It's nine days old."
+looked = "2026-12-26"
+latest = ["2612.29554", "2512.19343"]
 
 [[problem]]
 id = "Q0756"
@@ -438,10 +460,12 @@ year = 2026
 cites = 0
 settled_by = "An explicit rule linking the two views in such a theory, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "An operational framework already gives a frame-change rule that isn't always reversible (2303.14002, compared in 2508.09540). Whether it works in the setting of the source (2612.27338) wasn't shown."
+looked = "2026-12-26"
 context = "they do not find a general unitary relation between the states they reconstruct"
+latest = ["2303.14002", "2508.09540", "2612.27338"]
+flag = "A partial answer is older than the source."
 
 [[problem]]
 id = "Q0757"
@@ -454,10 +478,11 @@ year = 2023
 cites = 14
 settled_by = "A proof for the symmetry group of special relativity, or an example where use always damages the frame."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for reusable frames for infinite and relativistic symmetries. Recent work covers compact groups (2612.29838) or entanglement helpers (2510.26432). No proof for the symmetry group of relativity found."
+looked = "2026-12-26"
 context_after = "allow for the treatment of unitary representations of non-compact and non-abelian groups"
+latest = ["2612.29838", "2510.26432", "2301.09877"]
 
 [[problem]]
 id = "Q0758"
@@ -470,10 +495,11 @@ year = 2023
 cites = 14
 settled_by = "A proof that any helper able to drive every change under thermal rules is almost unchanged, or a counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a thermodynamic version of the low-damage result. 2006.16290 shows any state can act as a helper in thermodynamics, given many copies, which is a different claim. No proof or counterexample found."
+looked = "2026-12-26"
 context = "a quantum reference frame that can implement any unitary transformation to high accuracy on a given system must automatically be"
+latest = ["2006.16290", "2301.09877"]
 
 [[problem]]
 id = "Q0759"
@@ -486,9 +512,10 @@ year = 2026
 cites = 0
 settled_by = "A computer-checked search that rules out all smaller sets, or a smaller set found explicitly."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for smaller sets and better bounds in three dimensions. The lower limit of 25 now has a computer-checked proof (2611.35799), but the range up to 31 remains."
+looked = "2026-12-26"
+latest = ["2612.27917", "2611.35799"]
 
 [[problem]]
 id = "Q0760"
@@ -501,9 +528,10 @@ year = 2026
 cites = 0
 settled_by = "A formula with proof for every odd ring, matching or improving the numerical upper bounds for seven and nine."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the exact cost for rings of seven or more. Found only a paper on a different entropy measure (2604.23898). The source is from December 2026 and has no follow-up."
+looked = "2026-12-26"
+latest = ["2604.23898"]
 
 [[problem]]
 id = "Q0761"
@@ -516,9 +544,11 @@ year = 2021
 cites = 356
 settled_by = "A proof that no smaller set works for any kind of ideal measurement, or a smaller set."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "For ordinary directions, 13 is proved smallest in any dimension (1606.01848). For ideal measurements of any rank only a lower bound of 9 is proved (2011.04048), and a 2025 paper says 10 suffice (2506.15071)."
+looked = "2026-12-26"
+latest = ["1606.01848", "2011.04048", "2506.15071"]
+flag = "The rank-one part was answered before the source."
 
 [[problem]]
 id = "Q0762"
@@ -531,9 +561,10 @@ year = 2021
 cites = 356
 settled_by = "An explicit family of graphs with a proof that the quantum-to-classical ratio grows this fast."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for explicit graphs with near-linear quantum-to-classical ratios. Found only small-graph and numerical studies, and no family with a proof. The source review (2102.13036) still states it as open."
+looked = "2026-12-26"
+latest = ["2102.13036"]
 
 [[problem]]
 id = "Q0763"
@@ -546,9 +577,10 @@ year = 2021
 cites = 356
 settled_by = "A set of compatible measurements where the classical memory needed is proved larger than the quantum one, or a proof that this never happens."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2506.06869 proves that imitating all 15 two-qubit Pauli measurements, using only compatible sequences, needs at least 2.58 bits. That exceeds the two bits the system can hold."
+looked = "2026-12-26"
+latest = ["2506.06869", "2102.13036"]
 
 [[problem]]
 id = "Q0764"
@@ -561,10 +593,11 @@ year = 2021
 cites = 356
 settled_by = "A calculation that includes the clock and detector and shows either exact agreement or a definite difference."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for arrival and tunnelling times in pilot-wave theory. 2405.04607 argues real detectors change the paths, so claimed differences fail; 2604.17507 still builds on them. The dispute continues."
+looked = "2026-12-26"
 context = "whether some proposed hidden-variable theories predict deviations from quantum mechanics"
+latest = ["2405.04607", "2604.17507"]
 
 [[problem]]
 id = "Q0765"
@@ -577,9 +610,10 @@ year = 2022
 cites = 47
 settled_by = "A general construction that turns every such inequality into a contextuality test, or one that can't be turned."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2209.02670 shows some of these inequalities also test preparation contextuality, and 2605.14395 treats cycle graphs. A proof for every graph wasn't found."
+looked = "2026-12-26"
+latest = ["2209.02670", "2605.14395"]
 
 [[problem]]
 id = "Q0766"
@@ -592,10 +626,11 @@ year = 2024
 cites = 23
 settled_by = "A testable condition with a proof that verdicts are correct whenever it holds."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a condition a lab can check. The source itself weakens the assumption to measurements and states being complete for each other (2409.13024). 2512.10000 reworks the framework, but gives no certain lab check."
+looked = "2026-12-26"
 context = "this condition is not something one can experimentally guarantee"
+latest = ["2409.13024", "2512.10000"]
 
 [[problem]]
 id = "Q0767"
@@ -608,9 +643,11 @@ year = 2021
 cites = 18
 settled_by = "Real coordinates for the pattern, or an exact algebraic proof that none exist."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for real coordinates for the seven-context set. Found realness results for other sets in three dimensions only (2603.16988), and nothing that settles this one."
+looked = "2026-12-26"
+latest = ["2603.16988"]
+flag = "Looks small enough for a direct algebra calculation."
 
 [[problem]]
 id = "Q0770"
@@ -623,9 +660,10 @@ year = 2014
 cites = 42
 settled_by = "A physical protocol with a proven violation using well-separated labs, or a principle that rules out all such processes."
 also = ["2405.00767", "2105.02304", "2403.02749", "2105.13369"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for physical protocols and no-go proofs. The 2026 review (2606.19438) says none of the known realisable processes breaks causal inequalities, and 2502.15579 also calls realisability open."
+looked = "2026-12-26"
+latest = ["2606.19438", "2502.15579"]
 
 [[problem]]
 id = "Q0771"
@@ -638,10 +676,11 @@ year = 2021
 cites = 37
 settled_by = "A global state with three clocks that reproduces the process, or a proof that the framework forbids it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the three-party loop process in the clock picture. 2502.15579 simulates it with controlled orders and special inputs, but calls physical realisability open. No clock-based construction or no-go proof found."
+looked = "2026-12-26"
 context = "for how to describe the reverse Lugano process within our non-causal Page-Wootters framework"
+latest = ["2502.15579", "2606.19438"]
 
 [[problem]]
 id = "Q0772"
@@ -654,9 +693,10 @@ year = 2024
 cites = 22
 settled_by = "An inequality that forms a true face of the definite-order set with a proof that quantum processes respect it, or a proof that all faces are crossed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for causal inequalities that quantum processes always respect. The 2026 review says several faces are violated but not all are known to be (2606.19438). No proof either way."
+looked = "2026-12-26"
+latest = ["2606.19438", "2403.02749"]
 
 [[problem]]
 id = "Q0773"
@@ -669,9 +709,10 @@ year = 2024
 cites = 22
 settled_by = "A construction giving every pattern for any number of settings, or a pattern proved impossible."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for follow-ups on two-way devices. The published source proves it only for up to three settings (2403.02749). A later paper cites it as covering every inequality (2406.18489), but adds no proof."
+looked = "2026-12-26"
+latest = ["2403.02749", "2406.18489"]
 
 [[problem]]
 id = "Q0774"
@@ -684,10 +725,11 @@ year = 2021
 cites = 61
 settled_by = "A proof that ordered strategies are always as good with two uses, or a set of operations where they aren't."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for two-use discrimination of quantum operations. The 2026 review says the usefulness of indefinite order with two uses is still an open problem (2606.19438)."
+looked = "2026-12-26"
 context = "general strategies was found in scenarios involving discrimination of unitary channels using only"
+latest = ["2606.19438"]
 
 [[problem]]
 id = "Q0775"
@@ -700,10 +742,11 @@ year = 2021
 cites = 61
 settled_by = "Exact growth rates for the gaps, or a proof that they stay bounded."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for how the gaps grow with the number of uses. The 2026 review (2606.19438) covers only small numbers of uses, and no growth rate or bound was found."
+looked = "2026-12-26"
 context_after = "the advantage of sequential over parallel strategies and of general over sequential strategies"
+latest = ["2606.19438"]
 
 [[problem]]
 id = "Q0780"
@@ -716,10 +759,12 @@ year = 2024
 cites = 15
 settled_by = "A theorem showing which rule follows from clearly stated principles, or a proof that no rule satisfies them all."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for theorems on odds among copies. Found competing philosophical arguments, but no general derivation or clash theorem. The source (2402.08727) states the puzzle without solving it."
+looked = "2026-12-26"
 context = "involves only very few (two) copies of an agent, with the property that the future observations of each copy"
+latest = ["2402.08727"]
+flag = "Partly philosophical, so hard to settle."
 
 [[problem]]
 id = "Q0802"
@@ -732,6 +777,7 @@ year = 2024
 cites = 2
 settled_by = "An update rule for general field measurements proved to respect causality and to match standard results at low speed."
 also = ["2506.18906"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2511.21644 gives a test for which local operations respect causality, using a local scattering matrix. Which update rule applies to general field measurements still depends on the framework chosen."
+looked = "2026-12-26"
+latest = ["2511.21644"]

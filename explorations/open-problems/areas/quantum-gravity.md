@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-98 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+114 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
@@ -782,105 +782,115 @@
 <a id="q0747"></a>
 ### Q0747 · How does gravitational entropy change as an observer's clock gets fuzzier?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In quantum gravity, a region's entropy can depend on the clock an observer carries. Formulas exist for a very sharp clock and for a very fuzzy one. What is the formula in between?
 - **In the authors' words:** "we will have described two regimes, semiclassical and antisemiclassical" ... "It would be very useful to understand how to interpolate between them" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Antisemiclassical regime.
 - **What would settle it:** An entropy formula valid for any amount of clock fuzziness that gives both known limits.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for entropy with clocks of medium sharpness. The source (2412.15502) gives the two limits, and 2612.31257 studies a finite clock in a toy model. No general formula found. Looked on 2026-12-26.
 - **Also named in:** [2612.37167](https://arxiv.org/abs/2612.37167)
+- **Later papers opened:** [2412.15502](https://arxiv.org/abs/2412.15502), [2612.31257](https://arxiv.org/abs/2612.31257)
 
 <a id="q0748"></a>
 ### Q0748 · Does gravitational entropy still make sense if observers' clocks affect each other?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Recent work makes the entropy of a region of space finite by including observers with clocks. It assumes the clocks never influence each other or the matter around them. With gravity everything interacts, so does the result survive?
 - **In the authors' words:** "Interacting QRFs have not been studied in much detail in the literature" ... "It would be interesting to see whether much headway can be made in the gravitational setting" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Conclusion.
 - **What would settle it:** A worked model with interacting clocks showing whether the entropy is still well defined and how it changes.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for gravitational entropy with interacting clocks. 2610.40791 unifies descriptions of interacting clocks but doesn't treat gravitational entropy. No worked model found. Looked on 2026-12-26.
 - **Also named in:** [2612.37167](https://arxiv.org/abs/2612.37167)
+- **Later papers opened:** [2610.40791](https://arxiv.org/abs/2610.40791), [2412.15502](https://arxiv.org/abs/2412.15502)
 
 <a id="q0749"></a>
 ### Q0749 · When must small ripples of gravity obey an extra energy rule?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In a closed universe with symmetry, small ripples of gravity must obey an extra condition, or they can't be the start of a true solution. Recent definitions of gravitational entropy use the same condition for ordinary regions of space, where that reason doesn't apply. What justifies it there?
 - **In the authors' words:** "We provided some initial exploratory discussion on this issue." ... "it remains an important open question, and one which must be answered in order to obtain a full understanding of the scope of gravitational crossed product constructions" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Conclusion.
 - **What would settle it:** A derivation of the condition for general regions, or an example where leaving it out is consistent and changes the entropy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2411.19931 studies when the second-order condition is justified: it's clear in closed universes, but with edges or no symmetry it depends on what is being asked. A general derivation is missing. Looked on 2026-12-26.
+- **Later papers opened:** [2411.19931](https://arxiv.org/abs/2411.19931), [2612.37167](https://arxiv.org/abs/2612.37167)
 
 <a id="q0750"></a>
 ### Q0750 · Does Einstein's falling-lift idea hold for an observer in two states at once?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Einstein said that gravity and acceleration feel the same nearby. Suppose the observer is a quantum object in a mixture of different accelerations. Is that equivalent to being in a mixture of different gravitational fields?
 - **In the authors' words:** "One interesting open problem which relates to frames and the relations between them is that of the equivalence principle in the presence of quantum effects" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), A semiclassical equivalence principle.
 - **What would settle it:** A precise quantum version of the principle proved in semiclassical gravity, or a measurable effect that breaks it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a quantum falling-lift principle. 1712.07207 extends the weak form to mixtures of accelerations, and 2608.16762 finds trouble on fixed backgrounds. No proof in semiclassical gravity found. Looked on 2026-12-26.
+- **Later papers opened:** [1712.07207](https://arxiv.org/abs/1712.07207), [2608.16762](https://arxiv.org/abs/2608.16762), [2612.37167](https://arxiv.org/abs/2612.37167)
 
 <a id="q0751"></a>
 ### Q0751 · Does a region's gravitational entropy depend on how you describe its edge?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Cutting space into regions adds extra variables at the edge, called edge modes. Choosing them is like choosing an observer's frame of reference. Do different choices really give different entropies for the same region, and by how much?
 - **In the authors' words:** "a choice of dynamical edge modes yields a particular map from the physical phase space of a classical field theory to its extended phase space" ... "It would be interesting to understand this from the point of view of QRFs" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Outlook.
 - **What would settle it:** A calculation of the entropy for two choices of edge variables in one theory, with a formula linking the two.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** In gauge theory on a grid, entropies defined relative to different edge frames do differ (2506.23459). For gravity, observer dependence is shown (2412.15502). A formula linking edge choices wasn't found. Looked on 2026-12-26.
+- **Later papers opened:** [2506.23459](https://arxiv.org/abs/2506.23459), [2412.15502](https://arxiv.org/abs/2412.15502), [2612.37167](https://arxiv.org/abs/2612.37167)
 
 <a id="q0753"></a>
 ### Q0753 · How do you count possible universes without the choice of coordinates mattering?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** To say that a kind of universe is likely, you need a way of counting solutions of Einstein's equations. The count should respect every symmetry of the theory, including the freedom to relabel space and time. Does such a measure exist?
 - **In the authors' words:** "defining any measure on the phase space of general relativity invariant under all spacetime symmetries is far from being solved" ... "This open technical problem is in fact one of the main formal obstructions to obtaining a canonical formulation of quantum gravity." [2509.14720](https://arxiv.org/abs/2509.14720) (2025), Objections from mathematical and conceptual ambiguity.
 - **What would settle it:** A rigorous measure with all the symmetries, at least for a non-trivial class of spacetimes, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for symmetric measures on solutions of Einstein's equations. Found no rigorous measure and no impossibility proof. The source is a 2025 thesis (2509.14720). Looked on 2026-12-26.
 - **Also named in:** [2402.10267](https://arxiv.org/abs/2402.10267)
+- **Later papers opened:** [2509.14720](https://arxiv.org/abs/2509.14720)
 
 <a id="q0755"></a>
 ### Q0755 · How much can an observer learn before their clock collapses into a black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?
 - **In the authors' words:** "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work." [2612.29554](https://arxiv.org/abs/2612.29554) (2026), Discussion and Outlook.
 - **What would settle it:** A formula for the most information available in a region of given size when gravity limits the frame.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for information limits set by gravity on a frame. 2612.31257 gives a rough bound on clock size, and 2607.12032 links finite frames to uncertain probabilities. No general formula found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.31257](https://arxiv.org/abs/2612.31257), [2607.12032](https://arxiv.org/abs/2607.12032), [2612.29554](https://arxiv.org/abs/2612.29554)
 
 <a id="q0776"></a>
 ### Q0776 · Would the laws of physics themselves prevent time-travel paradoxes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If a wormhole let something travel into its own past, one idea says that only consistent stories can happen. Is that something the equations force, or an extra rule added by hand? The authors ask whether the pilot-wave version of quantum theory, with its definite particle paths, could supply the reason.
 - **In the authors' words:** "concerns Novikov self-consistency on closed timelike curves" ... "It remains unclear whether such self-consistency is a dynamical consequence of the underlying physics or merely an ad hoc selection of globally consistent histories" [2611.17906](https://arxiv.org/abs/2611.17906) (2026), Conclusion and final remarks.
 - **What would settle it:** A model with a time loop where the equations alone always give consistent paths, or one where they don't.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for consistency derived from the equations. 2612.33681 studies pilot-wave paths on time loops, but asks for closed paths as a condition rather than deriving it. Looked on 2026-12-26.
+- **Later papers opened:** [2612.33681](https://arxiv.org/abs/2612.33681)
 
 <a id="q0778"></a>
 ### Q0778 · Is space in loop quantum gravity mostly built from its smallest pieces?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In loop quantum gravity, space is a network whose links carry units of area. Many calculations assume that nearly every link carries the smallest unit, spin one half. Do the theory's own equations say so?
 - **In the authors' words:** "at the Planck scale, the spin-network state is dominated by the" ... "a definitive derivation from first principles remains an open problem in spin-foam dynamics" [2605.16316](https://arxiv.org/abs/2605.16316) (2026), The  j = 1/2  Sector.
 - **What would settle it:** A calculation of how likely each link size is from the theory's dynamics, showing whether the smallest one wins.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for dynamics that favour the smallest spin. A December 2026 preprint finds a spin-foam fixed point where faces condense at small spin (2612.40411). That's related, but it doesn't show spin one half dominates generally. Looked on 2026-12-26.
+- **Later papers opened:** [2612.40411](https://arxiv.org/abs/2612.40411), [2605.16316](https://arxiv.org/abs/2605.16316)
 
 <a id="q0779"></a>
 ### Q0779 · Could matter particles come from the quantum structure of space itself?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One proposal treats the network of loop quantum gravity as an unusual phase of matter with special behaviour at its edges. Arguments suggest that ripples at the edges would act like electrons and quarks, with half-integer spin. Can that be shown within the theory?
 - **In the authors' words:** "in our spin-network context should be fermionic, though a complete derivation in the LQG setting remains an open problem" [2605.16316](https://arxiv.org/abs/2605.16316) (2026), Edge Modes and Matter Degrees of Freedom.
 - **What would settle it:** A derivation of the edge ripples from the loop gravity equations with their spin and statistics worked out, or a proof that they aren't fermions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for fermions as edge ripples in loop gravity. Only analogies with topological matter from the same line of work were found (2303.15760, 2605.16316). Spin and statistics aren't derived. Looked on 2026-12-26.
+- **Later papers opened:** [2303.15760](https://arxiv.org/abs/2303.15760), [2605.16316](https://arxiv.org/abs/2605.16316)
 
 <a id="q0847"></a>
 ### Q0847 · Can gravity emerge from something simpler and still treat everything equally?
@@ -1081,4 +1091,165 @@
 - **The question:** Axions in string theory gain tiny masses from brief quantum events called instantons, some of which look like the ends of wormholes. For certain charges, the solution runs into a region where the simple equations fail. Do those events still affect axions, and by how much?
 - **In the authors' words:** "It would be very interesting to more thoroughly investigate the possible non-perturbative effects associated with the various non-EFT instantons." [2404.14489](https://arxiv.org/abs/2404.14489) (2024), EFT instantons.
 - **What would settle it:** A string calculation of the effect for one such charge, compared with the estimate from wormholes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0946"></a>
+### Q0946 · What does a spinning black hole look like in loop quantum gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Loop quantum gravity replaces the singularity in a still black hole with a smooth region. Real black holes spin, and so far spinning versions are made with a mathematical trick, not from the theory's own equations. What is the true spinning solution?
+- **In the authors' words:** "The construction of rotating LQGBHs from holonomy-corrected effective equations in LQG is still an open problem." [2012.08785](https://arxiv.org/abs/2012.08785) (2020), Discussions.
+- **What would settle it:** A spinning solution derived from the theory's effective equations, compared with the versions made by the trick.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0951"></a>
+### Q0951 · Is there a true upper limit on gravity's strength at tiny scales?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In the asymptotic safety approach, gravity becomes well behaved at very high energy. Above a certain strength, called the weak-gravity bound, matter seems to lose its own well-behaved solution. Is this a true limit on allowed theories or only a sign that the approximation has failed?
+- **In the authors' words:** "it is not established whether the WGB is a strict boundary for asymptotically safe theories, or whether it merely indicates the transition to a more strongly-coupled regime" [2212.07456](https://arxiv.org/abs/2212.07456) (2022), Step 2: The symmetry-preserving interactions which are generated by gravity feat.
+- **What would settle it:** Larger calculations with more matter interactions that show whether the limit stays put or disappears.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0954"></a>
+### Q0954 · Do different ways of fixing spacetime's volume give different quantum theories?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Unimodular gravity is Einstein's theory with the local volume of spacetime held fixed, and it may ease the vacuum energy problem. There are several ways to impose this in a quantum calculation, and they give different-looking results. Are they really different theories?
+- **In the authors' words:** "The unimodularity condition is imposed differently from the procedure we adopt in this work" ... "It is unclear if such different prescriptions lead to inequivalent theories at the quantum level." [1907.11173](https://arxiv.org/abs/1907.11173) (2019), Higgs-Yukawa and (non-)Abelian gauge sector in unimodular gravity.
+- **What would settle it:** The same measurable quantity, such as a scattering rate, computed with each method and compared.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0955"></a>
+### Q0955 · How do you pick out the sensible quantum states of spacetime?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In ordinary quantum theory there's a clear lowest-energy state, and in curved space there are rules for which states behave properly at short distances. When spacetime itself is quantum, neither rule applies directly. What replaces them?
+- **In the authors' words:** "In quantum gravity the formulation of analogous selection criteria is an open problem." [gr-qc/0610018](https://arxiv.org/abs/gr-qc/0610018) (2006), Abstract or front matter.
+- **What would settle it:** A condition on states of quantum gravity that reduces to the known short-distance rule when spacetime is nearly classical.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0956"></a>
+### Q0956 · Do ripples really travel through space in loop quantum gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Loop quantum gravity's main equation acts on space one point at a time, so critics argue that a disturbance can never spread and there would be no gravitational waves. A later argument says that solutions do link distant points unless certain numbers vanish by accident. Do they vanish?
+- **In the authors' words:** "a reasonable expectation that this constraint action does display propagation" ... "A detailed analysis of propagation in the context of the constraint is left for future work." [2112.03992](https://arxiv.org/abs/2112.03992) (2021), Introduction.
+- **What would settle it:** The authors' proposed numerical check: diagonalise the volume operator at a four-way junction and see whether the key numbers are nonzero.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0957"></a>
+### Q0957 · Can any realistic collapsing matter avoid a singularity in covariant loop gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Models inspired by loop quantum gravity are often said to replace the crushing centre of a black hole with a bounce. In versions that respect Einstein's freedom of coordinates, simple collapsing dust still becomes singular. Does adding pressure, other matter or faster dust change that?
+- **In the authors' words:** "still an open question whether the collapse of other matter fields, or even of dust beyond the marginal LTB and Oppenheimer-Snyder collapse models or the introduction of pressure, can lead to nonsingular geometries" [2412.18054](https://arxiv.org/abs/2412.18054) (2024), Conclusions.
+- **What would settle it:** A solution for collapse with pressure or a scalar field in these models that stays smooth, or a general proof that it can't.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0958"></a>
+### Q0958 · What becomes of the bounce when a lumpy cloud collapses?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In some models with quantum gravity corrections, an even ball of dust bounces but leaves a new kind of singularity beyond the bounce. Real clouds are uneven, and then shells of dust cross and the equations break down first. Does the new singularity still form?
+- **In the authors' words:** "the fate of the timelike singularity in the nonhomogeneous collapse scenario remains unknown" [2410.22943](https://arxiv.org/abs/2410.22943) (2024), Is there a timelike singularity?.
+- **What would settle it:** A solution carried past the point where the shells cross, for example with shock-wave methods, that shows what lies beyond.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2312.02032](https://arxiv.org/abs/2312.02032)
+
+<a id="q0959"></a>
+### Q0959 · Can discrete spacetime explain why Einstein's equations hold?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In most theories, local rules plus freedom of coordinates almost force Einstein's equations at large scales. Causal set theory builds spacetime from points linked only by cause and effect, and its rules can't be local. Why should Einstein's equations still appear?
+- **In the authors' words:** "it remains an open question whether CST or a similarly non-local discrete approach to quantum gravity can explain how the geometry of emergent spacetime conforms to GR" [2009.02951](https://arxiv.org/abs/2009.02951) (2020), Lorentz symmetry and discreteness entail non-locality.
+- **What would settle it:** A derivation of Einstein's equations as the large-scale limit of causal set dynamics, or a proof that non-local terms survive.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0960"></a>
+### Q0960 · Can counting triples of points at a horizon give black hole entropy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If spacetime is made of discrete points, a black hole's entropy might count small patterns of linked points that straddle the horizon. Counting pairs works in two dimensions but gives infinity in more. Does counting triples give a finite number proportional to the horizon's size in three dimensions?
+- **In the authors' words:** "there are indications that the case" ... "it would be interesting to explicitly test the triplets proposals" [2307.04150](https://arxiv.org/abs/2307.04150) (2023), The triplet proposal.
+- **What would settle it:** An exact or computer count of the triples for a flat horizon in 2+1 dimensions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0962"></a>
+### Q0962 · Can a simple growth rule produce the flat spacetime we live in?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In causal set theory, spacetime grows one point at a time by a random rule that respects cause and effect. Scattering points at random in the future of one event in ordinary flat spacetime also gives a random causal set. Can any of the allowed growth rules produce exactly that, even in two dimensions?
+- **In the authors' words:** "random causal set whose distribution is that of a Poisson process in (to be specific) the future light cone of a point in" ... "This question was raised in, and it remains an open problem." [1510.05612](https://arxiv.org/abs/1510.05612) (2015), Order-invariance.
+- **What would settle it:** A proof that no such growth rule gives the scattered pattern, or an explicit rule that does.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0963"></a>
+### Q0963 · Which ways of measuring a discrete spacetime can be trusted?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If spacetime is a web of points, its dimension, distances and curvature must be read off by counting. Many recipes exist, and they sometimes disagree on the same web. Which ones settle on the right answer, how fast, and on what kinds of web?
+- **In the authors' words:** "approaches to deriving quantum dynamics, etc.), there remain many details still to be clarified" ... "it would be extremely interesting to conduct far more systematic numerical stability and convergence comparisons" [2011.12174](https://arxiv.org/abs/2011.12174) (2020), Concluding Remarks.
+- **What would settle it:** A common set of test webs, with known answers where possible, on which all the published recipes are run and compared.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0964"></a>
+### Q0964 · Can matter on simulated quantum spacetime be solved exactly?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Causal dynamical triangulations build quantum spacetime from small triangles with a built-in direction of time. In two dimensions the empty version is solved exactly, but with matter such as tiny magnets on it, most of what is known comes from computers. Is there an exact solution, and does matter change the geometry?
+- **In the authors' words:** "it is a pressing open problem in the study of CDT to find a method by which matter coupled to CDT can be analysed analytically" [1202.4322](https://arxiv.org/abs/1202.4322) (2012), Introduction.
+- **What would settle it:** An exact solution of a standard magnet model on two-dimensional causal triangulations, checked against the computer results.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0965"></a>
+### Q0965 · Which complex-valued spacetimes really count in quantum gravity's sum?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Gravity's version of a sum over histories is often estimated from a few special spacetimes, some with distances that are complex numbers. Many such solutions exist, but some give nonsense, so not all can count. What rule tells the genuine ones from the fakes?
+- **In the authors' words:** "it would be important to clarify what are the criteria for a complex geometry to be counted as a genuine saddle" [2602.13702](https://arxiv.org/abs/2602.13702) (2026), Supersymmetric on-shell action and holography.
+- **What would settle it:** A rule derived from the sum itself that agrees with exact answers in cases where a dual quantum theory is solved.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0971"></a>
+### Q0971 · Does it matter when you remove gravity's fake variables: before or after quantising?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** General relativity has more variables than real freedoms. You can turn it into a quantum theory first and then remove the extras, or remove them first. The two routes agree in simple systems, but is that true for gravity, where it affects whether information could be stored at the edge of space?
+- **In the authors' words:** "The question whether or not Dirac and reduced phase space quantization are equivalent remains open" [1904.04434](https://arxiv.org/abs/1904.04434) (2019), Introduction.
+- **What would settle it:** A gravity model with real waves in which both routes can be completed and compared.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1017"></a>
+### Q1017 · What sets the smallest scale for entanglement in a discrete spacetime?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** On a web of discrete points, entanglement across a horizon comes out far too large unless some contributions are cut off by hand. In simple flat cases the cut can be justified by a shortest wavelength. What rule tells you where to cut in a curved spacetime, such as around a black hole?
+- **In the authors' words:** "It is an open question how to motivate a minimum eigenvalue of the spectrum of" [2111.05879](https://arxiv.org/abs/2111.05879) (2021), A Covariant Truncation Scheme.
+- **What would settle it:** A rule based only on the web of points that gives entropy proportional to horizon size in several curved examples.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1019"></a>
+### Q1019 · Which discrete universes go through repeated Big Bangs?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Causal set theory grows spacetime point by point using random rules. In some rules, single points appear that every other point lies before or after, like the pinch between one universe and the next. Which rules give endless pinches, and which give none?
+- **In the authors' words:** "The question then arises of which csg models have posts: this is currently an open problem, but it is possible to suggest an answer." [1510.05612](https://arxiv.org/abs/1510.05612) (2015), Growth processes.
+- **What would settle it:** A proved condition on a rule's numbers that decides whether such pinch points keep appearing.
 - **Is it still open?** Later papers not checked yet.

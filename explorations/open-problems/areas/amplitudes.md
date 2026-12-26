@@ -2,7 +2,7 @@
 
 # Particle scattering and its rules
 
-43 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+45 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0041"></a>
 ### Q0041 · What do causality and probability allow once massless gravitons are included?
@@ -452,39 +452,63 @@
 <a id="q0637"></a>
 ### Q0637 · Do the worst high-speed terms cancel however fast the black holes spin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When two black holes fly past each other at close to light speed, some terms in the calculation grow dangerously large. At third order in the strength of gravity the authors conjecture that the largest ones cancel at every order in the spins. Is that true?
 - **In the authors' words:** "we conjecture that the leading high-energy scattering terms cancel at all orders in spin" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Introduction.
 - **What would settle it:** A proof of the cancellation at third order for any power of the spins, or one explicit order in spin where a leading term survives.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for high-energy limits of spinning scattering at third order and looked at all ten citing papers. The source 2603.04214 states it as a conjecture, and no proof or counterexample was found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.04214](https://arxiv.org/abs/2603.04214)
 
 <a id="q0638"></a>
 ### Q0638 · Does a newly spotted shortcut for spinning black hole fly-bys always work?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A relation links the part of a black hole fly-by caused by emitted waves to the part that conserves energy. It has been checked up to the fifth power of the heavier black hole's spin. Does it hold for every power?
 - **In the authors' words:** "we conjecture that our novel relation, in eq." ... "holds at arbitrary order in the heavy black hole spin" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Spin resummation and the Kerr singularity at third post-Minkowskian order.
 - **What would settle it:** A derivation of the relation for any power of the heavy black hole's spin, or a check at sixth power that fails.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for relations between radiated and conservative parts of spinning fly-bys. The source 2603.04214 checks its relation to fifth power in spin and conjectures the rest; no proof or sixth-power check was found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.04214](https://arxiv.org/abs/2603.04214)
 
 <a id="q0639"></a>
 ### Q0639 · What are the missing contact terms that make a spinning object a black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Physicists can treat a spinning black hole like a heavy particle that scatters gravity waves. From the sixth power of the spin, extra terms appear that act only at a single point, and no recipe is known for finding them. What are they for a real spinning (Kerr) black hole?
 - **In the authors' words:** "genuine five-point contact terms begin to contribute" ... "These terms remain unknown, and no systematic method for constructing them for the Kerr black hole at the point of writing exists" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Conclusions and Outlook.
 - **What would settle it:** A method that produces these five-point terms and agrees with the exact equation for waves around a spinning black hole (the Teukolsky equation).
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.40101 fixes the simpler four-point contact terms to sixth order from black hole perturbation theory, but not the five-point ones asked about. 2608.18218 covers five points only at low spin. Looked on 2026-12-26.
+- **Later papers opened:** [2603.04214](https://arxiv.org/abs/2603.04214), [2610.40101](https://arxiv.org/abs/2610.40101), [2608.18218](https://arxiv.org/abs/2608.18218), [2512.24549](https://arxiv.org/abs/2512.24549)
 
 <a id="q0640"></a>
 ### Q0640 · Can a simplified heavy-particle method reach fourth and fifth order for black hole fly-bys?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One efficient way to calculate black hole fly-bys treats the black holes as very heavy particles from the start. It works at third order in the strength of gravity. Can it be made to work at fourth and fifth order, where the effects of emitted waves get much harder?
 - **In the authors' words:** "particularly the fourth and fifth orders, is another avenue" ... "Application of the heavy-mass effective field theory framework at these orders, even for low-spin or non-spinning cases, remains an open problem" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Conclusions and Outlook.
 - **What would settle it:** A calculation of the fourth order result with this method that matches the answer already found by other routes.
+- **Is it still open?** Searched for heavy-mass effective theory at fourth and fifth order and checked the citing papers. No fourth-order calculation with this method was found, though other methods have reached fifth order (2612.21281). Looked on 2026-12-26.
+- **Later papers opened:** [2603.04214](https://arxiv.org/abs/2603.04214), [2612.21281](https://arxiv.org/abs/2612.21281)
+
+<a id="q0999"></a>
+### Q0999 · Do gravity's collision formulas keep their unusual purity at higher precision?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In the most symmetric theories of gluons and gravity, collision formulas so far are built only from functions of the same level of complexity. For gravity there are hints that this must fail, because some pieces behave badly at very high energy. Does it fail, or do the bad pieces cancel?
+- **In the authors' words:** "Whether this property persists at higher numbers of loops or legs is an outstanding open question which the present work touches on." ... "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes" [1901.08563](https://arxiv.org/abs/1901.08563) (2019), Leading singularities.
+- **What would settle it:** The six-particle two-loop formula or the five-particle three-loop formula in maximal supergravity.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1000"></a>
+### Q1000 · Can the gluon formulas that make gravity be found at five loops?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Gluon collision formulas arranged in a special way can be squared to give graviton collisions. The arrangement is known up to four rounds of quantum correction, but nobody has found it at five or six. Does it exist there?
+- **In the authors' words:** "known at the four-point level through four loops and for five-point amplitudes at least through two loops" ... "finding the corresponding Jacobi-satisfying numerators remains a technically difficult open problem" [2211.00638](https://arxiv.org/abs/2211.00638) (2022), Introduction.
+- **What would settle it:** An explicit five-loop arrangement found by computer algebra, or a proof that the needed equations have no solution.
 - **Is it still open?** Later papers not checked yet.

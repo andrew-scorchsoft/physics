@@ -366,72 +366,81 @@
 <a id="q0687"></a>
 ### Q0687 · Where do gentle particle collisions end and violent ones begin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When protons collide, most encounters are gentle and a few are violent. Physicists use two unrelated descriptions for them and stitch the two together by hand. Is there one description, based on the theory of quarks, that covers the crossover?
 - **In the authors' words:** "processes with small and large momentum transfer) is not understood at all" ... "Applying Regge parameterizations for soft processes is common practice" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Hadronic Interactions at Ultrahigh Energies.
 - **What would settle it:** One framework that fits collision rates and particle counts from low energy up to collider data without a hand-chosen dividing line.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for one description of gentle and violent collisions. EPOS4 combines them using saturation scales (2608.10578), but it's a model with tuned inputs. No derivation from quark theory found. Looked on 2026-12-26.
+- **Later papers opened:** [2608.10578](https://arxiv.org/abs/2608.10578)
 
 <a id="q0730"></a>
 ### Q0730 · How often does a bottom quark pair up with a spinning light-quark duo?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When a bottom quark turns into a heavy cousin of the proton, it picks up two light quarks whose spins either cancel or add. A simple thermal model says the adding case is about 2.6 times as likely, which decides how much of the quark's spin survives for entanglement tests. Is that number right?
 - **In the authors' words:** "the probability to form the spin-singlet, isospin-singlet diquark state" ... "but it is unclear how accurate this number is" [2406.04402](https://arxiv.org/abs/2406.04402) (2025), Polarization retention factors.
 - **What would settle it:** A better calculation or a reanalysis of collider data on Sigma-b and Lambda-b particles that fixes the ratio with a reliable error.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for Sigma-b to Lambda-b production ratios. Only older estimates and measurement plans were found (1505.02771). No LHC measurement that fixes the ratio turned up. Looked on 2026-12-26.
+- **Later papers opened:** [1505.02771](https://arxiv.org/abs/1505.02771), [2406.04402](https://arxiv.org/abs/2406.04402)
 
 <a id="q0796"></a>
 ### Q0796 · Why does quantum 'magic' vanish when two nucleons collide at one special energy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Magic measures how far a quantum state is from ones that ordinary computers handle easily. For one group of starting spins, a proton hitting a neutron with momentum near 128 MeV gives no magic but the most entanglement. Is there a reason, or is it chance?
 - **In the authors' words:** "The physical meaning of this dip in the magic remains unclear" [2405.10268](https://arxiv.org/abs/2405.10268) (2024), The Magic in NN and YN scattering.
 - **What would settle it:** An explanation from the symmetries or range of the nuclear force that predicts the momentum, or a check showing that it moves freely when the force is changed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A special symmetry of the nuclear force explains cases with no magic at all (2606.17148), and 2610.06791 gives general formulas from phase shifts. Neither abstract explains the 128 MeV point. Looked on 2026-12-26.
+- **Later papers opened:** [2606.17148](https://arxiv.org/abs/2606.17148), [2610.06791](https://arxiv.org/abs/2610.06791), [2405.10268](https://arxiv.org/abs/2405.10268)
+- **Note from the check:** May just be where a phase-shift difference crosses a special value..
 
 <a id="q0809"></a>
 ### Q0809 · Is the third kind of neutrino the heaviest or the lightest?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Neutrinos come in three masses. We know the gaps between them but not whether the one that stands apart is heavier or lighter than the other two. Which order is right, and do neutrinos and antimatter neutrinos behave differently?
 - **In the authors' words:** "Important questions nevertheless remain open, including the neutrino mass ordering, which specifies the relative arrangement of the three masses" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), Introduction.
 - **What would settle it:** A joint analysis of public accelerator, reactor, atmospheric and cosmology data that favours one order strongly and holds up when any one data set is removed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The third neutrino now looks heaviest, but the preference falls from 14.2 to 2.1 in chi-squared when atmospheric data are dropped (2612.27390). It doesn't yet survive removing one data set. Looked on 2026-12-26.
+- **Later papers opened:** [2612.27390](https://arxiv.org/abs/2612.27390), [2612.18488](https://arxiv.org/abs/2612.18488), [2612.34662](https://arxiv.org/abs/2612.34662), [2609.37895](https://arxiv.org/abs/2609.37895)
 
 <a id="q0817"></a>
 ### Q0817 · How big is the next step in the muon's magnetism from light alone?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The muon's magnetism has been worked out from electrons, muons and light through five rounds of ever harder diagrams. The sixth round could be larger than the leftover error in the fifth. How big is it?
 - **In the authors' words:** "the size of the 12th-order term might be as large as" ... "it would be desirable to obtain at least a crude evaluation of this term" [1205.5370](https://arxiv.org/abs/1205.5370) (2012), Abstract or front matter.
 - **What would settle it:** An estimate of the main sixth-round diagrams, those with light scattering off light and extra electron loops, with an error bar.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A 2025 review estimates the main sixth-round piece at about 0.8 in a trillion (2512.18382), below the measurement error. No diagrams have been calculated and no error bar is given. Looked on 2026-12-26.
+- **Later papers opened:** [2512.18382](https://arxiv.org/abs/2512.18382)
+- **Note from the check:** A rough estimate already exists, so little is at stake..
 
 <a id="q0818"></a>
 ### Q0818 · How do errors shrink as the grid gets finer in quark simulations?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Computers simulate quarks on a grid and then shrink the grid spacing to zero. The best muon predictions depend on how the error fades, which includes slow corrections with unknown powers. What are those powers for the most widely used type of quark grid?
 - **In the authors' words:** "with different values of the exponent" ... "is not yet known for our lattice action and observables" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Fit functions.
 - **What would settle it:** A calculation of these powers from the theory of the grid (Symanzik's theory) for so-called staggered quarks, followed by a refit of the published results.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2501.17036 calculates the leading powers for masses and similar quantities with unrooted staggered quarks. The rooted version, the currents needed for the muon and a refit of results aren't done. Looked on 2026-12-26.
+- **Later papers opened:** [2501.17036](https://arxiv.org/abs/2501.17036), [2501.19162](https://arxiv.org/abs/2501.19162)
 
 <a id="q0819"></a>
 ### Q0819 · What rule governs grid errors at very short distances in quark simulations?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Simulating quarks on a grid gives errors that a general theory predicts for most quantities. For the very short-distance part of the muon's magnetism, no such theory exists, and people guess the formula. What is the right one?
 - **In the authors' words:** "there is no theory analogous to Symanzik's for the discretization errors of this short-distance quantity" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Short-distance window.
 - **What would settle it:** A derivation of how the error behaves as the grid shrinks, checked against simulations on very fine grids.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for grid errors at short distance. 2411.09656 studies the extra logarithms that appear there, but no complete rule was found. Looked on 2026-12-26.
+- **Later papers opened:** [2411.09656](https://arxiv.org/abs/2411.09656)
 
 <a id="q0898"></a>
 ### Q0898 · Do existing neutrino data allow masses that come from a micron-sized extra dimension?

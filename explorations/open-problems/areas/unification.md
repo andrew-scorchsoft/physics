@@ -2,7 +2,7 @@
 
 # Unifying the forces
 
-39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+43 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0020"></a>
 ### Q0020 · Does quantum gravity strengthen or weaken the Higgs field's couplings?
@@ -422,4 +422,44 @@
 - **The question:** A structure called SU(2/1) fits the Higgs, the weak force and three particle families together, and its quantum flaws cancel between quarks and leptons at first order. At the next order the strong force acts only on the quarks and seems to upset the balance. Is that fatal, or can something restore it?
 - **In the authors' words:** "the balance between the leptons and the quarks necessary to cancel the scalar anomalies does not seem to be preserved at the 2-loop level" ... "An open problem is to see if this is a genuine obstruction, and if so, can the symmetry can be restored" [2005.04754](https://arxiv.org/abs/2005.04754) (2020), Limitations of the model.
 - **What would settle it:** A two-loop calculation of the leftover imbalance, with a check of whether any of the proposed additions removes it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0945"></a>
+### Q0945 · Can realistic string models without supersymmetry avoid particles with odd fractional charges?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many string models that unify quarks and leptons also contain unwanted particles with fractional electric charge, which nobody has seen. In supersymmetric models of the Pati-Salam type, some choices remove them all from the light particles. Can that also be done without supersymmetry?
+- **In the authors' words:** "are expected to become super-heavy" ... "it remains an open question whether this scenario can be also realised in the case of non-supersymmetric theories" [2110.06752](https://arxiv.org/abs/2110.06752) (2021), Specific Models.
+- **What would settle it:** A computer scan of these string models that finds an example with no light fractional charges, or rules them out in the class.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0952"></a>
+### Q0952 · Could quantum gravity predict the mass scale of the weak force?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Higgs field sets a scale about 17 powers of ten below that of gravity, and nobody knows why. If gravity becomes well behaved at tiny distances and strongly affects matter, this scale might stop being a free number. Does it come out at the measured value?
+- **In the authors' words:** "Whether or not this may lead to a scenario in which the electroweak scale is predicted at the right value is currently an open question." [2212.07456](https://arxiv.org/abs/2212.07456) (2022), Higgs quartic coupling in the Standard Model.
+- **What would settle it:** A calculation with the known particles that gives a unique value for the weak scale, or shows that it stays free.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0953"></a>
+### Q0953 · Does quantum gravity keep our universe's Higgs field stable?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** With today's measured masses, the Higgs field may be only partly stable, so empty space could one day decay. Gravity's effects at very high energy could change that. In asymptotically safe gravity with all known forces included, is empty space stable?
+- **In the authors' words:** "it is not clear whether or not the SM Higgs potential remains stable when coupled to asymptotically safe gravity" ... "therefore we leave the question of vacuum stability, as well as a comparison with the corresponding cosmological bounds on" [2009.13543](https://arxiv.org/abs/2009.13543) (2020), Comparison to the case without non-minimal coupling: Impact on predictions of th.
+- **What would settle it:** A calculation of the full Higgs energy curve with gravity and all the known forces included.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1013"></a>
+### Q1013 · Can compact hidden shapes in M-theory carry matter like ours?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** M-theory can give realistic particles if its seven hidden dimensions form a so-called G2 shape with sharp points of a special type, where left-handed matter lives. Finite shapes with this property have been hard to build. Does a finite G2 shape with the right points exist?
+- **In the authors' words:** "This construction is very elegant, but like Joyce's construction produces smooth" ... "it would be interesting to study deformations of these spaces and to see if they can develop the kinds of isolated singularities of interest to physics" [hep-th/0409191](https://arxiv.org/abs/hep-th/0409191) (2004), Compact Manifolds.
+- **What would settle it:** A construction with proof of a compact G2 space with at least one conical point of the matter-carrying type.
 - **Is it still open?** Later papers not checked yet.

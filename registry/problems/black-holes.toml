@@ -894,9 +894,10 @@ year = 2021
 cites = 37
 settled_by = "A physical symmetry of Einstein's equations that forces the match for spinning as well as still black holes, and explains when it breaks."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.21532 shows the match follows from a phase-rotation symmetry linking the two families, including for spinning holes, and that it breaks in anti-de Sitter space. Its conditions are sufficient, not necessary. Recent preprint, unchecked."
+looked = "2026-12-26"
+latest = ["2608.21532", "2605.03018", "2610.03701", "2605.04147"]
 
 [[problem]]
 id = "Q0654"
@@ -909,10 +910,11 @@ year = 2026
 cites = 1
 settled_by = "A proof that a stated extra condition leaves a single slicing, or two different slicings that both meet it."
 also = ["2612.37839"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.37839 proposes a regularity rule that selects a slicing for Kerr, while 2506.04326 compares two Kerr slicings that both work. No proof that one extra condition leaves a single slicing was found."
+looked = "2026-12-26"
 context = "gauge is one of many"
+latest = ["2612.37839", "2506.04326"]
 
 [[problem]]
 id = "Q0655"
@@ -925,9 +927,10 @@ year = 2026
 cites = 0
 settled_by = "A finite form of the tones for a maximally spinning black hole that reproduces its known pitches, or a proof that this method cannot give one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for extremal Kerr modes on horizon-regular slices. 2506.04326 studies the approach to maximal spin and 2407.04098 covers only slower spins; no extension of the new method was found."
+looked = "2026-12-26"
+latest = ["2612.37839", "2506.04326", "2407.04098"]
 
 [[problem]]
 id = "Q0657"
@@ -940,9 +943,10 @@ year = 2021
 cites = 51
 settled_by = "A direct solution of the full equations for spinning black holes in such universes, compared mode by mode with the shortcut's list."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for Proca fields, Kerr-AdS, separability and missing modes. Only the source 2112.03282 was found raising this, with no direct solution of the full equations to compare."
+looked = "2026-12-26"
+latest = ["2112.03282"]
 
 [[problem]]
 id = "Q0860"
@@ -1126,6 +1130,159 @@ where = "Conclusions"
 year = 2023
 cites = 51
 settled_by = "A single criterion, tested on both kinds of black hole, that predicts the effect of a correction near the horizon."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0966"
+title = "Do smooth, horizonless shapes contribute to string theory's count of black hole states?"
+question = "A protected count of states can be found in two ways: from gravity, and from strings directly. New gravity solutions for this count include black rings, holes with several centres and shapes with no horizon at all. Which of them match terms in the string count?"
+quote = "It would be valuable to carry out a more precise comparison between the predictions for the gravitational index with asymptotically flat boundary conditions obtained here and computations of the corresponding microscopic index directly in string theory."
+paper = "2602.13702"
+where = "Supersymmetric on-shell action and holography"
+year = 2026
+cites = 2
+settled_by = "A term-by-term comparison between the gravity solutions and the exact string count for one compactification."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral"
+
+[[problem]]
+id = "Q0967"
+title = "Does gravity still give exact black hole counts with less supersymmetry?"
+question = "With the most supersymmetry allowed, gravity's sum over spacetimes gives exactly the whole number of black hole states that string theory finds. That needed one ingredient, the measure that weights each spacetime. Does the same measure work when there's less supersymmetry?"
+quote = "it is an open question whether it gets corrections in situation with less supersymmetry"
+paper = "2209.13602"
+where = "The integration measure along the localization locus"
+year = 2022
+cites = 113
+settled_by = "A derivation of the measure for a theory with half as much supersymmetry, checked against known exact counts."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "will be necessary to reproduce the sum in the Rademacher expansion"
+
+[[problem]]
+id = "Q0968"
+title = "Can gravity's exact count include groups of several black holes?"
+question = "In string theories with 16 supersymmetries, the count of certain black hole states includes groups of black holes bound together, and it jumps as conditions change. Gravity's sum over spacetimes gets the single black hole right. Can it also give the part from groups?"
+quote = "It would be interesting to understand whether the contribution of such configurations to the gravitational path integral can also be computed from asymptotic flat space and matched to the string theory answer."
+paper = "2209.13602"
+where = "Future directions"
+year = 2022
+cites = 113
+settled_by = "A gravity calculation of the two-centre contribution, compared with the known exact formula."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0970"
+title = "Does squeezing mass through a small enough hoop always make a black hole?"
+question = "The hoop conjecture says a black hole forms whenever enough mass-energy fits inside a small enough ring, whichever way the ring is turned. Many arguments for a smallest possible length depend on it. Can it be stated precisely and proved for any shape of matter?"
+quote = "The Hoop conjecture is unproven, but we know from both analytical and numerical studies that it holds to very good precision."
+paper = "1203.6191"
+where = "The general relativistic Heisenberg microscope"
+year = 2012
+cites = 836
+settled_by = "A proof with a clear definition of the mass and the ring, or a solution that beats the limit without forming a horizon."
+also = ["2305.04360"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0972"
+title = "Why does counting black hole states still work slightly away from perfect symmetry?"
+question = "Exact counts of black hole states rely on supersymmetry, which holds only for special cold black holes. Yet a simple formula from the matching quantum theory still gives the right heat behaviour a little above that point, where the protection should fail. What protects it?"
+quote = "The more important open problem is why the microscopic description of nearBPS black holes is even possible."
+paper = "1907.02505"
+where = "Summary and Outlook"
+year = 2019
+cites = 59
+settled_by = "A symmetry argument that fixes the near-cold behaviour at strong force, or a correction that shows the match is accidental."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0973"
+title = "Can long-distance quantum effects make a black hole's entropy infinite?"
+question = "Quantum effects of light particles add long-range terms to the equations of gravity. With the first of these terms, a standard entropy formula gives an infinite answer for an ordinary black hole. Do the next terms cancel the infinity, or are such terms ruled out?"
+quote = "It is still an open question whether similar cubic and higher-order terms in the curvature expansion of the effective action could dramatically change this conclusion"
+paper = "2303.17621"
+where = "Abstract or front matter"
+year = 2023
+cites = 9
+settled_by = "The entropy worked out with the full set of long-range terms known for a massless field."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action"
+
+[[problem]]
+id = "Q0975"
+title = "Does the rule for information escaping black holes hold beyond the simplest models?"
+question = "A formula with 'islands' inside a black hole gives the right history for information leaking out. It has been derived by summing over wormholes only in one very simple two-dimensional gravity. Can the same derivation be done in other theories, including ones where space is flat?"
+quote = "It remains an open question how to generalize the derivation for other theories of gravity, including non-JT 2D dilaton theories of gravity"
+paper = "2111.06912"
+where = "Discussion"
+year = 2021
+cites = 31
+settled_by = "A derivation of the island formula in a solvable model other than the simplest one, such as a flat-space two-dimensional model."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0976"
+title = "Why does hiding singularities need gravity to be the weakest force?"
+question = "Strong electric fields in a curved box can expose a singularity, a point of infinite curvature, to outside view. That is prevented if there is a charged particle light enough that gravity is the weakest force on it, with exactly the same limit. Why should two separate ideas agree so precisely?"
+quote = "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated"
+paper = "1901.11096"
+where = "Introduction and Summary"
+year = 2019
+cites = 62
+settled_by = "A proof that links the two conditions for any such field, or an example where the limits come apart."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0977"
+title = "Could unknown short-distance physics switch off a black hole's glow early?"
+question = "Hawking's glow starts out as waves with wavelengths far shorter than any physics we have tested. Some models suggest that new effects at those lengths stop the glow long before the black hole has shrunk. Does string theory or another full theory really do this?"
+quote = "while such corrections are yet unknown, they may as well turn off Hawking radiation, and resolve the information paradox"
+paper = "2411.01105"
+where = "Introduction"
+year = 2024
+cites = 6
+settled_by = "A reliable calculation of late radiation in string theory or another complete theory, for a black hole made by collapse."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1007"
+title = "Can gravity hold itself up as a smooth lump with no black hole?"
+question = "In five-dimensional supergravity, space can contain bubbles held up by magnetic-like flux, without any horizon. A proof shows many steady solutions exist, but they may need fake struts to stop them collapsing. Can the numbers be tuned to remove every strut?"
+quote = "The question of whether the solitons produced by this corollary can be balanced to cure all conical singularities, remains open."
+paper = "1904.12425"
+where = "Statement of Main Results"
+year = 2019
+cites = 8
+settled_by = "A solution without struts or supersymmetry found numerically, or a proof that some strut always remains."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

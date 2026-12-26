@@ -177,9 +177,10 @@ year = 2026
 cites = 5
 settled_by = "A measure proved unchanged by any smooth reshaping and shown to track the difficulty of simulation, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for shape-only measures of magic. Only the source (2604.14271, April 2026) was found to discuss it, with no follow-up."
+looked = "2026-12-26"
+latest = ["2604.14271"]
 
 [[problem]]
 id = "Q0713"
@@ -192,10 +193,11 @@ year = 2026
 cites = 5
 settled_by = "An explicit recipe for the shape as surgery on a knot, with a calculation showing how well the unwanted parts cancel."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for an explicit shape giving the Toffoli gate. Only the source (2604.14271) was found. No surgery recipe located."
+looked = "2026-12-26"
 context = "all leakage components throughout the operation must cancel by destructive interference"
+latest = ["2604.14271"]
 
 [[problem]]
 id = "Q0714"
@@ -208,9 +210,10 @@ year = 2026
 cites = 5
 settled_by = "One theory and one encoding with explicit shapes for the Ising, Toffoli and T gates, or a proof that this is impossible."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for one topological theory giving all the gates. Only the source (2604.14271) was found on this exact question."
+looked = "2026-12-26"
+latest = ["2604.14271"]
 
 [[problem]]
 id = "Q0715"
@@ -223,9 +226,10 @@ year = 2026
 cites = 5
 settled_by = "A theorem linking the label of each theory to the highest level of gate it can produce."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found."
+looked = "2026-12-26"
+latest = ["2511.02900", "2604.14271"]
 
 [[problem]]
 id = "Q0719"
@@ -238,9 +242,11 @@ year = 2020
 cites = 183
 settled_by = "A proof that such a set exists in every dimension or in an infinite family of dimensions, or a dimension with none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "A Lean-checked proof for every dimension is public (github.com/Hertaspace/sic-povm-lean, November 2026), building on 2609.21892. It's unrefereed and I didn't re-run it. 2611.01524, from weeks earlier, still called it open."
+looked = "2026-12-26"
+latest = ["2609.21892", "2609.39192", "2611.01524"]
+flag = "The full proof is a code repository, not an arXiv paper."
 
 [[problem]]
 id = "Q0720"
@@ -253,10 +259,11 @@ year = 2020
 cites = 183
 settled_by = "A proof that no fourth measurement exists in dimension six, or an explicit example of one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2611.06917 gives a computer-assisted proof that no fourth such measurement exists in dimension six, and it cites an earlier independent proof from September 2026. Neither is refereed yet."
+looked = "2026-12-26"
 context_after = "but up till now only solutions containing three bases were found"
+latest = ["2611.06917", "2608.18053"]
 
 [[problem]]
 id = "Q0722"
@@ -269,9 +276,10 @@ year = 2024
 cites = 20
 settled_by = "A proof that some state failing the test can't be distilled from any number of copies, or a method that distils all of them."
 also = ["2002.03233"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2611.34921 proves such states exist in every local dimension of three or more, with certificates a computer can check. Recent preprint, not refereed."
+looked = "2026-12-26"
+latest = ["2611.34921"]
 
 [[problem]]
 id = "Q0723"
@@ -284,9 +292,10 @@ year = 2004
 cites = 65
 settled_by = "A polynomial-time quantum algorithm, or a proof that a broad class of quantum methods can't do it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No fast algorithm for the full problem found. A December 2026 preprint decides network sameness quickly on a quantum computer, but only when each point has few links (2612.37693)."
+looked = "2026-12-26"
+latest = ["2612.37693"]
 
 [[problem]]
 id = "Q0724"
@@ -299,9 +308,10 @@ year = 2004
 cites = 65
 settled_by = "A general construction of fast circuits, or a family of groups for which none can exist."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for general fast transforms. Work covers specific families: shuffles (2612.17325) and continuous matrix groups (2612.37677). 2608.28573 says few non-abelian finite families are done."
+looked = "2026-12-26"
+latest = ["2612.17325", "2612.37677", "2608.28573"]
 
 [[problem]]
 id = "Q0725"
@@ -314,9 +324,10 @@ year = 2007
 cites = 25
 settled_by = "A proof for all output dimensions, or a channel that can't be split this way."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint."
+looked = "2026-12-26"
+latest = ["2607.23066"]
 
 [[problem]]
 id = "Q0726"
@@ -329,10 +340,12 @@ year = 2007
 cites = 25
 settled_by = "An explicit minimal set of invariants with a proof that it's complete."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for label-free invariants of two-electron states, using several names. Nothing relevant found on arXiv, so other fields' literature may hold more. No later paper opened that names it."
+looked = "2026-12-26"
 context_after = "basis used to write the density matrix, i.e., the solution can be expressed"
+latest = []
+flag = "Thin literature. Standard invariant theory may already give an answer."
 
 [[problem]]
 id = "Q0768"
@@ -345,10 +358,12 @@ year = 2014
 cites = 639
 settled_by = "A purification method that works for all states outside the easy set, or a state proved impossible to purify."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "Two recent preprints show some states outside the easy set can't be purified (2612.01428, a preliminary draft, and 2611.41046). Free noncontextual helper states change this (2612.13818)."
+looked = "2026-12-26"
 context = "Proving this conjecture would require proving that any state"
+latest = ["2612.01428", "2611.41046", "2612.13818"]
+flag = "The answer is no, under standard easy operations."
 
 [[problem]]
 id = "Q0769"
@@ -361,9 +376,10 @@ year = 2014
 cites = 639
 settled_by = "A definition of contextuality for qubits that is proved to be present exactly when efficient classical simulation fails."
 also = ["2102.13036"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a qubit definition matching hardness exactly. 2612.13818 covers only odd prime levels, and 2611.34872 finds multi-qubit states that can't be purified. No proved match for qubits."
+looked = "2026-12-26"
+latest = ["2612.13818", "2611.34872"]
 
 [[problem]]
 id = "Q0783"
@@ -376,10 +392,11 @@ year = 2023
 cites = 68
 settled_by = "An explicit formula for tensor eigenvalues from products of copies of the state, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for formulas linking tensor eigenvalues to copy-based invariants. Recent invariant papers (2604.02269, 2612.12047) don't make the link. No formula or impossibility proof found."
+looked = "2026-12-26"
 context = "local unitary invariants such as the so-called tensor eigenvalues"
+latest = ["2604.02269", "2612.12047"]
 
 [[problem]]
 id = "Q0786"
@@ -392,9 +409,10 @@ year = 2026
 cites = 0
 settled_by = "A complete set of conversion conditions for three-party pure states, at least for many copies, with proof."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for complete three-party conversion rules. Found bounds on rates (1709.09693) and new partial conditions (2604.02269), but no complete set."
+looked = "2026-12-26"
+latest = ["1709.09693", "2604.02269"]
 
 [[problem]]
 id = "Q0787"
@@ -407,9 +425,10 @@ year = 2007
 cites = 1110
 settled_by = "A finite list with proof that every three-party pure state can be made from it and turned back, or a proof that no such list exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "Two independent December 2026 preprints prove that no finite list works for three-party pure states (2612.22293 and 2612.23769, the second with a Lean check). Not refereed yet."
+looked = "2026-12-26"
+latest = ["2612.22293", "2612.23769"]
 
 [[problem]]
 id = "Q0788"
@@ -422,9 +441,10 @@ year = 2007
 cites = 1110
 settled_by = "A family of states where losing one qubit costs an unlimited amount, or a proof that the loss is always limited."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2612.26590 shows that discarding one classical bit per copy can cut two-way distillable entanglement and secret key by arbitrarily large amounts. Recent preprint, read at abstract level."
+looked = "2026-12-26"
+latest = ["2612.26590"]
 
 [[problem]]
 id = "Q0789"
@@ -437,9 +457,10 @@ year = 2025
 cites = 165
 settled_by = "A proof of logarithmic depth for standard brickwork circuits, or a proof that they need longer."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.34759 proves plain one-dimensional brickwork matches random operations to second order in logarithmic depth, and 2612.39505 treats two dimensions. Higher orders aren't proved. Recent preprints."
+looked = "2026-12-26"
+latest = ["2612.34759", "2612.39505"]
 
 [[problem]]
 id = "Q0795"
@@ -452,10 +473,11 @@ year = 2024
 cites = 77
 settled_by = "A formula for the saturation curve of every measure in the family, or one that doesn't follow it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The source (2406.04190) finds a universal curve per measure, with details that depend on which one. 2506.02127 gives exact results for a family of measures, but in odd-level systems. No full qubit formula found."
+looked = "2026-12-26"
 context = "strong indications of universality numerically for"
+latest = ["2406.04190", "2506.02127"]
 
 [[problem]]
 id = "Q0797"
@@ -468,10 +490,11 @@ year = 2025
 cites = 63
 settled_by = "An analytic result that predicts, from the starting state alone, whether two complexity curves will cross."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.08769 predicts a crossing in one localised model, and 2605.04155 shows the starting charge spread alone doesn't decide it. No general rule from the starting state was found."
+looked = "2026-12-26"
 context = "calls for an analytical framework that can provide a physical understanding"
+latest = ["2605.04155", "2610.08769"]
 
 [[problem]]
 id = "Q0798"
@@ -484,9 +507,10 @@ year = 2025
 cites = 48
 settled_by = "An exact or large-scale numerical result for random circuits with noise, showing whether the transition stays, moves or smooths out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.16160 finds noise creates easy-to-simulate phases in circuits with added hard gates, and 2603.00235 solves noisy encoding circuits. The fate of the original sharp change isn't settled directly."
+looked = "2026-12-26"
+latest = ["2609.16160", "2603.00235", "2610.22318"]
 
 [[problem]]
 id = "Q0799"
@@ -499,9 +523,10 @@ year = 2026
 cites = 1
 settled_by = "A measure that is small for paired states, with a proof that it limits the size of the description."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a measure that is small for paired states. The source (2610.31792, October 2026) was the only relevant paper found, and it leaves the question open."
+looked = "2026-12-26"
+latest = ["2610.31792"]
 
 [[problem]]
 id = "Q0801"
@@ -514,10 +539,11 @@ year = 2023
 cites = 30
 settled_by = "A proof that rough quantum counting sits below exact counting under standard assumptions, or a reduction showing it's just as hard."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the complexity of rough quantum counting. 2410.23811 shows the usual classical route fails when gates are treated as black boxes. No proof puts it below exact counting."
+looked = "2026-12-26"
 context = "because quantum exact counting is as hard as classical exact counting"
+latest = ["2410.23811", "2411.02602"]
 
 [[problem]]
 id = "Q0840"
@@ -550,3 +576,18 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "black hole charges are described by the Freudenthal triple system"
+
+[[problem]]
+id = "Q0979"
+title = "Can nearly calm quantum states hide how entangled they are?"
+question = "Some quantum states look highly entangled but aren't, and no practical computation can tell. If holography is right, that makes the shape of space hard to read from its twin quantum theory. But the known examples hold so much energy that they might collapse into black holes, so do low-energy examples exist?"
+quote = "A natural open question is if our pseudoentanglement construction can be improved so that the pseudoentangled boundary state is also low-energy with respect to a given Hamiltonian."
+paper = "2411.04978"
+where = "Discussion sec:discussion"
+year = 2024
+cites = 22
+settled_by = "A construction of such states with energy below the black hole threshold, or an efficient test that detects them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

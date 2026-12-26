@@ -336,3 +336,157 @@ state_note = "2605.12955 derives a decoherence rate for spin-half particles emit
 looked = "2026-12-26"
 context = "their gravitational interactions do not involve derivatives of the metric"
 latest = ["2605.12955"]
+
+[[problem]]
+id = "Q0935"
+title = "Could gravity act directly between objects, with no field in between?"
+question = "Electromagnetism can be rewritten so that charges act on each other directly, with no field carrying the force. If full general relativity could be rewritten that way, seeing gravity entangle two objects would not prove that gravity has quantum carriers. Does such a direct-action version exist beyond weak gravity?"
+quote = "It is currently not known if a classical absorber theory for gravity can exist at all."
+paper = "2206.00558"
+where = "No mediators: Weak-field quantum gravity as absorber theory"
+year = 2022
+cites = 59
+settled_by = "A direct-action theory that reproduces full general relativity, including gravitational waves, or a proof that none can."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0936"
+title = "How many starting facts fix the future when quantum matter bends space?"
+question = "Equations that let quantum matter bend classical spacetime contain up to four time derivatives, so they seem to need too much starting data and allow runaway solutions. If you keep only solutions that vary smoothly as Planck's constant goes to zero, does the starting data shrink to the usual amount?"
+quote = "We conjecture that for these solutions the second and third time derivatives of the metric will be determined once the first and second time derivatives are specified."
+paper = "2205.11671"
+where = "Abstract or front matter"
+year = 2022
+cites = 17
+settled_by = "A proof of the conjecture for a simple quantum field, or an example where the extra data stays free."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0937"
+title = "What starting data make quantum matter and classical gravity give finite answers?"
+question = "If quantum matter bends classical spacetime, the quantum state must have finite energy density at every point, which is a condition on short-distance behaviour called the Hadamard property. How can you tell from data at one moment that the state will have this property once spacetime itself is evolving?"
+quote = "for which the expectation value of the stress-energy tensor exists is an important open question in semiclassical gravity"
+paper = "2011.05947"
+where = "Introduction"
+year = 2020
+cites = 16
+settled_by = "A general construction of starting data that provably lead to finite energy density, or a proof that some spacetimes allow none."
+also = ["2110.01719", "2205.11671"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "The upcoming work shows that it is in principle possible to prescribe initial data for a Klein-Gordon field"
+
+[[problem]]
+id = "Q0938"
+title = "Can runaway quantum corrections be removed without losing the real physics?"
+question = "The energy of quantum empty space around a star adds high-derivative terms to Einstein's equations, which produce fake runaway solutions. The full cure throws away every new solution, including ones that may be real. Is there a halfway cure that keeps the equations simple and the physical new solutions?"
+quote = "a window remains open for the construction of partially order-reduced RSETs that, while yielding second-order equations of motion"
+paper = "2212.09375"
+where = "Conclusions and further discussion"
+year = 2022
+cites = 16
+settled_by = "An explicit reduced energy formula with second-order equations and sensible new solutions, or a proof that none is consistent."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0939"
+title = "For which quantum states can gravity be treated as classical?"
+question = "A common shortcut treats gravity as classical and feeds it only the average energy of quantum matter. That should fail when the energy is very uncertain, as for an object in two places at once. Exactly which quantum states can the shortcut be trusted with?"
+quote = "a question remains open on what is the class of Hadamard states for which semiclassical gravity is reliable."
+paper = "2509.02051"
+where = "Introduction"
+year = 2025
+cites = 2
+settled_by = "A precise test on the state, such as a bound on its energy fluctuations, shown to control the error against a full quantum treatment."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0940"
+title = "Do Planck-scale changes to quantum rules fade for big objects?"
+question = "Some quantum gravity ideas slightly change the uncertainty rule linking position and momentum, and labs test this with heavy pendulums. But the effect may shrink as the number of particles grows, or else footballs would behave absurdly. How exactly does it scale with particle number?"
+quote = "but the exact expression for this suppression is not known and therefore needs to be bounded by experiment."
+paper = "1908.11164"
+where = "Introduction"
+year = 2019
+cites = 55
+settled_by = "A derivation of the scaling for a many-particle body from one consistent deformed theory, which would show what existing pendulum limits really mean."
+also = ["1203.6191"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "have been derived for point particles and not for centre of mass (COM) modes of multi-particle objects"
+
+[[problem]]
+id = "Q0941"
+title = "Do rival quantum gravity theories predict different entanglement in tabletop tests?"
+question = "Planned experiments would see whether gravity alone can entangle two small masses. Different quantum gravity theories may link the masses to the gravitational field in different ways. Do any of them predict a size or timing of entanglement that differs from the standard weak-gravity answer?"
+quote = "It would be interesting to analyse the phenomenon that leads to the generation of entanglement between the masses and the field comparing different quantum gravity models"
+paper = "1707.06036"
+where = "Supplementary information"
+year = 2017
+cites = 916
+settled_by = "The same two-mass calculation done in several quantum gravity theories, showing whether any difference from the standard answer survives."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0942"
+title = "Which two properties of gravity can't be known at once?"
+question = "If gravity entangles two masses, a general argument says the gravitational field must have at least two properties that cannot both be sharp at the same time. The argument does not say which properties. What are they, in terms that don't depend on the choice of coordinates?"
+quote = "What these observables are remains an open question"
+paper = "1707.06036"
+where = "Abstract or front matter"
+year = 2017
+cites = 916
+settled_by = "An explicit pair of coordinate-independent gravitational quantities whose clash is needed for the entanglement."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the conclusion is that the field must have at least two non-commuting observables"
+
+[[problem]]
+id = "Q0943"
+title = "Does pilot-wave quantum gravity give a better way to couple classical gravity?"
+question = "In pilot-wave theory, particles and fields have definite values guided by a wave. That suggests feeding gravity the actual matter values and not a quantum average, which may avoid known problems for objects in two places at once. Can this be derived consistently from a pilot-wave theory of quantum gravity?"
+quote = "it is still an open question how to develop a consistent semiclassical approximation scheme for the dBB version of canonical quantum gravity"
+paper = "1804.01394"
+where = "Introduction"
+year = 2017
+cites = 4
+settled_by = "A derived set of equations that obeys Einstein's consistency conditions, or a proof that energy conservation always fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1018"
+title = "Could the same trick that keeps gravity classical also keep electricity classical?"
+question = "Some theories keep gravity classical by letting quantum states collapse at random and using the result as gravity's source. Nothing obvious stops the same trick being used for electric forces, which we know are quantum. Does the electric version work on paper, and which experiment kills it?"
+quote = "has a linear master equation evolution ), but this remains to be shown"
+paper = "1804.01394"
+where = "Comparison to non-hidden-variable approaches"
+year = 2017
+cites = 4
+settled_by = "The electric version written out in full, with its extra noise compared with existing atomic and charged-particle data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we might consider a straightforward electrostatic analogue of TD's equation"

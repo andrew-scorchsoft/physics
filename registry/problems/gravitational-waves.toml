@@ -44,9 +44,10 @@ year = 2023
 cites = 133
 settled_by = "A second-order calculation of the time-varying tidal response of a rotating black hole, checked against a simulation or a second method."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.25522 measures the second-order response of a spinning black hole to incoming waves numerically. 2612.29245 and 2611.25059 cover symmetry or steady strong tides. A general formula for changing tides is missing."
+looked = "2026-12-26"
+latest = ["2609.25522", "2612.29245", "2611.25059"]
 
 [[problem]]
 id = "Q0379"
@@ -75,9 +76,11 @@ year = 2022
 cites = 206
 settled_by = "A general map from the fly-by result to the orbit result, tested on the known history-dependent terms at fourth order in gravity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.37714 gives the missing rule for the leading history-dependent piece and matches known orbit results. It leaves open using fly-by results cut off at a fixed order, and pieces beyond the leading one."
+looked = "2026-12-26"
+latest = ["2612.37714", "2611.41896"]
+flag = "Close to solved, but a December 2026 preprint nobody has checked"
 
 [[problem]]
 id = "Q0381"
@@ -90,10 +93,11 @@ year = 2022
 cites = 206
 settled_by = "A derivation of the shift rule at the next orders, or an explicit second or third order term that it gets wrong."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2304.04287 finds that a related symmetry breaks at fifth order in spin at second order in gravity. 2406.17658 suggests that a dynamic form of the shift governs spinning results. No proven higher-order rule was found."
+looked = "2026-12-26"
 context = "to obtain the impulse for spinning particles from that of spinless particles at leading"
+latest = ["2304.04287", "2406.17658", "2606.23450", "2502.08961"]
 
 [[problem]]
 id = "Q0382"
@@ -123,9 +127,11 @@ year = 2024
 cites = 50
 settled_by = "A summed-up formula for the radiated energy that stays finite at light speed and reproduces the known third-order growth when expanded."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.18544 sums the leading high-speed terms, matches the known step-by-step growth and gives finite energy for massive bodies. 2612.11900 supports it. The energy still diverges in the truly massless limit."
+looked = "2026-12-26"
+latest = ["2605.18544", "2612.11900", "2609.09378", "2601.21687"]
+flag = "Close to solved, but recent unchecked preprints"
 
 [[problem]]
 id = "Q0384"
@@ -138,9 +144,10 @@ year = 2023
 cites = 47
 settled_by = "A derivation of the classical wave from the quantum rule for close collisions that shows how the term cancels."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2511.17204 extends the quantum rule to large deflections, but for electromagnetism. We opened 2501.02904 and 2409.12898 too, and none shows where the term goes for close collisions."
+looked = "2026-12-26"
+latest = ["2511.17204", "2409.12898", "2501.02904", "2612.28807"]
 
 [[problem]]
 id = "Q0468"
@@ -169,9 +176,10 @@ year = 2023
 cites = 684
 settled_by = "A model of stars, gas and third black holes that predicts merger times and matches the strength and shape of the gravitational-wave hum seen by pulsar timing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2506.16539 follows giant black hole pairs in simulated mergers, and 2401.14450 proposes drag from self-interacting dark matter. Several routes work, but none is agreed to match both timing and the hum."
+looked = "2026-12-26"
+latest = ["2506.16539", "2401.14450", "2601.13019"]
 
 [[problem]]
 id = "Q0600"
@@ -184,9 +192,10 @@ year = 2021
 cites = 46
 settled_by = "A method that recovers hidden test signals correctly from realistic simulated LISA data containing gaps, glitches and overlapping sources."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.05974 and 2611.31916 recover hidden test signals across wide starting ranges, and 2510.20891 detects most signals, but in idealised noise. We found no success with gaps, glitches and overlapping sources together."
+looked = "2026-12-26"
+latest = ["2608.05974", "2611.31916", "2510.20891", "2612.40252", "2606.13728"]
 
 [[problem]]
 id = "Q0607"
@@ -199,10 +208,11 @@ year = 2016
 cites = 449
 settled_by = "A calculation of the short-wave end of the spectrum through the close of inflation and reheating, and limits that include this uncertainty."
 also = ["2611.35100"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.00378 calculates the short-wave end through the close of inflation and shows it depends on the model. We found no energy limits quoted with that uncertainty included."
+looked = "2026-12-26"
 context = "taking into account a scale-dependence of the tensor spectral index"
+latest = ["2601.00378", "1512.03134"]
 
 [[problem]]
 id = "Q0626"
@@ -215,9 +225,10 @@ year = 2023
 cites = 183
 settled_by = "A joint fit to all public pulsar data with the same noise model and realistic uncertainty in every candidate source, tested on simulated signals."
 also = ["2307.00646", "2306.16227"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.23371 finds that realistic assumptions cut the preference for an early-universe source from 2.8 to 1.5 sigma. 2510.22713 also finds no clear winner. We found no joint fit to all teams' data."
+looked = "2026-12-26"
+latest = ["2611.23371", "2510.22713", "2608.02808", "2603.13643"]
 
 [[problem]]
 id = "Q0627"
@@ -230,10 +241,12 @@ year = 2024
 cites = 75
 settled_by = "A calculation that adds up soft emission correctly in the wall's changing background, agrees with a second method and explains the error in the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2112.07686 adds up the soft emission and finds drag growing in step with the speed factor, not its square, and 2511.10415 uses that result. We found no paper explaining the error in the other calculation."
+looked = "2026-12-26"
 context = "produce a different terminal Lorentz factor"
+latest = ["2112.07686", "2511.10415"]
+flag = "Main result is older than the source"
 
 [[problem]]
 id = "Q0641"
@@ -246,9 +259,10 @@ year = 2026
 cites = 0
 settled_by = "A second calculation by a different method that gives the same spin terms at all speeds, followed by a version for tilted spins."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.20185 gives a slow-motion check at second power in spin. No second calculation at all speeds, or extension of these formulas to tilted spins, was found."
+looked = "2026-12-26"
+latest = ["2612.29283", "2609.20185", "2610.26822"]
 
 [[problem]]
 id = "Q0642"
@@ -261,9 +275,10 @@ year = 2023
 cites = 47
 settled_by = "A map from fly-by to orbit quantities for tilted spins, tested against the known slow-motion results for wobbling orbits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2405.09687 gets bound-orbit quantities for tilted spins when one body is very light. 2606.24432 says it lays foundations for the general map. No tested general rule was found."
+looked = "2026-12-26"
+latest = ["2405.09687", "2606.24432", "2612.37714"]
 
 [[problem]]
 id = "Q0643"
@@ -276,9 +291,10 @@ year = 2023
 cites = 47
 settled_by = "A matching calculation that gives these numbers from the structure of a neutron star or black hole, beyond second order in spin."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.36737 computes neutron star shape numbers up to seventh power in spin for two matter models. The numbers for terms quadratic in curvature are still not known in general."
+looked = "2026-12-26"
+latest = ["2611.36737", "2512.24549"]
 
 [[problem]]
 id = "Q0645"
@@ -291,9 +307,11 @@ year = 2023
 cites = 7
 settled_by = "Explicit formulas for the energy, momentum and change-of-speed quantities of two spinning bodies at second order that obey the rules of relativity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2305.10739 gives the relativity generators for spinning bodies at first order in gravity. The second-order version asked for was not found; 2406.09086 treats second-order spin motion without them."
+looked = "2026-12-26"
+latest = ["2305.10739", "2406.09086"]
+flag = "The first-order result is slightly older than the source."
 
 [[problem]]
 id = "Q0646"
@@ -306,9 +324,10 @@ year = 2026
 cites = 0
 settled_by = "A coordinate-free formula for energy and angular momentum at each order in the expansion, compared with the known Hamiltonian results."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for coordinate-free energy and angular momentum in post-Newtonian gravity. Only the source 2612.19286, from this month, was found on this."
+looked = "2026-12-26"
+latest = ["2612.19286"]
 
 [[problem]]
 id = "Q0647"
@@ -321,9 +340,10 @@ year = 2024
 cites = 64
 settled_by = "A general argument that overtone shifts grow without limit for any added length scale, or a theory in which they all stay under control."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for overtone instability in modified gravity. 2604.01631 finds strongly suppressed deviations in one other theory, but no general argument for or against was found."
+looked = "2026-12-26"
+latest = ["2404.11110", "2604.01631"]
 
 [[problem]]
 id = "Q0648"
@@ -336,9 +356,10 @@ year = 2024
 cites = 64
 settled_by = "A calculation from the properties of the original pair that predicts the strength of each tone and matches the simulations."
 also = ["0905.2975"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for mode loudness from first principles. Work found relies on small mass ratios or on fits to simulations, such as 2504.17021 for tilted spins; the review 2505.23895 covers the wider state of play."
+looked = "2026-12-26"
+latest = ["2404.11110", "2504.17021", "2505.23895"]
 
 [[problem]]
 id = "Q0649"
@@ -351,10 +372,11 @@ year = 2024
 cites = 64
 settled_by = "A calculation of an object falling into a black hole in the corrected theory, comparing the strength of the two families."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.27375 sets up the needed equations as a starting point, and 2601.13411 studies the two families for chosen starting ripples. No calculation for an infalling object in the corrected theory comparing them was found."
+looked = "2026-12-26"
 context = "the amplitude associated to perturbations of polar parity to be larger than those of axial parity"
+latest = ["2404.11110", "2612.27375", "2601.13411", "2604.01631"]
 
 [[problem]]
 id = "Q0650"
@@ -367,9 +389,10 @@ year = 2026
 cites = 3
 settled_by = "A count of the basic shapes needed across public simulations with tilted spins and unequal masses, with an explanation from the ringing tones."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.25305 finds that for a light body falling in, oval orbits keep the shared shapes but tilted orbits break them. A count across full simulations with tilted spins was not found."
+looked = "2026-12-26"
+latest = ["2612.25305", "2612.05446"]
 
 [[problem]]
 id = "Q0660"
@@ -382,9 +405,10 @@ year = 2023
 cites = 9
 settled_by = "A joint analysis of pulsar masses and gravitational-wave mergers that finds a clear cut-off and fits it to the physics of dense matter."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2512.12130 finds a maximum near 2.1 solar masses, but the value depends on assumptions made beforehand. No agreed sharp cut-off was found."
+looked = "2026-12-26"
+latest = ["2512.12130", "2605.00437", "2606.29146"]
 
 [[problem]]
 id = "Q0661"
@@ -397,10 +421,11 @@ year = 2023
 cites = 103
 settled_by = "A joint study of public merger data and X-ray binary masses that allows for selection effects and measurement errors in both."
 also = ["2301.07780"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2507.09099 finds no gap in merger data, with a peak at the low end of black hole masses; 2612.23189 updates the data. A joint study with X-ray binaries and their selection effects was not found."
+looked = "2026-12-26"
 context = "This is the basis for hypothesizing the LMG in the astrophysical mass distribution"
+latest = ["2507.09099", "2612.23189"]
 
 [[problem]]
 id = "Q0662"
@@ -413,10 +438,12 @@ year = 2024
 cites = 55
 settled_by = "Simulated catalogues with different mass spreads, analysed with the wrong and the right assumption, to measure the shift."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2001.01747 found that a wrong mass spread noticeably shifts the matter results even with few events, and 2106.15745 says to fit both together. 2609.06369 shows mass choice matters for future detectors."
+looked = "2026-12-26"
 context = "it is broader than the Galactic distribution"
+latest = ["2001.01747", "2106.15745", "2609.06369"]
+flag = "Mostly answered before the source; what is left is the size of the shift for future detectors."
 
 [[problem]]
 id = "Q0666"
@@ -429,10 +456,11 @@ year = 2016
 cites = 404
 settled_by = "A fit of public X-ray timing data for several stars that compares the best magnetic model with and without a gravitational-wave brake."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for spin limits of accreting neutron stars. The review 2608.23704 still discusses gravitational waves as one possible limit; no timing fit that settles the need for them was found."
+looked = "2026-12-26"
 context = "there is still room for refinements and/or additional torques"
+latest = ["2608.23704"]
 
 [[problem]]
 id = "Q0667"
@@ -445,9 +473,10 @@ year = 2016
 cites = 404
 settled_by = "A population model of the spin-up process compared with the catalogues of fast pulsars and gas-feeding neutron stars, with search biases included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2510.15661 uses a population model to test whether spin-up by a companion can make most fast pulsars. A joint match to numbers, speeds and search biases for all of them was not found."
+looked = "2026-12-26"
+latest = ["2510.15661"]
 
 [[problem]]
 id = "Q0668"
@@ -460,9 +489,10 @@ year = 2016
 cites = 404
 settled_by = "Simulations of both triggers that predict different rise times, energies and vibrations, tested against the archive of recorded flares."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2602.17755 simulates twisting and reconnection outside the star and reproduces the spike and tail of giant flares. 2508.12567 simulates crust quakes in 3D. No test comparing both triggers with recorded flares was found."
+looked = "2026-12-26"
+latest = ["2602.17755", "2508.12567", "2508.13419"]
 
 [[problem]]
 id = "Q0669"
@@ -475,9 +505,10 @@ year = 2016
 cites = 62
 settled_by = "Three-dimensional simulations of each option compared with radio maps and with how the glow changes over the years."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the Crab radio particles. 2308.08809 explains the radio spectrum by random acceleration in turbulence, but no 3D comparison of all three options with radio maps was found."
+looked = "2026-12-26"
+latest = ["2308.08809"]
 
 [[problem]]
 id = "Q0671"
@@ -490,10 +521,11 @@ year = 2023
 cites = 86
 settled_by = "Three-dimensional explosion simulations run for long enough to track the falling gas across a range of star masses and make-ups."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.11404 finds in one-dimensional models that fallback is set by explosion energy against the binding of the outer layers. Long 3D runs over a range of stars were not found."
+looked = "2026-12-26"
 context = "the SN is not energetic enough to unbind the entire stellar envelope and SN fallback is expected"
+latest = ["2512.11404", "2612.02774"]
 
 [[problem]]
 id = "Q0672"
@@ -506,9 +538,10 @@ year = 2025
 cites = 20
 settled_by = "Predictions of orbit shape, spin and mass for each setting, compared together with the public list of possible oval mergers."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.30378 still calls the origin of these mergers a central open problem. Several recent models and data studies exist, but none singles out one setting."
+looked = "2026-12-26"
+latest = ["2602.11030", "2609.30378", "2612.24350"]
 
 [[problem]]
 id = "Q0673"
@@ -521,9 +554,10 @@ year = 2025
 cites = 20
 settled_by = "Tests on simulated signals and public data, using several models that include both effects, to map how one is mistaken for the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2510.04332 maps errors using simulated signals, and 2601.02260 studies when oval orbits and wobbling spins can be told apart. A full map with several models that include both effects was not found."
+looked = "2026-12-26"
+latest = ["2510.04332", "2601.02260", "2612.24350"]
 
 [[problem]]
 id = "Q0674"
@@ -536,9 +570,10 @@ year = 2025
 cites = 12
 settled_by = "Simulations of black hole pairs in a turbulent disc that measure how spins and orbits tilt, turned into a prediction for the merger catalogue."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2409.05614 simulates strongly magnetised, turbulent discs and finds that the small gas discs around single black holes tilt randomly. A resulting prediction for merger spins was not found."
+looked = "2026-12-26"
+latest = ["2409.05614"]
 
 [[problem]]
 id = "Q0676"
@@ -551,10 +586,11 @@ year = 2025
 cites = 14
 settled_by = "Longer simulations over a range of cloud densities, checked against a formula for the drag and pull of the cloud."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.15053 finds that clouds generally speed up mergers over mass ratios from one to four. Full, long inspirals and an agreed reason for the delays seen earlier are still missing."
+looked = "2026-12-26"
 context = "while the origin of the delayed mergers is not entirely clear"
+latest = ["2610.15053", "2507.18934"]
 
 [[problem]]
 id = "Q0677"
@@ -567,9 +603,10 @@ year = 2025
 cites = 14
 settled_by = "A search over ordinary oval and spinning signals for the best match to the simulated cloud signals, and a measure of the mismatch that is left."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for confusion between scalar clouds, oval orbits and spin. 2510.17967 looks for such clouds in data, but no wide search over ordinary oval and spinning signals was found."
+looked = "2026-12-26"
+latest = ["2510.20037", "2510.17967", "2606.27429"]
 
 [[problem]]
 id = "Q0678"
@@ -582,10 +619,11 @@ year = 2025
 cites = 14
 settled_by = "A comparison of signals from several modified theories and several surroundings that finds a feature separating them, or shows there is none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The review 2405.02197 lists surroundings among the causes of false signs of failure. No feature shown to separate all theories from all surroundings was found."
+looked = "2026-12-26"
 context = "models of modified gravity such as scalar Gauss-Bonnet gravity or effective field theories of gravity yield a similar"
+latest = ["2510.20037", "2405.02197"]
 
 [[problem]]
 id = "Q0679"
@@ -598,9 +636,10 @@ year = 2021
 cites = 169
 settled_by = "Computer simulations of mergers in magnetised gas across a range of mass ratios, boiled down to a simple formula for the power."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.24837 simulates a seven-to-one mass ratio and finds that the larger hole dominates the jet power. No simple formula for power across mass ratios was found."
+looked = "2026-12-26"
+latest = ["2609.24837", "2611.28237", "2609.25260"]
 
 [[problem]]
 id = "Q0681"
@@ -613,9 +652,11 @@ year = 2010
 cites = 0
 settled_by = "A jet model that predicts the full spectrum, timing and light polarisation together and matches archive data for many bursts."
 also = ["1104.0932"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for burst and blazar emission mechanisms. 2603.01633 still calls the prompt mechanism an enduring puzzle, with weak polarisation evidence, and 2506.02101 reviews reconnection as one candidate."
+looked = "2026-12-26"
+latest = ["2603.01633", "2506.02101", "2605.31089", "2510.05324"]
+flag = "Very broad: bursts and quasar jets may have different answers."
 
 [[problem]]
 id = "Q0683"
@@ -628,10 +669,11 @@ year = 2011
 cites = 113
 settled_by = "A reanalysis of burst catalogues with known distances that separates the effects of star make-up, changing brightness and what telescopes miss."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.20093 rules out no evolution and finds that beaming or simple brightness evolution alone are also not enough. 2510.23945 uses a larger sample and suspects some nearby bursts are mergers. The cause is not settled."
+looked = "2026-12-26"
 context_after = "Are massive star GRBs good tracers of star formation history of the universe"
+latest = ["2508.20093", "2510.23945"]
 
 [[problem]]
 id = "Q0684"
@@ -644,9 +686,10 @@ year = 2013
 cites = 1
 settled_by = "A fit of public X-ray data for many objects that tests both explanations using the same shape and the same timing delays."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for warm corona versus disc reflection. 2611.12595 models a warm corona with reflection included, but no test on many objects using both shape and time delays was found."
+looked = "2026-12-26"
+latest = ["2611.12595"]
 
 [[problem]]
 id = "Q0688"
@@ -659,10 +702,11 @@ year = 2019
 cites = 319
 settled_by = "A model that fits the recent separate measurements for protons, helium and heavier nuclei, along with their directions of arrival."
 also = ["2202.11618"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.28751 uses separate proton and helium measurements that suggest a bend ordered by charge. That does not decide between sources and leakage, and 2611.41198 still calls the origin unresolved."
+looked = "2026-12-26"
 context_after = "Both a propagation and sources maximum energy origin of this feature remain viable candidates"
+latest = ["2611.41198", "2610.28751", "2608.15892"]
 
 [[problem]]
 id = "Q0689"
@@ -675,9 +719,10 @@ year = 2019
 cites = 319
 settled_by = "Simulations of particle acceleration in young remnants, together with the public gamma-ray limits on those remnants at the highest energies."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "LHAASO limits on the young remnant Cas A (2310.17082) challenge the idea that remnants reach the knee. Models that still allow it in special conditions continue to appear, so it is not settled."
+looked = "2026-12-26"
+latest = ["2310.17082", "2612.29556", "2504.20601", "2608.15892"]
 
 [[problem]]
 id = "Q0690"
@@ -690,9 +735,10 @@ year = 2019
 cites = 319
 settled_by = "A comparison of public arrival directions with galaxy catalogues that includes up-to-date magnetic field maps and the mix of nuclei."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for source studies with magnetic fields and composition. 2608.23107 finds that well-known galaxy catalogues cannot reproduce the observed large-scale pattern, so the sources remain unknown."
+looked = "2026-12-26"
+latest = ["2608.23107", "2611.14038"]
 
 [[problem]]
 id = "Q0691"
@@ -705,9 +751,10 @@ year = 2019
 cites = 319
 settled_by = "An analysis of public shower-depth data that gives this ratio with energy for each collision model and says where they agree."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2611.14038 studies composition at fixed rigidity, and 2612.36949 finds that uncertainty in the shower-depth scale dominates. No agreed trend of rigidity with energy was found."
+looked = "2026-12-26"
+latest = ["2611.14038", "2612.36949"]
 
 [[problem]]
 id = "Q0803"
@@ -720,10 +767,11 @@ year = 2026
 cites = 86
 settled_by = "A rule derived from a physical principle that gives a finite fifth-order result, and a check of whether it matches the chosen one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.21281 gives the complete fifth-order result with both parts mixed, and says a separate conservative part needs an ad hoc rule. No split derived from a physical principle was found."
+looked = "2026-12-26"
 context = "the physical motivation for this prescription is opaque and may not capture all conservative effects"
+latest = ["2612.21281", "2607.24335", "2512.23654"]
 
 [[problem]]
 id = "Q0805"
@@ -736,9 +784,10 @@ year = 2015
 cites = 1
 settled_by = "One model of the magnetic field, particle wind and inner structure that fits the measured braking indices of all these pulsars."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Recent models with a wandering magnetic axis (2609.17436) or wind braking (2606.19856) give indices below three. No single model fitting every measured pulsar was found."
+looked = "2026-12-26"
+latest = ["2609.17436", "2606.19856", "2607.27046", "2511.18744"]
 
 [[problem]]
 id = "Q0806"
@@ -751,10 +800,11 @@ year = 2016
 cites = 62
 settled_by = "Simulations run to the full age of the nebula, with different rules for how magnetic energy is lost, that reproduce the observed field and glow."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched arXiv and OpenAlex for Crab simulations, magnetic loss and long runs. Nothing resolving the weak field was found, and no later paper that names the problem was opened."
+looked = "2026-12-26"
 context_after = "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally"
+latest = []
 
 [[problem]]
 id = "Q0877"

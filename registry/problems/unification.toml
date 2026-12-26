@@ -631,3 +631,66 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "the balance between the leptons and the quarks necessary to cancel the scalar anomalies does not seem to be preserved at the 2-loop level"
+
+[[problem]]
+id = "Q0945"
+title = "Can realistic string models without supersymmetry avoid particles with odd fractional charges?"
+question = "Many string models that unify quarks and leptons also contain unwanted particles with fractional electric charge, which nobody has seen. In supersymmetric models of the Pati-Salam type, some choices remove them all from the light particles. Can that also be done without supersymmetry?"
+quote = "it remains an open question whether this scenario can be also realised in the case of non-supersymmetric theories"
+paper = "2110.06752"
+where = "Specific Models"
+year = 2021
+cites = 23
+settled_by = "A computer scan of these string models that finds an example with no light fractional charges, or rules them out in the class."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "are expected to become super-heavy"
+
+[[problem]]
+id = "Q0952"
+title = "Could quantum gravity predict the mass scale of the weak force?"
+question = "The Higgs field sets a scale about 17 powers of ten below that of gravity, and nobody knows why. If gravity becomes well behaved at tiny distances and strongly affects matter, this scale might stop being a free number. Does it come out at the measured value?"
+quote = "Whether or not this may lead to a scenario in which the electroweak scale is predicted at the right value is currently an open question."
+paper = "2212.07456"
+where = "Higgs quartic coupling in the Standard Model"
+year = 2022
+cites = 86
+settled_by = "A calculation with the known particles that gives a unique value for the weak scale, or shows that it stays free."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0953"
+title = "Does quantum gravity keep our universe's Higgs field stable?"
+question = "With today's measured masses, the Higgs field may be only partly stable, so empty space could one day decay. Gravity's effects at very high energy could change that. In asymptotically safe gravity with all known forces included, is empty space stable?"
+quote = "therefore we leave the question of vacuum stability, as well as a comparison with the corresponding cosmological bounds on"
+paper = "2009.13543"
+where = "Comparison to the case without non-minimal coupling: Impact on predictions of th"
+year = 2020
+cites = 85
+settled_by = "A calculation of the full Higgs energy curve with gravity and all the known forces included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it is not clear whether or not the SM Higgs potential remains stable when coupled to asymptotically safe gravity"
+
+[[problem]]
+id = "Q1013"
+title = "Can compact hidden shapes in M-theory carry matter like ours?"
+question = "M-theory can give realistic particles if its seven hidden dimensions form a so-called G2 shape with sharp points of a special type, where left-handed matter lives. Finite shapes with this property have been hard to build. Does a finite G2 shape with the right points exist?"
+quote = "it would be interesting to study deformations of these spaces and to see if they can develop the kinds of isolated singularities of interest to physics"
+paper = "hep-th/0409191"
+where = "Compact Manifolds"
+year = 2004
+cites = 167
+settled_by = "A construction with proof of a compact G2 space with at least one conical point of the matter-carrying type."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "This construction is very elegant, but like Joyce's construction produces smooth"

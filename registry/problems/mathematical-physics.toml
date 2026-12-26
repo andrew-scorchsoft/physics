@@ -1005,9 +1005,10 @@ year = 2009
 cites = 2896
 settled_by = "Theorems that say, for a broad class of leaky systems including black holes, when the ringing tones form a complete and stable description."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2510.18956 shows mode sums that converge for non-spinning black holes, partly by numerics. 2407.04098 and 2407.04612 give rigorous definitions for spinning ones. No general theorem for leaky systems was found."
+looked = "2026-12-26"
+latest = ["2510.18956", "2407.04612", "2407.04098", "2506.14635"]
 
 [[problem]]
 id = "Q0658"
@@ -1020,9 +1021,11 @@ year = 2021
 cites = 51
 settled_by = "A complete list of spacetimes with this light-like version of the hidden symmetry, with a proof that none are missing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for null principal tensors and off-shell Kerr-NUT-AdS classifications. 1712.08070, older than the source, builds examples with a null eigenvalue, but no complete list was found."
+looked = "2026-12-26"
+latest = ["2112.03282", "1712.08070"]
+flag = "Some examples are older than the source; only the full list is missing."
 
 [[problem]]
 id = "Q0693"
@@ -1035,10 +1038,11 @@ year = 2000
 cites = 17
 settled_by = "A direct proof that the series converges for thin dipole gases, then for the bound phase of the two-dimensional charge gas."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for direct convergence proofs for dipole and bound-charge gases. 1311.2305 and 2412.05122 still use indirect methods such as renormalisation; no direct series proof was found."
+looked = "2026-12-26"
 context_after = "Find a direct proof of convergence of the Mayer expansion for dipoles at low activity"
+latest = ["1311.2305", "2412.05122"]
 
 [[problem]]
 id = "Q0694"
@@ -1051,10 +1055,11 @@ year = 2000
 cites = 17
 settled_by = "A proof of trapping for the two-dimensional random lattice model at arbitrarily weak disorder, or a proof that some states spread."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for two-dimensional localisation at weak disorder. Recent work found covers three or more dimensions (2612.36895) or one dimension (2611.02724), not the flat case."
+looked = "2026-12-26"
 context_after = "is always localized but with exponentially small localization length when the coupling constant tends to 0"
+latest = ["2612.36895", "2611.02724"]
 
 [[problem]]
 id = "Q0695"
@@ -1067,9 +1072,10 @@ year = 2000
 cites = 17
 settled_by = "A rigorous construction of the fixed point, at least where a small parameter keeps it close to the free case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for rigorous wetting fixed points and renormalisation with exponential wall forces. No construction was found, and no later paper naming the problem was opened."
+looked = "2026-12-26"
+latest = ["math-ph/0006017"]
 
 [[problem]]
 id = "Q0696"
@@ -1082,9 +1088,10 @@ year = 2000
 cites = 17
 settled_by = "A calculation from the fluid equations of how velocity differences scale with distance, matching measured values without fitted numbers."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2608.25167 derives the scaling for a simplified random model of turbulence and calls the real fluid equations the central problem. No derivation from the fluid equations was found."
+looked = "2026-12-26"
+latest = ["2608.25167"]
 
 [[problem]]
 id = "Q0697"
@@ -1097,10 +1104,11 @@ year = 2020
 cites = 16
 settled_by = "Checkable conditions on the local piece that guarantee a unique ground state and a gap on a two-dimensional grid."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2607.19078 treats gaps for one-dimensional network states, and 2301.08241 shows generic pieces give a unique ground state. No checkable condition guaranteeing a gap for general two-dimensional networks was found."
+looked = "2026-12-26"
 context_after = "under which one can guarantee that the given PEPS is"
+latest = ["2607.19078", "2301.08241"]
 
 [[problem]]
 id = "Q0698"
@@ -1113,10 +1121,12 @@ year = 2020
 cites = 16
 settled_by = "A proof of the exact largest number for every D, with a channel that reaches it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2504.21638 proves an upper bound of 2(D-1) squared. Unreviewed Zenodo preprints (24914420, 24562445, 24737246) claim a lower bound, exact small cases and a counterexample. No agreed exact value for all D."
+looked = "2026-12-26"
 context = "is optimal just by invoking the optimality of the classical Wielandt inequality"
+latest = ["2504.21638"]
+flag = "One unreviewed preprint claims the stated bound fails at D=2 for general channels, so the wording may need a restriction."
 
 [[problem]]
 id = "Q0699"
@@ -1129,9 +1139,11 @@ year = 2020
 cites = 16
 settled_by = "A proof, computer-assisted if needed, that the gap stays above a fixed value for the square grid of any size."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "Two November 2026 Hexagon preprints claim a computer-assisted proof: hexagon 2611.00580 for large tori, 2611.00644 for free boundaries and all simple tori. Both are recent and AI-generated, and no independent check was found."
+looked = "2026-12-26"
+latest = []
+flag = "Claimed solved by unreviewed AI-generated preprints that are not on arXiv. Recheck before relying on it."
 
 [[problem]]
 id = "Q0700"
@@ -1144,9 +1156,10 @@ year = 2019
 cites = 7
 settled_by = "A combinatorial formula for all the coefficients, proved or checked to high order, that reduces to the known rule."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for combinatorial and tableau formulas for Jack and Macdonald polynomials in superspace. No formula covering all coefficients was found after the source."
+looked = "2026-12-26"
+latest = ["1903.07777"]
 
 [[problem]]
 id = "Q0701"
@@ -1159,9 +1172,10 @@ year = 2023
 cites = 12
 settled_by = "An exact formula for the flow of a free massive field in a ball-shaped region, checked against existing numerical results."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for modular flow of massive fields in a ball. 2312.08525 gives numerical results and says the explicit form is unknown; no exact formula was found."
+looked = "2026-12-26"
+latest = ["2312.08525"]
 
 [[problem]]
 id = "Q0702"
@@ -1174,10 +1188,11 @@ year = 2023
 cites = 12
 settled_by = "A proof that the limit of ever larger hot boxes always meets the condition, or a field theory where it fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the thermal condition, large-box limits and time continuity in arXiv and OpenAlex. No proof or counterexample was found, and only the source names the problem."
+looked = "2026-12-26"
 context = "transform norm-continuously under the action of the time evolution"
+latest = ["2305.12923"]
 
 [[problem]]
 id = "Q0703"
@@ -1190,9 +1205,10 @@ year = 2023
 cites = 12
 settled_by = "A full classification of the charges and their statistics seen within a light cone, including those with more complex symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for charge classes seen inside a light cone. 1304.2794 classifies the simple charges and 2503.02342 continues light-cone work, but no classification of the others was found."
+looked = "2026-12-26"
+latest = ["1304.2794", "2503.02342"]
 
 [[problem]]
 id = "Q0705"
@@ -1205,9 +1221,11 @@ year = 2026
 cites = 0
 settled_by = "A construction of the vacuum with trapped waves included, or a proof that the short-distance behaviour goes wrong."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.34369 builds states with growing trapped waves in flat half-space and finds the short-distance behaviour unchanged, though no steady vacuum exists. Curved spacetimes are left open. Recent preprint, unchecked."
+looked = "2026-12-26"
+latest = ["2611.34369", "2611.36243", "2612.38554"]
+flag = "The partial answer appeared a month before the source."
 
 [[problem]]
 id = "Q0706"
@@ -1220,10 +1238,11 @@ year = 2026
 cites = 0
 settled_by = "A calculation at the next order, or a general argument that the simple form always or never survives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for stress-energy of interacting fields near boundaries at higher order. Only the source 2612.38554, from this month, was found."
+looked = "2026-12-26"
 context = "the stress-energy tensor becomes quadratic in the underlying fields"
+latest = ["2612.38554"]
 
 [[problem]]
 id = "Q0707"
@@ -1236,10 +1255,11 @@ year = 2023
 cites = 6
 settled_by = "A proof that the two frameworks are equivalent when gauge symmetry is included, or an example that fits only one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2212.02546 shows the two versions match for free gauge theories. 2412.07318 reduces the general case to a problem it leaves unresolved. Interacting gauge theories are not covered."
+looked = "2026-12-26"
 context = "We expect, but currently do not know how to prove, that"
+latest = ["2212.02546", "2412.07318", "2504.15759"]
 
 [[problem]]
 id = "Q0708"
@@ -1252,10 +1272,11 @@ year = 2026
 cites = 1
 settled_by = "A term-by-term match for an interacting gauge theory, or a mismatch at some order."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for perturbative algebraic and factorisation methods with boundaries. Nothing beyond the source 2607.13765 was found; its one citing paper was seen by title only."
+looked = "2026-12-26"
 context = "has a natural expression in terms of Feynman diagrams"
+latest = ["2607.13765"]
 
 [[problem]]
 id = "Q0709"
@@ -1268,9 +1289,10 @@ year = 2024
 cites = 10
 settled_by = "A proof that the rule's positivity and finiteness conditions hold in every dimension, or a dimension where one fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.40041 builds theories in any dimension if the positivity and finiteness conditions hold. The Ising-type rule itself is still only a conjecture in higher dimensions in 2409.17103, with no proof found."
+looked = "2026-12-26"
+latest = ["2409.17103", "2610.40041", "2612.20827"]
 
 [[problem]]
 id = "Q0710"
@@ -1283,9 +1305,10 @@ year = 2024
 cites = 8
 settled_by = "A construction that assigns consistent data to surfaces and three-dimensional shapes for a broad class of target spaces."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2307.06284 builds the theory in a cut-down form for flat targets, and 2606.04502 treats related cases. A construction for general curved targets was not found."
+looked = "2026-12-26"
+latest = ["2307.06284", "2606.04502", "2401.16192"]
 
 [[problem]]
 id = "Q0711"
@@ -1298,9 +1321,10 @@ year = 2026
 cites = 0
 settled_by = "A proof for all such pairs of surfaces, or a pair that stays different however many pieces are added."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2409.20249 shows one added piece is enough for many known examples, while 2304.01504 shows one is not always enough. The source calls whether enough pieces always work an open problem (Kirby list 4.33)."
+looked = "2026-12-26"
+latest = ["2409.20249", "2304.01504", "2207.11847", "2307.16266", "2612.28058"]
 
 [[problem]]
 id = "Q0716"
@@ -1313,9 +1337,10 @@ year = 2022
 cites = 9
 settled_by = "A direct proof that the formula has size one for every connected continuous symmetry group, or a case where it doesn't."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for anomaly indicators with continuous symmetries. Later work opened (2606.08558, 2510.24834) does not address in its abstract whether the formula always has size one."
+looked = "2026-12-26"
+latest = ["2606.08558", "2510.24834"]
 
 [[problem]]
 id = "Q0717"
@@ -1328,9 +1353,10 @@ year = 2022
 cites = 9
 settled_by = "A complete list for every two-dimensional crystal symmetry, tested against known solvable models."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2309.15118 gives a framework with worked lists for several crystal patterns and phases, and 2606.08558 is later related work. A complete list for every pattern was not found."
+looked = "2026-12-26"
+latest = ["2309.15118", "2606.08558", "2410.03607"]
 
 [[problem]]
 id = "Q0718"
@@ -1343,9 +1369,11 @@ year = 1995
 cites = 343
 settled_by = "An algebraic construction of a four-dimensional theory that can tell apart shapes that match roughly but not smoothly, or a proof that a broad class can't."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2001.02288 proves a broad class of these theories cannot separate smooth shapes when orientation is kept. 2206.10031 and 2612.00066 separate some non-orientable ones. The closed, orientable case is still open."
+looked = "2026-12-26"
+latest = ["2001.02288", "2206.10031", "2612.00066", "2402.10452"]
+flag = "If a proof that a broad class fails counts as an answer, 2001.02288 already gives one."
 
 [[problem]]
 id = "Q0727"
@@ -1358,9 +1386,11 @@ year = 2021
 cites = 0
 settled_by = "A proof that a restricted derivative exists for every physically allowed density, or a density where it fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2501.13513 proves the slope exists for independent particles on a one-dimensional ring at every suitable density; 2312.07225 is related. The general three-dimensional case is not covered."
+looked = "2026-12-26"
+latest = ["2501.13513", "2312.07225"]
+flag = "Closely tied to Q0728."
 
 [[problem]]
 id = "Q0728"
@@ -1373,10 +1403,12 @@ year = 2021
 cites = 0
 settled_by = "A proof that the two sets of densities match, exactly or as closely as you like, or an interacting density that no such potential gives."
 also = ["2111.14236"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2312.07225 and 2501.13513 settle a one-dimensional ring. Hexagon 2612.03834 (December 2026, AI-generated, unchecked) claims 3D results: yes for mixed states with positive densities, no for some pure states."
+looked = "2026-12-26"
 context_after = "important for the complete foundation of the Lieb functional-based KS scheme"
+latest = ["2312.07225", "2501.13513"]
+flag = "Depends on whether mixed (ensemble) states are allowed. Closely tied to Q0727."
 
 [[problem]]
 id = "Q0731"
@@ -1389,9 +1421,10 @@ year = 2026
 cites = 0
 settled_by = "A construction for every pair, starting with p and n both equal to 2, or a proof that some pair is impossible."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for superactivation, filtering and many-copy nonlocality in infinite systems. Nothing beyond the source 2612.31712, from this month, was found."
+looked = "2026-12-26"
+latest = ["2612.31712"]
 
 [[problem]]
 id = "Q0800"
@@ -1404,9 +1437,11 @@ year = 2023
 cites = 30
 settled_by = "A rule that defines such objects for every coefficient, or a proof that no easily checked set exists under standard assumptions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.28645 claims a counting rule that matches almost all of the numbers, but not every one. It is a December 2026 preprint made with AI help and not independently checked."
+looked = "2026-12-26"
+latest = ["2612.28645"]
+flag = "The question for every coefficient is still open."
 
 [[problem]]
 id = "Q0843"
@@ -1465,6 +1500,99 @@ where = "The Sherrington--Kirkpatrick model"
 year = 2026
 cites = 1
 settled_by = "A calculation of the correct number in front, checked against direct counts in small systems."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0944"
+title = "How often can Newton's laws break down for five or more charges?"
+question = "Newton's laws with inverse-square forces can break down, for instance if particles collide or are flung away infinitely fast. For up to four particles this is known to need starting conditions of zero probability. Is that also true for five or more?"
+quote = "is still an open problem for more than 4 particles"
+paper = "0711.0035"
+where = "Introduction"
+year = 2007
+cites = 24
+settled_by = "A proof that breakdowns have probability zero for any number of particles, or a counterexample with nonzero probability."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "An existence question arises in many physical theories and is often remarkably difficult"
+
+[[problem]]
+id = "Q0948"
+title = "Do the deeper rules of sphere packing carry over to quantum gravity?"
+question = "One method that limits how densely spheres can be packed is mathematically the same as one that limits three-dimensional quantum gravity. Both subjects also have stronger methods. Do the stronger methods match up too, so that a gain in one helps the other?"
+quote = "We do not know whether the additional constraints on CFTs, beyond the spinless modular bootstrap, have any relationship to the additional constraints on sphere packings that go beyond the Cohn-Elkies method."
+paper = "1905.01319"
+where = "Discussion"
+year = 2019
+cites = 123
+settled_by = "An exact map between a stronger sphere-packing bound and a stronger bound on two-dimensional quantum theories, or a clear mismatch."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0961"
+title = "Can the 64 subsets of six things be drawn as nested balls?"
+question = "A causal set is a list of which events come before which. The 64 subsets of six things, ordered by inclusion, form a small example that is suspected not to fit in any flat spacetime, of any dimension, which is the same as saying it can't be drawn as nested balls. Is that true?"
+quote = "It is remarkable that this concrete question is apparently not easy to answer computationally"
+paper = "1510.05612"
+where = "Poisson processes in Lorentzian manifolds"
+year = 2015
+cites = 10
+settled_by = "A computer-checked proof that no arrangement of balls has this pattern, or an arrangement that does."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "of subsets of a 6-element set is not a sphere order in any dimension"
+
+[[problem]]
+id = "Q0988"
+title = "Are the jump numbers in string theory's sums always whole numbers?"
+question = "The main sum of a simplified string theory never settles down, and repairing it produces a pattern of singular points. Each point carries a number, a Stokes constant, that turned out to be whole in every example tried. Is it always whole, and does it count something geometric?"
+quote = "we conjecture that the corresponding Stokes constants are integer invariants of the Calabi"
+paper = "2104.07437"
+where = "text"
+year = 2021
+cites = 50
+settled_by = "High-precision calculations for new shapes that look for a non-integer, or a proof that ties the numbers to a known count of geometric objects."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1004"
+title = "Does quantum gravity prove an old conjecture about curved surfaces?"
+question = "In string theory's hidden shapes, a class of surface that meets every curve non-negatively is called nef. Physics suggests that every such class contains a real surface, because every allowed charge should be carried by something. Mathematicians haven't proved this for three-dimensional Calabi-Yau shapes, so is it true?"
+quote = "This conjecture is an open question of mathematics which has been discussed in the mathematics literature for several decades"
+paper = "2004.14401"
+where = "Supergravity strings from wrapped M5 branes"
+year = 2020
+cites = 75
+settled_by = "A proof for the remaining cases, or a search through known Calabi-Yau shapes that finds a class with no surface."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we only need the nef condition in order to get a supergravity string in the geometric setting"
+
+[[problem]]
+id = "Q1006"
+title = "Is the round four-sphere the only perfectly balanced shape of its kind?"
+question = "An Einstein space is one whose curvature is evenly balanced, like empty space with vacuum energy. The four-sphere matters because it's the leading shape in the quantum state count of an expanding universe. In many other dimensions, spheres can be bent into other balanced shapes, but is that possible in four?"
+quote = "it is not yet known whether there exists any Einstein metric other than the round four-sphere"
+paper = "2309.02480"
+where = "Introduction"
+year = 2023
+cites = 33
+settled_by = "A proof that only the round shape works, or a second balanced shape found by computer and then confirmed."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

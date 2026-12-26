@@ -2,7 +2,7 @@
 
 # Black holes
 
-69 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+79 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
@@ -598,43 +598,47 @@
 <a id="q0651"></a>
 ### Q0651 · Why do a black hole's two kinds of vibration have exactly the same pitch?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Black holes in Einstein's theory can vibrate in two quite different ways, yet both give identical sets of tones. The match is lost in most other theories of gravity. The mathematics behind it is known, but what physical reason or symmetry causes it?
 - **In the authors' words:** "The physical origin of the isospectrality is still unclear" [2103.01249](https://arxiv.org/abs/2103.01249) (2021), Introduction.
 - **What would settle it:** A physical symmetry of Einstein's equations that forces the match for spinning as well as still black holes, and explains when it breaks.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2608.21532 shows the match follows from a phase-rotation symmetry linking the two families, including for spinning holes, and that it breaks in anti-de Sitter space. Its conditions are sufficient, not necessary. Recent preprint, unchecked. Looked on 2026-12-26.
+- **Later papers opened:** [2608.21532](https://arxiv.org/abs/2608.21532), [2605.03018](https://arxiv.org/abs/2605.03018), [2610.03701](https://arxiv.org/abs/2610.03701), [2605.04147](https://arxiv.org/abs/2605.04147)
 
 <a id="q0654"></a>
 ### Q0654 · Is there one best way to slice spacetime for a ringing black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Black hole tones look infinite at the horizon unless time is sliced in the right way. In an expanding universe, for example, many slicings work equally well. Does a simple extra demand, such as slices that behave like those of an ordinary spinning black hole, pick out exactly one?
 - **In the authors' words:** "gauge is one of many" ... "Whether a criterion of this kind fixes the residual freedom uniquely, and how it carries over to the other weakly regular cases, is left to future work" [2612.31154](https://arxiv.org/abs/2612.31154) (2026), Abstract or front matter.
 - **What would settle it:** A proof that a stated extra condition leaves a single slicing, or two different slicings that both meet it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.37839 proposes a regularity rule that selects a slicing for Kerr, while 2506.04326 compares two Kerr slicings that both work. No proof that one extra condition leaves a single slicing was found. Looked on 2026-12-26.
 - **Also named in:** [2612.37839](https://arxiv.org/abs/2612.37839)
+- **Later papers opened:** [2612.37839](https://arxiv.org/abs/2612.37839), [2506.04326](https://arxiv.org/abs/2506.04326)
 
 <a id="q0655"></a>
 ### Q0655 · Can the ringing of a maximally spinning black hole be written without infinities?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A new method picks coordinates in which a black hole's ringing tones stay finite right up to its edge. It fails when the black hole spins as fast as it can, because the horizon becomes mathematically harsher. Can the method be extended to that case?
 - **In the authors' words:** "Its extension to extremal black holes, which requires deciding how many irregular points the criterion admits, is left to future work" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Parameterized Field Regularization.
 - **What would settle it:** A finite form of the tones for a maximally spinning black hole that reproduces its known pitches, or a proof that this method cannot give one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for extremal Kerr modes on horizon-regular slices. 2506.04326 studies the approach to maximal spin and 2407.04098 covers only slower spins; no extension of the new method was found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.37839](https://arxiv.org/abs/2612.37839), [2506.04326](https://arxiv.org/abs/2506.04326), [2407.04098](https://arxiv.org/abs/2407.04098)
 
 <a id="q0657"></a>
 ### Q0657 · Does a famous shortcut miss some vibrations of heavy light around spinning black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Proca fields are like light whose particles have mass. A clever method splits their equations around spinning black holes into easy pieces, but in an anti-de Sitter universe, one with a built-in inward pull, it may miss whole types of vibration. Does it, and which ones?
 - **In the authors' words:** "It is still unclear whether the FKKS method covers all the degrees of freedom, including polarizations and quasinormal modes, of the Proca field" [2112.03282](https://arxiv.org/abs/2112.03282) (2021), Introduction.
 - **What would settle it:** A direct solution of the full equations for spinning black holes in such universes, compared mode by mode with the shortcut's list.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for Proca fields, Kerr-AdS, separability and missing modes. Only the source 2112.03282 was found raising this, with no direct solution of the full equations to compare. Looked on 2026-12-26.
+- **Later papers opened:** [2112.03282](https://arxiv.org/abs/2112.03282)
 
 <a id="q0860"></a>
 ### Q0860 · What does a magnetised black string turn into when it becomes unstable?
@@ -755,4 +759,105 @@
 - **The question:** Small corrections to Einstein's equations seem to give some singular tiny black holes a smooth horizon. For some large, maximally charged black holes, the same kind of correction makes the horizon singular. What decides which happens?
 - **In the authors' words:** "It would be interesting to better understand the mechanisms that make it such that curvature corrections can seemingly both create and smooth out singularities" [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
 - **What would settle it:** A single criterion, tested on both kinds of black hole, that predicts the effect of a correction near the horizon.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0966"></a>
+### Q0966 · Do smooth, horizonless shapes contribute to string theory's count of black hole states?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A protected count of states can be found in two ways: from gravity, and from strings directly. New gravity solutions for this count include black rings, holes with several centres and shapes with no horizon at all. Which of them match terms in the string count?
+- **In the authors' words:** "It would be valuable to carry out a more precise comparison between the predictions for the gravitational index with asymptotically flat boundary conditions obtained here and computations of the corresponding microscopic index directly in string theory." ... "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral" [2602.13702](https://arxiv.org/abs/2602.13702) (2026), Supersymmetric on-shell action and holography.
+- **What would settle it:** A term-by-term comparison between the gravity solutions and the exact string count for one compactification.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0967"></a>
+### Q0967 · Does gravity still give exact black hole counts with less supersymmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** With the most supersymmetry allowed, gravity's sum over spacetimes gives exactly the whole number of black hole states that string theory finds. That needed one ingredient, the measure that weights each spacetime. Does the same measure work when there's less supersymmetry?
+- **In the authors' words:** "will be necessary to reproduce the sum in the Rademacher expansion" ... "it is an open question whether it gets corrections in situation with less supersymmetry" [2209.13602](https://arxiv.org/abs/2209.13602) (2022), The integration measure along the localization locus.
+- **What would settle it:** A derivation of the measure for a theory with half as much supersymmetry, checked against known exact counts.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0968"></a>
+### Q0968 · Can gravity's exact count include groups of several black holes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In string theories with 16 supersymmetries, the count of certain black hole states includes groups of black holes bound together, and it jumps as conditions change. Gravity's sum over spacetimes gets the single black hole right. Can it also give the part from groups?
+- **In the authors' words:** "It would be interesting to understand whether the contribution of such configurations to the gravitational path integral can also be computed from asymptotic flat space and matched to the string theory answer." [2209.13602](https://arxiv.org/abs/2209.13602) (2022), Future directions.
+- **What would settle it:** A gravity calculation of the two-centre contribution, compared with the known exact formula.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0970"></a>
+### Q0970 · Does squeezing mass through a small enough hoop always make a black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The hoop conjecture says a black hole forms whenever enough mass-energy fits inside a small enough ring, whichever way the ring is turned. Many arguments for a smallest possible length depend on it. Can it be stated precisely and proved for any shape of matter?
+- **In the authors' words:** "The Hoop conjecture is unproven, but we know from both analytical and numerical studies that it holds to very good precision." [1203.6191](https://arxiv.org/abs/1203.6191) (2012), The general relativistic Heisenberg microscope.
+- **What would settle it:** A proof with a clear definition of the mass and the ring, or a solution that beats the limit without forming a horizon.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2305.04360](https://arxiv.org/abs/2305.04360)
+
+<a id="q0972"></a>
+### Q0972 · Why does counting black hole states still work slightly away from perfect symmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Exact counts of black hole states rely on supersymmetry, which holds only for special cold black holes. Yet a simple formula from the matching quantum theory still gives the right heat behaviour a little above that point, where the protection should fail. What protects it?
+- **In the authors' words:** "The more important open problem is why the microscopic description of nearBPS black holes is even possible." [1907.02505](https://arxiv.org/abs/1907.02505) (2019), Summary and Outlook.
+- **What would settle it:** A symmetry argument that fixes the near-cold behaviour at strong force, or a correction that shows the match is accidental.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0973"></a>
+### Q0973 · Can long-distance quantum effects make a black hole's entropy infinite?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum effects of light particles add long-range terms to the equations of gravity. With the first of these terms, a standard entropy formula gives an infinite answer for an ordinary black hole. Do the next terms cancel the infinity, or are such terms ruled out?
+- **In the authors' words:** "It is still an open question whether similar cubic and higher-order terms in the curvature expansion of the effective action could dramatically change this conclusion" ... "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action" [2303.17621](https://arxiv.org/abs/2303.17621) (2023), Abstract or front matter.
+- **What would settle it:** The entropy worked out with the full set of long-range terms known for a massless field.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0975"></a>
+### Q0975 · Does the rule for information escaping black holes hold beyond the simplest models?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A formula with 'islands' inside a black hole gives the right history for information leaking out. It has been derived by summing over wormholes only in one very simple two-dimensional gravity. Can the same derivation be done in other theories, including ones where space is flat?
+- **In the authors' words:** "It remains an open question how to generalize the derivation for other theories of gravity, including non-JT 2D dilaton theories of gravity" [2111.06912](https://arxiv.org/abs/2111.06912) (2021), Discussion.
+- **What would settle it:** A derivation of the island formula in a solvable model other than the simplest one, such as a flat-space two-dimensional model.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0976"></a>
+### Q0976 · Why does hiding singularities need gravity to be the weakest force?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Strong electric fields in a curved box can expose a singularity, a point of infinite curvature, to outside view. That is prevented if there is a charged particle light enough that gravity is the weakest force on it, with exactly the same limit. Why should two separate ideas agree so precisely?
+- **In the authors' words:** "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated" [1901.11096](https://arxiv.org/abs/1901.11096) (2019), Introduction and Summary.
+- **What would settle it:** A proof that links the two conditions for any such field, or an example where the limits come apart.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0977"></a>
+### Q0977 · Could unknown short-distance physics switch off a black hole's glow early?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Hawking's glow starts out as waves with wavelengths far shorter than any physics we have tested. Some models suggest that new effects at those lengths stop the glow long before the black hole has shrunk. Does string theory or another full theory really do this?
+- **In the authors' words:** "while such corrections are yet unknown, they may as well turn off Hawking radiation, and resolve the information paradox" [2411.01105](https://arxiv.org/abs/2411.01105) (2024), Introduction.
+- **What would settle it:** A reliable calculation of late radiation in string theory or another complete theory, for a black hole made by collapse.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q1007"></a>
+### Q1007 · Can gravity hold itself up as a smooth lump with no black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In five-dimensional supergravity, space can contain bubbles held up by magnetic-like flux, without any horizon. A proof shows many steady solutions exist, but they may need fake struts to stop them collapsing. Can the numbers be tuned to remove every strut?
+- **In the authors' words:** "The question of whether the solitons produced by this corollary can be balanced to cure all conical singularities, remains open." [1904.12425](https://arxiv.org/abs/1904.12425) (2019), Statement of Main Results.
+- **What would settle it:** A solution without struts or supersymmetry found numerically, or a proof that some strut always remains.
 - **Is it still open?** Later papers not checked yet.

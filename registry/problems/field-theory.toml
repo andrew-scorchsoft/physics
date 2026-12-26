@@ -261,9 +261,10 @@ year = 2022
 cites = 5
 settled_by = "A finite forward scattering rate derived from the theory itself, for example by summing soft emission, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2301.06343 still calls the forward singularity unresolved and only models a cut-off. We found no cure derived from the theory."
+looked = "2026-12-26"
+latest = ["2301.06343"]
 
 [[problem]]
 id = "Q0412"
@@ -276,10 +277,11 @@ year = 2026
 cites = 0
 settled_by = "An explicit interacting theory with a higher symmetry of this family, or a proof that the algebra allows only free photons."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is from November 2026 with no citing papers yet. We searched for interacting theories with higher symmetry in this family and found none."
+looked = "2026-12-26"
 context_after = "there are no known interacting theories of gauge fields with such symmetries"
+latest = []
 
 [[problem]]
 id = "Q0416"
@@ -292,10 +294,11 @@ year = 2024
 cites = 70
 settled_by = "A concrete two-dimensional model whose particle collisions match the unidentified formulas, or a proof that they break another rule."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "We opened newer papers that map similar scattering solutions. None identifies the unknown partner theories."
+looked = "2026-12-26"
 context = "these amplitudes describe known theories"
+latest = ["2605.13961", "2506.04096", "2606.28783", "2605.06613"]
 
 [[problem]]
 id = "Q0417"
@@ -308,10 +311,12 @@ year = 2024
 cites = 70
 settled_by = "An exact construction of the critical theory, or precise bootstrap limits that match the lattice data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.14441 builds an explicit theory with this symmetry at central charge eight. The lattice system near two, measured as 2.137(27) in 2611.26257, is still not identified."
+looked = "2026-12-26"
 context = "CFTs with Haagerup fusion category may arise from the continuum limit of lattice models"
+latest = ["2610.14441", "2611.26257", "2612.01059", "2410.19040", "2612.02358"]
+flag = "The existence half is answered by a recent preprint. The lattice half is open"
 
 [[problem]]
 id = "Q0431"
@@ -324,10 +329,11 @@ year = 2024
 cites = 37
 settled_by = "A derivation of the limits with the low-energy singular terms included, tested on standard models of metals and superconductors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.26691 finds that a simple metal model breaks a causality limit unless some sources are excluded. 2611.38176 and 2502.04215 derive related limits. We found no replacement inequalities for metals or superconductors."
+looked = "2026-12-26"
 context = "In this paper, we restrict ourselves to cases in which there is no singularity at the origin"
+latest = ["2612.26691", "2611.38176", "2502.04215", "2509.18255"]
 
 [[problem]]
 id = "Q0454"
@@ -340,9 +346,10 @@ year = 2026
 cites = 1
 settled_by = "A general proof using supersymmetry, or an example with matching properties that breaks the pattern."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.23800 is the source and is recent. 2611.13554 shows one more cancellation in a related supersymmetric model. We found no general proof and no exception."
+looked = "2026-12-26"
+latest = ["2612.23800", "2611.13554"]
 
 [[problem]]
 id = "Q0458"
@@ -355,9 +362,11 @@ year = 2021
 cites = 19
 settled_by = "Lattice results precise enough to separate the two formulas for several numbers of colours, or a derivation of the law."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "In four dimensions, 2106.00364 finds the two-quark ratio slightly above the charge-squared formula for most numbers of colours. In three dimensions, 1609.03873 also disfavours sine-like behaviour at many colours. No exact law was found."
+looked = "2026-12-26"
+latest = ["2106.00364", "1609.03873"]
+flag = "Both lattice papers are older than the source"
 
 [[problem]]
 id = "Q0459"
@@ -370,9 +379,10 @@ year = 2024
 cites = 8
 settled_by = "A gauge-fixing rule in ordinary spacetime with no copies, usable in calculations and tested against lattice simulations."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "A November 2026 review, 2611.10303, still lists open questions. 2611.32690 claims to avoid the problem by using loops with a finite number of modes, not in full spacetime, and is unchecked."
+looked = "2026-12-26"
+latest = ["2611.10303", "2611.32690"]
 
 [[problem]]
 id = "Q0460"
@@ -385,10 +395,11 @@ year = 2021
 cites = 55
 settled_by = "A proof that no phase transition occurs as the circle grows in one non-supersymmetric theory, or a proof that one must."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2604.17848 and 2507.20123 give numerical support for smooth change as the circle grows. We found no proof either way without supersymmetry."
+looked = "2026-12-26"
 context = "is largely conjectural, with evidence based on comparisons with lattice data or on other expectations, such as consistency with anomalies"
+latest = ["2604.17848", "2507.20123"]
 
 [[problem]]
 id = "Q0461"
@@ -401,10 +412,12 @@ year = 2021
 cites = 55
 settled_by = "A numerical simulation or exact analysis of the charge gas with three and four colours."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "For three colours, simulations in 1211.2824 of the equivalent spin model find signs of a sudden change. Four colours is not covered, and the study uses a theory with extra quarks."
+looked = "2026-12-26"
 context = "deconfinement transition is smoothly connected to the pure-YM one"
+latest = ["1211.2824", "1506.02110"]
+flag = "Three-colour answer dates from 2012, older than the source"
 
 [[problem]]
 id = "Q0462"
@@ -417,10 +430,11 @@ year = 2021
 cites = 55
 settled_by = "A version of the construction with two light quarks and one heavier one that stays calculable and gives the expected pattern of pions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.27072 works with fewer massless quark types than colours. We found no solvable version with two light quarks and one heavier one."
+looked = "2026-12-26"
 context_after = "is part of a general framework called"
+latest = ["2610.27072"]
 
 [[problem]]
 id = "Q0463"
@@ -433,9 +447,10 @@ year = 2021
 cites = 55
 settled_by = "A direct calculation of the leading doubly charged contribution at that angle, including its size and sign."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1212.1238 gives the general angle dependence for all simple groups. We found no direct calculation of the leading doubly charged term where the single events cancel."
+looked = "2026-12-26"
+latest = ["1212.1238"]
 
 [[problem]]
 id = "Q0464"
@@ -448,10 +463,12 @@ year = 2024
 cites = 41
 settled_by = "Numerical bootstrap bounds for conserved currents in three dimensions that exclude all but one scenario."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.00150 uses consistency rules to exclude one of three scenarios and finds evidence for a second, where a neutral operator becomes marginal. It does not strictly rule out the third."
+looked = "2026-12-26"
 context_after = "Recent progress in the study of four-point functions of non-abelian conserved currents in 3d make this direction feasible in the near future"
+latest = ["2512.00150", "2511.04752"]
+flag = "Close to solved. Unpublished preprint when checked"
 
 [[problem]]
 id = "Q0465"
@@ -464,10 +481,11 @@ year = 2024
 cites = 41
 settled_by = "A proof that the two definitions agree, or a theory in which one says trapped and the other does not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2601.04321 and 2607.19464 are related work in curved boxes. We found no proof that the two tests agree and no theory where they differ."
+looked = "2026-12-26"
 context = "the one conjectured in our paper is one of these: confinement in AdS is characterized by the absence of the"
+latest = ["2601.04321", "2607.19464"]
 
 [[problem]]
 id = "Q0466"
@@ -480,10 +498,11 @@ year = 2024
 cites = 41
 settled_by = "A calculation of the second-order shift for both walls, or a symmetry argument that links them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2511.04752 finds the same equal and opposite pattern with quarks added, at one loop, and calls for a two-loop result. We found neither a second-order calculation nor a symmetry reason."
+looked = "2026-12-26"
 context = "Interestingly enough, the leading corrections and are equal and opposite"
+latest = ["2511.04752"]
 
 [[problem]]
 id = "Q0469"
@@ -496,10 +515,12 @@ year = 2026
 cites = 0
 settled_by = "A proof from the explicit sum that the coefficient is positive for all sizes and in the limit of an infinitely fine grid."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is weeks old. We searched for proofs of this sign and found none."
+looked = "2026-12-26"
 context = "over the evaluated sizes and the last two are close to"
+latest = []
+flag = "Narrow, technical question"
 
 [[problem]]
 id = "Q0470"
@@ -512,10 +533,11 @@ year = 2026
 cites = 0
 settled_by = "A lattice calculation that follows this state from small to large box size and finds a smooth match, or a level crossing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is weeks old. We searched for lattice work following this state as the box grows and found none."
+looked = "2026-12-26"
 context_after = "persists toward large volume and connects to an ordinary four-dimensional glueball is a further spectral question"
+latest = []
 
 [[problem]]
 id = "Q0471"
@@ -528,10 +550,11 @@ year = 2007
 cites = 265
 settled_by = "Lattice simulations of the theory at several circle sizes that measure how the quark condensate switches on."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "0904.1353 saw quark mass generation persist through several circle sizes on a small lattice. 2604.17848 studies a related reduced model. We found no lattice result showing how the switch happens."
+looked = "2026-12-26"
 context = "quantum phase transition at absolute zero temperature, induced solely due to quantum fluctuations"
+latest = ["0904.1353", "2604.17848", "2601.11136"]
 
 [[problem]]
 id = "Q0473"
@@ -544,10 +567,12 @@ year = 2023
 cites = 111
 settled_by = "A numerical bootstrap or lattice result that brackets the critical number, starting with whether it is above or below four two-component electrons."
 also = ["1805.04405"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2107.09020 uses consistency rules to argue that two electron types do not give the scale-free state. 2410.05366 and 2612.19013 describe how the symmetry breaks. No rigorous bracket on the critical number was found."
+looked = "2026-12-26"
 context = "it is believed that the theories will flow to an IR CFT at large"
+latest = ["2107.09020", "2410.05366", "2612.19013"]
+flag = "2107.09020 is older than the source"
 
 [[problem]]
 id = "Q0474"
@@ -560,10 +585,12 @@ year = 2023
 cites = 111
 settled_by = "Bootstrap bounds that exclude every scale-free theory with this symmetry and the right number of tunable parameters."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2210.09091 finds the gradual version disappears near 2.5 dimensions, but not by proof. 2407.15497 finds a scale-free state with this symmetry in three dimensions, though not the magnet's transition."
+looked = "2026-12-26"
 context = "The 3-state Potts model has a second-order phase transition in"
+latest = ["2210.09091", "2407.15497", "2501.14320"]
+flag = "2210.09091 is older than the source. 2407.15497 means a full exclusion may be impossible"
 
 [[problem]]
 id = "Q0475"
@@ -576,10 +603,11 @@ year = 2023
 cites = 111
 settled_by = "A field theory whose computed properties match the corner, or stronger bounds that make the corner disappear."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1911.00522 isolates the candidate numerically but does not identify it. We found no field theory that matches and no stronger bounds that remove it."
+looked = "2026-12-26"
 context = "the Platonic CFT might have a larger symmetry and its Lagrangian description may involve more than five scalar fields"
+latest = ["1911.00522"]
 
 [[problem]]
 id = "Q0476"
@@ -592,10 +620,11 @@ year = 2023
 cites = 111
 settled_by = "A fresh fit of the published helium data with modern models of the corrections and errors, giving the exponent and its true uncertainty."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2507.19265 sharpens the simulation side. 2005.12714 gets a value close to the experiment from a resummed series. We found no fresh fit of the helium data."
+looked = "2026-12-26"
 context = "decisively rules out the experimental measurement"
+latest = ["2507.19265", "2005.12714"]
 
 [[problem]]
 id = "Q0478"
@@ -608,9 +637,11 @@ year = 2023
 cites = 111
 settled_by = "A closed set of consistency equations for loops, tested in a theory where the loop values are known exactly."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.04041 derives consistency limits for lines of force with corners. We found no closed set of equations for loops tested in an exactly known theory."
+looked = "2026-12-26"
+latest = ["2609.04041"]
+flag = "2609.04041 is a recent preprint"
 
 [[problem]]
 id = "Q0482"
@@ -623,10 +654,11 @@ year = 2025
 cites = 24
 settled_by = "Bootstrap bounds or another independent method that finds the predicted states near 2.8 dimensions and about 19 spin directions, or excludes them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1707.04383 and 2104.02744 predict these states with one approximate method. We searched citing papers and found no independent check for or against them."
+looked = "2026-12-26"
 context = "one reaches another new non-perturbative fixed-point"
+latest = ["1707.04383", "2104.02744", "2301.01021"]
 
 [[problem]]
 id = "Q0483"
@@ -639,10 +671,11 @@ year = 2025
 cites = 24
 settled_by = "A criterion or a set of matched calculations near three dimensions that assigns or denies each solved system a family."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2410.11714, 2510.19085 and 2611.39085 give field descriptions for several more families of flat systems. 2603.27031 finds the pattern fails for some. We found no general criterion."
+looked = "2026-12-26"
 context = "A collection of perturbative fixed-points of this class, based on discrete subgroups of"
+latest = ["2410.11714", "2510.19085", "2611.39085", "2609.10972", "2603.27031"]
 
 [[problem]]
 id = "Q0484"
@@ -655,9 +688,10 @@ year = 2025
 cites = 14
 settled_by = "A small allowed region for the cubic theory with error bars fine enough to separate it from the fully symmetric one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.24840 isolates the cubic state in a small quantum simulation and gives its scaling numbers. We found no small allowed region with strict error bars."
+looked = "2026-12-26"
+latest = ["2604.24840"]
 
 [[problem]]
 id = "Q0487"
@@ -670,10 +704,11 @@ year = 2018
 cites = 1013
 settled_by = "A proof that some interacting theory exactly saturates a bound, or a general criterion for which theories can."
 also = ["2202.11012"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.37258 proposes an optimising principle that picks out the magnet model in two and three dimensions, tested numerically. It offers no proof, and we found no general criterion."
+looked = "2026-12-26"
 context_after = "empirically this seems to be the case for a variety of interesting CFTs including the 3d Ising and"
+latest = ["2612.37258", "2604.15420", "2603.18140"]
 
 [[problem]]
 id = "Q0489"
@@ -686,10 +721,12 @@ year = 2018
 cites = 1013
 settled_by = "Solutions of the consistency equations on both sides of a jump that show what changes, and whether a full theory exists there."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1902.05969 traces many jumps to a mathematical effect in which one operator mimics another. 2011.01959 rechecks the three-dimensional electron jump and finds this cannot fully explain it, so an unknown theory is still possible."
+looked = "2026-12-26"
 context = "reaches marginality and at smaller values of"
+latest = ["1902.05969", "2011.01959"]
+flag = "Main explanation dates from 2019. Only the leftover jump is still open"
 
 [[problem]]
 id = "Q0491"
@@ -702,9 +739,10 @@ year = 2021
 cites = 6
 settled_by = "A classification from symmetry and consistency alone that gives only the known gluon theories, or a consistent candidate outside the list."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "We searched for classifications of theories with this much supersymmetry, including ones without a usual formula. We found no proof and no outside candidate."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0494"
@@ -717,9 +755,10 @@ year = 2022
 cites = 100
 settled_by = "A proof that the combination rule gives the same answer in any order for three detectors, checked in a solvable theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Work on detectors is active, such as 2512.10796 and 2609.16114. We found no proof that three detectors combine to the same answer in any order."
+looked = "2026-12-26"
+latest = ["2512.10796", "2609.16114"]
 
 [[problem]]
 id = "Q0496"
@@ -732,9 +771,10 @@ year = 2023
 cites = 108
 settled_by = "A theorem listing all obstructions to a boundary, or an anomaly-free theory proved to have none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.23976 gives a test, in two-dimensional scale-free theories, for when a wall that respects a symmetry is impossible even without an anomaly. The list of obstructions in general is unknown."
+looked = "2026-12-26"
+latest = ["2512.23976", "2012.15861"]
 
 [[problem]]
 id = "Q0498"
@@ -747,10 +787,12 @@ year = 2023
 cites = 108
 settled_by = "The outgoing states computed for a monopole with inner states in a complete theory, such as the simplest supersymmetric one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.04487, 2611.07001 and 2309.00680 treat realistic monopoles with a smooth core and inner charge states. We found no full calculation in the simplest supersymmetric theory."
+looked = "2026-12-26"
 context = "the monopole is infinitely heavy and has an internal gap"
+latest = ["2612.04487", "2611.07001", "2309.00680", "2611.17416"]
+flag = "Fast-moving area, so check again before starting"
 
 [[problem]]
 id = "Q0500"
@@ -763,9 +805,11 @@ year = 2022
 cites = 57
 settled_by = "A proof that the theorem holds for all theories without this kind of line charge, or a counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2309.03264 links missing currents to charged line-like objects in one known case. We found no general proof and no counterexample."
+looked = "2026-12-26"
+latest = ["2309.03264"]
+flag = "2309.03264 is by the same authors as the source"
 
 [[problem]]
 id = "Q0501"
@@ -778,9 +822,10 @@ year = 2023
 cites = 218
 settled_by = "A general definition of anomaly for these symmetries that reduces to the known one and predicts allowed low-energy behaviour."
 also = ["2308.11707"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2308.11706 defines two levels of anomaly for one class of these symmetries in four dimensions, and 2612.39100 limits the low-energy behaviour of another class. We found no general definition."
+looked = "2026-12-26"
+latest = ["2308.11706", "2612.39100"]
 
 [[problem]]
 id = "Q0515"
@@ -793,10 +838,11 @@ year = 2026
 cites = 0
 settled_by = "The decay rate of the chain followed numerically towards the smooth limit and compared with the bounce formula."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.17589 shows complex-time solutions matter in one tilted double well. We found no numerical study that follows the chain to the smooth limit. 2612.28300 and 2512.00542 simulate decay by other methods."
+looked = "2026-12-26"
 context = "This example shows that the bounce alone need not determine the decay rate"
+latest = ["2612.17589", "2612.28300", "2512.00542"]
 
 [[problem]]
 id = "Q0518"
@@ -809,9 +855,10 @@ year = 2012
 cites = 293
 settled_by = "An exact or high-order calculation that rebuilds the mass from the series on a small circle, then without the circle."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Without a circle, 2011.12254 rebuilds the energy from the series in one model, matching the exact result. In a close cousin, 2112.11741 finds that the leading hidden term is missing from the series, so the idea can fail."
+looked = "2026-12-26"
+latest = ["2011.12254", "2112.11741", "2205.04495", "2603.17943"]
 
 [[problem]]
 id = "Q0546"
@@ -824,10 +871,11 @@ year = 2021
 cites = 517
 settled_by = "A theorem for a stated class of curved spacetimes, or a clear example in which a measurable prediction changes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2404.05712 and 2412.12247 show that suitable quantities in expanding space survive relabelling in perturbation theory. 2606.06282 shows measured patterns can change through edge terms at the end of inflation. No general theorem was found."
+looked = "2026-12-26"
 context = "both frames should be equivalent at least where the field re-definition is well defined"
+latest = ["2404.05712", "2412.12247", "2606.06282", "2508.12856"]
 
 [[problem]]
 id = "Q0792"
@@ -840,9 +888,10 @@ year = 2025
 cites = 165
 settled_by = "A quantity computed in one chaotic and one solvable field theory that differs clearly, with a reason why."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.02228 and 2603.19359 give refined Krylov measures that remove false signs of chaos, but in small or simple many-body systems. No clean comparison of a chaotic and a solvable field theory was found."
+looked = "2026-12-26"
+latest = ["2609.02228", "2603.19359", "2503.10753"]
 
 [[problem]]
 id = "Q0794"
@@ -855,9 +904,10 @@ year = 2025
 cites = 165
 settled_by = "A finite definition with a worked calculation linking states from different symmetry families."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; the review 2503.10753 still lists it as open."
+looked = "2026-12-26"
+latest = ["2503.10753"]
 
 [[problem]]
 id = "Q0844"
@@ -904,3 +954,33 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "Investigations in this direction have been done mostly using the"
+
+[[problem]]
+id = "Q0950"
+title = "Is the simplest theory of fermions extreme in a wider sense?"
+question = "In one-dimensional quantum theories, consistency rules limit the gap to the first new state, and non-interacting fermions hold the record. The authors guess this still holds when the two ways of splitting a collision may contain different states. Is that right?"
+quote = "We conjecture that the s-channel gap in this more general problem is still maximized by the fermionic mean field theory"
+paper = "1905.01319"
+where = "Functionals for a generalized crossing equation"
+year = 2019
+cites = 123
+settled_by = "A proof using an explicit extremal functional, or a numerical search that finds a larger gap."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q1003"
+title = "Must every adjustable four-dimensional theory have a strong-weak mirror symmetry?"
+question = "Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?"
+quote = "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action"
+paper = "2201.05093"
+where = "Non-perturbative corrections to the variance"
+year = 2022
+cites = 88
+settled_by = "A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

@@ -673,9 +673,10 @@ year = 2026
 cites = 10
 settled_by = "A proof of the cancellation at third order for any power of the spins, or one explicit order in spin where a leading term survives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for high-energy limits of spinning scattering at third order and looked at all ten citing papers. The source 2603.04214 states it as a conjecture, and no proof or counterexample was found."
+looked = "2026-12-26"
+latest = ["2603.04214"]
 
 [[problem]]
 id = "Q0638"
@@ -688,10 +689,11 @@ year = 2026
 cites = 10
 settled_by = "A derivation of the relation for any power of the heavy black hole's spin, or a check at sixth power that fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for relations between radiated and conservative parts of spinning fly-bys. The source 2603.04214 checks its relation to fifth power in spin and conjectures the rest; no proof or sixth-power check was found."
+looked = "2026-12-26"
 context_after = "holds at arbitrary order in the heavy black hole spin"
+latest = ["2603.04214"]
 
 [[problem]]
 id = "Q0639"
@@ -704,10 +706,11 @@ year = 2026
 cites = 10
 settled_by = "A method that produces these five-point terms and agrees with the exact equation for waves around a spinning black hole (the Teukolsky equation)."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.40101 fixes the simpler four-point contact terms to sixth order from black hole perturbation theory, but not the five-point ones asked about. 2608.18218 covers five points only at low spin."
+looked = "2026-12-26"
 context = "genuine five-point contact terms begin to contribute"
+latest = ["2603.04214", "2610.40101", "2608.18218", "2512.24549"]
 
 [[problem]]
 id = "Q0640"
@@ -720,7 +723,40 @@ year = 2026
 cites = 10
 settled_by = "A calculation of the fourth order result with this method that matches the answer already found by other routes."
 also = []
+state = "open"
+state_note = "Searched for heavy-mass effective theory at fourth and fifth order and checked the citing papers. No fourth-order calculation with this method was found, though other methods have reached fifth order (2612.21281)."
+looked = "2026-12-26"
+context = "particularly the fourth and fifth orders, is another avenue"
+latest = ["2603.04214", "2612.21281"]
+
+[[problem]]
+id = "Q0999"
+title = "Do gravity's collision formulas keep their unusual purity at higher precision?"
+question = "In the most symmetric theories of gluons and gravity, collision formulas so far are built only from functions of the same level of complexity. For gravity there are hints that this must fail, because some pieces behave badly at very high energy. Does it fail, or do the bad pieces cancel?"
+quote = "Whether this property persists at higher numbers of loops or legs is an outstanding open question which the present work touches on."
+paper = "1901.08563"
+where = "Leading singularities"
+year = 2019
+cites = 89
+settled_by = "The six-particle two-loop formula or the five-particle three-loop formula in maximal supergravity."
+also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
-context = "particularly the fourth and fifth orders, is another avenue"
+context_after = "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes"
+
+[[problem]]
+id = "Q1000"
+title = "Can the gluon formulas that make gravity be found at five loops?"
+question = "Gluon collision formulas arranged in a special way can be squared to give graviton collisions. The arrangement is known up to four rounds of quantum correction, but nobody has found it at five or six. Does it exist there?"
+quote = "finding the corresponding Jacobi-satisfying numerators remains a technically difficult open problem"
+paper = "2211.00638"
+where = "Introduction"
+year = 2022
+cites = 36
+settled_by = "An explicit five-loop arrangement found by computer algebra, or a proof that the needed equations have no solution."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "known at the four-point level through four loops and for five-point amplitudes at least through two loops"

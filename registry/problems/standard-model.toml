@@ -543,10 +543,11 @@ year = 2019
 cites = 319
 settled_by = "One framework that fits collision rates and particle counts from low energy up to collider data without a hand-chosen dividing line."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for one description of gentle and violent collisions. EPOS4 combines them using saturation scales (2608.10578), but it's a model with tuned inputs. No derivation from quark theory found."
+looked = "2026-12-26"
 context_after = "Applying Regge parameterizations for soft processes is common practice"
+latest = ["2608.10578"]
 
 [[problem]]
 id = "Q0730"
@@ -559,10 +560,11 @@ year = 2025
 cites = 84
 settled_by = "A better calculation or a reanalysis of collider data on Sigma-b and Lambda-b particles that fixes the ratio with a reliable error."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for Sigma-b to Lambda-b production ratios. Only older estimates and measurement plans were found (1505.02771). No LHC measurement that fixes the ratio turned up."
+looked = "2026-12-26"
 context = "the probability to form the spin-singlet, isospin-singlet diquark state"
+latest = ["1505.02771", "2406.04402"]
 
 [[problem]]
 id = "Q0796"
@@ -575,9 +577,11 @@ year = 2024
 cites = 66
 settled_by = "An explanation from the symmetries or range of the nuclear force that predicts the momentum, or a check showing that it moves freely when the force is changed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A special symmetry of the nuclear force explains cases with no magic at all (2606.17148), and 2610.06791 gives general formulas from phase shifts. Neither abstract explains the 128 MeV point."
+looked = "2026-12-26"
+latest = ["2606.17148", "2610.06791", "2405.10268"]
+flag = "May just be where a phase-shift difference crosses a special value."
 
 [[problem]]
 id = "Q0809"
@@ -590,9 +594,10 @@ year = 2026
 cites = 1
 settled_by = "A joint analysis of public accelerator, reactor, atmospheric and cosmology data that favours one order strongly and holds up when any one data set is removed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The third neutrino now looks heaviest, but the preference falls from 14.2 to 2.1 in chi-squared when atmospheric data are dropped (2612.27390). It doesn't yet survive removing one data set."
+looked = "2026-12-26"
+latest = ["2612.27390", "2612.18488", "2612.34662", "2609.37895"]
 
 [[problem]]
 id = "Q0817"
@@ -605,10 +610,12 @@ year = 2012
 cites = 848
 settled_by = "An estimate of the main sixth-round diagrams, those with light scattering off light and extra electron loops, with an error bar."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A 2025 review estimates the main sixth-round piece at about 0.8 in a trillion (2512.18382), below the measurement error. No diagrams have been calculated and no error bar is given."
+looked = "2026-12-26"
 context = "the size of the 12th-order term might be as large as"
+latest = ["2512.18382"]
+flag = "A rough estimate already exists, so little is at stake."
 
 [[problem]]
 id = "Q0818"
@@ -621,10 +628,11 @@ year = 2024
 cites = 240
 settled_by = "A calculation of these powers from the theory of the grid (Symanzik's theory) for so-called staggered quarks, followed by a refit of the published results."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2501.17036 calculates the leading powers for masses and similar quantities with unrooted staggered quarks. The rooted version, the currents needed for the muon and a refit of results aren't done."
+looked = "2026-12-26"
 context = "with different values of the exponent"
+latest = ["2501.17036", "2501.19162"]
 
 [[problem]]
 id = "Q0819"
@@ -637,9 +645,10 @@ year = 2024
 cites = 240
 settled_by = "A derivation of how the error behaves as the grid shrinks, checked against simulations on very fine grids."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for grid errors at short distance. 2411.09656 studies the extra logarithms that appear there, but no complete rule was found."
+looked = "2026-12-26"
+latest = ["2411.09656"]
 
 [[problem]]
 id = "Q0898"
