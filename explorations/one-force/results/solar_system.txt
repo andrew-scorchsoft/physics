@@ -1,0 +1,21 @@
+Extra pull of the Sun, as a fraction, if raw local density sets gravity's strength
+  discs, one fit    no dust: Earth 1.0e-06  Mars 2.1e-05  Jupiter 1.1e-01  Saturn 4.9e-01   Saturn against Earth 4.9e-01 = 5e+09 times the limit
+  discs, one fit  thin dust: Earth 1.9e-10  Mars 1.5e-09  Jupiter 8.4e-04  Saturn 1.9e-02   Saturn against Earth 1.9e-02 = 2e+08 times the limit
+  discs, one fit  full dust: Earth 1.9e-10  Mars 1.5e-09  Jupiter 5.3e-07  Saturn 9.4e-06   Saturn against Earth 9.4e-06 = 9e+04 times the limit
+  discs, average    no dust: Earth 2.6e-05  Mars 1.2e-04  Jupiter 1.1e-02  Saturn 9.3e-02   Saturn against Earth 9.3e-02 = 9e+08 times the limit
+  discs, average  thin dust: Earth 3.1e-07  Mars 8.9e-07  Jupiter 8.0e-04  Saturn 4.0e-03   Saturn against Earth 4.0e-03 = 4e+07 times the limit
+  discs, average  full dust: Earth 3.1e-07  Mars 8.9e-07  Jupiter 1.8e-05  Saturn 8.0e-05   Saturn against Earth 8.0e-05 = 8e+05 times the limit
+  ellipticals       no dust: Earth 6.1e-02  Mars 1.3e-01  Jupiter 1.2e+00  Saturn 3.0e+00   Saturn against Earth 2.8e+00 = 3e+10 times the limit
+  ellipticals     thin dust: Earth 6.4e-03  Mars 1.1e-02  Jupiter 3.4e-01  Saturn 7.5e-01   Saturn against Earth 7.4e-01 = 7e+09 times the limit
+  ellipticals     full dust: Earth 6.4e-03  Mars 1.1e-02  Jupiter 5.1e-02  Saturn 1.1e-01   Saturn against Earth 1.0e-01 = 1e+09 times the limit
+  cluster           no dust: Earth 0.0e+00  Mars 0.0e+00  Jupiter 2.5e-09  Saturn 8.3e-04   Saturn against Earth 8.3e-04 = 8e+06 times the limit
+  cluster         thin dust: Earth 0.0e+00  Mars 0.0e+00  Jupiter 8.9e-16  Saturn 8.2e-12   Saturn against Earth 8.2e-12 = 8e-02 times the limit
+  cluster         full dust: Earth 0.0e+00  Mars 0.0e+00  Jupiter 0.0e+00  Saturn 0.0e+00   Saturn against Earth 0.0e+00 = 0e+00 times the limit
+
+Check by solving the field equation directly (no dust), ratio to formula at Saturn:
+  1.000000
+
+Left over at Saturn after averaging over a ball: referee's 2D solution, and the scaling (d/L)^4 fixed at 12 AU
+  ball   12 AU: referee 5e-03, scaling 5e-03
+  ball  120 AU: referee 3e-07, scaling 5e-07
+  ball  800 AU: referee 1e-10, scaling 3e-10

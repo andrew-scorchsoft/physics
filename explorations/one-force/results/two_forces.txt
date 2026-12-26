@@ -1,0 +1,8 @@
+129 galaxies, 1224 points beyond 3 scale lengths (0 dropped with no extra pull); masses span 3.7 powers of ten
+scatter of log mass at fixed radius: 0.43
+smooth-curve fit: extra pull grows as mass^0.42 (95%: 0.34 to 0.48)
+matched pairs (1875): mass^0.40 (95%: 0.32 to 0.47)
+other choices: bright only (M>1e10) 0.49; faint only 0.46; last point only 0.43; extra > half the pull 0.50; 
+planted rules (distance, tilt, starlight and speed errors), 40 fakes each:
+  planted 1.0: recovered 0.89 +- 0.06
+  planted 0.5: recovered 0.41 +- 0.05

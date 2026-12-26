@@ -1,0 +1,8 @@
+case B Newton chi2 275.49
+size um : chi2 minus Newton
+5:+0.00  8:+0.00  10:+0.00  12:+0.01  15:+0.06  18:+0.20  20:+0.38  23:+0.84  26:+1.67  30:+3.67  35:+8.59  40:+18.20  45:+35.51  50:+64.51  55:+110.05  60:+177.75  70:+405.37  80:+803.74  98:+2550.99  120:+8221.94  150:+23154.69
+best: Newton
+  limit at rise 2.71: 28.4 um
+  limit at rise 3.84: 30.3 um
+  limit at rise 6.17: 33.0 um
+offsets at the limit: shift +0.4 um, scale 0.9983, edge 0.26 um

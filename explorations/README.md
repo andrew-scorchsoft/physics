@@ -12,6 +12,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
 | [ligo](ligo) | What LIGO's public data say about five of our ideas | Finished and checked by AI. One draft paper |
 | [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
+| [one-force](one-force) | Whether gravity depends on size or packing, or comes in two kinds | Done. One small window is still open |
+| [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
 
 ## Start a new one
 
