@@ -12,3 +12,16 @@ Searched on 26 December 2026: arXiv, Zenodo, OpenAlex, Crossref, scans on ADS, a
 Bonnor (1956) and Ebert (1955) found the critical isothermal cloud. We didn't find a comparison with other kinds of matter there, but we read Bonnor only by keyword and couldn't read Ebert's 1955 paper.
 
 **Where a match could be hiding:** the maths literature on the Gelfand problem, which writes the same clouds as `-Laplacian(h) = F(h)` with `F' >= F`. We ran only two searches there. We couldn't open the books by Chandrasekhar and Horedt.
+
+## Second search, on the final result
+
+Also 26 December 2026, by a different agent: about 30 Zenodo queries, about 30 arXiv queries, the papers that cite Urbano and Veermäe, GitHub and the web.
+
+**It found no earlier proof of Theorem 1, and nobody stating it for gas clouds.** It's the weak-gravity limit of the Urbano-Veermäe conjecture, though they don't discuss that limit in the parts we read.
+
+- [Lombardi and Bertin](https://arxiv.org/abs/astro-ph/0106336) extend Bonnor's condition to clouds of any shape, but only for gas at one temperature.
+- [McKee and Holliman](https://arxiv.org/abs/astro-ph/9903213), Sec. 5.4.2, is the nearest relative of Theorem 3. It lets the response differ from the static slope, but limits a different quantity, for one family, using numerical solutions.
+- [Lin, Wang and Zhu](https://arxiv.org/abs/2609.14250) have a stability theory for layered stars that resist convection. It has no limit of this kind.
+- [Villegas](https://arxiv.org/abs/0906.1443) has estimates for stable solutions of the Gelfand type, with unspecified constants. "Stable" means something else there: the turning point sits at GM/(R s²) = 2.0, not 2.4345.
+
+The maths literature is still the thinnest part of the search. Not opened: Ebert (1955), Bandle's papers, Dupaigne's book, and the books by Chandrasekhar and Horedt.

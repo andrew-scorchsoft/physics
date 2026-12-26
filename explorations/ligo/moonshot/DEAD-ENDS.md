@@ -1,0 +1,16 @@
+# Dead ends
+
+- **"Causality forces a comb of absorption lines to return a pulse at 2 pi/spacing." FALSE.** An all-pass delay changes when the wave returns without changing what is absorbed. See [PROOF.md](PROOF.md). Use the positions of the levels instead.
+- **"The delay has no free parameter." Only partly true.** `T` is fixed by the step size, but the depth of the reflecting surface can add to it.
+- **"The brightness of a merger can't blur a ladder, because gravity is linear before T." FALSE as an argument.** We hoped linearity would rescue the prediction for every kind of horizon. A horizon that swallows everything shows an average response of zero between 0 and `T`, so scrambling inside changes nothing we could see before `T`. Linearity isn't evidence of coherence.
+- **Reading the lines straight from what the horizon absorbs.** For a horizon that swallows everything at first, absorption is flat. There is nothing to read.
+- **First design of the data search.** Estimating the noise correlations from raw strain failed in Hanford (its fit statistic was 500 times too large) because of low-frequency noise. A steeper filter and a median noise spectrum fixed it. This was found on noise alone.
+- **"Use a quieter source to dodge the scrambling loophole."** The toy model needs fewer than about 2 absorbed quanta per return time. A 10 solar mass object close to a million solar mass hole drives roughly 10^74. No astronomical source is quiet enough, so this loophole can only be closed by theory.
+- **"Evenly spaced levels and an ordinary-looking hole until T give one clean pulse at T." FALSE without a further assumption.** A referee found the missing line at zero area change. For a coordinate with finite matrix elements the wave starts back by `T/2` ([PROOF.md](PROOF.md), Theorem 4). Our simulation agreed with the wrong claim because it put that line in by hand. Lesson: build the check from levels, not from the formula's own comb.
+- **"Coherent steps from 2.7 to 20.7 Planck areas clash with a published limit." FALSE as worded.** It ignored the ladder's depth and the wider published line widths. With the ladder a Planck length out, none of that range is excluded. See the [depth map](results/depth_map.png).
+- **"The published window still covers most of that range" of depths. Misleading.** The natural case, a Planck length, was outside it for every step we named up to 8 pi.
+- **"Hidden states are what scramble the return." FALSE.** One state per level with random links loses it just as fast (the referee's test).
+- **Getting out of the depth problem by saying the steps belong to the whole hole.** It works for the timing, but then the hole must change far outside a Planck length (Corollary 5).
+- **Looking for the early return that Theorem 4 forces.** It sits near 184 Hz, where the hole's barrier is closed, and for small steps it carries little of the ringdown's energy. There is no early echo to look for.
+- **"A bounded coordinate."** The wrong condition. A bounded coordinate already reflects the highest frequencies at once, so it never looks like an ordinary horizon. The right one is finite matrix elements between levels.
+- **Proving the 1/2 bound for complex returns by expanding in the phases.** The second-order term was too big to control beyond a total of about 0.2. Searches still give 1/2.

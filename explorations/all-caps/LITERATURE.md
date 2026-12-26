@@ -13,4 +13,20 @@ Searched on 26 December 2026: Zenodo, arXiv, INSPIRE, OpenAlex and the web. Sear
 
 We haven't checked anyone else's proof. None of the 2026 Zenodo records has been refereed.
 
-**Not opened:** Hartle's 1978 review, which treats a general cap for the *mass*, and Rhoades and Ruffini (1974). We didn't search Google Scholar or MathSciNet.
+**Not opened in the first search:** Hartle's 1978 review, which treats a general cap for the *mass*, and Rhoades and Ruffini (1974). We didn't search Google Scholar or MathSciNet.
+
+## Second search, on the final claim
+
+Also 26 December 2026, by a different agent, with about 30 Zenodo queries, about 30 arXiv queries and the 104 papers INSPIRE lists as citing Urbano and Veermäe.
+
+**It found no proof for any cap below 1 except G08.** It also found others to credit for the conjecture:
+
+- [Drischler and co-authors](https://arxiv.org/abs/2009.06441), Appendix A, say separately that the stiffest matter gives the smallest radius for any cap, with numbers for five caps from 1/3 to 1.
+- [Lattimer and Prakash](https://arxiv.org/abs/1512.07820), Sec. 2.2, credit the idea at cap 1 to [Koranda, Stergioulas and Friedman](https://arxiv.org/abs/astro-ph/9608179).
+- Haensel, Lasota and Zdunik ([1](https://arxiv.org/abs/astro-ph/9901118), [2](https://arxiv.org/abs/astro-ph/9905036)) use the same matter at cap 1 as giving "maximally compact" stars.
+
+**Maeda may get there too.** Version 6.0 is still the newest. Its files list the family with a general cap as a later theme, and already tabulate the numbers for 11 caps, including 0.27073365 at 1/3, the same as ours. They contain no proof for general caps.
+
+"The stiffest matter makes the most compact star" isn't the same as "the heaviest star is the most compact". The second can fail (R24).
+
+Still not opened: Hartle (1978), which matters most, Rhoades and Ruffini (1974), and Haensel and Zdunik (1989). All were behind paywalls.

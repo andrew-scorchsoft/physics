@@ -249,6 +249,7 @@ scorer_notes = ["Straight optimisation over equations of state; many papers on t
 
 [[idea]]
 id = "T15-20"
+status = "done"
 title = "The tidal reading that would prove a sub-solar object isn't a star"
 claim = "No neutron or hybrid star below 0.9 solar masses can have a tidal deformability under 150, given nuclear theory up to 1.1 times nuclear density, causality and a maximum mass of at least 2 suns. A smaller value would point to a primordial black hole or an exotic object."
 why = "Sub-solar black holes would be new physics from the early universe. This gives gravitational-wave searches a rejection line that doesn't trust any one matter model."
@@ -259,6 +260,11 @@ descendant = true
 helps = ["T14", "T13", "T19"]
 scores = [1, 4, 4, 3, 2, 3, 4, 2]
 scorer_notes = ["Optimisation is tractable and sharp. Russo-Urbano 2512.19519 already gives a causal lower tidal limit; crust-anchored hybrid version remains."]
+notes = "explorations/ligo/tidal"
+verdict = "false"
+outcome = "False. A 0.9-sun star can have a tidal deformability of 2.5, if ordinary nuclear matter jumps to a much denser form after the first kind of star reaches 2 suns, and sound can reach light speed. We know of no way such a star would form."
+prior_check = "Searched on 26 December 2026. The loophole behind the counterexample is Essick's (2405.05395)."
+no_prediction = "It removes a test. A very small tidal reading doesn't prove that an object is a black hole."
 
 [[idea]]
 id = "T15-21"
@@ -315,6 +321,7 @@ settled = true
 
 [[idea]]
 id = "T15-25"
+status = "done"
 title = "Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?"
 claim = "The published GW250114 ringdown limit on the scalar Gauss-Bonnet coupling is weaker than the value at which infrared causality puts the theory's cut-off below the ringdown frequency. So the limit excludes only models that had already stopped being valid."
 why = "It says whether today's black hole spectroscopy tests a real rival to general relativity or only an inconsistent one."
@@ -325,6 +332,11 @@ descendant = false
 helps = ["T01", "T17"]
 scores = [3, 4, 3, 3, 3, 3, 3, 2]
 scorer_notes = ["Causality cut-off 2410.10973 and GW250114 limits exist; one unit-matched comparison settles it, though order-one cut-off choices soften it."]
+notes = "explorations/ligo/corrections"
+verdict = "unfinished"
+outcome = "Undecided. No verdict on any LIGO event survives every reasonable choice of settings and both causality tests. On the way, we found that the published causality limit (2410.10973) uses an expansion past the point where it works. At the paper's own setting (gamma 0.9), two separate codes give a coupling limit of 6.6e-4, not 1.1e-5. The answer depends strongly on gamma, so neither number is a plain yes or no. A draft comment is written. It hasn't been sent, and a physicist should check it first."
+prior_check = "Searched on 26 December 2026 by the author and a referee, including papers and theses that cite 2410.10973. The key physics is known (Serra et al. 2205.08551). We found no earlier correction of the limit."
+no_prediction = "It asks whether a theory can be trusted at a given frequency, and the answer isn't settled. There's nothing yet to look for."
 
 [[idea]]
 id = "T15-26"
@@ -540,6 +552,7 @@ settled = true
 
 [[idea]]
 id = "T15-45"
+status = "done"
 title = "Does a clean ringdown already rule out sharp area steps?"
 claim = "If black hole area comes in equal steps of 8 pi Planck areas and absorption lines are narrower than their spacing, the horizon must return a delayed pulse about 25 GM/c^3 after merger. The published GW250114 residual is small enough to exclude the first pulse, so either steps are smaller or lines overlap."
 why = "A moonshot. It would turn a famous idea from quantum gravity into something one loud event can reject."
@@ -550,6 +563,10 @@ descendant = false
 helps = ["T04", "T12", "T01"]
 scores = [3, 3, 3, 3, 3, 3, 3, 2]
 scorer_notes = ["Comb-to-pulse lemma is sound; Cardoso-Foit-Kleban proposed it. Width overlap and minimum pulse amplitude leave wiggle room against GW250114."]
+notes = "explorations/ligo/moonshot"
+verdict = "changed"
+outcome = "False as written: evenly spaced absorption lines alone don't force a delayed pulse. What we can prove is narrower. If the levels are evenly spaced with a line exactly at zero area change, and the horizon responds gently through a coordinate with finite matrix elements, something must come back by half the return time. For 8 pi steps, another agent ran a search fixed in advance and found nothing, so that one version is out: steps that answer in step with the wave, near the light ring, with that zero line. It doesn't rule out equal steps in general."
+prior_check = "Searched on 26 December 2026: arXiv, INSPIRE (including papers citing the seven closest), Zenodo and the web. The echo idea (1902.10164), step-dependent echoes (2112.10109) and the recurrence of even spectra (2612.07567) are known. We found no earlier example of the half-time limit or of the map of step size against depth."
 
 [[idea]]
 id = "T15-46"
@@ -579,6 +596,7 @@ scorer_notes = ["Loop-induced matter coupling depends on the cut-off, and causal
 
 [[idea]]
 id = "T15-48"
+status = "done"
 title = "When does the lightest merger beat the loudest one?"
 claim = "For quartic-curvature corrections with a fixed length scale, the published inspiral limits from binaries of total mass under 10 suns are stronger than any 5% ringdown measurement of a 60-solar-mass remnant. Ringdown would need better than 0.01% precision to compete."
 why = "It tells observers where consistent corrections to gravity would show first, and stops effort going to the wrong events."
@@ -589,6 +607,11 @@ descendant = false
 helps = ["T01", "T17"]
 scores = [2, 4, 4, 3, 3, 3, 2, 2]
 scorer_notes = ["Pure scaling (length/M)^6 with published coefficients; probably true and partly in Sennett et al., but the 0.01% threshold is a clean check."]
+notes = "explorations/ligo/corrections"
+verdict = "false"
+outcome = "False as worded. The lightest event with a published quartic limit is GW230627 at 14 suns, not under 10. Its limit (18.3 km) still allows a 60-sun remnant to shift by 0.013% to 0.028% in frequency, and by up to 0.10% in damping rate. The claim was under 0.01%. The light event does still beat a 5% ringdown measurement by a wide margin."
+prior_check = "Searched on 26 December 2026. Sennett et al. (1912.09917) and 2610.36728 have the inspiral limits. We found no earlier version of this exact comparison, but it only rescales their numbers."
+no_prediction = "It compares two existing kinds of limit. Einstein's gravity expects no shift at all."
 
 [[idea]]
 id = "T15-49"
@@ -615,3 +638,151 @@ descendant = false
 helps = ["T06", "T12", "T18"]
 scores = [1, 5, 3, 4, 3, 3, 2, 3]
 scorer_notes = ["Duhamel plus conserved energy gives it almost at once; useful but expected, and time-domain stability is already accepted."]
+
+[[idea]]
+id = "T15-101"
+status = "done"
+title = "Map the scalar Gauss-Bonnet causality bound over gamma with full mixing"
+claim = "Solving the mixing exactly gives a bound 30 to 80 times looser in alpha than the formula of arXiv:2410.10973 at every gamma from 0.5 to 0.99, but the bound falls without limit as gamma nears 1 (6.6e-4 at 0.9, 4.9e-6 at 0.99)."
+why = "The published bound decides whether detectors can test the theory at all."
+first = "Fresh agent keeps all second-order terms and integrates at gamma 0.5, 0.9 and 0.99, for a prepared mixture and for a purely scalar packet."
+kill = "At any gamma in that range the exact bound is as tight as the published formula."
+closest = "Nie et al. arXiv:2410.10973; Serra et al. arXiv:2205.08551"
+descendant = true
+helps = ["T17"]
+spotted_in = "explorations/ligo/corrections"
+spotted_by = "LIGO corrections agent, December 2026"
+spark = "alpha times l(l+1) is 30 at the point that sets the published bound, where the expansion needs it below 1."
+scores = [2, 5, 4, 3, 1, 2, 2, 1]
+scorer_notes = ["Already answered in explorations/ligo/corrections: 33 to 76 times looser for a fixed mixture from gamma 0.5 to 0.99, falling without limit, with a purely scalar packet giving no resolvable advance. A second agent with separate code checked gamma 0.9, 0.95 and 0.99. Below 0.9 it rests on the high-l formula and one direct run."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/corrections"
+verdict = "held"
+outcome = "Already answered by the work that raised it. The limit is 33 to 76 times looser for a fixed mixture of waves, from gamma 0.5 to 0.99, and falls without limit as gamma nears 1. A second agent's code agrees at gamma 0.9, 0.95 and 0.99. Below that it rests on a formula and one direct run."
+prior_check = "Same search as T15-25, 26 December 2026. We found no earlier correction of the limit."
+no_prediction = "It corrects a calculation about when a theory can be trusted. It doesn't say what nature does."
+
+[[idea]]
+id = "T15-102"
+title = "A causality test that does not depend on how close the wave is to the barrier top"
+claim = "Requiring a wave packet narrow enough to stay below the barrier turns the bound into a finite limit, alpha of about 0.2, as gamma approaches 1."
+why = "Bounds quoted at fixed gamma are conventions; the delay itself grows without limit."
+first = "Send Gaussian packets through the coupled equations in the time domain and measure the largest resolvable advance over all widths."
+kill = "The best packet beats the estimate by more than a factor of 3 in alpha."
+closest = "de Rham, Tolley and Zhang arXiv:2112.05054; Juliano et al. arXiv:2610.28721 Also 2410.10973, opened by the scorer."
+descendant = true
+helps = ["T17"]
+spotted_in = "explorations/ligo/corrections"
+spotted_by = "LIGO corrections agent, December 2026"
+spark = "The bound moves by a factor of 17,000 between gamma 0.5 and 0.99, but only by about 7 once the packet has to fit under the barrier."
+scores = [2, 3, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["A clear calculation, with a rough answer already in explorations/ligo/corrections. But staying below the barrier is also a choice: 2112.05054 (opened) says that breaking it is no failure of the theory, only of the approximation. So it may swap one convention for another."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T15-103"
+status = "done"
+title = "Do quartic limits from light binaries survive a cap set by the smaller black hole?"
+claim = "For every published quartic-curvature inspiral limit, the length exceeds the size GM/c^2 of the smaller black hole."
+why = "If so, no current quartic inspiral limit is under control at the holes themselves."
+first = "Convert the 20-event table of arXiv:2610.36728 into units of the smaller mass."
+kill = "At least one event has a limit below that size."
+closest = "arXiv:2610.36728; Sennett et al. arXiv:1912.09917"
+descendant = true
+helps = ["T17"]
+spotted_in = "explorations/ligo/corrections"
+spotted_by = "LIGO corrections agent, December 2026"
+spark = "The 18.3 km limit from GW230627 is 2.2 times GM/c^2 of its smaller black hole."
+scores = [1, 5, 4, 5, 1, 2, 2, 1]
+scorer_notes = ["Settled by arithmetic on the table in 2610.36728 (opened): all 20 quartic lengths are 1.73 to 3.0 times GM/c^2 of the smaller hole, lowest for GW250119_190238. The older 150 km limit is far above. Only one of the 20 is a measured limit and the rest are forecasts. Two fall below the horizon radius 2GM/c^2, so the message depends on the yardstick."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/scores.json"
+verdict = "held"
+outcome = "True by simple arithmetic on a published table (2610.36728). All 20 lengths are 1.73 to 3.0 times GM/c^2 of the smaller black hole. Only one of the 20 is a measured limit, and the rest are forecasts. Two are smaller than the hole's own radius, so the conclusion depends on the yardstick."
+prior_check = "The scorer opened 2610.36728 and 1912.09917 on 26 December 2026, but not every inspiral paper."
+no_prediction = "It says when a published limit can be trusted. It doesn't say what nature does."
+
+[[idea]]
+id = "T15-104"
+status = "done"
+title = "Does an evenly stepped horizon have to scramble?"
+claim = "Any evenly spaced horizon ladder with exp(A/4) states per level that reproduces classical absorption must lose its return at time T once a few area quanta are absorbed."
+why = "It decides whether gravitational waves can ever test equal area steps. If scrambling isn't forced, GW250114 already speaks against them."
+first = "Take random and structured couplings with the right number of states per level. Find which reproduce an absorbing horizon, and measure how fast strong driving kills the return."
+kill = "An explicit ladder with exp(A/4) states per level that absorbs like a black hole and keeps its return under strong driving."
+closest = "arXiv:2201.03245 argues merger emission washes the lines out. arXiv:2612.07567 proves the recurrence without strong driving. Both opened."
+descendant = true
+helps = ["T01", "T12"]
+spotted_in = "T15-45"
+spotted_by = "moonshot agent"
+spark = "Two toy ladders with the same energies behaved oppositely. An oscillator moved by 36 levels kept its return fully (an identity), and random links between levels garbled it after about 2. A referee then showed hidden states aren't needed for that: one state per level with random links loses it just as fast."
+scores = [2, 5, 5, 5, 1, 2, 4, 2]
+scorer_notes = ["False as worded, by a short counterexample from this scorer that nobody has checked. Let the wave drive free oscillators at odd multiples of the basic frequency, and add decoupled states so that level N has exactly 2^N states. The needed numbers are whole and positive (computed to level 400). The response is the same at any drive strength, so the return survives. A second agent then proved the count for every level, and added that the return comes at half the return time and that with 2^N states this works for one or two wave channels only."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/moonshot/CHECK-IDEAS.md"
+verdict = "false"
+outcome = "False as worded. A second agent proved that a ladder can have exactly the right number of states at each level and still send the wave back, however hard it's driven. The extra states just sit idle, so it's partly a trick. The better question is in T15-107."
+prior_check = "Closest papers opened on 26 December 2026 (2201.03245 and 2612.07567). We didn't search for earlier versions of the counterexample."
+no_prediction = "It shows that a general argument fails. It doesn't say how real horizons behave."
+
+[[idea]]
+id = "T15-105"
+status = "done"
+title = "Are the published line widths for spinning stepped horizons 40% too narrow?"
+claim = "With three neutrino families, the Hawking line width at the spin of merger remnants is 1.1 to 1.5 times the fit in arXiv:2007.13761."
+why = "Several papers use that fit to decide whether area steps are visible."
+first = "Compute photon, graviton and neutrino emission for a Kerr hole at spins 0.6 to 0.8 and compare with their equation (6)."
+kill = "The computed rate agrees with the fit to 5% at spin 0.67 with three families."
+closest = "arXiv:2007.13761 eq. (6), opened. No correction was found, but we only searched its citation list. Also 1909.01254, opened by the scorer."
+descendant = true
+helps = []
+spotted_in = "T15-45"
+spotted_by = "moonshot agent"
+spark = "At zero spin our rate is 1.40 times theirs. With two neutrino families it agrees to 2.4%."
+scores = [1, 5, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["A standard calculation with a sharp test. But a 68-sun remnant has a Hawking temperature near 7e-14 eV, far below at least two neutrino masses, so three massless families is the wrong case for real mergers. At zero spin, photons and gravitons alone give 0.14 of the published fit, so the real lines would be narrower and not wider."]
+scored_by = "independent scorer, LIGO round"
+notes = "explorations/ligo/moonshot/CHECK-IDEAS.md"
+verdict = "held"
+outcome = "True as worded, but it's the wrong case for real black holes. With three neutrino families the rate is 1.26 to 1.09 times the published fit at spins from 0.6 to 0.8. A merger remnant is far too cold to emit at least two of those families, though, so real lines should be narrower than the fit, by 0.44 to 0.70 at spin 0.67. Nobody has refereed these numbers."
+prior_check = "Opened 2007.13761 and 1909.01254 on 26 December 2026. The second already leaves neutrinos out. We found no correction to the first, but only its citation list was searched."
+no_prediction = "The lines matter only if area comes in steps, and T15-45 already covers what that would look like."
+
+[[idea]]
+id = "T15-106"
+status = "dropped"
+title = "Can a horizon with area steps still have memory?"
+claim = "Evenly spaced area levels can match classical absorption up to the return time only if states of equal area are linked by motion slower than the return time."
+why = "It would tie area steps to soft hair, and say which stepped horizons can look like ordinary black holes at all."
+first = "Find the slowest motion and the coupling a set of exp(A/4) equal-area states needs to supply the missing zero-area line, and compare with the soft modes already in the literature."
+kill = "A ladder with exactly degenerate levels and a coordinate with finite matrix elements that absorbs like a black hole past half the return time, with a line exactly at zero area change. Theorem 4 in PROOF.md says there is none in linear response."
+closest = "arXiv:2507.18709 argues an area gap stops soft waves entering the horizon. arXiv:2612.07567 section 3 shows a lattice conflicts with the smooth horizon. Both opened."
+descendant = true
+helps = []
+spotted_in = "T15-45"
+spotted_by = "moonshot agent"
+spark = "A referee removed the line at zero area change and 0.72 of the wave came back early. Splitting that line into a slow pair brought the ordinary behaviour back."
+scores = [2, 4, 2, 4, 1, 2, 2, 1]
+scorer_notes = ["With the assumptions in its kill test this is Theorem 4 in explorations/ligo/moonshot/PROOF.md, so the kill cannot fire. Without them it is false: lines offset by half a step absorb everything until the return time, with no slow motion. The slow-pair numbers are also done. Only the link to soft hair is open."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/moonshot"
+verdict = "known"
+outcome = "Dropped. With the assumptions in its kill test, this is Theorem 4 in our own notes, so the test can't fail. Without them it's false, because lines offset by half a step escape. Only a possible link to soft hair is open."
+
+[[idea]]
+id = "T15-107"
+title = "Does a stepped horizon scramble if its drive reaches every state?"
+claim = "Take an evenly spaced ladder with exp(A/4) states per level, driven through a fixed number of wave channels, whose drive links all the states at each level with comparable, random strength. It loses its coherent return once the drive has moved it by a few levels."
+why = "It decides whether gravitational waves can ever test equal area steps."
+first = "Simulate ladders with 2^N states at level N and random links of equal size, and measure how much of the return survives as the drive grows."
+kill = "Such a ladder that keeps more than half its return after being moved by ten levels."
+closest = "2201.03245 argues that merger emission washes the lines out. 2612.07567 proves the recurrence without strong driving. Both opened for T15-104."
+descendant = true
+helps = ["T01", "T12"]
+spotted_in = "T15-104"
+spotted_by = "checking agent, LIGO round"
+spark = "The counterexample to T15-104 works only because most of its states sit idle. In a toy with weak random links added, 0.89 of the response survived, against 0.93 with none, so the links have to be strong."

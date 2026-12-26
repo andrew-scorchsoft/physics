@@ -1,0 +1,25 @@
+length_km,operator,polarity,spin,coefficient,freq_shift_percent,damping_rate_shift_percent,source
+18.3,quartic_1,plus,0.0,-0.4511,-0.0035,0.0218,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_1,plus,0.6,-2.652,-0.0206,-0.0151,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_1,plus,0.7,-3.614,-0.0281,-0.0298,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_1,minus,0.0,-0.2155,-0.00167,0.00515,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_1,minus,0.6,-0.6513,-0.00506,0.0587,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_1,minus,0.7,-1.677,-0.013,0.103,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,plus,0.0,0,0,-0,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,plus,0.6,-1.347,-0.0105,0.0164,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,plus,0.7,-2.969,-0.0231,0.0103,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,minus,0.0,-0.5403,-0.0042,0.0315,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,minus,0.6,-2.691,-0.0209,0.0666,"2610.36728, 90% limit, GW230627_015337"
+18.3,quartic_2,minus,0.7,-3.271,-0.0254,0.0828,"2610.36728, 90% limit, GW230627_015337"
+5.0,quartic_1,plus,0.0,-0.4511,-1.46e-06,9.08e-06,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_1,plus,0.6,-2.652,-8.57e-06,-6.3e-06,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_1,plus,0.7,-3.614,-1.17e-05,-1.24e-05,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_1,minus,0.0,-0.2155,-6.96e-07,2.14e-06,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_1,minus,0.6,-0.6513,-2.1e-06,2.44e-05,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_1,minus,0.7,-1.677,-5.42e-06,4.27e-05,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,plus,0.0,0,0,-0,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,plus,0.6,-1.347,-4.35e-06,6.84e-06,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,plus,0.7,-2.969,-9.59e-06,4.28e-06,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,minus,0.0,-0.5403,-1.75e-06,1.31e-05,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,minus,0.6,-2.691,-8.69e-06,2.77e-05,our cap: 0.6 GM of a 5.7-sun black hole
+5.0,quartic_2,minus,0.7,-3.271,-1.06e-05,3.44e-05,our cap: 0.6 GM of a 5.7-sun black hole

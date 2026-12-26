@@ -41,6 +41,7 @@ scorer_notes = ["Number 0.2708 already in Zhao and Lattimer 1808.02858; new cont
 
 [[idea]]
 id = "T19-04"
+status = "known"
 title = "D04: no stable causal star is harder to squeeze than tidal deformability 2.18"
 claim = "Among radially stable perfect-fluid stars with dp/de <= 1, including those with density jumps, the dimensionless tidal deformability is never below about 2.18, the value for the heaviest p = e - e0 star. Minimum tide and maximum compactness occur in the same star."
 why = "A smaller measured value would mean a black hole, exotic matter or modified gravity. It gives gravitational-wave tests of quantum black-hole substitutes a firm floor."
@@ -51,6 +52,10 @@ descendant = true
 helps = ["T15", "T16", "T06"]
 scores = [1, 4, 4, 3, 3, 3, 4, 2]
 scorer_notes = ["Known conjecture (Zhao-Lattimer); search can falsify but not prove it, and it stays inside star modelling."]
+notes = "explorations/ligo/tidal"
+verdict = "known"
+outcome = "Known as a conjecture (Zhao and Lattimer, 1808.02858), and still unproved. Our calculations put the value at 2.1739, slightly below the published 2.186. Our searches found nothing lower. With sound capped at a third of light's speed squared, it's 22.92."
+prior_check = "Searched on 26 December 2026: arXiv, the web and parts of the citation lists. The closest papers were opened."
 
 [[idea]]
 id = "T19-05"
@@ -688,3 +693,54 @@ descendant = true
 helps = ["T03", "T12", "T06"]
 scores = [2, 4, 4, 3, 3, 2, 2, 1]
 scorer_notes = ["Routine TOV scan with a clear failing result; the bulk star family is special and holographic meaning is loose."]
+
+[[idea]]
+id = "T19-101"
+title = "Prove that fast twin stars can't hide 1.4 suns when sound stays below 1/3"
+claim = "Suppose phase changes are fast, matter is ordinary nuclear matter up to saturation density and dp/deps stays at or below 1/3 beyond it. Then no stable star between 0.5 and 1.9 suns has a higher central pressure than the first 2-sun star (the one with the lowest central pressure)."
+why = "It would show that a small, dense 1.4-sun star can't come from a fast phase change. Ordinary-sized stars need a separate floor on Lambda (about 470), so a full proof needs both halves."
+first = "Bound the thickness of the low-density coat from the central enthalpy of the first 2-sun star, using the G08 interval method, then show no stable dense core of 0.5 to 1.9 suns fits inside it."
+kill = "One allowed equation of state, with fast phase changes, that has a stable star between 0.5 and 1.9 suns with a higher central pressure than its first 2-sun star."
+closest = "Alford et al. 1501.07902 (two nuclear models); Essick 2405.05395; Zhao and Lattimer 1808.02858; Drischler et al. 2009.06441. All opened."
+descendant = true
+helps = ["T19", "T18"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "At a cap of 1/3, beyond a first branch that reaches 2 suns, separate branches turn up below 0.48 suns and near 2 suns, but not between. At 0.394 they reach 1.4 suns. The wording matters: if the jump comes early, a separate branch can hold both 1.4 and 2 suns at 1/3."
+scores = [1, 2, 4, 5, 3, 3, 4, 2]
+scorer_notes = ["A sharp claim with a real counterexample test, and the numerical search is done. Alford et al. have it for two nuclear models. A proof over all matter is much harder than G08 because the tide is replaced by a two-branch comparison, and ordinary nuclear matter is not defined tightly enough to prove anything about.", "The claim was reworded after scoring, on a referee's advice, to say what it leaves out. The scores are for the first wording."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T19-102"
+title = "Prove that the least squeezable star is the most compact one"
+claim = "For every cap s from 1/3 to 1, the tidal deformability of a stable star is at least that of the heaviest star made of p = s(eps - eps0), which is 22.92 at s = 1/3."
+why = "It gives a proven line between stars and black holes for gravitational-wave detectors."
+first = "Add the tidal variable y to the G08 state and look for a barrier that combines compactness and y."
+kill = "A stable star below the value, or a first-order change to the matter that lowers it."
+closest = "Russo and Urbano 2512.19519 and Zhao and Lattimer 1808.02858, both numerical. Opened."
+descendant = true
+helps = ["T15", "T19"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "Every small jump or soft slice we tried raised Lambda, at all 39 places and four caps, so the star is a strict corner minimum."
+scores = [1, 2, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["The same conjecture as T19-04, extended to other sound caps. The numbers and the conjecture are published (2512.19519 and 1808.02858) and our own local test is done. Only a proof would be new, and G08 has no tidal variable. We found no proof in the literature."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T19-103"
+title = "What would a population of second-branch impostors look like?"
+claim = "One equation of state can put second-branch stars with Lambda below 10 across at most a narrow band of masses, so several black-hole-like objects spread over a wide sub-solar range can't all be stars."
+why = "A single small tidal reading no longer proves a black hole. A spread of masses might."
+first = "For each jump, record the mass width of the second branch where Lambda is below 10, and maximise it."
+kill = "A single equation of state with Lambda below 10 from 0.5 to 1.5 suns."
+closest = "Essick 2405.05395 makes the remark in words but gives no width. Opened. Also 2606.30264, opened by the scorer."
+descendant = true
+helps = ["T13", "T14"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "T15-20 fell to a 0.9-sun star with Lambda 2.5, but each jump size gave only a short second branch."
+scores = [1, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Narrow is not given a number, and the claim does not say phase changes are fast. In this scorer's quick search, unchecked, fast changes gave bands only about 0.06 suns wide. Slow ones gave a single equation of state with Lambda below 10 from about 1.02 to 1.48 suns. The stated kill, 0.5 to 1.5 suns, was not reached."]
+scored_by = "independent scorer, LIGO round"

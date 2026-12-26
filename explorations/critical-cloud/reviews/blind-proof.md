@@ -15,4 +15,4 @@ Units with `s = 1`. `x = Gm/(r s^2)`, `y = 4 pi G r^2 rho/s^2`, and a prime is `
 
 **How it differs from ours.** It uses different variables and splits the cloud at `x = 2`. Ours uses one angle all the way from the centre and doesn't need the split. The deciding quadratic is the same one: `4X^2 - 3X + 1` becomes `Y^2 + 3Y + 4` with `Y = -1/X`.
 
-**Slow phase changes.** Its searches also found no stable cloud above 2.434503 when matter converts slowly at a jump. Its proof doesn't cover that case and neither does ours.
+**Slow phase changes.** Its searches also found no stable cloud above 2.434503 when matter converts slowly at a jump. Its proof doesn't cover that case. That suggested our [Theorem 3](../STRONGER.md), which does.

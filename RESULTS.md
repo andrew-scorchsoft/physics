@@ -67,12 +67,21 @@ None of this says whether a result matters, or whether specialists already know 
 | [R41](#r41) | In the least noisy models of classical gravity without smearing, mirror-symmetric bodies shifted within 72 degrees of the line joining them never become entangled. | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-01) |
 | [R42](#r42) | Watching a quantum clock can't slow it by a fraction e without scrambling it at a rate of at least w√(2e). | ❌ False |  | [notes](explorations/wave-1/t05-101) |
 | [R43](#r43) | A two-level clock slowed by steady watching must scramble at a rate of at least w√(e(2-e)). | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-101) |
+| [R44](#r44) | If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
+| [R45](#r45) | In the linear version of that theory, a body on two separated paths loses contrast at least as fast as a uniform one of the same mass and volume would, however its mass is arranged or moves inside. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/classical) |
+| [R46](#r46) | A horizon with evenly spaced levels, one line exactly at zero area change and a gentle, linear response can't swallow a wave and stay silent past half its return time. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/moonshot) |
+| [R47](#r47) | For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5. | 🔢 Numerical |  | [notes](explorations/ligo/corrections) |
+| [R48](#r48) | If sound's squared speed stays below 1/3 of light's and pulsars reach 2 suns, a 1.4-sun star needs a tidal deformability of about 470 or more when matter changes form quickly. When it changes slowly, the floor is no higher than 34 to 42. | 🔢 Numerical |  | [notes](explorations/ligo/tidal) |
+| [R49](#r49) | A small, dense 1.4-sun twin star, beyond a first family that reaches 2 suns, needs a squared sound speed above about 0.40 of light's if nuclear matter is trusted to saturation, and 0.58 at 1.5 times. That's for quick changes of form and the SLy model. Slow changes have no such limit. | 🔢 Numerical |  | [notes](explorations/ligo/tidal) |
 | [R50](#r50) | In 149 galaxies, missing mass follows the strength of the visible matter's pull, not how densely that matter is packed by volume. | 🔢 Numerical | 👥 Found twice | [notes](explorations/one-force) |
 | [R51](#r51) | If refracted gravity uses raw local density, its published galaxy fits change the Sun's pull at Saturn far more than Saturn's orbit allows. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/one-force) |
 | [R52](#r52) | Galaxy rotation rules out every ordinary, additive second force made by visible matter. | ❌ False |  | [notes](explorations/one-force) |
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
+| [R65](#r65) | If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [notes](explorations/critical-cloud) |
+| [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/critical-cloud) |
+| [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
 
 ## Details
 
@@ -489,6 +498,62 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only for two levels and steady watching. Specialists may already know it, and textbooks on nuclear magnetic resonance weren't checked.
 - **Source:** [notes](explorations/wave-1/t05-101)
 
+<a id="r44"></a>
+### R44 · 🔢 Numerical
+
+**If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster.**
+
+- **Why:** Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637.
+- **Weak point:** The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
+- **Source:** [notes](explorations/ligo/classical)
+
+<a id="r45"></a>
+### R45 · ✅ Proved
+
+**In the linear version of that theory, a body on two separated paths loses contrast at least as fast as a uniform one of the same mass and volume would, however its mass is arranged or moves inside.**
+
+- **Why:** The Cauchy-Schwarz inequality, plus a trace-norm argument for moving parts. A referee proved it a second way.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The inside must start the same on both paths, with nothing linking it to the path. Our first two wordings missed that and were false. The inequality is elementary, so only its use here is ours.
+- **Source:** [notes](explorations/ligo/classical)
+
+<a id="r46"></a>
+### R46 · ✅ Proved
+
+**A horizon with evenly spaced levels, one line exactly at zero area change and a gentle, linear response can't swallow a wave and stay silent past half its return time.**
+
+- **Why:** Such a ladder's answer runs backwards after half a cycle, so it can't stay moved. A second referee proved the size of the smallest real return.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It says which models are consistent. LIGO couldn't see the effect. Lines offset by half a step escape it, and so may a hard push such as a merger.
+- **Source:** [notes](explorations/ligo/moonshot)
+
+<a id="r47"></a>
+### R47 · 🔢 Numerical
+
+**For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5.**
+
+- **Why:** The published formula expands in a quantity that is about 30 where the limit is set, and it needs to be small. Two separate codes agree.
+- **Weak point:** The number depends strongly on gamma: at 0.99 it is 4.9e-6. No physicist has checked it, and the paper's authors haven't been asked.
+- **Source:** [notes](explorations/ligo/corrections)
+
+<a id="r48"></a>
+### R48 · 🔢 Numerical
+
+**If sound's squared speed stays below 1/3 of light's and pulsars reach 2 suns, a 1.4-sun star needs a tidal deformability of about 470 or more when matter changes form quickly. When it changes slowly, the floor is no higher than 34 to 42.**
+
+- **Why:** Searches over nuclear matter with jumps in density. Two agents' codes agree on the slow case, and the referees found nothing that beats the fast one.
+- **Weak point:** A search, not a proof. It needs nuclear matter trusted to about 0.85 of saturation. Much of the fast half was published for two nuclear models in 2015 (1501.07902).
+- **Source:** [notes](explorations/ligo/tidal)
+
+<a id="r49"></a>
+### R49 · 🔢 Numerical
+
+**A small, dense 1.4-sun twin star, beyond a first family that reaches 2 suns, needs a squared sound speed above about 0.40 of light's if nuclear matter is trusted to saturation, and 0.58 at 1.5 times. That's for quick changes of form and the SLy model. Slow changes have no such limit.**
+
+- **Why:** A map for five nuclear models and six trusted densities. A referee's own code agrees on all 30 fast values to about 0.001.
+- **Weak point:** One family of matter, so every fast figure is only an upper limit. The first wording was false, because an early change of form also makes separate, ordinary-sized stars. The loophole itself is Essick's (2405.05395).
+- **Source:** [notes](explorations/ligo/tidal)
+
 <a id="r50"></a>
 ### R50 · 🔢 Numerical
 
@@ -541,3 +606,31 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
 - **Source:** [notes](explorations/fat-graviton)
+
+<a id="r65"></a>
+### R65 · ✅ Proved
+
+**If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it.**
+
+- **Why:** Proved by hand for matter that follows one pressure curve. A second agent, given only the question, found the same limit and its own proof. Two referees re-derived ours, and 15.9 million clouds gave no counterexample.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** No specialist has checked it. It's the weak-gravity end of a published conjecture, so experts would expect it. It leaves out spin, turbulence and magnetic fields. We found no earlier proof, but the maths literature was hard to search.
+- **Source:** [notes](explorations/critical-cloud)
+
+<a id="r66"></a>
+### R66 · ✅ Proved
+
+**The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds.**
+
+- **Why:** The argument comes down to two inequalities in one variable, checked with every rounding error bounded. A referee re-derived it and rebuilt that check with other software.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Phase changes and heat loss at a finite rate aren't covered. Yukie Maeda used a similar approach for relativistic stars before us.
+- **Source:** [notes](explorations/critical-cloud)
+
+<a id="r67"></a>
+### R67 · ❌ False
+
+**For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma.**
+
+- **Why:** Only if the gas has one temperature and one composition. A ball of constant density reaches 5 on average, above 4.06. Two referees caught it. R65 and R66 don't use it.
+- **Source:** [notes](explorations/critical-cloud)

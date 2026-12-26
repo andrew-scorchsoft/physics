@@ -54,7 +54,7 @@ from = ["D01", "C02"]
 [[direction]]
 id = "D04"
 title = "The least squeezable star"
-status = "idea"
+status = "parked"
 importance = 4
 tractable = 2
 checkable = 4
@@ -63,9 +63,10 @@ novel = 3
 fit = 3
 question = "What's the smallest tidal deformability a stable star can have?"
 why = "Gravitational-wave detectors measure it. A proven minimum would help tell stars from black holes."
-first = "Extend the D01 search to compute tidal deformability."
+first = "A proof. The numbers are done: 2.174 if sound can reach light speed, and 22.92 if its square is capped at 1/3. That these are the least over all matter is a conjecture, and the idea is known. See R48 and R49."
 kill = "A stable star below the conjectured minimum."
 from = ["D01"]
+notes = "explorations/ligo/tidal"
 
 [[direction]]
 id = "D05"
