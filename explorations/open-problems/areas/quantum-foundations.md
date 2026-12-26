@@ -2,7 +2,7 @@
 
 # Foundations of quantum theory
 
-1 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+6 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0063"></a>
 ### Q0063 · What does it mean for quantum events to respect cause and effect?
@@ -12,4 +12,55 @@
 - **The question:** Bell's condition says how probabilities behave if influences never travel faster than light, and quantum physics breaks it. What is the matching condition for quantum theory itself? It is needed to write down laws for a growing discrete quantum universe.
 - **In the authors' words:** "it is proving difficult to find the required Quantum Bell Causality condition" [gr-qc/0508109](https://arxiv.org/abs/gr-qc/0508109) (2005), The quantum case.
 - **What would settle it:** A condition on quantum histories that all of relativistic quantum theory obeys, that rules out stronger correlations, and that gives a workable growth law.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0300"></a>
+### Q0300 · Can a lab copy of a black hole tell us about real ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Labs make copies of black hole horizons using flowing water, cold atoms or light, and these seem to glow as Hawking predicted. The maths is alike, but the copies are not made of gravity. Under what conditions does a result in the copy count as evidence about real black holes?
+- **In the authors' words:** "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water" ... "it remains unclear, per definition, whether the same physics applies to the case involving actual gravity" [1706.05677](https://arxiv.org/abs/1706.05677) (2017), Proposed tests of Quantized Gravity.
+- **What would settle it:** A theorem that Hawking's glow does not depend on small-scale physics for a class that includes both, or an example where it does.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0306"></a>
+### Q0306 · Where does quantum theory's rule for probabilities come from?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum theory gives the chance of each result as the square of a number called the amplitude. In the many-worlds view every result happens, so it is unclear what a chance even means. Can the rule be derived from the rest of the theory without assuming it in disguise?
+- **In the authors' words:** "the origin of the Born probability rule continues to be not understood, and as of now is essentially added as a postulate" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Decoherence + Many-Worlds.
+- **What would settle it:** A derivation whose assumptions are all listed and agreed not to contain the rule, or a proof that some extra assumption is always needed.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0307"></a>
+### Q0307 · What causes the random noise in theories where quantum states really collapse?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some theories say quantum states collapse because of a random field that fills space. The noise is put in by hand. Can it be derived from known physics, such as gravity or the early universe, with the right strength and without breaking current experimental limits?
+- **In the authors' words:** "An outstanding open question with regard to the dynamical reduction models is the origin of the random noise, or the randomly fluctuating classical scalar field, which induces collapse" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Quantum theory is an approximation to a more general theory.
+- **What would settle it:** A derivation that predicts the noise's strength and spectrum, compared with existing limits from X-ray and cold-atom experiments.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Also named in:** [1706.05677](https://arxiv.org/abs/1706.05677)
+
+<a id="q0308"></a>
+### Q0308 · Can a collapse theory obey relativity without giving infinite answers?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Collapse theories explain why large objects are never seen in two places at once. The simplest version that obeys Einstein's relativity makes infinite energy out of nothing. A version on a grid of points avoids this, so do the infinities stay away as the grid is made finer?
+- **In the authors' words:** "it would be important to understand if, in the continuum limit, one can get rid of the divergences which plague the relativistic CSL model" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Generalizations of the CSL model and relativistic models.
+- **What would settle it:** A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0309"></a>
+### Q0309 · Why would quantum randomness grow with the size of an object?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a theory called Trace Dynamics, quantum mechanics is an average over deeper motion, like temperature is for atoms. Leftover jitters could make large objects act classically, but only if the jitters matter more for larger things. Why should they?
+- **In the authors' words:** "fluctuations around equilibrium correspond to stochastic modifications of quantum theory" ... "Why the effect of stochasticity must be larger for larger systems remains to be understood" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Stochastic modification of the Schr\"o.
+- **What would settle it:** A derivation from the deeper theory showing how the jitter scales with the number of particles.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

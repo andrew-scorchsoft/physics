@@ -15,6 +15,7 @@ also = ["0912.0208"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation"
 
 [[problem]]
 id = "Q0040"
@@ -30,6 +31,7 @@ also = ["2107.06897"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "According to the String Lamppost Principle, all such"
 
 [[problem]]
 id = "Q0045"
@@ -45,6 +47,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "its two-point function computed in a fixed gauge for the metric fluctuations is not required to have a positive spectral function"
 
 [[problem]]
 id = "Q0068"
@@ -60,6 +63,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The relevant Yang-Mills instantons would then be small and weakly coupled"
 
 [[problem]]
 id = "Q0143"
@@ -90,6 +94,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "if present, SUSY must be broken at some higher scale"
 
 [[problem]]
 id = "Q0184"
@@ -105,3 +110,4 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "Nonetheless, these arguments are independent from the scale of supersymmetry breaking"

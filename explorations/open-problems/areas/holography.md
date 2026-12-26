@@ -2,7 +2,7 @@
 
 # Holography
 
-42 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+57 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
@@ -50,7 +50,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A known quantum correction in M-theory comes, in eleven dimensions, from a single 'ghost' field, a bookkeeping device needed for consistency. Redoing it in four dimensions needs infinitely many fields and their ghosts. Does this give the same answer, and why should it be trusted?
-- **In the authors' words:** "it is still unclear to us why such an analysis is justified" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Outlook.
+- **In the authors' words:** "repeat our 4d KK supergravity analysis to account for the contribution of these ``KK ghosts'' to the coefficient of the" ... "it is still unclear to us why such an analysis is justified" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Outlook.
 - **What would settle it:** A complete four-dimensional sum including ghosts that gives the known coefficient, with a proof that the two orders of calculation agree.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -70,7 +70,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Flattening curved-space holography gives a boundary theory with one kind of rotation symmetry among its supersymmetries. The flat-space gravity theory has a larger one. Does the boundary theory gain the larger symmetry, going from SO(8) to SU(8) in the main example?
-- **In the authors' words:** "It would be interesting to investigate whether the" [2504.10291](https://arxiv.org/abs/2504.10291) (2025), Superconformal Carrollian algebra.
+- **In the authors' words:** "in order to make contact with the algebra at the boundary" ... "It would be interesting to investigate whether the" [2504.10291](https://arxiv.org/abs/2504.10291) (2025), Superconformal Carrollian algebra.
 - **What would settle it:** The extra symmetry generators found in the boundary theory, or a correlation function that breaks the larger symmetry.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -80,7 +80,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A protected count of states in the theory dual to M-theory can be written as a sum over many spacetimes, each labelled by a pair of whole numbers. Is the known list complete, and does the full sum give the exact count?
-- **In the authors' words:** "we do not know if this is an exhaustive set of saddles" [2301.00763](https://arxiv.org/abs/2301.00763) (2023), Introduction and summary of results.
+- **In the authors' words:** "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on" ... "we do not know if this is an exhaustive set of saddles" [2301.00763](https://arxiv.org/abs/2301.00763) (2023), Introduction and summary of results.
 - **What would settle it:** A formula for the count whose terms each match one spacetime, checked against exact values at small sizes.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -90,7 +90,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Branes wrapped inside certain black holes give definite predictions for tiny corrections to a count of states. The matching quantum theory has an exact formula for that count. For black holes with two different spins, does the formula give the same corrections?
-- **In the authors' words:** "give predictions and it would be interesting to derive this from the Bethe-ansatz formula" [2612.17254](https://arxiv.org/abs/2612.17254) (2026), Black saddle.
+- **In the authors' words:** "the flat-connection phase of the" ... "and unequal angular momenta these give predictions and it would be interesting to derive this from the Bethe-ansatz formula" [2612.17254](https://arxiv.org/abs/2612.17254) (2026), Black saddle.
 - **What would settle it:** The tiny corrections extracted from the exact formula for unequal spins and compared with the brane predictions.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -100,7 +100,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Holography says some theories of forces are exactly the same as string theory in a space with one more dimension. Does every such theory have a string twin when it has many colours, or only special ones? What decides it?
-- **In the authors' words:** "have exact holographic duals is an interesting open problem" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Introduction.
+- **In the authors' words:** "The holographic duality can be understood as a precise string reformulation of the large-" ... "have exact holographic duals is an interesting open problem" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Introduction.
 - **What would settle it:** A general construction of the string theory from the force theory, or a proof that some theory has no twin.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [2306.16687](https://arxiv.org/abs/2306.16687)
@@ -111,7 +111,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Wilson loops track a charge carried round a closed path. For very large charges they are described by a brane in curved space. The main term agrees with an exact formula, but the first quantum corrections reported so far do not. Which side is missing something?
-- **In the authors' words:** "It would be very interesting to resolve this apparent contradiction" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Higher representations and D-branes.
+- **In the authors' words:** "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry" ... "It would be very interesting to resolve this apparent contradiction" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Higher representations and D-branes.
 - **What would settle it:** A complete calculation, including the brane's effect on the space around it, that matches the exact correction.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -132,7 +132,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** For N=4 super Yang-Mills, exact equations give a state's energy at one coupling strength at a time. The rate at which it changes with coupling equals a basic interaction strength. Can that rate be found from the solution at a single coupling?
-- **In the authors' words:** "At present it is not yet known how to compute" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), From the QSC to correlators: example.
+- **In the authors' words:** "for the cusped Wilson line setup this was done in in the ladders limit which we are considering" ... "At present it is not yet known how to compute" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), From the QSC to correlators: example.
 - **What would settle it:** A closed formula using the functions at one coupling, tested against the numerical slope for simple states.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -162,7 +162,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A duality has been proposed between strings in extremely curved three-dimensional space and a deformed set of identical copies of a simple theory. It was built from the list of states. Do interactions between three or more strings also agree?
-- **In the authors' words:** "It would be interesting to compute such correlators and test this expectation" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
+- **In the authors' words:** "to be unique given the features of the model that have already been deduced from the bulk analysis" ... "It would be interesting to compute such correlators and test this expectation" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
 - **What would settle it:** The same three- and four-point functions calculated on both sides, beyond those used to set up the proposal.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -172,7 +172,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** String calculations usually miss effects as small as an exponential of one over the string coupling. In a proposed dual theory made of p copies of a simple system, these would be of size exp(-square root of p). What in the dual theory produces them?
-- **In the authors' words:** "It would be interesting to understand their origin in this theory" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
+- **In the authors' words:** "is reproduced by the boundary theory we have proposed, such effects should go like" ... "It would be interesting to understand their origin in this theory" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
 - **What would settle it:** A set of solutions in the copied theory whose size and strength match branes in the string theory.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -182,7 +182,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Only some states of a holographic theory look like a smooth curved space. Several tests are known that every such state must pass, including special entropy inequalities and few low-energy states. Which set of tests is enough to guarantee a smooth space?
-- **In the authors' words:** "but it remains to be seen whether this list is sufficient" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Local quenches.
+- **In the authors' words:** "the full set of criteria which are necessary and sufficient for one to trust the geometric description" ... "but it remains to be seen whether this list is sufficient" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Local quenches.
 - **What would settle it:** A list of conditions with a proof that any state passing them has a spacetime obeying Einstein's equations.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -192,7 +192,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A theory with a gravity twin must have few states at low energy and a rapid rise later. This is a statement about its spectrum, not about the dials that define it. For which values of its couplings and particle content does a theory pass this test?
-- **In the authors' words:** "This remains as of this writing an interesting open question" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
+- **In the authors' words:** "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space" ... "This remains as of this writing an interesting open question" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
 - **What would settle it:** A region of couplings in a definite family of theories shown to have few enough low-energy states, and a proof that others do not.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -202,7 +202,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** For a quantum system with an edge, a number called g counts the edge's states and always falls as you look at lower energies. Several wires meeting at a node form a network, which also has a gravity description. Is there a matching number for the node that always falls?
-- **In the authors' words:** "Resolving these questions remains a compelling task for future investigations" [2611.32224](https://arxiv.org/abs/2611.32224) (2026), Conclusion.
+- **In the authors' words:** "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function" ... "Resolving these questions remains a compelling task for future investigations" [2611.32224](https://arxiv.org/abs/2611.32224) (2026), Conclusion.
 - **What would settle it:** A definition of the number for networks with a proof that it decreases, or an example in which it rises.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -222,7 +222,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Gravitons come in left- and right-handed kinds. In celestial holography each kind alone gives a neat infinite symmetry algebra, called w(1+infinity). Nobody has fitted both into one consistent theory, although real gravity contains both. Can it be done?
-- **In the authors' words:** "which have not been understood simultaneously in the celestial theory" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Introduction.
+- **In the authors' words:** "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously" ... "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Introduction.
 - **What would settle it:** One consistent algebra or set of product rules containing both kinds, matched to a scattering process that uses both.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [2606.24285](https://arxiv.org/abs/2606.24285)
@@ -233,7 +233,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Some gluon scattering can be written using Liouville theory, a two-dimensional theory with a dial b. Swapping b for 1/b leaves that theory unchanged and exchanges weak with strong coupling. Does this swap correspond to anything in real gluon scattering?
-- **In the authors' words:** "whose celestial meaning is not yet understood" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), Finite central charge and PDEs.
+- **In the authors' words:** "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves" ... "whose celestial meaning is not yet understood" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), Finite central charge and PDEs.
 - **What would settle it:** Scattering amplitudes at finite b written out in both forms, with a physical reading of the swap, or proof that it has none.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -243,7 +243,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Low-energy gravitons in flat space seem to obey an infinite set of symmetries, called w(1+infinity). A symmetry should tie different measurements together. What does this one say about ordinary gravity, including quantum loops, beyond what is already known?
-- **In the authors' words:** "for gravity in AFS remains a fascinating open problem" [2107.02075](https://arxiv.org/abs/2107.02075) (2021), Holographic symmetry algebras.
+- **In the authors' words:** "A similar analysis can be done for gravitons, where the analog of was identified with a" ... "for gravity in AFS remains a fascinating open problem" [2107.02075](https://arxiv.org/abs/2107.02075) (2021), Holographic symmetry algebras.
 - **What would settle it:** A relation between graviton amplitudes that follows from the symmetry and was not known before, tested at one loop.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [2605.16641](https://arxiv.org/abs/2605.16641)
@@ -356,7 +356,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A universe with extra dimensions far smaller than its own curvature would be described by a boundary quantum theory with very few simple operators and then an arbitrarily large gap. No such boundary theory is known. Can one exist?
-- **In the authors' words:** "it is unclear if CFT's with such properties can exist" [2311.12105](https://arxiv.org/abs/2311.12105) (2023), Introduction.
+- **In the authors' words:** "would imply a parametrically large gap in conformal dimensions between a few low-lying operators and an infinite number of others and it is unclear if CFT's with such properties can exist" [2311.12105](https://arxiv.org/abs/2311.12105) (2023), Introduction.
 - **What would settle it:** An explicit family of such theories with a gap that grows without limit, or a proof that the gap is bounded.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [2305.01722](https://arxiv.org/abs/2305.01722)
@@ -387,7 +387,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** For the simplest strings in three-dimensional curved space, the string answer equals the boundary theory's answer if the classical part takes a particular exponential form. That form was checked when the boundary is a doughnut. Is it true for boundaries with any number of holes?
-- **In the authors' words:** "but we do not know a general argument for this formula" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Full string partition function.
+- **In the authors' words:** "this formula is very close to the partition function of the symmetric orbifold" ... "but we do not know a general argument for this formula" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Full string partition function.
 - **What would settle it:** A derivation of the classical part for boundaries with two or more holes, agreeing with the proposed formula or correcting it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -397,7 +397,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Adding up tensionless strings in three-dimensional curved space gives infinities at special settings, most of which signal a smooth spacetime forming. Some extra ones appear when the internal four-dimensional doughnut has certain shapes. What spacetime, if any, do these represent?
-- **In the authors' words:** "We do not know how to interpret these singularities from a semiclassical bulk perspective" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Condensation.
+- **In the authors' words:** "there is a singularity appearing from a large number of excited tensionless strings" ... "We do not know how to interpret these singularities from a semiclassical bulk perspective" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Condensation.
 - **What would settle it:** A gravity solution matching each extra singular point, or a proof that no spacetime corresponds to it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -407,7 +407,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** In the theory called N=4 super Yang-Mills, the heat content at very strong coupling is three quarters of its value at zero coupling. Both ends are known, with small corrections. Is there one smooth function of the coupling joining them, and what is it?
-- **In the authors' words:** "actually exists is an important open problem" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (3+1)-d SYM and precision test of AdS_5/CFT_4 correspondence.
+- **In the authors' words:** "that the free energy density takes the form of" ... "actually exists is an important open problem" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (3+1)-d SYM and precision test of AdS_5/CFT_4 correspondence.
 - **What would settle it:** A controlled calculation at intermediate coupling, on a lattice or by exact methods, matching both known ends or finding a jump.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [hep-th/9905111](https://arxiv.org/abs/hep-th/9905111), [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200)
@@ -418,7 +418,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** One of the simplest examples of holography describes a black hole by a set of large matrices changing in time. By tracking a single light particle, represented by one matrix entry, can you rebuild the space around the black hole from the matrices alone?
-- **In the authors' words:** "It can answer a long-standing problem -- the bulk geometry from gauge theory" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (0+1)-d SYM and IIA superstring/M-theory.
+- **In the authors' words:** "it should be possible to read off the black hole geometry from matrices" ... "It can answer a long-standing problem -- the bulk geometry from gauge theory" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (0+1)-d SYM and IIA superstring/M-theory.
 - **What would settle it:** A simulation in which the force on the probe gives the expected black hole geometry within stated errors.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -428,6 +428,157 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Wilson loops track the effect of carrying a charge round a closed path. In the theory dual to M-theory in four curved dimensions, exact formulas are known for many kinds of charge. Which membranes in eleven dimensions reproduce the formulas for the more complicated charges?
-- **In the authors' words:** "explain these results directly from the gravitational theory through a correct embedding of M2-branes" [2505.21633](https://arxiv.org/abs/2505.21633) (2025), Wilson loops.
+- **In the authors' words:** "Similar expressions for Wilson loops in other representations are available in the literature" ... "explain these results directly from the gravitational theory through a correct embedding of M2-branes" [2505.21633](https://arxiv.org/abs/2505.21633) (2025), Wilson loops.
 - **What would settle it:** An explicit set of membrane shapes whose quantum contribution equals the known formulas, including the shifted partition functions.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0227"></a>
+### Q0227 · Is there only one correct way to blur a quantum theory into smooth gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Ordinary gravity seems to match a quantum theory whose fine details have been averaged away. Several ways of averaging have been proposed. Is one of them the correct one, or can different averages give the same gravity?
+- **In the authors' words:** "is the maximal ignorance prescription the single ``correct" way of ensemble-averaging the boundary theory" ... "point out that several open questions remain" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Introduction.
+- **What would settle it:** A calculation in which two averaging rules give different predictions that can be compared with gravity, or a proof that they always agree at the level gravity can see.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0228"></a>
+### Q0228 · Why does chaos appear at energies too low for a large black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some quantum theories have an equivalent description as gravity in a box-like universe. Small, unstable black holes in that universe imply that the quantum theory has chaotic states at fairly low energies. What in the quantum theory itself makes those states chaotic?
+- **In the authors' words:** "The existence of chaotic sectors in CFTs for conformal dimensions in the small, unstable black hole range, well below the threshold for large black holes, is mysterious from the CFT point of view" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Introduction.
+- **What would settle it:** A derivation from the quantum theory alone, or numerical evidence of random-matrix statistics among operators in that energy range.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0229"></a>
+### Q0229 · How long does a spread-out cloud take to form a small black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a universe with a reflecting boundary, matter spread thinly should eventually clump into a small black hole by chance or by gravity. Nobody has a reliable estimate of how long that takes, or how much of the matter ends up inside. What is the time, as a function of the energy and the strength of gravity?
+- **In the authors' words:** "any high-energy state with an initially diffuse distribution of energy in the bulk suffices" ... "this is not very practical, as we do not know the timescale for black hole formation" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Other ways to create an AdS black hole microstate.
+- **What would settle it:** A formula or simulation giving the formation time for generic diffuse starting states, checked against a second method.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0230"></a>
+### Q0230 · Does a black hole test found in a simple model survive strong forces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In gravity, signals sent between two points are weaker when a black hole is present than when the same energy is held by ordinary hot gas or other states. A toy model without forces shows the same ordering. Does the ordering remain when the particles interact strongly, as they must for the match with gravity to hold?
+- **In the authors' words:** "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free" ... "It would be interesting to see if this hierarchy persists at strong coupling" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Two-point functions.
+- **What would settle it:** A calculation of the two-point signals at strong coupling, for example in a solvable two-dimensional theory, that keeps or breaks the ordering.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0232"></a>
+### Q0232 · Do black holes always make distant signals as weak as they can be?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The link between measurements at two points seems to be weakest when a given amount of energy sits in a black hole, compared with other arrangements of the same energy. Is that a general law? If so, what principle forces it?
+- **In the authors' words:** "It would be interesting to see whether there is a more general principle at play causing two-point functions in a black hole background to have the smallest magnitude possible at fixed energies" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Discussion.
+- **What would settle it:** A proof that the black hole gives the minimum for a wide class of states at fixed energy, or an example that gives a smaller signal.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0237"></a>
+### Q0237 · Do wrapped branes explain every term in the black hole state count?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A protected count of states in a well-studied quantum theory grows fast enough to explain black hole entropy. Some of its terms can be sorted by how many branes, or tiny membranes, are wrapped inside the matching string universe. Does that sorting account for the entire count, or are other string objects needed at high charge?
+- **In the authors' words:** "for such charges the number (counted with signs) of" ... "Whether this organizational pattern continues to hold for the complete" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), Introduction.
+- **What would settle it:** A proof that the brane expansion equals the full count for any size of the theory, or a specific term that it misses.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0238"></a>
+### Q0238 · What are the two families of states behind a black hole's count?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** At large charge, the protected count of states in N=4 Yang-Mills theory is dominated by a pair of mirror-image contributions that match a black hole. The pair suggests that the states split into two groups under a hidden two-valued symmetry. Which actual states are in each group?
+- **In the authors' words:** "they provide two different interpretations of the very same contributions to the index at large charges of order" ... "What are the two groups of 1/16 BPS states that carry charge" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), Introduction.
+- **What would settle it:** An explicit operator in the quantum theory that acts with values plus and minus one on these states and explains the two contributions.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0239"></a>
+### Q0239 · What does counting high-charge states look like once forces are switched on?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The best checks of black hole entropy use a count that does not change when forces are switched on. The true count does change. How does the full count of nearly protected states in N=4 Yang-Mills theory behave at large charge when the forces are not zero?
+- **In the authors' words:** "It would be very interesting to study the large charge expansion of the partition function at non-vanishing coupling" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), State-counting at large charges.
+- **What would settle it:** The first few terms of the large-charge expansion at non-zero coupling, compared with the gravity prediction for almost-extremal black holes.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0240"></a>
+### Q0240 · How do you add continuous families of solutions into the black hole count?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A state count that matches black holes can be written as a sum over solutions of certain algebraic equations. For three or more colours, some solutions come in continuous families, and the usual formula breaks down for them. What is the right contribution of each family?
+- **In the authors' words:** "to which the Bethe Ansatz formula does not apply as it stands" ... "Their contribution to the index does not vanish, and how to compute it in general is not known" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Introduction and results.
+- **What would settle it:** A general formula for the families that reproduces the directly computed count for several gauge groups.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0241"></a>
+### Q0241 · What in the quantum theory matches a black hole wrapped in branes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In some string universes, branes can sit in a stable cloud around a black hole. The matching quantum theory has a state count that should know about them. Which solutions of its equations describe the cloud?
+- **In the authors' words:** "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole" ... "What these configurations correspond to in the index at fixed chemical potentials, and among the solutions of the BAEs, is not known" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Introduction and results.
+- **What would settle it:** A set of solutions whose contribution matches the energy and charge of the black hole with its brane cloud.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0271"></a>
+### Q0271 · Do false signals of a singularity always come from light bouncing at the centre?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In theories with a gravity twin, a black hole's singularity can leave marks in measurable signals. Some calculations also show false marks that cancel out in the end, and these seem to match paths that bounce at the centre in a way that real light cannot. Is that always where false marks come from?
+- **In the authors' words:** "It would be interesting to understand whether the phantom points always arise as fictitious singularities corresponding to piecewise null geodesics" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Phantom singularities and k.
+- **What would settle it:** A general proof linking the two, or an example of a false mark with no such path.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0272"></a>
+### Q0272 · What signal would prove that a black hole has a singularity inside?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some quantum theories describe a black hole completely from outside. Certain spikes in their signals usually mean there is a singularity inside, but at least one black hole breaks the rule. Is there any outside signal that appears if, and only if, there is a singularity?
+- **In the authors' words:** "The most important question that remains open is what precisely are the unique and unambiguous signatures of the black hole singularities" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Discussion.
+- **What would settle it:** A precise signal with a proof that it appears exactly when curvature blows up inside, tested on the known awkward examples.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Also named in:** [hep-th/0506202](https://arxiv.org/abs/hep-th/0506202), [2102.11891](https://arxiv.org/abs/2102.11891)
+
+<a id="q0273"></a>
+### Q0273 · Do singularity signals survive in more complicated black holes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** For simple black holes, light bouncing off the singularity leaves two sets of marks in the outside theory: real ones and false ones that cancel out. Charged, spinning or less symmetric black holes have a different structure inside. Which marks survive for them?
+- **In the authors' words:** "which are eliminated by the integration over" ... "What precisely is the situation for other, more complicated black holes remains an open, but important question" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Discussion.
+- **What would settle it:** The full pattern of marks worked out for at least one charged and one spinning black hole, both by formula and by numerical integration.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0275"></a>
+### Q0275 · What does the inside volume of a charged black hole mean to its hologram?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In holography, the volume of certain surfaces inside a black hole is thought to measure how complex a quantum state is. In charged black holes some of these surfaces run along time, not across space. What do they measure in the matching quantum theory?
+- **In the authors' words:** "While it is perhaps not surprising that timelike extremal surfaces are sensitive to timelike singularities, their dual interpretation remains unclear" [2504.10194](https://arxiv.org/abs/2504.10194) (2025), Reissner-Nordstr\"o.
+- **What would settle it:** A quantity defined in the quantum theory that reproduces the volume of these surfaces in one solvable case.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0280"></a>
+### Q0280 · Does the 'know as little as possible' rule predict quantum gravity's stranger spacetimes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A recent rule says that ordinary gravity follows if you assume a quantum theory is as random as it can be, given what you can measure. It reproduces some wormholes that solve Einstein's equations. Does it also give the right weight to spacetimes that do not solve them, which matter for quantum effects?
+- **In the authors' words:** "It would be interesting to further explore the consequences of this ansatz to off-shell gravitational configurations" [2311.08132](https://arxiv.org/abs/2311.08132) (2023), Discussion.
+- **What would settle it:** A comparison of the rule's prediction with an exact gravity calculation for such a wormhole, in two or three dimensions.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

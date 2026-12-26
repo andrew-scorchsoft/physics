@@ -60,6 +60,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes"
 
 [[problem]]
 id = "Q0217"
@@ -75,3 +76,4 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach"

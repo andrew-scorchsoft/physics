@@ -10,6 +10,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** The number of cosmic rays drops sharply at the very highest energies. Is this because their sources cannot accelerate particles any further, or do collisions with background light on the way here also play a large part?
-- **In the authors' words:** "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Ultra-high-energy cosmic rays.
+- **In the authors' words:** "data is complicated by propagation effects" ... "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Ultra-high-energy cosmic rays.
 - **What would settle it:** Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

@@ -10,7 +10,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** If gravity stays well behaved at the highest energies (asymptotic safety), it should shift how the Yukawa couplings, which give fermions their masses, and the Higgs and other scalar self-couplings change with energy. Neither the sign nor the size of these shifts is agreed. What are they?
-- **In the authors' words:** "while the sign and size of $f_y$ and $f_\lam$ are not settled" [2612.31072](https://arxiv.org/abs/2612.31072) (2026), One-loop fixed points in asymptotically safe gravitysec:fp.
+- **In the authors' words:** "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation" ... "while the sign and size of $f_y$ and $f_\lam$ are not settled" [2612.31072](https://arxiv.org/abs/2612.31072) (2026), One-loop fixed points in asymptotically safe gravitysec:fp.
 - **What would settle it:** Calculations of these shifts that agree across methods, gauges and approximations with the full Standard Model matter content.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [0912.0208](https://arxiv.org/abs/0912.0208)
@@ -21,7 +21,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Only some low-energy theories can be joined to a consistent quantum theory of gravity. Is the allowed set exactly what string theory produces, or do other approaches allow more?
-- **In the authors' words:** "consistent \ac{QG} theory is an open question" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Introduction.
+- **In the authors' words:** "According to the String Lamppost Principle, all such" ... "consistent \ac{QG} theory is an open question" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Introduction.
 - **What would settle it:** A proof that general consistency rules leave only string theory's set, or a consistent quantum gravity whose low-energy theory lies outside it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 - **Also named in:** [2107.06897](https://arxiv.org/abs/2107.06897)
@@ -32,7 +32,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** On its own, electromagnetism's coupling grows with energy. The authors use conservation of probability to restrict how such a theory could level off at a safe fixed point. Does a similar restriction hold when gravity is included, or can gravity allow a safe or vanishing coupling?
-- **In the authors' words:** "Whether a counterpart of our argument exists in the presence of dynamical gravity is an interesting open question" [2612.09887](https://arxiv.org/abs/2612.09887) (2026), Conclusion.
+- **In the authors' words:** "its two-point function computed in a fixed gauge for the metric fluctuations is not required to have a positive spectral function" ... "Whether a counterpart of our argument exists in the presence of dynamical gravity is an interesting open question" [2612.09887](https://arxiv.org/abs/2612.09887) (2026), Conclusion.
 - **What would settle it:** A version of the argument built from observables that are well defined with gravity, or an example where gravity evades it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -42,7 +42,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Requiring sensible probabilities in quantum gravity limits an axion's decay constant, which controls how weakly it interacts. For the axion of the strong force, the limit depends on the energy at which gluon tunnelling is evaluated. Can that be taken up to the grand unification energy, making the limit about ten times tighter?
-- **In the authors' words:** "It would be interesting to understand whether this scale can be pushed all the way up to the GUT scale" [2605.05305](https://arxiv.org/abs/2605.05305) (2026), Discussion.
+- **In the authors' words:** "The relevant Yang-Mills instantons would then be small and weakly coupled" ... "It would be interesting to understand whether this scale can be pushed all the way up to the GUT scale" [2605.05305](https://arxiv.org/abs/2605.05305) (2026), Discussion.
 - **What would settle it:** Building wormhole solutions with Standard Model fields switched on and checking whether the positivity problem persists at that scale.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -62,7 +62,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Supersymmetry pairs every particle of matter with a force-like partner, and most controlled string calculations use it. No partners have been found. Can string theory be fully consistent and stable without supersymmetry at any energy, or is it needed at some scale?
-- **In the authors' words:** "whether it is ultimately required for consistency remains unclear" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Non-supersymmetric strings and the type 0'B model.
+- **In the authors' words:** "if present, SUSY must be broken at some higher scale" ... "whether it is ultimately required for consistency remains unclear" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Non-supersymmetric strings and the type 0'B model.
 - **What would settle it:** A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -72,6 +72,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** If supersymmetry exists, it is broken at some unknown energy. Consistency rules for quantum gravity already link several quantities in particle physics. Do they also fix or limit this energy, for instance through the mass of the graviton's partner, the gravitino?
-- **In the authors' words:** "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), Supersymmetry breaking and towers of states.
+- **In the authors' words:** "Nonetheless, these arguments are independent from the scale of supersymmetry breaking" ... "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), Supersymmetry breaking and towers of states.
 - **What would settle it:** An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

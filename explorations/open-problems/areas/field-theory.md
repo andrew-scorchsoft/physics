@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-8 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -10,7 +10,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?
-- **In the authors' words:** "We certainly have not proven that no such choice could work" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
+- **In the authors' words:** "Hilbert spaces with the desired properties for scattering theory" ... "We certainly have not proven that no such choice could work" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
 - **What would settle it:** A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -40,7 +40,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
-- **In the authors' words:** "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
+- **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
 - **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -70,7 +70,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?
-- **In the authors' words:** "it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
+- **In the authors' words:** "The reason behind it is the absence of the correlation between the phase and observables" ... "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
 - **What would settle it:** A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -80,6 +80,36 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?
-- **In the authors' words:** "concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
+- **In the authors' words:** "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
 - **What would settle it:** A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0283"></a>
+### Q0283 · Which measures of entanglement can only shrink as you zoom out?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?
+- **In the authors' words:** "the resulting constraint on the parameter space is essentially the same in any odd dimension" ... "this entropy coefficient is not known to obey irreversibility theorems, except for" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Higher dimensions.
+- **What would settle it:** A proof for higher odd dimensions, or a theory in which the term goes up.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0289"></a>
+### Q0289 · Can a whole box be filled with as much negative energy as you like?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum fields can have negative energy density at a point, with no limit on how negative. Take a box at one instant and look at its least negative spot. The authors guess that this value cannot be pushed down without limit, so is that true?
+- **In the authors' words:** "The corresponding object when one instead averages over all points" ... "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice" [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052) (1996), ACKNOWLEDGMENTS.
+- **What would settle it:** A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0302"></a>
+### Q0302 · How do you write coordinate-free laws for fluids with large random kicks?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?
+- **In the authors' words:** "also unsolved problem of keeping this "general covariance" in hydrodynamics in a regime where fluctuations are not negligible" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
+- **What would settle it:** A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

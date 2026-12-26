@@ -10,7 +10,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?
-- **In the authors' words:** "Therefore it would be very interesting to see if Everpresent $\Lambda$ can alleviate both at the same time" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), The S_8 (or _8) Tension.
+- **In the authors' words:** "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other" ... "Therefore it would be very interesting to see if Everpresent $\Lambda$ can alleviate both at the same time" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), The S_8 (or _8) Tension.
 - **What would settle it:** A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 

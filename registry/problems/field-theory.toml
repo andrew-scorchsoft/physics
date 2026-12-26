@@ -15,6 +15,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "Hilbert spaces with the desired properties for scattering theory"
 
 [[problem]]
 id = "Q0037"
@@ -60,6 +61,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "one sees that the series does not terminate, unlike the finite series of"
 
 [[problem]]
 id = "Q0099"
@@ -95,7 +97,7 @@ looked = "2026-12-26"
 id = "Q0172"
 title = "Why can a troublesome phase be ignored when simulating black holes on computers?"
 question = "Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?"
-quote = "it should be related to supersymmetry, although the actual mechanism has not been understood yet"
+quote = "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet"
 paper = "1604.05421"
 where = "Dynamical fermion, sign problem and RHMC"
 year = 2016
@@ -105,17 +107,65 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The reason behind it is the absence of the correlation between the phase and observables"
 
 [[problem]]
 id = "Q0222"
 title = "What overall shape is formed by all versions of certain scale-free theories?"
 question = "Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?"
-quote = "concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime"
+quote = "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime"
 paper = "2612.31479"
 where = "Conclusion"
 year = 2026
 cites = 1
 settled_by = "A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0283"
+title = "Which measures of entanglement can only shrink as you zoom out?"
+question = "Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?"
+quote = "this entropy coefficient is not known to obey irreversibility theorems, except for"
+paper = "2610.38713"
+where = "Higher dimensions"
+year = 2026
+cites = 0
+settled_by = "A proof for higher odd dimensions, or a theory in which the term goes up."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "the resulting constraint on the parameter space is essentially the same in any odd dimension"
+
+[[problem]]
+id = "Q0289"
+title = "Can a whole box be filled with as much negative energy as you like?"
+question = "Quantum fields can have negative energy density at a point, with no limit on how negative. Take a box at one instant and look at its least negative spot. The authors guess that this value cannot be pushed down without limit, so is that true?"
+quote = "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice"
+paper = "gr-qc/9602052"
+where = "ACKNOWLEDGMENTS"
+year = 1996
+cites = 349
+settled_by = "A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "The corresponding object when one instead averages over all points"
+
+[[problem]]
+id = "Q0302"
+title = "How do you write coordinate-free laws for fluids with large random kicks?"
+question = "Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?"
+quote = "also unsolved problem of keeping this \"general covariance\" in hydrodynamics in a regime where fluctuations are not negligible"
+paper = "2210.08586"
+where = "Quantum field theory and general covariance qft"
+year = 2022
+cites = 13
+settled_by = "A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

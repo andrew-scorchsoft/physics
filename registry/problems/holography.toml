@@ -75,6 +75,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "repeat our 4d KK supergravity analysis to account for the contribution of these ``KK ghosts'' to the coefficient of the"
 
 [[problem]]
 id = "Q0081"
@@ -105,6 +106,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "in order to make contact with the algebra at the boundary"
 
 [[problem]]
 id = "Q0083"
@@ -120,12 +122,13 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
 
 [[problem]]
 id = "Q0085"
 title = "Do branes wrapped around spinning black holes match the dual theory's exact count?"
 question = "Branes wrapped inside certain black holes give definite predictions for tiny corrections to a count of states. The matching quantum theory has an exact formula for that count. For black holes with two different spins, does the formula give the same corrections?"
-quote = "give predictions and it would be interesting to derive this from the Bethe-ansatz formula"
+quote = "and unequal angular momenta these give predictions and it would be interesting to derive this from the Bethe-ansatz formula"
 paper = "2612.17254"
 where = "Black saddle"
 year = 2026
@@ -135,6 +138,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the flat-connection phase of the"
 
 [[problem]]
 id = "Q0086"
@@ -150,6 +154,7 @@ also = ["2306.16687"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The holographic duality can be understood as a precise string reformulation of the large-"
 
 [[problem]]
 id = "Q0087"
@@ -165,6 +170,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry"
 
 [[problem]]
 id = "Q0088"
@@ -195,6 +201,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
 
 [[problem]]
 id = "Q0093"
@@ -240,6 +247,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
 
 [[problem]]
 id = "Q0096"
@@ -255,6 +263,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "is reproduced by the boundary theory we have proposed, such effects should go like"
 
 [[problem]]
 id = "Q0103"
@@ -270,6 +279,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
 
 [[problem]]
 id = "Q0107"
@@ -285,6 +295,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
 
 [[problem]]
 id = "Q0110"
@@ -300,6 +311,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function"
 
 [[problem]]
 id = "Q0112"
@@ -320,7 +332,7 @@ looked = "2026-12-26"
 id = "Q0114"
 title = "Can one celestial theory handle both spins of graviton at once?"
 question = "Gravitons come in left- and right-handed kinds. In celestial holography each kind alone gives a neat infinite symmetry algebra, called w(1+infinity). Nobody has fitted both into one consistent theory, although real gravity contains both. Can it be done?"
-quote = "which have not been understood simultaneously in the celestial theory"
+quote = "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory"
 paper = "2302.06661"
 where = "Introduction"
 year = 2023
@@ -330,6 +342,7 @@ also = ["2606.24285"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
 
 [[problem]]
 id = "Q0117"
@@ -345,6 +358,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves"
 
 [[problem]]
 id = "Q0121"
@@ -360,6 +374,7 @@ also = ["2605.16641"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
 
 [[problem]]
 id = "Q0124"
@@ -515,7 +530,7 @@ looked = "2026-12-26"
 id = "Q0149"
 title = "Can a quantum theory have a few light operators and a huge gap above?"
 question = "A universe with extra dimensions far smaller than its own curvature would be described by a boundary quantum theory with very few simple operators and then an arbitrarily large gap. No such boundary theory is known. Can one exist?"
-quote = "it is unclear if CFT's with such properties can exist"
+quote = "would imply a parametrically large gap in conformal dimensions between a few low-lying operators and an infinite number of others and it is unclear if CFT's with such properties can exist"
 paper = "2311.12105"
 where = "Introduction"
 year = 2023
@@ -570,6 +585,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "this formula is very close to the partition function of the symmetric orbifold"
 
 [[problem]]
 id = "Q0169"
@@ -585,6 +601,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "there is a singularity appearing from a large number of excited tensionless strings"
 
 [[problem]]
 id = "Q0171"
@@ -600,6 +617,7 @@ also = ["hep-th/9905111", "hep-th/9711200"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "that the free energy density takes the form of"
 
 [[problem]]
 id = "Q0173"
@@ -615,6 +633,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "it should be possible to read off the black hole geometry from matrices"
 
 [[problem]]
 id = "Q0202"
@@ -626,6 +645,240 @@ where = "Wilson loops"
 year = 2025
 cites = 44
 settled_by = "An explicit set of membrane shapes whose quantum contribution equals the known formulas, including the shifted partition functions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "Similar expressions for Wilson loops in other representations are available in the literature"
+
+[[problem]]
+id = "Q0227"
+title = "Is there only one correct way to blur a quantum theory into smooth gravity?"
+question = "Ordinary gravity seems to match a quantum theory whose fine details have been averaged away. Several ways of averaging have been proposed. Is one of them the correct one, or can different averages give the same gravity?"
+quote = "point out that several open questions remain"
+paper = "2601.22077"
+where = "Introduction"
+year = 2026
+cites = 4
+settled_by = "A calculation in which two averaging rules give different predictions that can be compared with gravity, or a proof that they always agree at the level gravity can see."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "is the maximal ignorance prescription the single ``correct\" way of ensemble-averaging the boundary theory"
+
+[[problem]]
+id = "Q0228"
+title = "Why does chaos appear at energies too low for a large black hole?"
+question = "Some quantum theories have an equivalent description as gravity in a box-like universe. Small, unstable black holes in that universe imply that the quantum theory has chaotic states at fairly low energies. What in the quantum theory itself makes those states chaotic?"
+quote = "The existence of chaotic sectors in CFTs for conformal dimensions in the small, unstable black hole range, well below the threshold for large black holes, is mysterious from the CFT point of view"
+paper = "2601.22077"
+where = "Introduction"
+year = 2026
+cites = 4
+settled_by = "A derivation from the quantum theory alone, or numerical evidence of random-matrix statistics among operators in that energy range."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0229"
+title = "How long does a spread-out cloud take to form a small black hole?"
+question = "In a universe with a reflecting boundary, matter spread thinly should eventually clump into a small black hole by chance or by gravity. Nobody has a reliable estimate of how long that takes, or how much of the matter ends up inside. What is the time, as a function of the energy and the strength of gravity?"
+quote = "this is not very practical, as we do not know the timescale for black hole formation"
+paper = "2601.22077"
+where = "Other ways to create an AdS black hole microstate"
+year = 2026
+cites = 4
+settled_by = "A formula or simulation giving the formation time for generic diffuse starting states, checked against a second method."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "any high-energy state with an initially diffuse distribution of energy in the bulk suffices"
+
+[[problem]]
+id = "Q0230"
+title = "Does a black hole test found in a simple model survive strong forces?"
+question = "In gravity, signals sent between two points are weaker when a black hole is present than when the same energy is held by ordinary hot gas or other states. A toy model without forces shows the same ordering. Does the ordering remain when the particles interact strongly, as they must for the match with gravity to hold?"
+quote = "It would be interesting to see if this hierarchy persists at strong coupling"
+paper = "2601.22077"
+where = "Two-point functions"
+year = 2026
+cites = 4
+settled_by = "A calculation of the two-point signals at strong coupling, for example in a solvable two-dimensional theory, that keeps or breaks the ordering."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free"
+
+[[problem]]
+id = "Q0232"
+title = "Do black holes always make distant signals as weak as they can be?"
+question = "The link between measurements at two points seems to be weakest when a given amount of energy sits in a black hole, compared with other arrangements of the same energy. Is that a general law? If so, what principle forces it?"
+quote = "It would be interesting to see whether there is a more general principle at play causing two-point functions in a black hole background to have the smallest magnitude possible at fixed energies"
+paper = "2601.22077"
+where = "Discussion"
+year = 2026
+cites = 4
+settled_by = "A proof that the black hole gives the minimum for a wide class of states at fixed energy, or an example that gives a smaller signal."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0237"
+title = "Do wrapped branes explain every term in the black hole state count?"
+question = "A protected count of states in a well-studied quantum theory grows fast enough to explain black hole entropy. Some of its terms can be sorted by how many branes, or tiny membranes, are wrapped inside the matching string universe. Does that sorting account for the entire count, or are other string objects needed at high charge?"
+quote = "Whether this organizational pattern continues to hold for the complete"
+paper = "2308.05191"
+where = "Introduction"
+year = 2023
+cites = 31
+settled_by = "A proof that the brane expansion equals the full count for any size of the theory, or a specific term that it misses."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "for such charges the number (counted with signs) of"
+
+[[problem]]
+id = "Q0238"
+title = "What are the two families of states behind a black hole's count?"
+question = "At large charge, the protected count of states in N=4 Yang-Mills theory is dominated by a pair of mirror-image contributions that match a black hole. The pair suggests that the states split into two groups under a hidden two-valued symmetry. Which actual states are in each group?"
+quote = "What are the two groups of 1/16 BPS states that carry charge"
+paper = "2308.05191"
+where = "Introduction"
+year = 2023
+cites = 31
+settled_by = "An explicit operator in the quantum theory that acts with values plus and minus one on these states and explains the two contributions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "they provide two different interpretations of the very same contributions to the index at large charges of order"
+
+[[problem]]
+id = "Q0239"
+title = "What does counting high-charge states look like once forces are switched on?"
+question = "The best checks of black hole entropy use a count that does not change when forces are switched on. The true count does change. How does the full count of nearly protected states in N=4 Yang-Mills theory behave at large charge when the forces are not zero?"
+quote = "It would be very interesting to study the large charge expansion of the partition function at non-vanishing coupling"
+paper = "2308.05191"
+where = "State-counting at large charges"
+year = 2023
+cites = 31
+settled_by = "The first few terms of the large-charge expansion at non-zero coupling, compared with the gravity prediction for almost-extremal black holes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0240"
+title = "How do you add continuous families of solutions into the black hole count?"
+question = "A state count that matches black holes can be written as a sum over solutions of certain algebraic equations. For three or more colours, some solutions come in continuous families, and the usual formula breaks down for them. What is the right contribution of each family?"
+quote = "Their contribution to the index does not vanish, and how to compute it in general is not known"
+paper = "2612.35637"
+where = "Introduction and results"
+year = 2026
+cites = 0
+settled_by = "A general formula for the families that reproduces the directly computed count for several gauge groups."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "to which the Bethe Ansatz formula does not apply as it stands"
+
+[[problem]]
+id = "Q0241"
+title = "What in the quantum theory matches a black hole wrapped in branes?"
+question = "In some string universes, branes can sit in a stable cloud around a black hole. The matching quantum theory has a state count that should know about them. Which solutions of its equations describe the cloud?"
+quote = "What these configurations correspond to in the index at fixed chemical potentials, and among the solutions of the BAEs, is not known"
+paper = "2612.35637"
+where = "Introduction and results"
+year = 2026
+cites = 0
+settled_by = "A set of solutions whose contribution matches the energy and charge of the black hole with its brane cloud."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
+
+[[problem]]
+id = "Q0271"
+title = "Do false signals of a singularity always come from light bouncing at the centre?"
+question = "In theories with a gravity twin, a black hole's singularity can leave marks in measurable signals. Some calculations also show false marks that cancel out in the end, and these seem to match paths that bounce at the centre in a way that real light cannot. Is that always where false marks come from?"
+quote = "It would be interesting to understand whether the phantom points always arise as fictitious singularities corresponding to piecewise null geodesics"
+paper = "2603.15598"
+where = "Phantom singularities and k"
+year = 2026
+cites = 42
+settled_by = "A general proof linking the two, or an example of a false mark with no such path."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0272"
+title = "What signal would prove that a black hole has a singularity inside?"
+question = "Some quantum theories describe a black hole completely from outside. Certain spikes in their signals usually mean there is a singularity inside, but at least one black hole breaks the rule. Is there any outside signal that appears if, and only if, there is a singularity?"
+quote = "The most important question that remains open is what precisely are the unique and unambiguous signatures of the black hole singularities"
+paper = "2603.15598"
+where = "Discussion"
+year = 2026
+cites = 42
+settled_by = "A precise signal with a proof that it appears exactly when curvature blows up inside, tested on the known awkward examples."
+also = ["hep-th/0506202", "2102.11891"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0273"
+title = "Do singularity signals survive in more complicated black holes?"
+question = "For simple black holes, light bouncing off the singularity leaves two sets of marks in the outside theory: real ones and false ones that cancel out. Charged, spinning or less symmetric black holes have a different structure inside. Which marks survive for them?"
+quote = "What precisely is the situation for other, more complicated black holes remains an open, but important question"
+paper = "2603.15598"
+where = "Discussion"
+year = 2026
+cites = 42
+settled_by = "The full pattern of marks worked out for at least one charged and one spinning black hole, both by formula and by numerical integration."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "which are eliminated by the integration over"
+
+[[problem]]
+id = "Q0275"
+title = "What does the inside volume of a charged black hole mean to its hologram?"
+question = "In holography, the volume of certain surfaces inside a black hole is thought to measure how complex a quantum state is. In charged black holes some of these surfaces run along time, not across space. What do they measure in the matching quantum theory?"
+quote = "While it is perhaps not surprising that timelike extremal surfaces are sensitive to timelike singularities, their dual interpretation remains unclear"
+paper = "2504.10194"
+where = "Reissner-Nordstr\\\"o"
+year = 2025
+cites = 3
+settled_by = "A quantity defined in the quantum theory that reproduces the volume of these surfaces in one solvable case."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0280"
+title = "Does the 'know as little as possible' rule predict quantum gravity's stranger spacetimes?"
+question = "A recent rule says that ordinary gravity follows if you assume a quantum theory is as random as it can be, given what you can measure. It reproduces some wormholes that solve Einstein's equations. Does it also give the right weight to spacetimes that do not solve them, which matter for quantum effects?"
+quote = "It would be interesting to further explore the consequences of this ansatz to off-shell gravitational configurations"
+paper = "2311.08132"
+where = "Discussion"
+year = 2023
+cites = 71
+settled_by = "A comparison of the rule's prediction with an exact gravity calculation for such a wormhole, in two or three dimensions."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."

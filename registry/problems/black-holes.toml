@@ -45,6 +45,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The highly compact solutions that were constructed in require very high resolution"
 
 [[problem]]
 id = "Q0010"
@@ -75,6 +76,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy"
 
 [[problem]]
 id = "Q0046"
@@ -105,6 +107,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "would not be that relevant for the issue of information loss and the S-matrix would be unitary"
 
 [[problem]]
 id = "Q0052"
@@ -140,7 +143,7 @@ looked = "2026-12-26"
 id = "Q0115"
 title = "Does one unique quantum state describe a self-dual black hole?"
 question = "A special mathematical black hole, called self-dual Taub-NUT, has been written as a quantum state in a two-dimensional celestial theory. The state gives the right average gravitational field, but other states might too. Which extra conditions pick out just one?"
-quote = "we do not know to what extent"
+quote = "In general a quantum state is not uniquely fixed by its expectation values and we do not know to what extent"
 paper = "2302.06661"
 where = "Metric from Quantum State"
 year = 2023
@@ -150,6 +153,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "so the linearized Taub-NUT metric can be reproduced in terms of an expectation value in"
 
 [[problem]]
 id = "Q0133"
@@ -180,6 +184,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography"
 
 [[problem]]
 id = "Q0162"
@@ -210,12 +215,13 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity"
 
 [[problem]]
 id = "Q0164"
 title = "Would horizonless stand-ins for real black holes have the same gravitational shape?"
 question = "A black hole's gravitational shape is captured by numbers called multipole moments. For special charged black holes, horizon-free string solutions approach the same numbers. Is this also true for solutions that mimic ordinary Schwarzschild and spinning Kerr black holes?"
-quote = "or is rather a universal feature that will apply also to microstates geometries for the Schwarzschild and Kerr black holes"
+quote = "It is unclear whether the coincidence of the fuzzball multipole moments to those of the black hole in the scaling limit is an artifact of extremal black hole, or is rather a universal feature"
 paper = "2204.13113"
 where = "Multipole moments, shadows and echoes"
 year = 2022
@@ -225,6 +231,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "construct and such microstate geometries and analyze their multipole moments"
 
 [[problem]]
 id = "Q0165"
@@ -270,6 +277,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "supports the proposal that the supermultiplets are statistically independent"
 
 [[problem]]
 id = "Q0197"
@@ -285,3 +293,406 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0224"
+title = "Can one theory describe both the escaping information and the person falling in?"
+question = "Recent work explains how information that falls into a black hole can come back out. That work does not say what someone falling in would see. Can one microscopic theory describe both, without contradiction?"
+quote = "it is still not known how to describe the experience of the in-falling observer in the"
+paper = "2408.00071"
+where = "Introduction"
+year = 2024
+cites = 27
+settled_by = "A single explicit model, even a simplified one, in which both the recovered information and the infalling observer's measurements can be calculated and agree."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "it is necessary to derive this emergent spacetime description from the underlying microscopic theory"
+
+[[problem]]
+id = "Q0226"
+title = "How does information recovery work for a black hole in an expanding universe?"
+question = "There is an algebraic recipe for getting information back out of a black hole, built from one algebra of measurements sitting inside another. In an expanding universe with a cosmological constant, the algebras are of the right kind, but no natural nested pair is known. Does adding a black hole supply one?"
+quote = "it would be very interesting to come up with a natural inclusion of factors that arises in this context, perhaps by putting a Schwarzschild black hole in de Sitter space"
+paper = "2408.00071"
+where = "Information in de Sitter space"
+year = 2024
+cites = 27
+settled_by = "An explicit nested pair of algebras for a black hole in de Sitter space, with its index calculated and the recovery protocol worked through."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0233"
+title = "Can entanglement between matter and gravity remove the need for a firewall?"
+question = "If information escapes from an old black hole, a well-known argument says its horizon may be a wall of high-energy particles. One proposal says a black hole's entropy measures the entanglement between matter and gravity, which changes the argument. Does that remove the firewall?"
+quote = "it is unclear whether or to what extent the work reviewed in may be considered to fully resolve this firewall puzzle"
+paper = "2206.07445"
+where = "Abstract or front matter"
+year = 2022
+cites = 4
+settled_by = "A model that includes both matter and gravity in which the horizon's quantum state is calculated and shown to be smooth or not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0235"
+title = "Is a dead black hole's light more entangled with gravity waves than expected?"
+question = "Suppose a black hole evaporates entirely into light and gravitational waves, and the final state is pure. The light on its own would then look random, and its entropy would equal its entanglement with the gravitational waves. Is that entropy bigger than the entropy the black hole started with?"
+quote = "this might have a (matter-gravity entanglement) entropy greater than that of the freshly formed black hole although whether it does remains an open question still to be investigated"
+paper = "2206.07445"
+where = "Abstract or front matter"
+year = 2022
+cites = 4
+settled_by = "A calculation of the entropy carried by the photons and by the gravitons for a slowly evaporating black hole in a box, compared with the black hole's starting entropy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0236"
+title = "Can a tiny black hole remnant hold all the information that fell in?"
+question = "Perhaps an evaporating black hole stops at a tiny leftover that keeps everything that ever fell in. There would then be endlessly many kinds of leftover, and simple estimates say they would pour out of every energetic event. Is there a consistent theory of remnants in which that does not happen?"
+quote = "one could postulate that the information remains in a Planck size remnant (if they somehow can avoid the infinite-production disaster), but we can as yet do no calculation supporting this hypothesis"
+paper = "hep-th/9305040"
+where = "Abstract or front matter"
+year = 1993
+cites = 193
+settled_by = "A consistent model in which the production rate of remnants is calculated and finite, or a general proof that it must be infinite."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0247"
+title = "Does a black hole made by collapse need a second observer to have entropy?"
+question = "One new derivation of black hole entropy uses two reference frames, one on each side of an eternal black hole. A real black hole formed by collapse has only one outside. What plays the part of the second frame, and does the entropy still come out right?"
+quote = "such as black holes formed by collapse, where no bifurcation surface exists and the role of the second frame is unclear"
+paper = "2610.37750"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A version of the calculation for a collapsing star or shell that gives the known area law, or shows why it fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0251"
+title = "Does black hole entropy always grow in theories beyond Einstein's?"
+question = "In Einstein's theory, the total area of horizons never shrinks. Other theories of gravity have a different formula for entropy. While a black hole is changing violently, is there a formula that always grows in those theories too?"
+quote = "the issue of whether this dynamical entropy in general obeys a ``second law\" of black hole mechanics remains open"
+paper = "gr-qc/9403028"
+where = "Abstract or front matter"
+year = 1994
+cites = 2591
+settled_by = "A proof that a precisely defined entropy never decreases for large changes in a wide class of theories, or a clear counterexample."
+also = ["2403.07140"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0252"
+title = "How brightly does a black hole shine when a cosmic string runs through it?"
+question = "Some unified theories of the forces predict cosmic strings, thin threads left over from the early universe. A string threading a small black hole can make it give off more neutrinos, by an estimated factor of up to about 2.6 in an ideal case. What is the exact brightness and spectrum once the string's core is modelled properly?"
+quote = "Its precise luminosity, energy spectrum and angular distribution remain to be determined"
+paper = "2612.07457"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A full numerical solution of the particle equations around the string and black hole, giving the spectrum for realistic string cores."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "is neither an upper bound nor an exact prediction for the coupled microscopic problem"
+
+[[problem]]
+id = "Q0253"
+title = "Can quantum negative energy expose the inside of a realistic spinning black hole?"
+question = "Quantum fields can briefly carry negative energy, which could strip away a black hole's horizon. In a simplified model of a highly charged black hole there is a sharp limit on this. Does the limit survive when the black hole spins and when its surroundings are treated realistically?"
+quote = "realistic transmission and rotation remain open"
+paper = "2612.20685"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "The same bound worked out for a near-extremal spinning black hole with realistic leakage of radiation, or a case where light escapes from inside."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "For general quantum fields in four dimensions, no corresponding general lower bound is available for the energy sampled along a null ray"
+
+[[problem]]
+id = "Q0257"
+title = "Can fine-tuned starting conditions make a naked singularity in a string vacuum?"
+question = "A naked singularity is a point of infinite curvature that is not hidden inside a black hole. In some string vacua, a test for hidden singularities can fail, though so far this seems to signal only that the vacuum decays. Can finely tuned starting data make a real naked singularity instead?"
+quote = "While we have certainly not proven that naked singularities are impossible, we have rigorously shown that any PI-violating initial data must necessarily include field excursions outside of the basin of the false vacuum"
+paper = "2611.21722"
+where = "What does it mean?"
+year = 2026
+cites = 2
+settled_by = "A simulation showing one from tuned data, or a proof that decay always happens first."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0258"
+title = "Does nature always hide singularities inside black holes?"
+question = "Penrose guessed that when matter or gravity collapses into a point of infinite curvature, a horizon hides it from the outside. Finely tuned exceptions are known. Is the guess true for typical starting conditions in Einstein's theory?"
+quote = "The status of the weak cosmic censorship conjecture(s) in any reasonable form is open"
+paper = "2205.01680"
+where = "Cosmic censorship: From Penrose to"
+year = 2022
+cites = 34
+settled_by = "A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions."
+also = ["2005.07032", "gr-qc/9808043", "2505.17220", "2501.13180"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0259"
+title = "Is a new kind of black hole singularity truly an end of spacetime?"
+question = "In some charged black holes, matter waves that fade slowly make a singularity travelling at the speed of light. It is proved that space and time cannot continue past it in a perfectly symmetric way. Could they continue in some less symmetric way?"
+quote = "inextendibility of the spacetime remains open"
+paper = "2105.04604"
+where = "Introduction"
+year = 2021
+cites = 26
+settled_by = "A proof that no continuous extension exists at all, or an explicit extension without the symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)"
+
+[[problem]]
+id = "Q0260"
+title = "Are the waves inside a charged black hole strong enough to break Einstein's equations?"
+question = "At the inner horizon of a charged or spinning black hole, space may stay continuous while its slopes blow up. How badly the slopes blow up decides whether the equations of physics can carry on past it. In a model with slowly fading charged matter, do they blow up so strongly that no continuation makes sense in any coordinates?"
+quote = "inextendibility result on the metric is however a difficult (albeit very interesting) open problem due to the geometric nature of such a statement"
+paper = "2105.04604"
+where = "W11.thm.intro"
+year = 2021
+cites = 26
+settled_by = "A proof that covers every choice of coordinates, or a clever choice in which the blow-up goes away."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "in dramatic contrast with the vacuum perturbations of Kerr considered in and the weak null singularities from"
+
+[[problem]]
+id = "Q0261"
+title = "Do ordinary collapsing objects create gentle singularities inside black holes?"
+question = "Theory allows a mild kind of singularity inside spinning black holes, where tides grow without limit but the total stretching stays finite. Examples have been built by hand. Do they appear by themselves from any small disturbance of a normal spinning black hole?"
+quote = "their dynamical formation from an ``open set'' of data with no symmetry assumption is still an open problem"
+paper = "2105.04604"
+where = "Weak null singularities and blue-shift instability"
+year = 2021
+cites = 26
+settled_by = "A proof that all, or nearly all, small disturbances of a spinning black hole in empty space lead to one."
+also = ["2501.13180"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0262"
+title = "Is the future still predictable inside black holes in an expanding universe?"
+question = "In a universe with a cosmological constant, small waves can pass smoothly through the inner horizon of a charged black hole, so the past does not fix what happens beyond. Spinning black holes seem to avoid this. Both results use weak waves that do not bend space, so do they hold in full general relativity?"
+quote = "it remains an open problem to show that these extend to the full nonlinear theory"
+paper = "2203.13830"
+where = "Introduction"
+year = 2022
+cites = 22
+settled_by = "A proof or an accurate simulation of the full equations near the inner horizon of charged and of spinning black holes with a cosmological constant."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes"
+
+[[problem]]
+id = "Q0263"
+title = "Are a black hole's three families of ringing tones really three?"
+question = "A disturbed black hole in an expanding universe rings with a set of fading tones. Approximate maths finds three families, linked to the universe, to orbiting light and to the horizon, but some seem to merge as the spin and size change. Are they truly separate?"
+quote = "we do not know if these 3 families are distinct or whether e.g. two of them describe the same family that happens to be captured by two distinct analytical analysis"
+paper = "2203.13830"
+where = "Quasinormal mode spectra of equal angular momenta MP-dS"
+year = 2022
+cites = 22
+settled_by = "A tracking of every tone across the full range of spins, showing how the families join, backed by an exact argument."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0264"
+title = "Does a massive field always destroy the inner horizon of a charged black hole?"
+question = "General relativity can predict the future only if the inner horizon of a black hole breaks down. For round black holes with a massive field, that depends on how slowly the field fades outside, and the expected rate is proved only when the field does not bend space. Does it hold when it does?"
+quote = "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)"
+paper = "2501.13180"
+where = "The Klein--Gordon equation for massive scalar fields"
+year = 2025
+cites = 7
+settled_by = "A proof of the predicted fading rate for the full equations with round symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0265"
+title = "Can spacetime continue past the inner horizon of a maximally spinning black hole?"
+question = "For black holes that settle to the largest possible charge, space can be extended through the inner horizon as a valid solution of the equations. That breaks the usual idea that the past fixes the future, though only in finely tuned cases. Is the same true in empty space for black holes that settle to the largest possible spin?"
+quote = "An analogous statement for asymptotically extremal solutions of the Einstein vacuum equations (without any symmetry assumptions) remains open"
+paper = "2501.13180"
+where = "Exceptional  dynamical black holes arising from  finite co-dimension initial dat"
+year = 2025
+cites = 7
+settled_by = "A proof that such solutions exist and extend, or that the horizon always breaks down."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "one can extend the metric as a weak solution"
+
+[[problem]]
+id = "Q0266"
+title = "What is the singularity like in a black hole that settles to no spin?"
+question = "Some finely tuned collapses settle to a black hole with no spin and no charge. Inside, curvature grows without limit, but we do not know whether the singularity is a moment in time that everything hits or an edge moving at the speed of light. Which is it, and how fast does curvature grow?"
+quote = "However, the causal nature (null or spacelike) of the singularity, and quantitative estimates in its vicinity remain open, even within spherical symmetry"
+paper = "2501.13180"
+where = "Exceptional  dynamical black holes arising from  finite co-dimension initial dat"
+year = 2025
+cites = 7
+settled_by = "Bounds on the solution near the singularity, first with round symmetry and then in empty space without it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "For these asymptotically Schwarzschildean black holes"
+
+[[problem]]
+id = "Q0267"
+title = "What should predictability inside black holes mean in more than four dimensions?"
+question = "In our four dimensions, there is a precise guess about whether general relativity can always predict the future inside black holes. With more dimensions, black holes can be rings, can break up and can be unstable. What is the right version of the guess there, and is it true?"
+quote = "an hypothetical higher-dimensional analogue of Conjecture remains completely open at present"
+paper = "2501.13180"
+where = "Strong Cosmic Censorship in higher-dimensional gravity"
+year = 2025
+cites = 7
+settled_by = "A precise statement for five dimensions that survives known examples, followed by a proof or counterexample in a symmetric case."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0268"
+title = "Do waves fade fast enough to break predictability in an expanding universe?"
+question = "In a universe with a cosmological constant, waves outside a black hole fade quickly. If they fade quickly enough, the inner horizon survives and physics loses the power to predict what lies beyond. For round, charged black holes with typical starting data, do they?"
+quote = "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however"
+paper = "2501.13180"
+where = "Non-vanishing cosmological constant"
+year = 2025
+cites = 7
+settled_by = "A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case"
+
+[[problem]]
+id = "Q0269"
+title = "Does space really shake chaotically as it approaches a singularity?"
+question = "An old idea says that near a typical singularity each point of space stretches and squeezes in a chaotic sequence, independent of its neighbours. It is proved only for very uniform universes. Does it happen in empty space with no symmetry?"
+quote = "the mathematical confirmation of the mixmaster/BKL heuristics for the Einstein vacuum equations remains an open problem"
+paper = "2501.13180"
+where = "Summary and future directions"
+year = 2025
+cites = 7
+settled_by = "A proof that an open set of starting conditions leads to this behaviour, or that spatial variations destroy it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0270"
+title = "What spacetime does a lopsided collapsing shell of light leave behind?"
+question = "A thin shell of light collapsing in empty flat space can be given any shape and any spread of energy. Space stays flat inside, but outside there are gravitational waves and usually a black hole, and no one has the solution unless the shell is perfectly round. What is it?"
+quote = "the solution exterior to the shell is not known"
+paper = "gr-qc/9710068"
+where = "Failed counterexamples"
+year = 1997
+cites = 373
+settled_by = "Numerical solutions for a family of lopsided shells, checked for horizons and for how much energy leaves as gravitational waves."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial"
+
+[[problem]]
+id = "Q0274"
+title = "Do light paths that bounce off a singularity matter for real black holes?"
+question = "In a box-like universe, light paths that bounce off a black hole's singularity leave marks in signals measured far away. Our universe is close to flat and expanding, with no box. Do similar marks show up in the ringing of black holes there?"
+quote = "Another natural direction for future research is to examine the consequences of the bouncing geodesics for cases beyond the standard gauge/gravity duality"
+paper = "2603.15598"
+where = "Discussion"
+year = 2026
+cites = 42
+settled_by = "A calculation of the response of a black hole in flat or expanding space, showing whether the bouncing paths leave any mark."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "These include asymptotically flat and asymptotically de Sitter spacetimes"
+
+[[problem]]
+id = "Q0276"
+title = "Does a proposed cure for a two-dimensional black hole singularity hold in full?"
+question = "In a solvable two-dimensional model of gravity, quantum effects seem to add an energy barrier that stops space collapsing to a singularity. The barrier was matched to only the first few terms of the exact answer. Can it be built, step by step, to match every term?"
+quote = "Establishing this recursive relation in a precise manner, however, requires additional consistency checks"
+paper = "2603.00450"
+where = "Perturbative expansions of the partition function"
+year = 2026
+cites = 1
+settled_by = "A recursion for the barrier that reproduces the known exact answers for wormholes with any number of ends and handles, or a term that cannot match."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion"
+
+[[problem]]
+id = "Q0287"
+title = "Can an evaporating black hole avoid a runaway singularity spreading outside it?"
+question = "A four-dimensional calculation of a black hole forming and evaporating ends in a 'thunderbolt', a singularity that spreads far outside the hole. That suggests the standard equations fail even where space is only gently curved. Can better starting conditions or better equations remove it?"
+quote = "whether, and how, the description can be improved to give a more plausible view of gravitational collapse in four spacetime dimensions"
+paper = "2605.00780"
+where = "Introductionsec:Introduction"
+year = 2026
+cites = 3
+settled_by = "A solution that forms and evaporates without the thunderbolt, or a proof that every solution of these equations has one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"

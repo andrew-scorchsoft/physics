@@ -40,7 +40,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?
-- **In the authors' words:** "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
+- **In the authors' words:** "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes" ... "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
 - **What would settle it:** An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -50,6 +50,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
-- **In the authors' words:** "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
+- **In the authors' words:** "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach" ... "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
 - **What would settle it:** A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

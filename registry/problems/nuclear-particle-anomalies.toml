@@ -15,3 +15,4 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "data is complicated by propagation effects"

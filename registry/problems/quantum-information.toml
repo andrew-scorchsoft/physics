@@ -45,6 +45,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
 
 [[problem]]
 id = "Q0101"
@@ -60,6 +61,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
 
 [[problem]]
 id = "Q0102"
@@ -150,3 +152,4 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"

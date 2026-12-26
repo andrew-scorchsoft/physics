@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-25 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+32 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
@@ -30,7 +30,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A quantum state on a region defines its own internal flow of time, called modular flow. Recent entropy results assume that, for any region, some state has a flow that looks like a simple geometric motion on an initial surface and like a boost near the edge. Is that true for general quantum fields and general regions?
-- **In the authors' words:** "an important direction for future investigation would be to explore the validity of assumption" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Geometric modular flow conjecture.
+- **In the authors' words:** "determine further geometric constraints on the properties of the flow needed to produce a KMS state" ... "an important direction for future investigation would be to explore the validity of assumption" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Geometric modular flow conjecture.
 - **What would settle it:** A proof of the geometric modular flow conjecture with precise conditions, or a region and field theory where it fails.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -40,7 +40,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** In anti-de Sitter space, a theorem says that all massless particles are pairs of simpler objects called singletons. A version for de Sitter space, which resembles our accelerating universe, has been shown only for characters, which are summaries of the symmetry representations. Does it hold for the representations themselves?
-- **In the authors' words:** "an important open question is whether, and in what sense, it can be formulated at the level of $so(d+1,1)$-modules" [2612.36103](https://arxiv.org/abs/2612.36103) (2026), Open questions and future directions.
+- **In the authors' words:** "an important open question is whether, and in what sense, it can be formulated at the level of" [2612.36103](https://arxiv.org/abs/2612.36103) (2026), Open questions and future directions.
 - **What would settle it:** An explicit construction of the tensor product of two de Sitter singleton modules and its decomposition into massless fields.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -60,7 +60,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A faithful match between a causal set and a smooth spacetime needs the number of points to track volume. It also needs the longest chains to track elapsed time. Given the right causal order and strong enough control of volume, does the second property follow automatically?
-- **In the authors' words:** "Whether (F2) implies (F3) is left to future work" [2607.05840](https://arxiv.org/abs/2607.05840) (2026), Well-Conditioned Embeddings.
+- **In the authors' words:** "the strong volume control of (F2) may already constrain the longest-chain distances" ... "Whether (F2) implies (F3) is left to future work" [2607.05840](https://arxiv.org/abs/2607.05840) (2026), Well-Conditioned Embeddings.
 - **What would settle it:** A proof that the volume condition implies the time condition, or a configuration that satisfies one and breaks the other.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -80,7 +80,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Small corrections to black hole entropy contain a logarithm that any full theory must get right. In M-theory every one of an infinite set of particles contributes, and the plain sum is infinite. Is there a justified rule for giving it a finite value?
-- **In the authors' words:** "We do not know of a rigorous way to regularize the infinite sums on the right-hand side" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Q^1,1,1.
+- **In the authors' words:** "what can be learned from the bootstrap constraints" ... "We do not know of a rigorous way to regularize the infinite sums on the right-hand side" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Q^1,1,1.
 - **What would settle it:** A summation rule derived from the eleven-dimensional theory that reproduces the logarithms already known from the dual quantum theory.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -100,7 +100,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A shortcut called equivariant localisation gives exact numbers for many curved spaces using only their overall shape. It does not show that the spaces solve the gravity equations. Which of these shapes really carry a solution?
-- **In the authors' words:** "thus providing results for new supergravity solutions, just assuming that they exist" [2308.11701](https://arxiv.org/abs/2308.11701) (2023), Introduction.
+- **In the authors' words:** "reveals how the new equivariant calculus can be used and, in particular, we will see that the details depend on which class of examples" ... "thus providing results for new supergravity solutions, just assuming that they exist" [2308.11701](https://arxiv.org/abs/2308.11701) (2023), Introduction.
 - **What would settle it:** An existence theorem with a testable condition on the shape, or numerical solutions for examples in each class.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -110,7 +110,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** The quantum spectral curve gives exact energies in N=4 super Yang-Mills. It looks like the quantum form of a curve that solves the matching classical string, just as Schrödinger's equation refines Newton's laws. Can that be made exact and proved?
-- **In the authors' words:** "It would be highly interesting to make this statement more precise or even prove it" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), Classical limit and spectral curve.
+- **In the authors' words:** "SYM is a quantization of the classical curve for the string sigma model" ... "It would be highly interesting to make this statement more precise or even prove it" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), Classical limit and spectral curve.
 - **What would settle it:** A derivation of the exact equations by quantising the classical string curve, with every condition obtained and not assumed.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -170,7 +170,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Fourier analysis splits any sound into pure tones. The same idea works on some curved spaces with symmetry, where the tones are irreducible representations of a group. For general spaces formed as a quotient of two groups, the full list of tones and their weights is not known. What is it?
-- **In the authors' words:** "Without further conditions this is still an open problem" [2311.08736](https://arxiv.org/abs/2311.08736) (2023), Basic ingredients.
+- **In the authors' words:** "the aim is to decompose quasi-regular representations on homogeneous spaces as direct integrals of unitary irreps" ... "Without further conditions this is still an open problem" [2311.08736](https://arxiv.org/abs/2311.08736) (2023), Basic ingredients.
 - **What would settle it:** A general decomposition formula with proved weights for a class of spaces wider than the reductive symmetric ones.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -180,7 +180,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Some theories forbid certain processes because of rules for combining particles that do not come from an ordinary symmetry. For the rules built from the group SU(N) at level k, computer checks up to N and k equal to 7 show that one loop weakens them to an ordinary Z_N symmetry. Is this true for all N and k?
-- **In the authors' words:** "It would be interesting to understand whether this pattern persists more generally" [2402.00105](https://arxiv.org/abs/2402.00105) (2024), Conjugate pair lengths.
+- **In the authors' words:** "The proof proceeds by using the explicit form of the fusion rules in" ... "It would be interesting to understand whether this pattern persists more generally" [2402.00105](https://arxiv.org/abs/2402.00105) (2024), Conjugate pair lengths.
 - **What would settle it:** A proof for every N and k using the known combination rules, or a counterexample beyond 7.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -190,7 +190,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Compactify string theory to five dimensions and the first correction to Einstein's gravity depends on 42 adjustable fields. A computer search found a low point of about -0.0205 for its coefficient. Is that the lowest value anywhere?
-- **In the authors' words:** "We do not know whether it is the global one" [2612.37743](https://arxiv.org/abs/2612.37743) (2026), String Theory minima.
+- **In the authors' words:** "we have minimized numerically over the 42 moduli, and found a local minimum with" ... "We do not know whether it is the global one" [2612.37743](https://arxiv.org/abs/2612.37743) (2026), String Theory minima.
 - **What would settle it:** A proof that this point is the global minimum of the known symmetric function, or a point with a lower value.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -231,7 +231,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Some string vacua sit at special points where several geometric conditions hold at once, called Hodge vacua. Mathematicians have proved a finiteness result for whole families of such points. Is the number of isolated ones also finite, without fixing the amount of flux first?
-- **In the authors' words:** "the statement for isolated points, which is the case of interest for us, is still a wide open problem" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), Recounting flux vacua.
+- **In the authors' words:** "The latter states that, under similar conditions, the number of points in" ... "the statement for isolated points, which is the case of interest for us, is still a wide open problem" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), Recounting flux vacua.
 - **What would settle it:** A proof of finiteness for isolated points in families of high enough complexity, or an infinite set of them.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -241,7 +241,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Fluxes in the extra dimensions can pin down the fields that set their shape, but total flux is limited. The tadpole conjecture says the flux needed grows in proportion to the number of fields. In this mathematical form, too many fields for the flux always leaves some direction free. Is it true?
-- **In the authors' words:** "We conjecture that for certain positive constants" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), A generalized tadpole conjecture for the Hodge locus.
+- **In the authors' words:** "for the locus of Hodge classes with self-intersection bounded by" ... "We conjecture that for certain positive constants" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), A generalized tadpole conjecture for the Hodge locus.
 - **What would settle it:** A proof with explicit constants, or a family of shapes where bounded flux pins every field.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -253,4 +253,74 @@
 - **The question:** As the shape of the extra dimensions changes, certain integrals over it must change in a restricted way, called horizontality. A known 'least action' rule captures this only near the edges of the space of shapes. Is there one rule that gives the full restriction everywhere?
 - **In the authors' words:** "it would be desirable to formulate an action principle which encodes the full horizontality conditions of the period map" [2409.06794](https://arxiv.org/abs/2409.06794) (2024), An action principle for horizontality.
 - **What would settle it:** An explicit action whose equations are equivalent to the full condition, tested on a known family of shapes.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0225"></a>
+### Q0225 · What do the chords in a solvable model of quantum gravity really mean?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The double-scaled SYK model is a solvable theory of many randomly interacting particles, often used as a toy for quantum gravity. It is solved by counting diagrams made of crossing chords. Do those chords have a natural meaning in the algebra of the model's measurable quantities, for instance as a smaller algebra sitting inside a larger one?
+- **In the authors' words:** "It would be interesting to see if the chord diagrams that appear in the solution of the DSSYK model have a more intrinsic meaning in terms of the underlying type II" [2408.00071](https://arxiv.org/abs/2408.00071) (2024), Double-scaled SYK and quantum groups.
+- **What would settle it:** A construction of a natural pair of nested algebras whose standard mathematical invariants reproduce the chord-counting rules, or a proof that none does.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0231"></a>
+### Q0231 · How far down in energy does the average law for black hole states hold?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A formula gives the average strength with which light operators couple to very heavy ones in two-dimensional theories. It is proven only for infinitely heavy ones, but it is also used for small, unstable black holes at far lower energies. Is it still right there?
+- **In the authors' words:** "the average is over all operators (primaries and descendants)" ... "given in, but it is an unproven extrapolation when" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Averaging over OPE coefficients.
+- **What would settle it:** A proof with explicit error bounds that covers the lower energy range, or a consistent theory in which the formula fails there.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0242"></a>
+### Q0242 · Do the equations behind a black hole's count have only one relevant solution?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?
+- **In the authors' words:** "so that uniqueness holds among those that could" ... "We conjecture that the solution over the origin is unique, up to" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Numerical evidence.
+- **What would settle it:** A proof of uniqueness for every rank, or a second solution found at some higher rank.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0243"></a>
+### Q0243 · Can a numerical bound behind a black hole entropy formula be proved?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?
+- **In the authors' words:** "That a solution of the BAEs lies next to the basic one is proved for" ... "but we have not proved it" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
+- **What would settle it:** A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0244"></a>
+### Q0244 · Does the large-size black hole formula hold for every gauge group?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?
+- **In the authors' words:** "in general for the part that comes from the matter" ... "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
+- **What would settle it:** A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0246"></a>
+### Q0246 · What are all the quantum versions of the symmetry at a horizon's edge?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When space is cut in two, gravity gains an infinite symmetry that lives on the cut. Quantum states at a horizon should fit into representations of it, which are the ways the symmetry can act. For a cut of general shape, what is the full list?
+- **In the authors' words:** "The most immediate one is to go beyond spherical symmetry" ... "of Donnelly and Freidel, whose complete representation theory is not known" [2610.37750](https://arxiv.org/abs/2610.37750) (2026), Conclusion.
+- **What would settle it:** A classification theorem for the unitary representations of this group, with the entropy formula computed in each.
+- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+
+<a id="q0282"></a>
+### Q0282 · Is total energy still positive when light and electrons have negative energy in places?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A famous theorem says an isolated system's total mass cannot be negative, provided energy is never negative anywhere. Quantum fields break that condition in places. A new version allows for this, but its examples use only the simplest kind of field, so does it also cover light and electrons?
+- **In the authors' words:** "Quantum energy inequalities for Dirac and spin-one fields have been derived" ... "so it would be interesting to see if the same would hold for more complex field types" [2612.03733](https://arxiv.org/abs/2612.03733) (2026), Discussion.
+- **What would settle it:** A proof that electromagnetic and electron fields meet the averaged energy condition the theorem needs, or an example that does not.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

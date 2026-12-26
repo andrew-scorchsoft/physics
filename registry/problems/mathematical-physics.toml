@@ -45,12 +45,13 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "determine further geometric constraints on the properties of the flow needed to produce a KMS state"
 
 [[problem]]
 id = "Q0018"
 title = "Are massless particles in an expanding universe built from pairs of simpler objects?"
 question = "In anti-de Sitter space, a theorem says that all massless particles are pairs of simpler objects called singletons. A version for de Sitter space, which resembles our accelerating universe, has been shown only for characters, which are summaries of the symmetry representations. Does it hold for the representations themselves?"
-quote = "an important open question is whether, and in what sense, it can be formulated at the level of $so(d+1,1)$-modules"
+quote = "an important open question is whether, and in what sense, it can be formulated at the level of"
 paper = "2612.36103"
 where = "Open questions and future directions"
 year = 2026
@@ -90,6 +91,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the strong volume control of (F2) may already constrain the longest-chain distances"
 
 [[problem]]
 id = "Q0070"
@@ -120,6 +122,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "what can be learned from the bootstrap constraints"
 
 [[problem]]
 id = "Q0079"
@@ -150,6 +153,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "reveals how the new equivariant calculus can be used and, in particular, we will see that the details depend on which class of examples"
 
 [[problem]]
 id = "Q0090"
@@ -165,6 +169,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "SYM is a quantization of the classical curve for the string sigma model"
 
 [[problem]]
 id = "Q0091"
@@ -255,6 +260,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the aim is to decompose quasi-regular representations on homogeneous spaces as direct integrals of unitary irreps"
 
 [[problem]]
 id = "Q0147"
@@ -270,6 +276,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The proof proceeds by using the explicit form of the fusion rules in"
 
 [[problem]]
 id = "Q0152"
@@ -285,6 +292,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "we have minimized numerically over the 42 moduli, and found a local minimum with"
 
 [[problem]]
 id = "Q0174"
@@ -345,6 +353,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The latter states that, under similar conditions, the number of points in"
 
 [[problem]]
 id = "Q0199"
@@ -360,6 +369,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "for the locus of Hodge classes with self-intersection bounded by"
 
 [[problem]]
 id = "Q0201"
@@ -375,3 +385,114 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0225"
+title = "What do the chords in a solvable model of quantum gravity really mean?"
+question = "The double-scaled SYK model is a solvable theory of many randomly interacting particles, often used as a toy for quantum gravity. It is solved by counting diagrams made of crossing chords. Do those chords have a natural meaning in the algebra of the model's measurable quantities, for instance as a smaller algebra sitting inside a larger one?"
+quote = "It would be interesting to see if the chord diagrams that appear in the solution of the DSSYK model have a more intrinsic meaning in terms of the underlying type II"
+paper = "2408.00071"
+where = "Double-scaled SYK and quantum groups"
+year = 2024
+cites = 27
+settled_by = "A construction of a natural pair of nested algebras whose standard mathematical invariants reproduce the chord-counting rules, or a proof that none does."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0231"
+title = "How far down in energy does the average law for black hole states hold?"
+question = "A formula gives the average strength with which light operators couple to very heavy ones in two-dimensional theories. It is proven only for infinitely heavy ones, but it is also used for small, unstable black holes at far lower energies. Is it still right there?"
+quote = "given in, but it is an unproven extrapolation when"
+paper = "2601.22077"
+where = "Averaging over OPE coefficients"
+year = 2026
+cites = 4
+settled_by = "A proof with explicit error bounds that covers the lower energy range, or a consistent theory in which the formula fails there."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "the average is over all operators (primaries and descendants)"
+
+[[problem]]
+id = "Q0242"
+title = "Do the equations behind a black hole's count have only one relevant solution?"
+question = "A black hole's entropy can be read from one special solution of a set of algebraic equations. Computer searches at small sizes always find exactly one solution of the right kind. Is it unique for gauge groups of every size?"
+quote = "We conjecture that the solution over the origin is unique, up to"
+paper = "2612.35637"
+where = "Numerical evidence"
+year = 2026
+cites = 0
+settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "so that uniqueness holds among those that could"
+
+[[problem]]
+id = "Q0243"
+title = "Can a numerical bound behind a black hole entropy formula be proved?"
+question = "The equations behind a black hole's state count have an approximate solution that is easy to write down. An exact solution is sure to sit close to it at large size if one matrix never comes near to being singular, which computers confirm in the cases tried. Can that be proved for every size?"
+quote = "but we have not proved it"
+paper = "2612.35637"
+where = "Outlook"
+year = 2026
+cites = 0
+settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "That a solution of the BAEs lies next to the basic one is proved for"
+
+[[problem]]
+id = "Q0244"
+title = "Does the large-size black hole formula hold for every gauge group?"
+question = "A formula for the black hole state count at large size is a theorem for the SU(N) version of a well-known theory. For other gauge groups, certain dangerous terms must cancel between two pieces. Do they always cancel?"
+quote = "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order"
+paper = "2612.35637"
+where = "Outlook"
+year = 2026
+cites = 0
+settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "in general for the part that comes from the matter"
+
+[[problem]]
+id = "Q0246"
+title = "What are all the quantum versions of the symmetry at a horizon's edge?"
+question = "When space is cut in two, gravity gains an infinite symmetry that lives on the cut. Quantum states at a horizon should fit into representations of it, which are the ways the symmetry can act. For a cut of general shape, what is the full list?"
+quote = "of Donnelly and Freidel, whose complete representation theory is not known"
+paper = "2610.37750"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A classification theorem for the unitary representations of this group, with the entropy formula computed in each."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "The most immediate one is to go beyond spherical symmetry"
+
+[[problem]]
+id = "Q0282"
+title = "Is total energy still positive when light and electrons have negative energy in places?"
+question = "A famous theorem says an isolated system's total mass cannot be negative, provided energy is never negative anywhere. Quantum fields break that condition in places. A new version allows for this, but its examples use only the simplest kind of field, so does it also cover light and electrons?"
+quote = "so it would be interesting to see if the same would hold for more complex field types"
+paper = "2612.03733"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A proof that electromagnetic and electron fields meet the averaged energy condition the theorem needs, or an example that does not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "Quantum energy inequalities for Dirac and spin-one fields have been derived"

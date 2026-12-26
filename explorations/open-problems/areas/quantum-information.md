@@ -30,7 +30,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?
-- **In the authors' words:** "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
+- **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
 - **What would settle it:** A proof that the unphysical strings never add a condition, or an inequality where they do.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -40,7 +40,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Six-party information measures correlation shared by six regions together, after taking out all smaller groupings. With five of the regions fixed, the sixth can be chosen to make it as large as possible in a holographic theory. Is there an exact general limit?
-- **In the authors' words:** "we do not know its exact general upper bound except in some special" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
+- **In the authors' words:** "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration" ... "we do not know its exact general upper bound except in some special" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
 - **What would settle it:** A formula for the limit for any five regions, with a choice of the sixth that reaches it.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
 
@@ -102,6 +102,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Every region of a quantum field has a natural flow in time, called modular flow, set by its entanglement. A new way to locate events inside a black hole relies on this flow leaving nothing unchanged except certain expected operators. Is this true for typical states in holographic theories?
-- **In the authors' words:** "It is unclear to us whether this is true in general" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.
+- **In the authors' words:** "there appear to be no general theorems about when modular flow in quantum field theory is ergodic" ... "It is unclear to us whether this is true in general" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.
 - **What would settle it:** A proof that no extra fixed quantities exist for a stated class of states, or an example with one.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

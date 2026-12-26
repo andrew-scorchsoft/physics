@@ -15,6 +15,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other"
 
 [[problem]]
 id = "Q0035"

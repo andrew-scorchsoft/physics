@@ -21,6 +21,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** If supersymmetry is real, something must pass its breaking on to ordinary particles. Two alternatives to gravity, called gauge mediation and anomaly mediation, have been sketched in string theory but not completed with every extra field fixed. Can either be built in full?
-- **In the authors' words:** "but their full realization remains an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), MSSM and Supersymmetry Breaking.
+- **In the authors' words:** "Alternatives to gravity mediated supersymmetry breaking have also been explored in string theory setups, but their full realization remains an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), MSSM and Supersymmetry Breaking.
 - **What would settle it:** One explicit string model with all fields fixed in which gauge or anomaly mediation dominates, or a proof that this cannot happen.
 - **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.

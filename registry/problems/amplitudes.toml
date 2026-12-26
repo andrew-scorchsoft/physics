@@ -15,6 +15,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the"
 
 [[problem]]
 id = "Q0116"
@@ -45,6 +46,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors"
 
 [[problem]]
 id = "Q0122"
@@ -75,6 +77,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "was argued to be controlled by the ``local growth'' of the quantum amplitude"
 
 [[problem]]
 id = "Q0145"
@@ -90,6 +93,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "there may exist an exact solution with a single trajectory that violates one of the assumptions"
 
 [[problem]]
 id = "Q0146"
@@ -125,7 +129,7 @@ looked = "2026-12-26"
 id = "Q0151"
 title = "Can the consistency limits on quantum gravity be worked out in our four dimensions?"
 question = "Basic rules such as probabilities adding to one put firm limits on graviton scattering in five or more flat dimensions. In four dimensions the method breaks down, because gravity's long reach makes the usual scattering amplitude vanish. What should replace it, and what limits follow?"
-quote = "the most interesting case, is an important open question"
+quote = "flat space, the most interesting case, is an important open question"
 paper = "2612.37743"
 where = "Introduction"
 year = 2026
@@ -150,6 +154,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function"
 
 [[problem]]
 id = "Q0209"
@@ -165,6 +170,7 @@ also = ["2612.37743"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation"
 
 [[problem]]
 id = "Q0210"
@@ -180,6 +186,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "ansatz that can satisfy unitarity at all energies and for all spins, with a finite number of parameters"
 
 [[problem]]
 id = "Q0220"
@@ -195,3 +202,4 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"

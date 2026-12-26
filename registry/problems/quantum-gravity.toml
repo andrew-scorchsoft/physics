@@ -30,6 +30,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "leads to the conclusion that there is an observer degree of freedom in the complementary subregion"
 
 [[problem]]
 id = "Q0014"
@@ -75,6 +76,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "follows the Yang--Mills dynamics, with the regular lattice as the background"
 
 [[problem]]
 id = "Q0019"
@@ -105,6 +107,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "assumes the role of global, cosmological proper time"
 
 [[problem]]
 id = "Q0022"
@@ -125,7 +128,7 @@ looked = "2026-12-26"
 id = "Q0023"
 title = "Do lattice simulations of gravity have a true high-energy limit?"
 question = "Asymptotic safety says gravity stays well behaved at arbitrarily high energies because its couplings settle at a fixed point. Do computer simulations of spacetime built from small blocks (causal dynamical triangulations) contain such a point, so that the block size can be taken to zero?"
-quote = "but clearly the quality of the data is such that this is not settled yet"
+quote = "there is a reasonable chance that the lattice theory, apart from a IR limit, also has a non-trivial UV limit, but clearly the quality of the data is such that this is not settled yet"
 paper = "2408.07808"
 where = "Discussion"
 year = 2024
@@ -150,6 +153,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "it is unclear to us if this can be directly compared to the corresponding critical exponent obtained using the FRG approach"
 
 [[problem]]
 id = "Q0026"
@@ -185,7 +189,7 @@ looked = "2026-12-26"
 id = "Q0030"
 title = "What is the right equation of motion for loop quantum gravity?"
 question = "The Hamiltonian constraint is the equation that says how quantum space evolves. In loop quantum gravity it can be written in several ways, and the finished versions do not faithfully mirror the symmetry algebra of Einstein's theory. Is there a version that does, and is it unique?"
-quote = "the physical meaning and implications of these choices still remain unclear"
+quote = "this construction requires a number of choices in the gravitational part of the quantum Hamiltonian constraint, and the physical meaning and implications of these choices still remain unclear"
 paper = "2104.04394"
 where = "Discussion"
 year = 2021
@@ -195,6 +199,7 @@ also = ["gr-qc/9710008"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "these choices led to well-defined quantum constraints that could be imposed without anomalies"
 
 [[problem]]
 id = "Q0031"
@@ -210,6 +215,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "An infinite family of non-local d'Alembertians has been constructed by and shown to give the right continuum limit"
 
 [[problem]]
 id = "Q0032"
@@ -225,6 +231,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "it can be used to find the discrete Ricci curvature and hence the action"
 
 [[problem]]
 id = "Q0034"
@@ -240,6 +247,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "dominant causal sets satisfy some of the rudimentary features of early universe cosmology"
 
 [[problem]]
 id = "Q0039"
@@ -270,6 +278,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the entire landscape can be approximately embedded into a plane --- a non-trivial feature that has been observed before"
 
 [[problem]]
 id = "Q0043"
@@ -285,6 +294,7 @@ also = ["2309.08258"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "an infinite family of interacting propagators for any given effective average action, indexed by a smooth function"
 
 [[problem]]
 id = "Q0048"
@@ -305,7 +315,7 @@ looked = "2026-12-26"
 id = "Q0049"
 title = "Does asymptotically safe gravity forbid exact global symmetries?"
 question = "Black hole and string theory arguments say that quantum gravity allows no exact global symmetry, such as strict conservation of a charge with no force attached. Is this also true if gravity is an ordinary quantum field theory with a safe high-energy fixed point?"
-quote = "it would be interesting to explore this foundational issue further in the direction that we have outlined in this paper"
+quote = "is supported by a variety of arguments from black-hole physics, string theory and holography, and it would be interesting to explore this foundational issue further in the direction that we have outlined in this paper"
 paper = "2107.06897"
 where = "Conclusions"
 year = 2021
@@ -330,6 +340,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The question is whether there is a covariant action for the full theory"
 
 [[problem]]
 id = "Q0055"
@@ -390,6 +401,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "so two-layer causal sets are suppressed by a factor of order"
 
 [[problem]]
 id = "Q0061"
@@ -405,6 +417,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "Our results come from simulations; for example, in"
 
 [[problem]]
 id = "Q0064"
@@ -465,6 +478,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "The phase of the gravitational path integral on"
 
 [[problem]]
 id = "Q0071"
@@ -525,6 +539,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "the aforementioned requirement was satisfied in smooth dual geometries"
 
 [[problem]]
 id = "Q0120"
@@ -540,6 +555,7 @@ also = ["2504.10291", "2606.24285"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "a theory of gravity in an arbitrary number of dimensions should be dual to a quantum theory in one dimension less"
 
 [[problem]]
 id = "Q0150"
@@ -555,6 +571,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "If in addition the nucleation is always dynamically favourable then this provides a universal decay process"
 
 [[problem]]
 id = "Q0167"
@@ -600,6 +617,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+context = "imagine a consistent quantum gravitational theory for which the parameters are fixed (and in particular cannot be varied locally)"
 
 [[problem]]
 id = "Q0192"
@@ -630,3 +648,82 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "2026-12-26"
+
+[[problem]]
+id = "Q0281"
+title = "How do you find the true solutions when quantum matter bends space?"
+question = "When the energy of the quantum vacuum is put into Einstein's equations, they gain extra terms that allow runaway, unphysical solutions. The usual fix is to simplify the equations, which may change the answer. Is there a principled way to pick out the physical solutions of the full equations?"
+quote = "from which it is unclear how to extract physically meaningful solutions without resorting to further approximations, in particular order reduction as explained below"
+paper = "2310.12668"
+where = "The AHS-RSET and stellar spacetimes"
+year = 2023
+cites = 31
+settled_by = "A selection rule with a proof that it gives unique, stable solutions, tested against simplified versions for a star or a black hole."
+also = ["gr-qc/9602052"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0284"
+title = "Can any quantum state reach the proposed limit on negative energy?"
+question = "The smeared null energy condition is a proposed limit on how much negative energy a light ray can meet when gravity is included. If no state ever reaches the limit, the true limit may be tighter. Is there a state that reaches it exactly?"
+quote = "It would be useful to have an explicit state that saturates the SNEC, but we do not know of one"
+paper = "2610.38713"
+where = "Comments"
+year = 2026
+cites = 0
+settled_by = "An explicit state, with its own gravity included, that reaches the limit, or a proof of a stronger limit."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "An obstacle to constructing such states is that gravitational backreaction cannot be neglected"
+
+[[problem]]
+id = "Q0288"
+title = "Do quantum effects in empty curved space ever break the averaged energy rule?"
+question = "A rule called ANEC says that the energy met along a whole light ray adds up to zero or more. If it holds, it blocks wormholes and time machines. To test it for passing gravitational waves, one needs the vacuum's reaction to second order in the ripple size, so does that reaction obey the rule?"
+quote = "we can derive a condition that this unknown vacuum term must satisfy in order for ANEC not to be violated"
+paper = "gr-qc/9602052"
+where = "Second order vacuum polarization"
+year = 1996
+cites = 349
+settled_by = "A calculation of the second-order vacuum energy for incoming gravitational waves, checked against the condition in the paper."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "arises at sufficiently high order in our long-wavelength expansion that it can be neglected"
+
+[[problem]]
+id = "Q0301"
+title = "Can horizon noise be treated as an ordinary theory on every spacetime?"
+question = "One idea treats a horizon as an open system, with its own lower-dimensional theory that supplies noise and friction. The maths works with an imaginary time and must be turned back into real time. Is that step possible for spacetimes in general, or only for special ones?"
+quote = "it remains to be seen to what extent can this integral be analytically continued for a general spacetime"
+paper = "2210.08586"
+where = "Quantum field theory and general covariance qft"
+year = 2022
+cites = 13
+settled_by = "A clear condition on spacetimes for which the step works, with an example that fails it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "constrained by the invariance of derivatives of"
+
+[[problem]]
+id = "Q0304"
+title = "What can be measured in quantum gravity besides particle collisions in flat space?"
+question = "In quantum gravity most quantities depend on how you label points, so they are not physical. In nearly flat space the results of particle collisions are safe to use. Are there any other well-defined quantities that would also say what happens in the middle?"
+quote = "it remains unclear whether it is possible to go beyond this by defining additional gauge-invariant observables, analogous to Wilson lines"
+paper = "2603.24429"
+where = "Discussion"
+year = 2026
+cites = 1
+settled_by = "A precisely defined quantity, finite and independent of labels, that cannot be worked out from collision data, or a proof that there is none."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+context = "In asymptotically Minkowski space the S-matrix provides a sharp observable"
