@@ -21,6 +21,7 @@ Science moves when people check each other's work. This page records published c
 | [C11](#c11) | Galaxy warps limit a dark fifth force | Desmond and Ferreira (2026) | 🔁 Reproduced |
 | [C12](#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
+| [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
 
 ## Details
 
@@ -33,7 +34,7 @@ Science moves when people check each other's work. This page records published c
 - **What they say:** Conjectures that, for any equation of state, the star with the maximum mass also has the maximum compactness. The authors say a general proof is lacking.
 - **What we found:** Matter with a strong phase transition can make a second family of lighter, smaller, stable stars that are more compact. If every stable star counts, the conjecture fails.
 - **In fairness:** All the models in their own sample obey it, and realistic counterexamples look rare. It may still hold within a single connected family of stars.
-- **Earlier work:** We weren't first. A clean counterexample was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026, before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture.
+- **Earlier work:** We weren't first. [Dylan Liu](https://doi.org/10.5281/zenodo.23432934) had already reported a twin star that breaks the conjecture by 18%. A simpler example was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026. Both came before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture.
 - **Evidence:** [R24](RESULTS.md#r24)
 - **Check it yourself:** Run `python tools/checks/heaviest_star.py`. It works through the example from the key-problems repo using our own code.
 - **What would change our mind:** An error in the second family's stability test, or a scope that excludes separate stellar families.
@@ -41,14 +42,14 @@ Science moves when people check each other's work. This page records published c
 <a id="c02"></a>
 ### C02 · No stable star is more compact than about 0.354
 
-👍 Supported, based on computer calculations
+👍 Supported, based on a written proof
 
 - **Source:** [Koranda, Stergioulas and Friedman (1997); discussed by Zhao and Lattimer (2018)](https://arxiv.org/abs/1808.02858), Zhao and Lattimer, near Eq. (21)
 - **What they say:** The most compact stable stars have the stiffest matter that causality allows, giving GM/Rc² of about 0.354. Zhao and Lattimer call this conjectured and not proven.
-- **What we found:** Our search over equations of state never beat it.
-- **In fairness:** This is support, not proof. We looked for a published proof and didn't find one, though we couldn't open every older paper.
-- **Earlier work:** [Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137) also say a rigorous proof is missing. The best proved limit we found is 3/7, about 0.429, from [Heinzle (2007)](https://arxiv.org/abs/0708.3352).
-- **Evidence:** [R23](RESULTS.md#r23)
+- **What we found:** Our own proof gives 0.35425, close to the claimed limit, and our search never beat it.
+- **In fairness:** Maeda proved it first. Ours is a separate computer-assisted proof that gets 0.35425 here. Neither has been refereed, and we haven't checked Maeda's.
+- **Earlier work:** **Correction, 26 December 2026:** this page first said we'd found no proof. We'd missed one. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted a proof of this limit on Zenodo on 13 December 2026. In 2018, [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) had described a rigorous proof as missing.
+- **Evidence:** [R23](RESULTS.md#r23), [R26](RESULTS.md#r26)
 - **What would change our mind:** One stable, causal star above the limit.
 
 <a id="c03"></a>
@@ -180,3 +181,16 @@ Science moves when people check each other's work. This page records published c
 - **In fairness:** It matches the charged hairless case. The gap may come from how thermodynamic volume is defined with hair.
 - **Check it yourself:** explorations/sound-and-chaos/notes/agent-lit.md, section (d)
 - **What would change our mind:** A worked hairy example where both formulas agree.
+
+<a id="c14"></a>
+### C14 · The stiffest matter makes the most compact star, for any cap on the speed of sound
+
+🧩 Partly answered, based on a written proof
+
+- **Source:** [Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137), Around Eq. (22)
+- **What they say:** States that matter with the highest allowed speed of sound gives the most compact stable star, whatever the cap. The authors say a rigorous analytic proof is missing.
+- **What we found:** We have a computer-assisted proof of it when the squared speed of sound is capped at 1/3 of light's. For caps from 1/3 to 1 we prove it to within 0.0072.
+- **In fairness:** Our proof relies on a computer, so it isn't the analytic proof they asked for.
+- **Earlier work:** [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enrique Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability.
+- **Evidence:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26)
+- **What would change our mind:** A stable star above any value in the G08 table.

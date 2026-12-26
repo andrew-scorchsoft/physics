@@ -197,3 +197,17 @@ verdict = "Our strongest result: a proof with an exact limit, for idealised unch
 builds_on = ["G05"]
 ai = "Claude"
 checks = "Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit."
+
+[[paper]]
+id = "G08"
+title = "How compact can a star be if sound is slow?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-08"
+pdf = "how-compact-can-a-star-be-if-sound-is-slow.pdf"
+summary = "If sound in a star never passes a set speed, the star can only be so compact before it collapses."
+verdict = "A computer-assisted proof for real gravity and ordinary stars, using a recognised open conjecture. No specialist has checked it. It assumes no rotation and fast phase changes."
+builds_on = ["G07"]
+ai = "Claude"
+checks = "Two AI referees attacked it, another AI rebuilt part of the computer proof from scratch, and a fourth read the finished paper cold. No fatal errors found."

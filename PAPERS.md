@@ -202,3 +202,17 @@ In a family of black hole models, stability forces chaos to spread faster than s
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)
 - **AI used:** Claude
 - **Checks so far:** Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit.
+
+<a id="g08"></a>
+## G08 · How compact can a star be if sound is slow?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf) · [Source and files](papers/gravity/gravity-08)
+
+If sound in a star never passes a set speed, the star can only be so compact before it collapses.
+
+**Verdict:** A computer-assisted proof for real gravity and ordinary stars, using a recognised open conjecture. No specialist has checked it. It assumes no rotation and fast phase changes.
+
+- **Builds on:** [G07](PAPERS.md#g07)
+- **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
+- **AI used:** Claude
+- **Checks so far:** Two AI referees attacked it, another AI rebuilt part of the computer proof from scratch, and a fourth read the finished paper cold. No fatal errors found.

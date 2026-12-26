@@ -2,7 +2,7 @@
 
 A two-layer star in units where G = c = 1 and the transition pressure sets the scale.
 Below p = 1/5 the density is 1 + p, above it 5 + p. Sound travels at light speed in both layers.
-This example isn't ours: it was posted publicly on 20 December 2026 (see C01). The code is a separate check.
+This example isn't ours. It comes from the key-problems repo (see C01). The code is a separate check.
 
 Stars whose mass rises with central pressure are counted as stable, which is the usual test within a family.
 Needs NumPy and SciPy. Runs in a few seconds.

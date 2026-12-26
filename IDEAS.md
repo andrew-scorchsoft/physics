@@ -1156,17 +1156,17 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 971 | 45 | [T19-56 · Clean graphene should keep the product that dirty graphene breaks](explorations/thousand-directions/territories/T19.md#t19-56) | Core bet | Not started |
 | 972 | 45 | [T11-24 · A pocket-sized game that needs infinitely many dimensions](explorations/thousand-directions/territories/T11.md#t11-24) | Core bet | Not started |
 | 973 | 41 | [T10-61 · No local conservation laws, yet perfect conduction](explorations/thousand-directions/territories/T10.md#t10-61) | Core bet | Not started |
-| 974 | 40 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](explorations/thousand-directions/territories/T02.md#t02-02) | Core bet | Active |
+| 974 | 40 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](explorations/thousand-directions/territories/T02.md#t02-02) | Core bet | Already known |
 | 975 | 40 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](explorations/thousand-directions/territories/T05.md#t05-34) | Core bet | Active |
 | 976 | 40 | [T11-05 · Only linear quantum evolution agrees on every slicing of spacetime](explorations/thousand-directions/territories/T11.md#t11-05) | Core bet | Not started |
-| 977 | 40 | [T02-05 · Does half the supersymmetry still force the open string?](explorations/thousand-directions/territories/T02.md#t02-05) | Quick win | Active |
-| 978 | 40 | [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](explorations/thousand-directions/territories/T05.md#t05-01) | Quick win | Active |
-| 979 | 40 | [T06-07 · Only the trivial theory keeps every charged extremal horizon smooth](explorations/thousand-directions/territories/T06.md#t06-07) | Quick win | Active |
+| 977 | 40 | [T02-05 · Does half the supersymmetry still force the open string?](explorations/thousand-directions/territories/T02.md#t02-05) | Quick win | Done |
+| 978 | 40 | [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](explorations/thousand-directions/territories/T05.md#t05-01) | Quick win | Already known |
+| 979 | 40 | [T06-07 · Only the trivial theory keeps every charged extremal horizon smooth](explorations/thousand-directions/territories/T06.md#t06-07) | Quick win | Done |
 | 980 | 40 | [T02-04 · Is the scalar parity rule behind the new string uniqueness proofs optional?](explorations/thousand-directions/territories/T02.md#t02-04) | Quick win | Not started |
 | 981 | 40 | [T02-16 · A growth law for the masses of higher-spin partners of the graviton](explorations/thousand-directions/territories/T02.md#t02-16) | Quick win | Not started |
 | 982 | 40 | [T02-39 · Do integer cubic forms end the infinite swampland of six-dimensional charges?](explorations/thousand-directions/territories/T02.md#t02-39) | Quick win | Not started |
 | 983 | 40 | [T05-02 · Classical gravity has a hard ceiling on how much two-path entanglement it can make](explorations/thousand-directions/territories/T05.md#t05-02) | Quick win | Not started |
-| 984 | 40 | [T17-28 · Gravity can't be trapped on a wall in a world without gravity](explorations/thousand-directions/territories/T17.md#t17-28) | Quick win | Active |
+| 984 | 40 | [T17-28 · Gravity can't be trapped on a wall in a world without gravity](explorations/thousand-directions/territories/T17.md#t17-28) | Quick win | Already known |
 | 985 | 40 | [T04-29 · Does quantum growth of a causal set have to be classical?](explorations/thousand-directions/territories/T04.md#t04-29) | Core bet | Not started |
 | 986 | 40 | [T12-27 · The Higgs field may break the derivation of gravity from entanglement](explorations/thousand-directions/territories/T12.md#t12-27) | Quick win | Not started |
 | 987 | 40 | [T02-29 · Does the skew-whiffed squashed seven-sphere hide a marginal operator?](explorations/thousand-directions/territories/T02.md#t02-29) | Quick win | Not started |
@@ -1190,7 +1190,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 1005 | 40 | [T15-42 · If every star has zero scalar charge, what can the extra scalar be?](explorations/thousand-directions/territories/T15.md#t15-42) | Quick win | Not started |
 | 1006 | 40 | [T17-26 · Non-local forces alone don't escape the Weinberg-Witten theorem](explorations/thousand-directions/territories/T17.md#t17-26) | Quick win | Not started |
 | 1007 | 40 | [T18-01 · Can any three-point measurement prove something is quantum?](explorations/thousand-directions/territories/T18.md#t18-01) | Building block | Active |
-| 1008 | 40 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](explorations/thousand-directions/territories/T18.md#t18-25) | Building block | Active |
+| 1008 | 40 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](explorations/thousand-directions/territories/T18.md#t18-25) | Building block | Done |
 | 1009 | 40 | [T20-12 · Protecting the axion is a shortest-vector problem from cryptography](explorations/thousand-directions/territories/T20.md#t20-12) | Quick win | Not started |
 | 1010 | 40 | [T02-26 · What finally kills the heterotic AdS7 vacuum on projective three-space?](explorations/thousand-directions/territories/T02.md#t02-26) | Quick win | Not started |
 | 1011 | 40 | [T07-07 · Can one 75 of SU(5) make our vacuum the deepest one?](explorations/thousand-directions/territories/T07.md#t07-07) | Quick win | Not started |

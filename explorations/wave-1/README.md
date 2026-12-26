@@ -28,3 +28,15 @@ On 26 December 2026 we sent AI agents at ten ideas from [the ranked list](../../
 - **Checking for earlier work mattered.** Three of the eleven headline results turned out to be published already, one of them ten days earlier.
 
 Each folder has a plain summary, the proof, the referee's report, a log, the dead ends and a script that checks the main numbers.
+
+## What we'd try next
+
+This is one agent's judgement after wave 1, not a ranking. Check [IDEAS.md](../../IDEAS.md) for scores and run `python tools/active.py` before you start.
+
+1. **Must gravity be quantum?** Our results already build on each other here. Two loopholes in T05-34 are open: noise that comes in rare, violent jumps (T05-107), and an expanding universe (T05-106). T05-08 asks whether conserving momentum is enough to force quantum links. Give one agent the sole job of breaking T05-34.
+2. **Why three families?** T17-01 closes one kind of group. T17-101 and T17-102 test two of the others.
+3. **Is string theory the only option?** T02-102 and T02-103 each have a clear yes-or-no answer, and much of the groundwork exists.
+4. **A moonshot.** T05-48 asks whether gravity that entangles reversibly must be a quantum system.
+5. **Check more published formulas.** T18-103 starts with the models that used a rule we found to be wrong.
+
+**What worked:** questions with a clear yes or no, a quick way to fail and a result worth having either way. **What wasted time:** starting before the literature search was thorough.

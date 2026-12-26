@@ -2,7 +2,7 @@
 
 [[idea]]
 id = "T05-01"
-status = "active"
+status = "known"
 title = "Two flat plates shifted sideways can be entangled by unsmeared classical gravity"
 claim = "In the least noisy classical-gravity model (Diosi-Penrose kernel, no smearing), two disjoint uniform discs facing each other across a gap one tenth of their radius, each superposed sideways by about one radius, become entangled. The published no-entanglement theorem covers only shifts along the line joining the masses."
 why = "Shows that gravity-made entanglement with intact Newtonian force need not prove gravity is quantum. It would correct how the flagship test is read."
@@ -13,6 +13,8 @@ descendant = false
 helps = ["T11", "T18", "T20"]
 scores = [3, 5, 5, 4, 4, 3, 3, 3]
 scorer_notes = ["Opened 2611.38148: theorem covers only collinear shifts, threshold sqrt2, though its corollary reads wider. Thin close discs push G towards 1; claim looks true.", "Reproduced: G=1.373 for the stated discs, below 1.414; thinner discs give 1.25. Contradicts the broad reading of 2611.38148's plane theorem. Sideways smeared point masses already entangle in 2411.02287.", "My form-factor integral gives ratio 1.373, below root 2, so it's true. 2611.38148 proves only collinear shifts though its abstract says any plane separation; 2411.02287 needs small gaps. Real correction, experimentally remote."]
+outcome = "True, but published in December 2026 (Zenodo 25304596, then arXiv 2612.39828 appendix E). We add certified numbers and a proved safe zone for shifts within 72 degrees of the joining line."
+prior_check = "Searched on 26 December 2026 for tilted and transverse shifts, critical angles and Diósi-Penrose plates. We found no earlier example of the 72-degree range."
 
 [[idea]]
 id = "T05-02"
@@ -392,6 +394,8 @@ descendant = false
 helps = ["T17", "T09", "T01"]
 scores = [4, 2, 3, 4, 3, 4, 4, 3]
 scorer_notes = ["Carney-Matsumura 2412.04839 covers only constant kernels and disclaims generality; 2507.06954 has no gravity. Scalar lemma is a checkable integral.", "Relativistic Markovian obstruction is argued by Diosi 2404.07723, and 2512.19346 names vacuum heating. The no-go needs classes of non-white kernels closed off, which is the hard part.", "Lorentz-invariant white noise giving infinite heating is long known in collapse models (2310.14969 review); 2511.10738 does the stochastic Klein-Gordon toy. The all-kernel gravity theorem is new but hard; non-Markovian escape 2507.06954."]
+outcome = "The original claim is false, because a Lorentz-invariant scalar theory gives finite heating and a Newton-like force. A replacement is proved: linear classical-quantum gravity around flat space, with finite noise, Poincaré-invariant decoherence and a causal, translation-invariant response, has no frame dragging or light bending. The main loophole is heavy-tailed noise."
+prior_check = "Searched on 26 December 2026 for covariant hybrid gravity, invariant noise kernels and spin-2 positivity. The key symmetry step is known (Bednorz and Belzig 2203.13187), and 2401.05514 states the local case without proof. We found no earlier proof for kernels with memory."
 
 [[idea]]
 id = "T05-35"

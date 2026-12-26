@@ -105,7 +105,7 @@ def page_directions():
 
 def page_map():
     short = {"ORIGINAL": "2024 experiment", "DS09": "v9 entanglement field", "DS10": "v10 audit", "DS11": "v11 sky tests", "DS12": "v12 quantum model", "G01": "Spheres and gravity", "G02": "Energy of a signal",
-             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos"}
+             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit"}
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity")):
@@ -123,7 +123,7 @@ def page_map():
         cs = [c["id"] for c in claims if r["id"] in c.get("evidence", [])]; ds = [d["id"] for d in dirs if r["id"] in d["from"]]
         if cs or ds: o.append(f'| {ref(r["id"])} {r["claim"]} | {refs(cs) or "None"} | {refs(ds) or "None"} |')
     o += ["\n## The thread running through it\n",
-          "The best results share one method: **if something is stable, that limits what it can look like.** G05 used it on black branes, G06B turned it into an area limit and G07 made it exact. The neutron star work asks whether the same idea limits real stars.\n",
+          "The best results share one method: **if something is stable, that limits what it can look like.** G05 used it on black branes, G06B turned it into an area limit and G07 made it exact. G08 took it to ordinary stars and proved how compact a stable one can be.\n",
           "The other habit is **trying to fool our own tests**. An ordinary fluid passed G03's gravity check, and an ordinary sky copied a quantum-looking signal ([C10](CLAIMS.md#c10)). Both results ruled out a tempting story.\n"]
     return "\n".join(o)
 

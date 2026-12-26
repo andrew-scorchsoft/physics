@@ -15,7 +15,7 @@ scorer_notes = ["Reproduced: D=23 passes low levels, 24 fails at level 4. 2211.0
 
 [[idea]]
 id = "T02-02"
-status = "active"
+status = "known"
 title = "No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?"
 claim = "The four-graviton Virasoro-Shapiro amplitude with 11D maximal supersymmetry has positive residues, but no five- and six-point tree amplitudes with 11D little-group states can factorise onto it. So M-theory's lack of a weak coupling follows from tree consistency alone."
 why = "Would turn 'M-theory has no coupling constant' from folklore into a theorem, and show that multi-particle consistency fixes the dimension of spacetime."
@@ -26,6 +26,8 @@ descendant = false
 helps = ["T01", "T17"]
 scores = [4, 2, 4, 4, 3, 4, 3, 2]
 scorer_notes = ["Sharp lemma on 11D multiplets, high payoff, but five-point factorisation with towers of massive multiplets is heavy and may leave freedom.", "I confirm eleven-dimensional residues stay positive through level 14, so four points cannot kill it. Five-point supermultiplet factorisation in 11D is hard. Closest 2201.11575 and 2502.20372.", "No paper found on 11D factorisation (2212.00151 nearest). Level one fits a 2^16 long multiplet, so the first lemma may pass and the work moves to hard level-two, five-point systems."]
+outcome = "The string's formula can't work in eleven dimensions, but the deciding step was published by Bossard, Howe and Stelle in 2010 (1009.0743). The hope that five particles alone would show it is false."
+prior_check = "Searched on 26 December 2026. 2604.27835 partly anticipates the side result about the string's rate."
 
 [[idea]]
 id = "T02-03"
@@ -56,7 +58,7 @@ scorer_notes = ["2607.14230 says parity can only be imposed on some scalar ampli
 
 [[idea]]
 id = "T02-05"
-status = "active"
+status = "done"
 title = "Does half the supersymmetry still force the open string?"
 claim = "With eight supercharges instead of sixteen, six-point consistency of planar gluon amplitudes no longer fixes the four-point coefficients: at least one free parameter survives at the first order where the sixteen-supercharge theory has none."
 why = "Tells us whether 'string theory is inevitable' is a statement about nature-like theories or only about the most symmetric ones."
@@ -67,6 +69,9 @@ descendant = false
 helps = ["T01", "T07", "T09"]
 scores = [3, 3, 4, 4, 4, 3, 4, 3]
 scorer_notes = ["Elvang et al 2601.11705 is maximal supersymmetry only; reduced case not found. Clear linear algebra, but N=2 superspace six-point setup is laborious."]
+outcome = "No, not with the published condition. With eight supercharges, the rule on one six-scalar amplitude fixes none of the four-gluon numbers. Whether applying the rule to every six-scalar amplitude restores them is open."
+prior_check = "Searched on 26 December 2026 using the web, arXiv and the titles of 35 papers citing 2601.11705. That paper says sixteen supercharges are more restrictive, without a proof for eight. We found no earlier proof."
+no_prediction = "It shows what a mathematical argument for strings needs. It doesn't say which particles exist."
 
 [[idea]]
 id = "T02-06"

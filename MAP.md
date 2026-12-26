@@ -26,6 +26,7 @@ flowchart TD
     G06["G06<br/>Counting instabilities"]
     G06B["G06B<br/>Horizon area"]
     G07["G07<br/>Sound and chaos"]
+    G08["G08<br/>Star limit"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -42,6 +43,7 @@ flowchart TD
   G05 --> G06
   G05 --> G06B
   G05 --> G07
+  G07 --> G08
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -65,9 +67,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R22](RESULTS.md#r22) Charged branes that pass every stability test we ran can have a slower butterfly velocity than Reissner-Nordstrom. | None | [D05](DIRECTIONS.md#d05) |
 | [R23](RESULTS.md#r23) An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed). | [C02](CLAIMS.md#c02) | [D01](DIRECTIONS.md#d01) |
 | [R24](RESULTS.md#r24) The heaviest star made from a given type of matter isn't always the most compact one. | [C01](CLAIMS.md#c01) | [D02](DIRECTIONS.md#d02) |
+| [R25](RESULTS.md#r25) If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works. | [C14](CLAIMS.md#c14) | None |
+| [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14) | None |
+| [R28](RESULTS.md#r28) The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | None | [D11](DIRECTIONS.md#d11) |
 
 ## The thread running through it
 
-The best results share one method: **if something is stable, that limits what it can look like.** G05 used it on black branes, G06B turned it into an area limit and G07 made it exact. The neutron star work asks whether the same idea limits real stars.
+The best results share one method: **if something is stable, that limits what it can look like.** G05 used it on black branes, G06B turned it into an area limit and G07 made it exact. G08 took it to ordinary stars and proved how compact a stable one can be.
 
 The other habit is **trying to fool our own tests**. An ordinary fluid passed G03's gravity check, and an ordinary sky copied a quantum-looking signal ([C10](CLAIMS.md#c10)). Both results ruled out a tempting story.

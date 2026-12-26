@@ -13,6 +13,8 @@ descendant = false
 helps = ["T03", "T05", "T12", "T14", "T16"]
 scores = [3, 4, 4, 4, 3, 4, 4, 4]
 scorer_notes = ["Bednorz-Belzig covers third moments without responses. Adding causal responses looks new, provable in small discrete cases, and sorts many quantum signature proposals.", "Moment part is published: Bednorz et al. 1308.4239 show up to third order is classically reproducible. Adding causal response is new and probably true. Dichotomic tests such as Leggett-Garg fall outside it.", "Closest 1308.4239 already shows third-order correlators generally can't violate classical bounds. Adding causal responses is the new part and looks provable. KMS and state-dependent contextuality need care."]
+outcome = "A classical system can match every one-, two- and three-reading average and small-push response as closely as you like. It can match exactly only if no zero-spread combination of readings has a nonzero third moment."
+prior_check = "Searched on 26 December 2026 for classical models of response functions, double commutators and Lie-Poisson versions. Closest: 1308.4239 has the third-moment result and an exact model for separated observers, but no responses."
 
 [[idea]]
 id = "T18-02"
@@ -289,7 +291,7 @@ scorer_notes = ["Known number, new certificate; excluding surfaces above thresho
 
 [[idea]]
 id = "T18-25"
-status = "active"
+status = "done"
 title = "Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?"
 claim = "Of ten published necessary-and-sufficient vacuum stability criteria for extended Higgs sectors (two and three doublets, triplets, left-right, extra singlets), at least two admit an explicit rational counterexample once mass and cubic terms are included as the paper states."
 why = "Vacuum stability is a gate every unified model must pass. A wrong gate wrongly rules models in or out."
@@ -300,6 +302,9 @@ descendant = false
 helps = ["T07", "T08", "T13", "T17"]
 scores = [2, 4, 4, 5, 3, 3, 3, 4]
 scorer_notes = ["Likely true given softly-broken pitfall already flagged by Ivanov-Vazao (JHEP 2020). Exact counterexamples and reusable checker are valuable."]
+outcome = "True. As printed on arXiv, six of ten stability rules fail on open regions of couplings, each shown by an exact counterexample. A complete corrected rule is proved for the alternative left-right model. The journal versions still need checking."
+prior_check = "Searched on 26 December 2026 using arXiv listings, INSPIRE citation lists and the web. Kannike 2109.01671 and 2211.08445 already had part of the corrected rule, and 2401.15126 had explained the two-singlet slip. Apart from that slip, we found no earlier example of these failures."
+no_prediction = "It finds which Higgs models have no lowest energy. None of the extra Higgs particles has been seen, so there's nothing to compare."
 
 [[idea]]
 id = "T18-26"
