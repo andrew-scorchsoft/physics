@@ -6,7 +6,9 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | --- | --- | --- |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
-| [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas | Done, and open to new ideas |
+| [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |
+| [next-round](next-round) | Why we retired them: 21 of the best checked, none worth a round | Finished |
+| [open-problems](open-problems) | Problems that physicists say are open, in their own words | Being built |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |
 | [quiet-vacuum](quiet-vacuum) | Can non-quantum gravity leave empty space quiet? | Finished. It can; the narrower theorem was already known |

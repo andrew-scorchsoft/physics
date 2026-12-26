@@ -16,7 +16,7 @@ def ago(t):
 
 def marked_active(ref):
     """IDs whose registry entry says status = "active" on this branch."""
-    out = git("grep", "-hE", r'^(id|status) = ', ref, "--", "registry/ideas", "registry/directions.toml", need=False)
+    out = git("grep", "-hE", r'^(id|status) = ', ref, "--", "registry/ideas", "registry/problems", "registry/directions.toml", need=False)
     ids, last = set(), None
     for line in out.splitlines():
         k, v = re.match(r'(id|status) = "?([^"]*)', line).groups()

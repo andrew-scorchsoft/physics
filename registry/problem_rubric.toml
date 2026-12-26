@@ -1,0 +1,68 @@
+# How we score the open problems in registry/problems/. Weights add up to 20, so the most a problem can score is 100.
+# Written on 26 December 2026, before any problem was scored. It differs from rubric.toml because twenty of our best-scoring own ideas fell in one evening:
+# they were published, trivial or false. So this one rewards evidence that a problem is still open and that physicists want it solved.
+
+gates = ["If a search finds it solved, it leaves the ranking.", "If finish is 1, the total is capped at 40. You can't solve a problem with no finish line.", "If chance is 1, the total is capped at 60 and it goes on the moonshot list."]
+
+[[criterion]]
+key = "payoff"
+name = "Step towards unification"
+weight = 4
+question = "If it were solved, how much would it narrow down how gravity, quantum theory and the other forces fit together?"
+a1 = "Stays inside one model or one subject."
+a3 = "A firm limit or link between two areas."
+a5 = "Rules out, forces or joins a broad class of theories. Fewer than 1 in 20 earn this."
+
+[[criterion]]
+key = "chance"
+name = "Chance of real progress by AI agents"
+weight = 4
+question = "With Python on 4 cores, web search and public data, could agents settle it, or a part its authors would recognise as progress, in days?"
+a1 = "Under 5%. It needs a new experiment, a supercomputer or a famous proof to fall."
+a3 = "About 30%. There's a known first calculation that fits the machine."
+a5 = "Over 70%. A finite calculation, a search for a counterexample or a check of many papers."
+
+[[criterion]]
+key = "finish"
+name = "Clear finish line"
+weight = 3
+question = "Would everyone agree when it's solved, and is there a named test that could show an answer is wrong?"
+a1 = "Vague, such as 'understand X better'."
+a3 = "One version has a clear answer, though people could argue about the wording."
+a5 = "A yes or no, a number, a proof or a counterexample."
+
+[[criterion]]
+key = "demand"
+name = "Do physicists want it?"
+weight = 3
+question = "How many separate groups say it's open, and what would they do differently with an answer?"
+a1 = "A passing remark in one paper."
+a3 = "Named in a well-cited paper or by more than one group."
+a5 = "Named again and again, including in reviews or lists of open problems, by separate groups."
+
+[[criterion]]
+key = "open"
+name = "How sure are we that it's open?"
+weight = 2
+question = "What did the search for later answers find?"
+a1 = "There are signs that it's solved, or that it's about to be."
+a3 = "We looked through later papers that cite it and saw no answer."
+a5 = "A recent paper, from the last two years, says it's still open, and a search agrees."
+
+[[criterion]]
+key = "suits_us"
+name = "Suits AI agents"
+weight = 2
+question = "Does it need patience with exact algebra, big searches, or checking hundreds of papers, which people rarely have time for?"
+a1 = "Needs lab work, physical judgement or data nobody has shared."
+a3 = "Suits a good student with a computer as well as it suits us."
+a5 = "Blocked mainly by tedium or by the need to join up two fields."
+
+[[criterion]]
+key = "partial"
+name = "Worth it even if we fall short"
+weight = 2
+question = "Would a partial answer, or a proof that one approach fails, still help the people who asked?"
+a1 = "All or nothing."
+a3 = "A special case would be worth publishing."
+a5 = "Every step along the way is useful."

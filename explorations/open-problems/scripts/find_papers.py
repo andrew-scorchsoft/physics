@@ -1,0 +1,49 @@
+"""Ask INSPIRE's public index for papers that say something is still open. Writes one JSON line per paper.
+
+Usage: python find_papers.py OUT.jsonl"""
+import json, sys, time, urllib.parse, urllib.request
+
+TOPICS = {  # area: words that must appear in the title or abstract
+    "quantum-gravity": ["quantum gravity", "asymptotic safety", "loop quantum gravity", "causal sets", "causal dynamical triangulations", "gravitational path integral"],
+    "strings": ["string theory", "swampland", "supergravity", "string compactifications", "M-theory", "string landscape"],
+    "holography": ["AdS/CFT", "holographic entanglement entropy", "celestial holography", "de Sitter holography", "bulk reconstruction"],
+    "black-holes": ["black hole information", "black hole entropy", "Hawking radiation", "cosmic censorship", "black hole singularities", "Kerr stability"],
+    "gravity-quantum-tests": ["gravitationally induced entanglement", "semiclassical gravity", "graviton detection", "gravitational decoherence", "wave function collapse"],
+    "unification": ["grand unification", "proton decay", "gauge coupling unification", "Pati-Salam", "family symmetry", "gauge-Higgs unification"],
+    "standard-model": ["hierarchy problem", "strong CP problem", "flavor puzzle", "electroweak vacuum stability", "neutrino masses", "Higgs potential"],
+    "amplitudes": ["scattering amplitudes", "S-matrix bootstrap", "positivity bounds", "double copy", "soft theorems"],
+    "field-theory": ["confinement", "mass gap", "conformal bootstrap", "generalized symmetries", "chiral gauge theories lattice", "anomalies", "resurgence"],
+    "dark-matter": ["dark matter", "axion", "primordial black holes", "sterile neutrino", "modified Newtonian dynamics"],
+    "dark-energy": ["dark energy", "cosmological constant problem", "Hubble tension", "modified gravity"],
+    "early-universe": ["inflation", "baryogenesis", "cosmological bootstrap", "primordial gravitational waves", "big bang singularity", "eternal inflation", "leptogenesis"],
+    "gravitational-waves": ["gravitational waves tests of general relativity", "quasinormal modes", "neutron star equation of state", "post-Minkowskian", "black hole mergers"],
+    "quantum-foundations": ["quantum foundations", "Bell nonlocality", "quantum reference frames", "contextuality", "indefinite causal order", "arrow of time"],
+    "quantum-information": ["quantum error correction holography", "entanglement measures", "quantum complexity", "quantum chaos scrambling", "relativistic quantum information"],
+    "mathematical-physics": ["algebraic quantum field theory", "general relativity mathematical", "topological quantum field theory", "von Neumann algebras gravity"],
+    "nuclear-particle-anomalies": ["muon g-2", "neutron lifetime", "proton radius", "exotic hadrons", "neutrino anomalies"],
+}
+PICKS = [  # (extra search terms, order, how many, label)
+    ("de > 2022", "mostcited", 5, "recent"), ("de > 2025", "mostrecent", 4, "latest"), ("tc r and de > 2015", "mostcited", 3, "review"),
+    ('fulltext "open problem" and de > 2020', "mostcited", 3, "says open"), ("de < 2016", "mostcited", 3, "older")]
+
+def ask(q, size, sort):
+    u = "https://inspirehep.net/api/literature?" + urllib.parse.urlencode(dict(q=q, size=size, sort=sort, fields="titles.title,arxiv_eprints.value,citation_count,earliest_date,authors.last_name,document_type,abstracts.value"))
+    for wait in (1, 5, 15):
+        try: return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "python-urllib"}), timeout=60))["hits"]["hits"]
+        except Exception as e: err = e; time.sleep(wait)
+    print("failed:", q, err, file=sys.stderr); return []
+
+if __name__ == "__main__":
+    out, seen = sys.argv[1], {}
+    for area, words in TOPICS.items():
+        for w in words:
+            for extra, sort, n, era in PICKS:
+                for h in (ask(f't "{w}" and {extra}', n, sort) or ask(f'abs "{w}" and {extra} and primarch hep-th or abs "{w}" and {extra} and primarch gr-qc', n, sort)):
+                    m = h["metadata"]
+                    if not m.get("arxiv_eprints"): continue
+                    a = m["arxiv_eprints"][0]["value"]
+                    seen.setdefault(a, dict(arxiv=a, title=m["titles"][0]["title"], year=m.get("earliest_date", "")[:4], cites=m.get("citation_count", 0), first=(m.get("authors") or [{}])[0].get("last_name", ""), area=area, topic=w, era=era))
+                time.sleep(0.35)
+        print(area, len(seen), flush=True)
+    with open(out, "w") as f:
+        for r in seen.values(): f.write(json.dumps(r, ensure_ascii=False) + "\n")

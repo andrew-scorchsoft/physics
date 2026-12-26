@@ -96,7 +96,8 @@ def scorecard():
 
 def pages():
     n = len(IDEAS)
-    o = [NOTE + f"# {n:,} directions, ranked\n",
+    o = [NOTE + f"# {n:,} directions, ranked (retired)\n",
+         "> [!IMPORTANT]\n> **We no longer pick work from this list.** On 26 December 2026 we checked 21 of its best open ideas, and none was worth a full round. [Why we retired it](explorations/next-round/README.md). We now start from [problems that physicists say are open](explorations/open-problems/README.md). This page stays as a record.\n",
          "What should we try next if the goal is to help unify physics? A panel of AI agents, one for each field, debated how to score ideas, proposed 1,100, argued over which to cut and scored the rest.\n",
          f"> [!NOTE]\n> **The scores are AI judgement calls, not measurements.** When three agents scored the same idea, their totals typically differed by 8 points, so small gaps mean nothing. Only 120 ideas had a proper literature search, and no physicist has reviewed the list.\n",
          f"[How the debate went]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [How good were our guesses?]({HOME}/SCORECARD.md) · [Anomalies](ANOMALIES.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score]({HOME}/README.md#add-an-idea-or-challenge-a-score)\n"]

@@ -34,8 +34,10 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 
-**Challenge the priority list**
-- `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
+**Choosing work**
+- Start from a problem that physicists say is open, from `explorations/open-problems/`. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
+- "Still open" there means we looked and found no answer. Check again before you start, and mark it solved if it is.
+- Our own ideas are welcome if they help solve a listed problem, or if you can quote a paper that asks the question.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
 - Found something in data that nothing explains? Log it in `registry/anomalies.toml`, with any ideas that might explain it, even if it later fades. A link proves nothing until the same explanation, with the same numbers, passes on a second, unrelated dataset.

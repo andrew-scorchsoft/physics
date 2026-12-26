@@ -3,12 +3,12 @@ import re, subprocess, sys, tomllib
 from pathlib import Path
 from urllib.parse import unquote
 
-import ideas
+import ideas, problems
 
 ROOT = Path(__file__).resolve().parents[1]; bad = []
 LIMIT = 1_000_000   # bytes. Link to bigger files at their source instead.
 files = [f for f in ROOT.rglob("*") if f.is_file() and ".git" not in f.relative_to(ROOT).parts and "__pycache__" not in f.parts]
-ids = []; bad += ideas.problems()
+ids = []; bad += ideas.problems() + problems.problems()
 for n in ("papers", "results", "claims", "directions"):
     rows = next(iter(tomllib.loads((ROOT / f"registry/{n}.toml").read_text()).values())); ids += [r["id"] for r in rows]
     for r in rows:
