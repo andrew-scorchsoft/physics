@@ -67,6 +67,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R41](#r41) | In the least noisy models of classical gravity without smearing, mirror-symmetric bodies shifted within 72 degrees of the line joining them never become entangled. | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-01) |
 | [R42](#r42) | Watching a quantum clock can't slow it by a fraction e without scrambling it at a rate of at least w√(2e). | ❌ False |  | [notes](explorations/wave-1/t05-101) |
 | [R43](#r43) | A two-level clock slowed by steady watching must scramble at a rate of at least w√(e(2-e)). | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-101) |
+| [R50](#r50) | In 149 galaxies, missing mass follows the strength of the visible matter's pull, not how densely that matter is packed by volume. | 🔢 Numerical | 👥 Found twice | [notes](explorations/one-force) |
+| [R51](#r51) | If refracted gravity uses raw local density, its published galaxy fits change the Sun's pull at Saturn far more than Saturn's orbit allows. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/one-force) |
+| [R52](#r52) | Galaxy rotation rules out every ordinary, additive second force made by visible matter. | ❌ False |  | [notes](explorations/one-force) |
+| [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
+| [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
+| [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
 
 ## Details
 
@@ -482,3 +488,56 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Only for two levels and steady watching. Specialists may already know it, and textbooks on nuclear magnetic resonance weren't checked.
 - **Source:** [notes](explorations/wave-1/t05-101)
+
+<a id="r50"></a>
+### R50 · 🔢 Numerical
+
+**In 149 galaxies, missing mass follows the strength of the visible matter's pull, not how densely that matter is packed by volume.**
+
+- **Why:** Pull leaves a scatter of 0.135 powers of ten, against 0.177 for density. A second agent agreed without seeing our method or answer.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Mostly known already (astro-ph/0403610, 1610.08981). Pull is itself a measure of mass per unit area.
+- **Source:** [notes](explorations/one-force)
+
+<a id="r51"></a>
+### R51 · 🔢 Numerical
+
+**If refracted gravity uses raw local density, its published galaxy fits change the Sun's pull at Saturn far more than Saturn's orbit allows.**
+
+- **Why:** The change runs from about 1 part in 100,000 to nearly four times. The orbit allows about 2 parts in 10 billion.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The authors already said the density must be averaged. Its later relativistic version escapes this argument. The size depends on how much dust there is.
+- **Source:** [notes](explorations/one-force)
+
+<a id="r52"></a>
+### R52 · ❌ False
+
+**Galaxy rotation rules out every ordinary, additive second force made by visible matter.**
+
+- **Why:** It rules out one that treats all visible mass the same, as Aguirre and others already argued. A force with separate strengths for gas and stars survives, and so does one with an added constant pull. A referee found both.
+- **Source:** [notes](explorations/one-force)
+
+<a id="r53"></a>
+### R53 · ❌ False
+
+**Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System.**
+
+- **Why:** We left out Saturn's own mass. A referee's model needs a ball roughly 100 times wider, though nobody has checked that figure.
+- **Source:** [notes](explorations/one-force)
+
+<a id="r54"></a>
+### R54 · 🔢 Numerical
+
+**In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best.**
+
+- **Why:** We rebuilt the experiment's own fit first. Our code, a referee's and a blind agent's give 0.091 to 0.095 mm at a chi-squared rise of 6.17.
+- **Weak point:** Hardly better than the 0.098 mm from 2006 data. Some of the experiment's gaps and centring had to be worked out from a graph, and the formula is one guess at the shape.
+- **Source:** [notes](explorations/fat-graviton)
+
+<a id="r55"></a>
+### R55 · ❌ False
+
+**The 2020 data limit the fat graviton to 0.033 mm.**
+
+- **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
+- **Source:** [notes](explorations/fat-graviton)
