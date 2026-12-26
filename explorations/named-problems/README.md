@@ -36,7 +36,9 @@ So we picked by four tests, before any scoring:
 | [Q0232](q0232/SCREEN.md) | Dropped | The source paper already proves the careful version. The general version looks false, though nobody has refereed our counterexamples |
 | [Q0097](q0097/SCREEN.md) | Dropped, FALSE | A flat strip in four dimensions breaks the rule, using published formulas. Only one agent has checked the argument |
 | [Q0389](q0389/SCREEN.md) | Dropped as worded | The answer looks like no: single points on the edge can't make two particles flying apart. Most of this was published in autumn 2026. A small question is left over |
-| Q0031, Q0059, Q0214, Q0282 | Being searched | |
+| [Q0282](q0282/SCREEN.md) | Dropped | It follows in a paragraph from the source paper's own conjecture, and it would tell us little |
+| [Q0214](q0214/SCREEN.md) | **Active** | Nobody seems to have tried the two obvious routes: a non-cyclic orbifold that could give an odd number, and a hidden anomaly that could forbid one |
+| Q0031, Q0059 | Being searched | |
 
 ## How we work
 
