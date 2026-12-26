@@ -16,7 +16,7 @@
 
 ## What was already known
 
-The reason behind the first two results isn't ours. [Bombelli, Henson and Sorkin](https://arxiv.org/abs/gr-qc/0605006) and [Hossenfelder](https://arxiv.org/abs/1504.06070) ruled out exact symmetry. [Boguñá and Krioukov](https://arxiv.org/abs/2610.03247) explained in October 2026 why one space dimension is different. The full list is in [PRIOR-WORK.md](PRIOR-WORK.md).
+The reason behind the first two results isn't ours. [Bombelli, Henson and Sorkin](https://arxiv.org/abs/gr-qc/0605006) and [Hossenfelder](https://arxiv.org/abs/1504.06070) ruled out exact symmetry. [Doplicher, Fredenhagen and Roberts](https://arxiv.org/abs/hep-th/0303037), section 5, had already met the root cause: the Lorentz group "is not amenable", so there's no obvious even-handed average over it. [Boguñá and Krioukov](https://arxiv.org/abs/2610.03247) explained in October 2026 why one space dimension is different. The full list is in [PRIOR-WORK.md](PRIOR-WORK.md).
 
 ## What it means for Wolfram's models
 
