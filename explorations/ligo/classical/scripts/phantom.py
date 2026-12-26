@@ -36,6 +36,25 @@ def algebra():
     return less, tr, thr, ok
 
 
+def conserved():
+    """The same sum for the conserved kernel of 2605.05375, (P2 + P0s/(1-3 beta/alpha))/alpha,
+    for a wave of frequency w and wavenumber k. With theta_ij = diag(A,1,1), A = w^2/(w^2-k^2).
+    Returns the spin-2 and spin-0 sums as functions of A, the threshold at A = 1 (uniform noise,
+    or the part that is white in time at any k), and the noise power in the vector part."""
+    A, a, b = sp.symbols("A alpha beta"); q = sp.Rational
+    th = sp.diag(A, 1, 1); R = range(3)
+    s = lambda K: sp.expand(sum((q(1, 2)*((i==k)*(j==l) + (i==l)*(j==k) - (i==j)*(k==l)))*K(i,j,k,l)
+                                for i in R for j in R for k in R for l in R))
+    P0 = lambda i, j, k, l: th[i,j]*th[k,l]/3
+    P2 = lambda i, j, k, l: (th[i,k]*th[j,l] + th[i,l]*th[j,k])/2 - P0(i,j,k,l)
+    s2, s0 = s(P2), s(P0)
+    thr = sp.solve(sp.together(s2.subs(A, 1)/a + s0.subs(A, 1)/(a - 3*b)), b)[0]/a
+    vector = 2*P2(0, 1, 0, 1)                    # unit tensor (e1 e2 + e2 e1)/sqrt 2
+    # the two transverse-traceless waves: e = (e22 - e33)/sqrt 2 and (e23 + e32)/sqrt 2
+    tt = (P2(1,1,1,1) + P2(2,2,2,2) - 2*P2(1,1,2,2))/2, 2*P2(1,2,1,2)
+    return s2, s0, thr, sp.simplify(vector), [sp.simplify(t) for t in tt]
+
+
 def simulate(kind, n=200000, sig=0.02, seed=0, T=1.0, dt=2e-3, noise=True):
     """Expansion rates H1..H3, dust rho. -(Hj' + Hk' + Hj^2 + Hk^2 + Hj Hk) = xi_i."""
     rng = np.random.default_rng(seed)
@@ -65,5 +84,6 @@ def simulate(kind, n=200000, sig=0.02, seed=0, T=1.0, dt=2e-3, noise=True):
 
 if __name__ == "__main__":
     print("traceless, trace, threshold beta/alpha, inverse ok:", algebra())
+    print("conserved kernel: spin 2, spin 0, threshold, vector power, wave power:", conserved())
     print("no noise      ", simulate("trace", n=200, noise=False))
     for k in ("traceless", "trace"): print(k, simulate(k))

@@ -9,7 +9,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 QA, QB = 1.28, 3.58              # 95% (delta chi^2 = 3.84) from fit.py, closures A and B
 BETA = 369.82e3 / C              # Sun's speed through the microwave background / c
 D_PACK = 2.7e-7                  # m, spread of the molecule used for the quoted floor
-FLOOR_T = D_FLOOR_QUOTED * 2/3   # alpha - beta >= (2/3) alpha when beta < alpha/3
+FLOOR_2011 = D_FLOOR_QUOTED * 2/3   # published 2011-molecule floor; alpha - beta >= (2/3) alpha
+FLOOR_T = 2.18e-68               # 2025 sodium clusters, weakest reading (interference.py, spread^3)
+D_NA = 133e-9                    # m, spread of the sodium clusters in that reading
 
 
 def ligo(om25):
@@ -28,7 +30,7 @@ def quoted_floor(M, N=430, tau=0.1, d=D_PACK):
     return 2*GN**2*N**(2/3)*M**2*tau/(C**3*d**3)
 
 
-def one_variable_kernels(D=FLOOR_T, k=1/D_PACK, mu=0.1):
+def one_variable_kernels(D=FLOOR_T, k=1/D_NA, mu=0.1):
     """Energy today, over the critical density input per Hubble time (q), if the noise is
     D f with f decreasing and still equal to one at the scale the molecule tests.
     f(k): on-shell waves up to wavenumber k. f(w) in the cosmic frame: the lab moves at
@@ -71,16 +73,16 @@ def figure():
     ax.axhline(1e-3, color=mute, lw=1, ls=":")
     kw = dict(color=ink, fontsize=9)
     ax.text(1.3e-73, 1.4e-3, "1 mm", **kw)
-    ax.text(FLOOR_T*.8, 3e5, "Molecule interference:\ntoo little noise", ha="right", va="center", rotation=90, **kw)
+    ax.text(FLOOR_T*.8, 3e5, "Sodium clusters, weakest\nreading: too little noise", ha="right", va="center", rotation=90, **kw)
     ax.text(Du*1.25, 3e5, "LIGO: too much noise", va="center", rotation=90, **kw)
     ax.text(3e-69, 8e-2, "Waves would outweigh the universe's\nenergy budget today", ha="center", **kw)
-    ax.text(3e-69, 2e5, "Left standing, but only if the cut-off\nspares slow fields (see README)", ha="center", **kw)
-    ax.annotate("waves add to energy", (2e-68, ell_min(2e-68, QA)), (2e-71, 3e3), arrowprops=dict(arrowstyle="-", color=mute, lw=.8), **kw)
+    ax.annotate("Left in the weakest\nreading only", (6e-68, 1e5), (3e-71, 1e5), arrowprops=dict(arrowstyle="-", color=mute, lw=.8), **kw)
+    ax.annotate("waves add to energy", (2e-68, ell_min(2e-68, QA)), (3e-72, 3e3), arrowprops=dict(arrowstyle="-", color=mute, lw=.8), **kw)
     ax.annotate("waves add only pressure", (2e-70, ell_min(2e-70, QB)), (2e-70, 3), arrowprops=dict(arrowstyle="-", color=mute, lw=.8), **kw)
     ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xlim(1e-73, 10**-65.5); ax.set_ylim(lo, hi)
     ax.set_xlabel("Noise strength in gravitational waves (1/alpha, no units)", color=ink)
     ax.set_ylabel("Cut-off length (metres)", color=ink)
-    ax.set_title("What's left for local, noisy classical gravity", loc="left", color=ink, fontsize=12)
+    ax.set_title("The most generous reading: what's left", loc="left", color=ink, fontsize=12)
     for k in ("top", "right"): ax.spines[k].set_visible(False)
     ax.tick_params(colors=mute, labelsize=8); fig.tight_layout(); fig.savefig(os.path.join(HERE, "../region.png")); plt.close(fig)
 

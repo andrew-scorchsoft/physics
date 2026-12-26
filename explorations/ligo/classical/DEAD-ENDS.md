@@ -8,3 +8,9 @@
 - **Fitting with Nelder-Mead.** It stuck in a narrow valley and gave a jagged chi-squared. Least squares on the residuals fixed it.
 - **The standard formula for the microwave background's angular scale.** It's off by about 0.1%, which is four error bars. Without rescaling it, the plain model's fit looks different by about 1.7 in chi-squared. The limits on energy moved by less than 10%.
 - **Expecting a tight limit from today's expansion.** The fit allows a quarter to three quarters of the total. Late energy mimics dark energy.
+- **The 30 to 42 m cut-off from 2011 molecules.** FALSE as a headline. It rested on old data, a coherence time that looks too long, and the spread-cubed volume.
+- **"No LIGO test worth running, because the window is 10,000 wide."** FALSE. That used the same 2011 floor.
+- **Smoothing the cluster's mass over its whole size to save the theory.** It still misses by a factor of 800.
+- **Negative dust "unless beta is above 3/13 of alpha".** FALSE above 1/4, where the local noise has a negative variance.
+- **Extending the negative-dust sum to every wavelength with ordinary noise.** Blocked. The conserved kernel isn't white in time at finite wavelength, and its vector part has negative power at low frequency.
+- **Estimating the vertical size of the sodium wave packet from the beam slits.** Dropped. It gives something far smaller than the cluster, which only makes the contradiction worse, and it isn't needed.

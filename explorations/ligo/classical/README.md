@@ -1,109 +1,152 @@
 # If gravity is classical and noisy, what is left standing?
 
-**Question (T05-16).** Oppenheim's "postquantum" theory keeps gravity classical and adds random noise to it. The noise makes gravitational waves everywhere, all the time. Does that energy break the limits from the early universe?
+**Question (T05-16).** Oppenheim's "postquantum" theory keeps gravity classical and adds random noise to it. The noise makes gravitational waves, and it blurs quantum interference. Do the data leave room for it?
 
 ## The short answer
 
-**The early universe barely matters. Today's universe does.**
+**Two experiments squeeze the theory from opposite sides, and on the plain reading of its equations they've already crossed.**
 
-- **The claim we set out to test is half wrong.** At nucleosynthesis, when the first elements formed, the noise had made next to nothing: about 10^-31 of one extra kind of neutrino. Noise keeps adding energy, so the strongest limit comes from the latest time.
-- **The waves would swamp the universe today** unless the noise stops making waves shorter than about 200 metres. In the theory's own terms, the cut-off length must be above about 30 to 40 m, even at the weakest noise that experiments allow. The theory's authors had already estimated about 100 m without cosmic expansion, and said the expansion still needed doing. We did it, and it agrees within a factor of about three.
-- **A simple cut-off can't do that job.** Molecule experiments need the noise to be there at scales a hundred million times shorter. A cut-off that depends only on wavelength, only on frequency, or only on the relativistic combination of the two fails. This is the part we didn't find elsewhere.
-- **What survives** is a theory whose noise is present in slow fields but switched off in fast waves, or present only near matter, or whose wave energy somehow doesn't gravitate. Each breaks something the theory was built to have.
+- LIGO, Virgo and KAGRA see no hiss of gravitational waves, so the noise must be **weak**.
+- In 2025 a Vienna team made [clusters of about 7,500 sodium atoms interfere with themselves](https://arxiv.org/abs/2507.21211). If the noise is weak, the theory says those fringes should have been washed out. So the noise must be **strong**.
 
-It's a useful note, not yet a paper. With a 1 mm cut-off the microwave background would rule the theory out, as T05-16 said, but today's limit is far stronger. **No specialist or independent agent has checked it.**
+Whether both can hold depends on one question: where does a cluster's mass sit?
 
-![Noise strength against cut-off length. Only noise between 7e-72 and 2e-67, with a cut-off above 30 to 1,400 metres, is left.](region.png)
+| Where the mass sits | Is there room left? |
+| --- | --- |
+| In its atomic nuclei, as the equations say | **No.** It misses by 10^17. |
+| Spread evenly through the cluster | **No.** It misses by a factor of 800. |
+| Spread over the cluster's quantum wave, as wide in every direction as the grating period | **Barely.** A factor of 4 to 10 is left. |
+
+The third row is the authors' newest rule, and it's what keeps their published window open. We don't think it follows from their own equations (claim 7).
+
+**The idea of the contradiction isn't ours.** [2603.29230](https://arxiv.org/abs/2603.29230) said this year that when interference and LIGO limits "are naively combined", the original model "is observationally excluded". What we add is the calculation for the real experiment, for each choice of where the mass sits.
+
+**This applies to the theory with noise that is local and equally strong at every scale.** It doesn't rule out classical gravity in general. An AI referee checked the first version. **Nobody independent has checked claims 6 to 9, and no specialist has read any of it.**
+
+![Least noise required by the sodium clusters under seven readings, against LIGO's limit. Only the two spread-cubed readings fall in the range LIGO allows.](window.png)
 
 ## The numbers
 
-D is the noise strength in the waves, 1/alpha in [2605.05375](https://arxiv.org/abs/2605.05375). The cut-off length l means waves with wavenumber above 1/l aren't made, so the shortest wavelength is 2 pi l.
+D is the noise strength in the waves, 1/alpha in [2605.05375](https://arxiv.org/abs/2605.05375). LIGO's limits come from [data to April 2025](https://arxiv.org/abs/2608.23477), for a spectrum rising as frequency cubed: D below 2.3 x 10^-67 with a uniform prior, or 7.9 x 10^-68 with a log-uniform one.
 
-| Limit | What it says | Depends on the cut-off? |
-| --- | --- | --- |
-| Molecule interference | D above 7 x 10^-72 | No, but it's a rough estimate |
-| LIGO, Virgo and KAGRA to April 2025 | D below 2.3 x 10^-67, or 8 x 10^-68 with the other prior | Only that l is below about 2,000 km |
-| Expansion today | l above 30 to 42 m at the weakest D, and 970 to 1,370 m at LIGO's limit | Yes, as D^(1/3) |
-| Microwave background | l above about 6 mm at the weakest D | Yes |
-| Nucleosynthesis | Nothing useful | Yes |
+| Reading | Clusters need D above | Room left, uniform prior | Room left, log-uniform prior |
+| --- | --- | --- | --- |
+| Point nuclei | 3 x 10^-50 | None, short by 10^17 | None |
+| Nuclei blurred by their own vibration | 4 x 10^-62 | None, short by 2 x 10^5 | None |
+| Smooth ball, 8 nm across | 1.9 x 10^-64 | None, short by 820 | None, short by 2,400 |
+| 2402.17844's formula: nucleus x spread x spread | 1.4 x 10^-59 | None, short by 6 x 10^7 | None |
+| 2203.01982's volume: size x size x spread | 6 x 10^-66 | None, short by 27 | None, short by 77 |
+| 2511.10738's formula as printed: spread cubed | 1.1 x 10^-67 | A factor of 2.1 | None, short by 1.3 |
+| Same volume, with the action's own factors | 2.2 x 10^-68 | A factor of 10 | A factor of 3.6 |
 
-How much energy a 1 mm cut-off makes at D = 10^-71:
-
-| When | Extra radiation, in units of one neutrino species | Limit |
-| --- | --- | --- |
-| 200 seconds | 1.2 x 10^-31 | about 0.2 |
-| Recombination | 64 | about 0.2 |
-| Today | 3 x 10^13 times the critical density | about 1 |
-
-The limit of 0.2 comes from [Yeh and others, 2207.13133](https://arxiv.org/abs/2207.13133): fewer than 3.180 species at 2 sigma. It assumes radiation made before nucleosynthesis or recombination, so at recombination, where the noise energy is recent, treat it as a guide.
+The first three rows follow the action. The other four are rules the authors have published at different times, each put through the 2025 experiment.
 
 ## Exact claims
 
-**1. FALSE: nucleosynthesis limits this theory.** For steady noise with a fixed physical cut-off, the ratio of wave energy to ordinary radiation grows as time cubed in the radiation era. With l = 1 mm it misses the limit by 30 powers of ten at the weakest allowed coupling. A cut-off fixed in comoving length still misses by four.
+**1. FALSE: nucleosynthesis limits this theory.** With a 1 mm cut-off at D = 10^-71, the noise makes about 10^-31 of one extra neutrino species by 200 seconds, against a limit near 0.2. It makes 64 by recombination and 3 x 10^13 times the critical density today. That is the energy in the waves. Under the rule in claim 5 the noise also leaves negative dust, and the net effect on expansion is negative.
 
-**2. NUMERICAL: the expanding-universe sum.** The energy density obeys d(rho)/dt + 4 H rho = Q, with Q = D / (48 pi^3 G l^3) in units where c = 1. Exact second moments, a Monte Carlo and a closed form agree. So does LIGO's limit: the constant-friction formula in 2605.05375 is right to 5%.
+**2. NUMERICAL: the expanding-universe sum.** The energy density obeys d(rho)/dt + 4 H rho = Q, with Q = D / (48 pi^3 G l^3) in units where c = 1. Here l is the cut-off: waves with wavenumber above 1/l aren't made. Three methods agree.
 
-**3. NUMERICAL: the cut-off must be longer than about 30 to 40 m.** From [DESI's 2025 galaxy distances and the compressed microwave background](https://arxiv.org/abs/2503.14738), at 95%. This assumes that the waves gravitate. Because the noise breaks energy conservation, there are two ways they could:
-- The waves add to the energy: up to 28% of today's total could be hiding, and l is above 42 m.
-- Only their pressure counts, as in the scheme of [2407.13820](https://arxiv.org/abs/2407.13820): up to 76%, and l is above 30 m.
+**3. The cut-off length.**
+- **FALSE as first written:** "the cut-off must be longer than about 30 to 40 m". That used 2011 molecules with a quoted coherence time of 0.1 s. With their flight time it would be 11 to 17 m.
+- **NUMERICAL, in the weakest reading only:** if the waves gravitate, the cut-off must be longer than about 450 to 630 m, rising to 970 to 1,370 m at LIGO's limit. The lower figure is for waves that count only through their pressure. In the other readings there's no allowed noise at all, so no cut-off helps.
 
-The limits are that loose because energy made late looks like dark energy. They hardly matter for l, which goes as the cube root.
+**4. No one-variable cut-off works.** Take the theory's local noise, multiply all of it by the same falling function of one variable, and leave the response to matter unchanged.
+- *Of p^2, the combination every observer agrees on.* **KNOWN:** [Pearle (1999)](https://arxiv.org/abs/quant-ph/9902046), section IV, for collapse models. Applied here to gravitational waves. Every wave has p^2 = 0, so the energy made is zero or infinite. Ruling out "zero" needs a further step about decoherence, which we argue but haven't proved.
+- *Of wavelength.* **NUMERICAL.** Waves short enough for the interference data carry about 10^28 times too much energy.
+- *Of frequency, in the frame of the microwave background.* **NUMERICAL.** We move through that frame, so a still pattern in the lab has a frequency there. The excess is at least 10^16. Boosting noise from that frame to the lab was discussed for collapse models in [1807.11450](https://arxiv.org/abs/1807.11450) and, with a different speed, [1605.01891](https://arxiv.org/abs/1605.01891).
 
-**4. No one-variable cut-off works.** Take the theory's local noise and multiply it by a falling function of one variable.
-- *Of p^2, the combination every observer agrees on.* **PROVED**, at lowest order in flat space. Every gravitational wave has p^2 = 0, whatever its frequency. So all of them get the same noise, and the energy rate is zero or infinite.
-- *Of wavelength.* **NUMERICAL.** The molecule data need noise at about 0.3 micrometres. Waves that short would carry about 10^24 times more energy than is allowed.
-- *Of frequency, in the frame of the microwave background.* **NUMERICAL.** We move through that frame at 370 km/s, so a still pattern in the lab has a frequency there. The molecule data then need noise up to waves that carry about 10^12 times too much energy. Put another way, a 30 m cut-off would change slow gravity below about 4 cm, where [Newton's law has been tested down to 52 micrometres](https://arxiv.org/abs/2002.11761).
+**5. Shape noise leaves negative dust.** [2407.13820](https://arxiv.org/abs/2407.13820) found that noise in the overall scale of space leaves something like dark matter, positive on average. Noise in its shape does the opposite.
+- **PROVED, for noise added to the momentum equation:** each traceless part shifts the average constraint by -2 times a trace part of the same size.
+- **PROVED, at every wavelength, for the gravitational-wave part alone:** the shift is negative, with the same size at each wavelength.
+- **PROVED, for uniform noise only:** with the conserved noise of 2605.05375, the sum is negative for every coupling with beta at or below alpha/4, the theory's own condition for full positivity. It changes sign at 3 alpha/10.
+- With the unconserved local noise it's positive only for 3/13 < beta/alpha < 1/4. Our first wording, "negative unless beta is above 3/13 of alpha", was **FALSE** above 1/4.
+- **Not settled** for the rest of the noise at finite wavelength. There the conserved noise isn't white in time, and its vector part has negative power at low frequency. Ordinary random noise can't do that.
 
-**5. PROVED, for noise added to the momentum equation: tensor noise leaves negative phantom dust.** [2407.13820](https://arxiv.org/abs/2407.13820) found that noise leaves behind something that acts like dark matter, positive on average. Their noise pushes only the overall scale of space. Noise in the shape of space, which is what makes tensor waves, pushes the other way. Adding up all the local parts, the average is negative unless the scale noise is more than ten times the shape noise. For the coupling family in 2605.05375 that means beta above 3/13 of alpha.
+**6. NUMERICAL; KNOWN in outline: with mass in nuclei, the local theory is already contradicted.** The gap is about 10^17. See the table of earlier work below.
+
+**7. PROVED, for a slow rigid body: the wave-packet volume can't come from the action.** The proof is in the next section.
+
+**8. NUMERICAL: smoothing the mass over the whole cluster doesn't help.** The contradiction is still a factor of 820, or 2,400 with the other prior.
+
+**9. NUMERICAL: how much blur would save it.** Suppose gravity itself only feels mass blurred over some distance.
+- The clusters need a blur above about 15 nm.
+- The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise stays white up to X-ray frequencies.
+- [Force tests](https://arxiv.org/abs/2002.11761) allow up to about 39 micrometres for one simple shape of blur.
+
+So a window from about 1 to 39 micrometres stays open. This is no longer the local theory, and claim 4 still applies to it.
 
 ## Why
 
-**Claim 4, first part.** Per unit volume, Q is proportional to the integral over all wavevectors k of the noise at frequency k. If the noise depends only on p^2 = k^2 - w^2, it's the same number f(0) for every k. The integral of a constant over all k diverges unless f(0) = 0. Letting the coupling run with p^2 changes f, not this. If f(0) = 0, the waves LIGO detects have no noise, and the trade-off then demands infinite decoherence for anything that emits them. Our [T05-34 result](../../wave-1/t05-34/README.md) also rules out exact relativity with finite noise and decoherence.
+**The calculation.** In the action of 2605.05375, mass enters the decoherence as (alpha - beta) times the squared difference between the mass densities of two paths. In this interferometer the paths start together, drift 107 nm apart and meet again, over 12 ms. Adding up the squared difference along the way gives the loss of fringe contrast.
 
-**Claim 4, the rest.** The trade-off says decoherence is at least (8 pi G)^2 / D at each frequency and wavenumber where gravity responds as Einstein says. So molecule interference sets the least noise at the scale of the molecule's spread. If the noise has a falling factor f, then f there can't be small, so it isn't small at any longer wavelength (or lower frequency) either, and those waves are made in full.
+The experimenters published how much extra loss their data allow, at 95%. It's a factor of exp(-0.34). Integrating out the gravitational field only adds more loss, so we left that out.
 
-**From mass noise to wave noise.** The molecule data limit alpha - beta, not alpha. The theory needs alpha above 3 beta, so alpha is at most 1.5 times alpha - beta. That gives the floor on D of 2/3 of the quoted 10^-71. Section "Summary of bounds" of 2605.05375 says "the tensor channel has at present only an upper bound on its diffusion". That's right for the two channels taken separately. Within the two-constant family it uses, the scalar floor carries over.
+LIGO limits alpha rather than alpha - beta. The theory needs alpha above 3 beta, which ties the two together within a factor of 1.5.
 
-**Claim 5.** The energy constraint contains the momentum squared, contracted with (16 pi G / sqrt h) times [pi_ij pi^ij - (1/2) pi^2]. Ito's lemma says white noise in pi shifts its mean by the noise covariance contracted with the same form. Each of the five traceless parts gives +1 and the trace gives 1 - 3/2 = -1/2. A positive shift means that 3 H^2 / (8 pi G) is less than the matter plus wave energy, which looks like negative dust. The family's noise has size 1/alpha in each traceless part and (alpha - beta) / (alpha (alpha - 4 beta)) in the trace, so the sum changes sign at beta = 3 alpha / 13. A simulation of an unevenly expanding universe gives both signs and the 4 to 1 ratio expected for two shape parts against one scale part.
+**Two methods.** We also sent simulated waves through three gratings and a random potential. The fringe falls as the formula says, for a smooth ball. The spread-cubed rule predicts almost no change there, and it's off by a wide margin.
 
-## What keeps the theory alive
+**Proof of claim 7.** The authors describe the map as a "Schur multiplier": it multiplies each matrix element of the quantum state by a number. For a rigid body that number depends only on the separation of the two positions. It's the same for every state, wide or narrow. The wave-packet rule gives a different number for a wide packet than for a narrow one, for the same two positions. A map that does that isn't linear, so it isn't this one.
 
-Drop any one of these and the squeeze goes away:
+The rule comes from replacing the mass density by its average in each branch before squaring it. The average of a square isn't the square of an average, and for a small body in a wide packet the difference is huge.
 
-1. **Slow fields and waves of the same wavelength have similar noise.** To escape, the noise must fall by about 10^24 between a slow field and a light-speed wave at 0.3 micrometres. That needs a preferred frame. Anything that emits waves above about 1.6 MHz would also have to decohere far faster, or not emit. We know of no data against that.
-2. **Noise in the waves is tied to noise in Newton's potential.** It is in the covariant two-constant family. A theory with a preferred frame could set them apart.
-3. **The noise is the same everywhere.** If it exists only inside dense matter, very little of space makes waves.
-4. **The waves gravitate**, in either of the two ways above.
-5. **The linear theory holds.** 2605.05375 calls its own bounds "preliminary" for this reason. Our numbers inherit that.
+**Proof of claim 5.** The energy constraint contains (16 pi G / sqrt h) times [pi_ij pi^ij - (1/2) pi^2]. Ito's lemma says white noise in the momentum pi shifts its mean by the noise covariance contracted with the same form, at each point. A covariance that's the same everywhere is a sum over wavevectors, so each wavevector adds its own share.
+- Each traceless part gives +1. The trace gives 1 - 3/2 = -1/2. A positive shift means that 3 H^2 / (8 pi G) is less than the matter plus wave energy, which looks like negative dust.
+- The two gravitational-wave parts are traceless and have noise 1/alpha at every frequency and wavevector. That gives 2/alpha for every wavevector.
+- For uniform noise, the conserved kernel has 1/alpha in all five traceless parts and 1/(alpha - 3 beta) in the trace. So the sum is 5/alpha - 1/[2(alpha - 3 beta)], which is positive when beta is below 3 alpha/10.
+- At finite wavelength the vector part is multiplied by w^2/(w^2 - k^2), which is negative for w below k. The argument stops there.
 
-## Is there a new test for LIGO?
+This assumes the noise strength doesn't depend on the expansion rate. The referee found the 3/10. A simulation of an unevenly expanding universe confirms both signs.
 
-**Not one worth running now.**
-- Exact relativity leaves only the breathing kind of wave (T05-34). LIGO already sees tensor waves, and its team already publishes a limit on a breathing background, 7.5 x 10^-9 in [2608.23477](https://arxiv.org/abs/2608.23477).
-- The test that needs no cut-off is the plain one: flat noise shared between sites. Closing the window means reaching about 2 x 10^-14 at 25 Hz for that spectrum. That's more than 10,000 times better than today, and the background from merging black holes and neutron stars, predicted at 6 x 10^-10, would have to be removed first.
+## What the authors say about the volume
+
+We've tried to be fair here. The authors have been open that this step is uncertain.
+
+- **[2203.01982](https://arxiv.org/abs/2203.01982) (2022)** takes size x size x spread, because "we could imagine measuring the y,z directions without effecting the coherence". It also says of the dependence on the packet: "one imagines that using a filter to create narrower wave-packets in an interference experiment is unlikely to change the decoherence rate." We agree with both.
+- **[2402.17844](https://arxiv.org/abs/2402.17844) (2024)** defines the volume as "the probability density over which the mass of the particle is distributed", and uses the size of a nucleus in one direction.
+- **[2511.10738](https://arxiv.org/abs/2511.10738) (2025)** moves to spread cubed. It calls the earlier choice an "unrealistic assumption", because longitudinal localisation would affect the pattern.
+
+On that last point, the 2025 experiment gives a longitudinal coherence length of 160 to 350 femtometres. That is far shorter than the cluster, and the fringes were there. So the earlier choice looks realistic for this experiment.
+
+The authors' [status update of 1 October 2026](https://superposer.substack.com/p/postquantum-gravity-a-status-update) says about five orders of magnitude remain open. That uses the 2011 molecules and spread cubed.
+
+## What would keep the theory alive
+
+1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. 2402.17844 suggests that the diffusion may grow at short distances. If it runs at the one-loop size known from [quadratic gravity](https://arxiv.org/abs/1403.4226), D changes by about one part in 10^66 between the two, which is nothing. It would need some stronger effect. **This is the weakest point of our argument.**
+2. **Gravity blurs mass over 1 to 39 micrometres.** See claim 9.
+3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, the comparison fails.
+4. **The noise hasn't been on for the whole history of the universe.** LIGO's limit weakens in proportion.
+5. **The linear theory doesn't hold.** 2605.05375 calls its own bounds "preliminary" for this reason.
+
+## What would close the last window?
+
+This matters only for the weakest reading, spread cubed.
+
+- **LIGO.** The limit at 25 Hz has to fall from 7.5 x 10^-10 to about 7 x 10^-11. Merging black holes and neutron stars are predicted to make 6 x 10^-10 there, so they'd have to be separated out by their different spectrum. The next run alone looks unlikely to do it.
+- **Heavier clusters.** 2507.21211 says that slowing clusters to about 25 m/s would let its machine test masses above a million atomic units. Fringes from such a run, with the same relative loss, would need D above 5 x 10^-66. That is 20 times above LIGO's limit, and it would close every reading in the table. This is the better bet.
 
 ## Known already, and what we add
 
 | Paper opened | What it has | What we add |
 | --- | --- | --- |
-| [2605.05375v2](https://arxiv.org/abs/2605.05375), section "Waves in FLRW" | The wave spectrum, the LIGO limit, and that a uniform spectrum "requires the UV cutoff to satisfy l > 10^2 m", which "would rule out the theory" if the couplings don't change with scale. Says "a definitive assessment requires a full treatment on an expanding background". | The expanding background, a data fit, and which cut-offs can't work. |
-| [2511.10738v1](https://arxiv.org/abs/2511.10738), section "Energy density in gravitational waves" | The same estimate from a simpler model. Calls it "an extreme lower bound" that rests on simplified assumptions which are "unlikely to hold" in a full theory. | As above. |
-| [2203.01982](https://arxiv.org/abs/2203.01982) | In 2022, that wave energy "would appear to rule out" point-like noise. Adds that cosmology "requires some degree of modesty". | As above. |
-| [2611.38148v1](https://arxiv.org/abs/2611.38148) | Smearing gravity to lower its noise is limited by short-range force tests. Newtonian only. | Combined with wave energy, smearing can't rescue the local theory. |
-| [2402.17844v3](https://arxiv.org/abs/2402.17844) | The couplings may run so that "the diffusion becomes larger at shorter distances", though "further work is needed". (2605.05375 says running "may further suppress" the energy instead.) | If the first is right, running makes the problem worse, not better. |
-| [2407.13820v2](https://arxiv.org/abs/2407.13820) | Positive phantom dust from scale noise in a uniform universe. | The opposite sign for shape noise. They don't discuss that case. |
-| [2311.08638v2](https://arxiv.org/abs/2311.08638) | Late radiation from dark energy can reach 3% of the total. | A different source history, so the limits aren't comparable directly. |
+| [2603.29230v2](https://arxiv.org/abs/2603.29230), "Experimental constraints" | The model is "observationally excluded" if the two limits are "naively combined". It uses the 2024 molecule limit and LIGO's instantaneous sensitivity. | The 2025 clusters, LIGO's background search, and what each volume gives. |
+| [2203.01982](https://arxiv.org/abs/2203.01982) and [2307.02557](https://arxiv.org/abs/2307.02557) | The ultra-local, non-relativistic version is "already ruled out", from table-top noise and interference. | The relativistic family, where 2605.05375 finds the theory "viable given current observational bounds". |
+| [2511.10738v1](https://arxiv.org/abs/2511.10738) | Penington's argument: LIGO against a limit inferred from the LHC "leaves little apparent room". Expects heating to give the strongest bound in time. | A closed window without the LHC. |
+| [2611.38148v1](https://arxiv.org/abs/2611.38148) | Blur limited from both sides, for a related model. Leaves the sodium experiment out because it "lies outside our two-branch approximation". | That calculation. |
+| [2603.26075](https://arxiv.org/abs/2603.26075) | Treats the masses' positions as operators, as we do. Limits from LISA Pathfinder. | LIGO and interference. |
+| [2605.05375v2](https://arxiv.org/abs/2605.05375), "Waves in FLRW" | The wave spectrum, LIGO's limit, and a cut-off above 100 m without cosmic expansion. | The expanding background and a data fit. |
+| [2407.13820v2](https://arxiv.org/abs/2407.13820) | Positive phantom dust from scale noise. | The opposite sign for shape noise. |
 
-**We found no earlier example** of claims 4 and 5. We searched arXiv, the web and the papers citing the three closest ones on 26 December 2026. The terms are in [LOG.md](LOG.md). The search was one session long, so a miss is quite possible.
-
-**A small point.** The footnote in 2511.10738 gives the molecule's mass as 1.15 x 10^-24 kg. With that number its formula gives 10^-73. With 1.15 x 10^-23 kg it gives the quoted 10^-71, so we took it as a slip in the text. If it isn't, the cut-off limit falls from 30 m to about 6 m and claim 4 still holds easily.
+**We found no earlier example** of claims 7 and 8, of the sodium experiment applied to this theory, or of the sign in claim 5. We searched arXiv, the web and the papers citing the closest ones on 26 December 2026. The terms are in [LOG.md](LOG.md). A miss is quite possible.
 
 ## Limits
 
-- The molecule floor is the softest input. It uses the authors' own formula, which spreads the molecule's mass over its whole wave packet. Using the size of atomic nuclei instead would give a far higher floor. We used the weakest.
-- The expansion fit uses distances only. It ignores the growth of structure and supernovae, which would tighten it.
-- Claim 5 covers noise added to the momentum equation, as in 2407.13820. The covariant theory may also put noise in the constraints themselves, which we haven't treated.
-- Everything is lowest order in the noise.
+- The cluster's size, speed and mass are the paper's mean values. We didn't average over the spread in mass (143 to 197 kDa) or speed.
+- The allowed loss, 0.34, was published for a slightly different kind of decoherence. The change in shape is small for a ball this size.
+- The spread of vibrating nuclei assumes a Debye temperature of 150 K, which we didn't check. Only the second row of the table uses it.
+- Real clusters are made of nuclei. The smooth ball is a stand-in for a blur of a few angstroms.
+- The X-ray limit in claim 9 was derived for a collapse model with the same kind of decoherence. 2402.17844 says the full theory "does not reduce to a Lindblad equation", so that step is less safe.
+- The expansion fit in claim 3 uses distances only.
 
 ## Check it
 
@@ -111,12 +154,13 @@ Drop any one of these and the squeeze goes away:
 python scripts/verify.py
 ```
 
-It takes about ten seconds and needs NumPy, SciPy and SymPy. `scripts/cutoffs.py` redraws the figure and needs Matplotlib.
+It takes about a minute and needs NumPy, SciPy and SymPy.
 
-- `scripts/kill_test.py`, `kill_test.csv`: energy at each epoch.
-- `scripts/modes.py`: the independent mode-by-mode checks.
+- `scripts/interference.py`, `window.csv`: the sodium clusters, the wave simulation and the figure (needs Matplotlib).
+- `scripts/kill_test.py`, `scripts/modes.py`, `kill_test.csv`: energy at each epoch, three ways.
 - `scripts/fit.py`, `fit.csv`: the fit to today's expansion.
-- `scripts/cutoffs.py`, `region.csv`: the allowed region and the cut-off tests.
+- `scripts/cutoffs.py`, `region.csv`, [`region.png`](region.png): the cut-off tests, in the weakest reading.
 - `scripts/phantom.py`: the sign of the phantom dust.
+- `REFEREE.md`, `scripts/referee_*.py`: the referee's report on the first version, and its code.
 
-**What would change our mind.** A covariant noise rule that is quiet on light-speed waves but not on slow fields, a proof that this wave energy doesn't gravitate, or an earlier paper with claims 4 or 5.
+**What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to a cluster.
