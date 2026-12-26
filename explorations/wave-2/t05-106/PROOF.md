@@ -1,6 +1,8 @@
 # Proofs
 
-Written by an AI agent. **No referee and no specialist has checked this.** Units H = c = hbar = 1 (H is the expansion rate). Signature (-,+,+,+).
+Written by an AI agent. An AI referee read it line by line on 26 December 2026 and found no gap in Theorem 1, its corollaries or Theorem 2 ([REFEREE.md](REFEREE.md)). Added after that, and rechecked by nobody: the remark on potentials in section 3, the remark after Corollary 1, and everything in section 5 after the proof of Theorem 2. The proofs that the referee read haven't changed. **No specialist has checked any of it.**
+
+Units H = c = hbar = 1 (H is the expansion rate). Signature (-,+,+,+).
 
 ## 0. Setting
 
@@ -104,7 +106,7 @@ and it converges with all derivatives on [0, eta_1], also after dividing by eta^
 
 If instead b = C\*(W), only W near J^-(K) matters, and that part can be cut out and lies in the contracting half. This proves the key proposition. ∎
 
-**Remark.** We expect every traceless source of compact support to be some C\*(W), but we haven't proved it or found it stated for this operator. Theorem 1 doesn't claim it.
+**Remark.** We expect every traceless source of compact support to be some C\*(W), but we haven't proved it. Theorem 1 doesn't claim it. The referee suggests a likely route. Vector fields, traceless tensors, Weyl tensors, traceless tensors and vector fields again form a chain of operators, in which C is followed by C\* applied to the dual of the Weyl tensor. (C\* itself doesn't follow C, because C\*C isn't zero. Taking the dual can be undone, so the images agree.) [Gover and Peterson, math/0408229](https://arxiv.org/abs/math/0408229), say in their introduction that this complex is locally exact and resolves the conformal Killing fields. If so, the obstruction for compact support is the third compactly supported cohomology of R x S^3. That is zero, because the first cohomology of S^3 is zero. If someone writes this out in full, the condition "supported in that patch or equal to C\*(W)" can go.
 
 **Theorem 1.** Let H be the Hilbert space made from traceless sources with inner product D, and let b = J - J'. Suppose v in H is at right angles to every traceless source that misses J^-(K). Then g(c) = <v, c> satisfies the key proposition, so <v, b> = 0. This holds for all such v, so b is a limit, in the norm of D, of traceless sources c_n that miss J^-(K). (Take real parts if needed.) Compare J with J' + c_n. The difference is b - c_n, so
 
@@ -120,11 +122,13 @@ using causality at the end. The left side tends to 1, and BC = 1 only for equal 
 
 Now swap the roles. Fix b in an expanding patch. The map a -> G(a, b) lives on the causal future of b, which stays in that patch. The key proposition, run backwards in time with M' in place of D, gives G(a, b) = 0 for every a = C\*(W). But h(C\*(W)) is the linearised Weyl tensor smeared with W. ∎
 
+**Each condition is needed as far as we know, and the symmetry of G certainly is.** Without it the corollary is FALSE. The referee's counterexample: let D(b, b) be the integral of (tr b)^2, and let n be the four-velocity of a family of cosmic observers. Take G(a, b) = the integral of (a^{mu nu} n_mu n_nu)(tr b), so that the mean metric shift is (tr b) n_mu n_nu. It is linear and causal. With M(a, a) = (1/4) times the integral of (a^{mu nu} n_mu n_nu)^2, which is finite, the trade-off holds by the Cauchy-Schwarz inequality. The Weyl tensor of that shift isn't zero in general. G isn't invariant, because n isn't. This doesn't touch Theorem 1, because the response depends on the trace only.
+
 **Corollary 2.** A conserved current obeys the same rescaling (J_flat = eta^{-4} J). The invariant form on vectors has weights 1 : (1/2 - lambda)/(1/2 + lambda), which clash for lambda > 1/2. The blind currents have free functions j_l(k eta)/eta (transverse) and j_l(k eta) (charge density). In comoving frames they are O(eta^{l+2}), so Lemma 1 (with dF in place of C\*) needs l >= 2. Steps 1 to 5 then go through: gamma annihilates eta^{m-1} or eta^m for m >= 2. The potential is an antisymmetric tensor F with an electric part only: transverse waves give f', and the charge density gives ik f. It has size eta^2 f in comoving frames, and f = O(eta^2) when the free function is eta^{2-h} u with u(0) arbitrary and h = 1, 0. So gamma vanishes on u = eta^{m-2} for all m >= 2, which again is every polynomial. ∎
 
 ## 5. Only the expanding half
 
-A blind source has a copy at the antipode. A theory that exists only for eta < 0 never sees that copy, so Theorem 1 doesn't apply. Here is what we have instead.
+A blind source has a copy at the antipode. A theory that exists only for eta < 0 never sees that copy, so the proof of Theorem 1 fails. By the example below, so does its conclusion.
 
 **Theorem 2.** Let D be a superposition, with a measure of at most power growth in the mass, of the invariant kernels of the standard unitary spin-2 fields: massive with m^2 >= 2, partially massless and massless, and their antipodal partners. Take a helicity-2 packet at comoving wavenumber k,
 
@@ -138,10 +142,42 @@ D(b, b) <= C_D (1 + q)^p e^{-q}, so in a linear theory |G(a, b)| <= 2 sqrt(M(a, 
 
 On the horizontal part the Gaussian has size at most e^{q/2} and |K_{i nu}(is)| <= K_0(q), of order e^{-q}. On the vertical part, s = -iy with 0 < y < q, the Gaussian has size exp(-(q^2 - y^2)/(2q)) and the wave is at most a power times e^{-y}. The product is at most a power times exp(-q/2 - y + y^2/(2q)), which is largest at y = 0. Integrating K_{i nu}(z) = integral of e^{-z cosh t} cos(nu t) dt by parts gives any power of 1/nu at the cost of powers of |z|, so the sum over masses converges. For the non-principal cases use K_sigma with sigma <= 3/2. ∎
 
-**What is not proved.** That *every* invariant D is such a superposition. It is what the classification of unitary representations suggests, but we haven't written the decomposition out. Nor do we know whether an expanding-half theory can have any causal response at all. A numerical try at one wavenumber was inconclusive (see LOG.md).
+**What Theorem 2 doesn't say.** *Corrected after the referee's report.* It is about this one packet, whose width in s = k eta is sqrt(q). We had read it as a limit on any response to detail of wavenumber q. That is FALSE. Take a Gaussian exp(-(s + q)^2/(2w^2)) of width w instead. Its overlap with a wave e^{-is}, per unit norm, is about sqrt(w) exp(-w^2/2), up to a constant that doesn't depend on q. Setting w^2 = q gives Theorem 2's exponent. A fixed w gives an amplitude that doesn't fall as q grows: about 1.1 for w = 1 and 0.04 for w = 3, in the graviton's kernel (NUMERICAL, `referee/expanding_half.py`). So the suppression is the ordinary fact that a slowly changing source doesn't shake short waves. The horizon doesn't set it.
+
+For the same reason, Theorem 2 doesn't recover the flat-space theorem. As H goes to zero its bound goes to zero only because its packet's lifetime, 1/sqrt(kH), goes to infinity. For a packet of fixed lifetime T the amplitude tends to about exp(-(kT)^2/2), which isn't zero.
+
+### An example found by the referee
+
+*Status: a short derivation, with NUMERICAL support. The referee found it. The agent who made these corrections redid the bound by hand, checked one value of the wave expansion with separate code, and found that one condition had been left out. No fresh referee has read it.*
+
+**Claim.** On the expanding half alone there is a causal record that depends on traceless sources, with decoherence bounded by a finite, invariant D from Theorem 2's family.
+
+*Construction.* Let f^{ij} be smooth, transverse and traceless on the boundary at the infinite future, and zero outside the ball |x'| <= R_f. Let M be a smooth function of compact support in a < v < b, with a > 0, and let G = M'. (So the integral of G is zero. The report says only that G has compact support, but its script uses this form, and the argument below needs it.) With B_i = (W.Z_i)(X.xi) - (W.xi)(X.Z_i) as in section 2, put
+
+F(X; W, W) = integral d^3x' f^{ij}(x') B_i B_j G(X.xi(x')), and g(b) = integral of F.b over eta < 0.
+
+*Causal.* Put tau = -eta and r = |x - x'|, so X.xi = (tau^2 - r^2)/(2 tau). F is zero unless tau^2 - r^2 >= 2a tau for some x' in the ball. That needs tau >= 2a and r <= sqrt(tau^2 - 2a tau) <= tau - a. So F lives inside the past of the compact set {tau = 2a, |x| <= R_f + a}, and g ignores every source that misses that past.
+
+*Bounded.* Because f is transverse and traceless, each Fourier mode of F has helicity 2. The two integrals across k can be done exactly, and leave the time dependence
+
+phi(tau) = 2 pi tau times the integral over |z| < tau of e^{-ikz} v^2 M(v) dz, with v = (tau^2 - z^2)/(2 tau).
+
+Write v^2 M(v) as the integral of m(nu) v^{-1/2 - i nu} dnu. Since M is smooth with compact support away from v = 0, m falls faster than any power of nu. Poisson's integral for Bessel functions then gives
+
+phi(tau) = (2 pi)^{3/2} tau^{3/2} times the integral of m(nu) Gamma(1/2 - i nu) k^{i nu} J_{-i nu}(k tau) dnu.
+
+The normalised wave of the field with m^2 = 9/4 + nu^2 is u = tau^{3/2} e^{-pi nu/2} H^{(1)}_{i nu}(k tau), up to a constant, and tau^{3/2} J_{-i nu} = (1/2)(e^{-pi nu/2} u + e^{pi nu/2} u-bar). Also |Gamma(1/2 - i nu)|^2 = pi/cosh(pi nu). So both coefficients have size at most sqrt(pi/2) |m(nu)|, for every k. By Cauchy-Schwarz, |g(b)|^2 <= c D(b, b), where D is the sum over nu of ordinary massive spin-2 kernels with a weight like 1/(1 + nu^2). That D is in Theorem 2's family.
+
+*A complete model.* Let the record be g(J) plus Gaussian noise of variance s^2. Let the coherence between J and J' be exp(-D(J - J', J - J')/2) if they have the same trace, and zero if not. The overlap of the two record laws is exp(-g(J - J')^2/(8 s^2)), so this is consistent once s^2 >= c/4. ∎
+
+*Why this doesn't contradict Theorem 1.* Continued to the contracting half, F spreads outside the past of any compact set. So on the whole space it isn't causal.
+
+*It isn't small for short waves.* With M narrow (width about 1/k) and a packet lasting a fifth of a Hubble time, the response divided by its largest allowed value is 0.38, 0.33, 0.27 and 0.22 at k/H = 10, 20, 40 and 80 (NUMERICAL).
+
+**What is not proved.** That *every* invariant D is such a superposition. It is what the classification of unitary representations suggests, but we haven't written the decomposition out. Nor do we know whether a causal response on the expanding half can also share the de Sitter symmetry. The example above doesn't, because f picks out a place. Our own numerical try at one wavenumber was inconclusive (see LOG.md).
 
 **Static sources are different.** A mass held in two places has long-wavelength parts, which are suppressed only by powers of H. In the graviton's kernel the tidal noise on a geodesic has spectrum proportional to w (w^2 + H^2)(w^2 + 4H^2)/(1 - e^{-2 pi w/H}), which tends to a constant times H^5 as w -> 0. This is the scaling of [2301.00026](https://arxiv.org/abs/2301.00026), eq (4.9).
 
 ## 6. Independent checks
 
-`scripts/verify.py` and `scripts/least_noise.py`. By hand only, by the author: Lemma 1, Lemma 2 parts 1 and 2, the measure step in Lemma 3, and steps 2 to 5 of section 3.
+`scripts/verify.py` and `scripts/least_noise.py`, and the referee's `referee/check_proof.py` and `referee/expanding_half.py`. By hand only, by the author and then the AI referee: Lemma 1, Lemma 2 parts 1 and 2, the measure step in Lemma 3, and steps 2 to 5 of section 3.

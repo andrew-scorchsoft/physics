@@ -33,3 +33,17 @@
 **Entry 11. Second search with the final claims.** Searched for positive functionals for all spins, forward limit from smeared rules, and 11D no-go again. Found 2410.21499, now credited as closest in method. No clash.
 
 **Final state.** Original claim: PROVED in the smeared form, and in the unsmeared form with a power bound at t = 0. FALSE if only the g2 rule at each t < 0 is used. Open: whether crossing symmetry alone closes the last gap. Not refereed.
+
+## 2026-12-26, after the referee
+
+**Entry 12.** An AI referee read every proof and wrote its own checks ([REFEREE.md](REFEREE.md)). Verdict: holds with changes. A third AI agent checked each correction, reran `referee/check.py` (all pass), opened the papers named and applied all seven points.
+
+- The README said that a power bound on the forward amplitude alone shuts out the couplings of claim C. FALSE, by our own family E2. Corrected, and kept in DEAD-ENDS.md. PROOF.md was already right.
+- D = 4: the graviton pole must be subtracted before smearing. Statement changed in Hypothesis S_k and Corollary 2. PROOF CHANGE (one line: the pole's circle integral vanishes exactly).
+- "Absolutely convergent and locally bounded" restored in row B and in Corollary 1, item 1.
+- "The dial is then a field" was too strong. Now: at least one coupling or mass depends on a field.
+- Credits: 1009.1643, 1808.10554 and 1505.05861 added, with the four-particle against six-particle difference. 2607.14230 eq. 6.4 now gets the credit it's due.
+- The smearing weight is stated in full.
+- Entry 7's "needs either smearing or a power bound" should read "or the unsubtracted relation and a power bound together".
+
+No script changed. `verify.py` rerun, passes.

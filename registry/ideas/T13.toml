@@ -622,3 +622,20 @@ spark = "In SPARC, separate laws for gas and stars leave a scatter of 0.160 agai
 scores = [2, 3, 3, 3, 3, 2, 3, 2]
 scorer_notes = ["SPARC half is quick, but lensing papers infer gas from stellar mass, hot gas is a loophole, and 'as well as' needs a number; search found gas scaling fits, no joint test."]
 scored_by = "a fresh agent that didn't propose it, 26 December 2026"
+
+[[idea]]
+id = "T13-103"
+title = "How much of the gravitational redshift in galaxy clusters is a software fault?"
+claim = "Published Sloan measurements of gravitational redshift in clusters, which find other galaxies about 11 km/s bluer than the central one, move by at least 5 km/s once each galaxy's redshift is corrected for the error that follows the age and speed of its stars."
+why = "Cluster gravitational redshift is used to test general relativity against modified gravity. A fault the size of the signal would undo or change those tests."
+first = "Find which Sloan software version each published study used. Apply the correction measured with MaNGA, by D4000 and star speed, to central and other galaxies in one public cluster catalogue. Then remeasure the shift."
+kill = "The average correction for central galaxies and for the others differs by under 2 km/s, or the studies used redshifts without the fault."
+closest = "Sadeh, Feng and Lahav, arXiv:1410.5262, discuss release-to-release shifts as a systematic. We saw no correction by stellar age in a short search."
+descendant = false
+helps = ["T16", "T18"]
+scores = [1, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Worth doing as a service, not a step towards unification. It misses 2206.05313, which uses average positions, so the fault should matter less there. DESI's test gave 11 km/s, not 15."]
+spotted_in = "explorations/data-anomalies/matches"
+spotted_by = "data search, matching agent"
+spark = "Old Sloan redshifts read about 15 km/s low for galaxies with old stars and about 21 km/s low for the fastest-star ones. Central galaxies are exactly that kind. By our rough estimate the correction is up to about 10 km/s and makes the published shift bigger, not smaller."
+scored_by = "independent scorer, wave 2"

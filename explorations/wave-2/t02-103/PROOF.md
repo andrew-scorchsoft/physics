@@ -2,12 +2,14 @@
 
 This is a computer calculation with a written argument for what it decides. It is **not** a full written proof, and the README labels it NUMERICAL.
 
+*26 December 2026. Written by one AI agent. A second AI agent read it line by line and rebuilt Part A with its own code ([REFEREE.md](REFEREE.md)). After that, the text on reflection symmetry in the set-up and in Part B changed, and so did the meaning of the counts 8 and 6. The calculations themselves didn't change. No fresh referee has read the new wording. **No specialist has checked this.***
+
 ## Set-up
 
 Planar tree amplitudes in four dimensions, coupling g = 1. Particles are exactly those of N=4 super-Yang-Mills, and the two-derivative theory is N=4 super-Yang-Mills. Twelve supercharges carry three of the four labels. Assumed throughout:
 
 - **SU(3) R-symmetry**, which rotates the three kept labels. The published work assumes SU(4) in the same way (arXiv 2601.11705, abstract and introduction).
-- **Reflection symmetry**, as in wave 1.
+- **Not reflection symmetry.** An earlier version listed it here, but no script imposes it. Part A holds with or without it. Part B is shown only without it, and is undecided with it.
 - **Scalar parity of Z1** = A[z^12 z^13 z^14 z^23 z^34 z^24] (2601.11705 eq. (1.8)): no Levi-Civita term.
 
 Each leg is in a multiplet P (label 4 absent) or M (label 4 present). Four gluons need two functions, both of the form -1/(su) + f:
@@ -17,7 +19,7 @@ Each leg is in a multiplet P (label 4 absent) or M (label 4 present). Four gluon
 
 At order K, f has degree K (operator Tr D^(2K) F^4). Sixteen supercharges force f_adj = f_alt.
 
-"Label L dropped" means the kept labels are the other three. In Z1 the M legs are then 1,2,3 (L=1), 1,4,6 (L=2), 2,4,5 (L=3) and 3,5,6 (L=4). Reflection maps L=2 to L=3, so there are three inequivalent cases.
+"Label L dropped" means the kept labels are the other three. In Z1 the M legs are then 1,2,3 (L=1), 1,4,6 (L=2), 2,4,5 (L=3) and 3,5,6 (L=4). Reflection maps the problem for L=2 to the one for L=3, so there are three inequivalent cases. That only relabels the problem. It isn't a constraint on each solution.
 
 ## Part A: order K = 2
 
@@ -35,7 +37,7 @@ The five-point amplitudes are unknown too: 7 numbers for neighbouring M legs, 9 
 
 Leaving out item 3 lets in fake solutions, and that error gave us a wrong answer at first (LOG entries 8 and 9).
 
-**Why we trust that nothing is missing or extra.** With Levi-Civita terms allowed, the solutions number exactly 5 (four-gluon) + 8 (five-field) + 6 (six-field). A separate count, acting with twelve supercharges on every operator, gives 6 six-field terms at K = 2 and 90 at K = 3. The linear system gives the same 6 and 90. It has no relation on the four-gluon numbers.
+**Why we trust that nothing is missing or extra.** With Levi-Civita terms allowed, the solutions number exactly 5 (four-gluon) + 8 (five-field) + 6 (six-field). The 8 takes equal coefficients for the two helicity types and ignores reflection. Untied there are 16, or 12 with reflection. Tied with reflection there are 6. The 6 six-field terms are for one pattern of tagged legs. All patterns together give 22, or 13 with reflection. A separate count, acting with twelve supercharges on every operator, gives 6 six-field terms at K = 2 and 90 at K = 3. The linear system gives the same 6 and 90. It has no relation on the four-gluon numbers.
 
 **The result.** Remove Levi-Civita terms from Z1. Whichever label is dropped,
 
@@ -53,7 +55,9 @@ At linear order the question splits in two. The open string is a theory with six
 
 The second part has no poles and doesn't touch four or five gluons. The sum has twelve supercharges. The condition is that the Levi-Civita part of Z1 cancels.
 
-**Result, L = 1, 2, 4** (and so 3). At K = 6 it cancels for f = c (stu)^2 = c s^2 u^2 (s+u)^2, any c, and for no other f when only six-scalar terms are added. The solutions are saved in `data/`. The program that checks it evaluates the amplitudes with different code from the program that found it, at fresh momenta. So the sixteen-supercharge relations do *not* all survive at this order. The same code gives no free number with sixteen supercharges.
+**Result without reflection symmetry, L = 1, 2, 4** (and so 3). At K = 6 it cancels for f = c (stu)^2 = c s^2 u^2 (s+u)^2, any c, and for no other f when only six-scalar terms are added. The solutions are saved in `data/`. The program that checks it evaluates the amplitudes with different code from the program that found it, at fresh momenta. So without reflection symmetry the sixteen-supercharge relations do *not* all survive at this order. The same code gives no free number with sixteen supercharges, which is KNOWN (2601.11705, section 1.1, up to k = 7).
+
+**With reflection symmetry the question is undecided.** The sixteen-supercharge part of each saved solution breaks reflection (`certificate.py` prints this). For L = 1 the mirror image of Z1 sits in the same superamplitude, and there the Levi-Civita term doesn't cancel (`referee/claim2b.py`). Averaging with the mirror image breaks the rule on Z1. When reflection is imposed from the start, the same type of terms leaves 0 of 4 numbers free for L = 1 and L = 4 (`referee/mirror6.py`). L = 2 wasn't run. That isn't a proof that reflection forbids the change, because five-field terms, terms on fields with spin, and different functions for the two helicity orderings were left out.
 
 **An extra condition.** The published method uses the six cyclic images of Z1 and one relation between them. We computed the common factors of the relevant determinants: exactly [14][25][36] and <14><25><36>. So the images obey a second relation when opposite legs are collinear. It has to be imposed separately, or fake solutions appear. We impose it. Relations found without it, including the published ones, still stand, because they need fewer conditions. "Free" directions found without it may not be real.
 

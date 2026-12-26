@@ -10,7 +10,7 @@ On 26 December 2026 we sent AI agents at ten ideas from [the ranked list](../../
 | Idea | In one line | Verdict |
 | --- | --- | --- |
 | [T17-01](t17-01/README.md) | Join gravity to the other forces in one rotation-type group, allow no leftover unpaired matter, and the group must have exactly 14 dimensions. A single multiplet then holds one or two families of particles, never the three we see. | Proved, after correcting the claim |
-| [T05-34](t05-34/README.md) | If gravity isn't quantum, obeys relativity and has finite noise, then under our assumptions it can't bend light or drag space around spinning objects. | Original claim false. This replacement is proved |
+| [T05-34](t05-34/README.md) | If gravity isn't quantum, obeys relativity and has finite noise, then under our assumptions it can't bend light or drag space around spinning objects. | Original claim false. This replacement is proved. [Wave 2](../wave-2/break-t05-34/README.md) corrected three side remarks |
 | [T18-25](t18-25/README.md) | Six of ten published rules for when a Higgs model is stable give wrong answers, as printed on arXiv. We also give a complete rule for one of the models. | Proved by exact counterexamples |
 | [T18-01](t18-01/README.md) | Measurements that combine up to three readings can always be imitated by an ordinary, non-quantum system, as closely as you like. | Proved, but not always exactly |
 | [T02-05](t02-05/README.md) | A recent argument that string theory is inevitable fails if you assume half as much supersymmetry. | Proved |

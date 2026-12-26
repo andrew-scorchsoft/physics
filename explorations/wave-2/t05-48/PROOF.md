@@ -1,6 +1,10 @@
 # Proofs for T05-48
 
-An AI wrote these proofs. No referee or specialist has checked them.
+An AI wrote these proofs. **An AI referee read them line by line on 26 December 2026 ([REFEREE.md](REFEREE.md)) and found no wrong step in the main theorem or the ball theorem. No specialist has checked them.** These changes came after the report, and no second referee has read them:
+
+- the case d = 1, and the one-axis statement, in Theorem 2
+- the referee's argument that the odd balls aren't quantum in disguise, in section 6
+- remarks on what "couplings" means and on entanglement without a signal, in section 2.
 
 ## 1. Setting
 
@@ -31,7 +35,7 @@ In quantum theory with Hamiltonian σ_i ⊗ h/2, L is left multiplication by h.
 
 **Theorem 1. PROVED.** Assume LT and RC, with M prepared independently of AB.
 
-1. **No qubit, no influence.** If every pair of couplings commutes (defined in section 4), then whatever is done, the state of AB with M ignored is
+1. **No qubit, no influence.** If every pair of couplings commutes (defined in section 4, and including two couplings on the same side), then whatever is done, the state of AB with M ignored is
 
        Σ_i w_i (A_i ⊗ B_i) s (A_i ⊗ B_i)†,   w_i >= 0, Σ w_i = 1,
 
@@ -40,9 +44,13 @@ In quantum theory with Hamiltonian σ_i ⊗ h/2, L is left multiplication by h.
    - Φ(m) is positive for every state m, with trace at most 1
    - the couplings act on Φ(m) exactly as qubit Hamiltonians do
    - using A and B as tools, every projective qubit measurement can be made on it, every unitary applied to it, and every pure qubit state prepared in it with non-zero probability.
-3. **An influence is enough.** If A can signal to B or B to A through M, then M contains a qubit as in part 2. The available group also contains gates that entangle A with B while M is ignored.
+3. **An influence is enough.** If A can signal to B or B to A through M, then M contains a qubit as in part 2. The available group also contains gates that entangle A with B while M is ignored. Before they are used, M is prepared by measuring A or B and keeping the runs where that succeeds. M itself is never read.
 
 N is a spectator. It can be as non-quantum as you like.
+
+**What "couplings" means.** All of 𝓛_A and 𝓛_B, defined in section 3: everything the allowed group generates, M's own motion included. ZZ on A and M, ZZ on M and B, and a turn of M about X looks like a commuting set that signals. But the turn also gives ZY couplings on both sides, and those clash with ZZ.
+
+**Entanglement doesn't mean that 𝓛_A clashes with 𝓛_B. That version is FALSE.** Let M be two qubits Q1, Q2 in a Bell state. Swap A with Q1, and Q2 with B. Everything in 𝓛_A commutes with everything in 𝓛_B and no signal passes, but A and B end up maximally entangled. The clash is inside 𝓛_A. Part 2 still applies, since it only needs two couplings that don't commute, on either side. A signal does need a clash between 𝓛_A and 𝓛_B (part 3).
 
 **Corollary (gravity-style wording).** If a finite, locally tomographic mediator carries any influence, or any entanglement, between two qubits by reversible continuous local couplings, it contains a full qubit.
 
@@ -162,7 +170,7 @@ Now let M be the d-dimensional ball, d >= 1. States are (1, b) with |b| <= 1, an
 **Theorem 2. PROVED.** Assume LT and RC with M a d-ball.
 
 - (a) If d is even, no coupling to a qubit exists. Every AM generator is a turn of A plus a turn of M.
-- (b) If d is odd, the projectors in 𝓛_A are 0, 1 and those of the form (1 + β_n + iJ)/2, where J is a real antisymmetric matrix with Jn = 0 and J² = -1 on the space orthogonal to n. For d = 1, J = 0. Each such coupling, together with all turns of A, satisfies every positivity condition.
+- (b) If d is odd, the projectors in 𝓛_A are 0, 1 and those of the form (1 + β_n + iJ)/2, where J is a real antisymmetric matrix with Jn = 0 and J² = -1 on the space orthogonal to n. For d = 1, J = 0. If d isn't 3, all couplings to A and to B share one axis n. For d = 3 the axis can move. Each such coupling, together with all turns of A, satisfies every positivity condition.
 - (c) If A can influence B, or A and B can become entangled, then d = 3.
 
 *Proof.* First order on M's side: X vanishes between (1, b) and the effect (1, -b)/2 for every unit b. Applied to slices, this says (1, -b)T(1, b) = 0. The parts odd and even in b give T_0i = T_i0 and T_ij + T_ji = 2T_00 δ_ij. So C is a number plus β_q plus a rotation, and D, which also has uD = 0, is a rotation F.
@@ -170,7 +178,8 @@ Now let M be the d-dimensional ball, d >= 1. States are (1, b) with |b| <= 1, an
 Let P = C + iD be a projector in 𝓛_A. C = (P + P̄)/2, with P and P̄ commuting projectors, so its eigenvalues are 0, 1/2 or 1. Write C = λ + β_q + E. A diagonalisable element β_q + E of so(1, d) with real eigenvalues is zero or has eigenvalues η, -η and d - 1 zeros.
 
 - If it is zero, C = λ and D² = C² - C = λ² - λ. D kills (1, 0), so λ is 0 or 1 and D = 0.
-- If not, λ = η = 1/2. D(1, 0) = 0 gives (C² - C)(1, 0) = 0, that is (β_q + E)²(1, 0) = (1/4)(1, 0). So |q| = 1/2 and Eq = 0. β_q + E already has its two non-zero eigenvalues on the span of (1, 0) and (0, q), so E = 0 on the rest. Hence C = (1 + β_n)/2. Then D² = C² - C is 0 on (1, 0) and (0, n), and -1/4 on the space orthogonal to n. So D = J/2 as claimed, and d - 1 is even.
+- If not and d = 1, then E = 0 and D = 0, so C is itself a projector. Its eigenvalues λ ± η are 1 and 0, so C = (1 + β_n)/2 and we're done.
+- If not and d > 1, the eigenvalues of C are λ and λ ± η, all in {0, 1/2, 1}, so λ = η = 1/2. D(1, 0) = 0 gives (C² - C)(1, 0) = 0, that is (β_q + E)²(1, 0) = (1/4)(1, 0). So |q| = 1/2 and Eq = 0. β_q + E already has its two non-zero eigenvalues on the span of (1, 0) and (0, q), so E = 0 on the rest. Hence C = (1 + β_n)/2. Then D² = C² - C is 0 on (1, 0) and (0, n), and -1/4 on the space orthogonal to n. So D = J/2 as claimed, and d - 1 is even.
 
 𝓛_A is spanned by its projectors, so for even d it is just the multiples of 1. That is (a), and the first half of (b).
 
@@ -178,11 +187,28 @@ Let P = C + iD be a projector in 𝓛_A. C = (P + P̄)/2, with P and P̄ commuti
 
 *(c).* By Theorem 1 some couplings don't commute, and P, Z are as in section 5. In (b), a projector p that isn't 0 or 1 has C = 1 on a one-dimensional space, so pp̄ has rank one. But PP̄V^C = C² ⊗ C² ⊗ N has dimension at least 4, so P = 1. The projector (P + Z)/2 isn't 0 or 1, since S anticommutes with Z. So its pp̄ has rank one. On C² ⊗ C² ⊗ N that rank is dim N. So dim N = 1 and d + 1 = 4. ∎
 
+*One axis in (b).* Suppose d isn't 3. The argument for (c) shows that all elements of 𝓛_A and 𝓛_B commute. By Lemma 2(a) each also commutes with the others' conjugates, so their real parts commute. The commutator of β_n and β_n' is a turn in the plane of n and n', which is zero only if n and n' are parallel. ∎
+
 **Corollary 3. PROVED.** If M is a d-ball that couples to a qubit, and M also has continuous turns of its own that can point any axis anywhere, then d = 3.
 
 *Proof.* Suppose d isn't 3. By (c)'s argument all elements of 𝓛_A commute, so by section 4 every generator R on M commutes with them. Take a projector (1 + β_n + iJ)/2. Then Rn = 0, so the turns can't move n. For d = 1 there are no continuous turns. ∎
 
 **The odd balls are real non-quantum examples.** Let the joint states be the convex hull of everything reached from product states under the coupling of (b) and local turns of A. For d = 5, 7, ... this is a consistent locally tomographic theory. A and M can become entangled: inside one block they are two qubits in an entangled state. If that state were a mixture of products in the large space, projecting the ball onto the block's smaller ball would make it a mixture of qubit products, which it isn't. The same mediator can be coupled to B with the same n and J. By Theorem 1 it then never entangles A and B when ignored. But if someone measures M and keeps one outcome, A and B can end up maximally entangled, just as with a quantum mediator and two commuting couplings.
+
+**They aren't quantum in disguise.** This matters, because a ball of any dimension, taken alone, can be copied inside a big enough quantum system. The argument is the referee's. The agent who made these corrections went through each step, but no separate referee has.
+
+*Claim (PROVED, with that caveat).* For odd d >= 5 there is no finite quantum model with linear maps from ball states to density matrices, and with a quantum effect for each ball effect, that matches all probabilities, sends each evolved ball state to the evolved density matrix, and in which the coupling of (b) acts as a Hamiltonian σ_z ⊗ h/2.
+
+*Proof.* Let T be the image of the centre and T + G(b) the image of the state b, with G linear.
+
+1. Matching the coupling, which has C = β_n and D = J, gives hT = Th = G(n). For v orthogonal to n it gives hG(v) = iG(Jv) and G(v)h = -iG(Jv).
+2. It also gives hG(n) + G(n)h = 2T, so h² = 1 on the support of T. T ± G(v) are positive, so G(v) lives on that support. Split it by h = ±1. T has blocks T+ and T-. Since hG(v) = -G(v)h, G(v) has only an off-diagonal block g(v), and g(Jv) = -i g(v).
+3. For unit v, a ball effect tells v from -v perfectly. So their images have orthogonal supports, and (T + G(v))(T - G(v)) = 0 in either order. That gives T² = G(v)².
+4. Hence g(v)g(v)* = T+² and g(v)*g(v) = T-² for every unit v orthogonal to n.
+5. For d >= 5 there's a unit w orthogonal to n, v and Jv. Step 4 for (v + w)/√2 and (v + Jw)/√2 gives g(v)g(w)* + g(w)g(v)* = 0 and g(v)g(w)* - g(w)g(v)* = 0. So g(v)g(w)* = 0.
+6. By step 4 the range of g(w)* is the whole support of T-. So g(v) = 0, and then T = 0 by step 4. But T has trace 1. ∎
+
+For d = 3 there is no such w, and the ordinary qubit is a model. `referee/nogo_check.py` agrees numerically. The proof doesn't rule out quantum models that produce the coupling in some other way.
 
 **Why d = 7 looks tempting.** The octonion cross product gives seven couplings β_n + iJ_n that each pass on their own. Two with different n break Lemma 2(a), and `verify.py` finds negative probabilities.
 

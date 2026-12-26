@@ -2,6 +2,8 @@
 
 - **Claiming the headline. KNOWN.** "Classical gravity must break momentum conservation" is Theorem 5 of 2501.13030. The registry's closest-paper line had missed it. Don't restart from there.
 - **A fixed minimum leak. FALSE.** We hoped for "total momentum must spread by at least X". An explicit local model makes the spread as small as you like: measure each position weakly, then give both masses equal and opposite pushes. Only the product with the single-mass noise is bounded.
+- **The jitter trade-off for every starting state. FALSE.** We wrote claims 3 to 3c without saying that the two bodies must start unentangled. The referee broke them with an entangled pair and a shared coin: the product of jitters goes to zero. What replaced them is the same bound for product or separable starts, which is all the proof ever covered. Our scripts never tried an entangled start.
+- **"No force that varies with distance", with no conditions. FALSE as first worded.** A field that already knows where the bodies are can give Newton's push and conserve momentum exactly. The claim now says that the field's starting state doesn't depend on the bodies' positions.
 - **The Markovian Gaussian bound as a result of ours. KNOWN in effect.** `D_A D_total >= (hbar K)^2` follows in one line from the determinant bound in 2603.26075 and 2605.26215.
 - **Beating single-mass tests by watching the centre of mass.** No gain. The bound on the two separate masses is the same size, and ordinary noise adds to the total as well.
 - **Heating as a signal.** At the threshold it's about 10^-41 watts for milligram masses. Not useful.

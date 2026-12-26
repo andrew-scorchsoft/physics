@@ -6,7 +6,7 @@
 
 | Pattern | Verdict | Why |
 | --- | --- | --- |
-| Sloan distances in Cosmicflows-4 look reversed | **Worth a closer look** (likely data fault) | Two surveys that agree with each other are entered with opposite signs. The follow-up test on galaxy motions failed and can't settle it. [DESI's newer distances](matches/reversed-sloan-distances/DESI.md) seem to agree with the list, but raw galaxy sizes say it runs backwards. Ask the authors |
+| Sloan distances in Cosmicflows-4 look reversed | **Worth a closer look** (likely data fault) | Two surveys that agree with each other are entered with opposite signs. The follow-up test on galaxy motions failed and can't settle it. [DESI's newer distances](matches/reversed-sloan-distances/DESI.md) seemed to agree with the list, but [a separate check](matches/reversed-sloan-distances/CHECK.md) confirmed the fault in the published copies. DESI probably used a corrected one. We've asked an author |
 | Older Sloan redshifts read low for old galaxies | **Worth a closer look** (data fault) | DESI agrees, by about 10 km/s. The cause isn't shown, and part of the prediction failed |
 | DES supernovae sit west of their hosts | Boring | The released positions are off on some camera chips |
 | Repeat supernova measurements agree too well | Known | The error table leaves out shared motion |

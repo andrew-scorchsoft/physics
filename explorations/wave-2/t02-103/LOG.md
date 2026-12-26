@@ -78,3 +78,13 @@ Also noted: the proof in arXiv 2610.02124 compares Z1 with its conjugate inside 
 **35. Open corner of T02-05: not cheap, left open.** It needs four-point functions for four matter legs, which have several independent local structures, and about ten kinds of six-point superamplitude. That's T02-104's job. The lessons here (collinear conditions, term counting by operators) apply directly.
 
 **36. K = 6, labels 4 and 2: the same single free direction (stu)^2** (1080 s and 1027 s). Both saved solutions pass the separate check at fresh points. All three inequivalent choices of twelve supercharges now agree. Finished.
+
+**37. After the referee (26 December 2026).** An AI referee rebuilt the K = 2 test with its own code and tested the K = 6 solutions ([REFEREE.md](REFEREE.md)). Verdict: holds with changes. A third AI agent checked each correction and applied all eight. What it reran:
+- `referee/refl.py`: 2/5 and 1/10 for every label, with and without reflection. Five-field counts 16, 12, 8 and 6. `referee/sixcount.py`: 6 per pattern, 22 in all, 13 with reflection.
+- `referee/claim2b.py` and `claim2c.py`: none of the three saved solutions has a reflection-symmetric sixteen-supercharge part, and for label 1 the mirror image of Z1 keeps a Levi-Civita term.
+- `referee/mirror6.py` at K = 6, label 1, reflection imposed: 0 of 4 numbers free, as the referee found.
+- `referee/nosu3.py`: without SU(3), with the rule on Z1 only, any a20, a21 and a00^2 are allowed.
+
+**38. Consequences.** The README's claim 3 assumed reflection symmetry that nothing imposed. So we hadn't shown what it said, and that wording is marked FALSE. It now stands only without reflection symmetry, and the question with it is open. Entries 32, 33 and 36 should be read that way. Claim 1 is unchanged. The two ideas in `proposals.jsonl` start from the freedom at Tr D^12 F^4, so they need the same caveat.
+
+**39. Script change.** `certificate.py` now has a reflection test, written with this folder's own functions rather than the referee's. It says False for all three saved solutions. It says True for two solutions found by `mirror6.py` with reflection imposed (K = 3 with sixteen supercharges, and K = 5 with label 4), so it can pass. `verify.py` checks the three False results, and passes.

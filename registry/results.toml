@@ -253,7 +253,7 @@ status = "proved"
 checked = "again"
 claim = "If linear classical-quantum gravity around flat space has finite noise and finite Lorentz-invariant decoherence, and a causal, translation-invariant response, only the trace of matter's stress affects the average metric. That rules out frame dragging, and light bending if the response is Lorentz invariant too."
 why = "A record of spin-2 sources would need decoherence that is negative for some of them. Two AI referees checked the main steps."
-weak = "Weak fields around flat space only. Heavy-tailed noise might escape. The key symmetry step was already known (arXiv 2203.13187)."
+weak = "Weak fields around flat space only. R82 is a stronger version, and R83 closes most of the heavy-tailed noise loophole. The light-bending part needs the response to be linear. The key symmetry step was already known (arXiv 2203.13187)."
 
 [[result]]
 id = "R32"
@@ -688,6 +688,95 @@ checked = "read"
 claim = "With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record."
 why = "Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction."
 weak = "The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's (equations 180 and 184). We add the matching limits."
+
+[[result]]
+id = "R82"
+exploration = "explorations/wave-2/break-t05-34"
+status = "proved"
+checked = "blind"
+claim = "Suppose gravity is classical, acts causally around flat space, and every pair of sources keeps some coherence, set by one finite, relativistic, quadratic rule. Then no record it makes can depend on anything but the trace of matter's stress, however noisy it is. So on average it can't drag space around a spinning planet."
+why = "A later source can undo almost all the lost coherence, so nothing about spin was ever written down. A second agent, given only the question and the assumptions, proved the same thing."
+weak = "The demand that the rule be relativistic and quadratic for every pair does most of the work, and few published theories meet it. A preferred frame, or noise that depends on matter, escapes. Gravity Probe B's frame dragging rules out only the quieter theories of this kind."
+
+[[result]]
+id = "R83"
+exploration = "explorations/wave-2/t05-107"
+status = "proved"
+checked = "read"
+claim = "Two kinds of wild noise don't rescue relativistic classical gravity: noise whose blurring grows faster than linearly in a weak source, and random jumps centred on points, lines, sheets or walls."
+why = "Boosting a source shows that such noise can't feel spin at all without its blurring becoming infinite for some source."
+weak = "The blurring must depend only on the difference between two histories, and jumps mustn't change along their own line or sheet. Noise with no finite average, linked across all of space-time, is still open."
+
+[[result]]
+id = "R84"
+exploration = "explorations/wave-2/t05-106"
+status = "proved"
+checked = "again"
+claim = "On the whole of de Sitter space, the simplest expanding universe, a classical gravity that shares its symmetries and never fully destroys a superposition can't let a small device feel anything but the trace of matter's stress."
+why = "Some special sources must be missed by every symmetric rule, and there are enough of them to force the answer to zero. A referee reached it by a separate argument."
+weak = "Our universe isn't de Sitter space. If only the expanding half exists, the exact statement fails, though one unrefereed calculation says the gap is far too small to help."
+
+[[result]]
+id = "R85"
+exploration = "explorations/wave-2/t05-08"
+status = "proved"
+checked = "read"
+claim = "Suppose gravity acts only by local operations and classical messages, on bodies that start unentangled, and conserves momentum on average. Then the jitter in one body's momentum times the jitter in the total has a floor set by how fast the push changes with distance."
+why = "To push by the right amount, a classical field must learn where the body is, and that kicks it at random. Any memory is allowed. An explicit model reaches the floor."
+weak = "False for bodies that start entangled, or if the average push depends on where the pair is, when only a quarter of the floor is left. That classical gravity must disturb total momentum was already published (2501.13030)."
+
+[[result]]
+id = "R86"
+exploration = "explorations/wave-2/t05-48"
+status = "proved"
+checked = "read"
+claim = "If a finite, exactly reversible go-between can be fully measured by local tests, and it passes a signal or entanglement between two qubits, then it contains a full qubit."
+why = "Reversible motion forces its couplings to obey the algebra of a qubit. If its states form a ball, only the ordinary three-dimensional one works."
+weak = "It covers finite, perfectly reversible systems, which is very far from gravity. The go-between can still have non-quantum parts."
+
+[[result]]
+id = "R87"
+exploration = "explorations/wave-2/t17-101"
+status = "proved"
+checked = "rerun"
+claim = "A single group, SL(12,C), can hold Lorentz symmetry, the Standard Model forces and exactly three clean, anomaly-free families of matter."
+why = "Exact branching finds three families and nothing left over. A referee's own code agrees."
+weak = "It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works."
+
+[[result]]
+id = "R88"
+exploration = "explorations/wave-2/t17-101"
+status = "proved"
+checked = "read"
+claim = "Among the complex rotation groups that contain Lorentz symmetry, only SO(14,C) can hold clean families of matter, and no single irreducible multiplet holds three."
+why = "The unpaired matter must be divisible by one of two products, and only 14 dimensions fit."
+weak = "It covers particle content only, in four dimensions. Many multiplets together can still give three families."
+
+[[result]]
+id = "R89"
+exploration = "explorations/wave-2/t02-102"
+status = "proved"
+checked = "read"
+claim = "In a weakly coupled theory with 11-dimensional supergravity at low energy, no massive particle can couple to two gravitons, as long as the usual high-energy condition holds when averaged over small deflections."
+why = "The average turns every spin's contribution positive, so nothing can cancel. Published work already gives the zero they must add up to (1009.0743)."
+weak = "It says nothing against M-theory, which isn't weakly coupled. The averaging matters: without it there are counterexamples. Specialists may see it as a short step from known results."
+
+[[result]]
+id = "R90"
+exploration = "explorations/wave-2/t02-103"
+status = "numerical"
+claim = "Three quarters of the maximum supersymmetry is still enough to force the first string-like relation in how gluons scatter, given the rule on six-particle collisions used in published work."
+why = "Exact arithmetic modulo two primes gives the published numbers, 2/5 and 1/10. A referee's separate program agrees at a third prime."
+weak = "It isn't a written proof. It needs an extra symmetry among the supercharges, and fails without it. We don't know whether the match breaks at higher order."
+
+[[result]]
+id = "R91"
+exploration = "explorations/wave-2/t18-103"
+status = "proved"
+checked = "rerun"
+claim = "The Higgs couplings printed in 2612.12540 (its benchmark and scan), 1401.3345 (its computer-code settings) and 2501.14669 (Appendix D) give potentials with no floor at the simplest level of calculation."
+why = "Each has an exact field direction along which the energy falls without limit. A referee's own code, written first, agrees."
+weak = "Tree level only. 1401.3345 calls its numbers \"chosen somewhat arbitrarily\" and uses them only to compare programs, and 2501.14669 says its appendix has little bearing on its results. The authors haven't been asked."
 
 [[result]]
 id = "R92"

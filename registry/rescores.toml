@@ -171,3 +171,27 @@ by = "T18-25 team, checked by an independent scorer"
 scores = [2, 5, 4, 5, 3, 3, 3, 4]
 why = "Supported. verify.py rebuilds every counterexample in exact arithmetic and passes. Hand-picked papers, so it says nothing about how common such errors are."
 settled = true
+
+[[rescore]]
+id = "T05-48"
+date = "2026-12-26"
+by = "T05-48 team, checked by an independent scorer"
+scores = [3, 5, 4, 4, 3, 3, 3, 3]
+why = "Supported. The finite version has a refereed proof and the second half is false. Payoff drops because a gravitational field may break every assumption."
+settled = true
+
+[[rescore]]
+id = "T05-118"
+date = "2026-12-26"
+by = "independent scorer, wave 2"
+scores = [2, 5, 5, 5, 1, 3, 3, 3]
+why = "Settled while it was being scored. A short counterexample meets the proposal's own kill condition."
+settled = true
+
+[[rescore]]
+id = "T05-119"
+date = "2026-12-26"
+by = "independent scorer, wave 2"
+scores = [2, 5, 4, 4, 1, 2, 4, 3]
+why = "Settled by the referee of T05-106, who built the response it says can't exist."
+settled = true

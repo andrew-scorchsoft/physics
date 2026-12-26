@@ -9,3 +9,6 @@
 - **A maximum principle over the whole group.** "Go to where the noise is largest, and show it must be larger still nearby" is right for any single field. It gives no contradiction, because most of a big ball of boosts lies near its edge.
 - **"No random field at all" by analogy with bounded functions.** The analogy points the other way. See the Weiss example in PROOF.md, section 6.
 - **A timelike control with a narrow envelope.** It leaks a little spacelike momentum, and the total grows again beyond rapidity 3.
+- **"With no fixed vector, the only invariant probability law is the one stuck at zero", for the whole of SO(2,1).** FALSE. In the one-dimensional representation where the time-reversing part flips the sign, a fair coin on +1 and -1 is invariant. True for the part connected to the identity, which is all the proof uses. Spin-2 isn't affected.
+- **"Kicks that feel spin destroy the ring's superposition infinitely fast", as a theorem.** Not proved. Theorem 3 says only that decoherence can't be finite and continuous for every source. For the ring it's a numerical result, for point-like jumps.
+- **"Noise with no memory fails, whatever its statistics."** Too wide. It must also be local, and its decoherence must depend only on the difference. Tumulka's relativistic jumping model has finite rates because its jumps depend on the state.

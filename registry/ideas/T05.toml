@@ -98,7 +98,7 @@ scorer_notes = ["2611.38148 proves no entanglement only for masses separable by 
 
 [[idea]]
 id = "T05-08"
-status = "active"
+status = "done"
 title = "If gravity conserves total momentum exactly, Newtonian attraction must entangle"
 claim = "Any Markovian, position-diagonal, two-body dynamics that gives Newton's law on average and commutes with total momentum entangles some product state, however strong its noise. So a non-entangling Markovian gravity must break momentum conservation."
 why = "Turns a deep choice into a testable pair: give up exact momentum conservation or accept entangling gravity."
@@ -109,6 +109,10 @@ descendant = false
 helps = ["T11", "T17", "T16"]
 scores = [3, 5, 5, 5, 2, 3, 3, 3]
 scorer_notes = ["Appears true with a short partial-transpose proof; Fabiano et al 2603.26075 footnote 5 already covers quadratic x1-x2 noise.", "Checked: branches at equal separation stay coherent, so the partial transpose turns negative whenever V'' is non-zero. Short true proof. Near-corollary of 2603.26075's noise floor; 2311.08971 and 2301.08378 make related conservation claims.", "True: translated branches keep coherence while Newton's curvature gives a negative transpose. Nearly a corollary of 2603.26075, where non-entangling needs nonzero single-body noise. Classical fields can carry the momentum, so payoff is limited."]
+verdict = "changed"
+outcome = "The main point was already published. What's ours: for bodies that start unentangled, if gravity works only by local operations and classical messages, a force that varies with distance makes one body and the total momentum jitter by at least a fixed product (R85). The leak alone can be as small as you like, so there's no fixed minimum."
+prior_check = "Searched the web and arXiv on 26 December 2026, by the author and again by a separate referee. Closest: 2501.13030 Theorem 5 has the headline; 2603.26075, 2605.26215 and 2611.17642 have the memoryless and linear cases. We found no earlier version for any memory."
+no_prediction = "Nothing testable today: the noise it needs measuring is far below what any experiment can reach, and extra noise has many ordinary causes."
 
 [[idea]]
 id = "T05-09"
@@ -543,7 +547,7 @@ scorer_notes = ["2012.01441 and 2511.02683 cover much of this. Minimal set depen
 
 [[idea]]
 id = "T05-48"
-status = "active"
+status = "done"
 title = "If gravity entangles reversibly and is locally measurable, it must be a quantum system"
 claim = "A mediator that entangles two qubits by reversible, continuous, local interactions, and whose joint states with matter are fixed by local measurements, must contain a full qubit. No non-quantum alternative theory of the mediator exists."
 why = "Moonshot. Would upgrade 'gravity is not classical' to 'gravity is quantum', which no entanglement test alone can now claim."
@@ -554,6 +558,10 @@ descendant = false
 helps = ["T11", "T17"]
 scores = [4, 2, 3, 4, 3, 4, 3, 2]
 scorer_notes = ["Galley-Giacomini-Selby 2012.01441 exhibits non-quantum mediators; adding continuity and local tomography may exclude them. Ball lemma tractable, general theorem hard.", "High payoff, but ball state spaces are far from all theories, and the assumptions do much of the work. Krumm-Mueller 1804.05736 already singles out d=3 for reversible circuits; 2012.01441 gives non-classicality only.", "1111.4060 proves only three-dimensional balls entangle directly; mediated mixed-dimension case not found. The ball lemma is doable, but 'no non-quantum theory exists' for all state spaces is far bigger."]
+verdict = "changed"
+outcome = "Half right. A finite mediator that works exactly reversibly and can be fully measured locally must contain a full qubit if it passes any signal or entanglement (R86). But it needn't be only a qubit, so \"no non-quantum mediator exists\" is false. It's still a long way from gravity."
+prior_check = "Searched the web and arXiv on 26 December 2026, by the author and again by a separate referee. Closest: 1111.4060, 2012.01441, 2301.10261 and two Zenodo items from 2026. We found no earlier version of the mediator theorem."
+no_prediction = "It needs perfect reversibility, which no experiment can show."
 
 [[idea]]
 id = "T05-49"
@@ -842,7 +850,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T05-106"
-status = "active"
+status = "done"
 title = "In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?"
 claim = "On a de Sitter background, a completely positive classical-quantum theory whose decoherence kernel is invariant under the full de Sitter group has zero response to traceless conserved sources, as in flat space."
 why = "Our universe is closer to de Sitter than to flat space, and curvature might open an escape because the symmetry group and its unitary representations change."
@@ -857,10 +865,14 @@ spotted_in = "explorations/wave-1/t05-34"
 spotted_by = "T05-34 team, wave 1"
 spark = "The flat proof rests on boosts that fix a spacelike momentum. De Sitter space has no such stabiliser of momentum, so the argument doesn't carry over automatically, but the flat limit suggests the same answer."
 scored_by = "independent scorer, wave 1"
+verdict = "held"
+outcome = "Holds on the whole of de Sitter space (R84). If only the expanding half exists, the exact statement fails, but for steady, slow matter the response left over is absurdly small in one named family of theories. That last part has had no referee."
+prior_check = "Searched the web and arXiv on 26 December 2026, by the author and again by a separate referee. Closest: 2301.00026 and 2203.13187. We found no earlier example."
+no_prediction = "It extends an argument about consistency. It adds nothing to look for beyond wave 1."
 
 [[idea]]
 id = "T05-107"
-status = "active"
+status = "done"
 title = "Can jumpy noise rescue a relativistic classical gravity?"
 claim = "No random field on flat space whose statistics are unchanged by translations, rotations and boosts, Gaussian or not, gives finite, non-zero decoherence to a compact source with a spin-2 part at spacelike momentum. So noise made of rare, wild jumps doesn't escape the wave-1 theorem either."
 why = "The wave-1 no-go needs decoherence that grows like the square of a weak source. Heavy-tailed noise can break that rule while staying finite, and it's the last escape we know of that keeps finite metric noise, exact symmetry and no extra fields."
@@ -875,6 +887,10 @@ spotted_in = "explorations/wave-1/t05-34"
 spotted_by = "T05-34 team, wave 1"
 spark = "Theorem A4 in explorations/wave-1/t05-34 closes infinite Gaussian decoherence by smearing and boosting one source, and the same trick may work on characteristic functions."
 scored_by = "independent scorer, wave 1"
+verdict = "changed"
+outcome = "Two broad kinds of wild noise are ruled out as escapes (R83): noise whose effect grows faster than linearly in a weak source, and jumps sprinkled on points, lines, sheets or walls. Noise with no finite average that's linked across all of space-time is still open."
+prior_check = "Searched the web and arXiv on 26 December 2026, by the author and again by a separate referee. Closest: 1411.5327, gr-qc/0605006 and 2203.13187. The step at one fixed momentum is known. We found no earlier version for whole fields."
+no_prediction = "It closes loopholes in an earlier result and adds no new signal."
 
 [[idea]]
 id = "T05-108"
@@ -1141,3 +1157,149 @@ verdict = "false"
 outcome = "False as worded. Ordinary gravity with a very narrow gap at 10 per millimetre still passes the 2020 torsion balance, with chi-squared up by 5.1 against 6.17 allowed. If the pull may only fall with wavenumber, at least about 0.70 of it must survive there. One AI's fit, not rechecked."
 prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web. No limit for every shape found."
 no_prediction = "It says what an existing experiment can rule out."
+
+[[idea]]
+id = "T05-114"
+title = "Can noise that depends on the matter let a local, relativistic classical gravity drag frames?"
+claim = "Local, memoryless, Lorentz-invariant noise whose strength depends on the matter's own stress tensor can tell a left-spinning ring from a right-spinning one at a finite decoherence rate, but no metric with finite noise that is a linear average of that record has Einstein's frame-dragging response."
+why = "All our no-go results assume that decoherence depends only on the difference between two histories. Matter's own rest frame could cut off the endless range of boosts, so this is the most physical way out that is left."
+first = "Give space-time white noise an extra label v, a unit timelike vector, and couple it to r f(T_mn v^m v^n), where r is the local rest-frame energy density and f is a bump function. Check that the decoherence is finite and separates the rings. Then work out the noise in every covariant metric built linearly from the record."
+kill = "For the first half, an infinite rate for ordinary dust. For the second, one covariant linear average of the record with finite noise and a non-zero frame-dragging response."
+closest = "explorations/wave-2/break-t05-34 has a non-local example that uses the total momentum of all matter. 2203.01332 (opened) classifies memoryless jumping dynamics without relativity. No local relativistic version searched for in depth."
+descendant = true
+helps = ["T16"]
+scores = [3, 4, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Reword before starting. With noise that's always on, the second half looks true. With flashes only where there is matter, it looks false. The question that matters is whether quantum matter allows a silent vacuum, given Myrvold's theorem (1709.03219). Do it with T05-109."]
+spotted_in = "explorations/wave-2/t05-107"
+spotted_by = "T05-107 team, wave 2"
+spark = "The proof for sprinkled jumps fails only if something limits the boosts, and at each point ordinary matter has a rest frame that can."
+scored_by = "independent scorer, wave 2"
+
+[[idea]]
+id = "T05-115"
+title = "Can a noisy, relativistic scalar gravity still bend light?"
+claim = "No classical metric built from a scalar field with exactly Lorentz-invariant noise, sourced only by the trace of matter, has both a finite-variance smeared curvature and a non-zero average bending of light at first order in the mass, even if the metric depends non-linearly on the scalar and its gradient."
+why = "Wave 1 used light bending to rule out trace-only classical gravity, but only for linear theories. A published noise-free scalar theory bends light exactly as Einstein's does. If noise kills that too, light bending becomes a clean test again. If not, only frame dragging is left."
+first = "Take the metric eta + 2 phi eta - 4 phi n n, with n the unit gradient of phi. Add invariant noise with a cut-off, compute the average and variance of the smeared metric around one mass, and follow both as the cut-off is removed."
+kill = "An explicit metric functional and invariant noise law whose smeared curvature has a finite-variance limit and an average deflection that stays above zero."
+closest = "Opened arXiv 1212.0770, eq (27): a noise-free scalar theory with the Schwarzschild metric. 2401.05514 (opened in wave 1) has noise but only a conformally flat metric. No noisy gradient-metric theory found."
+descendant = true
+helps = ["T16", "T17"]
+scores = [2, 5, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Probably true for bell-curve noise at first order in the mass, by a short argument nobody has refereed. It wouldn't make light bending a clean test again, and no published theory hides here."]
+spotted_in = "explorations/wave-2/break-t05-34"
+spotted_by = "T05-34 team, wave 2"
+spark = "The attack on T05-34 found that trace-only gravity gives a bending of 4GM/b if the metric uses the gradient direction, while any exactly invariant Gaussian field has a square of infinite variance."
+scored_by = "independent scorer, wave 2"
+
+[[idea]]
+id = "T05-116"
+title = "How quiet can a mediator be if it isn't quantum?"
+claim = "Take a finite, locally tomographic mediator between two qubits whose motion is continuous but not exactly reversible. If it contains no approximate qubit, the rate at which A can influence B is limited by the square root of the product of the extra decoherence rates of A and B, times a constant that doesn't depend on the mediator's shape or size."
+why = "The exact theorem in T05-48 needs perfect reversibility, which no experiment can show. A version with noise would extend the known force-against-noise limits for classical gravity to every non-quantum mediator, and would give a number to measure."
+first = "Take the d = 5 ball with one clean coupling. Add the least noise that allows a second coupling along another axis, by semidefinite or see-saw optimisation over product states and effects, and compare it with the best classical mediator at the same signal rate. Recover the known classical trade-off first."
+kill = "A family of mediators with no approximate qubit in which the signal rate stays fixed while the decoherence of A times that of B tends to zero."
+closest = "2301.10261 and 2012.01441 (opened) treat classical mediators without a rate. The Kafri-Taylor type of bound covers classical mediators. The case of arbitrary state spaces hasn't been searched beyond T05-48's search."
+descendant = true
+helps = ["T11", "T17"]
+scores = [3, 2, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["Aims at a version experiments could use, but \"no approximate qubit\" isn't defined. Define it first."]
+spotted_in = "explorations/wave-2/t05-48"
+spotted_by = "T05-48 team, wave 2"
+spark = "In T05-48 every step of the proof uses motion both forwards and backwards in time at zero probability. That is the step noise blurs, and the forbidden terms it kills are quadratic, like the known trade-offs."
+scored_by = "independent scorer, wave 2"
+
+[[idea]]
+id = "T05-117"
+title = "Does a wild relativistic tensor field exist at all?"
+claim = "There is no probability law on tensor fields in flat space, unchanged by translations, rotations and boosts, whose curvature has a non-zero spin-2 part at spacelike momentum, even if its values have no finite average."
+why = "It's the one corner left open after jumpy noise was ruled out. A yes would close noisy, difference-only classical gravity in flat space. A no would be an explicit relativistic noise that feels spin with finite decoherence."
+first = "Replace the Poincaré group by a discrete subgroup and ask whether finitely many linear constraints on a finitely generated non-amenable group allow an invariant random solution with infinite mean. Then look for an amenable action of the full group on which Weiss's block construction can run."
+kill = "One invariant law, built by blocks as for random entire functions, with a non-zero spin-2 part at spacelike momentum."
+closest = "1703.08101 and 2507.13182 (opened): translation-invariant random entire functions exist with heavy tails and not with light ones. They use only translations. 1411.5327 settles the finite-dimensional case."
+descendant = true
+helps = ["T11", "T16", "T04"]
+scores = [1, 2, 3, 4, 3, 2, 4, 2]
+scorer_notes = ["A nice maths question that wouldn't change physics. Nobody proposes noise like this."]
+spotted_in = "explorations/wave-2/t05-107"
+spotted_by = "T05-107 team, wave 2"
+spark = "Theorem 2 in explorations/wave-2/t05-107 stops exactly where averages become infinite, which is where Weiss's random entire functions begin to exist."
+scored_by = "independent scorer, wave 2"
+
+[[idea]]
+id = "T05-118"
+status = "done"
+title = "If a classical field keeps exact energy books, can matter move it at all?"
+claim = "Let a quantum particle couple to a classical field z, with energy H(z) = p^2/2m + V(x,z) + E(z). If a completely positive evolution keeps the whole probability distribution of total energy fixed, then a jump from z to z' is possible only between field states whose energy operators H(z) and H(z') share part of their spectrum. So for generic confining potentials, matter can't change the field."
+why = "Momentum conservation only limits how a classical field pushes. Energy conservation might stop matter acting on it altogether, which would force every classical gravity with a responding field to leak energy at a rate one could then bound."
+first = "Prove K H(z) = H(z') K for each branch operator K, then work out the allowed jumps for a harmonic trap whose centre and stiffness are the classical variables."
+kill = "A family of coupled potentials, with different spectra for different field states, whose field still responds to where the particle is while the energy distribution stays exactly fixed."
+closest = "2205.00198 (one probe, conserved quantity that doesn't involve the coupling), 2311.08971 and 2506.15291 section V, which gives a toy model that loses angular momentum. One search for an exact-energy no-go found arguments and examples, no general theorem."
+descendant = true
+helps = ["T11", "T16"]
+scores = [2, 5, 5, 5, 1, 3, 3, 3]
+scorer_notes = ["False as worded, by a short counterexample."]
+spotted_in = "explorations/wave-2/t05-08"
+spotted_by = "T05-08 team, wave 2"
+spark = "In T05-08, exact conservation forced every branch operator to commute with the total momentum. Doing the same for energy gives K H(z) = H(z') K, which has no solution unless the two spectra overlap."
+scored_by = "independent scorer, wave 2"
+verdict = "false"
+outcome = "False as worded. Let the field move as if the particle sat in one energy level. That keeps the total energy exactly, and the field still responds to where the particle is. What seems to survive is that such a field can learn only constants of the motion. Neither argument has been refereed."
+prior_check = "The scorer searched on 26 December 2026 and opened 2311.08971. The counterexample is close to what chemists call surface hopping."
+no_prediction = "It fails as worded, so it says nothing to look for."
+
+[[idea]]
+id = "T05-119"
+status = "done"
+title = "If the universe had a beginning, could a classical metric feel spin after all?"
+claim = "A causal classical theory that exists only on the expanding half of de Sitter space, with finite decoherence unchanged by the de Sitter symmetries, still can't respond to traceless conserved sources."
+why = "The exact no-go in wave-2 T05-106 needs all of de Sitter space, including the contracting half. Our universe has a beginning, so this is the gap that matters. Any response through it is already limited to detail near the horizon scale for a named family of theories."
+first = "At one comoving wavenumber, decompose the invariant kernels on the half-line and apply the log-integral test for causal recorders from wave-2 break-t05-34. Then ask whether the answers for all wavenumbers fit inside the light cone."
+kill = "One explicit causal response on the expanding half, to a traceless source, that passes the trade-off with finite noise and an invariant positive kernel."
+closest = "Opened: arXiv 2301.00026 (horizon decoherence of a quantum field), 2306.00090 (kernels as sums over representations). Neither treats a classical response. explorations/wave-2/t05-106 has the whole-space theorem and the exponential bound."
+descendant = true
+helps = ["T03", "T14"]
+scores = [2, 5, 4, 4, 1, 2, 4, 3]
+scorer_notes = ["Settled by the referee of T05-106, who built an explicit response."]
+spotted_in = "explorations/wave-2/t05-106"
+spotted_by = "T05-106 team, wave 2"
+spark = "Blind sources come with a copy at the antipode. Cut the space in half and neither piece is blind. In a rough numerical test the noise needed on one half grew far more slowly than on the whole space, but didn't settle."
+scored_by = "independent scorer, wave 2"
+verdict = "false"
+outcome = "False. The referee of T05-106 built a causal response on the expanding half, and a fresh agent checked it. It picks out a place. For steady matter slower than light it is still absurdly weak in the one family of theories worked out, and that part has had no referee."
+prior_check = "Four web searches on 26 December 2026 found no earlier example. No papers were opened."
+no_prediction = "The surviving effect is far too small to see."
+
+[[idea]]
+id = "T05-120"
+status = "done"
+title = "Can non-quantum gravity live with quantum matter and still leave empty space quiet?"
+claim = "Take gravity as a classical field on nearly flat space, with matter an ordinary relativistic quantum field. If the joint evolution obeys relativity and causality and leaves empty space undisturbed, then gravity can't keep any record of matter, even if the noise depends on the matter and has a memory. So classical gravity must either heat empty space or give up exact relativity or causality."
+why = "Noise that appears only where there is matter is the most physical way out left by our results. If quantum matter closes it, non-quantum gravity loses its best remaining hiding place. If not, we'd have the first consistent example we know of."
+first = "Try to kill it. Take a free quantum field with a classical pointer field that records it, and look for a relativistic, causal rule whose record operators all leave the vacuum alone, first without memory and then with it."
+kill = "One explicit rule, relativistic and causal, with quantum-field matter, that leaves the vacuum exactly undisturbed and still records something about matter. Or a published theorem that already says all of this."
+closest = "Opened by the wave 2 scorer: Myrvold 1709.03219 rules out a quiet vacuum for memoryless relativistic collapse with ordinary fields. 2610.10980 and 2608.26474 discuss ways round it. We found no version for gravity or for theories with memory. A proper search comes first."
+descendant = true
+helps = ["T16", "T17", "T11"]
+spotted_in = "explorations/wave-2/t05-107"
+spotted_by = "independent scorer, wave 2"
+spark = "While scoring T05-114, the scorer saw that flashes tied to ordinary dust seem to allow frame dragging with a silent vacuum, but that a quantum field has no state where such flashes can be switched off locally."
+notes = "explorations/quiet-vacuum"
+verdict = "known"
+outcome = "False as worded: published theories leave empty space alone and still respond to matter. What survives is narrower. If a lasting classical record responds to matter, and chances are linear in the quantum state, then matter placed in empty space can draw energy from outside in some frame. The maths follows from a 1997 theorem of Kuckert. We found no earlier use of it for classical gravity with memory. No useful heating number came out."
+prior_check = "Searched on 26 December 2026 by a separate agent: arXiv, the web, GitHub and Zenodo. Closest: hep-th/9509155 Theorem 2.1, Myrvold 1709.03219, and a December 2026 note by Caponi (Zenodo 25095780). Several older papers couldn't be opened."
+no_prediction = "With a preferred frame the least glow can be zero, and in the one model we worked out it's far too faint to see."
+
+[[idea]]
+id = "T05-121"
+title = "Can one universal rule for quantum outcomes keep empty space quiet?"
+claim = "Suppose gravity follows an average of matter taken on the past light cone, so it adds no noise. If one universal rule, not linear in the quantum state, decides which measurement outcomes happen, and it obeys relativity and causality, then it can't also leave every state of empty space and slow matter free of heating."
+why = "Gravity that follows an average is the best way out left for non-quantum gravity. It only works if something else decides the outcomes. If no quiet rule can, that way closes too. If one can, we'd have a consistent rival to quantum gravity to test."
+first = "Read 2506.17149, 2611.24227 and 2611.31247 in full and write down what rule they use for outcomes. Then try the simplest state-dependent rule on two entangled detectors and look for faster-than-light signals or heating."
+kill = "A published or explicit rule that is relativistic, causal and universal, and heats nothing."
+closest = "2506.17149, 2611.24227 and 2611.31247 (opened by the escape agent) leave the quantum field version unfinished. 2608.26474 discusses state-dependent collapse. Not searched properly yet."
+spotted_in = "explorations/quiet-vacuum"
+spotted_by = "escape agent, T05-120"
+spark = "The no-go for quiet classical records fails for gravity that follows an average, but it applies again to any linear law that picks the outcomes. That leaves only laws that depend on the state."
+descendant = true
+helps = ["T16", "T11"]

@@ -1,4 +1,4 @@
-"""Checks for T05-107. About a minute: python scripts/verify.py
+"""Checks for T05-107. One to two minutes: python scripts/verify.py
 
 Signature (-,+,+,+). p^2 > 0 is spacelike. These are spot checks: the proofs are in PROOF.md.
 """

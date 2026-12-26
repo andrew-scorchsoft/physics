@@ -58,3 +58,16 @@ where g is the impulse on A and m is the average leak in total momentum. The pro
 **Not done.** No independent referee. Theorem 3's operator-domain details in infinite dimensions are assumed, not proved. Steady-state spectra not attempted.
 
 **Stopped here.** Headline KNOWN. The trade-off for any memory, the exact-conservation theorem and the classification are written up in PROOF.md.
+
+## 26 December 2026, after the referee
+
+An AI referee read the proofs line by line and found no wrong step, but it broke the wording of claims 3 to 3c. I checked each point before changing anything.
+
+- **Entangled starts. The referee is right.** I redid the averages by hand: `Var(dT) = <T^2>(1-w)/w`, which goes to zero for a wide enough centre. I reran `referee/attack.py` and the first part of `referee/attack2.py` and got the same numbers as the report. Claims 3 to 3c are now PROVED for product or separable starts and marked FALSE for entangled ones. The proof itself didn't change.
+- **Claim 1** now says that the field's starting state doesn't depend on the bodies' positions, that conservation holds for every starting state, and that evolution is linear.
+- **Theorem 2** now counts local potentials in Phi.
+- **Proposition 4:** the sentence about removing self-force has gone. I multiplied out the averaged pushes, and they give exactly the wanted potential with nothing left over.
+- **2611.17642: a correction to the "Later searches" note above.** I called it "a determinant bound for Markovian local channels". I reopened it. Eq. (60) is a relation between force-noise spectra, for linear monitoring-and-feedback models with independent local ancillas. It isn't framed as Markovian, so part of claim 3c is already there for linear models. Added to the README, with 2611.31247.
+- The scripts gained only comments saying that they test unentangled starts. `verify.py` still passes.
+
+No referee point was rejected. No second referee has read these changes.

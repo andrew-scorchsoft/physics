@@ -5,6 +5,9 @@
   C  kill test, general: random separable circuits with a classical charge carrier
   D  finite time: two real oscillator-like masses under measure-and-feedback gravity
   E  the bound can be reached, and the numbers quoted in the README
+
+Parts C and D test the trade-off on unentangled starting states only. For entangled starts it is
+FALSE: see PROOF.md section 3 and ../referee/attack.py.
 """
 import sys
 import numpy as np

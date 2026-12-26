@@ -42,3 +42,16 @@
 - Added Corollary 3 (a ball that can be turned freely must have d = 3). It follows in a few lines from what was there. It also bears on T11-09, the nine-dimensional ball, but only when local tomography holds, and T11-09 asks for more than that.
 - Wrote the README, DEAD-ENDS and proposals.
 - Status: finite, exactly reversible, locally tomographic case PROVED on paper by one agent. No referee yet. The best target for a referee is Lemma 2, then section 5.
+
+## 2026-12-26, after the referee
+
+An AI referee read the proofs line by line and found no wrong step in the main theorem or the ball theorem. I checked each point before changing anything, and rejected none.
+
+- **The false short version.** "If A and B become entangled, the A-M and M-B couplings don't commute" is FALSE. I reran `referee/checks.py`: with a go-between that starts as a Bell pair, the couplings commute, nothing signals, and the partial transpose of A and B is -0.5. Claim 1 as proved isn't affected, because section 5 only needs two couplings that clash, on either side. The false version is now in the README, PROOF.md and DEAD-ENDS.
+- **"Couplings" now means everything the allowed motion generates.** The ZZ, ZZ and X-turn example signals 0.92 in the referee's run.
+- **Claim 1c** now says that M is prepared by measuring A or B and keeping the runs that work.
+- **The short answer** now says "by exactly reversible motion". Without that, a phone call would be a counterexample.
+- **PROOF CHANGE, Theorem 2.** The case d = 1 is handled separately, and the one-axis statement has its own short proof. The results don't change.
+- **PROOF CHANGE, section 6.** "The odd balls are real non-quantum examples" had no reason given. I added the referee's argument after working through each step. `referee/nogo_check.py` gives a violation of 2.0 for d = 5 and about zero for d = 3. It covers only models where the coupling is a Hamiltonian σ_z ⊗ h/2, and no separate referee has read it.
+- **Earlier work:** opened 1202.4513, 1610.00682, 2003.07974 and 2511.02683 (abstracts and the statements we cite) and added them. Reopened Han's source file: it does prove that no finite quantum model exists, so the README now says so.
+- No script changed. No second referee has read these changes.

@@ -4,6 +4,7 @@
 2 Kill test K1: can a later source undo the decoherence of an earlier one?
 3 Kill test K2: light bending from a metric made of a trace-sourced scalar.
 4 Kill test K3: covariant spin-2 noise that uses the matter's own rest frame.
+  This tests the boost symmetry of the noise and a toy coherence table, not the whole theory.
 5 The symmetry step, redone from scratch at spacelike and timelike momentum.
 """
 import sys
@@ -182,7 +183,7 @@ check("planted: a frame fixed by hand fails the boost test", fixed_fails)
 # coherence table: Gaussian inside a momentum sector, zero between sectors
 S, sec = rng.normal(size=(12, 5)), rng.integers(0, 3, 12)
 G = np.array([[np.exp(-0.5 * np.sum((S[i] - S[j]) ** 2)) * (sec[i] == sec[j]) for j in range(12)] for i in range(12)])
-check("the table of coherences is positive, so the record is a legal one", np.linalg.eigvalsh(G).min() > -1e-12)
+check("a made-up table with the same block structure (random points, not the theory) is positive", np.linalg.eigvalsh(G).min() > -1e-12)
 
 print("5. The symmetry step")
 
