@@ -75,9 +75,9 @@ state_note = "Several models give an apparent crossing without a sick field, suc
 looked = "2026-12-26"
 latest = ["2607.28721", "2612.35494", "2612.17194", "2609.10133", "2610.14354"]
 flag = "Mostly recent preprints"
-scores = [3, 3, 3, 5, 4, 3, 4]
-scorers = 1
-score_note = "First calculation: scan simple stable theories that can cross and fit public data. Extremely crowded, and 'natural' is arguable."
+scores = [3, 2.5, 2.5, 5, 3.5, 3, 4]
+scorers = 2
+score_note = "Very topical, but natural is a matter of taste and many groups with better tools are working on it."
 
 [[problem]]
 id = "Q0521"
@@ -133,9 +133,9 @@ state = "partly"
 state_note = "2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction."
 looked = "2026-12-26"
 latest = ["2506.18477", "2612.08161", "2612.13793"]
-scores = [2, 4, 3, 5, 2, 3, 4]
-scorers = 1
-score_note = "First calculation: sign-free joint fit to public supernova, BAO and growth data. Crowded, and data can't yet decide."
+scores = [2, 3.5, 2.5, 4.5, 2, 3, 3.5]
+scorers = 2
+score_note = "First calculation: a joint fit with sign-changing exchange. Many groups do this and the answer depends on data choices."
 
 [[problem]]
 id = "Q0524"
@@ -213,9 +213,9 @@ state_note = "Searched work on this 2026 mechanism. 2608.12460 shows only that w
 looked = "2026-12-26"
 context = "non-linear interactions do not reintroduce the additional scalar degree of freedom, analogous to the"
 latest = ["2608.12460", "2604.08659"]
-scores = [3, 4, 5, 2, 5, 5, 2]
-scorers = 1
-score_note = "First calculation: nonlinear constraint count for the five-dimensional action with preferred slices. A finite algebra test that could kill a vacuum-energy proposal."
+scores = [3, 3.5, 4.5, 1.5, 4.5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: a Hamiltonian constraint count at nonlinear order. Finite algebra, though only one new paper asks for it."
 
 [[problem]]
 id = "Q0531"
@@ -233,9 +233,9 @@ state_note = "2009.01720 gives models that cancel vacuum energy with a normal co
 looked = "2026-12-26"
 context_after = "screening comes with its own set of problems pertaining to its UV sensitivity in the non-linear regime"
 latest = ["2009.01720", "2012.03965", "2502.07321"]
-scores = [4, 3, 3, 4, 3, 3, 4]
-scorers = 1
-score_note = "First calculation: extend Weinberg's argument to self-interacting scalars around a point mass and look for an obstruction."
+scores = [3.5, 3, 3, 4, 3.5, 3, 4]
+scorers = 2
+score_note = "First calculation: extend the no-go algebra to screened scalar theories. A wider proof would close a major escape route."
 
 [[problem]]
 id = "Q0532"
@@ -334,9 +334,9 @@ state_note = "2208.11169 and 2604.12587 find that a jump near 20 megaparsecs imp
 looked = "2026-12-26"
 context = "there is also some evidence supporting the existence of the local void model"
 latest = ["2208.11169", "2109.04406", "2604.12587", "2610.04048"]
-scores = [2, 4, 3, 4, 4, 3, 5]
-scorers = 1
-score_note = "First calculation: blinded change-point test on the public distance ladder data with look-elsewhere correction. Quick and useful to the expansion debate."
+scores = [2, 4, 3, 4, 3.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: a blinded change-point test on the public SH0ES data, corrected for having looked in many places."
 
 [[problem]]
 id = "Q0537"

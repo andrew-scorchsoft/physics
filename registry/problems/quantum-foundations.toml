@@ -304,9 +304,9 @@ state = "open"
 state_note = "Searched for exact no-signalling limits in the triangle. Only outer bounds and a conjecture for the classical symmetric set were found (2503.16654). No exact no-signalling set or impossibility proof."
 looked = "2026-12-26"
 latest = ["2503.16654", "2305.03745"]
-scores = [2, 2, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "A known hard problem with only outer bounds; a loop network may have no finite description."
+scores = [1.5, 1.5, 3.5, 3.5, 4, 3.5, 3]
+scorers = 2
+score_note = "Well-known hard problem on network correlations, with no route to exact conditions and no gravity link."
 
 [[problem]]
 id = "Q0738"
@@ -363,9 +363,9 @@ state = "partly"
 state_note = "One class is settled: faces where one party has two settings with two and any number of outcomes are all violated by two qubits (2612.25647, recent preprint). The general two-party case isn't proved."
 looked = "2026-12-26"
 latest = ["2612.25647", "2004.07673"]
-scores = [2, 3, 5, 4, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: enumerate facets of larger two-party polytopes and test quantum violation numerically for a counterexample."
+scores = [1.5, 3, 5, 4, 4, 4.5, 3]
+scorers = 2
+score_note = "First calculation: list facets for larger settings and test each for quantum violation. One unviolated facet settles it."
 race = true
 
 [[problem]]
@@ -405,9 +405,9 @@ state = "partly"
 state_note = "Two independent December 2026 preprints prove it for every distillable state, which covers all entangled qubit pairs (2612.24527, 2612.26335). Bound entangled states are still not covered."
 looked = "2026-12-26"
 latest = ["2612.24527", "2612.26335"]
-scores = [2, 2, 4, 5, 1, 2, 3]
-scorers = 1
-score_note = "December 2026 papers did most of it. The rest hangs on bound entanglement, which is very hard."
+scores = [1.5, 1.5, 4.5, 4.5, 3, 2.5, 2.5]
+scorers = 2
+score_note = "Only bound entangled states remain, and those are the hard part. Little bearing on unification."
 race = true
 
 [[problem]]
@@ -425,9 +425,9 @@ state = "partly"
 state_note = "The exact value is unknown, but 2026 preprints narrowed the bounds: at least 6 pi/11, about 1.7136 (2608.11195), and at most about 1.7799 (2610.24417)."
 looked = "2026-12-26"
 latest = ["2608.11195", "2609.20074", "2610.24417"]
-scores = [1, 3, 5, 4, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: optimise rounding schemes or kernels to tighten the bounds. Exact value is unlikely and fundamental physics gains little."
+scores = [1, 2, 5, 4, 4, 3.5, 3.5]
+scorers = 2
+score_note = "Decades-old constant with fresh bounds from strong groups. An exact value is out of reach."
 race = true
 
 [[problem]]
@@ -446,9 +446,9 @@ state_note = "Weakly entangled pairs need only one bit, and one three-valued mes
 looked = "2026-12-26"
 context = "A case of particular interest is that of partially entangled qubit states"
 latest = ["2207.12457", "2308.10771"]
-scores = [1, 2, 5, 4, 2, 4, 3]
-scorers = 1
-score_note = "First step is a numerical protocol search, already done by others; an exact proof is still missing."
+scores = [1, 2, 5, 4, 3, 3.5, 2.5]
+scorers = 2
+score_note = "Clean, well-known question. Numerics already support yes, so only an exact protocol or proof is left."
 race = true
 
 [[problem]]
@@ -543,9 +543,9 @@ looked = "2026-12-26"
 context = "they do not find a general unitary relation between the states they reconstruct"
 latest = ["2303.14002", "2508.09540", "2612.27338"]
 flag = "A partial answer is older than the source."
-scores = [2, 3, 4, 1, 2, 4, 3]
-scorers = 1
-score_note = "First calculation: apply the known operational frame-change map to the source's setting."
+scores = [1.5, 2.5, 3, 1, 2.5, 3, 2.5]
+scorers = 2
+score_note = "Asked once in a new paper, with no clear test of which rule counts. Existing frameworks partly answer it."
 
 [[problem]]
 id = "Q0757"
@@ -780,9 +780,9 @@ state = "open"
 state_note = "Searched for physical protocols and no-go proofs. The 2026 review (2606.19438) says none of the known realisable processes breaks causal inequalities, and 2502.15579 also calls realisability open."
 looked = "2026-12-26"
 latest = ["2606.19438", "2502.15579"]
-scores = [3, 2, 4, 5, 5, 3, 3]
-scorers = 1
-score_note = "Central in quantum foundations, but what counts as physical is argued over and no principle is agreed."
+scores = [3.5, 1.5, 3.5, 5, 5, 2.5, 3.5]
+scorers = 2
+score_note = "Deep link between causality and quantum theory, named widely, but realisability needs a new physical principle."
 
 [[problem]]
 id = "Q0771"
@@ -819,9 +819,10 @@ state = "open"
 state_note = "Searched for causal inequalities that quantum processes always respect. The 2026 review says several faces are violated but not all are known to be (2606.19438). No proof either way."
 looked = "2026-12-26"
 latest = ["2606.19438", "2403.02749"]
-scores = [2, 4, 5, 2, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: enumerate facets of small causal polytopes and run seesaw optimisation for quantum process violations on each."
+scores = [1.5, 3.5, 5, 2.5, 5, 5, 3]
+scorers = 2
+score_note = "First calculation: list facets of small definite-order sets and bound quantum violations by semidefinite programming."
+race = true
 
 [[problem]]
 id = "Q0773"
@@ -858,9 +859,9 @@ state_note = "Searched for two-use discrimination of quantum operations. The 202
 looked = "2026-12-26"
 context = "general strategies was found in scenarios involving discrimination of unitary channels using only"
 latest = ["2606.19438"]
-scores = [2, 3, 5, 3, 5, 5, 3]
-scorers = 1
-score_note = "First calculation: semidefinite programs on random small channel sets to hunt for a two-use advantage. Clean yes or no."
+scores = [1.5, 3, 5, 3, 5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: search small channel sets by semidefinite programming for a two-use gap. Clean, but far from gravity."
 race = true
 
 [[problem]]

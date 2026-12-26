@@ -250,9 +250,9 @@ state_note = "Lattice work supports trapping by outside confinement in three dim
 looked = "2026-12-26"
 context_after = "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap"
 latest = ["hep-ph/0404058", "hep-ph/0211149"]
-scores = [3, 2, 4, 2, 3, 3, 3]
-scorers = 1
-score_note = "Small five-dimensional lattices could run, but showing massless light on the surface needs large ones."
+scores = [2.5, 1.5, 4, 2, 3.5, 2, 3]
+scorers = 2
+score_note = "Needs large lattice runs in five or six dimensions, and gauge theories there have no known continuum limit."
 
 [[problem]]
 id = "Q0340"
@@ -731,9 +731,9 @@ state_note = "2507.19265 sharpens the simulation side. 2005.12714 gets a value c
 looked = "2026-12-26"
 context = "decisively rules out the experimental measurement"
 latest = ["2507.19265", "2005.12714"]
-scores = [2, 4, 3, 5, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: refit the published heat-capacity table with modern correction exponents and temperature-scale errors. Removes a long-standing clash in critical phenomena."
+scores = [1.5, 3.5, 3, 4.5, 4, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: refit the published flight data with modern correction exponents. Useful, but far from gravity."
 
 [[problem]]
 id = "Q0478"
@@ -851,9 +851,9 @@ looked = "2026-12-26"
 context = "reaches marginality and at smaller values of"
 latest = ["1902.05969", "2011.01959"]
 flag = "Main explanation dates from 2019. Only the leftover jump is still open"
-scores = [2, 3, 3, 2, 2, 4, 3]
-scorers = 1
-score_note = "First calculation: extract spectra on both sides of the remaining jump. Mostly explained in 2019."
+scores = [1.5, 2.5, 2.5, 3, 2.5, 3, 3]
+scorers = 2
+score_note = "Only one leftover jump is unexplained, and it needs heavy numerical bootstrap runs with no gravity link."
 
 [[problem]]
 id = "Q0491"
@@ -870,9 +870,9 @@ state = "open"
 state_note = "We searched for classifications of theories with this much supersymmetry, including ones without a usual formula. We found no proof and no outside candidate."
 looked = "2026-12-26"
 latest = []
-scores = [3, 2, 5, 4, 4, 4, 3]
-scorers = 1
-score_note = "Clean classification for the most symmetric theory; bootstrap can narrow central charges but not exclude strangers."
+scores = [2.5, 2, 5, 4, 3.5, 3.5, 3]
+scorers = 2
+score_note = "Widely believed. Bootstrap constraints help, but a proof covering theories without formulas is distant."
 
 [[problem]]
 id = "Q0494"

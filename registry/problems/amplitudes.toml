@@ -37,9 +37,9 @@ state = "open"
 state_note = "Searched twistor gravity at loop level. 2611.12096 gives two-loop gravity amplitudes with a chiral fermion, but only when all gravitons share one handedness. No mixed-handed twistor loop formula found."
 looked = "2026-12-26"
 latest = ["2611.12096"]
-scores = [4, 2, 4, 4, 4, 3, 4]
-scorers = 1
-score_note = "Big prize, but mixed-handed loop amplitudes have resisted twistor methods for decades."
+scores = [3.5, 1.5, 4, 3.5, 4, 3, 3.5]
+scorers = 2
+score_note = "Mixed-handed gravity loops in twistor space have resisted specialists for years."
 
 [[problem]]
 id = "Q0119"
@@ -96,9 +96,9 @@ state_note = "2202.08280 finds full gravitational amplitudes obey dispersion rel
 looked = "2026-12-26"
 context = "was argued to be controlled by the 'local growth' of the quantum amplitude"
 latest = ["2202.08280", "2102.03122", "2405.10100"]
-scores = [4, 2, 5, 4, 3, 3, 2]
-scorers = 1
-score_note = "Underpins most limits on quantum gravity, but the strict bound has eluded the experts who need it."
+scores = [3.5, 2, 5, 4, 3, 3, 2.5]
+scorers = 2
+score_note = "Many graviton bounds rest on this growth limit. A sharper proof or a borderline amplitude needs a real idea."
 
 [[problem]]
 id = "Q0145"
@@ -116,9 +116,9 @@ state_note = "Searched single-trajectory and infinite-spin amplitudes. 2606.0998
 looked = "2026-12-26"
 context = "there may exist an exact solution with a single trajectory that violates one of the assumptions"
 latest = ["2606.09980", "2612.07430"]
-scores = [3, 3, 5, 3, 4, 5, 3]
-scorers = 1
-score_note = "First calculation: rerun the boundary bootstrap to high precision and guess the residues analytically. Would give a non-string graviton formula."
+scores = [3, 2.5, 5, 3, 4, 4.5, 2.5]
+scorers = 2
+score_note = "Would give a new graviton amplitude beyond strings, but the authors already tried to guess the formula and failed."
 
 [[problem]]
 id = "Q0146"
@@ -154,9 +154,9 @@ state = "partly"
 state_note = "With maximal supersymmetry and extra assumptions, six-point consistency leaves only the Veneziano form (2609.29919). 2610.10712 finds many all-multiplicity completions once spectrum conditions are dropped. No general answer without supersymmetry. These are recent preprints."
 looked = "2026-12-26"
 latest = ["2609.29919", "2610.10712", "2612.00152"]
-scores = [3, 3, 5, 3, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: impose six-point factorisation on bespoke amplitudes with computer algebra and look for survivors."
+scores = [3, 3, 4.5, 3, 2.5, 4.5, 4]
+scorers = 2
+score_note = "First calculation: impose five- and six-point factorisation on wider deformed ansatze. Recent papers have covered part."
 
 [[problem]]
 id = "Q0151"
@@ -174,9 +174,9 @@ state_note = "2610.19149 gives a finite four-dimensional positivity bound for sc
 looked = "2026-12-26"
 latest = ["2610.19149", "2612.37743"]
 flag = "Overlaps with Q0041"
-scores = [4, 2, 4, 5, 4, 4, 5]
-scorers = 1
-score_note = "Needed before any graviton limits apply to our world. Scalar bounds with walls exist; the graviton step needs new theory."
+scores = [4, 2, 4, 4.5, 3.5, 4, 4.5]
+scorers = 2
+score_note = "Our own four dimensions are where bounds matter most. The right finite quantity is unknown, though recent mirror tricks give partial routes."
 
 [[problem]]
 id = "Q0194"
@@ -194,9 +194,9 @@ state_note = "1712.03928 gave detailed one-loop evidence that a finite counterte
 looked = "2026-12-26"
 context = "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function"
 latest = ["1712.03928", "2612.41288"]
-scores = [3, 3, 5, 2, 5, 5, 3]
-scorers = 1
-score_note = "First calculation: match the soft-scalar limits of the new invariants to published one-loop anomalous amplitudes. Bears on hidden finiteness of supergravity."
+scores = [2.5, 3, 5, 2, 5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: fix the function by matching the known one-loop anomalous amplitudes. Precise, but confined to one supergravity."
 
 [[problem]]
 id = "Q0209"
@@ -214,9 +214,9 @@ state_note = "2612.37743 extends the bound from eleven to five dimensions and st
 looked = "2026-12-26"
 context = "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation"
 latest = ["2612.37743", "2612.06779"]
-scores = [5, 3, 5, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: rerun the published supergravity bound with a minimum absorption at small impact parameter. Tests whether consistency alone forces string theory."
+scores = [4, 2.5, 4.5, 3.5, 4, 3.5, 3.5]
+scorers = 2
+score_note = "Would show whether consistency alone reaches the string value, but the bootstrap needs heavy computing and a justified black hole input."
 
 [[problem]]
 id = "Q0210"
@@ -354,9 +354,9 @@ state_note = "For pure gluons, local arrangements are ruled out at two loops wit
 looked = "2026-12-26"
 latest = ["2309.16558", "2609.10693", "2108.03030", "2608.05973"]
 flag = "The strong form looks false for pure gluon theory; the answer depends on whether non-local pieces are allowed"
-scores = [4, 2, 4, 5, 3, 4, 5]
-scorers = 1
-score_note = "Famous gravity-gauge link. Ruled out in local pure-gluon form; supersymmetric cases need very large loop computations."
+scores = [3.5, 1.5, 4, 5, 3, 4, 4.5]
+scorers = 2
+score_note = "Central to the gravity and gauge link, but proving all loop orders is far off and the strong form is partly false."
 race = true
 
 [[problem]]
@@ -430,9 +430,9 @@ state = "partly"
 state_note = "2305.05688 finds that the conditions cut the allowed pion corrections sharply as particles are added. 2612.16426 classifies corrections that keep the zeros for any number, but leaves the double copy test open."
 looked = "2026-12-26"
 latest = ["2305.05688", "2612.16426"]
-scores = [3, 3, 5, 4, 3, 5, 5]
-scorers = 1
-score_note = "First calculation: extend the kinematic relations test of pion corrections to more particles with exact linear algebra."
+scores = [2.5, 3, 4.5, 3.5, 3, 5, 4.5]
+scorers = 2
+score_note = "First calculation: push the pion correction ansatz to eight or ten particles and count surviving solutions."
 
 [[problem]]
 id = "Q0404"
@@ -507,9 +507,9 @@ state_note = "2508.09246 and 2610.01101 derive string formulas from other assump
 looked = "2026-12-26"
 context = "needed to prove the uniqueness of the high-energy limit of the amplitude does not follow from basic principles, and is thus genuinely an extra assumption"
 latest = ["1607.04253", "2508.09246", "2610.01101"]
-scores = [5, 2, 5, 4, 3, 4, 4]
-scorers = 1
-score_note = "Would show strings are forced at high energy. Agents could hunt for counterexample amplitudes, but this is well worked."
+scores = [4, 2.5, 4.5, 3.5, 3, 4, 3.5]
+scorers = 2
+score_note = "First calculation: search for consistent amplitudes with a different high-energy form once the zero assumption is dropped."
 
 [[problem]]
 id = "Q0415"
@@ -527,9 +527,9 @@ state_note = "2610.27084 finds that extra high-energy softness does pick out the
 looked = "2026-12-26"
 context = "to strengthen this conclusion it would be desirable to extend our primal ansatzes both for the closed and open string cases"
 latest = ["2610.27084", "2610.27667"]
-scores = [3, 4, 3, 2, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: build graviton amplitudes from sums of known ones and compare allowed low-energy coefficients with a small bootstrap."
+scores = [3, 3.5, 3, 2.5, 4, 4.5, 4]
+scorers = 2
+score_note = "First calculation: build graviton amplitude families with and without soft behaviour and compare low-energy coefficients."
 
 [[problem]]
 id = "Q0418"
@@ -608,9 +608,9 @@ state_note = "Bootstrap papers now bound the forward cross-section at finite ene
 looked = "2026-12-26"
 context = "the maximal growth rate that can be constructed is tantalizingly close to the proven Jin-Martin upper bound"
 latest = ["2506.04313", "2506.22546"]
-scores = [2, 3, 5, 4, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: optimise the published ansatz amplitudes with a larger basis and extrapolate the growth exponent. Settles a basic field theory gap."
+scores = [2, 2.5, 5, 3.5, 4.5, 4, 4]
+scorers = 2
+score_note = "Primal bootstrap searches could narrow the gap, but convergence is slow and strong groups have larger machines."
 
 [[problem]]
 id = "Q0424"
@@ -871,9 +871,9 @@ looked = "2026-12-26"
 context_after = "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes"
 latest = ["2608.05973", "2612.39333"]
 flag = "Now reachable: the needed integrals were published in December 2026."
-scores = [3, 2, 5, 4, 4, 3, 4]
-scorers = 1
-score_note = "Well-wanted formula and the integrals now exist, but assembling the six-point amplitude is heavy for four cores."
+scores = [2.5, 2, 4.5, 4, 4.5, 3.5, 3]
+scorers = 2
+score_note = "New integrals make it conceivable, but assembling the six-point supergravity amplitude is a large specialist job."
 
 [[problem]]
 id = "Q1000"
@@ -891,9 +891,9 @@ state_note = "No five-loop four-gluon form or no-go proof found. 2609.10693 show
 looked = "2026-12-26"
 context = "known at the four-point level through four loops and for five-point amplitudes at least through two loops"
 latest = ["2609.10693", "2608.05973"]
-scores = [3, 2, 5, 4, 4, 4, 3]
-scorers = 1
-score_note = "Clear and widely wanted, but the ansatz is enormous and experts with clusters have stalled."
+scores = [2.5, 1.5, 5, 4, 4, 4, 3]
+scorers = 2
+score_note = "Specialists have tried for a decade with far more computing. Gravity amplitudes can be found other ways."
 
 [[problem]]
 id = "Q1020"

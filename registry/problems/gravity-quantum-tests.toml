@@ -57,9 +57,9 @@ state = "partly"
 state_note = "1802.01326 gives a semi-analytic formula for real metals said to hold at all separations. It needs the ball to be much larger than about a micrometre, so tiny balls are not covered, and no error bound is proved."
 looked = "2026-12-26"
 latest = ["1802.01326", "2205.10819"]
-scores = [2, 4, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: numerical scattering-matrix Casimir energies for small dielectric spheres, then fit and bound an interpolating formula."
+scores = [1.5, 3.5, 3.5, 2.5, 3.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: fit an interpolating formula to multipole scattering numerics. Practical, though numerics already do the job."
 
 [[problem]]
 id = "Q0278"
@@ -77,9 +77,9 @@ state_note = "Searched for shielded entanglement designs that tolerate placement
 looked = "2026-12-26"
 context = "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield"
 latest = ["2611.05044"]
-scores = [3, 4, 3, 2, 5, 3, 4]
-scorers = 1
-score_note = "First calculation: numerical optimisation of geometry and pulse sequence against Casimir and placement errors. Useful to experiments testing quantum gravity."
+scores = [3, 4, 3.5, 2, 4.5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: optimise layouts and echo sequences numerically against position errors and Casimir forces. Would make a flagship test easier."
 
 [[problem]]
 id = "Q0279"
@@ -97,9 +97,9 @@ state_note = "Searched nuclear clocks and gravity tests. 2610.38832 studies thor
 looked = "2026-12-26"
 context = "Table compares this requirement for candidate nuclear clock systems"
 latest = ["2610.38832", "2508.17538", "2606.11048"]
-scores = [2, 5, 4, 2, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: filter public nuclear data tables for long-lived, drivable, well-shielded isomers and estimate coherence. Direct help for experiment design."
+scores = [2, 5, 4, 1.5, 4.5, 5, 4]
+scorers = 2
+score_note = "First calculation: filter public nuclear data tables by lifetime, linewidth and transition type. Most likely shows few or none qualify."
 
 [[problem]]
 id = "Q0285"
@@ -117,9 +117,9 @@ state_note = "2203.01332 classifies every memoryless rule linking classical and 
 looked = "2026-12-26"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
 latest = ["2203.01332", "2301.10261"]
-scores = [5, 2, 4, 4, 3, 3.5, 4]
-scorers = 5
-score_note = "A full classification would decide whether classical gravity is viable at all. Covariance and the everyday limit are hard to impose."
+scores = [4.5, 2, 4, 4, 3, 3.5, 4]
+scorers = 6
+score_note = "Settles which classical-gravity options tabletop tests must exclude. Keeping full relativity in the classification is the hard part."
 
 [[problem]]
 id = "Q0286"
@@ -137,9 +137,9 @@ state_note = "2611.31247 and 2611.24227 propose causal collapse rules with class
 looked = "2026-12-26"
 context = "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations"
 latest = ["2611.31247", "2611.24227", "2402.17024"]
-scores = [4, 2, 4, 4, 3, 4, 4]
-scorers = 1
-score_note = "Decides whether gravity can stay classical. Checking two unreviewed proposals is feasible; a full law or no-go isn't."
+scores = [4, 2.5, 4, 4, 2.5, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: independently check whether the November 2026 collapse rules conserve energy and avoid signalling beyond weak gravity."
 
 [[problem]]
 id = "Q0290"
@@ -313,9 +313,9 @@ state_note = "2403.03106 derives neutrino decoherence from a gravitational wave 
 looked = "2026-12-26"
 context_after = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
 latest = ["2403.03106", "2610.14144", "2405.05000"]
-scores = [3, 3, 4, 2, 3, 4, 3]
-scorers = 1
-score_note = "First calculation: extend the known noise rate to fast particles and compare with neutrino telescope limits."
+scores = [2.5, 3.5, 3.5, 2, 3, 3.5, 2.5]
+scorers = 2
+score_note = "First calculation: extend the internal-structure decoherence rate to relativistic neutrinos and compare with IceCube. Likely far too small."
 
 [[problem]]
 id = "Q0299"
@@ -353,9 +353,9 @@ state_note = "1404.0624 derives the centre-of-mass equation for many particles, 
 looked = "2026-12-26"
 context = "providing a natural route toward classical localization in many-body contexts"
 latest = ["1404.0624"]
-scores = [3, 4, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: many-particle mean-field stability analysis giving critical mass and settling time, then small numerical simulations."
+scores = [3, 3.5, 4, 2.5, 3.5, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: mean-field critical mass for a many-particle solid sphere under the source's self-gravity rule."
 
 [[problem]]
 id = "Q0310"
@@ -412,9 +412,9 @@ state = "open"
 state_note = "Searched for direct-action forms of general relativity. 2607.21649 reviews the Hoyle-Narlikar theory and 2607.08134 discusses the idea conceptually. Neither gives a full direct-action version of general relativity with waves, or a no-go."
 looked = "2026-12-26"
 latest = ["2607.21649", "2607.08134"]
-scores = [4, 3, 4, 2, 4, 3, 4]
-scorers = 1
-score_note = "Attempt a second-order symmetric-propagator action and test the absorber condition. A no-go or success changes how entanglement tests are read."
+scores = [3.5, 2.5, 4, 2, 4, 3, 3]
+scorers = 2
+score_note = "Would weaken a flagship test of quantum gravity. A second-order direct-action expansion is possible, but the full theory is hard."
 
 [[problem]]
 id = "Q0936"
@@ -528,9 +528,9 @@ state = "open"
 state_note = "No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only."
 looked = "2026-12-26"
 latest = ["2511.02683", "2401.14342", "2612.39828"]
-scores = [4, 3, 3, 4, 4, 3, 4]
-scorers = 1
-score_note = "Redo the two-mass phase with modified propagators from several theories. Likely differences are tiny, but a side-by-side table is wanted."
+scores = [3.5, 3, 3, 4, 4, 3.5, 4]
+scorers = 2
+score_note = "First calculation: redo the two-mass phase with corrected propagators from several quantum gravity proposals. Differences are probably tiny."
 
 [[problem]]
 id = "Q0942"
@@ -588,6 +588,6 @@ looked = "2026-12-26"
 context = "we might consider a straightforward electrostatic analogue of TD's equation"
 latest = ["2203.01982"]
 flag = "The general trade-off in 2203.01982 may make this a short calculation."
-scores = [3, 4, 4, 2, 4, 4, 4]
-scorers = 1
-score_note = "Apply the decoherence and diffusion trade-off to charge and compare with atomic data. Shows how special gravity must be."
+scores = [3, 4, 3.5, 2, 4, 4, 4]
+scorers = 2
+score_note = "First calculation: apply the known decoherence and diffusion trade-off to electric charges, then compare with atomic and trapped-ion limits."

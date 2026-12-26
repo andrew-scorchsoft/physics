@@ -16,9 +16,9 @@ state = "open"
 state_note = "Searched Sorkin-Johnston states with cosmology, power spectra and the microwave background. No computed spectrum compared with data was found since the source."
 looked = "2026-12-26"
 latest = []
-scores = [3, 4, 4, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: mode-by-mode Sorkin-Johnston spectrum for radiation then matter expansion, against the measured tilt and amplitude."
+scores = [3, 4, 3.5, 2, 4, 4, 3]
+scorers = 2
+score_note = "First calculation: the Sorkin-Johnston spectrum in a radiation then matter universe, compared with Planck's near scale-invariance. Fits a laptop."
 
 [[problem]]
 id = "Q0053"
@@ -54,9 +54,9 @@ state = "partly"
 state_note = "A bounce appears in the one-vertex model of quantum-reduced loop gravity (2604.00999), and a spin foam model on two hypercubes resembles one (2402.07984). Neither is the full theory with controlled errors."
 looked = "2026-12-26"
 latest = ["2604.00999", "2402.07984"]
-scores = [4, 2, 3, 5, 3, 3, 4]
-scorers = 1
-score_note = "A long-standing gap for loop gravity, but controlled errors in the full theory are far away."
+scores = [3.5, 1.5, 3, 5, 3.5, 2.5, 4]
+scorers = 2
+score_note = "Long-standing loop gravity problem needing control of the full theory. No small first calculation would settle it."
 
 [[problem]]
 id = "Q0216"
@@ -114,9 +114,9 @@ state_note = "2106.09853 claims an explicit string model of aligned axions meets
 looked = "2026-12-26"
 context = "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation"
 latest = ["2106.09853", "1603.01259", "2608.14780"]
-scores = [4, 2, 4, 4, 3, 3, 4]
-scorers = 1
-score_note = "A verdict would test quantum gravity against inflation, but full control of string examples has eluded experts."
+scores = [3.5, 2, 4, 4.5, 3, 3, 4]
+scorers = 2
+score_note = "Long-disputed test of quantum gravity on inflation. Models can be scanned, but arguments over control never end."
 
 [[problem]]
 id = "Q0346"
@@ -246,9 +246,9 @@ state_note = "2212.00791 shows that a common blinding step biases such measureme
 looked = "2026-12-26"
 context = "using a different type of analysis (likelihood with marginalisation over certain parameters), arrives at a lower dipole significance level of"
 latest = ["2212.00791", "2212.02458", "2401.00888", "2512.14441"]
-scores = [3, 4, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: refit the public quasar table with both statistics and swap choices one at a time. Result may only explain a weak hint."
+scores = [3, 4, 4, 3, 3.5, 4.5, 4]
+scorers = 2
+score_note = "First calculation: run both published statistics on the public quasar sample. The cause of the mismatch should be traceable."
 
 [[problem]]
 id = "Q0552"
@@ -525,9 +525,9 @@ state = "open"
 state_note = "2304.14260 discusses when multi-field black hole models stay calculable, and 2601.08675 computes one loop for gravitational waves with an extra field. We found no one-loop density calculation in a standard two-field model checked on a lattice."
 looked = "2026-12-26"
 latest = ["2304.14260", "2601.08675", "2504.13251"]
-scores = [2, 3, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: one-loop spectrum correction in a standard two-field model from numerical mode functions."
+scores = [2, 3, 4, 3.5, 4, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: one-loop power spectrum in a standard two-field model. Renormalisation arguments make agreement hard, and it stays within inflation."
 
 [[problem]]
 id = "Q0609"

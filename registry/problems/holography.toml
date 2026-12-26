@@ -73,9 +73,9 @@ state = "partly"
 state_note = "2502.01614 evaluates the index at small N and sees deviations from black hole entropy at unequal spins. 2501.17217 conjectures the large-N formula. Imaginary-time geometries for these states are still lacking, says 2602.05979."
 looked = "2026-12-26"
 latest = ["2502.01614", "2501.17217", "2602.05979"]
-scores = [3, 3, 4, 3, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: evaluate the index at unequal spins to larger rank and test for a change of dominance."
+scores = [2.5, 3, 4, 3, 3, 4.5, 3.5]
+scorers = 2
+score_note = "First calculation: expand the exact index at higher rank and look for a transition at fixed rotation potential."
 
 [[problem]]
 id = "Q0078"
@@ -153,9 +153,9 @@ looked = "2026-12-26"
 context_after = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
 latest = ["2610.27097", "2512.19946"]
 flag = "Rests on a recent preprint"
-scores = [3, 3, 4, 3, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: solve the matching equations at small sizes and pair each solution with a known spacetime."
+scores = [2.5, 3, 4, 3, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: match numerical solutions of the matching equations at small sizes to known spacetimes. Recent work has begun this."
 
 [[problem]]
 id = "Q0085"
@@ -173,9 +173,9 @@ state_note = "2402.03977 studies the exact formula with unequal spins and finds 
 looked = "2026-12-26"
 context = "the flat-connection phase of the"
 latest = ["2402.03977", "2104.13932", "2612.17254"]
-scores = [3, 4, 5, 3, 5, 4, 2]
-scorers = 1
-score_note = "First calculation: numerically evaluate the published unequal-spin index at growing rank and fit exponentially small terms against brane actions."
+scores = [2.5, 4, 4.5, 2.5, 4.5, 4, 2.5]
+scorers = 2
+score_note = "First calculation: expand the exact formula numerically at unequal spins and compare the tiny corrections with brane predictions."
 
 [[problem]]
 id = "Q0086"
@@ -313,9 +313,9 @@ state_note = "2504.20227 matches three-point functions for the superstring at se
 looked = "2026-12-26"
 context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
 latest = ["2504.20227", "2510.15732", "2312.05317"]
-scores = [3, 3, 4, 3, 3, 4, 5]
-scorers = 1
-score_note = "First calculation: extend the matched four-point comparison to the next order on both sides, partly automated algebra."
+scores = [3, 2.5, 4, 3.5, 3, 4, 4.5]
+scorers = 2
+score_note = "A checkable exact duality, but further correlators need high-order perturbation theory that specialists are already pushing."
 
 [[problem]]
 id = "Q0096"
@@ -353,9 +353,9 @@ state_note = "Searched conditions for smooth spacetime duals and geometric state
 looked = "2026-12-26"
 context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
 latest = ["2512.24490"]
-scores = [4, 2, 4, 5, 4, 3, 4]
-scorers = 1
-score_note = "A full test for smooth spacetime would be a major step, but no sufficiency proof is in sight."
+scores = [3.5, 1.5, 3, 5, 4, 2.5, 4]
+scorers = 2
+score_note = "Fundamental to emergent space, but proving a list of conditions sufficient is close to proving holography."
 
 [[problem]]
 id = "Q0107"
@@ -373,9 +373,9 @@ state_note = "Searched for sparse spectrum, large gap and deformed symmetric orb
 looked = "2026-12-26"
 context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
 latest = []
-scores = [4, 2, 3, 4, 4, 3, 4]
-scorers = 1
-score_note = "Ties couplings to the existence of a gravity dual, but strong coupling blocks a direct map. Only solvable families are reachable."
+scores = [3.5, 2, 2.5, 4, 4, 3, 3.5]
+scorers = 2
+score_note = "Asks for a map from couplings to gravity duals. Known criteria exist, but strong coupling blocks the calculation."
 
 [[problem]]
 id = "Q0110"
@@ -433,9 +433,9 @@ state_note = "2604.12854 builds a closed mixed-helicity algebra for gravity when
 looked = "2026-12-26"
 context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
 latest = ["2604.12854"]
-scores = [4, 2, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "A consistent two-helicity algebra would be a big step for flat holography, but attempts keep hitting associativity failures."
+scores = [3.5, 2, 4, 3.5, 3, 4, 3.5]
+scorers = 2
+score_note = "Needed if celestial holography is to describe real gravity, but known obstructions block a simple combined algebra."
 
 [[problem]]
 id = "Q0117"
@@ -473,9 +473,9 @@ state_note = "Searched for loop-level consequences of the w(1+infinity) symmetry
 looked = "2026-12-26"
 context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
 latest = ["2609.13381", "2204.05301", "2604.12854"]
-scores = [4, 2, 3, 5, 4, 3, 4]
-scorers = 1
-score_note = "Would show whether the celestial symmetry has content, but genuinely new one-loop relations are hard to find."
+scores = [3.5, 2, 3, 4.5, 4, 3, 3.5]
+scorers = 2
+score_note = "Tests whether the symmetry has content. Relations at tree level seem to repeat soft theorems, and no one-loop target is named."
 
 [[problem]]
 id = "Q0124"
@@ -549,9 +549,9 @@ state = "partly"
 state_note = "2508.14478 applies the copies method to the static patch in three dimensions, 2601.08756 uses real-time copies and 2509.02775 the future boundary. No single derivation settling the rival rules, including the exterior, was found."
 looked = "2026-12-26"
 latest = ["2508.14478", "2601.08756", "2509.02775"]
-scores = [4, 3, 3, 4, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: replica saddle in three-dimensional or two-dimensional de Sitter gravity including the exterior, testing each proposed rule."
+scores = [3.5, 2.5, 3, 4, 3, 3.5, 3.5]
+scorers = 2
+score_note = "Would settle rival entropy rules for expanding space, but the copies method there is itself disputed."
 
 [[problem]]
 id = "Q0129"
@@ -684,9 +684,9 @@ state = "partly"
 state_note = "2612.27348 gives AdS4 gravity solutions with an unbounded spin-two gap, which is the gravity side. No explicit boundary theory was found. 2509.25313 argues such theories conflict with holography, and 2612.24438 disputes a related no-go, so it stays contested."
 looked = "2026-12-26"
 latest = ["2612.27348", "2509.25313", "2512.11031", "2612.24438"]
-scores = [5, 2, 4, 5, 4, 3, 4]
-scorers = 1
-score_note = "Decides whether small extra dimensions are possible at all. Contested, and direct bootstrap bounds are only partial."
+scores = [4.5, 1.5, 4, 5, 4, 2.5, 3.5]
+scorers = 2
+score_note = "Decides whether scale-separated vacua exist, but nobody has a handle on building or excluding such boundary theories."
 
 [[problem]]
 id = "Q0155"
@@ -802,9 +802,9 @@ state_note = "1709.01932 tests the method in a lattice simulation and shows it w
 looked = "2026-12-26"
 context = "it should be possible to read off the black hole geometry from matrices"
 latest = ["1709.01932"]
-scores = [3, 1, 3, 3, 3, 2, 3]
-scorers = 1
-score_note = "Needs supercomputer simulations of large matrices at low temperature."
+scores = [3, 1, 3, 3, 3.5, 1.5, 3]
+scorers = 2
+score_note = "Reaching the clean black hole regime needs large lattice simulations beyond four cores."
 
 [[problem]]
 id = "Q0202"
@@ -924,9 +924,9 @@ state = "open"
 state_note = "Searched for minimum two-point functions at fixed energy. 2508.02895 proposes a related monotonic rule for heavy states, but no general proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2508.02895"]
-scores = [2.5, 4, 4, 2, 4.5, 4, 3.5]
-scorers = 5
-score_note = "Compare two-point functions in stars, shells and black holes at equal energy, seeking a counterexample. Runs easily."
+scores = [2.5, 3.5, 4, 2, 4.5, 4, 3]
+scorers = 6
+score_note = "First calculation: compare correlators in stars, thermal gas and black holes at equal energy, seeking a smaller one."
 
 [[problem]]
 id = "Q0237"
@@ -944,9 +944,9 @@ state_note = "2612.04522 derives the brane expansion from branes for the simples
 looked = "2026-12-26"
 context_after = "for such charges the number (counted with signs) of"
 latest = ["2612.04522", "2611.18539", "2611.17274", "2611.21754"]
-scores = [3, 3, 5, 4, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: compare brane expansions with the low-rank index to higher order and look for a missed term."
+scores = [2.5, 2.5, 4.5, 3.5, 3, 4.5, 4]
+scorers = 2
+score_note = "Checks at low rank are possible, but a proof for the whole count, black holes included, is hard."
 
 [[problem]]
 id = "Q0238"
@@ -1023,9 +1023,9 @@ state_note = "2611.08618 and 2610.27097 find dressed black holes in the related 
 looked = "2026-12-26"
 context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
 latest = ["2611.08618", "2610.27097", "2501.17217", "2612.35637"]
-scores = [3, 3, 4, 2, 5, 4, 2]
-scorers = 1
-score_note = "First calculation: numerically solve the Bethe equations at moderate rank and look for solutions matching the brane-cloud entropy."
+scores = [2.5, 3, 4, 1.5, 4.5, 4, 2]
+scorers = 2
+score_note = "First calculation: numerical Bethe solutions at small size for branches matching the brane cloud. Interesting mainly to index specialists."
 
 [[problem]]
 id = "Q0271"
@@ -1491,9 +1491,9 @@ state_note = "1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4
 looked = "2026-12-26"
 latest = ["1201.5394", "1311.4550"]
 flag = "Both partial answers are older than the source"
-scores = [2, 4, 5, 3, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: solve the coupled angular equations numerically for one Y(p,q) and check protected levels. Tedious and finite, but one technical table."
+scores = [1.5, 3.5, 4.5, 3, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: numerically solve the coupled vibration equations on one Y(p,q) space. Useful, but stays inside one model family."
 
 [[problem]]
 id = "Q0865"
@@ -1553,9 +1553,9 @@ state_note = "2503.05862 and 2511.21809 propose one form of the rule, and 2301.0
 looked = "2026-12-26"
 latest = ["2503.05862", "2511.21809", "2301.08262", "2206.06703", "2612.08194"]
 flag = "The disproof has no known gravity twin"
-scores = [3, 3, 3, 5, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: test the candidate inequalities on charge tables of known holographic theories. Popular topic, and one general version has already failed."
+scores = [3, 2.5, 3, 5, 3, 3.5, 4]
+scorers = 2
+score_note = "Needed to test weak gravity with holography, but rival forms persist and one general version is already disproved."
 
 [[problem]]
 id = "Q0890"
@@ -1612,9 +1612,9 @@ state = "open"
 state_note = "2610.31413 still quotes the best proved limit as c/8.5 and the numerical one as about c/9.1. No argument replacing the geometric trick was found."
 looked = "2026-12-26"
 latest = ["2610.31413"]
-scores = [3, 2, 5, 3, 5, 4, 3]
-scorers = 1
-score_note = "Look for a better extremal functional or geometric averaging. Numbers are clear, but experts have failed to prove the gap."
+scores = [2.5, 2, 5, 3, 5, 4, 2.5]
+scorers = 2
+score_note = "A clean bound on three-dimensional gravity. The missing geometric trick needs an idea, not computing."
 race = true
 
 [[problem]]
@@ -1791,9 +1791,9 @@ state_note = "2512.24490 settles questions for tree graphs and 2601.19979 uses a
 looked = "2026-12-26"
 context = "it suffices to find straddling geodesics forming a graph that cannot be embedded onto"
 latest = ["2512.24490", "2601.19979"]
-scores = [2, 4, 5, 2, 4, 5, 3]
-scorers = 1
-score_note = "Search small graphs by computer for data with no planar network and no certificate. Clear counterexample hunt, narrow topic."
+scores = [1.5, 3.5, 5, 1.5, 4, 5, 2.5]
+scorers = 2
+score_note = "First calculation: random entropy data tested for planar networks and tangled certificates. Finite search, but a narrow graph question."
 
 [[problem]]
 id = "Q0986"
@@ -1810,9 +1810,9 @@ state = "open"
 state_note = "2508.14478 only constrains its formula using these inequalities. 2511.16098 reports that a different, geodesic definition always violates the boosted version in the static patch, so the moving case is the natural test."
 looked = "2026-12-26"
 latest = ["2508.14478", "2511.16098"]
-scores = [2, 5, 5, 2, 4, 5, 2]
-scorers = 1
-score_note = "Search numerically over boosted region pairs for a violation. A single failure settles it, though only for one proposal."
+scores = [2, 5, 5, 2, 4, 4.5, 2]
+scorers = 2
+score_note = "First calculation: search boosted region pairs numerically for a violation. A single counterexample would settle one proposal."
 
 [[problem]]
 id = "Q0991"

@@ -17,9 +17,9 @@ state_note = "2510.09572 reports that gravity anti-screens Yukawa couplings at n
 looked = "2026-12-26"
 context = "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation"
 latest = ["2510.09572", "2612.31072"]
-scores = [4, 2, 3, 4, 3, 3, 4]
-scorers = 1
-score_note = "Sign decides whether asymptotic safety can predict particle masses, but results depend on truncations that agents cannot easily control."
+scores = [3.5, 2, 3, 3.5, 2.5, 3.5, 4]
+scorers = 2
+score_note = "Would let gravity predict particle couplings, but the numbers shift with gauge and truncation, so agreement is unlikely soon."
 
 [[problem]]
 id = "Q0040"
@@ -37,9 +37,9 @@ state_note = "Agreement with string theory has been tested in some highly supers
 looked = "2026-12-26"
 context_after = "According to the String Lamppost Principle, all such"
 latest = ["2411.19155", "2612.25350"]
-scores = [5, 1, 3, 5, 3, 2, 5]
-scorers = 1
-score_note = "The biggest question in the subject, but no proof or outside example is within reach."
+scores = [5, 1, 3, 5, 4, 2, 4.5]
+scorers = 2
+score_note = "The central question of the swampland programme. Any general proof or outside example is far beyond a few days."
 
 [[problem]]
 id = "Q0045"
@@ -255,9 +255,9 @@ state_note = "Searched for unitarity limits on extra-dimensional axions. We foun
 looked = "2026-12-26"
 context = "we may scatter in and out states in the KK-number singlet state"
 latest = ["2505.15884"]
-scores = [2, 4, 4, 2, 5, 4, 3]
-scorers = 1
-score_note = "First calculation: coupled-channel gluon scattering with the heavy tower and power-law running, numerically summed to the string scale."
+scores = [2, 4, 4, 2, 4.5, 4, 2.5]
+scorers = 2
+score_note = "First calculation: a coupled-channel unitarity bound including the tower of heavy gluons with running couplings."
 
 [[problem]]
 id = "Q0358"
@@ -313,9 +313,9 @@ state_note = "Searched for quantum gravity arguments that require unification. W
 looked = "2026-12-26"
 context = "whether or not grand unification of forces is necessary for a consistent realization of the SM in quantum gravity"
 latest = ["2409.01405", "1903.00009"]
-scores = [5, 2, 4, 3, 4, 4, 3]
-scorers = 1
-score_note = "Would say whether unification is forced. Agents could search string models for a counterexample, but consistency proofs are hard."
+scores = [5, 2, 4, 3, 4, 3.5, 3.5]
+scorers = 2
+score_note = "Goes straight to whether the forces must merge. Auditing claimed non-unifying string models is possible, but proof is not."
 
 [[problem]]
 id = "Q0364"
@@ -352,9 +352,9 @@ state = "partly"
 state_note = "2612.19036 compares proton decay across five minimal unified theories and shows one ratio, eta to neutral pion, separates two mechanisms. It covers minimal models, not a full set of decays with nuclear uncertainties."
 looked = "2026-12-26"
 latest = ["2612.19036", "2409.19633"]
-scores = [3, 4, 3, 4, 2, 4, 4]
-scorers = 1
-score_note = "First calculation: propagate current lattice inputs through the main unified models and find which decay ratios separate them."
+scores = [3.5, 3.5, 3.5, 3.5, 2.5, 4, 4]
+scorers = 2
+score_note = "First calculation: decay ratios for the main unified theories with current lattice inputs, asking which can be told apart."
 
 [[problem]]
 id = "Q0368"
@@ -391,9 +391,9 @@ state = "open"
 state_note = "Searched for low-parameter flavour models. 2606.24571 fits nine quantities with seven numbers in an SO(10) model. We found no model covering everything with a prediction later confirmed."
 looked = "2026-12-26"
 latest = ["2606.24571", "2404.06520"]
-scores = [4, 2, 3, 5, 4, 3, 3]
-scorers = 1
-score_note = "Everyone wants it, but success needs a later measurement and thousands of models already compete."
+scores = [4.5, 1.5, 3, 5, 4, 3, 3.5]
+scorers = 2
+score_note = "The flavour puzzle itself. Fits are easy to produce, but a confirmed prediction needs future measurements."
 
 [[problem]]
 id = "Q0372"
@@ -605,9 +605,9 @@ state_note = "2612.33953 claims a grid model of one-sided matter with SU(5) forc
 looked = "2026-12-26"
 latest = ["2612.33953", "2601.04304", "2505.20436", "2603.15985"]
 flag = "Would be close to solved if it holds, but it's a five-day-old unchecked preprint whose long proofs were mostly written by AI"
-scores = [4, 2, 4, 5, 2, 2, 4]
-scorers = 1
-score_note = "Central to whether the Standard Model can emerge, but strong groups are on it and a December preprint claims most of it."
+scores = [4, 1.5, 4, 5, 2, 2, 4]
+scorers = 2
+score_note = "Chiral matter on a lattice is a deep problem. A long new preprint claims much of it and needs expert checking."
 
 [[problem]]
 id = "Q0866"
@@ -704,9 +704,9 @@ state = "partly"
 state_note = "2201.02020 and later work find energy functions whose lowest points sit near useful special values. We found none derived from a specific theory that also fits all the masses."
 looked = "2026-12-26"
 latest = ["2201.02020", "2304.14437", "2601.09542", "2512.24804", "2611.23381"]
-scores = [3, 3, 3, 4, 3, 4, 3]
-scorers = 1
-score_note = "First calculation: scan flux potentials from specific orbifolds and see where the lowest points fall. Fitting all masses as well is much harder."
+scores = [3, 2.5, 3.5, 4, 3, 3.5, 3.5]
+scorers = 2
+score_note = "Would replace a fitted number with a prediction. Finding a potential is easy, but deriving it from a specific theory is not."
 
 [[problem]]
 id = "Q0909"
@@ -743,9 +743,9 @@ state_note = "2612.12244 shows that, for the simplest case, all four balance con
 looked = "2026-12-26"
 latest = ["2612.12244", "2404.08641"]
 flag = "Six-page December 2026 preprint by the source's author"
-scores = [2, 5, 5, 1, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: enumerate small superalgebra representations and test the balance conditions. Easy to search, but few people use this framework."
+scores = [2, 4.5, 4.5, 1, 3, 5, 4]
+scorers = 2
+score_note = "First calculation: enumerate superalgebra representations and solve the four balance conditions. Few physicists use this approach."
 
 [[problem]]
 id = "Q0914"

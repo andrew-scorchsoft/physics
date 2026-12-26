@@ -16,9 +16,9 @@ state = "partly"
 state_note = "2604.11158 finds explicit violations in a time-dependent holographic space, using a different prescription, and 2106.03118 finds violations for the related pseudoentropy. Under the source's own definition, general quantum field theories remain open."
 looked = "2026-12-26"
 latest = ["2604.11158", "2106.03118", "2503.19342"]
-scores = [2, 4, 4, 3, 4, 5, 3]
-scorers = 1
-score_note = "First calculation: evaluate the continued entropy for free massive fields and test the inequality on many interval pairs."
+scores = [2, 4, 4.5, 3, 3.5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: free fermions or a lattice chain, checking the real part of time-like entropy for violations."
 
 [[problem]]
 id = "Q0098"
@@ -96,9 +96,9 @@ state = "partly"
 state_note = "2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found."
 looked = "2026-12-26"
 latest = ["2407.07165", "2601.09987", "2602.04888", "2601.09989", "2508.21823", "2502.09894"]
-scores = [3, 3, 5, 5, 3, 5, 3]
-scorers = 1
-score_note = "First calculation: search shock-wave geometries for a broken multi-region inequality. Failure would be big news, but tests so far pass."
+scores = [2.5, 2.5, 5, 4.5, 3.5, 4.5, 3]
+scorers = 2
+score_note = "Numerical hunts have found no violation, so a proof is needed. Tightens holographic constraints without choosing between theories."
 race = true
 
 [[problem]]
@@ -136,9 +136,9 @@ state = "partly"
 state_note = "2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list."
 looked = "2026-12-26"
 latest = ["2409.17317", "2612.19239", "2601.19979", "2601.02472"]
-scores = [2, 2, 5, 4, 4, 5, 5]
-scorers = 1
-score_note = "A huge finite search over entropy rays; three doubtful ones remain, but completeness needs serious computing."
+scores = [1.5, 2, 5, 3.5, 4, 5, 4.5]
+scorers = 2
+score_note = "First calculation: realise the remaining doubtful rays. Proving completeness is a huge computation."
 race = true
 
 [[problem]]
@@ -156,9 +156,9 @@ state = "open"
 state_note = "Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family."
 looked = "2026-12-26"
 latest = ["2408.04741"]
-scores = [2, 4, 5, 2, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: scan parameters with contraction-map searches and graph counterexamples. Fits the machine, though it stays inside holographic entropy."
+scores = [1.5, 4, 5, 1.5, 4, 5, 4]
+scorers = 2
+score_note = "First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow."
 race = true
 
 [[problem]]
@@ -176,9 +176,9 @@ state = "open"
 state_note = "2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule."
 looked = "2026-12-26"
 latest = ["2511.03779", "2508.14478"]
-scores = [3, 4, 4, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: exact diagonalisation and chord counting for the entropy of a fraction of fermions, against the bilayer rule."
+scores = [3, 3.5, 4, 2, 4, 4, 3]
+scorers = 2
+score_note = "First calculation: exact subsystem entropy in small models and by chord counting, compared with the bilayer curve."
 
 [[problem]]
 id = "Q0131"
@@ -650,9 +650,9 @@ looked = "2026-12-26"
 context = "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example."
 latest = ["2101.03649", "2508.01026"]
 flag = "Not a unification problem; a short, well-defined calculation"
-scores = [1, 5, 5, 2, 5, 4, 4]
-scorers = 1
-score_note = "First calculation: quantum Fisher information for a focused scanning beam and two sources. Very doable, but nothing to do with unification."
+scores = [1, 4.5, 4.5, 1.5, 4.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: quantum Fisher information for a scanned Gaussian beam. Quick, but it has nothing to do with unification."
 
 [[problem]]
 id = "Q0841"

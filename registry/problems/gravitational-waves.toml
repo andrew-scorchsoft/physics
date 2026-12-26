@@ -113,9 +113,9 @@ state_note = "2304.04287 finds that a related symmetry breaks at fifth order in 
 looked = "2026-12-26"
 context = "to obtain the impulse for spinning particles from that of spinless particles at leading"
 latest = ["2304.04287", "2406.17658", "2606.23450", "2502.08961"]
-scores = [2, 3, 4, 3, 2, 4, 3]
-scorers = 1
-score_note = "First calculation: test the shift on known second-order spinning results. Later work already shows related breaking."
+scores = [2, 3, 4, 3.5, 2.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: compare the shift rule with published second-order spinning results term by term. A computing aid, not new physics."
 
 [[problem]]
 id = "Q0382"
@@ -327,9 +327,9 @@ state = "partly"
 state_note = "2405.09687 gets bound-orbit quantities for tilted spins when one body is very light. 2606.24432 says it lays foundations for the general map. No tested general rule was found."
 looked = "2026-12-26"
 latest = ["2405.09687", "2606.24432", "2612.37714"]
-scores = [2, 3, 4, 4, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: match an ansatz for tilted spins to known slow-motion orbit formulas. Heavy but exact algebra."
+scores = [2, 3, 4, 4, 3, 4.5, 3.5]
+scorers = 2
+score_note = "First calculation: test a trial map for tilted spins against published post-Newtonian precessing results. A tool for waveform work."
 
 [[problem]]
 id = "Q0643"
@@ -385,9 +385,9 @@ state = "open"
 state_note = "Searched for coordinate-free energy and angular momentum in post-Newtonian gravity. Only the source 2612.19286, from this month, was found on this."
 looked = "2026-12-26"
 latest = ["2612.19286"]
-scores = [1, 4, 4, 1, 5, 4, 2]
-scorers = 1
-score_note = "First calculation: covariant charge integral at first post-Newtonian order against the known Hamiltonian. Reformulates known results."
+scores = [1, 3.5, 4, 1, 4.5, 4, 2]
+scorers = 2
+score_note = "First calculation: charges at first post-Newtonian order compared with the known Hamiltonian. Mainly a technical convenience."
 
 [[problem]]
 id = "Q0647"
@@ -404,9 +404,9 @@ state = "open"
 state_note = "Searched for overtone instability in modified gravity. 2604.01631 finds strongly suppressed deviations in one other theory, but no general argument for or against was found."
 looked = "2026-12-26"
 latest = ["2404.11110", "2604.01631"]
-scores = [2, 4, 4, 2, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: high-overtone shifts for several modified potentials by WKB and continued fractions, looking for a case under control."
+scores = [2, 3.5, 4, 2.5, 4, 3.5, 4]
+scorers = 2
+score_note = "First calculation: high-overtone shifts for several higher-derivative theories, looking for one that stays controlled."
 
 [[problem]]
 id = "Q0648"

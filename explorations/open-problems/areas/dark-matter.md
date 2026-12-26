@@ -7,20 +7,20 @@
 <a id="q0556"></a>
 ### Q0556 · Can the best relativistic rival to dark matter explain clusters of galaxies?
 
-**68 out of 100 · rank 131 · Partly solved · Not started**
+**69 out of 100 · rank 47 · Partly solved · Not started**
 
 - **The question:** One modified gravity theory replaces dark matter with extra fields and still matches the ripples in the Big Bang's afterglow. Can the same theory, with the same numbers, also account for the mass seen in galaxy clusters and in the colliding Bullet Cluster?
 - **In the authors' words:** "The above set-up does not solve all the observational problems; open issues remain" ... "it is not clear how the theory can explain the behaviour of the bullet cluster and of ordinary galaxy clusters" [2406.01705](https://arxiv.org/abs/2406.01705) (2024), MOND as tensor-vector-scalar gravity.
 - **What would settle it:** Solutions of the theory's full equations for relaxed and colliding clusters, compared with public lensing and X-ray data.
 - **Is it still open?** 2312.00889 solves idealised round clusters of hot gas and finds partial likeness to real ones. We found no fit to real clusters with fixed numbers and no Bullet Cluster solution. Looked on 2026-12-26.
 - **Also named in:** [1112.3960](https://arxiv.org/abs/1112.3960), [1605.04909](https://arxiv.org/abs/1605.04909)
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: solve the round static equations with fixed parameters and fit public X-ray cluster profiles.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3.5, suits ai agents 3, worth it even if we fall short 4. First calculation: static cluster solutions of the AeST theory with fixed numbers against public X-ray and lensing profiles.
 - **Later papers opened:** [2312.00889](https://arxiv.org/abs/2312.00889), [2304.05134](https://arxiv.org/abs/2304.05134)
 
 <a id="q0596"></a>
 ### Q0596 · Why does the strange acceleration in galaxies match the expansion of the universe?
 
-**66 out of 100 · rank 193 · Partly solved · Not started**
+**66 out of 100 · rank 145 · Partly solved · Not started**
 
 - **The question:** Signs of dark matter in galaxies appear below one special acceleration. Its size is close to the speed of light times the expansion rate, and to the scale set by dark energy. Is there a reason, or is it chance?
 - **In the authors' words:** "Whether these numerical coincidences are physically relevant or just true (insignificant) coincidences remains an open question" [1112.3960](https://arxiv.org/abs/1112.3960) (2011), Coincidences.
@@ -32,7 +32,7 @@
 <a id="q0595"></a>
 ### Q0595 · Do galaxies with the right spin emerge from a modified theory of gravity?
 
-**65 out of 100 · rank 221 · Still open · Not started**
+**65 out of 100 · rank 183 · Still open · Not started**
 
 - **The question:** One recent theory matches standard cosmology on large scales and a modified gravity law, MOND, inside galaxies. Nobody has shown that one leads to the other as the universe evolves. Do settled galaxies obeying the MOND rule actually form?
 - **In the authors' words:** "the MOND terms will become relevant and the correspondence with" ... "it would be interesting to check where (and how) quasistatic MONDian sources might emerge in such a setup" [2404.06584](https://arxiv.org/abs/2404.06584) (2024), Conclusion.
@@ -44,7 +44,7 @@
 <a id="q0554"></a>
 ### Q0554 · Why do wiggles in a galaxy's starlight match wiggles in its rotation?
 
-**65 out of 100 · rank 228 · Partly solved · Not started**
+**65 out of 100 · rank 194 · Partly solved · Not started**
 
 - **The question:** Bumps in how a galaxy's light is spread out often have matching bumps in how fast it spins, a pattern called Renzo's rule. This is odd where smooth dark matter should dominate the pull. Is the match real there, and can the way galaxies form explain it?
 - **In the authors' words:** "it is also observed in regions dominated by DM, where it is unclear if correlations due to the formation history can explain this observation" [2406.01705](https://arxiv.org/abs/2406.01705) (2024), Rotation curves at generic radii.
@@ -56,7 +56,7 @@
 <a id="q0574"></a>
 ### Q0574 · Why are pulsing white dwarfs cooling faster than theory says?
 
-**61 out of 100 · rank 363 · Still open · Not started**
+**61 out of 100 · rank 358 · Still open · Not started**
 
 - **The question:** Some dead stars throb with a period that slowly lengthens as they cool. In a few, it lengthens faster than expected, as if something extra carries heat away. Is that axions, or have the pulsations or the stars' insides been modelled wrongly?
 - **In the authors' words:** "any putative deviation between standard stellar theory and observations is unlikely to be very specific" ... "The unsolved puzzle of the period drift of variable WDs" [2401.13728](https://arxiv.org/abs/2401.13728) (2024), Conclusions.
@@ -69,7 +69,7 @@
 <a id="q0004"></a>
 ### Q0004 · Can a flat disc galaxy hold itself up without a dark matter halo?
 
-**60 out of 100 · rank 420 · Still open · Not started**
+**60 out of 100 · rank 419 · Still open · Not started**
 
 - **The question:** Steady solutions for stars moving under their own gravity in general relativity have so far come out much fatter than real disc galaxies. Do very flat, realistic solutions exist at all, and do they need a surrounding dark matter halo to exist?
 - **In the authors' words:** "central open problem to answer the question whether or not it is possible to obtain solutions of the Einstein-Vlasov system which resemble realistic disk galaxies" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Solutions with disk-like morphology.
@@ -81,7 +81,7 @@
 <a id="q0321"></a>
 ### Q0321 · What sets the pattern of cosmic axion strings and the axions they emit?
 
-**60 out of 100 · rank 442 · Still open · Not started**
+**60 out of 100 · rank 441 · Still open · Not started**
 
 - **The question:** If axions are dark matter, tangled threads called axion strings may have made much of it in the early universe. Simulations agree roughly on the lengths of the strings, but not on the energies of the axions given off, so the predicted axion mass is uncertain. Can theory explain both?
 - **In the authors' words:** "we do not have a completely satisfactory analytic understanding of this behavior" ... "It would be interesting to obtain a more theoretical understanding of these distributions" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), QCD Axion DM from strings/domain walls.
@@ -89,6 +89,19 @@
 - **Is it still open?** 2601.19463 studies the emission spectrum of global strings and 2612.31357 starts an effective string description. We found no analytic model that explains both string lengths and axion energies. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 4. Axion mass predictions hang on it, but simulations by large teams still disagree and theory is phenomenological.
 - **Later papers opened:** [2601.19463](https://arxiv.org/abs/2601.19463), [2612.31357](https://arxiv.org/abs/2612.31357)
+
+<a id="q0591"></a>
+### Q0591 · Is there dark matter in the hearts of globular star clusters?
+
+**59 out of 100 · rank 483 · Partly solved · Not started**
+
+- **The question:** Several limits on dark matter and on tiny black holes assume that these dense old star clusters contain it. Nobody has shown that they do. How much could be hiding in their centres?
+- **In the authors' words:** "the constraint relies on the assumption that there are PBHs as dark matter at the cores of globular clusters and it is not known observationally whether dark matter exists in such regions" [1801.05235](https://arxiv.org/abs/1801.05235) (2018), Disruption of neutron stars.
+- **What would settle it:** Models of star motions from Gaia and Hubble and of pulsar timing in several clusters, which separate dark matter from dead stars and give a detection or an upper limit.
+- **Is it still open?** 2203.13735 models star motions in ten clusters, finds no evidence for dark matter and sets upper limits. We found no joint analysis that also uses pulsar timing. Looked on 2026-12-26.
+- **Also named in:** [2203.07984](https://arxiv.org/abs/2203.07984)
+- **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 2.5, suits ai agents 2.5, worth it even if we fall short 4. First calculation: joint fit of star motions and pulsar timing in one cluster. Stellar remnants blur the answer.
+- **Later papers opened:** [2203.13735](https://arxiv.org/abs/2203.13735), [2205.01270](https://arxiv.org/abs/2205.01270)
 
 <a id="q0594"></a>
 ### Q0594 · Is our Milky Way, with its little companion galaxies, an ordinary galaxy?
@@ -146,7 +159,7 @@
 <a id="q0555"></a>
 ### Q0555 · Why does a galaxy's ordinary mass fix its spin speed so precisely?
 
-**57 out of 100 · rank 556 · Partly solved · Not started**
+**57 out of 100 · rank 555 · Partly solved · Not started**
 
 - **The question:** The flat rotation speed of a galaxy follows its total mass of stars and gas along a very tight line, the baryonic Tully-Fisher relation. Does this follow from galaxies forming inside dark matter halos, with the right slope and the tiny scatter?
 - **In the authors' words:** "Originally identified as an empirical relation between a galaxy's luminosity and its HI line-width" ... "Though extensively studied for decades, the physical basis of the relation remains unclear" [1112.3960](https://arxiv.org/abs/1112.3960) (2011), Baryonic Tully--Fisher relation.
@@ -159,7 +172,7 @@
 <a id="q0576"></a>
 ### Q0576 · Could we ever see gravity throbbing because of axion dark matter?
 
-**57 out of 100 · rank 565 · Partly solved · Not started**
+**57 out of 100 · rank 563 · Partly solved · Not started**
 
 - **The question:** If dark matter is a very light axion field, gravity everywhere should pulse at twice the field's own frequency. Does this pulsing, or the field's odd quantum pressure, leave any mark in the cosmos that we could measure?
 - **In the authors' words:** "The gravitational potential oscillates on all scales at twice the Compton frequency" ... "Whether these effects can leave observable signatures remains an important open question in axion cosmology" [2612.36068](https://arxiv.org/abs/2612.36068) (2026), Introduction.
@@ -172,7 +185,7 @@
 <a id="q0560"></a>
 ### Q0560 · Is a bump in pulsar timing data a sign of ultralight dark matter?
 
-**57 out of 100 · rank 568 · Partly solved · Not started**
+**57 out of 100 · rank 567 · Partly solved · Not started**
 
 - **The question:** Extremely light dark matter would make gravity throb at a steady rate and shift the arrival times of pulsar signals. Two sets of pulsar data show a small bump at about the same particle mass. Is it real, or does it come from noise or a single pair of black holes?
 - **In the authors' words:** "we find in favour of the presence of ULDM signal is still inconclusive" ... "We recommend following up on this bump in future work" [2306.16227](https://arxiv.org/abs/2306.16227) (2023), Implications III: dark matter.
@@ -185,7 +198,7 @@
 <a id="q0557"></a>
 ### Q0557 · How much dark matter is there right here, near the Sun?
 
-**56 out of 100 · rank 610 · Partly solved · Not started**
+**56 out of 100 · rank 607 · Partly solved · Not started**
 
 - **The question:** Every laboratory search for dark matter needs its density at our place in the Milky Way, yet star surveys give answers that differ. What is that density once the galaxy's lopsidedness and wobbles are allowed for?
 - **In the authors' words:** "but the situation is not yet settled, and a more precise determination of" ... "the total matter density (including normal matter) averaged over a neighborhood of a few hundred parsecs around the location" [2406.01705](https://arxiv.org/abs/2406.01705) (2024), Determination of the Milky Way parameters.
@@ -198,7 +211,7 @@
 <a id="q0582"></a>
 ### Q0582 · How do gamma rays escape from the brightest quasars?
 
-**56 out of 100 · rank 611 · Partly solved · Not started**
+**56 out of 100 · rank 608 · Partly solved · Not started**
 
 - **The question:** Some powerful quasars are wrapped in ultraviolet light that should absorb gamma rays above about 30 GeV, yet telescopes see them at 400 GeV. Are the rays made further out than thought, or do they slip through by briefly turning into axion-like particles?
 - **In the authors' words:** "observations with IACTs have shown that such an expectation is blatantly wrong, since they have been detected up to 400 GeV" [2205.00940](https://arxiv.org/abs/2205.00940) (2022), Blazarssec4.1.
@@ -210,7 +223,7 @@
 <a id="q0597"></a>
 ### Q0597 · Do faraway star clusters break the main rival to dark matter?
 
-**56 out of 100 · rank 613 · Partly solved · Not started**
+**56 out of 100 · rank 610 · Partly solved · Not started**
 
 - **The question:** The MOND rule says gravity grows stronger than expected when it is very weak. Distant globular star clusters feel such weak gravity, but their stars seem to move at ordinary speeds. Is that a real contradiction once their orbits and history are included?
 - **In the authors' words:** "the situation regarding MOND and the internal dynamics of globular clusters thus remains unclear" [1112.3960](https://arxiv.org/abs/1112.3960) (2011), Star clusters.
@@ -223,7 +236,7 @@
 <a id="q0593"></a>
 ### Q0593 · How much sterile neutrino dark matter did the early universe make?
 
-**56 out of 100 · rank 623 · Partly solved · Not started**
+**56 out of 100 · rank 621 · Partly solved · Not started**
 
 - **The question:** A heavier, almost untouchable cousin of the neutrino could be the dark matter. X-ray searches have nearly closed the window for it, but that verdict rests on a hard calculation in the hot soup of quarks, and different codes disagree. What is the right amount?
 - **In the authors' words:** "There are, however, a number of unsolved problems" ... "The biggest uncertainties probably come from hadronic contributions in the transition region between the quark and hadron phases of the primordial plasma" [1807.07938](https://arxiv.org/abs/1807.07938) (2018), Uncertainties and Open Questions.
@@ -236,7 +249,7 @@
 <a id="q0348"></a>
 ### Q0348 · Could dark matter that releases energy on impact explain the LZ event?
 
-**55 out of 100 · rank 652 · Partly solved · Not started · Others may be racing for it**
+**55 out of 100 · rank 650 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** The LZ detector reported an event that might be dark matter. If dark matter comes in two slightly different masses, the heavier could turn into the lighter and hand energy to an atom. Can a model that also gives neutrinos their masses leave enough of the heavier kind alive today to do this?
 - **In the authors' words:** "scattering could also account for the LZ observation which would require a different cosmological history with freeze-in being favoured" ... "We defer the detailed study of such extensions of this model to future work" [2612.27388](https://arxiv.org/abs/2612.27388) (2026), Conclusions.
@@ -245,23 +258,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 3. First calculation: rate equations for the excited state after freeze-out plus a recoil fit. One event, and many teams are rushing.
 - **Later papers opened:** [2612.40034](https://arxiv.org/abs/2612.40034), [2609.35650](https://arxiv.org/abs/2609.35650), [2609.15027](https://arxiv.org/abs/2609.15027)
 
-<a id="q0591"></a>
-### Q0591 · Is there dark matter in the hearts of globular star clusters?
-
-**54 out of 100 · rank 699 · Partly solved · Not started**
-
-- **The question:** Several limits on dark matter and on tiny black holes assume that these dense old star clusters contain it. Nobody has shown that they do. How much could be hiding in their centres?
-- **In the authors' words:** "the constraint relies on the assumption that there are PBHs as dark matter at the cores of globular clusters and it is not known observationally whether dark matter exists in such regions" [1801.05235](https://arxiv.org/abs/1801.05235) (2018), Disruption of neutron stars.
-- **What would settle it:** Models of star motions from Gaia and Hubble and of pulsar timing in several clusters, which separate dark matter from dead stars and give a detection or an upper limit.
-- **Is it still open?** 2203.13735 models star motions in ten clusters, finds no evidence for dark matter and sets upper limits. We found no joint analysis that also uses pulsar timing. Looked on 2026-12-26.
-- **Also named in:** [2203.07984](https://arxiv.org/abs/2203.07984)
-- **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 2, worth it even if we fall short 4. First calculation: fit star motions in public Gaia data for a few clusters with separate dark components. Dead stars mimic the signal.
-- **Later papers opened:** [2203.13735](https://arxiv.org/abs/2203.13735), [2205.01270](https://arxiv.org/abs/2205.01270)
-
 <a id="q0571"></a>
 ### Q0571 · Where do the extra high-energy positrons in cosmic rays come from?
 
-**54 out of 100 · rank 720 · Partly solved · Not started**
+**54 out of 100 · rank 717 · Partly solved · Not started**
 
 - **The question:** More antimatter electrons reach Earth at high energy than collisions of ordinary cosmic rays should make. Do they come from nearby pulsars, from dark matter particles destroying each other, or from an error in how we model their journey?
 - **In the authors' words:** "Although the source of these positrons is not known, it has been suggested in numerous articles that this signal could be the product of dark matter annihilations" [hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175) (2004), The positron excess.
@@ -274,7 +274,7 @@
 <a id="q0561"></a>
 ### Q0561 · Why do galaxies of the same size have such different centres?
 
-**54 out of 100 · rank 728 · Partly solved · Not started**
+**54 out of 100 · rank 727 · Partly solved · Not started**
 
 - **The question:** Galaxies with the same top rotation speed can differ about threefold in how fast they spin near the middle. Can exploding stars that push gas around reshape dark matter enough to explain both extremes, or is something else needed?
 - **In the authors' words:** "the spread in the velocity at 2 kpc is a factor of" ... "It is unclear whether feedback prescriptions can account for such a scatter" [1705.02358](https://arxiv.org/abs/1705.02358) (2017), Baryon feedback.
@@ -286,7 +286,7 @@
 <a id="q0570"></a>
 ### Q0570 · Do the hearts of galaxy clusters hold less dark matter than predicted?
 
-**53 out of 100 · rank 748 · Partly solved · Not started**
+**53 out of 100 · rank 744 · Partly solved · Not started**
 
 - **The question:** Simulations say dark matter should pile up steeply in the middle of a galaxy cluster, but some lensing studies found gentler slopes. Is there a true shortfall once the central galaxy's stars and the cluster's shape are modelled properly?
 - **In the authors' words:** "it is unclear whether there is agreement with the predicted profiles in the cores of clusters" ... "Gravitational lensing measurements appear to be in conflict with cuspy profiles" [hep-ph/0404175](https://arxiv.org/abs/hep-ph/0404175) (2004), The Scale of Galaxy Clusters.
@@ -298,7 +298,7 @@
 <a id="q0598"></a>
 ### Q0598 · Can a special polarised dark matter settle into galaxies the right way?
 
-**53 out of 100 · rank 749 · Partly solved · Not started**
+**53 out of 100 · rank 745 · Partly solved · Not started**
 
 - **The question:** In one idea, dark matter responds to gravity rather as glass responds to an electric field, which would explain why galaxies follow a simple rule. It works only if this matter stays nearly still and thinly spread. Would it really end up like that as galaxies form?
 - **In the authors' words:** "it remains to be seen whether such a configuration would be a natural outcome of structure formation within this model" ... "The presence of this stationary DM fluid being necessary to reproduce Milgrom's law in stellar systems" [1112.3960](https://arxiv.org/abs/1112.3960) (2011), Dipolar dark matter.
@@ -310,7 +310,7 @@
 <a id="q0562"></a>
 ### Q0562 · How strongly can dark matter particles bounce off each other in small galaxies?
 
-**53 out of 100 · rank 755 · Partly solved · Not started**
+**53 out of 100 · rank 750 · Partly solved · Not started**
 
 - **The question:** Collisions between dark matter particles first spread out a galaxy's centre, but too many make it collapse inwards and become very dense. What is the largest collision rate that small galaxies allow before that collapse contradicts what we see?
 - **In the authors' words:** "cores needed to resolve dwarf-scale anomalies" ... "due to core collapse producing a too-cuspy profile---remains unknown" [1705.02358](https://arxiv.org/abs/1705.02358) (2017), Halo density profiles.
@@ -322,7 +322,7 @@
 <a id="q0565"></a>
 ### Q0565 · How quickly does a collapsing cloud of dark matter forget how it began?
 
-**52 out of 100 · rank 775 · Partly solved · Not started**
+**52 out of 100 · rank 772 · Partly solved · Not started**
 
 - **The question:** As dark matter falls together, its particles' places and speeds get stirred until fine detail is lost. Computer simulations use far too few particles, which adds stirring of its own. How fast is the real mixing?
 - **In the authors' words:** "it quantifies the divergence of orbits in phase space" ... "An open problem is how rapidly a collapsed system achieves efficient phase space mixing since discreteness noise in N-body simulations could be dominant" [2112.05165](https://arxiv.org/abs/2112.05165) (2021), Deformation and evolution in phase space.
@@ -334,7 +334,7 @@
 <a id="q0575"></a>
 ### Q0575 · Is the young neutron star in Cassiopeia A cooling as fast as claimed?
 
-**52 out of 100 · rank 776 · Partly solved · Not started**
+**52 out of 100 · rank 773 · Partly solved · Not started**
 
 - **The question:** X-ray images suggested that this neutron star's surface is cooling quickly, which would reveal superfluid matter inside it or limit axions. The size of the drop is disputed, and published limits do not agree. How fast is it cooling, and what does that rule out?
 - **In the authors' words:** "to contribute significantly after all, the constraint on the neutron coupling would improve, not diminish" ... "we do not know how to interpret these results except in a broad order-of-magnitude sense" [2401.13728](https://arxiv.org/abs/2401.13728) (2024), Young neutron star in the SN remnant Cassiopeia A.
@@ -346,7 +346,7 @@
 <a id="q0573"></a>
 ### Q0573 · What does the 1987 supernova really tell us about axions?
 
-**51 out of 100 · rank 810 · Partly solved · Not started**
+**51 out of 100 · rank 807 · Partly solved · Not started**
 
 - **The question:** Axions escaping from the exploding star would have cut short its burst of neutrinos. This has long been used to limit how strongly axions touch protons and neutrons, but dense nuclear matter is poorly understood. What is the trustworthy limit?
 - **In the authors' words:** "longstanding problems that still needs a detailed solution is a reliable understanding of the impact of the observed neutrino signal from SN 1987A on the axion-nucleon coupling" [2003.01100](https://arxiv.org/abs/2003.01100) (2020), Concluding remarks and desiderata.
@@ -360,7 +360,7 @@
 <a id="q0572"></a>
 ### Q0572 · How many heavy quarks left over from an axion theory would survive today?
 
-**50 out of 100 · rank 821 · Partly solved · Not started**
+**50 out of 100 · rank 819 · Partly solved · Not started**
 
 - **The question:** A popular family of axion theories needs a new heavy quark that may be stable. Leftover ones would be locked inside strange heavy atoms, but estimates of their number differ enormously. How many would survive the early universe and end up in ordinary matter?
 - **In the authors' words:** "Even if consensus on how to estimate reliably" ... "all estimates suggest that present concentrations would still be rather large, at least" [2003.01100](https://arxiv.org/abs/2003.01100) (2020), KSVZ-like scenarios.
@@ -373,7 +373,7 @@
 <a id="q0601"></a>
 ### Q0601 · Is quasar flickering caused by a hidden population of dark, star-sized objects?
 
-**50 out of 100 · rank 822 · Partly solved · Not started**
+**50 out of 100 · rank 820 · Partly solved · Not started**
 
 - **The question:** Some astronomers argue that slow changes in the brightness of distant quasars come from dark bodies of about the Sun's mass drifting across our view. If so, they could be black holes from the Big Bang. Do the light curves need them, or do the quasars simply vary?
 - **In the authors' words:** "his later analysis yielded a lower density" ... "The status of this claim remains unclear" [2002.12778](https://arxiv.org/abs/2002.12778) (2020), Quasar microlensing and millilensing.
@@ -385,7 +385,7 @@
 <a id="q0599"></a>
 ### Q0599 · Does a hidden symmetry explain why weak gravity in galaxies looks different?
 
-**49 out of 100 · rank 838 · Still open · Not started**
+**49 out of 100 · rank 837 · Still open · Not started**
 
 - **The question:** The equation for MOND, a rival to dark matter, does not change in form when space is stretched by different amounts at different places. This happens only at the weakest gravity and in exactly three dimensions of space. Does the symmetry point to a deeper theory?
 - **In the authors' words:** "field equation in the MOND limit is conformally invariant in three spatial dimensions" ... "The full significance of this result is unclear, but it should be recalled that much of modern physics rests upon just such symmetry principles" [astro-ph/0204521](https://arxiv.org/abs/astro-ph/0204521) (2002), The Bekenstein-Milgrom theory.
@@ -397,7 +397,7 @@
 <a id="q0569"></a>
 ### Q0569 · How does matter clump at medium scales if dark matter is wave-like?
 
-**49 out of 100 · rank 852 · Partly solved · Not started**
+**49 out of 100 · rank 851 · Partly solved · Not started**
 
 - **The question:** Shortcut formulas predict how matter clumps between the scale of single galaxies and that of the whole cosmic web, but they were tuned only to standard dark matter. How must they change for ultralight, wave-like or mixed dark matter?
 - **In the authors' words:** "CDM models in the quasi-linear regime is an important open problem and should be investigated further using simulations" ... "particularly important to search for evidence of sub-dominant ULAs" [2111.01199](https://arxiv.org/abs/2111.01199) (2021), One-to-Two Halo Term Smoothing.
@@ -409,7 +409,7 @@
 <a id="q0592"></a>
 ### Q0592 · How tightly packed is a dark matter halo of a given mass and age?
 
-**49 out of 100 · rank 861 · Partly solved · Not started**
+**49 out of 100 · rank 860 · Partly solved · Not started**
 
 - **The question:** Dark matter halos are denser in the middle when they are smaller or formed earlier, but simulations disagree on the exact trend for the rarest and the smallest. Is there one formula, based on how each halo grew, that works for all?
 - **In the authors' words:** "The concentration-mass-redshift relation for dark matter halos is still an open problem" [2209.09907](https://arxiv.org/abs/2209.09907) (2022), Halo concentration.
@@ -422,7 +422,7 @@
 <a id="q0365"></a>
 ### Q0365 · Can one early-universe story give heavy Higgsinos and the excess of matter?
 
-**48 out of 100 · rank 866 · Partly solved · Not started**
+**48 out of 100 · rank 865 · Partly solved · Not started**
 
 - **The question:** Heavy Higgsinos, supersymmetric partners of the Higgs, are a dark matter candidate linked to an event in the LZ detector and to unified forces. Getting the right amount seems to need a cool restart after inflation, which makes it harder to explain why matter outnumbers antimatter. Can one worked-out history do both?
 - **In the authors' words:** "realizing both the heavy-Higgsino dark-matter abundance and successful baryogenesis is left for future work" [2610.01613](https://arxiv.org/abs/2610.01613) (2026), Cosmology.
@@ -434,7 +434,7 @@
 <a id="q0553"></a>
 ### Q0553 · Could dark matter be a tight ball of six ordinary quarks?
 
-**48 out of 100 · rank 871 · Partly solved · Not started**
+**48 out of 100 · rank 870 · Partly solved · Not started**
 
 - **The question:** Two up, two down and two strange quarks might bind into one compact particle that hides from detectors. Does the theory of the strong force really give it a binding energy large enough to last, and couplings to ordinary particles small enough to have been missed?
 - **In the authors' words:** "it remains to be seen whether QCD predicts both the large" ... "Future progress in lattice QCD calculations could help resolve this issue" [2406.01705](https://arxiv.org/abs/2406.01705) (2024), QCD bound states: hexa-quark DM?.

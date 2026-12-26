@@ -213,9 +213,9 @@ state = "open"
 state_note = "Searched for modular strong CP models with two Higgs phases. 2505.20395 is related but does not settle the vacuum phases with supersymmetry breaking included."
 looked = "2026-12-26"
 latest = ["2505.20395", "2505.05142"]
-scores = [3, 4, 4, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: minimise the two-Higgs potential with modular soft terms and read off the phase sum. Could sink or save a class of axion-free models."
+scores = [2.5, 4, 4, 2, 4, 4, 2.5]
+scorers = 2
+score_note = "First calculation: minimise the two-Higgs potential with supersymmetry breaking and find the leftover phase. Decides one model class."
 
 [[problem]]
 id = "Q0336"
@@ -271,9 +271,9 @@ state = "open"
 state_note = "Searched for Froggatt-Nielsen fits with flavour data. 2412.19484 fits masses only and 2402.16940 matches such models to low-energy operators. We found no joint fit of the good charge patterns to rare decays."
 looked = "2026-12-26"
 latest = ["2610.38705", "2412.19484", "2402.16940"]
-scores = [2, 4, 4, 2, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: average each charge pattern's unknown coefficients and compare with public rare-decay limits."
+scores = [2, 4, 3.5, 2, 4, 4.5, 4]
+scorers = 2
+score_note = "First calculation: sample order-one numbers for each charge pattern against public flavour limits. Answers depend on priors."
 
 [[problem]]
 id = "Q0342"
@@ -346,9 +346,9 @@ state = "open"
 state_note = "Searched for simulation-based inference with coverage near the Standard Model. 2612.05582 improves intervals and 2507.02032 nears optimal sensitivity, both for off-shell single-Higgs measurements. We found no coverage test for pair production at upgraded-collider data size."
 looked = "2026-12-26"
 latest = ["2612.05582", "2610.30245", "2507.02032"]
-scores = [1, 2, 3, 3, 4, 3, 4]
-scorers = 1
-score_note = "Coverage tests need heavy network training. A technique, not physics."
+scores = [1, 2.5, 3, 2.5, 4, 3, 3.5]
+scorers = 2
+score_note = "First calculation: coverage tests on simulated Higgs pairs. An analysis tool, not a physics answer."
 
 [[problem]]
 id = "Q0351"
@@ -681,9 +681,9 @@ state_note = "A special symmetry of the nuclear force explains cases with no mag
 looked = "2026-12-26"
 latest = ["2606.17148", "2610.06791", "2405.10268"]
 flag = "May just be where a phase-shift difference crosses a special value."
-scores = [1, 5, 3, 2, 3, 4, 2]
-scorers = 1
-score_note = "First calculation: plot magic from public nucleon phase shifts and locate the crossing. Probably a coincidence of phases."
+scores = [1, 5, 3, 1.5, 3, 3.5, 2]
+scorers = 2
+score_note = "First calculation: vary phase shifts and see whether the 128 MeV zero moves. Probably an accidental crossing."
 
 [[problem]]
 id = "Q0809"
@@ -741,9 +741,9 @@ state_note = "2501.17036 calculates the leading powers for masses and similar qu
 looked = "2026-12-26"
 context = "with different values of the exponent"
 latest = ["2501.17036", "2501.19162"]
-scores = [1, 2, 4, 4, 3, 2, 4]
-scorers = 1
-score_note = "Heavy lattice perturbation theory left to specialists, important only for the muon prediction."
+scores = [1, 2, 4, 4, 3, 2.5, 4]
+scorers = 2
+score_note = "Matters for muon precision, but rooted quarks and current operators need expert lattice perturbation theory and unpublished data."
 
 [[problem]]
 id = "Q0819"

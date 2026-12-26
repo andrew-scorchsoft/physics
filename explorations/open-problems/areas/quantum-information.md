@@ -7,82 +7,44 @@
 <a id="q0102"></a>
 ### Q0102 · Do holographic entropy rules still apply when spacetime is changing?
 
-**76 out of 100 · rank 22 · Partly solved · Not started · Others may be racing for it**
+**70 out of 100 · rank 41 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** For spacetimes that do not change in time, a large set of inequalities limits how different regions can be entangled. The proofs do not carry over to changing spacetimes such as a forming black hole. Do all the same inequalities hold there?
 - **In the authors' words:** "a rigorous proof of all holographic entropy inequalities in a general bulk spacetime without any topological or geometrical restrictions remains an open question" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Conclusion and discussion.
 - **What would settle it:** A general proof for changing spacetimes, or one that breaks a known inequality.
 - **Is it still open?** 2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found. Looked on 2026-12-26.
 - **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287), [2203.07117](https://arxiv.org/abs/2203.07117)
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 5, worth it even if we fall short 3. First calculation: search shock-wave geometries for a broken multi-region inequality. Failure would be big news, but tests so far pass.
+- **Scores:** step towards unification 2.5, chance of real progress by ai agents 2.5, clear finish line 5, do physicists want it? 4.5, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 3. Numerical hunts have found no violation, so a proof is needed. Tightens holographic constraints without choosing between theories.
 - **Later papers opened:** [2407.07165](https://arxiv.org/abs/2407.07165), [2601.09987](https://arxiv.org/abs/2601.09987), [2602.04888](https://arxiv.org/abs/2602.04888), [2601.09989](https://arxiv.org/abs/2601.09989), [2508.21823](https://arxiv.org/abs/2508.21823), [2502.09894](https://arxiv.org/abs/2502.09894)
-
-<a id="q0109"></a>
-### Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?
-
-**71 out of 100 · rank 69 · Still open · Not started · Others may be racing for it**
-
-- **The question:** Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?
-- **In the authors' words:** "We conjecture a multi-parameter generalization of the toric inequalities of" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Abstract or front matter.
-- **What would settle it:** A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest.
-- **Is it still open?** Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: scan parameters with contraction-map searches and graph counterexamples. Fits the machine, though it stays inside holographic entropy.
-- **Later papers opened:** [2408.04741](https://arxiv.org/abs/2408.04741)
-
-<a id="q0108"></a>
-### Q0108 · What are all the entropy rules for six regions in a holographic universe?
-
-**71 out of 100 · rank 71 · Partly solved · Not started · Others may be racing for it**
-
-- **The question:** In spaces with a gravity twin, the entanglement entropies of several regions obey extra inequalities. All are known for up to five regions. For six regions, 1877 new independent ones have been found by computer search. Is that the full list, and what is the pattern for any number?
-- **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
-- **What would settle it:** A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them.
-- **Is it still open?** 2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list. Looked on 2026-12-26.
-- **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
-- **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 5. A huge finite search over entropy rays; three doubtful ones remain, but completeness needs serious computing.
-- **Later papers opened:** [2409.17317](https://arxiv.org/abs/2409.17317), [2612.19239](https://arxiv.org/abs/2612.19239), [2601.19979](https://arxiv.org/abs/2601.19979), [2601.02472](https://arxiv.org/abs/2601.02472)
-
-<a id="q0840"></a>
-### Q0840 · How sharp can a scanning light microscope get before quantum physics stops it?
-
-**71 out of 100 · rank 73 · Still open · Not started**
-
-- **The question:** Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?
-- **In the authors' words:** "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example." ... "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions." [2607.21524](https://arxiv.org/abs/2607.21524) (2026), sec_confocal.
-- **What would settle it:** A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting.
-- **Is it still open?** Searched for the quantum limit with scanned light. 2101.03649 simulates a scanning microscope with mode sorting, without the quantum limit. 2508.01026 gives limits for a different imaging method. Looked on 2026-12-26.
-- **Scores:** step towards unification 1, chance of real progress by ai agents 5, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 4. First calculation: quantum Fisher information for a focused scanning beam and two sources. Very doable, but nothing to do with unification.
-- **Later papers opened:** [2101.03649](https://arxiv.org/abs/2101.03649), [2508.01026](https://arxiv.org/abs/2508.01026)
-- **Note from the check:** Not a unification problem; a short, well-defined calculation.
 
 <a id="q0097"></a>
 ### Q0097 · Does entanglement across time obey the same key rule as entanglement across space?
 
-**69 out of 100 · rank 111 · Partly solved · Not started**
+**68 out of 100 · rank 73 · Partly solved · Not started**
 
 - **The question:** Entanglement entropy between regions of space obeys a basic inequality called strong subadditivity. Extending it to regions separated in time gives complex numbers. In holographic theories the real part seems to keep the inequality. Does it in every quantum field theory?
 - **In the authors' words:** "It would be very interesting to understand if this subadditivity is a feature of holographic setups, or extends to the analytic continuation of entanglement entropy in general quantum field theories" [2507.17847](https://arxiv.org/abs/2507.17847) (2025), Outlook.
 - **What would settle it:** A proof from general principles, or a simple theory such as free particles in which the inequality fails.
 - **Is it still open?** 2604.11158 finds explicit violations in a time-dependent holographic space, using a different prescription, and 2106.03118 finds violations for the related pseudoentropy. Under the source's own definition, general quantum field theories remain open. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3. First calculation: evaluate the continued entropy for free massive fields and test the inequality on many interval pairs.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 2.5. First calculation: free fermions or a lattice chain, checking the real part of time-like entropy for violations.
 - **Later papers opened:** [2604.11158](https://arxiv.org/abs/2604.11158), [2106.03118](https://arxiv.org/abs/2106.03118), [2503.19342](https://arxiv.org/abs/2503.19342)
 
-<a id="q0127"></a>
-### Q0127 · Does a solvable quantum model confirm the entropy rule for expanding universes?
+<a id="q0109"></a>
+### Q0109 · Which of the generalised doughnut-shaped entropy inequalities are true?
 
-**68 out of 100 · rank 126 · Still open · Not started**
+**68 out of 100 · rank 76 · Still open · Not started · Others may be racing for it**
 
-- **The question:** A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?
-- **In the authors' words:** "compute the entropies of subsystems in this double-scaling limit of the SYK model" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Preference for the bilayer over the monolayer proposal.
-- **What would settle it:** The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule.
-- **Is it still open?** 2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: exact diagonalisation and chord counting for the entropy of a fraction of fermions, against the bilayer rule.
-- **Later papers opened:** [2511.03779](https://arxiv.org/abs/2511.03779), [2508.14478](https://arxiv.org/abs/2508.14478)
+- **The question:** Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?
+- **In the authors' words:** "We conjecture a multi-parameter generalization of the toric inequalities of" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Abstract or front matter.
+- **What would settle it:** A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest.
+- **Is it still open?** Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family. Looked on 2026-12-26.
+- **Scores:** step towards unification 1.5, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow.
+- **Later papers opened:** [2408.04741](https://arxiv.org/abs/2408.04741)
 
 <a id="q0098"></a>
 ### Q0098 · Can entanglement across time be defined and measured in a chain of spins?
 
-**67 out of 100 · rank 164 · Partly solved · Not started**
+**67 out of 100 · rank 100 · Partly solved · Not started**
 
 - **The question:** Entanglement across time has been defined by rotating a region of space into a region of time in smooth theories. Real materials are made of discrete parts with no exact light cone. Does the definition survive in a chain of quantum spins, and does it match other proposals?
 - **In the authors' words:** "study the analytic continuation pursued in the present paper from the perspective of quantum many-body systems" [2507.17847](https://arxiv.org/abs/2507.17847) (2025), Outlook.
@@ -91,10 +53,35 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 4. First calculation: continue interval entropies of a small interacting spin chain and compare with the complex value.
 - **Later papers opened:** [2612.40867](https://arxiv.org/abs/2612.40867), [2609.10967](https://arxiv.org/abs/2609.10967), [2611.13085](https://arxiv.org/abs/2611.13085)
 
+<a id="q0127"></a>
+### Q0127 · Does a solvable quantum model confirm the entropy rule for expanding universes?
+
+**66 out of 100 · rank 122 · Still open · Not started**
+
+- **The question:** A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?
+- **In the authors' words:** "compute the entropies of subsystems in this double-scaling limit of the SYK model" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Preference for the bilayer over the monolayer proposal.
+- **What would settle it:** The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule.
+- **Is it still open?** 2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule. Looked on 2026-12-26.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: exact subsystem entropy in small models and by chord counting, compared with the bilayer curve.
+- **Later papers opened:** [2511.03779](https://arxiv.org/abs/2511.03779), [2508.14478](https://arxiv.org/abs/2508.14478)
+
+<a id="q0108"></a>
+### Q0108 · What are all the entropy rules for six regions in a holographic universe?
+
+**66 out of 100 · rank 166 · Partly solved · Not started · Others may be racing for it**
+
+- **The question:** In spaces with a gravity twin, the entanglement entropies of several regions obey extra inequalities. All are known for up to five regions. For six regions, 1877 new independent ones have been found by computer search. Is that the full list, and what is the pattern for any number?
+- **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
+- **What would settle it:** A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them.
+- **Is it still open?** 2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list. Looked on 2026-12-26.
+- **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
+- **Scores:** step towards unification 1.5, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 3.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4.5. First calculation: realise the remaining doubtful rays. Proving completeness is a huge computation.
+- **Later papers opened:** [2409.17317](https://arxiv.org/abs/2409.17317), [2612.19239](https://arxiv.org/abs/2612.19239), [2601.19979](https://arxiv.org/abs/2601.19979), [2601.02472](https://arxiv.org/abs/2601.02472)
+
 <a id="q0101"></a>
 ### Q0101 · How much can six regions share at once in a holographic universe?
 
-**65 out of 100 · rank 234 · Still open · Not started**
+**65 out of 100 · rank 200 · Still open · Not started**
 
 - **The question:** Six-party information measures correlation shared by six regions together, after taking out all smaller groupings. With five of the regions fixed, the sixth can be chosen to make it as large as possible in a holographic theory. Is there an exact general limit?
 - **In the authors' words:** "we do not know its exact general upper bound except in some special" ... "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
@@ -103,10 +90,23 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 3. First calculation: maximise six-party information over small holographic graphs and guess the formula.
 - **Later papers opened:** [2505.11059](https://arxiv.org/abs/2505.11059)
 
+<a id="q0840"></a>
+### Q0840 · How sharp can a scanning light microscope get before quantum physics stops it?
+
+**64 out of 100 · rank 254 · Still open · Not started**
+
+- **The question:** Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?
+- **In the authors' words:** "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example." ... "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions." [2607.21524](https://arxiv.org/abs/2607.21524) (2026), sec_confocal.
+- **What would settle it:** A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting.
+- **Is it still open?** Searched for the quantum limit with scanned light. 2101.03649 simulates a scanning microscope with mode sorting, without the quantum limit. 2508.01026 gives limits for a different imaging method. Looked on 2026-12-26.
+- **Scores:** step towards unification 1, chance of real progress by ai agents 4.5, clear finish line 4.5, do physicists want it? 1.5, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: quantum Fisher information for a scanned Gaussian beam. Quick, but it has nothing to do with unification.
+- **Later papers opened:** [2101.03649](https://arxiv.org/abs/2101.03649), [2508.01026](https://arxiv.org/abs/2508.01026)
+- **Note from the check:** Not a unification problem; a short, well-defined calculation.
+
 <a id="q0715"></a>
 ### Q0715 · Does the type of a topological theory limit which quantum gates it allows?
 
-**62 out of 100 · rank 328 · Still open · Not started**
+**62 out of 100 · rank 319 · Still open · Not started**
 
 - **The question:** Quantum gates are ranked in levels by how hard they are to run and protect from errors. In simple topological gauge theories, a number that labels the theory seems to decide which level it can reach. What is the exact rule?
 - **In the authors' words:** "the cohomological data of the topological action constrains the level of the Clifford hierarchy accessible to the theory, an observation that would be interesting to make precise" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
@@ -118,7 +118,7 @@
 <a id="q0979"></a>
 ### Q0979 · Can nearly calm quantum states hide how entangled they are?
 
-**61 out of 100 · rank 355 · Still open · Not started**
+**61 out of 100 · rank 350 · Still open · Not started**
 
 - **The question:** Some quantum states look highly entangled but aren't, and no practical computation can tell. If holography is right, that makes the shape of space hard to read from its twin quantum theory. But the known examples hold so much energy that they might collapse into black holes, so do low-energy examples exist?
 - **In the authors' words:** "A natural open question is if our pseudoentanglement construction can be improved so that the pseudoentangled boundary state is also low-energy with respect to a given Hamiltonian." [2411.04978](https://arxiv.org/abs/2411.04978) (2024), Discussion sec:discussion.
@@ -216,7 +216,7 @@
 <a id="q0100"></a>
 ### Q0100 · Can one class of checks be dropped when testing holographic entropy rules?
 
-**57 out of 100 · rank 581 · Partly solved · Not started · Others may be racing for it**
+**57 out of 100 · rank 578 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?
 - **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
@@ -229,7 +229,7 @@
 <a id="q0786"></a>
 ### Q0786 · What are the rules for converting one many-party entangled state into another?
 
-**56 out of 100 · rank 625 · Still open · Not started**
+**56 out of 100 · rank 623 · Still open · Not started**
 
 - **The question:** For two parties, one short list of numbers decides whether local operations and phone calls can turn one pure entangled state into another. For three or more, that list isn't enough. Can the theory of symmetry between copies of a state supply the missing conditions?
 - **In the authors' words:** "it would be central to extend our approach to the multipartite case, where not all entanglement monotones are determined by the spectrum of the reduced states" [2610.37785](https://arxiv.org/abs/2610.37785) (2026), Conclusions.
@@ -241,7 +241,7 @@
 <a id="q0726"></a>
 ### Q0726 · Which numbers fully describe a pair of electrons taken from a crowd?
 
-**56 out of 100 · rank 632 · Still open · Not started**
+**56 out of 100 · rank 630 · Still open · Not started**
 
 - **The question:** The energy of many electrons depends only on the state of a typical pair of them. The rules for which pair states are possible can't depend on how the single-electron states are labelled. What is a smallest complete list of label-free quantities for a pair of identical particles?
 - **In the authors' words:** "we consider only one which may be amenable to quantum information theorists" ... "basis used to write the density matrix, i.e., the solution can be expressed" [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Local invariants for N-representability.
@@ -253,7 +253,7 @@
 <a id="q0723"></a>
 ### Q0723 · Can a quantum computer quickly find hidden symmetries among shuffles?
 
-**56 out of 100 · rank 638 · Still open · Not started**
+**56 out of 100 · rank 636 · Still open · Not started**
 
 - **The question:** Shor's algorithm works by finding a hidden repeating pattern in a simple group of symmetries. Is there a fast quantum algorithm for the same task when the symmetries are all the ways of shuffling n objects? It would also decide quickly whether two networks are the same.
 - **In the authors' words:** "The main open problem in the field is finding an efficient quantum algorithm for the symmetric group" [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), The Quantum Fourier Transform over Z.
@@ -265,7 +265,7 @@
 <a id="q0713"></a>
 ### Q0713 · Which curved shape computes a key three-qubit logic gate?
 
-**55 out of 100 · rank 677 · Still open · Not started**
+**55 out of 100 · rank 675 · Still open · Not started**
 
 - **The question:** A topological theory called SU(2) at level 3 should be able to produce the Toffoli gate by summing over some three-dimensional shape. The shape is argued to exist, at least to any accuracy you like, but nobody has written it down. What is it, and do the unwanted outcomes cancel?
 - **In the authors' words:** "all leakage components throughout the operation must cancel by destructive interference" ... "and identify the details of this leakage cancellation as an open problem" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Logical Encoding and Structure of the Toffoli Manifold.
@@ -277,7 +277,7 @@
 <a id="q0798"></a>
 ### Q0798 · Does a sudden jump in quantum complexity survive noise?
 
-**54 out of 100 · rank 726 · Partly solved · Not started**
+**54 out of 100 · rank 725 · Partly solved · Not started**
 
 - **The question:** Adding a few hard gates to an easy quantum circuit causes a sharp change in how quickly magic, the ingredient that makes circuits hard to simulate, builds up. That's shown for perfect gates. Is the change still sharp when every gate has errors?
 - **In the authors' words:** "It remains to be seen whether the observed dynamical transition of magic persists under noisy evolution, or if it is qualitatively altered by different error channels" [2506.02127](https://arxiv.org/abs/2506.02127) (2025), Discussion and conclusion.
@@ -289,7 +289,7 @@
 <a id="q0724"></a>
 ### Q0724 · Is there a fast quantum Fourier transform for every finite symmetry group?
 
-**54 out of 100 · rank 731 · Still open · Not started**
+**54 out of 100 · rank 729 · Still open · Not started**
 
 - **The question:** The quantum Fourier transform sorts a state by how it changes under a group of symmetries, and it drives many quantum algorithms. Fast circuits exist for many groups. Does every finite group have one, with a size that grows only polynomially with the number of qubits?
 - **In the authors' words:** "Efficient QFT quantum circuits are not known for all finite groups." [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), A Note on Probabilistic Algorithms.
@@ -301,7 +301,7 @@
 <a id="q0714"></a>
 ### Q0714 · Can one topological theory produce every gate a quantum computer needs?
 
-**51 out of 100 · rank 811 · Still open · Not started · Others may be racing for it**
+**51 out of 100 · rank 808 · Still open · Not started · Others may be racing for it**
 
 - **The question:** Different topological theories produce different hard-to-simulate gates when summed over shapes. The known examples each need their own theory and their own way of storing qubits. Can a single theory with one encoding make them all?
 - **In the authors' words:** "or whether each non-Clifford operation necessarily requires a different topological theory, remains an open problem" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
@@ -313,7 +313,7 @@
 <a id="q0799"></a>
 ### Q0799 · Why are paired particles in a nucleus so simple to describe?
 
-**50 out of 100 · rank 830 · Still open · Not started**
+**50 out of 100 · rank 829 · Still open · Not started**
 
 - **The question:** When particles in a nucleus pair up as in a superfluid, their joint state can be written very compactly. Yet the usual measures of quantum complexity, including entanglement and magic, are all large. What makes the state simple?
 - **In the authors' words:** "the underlying microscopic mechanism for compression of the many-body state in the pairing regime remains unclear" [2610.31792](https://arxiv.org/abs/2610.31792) (2026), Summary and Conclusions.
@@ -325,7 +325,7 @@
 <a id="q0801"></a>
 ### Q0801 · Is roughly counting quantum states easier than counting them exactly?
 
-**48 out of 100 · rank 880 · Still open · Not started**
+**48 out of 100 · rank 879 · Still open · Not started**
 
 - **The question:** Many physics quantities, such as the entropy or heat capacity of a cold material, amount to roughly counting the low-energy states of a system. Exact counting is as hard as the hardest classical counting problems. Is rough counting truly easier?
 - **In the authors' words:** "because quantum exact counting is as hard as classical exact counting" ... "Nevertheless we conjecture that quantum approximate counting is not" [2302.11454](https://arxiv.org/abs/2302.11454) (2023), Abstract or front matter.
@@ -337,7 +337,7 @@
 <a id="q0797"></a>
 ### Q0797 · Why can a more complex quantum state become simple faster?
 
-**46 out of 100 · rank 910 · Partly solved · Not started**
+**46 out of 100 · rank 909 · Partly solved · Not started**
 
 - **The question:** In the Mpemba effect, a system that starts further from equilibrium gets there first. Simulations show the same thing for measures of quantum complexity, such as magic. What theory explains when it happens?
 - **In the authors' words:** "calls for an analytical framework that can provide a physical understanding" ... "This is a particularly challenging task, as the systems considered here offer no immediate connection to physical degrees of freedom" [2509.22176](https://arxiv.org/abs/2509.22176) (2025), Conclusion.
@@ -349,7 +349,7 @@
 <a id="q0131"></a>
 ### Q0131 · Does a quantum field's own inner clock leave anything standing still?
 
-**44 out of 100 · rank 926 · Still open · Not started**
+**44 out of 100 · rank 925 · Still open · Not started**
 
 - **The question:** Every region of a quantum field has a natural flow in time, called modular flow, set by its entanglement. A new way to locate events inside a black hole relies on this flow leaving nothing unchanged except certain expected operators. Is this true for typical states in holographic theories?
 - **In the authors' words:** "It is unclear to us whether this is true in general" ... "there appear to be no general theorems about when modular flow in quantum field theory is ergodic" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.

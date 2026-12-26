@@ -135,9 +135,9 @@ state_note = "Searched for explicit models of dilaton-dependent uplift, proposed
 looked = "2026-12-26"
 context = "This proposal is model-dependent and still lacks an explicit string example"
 latest = ["2609.35985", "1203.1750"]
-scores = [3, 3, 4, 3, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: scan known orientifold databases for models meeting all the uplift conditions."
+scores = [3, 2.5, 4, 3, 3.5, 4, 3]
+scorers = 2
+score_note = "Needs an explicit compact model meeting every condition. A scan of orientifolds is possible but control would be disputed."
 
 [[problem]]
 id = "Q0141"
@@ -155,9 +155,9 @@ state_note = "2211.11768 builds F-theory models with charge up to 657 and gives 
 looked = "2026-12-26"
 latest = ["2211.11768", "1811.11777", "1809.01666"]
 flag = "Partial answer is older than the source"
-scores = [3, 2, 5, 3, 3, 4, 4]
-scorers = 1
-score_note = "A sharp charge limit would mark what string theory allows, but a proof needs control of all fibrations."
+scores = [2.5, 2, 5, 3, 3, 4, 3]
+scorers = 2
+score_note = "Charge 657 examples suggest a bound, but proving it sharp needs new geometry. Only touches F-theory models."
 
 [[problem]]
 id = "Q0154"
@@ -254,9 +254,9 @@ state_note = "Searched for surveys of KKLT vacua. 2612.06295 reports over a mill
 looked = "2026-12-26"
 context = "there must exist a point inside the"
 latest = ["2612.06295", "2009.03914"]
-scores = [4, 3, 4, 4, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: scan small Hodge number shapes for tiny flux energy plus enough quantum terms, and record failures. Speaks to whether dark energy vacua exist."
+scores = [3.5, 3, 3.5, 4, 4, 5, 4]
+scorers = 2
+score_note = "First calculation: sample a defined set from the public Calabi-Yau database and count successes. Corrections are only partly known."
 
 [[problem]]
 id = "Q0160"
@@ -293,9 +293,9 @@ state = "partly"
 state_note = "2607.18402 studies the warping numerically and 2512.17995 argues its corrections are not under control. 2612.25294 finds a tight limit on the number of anti-branes. We found no controlled full solution or complete no-go."
 looked = "2026-12-26"
 latest = ["2612.25294", "2607.18402", "2512.17995", "2212.07437", "2101.05281", "2009.03914"]
-scores = [4, 2, 4, 4, 4, 3, 4]
-scorers = 1
-score_note = "Decides the best known route to an expanding string universe; full ten-dimensional control remains hard."
+scores = [3.5, 2, 4, 4.5, 3.5, 2.5, 4]
+scorers = 2
+score_note = "The main worry about KKLT, but a controlled ten-dimensional solution is beyond a small team and Python."
 
 [[problem]]
 id = "Q0176"
@@ -413,9 +413,9 @@ state_note = "2201.08851 finds light strings at infinite distance in families of
 looked = "2026-12-26"
 context = "which can arise in non-supersymmetric compactifications"
 latest = ["2407.20316", "2201.08851"]
-scores = [4, 3, 4, 3, 3, 4, 5]
-scorers = 1
-score_note = "First calculation: go through each limit of the three tachyon-free ten-dimensional strings and check for a light axion string."
+scores = [3.5, 3, 4, 3, 3, 4, 4.5]
+scorers = 2
+score_note = "First calculation: check the coupling limits of the three tachyon-free ten-dimensional strings and their circle reductions."
 
 [[problem]]
 id = "Q0187"
@@ -452,9 +452,9 @@ state = "partly"
 state_note = "2602.07113 and 2607.15349 classify models whose one-loop vacuum energy vanishes. Cancellation at higher loops is only called possible, and we found no proof or no-go theorem."
 looked = "2026-12-26"
 latest = ["2607.15349", "2602.07113"]
-scores = [4, 2, 4, 5, 4, 3, 4]
-scorers = 1
-score_note = "A stable vacuum without supersymmetry would be major; higher-loop string calculations remain very hard."
+scores = [4, 2, 4.5, 4.5, 4, 3, 4]
+scorers = 2
+score_note = "A calm vacuum without supersymmetry would reshape string model building, but higher-loop checks are very hard."
 
 [[problem]]
 id = "Q0190"
@@ -472,9 +472,9 @@ state_note = "Searched for string constructions of pure N=2 gravity. hep-th/0109
 looked = "2026-12-26"
 context = "supergravity does not arise as the effective theory of a fully consistent quantum theory"
 latest = ["2309.15152", "0712.2867", "hep-th/0109193"]
-scores = [4, 2, 5, 4, 4, 4, 2]
-scorers = 1
-score_note = "Sharp test of whether quantum gravity forbids consistent-looking theories; scans may help but proof tools are missing."
+scores = [3.5, 1.5, 5, 4, 4, 3.5, 2]
+scorers = 2
+score_note = "A sharp test of whether strings cover everything consistent, but it has resisted experts for twenty years."
 
 [[problem]]
 id = "Q0195"
@@ -569,9 +569,9 @@ looked = "2026-12-26"
 context = "We pointed out an apparent obstruction to such vacua in type IIB orientifolds"
 latest = ["2609.02814", "2512.13433", "2509.12801", "2504.15436", "2502.04791", "1308.1265"]
 flag = "The four-dimensional candidate is older than the source"
-scores = [4, 3, 5, 4, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: scan integer flux and orientifold choices on type IIB toroidal orbifolds for growing scale separation."
+scores = [3.5, 2.5, 4.5, 4, 3, 4, 3.5]
+scorers = 2
+score_note = "Would show whether scale separation is general, but a full no-go must cover every standard ingredient."
 
 [[problem]]
 id = "Q0205"
@@ -589,9 +589,9 @@ state_note = "2003.06274 gives localised solutions at leading order, and 2611.31
 looked = "2026-12-26"
 context = "sub-stringy distances to the O-plane sources where the curvature and the dilaton diverge and string corrections blow up"
 latest = ["2611.38944", "2611.31660", "2202.13431", "2003.06274"]
-scores = [4, 2, 3, 4, 4, 3, 3]
-scorers = 1
-score_note = "Decides whether a famous set of scale-separated universes exists, but the near-plane region is strongly curved."
+scores = [3.5, 2, 3.5, 4, 3.5, 3, 3]
+scorers = 2
+score_note = "Scale-separated vacua depend on it, but the region near the planes lies beyond the approximation used."
 
 [[problem]]
 id = "Q0206"
@@ -609,9 +609,9 @@ state_note = "2507.17802 finds slow and fast instabilities in one M-theory examp
 looked = "2026-12-26"
 context = "M-theory also admits non-supersymmetric AdS vacua with scale separation"
 latest = ["2610.27058", "2507.17802"]
-scores = [4, 3, 4, 4, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: compute membrane charge-to-tension ratios and Casimir potentials in the published solutions, looking for a decay route."
+scores = [3.5, 3, 4, 4, 3.5, 4, 4]
+scorers = 2
+score_note = "First calculation: compare tension with charge for candidate branes in the Casimir-supported M-theory vacua. Any stable case hits a conjecture."
 
 [[problem]]
 id = "Q0208"
@@ -685,9 +685,9 @@ state = "open"
 state_note = "Searched for theories without hypermultiplets. 2309.15152 and 0712.2867 build examples, but we found no classification or general rule."
 looked = "2026-12-26"
 latest = ["2309.15152", "0712.2867"]
-scores = [3, 3, 4, 3, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: scan asymmetric orbifold and other special models for missing universal fields. Classification is harder."
+scores = [2.5, 2.5, 3.5, 3, 4, 4.5, 4]
+scorers = 2
+score_note = "A classification of string vacua without these fields. Worthwhile, but few known constructions and no clear first scan."
 
 [[problem]]
 id = "Q0214"
@@ -724,9 +724,9 @@ state_note = "Searched for minimal five-dimensional models. The source reports a
 looked = "2026-12-26"
 context = "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold"
 latest = ["2511.09613", "2309.15152"]
-scores = [3, 3, 5, 3, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: scan asymmetric orbifolds for spectra with total below three. A finite search with a clear target."
+scores = [3, 3, 5, 3, 4, 5, 3.5]
+scorers = 2
+score_note = "First calculation: scan asymmetric orbifolds and geometric models for a total below three. A smaller model settles it."
 
 [[problem]]
 id = "Q0218"
@@ -743,9 +743,9 @@ state = "partly"
 state_note = "The source 2502.19468 classifies the examples built from asymmetric orbifolds, but says the full list remains open. 2611.37764 treats four dimensions, not six."
 looked = "2026-12-26"
 latest = ["2611.37764", "2502.19468"]
-scores = [3, 3, 5, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: enumerate lattice automorphisms and gauge-lattice data for allowed cyclic orbifolds, then test against anomaly constraints."
+scores = [3, 2.5, 5, 3.5, 4, 4, 3.5]
+scorers = 2
+score_note = "A complete list would test whether strings cover everything, but the last step needs a consistency proof beyond orbifolds."
 
 [[problem]]
 id = "Q0219"
@@ -958,9 +958,9 @@ state_note = "Searched for higher-dimensional collapse of string vacua and censo
 looked = "2026-12-26"
 context = "the one-dimensional truncation of that initial data slice evolves to a big crunch geometry"
 latest = ["2611.21722"]
-scores = [3, 3, 5, 2, 5, 4, 3]
-scorers = 1
-score_note = "First calculation: evolve the published starting data in one simple compactification with spherical symmetry and dependence on the internal space."
+scores = [2.5, 3, 4.5, 2, 4.5, 3.5, 2.5]
+scorers = 2
+score_note = "First calculation: evolve the reduced equations with one hidden-dimension mode added. Full numerical relativity is much harder."
 
 [[problem]]
 id = "Q0303"
@@ -1038,9 +1038,9 @@ state_note = "2609.32063 discusses the rule for several axion pairs, and 2605.22
 looked = "2026-12-26"
 context = "there are subtleties in applying the electric WGC to these compactifications"
 latest = ["2609.32063", "2605.22912", "2605.05305"]
-scores = [4, 3, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: compute charge-to-action convex hulls for public Calabi-Yau axion data and test candidate many-axion rules."
+scores = [3.5, 3.5, 3.5, 3.5, 3.5, 4.5, 4]
+scorers = 2
+score_note = "First calculation: test candidate many-axion rules across the public Calabi-Yau database. A clean failure would be informative."
 
 [[problem]]
 id = "Q0370"
@@ -1057,9 +1057,9 @@ state = "open"
 state_note = "Searched for asymmetric Pati-Salam string models. Only the source 2604.07950 sets out the 24 classes. We found no later search giving a verdict for each class."
 looked = "2026-12-26"
 latest = ["2604.07950"]
-scores = [2, 4, 4, 2, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: random or SAT search of basis vectors for each of 24 classes, checking Higgs and exotic states."
+scores = [2, 3.5, 4, 1.5, 4.5, 5, 4]
+scorers = 2
+score_note = "First calculation: a constraint-solver search over boundary conditions in each class. Large but finite, and tied to one model family."
 
 [[problem]]
 id = "Q0371"
@@ -1116,9 +1116,9 @@ state_note = "Searched for a string calculation behind the six-dimensional descr
 looked = "2026-12-26"
 latest = ["2608.19309", "2512.03142", "2611.00213", "2404.16830"]
 flag = "Same source as Q0401, and settled by nearly the same calculation."
-scores = [3, 2, 4, 1, 5, 3, 3]
-scorers = 1
-score_note = "Needs a new string construction. The one-loop gravity side is known, but the string side has no method yet."
+scores = [3, 2, 4, 1, 5, 3, 2.5]
+scorers = 2
+score_note = "Interesting link, but only a new paper asks, and defining the string's quantum corrections is the hard part."
 
 [[problem]]
 id = "Q0405"
@@ -1176,9 +1176,9 @@ state_note = "Uniqueness of the string formula is shown only with extra assumpti
 looked = "2026-12-26"
 latest = ["2605.11084", "2609.29919", "2609.25025", "2607.24922", "2612.00152", "2610.01101"]
 flag = "Overlaps with Q0419 and Q0420."
-scores = [4, 2, 3, 5, 3, 4, 4]
-scorers = 1
-score_note = "Full map is open-ended, though each new formula or exclusion helps. Many groups are on it."
+scores = [3.5, 2, 2.5, 4.5, 3.5, 4, 4]
+scorers = 2
+score_note = "New consistent formulas keep appearing, so a full map is open-ended. Each example helps."
 
 [[problem]]
 id = "Q0419"
@@ -1217,9 +1217,9 @@ looked = "2026-12-26"
 context = "there can be reasonably good agreement between the dual and primal bounds"
 latest = ["2605.11084", "2609.29919", "2601.11705", "2609.25025", "2610.02124", "2610.27084"]
 flag = "Overlaps with Q0413 and Q0419."
-scores = [4, 3, 5, 4, 3, 5, 4]
-scorers = 1
-score_note = "First calculation: construct explicit amplitudes inside the island by combining known non-string solutions, or extrapolate island size."
+scores = [4, 3, 4.5, 4, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: tighten islands with more constraints and test known amplitude families inside. Bears directly on whether strings are unique."
 
 [[problem]]
 id = "Q0435"
@@ -1278,9 +1278,9 @@ state_note = "Searched for no-go proofs or solutions for classical de Sitter wit
 looked = "2026-12-26"
 context = "There is indeed no known example of such solution"
 latest = ["1902.10093"]
-scores = [3, 3, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: classify group-manifold equations with parallel sources by algebra solvers, seeking a solution or a sum-of-squares no-go."
+scores = [3, 2.5, 4.5, 3.5, 3.5, 4, 4]
+scorers = 2
+score_note = "Closing the parallel case would tighten the no-go map for classical de Sitter, but the remaining gap has resisted experts."
 
 [[problem]]
 id = "Q0443"
@@ -1318,9 +1318,9 @@ state = "partly"
 state_note = "Curvature corrections are now known to third and fourth order (2612.29535, 2612.35480), and 2612.07797 gives the leading part at all orders. No closed formula at any curvature was found."
 looked = "2026-12-26"
 latest = ["2612.29535", "2612.35480", "2612.07797"]
-scores = [4, 2, 4, 5, 2, 5, 4]
-scorers = 1
-score_note = "Would give an exact string in curved space, but the inventors are adding orders quickly and a closed form is far off."
+scores = [3, 1.5, 4.5, 4.5, 3.5, 4.5, 4]
+scorers = 2
+score_note = "Experts add one correction order at a time. A closed all-curvature formula is not in reach in days."
 
 [[problem]]
 id = "Q0508"
@@ -1492,9 +1492,9 @@ state_note = "Searched for the superstring version of this energy shift and foun
 looked = "2026-12-26"
 latest = []
 flag = "Small, well-defined calculation"
-scores = [1, 4, 5, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: repeat the published zero-point shift with worldsheet fermions included. Small and clean, but a detail of one toy background."
+scores = [1.5, 4, 5, 1.5, 4, 4, 2]
+scorers = 2
+score_note = "First calculation: repeat the zero-point energy sum with worldsheet fermions. Small and definite, but of narrow interest."
 
 [[problem]]
 id = "Q0876"
@@ -1533,9 +1533,9 @@ looked = "2026-12-26"
 context = "the constraints must be satisfied point-by-point throughout the extra dimensions so that the NEC must be violated at every point"
 latest = ["1902.08209", "2406.01690", "2403.09873"]
 flag = "Disputed area"
-scores = [4, 2, 4, 5, 3, 3, 4]
-scorers = 1
-score_note = "Decides whether a large class of expanding string universes is real. Localised solutions are very hard, and experts still dispute the partial results."
+scores = [3.5, 2, 4, 4.5, 3, 3, 4]
+scorers = 2
+score_note = "Tests a common shortcut behind claimed de Sitter solutions, but the field is disputed and localised solutions are very hard."
 
 [[problem]]
 id = "Q0892"
@@ -1572,9 +1572,9 @@ state = "partly"
 state_note = "2502.14951 links the known failures to fractional monopoles, and 2603.04494 suggests a limit on how badly the rule can fail. Neither proves the case with no folds."
 looked = "2026-12-26"
 latest = ["2502.14951", "2603.04494"]
-scores = [3, 4, 5, 3, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: count wrapped membranes at every charge in simply connected Calabi-Yau spaces and look for gaps. One robust gap would matter."
+scores = [3, 4, 5, 3, 3.5, 5, 3.5]
+scorers = 2
+score_note = "First calculation: membrane counts on many simply connected Calabi-Yau spaces, looking for charge directions that break the rule."
 
 [[problem]]
 id = "Q0896"
@@ -1592,9 +1592,9 @@ state_note = "Searched for a geometric form of the string version. 2603.11173 sa
 looked = "2026-12-26"
 context = "the mild WGC for strings should have interesting, testable consequences in such theories"
 latest = ["2603.11173"]
-scores = [3, 4, 4, 3, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: compare effective divisors with black string bounds across toric Calabi-Yau spaces. Finite, checkable by computer and tests a quantum gravity rule."
+scores = [3, 4, 4, 2.5, 4, 5, 4]
+scorers = 2
+score_note = "First calculation: write the surface condition and test it on the public Calabi-Yau database, seeking a violation."
 
 [[problem]]
 id = "Q0901"
@@ -1632,9 +1632,9 @@ looked = "2026-12-26"
 context = "the potential cannot be put in a symmetric form with the techniques used in the other cases"
 latest = ["2309.04026", "2511.04367"]
 flag = "Small numerical job"
-scores = [2, 5, 5, 2, 5, 4, 3]
-scorers = 1
-score_note = "First calculation: solve three coupled eigenvalue equations with the right boundary conditions. A small, clean job about one string solution."
+scores = [2, 5, 5, 2, 4.5, 4, 2.5]
+scorers = 2
+score_note = "First calculation: solve the three coupled eigenvalue equations with a spectral method and look for growing modes. One solution only."
 
 [[problem]]
 id = "Q0905"
@@ -1651,9 +1651,9 @@ state = "partly"
 state_note = "2203.05559 rules out some four-dimensional cases with extra supersymmetry by assuming the weak gravity conjecture. 2604.26755 proposes three-dimensional candidates with more supersymmetry, not confirmed as full string solutions."
 looked = "2026-12-26"
 latest = ["2203.05559", "2604.26755", "2611.13130"]
-scores = [4, 3, 3, 4, 4, 4, 4]
-scorers = 1
-score_note = "A proof would restrict which string universes can resemble ours. First calculation: check flux quantisation and scaling in proposed three-dimensional examples with more supersymmetry."
+scores = [3.5, 2.5, 3, 4, 4, 3.5, 4]
+scorers = 2
+score_note = "Would show whether low supersymmetry and small hidden dimensions go together. Needs trusted new string solutions or a general proof."
 
 [[problem]]
 id = "Q0910"
@@ -1811,9 +1811,9 @@ state = "open"
 state_note = "The source is a December 2026 preprint. We searched for proofs or computer searches about nearly zero values and found nothing beyond it."
 looked = "2026-12-26"
 latest = ["2612.15655"]
-scores = [3, 4, 3, 2, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: count near-zero values of flux superpotentials in small families against random expectation. Suits big searches, but the source is new."
+scores = [3, 3.5, 3, 1.5, 5, 5, 3.5]
+scorers = 2
+score_note = "First calculation: search simple flux families for unexplained tiny values and compare with a random count."
 
 [[problem]]
 id = "Q0921"
@@ -1831,9 +1831,9 @@ state_note = "Small values have been built in F-theory (2103.03003) and exact ze
 looked = "2026-12-26"
 context = "their distribution at various boundaries is less understood"
 latest = ["2103.03003", "2404.12422", "2603.04941"]
-scores = [2, 4, 4, 3, 5, 5, 4]
-scorers = 1
-score_note = "First calculation: enumerate flux choices and count small values in explicit fourfold families. Suits computers, but informs one recipe only."
+scores = [2, 4, 4, 2, 5, 4.5, 4]
+scorers = 2
+score_note = "First calculation: enumerate flux solutions with tiny energy in a few explicit families as flux grows. Asked only once."
 
 [[problem]]
 id = "Q0927"
@@ -1967,9 +1967,9 @@ state_note = "Six-particle terms now exist: 2612.25096 gives the couplings and c
 looked = "2026-12-26"
 latest = ["2612.25096", "2512.10746"]
 flag = "The input needed was published in December 2026, so this looks ready to test."
-scores = [3, 4, 5, 2, 5, 5, 4]
-scorers = 1
-score_note = "Match the newly published six-particle couplings to every twelve-dimensional form by linear algebra. Finite, timely and decisive for the idea."
+scores = [3, 4, 4.5, 2.5, 5, 5, 3.5]
+scorers = 2
+score_note = "First calculation: match the newly published six-point couplings against a basis of twelve-dimensional invariants. Decisive algebra for this correction."
 
 [[problem]]
 id = "Q0993"
@@ -2007,9 +2007,9 @@ state_note = "2112.04514 gives a non-singular solution of the puffed-up shell in
 looked = "2026-12-26"
 context = "the most compelling course is to exhibit the corresponding non-singular solution (or show that none exists)"
 latest = ["2112.04514", "2106.14580"]
-scores = [4, 2, 4, 5, 3, 3, 4]
-scorers = 1
-score_note = "Bears on the leading string route to an expanding universe, but localised solutions need hard coupled equations."
+scores = [3.5, 2, 4, 4.5, 3, 3, 4]
+scorers = 2
+score_note = "Central to string de Sitter vacua, but the localised solution needs hard coupled equations that experts have struggled with for years."
 
 [[problem]]
 id = "Q0995"
@@ -2045,9 +2045,9 @@ state = "open"
 state_note = "2502.14951 and 2603.04494 relate the spacing to magnetic charges and symmetry structure. We found no universal limit and no family of examples where it grows without end."
 looked = "2026-12-26"
 latest = ["2603.04494", "2502.14951"]
-scores = [4, 3, 4, 5, 4, 5, 4]
-scorers = 1
-score_note = "Scan orbifold string models for the largest charge spacing. Any growing family or limit would change what weak gravity demands."
+scores = [3.5, 3, 4.5, 4.5, 4, 5, 4]
+scorers = 2
+score_note = "First calculation: scan string orbifolds for growing sublattice spacing. A runaway family would weaken a main swampland tool."
 
 [[problem]]
 id = "Q0997"
@@ -2065,9 +2065,9 @@ state_note = "2611.38944 builds a smooth candidate with small hidden dimensions,
 looked = "2026-12-26"
 context = "A table of all superconformal algebras in"
 latest = ["2611.38944", "2512.11031", "2605.07464"]
-scores = [4, 2, 4, 4, 5, 3, 3]
-scorers = 1
-score_note = "Central to whether string theory can give four large dimensions. Disputed, and a fully trusted solution is hard."
+scores = [3.5, 2, 4, 4, 4.5, 3, 3]
+scorers = 2
+score_note = "The one gap in the scale-separation argument. Closing it needs a trusted solution or a new general argument."
 
 [[problem]]
 id = "Q0998"
@@ -2126,9 +2126,9 @@ looked = "2026-12-26"
 context = "this condition applies only to massless fields and is therefore much stronger"
 latest = []
 flag = "No recent paper opened on this question."
-scores = [4, 2, 4, 4, 4, 4, 4]
-scorers = 1
-score_note = "Asks whether consistency alone selects string theory. The usual string-probe tests are passed, so a new test must be invented."
+scores = [4, 2, 4, 3.5, 3.5, 3.5, 3]
+scorers = 2
+score_note = "Tests whether strings give everything consistent. Finding a new anomaly or a construction needs an idea nobody has."
 
 [[problem]]
 id = "Q1005"
@@ -2166,9 +2166,9 @@ looked = "2026-12-26"
 context = "if one needs non-BPS states to satisfy its convex hull condition"
 latest = ["2108.08309", "2212.09758"]
 flag = "Protected particles do not form towers in every direction, so the answer depends on which version is asked."
-scores = [3, 3, 4, 4, 3, 4, 4]
-scorers = 1
-score_note = "Compare black hole charge directions with protected curve counts across Calabi-Yau examples. The answer depends on which version is meant."
+scores = [3, 3, 4, 3.5, 2.5, 4, 4]
+scorers = 2
+score_note = "First calculation: scan the known curve counts of catalogued shapes for charge directions without protected particles. Partly answered already."
 
 [[problem]]
 id = "Q1009"
@@ -2267,9 +2267,9 @@ state_note = "2610.04858 scans 200 flux choices for one shape and finds 96% of e
 looked = "2026-12-26"
 context = "This tension between lowering the dS coefficient and the presence of tachyons is reminiscent of the refined dS conjecture"
 latest = ["2610.04858", "2609.03001", "2209.11821"]
-scores = [3, 4, 3, 3, 2, 5, 4]
-scorers = 1
-score_note = "Scan published F-theory potentials for slope against worst instability. Fits the machine and informs the de Sitter debate."
+scores = [3, 4, 3.5, 3, 2.5, 5, 4]
+scorers = 2
+score_note = "First calculation: scan published F-theory energy formulas for minimum slope against worst mass. Maps a disputed trade-off."
 
 [[problem]]
 id = "Q1039"

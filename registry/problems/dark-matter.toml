@@ -156,9 +156,9 @@ state_note = "2312.00889 solves idealised round clusters of hot gas and finds pa
 looked = "2026-12-26"
 context_after = "it is not clear how the theory can explain the behaviour of the bullet cluster and of ordinary galaxy clusters"
 latest = ["2312.00889", "2304.05134"]
-scores = [3, 3, 4, 4, 3, 3, 4]
-scorers = 1
-score_note = "First calculation: solve the round static equations with fixed parameters and fit public X-ray cluster profiles."
+scores = [3, 3, 4, 4, 3.5, 3, 4]
+scorers = 2
+score_note = "First calculation: static cluster solutions of the AeST theory with fixed numbers against public X-ray and lensing profiles."
 
 [[problem]]
 id = "Q0557"
@@ -541,9 +541,9 @@ state = "partly"
 state_note = "2203.13735 models star motions in ten clusters, finds no evidence for dark matter and sets upper limits. We found no joint analysis that also uses pulsar timing."
 looked = "2026-12-26"
 latest = ["2203.13735", "2205.01270"]
-scores = [2, 3, 3, 3, 2, 2, 4]
-scorers = 1
-score_note = "First calculation: fit star motions in public Gaia data for a few clusters with separate dark components. Dead stars mimic the signal."
+scores = [2, 3, 3.5, 3.5, 2.5, 2.5, 4]
+scorers = 2
+score_note = "First calculation: joint fit of star motions and pulsar timing in one cluster. Stellar remnants blur the answer."
 
 [[problem]]
 id = "Q0592"

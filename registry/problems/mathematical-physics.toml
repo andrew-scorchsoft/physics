@@ -75,9 +75,9 @@ state = "open"
 state_note = "The source 2612.36103 appeared on 22 December 2026 and proves the result for characters. No citing papers yet, and searches for singletons and the Flato-Fronsdal theorem found no module-level version."
 looked = "2026-12-26"
 latest = ["2612.36103"]
-scores = [2, 4, 4, 2, 5, 4, 4]
-scorers = 1
-score_note = "First calculation: decompose the tensor product of explicit singleton modules by computing lowest or compact weight vectors order by order."
+scores = [1.5, 3.5, 4, 1.5, 5, 4, 3]
+scorers = 2
+score_note = "First calculation: build the lowest tensor products of the modules. Pure representation theory asked in one new paper."
 
 [[problem]]
 id = "Q0058"
@@ -95,9 +95,9 @@ state_note = "Searched INSPIRE and the web, and tried arXiv, for longest chains 
 looked = "2026-12-26"
 latest = ["2607.05840"]
 flag = "Maths literature on random partial orders was only lightly searched"
-scores = [2, 5, 5, 2, 4, 5, 5]
-scorers = 1
-score_note = "First calculation: simulate longest chains in three and four dimensions by dynamic programming and fit the fluctuation exponent."
+scores = [1.5, 5, 4.5, 2, 3.5, 4.5, 4.5]
+scorers = 2
+score_note = "First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power."
 race = true
 
 [[problem]]
@@ -353,9 +353,10 @@ looked = "2026-12-26"
 context = "The proof proceeds by using the explicit form of the fusion rules in"
 latest = ["2603.14836"]
 flag = "May be a short combinatorial problem; check the fusion ring literature"
-scores = [1, 5, 5, 2, 4, 5, 3]
-scorers = 1
-score_note = "First calculation: test larger levels by computer, then prove with known fusion rules. Easy, but a small point."
+scores = [1, 5, 5, 1.5, 3.5, 5, 2.5]
+scorers = 2
+score_note = "First calculation: generate adjoint products beyond level seven. Known results on gradings of fusion rings may prove it at once."
+race = true
 
 [[problem]]
 id = "Q0152"
@@ -468,9 +469,9 @@ state_note = "2407.16758 confirms linear growth in one special model but with a 
 looked = "2026-12-26"
 context = "for the locus of Hodge classes with self-intersection bounded by"
 latest = ["2407.16758"]
-scores = [3, 4, 5, 4, 4, 5, 5]
-scorers = 1
-score_note = "First calculation: search flux matrices in explicit lattice models for violations of the conjectured linear bound."
+scores = [3, 3.5, 5, 4, 4, 4.5, 4]
+scorers = 2
+score_note = "First calculation: search high-symmetry shapes for bounded flux that fixes every field. A counterexample would undo a key swampland limit."
 race = true
 
 [[problem]]
@@ -547,9 +548,9 @@ state_note = "The source follows solutions at low rank and conjectures uniquenes
 looked = "2026-12-26"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
-scores = [2, 4, 5, 1, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: solve the equations numerically at higher rank and hunt for a second solution."
+scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
+scorers = 2
+score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
 
 [[problem]]
 id = "Q0243"
@@ -629,9 +630,9 @@ state_note = "The source is from December 2026 and we found no follow-up. One we
 looked = "2026-12-26"
 context_after = "Quantum energy inequalities for Dirac and spin-one fields have been derived"
 latest = ["2612.03733"]
-scores = [3, 4, 4, 1, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: evaluate the averaged condition for Dirac and Maxwell squeezed states. Known energy inequalities should help."
+scores = [2.5, 3.5, 4, 1, 4.5, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: averaged energy bounds for free Maxwell and Dirac fields along the needed curves. A technical extension."
 
 [[problem]]
 id = "Q0325"
@@ -749,9 +750,9 @@ state_note = "2512.10843 writes dispersion relations in frequency and wavelength
 looked = "2026-12-26"
 context = "we have only used single-variable complex analysis"
 latest = ["2512.10843", "2611.38176", "2502.04215", "2612.26691"]
-scores = [1, 3, 4, 2, 3, 3, 4]
-scorers = 1
-score_note = "First calculation: optimise bounds using joint frequency and wavevector positivity and compare with one-variable limits. Materials focus."
+scores = [1, 3, 4, 2, 3, 3.5, 3]
+scorers = 2
+score_note = "First calculation: linear programme over joint frequency and wavelength sum rules, compared with current bounds. Materials, not unification."
 
 [[problem]]
 id = "Q0438"
@@ -769,9 +770,9 @@ state_note = "Searched INSPIRE, arXiv and the web for determinants built from sq
 looked = "2026-12-26"
 latest = []
 flag = "Looks like a tractable random-matrix style calculation."
-scores = [1, 5, 5, 2, 4, 5, 4]
-scorers = 1
-score_note = "First calculation: exact determinants to a few hundred rows, then fit and derive growth through the Bessel weight's equilibrium measure."
+scores = [1, 5, 5, 1.5, 4, 5, 3]
+scorers = 2
+score_note = "First calculation: exact determinants for hundreds of rows, then fit and derive by random-matrix methods. No bearing on unification."
 race = true
 
 [[problem]]
@@ -1092,8 +1093,8 @@ context = "Non-vacuum blocks should likewise have an asymptotic series in"
 latest = ["2412.04387", "2508.19059"]
 flag = "Overlaps with Q0510 (same source)."
 scores = [1.5, 5, 4.5, 2, 3.5, 5, 3]
-scorers = 5
-score_note = "Run the known recursion to high order and find the Borel poles. Easy to do, but purely two-dimensional mathematics."
+scorers = 6
+score_note = "First calculation: high-order recursion coefficients, then locate the Borel poles numerically. Quick, but purely technical."
 
 [[problem]]
 id = "Q0512"
@@ -1760,9 +1761,9 @@ looked = "2026-12-26"
 context = "only almost abelian algebras have been considered"
 latest = ["0903.2926", "1206.5977", "2412.02325"]
 flag = "May already be fully answered; compare the source's list with 0903.2926 before starting"
-scores = [1, 5, 5, 3, 2, 5, 4]
-scorers = 1
-score_note = "First calculation: compare the list with published classifications, then search integer matrices for lattices. It may already be answered."
+scores = [1, 4.5, 5, 2.5, 2, 5, 4]
+scorers = 2
+score_note = "First calculation: integer characteristic polynomial test for each listed algebra. Older classifications may already answer most cases."
 
 [[problem]]
 id = "Q0906"
@@ -1877,9 +1878,9 @@ looked = "2026-12-26"
 context = "we only need the nef condition in order to get a supergravity string in the geometric setting"
 latest = ["2603.11173"]
 flag = "Long-standing question in algebraic geometry."
-scores = [2, 2, 5, 3, 4, 4, 2]
-scorers = 1
-score_note = "Search nontoric Calabi-Yau shapes for a nef class without sections. Decades old, and the easy cases already pass."
+scores = [2, 2, 5, 3, 4, 4.5, 2]
+scorers = 2
+score_note = "Counterexample search over catalogued shapes is possible, but this is an old algebraic geometry conjecture."
 race = true
 
 [[problem]]
