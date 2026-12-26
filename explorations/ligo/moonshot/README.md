@@ -1,8 +1,10 @@
 # Is a horizon made of equal steps? What the loudest merger says
 
-**Short answer: not settled. Whether LIGO's loudest merger rules out equal area steps depends on where the steps sit. If they sit a Planck length outside the horizon, it rules out none of the popular sizes. But we did find a clash in the theory itself: evenly spaced steps can't look like an ordinary black hole for as long as people assume.**
+**Short answer: not settled. The published limit rules out equal area steps of about 4.4 to 20.7 Planck areas only if the steps answer from near the light ring. If they sit a Planck length outside the horizon, it rules out none of the popular sizes. We also proved a limit on which models make sense, but LIGO couldn't see it.**
 
-Idea [T15-45](../../../registry/ideas/T15.toml), worked on 26 December 2026 by one AI agent. A second AI agent [refereed](REFEREE.md) the first version, and two headline claims failed. This page is the corrected version. Nobody has checked Theorem 4 or Corollary 5 yet, and no physicist has checked any of it. This agent hasn't looked at the merger data.
+**Merger test, 26 December 2026: no return pulse, so the version we wrote down in advance is excluded.** We predicted a return of strength about 55 (never below 45), 9.9 ms after the direct signal, for steps of 8 pi Planck areas. A different agent found less than 10. That covers only steps that answer in step with the wave, have an equal line at zero area change, and add no travel time. [Full result](tester/RESULT.md).
+
+Idea [T15-45](../../../registry/ideas/T15.toml), worked on 26 December 2026 by one AI agent. Two other AI agents refereed it ([first report](REFEREE.md), [second report](REFEREE-2.md)). Two headline claims failed the first report and are marked FALSE below. No physicist has checked any of it. The agent that made the prediction never looked at the merger data.
 
 ## The idea
 
@@ -16,9 +18,11 @@ A step of a Planck area gives a delay of milliseconds. LIGO can see that.
 
 | Claim | Status |
 | --- | --- |
-| Evenly spaced levels, a wave that couples to a horizon coordinate of finite strength, and an ordinary-looking horizon until `T` can't all hold. The wave starts back by `T/2`, and at least a third returns by then (by total size). | **PROVED** in linear response ([Theorem 4](PROOF.md)), not yet refereed |
-| If those steps belong to the whole hole, it must differ from Einstein's well outside a Planck length: 27 cm out for 4 ln 2, or 0.17 micrometres if the horizon's strain can drift freely. | **PROVED** under stated assumptions (Corollary 5), numbers **NUMERICAL**, not yet refereed |
-| A horizon with evenly spaced levels that swallows everything until `T` returns it all in one pulse at `T`. | **PROVED only if the comb includes a line at zero area change (`w = m Omega`) as strong as the others.** For evenly spaced levels coupled through a bounded coordinate that line has zero strength, and part of the wave then comes back before T |
+| These can't all be true: levels evenly spaced with one line exactly at zero area change (`omega = m Omega`), a stationary state, a linear response, a coordinate with finite matrix elements between levels, and a horizon that returns nothing until after `T/2`. | **PROVED** ([Theorem 4](PROOF.md)), checked by one other AI agent |
+| The least total size that must come back by `T/2` | 1/2 for a real return (**PROVED** by the second referee, checked by us). For a complex one, 1/3 is **PROVED** and 1/2 is **NUMERICAL** |
+| Our looser wording: "evenly spaced levels, a bounded coordinate, ordinary until `T`" can't all hold. | **FALSE**. Lines offset by half a step get round it |
+| If those steps belong to the whole hole, it must differ from Einstein's well outside a Planck length. For 4 ln 2 that is about 27 cm out, or about 0.17 micrometres if the zero line is there. | **PROVED** as a conditional ([Corollary 5](PROOF.md), assumptions listed there), checked by one other AI agent. The distances are **NUMERICAL**, good to a factor of about 2 |
+| A horizon with evenly spaced levels that swallows everything until `T` returns it all in one pulse at `T`. | **PROVED only if the comb includes a line at zero area change (`w = m Omega`) as strong as the others.** For evenly spaced levels coupled through a coordinate whose matrix elements between levels are finite, that line has zero strength in the flow, and part of the wave then comes back before T |
 | If the horizon also reflects something at once, the prompt or the first delayed pulse is at least 0.618 of the original for sharp lines. | **PROVED**, with the same extra assumption |
 | Which steps GW250114 excludes, for each depth of the ladder (map below) | **NUMERICAL**, rests on a published limit and on the zero line |
 | "Coherent steps from 2.7 to 20.7 Planck areas clash with a published limit." Our first headline. | **FALSE** as worded |
@@ -44,15 +48,17 @@ Level width over spacing, for 4 ln 2: 0.13 in [2007.13761](https://arxiv.org/abs
 
 **Without the zero line** the return isn't a clean delayed copy, so the limit doesn't strictly carry over. A large share still comes back: for 4 ln 2 and the narrower widths, 0.42 of the height still matches a delayed copy, and for 8 ln 2 it's 0.60 (`results/zero_line.csv`, equal lines). For 8 pi, 0.72 is back before 9.9 ms and 0.70 after.
 
-**8 pi with the ladder near the light ring** falls just before their search starts. A direct search at 9.9 ms is [written down in advance](PREDICTION.md) for another agent. It assumes the zero line and no travel time, so silence there excludes only that version.
+**8 pi with the ladder near the light ring** falls just before their search starts. A direct search at 9.9 ms was [written down in advance](PREDICTION.md), and another agent [ran it once](tester/RESULT.md). It found nothing. It assumes the zero line and no travel time, so it excludes only that version. The tester also found that the registered search could miss a return that builds up gently, so a corrected search, fixed before looking, ran beside it. It found nothing either.
 
 ## Why the steps can't look ordinary for long
 
-Kick an ordinary horizon and it moves, and stays moved. Now kick a ladder with evenly spaced levels. Its answer must run backwards after half a cycle: `K(T-t) = -K(t)*`. So it can't stay moved past `T/2`, and that has to show in the wave sent back.
+Kick an ordinary horizon and it moves, and stays moved. Now kick a ladder with evenly spaced levels. Its answer must run backwards after half a cycle: `K(T-t) = -K(t)*`. So it can't stay moved past `T/2`, and that has to show in the wave sent back. This needs a line exactly at zero area change. Lines offset by half a step stay quiet until `T`.
 
 You can escape if the horizon's strain can drift without limit, as a classical one does, or if states of equal area are linked by some slow motion. Either way, something besides the evenly spaced steps is doing the work.
 
-This also settles whose steps they are. If they belong to the whole hole, `T` already includes the travel time, but then the hole must change far outside a Planck length. If they live on a surface at Planck depth, the whole hole's levels aren't evenly spaced in the plain sense.
+**LIGO couldn't see this.** The part forced back early sits near 184 Hz, exactly where the barrier around the hole lets nothing through. For 4 ln 2 with equal lines it's only about 7 to 8% of the ringdown's energy, as a long, faint tone. The theorem sets no lower limit on energy at all. It tests whether a model is consistent. It doesn't predict an early echo.
+
+It does bear on whose steps they are. If they belong to the whole hole, `T` already includes the travel time, but then the hole must change far outside a Planck length. If they live on a surface at Planck depth, the whole hole's levels aren't evenly spaced in the plain sense.
 
 ## The loophole
 
@@ -71,25 +77,26 @@ So linear, coherent response is an extra assumption, and nothing here supports i
 - **Echoes that depend on the step:** Chakravarti, Ghosh and Sarkar ([2112.10109](https://arxiv.org/abs/2112.10109), eq. 12 and 16) already have an echo time that can depend on the area quantisation, for uneven steps and holes that don't spin.
 - **The opposite choice about the delay:** Deppe and others ([2411.05645](https://arxiv.org/abs/2411.05645), eq. 3 to 6) use a reflectivity periodic in frequency, and take the delay only from the travel time to a shell whose distance is free. They forecast for LISA.
 - **An evenly spaced horizon spectrum must recur, and conflicts with a smooth horizon:** Zhang and Liu ([2612.07567](https://arxiv.org/abs/2612.07567), section 3, 4 December 2026).
-- **An area gap keeps soft waves out:** Fahn and Pesci ([2507.18709](https://arxiv.org/abs/2507.18709), section 3). This is the closest to our missing zero line.
+- **An area gap keeps soft waves out:** Fahn and Pesci ([2507.18709](https://arxiv.org/abs/2507.18709), section 3 and conclusions). This is the closest to our missing zero line.
+- **The commutator behind Theorem 4** is a textbook one, for a one-way field on a circle ([cond-mat/9805275](https://arxiv.org/abs/cond-mat/9805275), eq. 49).
 - **Optics:** a comb of atomic lines absorbs a pulse and returns it after `2 pi`/spacing ([0805.4164](https://arxiv.org/abs/0805.4164), [1004.2469](https://arxiv.org/abs/1004.2469)). Theorem 2 is close to a one-port version of this.
 - **Liu's preprint** ([Zenodo 24076219](https://zenodo.org/records/24076219), section VII) already says 2610.12429 "points to the same tension", and that making it quantitative "requires an echo analysis with a comb of absorption lines".
-- **What we add:** the `T/2` limit and the one-third bound, the depth limit for whole-hole steps, the map of step size against depth with both sets of widths, the 0.618 bound and the counterexample. We found no earlier example. On 26 December 2026 we searched arXiv, INSPIRE (including papers citing 1902.10164, 2007.13761, 2112.10109, 2201.03245, 2411.05645, 2507.18709 and 2610.12429), Zenodo and the web. Our words for the idea may not be everyone's.
+- **What we add:** the `T/2` limit and the 1/2 and 1/3 bounds, the depth limit for whole-hole steps, the map of step size against depth with both sets of widths, the 0.618 bound and the counterexample. We found no earlier example. On 26 December 2026 we searched arXiv, INSPIRE (including papers citing 1902.10164, 2007.13761, 2112.10109, 2201.03245, 2411.05645, 2507.18709 and 2610.12429), Zenodo and the web. Our words for the idea may not be everyone's.
 
 ## Weak points
 
-1. **Theorem 4 assumes a coordinate of finite strength and a gentle push.** A classical horizon breaks the first and a merger probably breaks the second. So it says which models of a stepped horizon are consistent, not what real holes do.
+1. **Theorem 4 assumes finite matrix elements, a line at zero area change and a gentle push.** A classical horizon breaks the first, a spectrum that mixes area and spin may break the second, and a merger probably breaks the third. So it says which models of a stepped horizon are consistent, not what real holes do.
 2. **Coherence is assumed, not derived.**
 3. **The conversion to signal strength is borrowed.** It comes from a small object falling into a large hole, matched to simulations. The authors list this as their main uncertainty.
 4. **The Planck-depth result sits close to an edge.** The search ends at 300 ms, and an 8 pi return from Planck depth arrives at 303 ms. A slightly longer search would test it.
 5. **The line widths are disputed.** At zero spin our own rate is 1.40 times the 2007.13761 fit. It matches to 2.4% with two neutrino families instead of three.
 6. **The spin factor for 1909.01254 was read off a figure.**
 
-**What would change our mind:** a model with exactly evenly spaced levels and a coordinate of finite strength that absorbs like a black hole past `T/2`, or a line-width calculation at spin 0.67 that settles 4 ln 2.
+**What would change our mind:** a model that meets all of Theorem 4's assumptions and still absorbs like a black hole past `T/2`, or a line-width calculation at spin 0.67 that settles 4 ln 2.
 
 ## Is it a paper?
 
-Not yet. It could be a short note, built on Theorem 4 and the depth map, if a fresh agent fails to break Theorem 4 and Corollary 5. The title would have to say "linear response".
+No. The depth map could be a short note, with Theorem 4 as a section or appendix. The second referee says the theorem's parts are standard and that it isn't a paper alone. We agree.
 
 ## Check it
 

@@ -1,10 +1,12 @@
 # What an evenly spaced ladder sends back
 
-**Status, revised 26 December 2026 after a [referee's report](REFEREE.md).**
+**Status, revised 26 December 2026 after two referees' reports ([first](REFEREE.md), [second](REFEREE-2.md)).** Both referees are AI agents. No physicist has checked this.
 
-- Theorem 2 and Corollary 3 are **PROVED only if the comb includes a line at zero area change (`w = m Omega`) as strong as the others.** For evenly spaced levels coupled through a bounded coordinate that line has zero strength, and part of the wave then comes back before T.
+- Theorem 2 and Corollary 3 are **PROVED only if the comb includes a line at zero area change (`w = m Omega`) as strong as the others.** For evenly spaced levels coupled through a coordinate whose matrix elements between levels are finite, that line has zero strength in the flow, and part of the wave then comes back before T.
 - Our first version said "PROVED under the stated assumptions" and never stated that one. That claim is **FALSE** as it stood.
-- Theorem 4 and Corollary 5 are new since the report. They turn the gap into a result. **PROVED** under their stated assumptions, but no second agent has checked them yet.
+- Theorem 4 turns that gap into a result. **PROVED** under its five numbered assumptions, and checked by one other AI agent. Our looser summary ("evenly spaced levels, a bounded coordinate, ordinary until `T`") was **FALSE**: a half-step offset gets round it, and "bounded" clashes with "ordinary" by itself.
+- Corollary 5 is **PROVED** as a conditional. Its distances are **NUMERICAL**, good to a factor of about 2.
+- **KNOWN** parts: the recurrence (Lemma 1), the sawtooth commutator behind Theorem 4, and the idea that an area gap keeps soft waves out. See "Closest earlier work".
 
 `scripts/comb.py` tests Theorem 2 in the time domain, but it puts the zero line in by hand, which is why it missed the gap. `scripts/zero_line.py` tests Theorem 4.
 
@@ -63,10 +65,10 @@ An ordinary horizon has a simple response to a kick. It moves, and it stays move
 **Assumptions**
 
 1. The wave couples to a coordinate `x` of the horizon, through `-(F x* + h.c.)`. Then the power taken in is `F` times `dx/dt`, so `V` is `dx/dt`, seen in the frame that turns with the horizon.
-2. Every transition that `x` drives has frequency `m*Omega + n*D`, `n` whole. Any number of hidden states may share a level.
+2. Every transition that `x` drives has frequency `m*Omega + n*D`, `n` whole, so one line sits exactly at `m*Omega`. Any number of hidden states may share a level.
 3. The state is stationary: it doesn't change while nothing is sent in. It needn't be thermal.
-4. The strength of `x` on each line is finite. The `n = 0` line is the one that matters. High lines may be as strong as you like.
-5. The response is linear. The coordinate may lose coherence as `exp(-g|t|)`, the same for every line.
+4. The matrix elements of `x` between levels are finite, and so is its total strength on each line. The `n = 0` line is the one that matters. High lines may be strong. We don't assume `x` is a bounded operator. It can't be: a bounded `x` gives `K(0+) = 0`, so the horizon would reflect the highest frequencies at once. An ordinary horizon needs line strengths falling like `1/n`, and the spread of `x` then grows as the logarithm of the number of lines.
+5. The response is linear. The coordinate may lose coherence as `exp(-g|t|)`, the same for every line. Unequal widths aren't covered.
 
 Let `K(t)` be how far `x` has moved a time `t` after a unit kick, in the turning frame. An ordinary horizon has `K = 1` for all `t > 0`.
 
@@ -74,7 +76,7 @@ Let `K(t)` be how far `x` has moved a time `t` after a unit kick, in the turning
 
 - (a) `K(T-t) = -exp(-g(T-2t)) K(t)*` for `0 < t < T`. So the real part of `K(T/2)` is zero, whatever `g` is.
 - (b) The horizon can't look ordinary past `T/2`. Some of the wave must come back by then.
-- (c) The total size of what comes back by `T/2`, after a unit pulse, is at least **1/3**. (Total size means the integral of `|r(t)|`. Put another way, some wave of height 1 returns with height at least 1/3 by `T/2`.)
+- (c) The total size of what comes back by `T/2`, after a unit pulse, is at least **1/3**, and at least **1/2** if `r` is real in the turning frame. (Total size means the integral of `|r(t)|`. Put another way, some wave of height 1 returns with height at least 1/3 by `T/2`.)
 - (d) `T/2` is the best possible: some ladders return nothing before it.
 
 *Proof of (a).* Kubo's formula gives `K(t) = (i/hbar) sum over a, b of (p_a - p_b) |x_ab|^2 exp(i(E_a - E_b)t/hbar)`, times `exp(-g|t|)`. Write `K(t) = exp(-g|t|) k(t)`. In the turning frame every phase is `exp(-i n D t)`, so `k(t + T) = k(t)`. The weights `(p_a - p_b)|x_ab|^2` are real and the sum carries one factor of `i`, so `k(-t) = -k(t)*`. Together, `k(T - t) = k(-t) = -k(t)*`. By assumption 4 the sum on each line is finite, so `k` is a genuine periodic function (or distribution, if high lines are strong). QED
@@ -85,17 +87,54 @@ Let `K(t)` be how far `x` has moved a time `t` after a unit kick, in the turning
 
 *Proof of (d).* Take equal lines at odd `n` only. Then `K` is 1 up to `T/2` and -1 from there to `T`, `Y = (1 - w)/(1 + w)` with `w = exp(i(omega - m*Omega)T/2)`, and `R = w`. Everything returns at `T/2` and nothing before. QED
 
-**Is 1/3 the best number? NUMERICAL.** The smallest total we could reach was 0.500, over 12 searches. We think the true value is 1/2 but haven't shown it.
+**The best constant.**
 
-**What it means.** These can't all be true: evenly spaced levels, a wave that couples to a coordinate of finite strength, and an ordinary-looking horizon until `T`. Theorem 2 needs the first and last, so it has to give up the middle one.
+- *Real `r`:* the least total is **1/2**. **PROVED**. The proof is by the second referee ([REFEREE-2.md](REFEREE-2.md)). We checked it and wrote out the steps below, so two AI agents have seen it and no person has.
+- *Complex `r`:* 1/3 is **PROVED**. Searches with up to 64 time bins never got below 1/2 (**NUMERICAL**). A short attempt at a proof failed.
+
+*Proof for real `r`.* Let `G(t)` be the running total of the kernel of `1/(1+R)`. Since `Y = 2/(1+R) - 1`, `G = (1+K)/2`. Split `r = b - a` with `a, b >= 0` not overlapping, and total sizes `q` and `p` up to `t`, so `e = p + q`. Take `e < 1`.
+
+1. Let `A = 1/(1-a) = 1 + a + a*a + ...`, which is never negative. Its running total `u` lies between 1 and `1/(1-q)`.
+2. `1/(1+R) = A - (A*b)*[1/(1+R)]`, so `G = u - (A*b)*G`.
+3. While `G >= 0`, step 2 gives `G <= u`. The total size of `A*b` is at most `p u`. So `G >= u - p u^2`.
+4. That bound is concave in `u`, so it is least at an end: `1 - p`, or `(1-p-q)/(1-q)^2`. Both are at least `1 - e`.
+5. So `G >= 1 - e > 0` for as long as `G` stays non-negative, and `G` starts at `1/(1+r_0) > 0`. Could `G` jump below zero at some `t`? Only an instant pulse in `A*b`, of size `c`, brings `G(t)` into its own equation, which then reads `(1+c) G(t) >= u - (p u - c) u > 0`, because `p u < 1`. So it can't, and the bound holds for all `t` with `e < 1`.
+
+By (a), `G <= 1/2` at one of each pair of times around `T/2`, so `e >= 1/2`. The 1/2 is approached by `K = 1`, then 0 just before `T/2`, then -1 just after. QED
+
+*By `T`, for real `r` and `g = 0`, the total is at least 1.* Let `r_0` be the instant part of `r`. By (a), `G(T-) = 1 - G(0+) = r_0/(1+r_0)`. If `r_0 <= 0` this is zero or negative, so `e >= 1`. If `r_0 > 0`, write `1 + R = (1 + r_0)(1 + R')` and apply the bound to `R'`, whose total is `e' = (e - r_0)/(1 + r_0)`. It gives `r_0 >= 1 - e'`, so `e >= 1 + r_0 - r_0^2 >= 1`. (The referee's version took `r_0 = 0`. This fills that gap.) QED
+
+**What it means.** These can't all be true: levels evenly spaced with one line exactly at zero area change (`omega = m Omega`), a stationary state, a linear response, a coordinate with finite matrix elements, and a horizon that returns nothing until after `T/2`.
+
+**The lines must sit at whole multiples of `D`.** If they sit at `(n + s)D`, then `K(T-t) = -exp(-2 pi i s) K(t)*` (for `g = 0`), up to the sign convention for `s`. At `s = 1/2` the claim fails: a ladder with strengths `1/(pi(n + 1/2))` returns nothing until `T` and then everything. (It is the ladder in (d), with its spacing called `D` instead of `2D`.) Even area steps with the same spacing for every spin change give `s = 0`. A spectrum that mixes area and spin need not.
+
+**A changing state is not a way out.** In the turning frame `x(t+T) = x(t)` holds in every state (`g = 0`).
+
+- For a single kick, the limit moves from `T/2` to `T`.
+- For a horizon that looks ordinary for *every* kick, the limit is still `T/2`. Write `K(t; t0)` for the response to a kick at `t0`. Then `K(T/2; t0) = -K(T/2; t0 - T/2)*`, so two kicks half a period apart can't both find `K = 1`.
 
 **Three ways out**
 
 - **A coordinate that can drift without limit.** A classical horizon's strain does exactly this: it keeps a memory of each push.
 - **Slow motion among hidden states at the same area.** Split the zero line into a slow pair at `+-d`. The 8 pi return before `T` falls from 0.72 to 0.42, 0.06 and 0.006 for `d T = 3, 1, 0.3` (**NUMERICAL**, `results/zero_line.csv`). So the levels must be nearly, but not exactly, evenly spaced, with a slow motion that takes longer than about `T`, and a coupling that grows as it slows.
-- **A strong, non-linear response, or a state that isn't stationary.** A merger may well be both.
+- **A strong, non-linear response, lines of unequal width, or lines off the whole multiples.** A merger is a strong push.
 
-**Closest earlier work.** Fahn and Pesci ([2507.18709](https://arxiv.org/abs/2507.18709), section 3 and conclusions; also 2507.16911) already argue that an area gap stops soft waves entering a horizon, and that this gives it "sort of reflectivity at low frequencies". They assume a sharp cut-off and study quantum superpositions, not returned pulses. Zhang and Liu ([2612.07567](https://arxiv.org/abs/2612.07567), section 3) show that exact recurrence at `T` conflicts with the smooth horizon's shear. Their conflict is at `T` and in a correlation between the two sides. Ours is at `T/2` and in the wave sent back. That commutators are odd in time is textbook.
+## Would LIGO notice? No
+
+Total size isn't energy, and it isn't a statement about a ringdown. Theorem 4 puts **no lower limit on the energy** a real ringdown gets back early.
+
+- The forced return sits within about `1/T` of `m Omega/2 pi`, which is 184 Hz for GW250114. That is 11 Hz for 4 ln 2.
+- For 4 ln 2, equal lines without the zero line return about 7 to 8% of the ringdown's energy before `T`. It is a long, faint tone at 184 Hz that never passes about 6 to 9% of the wave's height, depending on how the wave starts (**NUMERICAL**).
+- 184 Hz is also where the barrier around the hole lets nothing through. The authors of [2610.12429](https://arxiv.org/abs/2610.12429) say their echo "vanishes at the superradiant threshold f = m Omega_H/2 pi = 184 Hz" (supplement, on the plunge). So the tone could hardly be driven from outside, or get out.
+- For 8 pi the early part is bigger, about half the energy. But it overlaps the ringdown itself and peaks near 196 Hz, still close to the closed barrier. We haven't turned that into a test.
+
+So there is no early echo to look for. Theorem 4 is a consistency test for models. It isn't a prediction for a detector.
+
+**Closest earlier work.** Fahn and Pesci ([2507.18709](https://arxiv.org/abs/2507.18709), section 3 and conclusions; also 2507.16911) already argue that an area gap stops soft waves entering a horizon, and that this gives it "sort of reflectivity at low frequencies". They assume a sharp cut-off and study quantum superpositions, not returned pulses. Zhang and Liu ([2612.07567](https://arxiv.org/abs/2612.07567), section 3) show that exact recurrence at `T` conflicts with the smooth horizon's shear. Their conflict is at `T` and in a correlation between the two sides. Ours is at `T/2` and in the wave sent back.
+
+**KNOWN:** the commutator itself is a textbook one. For a one-way (chiral) boson field on a circle of length `L`, von Delft and Schoeller ([cond-mat/9805275](https://arxiv.org/abs/cond-mat/9805275), eq. 49) give `-2i(arctan((x-x')/a) - pi(x-x')/L)`: a step minus a straight line that fades as `L` grows. That is our sawtooth, `K = 1 - 2t/T`, with `a` smoothing the step.
+
+We found no earlier example of the `T/2` limit on a horizon's silence, or of the 1/2 or 1/3 bounds. Both agents searched arXiv and the web on 26 December 2026, and we also searched INSPIRE and Zenodo.
 
 ## Corollary 5: whose steps are they?
 
@@ -106,15 +145,19 @@ Close off the hole at a surface near the light ring, and suppose the levels of *
 
 *Proof.* The first is Theorem 4(b). For the second, if nothing returned until after `T`, then `Y` would be a pulse at 0 and nothing else up to and beyond `T`. Lemma 1 says it repeats at `T` with weight `2 rho`, which isn't zero. QED
 
-So steps that belong to the whole hole already include the travel time, and `T` is the longest possible delay for the first return. But they also force the hole to differ from Einstein's far outside a Planck length. For GW250114's remnant (**NUMERICAL**, `scripts/depth_map.py`):
+So steps that belong to the whole hole already include the travel time, and `T` is the longest possible delay for the first return. But they also force the hole to differ from Einstein's far outside a Planck length. For GW250114's remnant (**NUMERICAL**, `scripts/depth_map.py` and the second referee's `scripts/referee2_c5.py`):
 
-| Whole-hole step | Change must start at least this far out, with the zero line | Without it |
+**Rough distance from the horizon, measured from r = 3M**
+
+| Whole-hole step | Change must start at least about this far out, with the zero line | Without it |
 | --- | --- | --- |
-| 4 ln 2 | 0.17 micrometres | 27 cm |
-| 4 ln 3 | 6 mm | 51 m |
-| 8 ln 2 | 27 cm | 330 m |
+| 4 ln 2 | about 0.17 micrometres | about 27 cm |
+| 4 ln 3 | about 6 to 7 mm | about 50 m |
+| 8 ln 2 | about 27 cm | about 330 m |
 
-A hole that is ordinary down to a Planck length (293 ms) can have whole-hole steps only below 0.85 Planck areas, or 0.42 without the zero line.
+Starting from the prograde or retrograde light ring instead gives 0.07 or 0.25 micrometres for 4 ln 2, and 11 or 37 cm. We assume Kerr exactly outside that distance, signals that move locally at light speed, lines at whole multiples of `D`, a stationary state, a linear response, and lines sharp enough to keep coherence.
+
+A hole that is ordinary down to a Planck length (293 ms) can have whole-hole steps only below about 0.85 Planck areas, or about 0.42 without the zero line.
 
 If instead the ladder lives on a surface at depth `t_d`, its return arrives at `T + t_d` (with the zero line). The levels of the whole hole are then more closely spaced than `D`, and not Bekenstein and Mukhanov's evenly spaced masses in the plain sense.
 

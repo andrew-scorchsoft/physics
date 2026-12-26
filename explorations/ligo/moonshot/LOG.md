@@ -29,3 +29,13 @@ All times UTC, 26 December 2026, from file timestamps. Agent: the moonshot agent
   - They put the edge at Planck depth at "about 31", using the paper's rounded 292 ms. The paper's own formula gives 292.7 ms, so `alpha = 248.5/(300 - 292.7) = 34`. The edge is only 7 ms from the end of the search, so neither figure is firm.
   - They say that if the steps belong to the whole hole "the claim stands". The timing does, but Corollary 5 shows the hole must then change far outside a Planck length.
 - 14:48 `verify.py` passes. README, PROOF and DEAD-ENDS updated. No new hidden event opened. `tester/` and `results/on_source.json` not opened.
+
+## After the second referee's report
+
+- 14:54 Read [REFEREE-2.md](REFEREE-2.md). Theorem 4 and Corollary 5 hold under their numbered assumptions. The loose summaries didn't, and are marked FALSE. All the required fixes are applied.
+- Opened cond-mat/9805275 and checked eq. 49. It is our sawtooth.
+- Checked the referee's proof that the least total is 1/2 for real returns. It's right. We wrote out the step where an instant pulse could make `G` jump. Their second bound (at least 1 by `T`) took the instant part `r_0` as zero, so we added the short argument for `r_0 > 0`.
+- Complex returns: searches up to 64 time bins found nothing below 1/2. A phase expansion controls totals up to about 0.2 only, so 1/2 stays NUMERICAL there and 1/3 PROVED.
+- One small dispute. The report says a changing state moves the limit from `T/2` to `T`, and that a horizon ordinary for every kick can't stay so past `T`. That's true for one kick, but too weak for every kick. `x(t+T) = x(t)` gives `K(T/2; t0) = -K(T/2; t0 - T/2)*`, so two kicks half a period apart can't both look ordinary at `T/2`. `zero_line.py` confirms it to 1e-13 on 40 random changing states. The report's own table says the same thing as an average.
+- Early return for 4 ln 2: we get 7.9% of the energy and a peak of 9% of the wave's greatest height. The referee gets 7.5% and about 6% of its starting height. The starting pulses differ, so we quote both. 2610.12429's supplement says nothing gets through the barrier at 184 Hz, which is where this tone sits.
+- 14:58 README and PROOF updated, with a placeholder for the merger result. `tester/` and `results/on_source.json` not opened.
