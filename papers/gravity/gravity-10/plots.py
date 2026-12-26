@@ -23,8 +23,8 @@ sm = brentq(lambda s: cstar(s)[0]-mid, .1, .5); ax.plot([sm, sm], [0, mid], colo
 for s in (1/3, 1): ax.plot(s, cstar(s)[0], "o", ms=8, color=RUST, mec="white", mew=1.5, zorder=5, clip_on=False)
 ax.annotate("proved before\n(G08)", (1/3, cstar(1/3)[0]), (.245, .315), ha="center", fontsize=9, arrowprops=dict(arrowstyle="-", color=GREY, lw=.8, shrinkB=6))
 ax.annotate("proved before\n(Maeda)", (1, cstar(1)[0]), (.955, .29), ha="center", fontsize=9, arrowprops=dict(arrowstyle="-", color=GREY, lw=.8, shrinkB=6))
-ax.text(.56, .355, "no stable star here", color=INK, fontsize=10); ax.text(.99, mid-.004, "PSR J0740+6620", ha="right", va="top", fontsize=9)
-ax.text(sm+.012, .06, f"sound must reach at least\n{sm:.3f} of light's speed squared", fontsize=9)
+ax.text(.56, .355, "no stable star here", color=INK, fontsize=10); ax.text(.99, lo-.004, "PSR J0740+6620", ha="right", va="top", fontsize=9)
+ax.text(sm+.012, .06, f"squared sound speed must\nreach at least {sm:.3f}", fontsize=9)
 ax.set(xlim=(0, 1), ylim=(0, .40), xlabel=r"cap on the squared speed of sound, $s$  (light = 1)", ylabel=r"compactness, $GM/Rc^2$")
 fig.tight_layout(); fig.savefig("limit.pdf")
 print("pulsar", lo, mid, hi, "minimum s", sm, "light rings at s =", brentq(lambda s: cstar(s)[0]-1/3, .6, .85))
@@ -52,7 +52,7 @@ for phi, k in ((.7, 13.9), (.4, 5.0)):      # softness k while the pressure is b
     x0, y0 = u[0][-1], u[1][-1]/u[0][-1]
     ax.plot(u[0], u[1]/u[0], color=RUST, lw=2, zorder=4)
     ax.plot(x0, y0, "X" if e == "unstable" else "o", color=RUST, ms=9, mec="white", mew=1.2, zorder=5, clip_on=False)
-    ax.annotate("softer star,\nunstable here" if e == "unstable" else "softer star,\nstays stable", (x0, y0), (x0+.045, y0+.13) if e == "unstable" else (x0-.03, .13), fontsize=9, ha="center", bbox=dict(fc="white", ec="none", pad=1),
+    ax.annotate("softer star,\nunstable here" if e == "unstable" else "softer star,\nstays stable", (x0, y0), (x0+.045, y0+.13) if e == "unstable" else (x0+.012, .16), fontsize=9, ha="center", bbox=dict(fc="white", ec="none", pad=1),
                 arrowprops=dict(arrowstyle="-", color=GREY, lw=.8, shrinkB=6))
 c = cstar(1/3)[0]; ax.plot([c, c], [0, .06], color=INK, lw=1); ax.text(c+.004, .045, f"limit {c:.4f}", fontsize=9, va="center")
 ax.set(xlim=(0, .32), ylim=(0, 1.0), xlabel=r"compactness of the part inside, $v=Gm/rc^2$", ylabel=r"pressure measure, $y/v=4\pi r^3p/mc^2$")

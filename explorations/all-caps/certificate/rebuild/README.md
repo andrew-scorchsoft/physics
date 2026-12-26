@@ -8,6 +8,7 @@ It proves (I1) and (I2) of PROOF.md section 6 **directly**, for every `s` and `t
 | --- | --- | --- |
 | Main check: `c P/n < 1` and `c >= 0` | 29,309 | 0 |
 | Lemma 10's condition, a second route to (I1) | 4,225 | 0 |
+| Comparison with ordinary numerics at random points of 60 cells (`numcheck.py`; count as reported by the agent) | 42,740 values | 0 outside |
 | Three controls asked to prove something false | | all fail, as they should |
 
 `leaves.tar.gz` lists every cell. Unpack it, then `python3 cover.py out` confirms with exact fractions that they fill the square with no gaps or overlaps. NOTES.md says how to rebuild CAPD and rerun it all, which takes about 25 minutes on two cores.
