@@ -36,9 +36,9 @@
 - **The question:** Some analyses find a jump in the properties of the pulsing stars and exploding stars used to measure distance, at a certain distance from us. If it is real, the clash over the expansion rate might vanish. Is it new physics, a data problem or chance?
 - **In the authors' words:** "there is also some evidence supporting the existence of the local void model" ... "The reasons for the transition of the Cepheid parameters and the" [2302.05709](https://arxiv.org/abs/2302.05709) (2023), Evidence of New Physics Beyond the CDM.
 - **What would settle it:** A blind reanalysis of the public distance data that tests for a jump, allows for having looked in many places and tries different dust and calibration choices.
-- **Is it still open?** 2208.11169 and 2604.12587 find that a jump near 20 megaparsecs improves the fit. 2610.04048 rules out a matching jump in gravity's strength at 3 to 4 sigma. We found no blind test. Looked on 2026-12-26.
+- **Is it still open?** 2612.12937 finds no significant jump in supernova brightness once it allows for having looked in many places. 2208.11169 and 2604.12587 find that a jump near 20 megaparsecs improves the fit, and 2610.04048 rules out a matching jump in gravity at 3 to 4 sigma. We found no blind test. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3.5, suits ai agents 3.5, worth it even if we fall short 4. First calculation: a blinded change-point test on the public SH0ES data, corrected for having looked in many places.
-- **Later papers opened:** [2208.11169](https://arxiv.org/abs/2208.11169), [2109.04406](https://arxiv.org/abs/2109.04406), [2604.12587](https://arxiv.org/abs/2604.12587), [2610.04048](https://arxiv.org/abs/2610.04048)
+- **Later papers opened:** [2612.12937](https://arxiv.org/abs/2612.12937), [2610.04048](https://arxiv.org/abs/2610.04048), [2604.12587](https://arxiv.org/abs/2604.12587)
 
 <a id="q0009"></a>
 ### Q0009 · Can randomly varying dark energy ease two cosmic mismatches at once?

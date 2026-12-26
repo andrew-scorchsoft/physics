@@ -38,6 +38,7 @@
 - **In the authors' words:** "We conjecture a multi-parameter generalization of the toric inequalities of" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Abstract or front matter.
 - **What would settle it:** A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest.
 - **Is it still open?** Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family. Looked on 2026-12-26.
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 1.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow.
 - **Later papers opened:** [2408.04741](https://arxiv.org/abs/2408.04741)
 
@@ -74,6 +75,7 @@
 - **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
 - **What would settle it:** A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them.
 - **Is it still open?** 2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list. Looked on 2026-12-26.
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08)
 - **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 2, clear finish line 5, do physicists want it? 3.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4.5. First calculation: realise the remaining doubtful rays. Proving completeness is a huge computation.
 - **Later papers opened:** [2409.17317](https://arxiv.org/abs/2409.17317), [2612.19239](https://arxiv.org/abs/2612.19239), [2601.19979](https://arxiv.org/abs/2601.19979), [2601.02472](https://arxiv.org/abs/2601.02472)
@@ -222,6 +224,7 @@
 - **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
 - **What would settle it:** A proof that the unphysical strings never add a condition, or an inequality where they do.
 - **Is it still open?** 2612.19239 proves that a check on physical strings always extends to all strings if maps may take fractional values. For the usual zero-or-one maps it says the answer is unknown. It also gives a counterexample to 2506.18086, which claimed more. Looked on 2026-12-26.
+- **Dominoes that would move it:** [An exact computer judge for holographic entropy rules](../DOMINOES.md#k08)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 5, worth it even if we fall short 2. First calculation: search small inequalities for one where unphysical strings block the zero-one map.
 - **Later papers opened:** [2612.19239](https://arxiv.org/abs/2612.19239), [2506.18086](https://arxiv.org/abs/2506.18086), [2403.13283](https://arxiv.org/abs/2403.13283)
 - **Note from the check:** December 2026 preprint, not independently checked.

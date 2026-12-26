@@ -9,6 +9,28 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 [How we built this](explorations/open-problems/README.md) · [The rubric](explorations/open-problems/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)
 
+## Dominoes: one piece of work, many problems
+
+[All 15, with every link explained](explorations/open-problems/DOMINOES.md)
+
+| Value | The work | Problems it would move | Our chance (1 to 5) |
+| ---: | --- | ---: | ---: |
+| 2.7 | [One formula for how graviton noise blurs any quantum object](explorations/open-problems/DOMINOES.md#k01) | 6 | 5 |
+| 1.8 | [Prove the missing steps in a black hole count, for every gauge group](explorations/open-problems/DOMINOES.md#k02) | 3 | 5 |
+| 1.1 | [How longest chains through random spacetime points vary and spread](explorations/open-problems/DOMINOES.md#k03) | 2 | 4 |
+| 1.0 | [Prove memoryless noise can't obey relativity in any local quantum field theory](explorations/open-problems/DOMINOES.md#k04) | 3 | 4 |
+| 1.0 | [Finite limits on light's self-interaction with gravity in four dimensions](explorations/open-problems/DOMINOES.md#k05) | 4 | 3 |
+| 1.0 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 |
+| 0.9 | [One solver for how curved spaces with a single special direction vibrate](explorations/open-problems/DOMINOES.md#k07) | 3 | 4 |
+| 0.6 | [An exact computer judge for holographic entropy rules](explorations/open-problems/DOMINOES.md#k08) | 3 | 4 |
+| 0.5 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 |
+| 0.4 | [Exact numbers for closed two-dimensional universes with an observer](explorations/open-problems/DOMINOES.md#k10) | 2 | 2 |
+| 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 |
+| 0.4 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 |
+| 0.3 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 |
+| 0.3 | [Does gravity's infinite symmetry survive one loop with both graviton spins?](explorations/open-problems/DOMINOES.md#k14) | 2 | 2 |
+| 0.2 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 |
+
 ## Top 100
 
 🏁 means other AI teams may already be on it.

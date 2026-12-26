@@ -26,6 +26,7 @@
 - **In the authors' words:** "whether there exist examples of tight causal inequalities with no quantum ICO violation" [2403.02749](https://arxiv.org/abs/2403.02749) (2024), Biased LGYNI correlations.
 - **What would settle it:** An inequality that forms a true face of the definite-order set with a proof that quantum processes respect it, or a proof that all faces are crossed.
 - **Is it still open?** Searched for causal inequalities that quantum processes always respect. The 2026 review says several faces are violated but not all are known to be (2606.19438). No proof either way. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Hunt for a two-person Bell inequality that quantum theory cannot break](../DOMINOES.md#k13)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 2.5, how sure are we that it's open? 5, suits ai agents 5, worth it even if we fall short 3. First calculation: list facets of small definite-order sets and bound quantum violations by semidefinite programming.
 - **Later papers opened:** [2606.19438](https://arxiv.org/abs/2606.19438), [2403.02749](https://arxiv.org/abs/2403.02749)
 
@@ -38,6 +39,7 @@
 - **In the authors' words:** "whether there exist facet inequalities in the bipartite case (different than the positivity ones) that are not violated by any quantum behaviors" [1303.2849](https://arxiv.org/abs/1303.2849) (2013), Facet Bell inequalities.
 - **What would settle it:** A proof that quantum theory violates every non-trivial two-person face, or an example it respects.
 - **Is it still open?** One class is settled: faces where one party has two settings with two and any number of outcomes are all violated by two qubits (2612.25647, recent preprint). The general two-party case isn't proved. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Hunt for a two-person Bell inequality that quantum theory cannot break](../DOMINOES.md#k13)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 4.5, worth it even if we fall short 3. First calculation: list facets for larger settings and test each for quantum violation. One unviolated facet settles it.
 - **Later papers opened:** [2612.25647](https://arxiv.org/abs/2612.25647), [2004.07673](https://arxiv.org/abs/2004.07673)
 
@@ -99,6 +101,7 @@
 - **In the authors' words:** "It would be interesting to better understand the power of the CHSH inequality to detect the nonlocality of two-qubit states" [2612.28059](https://arxiv.org/abs/2612.28059) (2026), Discussion.
 - **What would settle it:** Good upper and lower bounds on the share of two-qubit states that are nonlocal but never break the CHSH limit.
 - **Is it still open?** Searched for the share of nonlocal states that CHSH misses. The source (2612.28059) found none in its sample and left about 10% of states undecided. No better bounds found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Hunt for a two-person Bell inequality that quantum theory cannot break](../DOMINOES.md#k13)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: sample two-qubit states and optimise tests with more settings plus local-model checks.
 - **Later papers opened:** [2612.28059](https://arxiv.org/abs/2612.28059)
 
@@ -271,6 +274,7 @@
 - **In the authors' words:** "it would be important to understand if, in the continuum limit, one can get rid of the divergences which plague the relativistic CSL model" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Generalizations of the CSL model and relativistic models.
 - **What would settle it:** A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return.
 - **Is it still open?** Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Prove memoryless noise can't obey relativity in any local quantum field theory](../DOMINOES.md#k04)
 - **Also named in:** [0711.0035](https://arxiv.org/abs/0711.0035)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. A free or simple interacting grid model can be tested, but the relativistic limit is contested.
 - **Later papers opened:** [2507.06954](https://arxiv.org/abs/2507.06954), [2610.10980](https://arxiv.org/abs/2610.10980), [2012.02627](https://arxiv.org/abs/2012.02627), [2506.07959](https://arxiv.org/abs/2506.07959)

@@ -74,6 +74,7 @@
 - **In the authors' words:** "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts" ... "We leave this construction to future work" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Conclusion.
 - **What would settle it:** A finite inequality for the photon self-interaction strengths with gravity, using positive test functions for all polarisations.
 - **Is it still open?** 2203.08164 bounds photon strengths with gravity, but in four dimensions the limit depends on an infrared cut-off. No finite version with all polarisations was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 2.5, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: solve a linear programme for photon polarisation sum rules with gravity included. Finite and well posed.
 - **Later papers opened:** [2203.08164](https://arxiv.org/abs/2203.08164), [2603.15755](https://arxiv.org/abs/2603.15755), [2611.17408](https://arxiv.org/abs/2611.17408), [2404.07254](https://arxiv.org/abs/2404.07254), [2610.19149](https://arxiv.org/abs/2610.19149)
 - **Note from the check:** Same source as Q0436, which needs a similar tool..
@@ -211,6 +212,7 @@
 - **In the authors' words:** "The fate of this infinite-dimensional algebra at loop-level remains an open question" ... "only the leading soft theorem in QED and gravity is all-loop exact while" [2403.13053](https://arxiv.org/abs/2403.13053) (2024), Introduction.
 - **What would settle it:** The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure.
 - **Is it still open?** 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14)
 - **Also named in:** [1405.1410](https://arxiv.org/abs/1405.1410)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: commutators of the known one-loop corrected soft operators, checking whether they close.
 - **Later papers opened:** [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
@@ -237,6 +239,7 @@
 - **In the authors' words:** "Whether they can isolate a finite set of Wilson coefficients as in flat-space CSDRs remains open" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Low-energy amplitude and EFT bounds.
 - **What would settle it:** A choice of test functions that keeps positivity and isolates a few strengths, or a proof that no such choice exists.
 - **Is it still open?** Searched the papers citing the source and other finite-gravity bounds. 2611.14595 and 2611.03510 use or extend the area but do not isolate single strengths. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Finite limits on light's self-interaction with gravity in four dimensions](../DOMINOES.md#k05)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4.5, worth it even if we fall short 3.5. First calculation: a linear programme over test functions for the wall sum rules. Would sharpen four-dimensional gravity bounds.
 - **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2611.14595](https://arxiv.org/abs/2611.14595), [2611.03510](https://arxiv.org/abs/2611.03510)
 - **Note from the check:** Same source as Q0437, which needs a similar tool..
@@ -263,6 +266,7 @@
 - **In the authors' words:** "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Discussion.
 - **What would settle it:** Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch.
 - **Is it still open?** Searched JT closed universes, crunches and matrix models. 2505.20390 and 2611.03789 study non-perturbative or exact closed-universe states, but no all-orders two-point function near the crunch was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2.5. First calculation: evaluate the exact matrix-model two-point function at late times near the crunch. One toy model.
 - **Later papers opened:** [2505.20390](https://arxiv.org/abs/2505.20390), [2611.03789](https://arxiv.org/abs/2611.03789)
 
@@ -390,6 +394,7 @@
 - **In the authors' words:** "determine the precise dimension of the Hilbert space" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Observers in de-Sitter space.
 - **What would settle it:** An exact calculation of the rank of the matrix of state overlaps with the observer included.
 - **Is it still open?** The source 2501.02632 estimates order exp(2 S0) for de Sitter JT gravity and leaves the exact size open. 2511.09624 recovers the area law for de Sitter by counting. No exact rank found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3. Says how finite an expanding universe is, in one toy model. The exact rank needs a non-perturbative definition first.
 - **Later papers opened:** [2501.02632](https://arxiv.org/abs/2501.02632), [2511.09624](https://arxiv.org/abs/2511.09624)
 
@@ -452,6 +457,7 @@
 - **In the authors' words:** "the statement of the WGC in the presence of Chern-Simons terms is, at present, not well understood" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Implications for general relativity.
 - **What would settle it:** A general form of the conjecture for linked forces that holds in all known string examples.
 - **Is it still open?** 2202.04655 shows how linked forces mix the rules for different charges and checks several cases. We found no general statement for all string examples. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: tabulate charge relations in known string examples with Chern-Simons terms and test candidate statements. A full general form is harder.
 - **Later papers opened:** [2202.04655](https://arxiv.org/abs/2202.04655)
 
@@ -675,6 +681,7 @@
 - **In the authors' words:** "The question of whether this result holds for large intervals is still open" ... "Our results come from simulations; for example, in" [2611.09056](https://arxiv.org/abs/2611.09056) (2026), Shape of the tube and long-term behavior of the thickness.
 - **What would settle it:** Larger simulations or a scaling argument that give the tube's shape and width as the interval grows.
 - **Is it still open?** Searched causal set geodesics and longest-path fluctuations. Nothing found beyond the November 2026 source, 2611.09056. Looked on 2026-12-26.
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: longest-chain simulations over growing intervals and a fitted width exponent, helped by known percolation results.
 - **Later papers opened:** [2611.09056](https://arxiv.org/abs/2611.09056)
 - **Note from the check:** Closely linked to Q0058: both concern longest paths among random points.
@@ -912,6 +919,7 @@
 - **In the authors' words:** "there are some subtleties and potential loopholes in these arguments and a rigorous proof is still an open question" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), The Weak Gravity Conjecture and beyond.
 - **What would settle it:** A proof from stated principles without loopholes, or a consistent theory of gravity that breaks the rule.
 - **Is it still open?** Proved for perturbative bosonic strings in six or more dimensions (2401.14449). 2607.12020 closes a possible loophole. No proof from general principles, and the superstring version is still announced as forthcoming in 2605.03525. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11)
 - **Also named in:** [hep-th/0601001](https://arxiv.org/abs/hep-th/0601001)
 - **Scores:** step towards unification 5, chance of real progress by ai agents 1, clear finish line 4, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 5. Would turn a string pattern into a law of nature, but general proofs have failed for twenty years.
 - **Later papers opened:** [2401.14449](https://arxiv.org/abs/2401.14449), [2607.12020](https://arxiv.org/abs/2607.12020), [2605.03525](https://arxiv.org/abs/2605.03525)

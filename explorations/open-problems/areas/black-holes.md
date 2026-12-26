@@ -25,6 +25,7 @@
 - **In the authors' words:** "whether there is a choice of higher-derivative terms such that the singular solutions are removed" ... "It would be interesting to check if this occurs when the higher-derivative terms are those that are obtained by integrating out a scalar of sufficient charge." [1912.11161](https://arxiv.org/abs/1912.11161) (2019), Weak Gravity Conjecture in AdS.
 - **What would settle it:** Numerical solutions of the corrected equations in the known problem case, showing whether the singularity disappears.
 - **Is it still open?** Searched for censorship tests in anti-de Sitter space with higher-derivative corrections. The papers we found use light charged fields instead (2207.11703, 2401.07866). Looked on 2026-12-26.
+- **Dominoes that would move it:** [Can charged fermions or tiny corrections hide an exposed singularity?](../DOMINOES.md#k09)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 4. First calculation: static charged solutions with the integrated-out corrections included. Full time evolution is harder.
 - **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
 - **Note from the check:** Could share one numerical code with Q0885.
@@ -86,6 +87,7 @@
 - **In the authors' words:** "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case" ... "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Non-vanishing cosmological constant.
 - **What would settle it:** A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls.
 - **Is it still open?** 1810.00886 simulated the full round equations and found no mass inflation near the maximum charge. 2506.08075 proves rough data can restore the instability. We found no theorem on decay for typical data. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. First calculation: double-null evolution of charged round collapse with a cosmological constant, reading off the decay rate. Tests whether physics stays predictable.
 - **Later papers opened:** [1810.00886](https://arxiv.org/abs/1810.00886), [2506.08075](https://arxiv.org/abs/2506.08075), [2309.14420](https://arxiv.org/abs/2309.14420)
 - **Note from the check:** Overlaps with Q0262; the simulation predates the source.
@@ -136,6 +138,7 @@
 - **In the authors' words:** "whether or not superextremal bosonic fields of nonzero spin similarly prevent violations of cosmic censorship" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Implications for general relativity.
 - **What would settle it:** Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear.
 - **Is it still open?** 2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Can charged fermions or tiny corrections hide an exposed singularity?](../DOMINOES.md#k09)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. First calculation: add a charged fermion to the known static counterexample. Links hidden singularities to weak gravity, though quantum fermions complicate it.
 - **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
 
@@ -566,6 +569,7 @@
 - **In the authors' words:** "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), The Klein--Gordon equation for massive scalar fields.
 - **What would settle it:** A proof of the predicted fading rate for the full equations with round symmetry.
 - **Is it still open?** Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Open code to follow round charged black holes from outside to inner edge](../DOMINOES.md#k12)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 3. A hard proof in mathematical relativity. Numerics can support the rate but would not settle it.
 - **Later papers opened:** [2412.17927](https://arxiv.org/abs/2412.17927), [2511.23242](https://arxiv.org/abs/2511.23242)
 

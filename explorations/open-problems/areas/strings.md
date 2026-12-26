@@ -100,6 +100,7 @@
 - **In the authors' words:** "there are subtleties in applying the electric WGC to these compactifications" ... "all have more than one axion; secondly, it is unclear whether bare contributions to the instanton potential should be accounted for in the discussion" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Axion from p-form field.
 - **What would settle it:** A precise many-axion version of the rule, tested against the known list of string models, that either holds in all of them or fails in a controlled one.
 - **Is it still open?** 2609.32063 discusses the rule for several axion pairs, and 2605.22912 sharpens the single-axion bound. We found no many-axion rule tested against the list of string models. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: test candidate many-axion rules across the public Calabi-Yau database. A clean failure would be informative.
 - **Later papers opened:** [2609.32063](https://arxiv.org/abs/2609.32063), [2605.22912](https://arxiv.org/abs/2605.22912), [2605.05305](https://arxiv.org/abs/2605.05305)
 
@@ -111,7 +112,7 @@
 - **The question:** M-theory seems to have solutions with a negative vacuum energy, no supersymmetry and hidden dimensions much smaller than the visible universe. A conjecture says all vacua of this kind must decay. Do these ones, and by what process?
 - **In the authors' words:** "M-theory also admits non-supersymmetric AdS vacua with scale separation" ... "it is a priori not clear whether the non-supersymmetric ones are stable, and it would be interesting to analyse this further" [2107.00019](https://arxiv.org/abs/2107.00019) (2021), Conclusions.
 - **What would settle it:** The energies of all candidate membranes and bubbles in these vacua, showing an open decay route or none.
-- **Is it still open?** 2507.17802 finds slow and fast instabilities in one M-theory example held up by Casimir energy. 2610.27058 shows simple doughnut cases are unstable but builds one without a tachyon. Its final fate is open. Looked on 2026-12-26.
+- **Is it still open?** For the versions held up by Casimir energy, 2507.17802 and 2610.27058 both say the universe decays, very slowly, as membranes pop out of empty space. The orientifold versions the question started from (2107.00019) are not covered. Looked on 2026-12-26.
 - **Also named in:** [2311.12105](https://arxiv.org/abs/2311.12105)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 4. First calculation: compare tension with charge for candidate branes in the Casimir-supported M-theory vacua. Any stable case hits a conjecture.
 - **Later papers opened:** [2610.27058](https://arxiv.org/abs/2610.27058), [2507.17802](https://arxiv.org/abs/2507.17802)
@@ -137,6 +138,7 @@
 - **In the authors' words:** "the potential cannot be put in a symmetric form with the techniques used in the other cases" ... "together with a final statement on the stability region allowed by this sector" [2511.04367](https://arxiv.org/abs/2511.04367) (2025), Comments on Low--Lying Modes and the Issue of Stability.
 - **What would settle it:** A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows.
 - **Is it still open?** Searched for a numerical solution of the three linked equations. 2309.04026 covers most of the other vibrations, and we found nothing later than the source. Looked on 2026-12-26.
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 2.5. First calculation: solve the three coupled eigenvalue equations with a spectral method and look for growing modes. One solution only.
 - **Later papers opened:** [2309.04026](https://arxiv.org/abs/2309.04026), [2511.04367](https://arxiv.org/abs/2511.04367)
 - **Note from the check:** Small numerical job.
@@ -1010,6 +1012,7 @@
 - **In the authors' words:** "there is a branch cut starting at the accumulation point" ... "Although the physical meaning of this kind of singularities is unclear" [2211.12488](https://arxiv.org/abs/2211.12488) (2022), The Coon amplitude.
 - **What would settle it:** A theory or string set-up whose collisions reproduce the formula, or a consistency test with more particles that rules it out.
 - **Is it still open?** 2207.06426 (older) finds similar pile-ups for strings on a brane in curved space, and 2510.19909 finds a pile-up followed by a continuous range in a gauge theory. Neither reproduces the formula itself. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Test deformed string formulas with more than four colliding particles](../DOMINOES.md#k15)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 3. First calculation: test the five- and six-particle versions of the formula for factorisation and positivity. Physical meaning is hard to pin down.
 - **Later papers opened:** [2207.06426](https://arxiv.org/abs/2207.06426), [2510.19909](https://arxiv.org/abs/2510.19909)
 - **Note from the check:** Part of the answer is older than the source..
