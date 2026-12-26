@@ -18,7 +18,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **Before you start**
 - Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
-- Search the literature before you choose, not after. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
+- Finish a full search before you try to prove anything. A separate agent does it, opens the closest papers and writes down what they cover. A few quick searches don't count: that's how we spent a round proving a 1997 theorem. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
 - Write down what would kill the idea, then try that first.
 
 **While you work**
