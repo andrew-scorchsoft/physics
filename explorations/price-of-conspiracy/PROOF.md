@@ -152,3 +152,83 @@ Let s be the full list of settings in an experiment and o the full list of outco
 **Proof.** Draw λ and s independently from q(λ)q(s) and use the same K. Then the null holds, so R = {p-value ≤ α} has probability at most α. Changing measure, q(R and i < t) ≤ 2^t α. Put t = log(1/α) - k. For part 2, use part 1 at each α = 2^{-n} with allowance 2^{-k}(6/π²)/n², and add up. Here log(π²/6) = 0.718. ∎
 
 **Reading it.** *If outcomes are local*, then a published p-value of 10^{-31} means that either something with chance at most 2^{-k} happened, or the hidden variables held more than about 88 - k bits about the settings used. Ordinary quantum mechanics is the third option, and needs no bits at all.
+
+## 6. Theorem F: a one-run test with Clifford operations only
+
+A **stabiliser basis** of N qubits is the joint eigenbasis of a maximal commuting set L of Pauli products. L has 2^N elements up to sign, counting the identity, and is a Lagrangian subspace of F_2^{2N}. It has 2^N joint eigenstates φ, each giving a sign s(P) = ⟨φ|P|φ⟩ = ±1 to every P in L. Put d = 2^N.
+
+### 6.1 One state from every basis: the average is almost featureless
+
+**Lemma F1.** *Pick one state φ_L from every stabiliser basis L of N qubits, in any way. Let ρ be the plain average of the φ_L, M = ρ - I/d and μ = tr M². Then*
+
+    μ³ (d+1)(d+2)(d+4) ≤ 14 μ + 1/(d+1)²,   so   μ ≤ √15 · d^{-3/2}.
+
+**Proof.** M is Hermitian and traceless. For P ≠ I, tr(PM) = tr(Pρ) = Pr(P in L) · E[s_L(P) | P in L], and Pr(P in L) = (d-1)/(d²-1) = 1/(d+1). So |tr(PM)| ≤ 1/(d+1). (†)
+
+Since M is traceless, μ = tr(Mρ) = E_L ⟨φ_L|M|φ_L⟩. By Jensen's inequality, and then by adding the other d-1 states of each basis,
+
+    μ⁴ ≤ E_L ⟨φ_L|M|φ_L⟩⁴ ≤ d · E_φ ⟨φ|M|φ⟩⁴,
+
+with φ uniform over all stabiliser states. The fourth moment is known exactly (Zhu, Kueng, Grassl and Gross, 1609.08172). Let Π be the projector onto the symmetric part of four copies, and Q = d^{-2} Σ_P P^{⊗4}, a projector that commutes with Π. Then
+
+    E φ^{⊗4} = b Π + c ΠQ,   b = 24/[d(d+1)(d+2)(d+4)],   c = 6/[(d+1)(d+2)(d+4)].
+
+*Check:* ⟨φ^{⊗4}|Q|φ^{⊗4}⟩ = 1/d, tr ΠQ = (d+1)(d+2)/6 and tr Π = d(d+1)(d+2)(d+3)/24 fix b and c.
+
+*First term.* tr(ΠM^{⊗4}) = (3μ² + 6 tr M⁴)/24 ≤ 9μ²/24, since permutations with a fixed point give tr M = 0.
+
+*Second term.* tr(ΠQM^{⊗4}) = (1/24) d^{-2} Σ_P [m_P⁴ + 6 m_P² t_2 + 3 t_2² + 8 m_P t_3 + 6 t_4], where m_P = tr(PM) and t_c = tr((PM)^c). Use Σ_P m_P² = dμ and Σ_P tr(M²PM²P) = d(tr M²)² = dμ².
+
+- m_P⁴: by (†), Σ m_P⁴ ≤ dμ/(d+1)².
+- 6 m_P² t_2: |t_2| ≤ μ, so the sum is at most 6dμ².
+- 3 t_2²: t_2 = d^{-1} Σ_R ± m_R², where the sign says whether P and R commute. Summing over P, Σ_P t_2² = Σ_R m_R⁴ ≤ dμ/(d+1)².
+- 6 t_4: |t_4| ≤ ‖PMPM‖₂² = tr(M²PM²P), so the sum is at most 6dμ².
+- 8 m_P t_3: |t_3| ≤ ‖PMPM‖₂ ‖PM‖₂, so by Cauchy-Schwarz the sum is at most 8 √μ (dμ)^{1/2} (dμ²)^{1/2} = 8dμ².
+
+Together, tr(ΠQM^{⊗4}) ≤ (1/24)[20μ²/d + 4μ/(d(d+1)²)]. Hence
+
+    E_φ ⟨φ|M|φ⟩⁴ ≤ [9μ² + 5μ² + μ/(d+1)²] / [d(d+1)(d+2)(d+4)],
+
+and multiplying by d and dividing by μ gives the cubic inequality. If μ ≥ 1/(d+1)² the right side is at most 15μ, so μ² ≤ 15 d^{-3}. If μ < 1/(d+1)² the claim is immediate. ∎
+
+**Corollary F2 (consistency).** *Fix a sign rule: for each L, a state of that basis, so a sign s_L(P) for each P in L. For P ≠ I let ψ(P) = E[s_L(P) | P in L]. Then ε = the average of ψ(P)² over P ≠ I is μ d(d+1)/(d-1), so ε ≤ ε_N, where ε_N is the smaller of 1 and √15 d^{-1/2}(d+1)/(d-1).* (From μ = d^{-1} Σ_{P≠I} (ψ(P)/(d+1))².)
+
+In words: ask a "classical" player for the value of a Pauli product twice, each time hidden in a random set of N commuting ones. The two answers agree hardly more often than a coin toss. That is contextuality, and it's exponentially strong even though Clifford circuits are easy to simulate.
+
+### 6.2 The game
+
+**The game C(n,m).** The referee picks a random set M of m independent commuting Pauli products on n qubits (with all their products, 2^m in total). The referee extends M to maximal commuting sets x and y, independently and uniformly, and sends x to Alice and y to Bob. Each answers with a joint eigenstate of their set. **They win if they give the same sign to every element of M.** Neither is told M.
+
+**Theorem F.**
+1. *Players sharing n Bell pairs always win. Each needs only a Clifford circuit and a standard readout.*
+2. *Classical players, with any shared randomness, win with probability at most ω(n,m) = 2^{-m} + (1 - 2^{-m}) ε_{n-m+1}. For n = 3m this is at most 5 · 2^{-m}.*
+
+**Proof.** *1.* For the Bell state, P ⊗ Pᵀ has value +1. Bob measures the transposes. For each P in M they get the same sign.
+
+*2.* Take deterministic players, with sign rules s^A and s^B. Given M, x and y are independent, so
+
+    Pr(win) = E_M 2^{-m} Σ_{P in M} ψ_A(P|M) ψ_B(P|M),   ψ_A(P|M) = E[s^A_x(P) | x contains M].
+
+P = I gives 2^{-m}. The rest is (1 - 2^{-m}) times the average of ψ_A ψ_B over a random M and a random P ≠ I in M. Choose that pair differently: first a random commuting set M' of m-1 independent products, then a subgroup C ≅ Pauli group on N = n-m+1 qubits that commutes with M' and completes it, then a random P ≠ I in C, and M = ⟨M', P⟩. The Clifford group acts transitively on pairs (M,P), so the distribution is the same. Given M' and C, a random x containing M' is the same as a random maximal commuting set x ∩ C in C, and s_x restricted to C is a sign rule on N qubits for each x. So for each M' and C, Corollary F2 bounds the average of ψ_A² and of ψ_B² by ε_N. Cauchy-Schwarz finishes it.
+
+For n = 3m, N = 2m+1 and ε_N ≤ √15 · 2^{-m-1/2} · (d+1)/(d-1) ≤ 2.74 · (9/7) · 2^{-m} < 4 · 2^{-m} (m ≥ 1). ∎
+
+**So a single run with n pairs gives about n/3 - 2 bits of evidence**, or as many bits of conspiracy. The optimal split at 60 pairs is m = 20, with ω < 3.5 × 10^{-6}. Sixty pairs used one at a time in ideal CHSH tests give 2.8 bits on average, and in 30 ideal magic square games at most 5.1.
+
+### 6.3 Noise
+
+Suppose at most t of the n pairs are hit by unknown Pauli errors, and everything else works. An error E changes the signs of the elements of M that anticommute with it, so the mismatch between the players, as a map from M to ±1, is one of at most K_t = Σ_{i≤t} C(n,i) 3^i known patterns. Let the referee accept any of them.
+
+**Corollary F3.** *With this rule classical players win with probability at most K_t ω(n,m).*
+
+**Proof.** For one pattern e, a homomorphism from M to ±1 that depends only on M and the error, Pr(mismatch = e) = E_M 2^{-m} Σ_P e(P) ψ_A(P|M) ψ_B(P|M). The term P = I is unchanged and the rest is bounded by the average of |ψ_A ψ_B|, so by the same Cauchy-Schwarz step it's at most ω(n,m). Add up the patterns. ∎
+
+This covers bad pairs, not faults inside the measuring circuits.
+
+## 7. Many parties
+
+**Theorem G.** *For N copies of the k-party GHZ state (|0...0⟩ + |1...1⟩)/√2, with k ≥ 2, measured jointly by each party, the most Bell evidence per copy against fully local models tends to exactly 1 bit, whatever k is.*
+
+**Proof.** *Upper bound.* The mixture of |0...0⟩ and |1...1⟩ is fully separable and has relative entropy distance 1 per copy. Use data processing as in Theorem B.
+
+*Lower bound.* Parties 3 to k measure all their qubits in the X basis, with no choice of setting, and get strings k_j in T = F_2^N. Alice and Bob are left with 2^{-N/2} Σ_t χ_κ(t)|t⟩|t⟩, where κ = Σ_j k_j. They play the game of Theorem D with D = N, each measuring as before. The extra factor χ_κ shifts the sum of the labels, so the answers multiply to z χ_{c+κ}, with the same probabilities as before. The referee knows κ from the answers and scores u_A v_B χ_κ instead. Quantum players win as often as in Theorem D. In a local model with deterministic responses, parties 3 to k have no input, so κ is a constant given λ, and replacing Bob's rule v_B by v_B χ_κ gives a legal strategy for the original game. So the classical value is the same. Finish as in Theorem C. ∎
