@@ -70,9 +70,53 @@ def smooth_total(spacing=.5, width=1.):
     return (s.sum(1)**2).mean(), (s**2).sum(1).mean()
 
 
+def lin_einstein(h, p):
+    """Linearised Einstein tensor of h (lower indices), up to one overall factor, for a wave exp(ipx)."""
+    e = np.diag([-1., 1, 1, 1]); p2 = p @ e @ p; ph = (e @ p) @ h; tr = np.trace(e @ h)
+    Ric = .5*(p2*h - np.outer(p, ph) - np.outer(ph, p) + np.outer(p, p)*tr)
+    return Ric - .5*e*np.trace(e @ Ric)
+
+
+def own_pull(tries=200, seed=6):
+    """Referee 5's shift argument, coded separately. The field's weight is a quadratic form in G[h] - T.
+    If p.T = 0, h0 = (2/p^2)(T - eta tr T/2) solves G[h0] = T, so the average history drops out of the
+    weight, whatever alpha and beta are, and h0.dT (Einstein's pull) is all that's left.
+    Returns the worst error of G[h0] = T, of h0.dT under a change of gauge, and the least mismatch that
+    any h can reach for matter at rest that isn't conserved (planted: it must not be zero)."""
+    g = np.random.default_rng(seed); e = np.diag([-1., 1, 1, 1]); a = b = 0.; c = 9.
+    pairs = [(m, n) for m in range(4) for n in range(m, 4)]
+    for _ in range(tries):
+        p = g.normal(size=4); p2 = p @ e @ p
+        if abs(p2) < .05: continue
+        P = np.eye(4) - np.outer(p, e @ p)/p2
+        T, dT = (P @ (s + s.T) @ P.T for s in g.normal(size=(2, 4, 4)))
+        h = 2/p2*(T - .5*e*np.trace(e @ T)); x = g.normal(size=4)
+        a = max(a, abs(lin_einstein(h, p) - T).max()/abs(T).max())
+        up = e @ dT @ e; b = max(b, abs(np.sum(up*(np.outer(p, x) + np.outer(x, p)))))
+        A = []
+        for m, n in pairs:
+            u = np.zeros((4, 4)); u[m, n] = u[n, m] = 1; A.append(lin_einstein(u, p).ravel())
+        rest = np.zeros(16); rest[0] = 1; A = np.array(A).T
+        c = min(c, np.linalg.norm(A @ np.linalg.lstsq(A, rest, rcond=None)[0] - rest))
+    return a, b, c
+
+
+def radiation(f=1e13, rho=8960.):
+    """Slowing (per s) of copper atoms by gravitational waves at frequency f: one atom, and at most, if every
+    atom within a reduced wavelength moved in step. An order of magnitude, after referee5_drain.py."""
+    m = 63.546*si.u; w = 2*np.pi*f; one = 10/3*si.GN*m*w**2/si.C**3
+    return one, one*rho/m*(si.C/w)**3
+
+
+def since(z, Om=.31):
+    """Share of the waves in the background made since redshift z, with the real expansion history."""
+    a = np.linspace(1e-4, 1, 200001); y = 1/np.sqrt(Om/a**3 + 1 - Om); I = lambda k: np.trapezoid(y[k], a[k])
+    return I(a >= 1/(1 + z))/I(a > 0)
+
+
 def drag():
-    """Drag that would carry the heat away (per s), for copper at 0.01 K and 300 K with 3-angstrom atoms,
-    and gravity's own drag G M w^2/c^3 at w = 1e14 per s, raised by a day's build-up. An estimate, unchecked."""
+    """SUPERSEDED for the drain by own_pull() and radiation(). Drag that would carry the heat away (per s), for copper at 0.01 K and 300 K with 3-angstrom atoms,
+    and gravity's own drag G M w^2/c^3 at w = 1e14 per s, raised by a day's build-up (there is none)."""
     m = 63.546*si.u; P = heat(diff_ligo(), 3e-10)*m; w = 1e14
     return P/(3*si.kB*.01), P/(3*si.kB*300), si.GN*m*w**2/si.C**3*w*86400
 
@@ -115,4 +159,5 @@ if __name__ == "__main__":
     print("least constant, random and best:", least_constant(), BALL)
     print("double commutator against the sum:", [direct(k) for k in range(3)])
     print("smooth total: slope of total, of parts:", smooth_total()); print("drag:", drag())
+    print("field's pull on conserved matter, errors, and planted mismatch:", own_pull(), " radiation drag, one atom and at most:", radiation(), " made since z = 1:", since(1))
     figure()

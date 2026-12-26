@@ -90,3 +90,17 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 45. **All eight fixes that the heating referee asked for** are in `heating/REPORT.md`, with the old wordings kept and marked. The arithmetic of the drain estimate was repeated. Its argument wasn't checked.
 46. **Not checked by anyone but the author AI:** items 41 and 42, the heat figure, the shortened text around both theorems, the status box, and the edits to `heating/REPORT.md`.
 47. **Two slips:** this agent was told to use no git at all, and typed two git commands by accident in chains of shell commands. One pointed at `/dev/null` and failed. The other asked for git's version number. Neither touched the repository.
+
+## Seventh pass, after the fifth referee (26 December 2026)
+
+48. **The fifth referee read the paper cold** and couldn't break either theorem, the LIGO conversion, the Pathfinder route or the copper limit. All five required fixes are in, and all the optional ones.
+49. **Words changed from the referee's:**
+    - Fix 1: "crediting Tilloy and Diosi" became "citing". 2402.17844 does cite 1706.01856 for "tests of anomalous heating". But the arXiv source of 1706.01856 never uses the word "heating". It says that decoherence rules the Diosi-Penrose model out below 10^-13 cm, from Helou and others' work.
+    - Fix 2: "One AI derived this and nobody has rechecked it" became "One AI derived this and another read it", after item 50.
+    - The status box was rewritten, so the referee's sentence for it isn't there word for word.
+50. **The drain argument, read line by line.** We agree. The weight in 2605.05375's action is a quadratic form in G[h] - 8 pi G T, times a phase h.dT. In the linear theory, if T is conserved there's a field h0 with G[h0] = 8 pi G T. Shifting h by h0 takes T out of the quadratic form altogether. What's left is h0.dT, which is Einstein's pull and doesn't depend on the gauge if dT is conserved, and a noise term that alone holds alpha and beta. We coded this separately (`own_pull()` in `scripts/heat.py`), with a planted case: matter held at rest does leave a term behind. `referee5_drain.py` runs and gives the numbers in the report.
+    - **What it doesn't cover:** gravity acting on itself, and the kicks themselves, which break conservation. The referee puts that at 6 x 10^-50 of the heat. We haven't derived it.
+    - The radiation figure, at most 3 x 10^-20 per second at 10^13 Hz, is an order of magnitude. At lower frequencies it grows as one over the frequency, but stays below about 3 x 10^-3.
+51. **Quotations checked at the source:** the three pieces from 2402.17844, its "depends on the initial value", the last section of 2109.14980 on "classical channel gravity", and Oppenheim's sentence on heating (through an automated reader).
+52. **Cut to stay at 7 pages:** Figure 1 is smaller, the margins are 1 to 3 mm tighter, and "The full theory" is now one sentence.
+53. **Not checked by anyone but the author AI:** the wording changes in item 49, the added sentence on linearity (it follows the referee's suggestion), and the status box. **Not checked by the fifth referee:** the sodium beam average, four rows of Table 1, the 10^4 and 10^16 under "Blurred gravity", and the one-loop figure. Earlier checks cover the first three. The original copper paper is still unopened.

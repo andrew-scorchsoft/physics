@@ -1,7 +1,7 @@
 \documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
-\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\usepackage[margin=23mm,top=22mm,bottom=20mm,headheight=15pt,headsep=10mm]{geometry}
 \definecolor{ink}{HTML}{173348}
 \definecolor{teal}{HTML}{006B6B}
 \definecolor{rust}{HTML}{A33F19}
@@ -33,7 +33,7 @@
 \raggedbottom\thispagestyle{empty}
 {\sffamily\small\bfseries\color{teal}DRAFT. AI-ASSISTED. NO SPECIALIST HAS CHECKED IT.\hfill DECEMBER 2026}
 
-\vspace{6mm}
+\vspace{3mm}
 {\sffamily\bfseries\fontsize{25}{29}\selectfont\color{ink}
 Heat in solids and the two-constant\\theory of postquantum gravity\par}
 \vspace{3mm}
@@ -42,18 +42,18 @@ Heat in solids and the two-constant\\theory of postquantum gravity\par}
 {\large Andrew Ward\par}
 \vspace{4mm}
 \tight
-Oppenheim's postquantum theory keeps gravity classical by adding random noise. LIGO limits that noise from above. In this theory, quieter gravity must disturb matter more, and the disturbance gives matter energy. We put a number on that heat for the theory's local, linear, two-constant version, for slow matter. We assume that each atom's mass lies within 3~\ang s of its centre, and that nothing drains the heat. \textbf{If the noise is equally strong at every scale, LIGO's limit then makes any solid gain at least 580 watts per kilogram, where cold copper shows less than \boldmath$10^{-10}$: a disagreement by a factor of about \boldmath$6\times10^{12}$.} On the same condition, LISA Pathfinder's limit, which involves no gravitational waves, disagrees with cold copper by about 60, or $10^4$ at 1~\ang. On the same condition again, the interference of sodium clusters disagrees with LIGO by about 640, assuming only that a cluster's mass stays inside the cluster. The authors have said they expect heating to give the strictest limit, and the heating formula was known. We found no earlier example of these numbers. The theory passes these tests if its noise grows enough at short distances, which its authors think may happen, or if gravity can't feel mass on scales below about 0.1~micrometres.
+Oppenheim's postquantum theory keeps gravity classical by adding random noise. LIGO limits that noise from above. In this theory, quieter gravity must disturb matter more, and the disturbance gives matter energy. We put a number on that heat for the theory's local, linear, two-constant version, for slow matter. We assume that each atom's mass lies within 3~\ang s of its centre, and that nothing drains the heat. \textbf{If the noise is equally strong at every scale, LIGO's limit then makes any solid gain at least 580 watts per kilogram, where cold copper shows less than \boldmath$10^{-10}$: a disagreement by a factor of about \boldmath$6\times10^{12}$.} That stretches one strength over 17 powers of ten, from LIGO's waves to atoms. On the same condition, LISA Pathfinder's limit, which involves no gravitational waves, disagrees with cold copper by about 60, or $10^4$ at 1~\ang. On the same condition again, the interference of sodium clusters disagrees with LIGO by about 640, assuming only that a cluster's mass stays inside the cluster. The authors have said they expect heating to give the strictest limit, and the heating formula was known. We found no earlier example of these numbers. The theory passes these tests if its noise grows enough at short distances, which its authors think may happen, or if gravity can't feel mass on scales below about 0.1~micrometres.
 
 \vspace{2pt}\tagline{\textbf{Status.} AI systems did the calculations and wrote this draft. \textbf{No human specialist has checked any of it.}
 
-\textbf{Heat:} one AI worked out the formula and the numbers blind. A second AI tried to break them, with its own derivation and code. The theorem and proof are in that referee's words. \textbf{Sodium:} four AI referees attacked it, and another AI repeated it blind (637). Two of our wordings of Theorem~2 were false. It now has the fourth referee's words.
+\textbf{Heat:} one AI worked out the formula and the numbers blind, and two AI referees tried to break them with their own derivations and code. \textbf{Sodium:} five AI referees attacked it, and another AI repeated it blind (637). Two of our wordings of Theorem~2 were false. The last referee read this whole paper cold, couldn't break either theorem, and asked for five fixes, which are in.
 
-\textbf{Checked by nobody but the AI that wrote them:} the estimate of the drain (assumption~5), which is the second AI's own (we repeated only the arithmetic); 580 in place of that AI's 590, because it had rounded LIGO's cap; Figure~1; our edits to its wording; and the shortened text around both theorems, including this box.}
+\textbf{Checked least:} the argument about the drain (assumption~5), which is that referee's own and has been read by one other AI. \textbf{Checked by nobody but the AI that wrote them:} our small changes to the referees' wording, the sentences on the full theory's linearity, and this box.}
 
 \sub{Earlier work}
 \textbf{The authors saw this coming.} In 2022 they noted that small losses need large noise, so that limits on heating limit the noise too~\cite{oswd}. In 2023 they wrote that heating and noise together give ``an experimental squeeze''~\cite{lorw}. In 2025 they wrote that they expect heating ``to give the most stringent bound''~\cite{op}, and in October 2026 Oppenheim called it ``the problem I worry about most''~\cite{blog}. Banks, Peskin and Susskind raised the problem in 1984~\cite{bps}.
 
-\textbf{The heating formula isn't ours.} It's known from collapse models. Piccione states it as a sum over particles, and finds the blur shapes that heat least~\cite{pic}. Adler and Vinante~\cite{av} and Vinante and Ulbricht~\cite{vu} set heat in cold solids against collapse models. The loss in~\eqref{rate} is that of the CSL collapse model with no smearing length, and limits on such models from interferometers like the one in Section~3 are well established~\cite{tgb}.
+\textbf{The heating formula isn't ours.} It's known from collapse models. Piccione states it as a sum over particles, and finds the blur shapes that heat least~\cite{pic}. Adler and Vinante~\cite{av} set heat in cold solids against collapse models. Vinante and Ulbricht~\cite{vu} set it against the Di\'osi--Penrose model and against an earlier model of classical gravity. Oppenheim's group~\cite{gr} say that older, slow-matter models of classical gravity ``are ruled out by both the trade-off'' and ``tests of anomalous heating'' ``unless another length scale is introduced'', citing Tilloy and Di\'osi~\cite{td} for the heating. The loss in~\eqref{rate} is that of the CSL collapse model with no smearing length, and limits on such models from interferometers like the one in Section~3 are well established~\cite{tgb}.
 
 \textbf{Nor is the idea of the clash.} Hirotani and Matsumura~\cite{hm} found the original model ``observationally excluded'' when interference and gravitational-wave limits are ``naively combined''. Penington set LIGO against particle collisions in 2024, which, as~\cite{op} reports, ``leaves little apparent room for viable parameter space''. Oppenheim and co-authors~\cite{oswd} had set molecules against tabletop tests in 2022. Fabiano and co-authors~\cite{ffmc} map the noise strengths that LISA Pathfinder allows for the Newtonian version. Oppenheim and Sajjad~\cite{os} worked out this version's waves and loss, and found it ``viable given current observational bounds, but care needs to be taken''. They already say of the total wave energy that ``With scale-independent couplings, this would rule out the theory''.
 
@@ -64,13 +64,13 @@ The theory has two constants, $\alpha$ and $\beta$. For slow matter, the action 
 \begin{equation}\label{rate}
  \exp\Big[-K(\alpha-\beta)\int\D t\int\D^3x\,\big(m_1(x,t)-m_2(x,t)\big)^2\Big],\qquad K=\frac{8\pi^2G^2}{c^3},
 \end{equation}
-where $m_1$ and $m_2$ are the mass densities in the two histories. For the state $\rho$ this is a loss of $-K(\alpha-\beta)\int\D^3x\,[m(x),[m(x),\rho]]$ per unit time.
+where $m_1$ and $m_2$ are the mass densities in the two histories. For the state $\rho$ this is a loss of $-K(\alpha-\beta)\int\D^3x\,[m(x),[m(x),\rho]]$ per unit time. This is the least loss the theory allows for a given noise.
 
 \textbf{Theorem 1 (heat from the loss term).} \emph{Let particles of mass $M_j$ have the energy $H=\sum_j(p_j-q_jA(x_j))^2/2M_j+V$, where $V$ is any function of the positions and spins. Let the mass density $m(x)$ be a function of the positions. Then the loss term in~\eqref{rate}, with $\alpha>\beta$, changes the mean energy at the rate}
 \begin{equation}\label{heat}
  \hbar^2K(\alpha-\beta)\sum_j\frac1{M_j}\Big\langle\int|\nabla_j m(x)|^2\,\D^3x\Big\rangle ,
 \end{equation}
-\emph{which is never negative. Suppose also that the particles split into groups, that $m(x)$ is a sum of shares, and that each share depends only on its own group's positions and moves with them. Let each share hold its group's whole mass $M_A$ and vanish beyond a distance $a$ from some centre. Then the rate is at least}
+\emph{which is never negative. Suppose also that the particles split into groups, that $m(x)$ is a sum of shares, and that each share depends only on its own group's positions and moves with them. Let each share hold its group's whole mass $M_A$ and vanish beyond a distance $a$ from some centre, which may depend on the positions. Then the rate is at least}
 \begin{equation}\label{least}
  \hbar^2K(\alpha-\beta)\;\frac{45}{4\pi a^5}\;\sum_A M_A .
 \end{equation}
@@ -87,31 +87,31 @@ We assume states for which these averages are finite. This least rate per kilogr
 \textbf{Cold copper.} Vinante and Ulbricht~\cite{vu} describe a 17~kg copper stage, cooled to microkelvins, whose steady heat leak was about 1~pW per mole, or 15~pW/kg. They put that down largely to cosmic rays and radioactivity, and take 10~pW/kg as unexplained. We allow the theory $10^{-10}$~W/kg, more than the whole leak. We haven't opened the original measurement.
 
 \begin{minipage}{\textwidth}
-\includegraphics[width=.93\textwidth]{heat.pdf}
+\includegraphics[width=.8\textwidth]{heat.pdf}
 \figcap{1}{The least heat from~\eqref{least}, if the noise is equally strong at every scale. The horizontal axis is the distance $a$ within which each atom's mass is taken to lie. Only the shaded strip at the bottom agrees with cold copper.}
 \end{minipage}
 
 \textbf{The result.} If the noise is equally strong at every scale, LIGO's cap means at least 580~W/kg at $a=3$~\ang s. That's $6\times10^{12}$ times what we allow for cold copper. At 1~\ang\ it's $1.4\times10^5$~W/kg, a factor of $1.4\times10^{15}$. LIGO's other prior makes both 2.9 times worse. Pathfinder's cap, on the same condition, gives factors of 60 and $1.4\times10^4$.
 
-\textbf{It doesn't rest on one experiment.} At 580~W/kg a lump of copper at room temperature would warm by 1.5~K every second. The CUORE experiment holds 742~kg of crystals near 10~mK with a few microwatts of cooling~\cite{cuore}, which allows about $4\times10^{-9}$~W/kg and still leaves a factor of $10^{11}$ on the same condition.
+\textbf{It doesn't rest on one experiment.} At 580~W/kg the 17~kg copper stage would make 10 kilowatts, and a lump of copper at room temperature would warm by 1.5~K every second. The CUORE experiment holds 742~kg of crystals near 10~mK with a few microwatts of cooling~\cite{cuore}, which allows about $4\times10^{-9}$~W/kg and on the same condition leaves a factor of $10^{11}$.
 
 \textbf{Why 3~\ang s?} It's a safe upper limit on an atom's size. Nearly all the mass is in a nucleus, about $10^{-14}$~m across, where the figure would be far larger. We don't lead with that, because the authors say that ``the short distance behaviour of the theory is not well understood''~\cite{op}. No experiment shows where gravity acts below tens of micrometres.
 
 \sub{What this assumes}
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item The theory is the local one with two constants, taken to first order, and matter is slow.
-\item Its strength is the same from LIGO's $10^7$ metres (or Pathfinder's few centimetres) down to 1 to 3~\ang s, and from 25 hertz (or Pathfinder's few millihertz) up to the vibrations of a solid, about $10^{13}$ hertz.
-\item For LIGO: the transverse noise is positive, so $\alpha-\beta\ge\tfrac23\alpha$, and waves have built up since the early universe. For Pathfinder: only positive transverse noise.
+\item Its strength is the same from LIGO's $10^7$ metres (or Pathfinder's few centimetres) down to 1 to 3~\ang s, and from 25 hertz (or Pathfinder's few millihertz) up to the vibrations of a solid, about $10^{13}$ hertz. The published window~\cite{os} makes the same kind of leap, from molecules to LIGO. If the strength is equal at every scale, heat closes it, on the assumptions listed here.
+\item For LIGO: the transverse noise is positive, so $\alpha-\beta\ge\tfrac23\alpha$, and waves have built up over billions of years (about three quarters of them since redshift~1). For Pathfinder: only positive transverse noise.
 \item Each nucleus's mass, as gravity feels it, lies within $a$ of the nucleus, and the total is the sum.
-\item Nothing drains the heat. The theory's own route is gravity acting back on matter. One AI estimated that it is more than 10 powers of ten too weak, using ordinary gravitational radiation drag. That's an estimate, not a proof, and nobody has checked it.
+\item Nothing drains the heat. In the linear theory only gravity's pull on matter could. For matter that conserves energy and momentum, that pull is the one in ordinary linearised general relativity, whatever $\alpha$ and $\beta$ are. So the only drain is gravitational radiation. At $10^{13}$ hertz it slows atoms by about $10^{-19}$ per second at most, where holding copper at 0.01 kelvin at LIGO's cap needs at least 150. One AI derived this and another read it. Something outside the linear theory, such as added friction, could still drain the heat.
 \end{enumerate}
 
-\textbf{Is the full theory linear?} Oppenheim writes that when the classical field is integrated out, ``you don't get Markovian or even linear evolution on the quantum system'', and that ``it is only linear and Markovian on both systems''~\cite{blog}. Theorem~1 uses the loss term in the joint evolution, before anything is integrated out. For slow matter,~\cite{os} finds that integrating out the field leaves a loss ``always larger than the original decoherence term''. But his worry stands for the full theory, where gravity acts on itself. We have no result there, and the authors call their own linear bounds ``preliminary''.
+\textbf{Is the full theory linear?} Of runaway heating, Oppenheim writes: ``Whether this happens in PQG is unclear, because when you integrate out the classical system, you don't get Markovian or even linear evolution on the quantum system (it is only linear and Markovian on both systems)''~\cite{blog}. Theorem~1 uses the loss term in the joint evolution, before anything is integrated out. For slow matter,~\cite{os} finds that integrating out the field leaves a loss ``always larger than the original decoherence term''. In the linear theory, if matter conserves energy and momentum, its evolution also stays linear after the field is integrated out. But his worry stands for the full theory, where gravity acts on itself. We have no result there, and the authors call their own linear bounds ``preliminary''.
 
 \bigskip\section{Sodium clusters: the direct test of interference}
 Heat is a sum over atoms. Interference tests superposition itself, and needs less change in strength to escape. Pedalino and co-authors~\cite{ped} sent sodium clusters of about 172~kDa (7,500 atoms, 4.1~nm in radius) through three gratings of light, at 160~m/s.
 
-\textbf{Theorem 2 (contrast).} \emph{Let a body have mass $M$ and a bounded density $m\ge0$ that always stays within a distance $R$ of its centre, in a ball of volume $V$. Let the centre be in a superposition of two given paths, a distance $s(t)$ apart. The parts may move inside the body, under any Hamiltonian, which may differ between the paths. Let the inside start in the same state on both paths, uncorrelated with the path. If $\alpha>\beta$, then \eqref{rate} leaves the contrast between the paths at no more than its starting value times}
+\textbf{Theorem 2 (contrast).} \emph{Let a body have mass $M$ and a bounded density $m$ that always stays within a distance $R$ of its centre, in a ball of volume $V$. Let the centre be in a superposition of two given paths, a distance $s(t)$ apart. The parts may move inside the body, under any Hamiltonian, which may differ between the paths. Let the inside start in the same state on both paths, uncorrelated with the path. If $\alpha>\beta$, then \eqref{rate} leaves the contrast between the paths at no more than its starting value times}
 \begin{equation}\label{thm}
  \exp\Big[-2K(\alpha-\beta)\,\frac{M^2}{V}\;t_{\rm apart}\Big],
 \end{equation}
@@ -153,20 +153,18 @@ In nuclei of about their real size (3 fm)&short by $10^{17}$&short by $4\times10
 \end{minipage}
 
 \smallskip
-The fifth row has a range because the rule's $D_2$ could mean the noise in the waves or in the Newtonian pull. With only $\alpha\ge3\beta$, LIGO sets no limit on the second. ``Spread'' is the 133~nm grating period, as in~\cite{op}. With our 107~nm gap, rows 3 to 6 change by factors of up to 2.
+The fifth row has a range because the rule's $D_2$ could mean the noise in the waves or in the Newtonian pull. With only $\alpha\ge3\beta$, LIGO sets no limit on the second. ``Spread'' is the 133~nm grating period, as in~\cite{op}. With our 107~nm gap, rows 3 to 6 change by up to 2 times.
 
 \bigskip\section{Ways out}
-\textbf{Strength that changes with distance.} This is the main one. The disturbance of matter must be weaker at atoms than at LIGO's wavelengths by $6\times10^{12}$ at 3~\ang s, or $1.4\times10^{15}$ at 1~\ang. As a steady power of distance that is length$^{0.8}$ or length$^{0.9}$, over 16 to 17 powers of ten. From Pathfinder's few centimetres down to 1~\ang\ it is $10^4$, or length$^{0.5}$. Sodium alone would need only 640. The authors argue that the noise may become ``larger at shorter distances'', which is the helpful direction, and call this ``another area where further work is needed''~\cite{gr}. They also list ``that the constants of the theory do not run with energy'' among assumptions ``unlikely to hold''~\cite{op}. Known one-loop running~\cite{ag} is far too small: about one part in $10^{66}$ over the whole range.
+\textbf{Strength that changes with distance.} This is the main one. The disturbance of matter must be weaker at atoms than at LIGO's wavelengths by $6\times10^{12}$ at 3~\ang s, or $1.4\times10^{15}$ at 1~\ang. As a steady power of distance that is length$^{0.8}$ or length$^{0.9}$, over 16 to 17 powers of ten. From Pathfinder's few centimetres down to 1~\ang\ it is $10^4$, or length$^{0.5}$. Sodium alone would need only 640. The authors argue that the noise may become ``larger at shorter distances'', which is the helpful direction, but say that the direction one constant runs in ``depends on the initial value'', and call this ``another area where further work is needed''~\cite{gr}. They also list ``that the constants of the theory do not run with energy'' among assumptions ``unlikely to hold''~\cite{op}. Known one-loop running~\cite{ag} is far too small: about one part in $10^{66}$ over the whole range.
 
-\textbf{Blurred gravity.} If gravity feels only mass smeared over more than about 0.11~micrometres, the heat fits LIGO's limit. For Pathfinder's limit 0.7~nanometres is enough, and for sodium about 15. The theory then has a new length and isn't local. Blur brings its own trouble. Suppose the waves and the still field share one noise strength at each wavelength, and waves gravitate. Then a blur small enough to pass force tests (about 37~micrometres for a Gaussian) leaves the waves with at least $10^4$ times more energy than today's expansion allows, using sodium's limit, or $10^{16}$ using Pathfinder's. That's a separate calculation of ours, checked by one AI.
+\textbf{Blurred gravity.} If gravity feels only mass smeared over a radius of more than about 0.11~micrometres (a Gaussian width of 0.04), the heat fits LIGO's limit. For Pathfinder's limit a radius of 0.7~nanometres is enough. Sodium needs a Gaussian width of about 15~nanometres. The theory then has a new length and isn't local. Blur brings its own trouble. Suppose the waves and the still field share one noise strength at each wavelength, and waves gravitate. Then a blur small enough to pass force tests (about 37~micrometres for a Gaussian) leaves the waves with at least $10^4$ times more energy than today's expansion allows, using sodium's limit, or $10^{16}$ using Pathfinder's. That's a separate calculation of ours, checked by one AI.
 
 \textbf{Friction.} Oppenheim mentions it~\cite{blog}. To hold copper at 0.01 kelvin at LIGO's cap it would have to slow each atom at 150 per second or more. Clouds of free atoms coast for seconds (\arx{1407.6995}).
 
-\textbf{Separate strengths.} If the noise in waves and the noise in the Newtonian pull are unrelated, LIGO says nothing about solids. Pathfinder still does.
+\textbf{Separate strengths.} If the noise in waves and the noise in the Newtonian pull are unrelated, LIGO says nothing about solids. Pathfinder still does. \textbf{The full theory,} where gravity acts on itself, may also change the answer at short distances.
 
-\textbf{The full theory.} Gravity acting on itself may change the answer at short distances. We have no result there.
-
-\textbf{A sharper test of interference.} Pedalino and co-authors expect that slowing clusters to about 25~m/s would let the same machine test masses above 1~MDa. If the noise is equally strong at every scale, a clean fringe there would need 19 times more noise than LIGO allows even with the 2025 volume. It wouldn't be the sharpest test of the theory, because heat already is, but it would be the direct one. One reading escapes it: the 2025 rule taken as a limit on the noise in the Newtonian pull, if only $\alpha\ge3\beta$ is required.
+\textbf{A sharper test of interference.} Pedalino and co-authors expect that slowing clusters to about 25~m/s would let the same machine test masses above 1~MDa. If the noise is equally strong at every scale, a clean fringe there would need 19 times more noise than LIGO allows even with the 2025 volume. Heat would still be the sharper test, but this is the direct one. One reading escapes it: the 2025 rule taken as a limit on the noise in the Newtonian pull, if only $\alpha\ge3\beta$ is required.
 
 \tagline{\textbf{Not covered.} This says nothing against classical gravity in general, and it doesn't refute the authors' theory, because they don't expect constant strength. It tests one family: local noise, two constants, equal strength at every scale.}
 
@@ -185,6 +183,8 @@ The fifth row has a range because the rule's $D_2$ could mean the noise in the w
 \bibitem{pic} N. Piccione, \emph{Diffusion minimization via optimal smearing in collapse and hybrid classical-quantum gravitational models}, Phys. Rev. A \textbf{113}, 062211 (2026), Section~II and Table~I. \arx{2511.00644}.
 \bibitem{av} S. L. Adler and A. Vinante, \emph{Bulk heating effects as tests for collapse models}, Phys. Rev. A \textbf{97}, 052119 (2018). \arx{1801.06857}.
 \bibitem{vu} A. Vinante and H. Ulbricht, \emph{Gravity-related collapse of the wave function and spontaneous heating: revisiting the experimental bounds}. \arx{2109.14980}.
+\bibitem{gr} A. Grudka, T. R. Morris, J. Oppenheim, A. Russo and M. Sajjad, \emph{Renormalisation of postquantum-classical gravity}, v3. \arx{2402.17844}.
+\bibitem{td} A. Tilloy and L. Di\'osi, \emph{Principle of least decoherence for Newtonian semi-classical gravity}, Phys. Rev. D \textbf{96}, 104045 (2017). \arx{1706.01856}.
 \bibitem{tgb} M. Toro\v{s}, G. Gasbarri and A. Bassi, \emph{Colored and dissipative continuous spontaneous localization model and bounds from matter-wave interferometry}, Phys. Lett. A \textbf{381}, 3921 (2017). \arx{1601.03672}.
 \bibitem{hm} T. Hirotani and A. Matsumura, \emph{Testing classical-quantum gravity with geodesic deviation}, v2, ``Experimental constraints''. \arx{2603.29230}.
 \bibitem{ffmc} G. Fabiano, T. Fujita, A. Matsumura and D. Carney, \emph{Minimal noise in non-quantized gravity}, v2. \arx{2603.26075}.
@@ -193,7 +193,6 @@ The fifth row has a range because the rule's $D_2$ could mean the noise in the w
 \bibitem{cuore} C. Alduino and others, \emph{The CUORE cryostat: an infrastructure for rare event searches at millikelvin temperatures}, Cryogenics \textbf{102}, 9 (2019). \arx{1904.05745}.
 \bibitem{ped} S. Pedalino, B. E. Ram\'irez-Galindo, R. Ferstl, K. Hornberger, M. Arndt and S. Gerlich, \emph{Probing quantum mechanics using nanoparticle Schr\"odinger cats}, v1 and supplement. \arx{2507.21211}. Published as \emph{Probing quantum mechanics with nanoparticle matter-wave interferometry}, Nature \textbf{649}, 866 (2026), \href{https://doi.org/10.1038/s41586-025-09917-9}{doi:10.1038/s41586-025-09917-9}.
 \bibitem{br} L. Braccini, E. Panella, A. Serafini, S. Bose and J. Oppenheim, \emph{Millimetre-scale experiments can test the quantum nature of spacetime}, v1. \arx{2611.38148}.
-\bibitem{gr} A. Grudka, T. R. Morris, J. Oppenheim, A. Russo and M. Sajjad, \emph{Renormalisation of postquantum-classical gravity}, v3. \arx{2402.17844}.
 \bibitem{ag} A. Salvio and A. Strumia, \emph{Agravity}. \arx{1403.4226}.
 \end{thebibliography}
 \endgroup

@@ -7,17 +7,17 @@
 **If the noise is equally strong at every scale, the theory should make every solid give off hundreds of watts per kilogram. Cold copper gives off less than a ten-billionth of a watt.** The two disagree by a factor of about 6 x 10^12.
 
 - LIGO, Virgo and KAGRA see no hiss of gravitational waves, so the noise must be **weak**.
-- In this theory, weaker noise must disturb matter **more**, and the disturbance puts heat into it. We get at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms of its nucleus (claim 10).
+- In this theory, weaker noise must disturb matter **more**, and the disturbance puts heat into it. We get at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms of its nucleus (claim 10). A 17 kg block would make 10 kilowatts.
 - **LISA Pathfinder gives a second route, with no gravitational waves.** On the same condition, its limit disagrees with cold copper by about 60, or 10^4 at 1 angstrom.
 - **Interference is the direct test, and it's weaker.** In 2025 a Vienna team made [clusters of about 7,500 sodium atoms interfere with themselves](https://arxiv.org/abs/2507.21211). On the same condition, those fringes disagree with LIGO by about 640, wherever the mass sits inside the cluster (claim 8).
 
-**The condition is the weak point.** LIGO's waves are 10^7 metres long and atoms are 10^-10. The authors don't expect equal strength over that range. So this is about a version of the theory that they already doubt. It doesn't rule out classical gravity.
+**The condition is the weak point.** LIGO's waves are 10^7 metres long and atoms are 10^-10. That's one strength stretched over 17 powers of ten, and the authors don't expect it. But their [published window](https://arxiv.org/abs/2605.05375) makes the same kind of leap, from molecules to LIGO. If the strength is equal at every scale, heat closes that window, on the assumptions in claim 10. So this is about a version of the theory that they already doubt. It doesn't rule out classical gravity.
 
 ![Least heat against the distance within which each atom's mass lies. At LIGO's cap the line is far above what cold copper shows until that distance reaches about 0.1 micrometres. At LISA Pathfinder's cap it's above until 0.7 nanometres.](heat.png)
 
-**Much of this isn't ours.** The heating formula, as a sum over particles, is [Piccione's](https://arxiv.org/abs/2511.00644). The authors [wrote in 2025](https://arxiv.org/abs/2511.10738) that they expect heating "to give the most stringent bound". [2603.29230](https://arxiv.org/abs/2603.29230) had already found the original model "observationally excluded" when interference and LIGO limits "are naively combined", and Penington set LIGO against particle collisions in 2024. What we add is the numbers: the least heat at the strength LIGO and Pathfinder allow, and the sodium calculation.
+**Much of this isn't ours.** The heating formula, as a sum over particles, is [Piccione's](https://arxiv.org/abs/2511.00644). The authors [wrote in 2025](https://arxiv.org/abs/2511.10738) that they expect heating "to give the most stringent bound". [2603.29230](https://arxiv.org/abs/2603.29230) had already found the original model "observationally excluded" when interference and LIGO limits "are naively combined", and Penington set LIGO against particle collisions in 2024. Heat had been used against older models of classical gravity too, in [2109.14980](https://arxiv.org/abs/2109.14980) and [2402.17844](https://arxiv.org/abs/2402.17844). What we add is the numbers: the least heat at the strength LIGO and Pathfinder allow, and the sodium calculation.
 
-**How it was checked.** One AI worked out the heating blind, and a second tried to break it ([heating/](heating/REPORT.md)). Four AI referees attacked the sodium work, and another AI repeated it blind and got 637. Two wordings of the contrast theorem were **false** (claim 8). One step has been checked by nobody: the estimate that the field can't drain the heat away. **No specialist has read any of it.**
+**How it was checked.** One AI worked out the heating blind, and a second tried to break it ([heating/](heating/REPORT.md)). Four AI referees attacked the sodium work, and another AI repeated it blind and got 637. Two wordings of the contrast theorem were **false** (claim 8). A [fifth referee](REFEREE-5.md) then read the whole paper cold and couldn't break either theorem. Its five fixes are in, and nobody has rechecked them. The argument that the field can't drain the heat away is that referee's own. One other AI has read it and agrees. **No specialist has read any of it.**
 
 A short [draft paper](paper/note.pdf) sets out the heat and the sodium result.
 
@@ -96,7 +96,7 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 
 **9. NUMERICAL: how much blur would ease the contradiction.** Suppose gravity itself only feels mass blurred over some distance.
 - The clusters alone need a blur above about 15 nm.
-- Heat in cold matter needs each atom's mass spread over a radius of at least 0.11 micrometres with LIGO's cap, or 0.7 nm with Pathfinder's. For a Gaussian blur with noise cut off by the same function as the pull, [blur/](../blur/README.md) gives about 70 nm for its width.
+- Heat in cold matter needs each atom's mass spread over a radius of at least 0.11 micrometres with LIGO's cap, or 0.7 nm with Pathfinder's. As a Gaussian width of the mass alone, LIGO's figure is 0.04 micrometres. For a Gaussian blur with noise cut off by the same function as the pull, [blur/](../blur/README.md) gives about 70 nm for its width.
 - The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise also stays white up to X-ray frequencies.
 - Force tests allow a Gaussian blur of each body up to about 37 micrometres. For a blur of the form 1/(1 + k^2 l^2) the limit is 27 micrometres in Table 11.4 of [Lee's thesis](../../fat-graviton/README.md), and 28 to 31 in our refit.
 
@@ -108,7 +108,7 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 - **PROVED in writing, and checked by one AI referee; the sum over particles is KNOWN** (Piccione, 2511.00644, Section II and Table I): the loss term adds energy at hbar^2 K (alpha - beta) times the sum over particles of the squared slope of the mass density over the particle's mass. If each atom's mass stays within a of its centre, that's at least hbar^2 K (alpha - beta) (45/4 pi)/a^5 watts per kilogram, whatever the material. The words are in the [draft paper](paper/note.pdf), Theorem 1.
 - **NUMERICAL:** if the noise is equally strong at every scale, LIGO's cap means at least 580 W/kg at 3 angstroms and 1.4 x 10^5 at 1 angstrom. Pathfinder's cap means 6 x 10^-9 and 1.4 x 10^-6.
 - **The measurement:** a 17 kg copper stage near absolute zero leaked about 15 pW/kg in all ([2109.14980](https://arxiv.org/abs/2109.14980)). We allow 100. The original source wasn't opened.
-- **An estimate, not a proof:** the field can't carry the heat away, by more than 10 powers of ten.
+- **The field can't carry the heat away, in the linear theory.** For matter that conserves energy and momentum, a short argument shows that the field pulls on matter exactly as in ordinary linearised general relativity, whatever alpha and beta are. One AI derived it and another read it. So the only drain is gravitational radiation. That's NUMERICAL, an order of magnitude: at 10^13 hertz it slows atoms by about 10^-19 per second at most, where holding copper at 0.01 kelvin at LIGO's cap needs at least 150. Something outside the linear theory, such as friction, could still drain it.
 - **FALSE:** "a noise growth of about 640 would be enough". That's true for sodium only. Heat needs 6 x 10^12 at 3 angstroms.
 - **FALSE:** "cold atoms would need about 5 x 10^10", from the blur referee's report. See [DEAD-ENDS.md](DEAD-ENDS.md).
 
@@ -209,7 +209,7 @@ It takes about half a minute, in up to 3 processes, and needs NumPy, SciPy and S
 - `scripts/fit.py`, `fit.csv`: the fit to today's expansion.
 - `scripts/cutoffs.py`, `region.csv`, [`region.png`](region.png): the cut-off tests, in the weakest reading.
 - `scripts/phantom.py`: the sign of the phantom dust.
-- `REFEREE.md`, `REFEREE-2.md`, `REFEREE-3.md`, `REFEREE-4.md`, `scripts/referee*.py`: the four referees' reports, and their code.
+- `REFEREE.md`, `REFEREE-2.md` to `REFEREE-5.md`, `scripts/referee*.py`: the five referees' reports, and their code.
 - `blind/`: a repeat of the calculation by an AI that hadn't seen ours.
 
 **What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to matter. For heat, a calculation showing that the field carries it away.

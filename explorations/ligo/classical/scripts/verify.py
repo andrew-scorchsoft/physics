@@ -111,6 +111,12 @@ check("CUORE leaves 1.4e11; copper warms 1.5 K a second; sodium's 4.1 nm still l
 pw = [ht.power(L_, 3e-10, si.C/25), ht.power(L_, 1e-10, si.C/25), ht.power(P_, 1e-10, .046)]
 check("powers of distance that close the gap: 0.77, 0.89; Pathfinder 0.48", np.allclose(pw, (.77, .89, .48), atol=.01), np.round(pw, 3))
 d_ = ht.drag(); check("drag that would hold copper at 0.01 K: 149 per s; gravity's, built up for a day, is over 10 powers of ten below the 300 K need (estimate)", near(d_[0], 149) and d_[1]/d_[2] > 1e10, d_)
+p_ = ht.own_pull(); check("drain: for conserved matter the average history drops out, leaving Einstein's pull with no alpha or beta", p_[0] < 1e-9 and p_[1] < 1e-9, p_)
+check("planted: matter held at rest isn't conserved, and does leave a term behind", p_[2] > 1e-3, p_[2])
+w_ = ht.radiation(); check("drain: gravitational waves slow copper atoms by 3e-20 per s at most at 1e13 Hz, 21 powers of ten under the 149 needed", near(w_[1], 3.2e-20, .05) and 21 < np.log10(d_[0]/w_[1]) < 22, w_)
+check("three quarters of the waves were made since redshift 1", .72 < ht.since(1) < .80, round(ht.since(1), 3))
+check("copper stage of 17 kg: 10 kW at LIGO's cap, 100 nW at Pathfinder's, against 0.26 nW (1 pW per mole)", near(17*ht.heat(L_, 3e-10), 9.93e3) and near(17*ht.heat(P_, 3e-10), 1.01e-7) and near(17*1e-12/63.546e-3, 2.7e-10), (17*ht.heat(L_, 3e-10), 17*ht.heat(P_, 3e-10)))
+gw_ = lambda D_: (si.hbar**2*si.K*D_*3/(16*np.pi**1.5)/ht.COLD)**.2; check("Gaussian width that ends LIGO's clash: 0.04 micrometres; heat alone asks for 1/alpha of 1.4e-54", near(gw_(L_), 4.2e-8) and near(bd.ceiling(7.5e-10)*ht.gap(L_, 3e-10), 1.4e-54, .03), gw_(L_))
 check("one-loop running over 17 powers of ten is still about 1e-66", near(si.running(bd.ceiling(7.5e-10), 17.1), 1.1e-66, .05))
 check("electrons hold under 0.06% of any atom's mass (hydrogen is the worst)", si.me/(1.00784*si.u) < 6e-4)
 n = bd.next_run(); check("1 MDa at 25 m/s: 19 times over LIGO in the weakest reading; loss exponents 6.6 and 8,000", abs(n[0]-19.4) < .3 and abs(n[2]-6.57) < .05 and abs(n[3]-7978) < 80, np.round(n, 1))
