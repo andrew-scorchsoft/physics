@@ -25,7 +25,7 @@
 - **The quotes are solid.** A script checked every quote against the paper's own source.
 - **"Still open" is weaker.** Most of the checks for later answers read summaries, not whole papers. Many of the newest answers are preprints nobody has refereed. Do a full search before you start.
 - **The scores are AI judgement calls.** Each scorer got the problems without knowing who picked them, with fakes mixed in (questions already answered, trivial or meaningless). They caught every fake, 31 out of 31, and threw out no real problem. On problems they shared, two scorers' totals usually differed by 3 to 5 points out of 100.
-- **The top is fairer than the rest.** Every problem in the top 100 had a second, blind score. That brought the top 150 down by 7 points on average, but only 2 for ordinary problems mixed in with them. So a problem that only one agent scored may be a few points too high.
+- **The top is fairer than the rest.** Of the top 100, 96 have a second, blind score. That brought the top 150 down by 7 points on average, but only 2 for ordinary problems mixed in with them. So a problem that only one agent scored may be a few points too high.
 - **We missed things.** The list only covers papers in INSPIRE and arXiv, and problems whose authors said plainly that they're open.
 
 While checking, agents came up with possible answers to some of these. They're saved as [leads](LEADS.md), and they're not results until a fresh agent has refereed them.
