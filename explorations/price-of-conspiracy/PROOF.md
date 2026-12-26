@@ -134,7 +134,7 @@ So the lower limit of P(ψ^{⊗N})/N is at least S - 2δ, for every δ > 0. ∎
 
 The referee's Gaussians are only a way to choose z. The pair (x,y) takes finitely many values, so the settings are finite.
 
-**Corollary (no discount).** *For every pure entangled ψ and every δ > 0 there are a number of copies N, a finite set of settings with a distribution μ, and joint measurements on the N copies, such that any model with local outcomes that matches quantum mechanics there needs I(λ;XY) > (1-δ)NS bits. No measurement on pure states ever needs more than NS.*
+**Corollary (no discount).** *For every pure entangled ψ and every δ > 0 there are a number of copies N, a finite set of settings with a distribution μ, and measurements by each party on its own N halves, such that any model with local outcomes that matches quantum mechanics there needs I(λ;XY) > (1-δ)NS bits. No measurement on pure states ever needs more than NS.*
 
 This is about average information, and about joint measurements on very many copies. No experiment so far comes near it. A single CHSH pair at the quantum maximum needs only 0.0463 bits.
 
@@ -142,7 +142,7 @@ This is about average information, and about joint measurements on very many cop
 
 ## 5. Theorem E: turning a real experiment's p-value into bits
 
-Let s be the full list of settings in an experiment and o the full list of outcomes. Take a **local rule** K(o|λ,s): λ is whatever was fixed independently of earlier settings, each outcome depends only on λ and what could have reached it, and any memory of earlier runs is part of the rule. The null hypothesis is that λ is independent of s, and that s follows a distribution the test allows. Suppose the test is valid, so Pr(p-value ≤ α) ≤ α under every such null.
+Let s be the full list of settings in an experiment and o the full list of outcomes. Take a **local rule** K(o|λ,s): λ is whatever hidden information exists that doesn't come from the settings of earlier runs through the rule itself, each outcome depends only on λ and what could have reached it, and any memory of earlier runs is part of the rule. The null hypothesis is that λ is independent of s, and that s follows a distribution the test allows. Suppose the test is valid, so Pr(p-value ≤ α) ≤ α under every such null.
 
 **Theorem E.** *Suppose outcomes really do come from a local rule K, but λ and s have joint distribution q(λ,s), and the settings alone follow a distribution q(s) that the test allows. Let i = log [q(λ,s) / q(λ)q(s)] be the information λ actually carries about the settings used. Its average is I(λ;s). Then*
 
@@ -213,7 +213,9 @@ P = I gives 2^{-m}. The rest is (1 - 2^{-m}) times the average of ψ_A ψ_B over
 
 For n = 3m, N = 2m+1 and ε_N ≤ √15 · 2^{-m-1/2} · (d+1)/(d-1) ≤ 2.74 · (9/7) · 2^{-m} < 4 · 2^{-m} (m ≥ 1). ∎
 
-**So a single run with n pairs gives about n/3 - 2 bits of evidence**, or as many bits of conspiracy. The optimal split at 60 pairs is m = 20, with ω < 3.5 × 10^{-6}. Sixty pairs used one at a time in ideal CHSH tests give 2.8 bits on average, and in 30 ideal magic square games at most 5.1.
+**So a single run with n pairs gives about n/3 - 2 bits of evidence**, or as many bits of conspiracy. The best split at 60 pairs is m = 20, with ω < 3.6 × 10^{-6}. (Solving the cubic in Lemma F1 instead of using √15 gives 3.48 × 10^{-6}, which is what `scripts/clifford.py` prints.) The bound says nothing when n - m ≤ 3. Sixty pairs used one at a time in ideal CHSH tests give 2.8 bits on average, and in 30 ideal magic square games at most 5.1. So the gain is a constant factor, about 7 over CHSH and 4 over the magic square, not a new kind of growth.
+
+**The catch: the settings are correlated.** Both questions contain M, so the two setting generators must share randomness in advance. Two independent generators can't run this test, though they can run CHSH or the magic square.
 
 ### 6.3 Noise
 

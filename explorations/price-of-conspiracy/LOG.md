@@ -13,3 +13,5 @@ All entries 26 December 2026.
 9. **Experiments.** An agent opened each Bell paper and copied its p-value. See results/bell_tests.csv.
 10. **Literature.** The identity and the ceiling turned out to be published (2014 and 2015), so they're marked KNOWN. The many-copy limit answers a question from 2003, and no earlier answer turned up.
 11. **Scope corrected.** Hall and Branciard's paper showed that "superdeterminism" has stricter meanings that cost more. Our ceilings cover only the loosest kind. Logged as T11-103.
+12. **Clifford game (T11-104).** The Pauli game we'd dropped works after all. A fourth-moment bound replaces the second-moment one and gives an explicit limit at every size.
+13. **Second referee.** Checked sections 5 to 7 and the reworded corollary. No broken step, and no cheating strategy. It fixed a rounded number and made us say plainly that the two sides' settings must be correlated. See REFEREE-2.md.
