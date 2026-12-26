@@ -1,0 +1,3 @@
+gauss planted  0 um: fitted, median 21 um; preferred to Newton by more than 6.17 in 0%; limit below the planted size in 0%; median limit 40.7 um
+gauss planted 37 um: fitted, median 37 um; preferred to Newton by more than 6.17 in 13%; limit below the planted size in 0%; median limit 44.6 um
+gauss planted 45 um: fitted, median 44 um; preferred to Newton by more than 6.17 in 86%; limit below the planted size in 1%; median limit 49.6 um
