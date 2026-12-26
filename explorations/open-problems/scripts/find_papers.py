@@ -1,6 +1,6 @@
 """Ask INSPIRE's public index for papers that say something is still open. Writes one JSON line per paper.
 
-Usage: python find_papers.py OUT.jsonl [AREA ... | lists | more]"""
+Usage: python find_papers.py OUT.jsonl [AREA ... | lists | more | deep AREA ...]"""
 import json, sys, time, urllib.parse, urllib.request
 
 TOPICS = {  # area: words that must appear in the title or abstract
@@ -46,6 +46,19 @@ if __name__ == "__main__":
                 time.sleep(0.35)
         with open(out, "w") as f:
             for r in seen.values(): f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    if "deep" in only:   # papers whose own text says something is open give several times more than papers that are only well cited
+        for area, words in TOPICS.items():
+            if only[1:] and area not in only[1:]: continue
+            for w in words:
+                for phrase, when, n in (("open problem", "de > 2018", 7), ("open question", "de > 2018", 7), ("remains open", "de > 2018", 5), ("open problem", "de < 2019", 3)):
+                    for h in ask(f't "{w}" and fulltext "{phrase}" and {when}', n, "mostcited"):
+                        m = h["metadata"]
+                        if m.get("arxiv_eprints"): seen.setdefault(m["arxiv_eprints"][0]["value"], dict(arxiv=m["arxiv_eprints"][0]["value"], title=m["titles"][0]["title"], year=m.get("earliest_date", "")[:4], cites=m.get("citation_count", 0), first=(m.get("authors") or [{}])[0].get("last_name", ""), area=area, topic=w, era="deep"))
+                    time.sleep(0.35)
+            print(area, len(seen), flush=True)
+            with open(out, "w") as f:
+                for r in seen.values(): f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        raise SystemExit
     if "lists" in only:
         for cat, area in LISTS.items():
             for phrase in ("open problems", "open questions", "unsolved problems", "outstanding questions"):
