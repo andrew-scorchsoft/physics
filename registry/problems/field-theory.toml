@@ -80,9 +80,10 @@ year = 2023
 cites = 21
 settled_by = "An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2507.15220 calculates related Renyi entropies for one interval at finite deformation using a string description. We did not find an exact entropy at every deformation size, agreed and compared with gravity."
+looked = "2026-12-26"
+latest = ["2507.15220"]
 
 [[problem]]
 id = "Q0153"
@@ -95,9 +96,10 @@ year = 2026
 cites = 0
 settled_by = "A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Exact string duals are proposed for two-dimensional Yang-Mills only (2506.21663, 2512.00861). We found no such theory for four dimensions that computes masses or string tensions."
+looked = "2026-12-26"
+latest = ["2506.21663", "2512.00861"]
 
 [[problem]]
 id = "Q0172"
@@ -127,9 +129,10 @@ year = 2026
 cites = 1
 settled_by = "A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is a December 2026 paper, the second of a pair. Searches for conformal manifolds of N=1 orbifolds found no later work and no strong-coupling description of the whole space."
+looked = "2026-12-26"
+latest = ["2612.31479"]
 
 [[problem]]
 id = "Q0283"
@@ -142,10 +145,11 @@ year = 2026
 cites = 0
 settled_by = "A proof for higher odd dimensions, or a theory in which the term goes up."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.28557 finds the usual entropy argument constrains only a subleading term in five or more dimensions. 2512.18392 proves an anti-de Sitter version in two dimensions only. No proof or counterexample found."
+looked = "2026-12-26"
 context = "the resulting constraint on the parameter space is essentially the same in any odd dimension"
+latest = ["2612.28557", "2512.18392"]
 
 [[problem]]
 id = "Q0289"
@@ -176,9 +180,10 @@ year = 2022
 cites = 13
 settled_by = "A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2504.17152 gives Gaussian fluctuating fluid equations that keep full coordinate freedom, and 2604.14110 goes beyond Gaussian noise. We found no simple flow solved with large fluctuations. The covariant work comes mostly from the source's own group."
+looked = "2026-12-26"
+latest = ["2504.17152", "2604.14110", "2307.07021"]
 
 [[problem]]
 id = "Q0316"
@@ -191,9 +196,10 @@ year = 2022
 cites = 21
 settled_by = "A calculation of the axion's energy that includes charged particles and falls smoothly to zero as their mass goes to zero."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2105.09950 argues the effect vanishes with a massless charged fermion. 2506.14867 says it must be suppressed by the light fermion mass but leaves the calculation for later work. No full calculation at real masses found."
+looked = "2026-12-26"
+latest = ["2105.09950", "2506.14867", "2612.27336"]
 
 [[problem]]
 id = "Q0332"
@@ -206,10 +212,11 @@ year = 1998
 cites = 7933
 settled_by = "Computer simulations or an exact argument for such a theory in five or six dimensions, showing confinement outside and a massless photon inside."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Lattice work supports trapping by outside confinement in three dimensions (hep-ph/0404058, hep-ph/0211149), but 0404058 finds no ordinary low-energy gauge theory there. We found no simulation in five or six dimensions."
+looked = "2026-12-26"
 context_after = "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap"
+latest = ["hep-ph/0404058", "hep-ph/0211149"]
 
 [[problem]]
 id = "Q0340"
@@ -223,8 +230,9 @@ cites = 5
 settled_by = "A calculable, measurable quantity that comes out differently with and without the sorting, or a proof that no such quantity exists."
 also = []
 state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state_note = "Actively disputed. 2403.13508 and 2404.19400 argue there is no strong CP violation. 2601.18248 says the order-of-limits argument fails in solvable models. The 2026 review 2609.00620 still treats the problem as open."
+looked = "2026-12-26"
+latest = ["2601.18248", "2403.13508", "2404.19400", "2609.00620"]
 
 [[problem]]
 id = "Q0344"
@@ -237,9 +245,10 @@ year = 2023
 cites = 16
 settled_by = "A recipe with a proof that it covers all scattering rates and decays, tested on quark mixing and on models with two Higgs fields."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched flavour invariants and basis invariants for two-Higgs models. 2406.00094 classifies invariants for charge-parity violation in one theory. We found no recipe proved to cover all rates."
+looked = "2026-12-26"
+latest = ["2406.00094"]
 
 [[problem]]
 id = "Q0393"

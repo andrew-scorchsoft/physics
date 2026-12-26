@@ -53,22 +53,24 @@
 <a id="q0099"></a>
 ### Q0099 · How entangled is a quantum theory once its smallest scales are deformed?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?
 - **In the authors' words:** "there is still an open question to calculate the correlation function and entanglement entropy in" [2301.04435](https://arxiv.org/abs/2301.04435) (2023), Introduction.
 - **What would settle it:** An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.15220 calculates related Renyi entropies for one interval at finite deformation using a string description. We did not find an exact entropy at every deformation size, agreed and compared with gravity. Looked on 2026-12-26.
+- **Later papers opened:** [2507.15220](https://arxiv.org/abs/2507.15220)
 
 <a id="q0153"></a>
 ### Q0153 · Is the strong nuclear force secretly a theory of strings?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?
 - **In the authors' words:** "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics" [2612.17330](https://arxiv.org/abs/2612.17330) (2026), Introduction.
 - **What would settle it:** A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Exact string duals are proposed for two-dimensional Yang-Mills only (2506.21663, 2512.00861). We found no such theory for four dimensions that computes masses or string tensions. Looked on 2026-12-26.
+- **Later papers opened:** [2506.21663](https://arxiv.org/abs/2506.21663), [2512.00861](https://arxiv.org/abs/2512.00861)
 
 <a id="q0172"></a>
 ### Q0172 · Why can a troublesome phase be ignored when simulating black holes on computers?
@@ -84,22 +86,24 @@
 <a id="q0222"></a>
 ### Q0222 · What overall shape is formed by all versions of certain scale-free theories?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?
 - **In the authors' words:** "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
 - **What would settle it:** A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source is a December 2026 paper, the second of a pair. Searches for conformal manifolds of N=1 orbifolds found no later work and no strong-coupling description of the whole space. Looked on 2026-12-26.
+- **Later papers opened:** [2612.31479](https://arxiv.org/abs/2612.31479)
 
 <a id="q0283"></a>
 ### Q0283 · Which measures of entanglement can only shrink as you zoom out?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?
 - **In the authors' words:** "the resulting constraint on the parameter space is essentially the same in any odd dimension" ... "this entropy coefficient is not known to obey irreversibility theorems, except for" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Higher dimensions.
 - **What would settle it:** A proof for higher odd dimensions, or a theory in which the term goes up.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.28557 finds the usual entropy argument constrains only a subleading term in five or more dimensions. 2512.18392 proves an anti-de Sitter version in two dimensions only. No proof or counterexample found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.28557](https://arxiv.org/abs/2612.28557), [2512.18392](https://arxiv.org/abs/2512.18392)
 
 <a id="q0289"></a>
 ### Q0289 · Can a whole box be filled with as much negative energy as you like?
@@ -116,32 +120,35 @@
 <a id="q0302"></a>
 ### Q0302 · How do you write coordinate-free laws for fluids with large random kicks?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?
 - **In the authors' words:** "also unsolved problem of keeping this "general covariance" in hydrodynamics in a regime where fluctuations are not negligible" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
 - **What would settle it:** A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2504.17152 gives Gaussian fluctuating fluid equations that keep full coordinate freedom, and 2604.14110 goes beyond Gaussian noise. We found no simple flow solved with large fluctuations. The covariant work comes mostly from the source's own group. Looked on 2026-12-26.
+- **Later papers opened:** [2504.17152](https://arxiv.org/abs/2504.17152), [2604.14110](https://arxiv.org/abs/2604.14110), [2307.07021](https://arxiv.org/abs/2307.07021)
 
 <a id="q0316"></a>
 ### Q0316 · How do magnetic monopoles affect axions once electrons are included?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Short-lived quantum monopoles, particles with a single magnetic pole, can give an axion some energy and mass. If charged particles such as electrons had no mass, that effect should vanish completely. How does the calculation produce this, and how large is the effect for charged particles with real masses?
 - **In the authors' words:** "It still remains to be shown how to incorporate the fermions in the computation of dyonic loops, which could reproduce this special limit" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axion potential from virtual magnetic-monopole loops.
 - **What would settle it:** A calculation of the axion's energy that includes charged particles and falls smoothly to zero as their mass goes to zero.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2105.09950 argues the effect vanishes with a massless charged fermion. 2506.14867 says it must be suppressed by the light fermion mass but leaves the calculation for later work. No full calculation at real masses found. Looked on 2026-12-26.
+- **Later papers opened:** [2105.09950](https://arxiv.org/abs/2105.09950), [2506.14867](https://arxiv.org/abs/2506.14867), [2612.27336](https://arxiv.org/abs/2612.27336)
 
 <a id="q0332"></a>
 ### Q0332 · Can confinement in extra dimensions trap light on a surface we live on?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Gravity may look weak because it spreads into extra dimensions while light and matter stay on a surface. One way to trap light is for the space outside to confine, as the strong force confines quarks. Does that kind of confinement happen in five or six dimensions, and does it leave ordinary light on the surface?
 - **In the authors' words:** "we do not know how confinement works in a higher dimensional theory" ... "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap" [hep-ph/9803315](https://arxiv.org/abs/hep-ph/9803315) (1998), Localization of Gauge Fields.
 - **What would settle it:** Computer simulations or an exact argument for such a theory in five or six dimensions, showing confinement outside and a massless photon inside.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Lattice work supports trapping by outside confinement in three dimensions (hep-ph/0404058, hep-ph/0211149), but 0404058 finds no ordinary low-energy gauge theory there. We found no simulation in five or six dimensions. Looked on 2026-12-26.
+- **Later papers opened:** [hep-ph/0404058](https://arxiv.org/abs/hep-ph/0404058), [hep-ph/0211149](https://arxiv.org/abs/hep-ph/0211149)
 
 <a id="q0340"></a>
 ### Q0340 · Does anything measurable depend on the strong force's overall twists?
@@ -151,17 +158,19 @@
 - **The question:** The puzzle of the strong force's hidden angle rests on sorting its fields by how many times they wind around space as a whole. Some physicists argue that local fluctuations explain all the data, so the sorting may be an extra assumption. Is there any quantity that truly needs it?
 - **In the authors' words:** "It would be particularly valuable to identify an observable, if one exists, whose description genuinely requires the global topological classification" [2601.07165](https://arxiv.org/abs/2601.07165) (2026), Open questions and outlook.
 - **What would settle it:** A calculable, measurable quantity that comes out differently with and without the sorting, or a proof that no such quantity exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Actively disputed. 2403.13508 and 2404.19400 argue there is no strong CP violation. 2601.18248 says the order-of-limits argument fails in solvable models. The 2026 review 2609.00620 still treats the problem as open. Looked on 2026-12-26.
+- **Later papers opened:** [2601.18248](https://arxiv.org/abs/2601.18248), [2403.13508](https://arxiv.org/abs/2403.13508), [2404.19400](https://arxiv.org/abs/2404.19400), [2609.00620](https://arxiv.org/abs/2609.00620)
 
 <a id="q0344"></a>
 ### Q0344 · Can every measurable quantity be written using only label-free combinations?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Particle theories contain arbitrary choices of labels that no experiment can see. Certain combinations of their numbers, called basis invariants, do not depend on those choices. Is there a general recipe that writes any measurable rate in terms of them alone?
 - **In the authors' words:** "presently it is unclear how basis invariants can, in general, be related to all possible physical observables of a theory" [2308.00019](https://arxiv.org/abs/2308.00019) (2023), Discussion and Comments.
 - **What would settle it:** A recipe with a proof that it covers all scattering rates and decays, tested on quark mixing and on models with two Higgs fields.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched flavour invariants and basis invariants for two-Higgs models. 2406.00094 classifies invariants for charge-parity violation in one theory. We found no recipe proved to cover all rates. Looked on 2026-12-26.
+- **Later papers opened:** [2406.00094](https://arxiv.org/abs/2406.00094)
 
 <a id="q0393"></a>
 ### Q0393 · Can light scattering off electrons stay finite if space is fuzzy?

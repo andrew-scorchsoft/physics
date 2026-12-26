@@ -161,10 +161,12 @@ year = 2016
 cites = 55
 settled_by = "A general construction of the string theory from the force theory, or a proof that some theory has no twin."
 also = ["2306.16687"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "This is a broad, long-standing question. Searches for a general construction or a proof that some theory has no string twin found nothing. Known cases, such as two-dimensional Yang-Mills (2506.21663), are special."
+looked = "2026-12-26"
 context = "The holographic duality can be understood as a precise string reformulation of the large-"
+latest = ["2506.21663"]
+flag = "Very broad: settling it needs a general theorem."
 
 [[problem]]
 id = "Q0087"
@@ -177,10 +179,11 @@ year = 2016
 cites = 55
 settled_by = "A complete calculation, including the brane's effect on the space around it, that matches the exact correction."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.20493 redoes the exact side and confirms the mismatch for both kinds of brane, pointing to the gravity side. The missing piece may be the brane's effect on space, which has not been calculated."
+looked = "2026-12-26"
 context = "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry"
+latest = ["2610.20493", "1404.4952", "1708.05778"]
 
 [[problem]]
 id = "Q0088"
@@ -294,10 +297,11 @@ year = 2016
 cites = 431
 settled_by = "A list of conditions with a proof that any state passing them has a spacetime obeying Einstein's equations."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched conditions for smooth spacetime duals and geometric states. We found necessary tests but no list proved sufficient. 2512.24490 concerns which entropy patterns simple graphs can realise."
+looked = "2026-12-26"
 context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
+latest = ["2512.24490"]
 
 [[problem]]
 id = "Q0107"
@@ -542,9 +546,10 @@ year = 2007
 cites = 2301
 settled_by = "A quantity defined for changing spacetimes that is proved to fall steadily with scale and to give the known count at rest."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1805.08891 explains area laws in changing spacetimes by discarding low-energy data, with a full account in two boundary dimensions. We found no general proved count that falls with scale and matches the known one at rest."
+looked = "2026-12-26"
+latest = ["1805.08891", "2008.01755"]
 
 [[problem]]
 id = "Q0136"
@@ -557,9 +562,10 @@ year = 2015
 cites = 12
 settled_by = "A test on the gravity equations proved to be both necessary and sufficient for positive probabilities in the twin theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2404.10128 builds a family of three-dimensional theories where the ghosts drop out. We found no condition proved both necessary and sufficient for general modified gravity."
+looked = "2026-12-26"
+latest = ["2404.10128"]
 
 [[problem]]
 id = "Q0149"
@@ -654,10 +660,11 @@ year = 2016
 cites = 43
 settled_by = "A controlled calculation at intermediate coupling, on a lattice or by exact methods, matching both known ends or finding a jump."
 also = ["hep-th/9905111", "hep-th/9711200"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.05919 takes the weak-coupling series to its last calculable order, and 2105.02101 joins both ends with a smooth fitted function. That is interpolation. We found no controlled result at intermediate coupling."
+looked = "2026-12-26"
 context = "that the free energy density takes the form of"
+latest = ["2604.05919", "2105.02101"]
 
 [[problem]]
 id = "Q0173"
@@ -670,10 +677,11 @@ year = 2016
 cites = 43
 settled_by = "A simulation in which the force on the probe gives the expected black hole geometry within stated errors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1709.01932 tests the method in a lattice simulation and shows it works at high temperature, where string corrections are large. The clean black hole regime is not shown. We found no later simulation reaching it."
+looked = "2026-12-26"
 context = "it should be possible to read off the black hole geometry from matrices"
+latest = ["1709.01932"]
 
 [[problem]]
 id = "Q0202"

@@ -30,12 +30,13 @@
 <a id="q0119"></a>
 ### Q0119 · Do neat celestial formulas survive beyond the simplest gluon collisions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** For collisions in which all but two gluons share a handedness, scattering on the celestial sphere obeys tidy differential equations and matches Liouville theory. Does anything similar hold when more gluons have the other handedness, or when loops are included?
 - **In the authors' words:** "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors" ... "whether these structures are special to protected sectors or reveal a more general celestial CFT mechanism" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), OPEs and analytic structure.
 - **What would settle it:** The matching equations found for the next simplest collisions, or a proof that none exist.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2409.05936 already covers graviton amplitudes and small-coupling corrections, but only for the same simplest handedness. 2310.16687 gives loop corrections to celestial products of gluons. We found no matching differential equations for the next simplest collisions. Looked on 2026-12-26.
+- **Later papers opened:** [2409.05936](https://arxiv.org/abs/2409.05936), [2310.16687](https://arxiv.org/abs/2310.16687), [2604.09771](https://arxiv.org/abs/2604.09771)
 
 <a id="q0122"></a>
 ### Q0122 · Do particle collisions on the celestial sphere behave like a normal local theory?
@@ -51,12 +52,13 @@
 <a id="q0144"></a>
 ### Q0144 · How fast can graviton collisions grow with energy when gravity is weak?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At lowest order, the strength of graviton scattering has been argued to grow no faster than s^2, where s is the square of the collision energy. Many results need it to grow strictly more slowly. Does that follow if the scale of new physics is far below the Planck scale?
 - **In the authors' words:** "was argued to be controlled by the 'local growth' of the quantum amplitude" ... "It would be very interesting to see whether this conclusion can be slightly sharpened, if one assumes a hierarchy of scales" [2406.12959](https://arxiv.org/abs/2406.12959) (2024), Assumptions.
 - **What would settle it:** A proof that the growth is strictly slower than s^2 for such theories, or a consistent example that reaches s^2.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2202.08280 finds full gravitational amplitudes obey dispersion relations with two subtractions, and 2102.03122 links s^2 growth to the chaos bound. Neither proves growth strictly slower than s^2 at lowest order in weak gravity. Looked on 2026-12-26.
+- **Later papers opened:** [2202.08280](https://arxiv.org/abs/2202.08280), [2102.03122](https://arxiv.org/abs/2102.03122), [2405.10100](https://arxiv.org/abs/2405.10100)
 
 <a id="q0145"></a>
 ### Q0145 · Is there an exact graviton scattering formula with just one family of particles?

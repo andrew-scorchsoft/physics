@@ -107,152 +107,167 @@
 <a id="q0115"></a>
 ### Q0115 · Does one unique quantum state describe a self-dual black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A special mathematical black hole, called self-dual Taub-NUT, has been written as a quantum state in a two-dimensional celestial theory. The state gives the right average gravitational field, but other states might too. Which extra conditions pick out just one?
 - **In the authors' words:** "so the linearized Taub-NUT metric can be reproduced in terms of an expectation value in" ... "In general a quantum state is not uniquely fixed by its expectation values and we do not know to what extent" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Metric from Quantum State.
 - **What would settle it:** A proof that the symmetry conditions leave one state, or a second state giving the same field.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched self-dual Taub-NUT with celestial and twistor terms. 2507.18605 and 2608.07774 solve scattering and geometry on this background, but neither asks whether the state is unique. Looked on 2026-12-26.
+- **Later papers opened:** [2507.18605](https://arxiv.org/abs/2507.18605), [2608.07774](https://arxiv.org/abs/2608.07774), [2408.14324](https://arxiv.org/abs/2408.14324)
 
 <a id="q0133"></a>
 ### Q0133 · Does a black hole's hologram know what lies beyond its inner horizon?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Spinning and charged black holes have a second, inner horizon, beyond which Einstein's equations no longer predict what happens. A holographic theory at the edge should describe the whole black hole. Does it hold any information about the region past the inner horizon?
 - **In the authors' words:** "It remains an open question if the region beyond the inner horizon is accessible to the boundary CFT(s)" [2407.15949](https://arxiv.org/abs/2407.15949) (2024), Introduction.
 - **What would settle it:** A boundary formula for a field beyond the inner horizon, or a proof that boundary data leave it undetermined.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Boundary correlators of charged black holes show signs of the inner, timelike singularity (2511.09638, 2610.30134). That suggests some information is present. We found no boundary formula for a field beyond the inner horizon, and no proof against one. Looked on 2026-12-26.
+- **Later papers opened:** [2511.09638](https://arxiv.org/abs/2511.09638), [2610.30134](https://arxiv.org/abs/2610.30134)
 
 <a id="q0161"></a>
 ### Q0161 · Which exact quantum states match black-hole-like geometries made of many bubbles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some solutions of string theory look like black holes from afar but end in a smooth set of bubbles with no horizon. Each should match one pure state of a two-dimensional quantum theory, the D1-D5 theory. Which states are they?
 - **In the authors' words:** "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography" ... "we currently have no proof of this" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
 - **What would settle it:** A dictionary giving the matching state for at least one such solution, checked by computing the same correlation function on both sides.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched INSPIRE and arXiv for D1-D5 states dual to bubbling microstate geometries. We found no dictionary for a multi-bubble solution. The latest overview opened was 2503.17310 (2025), abstract only. Looked on 2026-12-26.
+- **Later papers opened:** [2503.17310](https://arxiv.org/abs/2503.17310)
 
 <a id="q0162"></a>
 ### Q0162 · Can smooth solutions capture the states that hold most of a black hole's entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Most of a black hole's states in string theory come from strands joined into very long loops, called twisted sectors. Known horizon-free solutions show the right energy scale but not these states' own vibrations. Can such vibrations be written as solutions of gravity?
 - **In the authors' words:** "A major open problem is how to access coherent twisted-sector excitations of microstate geometries" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multi-bubbled geometries.
 - **What would settle it:** Explicit smooth solutions whose dual states carry these long-loop vibrations, or an argument that classical gravity cannot show them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1601.05805 builds smooth geometries with fractional momentum, a limited part of the long-loop vibrations. 2610.15918 studies more of these, and 2608.13647 follows a brane-based route. We found no solutions for the typical states. Looked on 2026-12-26.
+- **Later papers opened:** [1601.05805](https://arxiv.org/abs/1601.05805), [2610.15918](https://arxiv.org/abs/2610.15918), [2608.13647](https://arxiv.org/abs/2608.13647)
 
 <a id="q0163"></a>
 ### Q0163 · Can every state of a three-charge black hole be approached by classical solutions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** For a simpler two-charge system, every quantum state can be approached using solutions of string theory's version of gravity. Is this also true of the three-charge black holes, whose horizons are large? If so, how densely do the classical solutions fill the space of states?
 - **In the authors' words:** "it is natural to ask if these could also all be approached through solutions in classical supergravity" ... "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Sampling and supporting microstructure.
 - **What would settle it:** A count of states reachable by classical solutions compared with the known entropy, at leading order for large charges.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1907.03878 counts one large class, superstrata, and finds far too little entropy to match the black hole. 2609.35688 finds true black hole states concentrate on long cycles. No count covers all classical solutions. Looked on 2026-12-26.
+- **Later papers opened:** [1907.03878](https://arxiv.org/abs/1907.03878), [2609.35688](https://arxiv.org/abs/2609.35688)
 
 <a id="q0164"></a>
 ### Q0164 · Would horizonless stand-ins for real black holes have the same gravitational shape?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A black hole's gravitational shape is captured by numbers called multipole moments. For special charged black holes, horizon-free string solutions approach the same numbers. Is this also true for solutions that mimic ordinary Schwarzschild and spinning Kerr black holes?
 - **In the authors' words:** "It is unclear whether the coincidence of the fuzzball multipole moments to those of the black hole in the scaling limit is an artifact of extremal black hole, or is rather a universal feature" ... "construct and such microstate geometries and analyze their multipole moments" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multipole moments, shadows and echoes.
 - **What would settle it:** Multipole moments computed for horizon-free solutions close to Schwarzschild or Kerr, showing agreement or a definite gap.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Rotating smooth solutions now exist close to a boosted Kerr black string, and their multipoles can differ clearly from black holes, even in sign (2510.05200, 2611.38169). This is a family of examples, not a general answer. Looked on 2026-12-26.
+- **Later papers opened:** [2510.05200](https://arxiv.org/abs/2510.05200), [2611.38169](https://arxiv.org/abs/2611.38169), [2504.12235](https://arxiv.org/abs/2504.12235), [2008.01445](https://arxiv.org/abs/2008.01445)
 
 <a id="q0165"></a>
 ### Q0165 · Can bubbles in space and in the extra dimensions be treated together?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Horizon-free solutions replace a black hole with changes in the shape of space. Counting arguments suggest most of the states come from changes in the hidden dimensions, which existing supersymmetric solutions keep fixed. Can one solution let both change at once?
 - **In the authors' words:** "put the topological transitions in the compactification manifold and the space-time on the same footing" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
 - **What would settle it:** Explicit supersymmetric solutions with changing extra dimensions and space, with a count of the states they describe.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for supersymmetric D1-D5 solutions varying both space and internal dimensions. We found none with a state count. 2608.13647 adds momentum waves to M5-brane examples and is the closest paper opened. Looked on 2026-12-26.
+- **Later papers opened:** [2608.13647](https://arxiv.org/abs/2608.13647), [2503.17310](https://arxiv.org/abs/2503.17310)
 
 <a id="q0170"></a>
 ### Q0170 · Can the holographic theory count the states of an ordinary-sized black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In holography, a black hole in curved space is a hot state of a quantum theory without gravity. Calculations work best for large or highly symmetric black holes. Can the same theory give the entropy of one much smaller than the curvature of space, which is nearly like a black hole in flat space?
 - **In the authors' words:** "it would be interesting to compute the entropy of a small Schwarzschild black hole, much smaller than the radius of" [hep-th/9905111](https://arxiv.org/abs/hep-th/9905111) (1999), D-Branes.
 - **What would settle it:** A calculation in the boundary theory giving the entropy of a small ten-dimensional black hole, including its known power of energy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1608.03276 derives the small ten-dimensional black hole's energy law from the gauge theory, but relies on an assumption and a heuristic argument. 2207.05172 matches small charged supersymmetric black holes. No controlled calculation for the ordinary case found. Looked on 2026-12-26.
+- **Later papers opened:** [1608.03276](https://arxiv.org/abs/1608.03276), [2207.05172](https://arxiv.org/abs/2207.05172)
 
 <a id="q0193"></a>
 ### Q0193 · Are separate families of energy levels in a supersymmetric black hole model truly independent?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A solvable model called N=2 SYK behaves like a supersymmetric black hole. Its energy levels split into families labelled by charge. Theory says different families should behave like unrelated random matrices. Does a careful simulation confirm there is no correlation between them?
 - **In the authors' words:** "supports the proposal that the supermultiplets are statistically independent" ... "A more precise verification of this claim in an SYK simulation is an open problem" [2305.19438](https://arxiv.org/abs/2305.19438) (2023), Check By Simulation of =2 SYK.
 - **What would settle it:** A simulation measuring the correlations between families for several system sizes, with errors small enough to compare with random matrix theory.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2412.06902 and 2510.07804 study random matrix behaviour within charge sectors of N=2 SYK. We found no simulation that measures correlation between different sectors. Looked on 2026-12-26.
+- **Later papers opened:** [2412.06902](https://arxiv.org/abs/2412.06902), [2510.07804](https://arxiv.org/abs/2510.07804)
 
 <a id="q0197"></a>
 ### Q0197 · What marks a black hole's horizon in its description without gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Holography describes a black hole as hot matter in a theory with no gravity. In gravity, the horizon is a clear boundary of no return. What precise property of the hot matter tells you where that boundary is, and whether something has crossed it?
 - **In the authors' words:** "It would be interesting to understand more precisely what the horizon means from the gauge theory point of view" [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200) (1997), Abstract or front matter.
 - **What would settle it:** A quantity defined only in the boundary theory that locates the horizon for a black hole changing in time, checked against the gravity answer.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2408.12642 defines horizons through nested boundary algebras and applies this to hot gauge theory. 1605.01070 rebuilds the outside geometry from boundary data. We found no check for a black hole changing in time. Looked on 2026-12-26.
+- **Later papers opened:** [2408.12642](https://arxiv.org/abs/2408.12642), [1605.01070](https://arxiv.org/abs/1605.01070)
 
 <a id="q0224"></a>
 ### Q0224 · Can one theory describe both the escaping information and the person falling in?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Recent work explains how information that falls into a black hole can come back out. That work does not say what someone falling in would see. Can one microscopic theory describe both, without contradiction?
 - **In the authors' words:** "it is necessary to derive this emergent spacetime description from the underlying microscopic theory" ... "it is still not known how to describe the experience of the in-falling observer in the" [2408.00071](https://arxiv.org/abs/2408.00071) (2024), Introduction.
 - **What would settle it:** A single explicit model, even a simplified one, in which both the recovered information and the infalling observer's measurements can be calculated and agree.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.19267 studies the recovery protocol and its complexity, and 2605.14794 argues that interior and radiation are not independent. Neither gives one explicit model with both the recovered information and the infalling observer's measurements. Looked on 2026-12-26.
+- **Later papers opened:** [2609.19267](https://arxiv.org/abs/2609.19267), [2605.14794](https://arxiv.org/abs/2605.14794)
 
 <a id="q0226"></a>
 ### Q0226 · How does information recovery work for a black hole in an expanding universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** There is an algebraic recipe for getting information back out of a black hole, built from one algebra of measurements sitting inside another. In an expanding universe with a cosmological constant, the algebras are of the right kind, but no natural nested pair is known. Does adding a black hole supply one?
 - **In the authors' words:** "it would be very interesting to come up with a natural inclusion of factors that arises in this context, perhaps by putting a Schwarzschild black hole in de Sitter space" [2408.00071](https://arxiv.org/abs/2408.00071) (2024), Information in de Sitter space.
 - **What would settle it:** An explicit nested pair of algebras for a black hole in de Sitter space, with its index calculated and the recovery protocol worked through.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2309.15897 gives algebras for black holes in de Sitter space and 2210.12176 recovers information in a two-dimensional model. We found no nested pair with a calculated index for a black hole in de Sitter space. Looked on 2026-12-26.
+- **Later papers opened:** [2309.15897](https://arxiv.org/abs/2309.15897), [2210.12176](https://arxiv.org/abs/2210.12176), [2609.19267](https://arxiv.org/abs/2609.19267)
 
 <a id="q0233"></a>
 ### Q0233 · Can entanglement between matter and gravity remove the need for a firewall?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If information escapes from an old black hole, a well-known argument says its horizon may be a wall of high-energy particles. One proposal says a black hole's entropy measures the entanglement between matter and gravity, which changes the argument. Does that remove the firewall?
 - **In the authors' words:** "it is unclear whether or to what extent the work reviewed in may be considered to fully resolve this firewall puzzle" [2206.07445](https://arxiv.org/abs/2206.07445) (2022), Abstract or front matter.
 - **What would settle it:** A model that includes both matter and gravity in which the horizon's quantum state is calculated and shown to be smooth or not.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2305.11723 (2023), by the same author, develops the matter-gravity entanglement idea further but does not calculate the horizon state. Our searches found no independent model that tests it. Looked on 2026-12-26.
+- **Later papers opened:** [2305.11723](https://arxiv.org/abs/2305.11723)
 
 <a id="q0235"></a>
 ### Q0235 · Is a dead black hole's light more entangled with gravity waves than expected?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Suppose a black hole evaporates entirely into light and gravitational waves, and the final state is pure. The light on its own would then look random, and its entropy would equal its entanglement with the gravitational waves. Is that entropy bigger than the entropy the black hole started with?
 - **In the authors' words:** "this might have a (matter-gravity entanglement) entropy greater than that of the freshly formed black hole although whether it does remains an open question still to be investigated" [2206.07445](https://arxiv.org/abs/2206.07445) (2022), Abstract or front matter.
 - **What would settle it:** A calculation of the entropy carried by the photons and by the gravitons for a slowly evaporating black hole in a box, compared with the black hole's starting entropy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source itself only gives plausibility arguments, and 2305.11723 again says this may possibly be so. We searched for photon and graviton entropy in evaporation and found no calculation. Looked on 2026-12-26.
+- **Later papers opened:** [2305.11723](https://arxiv.org/abs/2305.11723)
 
 <a id="q0236"></a>
 ### Q0236 · Can a tiny black hole remnant hold all the information that fell in?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Perhaps an evaporating black hole stops at a tiny leftover that keeps everything that ever fell in. There would then be endlessly many kinds of leftover, and simple estimates say they would pour out of every energetic event. Is there a consistent theory of remnants in which that does not happen?
 - **In the authors' words:** "one could postulate that the information remains in a Planck size remnant (if they somehow can avoid the infinite-production disaster), but we can as yet do no calculation supporting this hypothesis" [hep-th/9305040](https://arxiv.org/abs/hep-th/9305040) (1993), Abstract or front matter.
 - **What would settle it:** A consistent model in which the production rate of remnants is calculated and finite, or a general proof that it must be infinite.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A 2014 review (1412.8366) describes the endless-production objection as still debated. Later searches for a remnant model with a calculated, finite production rate found nothing. Looked on 2026-12-26.
+- **Later papers opened:** [1412.8366](https://arxiv.org/abs/1412.8366)
 
 <a id="q0247"></a>
 ### Q0247 · Does a black hole made by collapse need a second observer to have entropy?
@@ -447,12 +462,13 @@
 <a id="q0270"></a>
 ### Q0270 · What spacetime does a lopsided collapsing shell of light leave behind?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A thin shell of light collapsing in empty flat space can be given any shape and any spread of energy. Space stays flat inside, but outside there are gravitational waves and usually a black hole, and no one has the solution unless the shell is perfectly round. What is it?
 - **In the authors' words:** "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial" ... "the solution exterior to the shell is not known" [gr-qc/9710068](https://arxiv.org/abs/gr-qc/9710068) (1997), Failed counterexamples.
 - **What would settle it:** Numerical solutions for a family of lopsided shells, checked for horizons and for how much energy leaves as gravitational waves.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2009.08968 proves that solutions with crossing or single null dust shells exist without symmetry, at least locally. We found no numerical family giving horizons and energy lost in gravitational waves. Looked on 2026-12-26.
+- **Later papers opened:** [2009.08968](https://arxiv.org/abs/2009.08968)
 
 <a id="q0274"></a>
 ### Q0274 · Do light paths that bounce off a singularity matter for real black holes?

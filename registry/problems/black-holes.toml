@@ -161,10 +161,11 @@ year = 2023
 cites = 49
 settled_by = "A proof that the symmetry conditions leave one state, or a second state giving the same field."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched self-dual Taub-NUT with celestial and twistor terms. 2507.18605 and 2608.07774 solve scattering and geometry on this background, but neither asks whether the state is unique."
+looked = "2026-12-26"
 context = "so the linearized Taub-NUT metric can be reproduced in terms of an expectation value in"
+latest = ["2507.18605", "2608.07774", "2408.14324"]
 
 [[problem]]
 id = "Q0133"
@@ -177,9 +178,10 @@ year = 2024
 cites = 1
 settled_by = "A boundary formula for a field beyond the inner horizon, or a proof that boundary data leave it undetermined."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Boundary correlators of charged black holes show signs of the inner, timelike singularity (2511.09638, 2610.30134). That suggests some information is present. We found no boundary formula for a field beyond the inner horizon, and no proof against one."
+looked = "2026-12-26"
+latest = ["2511.09638", "2610.30134"]
 
 [[problem]]
 id = "Q0161"
@@ -192,10 +194,11 @@ year = 2022
 cites = 135
 settled_by = "A dictionary giving the matching state for at least one such solution, checked by computing the same correlation function on both sides."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched INSPIRE and arXiv for D1-D5 states dual to bubbling microstate geometries. We found no dictionary for a multi-bubble solution. The latest overview opened was 2503.17310 (2025), abstract only."
+looked = "2026-12-26"
 context = "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography"
+latest = ["2503.17310"]
 
 [[problem]]
 id = "Q0162"
@@ -208,9 +211,10 @@ year = 2022
 cites = 135
 settled_by = "Explicit smooth solutions whose dual states carry these long-loop vibrations, or an argument that classical gravity cannot show them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1601.05805 builds smooth geometries with fractional momentum, a limited part of the long-loop vibrations. 2610.15918 studies more of these, and 2608.13647 follows a brane-based route. We found no solutions for the typical states."
+looked = "2026-12-26"
+latest = ["1601.05805", "2610.15918", "2608.13647"]
 
 [[problem]]
 id = "Q0163"
@@ -223,10 +227,11 @@ year = 2022
 cites = 135
 settled_by = "A count of states reachable by classical solutions compared with the known entropy, at leading order for large charges."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1907.03878 counts one large class, superstrata, and finds far too little entropy to match the black hole. 2609.35688 finds true black hole states concentrate on long cycles. No count covers all classical solutions."
+looked = "2026-12-26"
 context_after = "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity"
+latest = ["1907.03878", "2609.35688"]
 
 [[problem]]
 id = "Q0164"
@@ -239,10 +244,11 @@ year = 2022
 cites = 135
 settled_by = "Multipole moments computed for horizon-free solutions close to Schwarzschild or Kerr, showing agreement or a definite gap."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Rotating smooth solutions now exist close to a boosted Kerr black string, and their multipoles can differ clearly from black holes, even in sign (2510.05200, 2611.38169). This is a family of examples, not a general answer."
+looked = "2026-12-26"
 context_after = "construct and such microstate geometries and analyze their multipole moments"
+latest = ["2510.05200", "2611.38169", "2504.12235", "2008.01445"]
 
 [[problem]]
 id = "Q0165"
@@ -255,9 +261,10 @@ year = 2022
 cites = 135
 settled_by = "Explicit supersymmetric solutions with changing extra dimensions and space, with a count of the states they describe."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for supersymmetric D1-D5 solutions varying both space and internal dimensions. We found none with a state count. 2608.13647 adds momentum waves to M5-brane examples and is the closest paper opened."
+looked = "2026-12-26"
+latest = ["2608.13647", "2503.17310"]
 
 [[problem]]
 id = "Q0170"
@@ -270,9 +277,10 @@ year = 1999
 cites = 6393
 settled_by = "A calculation in the boundary theory giving the entropy of a small ten-dimensional black hole, including its known power of energy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1608.03276 derives the small ten-dimensional black hole's energy law from the gauge theory, but relies on an assumption and a heuristic argument. 2207.05172 matches small charged supersymmetric black holes. No controlled calculation for the ordinary case found."
+looked = "2026-12-26"
+latest = ["1608.03276", "2207.05172"]
 
 [[problem]]
 id = "Q0193"
@@ -285,10 +293,11 @@ year = 2023
 cites = 74
 settled_by = "A simulation measuring the correlations between families for several system sizes, with errors small enough to compare with random matrix theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2412.06902 and 2510.07804 study random matrix behaviour within charge sectors of N=2 SYK. We found no simulation that measures correlation between different sectors."
+looked = "2026-12-26"
 context = "supports the proposal that the supermultiplets are statistically independent"
+latest = ["2412.06902", "2510.07804"]
 
 [[problem]]
 id = "Q0197"
@@ -301,9 +310,10 @@ year = 1997
 cites = 23039
 settled_by = "A quantity defined only in the boundary theory that locates the horizon for a black hole changing in time, checked against the gravity answer."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2408.12642 defines horizons through nested boundary algebras and applies this to hot gauge theory. 1605.01070 rebuilds the outside geometry from boundary data. We found no check for a black hole changing in time."
+looked = "2026-12-26"
+latest = ["2408.12642", "1605.01070"]
 
 [[problem]]
 id = "Q0224"
@@ -316,10 +326,11 @@ year = 2024
 cites = 27
 settled_by = "A single explicit model, even a simplified one, in which both the recovered information and the infalling observer's measurements can be calculated and agree."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.19267 studies the recovery protocol and its complexity, and 2605.14794 argues that interior and radiation are not independent. Neither gives one explicit model with both the recovered information and the infalling observer's measurements."
+looked = "2026-12-26"
 context = "it is necessary to derive this emergent spacetime description from the underlying microscopic theory"
+latest = ["2609.19267", "2605.14794"]
 
 [[problem]]
 id = "Q0226"
@@ -332,9 +343,10 @@ year = 2024
 cites = 27
 settled_by = "An explicit nested pair of algebras for a black hole in de Sitter space, with its index calculated and the recovery protocol worked through."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2309.15897 gives algebras for black holes in de Sitter space and 2210.12176 recovers information in a two-dimensional model. We found no nested pair with a calculated index for a black hole in de Sitter space."
+looked = "2026-12-26"
+latest = ["2309.15897", "2210.12176", "2609.19267"]
 
 [[problem]]
 id = "Q0233"
@@ -347,9 +359,10 @@ year = 2022
 cites = 4
 settled_by = "A model that includes both matter and gravity in which the horizon's quantum state is calculated and shown to be smooth or not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2305.11723 (2023), by the same author, develops the matter-gravity entanglement idea further but does not calculate the horizon state. Our searches found no independent model that tests it."
+looked = "2026-12-26"
+latest = ["2305.11723"]
 
 [[problem]]
 id = "Q0235"
@@ -362,9 +375,10 @@ year = 2022
 cites = 4
 settled_by = "A calculation of the entropy carried by the photons and by the gravitons for a slowly evaporating black hole in a box, compared with the black hole's starting entropy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source itself only gives plausibility arguments, and 2305.11723 again says this may possibly be so. We searched for photon and graviton entropy in evaporation and found no calculation."
+looked = "2026-12-26"
+latest = ["2305.11723"]
 
 [[problem]]
 id = "Q0236"
@@ -377,9 +391,10 @@ year = 1993
 cites = 193
 settled_by = "A consistent model in which the production rate of remnants is calculated and finite, or a general proof that it must be infinite."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "A 2014 review (1412.8366) describes the endless-production objection as still debated. Later searches for a remnant model with a calculated, finite production rate found nothing."
+looked = "2026-12-26"
+latest = ["1412.8366"]
 
 [[problem]]
 id = "Q0247"
@@ -676,10 +691,11 @@ year = 1997
 cites = 373
 settled_by = "Numerical solutions for a family of lopsided shells, checked for horizons and for how much energy leaves as gravitational waves."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2009.08968 proves that solutions with crossing or single null dust shells exist without symmetry, at least locally. We found no numerical family giving horizons and energy lost in gravitational waves."
+looked = "2026-12-26"
 context = "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial"
+latest = ["2009.08968"]
 
 [[problem]]
 id = "Q0274"

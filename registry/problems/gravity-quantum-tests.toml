@@ -47,9 +47,10 @@ year = 2026
 cites = 8
 settled_by = "A formula, exact or with a proven error bound, that matches full numerical results at every distance for realistic materials."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1802.01326 gives a semi-analytic formula for real metals said to hold at all separations. It needs the ball to be much larger than about a micrometre, so tiny balls are not covered, and no error bound is proved."
+looked = "2026-12-26"
+latest = ["1802.01326", "2205.10819"]
 
 [[problem]]
 id = "Q0278"
@@ -62,10 +63,11 @@ year = 2026
 cites = 8
 settled_by = "A design whose calculated signal survives position errors that present-day equipment can reach, with all known stray forces included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for shielded entanglement designs that tolerate placement errors and found only the source. 2611.05044 uses local error correction against noise, not position errors."
+looked = "2026-12-26"
 context = "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield"
+latest = ["2611.05044"]
 
 [[problem]]
 id = "Q0279"
@@ -78,10 +80,11 @@ year = 2026
 cites = 0
 settled_by = "A search of nuclear data tables against all the requirements, with calculated coherence times for the best few."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched nuclear clocks and gravity tests. 2610.38832 studies thorium clocks and 2508.17538 measures a long-lived scandium state in solids. We found no survey of nuclei against all the requirements."
+looked = "2026-12-26"
 context = "Table compares this requirement for candidate nuclear clock systems"
+latest = ["2610.38832", "2508.17538", "2606.11048"]
 
 [[problem]]
 id = "Q0285"
@@ -94,10 +97,11 @@ year = 2022
 cites = 33
 settled_by = "A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2203.01332 classifies every memoryless rule linking classical and quantum systems into two types. 2301.10261 shows consistent classical gravity must be irreversible. Neither lists the rules that also keep full general relativity."
+looked = "2026-12-26"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
+latest = ["2203.01332", "2301.10261"]
 
 [[problem]]
 id = "Q0286"
@@ -110,10 +114,11 @@ year = 2022
 cites = 33
 settled_by = "An explicit relativistic collapse law shown to conserve energy in the way Einstein's equations need, without faster-than-light signals, or a proof that none exists."
 also = ["2307.10136"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.31247 and 2611.24227 propose causal collapse rules with classical gravity, one claiming to conserve energy and momentum. Both are November 2026 preprints, developed mainly for weak gravity, and we found no independent check."
+looked = "2026-12-26"
 context = "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations"
+latest = ["2611.31247", "2611.24227", "2402.17024"]
 
 [[problem]]
 id = "Q0290"
@@ -126,10 +131,11 @@ year = 2025
 cites = 14
 settled_by = "A theorem that limits all detectors, or a full design with a signal that no theory of classical gravity can copy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.07447 says single gravitons could be detected, but 2308.12988 finds such a signal can be explained without quantum gravity. 2607.27313 argues that weak coupling suppresses truly quantum effects. No theorem covering all detectors found."
+looked = "2026-12-26"
 context_after = "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable"
+latest = ["2611.07447", "2308.12988", "2607.27313", "2608.08803"]
 
 [[problem]]
 id = "Q0291"
@@ -142,10 +148,11 @@ year = 2025
 cites = 14
 settled_by = "A calculation of the conversion rate and loss of quantum information for sound and magnetic packets, compared with light under the same conditions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.20107 solves graviton to sound conversion in a resonant bar, and 1903.04843 estimates magnet sensitivity to high-frequency waves. We found no comparison with light under the same conditions, including quantum information lost."
+looked = "2026-12-26"
 context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
+latest = ["2607.20107", "1903.04843"]
 
 [[problem]]
 id = "Q0292"
@@ -158,10 +165,11 @@ year = 2023
 cites = 27
 settled_by = "An exact or higher-order calculation of the particle's state over time for squeezed waves at those angles."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.20867 gives an exact squeezed-wave result for a mass in two places. Its loss of coherence is never negative, so squeezing only weakens or strengthens it. The source's spinning particle was not redone."
+looked = "2026-12-26"
 context = "the squeezing angle of the gravitational wave affects the decoherence rate"
+latest = ["2607.20867"]
 
 [[problem]]
 id = "Q0293"
@@ -174,9 +182,10 @@ year = 2023
 cites = 27
 settled_by = "A calculation of the rate for two different systems that shows either a common law or a definite difference to look for."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched the equivalence principle together with decoherence by gravitational waves. 2108.08438 tests the principle through a phase, not a rate. We found no calculation comparing two different quantum systems."
+looked = "2026-12-26"
+latest = ["2108.08438"]
 
 [[problem]]
 id = "Q0294"
@@ -189,9 +198,10 @@ year = 2024
 cites = 14
 settled_by = "A derivation of the strength and timing of the jitters from a definite theory, with a number that existing experiments can test."
 also = ["1706.05677"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1911.02018 and 2205.01799 argue that jitters grow with the length measured and give an estimated size. The argument is heuristic and debated. We found no accepted derivation of both strength and timing."
+looked = "2026-12-26"
+latest = ["1911.02018", "2205.01799", "2411.13523"]
 
 [[problem]]
 id = "Q0295"
@@ -204,10 +214,11 @@ year = 2025
 cites = 8
 settled_by = "Solutions of the paper's equation at low and middling temperatures, checked by a separate numerical method."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2608.06121 derives a master equation to leading order in gravity and 2512.01590 gives a way to compute the state directly. We found no solution of the source equation at low temperature."
+looked = "2026-12-26"
 context = "in the high temperature Markovian case"
+latest = ["2608.06121", "2512.01590"]
 
 [[problem]]
 id = "Q0296"
@@ -220,9 +231,10 @@ year = 2026
 cites = 2
 settled_by = "A solvable model with both kinds of surroundings that gives the combined rate and shows whether it exceeds the sum of the two."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched gravitational decoherence with internal parts and a second environment. 2609.08584 treats the gravitational bath alone. We found no solvable model with both kinds of surroundings."
+looked = "2026-12-26"
+latest = ["2609.08584", "2602.22517"]
 
 [[problem]]
 id = "Q0297"
@@ -235,9 +247,10 @@ year = 2026
 cites = 2
 settled_by = "The rate worked out for a composite object near a black hole and in an expanding universe, compared with the simple case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Horizons, including expanding-universe ones, destroy superpositions (2301.00026, 2501.00213). 2607.18407 finds the rate in anti-de Sitter space, with some coherence returning. None treats the source's composite object in both settings."
+looked = "2026-12-26"
+latest = ["2301.00026", "2501.00213", "2607.18407"]
 
 [[problem]]
 id = "Q0298"
@@ -250,10 +263,11 @@ year = 2026
 cites = 2
 settled_by = "A calculated rate for neutrinos of known energy and distance, compared with data from neutrino telescopes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2403.03106 derives neutrino decoherence from a gravitational wave bath, and 2610.14144 sets strong IceCube limits on related models. Neither includes the internal-structure boost asked about here."
+looked = "2026-12-26"
 context_after = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
+latest = ["2403.03106", "2610.14144", "2405.05000"]
 
 [[problem]]
 id = "Q0299"
@@ -283,10 +297,11 @@ year = 2026
 cites = 1
 settled_by = "A many-particle calculation that gives the critical mass and settling time, or shows that the instability goes away."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1404.0624 derives the centre-of-mass equation for many particles, including when the single-particle form holds. We found no many-particle critical mass and settling time using the source's version of self-gravity."
+looked = "2026-12-26"
 context = "providing a natural route toward classical localization in many-body contexts"
+latest = ["1404.0624"]
 
 [[problem]]
 id = "Q0310"
@@ -299,10 +314,11 @@ year = 2013
 cites = 158
 settled_by = "A description of the bath that states how it changes with speed, and a rate for the effect that all observers agree on."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched thermal graviton baths, moving frames and decoherence. 1911.10207 treats thermal gravitons in cosmology and 2606.09344 describes linear gravity relationally. We found no rule for how the bath changes with speed, and no agreed rate."
+looked = "2026-12-26"
 context = "Lorentz invariance has been broken by gauge-fixing prior to quantization"
+latest = ["1911.10207", "2606.09344"]
 
 [[problem]]
 id = "Q0311"
@@ -315,7 +331,8 @@ year = 2015
 cites = 92
 settled_by = "A derived equation for such particles that gives the right answer in the slow-moving limit and a definite rate for electrons."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.12955 derives a decoherence rate for spin-half particles emitting gravitons, using a quantum Boltzmann equation. It covers one process and is a recent preprint. We found no general version for all matter particles."
+looked = "2026-12-26"
 context = "their gravitational interactions do not involve derivatives of the metric"
+latest = ["2605.12955"]

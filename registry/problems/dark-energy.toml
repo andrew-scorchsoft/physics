@@ -45,9 +45,10 @@ year = 2026
 cites = 0
 settled_by = "A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2507.03748 finds protons in the model would badly break the equivalence principle, while the electroweak sector behaves. We found no ten-dimensional derivation of the edge condition. This comes from papers on the model itself."
+looked = "2026-12-26"
+latest = ["2507.03748", "2606.16547", "2612.31519"]
 
 [[problem]]
 id = "Q0520"

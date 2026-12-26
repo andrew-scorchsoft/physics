@@ -7,22 +7,24 @@
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A theory can only be simulated if small changes in the starting point give small changes later, which is called well-posedness. Beyond weak corrections to general relativity, which modified theories have this property for violent events such as black hole mergers?
 - **In the authors' words:** "addressing the open problem of well-posedness and nonlinear evolution beyond GR" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Classical modified gravity as an effective description of quantum gravity.
 - **What would settle it:** Proofs of well-posed equations at strong coupling for given theories, or proofs that they break down.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2407.08775 shows a wide class of higher-derivative vacuum gravity theories can be made well-posed with regularising terms, and 2306.04725 evolves a binary in quadratic gravity. A full list at strong coupling is still missing. Looked on 2026-12-26.
+- **Later papers opened:** [2407.08775](https://arxiv.org/abs/2407.08775), [2306.04725](https://arxiv.org/abs/2306.04725), [2611.24420](https://arxiv.org/abs/2611.24420)
 
 <a id="q0366"></a>
 ### Q0366 · Do breaking cosmic strings explain the gravitational-wave hum seen by pulsar timing?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Pulsar timing arrays see a background hum of very slow gravitational waves. Unified theories can predict cosmic strings, thin threads of old high energy that eventually snap. Do strings that snap fit the pulsar data better than pairs of giant black holes, without breaking limits at higher frequencies?
 - **In the authors' words:** "The possibility that metastable cosmic strings or superstrings may be the source of the observed SGWB remains open" [2308.05799](https://arxiv.org/abs/2308.05799) (2023), Introduction.
 - **What would settle it:** A joint fit of pulsar and ground-based detector data using an agreed calculation of the waves from snapping strings.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.28097 updates the wave calculation and finds the favoured tension marginally excluded by ground detectors, leaving the pulsar fit for later. 2601.04320 argues strings break much earlier than assumed. The agreed joint fit is still missing. Looked on 2026-12-26.
+- **Later papers opened:** [2604.28097](https://arxiv.org/abs/2604.28097), [2601.04320](https://arxiv.org/abs/2601.04320), [2306.16219](https://arxiv.org/abs/2306.16219)
 
 <a id="q0378"></a>
 ### Q0378 · How does a spinning black hole respond to a strong, changing tide?

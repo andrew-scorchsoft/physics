@@ -29,12 +29,13 @@
 <a id="q0181"></a>
 ### Q0181 · Does everything fall at the same rate in the dark bubble universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?
 - **In the authors' words:** "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Localising gravity.
 - **What would settle it:** A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.03748 finds protons in the model would badly break the equivalence principle, while the electroweak sector behaves. We found no ten-dimensional derivation of the edge condition. This comes from papers on the model itself. Looked on 2026-12-26.
+- **Later papers opened:** [2507.03748](https://arxiv.org/abs/2507.03748), [2606.16547](https://arxiv.org/abs/2606.16547), [2612.31519](https://arxiv.org/abs/2612.31519)
 
 <a id="q0520"></a>
 ### Q0520 · Is there a natural theory in which dark energy crosses the forbidden line?

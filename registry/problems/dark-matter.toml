@@ -12,9 +12,10 @@ year = 2023
 cites = 4
 settled_by = "Constructing thin, realistic disc solutions with and without a halo, or proving that they cannot exist without one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source calls flat solutions a central open problem. We searched Einstein-Vlasov disc work and found nothing later that builds realistic thin discs or proves a halo is needed."
+looked = "2026-12-26"
+latest = ["2310.00776"]
 
 [[problem]]
 id = "Q0321"
@@ -27,10 +28,11 @@ year = 2022
 cites = 21
 settled_by = "An analytic model that reproduces the simulated lengths and energies and predicts how they carry on to the far later times simulations cannot reach."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2601.19463 studies the emission spectrum of global strings and 2612.31357 starts an effective string description. We found no analytic model that explains both string lengths and axion energies."
+looked = "2026-12-26"
 context = "we do not have a completely satisfactory analytic understanding of this behavior"
+latest = ["2601.19463", "2612.31357"]
 
 [[problem]]
 id = "Q0348"
@@ -43,10 +45,11 @@ year = 2026
 cites = 1
 settled_by = "A calculation of how much of the heavier kind is made and survives, combined with a fit to the LZ data and other detectors' limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.40034 has a model in which the heavier kind is nearly half of today's dark matter and fits LZ, but without neutrino masses. Radiative neutrino models such as 2609.15027 use the opposite, energy-absorbing case. Recent preprints."
+looked = "2026-12-26"
 context = "scattering could also account for the LZ observation which would require a different cosmological history with freeze-in being favoured"
+latest = ["2612.40034", "2609.35650", "2609.15027"]
 
 [[problem]]
 id = "Q0365"
@@ -59,9 +62,10 @@ year = 2026
 cites = 11
 settled_by = "A full model of the restart after inflation whose equations give both the observed dark matter and the observed excess of matter."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.28640 works out one such history, with inflaton decay to right-handed neutrinos giving both quantities. It needs TeV neutrinos with a tiny mass splitting and leaves out their coherent mixing. A December 2026 preprint, not independently checked."
+looked = "2026-12-26"
+latest = ["2612.28640", "2610.29335"]
 
 [[problem]]
 id = "Q0553"

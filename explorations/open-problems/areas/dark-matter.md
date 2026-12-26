@@ -7,42 +7,46 @@
 <a id="q0004"></a>
 ### Q0004 · Can a flat disc galaxy hold itself up without a dark matter halo?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Steady solutions for stars moving under their own gravity in general relativity have so far come out much fatter than real disc galaxies. Do very flat, realistic solutions exist at all, and do they need a surrounding dark matter halo to exist?
 - **In the authors' words:** "central open problem to answer the question whether or not it is possible to obtain solutions of the Einstein-Vlasov system which resemble realistic disk galaxies" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Solutions with disk-like morphology.
 - **What would settle it:** Constructing thin, realistic disc solutions with and without a halo, or proving that they cannot exist without one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source calls flat solutions a central open problem. We searched Einstein-Vlasov disc work and found nothing later that builds realistic thin discs or proves a halo is needed. Looked on 2026-12-26.
+- **Later papers opened:** [2310.00776](https://arxiv.org/abs/2310.00776)
 
 <a id="q0321"></a>
 ### Q0321 · What sets the pattern of cosmic axion strings and the axions they emit?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If axions are dark matter, tangled threads called axion strings may have made much of it in the early universe. Simulations agree roughly on the lengths of the strings, but not on the energies of the axions given off, so the predicted axion mass is uncertain. Can theory explain both?
 - **In the authors' words:** "we do not have a completely satisfactory analytic understanding of this behavior" ... "It would be interesting to obtain a more theoretical understanding of these distributions" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), QCD Axion DM from strings/domain walls.
 - **What would settle it:** An analytic model that reproduces the simulated lengths and energies and predicts how they carry on to the far later times simulations cannot reach.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2601.19463 studies the emission spectrum of global strings and 2612.31357 starts an effective string description. We found no analytic model that explains both string lengths and axion energies. Looked on 2026-12-26.
+- **Later papers opened:** [2601.19463](https://arxiv.org/abs/2601.19463), [2612.31357](https://arxiv.org/abs/2612.31357)
 
 <a id="q0348"></a>
 ### Q0348 · Could dark matter that releases energy on impact explain the LZ event?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The LZ detector reported an event that might be dark matter. If dark matter comes in two slightly different masses, the heavier could turn into the lighter and hand energy to an atom. Can a model that also gives neutrinos their masses leave enough of the heavier kind alive today to do this?
 - **In the authors' words:** "scattering could also account for the LZ observation which would require a different cosmological history with freeze-in being favoured" ... "We defer the detailed study of such extensions of this model to future work" [2612.27388](https://arxiv.org/abs/2612.27388) (2026), Conclusions.
 - **What would settle it:** A calculation of how much of the heavier kind is made and survives, combined with a fit to the LZ data and other detectors' limits.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.40034 has a model in which the heavier kind is nearly half of today's dark matter and fits LZ, but without neutrino masses. Radiative neutrino models such as 2609.15027 use the opposite, energy-absorbing case. Recent preprints. Looked on 2026-12-26.
+- **Later papers opened:** [2612.40034](https://arxiv.org/abs/2612.40034), [2609.35650](https://arxiv.org/abs/2609.35650), [2609.15027](https://arxiv.org/abs/2609.15027)
 
 <a id="q0365"></a>
 ### Q0365 · Can one early-universe story give heavy Higgsinos and the excess of matter?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Heavy Higgsinos, supersymmetric partners of the Higgs, are a dark matter candidate linked to an event in the LZ detector and to unified forces. Getting the right amount seems to need a cool restart after inflation, which makes it harder to explain why matter outnumbers antimatter. Can one worked-out history do both?
 - **In the authors' words:** "realizing both the heavy-Higgsino dark-matter abundance and successful baryogenesis is left for future work" [2610.01613](https://arxiv.org/abs/2610.01613) (2026), Cosmology.
 - **What would settle it:** A full model of the restart after inflation whose equations give both the observed dark matter and the observed excess of matter.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.28640 works out one such history, with inflaton decay to right-handed neutrinos giving both quantities. It needs TeV neutrinos with a tiny mass splitting and leaves out their coherent mixing. A December 2026 preprint, not independently checked. Looked on 2026-12-26.
+- **Later papers opened:** [2612.28640](https://arxiv.org/abs/2612.28640), [2610.29335](https://arxiv.org/abs/2610.29335)
 
 <a id="q0553"></a>
 ### Q0553 · Could dark matter be a tight ball of six ordinary quarks?

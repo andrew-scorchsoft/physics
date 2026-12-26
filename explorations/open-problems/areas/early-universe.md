@@ -39,52 +39,57 @@
 <a id="q0216"></a>
 ### Q0216 · Could string theory let a universe grow as a bubble out of nothing?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?
 - **In the authors' words:** "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes" ... "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
 - **What would settle it:** An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2411.05912 finds a positive finite brane tension in a bottom-up model. We found no explicit string brane arrangement with charges cancelled and a calculated lifetime. Looked on 2026-12-26.
+- **Later papers opened:** [2411.05912](https://arxiv.org/abs/2411.05912)
 
 <a id="q0217"></a>
 ### Q0217 · Which rule gives the correct odds for a universe appearing from nothing?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
 - **In the authors' words:** "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach" ... "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
 - **What would settle it:** A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Real-time calculations for simple cosmologies still disagree and find growing ripples (1805.01609, 2404.18609). 2612.16351 finds one saddle that counts as either type depending on the test used. None treats the bubble of something. Looked on 2026-12-26.
+- **Later papers opened:** [1805.01609](https://arxiv.org/abs/1805.01609), [2404.18609](https://arxiv.org/abs/2404.18609), [2612.16351](https://arxiv.org/abs/2612.16351), [2607.08815](https://arxiv.org/abs/2607.08815)
 
 <a id="q0318"></a>
 ### Q0318 · Can several axions together drive inflation without breaking quantum gravity's rules?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Inflation, the early burst of cosmic expansion, could have been driven by a field rolling a very long way. One axion probably cannot roll that far, but several together might. Is that allowed by quantum gravity?
 - **In the authors' words:** "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation" ... "Determining whether or not such models are compatible with quantum gravity, either through an explicit example in string theory or a strict no-go theorem, remains a significant open question" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
 - **What would settle it:** An explicit, well-controlled string model with such a long roll, or a proof that no consistent theory of gravity allows one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2106.09853 claims an explicit string model of aligned axions meets all constraints, but control is limited. 1603.01259 finds small field ranges across many string geometries. The question is disputed, not settled. Looked on 2026-12-26.
+- **Later papers opened:** [2106.09853](https://arxiv.org/abs/2106.09853), [1603.01259](https://arxiv.org/abs/1603.01259), [2608.14780](https://arxiv.org/abs/2608.14780)
 
 <a id="q0346"></a>
 ### Q0346 · Could the Higgs field have doomed the universe just after inflation?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The Higgs field may sit in a state that is not the deepest possible. In some histories the universe passes through a stage after inflation when fast-moving energy makes the Higgs unstable and violently shaken. Simulations so far ignore quantum tunnelling: does it, or the heat that follows, rule out more of these histories?
 - **In the authors' words:** "it would be interesting to extend our understanding of vacuum stability during kination beyond the classical framework" [2402.06000](https://arxiv.org/abs/2402.06000) (2024), Conclusions.
 - **What would settle it:** A calculation of the tunnelling rate and heating during this stage, turned into limits on the energy of inflation and the top quark mass.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched Higgs stability during kination. 2604.01084 and its companion study a dark scalar coupled to the Higgs instead. We found no tunnelling or heating calculation for the plain Standard Model case. Looked on 2026-12-26.
+- **Later papers opened:** [2604.01084](https://arxiv.org/abs/2604.01084)
 
 <a id="q0349"></a>
 ### Q0349 · How many black holes would a bump during inflation really make?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A small bump in the energy landscape of inflation can cause dense spots that collapse into black holes soon after the Big Bang. The number made depends hugely on how rare extreme spots are, and most estimates assume a simple bell curve. How does the count change with the true curve when the field also has unusual motion energy?
 - **In the authors' words:** "we have not taken the effect of non-Gaussianity (brought by the bump in the potential and non-canonical kinetic term) into account on the PBHs abundance" [2309.01239](https://arxiv.org/abs/2309.01239) (2023), PBHs mass spectrum.
 - **What would settle it:** A calculation of the full distribution of dense spots in these models, for example with stochastic or simulation methods, and the black hole count from it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2506.11795 gets the full distribution from lattice simulations for ordinary kinetic energy, and 2211.14900 treats unusual kinetic terms without it. We found no paper doing both. Looked on 2026-12-26.
+- **Later papers opened:** [2506.11795](https://arxiv.org/abs/2506.11795), [2211.14900](https://arxiv.org/abs/2211.14900), [2609.29743](https://arxiv.org/abs/2609.29743)
 
 <a id="q0360"></a>
 ### Q0360 · Could the early universe's patterns reveal a whole ladder of unification particles?
@@ -111,12 +116,13 @@
 <a id="q0362"></a>
 ### Q0362 · Can cosmic ripples reveal the exact spin of a superheavy particle?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Heavy particles made during inflation could leave a pattern in the way cosmic ripples line up in triangles. The pattern can show that the particle's spin is odd, but its shape seems to blur whether the spin is one or higher. Is there any measurable quantity that fixes the spin?
 - **In the authors' words:** "it would be interesting to explore the possibility of determining the spin of a particle observed in cosmological collider physics" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
 - **What would settle it:** A calculation of the patterns for several spins showing a feature unique to each, or a proof that different spins can give the same pattern.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.10693 gives a general theory of spin-one particles and their three-point and higher signals. 2509.08888 shows two common descriptions of spinning particles agree for observables. Neither gives a feature that separates spin one from higher spins. Looked on 2026-12-26.
+- **Later papers opened:** [2610.10693](https://arxiv.org/abs/2610.10693), [2509.08888](https://arxiv.org/abs/2509.08888)
 
 <a id="q0467"></a>
 ### Q0467 · How strong would gravitational waves from an early hidden strong force be?

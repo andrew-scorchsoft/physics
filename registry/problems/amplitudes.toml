@@ -46,10 +46,11 @@ year = 2026
 cites = 14
 settled_by = "The matching equations found for the next simplest collisions, or a proof that none exist."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2409.05936 already covers graviton amplitudes and small-coupling corrections, but only for the same simplest handedness. 2310.16687 gives loop corrections to celestial products of gluons. We found no matching differential equations for the next simplest collisions."
+looked = "2026-12-26"
 context = "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors"
+latest = ["2409.05936", "2310.16687", "2604.09771"]
 
 [[problem]]
 id = "Q0122"
@@ -78,10 +79,11 @@ year = 2024
 cites = 78
 settled_by = "A proof that the growth is strictly slower than s^2 for such theories, or a consistent example that reaches s^2."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2202.08280 finds full gravitational amplitudes obey dispersion relations with two subtractions, and 2102.03122 links s^2 growth to the chaos bound. Neither proves growth strictly slower than s^2 at lowest order in weak gravity."
+looked = "2026-12-26"
 context = "was argued to be controlled by the 'local growth' of the quantum amplitude"
+latest = ["2202.08280", "2102.03122", "2405.10100"]
 
 [[problem]]
 id = "Q0145"

@@ -107,23 +107,26 @@
 <a id="q0086"></a>
 ### Q0086 · Which quantum theories have a gravity twin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Holography says some theories of forces are exactly the same as string theory in a space with one more dimension. Does every such theory have a string twin when it has many colours, or only special ones? What decides it?
 - **In the authors' words:** "The holographic duality can be understood as a precise string reformulation of the large-" ... "have exact holographic duals is an interesting open problem" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Introduction.
 - **What would settle it:** A general construction of the string theory from the force theory, or a proof that some theory has no twin.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** This is a broad, long-standing question. Searches for a general construction or a proof that some theory has no string twin found nothing. Known cases, such as two-dimensional Yang-Mills (2506.21663), are special. Looked on 2026-12-26.
 - **Also named in:** [2306.16687](https://arxiv.org/abs/2306.16687)
+- **Later papers opened:** [2506.21663](https://arxiv.org/abs/2506.21663)
+- **Note from the check:** Very broad: settling it needs a general theorem..
 
 <a id="q0087"></a>
 ### Q0087 · Why do brane calculations disagree with exact results for large charges?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Wilson loops track a charge carried round a closed path. For very large charges they are described by a brane in curved space. The main term agrees with an exact formula, but the first quantum corrections reported so far do not. Which side is missing something?
 - **In the authors' words:** "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry" ... "It would be very interesting to resolve this apparent contradiction" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Higher representations and D-branes.
 - **What would settle it:** A complete calculation, including the brane's effect on the space around it, that matches the exact correction.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.20493 redoes the exact side and confirms the mismatch for both kinds of brane, pointing to the gravity side. The missing piece may be the brane's effect on space, which has not been calculated. Looked on 2026-12-26.
+- **Later papers opened:** [2610.20493](https://arxiv.org/abs/2610.20493), [1404.4952](https://arxiv.org/abs/1404.4952), [1708.05778](https://arxiv.org/abs/1708.05778)
 
 <a id="q0088"></a>
 ### Q0088 · Can the exact solution for particle energies also give their interactions?
@@ -197,12 +200,13 @@
 <a id="q0103"></a>
 ### Q0103 · What makes a quantum state describe a smooth spacetime?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Only some states of a holographic theory look like a smooth curved space. Several tests are known that every such state must pass, including special entropy inequalities and few low-energy states. Which set of tests is enough to guarantee a smooth space?
 - **In the authors' words:** "the full set of criteria which are necessary and sufficient for one to trust the geometric description" ... "but it remains to be seen whether this list is sufficient" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Local quenches.
 - **What would settle it:** A list of conditions with a proof that any state passing them has a spacetime obeying Einstein's equations.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched conditions for smooth spacetime duals and geometric states. We found necessary tests but no list proved sufficient. 2512.24490 concerns which entropy patterns simple graphs can realise. Looked on 2026-12-26.
+- **Later papers opened:** [2512.24490](https://arxiv.org/abs/2512.24490)
 
 <a id="q0107"></a>
 ### Q0107 · Which strengths of force make a quantum theory turn into gravity?
@@ -366,22 +370,24 @@
 <a id="q0135"></a>
 ### Q0135 · How do you count what a holographic theory contains while its universe changes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In steady situations, entanglement entropy can count how many independent ingredients a theory has at each scale, and the count falls towards low energy. When the spacetime is changing, no such count has been established. Is there one that behaves properly?
 - **In the authors' words:** "Measuring degrees of freedom in time-dependent backgrounds is an especially important open problem" [0705.0016](https://arxiv.org/abs/0705.0016) (2007), Introduction.
 - **What would settle it:** A quantity defined for changing spacetimes that is proved to fall steadily with scale and to give the known count at rest.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1805.08891 explains area laws in changing spacetimes by discarding low-energy data, with a full account in two boundary dimensions. We found no general proved count that falls with scale and matches the known one at rest. Looked on 2026-12-26.
+- **Later papers opened:** [1805.08891](https://arxiv.org/abs/1805.08891), [2008.01755](https://arxiv.org/abs/2008.01755)
 
 <a id="q0136"></a>
 ### Q0136 · Which modified theories of gravity can have a sensible quantum twin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Changing Einstein's equations often adds 'ghost' particles, which would give negative probabilities in the twin quantum theory. Some modified theories escape because a change of variables hides the problem. What is the exact condition that separates the healthy theories?
 - **In the authors' words:** "explore the most general requirements for a bulk theory to admit a unitary dual CFT" [1508.00766](https://arxiv.org/abs/1508.00766) (2015), Construction of the most general gravitational model.
 - **What would settle it:** A test on the gravity equations proved to be both necessary and sufficient for positive probabilities in the twin theory.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2404.10128 builds a family of three-dimensional theories where the ghosts drop out. We found no condition proved both necessary and sufficient for general modified gravity. Looked on 2026-12-26.
+- **Later papers opened:** [2404.10128](https://arxiv.org/abs/2404.10128)
 
 <a id="q0149"></a>
 ### Q0149 · Can a quantum theory have a few light operators and a huge gap above?
@@ -441,23 +447,25 @@
 <a id="q0171"></a>
 ### Q0171 · Does a hot gauge theory's pressure change smoothly from weak to strong coupling?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In the theory called N=4 super Yang-Mills, the heat content at very strong coupling is three quarters of its value at zero coupling. Both ends are known, with small corrections. Is there one smooth function of the coupling joining them, and what is it?
 - **In the authors' words:** "that the free energy density takes the form of" ... "actually exists is an important open problem" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (3+1)-d SYM and precision test of AdS_5/CFT_4 correspondence.
 - **What would settle it:** A controlled calculation at intermediate coupling, on a lattice or by exact methods, matching both known ends or finding a jump.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.05919 takes the weak-coupling series to its last calculable order, and 2105.02101 joins both ends with a smooth fitted function. That is interpolation. We found no controlled result at intermediate coupling. Looked on 2026-12-26.
 - **Also named in:** [hep-th/9905111](https://arxiv.org/abs/hep-th/9905111), [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200)
+- **Later papers opened:** [2604.05919](https://arxiv.org/abs/2604.05919), [2105.02101](https://arxiv.org/abs/2105.02101)
 
 <a id="q0173"></a>
 ### Q0173 · Can the shape of a black hole be read straight from its matrix description?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** One of the simplest examples of holography describes a black hole by a set of large matrices changing in time. By tracking a single light particle, represented by one matrix entry, can you rebuild the space around the black hole from the matrices alone?
 - **In the authors' words:** "it should be possible to read off the black hole geometry from matrices" ... "It can answer a long-standing problem -- the bulk geometry from gauge theory" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (0+1)-d SYM and IIA superstring/M-theory.
 - **What would settle it:** A simulation in which the force on the probe gives the expected black hole geometry within stated errors.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1709.01932 tests the method in a lattice simulation and shows it works at high temperature, where string corrections are large. The clean black hole regime is not shown. We found no later simulation reaching it. Looked on 2026-12-26.
+- **Later papers opened:** [1709.01932](https://arxiv.org/abs/1709.01932)
 
 <a id="q0202"></a>
 ### Q0202 · Which membranes explain the exact formulas for complicated Wilson loops?

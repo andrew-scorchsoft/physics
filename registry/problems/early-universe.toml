@@ -60,10 +60,11 @@ year = 2023
 cites = 30
 settled_by = "An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2411.05912 finds a positive finite brane tension in a bottom-up model. We found no explicit string brane arrangement with charges cancelled and a calculated lifetime."
+looked = "2026-12-26"
 context = "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes"
+latest = ["2411.05912"]
 
 [[problem]]
 id = "Q0217"
@@ -76,10 +77,11 @@ year = 2023
 cites = 30
 settled_by = "A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Real-time calculations for simple cosmologies still disagree and find growing ripples (1805.01609, 2404.18609). 2612.16351 finds one saddle that counts as either type depending on the test used. None treats the bubble of something."
+looked = "2026-12-26"
 context = "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach"
+latest = ["1805.01609", "2404.18609", "2612.16351", "2607.08815"]
 
 [[problem]]
 id = "Q0318"
@@ -92,10 +94,11 @@ year = 2022
 cites = 21
 settled_by = "An explicit, well-controlled string model with such a long roll, or a proof that no consistent theory of gravity allows one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2106.09853 claims an explicit string model of aligned axions meets all constraints, but control is limited. 1603.01259 finds small field ranges across many string geometries. The question is disputed, not settled."
+looked = "2026-12-26"
 context = "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation"
+latest = ["2106.09853", "1603.01259", "2608.14780"]
 
 [[problem]]
 id = "Q0346"
@@ -108,9 +111,10 @@ year = 2024
 cites = 26
 settled_by = "A calculation of the tunnelling rate and heating during this stage, turned into limits on the energy of inflation and the top quark mass."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Higgs stability during kination. 2604.01084 and its companion study a dark scalar coupled to the Higgs instead. We found no tunnelling or heating calculation for the plain Standard Model case."
+looked = "2026-12-26"
+latest = ["2604.01084"]
 
 [[problem]]
 id = "Q0349"
@@ -123,9 +127,10 @@ year = 2023
 cites = 42
 settled_by = "A calculation of the full distribution of dense spots in these models, for example with stochastic or simulation methods, and the black hole count from it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2506.11795 gets the full distribution from lattice simulations for ordinary kinetic energy, and 2211.14900 treats unusual kinetic terms without it. We found no paper doing both."
+looked = "2026-12-26"
+latest = ["2506.11795", "2211.14900", "2609.29743"]
 
 [[problem]]
 id = "Q0360"
@@ -171,9 +176,10 @@ year = 2024
 cites = 28
 settled_by = "A calculation of the patterns for several spins showing a feature unique to each, or a proof that different spins can give the same pattern."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.10693 gives a general theory of spin-one particles and their three-point and higher signals. 2509.08888 shows two common descriptions of spinning particles agree for observables. Neither gives a feature that separates spin one from higher spins."
+looked = "2026-12-26"
+latest = ["2610.10693", "2509.08888"]
 
 [[problem]]
 id = "Q0467"

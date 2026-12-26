@@ -12,9 +12,10 @@ year = 2021
 cites = 644
 settled_by = "Proofs of well-posed equations at strong coupling for given theories, or proofs that they break down."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2407.08775 shows a wide class of higher-derivative vacuum gravity theories can be made well-posed with regularising terms, and 2306.04725 evolves a binary in quadratic gravity. A full list at strong coupling is still missing."
+looked = "2026-12-26"
+latest = ["2407.08775", "2306.04725", "2611.24420"]
 
 [[problem]]
 id = "Q0366"
@@ -27,9 +28,10 @@ year = 2023
 cites = 52
 settled_by = "A joint fit of pulsar and ground-based detector data using an agreed calculation of the waves from snapping strings."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.28097 updates the wave calculation and finds the favoured tension marginally excluded by ground detectors, leaving the pulsar fit for later. 2601.04320 argues strings break much earlier than assumed. The agreed joint fit is still missing."
+looked = "2026-12-26"
+latest = ["2604.28097", "2601.04320", "2306.16219"]
 
 [[problem]]
 id = "Q0378"
