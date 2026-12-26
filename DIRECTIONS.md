@@ -8,6 +8,7 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
+| 27 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Active | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 24 | [D04 · The least squeezable star](#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
@@ -39,6 +40,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [D03](#d03) | 5 | 3 | 4 | 5 | 2 | 4 | **28** |
 | [D01](#d01) | 4 | 3 | 5 | 4 | 3 | 4 | **27** |
+| [D12](#d12) | 3 | 4 | 5 | 3 | 4 | 5 | **27** |
 | [D04](#d04) | 4 | 2 | 4 | 4 | 3 | 3 | **24** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
@@ -75,6 +77,19 @@ If sound inside a star never passes a given speed, how compact can the star be a
 - **What would kill it:** A stable star above the limit, or an earlier proof for slower sound.
 - **Grows from:** [G07](PAPERS.md#g07), [R23](RESULTS.md#r23), [C02](CLAIMS.md#c02)
 - **Working notes:** [explorations/star-compactness](explorations/star-compactness)
+
+<a id="d12"></a>
+### D12 · Prove the exact limit for every sound speed cap at once
+
+**27 out of 35 · Active**
+
+For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity?
+
+- **Why it matters:** Urbano and Veermäe conjectured it in 2018. G08 proved the exact limit only at one third, with a separate computer proof for each cap. One argument for every cap would finish the question.
+- **First step:** Referee the reduction in explorations/all-caps, which turns the conjecture into a sign condition on one family of stars. Then check that condition with interval arithmetic.
+- **What would kill it:** A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof.
+- **Grows from:** [G08](PAPERS.md#g08), [D11](DIRECTIONS.md#d11)
+- **Working notes:** [explorations/all-caps](explorations/all-caps)
 
 <a id="d04"></a>
 ### D04 · The least squeezable star

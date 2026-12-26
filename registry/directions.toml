@@ -179,3 +179,20 @@ why = "Clouds like this form stars. It's the weak-gravity version of G08, so it 
 first = "Repeat the G08 argument with Newton's gravity. Search first for an earlier proof."
 kill = "A stable cloud above 2.4345, or an earlier proof."
 from = ["G08", "R28"]
+
+[[direction]]
+id = "D12"
+title = "Prove the exact limit for every sound speed cap at once"
+status = "active"
+importance = 3
+tractable = 4
+checkable = 5
+data = 3
+novel = 4
+fit = 5
+question = "For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity?"
+why = "Urbano and Veermäe conjectured it in 2018. G08 proved the exact limit only at one third, with a separate computer proof for each cap. One argument for every cap would finish the question."
+first = "Referee the reduction in explorations/all-caps, which turns the conjecture into a sign condition on one family of stars. Then check that condition with interval arithmetic."
+kill = "A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof."
+from = ["G08", "D11"]
+notes = "explorations/all-caps"
