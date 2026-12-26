@@ -10,6 +10,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A theory can only be simulated if small changes in the starting point give small changes later, which is called well-posedness. Beyond weak corrections to general relativity, which modified theories have this property for violent events such as black hole mergers?
-- **In the authors' words:** "addressing the open problem of well-posedness and nonlinear evolution beyond \ac{GR}" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Classical modified gravity as an effective description of quantum gravity.
+- **In the authors' words:** "addressing the open problem of well-posedness and nonlinear evolution beyond GR" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Classical modified gravity as an effective description of quantum gravity.
 - **What would settle it:** Proofs of well-posed equations at strong coupling for given theories, or proofs that they break down.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

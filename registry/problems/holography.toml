@@ -14,7 +14,7 @@ settled_by = "A derivation of the quantum extremal surface rule in real time fro
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0065"
@@ -29,7 +29,7 @@ settled_by = "A precise dictionary giving an inside observer's measurements from
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0075"
@@ -44,7 +44,7 @@ settled_by = "A path integral derivation for time-dependent spacetimes that yiel
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0076"
@@ -59,7 +59,7 @@ settled_by = "Evaluating the index at large size near the edge of its convergenc
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0078"
@@ -74,8 +74,8 @@ settled_by = "A complete four-dimensional sum including ghosts that gives the kn
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "repeat our 4d KK supergravity analysis to account for the contribution of these ``KK ghosts'' to the coefficient of the"
+looked = "not yet"
+context = "repeat our 4d KK supergravity analysis to account for the contribution of these 'KK ghosts' to the coefficient of the"
 
 [[problem]]
 id = "Q0081"
@@ -90,7 +90,7 @@ settled_by = "A definition of the boundary theory from which at least a four-gra
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0082"
@@ -105,8 +105,8 @@ settled_by = "The extra symmetry generators found in the boundary theory, or a c
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "in order to make contact with the algebra at the boundary"
+looked = "not yet"
+context_after = "in order to make contact with the algebra at the boundary"
 
 [[problem]]
 id = "Q0083"
@@ -121,8 +121,8 @@ settled_by = "A formula for the count whose terms each match one spacetime, chec
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
+looked = "not yet"
+context_after = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
 
 [[problem]]
 id = "Q0085"
@@ -137,7 +137,7 @@ settled_by = "The tiny corrections extracted from the exact formula for unequal 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the flat-connection phase of the"
 
 [[problem]]
@@ -153,7 +153,7 @@ settled_by = "A general construction of the string theory from the force theory,
 also = ["2306.16687"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The holographic duality can be understood as a precise string reformulation of the large-"
 
 [[problem]]
@@ -169,7 +169,7 @@ settled_by = "A complete calculation, including the brane's effect on the space 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry"
 
 [[problem]]
@@ -185,7 +185,7 @@ settled_by = "A formula in terms of the spectral curve's functions that matches 
 also = ["2103.15800"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0089"
@@ -200,8 +200,8 @@ settled_by = "A closed formula using the functions at one coupling, tested again
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
+looked = "not yet"
+context_after = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
 
 [[problem]]
 id = "Q0093"
@@ -216,7 +216,7 @@ settled_by = "An explicit operator with the right symmetries whose correlation f
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0094"
@@ -231,7 +231,7 @@ settled_by = "A complete dictionary for the non-winding strings, or a proof that
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0095"
@@ -246,7 +246,7 @@ settled_by = "The same three- and four-point functions calculated on both sides,
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
 
 [[problem]]
@@ -262,7 +262,7 @@ settled_by = "A set of solutions in the copied theory whose size and strength ma
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "is reproduced by the boundary theory we have proposed, such effects should go like"
 
 [[problem]]
@@ -278,7 +278,7 @@ settled_by = "A list of conditions with a proof that any state passing them has 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
 
 [[problem]]
@@ -294,7 +294,7 @@ settled_by = "A region of couplings in a definite family of theories shown to ha
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
 
 [[problem]]
@@ -310,7 +310,7 @@ settled_by = "A definition of the number for networks with a proof that it decre
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function"
 
 [[problem]]
@@ -326,7 +326,7 @@ settled_by = "An explicit formula that extracts massless scattering from the fie
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0114"
@@ -341,7 +341,7 @@ settled_by = "One consistent algebra or set of product rules containing both kin
 also = ["2606.24285"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
 
 [[problem]]
@@ -357,7 +357,7 @@ settled_by = "Scattering amplitudes at finite b written out in both forms, with 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves"
 
 [[problem]]
@@ -373,7 +373,7 @@ settled_by = "A relation between graviton amplitudes that follows from the symme
 also = ["2605.16641"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
 
 [[problem]]
@@ -389,7 +389,7 @@ settled_by = "An explicit formula for a field at a point inside, using celestial
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0125"
@@ -404,7 +404,7 @@ settled_by = "One theory defined without gravity that gives both the horizon ent
 also = ["2511.16098"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0126"
@@ -419,7 +419,7 @@ settled_by = "A definite quantum system whose number of states and time evolutio
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0128"
@@ -434,7 +434,7 @@ settled_by = "A calculation with copies of de Sitter space showing which surface
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0129"
@@ -449,7 +449,7 @@ settled_by = "A two-dimensional theory with stated interactions that reproduces 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0130"
@@ -464,7 +464,7 @@ settled_by = "A proof that the built space respects a light cone for given corre
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0132"
@@ -479,7 +479,7 @@ settled_by = "A real-time formula that rebuilds an operator behind a horizon, te
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0134"
@@ -494,7 +494,7 @@ settled_by = "A construction giving an operator for each state in these families
 also = ["2312.13574"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0135"
@@ -509,7 +509,7 @@ settled_by = "A quantity defined for changing spacetimes that is proved to fall 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0136"
@@ -524,7 +524,7 @@ settled_by = "A test on the gravity equations proved to be both necessary and su
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0149"
@@ -539,7 +539,7 @@ settled_by = "An explicit family of such theories with a gap that grows without 
 also = ["2305.01722"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0155"
@@ -554,7 +554,7 @@ settled_by = "A string theory for a non-trivial example whose correlation functi
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0166"
@@ -569,7 +569,7 @@ settled_by = "A gravity or string calculation that reproduces the detailed fluct
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0168"
@@ -584,7 +584,7 @@ settled_by = "A derivation of the classical part for boundaries with two or more
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "this formula is very close to the partition function of the symmetric orbifold"
 
 [[problem]]
@@ -600,7 +600,7 @@ settled_by = "A gravity solution matching each extra singular point, or a proof 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "there is a singularity appearing from a large number of excited tensionless strings"
 
 [[problem]]
@@ -616,7 +616,7 @@ settled_by = "A controlled calculation at intermediate coupling, on a lattice or
 also = ["hep-th/9905111", "hep-th/9711200"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "that the free energy density takes the form of"
 
 [[problem]]
@@ -632,7 +632,7 @@ settled_by = "A simulation in which the force on the probe gives the expected bl
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "it should be possible to read off the black hole geometry from matrices"
 
 [[problem]]
@@ -648,7 +648,7 @@ settled_by = "An explicit set of membrane shapes whose quantum contribution equa
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Similar expressions for Wilson loops in other representations are available in the literature"
 
 [[problem]]
@@ -664,8 +664,8 @@ settled_by = "A calculation in which two averaging rules give different predicti
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "is the maximal ignorance prescription the single ``correct\" way of ensemble-averaging the boundary theory"
+looked = "not yet"
+context_after = "is the maximal ignorance prescription the single 'correct\" way of ensemble-averaging the boundary theory"
 
 [[problem]]
 id = "Q0228"
@@ -680,7 +680,7 @@ settled_by = "A derivation from the quantum theory alone, or numerical evidence 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0229"
@@ -695,7 +695,7 @@ settled_by = "A formula or simulation giving the formation time for generic diff
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "any high-energy state with an initially diffuse distribution of energy in the bulk suffices"
 
 [[problem]]
@@ -711,7 +711,7 @@ settled_by = "A calculation of the two-point signals at strong coupling, for exa
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free"
 
 [[problem]]
@@ -727,7 +727,7 @@ settled_by = "A proof that the black hole gives the minimum for a wide class of 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0237"
@@ -742,8 +742,8 @@ settled_by = "A proof that the brane expansion equals the full count for any siz
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "for such charges the number (counted with signs) of"
+looked = "not yet"
+context_after = "for such charges the number (counted with signs) of"
 
 [[problem]]
 id = "Q0238"
@@ -758,7 +758,7 @@ settled_by = "An explicit operator in the quantum theory that acts with values p
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "they provide two different interpretations of the very same contributions to the index at large charges of order"
 
 [[problem]]
@@ -774,7 +774,7 @@ settled_by = "The first few terms of the large-charge expansion at non-zero coup
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0240"
@@ -789,7 +789,7 @@ settled_by = "A general formula for the families that reproduces the directly co
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "to which the Bethe Ansatz formula does not apply as it stands"
 
 [[problem]]
@@ -805,7 +805,7 @@ settled_by = "A set of solutions whose contribution matches the energy and charg
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
 
 [[problem]]
@@ -821,7 +821,7 @@ settled_by = "A general proof linking the two, or an example of a false mark wit
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0272"
@@ -836,7 +836,7 @@ settled_by = "A precise signal with a proof that it appears exactly when curvatu
 also = ["hep-th/0506202", "2102.11891"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0273"
@@ -851,7 +851,7 @@ settled_by = "The full pattern of marks worked out for at least one charged and 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "which are eliminated by the integration over"
 
 [[problem]]
@@ -867,7 +867,7 @@ settled_by = "A quantity defined in the quantum theory that reproduces the volum
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0280"
@@ -882,4 +882,4 @@ settled_by = "A comparison of the rule's prediction with an exact gravity calcul
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"

@@ -14,7 +14,7 @@ settled_by = "A derived general formula that agrees with direct string calculati
 also = ["2310.20559"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0142"
@@ -29,4 +29,4 @@ settled_by = "One explicit string model with all fields fixed in which gauge or 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"

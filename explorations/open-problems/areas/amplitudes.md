@@ -10,9 +10,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Positivity bounds use causality and conservation of probability to limit the low-energy corrections to physics. Most derivations leave out the graviton, because its long reach makes the formulas diverge. What are the correct bounds on photon and graviton interactions in four dimensions when it is included?
-- **In the authors' words:** "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the" ... "the situation is not settled yet" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Positivity bounds.
+- **In the authors' words:** "the situation is not settled yet" ... "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the" [2405.08860](https://arxiv.org/abs/2405.08860) (2024), Positivity bounds.
 - **What would settle it:** A rigorous derivation of four-dimensional bounds that handles the graviton pole and the infrared logarithms.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0116"></a>
 ### Q0116 · Can twistor methods describe all of gravity, and not just its one-handed half?
@@ -22,7 +22,7 @@
 - **The question:** Twistors recast spacetime points as lines in another space, and make some gravity calculations very simple. So far they work best when nearly all the gravitons have the same handedness and quantum loops are left out. Can they give general graviton scattering with loops?
 - **In the authors' words:** "it is not yet known whether the same language gives a complete description of generic non-self-dual, loop-level gravitational scattering" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), Twistor methods.
 - **What would settle it:** A twistor formula for a mixed-handed graviton amplitude at one loop or beyond that agrees with the standard result.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0119"></a>
 ### Q0119 · Do neat celestial formulas survive beyond the simplest gluon collisions?
@@ -32,7 +32,7 @@
 - **The question:** For collisions in which all but two gluons share a handedness, scattering on the celestial sphere obeys tidy differential equations and matches Liouville theory. Does anything similar hold when more gluons have the other handedness, or when loops are included?
 - **In the authors' words:** "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors" ... "whether these structures are special to protected sectors or reveal a more general celestial CFT mechanism" [2606.24285](https://arxiv.org/abs/2606.24285) (2026), OPEs and analytic structure.
 - **What would settle it:** The matching equations found for the next simplest collisions, or a proof that none exist.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0122"></a>
 ### Q0122 · Do particle collisions on the celestial sphere behave like a normal local theory?
@@ -42,7 +42,7 @@
 - **The question:** In a normal two-dimensional theory, correlation functions become infinite only where two operators meet. On the celestial sphere, meeting points correspond to particles flying in the same direction. Do celestial amplitudes have other infinities, which would make the theory non-local?
 - **In the authors' words:** "it is unknown whether all the singularities of the celestial amplitudes are of this type" [2311.08736](https://arxiv.org/abs/2311.08736) (2023), Introduction.
 - **What would settle it:** A complete map of the infinities of a four- or five-particle celestial amplitude, including one loop.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0144"></a>
 ### Q0144 · How fast can graviton collisions grow with energy when gravity is weak?
@@ -50,9 +50,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** At lowest order, the strength of graviton scattering has been argued to grow no faster than s^2, where s is the square of the collision energy. Many results need it to grow strictly more slowly. Does that follow if the scale of new physics is far below the Planck scale?
-- **In the authors' words:** "was argued to be controlled by the ``local growth'' of the quantum amplitude" ... "It would be very interesting to see whether this conclusion can be slightly sharpened, if one assumes a hierarchy of scales" [2406.12959](https://arxiv.org/abs/2406.12959) (2024), Assumptions.
+- **In the authors' words:** "was argued to be controlled by the 'local growth' of the quantum amplitude" ... "It would be very interesting to see whether this conclusion can be slightly sharpened, if one assumes a hierarchy of scales" [2406.12959](https://arxiv.org/abs/2406.12959) (2024), Assumptions.
 - **What would settle it:** A proof that the growth is strictly slower than s^2 for such theories, or a consistent example that reaches s^2.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0145"></a>
 ### Q0145 · Is there an exact graviton scattering formula with just one family of particles?
@@ -62,7 +62,7 @@
 - **The question:** String theory contains infinitely many families of particles whose spin rises with mass. A computer search over consistent graviton scattering formulas found one edge case that seems to have a single straight family. Does an exact formula like that exist, and what is it?
 - **In the authors' words:** "there may exist an exact solution with a single trajectory that violates one of the assumptions" ... "it would be very interesting to find an explicit analytic form, as we have tried but not yet succeeded to do" [2406.12959](https://arxiv.org/abs/2406.12959) (2024), Results.
 - **What would settle it:** An explicit formula passing every consistency test in the search, or a proof that extra families must appear at higher mass.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0146"></a>
 ### Q0146 · Why do two consistency searches for quantum gravity find such different edge cases?
@@ -72,7 +72,7 @@
 - **The question:** Two methods map out which graviton scattering formulas are allowed. One assumes weakly coupled gravity and finds edge cases with a single family of particles. The other allows full quantum effects and finds many families. What causes the difference?
 - **In the authors' words:** "It would be valuable to develop a conceptual understanding of why the two bootstrap approaches give qualitatively different extremal solutions" [2406.12959](https://arxiv.org/abs/2406.12959) (2024), Results.
 - **What would settle it:** An explanation that predicts the particle content each method finds at its boundary, checked by moving between the two.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2212.00151](https://arxiv.org/abs/2212.00151)
 
 <a id="q0148"></a>
@@ -83,7 +83,7 @@
 - **The question:** The formula for four strings colliding can be deformed into 'bespoke' versions that pass the four-particle tests. When more particles collide, the results must split correctly into smaller collisions, and the simplest deformed versions fail. Do any others pass?
 - **In the authors' words:** "It remains an open question whether these bounds can be evaded in the broader class of bespoke amplitudes" [2312.07652](https://arxiv.org/abs/2312.07652) (2023), Abstract or front matter.
 - **What would settle it:** A deformed formula that splits correctly for five, six and more particles, or a proof that only the string's own formula does.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0151"></a>
 ### Q0151 · Can the consistency limits on quantum gravity be worked out in our four dimensions?
@@ -93,7 +93,7 @@
 - **The question:** Basic rules such as probabilities adding to one put firm limits on graviton scattering in five or more flat dimensions. In four dimensions the method breaks down, because gravity's long reach makes the usual scattering amplitude vanish. What should replace it, and what limits follow?
 - **In the authors' words:** "flat space, the most interesting case, is an important open question" [2612.37743](https://arxiv.org/abs/2612.37743) (2026), Introduction.
 - **What would settle it:** A finite, well-defined four-dimensional quantity obeying the same rules, with a numerical bound derived from it.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0194"></a>
 ### Q0194 · Which new gravity term exactly cancels a quantum flaw in N=4 supergravity?
@@ -103,7 +103,7 @@
 - **The question:** N=4 supergravity has a symmetry that one-loop quantum effects break. Evidence says a term with squared curvature, multiplied by a function of the scalar fields, removes the damage. A full family of such terms is now known. Which function is right, and does it cancel every flawed amplitude?
 - **In the authors' words:** "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function" ... "It would be interesting to identify this function and to compare the tree-level amplitudes generated by the corresponding invariant with the anomalous one-loop amplitudes" [2612.41288](https://arxiv.org/abs/2612.41288) (2026), Conclusions.
 - **What would settle it:** The function written down explicitly, with its scattering amplitudes shown to cancel the known one-loop ones.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0209"></a>
 ### Q0209 · Does black hole formation close the gap between consistency limits and string theory?
@@ -113,7 +113,7 @@
 - **The question:** Consistency rules give a lower limit on the first correction to supergravity that is close to string theory's own smallest value, but slightly below it. The method allows collisions with no energy lost to black holes. Does putting in black hole production move the limit up to the string value?
 - **In the authors' words:** "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation" ... "and making all this precise is an important open problem we are currently investigating together with Lance Dixon" [2212.00151](https://arxiv.org/abs/2212.00151) (2022), Inelasticity from Black Hole Production.
 - **What would settle it:** A bound calculated with a justified minimum amount of black hole production at high energy, compared with string theory's lowest value.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2612.37743](https://arxiv.org/abs/2612.37743)
 
 <a id="q0210"></a>
@@ -124,7 +124,7 @@
 - **The question:** Computer searches for allowed scattering formulas use trial expressions with a finite number of adjustable terms. All of them break the rule that probabilities cannot exceed one at high enough energy and spin. Is there a trial expression that never does, while keeping the other rules?
 - **In the authors' words:** "ansatz that can satisfy unitarity at all energies and for all spins, with a finite number of parameters" ... "This is a very interesting question that we do not know the answer" [2212.00151](https://arxiv.org/abs/2212.00151) (2022), Unitarity in the Regge Limit.
 - **What would settle it:** An explicit family with finitely many parameters proved to obey the rule at all energies and spins, or a proof that this is impossible.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0220"></a>
 ### Q0220 · Do six-particle consistency rules fix how photons and gravitons scatter in string theory?
@@ -134,4 +134,4 @@
 - **The question:** For forces with several interacting charges, symmetry rules seen at low energy nearly fix the scattering of four force particles in string-like theories. The argument fails for simple photon-like forces. Do the same rules applied to six particles fix that case?
 - **In the authors' words:** "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions" ... "Whether the six-point constraints uniquely determine the Abelian amplitudes remains open" [2612.39162](https://arxiv.org/abs/2612.39162) (2026), The full four-gauge color tensor.
 - **What would settle it:** A solution of the six-particle conditions for photon-like forces, showing one answer or a family of them.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

@@ -14,7 +14,7 @@ settled_by = "A proof that the map has a fixed point for a stated class of model
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0002"
@@ -29,7 +29,7 @@ settled_by = "A proof of non-linear stability for a class of steady spherical so
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0011"
@@ -44,8 +44,8 @@ settled_by = "A proof of the geometric modular flow conjecture with precise cond
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "determine further geometric constraints on the properties of the flow needed to produce a KMS state"
+looked = "not yet"
+context_after = "determine further geometric constraints on the properties of the flow needed to produce a KMS state"
 
 [[problem]]
 id = "Q0018"
@@ -60,7 +60,7 @@ settled_by = "An explicit construction of the tensor product of two de Sitter si
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0058"
@@ -75,7 +75,7 @@ settled_by = "A proof of the exponent in two or more space dimensions, or high-p
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0062"
@@ -90,7 +90,7 @@ settled_by = "A proof that the volume condition implies the time condition, or a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the strong volume control of (F2) may already constrain the longest-chain distances"
 
 [[problem]]
@@ -106,7 +106,7 @@ settled_by = "A computation of the full spectrum of the Lichnerowicz operator on
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0077"
@@ -114,15 +114,15 @@ title = "How do you add up infinitely many particles' effects on a black hole's 
 question = "Small corrections to black hole entropy contain a logarithm that any full theory must get right. In M-theory every one of an infinite set of particles contributes, and the plain sum is infinite. Is there a justified rule for giving it a finite value?"
 quote = "We do not know of a rigorous way to regularize the infinite sums on the right-hand side"
 paper = "2312.08909"
-where = "Q^1,1,1"
+where = "text"
 year = 2023
 cites = 64
 settled_by = "A summation rule derived from the eleven-dimensional theory that reproduces the logarithms already known from the dual quantum theory."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "what can be learned from the bootstrap constraints"
+looked = "not yet"
+context_after = "what can be learned from the bootstrap constraints"
 
 [[problem]]
 id = "Q0079"
@@ -137,7 +137,7 @@ settled_by = "A definition of the set of shapes, with a proof that the formula's
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0080"
@@ -152,7 +152,7 @@ settled_by = "An existence theorem with a testable condition on the shape, or nu
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "reveals how the new equivariant calculus can be used and, in particular, we will see that the details depend on which class of examples"
 
 [[problem]]
@@ -168,7 +168,7 @@ settled_by = "A derivation of the exact equations by quantising the classical st
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "SYM is a quantization of the classical curve for the string sigma model"
 
 [[problem]]
@@ -184,7 +184,7 @@ settled_by = "Equations for a deformed theory that reproduce its known weak-coup
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0092"
@@ -199,7 +199,7 @@ settled_by = "An explicit set of coordinates in which the states factorise, show
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0111"
@@ -214,7 +214,7 @@ settled_by = "A proof starting from incoming gravitational wave data for a broad
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0113"
@@ -229,7 +229,7 @@ settled_by = "A theorem stating where these functions are smooth, derived from t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0118"
@@ -244,7 +244,7 @@ settled_by = "Explicit maps between the algebras with all deformations included,
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0123"
@@ -259,7 +259,7 @@ settled_by = "A general decomposition formula with proved weights for a class of
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the aim is to decompose quasi-regular representations on homogeneous spaces as direct integrals of unitary irreps"
 
 [[problem]]
@@ -275,7 +275,7 @@ settled_by = "A proof for every N and k using the known combination rules, or a 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The proof proceeds by using the explicit form of the fusion rules in"
 
 [[problem]]
@@ -291,7 +291,7 @@ settled_by = "A proof that this point is the global minimum of the known symmetr
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "we have minimized numerically over the 42 moduli, and found a local minimum with"
 
 [[problem]]
@@ -307,7 +307,7 @@ settled_by = "A proof of an upper limit on the lowest eigenvalue in a given dime
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0179"
@@ -322,7 +322,7 @@ settled_by = "A complete set of generators and relations for the spin bordism ri
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0189"
@@ -337,7 +337,7 @@ settled_by = "A proof of finiteness with a bound on the Hodge numbers, or an inf
 also = ["hep-th/0509212"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0198"
@@ -352,7 +352,7 @@ settled_by = "A proof of finiteness for isolated points in families of high enou
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The latter states that, under similar conditions, the number of points in"
 
 [[problem]]
@@ -368,7 +368,7 @@ settled_by = "A proof with explicit constants, or a family of shapes where bound
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "for the locus of Hodge classes with self-intersection bounded by"
 
 [[problem]]
@@ -384,7 +384,7 @@ settled_by = "An explicit action whose equations are equivalent to the full cond
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0225"
@@ -399,7 +399,7 @@ settled_by = "A construction of a natural pair of nested algebras whose standard
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0231"
@@ -414,8 +414,8 @@ settled_by = "A proof with explicit error bounds that covers the lower energy ra
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "the average is over all operators (primaries and descendants)"
+looked = "not yet"
+context_after = "the average is over all operators (primaries and descendants)"
 
 [[problem]]
 id = "Q0242"
@@ -430,7 +430,7 @@ settled_by = "A proof of uniqueness for every rank, or a second solution found a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "so that uniqueness holds among those that could"
 
 [[problem]]
@@ -446,7 +446,7 @@ settled_by = "A proof that the inverse of the matrix stays below a fixed bound a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 
 [[problem]]
@@ -462,7 +462,7 @@ settled_by = "A proof that the terms growing like N log N cancel for general gau
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "in general for the part that comes from the matter"
 
 [[problem]]
@@ -478,7 +478,7 @@ settled_by = "A classification theorem for the unitary representations of this g
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The most immediate one is to go beyond spherical symmetry"
 
 [[problem]]
@@ -494,5 +494,5 @@ settled_by = "A proof that electromagnetic and electron fields meet the averaged
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "Quantum energy inequalities for Dirac and spin-one fields have been derived"
+looked = "not yet"
+context_after = "Quantum energy inequalities for Dirac and spin-one fields have been derived"

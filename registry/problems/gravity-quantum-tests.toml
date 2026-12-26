@@ -5,7 +5,7 @@ name = "Is gravity quantum?"
 id = "Q0015"
 title = "At what energy, if any, would Einstein's relativity start to fail?"
 question = "Some approaches to quantum gravity suggest that high-energy light travels at a slightly different speed. Would such an effect set in only at the Planck scale, the natural energy of quantum gravity, or at a lower energy that is easier to reach?"
-quote = "Whether this happens effectively at an intermediate length/energy scale or at the fundamental \\ac{QG} scale is unclear and depends on the theoretical approach under consideration"
+quote = "Whether this happens effectively at an intermediate length/energy scale or at the fundamental QG scale is unclear and depends on the theoretical approach under consideration"
 paper = "2312.00409"
 where = "Theoretical challenges"
 year = 2023
@@ -14,7 +14,7 @@ settled_by = "A derivation of the scale from a definite quantum gravity theory, 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry"
 
 [[problem]]
@@ -23,14 +23,14 @@ title = "Would spacetime having fewer dimensions at tiny scales leave a visible 
 question = "Several approaches to quantum gravity find that spacetime behaves as if it had about two dimensions, not four, at the smallest scales. Does this lead to any effect we could observe, for example in the early universe?"
 quote = "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known"
 paper = "2604.05641"
-where = "90.2cm"
+where = "text"
 year = 2026
 cites = 5
 settled_by = "A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data."
 also = ["2111.05659"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0277"
@@ -45,7 +45,7 @@ settled_by = "A formula, exact or with a proven error bound, that matches full n
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0278"
@@ -60,7 +60,7 @@ settled_by = "A design whose calculated signal survives position errors that pre
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield"
 
 [[problem]]
@@ -76,7 +76,7 @@ settled_by = "A search of nuclear data tables against all the requirements, with
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Table compares this requirement for candidate nuclear clock systems"
 
 [[problem]]
@@ -92,7 +92,7 @@ settled_by = "A classification theorem that lists every allowed rule linking qua
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
 
 [[problem]]
@@ -108,7 +108,7 @@ settled_by = "An explicit relativistic collapse law shown to conserve energy in 
 also = ["2307.10136"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations"
 
 [[problem]]
@@ -124,8 +124,8 @@ settled_by = "A theorem that limits all detectors, or a full design with a signa
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable"
+looked = "not yet"
+context_after = "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable"
 
 [[problem]]
 id = "Q0291"
@@ -140,7 +140,7 @@ settled_by = "A calculation of the conversion rate and loss of quantum informati
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
 
 [[problem]]
@@ -156,7 +156,7 @@ settled_by = "An exact or higher-order calculation of the particle's state over 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the squeezing angle of the gravitational wave affects the decoherence rate"
 
 [[problem]]
@@ -172,7 +172,7 @@ settled_by = "A calculation of the rate for two different systems that shows eit
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0294"
@@ -187,7 +187,7 @@ settled_by = "A derivation of the strength and timing of the jitters from a defi
 also = ["1706.05677"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0295"
@@ -202,7 +202,7 @@ settled_by = "Solutions of the paper's equation at low and middling temperatures
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "in the high temperature Markovian case"
 
 [[problem]]
@@ -218,7 +218,7 @@ settled_by = "A solvable model with both kinds of surroundings that gives the co
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0297"
@@ -233,7 +233,7 @@ settled_by = "The rate worked out for a composite object near a black hole and i
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0298"
@@ -248,8 +248,8 @@ settled_by = "A calculated rate for neutrinos of known energy and distance, comp
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
+looked = "not yet"
+context_after = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
 
 [[problem]]
 id = "Q0299"
@@ -264,8 +264,8 @@ settled_by = "A calculation for a real start and stop time, with no sharp cut, t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "Its applicability requires the phase coarse graining to remain valid near"
+looked = "not yet"
+context_after = "Its applicability requires the phase coarse graining to remain valid near"
 
 [[problem]]
 id = "Q0305"
@@ -280,7 +280,7 @@ settled_by = "A many-particle calculation that gives the critical mass and settl
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "providing a natural route toward classical localization in many-body contexts"
 
 [[problem]]
@@ -296,7 +296,7 @@ settled_by = "A description of the bath that states how it changes with speed, a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Lorentz invariance has been broken by gauge-fixing prior to quantization"
 
 [[problem]]
@@ -312,5 +312,5 @@ settled_by = "A derived equation for such particles that gives the right answer 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "their gravitational interactions do not involve derivatives of the metric"

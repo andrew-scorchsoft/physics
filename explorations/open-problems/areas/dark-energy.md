@@ -12,7 +12,7 @@
 - **The question:** Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?
 - **In the authors' words:** "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other" ... "Therefore it would be very interesting to see if Everpresent $\Lambda$ can alleviate both at the same time" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), The S_8 (or _8) Tension.
 - **What would settle it:** A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0035"></a>
 ### Q0035 · Can randomly fluctuating dark energy vary from place to place consistently?
@@ -22,7 +22,7 @@
 - **The question:** Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?
 - **In the authors' words:** "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), The 1987 prediction for.
 - **What would settle it:** A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0181"></a>
 ### Q0181 · Does everything fall at the same rate in the dark bubble universe?
@@ -32,4 +32,4 @@
 - **The question:** In the dark bubble model our universe is the skin of an expanding bubble in five dimensions, which gives a positive dark energy. Its gravity depends on a chosen condition at the edge of the larger space. Does string theory force that choice, and does it make gravity act equally on all kinds of matter?
 - **In the authors' words:** "it remains to be understood whether this particular choice of mixed boundary conditions follows from the underlying ten-dimensional theory and whether it ensures a universal gravitational coupling to all matter sectors" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Localising gravity.
 - **What would settle it:** A ten-dimensional derivation of the edge condition, with the strength of gravity compared for matter, radiation and gauge fields.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

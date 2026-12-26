@@ -14,8 +14,8 @@ settled_by = "A rigorous derivation of four-dimensional bounds that handles the 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the"
+looked = "not yet"
+context_after = "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the"
 
 [[problem]]
 id = "Q0116"
@@ -30,7 +30,7 @@ settled_by = "A twistor formula for a mixed-handed graviton amplitude at one loo
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0119"
@@ -45,7 +45,7 @@ settled_by = "The matching equations found for the next simplest collisions, or 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors"
 
 [[problem]]
@@ -61,7 +61,7 @@ settled_by = "A complete map of the infinities of a four- or five-particle celes
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0144"
@@ -76,8 +76,8 @@ settled_by = "A proof that the growth is strictly slower than s^2 for such theor
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "was argued to be controlled by the ``local growth'' of the quantum amplitude"
+looked = "not yet"
+context = "was argued to be controlled by the 'local growth' of the quantum amplitude"
 
 [[problem]]
 id = "Q0145"
@@ -92,7 +92,7 @@ settled_by = "An explicit formula passing every consistency test in the search, 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "there may exist an exact solution with a single trajectory that violates one of the assumptions"
 
 [[problem]]
@@ -108,7 +108,7 @@ settled_by = "An explanation that predicts the particle content each method find
 also = ["2212.00151"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0148"
@@ -123,7 +123,7 @@ settled_by = "A deformed formula that splits correctly for five, six and more pa
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0151"
@@ -138,7 +138,7 @@ settled_by = "A finite, well-defined four-dimensional quantity obeying the same 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0194"
@@ -153,7 +153,7 @@ settled_by = "The function written down explicitly, with its scattering amplitud
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function"
 
 [[problem]]
@@ -169,7 +169,7 @@ settled_by = "A bound calculated with a justified minimum amount of black hole p
 also = ["2612.37743"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation"
 
 [[problem]]
@@ -185,7 +185,7 @@ settled_by = "An explicit family with finitely many parameters proved to obey th
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "ansatz that can satisfy unitarity at all energies and for all spins, with a finite number of parameters"
 
 [[problem]]
@@ -201,5 +201,5 @@ settled_by = "A solution of the six-particle conditions for photon-like forces, 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"

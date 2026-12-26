@@ -14,7 +14,7 @@ settled_by = "Computing the spectrum of ripples in this state for a realistic ex
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0053"
@@ -29,7 +29,7 @@ settled_by = "A classification of the allowed quantisations showing whether all 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0054"
@@ -44,7 +44,7 @@ settled_by = "Deriving the cosmological equations from states of the full theory
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0216"
@@ -59,7 +59,7 @@ settled_by = "An explicit brane arrangement with all charges cancelled, positive
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes"
 
 [[problem]]
@@ -75,5 +75,5 @@ settled_by = "A real-time calculation of the creation rate that fixes the sign a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach"

@@ -10,6 +10,7 @@ AREAS = {"quantum-gravity": "Quantum gravity", "strings": "String theory and sup
          "standard-model": "Gaps in the Standard Model", "amplitudes": "Particle scattering and its rules", "field-theory": "Quantum field theory", "dark-matter": "Dark matter", "dark-energy": "Dark energy and modified gravity", "early-universe": "The early universe",
          "gravitational-waves": "Gravitational waves and dense stars", "quantum-foundations": "Foundations of quantum theory", "quantum-information": "Quantum information and physics", "mathematical-physics": "Mathematical physics", "nuclear-particle-anomalies": "Particle and nuclear puzzles"}
 norm = lambda s: re.sub(r"\W+", " ", re.sub(r"\\[a-zA-Z]+", " ", s)).lower().split()
+tidy = lambda s: re.sub(r"\\(?:ac|acp|acs|gls|glspl|mbox|textrm|textsc|underline)\{([^{}]*)\}", r"\1", s).replace("\\&", "&").replace("``", "'").replace("''", "'").strip()   # drops typesetting codes, never words
 q = lambda s: json.dumps(s, ensure_ascii=False)
 
 papers = {(p := json.loads(l))["arxiv"]: p for l in open(sys.argv[1])}
@@ -32,7 +33,7 @@ for f in sorted(Path(sys.argv[2]).glob("*.jsonl")):
         if (a, d["title"]) in seen: continue
         seen.add((a, d["title"])); i = old.get((a, d["title"]))
         if not i: n += 1; i = f"Q{n:04d}"
-        rows.append(dict(id=i, title=d["title"], question=d["question"], quote=d["quote"], paper=a, where=h["where"][:80] or "text", year=int(p["year"] or 0), cites=p["cites"], settled_by=d["settled_by"], also=[x for x in d.get("also", []) if x != a], state=d.get("state", "unclear"), state_note=d.get("state_note", "Later papers not checked yet."), looked=d.get("looked", "2026-12-26"), area=d["area"], **{k: d[k] for k in ("context",) if d.get(k)}))
+        rows.append(dict(id=i, title=d["title"], question=d["question"], quote=tidy(d["quote"]), paper=a, where=h["where"][:80] if len(re.findall(r"[A-Za-z]{3,}", h["where"])) else "text", year=int(p["year"] or 0), cites=p["cites"], settled_by=d["settled_by"], also=[x for x in d.get("also", []) if x != a], state=d.get("state", "unclear"), state_note=d.get("state_note", "Later papers not checked yet."), looked=d.get("looked", "not yet"), area=d["area"], **({"context" if c in " ".join(norm(h["before"])) else "context_after": tidy(d["context"])} if c else {})))
 for a, name in AREAS.items():
     g = sorted((r for r in rows if r["area"] == a), key=lambda r: r["id"])
     if g: (ROOT / f"registry/problems/{a}.toml").write_text(f"[area]\nname = {q(name)}\n" + "".join("\n[[problem]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in r.items() if k != "area") for r in g))

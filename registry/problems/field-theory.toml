@@ -14,8 +14,8 @@ settled_by = "A no-go theorem covering all choices of measure and memory space, 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "Hilbert spaces with the desired properties for scattering theory"
+looked = "not yet"
+context_after = "Hilbert spaces with the desired properties for scattering theory"
 
 [[problem]]
 id = "Q0037"
@@ -30,7 +30,7 @@ settled_by = "A method that fixes a unique distribution for smeared nonlinear qu
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0044"
@@ -45,7 +45,7 @@ settled_by = "A proof that does not rely on weak coupling, or a unitary four-dim
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0060"
@@ -60,7 +60,7 @@ settled_by = "Computing both on large causal sets and comparing them with the kn
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "one sees that the series does not terminate, unlike the finite series of"
 
 [[problem]]
@@ -76,7 +76,7 @@ settled_by = "An exact field theory calculation of the entropy at finite deforma
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0153"
@@ -91,7 +91,7 @@ settled_by = "A string theory defined precisely enough to compute known particle
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0172"
@@ -106,7 +106,7 @@ settled_by = "A proof that the phase is uncorrelated with the measured quantitie
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The reason behind it is the absence of the correlation between the phase and observables"
 
 [[problem]]
@@ -122,7 +122,7 @@ settled_by = "A description of the space at strong coupling, including its edges
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0283"
@@ -137,7 +137,7 @@ settled_by = "A proof for higher odd dimensions, or a theory in which the term g
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the resulting constraint on the parameter space is essentially the same in any odd dimension"
 
 [[problem]]
@@ -153,8 +153,8 @@ settled_by = "A proof of the lower bound, or a sequence of states whose energy d
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "The corresponding object when one instead averages over all points"
+looked = "not yet"
+context_after = "The corresponding object when one instead averages over all points"
 
 [[problem]]
 id = "Q0302"
@@ -169,4 +169,4 @@ settled_by = "A set of equations that keeps the symmetry exactly with large fluc
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"

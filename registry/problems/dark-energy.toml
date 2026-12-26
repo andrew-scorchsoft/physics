@@ -14,7 +14,7 @@ settled_by = "A full statistical fit of fluctuating dark energy histories to mic
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other"
 
 [[problem]]
@@ -30,7 +30,7 @@ settled_by = "A covariant model of dark energy that fluctuates in space and time
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0181"
@@ -45,4 +45,4 @@ settled_by = "A ten-dimensional derivation of the edge condition, with the stren
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"

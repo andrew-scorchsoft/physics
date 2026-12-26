@@ -12,4 +12,4 @@
 - **The question:** Steady solutions for stars moving under their own gravity in general relativity have so far come out much fatter than real disc galaxies. Do very flat, realistic solutions exist at all, and do they need a surrounding dark matter halo to exist?
 - **In the authors' words:** "central open problem to answer the question whether or not it is possible to obtain solutions of the Einstein-Vlasov system which resemble realistic disk galaxies" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Solutions with disk-like morphology.
 - **What would settle it:** Constructing thin, realistic disc solutions with and without a halo, or proving that they cannot exist without one.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

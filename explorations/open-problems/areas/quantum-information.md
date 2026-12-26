@@ -12,7 +12,7 @@
 - **The question:** Entanglement entropy between regions of space obeys a basic inequality called strong subadditivity. Extending it to regions separated in time gives complex numbers. In holographic theories the real part seems to keep the inequality. Does it in every quantum field theory?
 - **In the authors' words:** "It would be very interesting to understand if this subadditivity is a feature of holographic setups, or extends to the analytic continuation of entanglement entropy in general quantum field theories" [2507.17847](https://arxiv.org/abs/2507.17847) (2025), Outlook.
 - **What would settle it:** A proof from general principles, or a simple theory such as free particles in which the inequality fails.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0098"></a>
 ### Q0098 · Can entanglement across time be defined and measured in a chain of spins?
@@ -22,7 +22,7 @@
 - **The question:** Entanglement across time has been defined by rotating a region of space into a region of time in smooth theories. Real materials are made of discrete parts with no exact light cone. Does the definition survive in a chain of quantum spins, and does it match other proposals?
 - **In the authors' words:** "study the analytic continuation pursued in the present paper from the perspective of quantum many-body systems" [2507.17847](https://arxiv.org/abs/2507.17847) (2025), Outlook.
 - **What would settle it:** A spin chain calculation that tends to the smooth theory's known complex value as the spacing shrinks.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0100"></a>
 ### Q0100 · Can one class of checks be dropped when testing holographic entropy rules?
@@ -32,7 +32,7 @@
 - **The question:** A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?
 - **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
 - **What would settle it:** A proof that the unphysical strings never add a condition, or an inequality where they do.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0101"></a>
 ### Q0101 · How much can six regions share at once in a holographic universe?
@@ -40,9 +40,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Six-party information measures correlation shared by six regions together, after taking out all smaller groupings. With five of the regions fixed, the sixth can be chosen to make it as large as possible in a holographic theory. Is there an exact general limit?
-- **In the authors' words:** "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration" ... "we do not know its exact general upper bound except in some special" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
+- **In the authors' words:** "we do not know its exact general upper bound except in some special" ... "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
 - **What would settle it:** A formula for the limit for any five regions, with a choice of the sixth that reaches it.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0102"></a>
 ### Q0102 · Do holographic entropy rules still apply when spacetime is changing?
@@ -52,7 +52,7 @@
 - **The question:** For spacetimes that do not change in time, a large set of inequalities limits how different regions can be entangled. The proofs do not carry over to changing spacetimes such as a forming black hole. Do all the same inequalities hold there?
 - **In the authors' words:** "a rigorous proof of all holographic entropy inequalities in a general bulk spacetime without any topological or geometrical restrictions remains an open question" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Conclusion and discussion.
 - **What would settle it:** A general proof for changing spacetimes, or one that breaks a known inequality.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
 
 <a id="q0105"></a>
@@ -63,7 +63,7 @@
 - **The question:** Strong subadditivity is a law obeyed by all quantum entropies. In three-dimensional holographic space, its version for tiny regions looks like a rule that energy seen by light rays is positive. That link fails in higher dimensions. What takes its place?
 - **In the authors' words:** "ascertain what is the connection between the infinitesimal form of strong subadditivity encoded in the entanglement density and constraints on geometry" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
 - **What would settle it:** A statement about matter or curvature in higher dimensions shown to be equivalent to the inequality for tiny regions.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0108"></a>
 ### Q0108 · What are all the entropy rules for six regions in a holographic universe?
@@ -73,7 +73,7 @@
 - **The question:** In spaces with a gravity twin, the entanglement entropies of several regions obey extra inequalities. All are known for up to five regions. For six regions, 1877 new independent ones have been found by computer search. Is that the full list, and what is the pattern for any number?
 - **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
 - **What would settle it:** A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [1609.01287](https://arxiv.org/abs/1609.01287)
 
 <a id="q0109"></a>
@@ -84,7 +84,7 @@
 - **The question:** Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?
 - **In the authors' words:** "We conjecture a multi-parameter generalization of the toric inequalities of" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Abstract or front matter.
 - **What would settle it:** A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0127"></a>
 ### Q0127 · Does a solvable quantum model confirm the entropy rule for expanding universes?
@@ -94,7 +94,7 @@
 - **The question:** A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?
 - **In the authors' words:** "compute the entropies of subsystems in this double-scaling limit of the SYK model" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Preference for the bilayer over the monolayer proposal.
 - **What would settle it:** The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0131"></a>
 ### Q0131 · Does a quantum field's own inner clock leave anything standing still?
@@ -102,6 +102,6 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Every region of a quantum field has a natural flow in time, called modular flow, set by its entanglement. A new way to locate events inside a black hole relies on this flow leaving nothing unchanged except certain expected operators. Is this true for typical states in holographic theories?
-- **In the authors' words:** "there appear to be no general theorems about when modular flow in quantum field theory is ergodic" ... "It is unclear to us whether this is true in general" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.
+- **In the authors' words:** "It is unclear to us whether this is true in general" ... "there appear to be no general theorems about when modular flow in quantum field theory is ergodic" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.
 - **What would settle it:** A proof that no extra fixed quantities exist for a stated class of states, or an example with one.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

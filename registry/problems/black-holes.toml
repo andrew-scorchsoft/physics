@@ -14,7 +14,7 @@ settled_by = "A proof, or controlled high-resolution numerics, that a family of 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0005"
@@ -29,7 +29,7 @@ settled_by = "An existence proof, or accurate numerical solutions, well away fro
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0006"
@@ -44,7 +44,7 @@ settled_by = "Evolving slightly disturbed copies of these solutions at enough re
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The highly compact solutions that were constructed in require very high resolution"
 
 [[problem]]
@@ -60,7 +60,7 @@ settled_by = "A calculation with a physical short-distance cutoff that yields on
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0033"
@@ -75,8 +75,8 @@ settled_by = "Computing the entropy on causal sets scattered into a four-dimensi
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy"
+looked = "not yet"
+context_after = "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy"
 
 [[problem]]
 id = "Q0046"
@@ -91,7 +91,7 @@ settled_by = "A derivation of quantum black holes straight from the quantum effe
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0051"
@@ -106,7 +106,7 @@ settled_by = "A calculation of the full evolution from collapse to final radiati
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "would not be that relevant for the issue of information loss and the S-matrix would be unitary"
 
 [[problem]]
@@ -122,7 +122,7 @@ settled_by = "Building loop quantum gravity states that resemble a black hole an
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0073"
@@ -137,7 +137,7 @@ settled_by = "A derivation showing step by step how the geometric calculation eq
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0115"
@@ -152,7 +152,7 @@ settled_by = "A proof that the symmetry conditions leave one state, or a second 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "so the linearized Taub-NUT metric can be reproduced in terms of an expectation value in"
 
 [[problem]]
@@ -168,7 +168,7 @@ settled_by = "A boundary formula for a field beyond the inner horizon, or a proo
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0161"
@@ -183,7 +183,7 @@ settled_by = "A dictionary giving the matching state for at least one such solut
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography"
 
 [[problem]]
@@ -199,7 +199,7 @@ settled_by = "Explicit smooth solutions whose dual states carry these long-loop 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0163"
@@ -214,8 +214,8 @@ settled_by = "A count of states reachable by classical solutions compared with t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity"
+looked = "not yet"
+context_after = "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity"
 
 [[problem]]
 id = "Q0164"
@@ -230,8 +230,8 @@ settled_by = "Multipole moments computed for horizon-free solutions close to Sch
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "construct and such microstate geometries and analyze their multipole moments"
+looked = "not yet"
+context_after = "construct and such microstate geometries and analyze their multipole moments"
 
 [[problem]]
 id = "Q0165"
@@ -246,7 +246,7 @@ settled_by = "Explicit supersymmetric solutions with changing extra dimensions a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0170"
@@ -261,7 +261,7 @@ settled_by = "A calculation in the boundary theory giving the entropy of a small
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0193"
@@ -276,7 +276,7 @@ settled_by = "A simulation measuring the correlations between families for sever
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "supports the proposal that the supermultiplets are statistically independent"
 
 [[problem]]
@@ -292,7 +292,7 @@ settled_by = "A quantity defined only in the boundary theory that locates the ho
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0224"
@@ -307,7 +307,7 @@ settled_by = "A single explicit model, even a simplified one, in which both the 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "it is necessary to derive this emergent spacetime description from the underlying microscopic theory"
 
 [[problem]]
@@ -323,7 +323,7 @@ settled_by = "An explicit nested pair of algebras for a black hole in de Sitter 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0233"
@@ -338,7 +338,7 @@ settled_by = "A model that includes both matter and gravity in which the horizon
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0235"
@@ -353,7 +353,7 @@ settled_by = "A calculation of the entropy carried by the photons and by the gra
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0236"
@@ -368,7 +368,7 @@ settled_by = "A consistent model in which the production rate of remnants is cal
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0247"
@@ -383,13 +383,13 @@ settled_by = "A version of the calculation for a collapsing star or shell that g
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0251"
 title = "Does black hole entropy always grow in theories beyond Einstein's?"
 question = "In Einstein's theory, the total area of horizons never shrinks. Other theories of gravity have a different formula for entropy. While a black hole is changing violently, is there a formula that always grows in those theories too?"
-quote = "the issue of whether this dynamical entropy in general obeys a ``second law\" of black hole mechanics remains open"
+quote = "the issue of whether this dynamical entropy in general obeys a 'second law\" of black hole mechanics remains open"
 paper = "gr-qc/9403028"
 where = "Abstract or front matter"
 year = 1994
@@ -398,7 +398,7 @@ settled_by = "A proof that a precisely defined entropy never decreases for large
 also = ["2403.07140"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0252"
@@ -413,7 +413,7 @@ settled_by = "A full numerical solution of the particle equations around the str
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "is neither an upper bound nor an exact prediction for the coupled microscopic problem"
 
 [[problem]]
@@ -429,7 +429,7 @@ settled_by = "The same bound worked out for a near-extremal spinning black hole 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "For general quantum fields in four dimensions, no corresponding general lower bound is available for the energy sampled along a null ray"
 
 [[problem]]
@@ -445,7 +445,7 @@ settled_by = "A simulation showing one from tuned data, or a proof that decay al
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0258"
@@ -460,7 +460,7 @@ settled_by = "A theorem for generic starting data without special symmetry, or a
 also = ["2005.07032", "gr-qc/9808043", "2505.17220", "2501.13180"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0259"
@@ -475,7 +475,7 @@ settled_by = "A proof that no continuous extension exists at all, or an explicit
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)"
 
 [[problem]]
@@ -491,14 +491,14 @@ settled_by = "A proof that covers every choice of coordinates, or a clever choic
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "in dramatic contrast with the vacuum perturbations of Kerr considered in and the weak null singularities from"
 
 [[problem]]
 id = "Q0261"
 title = "Do ordinary collapsing objects create gentle singularities inside black holes?"
 question = "Theory allows a mild kind of singularity inside spinning black holes, where tides grow without limit but the total stretching stays finite. Examples have been built by hand. Do they appear by themselves from any small disturbance of a normal spinning black hole?"
-quote = "their dynamical formation from an ``open set'' of data with no symmetry assumption is still an open problem"
+quote = "their dynamical formation from an 'open set' of data with no symmetry assumption is still an open problem"
 paper = "2105.04604"
 where = "Weak null singularities and blue-shift instability"
 year = 2021
@@ -507,7 +507,7 @@ settled_by = "A proof that all, or nearly all, small disturbances of a spinning 
 also = ["2501.13180"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0262"
@@ -522,7 +522,7 @@ settled_by = "A proof or an accurate simulation of the full equations near the i
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes"
 
 [[problem]]
@@ -538,7 +538,7 @@ settled_by = "A tracking of every tone across the full range of spins, showing h
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0264"
@@ -553,7 +553,7 @@ settled_by = "A proof of the predicted fading rate for the full equations with r
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0265"
@@ -568,7 +568,7 @@ settled_by = "A proof that such solutions exist and extend, or that the horizon 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "one can extend the metric as a weak solution"
 
 [[problem]]
@@ -584,7 +584,7 @@ settled_by = "Bounds on the solution near the singularity, first with round symm
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "For these asymptotically Schwarzschildean black holes"
 
 [[problem]]
@@ -600,7 +600,7 @@ settled_by = "A precise statement for five dimensions that survives known exampl
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0268"
@@ -615,7 +615,7 @@ settled_by = "A theorem giving the fading rate for typical data in the full equa
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case"
 
 [[problem]]
@@ -631,7 +631,7 @@ settled_by = "A proof that an open set of starting conditions leads to this beha
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0270"
@@ -646,7 +646,7 @@ settled_by = "Numerical solutions for a family of lopsided shells, checked for h
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial"
 
 [[problem]]
@@ -662,8 +662,8 @@ settled_by = "A calculation of the response of a black hole in flat or expanding
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "These include asymptotically flat and asymptotically de Sitter spacetimes"
+looked = "not yet"
+context_after = "These include asymptotically flat and asymptotically de Sitter spacetimes"
 
 [[problem]]
 id = "Q0276"
@@ -678,7 +678,7 @@ settled_by = "A recursion for the barrier that reproduces the known exact answer
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion"
 
 [[problem]]
@@ -694,5 +694,5 @@ settled_by = "A solution that forms and evaporates without the thunderbolt, or a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"
+looked = "not yet"
+context_after = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"

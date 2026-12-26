@@ -10,9 +10,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Some approaches to quantum gravity suggest that high-energy light travels at a slightly different speed. Would such an effect set in only at the Planck scale, the natural energy of quantum gravity, or at a lower energy that is easier to reach?
-- **In the authors' words:** "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry" ... "Whether this happens effectively at an intermediate length/energy scale or at the fundamental \ac{QG} scale is unclear and depends on the theoretical approach under consideration" [2312.00409](https://arxiv.org/abs/2312.00409) (2023), Theoretical challenges.
+- **In the authors' words:** "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry" ... "Whether this happens effectively at an intermediate length/energy scale or at the fundamental QG scale is unclear and depends on the theoretical approach under consideration" [2312.00409](https://arxiv.org/abs/2312.00409) (2023), Theoretical challenges.
 - **What would settle it:** A derivation of the scale from a definite quantum gravity theory, checked against arrival times from distant bursts at different redshifts.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0025"></a>
 ### Q0025 · Would spacetime having fewer dimensions at tiny scales leave a visible trace?
@@ -20,9 +20,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Several approaches to quantum gravity find that spacetime behaves as if it had about two dimensions, not four, at the smallest scales. Does this lead to any effect we could observe, for example in the early universe?
-- **In the authors' words:** "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known" [2604.05641](https://arxiv.org/abs/2604.05641) (2026), 90.2cm.
+- **In the authors' words:** "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known" [2604.05641](https://arxiv.org/abs/2604.05641) (2026), text.
 - **What would settle it:** A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2111.05659](https://arxiv.org/abs/2111.05659)
 
 <a id="q0277"></a>
@@ -33,7 +33,7 @@
 - **The question:** Quantum effects pull a small ball towards a nearby metal wall. This pull can swamp the tiny gravity signal in planned tests of quantum gravity. Good formulas exist only when the ball is very close or very far, so is there one accurate formula for every distance in between?
 - **In the authors' words:** "Closed-form expressions for this potential across all distances are not known, however approximations in the two limiting regimes for small and large distances exists" [2604.22593](https://arxiv.org/abs/2604.22593) (2026), Casimir interactions.
 - **What would settle it:** A formula, exact or with a proven error bound, that matches full numerical results at every distance for realistic materials.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0278"></a>
 ### Q0278 · Can a gravity entanglement test be designed to put up with wobbles?
@@ -43,7 +43,7 @@
 - **The question:** A leading idea for testing whether gravity is quantum is to see if two small masses become entangled through gravity alone. Stray forces from a shield between them mean positions must repeat to within a few millionths of a billionth of a metre. Is there a layout or sequence of steps that cancels this sensitivity?
 - **In the authors' words:** "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield" ... "Geometric stability remains a major challenge, with tolerable variations of at least" [2604.22593](https://arxiv.org/abs/2604.22593) (2026), Experimental implications.
 - **What would settle it:** A design whose calculated signal survives position errors that present-day equipment can reach, with all known stray forces included.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0279"></a>
 ### Q0279 · Which atomic nucleus would make the best clock for testing quantum gravity?
@@ -53,7 +53,7 @@
 - **The question:** One proposed test uses a mass in two places at once and clocks made from atomic nuclei, to see whether gravity can entangle them. The nucleus must have a state that lasts for months, can be driven by a steady signal and is not disturbed by its surroundings. Which nuclei, if any, qualify?
 - **In the authors' words:** "Table compares this requirement for candidate nuclear clock systems" ... "While it is not yet known which system meets all requirements, notably, there exist sufficiently long-lived isomers, such as" [2611.08313](https://arxiv.org/abs/2611.08313) (2026), Abstract or front matter.
 - **What would settle it:** A search of nuclear data tables against all the requirements, with calculated coherence times for the best few.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0285"></a>
 ### Q0285 · Which theories with classical gravity and quantum matter make sense?
@@ -63,7 +63,7 @@
 - **The question:** Perhaps gravity is not quantum at all, and only responds to some average of quantum matter. Most ways of defining that average break general relativity or give the wrong everyday limit. Is there a complete list of the ways that work?
 - **In the authors' words:** "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors" ... "Whether any other consistent models of this type can be defined is unclear" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Examples for semiclassical gravity models.
 - **What would settle it:** A classification theorem that lists every allowed rule linking quantum matter to classical gravity, or a proof that only the known ones survive.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0286"></a>
 ### Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?
@@ -73,7 +73,7 @@
 - **The question:** If gravity is classical while matter is quantum, measuring a particle must not make its gravity jump in a way that sends signals faster than light. One way out is for quantum states to collapse by a definite physical law. Is there such a law that fits both relativity and Einstein's equations?
 - **In the authors' words:** "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations" ... "Whether a consistent, fully relativistic model compatible with general relativity and the semiclassical coupling exists, remains an open problem" [2201.10452](https://arxiv.org/abs/2201.10452) (2022), Summary and discussion.
 - **What would settle it:** An explicit relativistic collapse law shown to conserve energy in the way Einstein's equations need, without faster-than-light signals, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2307.10136](https://arxiv.org/abs/2307.10136)
 
 <a id="q0290"></a>
@@ -82,9 +82,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Gravitational waves should come in tiny packets called gravitons. Freeman Dyson argued that every detector he could think of would fail, for example by collapsing into a black hole. Is there a general principle that rules out detection, or a scheme that would work and could not be explained without gravitons?
-- **In the authors' words:** "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable" ... "One of the long-standing questions in fundamental physics is whether the graviton can be detected" [2507.01609](https://arxiv.org/abs/2507.01609) (2025), Introduction.
+- **In the authors' words:** "One of the long-standing questions in fundamental physics is whether the graviton can be detected" ... "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable" [2507.01609](https://arxiv.org/abs/2507.01609) (2025), Introduction.
 - **What would settle it:** A theorem that limits all detectors, or a full design with a signal that no theory of classical gravity can copy.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0291"></a>
 ### Q0291 · Could vibrations or magnets detect a graviton better than light can?
@@ -94,7 +94,7 @@
 - **The question:** A graviton passing through a magnetic field can turn into a particle of light while keeping its quantum properties. Gravitons might also turn into tiny packets of sound or of magnetism inside a solid. Would those routes be more sensitive, and would they keep the quantum properties?
 - **In the authors' words:** "It would also be intriguing to explore analogous processes involving magnons or phonons" ... "We leave these extensions to future work" [2507.01609](https://arxiv.org/abs/2507.01609) (2025), Conclusion.
 - **What would settle it:** A calculation of the conversion rate and loss of quantum information for sound and magnetic packets, compared with light under the same conditions.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0292"></a>
 ### Q0292 · Can certain gravitational waves make a quantum system less fuzzy for a while?
@@ -104,7 +104,7 @@
 - **The question:** Background gravitational waves should slowly spoil the quantum state of a spinning particle. If the waves are 'squeezed', with quantum noise moved from one part of the wave to another, the calculated rate changes sign at some angles. Is that a real return of quantum behaviour or a flaw in the approximation?
 - **In the authors' words:** "the squeezing angle of the gravitational wave affects the decoherence rate" ... "Positive decoherence rate is observed for certain squeezing angles, which warrants deeper investigation in future studies" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Behavior of decaying solution.
 - **What would settle it:** An exact or higher-order calculation of the particle's state over time for squeezed waves at those angles.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0293"></a>
 ### Q0293 · Do gravitational waves disturb all quantum objects in the same way?
@@ -114,7 +114,7 @@
 - **The question:** The equivalence principle says gravity acts on all things alike, including things held together by gravity. It is unclear how this carries over to quantum objects. Would two different quantum systems lose their quantum behaviour at matching rates in the same gravitational waves?
 - **In the authors' words:** "The detailed comparison of the differences in induced decoherence will serve as a means to confirm the validity of SEP. We leave the investigation of this possibility to future work" [2309.07236](https://arxiv.org/abs/2309.07236) (2023), Conclusions.
 - **What would settle it:** A calculation of the rate for two different systems that shows either a common law or a definite difference to look for.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0294"></a>
 ### Q0294 · What size and speed should quantum ripples in spacetime have?
@@ -124,7 +124,7 @@
 - **The question:** Many experiments look for tiny random jitters in space and time. Models usually assume the jitters happen at the smallest possible time, but nothing proves that. Can any theory of quantum gravity predict how big and how fast they are?
 - **In the authors' words:** "the physical origin of metric fluctuations is not known and thus they might originate from processes at energy scales much lower than the Planck scale" [2411.13523](https://arxiv.org/abs/2411.13523) (2024), Abstract or front matter.
 - **What would settle it:** A derivation of the strength and timing of the jitters from a definite theory, with a number that existing experiments can test.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [1706.05677](https://arxiv.org/abs/1706.05677)
 
 <a id="q0295"></a>
@@ -135,7 +135,7 @@
 - **The question:** Random gravitational waves should make a mass that is in two places at once settle into one. The simple formula works when the waves are hot. In cold surroundings the noise has a memory, so how does the blurring grow with time there?
 - **In the authors' words:** "in the high temperature Markovian case" ... "It would be interesting to explore the time evolution of the reduced density matrix element in other temperature regimes" [2504.11991](https://arxiv.org/abs/2504.11991) (2025), Main Features.
 - **What would settle it:** Solutions of the paper's equation at low and middling temperatures, checked by a separate numerical method.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0296"></a>
 ### Q0296 · Can ordinary surroundings make gravity destroy quantum behaviour faster?
@@ -145,7 +145,7 @@
 - **The question:** Gravitational waves should make quantum objects act classically, but the effect is usually tiny. Internal moving parts can boost it a great deal. Could an ordinary environment, such as light or air around the object, act as a booster too?
 - **In the authors' words:** "We leave the question of non-gravitational environments being used to mediate and amplify gravitational decoherence, just as the internal structure of the system, for future investigation" [2602.22517](https://arxiv.org/abs/2602.22517) (2026), Conclusions.
 - **What would settle it:** A solvable model with both kinds of surroundings that gives the combined rate and shows whether it exceeds the sum of the two.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0297"></a>
 ### Q0297 · Does an expanding universe or a black hole protect quantum objects from gravity's noise?
@@ -155,7 +155,7 @@
 - **The question:** Gravity's quantum noise should slowly make composite objects act classically. Nearby masses slow this down a little, according to a simple calculation. What happens near a black hole or in an expanding universe, where gravity is strong or changes with time?
 - **In the authors' words:** "It is a matter for future investigation to determine if other classical backgrounds beyond the Newtonian approximation, such as the Schwarzschild solution or the Robertson-Walker expanding universe, will have a significant impact" [2602.22517](https://arxiv.org/abs/2602.22517) (2026), Conclusions.
 - **What would settle it:** The rate worked out for a composite object near a black hole and in an expanding universe, compared with the simple case.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0298"></a>
 ### Q0298 · Does quantum gravity noise affect neutrinos on their way to Earth?
@@ -163,9 +163,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Neutrinos change type as they travel, and this depends on delicate quantum behaviour. Random gravitational waves should disturb it, and internal structure can boost the disturbance. How large is the effect for particles moving close to the speed of light?
-- **In the authors' words:** "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations" ... "it would be interesting to see how these extend to relativistic particles and quantum fields" [2602.22517](https://arxiv.org/abs/2602.22517) (2026), Conclusions.
+- **In the authors' words:** "it would be interesting to see how these extend to relativistic particles and quantum fields" ... "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations" [2602.22517](https://arxiv.org/abs/2602.22517) (2026), Conclusions.
 - **What would settle it:** A calculated rate for neutrinos of known energy and distance, compared with data from neutrino telescopes.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0299"></a>
 ### Q0299 · How quickly do low-energy gravitons erase quantum superpositions?
@@ -173,9 +173,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** A new calculation says that background gravitational waves from the early universe erase a quantum superposition at a rate that rises with the fourth power of the time you wait. It relies on a sharp cut in the maths that ties the lowest energy to the waiting time. Does a proper finite-time calculation give the same law?
-- **In the authors' words:** "Its applicability requires the phase coarse graining to remain valid near" ... "is not established here as a universal finite-time law" [2609.08584](https://arxiv.org/abs/2609.08584) (2026), Frequency integral and infrared scaling.
+- **In the authors' words:** "is not established here as a universal finite-time law" ... "Its applicability requires the phase coarse graining to remain valid near" [2609.08584](https://arxiv.org/abs/2609.08584) (2026), Frequency integral and infrared scaling.
 - **What would settle it:** A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0305"></a>
 ### Q0305 · Does gravity make large objects pick one place in a many-particle theory?
@@ -185,7 +185,7 @@
 - **The question:** If each quantum object feels its own gravity, one calculation says a spread-out state becomes unstable above a certain mass and settles in one spot. That was shown for a single particle with a simple shape. Does it happen for a real object made of many particles?
 - **In the authors' words:** "providing a natural route toward classical localization in many-body contexts" ... "A detailed treatment of such extensions is left for future work" [2604.16144](https://arxiv.org/abs/2604.16144) (2026), Discussion and conclusions.
 - **What would settle it:** A many-particle calculation that gives the critical mass and settling time, or shows that the instability goes away.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0310"></a>
 ### Q0310 · How does a warm bath of gravitons look to a moving observer?
@@ -195,7 +195,7 @@
 - **The question:** A bath of random gravitational waves at some temperature should make quantum objects act classically. The usual way to describe quantum gravitational waves picks a special frame, so it is unclear how the bath looks when you move. What is the rule, and does the predicted effect depend on your speed?
 - **In the authors' words:** "Lorentz invariance has been broken by gauge-fixing prior to quantization" ... "There is no physical representation of the Lorentz group in the Hilbert space of the quantized gravitational perturbations, so we do not know" [1305.5231](https://arxiv.org/abs/1305.5231) (2013), The initial state of the gravitational field.
 - **What would settle it:** A description of the bath that states how it changes with speed, and a rate for the effect that all observers agree on.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0311"></a>
 ### Q0311 · How does gravity's quantum noise act on electrons and other matter particles?
@@ -205,4 +205,4 @@
 - **The question:** There is a general equation for how quantum gravitational noise spoils the quantum behaviour of light and similar fields. Electrons, quarks and neutrinos feel gravity in a more complicated way, which the equation leaves out. What is the version that includes them?
 - **In the authors' words:** "their gravitational interactions do not involve derivatives of the metric" ... "An extended description to accommodate fermions without this simplifying restriction is a subject for future work" [1511.06678](https://arxiv.org/abs/1511.06678) (2015), Derivation of the general gravitational master equation.
 - **What would settle it:** A derived equation for such particles that gives the right answer in the slow-moving limit and a definite rate for electrons.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

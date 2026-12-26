@@ -14,7 +14,7 @@ settled_by = "A proof from general principles, or a simple theory such as free p
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0098"
@@ -29,7 +29,7 @@ settled_by = "A spin chain calculation that tends to the smooth theory's known c
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0100"
@@ -44,7 +44,7 @@ settled_by = "A proof that the unphysical strings never add a condition, or an i
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
 
 [[problem]]
@@ -60,8 +60,8 @@ settled_by = "A formula for the limit for any five regions, with a choice of the
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
+looked = "not yet"
+context_after = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
 
 [[problem]]
 id = "Q0102"
@@ -76,7 +76,7 @@ settled_by = "A general proof for changing spacetimes, or one that breaks a know
 also = ["1609.01287"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0105"
@@ -91,7 +91,7 @@ settled_by = "A statement about matter or curvature in higher dimensions shown t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0108"
@@ -106,7 +106,7 @@ settled_by = "A list with a proof that every point it allows is reached by some 
 also = ["1609.01287"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0109"
@@ -121,7 +121,7 @@ settled_by = "A proof giving the full set of valid parameter values, with a geom
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0127"
@@ -136,7 +136,7 @@ settled_by = "The entropy of a fraction of the particles calculated in the speci
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0131"
@@ -151,5 +151,5 @@ settled_by = "A proof that no extra fixed quantities exist for a stated class of
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"
+looked = "not yet"
+context_after = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"

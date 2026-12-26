@@ -10,9 +10,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?
-- **In the authors' words:** "Hilbert spaces with the desired properties for scattering theory" ... "We certainly have not proven that no such choice could work" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
+- **In the authors' words:** "We certainly have not proven that no such choice could work" ... "Hilbert spaces with the desired properties for scattering theory" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
 - **What would settle it:** A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0037"></a>
 ### Q0037 · What are the odds of each result when measuring a quantum field's energy?
@@ -22,7 +22,7 @@
 - **The question:** For simple measurements of a free quantum field, knowing all the averages fixes the probability of each result. For quantities such as energy density the averages grow too fast for the usual theorem to apply. How are the probabilities then determined?
 - **In the authors' words:** "Determining the probability distribution for general, nonlinear observables remains an open problem" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Algebraic scattering theory.
 - **What would settle it:** A method that fixes a unique distribution for smeared nonlinear quantities such as the stress tensor, or an example where it is truly ambiguous.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0044"></a>
 ### Q0044 · In four dimensions, does scale symmetry always bring conformal symmetry?
@@ -32,7 +32,7 @@
 - **The question:** A theory that looks the same at every zoom level often has a larger symmetry, called conformal symmetry, which preserves angles. In two dimensions this is proved under standard conditions. Is it always true in four dimensions for theories with sensible probabilities, even when interactions are strong?
 - **In the authors' words:** "it has not been established nonperturbatively that scale invariance implies conformal invariance in a unitary theory" [2612.09887](https://arxiv.org/abs/2612.09887) (2026), Spectral representation and the main theorem.
 - **What would settle it:** A proof that does not rely on weak coupling, or a unitary four-dimensional theory with scale but not conformal symmetry.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0060"></a>
 ### Q0060 · What is the right way to compute interactions on discrete spacetime?
@@ -42,7 +42,7 @@
 - **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
 - **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
 - **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0099"></a>
 ### Q0099 · How entangled is a quantum theory once its smallest scales are deformed?
@@ -52,7 +52,7 @@
 - **The question:** The TTbar deformation changes a two-dimensional quantum theory so that it no longer looks like points at short distances, while its energies stay exactly solvable. Finite results for entanglement are missing in general. What is the entropy of an interval at any size of deformation?
 - **In the authors' words:** "there is still an open question to calculate the correlation function and entanglement entropy in" [2301.04435](https://arxiv.org/abs/2301.04435) (2023), Introduction.
 - **What would settle it:** An exact field theory calculation of the entropy at finite deformation, compared with the gravity prediction.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0153"></a>
 ### Q0153 · Is the strong nuclear force secretly a theory of strings?
@@ -62,7 +62,7 @@
 - **The question:** The field between a quark and an antiquark forms a thin tube that behaves much like a string. Is there an exact string theory whose fundamental strings are those tubes, reproducing the theory of quarks and gluons in four dimensions?
 - **In the authors' words:** "thereby leading to a string formulation of four-dimensional non-supersymmetric QCD, remains a long-standing challenge in theoretical physics" [2612.17330](https://arxiv.org/abs/2612.17330) (2026), Introduction.
 - **What would settle it:** A string theory defined precisely enough to compute known particle masses or string tensions of the strong force at a large number of colours.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0172"></a>
 ### Q0172 · Why can a troublesome phase be ignored when simulating black holes on computers?
@@ -72,7 +72,7 @@
 - **The question:** Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?
 - **In the authors' words:** "The reason behind it is the absence of the correlation between the phase and observables" ... "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
 - **What would settle it:** A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0222"></a>
 ### Q0222 · What overall shape is formed by all versions of certain scale-free theories?
@@ -82,7 +82,7 @@
 - **The question:** Some quantum theories stay scale-free while their couplings are varied, so the couplings form a space with its own geometry. For theories made by folding N=4 super Yang-Mills with the least supersymmetry, only the weak-coupling corner is mapped. What does the whole space look like, and where are its edges?
 - **In the authors' words:** "Another interesting open question concerns the global geometry of the conformal manifold, which we only studied in the perturbative regime" [2612.31479](https://arxiv.org/abs/2612.31479) (2026), Conclusion.
 - **What would settle it:** A description of the space at strong coupling, including its edges and hidden symmetries, tested with exact quantities.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0283"></a>
 ### Q0283 · Which measures of entanglement can only shrink as you zoom out?
@@ -92,7 +92,7 @@
 - **The question:** Some numbers that describe a quantum theory can only go down as you look at larger and larger scales, which makes zooming out a one-way trip. One term in the entanglement of a ball-shaped region is known to do this in three dimensions of spacetime. Does it in five, seven and higher odd dimensions?
 - **In the authors' words:** "the resulting constraint on the parameter space is essentially the same in any odd dimension" ... "this entropy coefficient is not known to obey irreversibility theorems, except for" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Higher dimensions.
 - **What would settle it:** A proof for higher odd dimensions, or a theory in which the term goes up.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0289"></a>
 ### Q0289 · Can a whole box be filled with as much negative energy as you like?
@@ -100,9 +100,9 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Quantum fields can have negative energy density at a point, with no limit on how negative. Take a box at one instant and look at its least negative spot. The authors guess that this value cannot be pushed down without limit, so is that true?
-- **In the authors' words:** "The corresponding object when one instead averages over all points" ... "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice" [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052) (1996), ACKNOWLEDGMENTS.
+- **In the authors' words:** "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice" ... "The corresponding object when one instead averages over all points" [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052) (1996), ACKNOWLEDGMENTS.
 - **What would settle it:** A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0302"></a>
 ### Q0302 · How do you write coordinate-free laws for fluids with large random kicks?
@@ -112,4 +112,4 @@
 - **The question:** Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?
 - **In the authors' words:** "also unsolved problem of keeping this "general covariance" in hydrodynamics in a regime where fluctuations are not negligible" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
 - **What would settle it:** A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

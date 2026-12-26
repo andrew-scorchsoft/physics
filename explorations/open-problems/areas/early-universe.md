@@ -12,7 +12,7 @@
 - **The question:** The Sorkin-Johnston state is a way of picking out one preferred vacuum for a quantum field in any spacetime. In some expanding universes it has correlations on scales larger than the horizon, with no burst of inflation. Could these match the pattern seen in the cosmic microwave background?
 - **In the authors' words:** "It would be interesting to explore the phenomenological consequences of these findings regarding the SJ state" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), Primordial Quantum Fluctuations.
 - **What would settle it:** Computing the spectrum of ripples in this state for a realistic expansion history and comparing it with microwave background data.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0053"></a>
 ### Q0053 · Does loop quantum cosmology always replace the Big Bang with a bounce?
@@ -22,7 +22,7 @@
 - **The question:** Simple models from loop quantum gravity turn the Big Bang into a bounce from an earlier contracting universe. The result can depend on mathematical choices made when quantising. Is a bounce unavoidable, or only a result of certain choices?
 - **In the authors' words:** "It therefore remains unclear how generic bounces in loop quantum cosmology are, and by extension bounces of black-hole interiors" [2009.13565](https://arxiv.org/abs/2009.13565) (2020), Modifications suggested by loop quantum cosmology.
 - **What would settle it:** A classification of the allowed quantisations showing whether all of them bounce, or which principle removes those that do not.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0054"></a>
 ### Q0054 · Does the bounce follow from full loop quantum gravity?
@@ -32,7 +32,7 @@
 - **The question:** Loop quantum cosmology applies the ideas of loop quantum gravity to a perfectly even universe and finds a bounce in place of the Big Bang. The simplification is made before quantising. Does the full theory give the same bounce when it describes a universe that is even on large scales?
 - **In the authors' words:** "the connection between LQC and the full theory of LQG has been a long-term open problem" [2101.07659](https://arxiv.org/abs/2101.07659) (2021), Introduction.
 - **What would settle it:** Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0216"></a>
 ### Q0216 · Could string theory let a universe grow as a bubble out of nothing?
@@ -42,7 +42,7 @@
 - **The question:** A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?
 - **In the authors' words:** "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes" ... "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
 - **What would settle it:** An explicit brane arrangement with all charges cancelled, positive tension and a calculated lifetime.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0217"></a>
 ### Q0217 · Which rule gives the correct odds for a universe appearing from nothing?
@@ -52,4 +52,4 @@
 - **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
 - **In the authors' words:** "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach" ... "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
 - **What would settle it:** A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

@@ -14,7 +14,7 @@ settled_by = "A proof that exactly the expected bound states exist for every num
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the same is not true for the tower of D0-branes alone, since they could only form bound states at threshold"
 
 [[problem]]
@@ -30,7 +30,7 @@ settled_by = "An explicit string construction with broken supersymmetry, control
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0074"
@@ -45,8 +45,8 @@ settled_by = "A direct count of the supersymmetric states in the asymmetric orbi
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "gives the following prediction for the microscopic result in the limit"
+looked = "not yet"
+context_after = "gives the following prediction for the microscopic result in the limit"
 
 [[problem]]
 id = "Q0106"
@@ -61,7 +61,7 @@ settled_by = "A string calculation of the next correction in one example, matche
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0137"
@@ -76,7 +76,7 @@ settled_by = "A loop calculation of this term in the energy, or a general argume
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0138"
@@ -91,7 +91,7 @@ settled_by = "A ten-dimensional calculation showing that the infinite terms on t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the ten-dimensional solution is a consistent representation of the four-dimensional effective theory"
 
 [[problem]]
@@ -107,7 +107,7 @@ settled_by = "A fully specified compact string model with this uplift and all co
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "This proposal is model-dependent and still lacks an explicit string example"
 
 [[problem]]
@@ -123,7 +123,7 @@ settled_by = "A proof of a sharp upper bound together with a model that reaches 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0154"
@@ -138,7 +138,7 @@ settled_by = "A string boundary condition whose calculated action equals the kno
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0156"
@@ -153,7 +153,7 @@ settled_by = "A proof that both descriptions give the same quantum theory on eve
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0157"
@@ -168,8 +168,8 @@ settled_by = "A consistent quantum spectrum on the flux-filled doughnut, at leas
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "we therefore cannot conclude that the dual coordinate is compact with identification"
+looked = "not yet"
+context_after = "we therefore cannot conclude that the dual coordinate is compact with identification"
 
 [[problem]]
 id = "Q0158"
@@ -184,8 +184,8 @@ settled_by = "An explicit ten-dimensional solution that reduces to this brane, o
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "We therefore cannot give a corresponding higher-dimensional solution (within string theory)"
+looked = "not yet"
+context_after = "We therefore cannot give a corresponding higher-dimensional solution (within string theory)"
 
 [[problem]]
 id = "Q0159"
@@ -200,7 +200,7 @@ settled_by = "A systematic count over a defined set of shapes, with corrections 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "there must exist a point inside the"
 
 [[problem]]
@@ -216,7 +216,7 @@ settled_by = "A calculation of the corrections at the next order in the string c
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "an actual proof of the absence of such divergent corrections, say at order"
 
 [[problem]]
@@ -232,7 +232,7 @@ settled_by = "An explicit ten-dimensional solution, with corrections under contr
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0176"
@@ -247,7 +247,7 @@ settled_by = "A string construction with one of the angles switched on, or an in
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "vanish on the product of a Bott manifold with a two-torus do not vanish on exotic 10-spheres"
 
 [[problem]]
@@ -263,7 +263,7 @@ settled_by = "A description of the brane's massless fields that passes anomaly c
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0178"
@@ -278,7 +278,7 @@ settled_by = "A worldsheet or supergravity description of the object with a fini
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "there is no simple way to describe the bounding geometry of this manifold in the worldsheet"
 
 [[problem]]
@@ -294,7 +294,7 @@ settled_by = "An explicit solution with a full check of small vibrations showing
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The simplest fully controlled scale-separated examples are perturbatively unstable"
 
 [[problem]]
@@ -310,7 +310,7 @@ settled_by = "A full calculation of the gravitino's spectrum on the model's true
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0186"
@@ -325,7 +325,7 @@ settled_by = "A check across the known tachyon-free string theories without supe
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "which can arise in non-supersymmetric compactifications"
 
 [[problem]]
@@ -341,7 +341,7 @@ settled_by = "A solution of closed string field theory giving the end state and 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The solution in this case is to expand around a stable vacuum (global minimum) where"
 
 [[problem]]
@@ -357,7 +357,7 @@ settled_by = "An explicit model with no tachyon and vanishing vacuum energy at e
 also = ["2406.00129"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0190"
@@ -372,7 +372,7 @@ settled_by = "A string construction of the theory, or a proof that it breaks a b
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "supergravity does not arise as the effective theory of a fully consistent quantum theory"
 
 [[problem]]
@@ -388,7 +388,7 @@ settled_by = "A worldsheet calculation at two or more loops on such a background
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0196"
@@ -403,7 +403,7 @@ settled_by = "A direct reduction over a seven-dimensional space giving the four-
 also = ["2505.21633"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0200"
@@ -418,7 +418,7 @@ settled_by = "A definition that keeps all the symmetries in eleven dimensions an
 also = ["2409.06794"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "for the excitations of the perturbative fundamental string"
 
 [[problem]]
@@ -434,7 +434,7 @@ settled_by = "A calculation of the leading tidal coupling of the plane, for exam
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0204"
@@ -449,7 +449,7 @@ settled_by = "A proof covering all standard ingredients in type IIB, or one expl
 also = ["2311.12105"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "We pointed out an apparent obstruction to such vacua in type IIB orientifolds"
 
 [[problem]]
@@ -465,7 +465,7 @@ settled_by = "A solution valid near and far from the planes, or a proof that the
 also = ["2311.12105"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "sub-stringy distances to the O-plane sources where the curvature and the dilaton diverge and string corrections blow up"
 
 [[problem]]
@@ -481,7 +481,7 @@ settled_by = "The energies of all candidate membranes and bubbles in these vacua
 also = ["2311.12105"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "M-theory also admits non-supersymmetric AdS vacua with scale separation"
 
 [[problem]]
@@ -497,7 +497,7 @@ settled_by = "A solution with fully localised branes that tends to the same thre
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0211"
@@ -512,7 +512,7 @@ settled_by = "A classification of allowed walls with their edge conditions, or a
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0212"
@@ -527,7 +527,7 @@ settled_by = "A proof that scattering in the matrix theory depends only on relat
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0213"
@@ -542,7 +542,7 @@ settled_by = "A classification of these theories with and without the fields, or
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0214"
@@ -557,7 +557,7 @@ settled_by = "A proof of the pattern from consistency conditions, or a model wit
 also = ["2406.00129"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0215"
@@ -572,7 +572,7 @@ settled_by = "A model with a total below three, or a proof that three is the min
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "with the two choices describing whether we are compactifying IIA or IIB on the corresponding manifold"
 
 [[problem]]
@@ -588,7 +588,7 @@ settled_by = "A complete list with a proof that consistency conditions allow not
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0219"
@@ -603,7 +603,7 @@ settled_by = "A calculation showing the extra tension or attached object that co
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "must become confined as the discrete theta angle is turned on"
 
 [[problem]]
@@ -619,7 +619,7 @@ settled_by = "A calculation of the vacuum energy at the next order, or a proof t
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "if the vacua exist the moduli is finite dimensional (and so gives us hope they exist in the first place)"
 
 [[problem]]
@@ -635,7 +635,7 @@ settled_by = "An explicit string model with these logarithms calculated and summ
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "an alternative way to fix the volume modulus consistent with weak coupling, and would naturally lead to exponentially large volumes"
 
 [[problem]]
@@ -651,7 +651,7 @@ settled_by = "An explicit division of the string states into two parts whose ent
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0245"
@@ -666,7 +666,7 @@ settled_by = "An explicit metric, or a high-precision numerical one that reprodu
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the link of the singularity"
 
 [[problem]]
@@ -682,7 +682,7 @@ settled_by = "A direct calculation of the replica contribution that does not ass
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0249"
@@ -697,7 +697,7 @@ settled_by = "A general derivation of the shared formula, or a higher-dimensiona
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the string entanglement entropy for both the 2d and 3d black holes takes a universal form"
 
 [[problem]]
@@ -713,7 +713,7 @@ settled_by = "A definition on the string worldsheet that gives the exact entropy
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0254"
@@ -728,7 +728,7 @@ settled_by = "A count with duplicates removed, or tight upper and lower bounds w
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0255"
@@ -743,7 +743,7 @@ settled_by = "A proof of the correct counting rule for general Calabi-Yau orient
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "certain exotic toroidal orientifolds only admit flux vacua with purely even flux quanta"
 
 [[problem]]
@@ -759,7 +759,7 @@ settled_by = "A numerical solution of the full equations from the same starting 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "the one-dimensional truncation of that initial data slice evolves to a big crunch geometry"
 
 [[problem]]
@@ -775,5 +775,5 @@ settled_by = "A calculation in string theory of the full quantum state of matter
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "this in turn induces an apparently stochastic contribution to the Newtonian potential"

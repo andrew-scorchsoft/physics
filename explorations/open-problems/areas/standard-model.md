@@ -12,7 +12,7 @@
 - **The question:** To predict particle masses from string theory you need the Kähler potential, the function that sets the strength of each matter field's motion term. It is known in simple cases only. What is its general form once the matter fields are included?
 - **In the authors' words:** "potential including the chiral fields of the compactification remains as an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), Yukawa Couplings.
 - **What would settle it:** A derived general formula that agrees with direct string calculations in the cases already solved.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2310.20559](https://arxiv.org/abs/2310.20559)
 
 <a id="q0142"></a>
@@ -23,4 +23,4 @@
 - **The question:** If supersymmetry is real, something must pass its breaking on to ordinary particles. Two alternatives to gravity, called gauge mediation and anomaly mediation, have been sketched in string theory but not completed with every extra field fixed. Can either be built in full?
 - **In the authors' words:** "Alternatives to gravity mediated supersymmetry breaking have also been explored in string theory setups, but their full realization remains an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), MSSM and Supersymmetry Breaking.
 - **What would settle it:** One explicit string model with all fields fixed in which gauge or anomaly mediation dominates, or a proof that this cannot happen.
-- **Is it still open?** Later papers not checked yet. Looked on 2026-12-26.
+- **Is it still open?** Later papers not checked yet.

@@ -14,7 +14,7 @@ settled_by = "A condition on quantum histories that all of relativistic quantum 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0300"
@@ -29,7 +29,7 @@ settled_by = "A theorem that Hawking's glow does not depend on small-scale physi
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water"
 
 [[problem]]
@@ -45,7 +45,7 @@ settled_by = "A derivation whose assumptions are all listed and agreed not to co
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0307"
@@ -60,7 +60,7 @@ settled_by = "A derivation that predicts the noise's strength and spectrum, comp
 also = ["1706.05677"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0308"
@@ -75,7 +75,7 @@ settled_by = "A limit of the grid model that is finite and keeps relativity for 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0309"
@@ -90,5 +90,5 @@ settled_by = "A derivation from the deeper theory showing how the jitter scales 
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "fluctuations around equilibrium correspond to stochastic modifications of quantum theory"

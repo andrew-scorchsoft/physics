@@ -14,14 +14,14 @@ settled_by = "Calculations of these shifts that agree across methods, gauges and
 also = ["0912.0208"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation"
 
 [[problem]]
 id = "Q0040"
 title = "Must every consistent theory with gravity come from string theory?"
 question = "Only some low-energy theories can be joined to a consistent quantum theory of gravity. Is the allowed set exactly what string theory produces, or do other approaches allow more?"
-quote = "consistent \\ac{QG} theory is an open question"
+quote = "consistent QG theory is an open question"
 paper = "2405.08860"
 where = "Introduction"
 year = 2024
@@ -30,8 +30,8 @@ settled_by = "A proof that general consistency rules leave only string theory's 
 also = ["2107.06897"]
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "According to the String Lamppost Principle, all such"
+looked = "not yet"
+context_after = "According to the String Lamppost Principle, all such"
 
 [[problem]]
 id = "Q0045"
@@ -46,7 +46,7 @@ settled_by = "A version of the argument built from observables that are well def
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "its two-point function computed in a fixed gauge for the metric fluctuations is not required to have a positive spectral function"
 
 [[problem]]
@@ -62,7 +62,7 @@ settled_by = "Building wormhole solutions with Standard Model fields switched on
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "The relevant Yang-Mills instantons would then be small and weakly coupled"
 
 [[problem]]
@@ -78,7 +78,7 @@ settled_by = "A calculation in a string model showing the Higgs mass held down b
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 
 [[problem]]
 id = "Q0180"
@@ -93,8 +93,8 @@ settled_by = "A string vacuum with no supersymmetry anywhere and proven stabilit
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
-context = "if present, SUSY must be broken at some higher scale"
+looked = "not yet"
+context_after = "if present, SUSY must be broken at some higher scale"
 
 [[problem]]
 id = "Q0184"
@@ -109,5 +109,5 @@ settled_by = "An argument from tested quantum gravity rules giving a numerical b
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
-looked = "2026-12-26"
+looked = "not yet"
 context = "Nonetheless, these arguments are independent from the scale of supersymmetry breaking"
