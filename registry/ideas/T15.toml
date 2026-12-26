@@ -635,6 +635,7 @@ scorer_notes = ["Duhamel plus conserved energy gives it almost at once; useful b
 
 [[idea]]
 id = "T15-101"
+status = "done"
 title = "Map the scalar Gauss-Bonnet causality bound over gamma with full mixing"
 claim = "Solving the mixing exactly gives a bound 30 to 80 times looser in alpha than the formula of arXiv:2410.10973 at every gamma from 0.5 to 0.99, but the bound falls without limit as gamma nears 1 (6.6e-4 at 0.9, 4.9e-6 at 0.99)."
 why = "The published bound decides whether detectors can test the theory at all."
@@ -646,6 +647,15 @@ helps = ["T17"]
 spotted_in = "explorations/ligo/corrections"
 spotted_by = "LIGO corrections agent, December 2026"
 spark = "alpha times l(l+1) is 30 at the point that sets the published bound, where the expansion needs it below 1."
+scores = [2, 5, 4, 3, 1, 2, 2, 1]
+scorer_notes = ["Already answered in explorations/ligo/corrections: 33 to 76 times looser for a fixed mixture from gamma 0.5 to 0.99, falling without limit, with a purely scalar packet giving no resolvable advance. A second agent with separate code checked gamma 0.9, 0.95 and 0.99. Below 0.9 it rests on the high-l formula and one direct run."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/corrections"
+verdict = "held"
+outcome = "Already answered by the work that raised it. The limit is 33 to 76 times looser for a fixed mixture of waves, from gamma 0.5 to 0.99, and falls without limit as gamma nears 1. A second agent's code agrees at gamma 0.9, 0.95 and 0.99. Below that it rests on a formula and one direct run."
+prior_check = "Same search as T15-25, 26 December 2026. We found no earlier correction of the limit."
+no_prediction = "It corrects a calculation about when a theory can be trusted. It doesn't say what nature does."
 
 [[idea]]
 id = "T15-102"
@@ -654,15 +664,19 @@ claim = "Requiring a wave packet narrow enough to stay below the barrier turns t
 why = "Bounds quoted at fixed gamma are conventions; the delay itself grows without limit."
 first = "Send Gaussian packets through the coupled equations in the time domain and measure the largest resolvable advance over all widths."
 kill = "The best packet beats the estimate by more than a factor of 3 in alpha."
-closest = "de Rham, Tolley and Zhang arXiv:2112.05054; Juliano et al. arXiv:2610.28721"
+closest = "de Rham, Tolley and Zhang arXiv:2112.05054; Juliano et al. arXiv:2610.28721 Also 2410.10973, opened by the scorer."
 descendant = true
 helps = ["T17"]
 spotted_in = "explorations/ligo/corrections"
 spotted_by = "LIGO corrections agent, December 2026"
 spark = "The bound moves by a factor of 17,000 between gamma 0.5 and 0.99, but only by about 7 once the packet has to fit under the barrier."
+scores = [2, 3, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["A clear calculation, with a rough answer already in explorations/ligo/corrections. But staying below the barrier is also a choice: 2112.05054 (opened) says that breaking it is no failure of the theory, only of the approximation. So it may swap one convention for another."]
+scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T15-103"
+status = "done"
 title = "Do quartic limits from light binaries survive a cap set by the smaller black hole?"
 claim = "For every published quartic-curvature inspiral limit, the length exceeds the size GM/c^2 of the smaller black hole."
 why = "If so, no current quartic inspiral limit is under control at the holes themselves."
@@ -674,6 +688,15 @@ helps = ["T17"]
 spotted_in = "explorations/ligo/corrections"
 spotted_by = "LIGO corrections agent, December 2026"
 spark = "The 18.3 km limit from GW230627 is 2.2 times GM/c^2 of its smaller black hole."
+scores = [1, 5, 4, 5, 1, 2, 2, 1]
+scorer_notes = ["Settled by arithmetic on the table in 2610.36728 (opened): all 20 quartic lengths are 1.73 to 3.0 times GM/c^2 of the smaller hole, lowest for GW250119_190238. The older 150 km limit is far above. Only one of the 20 is a measured limit and the rest are forecasts. Two fall below the horizon radius 2GM/c^2, so the message depends on the yardstick."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/scores.json"
+verdict = "held"
+outcome = "True by simple arithmetic on a published table (2610.36728). All 20 lengths are 1.73 to 3.0 times GM/c^2 of the smaller black hole. Only one of the 20 is a measured limit, and the rest are forecasts. Two are smaller than the hole's own radius, so the conclusion depends on the yardstick."
+prior_check = "The scorer opened 2610.36728 and 1912.09917 on 26 December 2026, but not every inspiral paper."
+no_prediction = "It says when a published limit can be trusted. It doesn't say what nature does."
 
 [[idea]]
 id = "T15-104"
@@ -705,6 +728,7 @@ spark = "At zero spin our rate is 1.40 times theirs. With two neutrino families 
 
 [[idea]]
 id = "T15-106"
+status = "dropped"
 title = "Can a horizon with area steps still have memory?"
 claim = "Evenly spaced area levels can match classical absorption up to the return time only if states of equal area are linked by motion slower than the return time."
 why = "It would tie area steps to soft hair, and say which stepped horizons can look like ordinary black holes at all."
@@ -716,3 +740,10 @@ helps = []
 spotted_in = "T15-45"
 spotted_by = "moonshot agent"
 spark = "A referee removed the line at zero area change and 0.72 of the wave came back early. Splitting that line into a slow pair brought the ordinary behaviour back."
+scores = [2, 4, 2, 4, 1, 2, 2, 1]
+scorer_notes = ["With the assumptions in its kill test this is Theorem 4 in explorations/ligo/moonshot/PROOF.md, so the kill cannot fire. Without them it is false: lines offset by half a step absorb everything until the return time, with no slow motion. The slow-pair numbers are also done. Only the link to soft hair is open."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/moonshot"
+verdict = "known"
+outcome = "Dropped. With the assumptions in its kill test, this is Theorem 4 in our own notes, so the test can't fail. Without them it's false, because lines offset by half a step escape. Only a possible link to soft hair is open."

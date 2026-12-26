@@ -5,14 +5,14 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **15 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **18 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 4 | 71.8 | 3.8 | 3.2 |
+| Held up | 6 | 61.2 | 4.2 | 2.5 |
 | Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
 | False | 2 | 61.5 | 4.0 | 2.5 |
-| Already published | 3 | 73.3 | 3.3 | 3.3 |
+| Already published | 4 | 65.0 | 3.5 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
 ## What to look for
@@ -40,3 +40,6 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |
 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](../../explorations/thousand-directions/territories/T05.md#t05-16) | 61 | 4 | 2 | False |
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
+| [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |
+| [T15-106 · Can a horizon with area steps still have memory?](../../explorations/thousand-directions/territories/T15.md#t15-106) | 40 | 4 | 1 | Already published |
+| [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](../../explorations/thousand-directions/territories/T15.md#t15-103) | 40 | 5 | 1 | Held up |

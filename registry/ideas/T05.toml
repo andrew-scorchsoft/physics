@@ -877,12 +877,15 @@ claim = "With the conserved noise kernel of the postquantum theory, the average 
 why = "The theory's most striking cosmological claim is that its noise can mimic dark matter. The sign decides it."
 first = "Find what replaces the Ito drift for the part of the conserved kernel that isn't white in time, starting with the vector part, which has negative power when frequency is below wavenumber."
 kill = "The coloured part adds a positive drift larger than the negative one from the part that is white in time."
-closest = "2407.13820 (positive sign, scale noise only, uniform universe). Opened. No version with shape noise found."
+closest = "2407.13820 (positive sign, scale noise only, uniform universe). Opened. No version with shape noise found. Also 2605.05375, opened by the scorer."
 descendant = true
 helps = ["T14", "T13"]
 spotted_in = "T05-16"
 spotted_by = "LIGO classical-gravity agent"
 spark = "Uniform noise gives five parts against minus one half, and the wave part is negative at every wavelength. Only the coloured part is left."
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["The wave part and uniform noise are already done in explorations/ligo/classical (claim 5). Only the coloured part is open, and the method for it is not yet known. The sum covers noise added to the momentum equation and leaves out the weight the action gives to energy-constraint violations. The authors find a positive mean for scale noise only (2407.13820, opened)."]
+scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T05-109"
@@ -897,6 +900,9 @@ helps = ["T17", "T13"]
 spotted_in = "T05-16"
 spotted_by = "LIGO classical-gravity agent"
 spark = "Dense matter fills a tiny fraction of space, which could offset the 10^28 excess in wave energy."
+scores = [3, 3, 2, 3, 2, 3, 3, 2]
+scorer_notes = ["The named kill cannot fire. 2203.01982 (opened) already mentions a kernel that creates diffusion only where there is mass density, and says its cosmology bound needs noise that ignores the potential. The open part is whether such a kernel passes the molecule, LIGO and wave-energy limits together, so the test needs rewriting."]
+scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T05-110"
@@ -905,12 +911,15 @@ claim = "Within the local tensor structure of the postquantum theory, data force
 why = "Turns a list of failed cut-offs into one general limit that any future version of the theory must meet."
 first = "Minimise the ratio of light-cone noise to static noise over all positive kernels, subject to the molecule floor, short-range force tests, LISA Pathfinder and today's wave energy."
 kill = "A kernel without a preferred frame, or with a smooth change of less than 10 powers of ten, that meets all four."
-closest = "2611.38148 does the Newtonian, wavenumber-only version. Opened."
+closest = "2611.38148 does the Newtonian, wavenumber-only version. Opened. Also 2605.05375, opened by the scorer."
 descendant = true
 helps = ["T17", "T04"]
 spotted_in = "T05-16"
 spotted_by = "LIGO classical-gravity agent"
 spark = "The three simplest cut-offs fail by 28 powers of ten, by 16, and outright."
+scores = [3, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Testable as a small optimisation, but the 20 powers have no band width attached, and a result between 10 and 20 powers is neither a pass nor a kill. Much of the answer follows from the 10^28 and 10^16 excesses already in explorations/ligo/classical (claim 4)."]
+scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T05-111"
@@ -919,9 +928,12 @@ claim = "In the postquantum theory the noise strength can't grow by the factor o
 why = "It's the main escape left once the 2025 sodium clusters and LIGO are combined. If it's shut, the local theory is contradicted under every reading except a wave-packet volume that its own action doesn't give."
 first = "Work out the one-loop running for the real, stochastic action with matter, including the sign change 2402.17844 expects, and check that it stays of order D squared."
 kill = "A term in the running that is linear in D, or a strong-coupling scale between a nanometre and a kilometre."
-closest = "2402.17844 (says the diffusion may grow at short distance, further work needed) and 1403.4226 (running in quadratic gravity). Both opened. No calculation for the stochastic theory found."
+closest = "2402.17844 (says the diffusion may grow at short distance, further work needed) and 1403.4226 (running in quadratic gravity). Both opened. No calculation for the stochastic theory found. Also 2605.05375, opened by the scorer."
 descendant = true
 helps = ["T17"]
 spotted_in = "T05-16"
 spotted_by = "LIGO classical-gravity agent"
 spark = "Borrowing the running of quadratic gravity, D changes by one part in 10^66 between LIGO's scale and the clusters'."
+scores = [2, 2, 2, 3, 2, 3, 2, 2]
+scorer_notes = ["Only a one-loop version can be tested, and there the answer is close to power counting: a change of order D squared, or 1 part in 10^66. The authors expect a new scale from strong running that could sit anywhere (2402.17844, opened), and no one-loop sum can rule that out. The claim that it cannot grow is therefore untestable as worded."]
+scored_by = "independent scorer, LIGO round"
