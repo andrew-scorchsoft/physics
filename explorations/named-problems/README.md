@@ -1,0 +1,35 @@
+# Solving problems that physicists say are open
+
+**Started 26 December 2026. Nothing here meets the bar yet.**
+
+Another session is building [a list of open problems named in papers](https://github.com/andrew-scorchsoft/physics/blob/claude/loving-einstein-edef49/OPEN-PROBLEMS.md). This folder is about solving some of them. The Q numbers are that list's.
+
+## What we're trying to do
+
+We want a real step forward, ideally towards unification. Our own 1,000 ideas mostly turned out to be published, trivial or false. A problem from a paper fixes one of those faults: we know somebody wants the answer. It doesn't fix the other two. It may have been solved since, or its answer may be easy and unimportant.
+
+So we picked by four tests, before any scoring:
+
+1. **An answer changes what someone does next.** Mostly that means how quantum theory and gravity fit together.
+2. **One finite calculation or argument can decide it.** We skipped famous problems that need a new idea nobody has had, and anything that needs a supercomputer.
+3. **"No" is as useful as "yes".**
+4. **No live branch is working on it.**
+
+## The eight candidates
+
+| Problem | Asked in | What would decide it |
+| --- | --- | --- |
+| Q0070 · Does the Page geometry have exactly one unstable direction? | 2504.00900 | The full spectrum of one operator |
+| Q0232 · Do black holes make distant signals as weak as they can be? | 2601.22077 | A proof, or matter that makes them weaker |
+| Q0097 · Does entanglement across time obey strong subadditivity? | 2507.17847 | Free particles, where the answer can be calculated |
+| Q0389 · Can every particle state be made at one point on the edge of flat space? | 2311.09869 | A proof, or a state that can't be |
+| Q0031 · Can waves on a discrete spacetime evolve without blowing up? | 1903.11544 | Search one known family of wave equations |
+| Q0059 · How coarse must discrete spacetime be to suppress webs that aren't spacetime? | 2405.14059 | An exact sum over two-layer webs |
+| Q0214 · Why do some five-dimensional string theories always have an even number of forces? | 2309.15152 | A hidden consistency condition, or an odd example |
+| Q0282 · Is total energy still positive when light and electrons have negative energy in places? | 2612.03733 | Known energy limits for those fields |
+
+## How we work
+
+1. **Search and try to kill.** One agent opens the source and the closest papers, then says whether the problem is open and worth it. It doesn't try to solve it.
+2. **Solve.** A different agent works on each survivor.
+3. **Referee.** A third agent gets the claim, not the reasoning, and tries to break it.
