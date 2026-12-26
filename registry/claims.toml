@@ -114,10 +114,10 @@ where = "Eq. (143) and the conclusion"
 says = "Gives a sharp area limit in a broad class and asks how closely stable charged solutions can approach it."
 verdict = "partly-answered"
 strength = "proof"
-finding = "In our class there's a strict gap. For the Figure 53 example the best limit lies between 73.45% and 75.40%, against 77.56%."
-evidence = ["R17", "R18"]
+finding = "For Figure 53 the best limit in our homogeneous scalar test lies between 74.7664% and 75.09%, against 77.56% geometrically. Even a fixed theory can give different areas."
+evidence = ["R17", "R18", "R56", "R57", "R58", "R62", "R63", "R64"]
 fair = "The original limit isn't contradicted. The preprint also has the uncharged instability argument first."
-change = "A stable charged brane in the class above 75.40% for the same readings."
+change = "A brane passing the stated test at or above 75.09% for these readings, or a failure of the reconstructed solutions."
 
 [[claim]]
 id = "C09"

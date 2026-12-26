@@ -119,10 +119,10 @@ Science moves when people check each other's work. This page records published c
 
 - **Source:** [Mohsenvand (2026)](https://arxiv.org/abs/2612.01537v2), Eq. (143) and the conclusion
 - **What they say:** Gives a sharp area limit in a broad class and asks how closely stable charged solutions can approach it.
-- **What we found:** In our class there's a strict gap. For the Figure 53 example the best limit lies between 73.45% and 75.40%, against 77.56%.
+- **What we found:** For Figure 53 the best limit in our homogeneous scalar test lies between 74.7664% and 75.09%, against 77.56% geometrically. Even a fixed theory can give different areas.
 - **In fairness:** The original limit isn't contradicted. The preprint also has the uncharged instability argument first.
-- **Evidence:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
-- **What would change our mind:** A stable charged brane in the class above 75.40% for the same readings.
+- **Evidence:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18), [R56](RESULTS.md#r56), [R57](RESULTS.md#r57), [R58](RESULTS.md#r58), [R62](RESULTS.md#r62), [R63](RESULTS.md#r63), [R64](RESULTS.md#r64)
+- **What would change our mind:** A brane passing the stated test at or above 75.09% for these readings, or a failure of the reconstructed solutions.
 
 <a id="c09"></a>
 ### C09 · Growing modes of conformal black branes

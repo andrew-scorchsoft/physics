@@ -79,12 +79,25 @@ None of this says whether a result matters, or whether specialists already know 
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
+| [R56](#r56) | For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R57](#r57) | Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R58](#r58) | For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R62](#r62) | Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R63](#r63) | Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R65](#r65) | If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [G11](PAPERS.md#g11) |
 | [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [G11](PAPERS.md#g11) |
 | [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
 | [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 | [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [G10](PAPERS.md#g10) |
+| [R73](#r73) | Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
+| [R74](#r74) | With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear/bounds) |
+| [R75](#r75) | In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
+| [R78](#r78) | Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R79](#r79) | The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R81](#r81) | With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R92](#r92) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
 
 ## Details
@@ -611,6 +624,72 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
 - **Source:** [notes](explorations/fat-graviton)
 
+<a id="r56"></a>
+### R56 · ✅ Proved
+
+**For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term.**
+
+- **Why:** An early charge deficit tightens the upper comparison. A thin scalar shell gives a smooth family with an exact fit. Integer intervals bound the errors in both calculations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The supremum is still unknown. Stability here tests the homogeneous scalar block at fixed flux. An engineered example passing that test could fail another.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)
+
+<a id="r57"></a>
+### R57 · ✅ Proved
+
+**Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference.**
+
+- **Why:** Join two scalar profiles of opposite sign with matching couplings at zero. A third work setting separates this pair. Both pass the homogeneous scalar test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The theory was designed for the example. Other observables, including the chemical potential, distinguish these states.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)
+
+<a id="r58"></a>
+### R58 · ✅ Proved
+
+**For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas.**
+
+- **Why:** Change one branch beyond the observed region and adjust two parameters to keep the horizon equation and the chemical potential. Strict stability inequalities on that region survive.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)
+
+<a id="r62"></a>
+### R62 · ✅ Proved
+
+**Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential.**
+
+- **Why:** Continue both solutions under changes of the law, control each sample, then restore the data exactly after polynomial approximation. Two specified readings alone also admit an analytic pair with a gap above 10.48 percentage points, with different chemical potentials.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The law can depend on the list. Only the homogeneous scalar form is tested. This is an existence proof. We give no explicit polynomial coefficients.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)
+
+<a id="r63"></a>
+### R63 · ✅ Proved
+
+**Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices.**
+
+- **Why:** Sontag's identification principle applies through the one free boundary parameter. For two different areas, the analytic curves cross only at isolated points.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is an application of a known principle. The exceptional set depends on the law, and the proof gives no tolerance to noise.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)
+
+<a id="r64"></a>
+### R64 · ✅ Proved
+
+**An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference.**
+
+- **Why:** Analytic continuation gives uniqueness. A change beyond the observing range, followed by analytic approximation preserving the two horizon radii, gives the sequence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The laws vary along this sequence. The area difference may shrink when the chosen range increases.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)
+
 <a id="r65"></a>
 ### R65 · ✅ Proved
 
@@ -667,6 +746,76 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps.
 - **Used in:** [C14](CLAIMS.md#c14)
 - **Source:** [G10](PAPERS.md#g10)
+
+<a id="r73"></a>
+### R73 · 🔗 Conditional
+
+**Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta.**
+
+- **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed.
+- **Source:** [notes](explorations/stable-shear)
+
+<a id="r74"></a>
+### R74 · 🔗 Conditional
+
+**With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases.**
+
+- **Why:** Interpolation removes the time offset and two decaying terms. A small early time shift followed by a late area change attains the leading uncertainty even for the whole noisy record.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires exact work targets, a specified regular coordinate, common thermodynamic parameters and the linear mode assumptions. The laws vary. In a fixed Reissner–Nordström family the answer is different.
+- **Source:** [notes](explorations/stable-shear/bounds)
+
+<a id="r75"></a>
+### R75 · 🔗 Conditional
+
+**In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range.**
+
+- **Why:** Near a weak scalar profile, a weighted Schur complement stays positive through the boundary. Vary the horizon after the last observation and apply the G09 continuation with the stronger bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair.
+- **Source:** [notes](explorations/stable-shear)
+
+<a id="r78"></a>
+### R78 · 🔗 Conditional
+
+**Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions.**
+
+- **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r79"></a>
+### R79 · 🔗 Conditional
+
+**The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale.**
+
+- **Why:** The energy of each real wave projection increases inwards. A second argument controls the difference of two imaginary-frequency radial flows. The existing two-frequency area ceiling is due to Mohsenvand.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The quantitative lower bounds use a cap on q at the horizon, a known nonextremal parameter g and the massless shear wave equation. Frequency resolution or long causal records are required.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r80"></a>
+### R80 · 🔗 Conditional
+
+**One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows.**
+
+- **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r81"></a>
+### R81 · 🔗 Conditional
+
+**With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record.**
+
+- **Why:** Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption.
+- **Source:** [G12](PAPERS.md#g12)
 
 <a id="r92"></a>
 ### R92 · 🔢 Numerical
