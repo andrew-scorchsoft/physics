@@ -295,134 +295,152 @@
 <a id="q0838"></a>
 ### Q0838 · How can a gravity-uniting theory tell its four particle families apart?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One proposal puts gravity and the other forces into a single symmetry group called SO(2,16), and it naturally gives four families of matter particles. But the four come out as identical copies, while real families have different masses. What mechanism separates them, and what happens to the fourth family that nobody has seen?
 - **In the authors' words:** "Separating the four families into distinct flavours therefore remains an open problem" [2608.24165](https://arxiv.org/abs/2608.24165) (2026), Fuzzy Gravity.
 - **What would settle it:** A worked-out symmetry breaking in this model that gives the known families different masses and makes the fourth heavy enough to have escaped detection, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched all recent papers on SO(2,16) unification. They work on the symmetry breaking for gravity (2611.19338, 2609.29590), not on separating the families. Looked on 2026-12-26.
 - **Also named in:** [2511.19645](https://arxiv.org/abs/2511.19645)
+- **Later papers opened:** [2611.19338](https://arxiv.org/abs/2611.19338), [2609.29590](https://arxiv.org/abs/2609.29590), [2606.13820](https://arxiv.org/abs/2606.13820)
 
 <a id="q0839"></a>
 ### Q0839 · Which geometric shape attached to every point of space could produce all the forces?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The forces can be described as geometry, with a small abstract space (a fibre) attached to every point of spacetime. In the Standard Model the symmetries of that fibre are put in by hand to match experiment. Is there a natural choice of fibre, such as spacetime's own tangent space, whose symmetries give exactly the known forces?
 - **In the authors' words:** "which specific fibre manifold could be the basis for a unified theory of the fundamental forces?" [2207.14557](https://arxiv.org/abs/2207.14557) (2022), Abstract or front matter.
 - **What would settle it:** A geometric construction whose fibre symmetries give the Standard Model's forces and particle charges without assuming them, or a no-go proof for the tangent-space version.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for fibres that give the Standard Model forces. 2610.35778, by the source's author, extends the tangent-space idea but puts the threefold structure in by hand. Looked on 2026-12-26.
+- **Later papers opened:** [2610.35778](https://arxiv.org/abs/2610.35778)
 
 <a id="q0842"></a>
 ### Q0842 · Why does the weak force act only on left-handed particles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Causal fermion systems are a proposed theory of everything in which spacetime and forces come from minimising one quantity, the causal action. At present the left-right lopsidedness of the weak force is put in by hand. Does the minimising rule itself force that lopsidedness?
 - **In the authors' words:** "it would be desirable to explain the chiral symmetry breaking from the interactions as described by the causal action principle" [2403.00360](https://arxiv.org/abs/2403.00360) (2024), Chiral Symmetry Breaking.
 - **What would settle it:** A demonstration that minimisers of the causal action with the right particle content are lopsided, or a left-right symmetric state with an equal or lower action.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a derivation of left-handedness from the causal action. 2609.24888 limits the allowed gauge groups but starts from separate left and right parts. Looked on 2026-12-26.
+- **Later papers opened:** [2609.24888](https://arxiv.org/abs/2609.24888), [2403.00360](https://arxiv.org/abs/2403.00360)
 
 <a id="q0856"></a>
 ### Q0856 · Does a Higgs that shapes the expanding universe survive in quantum theory?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In one model, gravity isn't basic: the graviton is built from ordinary fields, and the Higgs field's value shifts as the universe expands and pushes back on it. That was found with classical equations. Does the same pattern appear when the fields are treated as quantum?
 - **In the authors' words:** "the long-distance limit of the present model contains a composite graviton; whether the classical backreaction pattern found here survives quantization is an open question" [2608.23891](https://arxiv.org/abs/2608.23891) (2026), Conclusions and outlook.
 - **What would settle it:** A quantum calculation of the Higgs value and its effect on the expansion in this emergent gravity model.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source is an August 2026 preprint with no citing papers found. Our searches for a quantum version of the calculation gave nothing. Looked on 2026-12-26.
+- **Later papers opened:** [2608.23891](https://arxiv.org/abs/2608.23891)
 
 <a id="q0859"></a>
 ### Q0859 · Can a sea of tangled quantum bits produce the left-handed weak force?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Light and electron-like particles can both emerge from a network of entangled quantum bits, known as a string-net. The weak force is harder because it acts only on left-handed particles, and that is hard to build on any grid. Can the full Standard Model emerge this way?
 - **In the authors' words:** "Chiral degrees of freedom remain a more open issue here, perhaps related to issues of how to include chiral fermions on the lattice." [2110.00241](https://arxiv.org/abs/2110.00241) (2021), String-net condensation.
 - **What would settle it:** An explicit grid of quantum bits whose low-energy behaviour includes left-handed particles coupled to a weak-type force with no unwanted mirror partners.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.33953 claims a grid model of one-sided matter with SU(5) forces, and says it also works for the Standard Model's, with mirror partners made heavy. Forces and particles are put in, not emerging from quantum bits. Looked on 2026-12-26.
+- **Later papers opened:** [2612.33953](https://arxiv.org/abs/2612.33953), [2601.04304](https://arxiv.org/abs/2601.04304), [2505.20436](https://arxiv.org/abs/2505.20436), [2603.15985](https://arxiv.org/abs/2603.15985)
+- **Note from the check:** Would be close to solved if it holds, but it's a five-day-old unchecked preprint whose long proofs were mostly written by AI.
 
 <a id="q0866"></a>
 ### Q0866 · What is the stable resting state of a universe with a hidden extra dimension?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The oldest way to unify gravity and electromagnetism adds a tiny curled-up dimension. For it to describe our world, that arrangement must settle back after any small disturbance. Which shapes of large and hidden space are truly stable under Einstein's equations?
 - **In the authors' words:** "Identifying the ground state of Kaluza-Klein theory has been a long-standing open problem, which may be considered in different contexts." [1804.04934](https://arxiv.org/abs/1804.04934) (2018), Kaluza-Klein Spacetimes.
 - **What would settle it:** A proof of stability, or a growing disturbance, for each class of large space combined with each hidden shape.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Stability is proved for flat space with supersymmetric hidden shapes in high dimensions (2006.00824) and for four flat dimensions plus a circle (2307.15267). Other shapes remain open. Looked on 2026-12-26.
+- **Later papers opened:** [2006.00824](https://arxiv.org/abs/2006.00824), [2307.15267](https://arxiv.org/abs/2307.15267), [1901.07271](https://arxiv.org/abs/1901.07271)
+- **Note from the check:** Really a list of problems, one per shape.
 
 <a id="q0874"></a>
 ### Q0874 · Can all kinds of matter come from the shape of extra dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In one theory with extra dimensions, empty higher-dimensional space looks to us like space containing matter. So far this trick only makes light-like matter, whose pressures exactly balance its energy. Can pure geometry also produce ordinary matter with mass?
 - **In the authors' words:** "creation of other matter, especially with non-zero trace remains a very important open problem" [hep-th/0611188](https://arxiv.org/abs/hep-th/0611188) (2006), discussions and conclusion.
 - **What would settle it:** An exact empty solution in higher dimensions that looks to us like massive matter, or a proof that the trick can't give it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** An older theorem says any four-dimensional spacetime, with any matter, fits locally into an empty five-dimensional one (gr-qc/0302015). That uses a large extra dimension, not the source's compact ones. Looked on 2026-12-26.
+- **Later papers opened:** [gr-qc/0302015](https://arxiv.org/abs/gr-qc/0302015)
+- **Note from the check:** True almost trivially if any extra dimension is allowed; needs restating for compact ones.
 
 <a id="q0875"></a>
 ### Q0875 · What deeper theory lies behind extra dimensions that all particles can enter?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In 'universal extra dimensions' every known particle can move in a tiny extra dimension, which gives a natural dark matter candidate. But the model stops making sense at energies not far above today's colliders. What complete theory, such as string theory, could it come from, and would that theory keep the dark matter stable?
 - **In the authors' words:** "It would be highly desirable to encompass the UED framework in a theoretically motivated high-energy completion" [hep-ph/0701197](https://arxiv.org/abs/hep-ph/0701197) (2007), Conclusions.
 - **What would settle it:** A consistent high-energy model that reduces to universal extra dimensions, with its predicted dark matter mass and decay rate.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for string or other complete versions of universal extra dimensions and found none. Recent work studies its high-energy behaviour at one loop (2612.00123). Looked on 2026-12-26.
+- **Later papers opened:** [2612.00123](https://arxiv.org/abs/2612.00123)
 
 <a id="q0887"></a>
 ### Q0887 · Is it a coincidence that forces and gravity break down at the same energy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If a weak force comes with a tower of charged particles, both that force and gravity stop being simple at the same high energy. That hints that both might emerge from one strongly interacting theory. The same energy turned up in an unrelated study of photons with a tiny mass, so is there one reason behind it all?
 - **In the authors' words:** "the UV cutoffs for gauge theory and gravity are at parametrically the same energy scale" ... "It would be very interesting to understand whether this is a coincidence or something deeper." [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Emergence.
 - **What would settle it:** A single argument that gives the shared energy scale in both settings, or an example in which the scales come apart.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1712.01868 shows why the scales agree when there is a tower of charged particles. We searched for one argument that also covers a photon with tiny mass and found none. Looked on 2026-12-26.
+- **Later papers opened:** [1712.01868](https://arxiv.org/abs/1712.01868)
+- **Note from the check:** The first half was known before the source.
 
 <a id="q0908"></a>
 ### Q0908 · What fixes the hidden number that sets particle masses in unified theories?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In some unified theories, all quark and lepton masses depend on one number that describes the shape of a hidden space. Today that number is simply adjusted until the masses fit. Is there a mechanism that forces it to the value needed?
 - **In the authors' words:** "The mechanism of moduli stabilization is still an open question at present, consequently we treat the modulus" [2108.09655](https://arxiv.org/abs/2108.09655) (2021), Numerical analysis.
 - **What would settle it:** An energy function for the hidden shape, derived from a specific theory, whose lowest point falls at the value the masses need.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2201.02020 and later work find energy functions whose lowest points sit near useful special values. We found none derived from a specific theory that also fits all the masses. Looked on 2026-12-26.
 - **Also named in:** [2206.14675](https://arxiv.org/abs/2206.14675)
+- **Later papers opened:** [2201.02020](https://arxiv.org/abs/2201.02020), [2304.14437](https://arxiv.org/abs/2304.14437), [2601.09542](https://arxiv.org/abs/2601.09542), [2512.24804](https://arxiv.org/abs/2512.24804), [2611.23381](https://arxiv.org/abs/2611.23381)
 
 <a id="q0909"></a>
 ### Q0909 · Does quantum gravity disturb the mass patterns that unified theories predict?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Unified theories predict simple links between the masses of quarks and electron-like particles. Extra terms from quantum gravity could spoil those links by about one part in a hundred, which is far bigger than the electron's own tiny coupling. Are such terms present, and if not, what forbids them?
 - **In the authors' words:** "It is an open question if quantum gravity introduces GUT non-singlets at the Planck scale which couple to ordinary matter." [1811.02895](https://arxiv.org/abs/1811.02895) (2018), Yukawa Couplings in SO(10) GUTs.
 - **What would settle it:** A calculation of these extra terms in a string or other quantum gravity model that contains an SO(10) unified force.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for these extra mass terms in string models with SO(10). 2607.18382 studies predicted mass links without computing string corrections. Looked on 2026-12-26.
+- **Later papers opened:** [2607.18382](https://arxiv.org/abs/2607.18382)
 
 <a id="q0913"></a>
 ### Q0913 · Which matter patterns are allowed if the weak force is part of a superalgebra?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The left-right lopsided quarks and leptons fit neatly into a structure called SU(2/1), which joins the weak force and the Higgs. Quantum consistency then demands four balance conditions, and the known particles satisfy them. What other sets of particles, for any such structure, satisfy all four?
 - **In the authors' words:** "the general classification of all the chiral representations of the simple superalgebras satisfying the four equations" [2005.04754](https://arxiv.org/abs/2005.04754) (2020), The chiral scalar-Fermion minimal coupling.
 - **What would settle it:** A complete list from the algebra, which a computer search could begin.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.12244 shows that, for the simplest case, all four balance conditions reduce to one: the hypercharges must add up to zero. We found no list for other structures. Looked on 2026-12-26.
+- **Later papers opened:** [2612.12244](https://arxiv.org/abs/2612.12244), [2404.08641](https://arxiv.org/abs/2404.08641)
+- **Note from the check:** Six-page December 2026 preprint by the source's author.
 
 <a id="q0914"></a>
 ### Q0914 · Does a theory joining Higgs and weak force fail at the second quantum step?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A structure called SU(2/1) fits the Higgs, the weak force and three particle families together, and its quantum flaws cancel between quarks and leptons at first order. At the next order the strong force acts only on the quarks and seems to upset the balance. Is that fatal, or can something restore it?
 - **In the authors' words:** "the balance between the leptons and the quarks necessary to cancel the scalar anomalies does not seem to be preserved at the 2-loop level" ... "An open problem is to see if this is a genuine obstruction, and if so, can the symmetry can be restored" [2005.04754](https://arxiv.org/abs/2005.04754) (2020), Limitations of the model.
 - **What would settle it:** A two-loop calculation of the leftover imbalance, with a check of whether any of the proposed additions removes it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a two-loop calculation in this theory and found none. The author's later papers stay with anomalies and structure (2404.08641, 2612.12244). Looked on 2026-12-26.
+- **Later papers opened:** [2404.08641](https://arxiv.org/abs/2404.08641), [2612.12244](https://arxiv.org/abs/2612.12244)
 
 <a id="q0945"></a>
 ### Q0945 · Can realistic string models without supersymmetry avoid particles with odd fractional charges?

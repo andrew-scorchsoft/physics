@@ -1172,10 +1172,12 @@ year = 2001
 cites = 62
 settled_by = "An explicit string background whose open strings fill out each leftover algebra, or an argument that none can exist."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string pictures of the leftover algebras. hep-th/0504006 describes branes with the threefold twist on group spaces, but not a background that produces the algebra."
+looked = "2026-12-26"
 context = "action on a covering string theory"
+latest = ["hep-th/0504006"]
+flag = "The threefold-twist branes are an overlooked starting point"
 
 [[problem]]
 id = "Q0853"
@@ -1188,9 +1190,10 @@ year = 2019
 cites = 9
 settled_by = "An explicit string or M-theory solution containing one of these geometries, or a proof that the equations forbid it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string or M-theory solutions containing these rescaled spacetimes and found nothing."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0861"
@@ -1203,9 +1206,11 @@ year = 2020
 cites = 39
 settled_by = "An explicit ten- or eleven-dimensional construction of the SO(8)xSO(8) theory, or a proof that it has none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2206.03507 proves the largest compact force group available from ten or eleven dimensions is SO(9), and says this rules out the SO(8)xSO(8) theories. The proof covers standard (consistent) truncations only."
+looked = "2026-12-26"
+latest = ["2206.03507", "2306.12487"]
+flag = "A less standard origin isn't excluded"
 
 [[problem]]
 id = "Q0862"
@@ -1218,10 +1223,11 @@ year = 2020
 cites = 39
 settled_by = "A formula for the vibration energies that explains which patterns are unstable."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a formula for these vibration energies and found none. 2607.24914 gives new perturbation tools for such spaces, but not this pattern."
+looked = "2026-12-26"
 context_after = "why do tachyons only appear in the symmetric representations"
+latest = ["2607.24914"]
 
 [[problem]]
 id = "Q0863"
@@ -1234,9 +1240,10 @@ year = 2020
 cites = 39
 settled_by = "A calculation of the energy cost beyond first order, or an explicit family of exact solutions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for finite versions of the 27 reshapings, or their cost at the next order, and found neither. 2607.24914 may supply the method."
+looked = "2026-12-26"
+latest = ["2607.24914"]
 
 [[problem]]
 id = "Q0869"
@@ -1249,9 +1256,11 @@ year = 2021
 cites = 3
 settled_by = "A gluing rule that works for every allowed flux and gives back ordinary spacetime with its fields."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1912.07089 and 2007.04969 give a global gluing for string theory's basic flux. We found no general version covering M-theory's fluxes."
+looked = "2026-12-26"
+latest = ["1912.07089", "2007.04969"]
+flag = "Partial answer is older than the source"
 
 [[problem]]
 id = "Q0870"
@@ -1264,9 +1273,11 @@ year = 2021
 cites = 3
 settled_by = "The same calculation for the superstring, including its fermions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the superstring version of this energy shift and found nothing."
+looked = "2026-12-26"
+latest = []
+flag = "Small, well-defined calculation"
 
 [[problem]]
 id = "Q0876"
@@ -1279,9 +1290,11 @@ year = 2004
 cites = 106
 settled_by = "A string construction that gives the theory with finite-strength gravity in six dimensions, or a consistency argument that excludes it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "hep-th/0308026 derives the theory from strings, but with an infinite hidden space and so no finite gravity. 2607.21311 lists related consistent models. We found no finite version or exclusion."
+looked = "2026-12-26"
+latest = ["hep-th/0308026", "2607.21311", "2310.16899"]
+flag = "The partial derivation is older than the source"
 
 [[problem]]
 id = "Q0880"
@@ -1294,10 +1307,12 @@ year = 2019
 cites = 25
 settled_by = "A solution with localised planes that meets the light-ray condition at every point, or a proof that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1902.08209 rules out one classical class, though others dispute it, and 2406.01690 finds that the next corrections don't rescue it. We found no general proof or accepted localised solution."
+looked = "2026-12-26"
 context = "the constraints must be satisfied point-by-point throughout the extra dimensions so that the NEC must be violated at every point"
+latest = ["1902.08209", "2406.01690", "2403.09873"]
+flag = "Disputed area"
 
 [[problem]]
 id = "Q0892"
@@ -1310,10 +1325,11 @@ year = 2019
 cites = 68
 settled_by = "A calculation that includes the tower and the instanton effects and reproduces, or fails to reproduce, the known distances."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1904.04848 shows that instantons change the distances and can make them finite, and 1912.02218 follows the lightest strings. We found no full derivation of the distances from towers."
+looked = "2026-12-26"
 context_after = "infinite distances in moduli space could be emergent"
+latest = ["1904.04848", "1912.02218", "2404.01371"]
 
 [[problem]]
 id = "Q0894"
@@ -1326,9 +1342,10 @@ year = 2021
 cites = 55
 settled_by = "A proof for hidden spaces where every loop can be shrunk, or one such space that breaks the rule, found by counting its wrapped membranes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2502.14951 links the known failures to fractional monopoles, and 2603.04494 suggests a limit on how badly the rule can fail. Neither proves the case with no folds."
+looked = "2026-12-26"
+latest = ["2502.14951", "2603.04494"]
 
 [[problem]]
 id = "Q0896"
@@ -1341,10 +1358,11 @@ year = 2021
 cites = 55
 settled_by = "The geometric form of the rule, tested on many known Calabi-Yau spaces."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a geometric form of the string version. 2603.11173 says a study of strings in these spaces hasn't been done."
+looked = "2026-12-26"
 context = "the mild WGC for strings should have interesting, testable consequences in such theories"
+latest = ["2603.11173"]
 
 [[problem]]
 id = "Q0901"
@@ -1357,9 +1375,10 @@ year = 2010
 cites = 80
 settled_by = "A general argument for the sign of the term, or a second example in which it is negative."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the sign of this term in other examples or a general argument, and found nothing."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0903"
@@ -1372,10 +1391,12 @@ year = 2025
 cites = 21
 settled_by = "A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a numerical solution of the three linked equations. 2309.04026 covers most of the other vibrations, and we found nothing later than the source."
+looked = "2026-12-26"
 context = "the potential cannot be put in a symmetric form with the techniques used in the other cases"
+latest = ["2309.04026", "2511.04367"]
+flag = "Small numerical job"
 
 [[problem]]
 id = "Q0905"
@@ -1388,9 +1409,10 @@ year = 2026
 cites = 1
 settled_by = "A proof that more supersymmetry forces the hidden dimensions to be large, or an example with more supersymmetry and tiny ones."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2203.05559 rules out some four-dimensional cases with extra supersymmetry by assuming the weak gravity conjecture. 2604.26755 proposes three-dimensional candidates with more supersymmetry, not confirmed as full string solutions."
+looked = "2026-12-26"
+latest = ["2203.05559", "2604.26755", "2611.13130"]
 
 [[problem]]
 id = "Q0910"
@@ -1403,9 +1425,11 @@ year = 2020
 cites = 35
 settled_by = "A definition from which quantities can be calculated directly and which reproduces the known exact results."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a working definition of the theory on a stack of five-branes. 2612.15657 covers only charge rules when the branes are apart."
+looked = "2026-12-26"
+latest = ["2612.15657"]
+flag = "One of the largest open problems in the field; too big as worded"
 
 [[problem]]
 id = "Q0911"
@@ -1418,10 +1442,12 @@ year = 2020
 cites = 35
 settled_by = "A derivation of all the correction terms for this field, checked against supersymmetry and against the cancellation of quantum flaws on five-branes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.29286 gives all the leading correction terms, including those for the three-form field, and tests them on five-branes. It doesn't discuss combining them with the shifted allowed values."
+looked = "2026-12-26"
 context = "shifted flux quantization of the C-field"
+latest = ["2612.29286", "2002.07737"]
+flag = "December 2026 preprint nobody has checked; nearly solved if it holds"
 
 [[problem]]
 id = "Q0912"
@@ -1434,9 +1460,10 @@ year = 2020
 cites = 33
 settled_by = "A full quantum theory built on that rule that gives a known M-theory result it wasn't designed to give, or a condition it gets wrong."
 also = ["1904.10207", "2002.07737", "1903.02834"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Follow-up papers extend the rule to five-branes and other settings (2612.15657, 2609.16141). All we opened are by the same circle, and none gives an independent new test."
+looked = "2026-12-26"
+latest = ["2612.15657", "2609.16141", "2609.36048"]
 
 [[problem]]
 id = "Q0915"
@@ -1449,10 +1476,12 @@ year = 2025
 cites = 7
 settled_by = "A direct calculation of the twist of full ten-dimensional supergravity, compared with the simpler theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.41012 proves the matching claim for a sister theory, type IIB, in flat space. For the theory with forces it's still a conjecture (2602.04658, 2604.25803). 2508.06398 provides a starting point."
+looked = "2026-12-26"
 context = "exhibits an anomaly that factorises as in"
+latest = ["2612.41012", "2602.04658", "2604.25803", "2508.06398"]
+flag = "The type IIB method may carry over directly"
 
 [[problem]]
 id = "Q0916"
@@ -1465,9 +1494,10 @@ year = 2025
 cites = 7
 settled_by = "A derivation of the changed equations from the first string corrections, or a proof that they are equivalent to the stability condition."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a derivation from string corrections. 2604.12055 and 2611.07178 study changed equations without deriving them that way."
+looked = "2026-12-26"
+latest = ["2604.12055", "2611.07178"]
 
 [[problem]]
 id = "Q0917"
@@ -1480,10 +1510,12 @@ year = 2025
 cites = 7
 settled_by = "A complete interacting action whose small-change limit matches the known corrected version and which is free of quantum flaws."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1806.08367 gives the action for finite changes without quantum corrections, and 2306.10106 computes the one-loop version. We found no complete quantum-corrected action for finite changes."
+looked = "2026-12-26"
 context_after = "This is closely related to understanding the full"
+latest = ["1806.08367", "2306.10106", "2611.07178"]
+flag = "Partial answers are older than the source"
 
 [[problem]]
 id = "Q0918"
@@ -1496,10 +1528,11 @@ year = 2022
 cites = 136
 settled_by = "A survey of strongly coupled string models that measures how far quantum gravity shifts each axion."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Recent surveys cover axion couplings in F-theory (2511.20458) and axion quality in weakly coupled heterotic models (2509.03578). We found none that measure the quality at strong force."
+looked = "2026-12-26"
 context = "large hierarchies among instanton actions lead to exponential suppression of dangerous PQ-violating effects"
+latest = ["2511.20458", "2509.03578"]
 
 [[problem]]
 id = "Q0920"
@@ -1512,9 +1545,10 @@ year = 2026
 cites = 0
 settled_by = "A proof for a class of string-derived functions, or a computer search that finds many unexplained tiny values."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is a December 2026 preprint. We searched for proofs or computer searches about nearly zero values and found nothing beyond it."
+looked = "2026-12-26"
+latest = ["2612.15655"]
 
 [[problem]]
 id = "Q0921"
@@ -1527,10 +1561,11 @@ year = 2026
 cites = 0
 settled_by = "A count of such solutions for explicit families, as the allowed flux grows."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Small values have been built in F-theory (2103.03003) and exact zeros listed for one case (2404.12422). We found no count as the allowed flux grows."
+looked = "2026-12-26"
 context = "their distribution at various boundaries is less understood"
+latest = ["2103.03003", "2404.12422", "2603.04941"]
 
 [[problem]]
 id = "Q0927"
@@ -1543,9 +1578,11 @@ year = 2018
 cites = 16
 settled_by = "A count of string solutions with a small Higgs mass and small vacuum energy, sorted by the energy at which supersymmetry breaks."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Papers disagree. 2007.04327 finds the count depends on how hidden sizes are fixed, while 2402.17859 favours low-energy supersymmetry. We found no count of actual solutions."
+looked = "2026-12-26"
+latest = ["2007.04327", "2402.17859", "2610.29978"]
+flag = "Disputed; depends on assumed statistics"
 
 [[problem]]
 id = "Q0929"
@@ -1558,10 +1595,11 @@ year = 2023
 cites = 53
 settled_by = "An explicit second-order comparison in the models that disagree, with a rule that explains the difference."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2212.10286 links the topological string to black hole entropy where its method is valid. We found no second-order comparison that explains the models that disagree."
+looked = "2026-12-26"
 context = "the relation between the topological string free energy and the prepotential of the supergravity effective action"
+latest = ["2212.10286", "2401.12816", "2306.08673"]
 
 [[problem]]
 id = "Q0947"

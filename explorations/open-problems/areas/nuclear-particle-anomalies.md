@@ -443,19 +443,21 @@
 <a id="q0924"></a>
 ### Q0924 · Why do light nuclei nearly look the same at different scales?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Protons and neutrons attract each other with almost exactly the strength at which a two-particle bound state is on the edge of forming. This gives light nuclei an approximate repeating pattern at different sizes. Does it follow from the theory of quarks, or is it an accident of the quark masses?
 - **In the authors' words:** "it is unclear how the symmetry emerges in QCD" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unclear naturalness?.
 - **What would settle it:** Lattice calculations of nuclear forces at several quark masses that show when and why the near-critical strength appears.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for the quark-level cause of the near-critical force. 2511.12522 and 2504.13353 show how it simplifies nuclear forces but don't derive it. We found no conclusive lattice study. Looked on 2026-12-26.
+- **Later papers opened:** [2511.12522](https://arxiv.org/abs/2511.12522), [2504.13353](https://arxiv.org/abs/2504.13353)
 
 <a id="q0925"></a>
 ### Q0925 · What repeating energy pattern do five or more nucleons follow?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?
 - **In the authors' words:** "The replicating towers are a reflection of DSI" ... "four-component fermions the pattern of towers is not known" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unraveling unnaturalness.
 - **What would settle it:** Precise few-body calculations for five and six nucleon-like particles at the critical strength.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched for five and six nucleon-like particles at critical strength. Studies near that limit cover up to four and some six-body nuclei (1903.08900, 1910.12627) without giving a general pattern. Looked on 2026-12-26.
+- **Later papers opened:** [1903.08900](https://arxiv.org/abs/1903.08900), [1910.12627](https://arxiv.org/abs/1910.12627)

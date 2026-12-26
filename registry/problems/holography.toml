@@ -1246,9 +1246,11 @@ year = 2019
 cites = 9
 settled_by = "A derivation, inside the quantum theory alone, of the equation matching the first law of causal diamonds."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2008.12673 derives the matching equation in a two-dimensional quantum theory, linking entropy, complexity and central charge. It assumes complexity equals volume and treats one family of states."
+looked = "2026-12-26"
+latest = ["2008.12673"]
+flag = "Close to solved in the lowest dimension; the higher-dimensional version is only proposed"
 
 [[problem]]
 id = "Q0864"
@@ -1261,9 +1263,11 @@ year = 2020
 cites = 29
 settled_by = "A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations."
+looked = "2026-12-26"
+latest = ["1201.5394", "1311.4550"]
+flag = "Both partial answers are older than the source"
 
 [[problem]]
 id = "Q0865"
@@ -1276,10 +1280,12 @@ year = 2020
 cites = 29
 settled_by = "The missing gravity solutions, even as a numerical or step-by-step expansion, and how the simple values shift along them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for gravity solutions along the theory's adjustable forces. Recent papers study its partition function (2611.33072) and its field theory side (2601.02692), not the simple fractions."
+looked = "2026-12-26"
 context = "one has to analyze the operator spectrum along the full LS conformal manifold"
+latest = ["2611.33072", "2601.02692"]
+flag = "May need the perturbation method in 2607.24914"
 
 [[problem]]
 id = "Q0879"
@@ -1292,10 +1298,12 @@ year = 2019
 cites = 75
 settled_by = "The theory's protected spectrum at strong force, checked for the gaps and patterns expected of a gravity twin."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "0912.4918 lists the protected spectrum and proposes a string dual in fewer dimensions. We searched for a strong-force check of the gaps and found none."
+looked = "2026-12-26"
 context = "we have a possible candidate for a large"
+latest = ["0912.4918"]
+flag = "The spectrum half was already done in 2009"
 
 [[problem]]
 id = "Q0882"
@@ -1308,9 +1316,11 @@ year = 2022
 cites = 325
 settled_by = "A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2503.05862 and 2511.21809 propose one form of the rule, and 2301.08262 disproves the general quantum-theory version. 2612.08194 links it to stability of the matching theory. No proven common rule was found."
+looked = "2026-12-26"
+latest = ["2503.05862", "2511.21809", "2301.08262", "2206.06703", "2612.08194"]
+flag = "The disproof has no known gravity twin"
 
 [[problem]]
 id = "Q0890"
@@ -1323,10 +1333,11 @@ year = 2019
 cites = 83
 settled_by = "A proof of a lowest ratio from general rules on gravity's corrections, or a consistent theory in which the ratio goes to zero."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a universal lower bound on viscosity over entropy. We found case-by-case results and no proof or zero-ratio example (2202.10473, 2510.21602)."
+looked = "2026-12-26"
 context = "it is at least in principle possible to bound"
+latest = ["1005.5274", "2202.10473", "2510.21602"]
 
 [[problem]]
 id = "Q0933"
@@ -1339,10 +1350,11 @@ year = 2023
 cites = 51
 settled_by = "Computer simulations or exact calculations of the matrix model at very low temperature that show, or rule out, the scale-free pattern."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Simulations agree with gravity at the lowest temperatures reached (2210.04881), and 2611.25022 computes the next correction. We found no test of scale-free behaviour below that."
+looked = "2026-12-26"
 context = "of IR superconformal behaviour in the worldvolume theory on the D0-brane"
+latest = ["2210.04881", "2611.25022", "2611.14512"]
 
 [[problem]]
 id = "Q0949"

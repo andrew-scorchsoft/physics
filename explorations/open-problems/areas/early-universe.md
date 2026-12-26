@@ -613,12 +613,14 @@
 <a id="q0845"></a>
 ### Q0845 · Did the early universe make twisted magnetic fields when the Higgs switched on?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** When the Higgs field switched on, it probably left behind tangled magnetic fields. Whether they survived until today depends on whether the field lines twist more one way than the other, but the standard picture has no source for a preferred twist. How large a twist appears once left-right lopsided physics, from matter particles or new forces, is included?
 - **In the authors' words:** "if parity violation from the fermionic sector or extensions of the standard model can be incorporated in the Kibble mechanism, that can then be used to study the generation of helical magnetic fields" [2108.05357](https://arxiv.org/abs/2108.05357) (2021), Conclusions.
 - **What would settle it:** A simulation of the Higgs switching on with left-right asymmetric terms that gives the net twist of the resulting magnetic field.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1704.08888 simulates a cold, sudden switch-on and finds a twist proportional to the matter-antimatter asymmetry term. We found no such simulation for the smooth switch-on the Standard Model predicts. Looked on 2026-12-26.
+- **Later papers opened:** [1704.08888](https://arxiv.org/abs/1704.08888)
+- **Note from the check:** The partial answer is older than the source.
 
 <a id="q1016"></a>
 ### Q1016 · Does a different kind of brane rescue one string model of inflation?

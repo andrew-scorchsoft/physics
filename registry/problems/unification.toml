@@ -446,9 +446,10 @@ year = 2026
 cites = 1
 settled_by = "A worked-out symmetry breaking in this model that gives the known families different masses and makes the fourth heavy enough to have escaped detection, or a proof that none exists."
 also = ["2511.19645"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched all recent papers on SO(2,16) unification. They work on the symmetry breaking for gravity (2611.19338, 2609.29590), not on separating the families."
+looked = "2026-12-26"
+latest = ["2611.19338", "2609.29590", "2606.13820"]
 
 [[problem]]
 id = "Q0839"
@@ -461,9 +462,10 @@ year = 2022
 cites = 2
 settled_by = "A geometric construction whose fibre symmetries give the Standard Model's forces and particle charges without assuming them, or a no-go proof for the tangent-space version."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for fibres that give the Standard Model forces. 2610.35778, by the source's author, extends the tangent-space idea but puts the threefold structure in by hand."
+looked = "2026-12-26"
+latest = ["2610.35778"]
 
 [[problem]]
 id = "Q0842"
@@ -476,9 +478,10 @@ year = 2024
 cites = 12
 settled_by = "A demonstration that minimisers of the causal action with the right particle content are lopsided, or a left-right symmetric state with an equal or lower action."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a derivation of left-handedness from the causal action. 2609.24888 limits the allowed gauge groups but starts from separate left and right parts."
+looked = "2026-12-26"
+latest = ["2609.24888", "2403.00360"]
 
 [[problem]]
 id = "Q0856"
@@ -491,9 +494,10 @@ year = 2026
 cites = 0
 settled_by = "A quantum calculation of the Higgs value and its effect on the expansion in this emergent gravity model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is an August 2026 preprint with no citing papers found. Our searches for a quantum version of the calculation gave nothing."
+looked = "2026-12-26"
+latest = ["2608.23891"]
 
 [[problem]]
 id = "Q0859"
@@ -506,9 +510,11 @@ year = 2021
 cites = 11
 settled_by = "An explicit grid of quantum bits whose low-energy behaviour includes left-handed particles coupled to a weak-type force with no unwanted mirror partners."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.33953 claims a grid model of one-sided matter with SU(5) forces, and says it also works for the Standard Model's, with mirror partners made heavy. Forces and particles are put in, not emerging from quantum bits."
+looked = "2026-12-26"
+latest = ["2612.33953", "2601.04304", "2505.20436", "2603.15985"]
+flag = "Would be close to solved if it holds, but it's a five-day-old unchecked preprint whose long proofs were mostly written by AI"
 
 [[problem]]
 id = "Q0866"
@@ -521,9 +527,11 @@ year = 2018
 cites = 27
 settled_by = "A proof of stability, or a growing disturbance, for each class of large space combined with each hidden shape."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Stability is proved for flat space with supersymmetric hidden shapes in high dimensions (2006.00824) and for four flat dimensions plus a circle (2307.15267). Other shapes remain open."
+looked = "2026-12-26"
+latest = ["2006.00824", "2307.15267", "1901.07271"]
+flag = "Really a list of problems, one per shape"
 
 [[problem]]
 id = "Q0874"
@@ -536,9 +544,11 @@ year = 2006
 cites = 65
 settled_by = "An exact empty solution in higher dimensions that looks to us like massive matter, or a proof that the trick can't give it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "An older theorem says any four-dimensional spacetime, with any matter, fits locally into an empty five-dimensional one (gr-qc/0302015). That uses a large extra dimension, not the source's compact ones."
+looked = "2026-12-26"
+latest = ["gr-qc/0302015"]
+flag = "True almost trivially if any extra dimension is allowed; needs restating for compact ones"
 
 [[problem]]
 id = "Q0875"
@@ -551,9 +561,10 @@ year = 2007
 cites = 540
 settled_by = "A consistent high-energy model that reduces to universal extra dimensions, with its predicted dark matter mass and decay rate."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string or other complete versions of universal extra dimensions and found none. Recent work studies its high-energy behaviour at one loop (2612.00123)."
+looked = "2026-12-26"
+latest = ["2612.00123"]
 
 [[problem]]
 id = "Q0887"
@@ -566,10 +577,12 @@ year = 2022
 cites = 325
 settled_by = "A single argument that gives the shared energy scale in both settings, or an example in which the scales come apart."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1712.01868 shows why the scales agree when there is a tower of charged particles. We searched for one argument that also covers a photon with tiny mass and found none."
+looked = "2026-12-26"
 context = "the UV cutoffs for gauge theory and gravity are at parametrically the same energy scale"
+latest = ["1712.01868"]
+flag = "The first half was known before the source"
 
 [[problem]]
 id = "Q0908"
@@ -582,9 +595,10 @@ year = 2021
 cites = 55
 settled_by = "An energy function for the hidden shape, derived from a specific theory, whose lowest point falls at the value the masses need."
 also = ["2206.14675"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2201.02020 and later work find energy functions whose lowest points sit near useful special values. We found none derived from a specific theory that also fits all the masses."
+looked = "2026-12-26"
+latest = ["2201.02020", "2304.14437", "2601.09542", "2512.24804", "2611.23381"]
 
 [[problem]]
 id = "Q0909"
@@ -597,9 +611,10 @@ year = 2018
 cites = 20
 settled_by = "A calculation of these extra terms in a string or other quantum gravity model that contains an SO(10) unified force."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for these extra mass terms in string models with SO(10). 2607.18382 studies predicted mass links without computing string corrections."
+looked = "2026-12-26"
+latest = ["2607.18382"]
 
 [[problem]]
 id = "Q0913"
@@ -612,9 +627,11 @@ year = 2020
 cites = 8
 settled_by = "A complete list from the algebra, which a computer search could begin."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.12244 shows that, for the simplest case, all four balance conditions reduce to one: the hypercharges must add up to zero. We found no list for other structures."
+looked = "2026-12-26"
+latest = ["2612.12244", "2404.08641"]
+flag = "Six-page December 2026 preprint by the source's author"
 
 [[problem]]
 id = "Q0914"
@@ -627,10 +644,11 @@ year = 2020
 cites = 8
 settled_by = "A two-loop calculation of the leftover imbalance, with a check of whether any of the proposed additions removes it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a two-loop calculation in this theory and found none. The author's later papers stay with anomalies and structure (2404.08641, 2612.12244)."
+looked = "2026-12-26"
 context = "the balance between the leptons and the quarks necessary to cancel the scalar anomalies does not seem to be preserved at the 2-loop level"
+latest = ["2404.08641", "2612.12244"]
 
 [[problem]]
 id = "Q0945"

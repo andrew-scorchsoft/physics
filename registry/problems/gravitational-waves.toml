@@ -817,10 +817,12 @@ year = 2025
 cites = 19
 settled_by = "A wave equation for spinning braneworld black holes that keeps the extra-dimensional terms, checked against direct simulation."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "gr-qc/0311074 gives a separable wave equation on the brane for a rotating black string, and 2612.19587 treats spinning holes with general deviations. We found no full inspiral check for this black hole."
+looked = "2026-12-26"
 context = "and incorporating the non-Ricci-flat character of the"
+latest = ["gr-qc/0311074", "2612.19587"]
+flag = "The brane equation is from 2003, older than the source"
 
 [[problem]]
 id = "Q0878"
@@ -833,10 +835,12 @@ year = 2026
 cites = 0
 settled_by = "A derivation of the tidal charge from a specific higher-dimensional black hole solution, as a function of the black hole's mass and the hidden size."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a tidal charge derived from a bulk solution. Numerical braneworld black holes exist (1105.2558), but we found no paper that reads off the tidal charge. Data analyses still treat it as free (2311.03556)."
+looked = "2026-12-26"
 context = "The expected sign in RS models is"
+latest = ["1105.2558", "2311.03556"]
+flag = "The numerical solutions in 1105.2558 may be enough to answer it"
 
 [[problem]]
 id = "Q0881"
@@ -849,9 +853,11 @@ year = 2022
 cites = 11
 settled_by = "A calculation of the ringing for specific hidden shapes around spinning black holes, compared with public gravitational-wave data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for ringing limits on compact extra dimensions. 2311.03556 bounds a tidal charge from real data, and 2606.14549 uses wave travel. Neither turns the limits into sizes for real shapes."
+looked = "2026-12-26"
+latest = ["2311.03556", "2606.14549"]
+flag = "Close to Q0878"
 
 [[problem]]
 id = "Q0899"
@@ -864,6 +870,8 @@ year = 2026
 cites = 0
 settled_by = "A calculation of the merger rate and wave strength on our brane, compared with planned high-frequency detectors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for high-frequency waves from merging remnants with extra dimensions and found no rate or strength calculation. The source is a recent preprint."
+looked = "2026-12-26"
+latest = ["2612.18703"]
+flag = "Depends on Q0900: no stable remnants means no signal"

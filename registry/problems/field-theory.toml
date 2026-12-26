@@ -920,9 +920,10 @@ year = 2006
 cites = 211
 settled_by = "A consistent calculation of monopole pair production in particle collisions with a controlled error, for example on a lattice."
 also = ["1510.07125"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Production in heavy-ion magnetic fields can be calculated without assuming a weak force (1902.04388). 2603.24200 argues that resummation justifies collider estimates, using a simplified model. We found no lattice calculation."
+looked = "2026-12-26"
+latest = ["1902.04388", "2603.24200"]
 
 [[problem]]
 id = "Q0904"
@@ -935,9 +936,10 @@ year = 2023
 cites = 5
 settled_by = "A low-energy theory that gives the correct energy curve for several known models, checked by exact numerics."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a general low-energy theory of these particles on a grid. Papers work model by model and find cubic energy curves (1612.02285, 1712.01148); 2502.20815 explains one odd counting."
+looked = "2026-12-26"
+latest = ["1612.02285", "1606.03947", "1712.01148", "2502.20815"]
 
 [[problem]]
 id = "Q0907"
@@ -950,10 +952,11 @@ year = 2021
 cites = 25
 settled_by = "A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Evidence but no proof: a phase transition in deformed SU(2) theory (2001.00023), a large-N study (2207.11162) and an expansion method (2107.00342). No lattice or bootstrap confirmation was found."
+looked = "2026-12-26"
 context_after = "Investigations in this direction have been done mostly using the"
+latest = ["2001.00023", "2207.11162", "2107.00342"]
 
 [[problem]]
 id = "Q0950"

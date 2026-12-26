@@ -662,9 +662,10 @@ year = 2020
 cites = 39
 settled_by = "Lattice calculations of nuclear forces at several quark masses that show when and why the near-critical strength appears."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the quark-level cause of the near-critical force. 2511.12522 and 2504.13353 show how it simplifies nuclear forces but don't derive it. We found no conclusive lattice study."
+looked = "2026-12-26"
+latest = ["2511.12522", "2504.13353"]
 
 [[problem]]
 id = "Q0925"
@@ -677,7 +678,8 @@ year = 2020
 cites = 39
 settled_by = "Precise few-body calculations for five and six nucleon-like particles at the critical strength."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for five and six nucleon-like particles at critical strength. Studies near that limit cover up to four and some six-body nuclei (1903.08900, 1910.12627) without giving a general pattern."
+looked = "2026-12-26"
 context = "The replicating towers are a reflection of DSI"
+latest = ["1903.08900", "1910.12627"]

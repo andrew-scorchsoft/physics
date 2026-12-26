@@ -908,9 +908,11 @@ year = 2021
 cites = 7
 settled_by = "A simulation of the Higgs switching on with left-right asymmetric terms that gives the net twist of the resulting magnetic field."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1704.08888 simulates a cold, sudden switch-on and finds a twist proportional to the matter-antimatter asymmetry term. We found no such simulation for the smooth switch-on the Standard Model predicts."
+looked = "2026-12-26"
+latest = ["1704.08888"]
+flag = "The partial answer is older than the source"
 
 [[problem]]
 id = "Q1016"

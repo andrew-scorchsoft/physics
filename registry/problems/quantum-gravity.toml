@@ -1324,9 +1324,11 @@ year = 2009
 cites = 45
 settled_by = "A consistent emergent model that keeps the equivalence principle exact in spacetime, or a proof of how large the violation must be."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for emergent models that keep equal falling exact. 2512.06132 gets a massless graviton from ordinary fields, but we found no statement of how large a violation must be."
+looked = "2026-12-26"
+latest = ["2512.06132", "2607.21621"]
+flag = "May be badly put: composite graviton models keep coordinate freedom by construction"
 
 [[problem]]
 id = "Q0848"
@@ -1339,10 +1341,11 @@ year = 2021
 cites = 1
 settled_by = "A construction of the emergent metric for arbitrary H-flux, with a check of which spacetimes it can reach."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for emergent metrics with non-zero H-flux. 2312.07752 describes a method that works without it and says it fails when the flux is present."
+looked = "2026-12-26"
 context = "the B-fields induce a diffeomorphism symmetry that is strictly richer than the ordinary symplectic case"
+latest = ["2312.07752"]
 
 [[problem]]
 id = "Q0849"
@@ -1355,9 +1358,11 @@ year = 2026
 cites = 0
 settled_by = "A calculation of how the theory's constants change with energy, starting with the one-loop corrections."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for loop corrections in this theory and found none. 2607.18518 finds a wrong-sign mode in an earlier version, which would be a serious obstacle."
+looked = "2026-12-26"
+latest = ["2607.18518", "2611.40067"]
+flag = "Test the wrong-sign mode before any loop calculation"
 
 [[problem]]
 id = "Q0850"
@@ -1370,9 +1375,11 @@ year = 2018
 cites = 13
 settled_by = "A choice of short-distance cutoff that closes the algebra to all orders, or a calculation of an unavoidable anomaly."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1912.12291, by the source's author, builds a related model where the rules close exactly at the quantum level and match general relativity in the classical limit. The original model's cutoff question isn't answered."
+looked = "2026-12-26"
+latest = ["1912.12291", "2212.14011"]
+flag = "Mostly overtaken by the later model"
 
 [[problem]]
 id = "Q0851"
@@ -1385,9 +1392,10 @@ year = 2019
 cites = 9
 settled_by = "A proof that such a constant surface gravity exists for non-spherical regions, or an explicit region where it cannot."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for constant temperature on misshapen regions. Recent papers treat round regions or special slices only (2610.07746, 2504.20621)."
+looked = "2026-12-26"
+latest = ["2610.07746", "2504.20621"]
 
 [[problem]]
 id = "Q0852"
@@ -1400,10 +1408,11 @@ year = 2019
 cites = 9
 settled_by = "An explicit count of states in a quantum model of de Sitter space that gives entropy in proportion to volume, or one that rules it out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for counts of states in de Sitter space. 2502.03869 matches the total entropy with a solvable quantum model in three dimensions, but doesn't show entropy spread through volume."
+looked = "2026-12-26"
 context = "It hence seems natural to associate an entropy density to de Sitter space"
+latest = ["2502.03869"]
 
 [[problem]]
 id = "Q0855"
@@ -1416,9 +1425,10 @@ year = 2019
 cites = 9
 settled_by = "A second-order calculation, including gravitons, that shows whether the vacuum entropy of a small ball is a maximum at fixed volume."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for second-order entropy of a small ball with gravitons. Reviews and extensions stay at the flat-point level (1810.12236, 2212.03168)."
+looked = "2026-12-26"
+latest = ["1810.12236", "2212.03168"]
 
 [[problem]]
 id = "Q0857"
@@ -1431,10 +1441,12 @@ year = 2009
 cites = 19
 settled_by = "A condensed matter model whose effective metric is shown to obey Einstein's equations at low energy, or a theorem that rules this out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for lab-type systems obeying Einstein's equations. In an ultracold gas, 1103.4841 finds only a Newton-like equation. We found no working example or general theorem."
+looked = "2026-12-26"
 context = "to understand how the Einstein equations could be recovered, and if this is not possible, to at least understand why"
+latest = ["1103.4841", "2307.14370"]
+flag = "Nearly the same as Q0858"
 
 [[problem]]
 id = "Q0858"
@@ -1447,10 +1459,12 @@ year = 2009
 cites = 19
 settled_by = "A general argument that fixes the order of the two energy scales, or a model material that reverses it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a reason behind the order of the two energy scales. 2307.14370 discusses it from a materials viewpoint, but we found no theorem or reversed example."
+looked = "2026-12-26"
 context = "Einstein equations might simply be due to the fact that all known real laboratory condensed matter systems have"
+latest = ["2307.14370", "1103.4841"]
+flag = "Nearly the same as Q0857"
 
 [[problem]]
 id = "Q0871"
@@ -1463,9 +1477,11 @@ year = 2025
 cites = 1
 settled_by = "A proof that negative energy forces outward acceleration, or an explicit bubble that starts by contracting."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "hep-th/0308116 gives negative-energy bubbles, held at rest with a magnetic-type field, that start by shrinking. In its simulations they bounce back with no naked singularity. We found no answer for completely empty space."
+looked = "2026-12-26"
+latest = ["hep-th/0308116", "gr-qc/9403017", "hep-th/0003066", "2507.22120"]
+flag = "False as worded once such a field is allowed (known since 2003; the source doesn't cite it); the empty-space case is a small calculation"
 
 [[problem]]
 id = "Q0883"
@@ -1478,10 +1494,12 @@ year = 2022
 cites = 325
 settled_by = "An argument from black holes or string theory for a maximum Higgs charge, or a string model that reaches arbitrarily large ones."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1709.02392 finds that in one class of string models the largest Higgs-like charge is bounded and the string scale sits only slightly above the expected limit. We found no general argument."
+looked = "2026-12-26"
 context = "upper bound on the charge"
+latest = ["1709.02392"]
+flag = "Older than the source"
 
 [[problem]]
 id = "Q0884"
@@ -1494,10 +1512,12 @@ year = 2022
 cites = 325
 settled_by = "A string model with a working clockwork chain of charges, or a general limit on how long such a chain can be."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1709.02392 finds that string theory limits the length and size of such chains in the models it studies. We found no working string example and no general limit."
+looked = "2026-12-26"
 context = "a large integer could be obtained as a product of smaller integers, as in the clockwork scenario"
+latest = ["1709.02392", "1810.05647"]
+flag = "Older than the source; same limit as Q0883"
 
 [[problem]]
 id = "Q0886"
@@ -1510,9 +1530,10 @@ year = 2022
 cites = 325
 settled_by = "A general form of the conjecture for linked forces that holds in all known string examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2202.04655 shows how linked forces mix the rules for different charges and checks several cases. We found no general statement for all string examples."
+looked = "2026-12-26"
+latest = ["2202.04655"]
 
 [[problem]]
 id = "Q0889"
@@ -1525,9 +1546,11 @@ year = 2020
 cites = 28
 settled_by = "A proof of the conjecture from a short list of assumptions, with a counterexample whenever any one is dropped."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.33415 and 2612.02568 derive the electric and magnetic rules from positivity of the gravitational path integral. Purely gravitational charges aren't covered, and nobody shows each assumption is needed."
+looked = "2026-12-26"
+latest = ["2611.33415", "2612.02568", "2605.05305"]
+flag = "Unchecked 2026 preprints in a fast-moving area"
 
 [[problem]]
 id = "Q0893"
@@ -1540,10 +1563,11 @@ year = 2021
 cites = 55
 settled_by = "A precise four-dimensional statement that passes the known string theory cases where charged particles become massless."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the rule with drifting force strength in four dimensions. 2611.17408 studies how running affects corrections to black holes, not the infinite tower."
+looked = "2026-12-26"
 context = "due to these infrared divergences the 4d T/sLWGC cannot be defined using a strict infrared limit"
+latest = ["2611.17408"]
 
 [[problem]]
 id = "Q0897"
@@ -1556,10 +1580,11 @@ year = 2022
 cites = 36
 settled_by = "A calculation of unprotected charged states for such a force, or a consistency argument that settles whether the tower exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for towers without a weak-force limit. 2212.09758 proves only weak-force cases, and later papers cover special hidden spaces (2402.08389, 2510.23192)."
+looked = "2026-12-26"
 context = "for many directions in the charge lattice, there are only finitely many BPS states"
+latest = ["2212.09758", "2402.08389", "2510.23192"]
 
 [[problem]]
 id = "Q0919"
@@ -1572,9 +1597,10 @@ year = 2022
 cites = 136
 settled_by = "A solvable theory of gravity with a light scalar particle whose mass isn't pushed up by gravity, or a general argument against one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a solvable gravity theory with a naturally light scalar. 2209.03305 offers an argument from causal regions, not a worked example."
+looked = "2026-12-26"
+latest = ["2209.03305"]
 
 [[problem]]
 id = "Q0926"
@@ -1587,10 +1613,12 @@ year = 2018
 cites = 16
 settled_by = "For one bounded family, such as six-dimensional supergravities, a full list of consistent members compared with a full list of string constructions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "In six dimensions, consistent theories are now listed for small cases (2404.08845) and shown to be finite (2507.20949). We found no full comparison with a complete string list."
+looked = "2026-12-26"
 context = "what, precisely, is the space on which one seeks to define a measure"
+latest = ["2404.08845", "2311.00868", "2507.20949", "2502.19468"]
+flag = "Very active, with well-resourced groups on it"
 
 [[problem]]
 id = "Q0928"
@@ -1603,10 +1631,12 @@ year = 2023
 cites = 53
 settled_by = "A direct calculation of high-energy graviton scattering or of gravity's corrections at weak string force that fixes the logarithm."
 also = ["2310.04488"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2306.08673 finds an added logarithm from symmetry. 2405.03683 finds gravity's corrections set by the string scale itself, and says other definitions give different logarithms. We found no agreed single answer."
+looked = "2026-12-26"
 context = "the species scale receives additive logarithmic corrections"
+latest = ["2405.03683", "2306.08673", "2305.10490", "2603.11157"]
+flag = "Partly a matter of definition, so a single exact number may not exist"
 
 [[problem]]
 id = "Q0930"
@@ -1619,9 +1649,10 @@ year = 2024
 cites = 37
 settled_by = "A string calculation of the effect for one such charge, compared with the estimate from wormholes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Several recent papers study axion wormholes and the matching instantons (2611.25026, 2612.06443, 2612.29379). We found no string calculation for a charge where the simple equations fail."
+looked = "2026-12-26"
+latest = ["2611.25026", "2612.06443", "2612.29379"]
 
 [[problem]]
 id = "Q0946"

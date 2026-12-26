@@ -661,9 +661,11 @@ year = 2025
 cites = 17
 settled_by = "A reanalysis of oscillation and mass data using the corrected set of extra-dimensional neutrino states."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.10668 uses the corrected states against reactor, beta decay and double beta decay data, and finds allowed regions. We found no full global fit. The 2025 global analysis covers a different mass type (2508.04274)."
+looked = "2026-12-26"
+latest = ["2609.10668", "2508.04274", "2601.00790", "2610.15209"]
+flag = "Recent preprint, but most of the question is done"
 
 [[problem]]
 id = "Q0922"
@@ -676,10 +678,11 @@ year = 2022
 cites = 42
 settled_by = "A simulation of the hidden force that gives the rate at which an oscillating pair emits glueballs."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for lattice or real-time simulations of glueball emission and found none. Recent quirk papers still rely on rough estimates (2504.02940, 2512.20696)."
+looked = "2026-12-26"
 context = "such estimates are a good guide to nonperturbative processes"
+latest = ["2504.02940", "2512.20696"]
 
 [[problem]]
 id = "Q0923"
@@ -692,6 +695,8 @@ year = 2022
 cites = 42
 settled_by = "A complete high-energy model that fits all the masses and passes the rare-decay limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1706.05548 fits the mass pattern in one hidden mirror model, and 1512.03427 eases rare-decay limits in another. We found no complete theory that does both."
+looked = "2026-12-26"
+latest = ["1706.05548", "1512.03427", "2003.01320"]
+flag = "All are older than the source"

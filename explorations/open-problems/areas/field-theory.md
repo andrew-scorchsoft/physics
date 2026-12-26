@@ -614,33 +614,36 @@
 <a id="q0844"></a>
 ### Q0844 · How do you calculate collisions that make magnetic monopoles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Many unified theories predict monopoles, particles with a single magnetic pole. Their force is so strong that the usual step-by-step method of particle physics fails, so searches rely on rough guesses for how often colliders would make them. Is there a consistent way to calculate this?
 - **In the authors' words:** "It has not yet proved possible to develop generally consistent schemes for calculating processes involving real or virtual magnetically charged particles." [hep-ex/0602040](https://arxiv.org/abs/hep-ex/0602040) (2006), Eikonal approximation.
 - **What would settle it:** A consistent calculation of monopole pair production in particle collisions with a controlled error, for example on a lattice.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Production in heavy-ion magnetic fields can be calculated without assuming a weak force (1902.04388). 2603.24200 argues that resummation justifies collider estimates, using a simplified model. We found no lattice calculation. Looked on 2026-12-26.
 - **Also named in:** [1510.07125](https://arxiv.org/abs/1510.07125)
+- **Later papers opened:** [1902.04388](https://arxiv.org/abs/1902.04388), [2603.24200](https://arxiv.org/abs/2603.24200)
 
 <a id="q0904"></a>
 ### Q0904 · What rules govern the soft particles left by broken supersymmetry on a grid?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When supersymmetry breaks, it must leave behind a matter particle that costs almost no energy to excite. Grid models of electrons with exact supersymmetry show such particles, but their energies are only known roughly, model by model. Is there one general theory that predicts how their energy depends on momentum?
 - **In the authors' words:** "It would be a very interesting open problem to pursue this direction and construct a systematic theory for low-energy" [2308.03346](https://arxiv.org/abs/2308.03346) (2023), Dispersion of NG fermions.
 - **What would settle it:** A low-energy theory that gives the correct energy curve for several known models, checked by exact numerics.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a general low-energy theory of these particles on a grid. Papers work model by model and find cubic energy curves (1612.02285, 1712.01148); 2502.20815 explains one odd counting. Looked on 2026-12-26.
+- **Later papers opened:** [1612.02285](https://arxiv.org/abs/1612.02285), [1606.03947](https://arxiv.org/abs/1606.03947), [1712.01148](https://arxiv.org/abs/1712.01148), [2502.20815](https://arxiv.org/abs/2502.20815)
 
 <a id="q0907"></a>
 ### Q0907 · Can five-dimensional quantum theories stay self-similar without supersymmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In five dimensions, forces like those of the Standard Model normally stop making sense at high energy. With supersymmetry, special theories exist that look the same at every scale and avoid the problem. Are there any without supersymmetry?
 - **In the authors' words:** "A still open question is whether non-supersymmetric ones exist." ... "Investigations in this direction have been done mostly using the" [2109.02662](https://arxiv.org/abs/2109.02662) (2021), Introduction and summary of results.
 - **What would settle it:** A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Evidence but no proof: a phase transition in deformed SU(2) theory (2001.00023), a large-N study (2207.11162) and an expansion method (2107.00342). No lattice or bootstrap confirmation was found. Looked on 2026-12-26.
+- **Later papers opened:** [2001.00023](https://arxiv.org/abs/2001.00023), [2207.11162](https://arxiv.org/abs/2207.11162), [2107.00342](https://arxiv.org/abs/2107.00342)
 
 <a id="q0950"></a>
 ### Q0950 · Is the simplest theory of fermions extreme in a wider sense?

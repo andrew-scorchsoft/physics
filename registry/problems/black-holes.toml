@@ -959,9 +959,11 @@ year = 2009
 cites = 1
 settled_by = "A computer simulation of the unstable magnetic string in five dimensions, followed until it settles or forms a singularity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Energy arguments point to a stable bubble with no horizon (1105.1854, 2112.11474), and 2406.19330 finds the instability over a range of charge. We searched for a simulation followed to the end and found none."
+looked = "2026-12-26"
+latest = ["1105.1854", "2112.11474", "2406.19330", "2210.13501"]
+flag = "The neutral case has been simulated (2210.13501), so the method exists"
 
 [[problem]]
 id = "Q0867"
@@ -974,10 +976,11 @@ year = 2023
 cites = 6
 settled_by = "An explicit set of inequalities on the parameters that is proved to be equivalent to positivity everywhere."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1709.03985 conjectures an algebraic test, but we found no proof and no full set of inequalities. 2602.16243 excludes the problem only for one family of spinning holes."
+looked = "2026-12-26"
 context = "must be imposed on the harmonic functions everywhere on their domain"
+latest = ["1709.03985", "1810.10019", "2602.16243"]
 
 [[problem]]
 id = "Q0868"
@@ -990,10 +993,11 @@ year = 2018
 cites = 9
 settled_by = "High-precision numerical solutions of both families in twelve or more dimensions, followed to the point where they meet."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The meeting point has been worked out in five, six and ten dimensions (1706.02323, 1806.11129). We searched for localised black holes in twelve or more dimensions and found none."
+looked = "2026-12-26"
 context = "in the latter even the whole NBS branch becomes entropically favored over the UBSs"
+latest = ["1706.02323", "1806.11129", "2411.14998"]
 
 [[problem]]
 id = "Q0873"
@@ -1006,10 +1010,12 @@ year = 1994
 cites = 207
 settled_by = "A controlled calculation of the pair creation rate that includes the states near the horizon."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "One-loop calculations near the extremal limit give a small, finite correction to the rate (hep-th/9407173, gr-qc/9410035). We found no calculation that counts every internal state."
+looked = "2026-12-26"
 context = "would in fact yield a finite answer, resolving the problem of infinite pair production"
+latest = ["hep-th/9407173", "gr-qc/9410035", "2512.13833"]
+flag = "Both papers appeared within a year of the 1993 source"
 
 [[problem]]
 id = "Q0885"
@@ -1022,9 +1028,10 @@ year = 2022
 cites = 325
 settled_by = "Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half."
+looked = "2026-12-26"
+latest = ["2207.11703", "2401.07866"]
 
 [[problem]]
 id = "Q0888"
@@ -1037,10 +1044,12 @@ year = 2024
 cites = 31
 settled_by = "A proof that no black hole is lighter than the best round one of the same charge, or a lighter lopsided example."
 also = ["2201.08380"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.24843 settles the lightest case for ordinary gravity with one electric force. With many forces and scalar fields, the source's own group still assumes a round hole (2607.12020)."
+looked = "2026-12-26"
 context = "the black holes we are interested in are spherically symmetric"
+latest = ["2607.12020", "2608.24843"]
+flag = "2608.24843 is a recent preprint"
 
 [[problem]]
 id = "Q0891"
@@ -1053,10 +1062,12 @@ year = 2019
 cites = 83
 settled_by = "Numerical solutions of the corrected equations in the known problem case, showing whether the singularity disappears."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for censorship tests in anti-de Sitter space with higher-derivative corrections. The papers we found use light charged fields instead (2207.11703, 2401.07866)."
+looked = "2026-12-26"
 context = "whether there is a choice of higher-derivative terms such that the singular solutions are removed"
+latest = ["2207.11703", "2401.07866"]
+flag = "Could share one numerical code with Q0885"
 
 [[problem]]
 id = "Q0895"
@@ -1069,10 +1080,11 @@ year = 2021
 cites = 55
 settled_by = "A calculation in the strongly interacting theory at the collapse point showing that the black hole states exist or are missing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a calculation at the collapse point and found none. 2603.11173 studies the same region of charges but does not count the states there."
+looked = "2026-12-26"
 context = "BPS black holes should exist throughout the moduli space whenever"
+latest = ["2603.11173"]
 
 [[problem]]
 id = "Q0900"
@@ -1085,9 +1097,10 @@ year = 2026
 cites = 0
 settled_by = "A calculation of the last stage of evaporation that includes the black hole's recoil and gravity's quantum corrections."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for late-stage evaporation with recoil and quantum corrections. Work on memory burden (2605.12948, 2612.18703) treats a long-lived remnant as a hypothesis, not a result."
+looked = "2026-12-26"
+latest = ["2605.12948", "2612.18703"]
 
 [[problem]]
 id = "Q0931"
@@ -1100,10 +1113,12 @@ year = 2023
 cites = 51
 settled_by = "A scaling argument covering every correction, or a check that the next ones don't remove the horizon."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for higher string corrections to the D0-brane horizon. 2611.25022 works out the leading corrections, but nothing we found controls all of them."
+looked = "2026-12-26"
 context = "a clear argument why a truncation of the higher derivative terms suffices to capture the existence and parametric dependence of the stretched horizon"
+latest = ["2611.25022", "2604.00116", "2612.25096"]
+flag = "2612.25096 now gives the full leading string correction, which makes a direct check possible"
 
 [[problem]]
 id = "Q0932"
@@ -1116,9 +1131,10 @@ year = 2023
 cites = 51
 settled_by = "A calculation of how the particle system emits energy, compared with Hawking's rate at the smallest black hole size."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for emission rates from a gas of light species. 2406.17851 derives the matching entropy and temperature rules, not the emission rate. 2608.00590 looks at particles made near this scale."
+looked = "2026-12-26"
+latest = ["2406.17851", "2608.00590"]
 
 [[problem]]
 id = "Q0934"
@@ -1131,9 +1147,10 @@ year = 2023
 cites = 51
 settled_by = "A single criterion, tested on both kinds of black hole, that predicts the effect of a correction near the horizon."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Several papers study when corrections spoil extremal horizons (2408.05549, 2411.07295, 2605.30411, 2509.07058). We found no single rule that also covers the small holes that get healed."
+looked = "2026-12-26"
+latest = ["2408.05549", "2411.07295", "2605.30411", "2509.07058"]
 
 [[problem]]
 id = "Q0966"

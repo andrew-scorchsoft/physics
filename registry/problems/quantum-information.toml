@@ -556,10 +556,12 @@ year = 2026
 cites = 2
 settled_by = "A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the quantum limit with scanned light. 2101.03649 simulates a scanning microscope with mode sorting, without the quantum limit. 2508.01026 gives limits for a different imaging method."
+looked = "2026-12-26"
 context = "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example."
+latest = ["2101.03649", "2508.01026"]
+flag = "Not a unification problem; a short, well-defined calculation"
 
 [[problem]]
 id = "Q0841"
@@ -572,10 +574,11 @@ year = 2008
 cites = 138
 settled_by = "An explicit map from the four-dimensional charges to a density matrix that reproduces the entropy formula, or a proof that no such map respects the symmetries."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a mixed-state reading of four-dimensional charges. 2408.08429 still matches them to three entangled quantum bits."
+looked = "2026-12-26"
 context = "black hole charges are described by the Freudenthal triple system"
+latest = ["2408.08429", "1612.02480"]
 
 [[problem]]
 id = "Q0979"

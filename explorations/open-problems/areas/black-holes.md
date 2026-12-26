@@ -645,123 +645,140 @@
 <a id="q0860"></a>
 ### Q0860 · What does a magnetised black string turn into when it becomes unstable?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** If space has a tiny curled-up extra dimension, a black hole can stretch around it as a string. Thin strings are unstable, and one without charge pinches into separate black holes. A magnetically charged string can't do that, because in this theory no matching round black hole exists, so where does it end up?
 - **In the authors' words:** "the final state of the magnetic black string topological phase transition is not known" [0906.3044](https://arxiv.org/abs/0906.3044) (2009), Static perturbations of the black strings.
 - **What would settle it:** A computer simulation of the unstable magnetic string in five dimensions, followed until it settles or forms a singularity.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Energy arguments point to a stable bubble with no horizon (1105.1854, 2112.11474), and 2406.19330 finds the instability over a range of charge. We searched for a simulation followed to the end and found none. Looked on 2026-12-26.
+- **Later papers opened:** [1105.1854](https://arxiv.org/abs/1105.1854), [2112.11474](https://arxiv.org/abs/2112.11474), [2406.19330](https://arxiv.org/abs/2406.19330), [2210.13501](https://arxiv.org/abs/2210.13501)
+- **Note from the check:** The neutral case has been simulated (2210.13501), so the method exists.
 
 <a id="q0867"></a>
 ### Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Many five-dimensional solutions with several black holes and bubbles can be written with a short list of numbers. To be physical, one quantity must stay positive everywhere, and at present that has to be checked point by point. Can the condition be turned into a direct test on the list of numbers?
 - **In the authors' words:** "must be imposed on the harmonic functions everywhere on their domain" ... "Much like in the asymptotically flat case, it is currently an open problem to reformulate" [2306.09933](https://arxiv.org/abs/2306.09933) (2023), Regularity.
 - **What would settle it:** An explicit set of inequalities on the parameters that is proved to be equivalent to positivity everywhere.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1709.03985 conjectures an algebraic test, but we found no proof and no full set of inequalities. 2602.16243 excludes the problem only for one family of spinning holes. Looked on 2026-12-26.
+- **Later papers opened:** [1709.03985](https://arxiv.org/abs/1709.03985), [1810.10019](https://arxiv.org/abs/1810.10019), [2602.16243](https://arxiv.org/abs/2602.16243)
 
 <a id="q0868"></a>
 ### Q0868 · How do black strings and black holes swap places in many dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** With a small curled-up dimension, a black object can be a round hole or a string wrapped around it, and one can turn into the other. In twelve or more dimensions, the wavy strings in between become favoured, which changes the picture. Where exactly does the changeover happen, and how does it behave close up?
 - **In the authors' words:** "in the latter even the whole NBS branch becomes entropically favored over the UBSs" ... "it would be extremely interesting to obtain the complete phase diagram and the exact location and behavior of the LBH/NBS transition therein" [1802.06596](https://arxiv.org/abs/1802.06596) (2018), Outlook.
 - **What would settle it:** High-precision numerical solutions of both families in twelve or more dimensions, followed to the point where they meet.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The meeting point has been worked out in five, six and ten dimensions (1706.02323, 1806.11129). We searched for localised black holes in twelve or more dimensions and found none. Looked on 2026-12-26.
+- **Later papers opened:** [1706.02323](https://arxiv.org/abs/1706.02323), [1806.11129](https://arxiv.org/abs/1806.11129), [2411.14998](https://arxiv.org/abs/2411.14998)
 
 <a id="q0873"></a>
 ### Q0873 · Why doesn't empty space fill up with black hole pairs in a strong field?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A strong field can create pairs of charged black holes. If each black hole can hide endless different internal states, there would seem to be endless ways to make a pair, and so an infinite rate. Can a low-energy theory show that the rate is finite, or does the answer need full quantum gravity?
 - **In the authors' words:** "would in fact yield a finite answer, resolving the problem of infinite pair production" ... "lies entirely outside the domain of effective theory remains to be seen" [hep-th/9312172](https://arxiv.org/abs/hep-th/9312172) (1994), Abstract or front matter.
 - **What would settle it:** A controlled calculation of the pair creation rate that includes the states near the horizon.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** One-loop calculations near the extremal limit give a small, finite correction to the rate (hep-th/9407173, gr-qc/9410035). We found no calculation that counts every internal state. Looked on 2026-12-26.
+- **Later papers opened:** [hep-th/9407173](https://arxiv.org/abs/hep-th/9407173), [gr-qc/9410035](https://arxiv.org/abs/gr-qc/9410035), [2512.13833](https://arxiv.org/abs/2512.13833)
+- **Note from the check:** Both papers appeared within a year of the 1993 source.
 
 <a id="q0885"></a>
 ### Q0885 · Can spinning charged particles stop naked singularities from forming?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Strong electric fields in a curved universe could expose a singularity, breaking the rule that singularities stay hidden. This is known to be prevented if there is a spinless particle with enough charge for its mass, just as the weak gravity conjecture demands. Would particles with spin, or matter particles, protect the rule just as well?
 - **In the authors' words:** "whether or not superextremal bosonic fields of nonzero spin similarly prevent violations of cosmic censorship" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Implications for general relativity.
 - **What would settle it:** Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half. Looked on 2026-12-26.
+- **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
 
 <a id="q0888"></a>
 ### Q0888 · Is the lightest black hole for a given charge always perfectly round?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Proofs that gravity is the weakest force compare particles with the lightest possible black holes of the same charge. They assume those black holes are perfectly round. With many forces and extra fields present, could a lopsided black hole be lighter?
 - **In the authors' words:** "the black holes we are interested in are spherically symmetric" ... "Whether this holds in general is not established in the literature, to our knowledge." [2401.14449](https://arxiv.org/abs/2401.14449) (2024), Self-repulsiveness vs. superextremality and the WGC.
 - **What would settle it:** A proof that no black hole is lighter than the best round one of the same charge, or a lighter lopsided example.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2608.24843 settles the lightest case for ordinary gravity with one electric force. With many forces and scalar fields, the source's own group still assumes a round hole (2607.12020). Looked on 2026-12-26.
 - **Also named in:** [2201.08380](https://arxiv.org/abs/2201.08380)
+- **Later papers opened:** [2607.12020](https://arxiv.org/abs/2607.12020), [2608.24843](https://arxiv.org/abs/2608.24843)
+- **Note from the check:** 2608.24843 is a recent preprint.
 
 <a id="q0891"></a>
 ### Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a curved universe, a strong electric field can make a singularity that isn't hidden in a black hole. A light charged particle would stop this. If that particle is too heavy to appear directly and only leaves small corrections to the equations, do the corrections still do the job?
 - **In the authors' words:** "whether there is a choice of higher-derivative terms such that the singular solutions are removed" ... "It would be interesting to check if this occurs when the higher-derivative terms are those that are obtained by integrating out a scalar of sufficient charge." [1912.11161](https://arxiv.org/abs/1912.11161) (2019), Weak Gravity Conjecture in AdS.
 - **What would settle it:** Numerical solutions of the corrected equations in the known problem case, showing whether the singularity disappears.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for censorship tests in anti-de Sitter space with higher-derivative corrections. The papers we found use light charged fields instead (2207.11703, 2401.07866). Looked on 2026-12-26.
+- **Later papers opened:** [2207.11703](https://arxiv.org/abs/2207.11703), [2401.07866](https://arxiv.org/abs/2401.07866)
+- **Note from the check:** Could share one numerical code with Q0885.
 
 <a id="q0895"></a>
 ### Q0895 · Do certain predicted black holes survive where a hidden shape shrinks to nothing?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In M-theory, some perfectly balanced charged black holes can be written down only until their centre reaches a place where part of the hidden space collapses, because there a strongly interacting quantum theory takes over and the usual equations fail. A general argument says the black holes still exist, but do they?
 - **In the authors' words:** "BPS black holes should exist throughout the moduli space whenever" ... "Verifying (or refuting) this conclusion through a more careful study of the" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), BPS versus extremal.
 - **What would settle it:** A calculation in the strongly interacting theory at the collapse point showing that the black hole states exist or are missing.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a calculation at the collapse point and found none. 2603.11173 studies the same region of charges but does not count the states there. Looked on 2026-12-26.
+- **Later papers opened:** [2603.11173](https://arxiv.org/abs/2603.11173)
 
 <a id="q0900"></a>
 ### Q0900 · Do tiny black holes in a world with extra dimensions leave stable remnants?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If gravity is stronger in extra dimensions, tiny black holes might be made in powerful collisions. The usual calculation says they burst into a few energetic particles, but it treats gravity as a smooth background just where that may fail. Do quantum effects stop the evaporation and leave something behind?
 - **In the authors' words:** "our calculation cannot definitively exclude remnant formation, as unknown effects may intervene" [2611.28132](https://arxiv.org/abs/2611.28132) (2026), Suppressed Multiplicity and Hard Particle Emission..
 - **What would settle it:** A calculation of the last stage of evaporation that includes the black hole's recoil and gravity's quantum corrections.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for late-stage evaporation with recoil and quantum corrections. Work on memory burden (2605.12948, 2612.18703) treats a long-lived remnant as a hypothesis, not a result. Looked on 2026-12-26.
+- **Later papers opened:** [2605.12948](https://arxiv.org/abs/2605.12948), [2612.18703](https://arxiv.org/abs/2612.18703)
 
 <a id="q0931"></a>
 ### Q0931 · Does a tiny horizon really form around the simplest point-like branes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Einstein's equations give point-like D0-branes a singularity with no horizon. Adding the first string corrections seems to give them a tiny horizon as wide as the distance where gravity breaks down. But there are infinitely many corrections, so why should the first few be enough?
 - **In the authors' words:** "a clear argument why a truncation of the higher derivative terms suffices to capture the existence and parametric dependence of the stretched horizon" ... "It would be interesting to argue for this, for instance by looking for general scaling properties of the higher derivative terms in the type IIA effective action with the dilaton." [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Introduction.
 - **What would settle it:** A scaling argument covering every correction, or a check that the next ones don't remove the horizon.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for higher string corrections to the D0-brane horizon. 2611.25022 works out the leading corrections, but nothing we found controls all of them. Looked on 2026-12-26.
+- **Later papers opened:** [2611.25022](https://arxiv.org/abs/2611.25022), [2604.00116](https://arxiv.org/abs/2604.00116), [2612.25096](https://arxiv.org/abs/2612.25096)
+- **Note from the check:** 2612.25096 now gives the full leading string correction, which makes a direct check possible.
 
 <a id="q0932"></a>
 ### Q0932 · Can a cloud of light particles glow exactly like a tiny black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The smallest possible black holes have the same entropy as a box filled with all the light kinds of particle in the theory. That suggests such a black hole simply is that collection. Does the collection also give off energy at the right rate and temperature?
 - **In the authors' words:** "it would be interesting to understand if and how this system made out of species could radiate and reproduce the evaporation of the black hole" [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
 - **What would settle it:** A calculation of how the particle system emits energy, compared with Hawking's rate at the smallest black hole size.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for emission rates from a gas of light species. 2406.17851 derives the matching entropy and temperature rules, not the emission rate. 2608.00590 looks at particles made near this scale. Looked on 2026-12-26.
+- **Later papers opened:** [2406.17851](https://arxiv.org/abs/2406.17851), [2608.00590](https://arxiv.org/abs/2608.00590)
 
 <a id="q0934"></a>
 ### Q0934 · Why do string corrections heal some black holes and damage others?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Small corrections to Einstein's equations seem to give some singular tiny black holes a smooth horizon. For some large, maximally charged black holes, the same kind of correction makes the horizon singular. What decides which happens?
 - **In the authors' words:** "It would be interesting to better understand the mechanisms that make it such that curvature corrections can seemingly both create and smooth out singularities" [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
 - **What would settle it:** A single criterion, tested on both kinds of black hole, that predicts the effect of a correction near the horizon.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Several papers study when corrections spoil extremal horizons (2408.05549, 2411.07295, 2605.30411, 2509.07058). We found no single rule that also covers the small holes that get healed. Looked on 2026-12-26.
+- **Later papers opened:** [2408.05549](https://arxiv.org/abs/2408.05549), [2411.07295](https://arxiv.org/abs/2411.07295), [2605.30411](https://arxiv.org/abs/2605.30411), [2509.07058](https://arxiv.org/abs/2509.07058)
 
 <a id="q0966"></a>
 ### Q0966 · Do smooth, horizonless shapes contribute to string theory's count of black hole states?

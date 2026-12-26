@@ -838,72 +838,84 @@
 <a id="q0854"></a>
 ### Q0854 · What does gravity's law for small regions say in the hologram's language?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In gravity, a small change to a ball-shaped region ties together its edge area, its largest inner volume and the vacuum energy. In the hologram these should be entanglement, something like computational complexity, and the number of basic ingredients. Is there one equation in the quantum theory linking all three?
 - **In the authors' words:** "It would be interesting to find a variational relation in the CFT between these quantities dual to the bulk area, maximal volume, and the thermodynamic volume of the maximal slice." [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Future research directions.
 - **What would settle it:** A derivation, inside the quantum theory alone, of the equation matching the first law of causal diamonds.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2008.12673 derives the matching equation in a two-dimensional quantum theory, linking entropy, complexity and central charge. It assumes complexity equals volume and treats one family of states. Looked on 2026-12-26.
+- **Later papers opened:** [2008.12673](https://arxiv.org/abs/2008.12673)
+- **Note from the check:** Close to solved in the lowest dimension; the higher-dimensional version is only proposed.
 
 <a id="q0864"></a>
 ### Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In holography, each vibration of the hidden dimensions matches a quantity in a quantum theory. New methods give the whole list for very symmetric shapes, but they don't reach famous families such as the ones called Y(p,q). What is the full list for those?
 - **In the authors' words:** "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), Discussion.
 - **What would settle it:** A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations. Looked on 2026-12-26.
+- **Later papers opened:** [1201.5394](https://arxiv.org/abs/1201.5394), [1311.4550](https://arxiv.org/abs/1311.4550)
+- **Note from the check:** Both partial answers are older than the source.
 
 <a id="q0865"></a>
 ### Q0865 · Why are some unprotected quantities in a strongly coupled theory suspiciously simple?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a strongly coupled quantum theory called Leigh-Strassler, some quantities have simple fractional values with no known reason. They may be leftovers of protected quantities that merged as the theory's adjustable forces were changed. Checking needs the matching gravity solutions with the forces changed, and those aren't known.
 - **In the authors' words:** "one has to analyze the operator spectrum along the full LS conformal manifold" ... "this analysis is unfortunately out of reach" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), The full KK spectrum.
 - **What would settle it:** The missing gravity solutions, even as a numerical or step-by-step expansion, and how the simple values shift along them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for gravity solutions along the theory's adjustable forces. Recent papers study its partition function (2611.33072) and its field theory side (2601.02692), not the simple fractions. Looked on 2026-12-26.
+- **Later papers opened:** [2611.33072](https://arxiv.org/abs/2611.33072), [2601.02692](https://arxiv.org/abs/2601.02692)
+- **Note from the check:** May need the perturbation method in 2607.24914.
 
 <a id="q0879"></a>
 ### Q0879 · Is one simple gauge theory secretly a string theory with fewer than ten dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Most known holographic pairs involve string theory in ten dimensions. One four-dimensional theory with some supersymmetry has just the right balance of particles to match a gravity theory with fewer dimensions. Does its list of protected quantities fit that idea?
 - **In the authors' words:** "we have a possible candidate for a large" ... "It would be interesting to look into this more closely; a good starting point would be to study the BPS spectrum of this and other related models." [1906.01477](https://arxiv.org/abs/1906.01477) (2019), Abstract or front matter.
 - **What would settle it:** The theory's protected spectrum at strong force, checked for the gaps and patterns expected of a gravity twin.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 0912.4918 lists the protected spectrum and proposes a string dual in fewer dimensions. We searched for a strong-force check of the gaps and found none. Looked on 2026-12-26.
+- **Later papers opened:** [0912.4918](https://arxiv.org/abs/0912.4918)
+- **Note from the check:** The spectrum half was already done in 2009.
 
 <a id="q0882"></a>
 ### Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The weak gravity conjecture says some charged particle must repel itself more strongly than gravity pulls it together. In the box-like universes used in holography, several different statements all reduce to this rule when the box is huge. Which one is right, and can the matching quantum theory prove it?
 - **In the authors' words:** "so the proper formulation of the WGC in AdS remains an open problem" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), WGC in asymptotically AdS spacetimes.
 - **What would settle it:** A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2503.05862 and 2511.21809 propose one form of the rule, and 2301.08262 disproves the general quantum-theory version. 2612.08194 links it to stability of the matching theory. No proven common rule was found. Looked on 2026-12-26.
+- **Later papers opened:** [2503.05862](https://arxiv.org/abs/2503.05862), [2511.21809](https://arxiv.org/abs/2511.21809), [2301.08262](https://arxiv.org/abs/2301.08262), [2206.06703](https://arxiv.org/abs/2206.06703), [2612.08194](https://arxiv.org/abs/2612.08194)
+- **Note from the check:** The disproof has no known gravity twin.
 
 <a id="q0890"></a>
 ### Q0890 · Is there a true lower limit on how runny a fluid can be?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Holography once suggested that no fluid can have a ratio of stickiness to entropy below a certain value, but later examples went slightly lower. Rules about energy and black hole entropy seem to give a new, lower floor in some cases. Do they give one for every consistent theory?
 - **In the authors' words:** "it is at least in principle possible to bound" ... "To what extent this can be done generically is still an open question." [1912.11161](https://arxiv.org/abs/1912.11161) (2019), Discussion.
 - **What would settle it:** A proof of a lowest ratio from general rules on gravity's corrections, or a consistent theory in which the ratio goes to zero.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a universal lower bound on viscosity over entropy. We found case-by-case results and no proof or zero-ratio example (2202.10473, 2510.21602). Looked on 2026-12-26.
+- **Later papers opened:** [1005.5274](https://arxiv.org/abs/1005.5274), [2202.10473](https://arxiv.org/abs/2202.10473), [2510.21602](https://arxiv.org/abs/2510.21602)
 
 <a id="q0933"></a>
 ### Q0933 · Does a quantum model of tiny branes become scale-free at the lowest energies?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A model made of large matrices describes D0-branes, and is also a leading candidate definition of M-theory. String corrections to gravity suggest that at very low energy the model should look the same at every scale. Does it?
 - **In the authors' words:** "of IR superconformal behaviour in the worldvolume theory on the D0-brane" ... "It would be interesting to find further quantitative evidence for this proposal from the field theory side." [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
 - **What would settle it:** Computer simulations or exact calculations of the matrix model at very low temperature that show, or rule out, the scale-free pattern.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Simulations agree with gravity at the lowest temperatures reached (2210.04881), and 2611.25022 computes the next correction. We found no test of scale-free behaviour below that. Looked on 2026-12-26.
+- **Later papers opened:** [2210.04881](https://arxiv.org/abs/2210.04881), [2611.25022](https://arxiv.org/abs/2611.25022), [2611.14512](https://arxiv.org/abs/2611.14512)
 
 <a id="q0949"></a>
 ### Q0949 · Can sphere packing geometry tighten the limit on the lightest black hole?

@@ -378,22 +378,25 @@
 <a id="q0840"></a>
 ### Q0840 · How sharp can a scanning light microscope get before quantum physics stops it?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?
 - **In the authors' words:** "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example." ... "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions." [2607.21524](https://arxiv.org/abs/2607.21524) (2026), sec_confocal.
 - **What would settle it:** A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for the quantum limit with scanned light. 2101.03649 simulates a scanning microscope with mode sorting, without the quantum limit. 2508.01026 gives limits for a different imaging method. Looked on 2026-12-26.
+- **Later papers opened:** [2101.03649](https://arxiv.org/abs/2101.03649), [2508.01026](https://arxiv.org/abs/2508.01026)
+- **Note from the check:** Not a unification problem; a short, well-defined calculation.
 
 <a id="q0841"></a>
 ### Q0841 · Can four-dimensional black hole charges be read as a mixed quantum state?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The formulas for some string theory black holes match formulas for entangled quantum bits. In five dimensions the black hole's charges can be read as a density matrix, which describes a mixed quantum state, and that removes some oddities of the original match. Is there a similar reading for four-dimensional black holes?
 - **In the authors' words:** "black hole charges are described by the Freudenthal triple system" ... "Unfortunately, we do not know how to proceed with the new interpretation" [0809.4685](https://arxiv.org/abs/0809.4685) (2008), D=4 and Freudenthal triples M.
 - **What would settle it:** An explicit map from the four-dimensional charges to a density matrix that reproduces the entropy formula, or a proof that no such map respects the symmetries.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a mixed-state reading of four-dimensional charges. 2408.08429 still matches them to three entangled quantum bits. Looked on 2026-12-26.
+- **Later papers opened:** [2408.08429](https://arxiv.org/abs/2408.08429), [1612.02480](https://arxiv.org/abs/1612.02480)
 
 <a id="q0979"></a>
 ### Q0979 · Can nearly calm quantum states hide how entangled they are?
