@@ -412,7 +412,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 169 | 67 | [T15-04 · Does QCD alone guarantee that 1.4 solar mass neutron stars can exist?](explorations/thousand-directions/territories/T15.md#t15-04) | Quick win | Not started |
 | 170 | 67 | [T13-25 · Any healthy dark energy slows the growth of structure compared with a constant](explorations/thousand-directions/territories/T13.md#t13-25) | Quick win | Not started |
 | 171 | 67 | [T15-21 · The worst possible failure of the I-Love relation](explorations/thousand-directions/territories/T15.md#t15-21) | Quick win | Not started |
-| 172 | 66 | [T05-31 · Gravity cannot be half quantum](explorations/thousand-directions/territories/T05.md#t05-31) | Core bet | Not started |
+| 172 | 66 | [T05-31 · Gravity cannot be half quantum](explorations/thousand-directions/territories/T05.md#t05-31) | Core bet | Active |
 | 173 | 66 | [T05-57 · Primordial gravitational waves would not prove quantum gravity](explorations/thousand-directions/territories/T05.md#t05-57) | Core bet | Not started |
 | 174 | 66 | [T02-35 · The Higuchi bound as an eigenvalue theorem for extra dimensions](explorations/thousand-directions/territories/T02.md#t02-35) | Core bet | Not started |
 | 175 | 66 | [T03-42 · Which small changes in entropy can any space reproduce?](explorations/thousand-directions/territories/T03.md#t03-42) | Core bet | Not started |
