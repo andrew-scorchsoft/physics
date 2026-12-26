@@ -1,0 +1,26 @@
+lambda=1.450e-14 L/LT=0.806 max separation=107.2 nm, 2L/v=12.29 ms, N=7482
+R=4.113 nm
+model visibility quantum 0.140 classical 0.036 ; x0.78 = 0.109
+MMM Lambda at centre 0.33854991139102647
+averaged contrast factor from tau_m (5% quantile): 0.693 -> Lambda=0.366
+cosmology factor F=2H0 Int a dt = 1.061
+Dmax uniform: 2.44e-67  with cosmic history: 2.30e-67
+Dmax loguniform: 8.47e-68  with cosmic history: 7.98e-68
+Dmax O4a uniform: 3.26e-67  with cosmic history: 3.07e-67
+---- contrast floor 0.78 factor
+a   J=2.369e-06 max(a-b)=7.744e+48 (no averaging 8.034e+48) Dmin(2/3)=8.61e-50 Dmin(3/4)=9.69e-50 max/min uniform=2.84e-18 logU=9.83e-19 | with F: 2.67e-18
+b   J=6.681e-21 max(a-b)=2.753e+63 (no averaging 2.849e+63) Dmin(2/3)=2.42e-64 Dmin(3/4)=2.72e-64 max/min uniform=1.01e-03 logU=3.50e-04 | with F: 9.51e-04
+c0  J=6.351e-21 max(a-b)=2.909e+63 (no averaging 2.997e+63) Dmin(2/3)=2.29e-64 Dmin(3/4)=2.58e-64 max/min uniform=1.07e-03 logU=3.69e-04 | with F: 1.00e-03
+c   J=6.680e-21 max(a-b)=2.753e+63 (no averaging 2.849e+63) Dmin(2/3)=2.42e-64 Dmin(3/4)=2.72e-64 max/min uniform=1.01e-03 logU=3.50e-04 | with F: 9.51e-04
+---- contrast floor tau_m 95%
+a   J=2.369e-06 max(a-b)=1.142e+49 (no averaging 1.184e+49) Dmin(2/3)=5.84e-50 Dmin(3/4)=6.57e-50 max/min uniform=4.18e-18 logU=1.45e-18 | with F: 3.94e-18
+b   J=6.681e-21 max(a-b)=4.060e+63 (no averaging 4.200e+63) Dmin(2/3)=1.64e-64 Dmin(3/4)=1.85e-64 max/min uniform=1.49e-03 logU=5.16e-04 | with F: 1.40e-03
+c0  J=6.351e-21 max(a-b)=4.291e+63 (no averaging 4.418e+63) Dmin(2/3)=1.55e-64 Dmin(3/4)=1.75e-64 max/min uniform=1.57e-03 logU=5.45e-04 | with F: 1.48e-03
+c   J=6.680e-21 max(a-b)=4.061e+63 (no averaging 4.200e+63) Dmin(2/3)=1.64e-64 Dmin(3/4)=1.85e-64 max/min uniform=1.49e-03 logU=5.16e-04 | with F: 1.40e-03
+uniform least Lambda predicted at Dmax:  {'a': '8.44e+16', 'b': '238', 'c': '238'}
+loguniform least Lambda predicted at Dmax:  {'a': '2.44e+17', 'b': '687', 'c': '687'}
+O4a uniform least Lambda predicted at Dmax:  {'a': '6.33e+16', 'b': '179', 'c': '179'}
+a: radius 3.86 fm multiplies Dmin by 0.46946351934613956
+sigma_v 4.25 Dmin b 2.4504401867083652e-64
+sigma_v 10 Dmin b 2.4216269812056154e-64
+smeared V=S^3: 5.715623496528353e-68  V=d^3: 2.9901283122967458e-68
