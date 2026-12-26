@@ -1,0 +1,573 @@
+# T14 The early universe and cosmic beginnings. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T14-01"
+title = "When is the big bang chaotic in supergravity? A one-line sum rule"
+claim = "In 4D N=1 supergravity with K = -sum of n_i ln(T_i + conjugate), linear gauge kinetic functions f = T_i and negligible potential, generic chaotic oscillation near the big bang is absent if and only if the n_i sum to more than 3. Pure no-scale models sit exactly on the edge; seven-modulus string orbifolds are quiet."
+why = "Turns a feature of unified string models, the shape of moduli space, into a yes or no about how spacetime behaves at the beginning."
+first = "Write the axion and gauge billiard wall conditions as linear inequalities on Kasner exponents; show the isotropic point is optimal. Our quick random scan found quiet regions only for sums above 3."
+kill = "A Kasner point satisfying every wall condition with sum at or below 3, none for some sum above 3, or a curvature or Chern-Simons wall we omitted that closes the quiet region."
+closest = "Damour, Henneaux and Nicolai, Cosmological Billiards (hep-th/0212256); Henneaux and Julia (hep-th/0304233) on pure supergravities. One search on 26 Dec 2026 found no N=1 sum rule."
+descendant = false
+helps = ["T02", "T06", "T17"]
+scores = [2, 5, 5, 5, 3, 3, 3, 2]
+scorer_notes = ["My check reproduces the threshold of three at the isotropic point. Searches found billiard papers but no such sum rule.", "Isotropic check gives 0<s<2/3 with sum n s^2 = 4/3, hence sum n > 3, as claimed. Ingredients in hep-th/0212256; no N=1 rule found. Needs an all-gauge-kinetic assumption.", "I rederived it: walls require v < min(2p_min, 1-p_max), and minimising over Kasner exponents gives exactly sum 3 at the isotropic point. Closest hep-th/0212256, hep-th/0304233; no such sum rule."]
+
+[[idea]]
+id = "T14-02"
+title = "Which gauge groups let a second kind of universe into the sum over shapes?"
+claim = "The Standard Model gauge group alone admits no consistent fermions on CP2, the second-largest Einstein space with positive cosmological constant. Gauging B-L permits it: pure B-L flux gives four fermion zero modes per generation, but a flux along T3L + T3R gives none, so CP2 contributes to the de Sitter path integral with no fermion insertions."
+why = "Links the unified gauge group to which topologies quantum gravity may sum over. Extra gauge structure would change the early-universe path integral itself."
+first = "Compute the spin-c index (c^2 - 1)/8 for every left-handed field under each flux direction, with exact charges, and check Higgs charges are integers."
+kill = "A Standard Model centre element equal to -1 on all fermions and +1 on the Higgs, or a non-zero index for any field in the T3L + T3R flux."
+closest = "Features of the Partition Function of a Lambda>0 Universe (2505.11330) covers CP2 and notes gauged B-L with right-handed neutrinos. The zero-mode count by flux direction not found in one search."
+descendant = false
+helps = ["T07", "T08", "T12", "T17"]
+scores = [3, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["I checked it by hand: Yukawas forbid the centre element and half-unit charges give zero index. 2505.11330 already notes gauged B-L.", "Index (c^2-1)/8 vanishes at half-unit charges, so true in minutes; no Standard Model central element works. 2505.11330 already notes B-L allows CP2. Path-integral payoff is wording.", "Indices check: B-L gives four lepton zero modes and none for quarks; T3L+T3R gives c = +-1 and zero. Closest 2505.11330 and refs note gauged B-L suffices. Easy, modest."]
+
+[[idea]]
+id = "T14-03"
+title = "Every sensible correlator on a sphere is a sum of de Sitter particles"
+claim = "Any rotation-invariant, reflection-positive two-point function on a sphere of dimension 2 or more, with at most power-law short-distance singularity, has a convergent Kallen-Lehmann decomposition with non-negative weight on principal, complementary and constant pieces only."
+why = "Closes a stated gap in non-perturbative de Sitter field theory, so spectral bootstrap bounds rest on a theorem and not an assumption."
+first = "Translate the Neeb-Olafsson classification of reflection-positive sphere kernels into physics form, then extend from kernels to singular distributions by smearing and a limiting argument."
+kill = "A semidefinite search returns a reflection-positive function outside the cone with an exact certificate, or a power-singular example whose spectral integral diverges."
+closest = "Neeb and Olafsson, Reflection positivity on spheres (1907.09383); Loparco, Qiao and Sun (SciPost Phys. 18, 164), who say convergence is not established in general."
+descendant = false
+helps = ["T03", "T09", "T11", "T18"]
+scores = [2, 3, 3, 5, 3, 3, 2, 4]
+scorer_notes = ["Loparco, Qiao and Sun state convergence is unestablished; Neeb-Olafsson supply most of the classification. Distributional extension is technical but plausible."]
+
+[[idea]]
+id = "T14-04"
+title = "The no-boundary filter depends on which metric you call the metric"
+claim = "There is a single-field inflation model with coupling xi phi^2 R whose no-boundary saddle passes the Kontsevich-Segal-Witten test in the Einstein frame but fails it in the Jordan frame, although the two actions are related by a field redefinition."
+why = "The test is being used to say which universes quantum gravity allows. If it changes under a relabelling, it needs a stated frame before it can rule anything out."
+first = "Solve the complex O(4) saddle for Higgs-like and Starobinsky-like potentials, multiply the metric by the complex factor 1 + xi phi^2, and evaluate the angle sum along the extremal path."
+kill = "Pass and fail agree in both frames for all e-fold counts and xi values scanned, with angle-sum error below 1e-6, or a proof that the extremal path makes the test frame-independent."
+closest = "Hertog, Janssen and Karlsson (2305.15440); KSW criterion in large field models (2406.08422). One search found no paper on frame dependence."
+descendant = false
+helps = ["T03", "T12", "T17"]
+scores = [3, 4, 4, 3, 4, 3, 3, 2]
+scorer_notes = ["Complex conformal factor shifts every metric phase, so frame dependence is plausible; searches found KSW papers (2305.15440, 2408.02652) but none on frames."]
+
+[[idea]]
+id = "T14-05"
+title = "How big can a cosmic bubble pattern be? A two-line ceiling"
+claim = "For any nucleation history and any expansion law, if the physical volume of false vacuum is already shrinking when the overlap integral I reaches 0.34, the mean bubble separation is at most v (4 pi/3)^(1/3) I^(2/3) = 0.785 v Hubble lengths, reached only by simultaneous nucleation."
+why = "A building block. Gives every unified model with a phase transition the same hard ceiling on wavelength, whatever its particle physics."
+first = "Apply Holder's inequality to the bubble-size moments: number, growing surface and enclosed volume. A quick linear program already returns 0.7853 against the formula's 0.7853."
+kill = "Any nucleation history beating the ceiling in a direct two-line integral or in a small random-nucleation simulation, with bubble starting size negligible."
+closest = "Maximal GW amplitude from bubble collisions in supercooled phase transitions (2509.13402) bounds amplitude, not separation. This exact inequality was not found in one search."
+descendant = false
+helps = ["T07", "T08", "T13", "T18"]
+scores = [1, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Short Holder proof with linear-programme check already matching; tidy inequality for phase-transition specialists only."]
+
+[[idea]]
+id = "T14-06"
+title = "A law tying colour to clumpiness for hidden fields in inflation"
+claim = "For any light spectator field in de Sitter with any potential, in leading stochastic theory, the slowest decay rate obeys rate <= H^3 / (8 pi^2 <phi^2>), so the blue tilt of its spectrum is at most H^2 / (4 pi^2 <phi^2>). Equality holds only for a free field."
+why = "A building block that needs no expansion in the interaction strength. It bounds what any unified model's extra light scalars can do."
+first = "Use phi minus its mean as the trial function in the Fokker-Planck Rayleigh quotient, then test on quartic, double-well and random potentials by matrix diagonalisation."
+kill = "One normalisable potential whose first eigenvalue exceeds the limit in a converged calculation, or failure of the inequality at the first correction to the stochastic equation."
+closest = "Starobinsky and Yokoyama (1994) set up the eigenvalue problem; later work computes corrections. The variance bound as stated is unsearched and may be known in statistics."
+descendant = false
+helps = ["T09", "T10", "T13"]
+scores = [1, 5, 3, 5, 2, 2, 1, 2]
+scorer_notes = ["One-line Poincare/Rayleigh bound with trial function phi minus mean; elementary, and as written needs variance, not <phi^2>, for asymmetric potentials."]
+
+[[idea]]
+id = "T14-07"
+title = "How much disorder can survive a bouncing universe?"
+claim = "In a closed universe with cosmological constant and radiation, a non-singular bounce needs radiation entropy at most 0.606 g^(1/4) S^(3/4), where S is the de Sitter entropy. The same cap holds for every spherically symmetric, time-symmetric lumpy throat, so smooth radiation is the best case."
+why = "Limits any beginning-free cosmology: whatever happened before a closed bounce left at most this much disorder behind."
+first = "Derive the smooth value from the Friedmann equation, then maximise entropy over spherical initial data on a three-sphere using the constraint equation, with an optimiser and a second-variation check."
+kill = "One regular lumpy throat, evolving to expansion on both sides, with entropy above the smooth cap by more than numerical error."
+closest = "Closed geodesically complete models: 2402.13031. Entropy-stability of Einstein static universes is studied. This cap and the lumpy version are unsearched."
+descendant = false
+helps = ["T06", "T12", "T17"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Smooth cap is easy; lumpy version probably broken by chained necks unless regular evolution is demanded. Clear optimiser test."]
+
+[[idea]]
+id = "T14-08"
+title = "A mirror-image big bang is not smooth once couplings run"
+claim = "In radiation cosmology with Standard Model thermodynamics, interaction corrections to the pressure make the scale factor contain powers of 1/log(time) at the bang, so it has no convergent power series there. A CPT-symmetric universe can't then be defined as the unique analytic continuation through time zero."
+why = "A leading alternative to inflation uses analyticity to pick the state of the universe. This tests whether that principle survives known particle physics."
+first = "Insert the one-loop running QCD coupling into the pressure at order g^2, solve the Friedmann equation near time zero, and find the leading non-analytic term."
+kill = "The log terms cancel in the Standard Model with three right-handed neutrinos, or a precise published version of the proposal that needs only reflection symmetry, not analyticity."
+closest = "Boyle, Finn and Turok on the CPT-symmetric universe; Boyle and Turok, Two-Sheeted Universe, Analyticity and the Arrow of Time (2109.06204). The running-coupling objection is unsearched."
+descendant = false
+helps = ["T08", "T09", "T17"]
+scores = [2, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Trace anomaly does give inverse-log corrections, so likely true; proposal could retreat to reflection symmetry alone, softening the kill."]
+
+[[idea]]
+id = "T14-09"
+title = "Does the 'no new particles' origin of cosmic ripples still match the sky?"
+claim = "With two-loop Standard Model running and its stated assumptions unchanged, the dimension-zero-scalar prediction for the tilt of primordial ripples differs from the combined Planck, ACT and DESI value 0.974 +/- 0.003 by more than three standard deviations."
+why = "This proposal claims to explain the ripples, vacuum energy and three generations together with no free parameters, so one precise number can test it."
+first = "Reproduce the published one-loop tilt and amplitude from 2302.00344, then swap in two-loop couplings and quote the change and its theory error."
+kill = "The two-loop value lies within three standard deviations of the combined data. That outcome would be reported as the proposal surviving."
+closest = "Boyle and Turok, A Minimal Explanation of the Primordial Cosmological Perturbations (2302.00344); Cline and Hell argue it has a ghost and a fifth force. Two-loop audit unsearched."
+descendant = false
+helps = ["T08", "T13", "T17"]
+scores = [2, 4, 3, 4, 3, 3, 4, 1]
+scorer_notes = ["Boyle-Turok 2302.00344 claims parameter-free tilt; two-loop running is easy, but dataset choice and theoretical assumptions blur the verdict."]
+
+[[idea]]
+id = "T14-10"
+title = "Can entropy alone explain a flat, smooth universe?"
+claim = "The gravitational-entropy weighting proposed to explain why our universe is flat has infinite total weight once the cosmological constant is allowed to vary, so it gives no finite probability for any observed curvature unless a cut-off is added by hand."
+why = "Checks a prominent claim that quantum gravity favours our universe without inflation."
+first = "Rebuild the published entropy for radiation, matter, curvature and cosmological constant from its elliptic integrals, then find its behaviour as the constant tends to zero at fixed radiation content."
+kill = "The weight is integrable over all parameters for some measure stated in the original papers, giving a finite prediction for curvature."
+closest = "Turok and Boyle, papers on gravitational entropy and the flatness, homogeneity and isotropy puzzles (2022). A normalisability audit is unsearched."
+descendant = false
+helps = ["T12", "T13", "T17"]
+scores = [2, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Published entropy S_Lambda^(1/4) S_r (2201.07279) plainly diverges as Lambda tends to zero; authors can condition on Lambda."]
+
+[[idea]]
+id = "T14-11"
+title = "Does finite action really pick a smooth beginning?"
+claim = "In gravity with added R^2 and Weyl^2 terms there is an explicit inhomogeneous, spherically symmetric big bang, solving the leading equations near the bang, with finite total action in a comoving region. So finite action does not by itself force a uniform start."
+why = "A finite-action rule would let one quantum gravity principle set initial conditions. A counterexample would show what else must be assumed."
+first = "Expand a spherical metric with scale functions a(t,r), b(t,r) in powers of t, impose the leading fourth-order equations by computer algebra, and test action convergence."
+kill = "Finite action forces every radial gradient coefficient to vanish order by order, up to the order where the equations close. That would extend the original claim."
+closest = "Lehners and Stelle, A safe beginning for the universe? (2019), which treats homogeneous anisotropic cases and some gradients. The scope must be read first."
+descendant = false
+helps = ["T04", "T06", "T17"]
+scores = [2, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Series expansion by computer algebra can give an explicit counterexample; Lehners-Stelle treat some gradients already, and closure of fourth-order equations is messy."]
+
+[[idea]]
+id = "T14-12"
+title = "A small doughnut universe made of Standard Model particles"
+claim = "On every flat three-torus, skewed or not, Standard Model fields plus gravitons have negative total vacuum energy whenever fermions are antiperiodic round the shortest circle. So creation from zero size without tunnelling, which needs positive energy, never coexists with a smooth no-boundary filling of that circle."
+why = "Real particle content decides how a universe could start. Shows whether two popular creation stories compete or exclude each other."
+first = "Sum the Epstein zeta functions for all eight fermion boundary choices, with 30 bosonic and 90 or 96 fermionic states. Our quick scan of eight box shapes agreed; next cover skewed shapes."
+kill = "One torus shape with positive total energy and fermions antiperiodic round its shortest circle. The scan must cover the full space of shapes and first flag the known positive all-periodic case."
+closest = "Linde on creating compact flat universes (2004); Zeldovich and Starobinsky (1984). The Standard Model sign table by spin structure is unsearched."
+descendant = false
+helps = ["T08", "T12", "T17"]
+scores = [2, 5, 4, 4, 3, 2, 3, 1]
+scorer_notes = ["Finite Epstein-zeta scan over torus moduli with a crisp counterexample; relies on massless free fields and quick scan already agrees."]
+
+[[idea]]
+id = "T14-13"
+title = "Could Standard Model fields alone open a bridge between a universe and its mirror?"
+claim = "With one flat torus slice, antiperiodic fermions and only Standard Model fields plus gravitons, the negative vacuum energy supports a smooth bra-ket wormhole that outweighs the no-boundary saddle for some torus shape and size."
+why = "If true, the probabilities of quantum cosmology would be controlled by known particles and by wormholes, not by the usual rule."
+first = "First lemma: with the exact Casimir coefficient, solve the Euclidean Friedmann equation and check that a throat exists wider than the length where gravity becomes strongly coupled for about 120 species."
+kill = "The throat radius is below the species length for every torus shape, or the wormhole action is always above the no-boundary one."
+closest = "Chen, Gorbenko and Maldacena, Bra-ket wormholes in gravitationally prepared states (2020). A Standard Model version is unsearched."
+descendant = false
+helps = ["T03", "T08", "T12"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Definite throat calculation with exact Casimir numbers; normalisation of competing saddles is ambiguous."]
+
+[[idea]]
+id = "T14-14"
+title = "The crosscap universe demands a particular number of fermions"
+claim = "If time reversal is gauged, the real projective four-space saddle keeps only even harmonics, so gravity's one-loop phase becomes +i or -i instead of the sphere's. Then it is real only when the count of Majorana fermions modulo 16 is 4 or 12, in conflict with the anomaly-free value 0."
+why = "Would tie particle counting to whether time reversal can be a gauge symmetry of a universe with positive vacuum energy."
+first = "First lemma: redo Polchinski's mode count on the projective space, listing conformal, ghost and Killing modes that survive the antipodal map, and get the phase exactly."
+kill = "The surviving phase is real, or the fermion phase is not free to be compared because the sum over pin structures cancels it."
+closest = "Harlow and Numasawa on gauging spacetime inversions (2023); Polchinski on the sphere phase (1989); sphere-product phases (2504.00900). Projective case not found in one search."
+descendant = false
+helps = ["T08", "T12", "T17"]
+scores = [3, 4, 3, 4, 3, 2, 3, 3]
+scorer_notes = ["Mode count is doable (l=1 modes are odd); parity count matches 4 or 12 mod 16. Pin-structure sum weakens it. Shi-Turiaci 2504.00900 closest."]
+
+[[idea]]
+id = "T14-15"
+title = "Does the phase of quantum gravity know when extra dimensions are unstable?"
+claim = "For de Sitter space times a q-sphere held up by flux, the one-loop phase of the full higher-dimensional path integral equals the phase of plain four-dimensional gravity exactly in the parameter range where the compactification has no tachyon, and jumps by a factor of i per unstable harmonic outside it."
+why = "Tests whether a puzzling phase in quantum gravity carries physical information about extra dimensions."
+first = "Take the known coupled scalar spectrum of flux compactifications, continue de Sitter to a four-sphere, and count negative modes minus conformal rotations for q from 2 to 6."
+kill = "Any stable case with a phase different from four-dimensional gravity's, after Killing-vector and flux zero modes are counted."
+closest = "Bousso, DeWolfe and Myers on flux de Sitter spectra (2002); Shi and Turiaci on the phase of the gravitational path integral (2504.00900). The flux case is unsearched."
+descendant = false
+helps = ["T02", "T12", "T18"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Spectrum is known and counting is finite. Ivo-Maldacena-Law 2504.00920 treat sphere products without flux; answer largely expected from it."]
+
+[[idea]]
+id = "T14-16"
+title = "Does the string amplitude survive a change in the sign of curvature?"
+claim = "If the first curvature correction to the AdS string amplitude is continued to positive curvature, then at every string level up to 10 all corrected three-point couplings squared stay positive while the top-spin mass shift has the sign that keeps it above the de Sitter mass limit."
+why = "There is no known string amplitude in an expanding universe. This asks whether the obvious route to one is even consistent."
+first = "First lemma: take the published AdS5 x S5 data at level 1, flip the sign of the squared radius, and check the shift against the spin-dependent Higuchi limit by hand."
+kill = "A negative corrected coupling at finite level and curvature below the breakdown scale, or a mass shift with the wrong sign at level 1 or 2."
+closest = "Alday, Hansen and Silva on the AdS Virasoro-Shapiro amplitude (2022 on); String Regge trajectory in de Sitter space (1907.02535). Continuation not found in one search."
+descendant = false
+helps = ["T01", "T02", "T03"]
+scores = [3, 3, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["First lemma easy with published AdS data, but continuation to de Sitter has no agreed meaning, so either outcome is rescuable."]
+
+[[idea]]
+id = "T14-17"
+title = "Do hidden zeros fix cosmological loops as well as trees?"
+claim = "At one loop, locality plus the full set of hidden zeros fixes the two-site and three-site one-loop wavefunction integrands of a scalar cubic theory up to one overall constant, with no use of unitarity."
+why = "A building block. Shows whether quantum mechanics' unitarity in cosmology can be an output of simpler rules."
+first = "Write the most general integrand with allowed total-energy and partial-energy poles and unknown rational coefficients, impose each zero, and compute the solution space's dimension by exact linear algebra."
+kill = "The exact rank leaves two or more independent solutions after all known zeros are imposed. The tree result must be reproduced first."
+closest = "2604.01133 proves tree uniqueness and reports evidence for loop-level uniqueness, so check later work first."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [2, 4, 5, 5, 2, 2, 3, 3]
+scorer_notes = ["Exact linear algebra gives a clear answer, but 2604.01133 already proves trees and reports loop evidence, so this is incremental."]
+
+[[idea]]
+id = "T14-18"
+title = "Does the all-loop phase rule survive real, slowly changing inflation?"
+claim = "When exact scale invariance is broken at first order in slow roll, the relation fixing the imaginary part of the inflationary wavefunction from its scale dependence keeps its form, with one added term proportional to the slow-roll rate times a derivative with respect to total momentum."
+why = "A rule that relies on perfect de Sitter symmetry says little about our universe. This tests whether it has a usable version."
+first = "Compute the one-loop power-spectrum wavefunction coefficient for a derivative quartic interaction with a slowly varying coupling, using dimensional regularisation and tracking mode functions to first order."
+kill = "A first-order imaginary part that can't be written as that derivative, for example a new polygamma function of the momenta."
+closest = "All-Loop Renormalization and the Phase of the de Sitter Wavefunction (2603.08794), which assumes dilation symmetry. The slow-roll extension is unsearched."
+descendant = false
+helps = ["T09", "T11"]
+scores = [1, 3, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Well-posed one-loop check extending 2603.08794; dimensional regularisation with corrected mode functions is delicate. Specialist interest only."]
+
+[[idea]]
+id = "T14-19"
+title = "Can classical randomness fake the quantum phase relations of inflation?"
+claim = "There is a classical probability distribution over late-time fields and momenta that satisfies every one-loop relation between field and momentum correlators implied by the all-orders phase formula. So those relations do not certify that primordial ripples were quantum."
+why = "Many hope the sky can prove gravity's ripples began as quantum fluctuations. This closes or opens one of the newest routes."
+first = "Write the implied relations for two- and four-point functions, treat operator-ordered products as symmetrised moments, and test for a positive measure with a truncated moment matrix."
+kill = "An exact dual certificate that no positive measure satisfies the relations. That would be a genuine quantum witness, and more exciting than our claim."
+closest = "2603.08794 derives the relations; earlier work notes that equal-time correlators alone admit classical models. This moment test is unsearched."
+descendant = false
+helps = ["T05", "T11", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 5, 3]
+scorer_notes = ["Moment-matrix certificate settles it either way, and failure would be a real quantum witness; ordering prescriptions are delicate."]
+
+[[idea]]
+id = "T14-20"
+title = "Noise that hides the smoking gun of classical ripples"
+claim = "A classical field with continuous random forcing and friction during inflation can produce a three-point pattern with over 99% overlap with the quantum prediction and no visible folded-triangle spike at Planck resolution. So a missing spike doesn't show the ripples were quantum."
+why = "The missing spike is the best-known proposed test of quantum origins. This checks whether a dull rival passes it."
+first = "Solve the linear stochastic mode equation with tunable friction, insert a cubic coupling, compute the three-point function by quadrature, and maximise overlap with the standard template."
+kill = "Overlap stays below 99% for every noise and friction choice that keeps the power spectrum within data limits, or the spike stays above the detectable level."
+closest = "Green and Porto, Signals of a Quantum Universe (2020), links classical origin to folded poles; dissipative inflation models are known to smooth them. The overlap test is unsearched."
+descendant = false
+helps = ["T05", "T11", "T18"]
+scores = [2, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Dissipative and open-EFT inflation papers already smooth folded poles; overlap number is new but the conclusion is mostly expected."]
+
+[[idea]]
+id = "T14-21"
+title = "Are causality limits tighter in an expanding universe than in flat space?"
+claim = "For a heavy field exchanged during inflation, the exact region allowed by the first three two-sided propagator bounds lies strictly inside the flat-space moment region at every non-zero expansion rate, and the gap in area shrinks as the square of expansion rate over cut-off mass."
+why = "Shows whether flat-space consistency limits, used widely to restrict quantum gravity, are safe or too generous in cosmology."
+first = "Rewrite the published de Sitter bounds as a moment problem over the principal series, compute both regions' boundaries, and expand in the expansion rate with exact arithmetic."
+kill = "A point allowed in de Sitter but forbidden in flat space, or a gap that scales with a different power."
+closest = "Propagator positivity bounds for cosmological correlators (2512.20706). A comparison of region areas is unsearched."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [3, 3, 4, 4, 3, 2, 3, 3]
+scorer_notes = ["Direct comparison of flat and de Sitter moment regions; mapping between the two sets of coefficients is the uncertain step."]
+
+[[idea]]
+id = "T14-22"
+title = "Is the detectable lopsided signal from gravity's Chern-Simons term causal?"
+claim = "Chern-Simons inflation gives a tiny left-right imbalance in the wave power, but a fast-varying coupling is said to make the mixed two-graviton, one-scalar signal detectable (parity parameter Pi near 10^6 at tensor ratio 0.01). Requiring the scale where the theory violates causality to stay above the expansion rate throughout inflation keeps Pi below 10^6."
+why = "Parity violation in gravity is a popular hint of string theory or loop gravity. A firm ceiling shows which claims need other ingredients."
+first = "Write Pi = (96 pi^2/25) H^2 f'' and the published causality cut-off, which depends on f', as limits on one coupling history. Maximise Pi over histories during the observable e-folds, tracking every numerical factor."
+kill = "One coupling history with Pi above 10^6 whose causality scale stays at least 10 times the expansion rate during the observable e-folds. The factor of 10 covers the ambiguity in that scale."
+closest = "Bartolo, Orlando and Shiraishi 1809.11170: known tiny power-spectrum effect, but they say no theoretical limit on Pi remains if the coupling varies. Causality studies of Chern-Simons gravity. Combination unsearched."
+descendant = false
+helps = ["T01", "T02", "T13"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Optimising one coupling history against a causality scale is quick; order-one ambiguity handled by stated factor of ten."]
+
+[[idea]]
+id = "T14-23"
+title = "How long do primordial ripples stay provably quantum?"
+claim = "With decoherence from gravity's own unavoidable cubic interactions included, no Bell-type inequality using two-mode pseudo-spin measurements on scalar ripples can be violated more than 6 e-folds after the mode leaves the horizon, for any expansion rate above 10^10 GeV."
+why = "Puts a number on when gravity itself erases the evidence that cosmic structure began as quantum noise."
+first = "Evolve the two-mode Gaussian covariance matrix with the published cubic and boundary-term decoherence rates, then maximise the Bell quantity over measurement angles."
+kill = "A pseudo-spin choice and expansion rate in range showing violation beyond 6 e-folds, or a published rate that changes the answer by more than one e-fold when gauge is changed."
+closest = "Cosmological Bell Tests with Decoherence Effects (2405.07141); March 2026 papers 2603.25879 and 2603.25881 on scalar-tensor tests. The e-fold cut-off is unsearched."
+descendant = false
+helps = ["T05", "T11"]
+scores = [2, 4, 3, 3, 2, 2, 2, 1]
+scorer_notes = ["2405.07141 already treats Bell tests with decoherence; new part is one gauge-sensitive e-fold number."]
+
+[[idea]]
+id = "T14-24"
+title = "An expanding universe built from finitely many qubits per Hubble patch"
+claim = "A circuit of fixed local size, adding fresh qubits by isometries, can expand a one-dimensional universe of free fermions with mass comparable to the expansion rate for unlimited e-folds, keeping late-time correlators within 1% of the standard vacuum. So finite information per patch does not by itself limit how long inflation lasts, even without conformal symmetry."
+why = "The claim that sub-Planck waves must never be stretched to cosmic size rests partly on worry about new degrees of freedom. This is an explicit test."
+first = "First lemma: reproduce the known massless circuit error, then find a translation-invariant Gaussian isometry whose fixed point has the massive late-time correlator, fitting gate angles at depth 1 to 6 for masses of 0.1 to 2 expansion rates."
+kill = "At some mass in that range the error stops improving above 1% with depth, or the depth needed grows with the number of e-folds."
+closest = "Haegeman et al. 1707.06243 and 1905.08821 prove circuit error bounds for massless fermions. Cotler and Strominger on the universe as a quantum encoder (2022). The massive expanding case is unsearched."
+descendant = false
+helps = ["T02", "T03", "T10", "T11"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Gaussian optimisation feasible, but fitting failure at low depth proves little; says little about interacting gravity."]
+
+[[idea]]
+id = "T14-25"
+title = "The razor's edge between inflating and collapsing"
+claim = "For spherically symmetric lumpy starts in a double-well theory with gravity, the threshold between inflating and not is governed by one universal static lump with a single growing mode. Inflation's duration near threshold grows as the log of distance from it, with the inverse growth rate as coefficient."
+why = "Turns the vague question of how special the start of inflation was into a measurable critical exponent."
+first = "Solve the static lump by shooting, find its growing mode, then evolve one-parameter families of initial data in one spatial dimension and fit the logarithm."
+kill = "Two families with fitted coefficients differing by more than 5% after convergence, or a static lump with two or more growing modes at threshold."
+closest = "Critical collapse work since Choptuik (1993); numerical studies of inflation from lumpy starts. This inflation threshold as a critical solution is unsearched."
+descendant = false
+helps = ["T06", "T15", "T18"]
+scores = [1, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Doable one-dimensional evolution, but expected from standard critical-collapse logic, and slicing affects the duration measured."]
+
+[[idea]]
+id = "T14-26"
+title = "How wrong can the 'universal' threshold for primordial black holes be?"
+claim = "Overlapping peaks are known to shift the averaged-compactness threshold of 2/5 for collapse in the radiation era by several per cent. The worst case is larger: some smooth, spherically symmetric two-peak profile misses 2/5 by more than 10%, enough to change predicted black hole counts by orders of magnitude."
+why = "A building block. Primordial black hole counts depend exponentially on this number, so the rule must be reliable or its limits known."
+first = "Write a spherical Misner-Sharp code, reproduce published thresholds for standard profiles to 1%, then search over six-parameter curvature profiles for the largest deviation."
+kill = "No deviation above 10% in 2,000 profiles, given that a planted non-radiation equation of state is first shown to be flagged."
+closest = "Escriva, Germani and Sheth (2020) set the 2/5 rule. Escriva and Yoo 2310.16482 ran chosen two-peak profiles and found shifts of several per cent. A worst-case search is unsearched."
+descendant = false
+helps = ["T06", "T13", "T18"]
+scores = [1, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Standard Misner-Sharp code; Escriva-Yoo 2310.16482 already show several per cent, so a worst-case search is an increment."]
+
+[[idea]]
+id = "T14-27"
+title = "A symmetry on a grid that settles the one-loop black hole row"
+claim = "On a finite lattice version of single-field inflation with an ultra-slow-roll stage, an exact shift-and-dilation identity forces loop corrections to long-wave ripples to fall at least as the cube of the wavenumber ratio, with no scale-invariant part, once the background is the full quantum mean and not the classical one."
+why = "A building block. Decides whether small-scale physics can feed back on the largest observable ripples, a dispute running since 2022."
+first = "Derive the identity for the path integral with a lattice cut-off, then check by paired classical lattice runs on a 64-cubed grid with matched random seeds."
+kill = "A long-wave shift that does not fall with box size at the claimed rate and exceeds five times the paired-run noise."
+closest = "Inomata, Superhorizon Curvature Perturbations Are Protected against One-Loop Corrections (2403.04682) and 2502.08707, 2502.12112. The dispute continues; lattice identity unsearched."
+descendant = false
+helps = ["T09", "T13"]
+scores = [2, 2, 3, 3, 2, 3, 2, 2]
+scorer_notes = ["Inomata 2403.04682 and follow-ups already argue protection; a 64-cubed classical run will not end a scheme dispute."]
+
+[[idea]]
+id = "T14-28"
+title = "Do squashed bubbles of vacuum decay ever win?"
+claim = "Among tunnelling solutions with gravity whose three-sphere slices may be squashed along the Hopf direction, no regular one has lower action than the round Coleman-De Luccia bubble, for any quartic double-well potential with non-negative vacuum energies."
+why = "Roundness of the dominant bubble has never been proved once gravity is on. This tests the most natural way it could fail."
+first = "Derive the reduced action for scale factor, squashing and field; find second variation around round bubbles, then shoot for squashed branches starting where that variation vanishes."
+kill = "A regular squashed solution with lower action, confirmed by two integrators and with its constraint violation below 1e-8."
+closest = "Reviews and Jinno and Sato (2010.04462) note no proof of roundness with gravity. Squashed instantons are known for pure gravity; this action comparison is unsearched."
+descendant = false
+helps = ["T02", "T06", "T18"]
+scores = [2, 3, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Well-posed shooting problem, but no squashed branch may appear, and quantifying over all quartic wells is not proof."]
+
+[[idea]]
+id = "T14-29"
+title = "One wrong-sign mode for bubbles in many fields"
+claim = "For gravity with several scalar fields and a flat field-space metric, the least-action round tunnelling bubble has no negative mode in the gauge-invariant reduced problem, extending the one-field theorem."
+why = "A building block. Vacuum decay in unified models involves many fields, and the decay rate formula assumes this mode count."
+first = "Recast the one-field proof as a constrained minimum on slices of fixed kinetic charge, check each step with a matrix Sturm-Liouville operator, then count modes numerically for 200 random two-field potentials."
+kill = "A two-field potential whose lowest-action bubble shows a negative mode in the same formulation, stable under grid doubling."
+closest = "Tanaka, The No-Negative Mode Theorem in False Vacuum Decay with Gravity (gr-qc/9901082), for one field. One search on 26 Dec 2026 found no many-field proof."
+descendant = false
+helps = ["T02", "T07", "T18"]
+scores = [2, 3, 4, 3, 3, 2, 4, 2]
+scorer_notes = ["Tanaka's single-field theorem is known. Wrong-sign kinetic terms complicate mode counting, and random multi-field bounces are numerically delicate."]
+
+[[idea]]
+id = "T14-30"
+title = "Is 'no friction beyond entropy conservation' truly a speed limit for bubbles?"
+claim = "For all slow-type bubble walls in the standard two-parameter fluid model, wall speed falls strictly as entropy production rises, so the entropy-conserving speed is a rigorous upper limit on that branch. The statement fails for detonations."
+why = "A building block. Gravitational wave forecasts for unified models use this limit as if it were proved."
+first = "Differentiate the matching conditions with respect to entropy production, reduce the sign to a polynomial inequality in speed, strength and sound speeds, and certify it with interval arithmetic."
+kill = "One box of parameters where the derivative has the wrong sign, with a direct fluid solution confirming it."
+closest = "Bounds on the bubble wall velocity (2411.13641) uses local equilibrium as the upper bound; Steady-state bubbles beyond local thermal equilibrium (2411.16580) finds two stable solutions. Certified monotonicity unsearched."
+descendant = false
+helps = ["T08", "T15", "T18"]
+scores = [1, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Reducible to a certifiable inequality, and used in forecasts. 2411.16580's multiple solutions make branch definitions important."]
+
+[[idea]]
+id = "T14-32"
+title = "Can any causal early-universe event fake the pulsar timing slope?"
+claim = "No stress source that switches off before temperature 1 GeV, and whose correlations vanish beyond the horizon, can give an energy spectrum flatter than frequency to the 2.7 across the 2 to 28 nanohertz pulsar band, for any time dependence, in standard thermal history with free-streaming neutrinos."
+why = "Separates inflation, strings and black hole binaries from phase transitions using causality alone, without choosing a source model."
+first = "Discretise the unequal-time correlator as a positive kernel with compact support and minimise the local slope as a semidefinite program with exact Standard Model expansion history."
+kill = "The optimiser returns a valid positive kernel with a flatter slope in band, checked by direct integration."
+closest = "Hook, Marques-Tavares and Racco on causal gravitational waves (2020), which gives the generic cubic tail. The worst-case certified slope is unsearched."
+descendant = false
+helps = ["T13", "T15", "T18"]
+scores = [1, 4, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Clean convex problem, but the 1 GeV horizon sits near 26 nHz, so the band is not deeply causal and claim may fail."]
+
+[[idea]]
+id = "T14-33"
+title = "Inflation can't both fit the pulsar signal and stay calculable"
+claim = "Any single-field inflation theory with second-order equations and positive tensor energy that makes a tensor spectrum steep enough for the pulsar timing signal, starting from the present microwave background limit, becomes strongly coupled within 25 e-folds of the start of the rise."
+why = "Would remove a whole class of claims that pulsar timing has seen quantum gravity waves from inflation."
+first = "Express tilt and strong-coupling scale through the two tensor coefficient functions, then maximise the controlled duration over their time dependence as an optimal control problem."
+kill = "An explicit pair of functions giving the required amplitude and slope with the cut-off at least ten times the expansion rate throughout."
+closest = "NANOGrav 15-year new physics papers fit blue-tilted tensor spectra; work on tensor speed and field redefinitions during inflation exists. This control bound is unsearched."
+descendant = false
+helps = ["T01", "T13", "T17"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Optimal control over two free functions is feasible, but field redefinitions and choice of cut-off allow rescue."]
+
+[[idea]]
+id = "T14-34"
+title = "Every healthy universe without a beginning lets something outrun light"
+claim = "In the most general one-scalar gravity theories with no extra ghost mode, every spatially flat cosmology that is complete, stable at all times and ordinary Einstein gravity at both ends contains a period in which scalar or tensor ripples travel outside the light cone of ordinary radiation added to the model."
+why = "Would show that avoiding the big bang within this large class costs relativity's causal order."
+first = "First lemma: with added radiation, write the stability integral that defeats simpler theories and test whether forcing subluminal speeds restores its sign for quadratic beyond-Horndeski theories."
+kill = "An explicit set of coefficient functions with positive kinetic terms and all speeds at or below light at all times, with radiation density between zero and a finite amount."
+closest = "Kobayashi (2016) no-go for Horndeski; Mironov, Rubakov and Volkova on superluminality in beyond-Horndeski models with extra matter. The general theorem is unsearched."
+descendant = false
+helps = ["T01", "T04", "T06", "T17"]
+scores = [3, 2, 4, 3, 2, 3, 4, 2]
+scorer_notes = ["Sharp counterexample test, but radiation's sound speed is well below light, so known superluminality results may not extend; theorem hard."]
+
+[[idea]]
+id = "T14-35"
+title = "Do matter particles and force particles gravitate equally in the first minutes?"
+claim = "Current deuterium, helium and microwave background data bound the ratio of the gravitational pull of relativistic fermions to that of bosons to within 5% of one at 95% confidence, and at least three times tighter than the 2004 limit."
+why = "Every unified theory with gravity assumes gravity ignores whether a particle is a boson or a fermion. Few tests of that exist in any setting."
+first = "Modify the expansion rate in a public nucleosynthesis code so fermion energy carries a separate factor, then fit published abundances and the extra-radiation limit jointly."
+kill = "The joint interval is wider than 5% each side after nuclear-rate and helium systematics, or the parameter is fully degenerate with extra radiation in both datasets."
+closest = "Barrow and Scherrer, Do fermions and bosons produce the same gravitational field? (2004). An update with current data is unsearched."
+descendant = false
+helps = ["T08", "T13", "T16"]
+scores = [2, 4, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["No update to Barrow-Scherrer 2004 found; easy fit, but near degenerate with extra radiation and the 5 per cent target is marginal."]
+
+[[idea]]
+id = "T14-36"
+title = "Gravity-only hidden worlds leave no trace in the radiation budget"
+claim = "For every hidden conformal sector, however strongly coupled, reheated only through graviton exchange, the species limit on gravity's cut-off plus the current tensor limit on reheating temperature forces its extra radiation below 0.01 neutrino species, under the planned reach of microwave background experiments."
+why = "A no-go: hidden sectors that touch us only through gravity, common in string theory, could not be found or excluded this way."
+first = "Use that production depends on the hidden sector only through its stress-tensor central charge. Compute the exact rate from Standard Model partons and maximise over charge and temperature."
+kill = "An allowed central charge and temperature giving 0.01 or more, with order-one factors in the species limit varied by ten."
+closest = "Redi, Tesi and Tillim, Gravitational production of a conformal dark sector (2020). Combining it with the species limit is unsearched."
+descendant = false
+helps = ["T01", "T02", "T13", "T17"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Simple rate with central charge times species limit; plausible near 1e-3, but order-one factors of ten nearly close the gap."]
+
+[[idea]]
+id = "T14-37"
+title = "Is the hologram of a non-geometric beginning still alive?"
+claim = "The holographic model in which a three-dimensional quantum field theory replaces inflation, with its one-parameter two-loop spectrum, fits combined Planck, ACT DR6 and DESI data worse than the standard power law by more than 10 in chi-squared, using only multipoles where its perturbation theory is trusted."
+why = "This is one of few quantum-gravity models of the beginning with a definite curve. New small-scale data can test it."
+first = "Reproduce the published Planck comparison with the public spectrum formula in a Boltzmann code, then add public compressed ACT and DESI likelihoods with the same cuts."
+kill = "A chi-squared penalty of 10 or less, or a result that changes sign when the trusted multipole range is moved within the published limits."
+closest = "Afshordi, Coriano, Delle Rose, Gould and Skenderis, From Planck data to Planck era (2017). An ACT DR6 update is unsearched."
+descendant = false
+helps = ["T03", "T13", "T18"]
+scores = [3, 3, 4, 3, 3, 3, 3, 1]
+scorer_notes = ["Search found only 2017 Planck fits (1607.04878, 1703.05385), no ACT DR6 update. Trusted-multipole choice can shift the verdict."]
+
+[[idea]]
+id = "T14-38"
+title = "Do known string corrections soften the big bang?"
+claim = "For uniform, flat, fluxless type II string cosmologies with constant extra dimensions or all directions equal, adding the exactly known first tree-level correction gives no regular solution joining contraction to expansion while curvature stays below the string scale, for either sign of dilaton velocity."
+why = "String theory is often said to smooth the big bang. This checks what its known terms actually do, without choosing unknown ones."
+first = "Take the published duality-invariant cosmological action with its known zeta(3) coefficient, reduce to one function of expansion rate, and map all phase-space orbits."
+kill = "An orbit that stays regular with curvature times string length squared below 0.5 and where the next correction, estimated by its size, is smaller."
+closest = "Hohm and Zwiebach on duality-invariant cosmology to all orders in alpha-prime (2019); Codina, Hohm and Marques on the coefficients. This orbit audit is unsearched."
+descendant = false
+helps = ["T02", "T04", "T06"]
+scores = [2, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Known zeta(3) coefficients and one-function phase space make this quick, but next-order truncation blurs the verdict; Codina-Hohm-Marques is close."]
+
+[[idea]]
+id = "T14-39"
+title = "Do two popular health checks on the beginning of time agree?"
+claim = "For the family of Robin starting conditions in uniform closed cosmology with positive vacuum energy, every condition whose dominant saddle has damped gravitational ripples also passes the Kontsevich-Segal-Witten test, and none passes that test while having growing ripples."
+why = "Two independent quantum rules for the beginning would then be one rule, which would make either more believable."
+first = "Compute dominant saddles by steepest descent across the complex Robin parameter plane, then evaluate tensor stability and the angle-sum test on each for the first 20 harmonics."
+kill = "One parameter region of non-zero area where exactly one of the two tests is passed, confirmed at doubled precision."
+closest = "Di Tucci and Lehners on no-boundary proposal with Robin conditions (2019); Witten on complex spacetime metrics (2021); KSW note on wine-glass geometries (2603.23457). Unsearched as a map."
+descendant = false
+helps = ["T03", "T12", "T17"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Good two-dimensional map with clear kill, but relevant saddle and extremal path choices are delicate; exact agreement looks unlikely."]
+
+[[idea]]
+id = "T14-40"
+title = "Counting ripples to count instabilities inside a cosmic horizon"
+claim = "For a scalar with a double-well potential in one observer's static patch of de Sitter space, a regular static profile crossing zero k times has exactly k spherically symmetric modes that grow faster than the expansion rate, plus at least one slower one."
+why = "A building block that moves this repo's node-counting argument (R16) from black branes to cosmic horizons, where it limits long-lived lumps."
+first = "Rewrite the perturbation equation with the horizon regularity condition, find the member at growth rate H that is solved by a derivative of the background, and apply oscillation theory."
+kill = "One converged profile with k crossings and a different number of modes above the expansion rate, for k from 0 to 4."
+closest = "Our R16 (G06) for black branes; oscillating Coleman-De Luccia bounces have a known node and negative-mode pattern. The static-patch growth-rate count is unsearched."
+descendant = true
+helps = ["T06", "T12", "T19"]
+scores = [1, 4, 5, 4, 3, 1, 2, 2]
+scorer_notes = ["Clean oscillation-theory lemma with a decisive numerical test, but narrow and close to known bounce negative-mode counting."]
+
+[[idea]]
+id = "T14-41"
+title = "Where the shortcut from scattering theory to cosmology fails"
+claim = "The in-out shortcut, which computes cosmological correlators from a single time-ordered integral over an expanding and a contracting patch, gives a wrong finite answer, not just a divergent one, for a massless field with a non-derivative cubic interaction at tree level."
+why = "A building block. The shortcut is spreading fast, and its safe range should be stated before gravity calculations rely on it."
+first = "Compute the three-point function both ways with a small mass regulator and an analytic late-time cut-off, then compare finite parts as the regulator is removed."
+kill = "The finite parts agree after a local late-time field redefinition with real coefficients, meaning no physical mismatch exists."
+closest = "Donath and Pajer, The In-Out Formalism for In-In Correlators (2402.05999). Read its stated infrared conditions first. An explicit finite mismatch is unsearched."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [2, 4, 3, 3, 2, 3, 3, 3]
+scorer_notes = ["Donath-Pajer already restrict the in-out formula to infrared-finite cases; field-redefinition freedom blurs finite mismatch."]
+
+[[idea]]
+id = "T14-42"
+title = "Does the qubit model of de Sitter space count states correctly?"
+claim = "In the doubled, energy-matched version of double-scaled SYK proposed for three-dimensional de Sitter space, the logarithmic correction to the maximum entropy has coefficient -3, the value given by the one-loop gravity path integral on the three-sphere."
+why = "A quantum system that gets this universal number right would be the first serious microscopic count for our sign of vacuum energy. A mismatch would end it."
+first = "First lemma: evaluate the doubled density of states near maximum entropy by saddle point, including the energy-matching constraint, and read off the log coefficient symbolically."
+kill = "A log coefficient other than -3 for every normalisation of the constraint used in the published papers."
+closest = "Narovlansky and Verlinde (2310.16994); Anninos, Denef, Law and Sun on sphere partition functions (2020). A log-coefficient comparison must be searched before starting."
+descendant = false
+helps = ["T03", "T12", "T18"]
+scores = [3, 3, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Quick saddle-point check, but normalisation and constraint choices leave wriggle room; 2411.15957 already has related log corrections."]
+
+[[idea]]
+id = "T14-43"
+title = "Heat always leaves a mark: a floor on irregularity in dissipative inflation"
+claim = "In single-clock inflation coupled to a bath with friction rate above ten times the expansion rate, the nonlinear symmetry of time translations and the positivity of noise force the equilateral three-point amplitude to exceed 1 in magnitude, whatever the bath's microscopic physics."
+why = "A definite discovery target for whether other matter was active during inflation, not only a quantum vacuum."
+first = "Write the open effective action to cubic order, fix coefficients tied to friction by symmetry, then minimise the three-point size over the remaining noise coefficients under positivity."
+kill = "A set of allowed coefficients at friction above ten expansion rates with amplitude below 1, which a direct mode integration confirms."
+closest = "The Open Effective Field Theory of Inflation (2404.15416); Creminelli and others on dissipative inflation (2023). A strict lower bound is unsearched."
+descendant = false
+helps = ["T09", "T10", "T11"]
+scores = [2, 3, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Dissipative inflation papers already link friction to equilateral size; free noise cubic coefficients probably permit cancellations below any strict floor."]
+
+[[idea]]
+id = "T14-44"
+title = "Does the rule against light charged particles survive a lumpy universe?"
+claim = "When a maximal charged black hole in de Sitter space discharges into nearly massless particles, 1% unevenness along the horizon direction lets some regions return to empty de Sitter space. So discharge need not end in the total crunch on which the Festina Lente bound rests."
+why = "That bound is used to say electroweak symmetry breaking and inflation are forced by quantum gravity. It rests on this one collapse argument."
+first = "First lemma: reduce on the two-sphere, model the current as fast charge loss into null dust, and check whether linear perturbations of the uniform crunch grow or decay."
+kill = "Every tested unevenness up to 10% leaves all observers in the crunch, in a converged one-plus-one dimensional evolution."
+closest = "Montero, Van Riet and Venken, Festina Lente (2019), and the later paper with Vafa on phenomenology. Uneven discharge is unsearched."
+descendant = false
+helps = ["T02", "T06", "T08", "T12"]
+scores = [4, 2, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Uncharged Nariai lumps are known to grow into dS regions, so plausible; charged discharge evolution in 1+1 is a demanding first calculation."]
+
+[[idea]]
+id = "T14-45"
+title = "Known quantum fields can't cause a bounce at low curvature"
+claim = "In an infinite, spatially flat universe obeying the semiclassical Einstein equation, negative energy from N free fields that obeys the known time-averaged quantum energy limits can't turn contraction into expansion unless the curvature radius drops below a fixed number times sqrt(N) Planck lengths."
+why = "Would mean a bounce needs true quantum gravity, exactly where the species limit says ordinary gravity ends."
+first = "First lemma: for conformally coupled fields, insert the best-known sampled energy inequality into the Friedmann equation, with a sampling time set by the bounce itself, and solve the resulting differential inequality."
+kill = "An allowed energy history that bounces with minimum curvature radius ten times larger than the limit, or curvature corrections to the energy inequality that exceed its flat value."
+closest = "Fewster and collaborators on quantum energy inequalities and singularity theorems; smeared null energy work by Freivogel and others. A species-scaled bounce bound is unsearched."
+descendant = false
+helps = ["T01", "T04", "T06", "T12"]
+scores = [3, 3, 3, 3, 3, 4, 3, 2]
+scorer_notes = ["In a flat universe energy density is never negative, so the lemma tests the wrong inequality. The anomaly-driven case is near-immediate."]

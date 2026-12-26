@@ -1,0 +1,607 @@
+# T02 String theory: uniqueness, vacua and swampland tests. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T02-01"
+title = "The closed superstring's four-graviton amplitude is ghost-free far above ten dimensions"
+claim = "Every massive residue of the type II Virasoro-Shapiro amplitude, with the maximal-supersymmetry factor removed, has only non-negative Gegenbauer coefficients exactly when D is 23 or less. Four-graviton tree unitarity alone therefore does not pick out ten dimensions."
+why = "Shows which popular 'string theory is forced' argument is weaker than it looks, and what extra input really fixes the number of dimensions."
+first = "The residue at level n is the square of prod_{k<n}(t+k). Our exact-fraction run finds it positive to level 14 for D=23, failing at level 4 for D=24. Next: a bound for all n using large-n asymptotics plus a finite exact check."
+kill = "A single negative exact coefficient at some level n for any D from 11 to 23."
+closest = "arXiv 2201.11575 (opened) notes that closed-string critical dimensions from four points are higher than open ones, but we saw no number; 2502.20372 proves D of 10 or less. The value 23 is our own check."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Reproduced: D=23 passes low levels, 24 fails at level 4. 2211.01611 notes similar slack (57). Stripping supersymmetry factor above ten weakens the moral."]
+
+[[idea]]
+id = "T02-02"
+status = "active"
+title = "No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?"
+claim = "The four-graviton Virasoro-Shapiro amplitude with 11D maximal supersymmetry has positive residues, but no five- and six-point tree amplitudes with 11D little-group states can factorise onto it. So M-theory's lack of a weak coupling follows from tree consistency alone."
+why = "Would turn 'M-theory has no coupling constant' from folklore into a theorem, and show that multi-particle consistency fixes the dimension of spacetime."
+first = "Lemma: decompose the level-1 residue into SO(10) little-group multiplets built from 128+128 squared, then test whether three-point couplings of level-1 states to two 11D supergravitons can match it."
+kill = "Lemma fails if a consistent set of level-1 and level-2 multiplets and couplings solves every five-point double residue in 11D."
+closest = "Level-by-level target-space bootstrap by Boels and Hansen; six-point supersymmetry work in arXiv 2607.14230 is four-dimensional. The 11D question is unsearched."
+descendant = false
+helps = ["T01", "T17"]
+scores = [4, 2, 4, 4, 3, 4, 3, 2]
+scorer_notes = ["Sharp lemma on 11D multiplets, high payoff, but five-point factorisation with towers of massive multiplets is heavy and may leave freedom.", "I confirm eleven-dimensional residues stay positive through level 14, so four points cannot kill it. Five-point supermultiplet factorisation in 11D is hard. Closest 2201.11575 and 2502.20372.", "No paper found on 11D factorisation (2212.00151 nearest). Level one fits a 2^16 long multiplet, so the first lemma may pass and the work moves to hard level-two, five-point systems."]
+
+[[idea]]
+id = "T02-03"
+title = "A worldsheet-free proof that bosonic string residues are positive right up to 26 dimensions"
+claim = "For every level n, the residue of the four-tachyon Veneziano amplitude has non-negative Gegenbauer coefficients for all D up to 26, and this can be shown directly from the gamma functions with no appeal to the no-ghost theorem. The first failure above 26 is always at level 2, spin 0."
+why = "Building block: a reusable positivity method for the 'is string theory forced?' programme. On its own it only confirms something the worldsheet already implies."
+first = "Adapt the published ten-dimensional superstring proof: double-contour formula, analytic bound above some spin j0, exact check below it. Our fractions find no failure to level 16 at D=26, and level 2, 3 and 4 failures at D=27."
+kill = "The leading asymptotic coefficient at fixed low spin turns negative for some D between 11 and 26, so the direct method can't close the gap."
+closest = "arXiv 2502.20372 (opened) proves D=10 for the superstring and says the bosonic direct proof stops at D=10, from 2201.11575. It calls the bosonic extension expected but doesn't do it."
+descendant = false
+helps = ["T09", "T18"]
+scores = [1, 5, 3, 5, 1, 2, 1, 2]
+scorer_notes = ["Already done: Exact All-Level Positivity of the Bosonic Veneziano Amplitude, arXiv 2608.25183, proves it directly for 3 < D <= 26."]
+settled = true
+
+[[idea]]
+id = "T02-04"
+title = "Is the scalar parity rule behind the new string uniqueness proofs optional?"
+claim = "Maximally supersymmetric planar gauge theory has local higher-derivative corrections that satisfy all four-, five- and six-point supersymmetry and factorisation rules but break the assumed scalar parity, and they shift the 'exponential' relation among four-point coefficients."
+why = "The 2026 uniqueness proofs lean on this parity. If it can be dropped, string theory is more strongly forced; if not, there is a real loophole to exhibit."
+first = "Build the most general six-scalar ansatz at the first two derivative orders where the relation bites, impose supersymmetric Ward identities as exact linear algebra, and compare solutions with and without the parity condition."
+kill = "The parity-odd solution space is empty, or every parity-breaking solution leaves the four-point relation untouched, through the first two non-trivial orders."
+closest = "arXiv 2607.14230, 2609.29919, 2610.02124 and 2609.25025 all assume the parity condition. We read abstracts only; dropping it is not yet searched."
+descendant = false
+helps = ["T01", "T09", "T17"]
+scores = [3, 3, 4, 4, 3, 2, 3, 3]
+scorer_notes = ["2607.14230 says parity can only be imposed on some scalar amplitudes; exact linear algebra, but six-point ansatz is large."]
+
+[[idea]]
+id = "T02-05"
+status = "active"
+title = "Does half the supersymmetry still force the open string?"
+claim = "With eight supercharges instead of sixteen, six-point consistency of planar gluon amplitudes no longer fixes the four-point coefficients: at least one free parameter survives at the first order where the sixteen-supercharge theory has none."
+why = "Tells us whether 'string theory is inevitable' is a statement about nature-like theories or only about the most symmetric ones."
+first = "Repeat the six-point Ward-identity linear algebra with N=2 superspace in four dimensions. First recover the published N=4 relation, then remove half the supercharges and count remaining free coefficients."
+kill = "The N=2 system gives the same relation with zero extra freedom at that order."
+closest = "arXiv 2609.29919 and 2610.02124 treat maximal supersymmetry only. The half-supersymmetric version appears open from abstracts, not fully searched."
+descendant = false
+helps = ["T01", "T07", "T09"]
+scores = [3, 3, 4, 4, 4, 3, 4, 3]
+scorer_notes = ["Elvang et al 2601.11705 is maximal supersymmetry only; reduced case not found. Clear linear algebra, but N=2 superspace six-point setup is laborious."]
+
+[[idea]]
+id = "T02-06"
+title = "Gravity's own pair production rules out the infinite-spin rival to string theory"
+claim = "The rival gravity amplitude that exchanges every spin at one mass M is inconsistent: gravitons must be able to pair-produce each tower state, and the summed leading-order rate above twice M diverges at any non-zero Newton constant."
+why = "This rival is the only known survivor beside Virasoro-Shapiro in the maximal-supergravity bootstrap. Killing it removes the finite-spin assumption from the uniqueness claim."
+first = "Lemma: use universal minimal coupling to get a spin-J lower bound on the two-graviton to pair partial waves near threshold, then sum over J with the couplings read off the tower's own residue."
+kill = "An explicit gravitational form factor family, allowed by causality, that suppresses the spin-J rate fast enough for the sum to converge."
+closest = "arXiv 2607.14230 and 2610.02124 identify the tower and exclude it only by assuming finitely many spins. A production-rate argument is unsearched."
+descendant = false
+helps = ["T01", "T12", "T17"]
+scores = [4, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Opened 2607.14230: tower excluded only by finite-spin assumption. Production-rate bound can be evaded by form factors, so lemma is shaky."]
+
+[[idea]]
+id = "T02-07"
+title = "Anti-de Sitter space has no room for the infinite-spin rival"
+claim = "No large-N conformal field theory has a flat-space limit equal to the single-mass, all-spins gravity amplitude: a tower with equal dimensions at every spin has falling twist, which breaks the unitarity bound and the convexity of leading twist once spin reaches M times the AdS radius."
+why = "Would use holography as a referee: an amplitude that passes flat-space tests can still be ruled out as a quantum theory of gravity."
+first = "Take the tower couplings, put them in AdS5, and compute how the leading twist at each even spin compares with the double-graviton value. Apply Nachtmann-type convexity with the known large-N caveats stated."
+kill = "A bent trajectory, flat up to spin of order M times radius, that satisfies twist convexity and still flows to the same flat amplitude at fixed spin."
+closest = "arXiv 2610.02124 for the tower; Komargodski and Zhiboedov, and Costa, Hansen and Penedones for twist convexity. The combination is unsearched."
+descendant = false
+helps = ["T01", "T03", "T09"]
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Twist convexity against a spin-degenerate tower is quick, but a slightly bent trajectory is a natural rescue the entry itself concedes."]
+
+[[idea]]
+id = "T02-08"
+title = "How weak can gravity be next to a gauge force at tree level?"
+claim = "In ten dimensions with sixteen supercharges, a coupled gluon and graviton bootstrap gives a two-sided bound on (gauge coupling squared) times (string-scale squared) over Newton's constant, and the heterotic value lies on its boundary within numerical error."
+why = "Directly links the strength of gravity to that of the other forces, using consistency rather than a chosen vacuum."
+first = "Set up dispersion relations for the 2x2 system gluon-gluon, graviton-graviton and mixed scattering with SO(32) group projectors. Solve a small semidefinite programme, first reproducing the published graviton-only bound."
+kill = "The feasible region stays unbounded in the coupling ratio as spin and constraint order rise, or it excludes the heterotic point."
+closest = "arXiv 2606.09980 (June 2026) says such a coupled bootstrap 'may be necessary' and does not do it. Later follow-ups need a search."
+descendant = false
+helps = ["T01", "T07", "T17"]
+scores = [4, 2, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["2606.09980 opens the door but does not do the coupled system; best payoff here, yet mixed spinor-group semidefinite programmes are heavy for this machine.", "Real gauge-gravity link and openly requested by 2606.09980, which reports a normalisation obstruction. Mixed SO(32) spinning semidefinite programme is heavy for 4 cores; numerical 'on the boundary' can drift with truncation.", "Closest 2606.09980 names exactly this coupled bootstrap as the missing step and doesn't do it. Real gauge-gravity payoff, but the SO(32) mixed non-planar semidefinite problem is heavy, and boundary status is numerical."]
+
+[[idea]]
+id = "T02-09"
+title = "Do four gluons know the central charge? A complete table of allowed gauge groups"
+claim = "For every simple group G and level k up to 10, ten-dimensional four-gluon exchange with a level-k current algebra has positive residues at all levels tested if and only if the Sugawara central charge of (G,k) is at most 16."
+why = "Tests whether the famous rank limit on gauge groups follows from scattering alone, a bottom-up route from gravity to the size of the gauge group."
+first = "Take the current-algebra correlator times the heterotic Koba-Nielsen factor, expand exact residues in Gegenbauers times group projectors (SU(N), SO(N), Sp(N) and exceptional groups) to level 6."
+kill = "One (G,k) with central charge above 16 that passes all tested levels, or one at or below 16 that fails."
+closest = "Bachu and Hillman on stringy completions found rank-type bounds for SU(N) and SO(N). Higher levels, exceptional groups and the central-charge criterion need a search."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [3, 4, 5, 4, 3, 3, 4, 3]
+scorer_notes = ["Bachu-Hillman 2212.03871 opened: level-one SU(N), SO(N) rank bound just above 16. Higher levels and near-16 central charges give an exact, killable test.", "2212.03871 finds rank bounds for SU(N) and SO(N); 2610.12318 finds N below 48 for a simple ansatz. Higher level and exceptional groups are new. Finite-level tests may miss c just above 16.", "Bachu-Hillman 2212.03871 (opened) already get rank <=16+8/19 at level one. SU(10) level 2 and SO(33), c=16.5, are sharp tests. Higher-level criterion not found; 2606.09980 is adjacent."]
+
+[[idea]]
+id = "T02-10"
+title = "Deformed closed strings break the equivalence principle"
+claim = "Every member of the known three-parameter (Coon and hypergeometric type) deformation of the closed-string four-point amplitude, except Virasoro-Shapiro, gives at least one massive exchanged state a gravitational coupling different from its mass, once two of the external legs are factorised to that state."
+why = "Uses gravity's most basic rule to select string theory, instead of assuming soft high-energy behaviour."
+first = "Extract the level-1 state coupling from the massless residue, build the lowest-order amplitude with two level-1 legs from five- or six-point ansatz data, and read off the massless graviton pole."
+kill = "A deformed member whose level-1 and level-2 states all couple to the graviton with universal strength in exact arithmetic."
+closest = "Cheung, Hillman and Remmen, arXiv 2408.03362 and 2406.02665, define the families at four points. A universality test of massive legs is unsearched."
+descendant = false
+helps = ["T01", "T17"]
+scores = [3, 2, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Selecting strings by universal coupling is attractive, but five- and six-point data for the deformed families aren't available uniquely.", "The deformed families exist only at four points (2408.03362, 2302.12263), so massive-leg amplitudes must be invented; ansatz freedom weakens both the claim and the kill.", "Needs five- or six-point closed-string data that don't exist; even open Coon factorisation breaks for q<1 (Baker-Coon-Romans, 2311.04130). A failure could be blamed on the chosen higher-point ansatz."]
+
+[[idea]]
+id = "T02-11"
+title = "Can a dual-resonant theory have only one particle per mass and spin?"
+claim = "No crossing-symmetric tree theory with infinitely many levels and finite spin per level can factorise at five and six points if each level contains at most one particle of each spin. String-like degeneracy is forced, not chosen."
+why = "Degeneracy is where black hole entropy counting comes from. Showing that scattering forces it links amplitudes to horizon entropy."
+first = "Write the level-(1,2) and (2,2) double residues in the five-point partial-wave basis, impose rank one in every spin channel, and solve the resulting polynomial system with a Groebner basis."
+kill = "An explicit non-degenerate five- and six-point solution through the first three levels."
+closest = "arXiv 2601.15088 supplies the five-point partial-wave basis. Older dual-model work by Fubini and Veneziano counted states for the string itself. The no-go is unsearched."
+descendant = false
+helps = ["T09", "T12", "T17"]
+scores = [2, 2, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Strong target if true, but low levels alone probably leave non-degenerate solutions, and all-level exclusion needs far more than one Groebner run.", "2603.04485 shows minimal degeneracy through level two is consistent and selects the bosonic intercept, so the entry's first step cannot rule anything out. Needs level three or higher at six points.", "Closest 2312.07652 and 2603.04485 study higher-point factorisation and leave degeneracy open. Groebner system with unknown couplings and all levels is hard; low-level failure is decisive only if it occurs."]
+
+[[idea]]
+id = "T02-12"
+title = "The Coon amplitude dies at five points for q below one"
+claim = "For every q strictly between 0 and 1, no real, crossing-symmetric five-point tree amplitude with polynomial double residues can factorise onto the four-point Coon amplitude at its first two mass levels with positive norms."
+why = "The Coon amplitude is the best-known rival to string scattering. An algebraic exclusion would be a lasting entry in the map of alternatives."
+first = "Use the general double-residue ansatz at levels (0,0), (0,1), (1,1) and (1,2), impose cyclic symmetry and splitting, then test positive semidefiniteness of each coupling matrix as an exact function of q."
+kill = "A single q in (0,1) with positive coupling matrices at all these levels."
+closest = "arXiv 2311.04130 notes that the N-point formula works only for q above 1; 2303.02149 studies the four-point branch cut. Five-point exclusion below 1 not found in our search."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [3, 3, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Geiser 2311.04130 reports five-point factorisation trouble below q=1 for one formula. General-ansatz exclusion is new, but may have solutions at low levels."]
+
+[[idea]]
+id = "T02-13"
+title = "Ultrasoft amplitudes with extra zeros: is the 'strings from almost nothing' minimality assumption needed?"
+claim = "There is no ultrasoft, crossing-symmetric four-point amplitude whose residues have the mandatory zeros plus one additional zero per level and all partial waves non-negative in D=4. The minimality assumption in the 2025 uniqueness proof can therefore be replaced by unitarity."
+why = "Would remove the least physical assumption from the shortest argument that string theory is forced."
+first = "Parametrise the extra zero as a function of level, use the ultrasoft bootstrap recursion to fix it, and test exact Gegenbauer coefficients through level 20."
+kill = "One extra-zero family with crossing, ultrasoftness and non-negative residues through level 20 plus correct large-level asymptotics."
+closest = "arXiv 2508.09246 assumes 'these mandated zeros and nothing more'. 2607.27300 treats infinite-spin cases. This non-minimal class is unsearched."
+descendant = false
+helps = ["T01", "T09"]
+scores = [3, 2, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Sharp counterexample hunt on a named assumption of 2508.09246; level-20 scan cannot prove absence for arbitrary zero functions."]
+
+[[idea]]
+id = "T02-14"
+title = "Is one of the assumptions in the N-point string bootstrap redundant?"
+claim = "In the November 2026 derivation of N-point open-string amplitudes, the monotonicity condition is implied by the zeros and by exponential softness once five-point factorisation is used, so two assumptions suffice."
+why = "A cleaner axiom list shows which physical principle really carries the weight. A building block for the uniqueness programme."
+first = "Construct the most general five-point function with the stated zeros and softness but without monotonicity. Expand around the Koba-Nielsen integral and count allowed deformations order by order."
+kill = "An explicit five-point deformation that has the zeros and softness and factorises, but violates monotonicity."
+closest = "arXiv 2612.00152 (30 November 2026). We read only the abstract. Too recent for follow-ups we know of."
+descendant = false
+helps = ["T09", "T17"]
+scores = [2, 3, 4, 4, 3, 2, 3, 3]
+scorer_notes = ["Sharp counterexample search on a month-old paper; five-point ansatz truncation leaves doubt, and authors may already comment."]
+
+[[idea]]
+id = "T02-15"
+title = "Two open strings make one gravity: does positivity pin down the double-copy kernel?"
+claim = "Among generalised gluon-to-graviton multiplication rules (KLT kernels) with the minimal rank, only the string kernel gives a graviton amplitude with non-negative residues when both gluon inputs are unitary, ultrasoft planar amplitudes."
+why = "The double copy is the sharpest known link between gravity and gauge forces. This asks whether that link is unique."
+first = "Take the published four-point generalised kernel with free coefficients, feed in Veneziano on both sides, and scan coefficients for positive closed-channel residues with an exact linear programme."
+kill = "A non-string kernel, not removable by redefining the inputs, whose product passes positivity through level 10."
+closest = "Chi, Elvang, Herderschee, Jones and Paranjape on the KLT bootstrap. Combining it with massive-level positivity needs a search."
+descendant = false
+helps = ["T01", "T09", "T17"]
+scores = [3, 3, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["KLT bootstrap papers 2106.12600 and 2302.04895 supply the kernel; search found no massive-residue positivity test. Field redefinition ambiguity is the main risk.", "Good uniqueness question. Six-point minimal rank (2302.04895) still leaves a generalised kernel, so positivity is a sensible next filter, but field-redefinition escape and an infinite coefficient space blur the kill.", "Closest 2106.12600 and 2302.04895 bootstrap the kernel; positivity with massive inputs not found. Kernel and input redefinitions blur 'only the string', and a finite-level scan can't prove uniqueness."]
+
+[[idea]]
+id = "T02-16"
+title = "A growth law for the masses of higher-spin partners of the graviton"
+claim = "In any weakly coupled completion of maximal supergravity with softened spin-two exchange, the lightest masses at each even spin obey m_{J+2}^2/m_J^2 <= m_J^2/m_{J-2}^2, even with the graviton pole kept in the dispersion relation."
+why = "A concrete prediction for the spectrum of any weakly coupled quantum gravity, with string theory as one example."
+first = "Adapt the moment argument for planar amplitudes to fully crossing-symmetric graviton scattering, treating the massless pole with smeared sum rules in D from 5 to 10."
+kill = "An explicit unitary amplitude, or a feasible extremal functional solution, whose third spin level sits above the claimed ratio."
+closest = "Berman and collaborators proved sequential mass and spin constraints for planar crossing-symmetric amplitudes. The graviton-pole version needs a search."
+descendant = false
+helps = ["T01", "T15"]
+scores = [3, 4, 4, 3, 1, 3, 3, 2]
+scorer_notes = ["Proved with massless graviton pole and extended to super-gravitons: Berman and Geiser 2412.17902, section 4.2, sequential mass constraints."]
+settled = true
+
+[[idea]]
+id = "T02-17"
+title = "Is a massless scalar forced by the first stringy correction to gravity?"
+claim = "In ten dimensions, any weakly coupled tree-level completion of gravity with a non-zero Gauss-Bonnet three-graviton coupling must contain a massless scalar with a coupling to that term bounded below by a fixed multiple of it. The dilaton is unavoidable."
+why = "If true, 'gravity with stringy corrections' implies a light scalar, with fifth-force consequences. It links quantum gravity to particle content."
+first = "Lemma: write sum rules for mixed-helicity four-graviton scattering in which the squared Gauss-Bonnet coupling and scalar exchange enter with opposite sign. Check them on the heterotic amplitude, then set the scalar to zero."
+kill = "A dual-feasible positive spectrum with non-zero Gauss-Bonnet coupling and no massless scalar at the first few constraint orders."
+closest = "Camanho, Edelstein, Maldacena and Zhiboedov bound the coupling itself; Caron-Huot and collaborators give graviton partial waves. A scalar lower bound is unsearched."
+descendant = false
+helps = ["T01", "T13", "T16"]
+scores = [4, 2, 3, 3, 3, 4, 3, 3]
+scorer_notes = ["Not found in search; 2311.13631 finds no qualitative role for the scalar in 4D graviton bounds. High payoff, ten-dimensional spinning sum rules are hard.", "Real link from gravity corrections to particle content, but spinning ten-dimensional sum rules are heavy and truncation blurs a no. Closest: Camanho et al. 1407.5597; Gauss-Bonnet amplitudes 2004.10716.", "Graviton sum rules exist (2201.06602, 2506.09884, 2410.09794) but none forces a scalar. Finite constraint orders show feasibility only, and D=10 graviton functionals are heavy for this machine."]
+
+[[idea]]
+id = "T02-18"
+title = "Extra dimensions from loops: reading the hidden dimension off a four-dimensional gluon amplitude"
+claim = "Gluing the 4D maximally supersymmetric Veneziano amplitude's full spectrum into a non-planar loop gives a closed-channel cut whose power of log fixes exactly six extra continuous directions. No four-dimensional spectrum with the same tree amplitude avoids them."
+why = "Would show that extra dimensions are an output of quantum consistency rather than an assumption of string theory."
+first = "Lemma: compute the non-planar annulus with momenta restricted to four dimensions and oscillators unchanged. Extract the small-cylinder power of log and check that it equals (10-4)/2."
+kill = "A different state count with the same tree amplitude, consistent at five points, that turns the cut into simple poles without extra continuous momenta."
+closest = "Lovelace's 1971 critical-dimension argument and standard D-brane physics. Recasting it as a bottom-up theorem from tree data is unsearched."
+descendant = false
+helps = ["T03", "T17"]
+scores = [2, 3, 3, 3, 2, 3, 2, 2]
+scorer_notes = ["Mostly restates Lovelace critical dimension; uniqueness over all spectra sharing the tree amplitude is the hard and unfinished part."]
+
+[[idea]]
+id = "T02-19"
+title = "Hidden supersymmetry: must tachyon-free graviton scattering obey supersymmetric relations?"
+claim = "Any ultrasoft tree-level four-graviton amplitude with no tachyon and finitely many spins per level satisfies the half-maximal supersymmetry Ward identities, even when the full theory has no supersymmetry."
+why = "The known non-supersymmetric heterotic string behaves this way. If forced, supersymmetry is a tree-level shadow of stability, not an extra postulate."
+first = "Lemma: write an ansatz with all parity-even four-graviton tensor structures times gamma functions, impose poles at non-negative mass squared, and solve level-1 positivity for the Ward-identity-violating terms."
+kill = "A tachyon-free, crossing-symmetric member with a violating structure and positive residues through level 5."
+closest = "Kutasov and Seiberg on asymptotic supersymmetry is the loop-level cousin. A tree-level amplitude statement is unsearched."
+descendant = false
+helps = ["T01", "T08", "T17"]
+scores = [4, 2, 4, 3, 3, 4, 4, 3]
+scorer_notes = ["Strong claim, no direct paper found; Albert-Knop-Rastelli assume supersymmetry. Level-5 ansatz search cannot prove it, could refute it.", "Sharp and falsifiable by one counterexample, but the tensor-structure ansatz is large and level-five positivity is not proof. Closest 2408.03362 and Kutasov-Seiberg; no statement found.", "Sharp and breakable: heterotic non-supersymmetric strings obey it, but small ultrasoft violating towers may pass positivity. Finite-level search could mislead. Closest Kutasov-Seiberg and 1707.08135; tree claim not found."]
+
+[[idea]]
+id = "T02-20"
+title = "Where eight-dimensional maximal supergravity is most strongly quantum"
+claim = "The one global minimum of the exact R^4 coefficient over the 8D maximal supergravity moduli space sits at the hexagonal torus times the face-centred-cubic point of the SL(3) factor."
+why = "R^4 sets the scale where gravity's low-energy theory fails. Its minimum is the target every 8D graviton bootstrap must hit."
+first = "The coefficient is a regularised SL(3) Eisenstein series at s=3/2 plus an SL(2) series at s=1. Relate the first to the height of a flat 3-torus, where the minimiser is a proved theorem, and the second to the Dedekind eta function."
+kill = "A numerically lower value at any other point of either factor, using a tested Epstein zeta evaluation."
+closest = "Green, Vanhove and others for the coefficient; Sarnak and Strombergsson for minimal heights of flat tori; the 9D and 11D bootstrap papers. The 8D statement needs a search."
+descendant = false
+helps = ["T01", "T18", "T20"]
+scores = [2, 5, 4, 5, 1, 2, 1, 2]
+scorer_notes = ["Follows from Sarnak-Strombergsson minimal heights plus Kronecker limit; 2310.07213 has the same coefficient, minimum not seen stated.", "Published: 2310.07213 section on eight dimensions gives the species-scale desert point at U=rho and the A3 (fcc) lattice, with the same Eisenstein sum and a Hessian check.", "Published: 2310.07213 section 3 puts the 8D desert point (minimum of the same R^4 coefficient) at U = rho times the A3 (fcc) lattice, citing the proved torus-height minimum."]
+settled = true
+
+[[idea]]
+id = "T02-21"
+title = "The exact shape of what type IIB strings allow in two curvature corrections"
+claim = "Over all couplings, the pair (R^4, D^4R^4) coefficients of ten-dimensional type IIB theory fills a region with a single boundary curve: at fixed R^4 value, D^4R^4 is extremal only on the lines Re(tau)=0 or 1/2 or on the unit circle."
+why = "Building block: gives the graviton bootstrap an exact string target region, so claims that string theory sits on the edge can be tested rather than eyeballed."
+first = "Evaluate Eisenstein series E_{3/2} and E_{5/2} with interval bounds on their Bessel tails, find where their gradients are parallel in the fundamental domain, and trace the image."
+kill = "An interior point where the gradients are parallel that produces a boundary point of the region."
+closest = "Green, Gutperle and Vanhove, and Green and Sethi, for the coefficients; Guerrieri, Penedones and Vieira for the bootstrap. The joint region is unsearched."
+descendant = false
+helps = ["T01", "T09", "T18"]
+scores = [2, 5, 4, 5, 3, 2, 3, 3]
+scorer_notes = ["Mohseni 2612.11903 does R4 with D6R4 and proves D4R4 monotonicity; the R4-D4R4 Jacobian proof is a short interval calculation.", "Jacobian has one sign on my grid, so true. 2612.11903 does the R^4-D^6R^4 region by the same method and proves D^4R^4 monotonicity, leaving little new.", "My scan of the half fundamental domain found no interior point with parallel gradients, so it looks true. Useful target for 2212.00151-type bootstraps, but it's a property of two known Eisenstein series."]
+
+[[idea]]
+id = "T02-22"
+title = "When does the curved-space string expansion break down with excitation level?"
+claim = "Through the known third curvature correction in AdS5 x S5, the averaged operator dimensions at excitation level n depend on level and coupling only through n/sqrt(lambda) at leading large n, so the expansion fails at n of order sqrt(lambda), not earlier."
+why = "Sets how far the best-controlled example of quantum gravity in curved space can be trusted, near the energies where black holes should form."
+first = "Collect published leading-Regge and averaged data at orders 1 to 3, fit the large-n growth in exact rational form per order, and compare with rotating-string energies."
+kill = "The order-k correction grows faster than n^k relative to the leading term for any k up to 3."
+closest = "arXiv 2612.29535 (order 3) and 2612.28047, building on Alday, Hansen and collaborators. A large-level audit across orders needs a search."
+descendant = false
+helps = ["T03", "T12"]
+scores = [2, 3, 4, 3, 3, 3, 2, 2]
+scorer_notes = ["Semiclassical n/sqrt(lambda) scaling makes this likely true; exact rational audit of published orders is easy but narrow."]
+
+[[idea]]
+id = "T02-23"
+title = "A linear programme for the cosmological constant of non-supersymmetric strings"
+claim = "For tachyon-free ten-dimensional heterotic-type partition functions, modular invariance and positive counts give finite upper and lower bounds on the one-loop vacuum energy as a function of the massless boson minus fermion number, and the SO(16)xSO(16) value lies strictly between them."
+why = "Would show how much freedom quantum gravity leaves for vacuum energy when supersymmetry is absent, without scanning models."
+first = "Write the integrand as Virasoro-type characters with integer signs split into boson and fermion sectors, add modular constraints at tau=i derivatives, and solve a dual linear programme. Test it on SO(16)xSO(16)."
+kill = "The dual has no finite bound at any derivative order through 15 even with tachyons removed."
+closest = "Kutasov and Seiberg, and Dienes on misaligned supersymmetry, give asymptotic sum rules. A linear-programming vacuum energy bound was not found; not fully searched."
+descendant = false
+helps = ["T09", "T13", "T18"]
+scores = [2, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Signed vacuum energy need not be bounded by relaxed programme; 10D heterotic partition functions are already classified, reducing value."]
+
+[[idea]]
+id = "T02-24"
+title = "Why non-supersymmetric heterotic extrema are never minima: a trace theorem"
+claim = "At every tachyon-free critical point of the one-loop potential on the Narain moduli space of non-supersymmetric heterotic strings on tori, a positive potential forces the trace of the Hessian over all moduli to be negative."
+why = "Turns a pattern in thousands of computed vacua into a theorem: this whole class has no positive-energy vacuum."
+first = "Apply the moduli-space Laplacian to the lattice sum, trade it for a tau-Laplacian by the standard identity, integrate by parts on the fundamental domain and find the sign of the boundary and bulk terms."
+kill = "One published tachyon-free extremum with positive potential and non-negative Hessian trace."
+closest = "arXiv 2610.31750 finds every positive extremum it tests unstable numerically; 2407.09597 discusses maxima and saddles. A trace theorem was not seen in abstracts."
+descendant = false
+helps = ["T13", "T14", "T17"]
+scores = [3, 3, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Good target supported by 2610.31750 numerics, but the non-holomorphic integrand isn't a Laplacian eigenfunction, so the bulk term's sign is not obvious."]
+
+[[idea]]
+id = "T02-25"
+title = "No smooth quotient rescues the Sugimoto-type AdS3 x S7 vacuum"
+claim = "For every finite group acting freely on the seven-sphere, at least one scalar harmonic of degree 2 or 4 survives the quotient, so the known unstable modes of the orientifold AdS3 x S7 solutions can't all be removed by dividing out a smooth symmetry."
+why = "Closes an obvious escape route for stable vacua without supersymmetry, supporting the view that such vacua always decay."
+first = "By Wolf's classification, free actions come from reducible or induced representations. For reducible ones /z1/^2-/z2/^2 survives; for induced four-dimensional ones the sum of fourth powers of block norms does. Check with Molien series."
+kill = "A fixed-point-free group in SO(8) whose Molien series has no invariant harmonic of degree 2, 3 or 4."
+closest = "Basile, Mourad and Sagnotti found the unstable modes (degrees 2, 3, 4). This group-theory no-go is unsearched."
+descendant = false
+helps = ["T06", "T17", "T18"]
+scores = [2, 5, 5, 5, 3, 2, 4, 2]
+scorer_notes = ["Basile, Mourad and Sagnotti 1811.11448 tried and only found projections with fixed loci; Wolf classification can settle it exactly.", "Finite group theory with Wolf's list and Molien series; /z1/^2-/z2/^2 argument is right for reducible cases. Closes one narrow escape. Closest: Basile-Mourad-Sagnotti 1811.11448; quotient no-go not found.", "Basile, Mourad and Sagnotti 1811.11448 (opened, sec. 3) ask whether smooth S7 quotients remove l=2,3,4 and leave it open. The invariants look right. Finite and exact, but one vacuum family."]
+
+[[idea]]
+id = "T02-26"
+title = "What finally kills the heterotic AdS7 vacuum on projective three-space?"
+claim = "The non-supersymmetric heterotic AdS7 x S3/Z2 solution has no linear instability in supergravity, but nucleation of five-branes lowers its flux for every flux number, with a decay exponent that grows as a fixed computable power of the flux."
+why = "A sharp test case for the conjecture that every non-supersymmetric AdS vacuum decays, with the unstable sphere mode projected out."
+first = "Recompute the fluctuation matrix, drop odd harmonics, then evaluate the brane instanton action in the running-dilaton background and extract the flux power analytically."
+kill = "An even-harmonic mode below the stability bound (kills part one), or a brane tension above its charge for all large flux (kills part two)."
+closest = "Basile, Mourad and Sagnotti on classical stability; Antonelli and Basile on brane annihilation. Whether they treat this quotient fully must be checked."
+descendant = false
+helps = ["T06", "T17"]
+scores = [2, 4, 3, 4, 1, 2, 2, 2]
+scorer_notes = ["Antonelli-Basile 1908.04352 gives NS5 nucleation exponent with flux scaling; Basile-Mourad-Sagnotti 1811.11448 already removes the unstable mode by antipodal Z2."]
+settled = true
+
+[[idea]]
+id = "T02-27"
+title = "One built-in direction explains why nearly all SO(8) supergravity vacua are unstable"
+claim = "At every known non-supersymmetric critical point of SO(8) supergravity except the SO(3)xSO(3) one, the scalar mass matrix evaluated along a single direction built from the fermion shift tensors already lies below the Breitenlohner-Freedman bound."
+why = "Would replace case-by-case instability checks with one mechanism that a proof for all gaugings could use."
+first = "Take published critical point coordinates, compute the shift tensors A1 and A2, form the natural 70-dimensional 'goldstino partner' vectors, and evaluate the Rayleigh quotient at each point."
+kill = "The quotient exceeds the bound at more than one point known to be unstable, for every covariant direction quadratic in the shifts."
+closest = "Comsa, Firsching and Fischbacher list 194 points and masses. Sgoldstino bounds exist for less supersymmetry (Covi and others). The maximal version is unsearched."
+descendant = false
+helps = ["T06", "T18", "T19"]
+scores = [2, 4, 3, 4, 2, 3, 3, 3]
+scorer_notes = ["sGoldstino projection for maximal supergravity, SO(8) discussed, is in Borghese-Linares-Roest 1112.3939; checking all 194 points is new, direction choice adjustable."]
+
+[[idea]]
+id = "T02-28"
+title = "Do the seven stable-looking massive IIA vacua have a hidden energy guarantee?"
+claim = "For at least one of the seven non-supersymmetric vacua of dyonic ISO(7) supergravity that are stable in four dimensions, no real function W on the scalar space solves the fake-superpotential equation globally, so the usual positive-energy proof of stability is unavailable."
+why = "Separates vacua that merely pass linear tests from ones that could be truly stable, the crux of the non-supersymmetric AdS conjecture."
+first = "In the G2- and SO(3)-invariant truncations, integrate the Hamilton-Jacobi equation outward from the critical point along its stable branch and detect blow-up or complex values."
+kill = "A global real W is found for all seven vacua in every tested truncation."
+closest = "arXiv 2005.07072 leaves its tunnelling test inconclusive; 2110.08276 finds a bubble for the G2 point using ten-dimensional geometry. The Hamilton-Jacobi route needs a search."
+descendant = false
+helps = ["T06", "T13"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Failure of a truncated flow is not proof that no global W exists; one numerical blow-up depends on chosen branch."]
+
+[[idea]]
+id = "T02-29"
+title = "Does the skew-whiffed squashed seven-sphere hide a marginal operator?"
+claim = "The Kaluza-Klein spectrum of the non-supersymmetric squashed seven-sphere vacuum contains no singlet operator of dimension exactly 3 and no singlet pair whose dimensions sum to 3, so the known 1/N tadpole instability can't start there."
+why = "This is one of the few non-supersymmetric AdS4 vacua with no known decay. The result either finds the trigger or keeps the counterexample alive."
+first = "Take the published complete spectrum formulas, reverse orientation, list singlets under Sp(2)xSp(1), and solve for integer quantum numbers giving dimension 3, including alternate quantisation."
+kill = "A singlet with dimension 3, or a marginal singlet double-trace pair, in the exact spectrum."
+closest = "Duboeuf, Malek and Samtleben, and Nilsson and collaborators, on the squashed spectrum; Murugan on 1/N instabilities. The latter may already cover part of this."
+descendant = false
+helps = ["T03", "T06"]
+scores = [2, 5, 5, 4, 1, 2, 2, 2]
+scorer_notes = ["Karlsson and Nilsson 2305.00916, section 5.2.3, already finds no single- or double-trace marginal operators in the right-squashed vacuum; only triple- and quadruple-trace."]
+settled = true
+
+[[idea]]
+id = "T02-30"
+title = "Whole-number dimensions in scale-separated vacua: exact or an artefact of smearing?"
+claim = "The integer operator dimensions of the light scalars in the standard massive IIA scale-separated AdS4 vacua receive a non-zero shift at the first order where localised orientifold planes are included, for at least one modulus."
+why = "The integers have been read as a hint of a hidden exact dual theory. If they are an artefact, one argument for these small-extra-dimension vacua goes."
+first = "Insert the published first- and second-order localised corrections into the 4D reduction on T6/(Z2xZ2), compute corrected kinetic terms and potential, and evaluate the 2x2 or 3x3 mass matrix shift."
+kill = "All light dimensions stay exactly integer through second order in the localisation parameter."
+closest = "arXiv 2611.31660 gives second-order localisation; Conlon and collaborators and Apers and collaborators noticed the integers. The combined mass shift needs a search."
+descendant = false
+helps = ["T03", "T13"]
+scores = [2, 2, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["Localised corrections feeding 4D kinetic terms are hard to get completely; nonzero shift is widely expected."]
+
+[[idea]]
+id = "T02-32"
+title = "Do the three non-supersymmetric strings end spacetime legally?"
+claim = "The spacetime-ending singularities of the static nine-dimensional solutions of all three tachyon-free ten-dimensional strings (SO(16)xSO(16), USp(32), U(32)) have critical exponents inside the range allowed by the May 2026 sharpened cobordism proposal."
+why = "Checks a new swampland rule on the only ten-dimensional strings without spacetime supersymmetry and without tachyons."
+first = "Take the Dudas-Mourad solutions, compute the exponent at each end for the disc and torus potentials, and compare with the range from the Gubser-type criterion including form fields."
+kill = "Any end of any of the three solutions has an exponent outside the allowed range with the available fields."
+closest = "arXiv 2605.06793 tests massive IIA and others, not these according to its abstract; Dudas and Mourad give the solutions. Not fully searched."
+descendant = false
+helps = ["T06", "T17"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Exponents are easy from Dudas-Mourad solutions, and dynamical cobordism papers computed similar ones. A narrow consistency check, not a class-wide result."]
+
+[[idea]]
+id = "T02-33"
+title = "A missing tower: what non-supersymmetric strings must contain at strong coupling"
+claim = "For the SO(16)xSO(16) string on a circle, the known particle towers do not satisfy the sharpened distance conjecture's convex-hull condition, so a new tower becoming light at strong coupling, with slope in a computable interval, must exist or the conjecture fails."
+why = "Gives the first quantitative prediction for the unknown strong-coupling side of a string without supersymmetry."
+first = "Lemma: plot the scalar-charge vectors of string oscillator, momentum and winding towers in the dilaton-radius plane, form the hull, and measure the uncovered angle against radius 1/sqrt(7)."
+kill = "The known perturbative and wrapped-brane towers already cover the ball, or the classical potential makes the uncovered direction unreachable."
+closest = "Etheredge, Heidenreich, Rudelius and others set up the convex hull condition with supersymmetry. A non-supersymmetric 9D hull with this conclusion needs a search."
+descendant = false
+helps = ["T13", "T17"]
+scores = [3, 3, 2, 3, 3, 3, 2, 2]
+scorer_notes = ["Closest found: 2306.16440 (supersymmetric 9D) and 2201.08851. Runaway potential makes the hull argument soft, and unknown towers are unfalsifiable."]
+
+[[idea]]
+id = "T02-34"
+title = "Exact certificates that classical de Sitter on group manifolds always has a tachyon"
+claim = "For at least one standard class of type II compactification on group manifolds with intersecting O6-planes, a sum-of-squares certificate proves that every de Sitter extremum has a negative Hessian direction in the volume, dilaton and wrapped-volume moduli."
+why = "Replaces scan evidence for 'no classical de Sitter' with a checkable theorem for a stated class."
+first = "The potential is polynomial in a few moduli and flux-squares. Write extremum and positivity conditions as polynomial constraints and search for a certificate with a semidefinite solver, then round to rationals."
+kill = "A flux choice in the class with a de Sitter extremum whose Hessian in these moduli is positive definite."
+closest = "Andriot and collaborators' de Sitter classification and instability work, and earlier no-go papers by Danielsson, Shiu, Van Riet and Wrase. The certificate form needs a search."
+descendant = false
+helps = ["T14", "T17", "T18"]
+scores = [3, 3, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Known tachyon in this moduli space for SU(2)xSU(2) scans; exact sum-of-squares certificate would be new, solver degree is the uncertainty."]
+
+[[idea]]
+id = "T02-35"
+title = "The Higuchi bound as an eigenvalue theorem for extra dimensions"
+claim = "For any smooth warped compactification to four-dimensional de Sitter space whose higher-dimensional matter obeys the null energy condition, the lightest massive graviton satisfies m^2 >= 2H^2 as a consequence of a weighted Lichnerowicz-type inequality."
+why = "Proves that extra dimensions can't produce ghost gravitons in an expanding universe, or finds the energy condition that would be needed."
+first = "Write the graviton operator as a weighted Laplacian, turn the internal Einstein equations into a Bakry-Emery curvature bound with negative effective dimension, and compute the sharp first eigenvalue."
+kill = "A warped solution obeying the null energy condition whose first graviton eigenvalue is below 2H^2, or an effective dimension for which the inequality gives no bound."
+closest = "arXiv 2609.16103 proposes the bound and tests examples; De Luca, De Ponti, Mondino and Tomasiello developed the curvature tools. A proof was not found in our search."
+descendant = false
+helps = ["T06", "T13", "T14"]
+scores = [3, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["2609.16103 only proposes and tests the bound and reports apparent violations; 1310.6353 covers Einstein internal spaces. Null energy condition may be too weak."]
+
+[[idea]]
+id = "T02-36"
+title = "The blind spot where a swampland rule and millicharged particles collide"
+claim = "For masses below about 1e-10 eV there is a region of charge and mass, forbidden by the Festina Lente bound in today's expansion, that no published laboratory, stellar or cosmological millicharge limit covers."
+why = "Shows where a claimed quantum-gravity rule could really be broken by observation, or that nature has already been checked there."
+first = "Draw m^2 = sqrt(6) e q M_pl H0 (about 1.6 meV at unit charge) against digitised published limits, including stellar cooling near q of 1e-14, magnetar and plasma bounds."
+kill = "Published limits already cover the whole forbidden region at 95 per cent confidence."
+closest = "Montero, Van Riet and Venken proposed the bound; arXiv 2611.02559 (November 2026) argues for a stronger thermal version, which would enlarge the region. This exact gap map needs a search."
+descendant = false
+helps = ["T13", "T16"]
+scores = [2, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Bound versus existing exclusion plots is quick; gap below stellar limits plausible, but Festina Lente phenomenology papers already draw similar maps."]
+
+[[idea]]
+id = "T02-37"
+title = "Does the new path-integral derivation of the magnetic weak gravity bound survive a dilaton?"
+claim = "The December 2026 positivity argument for the magnetic weak gravity conjecture, repeated with dilaton coupling a, gives a bound that weakens as a grows and becomes empty at or before the Kaluza-Klein value sqrt(3)."
+why = "Real string vacua have dilatons. If the argument is silent there, the 'derivation' covers only a special corner."
+first = "Replace the Einstein-Maxwell boundary-value saddles with static dilatonic black hole ones, recompute the norm that must be positive, and find its sign as a function of a."
+kill = "The norm condition gives a finite cutoff bound for all a up to and including sqrt(3)."
+closest = "arXiv 2612.02568 treats Einstein-Maxwell theory only, according to its abstract; Heidenreich, Reece and Rudelius give the dilatonic conjecture. Too new to be followed up."
+descendant = false
+helps = ["T01", "T06", "T12"]
+scores = [3, 3, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Herderschee-Remmen 2612.02568 is Einstein-Maxwell only; the dilaton extension is timely and sharp but the finite-region saddles are delicate."]
+
+[[idea]]
+id = "T02-38"
+title = "Trying to break the new 'coarseness' law for the lattice weak gravity conjecture"
+claim = "In every consistent asymmetric Z_N orbifold of the heterotic string on tori of dimension six or less with N up to 12, the sublattice of charges with superextremal particles has index per direction no larger than the largest element order in the centre of the gauge group."
+why = "The law ties missing charged particles to confined monopoles. A counterexample would weaken a leading rule about quantum gravity and gauge charges."
+first = "Enumerate lattice automorphisms and shifts obeying level matching, compute twisted-sector charges and masses, and compare the superextremal sublattice with the centre."
+kill = "One modular-invariant model with trivial centre, or too small a centre, whose lattice conjecture fails more coarsely."
+closest = "arXiv 2603.04494 tests toroidal orbifolds and proposes the bound. Its coverage of asymmetric orbifolds must be read before starting."
+descendant = false
+helps = ["T07", "T17"]
+scores = [3, 2, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Explicit counterexample test, but asymmetric orbifold enumeration through order 12 is large and 2603.04494 covers much."]
+
+[[idea]]
+id = "T02-39"
+title = "Do integer cubic forms end the infinite swampland of six-dimensional charges?"
+claim = "The known infinite families of anomaly-free six-dimensional supergravities with one U(1) and no tensors contain only finitely many members whose circle reduction satisfies the integral cubic form condition with a non-negative number of neutral hypermultiplets."
+why = "Tests whether low-energy consistency alone can make the set of quantum gravity theories finite without assuming string theory."
+first = "Generate the published infinite charge families, compute the 5D trilinear and gravitational couplings after the circle reduction in exact integers, and test the mod conditions."
+kill = "An infinite subfamily, given by a residue class, that passes every condition."
+closest = "Taylor and Turner found the infinite U(1) families; arXiv 2509.18042 gives the integral cubic form condition; 2507.20949 covers non-abelian groups. The combination needs a search."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [3, 5, 4, 5, 1, 3, 3, 2]
+scorer_notes = ["2509.18042's abstract says circle reductions of anomaly-free 6D theories always satisfy the integral cubic form, so it cannot cut families."]
+settled = true
+
+[[idea]]
+id = "T02-40"
+title = "Five-dimensional supergravities with no known geometry"
+claim = "Among 5D minimal supergravities with one vector multiplet, integer cubic couplings up to 10 and gravitational couplings up to 100, at least one passes every published bottom-up test yet matches no Calabi-Yau threefold with two Kahler moduli in public lists."
+why = "Finds the exact place where 'everything consistent comes from string theory' is currently unproved."
+first = "Enumerate binary cubic forms up to integer basis change, apply integrality, string-probe and positivity conditions, and match against complete-intersection and toric hypersurface data."
+kill = "Every surviving form is matched by a geometry in the public lists."
+closest = "arXiv 2612.27370 (new positivity theorems) and 2509.18042; related studies compare cubic forms with geometry. This matching with the new theorems is unsearched."
+descendant = false
+helps = ["T17", "T18", "T20"]
+scores = [3, 3, 3, 4, 3, 2, 3, 3]
+scorer_notes = ["An unmatched form is likely, but public geometry lists are incomplete, so a mismatch says little about true swampland gaps."]
+
+[[idea]]
+id = "T02-41"
+title = "A complete list of anomaly-free ten-dimensional theories without supersymmetry"
+claim = "With gravity, one two-form, gauge group of rank at most 16, spin-1/2 fermions in adjoint, fundamental and two-index or spinor representations, and no gravitino, there is at least one factorising anomaly-free chiral theory that is not SO(16)xSO(16) or any other known string."
+why = "Asks whether string theory exhausts the consistent options once supersymmetry is dropped, the case that resembles our world."
+first = "Set up trace identities for each group, demand that the irreducible sixth-order trace and gravitational terms vanish and the rest factorise, and solve for small integer multiplicities."
+kill = "Exhaustive enumeration returns only known string spectra, up to adding non-chiral matter."
+closest = "Alvarez-Gaume, Ginsparg, Moore and Vafa and Dixon and Harvey found the known case; Basile, Leone and collaborators study such anomalies. A full enumeration needs a search."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [2, 5, 4, 5, 2, 2, 3, 3]
+scorer_notes = ["Finite enumeration in principle. Antonelli 1507.08642 did part; adding chiral families probably gives extra solutions, and the Sp(16) string must be excluded.", "Nearly trivially true: adjoints of opposite chirality for E8xE8 or SU(2)xSU(2) factorise at once, since the polynomial vanishes when the traces agree. Near hep-ph/0108094 and 2310.06895. Full list is the only content.", "Existence is cheap: E8xE8 with one adjoint left and the other right factorises (I checked), GS sign aside. So the claim is nearly automatic; only the full enumeration has value. Nearest 2011.04113, 2310.06895."]
+
+[[idea]]
+id = "T02-42"
+title = "Is 26 the most moduli that small fluxes can freeze in the 1^9 string model?"
+claim = "In the 1^9 Landau-Ginzburg orientifold, no supersymmetric Minkowski flux vacuum within the tadpole limit of 12 has a quadratic mass matrix of rank above 26 (out of 64 fields), and no allowed flux has exactly 9, 10 or 11 components. Exhaustive lattice enumeration certifies both."
+why = "A finite, exact test of the tadpole conjecture, which claims that vacua with everything frozen are much rarer than assumed."
+first = "Encode flux quantisation in the cyclotomic integers, reproduce the published complete tadpole-8 list, then enumerate vectors up to norm 12 modulo the permutation symmetry and compute ranks exactly."
+kill = "One allowed flux with rank above 26, or one with 9, 10 or 11 components. Either is an explicit vector that anyone can check in seconds."
+closest = "2210.03706 found a top rank of 26 by random sampling at tadpole 12; 2406.03435 completes tadpole 8 and leaves the 9 to 12 component cases open. No full classification was found in one search."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 2, 5, 5, 4, 2, 4, 2]
+scorer_notes = ["2406.03435 calls the 9-11 component case and 12-component classification open. Huge lattice makes exhaustive proof doubtful on four cores."]
+
+[[idea]]
+id = "T02-44"
+title = "How close do genuine string potentials come to our sound-speed limit?"
+claim = "In the SU(3)- and SO(4)-invariant scalar truncations of SO(8) supergravity, every linearly stable uncharged black brane stays at least 5 per cent below the G07 maximum of sound speed squared at the same butterfly velocity."
+why = "Shows whether a proved limit is ever approached by theories that string theory supplies, or only by potentials we tuned."
+first = "Shoot for flat black branes in one- and two-field truncations over boundary mass deformations, compute both speeds, and run the stability test from the repo."
+kill = "One stable brane from these potentials within 5 per cent of the limit."
+closest = "G07 and R20 in this repo prove the limit and build tuned near-saturating models. Bobev and collaborators study thermal mass-deformed ABJM. This comparison is unsearched."
+descendant = true
+helps = ["T03", "T19"]
+scores = [2, 4, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["Shooting problem with clear threshold; 5 per cent is arbitrary and only two truncations are covered."]
+
+[[idea]]
+id = "T02-46"
+title = "Does quantum gravity force the non-supersymmetric string to weigh less than its charge?"
+claim = "In the ten-dimensional SO(16)xSO(16) theory, the one-loop correction to the tension of an infinitely long fundamental string, measured against its two-form charge, is negative, as the weak gravity conjecture for strings requires."
+why = "A first-principles sign test of weak gravity where no supersymmetry protects the answer. A wrong sign would be major."
+first = "Lemma: put the string on a large circle, relate its self-energy to the torus amplitude in the winding-one sector, and check that the integral is finite after subtracting the volume-extensive vacuum energy."
+kill = "A finite, scheme-independent ratio of tension to charge above one, or proof that the running dilaton makes the ratio undefined."
+closest = "Weak gravity studies for non-supersymmetric branes by Antonelli, Basile, Leone and others use probe branes. A winding-sector one-loop test is unsearched."
+descendant = false
+helps = ["T05", "T12", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Running dilaton and tadpole probably spoil a finite tension-to-charge ratio; winding-sector integral hard but well motivated."]
+
+[[idea]]
+id = "T02-48"
+title = "A hidden decay channel removes the neutrino-mass limit from string conjectures"
+claim = "If B-L is gauged, the Standard Model on a circle with periodic fermions can decay by a bubble of nothing carrying B-L flux, so its three-dimensional AdS vacuum is not stable and the claimed swampland limit on neutrino masses does not follow."
+why = "The neutrino limit is one of very few swampland claims about measured particles. This tests whether its key assumption, stability, holds."
+first = "Lemma: show the fermion phase needed is supplied by half-integer B-L holonomy, then solve the smooth charged bubble equations with the one-loop Casimir potential at the AdS3 radius."
+kill = "No regular bubble exists for any B-L coupling and breaking scale allowed by fifth-force limits, or its action makes the vacuum exactly stable."
+closest = "Ibanez, Martin-Lozano and Valenzuela on neutrinos and AdS vacua; arXiv 2005.06494 and 2305.17838 on bubble obstructions. The B-L version needs a search."
+descendant = false
+helps = ["T07", "T08", "T16"]
+scores = [3, 2, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["2612.06703 already argues unbroken B-L makes the Wilson line dynamical and removes the 3D vacuum; regular charged bubble with Casimir potential is hard."]
+
+[[idea]]
+id = "T02-49"
+title = "Must softness at high energy bring exponentially many particles?"
+claim = "Any tree-level gravity theory whose four-point amplitude falls faster than every power at fixed angle, and which factorises at all multiplicities with finitely many states per level, has a number of states growing at least like exp(c sqrt(n)) with level n for some c > 0."
+why = "Would derive the stringy density of states, and with it the bridge to black hole entropy, from scattering alone."
+first = "Lemma: bound the rank of the level-n residue matrix, with levels up to n/2 as external pairs, from below by the exponential softness of six-point amplitudes. First compute that rank for the string to n=8."
+kill = "The string's own two-body rank grows only like a power of n, so four-point data can't force an exponential, or a soft model with power growth is built."
+closest = "arXiv 2612.00152 and 2508.09246 use softness for uniqueness; black hole to string transition work by Horowitz and Polchinski. A growth theorem is unsearched."
+descendant = false
+helps = ["T09", "T12", "T17"]
+scores = [4, 1, 3, 4, 2, 4, 4, 2]
+scorer_notes = ["Ambitious growth theorem; the first rank calculation is easy, but multiplicity-wide factorisation argument is far beyond days."]
+
+[[idea]]
+id = "T02-50"
+title = "Does the non-supersymmetric heterotic Z3 topological term forbid some compactifications?"
+claim = "The order-three discrete coupling of the SO(16)xSO(16) string forces a non-zero fractional background charge on at least one six-manifold with allowed gauge bundle, so vacua that look anomaly-free by standard formulas are inconsistent without added strings or branes."
+why = "Finds a hidden global consistency rule on string vacua without supersymmetry, the ones most like our world."
+first = "Use the published order-three value on the ten-dimensional group manifold Sp(2). List fibrations with a two-dimensional base or factor, and compute the induced string charge through bordism."
+kill = "The coupling gives integer charge on every product or fibration in the list, so no new condition appears."
+closest = "arXiv 2611.11731 computes the Z3 coupling; Tachikawa and collaborators introduced such invariants. Consequences for compactification were not seen in our search."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [3, 2, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Specialist bordism computation on fibrations; first step is not routine Python and compactifications listed are far from realistic vacua."]

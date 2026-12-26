@@ -1,0 +1,602 @@
+# T04 Quantum gravity without strings. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T04-01"
+status = "active"
+title = "Positive probability forbids short-distance dimensional reduction, at every scale"
+claim = "If a Lorentz-invariant two-point function has a unit-weight massless pole and a positive spectral density, then the spectral dimension computed from its inverse propagator is at least d at every diffusion scale. So a flow from 4 to 2 needs lost positivity, broken Lorentz invariance or a different definition."
+why = "Would sort asymptotic safety, triangulations and nonlocal causal set models by which principle each gives up to reach dimension 2."
+first = "Show the inverse propagator is concave and zero at the origin, then integrate the heat trace by parts. Check numerically on random positive densities (a quick test of 40 gave a minimum of 4.000)."
+kill = "One positive density and one scale with spectral dimension below d in converged quadrature. A ghost propagator must first be shown to give about 2."
+closest = "The tension between reduced dimension and positivity is already remarked on in the literature. A search on 26 Dec 2026 found no scale-by-scale bound with proof. Graviton spectral functions: 2111.13232."
+descendant = false
+helps = ["T01", "T03", "T17", "T18"]
+scores = [3, 5, 5, 5, 3, 3, 3, 3]
+scorer_notes = ["Concavity plus integration by parts seems to prove it. 1605.08015 already notes the ultraviolet positivity conflict; scale-by-scale statement not found.", "I could prove it in lines: positivity makes the inverse propagator concave, then integrate by parts. Tension noted in 1605.08015 and 1507.00330, no bound found. Limits: 1810.03132 says dressed propagators evade it.", "I proved it in lines: inverse propagator is concave, so F>=xF', then integrate by parts; 300 random densities gave minimum 4.000. 1605.08015 states only the asymptotic tension. Gauge-dependent graviton densities limit reach."]
+
+[[idea]]
+id = "T04-02"
+title = "Does gravity always weaken gauge forces? A regulator-proof sign test"
+claim = "In the Einstein-Hilbert truncation at zero cosmological constant and positive Newton coupling, the gravity contribution to the running of a gauge coupling has the asymptotically free sign or is zero for every monotone regulator shape and every gauge in the two-parameter harmonic family."
+why = "The sign underlies every asymptotically safe claim about the Standard Model couplings. If it is a choice, those predictions fall."
+first = "Derive the one-loop threshold integrals for a U(1) field, write the coefficient as an integral over the regulator profile, then minimise it over convex combinations of monotone profiles."
+kill = "One admissible regulator and gauge giving a negative coefficient that survives doubled quadrature precision and a second derivation."
+closest = "Folkerts, Litim and Pawlowski on asymptotic freedom of Yang-Mills with gravity (2011); later work on vanishing regulators. An optimisation over all profiles is unsearched."
+descendant = false
+helps = ["T01", "T07", "T08", "T18"]
+scores = [2, 4, 4, 4, 2, 3, 4, 3]
+scorer_notes = ["Folkerts-Litim-Pawlowski 1101.5552 Eq. 34 already shows the sign for alpha >= -1 and all regulators; only the second gauge parameter is new."]
+
+[[idea]]
+id = "T04-03"
+title = "Can gravity really predict the top mass? Test the ratio, not the numbers"
+claim = "Across regulators and gauges that keep both matter fixed points alive, the ratio of gravity's Yukawa and gauge contributions varies by more than a factor of 2, which moves the predicted top pole mass by more than 10 GeV."
+why = "Checks whether the best advertised link between quantum gravity and particle masses is a prediction or a scheme choice."
+first = "Code published one-loop formulas for both contributions in a common scheme, scan gauge and regulator jointly along the fixed-point line, and run the couplings down at two loops."
+kill = "The ratio stays within a factor of 2 and the top mass within 10 GeV over the full scan. That would make the prediction robust, against this claim."
+closest = "Eichhorn and Held, Top mass from asymptotic safety (1707.01107), which already reports large regulator shifts. The joint ratio test is unsearched."
+descendant = false
+helps = ["T07", "T08", "T18"]
+scores = [3, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Eichhorn-Held 1707.01107 already show large regulator shifts; ratio scan is a decent sharpening with arguable scheme choices."]
+
+[[idea]]
+id = "T04-04"
+title = "Impostor test: does the standard recipe find a fixed point where none exists?"
+claim = "Applied to a free scalar field disguised by a nonlinear field redefinition and truncated in the usual way, the standard flow-equation recipe reports a spurious interacting fixed point with at least one relevant direction and apparently converging exponents."
+why = "Measures the false positive rate of the main evidence for asymptotic safety. Every truncation study would need this control."
+first = "Write the redefined free action to second derivative order, run polynomial truncations of order 2 to 8 with an optimised regulator, and list all real fixed points and exponents."
+kill = "No spurious fixed point persists over three successive orders for any of five redefinitions, while the known Wilson-Fisher point in three dimensions is recovered."
+closest = "Essential renormalisation group work (Baldazzi and Falls, 2107.00671) explains the role of redundant couplings. A planted null test of this kind is unsearched."
+descendant = false
+helps = ["T09", "T17", "T18"]
+scores = [2, 4, 4, 3, 3, 3, 3, 4]
+scorer_notes = ["Good planted null test of truncation practice; spurious polynomial-truncation roots are known, persistence over orders is uncertain. Near 2107.00671."]
+
+[[idea]]
+id = "T04-05"
+title = "Which unified theories keep the gravitational fixed point in every scheme?"
+claim = "No SO(10) model with three generations and Higgs fields 10+126+45 or larger keeps a fixed point at positive Newton coupling in all of the standard cutoff types and gauges, even though the Standard Model does."
+why = "A scheme-proof exclusion would tie the choice of unified group to quantum gravity. A scheme-dependent one shows that link is not yet usable."
+first = "Tabulate the published one-loop matter coefficients for each cutoff type, count scalars, Weyl fermions and vectors for about 30 unified field contents, and evaluate the sign conditions."
+kill = "One SO(10) content in that class with a positive fixed point in every tested scheme, or the Standard Model itself failing in one scheme."
+closest = "Dona, Eichhorn and Percacci, Matter matters in asymptotically safe quantum gravity (2013). Unified contents with a scheme vote: partly studied, full table unsearched."
+descendant = false
+helps = ["T07", "T08", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Dona-Eichhorn-Percacci (2013) already disfavours unification with large Higgs sectors; failing just one scheme makes the claim nearly automatic. Only the table is new."]
+
+[[idea]]
+id = "T04-06"
+title = "Near-classical critical exponents may be a truncation reflex, not evidence"
+claim = "For polynomial f(R)-type truncations, high-order exponents approach the classical values whatever the exact answer is: there is a solvable flow with strongly non-classical exact exponents whose polynomial truncations up to order 30 still look near-classical."
+why = "Near-classical scaling is a main argument that asymptotic safety needs few parameters. This tests whether it could have failed."
+first = "Construct a linear integro-differential flow with known exact spectrum, truncate it in powers of R as done for gravity, and compare ordered exponents to the exact ones."
+kill = "In every solvable flow tested, truncated exponents track the exact non-classical ones by order 30 within 10%."
+closest = "Falls, Litim and collaborators on bootstrap f(R) truncations; Morris and collaborators on asymptotic solutions. The adversarial solvable flow is unsearched."
+descendant = false
+helps = ["T09", "T18"]
+scores = [2, 3, 3, 3, 3, 3, 2, 2]
+scorer_notes = ["Adversarial solvable flow is buildable, but one contrived linear example says little about the actual gravity truncations."]
+
+[[idea]]
+id = "T04-07"
+title = "Is the sign of gravity's light-by-light contribution a regulator artefact?"
+claim = "At the interacting gravity-photon fixed point, at least one combination of four-photon couplings that enters positivity bounds changes sign inside the family of monotone regulators used in the literature."
+why = "Decides whether positivity from causality can currently confirm or exclude asymptotic safety, or whether the calculation is too scheme dependent to say."
+first = "Reproduce one published four-photon flow with the optimised regulator, then replace the threshold integrals with a two-parameter regulator family and map the sign of each combination."
+kill = "All combinations keep their sign over the whole family once the published value is reproduced."
+closest = "Application of positivity bounds in asymptotically safe gravity (2405.08862) and Knorr and Platania (2405.08860). They include robustness checks; a full sign map was not found."
+descendant = false
+helps = ["T01", "T18"]
+scores = [3, 2, 3, 3, 2, 2, 3, 2]
+scorer_notes = ["2405.08862 and Knorr-Platania already study robustness; reproducing the flow is heavy and a sign flip could be truncation noise."]
+
+[[idea]]
+id = "T04-09"
+title = "Does Standard Model matter destroy the healthy corner of quadratic gravity?"
+claim = "Using momentum-based 'physical' running, adding Standard Model matter leaves a trajectory that is both asymptotically free and tachyon free, but there is a finite number of extra minimally coupled scalars beyond which none exists."
+why = "Quadratic gravity is the simplest renormalisable theory of gravity. A matter limit would link it to particle content."
+first = "Take the published physical beta functions for pure gravity, compute the matter terms from two-point form factors including the infrared logarithms, and follow the separatrices."
+kill = "The healthy corner is already empty for Standard Model matter, or it survives for arbitrarily many scalars."
+closest = "Buccio, Donoghue, Menezes and Percacci, Physical running of couplings in quadratic gravity (2403.02397), pure gravity. Matter limits in this scheme are unsearched."
+descendant = false
+helps = ["T01", "T07", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 3, 3]
+scorer_notes = ["Pure-gravity result is 2403.02397; no matter version found. Infrared logarithms make the matter terms and separatrices delicate."]
+
+[[idea]]
+id = "T04-14"
+title = "Can a hot star out-entropy a black hole if gravity is asymptotically safe?"
+claim = "With Newton's coupling weakening at high density as at the Reuter fixed point, every static star of scale-invariant radiation in equilibrium has less entropy than a black hole of the same mass, so the classic entropy objection to asymptotic safety is not realised by any star solution."
+why = "The objection says black holes make a scale-invariant short-distance theory of gravity impossible. This moves it from slogan to calculation."
+first = "Integrate the relativistic star equation with G falling as the inverse square root of density above a threshold, scan central density, and compare entropy with area/4G."
+kill = "One static, radially stable solution whose entropy exceeds the black hole value at equal mass."
+closest = "Shomer's argument against ultraviolet completeness of gravity (2007) and replies by Koch, Saueressig, Falls and Litim. The star calculation is unsearched."
+descendant = false
+helps = ["T12", "T15", "T17"]
+scores = [2, 4, 2, 3, 3, 3, 3, 2]
+scorer_notes = ["Quick integration, but the density-dependent coupling prescription is ambiguous and stars without solutions do not answer Shomer's asymptotic counting."]
+
+[[idea]]
+id = "T04-15"
+title = "Asymptotic safety against exact global symmetries"
+claim = "Moonshot: at the gravity-axion fixed point, the action of the smallest charge-violating wormhole is below 1 in every scheme that has the fixed point, so exact global shift symmetry fails even though local truncations preserve it."
+why = "String theory and holography say quantum gravity has no exact global symmetries, while asymptotic safety appears to keep them. This could settle which is right."
+first = "First lemma: evaluate the Giddings-Strominger wormhole action per unit charge with published fixed-point values of the Newton and axion couplings in at least three schemes."
+kill = "The action is greater than 10 in any scheme with a fixed point, so wormhole violation is exponentially small and proves nothing."
+closest = "Swampland versus asymptotic safety comparisons exist. A fixed-point evaluation of the wormhole action is unsearched."
+descendant = false
+helps = ["T02", "T03", "T08", "T17"]
+scores = [4, 3, 2, 2, 3, 3, 2, 2]
+scorer_notes = ["Axion decay constant at a fixed point and wormhole validity at the cut-off are scheme dependent, so action near one proves little."]
+
+[[idea]]
+id = "T04-16"
+title = "Can one gravity contribution fix both hypercharge and the unified coupling?"
+claim = "Moonshot: for non-supersymmetric SO(10) with Higgs fields 10+126 and one adjoint, no single universal gravity contribution can both leave the unified coupling on a fixed-point trajectory at the measured value and keep the scalar self-couplings bounded up to the Planck scale."
+why = "Would rule out a class of theories in which gravity explains the strength of the unified force."
+first = "First lemma: from published one- and two-loop SO(10) beta functions, solve for the gravity term needed from the measured couplings, then run the quartics above the unification scale with that term."
+kill = "One explicit set of quartic couplings that stays perturbative and bounded with the required gravity term."
+closest = "Eichhorn, Held and Wetterich on gravity and unified gauge couplings (2017 onwards). The joint quartic test for this content is unsearched."
+descendant = false
+helps = ["T07", "T08"]
+scores = [3, 3, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Eichhorn-Held-Wetterich line is close; one bounded quartic point kills it, but thresholds and scheme choices give escape room."]
+
+[[idea]]
+id = "T04-17"
+title = "Does lattice gravity data prefer a safe fixed point over plain scaling?"
+claim = "The published volume fluctuation data from causal dynamical triangulations fit ordinary canonical scaling of Newton's constant as well as they fit approach to an ultraviolet fixed point: the evidence ratio is between 1/3 and 3."
+why = "This is the only direct bridge between two rival non-string programmes. It says how much support really exists."
+first = "Extract the effective couplings and errors from the published tables, fit both scaling laws with the same number of free parameters, and compute the evidence ratio."
+kill = "An evidence ratio above 10 either way after including the quoted systematic errors."
+closest = "Ambjorn, Gizbert-Studnicki, Gorlich and Nemeth, Is Lattice Quantum Gravity Asymptotically Safe? (2408.07808), which says the data allow but do not prove it."
+descendant = false
+helps = ["T18", "T20"]
+scores = [2, 4, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["2408.07808 already says data are inconclusive; an evidence ratio on few points depends on priors and scaling-line choices."]
+
+[[idea]]
+id = "T04-18"
+title = "Do ordinary and unimodular gravity share one ultraviolet fixed point?"
+claim = "At one loop on Einstein backgrounds, after removing couplings that field redefinitions can absorb, ordinary general relativity and unimodular gravity have the same critical exponent for the remaining Newton coupling; published differences between them come only from off-shell parts of the calculation."
+why = "The two theories treat the cosmological constant differently. If short-distance physics agrees, that choice cannot be settled there, only by vacuum energy."
+first = "Assemble the on-shell heat kernel coefficients for both ghost structures on the four-sphere and on S2 x S2, and extract the running of the essential coupling with a common regulator."
+kill = "The exponents differ on-shell after both backgrounds and two regulators are checked by independent code."
+closest = "Percacci and others on unimodular versus full gravity in flow equations; on-shell asymptotic safety (2411.00938). The essential-exponent comparison is unsearched."
+descendant = false
+helps = ["T01", "T13", "T17"]
+scores = [3, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Mostly anticipated: 2105.13886 proves a formal equivalence and earlier one-loop work matches on shell; only the essential-exponent phrasing is fresh."]
+
+[[idea]]
+id = "T04-19"
+title = "Everpresent Lambda against DESI, with lucky histories counted honestly"
+claim = "When every random history is drawn from the prior instead of selected after the fact, the standard Everpresent Lambda model has Bayesian evidence at least 100 times below flat standard cosmology on public DESI, supernova and compressed Planck data."
+why = "The model is the rare quantum gravity idea that predicted the size of dark energy in advance. This is a fair public test of it."
+first = "Simulate at least one million histories of the published stochastic model, reject those failing before last scattering, and average the likelihood over seeds and the noise strength."
+kill = "Evidence within a factor of 100 of standard cosmology, or better. Recovery of a planted fluctuating history must be shown first."
+closest = "Aspects of Everpresent Lambda I and II (2304.03819, 2307.13743), using supernovae and the microwave background. Two searches found no DESI evidence test."
+descendant = false
+helps = ["T13", "T14", "T18"]
+scores = [2, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Straightforward Monte Carlo evidence; two published papers already show few good histories. Search found no DESI evidence test. Outcome depends on noise prior."]
+
+[[idea]]
+id = "T04-20"
+title = "How far does 'discreteness without broken Lorentz symmetry' extend?"
+claim = "The theorem that random sprinklings define no preferred direction extends to every homogeneous spacetime whose point-fixing symmetry group is non-compact, including de Sitter and anti-de Sitter space, and fails for the Einstein static universe, where a local rest frame can be defined."
+why = "Shows exactly when spacetime can be discrete and still respect relativity in a curved universe."
+first = "Repeat the flat-space proof with an equivariant map from sprinklings to directions, and show an invariant probability measure on the unit hyperboloid of directions cannot exist."
+kill = "An explicit measurable, symmetry-respecting rule picking a direction from almost every de Sitter sprinkling."
+closest = "Bombelli, Henson and Sorkin, Discreteness without symmetry breaking: a theorem (gr-qc/0605006), for flat space. The general homogeneous statement is unsearched."
+descendant = false
+helps = ["T11", "T16", "T17"]
+scores = [2, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Bombelli-Henson-Sorkin proof carries over almost word for word; true but modest."]
+
+[[idea]]
+id = "T04-21"
+title = "A rival to random sprinkling: randomly boosted integer lattices"
+claim = "Choosing a uniformly random boost, rotation and shift of the integer lattice in 3+1 dimensions gives a Lorentz-invariant discrete spacetime that is not Poisson, and the variance of its number of points in a large causal diamond still grows in proportion to volume."
+why = "Everpresent Lambda assumes Poisson counting. If other invariant discreteness exists, the dark energy prediction may or may not depend on it."
+first = "Use finiteness of the space of boosts modulo integer Lorentz transformations to define the process, then compute the pair correlation by sampling integer Lorentz matrices."
+kill = "Variance divided by volume tends to zero or diverges as the diamond grows, or the invariant measure fails to give a locally finite process."
+closest = "Schild (1949) on integral Lorentz transformations; a 2026 thesis on spacetime quasicrystals (2610.09855) treats 1+1 dimensions. The 3+1 variance is unsearched."
+descendant = false
+helps = ["T13", "T14", "T18", "T20"]
+scores = [2, 4, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Finite invariant volume makes the process well defined. 2601.07769 and 2610.09855 treat quasicrystals, not this variance; divergence is possible."]
+
+[[idea]]
+id = "T04-22"
+title = "The zero-action loophole in the causal set path integral"
+claim = "There is a class of at least exp(0.15 N^2) causal sets of N elements that look nothing like spacetime, yet whose four-dimensional Benincasa-Dowker action is of lower order than N^2. So a large action alone cannot remove non-geometric sets; only phase cancellation can."
+why = "Whether ordinary spacetime wins the path integral is causal set theory's central problem. This shows one hoped-for mechanism is not enough."
+first = "Take two random layers plus one middle element that converts a tuned fraction of links into three-element chains. Count links and intervals exactly. Quick runs to N = 1600 show the N^2 term vanishing."
+kill = "The exact expected action keeps a non-zero N^2 term for every tuning, or the class entropy falls below 0.15 N^2."
+closest = "Carlip, Carlip and Surya, Path integral suppression of badly behaved causal sets (2209.00327); Mathur, Singh and Surya (2020). This explicit class was not seen."
+descendant = false
+helps = ["T10", "T17", "T18"]
+scores = [3, 5, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Explicit class with exact counting; Carlip-Carlip-Surya 2209.00327 leaves such tuned layered sets open. Tuned-chain fraction must keep 0.15 entropy.", "Interval count confirms cancellation with about 5% of pairs tuned and entropy near 0.164 N^2. But suppression proofs (2209.00327, 2311.18238) already rely on phases, so it corrects a view few hold.", "Leading-order count works: 5% of pairs routed through the middle element cancels links, entropy about 0.164 N^2. Escapes 2209.00327 and 2311.18238, whose typical layered sets keep the link action."]
+
+[[idea]]
+id = "T04-23"
+title = "Exact zeros of the two-dimensional causal set partition function"
+claim = "For two-dimensional orders with up to 12 elements, the partition function zeros closest to the positive temperature axis approach it at a rate consistent with a first-order transition, with a limiting position that agrees with published Monte Carlo within 20%."
+why = "Gives exact, stranger-checkable data on how a smooth spacetime phase gives way to a layered one, free of sampling error."
+first = "Enumerate all permutations of up to 12 objects in C, histogram the integer action, form the polynomial exactly and find its complex zeros in high precision."
+kill = "Zero positions move away from the axis or scale as a continuous transition over N = 8 to 12."
+closest = "Surya, Evidence for the continuum in 2D causal set quantum gravity (1110.6244), and later Monte Carlo finite-size work. Exact zeros are unsearched."
+descendant = false
+helps = ["T10", "T18"]
+scores = [1, 4, 3, 5, 3, 2, 2, 2]
+scorer_notes = ["12! enumeration is feasible and exact, but N up to 12 is far below Monte Carlo sizes (about 50), so scaling is inconclusive."]
+
+[[idea]]
+id = "T04-24"
+title = "Is there any stable nonlocal wave operator on a four-dimensional causal set?"
+claim = "Every Lorentz-invariant four-dimensional causal set wave operator built from 8 or fewer layers, with the correct continuum limit, has at least one exponentially growing mode."
+why = "Matter on a causal set needs a stable wave equation. A no-go would exclude a whole class of discrete spacetimes carrying ordinary fields."
+first = "Write the published momentum-space function for general layer coefficients, impose the continuum conditions, and search for coefficients with no growing root using the argument principle."
+kill = "One coefficient set with 8 or fewer layers whose growing-root count is certified zero by interval arithmetic."
+closest = "Aslanbeigi, Saravani and Sorkin, Generalized causal set d'Alembertians (2014), found instability in the minimal 4D case. An all-coefficient search is unsearched."
+descendant = false
+helps = ["T09", "T10", "T18"]
+scores = [3, 3, 4, 4, 3, 2, 4, 2]
+scorer_notes = ["One certified stable coefficient set kills it. Proving no-go over all eight-layer coefficients is harder; Aslanbeigi-Saravani-Sorkin covers only the minimal case."]
+
+[[idea]]
+id = "T04-25"
+title = "Does the new local causal set wave operator give a usable propagator?"
+claim = "Inverting the recently proposed local discrete wave operator on two-dimensional flat sprinklings yields a retarded propagator whose average converges to the continuum one, with fluctuations that shrink as density rises."
+why = "A local operator would remove the instabilities of the nonlocal ones. It only helps if its inverse behaves, which is a separate question."
+first = "Implement the operator from the paper, invert the triangular matrix on sprinklings of 500 to 8,000 elements, and compare the mean and spread with one half inside the light cone."
+kill = "Fluctuations or bias of the inverse grow with density over a factor of 16 in density."
+closest = "Local d'Alembertian for causal sets (2506.18745), which shows convergence of the operator on test fields. Behaviour of the inverse was not found."
+descendant = false
+helps = ["T09", "T10"]
+scores = [2, 4, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Straight triangular inversion on sprinklings with a stated failure; narrow two-dimensional numerical check of one operator."]
+
+[[idea]]
+id = "T04-26"
+title = "Is the causal set area law put in by hand?"
+claim = "Applying the same double spectral truncation used for causal set entanglement entropy to random antisymmetric matrices with a matched spectrum, but no spacetime order, also produces logarithmic growth in the two-dimensional test."
+why = "If a geometry-free impostor passes, the area law on causal sets is not evidence that entropy knows about horizons."
+first = "Reproduce the published two-dimensional diamond result, then replace eigenvectors by random orthogonal ones while keeping the spectrum, and repeat the entropy fit with the same cutoff."
+kill = "The impostor gives volume growth or no fit while the true causal set gives the published logarithmic coefficient."
+closest = "Sorkin and Yazdi, Entanglement entropy in causal set theory (1611.10281); later double truncation studies (1712.04227). An impostor control is unsearched."
+descendant = false
+helps = ["T03", "T12", "T18"]
+scores = [2, 5, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Cheap, decisive control not seen in literature; random eigenvectors probably give volume growth, which would kill the claim informatively."]
+
+[[idea]]
+id = "T04-27"
+title = "Build a causal set that passes every spacetime test but is not a spacetime"
+claim = "There are causal sets of about 1,000 elements that pass the standard dimension, interval-count and scaling tests for four-dimensional flat space within sprinkling noise, yet contain a small forbidden sub-order that no four-dimensional flat sprinkling can contain at any location."
+why = "Shows that current tests cannot certify emergence of spacetime, and hands the field an adversarial benchmark."
+first = "Start from a sprinkling, plant many copies of an order known not to embed in four-dimensional flat space, then repair the test statistics by simulated annealing."
+kill = "No annealed example passes all tests at the 5% level once the planted density exceeds one copy per 100 elements."
+closest = "Myrheim-Meyer dimension and interval abundance tests (Glaser and Surya, 2013). An adversarial construction is unsearched."
+descendant = false
+helps = ["T03", "T18"]
+scores = [2, 5, 3, 4, 3, 2, 2, 3]
+scorer_notes = ["Near trivial at one planted sub-order in 1,000 elements, since global tests can't notice; only the density version has content."]
+
+[[idea]]
+id = "T04-28"
+title = "Does counting causal order measure the energy of gravitational waves?"
+claim = "In a small vacuum causal diamond, the chance that two random points are causally related shifts at second order by a*E^2 + b*B^2, with E and B the electric and magnetic Weyl parts and a not equal to b. So order alone does not measure the Bel-Robinson energy E^2 + B^2."
+why = "Says what a purely order-based theory such as causal sets can know about gravity in empty space, and whether that is an energy."
+first = "Expand the metric to fourth order in normal coordinates. Get a from a purely electric case (Schwarzschild or Kasner) and a+b from a plane wave, then check both by Monte Carlo sprinkling."
+kill = "a equals b within the exact calculation, in which case order does measure the Bel-Robinson energy, or both vanish. The first-order term must vanish as a control."
+closest = "Area deficits and the Bel-Robinson tensor (1710.07379) finds a mismatch for ball areas; Gibbons and Solodukhin (2007) treat diamond volumes. Our R08 is the first-order parent. The order version is unsearched."
+descendant = true
+helps = ["T01", "T06", "T19"]
+scores = [2, 4, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["Exact computation with controls. Vacuum diamond volumes at second order exist (Gibbons-Solodukhin, Wang); the order fraction version looks new but modest."]
+
+[[idea]]
+id = "T04-29"
+title = "Does quantum growth of a causal set have to be classical?"
+claim = "Moonshot: any quantum version of sequential causal set growth that obeys the quantum Bell causality condition, is positive and extends to a genuine measure on infinite histories has only decohered, classical transition probabilities."
+why = "Would show that quantum spacetime cannot be grown one element at a time under local causality, closing one route to quantum gravity."
+first = "First lemma: for complex percolation, show the total variation after n steps grows without bound unless all relative phases vanish, by computing it exactly for n up to 6."
+kill = "An explicit growth law with non-commuting or complex amplitudes whose total variation stays bounded for all n."
+closest = "Dowker, Johnston and Surya, On extending the quantum measure (2010); Surya and Zalel on complex sequential growth (2020). The general no-go is unsearched."
+descendant = false
+helps = ["T11", "T17"]
+scores = [3, 2, 3, 4, 1, 2, 2, 1]
+scorer_notes = ["Surya-Zalel 2003.11311 found a large family of complex growth models whose measure does extend, contradicting the no-go."]
+settled = true
+
+[[idea]]
+id = "T04-30"
+title = "Does the causal set action give the scale of space a healthy wiggle?"
+claim = "Moonshot: the averaged four-dimensional causal set action, expanded to second order in a pure rescaling of flat space, has a quadratic form whose only zero is at zero momentum, so it adds no ghost or tachyon beyond Einstein gravity."
+why = "Rescaling leaves causal order fixed and changes only density, so this is an exactly computable first probe of whether causal sets yield gravitons."
+first = "First lemma: write the mean action as integrals over causally related pairs with density weights, take two functional derivatives, and evaluate the momentum-space kernel in two dimensions."
+kill = "A second zero of the kernel at real or complex momentum squared, certified by the argument principle."
+closest = "Benincasa and Dowker, The scalar curvature of a causal set (1001.2725); nonlocal actions by Belenchia and others. The conformal-mode spectrum is unsearched."
+descendant = false
+helps = ["T01", "T10", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Kernel calculation defined; related 4D causal-set d'Alembertians have complex zeros, so the claim is likely false but decidable."]
+
+[[idea]]
+id = "T04-31"
+title = "Can chiral matter live on a causal set?"
+claim = "Moonshot: a chirality-respecting two-component path sum defined only from the order relation reproduces the retarded Dirac propagator on two-dimensional sprinklings, and no analogous finite-component rule using order alone exists in four dimensions."
+why = "The Standard Model is built from chiral fermions. If order alone cannot carry them, causal sets need extra structure to unify with matter."
+first = "First lemma: a two-dimensional order is a pair of linear orders. Assign left and right moves to them, sum paths, and compute the mean exactly against the Dirac propagator."
+kill = "The two-dimensional path sum cannot match the Dirac propagator for any weights, or an explicit order-only four-dimensional rule succeeds."
+closest = "Noldus, Free fermions on causal sets (1305.0443); review sketch of matrix square roots (2306.04800). The no-go half was not found."
+descendant = false
+helps = ["T08", "T10", "T17"]
+scores = [3, 2, 2, 3, 3, 3, 3, 2]
+scorer_notes = ["Two-dimensional half is nearly the known checkerboard sum; four-dimensional no-go is too loosely defined to test."]
+
+[[idea]]
+id = "T04-33"
+title = "Settle the mass inflation dispute with one invariant"
+claim = "The two camps disagree because they track different quantities: for a non-degenerate regular black hole with power-law infall, the local mass may grow only as a power, yet the strongest tidal force integrated along an infalling path still diverges at the inner horizon."
+why = "Non-singular black holes are the most visible output of non-string approaches. This decides if their cores survive ordinary infalling matter."
+first = "Integrate the two-shell collapse equations for Hayward and Bardeen metrics with a common infall tail, and compute both the local mass and the parallel-propagated tidal integral."
+kill = "The integrated tidal force stays finite for the same models and tails in which the mass grows only as a power."
+closest = "Bonanno and co-workers (such as 2507.03581) against Carballo-Rubio and others (JHEP05(2021)132, 2205.13556). A common tidal criterion for both was not found."
+descendant = false
+helps = ["T06", "T12"]
+scores = [2, 4, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Quick integration that could reconcile two camps; result is model dependent and integrated tidal behaviour is partly known."]
+
+[[idea]]
+id = "T04-34"
+title = "How small can a quiet black hole core be?"
+claim = "For static black holes with a regular centre, a triple-root inner horizon and matter obeying the weak and dominant energy conditions outside it, the ratio of outer to inner horizon radius has a strict positive lower bound above 1 that can be computed exactly and is approached but not exceeded."
+why = "Carries the 'stable, therefore limited' method to non-singular black holes and would restrict which quantum gravity cores are allowed."
+first = "Write the energy conditions as linear inequalities on the mass function and its first two derivatives, impose the triple root, and solve the resulting linear program with exact duals."
+kill = "A sequence of admissible profiles with the ratio tending to 1, or a proof that the conditions have no solution at all."
+closest = "Carballo-Rubio and others, Regular black holes without mass inflation instability (2205.13556), gives examples without an energy-condition bound. The bound is unsearched."
+descendant = false
+helps = ["T06", "T12", "T18", "T19"]
+scores = [1, 5, 5, 5, 1, 2, 3, 1]
+scorer_notes = ["False: a short pulse then dip in m'' within the energy conditions returns 2m=r arbitrarily close outside the triple root, so ratio tends to 1."]
+settled = true
+
+[[idea]]
+id = "T04-35"
+title = "Hidden ghosts inside pure-gravity regular black holes"
+claim = "Moonshot: in five-dimensional quasi-topological gravity with an infinite tower that removes the singularity, tensor-type ripples about the regular black hole have a kinetic term that changes sign somewhere between the centre and the outer horizon."
+why = "These are the first regular black holes from pure gravity. A ghost would mean singularity removal costs quantum stability."
+first = "First lemma: derive the quadratic tensor action for the cubic theory by computer algebra, check it in the Einstein limit, then extend it order by order and scan the published resummed solutions."
+kill = "A resummed solution with positive kinetic and gradient coefficients everywhere, derived by two independent routes."
+closest = "Bueno, Cano and Hennigar (2403.04827) and 2026 test-field ringdown papers. A targeted search did not find a gravitational perturbation or ghost analysis."
+descendant = false
+helps = ["T01", "T06", "T12", "T17"]
+scores = [3, 2, 3, 3, 3, 4, 4, 3]
+scorer_notes = ["Important stability question for resummed regular holes; one search found no tensor analysis. Quadratic action for infinite tower is demanding algebra."]
+
+[[idea]]
+id = "T04-36"
+title = "Do Planck-mass white hole remnants survive the light falling on them?"
+claim = "A white hole remnant of the size and lifetime proposed in loop gravity is destabilised by the accumulated blueshift of ordinary cosmic background radiation in far less than its claimed lifetime, for every initial black hole mass above 10^10 grams."
+why = "White hole remnants are offered as both dark matter and an end point of evaporation. This tests the idea against known astrophysics."
+first = "Apply the standard white hole instability shell calculation with the published remnant interior geometry and the redshift history of background photons, and compare time scales."
+kill = "The instability time exceeds the claimed remnant lifetime for some mass above 10^10 grams."
+closest = "Eardley (1974) on white hole instability; Bianchi, Christodoulou, D'Ambrosio, Haggard and Rovelli, White holes as remnants (2018). A photon-history calculation is unsearched."
+descendant = false
+helps = ["T12", "T13", "T14"]
+scores = [2, 3, 3, 2, 2, 3, 3, 2]
+scorer_notes = ["Remnant proposal's authors discuss instability already; outcome depends on the assumed quantum interior rather than a fixed calculation."]
+
+[[idea]]
+id = "T04-38"
+title = "Is there a smallest volume in loop quantum gravity?"
+claim = "For five-valent vertices, the smallest non-zero eigenvalue of the volume operator tends to zero as the largest spin grows, for at least one sign choice of the edge directions, so loop gravity has a smallest area but no smallest volume."
+why = "'Space comes in smallest chunks' is loop gravity's best known claim. This says which half of it is true beyond the simplest vertices."
+first = "Build the volume matrices exactly in rational arithmetic up to spin 25 per edge, bracket the smallest non-zero eigenvalue by Sturm counts, and fit its decay."
+kill = "The smallest non-zero eigenvalue stays above a positive constant for every sign choice, supported by a certified lower bound that does not fall with spin."
+closest = "Brunnemann and Rideout, Properties of the volume operator in loop quantum gravity (2007), saw sign-dependent behaviour numerically. A certified answer is unsearched."
+descendant = false
+helps = ["T17", "T18"]
+scores = [2, 4, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Brunnemann-Rideout already saw sign-dependent decrease numerically; exact spectra to spin 25 feasible, though the limit needs an analytic argument."]
+
+[[idea]]
+id = "T04-39"
+title = "Do loop cosmology's sky predictions survive a change of quantisation?"
+claim = "For the same bounce, inflaton potential and vacuum rule, two standard treatments of perturbations in loop cosmology, dressed metric and hybrid, predict opposite signs for the change in microwave background power below multipole 30 for at least one published vacuum choice."
+why = "Loop cosmology offers rare observable claims. If the sign depends on ordering choices, those claims are not yet predictions of the theory."
+first = "Integrate the background and mode equations of both schemes from the bounce with quadratic and Starobinsky potentials, then convert the primordial spectra to low multipoles."
+kill = "Both treatments agree in sign for every vacuum rule and potential tested, with step-size errors below 1%."
+closest = "Agullo, Ashtekar and others (dressed metric); Mena Marugan and others (hybrid). Comparisons exist in part; the sign audit is unsearched."
+descendant = false
+helps = ["T13", "T14", "T18"]
+scores = [2, 4, 3, 3, 2, 2, 2, 2]
+scorer_notes = ["Runnable, but sign dependence on vacuum choice is already widely discussed and quadratic or Starobinsky choices keep it model-bound."]
+
+[[idea]]
+id = "T04-40"
+title = "Is the new covariant theory behind the loop cosmology bounce healthy?"
+claim = "The cuscuton action that reproduces the loop cosmology expansion law exactly, coupled to one canonical scalar field, keeps positive kinetic and gradient terms for scalar and tensor ripples at every wavenumber right through the bounce. So the bounce has at least one healthy covariant parent theory."
+why = "Tests whether the bounce can come from a real spacetime theory, not only from a formula for an averaged universe."
+first = "Reproduce the published stability of a simpler cuscuton bounce. Then solve the constraint for the new potential symbolically and follow both scalar coefficients through peak density in a gauge regular at zero expansion."
+kill = "The scalar kinetic or gradient coefficient reaches zero or goes negative at some time and wavenumber, and this persists in a second gauge that is regular at the bounce."
+closest = "2609.35222 builds the action and defers its perturbations; 1802.06818 and 1911.06040 find other cuscuton bounces stable. This exact case was open in that paper; later work is unsearched."
+descendant = false
+helps = ["T06", "T14", "T17"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Concrete perturbation check; 1802.06818 and 1911.06040 make stability likely, and 2503.01992 warns of strong coupling."]
+
+[[idea]]
+id = "T04-41"
+title = "How unique is loop gravity's quantum geometry?"
+claim = "Moonshot: for the abelian theory in 2+1 dimensions, dropping only the requirement that the diffeomorphism-invariant vacuum carry well-defined fluxes leaves exactly two irreducible representations, the usual one and its flux dual."
+why = "The uniqueness of its quantum geometry is a main argument for loop gravity. Knowing its rivals shows what the theory assumes about nature."
+first = "First lemma: on one closed curve, classify positive diffeomorphism-invariant states on the exponentiated holonomy-flux algebra by listing invariant positive-definite functions."
+kill = "A third inequivalent diffeomorphism-invariant irreducible state, given by an explicit formula and positivity proof."
+closest = "Lewandowski, Okolow, Sahlmann and Thiemann uniqueness theorem (2005); Dittrich and Geiller, flux formulation (2014). The two-element classification is unsearched."
+descendant = false
+helps = ["T11", "T17"]
+scores = [2, 2, 4, 4, 3, 2, 3, 1]
+scorer_notes = ["Exactly two representations looks too neat; Koslowski-Sahlmann-type states suggest others. Rigorous classification is slow and only abelian."]
+
+[[idea]]
+id = "T04-42"
+title = "Can a lattice obey relativity's constraint algebra exactly?"
+claim = "Moonshot: no finite-range Hamiltonian constraint on a one-dimensional lattice with finitely many variables per site closes exactly on a finite-range momentum constraint while keeping at least one propagating mode in the continuum limit."
+why = "Would show that exact discrete general covariance needs either nonlocality or no local physics, a constraint on loop, lattice and Regge approaches at once."
+first = "First lemma: with two variables per site and nearest-neighbour polynomial constraints up to degree 4, compute all brackets by computer algebra and show the closure ideal forces zero local modes."
+kill = "An explicit closing pair of finite-range constraints with a propagating mode, checked on lattices of 4 to 8 sites."
+closest = "Bahr and Dittrich, Broken gauge symmetries and constraints in Regge calculus (2009), on nonlocal perfect actions. A finite-range no-go was not searched."
+descendant = false
+helps = ["T10", "T17", "T18"]
+scores = [3, 2, 3, 4, 3, 4, 3, 3]
+scorer_notes = ["Good obstruction question with a computable lemma, but the general finite-range theorem is far beyond degree-four scans."]
+
+[[idea]]
+id = "T04-43"
+title = "Does refining a spin foam cure its flatness problem?"
+claim = "Moonshot: in effective spin foam models with a fixed boundary, splitting the interior into n smaller cells raises the largest curvature that is not exponentially suppressed in proportion to the square root of n, so general relativity can return under refinement."
+why = "Flatness is the sharpest objection to spin foams. A clear scaling law would show whether the theory can contain gravity at all."
+first = "First lemma: on the three-simplex triangulation with one bulk triangle, code the constraint factor and area-angle action, then insert successive midpoint refinements under symmetry reduction."
+kill = "The maximum unsuppressed curvature stays constant or falls over refinements n = 1, 2, 4, 8."
+closest = "Asante, Dittrich and Haggard, Effective spin foam models (2004.07013); later work says the refinement limit may matter. The scaling law is unsearched."
+descendant = false
+helps = ["T03", "T10", "T18"]
+scores = [3, 2, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Refinement is the right question, but symmetry reduction and choice of refinement leave room to rescue; square-root law speculative."]
+
+[[idea]]
+id = "T04-44"
+title = "Do matter fields bring back the spikes in simplicial quantum gravity?"
+claim = "Adding any number of minimally coupled massless scalar fields to the single-vertex spike configurations of four-dimensional Lorentzian Regge gravity leaves the expectation value of every power of the bulk length finite."
+why = "Pure Lorentzian simplicial gravity seems to be free of a disease that ruined Euclidean models. This asks if ordinary matter reinstates it."
+first = "Integrate out the scalar at the bulk vertex exactly, expand its determinant at large bulk length, and repeat the published convergence analysis with the new power."
+kill = "A moment of the bulk length that diverges for some finite number of scalars after contour deformation."
+closest = "Borissova, Dittrich, Qu and Schiffer, Spikes and spines in 4D Lorentzian simplicial quantum gravity (2407.13601), pure gravity. A search found no scalar version."
+descendant = false
+helps = ["T09", "T17"]
+scores = [2, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Clear extension of 2407.13601; contour rotation probably keeps moments finite whatever power the determinant adds."]
+
+[[idea]]
+id = "T04-45"
+title = "Can three-dimensional quantum gravity have an arrow of time?"
+claim = "No splitting of the SU(2) 6j symbol into two conjugate parts, each with a single orientation phase at large spin and each solving the same three-term recursion, satisfies the pentagon identity, so orientation-fixed amplitudes lose triangulation independence."
+why = "Causal spin foams keep only one orientation. This tests whether that is compatible with the symmetry that makes the theory consistent."
+first = "Construct the second solution of the 6j recursion in exact arithmetic, form the two complex combinations, and evaluate the pentagon identity for all spins up to 6."
+kill = "One normalisation of the split amplitude for which the pentagon identity holds exactly for all tested spins."
+closest = "Livine and Oriti on implementing causality in spin foams (2003). The second-solution test of the pentagon identity is unsearched."
+descendant = false
+helps = ["T03", "T10", "T18"]
+scores = [2, 4, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Exact finite-spin check runs fast, but 'no splitting' ranges over normalisations, and it concerns three-dimensional gravity only."]
+
+[[idea]]
+id = "T04-47"
+title = "Is the spin foam fixed point just power counting?"
+claim = "The ultraviolet fixed point reported in the hypercuboid spin foam model near face-weight exponent 0.6 is reproduced within 10% by a toy weight that keeps only the total scaling degree of the amplitude and discards all geometric information."
+why = "This fixed point is the main evidence that spin foams have a continuum limit. An impostor match would remove it as evidence of geometry."
+first = "Reproduce the published coarse-graining step for the 2 by 2 by 2 by 2 cell by Monte Carlo, then swap the geometric determinant for a pure power of the same degree and rerun."
+kill = "The toy weight has no fixed point, or one more than 10% away, while the original is reproduced."
+closest = "Bahr and Steinhaus, Hypercuboidal renormalization in spin foam quantum gravity (1701.02311). An impostor weight was not found."
+descendant = false
+helps = ["T09", "T10", "T18"]
+scores = [2, 3, 4, 3, 4, 3, 3, 2]
+scorer_notes = ["Good impostor test of a cited fixed point (1701.02311); Monte Carlo reproduction is the uncertain step."]
+
+[[idea]]
+id = "T04-48"
+title = "Do area variables rescue a local measure for simplicial gravity?"
+claim = "In linearised area Regge gravity, the one-loop determinant for splitting a four-simplex into five factorises into a product of functions of single simplices, so a local measure invariant under this move exists, unlike in length Regge gravity."
+why = "The nonlocal measure is a known obstacle to a triangulation-independent four-dimensional theory. Changing variables is the obvious escape to test."
+first = "Compute the Hessian of the area action for the five-simplex split in exact arithmetic at 200 random geometries and test factorisation using cross-ratios of determinants."
+kill = "One exact set of geometries whose cross-ratio of determinants differs from 1."
+closest = "Dittrich, Kaminski and Steinhaus, Discretization independence implies non-locality in 4D discrete quantum gravity (2014), for lengths. The area version is unsearched."
+descendant = false
+helps = ["T03", "T10", "T17"]
+scores = [2, 4, 4, 5, 3, 2, 4, 2]
+scorer_notes = ["Exact-arithmetic factorisation test in the Dittrich-Kaminski-Steinhaus framework; clean either way but only linearised area Regge."]
+
+[[idea]]
+id = "T04-49"
+title = "Group field theory's phantom dark energy against real distances"
+claim = "The two-mode group field theory condensate, with its phantom phase and de Sitter end point, fits public DESI and supernova distances worse than a two-parameter dark energy fit by more than 6 chi-squared points for every allowed parameter choice."
+why = "It is a rare case where a discrete quantum gravity model draws an actual expansion curve. That curve can be tested now."
+first = "Code the published effective Friedmann equations, map their constants to matter density and crossing redshift, and fit the public distance likelihoods with a standard fit as control."
+kill = "A parameter choice that matches or beats the two-parameter fit within 6 points."
+closest = "Oriti and Pang, Late-time cosmic acceleration from quantum gravity (2502.12419). A likelihood fit was not seen in one search."
+descendant = false
+helps = ["T13", "T14"]
+scores = [2, 5, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["Easy fit of 2502.12419; no likelihood fit found, but a poor fit kills one tuned condensate model only."]
+
+[[idea]]
+id = "T04-50"
+title = "Does group field theory cosmology break down before it explains dark energy?"
+claim = "In the two-mode condensate model that gives late acceleration, the fluctuation-to-mean ratio that controls the mean-field approximation exceeds 1 before the predicted phantom phase begins, for all interaction strengths that place that phase near today."
+why = "If the approximation fails first, the dark energy result is not a result of the theory. The same test applies to other condensate models."
+first = "Linearise around the published condensate solution, solve the two-point equation for both modes along relational time, and compute the averaged ratio through the crossing."
+kill = "A parameter set with the ratio below 0.1 through the phantom crossing and present density near observation."
+closest = "Marchetti, Oriti, Pithis and Thurigen on mean-field validity in group field theory (2022 onwards). Applying it to the late-time two-mode model is unsearched."
+descendant = false
+helps = ["T10", "T14"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Audit of one condensate model; choice of averaging and couplings lets the model be rescued."]
+
+[[idea]]
+id = "T04-51"
+title = "Do any small tensor models escape tree-like or two-dimensional geometry?"
+claim = "Every rank-4 coloured tensor model with one bubble interaction of at most 8 vertices has, at large size, a critical exponent in the known list for trees, two-dimensional surfaces or their mixtures, so none gives a new three- or higher-dimensional continuum phase."
+why = "Tensor models were meant to do for four-dimensional gravity what matrices did for two. This closes or opens the simplest cases for good."
+first = "Enumerate all such bubbles up to colour symmetry, find the graphs with the most faces at each order by exhaustive gluing, and extract the exponent from the generating series."
+kill = "One bubble whose dominant series is algebraic with an exponent outside the known list, confirmed to order 12."
+closest = "Bonzom and Lionni, and Lionni's thesis on colored discrete spaces (2017), treat many cases. A complete table to 8 vertices was not searched."
+descendant = false
+helps = ["T03", "T09", "T10", "T18"]
+scores = [2, 3, 3, 4, 2, 2, 3, 2]
+scorer_notes = ["Bonzom and Lionni cover many cases; exhaustive eight-vertex classification of dominant graphs is heavy and the outcome mostly expected."]
+
+[[idea]]
+id = "T04-52"
+title = "How well do triangulations really measure dimension two at short distance?"
+claim = "The short-distance spectral dimension quoted for causal triangulations depends on the fitting formula: replacing the usual three-parameter form with other equally good three-parameter forms moves the extrapolated value by more than 0.5."
+why = "The value 2 is the most repeated agreement between rival quantum gravity programmes. This checks how much of it is data."
+first = "Generate three-dimensional causal triangulations of up to 30,000 simplices, measure return probabilities by random walks, and fit six smooth forms over the published range."
+kill = "All forms with acceptable fit agree within 0.5, with the known two-dimensional value recovered as a control."
+closest = "Ambjorn, Jurkiewicz and Loll (2005); Coumbe and Jurkiewicz reported 3/2 (2014); Cooperman's scaling analyses (1711.02685). A rival-form audit is unsearched."
+descendant = false
+helps = ["T03", "T18"]
+scores = [2, 4, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Feasible Monte Carlo audit in three dimensions, but doesn't test the quoted four-dimensional value; Coumbe-Jurkiewicz already found 3/2."]
+
+[[idea]]
+id = "T04-53"
+title = "Would branched polymers pass the quantum Ricci curvature test for a sphere?"
+claim = "In two dimensions, there is a random tree-like or tree-decorated graph ensemble with no smooth continuum limit whose averaged quantum Ricci curvature profile matches that of a constant-curvature sphere within published fitting error."
+why = "Positive average curvature is now cited as evidence for an emergent de Sitter universe. An impostor would show what that evidence is worth."
+first = "Implement the sphere-distance curvature profile, reproduce the flat torus and sphere controls, then scan a one-parameter family of tree-decorated graphs for a match."
+kill = "No member of a family of at least 20 ensembles fits the sphere profile over the published distance range."
+closest = "Klitgaard and Loll, Introducing quantum Ricci curvature (2018) and follow-ups on two-dimensional quantum gravity. A deliberate impostor search is unsearched."
+descendant = false
+helps = ["T03", "T10", "T18"]
+scores = [2, 4, 3, 3, 2, 3, 3, 3]
+scorer_notes = ["Two-dimensional random geometries without a classical limit already fit sphere profiles in Loll's work, and a tunable family makes the match easy to arrange."]
+
+[[idea]]
+id = "T04-54"
+title = "Can Horava gravity flow to relativity once matter is present?"
+claim = "Moonshot: adding Standard Model-like numbers of anisotropic free fields to projectable Horava gravity in 3+1 dimensions leaves no asymptotically free trajectory that ends with a gravity-sector Lorentz violation below current gravitational-wave limits."
+why = "Horava gravity is a renormalisable non-string rival. This asks if it can reach the observed world with matter included."
+first = "First lemma: reproduce the published pure-gravity fixed points from the available beta functions, add the free-field contributions from heat kernels, and recount the asymptotically free points."
+kill = "One trajectory with the full matter content reaching the allowed infrared window without a pole in any coupling."
+closest = "Barvinsky, Kurov and Sibiryakov on beta functions of projectable Horava gravity in 3+1 dimensions (from 2022). The matter-loaded trajectory scan is unsearched."
+descendant = false
+helps = ["T01", "T16", "T17"]
+scores = [3, 2, 2, 2, 3, 3, 3, 2]
+scorer_notes = ["Requires marginal matter contributions, a large coupling scan and infrared control; the projectable theory's infrared strong coupling muddies any kill."]

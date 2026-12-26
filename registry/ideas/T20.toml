@@ -1,0 +1,602 @@
+# T20 Cross-field bridges. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T20-01"
+title = "An ocean-wave theorem that caps how fast a black hole can feed a growing field"
+claim = "Carry Howard's 1961 semicircle theorem for shear flows to spinning black holes. For a free scalar of any mass on any stationary, axisymmetric background with a horizon, the frame-dragging speed plays the part of the flow profile. Every growing mode with angular number m has its complex frequency inside the half-disc centred at m*Omega/2 with radius m*Omega/2, where Omega is the horizon's spin rate."
+why = "A building block. One rule for all axion superradiance limits, holding even with rings of matter around the hole and with no need to separate variables."
+first = "Write the wave equation as (w - m*Omega(r,theta))^2/N^2 = positive terms, multiply by the conjugate field, integrate, and split real and imaginary parts as Howard did. Check the horizon and infinity boundary terms."
+kill = "One converged growing mode outside the half-disc, or a boundary term that doesn't vanish for a growing mode. Test against published Kerr scalar growth rates (maximum near 1.5e-7/M) and rotating stars with ergoregions."
+closest = "Howard's 1961 theorem; Dolan's Kerr growth rates; 'The extremal black hole bomb' (0912.1780). One search found no paper joining them."
+descendant = false
+helps = ["T06", "T12", "T15", "T16"]
+scores = [1, 5, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["I checked the Howard argument: it works if 0<=Omega<=horizon value, so rotating rings need care. No prior found (Dolan, Hod 0912.1780).", "Derivation works in a few lines and horizon terms vanish for growing modes. Bound is weak: roughly 0.1/M against true 1.5e-7/M. Closest: Hod 1606.02306 and 2405.01003 on mass bounds; no semicircle version found.", "Howard's steps go through; growing modes kill boundary terms. Needs maximum frame dragging, not horizon spin, when matter rings are present. Bound is about a million times weaker than Kerr rates (0705.2880)."]
+
+[[idea]]
+id = "T20-02"
+title = "Many kinds of light force exponentially many particles, if gravity is the weakest force"
+claim = "Carry sphere covering from geometry to the weak gravity conjecture. If N photons obey the convex hull form and no light particle has charge-to-mass ratio above z (in black hole units), at least exp(N/(2z^2)) charged species are needed. If they all lie below gravity's species cut-off, that cut-off is at most the Planck mass times exp(-N/(4z^2))."
+why = "Turns a charge condition into a ceiling on how many separate electromagnetisms can coexist with high-scale gravity. That would constrain whole classes of string-like models."
+first = "Prove that a polytope containing the unit ball with vertices at radius z needs that many vertices, using the spherical cap area bound. Then add the species count and state when heavy black holes may stand in for particles."
+kill = "A consistent string vacuum with N above 2z^2 whose light charged states are fewer than the bound, with no black hole states helping. Heterotic vacua on tori are the first test."
+closest = "Cheung-Remmen on the convex hull; Lanza 2505.03868 on the cost of checking it. One search found no covering bound."
+descendant = false
+helps = ["T02", "T17", "T01"]
+scores = [3, 5, 3, 5, 3, 3, 2, 3]
+scorer_notes = ["Cap-area proof looks correct and short; Cheung-Remmen and Lanza 2505.03868 do not state it. Extremal black holes saturating the hull are the loophole.", "Cap-area bound is right and short. But light charged states usually have huge charge-to-mass ratio, making it nearly empty, and black holes can fill the hull. Closest: Cheung-Remmen 1402.2287; no covering bound found.", "Cap covering proof is right, no earlier covering bound found near 1402.2287. But no upper limit on z exists, string ranks are small and infinite towers satisfy it easily, so it rarely bites."]
+
+[[idea]]
+id = "T20-03"
+title = "Healthy five-dimensional supergravity is secretly a theorem in combinatorics"
+claim = "Carry Braenden and Huh's Lorentzian polynomials to 5D supergravity. When the scalar region is a simplicial cone, positive kinetic energy throughout it holds exactly when the cubic Chern-Simons form is a Lorentzian polynomial. So the set of non-zero couplings must be M-convex, which bans many integer coupling patterns that look fine one coupling at a time."
+why = "Gives an exact, checkable health test for a class of gravity-plus-gauge theories and shows which integer coupling tables can't exist."
+first = "Prove the equivalence: Lorentzian means the Hessian has one positive eigenvalue across the cone, which is the sign condition on the gauge kinetic matrix. Then list all small integer tables with up to four vectors."
+kill = "A cubic form with positive kinetic energy across the open cone whose support isn't M-convex, or a published Calabi-Yau example in a simplicial cone that fails the test. Boundary cases must be handled exactly."
+closest = "Braenden-Huh on Lorentzian polynomials; standard very special geometry. One search found no paper linking M-convexity to supergravity."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [2, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Near-direct Hessian-signature equivalence, exact and short; Branden-Huh and very special geometry not linked in search. Negative couplings need care.", "Restates known kinetic positivity; M-convex support is the new part. Two-vector sign checks support it. Closest: Lorentzian polynomials on cones 2304.13203 and 5D swampland 2004.14401, neither making this link.", "Branden-Huh already make intersection volume polynomials Lorentzian, so the string side is known. The supergravity equivalence looks true and short; simplicial cones limit it. No supergravity paper found."]
+
+[[idea]]
+id = "T20-04"
+title = "Do three lepton families hide what elastic scattering tests can't see?"
+claim = "Carry the theory of positive but non-decomposable maps from quantum information into effective field theory. For dimension-eight contact terms of right-handed charged leptons, tests using unentangled flavour states equal the full positivity bounds for two families but are strictly weaker for three. An explicit rational coefficient set proves it."
+why = "Elastic positivity is a common filter on theories beyond the Standard Model. This decides whether it has a blind spot at nature's own family number once the leptons' identity is respected."
+first = "Write the forward amplitude as a Hermitian biquadratic form with the lepton exchange symmetry. For two families use Stormer's theorem. For three, symmetrise Choi-type maps and seek an exact dual certificate by semidefinite programme."
+kill = "A proof that exchange symmetry makes every elastically positive form at three families a sum of direct and crossed heavy exchanges."
+closest = "Li et al. 2101.01191 show elastic bounds are incomplete for three or more modes in general; Remmen and Rodd 2004.02885 give elastic flavour bounds. The exact lepton statement wasn't found in two searches."
+descendant = false
+helps = ["T01", "T08", "T09", "T18"]
+scores = [2, 4, 5, 5, 3, 3, 4, 3]
+scorer_notes = ["2101.01191 shows three-family elastic bounds are generally incomplete; exact right-handed lepton gap with Choi-type certificate was not found.", "2101.01191 already says elastic bounds are incomplete for three generations, so only the identical-lepton exchange-symmetric case is new. Semidefinite search is easy and gives an exact rational witness. Modest payoff.", "2101.01191 already shows elastic bounds fall short for three flavours in general and mentions entangled states. The exchange-symmetric lepton case is a sharp yes/no with rational certificates, but physically narrow."]
+
+[[idea]]
+id = "T20-05"
+title = "Two 16-dimensional doughnuts that no four-particle collision can tell apart"
+claim = "Carry Milnor's two isospectral 16-tori (E8+E8 and D16+) and Siegel theta series to extra-dimensional gravity. Summed over all momentum states with given masses and mutual angles, every tree collision of up to four Kaluza-Klein particles is identical on the two shapes. Five-particle collisions are the first that differ."
+why = "Shows exactly how much scattering data is needed to see the shape of extra dimensions, using the same two lattices that define the heterotic strings."
+first = "Show an n-particle tree amplitude depends on hidden momenta only through their matrix of dot products, which has rank at most n-1. Then use equality of theta series up to degree three and their known difference at degree four."
+kill = "A three- or four-particle summed rate that differs between the tori, or a proof that the five-particle difference cancels in every amplitude."
+closest = "Hamilton 2008.01043 does harmonic maps, with the same split at degree four; Rabadan-Shiu hep-th/0212144 discuss four-dimensional pairs. Not found for scattering."
+descendant = false
+helps = ["T02", "T03", "T17"]
+scores = [2, 5, 4, 5, 4, 2, 2, 2]
+scorer_notes = ["Short proof via Gram rank and degree-4 Schottky difference; looks true. Hamilton 2008.01043 is the analogue; hep-th/0212144 only discusses interactions.", "True from rank counting plus known genus-four theta difference. Summing over all momentum states is not a real measurement. Closest 2008.01043 and hep-th/0212144, which already says interactions distinguish isospectral shapes.", "Gram rank three plus equal theta series to degree three is right. Hamilton 2008.01043 has the harmonic-map analogue; nothing on scattering found. Pretty, but inclusive toroidal sums aren't an observable anyone uses."]
+
+[[idea]]
+id = "T20-06"
+title = "Can you hear the shape of four extra dimensions if you let the notes interact?"
+claim = "Conway and Sloane's family of four-dimensional flat tori share every particle mass but have different shapes. Three-particle couplings of the massive gravitons already tell each such pair apart: the count of momentum triples adding to zero with given lengths differs at a finite, computable level for every member of the family."
+why = "Masses alone can't identify extra dimensions; this asks whether the simplest interaction always can. A building block for reading geometry from spectra."
+first = "Take the integer Gram matrices of the Conway-Sloane pairs, count triples of dual vectors by their three lengths in exact arithmetic, and find the first mismatch. Then turn the pattern into a proof for the family."
+kill = "One inequivalent pair in the family whose triple counts agree at every level, shown by equality of the matching modular forms up to the Sturm bound."
+closest = "Rabadan-Shiu, (Re)constructing Dimensions, hep-th/0212144, on isospectral pairs in string theory. Three-point test unsearched."
+descendant = false
+helps = ["T02", "T18"]
+scores = [1, 5, 4, 5, 1, 2, 2, 2]
+scorer_notes = ["Cervino-Hein 0910.2127 prove degree-two invariant Theta_1,1 differs for every pair; it depends only on triple-length counts."]
+settled = true
+
+[[idea]]
+id = "T20-07"
+title = "The best way to pack spheres is also where eight extra dimensions want to settle"
+claim = "Carry the 2022 universal optimality theorem for the E8 and Leech lattices to vacuum energy. On a flat 8-torus or 24-torus of fixed volume, one-loop Casimir energy from fields whose boson-minus-fermion heat trace has one sign is globally extremal at the E8 or Leech shape: a minimum if fermions win at every scale, a maximum if bosons win."
+why = "An exact, global answer for all shape directions of extra dimensions at once, where usual studies scan two or three. It says nothing about the overall size."
+first = "Write the energy as a sum over lattice vectors of a mixture of Gaussians in length squared, with sign set by the heat trace. Apply the theorem of Cohn, Kumar, Miller, Radchenko and Viazovska directly."
+kill = "A unit-volume lattice with lower energy than E8 in a fermion-dominated spectrum, found numerically, or a sign error in the image sum. The two-torus (hexagonal) case is the control."
+closest = "Cohn et al. on universal optimality; Casimir papers on two-tori; a 2026 no-go for stable Casimir tori in 2610.27058 needs opening first."
+descendant = false
+helps = ["T02", "T07", "T14"]
+scores = [2, 5, 3, 5, 3, 3, 2, 2]
+scorer_notes = ["Almost immediate corollary of Cohn et al. universal optimality; search found no Casimir version. Volume modulus left untouched."]
+
+[[idea]]
+id = "T20-08"
+title = "A topological audit that shows when a list of possible vacua is missing one"
+claim = "Carry equivariant Morse theory to unified Higgs potentials. The orbits of extrema must obey polynomial identities set by the topology of the field sphere and the unbroken groups. Applied to published vacuum lists for SU(5) with 24+5, SO(10) with 45+16 and Pati-Salam, at least one list violates its identity and so omits an extremum."
+why = "A referee for claims that 'our world is the lowest vacuum' in unified theories. It can prove a list is incomplete without finding the missing item."
+first = "Compute the equivariant Poincare series for SU(5) with a single 24 on the unit field sphere. Check it against the full known list of extremal orbits, including three-eigenvalue ones, then plant a deletion and confirm it is caught."
+kill = "Every published list tested satisfies the identities with correct Morse indices. Then the claim is false and the lists earn a completeness check."
+closest = "Atiyah-Bott methods; Michel on symmetry breaking orbits; Bradlow-Wilkin review 1308.1460 for Higgs bundles. One search found no unified-theory use."
+descendant = false
+helps = ["T07", "T08", "T18"]
+scores = [2, 3, 4, 4, 3, 2, 3, 3]
+scorer_notes = ["Method is sound with plantable deletion, but indices are often unpublished and Morse relations are inequalities unless perfect."]
+
+[[idea]]
+id = "T20-09"
+title = "The string landscape has small vacuum energies that no local process can reach"
+claim = "Carry the hardness of number partitioning to the Bousso-Polchinski landscape. If each step may change at most k fluxes, a descent through n random fluxes typically stalls at vacuum energy near n^-k in Planck units, though values near 2^-n exist. Reaching 1e-120 by differencing-type rearrangement would need hundreds of millions of fluxes, not hundreds."
+why = "Separates 'a vacuum like ours exists' from 'physics can find it', which is what a landscape explanation of dark energy needs."
+first = "Simulate k = 1, 2, 3 flux descents for n up to 2,000 with exact integers, planting one reachable tiny value as a control. Prove the n^-k stall for k = 1 as the first lemma."
+kill = "The k = 1 stall scale falls faster than any fixed power of 1/n, or tunnelling through negative-energy barriers reaches exponentially small values in polynomially many steps."
+closest = "Denef-Douglas hep-th/0602072 (NP-hardness); Bao, Bousso, Jordan, Lackey 1706.08503 (fast algorithms); Gamarnik-Kizildag on partition barriers."
+descendant = false
+helps = ["T02", "T14", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Interesting local-search stall, but vacuum dynamics needs a reachability model; Denef-Douglas and 1706.08503 cover complexity. The power law for k=1 is testable."]
+
+[[idea]]
+id = "T20-10"
+title = "Exact string counting says merging always beats splitting, down to the last integer"
+claim = "Carry Bessenrodt-Ono type partition inequalities to black hole counting. For half-supersymmetric heterotic states with positive momentum n and winding w, the exact degeneracy p24(nw+1) obeys p24(n1w1+1)*p24(n2w2+1) < p24((n1+n2)(w1+w2)+1) for all positive integers, though the leading entropies tie when charges are parallel."
+why = "Tests at the exact integer level whether entropy favours one object over two, where the classical formula gives a tie. A building block for black hole counting."
+first = "Use Rademacher's exact series for 1/eta^24 with an explicit error bound to reduce the claim to finitely many cases, then check those with exact integers. A quick check for charges up to 20 found no failure."
+kill = "One positive charge pair that breaks the inequality in exact integers. Pairs with a zero charge already fail, so they mark the edge of the claim."
+closest = "Bessenrodt-Ono on ordinary partitions; Dabholkar and co-workers on half-BPS counting. This inequality is unsearched."
+descendant = false
+helps = ["T12", "T02", "T18"]
+scores = [1, 5, 5, 5, 3, 1, 3, 1]
+scorer_notes = ["Finite check plus Rademacher bound gives a proof; close to published k-coloured Bessenrodt-Ono inequalities, modest physics."]
+
+[[idea]]
+id = "T20-11"
+title = "Particle charges that pass every clock-arithmetic test but can't exist"
+claim = "Carry failures of the Hasse principle from number theory to anomaly cancellation. There is a set of four fermion multiplicities for which the gravitational and cubic U(1) anomaly equations have solutions modulo every integer and in the real numbers, but no non-zero whole-number charges. Every discrete Z_N version is then allowed while the continuous force is impossible."
+why = "Shows that checking anomalies one modulus at a time can't certify a gauge force. A small exact warning for model scans."
+first = "Four multiplicities give a plane cubic curve. Scan small sets, test each prime of bad reduction, and use a 3-descent to prove there is no rational point on a locally solvable case."
+kill = "A proof that the linear condition always supplies a rational point, or that every locally solvable four-multiplicity curve in the family has one."
+closest = "Selmer's curve 3x^3+4y^3+5z^3=0; Costa-Dobrescu-Fox and Allanach and co-workers on integer anomaly solutions. The Hasse failure is unsearched."
+descendant = false
+helps = ["T08", "T17", "T18"]
+scores = [2, 4, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Gripaios-Nguyen 2508.11583 discusses the Hasse principle generally but gives no four-multiplicity counterexample; genus-one failures are plausible and provable."]
+
+[[idea]]
+id = "T20-12"
+title = "Protecting the axion is a shortest-vector problem from cryptography"
+claim = "The lowest-dimension operator that spoils an axion's symmetry is the shortest non-zero vector, in sum-of-entries length, of a lattice set by the discrete charges. Minkowski's theorem then says a Z_N gauge symmetry acting on k scalars protects to dimension 10 only if N is at least about 10^k/k!, however cleverly the charges are chosen."
+why = "Gives one certified floor on the size of the symmetry that any solution of the strong CP problem of this type needs, instead of model-by-model checks."
+first = "Write allowed operators as integer vectors with zero charge modulo N, remove those that keep the axion symmetry, and apply Minkowski to the cross-polytope. Confirm by exhaustive search for k = 2 and 3."
+kill = "An anomaly-free charge choice with N below the floor that forbids every symmetry-breaking operator under dimension 10, or a floor so weak that it excludes no published model."
+closest = "Published Z_N quality models such as 2510.17370 and 2603.03631. One search found no geometry-of-numbers treatment."
+descendant = false
+helps = ["T08", "T02", "T18"]
+scores = [2, 5, 4, 5, 1, 2, 3, 2]
+scorer_notes = ["Minkowski gives the bound in a line; no such treatment found (nearest 2510.17370). Shortest vector may be axion-neutral, so wording needs repair.", "False as stated. Z_10 with two scalars of equal charge: phi1 phi2* keeps the axion symmetry and breaking starts at dimension 10, yet the floor demands N of 50. The shortest vector may be symmetry-preserving.", "False as stated: Z10 with charges 1 and -1 on two scalars has first symmetry-breaking operator at dimension 10, below the claimed floor of 50. Symmetry-keeping short vectors defeat Minkowski's bound."]
+settled = true
+
+[[idea]]
+id = "T20-13"
+title = "Any force law can come from a hidden dimension, until energy must be positive"
+claim = "Carry Krein's theory of vibrating strings to braneworld gravity. Nearly any positive tower of massive gravitons on a brane is the spectrum of some warped fifth dimension, so torsion-balance data alone can't disprove one. Requiring the null energy condition, which makes the warp exponent concave, leaves a strict subset described by explicit inequalities between masses and couplings."
+why = "Turns short-range gravity data into a test of hidden geometry plus energy positivity, not just a list of force ranges."
+first = "Map the graviton equation to a Krein string whose mass density is a power of the warp factor. Reconstruct the string from a two-mass tower and compute the sign of the second derivative of the warp exponent."
+kill = "A tower that breaks the inequalities yet comes from a brane solution obeying the null energy condition, or a proof that the condition excludes no spectral measure at all."
+closest = "Randall-Sundrum gravity; Krein's inverse spectral theorem. One search found no paper that joins them with the energy condition."
+descendant = false
+helps = ["T16", "T01", "T03", "T02"]
+scores = [3, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Nice inverse-spectral idea with exact checks; concavity may translate into messy or empty conditions on finite towers."]
+
+[[idea]]
+id = "T20-14"
+title = "Would classical gravity cap the size of a quantum computer?"
+claim = "Carry the noise that classical gravity must make, whose correlations fall as 1/distance, to error correction. For a flat surface code of width L, this noise is exactly marginal: logical errors still fall as exp(-cL), but c is reduced by a set factor. For three-dimensional codes with volume-like protection, it wins and sets a largest useful size."
+why = "If classical gravity left a fingerprint on large quantum machines, it would be a new way to ask whether gravity is quantum."
+first = "Take Gaussian dephasing with covariance proportional to 1/r. Bound the chance of a fixed phase shift averaged over a line of length L, then compare with matching-decoder simulations for L up to 25."
+kill = "Logical errors in the flat code stop falling exponentially with L for weak 1/r noise, or the three-dimensional codes keep their full protection."
+closest = "Novais-Mucciolo 1209.2157 and Hutter-Loss 1402.3108 on bath-correlated surface codes. No gravity version found in one search."
+descendant = false
+helps = ["T05", "T11", "T10"]
+scores = [2, 4, 3, 3, 3, 2, 3, 1]
+scorer_notes = ["Line capacity suggests L/log L suppression, so exact marginality looks wrong. Any 1/r noise mimics it and actual strength is negligible."]
+
+[[idea]]
+id = "T20-16"
+title = "Does a tidy big bang pick out string theory's couplings?"
+claim = "Near a singularity, gravity plus a dilaton and form fields bounces like a ball in a hyperbolic billiard. As the dilaton coupling varies in 4D Einstein-Maxwell-dilaton gravity, the billiard's reflection group is arithmetic only at finitely many couplings, and every one of these appears in a string or Kaluza-Klein theory."
+why = "If chaos near the big bang had hidden number theory only for string-derived couplings, that would be a new uniqueness clue. If not, a neat idea dies cleanly."
+first = "Compute the wall angles as functions of the coupling, list values where all angles are pi over an integer, and apply Vinberg's arithmeticity test. Recover the known pure-gravity modular group first."
+kill = "One coupling that gives an arithmetic reflection group and that no known reduction produces. This can be decided from the finite list."
+closest = "Damour-Henneaux-Nicolai billiards; Hartnoll-Yang 2502.02661; De Clerck-Hartnoll-Yang 2507.08788. The scan over couplings is unsearched."
+descendant = false
+helps = ["T14", "T02", "T04"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Wall angles give only a^2=0,1/3,1,3 in a quick check, matching known theories. hep-th/0206125 classifies tuned billiards, not arithmeticity by coupling.", "Decidable from a finite list of angles, but a match to string couplings would be weak evidence since few couplings exist. Closest: hep-th/0306280, Henneaux-Julia hep-th/0304233 and 0805.3793.", "Wall angles are simple functions of the coupling, so the list is quick; hep-th/0304233 and hep-th/0212256 cover the string cases. Any match is a small-number coincidence, not evidence for uniqueness."]
+
+[[idea]]
+id = "T20-17"
+title = "Gravity puts a floor on how much entanglement empty space can lend unnoticed"
+claim = "In ordinary quantum field theory the vacuum can lend any amount of entanglement with no detectable change (embezzlement). With the horizon entropy S as a cap, lending one shared qubit pair must disturb the lender by at least a constant times 1/S in trace distance. For a solar-mass horizon that is about 1e-77."
+why = "Carries a quantum information task to horizon entropy. It turns 'gravity makes entanglement finite' into one number with units."
+first = "Prove a continuity bound for a lender whose entropy, not dimension, is at most S, using an energy or modular-Hamiltonian constraint. Compare with the van Dam-Hayden state at matching entropy."
+kill = "A state with entropy at most S that lends a pair with disturbance well below 1/S, even under the added constraint."
+closest = "van Luijk, Stottmeister, Werner, Wilming 2401.07292 show vacuum embezzlement and conjecture that gravity blocks it. No numerical floor found."
+descendant = false
+helps = ["T11", "T12", "T03"]
+scores = [2, 4, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["Entropy-only floor follows from a short rank-shift argument, matching van Dam-Hayden; gravity enters only by assuming finite entropy.", "Shift argument in modular energy gives a floor of order 1/S even without extra constraints, so likely provable fast. van Dam-Hayden and 2401.07292 are the base. Gravity enters only as an entropy cap; 1e-77 is unobservable.", "Log-spectrum argument with entropy at most S gives a 1/S floor in a few lines, so likely true but easy; the gravity content is just an assumed cap. Closest 2401.07292; no floor found."]
+
+[[idea]]
+id = "T20-18"
+title = "Every scrap of matter over antimatter has a minimum price in entropy"
+claim = "Carry chemical reaction network theory and Pinsker's inequality to the early universe. Any classical network of decays and scatterings that respects unitarity has one attracting equilibrium at fixed temperature, even with CP violation. To freeze in an asymmetry eta per particle with CP asymmetry at most eps, it must produce at least (eta/eps)^2/2 of entropy per particle."
+why = "One inequality covering unified, leptogenesis and hidden-sector models of the matter excess, instead of one Boltzmann code per model. A building block."
+first = "Write unitarity as complex balance of the network, use relative entropy as the falling function, and bound the asymmetry source by eps times the distance from equilibrium. Test on the textbook two-state decay model."
+kill = "A unitary network with two attracting states at fixed temperature, or a published leptogenesis solution that makes its asymmetry with less entropy than the bound."
+closest = "Dolgov on cyclic balance; Horn-Jackson and Feinberg on complex balance. One search found no paper applying network theory to baryogenesis."
+descendant = false
+helps = ["T08", "T07", "T14", "T12"]
+scores = [2, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Cauchy-Schwarz style argument looks workable; washout with many inverse decays may alter the constant. Search found no general entropy bound."]
+
+[[idea]]
+id = "T20-19"
+title = "Gravity supplies the reference beam that fixes a hidden quantum phase"
+claim = "In elastic scattering, some different amplitudes give identical cross-sections at one energy (Crichton's ambiguity). Adding single-graviton exchange, with its known 1/t forward peak, lifts every such pair with finitely many altered partial waves: no two unitary amplitudes can share the full cross-section once the coupling G*s is non-zero."
+why = "Carries holography's reference-beam idea to scattering theory. It asks if gravity, unlike short-range forces, makes the quantum amplitude measurable in full."
+first = "Take Crichton's explicit three-wave pair, add the tree graviton term with an eikonal phase, and expand the cross-section difference near t = 0 in powers of G*s."
+kill = "A continuous or discrete pair of unitary amplitudes, both with the same graviton pole, whose cross-sections agree at all angles."
+closest = "Crichton 1966, who already used Coulomb interference for a few waves; 2004.11156 bounds the ambiguity at two. Graviton version unsearched beyond one query."
+descendant = false
+helps = ["T01", "T09", "T11"]
+scores = [1, 4, 4, 4, 3, 2, 2, 3]
+scorer_notes = ["Interference with a known pole should fix phases by short algebra, as Coulomb does; useful but close to old Coulomb-nuclear arguments."]
+
+[[idea]]
+id = "T20-20"
+title = "Is flat spacetime an extreme point among all possible causal orders?"
+claim = "Carry flag algebras from extremal graph theory to causal sets. Among all large partial orders whose share of related pairs equals that of a 4D Minkowski diamond (1/10), and whose interval counts match to size three, a finite set of semidefinite inequalities leaves only orders with Minkowski's density of four-element chains."
+why = "If order statistics alone forced flat-space values, it would explain why spacetime appears without putting geometry in. If they don't, we get explicit impostors."
+first = "First lemma: with only the pair density fixed, compute the exact range of three-chain density by a flag semidefinite program and see where the 4D Minkowski value sits."
+kill = "An explicit limit order that matches the pair and interval data but has a four-chain density more than 1% from Minkowski's. A layered or mixed order is the likely culprit."
+closest = "Limits of posets by Hladky and co-workers; Meyer on chain counts in Minkowski space; Razborov's flag algebras. One search found no joint use."
+descendant = false
+helps = ["T04", "T18"]
+scores = [2, 3, 4, 4, 3, 2, 3, 3]
+scorer_notes = ["Finitely many densities almost surely don't force Minkowski's four-chain value; explicit impostor likely. Sharp test, weak physical reach."]
+
+[[idea]]
+id = "T20-21"
+title = "A voting paradox that forbids smooth zooming-out in gauge theory"
+claim = "Carry Chichilnisky's topological social choice theorem to renormalisation. No continuous rule can average two or more compact-group link variables or vacuum directions into one while treating them equally, covariantly, and returning the common value when all agree. So every exact, symmetric block-spin step in a compact lattice gauge theory has singular field configurations."
+why = "Explains in one theorem why real-space zooming-out meets defects. It applies to all unified gauge groups and their vacuum manifolds."
+first = "For SU(2), restrict the averaging rule to pairs and compute its effect on the third homotopy group: symmetry plus unanimity needs an integer equal to one half. Then extend to any compact connected non-trivial group."
+kill = "A continuous, symmetric, unanimous averaging map on a compact non-trivial connected Lie group, or a standard symmetric blocking scheme that turns out to be continuous everywhere."
+closest = "Chichilnisky and Heal on social choice; van Enter-Fernandez-Sokal on ill-defined RG maps; Brower-Swendsen style blocking. The link is unsearched."
+descendant = false
+helps = ["T09", "T07", "T04"]
+scores = [1, 5, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Homotopy degree proof works at once (2k=1), but it is Eckmann-Chichilnisky restated; singular blocking maps are already familiar to practitioners."]
+
+[[idea]]
+id = "T20-22"
+title = "Newton's polygons put a hard limit on how many string vacua a formula can hide"
+claim = "Carry the Bernstein-Kushnirenko theorem to flux compactifications. For the standard two-modulus IIA potential with flux, curvature, D6-branes and orientifold planes, the number of isolated extrema at generic coefficients is at most a small mixed volume, computable by hand. No choice of flux gives more than two physical extrema with positive energy."
+why = "Replaces open-ended vacuum hunting by a proved ceiling for a whole class of potentials. A building block, not a landscape claim."
+first = "Write the potential as a Laurent polynomial in volume and dilaton, list the exponents, compute the mixed volume of the two gradient equations, then use certified root isolation to count positive solutions."
+kill = "A flux choice with three or more isolated positive-energy extrema at positive volume and coupling, certified by interval Newton. The test must recover known AdS solutions first."
+closest = "Hertzberg-Kachru-Taylor-Tegmark on two-modulus no-goes; Bernstein's theorem; Khovanskii on fewnomials. This count is unsearched."
+descendant = false
+helps = ["T02", "T07", "T18"]
+scores = [1, 5, 5, 5, 3, 2, 3, 2]
+scorer_notes = ["Mixed-volume count is a hand calculation and certified roots decide it; one two-modulus potential only."]
+
+[[idea]]
+id = "T20-23"
+title = "Turbulence mathematics gives a certified limit on string theory's bursts of acceleration"
+claim = "Carry the auxiliary-function method used to bound turbulent flows to rolling scalar fields. In flat 4D cosmologies whose potential is a sum of at most two positive exponentials with slopes from single-flux or curvature terms in 10 or 11 dimensions, each trajectory accelerates for less than one e-fold in total, proved by sum-of-squares certificates."
+why = "Shows with proof, not scans, how much cosmic acceleration the simplest higher-dimensional gravity can give. Dark energy needs roughly this much."
+first = "Use bounded variables so the flow is polynomial on a disc. Seek a polynomial whose decrease pays for acceleration, by semidefinite programming, starting with one exponential where the exact answer is known."
+kill = "A trajectory with more than one e-fold of acceleration for slopes on the list, found by direct integration, or exact single-exponential results above one."
+closest = "Townsend-Wohlfarth; Shiu-Tonioni-Tran 2303.03418; 2308.15035 calls the general bound open; 2610.04858 finds about 40 e-folds in a richer model. Certificates not found."
+descendant = false
+helps = ["T02", "T13", "T14", "T18"]
+scores = [3, 3, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Decisive either way by trajectory or certificate; effective slope from two exponentials may well exceed one e-fold."]
+
+[[idea]]
+id = "T20-24"
+title = "Is a dying black hole as steady as thermodynamics allows?"
+claim = "Carry the thermodynamic uncertainty relation from tiny engines to Hawking radiation. For a non-rotating hole radiating into empty space, the variance of energy lost times the entropy produced, over the squared mean loss, is at least 2 for massless fields of spin 0, 1/2, 1 and 2, and never above 6. Black holes are close to the best possible trade-off."
+why = "Tests whether horizons obey a modern law of non-equilibrium physics, and gives a benchmark for impostor horizons."
+first = "Compute transmission factors for each spin, then the mean and variance of energy flux from boson and fermion counting statistics. Take the entropy production from Page's ratios. One afternoon of numerics."
+kill = "Any spin giving a value below 2 breaks the classical bound; any value above 6 ends the near-optimal claim. A plain blackbody with the same formulae is the control."
+closest = "Page and Zurek on entropy of evaporation; Barato-Seifert on uncertainty relations. One search found no paper joining them."
+descendant = false
+helps = ["T12", "T10", "T05"]
+scores = [1, 5, 4, 3, 3, 2, 3, 1]
+scorer_notes = ["Afternoon of greybody numerics with sharp numbers; no paper found joining them, but upper limit 6 is tuned and payoff minimal."]
+
+[[idea]]
+id = "T20-25"
+title = "Light can move causally in a medium whose energy has no floor"
+claim = "Carry hyperbolic polynomial theory to electrodynamics with two light cones. There are constant area-metric backgrounds in which all light propagates causally (the quartic wave polynomial is hyperbolic) yet no conserved field energy, even after adding a total derivative term, is positive. So causality alone doesn't guarantee a stable vacuum for light."
+why = "Separates two requirements often treated as one when testing theories where spacetime isn't an ordinary metric, such as area-metric limits of spin foams."
+first = "Parametrise the 20-component response tensor by its normal forms. Test hyperbolicity by real-root counting and test for a positive energy form by a small semidefinite program with the free axion-like shift."
+kill = "A proof that a hyperbolic wave polynomial always implies a positive conserved energy up to that shift, or a complete scan of normal forms with no counterexample and exact dual certificates."
+closest = "Schuller and co-workers on area-metric causality; Helton-Vinnikov on determinantal curves. The energy-causality gap is unsearched."
+descendant = false
+helps = ["T04", "T17", "T01"]
+scores = [2, 3, 5, 5, 3, 3, 3, 2]
+scorer_notes = ["Exact hyperbolicity and semidefinite tests make it crisp. Rivera-Schuller 1101.0491 imposes related energy conditions, so partly anticipated."]
+
+[[idea]]
+id = "T20-26"
+title = "No algorithm can tell which lattices grow a graviton"
+claim = "Carry the undecidability of the spectral gap to emergent gravity. No algorithm can decide, from the finite rule book of a translation-invariant quantum lattice in 3D, whether its low-energy waves include a massless spin-2 particle with linear dispersion. The same is true for an emergent photon."
+why = "Would show that 'find the microscopic theory of gravity by search' has no general recipe. It limits a method, not nature."
+first = "First lemma, photon case: combine an undecidable gap Hamiltonian with a known emergent-photon lattice model so that one wins only if a Turing machine halts. Check that gapless photons survive the switch."
+kill = "The switch fails: the undecidable part leaves low-energy states that swamp the photon in every version tried, or decidability is proved for this class."
+closest = "Cubitt-Perez-Garcia-Wolf on the gap; later work on uncomputable phase diagrams and RG flows. A photon or graviton version is unsearched."
+descendant = false
+helps = ["T10", "T04", "T17", "T18"]
+scores = [3, 2, 3, 3, 3, 3, 2, 3]
+scorer_notes = ["Photon case may follow closely from Cubitt et al. gap construction; graviton case lacks a controlled parent lattice model."]
+
+[[idea]]
+id = "T20-27"
+title = "Do real unified theories make endless cosmic strings, or only small loops?"
+claim = "Carry percolation theory to unified symmetry breaking. When SO(10) breaks to the Standard Model times a matter parity, random vacuum choices on a lattice, joined by shortest paths on the true vacuum manifold, give a string density above the percolation threshold. At least half the string length is then in infinite strings, as for simple toy models."
+why = "Limits on unified theories from string signals assume infinite strings. That has mostly been checked on spheres and circles, not on real unified vacuum spaces."
+first = "Sample random SO(10) elements, compute which triangles of vacua wind by lifting shortest paths to Spin(10), then trace strings on a tetrahedral lattice of 100^3 cells."
+kill = "The infinite-string share falls below 10% as the lattice grows, or the answer flips when shortest paths are replaced by another natural joining rule."
+closest = "Vachaspati-Vilenkin and later work on projective spaces. Use of the true unified vacuum manifold is unsearched."
+descendant = false
+helps = ["T07", "T14", "T18"]
+scores = [2, 4, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["High-dimensional Z2 vacuum manifolds give near-maximal winding, so percolation is expected; the lattice rule is artificial."]
+
+[[idea]]
+id = "T20-28"
+title = "How many hidden ingredients can the dark side of the universe have before we lose count?"
+claim = "Carry Kalman's minimal realisation theory to cosmology. In the matter era, growth and lensing depend on the dark sector only through one response function in log scale factor, and the rank of its Hankel matrix is the exact number of dark degrees of freedom data can reveal. Dark matter plus one coupled scalar has rank four, but at coupling strengths still allowed, 1% data support only rank two."
+why = "Says what cosmic data can never separate, whatever the model: a limit on testing dark-sector unification."
+first = "Write baryons, dark matter and one scalar as a linear system with constant coefficients in the matter era. Compute the Hankel singular values and compare the third and fourth with 1% noise."
+kill = "Two dark sectors with different minimal rank but identical growth and lensing at every time, or a Hankel test on mock 1% data that recovers rank four at an allowed coupling."
+closest = "Kunz on dark degeneracy; Kalman and Ho-Kalman on linear systems. The Hankel-rank count is unsearched."
+descendant = false
+helps = ["T13", "T19", "T14"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Neat linear-systems framing of known dark degeneracy; rank claim depends on assumed noise, matter-era simplification and coupling."]
+
+[[idea]]
+id = "T20-29"
+title = "Black holes that don't deform have a hidden algebraic fingerprint"
+claim = "Carry differential Galois theory to static tides. For static, spherically symmetric black holes with rational metric functions, a tidal response with no induced part and no logarithm occurs only when the differential Galois group of the radial equation is triangular, meaning a closed-form solution exists. Kovacic's algorithm then lists every such case in a given family."
+why = "Would replace a string of separate 'hidden symmetry' explanations by one decidable test, useful for telling horizons from impostors."
+first = "Run Kovacic's algorithm on scalar, vector and tensor equations for Schwarzschild, Reissner-Nordstrom and higher-dimensional holes. Compare its yes/no with the known response table."
+kill = "One black hole with zero response and no logarithm whose Galois group is the full SL(2), certified by the algorithm. A closed form alone doesn't imply zero response, so only this direction counts."
+closest = "2512.19111 uses Fuchsian theory for the logarithmic part; 2510.18952 uses geometric symmetries. One search found no Galois treatment."
+descendant = false
+helps = ["T06", "T15", "T12"]
+scores = [1, 4, 4, 5, 4, 3, 4, 2]
+scorer_notes = ["Searched: 2510.18952, 2512.19111 and Liouvillian paper 1710.07823 are closest, none states it. Decidable, but zero response needs careful definition."]
+
+[[idea]]
+id = "T20-31"
+title = "Wire extra dimensions like a well-connected network and gravity stays calm for longer"
+claim = "Carry expander graphs to theories with many copies of gravity on a network of sites. On a line of N sites the energy where graviton self-interactions grow strong falls as a power of N at fixed lightest massive graviton. On expander networks the leading scalar-mode scale falls no faster than a power of log N."
+why = "Tests whether a hidden dimension must look like space. Network shapes might carry many massive gravitons without early breakdown."
+first = "Diagonalise the scalar-mode kinetic matrix, which is built from the graph Laplacian, for a line, a random regular graph and a complete graph up to N = 1,000. Fit the cubic coupling scale."
+kill = "The strong-coupling scale on random regular graphs falls as a power of N as fast as on the line, or ghost-free couplings are impossible on graphs with loops."
+closest = "Arkani-Hamed-Schwartz on discrete gravitational dimensions; multi-metric gravity on graphs and its cycle ghosts; Alon-Boppana bound. Expander case unsearched."
+descendant = false
+helps = ["T04", "T13", "T01"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Expanders contain loops, and cycles of interactions are known to bring ghosts or lower cut-offs, so the kill probably fires early."]
+
+[[idea]]
+id = "T20-32"
+title = "Two quantum spaces that no local ruler can tell apart"
+claim = "Carry the Weisfeiler-Leman hierarchy from computer science to loop quantum gravity. For every k there are two different spin networks, with all links of spin one half and only a constant times k nodes, on which every area, volume and closed-loop observable touching at most k nodes takes the same set of values."
+why = "Shows how global information about quantum space can hide from all local measurements, which matters for claims that geometry is fully captured by local data."
+first = "Take the Cai-Fuerer-Immerman graph pairs, reduce them to three-valent networks with orderings at each node, and compute all small-support observables exactly for the smallest pair."
+kill = "Node orderings or the recoupling signs break the match for every pair, so that some observable on a bounded number of nodes always separates them."
+closest = "Cai-Fuerer-Immerman 1992; loop gravity's area and volume operators. The combination is unsearched."
+descendant = false
+helps = ["T04", "T03", "T11", "T18"]
+scores = [2, 2, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Three-valent nodes with all spins one half are forbidden, so stated first step fails; needs four-valent redesign."]
+
+[[idea]]
+id = "T20-33"
+title = "One easy equation that puts a floor under the mass of extra-dimensional gravitons"
+claim = "Carry the localisation landscape from disordered semiconductors to warped extra dimensions. For any one-dimensional warped geometry, the lightest massive graviton obeys m^2 >= 1/max(u), where u solves a single linear equation with the partner operator that removes the massless mode. In Randall-Sundrum and Klebanov-Strassler type throats the floor is within a factor of 3 of the true mass."
+why = "A quick rigorous mass floor for whole families of geometries, where people now solve an eigenvalue problem per case. A building block."
+first = "Factor the graviton operator, pass to its partner with zero boundary values, solve partner(u) = 1 in closed form by two integrals, and compare with Bessel-function masses for Randall-Sundrum."
+kill = "The floor falls below one third of the true mass in Randall-Sundrum for warping above 1e10, or a geometry has no positive partner solution."
+closest = "Filoche-Mayboroda on the landscape function; De Luca-Tomasiello and co-workers on spin-2 bounds by optimal transport. Not searched together."
+descendant = false
+helps = ["T02", "T16", "T18"]
+scores = [2, 5, 3, 5, 3, 3, 2, 3]
+scorer_notes = ["Bound follows from one-dimensional maximum principle; Randall-Sundrum check is minutes. Close to known Hardy-type spectral bounds."]
+
+[[idea]]
+id = "T20-34"
+title = "Can a neural network with finitely many neurons be a quantum field theory?"
+claim = "Carry the cluster property from field theory to machine learning. Take a random one-layer network with finitely many independent neurons whose output statistics are the same everywhere in space and not exactly Gaussian. Its fields never forget each other at large distance, so it can't describe a quantum field theory with a single vacuum, whatever the activation function."
+why = "Neural networks are proposed as a way to build field theories. This would show that finite size is a flaw in principle, not just a source of interactions."
+first = "Write the four-point function of N independent neurons as a 1/N term from single-neuron moments. Average over translations and show that this term can't factorise at large separation unless it vanishes."
+kill = "An explicit finite-width, translation-invariant, non-Gaussian example whose connected four-point function goes to zero when pairs of points are moved apart."
+closest = "Halverson and co-workers on neural network field theory. They discuss locality; whether this no-go is stated there is unsearched."
+descendant = false
+helps = ["T09", "T18", "T10"]
+scores = [1, 5, 4, 5, 1, 3, 2, 2]
+scorer_notes = ["arXiv 2608.21588, Neural Network Field Theory at Finite Width, already shows finite-width models generically violate reflection positivity or cluster decomposition."]
+settled = true
+
+[[idea]]
+id = "T20-35"
+title = "Would a noisy classical spacetime have destroyed the vacuum already?"
+claim = "Carry Kramers' escape rate to the Higgs field. If gravity is classical, spacetime must jitter at a level bounded below by interference data. For smearing lengths under about 1e-25 m, that jitter pumps short-wavelength Higgs modes hard enough to trigger vacuum decay within the age of the universe, given the measured top quark mass."
+why = "Would link three separate facts: matter waves stay coherent, the Higgs vacuum is only metastable, and gravity's nature is unknown."
+first = "First lemma: compute the energy pumped into Higgs modes near 1e10 GeV at the minimum allowed noise, compare with the critical bubble's energy, and include energy loss to other fields."
+kill = "The pumped energy per mode over 13.8 billion years is below 1% of what a critical bubble needs at every smearing length not already excluded by heating limits."
+closest = "Oppenheim and co-workers on the noise trade-off; Banks-Peskin-Susskind heating; metastability studies. The vacuum decay link is unsearched."
+descendant = false
+helps = ["T05", "T08", "T14"]
+scores = [3, 3, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Novel link but heating limits probably already exclude such short smearing, and pumping per mode is model dependent."]
+
+[[idea]]
+id = "T20-36"
+title = "Materials science says simulators may be getting hidden forces wrong"
+claim = "Carry the Hashin-Shtrikman bounds for composite materials to screened fifth forces. A massless scalar in a universe where a volume fraction f sits in screened round clumps behaves like a field around perfect conductors. Its large-scale strength must lie between two exact limits, and the common recipe that just removes the screened mass breaks one of them once f exceeds 10%."
+why = "Gives a proof-based check on simulations used to search for forces beyond gravity, whatever the particle model."
+first = "Treat clumps as conducting spheres in the scalar's static equation, derive the effective permittivity bounds, and convert them to a force between distant test masses. Compare with a periodic array solved numerically."
+kill = "The mass-removal recipe stays inside the exact limits for all f up to 50%, or real clumps have thin-shell sources that make the conductor picture wrong by more than the gap between bounds."
+closest = "Hashin-Shtrikman 1962; Khoury-Weltman on thin shells; simulation papers on chameleon gravity. The bound is unsearched."
+descendant = false
+helps = ["T13", "T16", "T10"]
+scores = [2, 4, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Two-sided composite bounds apply, but real screened objects have thin-shell sources, so conductor picture is adjustable."]
+
+[[idea]]
+id = "T20-37"
+title = "How many bits of news about dark energy do the DESI distances really contain?"
+claim = "Carry channel capacity from communication theory to cosmology. Over all smooth dark energy histories with equation of state between -2 and 0, the 13 DESI DR2 distance measurements can carry at most 6 bits of information about that history once matter density and the distance scale are left free. The best possible prior is included, so no analysis can beat it."
+why = "Sets a ceiling on what any dark-sector theory can learn from these data, before anyone fits another curve. Not a unification result."
+first = "Build the Gaussian channel from histories to distances with the public covariance, project out the free parameters, and compute capacity by the Blahut-Arimoto algorithm on a few leading directions."
+kill = "A prior on allowed histories that gives more than 6 bits, shown by direct integration. Convergence as more directions are added must be shown."
+closest = "DESI DR2 results 2503.14738; Fisher and principal component studies. A capacity bound is unsearched."
+descendant = false
+helps = ["T13", "T18", "T19"]
+scores = [1, 5, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Computable Gaussian-channel capacity, but the number depends on smoothness class and the 6-bit threshold is loose."]
+
+[[idea]]
+id = "T20-38"
+title = "A proof-grade particle mass from the most famous hidden shape"
+claim = "Carry computer-assisted proof to string geometry. On the Fermat quintic at its symmetric point, a machine-learned metric can be proved to lie within 5% of the exact Ricci-flat one. That gives a guaranteed interval, less than 20% wide, for the lightest massive scalar mode in units set by the volume."
+why = "String models quote couplings from approximate metrics with no error guarantee. One certified number would show that real predictions can be made and checked."
+first = "First lemma: do the same on a K3 surface with large symmetry. Bound the inverse of the linearised Monge-Ampere operator and the residual with interval arithmetic, then apply Newton-Kantorovich."
+kill = "On the K3 test, the certified inverse bound times the smallest achievable residual stays above the Newton-Kantorovich limit even with the best public metric fits."
+closest = "Donaldson's balanced metrics; recent neural-network metrics; numerical quintic spectra by Braun and co-workers. No certified version known to us, unsearched."
+descendant = false
+helps = ["T02", "T18", "T07"]
+scores = [3, 1, 3, 4, 3, 4, 2, 3]
+scorer_notes = ["Certified Newton-Kantorovich on a six-real-dimensional quintic is far beyond this machine; even K3 inverse bounds are open work."]
+
+[[idea]]
+id = "T20-39"
+title = "Prime-number music sets how hidden dimensions talk to each other"
+claim = "Carry tables of Maass waves on the modular surface to extra-dimensional gravity. For a hidden space shaped like this arithmetic surface, the coupling of one light massive graviton to two heavy ones with nearby masses near M falls as 1/sqrt(M) in root mean square, and no pair exceeds that by more than log M. Hidden-sector couplings are neither equal nor arbitrary."
+why = "Tests if the usual assumption that all couplings are order one is natural, using number theory where exact answers exist. A building block."
+first = "Take even forms from the public LMFDB tables, normalise them, integrate triple products numerically over the fundamental domain, and compare with Watson's L-function formula on ten triples."
+kill = "The fitted fall-off differs from 1/sqrt(M) by more than 0.1 in the exponent, or a family of pairs stays above log M times the average."
+closest = "Watson's triple product formula; quantum chaos on arithmetic surfaces; Bonifacio-Hinterbichler on Kaluza-Klein couplings. The physical scaling is unsearched."
+descendant = false
+helps = ["T02", "T09", "T18"]
+scores = [1, 4, 3, 3, 2, 2, 1, 1]
+scorer_notes = ["Watson's formula with gamma-factor asymptotics already gives the 1/sqrt(M) scale; physical claim adds little."]
+
+[[idea]]
+id = "T20-40"
+title = "Would our dark-force limit pass the test used on dodgy medical studies?"
+claim = "Carry negative controls from epidemiology to our galaxy-warp dataset. Repeating the 3,968-galaxy fit with inputs that can't cause a warp, such as the force direction from a random other galaxy at similar distance or one turned by 90 degrees, gives null results that scatter as expected. The 0.17%-of-gravity ceiling then moves by less than a factor of 3."
+why = "Our exclusion of the v10 dark force (R04) rests on this survey model. This checks for hidden alignments that could fake or mask a force."
+first = "Rerun the stored warp fit with five placebo directions and 1,000 shuffles each. Plant a 1% signal to confirm the pipeline would see it."
+kill = "Placebo fits show a preferred non-zero force beyond 3 standard deviations, or correcting for them moves the ceiling by more than a factor of 3."
+closest = "Desmond-Ferreira warp data, our R04 refit; negative-control methods in epidemiology. Use on fifth-force data is unsearched."
+descendant = true
+helps = ["T19", "T13", "T16"]
+scores = [1, 4, 3, 3, 2, 1, 3, 2]
+scorer_notes = ["Sensible placebo test of one own pipeline, runnable if data are stored; reach is tiny."]
+
+[[idea]]
+id = "T20-41"
+title = "How big a mistake would it take to destabilise each 'stable' string vacuum?"
+claim = "Carry the stability radius from aircraft control to anti-de Sitter vacua. For the published non-supersymmetric vacua that pass the usual mass test, the smallest symmetric change in the mass matrix that makes one unstable is under 10% of its largest entry. At flux number 10, the expected string correction already exceeds that for most of them."
+why = "Asks if apparent stability of gravity without supersymmetry is robust or a rounding accident, which matters for the claim that all such vacua decay."
+first = "Collect published scalar mass spectra, compute the distance of each to the Breitenlohner-Freedman limit in operator norm, and compare with 1/N-type correction estimates."
+kill = "Most of the listed vacua have a stability radius above 10% and above the correction estimate at flux number 10."
+closest = "Ooguri-Vafa on non-supersymmetric AdS; the seven G2-invariant massive IIA vacua. A stability-radius league table is unsearched."
+descendant = false
+helps = ["T02", "T19", "T18"]
+scores = [2, 4, 2, 3, 3, 2, 2, 2]
+scorer_notes = ["Spectra published and distance to the bound trivial; the correction estimate is order-of-magnitude guesswork and 10% is arbitrary."]
+
+[[idea]]
+id = "T20-43"
+title = "The cheapest wormhole as a linear programming problem"
+claim = "Carry linear programming duality to exotic matter. Among static round wormholes with throat radius r and any shape, held open by one free massless scalar obeying the known time-averaged energy bound for static observers, a dual certificate proves that some region of negative energy must be thinner than 100 Planck lengths once r exceeds a millimetre."
+why = "Turns an order-of-magnitude argument against shortcuts through space into a proved optimum over all shapes. A clean link between quantum fields and geometry."
+first = "Discretise shape and redshift functions on a radial grid, write the averaged energy bound and flare-out condition as linear constraints at fixed redshift, and read off the dual multipliers."
+kill = "A shape with every negative-energy layer thicker than 100 Planck lengths that satisfies all constraints at r = 1 mm."
+closest = "Ford-Roman 1996 on quantum inequalities and wormholes, which gives thin layers by estimate. A dual certificate over shapes is unsearched."
+descendant = false
+helps = ["T06", "T14", "T18"]
+scores = [2, 3, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Fewster-Roman and Ford-Roman already give thin layers; flat-space inequality only approximate in curved space, which weakens the proof."]
+
+[[idea]]
+id = "T20-44"
+title = "Topology alone forces gravity's fixed points to come in pairs"
+claim = "Carry the Poincare-Hopf theorem to asymptotic safety. In every published two-coupling gravity flow whose behaviour at the edge of coupling space is regulator-independent, the fixed-point indices must add to a set total. That total forces a partner fixed point beside the famous one, and for each amount of Standard Model-like matter the total stays the same."
+why = "A count that no truncation can cheat would show whether gravity's proposed safe point is forced or an accident of approximation."
+first = "First lemma: compactify the plain Einstein-Hilbert flow to a disc, classify its boundary behaviour for three regulators, and check that the index sum agrees. Use certified root isolation."
+kill = "The boundary behaviour, and so the index total, changes between common regulators or gauges in the simplest truncation. Then topology protects nothing."
+closest = "Reuter-Saueressig on the Einstein-Hilbert flow; Gukov on RG flows and bifurcations with Conley index. The audit is unsearched."
+descendant = false
+helps = ["T04", "T09", "T18"]
+scores = [3, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Fast decisive kill in the simplest truncation; likely fails because flow singularities and boundaries depend on the regulator."]
+
+[[idea]]
+id = "T20-45"
+title = "What can perfect expansion and growth data never tell us about the dark sector?"
+claim = "Carry structural identifiability from systems biology to cosmology. For any scalar field with an exponential coupling to dark matter and a smooth potential, exact expansion data and growth at one scale fix coupling and potential up to finitely many twins. They never fix a constant shift in the split between dark matter and field energy."
+why = "Surveys are quoting limits on dark-sector forces. This shows which of those numbers data could settle even in principle, before arguing about error bars."
+first = "Write background and growth as polynomial differential equations and run a power-series rank test in exact arithmetic with H(z) and growth as outputs. It must first recover the known degeneracy when growth is left out."
+kill = "The rank test shows either a continuous family of unseen couplings or full unique recovery, including the dark matter and field split."
+closest = "Kunz on the dark degeneracy, which concerns expansion data; our R03 is one example of it. Differential-algebra identifiability tools are standard in biology. Their use on coupled dark sectors is unsearched."
+descendant = true
+helps = ["T19", "T13"]
+scores = [2, 4, 3, 5, 3, 3, 3, 2]
+scorer_notes = ["Standard rank test, exact and quick; extends Kunz's dark degeneracy, idealised noise-free data limit practical reach."]
+
+[[idea]]
+id = "T20-47"
+title = "Could gravity between many masses do sums no classical field could copy?"
+claim = "Carry sampling hardness from quantum computing to gravity tests. Put N masses each in two places and let them attract by quantum Newtonian gravity. The pattern of final readings can't be sampled efficiently by any classical computer, under the usual assumptions for random Ising circuits, even though all phases come from 1/distance and only 3N positions are free."
+why = "A classical gravity that copied quantum gravity's results would then need impossible computing power, a new kind of evidence that doesn't rest on two-mass entanglement."
+first = "First lemma: test whether 1/distance phases from random positions fill the angles independently enough for the known hardness proof. Compute output statistics exactly for N up to 20."
+kill = "The 1/distance phases admit an efficient classical method, such as a fast multipole or low-rank approximation that samples to fixed total error in polynomial time."
+closest = "Bremner-Montanaro-Shepherd on random Ising circuits; proposals for gravity-made entanglement. One search found no computational-hardness version."
+descendant = false
+helps = ["T05", "T11", "T18"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Hardness proof needs near-independent angles, but only 3N parameters exist; small-N statistics cannot establish asymptotic hardness."]
+
+[[idea]]
+id = "T20-48"
+title = "Knots in ancient magnetic fields limit how matter could have beaten antimatter"
+claim = "Carry Arnold's helicity-energy inequality from fluid topology to baryogenesis. If the matter excess came from decaying twisted hypercharge magnetic fields, knot theory alone sets a floor on field strength squared times coherence length at that time, whatever the spectrum. Allowing for the best possible later survival, today's gaps between galaxies must hold a field above 1e-18 gauss at one parsec."
+why = "Links the origin of matter to something telescopes can bound, without choosing a model for how the field arose."
+first = "Convert the observed excess to a helicity change through the anomaly, apply the sharp inequality in a box of horizon size, then evolve with ideal helicity-conserving scaling."
+kill = "A spectrum that makes the full excess with a present field below the stated floor, or wash-out physics that removes the link between helicity and the excess."
+closest = "Kamada-Long on helical fields and baryogenesis give model-dependent values; Arnold's inequality. A spectrum-free floor is unsearched."
+descendant = false
+helps = ["T08", "T14", "T16"]
+scores = [2, 4, 3, 4, 3, 3, 2, 2]
+scorer_notes = ["Helicity realisability bound is standard in cosmology; the floor mostly restates Kamada-Long and depends on washout efficiency."]
+
+[[idea]]
+id = "T20-49"
+title = "Hyperbolic geometry counts how many small universes M-theory can hold"
+claim = "Carry Thurston's theory of hyperbolic 3-manifolds to vacuum counting. Wrapping N five-branes on closed hyperbolic 3-manifolds gives infinitely many AdS4 vacua below a fixed size on paper. Most have a closed loop shorter than the 11D Planck length. Only a finite number, growing as N^(1/3) for each one-cusped parent, stays under control."
+why = "Tests the belief that quantum gravity allows finitely many low-energy worlds in a case where geometry can be counted exactly."
+first = "Use Neumann-Zagier's formula for the length of the short loop after Dehn filling, set it against the loop size N^(-1/3), and count filling slopes. Check with SnapPy volumes and loop lengths."
+kill = "Infinitely many of these manifolds have all loops above the cut-off at fixed N, or the count's exponent differs from 1/3 by more than 0.05 in SnapPy data."
+closest = "Gang-Kim and co-workers on wrapped five-branes; 2512.04151 on regulated vacuum counts. One search found nothing using short loops for this."
+descendant = false
+helps = ["T02", "T03", "T17", "T18"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Neumann-Zagier counting does give N^(1/3); search found no short-loop finiteness paper. One vacuum family, and control criterion is a choice."]
+
+[[idea]]
+id = "T20-50"
+title = "Three heavy messengers are enough to write all quark masses and mixings"
+claim = "Carry tensor rank from algebraic complexity to flavour. In left-right symmetric models with Hermitian quark mass matrices and one two-component Higgs index, a set of vector-like messengers contributes a sum of rank-one terms. Three messengers reproduce all six quark masses, all mixing angles and the CP phase exactly whenever one matrix can be made positive. Two never can."
+why = "Gives the minimum hidden matter behind quark masses in a class that also addresses strong CP, and it matches the number of families."
+first = "Write up and down matrices as one 3x3x2 tensor. Use simultaneous diagonalisation by congruence, which is guaranteed if one matrix is positive, and compute the three messenger vectors from measured inputs."
+kill = "The needed messenger couplings exceed the perturbative limit for every sign choice, or the exact construction forces the CP phase to vanish."
+closest = "Universal seesaw models; Babu-Mohapatra on parity and strong CP; Kronecker's theory of matrix pairs. The rank statement is unsearched."
+descendant = false
+helps = ["T08", "T07", "T18"]
+scores = [1, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Simultaneous diagonalisation by congruence proves it at once; rank three needs three terms. Largely a parametrisation of universal seesaw, not an explanation."]

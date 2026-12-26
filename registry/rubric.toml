@@ -1,0 +1,216 @@
+# The rubric the panel agreed. Weights add up to 20, so the most an idea can score is 100.
+
+portfolio_rule = "Building the list:\n1. Cut 1,100 to 1,000 by merging duplicates first, then dropping entries with no stated claim, then the weakest. No territory loses more than a quarter of its quota.\n2. At most 300 of the 1,000 may be descendants, meaning they start from one of our own claims, models or datasets. Using only the method 'stable, therefore limited' in a new subject counts as fresh.\n\nScoring:\n3. Total = sum of weight times score, then apply the gates. Publish one ranked list of all 1,000 and four ranked lists, one per tier. Ties go to the higher unification payoff, then the higher kill test.\n4. Hide about 30 decoys among the entries when scoring: solved problems, known falsehoods and our own dead ends. They don't count towards the 1,000. If more than 3 reach the top 100, scrap the scores and rescore.\n5. Have two fresh scorers blindly rescore the top 100 plus the top 20 moonshots. Use the median of the three scores for each criterion. If scorers differ by 2 or more on payoff, use the lowest. Treat totals within 4 points as equal.\n\nChoosing work:\n6. Pick from the tier lists, not from the overall list. Every 10 agent slots go to 4 core bets, 2 moonshots, 2 building blocks and 2 quick wins. Moonshot slots are protected: they can't be handed to another tier.\n7. In each wave of 10, no more than 3 may be descendants and no more than 2 may come from one territory. If that blocks an entry, take the next one in the same tier.\n8. Every direction starts the same way: search and open the closest papers, reproduce one published result, then run the kill test. A moonshot gets one agent-day until its first lemma survives.\n9. After each wave, put up to half the next wave's slots on the best survivor, with one agent trying only to break it. Spend the rest on new entries using the same 4:2:2:2 split."
+gates = ["Kill test gate. If kill_test is 1, the total is capped at 40 and no agent works on it. If kill_test is 2, the total is capped at 60 and it may get one agent-day, solely to build a proper test. Main work starts only at 3 or above, and the kill test runs first.", "Feasibility gate. If ai_result_chance is 1, the total is capped at 60 and the entry is barred from the main queue. It can be worked on only through the moonshot list, which is ordered on totals before this one cap. The entry must name a first lemma or calculation that can fail.", "Already settled gate. If the claim is already published, known to be false, or repeats a failure in RESULTS.md (such as R01, R10, R12 or R21) or a DEAD-ENDS.md file without naming the changed assumption, novelty is set to 1 and the total is capped at 40.", "Impostor and sensitivity gate, for claims about nature or claimed signatures only. If an ordinary rival model would pass the same test, kill_test is capped at 2 and unification_payoff at 2. If existing public data miss the predicted effect by more than a factor of 10, kill_test is capped at 2. Pure theorems are exempt from the data half."]
+
+[[criterion]]
+key = "unification_payoff"
+name = "Unification payoff"
+question = "If the stated target claim were settled, how much would it narrow down how gravity, quantum theory and the other forces fit together? Score the claim written in the entry, not the dream behind it. Use the same claim for the chance and kill test scores."
+weight = 4
+a1 = "Stays inside one model or one subject. Says nothing about how gravity and quantum matter, or the separate forces, fit together."
+a3 = "A firm constraint linking two areas, such as a limit that causality puts on quantum corrections to gravity, or a published class of grand unified models ruled out."
+a5 = "Rules out, forces or links a broad class of theories joining gravity with quantum matter, or all the non-gravitational forces with each other. Expect fewer than 1 entry in 20 to earn this."
+
+[[criterion]]
+key = "ai_result_chance"
+name = "Chance of an actual result by AI agents"
+question = "How likely are AI agents, with Python on 4 cores and 15 GB, web search and public data, to settle the target claim either way in hours to days? A clear 'no' counts as a result. Reuse of our code or proofs counts here and nowhere else."
+weight = 4
+a1 = "Under 5%. No known first calculation, or it needs a laboratory, new data, a supercomputer or decades-old open mathematics to fall."
+a3 = "About 30 to 50%. The method and first calculation are named and fit the machine, but one step is uncertain."
+a5 = "Over 80%. Standard algorithm or short proof, inputs in hand, first decisive output within a day."
+
+[[criterion]]
+key = "kill_test"
+name = "Kill test"
+question = "Is there a named calculation, proof check, counterexample search or public dataset that could show the target claim is wrong, with the failing result written down first? Score how decisive the test is, not how likely we are to finish."
+weight = 4
+a1 = "No route to a test, or the only 'kill' is the project stalling, missing data or someone having published it already."
+a3 = "A named test that kills one version of the claim, but the idea could be rescued by adjusting a parameter or assumption."
+a5 = "One stated outcome ends the main claim outright, the test runs within a day, and a dull rival explanation would give a different answer. Any search must first recover a planted failure."
+
+[[criterion]]
+key = "checkability"
+name = "Checkable without trusting us"
+question = "Once finished, could a stranger verify the output without trusting the AI that made it? Judge the form of the output, not the sharpness of the test."
+weight = 2
+a1 = "Rests on judgement, a long uncheckable argument or a fit with many choices."
+a3 = "Reproducible code with convergence tests and a second independent method, but still floating-point or dependent on data modelling."
+a5 = "A short proof, an explicit counterexample, or an exact or interval-arithmetic certificate that a short script checks in minutes."
+
+[[criterion]]
+key = "novelty"
+name = "Novelty"
+question = "Is this target claim new, in any notation? A blank memory or an unsearched topic scores 3 at most. A 4 or 5 needs a search with the closest papers named."
+weight = 2
+a1 = "Already published, a textbook result, or a repeat of one of our recorded dead ends with nothing changed."
+a3 = "The area is worked on and partly known, but this version, combination or certified form has not been seen. Default when nobody has searched."
+a5 = "The closest papers were opened and named, and none states or implies the claim."
+
+[[criterion]]
+key = "importance_reach"
+name = "General importance and reach"
+question = "Leaving unification aside, how many physicists would care, and does the result survive a change of model, matter, dimension or approximation?"
+weight = 2
+a1 = "A footnote about one tuned example, or a result that vanishes when the cut-off, gauge or truncation changes."
+a3 = "Matters to specialists in one field and holds for a stated class of models."
+a5 = "Would change what people across several fields do, and holds under general stated assumptions."
+
+[[criterion]]
+key = "value_if_fails"
+name = "Value if it fails"
+question = "If the target claim turns out false or the hunt finds nothing, what is left?"
+weight = 1
+a1 = "Nothing beyond 'we tried'."
+a3 = "A documented counterexample, bound or dead end that saves others time."
+a5 = "The negative answer is itself a publishable no-go, exclusion or counterexample of about equal interest."
+
+[[criterion]]
+key = "building_block"
+name = "Building block"
+question = "How many other directions would reuse the theorem, code, dataset or certificate, whatever its own payoff?"
+weight = 1
+a1 = "Nothing else needs it."
+a3 = "One or two named directions would use it."
+a5 = "Directions in at least three territories need it, and the entry names them."
+
+[[tier]]
+key = "moonshot"
+name = "Moonshot"
+definition = "Check this tier first. unification_payoff is 4 or 5 and ai_result_chance is 1 or 2. A long shot at the main goal. It must name a first lemma or calculation that can fail within one agent-day."
+
+[[tier]]
+key = "building_block"
+name = "Building block"
+definition = "Check second. Not a moonshot, unification_payoff is 3 or below, and building_block is 4 or 5. A tool, dataset, certificate or lemma that several other directions need."
+
+[[tier]]
+key = "quick_win"
+name = "Quick win"
+definition = "Check third. Neither of the above, unification_payoff is 3 or below, and ai_result_chance is 4 or 5. A modest but definite result, normally within two agent-days."
+
+[[tier]]
+key = "core_bet"
+name = "Core bet"
+definition = "Everything left. Mainly entries with unification_payoff of 4 or 5 and ai_result_chance of 3 or more, or a 3 on both: enough payoff to matter and a real route to an answer. Weak entries with low payoff and low chance also land here by default, and their totals will keep them at the bottom."
+
+[[territory]]
+id = "T01"
+name = "Causality, unitarity and positivity limits on gravity's low-energy theory"
+scope = "Dispersion relations, positivity and causality bounds on low-energy theories that include gravitons, with photons, scalars, axions, dark photons or Standard Model fields. Higher-derivative corrections and which are allowed. State the graviton-pole assumption every time. Excludes string amplitudes (T02) and bounds with no gravity (T09)."
+quota = 75
+
+[[territory]]
+id = "T02"
+name = "String theory: uniqueness, vacua and swampland tests"
+scope = "Deformations of the Veneziano and Virasoro-Shapiro amplitudes, whether string theory is forced, stability of non-supersymmetric vacua, and swampland conjectures sharp enough to fail. Excludes landscape counting, vacuum-hunting scans and holographic applications (T03)."
+quota = 50
+
+[[territory]]
+id = "T03"
+name = "Holography and spacetime from entanglement"
+scope = "Which quantum states can have a geometry, entropy and energy inequalities, bulk reconstruction, solvable matrix and tensor models of emergent space, and new holographic solutions. Every entry names a state, a map and a number. Excludes direct extensions of our black brane papers (T19) and information loss (T12)."
+quota = 55
+
+[[territory]]
+id = "T04"
+name = "Quantum gravity without strings"
+scope = "Asymptotic safety, causal sets, loop gravity, spin foams, dynamical triangulations, group field theory and non-singular black holes derived from them. Includes auditing which claims survive a change of regulator, gauge, truncation or lattice size. Excludes large four-dimensional simulations."
+quota = 55
+
+[[territory]]
+id = "T05"
+name = "Must gravity be quantum?"
+scope = "Consistent classical gravity acting on quantum matter, the trade-off between decoherence and noise, gravity-made entanglement and what it would prove, gravity-linked collapse models, and semiclassical gravity. Includes comparison with published force-noise and interferometer limits. Collapse models or foundations with no gravity go to T11."
+quota = 65
+
+[[territory]]
+id = "T06"
+name = "Classical general relativity: stability, rigidity and inequalities"
+scope = "Black hole and horizon stability, extremal horizons, uniqueness and rigidity, Penrose-type and energy inequalities, cosmic censorship, singularity theorems, and boson stars and hairy solutions as mathematics. Excludes astrophysical matter and data (T15) and full 3D mergers."
+quota = 55
+
+[[territory]]
+id = "T07"
+name = "Grand unification of the forces"
+scope = "SU(5), SO(10), E6, Pati-Salam and related models: coupling running and heavy thresholds, proton decay, exact stability of unified Higgs potentials, breaking chains, monopoles, supersymmetric and non-supersymmetric versions. Excludes why there are three generations and the mass pattern on its own (T08)."
+quota = 60
+
+[[territory]]
+id = "T08"
+name = "Why this particle content?"
+scope = "Anomaly cancellation, the number of generations, charge quantisation, masses and mixing, neutrinos, the Higgs mass and vacuum stability, the hierarchy and strong CP problems, and matter over antimatter. Includes base rates for numerical coincidences. Excludes formula-hunting and collider anomaly chasing."
+quota = 50
+
+[[territory]]
+id = "T09"
+name = "Quantum field theory: bootstrap, amplitudes and strong coupling"
+scope = "Quantum field theory without gravity: conformal, S-matrix and matrix-model bootstrap, scattering amplitude structure, renormalisation-flow theorems, confinement, small lattice gauge models, generalised symmetries and QCD inequalities in vacuum. Dense QCD in stars goes to T15."
+quota = 50
+
+[[territory]]
+id = "T10"
+name = "Many-body matter: emergent laws, transport and rigorous limits"
+scope = "Emergent photons, gravitons and relativity from lattices, chiral fermions on a lattice, topological order, and certified bounds on ground states, gaps, diffusion, viscosity and chaos. Includes statistical mechanics and ordinary fluids. Excludes systems studied through a gravity dual (T03) and gravity as thermodynamics (T12)."
+quota = 70
+
+[[territory]]
+id = "T11"
+name = "Quantum foundations and quantum information without gravity"
+scope = "Bell-type inequalities, contextuality, causal order, quantum reference frames, generalised probabilistic theories, the measurement problem through testable collapse models, entanglement measures and limits on information processing. Each entry needs a calculation. Excludes arguments over interpretation, and anything needing gravity (T05)."
+quota = 45
+
+[[territory]]
+id = "T12"
+name = "Horizon thermodynamics and black hole information"
+scope = "Deriving gravity from thermodynamics, the generalised second law, entropy bounds, black hole entropy counting, evaporation and the Page curve, analogue horizons and their impostors, and using the second law to filter corrections to gravity. Excludes purely classical horizon theorems (T06) and general entanglement geometry (T03)."
+quota = 55
+
+[[territory]]
+id = "T13"
+name = "Dark matter, dark energy and modified gravity"
+scope = "The late universe and galaxies: stability limits on modified gravity, apparent phantom dark energy, fifth forces, dark matter clumps and self-interaction, and tests against DESI, supernova, lensing and Planck data. Needs a prediction that standard cosmology can't absorb. Our own v9 to v12 models go to T19."
+quota = 50
+
+[[territory]]
+id = "T14"
+name = "The early universe and cosmic beginnings"
+scope = "Inflation and its rivals as consistency questions, bootstrapped cosmological correlations, de Sitter quantum physics, quantum cosmology and initial conditions, phase transitions, relics and primordial gravitational waves. Excludes catalogues of inflation potentials and the baryon asymmetry (T08)."
+quota = 45
+
+[[territory]]
+id = "T15"
+name = "Compact stars, dense matter and gravitational-wave data"
+scope = "Neutron star structure and equations of state, dense QCD, stars with light rings, tidal response, ringdown and mergers against public data, and black holes as observational tests of gravity. Excludes waveform re-analysis, new merger simulations and direct extensions of our star results (T19)."
+quota = 50
+
+[[territory]]
+id = "T16"
+name = "Precision and tabletop tests of fundamental physics"
+scope = "Published clock, equivalence principle, short-range force, Lorentz violation, electric dipole, antimatter and particle-lifetime data used to test unified models, including maps of what no experiment currently sees. Quote effects in instrument units. Tests of whether gravity is quantum go to T05."
+quota = 50
+
+[[territory]]
+id = "T17"
+name = "No-go theorems and consistency tests of unification attempts"
+scope = "Claims about whole classes of unified theories: audits of Weinberg-Witten, Coleman-Mandula and similar theorems and their escape routes, anomaly and global consistency tests, and published 'theories of everything' checked against minimum requirements. Audits of single models within one approach go to T02, T04 or T07."
+quota = 65
+
+[[territory]]
+id = "T18"
+name = "Certified computation, conjecture breaking and impostor tests"
+scope = "Reusable method: interval arithmetic, exact dual certificates, Lean formalisation, one optimiser run against many published numerical bounds, planted-failure detection rates, dull models that imitate exciting signatures, and public benchmarks for AI physics. File here only if the tool or test spans several territories."
+quota = 45
+
+[[territory]]
+id = "T19"
+name = "Building on this repo's own results"
+scope = "Everything that starts from a named claim, model, proof or code here: D01 to D10, G01 to G07, DS09 to DS12, C01 to C13 and R01 to R24. Includes re-deriving parents, G07 under stringy corrections, and moving its trial-function proof elsewhere. At most 20 entries may be black brane variants."
+quota = 60
+
+[[territory]]
+id = "T20"
+name = "Cross-field bridges"
+scope = "Directions that need a method, theorem or dataset from two or more territories and fit in none of them, such as optimisation certificates carried into cosmology, or number theory, geometry, control theory or machine learning applied to a sharp physics question. The entry must name both ends and the exact quantity carried across."
+quota = 50

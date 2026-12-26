@@ -1,0 +1,575 @@
+# T11 Quantum foundations and quantum information without gravity. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T11-01"
+title = "Relativity stops collapse models hiding behind slow noise"
+claim = "In any collapse model with Gaussian noise whose correlation is Lorentz invariant and which localises matter over a length r, the noise must also act at every energy near the light cone. Slowing the noise therefore cannot remove keV excitations, and XENONnT electron data exclude every such model with r = 100 nm and enough strength to localise a 10-micron graphene disc in 0.01 s."
+why = "Collapse is a rival to purely quantum unification. This would close its main escape route by relativity plus data."
+first = "Localisation needs G(q^2) non-zero for q^2 in (-1/r^2,0). Integrate that shell at transfer energy w: phase space grows like w/r^2. Fold with hydrogen-like, then xenon, bound-electron form factors for a mass-density coupling."
+kill = "The predicted keV event rate at the minimum useful strength is below the XENONnT limit, or an invariant G is found that localises but has no light-cone tail."
+closest = "Gundhi, Diosi and Carlesso 2507.06954 (covariant coloured noise, no data test); XENONnT 2506.05507 (white noise only). Combination not seen in a short search."
+descendant = false
+helps = ["T05", "T16", "T17", "T20"]
+scores = [3, 3, 4, 3, 4, 3, 3, 2]
+scorer_notes = ["Spacelike invariant noise must have a high-energy tail; closest Gundhi-Diosi-Carlesso 2507.06954 and Wang 2501.07050. The bound-electron keV rate may fall short."]
+
+[[idea]]
+id = "T11-02"
+title = "Which part of relativistic noise can localise a particle at all?"
+claim = "At second order in the coupling, a Lorentz-invariant classical noise field coupled to a normal-ordered local density of a free massive field gives a free particle no localisation unless its spectrum has spacelike support. With spacelike support, the rate and heating are both finite and reduce to Lorentz-invariant momentum diffusion."
+why = "A clean yes-or-no rule for which relativistic collapse theories are even possible. It turns the question of building one into a check on one function."
+first = "Two-body kinematics: p to p' on the mass shell forces q = p'-p to be spacelike. Integrate G(q^2) over the sphere of allowed p' at fixed q^2, then get energy gain and the diffusion constant."
+kill = "A purely timelike or lightlike spectrum gives non-zero spatial decoherence of a one-particle state at this order, or a finite spacelike spectrum gives divergent heating."
+closest = "Pearle's tachyonic noise models; 2507.06954; 2012.02627; causal-set 'swerves' papers on invariant diffusion. This exact dichotomy is unsearched."
+descendant = false
+helps = ["T04", "T05", "T17"]
+scores = [1, 5, 4, 5, 2, 2, 2, 2]
+scorer_notes = ["Two-body kinematics nearly proves it; Pearle's tachyonic noise models imply much of it. A useful lemma for relativistic collapse.", "On-shell to on-shell momentum transfer is spacelike, so the result is two-body kinematics. Pearle (quant-ph/9902046) already restricts noise to spacelike support; 2507.06954 is close too.", "Mostly two-body kinematics: on-shell momentum transfer is spacelike. Pearle (PRA 59, 80) already uses tachyonic noise for this; 2507.06954 covers finite heating. Remaining content is an easy tidy-up."]
+
+[[idea]]
+id = "T11-03"
+title = "A joint exclusion map for slow and dissipative collapse"
+claim = "Once XENONnT, LISA Pathfinder, cantilever, cold-atom and interferometer limits are applied together, no point with r between 10 nm and 10 microns, noise cut-off above 10^12 Hz and noise temperature above 1 K keeps enough strength to localise a 10-micron graphene disc in 0.01 s."
+why = "Says plainly how much room is left for quantum theory to fail at large mass, which every quantum gravity programme assumes it doesn't."
+first = "Code each published rate formula with one shared noise spectrum and temperature. First recover each paper's own white-noise line, then scan strength, r, cut-off and temperature."
+kill = "One explicit parameter point in that box passes every published limit at 95% and still localises the disc in 0.01 s."
+closest = "1805.10100 (coloured, one experiment at a time); 1601.03672 (coloured and dissipative, interferometry only); XENONnT 2506.05507. No joint scan found in one search."
+descendant = false
+helps = ["T05", "T16"]
+scores = [1, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Straight joint scan of published limits; useful to collapse-model specialists, no gravity content."]
+
+[[idea]]
+id = "T11-04"
+title = "Collapse that couples to B minus L would shine far more brightly in X-rays"
+claim = "If the collapse noise couples to baryon minus lepton number instead of mass, electrons in xenon are shaken thousands of times harder and their radiation no longer cancels against the protons. The XENONnT limit on the strength then tightens by more than 10,000 at r = 100 nm, which removes every value that localises a 10-micron graphene disc in 0.01 s."
+why = "B-L is the charge most unified models gauge. This tests whether collapse could be tied to that symmetry rather than to mass."
+first = "Same momentum kick on both particles gives accelerations in the ratio 1836. Redo the atomic emission sum of 2506.05507 with charges +1 and -1 and compare spectra from 1 to 140 keV."
+kill = "The tightening factor is under 100 across 1 to 140 keV, or a strength survives that still localises the disc in 0.01 s."
+closest = "2506.05507 treats mass-proportional coupling with cancellation. A B-L collapse coupling is unsearched."
+descendant = false
+helps = ["T07", "T16", "T05"]
+scores = [2, 4, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["Scaling 1836 squared makes it nearly certain; non-mass-proportional collapse was already squeezed by X-rays, so mostly a relabelling."]
+
+[[idea]]
+id = "T11-05"
+title = "Only linear quantum evolution agrees on every slicing of spacetime"
+claim = "Let a local interaction density depend on the state through finitely many expectation values of local fields. If the evolution gives the same final state for every order of advancing spacelike slices, for all initial states, then the dependence on the state is trivial and evolution is linear."
+why = "Would make linear quantum mechanics a consequence of relativity plus locality. That removes a whole class of modified theories, including some proposed for gravity."
+first = "Two lattice sites, two orderings of one step each. Write the difference at second order for H_x = f(<A_x>)B_x with qubits and test whether it vanishes for entangled states with non-constant f. Do this in sympy."
+kill = "Any non-constant f, including retarded dependence of the Kaplan-Rajendran type, passes the two-ordering test for all two-qubit states and extends to three sites."
+closest = "2511.15935 (integrability test, Weinberg and Kaplan-Rajendran examples); Gisin; Polchinski; Ho-Hsu. A full classification is not in the parts read."
+descendant = false
+helps = ["T05", "T17"]
+scores = [4, 5, 5, 4, 1, 4, 3, 2]
+scorer_notes = ["False as stated: local unitaries leave distant expectation values unchanged, so any f passes; Diosi's comment 2602.06845 proves nonlinear Tomonaga-Schwinger evolution stays covariant."]
+settled = true
+
+[[idea]]
+id = "T11-06"
+title = "No-signalling data limit how far probabilities can stray from the Born rule"
+claim = "If outcome probabilities go as /amplitude/^(2+e), normalised over the outcomes of the whole joint measurement, then public counts from photon tests with partly entangled light and spacelike separation limit /e/ to below 0.001. That beats every published three-slit limit on the same parameter."
+why = "The Born rule sits under every unification programme. This turns 'relativity protects it' into a number."
+first = "For cos(t)/00>+sin(t)/11>, compute Alice's marginal shift when Bob changes setting, to first order in e. Fit to published loophole-free count tables and map three-slit limits to the same e."
+kill = "The first-order marginal shift vanishes for the measured states and settings, or the resulting limit on /e/ is weaker than the best three-slit limit."
+closest = "2512.12636 (causality picks the Born rule, theory only); 2602.05507 (signalling in Bell data); three-slit tests. A direct /e/ limit wasn't found in one search."
+descendant = false
+helps = ["T16", "T17"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Marginal shift is a simple calculation, but the limit depends on assumed joint normalisation; p-norm signalling itself is known since Aaronson."]
+
+[[idea]]
+id = "T11-07"
+title = "How coarse could quantum amplitudes be without us noticing?"
+claim = "A model in which any amplitude below 2^-b in the computational basis is set to zero after each gate layer, followed by rescaling, is excluded for all b up to at least 28 by published random-circuit data on 60 or more qubits, using only circuits whose fidelity was verified directly or by patching."
+why = "Several quantum gravity ideas expect a finite or grainy state space. This gives the first plain number for how fine the grain must be."
+first = "Simulate 16 to 26 qubit random circuits with truncation at 2^-b, measure lost cross-entropy score against b - n/2, extrapolate the scaling curve, then insert published n, depth and score."
+kill = "The score loss doesn't collapse onto one curve in b - n/2, or the published scores allow b below 28 at 95%."
+closest = "Buniy, Hsu and Zee hep-th/0508039 and Hsu 2007.12938 argue discreteness is untestable at tiny scales. No random-circuit limit found in one search."
+descendant = false
+helps = ["T04", "T18"]
+scores = [2, 4, 3, 3, 3, 3, 3, 1]
+scorer_notes = ["Computable bound on a basis-dependent toy model; relies on extrapolated scores and typical amplitudes near 2^-30."]
+
+[[idea]]
+id = "T11-08"
+title = "Does the energy list of a chain fix what its parts are?"
+claim = "For a generic nearest-neighbour Hamiltonian on an open chain of eight qubits, the only other nearest-neighbour chains with the same energy levels come from local basis changes, transposition and reversal. The known dualities are confined to special parameter families."
+why = "If space must emerge, something has to pick out the parts. This tests whether energy levels alone can do it."
+first = "Rank of the map from couplings to levels at random points must equal couplings minus local rotations. Then run Gauss-Newton from many starts to find a second preimage, with a planted dual pair as a control."
+kill = "One generic (non-free, full-rank) pair of chains with matching levels to 1e-12, certified by interval Newton, that isn't related by the listed moves."
+closest = "Cotler, Penington and Ranard 1702.06142 (finitely many duals, mostly assumed unique); 2401.01793 and 2512.07468 dispute uniqueness. Exhaustive small-chain hunt not seen."
+descendant = false
+helps = ["T03", "T10", "T12"]
+scores = [2, 3, 3, 4, 3, 3, 4, 2]
+scorer_notes = ["Rank test easy, but no counterexample found would not prove genericity; Cotler et al. 1702.06142 cover most of the principle."]
+
+[[idea]]
+id = "T11-09"
+title = "An octonionic bit cannot be entangled with an ordinary qubit"
+claim = "Take the bit whose state space is a nine-dimensional ball with Spin(9) symmetry. No finite-dimensional joint system with an ordinary qubit has all of these: products of pure states are pure, both symmetry groups act locally, and a continuous reversible evolution turns some product state into an entangled one. This holds even if joint states carry extra non-local parameters."
+why = "Octonions appear in proposed routes to the Standard Model group. If their bit can't interact with a qubit, those routes need something besides quantum theory."
+first = "Embed the nine-ball algebra in real 16 by 16 matrices, tensor with the qubit, and compute the rank of product projectors. If products aren't pure, list the other Spin(9) x SU(2) modules up to dimension 512."
+kill = "An explicit joint state space meeting all three conditions."
+closest = "Barnum, Graydon and Wilce 1606.09331 (no composites with the 27-dimensional Albert algebra); 2608.20259. The nine-ball case was not found as a stated theorem."
+descendant = false
+helps = ["T08", "T17", "T02"]
+scores = [2, 3, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["First embedding is easy, but listing modules to 512 does not prove a no-go for all finite dimensions."]
+
+[[idea]]
+id = "T11-10"
+title = "Which bits can interact if some joint properties are invisible locally?"
+claim = "Suppose two identical bits have d-dimensional ball state spaces, products of pure states are pure, and the joint system may hold properties no local measurement reveals. Then continuous reversible entangling dynamics exists only for d = 2, 3 and 5, the real, complex and quaternionic cases."
+why = "The three-dimensional case is linked to three-dimensional space. This asks whether that link survives in theories, such as fermions, where local measurements miss joint facts."
+first = "List compact groups acting transitively on spheres up to d = 16. For each, use representation theory to list joint modules containing the product states, then test the Lie algebra for an entangling generator keeping probabilities positive."
+kill = "An explicit entangling generator with positive probabilities for some d outside {2,3,5}, or proof that d = 2 or 5 fails."
+closest = "Masanes, Muller, Augusiak and Perez-Garcia (d = 3 with local tomography). Dropping local tomography this way is unsearched."
+descendant = false
+helps = ["T08", "T17"]
+scores = [2, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Finite representation search, but joint modules are unbounded and positivity checks hard; Krumm-Muller 1804.05736 and 1111.4060 assume local tomography."]
+
+[[idea]]
+id = "T11-11"
+title = "One loop tag per hole turns bosons into fermions for every network test"
+claim = "Networks of independent sources handing out fermions can beat all networks of ordinary quantum systems. The gap closes once the ordinary network also shares one fixed entangled state per independent loop, chosen in advance without knowing the fermion states, measurements or wiring. On networks with no loops the two theories agree exactly."
+why = "Fermionic matter would then be ordinary quantum parts plus a fixed topological resource, a precise test of whether matter could emerge from bosons."
+first = "Prove the tree case with a Jordan-Wigner order in which no string crosses a source. Then write even operators on a triangle with auxiliary-fermion loop stabilisers and check that sources stay in product form."
+kill = "A triangle fermion strategy whose statistics can't be reproduced with any fixed loop resource, shown by a bound that includes that resource."
+closest = "Kalarde et al. 2606.12363 (fermions more nonlocal than bosons); 2611.25074; auxiliary-fermion lattice encodings. The resource-count claim was not seen; full texts need opening."
+descendant = false
+helps = ["T10", "T09", "T17"]
+scores = [2, 2, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Tree case looks provable; the loop-resource claim with independent sources is hard to pin down or refute."]
+
+[[idea]]
+id = "T11-12"
+title = "Paraparticles would beat fermions in a network test"
+claim = "Particles obeying the recently proposed R-matrix statistics, handed out by independent sources around a three-party loop, give outcome statistics that neither fermions nor ordinary quantum systems can produce under the same locality rules."
+why = "Would supply an operational test for a third kind of matter, and says whether 'bosons or fermions' is a law or an assumption in unified theories."
+first = "Take the smallest non-trivial R-matrix, build its local even observables, and compute the statistics of the published fermion rewiring experiment with the exchange sign replaced by R. Compare with the fermion optimum by see-saw search."
+kill = "Every local observable algebra for the smallest R-matrices embeds in fermions or qudits with loop resources, so the statistics are always reproducible."
+closest = "2308.05203 (paraparticles); 2412.13360 (secret communication game); 2607.26351; 2606.12363 for fermions. The network comparison was not found."
+descendant = false
+helps = ["T10", "T17"]
+scores = [2, 2, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Local rules for paraparticles in networks are not agreed, and embeddings into qudits with shared resources may reproduce everything."]
+
+[[idea]]
+id = "T11-13"
+title = "Entanglement that is useless in one lab becomes useful in a loop"
+claim = "Entanglement that no local measurement can see is proven useless for Bell tests, steering and teleportation from a single source. In a three-party loop with independent sources it is useful: some fermionic state with only this kind of entanglement gives statistics that no locally visible entanglement of the same mode number can."
+why = "Shows whether matter fields hold a usable resource that standard entanglement measures miss, which matters for any 'space from entanglement' claim."
+first = "Take one fermion mode per party per source, isolate states whose entanglement is only of the invisible kind, and compute loop statistics in the published rewiring game. Then optimise over locally visible states."
+kill = "Proof that the uselessness theorem extends to independent sources, or the visible states match the best score to within 1e-8 with a dual bound."
+closest = "2602.16280 (single-source uselessness proof); 2606.12363 (fermion advantage in networks). Joining the two was not seen."
+descendant = false
+helps = ["T03", "T10"]
+scores = [2, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Sensible join of two known papers; network optimisation over visible states has no easy dual bound; first step feasible."]
+
+[[idea]]
+id = "T11-14"
+title = "How steady must a universal 'i' be to hide real-number quantum theory?"
+claim = "Real-number quantum theory copies the usual predictions only if separated sources share a common reference for the imaginary unit. If that reference flips independently at each source with probability p, the published three-party network scores already force p below 10%."
+why = "Treats the imaginary unit as a field that might vary over space, and puts the first limit on such variation."
+first = "In the standard bilocal test, terms with an even number of imaginary operators are scaled by (1-2p) factors. Compute the score as a function of p and invert it using the published experimental scores and errors."
+kill = "The score doesn't fall with p, or the best published experiment allows p above 10% at 95% confidence."
+closest = "Renou et al. 2021 and follow-up experiments; 2603.19208 and 2607.05865 on the hidden reference. A flip-rate limit was not found in one search."
+descendant = false
+helps = ["T16", "T17"]
+scores = [2, 5, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Easy inversion of published scores; claim about a varying imaginary unit is contrived and noise mimics it."]
+
+[[idea]]
+id = "T11-15"
+title = "Bound entanglement in a qubit and a four-level system never beats a Bell bound"
+claim = "No 2-by-4 state with positive partial transpose violates any of the tight two-party Bell inequalities with up to four two-outcome settings a side. The smallest known violation by such 'undistillable' entanglement, in 3-by-3, is then the smallest possible for these tests."
+why = "A building block: it tells us how weak entanglement can be and still rule out local explanations."
+first = "See-saw search over 2-by-4 positive-partial-transpose states for each listed inequality, after recovering the known 3-by-3 violation. Then upper-bound each with a dimension-restricted moment programme."
+kill = "One explicit 2-by-4 state and measurements violating a listed inequality, in rational arithmetic."
+closest = "Vertesi and Brunner 1405.4502 (3-by-3 violation); 2610.19905 on low-rank cases. The 2-by-4 case was not found in one search."
+descendant = false
+helps = ["T18"]
+scores = [1, 3, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Counterexample would be exact, but proving absence over hundreds of inequalities rests on slow, possibly loose moment bounds."]
+
+[[idea]]
+id = "T11-16"
+title = "The best known ceiling on unordered cause and effect isn't reached"
+claim = "In the 'guess your neighbour's input' game, no process with undefined causal order, in any dimension, scores within 0.01 of the published ceiling of 0.7592. A stronger dual certificate gives a ceiling below 0.75."
+why = "Causal order may be undefined once gravity is quantum. This game's true maximum is the analogue of the Bell limit and is still unknown."
+first = "Reproduce 0.7592 as a semidefinite programme. Add positivity constraints from products of two parties' operators, use input-swap symmetry to shrink the blocks, and round the dual to exact rationals."
+kill = "An explicit valid process scoring at least 0.7492, or a proof that the added constraints are all implied."
+closest = "Liu and Chiribella 2025 (0.7592, possibly not tight); 1508.01704 (0.5694 qubit conjecture); 2609.22998 (new general bound, must be compared first)."
+descendant = false
+helps = ["T05", "T18"]
+scores = [1, 3, 4, 5, 3, 3, 2, 2]
+scorer_notes = ["Certified dual is checkable, but 0.01 gap claim is guesswork and 2609.22998 may already improve the bound."]
+
+[[idea]]
+id = "T11-17"
+title = "Quantum control of order beats classical logic loops only with real entanglement"
+claim = "For three parties with one-bit inputs and outputs, processes that extend to a reversible quantum evolution reach a strictly higher score on some causal-order inequality than every classical reversible process does. The gap is at least 0.01 and has an exact certificate."
+why = "Tells us whether 'indefinite causal order' is truly quantum or can be had from classical paradox-free loops, before anyone credits it to quantum spacetime."
+first = "List all classical reversible three-bit processes, get their facet inequalities, then see-saw over purifiable quantum processes with qubits for each facet. Recover the known classical perfect score as a control."
+kill = "For every facet the quantum optimum over purifiable qubit processes equals the classical reversible value within 1e-6, backed by a dual bound."
+closest = "Baumeler-Wolf classical processes without causal order; Araujo et al. purification postulate; review 2606.19438. This gap is unsearched."
+descendant = false
+helps = ["T05", "T12"]
+scores = [2, 3, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Finite see-saw over purifiable qubit processes is feasible, but the dual bound for purifiable processes is non-convex and hard."]
+
+[[idea]]
+id = "T11-18"
+title = "Time loops still beat the state-discrimination limit when they are almost pure noise"
+claim = "A qubit sent round a Deutsch-style closed time loop, whose loop leg suffers depolarising noise of any strength p below 1, still lets you tell two non-orthogonal pure qubit states apart better than the Helstrom limit. The gain falls as (1-p)^2, so there is no noise threshold."
+why = "Self-consistent time loops make physics non-linear. If any trace of one breaks quantum information limits, unified theories must forbid them exactly, not roughly."
+first = "Fixed point for a swap-type interaction is input-dependent with Bloch shift of order (1-p). Expand the trace norm of the joint output and look for a strictly positive second-order term."
+kill = "The optimal success probability equals the Helstrom value for some p below 1 over all two-qubit interactions."
+closest = "Brun, Harrington and Wilde on time loops and state discrimination; Deutsch's model. Noise threshold unsearched."
+descendant = false
+helps = ["T06", "T17"]
+scores = [2, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Perturbative fixed-point expansion likely works for one interaction, which suffices; assumes Deutsch model and disputed mixture treatment."]
+
+[[idea]]
+id = "T11-19"
+title = "Measuring a squared field smeared over time sends signals faster than light"
+claim = "A Gaussian (unsharp) measurement of the squared field averaged over a spacetime region lets one party signal to another who is spacelike to them, at second order in the measurement strength. The same measurement at a single instant never does. The leaked signal has a closed form in two dimensions."
+why = "Shows which field quantities can really be measured. That limits collapse models and any theory where matter is monitored by something classical."
+first = "Non-selective measurement is an average of Gaussian unitaries exp(isQ) with Q quadratic. Propagate a kick through the linear mode map on a lattice of coupled oscillators and take the continuum limit."
+kill = "The signal vanishes in the continuum limit for every smearing, or the single-instant version signals too."
+closest = "Sorkin 1993; Borsten, Jubb and Kells; Bostelmann, Fewster and Ruep 2003.04660. A closed-form leak for the squared field was not seen in one search."
+descendant = false
+helps = ["T05", "T09", "T12"]
+scores = [2, 4, 3, 4, 1, 3, 2, 2]
+scorer_notes = ["Jubb 2106.09027 proves Gaussian measurements are causal only for smeared fields and identity, settling signalling for the squared field."]
+settled = true
+
+[[idea]]
+id = "T11-20"
+title = "One bit of messaging can fake any entangled pair of qubits"
+claim = "The statistics of all projective measurements on every pure two-qubit entangled state can be reproduced exactly by shared randomness plus one classical bit. First milestone: an exact protocol for states with larger Schmidt weight p from 0.75 to 0.835, just outside the range where one bit is already proved enough."
+why = "A building block: it fixes how much classical 'cheating' two qubits are worth, a yardstick for tests of entanglement."
+first = "Recover the known protocol for p above about 0.835. Fit the published neural-network protocols by a closed form at p = 0.8, verify the outcome integrals exactly on the sphere, and test one-bit Bell inequalities by linear programme."
+kill = "An explicit state and finite set of measurements with an exact dual certificate that one bit is not enough."
+closest = "Toner and Bacon (maximal case); Renner and Quintino 2207.12457 (one bit for p above about 0.835, a trit for all); Sidajaya et al. 2305.19935 (numerical evidence only). No exact proof for all states found in a December 2026 search."
+descendant = false
+helps = ["T05", "T18"]
+scores = [1, 2, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["Open per Renner-Quintino 2207.12457 and 2305.19935; 2026 follow-up 2607.23645 still numerical. Exact protocol is hard, only for qubits."]
+
+[[idea]]
+id = "T11-21"
+title = "Pin down the noise at which two qubits become classical to within half a percent"
+claim = "The mixing level at which the noisy singlet stops violating every Bell inequality with projective measurements lies between 0.6875 and 0.6925. That is, the order-3 Grothendieck constant is above 1.444, proved by an explicit inequality with a rational certificate."
+why = "A building block. The number says exactly when entanglement stops ruling out local explanations."
+first = "Start from the published 1.4367 inequality. Use Frank-Wolfe with symmetric measurement polytopes of 100 to 400 directions and exact branch-and-bound for the local bound."
+kill = "A local model certified for a mixing level above 0.6925."
+closest = "Designolle et al. 2302.04721 (1.4367 to 1.4546); 2409.03739v3, which must be opened first in case it already improves this."
+descendant = false
+helps = ["T18"]
+scores = [1, 2, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["2409.03739v3 (2026) still only gives about 1.4367 for order 3; jump to 1.444 on four cores is unlikely after specialists stalled."]
+
+[[idea]]
+id = "T11-22"
+title = "The best two-, three- and four-level quantum clocks, with certificates"
+claim = "For a self-contained clock with d levels that resets after each tick, accuracy (mean squared over variance of the tick time) peaks at 4.98 for d = 2 and 12.70 for d = 3, each to within 1%. Both already exceed d squared, while the classical limit is d."
+why = "Every timeless approach to quantum gravity needs an internal clock. This gives exact small-clock limits free of gravity assumptions."
+first = "A rough optimisation over no-tick generators gave 4.98, 12.70 and 24.85 for d = 2, 3, 4. Repeat in high precision, check by simulating ticks, then bound d = 2 with interval branch-and-bound."
+kill = "A d-level reset clock beats 5.03 at d = 2 or 12.83 at d = 3, or the tick simulation disagrees with the formula."
+closest = "Woods, Silva, Putz, Stupar and Renner (quantum clocks beat classical); Yang and Renner (upper limit scaling). Exact small-d optima are unsearched."
+descendant = false
+helps = ["T04", "T05", "T14"]
+scores = [1, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["My quick optimisation reproduced 4.98 and 12.70; closest Woods et al. and Budroni-Vitagliano-Woods 2005.04241. Sound small result, gravity link is thin."]
+
+[[idea]]
+id = "T11-23"
+title = "No Conway-Kochen beater among the simplest 3D directions"
+claim = "Every set of real three-dimensional directions that proves the Kochen-Specker theorem, with all components drawn from 0, 1, 2, 3 and the square roots of 2 and 3 up to sign, has at least 31 directions."
+why = "A building block for tests that values can't exist before measurement. The true minimum is stuck between 24 and 31, and this closes the natural hiding places."
+first = "Generate all directions, build the orthogonality graph, and solve 'smallest uncolourable subgraph' as a hitting-set problem with a SAT solver and symmetry breaking. Recover the 33 and 31 sets first."
+kill = "An explicit uncolourable set of 30 or fewer directions from this list."
+closest = "2306.13319 and Kirchweger, Peitl and Szeider (lower limit 24 for all sets); Conway-Kochen 31. This restricted coordinate search is unsearched."
+descendant = false
+helps = ["T18"]
+scores = [1, 3, 5, 4, 3, 2, 3, 2]
+scorer_notes = ["Sharp finite claim, but proving no 30-vector subset in a graph of hundreds of rays may exceed four cores."]
+
+[[idea]]
+id = "T11-24"
+title = "A pocket-sized game that needs infinitely many dimensions"
+claim = "There is a two-player game built from linear equations over bits, with at most 40 variables, that is won perfectly by some infinite-dimensional strategy but by no finite-dimensional one."
+why = "Current examples are far larger. A small one makes 'is nature finite-dimensional?' a question that can be explored by hand."
+first = "Search presentations of small non-residually-finite groups, embed them in linear-system solution groups, and minimise variables with coset enumeration while tracking whether the special central element survives."
+kill = "Exhaustive or structural proof that every such solution group below 41 variables either is residually finite at the central element or kills it."
+closest = "Slofstra's theorem that quantum correlations are not closed uses, from memory, over 200 variables. A smaller record is unsearched."
+descendant = false
+helps = ["T09", "T18"]
+scores = [1, 2, 2, 5, 3, 3, 1, 2]
+scorer_notes = ["Slofstra's example is large and no small one found; hunt has unlimited search space and no realistic negative proof."]
+
+[[idea]]
+id = "T11-26"
+title = "The first four-party entropy law beyond strong subadditivity survives quantum theory"
+claim = "The Zhang-Yeung inequality, which classical entropies of any four variables obey, also holds for the entropies of every four-party quantum state, although its five-party conditioned form is now known to fail."
+why = "Entropy inequalities decide which states can have a geometric dual. No unconditional quantum law beyond strong subadditivity is known."
+first = "Start gradient ascent from the published five-party counterexample, tracing or merging parties, for local dimension 2 to 4 with exact gradients. Check the search recovers the five-party violation."
+kill = "One explicit four-party density matrix violating the inequality by more than 1e-6 in interval arithmetic."
+closest = "2612.03820 (five-party conditioned form fails, four-party left open); Linden and Winter quant-ph/0406162; 1107.0624."
+descendant = false
+helps = ["T03", "T12", "T18"]
+scores = [3, 2, 4, 4, 4, 4, 4, 3]
+scorer_notes = ["Sun 2612.03820 breaks only the five-party conditioned form; proof is very hard, though a counterexample search is cheap."]
+
+[[idea]]
+id = "T11-27"
+title = "No perfectly shared state of eight four-level systems exists"
+claim = "There is no pure state of eight four-level systems in which every group of four is completely random. The proof is an exact infeasibility certificate from linear or semidefinite constraints on weight enumerators."
+why = "Such states are the tiles of toy models where space comes from entanglement. Ruling one out limits which discrete geometries can be tiled."
+first = "Check the public table of these states to confirm the case is still open. Then add split-weight and shadow constraints, symmetrise under permutations, and seek a rational dual certificate."
+kill = "An explicit state (stabiliser, graph or otherwise) with all four-party marginals maximally mixed."
+closest = "Huber and Wyderka's table of absolutely maximally entangled states; quantum weight-enumerator bounds. Open status is from memory and must be checked."
+descendant = false
+helps = ["T03", "T18"]
+scores = [1, 2, 4, 5, 4, 2, 3, 2]
+scorer_notes = ["Still open: 2604.25790 and 2612.03319 say so. Exact certificate would be excellent, but standard enumerator bounds have already failed."]
+
+[[idea]]
+id = "T11-28"
+title = "A classical wave passes the neutrino test of quantum superposition"
+claim = "The MINOS muon-neutrino survival data that were said to violate the Leggett-Garg limit on classical behaviour are fitted equally well by an explicit classical model. In it each neutrino carries a definite flavour that switches at a rate set by a hidden phase, and the same quantity breaks the limit."
+why = "Clears up what the longest-distance claimed quantum test really shows, and gives an impostor for other field-based quantum tests."
+first = "Build a two-state hidden-phase switching model that breaks the stationarity assumption, fit the published energy bins, and recompute the published Leggett-Garg sum from the fitted model."
+kill = "The classical model can't reach the published violation while keeping a chi-squared within 4 of the quantum fit."
+closest = "1602.00041 (claim of 6 sigma); 2504.05375 (cut to 2 to 3 sigma); Clemente and Kofler on the assumptions. An explicit fitted model was not found."
+descendant = false
+helps = ["T16", "T18"]
+scores = [1, 5, 4, 4, 3, 2, 2, 2]
+scorer_notes = ["Classical time-dependent switching can almost certainly fit; 1602.00041 critics already flag the stationarity assumption."]
+
+[[idea]]
+id = "T11-29"
+title = "Faking entanglement by rigged settings gets cheaper in bulk"
+claim = "To fake perfect play of the magic-square game, hidden variables must know log2(9/8) = 0.170 bits about the settings per round. Faking two rounds at once costs exactly log2(81/66) = 0.295 bits, less than double, because the best classical score on the doubled game is 66/81 rather than 64/81."
+why = "Puts a price on the 'everything was fixed at the start' escape from Bell's theorem, and tests whether that price can shrink to nothing."
+first = "Each hidden value wins at most 8 of 9 settings, which gives the one-round cost. A rough hill-climb found 66/81 for two rounds. Prove it is optimal by integer programme, then symmetrise the winning strategies to meet the bound."
+kill = "The integer programme finds a doubled-game classical score of 67/81 or more, or symmetrised strategies can't spread evenly over all 81 question pairs."
+closest = "Hall's measurement-dependence models; Raz's parallel repetition theorem. The bulk price for the magic square is unsearched."
+descendant = false
+helps = ["T05", "T18"]
+scores = [1, 4, 5, 4, 3, 2, 3, 1]
+scorer_notes = ["Finite integer programme decides 66/81; single-round cost follows directly from value 8/9. No two-copy value found in search."]
+
+[[idea]]
+id = "T11-30"
+title = "Conserving all three spin directions costs more than conserving one"
+claim = "A quantum measurement of a spin component that must conserve total angular momentum in every direction has a larger minimum error than one that must conserve only a perpendicular component, for equal-sized devices. The ratio tends to a constant above 1 as the device grows."
+why = "Links symmetry to what can be measured at all. It supplies the non-commuting version of a limit used for quantum reference frames."
+first = "Use rotation symmetry to turn 'best apparatus state of spin j' into a small semidefinite programme in total-spin blocks. Solve for j up to 50 and extrapolate in 1/j."
+kill = "The ratio tends to 1, or the full rotation-symmetric optimum equals the single-axis optimum at every j."
+closest = "Wigner-Araki-Yanase theorem and its quantitative versions; reference-frame resource theory. The non-commuting ratio is unsearched."
+descendant = false
+helps = ["T03", "T05", "T10"]
+scores = [1, 4, 4, 4, 3, 2, 2, 2]
+scorer_notes = ["Small symmetric semidefinite programme gives a definite ratio; close to Ahmadi-Jennings-Rudolph asymmetry work. Specialist interest."]
+
+[[idea]]
+id = "T11-31"
+title = "Blurry quantum rulers leak the entanglement they should conserve"
+claim = "For ideal quantum reference frames, entanglement plus coherence is unchanged when you switch frames. For a frame with finite spread in its charge, the sum changes by an amount that falls as the inverse square of that spread, with a computable coefficient that can have either sign."
+why = "Real frames are finite, and gravity's constraints force finite frames. This says how exact 'entanglement depends on the observer' really is."
+first = "Take the published ideal-frame identity for a cyclic group, replace the frame by a truncated number state superposition of width m, and compute the change numerically for m = 2 to 40, then expand."
+kill = "The change falls faster than every power of 1/m or slower than 1/m^2 for smooth frame states, or always has one sign."
+closest = "Cepollaro et al. 2406.19448 (ideal frames); 2512.12645 (finite groups). The finite-width correction was not seen in one search."
+descendant = false
+helps = ["T03", "T05", "T12"]
+scores = [1, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Easy small-matrix numerics extending 2406.19448; power depends on frame-state smoothness, so the universal inverse-square law is fragile."]
+
+[[idea]]
+id = "T11-32"
+title = "Can two interacting clocks both see ordinary quantum mechanics?"
+claim = "It is known that a system timed by a clock that interacts with it can evolve without conserving probability. New claim: for two clocks whose coupling doesn't commute with the rest of the energy, no redefinition of clock readings restores norm preservation for both at first order, even though it can be restored for either one alone."
+why = "Timeless quantum cosmology assumes some clock gives ordinary quantum mechanics. This is a gravity-free test of whether that can hold for everyone."
+first = "Two finite clocks plus a qubit, total energy zero. Solve the constraint exactly, reproduce the published non-Hermitian case, then treat relabellings as unknown positive operators and test feasibility for both clocks by semidefinite programme."
+kill = "A pair of clock relabellings that makes both conditional evolutions norm-preserving at first order for a generic non-commuting coupling, or proof that neither can be fixed even alone."
+closest = "Paiva and co-workers, Communications Physics 2022 (2204.04177), have non-Hermitian evolution for two gravitating particles from either clock; Smith and Ahmadi on interacting clocks. The simultaneous no-go is unsearched."
+descendant = false
+helps = ["T14", "T05", "T04"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Feasible small SDP, but the no-go depends on which relabellings are allowed; close to 2204.04177."]
+
+[[idea]]
+id = "T11-33"
+title = "Conservation laws limit how well the world can agree on a fact"
+claim = "If a system property doesn't commute with a conserved charge, N environment fragments can't all hold a perfect record of it. The average record error is at least a constant over N squared for fragments of fixed size, and the bound is reached."
+why = "Classical reality is often explained by many copies of a record in the environment. This says symmetry alone puts a floor under how classical things can get."
+first = "Combine the conserved-charge bound on measurement error with the definition of redundant records. Test with a qubit and N spin-half fragments under energy-conserving unitaries by semidefinite programme for N up to 8."
+kill = "An explicit charge-conserving interaction giving average record error that falls faster than 1/N^2."
+closest = "Zurek's quantum Darwinism; spectrum broadcast structures; Wigner-Araki-Yanase bounds. The combination is unsearched."
+descendant = false
+helps = ["T05", "T12", "T10"]
+scores = [1, 4, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["Search found no paper joining conservation-law measurement bounds to redundant records. Small semidefinite tests; attaining 1/N^2 is uncertain."]
+
+[[idea]]
+id = "T11-34"
+title = "Our energy test gains a true three-way version"
+claim = "The repo's proved limit on what unentangled imitations can do in an energy or pressure reading (R07) extends to three field modes. Some reading of that kind exceeds the value reachable by any mixture of states entangled only in pairs, and the relative gap falls as one over the occupation number."
+why = "Extends our own test from 'some entanglement' to 'entanglement no pair could hold', and shows how fast it fades for large systems."
+first = "The reading depends only on second moments, so optimise over covariance matrices. The pairwise-mixture limit is a semidefinite programme at fixed occupations n. Reproduce the two-mode ceiling first."
+kill = "The semidefinite programme shows zero gap for every quadratic three-mode reading at n = 0.5, 1 and 5."
+closest = "R07 and the pressure note in this repo; Hyllus and Eisert on covariance-matrix witnesses. The three-mode ceiling is unsearched."
+descendant = true
+helps = ["T19", "T05", "T13"]
+scores = [1, 5, 4, 4, 2, 1, 2, 1]
+scorer_notes = ["Small covariance-matrix programme; genuine multipartite Gaussian witnesses by Hyllus-Eisert make this a routine extension."]
+
+[[idea]]
+id = "T11-35"
+title = "Electric charge can be superposed in a lab, and the ban returns as a power law"
+claim = "A superposition of a charge being here or in a reference body a distance L away loses visibility only as (L/a)^(-c) with c proportional to the fine-structure constant, where a is the charge's size. The strict rule against superposing charges is the infinite-L limit, and c has a closed form."
+why = "Asks whether charge superselection is a law or a long-distance effect of gauge fields. It is a template for the harder gravity case."
+first = "Overlap of the coherent electromagnetic field states for charge at 0 and at L, moved in time T. Do the photon-number integral with cut-offs at 1/a and 1/T, then separate radiated from recoverable dressing."
+kill = "The exponent is zero once the recoverable static field is removed, or visibility vanishes at finite L."
+closest = "Strocchi and Wightman; Aharonov and Susskind; infrared decoherence papers by Carney, Chaurette, Neuenfeld and Semenoff. This interpolation is unsearched."
+descendant = false
+helps = ["T03", "T05", "T09", "T12"]
+scores = [2, 3, 3, 3, 2, 3, 3, 2]
+scorer_notes = ["Infrared power-law dressing overlaps are long known; exponent depends on motion protocol and recoverable-field split."]
+
+[[idea]]
+id = "T11-36"
+title = "Three settings are not enough to catch almost-quantum boxes cheating"
+claim = "The new proof that 'almost quantum' correlations break the information causality principle uses over 100,000 settings per side. No almost-quantum box with three or fewer two-outcome settings per side breaks it under any protocol that uses one box per round, one message bit and up to four data bits."
+why = "Information causality was a hope for deriving quantum theory from principle. This shows how costly it is to use as a filter."
+first = "Fix classical pre- and post-processing, enumerate protocols up to relabelling, and maximise the information gain over the almost-quantum set with a semidefinite outer loop. Check on a perfect box, which must break it."
+kill = "An explicit almost-quantum box with three or fewer settings and a listed protocol whose gain exceeds one bit."
+closest = "2610.41444 (unbounded violation, many settings, asks about economy); 2610.06604 (principle doesn't single out quantum theory)."
+descendant = false
+helps = ["T17", "T18"]
+scores = [1, 3, 3, 3, 3, 2, 2, 2]
+scorer_notes = ["Finite protocol list makes a bounded computation, but optimising nonconvex information gain won't certify absence; narrow scope."]
+
+[[idea]]
+id = "T11-37"
+title = "Bits shaped like polygons can never interact reversibly"
+claim = "Take two identical bits whose state space is a regular polygon with 4 to 12 corners. For every joint state space between the smallest and largest allowed, every reversible joint transformation is a local one or a swap, so none of them creates entanglement."
+why = "Backs the view that a smooth, continuous state space is forced once interactions exist. Finite toy theories then can't replace quantum theory."
+first = "For each polygon, enumerate linear maps permuting the product pure states, then check whether any larger joint symmetry can exist by a finite graph-automorphism search. Recover the known square case."
+kill = "An explicit joint state space and reversible map taking a product state to an entangled one for some polygon."
+closest = "Gross, Muller, Colbeck and Dahlsten (box world has only trivial dynamics); Al-Safi and Short. All intermediate polygon composites are unsearched."
+descendant = false
+helps = ["T08", "T17"]
+scores = [2, 3, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["Finite search; Gross et al 0910.1840 covers box world only. Continuum of intermediate composites needs a symmetry argument, seems tractable."]
+
+[[idea]]
+id = "T11-38"
+title = "Neutrino flavours in vacuum can't show the simplest contextuality test"
+claim = "With measured mixing angles, no choice of five baselines, energies and flavours gives five distinct three-flavour projectors, each orthogonal to the next, in vacuum oscillation. The five-projector contextuality test is therefore impossible with flavour detection alone, for any value of the CP phase."
+why = "Neutrinos are nature's only long-distance three-level quantum system. This settles what they can and can't prove about reality."
+first = "A zero of any flavour amplitude fixes the two oscillation phases to a few values. Sum these around every 5-cycle; a rough run gave a smallest mismatch of 0.72 radians at one CP phase. Repeat with intervals over global-fit ranges."
+kill = "One set of five distinct projectors closes for mixing angles inside the global-fit 3-sigma ranges."
+closest = "KCBS inequality; Leggett-Garg neutrino papers such as 1602.00041. A search for KCBS with neutrinos found nothing."
+descendant = false
+helps = ["T08", "T16"]
+scores = [1, 5, 5, 4, 3, 1, 2, 1]
+scorer_notes = ["Finite trigonometric check with a clean outcome; interval proof easy, but interest beyond neutrino contextuality papers is small."]
+
+[[idea]]
+id = "T11-39"
+title = "Some published neutrino decoherence limits describe impossible physics"
+claim = "In three-flavour fits with a diagonal energy-basis decoherence model, complete positivity forces the square roots of the three rates to obey the triangle inequality. At least one paper published since 2015 quotes a best fit or an allowed region that lies partly outside this set."
+why = "Decoherence limits are quoted as tests of quantum gravity. A limit on an impossible model isn't a limit on nature."
+first = "Derive the condition: rates are squared distances between three points. Collect the parametrisations in about 20 papers from IceCube, MINOS, NOvA, DUNE and reactor studies, and check each quoted region."
+kill = "Every collected region satisfies the triangle inequality, including the axis cases where only one rate is non-zero."
+closest = "hep-ph/0603028 (corrected its own earlier fit for this reason); 1702.04738 and 2001.09250 (partial conditions). No systematic audit found."
+descendant = false
+helps = ["T05", "T16", "T18"]
+scores = [2, 4, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Exact condition is easy and checkable; 1702.04738 and 2306.14699 state partial constraints, no full audit found. Outcome needs only one bad region."]
+
+[[idea]]
+id = "T11-40"
+title = "A go-between can only build entanglement so fast, whatever the masses"
+claim = "Two systems that touch only through a mediator with d levels, with each coupling of strength at most h, can't gain entanglement faster than h times log d times a constant below 2, for any ancillas. The best constant is the same as for a direct interaction acting on d levels."
+why = "Gives a clean speed limit for force carriers. A faster signal would prove that the carrier has more hidden states than assumed."
+first = "Write the entanglement rate as a commutator with the reduced state's logarithm. Maximise numerically for d = 2, 3, 4 with ancillas of size d, then adapt the known small-incremental-entangling proof to a mediator."
+kill = "A state and couplings with rate above 2 h log d, or a mediator constant strictly larger than the direct-interaction one."
+closest = "Bravyi's small incremental entangling problem; Van Acoleyen, Marien and Verstraete's proof. The mediator version is unsearched."
+descendant = false
+helps = ["T03", "T05", "T10"]
+scores = [2, 3, 4, 4, 2, 3, 3, 2]
+scorer_notes = ["Mostly reduces to small incremental entangling across the mediator cut; proving a constant below 2 is the hard, already open part."]
+
+[[idea]]
+id = "T11-41"
+title = "The key bound-entanglement suspect stays undistillable with three copies"
+claim = "The three-level Werner state at the edge of one-copy undistillability is also undistillable from three copies. The proof is an exact sum-of-squares certificate for the matching inequality on rank-two operators."
+why = "Whether negative-partial-transpose entanglement can be locked away for ever is the main open question on reversibility of entanglement. It has a direct counterpart in black hole information."
+first = "Reproduce the 2026 two-copy proofs. Then minimise the three-copy form over rank-two operators in 27 by 27 dimensions from many starts, after recovering the known two-copy-distillable state as a planted failure."
+kill = "One explicit Schmidt-rank-two vector with negative value for three copies, in rational arithmetic."
+closest = "2607.24479, 2607.21367 and 2607.24309 (two copies settled, three-copy endpoint open); 2608.08836 (a non-Werner state fails at two copies)."
+descendant = false
+helps = ["T12", "T18"]
+scores = [1, 2, 4, 5, 3, 4, 5, 2]
+scorer_notes = ["2608.02647 and 2607.24479 leave the three-copy endpoint open after serious effort. Exact 27 by 27 certificate is a long shot."]
+
+[[idea]]
+id = "T11-42"
+title = "Entropy laws break for events ordered in time"
+claim = "Assign a single 'state over time' (the pseudo-density matrix) to three successive measurements on one qubit, and define entropy from the sizes of its eigenvalues. Strong subadditivity then fails for some explicit channel pair, and the largest failure for unital qubit channels is a closed-form number."
+why = "Proposals for emergent time use entropies between past and future. This says which proofs from ordinary entropy no longer work."
+first = "Build the 8 by 8 matrix for two channels between three measurements, compute the three entropies, and maximise the violation over all qubit channel pairs. Derive the unital maximum by symmetry."
+kill = "A proof that strong subadditivity holds for all qubit channel pairs with this entropy definition."
+closest = "Fitzsimons, Jones and Vedral on pseudo-density matrices; timelike entanglement entropy papers in holography. This check is unsearched."
+descendant = false
+helps = ["T03", "T14", "T12"]
+scores = [1, 5, 4, 5, 3, 2, 2, 2]
+scorer_notes = ["Two-time entropy studied in 2608.28946; three-time failure is likely and a quick explicit search, but narrow."]
+
+[[idea]]
+id = "T11-43"
+title = "Best codes that respect a symmetry sit within a factor two of the known limit"
+claim = "For encoding one qubit so that a conserved charge acts independently on each of n = 3 to 8 qubits, the smallest achievable worst-case error after losing one qubit is within a factor of 2 of the published lower limit. The optimal codes are found and certified."
+why = "A building block. The clash between exact error correction and symmetry is one argument that quantum gravity has no global symmetries."
+first = "Alternate semidefinite programmes over encoder and decoder in charge blocks for each n. Bound from below with a dual programme that keeps the charge constraint, and compare with the published bound."
+kill = "The certified optimum exceeds twice the published limit for some n from 3 to 8."
+closest = "Faist et al. on approximate symmetric codes; Eastin and Knill; Harlow and Ooguri on no global symmetries. Exact small-n optima are unsearched."
+descendant = false
+helps = ["T02", "T03", "T12"]
+scores = [2, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Bounds by Faist et al. and near-optimal codes exist; small-n search fine, but alternating programmes are not convex, so certification is uncertain."]
+
+[[idea]]
+id = "T11-44"
+title = "A leaky observer never quite stops the 'whose facts?' paradox, but hides it exponentially"
+claim = "In the two-setting 'local friendliness' test, let each of k memory qubits holding the observer's record leak its value with probability e. For every k and every e below 1 some settings still break the limit, so no threshold exists. The best excess is 2 sqrt(1 + (1-e)^(2k)) - 2, so the runs needed grow like exp(4ke)."
+why = "Shows there is no sharp quantum-classical border for observers, only a cost. That separates what is impossible from what is merely out of reach."
+first = "Leakage damps the undone coherence by v = (1-e)^k. Maximise the two-setting inequality with correlation matrix diag(v,1), then check that settings which read the observer's record stay compatible with the optimum."
+kill = "Reading the observer's record forces settings for which the violation vanishes at some positive v."
+closest = "Bong et al. on the local friendliness theorem; later quantum-computer proposals. This leakage scaling is unsearched."
+descendant = false
+helps = ["T05", "T12"]
+scores = [1, 5, 3, 5, 2, 2, 2, 1]
+scorer_notes = ["Horodecki formula with diag(v,1) gives it in lines; record-reading setting is already optimal. True but near textbook."]
+
+[[idea]]
+id = "T11-45"
+title = "At least one textbook Bell number is wrong in the fourth decimal"
+claim = "Among the published maximum quantum values for the roughly 175 known tight Bell inequalities with four two-outcome settings a side, at least one quoted value is off by more than 0.0001. Certified lower and upper values, as exact rationals, can be given for at least 150 of them."
+why = "A building block: a trusted table that other searches for post-quantum effects or bound entanglement can lean on."
+first = "Load the published list, run see-saw to get explicit strategies, run the level-2 or level-3 moment programme, round both to rationals and compare with the quoted decimals. Plant five altered entries first."
+kill = "All quoted values agree with certified intervals narrower than 0.0001."
+closest = "Brunner and Gisin's and Pal and Vertesi's inequality lists; the 2026 proofs about I3322 (2608.29734, 2609.06038). A certified table was not searched for."
+descendant = false
+helps = ["T18", "T17"]
+scores = [1, 3, 3, 5, 3, 2, 2, 2]
+scorer_notes = ["Exact certificates checkable, but wagers on a stray misprint; importance is narrow and 150 rational certificates is laborious."]

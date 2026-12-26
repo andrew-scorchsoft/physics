@@ -1,0 +1,653 @@
+# T03 Holography and spacetime from entanglement. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T03-01"
+title = "Does the 'no pure GHZ' rule survive when spacetime moves?"
+claim = "For pure three-party states dual to time-dependent AdS3, half the Markov gap is still at least the genuine multi-entropy when both are computed with covariant extremal surfaces. The published proof covers only time-symmetric states, so a rotating or collapsing geometry could break it."
+why = "It is the first known rule on three-party entanglement for any state with a geometry. If it holds covariantly it filters real, dynamical quantum gravity states, not only frozen ones."
+first = "Rotating BTZ and thin-shell collapse. Compute interval geodesics, wedge cross-sections and trivalent extremal networks in embedding coordinates, then minimise the gap between the two sides over endpoints and boosts."
+kill = "One explicit geometry obeying the null energy condition, with extremal surfaces checked to 30 digits, where half the Markov gap is below the genuine multi-entropy."
+closest = "Balasubramanian et al., arXiv:2509.03621, leaves the covariant case to future work. Searched briefly; no covariant proof seen."
+descendant = false
+helps = ["T11", "T12", "T18"]
+scores = [3, 4, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["2509.03621 explicitly leaves covariant case open; 2605.26617 extends to mixed states only. Extremal networks in AdS3 make a sharp counterexample hunt.", "Counterexample search in rotating BTZ is concrete, but no violation proves nothing without a covariant proof. 2509.03621 leaves the case open. Three-dimensional gravity only.", "Closest 2509.03621 explicitly leaves the covariant case open; 2608.09304 computes covariant multi-entropy in AdS3-Vaidya, so tools exist. In fairness a maximin proof may settle it quickly. Three-dimensional only."]
+
+[[idea]]
+id = "T03-02"
+title = "A handful of qubits that passes every published test for having a geometry"
+claim = "There is a pure state of at most eight qubits that strictly satisfies monogamy of mutual information, the five-party holographic inequalities and the 'no pure GHZ' inequality for every grouping of its qubits. So the known tests together can't certify a geometry."
+why = "Tells us which entanglement tests are only necessary, not sufficient. Any claim that a lab or model state 'has a geometry' would need something stronger."
+first = "Parameterise states with a symmetric ansatz, compute entropies and reflected entropy exactly and multi-entropy at integer replica number, then maximise the smallest margin by gradient search. Plant a perfect-tensor network as control."
+kill = "A proof that some fixed finite dimension forces a violation, or an exhaustive certified bound showing the smallest margin is never positive at eight qubits or fewer."
+closest = "arXiv:2510.08520 shows stabiliser states never strictly pass the GHZ test. The combined search is unsearched."
+descendant = false
+helps = ["T11", "T17", "T18"]
+scores = [2, 4, 3, 5, 3, 2, 3, 2]
+scorer_notes = ["Easily checked explicit state likely exists; only shows known necessary tests are not sufficient, which few doubt."]
+
+[[idea]]
+id = "T03-03"
+title = "Break or prove the multi-entropy sandwich for three-party mixed states"
+claim = "In every static AdS3 geometry, including multi-boundary wormholes, the three-party reflected multi-entropy lies between one and two times the three-party entanglement wedge cross-section, as recently conjectured from hyperbolic triangles."
+why = "A building block. It would give a second genuinely three-party constraint on geometric states, this time for mixed states."
+first = "Triangulate the canonically purified wedge, compute minimal trivalent networks on glued hyperbolic surfaces, and scan three-interval regions and pair-of-pants moduli, starting near phase transitions."
+kill = "One hyperbolic surface where the ratio leaves the range from 1 to 2, certified with interval arithmetic on geodesic lengths."
+closest = "Conjecture in Naskar, arXiv:2605.26617, supported there only by heuristic triangle arguments. Not known to be settled."
+descendant = false
+helps = ["T11", "T18"]
+scores = [2, 4, 5, 4, 3, 2, 4, 2]
+scorer_notes = ["Conjecture in 2605.26617v2 rests on heuristic triangles, no proof or counterexample there; hyperbolic network scan is easy and decisive."]
+
+[[idea]]
+id = "T03-04"
+title = "Can genuine three-party multi-entropy be negative?"
+claim = "Some pure state of three systems of dimension at most four has negative genuine multi-entropy at replica number two. If so, positivity is a special property of geometric states rather than a law of quantum mechanics."
+why = "Decides whether a sign seen in gravity is a real filter on states or true of everything. A true filter is useful in the search for what makes spacetime."
+first = "Write the replica-two quantity as a polynomial contraction of the state tensor, minimise it with exact gradients from many starts for local dimensions 2, 3 and 4, then round the best point to rationals."
+kill = "A sum-of-squares or other written proof that the quantity is non-negative for all tensors in these dimensions, which would make positivity useless as a filter."
+closest = "arXiv:2502.07995 and 2509.03621 note that general positivity is not known. No counterexample seen in a brief search."
+descendant = false
+helps = ["T11", "T18"]
+scores = [2, 5, 5, 5, 3, 2, 2, 2]
+scorer_notes = ["My quick minimisation gives negative values for qubits. 2502.07995 shows negativity only above replica two; 2609.30754 gives zero for Gaussian states.", "My quick minimisation gives -0.137 already for three qubits (GHZ gives 0), so true in seconds. 2611.34715 has a negative n=4 replica moment; 2504.16589 calls negativity unseen. Weak filter for spacetime.", "My minimiser finds -0.137 for three qubits in seconds, so it's true and quick. 2502.07995 already gives negative GHZ values for replica number above two, so little is at stake."]
+
+[[idea]]
+id = "T03-05"
+title = "Counting the magic gates that a geometry needs"
+claim = "If a pure three-party state is made by Clifford gates and t T gates, its strict margin in the 'no pure GHZ' inequality is at most a fixed constant times t. A geometric state with margin of order 1/G would then need at least order 1/G magic gates."
+why = "Turns 'spacetime needs magic' into a number. It links the strength of gravity to a resource count, for any quantum system claimed to simulate a geometry."
+first = "Use stabiliser nullity: show local Cliffords reduce the state to Bell pairs, GHZ states and a remainder of order t qubits. Then bound both sides on the remainder by its size."
+kill = "A family of states with bounded t and a margin that grows with system size, or a remainder that stays large after local Clifford reduction."
+closest = "arXiv:2510.08520 gives the t=0 case, where the margin is never positive. The linear-in-t bound is unsearched."
+descendant = false
+helps = ["T11", "T12", "T17", "T18"]
+scores = [2, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Provable by stabiliser-group decomposition; t=0 in 2510.08520. No linear-in-t bound found, though geometry needing extensive magic is already argued elsewhere.", "2510.08520 has the stabiliser case and proposes the margin as magic. Linear-in-t bound looks new, but the remainder lemma is unproved, and geometry needing much magic is already argued elsewhere (2403.07056).", "Closest 2510.08520 covers only stabiliser states (t=0). Nullity route plausible; local Clifford reduction of a three-party code with small remainder is the one uncertain step. Constrains simulations more than gravity."]
+
+[[idea]]
+id = "T03-06"
+title = "Do the two stubborn six-party states have tree-shaped geometries?"
+claim = "Both six-party extreme entropy vectors that are currently realised only by graphs with a loop in the bulk also have tree graphs, once parties may be attached to several boundary vertices. This would keep the strong tree conjecture alive."
+why = "If every extreme holographic state is a tree, the full list of rules for geometric entropies follows from much simpler data. That would organise all such constraints."
+first = "Take the two vectors from the published data. Enumerate tree topologies with up to 14 leaves and solve the min-cut equations by mixed-integer programming, first recovering a known tree as a control."
+kill = "An infeasibility proof covering all trees, for example from a bound on needed leaves. Failing to find a tree within a leaf limit does not count."
+closest = "He, Hubeny and Rota, arXiv:2412.15364, report two graphs with a bulk cycle and leave the tree question open."
+descendant = false
+helps = ["T11", "T18"]
+scores = [2, 2, 3, 4, 2, 3, 3, 3]
+scorer_notes = ["He-Hubeny-Rota leave it open; tree search may find one, but failure proves nothing and all-tree infeasibility is hard."]
+
+[[idea]]
+id = "T03-07"
+title = "Settle the six orphan entropy vectors of the six-party problem"
+claim = "Each of the six orbits of six-party extreme vectors that obey all known holographic inequalities but have no known graph violates some new valid inequality, provable by a contraction map. So none of them has a geometry."
+why = "Finishes one finite chapter of 'which states can have a geometry' with proofs either way."
+first = "For each vector, search integer inequalities that it violates, generate candidates by lifting five- and six-party ones, and test each with a SAT solver looking for a contraction map."
+kill = "A graph with explicit weights whose minimal cuts reproduce one of the six vectors exactly in rational arithmetic."
+closest = "arXiv:2412.15364 left six orbits unresolved. Later progress, including a 2026 reinforcement learning paper, needs checking first."
+descendant = false
+helps = ["T18", "T20"]
+scores = [2, 4, 5, 5, 1, 2, 3, 2]
+scorer_notes = ["False: He, Lee and Ooguri 2601.19979 found explicit graphs for three of the six (146, 180, 181)."]
+settled = true
+
+[[idea]]
+id = "T03-08"
+title = "Free electrons that pass one geometry test and fail the next"
+claim = "For a massless free Dirac fermion on a two-dimensional lattice, there are five regions whose entropies obey monogamy for every grouping but violate the five-party cyclic holographic inequality in the continuum limit."
+why = "Shows whether higher inequalities detect missing gravity that monogamy can't. That matters because monogamy is the test most often quoted."
+first = "Compute entropies exactly from two-point functions on lattices up to about 60 by 60. Optimise five-region layouts, then extrapolate the violation at fixed shape as the lattice is refined."
+kill = "The violation shrinks to zero under refinement for every layout, or monogamy already fails in every layout that violates the cyclic inequality."
+closest = "Free-field tripartite information is studied by Agon, Bueno and Casini, arXiv:2109.09179. The five-party version is unsearched."
+descendant = false
+helps = ["T10", "T11", "T18"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Correlator method is standard, but five-region optimisation and continuum extrapolation on 60 by 60 lattices may be inconclusive."]
+
+[[idea]]
+id = "T03-09"
+title = "A two-boson theory that mimics gravity's monogamy rule"
+claim = "The c=2 SU(3) level-one theory, just two free bosons on a special torus, strictly obeys Renyi monogamy for two intervals at replica numbers 2, 3 and 4 and at every cross-ratio. So that sign is not evidence of a gravity dual."
+why = "A dull impostor for a famous signature of geometry. One free boson only saturates or breaks the rule, so the change at c=2 is a surprise worth understanding."
+first = "At replica two the test becomes: is the lattice theta function below that of the square lattice Z^4? Our quick check gives 0.93, 0.95 and 0.99 at three cross-ratios. Next use Riemann theta functions for replicas 3 and 4."
+kill = "A cross-ratio at replica 2, 3 or 4 where the ratio reaches or exceeds one. The answer must match known c=1 formulas first."
+closest = "arXiv:2211.11952 computes Renyi-2 N-partite information. Link to theta-function extremality (reverse Minkowski) not found in one search."
+descendant = false
+helps = ["T09", "T10", "T18", "T20"]
+scores = [1, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Concrete theta-function check, replica two nearly done; one tuned theory undermining a weak signature."]
+
+[[idea]]
+id = "T03-10"
+title = "The smallest central charge that can obey Renyi monogamy"
+claim = "No unitary, modular-invariant two-dimensional theory with c below 1 obeys Renyi-2 monogamy at the symmetric point, and at c=1 only the SU(2) self-dual boson does, by exact saturation. Consistency alone sets this threshold."
+why = "Turns a gravity signature into a theorem about all two-dimensional theories, using only modular invariance. A clean building block for asking which theories can have a bulk."
+first = "Monogamy at cross-ratio 1/2 bounds the torus partition function at the self-dual point. Minimise it by linear programming over modular-invariant spectra, then round the dual to an exact certificate."
+kill = "A modular-invariant spectrum with c below 1 whose partition function lies under the threshold. All minimal models are listed, so they give an immediate check."
+closest = "Modular bootstrap work such as arXiv:1903.06272 bounds gaps. Applying it to entropy monogamy is unsearched."
+descendant = false
+helps = ["T09", "T18", "T20"]
+scores = [2, 5, 5, 5, 3, 2, 3, 2]
+scorer_notes = ["Unitary c below 1 is fully classified, so torus values at tau=i decide it; Ising and SU(2) numbers look consistent. No prior statement found.", "Checks out: SU(2) level 1 gives exactly 2, Ising 1.896 against 1.414, and higher diagonal minimal models are worse. So it is a finite listing, not a deep bootstrap. Near: 2408.04011; no monogamy version found.", "I verified threshold Z(i)=2^c: SU(2) boson saturates exactly, minimal models m=3 to 20 all exceed it. Follows quickly from known c<=1 classification. Renyi-2 monogamy isn't really a gravity signature (1006.0047)."]
+
+[[idea]]
+id = "T03-11"
+title = "Stress-test the new strengthened null energy bound on free fields"
+claim = "Free massless scalars in three and four dimensions obey the bound recently derived from restricted quantum focusing: the null energy inequality can't be saturated faster than linearly in the area of a shrinking null deformation, for all squeezed near-vacuum states."
+why = "The bound comes from assuming a rule of semiclassical gravity. A free-field violation would sink that rule, which is used to axiomatise gravity with quantum matter."
+first = "Use null-plane quantisation, where each light ray is a chiral theory. Compute relative entropy to second order for one- and two-particle squeezing across neighbouring rays as the strip area shrinks."
+kill = "A normalisable state with finite energy whose deficit falls faster than linearly in area within the stated class of states."
+closest = "Franken et al., arXiv:2510.13961, derive the bound and speculate it is universal. A systematic free-field test was not found."
+descendant = false
+helps = ["T01", "T12", "T09"]
+scores = [3, 3, 3, 3, 3, 3, 4, 3]
+scorer_notes = ["Franken et al 2510.13961 suggest a universal strengthened bound; a free-field test is sensible, but a no-violation search over squeezed states is not proof."]
+
+[[idea]]
+id = "T03-12"
+title = "Can scalar hair undercut the lowest-energy holographic vacuum on a circle?"
+claim = "In maximal gauged supergravity truncated to three scalars in AdS5, no smooth solution with undeformed boundary conditions, zero gauge fields and one shrinking circle has less energy than the Horowitz-Myers soliton."
+why = "The soliton is the gravity dual of a confining vacuum. If scalars from string theory could lower it, the accepted ground state of a whole class of theories would be wrong."
+first = "Shoot from the smooth tip with three scalar values, tune the sources to zero, and compute the boundary energy at fixed circle size. Reproduce the known soliton energy as a control."
+kill = "A smooth source-free solution with energy below the soliton, confirmed at two tolerances and by the first law. Its potential must be the supergravity one, not engineered."
+closest = "Horowitz-Myers conjecture and uniqueness work such as hep-th/0204081. The scalar-hair version within supergravity is unsearched."
+descendant = false
+helps = ["T06", "T02", "T09"]
+scores = [2, 4, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Clear shooting problem with real supergravity potential; likely true, but a three-parameter scan is not a proof."]
+
+[[idea]]
+id = "T03-13"
+title = "Entanglement at one moment can't tell which way spacetime is turning"
+claim = "Near vacuum AdS3 and AdS4, the entropies of all regions at one instant fix the spatial metric and also the rate of change of space, except for one overall sign. A state and its complex conjugate share all entropies but have opposite rotation."
+why = "Direct answer to our open question D08: equal-time entropies can't supply all directional information. It says exactly what extra data a state must provide."
+first = "Expand extremal-surface areas to second order in the extrinsic curvature. Show the first-order term vanishes, then find the kernel of the quadratic map numerically. Rotating BTZ with either spin is the check."
+kill = "Two geometries with equal entropies for all regions that differ by more than the overall sign, for example with the sign flipped in only one place."
+closest = "Our D08, G01 and R08. Bulk inversion papers such as arXiv:2605.16459 treat covariant data. The sign ambiguity is unsearched."
+descendant = true
+helps = ["T19", "T11", "T20"]
+scores = [3, 3, 3, 3, 3, 3, 3, 3]
+scorer_notes = ["Time-reversal ambiguity is obvious; that only one global sign survives is the real, testable content near vacuum."]
+
+[[idea]]
+id = "T03-14"
+title = "Two healthy spacetimes with identical strip entropies at every width"
+claim = "There are two different smooth static black branes in AdS4, both obeying the null energy condition everywhere outside the horizon, whose minimal strip entropies agree at all widths because the minimal surface jumps over a hidden layer."
+why = "Marks a hard limit on rebuilding space from entropy even when the matter is respectable. Many reconstruction papers assume a one-to-one map."
+first = "Choose a spatial metric with two competing strip branches, solve for where the entropy jumps, then vary the metric only inside the skipped layer while enforcing the energy condition by linear inequalities."
+kill = "A proof that the null energy condition forces the strip width to be monotonic in depth for static planar geometries. That would remove every jump."
+closest = "Entanglement shadows are known. A pair with identical strip data under the null energy condition is unsearched."
+descendant = false
+helps = ["T18", "T19", "T20"]
+scores = [1, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Static strips never see g_tt, so inequivalent pairs already exist trivially; only spatial-metric version has content."]
+
+[[idea]]
+id = "T03-15"
+title = "How many numbers about the deep interior does noisy entropy data contain?"
+claim = "For strips in a black brane, entropies known to relative accuracy e fix only order log(1/e) independent numbers about the near-horizon metric, because the singular values of the linearised map fall exponentially."
+why = "Puts an honest ceiling on 'reading off spacetime' from simulations or experiments. It would settle which neural-network reconstructions are really just their priors."
+first = "Linearise the strip integral about the Schwarzschild brane, discretise in Chebyshev bases, and compute singular values with 60-digit arithmetic at three resolutions. Then prove the decay from analytic continuation in depth."
+kill = "Singular values that fall only as a power law for smooth perturbations supported near the horizon."
+closest = "Machine-learned reconstructions such as arXiv:2604.05970. Related noise remark in our G03. A singular-value result for strips is unsearched."
+descendant = false
+helps = ["T18", "T19", "T10"]
+scores = [2, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Exponential ill-conditioning is expected from smooth kernels; a proved rate is useful. Non-analytic near-horizon perturbations need careful exclusion."]
+
+[[idea]]
+id = "T03-16"
+title = "Two momenta decide whether a correlator can come from any geometry"
+claim = "For a scalar in a static planar black hole, the thermal two-point function at two momenta fixes the metric and mass, and so predicts every other momentum. A solvable chain of coupled SYK dots fails this prediction by more than 10%."
+why = "A geometry test with an actual chance of failing, unlike thermodynamics or one-momentum data. It would name systems with maximal chaos but no local bulk."
+first = "Rebuild the radial potential at two momenta by inverse Sturm-Liouville methods, subtract them to get the metric, and predict a third momentum. Validate on a known brane before feeding in the SYK chain."
+kill = "The SYK chain passes at three further momenta within numerical error, or a classical damped fluid tuned at two momenta also passes at the rest."
+closest = "Our R12 showed a weaker shear check has impostors. Inverse scattering for holography exists; this two-momentum test is unsearched."
+descendant = false
+helps = ["T10", "T18", "T19"]
+scores = [3, 2, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Inverse problem from two momenta is ill-conditioned, and matching operators in an SYK chain adds freedom."]
+
+[[idea]]
+id = "T03-17"
+title = "An exact certificate for the ground-state energy of nine bosonic matrices"
+claim = "The infinite-N ground-state energy of nine-matrix Yang-Mills quantum mechanics has a lower bound, provable by a rational sum-of-squares certificate checkable in minutes, that lies within 5% of the best Monte Carlo value."
+why = "A trusted number in the simplest relative of a matrix model that contains gravity. It is the test bed for later certified statements about the supersymmetric version."
+first = "Build the loop-equation and positivity constraints up to words of length 6 using SO(9) symmetry, solve the semidefinite problem, round the dual solution to rationals and check it exactly."
+kill = "The best exact certificate at the largest size that fits in 15 GB stays more than 5% below Monte Carlo."
+closest = "Lin and Zheng, arXiv:2507.21007, give high-precision floating-point bootstrap bounds. Exact rational certificates for this case not seen."
+descendant = false
+helps = ["T09", "T18"]
+scores = [2, 3, 2, 5, 3, 3, 2, 4]
+scorer_notes = ["Kill is only running out of memory. Exact rounding of Lin-Zheng bounds is useful but infinite-N loop equations need relaxing."]
+
+[[idea]]
+id = "T03-18"
+title = "Why no bootstrap can cap the size of the BFSS bound state from energy alone"
+claim = "In supersymmetric matrix quantum mechanics, no finite set of positivity and equation-of-motion constraints at zero energy gives a finite upper bound on the average matrix size, because widely separated clusters satisfy all of them."
+why = "Matrix size is where emergent space sits. This says what extra input, such as normalisability, is needed before a bootstrap can see a graviton bound state."
+first = "Construct approximate zero-energy states of two distant clusters with frozen off-diagonal modes. Show every truncated moment condition holds in the limit while the average size diverges."
+kill = "A truncated constraint that these cluster states violate by a fixed amount at any separation, giving a finite upper bound on size."
+closest = "Lin, arXiv:2302.04416, proves lower bounds on energy and size. A no-go for upper bounds is unsearched."
+descendant = false
+helps = ["T09", "T12", "T02"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Flat directions make it plausible, but supersymmetric cluster states at exactly zero energy need control. Lin 2302.04416 gives only lower bounds."]
+
+[[idea]]
+id = "T03-19"
+title = "Why two calculations of entanglement on a fuzzy sphere disagree"
+claim = "The boundary-law entropy found on a gauged matrix fuzzy sphere, and its absence for a scalar on a fixed fuzzy sphere, differ only by the edge term of the gauge constraint, equal to the average log dimension of the cut's gauge representation."
+why = "Tests in the smallest solvable setting whether the area law of emergent space comes from gauge constraints rather than from ordinary field entanglement."
+first = "For N from 4 to 40, compute the Gaussian entropy of quadratic fluctuations about the sphere with and without the gauge constraint, using matching cuts, and subtract the representation term."
+kill = "The leftover difference still grows in proportion to boundary length as N increases, after the edge term is removed."
+closest = "Frenkel and Hartnoll, arXiv:2301.01325, versus Karczmarek and Sabella-Garnier, arXiv:1310.8345. Direct reconciliation unsearched."
+descendant = false
+helps = ["T04", "T10", "T12"]
+scores = [3, 3, 4, 3, 2, 2, 3, 2]
+scorer_notes = ["Frenkel-Hartnoll 2301.01325 already attributes the area law to log dimension of the Gauss-law representation; reconciliation mostly bookkeeping."]
+
+[[idea]]
+id = "T03-20"
+title = "Does the method that 'predicts' three-dimensional space pass an exact test?"
+claim = "The Gaussian expansion method, used to argue that ten-dimensional IKKT matrices spontaneously choose three large dimensions, gives a false symmetry-breaking plateau when applied to the two-by-two matrix case, whose extents can be computed exactly."
+why = "Claims that our number of dimensions emerges from a matrix model lean on this approximation. A planted exact case shows whether it can be trusted."
+first = "Reduce the SU(2) model to a few invariants, compute the ratio of moment-of-inertia eigenvalues with a small symmetry-breaking source, then run the expansion to third order on the same quantity."
+kill = "The expansion agrees with the exact extents within 10% and shows no broken plateau at two consecutive orders."
+closest = "Gaussian expansion and complex Langevin studies of IKKT are well known. An audit on the exact SU(2) case is unsearched."
+descendant = false
+helps = ["T02", "T17", "T18"]
+scores = [2, 3, 3, 3, 2, 2, 3, 2]
+scorer_notes = ["Nishimura hep-th/0309262 already tested the expansion on solvable matrix models. SU(2) case has no thermodynamic breaking, limiting its relevance."]
+
+[[idea]]
+id = "T03-21"
+title = "A certified energy gap between singlet and adjoint states in matrix mechanics"
+claim = "In two-matrix Yang-Mills quantum mechanics at infinite N, the lowest state in the adjoint representation lies above the singlet ground state by an amount with a strictly positive, exactly certified lower bound."
+why = "In holography this gap is the cost of a string stretching to the horizon. A certified gap would make the gauged and ungauged models provably agree at low temperature."
+first = "Bootstrap the adjoint sector: apply positivity to single-index operators acting on the ground state, use the commutator with the Hamiltonian, and minimise the gap by semidefinite programming."
+kill = "Feasible solutions with zero gap survive as word length grows, or an explicit trial adjoint state has energy approaching the ground state."
+closest = "Maldacena and Milekhin conjectured such a gap for the supersymmetric model. A bootstrap lower bound here is unsearched."
+descendant = false
+helps = ["T09", "T10", "T12"]
+scores = [2, 2, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Bootstrap relaxations give valid gap lower bounds only with the exact ground state sandwiched in; infinite-N adjoint certificate is uncertain."]
+
+[[idea]]
+id = "T03-22"
+title = "Why melonic theories can't grow an Einstein-like bulk"
+claim = "Every unitary melonic large-N theory in two or more dimensions has, at each large spin, a single-trace operator whose twist tends to twice the basic field's dimension. So no such theory can have the large gap above spin two that Einstein gravity needs."
+why = "Rules out a whole family of solvable models as microscopic theories of ordinary gravity, for one stated reason instead of case by case."
+first = "Take the ladder-kernel eigenvalue at large spin. Show it vanishes as an inverse power of spin except near double-twist poles, so a solution must sit near each pole. Check against the prismatic and supersymmetric models."
+kill = "A unitary melonic kernel whose residue at the double-twist pole vanishes for infinitely many spins, removing the light tower."
+closest = "Tensor-model spectra are known case by case, and arXiv:1910.13982 argues no extra dimension emerges. A general twist proof is unsearched."
+descendant = false
+helps = ["T02", "T09", "T17"]
+scores = [3, 3, 3, 4, 2, 3, 2, 2]
+scorer_notes = ["Double-twist towers at large spin follow from general lightcone arguments and known melonic spectra; proof likely, surprise low."]
+
+[[idea]]
+id = "T03-23"
+title = "A ceiling for fake wormhole signals from commuting Hamiltonians"
+claim = "For any Hamiltonian made of commuting Majorana strings, the teleportation signal averaged over all input fermions and both coupling signs stays below a fixed fraction, less than half, of the large-N SYK value at the same temperature."
+why = "Separates gravity-like teleportation from its known imitation with one measurable number. Any future quantum-processor claim could be checked against it."
+first = "For commuting strings the two-sided correlator factorises into products of cosines. Derive the average signal, maximise over coefficients analytically for small N, and compare with exact SYK diagonalisation."
+kill = "A commuting model whose averaged signal exceeds half the SYK value at the same temperature and size."
+closest = "Kobrin, Schuster and Yao, arXiv:2302.07897, criticised the learned Hamiltonian. An averaged ceiling is unsearched."
+descendant = false
+helps = ["T11", "T12", "T18"]
+scores = [2, 3, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Commuting correlators factorise, so testable; averaging may be gamed, and small-N SYK reference values are noisy. Known commuting-SYK models mimic much of the signal."]
+
+[[idea]]
+id = "T03-24"
+title = "Does the SYK route to de Sitter space survive its first correction?"
+claim = "The doubled double-scaled SYK correlator matches a three-dimensional de Sitter propagator at leading order, but its first correction in the chord coupling can't be absorbed by shifting the particle mass, the de Sitter radius and Newton's constant."
+why = "This is one of very few concrete proposals for quantum gravity with our sign of dark energy. Failure at first order would downgrade it to a leading-order coincidence."
+first = "First lemma: expand the exact q-deformed two-point function to first order by computer algebra, and test whether the result lies in the span of three parameter derivatives of the de Sitter propagator on a grid of times."
+kill = "The correction lies in that span to 20 digits, which would support the proposal instead."
+closest = "Narovlansky and Verlinde, arXiv:2310.16994. Many later papers exist, so whether this correction was computed must be searched first."
+descendant = false
+helps = ["T12", "T14", "T17"]
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Verlinde-Zhang (JHEP 2025) already claims an all-order match through Liouville-de Sitter; mismatch with tree propagator could just be loops."]
+
+[[idea]]
+id = "T03-25"
+title = "Rule out the c=48 pure gravity theory with four-point positivity"
+claim = "There is no unitary holomorphic theory with c=48 whose only operators below weight three are descendants of the stress tensor. The averaged four-point function of its 42,987,520 weight-three primaries would violate positivity."
+why = "Decides whether the next candidate for exactly solvable pure quantum gravity in three dimensions exists. The first case is the monster theory; the second has been open since 2007."
+first = "Fix the average four-point function from the genus-two partition function, a known Siegel form. First lemma: decompose it in Virasoro blocks to level 12 and check all signs in exact arithmetic."
+kill = "All coefficients are non-negative through level 12, in which case this route is dead even if the theory does not exist."
+closest = "Witten proposed extremal theories; genus-two consistency was studied by Gaberdiel, Keller and Volpato. This averaged sign test is unsearched."
+descendant = false
+helps = ["T02", "T12", "T17", "T18"]
+scores = [3, 3, 3, 4, 2, 3, 2, 2]
+scorer_notes = ["Keller-Mathys-Zadeh 1705.05862 and 1002.3371 computed c=48 genus-two blocks and saw no contradiction; sign violation at low level unlikely."]
+
+[[idea]]
+id = "T03-26"
+title = "Are all known type IIB axion wormholes unstable to brane pairs?"
+claim = "Every regular Euclidean axion wormhole embedded in type IIB string theory on AdS5 times a quotient of S5 has a probe brane, allowed by the theory, whose action in the throat is negative. So each one can decay by shedding branes."
+why = "Such wormholes clash with the idea that two separate boundary theories factorise. A decay channel in every case would remove the paradox in actual string theory."
+first = "List the published regular solutions. First lemma: for the simplest one, evaluate the D(-1), D1, D3 and wrapped-brane probe actions as functions of throat position and look for a negative minimum. Then do the rest."
+kill = "One regular solution where every allowed supersymmetric and non-supersymmetric probe brane has non-negative action everywhere."
+closest = "Perturbative stability is argued in arXiv:2203.01956 and 2505.21118. A complete brane check of the IIB list is unsearched."
+descendant = false
+helps = ["T02", "T12", "T17"]
+scores = [3, 2, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Strong payoff if true, but every-solution claim needs many ten-dimensional backgrounds; related brane-nucleation checks exist, only searched from memory.", "One regular stable solution kills it, but 'every allowed brane' is open-ended and signs of Euclidean axion couplings are contested. Closest 2302.03688 and 2611.25026, which finds actionless bound branes in flat Calabi-Yau wormholes.", "2404.00803 finds a type IIB wormhole stable to brane nucleation on a conifold; the AdS5xS5/Zk list looks unchecked. 'Every regular solution' is open-ended and supersymmetric probes may give marginal actions."]
+
+[[idea]]
+id = "T03-27"
+title = "Two observers in one closed universe can't both keep their full Hilbert space"
+claim = "In the random-tensor model of a closed universe with two decohered observers of entropies S1 and S2, the overlap errors of their joint description are set by the smaller of exp(S1) and exp(S2), not by their product."
+why = "Recent proposals rescue closed universes by adding an observer. If two observers can't share one consistent world, the proposal needs changing."
+first = "Average the inner product and its variance over orthogonal and unitary random maps with two copied pointer registers using Weingarten sums, then confirm numerically at dimensions up to 256."
+kill = "The variance falls as the inverse product of both observers' dimensions, so two observers cooperate instead of competing."
+closest = "Harlow, Usatyuk and Zhao, arXiv:2501.02359, and arXiv:2512.17993. The two-observer scaling needs a proper search."
+descendant = false
+helps = ["T11", "T12", "T14"]
+scores = [2, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Weingarten average decides it quickly; records add, so product scaling and hence failure look likely. HUZ 2501.02359 nearby.", "Weingarten average is easy, but the result describes a random-map toy and depends on how pointers are copied. Closest 2501.02359 and 2503.09681; no two-observer scaling found.", "Weingarten average is easy and scaling decisive, but it stays in one toy map. Harlow et al. 2501.02359, 2503.09681 and 2512.17993 already treat observer rules, the last with two observers."]
+
+[[idea]]
+id = "T03-28"
+title = "Do string-net codes know the angle at which two surfaces cross?"
+claim = "In the SU(2) level-k string-net holographic code, the commutator of area operators for two crossing cuts equals, at large k, the commutator of crossing geodesic lengths in three-dimensional gravity with one fixed Newton constant for all crossing angles."
+why = "Ordinary tensor networks have commuting areas, while real gravity doesn't. This tests whether the simplest repaired networks capture that quantum feature or only its existence."
+first = "Write both area operators through the quantum 6j symbols of the crossing four-valent vertex. Compute the commutator for k up to 200 and compare its angle dependence with the classical cosine law."
+kill = "The fitted Newton constant drifts by more than 5% with angle as k grows, showing that the compact quantum group gives the wrong geometry."
+closest = "Work on multipartite edge modes and string-net codes notes non-commuting areas. The angle-by-angle comparison is unsearched."
+descendant = false
+helps = ["T04", "T11", "T12"]
+scores = [3, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Quantum 6j asymptotics make the test concrete; semiclassical SU(2) gives Euclidean or spherical geometry, so a negative result is likely."]
+
+[[idea]]
+id = "T03-29"
+title = "Which quantum corrections keep a five-party geometry rule true?"
+claim = "The five-party cyclic entropy inequality holds for quantum-corrected surfaces if and only if the bulk matter obeys that same inequality for every assignment of bulk cells. Bulk monogamy alone is not enough."
+why = "Says how much entanglement matter may carry before spacetime entropies stop looking geometric. It extends the only settled case, monogamy, by one step."
+first = "On small planar graphs with weights and a bulk entropy vector, minimise the inequality by linear programming with bulk monogamy imposed. Any negative value is converted to an exact rational counterexample."
+kill = "A proof that bulk monogamy implies the boundary five-party inequality, or a counterexample even when the bulk obeys the five-party inequality itself."
+closest = "Akers, Hernandez-Cuenca and Rath, arXiv:2108.07280, settle monogamy. The status of the cyclic case must be checked there first."
+descendant = false
+helps = ["T11", "T12", "T18"]
+scores = [2, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Exact rational counterexamples possible; Akers et al 2108.07280 settle monogamy and may already comment on higher inequalities."]
+
+[[idea]]
+id = "T03-30"
+title = "How big a patch of a closed universe encodes all of it?"
+claim = "In a closed, radiation-filled universe at maximum size, the generalised entanglement wedge of a ball becomes the whole universe at an opening angle strictly below a hemisphere, whenever the radiation outside is purified by the radiation inside."
+why = "Gives a number for a dramatic claim: that a finite region can encode a whole closed cosmos. It shows what purity assumption the claim depends on."
+first = "Minimise area over 4G plus radiation entropy over balls containing the given one, treating the global state as pure. Solve the one-variable extremum and scan the universe's size in Planck units."
+kill = "The critical angle is a hemisphere or more for every size, or the result reverses when the radiation carries any small mixed part."
+closest = "Bousso and Penington, arXiv:2208.04993, define the wedge for bulk regions. This threshold calculation is unsearched."
+descendant = false
+helps = ["T12", "T14"]
+scores = [2, 4, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["One-variable extremum is easy, but ball ansatz and purity assumption largely decide the answer; Bousso-Penington already treat closed universes."]
+
+[[idea]]
+id = "T03-32"
+title = "Which chaotic systems could have a black hole dual? Ask their entanglement membrane"
+claim = "The entanglement line tension of a random brickwork qubit circuit can't be produced by any smooth planar black brane that is asymptotically AdS and obeys the null energy condition. The mismatch appears in the curvature of the tension near the butterfly velocity."
+why = "The membrane tension exists for lattice models and black holes alike, so it compares them directly. A sharp condition would sort chaotic systems into possible and impossible duals."
+first = "Mezei's formula turns tension into the blackening function by an ordinary differential equation. Insert the exact random-circuit tension, solve, then test the two null energy inequalities with the second metric function left free."
+kill = "A smooth metric with a regular horizon that satisfies both inequalities and reproduces the circuit tension at every velocity below the butterfly velocity."
+closest = "Mezei, arXiv:1803.10244, gives the map; arXiv:2611.13088 discusses reconstruction. An energy-condition filter on circuits was not found."
+descendant = false
+helps = ["T10", "T11", "T19", "T20"]
+scores = [2, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Mezei map makes it an ODE plus inequalities; free second metric function may allow a rescue. One solvable circuit only."]
+
+[[idea]]
+id = "T03-33"
+title = "A universal ceiling on the graviton mass on a string-theory braneworld"
+claim = "Across all D3-D5-NS5 solutions with AdS4 slices, the lowest graviton mass squared, in units of the AdS4 radius, is at most a fixed constant times the ratio of the parent theory's degrees of freedom to those on the defect."
+why = "In known braneworlds, gravity localises only if the graviton gets a mass. This asks whether string theory lets you choose that mass freely."
+first = "The solutions are given by two explicit harmonic functions. Solve the resulting two-dimensional eigenvalue problem spectrally for thousands of random brane charges and record the ratio."
+kill = "The ratio grows without limit along a family of allowed integer charges, confirmed at three grid sizes."
+closest = "Massive AdS4 gravity from string theory was studied by Bachas and Lavdas in the small-mass limit. A bound over the whole family is unsearched."
+descendant = false
+helps = ["T02", "T13", "T12"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Explicit two-harmonic solutions and variational eigenproblem; extends Bachas-Lavdas small-mass formula. Extreme charges may break convergence."]
+
+[[idea]]
+id = "T03-34"
+title = "Does a strongly coupled magnet share black holes' dislike of round spheres?"
+claim = "For the large-N critical O(N) model on a slightly deformed sphere at finite temperature, the free energy is lower than on the round sphere of equal area at every temperature, as is known for Einstein gravity duals and free fields."
+why = "Tells us whether a striking result from gravity is a general fact about conformal theories. If general, it can't be used as evidence for a bulk."
+first = "Solve the large-N gap equation for a position-dependent mass on an axisymmetric deformed sphere to second order in the deformation, using spherical harmonics. Recover the free-scalar result first."
+kill = "A temperature and harmonic where the second-order free energy difference is positive, stable under mode cut-off changes."
+closest = "Fischetti, Wallis and Wiseman studied free fields and holographic theories. The interacting large-N case is unsearched."
+descendant = false
+helps = ["T09", "T10"]
+scores = [2, 4, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Natural next case after Fischetti-Wallis-Wiseman; second-order large-N calculation fits the machine and has a clean sign test."]
+
+[[idea]]
+id = "T03-35"
+title = "Tensor networks miss gravity's Renyi entropy by exactly pi/6 minus (3/4) ln 2"
+claim = "At cross-ratio 1/2, any random tensor network whose links are tuned to match single-interval Renyi-2 entropies gets the two-interval value wrong by c(pi/6 - (3/4)ln 2), about 0.0037c. No state-independent choice of link spectra, on any graph, repairs this."
+why = "Puts an exact number on what tensor-network models of space leave out: surfaces that push back on geometry. That back-reaction is gravity itself."
+first = "The first number follows by comparing the torus partition function with minimal cuts. Then discretise the circle into 8 arcs and test by linear programming whether any weighted graph fits all one- and two-interval values."
+kill = "A weighted graph that reproduces every one- and two-interval large-c Renyi-2 entropy on 8 arcs to within discretisation error."
+closest = "Random tensor network and fixed-area-state papers note the Renyi problem in general. This exact two-interval mismatch is unsearched."
+descendant = false
+helps = ["T11", "T12", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Number pi/6-(3/4)ln2 verified at large c; general graph no-go unproved, and fitting graph cuts isn't linear. Nearby: 2212.11978."]
+
+[[idea]]
+id = "T03-36"
+title = "A correlation measure that behaves in geometry but misbehaves elsewhere"
+claim = "Free-fermion Gaussian states never break the rule that reflected entropy falls when part of a region is discarded, although general quantum states can break it. So this rule, which geometry obeys, can't tell free fermions from gravity."
+why = "Another check on which 'geometric' properties are special. If fermions do break it, we gain a cheap new test on real lattice models."
+first = "Compute reflected entropy from purified correlation matrices for random three-party Gaussian states of up to 8 modes. Minimise the change under discarding a mode, after recovering a published non-Gaussian violation."
+kill = "One Gaussian state, with entries rounded to rationals and interval-checked logarithms, where discarding a mode raises reflected entropy."
+closest = "Hayden, Lemm and Sorce showed reflected entropy is not a correlation measure in general. The Gaussian fermion case is unsearched."
+descendant = false
+helps = ["T10", "T11", "T18"]
+scores = [1, 4, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["One rational Gaussian counterexample would end it. Counterexamples 2302.10208 are classical; free-field evidence supports monotonicity but no proof found."]
+
+[[idea]]
+id = "T03-37"
+title = "Bootstrap plus monogamy: a forbidden window for the lightest particle"
+claim = "In three dimensions, no unitary conformal theory whose lightest operator is a scalar of dimension below 1 can obey monogamy of mutual information. The self-coupling that monogamy needs exceeds the maximum that crossing symmetry allows."
+why = "Combines an entropy rule from geometry with a rigorous rule of quantum theory. It would exclude exact area-law entropies for a whole range of theories."
+first = "The long-distance condition gives a minimum squared self-coupling as an explicit Gamma-function formula. Compute the maximum allowed by crossing with a small semidefinite bootstrap and find where the curves meet."
+kill = "The bootstrap maximum exceeds the monogamy minimum throughout the range below 1, even after increasing the derivative order until it converges."
+closest = "Agon, Bueno and Casini, arXiv:2109.09179, give the monogamy threshold. Combining it with a bootstrap upper bound was not found."
+descendant = false
+helps = ["T09", "T18", "T20"]
+scores = [2, 4, 4, 4, 4, 3, 3, 2]
+scorer_notes = ["Explicit threshold against a standard bootstrap maximum. Closest: Agon-Bueno-Casini 2109.09179, which finds only large coefficients allow monogamy; no bootstrap comparison found."]
+
+[[idea]]
+id = "T03-38"
+title = "Is there any healthy way to put quantum gravity in a finite box?"
+claim = "For four-dimensional gravity with negative cosmological constant inside a spherical wall, no member of the known one-parameter family of elliptic boundary conditions is both free of growing gravitational modes and free of negative Euclidean modes at all wall sizes."
+why = "Finite-cutoff holography and black hole thermodynamics in a box both need such a boundary. If none exists, a popular definition of local quantum gravity fails."
+first = "Write the quadrupole wall condition for perturbed AdS4 in closed form. First lemma: count its roots in the upper half frequency plane by the argument principle at five parameter values."
+kill = "One parameter value where every multipole up to 50 has no growing mode and the Euclidean operator is positive, at small, medium and large wall radius."
+closest = "Conformal and generalised boundary conditions are being studied by several groups. A combined AdS4 no-go is unsearched."
+descendant = false
+helps = ["T06", "T12", "T14", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Argument-principle root count is feasible. Flat-space work by Liu-Santos-Wiseman and Anninos et al. suggests instabilities; full AdS4 map needs care."]
+
+[[idea]]
+id = "T03-39"
+title = "Holographic codes can forget almost everything; can a real spin chain?"
+claim = "The low-energy states of the critical Ising chain do not support fractal recovery: once a Cantor-like set of sites of vanishing density is all that remains, recovery error tends to a nonzero constant. Holographic codes recover fully from such sets."
+why = "Finds a measurable property that separates true bulk geometry from ordinary critical matter. Simple erasure tests fail to separate them."
+first = "Encode one qubit in the two lowest states of chains up to about 200 sites using fermion Gaussian methods. Compute coherent information after erasing Cantor complements, with a small holographic code as control."
+kill = "Recovery error falls steadily to zero with chain length for a set whose density also falls to zero."
+closest = "Pastawski and Preskill introduced this effect in holographic codes. Approximate codes from conformal theories exist; the fractal test on Ising is unsearched."
+descendant = false
+helps = ["T10", "T11", "T18"]
+scores = [2, 3, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Gaussian methods work to 200 sites, but Cantor sets give few scales, so constant versus slow decay is ambiguous."]
+
+[[idea]]
+id = "T03-40"
+title = "Einstein gravity does not minimise the entropy of a corner"
+claim = "At fixed stress-tensor strength, some four-dimensional bulk theory with a small allowed cubic curvature term gives a sharp entangling corner less universal entropy than Einstein gravity. So Einstein's curve is not a floor for all three-dimensional conformal theories."
+why = "Checks whether Einstein gravity is extremal in an entropy sense. If it were, that would be a strong hint about why nature uses it."
+first = "Evaluate the first-order entropy functional for the cubic term on the known Einstein corner surface. First order needs no new surface. Compare after normalising by the stress-tensor two-point coefficient."
+kill = "The normalised first-order change is zero for every opening angle, or the sign that lowers the curve breaks the energy-flux limits."
+closest = "Bueno, Myers and Witczak-Krempa studied corner universality and Einstein's low-lying curve. Whether the cubic correction is published needs a search."
+descendant = false
+helps = ["T01", "T09", "T10"]
+scores = [2, 4, 4, 4, 1, 2, 3, 2]
+scorer_notes = ["Miao 1507.06283 abstract already states Einstein's a(Omega)/C_T lower bound is violated by higher-curvature gravity; 2012.14033 gives cubic corner functions."]
+settled = true
+
+[[idea]]
+id = "T03-41"
+title = "Two entropy fluctuations of one ball prove Einstein's graviton self-coupling"
+claim = "In four-dimensional conformal theories, the second and third cumulants of a ball's entanglement spectrum, divided by its entropy, take their Einstein values together only if both graviton cubic-coupling parameters, t2 and t4, vanish."
+why = "Gives a finite entanglement test for Einstein gravity at cubic order. Entropy alone can't do it, but its first two fluctuations might."
+first = "The second cumulant fixes c/a. The third comes from the known second derivative of the twist-operator dimension, linear in t2 and t4. Compute the two-by-two determinant and check it on free scalars, fermions and photons."
+kill = "The determinant vanishes, meaning one combination of t2 and t4 stays invisible to both cumulants."
+closest = "Hung, Myers and Smolkin, arXiv:1407.6429, and Lee, McGough and Safdi, arXiv:1403.1580, supply the ingredients. The 'only if' claim is unsearched."
+descendant = false
+helps = ["T01", "T09", "T12", "T17"]
+scores = [2, 5, 5, 5, 2, 2, 3, 2]
+scorer_notes = ["Linear algebra with known ingredients (1407.6429, 1403.1580; Chu-Miao 2016 nearby). Decisive determinant, exact and quick.", "True but nearly degenerate: the known expansion of the twist dimension gives determinant -2.67 (t2 and t4 weights 420:240 against 1/6:4/45). Corollary of 1608.00328 and 1407.6429; title oversells.", "Two linear conditions in t2,t4; ingredients published in 1407.6429, 1407.7816 and Chu-Miao JHEP12(2016)036. Free N=4 also passes, so it doesn't prove Einstein gravity."]
+
+[[idea]]
+id = "T03-42"
+title = "Which small changes in entropy can any space reproduce?"
+claim = "To first order about the vacuum of a two-dimensional theory, an equal-time change in interval entropies comes from a change in the metric of space if and only if its discrete-series parts of weight above 2, under the vacuum symmetry group, all vanish."
+why = "Answers 'which states can have a geometry' in the simplest case with a list of exact sum rules. Any non-geometric state could be caught by one integral."
+first = "Intervals form a two-dimensional de Sitter space. Decompose both sides under SL(2,R), using that a hyperbolic-plane metric change contains no discrete series apart from boundary gravitons at weight 2."
+kill = "An explicit smooth normalisable metric change whose geodesic-length response overlaps a weight-4 discrete-series mode, computed to 30 digits."
+closest = "Kinematic space (arXiv:1505.05515) and X-ray range results on disks (arXiv:1906.09389) are the closest. This sum-rule form was not found."
+descendant = false
+helps = ["T11", "T18", "T19", "T20"]
+scores = [3, 3, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Exact representation-theory criterion for geometric states, close to kinematic space and X-ray range results; normalisability step uncertain."]
+
+[[idea]]
+id = "T03-43"
+title = "Entropy rules allow local energy-condition violations: build the example"
+claim = "There is a static asymptotically AdS3 metric that breaks the null energy condition in a small shell, yet whose covariant entropies satisfy strong subadditivity, monogamy and wedge nesting for every set of boosted intervals."
+why = "Shows that entanglement consistency gives only averaged energy conditions, not Einstein's local ones. It limits claims that spacetime dynamics follow from entropy rules."
+first = "Add a thin bump to the warp factor with a tunable violating shell. Compute boosted-interval entropies from two integrals, then maximise the violation subject to all infinitesimal inequalities on a fine grid."
+kill = "A proof that boosted strong subadditivity for all intervals forces the null energy condition at every depth that extremal curves reach."
+closest = "Averaged statements appear in work by Lashkari and others on gravitational positive energy from information inequalities. The explicit all-inequality example is unsearched."
+descendant = false
+helps = ["T01", "T06", "T12"]
+scores = [3, 4, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Averaged null energy from entropy inequalities is known (Lashkari et al.); explicit all-interval example looks likely and constructible. Wedge nesting may resist."]
+
+[[idea]]
+id = "T03-44"
+title = "Entropy forces a holographic space to have an infinitely distant edge"
+claim = "In any static bulk with flat Poincare-invariant slices in three or more dimensions, if minimal-surface entropies obey strong subadditivity for boosted regions, the warp factor must be unbounded near the edge. A flat or finite edge always fails for small regions."
+why = "A one-page theorem on why simple holography works for AdS but not for flat space or a finite wall. It narrows the search for a holographic theory of our universe."
+first = "For strips, the entropy slope equals the warp factor at the turning point. Boosted strong subadditivity makes width times slope non-increasing, so a finite edge value contradicts small widths. Extend to balls."
+kill = "A static flat-sliced metric with finite edge warp factor whose spacelike-separated boosted strips satisfy the inequality at all small widths."
+closest = "Violations at a cut-off were seen in arXiv:1909.13808 and 2409.08198. The general necessary condition is unsearched."
+descendant = false
+helps = ["T12", "T14", "T17"]
+scores = [3, 5, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Short proof works: l*S'(l) must not increase yet goes to zero at a finite edge. Cut-off violations known (1909.13808); general condition not found.", "Strip argument holds: finite edge slope makes width times slope grow, breaking the boosted inequality. Special cases known in 1909.13808 and 2409.08198. It really tests locality of the edge theory, not holography.", "Argument holds: width times slope tends to zero at a finite edge yet cannot increase. Cut-off violations are known (1909.13808, 2008.07022). Restricted-maximin entropies escape, and unbounded warp isn't the same as infinite distance."]
+
+[[idea]]
+id = "T03-46"
+title = "Does turning on gravity lift every unwanted symmetry at once?"
+claim = "In the symmetric-product theory dual to strings on AdS3, the interaction that moves towards ordinary gravity gives a strictly positive second-order dimension shift to every extra conserved current up to spin six, with none left massless."
+why = "Ordinary gravity needs all higher-spin fields to become heavy. This checks the mechanism in a theory where strings, gravity and quantum mechanics demonstrably coexist."
+first = "List untwisted-sector currents modulo the superconformal algebra. First lemma: reproduce the published low-spin lifting, then compute the exact spin-four mixing matrix with rational arithmetic."
+kill = "A zero eigenvalue of the mixing matrix for a current outside the superconformal algebra at spin six or below."
+closest = "Gaberdiel, Peng and Zadeh studied Higgsing of the stringy higher-spin symmetry at low spin. Full positivity to spin six is unsearched."
+descendant = false
+helps = ["T02", "T09", "T17"]
+scores = [3, 2, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["Gaberdiel-Peng-Zadeh 1506.02045 did low spin, Apolo et al 2204.07590 other seeds; spin-six mixing matrix is heavy."]
+
+[[idea]]
+id = "T03-47"
+title = "Equal central charges do not guarantee a gravity dual"
+claim = "The infinite families of four-dimensional N=2 gauge theories known to have exactly equal central charges a and c at finite size have large-N light spectra that no supergravity on AdS5 times a five-dimensional space, smooth or orbifold, can reproduce."
+why = "Equal a and c is the usual quick test for an Einstein dual. Infinite exact counterexamples would show how weak that test is."
+first = "Take the known superconformal index, which is related to that of N=4 theory. Extract single-particle generating functions at large N and compare with all orbifold Kaluza-Klein spectra to dimension 10."
+kill = "An orbifold or smooth supergravity spectrum that matches the index of one infinite family to dimension 10."
+closest = "Kang, Lawrie, Lee and Song constructed infinite families with a=c. Their large-N light spectrum may be partly discussed there; search first."
+descendant = false
+helps = ["T02", "T09", "T17"]
+scores = [3, 2, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["2207.05764 leaves the duals open. The easily known index covers only part of the spectrum, so excluding all orbifolds is hard."]
+
+[[idea]]
+id = "T03-48"
+title = "Do gravity models of QCD predict anything a random curve doesn't?"
+claim = "Five-dimensional Einstein-dilaton models fitted to published SU(3) lattice thermodynamics predict the 2++ to 0++ and first excited 0++ glueball mass ratios no more accurately than models with random smooth potentials that merely confine."
+why = "Tests whether a gravity dual adds real knowledge about the strong force or is a flexible fit. The dull rival is built in from the start."
+first = "Sample 2,000 confining potentials, half fitted to lattice pressure and trace anomaly. Solve the fluctuation equations for the lowest glueballs and compare errors with published lattice masses."
+kill = "Fitted potentials halve the median error of the random set on both ratios, with a permutation test below one in a thousand."
+closest = "Improved holographic QCD by Gursoy, Kiritsis and collaborators fits thermodynamics and glueballs. A randomised control test is unsearched."
+descendant = false
+helps = ["T09", "T18"]
+scores = [2, 3, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Welcome null test with built-in rival, but the answer depends on the prior over random potentials."]
+
+[[idea]]
+id = "T03-50"
+title = "Do error-correcting codes force charge to couple strongly enough?"
+claim = "In a holographic code with a U(1) charge, the proven lower limit on recovery error for charge-respecting codes implies a minimum gauge coupling in Planck units. It has the same form as the weak gravity conjecture up to a numerical factor."
+why = "It would link two major expectations about quantum gravity: that it has no exact global symmetries and that gravity is the weakest force."
+first = "Take the published covariant-code error bound. First lemma: insert the charge spread and boundary division for an AdS4 gauge field with coupling e, and see whether the bound stays nonzero as e goes to zero."
+kill = "As e tends to zero, the bound falls faster than the known gravitational error, so it is satisfied for every coupling and no limit follows."
+closest = "Faist et al. on continuous symmetries and approximate error correction; Harlow and Ooguri on no global symmetries. The coupling bound is unsearched."
+descendant = false
+helps = ["T02", "T11", "T12", "T17"]
+scores = [4, 3, 3, 3, 3, 4, 3, 2]
+scorer_notes = ["First lemma is a quick scaling check of Faist et al. 1902.07714; likely fails as coupling vanishes. No such link found.", "No visible route for the gauge coupling to enter the covariant-code bound, which depends on charge ranges, so the kill looks likely. Closest 1902.07714 and 2005.11918; no weak-gravity link found.", "Faist et al. 1902.07714 and 2005.11918 give the bounds; no coupling link found. Coupling doesn't enter integer charge covariance directly, so the bound may vanish as e goes to zero. Model-dependent dictionary."]
+
+[[idea]]
+id = "T03-51"
+title = "Does the light around us pass a holographic entropy test?"
+claim = "In the vacuum of free electromagnetism in four dimensions, three distant equal spheres have positive tripartite information. So the photon vacuum breaks monogamy, and its own entropies can't be areas in a classical extra dimension."
+why = "A concrete statement about a field that exists. It shows real-world vacua need strong coupling or many fields before a geometric picture can apply."
+first = "Replace each sphere's replica operator by its leading field-strength bilinears. Sum the two- and three-replica contributions, continue to one replica, and check the method against the published free-scalar answer."
+kill = "The total coefficient is zero or negative for some triangle of distant spheres. Any one shape ends the claim, since it is stated for all shapes."
+closest = "arXiv:2109.09179 covers scalars and three-dimensional fermions. The Maxwell three-sphere case is unsearched."
+descendant = false
+helps = ["T09", "T11", "T13"]
+scores = [2, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Method published for scalars in 2109.09179; Maxwell replica bilinears are laborious but finite. Free photons being non-holographic surprises nobody."]
+
+[[idea]]
+id = "T03-54"
+title = "Must every perfect-tensor model of space fail the 'no pure GHZ' test?"
+claim = "No tensor network built only from perfect tensors, stabiliser or not, strictly passes the 'no pure GHZ' test for any split of its boundary into three regions: the margin is always zero or negative. Exact error correction of this kind is therefore incompatible with truly geometric three-party entanglement."
+why = "The best-known toy models of space from qubits are built this way. A no-go would say which feature has to be given up to get a real geometry."
+first = "First lemma: test one six-leg perfect tensor split two-two-two, then small networks of non-stabiliser perfect tensors, computing the margin exactly. Control: the pentagon code must give a zero or negative margin."
+kill = "One explicit non-stabiliser perfect tensor, or a small network of them, with a strictly positive margin confirmed in high-precision arithmetic."
+closest = "arXiv:2510.08520 proves this for stabiliser states, which covers the pentagon code. The extension to non-stabiliser perfect tensors is unsearched."
+descendant = false
+helps = ["T04", "T10", "T11", "T18"]
+scores = [3, 3, 4, 4, 3, 3, 4, 3]
+scorer_notes = ["2510.08520 covers stabiliser states only. Generic non-stabiliser perfect tensors may well give positive margin, a quick explicit counterexample."]
+
+[[idea]]
+id = "T03-55"
+title = "How many spacetimes must be superposed before entropy rules break?"
+claim = "For each known holographic entropy inequality there is an exact integer or rational k such that superposing M distinct geometries can violate it by at most k log M, and suitable superpositions reach this. For monogamy, k equals 1."
+why = "Geometric states are not closed under quantum superposition. This says precisely how quickly geometry's rules fail, which any theory of quantum spacetime must respect."
+first = "Bound each region's entropy between its average and its average plus log M, then use strong subadditivity to sharpen. GHZ-like superpositions give the matching lower bound. Solve the resulting small linear programs."
+kill = "A superposition of M distinguishable geometries that violates monogamy by more than log M at leading order."
+closest = "Almheiri, Dong and Swingle, 'Linearity of holographic entanglement entropy'. Sharp constants for each inequality are unsearched."
+descendant = false
+helps = ["T05", "T11", "T12", "T18"]
+scores = [2, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Closest are Almheiri, Dong, Swingle 1606.04537 and MMI papers; no sharp constants found. Small exact proofs and explicit saturating states.", "Four-party GHZ gives the log M lower bound; naive upper bound is 4 log M, so sharp k is real work. 1606.04537 already limits linearity to few branches. Quantum-information lemma more than gravity result.", "Monogamy case follows in a line: extra terms act like classical information, which is monotone, giving k=1. Other inequalities are small linear programs. Almheiri-Dong-Swingle nearest; the 'quantum spacetime' payoff is inflated."]

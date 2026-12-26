@@ -1,0 +1,681 @@
+# T06 Classical general relativity: stability, rigidity and inequalities. How to add to this file: explorations/thousand-directions/README.md
+
+[[idea]]
+id = "T06-01"
+title = "Do four-derivative corrections shift the tidal exponents of extremal Reissner-Nordstrom, or not?"
+claim = "In flat-space Einstein-Maxwell theory with four-derivative terms, at least one static tidal mode of the extremal Reissner-Nordstrom throat has its scaling exponent shifted at first order, and for coefficients obeying the positivity bounds every shift, for all l and both parities, has the same sign."
+why = "Two recent papers seem to say opposite things about whether causal quantum corrections reach extremal horizons through this route. Settling it fixes which horizon tests of quantum gravity are real."
+first = "Perturb AdS2xS2 in the corrected theory for general l, even and odd parity, with symbolic algebra. Solve the first-order eigenvalue shift as a rational function of l and the three field-redefinition-invariant coefficients."
+kill = "All shifts vanish identically (first half false), or two values of l or parity get opposite signs for one allowed set of coefficients (second half false)."
+closest = "Chen, de Rham and Tolley 2408.05549 (shifts, signs match positivity); Zhang and Zhou 2611.39093 Discussion (exponents unshifted, logs instead). No adjudication seen."
+descendant = false
+helps = ["T01", "T02", "T12", "T17"]
+scores = [3, 4, 4, 4, 1, 3, 3, 2]
+scorer_notes = ["2503.19646 finds no four-derivative exponent shift in D=4; 2408.05549's shifts are computed for D=5, so conflict and first half dissolve."]
+settled = true
+
+[[idea]]
+id = "T06-02"
+title = "Extremal Kerr's first tidal exponent is exactly 1 in every pure-metric theory of gravity"
+claim = "In any four-dimensional diffeomorphism-invariant theory built only from the metric, treated perturbatively around Einstein gravity, the near-horizon extremal Kerr geometry always has an axisymmetric regular deformation with scaling exponent exactly 1, to all orders in the couplings."
+why = "It would say precisely which horizon effects quantum corrections cannot touch. The known shift in Kerr-Newman would then be a sign of matter fields, not of gravity's own corrections."
+first = "Build the mode by varying the scaling limit of the corrected Kerr family (the step away from the throat). Check it solves the linearised equations at first order for the two cubic curvature terms, then at second order."
+kill = "A cubic or quartic curvature theory in which the exponent moves away from 1 at any order, computed with exact arithmetic."
+closest = "Horowitz, Kolanowski, Remmen, Santos 2303.07358 (unshifted at first order) and 2403.00051 (shifted for Kerr-Newman). All-orders statement unsearched."
+descendant = false
+helps = ["T01", "T12", "T17"]
+scores = [3, 4, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["2403.00051 states Kerr gamma=1 is unshifted at leading order; scaling argument probably extends, but smoothness assumption risks circularity."]
+
+[[idea]]
+id = "T06-03"
+title = "Does a stringy Gauss-Bonnet term break or save the horizon of a spinning five-dimensional black hole?"
+claim = "For the extremal five-dimensional Myers-Perry black hole with two equal spins, a small positive Gauss-Bonnet coupling lowers the leading non-spherical (squashing-type) scaling exponent below its Einstein value, so tidal forces diverge at the horizon; a negative coupling raises it."
+why = "The heterotic string predicts a positive coupling, so this is a clean test of whether string-sign corrections make generic spinning horizons singular."
+first = "The background depends on radius alone. Expand the SU(2)xU(1) and lower-symmetry harmonic perturbations of the corrected near-horizon metric and solve the resulting algebraic eigenvalue problem to first order."
+kill = "The first-order shift is zero, or positive coupling raises the leading exponent, or the leading mode is one with an integer exponent that is protected."
+closest = "Horowitz and Santos 2411.07295 (5D charged spinning, no Gauss-Bonnet); Horowitz et al. 2303.07358 (4D Kerr). This exact case unsearched."
+descendant = false
+helps = ["T01", "T02", "T19"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Sharp sign test with an algebraic eigenproblem, though Gauss-Bonnet perturbations of spinning backgrounds are laborious. Similar EFT horizon results already exist for Kerr."]
+
+[[idea]]
+id = "T06-04"
+title = "The Higgs field at the horizon of a magnetic Standard Model black hole"
+claim = "There is an open range of integer magnetic charge for which an extremal magnetic black hole in the electroweak theory has a stable throat, yet the Higgs perturbation falls towards the horizon with a non-integer exponent below 2, giving divergent tidal forces using only Standard Model couplings."
+why = "It would show known particle physics alone, with no new high-energy terms, deciding whether an extremal horizon is smooth. That is gravity plus the Standard Model with no free parameters."
+first = "Take the hypercharge and SU(2) monopole background on AdS2xS2, compute the lowest Higgs and W angular eigenvalues, convert to AdS2 masses and exponents, and list them against integer charge."
+kill = "For every charge with a stable throat, all sourced exponents are integers or at least 2."
+closest = "Maldacena, 'Comments on magnetic black holes' (2020); Horowitz et al. 2605.30411 on axions. The Higgs exponent question is unsearched."
+descendant = false
+helps = ["T08", "T12", "T16", "T02"]
+scores = [1, 4, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Maldacena 2004.06084 restores symmetry near horizon; exponents scale as root charge, so any window is a few integers wide."]
+
+[[idea]]
+id = "T06-05"
+title = "Five-dimensional static tides: does hidden symmetry protect the horizon even without supergravity?"
+claim = "Electrically charged extremal static black holes in pure five-dimensional Einstein-Maxwell theory stay smooth at the horizon, to all orders, under static tides that preserve two commuting rotations, even though generic five-dimensional tides give half-integer exponents and singular horizons."
+why = "With no magnetic field the Chern-Simons term drops out, so the equations equal those of supergravity. It tests whether supergravity's hidden symmetry protects horizons in ordinary matter theories."
+first = "Solve the second- and third-order perturbation equations about AdS2xS3 with U(1)xU(1) harmonics and look for resonant logarithms, using exact Gaunt-type integrals."
+kill = "A nonzero coefficient of a logarithm or a non-integer power at any order up to three with both rotations preserved."
+closest = "Horowitz, Kolanowski, Santos 2210.02473; Zhang and Zhou 2611.39093 (integrability protects 4D coaxial tides). 5D U(1)^2 case unsearched."
+descendant = false
+helps = ["T02", "T18", "T03"]
+scores = [2, 3, 5, 4, 3, 2, 3, 2]
+scorer_notes = ["Clear third-order logarithm test; 2210.02473 and 2611.39093 cover neighbours, not the 5D two-rotation case. Specialist payoff."]
+
+[[idea]]
+id = "T06-06"
+title = "Hidden symmetry is what keeps spinning extremal horizons smooth"
+claim = "In every gravity theory whose stationary solutions with D-3 commuting rotations reduce to an integrable symmetric-space sigma model, tides sharing those rotations leave a regular rotating extremal horizon smooth. In theories without such a reduction, generic values of the couplings give a non-integer exponent or a logarithm."
+why = "It would turn scattered examples into one rule: smooth quantum-corrected or matter-coupled horizons need the special couplings that supergravity supplies. A published paper calls the rotating case open."
+first = "Linearise the harmonic-map equations about near-horizon extremal Kerr and Kerr-Newman, prove exponents are integers from the group structure, then test 5D minimal supergravity against other Chern-Simons couplings."
+kill = "One integrable theory (4D dilaton-axion, STU, or 5D minimal supergravity) with a rotating extremal horizon that has a non-integer exponent or a resonant logarithm under a symmetric tide."
+closest = "2611.39093 states rotating case is open; 2411.07295 finds only the supergravity Chern-Simons value smooth; 2605.30411 for axions."
+descendant = false
+helps = ["T02", "T01", "T12", "T17", "T20"]
+scores = [3, 3, 4, 4, 3, 3, 3, 3]
+scorer_notes = ["Clean structural rule with named counterexample tests; regularity at poles and genericity clause are the weak spots."]
+
+[[idea]]
+id = "T06-07"
+status = "active"
+title = "Only the trivial theory keeps every charged extremal horizon smooth"
+claim = "Among photon-graviton effective theories with four- and six-derivative terms, the only one, up to field redefinitions, in which every static extremal black hole stays smooth under arbitrary small coaxial tides is Einstein-Maxwell itself with all invariant coefficients zero."
+why = "If true, smooth extremal horizons cannot survive integrating out charged particles, so real quantum matter must show up at zero-temperature horizons."
+first = "First lemma: the linear map from the three four-derivative invariants to the set of logarithm coefficients and exponent shifts for l=2,3,4 is injective. Compute that 3-column matrix exactly."
+kill = "The matrix has a kernel that persists for all l, which gives an explicit corrected theory with smooth tided horizons."
+closest = "Horowitz et al. 2403.00051; Chen, de Rham, Tolley 2408.05549. Neither poses the inverse question as far as we know; unsearched."
+descendant = false
+helps = ["T01", "T02", "T17"]
+scores = [3, 3, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["Finite injectivity matrix from published shifts (2403.00051). Sharp, though field redefinitions, six-derivative terms and log coefficients add work."]
+
+[[idea]]
+id = "T06-09"
+title = "Weak gravity versus the third law: do quantum corrections let extremal black holes form?"
+claim = "Reall's theorem that matter with mass at least its charge cannot collapse to an extremal charged black hole fails once four-derivative corrections of the weak-gravity sign are included: a spherical shell with local mass equal to its charge can then form a corrected extremal horizon in finite time."
+why = "It would put two principles in direct conflict: the correction that lets extremal black holes decay would also let ordinary matter break the third law of black hole mechanics."
+first = "Derive thin-shell junction conditions in corrected spherical Einstein-Maxwell theory at first order, and follow a shell of ratio 1 or more falling onto a corrected near-extremal hole."
+kill = "At first order every shell with local mass at least its charge leaves the final hole strictly non-extremal for the weak-gravity sign."
+closest = "Reall's mass-charge work on the third law; Kehle and Unger 2211.15742; Hod and Piran 2609.30170. Four-derivative version unsearched."
+descendant = false
+helps = ["T01", "T02", "T12", "T17"]
+scores = [3, 4, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Shells from rest at infinity keep mass at least charge, above corrected extremality, so claim probably fails; finite-radius shells are the live case."]
+
+[[idea]]
+id = "T06-10"
+title = "Which unified-theory magnetic charges allow a stable extremal horizon?"
+claim = "An extremal magnetic black hole whose non-Abelian gauge group is unbroken at the horizon is stable to gauge-field perturbations exactly when its flux is of minuscule type (every root sees magnetic number 0 or +-1). So such horizons with large purely non-Abelian charge never exist as stable states."
+why = "It ties the list of allowed grand unified monopole charges to black hole stability, and says large magnetic holes must break the group near the horizon."
+first = "Compute the lowest charged-vector eigenvalue on S2 with flux, convert to an AdS2 mass, and compare with the stability limit -1/4 for every root of SU(5), SO(10) and E6."
+kill = "A non-minuscule flux whose lowest mode satisfies the AdS2 limit, or a minuscule one that violates it."
+closest = "Brandt and Neri (1979) for flat-space monopoles; Li and Lucietti on extreme horizons in Einstein-Yang-Mills. The horizon version is unsearched."
+descendant = false
+helps = ["T07", "T12", "T17"]
+scores = [2, 5, 4, 5, 2, 3, 2, 2]
+scorer_notes = ["Lowest mode is minus /q/ against -1/4, so true in a few lines. Mosaffa, Randjbar-Daemi and Sheikh-Jabbari hep-th/0612181 already show the instability.", "Root with magnetic number two gives near-horizon mass -1, below -1/4, so the claim follows in a page from Brandt-Neri. Closest 2004.06084 and Lee-Nair-Weinberg. Unbroken-at-horizon assumption does the work.", "Checked: lowest vector mode gives -q against -1/4, so q>=1 fails at once. Mostly Brandt-Neri carried to AdS2; hep-th/0612181 already shows extremal non-Abelian magnetic horizons are unstable."]
+
+[[idea]]
+id = "T06-11"
+title = "No spinning throat is immune to quantum corrections"
+claim = "The non-rotating Bertotti-Robinson throat AdS2xS2 keeps its shape in every generally covariant photon-graviton theory (only its radii change), but no rotating near-horizon geometry with spherical topology does: some invariant with at most eight derivatives always changes the horizon's shape."
+why = "Exact solutions that survive all quantum corrections are rare fixed points for unification. This sorts out which black hole throats qualify."
+first = "For near-horizon Kerr-Newman, compute the first-order horizon shape change from each cubic and quartic curvature invariant and each F^4 term, after removing changes of mass, spin, charge and coordinates."
+kill = "A nonzero spin and charge ratio at which all invariants up to eight derivatives give zero shape change."
+closest = "Work on 'universal' spacetimes and black holes by Hervik, Pravda, Pravdova and co-workers. This near-horizon statement is unsearched."
+descendant = false
+helps = ["T01", "T02", "T12"]
+scores = [2, 3, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Almost certainly true since generic invariants deform Kerr-Newman throats; needs heavy but finite perturbation algebra."]
+
+[[idea]]
+id = "T06-12"
+title = "The Penrose inequality with quantum-corrected entropy picks out the causal sign"
+claim = "In Einstein-Maxwell theory with four-derivative terms, near-extremal horizons obey a corrected Penrose inequality (mass at least that of the static hole with equal charge and corrected entropy) for all small perturbations when the coefficients satisfy positivity, and fail it for some forbidden sign."
+why = "Causality in particle scattering and an energy inequality for horizons would then be two views of one condition on quantum gravity."
+first = "First lemma: compute the second variation of mass at fixed charge and corrected entropy for the l=2 modes of near-extremal Reissner-Nordstrom, to first order in the coefficients, and read off its sign."
+kill = "The l=2 second variation stays positive for both signs as extremality is approached, or turns negative for an allowed sign."
+closest = "Hollands and Wald on canonical energy; Folkestad 2209.00013 on the Penrose inequality as a low-energy constraint. This near-extremal version is unsearched."
+descendant = false
+helps = ["T01", "T12", "T03", "T17"]
+scores = [3, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Computable sign, but uncorrected l=2 second variation is probably positive already, so small coefficients likely cannot flip it."]
+
+[[idea]]
+id = "T06-13"
+title = "Can clever charge layouts beat the supergravity entropy bound?"
+claim = "Every stable marginally trapped sphere in the four-dimensional STU model has area at least 4 pi times the square root of /I4/, where I4 is the quartic charge invariant that fixes the entropy of extremal black holes with the same total charges."
+why = "I4 is what string theory counts with microstates. This would make it a dynamical lower limit on all horizons, not just extremal ones, or show how separated charges evade it."
+first = "Test function 1 gives: integral of scalar gradients plus black hole potential at most 1. Minimise area over axisymmetric fluxes and moduli with fixed total charges, placing the charge types at opposite poles."
+kill = "An axisymmetric trial surface satisfying the full stability condition with area below 4 pi sqrt/I4/."
+closest = "Area-charge inequalities by Jaramillo and co-workers; Alaee, Khuri, Kunduri 1712.01764 (5D minimal supergravity). A search found no STU version."
+descendant = false
+helps = ["T02", "T12", "T03", "T18"]
+scores = [3, 3, 4, 4, 4, 3, 4, 3]
+scorer_notes = ["Searched: Jaramillo and Yazadjiev 1210.4684 stop short of STU. Spherical case follows from black hole potential; separated charges are a genuine test.", "Real two-sided question: separated charges can have I4 zero locally while scalar gradients cost area. Dilaton case in 1210.4684, five-dimensional case in 1712.01764; no STU version found.", "Only single Maxwell, dilaton or 5D minimal cases found (1109.5602, 1712.01764). A real variational question with a sharp counterexample search, but moduli gradients and dyonic charges make the proof uncertain."]
+
+[[idea]]
+id = "T06-14"
+title = "A Penrose inequality for string theory's dilaton black holes"
+claim = "Time-symmetric data in Einstein-Maxwell-dilaton theory at the string coupling a=1, with one connected outermost minimal horizon and dilaton vanishing at infinity, satisfy M^2 >= A/(16 pi) + Q^2/2, with equality only for the static dilaton black hole."
+why = "The charged Penrose inequality is proved for plain electromagnetism. String theory changes the matter, so this tests whether the principle follows the low-energy string action."
+first = "Prove or refute it in spherical symmetry by integrating the constraint with arbitrary dilaton profile, then test second-order axisymmetric perturbations of the static solution."
+kill = "A spherically symmetric or axisymmetric data set with connected horizon and M^2 below A/(16 pi) + Q^2/2, checked with interval arithmetic."
+closest = "Khuri, Weinstein, Yamada on the charged Riemannian Penrose inequality; Rogatko on dilaton mass bounds. This inequality is unsearched."
+descendant = false
+helps = ["T02", "T12", "T18"]
+scores = [2, 3, 4, 5, 2, 3, 4, 2]
+scorer_notes = ["Khuri-Weinstein-Yamada 1410.5027 already conjecture the Einstein-Maxwell-dilaton Penrose inequality; the spherical case is feasible, the general proof is not quick."]
+
+[[idea]]
+id = "T06-15"
+title = "One horizon or many: when quantum corrections make splitting cheaper"
+claim = "In Einstein-Maxwell theory with weak-gravity-sign four-derivative terms, the corrected extremal mass is a true lower bound on energy for data with one connected horizon of charge Q, but data with two horizons and the same total charge go below it, by an amount fixed by the same single coefficient."
+why = "It restates the weak gravity conjecture as a failure of an energy inequality for disconnected horizons, giving a purely classical-geometry reading of it."
+first = "Solve the corrected time-symmetric constraint for two far-apart extremal holes to first order and compare masses; then check axisymmetric perturbations of the connected case."
+kill = "A connected-horizon data set below the corrected extremal mass, or two-horizon data that cannot get below it for the weak-gravity sign."
+closest = "Kats, Motl, Padi and Cheung, Liu, Remmen on corrected extremality; positive mass theorems with charge. This split statement is unsearched."
+descendant = false
+helps = ["T01", "T02", "T17"]
+scores = [3, 3, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["Two-hole half is just charge splitting; the connected-horizon inequality with higher derivatives is the hard, interesting part."]
+
+[[idea]]
+id = "T06-16"
+title = "Audit of a claimed proof of the spinning Penrose inequality"
+claim = "In preprint 2512.06918, which claims M^2 >= A/(16 pi) + 4 pi J^2/A for axisymmetric vacuum data, the modified Hawking mass is not monotone along the stated level sets for at least one explicit data set meeting all the paper's hypotheses."
+why = "This inequality underpins cosmic censorship for spinning holes. Other work already leans on it, so knowing whether the proof stands matters."
+first = "Open the paper, list every hypothesis and the exact functional, then evaluate it numerically on slices of Kerr, Bowen-York and perturbed Kerr data with a 2D elliptic solver."
+kill = "Monotonicity holds within certified error on Kerr (non-standard slices), Bowen-York and 100 randomly perturbed data sets, and each derivation step checks out by hand."
+closest = "Da Xu 2512.06918 (preprint, no journal reference listed when checked). No independent audit found."
+descendant = false
+helps = ["T12", "T18", "T17"]
+scores = [2, 3, 4, 3, 3, 3, 4, 2]
+scorer_notes = ["Opened listing: 2512.06918 is a single-author preprint at v4; audit is worthwhile but failure needs exact hypotheses matched."]
+
+[[idea]]
+id = "T06-17"
+title = "Hunting a counterexample to the shell version of the Penrose inequality"
+claim = "For every spacelike sphere in Minkowski space from which a collapsing null dust shell can start inwards with convex null surface, the total outgoing expansion integral is at least sqrt(16 pi A), as Penrose's original 1973 argument needs."
+why = "This is the original censorship test, still open in flat space, where no gravity needs solving. A counterexample would be the cheapest possible challenge to cosmic censorship."
+first = "Write the surface as a support function plus a time function in rational spherical harmonics, minimise the ratio by gradient descent, and check any candidate exactly. First recover the known equality cases."
+kill = "An explicit surface with rational coefficients and ratio below 1, certified in interval arithmetic with convexity checked."
+closest = "Mars and Soria 1203.2872 give sufficient conditions and say the general case is open; Tod and Gibbons did special cases. No counterexample found in our search."
+descendant = false
+helps = ["T18", "T20", "T03"]
+scores = [2, 2, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["Mars-Soria 1203.2872 leave general case open; failed search proves nothing and a counterexample is unlikely."]
+
+[[idea]]
+id = "T06-18"
+title = "Area or entropy: which one does the Penrose inequality want in Gauss-Bonnet gravity?"
+claim = "For five-dimensional time-symmetric data in Einstein-Gauss-Bonnet gravity with positive coupling and two separate horizons, the mass is always at least that of the single static hole with the same total Jacobson-Myers entropy, but can fall below that of the hole with the same total area."
+why = "If only the entropy version survives, an energy inequality knows about black hole entropy, a real link between classical geometry and counting of states."
+first = "Write the generalised Hamiltonian constraint for conformally flat data, solve it numerically for two throats at several separations, and compare total mass with both predictions."
+kill = "Two-horizon data violating the entropy version, or a proof that the area version holds as well for all separations."
+closest = "Ge, Wang and Wu on the Gauss-Bonnet mass and Penrose-type inequalities for graphs. The area against entropy comparison is unsearched."
+descendant = false
+helps = ["T12", "T02", "T01"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Good area-versus-entropy question, two-throat data feasible in 5D; but small-coupling differences may be delicate and horizon finding uncertain."]
+
+[[idea]]
+id = "T06-19"
+title = "Does breaking the Penrose inequality always mean a black brane is unstable?"
+claim = "In four-dimensional AdS gravity with one neutral scalar and fixed boundary conditions, planar data violating the Penrose inequality exist if and only if some static black brane of the theory has a uniform growing mode or there is a hairy brane with lower mass than the bald one at equal area."
+why = "It would let an initial-data inequality stand in for dynamical stability, using the same energy form as our Gravity 07 paper."
+first = "Use the mass formula at fixed area from explorations/sound-and-chaos. Scan three published potentials that violate the inequality and compute their static hairy branes and lowest uniform modes."
+kill = "A potential with violating planar data in which every static brane is uniformly stable and the bald brane has the least mass at every area."
+closest = "Folkestad 2209.00013; Hertog, Horowitz, Maeda. The equivalence itself is unsearched."
+descendant = true
+helps = ["T03", "T19", "T02", "T18"]
+scores = [2, 3, 4, 3, 3, 2, 4, 2]
+scorer_notes = ["Scan for a counterexample is feasible; an if-and-only-if over all potentials looks fragile and proof is unlikely."]
+
+[[idea]]
+id = "T06-20"
+title = "The causal sign of a scalar's self-interaction breaks the positive mass theorem"
+claim = "For gravity plus a scalar with Lagrangian X + cX^2, X = -(gradient)^2/2, the sign c > 0 that causality requires allows smooth time-symmetric data with negative total mass, but only if some gradient exceeds a fixed multiple of 1/sqrt(c). For c < 0 no such data exist."
+why = "The energy theorem and the causality condition point opposite ways. That makes the gradient threshold a clean, geometric statement of where the low-energy theory must end."
+first = "In spherical symmetry the energy density is s - c s^2 with s half the squared proper gradient. Integrate the mass equation for a shell of large s and find the smallest gradient giving negative mass."
+kill = "Proof that total mass stays non-negative for c > 0 whatever the gradient, or negative-mass data with all gradients below 1/sqrt(2c)."
+closest = "Adams et al. (2006) on positivity; positive mass theorem literature. The combination is unsearched."
+descendant = false
+helps = ["T01", "T13", "T17"]
+scores = [2, 5, 4, 5, 2, 2, 2, 2]
+scorer_notes = ["True and nearly immediate: density s-cs^2 turns negative at s>1/c, otherwise positive mass theorem applies. Neat, but modest."]
+
+[[idea]]
+id = "T06-21"
+title = "When is a multi-field vacuum safe? A sharp positive-energy criterion"
+claim = "For gravity with several scalars and any smooth potential, the flat vacuum at the origin has non-negative total mass for all regular asymptotically flat data if and only if the superpotential (Hamilton-Jacobi) equation has a global viscosity solution vanishing there, even when no smooth solution exists."
+why = "String vacua have many scalars. This would replace searching for a smooth fake superpotential, a common stability test, with a criterion that cannot give false alarms."
+first = "Prove 'if' for one field with corners using a spinor argument on each side. Then build a two-field potential where all smooth solutions break down and compute the least bubble energy numerically."
+kill = "A two-field potential with a global viscosity solution but negative-mass data, or without one but with mass provably non-negative."
+closest = "Faulkner, Horowitz and Roberts on Einstein-scalar stability; Boucher and Townsend on positive energy. The viscosity form is unsearched."
+descendant = false
+helps = ["T02", "T03", "T13", "T14"]
+scores = [2, 2, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Elegant, but the 'only if' direction with several fields is hard analysis; one-field version is close to Faulkner-Horowitz-Roberts."]
+
+[[idea]]
+id = "T06-22"
+title = "No supergravity black hole can spin faster than Kerr allows"
+claim = "Every regular asymptotically flat black hole in the general charged rotating family of the four-dimensional STU model satisfies /J/ <= G M^2/c, with equality only for extremal Kerr, whatever its ten charges and asymptotic moduli."
+why = "If a compact object were ever found spinning above the Kerr limit, this says string-type charges could not explain it as a black hole."
+first = "Do the four-charge case by hand: mass is a sum of cosh terms and the spin factor a difference of products, so an inequality of means may finish it. Then sample the general Chow-Compere solution."
+kill = "One regular member with /J/ above G M^2/c, given with exact parameters and horizon checked."
+closest = "Chow and Compere's general STU solutions; Cvetic and Youm's four-charge family. The bound may be implicit there; unsearched."
+descendant = false
+helps = ["T02", "T15", "T12"]
+scores = [2, 4, 5, 5, 3, 3, 4, 2]
+scorer_notes = ["Four-charge case falls quickly to inequality of means; general dyonic case needs Chow-Compere algebra. Search found no stated bound.", "Four-charge case follows from inequality of means; my 10^6 samples of it and of Kaluza-Klein dyons stay below 1. Ten-charge family is open. Closest 1310.7886 and 1701.06343.", "My 400,000 random four-charge cases gave a maximum near 1, so it looks true. Rogatko 1402.3376 has related mass-spin inequalities. Observational use is thin; ten-charge sampling is the real test."]
+
+[[idea]]
+id = "T06-23"
+title = "Do black hole pairs in an expanding universe respect the entropy ceiling?"
+claim = "In every static vacuum solution with positive cosmological constant, including the recently constructed two-hole systems, the sum of the areas of all horizons, black hole and cosmological, is at most 12 pi/Lambda, with equality only for empty de Sitter space."
+why = "This is the classical form of the idea that a universe with positive cosmological constant has finite entropy, now testable because static uniqueness has failed."
+first = "Compute the first-order area change for two small holes held in balance in de Sitter, then use published numerical binaries or a Reilly-type integral identity to test the full sum."
+kill = "A static multi-hole solution, numerical with error bars or perturbative with proof, whose total horizon area exceeds 12 pi/Lambda."
+closest = "Dias, Gibbons, Santos, Way (static binaries); 2612.13691 (rigorous existence); Boucher, Gibbons, Horowitz (single horizon bound). Sum unsearched."
+descendant = false
+helps = ["T14", "T12", "T02"]
+scores = [3, 2, 3, 3, 3, 3, 4, 2]
+scorer_notes = ["Dias et al. 2303.07361 show binaries have less entropy than Kottler at equal S_c, already implying the bound there; the general theorem is hard."]
+
+[[idea]]
+id = "T06-24"
+title = "Can spin and charge together hold two ordinary black holes apart?"
+claim = "No stationary axisymmetric Einstein-Maxwell solution contains two separate Kerr-Newman-type black holes, each with positive horizon area, balanced without a strut or ring singularity between or outside them."
+why = "It asks whether gravity plus electromagnetism, the oldest pair of forces to be unified, permits equilibrium that pure gravity seems to forbid."
+first = "Take the exact double-Kerr-Newman solutions, impose no strut, no NUT charge and positive areas, and search parameters by constrained optimisation. First recover the known failure for uncharged pairs."
+kill = "One balanced configuration with both areas positive, no strut, and regular on a fine grid and by interval checks near the axis and ergosurface."
+closest = "2608.23325 (claimed uniqueness proof for vacuum); Alekseev and Belinski on charged static pairs. Kerr-Newman pairs: status not searched fully."
+descendant = false
+helps = ["T12", "T18", "T15"]
+scores = [2, 2, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Older conjecture says only extreme charged pairs balance; the numerical search can find a counterexample but cannot prove the no-go claim."]
+
+[[idea]]
+id = "T06-25"
+title = "The price of a safe inner horizon: gravity itself must blow up there"
+claim = "In any covariant theory whose static black holes form a one-parameter family in mass, an inner horizon with zero surface gravity over an open range of mass forces the Wald entropy or its mass derivative to diverge at that inner horizon. So 'stable-core' regular black holes are singular in their effective coupling."
+why = "Zero inner surface gravity is the main proposed cure for unstable regular black holes. The first law may show the cure moves the singularity into the strength of gravity."
+first = "Apply Wald's identity at the inner horizon: dM = -T dS. Zero T with varying M needs infinite dS/dM. Then evaluate the entropy in the 'general quasi-topological' example of 2608.02908."
+kill = "An explicit theory with zero inner surface gravity for an open mass range and finite, differentiable Wald entropy at that horizon."
+closest = "Di Filippo, Kolar, Kubiznak 2404.07058 (fine-tuning needed); Borissova 2608.02908 (escape in wider theories). First-law argument unsearched."
+descendant = false
+helps = ["T04", "T12", "T17"]
+scores = [2, 4, 4, 5, 3, 3, 4, 3]
+scorer_notes = ["Short first-law argument, probably right; Di Filippo et al. 2404.07058 find mass restriction but no entropy divergence statement located."]
+
+[[idea]]
+id = "T06-26"
+title = "Every flat-space black hole with ordinary scalar hair is unstable"
+claim = "Take gravity plus one real scalar with any smooth potential. Every asymptotically flat, static, spherical black hole with a non-constant scalar outside its horizon has at least one growing radial mode."
+why = "No-hair theorems ban hair for non-negative potentials only. This would close the remaining gap: scalar vacuum fields could never dress a stable static black hole."
+first = "Use the radial master equation and look for a universal trial function built from the scalar's slope and the lapse, as in our Gravity 07 argument. Test it on the published hairy families first."
+kill = "One potential and hairy solution whose radial operator has no negative eigenvalue, confirmed by two methods."
+closest = "Anabalon and Deruelle 1307.2194 leave a possibly stable case for later; Chew, Yeom, Blazquez-Salcedo 2210.01313. No general theorem found."
+descendant = false
+helps = ["T02", "T13", "T15", "T19"]
+scores = [2, 3, 4, 4, 4, 3, 4, 3]
+scorer_notes = ["No general theorem found; Anabalon-Deruelle 1307.2194 and Chew et al 2210.01313 treat families. Trial-function route plausible, one counterexample kills."]
+
+[[idea]]
+id = "T06-27"
+title = "A black hole with most of its hair hidden inside the light ring"
+claim = "Hod's 2011 conjecture, that at least half of a static black hole's hair mass lies above the innermost photon sphere, is false. Matter with radial pressure equal to minus density, obeying the weak energy condition and a non-positive stress trace, with a Reissner-Nordstrom tail, gets the outside-to-inside ratio below 0.9 when a thin constant-density layer sits near the horizon."
+why = "A bound on where hair must sit is used to argue what light-ring images can reveal. If it fails, the true minimum is a sharp number any field theory must obey."
+first = "Take r^4 times density constant, then growing as r^4 in a layer near 1.09 to 1.18 horizon radii, then constant. Certify in exact fractions the first photon sphere and both masses, then seek the minimum over many layers."
+kill = "Exact arithmetic finds an earlier photon sphere or a ratio of at least 1, or every profile whose density falls strictly faster than 1/r^4 at infinity, as Hod assumes, has a ratio of at least 1."
+closest = "Hod 1112.3286 states the 50% conjecture with supporting examples; Nunez, Quevedo and Sudarsky proved the no-short-hair theorem. No counterexample seen in one brief search."
+descendant = false
+helps = ["T15", "T18", "T12"]
+scores = [1, 5, 5, 5, 3, 2, 3, 2]
+scorer_notes = ["I reproduced ratios near 0.85 with exactly this layer; Hod 1112.3286 conjecture appears false. Only AdS violations (1807.06257) found.", "Reproduced: my scan gives ratio 0.884 with a layer from 1.10 to 1.16. But 1808.07988 already reports violations in noncommutative hair, and this fluid is tuned. A footnote with a clean certificate.", "My search gives ratio about 0.853, so layered profiles beat 0.9. But Hod 1112.3286 assumes density falls faster than 1/r^4, which this tail violates; needs a deformation. No counterexample paper found."]
+
+[[idea]]
+id = "T06-28"
+title = "A published 6M limit on stable light rings may really be 3M"
+claim = "For static spherical black holes with matter satisfying the weak energy condition, non-positive trace and outward-falling density, no stable photon sphere lies at or beyond areal radius 3M, where M is the total mass. The published bound of 6M is therefore a factor of two too weak."
+why = "Stable light rings trap waves and threaten horizonless rivals to black holes. A sharp radius tells modellers where to look."
+first = "Set up an optimal control problem: choose density and pressure profiles obeying the conditions to maximise the stable ring radius over total mass. Solve by linear programming on a grid, then exactly."
+kill = "An explicit profile meeting every condition with a stable photon sphere beyond 3M."
+closest = "2508.19823 proves r < 6M and claims no sharpness; Hod's 3M bound covers only the innermost ring."
+descendant = false
+helps = ["T15", "T18", "T19"]
+scores = [1, 5, 5, 5, 1, 3, 3, 2]
+scorer_notes = ["Implied by Yang-Lu 2001.00027: outermost photon sphere at most 3M with only the null energy condition outside it, so stable ones too."]
+settled = true
+
+[[idea]]
+id = "T06-29"
+title = "Which black holes have no tidal response at all?"
+claim = "Among static metrics -f dt^2 + dr^2/f + r^2 dOmega with a simple outer horizon and f tending to 1, the static scalar Love numbers vanish for every l, with no logarithms, only when r^2 f is a quadratic polynomial in r, that is Schwarzschild or Reissner-Nordstrom."
+why = "It would say zero tidal response is a fingerprint of exactly these metrics, so any measured non-zero value measures deviation from them."
+first = "Write the static equation (Delta R')' = l(l+1)R. Assume the horizon-regular solution is a polynomial for l=1 and l=2 and solve the resulting constraints on Delta exactly."
+kill = "A non-quadratic Delta, with horizon and flat asymptotics, for which all horizon-regular solutions are pure growing polynomials."
+closest = "Hui, Joyce, Penco, Santoni, Solomon on ladder symmetries; Charalambous, Dubovsky, Ivanov on Love symmetry. The converse is unsearched."
+descendant = false
+helps = ["T15", "T12", "T01", "T20"]
+scores = [2, 4, 4, 4, 1, 3, 3, 2]
+scorer_notes = ["Sharma-Roy-Sarkar 2511.09670 argue ladder symmetry is necessary and sufficient; 2401.00703 derives the required metric form."]
+settled = true
+
+[[idea]]
+id = "T06-30"
+title = "Does the superstring's correction keep Kerr's hidden constant of motion?"
+claim = "For the special eight-derivative correction that appears in type II superstrings, the slowly rotating corrected Kerr black hole still has a rank-two Killing tensor through fourth order in spin; for every other mix of the two parity-even eight-derivative terms it does not."
+why = "Kerr's hidden symmetry is a mystery in itself. If only the string combination keeps it, that is a sharp structural argument for the string choice."
+first = "Take published corrected metrics in the spin expansion, solve the linearised Killing tensor equation order by order as a linear system, and compare the two quartic couplings."
+kill = "The Killing equation has no solution at some order up to four for the string combination, or has one for a non-string mix."
+closest = "Cano and David on isospectrality in effective field theory (string combination special); Owen, Yunes, Witek on Killing tensors in quadratic gravity."
+descendant = false
+helps = ["T01", "T02", "T15"]
+scores = [3, 4, 5, 4, 3, 3, 4, 3]
+scorer_notes = ["Finite linear algebra on published metrics (1901.01315); search found no answer for the string combination. Most likely no tensor survives.", "Linear algebra on published metrics with a decisive outcome either way. It is a property of one perturbed solution, not evidence for strings. Closest Cano-Ruiperez 1901.01315 and 1102.3706; no quartic Killing-tensor result found.", "Published metrics make this a finite linear solve. 2103.15891 shows Killing tensors usually die in modified gravity; isospectrality work singles out the string mix. Killing tensor for quartic terms not found."]
+
+[[idea]]
+id = "T06-31"
+title = "Certified count of the ways coloured black holes fall apart"
+claim = "The n-node Einstein-Yang-Mills particle-like solution and its small black holes have exactly n growing modes in the gravitational (even) sector, for n=1 and n=2, as a theorem certified by interval arithmetic rather than a numerical observation."
+why = "A building block. It sets a rigorous standard for instability counts where gravity meets the gauge fields used in unified models."
+first = "Enclose the n=1 Bartnik-McKinnon solution with a Taylor-model integrator started from series at the centre and infinity, then count nodes of the zero-energy perturbation solution rigorously."
+kill = "The enclosure proves a different count, or the zero-energy solution provably has more or fewer than n nodes."
+closest = "Volkov and co-workers proved n sphaleron modes in the odd sector; even-sector count is numerical as far as we know. Interval proof unsearched."
+descendant = false
+helps = ["T18", "T07", "T19"]
+scores = [1, 2, 3, 5, 3, 2, 2, 3]
+scorer_notes = ["Interval proof with singular ends and even-sector gauge issues is weeks of work; count is already accepted numerically."]
+
+[[idea]]
+id = "T06-33"
+title = "A certified no-growing-mode region for spinning black holes in de Sitter space"
+claim = "Kerr-de Sitter black holes with spin up to 90% of the maximum and cosmological constant up to 90% of the Nariai limit have no growing scalar or gravitational mode with azimuthal number up to 5, proved by rigorous winding-number counts plus an explicit high-frequency bound."
+why = "A building block. Our universe has a cosmological constant, so this is the case that matters for black hole stability in nature."
+first = "Prove the high-frequency exclusion constant first. Then compute the argument of the connection coefficient of the Heun equations around a contour in ball arithmetic and cover parameter space with boxes."
+kill = "A certified zero in the upper half plane for some parameter box, or no finite high-frequency cut-off from the energy estimate."
+closest = "Casals and Teixeira da Costa on partial mode stability for Kerr-de Sitter; Hintz and Vasy for small spin. Certified coverage unsearched."
+descendant = false
+helps = ["T14", "T18", "T15"]
+scores = [1, 2, 3, 5, 3, 3, 3, 4]
+scorer_notes = ["Certified Heun counting is feasible per box, but the explicit high-frequency bound over near-extremal spins and all l is the hard part."]
+
+[[idea]]
+id = "T06-34"
+title = "Stable boson stars obey the same compactness ceiling as stable fluids"
+claim = "Over all self-interaction potentials that are non-negative, no radially stable, spherical, ground-state boson star of a single complex scalar has compactness GM/(Rc^2) above 0.354, the numerical limit for causal fluids, with R the radius holding 99% of the mass."
+why = "It would extend our star limit from fluids to fundamental fields and say how closely stable field configurations can imitate a black hole."
+first = "Shoot for ground states with thin-wall potentials whose effective fluid is p = rho - constant, test radial stability, then optimise a 6-parameter potential with the evolutionary code from star-compactness."
+kill = "A radially stable boson star with non-negative potential and compactness above 0.354, confirmed by two codes."
+closest = "R23 in this repo; solitonic boson star work with compactness near 0.35, and 2504.17775 on light rings. A cross-potential maximum is unsearched."
+descendant = true
+helps = ["T15", "T19", "T13"]
+scores = [1, 4, 4, 3, 3, 2, 3, 2]
+scorer_notes = ["Thin-wall solitonic stars already reach about 0.35; optimisation feasible, but universal claim stays numerical and uses 99% radius."]
+
+[[idea]]
+id = "T06-35"
+title = "Gravity picks the polarisation of a vector dark matter star"
+claim = "In the Newtonian limit, spin-1 bosonic stars with linear, circular and partial polarisation have equal energy. The first relativistic correction splits them, and at fixed particle number the linearly polarised star has the lowest energy."
+why = "A building block for vector dark matter and Proca stars: it says which state relaxation picks, and whether stable stars carry spin."
+first = "Prove the Newtonian ground state is a constant vector times the scalar ground state, then evaluate the first post-Newtonian energy on it as a function of polarisation using radial integrals."
+kill = "The circular or an intermediate polarisation has lower energy at first post-Newtonian order, or the splitting vanishes."
+closest = "Herdeiro and co-workers on the non-spherical ground state of Proca stars; Jain and Amin on polarised vector solitons. Splitting sign unsearched."
+descendant = false
+helps = ["T13", "T15", "T16"]
+scores = [1, 4, 5, 4, 3, 3, 3, 2]
+scorer_notes = ["2606.13785 names the lifted U(3) degeneracy an open problem; Wang-Helfer-Amin 2309.04345 did not compare energies. Clean 1PN integral."]
+
+[[idea]]
+id = "T06-36"
+title = "Trapped light-ring waves drift into tune, so black hole mimics get no resonance protection"
+claim = "For any smooth spherical horizonless object with a stable light ring, four trapped waves of the same radial order have a frequency mismatch that falls as 1/l at large angular number l. So for any fixed small amplitude, mistuning can't by itself block the cubic cascade to large l."
+why = "If exotic compact objects are unstable, black holes with horizons are nearly forced. This tests the main nonlinear argument for that."
+first = "First lemma: expand the trapped frequencies at the stable ring to order 1/l by WKB, form the mismatch for l1 + l2 = l3 + l4, and check it on a constant-density star. Then test whether the cubic coupling stays non-zero."
+kill = "An open set of smooth metrics where the mismatch stays above a fixed size at large l, or where the cubic coupling between these modes vanishes faster than the mismatch."
+closest = "Keir on slow decay from stable trapping; Benomio and co-workers on turbulence with stable trapping. Resonance arithmetic unsearched."
+descendant = false
+helps = ["T15", "T12", "T10"]
+scores = [2, 4, 4, 4, 2, 3, 3, 3]
+scorer_notes = ["2502.18643 already says large-l modes become almost exactly resonant from WKB; only the 1/l rate and general coupling are new."]
+
+[[idea]]
+id = "T06-37"
+title = "How big must a black hole be to swallow baryon number for free?"
+claim = "In the electroweak theory without hypercharge mixing, the extra energy of a sphaleron sitting on a black hole falls steadily with horizon radius and reaches zero at a finite radius of order the W-boson wavelength, beyond which no static sphaleron solution exists outside the hole."
+why = "It measures how gravity removes the barrier protecting a global charge, in the real electroweak theory rather than by slogan."
+first = "Solve the Yang-Mills-Higgs ODEs on a fixed Schwarzschild background with measured W and Higgs masses, track energy against horizon radius, and find the end of the branch."
+kill = "The energy rises anywhere, tends to a positive constant, or the branch continues to arbitrarily large horizons."
+closest = "Greene, Mathur, O'Neill on Einstein-Yang-Mills-Higgs black holes; Moss and Luckock on skyrmion hair. Monotonic closure at physical masses unsearched."
+descendant = false
+helps = ["T08", "T12", "T17"]
+scores = [1, 5, 4, 3, 2, 2, 3, 2]
+scorer_notes = ["Easy equations, but energy probably cannot reach zero because the vacuum has no zero mode; branch should end at a finite-energy fold."]
+
+[[idea]]
+id = "T06-38"
+title = "Horizonless stars of quadratic gravity: do they survive a radial push?"
+claim = "Every static spherical '2-2-hole' solution of quadratic (Weyl plus R-squared) gravity sourced by thermal gas has at least one growing radial mode with growth time shorter than its light-crossing time at large mass."
+why = "These objects are offered as horizon-free end states in a renormalisable theory of gravity. Instability would remove one alternative to black holes and strings."
+first = "Reproduce one published solution, reduce spherical perturbations to a constrained eigenvalue problem, and compute the lowest eigenvalue by Chebyshev collocation, checked by a second shooting code."
+kill = "One solution at astrophysical-to-Planck mass ratio extrapolation with all radial eigenvalues non-growing in both codes."
+closest = "Holdom and Ren on 2-2-holes; stability papers on black holes in quadratic gravity. Radial stability of 2-2-holes: unsure, unsearched."
+descendant = false
+helps = ["T04", "T12", "T15"]
+scores = [2, 2, 3, 3, 3, 2, 3, 2]
+scorer_notes = ["Stiff fourth-order gravity background plus constrained perturbations, then extrapolation in mass; universal claim cannot be shown numerically."]
+
+[[idea]]
+id = "T06-39"
+title = "If a black brane passes the uniform test, does it pass every test?"
+claim = "For uncharged black branes in two-derivative gravity with neutral scalars, stability to uniform perturbations at fixed sources plus a real speed of sound implies linear stability at every wavelength."
+why = "It would remove the main caveat on our Gravity 07 theorem and turn a cheap one-dimensional test into a full stability certificate for a class of holographic matter."
+first = "Write the static finite-wavelength scalar-channel energy form and try to bound it below by the uniform form. In parallel, scan the 789 flows in sound-and-chaos for a static mode at finite wavelength."
+kill = "One flow that is uniformly stable with positive sound speed squared but has a static or growing mode at finite wavelength."
+closest = "R19 and R20 here; Buchel's unstable branes; Gubser and Mitra's correlated stability conjecture. This restricted form is unsearched."
+descendant = true
+helps = ["T19", "T03", "T10"]
+scores = [2, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Sharp counterexample search with data ready; proof step for all wavelengths uncertain."]
+
+[[idea]]
+id = "T06-40"
+title = "Rigorous digits for the critical exponent of black hole formation"
+claim = "The spherically symmetric critical solution of a massless scalar has exactly one growing spherical mode, and the resulting mass-scaling exponent lies in a certified interval of width below 10^-6 around 0.3740."
+why = "A building block: the exponent governs how black holes switch on. A certified value lets small quantum or matter corrections be compared against it."
+first = "Reproduce the discretely self-similar solution spectrally, turn it into a Newton-Kantorovich proof with explicit tail bounds, then enclose the linearised period map's spectrum."
+kill = "The verified enclosure shows a second growing spherical mode, or an exponent interval that excludes the accepted 0.374."
+closest = "Reiterer and Trubowitz, 'Choptuik's critical spacetime exists' 1203.3766; numerical work by Martin-Garcia and Gundlach. Certified mode count unsearched."
+descendant = false
+helps = ["T18", "T04", "T12"]
+scores = [1, 2, 3, 5, 3, 3, 2, 3]
+scorer_notes = ["Reiterer-Trubowitz proved existence with great effort; certified single unstable mode is a serious computer-assisted proof, not days."]
+
+[[idea]]
+id = "T06-41"
+title = "Does causality in particle physics protect cosmic censorship?"
+claim = "Add a small X^2 self-interaction to a scalar in Christodoulou's exactly self-similar naked singularity. With the sign that scattering causality requires, the first-order response always drives the solution to form a horizon; with the forbidden sign it disperses."
+why = "It would link a sign fixed by quantum scattering to whether gravity hides its singularities, which nobody has derived from one principle."
+first = "First lemma: linearise about the known self-similar solution with the X^2 source, find the response mode's growth and sign relative to Christodoulou's instability direction. This is a linear ODE problem."
+kill = "The response projects onto the unstable mode with the opposite sign, with a sign depending on the self-similarity parameter, or with zero coefficient."
+closest = "Christodoulou's naked singularities; Zheng 2605.16235 on their stability; Tomasevic and Wu 2509.03584 on quantum effects. X^2 version unsearched."
+descendant = false
+helps = ["T01", "T12", "T17", "T04"]
+scores = [3, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Interesting sign link with a linear ODE test, but one symmetric solution and the EFT breaks down near the singularity."]
+
+[[idea]]
+id = "T06-42"
+title = "Can any ordinary particle cure the vacuum failure of cosmic censorship in AdS?"
+claim = "For the known vacuum AdS4 family driven by boundary rotation, where curvature grows without limit, adding a neutral scalar of any mass allowed by unitarity does not trigger scalar condensation before the stationary branch ends, so no 'weak gravity' type particle rescues censorship there."
+why = "In the charged case the weak gravity conjecture exactly rescues censorship. This asks whether that link is general or special to charge, a real fork for quantum gravity."
+first = "First lemma: build one stationary rotating background by 2D Newton relaxation and find the threshold mass at which a scalar bound state first appears at the maximal boundary rotation."
+kill = "A scalar mass within the unitarity range that becomes unstable below the critical rotation for all boundary profiles tried."
+closest = "Crisford, Horowitz, Santos on vacuum counterexamples in AdS and on the weak gravity link. A scalar cure for the rotating case is unsearched."
+descendant = false
+helps = ["T02", "T03", "T17"]
+scores = [2, 2, 3, 2, 3, 3, 3, 2]
+scorer_notes = ["Needs elliptic numerical relativity plus bound-state search over all masses and profiles; laptop agents may not reach the claim."]
+
+[[idea]]
+id = "T06-43"
+title = "Is there a universal shape at the moment a black string snaps?"
+claim = "The simplest candidate for the final pinch-off of a five-dimensional black string exists at linear order: the self-similar vacuum equations, linearised about the static double cone, have exactly one growing deformation that is regular on the axis and at the cone's light cone."
+why = "Black string pinch-off is the best evidence that vacuum gravity can expose a naked singularity, which is where quantum gravity would have to take over."
+first = "First lemma: linearise the homothetic (self-similar) vacuum equations about the static double cone and show there is exactly one growing deformation regular on the axis and at the cone's light cone."
+kill = "The linearised problem, solved by two independent methods, has no regular growing deformation or has more than one. Either result ends this claim."
+closest = "Lehner and Pretorius on black string evolution; Figueras et al. 2210.13501 found no single timescale linking generations; Kol's double cone. This linear count is unsearched."
+descendant = false
+helps = ["T02", "T12", "T18"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Well-posed linear eigenproblem with two failing outcomes, but regularity at light cone and gauge modes make the count delicate."]
+
+[[idea]]
+id = "T06-44"
+title = "Tilting the slice: a local attack on the spacetime Penrose inequality"
+claim = "There are vacuum, axisymmetric, not time-symmetric data near a boosted or bent Schwarzschild slice whose mass is below sqrt(A/16 pi), where A is the least area enclosing the outermost apparent horizon."
+why = "A counterexample would undercut cosmic censorship, on which classical gravity's predictive power rests. It is a long shot: most experts expect the inequality to hold."
+first = "First lemma: the second variation is flat along slices of Schwarzschild itself. Compute the next non-zero variation, mixing slice bending with gravitational-wave modes, and see if it can go negative."
+kill = "The mixed variation is positive definite after removing pure slice changes, so no counterexample exists near Schwarzschild."
+closest = "Kopinski and Tafel on perturbations of Schwarzschild data; Hirsch and Wang 2604.26046 refute a variant. General case still open."
+descendant = false
+helps = ["T12", "T18", "T17"]
+scores = [2, 3, 3, 4, 3, 4, 3, 2]
+scorer_notes = ["Second-order perturbation calculation is concrete, but positivity near Schwarzschild is expected and leaves the global question open."]
+
+[[idea]]
+id = "T06-45"
+title = "The lowest pass between an extra dimension and nothing"
+claim = "For five-dimensional vacuum gravity on a circle, with time-symmetric spherical data, the lowest energy barrier between ordinary space and a 'bubble of nothing' equals the mass of the static Kaluza-Klein bubble, which has exactly one unstable direction."
+why = "Extra dimensions are the oldest route to unification. This gives the classical energy needed to destroy one, with no quantum tunnelling guesswork."
+first = "Prove the static bubble has one negative mode in this class, then build explicit paths of data from flat space to a large bubble and minimise the maximum mass with a string-method optimiser."
+kill = "A path of regular data whose highest mass is below the static bubble's, or a second negative mode."
+closest = "Witten's bubble of nothing; Brill and Horowitz on negative-mass bubbles; Gross, Perry, Yaffe negative mode. Min-max statement unsearched."
+descendant = false
+helps = ["T02", "T14", "T12"]
+scores = [2, 3, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Negative mode is known from Gross-Perry-Yaffe; min-max across a topology change needs careful definition, but data paths are testable."]
+
+[[idea]]
+id = "T06-46"
+title = "Do causal quantum corrections help or hinder gravity's focusing?"
+claim = "For Schwarzschild corrected by the two parity-even eight-derivative curvature terms with the signs causality requires, the effective null-null Ricci curvature along radial light rays is non-negative everywhere outside and inside the horizon where the expansion is valid."
+why = "Singularity theorems need gravity to focus light. This checks whether the corrections quantum gravity permits work for or against the theorem's key assumption."
+first = "Take the corrected metric functions, form R_kk = -(2/r) times the relevant radial derivative of the product of g_tt and g_rr, and read its sign as a polynomial in M/r for each coupling."
+kill = "R_kk is negative on some interval of r inside the domain of validity for an allowed sign of a coupling."
+closest = "Cardoso, Kimura, Maselli, Senatore on eight-derivative black holes; Gruzinov and Kleban on causality signs. The focusing reading is unsearched."
+descendant = false
+helps = ["T01", "T04", "T12"]
+scores = [2, 5, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["One-page polynomial sign check, decisive either way, though R_kk changes under metric field redefinitions, which weakens the meaning."]
+
+[[idea]]
+id = "T06-47"
+title = "The torsion bounce disappears in a real hot universe"
+claim = "In Einstein-Cartan gravity with minimally coupled chiral fermions, the leading thermal average of the torsion contact term depends only on net (particle minus antiparticle) densities. At Standard Model asymmetries of about 10^-10 it is far too small to cause the bounce claimed from total spin density."
+why = "Torsion is a natural way to join fermions with gravity, and it is widely said to remove the big bang. This checks that claim using the actual matter content."
+first = "Fierz-rearrange the axial-current-squared term, evaluate all Wick contractions in a thermal state, and note that the coincident propagator is proportional to the net current. Compare with the classical spin-fluid average."
+kill = "A leading-order contraction proportional to temperature to the sixth, or total density squared, that survives at zero net density with the bounce sign."
+closest = "Poplawski 1111.4595 (spin fluid); Lucat and Prokopec 1512.06074 (Hartree-Fock bounce, must be opened first). Zero-asymmetry statement unsearched."
+descendant = false
+helps = ["T14", "T17", "T08"]
+scores = [2, 5, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Coincident massless propagator tracks net current, so likely true and short. Lucat-Prokopec 1512.06074 and Dolan 0911.1636 are the closest papers."]
+
+[[idea]]
+id = "T06-48"
+title = "Testing which assumptions the new quantum singularity theorem really needs"
+claim = "The past-reflectivity assumption in the 2026 quantum singularity theorem for evaporating black holes cannot be dropped: there is an explicit stably causal spacetime meeting all its other hypotheses that is null geodesically complete."
+why = "The theorem is a rare bridge between quantum matter and singularities. A map of its essential assumptions shows where a non-singular quantum black hole could still hide."
+first = "Open the paper and list hypotheses. Then search warped-product and conformally flat metrics, with an explicit entropy or energy function, by symbolic checks of each condition."
+kill = "A short proof that the remaining hypotheses imply past reflectivity, or incompleteness without it."
+closest = "Engelhardt and Nagar, 'Quantum singularity theorem for the evaporating black hole' (PRL, accepted 2026). Necessity of hypotheses unsearched."
+descendant = false
+helps = ["T12", "T04", "T17"]
+scores = [2, 2, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Counterexample search is reasonable but only refines hypotheses of one new theorem; quantum conditions are awkward to verify explicitly."]
+
+[[idea]]
+id = "T06-49"
+title = "Standard Model fields calm the big bang's chaos"
+claim = "For Einstein gravity coupled to the classical Standard Model bosons, there is an open set of anisotropic initial singularities with no endless chaotic oscillation: the Higgs kinetic term gives a stable Kasner regime in which all gravity, gauge and potential walls are switched off, for any curvature coupling of the Higgs."
+why = "Pure gravity plus gauge fields is chaotic near a singularity. This asks what our actual particle content does, and contrasts it with string matter that restores chaos."
+first = "First lemma: write all billiard walls for gravity, SU(3)xSU(2)xU(1) electric and magnetic fields and the charged Higgs, and find the exponent region by linear programming. Then treat gauge-covariant derivatives."
+kill = "A Standard Model wall (for example Higgs-gauge currents or the non-minimal coupling) that closes the allowed region completely."
+closest = "Damour, Henneaux, Rendall, Weaver on subcritical Einstein-matter; Fournodavlos, Rodnianski, Speck on stable singularities. Full Standard Model case unsearched."
+descendant = false
+helps = ["T14", "T08", "T02"]
+scores = [2, 3, 3, 4, 2, 3, 2, 2]
+scorer_notes = ["Damour, Henneaux, Rendall and Weaver already show scalar plus Yang-Mills in four dimensions is subcritical, so only the charged Higgs detail is new."]
+
+[[idea]]
+id = "T06-50"
+title = "An extremal five-dimensional horizon with only one rotational symmetry"
+claim = "There is a smooth compact vacuum extremal horizon in five dimensions whose shape has exactly one rotational symmetry, branching off the near-horizon Myers-Perry geometry at an isolated ratio of its two spins."
+why = "The classification of extremal horizons guarantees only one symmetry, yet all known examples have two. New ones would mean new zero-temperature states that microstate counting has missed."
+first = "First lemma: scan the linearised near-horizon equations on the Myers-Perry throat for a scale-invariant mode that breaks one rotation, as a function of spin ratio, using spectral collocation."
+kill = "No non-trivial zero mode for azimuthal numbers up to 10 over the whole range of spin ratios, with a planted gauge mode correctly found and removed."
+closest = "Dunajski and Lucietti 2306.17512; Colling 2512.10200 (one Killing field in any dimension). Existence with only one is open as far as we know."
+descendant = false
+helps = ["T02", "T12", "T18"]
+scores = [2, 3, 4, 3, 3, 3, 4, 3]
+scorer_notes = ["Linear zero-mode scan is feasible and either answer useful, but a mode would not prove a non-linear smooth horizon."]
+
+[[idea]]
+id = "T06-52"
+title = "Static black holes shaped like Platonic solids from electroweak-type fields"
+claim = "Just past the instability threshold of a magnetic black hole to charged W bosons, the lowest-energy static hair has no continuous symmetry, and when the W field has 4, 6 or 12 zeros on the sphere the zeros sit at the vertices of a tetrahedron, octahedron or icosahedron."
+why = "It gives explicit, possibly stable, static black holes without rotational symmetry built from known forces, which refutes any simple rigidity rule for gravity with gauge matter."
+first = "At threshold the W field lies in a finite space of monopole harmonics. Minimise the quartic energy there, including back-reaction of photon, Higgs and gravity as pair interactions, by global optimisation."
+kill = "The global minimum at 4, 6 or 12 zeros is a different arrangement, with its energy gap certified."
+closest = "Ridgway and Weinberg on static black holes without rotational symmetry; Maldacena on magnetic black holes. Which shapes win is unsearched."
+descendant = false
+helps = ["T07", "T08", "T12"]
+scores = [1, 4, 4, 4, 3, 2, 3, 1]
+scorer_notes = ["Finite-dimensional minimisation works. Ridgway-Weinberg and Gervalle-Volkov 2406.14357 (whose talks mention platonic coronas) already anticipate much of it."]
+
+[[idea]]
+id = "T06-53"
+title = "Testing a new conjectured limit on making extremal black holes"
+claim = "The Hod-Piran conjecture, that a charged scalar pulse can build an extremal black hole only if its mass-to-charge ratio is below sqrt(1 - 1/(2eQ)^2) with eQ in quantum units, fails: characteristic gluing constructs one with a ratio between that value and 1."
+why = "It checks a proposed link between the quantum rule for pair creation and the classical third law of black hole mechanics."
+first = "Reproduce Kehle and Unger's spherical gluing for a massless charged field, add a mass term, and use Newton continuation in mass-to-charge ratio at fixed small eQ until it fails."
+kill = "Continuation stops at or below the conjectured value for eQ = 1, 2, 5 and 10 with increasing pulse freedom, which supports the conjecture instead."
+closest = "Hod and Piran 2609.30170; Kehle and Unger 2211.15742; Reall's bound at ratio 1. A numerical test is unsearched."
+descendant = false
+helps = ["T12", "T02", "T18"]
+scores = [3, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Fresh conjecture 2609.30170 with no published gluing test; continuation stalling would not prove the bound, so evidence is one-sided."]
+
+[[idea]]
+id = "T06-54"
+title = "Size against spin: does the relativistic disc set the limit for ordinary bodies?"
+claim = "Every member of the exact Neugebauer-Meinel family of rigidly rotating dust discs satisfies R^2 >= 4GJ/c^3, with R the circumferential radius of the rim, and equality only in the extremal Kerr limit. No uniformly rotating perfect-fluid body beats it."
+why = "Universal limits on spin for a given size are a classical cousin of entropy bounds. This gives a sharp candidate constant and an exact family to test it."
+first = "Evaluate the disc's rim radius and angular momentum from the known closed-form solution with high-precision theta functions, then test published toroidal star sequences."
+kill = "A disc or a fluid torus obeying the dominant energy condition with R^2 below 4GJ/c^3."
+closest = "Dain's size and angular momentum conjecture; Khuri on concentrated angular momentum; Neugebauer and Meinel's disc. This constant is unsearched."
+descendant = false
+helps = ["T12", "T15", "T18"]
+scores = [1, 4, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Exact disc evaluation is easy; extension to every perfect fluid isn't provable, though tori could kill it."]
+
+[[idea]]
+id = "T06-55"
+title = "Known massless particles erase the inner horizon of a magnetic black hole"
+claim = "For a large magnetic black hole with q massless charged fermion modes moving radially, the exactly known two-dimensional quantum stress leaves no static solution with a regular inner horizon; in the state regular at the outer horizon, the interior ends in a spacelike singularity for every q >= 1."
+why = "It is a rare controlled case where quantum matter decides strong cosmic censorship, with the effect boosted by q so gravity can stay classical."
+first = "Add the anomaly-derived radial stress for q modes to the spherical Einstein-Maxwell equations and integrate inwards from the outer horizon with high-order ODE methods, scanning q and charge."
+kill = "A parameter region where the integration reaches a regular second horizon with finite stress there."
+closest = "Maldacena 2020 (two-dimensional modes); papers on semiclassical inner horizons by Zilberman, Ori and others. This coupled interior is unsearched."
+descendant = false
+helps = ["T12", "T04", "T17"]
+scores = [3, 4, 4, 3, 3, 3, 3, 2]
+scorer_notes = ["Clean ODE problem with exact two-dimensional stress; related semiclassical inner-horizon work exists, and static ansatz limits the censorship claim."]
