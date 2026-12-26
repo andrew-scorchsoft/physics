@@ -92,6 +92,7 @@ descendant = false
 helps = ["T01", "T02", "T17"]
 scores = [3, 3, 5, 4, 3, 3, 3, 2]
 scorer_notes = ["Finite injectivity matrix from published shifts (2403.00051). Sharp, though field redefinitions, six-derivative terms and log coefficients add work."]
+verdict = "held"
 outcome = "Holds through six derivatives, to first order in the couplings. One six-derivative term hides from weak tides but shows up at second order. The claim can't be extended to eight derivatives as it stands."
 prior_check = "Searched on 26 December 2026 for tidal exponents, six-derivative charged holes and second-order tides. Much of the four-derivative half was in 2612.01349. We found no earlier example of the rest."
 no_prediction = "The mark appears only on black holes carrying almost all the charge they can, and real ones are thought to be nearly neutral."

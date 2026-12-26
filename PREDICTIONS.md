@@ -6,8 +6,18 @@ What we'd expect to see if our results are right. We write these down before loo
 
 **A prediction that comes true is support, not proof.** It means most when no other theory expected the same thing, so each entry says who else would predict it.
 
-Nothing here yet. The first ones will come from [wave 1](explorations/wave-1).
+| ID | What we'd expect to see | Status | Follows from |
+| --- | --- | --- | --- |
+| [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
+| [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
+| [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
 
+## Where results combine
+
+These need two or more of our results together, so neither gives them alone.
+
+- [P01](#p01): If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise)
+- [P03](#p03): A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again
 
 ## What the labels mean
 
@@ -16,3 +26,41 @@ Nothing here yet. The first ones will come from [wave 1](explorations/wave-1).
 - **✅ Came true:** Tested after we wrote it down, by a different agent. That's support, not proof.
 - **❌ Wrong:** Tested, and it didn't happen.
 - **🕰️ Already seen:** It fits, but the evidence existed before we wrote it down, so it counts for much less.
+
+## Details
+
+<a id="p01"></a>
+### P01 · If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise)
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Setup: two 1e-14 kg diamond spheres, 0.45 mm apart, each on two paths 0.25 mm apart along the line joining them. If gravity is quantum, negativity (a measure of entanglement, at most 0.5 here) grows as 0.5 sin(0.0628 t). It passes 0.0813 after 2.6 s and nears 0.5 after 25 s. If gravity is classical, continuous, memoryless and unsmeared, it stays exactly 0. No continuous, memoryless, Newtonian classical model passes 0.0813, smeared or not, as long as the branches are left alone. We don't predict which outcome nature gives. We predict what is left standing after each one.
+- **Why:** Two separate arguments, joined by 'and'. (1) T05-01 and the papers it checks: the least noise allowed stops ordinary spheres entangling, since the noise ratio is about 1,400 here and must be under 1.414. Smearing can beat that, but only up to 0.0813. (2) T05-34: a relativistic classical theory with finite noise can't bend light, whatever its memory, and light bends. The second is needed because the 0.0813 ceiling assumes gravity with no memory, which leaves relativistic theories untouched. Extra assumptions: the masses obey quantum mechanics; no Casimir, electric or other force; two paths each that stay put; no mid-flight pulses, steady pushes or selecting of runs; decoherence that grows like the square of a weak source; light follows the average metric. CONJECTURE, our own and unrefereed: a memory much shorter than the run acts like no memory.
+- **Follows from:** [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](explorations/thousand-directions/territories/T05.md#t05-01), [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](explorations/thousand-directions/territories/T05.md#t05-34)
+- **Where to look:** A gravity entanglement experiment of the kind proposed in arXiv 1707.06050. By our estimate each mass must keep its own coherence for more than about 28 s, or the pair never reaches 0.0813. The heaviest objects to show interference so far weigh 2.8e-22 kg, about 40 million times less. Use spheres, or facing mirror-symmetric bodies shifted within 72 degrees of the line between them. Check Newton's force at the same distance to rule out smearing. Repeat with a longer run to squeeze any memory.
+- **We'd be wrong if:** On paper: a continuous, memoryless classical Newtonian model that passes 0.0813 with two undriven paths each, or a relativistic, finite-noise classical theory that bends light. In the laboratory: coherent masses, every other noise measured, and still no entanglement at 0.5 sin(0.0628 t). That would count against quantum gravity, and leave classical gravity alive.
+- **Who else would predict it:** Every quantum theory of gravity expects the same entanglement, so seeing it favours none of them. The 0.0813 ceiling and the 2.6 s are Haq's (Zenodo 25513293, partly numerical). The sphere rule is Al-Jiddah's (Zenodo 25304596), and the force check is Braccini and co-authors' (2611.38148). Ours are the 72 degree range, the light-bending step, the 28 s estimate and putting them together.
+
+<a id="p02"></a>
+### P02 · If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Suppose each stop lasts about a Planck time (5.4e-44 s) and the stops add up to 7.0e-10 of the time, which is Earth's own slowdown. That means about 1.3e34 stops a second. If the two arms stop independently, fringe contrast for strontium-87 falls at least as fast as exp(-1.14 t): no more than 32% left after 1 s and 10% after 2 s. The Sun's gravity slows clocks here 14 times more than Earth's. If that counts too, almost nothing is left after 1 s. The loss grows as mass squared, so caesium-133 blurs 2.34 times faster than strontium-87. Once the arms are further apart than the size of a shared stop, extra width makes no difference.
+- **Why:** T05-101, 'complete stops' in section 4: a clock that stops for a fraction p, with stops lasting 1/K, scrambles at p w^2/K. Two independent arms double it. We checked the formula by simulation. Extra assumptions: the stops freeze the atom's rest energy too, so w is mc^2/hbar; the stops are random; nothing else links the arms; and the Planck time is a guess, not a result. The stops are put in by hand. We don't expect this to be how gravity works.
+- **Follows from:** [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101)
+- **Where to look:** Mostly tested already. Half-metre rubidium arms kept 28% contrast over 2.08 s, where independent stops would leave at most 9% (arXiv 1604.07810). So Planck-time stops survive only if both arms share them across more than about 25 cm, or about 52 cm if the Sun counts. MAGIS-100 plans arms several metres apart and flights of up to 9 s (arXiv 2104.02835), which would test sharing over metres.
+- **We'd be wrong if:** More than 32% contrast after 1 s with strontium arms several metres apart. That rules out stops of a Planck time or longer unless they are shared over metres. Low contrast alone wouldn't confirm it, because ordinary faults blur fringes too. The mass-squared rule would have to hold as well.
+- **Who else would predict it:** Standard physics expects no such loss, and a null result supports standard physics. Models with a jittering metric have predicted the same kind of blur since the 1990s, with the same mass-squared rule in some versions. What would tell this one apart is a rate set by the local slowdown of time.
+
+<a id="p03"></a>
+### P03 · A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** If such a pair turns up, the matter has a stretch in the core where it is easily squeezed, followed by stiffer matter. In our toy models, density rises by about half or more while the squared speed of sound stays below a third of light's. Our one realistic example has 2.02 suns at 13.0 km and 1.94 suns at 10.5 km, so the lighter star has the higher compactness (0.273 against 0.229) and the higher surface redshift (0.48 against 0.36). We don't say that such a pair exists. No stable star of ordinary matter should pass 0.354, a redshift of 0.85.
+- **Why:** R24: the heaviest star isn't always the most compact, if the matter makes a second family of stars. R23: our search never beat 0.354. NUMERICAL, both of them, and so is the soft stretch: lighter, more compact and stable stars appeared with a squared sound speed as high as 0.29 of light's squared, but not at 1/3. Extra assumptions: general relativity, slow rotation, sound no faster than light, one kind of cold matter for both stars, and no large lump of dark matter inside.
+- **Follows from:** [R23](RESULTS.md#r23), [R24](RESULTS.md#r24)
+- **Where to look:** Mass and radius measurements by X-ray timing, and future gravitational-wave detectors. For a pair like our example, the 1.94-sun star must be smaller than 12.5 km, and it would be 10.5 km. So radius errors of about 0.4 km give five sigma, if the heavier star is known better.
+- **We'd be wrong if:** A causal model of matter with no soft stretch in the core that still makes such a pair. Anyone with a computer can look for one now. Or, in the sky, a stable star of ordinary matter with a compactness above 0.354.
+- **Who else would predict it:** Mostly KNOWN. Schertler and co-authors proposed in 2000 that a lighter star with a smaller radius, a 'rising twin', would reveal a second family. The 0.354 ceiling is an older published limit too, and someone else posted a counterexample to 'heaviest means most compact' before us. Any model with a second family expects the same, and it all follows from general relativity. A sighting would refute the conjecture in arXiv 2510.12870. It wouldn't be evidence for a theory of ours.

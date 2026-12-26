@@ -1,7 +1,7 @@
 """Does a lighter, more compact neutron star need an ABRUPT change in its matter? No: a long soft stretch is enough.
 Toy matter: a polytrope up to pressure pt, then a stretch where the squared sound speed is only `soft` (light = 1) while the
 energy density grows by the factor 1 + rise, then the stiffest matter allowed. Units G = c = density at pt = 1. No dataset.
-    python soft_stretch.py            two worked examples, tested for stability by a radial mode (seconds)
+    python soft_stretch.py            worked examples, tested for stability by a radial mode (seconds)
     python soft_stretch.py search     random hill-climb at several values of `soft` (about 5 minutes; a search, not a proof)"""
 import sys, time
 import numpy as np
@@ -45,7 +45,7 @@ def family(pt, gam, rise, soft, mode=False):
 
 if sys.argv[1:] == ["search"]:
     rng = np.random.default_rng(1); lo, hi = np.log([.003, 2, .1]), np.log([1, 8, 12])
-    for soft in (.05, .1, .15, .2, .23, .26, 1/3):
+    for soft in (.05, .1, .15, .2, .26, .29, 1/3):
         pop, t0 = [], time.time()
         while time.time()-t0 < 45:
             x = np.log([rng.uniform(.01, .4), rng.uniform(2, 5), rng.uniform(.3, 5)]) if len(pop) < 40 else pop[rng.integers(8)][1] + rng.normal(size=3)*[.25, .1, .25]*rng.choice([1, .3])
@@ -57,6 +57,6 @@ if sys.argv[1:] == ["search"]:
 else:
     a = family(.1, 2.5, 3., 1.)                               # planted control: no soft stretch at all
     assert a[1][2] < a[0][2]; print("control with no soft stretch: the heaviest star is the most compact")
-    for par in ((.128, 3.83, 3.2, .14), (.1, 3., 4., .2)):
+    for par in ((.128, 3.83, 3.2, .14), (.1, 3., 4., .2), (.16743845, 3.930797, 1.62119937, .29)):
         h, l = family(*par, mode=True); assert l[2] > h[2]
-        print(f"soft stretch with squared sound speed {par[3]}: heaviest star has compactness {h[2]:.3f}; one {100*(1-l[0]/h[0]):.0f}% lighter has {l[2]:.3f}. Both pass the radial stability test")
+        print(f"soft stretch with squared sound speed {par[3]}: heaviest star has compactness {h[2]:.3f}; one {100*(1-l[0]/h[0]):.1f}% lighter has {l[2]:.3f}. Both pass the radial stability test")

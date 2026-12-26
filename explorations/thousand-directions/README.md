@@ -65,5 +65,6 @@ settled = false   # true if the answer is now known, which caps it at 40
 1. Whoever proposes an idea can't score it. A fresh agent does, using [the rubric](RUBRIC.md) and the spark. It then adds `scores` and `scored_by`.
 2. New ideas compete on equal terms with the first 1,000.
 3. Ideas and challenges get scored before each new wave of work, so the order can change every time.
-4. When work on an idea ends, set its `status` and write the `outcome`, including when it failed.
+4. When work on an idea ends, set its `status`, write the `outcome` and give a `verdict`: `held`, `changed`, `false`, `known` or `unfinished`. [The scorecard](SCORECARD.md) compares that with the scores.
 5. Nothing scores above 3 for novelty until someone has searched and named the closest papers. Finished ideas also need a `prior_check`: what you searched for earlier work, and when.
+6. Before each new round, one agent searches for earlier work on the top 20 or so candidates. Published ones are marked `known` and dropped before anyone starts.

@@ -13,6 +13,7 @@ descendant = false
 helps = ["T11", "T18", "T20"]
 scores = [3, 5, 5, 4, 4, 3, 3, 3]
 scorer_notes = ["Opened 2611.38148: theorem covers only collinear shifts, threshold sqrt2, though its corollary reads wider. Thin close discs push G towards 1; claim looks true.", "Reproduced: G=1.373 for the stated discs, below 1.414; thinner discs give 1.25. Contradicts the broad reading of 2611.38148's plane theorem. Sideways smeared point masses already entangle in 2411.02287.", "My form-factor integral gives ratio 1.373, below root 2, so it's true. 2611.38148 proves only collinear shifts though its abstract says any plane separation; 2411.02287 needs small gaps. Real correction, experimentally remote."]
+verdict = "known"
 outcome = "True, but published in December 2026 (Zenodo 25304596, then arXiv 2612.39828 appendix E). We add certified numbers and a proved safe zone for shifts within 72 degrees of the joining line."
 prior_check = "Searched on 26 December 2026 for tilted and transverse shifts, critical angles and Diósi-Penrose plates. We found no earlier example of the 72-degree range."
 
@@ -97,6 +98,7 @@ scorer_notes = ["2611.38148 proves no entanglement only for masses separable by 
 
 [[idea]]
 id = "T05-08"
+status = "active"
 title = "If gravity conserves total momentum exactly, Newtonian attraction must entangle"
 claim = "Any Markovian, position-diagonal, two-body dynamics that gives Newton's law on average and commutes with total momentum entangles some product state, however strong its noise. So a non-entangling Markovian gravity must break momentum conservation."
 why = "Turns a deep choice into a testable pair: give up exact momentum conservation or accept entangling gravity."
@@ -383,7 +385,7 @@ scorer_notes = ["Lorentz-invariant white noise is known to heat the vacuum (Bedi
 
 [[idea]]
 id = "T05-34"
-status = "active"
+status = "done"
 title = "Finite heating, Lorentz symmetry and Newton's force: pick two"
 claim = "No Gaussian classical-quantum theory of a linearised metric can be Lorentz invariant, reproduce Newton's attraction between slow masses, and give a finite heating rate to a free relativistic particle without a preferred frame or a frequency cut-off."
 why = "Moonshot. A no-go of this strength would end relativistic classical gravity as a fundamental theory."
@@ -394,6 +396,7 @@ descendant = false
 helps = ["T17", "T09", "T01"]
 scores = [4, 2, 3, 4, 3, 4, 4, 3]
 scorer_notes = ["Carney-Matsumura 2412.04839 covers only constant kernels and disclaims generality; 2507.06954 has no gravity. Scalar lemma is a checkable integral.", "Relativistic Markovian obstruction is argued by Diosi 2404.07723, and 2512.19346 names vacuum heating. The no-go needs classes of non-white kernels closed off, which is the hard part.", "Lorentz-invariant white noise giving infinite heating is long known in collapse models (2310.14969 review); 2511.10738 does the stochastic Klein-Gordon toy. The all-kernel gravity theorem is new but hard; non-Markovian escape 2507.06954."]
+verdict = "changed"
 outcome = "The original claim is false, because a Lorentz-invariant scalar theory gives finite heating and a Newton-like force. A replacement is proved: linear classical-quantum gravity around flat space, with finite noise, Poincaré-invariant decoherence and a causal, translation-invariant response, has no frame dragging or light bending. The main loophole is heavy-tailed noise."
 prior_check = "Searched on 26 December 2026 for covariant hybrid gravity, invariant noise kernels and spin-2 positivity. The key symmetry step is known (Bednorz and Belzig 2203.13187), and 2401.05514 states the local case without proof. We found no earlier proof for kernels with memory."
 
@@ -529,6 +532,7 @@ scorer_notes = ["2012.01441 and 2511.02683 cover much of this. Minimal set depen
 
 [[idea]]
 id = "T05-48"
+status = "active"
 title = "If gravity entangles reversibly and is locally measurable, it must be a quantum system"
 claim = "A mediator that entangles two qubits by reversible, continuous, local interactions, and whose joint states with matter are fixed by local measurements, must contain a full qubit. No non-quantum alternative theory of the mediator exists."
 why = "Moonshot. Would upgrade 'gravity is not classical' to 'gravity is quantum', which no entanglement test alone can now claim."
@@ -753,9 +757,9 @@ spark = "Andrew asked whether gravity might partly observe particles, and whethe
 scores = [2, 5, 3, 5, 3, 2, 2, 2]
 scored_by = "independent scorer, who didn't see the results"
 notes = "explorations/wave-1/t05-101"
+verdict = "changed"
 outcome = "False as written. Watching alone can slow some clocks while scrambling them less than we claimed. The limit does hold for a two-level clock under steady watching, where matching Earth's full slowdown would scramble it in about 10 picoseconds. A weaker limit, averaged over all modes, holds for any number of levels. Clocks with spare levels, or a very fast hidden stop-start, escape it, but nothing explains why gravity would slow every clock alike. Two separate AI referees checked the proofs."
 prior_check = "Searched on 26 December 2026 by the explorer, scorer, referee and settling agent. We found no earlier statement of the two-level limit, the averaged limit or the example with nothing destroyed. The mechanisms are known, including that a watched two-level system runs slow (Goan and Milburn cond-mat/0103005). Textbooks on nuclear magnetic resonance are the likeliest place to find the two-level limit, and weren't checked."
-no_prediction = "The steady-watching version is already ruled out by existing clocks, so it's no longer a prediction. The fast stop-start version does predict something, and that's been proposed as its own idea."
 
 [[idea]]
 id = "T05-102"
@@ -827,6 +831,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T05-106"
+status = "active"
 title = "In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?"
 claim = "On a de Sitter background, a completely positive classical-quantum theory whose decoherence kernel is invariant under the full de Sitter group has zero response to traceless conserved sources, as in flat space."
 why = "Our universe is closer to de Sitter than to flat space, and curvature might open an escape because the symmetry group and its unitary representations change."
@@ -844,6 +849,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T05-107"
+status = "active"
 title = "Can jumpy noise rescue a relativistic classical gravity?"
 claim = "No random field on flat space whose statistics are unchanged by translations, rotations and boosts, Gaussian or not, gives finite, non-zero decoherence to a compact source with a spin-2 part at spacelike momentum. So noise made of rare, wild jumps doesn't escape the wave-1 theorem either."
 why = "The wave-1 no-go needs decoherence that grows like the square of a weak source. Heavy-tailed noise can break that rule while staying finite, and it's the last escape we know of that keeps finite metric noise, exact symmetry and no extra fields."

@@ -22,6 +22,8 @@ CRIT, TERR = R["criterion"], {t["id"]: t["name"] for t in R["territory"]}
 TIER = {t["key"]: t["name"] for t in R["tier"]}
 STATUS = {"unexplored": "Not started", "active": "Active", "done": "Done", "dropped": "Dropped", "known": "Already known"}
 
+VERDICT = {"held": "Held up", "changed": "Wrong as written, but a corrected version holds", "false": "False", "known": "Already published", "unfinished": "No answer"}
+
 def s(i, key): return i["scores"][[c["key"] for c in CRIT].index(key)]
 
 def total(i, feasibility_cap=True):
@@ -59,6 +61,7 @@ def problems():
         if "scores" in i and "spotted_in" in i and i.get("scored_by", i.get("spotted_by")) == i.get("spotted_by"): bad.append(f'{i["id"]}: someone other than the proposer must score it')
         if "notes" in i and not (ROOT / i["notes"]).exists(): bad.append(f'{i["id"]}: missing {i["notes"]}')
         if i.get("status") in ("done", "dropped", "known") and not i.get("outcome"): bad.append(f'{i["id"]}: say what happened')
+        if i.get("status") in ("done", "dropped", "known") and i.get("verdict") not in VERDICT: bad.append(f'{i["id"]}: add verdict, one of {", ".join(VERDICT)}')
     bad += anomalies.problems(names) + predictions.problems(names)
     bad += [f'rescore of {c["id"]}: missing {k}' for c in RESCORES for k in ("date", "by", "why") if not c.get(k)]
     return bad
@@ -75,12 +78,28 @@ def extras(i):
     if "notes" in i: o.append(f'- **Working notes:** [{i["notes"]}](../../../{i["notes"]})')
     return o
 
+def scorecard():
+    """Compare the scores given before the work with what happened."""
+    done = [({**i, **({"settled": False, **i["history"][0][0]} if i["history"] else {})}, i["verdict"]) for i in IDEAS if i.get("verdict") in VERDICT]
+    done.sort(key=lambda x: order(x[0]))
+    o = [NOTE + "# How good were our guesses?\n", "We scored each idea before anyone worked on it. This compares those first scores with what happened.\n",
+         f"> [!NOTE]\n> **{len(done)} finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.\n",
+         "| What happened | Ideas | Average total | Average chance of a result | Average novelty |", "| --- | ---: | ---: | ---: | ---: |"]
+    mean = lambda f, g: f"{sum(f(i) for i in g) / len(g):.1f}"
+    for k, name in VERDICT.items():
+        g = [i for i, v in done if v == k]
+        if g: o.append(f'| {name} | {len(g)} | {mean(total, g)} | {mean(lambda i: s(i, "ai_result_chance"), g)} | {mean(lambda i: s(i, "novelty"), g)} |')
+    o += ["\n## What to look for\n", "- **Novelty:** ideas that turned out to be published should have scored lower for novelty than the rest.", "- **Chance of a result:** ideas with no answer should have scored lower for chance.",
+          "- **Total:** a high total should mean a result that was worth having. We can't measure that yet.\n", "## Every finished idea\n", "| Idea | First total | Chance | Novelty | What happened |", "| --- | ---: | ---: | ---: | --- |"]
+    o += [f'| {link(i, "../../")} | {total(i)} | {s(i, "ai_result_chance")} | {s(i, "novelty")} | {VERDICT[v]} |' for i, v in done]
+    return "\n".join(o + [""])
+
 def pages():
     n = len(IDEAS)
     o = [NOTE + f"# {n:,} directions, ranked\n",
          "What should we try next if the goal is to help unify physics? A panel of AI agents, one for each field, debated how to score ideas, proposed 1,100, argued over which to cut and scored the rest.\n",
          f"> [!NOTE]\n> **The scores are AI judgement calls, not measurements.** When three agents scored the same idea, their totals typically differed by 8 points, so small gaps mean nothing. Only 120 ideas had a proper literature search, and no physicist has reviewed the list.\n",
-         f"[How the debate went]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Anomalies](ANOMALIES.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score]({HOME}/README.md#add-an-idea-or-challenge-a-score)\n"]
+         f"[How the debate went]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [How good were our guesses?]({HOME}/SCORECARD.md) · [Anomalies](ANOMALIES.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score]({HOME}/README.md#add-an-idea-or-challenge-a-score)\n"]
     late = [i for i in RANK if "spotted_in" in i]
     if late or INBOX:
         o += ["## Spotted along the way\n", "Agents noticed these while working on something else, so they come with context the first list didn't have.\n", "| Score | Direction | Spotted in | Status |", "| ---: | --- | --- | --- |"]
@@ -105,6 +124,7 @@ def pages():
     o += [f"\n## All {n:,}\n", "| Rank | Score | Direction | Kind | Status |", "| ---: | ---: | --- | --- | --- |"]
     o += [f'| {k} | {total(i)} | {link(i)} | {TIER[tier(i)]} | {STATUS[i.get("status", "unexplored")]} |' for k, i in enumerate(RANK, 1)]
     out = {"IDEAS.md": "\n".join(o), "ANOMALIES.md": anomalies.page({i["id"]: i for i in EVERY}, link), "PREDICTIONS.md": predictions.page({i["id"]: i for i in EVERY}, link)}
+    out[f"{HOME}/SCORECARD.md"] = scorecard()
     place = {i["id"]: k for k, i in enumerate(RANK, 1)}
     for t, name in TERR.items():
         g = [i for i in RANK if i["id"][:3] == t]

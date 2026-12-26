@@ -14,6 +14,12 @@ C = {c["id"]: c for c in claims}; D = {d["id"]: d for d in dirs}
 
 STATUS = {"current": "🟢 Current", "superseded": "🟡 Superseded", "failed": "🔴 Failed"}
 RES = {"proved": "✅ Proved", "numerical": "🔢 Numerical", "conditional": "🔗 Conditional", "conjecture": "❓ Conjecture", "false": "❌ False"}
+CHK = {"software": ("🤖 Software-checked", "a proof checker confirmed every step"),
+       "rerun": ("♻️ Rerunnable", "an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it"),
+       "blind": ("👥 Found twice", "a second agent got there without being told our answer"),
+       "again": ("✍️ Worked out again", "a second agent got the same answer with its own argument or code, but knew what we'd claimed"),
+       "read": ("👀 Read only", "other agents read the argument and couldn't break it"),
+       "author": ("⚪ No separate check", "we have no record of anyone but the author checking it")}
 VER = {"supported": "👍 Supported", "proved-in-a-class": "✅ Proved for some models", "reproduced": "🔁 Reproduced", "partly-answered": "🧩 Partly answered",
        "disputed": "⚠️ Disputed", "counterexample": "❌ Counterexample found", "reinterpreted": "🔍 Explained differently"}
 STR = {"algebra": "algebra you can check by hand", "proof": "a written proof", "numerical": "computer calculations", "reading": "our reading of the argument"}
@@ -48,13 +54,16 @@ def page_papers():
 
 def page_results():
     o = [NOTE.format("results") + "# Our results\n", "Every main claim we've made, including the ones that turned out to be wrong.\n",
+         "**Don't go by who approved a result. Ask what would have caught it if it were wrong.** So every proof also says how it was checked, strongest first:\n",
+         "\n".join(f"- {n}: {d}." for n, d in CHK.values()) + "\n", "None of this says whether a result matters, or whether specialists already know it.\n\n## What the statuses mean\n",
          "- ✅ **Proved:** there's a written proof. Only AI has checked it so far.\n- 🔢 **Numerical:** calculations show it, but there's no proof.\n- 🔗 **Conditional:** it follows if a stated assumption holds.\n- ❌ **False:** we claimed it or tested it, and it failed.\n",
-         "| ID | Claim | Status | From |", "| --- | --- | --- | --- |"]
+         "| ID | Claim | Status | How it was checked | From |", "| --- | --- | --- | --- | --- |"]
     src = lambda r: ref(r["paper"]) if "paper" in r else f'[notes]({r["exploration"]})'
-    o += [f'| [{r["id"]}](#{r["id"].lower()}) | {r["claim"]} | {RES[r["status"]]} | {src(r)} |' for r in results]
+    o += [f'| [{r["id"]}](#{r["id"].lower()}) | {r["claim"]} | {RES[r["status"]]} | {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0] if "checked" in r else ""} | {src(r)} |' for r in results]
     o.append("\n## Details\n")
     for r in results:
         o += [anchor(r["id"]), f'### {r["id"]} · {RES[r["status"]]}\n', f'**{r["claim"]}**\n', f'- **Why:** {r["why"]}']
+        if "checked" in r: o.append(f'- **How it was checked:** {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0]}, meaning {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[1]}')
         if "weak" in r: o.append(f'- **Weak point:** {r["weak"]}')
         used = [c["id"] for c in claims if r["id"] in c.get("evidence", [])] + [d["id"] for d in dirs if r["id"] in d.get("from", [])]
         if used: o.append(f"- **Used in:** {refs(used)}")
