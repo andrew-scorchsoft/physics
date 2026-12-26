@@ -784,3 +784,18 @@ outcome = "G09 gives a pair for any preassigned finite list, even with derivativ
 prior_check = "26 December 2026. Searched arXiv, web and indexed GitHub pages for charged scalar branes, finite shear observations, analytic laws, reconstruction and exact identification. Read Mohsenvand 2612.01537v2, Fan and Lü, Trefethen and Sontag math/0111135v2. The fixed-law count applies Sontag. We found no earlier construction with the full combination in R62."
 no_prediction = "This is an existence theorem for constructed classical models, with no identified experimental dual or noise floor."
 notes = "papers/gravity/gravity-09"
+
+[[idea]]
+id = "T19-106"
+title = "Do stable charged horizons still hide entropy from finite shear observations?"
+claim = "For each preassigned finite shear experiment one analytic two-scalar law admits two charged branches with unequal areas and equal chemical potential that pass the G04 tests at all real momenta, conditional on the stated master problem."
+why = "G09 tests homogeneous scalar modes only. A growing mode with spatial structure could remove the examples."
+first = "Change the horizon pole of the optical weight and restore two moments per sample. Test the compactified momentum endpoints and try to increase the gap to one per cent."
+kill = "Loss of positivity near zero momentum and the AdS boundary, an incompatible boundary condition, or a static identity fixing the pole from the moments would break this route."
+closest = "G04, G09, Jansen et al. 1909.04049 and Mohsenvand 2612.01537v2, section XXV."
+descendant = true
+helps = ["T06", "T19"]
+spotted_in = "T19-105"
+spotted_by = "G09 follow-up"
+spark = "G04 keeps the entire shear response and area fixed. G09 needs only finitely many integrals of its radial weight."
+status = "active"
