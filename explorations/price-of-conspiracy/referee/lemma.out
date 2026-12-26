@@ -1,0 +1,10 @@
+MC check l=4 -0.079683 +-0.0005  recursion -0.07960176226952477 -0.07960176226952476
+l=2: worst |E|/bound = 0.00637; bound at the edge of the hypothesis = 2.3
+l=4: worst |E|/bound = 3.09e-05; bound at the edge of the hypothesis = 5.29
+l=6: worst |E|/bound = 1.43e-07; bound at the edge of the hypothesis = 12.2
+l=8: worst |E|/bound = 6.74e-10; bound at the edge of the hypothesis = 27.9
+(16/7)*8e = 49.705724863251106  max exponent 0.09196986029286058
+
+real	0m8.426s
+user	0m8.785s
+sys	0m0.056s

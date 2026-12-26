@@ -165,3 +165,16 @@ rivals = "Anyone who uses general relativity and trusts the 2018 conjecture expe
 status = "waiting"
 date = "2026-12-26"
 by = "all-caps agent"
+
+[[prediction]]
+id = "P12"
+title = "A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150"
+expect = "Setup: 40 qubits as 20 entangled pairs, one half of each pair per player. A referee picks 10 independent commuting Pauli products at random, hides them in a random full set of 20 for each player, and both players measure their set. They win if they agree on the 10 hidden ones and all their products. If quantum mechanics and the machine's published error rates are right, they win 45% to 65% of runs on Quantinuum Helios. If the outcomes are local and the hidden variables hold no information about the settings, they win at most 0.66%. If hidden variables hold at most 1 bit per run about the settings, at most 25%, and at 2 bits at most 41%."
+because = "Theorem H in explorations/price-of-conspiracy/PROOF.md gives the local limit, and Theorem A turns a win rate into bits. The win rate is NUMERICAL: a gate-by-gate noise simulation (scripts/hardware.py) with two readings of the error rates in 2511.05465 gives 52% and 59%. The same two noise models put GHZ-state fidelities on that machine at 0.75 and 0.86 for 48 qubits and 0.55 and 0.73 for 94, either side of the measured 0.79 and 0.64 (2602.22211). We widened the range for what the models leave out. Note added later on 26 December 2026, with no run seen and no numbers changed: a reviewer pointed out that waiting errors can grow with the square of the time, which moves the simulated win rate to anywhere from 26% to 70%. So the range is a judgement, not an error bar."
+from = ["R69", "T11-106"]
+where = "Any machine with 40 or more qubits, links between any two of them and two-qubit errors near 1 in 1,000. It needs about 210 two-qubit gates a run. Use at least 100 runs, each with a fresh random choice. No bigger is better: in the simulation the evidence per run peaks at 20 to 24 pairs."
+fails_if = "For our simulation: a win rate outside 45% to 65% on Helios with circuits of this size. For our proof: any program that keeps the two halves separate and wins more than 0.66% on average. For a limited conspiracy: a win rate above the cap for its budget rules that budget out. A win rate stuck below 25% on a machine whose other tests say 50% would be worth a close look for hidden faults."
+rivals = "The two halves sit on one chip, so nothing stops them influencing each other. A pass rules out local models only if you trust that they don't. Closing that gap needs two separate linked machines. The settings of the two players must also be correlated, so the choice can't come from two independent sources. Ordinary quantum mechanics expects a pass."
+status = "waiting"
+date = "2026-12-26"
+by = "price-of-conspiracy agent"

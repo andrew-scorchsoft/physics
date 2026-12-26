@@ -1,0 +1,231 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Independent settings cost at least half},pdfauthor={Andrew Ward},pdfsubject={Bell tests with independent settings, and a test for today's quantum computers}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Quantum foundations}
+\fancyhead[R]{\small\sffamily\color{teal}FOUNDATIONS\enspace / \enspace 02}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\E}{\operatorname*{\mathbb E}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\LOC}{\mathrm{LOC}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\thm}[1]{\textbf{\color{ink}#1}}
+\newcommand{\qed}{\hfill$\blacksquare$}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\DM}{D_{\mathbb M}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill FOUNDATIONS 02\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{28}{33}\selectfont\color{ink}Independent settings\\cost at least half\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A limit on Bell tests,\\and a test for today's quantum computers\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+\vspace{6mm}
+Local hidden variables can fake quantum entanglement if they know enough about the measurement settings. Foundations 01 showed that for many copies of a pure state, the information they need per copy can be as large as the entanglement entropy $S$. That proof needed the two sides' settings to be correlated with each other. Careful Bell tests choose them independently. Here is what changes.
+
+\textbf{1. Independent settings can force at most half.} If the two settings are chosen independently, no Bell test on any state gives more than half of $\min\{S(A),S(B)\}$ bits of evidence per run, on average, against local models. For a pure state that is $S/2$. The same number of bits per run is enough for a conspiracy.
+
+\textbf{2. They can force at least a sixth.} We give a family of games with independent settings, built like the magic square but over the finite fields with $2^k$ elements. Quantum players with $n=2k$ entangled pairs always win. Classical players win with chance about $1.26\cdot2^{-n/6}$ at most. So for many copies of a pure state, the limit lies between $S/6$ and $S/2$. When $k$ is even, this game can't give more than $n/4$ bits. We don't know whether that holds for odd $k$.
+
+\textbf{3. The correlated version can be played now.} We simulate the Clifford game from Foundations 01 with the published error rates of a 98-qubit computer. At 20 pairs we predict wins in 45\% to 65\% of runs. Separate classical players win at most 0.66\%. Each run would be worth about twice as much evidence as ten magic squares on the same pairs.
+
+\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. No specialist has reviewed them. Perfect games with independent settings, and games of that kind with exponentially small classical value, were already known~\cite{brsw,hgm}. We found no earlier example of the bound in result~1, or of the game and rate in result~2, after searching arXiv and the web on 26 December 2026. The prediction in result~3 was made public before any run that we know of.}
+
+\newpage
+\section{The question}
+Two parties receive settings $x,y$ from a distribution $\mu$ and return outcomes $a,b$ with probabilities $p(ab|xy)$. All sets are finite and logarithms are base 2. A local model has $p_L(ab|xy)=\sum_\lambda r(\lambda)P(a|x,\lambda)Q(b|y,\lambda)$. The evidence per run against all local models is
+\[
+ E_\mu(p)=\min_{p_L}\sum_{xy}\mu(xy)\,D\big(p(\cdot|xy)\,\|\,p_L(\cdot|xy)\big).
+\]
+Van Dam, Gill and Gr\"unwald~\cite{vdgg} call this the statistical strength of the test. One bit means that, on average, each run doubles the odds against the best local model. By a theorem of Grudka and co-authors~\cite{grudka}, it is also the least mutual information $I(\lambda;XY)$ that lets a local model with setting-dependent $\lambda$ reproduce $p$. So we call it the \emph{price} of a conspiracy.
+
+For a pure state with entanglement entropy $S$, the price is never more than $S$~\cite{hm}. With many copies and correlated settings it approaches $S$ per copy~\cite{f01}. Van Dam and co-authors regarded independent settings, $\mu(xy)=\mu_A(x)\mu_B(y)$, as the right choice, and asked what joint measurements on many copies could do. We take up that case.
+
+\section{At most half}
+\thm{Theorem 1.} \emph{Let $\rho$ be a state of two parties, with finitely many local measurements and independent settings. Let $\chi_x$ be the Holevo quantity of the states that Alice's measurement $x$ prepares for Bob (how much Bob's half can say about her outcome). Then}
+\[
+ \boxed{\;E_\mu(p)\le\tfrac12\E_x\chi_x\;}\qquad\text{and so}\qquad E_\mu(p)\le\tfrac12\min\{S(A),S(B)\}.
+\]
+\emph{Proof.} We build two local models. Let $I_{xy}$ be the mutual information between $a$ and $b$ at settings $x,y$, and let $\bar I$ and $\bar\chi$ be the averages of $I_{xy}$ and $\chi_x$.
+
+\emph{Guess separately.} Alice and Bob draw outcomes independently from the right marginals. This costs $I_{xy}$ at each pair of settings, and $\bar I$ on average.
+
+\emph{Measure in advance.} Fix one of Bob's settings, $y_0$. The hidden variable is its outcome $c$, drawn with the quantum probability. Alice answers with $p(a|x,c)$. Bob is handed a state $\tau_c$ and measures the real setting $y$ on it. This is local, because $y_0$ depends on neither $x$ nor $y$.
+
+Let $\beta_a$ be Bob's true state when Alice gets $a$, with average $\rho_B$, and let $\mathcal N$ be the channel that measures $y_0$. Sutter, Berta and Tomamichel~\cite[Cor.~4.2]{sbt} give a recovery map $\mathcal R$, which depends only on $\rho_B$ and $\mathcal N$, with
+\begin{equation}\label{rec}
+ \DM\big(\beta\,\|\,\mathcal R\mathcal N(\beta)\big)\le D(\beta\|\rho_B)-D\big(\mathcal N(\beta)\|\mathcal N(\rho_B)\big).
+\end{equation}
+$\DM$ is the largest relative entropy that a measurement can reveal. Take $\tau_c=\mathcal R(|c\rangle\langle c|)$. Outcomes $c$ of zero probability never occur, so they can be ignored. In the model, Bob's state given $a$ is $\sum_cp(c|a)\tau_c=\mathcal R\mathcal N(\beta_a)$, and Alice's marginal is exact. So the cost at $(x,y)$ is at most the average of (\ref{rec}) over $a$, which is $\chi_x-I_{xy_0}$, \emph{whatever $y$ is}.
+
+Average over $x$, and over $y_0$ drawn from $\mu_B$. Because the settings are independent, the average of $I_{xy_0}$ is $\bar I$ again. So some $y_0$ gives a model that costs at most $\bar\chi-\bar I$. The cheaper of the two models costs at most $\min\{\bar I,\bar\chi-\bar I\}\le\frac12\bar\chi$. Finally $\chi_x\le S(B)$, and swapping the parties gives the bound with $S(A)$. \qed
+
+The \emph{measure in advance} model has relatives. Terhal, Doherty and Schwab~\cite{tds} and Kaur, Wilde and Winter~\cite{kww} build local models from settings measured beforehand, the second pair of these using recovery maps too. We found no version that gives a bound in bits.
+
+\sub{Why there's a loss}
+A test with independent settings has to steer between two failures. If the outcomes are only weakly correlated on average, separate guesses do well. If they are strongly correlated on average, then most of Bob's settings must measure nearly the same thing, so one measurement made in advance nearly answers all of them. Correlated settings escape because the referee can match each $x$ with its own $y$.
+
+So independence has a price. Bell's theorem already assumes that the settings are independent of the hidden variables. If they must also be independent of \emph{each other}, then for many copies of a pure state that costs at least half of the evidence that correlated settings could give.
+
+\section{At least a sixth}
+Let $K$ be the field with $q=2^k$ elements and $\Tr$ its trace to $\{0,1\}$. Every element of $K$ has one square root.
+
+\sub{The game}
+Alice gets $u$ and Bob gets $w$, independent and uniform among the $N=q+1$ points of the projective line over $K$, each written as a fixed vector in $K^2$. Alice answers $\alpha\in K^2$ and Bob $\beta\in K^2$. \textbf{They win if}
+\begin{equation}\label{win}
+ \alpha\cdot w+\beta\cdot u=\sqrt{u_1u_2w_1w_2}.
+\end{equation}
+For $q=2$ this is the magic square of Mermin and Peres.
+
+\thm{Theorem 2.} \emph{Players who share $n=2k$ Bell pairs always win. Classical players, with any shared randomness, win with probability at most}
+\[
+ \boxed{\;2^{1/3}N^{-1/3}+\frac2N,\quad N=2^{n/2}+1\;}
+\]
+\emph{Proof, quantum part.} Label a basis of $n$ qubits by $t\in K^2$, and let $X^a|t\rangle=|t+a\rangle$ and $Z^b|t\rangle=(-1)^{\Tr(b\cdot t)}|t\rangle$. For $u,w\in K^2$ let
+\[
+ T(u,w)=X^aZ^b,\qquad a=(u_1w_1,u_1w_2),\quad b=(u_2w_2,u_2w_1).
+\]
+Since $a\cdot b=0$, $T$ is real, symmetric and squares to 1. Two such operators multiply to $(-1)^{\Tr(b\cdot a')}$ times the operator of the sum.
+
+For fixed $u$, $b\cdot a'=u_1u_2(w_1w_2'+w_2w_1')$, so $A_u(w)=(-1)^{\Tr(u_1u_2w_1w_2)}T(u,w)$ satisfies $A_u(w)A_u(w')=A_u(w+w')$. Alice measures these together and gets $\alpha$ with $A_u(w)=(-1)^{\Tr(\alpha\cdot w)}$ for all $w$. For fixed $w$, $b\cdot a'=2u_2u_1'w_1w_2=0$, so $T(u,w)T(u',w)=T(u+u',w)$. Bob gets $\beta$ with $T(u,w)=(-1)^{\Tr(\beta\cdot u)}$ for all $u$.
+
+As $T$ is real and symmetric, $T\otimes T=+1$ on Bell pairs. For the questions $u,w$ both players measure $T(u,cw)=T(cu,w)$ for every $c\in K$. Equal values mean $\Tr(u_1u_2w_1w_2c^2)+\Tr(c\,\alpha\cdot w)=\Tr(c\,\beta\cdot u)$ for all $c$. Since $\Tr(z^2)=\Tr(z)$, the first term is $\Tr(c\sqrt{u_1u_2w_1w_2})$, which gives (\ref{win}). \qed
+
+\emph{Proof, classical part.} Take deterministic players and call $(u,w)$ \emph{good} if they win there.
+
+\emph{No $3\times3$ block is all good.} Take distinct points $u_1,u_2,u_3$ and $w_1,w_2,w_3$. There are nonzero $\lambda_i,\mu_j\in K$ with $\sum\lambda_iu_i=0$ and $\sum\mu_jw_j=0$. If all nine pairs were good, adding up $\lambda_i\mu_j$ times (\ref{win}) would give 0 on the left. On the right it gives $\big(\sum_i\lambda_i\sqrt{u_{i1}u_{i2}}\big)$ times the same thing for $w$. With $v_i=\lambda_iu_i$ and $v_3=v_1+v_2$, the square of the first factor is
+\[
+ v_{11}v_{12}+v_{21}v_{22}+(v_{11}+v_{21})(v_{12}+v_{22})=v_{11}v_{22}+v_{12}v_{21}=\det(v_1,v_2)\ne0,
+\]
+and likewise for $w$. That's a contradiction.
+
+\emph{Counting}, as in K\H{o}v\'ari, S\'os and Tur\'an~\cite{kst}. Let $d_w$ be the number of $u$ that are good with $w$. Each set of three $u$'s is good with at most two $w$'s, so $\sum_w\binom{d_w}3\le2\binom N3$. If the average $d$ is above 2, convexity gives $(d-2)^3\le d(d-1)(d-2)\le2(N-1)(N-2)<2N^2$. So $d\le2+(2N^2)^{1/3}$, and the winning chance is $d/N$. \qed
+
+Rosicka and co-authors~\cite{ros} also bound classical values by counting edges in graphs with forbidden cycles. They don't have a perfect quantum strategy for their games.
+
+\sub{Small sizes}
+In whole numbers, $\sum\binom{d_w}3\le2\binom N3$ gives a classical value of exactly $8/9$ for two pairs and exactly $4/5$ for four, since searches reach both. For six pairs the value is exactly $46/81$, by two separate exhaustive computer searches. That is worth 0.136 bits of evidence per pair, against 0.085 for the magic square. (The next part explains the step to bits.) For eight pairs the value lies between $136/289$ and $138/289$. The upper figure is the largest number of entries in a $17\times17$ table with no full $3\times3$ block. We took it from the OEIS~\cite{oeis} and didn't recompute it.
+
+\sub{From chances to bits}
+For this game the evidence is exactly $\log\frac1\omega$, where $\omega$ is the classical value. It is at least that, because quantum players always win. It is no more, because of two symmetries. Shared random shifts $\alpha\to\alpha+Mu$, $\beta\to\beta+M^{T}w$, with $M$ a $2\times2$ matrix over $K$, keep the rule and spread the answers evenly over all the winning ones, as the quantum answers are. Shared random changes of basis for $u$ and for $w$ keep the rule, up to a common factor and terms that the players can absorb, and make every pair of questions equally hard. So a best classical strategy can be mixed to give every quantum outcome at least $\omega$ times its quantum probability.
+
+\sub{This game has a ceiling of its own}
+\thm{Theorem 3.} \emph{If $q=r^2$, so that $n$ is a multiple of 4, classical players win with probability at least $\frac{r+1}{q+1}>2^{-n/4}$.}
+
+\emph{Proof.} Let $L\supset K$ have $q^2$ elements, and identify $L$ with $K^2$. Its norm is a quadratic form $eu_1^2+bu_1u_2+du_2^2$ with $b\ne0$. Each projective point has exactly one vector of norm 1, so take $u,w$ in the group $U$ of the $q+1$ elements of norm 1. (Rescaling $u$ or $w$ only rescales the answers.) Then $\sqrt{b\,u_1u_2}=1+\ell(u)$ with $\ell$ linear over $K$, and $b\sqrt{u_1u_2w_1w_2}=1+\ell(u)+\ell(w)+\ell(u)\ell(w)$. Multiply (\ref{win}) by $b$. The players can absorb the last three terms, so they win when $A_u(w)+B_w(u)=1$, where $A_u$ and $B_w$ are any $K$-linear maps from $L$ to $K$ that they choose.
+
+For $c\in L$, let $A_u(w)=\Tr_{L/K}(cu^{-r}w)$ and $B_w(u)=\Tr_{L/K}(c^rw^ru)$. Put $y=u^{-r}w\in U$. Since $u^{q+1}=1$, $y^r=u^{-q}w^r=uw^r$. So the sum is $\Tr_{L/K}(cy+(cy)^r)$, the trace of $cy$ down to the field with $r$ elements. For random $c$ it equals 1 with probability $1/r$. For fixed $u$, $y$ runs once over $U$ as $w$ does, so on average $(q+1)/r>r$ of the $w$ are good, and some $c$ makes at least $r+1$ good for every $u$. \qed
+
+So for even $k$ this game can't give more than $n/4$ bits, however well its classical value is bounded. For odd $k$ we don't know.
+
+\sub{Many copies}
+\thm{Corollary 4.} \emph{Let $P_{\mathrm{ind}}(\rho)$ be the supremum of $E_\mu(p)$ over independent settings and local measurements on $\rho$. For a pure state with entanglement entropy $S$,}
+\[
+ \frac S6\le\liminf_{c\to\infty}\frac{P_{\mathrm{ind}}(\psi^{\otimes c})}c\le\limsup_{c\to\infty}\frac{P_{\mathrm{ind}}(\psi^{\otimes c})}c\le\frac S2 .
+\]
+\emph{Proof.} The upper bound is Theorem~1. For the lower one, each party concentrates the entanglement as in~\cite{f01}, by measurements that don't depend on the settings and need no message, and then plays the game with $k=\lfloor D/2\rfloor$, where $D=c(S-o(1))$ is the number of Bell pairs they aim for. $D$ is fixed in advance, and the chance of failing to get them tends to 0. Winning with chance $W$ against a classical value $\omega$ gives at least $W\log\frac1\omega-1$ bits, and by Theorem~2 $\log\frac1\omega=D/6-O(1)$. \qed
+
+In our game, the outcomes share exactly $n/2$ bits for every pair of questions, as a test at the ceiling of Theorem~1 would need. Theorem~3 shows that this isn't enough. For even $k$, getting past $S/4$ needs a different game. For odd $k$ it's open. The ceiling of $S/2$ might also be too high.
+
+\section{A run on today's hardware}
+The Clifford game of Foundations 01, a variant of two games of Bankston~\cite{bankston}, has correlated settings and larger evidence at small sizes. A Pauli product is a joint yes-or-no measurement on several qubits. A referee hides $m$ random compatible ones in a random maximal compatible set for each player. The players must agree on the hidden ones. Classical players win with chance at most $\omega(n,m)$~\cite[Thm~3]{f01}.
+
+We simulated it gate by gate, with error rates published for Quantinuum's 98-qubit Helios~\cite{helios}. Any two of its qubits can interact. Model A takes the component errors: average infidelity $7.9\times10^{-4}$ per two-qubit gate, $2.5\times10^{-5}$ per one-qubit gate, $4.8\times10^{-4}$ for preparation and readout, and $5.7\times10^{-4}$ per qubit per layer of gates for waiting. Model B uses the machine's whole-device figure, $2.0\times10^{-3}$ per two-qubit gate, which includes one-qubit and waiting errors. We add the same readout error as in model A. That figure comes from circuits in which no qubit sits out a layer, so model B may be too kind here.
+
+\noindent\begin{minipage}{\linewidth}
+{\small\color{ink}\textbf{\sffamily Table 1.} Simulated runs with $m=n/2$. The bits compare the simulated win rate with the classical limit. The last two columns give $n/2$ magic squares and $n$ CHSH tests on the same pairs, under the same two models.\par}
+\begin{center}\small
+\begin{tabular}{@{}rrccccc@{}}\toprule
+Pairs & Gates & Win rate, A and B & Classical limit & Bits per run & Magic squares & CHSH\\\midrule
+16 & 134 & 66\%, 71\% & 2.6\% & 2.5, 2.9 & 1.2, 1.2 & 0.7\\
+20 & 210 & 52\%, 59\% & 0.66\% & 2.7, 3.3 & 1.5, 1.5 & 0.9\\
+24 & 298 & 39\%, 47\% & 0.16\% & 2.6, 3.4 & 1.8, 1.7 & 1.1\\
+30 & 463 & 23\%, 31\% & 0.021\% & 2.1, 2.9 & 2.3, 2.2 & 1.4\\
+40 & 819 & 7\%, 13\% & 0.0006\% & 0.9, 1.7 & 3.0, 2.9 & 1.8\\\bottomrule
+\end{tabular}\end{center}
+\end{minipage}
+
+
+The Clifford game is at its best at 20 to 24 pairs, where it gives about twice as much per run as magic squares. At 40 pairs magic squares win, and they allow independent settings. They can also be repeated faster, so bits per run isn't bits per hour.
+
+As a rough check, the same models give fidelities of 0.75 and 0.86 for an entangled state of 48 qubits, 0.71 and 0.83 for 60, and 0.55 and 0.73 for 94. The measured values are 0.79, 0.78 and 0.64~\cite{ghz}. This assumes that waiting qubits pick up errors before they're entangled. If they don't, the reviewer's figures for model A rise to 0.83, 0.80 and 0.69, and the machine did slightly worse than both models. That circuit is also much shallower than ours, so it doesn't test long waits.
+
+\textbf{Prediction, registered on 26 December 2026.} \emph{With 20 pairs, $m=10$ and a fresh random choice each run, Helios wins between 45\% and 65\% of runs.} The simulation gives 52\% and 59\%. We widened that by hand for what the models leave out, so it isn't an error bar. The models ignore leakage, and the part of the waiting error that grows with the square of the time. In the reviewer's estimates that part moves model A's win rate to anywhere from 26\% to 70\%, depending on how long each layer takes and with nothing done to cancel it. So a result outside our range is quite possible.
+
+Bell-type games have been played on trapped-ion computers before, such as the graph-colouring game of Than and co-authors~\cite{gc}. We found no run of this one.
+
+\sub{Putting a limit on nature's budget}
+Suppose nature is a conspiracy, with outcomes that are local but hidden variables that hold at most $B$ bits per run about the settings. By the theorem of Grudka and co-authors, a win rate $w$ then needs $w\log\frac w\omega+(1-w)\log\frac{1-w}{1-\omega}\le B$. Here $w$ is the true win rate, and we still assume that the two halves don't influence each other. At 20 pairs:
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+Budget per run, bits & 0 & 0.5 & 1 & 2 & 5\\
+Largest win rate & 0.66\% & 15\% & 25\% & 41\% & 79\%\\\bottomrule
+\end{tabular}\end{center}
+A true win rate of 55\% would rule out every budget below about 3 bits per run. After 1,000 runs, allowing for chance brings that to about 2.8. Any fixed budget fails at some size if quantum mechanics is right, so larger and cleaner machines keep raising the floor.
+
+\sub{What a run wouldn't show}
+Both halves sit on one machine, so nothing stops them influencing each other. A win rules out local models only if you trust that they don't. Closing that gap needs two linked machines far enough apart. The players' settings are also correlated, so two independent random sources can't choose them. The game of Section~3 allows independent sources, but at 14 pairs its proved evidence on this hardware is only 1.1 bits per run. Seven magic squares give about the same, and 14 CHSH tests give 0.6.
+
+\section{What was checked, and what is open}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item A fresh AI referee rederived Theorems 1 and 2 and Corollary~4 with its own code, and found no fatal error. It removed a needless step from the proof of Theorem~1. In 500 random cases the \emph{measure in advance} model never cost more than the proof allows, and in a small search for a violation of Theorem~1, the most evidence found was 17\% of the limit.
+\item The referee found Theorem~3. The main AI agent then checked its proof line by line, and a second program for the strategy gives the same scores: 20 of 25, 136 of 289 and 910 of 4225.
+\item A second fresh AI read this paper cold and found no error in the proofs. Its own simulation gave win rates of 52\% and 60\% at 20 pairs. It found that we had left out the magic squares, claimed too much for Theorem~3, and overstated the noise check. We changed the title, those passages and the step from chances to bits on its advice. Nobody has checked the rewording.
+\item We checked both local models behind Theorem~1 on random bases, and the sign rules and the $3\times3$ claim of Theorem~2 for every question up to $q=16$ or below.
+\item A noiseless gate-by-gate simulation wins every run of both games, for $q$ up to 128 and for up to 60 pairs in the Clifford game.
+\end{itemize}
+
+\sub{Open questions}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item Where between $S/6$ and $S/2$ is the limit for independent settings?
+\item What is the true classical value of the game over $K$? The few sizes we can compute hint at an exponent nearer $\frac14$ than $\frac16$. We have no strategy like Theorem~3's for odd $k$.
+\item Is there a game with independent settings that clearly beats separate magic squares at 20 pairs on real hardware?
+\end{enumerate}
+
+\sub{What would change our mind}
+A Bell test with independent settings whose evidence is more than half of $\min\{S(A),S(B)\}$ would refute Theorem~1. A classical strategy that beats the box in Theorem~2 would refute that, and it can be looked for by computer at $q=16$ and 32. A Helios win rate outside 45\% to 65\% would mean that our noise model leaves out something that matters.
+
+\sub{Code and records}
+The code, results, referee reports and failed attempts are in the public repository, in \texttt{explorations/price-of-conspiracy/}. The prediction is P12 in \texttt{PREDICTIONS.md}.
+
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
+\bibitem{f01} A. Ward, \emph{The price of a conspiracy}, Foundations 01 (2026). AI-assisted draft, in the same repository.
+\bibitem{vdgg} W. van Dam, R. D. Gill and P. D. Gr\"unwald, \emph{The statistical strength of nonlocality proofs}. \arx{quant-ph/0307125}.
+\bibitem{grudka} A. Grudka et al., \emph{Quantifying contextuality}. \arx{1209.3745}.
+\bibitem{hm} K. Horodecki and G. Murta, \emph{Bounds on quantum nonlocality via partial transposition}. \arx{1407.6999}.
+\bibitem{brsw} H. Buhrman, O. Regev, G. Scarpa and R. de Wolf, \emph{Near-optimal and explicit Bell inequality violations}. \arx{1012.5043}.
+\bibitem{hgm} A. Hasegawa, F. Le Gall and A. Modanese, \emph{Maximum separation of quantum communication complexity with and without shared entanglement}. \arx{2505.16457}.
+\bibitem{sbt} D. Sutter, M. Berta and M. Tomamichel, \emph{Multivariate trace inequalities}. \arx{1604.03023}.
+\bibitem{tds} B. M. Terhal, A. C. Doherty and D. Schwab, \emph{Local hidden variable theories for quantum states}. \arx{quant-ph/0210053}.
+\bibitem{kww} E. Kaur, M. M. Wilde and A. Winter, \emph{Fundamental limits on key rates in device-independent quantum key distribution}. \arx{1810.05627}.
+\bibitem{kst} T. K\H{o}v\'ari, V. T. S\'os and P. Tur\'an, \emph{On a problem of K. Zarankiewicz}, Colloq. Math. \textbf{3}, 50 (1954).
+\bibitem{ros} M. Rosicka et al., \emph{Constructive nonlocal games with very small classical values}. \arx{2112.07741}.
+\bibitem{oeis} \emph{The On-Line Encyclopedia of Integer Sequences}, \href{https://oeis.org/A001198}{A001198}. The entry for 17 rests on a computer proof from 2026.
+\bibitem{bankston} L. Bankston, \emph{Hidden variables for Pauli measurements}. \arx{2212.09933}.
+\bibitem{helios} A. Ransford et al., \emph{Helios: a 98-qubit trapped-ion quantum computer}. \arx{2511.05465}.
+\bibitem{gc} A. T. Than et al., \emph{Nonlocal games as cross-platform quantum benchmarks: exceeding unconditional classical bounds on trapped-ion processors}. \arx{2603.18323}.
+\bibitem{ghz} S. Dasu et al., \emph{Computing with many encoded logical qubits beyond break-even}. \arx{2602.22211}, Table~VI.
+\end{thebibliography}
+\end{document}

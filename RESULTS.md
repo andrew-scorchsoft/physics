@@ -82,6 +82,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R56](#r56) | For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
 | [R57](#r57) | Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
 | [R58](#r58) | For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R59](#r59) | For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | ✅ Proved | ✍️ Worked out again | [notes](explorations/price-of-conspiracy) |
+| [R60](#r60) | There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1)). | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R61](#r61) | If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R62](#r62) | Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R63](#r63) | Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
@@ -89,11 +92,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [G11](PAPERS.md#g11) |
 | [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
+| [R69](#r69) | In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R70](#r70) | For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 | [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [G10](PAPERS.md#g10) |
 | [R73](#r73) | Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
 | [R74](#r74) | With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear/bounds) |
 | [R75](#r75) | In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
+| [R76](#r76) | If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R77](#r77) | A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4). | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R78](#r78) | Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R79](#r79) | The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
@@ -666,6 +673,37 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
 - **Source:** [notes](explorations/shear-gap)
 
+<a id="r59"></a>
+### R59 · ✅ Proved
+
+**For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test.**
+
+- **Why:** The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The size needed is enormous, and the two settings must be correlated with each other. For independent settings we only have the ceiling. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
+- **Used in:** [C15](CLAIMS.md#c15)
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r60"></a>
+### R60 · ✅ Proved
+
+**There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1)).**
+
+- **Why:** It changes the noise in the Khot-Vishnoi game to the sign of a random sum. A referee redid every step and looked for ways to cheat.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proved bounds only say something for d above roughly 2 to the power of hundreds, so no computer has tested them there.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r61"></a>
+### R61 · ✅ Proved
+
+**If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more.**
+
+- **Why:** A valid p-value turns into a minimum number of bits by a short change-of-measure argument. A referee corrected our first version, which gave too many.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
 <a id="r62"></a>
 ### R62 · ✅ Proved
 
@@ -736,6 +774,27 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028).
 - **Source:** [notes](explorations/ligo/blur)
 
+<a id="r69"></a>
+### R69 · ✅ Proved
+
+**In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence.**
+
+- **Why:** Leon Bankston published the game in 2022 with an exponential bound but no rate, and asked for a better one. Ours joins the exact fourth moment of stabiliser states to an exact eigenvalue of a random walk. The idea of using the eigenvalue came from the AI that read our paper cold.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The two players' settings must be correlated in advance, so independent setting generators can't run it. Real circuits on 60 qubits make errors that we haven't modelled. We can't say it's the best possible bound.
+- **Used in:** [C16](CLAIMS.md#c16)
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r70"></a>
+### R70 · ✅ Proved
+
+**For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties.**
+
+- **Why:** It follows from R60, because the extra parties can turn the state into pairs without choosing a setting.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It counts evidence against fully local models only. For single copies with ever more parties, one bit already followed from known games.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
 <a id="r71"></a>
 ### R71 · 🔢 Numerical
 
@@ -785,6 +844,26 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair.
 - **Source:** [notes](explorations/stable-shear)
+
+<a id="r76"></a>
+### R76 · ✅ Proved
+
+**If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test.**
+
+- **Why:** Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r77"></a>
+### R77 · ✅ Proved
+
+**A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4).**
+
+- **Why:** So for many copies of a pure state, tests with independent settings can demand at least a sixth of the entanglement. For six pairs the best classical score is exactly 46 of 81, by two separate computer searches.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Perfect games with independent settings, and exponentially small classical scores, were already known. We don't know the true rate, and for odd k we have no matching strategy.
+- **Source:** [notes](explorations/price-of-conspiracy)
 
 <a id="r78"></a>
 ### R78 · 🔗 Conditional

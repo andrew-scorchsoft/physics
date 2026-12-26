@@ -1105,3 +1105,18 @@ verdict = "false"
 outcome = "False. The referee of T05-106 built a causal response on the expanding half, and a fresh agent checked it. It picks out a place. For steady matter slower than light it is still absurdly weak in the one family of theories worked out, and that part has had no referee."
 prior_check = "Four web searches on 26 December 2026 found no earlier example. No papers were opened."
 no_prediction = "The surviving effect is far too small to see."
+
+[[idea]]
+id = "T05-120"
+status = "active"
+title = "Can non-quantum gravity live with quantum matter and still leave empty space quiet?"
+claim = "Take gravity as a classical field on nearly flat space, with matter an ordinary relativistic quantum field. If the joint evolution obeys relativity and causality and leaves empty space undisturbed, then gravity can't keep any record of matter, even if the noise depends on the matter and has a memory. So classical gravity must either heat empty space or give up exact relativity or causality."
+why = "Noise that appears only where there is matter is the most physical way out left by our results. If quantum matter closes it, non-quantum gravity loses its best remaining hiding place. If not, we'd have the first consistent example we know of."
+first = "Try to kill it. Take a free quantum field with a classical pointer field that records it, and look for a relativistic, causal rule whose record operators all leave the vacuum alone, first without memory and then with it."
+kill = "One explicit rule, relativistic and causal, with quantum-field matter, that leaves the vacuum exactly undisturbed and still records something about matter. Or a published theorem that already says all of this."
+closest = "Opened by the wave 2 scorer: Myrvold 1709.03219 rules out a quiet vacuum for memoryless relativistic collapse with ordinary fields. 2610.10980 and 2608.26474 discuss ways round it. We found no version for gravity or for theories with memory. A proper search comes first."
+descendant = true
+helps = ["T16", "T17", "T11"]
+spotted_in = "explorations/wave-2/t05-107"
+spotted_by = "independent scorer, wave 2"
+spark = "While scoring T05-114, the scorer saw that flashes tied to ordinary dust seem to allow frame dragging with a silent vacuum, but that a quantum field has no state where such flashes can be switched off locally."

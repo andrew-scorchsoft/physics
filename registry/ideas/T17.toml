@@ -871,6 +871,34 @@ spark = "The referee's explicit helicity-two tensor supported on parallel moment
 scored_by = "independent scorer, wave 1"
 
 [[idea]]
+id = "T17-105"
+title = "Matter on the space of metrics can't be ordinary matter unless you add a second symmetry by hand"
+claim = "Put a spinor on the 14-dimensional space made of spacetime and all its possible metrics, and look at it along the actual metric. If the ten metric directions transform as the metric really does, no spinor on that space gives a spin-1/2 field of Lorentz type (2,1) or (1,2), for flat spacetime. Getting one needs an extra gauge symmetry that the metric doesn't supply, so the 14 dimensions explain nothing by themselves."
+why = "Fourteen is the one size our theorem allows for gravity plus the Standard Model, and it's the size Geometric Unity uses. This would say whether that match does any work."
+first = "Open the 2021 Geometric Unity draft and Nguyen and Polya's reply. Pin down which symmetry acts on the metric directions, then turn the character count into a proof for every natural bundle."
+kill = "A natural construction, with no added gauge field, whose spinors contain (2,1). Or the draft already states the point and answers it."
+closest = "unsearched beyond one web search. The draft and Nguyen and Polya's 2021 reply were not opened."
+descendant = true
+helps = ["T04", "T08"]
+spotted_in = "explorations/geometric-unity"
+spotted_by = "session agent, 26 December 2026"
+spark = "An exact character count gives only (5,2), (4,3), (4,1), (3,2) and mirrors. No (2,1) at all."
+
+[[idea]]
+id = "T17-106"
+title = "A disguised third family always brings a crowd that the Higgs boson would have noticed"
+claim = "If two families are 14-dimensional spinors and the third is the spin-1/2 part of a 14-dimensional vector-spinor, then unpaired particles in the 144 of SO(10) must come with it. They can only get mass by breaking the electroweak force, so measured Higgs production and decay rates rule them out."
+why = "It would turn the idea that the third family is an impostor into something the LHC has already tested."
+first = "Split the 144 minus its conjugate under the Standard Model, find the least set that stays unpaired, and compute its effect on Higgs production by gluons and decay to photons."
+kill = "The unpaired part of the 144 cancels under the Standard Model group, or can be paired using other pieces of the same multiplets."
+closest = "unsearched. R29 and explorations/wave-1/t17-01 give the counting method. The Geometric Unity draft was not opened."
+descendant = true
+helps = ["T08", "T09"]
+spotted_in = "explorations/geometric-unity"
+spotted_by = "session agent, 26 December 2026"
+spark = "The exact count for the 832 gives minus one family of 16, plus one net 144 of spin 1/2, plus a net 16 of spin 3/2."
+
+[[idea]]
 id = "T17-107"
 title = "Can SL(n,C) hold three families if every multiplet has the right kind of spin?"
 claim = "Let the vector of SL(n,C) contain only half-integer-spin pieces, so that all gauge bosons have whole-number spin. Then no anomaly-free set of fermion multiplets of rank five or less leaves exactly three standard families and nothing else unpaired."

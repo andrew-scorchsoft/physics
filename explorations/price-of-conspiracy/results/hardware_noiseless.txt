@@ -1,0 +1,20 @@
+noiseless: two-qubit error 0.0, one-qubit 0.0, readout 0.0
+Clifford game (correlated settings): n, best m, two-qubit gates, win chance, classical limit, bits per run | CHSH, magic square bits on the same pairs
+  6   3     20 1.0000 6.07e-01   0.72 | 0.28 0.51
+  8   4     35 1.0000 3.55e-01   1.49 | 0.37 0.68
+ 10   5     54 1.0000 1.93e-01   2.37 | 0.46 0.85
+ 12   6     78 1.0000 1.01e-01   3.31 | 0.56 1.02
+ 16   8    134 1.0000 2.60e-02   5.26 | 0.74 1.36
+ 20  10    210 1.0000 6.57e-03   7.25 | 0.93 1.70
+ 24  12    298 1.0000 1.64e-03   9.25 | 1.11 2.04
+ 30  15    463 1.0000 2.06e-04  12.25 | 1.39 2.55
+ 40  20    819 1.0000 6.43e-06  17.25 | 1.85 3.40
+ 60  30   1825 1.0000 6.28e-09  27.25 | 2.78 5.10
+Field square (independent settings): n, gates, win chance, classical limit, bits per run | CHSH, magic square bits on the same pairs
+  2     3 1.0000 0.8889  0.170 | 0.09 0.17
+  4     7 1.0000 0.8000  0.322 | 0.19 0.34
+  6    14 1.0000 0.6420  0.639 | 0.28 0.51
+  8    23 1.0000 0.5190  0.946 | 0.37 0.68
+ 10    35 1.0000 0.4105  1.285 | 0.46 0.85
+ 12    48 1.0000 0.3240  1.626 | 0.56 1.02
+ 14    64 1.0000 0.2552  1.970 | 0.65 1.19

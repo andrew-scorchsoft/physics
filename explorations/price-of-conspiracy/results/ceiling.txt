@@ -1,0 +1,3 @@
+4 pairs: classical strategy wins 20/25 = 0.8000; Theorem K promises 15/25; 2^(-n/4) = 0.5000
+8 pairs: classical strategy wins 136/289 = 0.4706; Theorem K promises 85/289; 2^(-n/4) = 0.2500
+12 pairs: classical strategy wins 910/4225 = 0.2154; Theorem K promises 585/4225; 2^(-n/4) = 0.1250

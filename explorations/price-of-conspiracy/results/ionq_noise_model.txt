@@ -1,0 +1,3 @@
+IonQ's free simulator with the forte-enterprise-1 noise model, 26 December 2026. 24 random circuits of 50 shots each.
+8 pairs, m=3: 24 circuits, 50 shot(s) each. Win rate 0.543 +- 0.018, local limit 0.3593. Chance of this from separate halves: below 2^-2.4
+10 pairs, m=4: 24 circuits, 50 shot(s) each. Win rate 0.404 +- 0.012, local limit 0.1943. Chance of this from separate halves: below 2^-4.0

@@ -1,0 +1,13 @@
+Pauli signs as claimed: {1: True, 2: True, 3: True}
+winnable 3x3 sets (bad, total) per side: {1: (0, 1), 2: (0, 10), 3: (0, 84), 4: (0, 680)}
+q=  2 pairs=2: best 8/9 = 0.8889, times q = 1.78. Proved limit 8/9 = 0.8889, so at least 0.170 bits, 0.0850 per pair
+q=  4 pairs=4: best 20/25 = 0.8000, times q = 3.20. Proved limit 20/25 = 0.8000, so at least 0.322 bits, 0.0805 per pair
+q=  8 pairs=6: best 46/81 = 0.5679, times q = 4.54. Proved limit 52/81 = 0.6420, so at least 0.639 bits, 0.1066 per pair
+q= 16 pairs=8: best 136/289 = 0.4706, times q = 7.53. Proved limit 150/289 = 0.5190, so at least 0.946 bits, 0.1183 per pair
+q= 32 pairs=10: best 294/1089 = 0.2700, times q = 8.64. Proved limit 447/1089 = 0.4105, so at least 1.285 bits, 0.1285 per pair
+pairs=20: classical at most 1.269e-01, 2.98 bits
+pairs=30: classical at most 3.943e-02, 4.66 bits
+pairs=40: classical at most 1.240e-02, 6.33 bits
+pairs=60: classical at most 1.230e-03, 9.67 bits
+pairs=120: classical at most 1.202e-06, 19.67 bits
+pairs for 1e-5: 102
