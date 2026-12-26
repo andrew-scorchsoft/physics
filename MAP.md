@@ -27,6 +27,8 @@ flowchart TD
     G06B["G06B<br/>Horizon area"]
     G07["G07<br/>Sound and chaos"]
     G08["G08<br/>Star limit"]
+    G10["G10<br/>Every sound limit"]
+    G11["G11<br/>Gas clouds"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -44,6 +46,9 @@ flowchart TD
   G05 --> G06B
   G05 --> G07
   G07 --> G08
+  G08 --> G10
+  G11 --> G10
+  G08 --> G11
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -68,8 +73,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R23](RESULTS.md#r23) An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed). | [C02](CLAIMS.md#c02) | [D01](DIRECTIONS.md#d01) |
 | [R24](RESULTS.md#r24) The heaviest star made from a given type of matter isn't always the most compact one. | [C01](CLAIMS.md#c01) | [D02](DIRECTIONS.md#d02) |
 | [R25](RESULTS.md#r25) If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works. | [C14](CLAIMS.md#c14) | None |
-| [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14) | None |
+| [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02) | None |
 | [R28](RESULTS.md#r28) The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | None | [D11](DIRECTIONS.md#d11) |
+| [R72](RESULTS.md#r72) Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | [C14](CLAIMS.md#c14) | None |
 
 ## The thread running through it
 

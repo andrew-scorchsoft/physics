@@ -14,6 +14,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [ligo](ligo) | What LIGO's public data say about five of our ideas | Finished and checked by AI. One draft paper |
 | [one-force](one-force) | Whether gravity depends on size or packing, or comes in two kinds | Done. One small window is still open |
 | [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
+| [critical-cloud](critical-cloud) | How tightly a gas cloud can be packed before it collapses | Done. The limit is proved, and refereed by AI. A prediction is waiting for a test |
+| [all-caps](all-caps) | The most compact stable star, for every limit on the speed of sound | Done. A computer-assisted proof of a 2018 conjecture, checked by AI |
 
 ## Start a new one
 

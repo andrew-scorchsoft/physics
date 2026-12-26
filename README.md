@@ -12,7 +12,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 ## What we've found so far
 
 - **In one family of black hole models, chaos must outrun sound.** If the black hole is stable and has no charge, there's an exact minimum speed. It's our strongest result, but it covers idealised models, not all of nature. [Read G07](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf)
-- **There's a limit to how compact a stable star can be, and slower sound lowers it.** We have a computer-assisted proof for ordinary stars and ordinary gravity. The number was already known, but we haven't found an earlier proof for slower sound. [Read G08](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf)
+- **The most compact stable star is made of the stiffest matter.** That was conjectured in 2018, and we have a computer-assisted proof for every limit on the speed of sound. Yukie Maeda proved the light-speed case first. [Read G10](papers/gravity/gravity-10/the-most-compact-stable-star.pdf)
+- **The same rule holds for gas clouds on the point of collapse.** The proof is short and mostly by hand. [Read G11](papers/gravity/gravity-11/how-tightly-can-a-gas-cloud-be-packed.pdf)
 - **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
 - **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Others [found examples first](CLAIMS.md#c01).
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
@@ -53,6 +54,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | **G06B** [Two shear readings bound horizon area and charge contribution](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf) | 🟢 Current | Two measurements limit both the size of a horizon and how much of its energy is electrical. | Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right. |
 | **G07** [Sound sets a minimum speed for chaos](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf) | 🟢 Current | In a family of black hole models, stability forces chaos to spread faster than sound. | Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature. |
 | **G08** [How compact can a star be if sound is slow?](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf) | 🟢 Current | If sound in a star never passes a set speed, the star can only be so compact before it collapses. | A computer-assisted proof of one case of a recognised conjecture, for ordinary stars in ordinary gravity. No specialist has checked it. It assumes no rotation and fast phase changes. |
+| **G10** [The most compact stable star is made of the stiffest matter](papers/gravity/gravity-10/the-most-compact-stable-star.pdf) | 🟢 Current | Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star. | A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes. |
+| **G11** [How tightly can a gas cloud be packed?](papers/gravity/gravity-11/how-tightly-can-a-gas-cloud-be-packed.pdf) | 🟢 Current | If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s. | A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it. |
 <!-- papers:end -->
 
 [More on each paper](PAPERS.md), including which AI was used and how it was checked.
@@ -75,7 +78,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | [C11](CLAIMS.md#c11) | Galaxy warps limit a dark fifth force | Desmond and Ferreira (2026) | 🔁 Reproduced |
 | [C12](CLAIMS.md#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](CLAIMS.md#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
-| [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
+| [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | ✅ Proved for some models |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
@@ -89,9 +92,9 @@ We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
+| 26 | [D12 · Prove the exact limit for every sound speed cap at once](DIRECTIONS.md#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
-| 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
-| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
+| 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](DIRECTIONS.md#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 <!-- directions:end -->
 
 [See them all, and how scoring works](DIRECTIONS.md).

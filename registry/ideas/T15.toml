@@ -786,3 +786,17 @@ helps = ["T01", "T12"]
 spotted_in = "T15-104"
 spotted_by = "checking agent, LIGO round"
 spark = "The counterexample to T15-104 works only because most of its states sit idle. In a toy with weak random links added, 0.89 of the response survived, against 0.93 with none, so the links have to be strong."
+
+[[idea]]
+id = "T15-108"
+title = "Is the compactness limit the same for slow phase changes, at every sound speed cap?"
+claim = "For every cap below the speed of light, a star that survives small squeezes is no more compact than R72 allows, even if its matter changes phase slowly or resists quick squeezing more than its static profile suggests."
+why = "Slow phase changes are the main gap in R72, and they can keep stars stable that would otherwise collapse. It holds for gas clouds (R66), and Maeda has it at the speed of light."
+first = "Try the variable in which slow changes are continuous, the pressure change divided by the displacement, with a barrier like the one in explorations/critical-cloud/STRONGER.md. Look for a counterexample first."
+kill = "One layered star with slow phase changes that is stable above C_*(s), or a new version of Maeda's record that covers general caps."
+closest = "Maeda, Zenodo 25660854 v6.0 (opened): slow conversion at cap 1, with other caps listed as a later theme"
+descendant = true
+helps = ["T18"]
+spotted_in = "D12"
+spotted_by = "all-caps agent"
+spark = "In the gas cloud case one barrier function with a fitted quartic was enough. In relativity the leading terms cancel at the centre and what's left has the wrong sign (all-caps/PROOF.md, section 5), so a correction is needed there."
