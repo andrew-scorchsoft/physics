@@ -105,7 +105,18 @@ None of this says whether a result matters, or whether specialists already know 
 | [R79](#r79) | The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R81](#r81) | With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R82](#r82) | Suppose gravity is classical, acts causally around flat space, and every pair of sources keeps some coherence, set by one finite, relativistic, quadratic rule. Then no record it makes can depend on anything but the trace of matter's stress, however noisy it is. So on average it can't drag space around a spinning planet. | ✅ Proved | 👥 Found twice | [notes](explorations/wave-2/break-t05-34) |
+| [R83](#r83) | Two kinds of wild noise don't rescue relativistic classical gravity: noise whose blurring grows faster than linearly in a weak source, and random jumps centred on points, lines, sheets or walls. | ✅ Proved | 👀 Read only | [notes](explorations/wave-2/t05-107) |
+| [R84](#r84) | On the whole of de Sitter space, the simplest expanding universe, a classical gravity that shares its symmetries and never fully destroys a superposition can't let a small device feel anything but the trace of matter's stress. | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-2/t05-106) |
+| [R85](#r85) | Suppose gravity acts only by local operations and classical messages, on bodies that start unentangled, and conserves momentum on average. Then the jitter in one body's momentum times the jitter in the total has a floor set by how fast the push changes with distance. | ✅ Proved | 👀 Read only | [notes](explorations/wave-2/t05-08) |
+| [R86](#r86) | If a finite, exactly reversible go-between can be fully measured by local tests, and it passes a signal or entanglement between two qubits, then it contains a full qubit. | ✅ Proved | 👀 Read only | [notes](explorations/wave-2/t05-48) |
+| [R87](#r87) | A single group, SL(12,C), can hold Lorentz symmetry, the Standard Model forces and exactly three clean, anomaly-free families of matter. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/wave-2/t17-101) |
+| [R88](#r88) | Among the complex rotation groups that contain Lorentz symmetry, only SO(14,C) can hold clean families of matter, and no single irreducible multiplet holds three. | ✅ Proved | 👀 Read only | [notes](explorations/wave-2/t17-101) |
+| [R89](#r89) | In a weakly coupled theory with 11-dimensional supergravity at low energy, no massive particle can couple to two gravitons, as long as the usual high-energy condition holds when averaged over small deflections. | ✅ Proved | 👀 Read only | [notes](explorations/wave-2/t02-102) |
+| [R90](#r90) | Three quarters of the maximum supersymmetry is still enough to force the first string-like relation in how gluons scatter, given the rule on six-particle collisions used in published work. | 🔢 Numerical |  | [notes](explorations/wave-2/t02-103) |
+| [R91](#r91) | The Higgs couplings printed in 2612.12540 (its benchmark and scan), 1401.3345 (its computer-code settings) and 2501.14669 (Appendix D) give potentials with no floor at the simplest level of calculation. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/wave-2/t18-103) |
 | [R92](#r92) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
+| [R93](#r93) | If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/plasma-shear) |
 
 ## Details
 
@@ -403,7 +414,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A record of spin-2 sources would need decoherence that is negative for some of them. Two AI referees checked the main steps.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** Weak fields around flat space only. Heavy-tailed noise might escape. The key symmetry step was already known (arXiv 2203.13187).
+- **Weak point:** Weak fields around flat space only. R82 is a stronger version, and R83 closes most of the heavy-tailed noise loophole. The light-bending part needs the response to be linear. The key symmetry step was already known (arXiv 2203.13187).
 - **Source:** [notes](explorations/wave-1/t05-34)
 
 <a id="r32"></a>
@@ -813,7 +824,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed.
+- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed. Larger gaps were already known for uncharged examples, where the states with scalar matter are unstable (Mohsenvand 2612.01537v2, Sections XVIII to XXIII). What we add is charge with linear stability.
 - **Source:** [notes](explorations/stable-shear)
 
 <a id="r74"></a>
@@ -863,7 +874,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows.
+- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows. Mohsenvand (Section XX) already has an uncharged example that one frequency combination can't settle, even at fixed temperature.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r79"></a>
@@ -883,7 +894,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm.
+- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r81"></a>
@@ -893,8 +904,107 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption.
+- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's (equations 180 and 184). We add the matching limits.
 - **Source:** [G12](PAPERS.md#g12)
+
+<a id="r82"></a>
+### R82 · ✅ Proved
+
+**Suppose gravity is classical, acts causally around flat space, and every pair of sources keeps some coherence, set by one finite, relativistic, quadratic rule. Then no record it makes can depend on anything but the trace of matter's stress, however noisy it is. So on average it can't drag space around a spinning planet.**
+
+- **Why:** A later source can undo almost all the lost coherence, so nothing about spin was ever written down. A second agent, given only the question and the assumptions, proved the same thing.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The demand that the rule be relativistic and quadratic for every pair does most of the work, and few published theories meet it. A preferred frame, or noise that depends on matter, escapes. Gravity Probe B's frame dragging rules out only the quieter theories of this kind.
+- **Source:** [notes](explorations/wave-2/break-t05-34)
+
+<a id="r83"></a>
+### R83 · ✅ Proved
+
+**Two kinds of wild noise don't rescue relativistic classical gravity: noise whose blurring grows faster than linearly in a weak source, and random jumps centred on points, lines, sheets or walls.**
+
+- **Why:** Boosting a source shows that such noise can't feel spin at all without its blurring becoming infinite for some source.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The blurring must depend only on the difference between two histories, and jumps mustn't change along their own line or sheet. Noise with no finite average, linked across all of space-time, is still open.
+- **Source:** [notes](explorations/wave-2/t05-107)
+
+<a id="r84"></a>
+### R84 · ✅ Proved
+
+**On the whole of de Sitter space, the simplest expanding universe, a classical gravity that shares its symmetries and never fully destroys a superposition can't let a small device feel anything but the trace of matter's stress.**
+
+- **Why:** Some special sources must be missed by every symmetric rule, and there are enough of them to force the answer to zero. A referee reached it by a separate argument.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Our universe isn't de Sitter space. If only the expanding half exists, the exact statement fails, though one unrefereed calculation says the gap is far too small to help.
+- **Source:** [notes](explorations/wave-2/t05-106)
+
+<a id="r85"></a>
+### R85 · ✅ Proved
+
+**Suppose gravity acts only by local operations and classical messages, on bodies that start unentangled, and conserves momentum on average. Then the jitter in one body's momentum times the jitter in the total has a floor set by how fast the push changes with distance.**
+
+- **Why:** To push by the right amount, a classical field must learn where the body is, and that kicks it at random. Any memory is allowed. An explicit model reaches the floor.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** False for bodies that start entangled, or if the average push depends on where the pair is, when only a quarter of the floor is left. That classical gravity must disturb total momentum was already published (2501.13030).
+- **Source:** [notes](explorations/wave-2/t05-08)
+
+<a id="r86"></a>
+### R86 · ✅ Proved
+
+**If a finite, exactly reversible go-between can be fully measured by local tests, and it passes a signal or entanglement between two qubits, then it contains a full qubit.**
+
+- **Why:** Reversible motion forces its couplings to obey the algebra of a qubit. If its states form a ball, only the ordinary three-dimensional one works.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It covers finite, perfectly reversible systems, which is very far from gravity. The go-between can still have non-quantum parts.
+- **Source:** [notes](explorations/wave-2/t05-48)
+
+<a id="r87"></a>
+### R87 · ✅ Proved
+
+**A single group, SL(12,C), can hold Lorentz symmetry, the Standard Model forces and exactly three clean, anomaly-free families of matter.**
+
+- **Why:** Exact branching finds three families and nothing left over. A referee's own code agrees.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** It's a list of particles, not a working theory. Some have the wrong link between spin and statistics. If gauge bosons must have whole-number spin and fermions half-integer spin, no such set of rank two or less works.
+- **Source:** [notes](explorations/wave-2/t17-101)
+
+<a id="r88"></a>
+### R88 · ✅ Proved
+
+**Among the complex rotation groups that contain Lorentz symmetry, only SO(14,C) can hold clean families of matter, and no single irreducible multiplet holds three.**
+
+- **Why:** The unpaired matter must be divisible by one of two products, and only 14 dimensions fit.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It covers particle content only, in four dimensions. Many multiplets together can still give three families.
+- **Source:** [notes](explorations/wave-2/t17-101)
+
+<a id="r89"></a>
+### R89 · ✅ Proved
+
+**In a weakly coupled theory with 11-dimensional supergravity at low energy, no massive particle can couple to two gravitons, as long as the usual high-energy condition holds when averaged over small deflections.**
+
+- **Why:** The average turns every spin's contribution positive, so nothing can cancel. Published work already gives the zero they must add up to (1009.0743).
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It says nothing against M-theory, which isn't weakly coupled. The averaging matters: without it there are counterexamples. Specialists may see it as a short step from known results.
+- **Source:** [notes](explorations/wave-2/t02-102)
+
+<a id="r90"></a>
+### R90 · 🔢 Numerical
+
+**Three quarters of the maximum supersymmetry is still enough to force the first string-like relation in how gluons scatter, given the rule on six-particle collisions used in published work.**
+
+- **Why:** Exact arithmetic modulo two primes gives the published numbers, 2/5 and 1/10. A referee's separate program agrees at a third prime.
+- **Weak point:** It isn't a written proof. It needs an extra symmetry among the supercharges, and fails without it. We don't know whether the match breaks at higher order.
+- **Source:** [notes](explorations/wave-2/t02-103)
+
+<a id="r91"></a>
+### R91 · ✅ Proved
+
+**The Higgs couplings printed in 2612.12540 (its benchmark and scan), 1401.3345 (its computer-code settings) and 2501.14669 (Appendix D) give potentials with no floor at the simplest level of calculation.**
+
+- **Why:** Each has an exact field direction along which the energy falls without limit. A referee's own code, written first, agrees.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Tree level only. 1401.3345 calls its numbers "chosen somewhat arbitrarily" and uses them only to compare programs, and 2501.14669 says its appendix has little bearing on its results. The authors haven't been asked.
+- **Source:** [notes](explorations/wave-2/t18-103)
 
 <a id="r92"></a>
 ### R92 · 🔢 Numerical
@@ -904,3 +1014,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Field noise and its kicks on matter have a floor set only by gravity's pull. A blind agent derived it, and two referees checked it with their own code. The theory's authors count on changing strength as a way out.
 - **Weak point:** Known in substance: Kafri, Milburn and Taylor had about G hbar/a^3 per kilogram in 2014 (1404.3214), and the exact floor is in 1706.01856 and 2109.14980. Nobody has tested gravity inside nuclei, so it can be read as gravity fading below a few picometres. It also fails if gravity drags on matter or its noise is linked to its kicks.
 - **Source:** [notes](explorations/ligo/running)
+
+<a id="r93"></a>
+### R93 · 🔢 Numerical
+
+**If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it.**
+
+- **Why:** A linear programme searches every allowed spectrum at once, and a simpler bound at single points agrees with it. Simple gravity models always follow the no-peak pattern, by a short energy argument.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Assumes at least 70% of the free-gluon background above ten times the temperature. Error correlations aren't published. Comparing gravity models with this kind of data isn't new (Kajantie et al. 1302.1432).
+- **Source:** [notes](explorations/plasma-shear)

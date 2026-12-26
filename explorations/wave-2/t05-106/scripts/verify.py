@@ -1,4 +1,4 @@
-"""Checks for T05-106. Run: python verify.py   (about a minute; NumPy, SciPy, SymPy, mpmath)
+"""Checks for T05-106. Run: python verify.py   (one to three minutes; NumPy, SciPy, SymPy, mpmath)
 
 Units H = c = 1. Flat-slicing chart: ds^2 = (-d eta^2 + dx^2)/eta^2, eta in R without 0.
 eta < 0 is the expanding half, eta > 0 the contracting half, X(-eta, x) = -X(eta, x).
@@ -341,7 +341,8 @@ check("non-zero at zero frequency, so the rate scales as H^5 x (quadrupole)^2",
 
 
 # ------------------------------------------------------------------ 5. size of any escape
-print("\n5. Only the expanding half (eta < 0): decoherence of a packet of physical wavenumber k")
+print("\n5. Only the expanding half (eta < 0): a packet of physical wavenumber k and width sqrt(k/H) in phase")
+print("      This width sets the exponent. Shorter packets aren't suppressed (see referee/expanding_half.py).")
 
 
 def packet(Kp, f):
@@ -364,7 +365,7 @@ for name, f in (("graviton", grav), ("massive, nu=1", heavy(1.0)), ("massive, nu
     Ks = [10, 20, 40, 80, 160]
     amps = [packet(q, f) for q in Ks]
     slopes = [float(mp.log(amps[i]/amps[i+1])/(Ks[i+1]-Ks[i])) for i in range(len(Ks)-1)]
-    check(f"{name}: amplitude falls like exp(-k/2H)", abs(slopes[-1]-0.5) < 0.05,
+    check(f"{name}: amplitude falls like exp(-k/2H) for this packet", abs(slopes[-1]-0.5) < 0.05,
           "slopes " + " ".join("%.3f" % s for s in slopes))
 brute = abs(mp.quad(lambda e: grav(e)*mp.exp(-(e+10)**2/20), [-60, -40, -30, -20, -10, -5, 0]))
 check("contour method agrees with direct integration at k = 10 H", abs(brute-packet(10, grav)) < 1e-8*brute,
@@ -375,7 +376,7 @@ check("planted: a packet that oscillates faster than k isn't suppressed", fast >
 RH = 1/(67.4e3/3.0857e22*math.sqrt(0.685)/2.99792458e8)
 for kphys, lab in ((1.0, "wavelength 6.3 m"), (2*math.pi/1e-3, "wavelength 1 mm"), (2*math.pi/1.496e11, "wavelength 1 au")):
     kk = kphys*RH
-    print(f"      {lab}: k R_H = {kk:.2e}, response suppressed by 10^-({kk/2/math.log(10):.1e}); packet lasts {math.sqrt(kk)/kphys/2.998e8:.1e} s")
+    print(f"      {lab}: k R_H = {kk:.2e}, response to this packet suppressed by 10^-({kk/2/math.log(10):.1e}); packet lasts {math.sqrt(kk)/kphys/2.998e8:.1e} s")
 T_hor = 1.0546e-34*RH**5/6.674e-11
 print(f"      for contrast, eq (4.10) of 2301.00026 with 1 kg and 1 m: the horizon takes about {T_hor:.0e} s")
 

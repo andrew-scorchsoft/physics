@@ -2,6 +2,15 @@
 
 **Question (T05-34).** Suppose gravity is a classical, noisy field acting on quantum matter. Can such a theory obey relativity exactly, give Newton's attraction, and not heat everything up without limit?
 
+> [!NOTE]
+> **Three remarks on this page were wrong. Corrected on 26 December 2026,** after [wave 2](../../wave-2/break-t05-34/README.md) set out to break this result. The theorems stand.
+>
+> 1. "Infinite metric noise is an escape on paper." **FALSE** if every pair of sources keeps some coherence, set by one finite, relativistic rule (R82).
+> 2. "It can't bend light" needs the average response to be linear. A known noise-free scalar theory bends light just as Einstein's does. Frame dragging is the safer test, but Gravity Probe B rules out only the quieter theories.
+> 3. Infinite decoherence "would wipe out matter-wave interference" only if decoherence depends on nothing but the difference between the two histories.
+>
+> Jumpy noise and the expanding universe, listed as open here, are now mostly closed too (R83, R84).
+
 ## The short answer
 
 **Yes for a very simple kind of gravity, no for Einstein's kind.** So the claim we set out to test is wrong as written, but a sharper one holds.

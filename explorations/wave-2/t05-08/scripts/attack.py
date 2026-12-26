@@ -4,6 +4,8 @@ Nothing is shared with verify.py. Each channel is applied to explicit state vect
 Heisenberg-picture operators, and the gradients come from actually rotating the input
 (finite differences). An optimiser then pushes the ratio (right side)/(left side) as high
 as it can. Separable channels must stay at or below 1. An entangling control must go above.
+Every starting state here is a product state. For entangled starts the bound is FALSE: see PROOF.md
+section 3 and ../referee/attack.py.
 Needs numpy and scipy. Takes about a minute.
 """
 import sys

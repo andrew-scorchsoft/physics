@@ -606,7 +606,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T18-103"
-status = "active"
+status = "done"
 title = "Do published left-right benchmark points and scans survive the corrected stability rule?"
 claim = "At least one published benchmark point or plotted allowed region for left-right models with triplets, chosen using the 1907.07153 list, has a quartic potential with no floor."
 why = "A wrong list matters only if someone used it on couplings where it fails. This turns a mathematical error into a statement about actual models on the way to SO(10)."
@@ -621,3 +621,24 @@ spotted_in = "explorations/wave-1/t18-25"
 spotted_by = "T18-25 team, wave 1"
 spark = "The second gap appears at large positive alpha3 with rho2 near -rho1, and a large alpha3 is what makes the heavy bidoublet scalars heavy."
 scored_by = "independent scorer, wave 1"
+verdict = "false"
+outcome = "False where we could test it: every printed benchmark that relied on the flawed list has a stable vacuum. Three other papers that didn't use it print couplings with no floor at the simplest level of calculation (R91)."
+prior_check = "Searched the web and arXiv on 26 December 2026, by the author and again by a separate referee. All 35 papers listed as citing 1907.07153 were checked by title or text. We found no earlier report of these cases."
+no_prediction = "It checks models on paper. No measurement follows."
+
+[[idea]]
+id = "T18-104"
+title = "How often do printed Higgs benchmarks have no energy floor?"
+claim = "Of the first 100 papers since 2010, taken by a fixed citation rule, that print a full set of quartic couplings for a model with more than one Higgs multiplet, at least 5 print a point whose tree-level potential has no floor, and at least 4 in 5 of those papers report no stability check or only a partial one."
+why = "Models on the way to unification are judged by their benchmark points. A measured error rate says how far such points can be trusted before anyone builds on them, and an open checking tool would catch the next one."
+first = "Fix the selection rule and the list of model families (two doublets, triplet seesaw, Georgi-Machacek, 331, left-right) before reading any paper. Test every printed point by direct minimisation over all fields, and confirm each failure with an exact field direction."
+kill = "Fewer than 5 of 100 papers fail, after the test has caught ten planted unstable points, or more than 1 in 5 of the failing papers report a complete stability check."
+closest = "T18-43 looks for models that break a limit from another field, not their own stability. T18-103 found 3 failing papers among 10 left-right papers with testable printed couplings, but that sample wasn't chosen blind. The wider rate is unsearched."
+descendant = true
+helps = ["T07", "T18"]
+scores = [1, 3, 3, 4, 3, 2, 3, 2]
+scorer_notes = ["Useful housekeeping, below the project's bar. It counts slips and doesn't limit theories."]
+spotted_in = "explorations/wave-2/t18-103"
+spotted_by = "T18-103 team, wave 2"
+spark = "In T18-103 the benchmarks that used a flawed stability list were all fine, while three papers that never used it (2612.12540, 1401.3345, 2501.14669 Appendix D) printed couplings with no floor, each caught by one line of algebra."
+scored_by = "independent scorer, wave 2"

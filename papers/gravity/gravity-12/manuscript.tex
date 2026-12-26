@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Horizon entropy from shear}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 12}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad Research draft for review}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Version 2, 26 December 2026\quad\textperiodcentered\quad Research draft for review}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{4.4pt plus .5pt minus .5pt}
 \setlength{\emergencystretch}{1.8em}
@@ -37,11 +37,11 @@
 How much horizon entropy can\\shear measurements reveal?\par}
 \vspace{2mm}
 {\large Andrew Ward\par}
-{\small 26 December 2026\enspace $\cdot$ \enspace AI-assisted mathematical research\par}
+{\small Version 2, 26 December 2026\enspace $\cdot$ \enspace AI-assisted mathematical research\par}
 \vspace{3mm}
 {\color{teal}\hrule height 1pt}
 \subsection*{Abstract}
-Can two charged black branes have different entropies even if an observer knows their mass, charge, chemical potential and the exact results of many shear experiments? We study this question in four-dimensional Einstein gravity with a Maxwell field and two neutral scalars. For any finite list of early optimal-work measurements, a common analytic action can admit two states with the same readings and a \textbf{3.0689\% difference in entropy density}. Both satisfy strict local thermodynamic and linear mode tests under the stated boundary conditions.
+Can two charged black branes have different entropies even if an observer knows their mass, charge, chemical potential and the exact results of many shear experiments? We study this question in four-dimensional Einstein gravity with a Maxwell field and two neutral scalars. For any finite list of early optimal-work measurements, a common analytic action can admit two states with the same readings and a \textbf{3.0689\% difference in entropy density}. Both satisfy strict local thermodynamic and linear mode tests under the stated boundary conditions. Larger ambiguities were already known for uncharged branes, where the states with scalar matter are unstable~\cite{camera}.
 
 A single longer experiment separates these examples. With a bound on a radial metric coefficient, a prescribed cosine strain rate gives a two-sided entropy estimate from dissipated work. Its relative uncertainty falls as the inverse square of the duration for exact data. For each fixed geometry this rate minimises the leading excess of normalised work over horizon area.
 
@@ -51,11 +51,11 @@ Any finite list of nonzero frequency responses and derivatives can still leave s
 \includegraphics[width=\linewidth]{separation.pdf}
 {\small\textbf{\sffamily\color{ink}Figure 1.} The curve shows $100(\tau_{s,\mathrm{II}}/\tau_{s,\mathrm I}-1)$ for the input splines. Their timing slopes agree through $s=2.7$ (shading begins at $s=1$). The relative difference approaches the entropy gap at large $s$. Section~\ref{analytic} explains what survives smoothing and analytic approximation.\par}
 
-\rulebox{\textbf{Scope.} The analytic action can depend on the measurements. Temperatures differ. The linear test excludes exponentially growing modes in a specified domain. Global phase preference, nonlinear stability and a microscopic quantum realisation remain open. No outside specialist has reviewed this manuscript.}
+\rulebox{\textbf{Scope.} The analytic action can depend on the measurements. Temperatures differ, and measuring them would separate the states. The linear test excludes exponentially growing modes in a specified domain. Global phase preference, nonlinear stability and a microscopic quantum realisation remain open. No outside specialist has reviewed this manuscript.}
 \newpage
 \section{An inverse experiment}\label{model}
 
-A low-frequency transport coefficient can measure a black brane's entropy density in Einstein gravity~\cite{il}. In practice the zero-frequency limit may be the quantity one cannot observe. Which finite measurements suffice, and how accurately? We compare three ways to interrogate the same geometry.
+A low-frequency transport coefficient can measure a black brane's entropy density in Einstein gravity~\cite{il}. In practice the zero-frequency limit may be the quantity one cannot observe. Which finite measurements suffice, and how accurately? For optimised work, Mohsenvand~\cite[Sections XVIII--XXIII]{camera} already gives two-sided area intervals, and uncharged examples, unstable when they carry scalar matter, that finite records cannot separate. We ask what changes for charged, linearly stable states and for other probes.
 
 \paragraph{Work.}
 Impose a spatially uniform shear with unit total strain on the boundary. Minimise the injected work over pulses of duration $2z$. In the calibration of Mohsenvand~\cite{camera}, equations (134)--(136), the infimum is proportional to $1/(2\int_0^z b^2\,dx)$, with a common known wave normalisation. We use the inverse experiment
@@ -89,10 +89,10 @@ The scalars have mass squared $-2$. Use dimension-one (alternative) quantisation
  4\pi T=gh^2,\qquad \mathcal A_h=h^{-2},\qquad
  s_{\rm entropy}=4\pi\mathcal A_h/A .
 \]
-The source-free trace identity in three boundary dimensions gives energy density $2C_0/(3A)$, enthalpy density $C_0/A$ and charge density $Q/A$. Measuring $T$ as well as $\mu$ would settle the question immediately.
+The source-free trace identity in three boundary dimensions gives energy density $2C_0/(3A)$, enthalpy density $C_0/A$ and charge density $Q/A$. Measuring $T$ as well would settle the question immediately, since $\mathcal A_h=g/(4\pi T)$. The ambiguity below exists only because temperature is withheld.
 
 \paragraph{Reading guide.}
-Section~\ref{summary} separates the data regimes. Sections~\ref{build}--\ref{analytic} construct the examples and state the mode assumptions. Sections~\ref{spectrum}--\ref{soft} treat spectroscopy, with the two-probe formula in \eqref{bracket}. Section~\ref{pulse} proves the single-pulse bound~\eqref{ramp}. Section~\ref{sec:timing} gives the sampling rule for work, including the role of measurement error. Numerical checks and limitations close the paper.
+Section~\ref{summary} separates the data regimes, Sections~\ref{build}--\ref{analytic} construct the examples, Sections~\ref{spectrum}--\ref{soft} treat spectroscopy, Section~\ref{pulse} the single pulse and Section~\ref{sec:timing} the sampling rule.
 \newpage
 \section{What is identifiable?}\label{summary}
 The hypotheses matter as much as the measurement count. Our main comparisons share $C_0,Q,g$ within each pair. The analytic law may be selected after the list, but the two states must solve the \emph{same} field equations with that law.
@@ -120,6 +120,9 @@ The optimal finite-sample rate improves up to $r+1$ exact readings. For fixed su
 \end{tabular}
 \end{center}
 The finite-list statements also permit a deterministic work schedule that reacts to previous work readings and common parameters. Run the schedule on the reference data, then match that transcript. This argument assumes the algorithm cannot use the unknown law to choose settings. The noisy theorem treats adaptive timing explicitly.
+
+\paragraph{What was known.}
+Finite optimised work records that fail to fix the area, one action that allows this with two neutral scalars, and intervals that do fix the area under extra bounds are all in~\cite[Sections XVIII--XXIII]{camera}. The neutral examples with scalar matter there are unstable. Section~\ref{discussion} sets out the overlap.
 
 \paragraph{Why use two fields?}
 The earlier one-field construction~\cite{g09} had a homogeneous stability test. Two scalar axes let us prescribe each exterior independently while imposing stronger mode tests in one theory. The field direction of the condensate can distinguish the two states. There is a separate one-field argument with no numerical gap in the accompanying notes. We make no stability claim for the larger, two-reading example of~\cite{g09}.

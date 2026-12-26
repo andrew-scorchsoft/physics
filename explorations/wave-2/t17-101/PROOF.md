@@ -1,6 +1,12 @@
 # Proofs
 
-Written by one AI agent on 26 December 2026. **Nobody else has checked it**, neither another agent nor a specialist. "Wave 1" means [PROOF.md of T17-01](../../wave-1/t17-01/PROOF.md).
+Written by one AI agent on 26 December 2026. **No specialist has checked it.** A second AI agent read it line by line ([REFEREE.md](REFEREE.md)) and rechecked many steps with its own code. These parts changed or were added after that, and no fresh referee has read them:
+
+- Theorem 3, case 2: the step showing that λ' can't divide α_s now compares spreads. The referee supplied the argument.
+- Theorem 8, shape I: the sentence that rules out y₁ = y₂. The referee supplied the argument.
+- The introduction to Theorem 9, and the remark after it that N is even. The referee supplied the remark.
+
+The referee didn't check `rank3.py` in detail (the number 3,584), or Theorem 6's list of ways to get three beyond reading its proof. "Wave 1" means [PROOF.md of T17-01](../../wave-1/t17-01/PROOF.md).
 
 ## 0. Setting
 
@@ -30,7 +36,7 @@ Here N is the physical number of left-handed families, with conjugates counted. 
 
 **Proof.** On a compact torus every weight takes imaginary values, so complex conjugation inverts it. A finite-dimensional representation is fixed by its character on that torus. So the conjugate of R is the dual of R. M is its own conjugate, hence its own dual, and D = 0. For SU(p,q) the diagonal matrices are such a torus. ∎
 
-For SU(p,q) this is just the statement that the invariant hermitian form identifies the conjugate of V with V*. If V contains (2,1)Z it also contains (1,2)Z, whose conjugate is a mirror. The list of groups is the textbook one. It agrees with wave 1, whose four SO(p,q) groups all have p and q odd.
+For SU(p,q) this is just the statement that the invariant hermitian form identifies the conjugate of V with V*. If V contains (2,1)Z it also contains (1,2)Z, whose conjugate is a mirror. The list of groups is the textbook one. It agrees with wave 1, whose four SO(p,q) groups all have p and q odd. The key step is KNOWN: Proposition 2.8 of Kalinov, Vogan and Xu ([1809.03533](https://arxiv.org/abs/1809.03533)) gives the Hermitian dual, and for a connected group with a compact Cartan subgroup it says that every finite-dimensional representation is its own.
 
 ## 2. Theorem 2: SO(n,C)
 
@@ -104,7 +110,7 @@ If λ isn't self-dual, λ = A + ½ up to the sign of the last entry, where A is 
 - *One of λ, μ self-dual.* Then a product of two honest characters is constant, so both are constant. The torus acts non-trivially in both vectors, and a simple algebra has no other proper ideals, so μ is trivial and A = 0. This is the half-spinor.
 - *Neither self-dual, same signs.* Both products are constant, so μ' is constant. But μ isn't trivial. Contradiction.
 - *Neither self-dual, opposite signs.* Then χ_A μ' - χ_B λ' = ±N.
-  - *Case 2.* Expand in characters ch_s of the first Lorentz half, on which λ' and μ' don't depend: χ_A = Σ α_s ch_s and χ_B = Σ β_s ch_s, with characters α_s, β_s of K. Then α_s μ' = β_s λ' for s > 0 and α_0 μ' - β_0 λ' = ±N. Eliminating μ' gives ±N α_s = λ'(α_0 β_s - β_0 α_s). Suppose A ≠ 0. Then some α_s with s > 0 isn't zero, so λ' divides Nα_s. Pick a direction in K's torus. The largest weight of λ' is (A+½)·s', where s' is the sorted list of the sizes of V₂'s weights, ending in 0. The largest weight of α_s is at most A·s'. That's because its list has (τ/2, τ/2) where s' has (τ, 0), and the second majorises the first. The product of Laurent polynomials adds the largest weights, so this is a contradiction. Hence A = 0, and B = 0 likewise. Then λ and μ are the two opposite half-spinors, and (4) reads ±N = ±(μ' - λ') = ±E(V₂) = 0.
+  - *Case 2.* Expand in characters ch_s of the first Lorentz half, on which λ' and μ' don't depend: χ_A = Σ α_s ch_s and χ_B = Σ β_s ch_s, with characters α_s, β_s of K. Then α_s μ' = β_s λ' for s > 0 and α_0 μ' - β_0 λ' = ±N. Eliminating μ' gives ±N α_s = λ'(α_0 β_s - β_0 α_s). Suppose A ≠ 0. Then some α_s with s > 0 isn't zero, so λ' divides Nα_s. Pick a direction in K's torus. The largest weight of λ' is (A+½)·s', where s' is the sorted list of the sizes of V₂'s weights, ending in 0. The largest weight of α_s is at most A·s'. That's because its list has (τ/2, τ/2) where s' has (τ, 0), and the second majorises the first. Both characters are self-dual, so each smallest weight is minus the largest. Now compare the spread between largest and smallest weight. (Largest weights alone aren't enough, because the quotient could have a negative one.) Spreads add in a product of Laurent polynomials, so a non-zero multiple of λ' has spread at least 2(A+½)·s'. But α_s has spread at most 2A·s', which is smaller whenever s' ≠ 0. So λ' can't divide it, a contradiction. Hence A = 0, and B = 0 likewise. Then λ and μ are the two opposite half-spinors, and (4) reads ±N = ±(μ' - λ') = ±E(V₂) = 0.
   - *Case 3.* For a direction in the subtorus let s and s' be the sorted sizes of the weights of V₁ and V₂. The largest weights of the two products are A·s + (B+½)·s' and B·s + (A+½)·s'. Both are positive, so they must be equal: (A - B)·(s - s') = 0 for every direction. The vectors s - s' span all seven dimensions (`verify.py`, check D, exact). So A = B. Since V₂ has a zero weight, λ' = μ', and the left side is 0.
 
 **Case 1.** Now V₁ = V₂ on H, σ fixes the characters, and D = 2(λμ - λ*μ*). With N' = N/2, dividing by E(V₁) gives P_λ μ + λ* P_μ = ±N'. The first two bullets go through as before. For opposite signs, χ_A μ - χ_B λ* = ±N'. Choose a direction whose orientation makes the last entries of μ and λ* negative. (Reversing the sign of a - b swaps the orientation, so both occur.) Equating largest weights gives 2(A_7 - B_7)s_7 = 0, so A_7 = B_7. Then A and B are both integral or both half-integral, and λμ is of tensor type. A 2π rotation acts trivially on V₁, so it fixes D. But it changes the sign of (χ_L - χ_R)E. So N = 0. ∎
@@ -210,7 +216,7 @@ The third row of the table shows that this fails once V ⊗ W is allowed.
 
 **Proof.** For a given V, D is linear in (p, q, δ) once (5) fixes γ. `scan_sl.py 11 -v` lists all 754 choices of V with n ≤ 11 with hypercharge ignored and any Lorentz content, and solves for a non-zero N exactly. Twelve survive. Up to mirror images, conjugates and a neutral singlet they are two shapes. We now add arbitrary hypercharges. By scaling take N = 3.
 
-*Shape I, n = 11:* A = 1_{y₁} + 1_{y₂}, B* = 2_{y₃}, C = 3_h. The only charged singlets are γA, and they must give three of charge 1. So {y₁, y₂} = {ε, 0} with ε = ±1. The colour antiquarks must come from p(3_{h+ε} + 3_h) - δ(3_{h-ε} + 3_h) = -3(3_{2/3} + 3_{-1/3}). So either δ = 0, p = -3 and h ∈ {2/3, -1/3}, or p = 0, δ = 3 with the same h. The quark doublet gives h - y₃ = 1/6 in the first case and h + y₃ = 1/6 in the second. Zero trace of hypercharge on V reads 2ε - 4y₃ + 3h = 0. The four possibilities give 2ε = 0, -1, -4 and 3. None is ±2.
+*Shape I, n = 11:* A = 1_{y₁} + 1_{y₂}, B* = 2_{y₃}, C = 3_h. The only lepton doublet is γB*, and it must appear three times, so γ = ±3. The only charged singlets are γA, and they must give three of charge 1. So {y₁, y₂} = {ε, 0} with ε = ±1. (The other option, y₁ = y₂ = ε, would need γ = ±3/2.) The colour antiquarks must come from p(3_{h+ε} + 3_h) - δ(3_{h-ε} + 3_h) = -3(3_{2/3} + 3_{-1/3}). So either δ = 0, p = -3 and h ∈ {2/3, -1/3}, or p = 0, δ = 3 with the same h. The quark doublet gives h - y₃ = 1/6 in the first case and h + y₃ = 1/6 in the second. Zero trace of hypercharge on V reads 2ε - 4y₃ + 3h = 0. The four possibilities give 2ε = 0, -1, -4 and 3. None is ±2.
 
 *Shape II, n = 10 or 11:* A = 1_{y₁} + 3_h, B = 0, C = 2_{y₃} (+ 1_{y₄}), and (p, q, δ) is proportional to (2, 2, -1). The spin-1 part Λ²A = 3bar_{2h} + 3_{h+y₁} must be self-dual, so y₁ = -3h. Zero trace then gives y₄ = -2y₃. The quark doublets are 6(3,2)_{h+y₃} - 3(3,2)_{h-y₃}, which is three copies of (3,2)_{1/6} only if y₃ = 0 and h = 1/6. Then every colour triplet without weak charge has hypercharge ±1/6, so there is no antiquark with 2/3. ∎
 
@@ -218,13 +224,17 @@ At n = 12 the search over hypercharges up to 1 in steps of 1/6 finds V₁₂ and
 
 ### Theorem 9: with the right link between spin and statistics, nothing is left
 
-In every example above V mixes half-integer and whole-number spin. Then the gauge field, which lies in V ⊗ V*, has components of half-integer spin, and Λ²V puts scalars and spin-1/2 particles in one multiplet.
+In every example above except SL(64,R), V mixes half-integer and whole-number spin. Then the gauge field, which lies in V ⊗ V*, has components of half-integer spin, and Λ²V puts scalars and spin-1/2 particles in one multiplet. In the SL(64,R) example V has only half-integer spin, so the gauge field is fine, but the left-handed fermions in Λ²V have whole-number spin. So there are two rules to impose, one on V and one on the fermion multiplets.
 
 **Theorem 9 (PROVED).** *Suppose a 2π rotation acts on V as a plain +1 or -1, which is the condition for all gauge bosons to have whole-number spin. Then an SL group with fermions only in half-integer-spin multiplets of rank at most two, and these anomaly-free, has N = 0.*
 
 **Proof.** If V has whole-number spin there are no half-integer spins at all. If V has half-integer spin, every rank-two multiplet has whole-number spin, so the fermions are V and V* only. Condition (5) makes their net number zero, so D = 0. ∎
 
-**At rank three it isn't true.** *Example (PROVED).* Take V = (2,1)⊗16, so n = 32, and T = V + V* + W + W*. Then Λ²V = (3,1)⊗120 + (1,1)⊗S²(16). Adding its conjugate gives a self-dual character, because 120 is self-dual and scalars never obstruct. T is self-dual and equal to its conjugate. So Λ²V ⊗ T with its conjugate has D = 0. All its spins are half-integer, but its cubic sum is (n-4)·4n = 3584, since T's own cubic sum vanishes. Therefore 3584 copies of V plus one copy of the dual of Λ²V ⊗ T are anomaly-free, with 3584 families. `rank3.py` finds no smaller number for this V at rank three. Three families would need other multiplets. We don't know whether they exist.
+**The second rule is needed.** An earlier README said that the condition on V is enough by itself. That is **FALSE**. The referee's counterexample is SL(32,C) with V = (2,1)⊗16 and matter 28V + Λ²V*. The cubic sum is 28 - (32 - 4) = 0. Λ²V = (3,1)⊗120 + (1,1)⊗S²(16), where the 120 is self-dual and scalars never obstruct. So N = 28, clean.
+
+*Remark, supplied by the referee and unchecked since.* With the condition on V alone, N is still even at rank at most two, so three families are impossible. If V has whole-number spin, N = 0. Otherwise every rank-two multiplet has whole-number spin, so all spin-1/2 pieces come from the net γ copies of V. Then γ((A - B) - (A - B)*) = N·E, and E has a coefficient ±1, so γ divides N. By (5), γ = -(α(n-4) + β(n+4) + δn). Every piece of V has even dimension, so n is even, and so are γ and N.
+
+**At rank three Theorem 9 isn't true.** *Example (PROVED).* Take V = (2,1)⊗16, so n = 32, and T = V + V* + W + W*. Then Λ²V = (3,1)⊗120 + (1,1)⊗S²(16). Adding its conjugate gives a self-dual character, because 120 is self-dual and scalars never obstruct. T is self-dual and equal to its conjugate. So Λ²V ⊗ T with its conjugate has D = 0. All its spins are half-integer, but its cubic sum is (n-4)·4n = 3584, since T's own cubic sum vanishes. Therefore 3584 copies of V plus one copy of the dual of Λ²V ⊗ T are anomaly-free, with 3584 families. `rank3.py` finds no smaller number for this V at rank three. Three families would need other multiplets. We don't know whether they exist.
 
 ## 6. Higher rank, without the spin condition
 

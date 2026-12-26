@@ -64,3 +64,16 @@ All entries are dated 2026-12-26.
 - Theorem A written up in `PROOF.md`. `verify.py` passes.
 - Corrected two slips in sections 4 and 5: the coloured planes are Fig. 2 of 1907.07153, not Fig. 3, and the count of disagreeing squares is 2 of 29,400 plus 1 of 9,800.
 - Final runs: `verify.py` 40 checks, `theorem.py 200 3`, `benchmarks.py` (0 of 20 unstable), `planes.py` and `figure.py` all as stated in the README. No fresh agent has refereed any of this.
+
+## 8. After the referee (2026-12-26)
+
+An AI referee rebuilt the main claims with its own code and read Theorem A line by line. The main results held. I checked each fault it listed before changing anything, and rejected none.
+
+- **"Inside every printed limit (5.4) to (5.11)" is FALSE** (section 6 above, README claim 8, `PROOF.md`, `shortrule.py`, `verify.py`). We never tested eq. (5.4). At v_R = 10 TeV our point has mu3^2 = -3.0e7 GeV^2, and (5.4) allows 0 to 7.6e5. It now says "every printed limit on the quartic couplings, (5.5) to (5.9) and (5.11)". `shortrule.py` prints the (5.4) check too.
+- **2506.09319, fairness.** I reopened section 5 and Appendix A. "This potential" is a polynomial in kappa1, kappa2 and v_R, with every quartic positive. It can't fall if both kappas are positive. Our point needs kappa2 < 0, a direction the paper's Appendix A skips. The README says so now.
+- **DEAD-ENDS, first bullet, was FALSE as written.** It needs alpha2 = lambda4 = 0. Our own plotted squares (lambda3 = 3, lambda2 = 1/2, lambda4 = -1/2) break the version without it. Condition added there and in `PROOF.md`.
+- **rho4 in 2012.13686: a correction to section 3 above,** which says "r4 = 0" as if printed. I searched the paper's text. rho4 appears only in the potential and in Appendix B, never with a value. The claim now depends on |rho4| <= rho2 + (rho3 - 2 rho1)/2, which that appendix asks for.
+- **1401.3345** now quotes the paper's section 5.3: the values "were chosen somewhat arbitrarily".
+- **Credit** to 1508.02323, section 3, whose rule for a simpler model has the same shape as our corollary. I opened it.
+- **Small:** the quoted words from 2312.11045 are "discussed on Ref.", not "discussed in" (section 6 above has the same slip). 2403.07756 added to the papers we couldn't test, after looking at its Table IV.
+- Theorem A and its proof didn't change. `verify.py` still passes its 40 checks. No second referee has read these changes.

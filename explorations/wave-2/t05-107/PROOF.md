@@ -1,6 +1,6 @@
 # Proofs
 
-Written by an AI agent on 26 December 2026. No referee and no specialist has read them.
+Written by an AI agent on 26 December 2026. An AI referee then read them line by line and found no error that breaks a theorem ([REFEREE.md](REFEREE.md)). We changed these parts afterwards, and nobody has rechecked them: the assumption on K in section 0, a remark after the proof in section 1, steps 2, 4, 6 and 7 of section 3, the wording of section 5, and the second bullet of section 6. No specialist has read any of it.
 
 Units have c = hbar = 1. The signature is (-,+,+,+), and p^2 > 0 means spacelike. P is the set of spacelike momenta. G is the group of translations, rotations and boosts. T is its translation part.
 
@@ -15,13 +15,13 @@ Units have c = hbar = 1. The signature is (-,+,+,+), and p^2 > 0 means spacelike
 
 Nothing is said about how fast Gamma grows with b. Wave 1 assumed that Gamma is a quadratic form.
 
-**The noise field.** Complete positivity makes the total coherence K(T+, T-) positive definite, with K(T, T) = 1. Assume, as in the Gaussian theory, that K depends on the difference b only, up to phases theta(T+) - theta(T-). Then exp(-2 Gamma(b)) = |C(b)|^2 with C positive definite and continuous. By Minlos's theorem (S_c is nuclear), it is the characteristic functional of a random field phi on the dual space S_c':
+**The noise field.** Complete positivity makes the total coherence K(T+, T-) positive definite, with K(T, T) = 1. Its *size* is exp(-Gamma(b)), a function of b alone. Its phase can be anything. The complex conjugate of K is positive definite too, and so is the product of the two (Schur's theorem). That product is |K|^2 = exp(-2 Gamma(b)). So exp(-2 Gamma(b)) is a positive definite, continuous function of b, equal to 1 at b = 0. (An earlier version also assumed that K itself depends on b only, up to phases. The referee pointed out that this isn't needed.) By Minlos's theorem (S_c is nuclear), it is the characteristic functional of a random field phi on the dual space S_c':
 
 exp(-2 Gamma(b)) = E exp(i phi(b)), with phi symmetric, so that phi and -phi have the same law.
 
 So **finite decoherence** only says that phi exists. **Finite variance** says that E phi(b)^2 is finite. They aren't the same. Elements of S_c' are tensor fields h up to changes of coordinates.
 
-**The group at fixed momentum.** H is the identity component of the group that fixes p0 = (0; 0, 0, Q). It is SO(2,1). A boost in H acts on the spin-2 part with weights 2, 1, 0, -1, -2: it multiplies the components by exp(weight x rapidity).
+**The group at fixed momentum.** H is the identity component of the group that fixes p0 = (0; 0, 0, Q). It is SO_0(2,1), the part of SO(2,1) that doesn't reverse time. A boost in H acts on the spin-2 part with weights 2, 1, 0, -1, -2: it multiplies the components by exp(weight x rapidity).
 
 ## 1. Theorem 1: one momentum
 
@@ -29,7 +29,7 @@ So **finite decoherence** only says that phi exists. **Finite variance** says th
 
 *Proof.* Take a boost a_eta with rapidity eta, and let pi v be the part of v with positive weights. The smallest positive weight is L > 0. Put W(e) = {|pi v| > e}. Its measure is finite, and a_eta maps it into W(c e exp(L eta)). The measure is unchanged, so nu(W(e)) <= nu(W(c e exp(L eta))). The right side tends to 0 as eta grows, because these sets have finite measure and shrink to nothing. So pi v = 0 almost everywhere. Use the same argument for h a_eta h^{-1}, with h in a countable dense subset of H. By continuity, almost every v has no positive or negative weight part for any boost. So every boost fixes v, boosts generate H, and v = 0. For a probability measure, apply this to its restriction to V without 0. ∎
 
-No assumption about variance or tails is used. **Status: known in substance.** For probability measures it follows from Corollary 1.10 of [Bader, Duchesne and Lécureux, 1411.5327](https://arxiv.org/abs/1411.5327), which covers all algebraic actions. The version for infinite measures is a few lines more.
+No assumption about variance or tails is used. The word *identity component* matters. For all of SO(2,1) the last sentence of the theorem is FALSE. Send the piece that reverses time to -1 and the rest to +1. Then the fair coin on {+1, -1} is invariant, and no non-zero vector is fixed. (On the spin-2 components nothing changes, because a measure unchanged by all of SO(2,1) is unchanged by H.) **Status: known in substance.** For probability measures it follows from Corollary 1.10 of [Bader, Duchesne and Lécureux, 1411.5327](https://arxiv.org/abs/1411.5327), which covers all algebraic actions. The version for infinite measures is a few lines more.
 
 **What it means for jumps.** A jump law nu on V gives finite decoherence only if the integral of min(1, |v.b|^2) is finite. If that holds for one b that isn't fixed, it holds for all b in the span of its boosted copies. So at one spacelike momentum there are no invariant jumps with a spin-2 part, however wild.
 
@@ -83,7 +83,7 @@ There is no condition on tails. The proof first turns "finite decoherence" into 
 
 **Step 1: small jumps and large ones.** Average Gamma(t b) over 0 < t < 1. Since 1 - sin(u)/u >= c min(1, u^2), the integral of min(1, phi_x(b)^2) dnu is finite for every b.
 
-**Step 2: coordinates.** Drop the x with phi_x = 0, and replace X by its image in the space of pairs (phi, L). The image measure is still sigma-finite, by step 1. Let Y be the pairs (phi_y, V_y) with V_y through the origin. Let N_y be the Euclidean complement of V_y. Each x is one y moved by one a in N_y. Translation invariance gives nu = (measure nubar on Y) times (Lebesgue measure da on N_y).
+**Step 2: coordinates.** Drop the x with phi_x = 0, and replace X by its image in the space of pairs (phi, L). The image measure is still sigma-finite, by step 1. Let Y be the pairs (phi_y, V_y) with V_y through the origin. Let N_y be the Euclidean complement of V_y. Each x is one y moved by one a in N_y. Translation invariance gives nu = (measure nubar on Y) times (Lebesgue measure da on N_y). This uses the standard product theorem: a sigma-finite measure on Y x R^m that shifts of R^m leave unchanged is a measure on Y times Lebesgue measure. (Treat each dimension of L_x separately, and identify N_y with R^m in a measurable way.)
 
 Let D_y be the set of momenta p with p.v = 0 for all v in V_y. Because phi_y doesn't change along V_y, its Fourier transform is a distribution on D_y. The pairing p.a makes D_y the dual of N_y, and matches Lebesgue measures.
 
@@ -100,6 +100,8 @@ In particular f_i is in L^2 for almost every y. So the transform of phi_y on spi
 
 zeta{(y, p) in Z : p in K, |G^y(p)| > s} is finite for every s > 0, and tends to 0 as s -> infinity. Call this set W_s(K).
 
+*Larger sets.* This needed K to be small, so that the e_i form a basis. Any compact subset of P is covered by finitely many small ones. Changing the basis changes |G^y(p)| by a bounded factor. So W_s is also finite, and tends to 0, for every compact subset of P. Step 7 uses it for the set OK.
+
 **Step 5: how things move.** A Lorentz transformation U maps D_y to D_{Uy}. Let g = g(U, y) be the factor by which it stretches Lebesgue measure. The matching factor on N is 1/g. Since nu is unchanged,
 
 - the integral of F(Uz) g(U, y)^2 dzeta(z) equals the integral of F dzeta
@@ -107,13 +109,13 @@ zeta{(y, p) in Z : p in K, |G^y(p)| > s} is finite for every s > 0, and tends to
 
 So a stretch weakens the field but makes room for more jumps.
 
-**Step 6: a boost for each momentum.** For p in K choose a transformation S_p, continuous in p, that takes the direction p0 to p. Fix h in H, and let a_eta be a boost in H. Then B_p = S_p h a_eta h^{-1} S_p^{-1} fixes p. We need the map z = (y, p) -> u B_p z, with u in a small compact neighbourhood O of the identity. The extra u avoids a set of measure zero, because G^y(p) is only defined almost everywhere.
+**Step 6: a boost for each momentum.** For p in K choose a transformation S_p, continuous in p, that takes the direction p0 to p. This is possible because K is small. There is no continuous choice over all of P, so B_p below is defined for p in K only. Fix h in H, and let a_eta be a boost in H. Then B_p = S_p h a_eta h^{-1} S_p^{-1} fixes p. We need the map z = (y, p) -> u B_p z, with u in a small compact neighbourhood O of the identity. The extra u avoids a set of measure zero, because G^y(p) is only defined almost everywhere.
 
-*Claim.* The integral over u in O of the integral of 1_W(u B_p z) g(u B_p, y)^2 dzeta(z) equals |O| zeta(W). *Proof.* Put U = u B_p for fixed z. Haar measure doesn't change under right multiplication. Swap the integrals and use step 5 with z' = Uz, p' = Up. This gives the integral over z' in W of the size of the set of U with u = U B_{U^{-1}p'}^{-1} in O. The map u -> u B_q, with q = u^{-1} p', keeps each coset {u : u q = p'} and multiplies it on the right by an element of the group fixing q. So it preserves Haar measure, and the size is |O|. ∎
+*Claim.* Let z = (y, p) range over the pairs with p in K. The integral over u in O of the integral of 1_W(u B_p z) g(u B_p, y)^2 dzeta(z) is at most |O| zeta(W), for any measurable W. *Proof.* Put U = u B_p for fixed z. Haar measure doesn't change under right multiplication. Swap the integrals and use step 5 with z' = Uz, p' = Up. This gives the integral over z' in W of the size of the set of U with q = U^{-1}p' in K and u = U B_q^{-1} in O. The map u -> u B_q, with q = u^{-1} p' in K, keeps each coset {u : u q = p'} and multiplies it on the right by an element of the group fixing q. So it preserves Haar measure. The set is therefore as big as the set of u in O with u^{-1} p' in K, which is at most |O|. ∎
 
 **Step 7: the squeeze.** Let v_z be the spin-2 components G^y(p), carried back to p0 by S_p. Let w_z be the unit multivector that describes the plane S_p^{-1} D_y, which contains p0. Then g(u B_p, y) is between fixed multiples of |h a_eta h^{-1} w_z|. The weights of a boost on multivectors are 1, 0 and -1.
 
-Let A be the set of z with p in K where the positive-weight part of v_z is larger than e. Split it by w_z.
+Let A be the set of z with p in K where the positive-weight part of v_z is larger than e. Split it by w_z. The claim is used only as an upper bound, with both sides divided by |O|.
 
 - *If the weight-1 part of w_z is larger than t.* Then g is between c t exp(eta) and C exp(eta). The field after the move has size at least c exp(eta) e / g >= c' e. So u B_p z lies in W_{c'e}(OK), which has finite measure. By the claim, c^2 t^2 exp(2 eta) zeta(A) <= zeta(W_{c'e}(OK)). Let eta -> infinity: zeta(A) = 0.
 - *If that part is zero but the weight-0 part is larger than t.* Then g is between c t and C. The field grows at least like exp(eta) e. So c^2 t^2 zeta(A) <= zeta(W_{c' exp(eta) e}(OK)) -> 0.
@@ -149,16 +151,16 @@ Unlike wave 1, this needs no assumption that the metric noise is finite.
 
 Take the integer lattice in four dimensions, and give it a random boost, rotation and shift. The group of integer Lorentz transformations has finite covolume (a theorem of Borel and Harish-Chandra), so this is a genuine invariant *probability* law. One random pattern fills all of space-time.
 
-**Proposition 5.** No tensor field built from such a lattice in a way that respects its symmetries has a spin-2 part at spacelike momentum.
+**Proposition 5.** No tensor field that is fixed entirely by such a lattice, in a way that respects its symmetries, has a spin-2 part at spacelike momentum. (If each site also carries its own random mark, the integer symmetries no longer fix the field, and the proof doesn't apply.)
 
-*Proof.* The field's transform sits on the lattice momenta q, with a tensor v_q at each. The integer transformations that fix a spacelike q must fix v_q. They form a lattice in the group SO(2,1) fixing q, by the same theorem. So the orbit of v_q under SO(2,1) carries an invariant probability measure. By Theorem 1 the spin-2 part of v_q is zero. ∎
+*Proof.* The field's transform sits on the lattice momenta q, with a tensor v_q at each. The integer transformations that fix a spacelike q must fix v_q. Those that don't reverse time form a lattice in the group SO_0(2,1) fixing q, by the same theorem. So the orbit of v_q under SO_0(2,1) carries an invariant probability measure. By Theorem 1 the spin-2 part of v_q is zero. ∎
 
 ## 6. What is not proved
 
 Theorems 2 and 3 leave a gap. A field could escape if **both** of these hold:
 
 - for some source, decoherence grows no faster than linearly in the source's strength. Then the noise has no finite average size.
-- the noise isn't sprinkled in the sense of section 3. It is correlated over all of space-time, without being a gas of localised or straight objects.
+- the noise isn't sprinkled in the sense of section 3. It is correlated over all of space-time without being a gas of localised or straight objects, or it is a gas of objects that change along their own line, sheet or wall.
 
 **We don't conjecture that the gap is empty.** There is a warning in pure mathematics. A bounded entire function is constant, so one would guess that no random entire function can look the same everywhere. With finite averages, that is right. But Weiss built such random functions, with infinitely heavy tails. See [Buhovsky, Glücksam, Logunov and Sodin, 1703.08101](https://arxiv.org/abs/1703.08101), who also show that the tails must be heavy. Those constructions use translations only, and cut space into large blocks. The Lorentz group resists that, because most of the volume of a large ball of boosts lies near its edge. We don't know which way it goes.
 

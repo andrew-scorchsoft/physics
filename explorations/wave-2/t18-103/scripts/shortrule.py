@@ -1,7 +1,8 @@
 """The four-line rule l1 >= 0, r1 >= 0, r1 + r2 >= 0, r1 + 2 r2 >= 0, called necessary in arXiv:1604.06987v3 (its section 3).
 It never mentions l2, l3 or l4, so on its own it can't promise a floor.
 arXiv:2506.09319v2 (JCAP 11 (2025) 034), eq. (5.8): "the following constraints ensure this potential is bounded from below".
-Part 1, exact: a point inside every printed limit (5.4)-(5.11) whose potential has no floor.
+Part 1, exact: a point inside every printed limit on the quartic couplings, (5.5)-(5.9) and (5.11), whose potential has no floor.
+It is NOT inside eq. (5.4), 0 <= mu_i^2 <= 4 pi v_h^2, a limit on the mass terms: see mu3sq(). It also needs kappa2 < 0.
 Part 2, an estimate only: how many of the 19,813 scanned points in its Fig. 1 could have no floor. The points themselves are not
 published with the paper, so we read the spread of each coupling off the violin plot and treat the couplings as unrelated."""
 import numpy as np
@@ -13,7 +14,11 @@ def point():
     a1, r1 = F('0.1'), F('0.3')
     c = dict(a1=a1, r1=r1, r2=F('0.2'), r3=F('1.2'), r4=F('0.4'), a2=F('0.1'), a3=F('0.6'), l2=F('0.05'), l3=F('0.1'), l4=F('0.5'))
     c['l1'] = F('0.129') + a1/(4*r1); return c
+def mu3sq(c, vR=10000, vh=246):
+    """mu3^2 in GeV^2 from the vacuum condition for v_R, printed sign convention, dropping terms of order kappa2/kappa1 = 1e-3."""
+    return -(c['r1']*vR**2 + c['a1']*F(vh)**2/2)
 def limits(c):
+    """Limits (5.5)-(5.9) and (5.11), on the quartic couplings only."""
     pi = F(314159, 100000); g = lambda k: c[k]          # pi rounded down, so every upper limit is taken a little too strictly
     r2pi = 2*F(1414, 1000)*pi
     return all([all(0 < c[k] for k in c), all(g(k) <= F(1, 5)*pi for k in ('a1', 'a2', 'a3')), g('r1') + g('r2') >= 0, g('r1') + 2*g('r2') >= 0,
@@ -43,7 +48,8 @@ def frac2312(n=400000, seed=2):
     return ok.sum(), np.mean(low < 0)
 if __name__ == '__main__':
     c = point(); v = V4(c, M((1, 0), (0, -1)), O, O)
-    print('2506.09319 couplings', {k: str(x) for k, x in c.items()}); print('inside every printed limit:', limits(c), '  V4 at diag(1,-1), no triplets =', v, '=', float(v))
+    print('2506.09319 couplings', {k: str(x) for k, x in c.items()}); print('inside every printed limit on the quartic couplings:', limits(c), '  V4 at diag(1,-1), no triplets =', v, '=', float(v))
+    print('but not inside eq. (5.4): mu3^2 = %.2g GeV^2 at v_R = 10 TeV, printed range 0 to %.2g' % (mu3sq(c), 4*np.pi*246**2))
     g = np.random.default_rng(1); n = 400000; q = np.linspace(0, 1, 21)
     s = {k: np.interp(g.random(n), q, t) for k, t in QUANTILES.items()}
     for name, l1 in (('l1 = 0.129 + a1/(4 r1), as printed', .129 + s['a1']/(4*s['r1'])), ('l1 = 0.129 + a1^2/(4 r1), as the mass matrix gives', .129 + s['a1']**2/(4*s['r1']))):

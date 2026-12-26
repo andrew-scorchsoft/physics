@@ -46,3 +46,16 @@ Every rank-two example mixes whole and half-integer spin, even among gauge boson
 Searched SO(8,C) and SO(14,C) gravi-weak models, SL(12,C) and similar with Pati-Salam, and spin-statistics in SL(2N,C). Nothing found that states these results. 2511.19210, section 7, notes the spin problem for antisymmetric SL(10,C) and SU(11)-type sets with V = Lorentz x SU(N). Credited.
 
 **Status:** finished, waiting for a referee.
+
+## 8. After the referee, 26 December 2026
+
+An AI referee read the proofs line by line and wrote its own code ([REFEREE.md](REFEREE.md)). Verdict: holds with changes. A third AI agent checked each correction, reran the referee's scripts and applied all nine.
+
+- **Section 6 above is wrong in one place.** "Requiring the right spins kills rank two completely" needs both rules: whole-number spin for gauge bosons, and only half-integer-spin multiplets for fermions. "Every rank-two example mixes" spins is also wrong, because the SL(64,R) one doesn't. With the first rule alone, SL(32,C) with 28V + Λ²V* has 28 families (rerun, cubic sum 0). README row marked FALSE and replaced.
+- The referee's replacement (first rule alone means N is even) is in PROOF.md as a remark. The correcting agent read the argument and agrees, but no fresh referee has.
+- PROOF CHANGE in Theorem 3, case 2: spreads of weights instead of largest weights. PROOF CHANGE in Theorem 8, shape I: the lepton doublet fixes γ = ±3, which rules out equal charges.
+- "Anomaly-free" added to the literal reading of T17-101. V x V-bar in the SL(12,C) set stated as one complex field.
+- Credits added after opening the papers: 0905.2658, 0909.4537 and 1809.03533. The key step of Theorem 1 is now marked KNOWN.
+- No script changed. `verify.py` rerun, all pass.
+
+**Status:** refereed by AI and corrected. No specialist has read it.
