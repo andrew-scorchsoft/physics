@@ -3,18 +3,18 @@
 
 [[direction]]
 id = "D01"
-title = "Prove how compact a stable star can be"
+title = "Prove how compact a star can be when sound is slower"
 status = "active"
 importance = 4
-tractable = 2
+tractable = 3
 checkable = 5
 data = 4
 novel = 3
 fit = 4
-question = "Is 0.354 really the limit for any stable star in which sound is slower than light?"
-why = "Astronomers use the limit, but we've only found it described as unproven. A proof would mean anything more compact can't be an ordinary star."
-first = "Put a trial function into Chandrasekhar's stability test, as G07 does for black branes."
-kill = "A stable, causal star above the limit, or an existing proof. A December 2026 search found no proof, but others are working on it."
+question = "If sound inside a star never passes a given speed, how compact can the star be and stay stable?"
+why = "It would turn a star's measured size and mass into a minimum speed of sound inside it. The answer when sound can reach light speed has already been claimed by Maeda (see C02)."
+first = "Prove the case where the squared speed of sound is at most 1/3 of light's. Our calculations give a limit of about 0.271."
+kill = "A stable star above the limit, or an earlier proof for slower sound."
 from = ["G07", "R23", "C02"]
 notes = "explorations/star-compactness"
 

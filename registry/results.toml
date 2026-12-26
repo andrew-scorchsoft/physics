@@ -177,7 +177,7 @@ exploration = "explorations/star-compactness"
 status = "numerical"
 claim = "An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed)."
 why = "Zero-frequency radial stability test with 6 or 12 adjustable sound speeds."
-weak = "A search, not a proof."
+weak = "A search, not a proof. Maeda posted a proof for sound up to light speed before we started (see C02)."
 
 [[result]]
 id = "R24"

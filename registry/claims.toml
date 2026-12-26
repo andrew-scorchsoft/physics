@@ -15,7 +15,7 @@ strength = "numerical"
 finding = "Matter with a strong phase transition can make a second family of lighter, smaller, stable stars that are more compact. If every stable star counts, the conjecture fails."
 evidence = ["R24"]
 fair = "All the models in their own sample obey it, and realistic counterexamples look rare. It may still hold within a single connected family of stars."
-prior = "We weren't first. A clean counterexample was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026, before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture."
+prior = "We weren't first. [Dylan Liu](https://doi.org/10.5281/zenodo.23432934) had already reported a twin star that breaks the conjecture by 18%. A simpler example was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026. Both came before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture."
 check = "Run `python tools/checks/heaviest_star.py`. It works through the example from the key-problems repo using our own code."
 change = "An error in the second family's stability test, or a scope that excludes separate stellar families."
 
@@ -30,8 +30,8 @@ verdict = "supported"
 strength = "numerical"
 finding = "Our search over equations of state never beat it."
 evidence = ["R23"]
-fair = "This is support, not proof. We looked for a published proof and didn't find one, though we couldn't open every older paper."
-prior = "[Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137) also say a rigorous proof is missing. The best proved limit we found is 3/7, about 0.429, from [Heinzle (2007)](https://arxiv.org/abs/0708.3352)."
+fair = "Our search is support, not proof. Maeda's proof is computer-assisted and hasn't been refereed, and we haven't checked it."
+prior = "**Correction, 26 December 2026:** this page first said we'd found no proof. We'd missed one. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted a proof of this limit on Zenodo on 13 December 2026. In 2018, [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) had described a rigorous proof as missing."
 change = "One stable, causal star above the limit."
 
 [[claim]]
