@@ -1,0 +1,23 @@
+ok   4 x loss x wave noise = response^2                                             7.00861e+49  (want 7.00861e+49)
+ok   least noise gives the published heat formula (2109.14980)                      1e-10  (want 1e-10)
+ok   wave part of a traceless stress, averaged: 2/5                                 0.400629  (want 0.4)
+ok   wave part of v v, averaged: 4/15                                               0.266793  (want 0.266667)
+ok   every layout tried lies above the layout constant 3.33                         {3: 215.0, 4: 250.7, 5: 323.3, 7: 531.4}
+ok   best N(k) for a Gaussian atom (3 widths = 3 A) lies above the any-layout floor 10^53.4 against 10^50.0
+ok   hydrogen radial integral, closed form against quadrature                       2.24291  (want 2.24291)
+ok   hydrogen strengths, bound + free, add up to <r^4> = 22.5                       22.5014  (want 22.5)
+ok   deuteron strengths add up to <r^4> = 3/(2 kappa^4)                             5.2129e-58  (want 5.2129e-58)
+ok   GR emission 3d to 1s in hydrogen, against the published 5.7e-40 per s          5.70467e-40  (want 5.7e-40)
+ok   product at the best N equals the floor                                         0.106909  (want 0.106909)
+ok   400 random N(w,k), with and without dips, all lie above it                     closest 1.29 times
+ok   energy of a mode after t is t x (N averaged over the line)                     1.00786  (want 0.999375)
+ok   p^2 noise, power 0.5: (steady noise)(loss) >= log^2 and grows                  4e+12
+ok   p^2 noise, power 1.0: (steady noise)(loss) >= log^2 and grows                  3.05e+03
+ok   p^2 noise, power 1.5: (steady noise)(loss) >= log^2 and grows                  4e+12
+ok   shared N(k), 3 angstroms: powers of ten too much                               49.9948  (want 50)
+ok   wave part only, 370 km/s, 3 angstroms                                          37.9614  (want 38)
+ok   xenon, dip half as wide as the frequency                                       63.7355  (want 63.7)
+ok   xenon, any N(w,k) at all                                                       28.867  (want 28.9)
+ok   deuteron, dip half as wide as the frequency                                    74.9133  (want 74.9)
+ok   deuteron, any N(w,k) at all                                                    37.8995  (want 37.9)
+all ok
