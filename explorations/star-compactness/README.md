@@ -1,5 +1,7 @@
 # How compact can a stable star be?
 
+**D01 is finished: read [G08](../../papers/gravity/gravity-08).** These are the working notes from before that paper.
+
 Working notes for [D01](../../DIRECTIONS.md#d01) and [D02](../../DIRECTIONS.md#d02). AI-derived and not reviewed by a specialist.
 
 **Why this problem.** Gravity 07 used stability plus a trial function to limit the speed of sound in model black branes. Neutron stars have the same structure (Chandrasekhar's radial stability form), they are real, and experts quote an unproved limit.

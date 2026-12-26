@@ -1,0 +1,346 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How compact can a star be if sound is slow?},pdfauthor={Andrew Ward},pdfsubject={Compactness limits for stable relativistic stars with capped sound speed}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Stars and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 08}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+
+\newcommand{\op}{\mathcal L}
+\newcommand{\Sop}{\mathsf H}
+\newcommand{\vb}{v_{\mathrm B}}
+\newcommand{\vv}{\vb^2}
+\newcommand{\Lop}{L}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 08\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+How compact can a star\\be if sound is slow?\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A computer-assisted limit for stable stars\\with a capped speed of sound\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+\vspace{6mm}
+\tight
+A star's compactness is $C=GM/Rc^2$. Suppose the squared speed of sound inside a star never exceeds a fraction $s$ of the speed of light squared, so that $0\le \D p/\D\varepsilon\le s$ in units with $c=1$. How compact can the star be and still be stable? For $s=\tfrac13$ we give a computer-assisted proof of the exact answer:
+\[
+ \boxed{\;C<C_\ast(\tfrac13)=0.27073365\ldots\;}
+\]
+$C_\ast(s)$ is the compactness of the stiffest star the cap allows, $p=s(\varepsilon-\varepsilon_0)$, at the edge of stability. No other star reaches the limit, and stable stars come as close to it as desired.
+
+For every $s$ between $\tfrac13$ and $1$ we also enclose the largest possible compactness between two proved values that differ by at most $0.0072$ (Table~1). Read backwards, the table turns compactness into sound speed. A stable star with $C\ge0.30617$, for example, must have $c_s^2>\tfrac12$ somewhere inside, whatever it is made of. The star must be a non-rotating perfect fluid, and any sudden change of phase must be fast (Section~1).
+
+The value $\tfrac13$ matters because it is the squared speed of sound in a gas of massless particles that don't interact. Whether dense matter in neutron stars exceeds it is an open question~\cite{bs}.
+
+\tagline{\textbf{Status.} AI systems developed the argument, wrote the code and checked the proof. No specialist has reviewed it. The case $s=1$ isn't new: in mid-December 2026 Yukie Maeda posted a proof with the exact constant, under a closely related stability condition~\cite{maeda}. We found no earlier proof for stable stars with $s<1$, but our search cannot rule one out.}
+
+\newpage
+\section{The stars and the main results}
+We set $G=c=1$ and consider static balls of perfect fluid with $p=p(\varepsilon)$, $\varepsilon>0$, finite central values and a finite radius $R$. Where $\varepsilon(p)$ is smooth we assume $0\le\D p/\D\varepsilon\le s$. The density may also drop suddenly at a given pressure, as it does at a phase boundary. Radial perturbations follow the same $p(\varepsilon)$, and matter crossing a phase boundary converts quickly compared with the oscillation. Under these assumptions the density cannot increase outwards.
+
+With $x=\log r$ and $m$ the mass inside $r$, define
+\[
+ v=\frac mr,\quad y=4\pi r^2p,\quad z=4\pi r^2\varepsilon,\quad w=y+z,\quad E=\frac1{1-2v},\quad g=(v+y)E .
+\]
+Let $\xi$ be the radial displacement of the zero-frequency mode that is regular at the centre, $\zeta=r^2e^{-\nu}\xi$ (with $g_{tt}=-e^{2\nu}$), and
+\[
+ X=\frac{\D p}{\D\varepsilon}\frac{\D\log\zeta}{\D x}=-\frac{r\,\Delta p}{(\varepsilon+p)\,\xi},
+\]
+where $\Delta p$ is the change in pressure following the fluid. With $k=\D\varepsilon/\D p\ge k_0=1/s$, the structure and mode equations become
+\begin{equation}\label{flow}
+\begin{aligned}
+ v'&=z-v,\qquad y'=2y-wg,\qquad z'=2z-kwg,\\
+ X'&=-g^2-(4v+2y)E+X(3-g-wE)+kX(g-X),
+\end{aligned}
+\end{equation}
+where a prime is $\D/\D x$. Near the centre $kX\to3$.
+
+\sub{Stability}
+When $X=0$ equation~(\ref{flow}) gives $X'<0$, so $X$ can cross zero only downwards. If $X$ reaches zero inside the star, the star is unstable. If $X>0$ throughout the inside, we call it \emph{stable} if $\Delta p\ne0$ at the surface and \emph{marginal} if $\Delta p=0$ there. When the surface density is positive, Sturm theory makes this the usual condition: the lowest squared frequency is positive for a stable star and zero for a marginal one~\cite{chandra,btm}. When the surface density is zero, we take it as the definition.
+
+\sub{Density drops}
+Let $k$ grow without limit across a thin layer. Then $v$ and $y$ stay fixed and the state moves along
+\[
+ d=(0,\,0,\,-wg,\,X(g-X))\quad\text{in the variables }(v,y,z,X).
+\]
+A drop is a finite move along $d$. This is the junction condition for fast conversion~\cite{pereira}. We write $k\,\D x=k_0\,\D x+\sigma$, where $\sigma\ge0$ is a measure that includes the drops.
+
+\sub{Results}
+\textbf{Theorem 1.} \emph{Let $s=\tfrac13$. Every stable star has $C<C_\ast$, where $0.270733651283<C_\ast<0.270733651333$. A marginal star has $C\le C_\ast$, with equality only for the star $p=\tfrac13(\varepsilon-\varepsilon_0)$ whose surface value of $X$ first reaches zero as its central pressure grows.}
+
+\textbf{Theorem 2.} \emph{Let $S(s)$ be the supremum of $C$ over stable stars with cap $s$. Then $S$ does not decrease with $s$, and $S(s_i)$ lies between the two values in each row of Table~1. If $s_i<s<s_{i+1}$, then $S(s)$ lies between the lower value in row $i$ and the upper value in row $i+1$.}
+
+The second statement of Theorem~2 follows from the first because a star with cap $s$ also satisfies every larger cap. The same fact gives the reading of Table~1 in terms of sound speed: a stable star with $C$ at or above the upper value for $s_i$ must have $\sup c_s^2>s_i$.
+
+
+{\small\color{ink}\textbf{\sffamily Table 1.} Proved limits on the compactness of stable stars. The upper values are strict limits for all stable stars with that cap. Specific stable stars reach the lower values. For $s=1$ Maeda gives the exact value~\cite{maeda}.\par}
+\begin{center}\small
+\begin{tabular}{@{}ccc@{\hspace{14mm}}ccc@{}}\toprule
+Cap $s$&Lower&Upper&Cap $s$&Lower&Upper\\\midrule
+$1/3$&0.2707336&0.2707337&0.56&0.314905&0.315106\\
+0.35&0.275219&0.275420&0.6&0.320142&0.320343\\
+0.37&0.280252&0.280453&0.64&0.324899&0.325099\\
+0.4&0.287169&0.287370&0.68&0.329241&0.329442\\
+0.43&0.293428&0.293629&0.73&0.334168&0.334369\\
+0.455&0.298208&0.298409&0.8&0.340281&0.340482\\
+0.48&0.302641&0.302842&0.86&0.344916&0.345116\\
+0.5&0.305964&0.306164&0.93&0.349741&0.349941\\
+0.53&0.310613&0.310814&1&0.354042&0.354242\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{minipage}{\linewidth}\centering\includegraphics[width=.94\linewidth]{limits.pdf}\par\raggedright
+\figcap{1}{The limit on compactness as the cap on sound speed rises. The shaded steps are the range allowed by Theorem~2. The curve is a double-precision calculation, and we have proved that it is the limit only at $s=\tfrac13$. The diamond at $s=1$ is the value from Maeda's proof, which is also unrefereed. The dashed line uses the central mass and radius for PSR~J0740+6620 from~\cite{salmi}.}
+\end{minipage}
+
+\sub{Current measurements}
+The heavy pulsar PSR~J0740+6620 has a mass near $2.07$ solar masses and a radius near $12.5$~km~\cite{salmi}. Those central values give $C\approx0.245$, below every limit in Table~1. The table therefore says nothing about the sound speed in that star. A star of two solar masses would need a radius under about $10.9$~km to pass the first row.
+
+\bigskip\section{Completing a star with the stiffest matter}
+\textbf{Lemma 1 (reachable states).} \emph{At every radius inside a star, as long as $X>0$ so far,}
+\[
+ v\ge\tfrac13z,\qquad z\ge k_0y,\qquad y(1-q)<v(3q-1)\ \text{ with }q=\sqrt{1-2v},\qquad X\le\max(3s,g).
+\]
+\emph{In particular $v<\tfrac49$.}
+
+\emph{Proof.} The first inequality holds because density does not increase outwards. The second integrates $\D p/\D\varepsilon\le s$ from the surface. The third is Buchdahl's argument~\cite{buchdahl} applied to the ball inside $r$, whose central pressure is finite. For the last, $X\to3/k\le3s$ at the centre. Where $X=g$, equation~(\ref{flow}) gives $(X-g)'=-wE(1+2g)<0$ for every $k$. Where $X=3s\ge g$ and $k\ge k_0$, it gives $X'\le-g^2-3sg-3swE+(y-v)E<0$, since $3sw\ge3y$. A drop moves $X$ towards $g$, never past it. $\square$
+
+We call states that satisfy Lemma~1, with $X>0$, \emph{reachable}.
+
+\sub{The completion}
+Fix a star and a radius. Keep the star inside that radius, and continue outwards with $k=k_0$ until the pressure vanishes. We call this composite star the \emph{completion}. It has cap $s$ and a finite radius, because $\varepsilon>p/s$ before the surface of any star of finite radius. Let $C_T$, $X_T$ and $z_T$ be its surface values, and let
+\begin{equation}\label{J}
+ J=\frac{Xw}{g-X},\qquad M=\frac{J}{J+J_0}\quad(J_0>0\text{ a constant}).
+\end{equation}
+$J$ does not change along $d$, so it is the natural stability variable at a density drop. Its own equation does not contain $k$. For $C$ below $C_\ast$ the stiffest stars have $M>0$ near the limit, and $M=0$ at the edge of stability.
+
+At the centre the completion is the star $p=s(\varepsilon-\varepsilon_0)$ with the same central pressure and density, which we call a \emph{linear star}. This also holds if $k$ is unbounded near the centre. The regular mode has $J/w\to-1$ there, and the outward flow of $(v,y,z,J)/r^2$ with $k=k_0$ damps small errors in $v$ and $J$. At the surface the completion is the star itself, because the matter it adds is never thicker than what is left of the star.
+
+\textbf{Lemma 2.} \emph{Move the radius outwards along the star. Any smooth function $F$ of the completion's surface values obeys}
+\begin{equation}\label{move}
+ \D F_T=\sigma\;d\cdot\nabla F_T ,
+\end{equation}
+\emph{where $\nabla F_T$ is the gradient with respect to the state at that radius.}
+
+\emph{Proof.} $F_T$ is constant along the flow with $k=k_0$. Equation~(\ref{flow}) differs from that flow by $(k-k_0)d$. $\square$
+
+So completion turns the problem into one about the direction of (\ref{move}) on a well-chosen boundary.
+
+\bigskip\section{A barrier that stable stars cannot cross}
+\begin{minipage}{\linewidth}\centering\includegraphics[width=.94\linewidth]{barrier.pdf}\par\raggedright
+\figcap{2}{The barrier for $s=\tfrac13$. The dots are the stable stars with $0\le M\le1.6$ from 3,000 random layered stars, solved with a separate program. Softening part of a stable star can raise the compactness of its completion, but it can't push the completion across the barrier.}
+\end{minipage}\medskip
+
+Choose a function $c$ of $J$ that is largest at $J=0$, decreases as $J$ grows, and continues through $J=\pm\infty$ (where $X=g$) to negative $J$. We need continuity everywhere except between $J=0^-$ and $J=0$. That cut does no harm: if $-z_T<J<0$ then $X_T<0$, so a completion with $X_T\ge0$ and $z_T>0$ cannot approach $J=0$ from below. We write $c(M)$ for the same function. Let $\mathcal G$ be the set of surface values for which either $\zeta$ has a zero or $X_T<0$ (the completion is unstable), or $C_T\le c(M_T)$. Its boundary at reachable values has two sheets:
+\[
+ \text{Sheet I: } X_T=0,\ \ c(0)\le C_T\le\tfrac49;\qquad\quad
+ \text{Sheet II: } C_T=c(M_T),\ \ 0\le X_T\le\max(3s,g).
+\]
+On each sheet $0<z_T\le3C_T$. Let $\Phi$ be a function that vanishes on the sheet and increases out of $\mathcal G$. Where two smooth pieces of the boundary meet, we use one $\Phi$ for each piece and require the condition below for both. Starting from a point of the boundary, follow equation~(\ref{flow}) with $k=k_0$ \emph{inwards} for a distance $t$ in $\log r$ and let
+\[
+ P(t)=-\,d\cdot\nabla\Phi_T
+\]
+be evaluated there. The gradient obeys the linear adjoint equation along the trajectory.
+
+\textbf{Proposition 3.} \emph{Suppose that from every boundary point the inward trajectory leaves the reachable set at some finite $t_1$, and that $P>0$ for $0<t\le t_1$. Then every stable star has $C\le c(0)$.}
+
+\emph{Proof.} Suppose the completion's surface values lie on the boundary when the star's radius is at distance $t$ below the completion's surface. The states between the two are reachable, because the completion is itself a star with $X>0$. So $t<t_1$ and $P>0$. By (\ref{move}), $\D\Phi_T=-P\sigma\le0$ there and at nearby values. The surface values therefore cannot leave $\mathcal G$.
+
+It remains to show that they start in $\mathcal G$. At the centre the completion is a linear star. A linear star is its own completion at every radius, so its inward trajectory never leaves the reachable set. It therefore cannot lie on the boundary. Linear stars form a continuous family that starts with weak stars. For those $C\to0$ and $J\to0^-$, and $c$ stays above $0.05$ there, so they lie in $\mathcal G$. Hence all linear stars do. A stable star therefore ends in $\mathcal G$ with no zero of $\zeta$ and $X_T>0$, which leaves only $C=C_T\le c(M_T)\le c(0)$. $\square$
+
+\sub{The barrier we use}
+$c$ is piecewise linear in $M$ on a range $0\le M\le M_v$ with $M_v>1$, which covers $J\ge0$ and $J\le J_v<0$. For $J_v\le J<0$ it is a polynomial in $J$. For $s=\tfrac13$ we take $J_0=0.6$ and the vertices
+\begin{equation}\label{barrier}
+ (M,c)=(0,C_\ast),\quad(0.5,\,0.2595),\quad(1.6,\,0.2269).
+\end{equation}
+At $M=1.6$, where $J=J_v=-1.6$, the line meets the polynomial $0.2269-0.0336h+0.0274h^2-0.0342h^3-0.0066h^4$ with $h=J-J_v$, which we use for $-1.6\le J<0$. The archive lists the barriers for the other caps. Their apex is $C_\ast(s)+2\times10^{-4}$, rounded to six places.
+
+\sub{What the computer checks}
+The hypothesis of Proposition~3 concerns a three-parameter family of trajectories: two parameters on each sheet, then $t$. We cover the sheets with overlapping tiles. For each tile we enclose the trajectory and its adjoint with interval arithmetic and Taylor models, bound every rounding and truncation error, and split the tile if the enclosure is too wide. Three limits need regularised variables: $z_T\to0$, $X_T\to g$, and $|J|\to\infty$. At $t=0$, $P$ vanishes identically, and we bound its first or second derivative instead.
+
+For the upper values in Table~1 the exit distances are finite, all tiles pass, and Proposition~3 applies as it stands. Each lower value is an enclosed linear star with $X_T>0$ whose cap is $10^{-6}$ below the stated one. This proves Theorem~2 apart from the row $s=\tfrac13$.
+
+\bigskip\section{The exact limit at one third}
+With $c(0)=C_\ast$ the linear star at the edge of stability lies on the boundary itself. Its inward trajectory never leaves the reachable set, so Proposition~3 needs one more step. We stop trajectories that enter a small box near the centre,
+\[
+ \mathcal W:\quad 0.0120\le z\le0.0139,\ \ 0.262\le\tfrac yz\le0.264,\ \  0.329\le\tfrac vz\le0.3465,\ \  0.98\le X\le1.006 .
+\]
+The computer check then shows that every inward trajectory from the boundary keeps $P>0$ until it leaves the reachable set or enters $\mathcal W$.
+
+\textbf{Lemma 4 (near the centre).} \emph{Take a reachable state inside a star with $v\le0.03$, and let $v_L(y,z)$ and $X_L(y,z)$ belong to the linear star that passes through the same $(y,z)$. Then $v\ge v_L$. If also $v-v_L<0.0099$, then $X\le X_L$. If $v=v_L$, the star is exactly linear inside that radius.}
+
+\emph{Proof.} The function $v_L$ is well defined because the ratio $y/z$ falls along a linear star, and at fixed $z$ it increases with its central value. Put $D=v-v_L$. Subtracting the flows gives
+\[
+ \D D=-(1-\eta)D\,\D x+wg\,\frac{\partial v_L}{\partial z}\,\sigma ,
+\]
+where $\eta$ is small and $\partial v_L/\partial z>0$. Since $D\to0$ at the centre, $D\ge0$, and $D=0$ only if $\sigma=0$ all the way in.
+
+Let $T=X_L-X-f(D)$ with $f(D)=\tfrac12D(1-D^2/D_0^2)$ and $D_0=0.0099$. Wherever $T\le0$, the flows give $T'\ge\tfrac32|T|$, and the terms in $\sigma$ are non-negative. If $T$ were negative somewhere, it would diverge exponentially towards the centre, but it is bounded. So $T\ge0$. If the star has a denser core with $v>0.03$, it returns to $v=0.03$ with $z\le v$. There $D>D_0$, $f<0$ and $T>0$, so the argument restarts. Interval arithmetic verifies the constants, including the bounds on the derivatives of $v_L$ and $X_L$, over the whole range. $\square$
+
+\textbf{Lemma 5 (signs in the box).} \emph{Let $\Psi_\kappa=C_T+\kappa M_T$ as a function of the state in $\mathcal W$. Here $\kappa$ is minus the slope of the first segment of (\ref{barrier}), which is $0.02247$ to four figures, and $\hat\kappa=0.031$. For both values $\partial\Psi/\partial v<0$ and $\partial\Psi/\partial X>0$. Along linear stars at fixed $z$, $\Psi_\kappa$ increases with $y$ and $\Psi_{\hat\kappa}$ decreases.}
+
+This is a direct interval check. The box $\mathcal W$ contains the linear star through each of its $(y,z)$, and contains the critical linear star for the whole range of $z$.
+
+\sub{Proof of Theorem 1 for stable stars}
+Let a reachable state $U$ in $\mathcal W$ have surface values with $X_T\ge0$ and $M_T\ge0$, and let $L$ be the linear star through the same $(y,z)$. In $\mathcal W$ we have $D<2\times10^{-4}$, so Lemma~4 gives $v\ge v_L$ and $X\le X_L$. Lemma~5 then gives $\Psi(U)\le\Psi(L)$ for both slopes, with equality only if $U=L$. Compare $L$ with the critical linear star, where $\Psi_\kappa=\Psi_{\hat\kappa}=C_\ast$:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item If $L$ has the smaller $y$, then $\Psi_\kappa(U)\le\Psi_\kappa(L)<C_\ast$.
+\item If $L$ has the larger $y$, then $\Psi_\kappa(U)\le\Psi_{\hat\kappa}(U)\le\Psi_{\hat\kappa}(L)<C_\ast$, using $M_T\ge0$.
+\end{itemize}
+For $X_T\ge0$ the interval enclosures over $\mathcal W$ give $0\le M_T<0.03$, so only the first segment of (\ref{barrier}) matters. Either way the surface values lie in $\mathcal G$. They lie on its boundary only if $U$ is on the critical linear star.
+
+Now repeat the proof of Proposition~3. If the surface values reach the boundary when the star's radius is at distance $t$, there are two cases. Either the completion has not entered $\mathcal W$ by then, so $P>0$ and the values cannot leave $\mathcal G$, or it passes through $\mathcal W$ and the result above applies. Linear stars also start in $\mathcal G$: the family can touch the boundary only at the critical star, and just beyond that star it is back inside $\mathcal G$. So every stable star ends with $C\le c(M)$. Since $\Delta p\ne0$ means $J\ne0$ at the surface, and $c$ is largest only at $J=0$, we get $C<C_\ast$. $\square$
+
+Linear stars just short of the critical one are stable and have $C$ as close to $C_\ast$ as desired. The limit is therefore the best possible.
+
+\sub{Marginal stars}
+For a marginal star $J=0$ at the surface. For small $t$ and small $J$, the values of $P$ for $J$ and $C$ are
+\begin{equation}\label{PJ}
+ P_J=\frac{2C(1-C)+J}{(1-2C)^2}\,Jt+\Big[\frac{Cz_T(21C^2-30C+10)}{(1-2C)^3}+O(J)\Big]t^2+\dots,\qquad
+ P_C=\frac{C^2}{1-2C}\,t+\dots
+\end{equation}
+The square bracket is positive at $J=0$ for $C<0.529$. Hence $P_J\ge-\mathrm{const}\cdot t\,|J|$ near the surface. This estimate is uniform as $z_T\to0$, because the flow is smooth in $(v,\,y/z_T,\,z/z_T,\,J)$.
+
+The integral $\int t\,\sigma$ is finite. To see this, put $Q=z-k_0y$ and $\rho=Q/w$. Then $wg\,\sigma=2Q\,\D x-\D Q$ and $\rho'=(1+k_0)g\rho$ along the completion, with $\rho=1$ at its surface. So $t\le\log(1/\rho)/[(1+k_0)\min g]$. The integral is then bounded using $\rho\log(1/\rho)\le1-\rho=(1+k_0)y/w$ after an integration by parts. So $J_T$ cannot rise to zero through values with $X_T<0$. A marginal star's completion must approach $J=0$ with $X_T\ge0$, where $C_T\le c(M_T)$. This gives $C\le C_\ast$.
+
+If $C=C_\ast$, then $\Psi_\kappa\le C_\ast$ just inside the surface. But (\ref{PJ}) makes $\Psi_\kappa$ strictly decrease outwards there unless $\sigma=0$. So $\sigma=0$ near the surface and the completion has the critical surface values. Following the star inwards, $P>0$ keeps $\sigma=0$ until the state lies in $\mathcal W$. The result above then makes the whole interior linear. $\square$
+
+\bigskip\section{Links to other physics}
+\sub{A collapsing cloud and a neutron star}
+The critical linear star has a well-known relative. When $s$ is small, gravity in the star is Newtonian. The equation of state $p=s(\varepsilon-\varepsilon_0)$ then describes a gas at one temperature, with pressure $s\varepsilon$, squeezed by a constant outside pressure $s\varepsilon_0$. The surface condition $\Delta p=0$ says that this outside pressure stays fixed. That is the problem Bonnor~\cite{bonnor} solved for interstellar gas. His critical cloud, the Bonnor--Ebert sphere, is the most compressed one that can resist collapse. Astronomers use it as a simple model of the dense gas cores that form stars.
+
+So as $s\to0$ the critical star should become the critical cloud, whose centre is $14.04$ times as dense as its edge and which has $GM/(R\,c_s^2)=2.4345$. Our numbers agree. At $s=0.001$ the star has a density ratio of $13.97$ and $C_\ast/s=2.420$, and both approach the cloud's values as $s$ falls (Figure~3). At $s=\tfrac13$ relativity has reduced them to $4.81$ and $0.812$.
+
+\begin{minipage}{\linewidth}\centering\includegraphics[width=.97\linewidth]{cloud.pdf}\par\raggedright
+\figcap{3}{One family joins a gas cloud about to form a star to the most compact stars with a given sound speed. The curves are double-precision calculations for the critical linear star.}
+\end{minipage}\medskip
+
+The two collapses are therefore the same instability in weak and strong gravity. In both, extra weight wins once the pressure can no longer rise fast enough. Chavanis~\cite{chavanis} has explored the wider analogy between isothermal spheres and neutron stars. We haven't seen this particular limit written down, but it follows quickly from known results and we claim no priority for it. It also suggests a question: does the critical cloud have the largest $GM/(R\,c_s^2)$ of any stable cloud whose squared sound speed is capped? Theorem~1 answers the strong-gravity version of that question at $s=\tfrac13$.
+
+\sub{Light rings}
+Light can circle outside a star's surface only if $R\le3GM/c^2$, or $C\ge\tfrac13$. Table~1 then has a direct consequence: \emph{a stable star that sits inside its own light ring must have $c_s^2>0.68$ somewhere.} Stable stars with cap $0.73$ can do it. The linear star first does so at $s\approx0.7211$. Without the stability condition the threshold is $0.6235$~\cite{cab2}. Objects with light rings matter because they could imitate some signals of black holes.
+
+\sub{Is the number itself special?}
+Probably not. We compared $C_\ast(\tfrac13)$ with 71,750 simple combinations of $\pi$, $e$, $\ln2$, $\sqrt2$ and similar constants. The closest misses by $5\times10^{-5}$, which is a worse match than random numbers usually give. The value $2/e^2=0.27067\ldots$ looks close but misses by $6\times10^{-5}$, far more than the uncertainty in $C_\ast$. The link to other physics lies in the instability, not in the digits.
+
+\bigskip\section{How we checked it}
+\begin{center}\small
+\begin{tabular}{@{}p{.24\linewidth}p{.70\linewidth}@{}}\toprule
+Check&Result\\\midrule
+Main computation&$s=\tfrac13$, exact apex: all 53 starting tiles pass. The other 17 caps in Table~1 pass too.\\
+Tile coverage&A separate script confirms that the tiles cover both sheets for every cap. Random sampling by a referee found no gap.\\
+Independent rebuild&A second AI agent wrote its own program from the statement alone, using the CAPD library~\cite{capd}. It confirmed the hypothesis of Proposition~3 for $c(0)=0.27074$ at $s=\tfrac13$ (33,061 tiles) and $c(0)=0.35405$ at $s=1$ (106,343 tiles). It has also confirmed the upper values in Table~1 for $s=0.4$, $0.43$, $0.5$, $0.56$, $0.6$ and $0.8$.\\
+Hostile referee&A third agent tried to break the argument and the code. It found no fatal error. It found one gap in the code, slivers about $5\times10^{-17}$ wide between tiles. We closed the gap and reran the tiles. It also found three steps in Section~4 that needed repair, and the text above includes the repairs.\\
+Arithmetic&The interval operations agreed with exact fractions in random tests. More than 35,000 separately computed trajectories all lay inside their enclosures.\\
+Attack&3,860 layered stars tuned to the edge of stability at $s=\tfrac13$ all stayed below $C_\ast$. The closest came within $4\times10^{-9}$.\\
+Separate star solver&Reproduces $C_\ast(\tfrac13)=0.2707336513$ and gives $0.3540424896$ at $s=1$. Maeda's value is $0.3540424895\ldots$\\
+Cold read&A fourth agent read the finished paper without seeing our notes. It found no fatal error, but it did find a false last digit in an earlier form of Theorem~1 and several steps that needed clearer wording. All are corrected here. Section~5 was added after this read.\\
+Negative control&The code does not certify a barrier whose apex is below $C_\ast$.\\\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{What the result does not cover}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Slow phase conversion.} The stability condition at a density drop is then different, and $X$ has no upper bound. Small slow drops in the critical star did not beat the limit in our numerical tests, but we have no proof.
+\item \textbf{Rotation, magnetic fields, elastic crusts and anisotropic pressure.}
+\item \textbf{Matter whose composition cannot adjust during an oscillation.} We assume that perturbations follow the same $p(\varepsilon)$ as the star.
+\item \textbf{The exact limit for every $s$.} We expect it to be $C_\ast(s)$ throughout. We prove that only at $s=\tfrac13$, and our method reproduces Maeda's constant at $s=1$.
+\item \textbf{Formal verification.} The proof depends on interval programs that have been tested and partly rebuilt, but not formally verified. The independent rebuild covers $c(0)=0.27074$, not the exact constant.
+\end{itemize}
+
+\sub{What to check first}
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item The proof of Proposition~3, especially why the completion's states are reachable.
+\item Lemma~4, which carries the step from $0.27074$ to the exact limit.
+\item The programs \code{sharp2.cpp} and \code{sharp3.cpp}, or a fresh rebuild of them.
+\end{enumerate}
+A single stable star above a value in Table~1 would show that something is wrong.
+
+\bigskip\section{Relation to earlier work}
+Buchdahl~\cite{buchdahl} proved $C<\tfrac49$ for any perfect fluid whose density does not increase outwards. Lindblom~\cite{lindblom} and Haensel, Lasota and Zdunik~\cite{hlz} studied how large the redshift of a neutron star can be. The value $0.354$ for stable stars with $s=1$ comes from the stiffest equation of state~\cite{ksf}. Zhao and Lattimer~\cite{zl} describe it as conjectured. Urbano and Veerm\"ae~\cite{uv} state the conjecture for every cap, with the linear star as the extreme case, and say that a rigorous proof is missing. The numbers $C_\ast(s)$ for smaller caps are therefore not new: Zhao and Lattimer list $0.2708$ at $s=\tfrac13$ and $0.3060$ at $s=\tfrac12$. What is new here is the proof.
+
+Maeda has since posted two computer-assisted proofs for $s=1$. One gives $C\le0.36376$ without assuming stability~\cite{maeda0}. The other gives $C\le0.354042\ldots$ under a reference stability condition~\cite{maeda}. For stars whose perturbations follow their own equation of state, the record assumes that $\D p/\D\varepsilon$ is bounded below near the centre. It covers some slow conversions that we don't. We haven't checked either proof. Our method was developed separately, and we found Maeda's work only after our first version was complete.
+
+For smaller caps, Cabrera Iglesias~\cite{cab1} gives $C\le\tfrac3{10}$ at $s=\tfrac13$ and shows~\cite{cab2} that $C<\tfrac13$ when $s<0.6234$. Both hold for smooth equations of state without assuming stability. Stability lowers the first limit to $0.27073\ldots$ These four records are also recent and unrefereed.
+
+\sub{Reproducibility}
+The programs, tile lists, results, reviewers' reports and \TeX{} source are at \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-08}{github.com/andrew-scorchsoft/physics}. The \texttt{README} gives the commands.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{bs} P. Bedaque and A. W. Steiner, \emph{Sound velocity bound and neutron stars}. \arx{1408.5116}.
+\bibitem{maeda} Y. Maeda, \emph{Radial stability of relativistic stars with sound speed at most the speed of light: the compactness bound $GM/(c^2R)\le0.35404\ldots$ under the stability condition of the reference formulation}, version 5.0. \href{https://doi.org/10.5281/zenodo.25156723}{Zenodo 25156723}.
+\bibitem{chandra} S. Chandrasekhar, \emph{The dynamical instability of gaseous masses approaching the Schwarzschild limit in general relativity}, Astrophys. J. \textbf{140}, 417 (1964).
+\bibitem{btm} J. M. Bardeen, K. S. Thorne and D. W. Meltzer, \emph{A catalogue of methods for studying the normal modes of radial pulsation of general-relativistic stellar models}, Astrophys. J. \textbf{145}, 505 (1966).
+\bibitem{pereira} J. P. Pereira, C. V. Flores and G. Lugones, \emph{Phase transition effects on the dynamical stability of hybrid neutron stars}. \arx{1706.09371}.
+\bibitem{bonnor} W. B. Bonnor, \emph{Boyle's law and gravitational instability}, Mon. Not. R. Astron. Soc. \textbf{116}, 351 (1956).
+\bibitem{chavanis} P.-H. Chavanis, \emph{Gravitational instability of finite isothermal spheres in general relativity. Analogy with neutron stars}. \arx{astro-ph/0108230}.
+\bibitem{salmi} T. Salmi et al., \emph{The radius of the high-mass pulsar PSR J0740+6620 with 3.6 yr of NICER data}. \arx{2406.14466}.
+\bibitem{buchdahl} H. A. Buchdahl, \emph{General relativistic fluid spheres}, Phys. Rev. \textbf{116}, 1027 (1959).
+\bibitem{capd} T. Kapela, M. Mrozek, D. Wilczak and P. Zgliczy\'nski, \emph{CAPD::DynSys: a flexible C++ toolbox for rigorous numerical analysis of dynamical systems}. \arx{2010.07097}.
+\bibitem{lindblom} L. Lindblom, \emph{Limits on the gravitational redshift from neutron stars}, Astrophys. J. \textbf{278}, 364 (1984).
+\bibitem{hlz} P. Haensel, J.-P. Lasota and J. L. Zdunik, \emph{Maximum redshift and minimum rotation period of neutron stars}. \arx{astro-ph/9905036}.
+\bibitem{ksf} S. Koranda, N. Stergioulas and J. L. Friedman, \emph{Upper limits set by causality on the rotation and mass of uniformly rotating relativistic stars}, Astrophys. J. \textbf{488}, 799 (1997).
+\bibitem{zl} T. Zhao and J. M. Lattimer, \emph{Tidal deformabilities and neutron star mergers}. \arx{1808.02858}.
+\bibitem{uv} A. Urbano and H. Veerm\"ae, \emph{On gravitational echoes from ultracompact exotic stars}. \arx{1810.07137}.
+\bibitem{maeda0} Y. Maeda, \emph{Relativistic stars with sound speed at most the speed of light: the sharp compactness bound $GM/(c^2R)\le B^\ast=0.36376045\ldots$}, version 2.0. \href{https://doi.org/10.5281/zenodo.24654818}{Zenodo 24654818}.
+\bibitem{cab1} E. Cabrera Iglesias, \emph{Rigorous bounds on the critical sound speed for light rings in relativistic perfect-fluid stars}. \href{https://doi.org/10.5281/zenodo.24958313}{Zenodo 24958313}.
+\bibitem{cab2} E. Cabrera Iglesias, \emph{The sharp universal sound-speed threshold for light rings in relativistic perfect-fluid stars}. \href{https://doi.org/10.5281/zenodo.25060332}{Zenodo 25060332}.
+\end{thebibliography}
+\endgroup
+\end{document}

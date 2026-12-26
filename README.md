@@ -12,6 +12,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 ## What we've found so far
 
 - **In one family of black hole models, chaos must outrun sound.** If the black hole is stable and has no charge, there's an exact minimum speed. It's our strongest result, but it covers idealised models, not all of nature. [Read G07](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf)
+- **There's a limit to how compact a stable star can be, and slower sound lowers it.** We have a computer-assisted proof for ordinary stars and ordinary gravity. The number was already known, but we haven't found an earlier proof for slower sound. [Read G08](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf)
 - **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
 - **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Others [found examples first](CLAIMS.md#c01).
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
@@ -48,6 +49,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | **G06** [Counting fast instabilities of planar black branes](papers/gravity/gravity-06/counting-fast-instabilities-of-planar-black-branes.pdf) | 🟢 Current | Count how often a field crosses zero and you know how many fast instabilities there are. | A proposed theorem for one type of field on a fixed background. The numbers agree in all 17 examples. |
 | **G06B** [Two shear readings bound horizon area and charge contribution](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf) | 🟢 Current | Two measurements limit both the size of a horizon and how much of its energy is electrical. | Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right. |
 | **G07** [Sound sets a minimum speed for chaos](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf) | 🟢 Current | In a family of black hole models, stability forces chaos to spread faster than sound. | Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature. |
+| **G08** [How compact can a star be if sound is slow?](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf) | 🟢 Current | If sound in a star never passes a set speed, the star can only be so compact before it collapses. | A computer-assisted proof for real gravity and ordinary stars, using a recognised open conjecture. No specialist has checked it. It assumes no rotation and fast phase changes. |
 <!-- papers:end -->
 
 [More on each paper](PAPERS.md), including which AI was used and how it was checked.
@@ -70,6 +72,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | [C11](CLAIMS.md#c11) | Galaxy warps limit a dark fifth force | Desmond and Ferreira (2026) | 🔁 Reproduced |
 | [C12](CLAIMS.md#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](CLAIMS.md#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
+| [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
@@ -82,7 +85,7 @@ We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Active | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
+| 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |

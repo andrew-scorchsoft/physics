@@ -467,3 +467,27 @@ terms = "LGPL with extra conditions"
 cite = "Torrado & Lewis 2021, arXiv:2005.05290"
 version = "commit b76b6fed2a6c8c5594c6f92d5058bef10079746a"
 folders = ["papers/dark-sector/observations/deep-tests/likelihood"]
+
+[[data]]
+id = "nicer-j0740"
+name = "Mass and radius of PSR J0740+6620"
+who = "Tuomo Salmi and colleagues, using NICER and XMM-Newton"
+url = "https://arxiv.org/abs/2406.14466"
+used = "Checking whether the G08 limits say anything about a real star"
+held = "Two numbers quoted from the paper: 2.073 solar masses and 12.49 km"
+terms = "Published values, cited"
+cite = "Salmi et al. 2024, arXiv:2406.14466"
+version = "arXiv paper"
+folders = ["papers/gravity/gravity-08"]
+
+[[data]]
+id = "capd"
+name = "CAPD::DynSys"
+who = "Tomasz Kapela, Marian Mrozek, Daniel Wilczak and Piotr Zgliczyński"
+url = "https://github.com/CAPDGroup/CAPD"
+used = "Software: the independent rebuild of the G08 proof"
+held = "Nothing"
+terms = "GPL"
+cite = "Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097"
+version = "6.1.0"
+folders = ["papers/gravity/gravity-08/rebuild"]

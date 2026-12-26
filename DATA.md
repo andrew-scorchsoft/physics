@@ -47,6 +47,8 @@ We don't store big datasets. We link to the source and keep small extracts where
 | [CAMB](https://github.com/cmbant/CAMB) | Antony Lewis and Anthony Challinor | Software: starting patterns of matter | Our outputs only | LGPL with extra conditions |
 | [SuperRad](https://pypi.org/project/superrad/0.3.0/) | Siemonsen, May and East | Software: clouds around spinning black holes | Our outputs only | BSD 3-Clause |
 | [Cobaya](https://github.com/CobayaSampler/cobaya) | Jesús Torrado and Antony Lewis | Software: a check on our Planck scoring | Nothing | LGPL with extra conditions |
+| [Mass and radius of PSR J0740+6620](https://arxiv.org/abs/2406.14466) | Tuomo Salmi and colleagues, using NICER and XMM-Newton | Checking whether the G08 limits say anything about a real star | Two numbers quoted from the paper: 2.073 solar masses and 12.49 km | Published values, cited |
+| [CAPD::DynSys](https://github.com/CAPDGroup/CAPD) | Tomasz Kapela, Marian Mrozek, Daniel Wilczak and Piotr Zgliczyński | Software: the independent rebuild of the G08 proof | Nothing | GPL |
 
 ## What to cite, and where we used it
 
@@ -91,6 +93,8 @@ Version numbers and commits are in [registry/data.toml](registry/data.toml).
 - **CAMB:** Lewis, Challinor & Lasenby 2000, arXiv:astro-ph/9911177. Used in [deep-tests/small-scales](papers/dark-sector/observations/deep-tests/small-scales).
 - **SuperRad:** arXiv:2211.03845 and arXiv:2410.21442. Used in [other-probes/kerr](papers/dark-sector/observations/other-probes/kerr).
 - **Cobaya:** Torrado & Lewis 2021, arXiv:2005.05290. Used in [deep-tests/likelihood](papers/dark-sector/observations/deep-tests/likelihood).
+- **Mass and radius of PSR J0740+6620:** Salmi et al. 2024, arXiv:2406.14466. Used in [gravity/gravity-08](papers/gravity/gravity-08).
+- **CAPD::DynSys:** Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097. Used in [gravity/gravity-08/rebuild](papers/gravity/gravity-08/rebuild).
 
 ## Published theory we lean on
 

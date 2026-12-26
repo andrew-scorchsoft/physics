@@ -1,0 +1,43 @@
+k=3 chart A shard 0/1 good=109 (separate 0) discarded=0 FAILED=0 runs=154 steps=2861 maxexit=0.59765625 cpu=1.0676160000000001 splitreasons: P=45
+k=3 chart N shard 8/16 good=359 (separate 0) discarded=0 FAILED=0 runs=714 steps=19727 maxexit=1.3671875 cpu=8.0891740000000016 splitreasons: P=344 start=11
+k=3 chart N shard 9/16 good=214 (separate 0) discarded=0 FAILED=0 runs=424 steps=12131 maxexit=1.27734375 cpu=5.9475630000000006 splitreasons: P=199 start=11
+k=3 chart N shard 10/16 good=247 (separate 0) discarded=0 FAILED=0 runs=490 steps=15972 maxexit=1.40234375 cpu=8.4018570000000015 splitreasons: P=232 start=11
+k=3 chart N shard 11/16 good=348 (separate 0) discarded=0 FAILED=0 runs=692 steps=25516 maxexit=1.62109375 cpu=12.855487 splitreasons: P=331 start=13
+k=3 chart N shard 12/16 good=391 (separate 0) discarded=1 FAILED=0 runs=779 steps=31183 maxexit=1.87109375 cpu=14.004154000000002 splitreasons: P=372 start=16
+k=3 chart N shard 13/16 good=654 (separate 0) discarded=6 FAILED=0 runs=1310 steps=51417 maxexit=1.99609375 cpu=25.098161000000001 splitreasons: P=628 start=28
+k=3 chart N shard 14/16 good=752 (separate 0) discarded=14 FAILED=0 runs=1514 steps=51485 maxexit=1.93359375 cpu=24.547482000000002 splitreasons: P=731 start=31
+k=3 chart N shard 15/16 good=0 (separate 0) discarded=4 FAILED=0 runs=0 steps=0 maxexit=0 cpu=5.7000000000000003e-05 splitreasons:
+done N 16 8 16
+k=3 chart I shard 0/16 good=1841 (separate 0) discarded=0 FAILED=0 runs=3678 steps=74299 maxexit=0.58984375 cpu=28.213759000000003 splitreasons: P=1821 start=16
+k=3 chart I shard 1/16 good=728 (separate 0) discarded=0 FAILED=0 runs=1452 steps=27822 maxexit=0.55859375 cpu=12.189167000000001 splitreasons: P=708 start=16
+k=3 chart I shard 2/16 good=231 (separate 0) discarded=0 FAILED=0 runs=458 steps=9194 maxexit=0.55859375 cpu=4.2180470000000003 splitreasons: P=214 start=13
+k=3 chart I shard 3/16 good=156 (separate 0) discarded=0 FAILED=0 runs=308 steps=6470 maxexit=0.80859375 cpu=2.4402940000000002 splitreasons: P=129 start=23
+k=3 chart I shard 4/16 good=380 (separate 0) discarded=0 FAILED=4 runs=764 steps=22417 maxexit=2.49609375 cpu=10.561799000000001 splitreasons: P=345 start=39
+k=3 chart I shard 5/16 good=70 (separate 0) discarded=0 FAILED=0 runs=136 steps=2235 maxexit=0.80859375 cpu=0.77587000000000006 splitreasons: P=19 start=47
+k=3 chart I shard 6/16 good=62 (separate 0) discarded=0 FAILED=0 runs=120 steps=690 maxexit=0.30859375 cpu=0.22990600000000003 splitreasons: P=6 start=52
+k=3 chart I shard 7/16 good=87 (separate 0) discarded=0 FAILED=0 runs=170 steps=750 maxexit=0.12109375 cpu=0.24680200000000002 splitreasons: P=5 start=78
+k=3 chart I shard 8/16 good=1532 (separate 0) discarded=0 FAILED=0 runs=3060 steps=60293 maxexit=0.53515625 cpu=25.422355000000003 splitreasons: P=1490 start=38
+k=3 chart I shard 9/16 good=650 (separate 0) discarded=0 FAILED=0 runs=1296 steps=24708 maxexit=0.49609375 cpu=7.8892440000000006 splitreasons: P=608 start=38
+k=3 chart I shard 10/16 good=235 (separate 0) discarded=0 FAILED=0 runs=466 steps=8798 maxexit=0.43359375 cpu=3.5038020000000003 splitreasons: P=197 start=34
+k=3 chart I shard 11/16 good=136 (separate 0) discarded=0 FAILED=0 runs=268 steps=5156 maxexit=0.55859375 cpu=2.5381260000000001 splitreasons: P=91 start=41
+k=3 chart I shard 12/16 good=113 (separate 0) discarded=0 FAILED=0 runs=222 steps=3719 maxexit=0.74609375 cpu=1.7937540000000001 splitreasons: P=55 start=54
+k=3 chart I shard 13/16 good=117 (separate 0) discarded=0 FAILED=0 runs=230 steps=1761 maxexit=0.49609375 cpu=0.87302400000000002 splitreasons: P=16 start=97
+k=3 chart I shard 14/16 good=155 (separate 0) discarded=0 FAILED=0 runs=306 steps=1547 maxexit=0.24609375 cpu=0.64793400000000001 splitreasons: P=4 start=147
+k=3 chart I shard 15/16 good=175 (separate 0) discarded=0 FAILED=0 runs=346 steps=1321 maxexit=0.12109375 cpu=0.61224000000000001 splitreasons: start=171
+done I 16 0 16
+k=3 chart B0 shard 0/1 good=10344 (separate 0) discarded=59 FAILED=601 runs=21885 steps=1189193 maxexit=2.92578125 cpu=568.40289600000006 splitreasons: P=11503 exc=4 start=34
+k=3 chart B1 shard 0/1 good=2366 (separate 0) discarded=24 FAILED=0 runs=4692 steps=145278 maxexit=1.25390625 cpu=63.778362000000001 splitreasons: P=2324 start=2
+k=3 chart N shard 0/16 good=379 (separate 0) discarded=0 FAILED=0 runs=754 steps=22434 maxexit=2.02734375 cpu=8.5894300000000001 splitreasons: P=342 start=33
+k=3 chart N shard 1/16 good=265 (separate 0) discarded=0 FAILED=0 runs=526 steps=15805 maxexit=1.74609375 cpu=5.5222360000000004 splitreasons: P=228 start=33
+k=3 chart N shard 2/16 good=285 (separate 0) discarded=0 FAILED=0 runs=566 steps=18123 maxexit=1.74609375 cpu=7.3496200000000007 splitreasons: P=247 start=34
+k=3 chart N shard 3/16 good=347 (separate 0) discarded=0 FAILED=0 runs=690 steps=24408 maxexit=1.74609375 cpu=11.916393000000001 splitreasons: P=308 start=35
+k=3 chart N shard 4/16 good=637 (separate 0) discarded=2 FAILED=0 runs=1272 steps=52310 maxexit=1.99609375 cpu=21.297742000000003 splitreasons: P=594 start=41
+k=3 chart N shard 5/16 good=674 (separate 0) discarded=3 FAILED=0 runs=1347 steps=54096 maxexit=1.99609375 cpu=26.329923000000001 splitreasons: P=628 start=45
+k=3 chart N shard 6/16 good=928 (separate 0) discarded=10 FAILED=0 runs=1862 steps=58891 maxexit=1.87109375 cpu=25.723713 splitreasons: P=872 start=62
+k=3 chart N shard 7/16 good=1133 (separate 0) discarded=26 FAILED=0 runs=2285 steps=69130 maxexit=2.02734375 cpu=27.387120000000003 splitreasons: P=1112 start=40 y1=3
+done N 16 0 8
+k=3 chart B0 shard 0/4 good=1500 (separate 0) discarded=0 FAILED=0 runs=2849 steps=233841 maxexit=3.2861328125 cpu=106.84549700000001 splitreasons: P=1349
+k=3 chart B0 shard 1/4 good=1464 (separate 0) discarded=0 FAILED=0 runs=2778 steps=228542 maxexit=3.2109375 cpu=111.95919500000001 splitreasons: P=1314
+k=3 chart B0 shard 2/4 good=1377 (separate 0) discarded=0 FAILED=0 runs=2604 steps=213109 maxexit=3.24658203125 cpu=96.891724000000011 splitreasons: P=1227
+k=3 chart B0 shard 3/4 good=1448 (separate 0) discarded=0 FAILED=0 runs=2746 steps=226054 maxexit=3.26171875 cpu=100.728881 splitreasons: P=1298
+done refine

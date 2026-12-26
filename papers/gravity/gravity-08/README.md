@@ -1,0 +1,42 @@
+# How compact can a star be if sound is slow?
+
+Andrew Lee Ward · 26 December 2026 · AI-assisted working paper for external review
+
+[Gravity 08 (PDF)](how-compact-can-a-star-be-if-sound-is-slow.pdf)
+
+Squeeze enough mass into a small enough star and it collapses. The limit depends on how stiff the star's matter is, and the speed of sound measures that. If the squared speed of sound never passes 1/3 of light's, we have a computer-assisted proof that a stable star has GM/Rc² below 0.270734. Stars exist as close to that limit as you like. For caps from 1/3 to 1, we pin the limit down to within 0.0072.
+
+**The number isn't new.** Others had calculated it, and [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) stated the general rule as an unproved conjecture in 2018. What we think is new is the proof for slower sound. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the case where sound can reach light speed before we did.
+
+**No specialist has checked this.** The proof assumes a star that doesn't rotate, made of a perfect fluid, whose phase changes happen quickly.
+
+## Check it
+
+You need g++, Python 3.11 or later, NumPy and SciPy. The interval code needs a processor and compiler that respect rounding modes, so keep the compiler options in the script.
+
+```bash
+cd proof
+./quick.sh       # about a minute: builds everything, checks the lemmas, the box, the tile coverage and the lower values
+./tiles.sh 6     # about 5 minutes of processor time: the exact limit at a cap of 1/3
+./tiles.sh g0.6  # one row of the table. Use g0.35 to g1.0, or 5 for the exact limit at a cap of 1
+```
+
+`tiles.sh` should finish with every tile certified. The saved output from our runs is in `proof/out*.txt`.
+
+| Folder or file | What it holds |
+| --- | --- |
+| `star.tex`, `*.pdf` | The paper and its figures |
+| `stars.py`, `small_s.py`, `plots.py` | An ordinary star solver, separate from the proof, and the figures |
+| `ident.py` | Checks the paper's main formulas with algebra software (needs SymPy) |
+| `proof/` | The interval programs, the tiles, their results and the AI's own report |
+| `rebuild/` | A second version of the main check, written from the statement alone with the CAPD library |
+| `links/` | The comparison with gas clouds, light rings and famous constants |
+| `reviews/` | What three AI reviewers found, including the mistakes |
+
+## What to try to break
+
+1. **Proposition 3.** It carries the whole argument. Check that every state the completed star passes through is covered.
+2. **Lemma 4.** It takes the limit from 0.27074 to the exact value.
+3. **The programs.** `sharp2.cpp` and `sharp3.cpp` do the main check. The rebuild covers 0.27074 at a cap of 1/3, but not the exact value.
+
+One stable star above a value in Table 1 would show that something is wrong.
