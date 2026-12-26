@@ -2,7 +2,7 @@
 import sys
 import numpy as np, fit as F, fat
 rng = np.random.default_rng(int(sys.argv[2])); true = float(sys.argv[1]) / 1e3; n = int(sys.argv[3])
-Ls = np.array([8, 15, 20, 23, 26, 28, 30, 32, 34, 36, 38, 41, 45, 50, 55, 60]) / 1e3
+Ls = np.array([20, 35, 50, 60, 70, 75, 80, 85, 90, 95, 100, 106, 113, 121, 130, 142, 157, 175]) / 1e3
 ch = [fat.change(L) for L in Ls]; plant = fat.change(true) if true else None; rows = []
 for _ in range(n):
     p = np.array([0, 1, .0002]) + rng.normal(size=3) * [.0014, .0047, .0004]; p[2] = max(p[2], -.0002)

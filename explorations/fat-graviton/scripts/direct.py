@@ -1,7 +1,7 @@
 """Second way to get the torque: add up the pull between points of the two foils in ordinary space, straight from
-the force law. Shares only the foil dimensions with model.py: no Bessel functions and no sum of Yukawa forces."""
+the force law. Shares only the foil dimensions with model.py, and uses no Bessel functions."""
 import sys
-import numpy as np, model as M
+import numpy as np, model as M, fat
 from scipy.interpolate import CubicSpline
 GX, GW = np.polynomial.legendre.leggauss(6)
 
@@ -19,7 +19,7 @@ def potential(L):
     """Newton: 1/r. Fat: the CHANGE in 1/r, by integrating the changed force inwards from far away."""
     if L == 0: return lambda r: 1 / r
     x = np.linspace(np.log(.01), np.log(80), 40001); r = np.exp(x)
-    g = CubicSpline(x, ((1 - np.exp(-.914 * r / L)) ** 3 - 1) / r).antiderivative()        # force * dr, with dr = r dx
+    g = CubicSpline(x, -np.exp(-(.914 * r / L) ** 3) / r).antiderivative()        # force * dr, with dr = r dx
     v = CubicSpline(x, g(x[-1]) - g(x)); return lambda q: v(np.log(q))
 
 def torque(h, s, L):
@@ -48,8 +48,7 @@ def torque(h, s, L):
 
 if __name__ == "__main__":
     h = int(sys.argv[1]); L = float(sys.argv[2]) / 1e3
-    X, WX = np.polynomial.legendre.leggauss(60); U = (X + 1) / 2
     for s in (.056, .1, .3):
         if L == 0: ref = M.torque("newton", 0, s, 0)[0, h]
-        else: ref = sum(k * w / 2 * M.torque("yukawa", u * L / (.914 * n), s, 0)[0, h] for n, k in M.SHAPE for u, w in zip(U, WX))
+        else: ref = fat.added(L, s, 0)[0, h]
         d = torque(h, s, L); print(f"harmonic {M.HARM[h][1]:3d} size {L*1e3:3.0f} um gap {s*1e3:3.0f} um: direct {d:+.6f}  model {ref:+.6f}  ratio {d/ref:.5f}", flush=True)

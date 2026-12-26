@@ -1,7 +1,7 @@
 """How far does the limit move when the main assumptions change?"""
 import sys
 import numpy as np, fit as F, fat
-LS = np.array([10, 20, 24, 27, 30, 33, 36, 40, 45, 50, 60, 75]) / 1e3
+LS = np.array([20, 40, 60, 70, 78, 85, 92, 100, 110, 122, 140, 165, 200]) / 1e3
 R0, D0 = F.ERAS.copy(), {k: v.copy() for k, v in F.D.items()}; SIG0 = F.SIG.copy(); era = np.searchsorted(R0, F.R); cache = {}
 
 def run(name, eras=R0, sig=(1, 1, 1), dn=1, mask=None):
@@ -11,9 +11,9 @@ def run(name, eras=R0, sig=(1, 1, 1), dn=1, mask=None):
     F.D["dN"] = e; key = tuple(F.ERAS)
     if key not in cache: cache[key] = [fat.change(L) for L in LS]
     c0 = F.solve()[0]; c = np.array([F.solve(x)[0] for x in cache[key]]); i = c.argmin()
-    best, lo = (c0, 0) if c0 <= c[i] else (c[i], i)
+    best, lo = (c0, 0) if c0 - .01 <= c[i] else (c[i], i)
     a, b = (np.interp(r, (c - best)[lo:], LS[lo:]) * 1e3 for r in (3.84, 6.17))
-    print(f"{name:46s} newton chi2 {c0:7.2f}  best {'Newton' if c0 <= c[i] else f'{LS[i]*1e3:.0f} um ({c[i]-c0:+.2f})':15s} limit {a:5.1f} (3.84)  {b:5.1f} (6.17)", flush=True)
+    print(f"{name:46s} newton chi2 {c0:7.2f}  best {'Newton' if c0 - .01 <= c[i] else f'{LS[i]*1e3:.0f} um ({c[i]-c0:+.2f})':15s} limit {a:5.1f} (3.84)  {b:5.1f} (6.17)", flush=True)
 
 s = D0["s"]; one = np.ones((len(s), 3), bool); h = np.arange(3)
 A = [("as used", {}), ("gap error doubled", dict(sig=(2, 1, 1))), ("gap error x5", dict(sig=(5, 1, 1))), ("edge error x3", dict(sig=(1, 1, 3))),

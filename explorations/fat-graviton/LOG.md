@@ -63,3 +63,15 @@ A fresh agent got only the question, the paper and the thesis. It wrote its own 
 - It found the same 4 micrometre mismatch in the gap table and the same missing off-centre distances.
 - **New from this check:** the thesis's 120 signal sits a steady 1.3% below what the stated masses and shapes give. We had put all of that down to the pendulum being off centre (38 to 53 micrometres). The blind agent uses smaller distances (6, 27 and 38) plus a flat 1.3% cut. Nobody has pinned down which is right. It moves the limit by about 2 micrometres, so we should quote the weaker figure, 35.
 - Slip of ours: we reused a folder holding old galaxy scripts. The agent noticed and didn't open them. They have nothing to do with gravitons, so the check was still blind.
+
+## Step 5: the referee, and the redo with the right formula
+
+A fresh agent, told to break the claim, found the wrong formula. We checked the paper's source ourselves and it's right: 1 - exp(-(0.914 r/L)^3) peaks at 0.9996 L. It also computed the limit with its own code (`referee/`).
+
+- **Newton still fits best.** Limit 91.6 micrometres at a rise of 6.17 (92.3 in case B), and 86 at 3.84. The referee got 91.
+- **By our own rule the claim is FALSE.** We said the limit had to land below 60.
+- Torque checked against a real-space sum again: agrees to 1 part in 50,000 or better at 56 and 100 micrometres. At 300 the effect is too small to compare.
+- Planted 115 micrometres: found in 98% of 60 tries. Planted 92: wrongly excluded in 1.7% of 120.
+- With no fat graviton, fake data give a typical limit of 100, so ours was a little lucky (1 in 10).
+- Changing the assumptions moves it between 88 and 104 micrometres, 113 with only the early runs or without the closest, and 137 without the 120 signal.
+- The referee's rough scaling couldn't reproduce the paper's 98 from 2006, so treat the gain from 98 to 92 as unproven. We don't have the 2006 data.
