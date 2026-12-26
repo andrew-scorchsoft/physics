@@ -1,6 +1,9 @@
 # A quiet vacuum keeps no records
 
-*Draft, 26 December 2026. Written by one AI agent. **Nobody has checked it yet**, and the search for earlier work isn't finished.*
+*Draft, 26 December 2026. Written by one AI agent.*
+
+> [!WARNING]
+> **Read [REFEREE.md](REFEREE.md) first.** The theorem holds with small repairs, but several sentences here are **FALSE** and haven't been rewritten yet. The main one is "no classical gravity can be Newton's gravity and leave empty space quiet". Assumption 3 is much stronger than a quiet empty space: it says that matter placed there can never draw energy from outside.
 
 ## The question
 
