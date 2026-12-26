@@ -1,0 +1,17 @@
+cutoff,ell_m,epoch,a,rho_over_total,dNeff
+physical,0.001,1 s,2.048e-10,2.02e-39,1.51e-38
+physical,0.001,"nucleosynthesis, 200 s",2.896e-09,1.62e-32,1.21e-31
+physical,0.001,"recombination, a=1/1090",9.174e-04,2.07e+00,6.38e+01
+physical,0.001,today,1.000e+00,3.11e+13,2.51e+18
+physical,100.0,1 s,2.048e-10,2.02e-54,1.51e-53
+physical,100.0,"nucleosynthesis, 200 s",2.896e-09,1.62e-47,1.21e-46
+physical,100.0,"recombination, a=1/1090",9.174e-04,2.07e-15,6.38e-14
+physical,100.0,today,1.000e+00,3.11e-02,2.51e+03
+comoving,0.001,1 s,2.048e-10,4.71e-10,3.51e-09
+comoving,0.001,"nucleosynthesis, 200 s",2.896e-09,1.33e-06,9.93e-06
+comoving,0.001,"recombination, a=1/1090",9.174e-04,5.68e+09,1.75e+11
+comoving,0.001,today,1.000e+00,7.67e+13,6.21e+18
+comoving,100.0,1 s,2.048e-10,4.71e-25,3.51e-24
+comoving,100.0,"nucleosynthesis, 200 s",2.896e-09,1.33e-21,9.93e-21
+comoving,100.0,"recombination, a=1/1090",9.174e-04,5.68e-06,1.75e-04
+comoving,100.0,today,1.000e+00,7.67e-02,6.21e+03
