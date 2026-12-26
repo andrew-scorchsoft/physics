@@ -1,23 +1,27 @@
 # Can gravity be half quantum?
 
-**In progress (T05-31), started 26 December 2026. Don't quote anything here yet.**
+**Closed before anyone tried a proof, 26 December 2026 (T05-31).** The idea is known, and our wording of it was wrong. Two AI agents checked this. No specialist has.
 
-If gravity's waves come in quantum packets, must its ordinary pull be quantum too? If so, a bench test showing that the pull never creates quantum links would count against gravitons as well.
+**The question.** If gravity's waves come in quantum packets (gravitons), must its ordinary pull be quantum too?
 
-**No proof will be tried until two jobs are done:** a full search for earlier work, and an attack on the assumptions. [T05-120](../quiet-vacuum/DEAD-ENDS.md) is why.
+## What we found
 
-## The claim to test, version 1
+| Version | Status |
+| --- | --- |
+| Quantum waves with a classical pull make no sense | **KNOWN** as an argument: [2112.10798](https://arxiv.org/abs/2112.10798), section 5, and [2207.03138](https://arxiv.org/abs/2207.03138), section V |
+| Matter emits gravitons with strength g², so the pull must create links at g² times the Newtonian rate, unless noise hides them | **FALSE** as worded. See below |
+| A repaired version with a number and noise | We found no earlier example, but it's a few lines from published work, so we dropped it |
 
-*Nobody has checked this. It rewords T05-31, whose "strictly commuting potential" isn't well defined.*
+**Why our wording failed** ([attack report](attack/REPORT.md))
 
-Take weak gravity on flat space, with relativity obeyed exactly. Suppose matter can emit and absorb single gravitons with strength g². Then the static pull between two slow masses must create quantum links at a rate of at least g² times the Newtonian one, unless extra noise hides them.
+- **"Unless noise hides them" gave away the answer.** Any linear theory with the right pull and no links already needs that noise. That's published, so gravitons added nothing.
+- **Gravitons needn't come with a pull.** In a toy model, a quantum field that feels only curvature lets matter emit gravitons and adds no pull between still masses.
+- **Repulsion can cancel attraction.** A tuned spin-1 field can hide the quantum part of the pull. Theories with ordinary gravitons are known where identical particles feel no force at all ([1906.02206](https://arxiv.org/abs/1906.02206)).
 
-**Why it might be true.** The force that a quantum field carries when nothing is moving, and the packets it sends out, are set by the same function. In ordinary relativistic theories every spin-2 or spin-0 part of that function adds to the pull with the same sign, so nothing can cancel the gravitons' share.
+The [search report](PRIOR-WORK.md) lists what we opened and what we couldn't.
 
-**What the assumptions forbid in a plain case.** Two still masses and nothing else: the claim says that part of the pull between them must be carried by the same field that carries the waves.
+## What it points to
 
-**What would kill it**
+Both agents pointed away from gravitons and towards noise. The question logged as T05-133 asks: if gravity obeys relativity exactly and empty space doesn't glow without limit, must its pull create quantum links?
 
-- A relativistic model where matter swaps single gravitons but the static pull creates no links, with noise as low as you like.
-- A force that repels, such as a spin-1 field coupled to particle number, that cancels the quantum part of the pull and leaves the waves alone.
-- A paper that already says all this. The step from the field's spectrum to the static force is textbook material, so this is a real risk.
+**What worked.** Searching and attacking first cost two agents and no proof. The idea before this one cost a proof, a referee and a blind repeat before we learned it was known.

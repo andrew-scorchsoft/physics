@@ -79,6 +79,7 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-120 · Can non-quantum gravity live with quantum matter and still leave empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-120) | explorations/wave-2/t05-107 | Done |
 | Not scored yet | [T05-121 · Can one universal rule for quantum outcomes keep empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-121) | explorations/quiet-vacuum | Not started |
+| Not scored yet | [T05-133 · If gravity obeys relativity and empty space doesn't glow, must its pull create quantum links?](explorations/thousand-directions/territories/T05.md#t05-133) | explorations/half-quantum | Not started |
 | Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
 | Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |
@@ -412,7 +413,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 169 | 67 | [T15-04 · Does QCD alone guarantee that 1.4 solar mass neutron stars can exist?](explorations/thousand-directions/territories/T15.md#t15-04) | Quick win | Not started |
 | 170 | 67 | [T13-25 · Any healthy dark energy slows the growth of structure compared with a constant](explorations/thousand-directions/territories/T13.md#t13-25) | Quick win | Not started |
 | 171 | 67 | [T15-21 · The worst possible failure of the I-Love relation](explorations/thousand-directions/territories/T15.md#t15-21) | Quick win | Not started |
-| 172 | 66 | [T05-31 · Gravity cannot be half quantum](explorations/thousand-directions/territories/T05.md#t05-31) | Core bet | Active |
+| 172 | 66 | [T05-31 · Gravity cannot be half quantum](explorations/thousand-directions/territories/T05.md#t05-31) | Core bet | Done |
 | 173 | 66 | [T05-57 · Primordial gravitational waves would not prove quantum gravity](explorations/thousand-directions/territories/T05.md#t05-57) | Core bet | Not started |
 | 174 | 66 | [T02-35 · The Higuchi bound as an eigenvalue theorem for extra dimensions](explorations/thousand-directions/territories/T02.md#t02-35) | Core bet | Not started |
 | 175 | 66 | [T03-42 · Which small changes in entropy can any space reproduce?](explorations/thousand-directions/territories/T03.md#t03-42) | Core bet | Not started |
