@@ -152,10 +152,10 @@ Nothing here assumed that `v` rises steadily. If a dense core makes `v` fall and
 **Every cloud in this setting has `GM/(R s^2) <= v_max`. Its mass also obeys**
 
 ```text
-M <= (v*^3 U(v*) / 4 pi)^(1/2)  s^3 / (G^(3/2) rho_R^(1/2))  =  1.1822 s^3 / (G^3 rho_R)^(1/2),
+M <= (v*^3 U(v*) / 4 pi)^(1/2)  s^3 / (G^(3/2) rho_R^(1/2))  =  1.18223 s^3 / (G^3 rho_R)^(1/2),
 ```
 
-**where `rho_R > 0` is the density just inside the surface. If `P_ext > 0` and `P(rho)` obeys the cap all the way down to zero pressure, then also `M <= 1.1822 s^4/(G^3 P_ext)^(1/2)`. So the Bonnor-Ebert mass is the largest for any such matter, not only for isothermal gas.**
+**where `rho_R > 0` is the density just inside the surface. If `P_ext > 0` and `P(rho)` obeys the cap all the way down to zero pressure, then also `M <= 1.18223 s^4/(G^3 P_ext)^(1/2)`. So the Bonnor-Ebert mass is the largest for any such matter, not only for isothermal gas.**
 
 *Proof.* Let `D` be the set `v <= v_max, u <= U(v)`. Suppose the cloud leaves `D`, and let `x1` be the supremum of the radii up to which it stays in `D`. If `v(x1) < v_max`, the inequality in Lemma 1 holds near `x1` with bounded `c`, so `u <= U` just after `x1`, a contradiction. If `v(x1) = v_max`, then `u(x1) <= 1`. If `u < 1`, `v` falls. If `u = 1`, then `du <= (2 - v_max) dx < 0`, so `u < 1` and `v` falls just after. Either way `u < 1 < U(v)` and `v < v_max` just after `x1`, which contradicts the choice of `x1`. That's the first claim.
 

@@ -6,6 +6,7 @@ All of these were AI agents. No physicist has checked it.
 | --- | --- | --- |
 | Referee 1 | The proof | No fatal error. One wrong sign in a displayed equation, four small gaps. Their own eigenvalue test agreed in 9 of 9 cases |
 | Referee 2 | The repaired proof | Both theorems hold. One false sentence (very concentrated isothermal clouds also sit below the limit, but they're unstable) and three missing steps. Their own eigenvalue test agreed for 60 of 60 random clouds |
+| Counterexample hunter | The claims, not the proof | No counterexample in about 15.9 million layered clouds. Two separate stability tests agree. It found that our mass constant was rounded down below the true value, which is fixed. Slow phase changes and stiffer perturbations didn't break the limit either |
 | Blind solver | Only the question | Same limit, 2.434503, and its own proof. [Read it](blind-proof.md) |
 
 The last few sentences added after referee 2, which follow its suggested fixes, haven't been read by anyone else.
