@@ -38,7 +38,8 @@ So we picked by four tests, before any scoring:
 | [Q0389](q0389/SCREEN.md) | Dropped as worded | The answer looks like no: single points on the edge can't make two particles flying apart. Most of this was published in autumn 2026. A small question is left over |
 | [Q0282](q0282/SCREEN.md) | Dropped | It follows in a paragraph from the source paper's own conjecture, and it would tell us little |
 | [Q0214](q0214/SCREEN.md) | **Active** | Nobody seems to have tried the two obvious routes: a non-cyclic orbifold that could give an odd number, and a hidden anomaly that could forbid one |
-| Q0031, Q0059 | Being searched | |
+| [Q0031](q0031/SCREEN.md) | **Active** | The answer looks like yes: a stable example turned up in the search. Next is a proof, then a test on actual random webs |
+| [Q0059](q0059/SCREEN.md) | **Active** | The threshold isn't sharp. More important, the suppression seems to vanish if each web is counted once |
 
 ## How we work
 
