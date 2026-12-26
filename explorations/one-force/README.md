@@ -24,7 +24,7 @@ We split that into versions that could each fail, and [wrote down what would kil
 
 If gravitons, the carriers of gravity, had a size, gravity would fade between things closer than that size. Sundrum argued that a size above about 0.02 mm could explain why empty space weighs so little. Lab tests fitted to that idea in 2006 allow anything up to 0.098 mm.
 
-A sharper experiment came out in 2020. We found no published fit of this idea to it. That's the most useful next step: [T16-101](../thousand-directions/territories/T16.md#t16-101).
+**Followed up the same day:** we fitted the idea to a sharper experiment from 2020. The limit hardly moves, to about 0.095 mm, so the window stays open. See [fat-graviton](../fat-graviton).
 
 There's a second gap. Nobody has measured the gravity **made by** anything lighter than 7.6 milligrams on its own.
 

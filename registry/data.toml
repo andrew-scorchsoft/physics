@@ -504,3 +504,16 @@ cite = "Lelli, McGaugh & Schombert 2016, AJ 152, 157"
 version = "2025 Zenodo copy of the 2016 release"
 folders = ["explorations/one-force"]
 check = "explorations/one-force/README.md"
+
+[[data]]
+id = "lee2020"
+name = "University of Washington short-range gravity test"
+who = "J. G. Lee, E. G. Adelberger, T. S. Cook, S. M. Fleischer and B. R. Heckel"
+url = "http://hdl.handle.net/1773/45542"
+used = "Limiting the size of a fat graviton"
+held = "Nothing"
+terms = "Not stated"
+cite = "Lee, Adelberger, Cook, Fleischer & Heckel 2020, arXiv:2002.11761"
+version = "Table in appendix A.1 of J. G. Lee's 2020 thesis"
+folders = ["explorations/fat-graviton"]
+check = "explorations/fat-graviton/README.md"

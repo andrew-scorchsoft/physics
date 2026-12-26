@@ -75,3 +75,9 @@ A fresh agent, told to break the claim, found the wrong formula. We checked the 
 - With no fat graviton, fake data give a typical limit of 100, so ours was a little lucky (1 in 10).
 - Changing the assumptions moves it between 88 and 104 micrometres, 113 with only the early runs or without the closest, and 137 without the 120 signal.
 - The referee's rough scaling couldn't reproduce the paper's 98 from 2006, so treat the gain from 98 to 92 as unproven. We don't have the 2006 data.
+
+## Step 6: blind check again, from the source this time
+
+The blind agent fetched the paper's source and read the formula itself. It reached the same reading, and wrote new code (`blind-check/`). Limit 91.5 micrometres matched to the thesis's level for the 120 signal, 95.0 with the stated geometry. Newton fits best. It wouldn't call this an improvement on 98, and nor do we. We quote 95, the weaker one.
+
+**Lessons.** Check a copied formula against what its source says about it. Give a blind agent the source, never your copy of it.

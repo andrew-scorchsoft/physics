@@ -71,6 +71,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R45](#r45) | If refracted gravity uses raw local density, its published galaxy fits change the Sun's pull at Saturn far more than Saturn's orbit allows. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/one-force) |
 | [R46](#r46) | Galaxy rotation rules out every ordinary, additive second force made by visible matter. | ❌ False |  | [notes](explorations/one-force) |
 | [R47](#r47) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
+| [R48](#r48) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
+| [R49](#r49) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
 
 ## Details
 
@@ -522,3 +524,20 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** We left out Saturn's own mass. A referee's model needs a ball roughly 100 times wider, though nobody has checked that figure.
 - **Source:** [notes](explorations/one-force)
+
+<a id="r48"></a>
+### R48 · 🔢 Numerical
+
+**In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best.**
+
+- **Why:** We rebuilt the experiment's own fit first. Our code, a referee's and a blind agent's give 0.091 to 0.095 mm at a chi-squared rise of 6.17.
+- **Weak point:** Hardly better than the 0.098 mm from 2006 data. Some of the experiment's gaps and centring had to be worked out from a graph, and the formula is one guess at the shape.
+- **Source:** [notes](explorations/fat-graviton)
+
+<a id="r49"></a>
+### R49 · ❌ False
+
+**The 2020 data limit the fat graviton to 0.033 mm.**
+
+- **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
+- **Source:** [notes](explorations/fat-graviton)

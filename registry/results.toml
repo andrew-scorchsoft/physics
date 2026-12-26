@@ -390,3 +390,18 @@ exploration = "explorations/one-force"
 status = "false"
 claim = "Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System."
 why = "We left out Saturn's own mass. A referee's model needs a ball roughly 100 times wider, though nobody has checked that figure."
+
+[[result]]
+id = "R48"
+exploration = "explorations/fat-graviton"
+status = "numerical"
+claim = "In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best."
+why = "We rebuilt the experiment's own fit first. Our code, a referee's and a blind agent's give 0.091 to 0.095 mm at a chi-squared rise of 6.17."
+weak = "Hardly better than the 0.098 mm from 2006 data. Some of the experiment's gaps and centring had to be worked out from a graph, and the formula is one guess at the shape."
+
+[[result]]
+id = "R49"
+exploration = "explorations/fat-graviton"
+status = "false"
+claim = "The 2020 data limit the fat graviton to 0.033 mm."
+why = "We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source."

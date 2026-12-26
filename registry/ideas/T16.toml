@@ -613,7 +613,7 @@ scorer_notes = ["Nearly foregone: best neutron limit (PRL 130, 201401) sits well
 
 [[idea]]
 id = "T16-101"
-status = "active"
+status = "done"
 title = "Does the sharpest short-range test leave any room for gravity that fades close up?"
 claim = "Fitted to the 2020 University of Washington torsion-balance data, Sundrum's fat graviton must be smaller than 0.06 mm, down from the 0.098 mm limit set with 2006 data. That still leaves part of the range above 0.02 mm that would explain why empty space weighs so little."
 why = "It's one of the few ideas linking quantum gravity to dark energy that a tabletop test can finish off."
@@ -625,3 +625,8 @@ helps = ["T05", "T13", "T18"]
 spotted_in = "explorations/one-force"
 spotted_by = "one-force session, from Andrew's question"
 spark = "Andrew asked whether gravity could have a smallest distance. The thesis limits gravity that weakens close up more tightly than gravity that strengthens: a full switch-off of the simplest shape is excluded above about 27 micrometres, so the 2006 fat graviton limit looks out of date."
+notes = "explorations/fat-graviton"
+verdict = "false"
+outcome = "The limit is about 0.095 mm, not below 0.06, so almost the same as in 2006. Ordinary gravity fits best. Three separate calculations agree. An earlier figure of 0.033 mm came from miscopying the formula and is false. The window from about 0.02 mm stays open, and this kind of experiment can't close it."
+prior_check = "Searched on 26 December 2026: papers citing hep-th/0306106, hep-ph/0611223 and 2002.11761, plus INSPIRE, arXiv, OpenAlex, GitHub and the web. We found no later fit of this formula. Two other ways for gravity to switch off were already limited to about 0.027 mm: arXiv 2611.38148 and Phys. Rev. D 99, 104008."
+no_prediction = "It's a limit from data already taken. The idea that gravity fades is Sundrum's, and a 0.02 mm graviton would change this kind of experiment's main signal by only about 0.01%, even at a gap of 0.01 mm."
