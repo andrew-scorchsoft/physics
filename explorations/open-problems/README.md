@@ -7,8 +7,8 @@
 | Papers read, across 17 areas | 1,794 |
 | Problems picked | 1,061 |
 | Look solved by a later paper | 35 |
-| Partly solved | 453 |
-| Still open, as far as we could find | 571 |
+| Partly solved | 454 |
+| Still open, as far as we could find | 570 |
 | Unclear | 2 |
 
 **How it works**
