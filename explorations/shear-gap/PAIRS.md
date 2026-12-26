@@ -137,3 +137,15 @@ Pick $R'\ne R$. The area changes by the factor $(R/R')^2$.
 All geometry through $a$ coincides, including the optical coordinate
 and $\int b^2 dz$, which is exactly what the optimised shear experiment
 reads. The temperatures differ because $C_h$ is fixed and $b_h$ changes.
+
+## A measurement that separates the widely spaced pair
+
+In Claim 1, ask how long the optimised shear pulse needs to reach the
+work corresponding to $X=0.70$, between the two given settings.
+The dimensionless half-duration lies in $(1.0978,1.0979)$ on the
+larger-area branch and $(1.1098,1.1099)$ on the smaller-area branch
+for sufficiently small widths. The last check in [lower.py](lower.py)
+for the third setting evaluates the same time formula on each **whole**
+rectangle, with the same tail bounds. Strict signs persist by the uniform
+convergence in LOWER §3. This discriminates this pair only. Claim 2
+explains why no preassigned finite list works throughout the class.

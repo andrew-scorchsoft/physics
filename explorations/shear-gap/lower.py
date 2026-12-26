@@ -161,6 +161,11 @@ def verify(d, b, j, high):
     else:
         assert I('.642822').hi < area.lo and area.hi < I('.642823').lo
     assert y.hi < 8*Y.lo
+    # A third target at X=.7 separates the two widely spaced examples.
+    third, = times(Y, J, D, [(series(I('.7'), 'log'), I(0))])
+    lo, hi = ('1.1098', '1.1099') if not high else ('1.0978', '1.0979')
+    print('third half-duration', third)
+    assert I(lo).hi < third.lo and third.hi < I(hi).lo
     for i, u in enumerate(YS):
         for j, v in enumerate(JS):
             t, w = times(u, v, D, readings)
