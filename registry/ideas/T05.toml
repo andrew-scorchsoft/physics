@@ -203,7 +203,7 @@ scores = [3, 4, 3, 3, 2, 3, 3, 2]
 scorer_notes = ["2605.05375 already bounds the stochastic wave energy in an FLRW background; result hangs on the assumed millimetre cut-off."]
 notes = "explorations/ligo/classical"
 verdict = "false"
-outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, LIGO's limit means solids should give off at least 580 watts per kilogram, with each atom's mass anywhere within 3 angstroms. Cold copper shows less than 1e-10, so the gap is about 6e12. On the same condition LISA Pathfinder's limit misses by about 60, and the 2025 sodium fringes by about 640. The heating formula is Piccione's (2511.00644), the authors expected heating to be the strictest limit, and 2603.29230 had the idea of the clash. The authors expect the noise to change with distance, which could avoid all of it. There's a draft paper. AI referees checked the main results. No human specialist has read it."
+outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, LIGO's limit means solids should give off at least 580 watts per kilogram, with each atom's mass anywhere within 3 angstroms. Cold copper shows less than 1e-10, so the gap is about 6e12. On the same condition LISA Pathfinder's limit misses by about 60, and the 2025 sodium fringes by about 640. The heating formula is Piccione's (2511.00644), the authors expected heating to be the strictest limit, and 2603.29230 had the idea of the clash. The authors expect the noise to change with distance, which could avoid all of it. That isn't enough by itself if Newton's law holds inside nuclei and gravity doesn't drag on matter. There's a draft paper. AI referees checked the main results. No human specialist has read it."
 prior_check = "Searched on 26 December 2026 by the author and two referees: arXiv, the web, and papers citing the closest ones. The citing list for 2603.29230 was refused. We found no earlier example of the sodium calculation or of this use of the bound."
 
 [[idea]]
@@ -965,7 +965,7 @@ prior_check = "Searched on 26 December 2026 by the explorer and a referee: arXiv
 
 [[idea]]
 id = "T05-113"
-status = "active"
+status = "done"
 title = "Can a noise strength that changes with distance save classical gravity at all?"
 claim = "In linear postquantum gravity, with waves and still fields equally noisy at each wavelength, no dependence of the noise on wavelength passes both the measured heat in cold solids and the limit on energy in gravitational waves. If the strength depends instead on p^2, the combination every observer agrees on, the wave energy is zero or infinite. So the theory survives only by picking a preferred frame, or by treating waves and still fields differently."
 why = "Changing strength is the authors' own way out of both problems, but the two problems pull it in opposite directions. If this holds, it closes the main escape in our draft paper and turns a limit on the simplest version into one on a whole class of theories."
@@ -980,6 +980,10 @@ spark = "Heat needs louder noise at atomic distances and the wave-energy limit n
 scores = [3, 4, 4, 4, 3, 3, 4, 2]
 scorer_notes = ["Scored from the spark, before the work. Two halves that are each partly known, a sharp kill and code in hand, but the claim covers only noise shared by waves and still fields."]
 scored_by = "independent scorer, LIGO round"
+notes = "explorations/ligo/running"
+verdict = "changed"
+outcome = "No, not on its own, but for a simpler reason than the claim. If Newton's pull holds inside nuclei, noise of any strength at each frequency and wavelength heats cold copper by at least 0.049 watts per kilogram, 5e8 times what we allow. That floor is known in substance. Changing strength does remove the clash between LIGO and heat if atoms are only known to be smaller than 3 angstroms. The original claim, from wave energy, holds if waves and still fields share one strength at each wavelength and there's no friction: at least 10^50 times too much. The first version's headline was false and one theorem was infinite as written. Both are repaired and rechecked by an AI. Ways out are gravity that fades below about 2 picometres, friction in gravity's own response, or noise linked to its kicks. No specialist has read it."
+prior_check = "Searched INSPIRE's citing lists, arXiv and the web on 26 December 2026. The floor is Tilloy and Diosi (1706.01856), the trade-off 2203.01982, the copper limit Vinante and Ulbricht (2109.14980), who already found a least blur of 4.6 picometres. The wave squeeze is in outline in gr-qc/9302028. We found no earlier limit on this noise from exciting carbon-12, or the wave product."
 
 [[idea]]
 id = "T05-114"

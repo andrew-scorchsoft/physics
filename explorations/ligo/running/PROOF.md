@@ -1,6 +1,6 @@
 # Proofs
 
-Written by one AI, second version. One hostile AI referee ([REFEREE.md](REFEREE.md)) checked the first version. It found Theorem 1 infinite as written and the headline short of one assumption. **Section 1, the band W, the friction remarks and the other repairs are newer than that check, and nobody has checked them.** The referee did confirm the floor and the 0.049 in section 1 for a second agent's version ([blind/REPORT.md](blind/REPORT.md)). No specialist has read any of this.
+Written by one AI, second version. One hostile AI referee ([REFEREE.md](REFEREE.md)) checked the first version. It found Theorem 1 infinite as written and the headline short of one assumption. **A second referee ([REFEREE-6.md](../classical/REFEREE-6.md), part 6) then checked section 1's two tail bounds and the repaired Theorems 1 and 2, and found them right. Theorem 1 holds to leading order in k times size. The other repairs are unchecked.** The referee did confirm the floor and the 0.049 in section 1 for a second agent's version ([blind/REPORT.md](blind/REPORT.md)). No specialist has read any of this.
 
 Signature (-,+,+,+), p² = k² - w²/c². T is matter's stress divided by c², so it is a mass density. TT means the gravitational-wave part.
 
@@ -79,7 +79,7 @@ If matter loses energy to gravity only at Einstein's rate A, the left side is q 
 
 *Does the published theory allow it? No.* Its action (eq (5) of 2605.05375) has, at a fixed metric, matter's own phase and -(1/8) dT D0 dT. Drag needs a term that joins dT to the *sum* T+ + T-, and there's none beyond the pull of the field itself, which gives Einstein's A. Adding one means that matter answers to something besides the metric. Wider theories of a classical field and quantum matter do allow it (2504.10587, 2604.02484, 1408.6460).
 
-*Copper is harder to hide.* Friction only takes heat out if it acts like a bath colder than the sample, here below a millikelvin. Vinante and Ulbricht say that with a bath near 1 kelvin the prediction is the same as with no friction.
+*Copper is harder to hide.* A second referee finds that drag from a separate bath can't do it at any strength. Drag in the field's own response needs at least a few times 10^-4 per second, still growing past 10^20 hertz, from a bath below about 0.2 kelvin ([REFEREE-6.md](../classical/REFEREE-6.md), one AI's working). **FALSE, our earlier wording:** "Friction only takes heat out if it acts like a bath colder than the sample, here below a millikelvin." Vinante and Ulbricht say that with a bath near 1 kelvin the prediction is the same as with no friction.
 
 **Remark: zero-point waves.** With n quanta per mode, the field's own noise and the least loss give Up >= Gamma [n + 1/(16n) - 1/2] = Gamma (4n - 1)²/(16n), where Gamma is Einstein's emission rate. It's zero at n = 1/4. So calm matter needs roughly the energy of zero-point waves.
 

@@ -18,7 +18,7 @@ Agents noticed these while working on something else, so they come with context 
 | 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | explorations/wave-1/t02-02 | Active |
 | 76 | [T02-103 · Is twelve supercharges enough to force the open string?](explorations/thousand-directions/territories/T02.md#t02-103) | explorations/wave-1/t02-05 | Active |
 | 73 | [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](explorations/thousand-directions/territories/T05.md#t05-106) | explorations/wave-1/t05-34 | Active |
-| 70 | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | T05-112 | Active |
+| 70 | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | T05-112 | Done |
 | 69 | [T17-103 · A blurred graviton must be big, or talk loudly to its slower-spinning partners](explorations/thousand-directions/territories/T17.md#t17-103) | explorations/wave-1/t17-28 | Not started |
 | 68 | [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](explorations/thousand-directions/territories/T17.md#t17-101) | explorations/wave-1/t17-01 | Active |
 | 68 | [T18-101 · Do pushes help at fourth order if the classical rival must obey mechanics?](explorations/thousand-directions/territories/T18.md#t18-101) | explorations/wave-1/t18-01 | Not started |
@@ -255,7 +255,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 42 | 70 | [T01-48 · What becomes of the graviton-pole loophole on a small circle?](explorations/thousand-directions/territories/T01.md#t01-48) | Quick win | Not started |
 | 43 | 70 | [T01-61 · Hidden matter can only make short-distance gravity stronger](explorations/thousand-directions/territories/T01.md#t01-61) | Quick win | Not started |
 | 44 | 70 | [T01-71 · Galileon dark energy needs new particles at the Hubble scale](explorations/thousand-directions/territories/T01.md#t01-71) | Quick win | Not started |
-| 45 | 70 | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | Quick win | Active |
+| 45 | 70 | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | Quick win | Done |
 | 46 | 70 | [T05-49 · Hot quantum gravity never turns into classical gravity by heating alone](explorations/thousand-directions/territories/T05.md#t05-49) | Quick win | Not started |
 | 47 | 70 | [T06-02 · Extremal Kerr's first tidal exponent is exactly 1 in every pure-metric theory of gravity](explorations/thousand-directions/territories/T06.md#t06-02) | Quick win | Not started |
 | 48 | 70 | [T08-18 · Would a fractional charge rule out simple-group unification?](explorations/thousand-directions/territories/T08.md#t08-18) | Quick win | Not started |
