@@ -27,7 +27,7 @@ def star(s, th, l0=-14.):
     e1 = lambda l, u: u[1]
     def e2(l, u): return u[2]-math.pi-math.atan(pieces(s, th, math.exp(l), u[0], u[1], u[2])['K0'])
     e1.terminal = e2.terminal = True
-    return solve_ivp(lambda l, u: rhs(l, u, s, th), (l0, 20), [1/3, th, math.pi/4, 0, .5], method='DOP853', rtol=1e-11, atol=1e-13, events=[e1, e2], first_step=.01, max_step=.05)
+    return solve_ivp(lambda l, u: rhs(l, u, s, th), (l0, 20), [1/3, th, math.pi/4, 0, .5], method='DOP853', rtol=1e-11, atol=1e-13, events=[e1, e2], dense_output=True, first_step=.01, max_step=.05)
 
 if __name__ == '__main__':
     print('  s      min h     1/(1+3s)   min c    min c where P<=0   min (z-v)/v   max Om    min r')

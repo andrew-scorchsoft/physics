@@ -34,6 +34,9 @@ Wd = FF[0]*dy+F[0]*dF[1]-FF[1]*dv-F[1]*dF[0]; Md = FF[0]*k0*dy+F[0]*dF[2]-FF[2]*
 qda = dy+g*dv; tr = diff(F[1], y)-1-k0*g
 print('sec 3  W:', S(Wd-tr*W-2*(z-k0*y)*qda), ' M:', S(Md-(diff(F[2], z)-1)*M+k0*(g+w*E)*W))
 da = diff(a, v)*dv+diff(a, y)*dy; print('sec 3  q da = dy + g dv:', S(q*da-qda))
+Bv = dy/w; dav = qda/q
+def DV(ff): return (diff(ff, v)*F[0]+diff(ff, y)*F[1]+diff(ff, z)*F[2]+diff(ff, dv)*dF[0]+diff(ff, dy)*dF[1])
+print('sec 3  (da, dy/w) solves (6):', S(q*DV(dav)-((P/n-2*a)*dav+w*(4-P/(n*q))*Bv)), S(q*DV(Bv)-(-(a+n)/n*dav+a*w/(n*q)*Bv)))
 print('sec 3  Buchdahl: (n^2 + n_tau - 2 q n) - (z - 3v):', S(n**2+N-2*q*n-(z-3*v)))
 # criterion
 aa, nn, KK, ZZ, c, om = symbols('a n K Zv c omega')   # ZZ = z - v
@@ -53,3 +56,14 @@ print('sec 3  fixed point:', S(FP.subs(z, v).subs(v, v0)).T, factor(S((lambda J:
 # s = 0 : isothermal
 V, u = symbols('V u'); Kn = (2*u-4+V)/(2-V)
 print('sec 7  s=0 mode:', S(diff(Kn, V)*V*(u-1)+diff(Kn, u)*u*(3-V-u)-(Kn**2+Kn+2-2*Kn*(u-1))))
+# equations (16) for Omega and c, treating d_a Z and d_a m as unknowns
+A0, Q0, Zz, Zza, mm, mma = symbols('A0 Q0 Zz Zza mm mma'); n0 = A0-Q0; vv = (1-Q0**2)/2; yy = A0*Q0-(1+Q0**2)/2
+P0 = A0**2-1-2*n0**2; d0 = Zz-vv; ww = yy+Zz; z1 = 2*Zz-k0*ww*n0/Q0; N0 = P0+d0; RR = Rf.subs({aa: A0, nn: n0, m_: mm})
+dZ = (Q0*z1-P0*Zza)/d0; dm = (RR-P0*mma)/d0
+dA = lambda ff: diff(ff, A0)+diff(ff, Zz)*Zza+diff(ff, mm)*mma
+Zat = dA(Q0*z1)-diff(P0, A0)*Zza-dA(d0)*dZ; mat = dA(RR)-diff(P0, A0)*mma-dA(d0)*dm
+tau = lambda ff: P0*diff(ff, A0)-d0*diff(ff, Q0)+diff(ff, Zz)*Q0*z1+diff(ff, Zza)*Zat+diff(ff, mm)*RR+diff(ff, mma)*mat
+O0 = -n0*Zza/d0; c0 = n0*mma/RR; h0 = 1-c0*P0/n0
+rn = (nn*diff(Rf, nn)/Rf).subs({aa: A0, nn: n0, m_: mm}); ra = (nn*diff(Rf, aa)/Rf).subs({aa: A0, nn: n0, m_: mm})
+print('sec 6  Omega_tau:', S(tau(O0)-(k0*n0*(n0*Q0+ww)/d0+O0*(3*Q0-k0*n0-2*A0+4*n0+N0/n0-2*Q0*z1/d0)-P0/n0*O0**2)),
+      ' c_tau:', S(tau(c0)-(h0*(rn+ra+O0)-c0*(2*A0-4*n0-N0/n0+d0/n0*rn))))
