@@ -697,6 +697,7 @@ spark = "Our game meets the condition for reaching half, yet a referee found a c
 
 [[idea]]
 id = "T11-108"
+status = "active"
 title = "Is there a hidden tax on having many quantum branches?"
 claim = "In published runs on 40 to 98 qubits, any extra error that grows with the number of branches, beyond what the separately measured gate, memory and readout errors explain, is below 0.1% per qubit per layer of gates."
 why = "Wolfram expects that pulling many threads of history back into one answer costs as much as the quantum speed-up saves. If that cost shows up as lost accuracy, big machines should do worse than their parts predict. A number would let anyone say how much room is left."
