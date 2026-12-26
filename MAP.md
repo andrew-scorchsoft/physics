@@ -32,6 +32,10 @@ flowchart TD
     G11["G11<br/>Gas clouds"]
     G12["G12<br/>Horizon entropy from shear"]
   end
+  subgraph foundations["Quantum foundations"]
+    F01["F01<br/>Price of a conspiracy"]
+    F02["F02<br/>Independent settings"]
+  end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
   DS09 -. corrected by .-> DS10
@@ -55,6 +59,7 @@ flowchart TD
   G08 --> G11
   G04 --> G12
   G09 --> G12
+  F01 --> F02
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -84,9 +89,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R56](RESULTS.md#r56) For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
 | [R57](RESULTS.md#r57) Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
 | [R58](RESULTS.md#r58) For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
+| [R59](RESULTS.md#r59) For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | [C15](CLAIMS.md#c15) | None |
 | [R62](RESULTS.md#r62) Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | [C08](CLAIMS.md#c08) | None |
 | [R63](RESULTS.md#r63) Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | [C08](CLAIMS.md#c08) | None |
 | [R64](RESULTS.md#r64) An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | [C08](CLAIMS.md#c08) | None |
+| [R69](RESULTS.md#r69) In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | [C16](CLAIMS.md#c16) | None |
 | [R72](RESULTS.md#r72) Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | [C14](CLAIMS.md#c14) | None |
 
 ## The thread running through it

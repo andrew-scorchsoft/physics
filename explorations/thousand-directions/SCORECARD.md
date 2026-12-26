@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **23 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **27 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 7 | 60.9 | 4.3 | 2.6 |
-| Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
-| False | 5 | 57.0 | 4.0 | 2.2 |
+| Held up | 8 | 58.2 | 4.4 | 2.4 |
+| Wrong as written, but a corrected version holds | 6 | 68.7 | 3.8 | 3.0 |
+| False | 7 | 52.1 | 4.3 | 1.9 |
 | Already published | 5 | 64.0 | 3.6 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -30,6 +30,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-01) | 80 | 5 | 4 | Already published |
 | [T18-01 · Can any three-point measurement prove something is quantum?](../../explorations/thousand-directions/territories/T18.md#t18-01) | 74 | 4 | 3 | Wrong as written, but a corrected version holds |
 | [T17-28 · Gravity can't be trapped on a wall in a world without gravity](../../explorations/thousand-directions/territories/T17.md#t17-28) | 73 | 3 | 3 | Already published |
+| [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](../../explorations/thousand-directions/territories/T05.md#t05-113) | 70 | 4 | 3 | Wrong as written, but a corrected version holds |
 | [T06-07 · Only the trivial theory keeps every charged extremal horizon smooth](../../explorations/thousand-directions/territories/T06.md#t06-07) | 69 | 3 | 3 | Held up |
 | [T02-05 · Does half the supersymmetry still force the open string?](../../explorations/thousand-directions/territories/T02.md#t02-05) | 69 | 3 | 4 | Held up |
 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](../../explorations/thousand-directions/territories/T18.md#t18-25) | 69 | 4 | 3 | Held up |
@@ -44,7 +45,10 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](../../explorations/thousand-directions/territories/T15.md#t15-20) | 58 | 4 | 2 | False |
+| [T05-129 · One number for how much blur gravity can hide](../../explorations/thousand-directions/territories/T05.md#t05-129) | 40 | 5 | 1 | False |
 | [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
+| [T05-126 · How quickly can classical gravity's noise fade between a still field and a wave?](../../explorations/thousand-directions/territories/T05.md#t05-126) | 40 | 5 | 1 | False |
+| [T05-128 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-128) | 40 | 5 | 1 | Held up |
 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |
 | [T15-106 · Can a horizon with area steps still have memory?](../../explorations/thousand-directions/territories/T15.md#t15-106) | 40 | 4 | 1 | Already published |
 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](../../explorations/thousand-directions/territories/T15.md#t15-103) | 40 | 5 | 1 | Held up |

@@ -16,6 +16,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P09](#p09) | A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure | ⏳ Waiting | R65, R66 |
 | [P10](#p10) | If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields | ⏳ Waiting | T05-112, T05-16 |
 | [P11](#p11) | Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30 | ⏳ Waiting | R72 |
+| [P12](#p12) | A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150 | ⏳ Waiting | R69, T11-106 |
+| [P13](#p13) | If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres | ⏳ Waiting | T05-113, T05-112 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
@@ -29,6 +31,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P08](#p08): Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow
 - [P09](#p09): A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure
 - [P10](#p10): If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields
+- [P12](#p12): A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150
+- [P13](#p13): If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres
 
 ## What the labels mean
 
@@ -174,3 +178,27 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** A star measured by X-ray timing or gravitational waves, compared with a speed of sound worked out some other way, such as heavy-ion collisions or nuclear theory. It needs a compactness above about 0.27 to say more than nuclear models already do. We had already seen PSR J0740+6620 (about 0.245, so at least 0.505 c), so that star is no test.
 - **We'd be wrong if:** On paper: a stable, still star with fast phase changes, whose squared speed of sound stays below s(C) everywhere. In the sky: a compact star whose matter is shown to have slower sound than this. That would point to slow phase changes, dark matter in the core, or gravity that isn't Einstein's.
 - **Who else would predict it:** Anyone who uses general relativity and trusts the 2018 conjecture expects the same, and nuclear models mostly predict faster sound anyway. A pass favours nobody.
+
+<a id="p12"></a>
+### P12 · A 98-qubit trapped-ion computer should win a 20-pair Bell game about half the time, where any world of separate halves wins less than 1 time in 150
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Setup: 40 qubits as 20 entangled pairs, one half of each pair per player. A referee picks 10 independent commuting Pauli products at random, hides them in a random full set of 20 for each player, and both players measure their set. They win if they agree on the 10 hidden ones and all their products. If quantum mechanics and the machine's published error rates are right, they win 45% to 65% of runs on Quantinuum Helios. If the outcomes are local and the hidden variables hold no information about the settings, they win at most 0.66%. If hidden variables hold at most 1 bit per run about the settings, at most 25%, and at 2 bits at most 41%.
+- **Why:** Theorem H in explorations/price-of-conspiracy/PROOF.md gives the local limit, and Theorem A turns a win rate into bits. The win rate is NUMERICAL: a gate-by-gate noise simulation (scripts/hardware.py) with two readings of the error rates in 2511.05465 gives 52% and 59%. The same two noise models put GHZ-state fidelities on that machine at 0.75 and 0.86 for 48 qubits and 0.55 and 0.73 for 94, either side of the measured 0.79 and 0.64 (2602.22211). We widened the range for what the models leave out. Note added later on 26 December 2026, with no run seen and no numbers changed: a reviewer pointed out that waiting errors can grow with the square of the time, which moves the simulated win rate to anywhere from 26% to 70%. So the range is a judgement, not an error bar.
+- **Follows from:** [R69](RESULTS.md#r69), [T11-106 · Play the Clifford game on a real quantum computer](explorations/thousand-directions/territories/T11.md#t11-106)
+- **Where to look:** Any machine with 40 or more qubits, links between any two of them and two-qubit errors near 1 in 1,000. It needs about 210 two-qubit gates a run. Use at least 100 runs, each with a fresh random choice. No bigger is better: in the simulation the evidence per run peaks at 20 to 24 pairs.
+- **We'd be wrong if:** For our simulation: a win rate outside 45% to 65% on Helios with circuits of this size. For our proof: any program that keeps the two halves separate and wins more than 0.66% on average. For a limited conspiracy: a win rate above the cap for its budget rules that budget out. A win rate stuck below 25% on a machine whose other tests say 50% would be worth a close look for hidden faults.
+- **Who else would predict it:** The two halves sit on one chip, so nothing stops them influencing each other. A pass rules out local models only if you trust that they don't. Closing that gap needs two separate linked machines. The settings of the two players must also be correlated, so the choice can't come from two independent sources. Ordinary quantum mechanics expects a pass.
+
+<a id="p13"></a>
+### P13 · If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** With a Gaussian blur of length l on every body, for waves as well as still fields, Newton's pull between point masses falls to 43% of its usual size at a separation of 2l, with l between about 11 and 37 micrometres. The lower edge is 8 if only the noise that blurred matter feels is counted.
+- **Why:** Theorem 1 in explorations/ligo/running/PROOF.md, with cold molecular hydrogen's 28 micrometre line. NUMERICAL, and the lower edge is rough. It needs the linear theory, waves that gravitate, noise that stays level within 50% of the light cone near that wavelength, and matter that loses energy to gravity no faster than Einstein says. A blur of 1 micrometre survives if the noise has a deep hole there (blind/REPORT.md).
+- **Follows from:** [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113), [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112)
+- **Where to look:** Short-range force tests at separations from 50 micrometres down to about 15. The 2020 balance reached 52 micrometres.
+- **We'd be wrong if:** Newton's pull is confirmed to 20% at a separation of 16 micrometres. Then blur survives only if the waves don't gravitate, matter has extra friction, or the noise has a hole where waves live.
+- **Who else would predict it:** Seeing gravity weaken wouldn't favour this theory. Fat gravitons and nonlocal gravity predict the same thing.

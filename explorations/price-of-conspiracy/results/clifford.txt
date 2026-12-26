@@ -1,0 +1,13 @@
+N=1: 3 bases. Best consistency found 1.0000, proved bound 1.0000. Fourth moment: formula error 6.9e-16, largest value/bound 0.750
+N=2: 15 bases. Best consistency found 0.8222, proved bound 1.0000. Fourth moment: formula error 7.4e-16, largest value/bound 0.694
+N=3: 135 bases. Best consistency found 0.7511, proved bound 1.0000. Fourth moment: formula error 1.4e-15, largest value/bound 0.670
+
+Pairs n | shared m | classical chance at most | bits per winning run | ideal CHSH on n pairs | ideal magic square on n pairs
+   9 |   3 | 4.11e-01 |   1.28 |  0.42 |  0.76
+  15 |   5 | 1.11e-01 |   3.17 |  0.69 |  1.27
+  20 |   6 | 3.60e-02 |   4.80 |  0.93 |  1.70
+  30 |  10 | 3.56e-03 |   8.13 |  1.39 |  2.55
+  45 |  15 | 1.11e-04 |  13.13 |  2.08 |  3.82
+  60 |  20 | 3.48e-06 |  18.13 |  2.78 |  5.10
+  90 |  30 | 3.40e-09 |  28.13 |  4.16 |  7.65
+ 150 |  50 | 3.24e-15 |  48.13 |  6.94 | 12.74

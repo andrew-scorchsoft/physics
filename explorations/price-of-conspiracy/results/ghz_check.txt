@@ -1,0 +1,2 @@
+components plus idle {48: 0.751, 60: 0.706, 94: 0.545} measured {48: 0.79, 60: 0.78, 94: 0.64}
+whole-device layer number {48: 0.855, 60: 0.827, 94: 0.734} measured {48: 0.79, 60: 0.78, 94: 0.64}

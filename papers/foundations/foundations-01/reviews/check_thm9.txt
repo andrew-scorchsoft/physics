@@ -1,0 +1,12 @@
+3000 lemma 10 usable False, quantum win >= 0.0000, exponent -6.379, evidence per unit -0.0003
+6000 lemma 10 usable True, quantum win >= 0.0000, exponent -0.785, evidence per unit -0.0002
+10000 lemma 10 usable True, quantum win >= 0.0000, exponent 0.244, evidence per unit -0.0001
+13000 lemma 10 usable True, quantum win >= 0.0077, exponent 0.330, evidence per unit 0.0025
+14000 lemma 10 usable True, quantum win >= 0.0189, exponent 0.357, evidence per unit 0.0067
+14500 lemma 10 usable True, quantum win >= 0.0242, exponent 0.370, evidence per unit 0.0089
+15000 lemma 10 usable True, quantum win >= 0.0292, exponent 0.375, evidence per unit 0.0109
+16000 lemma 10 usable True, quantum win >= 0.0387, exponent 0.399, evidence per unit 0.0154
+20000 lemma 10 usable True, quantum win >= 0.0706, exponent 0.484, evidence per unit 0.0341
+100000 lemma 10 usable True, quantum win >= 0.3259, exponent 0.686, evidence per unit 0.2236
+1000000 lemma 10 usable True, quantum win >= 0.5701, exponent 0.805, evidence per unit 0.4590
+100000000 lemma 10 usable True, quantum win >= 0.8190, exponent 0.927, evidence per unit 0.7592

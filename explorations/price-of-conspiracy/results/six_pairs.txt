@@ -1,0 +1,4 @@
+Build: g++ -O3 -march=native -fopenmp scripts/six_pairs.cpp -o six_pairs, then ./six_pairs TARGET. 47 takes a few minutes on 4 processors.
+target 49 of 81: impossible (best 0). Nodes at each depth: 1 1 64 3816 205380 1814400 0 0 0
+target 48 of 81: impossible (best 0). Nodes at each depth: 1 1 64 3816 487620 7267680 13154400 6289920 0
+target 47 of 81: impossible (best 0). Nodes at each depth: 1 1 64 3816 487620 7267680 58998240 200854080 0

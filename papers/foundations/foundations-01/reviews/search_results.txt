@@ -1,0 +1,8 @@
+search.c, run 26 December 2026 (gcc -O3 -march=native). Lower bounds found by local search.
+N=1 1.0000
+N=2 0.8222   half-overlap game n=2: 0.8889 (= 8/9, Lau's doily game, Theorem 3.5 of 2603.20748)
+N=3 0.7511
+N=4 0.5213   half-overlap game n=4: 0.6509
+N=5 0.3643
+N=6 0.2557   half-overlap game n=6, one synchronous rule: 7371/20000 = 0.3685
+mu/(sqrt15 d^-1.5) for N=3..6: 0.427 0.475 0.500 0.512

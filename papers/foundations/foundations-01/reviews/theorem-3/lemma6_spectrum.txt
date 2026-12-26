@@ -1,0 +1,17 @@
+A. Fix P on n qubits, list x,M,y containing it directly (no dividing out)
+ n=2 m=1 |x|=3 |M|=1 second=0.000000000000 smallest=-6.068e-17 nu=0.000000000000  diff=3.0e-17
+ n=2 m=2 |x|=3 |M|=3 second=1.000000000000 smallest=+1.000e+00 nu=1.000000000000  diff=0.0e+00
+ half-overlap graph n=2: degree 2..2, loops 0, ratio 0.500000000000, 2^-n/2 = 0.5
+ n=3 m=1 |x|=15 |M|=1 second=0.000000000000 smallest=-6.346e-17 nu=0.000000000000  diff=2.1e-16
+ n=3 m=2 |x|=15 |M|=15 second=0.444444444444 smallest=-1.667e-16 nu=0.444444444444  diff=3.3e-16
+ n=3 m=3 |x|=15 |M|=15 second=1.000000000000 smallest=+1.000e+00 nu=1.000000000000  diff=0.0e+00
+ n=4 m=1 |x|=135 |M|=1 second=0.000000000000 smallest=-4.596e-16 nu=0.000000000000  diff=2.2e-16
+ n=4 m=2 |x|=135 |M|=63 second=0.228571428571 smallest=-1.803e-16 nu=0.228571428571  diff=2.5e-16
+ n=4 m=3 |x|=135 |M|=315 second=0.571428571429 smallest=-2.311e-16 nu=0.571428571429  diff=7.8e-16
+ n=4 m=4 |x|=135 |M|=135 second=1.000000000000 smallest=+1.000e+00 nu=1.000000000000  diff=0.0e+00
+ half-overlap graph n=4: degree 56..56, loops 0, ratio 0.250000000000, 2^-n/2 = 0.25
+B. exact scheme eigenvalues
+ formulae match brute force on 3 qubits (135 maximal sets)
+ second eigenvalue == nu exactly for every m, n=2..40, and graph ratio == 2^(-n/2) exactly for even n: True
+C. order of drawing. Both orders give every flag P in M in x (then y above M) one constant weight, so they agree iff the constants do
+ uniform M,P,x,y versus uniform P,x,M,y agree for n<=12: True

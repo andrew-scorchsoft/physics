@@ -272,3 +272,28 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
+
+<a id="f01"></a>
+## F01 · The price of a conspiracy
+
+🟢 Current · 2026-12-26 · [PDF](papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) · [Source and files](papers/foundations/foundations-01)
+
+How many bits hidden variables must know about the settings to fake quantum entanglement, and a Bell test that makes the number large with simple circuits.
+
+**Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
+
+- **AI used:** Claude
+- **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
+
+<a id="f02"></a>
+## F02 · Independent settings cost at least half
+
+🟢 Current · 2026-12-26 · [PDF](papers/foundations/foundations-02/independent-settings-cost-at-least-half.pdf) · [Source and files](papers/foundations/foundations-02)
+
+What Bell tests lose when the two sides choose their settings independently, and a test that today's quantum computers might pass.
+
+**Verdict:** Independent settings can demand at most half the entanglement, and at least a sixth. A simulation says a 20-pair test should work on a current machine, but nobody has run it. No specialist has checked the proofs.
+
+- **Builds on:** [F01](PAPERS.md#f01)
+- **AI used:** Claude
+- **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
