@@ -14,10 +14,31 @@ ok   energy of a mode after t is t x (N averaged over the line)                 
 ok   p^2 noise, power 0.5: (steady noise)(loss) >= log^2 and grows                  4e+12
 ok   p^2 noise, power 1.0: (steady noise)(loss) >= log^2 and grows                  3.05e+03
 ok   p^2 noise, power 1.5: (steady noise)(loss) >= log^2 and grows                  4e+12
+ok   noise + loss >= hbar |response| when noise x loss >= (hbar response)^2/4       
+ok   copper within 6 fm: W/kg by Fourier sum against 3 hbar G/2a^3                  0.0488788  (want 0.0488787)
+ok   copper within 6 fm, W/kg                                                       0.0488787  (want 0.049)
+ok   rms-radius floor is reached by 1 - r^2/R^2                                     0.0956859  (want 0.0956859)
+ok   and by no other of 60 layouts                                                  
+ok   copper's Fermi fits leave 2 to 5% beyond 6 fm, and all give over 0.07 W/kg     {'63Cu': '2.3%', '65Cu': '2.3%', '63Cu, widest': '3.4%', '65Cu, widest': '4.1%'}
+ok   rms mass radius that still gives 0.049 W/kg, fm                                4.42381  (want 4.42)
+ok   which is over 0.5 fm more than either measured charge radius                   
+ok   carbon-12, soft shape R = 2.36 fm: above the 4 fm floor                        8.3e-16/s against 6.8e-16; 40% of the strength lies beyond 4 fm
+ok   carbon-12, soft shape R = 2.10 fm: above the 4 fm floor                        1.6e-15/s against 6.8e-16; 23% of the strength lies beyond 4 fm
+ok   carbon-12, powers of ten too much                                              19.9882  (want 20)
+ok   light cone: least upward rate (4n-1)^2/16n is zero at n = 1/4                  0.249994  (want 0.25)
+ok   and never negative                                                             
+ok   records of x and of the lowering operator carry the same signal                
+ok   both obey (Up + Down)/2 >= kap/4                                               
+ok   yet the ground state gains 1.000, 0.108 and 0e+00 quanta                       
+ok   Theorem 1's bracket over all k grows like k^2: FALSE as first written          98.185  (want 100)
 ok   shared N(k), 3 angstroms: powers of ten too much                               49.9948  (want 50)
 ok   wave part only, 370 km/s, 3 angstroms                                          37.9614  (want 38)
+ok   hydrogen, 14 to 1,000, dip half as wide as the frequency                       35.5362  (want 35.5)
+ok   hydrogen, 14 to 1,000, any N(w,k) at all                                       2.46345  (want 2.5)
 ok   xenon, dip half as wide as the frequency                                       63.7355  (want 63.7)
 ok   xenon, any N(w,k) at all                                                       28.867  (want 28.9)
 ok   deuteron, dip half as wide as the frequency                                    74.9133  (want 74.9)
 ok   deuteron, any N(w,k) at all                                                    37.8995  (want 37.9)
+ok   least blur, micrometres                                                        11.1372  (want 11.1)
+ok   least blur if only the noise that blurred matter feels counts                  7.87519  (want 7.9)
 all ok

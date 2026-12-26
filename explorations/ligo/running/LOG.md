@@ -19,3 +19,15 @@
 **Searches, 26 December 2026.** INSPIRE citing lists: 2605.05375 (2), 2511.10738 (5), 2402.17844 (17), 2603.29230 (3), gr-qc/9302028 (10), quant-ph/0411019 (13), 2506.05507 (16), 2412.04839 (11), 2602.19377 (4), 2604.06891 (5). Title searches: postquantum, Karolyhazy, least decoherence, stochastic gravity and heating, running coupling and decoherence, classical gravity and spontaneous emission. Web: trade-off for tensor modes, spontaneous excitation, vacuum production, Penington's thread, classical gravity forcing matter to absorb energy. Word-searched the source of 2611.24227, 2306.10094, 2412.04839, 2403.19748, 2603.05731, 2302.07283, 2604.08024, 2605.12955, 2608.26474, 2610.10980, 2611.38148, 2612.39828, 2603.26075, 2602.19377, 2611.17642, 2611.31247 and 2608.08803. Not opened: Penington's thread itself, known here through 2511.10738.
 
 **Slip.** The searches came before the final theorem. We searched for its idea (spontaneous excitation against wave noise) by title and on the web, but a deeper search on the final wording is still to do.
+
+## Round 2, after the referee and the blind report (26 December 2026)
+
+1. Tried to show that the referee was wrong. The bracket: for a small system k² sqrt(F_t) grows like k, and the integral from 100 to 1,000 grows by 98. The referee is right. The friction escape: worked out by hand for a record of x + i lam p, then checked with the exact equations for the spreads (the referee used a density matrix). Same signal, same noise, (Up + Down)/2 above the trade-off, and at lam = 1 nothing gained. Right again. Hydrogen to 1,000 eV: 35.5 and 2.5 with our own code. Right.
+2. Opened the action in 2605.05375 (eq (5)). At a fixed metric it holds matter's own phase and -(1/8) dT D0 dT, and nothing that joins dT to T+ + T-. So the published theory has no friction and no linked noise.
+3. Rewrote README.md around the noise-plus-loss floor. Waves come second.
+4. Copper's radius. The IAEA file charge_radii.csv opened: 3.8823(15) fm and 3.9022(14) fm. The IAEA's web page itself refused us, so we haven't seen its text. The table is usually credited to Angeli and Marinova (2013), whose paper we didn't open. Fermi fits from the source of 2505.04876 leave 2.3 to 4.1% outside 6 fm. Added a bound with no edge, which keeps 0.049 up to a root mean square radius of 4.42 fm.
+5. Carbon-12: 23 to 40% of the strength lies beyond 4 fm for soft shapes, but their full rate is above the 4 fm floor.
+6. Opened only the abstracts of 1408.6446, 1408.6460, 2504.10587, 2306.10094, gr-qc/9907057, quant-ph/0001041, 1111.6936 and 1901.07998. Took the XENONnT table, the Borexino count and the neutron star estimate from the referee.
+7. Found a misreading of our own: the authors call their bounds "preliminary", not the linear theory.
+
+**Not done:** nobody has checked round 2's new text or proofs. Pearle and Squires (1994), Penington's thread and copper's neutron radius weren't opened or found.

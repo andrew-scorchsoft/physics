@@ -1,4 +1,4 @@
-"""Heat, atoms and nuclei against wave energy, for noise whose strength may depend on w and k in any way.
+"""What noise of any strength N(w,k) must do: heat copper, lift carbon-12 (section 0), or fill space with waves (sections 1, 2).
 
 Units: SI. T/c^2 is written as a mass density. N(w,k) is the noise strength in the waves (1/alpha in the plain theory).
   loss of coherence at each (w,k)  >=  K |dT|^2 / N,       K = 8 pi^2 G^2/c^3    (complete positivity, see PROOF.md)
@@ -13,8 +13,36 @@ H0 = 67.9e3/3.0856775814913673e22
 tH, RH = 1/H0, c/H0
 me, mN, eV, a0 = 9.1093837e-31, 1.67377e-27, 1.602176634e-19, 5.29177211e-11
 K, B, QMAX = 8*np.pi**2*G**2/c**3, RH**3/(6*np.pi**2), 3.58
+MeV, fm, mu = 1e6*eV, 1e-15, 1.66053907e-27
 V_CMB = 369.8e3                        # m/s, our speed through the microwave background
-COPPER = 1e-10                         # W/kg
+COPPER = 1e-10                         # W/kg. Ten times what 2109.14980 quotes (10 pW/kg)
+
+
+# ---- 0. no waves: noise + loss >= hbar |response| at every w and k, which is 4 pi hbar G/k^2 for Newton's pull ----
+CU_CHARGE_RMS = {63: 3.8823*fm, 65: 3.9022*fm}   # IAEA table of charge radii, www-nds.iaea.org/radii/charge_radii.csv
+CU_PROTONS = {"63Cu": (4.315*fm, .494*fm), "65Cu": (4.351*fm, .491*fm), "63Cu, widest": (4.162*fm, .570*fm),
+              "65Cu, widest": (4.154*fm, .599*fm)}                # Fermi fits (half radius, softness) in 2505.04876
+
+def heat_within(a, share=1.):
+    """Least W/kg if at least this share of each nucleus's mass lies within a of its centre. Heat = 2 pi hbar G int m^2/M."""
+    return share**2*1.5*hbar*G/a**3
+
+def heat_rms(s):
+    """Least W/kg if the mass has rms radius s, no edge assumed. Best layout: 1 - r^2/R^2, R^2 = 7 s^2/3."""
+    return 15*hbar*G/(7*(7/3)**1.5*s**3)
+
+def fermi(cc, z):
+    """Fermi shape: (W/kg on the floor, share of mass beyond 6 fm, rms radius)."""
+    r = np.linspace(0, 25*fm, 25001); m = 1/(1 + np.exp((r - cc)/z)); I = lambda f: np.trapezoid(f*r*r, r)
+    M = 4*np.pi*I(m)
+    return 2*np.pi*hbar*G*4*np.pi*I(m*m)/M**2, I(m*(r > 6*fm))/I(m), np.sqrt(I(m*r*r)/I(m))
+
+C12_BE2, C12_W = 0.00397e4*fm**4, 4.43891*MeV/hbar                # 1312.5975, 0 -> 2 upwards
+BOREXINO = 1329/(488*86400*1e8/120.19*9*6.02214e23)               # 0808.2868: every count above 3 MeV after muon and position cuts
+
+def carbon_floor(a=4*fm):
+    """Least rate per second into the 4.44 MeV state, for any shape of the transition inside a."""
+    return G/hbar*4*np.pi/5*(2*mu)**2*C12_BE2/a**5
 
 
 # ---- 1. waves and still fields share N(k) ----
@@ -102,18 +130,30 @@ def least_rate(g, wlo, whi, delta):
     A = gr_emission(g, wlo, whi)
     return A*I/np.pi, A
 
+def least_friction(g, lo, hi, rate, any_noise=True):
+    """Extra downward rate that would let ground states sit still: Down - Up >= 2 x product/QMAX."""
+    X = least_q_any(g, lo, hi, rate) if any_noise else least_q_dip(g, lo, hi, rate, .5)
+    return 2*X*rate/QMAX
+
 def h2_line(delta=0.5, heat=1e-34, T=510.):
     """Hydrogen molecules J = 0 -> 2 at 28 micrometres, in cold dark clouds. heat: W per molecule. One e-fold of k, N level in it."""
     w = kB*T/hbar; u = w/c; Q2 = (2/3)*(1.67262e-27/2*(0.7414e-10)**2)**2
     return 1/u, B*K/(5*np.pi**2)*delta*u**10*Q2/(heat/(hbar*w))
 
 
-# measured ceilings on spontaneous excitation, per second per electron or nucleus
-HYDROGEN = 1e-16                                             # hydrogen stayed neutral for hundreds of millions of years
+def least_blur(felt=False):
+    """Gaussian blur that lets the 28 micrometre line through. felt: count only the noise that blurred matter feels."""
+    x, q = h2_line()
+    return x*np.sqrt(np.log(q/QMAX)/(2 if felt else 1))
+
+
+# measured limits on spontaneous excitation, per second per electron or nucleus
+HYDROGEN = 1e-16                                             # diffuse clouds: cosmic rays ionise at 1.7 to 10.6e-16 (1111.6936). 1e-15 is safer
 XENON = 1e4/(1000/0.131293*6.02214e23)/3.156e7/2             # 10^4 events per tonne-year, two K electrons per atom
 DEUTERON = 3961/(0.70e3*(2/3)*1e29*254.2*86400)              # every neutron SNO counted (quant-ph/0411019): 3361 + 2 x 300
 
 SYSTEMS = {
+    "hydrogen, 14 to 1,000 eV": (g_hydrogenic(1), 14*eV/hbar, 1000*eV/hbar, HYDROGEN),
     "hydrogen, 14 to 100 eV": (g_hydrogenic(1), 14*eV/hbar, 100*eV/hbar, HYDROGEN),
     "xenon K shell, 41 to 60 keV": (g_hydrogenic(54), 41e3*eV/hbar, 60e3*eV/hbar, XENON),
     "deuteron, 2.3 to 10 MeV": (g_deuteron(), 2.3e6*eV/hbar, 10e6*eV/hbar, DEUTERON),
@@ -130,6 +170,13 @@ def dp_floor(limit=COPPER):
     return (hbar*G/(4*np.sqrt(np.pi)*limit))**(1/3)
 
 if __name__ == "__main__":
+    print("no waves. Copper within 6 fm: at least %.3f W/kg, 10^%.1f over 1e-11 and 10^%.1f over 1e-10" %
+          (heat_within(6*fm), np.log10(heat_within(6*fm)/1e-11), np.log10(heat_within(6*fm)/1e-10)))
+    for n, p in CU_PROTONS.items(): h, tail, rms = fermi(*p); print("  %-13s Fermi fit: %.3f W/kg, %.1f%% of it beyond 6 fm, rms %.2f fm; bound with the tail left out %.3f" % (n, h, 100*tail, rms/fm, heat_within(6*fm, 1 - tail)))
+    for x in (3.9, 4.2): print("  rms mass radius %.1f fm, any layout: at least %.3f W/kg" % (x, heat_rms(x*fm)))
+    x = (15*hbar*G/(7*(7/3)**1.5*heat_within(6*fm)))**(1/3)/fm
+    print("  0.049 W/kg holds for any layout with rms mass radius under %.2f fm; neutrons at %.2f fm if protons sit at 3.90" % (x, np.sqrt((63*x*x - 29*3.9**2)/34)))
+    print("  carbon-12: at least %.1e/s, limit %.1e/s, 10^%.1f too much" % (carbon_floor(), BOREXINO, np.log10(carbon_floor()/BOREXINO)))
     print("layout constant %.3f" % layout_const())
     print("shared N(k): log10 of excess over the limit")
     for a in (1e-10, 3e-10, 1e-9, 1e-7, 1e-6, 1e-5, 1e-4):
@@ -140,7 +187,10 @@ if __name__ == "__main__":
     for name, ((g, w0), lo, hi, r) in SYSTEMS.items():
         print("%-30s limit %.1e/s  log10 excess: dip 0.5 %.1f, dip 1e-6 %.1f, any N %.1f (running 1 s: %.1f)  1/k %.1e to %.1e m" %
               (name, r, *excess(g, lo, hi, r), c/hi, c/lo))
+        C = loss_ceiling(g, lo, hi, r)
+        print("      ceiling used %.1e/s; extra downward rate that hides it: any N %.0e/s, level N %.0e/s" % (C, least_friction(g, lo, hi, C), least_friction(g, lo, hi, C, False)))
         m, A = least_rate(g, lo, hi, .1)
         print("      no wave energy used: at least %.1e/s (GR emission strength %.1e/s), over the limit by %.1e" % (m, A, m/r))
     print("no waves, any noise: Newton's pull must be blurred over R0 > %.1e m" % dp_floor())
     x, q = h2_line(); print("H2 line, N level over an e-fold: 1/k = %.1e m, excess 10^%.1f" % (x, np.log10(q/QMAX)))
+    print("  so blur above %.1f micrometres (%.1f if only the noise that blurred matter feels counts)" % (1e6*least_blur(), 1e6*least_blur(True)))

@@ -93,10 +93,56 @@ for sl in (0.5, 1.0, 1.5):
     lg = [np.log(1/x)**2 for x in e]
     true("p^2 noise, power %.1f: (steady noise)(loss) >= log^2 and grows" % sl, all(u*z >= L*(1 - 1e-9) for u, z, L in zip(steady, loss, lg)) and steady[2]*loss[2] > steady[0]*loss[0], "%.3g" % (steady[2]*loss[2]))
 
+# ---- the floor with no waves: heat in copper, carbon-12 (round 2) ----
+t = rng.normal(size=(2000, 2))*10
+true("noise + loss >= hbar |response| when noise x loss >= (hbar response)^2/4", np.all(np.exp(t[:, 0]) + np.exp(2*t[:, 1])/4/np.exp(t[:, 0]) >= np.exp(t[:, 1])*(1 - 1e-12)))
+def kheat(form, kmax):                            # by Fourier: (1/2) hbar^2 int d3k/(2pi)^3 k^2 (4 pi G/hbar k^2) F^2, per kg
+    k = np.linspace(1e-3, kmax, 200001); return s.hbar*s.G/np.pi*np.trapezoid(k*k*form(k)**2, k)
+ball = lambda x: 3*spherical_jn(1, x)/x           # beyond kmax its k^2 F^2 averages 9/(2 k^2)
+check("copper within 6 fm: W/kg by Fourier sum against 3 hbar G/2a^3", (kheat(ball, 400) + s.hbar*s.G/np.pi*4.5/400)/(6*s.fm)**3, s.heat_within(6*s.fm), 1e-3)
+check("copper within 6 fm, W/kg", s.heat_within(6*s.fm), 0.049, .01)
+def layout(p, d=0.):                              # (1 - r^2)^p round density, with a bump: int m^2 x rms^3 / M^2
+    r = np.linspace(0, 1, 20001); m = (1 - r*r)**p*(1 + d*r*r); I = lambda f: np.trapezoid(4*np.pi*r*r*f, r)
+    return I(m*m)*(I(m*r*r)/I(m))**1.5/I(m)**2
+want = s.heat_rms(1.)/(2*np.pi*s.hbar*s.G)
+check("rms-radius floor is reached by 1 - r^2/R^2", layout(1), want, 1e-4)
+true("and by no other of 60 layouts", min(layout(p, d) for p in np.linspace(.2, 5, 10) for d in np.linspace(-.9, 4, 6)) >= want*(1 - 1e-6))
+fits = {n: s.fermi(*v) for n, v in s.CU_PROTONS.items()}
+true("copper's Fermi fits leave 2 to 5% beyond 6 fm, and all give over 0.07 W/kg", all(.02 < f[1] < .05 and f[0] > .07 for f in fits.values()), str({n: "%.1f%%" % (100*f[1]) for n, f in fits.items()}))
+check("rms mass radius that still gives 0.049 W/kg, fm", (s.heat_rms(s.fm)/s.heat_within(6*s.fm))**(1/3), 4.42, .002)
+true("which is over 0.5 fm more than either measured charge radius", 4.42*s.fm - max(s.CU_CHARGE_RMS.values()) > .5*s.fm)
+r = np.linspace(1e-3, 16, 20001)*s.fm
+for R, d in ((2.36, .52), (2.1, .45)):            # carbon: two soft surface shapes, position space
+    x_ = np.exp((r/s.fm - R)/d); tr = r*x_/(1 + x_)**2; tr /= np.trapezoid(tr*r**4, r)
+    inner = np.concatenate([[0], np.cumsum((tr*r**4)[1:] + (tr*r**4)[:-1])*(r[1] - r[0])/2])
+    rate = s.G/s.hbar*4*np.pi/5*(2*s.mu)**2*s.C12_BE2*2*np.trapezoid(tr*inner/r, r); share = inner[np.searchsorted(r, 4*s.fm)]
+    true("carbon-12, soft shape R = %.2f fm: above the 4 fm floor" % R, rate > s.carbon_floor(), "%.1e/s against %.1e; %.0f%% of the strength lies beyond 4 fm" % (rate, s.carbon_floor(), 100*(1 - share)))
+check("carbon-12, powers of ten too much", np.log10(s.carbon_floor()/s.BOREXINO), 20.0, .003)
+nq = np.geomspace(1e-3, 1e3, 200001); up = nq + 1/(16*nq) - .5
+check("light cone: least upward rate (4n-1)^2/16n is zero at n = 1/4", nq[np.argmin(up)], .25, 1e-3); true("and never negative", up.min() > -1e-9)
+
+# ---- friction: watch x + i lam p. Same record, same noise. lam = 1 watches the lowering operator ----
+kap, res = .1, []
+for lam in (0, .5, 1.):                           # exact Heisenberg equations for the means and spreads of L = sqrt(kap/2)(x + i lam p)
+    al = np.sqrt(kap/2); V, m_, dt = np.eye(2)/2, np.array([.4, .2]), 1e-2
+    A_ = np.array([[-al*al*lam, 1], [-1, -al*al*lam]]); Dn = np.diag([al*al*lam**2, al*al])
+    sig0 = 2*al*m_[0]
+    f_ = lambda V: A_@V + V@A_.T + Dn
+    for _ in range(4000):
+        a1 = f_(V); a2 = f_(V + dt/2*a1); a3 = f_(V + dt/2*a2); V = V + dt/6*(a1 + 2*a2 + 2*a3 + f_(V + dt*a3))
+    upr, dnr = kap*(1 - lam)**2/4, kap*(1 + lam)**2/4
+    res.append((sig0, V.trace()/2 - .5, upr, (upr + dnr)/2))
+true("records of x and of the lowering operator carry the same signal", len({round(z[0], 12) for z in res}) == 1)
+true("both obey (Up + Down)/2 >= kap/4", all(z[3] >= kap/4 - 1e-15 for z in res))
+true("yet the ground state gains %.3f, %.3f and %.0e quanta" % tuple(abs(z[1]) for z in res), abs(res[0][1] - kap*40/4) < .05 and abs(res[2][1]) < 1e-8)
+w_, z_ = 1., np.array([1, 10, 100, 1000]); br = [quad(lambda k: k*k*np.sqrt(2/(np.pi*1e4))/abs(k - 1), 1.5, z)[0] if z > 1.5 else 0 for z in z_]
+check("Theorem 1's bracket over all k grows like k^2: FALSE as first written", br[3]/br[2], 100, .03)
+
 # ---- headline numbers ----
 check("shared N(k), 3 angstroms: powers of ten too much", np.log10(s.q_shared(3e-10)/s.QMAX), 50.0, 0.002)
 check("wave part only, 370 km/s, 3 angstroms", np.log10(s.q_moving(3e-10)/s.QMAX), 38.0, 0.002)
-for nm, want in (("xenon", (63.7, 28.9)), ("deuteron", (74.9, 37.9))):
+for nm, want in (("hydrogen, 14 to 1,000", (35.5, 2.5)), ("xenon", (63.7, 28.9)), ("deuteron", (74.9, 37.9))):
     (gg, _), lo, hi, r = next(v for k_, v in s.SYSTEMS.items() if k_.startswith(nm))
-    e = s.excess(gg, lo, hi, r); check(nm + ", dip half as wide as the frequency", e[0], want[0], .003); check(nm + ", any N(w,k) at all", e[2], want[1], .004)
+    e = s.excess(gg, lo, hi, r); check(nm + ", dip half as wide as the frequency", e[0], want[0], .003); check(nm + ", any N(w,k) at all", e[2], want[1], .02 if "hyd" in nm else .004)
+check("least blur, micrometres", 1e6*s.least_blur(), 11.1, .01); check("least blur if only the noise that blurred matter feels counts", 1e6*s.least_blur(True), 7.9, .01)
 print("FAILED: %d" % bad if bad else "all ok"); sys.exit(bool(bad))

@@ -2,6 +2,14 @@
 
 26 December 2026. AI-written, done blind to the rest of the repo's work on this question. **No specialist has checked it, and no second agent has refereed it.** Every number is printed by `scripts/verify.py` (about 5 seconds).
 
+> **Note added on 26 December 2026, after [the referee's report](../REFEREE.md), part 5. The text below is unchanged.** Three things in it are wrong or too strong.
+>
+> 1. **The light-cone row (5.3 x 10^-22) is FALSE as derived.** The floor limits the average of the up and down rates, and on the cone the upward rate can be zero, as in the ordinary vacuum. The number is still a safe lower limit, because just beside the cone the rate is at least 6 x 10^-21. The corollary on relativity used this row. It's PROVED only with that repair, and only if gravity's response is smooth near p² = 0.
+> 2. **"Gamma/(16 n)" is FALSE unless n is well below 1/8.** The right formula is Gamma (4n - 1)²/(16 n), which is zero at n = 1/4.
+> 3. **The 1 micrometre survivor isn't shown to be viable.** It passes the tests listed here. The energy of its still-field noise is undecided, and it might overheat the coldest known neutron star. Write "a survivor of these tests".
+>
+> Also: "all in 6 fm" for copper leaves out 2 to 4% of the nucleus, but 0.049 W/kg holds ([README](../README.md)). The 3.9 nanometre limit from carbon is fragile. For carbon, quote 6.8 x 10^-16. The referee confirmed Theorems 1 and 2, the copper number and the carbon number.
+
 ## Answer
 
 **No, as long as matter pulls on gravity in the ordinary way at every scale.** Changing how the noise depends on scale can get past LIGO, LISA Pathfinder, interference, and heat from atom-sized blobs of mass. It can't get past nuclei. Whatever the noise is, the field's noise and the decoherence together can't fall below a floor set by gravity's own response. That floor would lift carbon-12 nuclei to their 4.44 MeV state at least 10^20 times more often than Borexino's counts allow. It would also heat cold copper about 5 x 10^9 times more than is seen.
