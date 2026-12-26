@@ -1,0 +1,22 @@
+CHSH uniform: E,C = 0.04627384685340705 0.04627385643188338
+random (signalling allowed) E,C = 0.36357834313612003 0.36357834313617166
+random (signalling allowed) E,C = 0.49391413708708404 0.49391413710458526
+random (signalling allowed) E,C = 0.4165977837071132 0.41659778370758127
+random (signalling allowed) E,C = 0.01631420536296723 0.01631420536306711
+random (signalling allowed) E,C = 0.11559104769498954 0.11559104769581871
+Theorem E violations 0  log2(1e31)= 102.97977094150822
+D=1e2: loss bound 2.663, heuristic true loss 0.900, log_d classical bound low 0.300 mid inf
+D=1e3: loss bound 1.693, heuristic true loss 0.672, log_d classical bound low -0.202 mid inf
+D=1e4: loss bound 1.071, heuristic true loss 0.464, log_d classical bound low -0.500 mid -0.048
+D=1e4.3: loss bound 0.930, heuristic true loss 0.410, log_d classical bound low -0.564 mid -0.304
+D=1e5: loss bound 0.674, heuristic true loss 0.307, log_d classical bound low -0.686 mid -0.999
+D=1e6: loss bound 0.430, heuristic true loss 0.201, log_d classical bound low -0.805 mid -2.390
+D=1e8: loss bound 0.181, heuristic true loss 0.088, log_d classical bound low -0.927 mid -8.525
+D=1e10: loss bound 0.079, heuristic true loss 0.041, log_d classical bound low -0.973 mid -27.346
+D=1e12: loss bound 0.036, heuristic true loss 0.020, log_d classical bound low -0.990 mid -86.624
+D=1e16: loss bound 0.008, heuristic true loss 0.005, log_d classical bound low -0.999 mid -866.431
+D=1e20: loss bound 0.002, heuristic true loss 0.002, log_d classical bound low -1.000 mid -8664.339
+
+real	0m56.241s
+user	0m55.645s
+sys	0m0.016s

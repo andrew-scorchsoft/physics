@@ -8,3 +8,6 @@ All entries 26 December 2026.
 4. **First route to the lower bound.** The Khot-Vishnoi game gives at most φ^-5 = 0.090 bits per unit of entanglement by the simple win-or-lose count. Not tight.
 5. **Second route.** Pauli (stabiliser) measurements looked neat, but we only had an L2 bound, which is too weak. Dropped. See DEAD-ENDS.md.
 6. **Third route, which worked.** Replace Khot-Vishnoi's random noise by the sign of a random sum of m characters. Quantum players see almost all of its weight on a short list, and classical players see something close to pure noise.
+7. **Blind check.** An agent given only the questions got the same three answers, with a different game for the hard step. See BLIND.md.
+8. **Referee.** A separate agent tried to break the proof and couldn't. It found seven things to fix, and we accepted all of them. The main ones: Theorem E's closing sentence forgot "if outcomes are local" and used a p-value read afterwards as if it were fixed in advance (103 bits should be 88), and the corollary read as stronger than the proof. The rewritten Theorem E part 2 follows the referee's own repair, so only its proposer and the author have checked it.
+9. **Experiments.** An agent opened each Bell paper and copied its p-value. See results/bell_tests.csv.

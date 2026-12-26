@@ -8,7 +8,7 @@ Two parties get settings x, y with distribution μ(x,y) and give outcomes a, b w
 
 - **Local model.** A hidden variable λ, independent of the settings, with p_L(ab|xy) = Σ_λ r(λ) P(a|x,λ) Q(b|y,λ). Call the set of these correlations LOC.
 - **Conspiratorial model.** The same, except that λ may depend on the settings: p(ab|xy) = Σ_λ q(λ|xy) P(a|x,λ) Q(b|y,λ). This covers superdeterminism, retrocausal models, and anything else where outcomes stay local but "statistical independence" fails. The cause of the dependence doesn't matter here.
-- **Conspiracy cost.** C_μ(p) = the least mutual information I(λ;XY) of any conspiratorial model that gives p exactly.
+- **Conspiracy cost.** C_μ(p) = the least mutual information I(λ;XY) of any conspiratorial model that gives p exactly at every setting with μ(xy) > 0. Settings that never occur don't count.
 - **Bell evidence.** E_μ(p) = min over p_L in LOC of Σ μ(xy) D(p(·|xy) ‖ p_L(·|xy)). Van Dam, Gill and Grunwald call this the statistical strength of the test. It's the average evidence per run, in bits, against the best local model.
 
 ## 1. Theorem A: the conspiracy costs exactly what the evidence is worth
@@ -79,7 +79,7 @@ Expand 1_A and 1_B in the characters w_S(u) = Π_{t in S} u(t), for S inside T:
 
     Pr(win through J) = d Σ_S Â(S) B̂(S) λ_J(S),   λ_J(S) = E Π_{t in S} z(t) χ_{c_J}(t).
 
-Given the c_i, the factor Π_S χ_{c_J}(t) is a fixed sign. So, with K the event of a given choice of c,
+Given the c_i, the factor Π_S χ_{c_J}(t) is a fixed sign. So, for η ≤ 1/2,
 
     |λ_J(S)| ≤ (1-2η)^{|S|} · E_c | E_g Π_{t in S} sgn G(t) |.      (*)
 
@@ -103,7 +103,7 @@ With κ! ≥ (κ/e)^κ ≥ (ℓ/2e)^κ and det(I+K)^{-1/2} ≤ (8/7)^{ℓ/2}, th
 
 Split the sum over S by size, with ℓ_1 = δ ln d, δ = D^{-1/4}, and ℓ_2 = (ln d)/(2η).
 
-- **|S| ≤ ℓ_1.** Use |λ| ≤ 1, Cauchy-Schwarz and the level-k inequality (O'Donnell, *Analysis of Boolean Functions*, section 9.5): for a set of density α and k ≤ 2 ln(1/α), Σ_{|S|≤k} Â(S)² ≤ α² (2e ln(1/α)/k)^k. That bound grows with k in this range. The contribution is at most d · d^{-2} (2e/δ)^{δ ln d}.
+- **|S| ≤ ℓ_1.** (Use the whole-number part of ℓ_1.) Use |λ| ≤ 1, Cauchy-Schwarz and the level-k inequality (O'Donnell, *Analysis of Boolean Functions*, section 9.5): for a set of density α and k ≤ 2 ln(1/α), Σ_{|S|≤k} Â(S)² ≤ α² (2e ln(1/α)/k)^k. That bound grows with k in this range. The contribution is at most d · d^{-2} (2e/δ)^{δ ln d}.
 - **ℓ_1 < |S| ≤ ℓ_2.** Σ_S |Â B̂| ≤ (αα)^{1/2} = 1/d by Parseval. The contribution is at most the largest |λ_J(S)| in this range.
 - **|S| > ℓ_2.** |λ| ≤ (1-2η)^{ℓ_2} ≤ e^{-ln d} = 1/d, so the contribution is at most 1/d.
 
@@ -115,13 +115,13 @@ There are at most (1+m)^q = 2^{O(D^{3/4})} = d^{O(D^{-1/4})} choices of J. Add t
 
 ## 4. Theorem C: entanglement entropy is the exact price per copy
 
-**Theorem C.** *Let ψ be a pure state of two parties with entanglement entropy S. Let P(ρ) be the largest value of C_μ(p) = E_μ(p) over all finite sets of settings, all μ, and all local measurements on ρ. Then P(ψ^{⊗N})/N → S.*
+**Theorem C.** *Let ψ be a pure state of two parties with entanglement entropy S. Let P(ρ) be the supremum of C_μ(p) = E_μ(p) over all finite sets of settings, all μ, and all local measurements on ρ. Then P(ψ^{⊗N})/N → S.*
 
 **Proof.** *Upper bound.* Theorem B gives P(ψ^{⊗N}) ≤ NS for every N.
 
 *Lower bound.* Assume S > 0 and fix a small δ > 0. Put D_N = ⌊N(S - 2δ)⌋. Before looking at the settings, each party measures the type of its N-copy Schmidt basis label. Both always get the same type, and the state left is maximally entangled with dimension equal to the size of the type class. With probability tending to 1 that size is at least 2^{N(S-δ)} (Bennett, Bernstein, Popescu and Schumacher, 1996). Each then cuts the type class into blocks of 2^{D_N} basis labels and measures which block it's in. The leftover has probability at most 2^{-δN}. Otherwise they share a maximally entangled state of dimension 2^{D_N}, and no message was sent. They play the game of Theorem D at D = D_N, answering anything if something failed. So they win with probability w → 1.
 
-The players' real settings are only (x,y). The referee's other choices, z and the c_i, depend on (x,y) but not on the answers or on λ once (x,y) is known, so including them changes neither side of Theorem A. Now apply data processing to the event "win". Any local p_L wins with probability at most ω = 2^{-D_N(1-o(1))}, so
+The players' real settings are only (x,y). The referee's other choices, z and the c_i, depend on (x,y) but not on the answers or on λ once (x,y) is known, so including them changes neither side of Theorem A. In other words, let V(x,y,a,b) be the chance of a win given those four, and pass them through a channel that says "win" with that chance. Now apply data processing to that answer. Any local p_L wins with probability at most ω = 2^{-D_N(1-o(1))}, so
 
     E_μ(p) ≥ w log(w/ω) + (1-w) log((1-w)/(1-ω)) ≥ w log(1/ω) - 1 = (1-o(1)) D_N.
 
@@ -129,16 +129,21 @@ So the lower limit of P(ψ^{⊗N})/N is at least S - 2δ, for every δ > 0. ∎
 
 The referee's Gaussians are only a way to choose z. The pair (x,y) takes finitely many values, so the settings are finite.
 
-**Corollary (no discount).** *Any theory that keeps outcomes local, and lets hidden variables hold at most (1-δ) bits about the settings per unit of entanglement entropy used, disagrees with quantum mechanics. One bit per unit is always enough.*
+**Corollary (no discount).** *For every pure entangled ψ and every δ > 0 there are a number of copies N, a finite set of settings with a distribution μ, and joint measurements on the N copies, such that any model with local outcomes that matches quantum mechanics there needs I(λ;XY) > (1-δ)NS bits. No measurement on pure states ever needs more than NS.*
+
+This is about average information, and about joint measurements on very many copies. No experiment so far comes near it. A single CHSH pair at the quantum maximum needs only 0.0463 bits.
+
+**How large is "very many"?** With the parameters in Theorem D the bounds say nothing until D is above about 15,000. Better parameters help: `scripts/verify.py` finds a proved 0.22 bits per unit at D = 1,000, 0.51 at 10,000 and 0.80 at a million. This is a statement of principle, not a design for an experiment.
 
 ## 5. Theorem E: turning a real experiment's p-value into bits
 
-Let s be the full list of settings in an experiment, drawn from a known distribution, and o the full list of outcomes. The null hypothesis is "local hidden variables, possibly with memory of earlier runs, and λ independent of s". Suppose the published test is valid, so that Pr(p-value ≤ α) ≤ α under any such null.
+Let s be the full list of settings in an experiment and o the full list of outcomes. Take a **local rule** K(o|λ,s): λ is whatever was fixed independently of earlier settings, each outcome depends only on λ and what could have reached it, and any memory of earlier runs is part of the rule. The null hypothesis is that λ is independent of s, and that s follows a distribution the test allows. Suppose the test is valid, so Pr(p-value ≤ α) ≤ α under every such null.
 
-**Theorem E.** *Suppose the world is really a conspiratorial version of the same model: outcomes come from the same kind of local rule, but λ and s have joint distribution q(λ,s). Let i = log [q(λ,s) / q(λ)q(s)] be the information λ actually carries about the settings used, whose average is I(λ;s). Then for every α and k*
+**Theorem E.** *Suppose outcomes really do come from a local rule K, but λ and s have joint distribution q(λ,s), and the settings alone follow a distribution q(s) that the test allows. Let i = log [q(λ,s) / q(λ)q(s)] be the information λ actually carries about the settings used. Its average is I(λ;s). Then*
 
-    Pr( p-value ≤ α and i < log(1/α) - k ) ≤ 2^{-k}.
+1. *for an α fixed in advance, Pr(p-value ≤ α and i < log(1/α) - k) ≤ 2^{-k}*
+2. *for a p-value p read off afterwards, with n = ⌊log(1/p)⌋ ≥ 1, i ≥ n - 2 log n - 0.72 - k, except with probability at most 2^{-k}.*
 
-**Proof.** With λ and s drawn independently from q(λ)q(s), the null holds, so the event R = {p-value ≤ α} has probability at most α. Changing measure, q(R and i < t) ≤ 2^t Pr_{q×q}(R) ≤ 2^t α. Put t = log(1/α) - k. ∎
+**Proof.** Draw λ and s independently from q(λ)q(s) and use the same K. Then the null holds, so R = {p-value ≤ α} has probability at most α. Changing measure, q(R and i < t) ≤ 2^t α. Put t = log(1/α) - k. For part 2, use part 1 at each α = 2^{-n} with allowance 2^{-k}(6/π²)/n², and add up. Here log(π²/6) = 0.718. ∎
 
-So a Bell test with p-value 10^{-31} shows that either something with chance below 2^{-k} happened, or the hidden variables held at least 103 - k bits about the settings that were used. Strictly, α should be fixed before the run.
+**Reading it.** *If outcomes are local*, then a published p-value of 10^{-31} means that either something with chance at most 2^{-k} happened, or the hidden variables held more than about 88 - k bits about the settings used. Ordinary quantum mechanics is the third option, and needs no bits at all.
