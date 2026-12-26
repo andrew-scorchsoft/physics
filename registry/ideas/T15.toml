@@ -249,6 +249,7 @@ scorer_notes = ["Straight optimisation over equations of state; many papers on t
 
 [[idea]]
 id = "T15-20"
+status = "done"
 title = "The tidal reading that would prove a sub-solar object isn't a star"
 claim = "No neutron or hybrid star below 0.9 solar masses can have a tidal deformability under 150, given nuclear theory up to 1.1 times nuclear density, causality and a maximum mass of at least 2 suns. A smaller value would point to a primordial black hole or an exotic object."
 why = "Sub-solar black holes would be new physics from the early universe. This gives gravitational-wave searches a rejection line that doesn't trust any one matter model."
@@ -259,6 +260,11 @@ descendant = true
 helps = ["T14", "T13", "T19"]
 scores = [1, 4, 4, 3, 2, 3, 4, 2]
 scorer_notes = ["Optimisation is tractable and sharp. Russo-Urbano 2512.19519 already gives a causal lower tidal limit; crust-anchored hybrid version remains."]
+notes = "explorations/ligo/tidal"
+verdict = "false"
+outcome = "False. A 0.9-sun star can have a tidal deformability of 2.5, if ordinary nuclear matter jumps to a much denser form after the first kind of star reaches 2 suns, and sound can reach light speed. We know of no way such a star would form."
+prior_check = "Searched on 26 December 2026. The loophole behind the counterexample is Essick's (2405.05395)."
+no_prediction = "It removes a test. A very small tidal reading doesn't prove that an object is a black hole."
 
 [[idea]]
 id = "T15-21"

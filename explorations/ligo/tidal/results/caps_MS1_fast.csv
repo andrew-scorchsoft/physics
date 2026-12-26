@@ -1,7 +1,7 @@
 nuclear_model,conversion,trusted_density_over_saturation,pressure_there_MeV_fm3,least_cap_for_2_suns,critical_cap_1p4,slow_least_Lambda_1p4_at_one_third
-MS1,fast,0.75,2.3007,0.18487,0.3021,
-MS1,fast,0.85,3.4443,0.19662,0.33032,
-MS1,fast,1,5.8164,0.21168,0.37192,
-MS1,fast,1.25,11.942,0.22794,0.43784,
-MS1,fast,1.5,21.497,0.22783,0.49478,
-MS1,fast,2,53.743,0.10005,0.54546,
+MS1,fast,0.75,2.3007,0.18491,0.3021,
+MS1,fast,0.85,3.4443,0.19675,0.33042,
+MS1,fast,1,5.8164,0.21182,0.37222,
+MS1,fast,1.25,11.942,0.22845,0.43872,
+MS1,fast,1.5,21.497,0.22929,0.4978,
+MS1,fast,2,53.743,0.10524,0.56216,

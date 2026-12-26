@@ -709,7 +709,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 510 | 60 | [T13-22 · The standard software shortcut for phantom crossing is safe to half a chi-squared unit](explorations/thousand-directions/territories/T13.md#t13-22) | Quick win | Not started |
 | 511 | 60 | [T15-05 · Do published merger-simulation tables break the QCD inequality?](explorations/thousand-directions/territories/T15.md#t15-05) | Quick win | Not started |
 | 512 | 60 | [T15-06 · The perturbative QCD cap on compactness isn't one third](explorations/thousand-directions/territories/T15.md#t15-06) | Quick win | Not started |
-| 513 | 60 | [T19-04 · D04: no stable causal star is harder to squeeze than tidal deformability 2.18](explorations/thousand-directions/territories/T19.md#t19-04) | Quick win | Not started |
+| 513 | 60 | [T19-04 · D04: no stable causal star is harder to squeeze than tidal deformability 2.18](explorations/thousand-directions/territories/T19.md#t19-04) | Quick win | Already known |
 | 514 | 60 | [T20-24 · Is a dying black hole as steady as thermodynamics allows?](explorations/thousand-directions/territories/T20.md#t20-24) | Quick win | Not started |
 | 515 | 60 | [T08-32 · A certified proof that the Higgs quartic coupling turns negative](explorations/thousand-directions/territories/T08.md#t08-32) | Quick win | Not started |
 | 516 | 60 | [T15-46 · What would it take to fail the black hole area test?](explorations/thousand-directions/territories/T15.md#t15-46) | Quick win | Not started |
@@ -859,7 +859,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 660 | 58 | [T11-16 · The best known ceiling on unordered cause and effect isn't reached](explorations/thousand-directions/territories/T11.md#t11-16) | Core bet | Not started |
 | 661 | 58 | [T11-30 · Conserving all three spin directions costs more than conserving one](explorations/thousand-directions/territories/T11.md#t11-30) | Quick win | Not started |
 | 662 | 58 | [T15-07 · The exact sound-speed cap that would forbid light rings around neutron stars](explorations/thousand-directions/territories/T15.md#t15-07) | Quick win | Not started |
-| 663 | 58 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](explorations/thousand-directions/territories/T15.md#t15-20) | Quick win | Not started |
+| 663 | 58 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](explorations/thousand-directions/territories/T15.md#t15-20) | Quick win | Done |
 | 664 | 58 | [T18-13 · How often do searches for counterexamples miss one that is there?](explorations/thousand-directions/territories/T18.md#t18-13) | Quick win | Not started |
 | 665 | 58 | [T19-03 · D03: a 2-solar-mass star smaller than 10.9 km would prove sound beats the 1/3 limit](explorations/thousand-directions/territories/T19.md#t19-03) | Quick win | Not started |
 | 666 | 58 | [T19-17 · The extreme flows behind G07 are stable at every wavelength](explorations/thousand-directions/territories/T19.md#t19-17) | Quick win | Not started |

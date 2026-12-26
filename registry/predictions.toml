@@ -81,3 +81,16 @@ rivals = "Ordinary quantum mechanics expects the fringe to survive, as does quan
 status = "waiting"
 date = "2026-12-26"
 by = "classical gravity agent (T05-16). The third referee checked the bound for this run, not this entry"
+
+[[prediction]]
+id = "P08"
+title = "Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow"
+expect = "If the squared sound speed stays at or below 1/3 beyond nuclear saturation density, nuclear matter below it is as modelled, and phase changes are fast, every 1.4-sun star has tidal deformability of at least about 470 (463 to 512 as the nuclear pressure at saturation varies). Two such stars in a merger like GW170817 give a binary value of at least about 540. If phase changes are slow, the floor is no higher than 34 to 42. We don't predict which excuse is true. We predict that one of them must be."
+because = "Claims 5, 5a and 6 in explorations/ligo/tidal/README.md. NUMERICAL searches, so the floors are CONJECTURE. Extra assumptions: general relativity, stars that barely rotate, cold perfect-fluid matter, one kind of matter for all stars, and at least 2.0 suns for the heaviest one. The fast floor needs nuclear matter trusted to 0.81 to 0.86 of saturation, in five nuclear models and one family of matter."
+from = ["R48", "R49"]
+where = "Gravitational waves from neutron star mergers. If the true value is about 300, as in the SLy model, ruling out 470 at three sigma needs an error of about 57 on Lambda, for two alike stars. GW170817 gave 80 to 200 on the binary value at a signal-to-noise ratio of 33, so it takes a ratio of roughly 50 to 120 by simple scaling, or several quieter events put together. That is a planned-detector upgrade or a lucky nearby merger, not a new kind of machine. Reaching the slow floor of 34 to 42 needs errors of about 10, so a next-generation detector. Use the likelihood, not the posterior, because the priors on Lambda are wide."
+fails_if = "On paper: matter with squared sound speed at most 1/3 beyond saturation, fast phase changes and a 2-sun star, that also gives a stable 1.4-sun star with Lambda below about 460. Anyone with a star solver can look now. In the sky nothing can break the either-or statement itself, but a well-measured Lambda above 470 would leave the cap of 1/3 standing."
+rivals = "Plenty of standard nuclear models already expect a value below 470, with sound above 1/3. Of the five fits we used, SLy (296), AP4 (248) and WFF1 (152) do, and MPA1 (479) and MS1 (1379) don't. So seeing one favours no theory of ours. Alford et al. (1501.07902), Reed and Horowitz (1910.05463) and Drischler et al. (2009.06441) made close versions of the argument first. What we add is that fast phase changes can't be the way out, and slow ones can. GW170817 has already been looked at: a cap of 1/3 with fast changes fits at best 0.15 to 0.23 times as well as the favourite value, so this must be tested on other events. A black hole of 1.4 suns, with Lambda of zero, would mimic a pass, so the object must be shown to be a star."
+status = "waiting"
+date = "2026-12-26"
+by = "LIGO tidal agent"

@@ -19,9 +19,14 @@ check('   one jump at s=1/3',floor_one(1.4,2.,1/3,RHOS)['L'],469.811,.05)
 r=loophole.scan(1/3,1.,2.); check('   heaviest second-branch star at s=1/3 (suns)',r[1],.4715,.01); check('   least Lambda on it',r[2],28.36,.3)
 r=floor_two(.9,2.,1.,1.1*RHOS); check('T15 idea: 0.9 suns, nuclear matter to 1.1 saturation, s=1 (claimed at least 150)',r['L'],2.532,.02)
 import caps
-for rm,w in ((1.,.3945),(1.5,.5818)): check(f'critical cap, fast, SLy to {rm} x saturation (referee 0.395, 0.58)',caps.fast_cap('SLy',rm),w,.002)
-check('critical cap, fast, MS1 to 1 x saturation',caps.fast_cap('MS1',1.),.3719,.002)
-set_slow(1); S=caps.Mat('SLy',1.,1/3); r=caps.slow_least(S,1.4); check('slow phase changes, s=1/3, SLy to saturation: Lambda at 1.4 suns',r['L'],37.94,.05); check('   radius in km',r['R']*caps.KMU,9.71,.02)
-check('critical cap, slow',caps.slow_cap('SLy',1.),.2315,.001); set_slow(0); check('   least cap for 2 suns, the same',caps.least_cap('SLy',1.),.2315,.001)
+for m,rm,w in (('SLy',1.,.3945),('SLy',1.5,.582),('MS1',1.,.372),('MS1',2.,.562)): # stable 1.4-sun star just above the cap, none just below
+    g=[caps.fast_gap(caps.Mat(m,rm,w+d),1.4)[0] for d in (-.002,.002)]; check(f'critical cap, fast, {m} to {rm} x saturation, is within 0.002 of {w} (1=yes)',float(g[0]<0<g[1]),1,0)
+p,e=caps.nuclear('SLy',caps.RHOS); K=np.append(np.diff(e)/np.diff(p),1/.36); E=np.append(e[:-1],1.56*e[-1]); M=lambda x: star(p,E,K,p[-1]*x)['M']*MU # early jump: a separate branch holds 1.4 and 2 suns
+g=np.geomspace(1.02,200,300); m=[M(x) for x in g]; i=next(i for i in range(60,300) if m[i]>1.4); lo,hi=g[i-1],g[i]
+for _ in range(40): c=.5*(lo+hi); lo,hi=(lo,c) if M(c)>1.4 else (c,hi)
+t=star(p,E,K,p[-1]*hi); check('early jump, s=0.36: first branch ends at (suns)',M(1.0001),.1604,1e-4); check('   mass then dips (1=yes)',float(min(m[:60])<M(1.0001)-4e-5),1,0)
+check('   heaviest far-side star',max(m),2.09,.002); check('   Lambda at 1.4 suns, stable (referee 498)',t['L']*t['ok'],497.25,.1); check('   second code',star2(p,E,K,p[-1]*hi)['L'],497.25,.1)
+set_slow(1); S=caps.Mat('SLy',1.,1/3); r=caps.slow_least(S,1.4); check('slow phase changes, s=1/3, SLy to saturation: Lambda at 1.4 suns',r['L'],37.925,.03); check('   radius in km',r['R']*caps.KMU,9.71,.02)
+check('critical cap, slow',caps.slow_cap('SLy',1.),.2314,.001); set_slow(0); check('   least cap for 2 suns, the same',caps.least_cap('SLy',1.),.2315,.001)
 if len(sys.argv)>1: subprocess.check_call([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'gw170817.py'),sys.argv[1]])
 print('all checks passed' if not bad else f'{bad} FAILED'); sys.exit(bool(bad))

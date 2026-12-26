@@ -71,6 +71,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R45](#r45) | In the linear version of that theory, a body on two separated paths loses contrast at least as fast as a uniform one of the same mass and volume would, however its mass is arranged or moves inside. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/classical) |
 | [R46](#r46) | A horizon with evenly spaced levels, one line exactly at zero area change and a gentle, linear response can't swallow a wave and stay silent past half its return time. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/moonshot) |
 | [R47](#r47) | For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5. | 🔢 Numerical |  | [notes](explorations/ligo/corrections) |
+| [R48](#r48) | If sound's squared speed stays below 1/3 of light's and pulsars reach 2 suns, a 1.4-sun star needs a tidal deformability of about 470 or more when matter changes form quickly. When it changes slowly, the floor is no higher than 34 to 42. | 🔢 Numerical |  | [notes](explorations/ligo/tidal) |
+| [R49](#r49) | A small, dense 1.4-sun twin star, beyond a first family that reaches 2 suns, needs a squared sound speed above about 0.40 of light's if nuclear matter is trusted to saturation, and 0.58 at 1.5 times. That's for quick changes of form and the SLy model. Slow changes have no such limit. | 🔢 Numerical |  | [notes](explorations/ligo/tidal) |
 
 ## Details
 
@@ -524,3 +526,21 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The published formula expands in a quantity that is about 30 where the limit is set, and it needs to be small. Two separate codes agree.
 - **Weak point:** The number depends strongly on gamma: at 0.99 it is 4.9e-6. No physicist has checked it, and the paper's authors haven't been asked.
 - **Source:** [notes](explorations/ligo/corrections)
+
+<a id="r48"></a>
+### R48 · 🔢 Numerical
+
+**If sound's squared speed stays below 1/3 of light's and pulsars reach 2 suns, a 1.4-sun star needs a tidal deformability of about 470 or more when matter changes form quickly. When it changes slowly, the floor is no higher than 34 to 42.**
+
+- **Why:** Searches over nuclear matter with jumps in density. Two agents' codes agree on the slow case, and the referees found nothing that beats the fast one.
+- **Weak point:** A search, not a proof. It needs nuclear matter trusted to about 0.85 of saturation. Much of the fast half was published for two nuclear models in 2015 (1501.07902).
+- **Source:** [notes](explorations/ligo/tidal)
+
+<a id="r49"></a>
+### R49 · 🔢 Numerical
+
+**A small, dense 1.4-sun twin star, beyond a first family that reaches 2 suns, needs a squared sound speed above about 0.40 of light's if nuclear matter is trusted to saturation, and 0.58 at 1.5 times. That's for quick changes of form and the SLy model. Slow changes have no such limit.**
+
+- **Why:** A map for five nuclear models and six trusted densities. A referee's own code agrees on all 30 fast values to about 0.001.
+- **Weak point:** One family of matter, so every fast figure is only an upper limit. The first wording was false, because an early change of form also makes separate, ordinary-sized stars. The loophole itself is Essick's (2405.05395).
+- **Source:** [notes](explorations/ligo/tidal)

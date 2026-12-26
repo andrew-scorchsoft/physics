@@ -8,7 +8,7 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
-| 24 | [D04 · The least squeezable star](#d04) | Active | What's the smallest tidal deformability a stable star can have? |
+| 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
@@ -79,14 +79,15 @@ If sound inside a star never passes a given speed, how compact can the star be a
 <a id="d04"></a>
 ### D04 · The least squeezable star
 
-**24 out of 35 · Active**
+**24 out of 35 · Parked**
 
 What's the smallest tidal deformability a stable star can have?
 
 - **Why it matters:** Gravitational-wave detectors measure it. A proven minimum would help tell stars from black holes.
-- **First step:** Extend the D01 search to compute tidal deformability.
+- **First step:** A proof. The numbers are done: 2.174 if sound can reach light speed, and 22.92 if its square is capped at 1/3. That these are the least over all matter is a conjecture, and the idea is known. See R48 and R49.
 - **What would kill it:** A stable star below the conjectured minimum.
 - **Grows from:** [D01](DIRECTIONS.md#d01)
+- **Working notes:** [explorations/ligo/tidal](explorations/ligo/tidal)
 
 <a id="d02"></a>
 ### D02 · Repair the 'heaviest is most compact' rule
