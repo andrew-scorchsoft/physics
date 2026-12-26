@@ -734,7 +734,7 @@ scorer_notes = ["No agreed relativistic classical-quantum gravity exists to boos
 
 [[idea]]
 id = "T05-101"
-status = "active"
+status = "done"
 title = "Could being watched by gravity be what slows time?"
 claim = "It can't, by stop-start alone. If repeated observation, with nothing fed back, slows a clock of frequency w by a small fraction e, it must also scramble the clock at a rate of at least about w times the square root of 2e. This holds for any memoryless quantum process and any number of levels."
 why = "Splits gravity-as-observer ideas in two. If true, gravitational time dilation must come from something done with the measurement result, never from the act of measuring, which narrows what a non-quantum theory of gravity can look like."
@@ -746,3 +746,9 @@ helps = ["T11", "T16"]
 spotted_in = "a question from Andrew Lee Ward"
 spotted_by = "Andrew Lee Ward, made precise by the orchestrating agent"
 spark = "Andrew asked whether gravity might partly observe particles, and whether that stop-start could be why time runs slower near mass. The quantum Zeno effect does slow watched systems. But for a strontium clock, a quick two-level sum says Earth's full time dilation would scramble it in about 10 picoseconds, and even the shift across 1 millimetre would take under a microsecond."
+scores = [2, 5, 3, 5, 3, 2, 2, 2]
+scored_by = "independent scorer, who didn't see the results"
+notes = "explorations/wave-1/t05-101"
+outcome = "False as written. Watching alone can slow some clocks while scrambling them less than we claimed. The limit does hold for a two-level clock under steady watching, where matching Earth's full slowdown would scramble it in about 10 picoseconds. A weaker limit, averaged over all modes, holds for any number of levels. Clocks with spare levels, or a very fast hidden stop-start, escape it, but nothing explains why gravity would slow every clock alike. A separate agent refereed most of the proofs. Theorem E, which shows an escape with nothing destroyed, still needs its own referee."
+prior_check = "Searched on 26 December 2026 by the explorer, scorer, referee and settling agent. We found no earlier statement of the two-level limit, the averaged limit or the example with nothing destroyed. The mechanisms are known, including that a watched two-level system runs slow (Goan and Milburn cond-mat/0103005). Textbooks on nuclear magnetic resonance are the likeliest place to find the two-level limit, and weren't checked."
+no_prediction = "The steady-watching version is already ruled out by existing clocks, so it's no longer a prediction. The fast stop-start version does predict something, and that's been proposed as its own idea."
