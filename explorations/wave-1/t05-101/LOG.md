@@ -82,3 +82,20 @@ We didn't disagree with any point. One of the referee's figures needs care: "no 
 **Searched on 2026-12-26 while settling:** anisotropic Bloch relaxation and frequency shift; Zeno dragging, turning axis and stroboscopic locking; Torrey, transient nutation and NMR damping; sums of squared Lindblad frequencies and rates. Nothing found that states Theorems A, B or E. 1704.00826, 2505.24467 and 2611.09540 were word-searched only.
 
 **Proposals.** The T11 proposal was rewritten. Its lower limit, taken over all modes, already follows from Theorem B, so the open part is now stated for clocks whose transitions all differ in frequency.
+
+## 8. Settling after the second referee's report
+
+[REFEREE-2.md](REFEREE-2.md) covers the statement and proof of Theorem E only. Verdict: the theorem holds, with three fixes. A different AI agent worked each one out again, with its own code, before changing anything.
+
+| Second referee's point | Decision |
+| --- | --- |
+| "Every transition at once" is too wide | **Right. Corrected** in PROOF.md, README.md, DEAD-ENDS.md and proposals.jsonl. The row in section 7 above that says "Kill condition can be met with nothing destroyed" has the same slip: it's met only for the two transitions that tick |
+| The equal pair "loses its coherence at about 4 s^2, faster than the ticks do" | **Not applied as worded.** That's true for states 1 and 2 as labelled. For the two mixtures the ticks use, 0.76 of the real part (by squared size) fades at only 0.075 s^2. PROOF.md now says both |
+| Put the exact polynomial in place of "worked out numerically" | **Right. Applied.** The same polynomial came out of a separate route, the block of five still modes. Now check 3j in verify.py |
+| Say why q is close enough | **Right. Applied.** Slope 25/36 and gap 1/9 worked out again by hand |
+| Optional: errors are smaller than stated | **Right. Added**, with the reason. The tie also sits closer than fix 3 needs: q - sqrt(17/45) is about 29.7 s^4 |
+| Optional: merging at s^2 = 0.00916 | **Right. Added** |
+| Optional: say which transitions "both" means | **Right. Added** |
+| Splitting the equal levels doesn't help | **Right for gaps much smaller than s^2. Added.** At s^2 = 0.003, gaps up to 0.0001 left no frequency at all |
+
+**Still not checked by any referee:** the text of E1, E4 and the complete stops remark since they were corrected, the searches with several jumps or more than three levels, and the changes made in this section. The second referee didn't search the literature. No specialist has read any of it.

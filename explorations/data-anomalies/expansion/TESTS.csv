@@ -1,46 +1,46 @@
-id,question,n,statistic,p_open,null,effect
-D01,Do the ten DES fields disagree on brightness?,766,4.432,0.834,simulated or shuffled,+1+-8 +3+-8 -1+-7 -2+-7 +9+-7 +6+-7 -1+-7 +1+-7 -3+-8 mmag per 1 sd
-D02,"Residual v distance from the camera centre (r, r^2)",766,0.5755,0.729,simulated or shuffled,+12+-28 -15+-28 mmag per 1 sd
-D03,"Residual v position across the camera (left-right, up-down)",766,0.9898,0.583,simulated or shuffled,+5+-6 +3+-6 mmag per 1 sd
-D04,Residual v observing season (5 years),766,4.4035,0.312,simulated or shuffled,+13+-8 +12+-7 +12+-7 +8+-7 mmag per 1 sd
-D05,Residual v phase of the Moon at peak,766,1.5355,0.433,simulated or shuffled,+6+-6 +4+-6 mmag per 1 sd
-D06,Residual v host colour,766,0.281,0.59,simulated or shuffled,-3+-6 mmag per 1 sd
-D07,Residual v host surface brightness at the supernova (i band),765,3.2251,0.0587,simulated or shuffled,+11+-6 mmag per 1 sd
-D08,Residual v distance from host in units of its size,766,0.2264,0.62,simulated or shuffled,-3+-5 mmag per 1 sd
-D09,Residual v distance from the nearest edge of the chip,766,0.0388,0.836,simulated or shuffled,+1+-6 mmag per 1 sd
-D10,Do some of the camera's 62 chips give different brightnesses?,766,40.6375,0.813,simulated or shuffled,most deviant chips [ 5 49 27] at [-2.   1.9  1.8] sd
-D11,Do neighbours in the same patch and at the same redshift share residuals?,766,0.0302,0.511,simulated or shuffled,"pair correlation +0.024 (shuffled -0.006+-0.046), 500 pairs"
-D12,Do colours differ between the ten fields?,766,20.401,0.0127,simulated or shuffled,coef [ 0.0197  0.0238 -0.0158  0.0007 -0.0059  0.0084 -0.0427  0.0138  0.003 ]
-D13,Lopsided brightness residuals (skewness of pulls),766,0.1371,0.119,simulated or shuffled,"skew -0.14, worst pulls [-3.  -2.9] [2.2 2.5]"
-D14,Do supernovae sit in a preferred compass direction from their hosts?,580,56.8745,1.31e-11,chi-squared/normal,"mean direction -80 deg E of N, strength 0.216; axis strength 0.047"
-D15,"Repeating wiggle in distance against ln(1+z), best of 57 frequencies",766,12.0998,0.0572,simulated or shuffled,best frequency 32 cycles per unit ln(1+z)
-D16,Do redshifts clump at regular intervals?,766,17.0997,0.0729,simulated or shuffled,best period in ln(1+z) 0.0145
-P01,Brightness residual v distance from the Milky Way's plane (|sin b|),728,3.8735,0.031,simulated or shuffled,-13+-6 mmag per 1 sd
-P02,Residual v distance from the Solar System's plane (|sin ecliptic lat|),728,0.4211,0.498,simulated or shuffled,-4+-6 mmag per 1 sd
-P03,"One side of the sky brighter than the other (dipole, all z)",728,1.7146,0.603,simulated or shuffled,+9+-7 -1+-6 +1+-7 mmag per 1 sd
-P04,"Same dipole, only z>0.1",478,2.1636,0.485,simulated or shuffled,-2+-10 -9+-7 -9+-10 mmag per 1 sd
-P05,Residual v phase of the Moon at peak,728,0.8099,0.64,simulated or shuffled,-5+-5 +0+-5 mmag per 1 sd
-P06,Residual v time of year at peak,728,3.2627,0.157,simulated or shuffled,-1+-6 -10+-6 mmag per 1 sd
-P07,Residual v calendar date (slow drift),728,1.0967,0.175,simulated or shuffled,-17+-16 mmag per 1 sd
-P08,Residual v Milky Way dust,728,4.3685,0.0392,simulated or shuffled,+17+-8 mmag per 1 sd
-P09,Residual v host mass left over after correction (step at 10^10),726,0.0436,0.831,simulated or shuffled,+1+-6 mmag per 1 sd
-P10,Residual v distance of the supernova from its host's centre (log kpc),351,0.6225,0.403,simulated or shuffled,+12+-15 mmag per 1 sd
-P11,Residual v how badly the light-curve model fits (log chi2/dof),728,7.2758,0.003,simulated or shuffled,-19+-7 mmag per 1 sd
-P12,"Leftover curvature in stretch and colour (x1^2, c^2)",728,6.4525,0.0337,simulated or shuffled,+14+-6 +14+-10 mmag per 1 sd
-P13,Residual v day of the week at peak,728,0.7677,0.67,simulated or shuffled,-2+-5 +4+-5 mmag per 1 sd
-P14,Residual v the peculiar-velocity correction applied (z<0.1),250,0.2484,0.586,simulated or shuffled,+6+-12 mmag per 1 sd
-P15,"Repeating wiggle in distance against ln(1+z), best of 57 frequencies",728,9.5287,0.188,simulated or shuffled,best frequency 22 cycles per unit ln(1+z)
-P16,"Do near neighbours in space (<40 Mpc, z<0.1) share residuals?",250,0.041,0.384,simulated or shuffled,"pair correlation +0.032 (shuffled -0.009+-0.047), 469 pairs"
-P17,Do supernovae seen by the same survey within 5 days share residuals?,728,0.0338,0.376,simulated or shuffled,"pair correlation -0.043 (shuffled -0.009+-0.039), 865 pairs"
-P18,Is the scatter larger on one side of the sky? (squared pull v dipole),728,1.7779,0.468,simulated or shuffled,coef [-0.0191  0.0107  0.1486]
-P19,Excess of extreme outliers (kurtosis of pulls),728,0.9105,0.00075,simulated or shuffled,"kurtosis +0.91, worst pulls [-3.9 -2.9] [3.  3.1]"
-P20,Do surveys disagree on overall brightness beyond the stated covariance?,728,8.0877,0.872,chi-squared/normal,dchi2 8.1 for 15 survey offsets
-P21,Same supernova seen by two surveys: do the differences match the errors?,53,10.7879,1.34e-10,chi-squared/normal,"chi2 10.8 for 53 differences, rms 0.099 mag"
-P22,Are supernova colours different on one side of the sky?,728,7.3883,0.0257,simulated or shuffled,coef [0.0053 0.0063 0.0232]
-P23,Are light-curve widths different on one side of the sky?,728,0.226,0.967,simulated or shuffled,coef [ 0.0149 -0.0027  0.0449]
-P24,Are width and colour linked at fixed survey and redshift?,728,5.3079,0.0245,simulated or shuffled,rank correlation -0.079
-X01,Same supernovae in DES and Pantheon+: does the gap between the two catalogues change from near to far?,163,0.0388,0.0005,simulated or shuffled,nearby minus distant shift +39+-10 mmag
-X02,Do DESI galaxy distances fit the standard model?,12,12.7405,0.239,chi-squared/normal,"Om 0.294, chi2 12.7 for 10"
-X03,Do supernovae (Pantheon+) and DESI galaxies want the same amount of matter?,740,0.6303,0.427,chi-squared/normal,"Om 0.295 from galaxies, 0.315 from supernovae"
-X04,Do galaxy ages (cosmic chronometers) scatter as their errors say?,8,4.398,0.534,chi-squared/normal,"H0 67.7, chi2 4.40 for 7"
-X05,"Does the expansion rate from lensed quasars drift with lens distance? (six lenses, no hidden half)",6,1.9942,0.0461,chi-squared/normal,H0 slope -21+-10 per unit lens redshift
+id,question,n,statistic,p_open,p_open_times_45,null,effect,taken_to_hidden_half
+D01,Do the ten DES fields disagree on brightness?,766,4.432,0.834,1.0,simulated or shuffled,+1+-8 +3+-8 -1+-7 -2+-7 +9+-7 +6+-7 -1+-7 +1+-7 -3+-8 mmag per 1 sd,no
+D02,"Residual v distance from the camera centre (r, r^2)",766,0.5755,0.729,1.0,simulated or shuffled,+12+-28 -15+-28 mmag per 1 sd,no
+D03,"Residual v position across the camera (left-right, up-down)",766,0.9898,0.583,1.0,simulated or shuffled,+5+-6 +3+-6 mmag per 1 sd,no
+D04,Residual v observing season (5 years),766,4.4035,0.312,1.0,simulated or shuffled,+13+-8 +12+-7 +12+-7 +8+-7 mmag per 1 sd,no
+D05,Residual v phase of the Moon at peak,766,1.5355,0.433,1.0,simulated or shuffled,+6+-6 +4+-6 mmag per 1 sd,no
+D06,Residual v host colour,766,0.281,0.59,1.0,simulated or shuffled,-3+-6 mmag per 1 sd,no
+D07,Residual v host surface brightness at the supernova (i band),765,3.2251,0.0587,1.0,simulated or shuffled,+11+-6 mmag per 1 sd,no
+D08,Residual v distance from host in units of its size,766,0.2264,0.62,1.0,simulated or shuffled,-3+-5 mmag per 1 sd,no
+D09,Residual v distance from the nearest edge of the chip,766,0.0388,0.836,1.0,simulated or shuffled,+1+-6 mmag per 1 sd,no
+D10,Do some of the camera's 62 chips give different brightnesses?,766,40.6375,0.813,1.0,simulated or shuffled,most deviant chips [ 5 49 27] at [-2.   1.9  1.8] sd,no
+D11,Do neighbours in the same patch and at the same redshift share residuals?,766,0.0302,0.511,1.0,simulated or shuffled,"pair correlation +0.024 (shuffled -0.006+-0.046), 500 pairs",no
+D12,Do colours differ between the ten fields?,766,20.401,0.0127,0.572,simulated or shuffled,coef [ 0.0197  0.0238 -0.0158  0.0007 -0.0059  0.0084 -0.0427  0.0138  0.003 ],yes
+D13,Lopsided brightness residuals (skewness of pulls),766,0.1371,0.119,1.0,simulated or shuffled,"skew -0.14, worst pulls [-3.  -2.9] [2.2 2.5]",no
+D14,Do supernovae sit in a preferred compass direction from their hosts?,580,56.8745,1.31e-11,5.89e-10,chi-squared/normal,"mean direction -80 deg E of N, strength 0.216; axis strength 0.047",yes
+D15,"Repeating wiggle in distance against ln(1+z), best of 57 frequencies",766,12.0998,0.0572,1.0,simulated or shuffled,best frequency 32 cycles per unit ln(1+z),no
+D16,Do redshifts clump at regular intervals?,766,17.0997,0.0729,1.0,simulated or shuffled,best period in ln(1+z) 0.0145,no
+P01,Brightness residual v distance from the Milky Way's plane (|sin b|),728,3.8735,0.031,1.0,simulated or shuffled,-13+-6 mmag per 1 sd,no
+P02,Residual v distance from the Solar System's plane (|sin ecliptic lat|),728,0.4211,0.498,1.0,simulated or shuffled,-4+-6 mmag per 1 sd,no
+P03,"One side of the sky brighter than the other (dipole, all z)",728,1.7146,0.603,1.0,simulated or shuffled,+9+-7 -1+-6 +1+-7 mmag per 1 sd,no
+P04,"Same dipole, only z>0.1",478,2.1636,0.485,1.0,simulated or shuffled,-2+-10 -9+-7 -9+-10 mmag per 1 sd,no
+P05,Residual v phase of the Moon at peak,728,0.8099,0.64,1.0,simulated or shuffled,-5+-5 +0+-5 mmag per 1 sd,no
+P06,Residual v time of year at peak,728,3.2627,0.157,1.0,simulated or shuffled,-1+-6 -10+-6 mmag per 1 sd,no
+P07,Residual v calendar date (slow drift),728,1.0967,0.175,1.0,simulated or shuffled,-17+-16 mmag per 1 sd,no
+P08,Residual v Milky Way dust,728,4.3685,0.0392,1.0,simulated or shuffled,+17+-8 mmag per 1 sd,no
+P09,Residual v host mass left over after correction (step at 10^10),726,0.0436,0.831,1.0,simulated or shuffled,+1+-6 mmag per 1 sd,no
+P10,Residual v distance of the supernova from its host's centre (log kpc),351,0.6225,0.403,1.0,simulated or shuffled,+12+-15 mmag per 1 sd,no
+P11,Residual v how badly the light-curve model fits (log chi2/dof),728,7.2758,0.003,0.135,simulated or shuffled,-19+-7 mmag per 1 sd,yes
+P12,"Leftover curvature in stretch and colour (x1^2, c^2)",728,6.4525,0.0337,1.0,simulated or shuffled,+14+-6 +14+-10 mmag per 1 sd,no
+P13,Residual v day of the week at peak,728,0.7677,0.67,1.0,simulated or shuffled,-2+-5 +4+-5 mmag per 1 sd,no
+P14,Residual v the peculiar-velocity correction applied (z<0.1),250,0.2484,0.586,1.0,simulated or shuffled,+6+-12 mmag per 1 sd,no
+P15,"Repeating wiggle in distance against ln(1+z), best of 57 frequencies",728,9.5287,0.188,1.0,simulated or shuffled,best frequency 22 cycles per unit ln(1+z),no
+P16,"Do near neighbours in space (<40 Mpc, z<0.1) share residuals?",250,0.041,0.384,1.0,simulated or shuffled,"pair correlation +0.032 (shuffled -0.009+-0.047), 469 pairs",no
+P17,Do supernovae seen by the same survey within 5 days share residuals?,728,0.0338,0.376,1.0,simulated or shuffled,"pair correlation -0.043 (shuffled -0.009+-0.039), 865 pairs",no
+P18,Is the scatter larger on one side of the sky? (squared pull v dipole),728,1.7779,0.468,1.0,simulated or shuffled,coef [-0.0191  0.0107  0.1486],no
+P19,Excess of extreme outliers (kurtosis of pulls),728,0.9105,0.00075,0.0338,simulated or shuffled,"kurtosis +0.91, worst pulls [-3.9 -2.9] [3.  3.1]",yes
+P20,Do surveys disagree on overall brightness beyond the stated covariance?,728,8.0877,0.872,1.0,chi-squared/normal,dchi2 8.1 for 15 survey offsets,no
+P21,Same supernova seen by two surveys: do the differences match the errors?,53,10.7879,1.34e-10,6.03e-09,chi-squared/normal,"chi2 10.8 for 53 differences, rms 0.099 mag",yes
+P22,Are supernova colours different on one side of the sky?,728,7.3883,0.0257,1.0,simulated or shuffled,coef [0.0053 0.0063 0.0232],no
+P23,Are light-curve widths different on one side of the sky?,728,0.226,0.967,1.0,simulated or shuffled,coef [ 0.0149 -0.0027  0.0449],no
+P24,Are width and colour linked at fixed survey and redshift?,728,5.3079,0.0245,1.0,simulated or shuffled,rank correlation -0.079,no
+X01,Same supernovae in DES and Pantheon+: does the gap between the two catalogues change from near to far?,163,0.0388,0.0005,0.0225,simulated or shuffled,nearby minus distant shift +39+-10 mmag,yes
+X02,Do DESI galaxy distances fit the standard model?,12,12.7405,0.239,1.0,chi-squared/normal,"Om 0.294, chi2 12.7 for 10",no
+X03,Do supernovae (Pantheon+) and DESI galaxies want the same amount of matter?,740,0.6303,0.427,1.0,chi-squared/normal,"Om 0.295 from galaxies, 0.315 from supernovae",no
+X04,Do galaxy ages (cosmic chronometers) scatter as their errors say?,8,4.398,0.534,1.0,chi-squared/normal,"H0 67.7, chi2 4.40 for 7",no
+X05,"Does the expansion rate from lensed quasars drift with lens distance? (six lenses, no hidden half)",6,1.9942,0.0461,1.0,chi-squared/normal,H0 slope -21+-10 per unit lens redshift,no

@@ -1,0 +1,67 @@
+== P21: what the error table assumes about two looks at one supernova
+138 pairs; statistical covariance between copies: median 0.005746, 5-95% [0.002592 0.027643], exact values {0.0: 7, 0.00451: 3, 0.010443: 2, 0.005136: 2}
+share of pairs where it is smaller than the shared peculiar-motion term alone: 0.46; median peculiar-motion variance 0.00663
+rms difference 0.097; variance of difference / published expectation 0.27; / light-curve noise only 0.93
+copies whose shared term is exactly zero: 7 pairs; elsewhere shared term / intrinsic-scatter floor = 1.05 (1 means the floor only, with peculiar motion left out)
+smallest eigenvalue of corrected table 0.00081
+variance of difference / expectation after the correction 0.48
+matter density, error, chi2, offset error: published 0.3316 0.0182 1402.9 0.00377
+  with copies treated as the paper's Eq. 5 says    0.3345 0.0183 1413.7 0.00382
+brightness zero point for 0.0233<z<0.15 (the H0 step): error 7.14 -> 7.24 mmag
+
+== D14: is the westward shift in the supernovae or in the maps?
+cosmology supernovae                           n=  1622 east  -158+-18 mas  north   +16+-17 mas
+everything else                                n= 17316 east  -130+-3 mas  north    +0+-3 mas
+active galaxies (sit at the exact centre)      n=    50 east  -115+-37 mas  north   -25+-33 mas
+other transients, within 0.3 arcsec of host    n=  7539 east   -11+-2 mas  north    +0+-1 mas
+other transients, 0.3 to 1 arcsec              n=  6777 east  -326+-6 mas  north   +47+-6 mas
+other transients, 1 to 5 arcsec                n=  2774 east  -489+-33 mas  north   +59+-31 mas
+all, season 1, within 1 arcsec                 n=  3049 east   -75+-5 mas  north   -32+-5 mas
+all, season 2, within 1 arcsec                 n=  3126 east  -129+-5 mas  north    +0+-5 mas
+all, season 3, within 1 arcsec                 n=  2871 east  -121+-5 mas  north    +0+-5 mas
+all, season 4, within 1 arcsec                 n=  2451 east  -147+-7 mas  north    +0+-6 mas
+all, season 5, within 1 arcsec                 n=  2879 east  -223+-7 mas  north   +50+-6 mas
+field group X, within 1 arcsec                 n=  4998 east  -126+-4 mas  north   -43+-4 mas
+field group S, within 1 arcsec                 n=  2704 east  -167+-6 mas  north    +0+-4 mas
+field group C, within 1 arcsec                 n=  4954 east  -106+-4 mas  north   +14+-4 mas
+field group E, within 1 arcsec                 n=  2795 east  -104+-6 mas  north    +4+-5 mas
+
+== P11: brighter, sharper data make a bad fit show up more
+SDSS   n= 321 median chi2/dof 0.82 excess share 0.00: slope seen -30+-9, expected from flux alone about -0 mmag per sd
+SNLS   n= 160 median chi2/dof 1.20 excess share 0.20: slope seen -33+-11, expected from flux alone about -19 mmag per sd
+DES    n= 203 median chi2/dof 0.71 excess share 0.00: slope seen -21+-9, expected from flux alone about -0 mmag per sd
+PS1MD  n= 268 median chi2/dof 1.00 excess share 0.03: slope seen -18+-8, expected from flux alone about -3 mmag per sd
+FOUND  n= 173 median chi2/dof 1.81 excess share 0.47: slope seen +13+-12, expected from flux alone about -39 mmag per sd
+low    n= 317 median chi2/dof 1.18 excess share 0.44: slope seen -20+-9, expected from flux alone about -29 mmag per sd
+DES 5-year n=1522 chi2/dof 0.90: slope seen -4+-4 mmag per sd
+with extra nuisance terms, all Pantheon+ (survey offsets included):
+  none                 -19+-5 mmag per sd
+  colour and width     -18+-5 mmag per sd
+  plus data quality    -14+-5 mmag per sd
+  by fifths, best fit to worst (mmag): [19, 14, 1, -23, -1]
+  sources with chi2/dof under 1.5 only: -29+-7
+  same 148 DES supernovae in both catalogues: fit quality agrees r=0.38; slope Pantheon+ -20, DES 5-year -33, each +-10
+  DES 5-year, spectroscopically confirmed: n=243 slope -32+-9, median redshift 0.33
+  DES 5-year, typed from light curve only: n=1279 slope +2+-5, median redshift 0.56
+  DES 5-year redshift fifth 1: slope -10+-8
+  DES 5-year redshift fifth 2: slope -3+-10
+  DES 5-year redshift fifth 3: slope -8+-10
+  DES 5-year redshift fifth 4: slope +3+-10
+  DES 5-year redshift fifth 5: slope -0+-10
+
+== P19: where the outliers live
+z<0.1    n=513 spread 0.95 kurtosis +0.75+-0.22 skew +0.05
+0.1-0.4  n=652 spread 0.93 kurtosis +1.15+-0.19 skew -0.21
+z>0.4    n=308 spread 0.83 kurtosis +0.67+-0.28 skew -0.02
+all      n=1473 spread 0.92 kurtosis +0.96+-0.13 skew -0.07
+after rescaling each survey and redshift group to unit spread: kurtosis 0.46
+DES 5-year kurtosis 0.14 skew -0.23 n 1522; kurtosis with P(Ia)>0.99: 0.14
+
+== P19: why does Keeley et al. (2212.07917) find almost no excess (0.04)?
+all light curves: kurtosis of residual/own error +0.91; after Cholesky whitening +0.93; after eigenvector rotation +0.02; after symmetric whitening +0.96
+one per supernova: kurtosis of residual/own error +0.96; after Cholesky whitening +0.90; after eigenvector rotation +0.12; after symmetric whitening +0.95
+without 5 most extreme supernovae: 0.56 | names: [('19149', -4.0), ('2010ai', 3.6), ('14782', -3.5), ('2007hx', 3.2), ('110719', 3.2), ('390471', -3.2)]
+
+== P19: stricter null, drawn from the full published error table with its correlations
+open: kurtosis +0.91, null spread 0.18, p = 0.0007
+hidden: kurtosis +0.94, null spread 0.18, p = 0.0002

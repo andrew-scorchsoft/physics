@@ -8,7 +8,7 @@
 
 - A classical gravity that responds only to one number at each point (the "trace" of matter's energy, momentum and stress) can do all three. We give an explicit example.
 - That's as far as it goes. If such a field treats all steadily moving observers alike, with a finite amount of noise, it can't drag space around a spinning planet, can't bend light and can't carry the gravitational waves we detect.
-- So, for weak gravity, the real choice isn't heating against Newton. It's **exact relativity or Einstein's gravity**: a classical, finitely noisy metric can't have both.
+- So, for weak gravity, the real choice isn't heating against Newton. It's **exact relativity or Einstein's gravity**: a classical metric with finite noise and finite decoherence can't have both.
 
 **Why, in plain English.** Put a ring in a superposition of spinning left and spinning right. Both versions weigh the same, but their spin drags space in opposite directions. If gravity is classical, it records which way the ring spins, and that record must destroy the superposition at some positive rate. Relativity fixes how that rate depends on mass, mass flow and stress. Apart from the trace, the flow and stress terms come with opposite signs, like time and space in Minkowski's metric. The only way neither rate is negative is for both to be zero. No lost superposition means no record, and no record means no dragging.
 
@@ -16,7 +16,11 @@ Quantum gravity escapes. A quantum field can carry a static force without leavin
 
 ## The exact claims
 
-All proofs are AI-written. An AI referee checked A, A1, A2, B and C and asked for fixes, now made. The proof of A1 was rewritten and strengthened in that round, and the referee hasn't seen the new version. No specialist has read any of them.
+All proofs are AI-written, and **no specialist has read any of them**. Two AI referees have each checked part.
+
+- The first checked A, the original A1, and most of B and C. We made its fixes and rewrote A1.
+- The second checked the new A1, and A4, taking A as given. Both held, with fixes. It found a real gap in the proof of A4 for theories with a start time, and showed how to fill it. It also found that we had overstated what A1 says about spinning rings and light.
+- **Not checked by any referee:** our fixes from either round, including the version of that gap-filling now in the proof. Neither report mentions A2.
 
 **A. PROVED.** Take a classical-quantum theory of a linearised metric around flat space, with any memory. Suppose:
 
@@ -26,11 +30,11 @@ All proofs are AI-written. An AI referee checked A, A1, A2, B and C and asked fo
 
 Then the metric doesn't respond at all to conserved, traceless sources at spacelike momentum. [Proof](PROOF.md#3-theorem-a-classical-spin-2-forces-cant-be-lorentz-invariant)
 
-**A1. PROVED.** If the response is also causal, only the trace of the stress tensor affects the mean metric, at any momentum. If it's Lorentz invariant too, the mean metric is conformally flat, so light isn't bent. The noise itself needn't be Gaussian or Lorentz invariant.
+**A1. PROVED.** If the response is also causal, only the trace of the stress tensor affects the mean metric, at any momentum. If it's Lorentz invariant too, the mean metric that matter produces is conformally flat, so matter doesn't bend light. The noise itself needn't be Gaussian or Lorentz invariant. Strictly, this is about sources that are limited in space and time. A steadily spinning ring or a steady star is treated as one by putting whatever balances its spin or mass too far away to matter.
 
 **A2. PROVED.** A classical electromagnetic field of this kind has no Coulomb force. The same lemma stops any finite set of components from decohering at spacelike momentum unless boosts leave them alone. We've only written out the consequences for vectors and two-index tensors.
 
-**A4. PROVED, but added after the referee's report, so only its author has checked it.** Allowing infinite decoherence doesn't help. If decoherence is finite for even one compact source with a spin-2 part, the conclusion of A1 (only the trace counts) still holds. The alternative is infinite decoherence for every such source, which would wipe out all matter-wave interference. This assumes Gaussian noise and a mild continuity condition.
+**A4. PROVED.** Allowing infinite decoherence doesn't help. Keep the other assumptions of A and A1. If decoherence is finite for even one compact source with a spin-2 part (defined in the proof), the conclusion of A1 still holds: only the trace counts. The alternative is infinite decoherence for every such source. That is consistent on paper, but it would wipe out matter-wave interference, which is seen. This assumes Gaussian noise. If the theory has a start time, it also assumes a mild continuity condition (lower semicontinuity).
 
 **B. FALSE: the registry claim.** [Example B](PROOF.md#4-the-scalar-analogue) is an invariant scalar theory with no preferred frame, steady finite noise, finite heating of a free particle, and a 1/r force over any range of distances you choose.
 
@@ -51,7 +55,7 @@ By claim C, no example can do everything.
 
 ## What it means
 
-- **For unification.** It narrows the ways to avoid quantising gravity. Within linear response, you must break exact Lorentz symmetry, let the noise be infinite, or let it depend on the matter or on extra fields that pick out a direction. It doesn't show that gravity is quantum.
+- **For unification.** It narrows the ways to avoid quantising gravity. Within linear response, you must break exact Lorentz symmetry, let the noise or the decoherence be infinite, or let the noise depend on the matter or on extra fields that pick out a direction. It doesn't show that gravity is quantum.
 - **For the postquantum programme.** Oppenheim and Sajjad found this sign problem in their own local model. One repair they mention is to keep only timelike momentum. They already suspected trouble with that for slow matter. Theorem A shows that it fails for the full spin-2 field when noise and decoherence are both finite. Their other repair, a preferred frame, isn't touched.
 - **Against data.** Pure trace gravity bends no light. Will's review quotes gamma - 1 = (2.1 ± 2.3) x 10^-5 from Cassini, while a trace-only theory has gamma = -1. Gravity Probe B measured frame dragging of -37.2 ± 7.2 milliarcseconds a year, where a trace-only theory gives none.
 
@@ -62,6 +66,7 @@ By claim C, no example can do everything.
 - Decoherence must grow like the square of a weak source. Gaussian noise does this. "Jumpy" noise, with finite decoherence that grows more slowly than the square, isn't covered.
 - Noise that follows the matter's own motion, or an extra "aether" field, is an escape. So are fields with infinitely many components.
 - Infinite metric noise is an escape on paper, but matter would then be shaken infinitely hard.
+- Infinite decoherence for every spin-2 difference is also consistent on paper. Observed interference is what rules it out, not the theorem.
 - The scalar examples have an invariant length below which Newton's law fails. Some readers may call that a cut-off. It isn't a preferred frame or a frequency cut-off.
 - The examples are existence proofs, not proposals for nature.
 - The heating and vacuum results are lowest order in the coupling.
@@ -73,6 +78,8 @@ python scripts/verify.py
 ```
 
 It takes about six seconds and needs NumPy, SciPy, SymPy and mpmath. It does the group theory exactly, repeats it with finite boosts, runs the spinning ring through a published kernel, and tests both scalar examples. Planted failures and a planted success are included. The measure-theory steps in PROOF.md are checked by hand only.
+
+The second referee's script, `python scripts/referee2/check_a1_a4.py`, takes a few seconds and shares no code with ours.
 
 ## Closest earlier work
 
@@ -102,7 +109,8 @@ Data quoted from [Will's review, 1403.7377](https://arxiv.org/abs/1403.7377) and
 ## Files
 
 - [PROOF.md](PROOF.md): the proofs.
-- [REFEREE.md](REFEREE.md): the referee's report on the version before these fixes.
+- [REFEREE.md](REFEREE.md): the first referee's report, on the version before its fixes.
+- [REFEREE-2.md](REFEREE-2.md): the second referee's report, on A1 and A4 before its fixes.
 - [LOG.md](LOG.md): what happened, in order.
 - [DEAD-ENDS.md](DEAD-ENDS.md): what didn't work.
-- `scripts/verify.py`: the checks. `scripts/referee/`: the referee's own.
+- `scripts/verify.py`: the checks. `scripts/referee/` and `scripts/referee2/`: the referees' own.

@@ -85,3 +85,21 @@ Verdict: holds with fixes. We checked each point ourselves. The papers in questi
 **Status.** Registry claim: FALSE. Theorems A, A1, A2 and A4: PROVED on paper, by AI. A4 and the rewritten A1 came after the report, so the referee hasn't seen them.
 
 **New gap noticed.** The proof needs decoherence that grows like the square of a weak source. Noise made of rare, wild jumps can have finite decoherence without that. It's listed under Limits and in `proposals.jsonl`. The referee's proposal on zero-or-infinite decoherence was replaced by that question, because A4 answers it.
+
+## 10. After the second referee's report
+
+A second AI referee, with no part in the work, checked Corollary A1 and Theorem A4. The report is in [REFEREE-2.md](REFEREE-2.md). Verdict: both hold, with fixes. We worked out each fix again before making it. All the points were right, but the filling in point 3 was incomplete as written.
+
+| Referee's point | What we did |
+| --- | --- |
+| 1. "Spin-2 part" undefined in A4 | **Right.** Under the everyday reading A4 is false, and the counterexample works. Definition added. |
+| 2. A4 never says D is quadratic, or how sources converge | **Right.** Both added. |
+| 3. Gap in A4 with a start time | **Right that there was a gap, and the filling works after two changes.** The referee cut the f_i off in time only. A boost tilts that cut, so the boosted source no longer begins at a finite time and invariance can't be used. We cut off in all directions. The filling also uses lower semicontinuity along sources that begin earlier and earlier, so the statement now asks for that. |
+| 4. Frame dragging and light overstated | **Right.** Both reworded, with the explicit ring source. The light-bending and wave remarks had the same fault, so we fixed those too and added a source for a steady star. The README's version of A1 now says this as well. For a light pulse we haven't built the traceless start explicitly, and the text says so. |
+| 5. Small wording points | **Right.** All made. "The mean metric is conformally flat" had the same fault as "its mean is zero", because the theorem is about the response to sources. |
+| Optional: no lower semicontinuity needed without a start time | **Right.** Checked and added as a remark. |
+| The "infinite" case of A4 is consistent | **Right.** Added to PROOF.md, the README's limits and DEAD-ENDS.md. |
+
+**Another overclaim we found.** The README said the first referee had checked A2. That report never mentions A2, so the README no longer says it.
+
+**Status now.** Registry claim: FALSE. A, A1, A2 and A4: PROVED on paper, by AI. This replaces the status in section 9. The first referee checked A, and the second checked A1 and A4. No referee has checked the fixes made after either report, or A2 and A3. No specialist has read any of it. `scripts/verify.py` and `scripts/referee2/check_a1_a4.py` were rerun after the edits, and every check passed.

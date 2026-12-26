@@ -37,9 +37,9 @@ The published list is 1 and 2. Part of line 3 was known. Two papers on closely r
 ## The left-right model has two gaps
 
 - The list misses compromise angles of the bidoublet field. We prove one missing condition (Theorem 2).
-- The paper assumes, "using the above symmetry arguments", that the two triplets are equal at the worst point. The referee found an exact counterexample. With alpha3 = 5 and the other couplings in `PROOF.md`, every direction with one triplet or two equal ones is safe, but an unequal pair gives V4 = -12973787/62500000.
+- The paper assumes, "using the above symmetry arguments", that the two triplets are equal at the worst point. The first referee found an exact counterexample. With alpha3 = 5 and the other couplings in `PROOF.md`, every direction with one triplet or two equal ones is safe, but an unequal pair gives V4 = -12973787/62500000.
 
-Theorem 3 proves which triplet directions have to be tested when r4 = 0. We don't have a complete list of inequalities for this model.
+Theorem 3 proves that three kinds of triplet direction are enough to test when alpha2, beta and r4 are all zero. The three kinds aren't enough once r4 isn't zero: the second referee found an example where a different pair is lower (NUMERICAL, in `PROOF.md`). We don't have a complete list of inequalities for this model.
 
 ## In fairness
 
@@ -61,7 +61,21 @@ Modestly. For both left-right models there are couplings that pass the published
 
 - `python scripts/verify.py` takes seconds. It rebuilds every counterexample in exact arithmetic. Only the vacuum masses and the unitarity check are numerical.
 - `python scripts/audit.py 300 1` runs the random comparison, including three planted errors it has to find.
-- `scripts/referee/` holds the referee's separate checks. `PROOF.md` has the proofs and `REFEREE.md` the report.
+- `scripts/referee/` and `scripts/referee2/` hold the two referees' separate checks. `PROOF.md` has the proofs. `REFEREE.md` and `REFEREE-2.md` are the reports.
+
+**Who has checked what.** Both referees were AI agents that hadn't done the work. No specialist has read any of it.
+
+- **Checked by both:** Theorem 1 and its corollary. The second referee found no wrong step and no counterexample.
+- **Checked by the second only:** the full proof of Theorem 3, which was written after the first report.
+- **Checked by the first only:** Theorem 2, a failure of each of the six lists, and the scan ranges quoted from 2605.20794 and 2606.26752.
+- **Not checked by any referee:**
+  - the alternative left-right example printed above, which replaced an earlier one after the first report. `verify.py` checks it exactly
+  - our reading of the 2025 erratum to 2011.11262, and the second example it still rejects
+  - our copies of the three lists with no failure found. The first referee ran our script on them but didn't retype them
+  - the vacuum masses and the unitarity check. The first referee only ran our script, as it stood then
+  - the flat-direction failure in the 331 model, for the same reason
+  - the side remark in `LOG.md`, section 7, on the k = 0 test of 2109.01671
+  - the changes made after the second report
 
 ## Limits
 

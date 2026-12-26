@@ -1,0 +1,5 @@
+lock,half,statistic,n,value,sigma,p
+L1,hidden,rank correlation with ecliptic latitude,1805,-8.992e-05,0.00,0.4955
+L2,hidden,projected harmonic of log energy,10722,0.01428,2.11,0.01845
+L3,hidden,projected harmonic,1595,-0.03745,-1.05,0.8518
+L4,hidden,projected dipole in log duration,2187,-0.08367,-1.27,0.8964

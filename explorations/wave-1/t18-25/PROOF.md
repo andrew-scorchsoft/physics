@@ -1,6 +1,10 @@
 # Proofs
 
+**Who has checked this.** Two separate AI referees, and no specialist. The first (`REFEREE.md`) checked Theorem 1, the corollary and Theorem 2, and sketched Theorem 3. The second (`REFEREE-2.md`) checked Theorem 1, the corollary and the full proof of Theorem 3, line by line and by brute force, and found no wrong step. Theorem 2 has had only the first check. `README.md` lists what nobody but us has checked.
+
 Notation: for a 2x2 bidoublet P, write x = Tr P†P and Q = s2 P* s2, where s2 is the second Pauli matrix. "Stable" means the quartic part V4 is strictly positive for every non-zero field. If V4 < 0 somewhere, scaling up that field sends the whole potential to minus infinity, whatever the mass and cubic terms are.
+
+The proofs use an angle u for the bidoublet and a shape s for each doublet or triplet. If x = 0, take u = 0. If a doublet or triplet has size zero, take s = 1. The terms containing them are then zero, so the choice changes nothing.
 
 ## Theorem 1 (PROVED): the complete rule for the alternative left-right model
 
@@ -33,7 +37,7 @@ F(u) x² + 2(m-du) x t + G t² > 0 for all x, t >= 0 not both zero.
 That holds exactly when F(u) > 0, G > 0 and h(u) := m - du + sqrt(G F(u)) > 0. F is linear in u², with end values l1+l2 and l1, and G > 0 is the same as r1 > 0 and r1+r2 > 0. This gives condition 1. It remains to find the minimum of h.
 
 - *Case l2 >= 0.* F is concave in u, so sqrt(GF) and h are concave, and the minimum is at u = 0 or 1. Also h(0) = m + sqrt(G(l1+l2)) >= m - d + sqrt(G l1) = h(1). So condition 2 is enough.
-- *Case l2 < 0.* Put b = -l2 > 0 and c = l1+l2 > 0, so F = c + bu². Then h is convex. Its slope vanishes when d sqrt(c+bu²) = sqrt(G) b u, that is u² = d²c/(b(Gb-d²)), which needs Gb > d². This lies below 1 exactly when d²(c+b) < Gb², that is d² l1 < G l2². There h = m + sqrt(c(G - d²/b)), which is condition 3. Condition 2 then follows, because h(1) is not below the minimum. If d² l1 >= G l2², then h falls all the way to u = 1 and condition 2 is the minimum. QED
+- *Case l2 < 0.* Put b = -l2 > 0 and c = l1+l2 > 0, so F = c + bu². Then h is convex. Its slope vanishes when d sqrt(c+bu²) = sqrt(G) b u, that is u² = d²c/(b(Gb-d²)), which needs Gb > d². This lies below 1 exactly when d²(c+b) < Gb², that is d² l1 < G l2². There h = m + sqrt(c(G - d²/b)), which is condition 3. The square root is real, because condition 1 gives b < l1, and with d² l1 < G b² that gives d² < Gb. Condition 2 then follows, because h(1) is not below the minimum. If d² l1 >= G l2², then h falls all the way to u = 1 and condition 2 is the minimum. QED
 
 **What was known.** The step to one angle isn't new in kind. Kannike (2109.01671) tests a more general potential at each fixed value of a ratio k, and 2211.08445 tests both ends of the angle range. So m + sqrt((l1+l2)G) > 0, the test at u = 0, is in both papers. We found no earlier example of the closed form for a minimum strictly between the ends.
 
@@ -55,15 +59,17 @@ m + sqrt((l1+l3)(4g + D²/l3)) > 0.
 
 This condition is necessary. It doesn't complete the list: the second left-right example in the table below has l3 = 0, where Theorem 2 says nothing, and it is still unstable.
 
-## Theorem 3 (PROVED): which triplet directions have to be tested
+## Theorem 3 (PROVED): which triplet directions are enough to test
 
-Take the same left-right potential with alpha2 = beta_i = 0 and also r4 = 0. Fix the bidoublet and the total triplet strength T. Then the lowest quartic energy is always reached by one of these:
+Take the potential of arXiv:1907.07153 with alpha2 = beta_i = 0 and r4 = 0. The couplings l1 to l4 can be anything, because the bidoublet is held fixed. Fix the bidoublet and the total triplet strength T. Then the lowest quartic energy is always reached by one of these:
 
 1. one triplet switched off;
 2. two triplets of equal size and equal shape;
 3. two triplets of unequal size, where the smaller one has Tr ΔΔ = 0.
 
-The third kind can't be dropped, as the counterexample below shows. The idea is the referee's (sketched in `REFEREE.md`). This is a full proof.
+The third kind can't be dropped, as the counterexample below shows. The first two are needed too, if the lowest energy is to be reached exactly. With r1 = 1, r2 = 1/10 and no bidoublet, one triplet alone is lowest for r3 = 5, and an equal pair is lowest for r3 = 1/2. (There s = 1 is best for both, and the energy is T² + (r3-2)A1A2, where A1 and A2 are the two sizes.)
+
+The idea is the first referee's (sketched in `REFEREE.md`). This is a full proof, and the second referee has checked it.
 
 **Proof.** For a triplet of size A = Tr ΔΔ†, write |Tr ΔΔ|² = (1-s²)A² with 0 <= s <= 1. Since Δ has no trace, |det Δ|² = (1-s²)A²/4, so ΔΔ† has eigenvalues A(1+s)/2 and A(1-s)/2. As in Theorem 1, PP† has eigenvalues x(1+u)/2 and x(1-u)/2. So alpha1 xA + alpha3 Tr PP†ΔΔ† runs over xA(alpha1 + alpha3(1+usc)/2) with c in [-1,1]. The left and right triplets can be turned separately, so each reaches its own lowest value, xA(m - Dus), with m = alpha1 + alpha3/2 and D = |alpha3|/2. Put M = xm and w = xDu >= 0. The terms containing triplets are then
 
@@ -71,12 +77,14 @@ E(A1,s1) + E(A2,s2) + r3 A1 A2, where E(A,s) = (r1 + r2(1-s²))A² + (M - ws)A.
 
 Lower each E over s first.
 
-- *Case r2 >= 0.* E falls as s rises, so s = 1 for both and E = r1 A² + (M-w)A. With T = A1+A2 and δ = A2-A1, the sum is a constant plus (2r1-r3)δ²/4. Its lowest value is at δ = 0 (kind 2) or |δ| = T (kind 1).
+- *Case r2 >= 0.* E never rises as s rises, so we can take s = 1 for both and E = r1 A² + (M-w)A. With T = A1+A2 and δ = A2-A1, the sum is a constant plus (2r1-r3)δ²/4. Its lowest value is at δ = 0 (kind 2) or |δ| = T (kind 1).
 - *Case r2 < 0.* Put k = -r2 and a0 = w/(2k). The part of E that contains s is k(As)² - w(As), lowest at As = min(A, a0). So s = 1 if A <= a0. If A >= a0, then s = a0/A and E = (r1+r2)A² + MA - w²/(4k). Let A1 be the smaller size.
   - If A1 <= a0, then s1 = 1, and the direction is of kind 1, 2 or 3.
   - If A1 >= a0, both triplets are in the second branch. The sum is again a constant plus a multiple of δ², on the range 0 <= δ <= T - 2a0. Its lowest value is at δ = 0, where sizes and shapes agree (kind 2), or at A1 = a0, where s1 = 1 (kind 3, or kind 1 if a0 = 0). QED
 
-This says where to look. It isn't yet a closed list of inequalities, and it doesn't cover r4 other than zero.
+This says where to look. It isn't yet a closed list of inequalities, and it doesn't cover alpha2 or beta_i other than zero.
+
+**It fails when r4 isn't zero (NUMERICAL).** The second referee found this example, and we got the same numbers with separate code. Take P = diag(0,1), T = 1, r1 = 1, r2 = -0.824, r3 = 0.734, r4 = 0.034, alpha1 = -0.565 and alpha3 = 1.13. Leaving out the bidoublet's own energy, the lowest value is 0.05909, but the best of the three kinds gives 0.06021. The lowest point is an unequal pair in which both triplets have Tr ΔΔ different from zero.
 
 ## Counterexamples (PROVED, exact arithmetic in `scripts/verify.py`)
 
@@ -86,7 +94,7 @@ Couplings not listed are zero. In the "false pass" rows all the inequalities pub
 |---|---|---|---|
 | 2203.11462, false pass | L1=L2=1, L3=-3/2, L4=4, L6=L7=1 | P1=(0,1), P2=(4/5,-3/5) | -23/50 |
 | 1907.07153, false pass | l1=1, l3=-24/25, r1=1, r2=1/10, r3=3, alpha1=-97/50, alpha3=31/10 | P=diag(1,2) or diag(2,1), one right triplet entry 9/5 | -779/625 |
-| 1907.07153, false pass from unequal triplets (referee's example) | l1=34/5, r1=1, r2=-19/20, r3=1/4, alpha1=-7/2, alpha3=5 | P=diag(0,1), left triplet [[0,43/50],[0,0]], right triplet [[0,109/50],[93/50,0]] | -12973787/62500000 |
+| 1907.07153, false pass from unequal triplets (first referee's example) | l1=34/5, r1=1, r2=-19/20, r3=1/4, alpha1=-7/2, alpha3=5 | P=diag(0,1), left triplet [[0,43/50],[0,0]], right triplet [[0,109/50],[93/50,0]] | -12973787/62500000 |
 | 2111.08582 and 2605.20794, false pass | l1=1, l2=-49/100, r1=1, r2=2, a1=-7/10, a2=1/5, a3=-1/5 | P=diag(3/4,1), L=(1,0), R=0 | -151/6400 |
 | 2206.05024, and 2002.08758 read literally, false pass | l1=l2=l3=1, l4=l5=l6=l7=l9=1/10, l8=-3 | eta=chi=(1,0,0,0), rho=0 | -9/10 |
 | 2606.26752, false pass | l1=l2=l6=4, l3=l7=l8=-3/2, l4=5, l5=1/10 | two orthogonal unit doublets, S=1 | -3/2 |

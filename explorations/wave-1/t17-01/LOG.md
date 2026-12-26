@@ -81,3 +81,26 @@ A third pass by another AI agent, which redid the proof steps by hand and re-ran
 **One gap both of them missed.** The E6 step said the map is injective "as in the rank step above". That step used the vector representation of so(n), which E6 doesn't have. The conclusion is right for a simpler reason: real sl(2,C) is a simple algebra, so if it isn't sent to zero it embeds. PROOF.md now says this.
 
 **Side result.** The draft idea "no strong force can hide the mirrors" turned out to have a short proof, so it moved from `proposals.jsonl` to PROOF.md section 8. Wilczek and Zee had already noted that SO(8) is only just asymptotically free and that their SU(2) x SU(2) isn't. Babu, Barr and Kyae (hep-ph/0202178) call the general case "doubtful". It hasn't been refereed.
+
+## 11. Settling the second referee's report
+
+Another AI agent, with no part in the work, checked Corollary 3, the E6 step and section 8 ([REFEREE-2.md](REFEREE-2.md)). All three held. This entry was written by a different agent from the author's. It worked out each fix again, and opened the scan of Wilczek and Zee, section 1 of Babu, Barr and Kyae, and the abstract of 1701.04666.
+
+| Point | Decision |
+| --- | --- |
+| 1. Credit Wilczek and Zee for most of k ≥ 12 | Right. The sentence and both bracketed numbers are on page 556. Credited in PROOF.md and the README. |
+| 1. Misquoted Babu, Barr and Kyae | Right. They doubt that a model with an asymptotically free confining force exists. Fixed. |
+| 2. Heavy intermediate scales aren't a way out for SO(18) | Right, and our text was wrong. I found the same five simple groups and the same numbers by hand. |
+| 2. "Exact check of all cases" | It covers simple groups only. I added a short argument that covers products too. Nobody else has checked it. |
+| 2. Wilczek and Zee's electroweak objection | Right. It's on page 557. "Would be left" is now "might be left". |
+| 3. Heading | Right that it claimed too much. The suggested heading still included SO(8) itself, which is asymptotically free but leaves no families. So it now says "an extra force that leaves families". |
+| 4. Status paragraph | Updated, with a list of what is still unchecked. |
+| 5. The 10^32 bound | Right. Rebuilt by hand, and the dimension recomputed separately: 2.4 x 10^32. Added, along with the stronger form of Corollary 3. |
+| 6. Proposition 4 for every embedding | Right when SO(10) is unbroken. Added. The version with only the Standard Model unbroken rests on a list of 167 subalgebras that I re-ran but didn't check independently, so I left it in the report. |
+| 7. Constants are ±1 | Right. Added. |
+| 8. SU(2) with eight flavours may not confine | Right. Added. |
+| 9. SO(18) means without gravity | Right. Added. |
+
+**Nothing was rejected.** Two suggested wordings were tightened, in points 2 and 3.
+
+**Still not checked by a second agent:** the rewritten proof of Theorem 3 for connected groups, and the argument about products in section 8. Nobody has searched for earlier versions of Corollary 3. No specialist has read any of it.

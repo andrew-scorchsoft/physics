@@ -1,6 +1,10 @@
 # Proofs
 
-Status: PROVED here, by AI. A second AI agent checked it line by line ([REFEREE.md](REFEREE.md)) and its corrections are included. No human specialist has reviewed it. Sections 1 and 2 are mostly known material, marked as such. Section 8 and Corollary 3 were added after the referee's report, so nobody but the author agent has checked them.
+Status: PROVED here, by AI. **No specialist has read any of it.** Sections 1 and 2 are mostly known material, marked as such. Two other AI agents have refereed it, and their corrections are included.
+
+- *First referee* ([REFEREE.md](REFEREE.md)): sections 0 to 7 as they then stood, line by line.
+- *Second referee* ([REFEREE-2.md](REFEREE-2.md)): Corollary 3, the repaired E6 step in section 5, and Proposition 4 in section 8. All three held. The credit and some wording around Proposition 4 needed fixing.
+- *Not checked by anyone but the agents that wrote it:* the rewritten proof of Theorem 3 for connected groups (section 6), and the argument about products of forces at the end of section 8. The second referee's own additions (the 10^32 bound under Corollary 3, and the remark that Proposition 4 holds for every embedding) have been checked only by the agent that added them here.
 
 ## 0. Setting
 
@@ -107,9 +111,18 @@ This agrees with Nesti and Percacci's counts of one for SO(3,11) and two for SO(
 
 **Corollary 3.** *Suppose K is big enough that v_1, ..., v_5 are linearly independent on its torus. This is so if K contains Pati-Salam's su(4)+su(2)+su(2), or is Spin(10). Then clean chirality with N ≠ 0 means R - R* = ±N(S+ - S-) already as representations of Spin(14). The unpaired matter is exactly |N| copies of one half-spinor, and every other multiplet comes paired with its dual or is self-dual.*
 
-**Proof.** The image of H now has rank 7, so its maximal torus is a maximal torus of Spin(14). The leading-term argument in Theorem 1 works on that torus and gives E(V) = ±(χ_L - χ_R)(F - F*) there, so P = ±N on the whole torus. A character is fixed by its values there, so P is ±N times the trivial character. ∎
+**Proof.** The image of H now has rank 7, so its maximal torus is a maximal torus of Spin(14). The leading-term argument in Theorem 1 works on that torus. The constants relating w_i to v_i are ±1, because they are already ±1 on the Standard Model's torus. So it gives E(V) = ±(χ_L - χ_R)(F - F*) there, so P = ±N on the whole torus. A character is fixed by its values there, so P is ±N times the trivial character. ∎
 
-**This fails when K is only the Standard Model or SU(5).** Then H has rank 6. The representation ring of Spin(15) is a polynomial ring on seven generators, and its image in functions on a six-dimensional torus has at most six algebraically independent ones. So there is a non-zero virtual character Q = Σ q_μ [μ] that vanishes on H. Add |q_μ| copies of the irreducible representation of highest weight μ + (1/2, ..., 1/2), or of its dual when q_μ is negative, to one 64. By Lemma 1 the total excess is ±E(V)(1 + Q), which on H is that of the 64 alone. The total is clean with |N| = 1, but by Theorem 1(3) the extra irreducible pieces with μ ≠ 0 aren't clean one by one. We haven't built the smallest example, and it is probably very large. So "each multiplet holds N = ±1" would be wrong in general, and isn't claimed.
+**This fails when K is only the Standard Model or SU(5).** Then H has rank 6. The representation ring of Spin(15) is a polynomial ring on seven generators, and its image in functions on a six-dimensional torus has at most six algebraically independent ones. So there is a non-zero virtual character Q = Σ q_μ [μ] that vanishes on H. Add |q_μ| copies of the irreducible representation of highest weight μ + (1/2, ..., 1/2), or of its dual when q_μ is negative, to one 64. By Lemma 1 the total excess is ±E(V)(1 + Q), which on H is that of the 64 alone. The total is clean with |N| = 1, but by Theorem 1(3) the extra irreducible pieces with μ ≠ 0 aren't clean one by one. So "each multiplet holds N = ±1" would be wrong in general, and isn't claimed.
+
+**Such an example always needs a multiplet with more than 10^32 components.** We haven't built one. Let Q be any non-zero virtual character of Spin(15) that vanishes on H.
+
+- On H's torus the one relation is v_1 + ... + v_5 = 0. Put f = w_3 + ... + w_7, with signs chosen so that this reads f = 0. Since f/2 isn't a weight of Spin(15), 1 - e^f is irreducible and its zero set is exactly that torus. So 1 - e^f divides Q.
+- Q is Weyl invariant, so it is divisible by the same factor for all 336 forms ±w_i1 ± ... ± w_i5 (counted up to overall sign). These are different primes, so their product divides Q.
+- That product is Weyl invariant, with highest weight (120, 40, 8, 0, 0, 0, 0). Taking leading weights in dictionary order, some μ in Q is that weight plus a dominant one.
+- Its multiplet has highest weight (241/2, 81/2, 17/2, 1/2, 1/2, 1/2, 1/2) plus a dominant weight. Weyl's formula grows with that, so the dimension is at least 2.4 x 10^32.
+
+In the setting of Corollary 3, take Q = P ∓ N. *So with only the Standard Model or SU(5) unbroken, Corollary 3's conclusion still holds for any matter whose irreducible multiplets each have fewer than 10^32 components.* The second referee found this bound (`scripts/referee2/corollary3_e6.py`).
 
 ## 5. Theorem 2: which simple groups are left
 
@@ -149,15 +162,17 @@ The count is for a real multiplet, and holds because the (1,2) part has the oppo
 
 The last two keep the usual link between spin and statistics; the first doesn't. By hand, for the second: (χ_L - χ_R)^3 contains χ_L^3 → 2χ_L and 3χ_Lχ_R^2 → 3χ_L, so 5.
 
-**A confining extra force evades it.** SO(18) → SO(10) x SO(5) gives 3(16,1) + (16,5) + 2(16bar,4). Under SO(10) x SO(5) this is chiral but isn't clean. If SO(5) confined, the three singlets would be left. Wilczek and Zee (1982) develop this idea and credit it to Gell-Mann and co-authors. The theorem says some such helper is compulsory. Section 8 shows how hard it is to arrange.
+**A confining extra force evades it.** SO(18) → SO(10) x SO(5) gives 3(16,1) + (16,5) + 2(16bar,4). Under SO(10) x SO(5) this is chiral but isn't clean. If SO(5) confined, the three singlets might be left. Confinement could also break the electroweak force or leave massless composites (section 8). Wilczek and Zee (1982) develop this idea and credit it to Gell-Mann and co-authors. The theorem says some such helper is compulsory. Section 8 shows how hard it is to arrange.
 
 **Assumed throughout:** four dimensions, linear finite-dimensional representations, and Lorentz x K left exactly unbroken as a subgroup of G. Extra dimensions, orbifold projections, infinite towers and copies added by hand are outside it.
 
 **Not covered: complex groups such as SO(n,C), regarded as real groups.** Their complexification isn't simple, so Theorems 1 and 2 say nothing about them. This is a real gap, since [2510.11674](https://arxiv.org/abs/2510.11674) builds a gravity-plus-forces model on SO(1,9,C). REFEREE.md sketches why n = 10 probably fails; n = 14 is open.
 
-## 8. Side result: the extra force can't grow strong by itself
+## 8. Side result: for SO(18) or larger, an extra force that leaves families can't grow strong by itself
 
-Wilczek and Zee noted in 1982 that SO(8) is asymptotically free "albeit by a tiny margin" and that their unbroken SU(2) x SU(2) isn't. Babu, Barr and Kyae (hep-ph/0202178, section 1) call it "doubtful" that any four-dimensional model does better. For a single half-spinor it's a short proof.
+Wilczek and Zee (page 556) noted in 1982 that, with one spinor holding all the fermions, SO(18) is the largest asymptotically free group in the series SO(4N+2). They also noted that SO(8) is asymptotically free "albeit by a tiny margin" and that their unbroken SU(2) x SU(2) isn't. Babu, Barr and Kyae (hep-ph/0202178, section 1) call it "doubtful" that a four-dimensional model exists in which the confining force is asymptotically free. For a single half-spinor there is a short proof. The case k ≥ 12 is a small step from Wilczek and Zee's remark: passing to a subgroup of embedding index j multiplies the matter index by j and the gauge index by at most j.
+
+**Groups here don't include gravity.** With Lorentz symmetry inside the group, add four dimensions: the real half-spinor of SO(3,19) has the matter content of SO(18)'s.
 
 **Proposition 4.** *Take one half-spinor of Spin(10+k), as left-handed fermions in four dimensions, with no supersymmetry and all of it light. Let C be a connected simple subgroup of Spin(k). If the C-singlets contain a non-zero net number of SO(10) families and C is asymptotically free at one loop, then k = 4, C is one of the two SU(2) factors of Spin(4), and the net number is ±2.*
 
@@ -170,4 +185,19 @@ Let k be a multiple of 4 with k ≥ 8. Scale the index T so that the vector of s
 
 Scalars or supersymmetric partners make it worse, and so do extra fermions. A product of forces fails in the same way, factor by factor, for k ≥ 8.
 
-**This doesn't rule the idea out.** A force that isn't asymptotically free could already be strong when SO(8) breaks, which is what Wilczek and Zee assumed. Heavy intermediate scales that remove some of the fermions, or extra dimensions, would also change the sum. The arithmetic is in `verify.py`, check H. We did only a light literature search for this side result, so it may be known.
+**Where SO(10) and C sit doesn't matter.** For Spin(n) with n ≥ 22 the index argument never uses it. For n odd or a multiple of 4 the spinor is self-dual, so the net number is zero. For n = 14 and 18 the only SO(10) is the standard one, because the next self-dual representation of SO(10) without a singlet has 20 dimensions.
+
+**The surviving SO(14) case may not confine either.** SU(2) with 16 doublets is SU(2) with eight flavours. A lattice study (Leino and co-authors, [1701.04666](https://arxiv.org/abs/1701.04666), abstract) finds an infrared fixed point there. "Asymptotically free" isn't the same as "confines".
+
+**Making some fermions heavy doesn't help in SO(18).** While C and the Standard Model are both unbroken, the only fermions that can get a mass are pairs shared by s+ and s-, plus the neutral states. The second referee removed all of these for every simple C with a non-zero net number, by exact computation (`scripts/referee2/heavy_pairs.py`). None becomes asymptotically free. The closest is Spin(7), where (11/3)c minus the matter term is -5/3. For k = 12 and 16 the same script finds no exception, but that is NUMERICAL, not a proof for all k.
+
+For SO(18) there is also a short argument, which covers products of forces too. *It was added after the second report and no other agent has checked it.* Let C be connected with a non-zero net number, and C1 a simple factor of it.
+
+- Restricted to C, write s+ - s- = E+ - E-, with nothing in common between E+ and E-. This is the product of (e^{w/2} - e^{-w/2}) over the four weight pairs of the 8-vector. It isn't zero, so it starts at degree 4. Hence E+ and E- have the same index under C1.
+- That index isn't zero. If it were, the leading term ∏ w_i, and so each w_i, wouldn't depend on C1, and C1 would act trivially on the 8-vector.
+- s+ and s- are real, so E+ and E- are real too. A real representation on which C1 acts non-trivially has index at least 1.
+- So the fermions that must stay light have index at least 15 x 2 = 30, and (2/3) x 30 = 20 is more than 55/3 ≥ (11/3)c.
+
+**This doesn't rule the idea out.** A force that isn't asymptotically free could already be strong when SO(8) breaks, which is what Wilczek and Zee assumed. Extra dimensions would also change the sum. But Wilczek and Zee give their own objection (page 557). The mirrors' mass term isn't a singlet under the electroweak SU(2) x U(1). They estimate that SO(8) becomes strong at 10^10 GeV, so the electroweak force would break there too. They call that scale "a very undesirable result".
+
+The arithmetic of Proposition 4 is in `verify.py`, check H. We did only a light literature search for this side result, so it may be known. Neither we nor the second referee searched for earlier versions of Corollary 3.

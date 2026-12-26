@@ -2,7 +2,7 @@
 
 **Watching can slow a clock, but it doesn't explain why gravity does.** For the simplest clock, steady watching also scrambles it. The effect is so strong that real clocks rule that version out. We guessed the same limit would hold for every clock, and it doesn't. A clock with spare energy levels, or one that really stops and restarts very fast, can run slow and stay in rhythm, much like a video you keep pausing. But then the slowing has to be put in by hand. Nothing here explains why gravity would slow every clock alike, or by the amount Einstein predicts.
 
-**Status of the registry claim: FALSE.** What replaces it is PROVED below, for idealised clocks. An AI did this work and a second AI agent refereed it ([REFEREE.md](REFEREE.md)). One proof (Theorem E) was added after that and hasn't been refereed. No human specialist has checked any of it.
+**Status of the registry claim: FALSE.** What replaces it is PROVED below, for idealised clocks. An AI did this work and an AI referee checked it ([REFEREE.md](REFEREE.md)). One proof, Theorem E, was added after that. A second AI referee has now checked its statement and proof, and they hold ([REFEREE-2.md](REFEREE-2.md)). No referee has read the text corrected after each report, or checked the wider searches behind the NUMERICAL row. [PROOF.md](PROOF.md) lists these parts. No human specialist has read any of it.
 
 ## The question
 
@@ -19,7 +19,7 @@ Part of this is well known. Looking at a quantum system often enough does hold i
 | Two levels, steady watching | w sqrt(e(2-e)), and this can be reached | PROVED |
 | Any number of levels d, averaged over all the clock's modes | About sqrt(2/d) times that for large d | PROVED |
 | Three or more levels, one level sacrificed, looking at the transitions that survive | **None. It can be made as small as you like** | PROVED |
-| Three levels, two of them at the same energy, nothing sacrificed | No more than 0.76 of the claimed minimum, for both transitions, when e is small | PROVED |
+| Three levels, two of them at the same energy, nothing sacrificed | No more than 0.76 of the claimed minimum, for both transitions that tick, when e is small | PROVED |
 | Three levels, all transitions of different frequency, nothing sacrificed, weak watching | The claimed minimum may survive: searches never got the worst transition below 1.03 times it | NUMERICAL |
 | Any clock with a hidden slow setting that flips fast | None, and every clock slows by the same fraction | PROVED (the effect is KNOWN) |
 | Two levels, looks timed to the clock's own beat | About (pi/2) e^2 w at full strength. None if the question also turns with the clock | PROVED |
@@ -39,7 +39,7 @@ In our example the clock runs 1% slow and scrambles at 0.000004 (in units where 
 
 This works for any clock with three or more different levels and any small enough slowdown. All the surviving transitions slow by exactly the same fraction as the looking speeds up.
 
-You could object that wrecking a level is cheating. So here's a clock where nothing is wrecked. Two of its three levels share an energy. One question slows both transitions by exactly the same fraction, and both scramble at about 0.65 to 0.75 of the claimed minimum, for small slowdowns. The registry said in advance what would kill the claim, and this meets it in full. The gain is only a constant factor, though.
+You could object that wrecking a level is cheating. So here's a clock where nothing is wrecked. Two of its three levels share an energy. One question slows both transitions that tick by exactly the same fraction, and both scramble at about 0.65 to 0.75 of the claimed minimum, for small slowdowns. The registry said in advance what would kill the claim, and this meets it for both transitions that tick. The two levels that share an energy have no beat to slow, so their claimed minimum is zero and can't be beaten. The link between them does scramble, and part of it goes faster than the ticks. The gain is only a constant factor, though.
 
 Groups of atoms escape too. Watch the total spin of N atoms sideways, and their fastest shared beat scrambles at 1/sqrt(2N-1) of the claimed minimum.
 
@@ -100,16 +100,16 @@ We found no earlier statement of the two-level limit, the averaged budget or the
 
 ## How to check
 
-`python scripts/verify.py` takes about 10 seconds. It needs numpy and scipy. It reproduces the 1990 Zeno table, tries to break the two-level limit, checks that planted violations are caught, and tests every PROVED row of the results table. `python scripts/search_distinct.py` takes about a minute and repeats the search behind the NUMERICAL row. The referee's own code is in `scripts/referee/`.
+`python scripts/verify.py` takes about 10 seconds. It needs numpy and scipy. It reproduces the 1990 Zeno table, tries to break the two-level limit, checks that planted violations are caught, and tests every PROVED row of the results table. `python scripts/search_distinct.py` takes about a minute and repeats the search behind the NUMERICAL row. The first referee's own code is in `scripts/referee/` and the second's is in `scripts/referee2/`.
 
 ## Limits
 
 - The averaged budget needs finitely many levels. Real atoms have infinitely many.
 - Theorem B's best constant is proved for Hermitian jumps only. For other traceless jumps we prove a weaker one, and numerical searches suggest the same best constant holds (CONJECTURE).
-- We don't know the least scrambling if *every* transition must slow equally and none may be sacrificed. We have an example at 0.75 of the claimed minimum, and searches (not proofs) suggesting the minimum survives for small slowdowns when no two transitions share a frequency.
+- We don't know the least scrambling if *every* transition must slow equally and none may be sacrificed. We have an example where both transitions that tick scramble at no more than about 0.76 of the claimed minimum, but two of its levels share an energy. We also have searches (not proofs) suggesting the minimum survives for small slowdowns when no two transitions share a frequency.
 - Watching with memory isn't covered in general. The hidden switch is one example of it.
 - The idea that gravity "looks" is modelled here as a standard quantum measurement. A different theory of measurement could behave differently.
 
 ## Files
 
-[PROOF.md](PROOF.md), [DEAD-ENDS.md](DEAD-ENDS.md), [LOG.md](LOG.md), [REFEREE.md](REFEREE.md), [scripts/verify.py](scripts/verify.py), [scripts/search_distinct.py](scripts/search_distinct.py), [scripts/lib.py](scripts/lib.py), [proposals.jsonl](proposals.jsonl)
+[PROOF.md](PROOF.md), [DEAD-ENDS.md](DEAD-ENDS.md), [LOG.md](LOG.md), [REFEREE.md](REFEREE.md), [REFEREE-2.md](REFEREE-2.md), [scripts/verify.py](scripts/verify.py), [scripts/search_distinct.py](scripts/search_distinct.py), [scripts/lib.py](scripts/lib.py), [proposals.jsonl](proposals.jsonl)

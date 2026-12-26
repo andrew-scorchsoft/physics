@@ -1,6 +1,12 @@
 # Proofs
 
-Written and refereed by AI agents. No specialist has checked them. Theorem A4 was added, and Corollary A1 rewritten, after the referee's report, so only their author has checked those versions. What was changed after the referee's report is listed in [LOG.md](LOG.md).
+Written and refereed by AI agents. No specialist has read them.
+
+- **First AI referee** ([REFEREE.md](REFEREE.md)): Theorem A, an earlier version of Corollary A1, and most of section 4.
+- **Second AI referee** ([REFEREE-2.md](REFEREE-2.md)): Corollary A1 and Theorem A4, taking Theorem A as given. Both held, with fixes. The fixes are now in the text.
+- **Not checked by any referee:** the fixes themselves. After the first report, those are the complex case in section 2 and the end of step 5. After the second, they are the start-time paragraph in A4, the last remark after A4 and the reworded remarks after A1. Neither report mentions Corollaries A2 and A3, or lists B4(i) among its checks.
+
+[LOG.md](LOG.md) lists every change.
 
 Units have c = hbar = 1. The signature is (-,+,+,+) and p^2 = k^2 - w^2, so p^2 > 0 means spacelike.
 
@@ -84,21 +90,22 @@ G(a, b) is the limit of G(a, b^(s)), so it is zero. ∎
 
 **Corollary A1 (only the trace gravitates).** Suppose also that G is a tempered kernel and is causal: G(a, b) = 0 unless a meets the causal future of b.
 
-(i) G(a, b) = 0 for *every* conserved, traceless b of compact support, whatever its momenta. So two conserved sources with the same trace have the same effect on the mean field.
+(i) G(a, b) = 0 for every a of compact support and *every* conserved, traceless b of compact support, whatever its momenta. So two conserved sources with the same trace have the same effect on the mean field.
 
-(ii) If G is also Lorentz invariant, then G(a, b) = 0 for every conserved, traceless a of compact support as well. So the mean metric is conformally flat at linear order.
+(ii) If G is also Lorentz invariant, then G(a, b) = 0 for every conserved, traceless a of compact support and every conserved b of compact support, traceless or not. So the mean metric that sources produce is conformally flat at linear order.
 
 *Proof.* (i) Let b_x be b moved by x, and g(x) = G(a, b_x). For any test function f whose momenta are spacelike and in a compact set, the integral of f g is G(a, f * b) = 0. This is Theorem A, because f * b is conserved, traceless and made of those momenta. (Take real and imaginary parts if f is complex.) So g-hat vanishes on the open set p^2 > 0. By causality g(x) vanishes unless x is in a compact set minus the forward cone, so g-hat is the boundary value of a function analytic in a tube. Such a function is zero if its boundary value vanishes on an open set. So g = 0.
 
-(ii) At spacelike p, G is a bilinear form unchanged by H. By (i) it sees only the trace of b. An invariant form can't pair the trivial part with the five-dimensional one (Schur's lemma), so it sees only the trace of a. Repeat the argument in (i) with a traceless. The linearised Weyl tensor, smeared with W, is h(a) with a^{mu nu} = d_alpha d_beta W^{mu alpha nu beta}, which is conserved and traceless. So its mean is zero. ∎
+(ii) At spacelike p, G is a bilinear form unchanged by H. (G is a distribution in p there, but it is Lorentz covariant. So on each surface p^2 = Q^2 it is a smooth invariant tensor, and only the dependence on Q^2 can be rough.) By (i) it sees only the trace of b. An invariant form can't pair the trivial part with the five-dimensional one (Schur's lemma), so it sees only the trace of a. Repeat the argument in (i) with a traceless. The linearised Weyl tensor, smeared with a compact, trace-free W that has the symmetries of the Weyl tensor, is h(a) up to a constant factor, with a^{mu nu} = d_alpha d_beta W^{mu alpha nu beta}. This a is conserved and traceless. So the mean Weyl tensor doesn't respond to any source of compact support. ∎
 
 There are plenty of sources to use in (i): for any conserved b of compact support, p^2 b - (1/3)(p^2 eta - p p) tr b is a polynomial in p times b-hat, so it is conserved, traceless and still has compact support. This is, up to notation, eq (10) of Bednorz and Belzig.
 
-What follows at linear order:
+What follows at linear order is below. Steady objects and free light pulses aren't sources of compact support, because a compact conserved source has no net energy, momentum or angular momentum. So each point says how to get from one to the other.
 
-- **There is no frame dragging.** By (i), a ring spinning left and the same ring spinning right give the same field, because their stress tensors have the same trace.
-- **Light doesn't gravitate, and isn't bent.** Maxwell's T is traceless, so (i) says light sources nothing. By (ii) the metric is conformally flat, which light doesn't notice.
-- **There are no tensor gravitational waves** in the mean field, by (ii).
+- **There is no frame dragging.** By (i), a ring spun up to the left and the same ring spun up to the right give the same field. An everlasting ring isn't a compact source, so put the opposite spin in a shell too far away to matter. In detail, let V = curl(z Phi), with z the unit vector along the axis, and let b^{00} = 0, b^{0i} = chi(t) lap V_i, b^{ij} = -chi'(t) (d_i V_j + d_j V_i). This is conserved and traceless. Choose lap Phi to match the difference between the two rings, and cut Phi off beyond a radius R. Let chi switch on at some early time, and off again after a. However early it switches on, R can be made large enough that no signal from the cut reaches a. The response is then exactly zero.
+- **Light adds nothing to the field.** Maxwell's T is traceless, so it adds nothing to the trace, and by (i) the trace is all that counts. A free pulse that was never emitted is taken as the limit in which a traceless start is pushed back. We haven't built such a start explicitly. An emitter can still change the field if its own trace changes.
+- **Matter doesn't bend light.** By (ii) the metric it produces is conformally flat, which light doesn't notice. A steady star is handled like the ring: b^{00} = chi lap phi, b^{0i} = -chi' d_i phi, b^{ij} = chi'' phi delta_ij is conserved, and phi can be cut off far away.
+- **No source of compact support makes tensor gravitational waves** in the mean field, by (ii).
 
 Newton's attraction between slow masses can survive, carried by the trace.
 
@@ -106,19 +113,31 @@ Newton's attraction between slow masses can survive, carried by the trace.
 
 Lemma 2 covers any other finite set of components too: at spacelike momentum only parts that boosts leave alone can decohere. We have written out the consequences for vectors and two-index tensors only.
 
-**Theorem A4 (infinite decoherence is all or nothing).** Now let D take values in [0, infinity]. Keep conditions 2 to 4, Lemma 1 and the assumptions of A1. Replace continuity by a weaker condition: D is lower semicontinuous, meaning that if sources b_n tend to b then D(b, b) <= liminf D(b_n, b_n). Suppose D(b, b) is finite for just *one* conserved source b of compact support whose traceless (spin-2) part isn't zero. Then the conclusion of A1(i) still holds.
+**Theorem A4 (infinite decoherence is all or nothing).** Now let D be a quadratic form that may be infinite: D takes values in [0, infinity], D(rb, rb) = r^2 D(b, b) for real r, and D(b + c, b + c) + D(b - c, b - c) = 2 D(b, b) + 2 D(c, c). Keep conditions 2 to 4, Lemma 1 and the assumptions of A1. Replace continuity by a weaker condition: D is lower semicontinuous, meaning that if sources b_n tend to b (as rapidly decreasing functions) then D(b, b) <= liminf D(b_n, b_n). If the theory has a start time, this is asked of all sources that begin at some finite time, even when the b_n begin earlier and earlier.
 
-*Proof.* The sources with finite D form a linear space that translations, rotations and boosts preserve, and sqrt(D) is a seminorm on it.
+Suppose D(b, b) is finite for just *one* conserved source b of compact support whose spin-2 part isn't zero, meaning that p^2 b - (1/3)(p^2 eta - p p) tr b isn't identically zero. (This isn't the same as b having a non-zero traceless part b - (1/4) eta tr b, which pure spin-0 sources also have.) Then the conclusion of A1(i) still holds.
 
-*Smearing.* For rapidly decreasing f, approximate f * b by finite sums of translates of b. Each sum has sqrt(D) at most the sum of its coefficients' sizes times sqrt(D(b, b)). By lower semicontinuity, sqrt(D(f * b, f * b)) <= ||f||_1 sqrt(D(b, b)).
+*Proof.* The sources with finite D form a linear space that translations, rotations and boosts preserve, and sqrt(D) is a seminorm on it. Both follow from D being quadratic.
 
-*Spanning.* b-hat is analytic because b has compact support. So the set of spacelike p0 where the traceless part of b-hat(p0) isn't zero, and where its trace isn't zero unless it vanishes identically, is open and dense. At such a p0, the vectors g b-hat(p0) with g in H span a space that H preserves. The trivial and five-dimensional parts are irreducible and different, so this space contains the whole five-dimensional part. Pick finitely many g_i whose vectors g_i b-hat(p0) span it. The Fourier transforms of the sources g_i b still span the traceless part at every p in a small ball around p0: either they span all six dimensions, or b is traceless and they span all five.
+*Smearing.* For rapidly decreasing f, approximate f * b by finite sums of translates of b. Each sum has sqrt(D) at most the sum of its coefficients' sizes times sqrt(D(b, b)). By lower semicontinuity, sqrt(D(f * b, f * b)) <= ||f||_1 sqrt(D(b, b)). With a start time, this is so far only for f of compact support.
 
-*Continuity.* So any conserved traceless c with momenta in that ball (and its mirror image under p -> -p) is a finite sum of f_i * (g_i b), with real f_i that depend linearly and continuously on c. Then sqrt(D(c, c)) <= (sum of ||f_i||_1) sqrt(D(b, b)). So D is finite and continuous on such c.
+*With a start time.* D is then given only for sources that begin at some finite time, and there is no continuity to extend it. Let c be a finite sum of f_i * (g_i b), with rapidly decreasing f_i and Lorentz transformations g_i. Let c^(s) be the same sum with each f_i cut off smoothly outside a ball of radius s in space-time. So c^(s) has compact support, and so do its boosted copies. By smearing,
 
-*Finish.* Using boosted copies of b, the same holds near every point of a Lorentz-invariant open set O of spacelike momenta. A partition of unity extends it to all c with momenta in a compact part of O. Steps 1 to 3 then give D(c, c) = 0. Without a start time, Lemma 1 gives G(a, c) = 0 at once. With one, cut off the f_i instead of a superpotential: the tail has sqrt(D) at most (sum of ||tail of f_i||_1) sqrt(D(b, b)), which falls faster than any power, and step 5 goes through. Finally, the proof of A1(i) only needed G to vanish on some open set of momenta, and O will do. ∎
+sqrt(D(c^(s) - c^(r), c^(s) - c^(r))) <= (sum of ||f_i^(s) - f_i^(r)||_1) sqrt(D(b, b)).
 
-**Meaning.** In a Gaussian theory with finite metric noise, a working spin-2 response needs infinite decoherence for *every* compact source difference with a spin-2 part. A superposition of two places for a slow body, later recombined, is such a difference. (A purely spin-0 difference would need stresses comparable with its energy density.) So interference would never be seen, but it is.
+So D(c^(s), c^(s)) has a limit, which we call D(c, c). It doesn't depend on how c is written. To see this, suppose c = 0. Then c^(s) is the limit of c^(s) - c^(r) as r grows, so lower semicontinuity gives D(c^(s), c^(s)) <= liminf over r of D(c^(s) - c^(r), c^(s) - c^(r)), which tends to 0 as s grows. The extended D is still quadratic and invariant, and the smearing bound still holds.
+
+*Spanning.* b-hat is analytic because b has compact support. So the set of spacelike p0 where the spin-2 part of b-hat(p0) isn't zero, and where its trace isn't zero unless it vanishes identically, is open and dense. Fix such a p0. From here on H is the identity component of the group that fixes p0, and spans are over the complex numbers. The vectors g b-hat(p0) with g in H span a space that H preserves. The trivial and five-dimensional parts are irreducible (over the complex numbers too) and different, so this space contains the whole five-dimensional part. Pick finitely many g_i whose vectors g_i b-hat(p0) span it. The Fourier transforms of the sources g_i b still span the spin-2 part at every p in a small ball around p0: either they span all six dimensions, or b is traceless and they span all five.
+
+*Continuity.* So any conserved traceless c with momenta in that ball (and its mirror image under p -> -p) is a finite sum of f_i * (g_i b), with rapidly decreasing f_i that depend linearly and continuously on c. They can be taken real because b-hat(-p) is the complex conjugate of b-hat(p). Then sqrt(D(c, c)) <= (sum of ||f_i||_1) sqrt(D(b, b)). So D is finite and continuous on such c.
+
+*Finish.* Using boosted copies of b, the same holds near every point of a Lorentz-invariant open set O of spacelike momenta. A partition of unity extends it to all c with momenta in a compact part of O. Steps 1 to 3 then give D(c, c) = 0, with O in place of U and the projector onto conserved, traceless tensors in place of Pi. Without a start time, Lemma 1 gives G(a, c) = 0 at once. With one, cut off the f_i as above instead of a superpotential. The tail has sqrt(D) at most (sum of ||tail of f_i||_1) sqrt(D(b, b)), which falls faster than any power, so D(c, c) = 0 gives D(c^(s), c^(s)) -> 0 just as fast. Each c^(s) begins no earlier than -s minus a constant fixed by the supports of the g_i b. Moving a and c^(s) later by s plus a constant and using Lemma 1, as in step 5, gives G(a, c^(s)) -> 0. G is tempered, so G(a, c) = 0. Finally, the proof of A1(i) only needed G to vanish on some open set of momenta, and O will do. ∎
+
+**Meaning.** Take a Gaussian theory whose metric noise is finite, as in condition 3, and whose decoherence D is Lorentz invariant and lower semicontinuous. Any causal, translation-invariant response to a traceless compact source then needs infinite decoherence for *every* compact source difference with a spin-2 part. A superposition of two places for a slow body, later recombined, is such a difference. (A purely spin-0 difference would need stresses comparable with its energy density.) So interference would never be seen, but it is.
+
+**The infinite case can't be ruled out by argument alone.** Let D be 0 on pure spin-0 sources, b = (p^2 eta - p p) phi, and infinite on all others. Let G apply p^2 b - (1/3)(p^2 eta - p p) tr b and then the causal inverse of p^2. This D is invariant and lower semicontinuous, G is causal and invariant, and Lemma 1's inequality holds for any finite, positive M, because G vanishes wherever D does. So it takes observation, not A4, to exclude it. The same example is why "spin-2 part" had to be defined with care above.
+
+**Without a start time, lower semicontinuity isn't needed.** Let D'(b, b) be the least possible liminf of D(b_n, b_n) over sequences b_n tending to b. D' is quadratic, lower semicontinuous and no larger than D, with the same symmetries. G(a, .) is continuous, so Lemma 1 passes to the limit: G(a, b)^2 <= 4 M(a, a) D'(b, b). The proof then runs with D' in place of D. We haven't extended this to theories with a start time.
 
 **Corollary A3 (why quantum fields escape).** For a quantum mediator, the positivity condition involves only the dissipative part of G. In the vacuum that is zero at spacelike p, so no noise is needed there. The classical condition involves all of G.
 
@@ -162,4 +181,4 @@ Example B alone settles the registry claim. By B1 and B3 no steady invariant exa
 
 ## 5. Independent check
 
-`scripts/verify.py` checks Lemma 2 exactly with computer algebra, again with finite boosts and no projectors. It checks the polynomial spin-2 operator in A1 exactly, the spanning step in A4 on random sources, and the examples in section 4 numerically. The referee's scripts in `scripts/referee/` share no code with it. They check the superpotential in step 5, the non-Gaussian trade-off and the range of Example B. The analytic steps in section 3 (measures, cut-offs, tubes, lower semicontinuity) are checked by hand only.
+`scripts/verify.py` checks Lemma 2 exactly with computer algebra, again with finite boosts and no projectors. It checks the polynomial spin-2 operator in A1 exactly, the spanning step in A4 on random sources, and the examples in section 4 numerically. The referee's scripts in `scripts/referee/` share no code with it. They check the superpotential in step 5, the non-Gaussian trade-off and the range of Example B. The second referee's script, `scripts/referee2/check_a1_a4.py`, shares no code with `verify.py` either. It checks the invariant forms without assuming symmetry, the spanning step in A4 with a compact source, the Weyl smearing in A1, the ring source and the pure spin-0 example. The analytic steps in section 3 (measures, cut-offs, tubes, lower semicontinuity) are checked by hand only, by AI. The top of this page says which of them no referee has seen.

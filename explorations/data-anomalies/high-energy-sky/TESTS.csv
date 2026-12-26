@@ -39,3 +39,4 @@ N02,IceCube northern tracks,Does the northern neutrino rate follow the solar day
 N03,IceCube northern tracks,"Do neutrino tracks come in pairs, within 1000 s and 2 degrees?",289472,number of close pairs,220,right ascensions randomised (mean 210.7),0.3134
 N04,IceCube and Fermi unidentified,Do neutrinos favour unidentified gamma-ray sources?,545,tracks within 1 degree,1.55e+04,source list rotated in right ascension (mean 15701),0.9641
 X01,"IceCube, GBM, Auger",Do three unrelated detectors have busy days on the same days?,3600,sum of daily-count correlations,0.01945,days shifted by 10 to 200,0.2699
+N05,IceCube north against south,Is N02 still there once southern muons are used to track live time?,493684,difference in solar-day harmonic,0.00412,north/south labels shuffled within 120-day blocks,0.8743

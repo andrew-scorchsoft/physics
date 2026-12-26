@@ -56,7 +56,7 @@ def main(half):
     blue = np.sign(grc[a]-grc[b])*(abs(grc[a]-grc[b]) > .2)
     sg(grc, 'G13d', 'Corrected, colours differing by over 0.2 mag', ok & near & (abs(dm) < .5) & (blue != 0))
     sg(con, 'G18', 'Equal pairs: does the more centrally concentrated galaxy have a higher redshift?', ok & near & (abs(dm) < .5))
-    v, p, nul = perm_dipole(binresid(e, W('er')), U[et], g); log('G8c', 'SDSS', 'Early-type leftover after also allowing for dust-map errors: sky dipole', n, f'dipole {np.linalg.norm(v):.4f} dex, shuffled {nul:.4f}', p)
+    v, p, nul = perm_dipole(binresid(e, W('er')), U[et], g); log('G8c', 'SDSS', 'Early-type leftover after also allowing for dust-map errors: sky dipole', n, f'dipole {np.linalg.norm(v):.4f} dex, shuffled {nul:.4f}, toward RA {np.degrees(np.arctan2(v[1], v[0])) % 360:.0f} Dec {np.degrees(np.arcsin(v[2]/np.linalg.norm(v))):.0f}', p)
     # hydrogen radio speeds as a referee for the optical redshift
     import tables
     A = tables.read('alfalfa.tsv'); hr = lambda s, m: np.array([np.nan if len(x.split()) != 3 else (abs(float(x.split()[0]))+float(x.split()[1])/60+float(x.split()[2])/3600)*m*(-1 if x[0] == '-' else 1) for x in s])

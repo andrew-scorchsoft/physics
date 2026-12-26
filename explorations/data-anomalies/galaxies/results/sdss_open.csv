@@ -18,7 +18,7 @@ G11c,SDSS pairs,Corrected: does the fainter galaxy of a close pair have a higher
 G13c,SDSS pairs,Corrected: does the redder galaxy of an equal pair have a higher redshift?,119406,"mean +1.23 km/s, shuffled sd 2.42",0.6228,
 G13d,SDSS pairs,"Corrected, colours differing by over 0.2 mag",33862,"mean -0.12 km/s, shuffled sd 3.71",0.9733,
 G18,SDSS pairs,Equal pairs: does the more centrally concentrated galaxy have a higher redshift?,119406,"mean +1.04 km/s, shuffled sd 1.74",0.5521,
-G8c,SDSS,Early-type leftover after also allowing for dust-map errors: sky dipole,98569,"dipole 0.0058 dex, shuffled 0.0009",0.0004998,
+G8c,SDSS,Early-type leftover after also allowing for dust-map errors: sky dipole,98569,"dipole 0.0058 dex, shuffled 0.0009, toward RA 222 Dec -49",0.0004998,
 H1,ALFALFA x SDSS,Radio minus optical redshift of the same galaxy: against colour,2977,"r=+0.1605; mean +2.67; bluest fifth +1.07+-0.72, reddest fifth +6.54+-0.71 km/s",0.0004998,
 H2,ALFALFA x SDSS,Radio minus optical redshift: against redshift,2977,r=+0.0450,0.01299,
 H3,ALFALFA x SDSS,Radio minus optical redshift: sky dipole,2977,"dipole 1.08 km/s, shuffled 1.45",0.6937,

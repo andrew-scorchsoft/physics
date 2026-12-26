@@ -1,6 +1,16 @@
 # Proofs
 
-Written by an AI and checked numerically by [scripts/verify.py](scripts/verify.py). A second AI agent read every section line by line and tested them with its own code ([REFEREE.md](REFEREE.md)). The settling agent then corrected E1, E4 and the remark on complete stops, and added section 3b. Theorem E there has not been refereed. No human specialist has checked any of it.
+Written by an AI and checked numerically by [scripts/verify.py](scripts/verify.py). An AI referee read every section then written, line by line, and tested them with its own code ([REFEREE.md](REFEREE.md)). The settling agent then corrected E1, E4 and the remark on complete stops, and added section 3b. A second AI referee has now checked the statement and proof of Theorem E there, and found that they hold ([REFEREE-2.md](REFEREE-2.md)).
+
+**Not checked by any referee:**
+
+- the wording of E1, E4 and the complete stops remark since they were corrected, though the corrections came from the first referee
+- the searches in section 3b with more than one jump or more than three levels
+- in Theorem E, the wording changed after the second report, including the point about which two lower states you pick.
+
+Three results came from the first referee and were rechecked only by the settling agent: "one frequency is enough", atoms watched as a group, and the cube-root example in E2.
+
+No human specialist has read any of it.
 
 ## 0. Setting
 
@@ -93,7 +103,7 @@ Step 2, strong watching. Take L = sqrt(G)|phi><phi|. Then D = G D_0, where D_0 i
 
 ## 3b. Theorem E (nothing sacrificed). PROVED
 
-In Theorem C the transitions to the watched state slow by the right fraction but are destroyed. This example destroys nothing. It meets the registry's kill condition for every transition at once.
+In Theorem C the transitions to the watched state slow by the right fraction but are destroyed. This example destroys nothing. It meets the registry's kill condition for both transitions that tick. The third pair of levels has natural frequency 0, where the claimed limit is 0 and can't be beaten. (An earlier version said "for every transition at once". The second referee caught this.)
 
 *Take levels 0, 0, 1, and one Hermitian jump operator s L, with*
 
@@ -101,7 +111,9 @@ In Theorem C the transitions to the watched state slow by the right fraction but
         [ q    -4/3    0 ]        (rows and columns: lower state 1, lower state 2, top)
         [ 1      0     0 ]
 
-*For every small enough s > 0 there is a real q near sqrt(17/45) for which both transitions slow by exactly the same fraction e = 2.7 s^4 + O(s^6). They scramble at s^2 g with g = 1.7499 and 1.5168, up to O(s^4). The registry's limit sqrt(2e) is 2.3238 s^2, so they scramble at 0.753 and 0.653 of it.*
+*For every small enough s > 0 there is a real q near sqrt(17/45) for which both transitions that tick slow by exactly the same fraction e = 2.7 s^4 + O(s^6). They scramble at s^2 g with g = 1.7499 and 1.5168, up to O(s^4). The registry's limit sqrt(2e) is 2.3238 s^2, so they scramble at 0.753 and 0.653 of it.*
+
+"Both transitions" means from the top state to two particular mixtures of the lower states, the eigenvectors of A below. They aren't states 1 and 2 as labelled. The lower states share an energy, so either choice is allowed.
 
 **Proof.** Write the block on the two lower states as M = [[p, q], [q, r]], with p = 1 and r = -4/3. Let |e> be the top state, and X_i = |e><i| for i = 1, 2. These two matrices span the modes of natural frequency 1. (Adding a constant to L changes nothing, so the trace doesn't matter.) Because L is real and symmetric, D is a real symmetric matrix. Multiplying out D(X_i) gives:
 
@@ -119,11 +131,23 @@ A has two different eigenvalues g_+ and g_-, with real eigenvectors v_+ and v_-.
 
 F = (A_11 - A_22)(B_11 - B_22) + 4 A_12 B_12 = (1/2)[-85/162 + (25/18) q^2].
 
-F changes sign at q^2 = 17/45. By continuity, for each small enough s the exact difference changes sign near there too, so some q gives an exact tie. At q^2 = 17/45, tr B = 27/5, so each shift is 27/10. Also A = (1/2)[[152/45, -q/3], [-q/3, 142/45]], so g = (1/4)(294/45 ± sqrt(88/405)). Both satisfy g^2 < 27/5, which is the square of the limit in units of s^4.
+F changes sign at q^2 = 17/45. By continuity, for each small enough s the exact difference changes sign near there too, so some q gives an exact tie. F is a straight line in q^2 with slope 25/36, and g_+ - g_- is at least A_11 - A_22 = 1/9 for every q. So the root is simple, and the tie sits at q = sqrt(17/45) + O(s^2). That's close enough to change e only at O(s^6). At q^2 = 17/45, tr B = 27/5, so each shift is 27/10. Also A = (1/2)[[152/45, -q/3], [-q/3, 142/45]], so g = (1/4)(294/45 ± sqrt(88/405)). Both satisfy g^2 < 27/5, which is the square of the limit in units of s^4.
 
-The two lower states share an energy, so the pair between them has natural frequency 0. It stays at 0 for small enough s, because the five modes of natural frequency 0 have five different first-order rates (0, 0.075, 1.856, 3.98 and 4.05 times s^2, worked out numerically). Modes come in complex-conjugate pairs, so a mode with a rate of its own must have frequency 0. The last two rates are close, and by s^2 = 0.01 those modes have merged and pick up a tiny frequency. ∎
+The two lower states share an energy, so the pair between them has natural frequency 0. It stays at 0 for small enough s, because the five modes of natural frequency 0 have five different first-order rates. Writing a rate as x s^2, at q^2 = 17/45 they are the roots of
+
+x (45x - 179) (90x^3 - 538x^2 + 716x - 51) = 0.
+
+All five are real and the discriminant isn't zero, so they differ: 0, 0.0755, 1.8561, 179/45 = 3.9778 and 4.0462. Since q tends to sqrt(17/45), they stay different for small enough s. Modes come in complex-conjugate pairs, so a mode with a rate of its own must have frequency 0. ∎
+
+The last two rates are close. With q re-tuned to the tie, those modes merge at s^2 = 0.00916, and beyond that they pick up a tiny frequency.
+
+**What happens to the equal pair.** It isn't left alone. Three of the five modes above scramble faster than either tick, two of them more than twice as fast. How fast the link between the two lower states fades depends on which two states you pick. For states 1 and 2 as labelled, most of it fades at about 4 s^2. For the two mixtures that the ticks use, the imaginary part fades at 3.98 s^2, but about three quarters of the real part (by squared size) sits in the mode that fades at only 0.075 s^2, slower than either tick. So we don't follow the second referee's suggested wording that the pair simply loses its coherence faster than the ticks.
+
+**The errors are smaller than stated.** Changing s^2 to -s^2 and then taking the complex conjugate reverses the sign of the whole generator. So for fixed q each tick's frequency contains only even powers of s^2, and its rate only odd ones. Hence q = sqrt(17/45) + O(s^4), e = 2.7 s^4 + O(s^8), and the rates are s^2 g + O(s^6).
 
 The gain here is a constant factor. The scrambling still grows like sqrt(e), unlike Theorem C. The referee found a similar example numerically, to 40 digits. This one has a proof because of the exact tie condition.
+
+Moving the two lower levels slightly apart doesn't give an example with three different levels. If the gap is much smaller than s^2, the five rates above stay different, so the new small frequency is wiped out completely instead of slowed by the same fraction.
 
 **Three different levels.** NUMERICAL. For weak watching and three levels whose transitions all have different frequencies, searches with one to four jumps never pushed the worst transition below 1.031 times w sqrt(2e). Each of the four searches gave the same 1.031, at levels 0, 0.564, 1. Real symmetric jumps on four and five different levels gave nothing below 1.09. So a narrower claim may survive for clocks with no repeated frequencies at small slowdown. At 35% slowdown it doesn't: the referee reached 0.85 on three different levels. None of this is a proof.
 

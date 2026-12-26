@@ -109,6 +109,13 @@ for s2 in (0.003, 0.001):
     g, f, i = pair(q, s2); e = 1 - f[i]; rat = g[i] / np.sqrt(e * (2 - e)); still = abs(f) < 0.5
     ok(f"3g exact modes at s^2 = {s2}", abs(e[0] - e[1]) < 1e-12 and max(g[still]) < 5 * s2 and max(rat) < 0.8 and abs(e[0] / s2 ** 2 / 2.7 - 1) < 0.1
        and np.abs(f[still]).max() < 1e-10, f"q = {q:.6f}, both slow by {e[0]:.3e}, ratios {rat[0]:.3f}, {rat[1]:.3f}")
+L0 = np.array([[1, q2 ** 0.5, 1], [q2 ** 0.5, -4 / 3, 0], [1, 0, 0]]); keep = [0, 1, 3, 4, 8]   # lower block and top filling
+x, V = np.linalg.eigh(-generator(np.zeros((3, 3)), [L0])[np.ix_(keep, keep)].real)
+A0 = np.array([[152 / 45, -q2 ** 0.5 / 3], [-q2 ** 0.5 / 3, 142 / 45]]) / 2; v1, v2 = np.linalg.eigh(A0)[1].T
+link = np.append((np.outer(v1, v2) + np.outer(v2, v1)).ravel(), 0) / 2 ** 0.5; part = (V.T @ link) ** 2
+ok("3j five still modes have different rates, the roots of the exact polynomial",
+   np.abs(np.sort(np.roots(np.polymul([45, -179, 0], [90, -538, 716, -51])).real) - x).max() < 1e-9 and np.diff(x).min() > 0.05
+   and 0.75 < part[1] < 0.77, "rates / s^2 = " + ", ".join(f"{abs(y):.4f}" for y in x) + f"; slow share of the pair's real part {part[1]:.3f}")
 g, f, i = pair(q, s2, spoil=-0.01); ok("3h planted energy shift is caught", max(f[i]) > 1)
 
 # 3c. N atoms watched only through their total spin along x: the N-fold tick has ratio 1/sqrt(2N-1).

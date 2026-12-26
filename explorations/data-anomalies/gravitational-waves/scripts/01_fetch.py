@@ -44,7 +44,7 @@ def one(job):
     if os.path.exists(path):
         return
     try:
-        r = RangeFile(url(rec, key), size)
+        r = RangeFile(url(rec, key), size, block=1 << 17)
         r.lazy = True                    # h5py holds a global lock, so download outside it
         for _ in range(60):
             try:
@@ -68,7 +68,10 @@ def one(job):
         if off is not None:
             s = np.frombuffer(r.rows(off, dt.itemsize, starts, k), dt)
         else:
-            s = np.concatenate([d[a:a + k] for a in starts])
+            # older files: compressed blocks of 4096 rows already in random order; one block will do
+            j = (n // 4096 // 2) * 4096
+            s = d[j:min(j + 4096, n)][::3] if n > 8192 else d[:][:: max(1, n // 1200)]
+            s = s[:1200]
         cols = {c: s[c].astype('f8' if 'time' in c else 'f4') for c in s.dtype.names if s.dtype[c].kind in 'fiu'}
         np.savez_compressed(path, __group__=g, __groups__=np.array(groups), __n__=n, __rec__=rec, **cols)
         print(name, g, n, r.nreq, round(r.nbytes / 1e6, 1), flush=True)

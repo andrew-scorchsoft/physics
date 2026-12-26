@@ -87,3 +87,18 @@ Each point was checked against the papers' own source files, not just against th
 - **Fix 6, scotogenic scan: accepted.** The table of input ranges in 2606.26752 has every quartic coupling positive.
 - **Fix 7, "same mistake": accepted.** Replaced by a plain list of causes.
 - Reran `verify.py` (all pass), `audit.py 60 5` (all three controls found) and `unequal_triplets.py 3000 2` (no exception to Theorem 3 in 1,415 points).
+
+## 8. After the second referee's report
+
+A second AI referee checked Theorem 1, its corollary and Theorem 3 (`REFEREE-2.md`) and found no wrong step. It didn't look at Theorem 2 or the audit of the ten papers. No specialist has read any of this. We worked each fix out for ourselves before making it, and none of them was wrong. No formula changed.
+
+- **Fix 1, scope of Theorem 3: accepted.** The proof uses only the terms that contain triplets, so l1 to l4 are free.
+- **Fix 2, "have to be tested": accepted, both ways.** The title now says "enough to test", and the example showing the first two kinds are needed is in. With no bidoublet its energy is T² + (r3-2)A1A2, so one triplet wins for r3 = 5 and an equal pair for r3 = 1/2. One limit on "needed": one triplet alone is what an unequal pair becomes as the smaller triplet shrinks to nothing. So the first kind is needed to reach the lowest energy exactly, but it can't show an instability that the third kind misses.
+- The same overclaim was in the README, and more loosely in DEAD-ENDS ("which triplet directions matter"). Both now say "enough to test" and name all the couplings that have to be zero. Section 7 above says only "for r4 = 0". It also needs alpha2 = beta_i = 0.
+- **Fix 3, "E falls": accepted.** The slope in s is -2 r2 s A² - wA, which is zero when r2 = w = 0.
+- **Fix 4, r4 other than zero: accepted.** Recomputed with new code. A direct search over all 12 triplet components gives 0.05909 (sizes 0.219 and 0.781, |Tr ΔΔ| 0.048 and 0.702). Fine grids over the three kinds give 0.07915, 0.06847 and 0.06021. NUMERICAL. It's in PROOF, the README and DEAD-ENDS.
+- **Fix 5, zero fields: accepted.** Put once in the notation, and widened to doublets, because Theorem 1 has the same gap.
+- **Fix 6 (optional), the square root: accepted.** Condition 1 gives |l2| < l1, so d² < G l2²/l1 < G|l2|.
+- Listed in the README which parts each referee checked and which nobody but us has.
+- `proposals.jsonl` wasn't changed. Its second idea says to test published benchmarks "with the directions in Theorem 3". That works only for benchmarks with alpha2 = beta_i = r4 = 0. Any others need a direct minimum over all the fields.
+- Reran the second referee's scripts with new seeds: `theorem1_brute.py 200 800 77` (no mismatch), `theorem3_brute.py 20 77` (no counterexample) and `exact_and_edges.py`. Reran `verify.py` at the end: all checks pass.

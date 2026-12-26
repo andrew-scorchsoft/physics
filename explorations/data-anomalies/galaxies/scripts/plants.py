@@ -32,7 +32,7 @@ gmean = lambda v: (np.bincount(g[ok], v[ok], minlength=len(nn))/np.maximum(nn, 1
 D0 = T['DMfp'].copy(); res = np.where(ok, D0-gmean(D0), np.nan); base = gmean(D0); y = 5*np.log10(np.clip(T['Vcmb'], 100, None)/np.clip(gmean(T['Vcmb']), 100, None))
 def tryc(pl):
     r = res.copy(); i = np.where(ok)[0]; r[i] = r[i][rng.permutation(len(i))]; T['DMfp'] = np.where(ok, base+r+pl*y*(T['DEJ2000'] > 0), np.nan)
-    tables.read = lambda f_: {k: v.copy() for k, v in T.items()} if f_ == 'cf4.tsv' else real(f_); return run(tables.main, ['C5', 'C7'], 'open')
+    tables.read = lambda f_: {k: v.copy() for k, v in T.items()} if f_ == 'cf4.tsv' else real(f_); return run(tables.cosmicflows, ['C5', 'C7'], 'open')
 for pl, nm in [(0, 'scrambled'), (.5, 'planted slope 0.5 in the north')]:
     P = np.array([tryc(pl) for _ in range(30 if pl else 60)]); add('C5', nm, P[:, 0]); add('C7', nm, P[:, 1])
 tables.read = real
