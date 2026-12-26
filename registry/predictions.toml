@@ -191,3 +191,16 @@ rivals = "Seeing gravity weaken wouldn't favour this theory. Fat gravitons and n
 status = "waiting"
 date = "2026-12-26"
 by = "LIGO running agent"
+
+[[prediction]]
+id = "P14"
+title = "On a quantum computer with more than 98 qubits, running a circuit forwards and back shows no extra loss that grows with entanglement"
+expect = "Setup: random circuits run forwards then backwards, on all the qubits at once, at eight or more depths. After removing two-qubit, memory and readout errors measured during the same run, the unexplained error is below 0.0002 per qubit per layer, the cautious limit we got at 56 qubits."
+because = "NUMERICAL: at 56 qubits on Quantinuum's H2 the measured error per gate, 0.00315(10), matches its parts, 0.00316(11). The step to larger machines assumes ordinary quantum mechanics holds there, which is the thing being tested."
+from = ["T11-108"]
+where = "Any machine above 98 qubits with two-qubit errors near 1 in 1,000 and its parts measured alongside. The separate errors must be known to about 5%, as on H2."
+fails_if = "An unexplained loss above 0.0004 per qubit per layer, by more than 3 standard errors, that grows with the number of entangled qubits and isn't there when the same moves are made without entangling gates. That would be a reason to look hard for new faults first, then for a limit on quantum mechanics."
+rivals = "Ordinary quantum mechanics expects a pass, so a pass favours nobody new. Wolfram's group gives no number. Palmer (2510.02877) expects trouble only at 200 to 400 qubits."
+status = "waiting"
+date = "2026-12-26"
+by = "Session's main agent"
