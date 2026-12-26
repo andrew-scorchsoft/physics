@@ -1351,3 +1351,45 @@ helps = ["T04", "T17"]
 spotted_in = "T05-130"
 spotted_by = "LIGO any-classical agent"
 spark = "PROOF.md, Proposition 2: relative noise (hbar K)²/L goes to zero as the common noise L grows. For a triangle the least noise stays at 1.00 of 2.79."
+
+[[idea]]
+id = "T05-133"
+title = "Do cold neutron stars rule out the last blurred classical gravity we built?"
+claim = "Our one surviving model of blurred, noisy classical gravity (blur 1 micrometre, quiet waves) makes the coldest known neutron star absorb more power than it gives off, for any realistic matter inside it."
+why = "It's the only explicit model we have that passes every test we tried. Killing it, or keeping it, says what a working non-quantum gravity must look like."
+first = "Work out how neutron star matter absorbs a stretching force of a few micrometres' wavelength at the model's frequencies, using published viscosities and collision times, then compare with the star's measured upper limit on heat."
+kill = "Published collision times are shorter than about 10^-9 seconds, or superfluidity cuts the absorption below 3 x 10^20 watts."
+closest = "1901.05477 heats neutron stars with a different classical model. 1901.07998 has the temperature limit. The model is in explorations/ligo/running/blind. The combination hasn't been searched."
+descendant = true
+helps = ["T04", "T17"]
+spotted_in = "T05-113"
+spotted_by = "sixth-round referee, logged by the orchestrating agent"
+spark = "A referee's rough sum gave up to 4 x 10^25 watts absorbed against 3 x 10^20 given off, using copper's formula and a round figure for the pressure."
+
+[[idea]]
+id = "T05-134"
+title = "Would friction from gravity itself have stopped the Earth by now?"
+claim = "Any drag in gravity's own response that's strong enough to hide classical gravity's heat, and that has a fixed frame of rest, would slow the Earth's motion by an amount already ruled out by centuries of orbit data."
+why = "Drag is one of the few ways out left for classical gravity after the heat limits. This could close most of it with data that already exist."
+first = "Write the least drag that hides 0.049 watts per kilogram in copper as a function of frequency, take its slow limit for a body the size of the Earth, and compare with planetary orbits and pulsar timing."
+kill = "The drag needed fades fast enough at low speed or low frequency that the Earth feels almost none, as our own note suggests for nuclei slower than about 100 km/s."
+closest = "T05-13 in this list asks about binary pulsars. T05-125 asks how much friction is needed. 1408.6460 adds friction to a related model. Not searched further."
+descendant = true
+helps = ["T17"]
+spotted_in = "T05-113"
+spotted_by = "sixth referee, logged by the orchestrating agent"
+spark = "The sixth referee's rough sum says a drag with a fixed rest frame would slow the Earth in about a year. Nobody has checked it."
+
+[[idea]]
+id = "T05-135"
+title = "Does the published formula for slow matter in postquantum gravity give twice Newton's pull?"
+claim = "The 'dust' kernel printed in 2605.05375 gives twice Newton's constant for slow matter as printed, because of an extra matter term."
+why = "Anyone who uses the printed formula would get the pull wrong by two. None of our own results use it."
+first = "Derive the slow-matter response from the full linear action by two methods, and compare with the printed kernel and its stated conventions."
+kill = "The factor comes from a convention the paper states, or from a definition of the matter term we misread."
+closest = "2605.05375 (opened). explorations/ligo/classical/REFEREE-5.md has the rebuild. No erratum searched for."
+descendant = true
+helps = ["T17"]
+spotted_in = "T05-16"
+spotted_by = "fifth referee, logged by the orchestrating agent"
+spark = "The fifth referee rebuilt the kernel and found that its matter term carries an extra 3 psi. With the usual coupling the constant comes out right."

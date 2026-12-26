@@ -14,6 +14,17 @@ We tested five ideas from the list against public gravitational-wave results on 
 | [corrections](corrections) (T15-25, T15-48) | Do LIGO's limits on changes to Einstein's gravity mean anything? | The first is undecided, but a published formula seems to be used outside its range. The second was false as worded. |
 | [moonshot](moonshot) (T15-45) | Would a horizon made of equal steps show up in the loudest merger? | We predicted a pulse, and a separate agent found none. That rules out one version. We also proved a limit on which models make sense. |
 
+## Where to pick this up
+
+**We've stopped the heat work.** It can't reach distances where gravity has been measured. Every open question is in [IDEAS.md](../../IDEAS.md), so a fresh session can start there. These come from this work, or bear on it most:
+
+- **Can a non-quantum gravity obey relativity at all?** This is the strongest route. Start with T05-114 and T05-116, then read [the relativity proof](../wave-1/t05-34/README.md) and T05-107. Another session has been working near here, so run `tools/active.py` first.
+- **Which ways out are left?** Friction (T05-125, T05-134), a lag in gravity's pull (T05-131), and the one model that passes our tests (T05-133).
+- **Do the planned lab tests need a third body?** (T05-132)
+- **One loose end to check.** A published formula may be out by a factor of two (T05-135).
+
+T05-131 to T05-135 haven't been scored.
+
 ## Before anyone relies on this
 
 - **The corrections work disputes a published paper.** A [draft comment](corrections/COMMENT-DRAFT.md) is written, and it hasn't been sent. No specialist has checked it.
