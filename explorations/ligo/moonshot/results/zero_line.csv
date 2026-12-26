@@ -1,0 +1,20 @@
+step,case,back_before_T,back_T_to_2T,best_match_to_delayed_copy,at_delay_over_T
+8 pi,zero line present,0.0,0.992,1.0,1.0
+8 pi,zero line absent,0.717,0.696,0.787,0.579
+8 pi,"absent, published widths",0.687,0.647,0.746,0.572
+20.7,zero line present,0.0,0.997,1.0,1.0
+20.7,zero line absent,0.675,0.733,0.712,0.668
+20.7,"absent, published widths",0.639,0.664,0.66,0.659
+8 ln 2,zero line present,0.0,1.0,1.0,1.0
+8 ln 2,zero line absent,0.388,0.92,0.912,1.0
+8 ln 2,"absent, published widths",0.305,0.609,0.604,1.0
+4 ln 3,zero line present,0.0,1.0,1.0,1.0
+4 ln 3,zero line absent,0.349,0.936,0.93,1.0
+4 ln 3,"absent, published widths",0.257,0.556,0.553,1.0
+4 ln 2,zero line present,0.0,1.0,1.0,1.0
+4 ln 2,zero line absent,0.281,0.959,0.956,1.0
+4 ln 2,"absent, published widths",0.174,0.42,0.419,1.0
+8 pi,"absent, slow pair at delta T = 3.0",0.421,0.673,0.671,1.428
+8 pi,"absent, slow pair at delta T = 1.0",0.061,0.901,0.888,1.005
+8 pi,"absent, slow pair at delta T = 0.3",0.006,0.98,0.99,1.0
+8 pi,"absent, slow pair at delta T = 0.1",0.001,0.991,0.999,1.0
