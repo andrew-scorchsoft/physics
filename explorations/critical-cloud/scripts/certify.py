@@ -1,8 +1,7 @@
 """Rigorous check of the two one-variable inequalities in STRONGER.md (interval arithmetic, mpmath.iv).
 Also re-derives the formulas with sympy. Run: python scripts/certify.py   (about a minute)"""
-import sympy as sp, numpy as np
+import sympy as sp
 from mpmath import iv, mpf
-from scipy.integrate import solve_ivp
 iv.dps = 30
 
 # ---------- algebra ----------
@@ -39,10 +38,14 @@ def dpoly(a): return [q*i for i, q in enumerate(a)][1:]
 # ---------- rigorous tube for e(v) = (3-U)/v:  v(2-ve) e' = 3-5e-ve+2v e^2, attracted to 3/5 at v = 0 ----------
 from fractions import Fraction as Fr
 top = 2.436
-r = solve_ivp(lambda t, y: (3-5*y-t*y+2*t*y*y)/(t*(2-t*y)), [1e-4, 2.45], [.6+.12/7*1e-4], rtol=1e-13, atol=1e-14, method='DOP853', dense_output=True)
-t = (1-np.cos(np.linspace(0, np.pi, 6000)))/2*2.44; t = t[t > 1e-3]
-co = np.polynomial.Polynomial.fit(t, r.sol(t)[0], 26, domain=[0, 2.44]).convert().coef
-P = [Fr(float(q)) for q in co]                                       # an approximation: the fences below prove how good it is
+# An approximate polynomial for e(v), from a degree 24 fit to a numerical solution. Its values are frozen here so that the
+# certificate doesn't depend on the fit. Nothing is assumed about it: the fences below prove how good it is.
+co = [
+    0.6000001463249299, 0.017097139450656593, 0.00714897379212312, -0.1024702090441389, 1.740487046697094, -18.169813722413817, 127.91770801275092,
+    -641.8592033357451, 2387.158114460835, -6770.578347359822, 14956.07412590969, -26134.598810658525, 36535.429215705844, -41177.38575797131,
+    37585.93883368485, -27828.27227909088, 16686.708146623678, -8063.14289770018, 3110.8461153574362, -944.1566097967509, 220.29198965267543,
+    -38.10780521055865, 4.601109547680641, -0.3459572937674208, 0.01219093090669057]
+P = [Fr(q) for q in co]
 W = [Fr(0)]*21; W[0] = W[2] = Fr(2, 1000000); W[20] = Fr(2, 1000000)/2**20   # half-width of the tube
 def pm(a, b):
     o = [Fr(0)]*(len(a)+len(b)-1)

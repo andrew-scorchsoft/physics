@@ -9,3 +9,4 @@
 - 26 December 2026. The blind solver, given only the question, found the same limit and its own proof. See reviews/blind-proof.md. It also searched clouds with slow phase changes and found nothing above the same limit. That part is numerical.
 - 26 December 2026. No counterexample in 15.9 million clouds, including slow phase changes and stiffer perturbations.
 - 26 December 2026. That suggested a stronger theorem. With B = uX the softness cancels even when perturbations are stiffer than the static cloud. A barrier with one free function works, and the check reduces to two inequalities in one variable, certified with interval arithmetic. STRONGER.md written, not refereed.
+- 26 December 2026. Correction: the version of certify.py pushed in bf43bca failed its lower fence. Three settings had been run at once with mixed-up output, and the wrong one was saved. The right one (degree 24) passes, and its coefficients are now frozen in the script.
