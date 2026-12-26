@@ -39,3 +39,9 @@ We tuned these two things to match Newton's curve and the published Yukawa table
 - Limit at a rise of 6.17: 32.7 micrometres (33.0 in case B). At 3.84: 30.0. Offsets at the limit are ordinary.
 - The kill rule was a limit above 60 or below 20. It falls between, so the idea is neither killed nor found.
 - Still to do: a second way to compute the torque, plant and recover, a blind agent, a referee, a final literature search.
+
+## Step 3: my own checks
+
+- **Torque, second way** (`direct.py`): adding up the pull between points in ordinary space matches the main code to 1 part in 100,000, for Newton and for sizes of 33 and 60 micrometres.
+- **Plant and recover** (`plant.py`): see `results/plant.txt`.
+- **Changing the assumptions** (`sensitivity.py`): the limit moves between 31 and 38 micrometres. It is 38 to 41 if the closest runs are dropped, 44 with only the early runs, and 54 without the 120 signal, which carries nearly all the power.

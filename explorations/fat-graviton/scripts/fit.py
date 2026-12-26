@@ -44,11 +44,12 @@ def offsets():
 
 R, CURVE_Q, ERAS = offsets()
 OFF_N = off(R, S)
+SIG = np.array([.0014, .0047, .0004])                     # measured errors: gap, scale, edge cut (mm, -, mm)
 
 def solve(extra=None, x0=(0, 1, .0004), prior=(0, 1, .0002), free=False, N=None):
     """extra: None or function(s, eps) giving added torque already corrected for being off centre.
     free=True fits its strength too. Returns chi2, parameters, covariance."""
-    N = D["N"] if N is None else N; sig = np.array([.0014, .0047, .0004])
+    N = D["N"] if N is None else N; sig = SIG
     def model(p):
         t = NEWTON(S + p[0], p[2]) * OFF_N
         if extra is not None: t = t + (p[3] if free else 1) * extra(S + p[0], p[2])
