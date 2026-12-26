@@ -1,6 +1,8 @@
 # Does the theory's loss term heat atoms more than we see?
 
-**Yes, by a huge margin, if the noise is equally strong at every scale.** At the strength LIGO forces on it, the two-constant theory must heat ordinary matter by at least 1.4 × 10⁵ watts per kilogram, even if each atom's mass is spread as kindly as possible over 1 Å. Real matter shows less than 10⁻¹⁰. The gap is about 10¹⁵. With the mass in the nucleus, where it really is, the gap is about 10³⁶.
+**Yes, by a huge margin, if the noise is equally strong at every scale.** At the strength LIGO forces on it, the two-constant theory must heat ordinary matter by at least 1.4 × 10⁵ watts per kilogram, even if each atom's mass is spread as kindly as possible over 1 Å. Real matter shows less than 10⁻¹⁰. The gap is about 10¹⁵. If the mass may sit anywhere within 3 Å, it's still about 580 watts per kilogram, and a gap of 6 × 10¹². Lead with that one.
+
+*Corrected on 26 December 2026 after [the referee's report](REFEREE.md). The author of the draft paper made the changes, not this report's author, and nobody has rechecked them. Old wordings that were wrong are kept and marked. The figures here use LIGO's cap rounded to 2.4 × 10⁻⁶⁷. With the unrounded 2.44 × 10⁻⁶⁷, 590 becomes 584. The draft paper uses that.*
 
 **The famous picokelvin experiment is not the right test.** Its limit assumes many tiny kicks. Here the kicks are rare and violent, so the atoms would vanish from the picture instead of warming up. Counting lost atoms in a trap (gap 2 × 10⁶ at 1 Å) or measuring heat in solids is sounder.
 
@@ -15,13 +17,15 @@ Equation (1) is the master equation dρ/dt = −(i/ħ)[H,ρ] − Kγ∫d³x [m(x
 - d⟨P²⟩/dt from the loss term = 2ħ²Kγ ∫d³x ⟨|∇m|²⟩
 - for an atom of mass M, the centre gains energy at **ħ²Kγ ∫⟨|∇m|²⟩ / M**.
 
+**For many particles** the total energy grows at ħ²Kγ Σ_j ⟨∫|∇_j m|²⟩ / M_j, a sum with no cross terms. **KNOWN:** Piccione (2511.00644, Section II) says the energy gain "can be computed (in all three cases) as a sum of single particle contributions", and Table I gives the formula for this loss term, for a fixed blur shape per particle. An earlier version of this report credited him only with the best shape.
+
 Status: PROVED within the slow-matter equation, given a finite ∫|∇m|². For point masses the rate is infinite. Two simulations agree with it: an exact density matrix (to 0.02%), and random kicks on two bound, moving parts (to within 5% noise).
 
 LIGO's 1/α ≤ 2.4 × 10⁻⁶⁷ and α ≥ 3β give γ ≥ 2.8 × 10⁶⁶. The stricter LIGO prior multiplies every gap below by 2.8.
 
-**Can anything cancel it?** No, within this equation.
+**Can anything cancel it?** No loss or noise term can, within this equation. **But the field could carry heat away.** "Heats every solid" would be too strong as a theorem: a damped classical field can drain a quantum oscillator beside it (2510.07402). Here the drain works only through gravity's own pull. To hold a solid at 10 mK, atoms would have to lose speed at about 200 per second (0.007 at 300 K). Gravity's radiation drag is about 10⁻³³ per second, and even a day's build-up leaves it more than 10 powers of ten short. That is the referee's estimate. It uses ordinary radiation drag, and nobody has checked it.
 - *Metric noise.* Averaging over a noisy field adds JA⁻¹J ≥ 0 to the loss. Section V D of 2605.05375 finds the same: the final loss is "always larger than the original decoherence term". Its own heating is 10³⁸ times smaller at 1 Å (β = 0).
-- *Correlation of noise and state.* It belongs to the state given one history of the field. Averaged over histories, it leaves the equation above.
+- *Correlation of noise and state.* It belongs to the state given one history of the field. Averaged over histories, it leaves the equation above **for slow matter**. (FALSE as first written, without "for slow matter": equation (99) of 2605.05375 has a term in the average density that vanishes only as (speed/c)².)
 - *Feedback and Newtonian pull.* The cross term is ½(aSa − bSb), a pure phase. That is the ordinary Newtonian energy. It moves energy between motion and potential but adds no loss and no cooling.
 
 ## 2. The least heating
@@ -47,7 +51,7 @@ Proof: let w = (a²−r²)/6, so −∇²w = 1 in the ball and w = 0 on its edge
 
 The top rows are absurd. They mean the linear theory has already failed, not that atoms do this.
 
-**Which a?** All but about 0.02% of rubidium's mass is in a nucleus a few fm across, so 5 fm is the honest value. The electrons don't rescue it: with a generous 100 (Bohr radii)² for their summed ⟨r²⟩ (our estimate, not sourced), s is only 1.3 pm. A very cautious a is the whole atom, up to 3 Å. Anything larger adds a new blurring length, and then the noise is no longer equal at all scales.
+**Which a?** All but about 0.02% of rubidium's mass is in a nucleus a few fm across, so 5 fm is the honest value, and there the gap is about 10³⁶. Don't lead with that: the authors say "the short distance behaviour of the theory is not well understood" (2511.10738). The electrons don't rescue it: with a generous 100 (Bohr radii)² for their summed ⟨r²⟩ (our estimate, not sourced), s is only 1.3 pm. A very cautious a is the whole atom, up to 3 Å. Anything larger adds a new blurring length, and then the noise is no longer equal at all scales.
 
 ## 3. Which measurement?
 
@@ -60,6 +64,8 @@ What the experiment does show is that atoms survived 2.9 s. At LIGO's strength e
 **Trapped single atoms (cleanest with cold atoms).** 2106.07414 holds ⁸⁷Rb in tweezers 0.8 mK deep with a 1/e lifetime of 6,050 s at 4 K. Any larger kick loses the atom, so the loss rate is below 1.7 × 10⁻⁴ per second, whatever causes it. Laser cooling pulses every 10 s can't bring back a lost atom. Caesium tweezers in 2403.12021 last 22.9 minutes.
 
 **Heat in solids (strongest).** 1801.06857 says rates of "10⁻¹⁰ W/kg are attained in low temperature experiments" and puts the unexplained part at "roughly 10⁻¹¹ W/kg". Earth as a whole gives off 6.4 × 10⁻¹² W/kg. A solid keeps all the energy, so rare kicks don't matter. We use the raw 10⁻¹⁰. We read these through that paper and didn't open the cryogenic source it cites.
+
+**A traceable source for it.** 2109.14980 names the experiment: a 17 kg copper stage (Gloos and others), cooled to a few microkelvins. Its steady heat leak was "of the order of 1 pW/mol, corresponding to about 15 pW/kg". Cosmic muons and radioactivity should give about the same, and the paper takes 10 pW/kg as unexplained. It also argues that such tests probe the noise at "the THz scale", about 10¹² Hz. So the equal-strength assumption has to reach that far in frequency too.
 
 **Others.**
 - Trapped condensates: 1409.5388 finds 0.6 ± 0.5 nK/s left over in caesium. It needs a full energy audit, so it's less clean.
@@ -93,20 +99,20 @@ The tweezer factor falls to 1 at a = 4.4 nm. The solids column needs a to be abo
 - **Oppenheim's group expects it.** 2511.10738, Section 4: "Here, we expect anomalous heating bounds in the quantum degrees of freedoms [34] to give the most stringent bound." It adds: "It is unclear to what extent measurements from the LHC, or from considerations of anomalous heating, directly constrain D (the coupling to tensor modes)." No number is given.
 - **Heating plus noise as a squeeze.** 2307.02557, end of Section 7: "coherence and heating experiments can be used to upper bound the inverse Lindbladian coefficient D₀⁻¹, which gives a lower bound on D₂ via the decoherence diffusion trade-off. Hence, when combined, it is possible to get an experimental squeeze on CQ theories." And: "theories with a cut-off below 10⁻¹⁵ m are inconsistent with experiments due to excess heating". That second line is for the Diósi–Penrose kernel.
 - **The same idea earlier.** 2203.01982, Discussion: "heating constraints which place bounds on D₀(x,x′) place additional constraints on D₂(x,x′)". It also says these are "not in themselves very strong, since fundamental decoherence effects can be made arbitrarily weak". LIGO's cap removes that freedom, if strength is equal at all scales.
-- **LIGO against another limit.** Geoff Penington, public thread, 7 March 2024, set an LHC argument (D₂ at least 10⁻⁶⁴) against LIGO (10⁻⁶⁵): "So there doesn't seem to be any parameter space that isn't excluded." He called it handwaving. 2511.10738 sharpens LIGO's side to 10⁻⁶⁸ and says this "leaves little apparent room". **This is the closest earlier work, and it has our conclusion.**
+- **LIGO against another limit.** Geoff Penington, public thread, 7 March 2024, set an LHC argument (D₂ at least 10⁻⁶⁴) against LIGO (10⁻⁶⁵): "So there doesn't seem to be any parameter space that isn't excluded." He called it handwaving. **The words quoted here from his later posts are unchecked:** the referee could open only the first post, and we haven't seen the rest. The report of his argument in 2511.10738 is right. 2511.10738 sharpens LIGO's side to 10⁻⁶⁸ and says this "leaves little apparent room". **This is the closest earlier work, and it has our conclusion.**
 - **2402.17844, Section VI.** For caesium: "at best we should imagine that the mass of the Cesium atom can be localised to within the diameter of the atom in each arm", so V = 10⁻⁴⁰ m³, with the nucleus at 10⁻¹⁵ m in two directions. This is coherence, not heating. Section VIII says of the older models: "Without a cut-off, which in some models can be as large as the proton radius, such models are ruled out."
 - **2605.05375, Section V.** It keeps "a viable window of roughly four and a half orders of magnitude" and never mentions heating of matter. "With scale-independent couplings, this would rule out the theory" is said there of the total energy in waves.
-- **Oppenheim's blog, 1 October 2026.** "Heating. The problem I worry about most was first raised by Banks, Peskin and Susskind". "Whether this happens in PQG is unclear, because when you integrate out the classical system, you don't get Markovian or even linear evolution on the quantum system". "If the theory produces too much energy, it will be ruled out by observation."
+- **Oppenheim's blog, 1 October 2026.** "Heating. The problem I worry about most was first raised by Banks, Peskin and Susskind". "Whether this happens in PQG is unclear, because when you integrate out the classical system, you don't get Markovian or even linear evolution on the quantum system". "If the theory produces too much energy, it will be ruled out by observation." He names the ways out he sees: "There are several possible ways out, such as friction or a new length scale." Of Penington's argument, his chart says "if it holds, the window closes".
 - **1811.03116, Section VI.** With a short-range kernel "there may be significant anomalous heating". It suggests turning the coupling down at short distance.
 - **2603.26075, end of Section III.** "In [28], the bound a ≳ 10⁻¹³ m was given using roughly similar logic applied to anomalous heating." This is for its own lattice model.
 - **2611.38148 (November 2026).** Limits the *blurring length* of related models from both sides, 5 Å to 1.7 mm for one shape, using emission of radiation and gravity tests. It doesn't use LIGO or the two constants.
-- **2602.19377 and 2511.00644 (Piccione).** Least-heating shapes and neutron-star limits for related models. Bound B is his.
+- **2602.19377 and 2511.00644 (Piccione).** Least-heating shapes and neutron-star limits for related models. Bound B is his. So is the sum over particles, and equation (B13) evaluates the same integral for a²−r², which is 45/4π in other units, though not as the least value for a fixed radius.
 - **2301.08378, Section on heating.** Uses "Lack of single lost atoms" for strong, rare kicks. Our lost-atom argument is that idea applied here.
-- **2603.29230.** LIGO and LISA Pathfinder noise limits. No heating limit.
+- **2603.29230.** LIGO and LISA Pathfinder noise limits, set against an earlier interference limit: when they "are naively combined, one finds that the original Oppenheim et al. model is observationally excluded". So a clash with LIGO was already published, using coherence. It has no heating limit. (An earlier version of this report said only "LIGO and LISA Pathfinder noise limits. No heating limit", which undersold it.)
 - **1605.01891.** Limits a different model (CSL) with the picokelvin data. No gravity theory.
 - **Panella's thesis (INSPIRE), Section 4.3.7.** Says a toy version "would be ruled out by experiments", from LISA Pathfinder and coherence, and warns not to take the estimate at face value.
 
-**What would be ours, if anything:** the numbers. A lower limit on heating for the two-constant theory at LIGO's strength, holding for any mass layout within a, and set against lost atoms and heat in solids. Also the warning that the picokelvin figure doesn't apply. The formula, the best-shape idea, the lost-atom idea and the squeeze all have earlier owners. We found no earlier example of the combined number.
+**What would be ours, if anything:** the numbers. A lower limit on heating for the two-constant theory at LIGO's strength, holding for any mass layout within a, and set against lost atoms and heat in solids. Also the warning that the picokelvin figure doesn't apply. The formula, the sum over particles, the best-shape idea, the lost-atom idea and the squeeze all have earlier owners. We found no earlier example of the combined number.
 
 **Searched:** arXiv listings, the web, Oppenheim's blog, one GitHub project, and Semantic Scholar's citing papers for 2605.05375, 2511.10738, 2203.01982, 2603.29230, 2307.02557 and 1706.01856. Its lists for 2402.17844, 2403.08912 and 1605.01891 came back empty, so papers citing those could be missed. We read 2403.08912 only by word search: it covers noise ceilings, and never mentions heating.
 

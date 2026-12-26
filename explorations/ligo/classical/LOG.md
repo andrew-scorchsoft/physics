@@ -68,3 +68,25 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 37. **Blind repeat** (`blind/`): 637 with our way of counting, and 671 with its own sharper bound for the time when the copies overlap. That bound comes within about 0.01% of the uniform ball's value.
 38. **`verify.py`** now runs its slow parts in up to 3 processes and takes about 30 seconds.
 39. **Not checked by anyone but the author:** the paper's paragraph "Why the start matters", the wording of the 107 nm figures under Table 1, the "14 powers of ten" and "one exception" in Section 5, and the status box.
+
+## Sixth pass: heat first (26 December 2026)
+
+40. **The draft paper now leads with heat in solids,** after the blind calculation and the referee's report in `heating/`. Sodium is cut to one section, as the direct test of interference. The theorem on contrast is now Theorem 2, with its wording and proof unchanged. The old figure of six sodium readings is out of the paper and still in the README.
+41. **Rechecked by the author AI,** in `scripts/heat.py` and `verify.py`, written after reading both reports, so not blind:
+    - The proof of Theorem 1, line by line. The double commutator matches the sum over particles to 9 figures or better for two interacting, overlapping particles in a magnetic potential.
+    - The least value 45/4 pi, against 400 random shapes.
+    - The 25/9 in Pathfinder's route, by scanning beta.
+    - 0.11 micrometres and 0.7 nm, the powers of distance 0.77, 0.89 and 0.48, and CUORE's 10^11.
+42. **Changes to the referee's wording,** none rechecked by anyone else:
+    - "At least 590 watts per kilogram" became 580. The report used 1/alpha of 2.4 x 10^-67. LIGO's own limit gives 2.44 x 10^-67, so the heat is 584.
+    - The condition "if the noise is equally strong at every scale" now sits in the same sentence as each clash. In the referee's abstract it was in an earlier sentence. "Nothing drains the heat" joined the abstract's assumptions.
+    - The electrons "hold 0.03% of the mass or less" became "less than 0.06%". Hydrogen has 0.054%.
+    - "The rate per kilogram doesn't depend on the material" became "this least rate". The true rate depends on how the mass is laid out.
+    - The friction needed at 0.01 K is 150 per second for copper. The report's 200 is for rubidium.
+    - "The theory survives if" became "The theory passes these tests if", because blur has its own trouble with wave energy.
+    - "The authors expect the linear theory to fail" at nuclear distances became a quotation: "the short distance behaviour of the theory is not well understood" (2511.10738).
+43. **Opened for this pass:** 2109.14980, 1801.06857, 2511.00644, 1904.05745, 2510.07402 and 1407.6995 (arXiv source); 2307.02557, 2203.01982, 2511.10738, 2603.29230, 2605.05375, 2402.17844 and 2611.38148 again for the quotations, which were matched by machine; Oppenheim's post of 1 October 2026 through an automated reader. Only the abstract of Banks, Peskin and Susskind. **Not opened:** Gloos and others, Pobell's book, Nazaretski and others, and Penington's own thread.
+44. **The copper stage, from 2109.14980:** "of the order of 1 pW/mol, corresponding to about 15 pW/kg", with muons and radioactivity estimated at the same size, and 10 pW/kg taken as unexplained. We allow 100 pW/kg.
+45. **All eight fixes that the heating referee asked for** are in `heating/REPORT.md`, with the old wordings kept and marked. The arithmetic of the drain estimate was repeated. Its argument wasn't checked.
+46. **Not checked by anyone but the author AI:** items 41 and 42, the heat figure, the shortened text around both theorems, the status box, and the edits to `heating/REPORT.md`.
+47. **Two slips:** this agent was told to use no git at all, and typed two git commands by accident in chains of shell commands. One pointed at `/dev/null` and failed. The other asked for git's version number. Neither touched the repository.

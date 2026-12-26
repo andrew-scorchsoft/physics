@@ -1,0 +1,118 @@
+"""Heat from the loss term, against what cold solids show. The first half of the draft paper.
+
+The theorem and its proof are in paper/note.tex. Their wording is the heating referee's
+(heating/REFEREE.md, part 3). In short: the loss -K a sum_x [m(x),[m(x),rho]], with a = alpha - beta,
+adds energy at hbar^2 K a sum_j <int |grad_j m|^2>/M_j. If each group's mass stays within `size` of a
+centre, that's at least hbar^2 K a (45/4 pi)/size^5 watts per kilogram. The sum over particles isn't
+ours: it's in Piccione, 2511.00644, Section II and Table I.
+
+Three numbers here differ slightly from the reports in heating/, which round 1/alpha to 2.4e-67.
+With LIGO's own 7.5e-10 the cap is 2.44e-67 and the heat at 3 angstroms is 584 W/kg, not 594."""
+import os
+import numpy as np
+import interference as si, bound as bd
+
+BALL = 45/(4*np.pi)                          # least int |grad m|^2 for unit mass within unit distance
+COLD, CUORE = 1e-10, 3e-6/742                # W/kg. 1801.06857 and 2109.14980; 1904.05745
+LUMP = 385/3600.                             # W/kg that warms copper by 1 K an hour at room temperature
+D_LPF = 1.0e-55                              # Pathfinder's cap on the scalar noise, 2605.05375
+
+
+def diff_ligo(om25=7.5e-10): return (2/3)/bd.ceiling(om25)
+def diff_pathfinder(): return (25/9)/D_LPF
+
+
+def floor_25_9():
+    """Least (alpha-beta) x D_scalar, with D_scalar = (3 alpha - 8 beta)/(alpha (alpha - 3 beta)), beta < alpha/3."""
+    b = np.linspace(-20, 1/3 - 1e-6, 2000001); f = (1 - b)*(3 - 8*b)/(1 - 3*b); i = f.argmin(); return f[i], b[i]
+
+
+def heat(diff, size): return si.hbar**2*si.K*diff*BALL/size**5           # W/kg, whatever the material
+def gap(diff, size, seen=COLD): return heat(diff, size)/seen
+def smear(diff, seen=COLD): return (heat(diff, 1e-10)/seen)**.2*1e-10    # size at which the clash ends
+def power(diff, size, start): return np.log(gap(diff, size))/np.log(start/size)
+
+
+def least_constant(tries=400, seed=4):
+    """int |grad m|^2 over M^2 for random lumps inside the unit ball, and for a^2 - r^2."""
+    r = np.linspace(0, 1, 4001); I = lambda y: np.trapezoid(4*np.pi*r*r*y, r); g = np.random.default_rng(seed)
+    val = lambda m: I(np.gradient(m, r)**2)/I(m)**2
+    return min(val((1 - r*r)*(1 + g.normal(0, .6, 5) @ np.array([np.cos(k*np.pi*r) for k in range(1, 6)]))) for _ in range(tries)), val(1 - r*r)
+
+
+def direct(seed=0, n=48, L=10., M=(1., 2.5), q=(.7, -.4)):
+    """Two interacting, overlapping particles in a magnetic-type potential A, in a random smooth state.
+    Energy gain straight from the double commutator with H, against the sum over particles."""
+    g = np.random.default_rng(seed); dx = L/n; x = np.arange(n)*dx; k = 2*np.pi*np.fft.fftfreq(n, dx)
+    X = np.meshgrid(x, x, indexing="ij"); w = 2*np.pi/L
+    psi = np.zeros((n, n), complex); psi[:4, :4] = g.normal(size=(4, 4)) + 1j*g.normal(size=(4, 4))
+    psi = np.fft.ifft2(np.roll(psi, (-2, -2), (0, 1))); psi /= np.sqrt((abs(psi)**2).sum())
+    A = .5*np.sin(w*x); V = 3*np.cos(w*(X[0] - X[1])) + np.cos(w*X[0])
+    def mom(f, j):
+        s = [1, 1]; s[j] = n; return np.fft.ifft(np.fft.fft(f, axis=j)*k.reshape(s), axis=j) - q[j]*A[X[j].round(9).__truediv__(dx).round().astype(int)]*f
+    H = lambda f: sum(mom(mom(f, j), j)/(2*M[j]) for j in (0, 1)) + V*f
+    ks = np.arange(1, 5)*w; am = [np.exp(-(ks*s)**2/2)*2/L for s in (1.1, .8)]
+    shape = lambda c, y: 1/L + (am[c][:, None, None]*np.cos(ks[:, None, None]*y)).sum(0)
+    slope = lambda c, y: -(am[c][:, None, None]*ks[:, None, None]*np.sin(ks[:, None, None]*y)).sum(0)
+    got = want = 0.
+    for y in x:
+        m = M[0]*shape(0, y - X[0]) + M[1]*shape(1, y - X[1])
+        got += 2*np.vdot(m*psi, H(m*psi)).real - 2*np.vdot(m*m*psi, H(psi)).real
+        want += sum((abs(psi)**2*M[j]*slope(j, y - X[j])**2).sum() for j in (0, 1))
+    return got*dx, want*dx
+
+
+def smooth_total(spacing=.5, width=1.):
+    """FALSE idea, planted: 'a smooth solid can't heat'. A row of overlapping lumps: slope of the total,
+    and the sum of each lump's own slope, per lump."""
+    y = np.linspace(0, spacing, 200, endpoint=False); c = np.arange(-60, 61)*spacing
+    s = -(y[:, None] - c)/width**2*np.exp(-(y[:, None] - c)**2/2/width**2)
+    return (s.sum(1)**2).mean(), (s**2).sum(1).mean()
+
+
+def drag():
+    """Drag that would carry the heat away (per s), for copper at 0.01 K and 300 K with 3-angstrom atoms,
+    and gravity's own drag G M w^2/c^3 at w = 1e14 per s, raised by a day's build-up. An estimate, unchecked."""
+    m = 63.546*si.u; P = heat(diff_ligo(), 3e-10)*m; w = 1e14
+    return P/(3*si.kB*.01), P/(3*si.kB*300), si.GN*m*w**2/si.C**3*w*86400
+
+
+def figure():
+    import matplotlib; matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    plt.rcParams.update({"font.family": "sans-serif", "mathtext.fontset": "dejavusans"})
+    ink, teal, rust = "#173348", "#006B6B", "#A33F19"
+    a = np.logspace(-15.3, -5.5, 300); L, P = diff_ligo(), diff_pathfinder()
+    fig, ax = plt.subplots(figsize=(6.7, 3.75), dpi=170)
+    ax.loglog(a, heat(L, a), color=rust, lw=2.2); ax.loglog(a, heat(P, a), color=teal, lw=2.2, ls=(0, (5, 2)))
+    ax.axhspan(1e-14, COLD, color=ink, alpha=.10, lw=0); ax.axhline(COLD, color=ink, lw=1.2)
+    ax.axhline(LUMP, color=ink, lw=.8, ls=":")
+    ax.axvspan(1e-10, 3e-10, color=ink, alpha=.10, lw=0)
+    ax.plot([3e-10]*2, [heat(L, 3e-10), heat(P, 3e-10)], "o", color=ink, ms=5, zorder=5)
+    ax.annotate("580 W/kg", (3e-10, heat(L, 3e-10)), (7e-10, 3e4), fontsize=9.5, color=ink, arrowprops=dict(arrowstyle="-", color=ink, lw=.7))
+    t = dict(fontsize=9.5, color=ink)
+    ax.text(1.2e-12, 1e17, "At LIGO's cap", color=rust, fontsize=9.5); ax.text(6.5e-16, 3e3, "At LISA Pathfinder's cap", color=teal, fontsize=9.5)
+    ax.text(6.5e-16, 2.3e-13, "What cold copper shows: under $10^{-10}$ W/kg", **t)
+    ax.text(3e-6, 5e-1, "Copper warming 1 K an hour", ha="right", **t)
+    ax.text(8e-15, 3e27, "A nucleus: 5 fm", **t); ax.axvspan(4.6e-15, 5.4e-15, color=ink, alpha=.10, lw=0)
+    ax.text(1.73e-10, 3e27, "An atom: 1 to 3 \u00c5", ha="center", **t)
+    ax.set_xlim(5e-16, 3e-6); ax.set_ylim(1e-14, 1e30)
+    ax.set_xlabel("Distance a within which each atom\'s mass is taken to lie (m)", **t); ax.set_ylabel("Least heat (W/kg)", **t)
+    ax.tick_params(labelsize=9, colors=ink); [ax.spines[k].set_visible(False) for k in ("top", "right")]
+    fig.tight_layout(); H = bd.HERE
+    fig.savefig(os.path.join(H, "../paper/heat.pdf"), metadata={"CreationDate": None}); fig.savefig(os.path.join(H, "../heat.png")); plt.close(fig)
+
+
+if __name__ == "__main__":
+    L, P = diff_ligo(), diff_pathfinder()
+    print("floor of (alpha-beta) D_scalar and beta/alpha there:", floor_25_9(), " 25/9 =", 25/9)
+    for s in (5e-15, 1e-10, 3e-10, si.R):
+        print("within %.2g m: LIGO %.3g W/kg (gap %.3g, CUORE %.2g, lump %.2g), log-uniform %.3g; Pathfinder %.3g (gap %.3g)" % (
+            s, heat(L, s), gap(L, s), gap(L, s, CUORE), gap(L, s, LUMP), heat(diff_ligo(2.6e-10), s), heat(P, s), gap(P, s)))
+    print("smearing that ends the clash: LIGO %.3g m, Pathfinder %.3g m" % (smear(L), smear(P)))
+    lam = si.C/25
+    print("powers of length: LIGO 3 A %.2f, 1 A %.2f; Pathfinder's 46 mm to 1 A %.2f, 3 A %.2f" % (power(L, 3e-10, lam), power(L, 1e-10, lam), power(P, 1e-10, .046), power(P, 3e-10, .046)))
+    print("least constant, random and best:", least_constant(), BALL)
+    print("double commutator against the sum:", [direct(k) for k in range(3)])
+    print("smooth total: slope of total, of parts:", smooth_total()); print("drag:", drag())
+    figure()

@@ -1,4 +1,4 @@
-"""Reruns the main numbers and checks them, in under a minute. Prints PASS or FAIL per line.
+"""Reruns the main numbers and checks them, in about half a minute. Prints PASS or FAIL per line.
 The slow simulations and fits run side by side in at most 3 processes, one thread each."""
 import multiprocessing, os, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -6,7 +6,7 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 import cosmo, kill_test, modes, cutoffs, phantom, fit
 import interference as si
-import bound as bd
+import bound as bd, heat as ht
 
 pool = ProcessPoolExecutor(3, mp_context=multiprocessing.get_context("fork"))
 FIT = {cl: pool.submit(fit.limit, cl) for cl in "AB"}
@@ -96,6 +96,23 @@ check("any other start: the trace norm keeps its ceiling, the contrast breaks th
 check("ball: formula in space and in wavenumber agree", abs(si.ball()/si.ball(1e-11)-1) < .03)
 b1, b2, b3 = bd.blur(), bd.blur(2.6e-10), si.blur_from_xrays(hi)
 check("blur must exceed 15 nm (sodium) and 1 micrometre (X-rays)", 1.45e-8 < b1 < 1.6e-8 and 2e-8 < b2 < 2.2e-8 and 1e-6 < b3 < 1.1e-6, (b1, b2, b3))
+# Heat in solids (heat.py, Theorem 1)
+L_, P_ = ht.diff_ligo(), ht.diff_pathfinder(); near = lambda x, y, t=.02: abs(x/y - 1) < t
+f_, x_ = ht.floor_25_9(); check("(alpha - beta) x the noise in Newton's pull is at least 25/9, at beta = alpha/6", near(f_, 25/9, 1e-6) and abs(x_ - 1/6) < 1e-3, (round(f_, 6), round(x_, 4)))
+r_, b_ = ht.least_constant(); check("least int |grad m|^2 is 45/(4 pi): 400 random lumps stay above, a^2 - r^2 reaches it", r_ > ht.BALL and near(b_, ht.BALL, 1e-5), (round(r_, 3), round(b_, 5)))
+g_ = [ht.direct(k, M=m, q=q) for k, m, q in ((0, (1., 2.5), (.7, -.4)), (1, (3., .5), (-1., 2.)), (2, (1., 1.), (0., 0.)))]
+check("heat formula: double commutator with H equals the sum over particles (interacting, overlapping, magnetic potential)", all(near(x, y, 1e-9) for x, y in g_), [round(x, 5) for x, y in g_])
+s_, o_ = ht.smooth_total(); check("planted: 'a perfectly smooth total can't heat' is FALSE; its slope is 0, the parts' isn't", s_ < 1e-20 and o_ > 1, (s_, round(o_, 3)))
+check("LIGO's cap: 584 W/kg at 3 angstroms, 1.42e5 at 1; gaps 5.8e12 and 1.4e15 (REFEREE had 594 from a rounded cap)", near(ht.heat(L_, 3e-10), 584, .002) and near(ht.heat(L_, 1e-10), 1.42e5, .003) and near(ht.heat((2/3)/2.4e-67, 3e-10), 594, .002), (round(ht.heat(L_, 3e-10), 1), ht.gap(L_, 3e-10), ht.gap(L_, 1e-10)))
+check("the other prior is 2.9 times worse", near(ht.heat(ht.diff_ligo(2.6e-10), 3e-10)/ht.heat(L_, 3e-10), 2.88, .01))
+check("Pathfinder's cap: gaps 59 and 1.44e4, and 590 against 1e-11", near(ht.gap(P_, 3e-10), 59.4) and near(ht.gap(P_, 1e-10), 1.44e4), (round(ht.gap(P_, 3e-10), 1), round(ht.gap(P_, 1e-10))))
+check("smearing that ends the clash: 0.11 micrometres (LIGO), 0.7 nm (Pathfinder)", near(ht.smear(L_), 1.07e-7) and near(ht.smear(P_), 6.8e-10), (ht.smear(L_), ht.smear(P_)))
+check("CUORE leaves 1.4e11; copper warms 1.5 K a second; sodium's 4.1 nm still leaves 1.2e7", near(ht.gap(L_, 3e-10, ht.CUORE), 1.44e11) and near(ht.heat(L_, 3e-10)/385, 1.52) and near(ht.gap(L_, si.R), 1.2e7, .03), ht.gap(L_, si.R))
+pw = [ht.power(L_, 3e-10, si.C/25), ht.power(L_, 1e-10, si.C/25), ht.power(P_, 1e-10, .046)]
+check("powers of distance that close the gap: 0.77, 0.89; Pathfinder 0.48", np.allclose(pw, (.77, .89, .48), atol=.01), np.round(pw, 3))
+d_ = ht.drag(); check("drag that would hold copper at 0.01 K: 149 per s; gravity's, built up for a day, is over 10 powers of ten below the 300 K need (estimate)", near(d_[0], 149) and d_[1]/d_[2] > 1e10, d_)
+check("one-loop running over 17 powers of ten is still about 1e-66", near(si.running(bd.ceiling(7.5e-10), 17.1), 1.1e-66, .05))
+check("electrons hold under 0.06% of any atom's mass (hydrogen is the worst)", si.me/(1.00784*si.u) < 6e-4)
 n = bd.next_run(); check("1 MDa at 25 m/s: 19 times over LIGO in the weakest reading; loss exponents 6.6 and 8,000", abs(n[0]-19.4) < .3 and abs(n[2]-6.57) < .05 and abs(n[3]-7978) < 80, np.round(n, 1))
 check("1 MDa at 25 m/s: gap 118 nm, flight 79 ms", abs(si.h/(1e6*si.u*25)*si.L/si.d-1.18e-7) < 1e-9 and abs(2*si.L/25-.0786) < 1e-3)
 check("noise the fringes need: 1.6e-64; LIGO needs Omega 7e-11 to shut the weakest reading", abs(F["any mass inside the cluster, beam average"]*bd.ceiling(7.5e-10)/1.56e-64-1) < .01 and abs(7.5e-10*v["v2025_action"]/6.7e-11-1) < .02)
