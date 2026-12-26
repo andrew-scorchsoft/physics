@@ -470,8 +470,8 @@ state_note = "Searched for F-theory Yukawa coefficients calculated from geometry
 looked = "2026-12-26"
 latest = ["2407.06618"]
 scores = [3.5, 1.5, 4, 2.5, 4, 3, 2.5]
-scorers = 5
-score_note = "Masses from geometry would matter greatly, but needs an explicit global model with computed wave normalisations. Far beyond days."
+scorers = 6
+score_note = "Requires an explicit compact geometry with wavefunction normalisations, which nobody can yet calculate."
 
 [[problem]]
 id = "Q0376"

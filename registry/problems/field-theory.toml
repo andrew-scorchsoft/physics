@@ -78,8 +78,8 @@ looked = "2026-12-26"
 context = "one sees that the series does not terminate, unlike the finite series of"
 latest = ["2611.38386"]
 scores = [2, 3.5, 4, 1.5, 4, 4, 3]
-scorers = 5
-score_note = "Compute both formulas on two-dimensional sprinklings at one order and compare with the continuum. Small, clear and little asked for."
+scorers = 6
+score_note = "Sum both formulas on sprinkled causal sets and compare with the known continuum result. Fits the machine."
 
 [[problem]]
 id = "Q0099"
@@ -328,8 +328,8 @@ looked = "2026-12-26"
 context_after = "there are no known interacting theories of gauge fields with such symmetries"
 latest = []
 scores = [2, 3.5, 4, 1, 5, 4.5, 3]
-scorers = 5
-score_note = "Extend the published algebra analysis one level and solve closure conditions. Pure algebra, but narrow interest."
+scorers = 6
+score_note = "Extend the algebra by computer to level two and solve for invariant interactions. Very new and of narrow interest."
 
 [[problem]]
 id = "Q0416"
@@ -792,8 +792,8 @@ looked = "2026-12-26"
 context = "A collection of perturbative fixed-points of this class, based on discrete subgroups of"
 latest = ["2410.11714", "2510.19085", "2611.39085", "2609.10972", "2603.27031"]
 scores = [2, 2.5, 2, 3.5, 3, 3.5, 4]
-scorers = 5
-score_note = "Work through the solved list with symmetry and epsilon expansions. Cataloguing helps, but a general criterion is unclear."
+scorers = 6
+score_note = "Match multicritical field descriptions near three dimensions for more minimal models. No single agreed criterion is likely."
 
 [[problem]]
 id = "Q0484"
@@ -1181,6 +1181,9 @@ state_note = "No study isolating or removing the jump found. 2602.13383 finds ma
 looked = "2026-12-26"
 context = "effect couldn't fully explain the feature"
 latest = ["2602.13383", "2609.13370"]
+scores = [2, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Needs high-precision bootstrap with several correlators, beyond four cores for a decisive answer."
 
 [[problem]]
 id = "Q1034"
@@ -1197,6 +1200,9 @@ state = "partly"
 state_note = "2408.02953 finds a supersymmetric gauge-theory fixed point with smaller central charges than the earlier minimal candidate in 1602.04817. Neither has been shown to match the kink, whose predicted central charge is much lower."
 looked = "2026-12-26"
 latest = ["2408.02953", "1602.04817"]
+scores = [2, 3, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Match central charges and dimensions of known gauge fixed points to the kink. Earlier candidates have failed."
 
 [[problem]]
 id = "Q1035"
@@ -1214,6 +1220,10 @@ state_note = "2611.03565 confines three coupled three-state Potts models to a sm
 looked = "2026-12-26"
 context_after = "without the rationality assumption, i.e. for infinitely many Virasoro primaries"
 latest = ["2611.03565", "2405.19416", "2512.23664"]
+scores = [2, 2, 4, 3, 3, 3, 2]
+scorers = 1
+score_note = "No method proves irrationality. More numerical bootstrap would only add support."
+race = true
 
 [[problem]]
 id = "Q1036"
@@ -1232,6 +1242,10 @@ looked = "2026-12-26"
 context = "The classification of 6d SCFTs has provided strong evidence for the"
 latest = ["2312.17178"]
 flag = "General case still open."
+scores = [3, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "The dilaton argument fails to fix the sign in six dimensions. Only checks of more supersymmetric flows look feasible."
+race = true
 
 [[problem]]
 id = "Q1038"
@@ -1249,6 +1263,9 @@ state_note = "No three-dimensional proof found. 2309.02514 studies the dipolar m
 looked = "2026-12-26"
 context = "it has been proven that Lorentz-invariance and unitarity are sufficient conditions"
 latest = ["2309.02514"]
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Finding counterexamples is possible, but a sufficient list of conditions has resisted strong people for decades."
 
 [[problem]]
 id = "Q1041"
@@ -1265,6 +1282,9 @@ state = "open"
 state_note = "Searched superconducting gap with Borel, renormalon and large-order terms. Found only solvable one-dimensional models (2006.05131, 2010.16174). No high-order series for non-solvable or three-dimensional cases found."
 looked = "2026-12-26"
 latest = ["2006.05131", "2010.16174"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "Compute high-order diagrams for a small non-solvable model and compare growth with its gap. Three dimensions is far harder."
 
 [[problem]]
 id = "Q1042"
@@ -1281,6 +1301,9 @@ state = "partly"
 state_note = "2609.28638 derives the leading renormalon ambiguity from a contour and the large-N path integral in the Gross-Neveu model, without fixing it by matching. 2504.12044 studies a simple superrenormalizable renormalon. No general recipe that works in non-solvable theories was found."
 looked = "2026-12-26"
 latest = ["2609.28638", "2504.12044"]
+scores = [3, 2, 2, 4, 3, 2, 4]
+scorers = 1
+score_note = "A general recipe is a programme rather than a problem, and strong groups are working on it."
 
 [[problem]]
 id = "Q1043"
@@ -1297,6 +1320,9 @@ state = "open"
 state_note = "Searched median resummation, large N, sigma models and Gross-Neveu. 2204.13365 finds resurgence fails for the O(3) model but works for the related disk capacitor. No stated property with predictive power found."
 looked = "2026-12-26"
 latest = ["2204.13365"]
+scores = [2, 3, 2, 3, 3, 3, 3]
+scorers = 1
+score_note = "Compare large-order data for solvable models and guess the property. A convincing third test is unclear."
 
 [[problem]]
 id = "Q1047"
@@ -1313,6 +1339,9 @@ state = "open"
 state_note = "Searched separation-of-charge confinement, order parameters with dynamical quarks and later work by the same authors. 2604.01166 studies charged states in gauge Higgs theory. No calculable quantity showing the thermal change was found."
 looked = "2026-12-26"
 latest = ["2604.01166"]
+scores = [2, 2, 2, 4, 4, 2, 2]
+scorers = 1
+score_note = "No candidate quantity exists, so there is no first calculation. Testing one would need lattice runs with quarks."
 
 [[problem]]
 id = "Q1048"
@@ -1329,3 +1358,6 @@ state = "open"
 state_note = "Lattice groups report fixed points for ten flavours (2306.07236) and twelve (2402.18038), but the edge itself is still disputed: 2611.30669 puts it at seven to eight flavours and 2608.23674 near 8.5. No agreed edge value found."
 looked = "2026-12-26"
 latest = ["2306.07236", "2402.18038", "2611.30669", "2608.23674"]
+scores = [2, 1, 3, 3, 4, 1, 4]
+scorers = 1
+score_note = "The edge value needs large lattice simulations, and even the location of the edge is disputed."

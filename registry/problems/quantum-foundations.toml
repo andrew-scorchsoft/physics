@@ -939,6 +939,10 @@ state = "open"
 state_note = "The source (2601.08924, updated October 2026) finds every box it tested fails with two copies and calls the general claim a conjecture. Searched exclusivity principle and local orthogonality; found no proof or exception."
 looked = "2026-12-26"
 latest = ["2601.08924"]
+scores = [1, 4, 5, 1, 5, 5, 2]
+scorers = 1
+score_note = "Run two copies through published lists of extreme boxes and test exclusivity cliques. Finite search, but only a narrow foundations result."
+race = true
 
 [[problem]]
 id = "Q1060"
@@ -972,6 +976,10 @@ state_note = "Source limits are 3.085 and 4.405. Searched Mermin and Svetlichny 
 looked = "2026-12-26"
 context = "respectively, by considering explicit bipartite quantum correlations"
 latest = ["1909.10519", "2605.00981"]
+scores = [1, 3, 5, 1, 4, 3, 3]
+scorers = 1
+score_note = "Run a higher inflation level with symmetry reduction, and see-saw searches for better strategies. Memory may stop it."
+race = true
 
 [[problem]]
 id = "Q1062"
@@ -990,6 +998,10 @@ looked = "2026-12-26"
 context = "We also illustrate by an explicit example that this condition is not sufficient."
 latest = ["2512.18513", "2402.00801"]
 flag = "Solved if a finite scenario with adjustable state counts as the answer."
+scores = [2, 3, 5, 1, 3, 4, 2]
+scorers = 1
+score_note = "Search small Bell scenarios for a correlation that beats all partial relaxations by linear programming. A proof is the hard part."
+race = true
 
 [[problem]]
 id = "Q1068"
@@ -1007,6 +1019,9 @@ state_note = "1604.03391 already gave numerical evidence for two-person processe
 looked = "2026-12-26"
 latest = ["1604.03391", "1903.10526", "2609.22998"]
 flag = "The numerical evidence predates the source; what is missing is a proof."
+scores = [1, 3, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "Take the numerical candidate process and seek an exact certificate by semidefinite programming. Useful only within one subject."
 
 [[problem]]
 id = "Q1070"
@@ -1024,3 +1039,7 @@ state_note = "The source (2607.00507) says it does not know whether this always 
 looked = "2026-12-26"
 latest = ["2607.00507", "2607.04289"]
 flag = "Needs the source's precise wording: logical contextuality of some state for the same set of tests."
+scores = [1, 5, 5, 1, 5, 4, 2]
+scorers = 1
+score_note = "Loop over known vector sets with high chromatic number and test every state condition. A single failure settles it."
+race = true

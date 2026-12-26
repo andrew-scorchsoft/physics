@@ -2287,6 +2287,9 @@ state_note = "2212.13028 and 2408.00861 give a corrected statement and prove it 
 looked = "2026-12-26"
 latest = ["2212.13028", "2408.00861", "2510.25708"]
 flag = "The torus proof predates the source."
+scores = [2, 3, 3, 3, 2, 4, 3]
+scorers = 1
+score_note = "List known rational threefold and K3 points and test the revised statement for complex multiplication. The torus case is already proved."
 
 [[problem]]
 id = "Q1055"
@@ -2304,3 +2307,6 @@ state_note = "No survey of decay limits for string universes against observer ra
 looked = "2026-12-26"
 context = "should have a larger decay rate than the fastest BB production rate"
 latest = ["2105.00457", "2106.12590"]
+scores = [3, 3, 2, 3, 3, 2, 3]
+scorers = 1
+score_note = "Compare decay bounds for a few well-known vacuum families with observer rates. The measure problem blurs the answer."

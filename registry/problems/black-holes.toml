@@ -1560,6 +1560,9 @@ state = "open"
 state_note = "No full collapse simulation or horizon-instability test in this theory found. 2608.02908 models slow formation of extremal regular black holes with ingoing radiation solutions in quasi-topological gravity, a different theory, and does not evolve disturbances."
 looked = "2026-12-26"
 latest = ["2608.02908", "2508.00686"]
+scores = [2, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "Evolve a test field on the extremal regular background in one dimension. Full collapse is harder, and it is one modified theory."
 
 [[problem]]
 id = "Q1065"
@@ -1578,3 +1581,6 @@ looked = "2026-12-26"
 context = "who proved that the Cauchy horizon of small perturbations of Kerr is always non-empty"
 latest = ["2604.04877", "2603.17911", "2503.24114"]
 flag = "Main nonlinear step claimed in 2026 preprints; what remains is genericity from starting data."
+scores = [3, 1, 5, 5, 3, 2, 4]
+scorers = 1
+score_note = "Proving typical behaviour in full vacuum gravity is a famous problem. Recent preprints leave only the hardest step."

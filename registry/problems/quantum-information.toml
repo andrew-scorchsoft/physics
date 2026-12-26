@@ -709,6 +709,10 @@ state_note = "The source 2103.02639 found no vanishing upper limit for the one-a
 looked = "2026-12-26"
 context = "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime"
 latest = ["2103.02639"]
+scores = [1, 3, 5, 2, 4, 3, 2]
+scorers = 1
+score_note = "Search numerically for attacks on weakly Bell-breaking results with one announcement. A proof for all results is harder."
+race = true
 
 [[problem]]
 id = "Q1063"
@@ -726,3 +730,6 @@ state_note = "Searched contextuality with code switching and fault tolerance; fo
 looked = "2026-12-26"
 context = "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching"
 latest = ["2502.02553", "2610.06730"]
+scores = [1, 3, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "Search small code-switching schemes for one without contextuality. Newer one-code methods sidestep the question."

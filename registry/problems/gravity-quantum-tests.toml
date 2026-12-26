@@ -117,9 +117,9 @@ state_note = "2203.01332 classifies every memoryless rule linking classical and 
 looked = "2026-12-26"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
 latest = ["2203.01332", "2301.10261"]
-scores = [4.5, 2, 4, 4, 3, 3.5, 4]
-scorers = 6
-score_note = "Settles which classical-gravity options tabletop tests must exclude. Keeping full relativity in the classification is the hard part."
+scores = [4.5, 2, 3.5, 4, 3, 3.5, 4]
+scorers = 7
+score_note = "A complete classification with full relativity is hard. Applying the known two types to the constraint algebra is a possible start."
 
 [[problem]]
 id = "Q0286"
@@ -178,8 +178,8 @@ looked = "2026-12-26"
 context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
 latest = ["2607.20107", "1903.04843"]
 scores = [2, 3.5, 3.5, 2, 2.5, 3, 3]
-scorers = 5
-score_note = "Rate estimates for phonons and magnons under matched conditions are doable. Mostly refines detector choice."
+scorers = 6
+score_note = "Calculate magnon and phonon conversion rates beside the photon rate under equal conditions. Mostly standard estimates."
 
 [[problem]]
 id = "Q0292"

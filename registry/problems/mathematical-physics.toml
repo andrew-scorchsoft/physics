@@ -450,8 +450,8 @@ looked = "2026-12-26"
 context = "The latter states that, under similar conditions, the number of points in"
 latest = ["2609.19262", "2311.09295", "2404.12422"]
 scores = [2.5, 1, 5, 3, 4, 2, 2]
-scorers = 5
-score_note = "Deep finiteness question for algebraic geometers. Listing examples would not approach a proof."
+scorers = 6
+score_note = "A proof needs deep Hodge theory. Scans for isolated points in known families could help but cannot show finiteness."
 
 [[problem]]
 id = "Q0199"
@@ -1093,8 +1093,8 @@ context = "Non-vacuum blocks should likewise have an asymptotic series in"
 latest = ["2412.04387", "2508.19059"]
 flag = "Overlaps with Q0510 (same source)."
 scores = [1.5, 5, 4.5, 2, 3.5, 5, 3]
-scorers = 6
-score_note = "First calculation: high-order recursion coefficients, then locate the Borel poles numerically. Quick, but purely technical."
+scorers = 7
+score_note = "Run the Zamolodchikov recursion to high order for several exchanged weights, then compare Borel poles with the predicted list."
 
 [[problem]]
 id = "Q0512"
@@ -1920,6 +1920,9 @@ state_note = "2505.14441 builds dual series by crossing the natural boundary wit
 looked = "2026-12-26"
 context = "is well understood for negative-definite plumbed three-manifolds"
 latest = ["2505.14441", "2610.00516"]
+scores = [2, 3, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "Compute dual series for more mirror-image examples and compare definitions. Active mathematical groups are close to this."
 
 [[problem]]
 id = "Q1045"
@@ -1936,6 +1939,10 @@ state = "partly"
 state_note = "2611.38488 claims an area law at every coupling in three dimensions for U(1) and for unitary groups containing all scalar phases. SU(N) isn't covered, and four dimensions is untouched. The preprint is long and unchecked."
 looked = "2026-12-26"
 latest = ["2611.38488", "2602.00436", "2612.00849"]
+scores = [2, 1, 5, 5, 3, 3, 4]
+scorers = 1
+score_note = "Weak-coupling confinement in four dimensions is close to a famous prize problem. No finite computation proves it."
+race = true
 
 [[problem]]
 id = "Q1057"
@@ -1953,6 +1960,9 @@ state_note = "2111.04831 proves completeness for a class of massive wedge-local 
 looked = "2026-12-26"
 latest = ["2111.04831", "2311.18680"]
 flag = "Older work also covers some solvable two-dimensional models."
+scores = [2, 1, 4, 2, 3, 1, 4]
+scorers = 1
+score_note = "A famous axiomatic problem with no interacting four-dimensional theory to test. No calculation for a small machine."
 
 [[problem]]
 id = "Q1064"
@@ -1971,3 +1981,6 @@ looked = "2026-12-26"
 context = "a priori bound on the microscopic forces"
 latest = ["2608.04104", "2609.08640"]
 flag = "Two-dimensional case settled in a 2026 preprint; three dimensions still needs a small cutoff."
+scores = [1, 1, 5, 2, 3, 2, 4]
+scorers = 1
+score_note = "Needs hard analysis of close encounters in three dimensions; experts have been stuck for years. No finite first step that settles much."

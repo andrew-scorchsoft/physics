@@ -367,8 +367,8 @@ state_note = "2205.06065 and 2012.03705 build models with sharp turns that make 
 looked = "2026-12-26"
 latest = ["2205.06065", "2012.03705", "2403.12811", "2607.01780"]
 scores = [1.5, 2.5, 3.5, 4, 4, 2.5, 3.5]
-scorers = 5
-score_note = "Run a modest two-field lattice through a sharp turn. Helps decide which inflation models make black holes."
+scorers = 6
+score_note = "Simulate a two-field sharp turn on a small lattice and measure the tails. Strong backreaction needs care."
 
 [[problem]]
 id = "Q0587"
@@ -450,8 +450,8 @@ context = "why the volume average of the compaction function has a critical thre
 latest = ["2405.05208", "2612.11403", "2510.02006", "2410.03451"]
 flag = "Newer results suggest the rule is only approximate"
 scores = [1.5, 3, 3.5, 3.5, 2, 3, 4]
-scorers = 5
-score_note = "Simulate spherical collapse for unusual profiles and measure the spread. Recent papers already suggest the rule is approximate."
+scorers = 6
+score_note = "Run spherical collapse for many profiles and measure the averaged threshold. The rule already looks only approximate."
 
 [[problem]]
 id = "Q0603"
@@ -883,9 +883,9 @@ state_note = "2512.04986 and 2606.30087 study black holes and relics from flat s
 looked = "2026-12-26"
 context = "If eternal inflation is a problem, this sets limits on model building"
 latest = ["2512.04986", "2606.30087", "2602.08338"]
-scores = [2, 4, 4, 2, 4, 4, 3]
-scorers = 5
-score_note = "Scan flat-spot potentials with a stochastic eternal-inflation test. Runs on this machine, though it mainly concerns one inflation scenario."
+scores = [2, 4.5, 4, 2, 4.5, 4, 3]
+scorers = 6
+score_note = "Scan the flat-spot shape, solve the stochastic inflation test, and compute black hole numbers. Cheap and decisive for a class."
 
 [[problem]]
 id = "Q0630"
@@ -943,8 +943,8 @@ looked = "2026-12-26"
 context_after = "For most of our analysis we will remain agnostic about the nature of transition rates"
 latest = ["2307.13614", "2608.00159", "2612.02575"]
 scores = [3, 2, 3.5, 3, 2, 2.5, 3]
-scorers = 5
-score_note = "Matters for how vacua are weighted, but the calculation rests on disputed path integral choices and recent papers mostly agree."
+scorers = 6
+score_note = "Existing minisuperspace calculations agree with the usual rate. Going further needs an agreed framework for gravitational tunnelling."
 
 [[problem]]
 id = "Q0633"
@@ -1101,6 +1101,9 @@ state = "open"
 state_note = "Searched positivity with multiple speeds, broken boosts and multifield inflation. 2207.14224 gives a method for broken boosts using conserved currents, applied to superfluids, but no version for two fields with different sound speeds was found."
 looked = "2026-12-26"
 latest = ["2207.14224"]
+scores = [3, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "Couple two fields with different speeds to a known heavy sector and derive the dispersion sum. The model test is finite."
 
 [[problem]]
 id = "Q1050"
@@ -1117,6 +1120,9 @@ state = "partly"
 state_note = "2503.09599 fits full simulations with radiative transfer to microwave, galaxy and supernova data: 5 to 10 picogauss fields are mildly preferred and raise the expansion rate. 2506.16517 finds clumping too small for red-tilted fields, so the size of the effect is unsettled."
 looked = "2026-12-26"
 latest = ["2503.09599", "2506.16517"]
+scores = [2, 2, 3, 4, 3, 1, 4]
+scorers = 1
+score_note = "Needs full simulations already being run by an expert group. Refitting public data adds little."
 
 [[problem]]
 id = "Q1051"
@@ -1133,6 +1139,10 @@ state = "open"
 state_note = "2512.05108 and 2512.10613 confirm the upward shift when DESI data are added and link it to the optical depth. 2607.26373 finds reionization data disfavour the large optical depth that would ease it. No analysis identifies the cause."
 looked = "2026-12-26"
 latest = ["2512.05108", "2512.10613", "2607.26373"]
+scores = [2, 3, 3, 3, 5, 3, 4]
+scorers = 1
+score_note = "Split CMB and DESI likelihoods and refit the spectral index. Many expert groups are already on it, and the cause may be statistical."
+race = true
 
 [[problem]]
 id = "Q1052"
@@ -1149,6 +1159,9 @@ state = "partly"
 state_note = "Full-gravity simulations keep widening: 2212.04479 adds momentum and gradients, 2406.00811 adds large tensor and vector modes, and both find large-field inflation robust. No general criterion or measure of typicality for all model types was found; 2505.22763 estimates probabilities."
 looked = "2026-12-26"
 latest = ["2212.04479", "2406.00811", "2505.22763"]
+scores = [3, 2, 2, 4, 2, 1, 4]
+scorers = 1
+score_note = "Needs large simulations in full numerical gravity, already under way elsewhere. Typicality has no agreed measure."
 
 [[problem]]
 id = "Q1053"
@@ -1165,6 +1178,9 @@ state = "partly"
 state_note = "2407.05865 shows spin-1, massless and partially massless spin-2 mixtures need wrong-sign terms to interact. 2508.18353 shows spin 2 and depth-0 spin 3 cannot couple unitarily to gravity in four dimensions. Higher spins and dimensions remain open."
 looked = "2026-12-26"
 latest = ["2407.05865", "2508.18353", "1906.03868"]
+scores = [3, 3, 5, 4, 3, 3, 4]
+scorers = 1
+score_note = "Extend the cubic vertex algebra to more spins and test unitarity by exact algebra. Low spins are done."
 
 [[problem]]
 id = "Q1067"
@@ -1181,3 +1197,6 @@ state = "partly"
 state_note = "2308.16231 computes the reheating temperature after fragmentation for power-law potentials, and 2406.00108 simulates oscillon formation and decay with a coupling. No calculation follows clumps through to thermal equilibrium with an error estimate."
 looked = "2026-12-26"
 latest = ["2308.16231", "2406.00108", "2404.16932"]
+scores = [2, 2, 2, 3, 2, 1, 3]
+scorers = 1
+score_note = "Following clumps to heat balance needs very long simulations with quantum decays, outside our reach."

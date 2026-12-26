@@ -924,9 +924,9 @@ state = "open"
 state_note = "Searched for minimum two-point functions at fixed energy. 2508.02895 proposes a related monotonic rule for heavy states, but no general proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2508.02895"]
-scores = [2.5, 3.5, 4, 2, 4.5, 4, 3]
-scorers = 6
-score_note = "First calculation: compare correlators in stars, thermal gas and black holes at equal energy, seeking a smaller one."
+scores = [2.5, 3.5, 4, 2, 4.5, 3.5, 3.5]
+scorers = 7
+score_note = "Compare two-point functions in black holes, stars and other known geometries at equal energy. One smaller signal kills the rule."
 
 [[problem]]
 id = "Q0237"
@@ -1354,9 +1354,9 @@ state = "open"
 state_note = "Searched for tripartite holographic codes and multi-entropy codes. 2609.38815 and 2606.04470 work nearby, but no three-party code with an equivalence proof was found."
 looked = "2026-12-26"
 latest = ["2609.38815", "2606.04470"]
-scores = [2.5, 2, 3, 3, 4, 3, 3]
-scorers = 5
-score_note = "Interesting code question. Small stabiliser examples can be tried, but the right definition is itself unknown."
+scores = [2.5, 2, 3, 2.5, 4, 3, 2.5]
+scorers = 6
+score_note = "Both the code and the right three-party entropy are undefined. Toy tensor networks could test guesses."
 
 [[problem]]
 id = "Q0784"

@@ -254,9 +254,9 @@ state_note = "The source is from December 2026 and nothing cites it yet. Six-poi
 looked = "2026-12-26"
 context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"
 latest = ["2612.39162", "2610.02124"]
-scores = [2.5, 3, 4.5, 1.5, 5, 4, 3]
-scorers = 5
-score_note = "Solve the six-point duality constraints order by order in computer algebra. Finite, but one ansatz-bound string relation."
+scores = [2.5, 3.5, 4.5, 1.5, 5, 4, 3]
+scorers = 6
+score_note = "Write a six-point ansatz with photon symmetry and solve the constraints by algebra. Source authors are probably continuing."
 
 [[problem]]
 id = "Q0387"
@@ -548,9 +548,9 @@ looked = "2026-12-26"
 context_after = "A natural next step in this direction would be to revisit modified crossing rules in Chern-Simons-matter theories"
 latest = ["2210.07272"]
 flag = "The proposal predates the source"
-scores = [2, 2, 4, 3, 2.5, 3.5, 3]
-scorers = 5
-score_note = "A concrete proposal already matches known results. A symmetry derivation would help, but only for flat-world particles."
+scores = [2, 2.5, 4, 3, 2.5, 3.5, 2.5]
+scorers = 6
+score_note = "Check the proposed crossing rule against more known amplitudes. Deriving it from symmetry is the harder part."
 
 [[problem]]
 id = "Q0421"
@@ -910,6 +910,9 @@ state = "partly"
 state_note = "2507.17620 defines a dual amplituhedron and shows that for k=m=2 it is again an amplituhedron, twisted. The physical m=4 case has no dual found; 2608.15606 extends dual volumes to other nonlinear geometries only."
 looked = "2026-12-26"
 latest = ["2507.17620", "2608.15606", "2610.27903", "2612.04015"]
+scores = [2, 2, 4, 2, 2, 2, 3]
+scorers = 1
+score_note = "The four-dimensional physical case has resisted experts for a decade. Small cases can be tried but may not extend."
 
 [[problem]]
 id = "Q1021"
@@ -927,6 +930,10 @@ state_note = "2603.04485 uses large-level multipositivity bounds to forbid the s
 looked = "2026-12-26"
 context = "regardless of the enhanced degeneracy of this model, and offers further evidence for the rigidity of string theory"
 latest = ["2603.04485", "2505.05553", "2612.00152", "2610.02124"]
+scores = [3, 3, 5, 3, 3, 4, 4]
+scorers = 1
+score_note = "Push the multipositivity matrices to higher mass levels with exact algebra. A proof at all levels is less certain."
+race = true
 
 [[problem]]
 id = "Q1022"
@@ -943,6 +950,9 @@ state = "open"
 state_note = "No exclusion or completion found. 2601.22145 tunes multi-particle data to suppress particle production at the cost of large oscillations, and 2612.00234 shows the elastic part alone cannot satisfy locality, but neither computes a multi-particle violation for these amplitudes."
 looked = "2026-12-26"
 latest = ["2601.22145", "2612.00234"]
+scores = [2, 2, 4, 2, 4, 2, 2]
+scorers = 1
+score_note = "Needs multi-particle unitarity, for which no working numerical method exists. A single violated inequality would be enough."
 
 [[problem]]
 id = "Q1023"
@@ -960,6 +970,9 @@ state_note = "Searched graviton S-matrix bootstrap, Mandelstam iteration and neu
 looked = "2026-12-26"
 context_after = "These tentative amplitudes would be both crossing-symmetric and eikonalize correctly."
 latest = ["2601.22145", "2512.17828", "2303.08839"]
+scores = [4, 2, 3, 3, 4, 2, 4]
+scorers = 1
+score_note = "Even scalar versions are demanding, and gravity adds infrared trouble and spin. No simple convergent start is known."
 
 [[problem]]
 id = "Q1024"
@@ -977,6 +990,9 @@ state_note = "Searched maximal analyticity, Mandelstam analyticity, Landau singu
 looked = "2026-12-26"
 context_after = "The original attempts to prove maximal analyticity in perturbation theory were later found to have a loophole"
 latest = ["2111.12100", "2212.06157", "2612.25308"]
+scores = [3, 2, 4, 4, 4, 2, 3]
+scorers = 1
+score_note = "An all-orders proof has beaten experts. A search for one bad diagram through Landau equations is possible but a long shot."
 
 [[problem]]
 id = "Q1025"
@@ -995,6 +1011,9 @@ looked = "2026-12-26"
 context_after = "we do not want to make such beforehand assumption on the UV behavior of the scattering amplitude"
 latest = ["2512.13780", "2610.19149", "2202.08280"]
 flag = "Close to solved: a derivation exists for one well-defined quantity, with assumptions."
+scores = [4, 3, 3, 4, 2, 2, 3]
+scorers = 1
+score_note = "Check whether the recent smeared bound survives other infrared dressings. A derivation already covers one quantity."
 
 [[problem]]
 id = "Q1029"
@@ -1012,6 +1031,9 @@ state_note = "Searched Einstein-Maxwell with double copy, colour-kinematics dual
 looked = "2026-12-26"
 latest = ["2608.23686", "2210.12800", "1907.07857"]
 flag = "Moderate confidence: 1907.07857 expands Einstein-Maxwell tree amplitudes into simpler ones, so read it closely before starting."
+scores = [3, 3, 5, 3, 4, 4, 3]
+scorers = 1
+score_note = "Try factorising low-point pure Einstein-Maxwell amplitudes into two numerators and seek an obstruction. Finite linear algebra at five or six points."
 
 [[problem]]
 id = "Q1030"
@@ -1028,3 +1050,6 @@ state = "open"
 state_note = "Searched instantons, ADHM and gravitational instantons with double copy. The review 2608.23686 treats self-dual sectors, and 2610.23384 covers the 't Hooft ansatz sector with conformally flat gravity. No general map or excluded instanton found."
 looked = "2026-12-26"
 latest = ["2608.23686", "2610.23384"]
+scores = [2, 3, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "Compute general two-instanton data and test for a gravity partner. What counts as a double copy is negotiable."
