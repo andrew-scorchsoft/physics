@@ -1,0 +1,15 @@
+{
+ "scores": [
+  2,
+  5,
+  3,
+  5,
+  3,
+  2,
+  2,
+  2
+ ],
+ "settled": false,
+ "scorer_note": "Two-level limit checks out numerically. Single-transition reading fails with spare levels (motional narrowing, common-phase jumps). Uniform slowing survives via a short trace argument, constant unproved above two levels. 'No energy term' needs traceless jumps. Rules out a mechanism few hold.",
+ "closest": "Opened by searching the full text and reading the key passages: Khosla and Altamirano 1611.09919 (redshift is put in the Hamiltonian; measurement and feedback add minimum dephasing; no limit on slowing by measurement alone found); 1109.0954, Fundamental Speed Limits on Quantum Coherence and Correlation Decay (closest mathematics: inequalities tying dephasing rates to frequency shifts for N-level pure dephasing, not this limit); Tilloy and Diosi 1509.08705 (gravity from monitoring plus feedback); Hayden and Sorce 2108.08316 (traceless jumps fix the Hamiltonian part, an ingredient for a proof); Bonifacio quant-ph/9902029 (random stop-start time, related to Milburn's intrinsic decoherence). Text-searched only: Chruscinski et al 2505.24467 (limits on relaxation rates, no mention of frequencies found). Abstract only: Ranjbar 1811.11562 (conjectures that non-instant quantum updates set the rate of time, near Andrew's spark). Milburn's 1991 paper was not opened. No paper stating the claimed limit was found on 26 December 2026, which does not prove it is new."
+}

@@ -1,7 +1,7 @@
-"""Re-runs the decisive checks for T06-07 (about a minute). Needs numpy and g++. Exits 1 on any failure."""
+"""Re-runs the decisive checks for T06-07 (one to two minutes). Needs numpy and g++. Exits 1 on any failure."""
 import sys
 from fractions import Fraction as Fr
-import tides, classify, family, dyon_check, static_check as sc
+import tides, classify, family, dyon_check, second_order, static_check as sc
 bad=[]
 def check(name,ok): print(('PASS ' if ok else 'FAIL ')+name,flush=True); bad.extend([] if ok else [name])
 P=tides.PRIMES[:3]; C=[tides.Calc(p,4) for p in P]
@@ -27,4 +27,6 @@ check('second implementation agrees and gives exact zero for K',ok)
 # K is not a trivial term: integral of K outside a non-extremal hole, r=1 at the horizon, charge^2=q
 def F(q): M=(1+q)/2; return q*q/9-28*(M*M/7-M*q/4+q*q/9)
 check('K shifts the free energy of non-extremal holes, not extremal ones',F(Fr(1))==0 and all(F(q)==-(1-q)*(1-q/2) for q in (Fr(1,3),Fr(1,2),Fr(4,5))))
+# second order in the tide: true fractions, separate program
+for name,ok in second_order.decisive().items(): check(name,ok)
 sys.exit(bool(bad))

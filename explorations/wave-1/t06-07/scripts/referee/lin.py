@@ -57,8 +57,3 @@ def null(A,k,tol=1e-8):
     U,s,V=np.linalg.svd(A); 
     assert s[-k]<tol and s[-k-1]>tol,(s,k)
     return V[-k:].conj().T
-def gauge(l,g):
-    """rho-rho and theta diffeo at leading order: xi^rho=rho^{1+g} P, xi^th = rho^g P'"""
-    L=l*(l+1); idx=idxs(l)
-    # xi^rho: dg_tt=-2, g_rr: 2 g/..., computed from Lie derivative on AdS2xS2 (electric angle handled outside)
-    return idx

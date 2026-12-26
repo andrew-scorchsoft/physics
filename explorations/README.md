@@ -6,6 +6,9 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | --- | --- | --- |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Active |
+| [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas | Done, and open to new ideas |
+| [wave-1](wave-1) | The first ideas from that list | In progress |
+| [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
 
 ## Start a new one
 

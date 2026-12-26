@@ -1,7 +1,7 @@
 """Coefficient of rho^(l+1) log(rho) in a tide that starts as rho^(l-1), over the FULL extremal RN
 background (needs two orders of the near-horizon expansion), for every operator whose exponent
 shifts can cancel.  Then: which coupling combinations survive both tests?"""
-import sys, numpy as np, pickle
+import sys, numpy as np
 from lin import *
 from shifts import frame, shift
 def svdnull(A,tol=1e-7):

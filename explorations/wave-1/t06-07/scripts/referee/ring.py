@@ -146,7 +146,13 @@ def ops(F,want):
     lib={'S2':lambda:m(',->',S,S),'SSb':lambda:m(',->',S,Sb),'FWF':lambda:Y,
      'S3':lambda:m(',->',S,m(',->',S,S)),'S2Sb':lambda:m(',->',m(',->',S,S),Sb),'SWW':lambda:m(',->',S,WW),
      'FWWF':lambda:2*m('i,i->',X,Xu),'SWbWb':lambda:m(',->',S,np.conj(WW)),
+     'WW':lambda:WW,'S2WW':lambda:m(',->',m(',->',S,S),WW),'SFWWF':lambda:m(',->',S,2*m('i,i->',X,Xu)),'S3Sb':lambda:m(',->',m(',->',S,S),m(',->',S,Sb)),'RF4':lambda:m(',->',m('bd,bd->',gi,m('ac,abcd->bd',gi,Rm)),m(',->',S+Sb,S+Sb)),
+     'ExF':lambda:RicFF(),
      'W3':lambda:8*m('ij,ji->',m('ij,jk->ik',U,U),U),'SbFWF':lambda:m(',->',Sb,Y),'SFWF':lambda:m(',->',S,Y)}
+    def RicFF():     # (field equation)^ab F_ac F_b^c * F^2 : a field redefinition, so it must be invisible to everything
+        Ric=m('ac,abcd->bd',gi,Rm); Fu=m('ac,cb->ab',gi,Fl); FF=-m('ac,cb->ab',Fl,Fu); F2=S+Sb   # F_ac F_b^c
+        E=Ric-2*FF+0.5*m('ab,->ab',F.g,F2); up=m('ab,bc->ac',m('ab,bc->ac',gi,FF),gi)
+        return m(',->',m('ab,ab->',E,up),F2)
     der={'dS2F4','dSdSb','N'}
     if der&set(want):
         dF=np.einsum('zcabZ->zcabZ',F.ddA)-np.einsum('zcbaZ->zcabZ',F.ddA)

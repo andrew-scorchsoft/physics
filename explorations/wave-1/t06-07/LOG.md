@@ -85,3 +85,21 @@ the residue of a total derivative. The residue is a rational number, so there is
 - Checked the matter coefficients in 2403.00051 section 2.1: c7 + c8/4 is -1/1920 for a fermion and +1/3840 for a scalar (times q^4/(pi^2 m^4)).
 - Fixed a sign convention for the F+W+F+ term in `static_check.py` (it had the opposite sign to the engine; same size, no result used it).
 - The independent sympy check of the l=3 published shift was stopped before it finished. Only l=1 was confirmed that way.
+
+## 9. After the referee's report (same day, a different agent)
+
+Checked each point rather than taking either side's word.
+
+- **Status "false" was wrong. Referee right.** Tested with a third program, `second_order.py`: true fractions, static 3+1 split, no code shared with the engine or the referee. K gives exactly -6 at order u^2 eps y^3 log y,
+  n=3 gives -4212/35, both as the referee's floating-point run suggested. Zeros for Einstein-Maxwell theory, a field redefinition and Gauss-Bonnet. It also reproduces the four logarithms in 2612.01349 exactly.
+- **Went further than the referee.** The last step was NUMERICAL in their report. It's now exact, with a written argument (Lemma 3, Theorem B), so the registered claim goes to PROVED, computer-assisted, to first order in the couplings.
+  Lemma 3 covers a gap neither side had written down: that the free choices made at earlier orders can't remove the logarithm.
+- **Imaginary couplings.** The referee dealt with these through an odd logarithm found numerically. The proof doesn't need it: change the charge mix instead, which rotates the phase of the coupling.
+- **Family.** Values at n=1 to 10 fit (-1)^n (6/35) n(n-1)(4n-3)(6n-5). The degree bound of 4 makes this a proof, so no member escapes.
+- **"Close to a test for supersymmetry" withdrawn. Referee right.** One addition: fast tides alone can't break K, by power counting, so the failure doesn't count against K being supersymmetric.
+- **2612.01349 cited. Referee right.** Opened v2 and checked the formulas and the "drops out" quotation. Novelty claims for the electric four-derivative logarithms dropped. b_l credited to it.
+- **1702.08458 cited. Referee right.** Opened, and the quoted sentence is there.
+- **The operator count** is now written out case by case in PROOF.md instead of by one example.
+- **proposals.jsonl** reworded. The two T06-07 challenges are merged into one.
+- One small difference with the referee: they suggested not claiming a proof until the -6 was exact. It now is, so "PROVED (computer-assisted)" is used, with the scope stated each time.
+- Statements in sections 4, 5 and 8 above that K "survives" or that the claim is killed refer to first order in the tide only. Left as written, as a record.
