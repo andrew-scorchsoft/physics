@@ -6,10 +6,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 later = {(r := json.loads(l))["paper"]: r for l in open(sys.argv[1])}
+given = {l.split(" |")[0] for f in Path(sys.argv[2]).glob("*.txt") for l in f.read_text().splitlines() if l.startswith("Q")}   # already in another batch
 n, prefix, areas = int(sys.argv[3]), sys.argv[4], sys.argv[5:]; todo = []
 for f in sorted((ROOT / "registry/problems").glob("*.toml")):
     if areas and f.stem not in areas: continue
-    todo += [(f.stem, p) for p in sorted(tomllib.loads(f.read_text())["problem"], key=lambda p: p["paper"]) if p["looked"] == "not yet" and p["paper"] in later]
+    todo += [(f.stem, p) for p in sorted(tomllib.loads(f.read_text())["problem"], key=lambda p: p["paper"]) if p["looked"] == "not yet" and p["id"] not in given and p["paper"] in later]
 size = -(-len(todo) // n)
 for k in range(n):
     shown, out = set(), Path(sys.argv[2]) / f"{prefix}{k + 1}.txt"
