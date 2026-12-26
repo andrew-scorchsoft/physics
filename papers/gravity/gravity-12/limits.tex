@@ -83,14 +83,14 @@ independent of the frequencies if the geometry is controlled. Here is
 an explicit way to choose two probes. It needs no analyticity, no
 perturbation stability assumption and no prior estimate of the area.
 
-Assume $q_h\le K_q$ and use the measured $C_0,g>0$. Write
+Use $q_b\ge0$ and $C_b\le0$ from the background equations. Assume $q_h\le K_q$ and use the measured $C_0,g>0$. Write
 $\mathcal A(z)=b(z)^{-2}$ and $\mathcal A_h=h^{-2}$. For $\kappa>0$ set
 \begin{equation}\label{softest}
  Y_\kappa=-3B(i\kappa)/\kappa,\qquad
  P_\kappa=2Y_\kappa-Y_{2\kappa},\qquad
  D_0=\frac{3K_q}{g}\left(\frac{C_0}{3}\right)^{2/3}.
 \end{equation}
-Then the following interval is valid for every such exterior:
+Then the following interval is valid for every such exterior.
 \begin{equation}\label{bracket}
  \boxed{\qquad
  \frac{P_\kappa}{1+\tfrac43(\kappa D_0)^2+4(\kappa D_0)^3}
@@ -162,6 +162,34 @@ factors $4/3$ and $16/9$ are bounded by
 \]
 Using the product of the sum and difference bounds in the flow
 identity proves \eqref{bracket}.
+
+\paragraph{A tighter interval from the data.}
+The upper bound $\mathcal A_h\le P_\kappa$ used no bound on $q_h$.
+It also improves the lower bound. Indeed the proof only requires a
+bound on $D=3K_q\mathcal A_h/g$. With observed value $\widetilde P$ and
+absolute error at most $\nu$, use
+\[
+ U_*=\min\{(C_0/3)^{2/3},\,\widetilde P+\nu\},\qquad
+ x=3\kappa K_q U_*/g,\qquad
+ \frac{(\widetilde P-\nu)_+}{1+4x^2/3+4x^3}
+ \le \mathcal A_h\le U_* .
+\]
+A nonpositive upper bound or an empty interval falsifies the joint
+assumptions about the model, calibration and error.
+
+\paragraph{Is quadratic convergence an artefact of the estimate?}
+For a fixed geometry the trial bound and the integrated flow give
+$(a_\kappa-\mathcal A_h)/\kappa\to I(z)$ for each positive $z$.
+Indeed $\mathcal A_h\le a_\kappa\le\mathcal A(z)$ by comparison
+with constant weights, so the integrand is between zero and the
+integrand of $I$. The same moment bounds then allow dominated
+convergence in the two-frequency identity, giving
+\[
+ \lim_{\kappa\downarrow0}\frac{P_\kappa-\mathcal A_h}{\kappa^2}
+ =4\mathcal A_h\int_0^\infty I(z)/\mathcal A(z)\,dz>0 .
+\]
+Thus this estimator has a genuine quadratic bias. We have not
+optimised over other estimators.
 
 \paragraph{Accuracy and a falsification test.}
 If the absolute errors in each $3B$ are at most $\delta$, replace

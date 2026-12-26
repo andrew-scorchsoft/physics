@@ -1,0 +1,106 @@
+\section{Interpretation and checks}\label{discussion}
+\paragraph{A worked measurement.}
+Take $\kappa=0.0005$ and the input splines of Section~\ref{analytic}.
+Using the same $K_q=1.002$ for both, the pressure-subtracted data give
+the following estimates using the tighter interval. The endpoints are
+rounded outwards from unrounded inputs. Integration errors are not certified.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & $10^4B(i\kappa)$ & $10^4B(2i\kappa)$ & Area interval & Actual area\\\midrule
+I  & $-1.668525$ & $-3.340731$ & $[0.999793,1.000011]$ & $1$\\
+II & $-1.719467$ & $-3.442205$ & $[1.030460,1.030699]$ & $1.030689$\\
+\bottomrule\end{tabular}
+\end{center}
+Each interval has relative width below $0.024\%$. With an absolute
+uncertainty of $10^{-6}$ in each $3B$ about the unrounded centres,
+$\nu=0.005$. The wider intervals fit inside $[0.99479,1.00502]$ and
+$[1.02545,1.03570]$, respectively. They are still disjoint. These values illustrate the starting profiles.
+The rigorous distinction for their smooth and analytic replacements
+uses the common ratio bound, independent of these integrations.
+
+\paragraph{A two-setting timing design.}
+For a fixed small error, put $\ell=H\log(1/\epsilon)$.
+Once $L>\ell+4H$, use $s_1=\ell+\sqrt{H(L-\ell)}$ and $L$.
+The estimate is $C_0$ times the secant slope. If
+$|\mathcal A'(\xi)|\le B_1$ on the late interval then its absolute
+error is at most
+\[
+ \frac{2C_0\epsilon+H B_1(e^{-s_1/H}-e^{-L/H})}{L-s_1}.
+\]
+This follows by averaging $|\mathcal A-\mathcal A_h|\le B_1\xi$.
+The first term penalises close settings. The second penalises starting
+too early. This is an asymptotic design, with no claim that two settings
+are optimal at a given finite budget.
+
+\paragraph{How strong is a prior?}
+The timing result permits analytic laws with no common bound on a
+complex neighbourhood. Suppose instead that every $\mathcal A(\xi)$
+extends holomorphically to $|\xi|<R$ with modulus at most $M_0$. For $n$ exact shared
+timing values with $R>\xi_1>\dots>\xi_n>0$, Rolle's theorem gives
+a zero of the area difference in each intervening interval. Divide
+that difference by the corresponding finite Blaschke product on the
+disc. Its modulus remains bounded by $2M_0$ by the maximum principle
+on concentric circles tending to the boundary. Evaluating at zero gives
+\[
+ |\Delta\mathcal A_h|\le 2M_0\prod_{i=1}^{n-1}(\xi_i/R).
+\]
+In this smaller class, clustering exact readings inside a fixed late
+window can drive the ambiguity to zero with increasing sample count.
+This explains why the finite-sample floor in \eqref{eq:sample_rate}
+does not follow from smoothness of a single solution.
+
+\paragraph{Relation to previous work.}
+Mohsenvand~\cite{camera} asks about stable charged profiles and the
+precision of finite observations. Our work concerns an idealised
+inverse timing experiment. It leaves the sharp geometric ceiling
+and trial counts in that paper open. Yan et al.~\cite{yan} reconstruct
+selected metrics from shear viscosity data. Fan and Yang~\cite{fan}
+study inversion of probe correlators with truncation and noise.
+Finite spectral interpolation is underdetermined in much broader
+settings~\cite{fei}. Our contribution is to realise the simultaneous
+constraints inside a common classical action with strict mode tests,
+and to bound what a different probe design can recover. The radial flow
+and horizon formula are known~\cite{il}. The interval in \eqref{bracket}
+uses a cancellation between two finite scales. Estimates of transport
+from a thermal operator expansion in specific models~\cite{rat} are
+compatible with the worst-case examples here.
+
+\paragraph{Reproducibility and disclosure.}
+The \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/explorations/stable-shear}{archived proof supplement}
+contains \texttt{verify.py} (rational Bernstein signs), \texttt{recheck.py}
+(independent root counting) and \texttt{jrr/check.py} (linearised tensor
+identities, with two wrong-sign controls). Alongside this paper,
+\texttt{probes.py} computes the interval, integrates the radial admittance
+and canonical wave independently and tests a solvable wave and a charged
+reference geometry. The analytic transfer, endpoint arguments and
+inference bounds are written proofs. The scripts do not certify them.
+OpenAI Codex and parallel AI agents developed the constructions, wrote
+and checked the code, drafted the text and challenged the arguments
+under the author's direction. These checks do not replace specialist
+review.
+
+\paragraph{Conclusion.}
+Knowing a finite response vector exactly need not determine entropy.
+Knowing how the geometry approaches the horizon can make a small
+number of carefully placed probes informative. The distinction is
+quantitative. A finite list can leave an unknown positive gap, while
+two low-frequency measurements can force that gap below a chosen
+tolerance if the geometry and measurement errors permit it. Whether
+a fixed microscopic theory admits a comparable pair remains open.
+
+\newpage
+{\small
+\begin{thebibliography}{99}\setlength{\itemsep}{2pt}
+\bibitem{il} N. Iqbal and H. Liu, \emph{Universality of the hydrodynamic limit in AdS/CFT and the membrane paradigm}, \arx{0809.3808}.
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XVIII and XXII--XXV.
+\bibitem{g04} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-04}{\emph{Two black branes, one shear response}}, Gravity 04, research draft (2026).
+\bibitem{g09} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-09}{\emph{What can finite shear readings tell us about a horizon?}}, Gravity 09, research draft (2026).
+\bibitem{jrr} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein-Maxwell-scalar black holes}, \arx{1909.04049v2}.
+\bibitem{weyl} S. Clark and F. Gesztesy, \emph{Weyl--Titchmarsh M-function asymptotics for matrix-valued Schr\"odinger operators}, \arx{math/9905070}.
+\bibitem{rybkin} A. Rybkin, \href{https://doi.org/10.1112/S0024609301008645}{\emph{Some new and old asymptotic representations of the Jost solution and the Weyl $m$-function for Schr\"odinger operators on the line}}, Bull. London Math. Soc. 34 (2002), 61--72.
+\bibitem{rat} A. Ratcliffe, \emph{First-order transport coefficients from the OPE}, \arx{2612.08206}.
+\bibitem{sidi} A. Sidi, \href{https://doi.org/10.1137/S0036142994278589}{\emph{A complete convergence and stability theory for a generalized Richardson extrapolation process}}, SIAM J. Numer. Anal. 34 (1997), 1761--1778.
+\bibitem{yan} Y.-K. Yan, S.-F. Wu, X.-H. Ge and Y. Tian, \emph{Deep learning black hole metrics from shear viscosity}, \arx{2004.12112}.
+\bibitem{fan} B.-W. Fan and R.-Q. Yang, \emph{Application of solving inverse scattering problem in holographic bulk reconstruction}, \arx{2511.12886}.
+\bibitem{fei} J. Fei, C.-N. Yeh and E. Gull, \emph{Nevanlinna analytical continuation}, \arx{2010.04572}.
+\end{thebibliography}}
