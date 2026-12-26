@@ -1,4 +1,4 @@
-alpha,value,T_over_M,T_ms,hawking_width_over_spacing,return_amplitude,return_amplitude_worst_case,inside_published_window
+alpha,value,T_over_M,T_ms,level_width_over_spacing,return_amplitude,return_amplitude_worst_case,inside_published_window
 4 ln 2,2.7726,267.82,89.61,0.1315,0.438,0.192,True
 4 ln 3,4.3944,168.98,56.54,0.0829,0.594,0.353,True
 8 ln 2,5.5452,133.91,44.81,0.0657,0.662,0.438,True
