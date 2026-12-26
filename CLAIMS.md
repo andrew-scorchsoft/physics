@@ -21,7 +21,7 @@ Science moves when people check each other's work. This page records published c
 | [C11](#c11) | Galaxy warps limit a dark fifth force | Desmond and Ferreira (2026) | 🔁 Reproduced |
 | [C12](#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
-| [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
+| [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | ✅ Proved for some models |
 
 ## Details
 
@@ -185,12 +185,12 @@ Science moves when people check each other's work. This page records published c
 <a id="c14"></a>
 ### C14 · The stiffest matter makes the most compact star, for any cap on the speed of sound
 
-🧩 Partly answered, based on a written proof
+✅ Proved for some models, based on a written proof
 
 - **Source:** [Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137), Around Eq. (22)
 - **What they say:** States that matter with the highest allowed speed of sound gives the most compact stable star, whatever the cap. The authors say a rigorous analytic proof is missing.
-- **What we found:** We have a computer-assisted proof of it when the squared speed of sound is capped at 1/3 of light's. For caps from 1/3 to 1 we prove it to within 0.0072.
+- **What we found:** We have a computer-assisted proof for every cap up to the speed of light, for stars that don't spin and matter that changes phase quickly.
 - **In fairness:** Our proof relies on a computer, so it isn't the analytic proof they asked for.
 - **Earlier work:** [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enrique Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability.
-- **Evidence:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26)
+- **Evidence:** [R25](RESULTS.md#r25), [R72](RESULTS.md#r72)
 - **What would change our mind:** A stable star above any value in the G08 table.

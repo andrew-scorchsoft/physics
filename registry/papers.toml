@@ -225,3 +225,31 @@ verdict = "Yes for any list chosen in advance. Fix the law first and almost ever
 builds_on = ["G06B", "G05"]
 ai = "OpenAI Codex with parallel research and review agents"
 checks = "Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review."
+
+[[paper]]
+id = "G10"
+title = "The most compact stable star is made of the stiffest matter"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-10"
+pdf = "the-most-compact-stable-star.pdf"
+summary = "Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star."
+verdict = "A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes."
+builds_on = ["G08", "G11"]
+ai = "Claude"
+checks = "Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found."
+
+[[paper]]
+id = "G11"
+title = "How tightly can a gas cloud be packed?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-11"
+pdf = "how-tightly-can-a-gas-cloud-be-packed.pdf"
+summary = "If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s."
+verdict = "A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it."
+builds_on = ["G08"]
+ai = "Claude"
+checks = "Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes."

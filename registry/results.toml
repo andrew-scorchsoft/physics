@@ -211,7 +211,7 @@ status = "proved"
 checked = "rerun"
 claim = "For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072."
 why = "The same computer-assisted proof at 18 caps, with the upper limits confirmed by a separate program (0.27074 at the lowest cap). A star at or above a value in the table must have faster sound inside than that row allows."
-weak = "The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it."
+weak = "R72 now gives the exact limit at every cap, so this is no longer the best we have. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it."
 
 [[result]]
 id = "R27"
@@ -511,6 +511,33 @@ why = "Analytic continuation gives uniqueness. A change beyond the observing ran
 weak = "The laws vary along this sequence. The area difference may shrink when the chosen range increases."
 
 [[result]]
+id = "R65"
+paper = "G11"
+exploration = "explorations/critical-cloud"
+status = "proved"
+checked = "blind"
+claim = "If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it."
+why = "Proved by hand for matter that follows one pressure curve. A second agent, given only the question, found the same limit and its own proof. Two referees re-derived ours, and 15.9 million clouds gave no counterexample."
+weak = "No specialist has checked it. It's the weak-gravity end of a published conjecture, so experts would expect it. It leaves out spin, turbulence and magnetic fields. We found no earlier proof, but the maths literature was hard to search."
+
+[[result]]
+id = "R66"
+paper = "G11"
+exploration = "explorations/critical-cloud"
+status = "proved"
+checked = "again"
+claim = "The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds."
+why = "The argument comes down to two inequalities in one variable, checked with every rounding error bounded. A referee re-derived it and rebuilt that check with other software."
+weak = "Phase changes and heat loss at a finite rate aren't covered. Yukie Maeda used a similar approach for relativistic stars before us."
+
+[[result]]
+id = "R67"
+exploration = "explorations/critical-cloud"
+status = "false"
+claim = "For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma."
+why = "A ball of constant density reaches 5 on average, above 4.06, the figure for gamma = 5/3. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it."
+
+[[result]]
 id = "R68"
 exploration = "explorations/ligo/blur"
 status = "numerical"
@@ -525,6 +552,16 @@ status = "numerical"
 claim = "If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10."
 why = "Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers."
 weak = "It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could."
+
+[[result]]
+id = "R72"
+paper = "G10"
+exploration = "explorations/all-caps"
+status = "proved"
+checked = "again"
+claim = "Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows."
+why = "This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. One referee re-derived the whole hand part, and a second read what changed after that."
+weak = "No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps."
 
 [[result]]
 id = "R73"

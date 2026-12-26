@@ -85,8 +85,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R62](#r62) | Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R63](#r63) | Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R65](#r65) | If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [G11](PAPERS.md#g11) |
+| [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [G11](PAPERS.md#g11) |
+| [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
 | [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
+| [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [G10](PAPERS.md#g10) |
 | [R73](#r73) | Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
 | [R74](#r74) | With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear/bounds) |
 | [R75](#r75) | In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
@@ -338,8 +342,8 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The same computer-assisted proof at 18 caps, with the upper limits confirmed by a separate program (0.27074 at the lowest cap). A star at or above a value in the table must have faster sound inside than that row allows.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
-- **Used in:** [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14)
+- **Weak point:** R72 now gives the exact limit at every cap, so this is no longer the best we have. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
+- **Used in:** [C02](CLAIMS.md#c02)
 - **Source:** [G08](PAPERS.md#g08)
 
 <a id="r27"></a>
@@ -681,6 +685,34 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [C08](CLAIMS.md#c08)
 - **Source:** [G09](PAPERS.md#g09)
 
+<a id="r65"></a>
+### R65 · ✅ Proved
+
+**If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it.**
+
+- **Why:** Proved by hand for matter that follows one pressure curve. A second agent, given only the question, found the same limit and its own proof. Two referees re-derived ours, and 15.9 million clouds gave no counterexample.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** No specialist has checked it. It's the weak-gravity end of a published conjecture, so experts would expect it. It leaves out spin, turbulence and magnetic fields. We found no earlier proof, but the maths literature was hard to search.
+- **Source:** [G11](PAPERS.md#g11)
+
+<a id="r66"></a>
+### R66 · ✅ Proved
+
+**The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds.**
+
+- **Why:** The argument comes down to two inequalities in one variable, checked with every rounding error bounded. A referee re-derived it and rebuilt that check with other software.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Phase changes and heat loss at a finite rate aren't covered. Yukie Maeda used a similar approach for relativistic stars before us.
+- **Source:** [G11](PAPERS.md#g11)
+
+<a id="r67"></a>
+### R67 · ❌ False
+
+**For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma.**
+
+- **Why:** A ball of constant density reaches 5 on average, above 4.06, the figure for gamma = 5/3. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it.
+- **Source:** [notes](explorations/critical-cloud)
+
 <a id="r68"></a>
 ### R68 · 🔢 Numerical
 
@@ -698,6 +730,17 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
 - **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could.
 - **Source:** [notes](explorations/ligo/classical)
+
+<a id="r72"></a>
+### R72 · ✅ Proved
+
+**Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows.**
+
+- **Why:** This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. One referee re-derived the whole hand part, and a second read what changed after that.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps.
+- **Used in:** [C14](CLAIMS.md#c14)
+- **Source:** [G10](PAPERS.md#g10)
 
 <a id="r73"></a>
 ### R73 · 🔗 Conditional
