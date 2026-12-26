@@ -744,3 +744,18 @@ spark = "T15-20 fell to a 0.9-sun star with Lambda 2.5, but each jump size gave 
 scores = [1, 4, 3, 3, 3, 2, 3, 2]
 scorer_notes = ["Narrow is not given a number, and the claim does not say phase changes are fast. In this scorer's quick search, unchecked, fast changes gave bands only about 0.06 suns wide. Slow ones gave a single equation of state with Lambda below 10 from about 1.02 to 1.48 suns. The stated kill, 0.5 to 1.5 suns, was not reached."]
 scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T19-104"
+title = "Can two horizons hide different areas in the same theory?"
+claim = "One Einstein–Maxwell theory with a neutral scalar admits two planar solutions with the same mass, flux, zero scalar source and two optimised shear readings, passing the homogeneous scalar stability test, with areas differing by more than ten points of the reference area."
+why = "If the two solutions required different laws of matter, knowing the law might resolve the ambiguity."
+first = "Fit two thin shells with different slopes. Use opposite signs of the scalar and match the couplings at zero."
+kill = "Incompatible derivatives of the couplings at zero, a negative direction on the boundary layer, or a failed simultaneous time fit."
+closest = "Mohsenvand 2612.01537v2, sections XVIII, XXIII and XXV, plus G06B. The two-reading comparison alone gives no such pair."
+descendant = true
+helps = ["T06", "T19"]
+spotted_in = "D06"
+spotted_by = "D06 investigation"
+spark = "The large positive stability margin at larger charge slopes leaves room for a second branch at much smaller area."
+status = "active"
