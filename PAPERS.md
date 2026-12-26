@@ -229,7 +229,7 @@ Whatever limit you put on the speed of sound, the stiffest matter allowed makes 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
 - **AI used:** Claude
-- **Checks so far:** Being checked: a fresh AI reader has the corrected paper.
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
 
 <a id="g11"></a>
 ## G11 · How tightly can a gas cloud be packed?

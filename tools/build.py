@@ -144,6 +144,8 @@ def page_data():
     o += ["\n## What to cite, and where we used it\n", "Version numbers and commits are in [registry/data.toml](registry/data.toml).\n"]
     for d in data:
         o.append(f'- **{d["name"]}:** {d["cite"].rstrip(".")}. Used in ' + ", ".join(f"[{x.split('observations/')[-1].removeprefix('papers/')}]({x})" for x in d["folders"]) + ".")
+    more = sorted((ROOT / "explorations").glob("**/SOURCES.md"))
+    if more: o += ["\n## Sources listed elsewhere\n", "We used these for one search and stored only small results. Each list says who made the data and how to cite it.\n"] + [f"- [{f.parent.relative_to(ROOT / 'explorations')}]({f.relative_to(ROOT)})" for f in more]
     o += ["\n## Published theory we lean on\n", "Each paper has its own reference list. [CLAIMS.md](CLAIMS.md) lists the published claims we tested.\n",
           "## Something missing?\n", "If we've missed a credit or misread your terms, [open an issue](../../issues) and we'll fix it.\n"]
     return "\n".join(o)

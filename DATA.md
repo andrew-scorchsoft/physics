@@ -100,6 +100,19 @@ Version numbers and commits are in [registry/data.toml](registry/data.toml).
 - **SPARC galaxy rotation curves:** Lelli, McGaugh & Schombert 2016, AJ 152, 157. Used in [explorations/one-force](explorations/one-force).
 - **University of Washington short-range gravity test:** Lee, Adelberger, Cook, Fleischer & Heckel 2020, arXiv:2002.11761. Used in [explorations/fat-graviton](explorations/fat-graviton).
 
+## Sources listed elsewhere
+
+We used these for one search and stored only small results. Each list says who made the data and how to cite it.
+
+- [data-anomalies/expansion](explorations/data-anomalies/expansion/SOURCES.md)
+- [data-anomalies/galaxies](explorations/data-anomalies/galaxies/SOURCES.md)
+- [data-anomalies/gravitational-waves](explorations/data-anomalies/gravitational-waves/SOURCES.md)
+- [data-anomalies/high-energy-sky](explorations/data-anomalies/high-energy-sky/SOURCES.md)
+- [data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers/SOURCES.md)
+- [data-anomalies/pulsars-and-microwave-sky](explorations/data-anomalies/pulsars-and-microwave-sky/SOURCES.md)
+- [fat-graviton](explorations/fat-graviton/SOURCES.md)
+- [one-force](explorations/one-force/SOURCES.md)
+
 ## Published theory we lean on
 
 Each paper has its own reference list. [CLAIMS.md](CLAIMS.md) lists the published claims we tested.
