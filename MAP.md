@@ -27,8 +27,10 @@ flowchart TD
     G06B["G06B<br/>Horizon area"]
     G07["G07<br/>Sound and chaos"]
     G08["G08<br/>Star limit"]
+    G09["G09<br/>Finite shear readings"]
     G10["G10<br/>Every sound limit"]
     G11["G11<br/>Gas clouds"]
+    G12["G12<br/>Horizon entropy from shear"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -46,9 +48,13 @@ flowchart TD
   G05 --> G06B
   G05 --> G07
   G07 --> G08
+  G06B --> G09
+  G05 --> G09
   G08 --> G10
   G11 --> G10
   G08 --> G11
+  G04 --> G12
+  G09 --> G12
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -75,6 +81,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R25](RESULTS.md#r25) If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works. | [C14](CLAIMS.md#c14) | None |
 | [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02) | None |
 | [R28](RESULTS.md#r28) The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | None | [D11](DIRECTIONS.md#d11) |
+| [R56](RESULTS.md#r56) For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
+| [R57](RESULTS.md#r57) Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
+| [R58](RESULTS.md#r58) For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
+| [R62](RESULTS.md#r62) Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | [C08](CLAIMS.md#c08) | None |
+| [R63](RESULTS.md#r63) Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | [C08](CLAIMS.md#c08) | None |
+| [R64](RESULTS.md#r64) An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | [C08](CLAIMS.md#c08) | None |
 | [R72](RESULTS.md#r72) Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | [C14](CLAIMS.md#c14) | None |
 
 ## The thread running through it

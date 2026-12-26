@@ -1,0 +1,206 @@
+\section{The boundary between finite and infinite data}\label{infinite}
+
+\paragraph{Uniqueness theorem.}
+Suppose $v(b)$ is real analytic through both endpoints and in the
+exterior, with the boundary orders of Section~\ref{model}. The complex
+response $B$ in a fixed contact convention, on \emph{any} infinite set
+of distinct nonzero frequencies in the closed upper half-plane, fixes
+$b(z)$ and hence the area. So does the timing curve on any infinite
+set of distinct positive work settings. There is no requirement of a
+finite accumulation point, a common analytic norm or a fixed action.
+Neither assertion gives an error guarantee.
+
+For work, a finite positive accumulation point gives the result by
+analytic continuation and $\tau_s=1/(C_0 b^2)$. At zero use analyticity
+in $s^{1/3}$, since $s(b)$ has a cubic zero there. At infinity the ratio
+$\tau(s)/s$ tends to $h^{-2}/C_0$, which already identifies the area.
+For the stronger profile assertion in this case write $u=e^{-gs/C_0}$.
+The pole in $ds/db$ gives $u=(h-b)$ times a nonvanishing analytic
+function near $h$. Therefore $\tau(s)-s/(C_0 h^2)$ is analytic in $u$
+at zero by integration. Equality along a sequence fixes this remainder
+too. Here $C_0,g$ are common as throughout the comparison.
+
+For the response, Section~\ref{spectrum} handles finite accumulation
+points, including zero, by meromorphic continuation. It remains to
+treat $|\omega|\to\infty$, which also gives a direct proof after
+continuation. We give the argument on the real axis as well as inside
+the half-plane. The local high-energy expansion is classical
+\cite{weyl,rybkin}.
+
+Put $t=2i\omega$. For any $N\ge1$ define
+\[
+ p_N=i\omega+\sum_{j=1}^N c_j t^{-j},\qquad
+ c_1=V,\qquad
+ c_{j+1}=-c_j'-\sum_{\ell=1}^{j-1}c_\ell c_{j-\ell}.
+\]
+Here primes denote optical derivatives. Every derivative of $V$
+decays exponentially at infinity. Hence
+$R=p_N'+p_N^2+\omega^2-V$ has $L^1$ norm $O(|t|^{-N})$.
+The function
+\[
+ J_N(z)=\exp\left(i\omega z-\int_z^\infty(p_N-i\omega)\,dx\right)
+\]
+has logarithmic derivative $p_N$ and solves the wave equation with
+potential $V+R$. In \eqref{specvolterra} the kernel is bounded by
+$2/|t|$, and its $z$ derivative by one. The two normalised factors
+$e^{-i\omega z}J$ and $e^{-i\omega z}J_N$ are uniformly $1+O(|t|^{-1})$.
+Subtracting the integral equations gives a difference $O(|t|^{-N-1})$
+in supremum norm, and differentiating gives $O(|t|^{-N})$ for its
+derivative. Taking logarithmic derivatives at zero and using one
+additional term yields
+\[
+ m(\omega)=i\omega+\sum_{j=1}^N c_j(0)t^{-j}
+                 +O(|t|^{-N-1})
+\]
+uniformly in direction. A first differing coefficient would forbid
+equality on the unbounded sequence. Since $c_j$ has leading derivative
+$(-1)^{j-1}V^{(j-1)}$, all boundary derivatives agree. Analyticity
+fixes $V$ throughout. The unique solution of $b''=Vb$ with $b(0)=0$
+and $b'(0)=1$ fixes the profile.
+
+\paragraph{Consequence for viscosity.}
+Retaining $v$ through Taylor order $K-1$ gives $\delta b=O(z^{K+1})$
+and $\delta V=O(z^{K-2})$. Thus $\delta B=O(|\omega|^{3-K})$.
+The quantitative pair of Section~\ref{analytic} can therefore match
+any finite high-frequency expansion, in addition to the early work
+data. By contrast the dissipative coefficient is
+\[
+ \eta=\lim_{\omega\downarrow0}\frac{3\,\mathrm{Im}\, B(\omega)}
+ {A\omega}=\frac{1}{Ah^2}.
+\]
+Indeed for real $\omega$, $W[J(\omega),J(-\omega)]=-2i\omega$
+using $W[p,q]=pq'-p'q$. At zero frequency $J(z,0)=b(z)/h$.
+Evaluating at $z=0$ and expanding gives $J(0,\omega)=-ih\omega+O(\omega^2)$.
+Thus $m=i/(h^2\omega)+O(1)$ and $3B=i\omega/h^2+O(\omega^2)$.
+This is the horizon transport relation of \cite{il}. Matching
+coefficients of this one response in common units does not identify
+the individual thermal operators studied in \cite{rat}.
+
+\section{Two low-frequency measurements bound the area}\label{soft}
+
+The ambiguity in Section~\ref{spectrum} cannot have a fixed size
+independent of the frequencies if the geometry is controlled. Here is
+an explicit way to choose two probes. It uses neither analyticity nor stability. The area ceiling below
+is already in Mohsenvand~\cite{camera}, Section XX following (156),
+with $P_\kappa=2\kappa\mathcal E_A(\kappa,2\kappa)$ in that paper's notation.
+We derive the opposite inequality with a controlled relative error.
+
+Use $q_b\ge0$ and $C_b\le0$ from the background equations. Assume $q_h\le K_q$ and use the measured $C_0,g>0$. Write
+$\mathcal A(z)=b(z)^{-2}$ and $\mathcal A_h=h^{-2}$. For $\kappa>0$ set
+\begin{equation}\label{softest}
+ Y_\kappa=-3B(i\kappa)/\kappa,\qquad
+ P_\kappa=2Y_\kappa-Y_{2\kappa},\qquad
+ D_0=\frac{3K_q}{g}\left(\frac{C_0}{3}\right)^{2/3}.
+\end{equation}
+Then the following interval is valid for every such exterior.
+\begin{equation}\label{bracket}
+ \boxed{\qquad
+ \frac{P_\kappa}{1+\tfrac43(\kappa D_0)^2+4(\kappa D_0)^3}
+       \ \le\ \mathcal A_h\ \le\ P_\kappa .
+ \qquad}
+\end{equation}
+Here $B$ means the coefficient of the unit-source wave, including
+the subtraction convention of Section~\ref{spectrum}. An extra
+common term proportional to $\omega^2$ cancels. A constant offset,
+including a static pressure term, must be removed independently. The frequencies are
+values of a Laplace transform of the retarded response. Obtaining
+them can require long records. These are not two short pulses or
+two prescribed thermal frequency indices.
+
+\subsection{Proof by radial admittance}
+Use the positive decaying wave at $i\kappa$ and put
+$a_\kappa=-\mathcal A H'/(\kappa H)$. Positivity follows by
+integrating the wave equation from any putative zero to infinity.
+At each $z>0$, integration by parts and minimisation give
+\[
+ a_\kappa(z)=\min_{y(0)=1}\int_0^\infty
+ \mathcal A(z+t/\kappa)(|y'|^2+|y|^2)\,dt .
+\]
+The minimum over finite-energy functions is attained at the wave
+normalised at $z$, in the rescaled coordinate $t$. Thus $a_\kappa$
+is nondecreasing in $\kappa$, since $\mathcal A$ decreases in $z$.
+Comparison with the constant weight $\mathcal A_h$ and the trial
+$y=e^{-t}$ gives
+\[
+ 0\le a_\kappa-\mathcal A_h\le 2\kappa T(z),\qquad
+ T(z)=\int_z^\infty(\mathcal A-\mathcal A_h)\,dx .
+\]
+The radial flow $a_\kappa'=\kappa(a_\kappa^2/\mathcal A-\mathcal A)$
+and $a_\kappa(z)=\kappa/z+Y_\kappa+O(z)$ imply the exact identity
+\[
+ P_\kappa-\mathcal A_h
+ =2\kappa\int_0^\infty
+ \frac{a_{2\kappa}^2-a_\kappa^2}{\mathcal A}\,dz\ \ge0 .
+\]
+The two divergent boundary terms have cancelled. This is the reason
+to use two frequencies. For $z>0$ put
+\[
+ I(z)=\int_z^\infty(\mathcal A-\mathcal A_h^2/\mathcal A)\,dx.
+\]
+Integrate the same flow separately at each frequency. Since
+$a_{2\kappa}\ge a_\kappa\ge\mathcal A_h$, we have
+\[
+ 0\le a_{2\kappa}-a_\kappa\le a_\kappa-\mathcal A_h\le\kappa I,
+ \qquad a_{2\kappa}+a_\kappa\le 2\mathcal A_h+3\kappa I .
+\]
+
+To bound the integral set $r=b/h$ and $D=3K_q/(g h^2)$. Since
+$f(b)=\int_b^h x^2C(x)/q(x)\,dx$, $1\le q\le K_q$ and
+$g\le C\le C_0$, we have $1\le C_0 h^3/3$, $D\le D_0$ and
+\[
+ \frac{dz}{dr}\le\frac{D}{1-r^3},\qquad
+ I(z)\le\tfrac43\mathcal A_h D(1-r)/r .
+\]
+The last step uses $(1-r^4)/(1-r^3)\le4/3$. Consequently
+\[
+ \int_0^\infty I/\mathcal A\,dz\le D^2/3,\qquad
+ \int_0^\infty I^2/\mathcal A\,dz\le \tfrac23\mathcal A_h D^3 .
+\]
+Indeed the dimensionless integrals after extracting the respective
+factors $4/3$ and $16/9$ are bounded by
+\[
+ \int_0^1\frac{r\,dr}{1+r+r^2}=\frac{\log 3}2-\frac{\pi}{6\sqrt3}<\frac14,\qquad
+ \int_0^1\frac{(1-r)\,dr}{1+r+r^2}=\frac{\pi}{2\sqrt3}-\frac{\log 3}2<\frac38 .
+\]
+Using the product of the sum and difference bounds in the flow
+identity proves \eqref{bracket}.
+
+\paragraph{A tighter interval from the data.}
+The upper bound $\mathcal A_h\le P_\kappa$ used no bound on $q_h$.
+It also improves the lower bound. Indeed the proof only requires a
+bound on $D=3K_q\mathcal A_h/g$. With observed value $\widetilde P$ and
+absolute error at most $\nu$, use
+\[
+ U_*=\min\{(C_0/3)^{2/3},\,\widetilde P+\nu\},\qquad
+ x=3\kappa K_q U_*/g,\qquad
+ \frac{(\widetilde P-\nu)_+}{1+4x^2/3+4x^3}
+ \le \mathcal A_h\le U_* .
+\]
+A nonpositive upper bound or an empty interval falsifies the joint
+assumptions about the model, calibration and error.
+
+\paragraph{Is quadratic convergence an artefact of the estimate?}
+For a fixed geometry the trial bound and the integrated flow give
+$(a_\kappa-\mathcal A_h)/\kappa\to I(z)$ for each positive $z$.
+Indeed $\mathcal A_h\le a_\kappa\le\mathcal A(z)$ by comparison
+with constant weights, so the integrand is between zero and the
+integrand of $I$. The same moment bounds then allow dominated
+convergence in the two-frequency identity, giving
+\[
+ \lim_{\kappa\downarrow0}\frac{P_\kappa-\mathcal A_h}{\kappa^2}
+ =4\mathcal A_h\int_0^\infty I(z)/\mathcal A(z)\,dz>0 .
+\]
+Thus this estimator has a genuine quadratic bias. We have not
+optimised over other estimators.
+
+\paragraph{Accuracy and a falsification test.}
+If the absolute errors in each $3B$ are at most $\delta$, replace
+$P_\kappa$ by its observed value minus $5\delta/(2\kappa)$ on the
+left and plus that amount on the right. The growing noise term
+limits the utility of small $\kappa$. At fixed scales the choice
+$\kappa\propto\delta^{1/3}$ gives absolute error $O(\delta^{2/3})$,
+without an optimality claim. For the quantitative examples
+$K_q=1.002$ suffices and $D_0<73.2$. Two exact readings at $\kappa=0.0005$
+and $2\kappa$ restrict the ratio of any two compatible areas to
+less than $1.002$. In these units they must distinguish the
+3.0689\% pair, however closely its early timing curves agree.

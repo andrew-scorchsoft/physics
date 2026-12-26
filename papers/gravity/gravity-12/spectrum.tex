@@ -1,0 +1,140 @@
+\section{Adding exact frequency measurements}\label{spectrum}
+
+A frequency measurement probes the entire exterior. Moving the horizon
+beyond the last work reading need no longer preserve the data.
+We adapt the variation argument for electric current in \cite{g04}
+to the shear equation, including complex frequencies and derivatives.
+
+\paragraph{Finite spectral data.}
+Fix a finite work window and a finite list of nonzero frequencies
+$\operatorname{Im}\omega\ge0$, in common boundary units. Specify any
+finite derivative order at each frequency. Use an analytic reference
+with horizon one and strict margins as in Section~\ref{analytic}.
+For every $h\ne1$ sufficiently close to one there are two branches
+of a common analytic action with horizons $1,h$, the same $C_0,Q,g$,
+and the same complex shear response and derivatives at the listed
+frequencies. They pass the same stability tests. They can simultaneously
+match any finite work readings and derivatives in the window, stay
+arbitrarily close in timing throughout it, and share any finite
+number of boundary Taylor coefficients of $v$.
+
+The allowed displacement can depend on the window and the spectral
+list including its orders. It does not have to shrink with the number of
+work readings, the Taylor order or the timing tolerance. The action can
+depend on all of them. We give no percentage guarantee for this result.
+The excluded zero-frequency slope would measure the area.
+
+\subsection{The response and its regularity}
+
+Primes here mean $z$ derivatives. With the $e^{-i\omega t}$ convention
+and local contact terms removed, write
+\[
+ (H'/b^2)'+\omega^2 H/b^2=0,\qquad
+ H=1+\omega^2 z^2/2+B(\omega)z^3+O(z^4).
+\]
+The inward response is $3B/A$. Equivalently
+\[
+ w=H'/(\omega^2 b),\quad -w''+Vw=\omega^2 w,\quad V=b''/b,
+ \qquad w(0)=1,\quad m(\omega)=w'(0)=3B(\omega)/\omega^2 .
+\]
+Indeed $H=b'w-bw'$ and $b=z+O(z^3)$. The ingoing solution
+$J=e^{i\omega z}D$, normalised at the horizon, satisfies
+\begin{equation}\label{specvolterra}
+ D(z)=1+\int_z^\infty
+ \frac{e^{2i\omega(t-z)}-1}{2i\omega}V(t)D(t)\,dt .
+\end{equation}
+The kernel quotient has its continuous value at zero frequency.
+Since $V=vv_b/b$, it is regular at zero depth and
+$V=O(e^{-\lambda z})$ at the simple horizon, $\lambda=g h^2$.
+For $\operatorname{Im}\omega\ge-\sigma$ with $0<2\sigma<\lambda$
+the quotient is bounded by $(t-z)e^{2\sigma(t-z)}$.
+Ordered iteration gives the exponential-series bound with integrable
+majorant $(1+t)e^{2\sigma t}|V(t)|$. Thus $J$ is holomorphic across
+the real axis. Also $D-1,D_z=O(e^{-\lambda z})$ by the equation and its
+$z$ derivative. Cauchy's estimates give these bounds for any fixed
+number of frequency derivatives locally in the strip and above it.
+
+For real nonzero $\omega$, flux excludes $J(0,\omega)=0$.
+In the open upper half-plane a Dirichlet zero would give a decaying
+eigenfunction with eigenvalue $\omega^2$ for a nonnegative operator.
+Indeed its Dirichlet form is $\int|J'-(b'/b)J|^2\,dz$, since
+$J=O(z)$ at a putative zero. Thus $w=d_\omega J$ with
+$d_\omega=1/J(0,\omega)$ finite and nonzero at all our samples.
+At zero $J(z,0)=b(z)/h$, so $m$ extends meromorphically there.
+
+The sampled derivatives vary continuously under the profile changes
+below. On compact $z$ intervals this follows from $b'=v(b)$ and the
+fixed boundary orders. Near the horizon $v/(h-b)$ stays uniformly
+positive with bounded $v_b$, giving a common exponential majorant
+after reducing $\sigma$. Hence dominated convergence in
+\eqref{specvolterra} and Cauchy's formula apply. For smooth compact
+changes in $b(z)$, differentiation in the change parameters also
+follows by differentiating the ordered series.
+
+\subsection{Independent variations after the last work reading}
+
+At the reference take $\delta b=j(z)$ smooth and compactly supported
+strictly beyond the work window. This changes $v$ by inverting the
+perturbed increasing profile, keeping $q$ fixed as a function of $b$.
+Both ends are untouched. As $\delta V=(j''-Vj)/b$, the unconjugated
+Wronskian gives
+\begin{equation}\label{specvariation}
+ \delta m=-\int_0^\infty w^2\delta V\,dz
+ =\int_0^\infty K_\omega j\,dz,\qquad
+ K_\omega=V\frac{w^2}{b}-\left(\frac{w^2}{b}\right)'' .
+\end{equation}
+The Wronskian vanishes beyond the support because the two ingoing
+solutions there are proportional. In the tail,
+\[
+ K_\omega=e^{2i\omega z}
+ \left(4\omega^2 d_\omega^2/h+O(e^{-\lambda z})\right).
+\]
+The remainder inside the parentheses obeys the same estimate under
+frequency differentiation by \eqref{specvolterra} and the wave
+equation. Derivative order $r$ therefore has leading factor
+$(2iz)^r$ times the displayed nonzero amplitude.
+
+Keep frequencies with $\operatorname{Re}\omega\ge0$ by the symmetry
+$m(-\overline\omega)=\overline{m(\omega)}$. Take real and imaginary
+parts off the imaginary axis. Merge repetitions with the highest requested order. On the axis take the single real
+derivative of each order along $\omega=i\kappa$.
+The resulting real kernels are independent on every tail. In a
+dependence choose the smallest imaginary part $a$ present and the
+highest derivative order $r$ at that height. Multiply by
+$e^{2az}z^{-r}$. A trigonometric polynomial with distinct harmonics,
+possibly including a constant, must tend to zero. Its mean square
+forces every coefficient to vanish, contradicting the choice of terms.
+Since $3B=\omega^2m$, the same rank holds for the response data.
+
+\subsection{Keeping the equalities under analytic approximation}
+
+Choose as many real test functions $j_l$ as independent data so that
+the variation matrix is invertible. Otherwise a nonzero combination
+of the kernels would annihilate every compact test on the tail.
+Start with the smooth horizon displacement of Section~\ref{analytic}
+preserving the reference through the window. To its profile $b(z)$ add
+$\sum_l a_l j_l(z)$. For $h$ close to one and $a$ in a small closed
+ball the profiles remain increasing and pass all strict tests by
+continuity on the fixed compact supports and the displacement estimates.
+All have the same work curve through the window.
+
+Premultiply the spectral differences from the reference by the inverse
+variation matrix. At $h=1$ this map is $a+o(|a|)$. Choose the ball of
+radius $\rho$ so the error is below $\rho/4$, then choose the allowed
+horizon shifts so the additional error is below $\rho/4$ uniformly.
+Fix such an $h$. Apply the analytic approximation of
+Section~\ref{analytic} to the family, retaining the horizon pole,
+the desired Taylor orders and the prescribed work data. This can be
+done continuously in $a$ and uniformly on the ball. Indeed the smooth
+regular remainders after removing the pole and boundary Taylor terms
+form a compact family in each required finite derivative norm.
+Approximate their highest derivatives by Bernstein polynomials and
+integrate back, then use the same finite linear correction matrix for
+the entire family since all work nodes are fixed. The resulting analytic
+curves can meet any positive timing tolerance, while changing the
+premultiplied spectral map by less than $\rho/4$.
+
+For this final map $F$, the continuous map $a\mapsto a-F(a)$ sends the
+ball into itself. Brouwer's theorem gives $F(a)=0$. Reconstruct the
+second axis at this parameter and keep the analytic reference on the
+first. The result matches the finite data exactly.

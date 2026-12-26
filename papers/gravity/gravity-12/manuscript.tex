@@ -1,0 +1,139 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=24mm,top=24mm,bottom=24mm,headheight=15pt,headsep=9mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006C6D}
+\definecolor{rust}{HTML}{A64422}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How much horizon entropy can shear measurements reveal?},pdfauthor={Andrew Ward},pdfsubject={Limits and guarantees for charged planar horizons}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Horizon entropy from shear}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 12}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad Research draft for review}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.4pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.8em}
+\renewcommand{\arraystretch}{1.16}
+\setcounter{secnumdepth}{1}\setcounter{tocdepth}{1}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.6em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titleformat{\paragraph}[runin]{\color{ink}\sffamily\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{5pt}{5pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\rulebox}[1]{\par\medskip{\color{teal}\hrule height .8pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\repo}[1]{\href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/#1}{\texttt{#1}}}
+\widowpenalty=8000 \clubpenalty=8000
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 12\quad / \quad RESEARCH DRAFT}
+\vspace{9mm}
+
+{\sffamily\bfseries\fontsize{27}{31}\selectfont\color{ink}
+How much horizon entropy can\\shear measurements reveal?\par}
+\vspace{2mm}
+{\large Andrew Ward\par}
+{\small 26 December 2026\enspace $\cdot$ \enspace AI-assisted mathematical research\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Can two charged black branes have different entropies even if an observer knows their mass, charge, chemical potential and the exact results of many shear experiments? We study this question in four-dimensional Einstein gravity with a Maxwell field and two neutral scalars. For any finite list of early optimal-work measurements, a common analytic action can admit two states with the same readings and a \textbf{3.0689\% difference in entropy density}. Both satisfy strict local thermodynamic and linear mode tests under the stated boundary conditions.
+
+A single longer experiment separates these examples. With a bound on a radial metric coefficient, a prescribed cosine strain rate gives a two-sided entropy estimate from dissipated work. Its relative uncertainty falls as the inverse square of the duration for exact data. For each fixed geometry this rate minimises the leading excess of normalised work over horizon area.
+
+Any finite list of nonzero frequency responses and derivatives can still leave some ambiguity. For radially analytic profiles, the complex response on any infinite set of distinct frequencies in the closed upper half-plane fixes the area. We also derive worst-case bounds for noisy timing and an explicit sampling rule.
+
+\vspace{2mm}
+\includegraphics[width=\linewidth]{separation.pdf}
+{\small\textbf{\sffamily\color{ink}Figure 1.} The curve shows $100(\tau_{s,\mathrm{II}}/\tau_{s,\mathrm I}-1)$ for the input splines. Their timing slopes agree through $s=2.7$ (shading begins at $s=1$). The relative difference approaches the entropy gap at large $s$. Section~\ref{analytic} explains what survives smoothing and analytic approximation.\par}
+
+\rulebox{\textbf{Scope.} The analytic action can depend on the measurements. Temperatures differ. The linear test excludes exponentially growing modes in a specified domain. Global phase preference, nonlinear stability and a microscopic quantum realisation remain open. No outside specialist has reviewed this manuscript.}
+\newpage
+\section{An inverse experiment}\label{model}
+
+A low-frequency transport coefficient can measure a black brane's entropy density in Einstein gravity~\cite{il}. In practice the zero-frequency limit may be the quantity one cannot observe. Which finite measurements suffice, and how accurately? We compare three ways to interrogate the same geometry.
+
+\paragraph{Work.}
+Impose a spatially uniform shear with unit total strain on the boundary. Minimise the injected work over pulses of duration $2z$. In the calibration of Mohsenvand~\cite{camera}, equations (134)--(136), the infimum is proportional to $1/(2\int_0^z b^2\,dx)$, with a common known wave normalisation. We use the inverse experiment
+\begin{equation}\label{work}
+ s=C_0\int_0^z b(x)^2\,dx,\quad X=1-e^{-s},\qquad
+ \tau(s)=z,\qquad C_0\tau_s=b^{-2}.
+\end{equation}
+Here $x$ is inward optical distance in the integral. The plot uses $s$, a dimensionless setting. Choosing $s$ fixes the target work. The reading is the half-duration needed to achieve it. Ideal optimisation, calibration and arbitrary pulse resolution are assumptions. We do not count the trials required to realise a reading.
+
+\paragraph{A fixed pulse.}
+One can instead specify the shape and duration of a strain ramp and measure its dissipative work once. Section~\ref{pulse} gives an explicit design with a bound on its error.
+
+\paragraph{Spectroscopy.}
+Supply the complex retarded shear response at chosen frequencies in common boundary units. These can be oscillatory probes or Laplace transforms of causal data. Finite frequency data can sample times long after a finite pulse experiment ends. We use the same subtraction convention throughout. A derivative at frequency zero is deliberately excluded.
+
+\subsection*{Geometry and normalisation}
+Put $A=16\pi G_4$ and use units with AdS radius one. Our action and static translation-invariant metric are
+\[
+ I=\frac1A\int \sqrt{-\det g_{\mu\nu}}\left[
+ R-\tfrac12\sum_{j=1}^2(\partial\phi_j)^2-U(\phi)
+ -\tfrac14 Z(\phi)\mathcal F_{\mu\nu}\mathcal F^{\mu\nu}\right]\,d^4x ,
+ \qquad \mathcal F=d\mathcal B ,
+\]
+\[
+ \mathcal B=A_t(b)\,dt,\qquad \phi=(\phi_1,\phi_2),\qquad
+ ds^2_{\rm bulk}=\frac{f(-dt^2+dz^2)+d\mathbf x^2}{b^2}.
+\]
+The scalars have mass squared $-2$. Use dimension-one (alternative) quantisation with zero sources and no finite cubic boundary deformation. Write $q>0$, $v=db/dz=qf>0$ in the exterior, $C=-q f_b/b^2$, electric flux $Q>0$, and $C_0=C(0)$. Assume $Z>0$. The boundary is $b=0$ with $f=q=1$, $b=z+O(z^3)$. The horizon $b=h$ is a simple zero of $v$, and $g=C(h)>0$. We consider smooth profiles, analytic through both endpoints when specified. In the analytic constructions the couplings are real analytic on a neighbourhood of the field ranges. Regular gauges have $A_t(h)=0$. With $Z(0)=1$,
+\[
+ C=g+Q A_t,\quad \mu=(C_0-g)/Q,\qquad
+ 4\pi T=gh^2,\qquad \mathcal A_h=h^{-2},\qquad
+ s_{\rm entropy}=4\pi\mathcal A_h/A .
+\]
+The source-free trace identity in three boundary dimensions gives energy density $2C_0/(3A)$, enthalpy density $C_0/A$ and charge density $Q/A$. Measuring $T$ as well as $\mu$ would settle the question immediately.
+
+\paragraph{Reading guide.}
+Section~\ref{summary} separates the data regimes. Sections~\ref{build}--\ref{analytic} construct the examples and state the mode assumptions. Sections~\ref{spectrum}--\ref{soft} treat spectroscopy, with the two-probe formula in \eqref{bracket}. Section~\ref{pulse} proves the single-pulse bound~\eqref{ramp}. Section~\ref{sec:timing} gives the sampling rule for work, including the role of measurement error. Numerical checks and limitations close the paper.
+\newpage
+\section{What is identifiable?}\label{summary}
+The hypotheses matter as much as the measurement count. Our main comparisons share $C_0,Q,g$ within each pair. The analytic law may be selected after the list, but the two states must solve the \emph{same} field equations with that law.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.39\linewidth}p{.57\linewidth}@{}}
+\toprule
+\textbf{Data or restriction} & \textbf{Conclusion under the stated tests}\\
+\midrule
+Any finite work list in $0<s\le2.7$, with finite derivative orders &
+An analytic pair can differ in area by $1191/38809$ relative to the smaller one. The full curves can also be arbitrarily close throughout the window.\\[3pt]
+The exact early curve in a smooth theory &
+A single smooth action can preserve the entire early curve with that gap. In the analytic class an open interval fixes the area.\\[3pt]
+Finite work data in any bounded window plus finitely many nonzero frequencies and derivatives &
+A positive gap remains possible. Its size can depend on the window, frequencies and spectral orders.\\[3pt]
+Any infinite set of distinct exact frequencies with $\mathrm{Im}\,\omega\ge0$ &
+For radially analytic profiles the full complex response on that set fixes $b(z)$ and the area.\\[3pt]
+One prescribed ramp with a prior $q_h\le K_q$ &
+A cosine strain rate of duration $2d$ yields an area interval of relative width $O(d^{-2})$ with exact work. It separates the first pair at $d=600$.\\[3pt]
+Two imaginary frequencies with a prior $q_h\le K_q$ &
+Equation~\eqref{bracket} gives an area interval at any positive scale $\kappa$. Its relative width is $O(\kappa^2)$.\\[3pt]
+Work only, with bounded $|\mathcal A^{(r)}(\xi)|$ for $0\le\xi\le e^{-1}$, $r\ge3$ &
+The optimal finite-sample rate improves up to $r+1$ exact readings. For fixed sufficiently small absolute timing error two well placed readings attain the leading precision of the entire noisy record.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The finite-list statements also permit a deterministic work schedule that reacts to previous work readings and common parameters. Run the schedule on the reference data, then match that transcript. This argument assumes the algorithm cannot use the unknown law to choose settings. The noisy theorem treats adaptive timing explicitly.
+
+\paragraph{Why use two fields?}
+The earlier one-field construction~\cite{g09} had a homogeneous stability test. Two scalar axes let us prescribe each exterior independently while imposing stronger mode tests in one theory. The field direction of the condensate can distinguish the two states. There is a separate one-field argument with no numerical gap in the accompanying notes. We make no stability claim for the larger, two-reading example of~\cite{g09}.
+
+\paragraph{Fixed-family control.}
+For the planar Reissner--Nordstr\"om family, $q=1$ and $f=1-C_0 b^3/3+Q^2 b^4/4$. The first positive root is fixed by mass and charge alone. In the one-scalar setting of~\cite{g09}, fixing the analytic law before the settings also changes the answer. A lower bound across a class does not imply that a specific microscopic theory will exhibit it.
+
+\paragraph{A lower bound on inference error.}
+Any estimator given the exact finite work transcript in the first row must return the same number for both states. The best common answer for relative error is the harmonic mean of the two areas. Even then the larger relative error is at least $1191/78809\simeq1.51\%$. This lower bound survives the addition of a prescribed finite number of high-frequency expansion coefficients, as Section~\ref{infinite} shows.
+\newpage
+\input{construction}
+\input{spectrum}
+\input{limits}
+\input{pulse}
+\input{timing}
+\input{discussion}
+\end{document}
