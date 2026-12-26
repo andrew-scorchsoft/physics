@@ -39,12 +39,13 @@
 <a id="q0379"></a>
 ### Q0379 · How much does a black hole pair's own past radiation change its motion?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Gravitational waves can scatter off curved space and push back on the black holes later, so the motion depends on the whole past and not just the present moment. How big is this memory-like effect at fifth order in the strength of gravity?
 - **In the authors' words:** "it would be very interesting to compare them with high-precision numerical relativity or self-force studies to assess the magnitude of the effects of time nonlocality" [2512.23654](https://arxiv.org/abs/2512.23654) (2025), Abstract or front matter.
 - **What would settle it:** A comparison of the complete fifth-order formula, with and without the history-dependent part, against accurate computer simulations of black holes flying past each other.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The history-dependent tail part at fifth order is computed in 2604.25916 and a complete fifth-order impulse in 2612.21281. Neither was seen to compare results with and without that part against computer simulations. Looked on 2026-12-26.
+- **Later papers opened:** [2604.25916](https://arxiv.org/abs/2604.25916), [2612.21281](https://arxiv.org/abs/2612.21281), [2601.16256](https://arxiv.org/abs/2601.16256)
 
 <a id="q0380"></a>
 ### Q0380 · Can black hole fly-bys fully predict how black holes orbit each other?
@@ -69,12 +70,13 @@
 <a id="q0382"></a>
 ### Q0382 · Can orbiting black holes be described with the maths of particle collisions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Universal laws for faint, slow gravitational waves are derived for bodies that arrive from far away and leave again. Orbiting bodies never separate, so the usual in-and-out description fails. Is there a version for bound pairs that gives the same kind of laws?
 - **In the authors' words:** "important open problem is the formulation of an S-matrix framework for gravitationally" ... "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at" [2609.29895](https://arxiv.org/abs/2609.29895) (2026), Conclusions.
 - **What would settle it:** A definition of scattering amplitudes for bound systems that reproduces the known late-time wave signals of an orbiting pair.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for soft laws and amplitudes for bound orbits. 2611.37852 builds amplitudes for bound observables but only as an electromagnetic proof of concept; 2610.07134 and 2610.20770 treat scattering. Looked on 2026-12-26.
+- **Later papers opened:** [2611.37852](https://arxiv.org/abs/2611.37852), [2610.07134](https://arxiv.org/abs/2610.07134), [2610.20770](https://arxiv.org/abs/2610.20770), [2609.39253](https://arxiv.org/abs/2609.39253), [2611.41896](https://arxiv.org/abs/2611.41896)
 
 <a id="q0383"></a>
 ### Q0383 · Why does the energy lost in very fast black hole fly-bys seem infinite?
@@ -99,13 +101,14 @@
 <a id="q0468"></a>
 ### Q0468 · Is there a mass range where dying stars cannot leave black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Theory says that very heavy stars blow themselves apart completely, so black holes above some mass should be missing. Gravitational-wave catalogues show heavy ones that may come from earlier mergers. Do the public data still show a cut-off, and where?
 - **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
 - **What would settle it:** A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A cut-off is seen in public data, but its place is disputed: near 44 solar masses in 2509.04637, about 68 in 2510.22698, with a new low-spin group between. Catalogue papers 2605.27226 and 2612.23189 still find steepening, not one agreed edge. Looked on 2026-12-26.
 - **Also named in:** [2406.19044](https://arxiv.org/abs/2406.19044)
+- **Later papers opened:** [2509.04637](https://arxiv.org/abs/2509.04637), [2510.22698](https://arxiv.org/abs/2510.22698), [2605.27226](https://arxiv.org/abs/2605.27226), [2612.23189](https://arxiv.org/abs/2612.23189), [2612.23941](https://arxiv.org/abs/2612.23941), [2607.22011](https://arxiv.org/abs/2607.22011)
 
 <a id="q0559"></a>
 ### Q0559 · How do pairs of giant black holes cross the last few light years?

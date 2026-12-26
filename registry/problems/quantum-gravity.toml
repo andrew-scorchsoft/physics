@@ -844,10 +844,12 @@ year = 2023
 cites = 47
 settled_by = "A proof by induction over the number of loops, or a two-loop example where the factorisation fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1101.1524 and 1109.0270 argue to all orders that gravity's infrared infinities exponentiate from one loop, for wide-angle scattering. The source still calls all orders open for its own decomposition with general matter."
+looked = "2026-12-26"
 context = "The result mentioned above has only been verified rigorously up to one-loop order"
+latest = ["2308.16807", "1101.1524", "1109.0270", "2601.05951", "2611.15921"]
+flag = "A large part of the answer is older than the source."
 
 [[problem]]
 id = "Q0401"
@@ -860,10 +862,12 @@ year = 2026
 cites = 0
 settled_by = "A one-loop calculation on both sides, compared through a known geometric quantity called torsion."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for one-loop tests of the six-dimensional origin of three-dimensional gravity. 2608.19309 matches the classical actions only."
+looked = "2026-12-26"
 context = "The reduction from 6D to 3D is a consistent truncation of the classical theory only"
+latest = ["2608.19309", "2512.03142"]
+flag = "Same source as Q0400, and settled by nearly the same calculation."
 
 [[problem]]
 id = "Q0408"
@@ -876,10 +880,11 @@ year = 2022
 cites = 138
 settled_by = "A definition of the charges in full gravity that does not depend on arbitrary choices and gives the correct flux balance."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2502.10105 reviews the competing definitions of these charges and adds another. 2604.13362 and 2611.27488 still work on it, and no agreed choice-free definition was found."
+looked = "2026-12-26"
 context = "this analysis is complicated by the fact that charges can be radiated away"
+latest = ["2502.10105", "2611.27488", "2604.13362", "2607.25646"]
 
 [[problem]]
 id = "Q0409"
@@ -892,10 +897,12 @@ year = 2024
 cites = 61
 settled_by = "The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure."
 also = ["1405.1410"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled."
+looked = "2026-12-26"
 context_after = "only the leading soft theorem in QED and gravity is all-loop exact while"
+latest = ["2310.16687", "2111.10392", "2601.05951", "2311.01364", "2603.26459"]
+flag = "Part of the answer is older than the source."
 
 [[problem]]
 id = "Q0429"
@@ -908,10 +915,11 @@ year = 2022
 cites = 160
 settled_by = "A proof of uniqueness from the growth limit, or a different classical graviton formula that also respects it."
 also = ["2406.03543"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for uniqueness of graviton amplitudes from growth limits. 2502.18033 derives string-like or Coon spectra for scalars under extra conditions, and 2408.03362 fixes the closed string only with an extra spectral property."
+looked = "2026-12-26"
 context = "It is also interesting to consider classical S-matrices for gravitons"
+latest = ["2502.18033", "2408.03362", "2405.10100", "2612.25146"]
 
 [[problem]]
 id = "Q0433"
@@ -924,10 +932,11 @@ year = 2024
 cites = 36
 settled_by = "The full set of consistency conditions solved numerically for a massive spin-two particle, giving the smallest allowed ratio."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for numerical bounds on a massive graviton using all consistency conditions. No full calculation of the smallest mass ratio was found on INSPIRE or the web."
+looked = "2026-12-26"
 context = "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale"
+latest = []
 
 [[problem]]
 id = "Q0434"
@@ -940,9 +949,10 @@ year = 2024
 cites = 33
 settled_by = "A proven limit on the mass or charge of a light particle coupled to gravity that includes its high-energy effect, or an example that evades every such limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for gravity positivity bounds with light loops. 2502.10375 and 2603.15755 give bounds under added assumptions, and no limit that includes the light particle's high-energy effect was found."
+looked = "2026-12-26"
+latest = ["2502.10375", "2603.15755", "2501.17949", "2604.15235"]
 
 [[problem]]
 id = "Q0436"
@@ -955,9 +965,11 @@ year = 2026
 cites = 2
 settled_by = "A choice of test functions that keeps positivity and isolates a few strengths, or a proof that no such choice exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched the papers citing the source and other finite-gravity bounds. 2611.14595 and 2611.03510 use or extend the area but do not isolate single strengths."
+looked = "2026-12-26"
+latest = ["2610.19149", "2611.14595", "2611.03510"]
+flag = "Same source as Q0437, which needs a similar tool."
 
 [[problem]]
 id = "Q0437"
@@ -970,10 +982,12 @@ year = 2026
 cites = 2
 settled_by = "A finite inequality for the photon self-interaction strengths with gravity, using positive test functions for all polarisations."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2203.08164 bounds photon strengths with gravity, but in four dimensions the limit depends on an infrared cut-off. No finite version with all polarisations was found."
+looked = "2026-12-26"
 context = "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts"
+latest = ["2203.08164", "2603.15755", "2611.17408", "2404.07254", "2610.19149"]
+flag = "Same source as Q0436, which needs a similar tool."
 
 [[problem]]
 id = "Q0495"
@@ -986,10 +1000,11 @@ year = 2022
 cites = 100
 settled_by = "Numerical or analytic bounds on particle masses and couplings for large curved universes, compared with known string examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for bootstrap bounds on spectra with gravity in anti-de Sitter space. 2106.10274 bounds interaction strengths in terms of the heavy gap, not which light particles are allowed."
+looked = "2026-12-26"
 context_after = "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity"
+latest = ["2106.10274"]
 
 [[problem]]
 id = "Q0499"
@@ -1002,10 +1017,11 @@ year = 2026
 cites = 0
 settled_by = "A construction of the particle states using the new symmetry that gives finite graviton collision formulas, or a proof that the old obstacle remains."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.16179 classifies dressed gravity states under an enlarged symmetry with logarithmic parts and finds that the space of states factorises. Finite collision formulas built from them were not shown."
+looked = "2026-12-26"
 context = "further understand the implications of the biform symmetries for the infrared properties of gravity"
+latest = ["2607.16179", "2605.06774", "2612.39790"]
 
 [[problem]]
 id = "Q0509"
@@ -1018,10 +1034,11 @@ year = 2024
 cites = 27
 settled_by = "A principle, such as normalisable probabilities or stable ripples, that selects one choice and gives a sensible universe."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for principles that select the time contour. 2610.23743 finds runaway solutions that threaten normalisable probabilities; 2607.08815 and 2605.16150 still debate it."
+looked = "2026-12-26"
 context = "To unambiguously determine the contour to be considered, we need some additional physical inputs"
+latest = ["2610.23743", "2607.08815", "2605.16150", "2611.03789", "2612.18844"]
 
 [[problem]]
 id = "Q0510"
@@ -1034,10 +1051,12 @@ year = 2023
 cites = 24
 settled_by = "An explicit complete example in which the heavy states cancel the breakdown, with the pattern they must follow."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for complete examples where heavy states cancel the growth of the three-dimensional gravity series. 2412.04387 rebuilds full correlators for special degenerate operators only."
+looked = "2026-12-26"
 context_after = "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs"
+latest = ["2412.04387"]
+flag = "Overlaps with Q0511 (same source)."
 
 [[problem]]
 id = "Q0526"
@@ -1051,9 +1070,11 @@ cites = 24
 settled_by = "A calculation of how quantum corrections shift the observed dark energy in this theory, with every assumption stated, that both sides can check."
 also = []
 state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state_note = "The literature disagrees. 1409.3573 argues that the theory brings nothing new to the problem, while 2511.12897 says tuning of the starting condition remains and proposes a fix. No calculation accepted by both sides was found."
+looked = "2026-12-26"
 context = "the old CC problem remains present in UG as well"
+latest = ["1409.3573", "2301.07641", "2207.08499", "2511.12897", "2603.29918", "2402.00141"]
+flag = "One side's answer is older than the source."
 
 [[problem]]
 id = "Q0527"
@@ -1066,10 +1087,11 @@ year = 2023
 cites = 24
 settled_by = "A quantum calculation of a small closed universe in this theory that gives the odds of growing instead of collapsing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for quantum cosmology with fluctuating Lambda and four-volume. 2209.07914 (older) studies the uncertainty between them, but no odds of growth against collapse for a small closed universe were found."
+looked = "2026-12-26"
 context = "it renders small universes inconsistent"
+latest = ["2209.07914", "2501.17213", "2412.01907"]
 
 [[problem]]
 id = "Q0541"
@@ -1082,10 +1104,12 @@ year = 2021
 cites = 517
 settled_by = "An agreed count of the independent motions on any background, with a physical meaning for each and a check that none grows out of control."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2405.14184 reports that published counts of the extra motions contradict each other, and 2502.07890 finds only two fields moving around simple universes. No agreed count was found."
+looked = "2026-12-26"
 context = "It is very interesting to study the degrees of freedom in"
+latest = ["2405.14184", "2502.07890", "2410.03422"]
+flag = "Closely related to Q0542 and Q0543 (same source)."
 
 [[problem]]
 id = "Q0542"
@@ -1098,9 +1122,11 @@ year = 2021
 cites = 517
 settled_by = "An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2406.19355 finds a ghost-free class, but it is equivalent to ordinary scalar-tensor theories. No healthy and inequivalent example, and no theorem against one, was found."
+looked = "2026-12-26"
+latest = ["2406.19355", "2609.04448", "2503.18972"]
+flag = "Closely related to Q0541."
 
 [[problem]]
 id = "Q0543"
@@ -1113,10 +1139,12 @@ year = 2021
 cites = 517
 settled_by = "A definition that does not depend on the choice of frame, followed by a theorem saying when singularities must form."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1909.00018 extends singularity theorems to spaces with twisting. It does not settle the right definition for theories with twisting alone and no curvature."
+looked = "2026-12-26"
 context = "it is not clear whether the Hawking-Penrose theorem would be the same"
+latest = ["1909.00018"]
+flag = "The partial answer is older than the source."
 
 [[problem]]
 id = "Q0747"

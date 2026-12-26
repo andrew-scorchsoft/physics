@@ -59,9 +59,10 @@ year = 2025
 cites = 78
 settled_by = "A comparison of the complete fifth-order formula, with and without the history-dependent part, against accurate computer simulations of black holes flying past each other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The history-dependent tail part at fifth order is computed in 2604.25916 and a complete fifth-order impulse in 2612.21281. Neither was seen to compare results with and without that part against computer simulations."
+looked = "2026-12-26"
+latest = ["2604.25916", "2612.21281", "2601.16256"]
 
 [[problem]]
 id = "Q0380"
@@ -105,10 +106,11 @@ year = 2026
 cites = 4
 settled_by = "A definition of scattering amplitudes for bound systems that reproduces the known late-time wave signals of an orbiting pair."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for soft laws and amplitudes for bound orbits. 2611.37852 builds amplitudes for bound observables but only as an electromagnetic proof of concept; 2610.07134 and 2610.20770 treat scattering."
+looked = "2026-12-26"
 context_after = "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at"
+latest = ["2611.37852", "2610.07134", "2610.20770", "2609.39253", "2611.41896"]
 
 [[problem]]
 id = "Q0383"
@@ -151,9 +153,10 @@ year = 2025
 cites = 49
 settled_by = "A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated."
 also = ["2406.19044"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A cut-off is seen in public data, but its place is disputed: near 44 solar masses in 2509.04637, about 68 in 2510.22698, with a new low-spin group between. Catalogue papers 2605.27226 and 2612.23189 still find steepening, not one agreed edge."
+looked = "2026-12-26"
+latest = ["2509.04637", "2510.22698", "2605.27226", "2612.23189", "2612.23941", "2607.22011"]
 
 [[problem]]
 id = "Q0559"

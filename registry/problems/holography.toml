@@ -964,10 +964,11 @@ year = 2023
 cites = 76
 settled_by = "A proof for the theory of massless particles at the edge of flat space, or a state that no local operator can create."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2406.17451 shows the usual correspondence fails for simple Carrollian scalar theories, and 2612.35754 says radial quantisation is unavailable. A general statement for the edge theory dual to massless particles was not found."
+looked = "2026-12-26"
 context = "Here we do not claim that any state can be represented by a local operator insertion on"
+latest = ["2406.17451", "2612.35754", "2610.40878", "2609.31055", "2501.00462", "2604.22745"]
 
 [[problem]]
 id = "Q0390"
@@ -980,10 +981,11 @@ year = 2026
 cites = 0
 settled_by = "A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for unitarity bounds in Carrollian and flat-space edge theories. The source from this month is the latest paper found that raises it."
+looked = "2026-12-26"
 context = "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory"
+latest = ["2612.35754"]
 
 [[problem]]
 id = "Q0441"
@@ -996,10 +998,11 @@ year = 2018
 cites = 139
 settled_by = "A string calculation of one unprotected value at strong coupling that agrees with the exact gluon-side formula."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string calculations of unprotected one-point functions at a wall. 2004.09514 gives exact gauge-side results and 2507.15462 more overlaps; no matching string calculation for an unprotected case was found."
+looked = "2026-12-26"
 context = "a closed expression has not yet been found except in the case of chiral primaries"
+latest = ["2004.09514", "2507.15462"]
 
 [[problem]]
 id = "Q0492"
@@ -1012,10 +1015,11 @@ year = 2022
 cites = 140
 settled_by = "A one-loop graviton result in anti-de Sitter space written as a square of gluon results, or a proof that no such form exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for one-loop double copy in anti-de Sitter space in several wordings, on INSPIRE and the web. Only tree-level results turned up."
+looked = "2026-12-26"
 context = "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level"
+latest = []
 
 [[problem]]
 id = "Q0516"
@@ -1028,10 +1032,11 @@ year = 2024
 cites = 17
 settled_by = "A complete expansion with all exponentially small terms that respects the strong-weak symmetry and matches exact values for few colours."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a complete expansion of the second integrated correlator. 2310.12322 (older than the source) gives any order in inverse colours; exponentially small terms were found only for other correlators, as in 2602.06727."
+looked = "2026-12-26"
 context_after = "non-holomorphic Eisenstein series, we believe that"
+latest = ["2310.12322", "2602.06727", "2611.13086"]
 
 [[problem]]
 id = "Q0578"
@@ -1044,10 +1049,11 @@ year = 2021
 cites = 100
 settled_by = "A derivation that links the points for charge, momentum or matter fields to something measurable, or an example showing that no such link exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the meaning of pole-skipping points outside the energy channel. 2610.31752 still separates universal from non-universal points, and 2512.11024 treats only the stress tensor in one space dimension."
+looked = "2026-12-26"
 context = "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density"
+latest = ["2610.31752", "2512.11024"]
 
 [[problem]]
 id = "Q0579"
@@ -1060,10 +1066,11 @@ year = 2021
 cites = 100
 settled_by = "A proof that any system with the same low-temperature geometry gives this number, or a variation of the model in which the two numbers differ."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for crystal diffusion bounds tied to chaos. 2104.13084 finds the same lower bound for heat and crystal diffusion with other symmetry breaking and a magnetic field, but only within axion models, with no general proof."
+looked = "2026-12-26"
 context = "which is the same value as the thermal diffusion in the EXB case"
+latest = ["2104.13084"]
 
 [[problem]]
 id = "Q0580"
@@ -1076,9 +1083,10 @@ year = 2021
 cites = 100
 settled_by = "A full black hole solution, including the charges' own gravity, that gives these temperature laws together, or a proof that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2611.22985 builds a black hole model with full back-reaction giving linear resistivity and a quadratic inverse Hall angle together. It holds only in a finite temperature window, not at the lowest temperatures. Recent preprint, unchecked; not withdrawn."
+looked = "2026-12-26"
+latest = ["2611.22985"]
 
 [[problem]]
 id = "Q0581"
@@ -1091,10 +1099,11 @@ year = 2021
 cites = 100
 settled_by = "A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2112.01153 finds that strong momentum relaxation gives Homes' law together with linear resistivity in one family of gravity models. A general reason for the rule was not found."
+looked = "2026-12-26"
 context_after = "In high-temperature superconductors and some conventional superconductors, there is a universal property called"
+latest = ["2112.01153"]
 
 [[problem]]
 id = "Q0704"

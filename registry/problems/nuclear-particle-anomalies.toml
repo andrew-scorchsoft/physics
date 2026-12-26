@@ -80,9 +80,10 @@ year = 2025
 cites = 57
 settled_by = "A calculation from quark theory that fits the size, direction and energy dependence of the effect across the existing data sets."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for quark-level calculations that fit Lambda polarisation over size, direction and energy. None was found that covers the existing data sets."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0505"
@@ -95,10 +96,11 @@ year = 2023
 cites = 97
 settled_by = "A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.23117 finds that other collision data prefer the larger cross-sections, favouring CMD-3, but says better formalism is needed. No agreed source of the mismatch was found."
+looked = "2026-12-26"
 context = "which would render the SM prediction closer to the measurement"
+latest = ["2612.23117", "2603.12929", "2607.06352", "2601.11966", "2603.03835"]
 
 [[problem]]
 id = "Q0659"

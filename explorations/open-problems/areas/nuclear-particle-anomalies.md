@@ -52,22 +52,23 @@
 <a id="q0452"></a>
 ### Q0452 · Why do Lambda particles come out of collisions spinning the same way?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When unpolarised protons collide, the Lambda particles produced have spins that line up strongly in one sideways direction. Simple theory expected almost no effect, and the puzzle has lasted about 50 years. Where does the spin come from?
 - **In the authors' words:** "One of the outstanding puzzles in nuclear and particle physics is the large transverse" [2506.05499](https://arxiv.org/abs/2506.05499) (2025), Abstract or front matter.
 - **What would settle it:** A calculation from quark theory that fits the size, direction and energy dependence of the effect across the existing data sets.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for quark-level calculations that fit Lambda polarisation over size, direction and energy. None was found that covers the existing data sets. Looked on 2026-12-26.
 
 <a id="q0505"></a>
 ### Q0505 · Why do predictions of the muon's magnetism disagree with each other?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The muon's magnetism is measured extremely well. Predictions need the effect of quarks, taken either from electron-positron collision data or from computer simulation, and these give different answers. Older and newer collision data also clash: which input is wrong, and why?
 - **In the authors' words:** "which would render the SM prediction closer to the measurement" ... "Since these tensions between the different SM predictions are not understood yet" [2309.03870](https://arxiv.org/abs/2309.03870) (2023), Anomalous magnetic moment of the muon (a_).
 - **What would settle it:** A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.23117 finds that other collision data prefer the larger cross-sections, favouring CMD-3, but says better formalism is needed. No agreed source of the mismatch was found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.23117](https://arxiv.org/abs/2612.23117), [2603.12929](https://arxiv.org/abs/2603.12929), [2607.06352](https://arxiv.org/abs/2607.06352), [2601.11966](https://arxiv.org/abs/2601.11966), [2603.03835](https://arxiv.org/abs/2603.03835)
 
 <a id="q0659"></a>
 ### Q0659 · Can quark matter appear in light neutron stars without breaking nuclear theory?

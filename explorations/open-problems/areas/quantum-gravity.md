@@ -573,134 +573,152 @@
 <a id="q0385"></a>
 ### Q0385 · Can gravity's low-energy infinities be stripped out at every level of precision?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Collision calculations with massless gravitons give infinite answers from very low-energy gravitons. It is thought that these infinities factor out as one simple exponential, leaving a finite remainder. This has been checked only at the first quantum correction: does it hold at all orders?
 - **In the authors' words:** "The result mentioned above has only been verified rigorously up to one-loop order" ... "Verifying it for all loop orders is a computationally challenging task that remains open for future investigation" [2308.16807](https://arxiv.org/abs/2308.16807) (2023), Setup and Strategy.
 - **What would settle it:** A proof by induction over the number of loops, or a two-loop example where the factorisation fails.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1101.1524 and 1109.0270 argue to all orders that gravity's infrared infinities exponentiate from one loop, for wide-angle scattering. The source still calls all orders open for its own decomposition with general matter. Looked on 2026-12-26.
+- **Later papers opened:** [2308.16807](https://arxiv.org/abs/2308.16807), [1101.1524](https://arxiv.org/abs/1101.1524), [1109.0270](https://arxiv.org/abs/1109.0270), [2601.05951](https://arxiv.org/abs/2601.05951), [2611.15921](https://arxiv.org/abs/2611.15921)
+- **Note from the check:** A large part of the answer is older than the source..
 
 <a id="q0401"></a>
 ### Q0401 · Do two routes to quantum gravity in three dimensions agree?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Three-dimensional gravity can be obtained by simplifying a six-dimensional theory. The two agree classically, but in the quantum theory the discarded parts can still contribute. Do the first quantum corrections match?
 - **In the authors' words:** "The reduction from 6D to 3D is a consistent truncation of the classical theory only" ... "It would be interesting to compare the quantum Kodaira-Spencer (BCOV) theory of" [2612.21964](https://arxiv.org/abs/2612.21964) (2026), Summary.
 - **What would settle it:** A one-loop calculation on both sides, compared through a known geometric quantity called torsion.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for one-loop tests of the six-dimensional origin of three-dimensional gravity. 2608.19309 matches the classical actions only. Looked on 2026-12-26.
+- **Later papers opened:** [2608.19309](https://arxiv.org/abs/2608.19309), [2512.03142](https://arxiv.org/abs/2512.03142)
+- **Note from the check:** Same source as Q0400, and settled by nearly the same calculation..
 
 <a id="q0408"></a>
 ### Q0408 · How do you define conserved charges when gravity waves carry them away?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Far from all matter, gravity has infinitely many symmetries, each of which should have a conserved quantity. Radiation escaping to infinity makes these quantities change and their definition depend on choices. Is there one right definition in the complete theory?
 - **In the authors' words:** "this analysis is complicated by the fact that charges can be radiated away" ... "relies on a choice of asymptotic falloffs and gauge choices and remains an open problem in the full interacting theory" [2203.13022](https://arxiv.org/abs/2203.13022) (2022), Soft theorems and Asymptotic Symmetries.
 - **What would settle it:** A definition of the charges in full gravity that does not depend on arbitrary choices and gives the correct flux balance.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2502.10105 reviews the competing definitions of these charges and adds another. 2604.13362 and 2611.27488 still work on it, and no agreed choice-free definition was found. Looked on 2026-12-26.
+- **Later papers opened:** [2502.10105](https://arxiv.org/abs/2502.10105), [2611.27488](https://arxiv.org/abs/2611.27488), [2604.13362](https://arxiv.org/abs/2604.13362), [2607.25646](https://arxiv.org/abs/2607.25646)
 
 <a id="q0409"></a>
 ### Q0409 · Does gravity's infinite symmetry survive quantum corrections?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At lowest order, graviton emission obeys an infinite set of symmetries. Quantum corrections add logarithms that change the low-energy laws behind them. Is the symmetry broken, deformed into a new one, or kept in a hidden form?
 - **In the authors' words:** "The fate of this infinite-dimensional algebra at loop-level remains an open question" ... "only the leading soft theorem in QED and gravity is all-loop exact while" [2403.13053](https://arxiv.org/abs/2403.13053) (2024), Introduction.
 - **What would settle it:** The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
 - **Also named in:** [1405.1410](https://arxiv.org/abs/1405.1410)
+- **Later papers opened:** [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
+- **Note from the check:** Part of the answer is older than the source..
 
 <a id="q0429"></a>
 ### Q0429 · Are Einstein's gravity and string theory the only simple graviton theories?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** It is conjectured that classical graviton collisions cannot grow too fast with energy. If that is assumed, are the formulas from Einstein's theory and from string theory the only possible ones?
 - **In the authors' words:** "It is also interesting to consider classical S-matrices for gravitons" ... "an important open question is the uniqueness of Einstein gravity and the tree-level superstring amplitudes" [2203.02421](https://arxiv.org/abs/2203.02421) (2022), Unitarity versus Positivity.
 - **What would settle it:** A proof of uniqueness from the growth limit, or a different classical graviton formula that also respects it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for uniqueness of graviton amplitudes from growth limits. 2502.18033 derives string-like or Coon spectra for scalars under extra conditions, and 2408.03362 fixes the closed string only with an extra spectral property. Looked on 2026-12-26.
 - **Also named in:** [2406.03543](https://arxiv.org/abs/2406.03543)
+- **Later papers opened:** [2502.18033](https://arxiv.org/abs/2502.18033), [2408.03362](https://arxiv.org/abs/2408.03362), [2405.10100](https://arxiv.org/abs/2405.10100), [2612.25146](https://arxiv.org/abs/2612.25146)
 
 <a id="q0433"></a>
 ### Q0433 · Exactly how light can a massive graviton be before its theory fails?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If gravitons had a small mass, the theory would only be valid up to some energy. Consistency rules say that the mass cannot be far below that energy, but the first estimate used only some of the rules. What is the exact limit?
 - **In the authors' words:** "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale" ... "it would be interesting to improve that analysis to find sharp bounds on the allowed ratio" [2402.13327](https://arxiv.org/abs/2402.13327) (2024), Discussion.
 - **What would settle it:** The full set of consistency conditions solved numerically for a massive spin-two particle, giving the smallest allowed ratio.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for numerical bounds on a massive graviton using all consistency conditions. No full calculation of the smallest mass ratio was found on INSPIRE or the web. Looked on 2026-12-26.
 
 <a id="q0434"></a>
 ### Q0434 · Can basic principles with gravity limit the masses of light hidden particles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Consistency with gravity seems to restrict what light, feebly interacting particles can exist, which would matter for dark matter searches. The usual arguments fail because the same light particles also change high-energy behaviour. Can a reliable limit still be proved?
 - **In the authors' words:** "whether robust unitarity-based arguments can yield interesting bounds on EFT spectra, such as the masses or relevant interactions of weakly coupled light particles" [2406.07606](https://arxiv.org/abs/2406.07606) (2024), Conclusion.
 - **What would settle it:** A proven limit on the mass or charge of a light particle coupled to gravity that includes its high-energy effect, or an example that evades every such limit.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for gravity positivity bounds with light loops. 2502.10375 and 2603.15755 give bounds under added assumptions, and no limit that includes the light particle's high-energy effect was found. Looked on 2026-12-26.
+- **Later papers opened:** [2502.10375](https://arxiv.org/abs/2502.10375), [2603.15755](https://arxiv.org/abs/2603.15755), [2501.17949](https://arxiv.org/abs/2501.17949), [2604.15235](https://arxiv.org/abs/2604.15235)
 
 <a id="q0436"></a>
 ### Q0436 · Can limits on new physics be made sharp once gravity is included?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In our four dimensions, gravity's long reach makes standard consistency limits infinite. Placing the particles between reflecting walls removes the infinity but mixes many unknown strengths together. Can the walls method be tuned to limit each one separately?
 - **In the authors' words:** "Whether they can isolate a finite set of Wilson coefficients as in flat-space CSDRs remains open" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Low-energy amplitude and EFT bounds.
 - **What would settle it:** A choice of test functions that keeps positivity and isolates a few strengths, or a proof that no such choice exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched the papers citing the source and other finite-gravity bounds. 2611.14595 and 2611.03510 use or extend the area but do not isolate single strengths. Looked on 2026-12-26.
+- **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2611.14595](https://arxiv.org/abs/2611.14595), [2611.03510](https://arxiv.org/abs/2611.03510)
+- **Note from the check:** Same source as Q0437, which needs a similar tool..
 
 <a id="q0437"></a>
 ### Q0437 · How strongly does gravity loosen the limits on light's self-interaction?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Without gravity, basic principles fix the sign of the tiny force between light beams. Gravity should allow a small violation, but in four dimensions the calculation has been infinite. What is the finite allowance once photon polarisation is included?
 - **In the authors' words:** "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts" ... "We leave this construction to future work" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Conclusion.
 - **What would settle it:** A finite inequality for the photon self-interaction strengths with gravity, using positive test functions for all polarisations.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2203.08164 bounds photon strengths with gravity, but in four dimensions the limit depends on an infrared cut-off. No finite version with all polarisations was found. Looked on 2026-12-26.
+- **Later papers opened:** [2203.08164](https://arxiv.org/abs/2203.08164), [2603.15755](https://arxiv.org/abs/2603.15755), [2611.17408](https://arxiv.org/abs/2611.17408), [2404.07254](https://arxiv.org/abs/2404.07254), [2610.19149](https://arxiv.org/abs/2610.19149)
+- **Note from the check:** Same source as Q0436, which needs a similar tool..
 
 <a id="q0495"></a>
 ### Q0495 · Which light particles can exist alongside gravity in a curved universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In anti-de Sitter space, a consistent theory of gravity is the same as a consistent theory on its edge. That makes it possible to test which lists of particles are allowed. What are the limits on their masses and forces once gravity is included?
 - **In the authors' words:** "understand the full set of constraints that the bootstrap imposes on this class of theories" ... "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity" [2202.11012](https://arxiv.org/abs/2202.11012) (2022), Bootstrapping quantum gravity in AdS.
 - **What would settle it:** Numerical or analytic bounds on particle masses and couplings for large curved universes, compared with known string examples.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for bootstrap bounds on spectra with gravity in anti-de Sitter space. 2106.10274 bounds interaction strengths in terms of the heavy gap, not which light particles are allowed. Looked on 2026-12-26.
+- **Later papers opened:** [2106.10274](https://arxiv.org/abs/2106.10274)
 
 <a id="q0499"></a>
 ### Q0499 · Can new symmetries fix the infinities in graviton collisions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Particles that interact by gravity never quite become free, which makes naive collision formulas infinite. Wrapping them in clouds of soft gravitons works poorly for gravity. A newly found symmetry gives another view of these clouds: does it give a consistent description?
 - **In the authors' words:** "further understand the implications of the biform symmetries for the infrared properties of gravity" ... "it would be interesting to understand whether this perspective can help overcome issues with its implementation in the gravitational context" [2612.39790](https://arxiv.org/abs/2612.39790) (2026), Conclusion and Outlook.
 - **What would settle it:** A construction of the particle states using the new symmetry that gives finite graviton collision formulas, or a proof that the old obstacle remains.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2607.16179 classifies dressed gravity states under an enlarged symmetry with logarithmic parts and finds that the space of states factorises. Finite collision formulas built from them were not shown. Looked on 2026-12-26.
+- **Later papers opened:** [2607.16179](https://arxiv.org/abs/2607.16179), [2605.06774](https://arxiv.org/abs/2605.06774), [2612.39790](https://arxiv.org/abs/2612.39790)
 
 <a id="q0509"></a>
 ### Q0509 · Which histories should be summed to describe the birth of the universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Two rival pictures of how the universe began come from the same sum over histories, with different choices of which time intervals to include. The mathematics alone does not fix the choice. Is there a physical principle that does?
 - **In the authors' words:** "To unambiguously determine the contour to be considered, we need some additional physical inputs" ... "We leave such considerations for future work" [2402.09981](https://arxiv.org/abs/2402.09981) (2024), Conclusions.
 - **What would settle it:** A principle, such as normalisable probabilities or stable ripples, that selects one choice and gives a sensible universe.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for principles that select the time contour. 2610.23743 finds runaway solutions that threaten normalisable probabilities; 2607.08815 and 2605.16150 still debate it. Looked on 2026-12-26.
+- **Later papers opened:** [2610.23743](https://arxiv.org/abs/2610.23743), [2607.08815](https://arxiv.org/abs/2607.08815), [2605.16150](https://arxiv.org/abs/2605.16150), [2611.03789](https://arxiv.org/abs/2611.03789), [2612.18844](https://arxiv.org/abs/2612.18844)
 
 <a id="q0510"></a>
 ### Q0510 · How does full quantum gravity repair a series that never settles down?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In three-dimensional gravity, corrections to a simple process form a series that grows without limit. Its growth points to an infinite set of strange geometries. Any complete theory must cancel this breakdown: how do heavy states such as black holes do it?
 - **In the authors' words:** "it is an open problem to specify the precise mechanism by which this is accomplished" ... "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs" [2302.12851](https://arxiv.org/abs/2302.12851) (2023), Introduction.
 - **What would settle it:** An explicit complete example in which the heavy states cancel the breakdown, with the pattern they must follow.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for complete examples where heavy states cancel the growth of the three-dimensional gravity series. 2412.04387 rebuilds full correlators for special degenerate operators only. Looked on 2026-12-26.
+- **Later papers opened:** [2412.04387](https://arxiv.org/abs/2412.04387)
+- **Note from the check:** Overlaps with Q0511 (same source)..
 
 <a id="q0526"></a>
 ### Q0526 · Does fixing the volume of spacetime cure the vacuum energy problem?
@@ -710,47 +728,56 @@
 - **The question:** Quantum theory suggests empty space should have a huge energy that would tear the universe apart. In unimodular gravity, where local volume is fixed, that energy seems to drop out. Is the problem truly solved there, or only moved into a starting condition?
 - **In the authors' words:** "the old CC problem remains present in UG as well" ... "the discussion on this topic is not settled and a consensus has not been reached" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Introduction.
 - **What would settle it:** A calculation of how quantum corrections shift the observed dark energy in this theory, with every assumption stated, that both sides can check.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The literature disagrees. 1409.3573 argues that the theory brings nothing new to the problem, while 2511.12897 says tuning of the starting condition remains and proposes a fix. No calculation accepted by both sides was found. Looked on 2026-12-26.
+- **Later papers opened:** [1409.3573](https://arxiv.org/abs/1409.3573), [2301.07641](https://arxiv.org/abs/2301.07641), [2207.08499](https://arxiv.org/abs/2207.08499), [2511.12897](https://arxiv.org/abs/2511.12897), [2603.29918](https://arxiv.org/abs/2603.29918), [2402.00141](https://arxiv.org/abs/2402.00141)
+- **Note from the check:** One side's answer is older than the source..
 
 <a id="q0527"></a>
 ### Q0527 · Could a quantum jolt in dark energy save a tiny universe from collapse?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In one version of gravity, dark energy and the total volume of spacetime cannot both be sharp, much as position and speed cannot in quantum theory. In a tiny universe the jitter in dark energy is huge. Could it make the universe grow large?
 - **In the authors' words:** "it renders small universes inconsistent" ... "It would be interesting to see whether such a small universe, that would quickly collapse in the ordinary GR setting, could grow large due to such fluctuation" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Quantum fluctuations.
 - **What would settle it:** A quantum calculation of a small closed universe in this theory that gives the odds of growing instead of collapsing.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for quantum cosmology with fluctuating Lambda and four-volume. 2209.07914 (older) studies the uncertainty between them, but no odds of growth against collapse for a small closed universe were found. Looked on 2026-12-26.
+- **Later papers opened:** [2209.07914](https://arxiv.org/abs/2209.07914), [2501.17213](https://arxiv.org/abs/2501.17213), [2412.01907](https://arxiv.org/abs/2412.01907)
 
 <a id="q0541"></a>
 ### Q0541 · What are the extra moving parts in twisted-space gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When gravity is described by the twisting of space and then modified, the maths shows more independent motions than Einstein's theory has. What are they, how many are there, and why do they vanish around simple universes?
 - **In the authors' words:** "It is very interesting to study the degrees of freedom in" ... "the precise meaning of the extra degrees of freedom is an open question in the field" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The Einstein-Hilbert Action -- Nonlinear Extensions.
 - **What would settle it:** An agreed count of the independent motions on any background, with a physical meaning for each and a check that none grows out of control.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2405.14184 reports that published counts of the extra motions contradict each other, and 2502.07890 finds only two fields moving around simple universes. No agreed count was found. Looked on 2026-12-26.
+- **Later papers opened:** [2405.14184](https://arxiv.org/abs/2405.14184), [2502.07890](https://arxiv.org/abs/2502.07890), [2410.03422](https://arxiv.org/abs/2410.03422)
+- **Note from the check:** Closely related to Q0542 and Q0543 (same source)..
 
 <a id="q0542"></a>
 ### Q0542 · Is there any healthy twisted-space theory that is truly new?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Gravity can be written using twisting instead of curving. Changed versions tend to be unstable, or turn out to be ordinary curved-space theories in disguise. Is there one that is both healthy and different?
 - **In the authors' words:** "are there any consistent teleparallel modified gravity models that do not have a metric equivalent?" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Modified Gravity.
 - **What would settle it:** An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2406.19355 finds a ghost-free class, but it is equivalent to ordinary scalar-tensor theories. No healthy and inequivalent example, and no theorem against one, was found. Looked on 2026-12-26.
+- **Later papers opened:** [2406.19355](https://arxiv.org/abs/2406.19355), [2609.04448](https://arxiv.org/abs/2609.04448), [2503.18972](https://arxiv.org/abs/2503.18972)
+- **Note from the check:** Closely related to Q0541..
 
 <a id="q0543"></a>
 ### Q0543 · What counts as a singularity if gravity is twisting and not curving?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In Einstein's theory, a singularity is where the paths of falling objects come to a sudden end. In theories built on twisting, the right paths and the right measures of trouble are not agreed. How should a singularity be defined there, and must they still form?
 - **In the authors' words:** "it is not clear whether the Hawking-Penrose theorem would be the same" ... "it is still open as to how a singularity in the context of TG can be defined" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The H_0.
 - **What would settle it:** A definition that does not depend on the choice of frame, followed by a theorem saying when singularities must form.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1909.00018 extends singularity theorems to spaces with twisting. It does not settle the right definition for theories with twisting alone and no curvature. Looked on 2026-12-26.
+- **Later papers opened:** [1909.00018](https://arxiv.org/abs/1909.00018)
+- **Note from the check:** The partial answer is older than the source..
 
 <a id="q0747"></a>
 ### Q0747 · How does gravitational entropy change as an observer's clock gets fuzzier?

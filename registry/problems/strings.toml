@@ -934,10 +934,11 @@ year = 2020
 cites = 9
 settled_by = "Exact formulas for general five-particle and higher collisions and the symmetry group that acts on them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for exact five-particle and higher amplitudes with arbitrary states and their symmetry. 2109.08601 covers residues of tachyon amplitudes, and 2612.18612 only the hard-scattering limit."
+looked = "2026-12-26"
 context = "Can one calculate exactly five-point, six-point and even higher point functions for arbitrary higher spin string states"
+latest = ["2109.08601", "2204.13308", "2412.19640", "2612.18612"]
 
 [[problem]]
 id = "Q0400"
@@ -950,9 +951,11 @@ year = 2026
 cites = 0
 settled_by = "A string calculation that gives the quantum corrections of three-dimensional gravity, or a mismatch in the first one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a string calculation behind the six-dimensional description. 2608.19309 derives the classical three-dimensional action only."
+looked = "2026-12-26"
+latest = ["2608.19309", "2512.03142", "2611.00213", "2404.16830"]
+flag = "Same source as Q0401, and settled by nearly the same calculation."
 
 [[problem]]
 id = "Q0405"
@@ -965,10 +968,11 @@ year = 2024
 cites = 51
 settled_by = "A string-like amplitude with positive probabilities that reduces to the special Galileon at low energy, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2404.11648 gives a closed-string-like formula that reduces to the special Galileon. A search of its text found no check that its probabilities are positive."
+looked = "2026-12-26"
 context_after = "The SG inherits all the zeros from the NLSM via the KLT double copy"
+latest = ["2404.11648"]
 
 [[problem]]
 id = "Q0410"
@@ -981,10 +985,11 @@ year = 2022
 cites = 1
 settled_by = "A derivation of the law with quantum corrections in superstring theory for general particles, or a counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for loop-level soft dilaton laws in superstrings. Only the bosonic string result 1907.01036 was found."
+looked = "2026-12-26"
 context_after = "The loop factorization properties for this kind of particle have been derived only in bosonic string theory"
+latest = ["1907.01036"]
 
 [[problem]]
 id = "Q0413"
@@ -997,9 +1002,11 @@ year = 2023
 cites = 93
 settled_by = "A map of all formulas that satisfy causality, positive probabilities and good high-energy behaviour, or a proof that a small set is complete."
 also = ["2406.03543"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Uniqueness of the string formula is shown only with extra assumptions (2605.11084, 2609.29919), while 2607.24922 builds new consistent formulas. No full map was found."
+looked = "2026-12-26"
+latest = ["2605.11084", "2609.29919", "2609.25025", "2607.24922", "2612.00152", "2610.01101"]
+flag = "Overlaps with Q0419 and Q0420."
 
 [[problem]]
 id = "Q0419"
@@ -1012,9 +1019,11 @@ year = 2024
 cites = 54
 settled_by = "A closed formula that reproduces the numerical particle masses and couplings at another corner, or a proof that those corners are inconsistent."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for formulas matching the other corners. 2412.13368 and the source describe them numerically, and no closed formula was found."
+looked = "2026-12-26"
+latest = ["2412.13368", "2406.03543"]
+flag = "Overlaps with Q0413 and Q0420."
 
 [[problem]]
 id = "Q0420"
@@ -1027,10 +1036,12 @@ year = 2024
 cites = 54
 settled_by = "Explicit consistent formulas that sit inside the island away from the string, or an extrapolation or proof that it shrinks to a point."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Several papers derive the open string uniquely from added assumptions (2605.11084, 2609.29919, 2601.11705), and 2610.27084 gives examples against exact extremality. The basic rules alone remain undecided."
+looked = "2026-12-26"
 context = "there can be reasonably good agreement between the dual and primal bounds"
+latest = ["2605.11084", "2609.29919", "2601.11705", "2609.25025", "2610.02124", "2610.27084"]
+flag = "Overlaps with Q0413 and Q0419."
 
 [[problem]]
 id = "Q0435"
@@ -1043,10 +1054,11 @@ year = 2024
 cites = 33
 settled_by = "A one-loop string amplitude in an explicit compact model that matches low-energy theory at one end and shows the predicted high-energy form at the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for one-loop string amplitudes with light particles in compact models. 2612.19003 treats one-loop type II strings at finite energy, but not a compact model with light particles."
+looked = "2026-12-26"
 context = "near the graviton Regge pole that we assumed"
+latest = ["2612.19003"]
 
 [[problem]]
 id = "Q0440"
@@ -1059,10 +1071,12 @@ year = 2022
 cites = 94
 settled_by = "A theory or string set-up whose collisions reproduce the formula, or a consistency test with more particles that rules it out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2207.06426 (older) finds similar pile-ups for strings on a brane in curved space, and 2510.19909 finds a pile-up followed by a continuous range in a gauge theory. Neither reproduces the formula itself."
+looked = "2026-12-26"
 context = "there is a branch cut starting at the accumulation point"
+latest = ["2207.06426", "2510.19909"]
+flag = "Part of the answer is older than the source."
 
 [[problem]]
 id = "Q0442"
@@ -1075,10 +1089,11 @@ year = 2019
 cites = 97
 settled_by = "A proof from the field equations on this class of spaces, or an explicit solution."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for no-go proofs or solutions for classical de Sitter with parallel sources. Nothing found that settles the source's conjecture."
+looked = "2026-12-26"
 context = "There is indeed no known example of such solution"
+latest = ["1902.10093"]
 
 [[problem]]
 id = "Q0443"
@@ -1091,10 +1106,12 @@ year = 2020
 cites = 8
 settled_by = "A global definition of the doubled space that includes backgrounds with any allowed flux, or a proof that it cannot be an ordinary smooth space."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1912.07089 (older) builds the doubled space as a higher bundle that allows general flux, and 2608.09958 gives a global definition for one non-geometric case. Not shown to be one agreed theory covering everything."
+looked = "2026-12-26"
 context_after = "since DFT was introduced to extend supergravity, the impossibility of recovering supergravity poses a problem"
+latest = ["1912.07089", "2204.01783", "2608.09958", "2102.10970"]
+flag = "Part of the answer is older than the source."
 
 [[problem]]
 id = "Q0493"
@@ -1107,9 +1124,10 @@ year = 2022
 cites = 140
 settled_by = "A closed formula that reproduces the known curvature corrections and the exact energies of the dual gluon theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Curvature corrections are now known to third and fourth order (2612.29535, 2612.35480), and 2612.07797 gives the leading part at all orders. No closed formula at any curvature was found."
+looked = "2026-12-26"
+latest = ["2612.29535", "2612.35480", "2612.07797"]
 
 [[problem]]
 id = "Q0508"
@@ -1122,9 +1140,10 @@ year = 2023
 cites = 30
 settled_by = "An exact description of the corrected space that includes these branes and respects all known string symmetries."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the exact metric with NS5-brane corrections. 2309.14440 (older) gives the one-instanton approximation, and nothing complete was found."
+looked = "2026-12-26"
+latest = ["2309.14440"]
 
 [[problem]]
 id = "Q0530"
@@ -1137,9 +1156,10 @@ year = 2026
 cites = 0
 settled_by = "An explicit string construction with both features, or an argument that they cannot occur together."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string models with both the sliced extra dimension and misaligned supersymmetry. Only the source addresses the combination."
+looked = "2026-12-26"
+latest = ["2608.12460"]
 
 [[problem]]
 id = "Q0846"

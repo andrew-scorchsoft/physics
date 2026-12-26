@@ -111,10 +111,11 @@ year = 2026
 cites = 0
 settled_by = "A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for Born-rule violation in neutrino and quark data. Only the source from this month addresses it."
+looked = "2026-12-26"
 context = "All of the cited anomalies involve weak interactions"
+latest = ["2612.40078"]
 
 [[problem]]
 id = "Q0608"
@@ -127,10 +128,12 @@ year = 2016
 cites = 449
 settled_by = "A consistent account that gives one outcome in an expanding universe and predicts a difference in the sky, or a proof that the rival accounts can never be told apart."
 also = ["2308.01383"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for accounts of how quantum fluctuations become one classical sky. Rival proposals exist and no agreed test was found."
+looked = "2026-12-26"
 context_after = "CMB maps bring information about a measurement that had to take place in the early Universe"
+latest = []
+flag = "Partly a question of interpretation, so it may not be settleable by data."
 
 [[problem]]
 id = "Q0721"

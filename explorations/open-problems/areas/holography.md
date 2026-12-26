@@ -650,92 +650,100 @@
 <a id="q0389"></a>
 ### Q0389 · Can every particle state be made by acting at one point on spacetime's edge?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In ordinary conformal theories every quantum state corresponds to an operator placed at a point, which makes them very solvable. A proposed theory living at the light-like edge of flat space lacks a proof of this. Does the correspondence hold there?
 - **In the authors' words:** "Here we do not claim that any state can be represented by a local operator insertion on" ... "Proving or disproving this constitutes an open problem of prime importance" [2311.09869](https://arxiv.org/abs/2311.09869) (2023), Carrollian conformal Ward identities.
 - **What would settle it:** A proof for the theory of massless particles at the edge of flat space, or a state that no local operator can create.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2406.17451 shows the usual correspondence fails for simple Carrollian scalar theories, and 2612.35754 says radial quantisation is unavailable. A general statement for the edge theory dual to massless particles was not found. Looked on 2026-12-26.
+- **Later papers opened:** [2406.17451](https://arxiv.org/abs/2406.17451), [2612.35754](https://arxiv.org/abs/2612.35754), [2610.40878](https://arxiv.org/abs/2610.40878), [2609.31055](https://arxiv.org/abs/2609.31055), [2501.00462](https://arxiv.org/abs/2501.00462), [2604.22745](https://arxiv.org/abs/2604.22745)
 
 <a id="q0390"></a>
 ### Q0390 · What stops the edge theory of flat space from being inconsistent?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In normal conformal theories, demanding that probabilities are positive puts lower limits on certain numbers called scaling dimensions. The theories proposed for the edge of flat space can have negative ones. Is there a matching limit there, and what is it?
 - **In the authors' words:** "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory" ... "whether unitarity imposes any bounds on their scaling dimensions, remains an important open question" [2612.35754](https://arxiv.org/abs/2612.35754) (2026), Discussion.
 - **What would settle it:** A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for unitarity bounds in Carrollian and flat-space edge theories. The source from this month is the latest paper found that raises it. Looked on 2026-12-26.
+- **Later papers opened:** [2612.35754](https://arxiv.org/abs/2612.35754)
 
 <a id="q0441"></a>
 ### Q0441 · Can string theory reproduce an exact result near a wall in a gluon theory?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Put a wall in the most symmetric gluon theory and some quantities, normally zero, take definite values near it. They have been worked out on the gluon side even when symmetry gives no protection. Can the matching string calculation be done for such an unprotected case?
 - **In the authors' words:** "a closed expression has not yet been found except in the case of chiral primaries" ... "an open problem is to perform a string theoretical computation of the one-point function of a non-protected operator" [1810.05697](https://arxiv.org/abs/1810.05697) (2018), Outlook.
 - **What would settle it:** A string calculation of one unprotected value at strong coupling that agrees with the exact gluon-side formula.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for string calculations of unprotected one-point functions at a wall. 2004.09514 gives exact gauge-side results and 2507.15462 more overlaps; no matching string calculation for an unprotected case was found. Looked on 2026-12-26.
+- **Later papers opened:** [2004.09514](https://arxiv.org/abs/2004.09514), [2507.15462](https://arxiv.org/abs/2507.15462)
 
 <a id="q0492"></a>
 ### Q0492 · Is gravity still the square of gluon physics in a curved box?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In flat space, graviton collisions come from squaring gluon collisions, even with some quantum corrections. In the curved space used for holography this has been seen only without quantum corrections. Does it continue to work with them?
 - **In the authors' words:** "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level" ... "the existence of a double copy relation at loop levels is currently a completely open question" [2202.08475](https://arxiv.org/abs/2202.08475) (2022), Open problems.
 - **What would settle it:** A one-loop graviton result in anti-de Sitter space written as a square of gluon results, or a proof that no such form exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for one-loop double copy in anti-de Sitter space in several wordings, on INSPIRE and the web. Only tree-level results turned up. Looked on 2026-12-26.
 
 <a id="q0516"></a>
 ### Q0516 · What is the full answer for the second exact probe of holography?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In the best-understood holographic theory, two averaged quantities can be calculated exactly. The first is known completely, including tiny effects of strings and branes. For the second, only part of the expansion for many colours is understood: what is the whole of it?
 - **In the authors' words:** "Another important open problem is understanding the complete large" ... "non-holomorphic Eisenstein series, we believe that" [2405.10204](https://arxiv.org/abs/2405.10204) (2024), Conclusions.
 - **What would settle it:** A complete expansion with all exponentially small terms that respects the strong-weak symmetry and matches exact values for few colours.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for a complete expansion of the second integrated correlator. 2310.12322 (older than the source) gives any order in inverse colours; exponentially small terms were found only for other correlators, as in 2602.06727. Looked on 2026-12-26.
+- **Later papers opened:** [2310.12322](https://arxiv.org/abs/2310.12322), [2602.06727](https://arxiv.org/abs/2602.06727), [2611.13086](https://arxiv.org/abs/2611.13086)
 
 <a id="q0578"></a>
 ### Q0578 · What do the hidden 'skipped' points in a hot quantum system mean?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In theories with a gravity twin, special values exist where the system's response has no single answer. For energy flow, such points reveal how fast chaos spreads. What do the same points tell us for every other quantity?
 - **In the authors' words:** "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density" ... "This is an interesting and important open question" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Pole-skipping and the complex plane.
 - **What would settle it:** A derivation that links the points for charge, momentum or matter fields to something measurable, or an example showing that no such link exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for the meaning of pole-skipping points outside the energy channel. 2610.31752 still separates universal from non-universal points, and 2512.11024 treats only the stress tensor in one space dimension. Looked on 2026-12-26.
+- **Later papers opened:** [2610.31752](https://arxiv.org/abs/2610.31752), [2512.11024](https://arxiv.org/abs/2512.11024)
 
 <a id="q0579"></a>
 ### Q0579 · Why do two different kinds of spreading hit the same speed limit?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a gravity model of a crystal at low temperature, the crystal's own shifts and its heat spread out at rates tied to chaos by exactly the same number. Is that an accident of the model, or a general rule for strongly interacting matter?
 - **In the authors' words:** "which is the same value as the thermal diffusion in the EXB case" ... "It would be interesting to understand if this is just a coincidence or there is some deeper physics behind" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Bounds on thermal and crystal diffusion.
 - **What would settle it:** A proof that any system with the same low-temperature geometry gives this number, or a variation of the model in which the two numbers differ.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for crystal diffusion bounds tied to chaos. 2104.13084 finds the same lower bound for heat and crystal diffusion with other symmetry breaking and a magnetic field, but only within axion models, with no general proof. Looked on 2026-12-26.
+- **Later papers opened:** [2104.13084](https://arxiv.org/abs/2104.13084)
 
 <a id="q0580"></a>
 ### Q0580 · Can a gravity model fully explain the odd behaviour of strange metals?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** Some metals, including high-temperature superconductors, have an electrical resistance and a response to magnetic fields that change with temperature in unusual ways. Gravity models copy this only if the charges are too few to bend the extra-dimensional space. Does the match survive when they do bend it?
 - **In the authors' words:** "The realisation of strange metal scalings using holography beyond the probe approximation is still an open question" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), The scalings of strange metals.
 - **What would settle it:** A full black hole solution, including the charges' own gravity, that gives these temperature laws together, or a proof that none can.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.22985 builds a black hole model with full back-reaction giving linear resistivity and a quadratic inverse Hall angle together. It holds only in a finite temperature window, not at the lowest temperatures. Recent preprint, unchecked; not withdrawn. Looked on 2026-12-26.
+- **Later papers opened:** [2611.22985](https://arxiv.org/abs/2611.22985)
 
 <a id="q0581"></a>
 ### Q0581 · Why do so many superconductors obey one simple rule, called Homes' law?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?
 - **In the authors' words:** "There is an interesting open problem regarding holographic superconductors" ... "In high-temperature superconductors and some conventional superconductors, there is a universal property called" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Superconductivity.
 - **What would settle it:** A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2112.01153 finds that strong momentum relaxation gives Homes' law together with linear resistivity in one family of gravity models. A general reason for the rule was not found. Looked on 2026-12-26.
+- **Later papers opened:** [2112.01153](https://arxiv.org/abs/2112.01153)
 
 <a id="q0704"></a>
 ### Q0704 · Can a field without its own equation of motion still carry local energy?

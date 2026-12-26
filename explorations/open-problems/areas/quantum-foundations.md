@@ -75,23 +75,25 @@
 <a id="q0503"></a>
 ### Q0503 · Could odd neutrino and quark results mean that quantum probabilities are slightly wrong?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Several experiments on particles changing type disagree with each other. One idea is that the rule for quantum probabilities, the Born rule, fails a little at high energy. If so, why would it show up only where the weak force acts?
 - **In the authors' words:** "All of the cited anomalies involve weak interactions" ... "Why Born violations might affect this sector in particular is, again, a question for future work" [2612.40078](https://arxiv.org/abs/2612.40078) (2026), Conclusion.
 - **What would settle it:** A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for Born-rule violation in neutrino and quark data. Only the source from this month addresses it. Looked on 2026-12-26.
+- **Later papers opened:** [2612.40078](https://arxiv.org/abs/2612.40078)
 
 <a id="q0608"></a>
 ### Q0608 · How did the early universe pick one pattern out of all quantum possibilities?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The seeds of galaxies are thought to be quantum jitters, which describe every possible pattern at once. Yet we see one sky, and there was no observer or laboratory then. What turned possibilities into one actual pattern?
 - **In the authors' words:** "How a single outcome is produced still continues to be an open question, that in cosmology takes the name of" ... "CMB maps bring information about a measurement that had to take place in the early Universe" [1605.01615](https://arxiv.org/abs/1605.01615) (2016), The issue of the quantum to classical transition for inflationary perturbations.
 - **What would settle it:** A consistent account that gives one outcome in an expanding universe and predicts a difference in the sky, or a proof that the rival accounts can never be told apart.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for accounts of how quantum fluctuations become one classical sky. Rival proposals exist and no agreed test was found. Looked on 2026-12-26.
 - **Also named in:** [2308.01383](https://arxiv.org/abs/2308.01383)
+- **Note from the check:** Partly a question of interpretation, so it may not be settleable by data..
 
 <a id="q0721"></a>
 ### Q0721 · Do blurred position measurements explain why six-level quantum systems are special?

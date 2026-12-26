@@ -243,113 +243,125 @@
 <a id="q0446"></a>
 ### Q0446 · Is there a critical point in the map of nuclear matter?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Heating nuclear matter turns it smoothly into a soup of quarks. At higher density the change may become sudden, with a special critical point where the two behaviours meet. Does this point exist, and at what temperature and density?
 - **In the authors' words:** "the location of the critical point on the phase diagram is not known" ... "Even the very existence is not established" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Open problems.
 - **What would settle it:** A controlled calculation from the theory of quarks at moderate density, for example by extrapolating the complex zeros found in lattice data.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Recent estimates conflict: 2611.37783 sees hints near 96 MeV, 2606.28282 gives about 114 MeV, and 2612.03935 finds no clear signal at 108 MeV. No controlled calculation settles it. Looked on 2026-12-26.
+- **Later papers opened:** [2611.37783](https://arxiv.org/abs/2611.37783), [2606.28282](https://arxiv.org/abs/2606.28282), [2612.03935](https://arxiv.org/abs/2612.03935), [2401.08820](https://arxiv.org/abs/2401.08820)
 
 <a id="q0447"></a>
 ### Q0447 · Can dense quark matter be simulated without a fatal cancellation of signs?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Computer simulations of quarks work by random sampling with positive weights. At high density the weights become complex numbers that nearly cancel, and the effort explodes. Is there a method that gets around this for the real theory of quarks?
 - **In the authors' words:** "solving these problems is extremely difficult as long as we work in the framework of the importance sampling" ... "a new approach to the sign problem is needed to solve the open problems regarding the baryonic matter" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Properties of QCD at >m_/2 and the limitation of the simulation methods based on.
 - **What would settle it:** An algorithm whose cost grows mildly with volume and gives checked results in dense matter, first in simpler models with known answers.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for sign-problem methods applied to real dense quark matter. 2604.24290 reviews them, with success only in simpler models or at small density. Looked on 2026-12-26.
+- **Later papers opened:** [2604.24290](https://arxiv.org/abs/2604.24290)
 
 <a id="q0448"></a>
 ### Q0448 · How does cold empty space ignore a small push towards more matter?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Adding a small energy bias in favour of matter should do nothing until it can pay for a whole proton or neutron. In simulations each snapshot reacts much earlier, and only cancellations between snapshots can hide it. How exactly do the cancellations work?
 - **In the authors' words:** "have invented a simple model in which the cancellation does occur" ... "It is not known how the phase is distributed at" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Properties of QCD at >m_/2 and the limitation of the simulation methods based on.
 - **What would settle it:** The distribution of the complex phase in the theory of quarks, or a solvable close relative, showing the cancellation up to the right threshold.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2601.21053 explains the two-flavour isospin case, and baryon bias up to a lower threshold. It says that how cancellations work beyond that remains unknown. Looked on 2026-12-26.
+- **Later papers opened:** [2601.21053](https://arxiv.org/abs/2601.21053)
 
 <a id="q0449"></a>
 ### Q0449 · Is there free quark matter at the heart of a neutron star?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The centre of a neutron star is several times denser than an atomic nucleus. Neutrons may dissolve there into quarks, or other particles may appear. Which phase is present, and how does its pressure depend on density?
 - **In the authors' words:** "Yet another open problem is the phase inside a neutron star" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Open problems.
 - **What would settle it:** A combined analysis of dense-matter theory and star masses, sizes and merger signals that favours one phase decisively.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Papers disagree: 2509.02554 favours quark matter in heavy stars, while 2608.10259 disfavours pure quark cores. No decisive combined analysis was found. Looked on 2026-12-26.
 - **Also named in:** [2305.05515](https://arxiv.org/abs/2305.05515)
+- **Later papers opened:** [2509.02554](https://arxiv.org/abs/2509.02554), [2608.10259](https://arxiv.org/abs/2608.10259), [2611.05362](https://arxiv.org/abs/2611.05362), [2412.20442](https://arxiv.org/abs/2412.20442)
 
 <a id="q0450"></a>
 ### Q0450 · What carries the magnetic current that locks quarks together?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Simulations suggest that empty space acts like a superconductor with electric and magnetic roles swapped, which squeezes the force between quarks into a tube. Something with magnetic charge must be flowing freely. What is it, described precisely?
 - **In the authors' words:** "we do not know yet the dual excitations : we only know that they carry magnetic charge in all abelian projections" [hep-lat/0602011](https://arxiv.org/abs/hep-lat/0602011) (2006), Mechanism of confinement: results and perspectives.
 - **What would settle it:** An explicit field for the magnetic objects, independent of arbitrary choices, that predicts the measured force tube.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2204.11514 and 2405.07221 propose gauge-independent monopole currents and report lattice support. Other proposals (2612.28122, 2601.01928) differ, so no agreed answer was found. Looked on 2026-12-26.
+- **Later papers opened:** [2204.11514](https://arxiv.org/abs/2204.11514), [2405.07221](https://arxiv.org/abs/2405.07221), [2612.28122](https://arxiv.org/abs/2612.28122), [2601.01928](https://arxiv.org/abs/2601.01928)
 
 <a id="q0451"></a>
 ### Q0451 · Are the two great mysteries of the strong force one and the same?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The strong force does two things: it traps quarks, and it gives them most of their effective mass. In simulations both seem to switch off at about the same temperature. Does one cause the other, and how?
 - **In the authors' words:** "The precise mechanism linking the chiral symmetry breaking to the mass generation associated with quark confinement remains a profound open question" [2506.05499](https://arxiv.org/abs/2506.05499) (2025), Abstract or front matter.
 - **What would settle it:** A derivation that shows how one effect sets the scale of the other, tested in lattice versions of the theory where the two can be pulled apart.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2404.02967 and 2509.06190 argue that trapping implies the mass-giving symmetry breaking in theories like the strong force. A link that sets one scale from the other was not found. Looked on 2026-12-26.
+- **Later papers opened:** [2404.02967](https://arxiv.org/abs/2404.02967), [2509.06190](https://arxiv.org/abs/2509.06190)
 
 <a id="q0453"></a>
 ### Q0453 · Does spinning make quark matter melt at a lower or higher temperature?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Off-centre nuclear collisions make a rapidly rotating quark soup. Simple models say that rotation lowers the temperature at which nuclear matter melts, but several large computer simulations suggest the opposite. Which is right, and why do they differ?
 - **In the authors' words:** "differs qualitatively from the results of several lattice studies" ... "The influence of rotation on the QCD transition therefore remains an open question" [2612.40606](https://arxiv.org/abs/2612.40606) (2026), Introduction.
 - **What would settle it:** A calculation with the same edges, boundary conditions and rotation in both approaches that removes or explains the disagreement.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2511.22464 explains the opposite signs by the choice of observer in one holographic model, while 2505.15487 gets the opposite trend on a strong-coupling lattice. The source still calls it open. Looked on 2026-12-26.
+- **Later papers opened:** [2511.22464](https://arxiv.org/abs/2511.22464), [2602.23094](https://arxiv.org/abs/2602.23094), [2505.15487](https://arxiv.org/abs/2505.15487), [2503.17291](https://arxiv.org/abs/2503.17291), [2612.40606](https://arxiv.org/abs/2612.40606)
 
 <a id="q0456"></a>
 ### Q0456 · Do dense nuclear matter and quark matter blend smoothly into each other?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At low temperature, dense nuclear matter and even denser quark matter share the same basic symmetries, so one might turn into the other with no sharp change. Newer arguments, based on how particles behave around vortices, suggest a real boundary. Which is right?
 - **In the authors' words:** "one of the fundamental open questions is whether a boundary between the quark-matter (Higgs) and nuclear-matter (confinement) phases actually exists" [2109.07600](https://arxiv.org/abs/2109.07600) (2021), Phase structure of QCD matter.
 - **What would settle it:** A quantity that must jump between the two phases, computed in a controlled model, or an explicit smooth path between them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Model studies split: 2303.02129 supports a smooth change, 2411.03676 finds a transition only on the vortices, and 2007.08539 argued for a sharp boundary. Not settled for real quark matter. Looked on 2026-12-26.
+- **Later papers opened:** [2303.02129](https://arxiv.org/abs/2303.02129), [2312.16898](https://arxiv.org/abs/2312.16898), [2411.03676](https://arxiv.org/abs/2411.03676), [2007.08539](https://arxiv.org/abs/2007.08539)
 
 <a id="q0457"></a>
 ### Q0457 · Why is empty space in gluon theories always magnetically disordered?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Gluon theories in up to four dimensions seem to exist only in a state where magnetic fields fluctuate wildly at large distances. That disorder is what traps quarks. Why can't there be an ordered version?
 - **In the authors' words:** "the major problem of confinement remains, namely, to understand why pure YM theories with a non-trivial center symmetry in" [2109.07600](https://arxiv.org/abs/2109.07600) (2021), Summary.
 - **What would settle it:** A proof that the disordered state is the only stable one for a gluon theory with this symmetry, starting with three dimensions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for proofs that the disordered state is the only one. 0707.2179 (older) claims a derivation of confinement at all couplings for two colours; I did not establish whether it is accepted. Looked on 2026-12-26.
+- **Later papers opened:** [0707.2179](https://arxiv.org/abs/0707.2179)
 
 <a id="q0488"></a>
 ### Q0488 · How many quark types would stop quarks being trapped?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** With enough kinds of light quark, the strong force would no longer trap them and would look the same at all scales. The smallest such number is disputed between simulations. Can general consistency rules give a firm limit?
 - **In the authors' words:** "Finding better bootstrap constraints on the QCD conformal window is an interesting open problem" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Theories with 3d N.
 - **What would settle it:** A rigorous lower limit on the number of quark types from consistency of the scale-free theory that is close to the lattice estimates.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Bootstrap work bounds related quantities only: 1605.04052 limits the mass exponent for eight flavours. Lattice papers 2611.30669, 2611.18828 and 2608.23674 still give conflicting estimates. Looked on 2026-12-26.
+- **Later papers opened:** [1605.04052](https://arxiv.org/abs/1605.04052), [2005.01721](https://arxiv.org/abs/2005.01721), [2611.30669](https://arxiv.org/abs/2611.30669), [2611.18828](https://arxiv.org/abs/2611.18828), [2608.23674](https://arxiv.org/abs/2608.23674), [2602.14489](https://arxiv.org/abs/2602.14489)
 
 <a id="q0618"></a>
 ### Q0618 · Can tests of electron and neutron roundness expose hidden quark-changing forces?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A force that turns top quarks into charm quarks could explain why matter won over antimatter. Simple estimates say precise tests of how round the electron and neutron are would miss it. Is there a stronger, overlooked effect?
 - **In the authors' words:** "which renders EDM limits irrelevant" ... "It would be interesting to study if there are more efficient paths to EDMs for CPV flavor-changing neutral currents" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Avoiding EDM constraints.
 - **What would settle it:** A full list of the leading quantum effects linking such forces to these tests, with their sizes compared with present limits.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1404.4873 (older) gives a full two-loop calculation of how top-charm-Higgs couplings affect neutron-type dipole moments, with limits. A full list that also covers the electron was not found. Looked on 2026-12-26.
+- **Later papers opened:** [1404.4873](https://arxiv.org/abs/1404.4873), [2608.19651](https://arxiv.org/abs/2608.19651)
+- **Note from the check:** A partial answer is older than the source..
 
 <a id="q0687"></a>
 ### Q0687 · Where do gentle particle collisions end and violent ones begin?

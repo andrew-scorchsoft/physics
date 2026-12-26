@@ -361,10 +361,11 @@ year = 2021
 cites = 268
 settled_by = "A controlled calculation from the theory of quarks at moderate density, for example by extrapolating the complex zeros found in lattice data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Recent estimates conflict: 2611.37783 sees hints near 96 MeV, 2606.28282 gives about 114 MeV, and 2612.03935 finds no clear signal at 108 MeV. No controlled calculation settles it."
+looked = "2026-12-26"
 context = "the location of the critical point on the phase diagram is not known"
+latest = ["2611.37783", "2606.28282", "2612.03935", "2401.08820"]
 
 [[problem]]
 id = "Q0447"
@@ -377,10 +378,11 @@ year = 2021
 cites = 268
 settled_by = "An algorithm whose cost grows mildly with volume and gives checked results in dense matter, first in simpler models with known answers."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for sign-problem methods applied to real dense quark matter. 2604.24290 reviews them, with success only in simpler models or at small density."
+looked = "2026-12-26"
 context = "solving these problems is extremely difficult as long as we work in the framework of the importance sampling"
+latest = ["2604.24290"]
 
 [[problem]]
 id = "Q0448"
@@ -393,10 +395,11 @@ year = 2021
 cites = 268
 settled_by = "The distribution of the complex phase in the theory of quarks, or a solvable close relative, showing the cancellation up to the right threshold."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.21053 explains the two-flavour isospin case, and baryon bias up to a lower threshold. It says that how cancellations work beyond that remains unknown."
+looked = "2026-12-26"
 context = "have invented a simple model in which the cancellation does occur"
+latest = ["2601.21053"]
 
 [[problem]]
 id = "Q0449"
@@ -409,9 +412,10 @@ year = 2021
 cites = 268
 settled_by = "A combined analysis of dense-matter theory and star masses, sizes and merger signals that favours one phase decisively."
 also = ["2305.05515"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Papers disagree: 2509.02554 favours quark matter in heavy stars, while 2608.10259 disfavours pure quark cores. No decisive combined analysis was found."
+looked = "2026-12-26"
+latest = ["2509.02554", "2608.10259", "2611.05362", "2412.20442"]
 
 [[problem]]
 id = "Q0450"
@@ -424,9 +428,10 @@ year = 2006
 cites = 1
 settled_by = "An explicit field for the magnetic objects, independent of arbitrary choices, that predicts the measured force tube."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2204.11514 and 2405.07221 propose gauge-independent monopole currents and report lattice support. Other proposals (2612.28122, 2601.01928) differ, so no agreed answer was found."
+looked = "2026-12-26"
+latest = ["2204.11514", "2405.07221", "2612.28122", "2601.01928"]
 
 [[problem]]
 id = "Q0451"
@@ -439,9 +444,10 @@ year = 2025
 cites = 57
 settled_by = "A derivation that shows how one effect sets the scale of the other, tested in lattice versions of the theory where the two can be pulled apart."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2404.02967 and 2509.06190 argue that trapping implies the mass-giving symmetry breaking in theories like the strong force. A link that sets one scale from the other was not found."
+looked = "2026-12-26"
+latest = ["2404.02967", "2509.06190"]
 
 [[problem]]
 id = "Q0453"
@@ -454,10 +460,11 @@ year = 2026
 cites = 0
 settled_by = "A calculation with the same edges, boundary conditions and rotation in both approaches that removes or explains the disagreement."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2511.22464 explains the opposite signs by the choice of observer in one holographic model, while 2505.15487 gets the opposite trend on a strong-coupling lattice. The source still calls it open."
+looked = "2026-12-26"
 context = "differs qualitatively from the results of several lattice studies"
+latest = ["2511.22464", "2602.23094", "2505.15487", "2503.17291", "2612.40606"]
 
 [[problem]]
 id = "Q0456"
@@ -470,9 +477,10 @@ year = 2021
 cites = 19
 settled_by = "A quantity that must jump between the two phases, computed in a controlled model, or an explicit smooth path between them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Model studies split: 2303.02129 supports a smooth change, 2411.03676 finds a transition only on the vortices, and 2007.08539 argued for a sharp boundary. Not settled for real quark matter."
+looked = "2026-12-26"
+latest = ["2303.02129", "2312.16898", "2411.03676", "2007.08539"]
 
 [[problem]]
 id = "Q0457"
@@ -485,9 +493,10 @@ year = 2021
 cites = 19
 settled_by = "A proof that the disordered state is the only stable one for a gluon theory with this symmetry, starting with three dimensions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for proofs that the disordered state is the only one. 0707.2179 (older) claims a derivation of confinement at all couplings for two colours; I did not establish whether it is accepted."
+looked = "2026-12-26"
+latest = ["0707.2179"]
 
 [[problem]]
 id = "Q0488"
@@ -500,9 +509,10 @@ year = 2018
 cites = 1013
 settled_by = "A rigorous lower limit on the number of quark types from consistency of the scale-free theory that is close to the lattice estimates."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Bootstrap work bounds related quantities only: 1605.04052 limits the mass exponent for eight flavours. Lattice papers 2611.30669, 2611.18828 and 2608.23674 still give conflicting estimates."
+looked = "2026-12-26"
+latest = ["1605.04052", "2005.01721", "2611.30669", "2611.18828", "2608.23674", "2602.14489"]
 
 [[problem]]
 id = "Q0618"
@@ -515,10 +525,12 @@ year = 2025
 cites = 57
 settled_by = "A full list of the leading quantum effects linking such forces to these tests, with their sizes compared with present limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1404.4873 (older) gives a full two-loop calculation of how top-charm-Higgs couplings affect neutron-type dipole moments, with limits. A full list that also covers the electron was not found."
+looked = "2026-12-26"
 context = "which renders EDM limits irrelevant"
+latest = ["1404.4873", "2608.19651"]
+flag = "A partial answer is older than the source."
 
 [[problem]]
 id = "Q0687"
