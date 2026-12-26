@@ -1144,7 +1144,7 @@ no_prediction = "It says what an existing experiment can rule out."
 
 [[idea]]
 id = "T05-130"
-status = "active"
+status = "done"
 title = "Can any gravity that isn't quantum avoid heating matter?"
 claim = "If gravity can only pass classical messages between regions of size a, and Newton's law holds on average between them, a many-atom solid gains at least a fixed number times G hbar/a^3 per kilogram. That holds for noise of any kind: linked to its kicks, with memory, or jumping."
 why = "Linked noise is one of the last ways out of our heat floor. A theorem would cover every theory where gravity isn't quantum, not only Oppenheim's, and would show how far today's data are from settling the question."
@@ -1156,3 +1156,36 @@ helps = ["T04", "T16", "T17", "T18"]
 spotted_in = "T05-113"
 spotted_by = "orchestrating agent, LIGO round"
 spark = "Our heat floor fails if a theory links its noise to its kicks, and 2611.17642 shows one object can then be perfectly quiet. But in a solid every atom has neighbours, so they can't all be quiet at once."
+notes = "explorations/ligo/any-classical"
+verdict = "known"
+outcome = "Stopped. The heating argument was published in 2014 for one model (1404.3214), and Vinante and Ulbricht said in 2021 that it holds for any theory in which gravity carries only classical information, with a above 9 picometres (2109.14980). As we worded it, it's also false: a theory whose pull lags behind atoms' vibrations heats copper far less, and empty space between nuclei owes no heat. A narrower many-body floor survives, for gravity that acts at once with no memory or friction, but nobody has checked its proof. At 50 micrometres, where gravity has been measured, heat limits are 10^19 to 10^20 short and LISA Pathfinder about 10^5 in amplitude. We found no way for many atoms to close that gap."
+prior_check = "Searched on 26 December 2026: papers citing nine of the closest works (INSPIRE), arXiv and the web. 1901.05477 says neutron star temperatures alone can't close the gap for one classical model. 2611.38148 has the LISA Pathfinder figure. We found no earlier many-body floor or slow-message escape for gravity."
+no_prediction = "Nothing here could be observed with any limit we know of."
+
+[[idea]]
+id = "T05-131"
+title = "How fast has Newton's pull been shown to act?"
+claim = "Existing data already force any classical-message gravity to respond in less than about a thousandth of a second, and no experiment constrains it below that."
+why = "Slow messages are the cheapest way for classical gravity to avoid heating matter. A measured speed of response would turn heat limits back into limits on every such theory, or show exactly what they miss."
+first = "List measurements where a moving mass's near pull is timed (calibration masses at gravitational wave detectors, fast rotors, millisecond pulsars in binaries) and turn each into a longest allowed smoothing time."
+kill = "A published limit on the lag of the Newtonian near field that already reaches vibration rates in solids, 10^13 per second."
+closest = "explorations/ligo/any-classical has the slow-message model. 1901.10963 (opened) notes that noise without fast parts weakens heating limits. Not searched further."
+descendant = true
+helps = ["T04", "T16", "T17"]
+spotted_in = "T05-130"
+spotted_by = "LIGO any-classical agent"
+spark = "In scripts/slow.py a smoothing 100 times slower than the atoms' vibration keeps Newton's pull exact at rest, never entangles, and leaves 0.00008 of the heat."
+
+[[idea]]
+id = "T05-132"
+title = "Do two-body noise tests of classical gravity need a third body?"
+claim = "Any test of whether gravity is classical that only watches two bodies move against each other can be passed by a classical theory that shakes everything alike, and adding a third body closes this."
+why = "Several proposals say that quiet relative motion of two masses would prove gravity quantum. If a third body is needed, the designs should change."
+first = "Check whether common shaking is allowed in 2603.26075 and 2611.38148, then find the best shape for three masses with semidefinite programming."
+kill = "The common shaking needed would already have been seen, for example against distant stars or by a freely falling quantum clock, or a published paper already uses three bodies for this reason."
+closest = "2603.26075 (opened) notes that linked noise can ease the loss of entanglement. 2611.38148 (opened) assumes the linked part is small. Not searched further."
+descendant = true
+helps = ["T04", "T17"]
+spotted_in = "T05-130"
+spotted_by = "LIGO any-classical agent"
+spark = "PROOF.md, Proposition 2: relative noise (hbar K)²/L goes to zero as the common noise L grows. For a triangle the least noise stays at 1.00 of 2.79."

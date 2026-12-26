@@ -1,0 +1,48 @@
+G hbar = 7.039e-45 W m^3/kg
+
+1. Shortest a allowed, in picometres, for heat of c G hbar/a^3 per kg: c = 1, 2 (proved), 4.4 (best cut)
+   cold copper, as quoted (10 pW/kg)                                                            1.0e-11 W/kg    8.9   11.2   14.6
+   cold copper, ten times looser                                                                1.0e-10 W/kg    4.1    5.2    6.8
+   Earth, heat not accounted for                                                                3.0e-12 W/kg   13.3   16.7   21.8
+   Neptune, everything it gives off                                                             2.0e-11 W/kg    7.1    8.9   11.6
+   neutron star J2144-3933, under 42,000 K, 13 km, 1.4 suns                                     1.3e-10 W/kg    3.7    4.7    6.1
+   white dwarf by J2222-0137, under 3,000 K, 0.0073 solar radii, 1.05 suns                      7.1e-10 W/kg    2.1    2.7    3.5
+   CUORE, all the cooling power over the 1,520 kg below 10 mK                                   2.6e-09 W/kg    1.4    1.7    2.3
+
+2. The other way: heat owed if a = 50 micrometres
+   G hbar/a^3 = 5.6e-32 W/kg; times 2: 1.1e-31; times 4.4: 2.5e-31
+   cold copper, as quoted (10 pW/kg)                                                            short by 10^19.6 (10^19.9 on the proved floor)
+   cold copper, ten times looser                                                                short by 10^20.6 (10^20.9 on the proved floor)
+   Earth, heat not accounted for                                                                short by 10^19.1 (10^19.4 on the proved floor)
+   Neptune, everything it gives off                                                             short by 10^19.9 (10^20.2 on the proved floor)
+   neutron star J2144-3933, under 42,000 K, 13 km, 1.4 suns                                     short by 10^20.7 (10^21.1 on the proved floor)
+   white dwarf by J2222-0137, under 3,000 K, 0.0073 solar radii, 1.05 suns                      short by 10^21.5 (10^21.8 on the proved floor)
+   CUORE, all the cooling power over the 1,520 kg below 10 mK                                   short by 10^22.0 (10^22.4 on the proved floor)
+   heat limit needed is met only up to a = 9 pm; 50 um is 10^6.7 longer
+
+3. Copper atoms as points, 2.556 angstroms apart: the floor doesn't grow if regions are made smaller
+   c = 2: 8.4e-16 W/kg, below today's 1e-11 by 10^4.1
+   c = 4.6: 1.9e-15 W/kg, below today's 1e-11 by 10^3.7
+   c = 7.1: 3.0e-15 W/kg, below today's 1e-11 by 10^3.5
+   c G hbar/a^3 with c = 2 at a = 1.0e-12: 1.4e-08 W/kg, 5e+06 times more
+   c G hbar/a^3 with c = 2 at a = 4.6e-12: 1.4e-10 W/kg, 5e+04 times more
+
+4. Slow messages: a fraction 3 (rate/w_D)^2 of copper's heat is left (single-stage smoothing)
+   copper Debye rate 4.5e+13 per second
+   lag 1e-11 s: 1.5e-05
+   lag 1e-10 s: 1.5e-07
+   lag 1e-09 s: 1.5e-09
+   lag 1e-06 s: 1.5e-15
+
+5. Force noise. Thermal push 4 k T g M against hbar times Newton's gradient: compare T g with hbar (K/M)/(4k)
+   dense metal: T times damping rate must be below 2.3e-17 K/s
+   levitated silica, 2 pi x 69 nHz at 300 K                                 1.3e-04 K/s, too loud by 10^12.7 in power
+   LISA Pathfinder, noise read as heat (1.7 fm/s^2 for a pair, 1.93 kg)     5.0e-08 K/s, too loud by 10^9.3 in power
+   Pathfinder, only its two cubes held not to entangle: 1.0e-21 m/s^2/rtHz for the pair, short by 10^6.2 in amplitude (and nothing at all if both cubes may shake together)
+
+6. Does size help? pull noise hbar K and thermal noise 4kTgM both grow in step with mass
+      1e-03 kg: needed push noise / mass = 1.3e-39 (same for all)
+      1e+00 kg: needed push noise / mass = 1.3e-39 (same for all)
+      1e+03 kg: needed push noise / mass = 1.3e-39 (same for all)
+      1e+06 kg: needed push noise / mass = 1.3e-39 (same for all)
+   Dense stars: hbar x gradient per mass is larger by the density, 10^13 for a neutron star, but heat per kg at fixed a has no density in it

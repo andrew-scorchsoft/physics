@@ -65,7 +65,9 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
-| Not scored yet | [T05-130 · Can any gravity that isn't quantum avoid heating matter?](explorations/thousand-directions/territories/T05.md#t05-130) | T05-113 | Active |
+| Not scored yet | [T05-130 · Can any gravity that isn't quantum avoid heating matter?](explorations/thousand-directions/territories/T05.md#t05-130) | T05-113 | Done |
+| Not scored yet | [T05-131 · How fast has Newton's pull been shown to act?](explorations/thousand-directions/territories/T05.md#t05-131) | T05-130 | Not started |
+| Not scored yet | [T05-132 · Do two-body noise tests of classical gravity need a third body?](explorations/thousand-directions/territories/T05.md#t05-132) | T05-130 | Not started |
 | Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
 | Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |

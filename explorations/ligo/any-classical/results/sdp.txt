@@ -1,0 +1,14 @@
+heat per region (G hbar m/a^3)   one cut: SDP, formula   every cut: SDP   local-measurement model
+pair         2.00000 2.00000   2.00000   2.00000
+row of 3     1.88562 1.88562   2.18581   2.28652
+triangle     1.94485 1.94485   2.79461   2.91728
+row of 4     2.21975 2.21975   2.41427   2.42819
+tetrahedron  1.81066 1.81066   3.54874   3.62132
+row of 5     2.17333 2.17333   2.47216   2.51312
+cube of 8    3.03007 3.03007   3.76142   3.91740
+
+Heat per region when a common shaking of every body is free and uncounted:
+pair         0.00017
+triangle     1.00026
+tetrahedron  2.18560
+cube of 8    3.43045
