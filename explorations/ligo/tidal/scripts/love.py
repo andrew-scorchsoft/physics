@@ -6,6 +6,7 @@ if not os.path.exists(_so) or os.path.getmtime(_so)<os.path.getmtime(_src): subp
 _l=ctypes.CDLL(_so); _D=ctypes.POINTER(ctypes.c_double)
 _l.star.argtypes=[ctypes.c_int,_D,_D,_D,ctypes.c_double,ctypes.c_double,_D]; _l.star.restype=ctypes.c_int
 _l.lam_from.argtypes=[ctypes.c_double]*2; _l.lam_from.restype=ctypes.c_double
+def set_slow(on): _l.set_slow(int(on))   # stability rule used from now on: slow or fast phase conversion
 def star(p,e,k,pc,tol=1e-9):
     """Layers from the surface inwards. Returns dict or None. Units G=c=1."""
     a=[np.ascontiguousarray(x,dtype=float) for x in (p,e,k)]; o=np.zeros(9)

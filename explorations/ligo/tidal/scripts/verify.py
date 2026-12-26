@@ -1,4 +1,4 @@
-"""Rerun the main numbers (about a minute). Needs g++, NumPy and SciPy. Give a folder holding the two GW170817 files (README) to add that test."""
+"""Rerun the main numbers (about a minute, two with the data). Needs g++, NumPy and SciPy. Give a folder holding the two GW170817 files (README) to add that test."""
 import sys,os,subprocess
 from love import *; from independent import star2; from anchored import *; import two_branch,least,loophole
 bad=0
@@ -18,5 +18,10 @@ for s,w,v in ((1.,59.0814,2.682),(.5,193.529,17.66)):
 check('   one jump at s=1/3',floor_one(1.4,2.,1/3,RHOS)['L'],469.811,.05)
 r=loophole.scan(1/3,1.,2.); check('   heaviest second-branch star at s=1/3 (suns)',r[1],.4715,.01); check('   least Lambda on it',r[2],28.36,.3)
 r=floor_two(.9,2.,1.,1.1*RHOS); check('T15 idea: 0.9 suns, nuclear matter to 1.1 saturation, s=1 (claimed at least 150)',r['L'],2.532,.02)
+import caps
+for rm,w in ((1.,.3945),(1.5,.5818)): check(f'critical cap, fast, SLy to {rm} x saturation (referee 0.395, 0.58)',caps.fast_cap('SLy',rm),w,.002)
+check('critical cap, fast, MS1 to 1 x saturation',caps.fast_cap('MS1',1.),.3719,.002)
+set_slow(1); S=caps.Mat('SLy',1.,1/3); r=caps.slow_least(S,1.4); check('slow phase changes, s=1/3, SLy to saturation: Lambda at 1.4 suns',r['L'],37.94,.05); check('   radius in km',r['R']*caps.KMU,9.71,.02)
+check('critical cap, slow',caps.slow_cap('SLy',1.),.2315,.001); set_slow(0); check('   least cap for 2 suns, the same',caps.least_cap('SLy',1.),.2315,.001)
 if len(sys.argv)>1: subprocess.check_call([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'gw170817.py'),sys.argv[1]])
 print('all checks passed' if not bad else f'{bad} FAILED'); sys.exit(bool(bad))

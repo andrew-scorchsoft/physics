@@ -8,6 +8,8 @@
 using namespace std;
 static const double P4=4*M_PI;
 struct L{double p,e,k,h;};
+static int slow=0; // 0: fast phase conversion at jumps, 1: slow (matter doesn't cross the interface)
+extern "C" void set_slow(int s){slow=s;}
 static inline void eos(const L&l,double h,double&p,double&e){double t=expm1((1+l.k)*(h-l.h))*(l.e+l.p)/(1+l.k);p=l.p+t;e=l.e+l.k*t;}
 static void f(const L&l,double h,const double*a,double*d){
   double p,e;eos(l,h,p,e);double u=a[0],V=a[1],y=a[2],X=a[3];
@@ -24,7 +26,7 @@ extern "C" double lam_from(double C,double y){
   // below C=0.02 the exact form loses digits; not used there in this work
   return 16./15*b*b*A/D;}
 extern "C" int star(int n,const double*p,const double*e,const double*k,double pc,double tol,double*out){
-  static thread_local L l[64];double h=0;int c=0;
+  if(n>512)return 1; static thread_local L l[512];double h=0;int c=0;
   for(int i=0;i<n;i++){ if(i)h=l[i-1].h+log1p((1+l[i-1].k)*(p[i]-l[i-1].p)/(l[i-1].e+l[i-1].p))/(1+l[i-1].k);
     l[i]={p[i],e[i],k[i],h}; if(p[i]<pc)c=i;}
   double hc=l[c].h+log1p((1+l[c].k)*(pc-l[c].p)/(l[c].e+l[c].p))/(1+l[c].k),pp,ec;
@@ -46,7 +48,8 @@ extern "C" int star(int n,const double*p,const double*e,const double*k,double pc
     double u=a[0],V=a[1],pb=l[i].p,E=1/(1-2*u*V),g=u*(V+P4*pb)*E,v=u*V;
     double eo=i?l[i-1].e+l[i-1].k*(pb-l[i-1].p):0.,de=l[i].e-eo;
     a[2]-=P4*u*de/(v+P4*u*pb);
-    if(ok&&i){double w=P4*u*(l[i].e+pb),J=a[3]*w/(g-a[3]);double wo=P4*u*(eo+pb);if(J<=0&&a[3]<g)ok=false;
+    if(ok&&i&&slow){a[3]*=(l[i].e+pb)/(eo+pb);} // displacement and Lagrangian pressure change both continuous
+    else if(ok&&i){double w=P4*u*(l[i].e+pb),J=a[3]*w/(g-a[3]);double wo=P4*u*(eo+pb);if(J<=0&&a[3]<g)ok=false;
       a[3]=g*J/(wo+J); if(!(a[3]>0))ok=false; if(!ok)a[3]=0; else mx=min(mx,a[3]);}
     if(i)dh=-min(fabs(dh)+1e-4*(l[i].h-l[i-1].h),l[i].h-l[i-1].h);}
   double R=sqrt(a[0]),C=a[0]*a[1],kk=lam_from(C,a[2])/1.*1.;
