@@ -1,0 +1,7 @@
+xi(rho)-2xi(1) on S^3/Q8, up to orientation sign = -7/8
+eight copies: -7 (odd, so ind_rho(W) is odd)
+eps with kernel <i> 1/8
+all 20 minors non-zero (smooth complete intersection => K3): True
+sigma:(x,y)->(x,-y) free: det A, det B non-zero: -10 -40
+tau:(x,y)->(conj x,conj y): Q1 = |x|^2+|y|^2>0 on real points:  True
+sigma tau: x real, y imaginary: A2(x)-B2(y') definite: True
