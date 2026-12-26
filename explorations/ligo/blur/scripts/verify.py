@@ -54,6 +54,16 @@ ok("least energy over N(k): numerical search against Cauchy-Schwarz", np.exp(s.f
 rng = np.random.default_rng(3); yes("none of 300 random N(k) beats it", min(energy(rng.normal(size=len(knots)).cumsum()) for _ in range(300)) > np.log(lb*.99))
 np.seterr(over="ignore"); yes("planted failure: noise cut off at twice the blur length costs infinite loss", not np.isfinite(T.B.integ(w*np.exp(np.minimum((B.k*37e-6)**2*2, 1e300)))))
 
+# 4b. Which parts of the action make the loss for still matter? alpha T.T - beta (trace T)^2, split at a still wave number along z
+eta = np.diag([-1., 1, 1, 1]); dot = lambda X, Y: np.trace(eta @ X @ eta @ Y.T); tr = lambda X: np.trace(eta @ X)
+still = np.diag([1., 0, 0, 0]); scalar = np.diag([-1., 1, 1, 0])*tr(still)/3; rest = still - scalar    # -1,1,1,0: everything across the wave number
+for al, be in ((1., .1), (1., -.7)):
+    ok("loss for still matter, alpha - beta against 2 alpha/3 + (alpha - 3 beta)/3", al*dot(still, still) - be*tr(still)**2,
+       al*dot(rest, rest) + al*dot(scalar, scalar) - be*tr(scalar)**2, 1e-12)
+    ok("       its scalar share against (alpha - 3 beta)/3", al*dot(scalar, scalar) - be*tr(scalar)**2, (al - 3*be)/3, 1e-12)
+plus, cross = np.diag([0., 1, -1, 0]), np.array([[0., 0, 0, 0], [0, 0, 1, 0], [0, 1, 0, 0], [0, 0, 0, 0]])
+yes("still matter has no overlap with either gravitational wave, so their noise isn't tied to its loss", dot(still, plus) == dot(still, cross) == 0)
+
 # 5. The headline: every blur shape at once, from the saved optimum
 s = json.load(open(os.path.join(T.OUT, "anyshape.json")))
 for t in ("pathfinder", "sodium"):

@@ -1,4 +1,8 @@
  40 steps in k, pathfinder no shape below 3.111e+16 (10^15.94 times the 3.58 allowed), best found 3.114e+16. Its chi-squared rise in the full fit is 9.1
+             the same with R from -10 to 10: no shape below 3.071e+16 (10^15.93), best found 3.071e+16
  40 steps in k, sodium     no shape below 5.803e+04 (10^4.21 times the 3.58 allowed), best found 5.817e+04. Its chi-squared rise in the full fit is 8.5
+             the same with R from -10 to 10: no shape below 5.553e+04 (10^4.19), best found 5.553e+04
 160 steps in k, pathfinder no shape below 2.74e+16 (10^15.88 times the 3.58 allowed), best found 2.741e+16. Its chi-squared rise in the full fit is 9.8
+             the same with R from -10 to 10: no shape below 2.687e+16 (10^15.88), best found 2.687e+16
 160 steps in k, sodium     no shape below 4.297e+04 (10^4.08 times the 3.58 allowed), best found 4.299e+04. Its chi-squared rise in the full fit is 9.0
+             the same with R from -10 to 10: no shape below 4.141e+04 (10^4.06), best found 4.142e+04

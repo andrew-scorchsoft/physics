@@ -1,6 +1,6 @@
 # Log
 
-One agent, 26 December 2026. No git was used by it. No referee yet.
+One agent, 26 December 2026. No git was used by it. One AI referee has since checked it (see "After the referee").
 
 ## Plan, before any numbers
 
@@ -55,6 +55,27 @@ Searched arXiv's listing, the web, GitHub and Semantic Scholar's citation lists 
 ## For the referee
 
 1. Does the loss term really shake Pathfinder's cubes at millihertz, in this theory and not only in collapse models? If not, use the sodium figures.
-2. Is the noise in travelling waves tied to the loss for still matter at each wavelength? Everything rests on it.
+2. Is the noise in travelling waves tied to the loss for still matter at each wavelength? Everything rests on it. (Answer: only in the plain theory.)
 3. Is R²/N the right loss when matter is blurred and the noise isn't the same shape?
 4. Is q at most 3.58 the right limit for energy this large and this short in wavelength?
+
+## After the referee
+
+Same day. The report is in [REFEREE.md](REFEREE.md). What I did with each fix:
+
+| Fix | Check | Done |
+| --- | --- | --- |
+| 1. Define N | Redid it. Source strength a, feeling b, true noise n give loss a²/n = R²/N with N = b²n | Yes |
+| 2. The wave part can have its own noise | Split still matter's source by hand and in `verify.py`. 2/3 and 1/3, no overlap with either wave | Yes, and moved to the top of the README |
+| 3. The excess isn't a real energy | My own sum gives the same: 4 x 10^5 times too fast, or a stop within 10^-8 of a Hubble time | Yes |
+| 4. Any shape, even R above 1 or below 0 | Reran the referee's script at 40 steps, and `dual.py` at 160. At most 5% lower | Yes |
+| 5. Credits | Opened all three papers. 2603.29230 has the recoil and limits from both sides. Its text gives the LIGO numbers and its figure 5 shows Pathfinder's | Yes |
+| 6. Where the 27 comes from | Table 11.4 of the thesis: -1.27 at 25 micrometres and -0.886 at 28, so -1 falls near 27. The arXiv paper gives 38.6 and points to a supplement, not opened | Yes |
+| 7. Prediction needs N = R | Agreed. LIGO sees only long waves, so louder short-wave noise lowers the loss at no cost to LIGO | Yes |
+| 8. `classical/README.md` claim 9 | Not my folder. Replacement text sent to the parent session | Passed on |
+
+- **"Any noise function" is still claimed, but only for noise shared by waves and still fields.** Without that the bound says nothing.
+- The 160-step floor for R from -10 to 10, and every change of wording, came after the referee finished. Nobody has rechecked them.
+- 2603.29230 also has a noise model with memory, which has no noise in still fields or in free waves. Our formulas aren't meant for it, and we haven't tested it.
+- The report's cold-atom limit is a referee's claim, being checked. Nothing here uses it.
+- T05-22's own kill test fired. A point with a faint wide tail is spread over more than 0.1 mm and fits the balance as well as Newton does. Two ways: our refit, and the thesis's limits for wide weak forces.

@@ -90,12 +90,15 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 - **PROVED for moving parts, in the fourth referee's wording:** the ceiling holds if the inside starts "in the same state on both paths, uncorrelated with the path". That is true here, because each pair of paths starts at the same place and nothing about the inside marks which path is which. For any other start, the trace norm of the block that links the paths takes the place of the starting contrast. The proof is in the [draft paper](paper/note.pdf).
 - **NUMERICAL:** put into the real experiment, that gives the factor of 640, or 1,850 with the other prior.
 
-**9. NUMERICAL: how much blur would save it.** Suppose gravity itself only feels mass blurred over some distance.
-- The clusters need a blur above about 15 nm.
-- The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise stays white up to X-ray frequencies.
-- [Force tests](https://arxiv.org/abs/2002.11761) allow up to about 39 micrometres for a blur of the form 1/(1 + k^2 l^2); other shapes give other numbers.
+**9. NUMERICAL: how much blur would ease the contradiction.** Suppose gravity itself only feels mass blurred over some distance.
+- The clusters alone need a blur above about 15 nm.
+- Heat in cold matter needs more than about 70 nm, for a Gaussian blur with noise cut off by the same function as the pull.
+- The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise also stays white up to X-ray frequencies.
+- Force tests allow a Gaussian blur of each body up to about 37 micrometres. For a blur of the form 1/(1 + k^2 l^2) the limit is 27 micrometres in Table 11.4 of [Lee's thesis](../../fat-graviton/README.md), and 28 to 31 in our refit.
 
-So a window from about 1 to 39 micrometres survives the limits we checked. This is no longer the local theory, and claim 4 still applies to it.
+**FALSE as first written:** "Force tests allow up to about 39 micrometres for a blur of the form 1/(1 + k^2 l^2)", and "a window from about 1 to 39 micrometres survives the limits we checked". The published 38.6 covers forces that add to gravity as well as ones that weaken it, and blur only weakens it. The window also depends on the shape: 1 to 37 micrometres for a Gaussian, and none for 1/(1 + k^2 l^2).
+
+**Blur alone isn't enough.** If the noise in waves and in still fields shares one strength at each wavelength, as in the plain theory, any blur that passes the force tests leaves the waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. See [blur/](../blur/README.md). One AI referee has checked those numbers, and no specialist has.
 
 ## Why
 
@@ -138,7 +141,7 @@ The authors' [status update of 1 October 2026](https://superposer.substack.com/p
 ## What would keep the theory alive
 
 1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. The authors expect the noise to change with distance. 2605.05375 says so (quoted above), 2511.10738 lists "that the constants of the theory do not run with energy" among assumptions "unlikely to hold", and 2402.17844 suggests that the diffusion may grow at short distances. At one loop, in the gravity sector, [quadratic gravity](https://arxiv.org/abs/1403.4226) changes D by about one part in 10^66 over the 14 powers of ten between them, which is nothing. It would need some stronger effect, worth a factor of about 640. **This is the weakest point of our argument.**
-2. **Gravity blurs mass over 1 to 39 micrometres.** See claim 9.
+2. **Gravity blurs mass, and something also quietens the short waves.** Blur of about 1 to 37 micrometres (Gaussian) passes the laboratory limits in claim 9, but not the wave-energy limit. It also needs one of these: gravitational waves with their own, much weaker noise at short wavelengths, noise that is weaker in travelling waves than in still fields, short waves that die within seconds, waves that don't gravitate, or noise that began only a few hundred years ago. See [blur/](../blur/README.md).
 3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, the comparison fails.
 4. **The noise hasn't been on for the whole history of the universe.** LIGO's limit weakens in proportion.
 5. **The linear theory doesn't hold.** 2605.05375 calls its own bounds "preliminary" for this reason.
