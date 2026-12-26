@@ -1,8 +1,8 @@
 # What does a cosmic conspiracy cost?
 
-*26 December 2026. AI did this work and refereed it. No specialist has checked it.*
+*26 December 2026. AI did this work and refereed it. No specialist has checked it. The paper is [The price of a conspiracy](../../papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf).*
 
-**For pure states, entanglement entropy is exactly the most evidence per copy that Bell tests can ever gather against a local, hidden-variable world. It's also exactly how much a conspiracy would have to know to fake them.** Van Dam, Gill and Grunwald asked in 2003 what this limit might be. We found no earlier answer.
+**For pure states, entanglement entropy is exactly the most evidence per copy that Bell tests can ever gather against a local, hidden-variable world. It's also exactly how much a conspiracy would have to know to fake them.** Van Dam, Gill and Grunwald described this limit in 2003 without giving its value, and we found no earlier answer. The proof needs the two settings to be correlated with each other. For independent settings, the case they preferred, we only have the upper bound.
 
 ## Where it came from
 
@@ -19,10 +19,14 @@ Suppose particles carry hidden instructions, and outcomes are strictly local. To
 | **C** | **Measure N copies of a pure state together, and the most any test can demand, per copy, tends to exactly the entanglement entropy** | PROVED |
 | D | There's a game on d-level entangled pairs that quantum players win with chance tending to 1, and classical players with chance at most d^(-1+o(1)) | PROVED |
 | E | A real experiment's p-value converts into a minimum number of bits | PROVED |
+| **F** | **In a game that needs only Clifford circuits, classical players win with chance at most 7 × 2^(-n/2) on n pairs, and quantum players always win** | The game and the exponential fall: KNOWN, [Bankston, 2022](https://arxiv.org/abs/2212.09933). The explicit bound: PROVED |
+| G | For many copies of a GHZ state the limit is exactly 1 bit per copy, whatever the number of parties | PROVED |
 
 [PROOF.md](PROOF.md) has every step. D is the hard part, and C follows from it.
 
 **Why C matters.** For single pairs, less entanglement can give a *stronger* Bell test, which led people to say that entanglement and nonlocality are different things. C says that for pure states the mismatch fades away once you measure many pairs together.
+
+**Why F matters.** C needs absurd sizes. F has content at tens of pairs. One perfect run with 60 pairs gives 27 bits of evidence, against 2.8 for 60 ideal CHSH tests. Bankston's paper asked for a better bound on this game, and ours comes from the exact fourth moment of stabiliser states and an exact eigenvalue. The catch is that the two players' settings must be correlated, so two independent setting generators can't run it.
 
 **What it says about conspiracies.** Two things, one for each side of the argument.
 
@@ -53,10 +57,11 @@ So a conspiracy behind the quasar test had to be in place almost 8 billion years
 ## Before anyone relies on this
 
 - **D has never been tested at the size where it bites.** Our explicit bound proves 0.22 bits per unit of entanglement at 1,000 units and 0.80 at a million. At any size a computer can handle it says nothing, so it rests on the written proof.
-- **It isn't an experiment.** It needs joint measurements on very many entangled pairs.
+- **C isn't an experiment.** It needs joint measurements on very many entangled pairs. F could be one, but we haven't modelled faults in the circuits.
 - **It doesn't say whether conspiracies are real.** Quantum mechanics and a conspiracy that pays in full predict the same results.
+- **Independent settings are open**, for both C and F.
 - **Mixed states are open.** So is the price for stricter kinds of conspiracy.
-- **Two parts are less checked than the rest:** the reworded corollary, and part 2 of Theorem E, which is the referee's own repair.
+- **A second referee** checked Theorem E part 2, F and G, and the reworded corollary, and found no broken step. [REFEREE-2.md](REFEREE-2.md)
 
 [Who got there first](LITERATURE.md) · [Dead ends](DEAD-ENDS.md) · [Log](LOG.md)
 

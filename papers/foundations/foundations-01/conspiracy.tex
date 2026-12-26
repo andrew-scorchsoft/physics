@@ -45,9 +45,9 @@ Bell tests rule out local hidden variables, unless those variables are correlate
 
 For one pair of particles the price is tiny, 0.046 bits in the usual test. We prove two results about larger tests.
 
-\textbf{1. In the limit of many copies, the price is the entanglement.} For $N$ copies of any pure two-party state with entanglement entropy $S$, some Bell test forces a price of $(1-o(1))NS$ bits. No test forces more than $NS$. This settles, for pure states, the value of a limit that van Dam, Gill and Gr\"unwald defined in 2003.
+\textbf{1. In the limit of many copies, the price is the entanglement.} For $N$ copies of any pure two-party state with entanglement entropy $S$, some Bell test forces a price of $(1-o(1))NS$ bits. No test forces more than $NS$. This gives the value, for pure states, of a many-copy limit described by van Dam, Gill and Gr\"unwald in 2003 and defined by Horodecki and Murta in 2014. It needs the two settings to be correlated with each other. For independent settings we have only the upper bound.
 
-\textbf{2. Large prices don't need exotic measurements.} Bankston~\cite{bankston} gave tests on $n$ entangled qubit pairs that use only Clifford circuits and ordinary readout. Quantum players always win and classical players win exponentially rarely, at a rate that paper leaves open. We prove an explicit bound. For $n=3m$ the classical chance is at most $5\cdot2^{-m}$. One perfect run with 60 pairs has classical chance below $3.6\times10^{-6}$, worth 18 bits. Sixty ideal CHSH tests are worth 2.8 bits on average.
+\textbf{2. Large prices don't need exotic measurements.} Bankston~\cite{bankston} gave tests on $n$ entangled qubit pairs that use only Clifford circuits and ordinary readout. Quantum players always win and classical players win exponentially rarely, at a rate that paper doesn't work out. We prove an explicit one. The classical chance is at most $7\cdot2^{-n/2}$. One perfect run with 60 pairs has classical chance below $6.3\times10^{-9}$, worth 27 bits. Sixty ideal CHSH tests are worth 2.8 bits on average.
 
 \tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. No specialist has reviewed them. The equality between price and evidence (Theorem~1) and the upper bound (Theorem~2) are already published by others~\cite{grudka,hm}. The game in result~2 is Bankston's~\cite{bankston}, and the explicit bound is ours. We found no earlier example of either result as stated, after two searches of arXiv and the web in December 2026, but a search can't rule one out.}
 
@@ -60,7 +60,7 @@ A \emph{local} model has $p_L(ab|xy)=\sum_\lambda r(\lambda)P(a|x,\lambda)Q(b|y,
  C_\mu(p)=\min I(\lambda;XY),\qquad
  E_\mu(p)=\min_{p_L\in\LOC}\sum_{xy}\mu(xy)\,D\big(p(\cdot|xy)\,\|\,p_L(\cdot|xy)\big).
 \]
-The first is the price: the least mutual information in any conspiratorial model that gives $p$ exactly wherever $\mu>0$. The second is the \emph{statistical strength} of van Dam, Gill and Gr\"unwald~\cite{vdgg}, the average evidence per run against the best local model.
+The first is the price: the least mutual information in any conspiratorial model that gives $p$ exactly wherever $\mu>0$. The second is the \emph{statistical strength} of van Dam, Gill and Gr\"unwald~\cite{vdgg}, the average evidence per run against the best local model, here for a given $\mu$.
 
 \thm{Theorem 1} (Grudka et al.~\cite{grudka}, App.~B). \emph{$C_\mu(p)=E_\mu(p)$.}
 
@@ -68,12 +68,12 @@ The first is the price: the least mutual information in any conspiratorial model
 
 Grudka and co-authors state this for contextuality, which includes Bell tests. They don't discuss conspiracies about settings.
 
-\thm{Theorem 2} (Horodecki and Murta~\cite{hm}, Thm~3). \emph{If $p$ comes from local measurements on $\rho$, then $C_\mu(p)\le E_R(\rho)$, the relative entropy of entanglement. For a pure state $E_R=S$.}
+\thm{Theorem 2} (Horodecki and Murta~\cite{hm}, Thm~2). \emph{If $p$ comes from local measurements on $\rho$, then $C_\mu(p)\le E_R(\rho)$, the relative entropy of entanglement. For a pure state $E_R=S$.}
 
 \emph{Proof.} The same measurements on a separable $\sigma$ give a local $p_L$, and measuring can't increase $D(\rho\|\sigma)$. For pure states see~\cite{vp}. \qed
 
 \sub{Which conspiracies this covers}
-We put no restriction on how $\lambda$ and the settings come to be correlated. Hall and Branciard~\cite{hb} compare stricter kinds. For CHSH at the quantum maximum they find 0.046 bits with no restriction, 0.080 if the correlation comes from a common cause, and 2 bits if $\lambda$ fixes the settings outright, which is the kind they call superdeterministic. \textbf{Our lower bounds apply to all of them. Our upper bounds apply only to the unrestricted kind.}
+We put no restriction on how $\lambda$ and the settings come to be correlated. Hall and Branciard~\cite{hb} compare stricter kinds. For CHSH at the quantum maximum they quote 0.046 bits with no restriction, and find 0.080 if the correlation comes from a common cause, and 2 bits if $\lambda$ fixes the settings outright, which is the kind they call superdeterministic. \textbf{Our lower bounds apply to all of them. Our upper bounds apply only to the unrestricted kind.}
 
 \section{A Clifford test with an explicit bound}
 A \emph{stabiliser basis} of $N$ qubits is the joint eigenbasis of a maximal commuting set $L$ of Pauli products, which has $2^N$ elements up to sign, counting the identity. Each of its $2^N$ states $\phi$ gives a sign $s(P)=\langle\phi|P|\phi\rangle=\pm1$ to every $P\in L$. Measuring in such a basis takes one Clifford circuit and an ordinary readout.
@@ -81,18 +81,22 @@ A \emph{stabiliser basis} of $N$ qubits is the joint eigenbasis of a maximal com
 \sub{The game}
 This game is due to Bankston~\cite{bankston}, who treated $m=1$ and a version of $m=n/2$. The referee picks a random set $M$ of $m$ independent commuting Pauli products on $n$ qubits, with all their products, so $|M|=2^m$. They extend $M$ to maximal commuting sets $x$ and $y$, uniformly and independently, and send $x$ to Alice and $y$ to Bob. Each answers with a joint eigenstate of their set. \textbf{They win if they give the same sign to every element of $M$.} Neither is told $M$.
 
-Let $\eps_N=\min\{1,\ \sqrt{15}\,d^{-1/2}\,\tfrac{d+1}{d-1}\}$ with $d=2^N$.
-
-\thm{Theorem 3.} \emph{Players who share $n$ Bell pairs always win. Classical players, with any shared randomness, win with probability at most}
+Let
 \[
- \boxed{\;\omega(n,m)=2^{-m}+(1-2^{-m})\,\eps_{n-m+1}\;}
+ \eps_N=\min\Big\{1,\ \sqrt{15}\,2^{-N/2}\,\frac{2^N+1}{2^N-1}\Big\},\qquad
+ \nu=\frac{2(2^{n-1}-2^{n-m})}{(2^{n-1}-1)(2^{n-m}+1)}\le\frac2{2^{n-m}+1}.
 \]
-\emph{For $n=3m$ this is at most $5\cdot2^{-m}$.}
 
-So one winning run gives about $n/3-2$ bits of evidence, and any conspiracy that copies the quantum players needs at least that many bits about the settings. The bound says nothing when $n-m\le3$.
+\thm{Theorem 3.} \emph{Let $n\ge2$. Players who share $n$ Bell pairs always win. Classical players, with any shared randomness, win with probability at most}
+\[
+ \boxed{\;\omega(n,m)=2^{-m}+(1-2^{-m})\big[\nu+(1-\nu)\,\eps_n\big]\;}
+\]
+\emph{For $n=2m$ this is at most $7\cdot2^{-n/2}$.}
+
+So one winning run gives about $n/2-2.8$ bits of evidence, and any conspiracy that copies the quantum players needs at least that many bits about the settings. The bound says nothing for $n\le4$.
 
 \sub{One state from every basis}
-The proof rests on one fact. A classical player's rule picks one state from every stabiliser basis, and no such choice can be consistent.
+The proof has two parts. The first concerns one player: a classical rule picks one state from every stabiliser basis, and no such choice can be consistent.
 
 \thm{Lemma 4.} \emph{Pick one state $\phi_L$ from every stabiliser basis $L$ of $N$ qubits, in any way. Let $M=\E_L\phi_L-I/d$ and $\mu=\tr M^2$. Then}
 \[
@@ -137,49 +141,70 @@ Multiply by $d$ and divide by $\mu$ to get the first claim. If $\mu\ge(d+1)^{-2}
 
 In words: ask a classical player for the value of a Pauli product twice, each time hidden in a random set of $N$ commuting ones. For large $N$ the two answers agree barely more often than a coin toss would. That is contextuality, close to its largest possible size, in circuits that a classical computer can simulate easily.
 
+\sub{Forgetting everything but the overlap}
+The second part says that sharing $M$ tells the players almost nothing about each other's setting.
+
+\thm{Lemma 6.} \emph{Fix $P\ne I$. Draw a uniform maximal commuting set $x\ni P$, then a uniform $M$ of rank $m$ with $P\in M\subset x$, then a uniform maximal $y\supset M$. If $f$ and $g$ have mean zero, $|\E f(x)g(y)|\le\nu\norm f\norm g$, where $\norm f^2=\E f(x)^2$.}
+
+\emph{Proof.} Divide out $P$. Now $x,y$ are uniform maximal commuting sets on $n-1$ qubits and $M'\subset x\cap y$ is random of rank $m-1$. Given $M'$, $x$ and $y$ are independent with the same distribution. By Cauchy--Schwarz it's enough that $\operatorname{Var}\E(f|M')\le\nu\operatorname{Var}f$.
+
+\emph{One step.} On $N$ qubits, let $p\ne I$ be a random element of $x$, and let $(Tf)(x)=\E[\E(f|p)\,|\,x]$. $T$ is self-adjoint and positive, and its image is spanned by the indicators $F_r(x)=1[r\in x]$. If $r\in x$, then $p=r$ with chance $a=1/(2^N-1)$, and otherwise a random $y\ni p$ contains $r$ with chance $b=1/(2^{N-1}+1)$. If $r\notin x$, then $p$ commutes with $r$ with chance $c=(2^{N-1}-1)/(2^N-1)$, and then $y\ni r$ with chance $b$. So $TF_r=cb+\theta_NF_r$ with
+\[
+ \theta_N=a+b(1-a-c)=\frac{2^N}{(2^N-1)(2^{N-1}+1)} .
+\]
+Apart from constants, every eigenvalue of $T$ is $\theta_N$ or 0, so $\E\operatorname{Var}(f|p)\ge(1-\theta_N)\operatorname{Var}f$.
+
+\emph{Many steps.} Reveal $M'$ one random independent element at a time. Once $p$ is known, what is left is the same problem on $N-1$ qubits. So $\E\operatorname{Var}(f|M')\ge\operatorname{Var}f\prod_N(1-\theta_N)$, with $N$ from $n-m+1$ to $n-1$. The product telescopes:
+\[
+ 1-\theta_N=\frac{2^N+1}{2^N-1}\cdot\frac{2^{N-1}-1}{2^{N-1}+1},\qquad
+ \prod_N(1-\theta_N)=\frac{2^{n-1}+1}{2^{n-1}-1}\cdot\frac{2^{n-m}-1}{2^{n-m}+1}=1-\nu .\qquad\blacksquare
+\]
+
 \sub{Proof of Theorem 3}
 \emph{Quantum.} For Bell pairs, $P\otimes P^{\mathsf T}$ has the value $+1$ for every $P$. Bob measures the transposes and gets Alice's sign for each $P\in M$.
 
-\emph{Classical.} By convexity take deterministic rules $s^A,s^B$. Given $M$, $x$ and $y$ are independent. The signs agree on all of $M$ with probability
+\emph{Classical.} By convexity take deterministic rules with signs $s^A,s^B$. The signs agree on all of $M$ with probability $\E\,2^{-m}\sum_{P\in M}s^A_x(P)s^B_y(P)$. $P=I$ gives $2^{-m}$. The rest is $1-2^{-m}$ times the average over a uniform $P\ne I$, and then $x,M,y$ as in Lemma~6. For fixed $P$, $s^A_x(P)$ has mean $\psi_A(P)$ and variance $1-\psi_A(P)^2$, and the same goes for Bob. So by Lemma~6 the average for that $P$ is at most
 \[
- \E_M2^{-m}\sum_{P\in M}\psi_A(P|M)\,\psi_B(P|M),\qquad \psi_A(P|M)=\E[s^A_x(P)\,|\,x\supset M].
+ |\psi_A\psi_B|+\nu\sqrt{1-\psi_A^2}\sqrt{1-\psi_B^2}\ \le\ \nu+(1-\nu)|\psi_A\psi_B| .
 \]
-$P=I$ gives $2^{-m}$. The rest is $1-2^{-m}$ times the average of $\psi_A\psi_B$ over a random $M$ and a random $P\ne I$ in it. The Clifford group acts transitively on such pairs, so we may draw them another way. Draw $m-1$ random independent commuting products, generating $M'$. Draw a copy $\mathcal C$ of the Pauli group on $N=n-m+1$ qubits that commutes with $M'$ and is independent of it. Draw $P\ne I$ in $\mathcal C$ and let $M=\langle M',P\rangle$. Given $M'$ and $\mathcal C$, a random $x\supset M'$ is a random maximal commuting set $x\cap\mathcal C$ of $\mathcal C$, and $s^A_x$ restricted to it is a rule of the kind in Corollary~5. So the averages of $\psi_A^2$ and $\psi_B^2$ are at most $\eps_N$, and Cauchy--Schwarz bounds the average of $\psi_A\psi_B$. For $n=3m$, $N=2m+1$ and $\eps_N\le\tfrac97\sqrt{15}\,2^{-1/2}\,2^{-m}<4\cdot2^{-m}$. \qed
+Average over $P$, using Cauchy--Schwarz and Corollary~5 with $N=n$. For $n=2m$ the total is at most $2^{-m}\big[1+2+\sqrt{15}\,(1+\tfrac2{4^m-1})\big]$, which is below $7\cdot2^{-m}$ for $m\ge3$. For $m\le2$ the claim is empty. \qed
 
 \sub{Bankston's question}
-Bankston proves that the classical value of the half-overlap game is below $\epsilon^n$ for some $\epsilon<1$, using the general parallel repetition theorem. The paper names that step as ``the limiting factor'' and asks for ``a better way to bound'' the value. Lemma~4 is one.
+Bankston proves that the classical value of the half-overlap game is below $c^n$ for some constant $c<1$, using the general parallel repetition theorem. The paper names that step as ``the limiting factor'' and asks for ``a better way to bound'' the value. Lemma~4 gives one.
 
-\thm{Corollary 6.} \emph{For even $n$, let $(x,y)$ be uniform over pairs of maximal commuting sets that share exactly $n/2$ independent products, and let the players win if they agree on all the shared ones. The classical value is below $8\cdot2^{-n/4}$.}
+\thm{Corollary 7.} \emph{For even $n$, let $(x,y)$ be uniform over pairs of maximal commuting sets that share exactly $n/2$ independent products, and let the players win if they agree on all the shared ones. The classical value is below $6\cdot2^{-n/2}$.}
 
-\emph{Proof.} In our game with $m=n/2$, $x$ and $y$ share nothing beyond $M$ with probability $\prod_{i\le n/2}(1+2^{-i})^{-1}>0.419$. Given that, it is Bankston's game. So the value of that game is at most $\omega(n,n/2)/0.419$, which is below $7.6\cdot2^{-n/4}$ for $n\ge8$. For $n<8$ the claim is empty. \qed
+\emph{Proof.} The win chance is $\E\,2^{-n/2}\sum_{P\in x\cap y}s^A_x(P)s^B_y(P)$. For fixed $P\ne I$, $(x,y)$ is a uniform edge of a graph whose spectral ratio is exactly $2^{-n/2}$~\cite[Prop.~2]{bankston}. Argue as for Theorem~3 with $\nu=2^{-n/2}$. The value is at most $2^{-n/2}\big[1+1+\sqrt{15}(1+\tfrac2{2^n-1})\big]$, which is below $6\cdot2^{-n/2}$ for $n\ge6$. For $n\le4$ the claim is empty. \qed
 
-Corollary~5 also gives a rate for the main inconsistency bound in that paper. If $m_w$ is the chance of the rarer sign for $w$, the average of $m_w(1-m_w)$ is at least $\frac14(1-\eps_n)$. The paper has $\frac14-\epsilon^n$ for some $\epsilon<1$.
+Corollary~5 also gives a rate for the main inconsistency bound in that paper. If $m_w$ is the chance of the rarer sign for $w$, the average of $m_w(1-m_w)$ is at least $\frac14(1-\eps_n)$. That paper has $\frac14-c^n$ for even $n$ and some unspecified constant $c<1$.
 
 \sub{How it compares}
 \includegraphics[width=\linewidth]{evidence.pdf}
 \figcap{1}{Evidence against local models from $n$ noiseless pairs. For the Clifford game we show $\log(1/\omega)$ at the best $m$, using the cubic in Lemma~4. For the magic square we show $\tfrac n2\log\tfrac98$, the most that $n/2$ games can give, played one by one or together. For CHSH we show the exact average.}
 
-The gain over the magic square is a constant factor, about 4 per pair at large $n$, and about 7 over CHSH. It isn't a new kind of growth. The best perfect two-party game we found in print, by exponent per pair, is Lau's~\cite{lau}, with classical value $31/35$ on two pairs. That is 0.088 bits per pair, against our $\tfrac13$ in the limit.
+The gain over the magic square is a constant factor, about 6 per pair at large $n$, and about 11 over CHSH. It isn't a new kind of growth. The best perfect two-party game we found in print, by exponent per pair, is Lau's~\cite{lau}, with classical value $31/35$ on two pairs. That is 0.088 bits per pair, against our $\tfrac12$ in the limit.
 
-Ara\'ujo, Hirsch and Quintino~\cite{ahq} asked how to rule out local models in a \emph{single} run. For a classical chance of $10^{-5}$ they prove that 67{,}683{,}296 pairs are enough, with parallel CHSH games. They conjecture that 113 parallel magic squares would do, which is 226 pairs. Theorem~3 does it with 56 noiseless pairs. Their proved figure leaves some room for noise and ours doesn't. With the rule in Corollary~7, 170 pairs are enough if each suffers an error with probability 1\%, the circuits are perfect and quantum players win 99\% of the time.
+Ara\'ujo, Hirsch and Quintino~\cite{ahq} asked how to rule out local models in a \emph{single} run. For a classical chance of $10^{-5}$ they prove that 67{,}683{,}296 pairs are enough with parallel CHSH games, and 577{,}079 with a Khot--Vishnoi game, which needs a joint measurement on all the pairs. They note that 113 parallel magic squares, or 226 pairs, would do if no better classical strategy exists than the ones they found. Theorem~3 does it with 39 noiseless pairs. Their CHSH figure leaves some room for noise and ours doesn't. If many runs are allowed, 98 perfect magic squares one after another, or 196 pairs, are enough, so in total pairs the gain is about fivefold.
+
+With the rule in Corollary~8 below, 82 pairs are enough if each suffers an error with probability 1\%, the circuits are perfect and quantum players win 99\% of the time.
 
 \textbf{The catch is that the two settings are correlated}, because both contain $M$. The referee's two setting generators must share randomness in advance. Two independent generators can't run this test, though they can run CHSH or the magic square. That matters for closing the locality loophole with independent sources, such as light from opposite sides of the sky.
 
 \sub{Bad pairs}
 Suppose unknown Pauli errors hit at most $t$ of the $n$ pairs. An error flips the signs of the elements of $M$ that anticommute with it, so there are at most $K_t=\sum_{i\le t}\binom ni3^i$ possible patterns of disagreement on $M$. Let the referee accept any of them.
 
-\thm{Corollary 7.} \emph{With this rule classical players win with probability at most $K_t\,\omega(n,m)$.}
+\thm{Corollary 8.} \emph{With this rule classical players win with probability at most $K_t\,\omega(n,m)$.}
 
-\emph{Proof.} For one pattern $e$, a homomorphism from $M$ to $\pm1$, insert $e(P)$ into the sum in the proof of Theorem~3. The term $P=I$ doesn't change, and the same Cauchy--Schwarz step bounds the rest. Add up the patterns. \qed
+\emph{Proof.} Fix one error. It multiplies the term for $P$ in the proof of Theorem~3 by a sign that depends only on $P$. That leaves the term $P=I$ alone, and can't change the bound for any other $P$. There are $K_t$ errors, so add up. \qed
 
-If each pair suffers an error with probability 1\% and the circuits are perfect, 60 pairs still give at least 8.9 bits per run, against 2.5 for CHSH on the same pairs. We haven't modelled faults inside the circuits. A random Clifford circuit on 60 qubits needs many gates, so those faults, and not the pairs, would probably set the limit in practice.
+If each pair suffers an error with probability 1\% and the circuits are perfect, 60 pairs still give at least 16.8 bits per run, against 2.5 for CHSH on the same pairs. We haven't modelled faults inside the circuits. A random Clifford circuit on 60 qubits needs many gates, so those faults, and not the pairs, would probably set the limit in practice.
 
 \section{Many copies: the price is the entanglement}
 Let $P(\rho)$ be the supremum of $C_\mu(p)$ over all finite sets of settings, all $\mu$ and all local measurements on $\rho$.
 
-\thm{Theorem 8.} \emph{For a pure two-party state $\psi$ with entanglement entropy $S$, $P(\psi^{\otimes N})/N\to S$.}
+\thm{Theorem 9.} \emph{For a pure two-party state $\psi$ with entanglement entropy $S$, $P(\psi^{\otimes N})/N\to S$.}
 
-Theorem~2 gives the upper bound. The Clifford game can't give the lower one, since our bound for it reaches only a third of a bit per pair. We need a game where classical players do little better than guess.
+Theorem~2 gives the upper bound. The Clifford game can't give the lower one, since our bound for it reaches only half a bit per pair. We need a game where classical players do little better than guess.
 
 \sub{The game}
 Let $d=2^D$, $T=\mathbb F_2^D$ and $\chi_c(t)=(-1)^{c\cdot t}$. Let $H=\{\chi_c\}$, a subgroup of $\{\pm1\}^d$. The referee draws $u$ uniformly from $\{\pm1\}^d$, independent uniform $c_1,\dots,c_m\in T$, independent standard Gaussians $g_1,\dots,g_m$, and independent signs $f(t)$ equal to $-1$ with probability $\eta$. Put
@@ -188,7 +213,7 @@ Let $d=2^D$, $T=\mathbb F_2^D$ and $\chi_c(t)=(-1)^{c\cdot t}$. Let $H=\{\chi_c\
 \]
 Alice is told the coset $uH$ and Bob $uzH$. They answer with elements $u_A$ and $v_B$ of their cosets. Let $\mathcal L$ be the set of sums $c_J=\sum_{i\in J}c_i$ with $|J|\le q$. They win if $u_Av_B=z\chi_c$ for some $c\in\mathcal L$.
 
-\thm{Theorem 9.} \emph{Let $m=\lceil2^{\sqrt D}\rceil$, $q=\lceil D^{1/4}\rceil$ and $\eta=D^{-1/4}$. As $D$ grows, players who share a maximally entangled state of dimension $d$ can win with probability $1-O(D^{-1/8})$. Classical players win with probability at most $d^{-1+O(D^{-1/4}\log D)}$.}
+\thm{Theorem 10.} \emph{Let $m=\lceil2^{\sqrt D}\rceil$, $q=\lceil D^{1/4}\rceil$ and $\eta=D^{-1/4}$. As $D$ grows, players who share a maximally entangled state of dimension $d$ can win with probability $1-O(D^{-1/8})$. Classical players win with probability at most $d^{-1+O(D^{-1/4}\log D)}$.}
 
 This refines the games of Khot and Vishnoi~\cite{kv} and of Buhrman, Regev, Scarpa and de Wolf~\cite{brsw}, whose quantum players win with chance of order $1/(\ln d)^2$ while classical players win with chance of order $1/d$. There $z$ is pure noise. Here $z$ has hidden structure that a quantum measurement can find.
 
@@ -200,7 +225,7 @@ This refines the games of Khot and Vishnoi~\cite{kv} and of Buhrman, Regev, Scar
  |\lambda_J(S)|\le(1-2\eta)^{|S|}\E_c\Big|\E_g\prod_{t\in S}\sgn G(t)\Big|.
 \end{equation}
 
-\thm{Lemma 10.} \emph{Let $G_1,\dots,G_\ell$ be jointly Gaussian with mean 0, variance 1 and covariances at most $\eps$ in size, where $8e\eps\ell\le1$. Then $|\E\prod\sgn G_t|\le(50\eps\ell)^{\ell/2}$.}
+\thm{Lemma 11.} \emph{Let $G_1,\dots,G_\ell$ be jointly Gaussian with mean 0, variance 1 and covariances at most $\eps$ in size, where $8e\eps\ell\le1$. Then $|\E\prod\sgn G_t|\le(50\eps\ell)^{\ell/2}$.}
 
 \emph{Proof.} Write the covariance as $I+K$, with $\norm K\le\eps\ell\le1/(8e)$. The density relative to independent Gaussians $x$ is $\det(I+K)^{-1/2}\exp(\tfrac12x^{\mathsf T}Mx)$ with $M=K-K(I+K)^{-1}K$. Its entries satisfy $|M_{ts}|\le2\eps$ for $t\neq s$ and $|M_{tt}|\le\eps/7$. Fix the sizes $|x_t|$, average over signs and expand the exponential. A term with $k$ factors survives only if every index appears an odd number of times, so $k\ge\kappa=\lceil\ell/2\rceil$. With $Y=\eps\ell|x|^2$ the sum is at most $Y^\kappa e^Y/\kappa!$, and the diagonal adds at most $e^{\eps|x|^2/14}$. The total exponent is at most $|x|^2/4$, and
 \[
@@ -211,34 +236,38 @@ With $\kappa!\ge(\ell/2e)^\kappa$ and $\det(I+K)^{-1/2}\le(8/7)^{\ell/2}$ the to
 Given the $c_i$, the covariance of $G(s)$ and $G(t)$ is an average of $m$ fair signs. By Hoeffding's inequality all those within $S$ are at most $\eps$ except with probability $\ell^2e^{-m\eps^2/2}$, where $\ell=|S|$. Take $\eps=m^{-1/4}$ and split (\ref{four}) at $\ell_1=D^{-1/4}\ln d$ and $\ell_2=\ln d/(2\eta)$.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item $|S|\le\ell_1$: use $|\lambda_J|\le1$ and the level-$k$ inequality~\cite{odonnell}, $\sum_{|S|\le k}\hat A(S)^2\le d^{-2}(2e\ln d/k)^k$. The contribution is at most $d^{-1}(2eD^{1/4})^{\ell_1}$.
-\item $\ell_1<|S|\le\ell_2$: by Parseval $\sum|\hat A\hat B|\le1/d$, so the contribution is at most the largest $|\lambda_J(S)|$, which by Lemma~10 is $2^{-\Omega(D^{5/4})}$.
+\item $\ell_1<|S|\le\ell_2$: by Parseval $\sum|\hat A\hat B|\le1/d$, so the contribution is at most the largest $|\lambda_J(S)|$, which by Lemma~11 is $2^{-\Omega(D^{5/4})}$.
 \item $|S|>\ell_2$: $|\lambda_J|\le(1-2\eta)^{\ell_2}\le1/d$, so the contribution is at most $1/d$.
 \end{itemize}
 Each $J$ therefore contributes at most $d^{-1+O(D^{-1/4}\log D)}$, and there are at most $(1+m)^q=d^{O(D^{-1/4})}$ choices of $J$. \qed
 
-\sub{Proof of Theorem 8}
-Let $S>0$, fix a small $\delta>0$ and let $D=\lfloor N(S-2\delta)\rfloor$. Each party measures the type of its $N$-copy Schmidt label. The types always agree, and leave a maximally entangled state whose dimension is at least $2^{N(S-\delta)}$ with probability tending to 1~\cite{bbps}. Each cuts the type class into blocks of $2^D$ labels and measures the block. The leftover has probability at most $2^{-\delta N}$. No message is needed. They now play the game of Theorem~9 and win with probability $w\to1$. The settings are the two cosets, and there are finitely many. The referee's other choices depend on the settings but not on the answers or $\lambda$, so a win is a noisy function of settings and answers. By data processing and Theorem~9, with $\omega=2^{-D(1-o(1))}$,
+\sub{Proof of Theorem 9}
+For $S=0$ both sides are 0. Let $S>0$, fix a small $\delta>0$ and let $D=\lfloor N(S-2\delta)\rfloor$. Each party measures the type of its $N$-copy Schmidt label. The types always agree, and leave a maximally entangled state whose dimension is at least $2^{N(S-\delta)}$ with probability tending to 1~\cite{bbps}. Each cuts the type class into blocks of $2^D$ labels and measures the block. The leftover has probability at most $2^{-\delta N}$. No message is needed. They now play the game of Theorem~10 and win with probability $w\to1$. The settings are the two cosets, and there are finitely many. The referee's other choices depend on the settings but not on the answers or $\lambda$, so a win is a noisy function of settings and answers. By data processing and Theorem~10, with $\omega=2^{-D(1-o(1))}$,
 \[
  E_\mu(p)\ge w\log\frac w\omega+(1-w)\log\frac{1-w}{1-\omega}\ge w\log\frac1\omega-1=(1-o(1))\,D .
 \]
 So the lower limit of $P(\psi^{\otimes N})/N$ is at least $S-2\delta$, for every $\delta>0$. \qed
 
 \sub{What it means}
-Van Dam, Gill and Gr\"unwald noticed that less entangled states can give stronger Bell tests, and suggested the oddity might disappear with joint measurements on many copies~\cite[\S VI]{vdgg}. For pure states it does. In the limit, evidence orders pure states exactly as entanglement does. Recent papers show that all distillable states~\cite{bar} become nonlocal with enough copies, and that all pure entangled states can become fully nonlocal~\cite{ren}. Neither gives a rate in bits per copy.
+Van Dam, Gill and Gr\"unwald noticed that less entangled states can give stronger Bell tests, and suggested the oddity might disappear with joint measurements on many copies~\cite[\S VI]{vdgg}. For pure states it does, if the settings may be correlated. Our game needs that, as the Clifford game does. They regarded independent settings as the right choice~\cite[\S IV]{vdgg}, and there the question is still open. In the limit, evidence orders pure states exactly as entanglement does. 
+
+Horodecki and Murta~\cite[Def.~1]{hm} define the same limit with any distribution of settings, and with local operations and classical communication allowed first. Those can't raise $E_R$, so their asymptotic relative entropy of nonlocality is exactly $S$ for every pure state.
+
+Recent papers show that all distillable states~\cite{bar} become nonlocal with enough copies, and that all pure entangled states can become fully nonlocal~\cite{ren}. Neither gives a rate in bits per copy.
 
 For anyone defending measurement dependence, it means there is no discount. A single pair can be faked for 0.046 bits, but the price per copy rises to the full entanglement entropy. For pure states and the unrestricted kind of conspiracy, entanglement entropy \emph{is} the number of bits about the settings that a local world would need, per copy, to look quantum in every possible test.
 
-This is a statement of principle. With the parameters in Theorem~9 the bounds say nothing until $D$ is about 15{,}000. With better parameters the proof gives 0.22 bits per unit of entanglement at $D=1{,}000$ and 0.80 at a million. Theorem~3 is the version with content at small sizes.
+This is a statement of principle. With the parameters in Theorem~10 the bounds say nothing until $D$ is about 12{,}400. With better parameters the proof gives 0.22 bits per unit of entanglement at $D=1{,}000$ and 0.80 at a million. Theorem~3 is the version with content at small sizes.
 
 \sub{Many parties}
-\thm{Theorem 11.} \emph{For $N$ copies of the $k$-party state $(|0\cdots0\rangle+|1\cdots1\rangle)/\sqrt2$, $k\ge2$, the best price per copy against fully local models tends to exactly 1 bit, whatever $k$ is.}
+\thm{Theorem 12.} \emph{For $N$ copies of the $k$-party state $(|0\cdots0\rangle+|1\cdots1\rangle)/\sqrt2$, $k\ge2$, the best price per copy against fully local models tends to exactly 1 bit, whatever $k$ is.}
 
-\emph{Proof.} The equal mixture of $|0\cdots0\rangle$ and $|1\cdots1\rangle$ is fully separable, at relative entropy 1 per copy, and Theorems~1 and~2 carry over. For the lower bound, parties $3,\dots,k$ measure every qubit in the $X$ basis, with no choice of setting. Let $\kappa$ be the sum of their outcome strings. Alice and Bob are left with $2^{-N/2}\sum_t\chi_\kappa(t)|t\rangle|t\rangle$ and play the game of Theorem~9 with $D=N$, scored with $u_Av_B\chi_\kappa$ in place of $u_Av_B$. That undoes the shift caused by $\chi_\kappa$, so the quantum win probability is unchanged. In a local model with deterministic responses $\kappa$ is fixed by $\lambda$, and absorbing $\chi_\kappa$ into Bob's rule gives a strategy for the original game. \qed
+\emph{Proof.} The equal mixture of $|0\cdots0\rangle$ and $|1\cdots1\rangle$ is fully separable, at relative entropy 1 per copy, and Theorems~1 and~2 carry over. For the lower bound, parties $3,\dots,k$ measure every qubit in the $X$ basis, with no choice of setting. Let $\kappa$ be the sum of their outcome strings. Alice and Bob are left with $2^{-N/2}\sum_t\chi_\kappa(t)|t\rangle|t\rangle$ and play the game of Theorem~10 with $D=N$, scored with $u_Av_B\chi_\kappa$ in place of $u_Av_B$. That undoes the shift caused by $\chi_\kappa$, so the quantum win probability is unchanged. In a local model with deterministic responses $\kappa$ is fixed by $\lambda$, and absorbing $\chi_\kappa$ into Bob's rule gives a strategy for the original game. \qed
 
 \section{What real experiments already say}
 A p-value measures evidence against local models in one experiment. It also turns into a statement about conspiracies.
 
-\thm{Theorem 12.} \emph{Suppose the outcomes come from a local rule, with hidden information $\lambda$ that may be correlated with the full list of settings $s$, and suppose the settings alone follow a distribution the test allows. Let $i=\log[q(\lambda,s)/q(\lambda)q(s)]$, whose average is $I(\lambda;s)$. If a valid test returns a p-value $p$ and $n=\lfloor\log(1/p)\rfloor\ge1$, then}
+\thm{Theorem 13.} \emph{Suppose the outcomes come from a local rule, with hidden information $\lambda$ that may be correlated with the full list of settings $s$, and suppose the settings alone follow a distribution the test allows. Let $i=\log[q(\lambda,s)/q(\lambda)q(s)]$, whose average is $I(\lambda;s)$. If a valid test returns a p-value $p$ and $n=\lfloor\log(1/p)\rfloor\ge1$, then}
 \[
  i\ge n-2\log n-0.72-k\quad\text{except with probability at most }2^{-k}.
 \]
@@ -248,33 +277,36 @@ A p-value measures evidence against local models in one experiment. It also turn
 \begin{center}\small
 \begin{tabular}{@{}lccl@{}}\toprule
 Experiment & p-value & Bits & Note\\\midrule
-Rauch et al. 2018~\cite{rauch} & $7.4\times10^{-21}$ & 43 & Settings from ancient quasar light\\
+Rauch et al. 2018~\cite{rauch} & $7.4\times10^{-21}$ & 43 & Pair 1. Settings from ancient quasar light\\
 Giustina et al. 2015~\cite{giustina} & $3.74\times10^{-31}$ & 76 & Photons, detection loophole closed\\
-Handsteiner et al. 2017~\cite{hand} & $3.96\times10^{-33}$ & 82 & Settings from starlight\\
+Handsteiner et al. 2017~\cite{hand} & $3.96\times10^{-33}$ & 82 & Run 2. Settings from starlight\\
 Storz et al. 2023~\cite{storz} & $<10^{-108}$ & 330 & Superconducting circuits\\\bottomrule
 \end{tabular}\end{center}
-The two cosmic tests assume that the photons they detected were a fair sample. Ordinary quantum mechanics explains every row and needs no bits. The bits are the cost of insisting on local outcomes.
+Both cosmic papers also report a second, weaker run, and we show the stronger one, so the 1 in 1,024 doesn't allow for that choice. Both assume that the photons they detected were a fair sample. Ordinary quantum mechanics explains every row and needs no bits. The bits are the cost of insisting on local outcomes.
 
 \section{What was checked, and what is open}
 \sub{Checks}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item A fresh AI referee tried to break Theorems 1, 2, 8 and 9 and Lemma~10, and rewrote Theorem~12. A second one, new to the work, checked Theorems 3, 11 and 12, Lemma~4 and Corollaries 5 and 7. Neither found a broken step.
-\item A third agent was given only the question behind Theorem~8. It reached the same limit with a different game.
-\item We checked the fourth moment in Lemma~4 by listing every stabiliser basis for one, two and three qubits. The most consistent rule found scores 0.822 at two qubits, where the search was exhaustive, and 0.751, 0.521 and 0.365 at three, four and five. The proved limit is 1 up to four qubits and 0.73 at five.
+\item A fresh AI referee tried to break Theorems 1, 2, 9 and 10 and Lemma~11, and rewrote Theorem~13. A second one, new to the work, checked Theorems 12 and 13, Lemma~4, Corollaries 5 and 8 and a weaker Theorem~3. Neither found a broken step.
+\item A third read the finished paper cold and rederived the proofs. It corrected how we described earlier work and showed that Lemma~4 gives a better rate than we had claimed. @@LAST@@
+\item We built the operator in Lemma~6 for two and three qubits and every $m$. Its second eigenvalue matches $\nu$ to six figures.
+\item Another agent was given only the question behind Theorem~9. It reached the same limit with a different game.
+\item We checked the fourth moment in Lemma~4 by listing every stabiliser basis for one, two and three qubits. The most consistent rule found scores 0.822 at two qubits, where the search was exhaustive, and 0.751, 0.521, 0.365 and 0.256 at three to six. The proved limit is 1 up to four qubits, 0.73 at five and 0.50 at six.
 \item Three numerical methods agree on $E_\mu=0.0462738$ bits for CHSH.
 \end{itemize}
-No classical value with $\omega<1$ and $m\ge2$ has been found by direct search, because the smallest such games are too large. The proof is the only evidence there.
+The game itself is too large to search at sizes where the bound has content, so there we rely on the proof.
 
 \sub{Open questions}
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item How consistent can a rule in Lemma~4 really be? If $\eps_N$ falls like $2^{-N}$, the Clifford game gives half a bit per pair, not a third.
+\item Is half a bit per pair the best this game can do? The most consistent rules we found up to six qubits fall roughly like $2^{-N/2}$, the rate in Lemma~4, at about half its size.
 \item Is there a perfect quantum game with evidence close to one bit per pair at reachable sizes?
+\item Is the limit in Theorem~9 still $S$ if the two settings must be independent?
 \item Does the common-cause price also tend to $S$? Our lower bound covers it but our upper bound doesn't.
 \item What is the limit for mixed states? Horodecki and Murta bound it above by the regularised relative entropy of entanglement~\cite{hm}.
 \end{enumerate}
 
 \sub{What would change our mind}
-A classical strategy for the game of Theorem~3 that beats $\omega(n,m)$ would show that the proof is wrong. So would a choice of one state per stabiliser basis that breaks Lemma~4, which a computer can test at five or six qubits.
+A classical strategy for the game of Theorem~3 that beats $\omega(n,m)$ would show that the proof is wrong. So would a choice of one state per stabiliser basis that breaks Lemma~4, which a computer can test at up to about seven qubits.
 
 \sub{Code and records}
 The code, results, referee reports and failed attempts are in the public repository, in \texttt{explorations/price-of-conspiracy/}.
@@ -294,7 +326,7 @@ The code, results, referee reports and failed attempts are in the public reposit
 \bibitem{odonnell} R. O'Donnell, \emph{Analysis of Boolean Functions}, Section 9.5. Cambridge University Press (2014).
 \bibitem{bbps} C. H. Bennett, H. J. Bernstein, S. Popescu and B. Schumacher, \emph{Concentrating partial entanglement by local operations}. \arx{quant-ph/9511030}.
 \bibitem{bar} V. Barizien, N. Brunner, E. Donnadieu and P. Sekatski, \emph{All distillable states are multi-copy Bell nonlocal}. \arx{2612.24527}.
-\bibitem{ren} M. J. Renner, E. P. Lobo, A. Konderak and R. Augusiak, \emph{All pure entangled states can lead to fully nonlocal correlations}. \arx{2604.26605}.
+\bibitem{ren} M. J. Renner, E. P. Lobo, A. Konderak, R. Augusiak and A. Ac\'in, \emph{All pure entangled states can lead to fully nonlocal correlations}. \arx{2604.26605}.
 \bibitem{rauch} D. Rauch et al., \emph{Cosmic Bell test using random measurement settings from high-redshift quasars}. \arx{1808.05966}.
 \bibitem{giustina} M. Giustina et al., \emph{Significant-loophole-free test of Bell's theorem with entangled photons}. \arx{1511.03190}.
 \bibitem{hand} J. Handsteiner et al., \emph{Cosmic Bell test: measurement settings from Milky Way stars}. \arx{1611.06985}.

@@ -15,3 +15,7 @@ All entries 26 December 2026.
 11. **Scope corrected.** Hall and Branciard's paper showed that "superdeterminism" has stricter meanings that cost more. Our ceilings cover only the loosest kind. Logged as T11-103.
 12. **Clifford game (T11-104).** The Pauli game we'd dropped works after all. A fourth-moment bound replaces the second-moment one and gives an explicit limit at every size.
 13. **Second referee.** Checked sections 5 to 7 and the reworded corollary. No broken step, and no cheating strategy. It fixed a rounded number and made us say plainly that the two sides' settings must be correlated. See REFEREE-2.md.
+14. **The game isn't ours.** A second search found that Bankston published it in 2022, with an exponential bound and no rate. We changed every claim to match. The same paper asks for a better bound, and ours is one.
+15. **Paper.** Drafted Foundations 01, "The price of a conspiracy".
+16. **Cold read.** A fourth AI read the finished paper and found no fatal error, but four things to fix. We'd claimed too much about the 2003 question, compared ourselves with a weak rival, cited the wrong theorem number, and used only part of our own lemma.
+17. **Half a bit per pair (Theorem H).** Following that last point, we proved the eigenvalue exactly by revealing the shared set one element at a time. The Clifford game went from a third of a bit to half a bit per pair.

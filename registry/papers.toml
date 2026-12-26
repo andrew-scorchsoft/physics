@@ -211,3 +211,17 @@ verdict = "A computer-assisted proof of one case of a recognised conjecture, for
 builds_on = ["G07"]
 ai = "Claude"
 checks = "Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found."
+
+[[paper]]
+id = "F01"
+title = "The price of a conspiracy"
+date = "2026-12-26"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-01"
+pdf = "the-price-of-a-conspiracy.pdf"
+summary = "How many bits hidden variables must know about the settings to fake quantum entanglement, and a Bell test that makes the number large with simple circuits."
+verdict = "@@V@@"
+builds_on = []
+ai = "Claude"
+checks = "@@C@@"

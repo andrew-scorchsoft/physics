@@ -6,4 +6,4 @@ python3 plots.py
 for i in 1 2 3; do pdflatex -interaction=nonstopmode -halt-on-error conspiracy.tex > build.log; done
 grep -i "overfull\|undefined" build.log || true
 mv conspiracy.pdf the-price-of-a-conspiracy.pdf
-rm -f conspiracy.aux conspiracy.out build.log
+rm -f conspiracy.aux conspiracy.out build.log conspiracy.log

@@ -626,15 +626,45 @@ spark = "For one CHSH pair the common-cause price is nearly double, so either th
 
 [[idea]]
 id = "T11-104"
-status = "active"
+status = "done"
 title = "A one-run Bell test that needs only Clifford operations"
 claim = "Two players share n entangled qubit pairs. Each measures a random set of n commuting Pauli products, and the two sets share m of them. Quantum players always agree on the shared ones. Classical players agree with chance at most 2^-m plus about 4 times 2^-((n-m+1)/2), at every size."
 why = "The many-copy limit in T11-102 needs unrealistic measurements. This would bring large evidence per run down to tens of pairs, with operations that quantum computers already do."
 first = "Bound the average of one state picked from every stabiliser basis, using the exact fourth moment of stabiliser states. Check it by brute force for one, two and three qubits."
 kill = "A choice of one state per stabiliser basis whose average has purity above the bound, for two or three qubits. Or an earlier paper with the same game."
-closest = "unsearched so far. Magic square repeated many times is the obvious rival."
+closest = "Bankston (2212.09933), opened: the same game with an exponential bound but no rate. Araujo, Hirsch and Quintino (2005.13418), opened: single-run Bell tests that need 67.7 million pairs by proof."
+verdict = "held"
+outcome = "The bound is proved and refereed by AI. The game was already published by Bankston in 2022, so what we add is the explicit rate, which that paper asked for."
 descendant = true
 helps = ["T18", "T05"]
 spotted_in = "explorations/price-of-conspiracy"
 spotted_by = "session agent, 26 December 2026"
 spark = "DEAD-ENDS.md there drops this game because a second-moment bound was too weak. The fourth moment is strong enough, because one fixed state per basis can't line up with many Pauli products at once."
+
+[[idea]]
+id = "T11-105"
+title = "Is entanglement still the exact price when the two settings are independent?"
+claim = "For many copies of a pure entangled state, the most Bell evidence per copy is still the entanglement entropy when each side picks its setting independently."
+why = "Van Dam, Gill and Grunwald regarded independent settings as the right case, and it's how careful Bell tests are run. Our proof needs correlated settings."
+first = "Find the best known game with independent settings, large evidence and near-perfect quantum play. Then try to hide the shared part of our game's questions in the outcomes of extra entangled pairs."
+kill = "A proof that independent settings can never extract more than a fixed fraction of the entanglement entropy."
+closest = "Van Dam, Gill and Grunwald (quant-ph/0307125), section IV, which defines both kinds of strength."
+descendant = true
+helps = ["T18"]
+spotted_in = "explorations/price-of-conspiracy"
+spotted_by = "session agent, 26 December 2026"
+spark = "A reviewer noticed that our lower bound uses strongly correlated settings while the 2003 paper prefers independent ones, so its question is only half answered."
+
+[[idea]]
+id = "T11-106"
+title = "Play the Clifford game on a real quantum computer"
+claim = "A current machine can win the hidden-measurement game often enough on 15 to 30 pairs to give more evidence per run than ideal CHSH tests on the same pairs."
+why = "Published Bell tests on quantum computers build up evidence over many runs. Here one run could carry several bits."
+first = "Simulate random Clifford circuits with published gate errors and find the size where the evidence per run peaks. Commit that as a prediction before anyone runs it."
+kill = "Circuit faults push the evidence per run below ideal CHSH at every size, at the best published error rates."
+closest = "Magic square and GHZ games on hardware (2206.12042, 2512.02284). Both use many runs."
+descendant = true
+helps = ["T18"]
+spotted_in = "explorations/price-of-conspiracy"
+spotted_by = "session agent, 26 December 2026"
+spark = "With 1% error per pair and perfect circuits, 60 pairs still give at least 16.8 bits against 2.5 for CHSH, so the question is only what the circuits cost."

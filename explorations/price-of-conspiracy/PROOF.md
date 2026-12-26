@@ -31,7 +31,7 @@ Group the λ by the outcome they give at (x,y). Each group has total weight p_L(
 
 ## 2. Theorem B: no conspiracy costs more than the entanglement (KNOWN)
 
-Horodecki and Murta prove more than this ([1407.6999](https://arxiv.org/abs/1407.6999), Theorem 3), for many copies and with preparation allowed first.
+Horodecki and Murta prove more than this ([1407.6999](https://arxiv.org/abs/1407.6999), Theorem 2), for many copies and with preparation allowed first.
 
 **Theorem B.** *If p comes from local measurements on a state ρ, then C_μ(p) ≤ E_R(ρ), the relative entropy of entanglement. For a pure state that is the entanglement entropy S.*
 
@@ -134,11 +134,13 @@ So the lower limit of P(ψ^{⊗N})/N is at least S - 2δ, for every δ > 0. ∎
 
 The referee's Gaussians are only a way to choose z. The pair (x,y) takes finitely many values, so the settings are finite.
 
+**What it needs.** The two settings in this game are strongly correlated with each other. Van Dam, Gill and Grunwald preferred tests with independent settings, and for those we only have the upper bound. Horodecki and Murta's Definition 1 allows any distribution of settings, and local operations with classical communication first. The theorem gives the value of their quantity for pure states: S.
+
 **Corollary (no discount).** *For every pure entangled ψ and every δ > 0 there are a number of copies N, a finite set of settings with a distribution μ, and measurements by each party on its own N halves, such that any model with local outcomes that matches quantum mechanics there needs I(λ;XY) > (1-δ)NS bits. No measurement on pure states ever needs more than NS.*
 
 This is about average information, and about joint measurements on very many copies. No experiment so far comes near it. A single CHSH pair at the quantum maximum needs only 0.0463 bits.
 
-**How large is "very many"?** With the parameters in Theorem D the bounds say nothing until D is above about 15,000. Better parameters help: `scripts/verify.py` finds a proved 0.22 bits per unit at D = 1,000, 0.51 at 10,000 and 0.80 at a million. This is a statement of principle, not a design for an experiment.
+**How large is "very many"?** With the parameters in Theorem D the bounds say nothing until D is above about 12,400. Better parameters help: `scripts/verify.py` finds a proved 0.22 bits per unit at D = 1,000, 0.51 at 10,000 and 0.80 at a million. This is a statement of principle, not a design for an experiment.
 
 ## 5. Theorem E: turning a real experiment's p-value into bits
 
@@ -221,15 +223,57 @@ For n = 3m, N = 2m+1 and ε_N ≤ √15 · 2^{-m-1/2} · (d+1)/(d-1) ≤ 2.74 ·
 
 **Corollary F4 (Bankston's question).** *For even n, let Z be the game where (x,y) is uniform over pairs of maximal commuting sets that share exactly n/2 independent products, and the players must agree on all the shared ones. Its classical value is below 8 · 2^{-n/4}. Also, for any sign rule on n qubits, if m_w is the chance of the rarer sign for w, the average of m_w(1-m_w) is at least (1 - ε_n)/4.*
 
-**Proof.** In C(n,n/2), given M, x and y are independent random Lagrangians of a space with N' = n/2 qubits. They meet only in 0 with probability Π_{i≤N'} 1/(1+2^{-i}) > 0.4194. Given that, (x,y) has the distribution of Z and the winning rule is the same. So the value of Z is at most ω(n,n/2)/0.4194. Putting in ε_{n/2+1} ≤ √15 · 2^{-(n/2+1)/2}(d+1)/(d-1) gives at most 7.6 · 2^{-n/4} for n ≥ 8, and for n < 8 the claim is empty. The second part is Corollary F2, since ψ² = 1 - 4m_w(1-m_w). ∎
+**Proof.** In C(n,n/2), given M, x and y are independent random Lagrangians of a space with N' = n/2 qubits. They meet only in 0 with probability Π_{i≤N'} 1/(1+2^{-i}) > 0.4194. Given that, (x,y) has the distribution of Z and the winning rule is the same. So the value of Z is at most ω(n,n/2)/0.4194. Putting in ε_{n/2+1} ≤ √15 · 2^{-(n/2+1)/2}(d+1)/(d-1) gives at most 7.6 · 2^{-n/4} for n ≥ 8, and the claim is empty for n ≤ 12. The second part is Corollary F2, since ψ² = 1 - 4m_w(1-m_w). ∎
 
-### 6.3 Noise
+### 6.3 A stronger version: half a bit per pair
+
+The reviewer who read the finished paper cold pointed out that section 6.2 wastes most of Lemma F1. That reviewer combined Corollary F2 on all n qubits with the second eigenvalue of a random walk, found by computer. The proof below is ours, and gives the eigenvalue exactly.
+
+**Lemma H1.** *Fix P ≠ I on n ≥ 2 qubits. Draw a uniform maximal commuting set x containing P, then a uniform M of rank m with P in M and M in x, then a uniform maximal y containing M. If f and g are functions of such sets with mean zero, then |E f(x)g(y)| ≤ ν ‖f‖ ‖g‖, where*
+
+    ν = ν(n,m) = 2(2^{n-1} - 2^{n-m}) / [(2^{n-1} - 1)(2^{n-m} + 1)] ≤ 2/(2^{n-m} + 1).
+
+**Proof.** Divide out P. Now x and y are uniform maximal commuting sets on n-1 qubits, and M' is a random subgroup of x of rank m-1. Given M', x and y are independent with the same distribution, so E f(x)g(y) = E[ E(f|M') E(g|M') ], and it's enough to show Var E(f|M') ≤ ν Var f.
+
+*One step.* Take N qubits and let p be a random element of x other than I. The operator T that sends f to the function x → E[ E(f|p) | x ] is self-adjoint and has no negative eigenvalues. Its image is spanned by the indicators F_r(x) = 1[r in x]. If r is in x, then p = r with chance a = 1/(2^N - 1), and otherwise y contains r with chance b = 1/(2^{N-1}+1). If r isn't in x, then p commutes with r with chance c = (2^{N-1}-1)/(2^N-1), and then y contains r with chance b. So T F_r = cb + θ_N F_r with
+
+    θ_N = a + b(1 - a - c) = 2^N / [(2^N - 1)(2^{N-1} + 1)].
+
+So every eigenvalue of T other than the one for constants is θ_N or 0, and Var E(f|p) ≤ θ_N Var f. In other words E Var(f|p) ≥ (1-θ_N) Var f.
+
+*Many steps.* Reveal M' one random independent element at a time. Once p is known, what's left is the same problem on N-1 qubits. So E Var(f|M') ≥ Var f · Π (1-θ_N), with N running from n-1 down to n-m+1. Since
+
+    1 - θ_N = [(2^N+1)/(2^N-1)] · [(2^{N-1}-1)/(2^{N-1}+1)],
+
+the product telescopes to [(2^{n-1}+1)/(2^{n-1}-1)] · [(2^{n-m}-1)/(2^{n-m}+1)] = 1 - ν. ∎
+
+`scripts/spectral.py` builds the operator for n = 2 and 3 and every m. Its second eigenvalue agrees with ν to six figures.
+
+**Theorem H.** *In the game C(n,m), n ≥ 2, classical players win with probability at most*
+
+    ω(n,m) = 2^{-m} + (1 - 2^{-m}) [ν + (1-ν) ε_n].
+
+*For n = 2m this is at most 7 · 2^{-n/2}.*
+
+**Proof.** Take deterministic players. The signs agree on all of M with probability E 2^{-m} Σ_{P in M} s^A_x(P) s^B_y(P). P = I gives 2^{-m}. The rest is 1 - 2^{-m} times the average over a uniform P ≠ I and then (x,M,y) as in Lemma H1. For fixed P, s^A_x(P) has mean ψ_A(P) and variance 1 - ψ_A(P)², and the same for Bob. So by Lemma H1 the average for that P is at most
+
+    |ψ_A ψ_B| + ν √(1-ψ_A²) √(1-ψ_B²) ≤ ν + (1-ν)|ψ_A ψ_B|,
+
+since √(1-a²)√(1-b²) ≤ 1 - |ab|. Average over P, and use Cauchy-Schwarz and Corollary F2 with N = n. For n = 2m, ω ≤ 2^{-m} [1 + 2 + √15 (1 + 2/(4^m - 1))], which is at most 7 · 2^{-m} for m ≥ 3. For m ≤ 2 the claim is empty. ∎
+
+**Corollary H2 (Bankston's question).** *The half-overlap game of Corollary F4 has classical value below 6 · 2^{-n/2}.*
+
+**Proof.** The win chance is E 2^{-n/2} Σ_{P in x∩y} s^A_x(P) s^B_y(P). For fixed P, (x,y) is a uniform edge of Bankston's graph G_P, whose spectral ratio is 2^{-n/2} (Proposition 2 there). Argue as in Theorem H with ν = 2^{-n/2}. The value is at most 2^{-n/2}(1 + 1 + √15(1 + 2/(2^n - 1))), which is below 6 · 2^{-n/2} for n ≥ 6. For n ≤ 4 the claim is empty. ∎
+
+So a perfect run on n pairs is worth about n/2 - 2.8 bits. At 60 pairs, ω < 6.3 × 10^{-9}, or 27 bits. The numbers are in `results/spectral.txt`, and replace those after Theorem F.
+
+### 6.4 Noise
 
 Suppose at most t of the n pairs are hit by unknown Pauli errors, and everything else works. An error E changes the signs of the elements of M that anticommute with it, so the mismatch between the players, as a map from M to ±1, is one of at most K_t = Σ_{i≤t} C(n,i) 3^i known patterns. Let the referee accept any of them.
 
-**Corollary F3.** *With this rule classical players win with probability at most K_t ω(n,m).*
+**Corollary F3.** *With this rule classical players win with probability at most K_t ω(n,m), for either version of ω.*
 
-**Proof.** For one pattern e, a homomorphism from M to ±1 that depends only on M and the error, Pr(mismatch = e) = E_M 2^{-m} Σ_P e(P) ψ_A(P|M) ψ_B(P|M). The term P = I is unchanged and the rest is bounded by the average of |ψ_A ψ_B|, so by the same Cauchy-Schwarz step it's at most ω(n,m). Add up the patterns. ∎
+**Proof.** For one pattern e, a homomorphism from M to ±1 that depends only on M and the error, Pr(mismatch = e) = E_M 2^{-m} Σ_P e(P) ψ_A(P|M) ψ_B(P|M). The term P = I is unchanged and the rest is bounded by the average of |ψ_A ψ_B|, so by the same Cauchy-Schwarz step it's at most ω(n,m). For Theorem H, fix the error E instead. The sign e(P) then depends only on P, so it can't change the bound for that P. Add up the patterns. ∎
 
 This covers bad pairs, not faults inside the measuring circuits.
 
