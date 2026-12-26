@@ -182,7 +182,7 @@ Count how often a field crosses zero and you know how many fast instabilities th
 
 Two measurements limit both the size of a horizon and how much of its energy is electrical.
 
-**Verdict:** Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right.
+**Verdict:** Answers part of a question from Mohsenvand's 2026 preprint. The paper gives 73.45% to 75.40%. [Later work](explorations/shear-gap) narrows that to 74.7664% to 75.09% for the homogeneous scalar test.
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
@@ -216,6 +216,62 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **AI used:** Claude
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
+
+<a id="g09"></a>
+## G09 · What can finite shear readings tell us about a horizon?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-09/finite-shear-readings-and-horizon-area.pdf) · [Source and files](papers/gravity/gravity-09)
+
+Can two charged horizons obey the same analytic laws and give the same readings, yet have different areas?
+
+**Verdict:** Yes for any list chosen in advance. Fix the law first and almost every triple of exact settings separates unequal areas. Homogeneous scalar stability only.
+
+- **Builds on:** [G06B](PAPERS.md#g06b), [G05](PAPERS.md#g05)
+- **Results:** [R62](RESULTS.md#r62), [R63](RESULTS.md#r63), [R64](RESULTS.md#r64)
+- **AI used:** OpenAI Codex with parallel research and review agents
+- **Checks so far:** Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review.
+
+<a id="g10"></a>
+## G10 · The most compact stable star is made of the stiffest matter
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-10/the-most-compact-stable-star.pdf) · [Source and files](papers/gravity/gravity-10)
+
+Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star.
+
+**Verdict:** A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes.
+
+- **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
+- **Results:** [R72](RESULTS.md#r72)
+- **AI used:** Claude
+- **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
+
+<a id="g11"></a>
+## G11 · How tightly can a gas cloud be packed?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-11/how-tightly-can-a-gas-cloud-be-packed.pdf) · [Source and files](papers/gravity/gravity-11)
+
+If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s.
+
+**Verdict:** A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it.
+
+- **Builds on:** [G08](PAPERS.md#g08)
+- **Results:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
+- **AI used:** Claude
+- **Checks so far:** Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes.
+
+<a id="g12"></a>
+## G12 · How much horizon entropy can shear measurements reveal?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-12/horizon-entropy-from-shear.pdf) · [Source and files](papers/gravity/gravity-12)
+
+Two charged horizons can hide a 3.0689% entropy difference from any chosen finite list of early shear tests. A single longer strain ramp separates them.
+
+**Verdict:** The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. No microscopic realisation or specialist review.
+
+- **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
+- **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
+- **AI used:** OpenAI Codex with parallel research and review agents
+- **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

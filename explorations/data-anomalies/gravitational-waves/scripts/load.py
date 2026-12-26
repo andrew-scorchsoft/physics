@@ -13,7 +13,11 @@ def load(D, split, half):
     S, cal = samples(D, C['name'][C['bbh']])
     inj = dict(np.load(D + '/found.npz'))
     pop = Population(inj, np.exp(np.median(np.log(S['chirp_mass_source']), 1)))
-    return C, S, pop.pe_weights(S), pop, cal
+    p = D + '/calibration_priors.json'
+    prior = json.load(open(p)) if os.path.exists(p) else {}
+    pull = {n: {k: (c[k].mean() - prior[n][k][0]) / prior[n][k][1] for k in c if k in prior[n]}
+            for n, c in cal.items() if prior.get(n)}
+    return C, S, pop.pe_weights(S), pop, pull
 
 
 def fake(pop, runs, rng, n=1):

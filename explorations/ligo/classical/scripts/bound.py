@@ -1,7 +1,7 @@
-"""The headline number. How far do the sodium clusters (2507.21211) and LIGO contradict each other,
+"""The interference number. (Heat in solids, in heat.py, is now the stronger test.) How far do the sodium clusters (2507.21211) and LIGO contradict each other,
 whatever the arrangement of mass inside the cluster?
 
-Theorem (proof in paper/note.tex). Let a rigid body have mass density m >= 0, total mass M, kept
+Theorem (Theorem 2 in paper/note.tex, with its proof). Let a rigid body have mass density m >= 0, total mass M, kept
 inside a ball of radius R and volume V. If the two paths are s > 2R apart, the copies don't touch, so
     int (m(x) - m(x-s))^2 d^3x = 2 int m^2 >= 2 M^2/V        (Cauchy-Schwarz).
 When they're closer than that the integral is at least zero. So over a flight in which the gap
@@ -288,7 +288,7 @@ def figure():
     for k in ("top", "right", "left"): ax.spines[k].set_visible(False)
     ax.tick_params(axis="y", length=0); ax.tick_params(axis="x", labelsize=9, colors=ink)
     fig.tight_layout()
-    fig.savefig(os.path.join(HERE, "../paper/window.pdf"), metadata={"CreationDate": None}); fig.savefig(os.path.join(HERE, "../window.png")); plt.close(fig)
+    fig.savefig(os.path.join(HERE, "../window.png")); plt.close(fig)
 
 
 if __name__ == "__main__":

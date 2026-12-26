@@ -26,6 +26,7 @@ claim,check,result
 4,"SDSS galaxies: weight on own rather than group redshift (0 = group, 1 = own)",0.93
 4,"6dF galaxies: the same coefficient, using own redshift","-5.027, leftover scatter 0.0313 mag (n=7111)"
 4,"6dF galaxies: the same coefficient, using group redshift","-5.032, leftover scatter 0.0245 mag (n=7111)"
+4,"group table, groups holding one SDSS galaxy: the same coefficient","+4.993, leftover scatter 0.0108 mag (n=15834)"
 4,raw SDSS photometry: change of Cosmicflows-4 modulus with log apparent size and log star speed (must be about -5 and +6),+4.98 and -5.41 (n=31711)
 4,"spiral distances against the elliptical distances around them within 20 Mpc, north (SDSS) (should be positive)",slope -0.09 +- 0.05 (n=6241)
 4,"spiral distances against the elliptical distances around them within 20 Mpc, south (6dF) (should be positive)",slope +0.32 +- 0.08 (n=2791)

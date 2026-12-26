@@ -203,7 +203,7 @@ scores = [3, 4, 3, 3, 2, 3, 3, 2]
 scorer_notes = ["2605.05375 already bounds the stochastic wave energy in an FLRW background; result hangs on the assumed millimetre cut-off."]
 notes = "explorations/ligo/classical"
 verdict = "false"
-outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, the 2025 sodium-cluster fringes and LIGO's background limit contradict each other by a factor of about 640 (560 to 980 across our choices, which isn't an error bar), wherever the mass sits inside the cluster. That number is numerical. Separate code gave 643 and a blind repeat 637. The bound behind it is proved, after two false wordings. The idea of the contradiction is known (2603.29230). The theory's authors already expect the noise to change with distance, which could avoid it. There's a draft paper. Four AI referees have checked it, and no human specialist has."
+outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, LIGO's limit means solids should give off at least 580 watts per kilogram, with each atom's mass anywhere within 3 angstroms. Cold copper shows less than 1e-10, so the gap is about 6e12. On the same condition LISA Pathfinder's limit misses by about 60, and the 2025 sodium fringes by about 640. The heating formula is Piccione's (2511.00644), the authors expected heating to be the strictest limit, and 2603.29230 had the idea of the clash. The authors expect the noise to change with distance, which could avoid all of it. There's a draft paper. AI referees checked the main results. No human specialist has read it."
 prior_check = "Searched on 26 December 2026 by the author and two referees: arXiv, the web, and papers citing the closest ones. The citing list for 2603.29230 was refused. We found no earlier example of the sodium calculation or of this use of the bound."
 
 [[idea]]
@@ -260,6 +260,7 @@ scorer_notes = ["No cluster version of the Oppenheim et al. molecular limit foun
 
 [[idea]]
 id = "T05-22"
+status = "done"
 title = "Short-range force data push gravity's smearing length below a tenth of a millimetre"
 claim = "For every positive, normalised, spherically symmetric smearing of mass, published torsion-balance limits on departures from the inverse-square law force the root-mean-square smearing length below 0.1 mm, compared with 1.7 mm from sphere-only data."
 why = "The smearing length sets the least possible noise of classical gravity. Tightening it raises that target and brings a decisive noise test closer."
@@ -270,6 +271,11 @@ descendant = false
 helps = ["T16", "T13", "T18"]
 scores = [3, 3, 4, 3, 3, 3, 3, 3]
 scorer_notes = ["Linear programme against public residuals is good; 2611.38148 already discusses Gaussian torsion-balance limits, and published residual geometry adds modelling risk."]
+notes = "explorations/ligo/blur"
+verdict = "false"
+outcome = "False as worded. With 0.3% of the mass in a faint tail 3 mm wide, the spread is 0.16 mm along one axis, and the 2020 torsion balance can't tell it from no blur. For five ordinary shapes the spread per body is at most 31 to 39 micrometres, against 1.7 mm from sphere data. A referee's own fit supports two of the five. The tail example hasn't been refereed."
+prior_check = "Opened on 26 December 2026: 2611.38148 gives 27 micrometres for one shape and 1.7 mm for others, and already warns that slowly fading tails escape such limits. We made no separate search for torsion-balance limits on other blur shapes."
+no_prediction = "It says what an existing experiment can and can't rule out. Ordinary gravity expects no blur."
 
 [[idea]]
 id = "T05-23"
@@ -937,3 +943,37 @@ spark = "Borrowing the running of quadratic gravity, D changes by one part in 10
 scores = [2, 2, 2, 3, 2, 3, 2, 2]
 scorer_notes = ["Only a one-loop version can be tested, and there the answer is close to power counting: a change of order D squared, or 1 part in 10^66. The authors expect a new scale from strong running that could sit anywhere (2402.17844, opened), and no one-loop sum can rule that out. The claim that it cannot grow is therefore untestable as worded."]
 scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-112"
+status = "done"
+title = "Can blurry gravity save a classical spacetime?"
+claim = "No single blur length saves the two-constant postquantum theory. If matter is blurred over a length l and the noise is cut off at the same length, every l that passes the interference, X-ray and short-range force limits leaves the noise-made gravitational waves with more energy than the universe's expansion allows."
+why = "Blur is the most testable place left for this theory to hide once LIGO and the sodium clusters are combined. It closes a hiding place, or tells experimenters which blur to look for."
+first = "For each l from 10 nm to 1 mm, find the least noise the sodium clusters allow with blurred mass, then the wave energy that much noise makes by today with the same cut-off. Compare with the expansion limit already worked out in explorations/ligo/classical."
+kill = "One blur length, with any allowed noise strength, that passes the sodium, LIGO, X-ray, short-range force and wave-energy limits together."
+closest = "2611.38148 limits blur from both sides for a related model without wave energy. 2605.05375 has the wave energy without blur. Both opened earlier for T05-16. A search for the combination comes first."
+descendant = true
+helps = ["T16", "T18", "T13"]
+spotted_in = "T05-16"
+spotted_by = "orchestrating agent, LIGO round"
+spark = "Blur weakens the sodium limit enormously, so the noise can be far quieter and the wave energy far smaller. But a blur of micrometres also lets in very short waves, which carry the most energy. Which effect wins hasn't been worked out."
+notes = "explorations/ligo/blur"
+verdict = "changed"
+outcome = "Holds, with a condition the claim left out. If waves and still fields share one noise strength at each wavelength, as in the plain theory, no blur saves it. At the largest Gaussian blur that force tests allow, 37 micrometres, the waves carry 10^6 times too much energy with the sodium clusters alone and 10^17 with LISA Pathfinder. For any blur shape it's at least 10^4.1 and 10^15.9. These are numerical. If the wave part has its own noise, which a wavelength-dependent theory allows, blur isn't excluded. Other ways out are noise that is quieter in travelling waves, waves that die within seconds or don't gravitate, and noise that began recently. One AI referee checked the numbers with its own code. The corrected wording hasn't been rechecked, and no specialist has read it."
+prior_check = "Searched on 26 December 2026 by the explorer and a referee: arXiv, the web, GitHub and some citing lists. Several lists were refused. The squeeze is known in outline for Karolyhazy's model (Diosi and Lukacs, gr-qc/9302028). We found no earlier example of wave energy combined with blur for this theory."
+
+[[idea]]
+id = "T05-113"
+status = "active"
+title = "Can a noise strength that changes with distance save classical gravity at all?"
+claim = "In linear postquantum gravity, with waves and still fields equally noisy at each wavelength, no dependence of the noise on wavelength passes both the measured heat in cold solids and the limit on energy in gravitational waves. If the strength depends instead on p^2, the combination every observer agrees on, the wave energy is zero or infinite. So the theory survives only by picking a preferred frame, or by treating waves and still fields differently."
+why = "Changing strength is the authors' own way out of both problems, but the two problems pull it in opposite directions. If this holds, it closes the main escape in our draft paper and turns a limit on the simplest version into one on a whole class of theories."
+first = "Search for the squeeze under other names. Then redo the least-energy sum in explorations/ligo/blur with heat in solids in place of the sodium clusters and no blur, by two methods, and check how the authors' running couplings treat waves."
+kill = "One noise function of wavelength that passes the heat, LIGO and wave-energy limits together, or a consistent p^2-dependent theory with finite, non-zero wave energy."
+closest = "2605.05375 uses running couplings to avoid too much wave energy, and 2402.17844 wants the noise to grow at short distances. Both opened. Pearle (quant-ph/9902046) has the p^2 step for collapse models. The combination is unsearched."
+descendant = true
+helps = ["T16", "T17", "T18"]
+spotted_in = "T05-112"
+spotted_by = "orchestrating agent, LIGO round"
+spark = "Heat needs louder noise at atomic distances and the wave-energy limit needs quieter noise there. A rough, unchecked sum puts the least wave energy about 10^54 times over the limit for any wavelength dependence, with each atom's mass spread over 3 angstroms."

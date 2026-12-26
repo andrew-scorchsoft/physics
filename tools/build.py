@@ -114,7 +114,7 @@ def page_directions():
 
 def page_map():
     short = {"ORIGINAL": "2024 experiment", "DS09": "v9 entanglement field", "DS10": "v10 audit", "DS11": "v11 sky tests", "DS12": "v12 quantum model", "G01": "Spheres and gravity", "G02": "Energy of a signal",
-             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "F02": "Independent settings", "F01": "Price of a conspiracy"}
+             "G03": "Two recordings", "G04": "Two black branes", "G04B": "Controls", "G05": "Stability and chaos", "G06": "Counting instabilities", "G06B": "Horizon area", "G07": "Sound and chaos", "G08": "Star limit", "G09": "Finite shear readings", "G10": "Every sound limit", "G11": "Gas clouds", "G12": "Horizon entropy from shear", "F01": "Price of a conspiracy", "F02": "Independent settings"}
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]
     for line, name in (("dark", "Dark universe"), ("gravity", "Gravity"), ("foundations", "Quantum foundations")):
@@ -144,6 +144,8 @@ def page_data():
     o += ["\n## What to cite, and where we used it\n", "Version numbers and commits are in [registry/data.toml](registry/data.toml).\n"]
     for d in data:
         o.append(f'- **{d["name"]}:** {d["cite"].rstrip(".")}. Used in ' + ", ".join(f"[{x.split('observations/')[-1].removeprefix('papers/')}]({x})" for x in d["folders"]) + ".")
+    more = sorted((ROOT / "explorations").glob("**/SOURCES.md"))
+    if more: o += ["\n## Sources listed elsewhere\n", "We used these for one search and stored only small results. Each list says who made the data and how to cite it.\n"] + [f"- [{f.parent.relative_to(ROOT / 'explorations')}]({f.relative_to(ROOT)})" for f in more]
     o += ["\n## Published theory we lean on\n", "Each paper has its own reference list. [CLAIMS.md](CLAIMS.md) lists the published claims we tested.\n",
           "## Something missing?\n", "If we've missed a credit or misread your terms, [open an issue](../../issues) and we'll fix it.\n"]
     return "\n".join(o)

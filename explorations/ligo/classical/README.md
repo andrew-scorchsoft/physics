@@ -4,24 +4,28 @@
 
 ## The short answer
 
-**Two experiments squeeze the theory from opposite sides. If the noise is equally strong at every scale, they've already crossed, by a factor of about 640, wherever the mass sits inside the cluster.**
+**If the noise is equally strong at every scale, the theory should make every solid give off hundreds of watts per kilogram. Cold copper gives off less than a ten-billionth of a watt.** The two disagree by a factor of about 6 x 10^12.
 
 - LIGO, Virgo and KAGRA see no hiss of gravitational waves, so the noise must be **weak**.
-- In 2025 a Vienna team made [clusters of about 7,500 sodium atoms interfere with themselves](https://arxiv.org/abs/2507.21211). If the noise is weak, the theory says those fringes should have been washed out. So the noise must be **strong**.
+- In this theory, weaker noise must disturb matter **more**, and the disturbance puts heat into it. We get at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms of its nucleus (claim 10). A 17 kg block would make 10 kilowatts.
+- **LISA Pathfinder gives a second route, with no gravitational waves.** On the same condition, its limit disagrees with cold copper by about 60, or 10^4 at 1 angstrom.
+- **Interference is the direct test, and it's weaker.** In 2025 a Vienna team made [clusters of about 7,500 sodium atoms interfere with themselves](https://arxiv.org/abs/2507.21211). On the same condition, those fringes disagree with LIGO by about 640, wherever the mass sits inside the cluster (claim 8).
 
-The factor of 640 needs no guess about how a cluster's mass is arranged. Squashing or spreading the mass inside the cluster can only make things worse for the theory (claim 8). The range is 560 to 980, depending on which published numbers you choose. That isn't an error bar (see "The numbers"). It's 1,850 with LIGO's other prior.
+**The condition is the weak point.** LIGO's waves are 10^7 metres long and atoms are 10^-10. That's one strength stretched over 17 powers of ten, and the authors don't expect it. But their [published window](https://arxiv.org/abs/2605.05375) makes the same kind of leap, from molecules to LIGO. If the strength is equal at every scale, heat closes that window, on the assumptions in claim 10. So this is about a version of the theory that they already doubt. It doesn't rule out classical gravity.
 
-The authors' published window stays open for one reason. Their newest rule spreads the mass over the cluster's quantum wave, as wide in every direction as the grating period. That leaves a factor of 1.5 to 11. We don't think the rule follows from their own equations (claim 7).
+![Least heat against the distance within which each atom's mass lies. At LIGO's cap the line is far above what cold copper shows until that distance reaches about 0.1 micrometres. At LISA Pathfinder's cap it's above until 0.7 nanometres.](heat.png)
 
-A short [draft paper](paper/note.pdf) sets out this part alone.
+**Much of this isn't ours.** The heating formula, as a sum over particles, is [Piccione's](https://arxiv.org/abs/2511.00644). The authors [wrote in 2025](https://arxiv.org/abs/2511.10738) that they expect heating "to give the most stringent bound". [2603.29230](https://arxiv.org/abs/2603.29230) had already found the original model "observationally excluded" when interference and LIGO limits "are naively combined", and Penington set LIGO against particle collisions in 2024. Heat had been used against older models of classical gravity too, in [2109.14980](https://arxiv.org/abs/2109.14980) and [2402.17844](https://arxiv.org/abs/2402.17844). What we add is the numbers: the least heat at the strength LIGO and Pathfinder allow, and the sodium calculation.
 
-**The idea of the contradiction isn't ours.** [2603.29230](https://arxiv.org/abs/2603.29230) said this year that when interference and LIGO limits "are naively combined", the original model "is observationally excluded". Earlier still, [2203.01982](https://arxiv.org/abs/2203.01982) set molecules against tabletop tests in 2022, and Penington set LIGO against a limit drawn from particle collisions. What we add is the calculation for the real experiment, and a bound that holds for any arrangement of mass inside the cluster.
+**How it was checked.** One AI worked out the heating blind, and a second tried to break it ([heating/](heating/REPORT.md)). Four AI referees attacked the sodium work, and another AI repeated it blind and got 637. Two wordings of the contrast theorem were **false** (claim 8). A [fifth referee](REFEREE-5.md) then read the whole paper cold and couldn't break either theorem. Its five fixes are in, and nobody has rechecked them. The argument that the field can't drain the heat away is that referee's own. One other AI has read it and agrees. **No specialist has read any of it.**
 
-**This applies to the theory with noise that is local and equally strong at every scale.** The authors don't expect that. Of the total wave energy, [2605.05375](https://arxiv.org/abs/2605.05375) already says: "With scale-independent couplings, this would rule out the theory. However, asymptotic freedom causes the coupling to run". So our result is about a version its authors already doubt. It doesn't rule out classical gravity in general. Four AI referees have checked it, and another AI repeated the calculation blind. The third referee got 643 from separate code, and the blind repeat got 637. The third and fourth each found that our theorem for moving parts was **false** as worded (claim 8). It now has exactly the wording that the fourth referee asked for. **No specialist has read any of it.**
+A short [draft paper](paper/note.pdf) sets out the heat and the sodium result.
+
+## The sodium numbers
 
 ![Least noise needed by the sodium fringes under six readings, divided by the most LIGO allows. Only the readings that spread the mass over a cube the size of the grating period fall in the range LIGO allows.](window.png)
 
-## The numbers
+The authors' published window stays open for sodium for one reason. Their newest rule spreads the mass over the cluster's quantum wave, as wide in every direction as the grating period. We don't think the rule follows from their own equations (claim 7).
 
 D is the noise strength in the waves, 1/alpha in [2605.05375](https://arxiv.org/abs/2605.05375). LIGO's limits come from [data to April 2025](https://arxiv.org/abs/2608.23477), for a spectrum rising as frequency cubed. Put through the formula in 2605.05375, they give D below 2.4 x 10^-67 with a uniform prior, or 8.5 x 10^-68 with a log-uniform one.
 
@@ -90,12 +94,23 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 - **PROVED for moving parts, in the fourth referee's wording:** the ceiling holds if the inside starts "in the same state on both paths, uncorrelated with the path". That is true here, because each pair of paths starts at the same place and nothing about the inside marks which path is which. For any other start, the trace norm of the block that links the paths takes the place of the starting contrast. The proof is in the [draft paper](paper/note.pdf).
 - **NUMERICAL:** put into the real experiment, that gives the factor of 640, or 1,850 with the other prior.
 
-**9. NUMERICAL: how much blur would save it.** Suppose gravity itself only feels mass blurred over some distance.
-- The clusters need a blur above about 15 nm.
-- The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise stays white up to X-ray frequencies.
-- [Force tests](https://arxiv.org/abs/2002.11761) allow up to about 39 micrometres for a blur of the form 1/(1 + k^2 l^2); other shapes give other numbers.
+**9. NUMERICAL: how much blur would ease the contradiction.** Suppose gravity itself only feels mass blurred over some distance.
+- The clusters alone need a blur above about 15 nm.
+- Heat in cold matter needs each atom's mass spread over a radius of at least 0.11 micrometres with LIGO's cap, or 0.7 nm with Pathfinder's. As a Gaussian width of the mass alone, LIGO's figure is 0.04 micrometres. For a Gaussian blur with noise cut off by the same function as the pull, [blur/](../blur/README.md) gives about 70 nm for its width.
+- The [XENONnT X-ray limit](https://arxiv.org/abs/2506.05507) needs more than about 1 micrometre, if the noise also stays white up to X-ray frequencies.
+- Force tests allow a Gaussian blur of each body up to about 37 micrometres. For a blur of the form 1/(1 + k^2 l^2) the limit is 27 micrometres in Table 11.4 of [Lee's thesis](../../fat-graviton/README.md), and 28 to 31 in our refit.
 
-So a window from about 1 to 39 micrometres survives the limits we checked. This is no longer the local theory, and claim 4 still applies to it.
+**FALSE as first written:** "Force tests allow up to about 39 micrometres for a blur of the form 1/(1 + k^2 l^2)", and "a window from about 1 to 39 micrometres survives the limits we checked". The published 38.6 covers forces that add to gravity as well as ones that weaken it, and blur only weakens it. The window also depends on the shape: 1 to 37 micrometres for a Gaussian, and none for 1/(1 + k^2 l^2).
+
+**Blur alone isn't enough.** If the noise in waves and in still fields shares one strength at each wavelength, as in the plain theory, any blur that passes the force tests leaves the waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. See [blur/](../blur/README.md). One AI referee has checked those numbers, and no specialist has.
+
+**10. Heat in solids.**
+- **PROVED in writing, and checked by one AI referee; the sum over particles is KNOWN** (Piccione, 2511.00644, Section II and Table I): the loss term adds energy at hbar^2 K (alpha - beta) times the sum over particles of the squared slope of the mass density over the particle's mass. If each atom's mass stays within a of its centre, that's at least hbar^2 K (alpha - beta) (45/4 pi)/a^5 watts per kilogram, whatever the material. The words are in the [draft paper](paper/note.pdf), Theorem 1.
+- **NUMERICAL:** if the noise is equally strong at every scale, LIGO's cap means at least 580 W/kg at 3 angstroms and 1.4 x 10^5 at 1 angstrom. Pathfinder's cap means 6 x 10^-9 and 1.4 x 10^-6.
+- **The measurement:** a 17 kg copper stage near absolute zero leaked about 15 pW/kg in all ([2109.14980](https://arxiv.org/abs/2109.14980)). We allow 100. The original source wasn't opened.
+- **The field can't carry the heat away, in the linear theory.** For matter that conserves energy and momentum, a short argument shows that the field pulls on matter exactly as in ordinary linearised general relativity, whatever alpha and beta are. One AI derived it and another read it. So the only drain is gravitational radiation. That's NUMERICAL, an order of magnitude: at 10^13 hertz it slows atoms by about 10^-19 per second at most, where holding copper at 0.01 kelvin at LIGO's cap needs at least 150. Something outside the linear theory, such as friction, could still drain it.
+- **FALSE:** "a noise growth of about 640 would be enough". That's true for sodium only. Heat needs 6 x 10^12 at 3 angstroms.
+- **FALSE:** "cold atoms would need about 5 x 10^10", from the blur referee's report. See [DEAD-ENDS.md](DEAD-ENDS.md).
 
 ## Why
 
@@ -137,18 +152,19 @@ The authors' [status update of 1 October 2026](https://superposer.substack.com/p
 
 ## What would keep the theory alive
 
-1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. The authors expect the noise to change with distance. 2605.05375 says so (quoted above), 2511.10738 lists "that the constants of the theory do not run with energy" among assumptions "unlikely to hold", and 2402.17844 suggests that the diffusion may grow at short distances. At one loop, in the gravity sector, [quadratic gravity](https://arxiv.org/abs/1403.4226) changes D by about one part in 10^66 over the 14 powers of ten between them, which is nothing. It would need some stronger effect, worth a factor of about 640. **This is the weakest point of our argument.**
-2. **Gravity blurs mass over 1 to 39 micrometres.** See claim 9.
-3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, the comparison fails.
+1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. The authors expect the noise to change with distance. 2605.05375 says so (quoted above), 2511.10738 lists "that the constants of the theory do not run with energy" among assumptions "unlikely to hold", and 2402.17844 suggests that the diffusion may grow at short distances. At one loop, in the gravity sector, [quadratic gravity](https://arxiv.org/abs/1403.4226) changes D by about one part in 10^66 over the 14 powers of ten between them, which is nothing. Sodium alone would need a stronger effect worth a factor of about 640. Heat needs one worth 6 x 10^12 at 3 angstroms, or 1.4 x 10^15 at 1 angstrom, spread over 16 to 17 powers of ten in distance. **This is the weakest point of our argument.**
+2. **Gravity blurs mass, and something also quietens the short waves.** Blur of about 1 to 37 micrometres (Gaussian) passes the laboratory limits in claim 9, but not the wave-energy limit. It also needs one of these: gravitational waves with their own, much weaker noise at short wavelengths, noise that is weaker in travelling waves than in still fields, short waves that die within seconds, waves that don't gravitate, or noise that began only a few hundred years ago. See [blur/](../blur/README.md).
+3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, LIGO says nothing about matter. Pathfinder against heat still does.
 4. **The noise hasn't been on for the whole history of the universe.** LIGO's limit weakens in proportion.
-5. **The linear theory doesn't hold.** 2605.05375 calls its own bounds "preliminary" for this reason.
+5. **The linear theory doesn't hold.** 2605.05375 calls its own bounds "preliminary" for this reason. Oppenheim also [warns](https://superposer.substack.com/p/postquantum-gravity-a-status-update) that once the field is integrated out, "you don't get Markovian or even linear evolution on the quantum system".
+6. **Something drains the heat,** such as friction. To hold copper at 0.01 kelvin it would have to slow each atom at 150 per second or more.
 
 ## What would close the last window?
 
-This matters only for the weakest reading, spread cubed.
+This matters only for sodium's weakest reading, spread cubed. If the noise is equally strong at every scale, heat in solids has already closed it.
 
 - **LIGO.** The limit at 25 Hz has to fall from 7.5 x 10^-10 to about 7 x 10^-11. Merging black holes and neutron stars are predicted to make 6 x 10^-10 there, so they'd have to be separated out by their different spectrum. The next run alone looks unlikely to do it.
-- **Heavier clusters.** 2507.21211 says that slowing clusters to about 25 m/s would let its machine test masses above a million atomic units. Fringes from such a run, with the same relative loss, would need noise 19 times above LIGO's limit even in the weakest reading, so they would close every row of the table. There is one exception: the scalar reading of the sixth row, if only alpha at least 3 beta is required. This is the better bet. We've written it up as a [proposed prediction](paper/prediction.toml).
+- **Heavier clusters.** 2507.21211 says that slowing clusters to about 25 m/s would let its machine test masses above a million atomic units. Fringes from such a run, with the same relative loss, would need noise 19 times above LIGO's limit even in the weakest reading, so they would close every row of the table. There is one exception: the scalar reading of the sixth row, if only alpha at least 3 beta is required. This is the better bet, and the direct test of interference. It would no longer be the sharpest test of the theory. We've written it up as a [proposed prediction](paper/prediction.toml).
 
 ## Known already, and what we add
 
@@ -156,7 +172,9 @@ This matters only for the weakest reading, spread cubed.
 | --- | --- | --- |
 | [2603.29230v2](https://arxiv.org/abs/2603.29230), "Experimental constraints" | The model is "observationally excluded" if the two limits are "naively combined". It uses the 2024 molecule limit and LIGO's instantaneous sensitivity. | The 2025 clusters, LIGO's background search, and what each volume gives. |
 | [2203.01982](https://arxiv.org/abs/2203.01982) and [2307.02557](https://arxiv.org/abs/2307.02557) | The ultra-local, non-relativistic version is "already ruled out", from table-top noise and interference. | The relativistic family, where 2605.05375 finds the theory "viable given current observational bounds". |
-| [2511.10738v1](https://arxiv.org/abs/2511.10738) | Penington's argument: LIGO against a limit inferred from the LHC "leaves little apparent room". Expects heating to give the strongest bound in time. | A closed window without the LHC. |
+| [2511.10738v1](https://arxiv.org/abs/2511.10738) | Penington's argument: LIGO against a limit inferred from the LHC "leaves little apparent room". Expects heating to give the strongest bound. | A closed window without the LHC, and a number for the heating. |
+| [2511.00644](https://arxiv.org/abs/2511.00644) | The heating formula as a sum over particles, and the blur shapes that heat least. | The least heat for any arrangement within a, at the strength LIGO and Pathfinder allow. |
+| [1801.06857](https://arxiv.org/abs/1801.06857) and [2109.14980](https://arxiv.org/abs/2109.14980) | Heat in cold solids as a test of collapse models, and the measured limits. | The use on this theory. |
 | [2611.38148v1](https://arxiv.org/abs/2611.38148) | Blur limited from both sides, for a related model. Leaves the sodium experiment out because it "lies outside our two-branch approximation". Treats rigid bodies with no packet volume. | The sodium calculation. |
 | [1601.03672](https://arxiv.org/abs/1601.03672) | Limits on collapse models from this kind of interferometer. The theory's loss is the CSL collapse model's with no smearing length. | The link to LIGO, and a bound with no smearing length. |
 | [2603.26075](https://arxiv.org/abs/2603.26075) | Treats the masses' positions as operators, as we do. Limits from LISA Pathfinder. | LIGO and interference. |
@@ -170,7 +188,7 @@ This matters only for the weakest reading, spread cubed.
 - The average over the beam takes a flat spread of masses from 143 to 197 kDa and a bell curve of speeds, weighted by the paper's own fringe model. Only the third row of the table and the ball use it. The rest are for the mean cluster.
 - The allowed loss, 0.34, comes from a published limit on a slightly different kind of decoherence. We assume only that the total loss of fringe is what the data limit.
 - The spread of vibrating nuclei assumes a Debye temperature of 150 K, which we didn't check. Only the second row of the table uses it.
-- **Heating isn't used.** Local noise with no smearing also heats matter, and 2511.10738 expects heating "to give the most stringent bound".
+- The heat in claim 10 assumes slow matter, noise that stays white up to about 10^13 hertz, and that nothing drains it.
 - The clusters are taken to be round and compact, at the density the experimenters give. A long thin cluster of the same volume would change the factor by a few per cent.
 - The X-ray limit in claim 9 was derived for a collapse model with the same kind of decoherence. 2402.17844 says the full theory "does not reduce to a Lindblad equation", so that step is less safe.
 - The expansion fit in claim 3 uses distances only.
@@ -181,16 +199,17 @@ This matters only for the weakest reading, spread cubed.
 python scripts/verify.py
 ```
 
-It takes under a minute, in up to 3 processes, and needs NumPy, SciPy and SymPy.
+It takes about half a minute, in up to 3 processes, and needs NumPy, SciPy and SymPy.
 
-- `scripts/bound.py`, `bound.csv`, `window.csv`: the main number, its range, the table and the figure (needs Matplotlib).
+- `scripts/heat.py`: heat in solids, and its figure. `heating/` has the blind calculation, its referee's report and their code.
+- `scripts/bound.py`, `bound.csv`, `window.csv`: the sodium number, its range, the table and the figure (needs Matplotlib).
 - `scripts/interference.py`: the pieces it uses, and the wave simulation.
 - `paper/`: the draft paper and a proposed prediction.
 - `scripts/kill_test.py`, `scripts/modes.py`, `kill_test.csv`: energy at each epoch, three ways.
 - `scripts/fit.py`, `fit.csv`: the fit to today's expansion.
 - `scripts/cutoffs.py`, `region.csv`, [`region.png`](region.png): the cut-off tests, in the weakest reading.
 - `scripts/phantom.py`: the sign of the phantom dust.
-- `REFEREE.md`, `REFEREE-2.md`, `REFEREE-3.md`, `REFEREE-4.md`, `scripts/referee*.py`: the four referees' reports, and their code.
+- `REFEREE.md`, `REFEREE-2.md` to `REFEREE-5.md`, `scripts/referee*.py`: the five referees' reports, and their code.
 - `blind/`: a repeat of the calculation by an AI that hadn't seen ours.
 
-**What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to a cluster.
+**What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to matter. For heat, a calculation showing that the field carries it away.

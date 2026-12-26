@@ -1,0 +1,345 @@
+\section{Building exteriors that pass the mode tests}\label{build}
+
+This section states the reduction used to interpret the certificates.
+The result is conditional on the linearised field equations, gauge
+domain and source-free boundary conditions specified below. The
+algebraic sign tests are separate from those physical inputs.
+
+\subsection*{Reconstruction on two scalar axes}
+The background equations, with one scalar active, include
+\[
+ \ell=q_b/q=bS/4,\quad S=\phi_b^2,\qquad
+ v_b=\ell v-b^2 C,\qquad u=-C_b=Q^2/(qZ).
+\]
+Choose $q,v$ with $S,u>0$, $v>0$ before its simple zero and
+$C(h)=g$. Integrate $\phi_b=\sqrt S$, $\phi(0)=0$. On axis $j$
+define the couplings as functions of this monotone field by
+\begin{equation}\label{reconstruct}
+ Z_j=Q^2/(qu),\qquad
+ U_j=2q(b v_b-3v)-Q^2 b^4/(2Z_j),\qquad A_t=(C-g)/Q .
+\end{equation}
+The first relation solves the flux equation, the second the transverse
+Einstein equation. The difference of time and transverse equations and
+the radial null contraction give the other two metric identities above.
+The active scalar equation follows by differentiating the constraint,
+since $\phi_b$ is nonzero. In particular, setting $n=v/b^3$ and
+$X_{\rm eff}=U+Q^2 b^4/(2Z)$ gives $2n_b=X_{\rm eff}/(qb^4)$ and
+$(nb\phi_b)_b=X_{{\rm eff},\phi}/(qb^4)$.
+
+Realise both backgrounds in the same theory by
+\[
+ U=U_1(\phi_1)+U_2(\phi_2)+6+\Lambda\phi_1^2\phi_2^2,\quad
+ Z=Z_1(\phi_1)Z_2(\phi_2),\qquad\Lambda=500000 .
+\]
+Each axis below has $U_j=-6-\phi_j^2+O(\phi_j^4)$ and
+$Z_j=1+O(\phi_j^2)$. Thus the other scalar can vanish consistently.
+The large cross coupling raises its perturbation energy without
+altering either solution. We do not assume natural-sized couplings.
+
+\subsection*{Homogeneous and transverse sectors}
+Set $e=b\phi_b$ and
+\[
+ P=b^2 S C/2+2b u+2C,\qquad M=(bvS)_b-b^2 vS-P_b .
+\]
+At zero momentum a time-dependent scalar fluctuation has fixed flux.
+Eliminating the metric constraints gives
+\[
+ \mathcal L\chi=-(bn\chi_b)_b+
+ [X_{{\rm eff},\phi\phi}/(qb^4)-(ne^2/2)_b]\chi
+ =\omega^2\chi/(vb^2).
+\]
+For clarity, the constraints in areal gauge are
+$\delta(\log q)_b=e\chi_b/2$ and $\delta(qv)=qv e\chi/2$.
+Differentiation of the active scalar equation, retaining the explicit
+$b^4$ in $X_{\rm eff}$, gives
+$e\mathcal L e=2bC_{bb}-(Ce^2/2)_b=-P_b$.
+For $\chi=e y$ the spatial form is
+\[
+ \int_0^h\{v S|y_b|^2-P_b |y|^2\}\,db
+ =\int_0^h\{v S|y_b+b y|^2+M|y|^2\}\,db .
+\]
+The boundary condition is $y_b(0)=0$, since the scalar source is the
+quadratic coefficient and $\phi_{bb}(0)=0$. The completion adds no
+endpoint term. The inactive scalar divided by $b$ has Neumann data
+and wave potential $vW_\perp+k^2 f$ with
+\[
+ W_\perp=\frac{2(v-1/q)}{b^2}-\frac{v_b}b+
+ \frac{b^2 C_b}2 Z_{\rm other}''(0)+
+ \frac{2\Lambda\phi^2}{qb^2}.
+\]
+Here the double prime is a field derivative. We check $M,W_\perp>0$.
+The homogeneous shear and electric forms have positive derivative
+weights $b^{-2}$ and $Z$, with the latter gaining $Q^2b^2 f$.
+
+For transverse modes with $k>0$ the canonical potential in optical
+distance is the sum of $\operatorname{diag}((\sqrt Z)_{zz}/\sqrt Z,b_{zz}/b)$
+and
+\[
+ f\begin{pmatrix} k^2+Q^2 b^2/Z&-Qkb/\sqrt Z\\
+                  -Qkb/\sqrt Z&k^2\end{pmatrix}.
+\]
+The first two terms combine with the derivatives into squares by
+subtracting the logarithmic derivatives of $\sqrt Z,b$, respectively.
+Dirichlet data remove the surface terms. The remaining matrix before
+multiplication by $f$ has determinant $k^4$ and positive trace.
+
+\subsection*{Longitudinal modes at every positive momentum}
+We use the three master fields of Jansen, Rostworowski and
+Rutkowski~\cite{jrr} in the normalisation of~\cite{g04}. This
+paragraph supplies the precise form being tested. Set $p=\phi_b$,
+$t=Q/\sqrt Z$, $m=k^2/q$, $\Delta=m+bC$ and $D=q\Delta$.
+For a column $\psi$ in scalar, electric and gravitational order,
+the radial equation is
+$-(v\psi_b)_b+W\psi=(\omega^2/v)\psi$. Write
+\[
+ \frac{Y}{v}=
+ \begin{pmatrix}
+ b-p_b/p&-bktp/(2D)& k^2p/(2D)\\
+ -bktp/(2D)&-t_b/t-bt^2/D&kt/D\\
+ k^2p/(2D)&kt/D&Cq/D
+ \end{pmatrix},
+ \quad
+ T_*=\begin{pmatrix}1/p&0&0\\0&k/t&0\\0&-btk/D&k^2/D\end{pmatrix}.
+\]
+The potential is $W=T_*^{\mathsf T}NT_*-Y_b+Y^2/v$ with $N$
+symmetric and
+\[
+ N_{11}=M+E,\qquad N_{22}=u,\qquad N_{33}=\Delta,\qquad N_{23}=0,
+\]
+\[
+ N_{12}=b(u_b+\ell u),\qquad
+ N_{13}=-bS(v-bC+mSv/(4\Delta))/2,
+\]
+
+\[
+ E=Sm\left[1-\frac{b^3 S C}{2\Delta}+\frac{b v S_b}{2\Delta}
+       +\frac{S v(b^2mS+2b^2u+2m)}{8\Delta^2}\right].
+\]
+For the source-free data $\psi_b(0)=-Y(0)\psi(0)$, integration by
+parts gives the completed spatial form
+\[
+ \int_0^h\!\left[v|\psi_b+Y\psi/v|^2+
+          (T_*\psi)^\dagger N(T_*\psi)\right]\,db .
+\]
+For an exponentially growing ingoing mode the masters decay at the
+horizon. Thus $N>0$ would imply positive real $\omega^2$, impossible
+for $\mathrm{Im}\,\omega>0$. Since $m/\Delta\le1$ and $b/\Delta\le1/C$,
+the following two strict inequalities suffice for the entire half-line:
+\begin{align}
+ 1-b^2S/2-v\max(0,-S_b)/(2C)&>0,\label{mode1}\\
+ D_*= M-\frac{b^2(u_b+\ell u)^2}{u}
+ -\frac{bS^2}{4C}\left[(1+S/4)v+bC\right]^2&>0.\label{mode2}
+\end{align}
+The first implies $E\ge0$. The second bounds the Schur complement
+of $\operatorname{diag}(u,\Delta)$ from below and also implies $M>0$.
+This avoids a momentum grid and does not infer a uniform spectral gap.
+
+\paragraph{Scope of the reduction.}
+The accompanying tensor check substitutes the reconstructed fields
+into the ten Einstein, four Maxwell and one active scalar equations.
+Its proof supplement gives the forward map, local inverse and necessary
+endpoint data. On an ordinary radial slice the metric, vector and scalar
+have twenty radial data in radial gauge. The five independent constraints
+and five residual gauge parameters leave at most ten. The scalar
+momentum enters the Hamiltonian constraint with nonzero coefficient,
+and the tangential momentum and electric constraints have independent
+divergences. The invertible reconstruction supplies ten data for
+$k>0$ and $-i\omega\ne0$. At the flat boundary the first metric
+correction in Fefferman--Graham gauge is isotropic. Removing the scalar
+quadratic term and electric and metric sources gives the Robin matrix
+above with off-diagonal entries $-p(0)/2,-Q/k$ in the last column
+and final diagonal entry $-C_0/k^2$. At the other end regular ingoing
+fields give decaying masters. These are the mode-domain assumptions
+on which our exclusion rests. The separate $k=0$ test avoids a
+singular substitution at zero momentum.
+
+\subsection*{Local thermodynamics}
+Here the couplings must stay fixed during differentiation. A sufficient
+test in addition to the mode inequalities is
+\begin{equation}\label{therm}
+ (e^2)_b>0\ (b>0),\quad M>g(e^2)_b/2,\quad
+ Q\mu+h u(h)-g e^2(h)/2-(Q\mu)^2/C_0>0 .
+\end{equation}
+We give details since equality of the chemical potentials alone says
+nothing about the Hessian. Scale to $x=b/h$ using bars for
+$\bar v=v(hx)$, $\bar S=h^2 S(hx)$, $\bar C=h^3 C(hx)$,
+$\bar Q=h^2Q$, $\bar g=h^3g$, $\bar\mu=h\mu$. For
+$\mathcal T y=-(\bar v\bar S y_x)_x-\bar P_x y$, completion with
+$y_x+h^2xy$ leaves $h^4M(hx)$. There is no regular static kernel.
+At a simple horizon the regular scalar horizon value gives one shooting
+parameter at fixed charge and area. A zero source derivative in that
+parameter would give a regular kernel element. Thus the source-free
+branch continues locally. The spectator remains zero.
+
+For detail on this shooting argument set $D_s=qv$ and $p=\phi_b$.
+The equations are
+\[
+ bD_{s,b}=(3+b^2p^2/4)D_s+X_{\rm eff}/2,\qquad
+ b^2D_s p_b=X_{{\rm eff},\phi}-b(D_s+X_{\rm eff}/2)p.
+\]
+With $\rho=b-h$ and $D_s=\rho d_s$ the regular values are
+$d_s(0)=X_{{\rm eff},h}/(2h)$ and
+$p_h=2X_{{\rm eff},\phi,h}/(hX_{{\rm eff},h})$.
+In $\rho\partial_\rho$ the system for $(\phi,d_s,p)$ has triangular
+linearisation with diagonal $0,-1,-1$ and no coupling between the
+two $-1$ entries. Subtract the starting values and write
+$\rho y'=Ny+R(\rho,y)$ with $R(\rho,0)=O(\rho)$ and $R_y(0,0)=0$.
+The integral $\int_0^1 t^{-N}R(t\rho,y(t\rho))\,dt/t$ contracts
+in the norm $\sup |y|/|\rho|$ on a sufficiently short interval.
+Here $t^{-N}$ is bounded. Parameter differentiation gives smooth
+dependence. At the boundary $\phi=b a$, $D_s=1+\phi^2/4+b^3 w$
+give a regular system for $(a,a_b,w)$ by substitution using
+$X_{\rm eff}=-6-b^2 a^2+b^4R$ with $R$ smooth. Indeed
+$w_b=a_b^2/4+p^2a^2/16+bp^2w/4+R/2$, and
+$X_{{\rm eff},\phi}=-2ba+O(b^3)$ cancels the leading scalar term.
+The source is $a_b(0)$.
+
+For the charge variation suppress bars and put $h=1$. Differentiate
+with respect to charge at fixed horizon, writing $\dot\phi=e y$ and
+$K=1/Z$. Differentiating the radial constraint gives
+$\dot n=n(e\dot\phi/2-\dot{\log q})-A_t/2$, with integration constant
+fixed at the horizon. Near the boundary
+$\phi=\alpha b+O(b^3)$,
+$q=1+\alpha^2 b^2/8+O(b^4)$ and
+$n=b^{-3}+\alpha^2/(8b)-C_0/3+O(b)$.
+Comparing constant terms gives $\dot C_0=3\mu/2$, hence
+$\dot g=\mu/2-Q\dot\mu$. Varying the scalar equation gives
+\[
+ \mathcal T y=F_Q=-(A_t e/2)_b e-QeK_\phi/q
+ =-P_b/(2Q)+J,\qquad J=g(e^2)_b/(4Q).
+\]
+Differentiating $\mu=\int Q K/q\,db$ and using
+$(\dot{\log q})_b=e\dot\phi_b/2$ gives
+$\dot\mu=\mu/Q-\int F_Q y\,db$ after integration by parts. Since
+$\mathcal T1=-P_b$, this reads, still in unit-horizon variables,
+\[
+ \dot\mu=\frac{\mu}{Q}-\frac{P(0)-P(1)+gS(1)}{4Q^2}
+          -\langle J,\mathcal T^{-1}J\rangle,\qquad
+ 0\le\langle J,\mathcal T^{-1}J\rangle\le\frac{\int J}{2Q}.
+\]
+The bound follows from the completed form and \eqref{therm}, by
+testing the regular solution against itself. Restoring bars gives
+$2\bar Q^2\partial_{\bar Q}\bar\mu\ge h^3[Q\mu+h u(h)-g e^2(h)/2]$.
+In entropy and charge variables $(h^{-2},Q)$ the conjugate intensities
+for $A$ times the energy density are $(4\pi T,\mu)$. They scale with
+the square root of the first variable at fixed ratio of the two.
+Thus at unit horizon the Hessian determinant is
+$h^3 C_0\partial_{\bar Q}\bar\mu/2-\bar\mu^2/4$, which is positive
+by \eqref{therm}, as is the charge derivative. Rescaling preserves sign.
+
+\section{An exact pair and its analytic realisation}\label{analytic}
+
+\paragraph{Quantitative theorem.}
+Choose any finite list in $0<s\le2.7$, any finite derivative orders
+and any positive timing tolerance. A common analytic theory admits
+two states satisfying the preceding tests with identical listed data,
+mass, charge and chemical potential, yet with $h_1=1$, $h_2=197/200$.
+The entire timing curves can differ by less than the tolerance on
+$[0,2.7]$. With smooth laws one fixed pair agrees on this whole interval.
+The settings include $X=0.30,0.93$ of Figure 53 in~\cite{camera}.
+We specify our own returned times rather than fitting that figure's
+mock values.
+
+\paragraph{Exact starting profiles.}
+Put $d=1-b^2/1000$, $q=1/d$, $Q^2=18$, $g=3/25$. For $j=1,2$ let
+\begin{align*}
+ C_j(b)&=C_0-18b+\beta b^3+\sum_{i=0}^5 Y_{ji}(b-r_i)_+^3,
+ &r_i&=17/25+4i/75,\\
+ F_j(b)&=1-\int_0^b t^2 d(t)C_j(t)\,dt,
+ & f_j&=F_j,\qquad v_j=F_j/d .
+\end{align*}
+Here $(t)_+=\max(t,0)$. Use the following exact rational inputs.
+\begin{center}\small
+\begin{tabular}{crrrrrr}\toprule
+$Y_{ji}$ & 0 & 1 & 2 & 3 & 4 & 5\\\midrule
+I & $-10.900$ & $57.136$ & $-62.010$ & $2.715$ & $1.866$ & $1.607$\\
+II & $y$ & $w$ & $-8.970$ & $48.022$ & $0$ & $0$\\\bottomrule
+\end{tabular}
+\end{center}
+The linear equations $C_j(h_j)=g$, $F_j(h_j)=0$ uniquely determine
+\[
+ (C_0,\beta,y,w)\simeq(14.955531,3.026601,47.748320,-89.659327).
+\]
+The code solves over the rationals. Since $S=0.008/d$, the scalar
+has no quadratic term. Equation~\eqref{reconstruct} gives
+$U=-6-\phi^2+O(\phi^4)$ and $Z''(0)=2(3\beta/18-0.001)/0.008$.
+
+\paragraph{Finite certificate.}
+On the fourteen polynomial cells check positivity of $u$,
+$d^6u C D_*$, $d^3[M-g(e^2)_b/2]$ and a lower bound for
+$d^2 W_\perp$ using $\phi^2/b^2\ge0.008$. Multiply the last by $b^2$
+off the first cell. All are polynomials after cancellation.
+Positive $u$ and the endpoints imply $C\ge g$ and $F>0$ before each
+horizon. Equation~\eqref{mode1} holds since $S_b\ge0$ and $b^2S<0.009$.
+The final margins in \eqref{therm} exceed $8.37$ and $10.88$.
+Two exact calculations check all 56 polynomial signs. One bounds a
+polynomial by its Bernstein coefficients, subdividing as necessary.
+The other counts real roots and evaluates endpoint signs. The common
+prefix through $b=0.68$ has $s>2.78$ at its end, by the left sum on
+512 equal subintervals for the increasing integrand $C_0 b^2d/F$.
+The test inputs are splines. Only the following replacements are
+used as physical solutions.
+
+\paragraph{Smoothing.}
+At each knot blend the analytic continuations of the left and right
+$v$ on a short interval to its right, with a fixed smooth switch
+rescaled to length $\delta$. They agree through derivative order
+three at the knot, so the change in derivative order $j\le3$ is
+$O(\delta^{4-j})$. This gives $C^2$ convergence of $C$ away from
+the unchanged boundary. The horizon position and slope stay exact.
+All strict tests persist by compactness, including the spectator test
+with its removable boundary limit. For $(e^2)_b$ use $2S+bS_b>0$.
+The fixed smooth pair retains its entire common prefix.
+Its retarded shear signals agree for lags below twice the common optical
+depth, by finite propagation in the wave equation of Section~\ref{spectrum}.
+
+\paragraph{Analytic transfer.}
+Take the reciprocal speed $W=1/v$ on either smoothed profile and write
+\[
+ W(b)=\frac1{g h^2(h-b)}+T_{K-1}(b)+b^K G(b),\qquad K\ge7 ,
+\]
+where $T_{K-1}$ is the boundary Taylor polynomial of the regular part.
+Then $G$ is smooth up to both ends. Select the distinct work depths
+$0<b_1<\dots<b_n<h$ in this profile, with $b_0=0$. Impose zero
+change of the two integrals of $W$ against $1,b^2$ on each successive
+interval. At node $b_i$ preserve the derivatives of $W$ of orders
+$0,\ldots,r_i-1$ for requested order $r_i$. These conditions preserve
+both $z(b_i)$ and $s(b_i)$ and their derivatives to sufficient order.
+The inverse maps are regular at positive nodes.
+
+Approximate $G$ by polynomials in $C^p$, $p\ge\max(3,\max_i r_i)$,
+by approximating its highest derivative and integrating. Correct the
+residuals with a polynomial of degree below $N=2n+\sum r_i$ added
+to the approximation. Its linear system has weight $b^K$ and is
+invertible. A nonzero polynomial in the kernel must have the prescribed
+root multiplicities at the nodes and at least two further sign changes
+inside each interval. Otherwise its integral against $1$ or against
+$b^2-y^2$ for the sole sign change $y$ has strict sign. This requires
+at least $N$ roots. The correction tends to zero for every fixed list.
+
+For a total change $\xi$ in $G$ the velocity becomes
+$v/(1+b^K\xi v)$. The new $v$ is analytic through the horizon with
+unchanged slope and zero. At zero depth, $C$ changes by $O(b^{K-3})$
+with differentiated bounds. The vacuum data and $Z''(0)$ are unchanged.
+The tests persist by $C^3$ control of the weighted velocity change,
+giving $C^2$ control of $C$. The reconstructed couplings are analytic
+by scalar monotonicity. Both integrals in \eqref{work} converge uniformly
+on compact radial intervals before the horizon, as do the continuous
+inverse curves through any smaller observing window, even at zero.
+Apply the procedure separately on both axes. This proves the theorem.
+No explicit polynomial degree bound is needed or supplied.
+
+\paragraph{A longer window.}
+Fix once an analytic replacement of branch I with strict margins.
+If the window ends at $b=B_*<1$, put $\alpha=1-B_*$. Take a smooth
+step $\chi$ from zero to one on $[1-3\alpha/4,1-\alpha/4]$.
+For $|h-1|\le c\alpha^3$ add to the velocity
+\[
+ \chi(b)\{-v(h)+[-gh^2-v_b(h)](b-h)\}.
+\]
+Use the analytic continuation of $v$ just beyond one if necessary.
+This sets the desired zero and slope with a $C^3$ cost bounded by
+a constant times $|h-1|/\alpha^3$. The support starts at $b\ge1/4$.
+A sufficiently small fixed $c>0$ preserves all strict margins on the
+moving interval. The prefix remains unchanged. Analytic transfer gives
+the same finite-data conclusion with a range-dependent gap.

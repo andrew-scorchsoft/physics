@@ -179,7 +179,7 @@ status = "current"
 folder = "papers/gravity/gravity-06"
 pdf = "two-shear-readings-and-the-horizon-area.pdf"
 summary = "Two measurements limit both the size of a horizon and how much of its energy is electrical."
-verdict = "Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right."
+verdict = "Answers part of a question from Mohsenvand's 2026 preprint. The paper gives 73.45% to 75.40%. [Later work](explorations/shear-gap) narrows that to 74.7664% to 75.09% for the homogeneous scalar test."
 builds_on = ["G05"]
 ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra. Claude checked it and found the stable example"
 checks = "Re-derived by a second AI system."
@@ -211,6 +211,62 @@ verdict = "A computer-assisted proof of one case of a recognised conjecture, for
 builds_on = ["G07"]
 ai = "Claude"
 checks = "Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found."
+
+[[paper]]
+id = "G09"
+title = "What can finite shear readings tell us about a horizon?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-09"
+pdf = "finite-shear-readings-and-horizon-area.pdf"
+summary = "Can two charged horizons obey the same analytic laws and give the same readings, yet have different areas?"
+verdict = "Yes for any list chosen in advance. Fix the law first and almost every triple of exact settings separates unequal areas. Homogeneous scalar stability only."
+builds_on = ["G06B", "G05"]
+ai = "OpenAI Codex with parallel research and review agents"
+checks = "Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review."
+
+[[paper]]
+id = "G10"
+title = "The most compact stable star is made of the stiffest matter"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-10"
+pdf = "the-most-compact-stable-star.pdf"
+summary = "Whatever limit you put on the speed of sound, the stiffest matter allowed makes the most compact stable star."
+verdict = "A computer-assisted proof of a 2018 conjecture for every limit up to the speed of light. Yukie Maeda proved the light-speed case first, by much the same method. No specialist has checked ours. It assumes no rotation and fast phase changes."
+builds_on = ["G08", "G11"]
+ai = "Claude"
+checks = "Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found."
+
+[[paper]]
+id = "G11"
+title = "How tightly can a gas cloud be packed?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-11"
+pdf = "how-tightly-can-a-gas-cloud-be-packed.pdf"
+summary = "If sound in a gas cloud never passes a set speed, no arrangement of the gas beats the cloud astronomers have used since the 1950s."
+verdict = "A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it."
+builds_on = ["G08"]
+ai = "Claude"
+checks = "Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes."
+
+[[paper]]
+id = "G12"
+title = "How much horizon entropy can shear measurements reveal?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-12"
+pdf = "horizon-entropy-from-shear.pdf"
+summary = "Two charged horizons can hide a 3.0689% entropy difference from any chosen finite list of early shear tests. A single longer strain ramp separates them."
+verdict = "The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. No microscopic realisation or specialist review."
+builds_on = ["G04", "G09"]
+ai = "OpenAI Codex with parallel research and review agents"
+checks = "Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument."
 
 [[paper]]
 id = "F01"
