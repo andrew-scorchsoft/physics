@@ -90,7 +90,7 @@ We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table
 | 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
-| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
+| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Active | What's the exact area limit between 73.45% and 75.40%? |
 <!-- directions:end -->
 
 [See them all, and how scoring works](DIRECTIONS.md).
