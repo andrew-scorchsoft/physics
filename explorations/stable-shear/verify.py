@@ -112,4 +112,3 @@ def check(sol, rows):
 
 if __name__ == '__main__':
     check(*profiles())
-

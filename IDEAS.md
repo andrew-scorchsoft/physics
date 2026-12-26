@@ -61,7 +61,7 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
 | Not scored yet | [T19-104 · Can two horizons hide different areas in the same theory?](explorations/thousand-directions/territories/T19.md#t19-104) | D06 | Done |
 | Not scored yet | [T19-105 · Can any finite list of shear readings determine the area with analytic matter laws?](explorations/thousand-directions/territories/T19.md#t19-105) | T19-104 | Done |
-| Not scored yet | [T19-106 · Do stable charged horizons still hide entropy from finite shear observations?](explorations/thousand-directions/territories/T19.md#t19-106) | T19-105 | Active |
+| Not scored yet | [T19-106 · Do stable charged horizons still hide entropy from finite shear observations?](explorations/thousand-directions/territories/T19.md#t19-106) | T19-105 | Done |
 
 ## Challenged scores
 

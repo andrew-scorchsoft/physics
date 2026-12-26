@@ -525,3 +525,30 @@ status = "numerical"
 claim = "If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10."
 why = "Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers."
 weak = "It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could."
+
+[[result]]
+id = "R73"
+exploration = "explorations/stable-shear"
+status = "conditional"
+checked = "read"
+claim = "Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta."
+why = "Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve."
+weak = "Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed."
+
+[[result]]
+id = "R74"
+exploration = "explorations/stable-shear/bounds"
+status = "conditional"
+checked = "read"
+claim = "With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases."
+why = "Interpolation removes the time offset and two decaying terms. A small early time shift followed by a late area change attains the leading uncertainty even for the whole noisy record."
+weak = "Requires exact work targets, a specified regular coordinate, common thermodynamic parameters and the linear mode assumptions. The laws vary. In a fixed Reissner–Nordström family the answer is different."
+
+[[result]]
+id = "R75"
+exploration = "explorations/stable-shear"
+status = "conditional"
+checked = "read"
+claim = "In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range."
+why = "Near a weak scalar profile, a weighted Schur complement stays positive through the boundary. Vary the horizon after the last observation and apply the G09 continuation with the stronger bounds."
+weak = "Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair."

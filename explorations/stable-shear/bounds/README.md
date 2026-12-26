@@ -87,7 +87,7 @@ $$
 In particular a fixed small timing tolerance gives worst-case absolute
 area error asymptotic to $2C_0\epsilon/S$. Even the whole noisy curve
 cannot improve that leading guarantee. Every lower-bound pair can share
-one smooth action chosen for the experiment. This does not give a lower
+one smooth action chosen for the experiment. [The analytic extension](analytic.md) uses another reference state. This does not give a lower
 bound for a specific theory fixed before $S$ and $\epsilon$ are chosen.
 
 ## Four readings suffice for the upper bound
@@ -199,7 +199,7 @@ $u$ by $e^{-s_0/H}$. The function is constant on a neighbourhood of
 zero in $u$. Choose a small constant $c>0$ to stay inside both the
 mode-test neighbourhood and the strict smoothness allowance.
 
-* If $\epsilon\le E$, take $s_0=S$ and $p=cE$. All readings through
+* For any $\epsilon$, take $s_0=S$ and $p=cE$. All readings through
   $S$ agree exactly.
 * If $\epsilon>E$, take $s_0=L$ and $p=c\epsilon/(1+D)$. The maximum
   timing change is at most $pD/C_0\le2\epsilon$ for $c\le 2C_0$.

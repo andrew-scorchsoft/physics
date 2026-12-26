@@ -87,6 +87,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
 | [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
+| [R73](#r73) | Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
+| [R74](#r74) | With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear/bounds) |
+| [R75](#r75) | In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
 
 ## Details
 
@@ -695,3 +698,33 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
 - **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could.
 - **Source:** [notes](explorations/ligo/classical)
+
+<a id="r73"></a>
+### R73 · 🔗 Conditional
+
+**Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta.**
+
+- **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed.
+- **Source:** [notes](explorations/stable-shear)
+
+<a id="r74"></a>
+### R74 · 🔗 Conditional
+
+**With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases.**
+
+- **Why:** Interpolation removes the time offset and two decaying terms. A small early time shift followed by a late area change attains the leading uncertainty even for the whole noisy record.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires exact work targets, a specified regular coordinate, common thermodynamic parameters and the linear mode assumptions. The laws vary. In a fixed Reissner–Nordström family the answer is different.
+- **Source:** [notes](explorations/stable-shear/bounds)
+
+<a id="r75"></a>
+### R75 · 🔗 Conditional
+
+**In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range.**
+
+- **Why:** Near a weak scalar profile, a weighted Schur complement stays positive through the boundary. Vary the horizon after the last observation and apply the G09 continuation with the stronger bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair.
+- **Source:** [notes](explorations/stable-shear)

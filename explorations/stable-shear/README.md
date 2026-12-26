@@ -35,7 +35,7 @@ terms. Temperature is not an input.
 | Area density | $1$ | $40000/38809$ |
 | $4\pi T$ | $0.12$ | $0.116427$ |
 | Electric flux | $\sqrt{18}$ | $\sqrt{18}$ |
-| $C_0$, proportional to enthalpy density | $14.955530915\ldots$ | same |
+| $C_0$, proportional to enthalpy density | $14.955530914999\ldots$ | same |
 | Chemical potential | $(C_0-0.12)/\sqrt{18}$ | same |
 
 The entropy density is the area density divided by $4G_4$.
@@ -78,6 +78,22 @@ same lower bounds with the action disclosed and the complete early
 curve supplied. A measurement of temperature would distinguish the
 states immediately since $4\pi T=C_h h^2$. Their scalar expectation
 values also point along different axes.
+
+## Two further results
+
+* [One scalar](one-scalar.md). In Gravity 09's original standard
+  quantisation we obtain a conditional all-momentum result for a
+  different pair with a smaller, unquantified gap. This argument
+  uses the shooting proof in Gravity 09.
+* [Viscosity](transport.md). For the analytic two-scalar pair, add
+  any finite order of the high-imaginary-frequency shear expansion to
+  the early data. The two zero-frequency viscosities can still differ
+  by 3.0689%. This refers to a classical response in common units.
+  It leaves open what data a microscopic quantum theory supplies.
+
+The [analytic timing addendum](bounds/analytic.md) also proves a distinction
+between an exact continuous record and any finite sampling design, even
+under a common smoothness bound near the horizon.
 
 ## Constructing the two exteriors
 
@@ -131,6 +147,7 @@ Run from this folder with Python, SymPy and assertions enabled.
 
 ~~~sh
 python verify.py
+python recheck.py  # independent calculation, also requires SciPy
 python jrr/check.py
 ~~~
 
@@ -148,7 +165,10 @@ these are
   $Z_{\rm other}''(0)=2(3A/18-0.001)/0.008$ and
   $-v_b/b=bC-0.002F/d^2$.
 
-It checks the remaining Hessian inequality at both horizons. These
+It checks the remaining Hessian inequality at both horizons.
+[recheck.py](recheck.py) reconstructs the inputs from scratch, counts
+real polynomial roots instead of using Bernstein coefficients and
+checks the three numerical timing values by quadrature. These
 are bounds on quadratic forms, without a scan in wave number and
 without assuming a uniform spectral gap. The [field-equation check](jrr/)
 substitutes master solutions into the linearised equations and includes
@@ -195,4 +215,3 @@ A failed sufficient test does not prove an instability.
 
 [Search and review record](REVIEW.md). No laboratory or astronomical
 prediction follows from the constructed actions alone.
-

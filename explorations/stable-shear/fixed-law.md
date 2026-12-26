@@ -93,4 +93,3 @@ the two comparison equations gives $U/s\to1/12$. Thus
 $D_S(3)\sim S^2/432$. The limits above are ordered. We do not infer a
 uniform joint limit or compare constants between differently calibrated
 families. The minimax absolute error is half the spread.
-
