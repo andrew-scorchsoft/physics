@@ -1,0 +1,32 @@
+[area]
+name = "Is gravity quantum?"
+
+[[problem]]
+id = "Q0015"
+title = "At what energy, if any, would Einstein's relativity start to fail?"
+question = "Some approaches to quantum gravity suggest that high-energy light travels at a slightly different speed. Would such an effect set in only at the Planck scale, the natural energy of quantum gravity, or at a lower energy that is easier to reach?"
+quote = "Whether this happens effectively at an intermediate length/energy scale or at the fundamental \\ac{QG} scale is unclear and depends on the theoretical approach under consideration"
+paper = "2312.00409"
+where = "Theoretical challenges"
+year = 2023
+cites = 127
+settled_by = "A derivation of the scale from a definite quantum gravity theory, checked against arrival times from distant bursts at different redshifts."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0025"
+title = "Would spacetime having fewer dimensions at tiny scales leave a visible trace?"
+question = "Several approaches to quantum gravity find that spacetime behaves as if it had about two dimensions, not four, at the smallest scales. Does this lead to any effect we could observe, for example in the early universe?"
+quote = "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known"
+paper = "2604.05641"
+where = "90.2cm"
+year = 2026
+cites = 5
+settled_by = "A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data."
+also = ["2111.05659"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

@@ -1,0 +1,62 @@
+[area]
+name = "Quantum field theory"
+
+[[problem]]
+id = "Q0036"
+title = "Is there truly no space of states for gravitational scattering?"
+question = "Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?"
+quote = "We certainly have not proven that no such choice could work"
+paper = "2203.14334"
+where = "Non-Faddeev-Kulish representations"
+year = 2022
+cites = 118
+settled_by = "A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0037"
+title = "What are the odds of each result when measuring a quantum field's energy?"
+question = "For simple measurements of a free quantum field, knowing all the averages fixes the probability of each result. For quantities such as energy density the averages grow too fast for the usual theorem to apply. How are the probabilities then determined?"
+quote = "Determining the probability distribution for general, nonlinear observables remains an open problem"
+paper = "2203.14334"
+where = "Algebraic scattering theory"
+year = 2022
+cites = 118
+settled_by = "A method that fixes a unique distribution for smeared nonlinear quantities such as the stress tensor, or an example where it is truly ambiguous."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0044"
+title = "In four dimensions, does scale symmetry always bring conformal symmetry?"
+question = "A theory that looks the same at every zoom level often has a larger symmetry, called conformal symmetry, which preserves angles. In two dimensions this is proved under standard conditions. Is it always true in four dimensions for theories with sensible probabilities, even when interactions are strong?"
+quote = "it has not been established nonperturbatively that scale invariance implies conformal invariance in a unitary theory"
+paper = "2612.09887"
+where = "Spectral representation and the main theorem"
+year = 2026
+cites = 0
+settled_by = "A proof that does not rely on weak coupling, or a unitary four-dimensional theory with scale but not conformal symmetry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0060"
+title = "What is the right way to compute interactions on discrete spacetime?"
+question = "On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?"
+quote = "Let us leave the question of which object is the correct one for future investigations"
+paper = "2306.12484"
+where = "Interacting 2-point function"
+year = 2023
+cites = 5
+settled_by = "Computing both on large causal sets and comparing them with the known continuum result at the same order."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

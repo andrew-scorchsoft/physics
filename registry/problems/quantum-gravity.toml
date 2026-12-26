@@ -1,0 +1,497 @@
+[area]
+name = "Quantum gravity"
+
+[[problem]]
+id = "Q0007"
+title = "What kind of spacetime allows both a universal speed and a universal length?"
+question = "Doubly special relativity changes Einstein's rules so that all observers agree on a tiny length or a huge energy as well as on the speed of light. The rules are worked out for energy and momentum. What spacetime, if any, goes with them?"
+quote = "It is unclear which type of spacetime picture is required by the DSR framework"
+paper = "gr-qc/0210063"
+where = "Which spacetimes are compatible with the DSR framework?"
+year = 2002
+cites = 320
+settled_by = "A consistent spacetime model for several interacting particles that reproduces the modified energy and momentum rules, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0013"
+title = "Where does the observer in quantum gravity's equations come from?"
+question = "To give a region of space a finite entropy, recent work adds an observer carrying a clock by hand. Can that observer be shown to arise from gravity itself, or from its holographic description, instead of being put in?"
+quote = "it remains an open question how this degree of freedom emerges from either a bulk quantum gravitational or holographic description"
+paper = "2306.01837"
+where = "Interpretation of the observer"
+year = 2023
+cites = 197
+settled_by = "A model with only gravity and ordinary fields in which the clock variable and its algebra appear without being added."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0014"
+title = "What does the no-boundary state look like in a general closed universe?"
+question = "The Hartle-Hawking proposal gives a natural quantum state for a closed universe by summing over smooth geometries with no beginning edge. For most closed universes nobody knows which geometry dominates that sum, or even whether the state can be normalised. Can either be determined?"
+quote = "a stable Euclidean solution that is a candidate to dominate the evaluation of $\\Psi_\\HH$ is not known"
+paper = "2308.03663"
+where = "Unnormalizable States and Unbounded Entropies"
+year = 2023
+cites = 165
+settled_by = "Finding the dominant stable solutions for a broad class of closed universes, and showing whether the state is normalisable."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0016"
+title = "Do spin foams settle into one smooth theory of gravity?"
+question = "Spin foams build quantum spacetime from discrete pieces, as a sum over histories in loop quantum gravity. The result depends on arbitrary choices of pieces and weights. Is there a limit of ever finer pieces where the choices stop mattering, and is the resulting theory general relativity?"
+quote = "A central open question is whether spin foams have a continuum limit that removes this ambiguity, and which theory this limit describes"
+paper = "2612.40411"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "Showing that a spin foam model has a well-defined refinement limit and computing its long-distance behaviour."
+also = ["2104.04394", "1703.09149"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0017"
+title = "Can the spin foam model that acts like gluons also give gravity?"
+question = "In one regime, a leading spin foam model of quantum spacetime was found to behave like the theory of gluons, on a regular lattice background. Is there another regime of the same model, perhaps with large spins, where the same field behaves like gravity?"
+quote = "It is open whether, and in which regime of the same amplitude, this connection acquires the dynamics of gravity"
+paper = "2612.40411"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "Identifying a regime where the model's correlations match those of a graviton, or showing that no such regime exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0019"
+title = "Is supersymmetric higher-spin gravity consistent in an expanding universe?"
+question = "Higher-spin gravity extends gravity with infinitely many massless fields. Some papers say its supersymmetric version in de Sitter space gives unphysical negative probabilities, and others say it does not. Which is right?"
+quote = "The unitarity properties of the corresponding theory of supersymmetric higher-spin gravity in Lorentzian signature have not been settled"
+paper = "2612.36103"
+where = "A list of main results accompanied by technical details"
+year = 2026
+cites = 0
+settled_by = "A full analysis of the free and interacting theory that shows a positive inner product, or finds an unavoidable negative-norm state."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0021"
+title = "Does the time step in simulated quantum universes act like local time?"
+question = "Causal dynamical triangulations simulate quantum spacetime as stacked slices. The slice number acts like cosmic time for the universe as a whole. Is there anything measurable for which it also acts like time at a particular place?"
+quote = "whose behaviour allows for an interpretation of $t$ in terms of a specific, more local notion of time is currently not known"
+paper = "1905.08669"
+where = "Causal structure, Wick rotation, time and all that"
+year = 2019
+cites = 435
+settled_by = "Finding and measuring a coordinate-independent two-point quantity that shows, or rules out, local time behaviour."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0022"
+title = "Is the strange second phase of simulated spacetime also a real universe?"
+question = "Simulations of quantum spacetime by causal dynamical triangulations have a phase that looks like an expanding de Sitter universe. Next to it lies a bifurcation phase with a less even structure. Does that phase also turn into a sensible classical spacetime at large scales?"
+quote = "also the bifurcation phase is interesting from a quantum gravity point of view, and has a good classical limit"
+paper = "1905.08669"
+where = "The bifurcation phase"
+year = 2019
+cites = 435
+settled_by = "Measuring its volume profile, dimension and curvature on larger simulations to see whether they approach a smooth geometry."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0023"
+title = "Do lattice simulations of gravity have a true high-energy limit?"
+question = "Asymptotic safety says gravity stays well behaved at arbitrarily high energies because its couplings settle at a fixed point. Do computer simulations of spacetime built from small blocks (causal dynamical triangulations) contain such a point, so that the block size can be taken to zero?"
+quote = "but clearly the quality of the data is such that this is not settled yet"
+paper = "2408.07808"
+where = "Discussion"
+year = 2024
+cites = 30
+settled_by = "Larger simulations near the phase boundaries that show scaling to zero block size with stable critical exponents, or its absence."
+also = ["1905.08669"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0024"
+title = "How do two leading ways of probing quantum gravity's scales match up?"
+question = "Lattice simulations and the functional renormalisation group both study how gravity changes with scale, but they define scale differently. What exact dictionary links the lattice correlation length to the energy cutoff in the other method, so that their critical exponents can be compared?"
+quote = "we do not know the precise connection between our correlation length"
+paper = "2408.07808"
+where = "The putative UV limit"
+year = 2024
+cites = 30
+settled_by = "A derived or measured map between the two scales, tested by both methods giving the same value for one physical quantity."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0026"
+title = "What is empty flat space in loop quantum gravity?"
+question = "Loop quantum gravity describes space as a quantum network. Nobody has found the state that solves its full equations and looks like ordinary flat, empty spacetime at large scales. What is it, and do its ripples behave like gravitons?"
+quote = "solutions to the quantum Einstein's equation corresponding to Minkowski spacetime are not known"
+paper = "2111.05659"
+where = "Loop quantum gravity"
+year = 2021
+cites = 644
+settled_by = "An explicit physical state whose large-scale geometry and small fluctuations match flat spacetime with gravitons."
+also = ["gr-qc/9710008"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0027"
+title = "Do lattice models of quantum spacetime recover Einstein's full symmetry?"
+question = "Causal dynamical triangulations build spacetime with a preferred slicing into moments of time. General relativity has no preferred slicing. As the building blocks shrink, does the full symmetry return, or does a preferred time survive as in Horava-Lifshitz gravity?"
+quote = "the nature of spacetime symmetries in the continuum limit is an open question"
+paper = "2111.05659"
+where = "Causal dynamical triangulations"
+year = 2021
+cites = 644
+settled_by = "Measuring quantities in the smooth limit that differ between full general covariance and a preferred slicing."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0030"
+title = "What is the right equation of motion for loop quantum gravity?"
+question = "The Hamiltonian constraint is the equation that says how quantum space evolves. In loop quantum gravity it can be written in several ways, and the finished versions do not faithfully mirror the symmetry algebra of Einstein's theory. Is there a version that does, and is it unique?"
+quote = "the physical meaning and implications of these choices still remain unclear"
+paper = "2104.04394"
+where = "Discussion"
+year = 2021
+cites = 345
+settled_by = "Constructing an operator for real spacetime gravity whose algebra matches the classical one, and showing how much freedom is left."
+also = ["gr-qc/9710008"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0031"
+title = "Can waves on a discrete spacetime evolve without blowing up?"
+question = "In causal set theory spacetime is a random web of points linked by cause and effect. Known wave equations on it give the right smooth limit, but in four dimensions there are signs that waves grow out of control. Does any version have both the right limit and stable waves?"
+quote = "It is still an open question whether there is a subfamily of these operators that lead to a stable evolution"
+paper = "1903.11544"
+where = "The d'Alembertian  for a scalar field"
+year = 2019
+cites = 284
+settled_by = "Finding a causal set wave operator in four dimensions with no growing modes, or proving that every one in the known family has them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0032"
+title = "Does the discrete formula for curvature work in every spacetime?"
+question = "Causal set theory gives a way to read off curvature by counting small patterns of linked points. It has been checked only in approximately flat regions. Does the count give the right curvature, and so Einstein's action, in any curved spacetime?"
+quote = "Generalising this calculation to arbitrary spacetimes is highly non-trivial but is an important open question in CST"
+paper = "1903.11544"
+where = "The Ricci scalar and the Benincasa--Dowker action"
+year = 2019
+cites = 284
+settled_by = "A proof that the averaged discrete operator converges to the wave operator plus the curvature term in general spacetimes, or a counterexample."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0034"
+title = "How could a discrete quantum universe turn into smooth spacetime?"
+question = "Simulations of tiny two-dimensional causal sets, discrete webs of cause and effect, find a phase that is very uniform but does not look like spacetime at all. It could make a good starting state for a universe. What would drive it into a smooth, spacetime-like phase?"
+quote = "it is an open question how one exits this phase into a manifold-like phase"
+paper = "1903.11544"
+where = "A continuum-inspired dynamics"
+year = 2019
+cites = 284
+settled_by = "A dynamical rule, shown in simulations or analytically, that takes the discrete universe from one phase to the other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0039"
+title = "Does evidence for safe quantum gravity survive a fairer treatment of the background?"
+question = "The evidence that gravity has a well-behaved high-energy fixed point often splits spacetime into a fixed background plus ripples and then treats the two alike. The minimal essential scheme keeps only physically meaningful couplings. Does its stable fixed point survive when background and ripples are treated separately?"
+quote = "a critical open question is the extension of the \\ac{MES} to setups beyond the background field approximation"
+paper = "2312.03831"
+where = "Discussion"
+year = 2023
+cites = 50
+settled_by = "Repeating the calculation with separate background and fluctuation couplings and comparing the fixed point and its exponents."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0042"
+title = "Why do safe quantum gravity's predictions lie on a nearly flat plane?"
+question = "If gravity is asymptotically safe, meaning controlled by a high-energy fixed point, only some values of the low-energy couplings are allowed. In two studies these values lie almost exactly on a flat plane in the space of couplings. Is that an accident of the approximation or a general rule?"
+quote = "Whether this is a coincidence or a universal feature of \\ac{AS} is unclear, and deserves further systematic investigations"
+paper = "2405.08860"
+where = "Summary and conclusions"
+year = 2024
+cites = 44
+settled_by = "An analytic explanation, or calculations with more couplings and different matter that keep or lose the planar shape."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0043"
+title = "Does gravity's high-energy fixed point survive in real time?"
+question = "Most evidence that gravity stays well behaved at high energies uses imaginary time, where space and time are treated alike. In real time, extra effects depend on the background spacetime and the quantum state. Could these change or remove the fixed point?"
+quote = "Whether the choice of specific backgrounds and states can significantly alter this mechanism will be addressed in future works"
+paper = "2310.20603"
+where = "Conclusions"
+year = 2023
+cites = 41
+settled_by = "A real-time calculation that includes the state-dependent terms on several backgrounds and shows whether the fixed point persists."
+also = ["2309.08258"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0048"
+title = "Is asymptotically safe gravity local at its deepest level?"
+question = "In an ordinary local theory, things affect only their immediate surroundings. If gravity is controlled by a high-energy fixed point, is the fundamental theory there local, with a finite number of derivatives, or does it contain built-in action at a distance?"
+quote = "Whether asymptotically safe gravity is realized by a bare action polynomial in derivatives"
+paper = "2107.06897"
+where = "Conclusions"
+year = 2021
+cites = 54
+settled_by = "Reconstructing the fundamental action from the fixed point well enough to show whether it ends at a finite number of derivatives."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0049"
+title = "Does asymptotically safe gravity forbid exact global symmetries?"
+question = "Black hole and string theory arguments say that quantum gravity allows no exact global symmetry, such as strict conservation of a charge with no force attached. Is this also true if gravity is an ordinary quantum field theory with a safe high-energy fixed point?"
+quote = "it would be interesting to explore this foundational issue further in the direction that we have outlined in this paper"
+paper = "2107.06897"
+where = "Conclusions"
+year = 2021
+cites = 54
+settled_by = "Showing that symmetry-breaking terms are always produced in asymptotically safe gravity with matter, or that an exact global symmetry survives."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0050"
+title = "What full theory lies behind loop gravity's singularity-free black holes?"
+question = "Loop quantum gravity suggests corrected equations in which a perfectly round black hole has no singularity. These equations are written only for that special shape. Is there a full theory, with no symmetry assumed, that reduces to them?"
+quote = "This is a technically difficult issue that is still open"
+paper = "2301.01309"
+where = "Discussion"
+year = 2023
+cites = 84
+settled_by = "An action for general spacetimes whose static, spherical solutions are the proposed ones, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0055"
+title = "What does loop quantum gravity's free number mean?"
+question = "Loop quantum gravity contains a number, the Immirzi parameter, that sets the size of the smallest areas but drops out of Einstein's classical equations. Is it a real constant of nature with observable effects, does it change with scale, or is it a side effect of how the theory is built?"
+quote = "In particular, the meaning of $\\gamma$ is unclear"
+paper = "gr-qc/9710008"
+where = "Physical"
+year = 1997
+cites = 922
+settled_by = "A prediction that depends on the number and can be measured, or a proof that it drops out of every physical result."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0056"
+title = "What do heat and temperature mean when there is no fixed time?"
+question = "Ordinary thermodynamics relies on energy and a clock. In general relativity there is no preferred time, and the total energy of a closed space is not defined in the usual way. How should temperature, equilibrium and entropy be defined for the gravitational field itself?"
+quote = "at the roots of the black hole entropy puzzle there is a basic physical problem, which, to my understanding, is still open"
+paper = "gr-qc/9710008"
+where = "Physical"
+year = 1997
+cites = 922
+settled_by = "A generally covariant statistical mechanics that gives the known results as limits and yields black hole entropy without extra assumptions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0057"
+title = "When does a web of cause and effect amount to one smooth spacetime?"
+question = "Causal set theory says spacetime is a discrete set of events plus the record of which can influence which. Does a dense enough set fix a single smooth spacetime, up to tiny changes? What is the right mathematical notion of the limit?"
+quote = "Understanding in what precise sense the continuum limits of such discrete causal sets are smooth Lorentzian manifolds is one of the major challenges within the causal set program"
+paper = "2401.17376"
+where = "Connecting discrete and continuous worlds: causal sets versus Lorentzian manifol"
+year = 2024
+cites = 10
+settled_by = "A precise convergence theorem showing that causal sets approach a unique smooth spacetime, with clear conditions."
+also = ["2405.14059"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0059"
+title = "How coarse must discrete spacetime be to suppress non-spacetime webs?"
+question = "Most webs of cause and effect look nothing like spacetime. In causal set theory, quantum interference has been shown to suppress a large class of them, if the basic length is above about 1.1 times the Planck length. Is that the true threshold, or does the suppression also work below it?"
+quote = "We do not know whether these limits are sharp"
+paper = "2405.14059"
+where = "Suppression of ``bad'' causal sets"
+year = 2024
+cites = 6
+settled_by = "An exact asymptotic evaluation of the sum over two-layer sets just below the threshold, or an improved bound."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0061"
+title = "What shape do the straightest paths trace out in discrete spacetime?"
+question = "In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?"
+quote = "The question of whether this result holds for large intervals is still open"
+paper = "2611.09056"
+where = "Shape of the tube and long-term behavior of the thickness"
+year = 2026
+cites = 0
+settled_by = "Larger simulations or a scaling argument that give the tube's shape and width as the interval grows."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0064"
+title = "Do tiny quantum gravity effects tame the end of a closed universe?"
+question = "In a simple two-dimensional closed universe that ends in a crunch, what an observer measures grows without limit near the end. Do very small effects from spacetimes with extra handles or wormholes make the answer finite?"
+quote = "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen"
+paper = "2501.02632"
+where = "Discussion"
+year = 2025
+cites = 102
+settled_by = "Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0066"
+title = "How many quantum states can an observer in an expanding universe access?"
+question = "When an observer is included, the space of quantum states of a de Sitter universe is estimated to be huge but finite, instead of having just one state. In the two-dimensional model of de Sitter gravity called JT gravity, what is its exact size?"
+quote = "determine the precise dimension of the Hilbert space"
+paper = "2501.02632"
+where = "Observers in de-Sitter space"
+year = 2025
+cites = 102
+settled_by = "An exact calculation of the rank of the matrix of state overlaps with the observer included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0067"
+title = "Do instantons really repair gravity's negative probabilities?"
+question = "Wormholes carrying axion fields can make the gravitational sum over histories give forbidden negative results. Requiring tunnelling events, called instantons, to step in gives a bound on axions. Do they really restore every positivity condition?"
+quote = "we have not proved that positivity is in fact restored once instantons proliferate"
+paper = "2605.05305"
+where = "Discussion"
+year = 2026
+cites = 39
+settled_by = "An explicit calculation, in one controlled model, of the amplitudes with instantons included that satisfies all the positivity conditions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0069"
+title = "Why does the count of an expanding universe's states come out complex?"
+question = "Gravity's sum over histories on a sphere is meant to count the states of a de Sitter universe, one with a positive cosmological constant. The answer carries a complex phase, which makes no sense for a count or a probability. What does the phase mean?"
+quote = "The ultimate interpretation of this result is still open"
+paper = "2504.00900"
+where = "de Sitter and S^D"
+year = 2025
+cites = 37
+settled_by = "A derivation from a well-defined state space or real-time integral that says what quantity the sphere computes and accounts for its phase."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0071"
+title = "Why is the state count infinite in a solvable two-dimensional universe?"
+question = "In an exactly solvable model of two-dimensional gravity, the sum over sphere-shaped histories is infinite. The same sum is supposed to give the entropy of an expanding universe. Does the infinity mean infinitely many states, a leftover symmetry that was not removed, or something else?"
+quote = "The correct interpretation of the divergence of the sphere partition function for this dilaton theory remains an open question"
+paper = "2501.10265"
+where = "Two-sphere partition function"
+year = 2025
+cites = 36
+settled_by = "A calculation in the exact dual matrix model that says what finite or infinite physical quantity the sphere represents."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0072"
+title = "What makes the wormhole sum finite when ordinary matter is included?"
+question = "Wormhole contributions explain several puzzles about black hole information in simple models of gravity. When ordinary matter is added without supersymmetry, very narrow wormholes make the sums infinite. What physical effect cures this?"
+quote = "such loop corrections result in a well-known divergence for wormholes of higher genus whose regularization is still not understood"
+paper = "2307.13051"
+where = "Introduction"
+year = 2023
+cites = 34
+settled_by = "A controlled model of two-dimensional gravity with matter in which the narrow-wormhole contributions are finite and match a definite quantum system."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

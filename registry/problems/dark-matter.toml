@@ -1,0 +1,17 @@
+[area]
+name = "Dark matter"
+
+[[problem]]
+id = "Q0004"
+title = "Can a flat disc galaxy hold itself up without a dark matter halo?"
+question = "Steady solutions for stars moving under their own gravity in general relativity have so far come out much fatter than real disc galaxies. Do very flat, realistic solutions exist at all, and do they need a surrounding dark matter halo to exist?"
+quote = "central open problem to answer the question whether or not it is possible to obtain solutions of the Einstein-Vlasov system which resemble realistic disk galaxies"
+paper = "2310.00776"
+where = "Solutions with disk-like morphology"
+year = 2023
+cites = 4
+settled_by = "Constructing thin, realistic disc solutions with and without a halo, or proving that they cannot exist without one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

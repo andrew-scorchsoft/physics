@@ -1,0 +1,32 @@
+[area]
+name = "Dark energy and modified gravity"
+
+[[problem]]
+id = "Q0009"
+title = "Can randomly varying dark energy ease two cosmic mismatches at once?"
+question = "Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?"
+quote = "Therefore it would be very interesting to see if Everpresent $\\Lambda$ can alleviate both at the same time"
+paper = "2311.14881"
+where = "The S_8 (or _8) Tension"
+year = 2023
+cites = 5
+settled_by = "A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0035"
+title = "Can randomly fluctuating dark energy vary from place to place consistently?"
+question = "Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?"
+quote = "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question"
+paper = "1903.11544"
+where = "The 1987 prediction for"
+year = 2019
+cites = 284
+settled_by = "A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

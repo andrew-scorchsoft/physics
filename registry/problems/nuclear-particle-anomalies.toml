@@ -1,0 +1,17 @@
+[area]
+name = "Particle and nuclear puzzles"
+
+[[problem]]
+id = "Q0029"
+title = "Why do the highest-energy cosmic rays run out?"
+question = "The number of cosmic rays drops sharply at the very highest energies. Is this because their sources cannot accelerate particles any further, or do collisions with background light on the way here also play a large part?"
+quote = "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute"
+paper = "2111.05659"
+where = "Ultra-high-energy cosmic rays"
+year = 2021
+cites = 644
+settled_by = "Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

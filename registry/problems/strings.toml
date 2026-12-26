@@ -1,0 +1,47 @@
+[area]
+name = "String theory and supergravity"
+
+[[problem]]
+id = "Q0038"
+title = "Do point-like branes stick together with exactly zero binding energy?"
+question = "String theory needs groups of D0-branes, its point-like objects, to form bound states that weigh exactly the sum of their parts. The link to eleven-dimensional M-theory relies on this. Can it be proved for any number of them, including when the extra dimensions are curled up on a Calabi-Yau space?"
+quote = "proving that such bound states can be found is an interesting and difficult open problem by itself"
+paper = "2212.03908"
+where = "Preliminary considerations"
+year = 2022
+cites = 103
+settled_by = "A proof that exactly the expected bound states exist for every number of D0-branes in the relevant setting."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0047"
+title = "Can string theory give a stable, realistic universe without low-energy supersymmetry?"
+question = "Supersymmetry pairs up particles and keeps string theory calculations under control, but we have not seen it. When it is broken at high energy, known string models tend to be unstable. Can one build a realistic universe that lasts long enough?"
+quote = "although a construction of realistic and (meta-) stable vacua is still an open problem"
+paper = "2107.06897"
+where = "Introduction"
+year = 2021
+cites = 54
+settled_by = "An explicit string construction with broken supersymmetry, controlled corrections, a long lifetime and realistic particle content."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0074"
+title = "Does string theory's state count match gravity's prediction for these black holes?"
+question = "For some supersymmetric black holes, gravity in string theory predicts the entropy including its first logarithmic correction. In one theory with 24 supersymmetries (N=6), nobody has counted the string states directly. Does the count give the predicted correction for black holes carrying only NS-type charges?"
+quote = "In this case the microscopic result is not known"
+paper = "2610.27073"
+where = "Black holes carrying pure NSNS charges"
+year = 2026
+cites = 3
+settled_by = "A direct count of the supersymmetric states in the asymmetric orbifold model, expanded at large charge and compared with the predicted coefficients."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

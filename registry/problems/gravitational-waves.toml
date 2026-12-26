@@ -1,0 +1,17 @@
+[area]
+name = "Gravitational waves and dense stars"
+
+[[problem]]
+id = "Q0028"
+title = "Which rivals to Einstein's gravity give reliable predictions for black hole collisions?"
+question = "A theory can only be simulated if small changes in the starting point give small changes later, which is called well-posedness. Beyond weak corrections to general relativity, which modified theories have this property for violent events such as black hole mergers?"
+quote = "addressing the open problem of well-posedness and nonlinear evolution beyond \\ac{GR}"
+paper = "2111.05659"
+where = "Classical modified gravity as an effective description of quantum gravity"
+year = 2021
+cites = 644
+settled_by = "Proofs of well-posed equations at strong coupling for given theories, or proofs that they break down."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

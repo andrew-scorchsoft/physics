@@ -1,0 +1,62 @@
+[area]
+name = "Unifying the forces"
+
+[[problem]]
+id = "Q0020"
+title = "Does quantum gravity strengthen or weaken the Higgs field's couplings?"
+question = "If gravity stays well behaved at the highest energies (asymptotic safety), it should shift how the Yukawa couplings, which give fermions their masses, and the Higgs and other scalar self-couplings change with energy. Neither the sign nor the size of these shifts is agreed. What are they?"
+quote = "while the sign and size of $f_y$ and $f_\\lam$ are not settled"
+paper = "2612.31072"
+where = "One-loop fixed points in asymptotically safe gravitysec:fp"
+year = 2026
+cites = 0
+settled_by = "Calculations of these shifts that agree across methods, gauges and approximations with the full Standard Model matter content."
+also = ["0912.0208"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0040"
+title = "Must every consistent theory with gravity come from string theory?"
+question = "Only some low-energy theories can be joined to a consistent quantum theory of gravity. Is the allowed set exactly what string theory produces, or do other approaches allow more?"
+quote = "consistent \\ac{QG} theory is an open question"
+paper = "2405.08860"
+where = "Introduction"
+year = 2024
+cites = 44
+settled_by = "A proof that general consistency rules leave only string theory's set, or a consistent quantum gravity whose low-energy theory lies outside it."
+also = ["2107.06897"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0045"
+title = "Can gravity rescue electromagnetism from breaking down at extreme energies?"
+question = "On its own, electromagnetism's coupling grows with energy. The authors use conservation of probability to restrict how such a theory could level off at a safe fixed point. Does a similar restriction hold when gravity is included, or can gravity allow a safe or vanishing coupling?"
+quote = "Whether a counterpart of our argument exists in the presence of dynamical gravity is an interesting open question"
+paper = "2612.09887"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A version of the argument built from observables that are well defined with gravity, or an example where gravity evades it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0068"
+title = "Can quantum gravity set a tighter limit on the axion?"
+question = "Requiring sensible probabilities in quantum gravity limits an axion's decay constant, which controls how weakly it interacts. For the axion of the strong force, the limit depends on the energy at which gluon tunnelling is evaluated. Can that be taken up to the grand unification energy, making the limit about ten times tighter?"
+quote = "It would be interesting to understand whether this scale can be pushed all the way up to the GUT scale"
+paper = "2605.05305"
+where = "Discussion"
+year = 2026
+cites = 39
+settled_by = "Building wormhole solutions with Standard Model fields switched on and checking whether the positivity problem persists at that scale."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

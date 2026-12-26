@@ -1,0 +1,62 @@
+[area]
+name = "Holography"
+
+[[problem]]
+id = "Q0012"
+title = "Why does gravity pick out surfaces of extreme entropy?"
+question = "In holography, entropy is found by choosing a surface where the sum of area and quantum entropy is stationary. The entropy of a gravitating region can also be defined from its algebra of observables, meaning the set of things measurable there. What feature of these algebras forces the surface to be the stationary one?"
+quote = "it would be interesting to understand the extremization procedure in terms of some property of these von Neumann algebras"
+paper = "2306.01837"
+where = "Holographic applications"
+year = 2023
+cites = 197
+settled_by = "A derivation of the quantum extremal surface rule in real time from properties of the gravitational algebras."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0065"
+title = "How does a hologram describe someone living inside it?"
+question = "Holography describes a space with gravity using a theory on its boundary. That works well for measurements made from the edge. How does the boundary theory encode what a person inside sees, for example in a closed universe or behind a horizon?"
+quote = "Most notably, it is unclear how to holographically describe the experience of a bulk observer in generic settings"
+paper = "2501.02632"
+where = "Lessons for holography"
+year = 2025
+cites = 102
+settled_by = "A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0075"
+title = "How does gravity encode information in regions that change with time?"
+question = "In holography, a region of space with gravity can hold information about a larger region called its entanglement wedge. This has been derived for general gravitating regions only when nothing changes with time. What is the right derivation in a changing spacetime?"
+quote = "An important direction for future work is the open problem of extending our methods to time-dependent settings"
+paper = "2506.10064"
+where = "Time Dependence"
+year = 2025
+cites = 17
+settled_by = "A path integral derivation for time-dependent spacetimes that yields a definite wedge and the expected entropy inequalities."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0076"
+title = "Can a protected state count reveal black holes surrounded by orbiting gas?"
+question = "The superconformal index is a count of special states in a gauge theory that can be computed exactly and that also counts black holes. Fast-spinning black holes are thought to become a black hole plus a rotating cloud of gas, called a grey galaxy. Does the index at fixed rotation potential show this change?"
+quote = "It would be highly desirable to see an explicit phase transition in the superconformal index"
+paper = "2602.05979"
+where = "Discussion"
+year = 2026
+cites = 13
+settled_by = "Evaluating the index at large size near the edge of its convergence region, or finding the matching geometries in imaginary time."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

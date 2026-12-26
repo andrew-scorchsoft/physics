@@ -1,0 +1,17 @@
+[area]
+name = "Particle scattering and its rules"
+
+[[problem]]
+id = "Q0041"
+title = "What do causality and probability allow once massless gravitons are included?"
+question = "Positivity bounds use causality and conservation of probability to limit the low-energy corrections to physics. Most derivations leave out the graviton, because its long reach makes the formulas diverge. What are the correct bounds on photon and graviton interactions in four dimensions when it is included?"
+quote = "the situation is not settled yet"
+paper = "2405.08860"
+where = "Positivity bounds"
+year = 2024
+cites = 44
+settled_by = "A rigorous derivation of four-dimensional bounds that handles the graviton pole and the infrared logarithms."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

@@ -1,0 +1,17 @@
+[area]
+name = "Foundations of quantum theory"
+
+[[problem]]
+id = "Q0063"
+title = "What does it mean for quantum events to respect cause and effect?"
+question = "Bell's condition says how probabilities behave if influences never travel faster than light, and quantum physics breaks it. What is the matching condition for quantum theory itself? It is needed to write down laws for a growing discrete quantum universe."
+quote = "it is proving difficult to find the required Quantum Bell Causality condition"
+paper = "gr-qc/0508109"
+where = "The quantum case"
+year = 2005
+cites = 79
+settled_by = "A condition on quantum histories that all of relativistic quantum theory obeys, that rules out stronger correlations, and that gives a workable growth law."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

@@ -1,0 +1,137 @@
+[area]
+name = "Black holes"
+
+[[problem]]
+id = "Q0003"
+title = "Can spinning matter pass smoothly into a maximally spinning black hole?"
+question = "Take a sequence of steady, rapidly spinning rings of matter that get more and more compact. Can the sequence end exactly at an extremal Kerr black hole, one spinning as fast as is allowed? Numerical work with collisionless matter hints that it can."
+quote = "A central open problem is whether or not a quasistationary transition to an extremal black hole is possible"
+paper = "2310.00776"
+where = "Highly relativistic solutions"
+year = 2023
+cites = 4
+settled_by = "A proof, or controlled high-resolution numerics, that a family of steady Einstein-Vlasov solutions converges to extremal Kerr, or an argument that none can."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0005"
+title = "Do steady solutions exist for heavy matter orbiting a black hole?"
+question = "We can prove that a small amount of collisionless matter, such as stars, can sit in a steady arrangement around a black hole. Do steady, axially symmetric solutions also exist when the matter is heavy enough to change the spacetime strongly?"
+quote = "it remains an open problem to find general axially symmetric self-gravitating solutions of the Einstein-Vlasov system with a central black hole"
+paper = "2310.00776"
+where = "Regular solutions about central black holes"
+year = 2023
+cites = 4
+settled_by = "An existence proof, or accurate numerical solutions, well away from the near-vacuum case."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0006"
+title = "Are extremely compact rings of spinning matter stable?"
+question = "Computers have found steady, very compact, fast-spinning rings of collisionless matter in general relativity. If you nudge one, does it settle, fly apart or collapse to a black hole?"
+quote = "It is an outstanding problem to determine whether or not these solutions are stable"
+paper = "2310.00776"
+where = "Remarks on the evolution problem"
+year = 2023
+cites = 4
+settled_by = "Evolving slightly disturbed copies of these solutions at enough resolution, or a stability proof."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0010"
+title = "Is a horizon's entropy entirely due to quantum entanglement?"
+question = "Black hole and cosmic horizons carry an entropy proportional to their area. Quantum fields on either side of a horizon are entangled, which also gives an area law. Does entanglement of all fields account for the whole entropy, with the exact factor of one quarter?"
+quote = "Whether or not the entanglement entropy of all fields in nature turns out to be the full story of horizon entropy remains to be seen"
+paper = "2311.14881"
+where = "Entanglement Entropy"
+year = 2023
+cites = 5
+settled_by = "A calculation with a physical short-distance cutoff that yields one quarter of the area for realistic fields, or a proof that another contribution is needed."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0033"
+title = "Does a discrete spacetime give black holes the right entanglement entropy?"
+question = "In causal set theory, the entanglement of a quantum field across a boundary can be computed on a random web of points. With a suitable cutoff it follows an area law in simple spacetimes. Does the same method give an area law for a real black hole horizon?"
+quote = "Extending the above calculation to actual black hole spacetimes is an important open problem"
+paper = "1903.11544"
+where = "Entanglement entropy"
+year = 2019
+cites = 284
+settled_by = "Computing the entropy on causal sets scattered into a four-dimensional black hole spacetime and checking how it scales with area."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0046"
+title = "Which length sets the strength of gravity inside a quantum black hole?"
+question = "In asymptotic safety, gravity's strength depends on scale. To build black hole models, people swap that scale for a distance or a curvature, but the choice is not unique and changes the result. Is there a principle that fixes it?"
+quote = "A central open issue is the identification of the RG scale in curved spacetimes, which is not unique and may influence physical predictions"
+paper = "2510.14552"
+where = "Conclusions"
+year = 2025
+cites = 27
+settled_by = "A derivation of quantum black holes straight from the quantum effective action that either selects one scale choice or shows that none is right."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0051"
+title = "Does loop quantum gravity preserve information when a black hole evaporates?"
+question = "In loop quantum gravity the black hole singularity is replaced by a quantum region that spacetime may pass through. Does all the information that fell in come back out through it, so that the whole process can be run in reverse?"
+quote = "Although the consensus in LQG favors this possibility, this issue is open"
+paper = "2301.01309"
+where = "Discussion"
+year = 2023
+cites = 84
+settled_by = "A calculation of the full evolution from collapse to final radiation, showing whether the final state is pure for distant observers."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0052"
+title = "Can loop quantum gravity derive the glow of black holes?"
+question = "Hawking showed that black holes give off heat using quantum fields on a smooth, fixed spacetime. Loop quantum gravity says spacetime itself is grainy. Can its full equations reproduce Hawking's radiation, and do they predict any change to it?"
+quote = "The derivation of Hawking radiation from first principles in LQG remains an open problem"
+paper = "1703.09149"
+where = "Hawking radiation"
+year = 2017
+cites = 209
+settled_by = "Building loop quantum gravity states that resemble a black hole and computing the emitted spectrum with matter included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0073"
+title = "Why does a smooth geometry know how many states a black hole has?"
+question = "The Gibbons-Hawking recipe finds black hole entropy by evaluating gravity on a smooth geometry in imaginary time. For some supersymmetric black holes it gives exact whole numbers of states, yet no states are ever listed. Why does it work?"
+quote = "why the Gibbons-Hawking prescription yields an actual count over states is unclear"
+paper = "2307.13051"
+where = "Discussion"
+year = 2023
+cites = 34
+settled_by = "A derivation showing step by step how the geometric calculation equals the dimension of an explicit space of states."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"

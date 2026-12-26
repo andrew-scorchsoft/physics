@@ -1,0 +1,47 @@
+[area]
+name = "The early universe"
+
+[[problem]]
+id = "Q0008"
+title = "Can a special quantum vacuum create cosmic ripples without inflation?"
+question = "The Sorkin-Johnston state is a way of picking out one preferred vacuum for a quantum field in any spacetime. In some expanding universes it has correlations on scales larger than the horizon, with no burst of inflation. Could these match the pattern seen in the cosmic microwave background?"
+quote = "It would be interesting to explore the phenomenological consequences of these findings regarding the SJ state"
+paper = "2311.14881"
+where = "Primordial Quantum Fluctuations"
+year = 2023
+cites = 5
+settled_by = "Computing the spectrum of ripples in this state for a realistic expansion history and comparing it with microwave background data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0053"
+title = "Does loop quantum cosmology always replace the Big Bang with a bounce?"
+question = "Simple models from loop quantum gravity turn the Big Bang into a bounce from an earlier contracting universe. The result can depend on mathematical choices made when quantising. Is a bounce unavoidable, or only a result of certain choices?"
+quote = "It therefore remains unclear how generic bounces in loop quantum cosmology are, and by extension bounces of black-hole interiors"
+paper = "2009.13565"
+where = "Modifications suggested by loop quantum cosmology"
+year = 2020
+cites = 69
+settled_by = "A classification of the allowed quantisations showing whether all of them bounce, or which principle removes those that do not."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
+
+[[problem]]
+id = "Q0054"
+title = "Does the bounce follow from full loop quantum gravity?"
+question = "Loop quantum cosmology applies the ideas of loop quantum gravity to a perfectly even universe and finds a bounce in place of the Big Bang. The simplification is made before quantising. Does the full theory give the same bounce when it describes a universe that is even on large scales?"
+quote = "the connection between LQC and the full theory of LQG has been a long-term open problem"
+paper = "2101.07659"
+where = "Introduction"
+year = 2021
+cites = 29
+settled_by = "Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "2026-12-26"
