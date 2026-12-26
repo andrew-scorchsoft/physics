@@ -697,7 +697,7 @@ spark = "Our game meets the condition for reaching half, yet a referee found a c
 
 [[idea]]
 id = "T11-108"
-status = "active"
+status = "done"
 title = "Is there a hidden tax on having many quantum branches?"
 claim = "In published runs on 40 to 98 qubits, any extra error that grows with the number of branches, beyond what the separately measured gate, memory and readout errors explain, is below 0.1% per qubit per layer of gates."
 why = "Wolfram expects that pulling many threads of history back into one answer costs as much as the quantum speed-up saves. If that cost shows up as lost accuracy, big machines should do worse than their parts predict. A number would let anyone say how much room is left."
@@ -709,3 +709,6 @@ helps = ["T04", "T05"]
 spotted_in = "Andrew's question about Wolfram and quantum computers"
 spotted_by = "Session agent reading the Wolfram model papers"
 spark = "The Helios paper says its part errors predict its 98-qubit results. That's close to a direct test for a hidden cost, and the numbers are public."
+verdict = "changed"
+outcome = "No sign of a tax at 40 and 56 qubits (NUMERICAL). At 56 qubits any unexplained error is below 0.00012 per qubit per layer, or about 0.0002 after allowing for faults in the bookkeeping. The 98-qubit part wasn't tested. A cost in time, or one that doesn't depend on entanglement, isn't covered. See explorations/branch-tax."
+prior_check = "arXiv, the web and Semantic Scholar, 26 December 2026. Slagle (2108.02201) proposed the test in 2021. Kalai and colleagues (2512.10722) used the same data for other questions. A short search found no earlier limit like this one."
