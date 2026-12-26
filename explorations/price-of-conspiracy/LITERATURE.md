@@ -16,7 +16,7 @@ Van Dam, Gill and Grunwald, *The statistical strength of nonlocality proofs* ([q
 
 > "One possibility however is that the counterintuitive results just mentioned would disappear if one could do joint measurements on several pairs of entangled qubits, qutrits, or whatever. A regularized measure of nonlocality of a given state, would be the limit for k → ∞, of the strength of the best experiment based on k copies of the state [...] divided by k."
 
-They didn't guess the value. Theorem C says that it's the entanglement entropy if the two settings may be correlated, so for pure states the oddity then disappears. **They preferred independent settings** (section IV), and for those we only have the upper bound.
+They didn't guess the value. Theorem C says that it's the entanglement entropy if the two settings may be correlated, so for pure states the oddity then disappears. **They preferred independent settings** (section IV). For those the answer lies between a sixth and a half of the entanglement (Theorems I and J).
 
 ## Close neighbours
 
@@ -46,3 +46,20 @@ The agent couldn't get the full list of papers citing PRA 104, 052208. A special
 - **Lau, [2603.20748](https://arxiv.org/abs/2603.20748).** A perfect game on two pairs with classical value 31/35. That's the best exponent per pair we found in print, 0.088 bits.
 
 The searches used the arXiv API, the web and Semantic Scholar. We only searched lightly for low-degree tests, 2-to-2 games and Grassmann graphs, which are the likeliest place for a missed relative of Lemma F1. We couldn't get the papers citing 1012.5043 or 2603.17783.
+
+## Third search, for independent settings (26 December 2026)
+
+| Our statement | Verdict | Who has it |
+| --- | --- | --- |
+| I. With independent settings the evidence is at most half the entanglement | No earlier example found | The full bound, without the half, is Horodecki and Murta's Theorem 2 |
+| J. Perfect quantum play with independent questions | KNOWN | Buhrman and others, [1012.5043](https://arxiv.org/abs/1012.5043), though the classical score there never drops below 1/2 |
+| J. Exponentially small classical score with independent questions | KNOWN | Hasegawa, Le Gall and Modanese, [2505.16457](https://arxiv.org/abs/2505.16457), Lemma 7, by repeating the magic square. Its rate is at most 0.085 bits per pair |
+| J. The magic square over larger fields, and its bound of n/6 bits | No earlier example found | For q = 2 it's the Mermin-Peres square |
+| K. The classical strategy that caps it at n/4 bits | Not searched for separately | It's about our own game |
+
+- **Kaur, Wilde and Winter, [1810.05627](https://arxiv.org/abs/1810.05627), Theorem 16.** The closest relative of our "measure in advance" model. They also use recovery maps to build a local model, but bound a distance, not bits.
+- **Terhal, Doherty and Schwab, [quant-ph/0210053](https://arxiv.org/abs/quant-ph/0210053), Theorem 2.** The ancestor of measuring Bob's settings in advance.
+- **Brandão and Harrow, [1210.6367](https://arxiv.org/abs/1210.6367), Corollary 4.** Games with independent questions, bounded for extendible states.
+- **Rosicka and others, [2112.07741](https://arxiv.org/abs/2112.07741).** Bounds classical scores by counting edges in graphs with forbidden cycles. No perfect quantum play.
+
+The search covered the arXiv API, the web, citation lists on Semantic Scholar and GitHub. Low-degree tests and the older Kochen-Specker literature got only a light look.

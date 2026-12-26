@@ -15,9 +15,9 @@ Quantum entanglement can't be explained by hidden instructions carried by each p
 
 ## Limits to know about
 
-- Both tests need the two sides' settings to be correlated with each other. For independent settings we only have the upper bound.
+- Both tests need the two sides' settings to be correlated with each other. For independent settings the limit is lower: [Foundations 02](../foundations-02) puts it between a sixth and a half of the entanglement, which answers this paper's open question 3 with a no.
 - Point 1 needs joint measurements on thousands of pairs before our bounds say anything.
-- Point 2 allows for bad pairs, but not for faults inside the measuring circuits.
+- Point 2 allows for bad pairs, but not for faults inside the measuring circuits. Foundations 02 simulates those.
 - It doesn't say whether conspiracies are real. Ordinary quantum mechanics explains every result here and needs no bits at all.
 
 ## Check it

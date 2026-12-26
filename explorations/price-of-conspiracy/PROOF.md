@@ -295,13 +295,13 @@ So far the two settings could be correlated with each other. Van Dam, Gill and G
 
 *For a pure state this is half the entanglement entropy. By Theorem A the same number of bits is enough for a conspiracy.*
 
-**Proof.** We may split each measurement into rank-one pieces, because forgetting the extra detail can't raise the evidence. Write I_xy for the mutual information between the outcomes a and b at settings x, y.
+**Proof.** Write I_xy for the mutual information between the outcomes a and b at settings x, y.
 
 *First local model.* Alice and Bob draw their outcomes independently from the right marginals. The cost at (x,y) is D(p ‖ p_A p_B) = I_xy.
 
 *Second local model.* Fix one of Bob's settings, y0. The hidden variable c is the outcome of y0 on Bob's half, drawn with its quantum probability p(c). Alice answers with p(a|x,c). Bob is given a state τ_c, chosen below, and measures the real setting y on it. This is local, since y0 doesn't depend on x or y.
 
-Let β_a be Bob's state when Alice gets a at setting x, with average ρ_B. Let 𝒩 be the channel that measures y0 and records the outcome, and let ℛ be the recovery map for the pair (ρ_B, 𝒩). Put τ_c = ℛ(|c⟩⟨c|). In the model, Bob's state given a is Σ_c p(c|a) τ_c = ℛ𝒩(β_a), and Alice's marginal is right. So the cost at (x,y) is
+Let β_a be Bob's state when Alice gets a at setting x, with average ρ_B. Let 𝒩 be the channel that measures y0 and records the outcome, and let ℛ be the recovery map for the pair (ρ_B, 𝒩). Setting y0 can be any measurement, not just a projective one. Put τ_c = ℛ(|c⟩⟨c|). (If p(c) = 0 then c never occurs, and τ_c doesn't matter.) In the model, Bob's state given a is Σ_c p(c|a) τ_c = ℛ𝒩(β_a), and Alice's marginal is right. So the cost at (x,y) is
 
     Σ_a p(a) D( y on β_a ‖ y on ℛ𝒩(β_a) ) ≤ Σ_a p(a) D_M(β_a ‖ ℛ𝒩(β_a)),
 
@@ -311,7 +311,7 @@ where D_M is the largest relative entropy any measurement can show. Sutter, Bert
 
 Lastly, χ_x ≤ S(B). Swapping the two parties' roles in the whole argument gives E_μ ≤ ½ E_y χ'_y ≤ ½ S(A), where χ'_y is the Holevo quantity on Alice's side. ∎
 
-**A direct proof for maximally entangled states and projective measurements.** Here no recovery theorem is needed. Dephase Bob's half in the basis y0. When Alice gets a, Bob really holds a pure state β_a, and in the model he holds its dephased version Δ(β_a). Then D(y on β_a ‖ y on Δβ_a) ≤ D(β_a ‖ Δβ_a) = S(Δβ_a), whose average is H(b0|a) = log d - I_{x,y0}. `scripts/half_cap.py` checks this on random bases.
+**A direct proof for maximally entangled states and projective measurements.** Here no recovery theorem is needed. We can split Alice's measurements into rank-one pieces, because forgetting detail can't raise the evidence, and the bound here is log d either way. Dephase Bob's half in the basis y0. When Alice gets a, Bob really holds a pure state β_a, and in the model he holds its dephased version Δ(β_a). Then D(y on β_a ‖ y on Δβ_a) ≤ D(β_a ‖ Δβ_a) = S(Δβ_a), whose average is H(b0|a) = log d - I_{x,y0}. `scripts/half_cap.py` checks this on random bases.
 
 **What it means.** A test with independent settings is stuck between two failures. If the outcomes are weakly correlated on average, guessing independently does well. If they're strongly correlated on average, then every pair of settings nearly measures the same thing, so one measurement made in advance nearly answers all of them. This settles T11-105: entanglement entropy is **not** the exact price when the settings are independent. The price is at most half of it.
 
@@ -323,7 +323,7 @@ This game has independent settings and perfect quantum play, and the classical c
 
     α·w + β·u = √(u1 u2 w1 w2).
 
-(Every element of K has exactly one square root.) For q = 2 this is the Mermin-Peres magic square.
+(Every element of K has exactly one square root. The choice of fixed vectors doesn't matter: replacing u by su scales the right side by s, and sα in place of α makes up for it.) For q = 2 this is the Mermin-Peres magic square.
 
 **Theorem J.**
 1. *Players who share n = 2k Bell pairs always win.*
@@ -346,10 +346,22 @@ T is real and symmetric, so T⊗T has the value +1 on Bell pairs. For the actual
 
 *Counting (Kővári, Sós and Turán).* Let d_w be the number of u that are good with w. Each triple of u's is good with at most two w's, so Σ_w C(d_w,3) ≤ 2 C(N,3). Let d be the average. If d > 2, convexity gives (d-2)³ ≤ d(d-1)(d-2) ≤ 2(N-1)(N-2) < 2N², so d ≤ 2 + (2N²)^{1/3}. The chance of winning is d/N. ∎
 
-**Small cases.** Using Σ C(d_w,3) ≤ 2C(N,3) in whole numbers, the classical value is at most 8/9 for two pairs (exact), 20/25 for four pairs (exact, since our search reaches it), and 52/81 for six pairs, where the best we found is 46/81. Six pairs therefore give at least 0.1065 bits per pair. `scripts/field_square.py` checks the quantum signs from the Pauli products and the 3×3 claim for q up to 16.
+**Small cases.** Using Σ C(d_w,3) ≤ 2C(N,3) in whole numbers, the classical value is at most 8/9 for two pairs and 20/25 for four. Both are exact, since searches reach them. For six pairs the value is **exactly 46/81**, by exhaustive computer search: referee 3's `referee-3/exact8.cpp`, and a second program with a different search order, `scripts/six_pairs.cpp` (which has ruled out 48 so far, with the run for 47 unfinished). That's 0.136 bits per pair. For eight pairs it's between 136/289 and 138/289, so at least 0.133 bits per pair. The 138 is the largest number of entries in a 17 by 17 table with no full 3 by 3 block. We took it from [OEIS A001198](https://oeis.org/A001198), where it rests on one 2026 computer proof, and didn't recompute it. `scripts/field_square.py` checks the quantum signs from the Pauli products and the 3×3 claim for q up to 16.
+
+**Theorem K (this game has its own ceiling).** *If q = r², so that n is a multiple of 4, classical players win Q(q) with probability at least (r+1)/(q+1), which is more than 2^{-n/4}.*
+
+**Proof** (found by referee 3, then checked line by line by the main agent). Let L be the field with q² elements, seen as K². Its norm to K is a quadratic form e u1² + b u1u2 + d u2² with b ≠ 0. Each projective point has exactly one vector of norm 1, so take u and w in the group U of the q+1 elements of norm 1. Taking square roots, √b √(u1u2) = 1 + ℓ(u) with ℓ linear over K. So
+
+    b√(u1u2w1w2) = 1 + ℓ(u) + ℓ(w) + ℓ(u)ℓ(w).
+
+Multiply the winning rule by b. Alice's side is any K-linear function of w that depends on u, and Bob's is any K-linear function of u that depends on w. So the last three terms can be absorbed, and the rule becomes A_u(w) + B_w(u) = 1.
+
+Fix c in L. Let A_u(w) = Tr_{L/K}(c u^{-r} w) and B_w(u) = Tr_{L/K}(c^r w^r u). Put y = u^{-r}w, which is in U. Since u^{q+1} = 1, we have y^r = u^{-q}w^r = u w^r. So the left side is Tr_{L/K}(cy + (cy)^r), which is the trace of cy from L down to the field with r elements. For fixed u, y runs once over U as w does. For a random c in L, each y wins with chance 1/r, so the average number of winning y is (q+1)/r > r. So some c wins at least r+1 questions in every row. ∎
 
 **Corollary (independent settings, many copies).** *Let P_ind(ρ) be the best evidence over product distributions. For a pure state with entanglement entropy S, P_ind(ψ^{⊗N})/N ends up between S/6 and S/2: its lower limit is at least S/6 and its upper limit at most S/2.*
 
 **Proof.** The upper bound is Theorem I. For the lower one, concentrate the entanglement as in Theorem C, which uses no communication and no settings, and play Q(2^k) with 2k = D_N or D_N - 1. ∎
 
-The true constant is open. In Q(q) the outcomes share exactly n/2 bits, which is what a game at the ceiling would need. So what's missing is a better classical bound, or a better game.
+The true constant is open. Theorem K shows that this game can't settle it alone: for even k its evidence is at most n/4 bits, a quarter of the entanglement, whatever classical bound is found. In Q(q) the outcomes share exactly n/2 bits, as a game at the ceiling S/2 would need, but that isn't enough. Getting past S/4 needs a different game. We have no such strategy for odd k. The numbers suggest that the game's true exponent is nearer 1/4 than 1/6 (CONJECTURE).
+
+**How sections 8 and 9 were checked.** Referee 3 rederived both theorems and the corollary with its own code and found no fatal error ([REFEREE-3](REFEREE-3.md)). It removed a needless step from Theorem I's proof, and the text above includes its fixes. No specialist has checked them.

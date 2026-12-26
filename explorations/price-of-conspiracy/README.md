@@ -1,8 +1,8 @@
 # What does a cosmic conspiracy cost?
 
-*26 December 2026. AI did this work and refereed it. No specialist has checked it. The paper is [The price of a conspiracy](../../papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf).*
+*26 December 2026. AI did this work and refereed it. No specialist has checked it. The papers are [The price of a conspiracy](../../papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) and [Free choice costs half](../../papers/foundations/foundations-02/free-choice-costs-half.pdf).*
 
-**For pure states, entanglement entropy is exactly the most evidence per copy that Bell tests can ever gather against a local, hidden-variable world. It's also exactly how much a conspiracy would have to know to fake them.** Van Dam, Gill and Grunwald described this limit in 2003 without giving its value, and we found no earlier answer. The proof needs the two settings to be correlated with each other. For independent settings, the case they preferred, we only have the upper bound.
+**For pure states, entanglement entropy is exactly the most evidence per copy that Bell tests can ever gather against a local, hidden-variable world. It's also exactly how much a conspiracy would have to know to fake them.** Van Dam, Gill and Grunwald described this limit in 2003 without giving its value, and we found no earlier answer. The proof needs the two settings to be correlated with each other. For independent settings, the case they preferred, the limit is between a sixth and a half of that (I and J below).
 
 ## Where it came from
 
@@ -21,6 +21,9 @@ Suppose particles carry hidden instructions, and outcomes are strictly local. To
 | E | A real experiment's p-value converts into a minimum number of bits | PROVED |
 | **F** | **In a game that needs only Clifford circuits, classical players win with chance at most 7 × 2^(-n/2) on n pairs, and quantum players always win** | The game and the exponential fall: KNOWN, [Bankston, 2022](https://arxiv.org/abs/2212.09933). The explicit bound: PROVED |
 | G | For many copies of a GHZ state the limit is exactly 1 bit per copy, whatever the number of parties | PROVED |
+| **I** | **If the two settings are chosen independently, no test can demand more than half the entanglement entropy** | PROVED |
+| J | A magic square over larger number systems has independent settings, perfect quantum play, and at least a sixth of the entanglement as evidence | PROVED. Perfect games with independent settings were already known |
+| K | That game can't give more than a quarter, if the number of pairs is a multiple of 4 | PROVED |
 
 [PROOF.md](PROOF.md) has every step. D is the hard part, and C follows from it.
 
@@ -57,11 +60,12 @@ So a conspiracy behind the quasar test had to be in place almost 8 billion years
 ## Before anyone relies on this
 
 - **D has never been tested at the size where it bites.** Our explicit bound proves 0.22 bits per unit of entanglement at 1,000 units and 0.80 at a million. At any size a computer can handle it says nothing, so it rests on the written proof.
-- **C isn't an experiment.** It needs joint measurements on very many entangled pairs. F could be one, but we haven't modelled faults in the circuits.
+- **C isn't an experiment.** It needs joint measurements on very many entangled pairs. F could be one, and a simulation with one machine's published error rates says that 20 pairs would work (prediction P12). Nobody has run it.
 - **It doesn't say whether conspiracies are real.** Quantum mechanics and a conspiracy that pays in full predict the same results.
-- **Independent settings are open**, for both C and F.
+- **For independent settings the exact limit is open.** It's between a sixth and a half of the entanglement (I and J).
 - **Mixed states are open.** So is the price for stricter kinds of conspiracy.
 - **A second referee** checked Theorem E part 2, F and G, and the reworded corollary, and found no broken step. [REFEREE-2.md](REFEREE-2.md)
+- **A third referee** checked I and J, found K, and found no fatal error. [REFEREE-3.md](REFEREE-3.md)
 
 [Who got there first](LITERATURE.md) · [Dead ends](DEAD-ENDS.md) · [Log](LOG.md)
 

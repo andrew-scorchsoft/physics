@@ -20,3 +20,7 @@ All entries 26 December 2026.
 16. **Cold read.** A fourth AI read the finished paper and found no fatal error, but four things to fix. We'd claimed too much about the 2003 question, compared ourselves with a weak rival, cited the wrong theorem number, and used only part of our own lemma.
 17. **Half a bit per pair (Theorem H).** Following that last point, we proved the eigenvalue exactly by revealing the shared set one element at a time. The Clifford game went from a third of a bit to half a bit per pair.
 18. **Last referee.** Checked Theorem H and found no broken step. The eigenvalue matches exact fractions up to 40 qubits. The paper is finished.
+19. **Independent settings (T11-105).** The hoped-for claim is false. Two simple local models, played off against each other, cap the evidence at half the entanglement (Theorem I).
+20. **A square over larger number systems (Theorem J).** Independent settings, perfect quantum play, and a classical score that falls as 2^(-n/6) or faster.
+21. **Third referee.** Found no fatal error. It removed a needless and wrong step from Theorem I's proof, found the exact six-pair value, and found a classical strategy that caps the new game at a quarter of the entanglement (Theorem K). See REFEREE-3.md.
+22. **Hardware simulation (T11-106).** With Quantinuum's published error rates, 20 pairs is about the best size. Registered as prediction P12 before looking for any run.
