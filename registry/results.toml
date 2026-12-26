@@ -457,7 +457,7 @@ claim = "The 2020 data limit the fat graviton to 0.033 mm."
 why = "We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source."
 
 [[result]]
-id = "R56"
+id = "R68"
 exploration = "explorations/ligo/blur"
 status = "numerical"
 claim = "Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder."
