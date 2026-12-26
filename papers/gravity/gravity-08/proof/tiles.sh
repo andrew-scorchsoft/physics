@@ -1,6 +1,24 @@
 #!/bin/bash
-# Rerun the tiles for one case into rerun_CASE.txt: tiles.sh 6 [cores] is the exact limit at s = 1/3; tiles.sh g0.6 is the cap 0.6; tiles.sh 5 is s = 1.
-# CPU time: about 5 minutes for case 6, and 3 to 16 minutes for a cap.
-cd "$(dirname "$0")"; E=sharp3; [ "$1" = 6 ] || [ "$1" = 5 ] && E=sharp2; rm -f rerun_$1.txt
-xargs -P ${2:-2} -L 1 -a jobs$1.txt sh -c './build/'$E' "$@" >> rerun_'$1'.txt' x
-echo "$(grep -c ': CERTIFIED' rerun_$1.txt) of $(wc -l < jobs$1.txt) tiles certified"
+# tiles.sh 6 [cores] checks s=1/3. Use 5 for s=1 or g0.6 etc. for table rows.
+set -euo pipefail
+cd "$(dirname "$0")"
+case_id=${1:?provide a case}
+jobs="jobs$case_id.txt"
+output="rerun_$case_id.txt"
+exe=sharp3
+if [[ $case_id == 6 || $case_id == 5 ]]; then exe=sharp2; fi
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+# Keep each worker's command and output together even when running in parallel.
+awk 'NF {print ++n,$0}' "$jobs" | xargs -r -P "${2:-2}" -L1 bash -ec '
+    dir=$1; exe=$2; id=$3; shift 3
+    result=$("./build/$exe" "$@")
+    printf "%s | args: %s\n" "$result" "$*" > "$dir/$id"
+' worker "$tmp" "$exe"
+total=$(awk 'NF {n++} END {print n+0}' "$jobs")
+((total > 0))
+for ((i=1;i<=total;i++)); do cat "$tmp/$i"; done > "$output"
+passed=$(grep -c ': CERTIFIED' "$output" || true)
+echo "$passed of $total tiles certified"
+((passed == total))
+"${PYTHON:-python3}" cover.py "$case_id" "$output"

@@ -2,6 +2,7 @@
 // modes:  star s uLo uHi z0 J0           -> C,z,X at surface and d/du (linear regular star; u=y/z at z=z0)
 //         W    s zlo zhi ulo uhi qlo qhi Xlo Xhi J0 klo khi n -> sign checks on W, W cut in n^2 pieces in (z,u)
 #include "ia.h"
+#include "third.h"
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -80,7 +81,9 @@ static Out run(T*u,double J0){Out o;o.ok=false;o.why=0;int D=4+4*NCOL;double t=0
  o.minXpath=hull(o.minXpath,o.X); o.tm=t;o.ok=!BADF;o.why=BADF?10:0;return o;}
 static T var(int w,I r){T x;double m=.5*(r.h-r.n);I d=r-I(m);double q=mg(d);x.c[0]=I(m);for(int i=1;i<NC;i++)if(SZ[i]==1&&EX[i][w]==1)x.c[i]=I(q);return x;}
 static void pr(const char*n,I a){printf("%s [%.15g, %.15g] ",n,a.lo(),a.h);}
-int main(int c,char**v){fesetround(FE_UPWARD);tables();double sc=atof(v[2]);K=I(sc>.9?1.0:3.0);I s3=I(3.0)/K;double b0=-.02,b1=sc>.9?.12:.20,q0=sc>.9?.4:0,q1=sc>.9?2.0:.8,ch=sc>.9?2.3:.62;
+int main(int c,char**v){
+ if(c<3)return 2;
+ fesetround(FE_UPWARD);tables();double sc=!strcmp(v[1],"W3")?1.0/3.0:atof(v[2]);K=I(sc>.9?1.0:3.0);I s3=I(3.0)/K;double b0=-.02,b1=sc>.9?.12:.20,q0=sc>.9?.4:0,q1=sc>.9?2.0:.8,ch=sc>.9?2.3:.62;
  I cc=K*(I(1.0)+I(1.0)/K)*(I(1.0)/I(3.0)+I(1.0)/K);
  if(!strcmp(v[1],"low")){ // low s u : rigorous compactness of the (strictly stable) linear star with cap s and y/z=u at z=1e-9
    I sI=I(sc)*I(-(4e-16-1),1+4e-16,0);K=I(1.0)/sI;s3=I(3.0)*sI;cc=K*(I(1.0)+sI)*(I(1.0)/I(3.0)+sI);NCOL=0;I z(1e-9);T u[16];u[0]=T(z/I(3.0))*(T(1.0)+var(2,I(0,1,0)*cc*z));u[1]=T(I(atof(v[3]))*z);u[2]=T(z);u[3]=T(s3)-var(3,I(0,1,0)*I(20.0)*z);
@@ -92,14 +95,35 @@ int main(int c,char**v){fesetround(FE_UPWARD);tables();double sc=atof(v[2]);K=I(
    else{bool g=(o.ok||o.why==10)&&o.X.lo()>0; // why 10: only J undefined (X=g)
    if(!g){all=false;printf("not positive u in [%.6g,%.6g] why %d X_T lo %.3g\n",U.lo(),U.h,o.why,o.X.lo());}else mn=min(mn,o.X.lo());}}
   if(scan)printf("SCAN u in [%g,%g]: X_T>0 %s, min %.3g\n",ulo,uhi,all?"VERIFIED":"NOT verified",mn);return 0;}
- // W mode
- double a[8];for(int i=0;i<8;i++)a[i]=atof(v[3+i]);double J0=atof(v[11]),kl=atof(v[12]),kh=atof(v[13]);int n=atoi(v[14]);NCOL=3;double w[8];for(double&x:w)x=1e9;double jm=1e9;bool ok=true;I Cr(1e9),Xr;bool f=true;
+ // W3 16 verifies the paper's box and both slopes. Keep W for exploratory runs.
+ const bool paper=!strcmp(v[1],"W3");
+ double a[8],J0; I kl,kh; int n;
+ if(paper){
+   for(int i=0;i<8;i++)a[i]=third::endpoint(i,true);
+   J0=third::j0;
+   kl=(iv(third::apex_lo,third::apex_hi)-I(third::c1))/I(third::m1);
+   kh=I(third::kappa_hat);
+   n=atoi(v[2]);
+ }else{
+   if(c!=15||strcmp(v[1],"W"))return 2;
+   for(int i=0;i<8;i++)a[i]=atof(v[3+i]);
+   J0=atof(v[11]);kl=I(atof(v[12]));kh=I(atof(v[13]));n=atoi(v[14]);
+ }
+ if(n<=0)return 2;
+ double maxM=-INFINITY;
+ NCOL=3;double w[8];for(double&x:w)x=1e9;double jm=1e9;bool ok=true;I Cr(1e9),Xr;bool f=true;
  for(int i=0;i<n;i++)for(int j=0;j<n;j++){I zr=iv(a[0]+(a[1]-a[0])*i/n,a[0]+(a[1]-a[0])*(i+1)/n),ur=iv(a[2]+(a[3]-a[2])*j/n,a[2]+(a[3]-a[2])*(j+1)/n);T z=var(0,zr),uu=var(1,ur),q=var(2,I(a[4],a[5],0)),X=var(3,I(a[6],a[7],0));
   T u[16];u[0]=q*z;u[1]=uu*z;u[2]=z;u[3]=X;for(int m=4;m<16;m++)u[m]=T(0.0);u[4]=T(1.0);u[8+3]=T(1.0);u[12+1]=T(1.0);
   Out o=run(u,J0);if(!o.ok){ok=false;printf("fail why %d\n",o.why);continue;} if(f){Cr=o.C;Xr=o.X;f=false;}else{Cr=hull(Cr,o.C);Xr=hull(Xr,o.X);} jm=min(jm,(o.J+I(J0)).lo());
+  if(paper){
+    if(!(o.M.h<third::margin_limit))ok=false;
+    maxM=max(maxM,o.M.h);
+  }
   I p=iv(b0,b1),Q=iv(q0,q1); for(int m=0;m<2;m++){I k(m?kh:kl);T kt(k); I lv=rng(o.dCt[0]+kt*o.dMt[0]),lx=rng(o.dCt[1]+kt*o.dMt[1]),ly=rng(o.dCt[2]+kt*o.dMt[2]); I du=ly+p*lv-Q*lx; if(m)du=I(0.0)-du; w[4*m]=min(w[4*m],-lv.h);w[4*m+1]=min(w[4*m+1],lx.lo());w[4*m+2]=min(w[4*m+2],du.lo());}}
  for(int m=0;m<8;m++)if(m%4!=3&&!(w[m]>0))ok=false; if(!(jm>0))ok=false;
  // the box must contain the linear star of every (y,z) in it
  I zr=I(a[0],a[1],0),v3=I(1.0)/I(3.0);if(!(a[4]<v3.lo()&&a[5]>(v3*(I(1.0)+cc*I(a[1]))).h&&a[7]>s3.h&&a[6]<(s3-I(ch)*I(a[1])).lo())){ok=false;printf("linear stars not inside W\n");} if(!((I(a[5])*I(a[1])).h<.03)){ok=false;printf("v2 exceeded\n");}
+ if(paper){pr("kappa",kl);printf("M_T upper %.12g (required < 0.03)\n",maxM);}
  pr("C over W",Cr);pr("X_T",Xr);printf("\nkappa_lo: -lam_v>=%.3g lam_X>=%.3g dPsi/dy>=%.3g | kappa_hi: -lam_v>=%.3g lam_X>=%.3g -dPsi/dy>=%.3g\nW check s=%g: %s\n",w[0],w[1],w[2],w[4],w[5],w[6],sc,ok?"VERIFIED":"NOT verified");
+ return ok?0:1;
 }
