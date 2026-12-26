@@ -167,7 +167,7 @@ from = ["DS10", "R04", "C11"]
 [[direction]]
 id = "D11"
 title = "Is the critical gas cloud the most compact stable cloud?"
-status = "idea"
+status = "active"
 importance = 2
 tractable = 4
 checkable = 5
