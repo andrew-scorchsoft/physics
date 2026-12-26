@@ -484,6 +484,33 @@ why = "Change one branch beyond the observed region and adjust two parameters to
 weak = "The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested."
 
 [[result]]
+id = "R59"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "again"
+claim = "For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test."
+why = "The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route."
+weak = "The size needed is enormous, and the two settings must be correlated with each other. For independent settings we only have the ceiling. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more."
+
+[[result]]
+id = "R60"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1))."
+why = "It changes the noise in the Khot-Vishnoi game to the sign of a random sum. A referee redid every step and looked for ways to cheat."
+weak = "The proved bounds only say something for d above roughly 2 to the power of hundreds, so no computer has tested them there."
+
+[[result]]
+id = "R61"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more."
+why = "A valid p-value turns into a minimum number of bits by a short change-of-measure argument. A referee corrected our first version, which gave too many."
+weak = "It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions."
+
+[[result]]
 id = "R62"
 paper = "G09"
 status = "proved"
@@ -546,6 +573,24 @@ why = "Quiet noise makes matter jitter, and loud noise makes too many waves. The
 weak = "It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028)."
 
 [[result]]
+id = "R69"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence."
+why = "Leon Bankston published the game in 2022 with an exponential bound but no rate, and asked for a better one. Ours joins the exact fourth moment of stabiliser states to an exact eigenvalue of a random walk. The idea of using the eigenvalue came from the AI that read our paper cold."
+weak = "The two players' settings must be correlated in advance, so independent setting generators can't run it. Real circuits on 60 qubits make errors that we haven't modelled. We can't say it's the best possible bound."
+
+[[result]]
+id = "R70"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties."
+why = "It follows from R60, because the extra parties can turn the state into pairs without choosing a setting."
+weak = "It counts evidence against fully local models only. For single copies with ever more parties, one bit already followed from known games."
+
+[[result]]
 id = "R71"
 exploration = "explorations/ligo/classical"
 status = "numerical"
@@ -589,6 +634,24 @@ checked = "read"
 claim = "In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range."
 why = "Near a weak scalar profile, a weighted Schur complement stays positive through the boundary. Vary the horizon after the last observation and apply the G09 continuation with the stronger bounds."
 weak = "Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair."
+
+[[result]]
+id = "R76"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test."
+why = "Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no."
+weak = "The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half."
+
+[[result]]
+id = "R77"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4)."
+why = "So for many copies of a pure state, tests with independent settings can demand at least a sixth of the entanglement. For six pairs the best classical score is exactly 46 of 81, by two separate computer searches."
+weak = "Perfect games with independent settings, and exponentially small classical scores, were already known. We don't know the true rate, and for odd k we have no matching strategy."
 
 [[result]]
 id = "R78"

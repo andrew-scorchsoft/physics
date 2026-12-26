@@ -1,0 +1,32 @@
+== Theorem A: evidence = conspiracy ==
+CHSH evidence (value, certified lower) (np.float64(0.04627384685340705), np.float64(0.04627384685340705))
+CHSH conspiracy, direct        0.046273846853406866
+CHSH conspiracy, SLSQP         (np.float64(0.0462738468578591), np.float64(3.6914915568786455e-15))
+CHSH closed form kl(cos^2(pi/8) || 3/4) 0.046273846853406894
+random point 0 0.03917992911591969 0.03917992911591972
+random point 1 0.07288765550964896 0.0728876555096488
+random point 2 0.028668182186025206 0.02866818218602505
+
+== Quantum win formula and classical Fourier formula for the game (tiny D) ==
+sum of all outcome probabilities 1.0 | win, matrix elements 0.6875 | win, Fourier 0.6875
+classical win: direct 0.25 | shift formula 0.25
+
+== Quantum win probability at moderate size, against the proof's lower bound ==
+D=12 m=5 q=1 eta=0: win 0.750, bound 0.637, list 6
+D=12 m=5 q=3 eta=0: win 0.991, bound 0.743, list 26
+D=14 m=7 q=3 eta=0.01: win 0.886, bound 0.500, list 64
+D=14 m=7 q=5 eta=0.01: win 0.956, bound 0.567, list 120
+
+== Lemma: signs of nearly independent Gaussians (exact values where known) ==
+l=2 eps=0.001: exact 6.366e-04  bound 1.000e-01  (needs 8e*eps*l<=1: 0.04)
+l=2 eps=0.005: exact 3.183e-03  bound 5.000e-01  (needs 8e*eps*l<=1: 0.22)
+l=4 eps=0.0005: exact 3.038e-07  bound 1.000e-02  (needs 8e*eps*l<=1: 0.04)
+l=4 eps=0.002: exact 4.850e-06  bound 1.600e-01  (needs 8e*eps*l<=1: 0.17)
+
+== How large must D be before the proved classical bound bites? ==
+D=1e+03: proved evidence per unit of entanglement >= 0.221 exponent 0.399, quantum win 0.556
+D=1e+04: proved evidence per unit of entanglement >= 0.514 exponent 0.727, quantum win 0.706
+D=1e+05: proved evidence per unit of entanglement >= 0.681 exponent 0.841, quantum win 0.809
+D=1e+06: proved evidence per unit of entanglement >= 0.796 exponent 0.918, quantum win 0.867
+D=1e+08: proved evidence per unit of entanglement >= 0.923 exponent 0.972, quantum win 0.950
+D=1e+10: proved evidence per unit of entanglement >= 0.947 exponent 0.997, quantum win 0.950

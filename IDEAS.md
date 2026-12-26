@@ -56,10 +56,18 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | T05-112 | Active |
+| Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
+| Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
+| Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-105 · Is entanglement still the exact price when the two settings are independent?](explorations/thousand-directions/territories/T11.md#t11-105) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-106 · Play the Clifford game on a real quantum computer](explorations/thousand-directions/territories/T11.md#t11-106) | explorations/price-of-conspiracy | Done |
+| Not scored yet | [T11-107 · How much of the entanglement can a Bell test with independent settings use?](explorations/thousand-directions/territories/T11.md#t11-107) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T15-108 · Is the compactness limit the same for slow phase changes, at every sound speed cap?](explorations/thousand-directions/territories/T15.md#t15-108) | D12 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
+| Not scored yet | [T17-105 · Matter on the space of metrics can't be ordinary matter unless you add a second symmetry by hand](explorations/thousand-directions/territories/T17.md#t17-105) | explorations/geometric-unity | Not started |
+| Not scored yet | [T17-106 · A disguised third family always brings a crowd that the Higgs boson would have noticed](explorations/thousand-directions/territories/T17.md#t17-106) | explorations/geometric-unity | Not started |
 | Not scored yet | [T19-104 · Can two horizons hide different areas in the same theory?](explorations/thousand-directions/territories/T19.md#t19-104) | D06 | Done |
 | Not scored yet | [T19-105 · Can any finite list of shear readings determine the area with analytic matter laws?](explorations/thousand-directions/territories/T19.md#t19-105) | T19-104 | Done |
 | Not scored yet | [T19-106 · Do stable charged horizons still hide entropy from finite shear observations?](explorations/thousand-directions/territories/T19.md#t19-106) | T19-105 | Done |
