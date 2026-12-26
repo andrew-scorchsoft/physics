@@ -98,6 +98,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R79](#r79) | The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R81](#r81) | With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R93](#r93) | If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/plasma-shear) |
 
 ## Details
 
@@ -815,3 +816,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's (equations 180 and 184). We add the matching limits.
 - **Source:** [G12](PAPERS.md#g12)
+
+<a id="r93"></a>
+### R93 · 🔢 Numerical
+
+**If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it.**
+
+- **Why:** A linear programme searches every allowed spectrum at once, and a simpler bound at single points agrees with it. Simple gravity models always follow the no-peak pattern, by a short energy argument.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Assumes at least 70% of the free-gluon background above ten times the temperature. Error correlations aren't published. Comparing gravity models with this kind of data isn't new (Kajantie et al. 1302.1432).
+- **Source:** [notes](explorations/plasma-shear)

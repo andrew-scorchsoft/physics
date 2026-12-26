@@ -625,3 +625,12 @@ checked = "read"
 claim = "With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record."
 why = "Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction."
 weak = "The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's (equations 180 and 184). We add the matching limits."
+
+[[result]]
+id = "R93"
+exploration = "explorations/plasma-shear"
+status = "numerical"
+checked = "again"
+claim = "If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it."
+why = "A linear programme searches every allowed spectrum at once, and a simpler bound at single points agrees with it. Simple gravity models always follow the no-peak pattern, by a short energy argument."
+weak = "Assumes at least 70% of the free-gluon background above ten times the temperature. Error correlations aren't published. Comparing gravity models with this kind of data isn't new (Kajantie et al. 1302.1432)."

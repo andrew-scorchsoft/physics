@@ -16,6 +16,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
 | [critical-cloud](critical-cloud) | How tightly a gas cloud can be packed before it collapses | Done. The limit is proved, and refereed by AI. A prediction is waiting for a test |
 | [all-caps](all-caps) | The most compact stable star, for every limit on the speed of sound | Done. A computer-assisted proof of a 2018 conjecture, checked by AI |
+| [plasma-shear](plasma-shear) | Whether hot gluons lose energy the way a black hole does | Closed. A loose cap on viscosity, too weak to test gravity models |
 
 ## Start a new one
 

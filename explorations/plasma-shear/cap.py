@@ -37,9 +37,11 @@ def cells(edges, n=8):
     return (a + b) / 2 + (b - a) / 2 * x, (b - a) / 2 * wt
 
 
-def lp(data, nsig, floor, Lam, slack=0.0, fix=None, grid=300, peakfree=True):
+def lp(data, nsig, floor, Lam, slack=0.0, grid=300, peakfree=True, ceil=None):
     """Max eta. rho/w is constant in each cell plus the floor shape above Lam.
-    slack: common fractional normalisation error allowed on the data."""
+    slack: common fractional normalisation error allowed on the data.
+    ceil: optional upper limit on the background above Lam, as a multiple of rho_LO.
+    peakfree means rho/w is nowhere below its zero-frequency value. Bumps elsewhere are allowed."""
     edges = np.concatenate([[1e-9], np.linspace(.15, 30, grid), np.geomspace(31, 150, 60)])
     if floor:
         edges = np.unique(np.concatenate([edges, [Lam]]))
@@ -64,7 +66,8 @@ def lp(data, nsig, floor, Lam, slack=0.0, fix=None, grid=300, peakfree=True):
         r = np.zeros(n + 1); r[0], r[-1] = -1, 1
         A.append(r); b.append(0)
     c = np.zeros(n + 1); c[-1] = -1
-    s = linprog(c, A_ub=np.array(A), b_ub=b, bounds=[(0, None)] * (n + 1), method="highs")
+    s = linprog(c, A_ub=np.array(A), b_ub=b, bounds=[(0, None) if ceil is None or edges[i] < Lam - 1e-9 else
+                        (0, ((ceil - floor) * rho_lo(w[i]) / w[i]).min()) for i in range(n)] + [(0, None)], method="highs")
     return s.x[-1] if s.status == 0 else None
 
 
@@ -97,7 +100,7 @@ if __name__ == "__main__":
         rows.setdefault((r["source"], float(r["T_over_Tc"])), []).append(
             (float(r["tauT"]), float(r["ratio"]), float(r["error"])))
     print("Caps on eta/s with no peak, every point within 2 error bars. 1/(4 pi) = 0.0796")
-    cases = [(0, 0), (.8, 20), (.8, 10), (.9, 20), (.9, 10), (.95, 10), (1., 10), (.9, 2.146 * np.pi)]
+    cases = [(0, 0), (.7, 10), (.75, 10), (.8, 10), (.9, 10), (1., 10), (.9, 20), (.9, 2.146 * np.pi)]
     print("source, T/Tc     " + "".join(f"  {a:g}@{L:.3g}".ljust(16) for a, L in cases))
     for key, s in S.items():
         out = []
