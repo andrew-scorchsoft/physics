@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-86 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+90 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
@@ -907,4 +907,44 @@
 - **The question:** Combine two symmetry types of n identical particles and count how often a third type appears. The answers, called Kronecker coefficients, are whole numbers that are never negative. Is there a natural set of objects, easy to check one by one, whose size is always this number?
 - **In the authors' words:** "Whether or not the Kronecker coefficients of the symmetric group count some set of combinatorial objects is a longstanding open question." [2302.11454](https://arxiv.org/abs/2302.11454) (2023), Abstract or front matter.
 - **What would settle it:** A rule that defines such objects for every coefficient, or a proof that no easily checked set exists under standard assumptions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0843"></a>
+### Q0843 · Can particles that are their own antiparticles form the vacuum of a unified theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In causal fermion systems, a proposed unified theory, empty space is built from a filled sea of negative-energy states. Majorana particles, which are their own antiparticles, can't form such a sea. Do certain other relativity-respecting states, once smoothed at tiny distances, minimise the theory's basic action and take the sea's place?
+- **In the authors' words:** "whether regularizing such distributions gives rise to minimizers of the causal action principle which could replace the Dirac sea configurations" [2403.00360](https://arxiv.org/abs/2403.00360) (2024), Description of Majorana Spinors in Causal Fermion Systems.
+- **What would settle it:** A proof or careful numerical check of whether the smoothed Majorana states minimise the causal action.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0872"></a>
+### Q0872 · Is there a provable lowest energy for gravity in a curved box?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Holography says gravity in a box-like curved space must have a lowest possible energy. For a box whose edge is a sphere times a circle, a static bubble is the likely lowest state, but no one has proved it. For a simpler edge the proof was found recently, so can it be extended?
+- **In the authors' words:** "if one tries to embed one of these small bubbles into AdS, the energy remains bounded from below" ... "It remains an open problem to prove that the (lowest energy) static solution with" [2507.22120](https://arxiv.org/abs/2507.22120) (2025), sec:Conclusion.
+- **What would settle it:** A mathematical proof that no solution with the same edge has lower energy, or a counterexample.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0902"></a>
+### Q0902 · Which candidate hidden shapes can actually close up on themselves?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some useful shapes for string theory's six hidden dimensions are built from symmetry groups by wrapping them up with a repeating grid, called a lattice. Without a suitable grid, the space stays infinite and can't be used. For which of the remaining six-dimensional solvable groups does one exist?
+- **In the authors' words:** "only almost abelian algebras have been considered" ... "For the other six-dimensional indecomposable algebras, we do not know if a lattice exists." [1003.3774](https://arxiv.org/abs/1003.3774) (2010), Algebras admitting a lattice.
+- **What would settle it:** For each group on the list, an explicit lattice or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0906"></a>
+### Q0906 · Why does a formula counting energy valleys in a magnet model give zero?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Sherrington-Kirkpatrick model describes magnets with random forces and has a huge number of energy valleys. A method using supersymmetry gets the growth rate right, but the number in front of the formula comes out as zero, which makes no sense. What has gone wrong?
+- **In the authors' words:** "Resolving the tension of the zero prefactor in the SK model appears to be an open problem." [2606.28298](https://arxiv.org/abs/2606.28298) (2026), The Sherrington--Kirkpatrick model.
+- **What would settle it:** A calculation of the correct number in front, checked against direct counts in small systems.
 - **Is it still open?** Later papers not checked yet.

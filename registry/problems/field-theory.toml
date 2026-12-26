@@ -858,3 +858,49 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0844"
+title = "How do you calculate collisions that make magnetic monopoles?"
+question = "Many unified theories predict monopoles, particles with a single magnetic pole. Their force is so strong that the usual step-by-step method of particle physics fails, so searches rely on rough guesses for how often colliders would make them. Is there a consistent way to calculate this?"
+quote = "It has not yet proved possible to develop generally consistent schemes for calculating processes involving real or virtual magnetically charged particles."
+paper = "hep-ex/0602040"
+where = "Eikonal approximation"
+year = 2006
+cites = 211
+settled_by = "A consistent calculation of monopole pair production in particle collisions with a controlled error, for example on a lattice."
+also = ["1510.07125"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0904"
+title = "What rules govern the soft particles left by broken supersymmetry on a grid?"
+question = "When supersymmetry breaks, it must leave behind a matter particle that costs almost no energy to excite. Grid models of electrons with exact supersymmetry show such particles, but their energies are only known roughly, model by model. Is there one general theory that predicts how their energy depends on momentum?"
+quote = "It would be a very interesting open problem to pursue this direction and construct a systematic theory for low-energy"
+paper = "2308.03346"
+where = "Dispersion of NG fermions"
+year = 2023
+cites = 5
+settled_by = "A low-energy theory that gives the correct energy curve for several known models, checked by exact numerics."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0907"
+title = "Can five-dimensional quantum theories stay self-similar without supersymmetry?"
+question = "In five dimensions, forces like those of the Standard Model normally stop making sense at high energy. With supersymmetry, special theories exist that look the same at every scale and avoid the problem. Are there any without supersymmetry?"
+quote = "A still open question is whether non-supersymmetric ones exist."
+paper = "2109.02662"
+where = "Introduction and summary of results"
+year = 2021
+cites = 25
+settled_by = "A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Investigations in this direction have been done mostly using the"

@@ -1216,3 +1216,112 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0854"
+title = "What does gravity's law for small regions say in the hologram's language?"
+question = "In gravity, a small change to a ball-shaped region ties together its edge area, its largest inner volume and the vacuum energy. In the hologram these should be entanglement, something like computational complexity, and the number of basic ingredients. Is there one equation in the quantum theory linking all three?"
+quote = "It would be interesting to find a variational relation in the CFT between these quantities dual to the bulk area, maximal volume, and the thermodynamic volume of the maximal slice."
+paper = "1908.05469"
+where = "Future research directions"
+year = 2019
+cites = 9
+settled_by = "A derivation, inside the quantum theory alone, of the equation matching the first law of causal diamonds."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0864"
+title = "What are the full vibration patterns of string theory's less symmetric hidden shapes?"
+question = "In holography, each vibration of the hidden dimensions matches a quantity in a quantum theory. New methods give the whole list for very symmetric shapes, but they don't reach famous families such as the ones called Y(p,q). What is the full list for those?"
+quote = "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of"
+paper = "2012.07089"
+where = "Discussion"
+year = 2020
+cites = 29
+settled_by = "A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0865"
+title = "Why are some unprotected quantities in a strongly coupled theory suspiciously simple?"
+question = "In a strongly coupled quantum theory called Leigh-Strassler, some quantities have simple fractional values with no known reason. They may be leftovers of protected quantities that merged as the theory's adjustable forces were changed. Checking needs the matching gravity solutions with the forces changed, and those aren't known."
+quote = "this analysis is unfortunately out of reach"
+paper = "2012.07089"
+where = "The full KK spectrum"
+year = 2020
+cites = 29
+settled_by = "The missing gravity solutions, even as a numerical or step-by-step expansion, and how the simple values shift along them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "one has to analyze the operator spectrum along the full LS conformal manifold"
+
+[[problem]]
+id = "Q0879"
+title = "Is one simple gauge theory secretly a string theory with fewer than ten dimensions?"
+question = "Most known holographic pairs involve string theory in ten dimensions. One four-dimensional theory with some supersymmetry has just the right balance of particles to match a gravity theory with fewer dimensions. Does its list of protected quantities fit that idea?"
+quote = "It would be interesting to look into this more closely; a good starting point would be to study the BPS spectrum of this and other related models."
+paper = "1906.01477"
+where = "Abstract or front matter"
+year = 2019
+cites = 75
+settled_by = "The theory's protected spectrum at strong force, checked for the gaps and patterns expected of a gravity twin."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we have a possible candidate for a large"
+
+[[problem]]
+id = "Q0882"
+title = "What does 'gravity is the weakest force' mean in a curved, box-like universe?"
+question = "The weak gravity conjecture says some charged particle must repel itself more strongly than gravity pulls it together. In the box-like universes used in holography, several different statements all reduce to this rule when the box is huge. Which one is right, and can the matching quantum theory prove it?"
+quote = "so the proper formulation of the WGC in AdS remains an open problem"
+paper = "2201.08380"
+where = "WGC in asymptotically AdS spacetimes"
+year = 2022
+cites = 325
+settled_by = "A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0890"
+title = "Is there a true lower limit on how runny a fluid can be?"
+question = "Holography once suggested that no fluid can have a ratio of stickiness to entropy below a certain value, but later examples went slightly lower. Rules about energy and black hole entropy seem to give a new, lower floor in some cases. Do they give one for every consistent theory?"
+quote = "To what extent this can be done generically is still an open question."
+paper = "1912.11161"
+where = "Discussion"
+year = 2019
+cites = 83
+settled_by = "A proof of a lowest ratio from general rules on gravity's corrections, or a consistent theory in which the ratio goes to zero."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it is at least in principle possible to bound"
+
+[[problem]]
+id = "Q0933"
+title = "Does a quantum model of tiny branes become scale-free at the lowest energies?"
+question = "A model made of large matrices describes D0-branes, and is also a leading candidate definition of M-theory. String corrections to gravity suggest that at very low energy the model should look the same at every scale. Does it?"
+quote = "It would be interesting to find further quantitative evidence for this proposal from the field theory side."
+paper = "2310.04488"
+where = "Conclusions"
+year = 2023
+cites = 51
+settled_by = "Computer simulations or exact calculations of the matrix model at very low temperature that show, or rule out, the scale-free pattern."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "of IR superconformal behaviour in the worldvolume theory on the D0-brane"

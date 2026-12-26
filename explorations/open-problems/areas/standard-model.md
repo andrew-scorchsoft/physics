@@ -2,7 +2,7 @@
 
 # Gaps in the Standard Model
 
-39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+42 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0140"></a>
 ### Q0140 · What formula fixes how matter particles are normalised in string theory?
@@ -419,4 +419,34 @@
 - **The question:** Simulating quarks on a grid gives errors that a general theory predicts for most quantities. For the very short-distance part of the muon's magnetism, no such theory exists, and people guess the formula. What is the right one?
 - **In the authors' words:** "there is no theory analogous to Symanzik's for the discretization errors of this short-distance quantity" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Short-distance window.
 - **What would settle it:** A derivation of how the error behaves as the grid shrinks, checked against simulations on very fine grids.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0898"></a>
+### Q0898 · Do existing neutrino data allow masses that come from a micron-sized extra dimension?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The dark dimension idea links dark energy to a hidden dimension about a thousandth of a millimetre across, and says neutrino masses come from it too. The authors say some published limits on such neutrinos allow states that would break relativity, so they need redoing. What do the data say once that is fixed?
+- **In the authors' words:** "it would be interesting to test this scenario in the context of recent searches for extra-dimensional sterile neutrinos" [2512.09052](https://arxiv.org/abs/2512.09052) (2025), Concluding thoughts on neutrino masses and GUTs.
+- **What would settle it:** A reanalysis of oscillation and mass data using the corrected set of extra-dimensional neutrino states.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0922"></a>
+### Q0922 · How do particles joined by an invisible string lose their energy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some theories that explain the light Higgs predict 'quirks', pairs of particles tied together by a string of hidden force that never snaps. They swing to and fro and may shed energy as balls of hidden gluons. How quickly does this happen, and so what would a collider see?
+- **In the authors' words:** "such estimates are a good guide to nonperturbative processes" ... "The accurate modeling of this process in order to determine its effects on quirky bound states remains an interesting open question." [2203.05531](https://arxiv.org/abs/2203.05531) (2022), De-excitation and Decay.
+- **What would settle it:** A simulation of the hidden force that gives the rate at which an oscillating pair emits glueballs.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0923"></a>
+### Q0923 · Can a hidden mirror world explain both the light Higgs and the quark masses?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In some theories the Higgs stays light thanks to hidden partner particles that don't feel our strong force. Few of them say why quarks and leptons have such different masses. Can one complete theory do both, without causing rare decays that experiments have ruled out?
+- **In the authors' words:** "further explore solutions to the flavor puzzle within the neutral naturalness paradigm, particularly in the setting of concrete UV completions" [2203.05531](https://arxiv.org/abs/2203.05531) (2022), Connections to Flavors.Flavor.
+- **What would settle it:** A complete high-energy model that fits all the masses and passes the rare-decay limits.
 - **Is it still open?** Later papers not checked yet.

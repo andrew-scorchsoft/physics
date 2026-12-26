@@ -838,3 +838,18 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0845"
+title = "Did the early universe make twisted magnetic fields when the Higgs switched on?"
+question = "When the Higgs field switched on, it probably left behind tangled magnetic fields. Whether they survived until today depends on whether the field lines twist more one way than the other, but the standard picture has no source for a preferred twist. How large a twist appears once left-right lopsided physics, from matter particles or new forces, is included?"
+quote = "if parity violation from the fermionic sector or extensions of the standard model can be incorporated in the Kibble mechanism, that can then be used to study the generation of helical magnetic fields"
+paper = "2108.05357"
+where = "Conclusions"
+year = 2021
+cites = 7
+settled_by = "A simulation of the Higgs switching on with left-right asymmetric terms that gives the net twist of the resulting magnetic field."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

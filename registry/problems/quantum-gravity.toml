@@ -1274,3 +1274,313 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0847"
+title = "Can gravity emerge from something simpler and still treat everything equally?"
+question = "Gravity might be a large-scale effect of something else, as sound is of atoms, and so stop making sense below some distance. But if everything falls in exactly the same way, there is no coordinate-free way to say where gravity stops. Can an emergent theory avoid this clash, or must it break the equal-falling rule by a detectable amount?"
+quote = "the key problem for emergent gravity is that exact equivalence implies a general coordinate invariance that prevents gravity from having a"
+paper = "0904.0453"
+where = "Principle of equivalence"
+year = 2009
+cites = 45
+settled_by = "A consistent emergent model that keeps the equivalence principle exact in spacetime, or a proof of how large the violation must be."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0848"
+title = "Can every curved spacetime emerge from light-like fields on a fuzzy space?"
+question = "One idea gets gravity from electromagnetic-style fields on a space whose coordinates don't commute. So far it is built only when a background field, called the B-field, has no source-like part (its H-flux is zero). Can it be extended to any B-field, and does that give all the symmetries and spacetimes of general relativity?"
+quote = "although a fully general construction of emergent gravity in this setting remains an open problem"
+paper = "2102.03167"
+where = "Conclusion"
+year = 2021
+cites = 1
+settled_by = "A construction of the emergent metric for arbitrary H-flux, with a check of which spacetimes it can reach."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the B-fields induce a diffeomorphism symmetry that is strictly richer than the ordinary symplectic case"
+
+[[problem]]
+id = "Q0849"
+title = "Does a new entropy-based theory of gravity stay finite at tiny distances?"
+question = "A recent proposal gets Einstein's gravity as the large-scale limit of a quantum theory built from entropy, with only dimensionless constants in its equations. That is often a sign that a theory can be made sense of at any energy. Do quantum corrections really stay under control, or do the constants run off to infinity?"
+quote = "the investigation of its renormalization group properties and ultraviolet behavior represents a natural direction for future research"
+paper = "2611.40067"
+where = "Conclusions"
+year = 2026
+cites = 0
+settled_by = "A calculation of how the theory's constants change with energy, starting with the one-loop corrections."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0850"
+title = "Can gravity emerge from matter without spoiling freedom of coordinates?"
+question = "In one model, space and gravity emerge from the entanglement of a large matter system. General relativity needs the operators that shift time and space to obey exact rules between themselves, and here the rules are only shown to hold approximately. Can the short-distance details be chosen so they hold exactly?"
+quote = "Whether one can choose a regularization scheme for the matter Hamiltonian such that the algebra is closed exactly is an open question."
+paper = "1803.00556"
+where = "dS/CFT"
+year = 2018
+cites = 13
+settled_by = "A choice of short-distance cutoff that closes the algebra to all orders, or a calculation of an unavoidable anomaly."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0851"
+title = "Does a natural clock give oddly shaped regions of space a uniform temperature?"
+question = "A black hole's horizon has the same temperature everywhere. Small ball-shaped regions of spacetime obey similar heat laws, but it is unclear if misshapen regions do. For a clock based on how fast space is expanding, called York time, is there a temperature that is the same all round the region's edge?"
+quote = "whether a definition of surface gravity associated with the York time vector field exists such that it is constant on the edge or on the entire null boundary of the diamond"
+paper = "1908.05469"
+where = "Future research directions"
+year = 2019
+cites = 9
+settled_by = "A proof that such a constant surface gravity exists for non-spherical regions, or an explicit region where it cannot."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0852"
+title = "What do the hidden states filling an expanding universe consist of?"
+question = "A model of an empty, accelerating universe suggests its entropy is spread evenly through the volume of space, and not only over the horizon. Verlinde used this idea to explain dark matter effects by modified gravity. What are the microscopic states being counted?"
+quote = "the precise microscopic interpretation of this volume law remains an open question"
+paper = "1908.05469"
+where = "De Sitter space"
+year = 2019
+cites = 9
+settled_by = "An explicit count of states in a quantum model of de Sitter space that gives entropy in proportion to volume, or one that rules it out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "It hence seems natural to associate an entropy density to de Sitter space"
+
+[[problem]]
+id = "Q0855"
+title = "Is empty space the most entangled it can be once gravitons count?"
+question = "Einstein's equations follow if entanglement in a small ball of empty space doesn't change under tiny disturbances. That only shows it is at a flat point, not a true maximum. At the next order gravitons join in: does empty space really have the most entanglement?"
+quote = "One would expect that graviton contributions would appear at this order, and it would be interesting to examine how they play into the entanglement equilibrium story."
+paper = "1908.05469"
+where = "Future research directions"
+year = 2019
+cites = 9
+settled_by = "A second-order calculation, including gravitons, that shows whether the vacuum entropy of a small ball is a maximum at fixed volume."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0857"
+title = "Can a fluid-like system ever obey Einstein's equations?"
+question = "Sound in an ultracold gas moves as if through curved spacetime, so gravity might also emerge from something like a fluid. But the gas's effective spacetime follows fluid equations, not Einstein's. Is there any such many-particle system whose effective spacetime does obey Einstein's equations, and if not, why not?"
+quote = "This is largely an open problem, although some promising steps have been taken"
+paper = "0907.2839"
+where = "Diffeomorphism invariance at the dynamical level"
+year = 2009
+cites = 19
+settled_by = "A condensed matter model whose effective metric is shown to obey Einstein's equations at low energy, or a theorem that rules this out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "to understand how the Einstein equations could be recovered, and if this is not possible, to at least understand why"
+
+[[problem]]
+id = "Q0858"
+title = "Why do no lab materials imitate Einstein's gravity properly?"
+question = "Lab materials can imitate particles in curved space, but not gravity itself. The likely reason is that in every known material, the relativity-like behaviour breaks down at an energy far below the one that sets its version of gravity's strength. Is there a deep reason for that ordering, or could a material be designed the other way round?"
+quote = "It remains to be seen whether a fundamental reason can be given for this relation."
+paper = "0907.2839"
+where = "Summary"
+year = 2009
+cites = 19
+settled_by = "A general argument that fixes the order of the two energy scales, or a model material that reverses it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Einstein equations might simply be due to the fact that all known real laboratory condensed matter systems have"
+
+[[problem]]
+id = "Q0871"
+title = "Does every negative-energy bubble of nothing start by growing?"
+question = "If space has a curled-up extra dimension, it can hold a bubble where that dimension shrinks away and space simply ends. Such bubbles can have total energy below zero, as low as you like. Do all of them, starting at rest, begin by expanding, or can one start by shrinking and form a naked singularity?"
+quote = "It remains an open question whether any time-symmetric Kaluza-Klein bubble spacetime with a negative energy always starts out expanding."
+paper = "2507.22120"
+where = "subsec:Acceleration"
+year = 2025
+cites = 1
+settled_by = "A proof that negative energy forces outward acceleration, or an explicit bubble that starts by contracting."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0883"
+title = "Does quantum gravity limit how strongly charged a Higgs-like field can be?"
+question = "The weak gravity conjecture demands light charged particles, but a Higgs-like field with a huge charge could make them far heavier or more highly charged than expected. That loophole weakens many predictions about our world. Does quantum gravity put an upper limit on such a field's charge?"
+quote = "Very little work has gone into arguing for such an upper bound"
+paper = "2201.08380"
+where = "Higgsing"
+year = 2022
+cites = 325
+settled_by = "An argument from black holes or string theory for a maximum Higgs charge, or a string model that reaches arbitrarily large ones."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "upper bound on the charge"
+
+[[problem]]
+id = "Q0884"
+title = "Can string theory make enormous charge ratios out of small ones?"
+question = "A 'clockwork' chain of fields turns many small numbers into one giant one, so light particles could have charges differing by a factor like 100 trillion. This would allow a tiny photon mass that quantum gravity otherwise seems to disfavour. Does any real string construction contain such a chain?"
+quote = "It remains to be seen if such scenarios can be found in the Landscape."
+paper = "2201.08380"
+where = "Mass of the photon or dark photons"
+year = 2022
+cites = 325
+settled_by = "A string model with a working clockwork chain of charges, or a general limit on how long such a chain can be."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "a large integer could be obtained as a product of smaller integers, as in the clockwork scenario"
+
+[[problem]]
+id = "Q0886"
+title = "How does 'gravity is weakest' work when forces are tangled together?"
+question = "The weak gravity conjecture limits each force separately. In string theory, forces are often linked by extra terms, called Chern-Simons terms, so that a charge of one kind can act as a charge of another. What is the right statement when forces are mixed like this?"
+quote = "the statement of the WGC in the presence of Chern-Simons terms is, at present, not well understood"
+paper = "2201.08380"
+where = "Implications for general relativity"
+year = 2022
+cites = 325
+settled_by = "A general form of the conjecture for linked forces that holds in all known string examples."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0889"
+title = "What is the least you must assume to prove gravity is the weakest force?"
+question = "Basic rules such as cause coming before effect, and probabilities adding to one, limit theories with gravity. By themselves they don't always give the weak gravity conjecture, especially for magnetic-like gravitational charges. Which extra assumption about high energies is just enough?"
+quote = "understanding the minimal set of additional UV assumptions needed to imply the WGC is an important open problem"
+paper = "2011.06083"
+where = "Conclusions"
+year = 2020
+cites = 28
+settled_by = "A proof of the conjecture from a short list of assumptions, with a counterexample whenever any one is dropped."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0893"
+title = "How should 'gravity is weakest' be stated when a force's strength keeps drifting?"
+question = "A stronger form of the weak gravity conjecture demands an infinite tower of charged particles. In our four dimensions, massless charged particles make a force's strength fade to zero at long distances, so the simple statement breaks down. At what distance should the force be measured, and what is the corrected rule?"
+quote = "precise renormalized versions of these conjectures are not yet known"
+paper = "2108.08309"
+where = "Supersymmetry and a conifold conundrum"
+year = 2021
+cites = 55
+settled_by = "A precise four-dimensional statement that passes the known string theory cases where charged particles become massless."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "due to these infrared divergences the 4d T/sLWGC cannot be defined using a strict infrared limit"
+
+[[problem]]
+id = "Q0897"
+title = "Do forces that can never be made weak still come with infinite particle towers?"
+question = "A strong form of the weak gravity conjecture says that every kind of charge has an endless tower of particles on which the force beats gravity. In M-theory some charges have only a finite number of protected particles, and their force can't be dialled down to make a calculation easy. Is there still a tower, made of unprotected particles?"
+quote = "whether the tWGC is satisfied along such directions is still an open question"
+paper = "2212.09758"
+where = "Introduction and Summary"
+year = 2022
+cites = 36
+settled_by = "A calculation of unprotected charged states for such a force, or a consistency argument that settles whether the tower exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "for many directions in the charge lattice, there are only finitely many BPS states"
+
+[[problem]]
+id = "Q0919"
+title = "Can quantum gravity exist without making the Higgs particle enormously heavy?"
+question = "Any new heavy physics tends to drag the Higgs mass up towards its own scale, and gravity's scale is about 17 powers of ten higher. Some people hope quantum gravity 'takes care of itself' and leaves the Higgs alone. Is there even one worked example where it does?"
+quote = "proponents of this idea should then commit to demonstrating a proof of principle, as it is a highly non-trivial thing to ask from the theory of gravity"
+paper = "2205.05708"
+where = "The Electroweak Hierarchy Problem"
+year = 2022
+cites = 136
+settled_by = "A solvable theory of gravity with a light scalar particle whose mass isn't pushed up by gravity, or a general argument against one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0926"
+title = "What share of sensible-looking theories can come from string theory?"
+question = "Many theories of particles look consistent at low energy, but only some can be joined to quantum gravity. If string theory allows nearly all of them, it predicts little, and if it allows very few, it predicts a lot. For a well-defined family of theories, what fraction survives?"
+quote = "it is unclear how much volume of the space of"
+paper = "1812.08975"
+where = "Naturalness in the multiverse"
+year = 2018
+cites = 16
+settled_by = "For one bounded family, such as six-dimensional supergravities, a full list of consistent members compared with a full list of string constructions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "what, precisely, is the space on which one seeks to define a measure"
+
+[[problem]]
+id = "Q0928"
+title = "At exactly what energy does gravity stop being simple when strings are light?"
+question = "With many light particles around, gravity breaks down at a lower energy, called the species scale. When strings are the light objects, simple counting gives that energy times an extra logarithm, while symmetry arguments give only an added one. Which is right?"
+quote = "we could not find any multiplicative logarithmic correction, whose existence remains thus an open problem"
+paper = "2306.08673"
+where = "Discussion"
+year = 2023
+cites = 53
+settled_by = "A direct calculation of high-energy graviton scattering or of gravity's corrections at weak string force that fixes the logarithm."
+also = ["2310.04488"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the species scale receives additive logarithmic corrections"
+
+[[problem]]
+id = "Q0930"
+title = "What do wormholes and quantum jumps do when simple equations can't describe them?"
+question = "Axions in string theory gain tiny masses from brief quantum events called instantons, some of which look like the ends of wormholes. For certain charges, the solution runs into a region where the simple equations fail. Do those events still affect axions, and by how much?"
+quote = "It would be very interesting to more thoroughly investigate the possible non-perturbative effects associated with the various non-EFT instantons."
+paper = "2404.14489"
+where = "EFT instantons"
+year = 2024
+cites = 37
+settled_by = "A string calculation of the effect for one such charge, compared with the estimate from wormholes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

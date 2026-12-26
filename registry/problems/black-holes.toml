@@ -934,3 +934,190 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0860"
+title = "What does a magnetised black string turn into when it becomes unstable?"
+question = "If space has a tiny curled-up extra dimension, a black hole can stretch around it as a string. Thin strings are unstable, and one without charge pinches into separate black holes. A magnetically charged string can't do that, because in this theory no matching round black hole exists, so where does it end up?"
+quote = "the final state of the magnetic black string topological phase transition is not known"
+paper = "0906.3044"
+where = "Static perturbations of the black strings"
+year = 2009
+cites = 1
+settled_by = "A computer simulation of the unstable magnetic string in five dimensions, followed until it settles or forms a singularity."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0867"
+title = "Is there a simple test for whether a multi-black-hole solution is healthy?"
+question = "Many five-dimensional solutions with several black holes and bubbles can be written with a short list of numbers. To be physical, one quantity must stay positive everywhere, and at present that has to be checked point by point. Can the condition be turned into a direct test on the list of numbers?"
+quote = "Much like in the asymptotically flat case, it is currently an open problem to reformulate"
+paper = "2306.09933"
+where = "Regularity"
+year = 2023
+cites = 6
+settled_by = "An explicit set of inequalities on the parameters that is proved to be equivalent to positivity everywhere."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "must be imposed on the harmonic functions everywhere on their domain"
+
+[[problem]]
+id = "Q0868"
+title = "How do black strings and black holes swap places in many dimensions?"
+question = "With a small curled-up dimension, a black object can be a round hole or a string wrapped around it, and one can turn into the other. In twelve or more dimensions, the wavy strings in between become favoured, which changes the picture. Where exactly does the changeover happen, and how does it behave close up?"
+quote = "it would be extremely interesting to obtain the complete phase diagram and the exact location and behavior of the LBH/NBS transition therein"
+paper = "1802.06596"
+where = "Outlook"
+year = 2018
+cites = 9
+settled_by = "High-precision numerical solutions of both families in twelve or more dimensions, followed to the point where they meet."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "in the latter even the whole NBS branch becomes entropically favored over the UBSs"
+
+[[problem]]
+id = "Q0873"
+title = "Why doesn't empty space fill up with black hole pairs in a strong field?"
+question = "A strong field can create pairs of charged black holes. If each black hole can hide endless different internal states, there would seem to be endless ways to make a pair, and so an infinite rate. Can a low-energy theory show that the rate is finite, or does the answer need full quantum gravity?"
+quote = "lies entirely outside the domain of effective theory remains to be seen"
+paper = "hep-th/9312172"
+where = "Abstract or front matter"
+year = 1994
+cites = 207
+settled_by = "A controlled calculation of the pair creation rate that includes the states near the horizon."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "would in fact yield a finite answer, resolving the problem of infinite pair production"
+
+[[problem]]
+id = "Q0885"
+title = "Can spinning charged particles stop naked singularities from forming?"
+question = "Strong electric fields in a curved universe could expose a singularity, breaking the rule that singularities stay hidden. This is known to be prevented if there is a spinless particle with enough charge for its mass, just as the weak gravity conjecture demands. Would particles with spin, or matter particles, protect the rule just as well?"
+quote = "whether or not superextremal bosonic fields of nonzero spin similarly prevent violations of cosmic censorship"
+paper = "2201.08380"
+where = "Implications for general relativity"
+year = 2022
+cites = 325
+settled_by = "Numerical solutions with a charged spinning field in place of the spinless one, showing whether singularities still appear."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0888"
+title = "Is the lightest black hole for a given charge always perfectly round?"
+question = "Proofs that gravity is the weakest force compare particles with the lightest possible black holes of the same charge. They assume those black holes are perfectly round. With many forces and extra fields present, could a lopsided black hole be lighter?"
+quote = "Whether this holds in general is not established in the literature, to our knowledge."
+paper = "2401.14449"
+where = "Self-repulsiveness vs. superextremality and the WGC"
+year = 2024
+cites = 31
+settled_by = "A proof that no black hole is lighter than the best round one of the same charge, or a lighter lopsided example."
+also = ["2201.08380"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the black holes we are interested in are spherically symmetric"
+
+[[problem]]
+id = "Q0891"
+title = "Can tiny corrections to Einstein's equations hide exposed singularities?"
+question = "In a curved universe, a strong electric field can make a singularity that isn't hidden in a black hole. A light charged particle would stop this. If that particle is too heavy to appear directly and only leaves small corrections to the equations, do the corrections still do the job?"
+quote = "It would be interesting to check if this occurs when the higher-derivative terms are those that are obtained by integrating out a scalar of sufficient charge."
+paper = "1912.11161"
+where = "Weak Gravity Conjecture in AdS"
+year = 2019
+cites = 83
+settled_by = "Numerical solutions of the corrected equations in the known problem case, showing whether the singularity disappears."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "whether there is a choice of higher-derivative terms such that the singular solutions are removed"
+
+[[problem]]
+id = "Q0895"
+title = "Do certain predicted black holes survive where a hidden shape shrinks to nothing?"
+question = "In M-theory, some perfectly balanced charged black holes can be written down only until their centre reaches a place where part of the hidden space collapses, because there a strongly interacting quantum theory takes over and the usual equations fail. A general argument says the black holes still exist, but do they?"
+quote = "Verifying (or refuting) this conclusion through a more careful study of the"
+paper = "2108.08309"
+where = "BPS versus extremal"
+year = 2021
+cites = 55
+settled_by = "A calculation in the strongly interacting theory at the collapse point showing that the black hole states exist or are missing."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "BPS black holes should exist throughout the moduli space whenever"
+
+[[problem]]
+id = "Q0900"
+title = "Do tiny black holes in a world with extra dimensions leave stable remnants?"
+question = "If gravity is stronger in extra dimensions, tiny black holes might be made in powerful collisions. The usual calculation says they burst into a few energetic particles, but it treats gravity as a smooth background just where that may fail. Do quantum effects stop the evaporation and leave something behind?"
+quote = "our calculation cannot definitively exclude remnant formation, as unknown effects may intervene"
+paper = "2611.28132"
+where = "Suppressed Multiplicity and Hard Particle Emission."
+year = 2026
+cites = 0
+settled_by = "A calculation of the last stage of evaporation that includes the black hole's recoil and gravity's quantum corrections."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0931"
+title = "Does a tiny horizon really form around the simplest point-like branes?"
+question = "Einstein's equations give point-like D0-branes a singularity with no horizon. Adding the first string corrections seems to give them a tiny horizon as wide as the distance where gravity breaks down. But there are infinitely many corrections, so why should the first few be enough?"
+quote = "It would be interesting to argue for this, for instance by looking for general scaling properties of the higher derivative terms in the type IIA effective action with the dilaton."
+paper = "2310.04488"
+where = "Introduction"
+year = 2023
+cites = 51
+settled_by = "A scaling argument covering every correction, or a check that the next ones don't remove the horizon."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "a clear argument why a truncation of the higher derivative terms suffices to capture the existence and parametric dependence of the stretched horizon"
+
+[[problem]]
+id = "Q0932"
+title = "Can a cloud of light particles glow exactly like a tiny black hole?"
+question = "The smallest possible black holes have the same entropy as a box filled with all the light kinds of particle in the theory. That suggests such a black hole simply is that collection. Does the collection also give off energy at the right rate and temperature?"
+quote = "it would be interesting to understand if and how this system made out of species could radiate and reproduce the evaporation of the black hole"
+paper = "2310.04488"
+where = "Conclusions"
+year = 2023
+cites = 51
+settled_by = "A calculation of how the particle system emits energy, compared with Hawking's rate at the smallest black hole size."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0934"
+title = "Why do string corrections heal some black holes and damage others?"
+question = "Small corrections to Einstein's equations seem to give some singular tiny black holes a smooth horizon. For some large, maximally charged black holes, the same kind of correction makes the horizon singular. What decides which happens?"
+quote = "It would be interesting to better understand the mechanisms that make it such that curvature corrections can seemingly both create and smooth out singularities"
+paper = "2310.04488"
+where = "Conclusions"
+year = 2023
+cites = 51
+settled_by = "A single criterion, tested on both kinds of black hole, that predicts the effect of a correction near the horizon."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

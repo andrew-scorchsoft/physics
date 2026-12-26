@@ -230,10 +230,11 @@ year = 2024
 cites = 41
 settled_by = "A proof of these properties for the new probabilities in a simple theory such as electromagnetism with massive charges, or a clear counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.13780 builds finite amplitudes that are analytic, crossing symmetric and give the usual measurable rates, but as amplitudes labelled by energy resolution. We found no proof for the source's own probabilities."
+looked = "2026-12-26"
 context = "the formal frequency expansion of the standard S-matrix amplitudes results in a tower of"
+latest = ["2512.13780", "2505.04702", "2611.29691"]
 
 [[problem]]
 id = "Q0388"
@@ -246,10 +247,11 @@ year = 2024
 cites = 41
 settled_by = "An explicit construction of the incoming and outgoing states and finite probabilities for massless electromagnetism, then for a gluon theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for infinity-free scattering with massless charges and gluons. New papers cover slow particles (2611.29691) and massive charges (2608.18205), not the collinear case."
+looked = "2026-12-26"
 context = "that arise in such theories has not been completed"
+latest = ["2611.29691", "2608.18205", "2603.06297"]
 
 [[problem]]
 id = "Q0394"
@@ -262,10 +264,12 @@ year = 2022
 cites = 161
 settled_by = "An explicit algebra whose rules generate the motion parts of gluon amplitudes for any number of particles in the full theory."
 also = ["1708.07056", "2612.21964", "2306.13687"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "At tree level, 2111.15649 gives an explicit algebra and all numerators for any number of gluons, and 2612.22944 gives Lagrangians that generate them. Loops, and a clear meaning for the symmetry, remain open."
+looked = "2026-12-26"
 context = "A natural expectation is that the kinematic Jacobi identities are due to an infinite-dimensional Lie algebra"
+latest = ["2111.15649", "2403.04614", "2612.22944", "2508.17933"]
+flag = "The tree-level answer (2111.15649) is older than the source"
 
 [[problem]]
 id = "Q0395"
@@ -278,9 +282,10 @@ year = 2022
 cites = 161
 settled_by = "A procedure that takes any suitable solution of the gravity equations and outputs the coordinates and matching gauge field, tested on cases without the special form."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched double copy papers on Kerr-Schild coordinates and general rules. We found many new examples, including the black ring in curvature form, but no procedure that outputs coordinates for a general spacetime."
+looked = "2026-12-26"
+latest = ["2611.36550", "2609.25209"]
 
 [[problem]]
 id = "Q0396"
@@ -293,9 +298,11 @@ year = 2010
 cites = 1203
 settled_by = "A proof that the arrangement exists at every loop order, or a specific amplitude for which it provably cannot."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "For pure gluons, local arrangements are ruled out at two loops with four gluons (2309.16558) and, in a preprint, at one loop with six (2609.10693). The double copy still works with extra correction terms (2108.03030). Supersymmetric theories remain unproven."
+looked = "2026-12-26"
+latest = ["2309.16558", "2609.10693", "2108.03030", "2608.05973"]
+flag = "The strong form looks false for pure gluon theory; the answer depends on whether non-local pieces are allowed"
 
 [[problem]]
 id = "Q0397"
@@ -308,9 +315,10 @@ year = 2015
 cites = 324
 settled_by = "A closed-form action or exact map that turns the full gluon theory into gravity, or an exact effect that has no counterpart on the other side."
 also = ["1410.0239"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.14512 and 2610.23384 give an exact map for one restricted family of gluon fields and conformally flat gravity. Nothing we found covers the complete theories."
+looked = "2026-12-26"
+latest = ["2608.14512", "2610.23384", "2205.02136"]
 
 [[problem]]
 id = "Q0398"
@@ -323,10 +331,12 @@ year = 2014
 cites = 502
 settled_by = "An explicit gauge field for the five-dimensional black ring, or an argument that the known recipes cannot produce one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2609.25209 writes the static-type black ring's curvature as a sum of two squared Maxwell fields, one carrying magnetic flux through a sphere linking the ring. 2611.09812 covers two spins. Both are 2026 preprints, and the fields live on the ring's own curved space."
+looked = "2026-12-26"
 context = "the simplest example being the black ring"
+latest = ["2609.25209", "2611.09812"]
+flag = "Two recent unchecked preprints; a flat-space partner field was not found"
 
 [[problem]]
 id = "Q0399"
@@ -339,9 +349,10 @@ year = 2021
 cites = 90
 settled_by = "A map between the two sets of large-distance symmetries in full gravity that reproduces the known conserved charges."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2402.11595 obtains gravity's supertranslations from Maxwell symmetries at linear order. 2604.05262 finds that a different recipe, Kerr-Schild, does not map the symmetries. No version for interacting gluons and full gravity was found."
+looked = "2026-12-26"
+latest = ["2402.11595", "2612.04631", "2604.05262"]
 
 [[problem]]
 id = "Q0403"
@@ -354,9 +365,10 @@ year = 2024
 cites = 61
 settled_by = "A classification of the allowed corrections for all particle numbers, or a proof that only one known family survives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2305.05688 finds that the conditions cut the allowed pion corrections sharply as particles are added. 2612.16426 classifies corrections that keep the zeros for any number, but leaves the double copy test open."
+looked = "2026-12-26"
+latest = ["2305.05688", "2612.16426"]
 
 [[problem]]
 id = "Q0404"
@@ -369,9 +381,11 @@ year = 2024
 cites = 61
 settled_by = "A uniqueness proof from the zeros and a few basic assumptions, or two different theories with the same zeros."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "For the leading gluon and pion theories, zeros plus locality and unitarity do fix the result (2604.07195). With corrections they do not: 2612.16426 finds many corrections sharing the zeros, such as 4 of 7 at one order."
+looked = "2026-12-26"
+latest = ["2604.07195", "2612.16426", "2406.04234"]
+flag = "Both main papers are recent preprints"
 
 [[problem]]
 id = "Q0407"
@@ -384,9 +398,11 @@ year = 2022
 cites = 138
 settled_by = "A calculation of a full measurable rate with the alternative order of limits that comes out finite and correct, or a proof that it cannot."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1411.2230 says the unusual order would spoil the cancellation of leading infinities in the strong force, citing earlier work. 1405.3413 defends that order. We found no full measurable rate computed for gravity either way."
+looked = "2026-12-26"
+latest = ["1411.2230", "1405.3413", "2205.11477"]
+flag = "The main counter-argument is from 2014, before the source"
 
 [[problem]]
 id = "Q0411"
@@ -399,10 +415,11 @@ year = 2026
 cites = 0
 settled_by = "A classification for photons and spinless particles based on symmetry or on low-energy behaviour, with proof that nothing is missing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Partial lists exist: 1801.01496 for photons, 2104.10693 for photons with spinless particles, including conjectured no-go rules. 2611.38141 proves uniqueness for one symmetry pattern. A complete list with proof was not found."
+looked = "2026-12-26"
 context = "For scalars, the situation is very well understood"
+latest = ["1801.01496", "2104.10693", "2611.38141"]
 
 [[problem]]
 id = "Q0414"
@@ -415,10 +432,11 @@ year = 2023
 cites = 93
 settled_by = "A proof of the high-energy form without the assumption, or a consistent amplitude that behaves differently."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.09246 and 2610.01101 derive string formulas from other assumptions, such as very soft behaviour or a strong form of duality. The zero assumption behind the general high-energy claim (1607.04253) has been swapped, not removed."
+looked = "2026-12-26"
 context = "needed to prove the uniqueness of the high-energy limit of the amplitude does not follow from basic principles, and is thus genuinely an extra assumption"
+latest = ["1607.04253", "2508.09246", "2610.01101"]
 
 [[problem]]
 id = "Q0415"
@@ -431,10 +449,11 @@ year = 2023
 cites = 93
 settled_by = "A systematic family of consistent graviton amplitudes, with and without the soft behaviour, that fill the same or different low-energy regions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.27084 finds that extra high-energy softness does pick out the string formula, but for gluon-like collisions. We found no systematic families of graviton formulas testing the same point."
+looked = "2026-12-26"
 context = "to strengthen this conclusion it would be desirable to extend our primal ansatzes both for the closed and open string cases"
+latest = ["2610.27084", "2610.27667"]
 
 [[problem]]
 id = "Q0418"
@@ -447,10 +466,12 @@ year = 2024
 cites = 70
 settled_by = "A derivation of the corrected rule from symmetry in two space dimensions, matched to the known calculations."
 also = ["2203.02421"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2210.07272 proposes explicit crossing rules for particles coupled to Chern-Simons fields at any size of group, matching earlier calculations. It is a conjecture, not a derivation from symmetry."
+looked = "2026-12-26"
 context_after = "A natural next step in this direction would be to revisit modified crossing rules in Chern-Simons-matter theories"
+latest = ["2210.07272"]
+flag = "The proposal predates the source"
 
 [[problem]]
 id = "Q0421"
@@ -463,10 +484,11 @@ year = 2024
 cites = 40
 settled_by = "A larger calculation that includes the extra state and compares it with computer simulations of the force tube."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched flux tube bootstrap and lattice work. The source paper's extra state has not been followed up in anything we found. Lattice spectra (2411.03435) are described with only the known ripples and one axion."
+looked = "2026-12-26"
 context = "the optimal S-matrices at this point of the Matrioska choose to"
+latest = ["2602.15097", "2411.03435"]
 
 [[problem]]
 id = "Q0422"
@@ -479,10 +501,11 @@ year = 2024
 cites = 40
 settled_by = "Bounds on many-ripple collisions in four dimensions showing whether low particle production forces the axion with the simulated mass and coupling."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Lattice data now fit an almost solvable string with an axion (2411.03435), and 2612.22961 finds a composite axion in a holographic model. We found no bound showing that low production forces the axion."
+looked = "2026-12-26"
 context = "thus enhancing approximate low energy integrability"
+latest = ["2411.03435", "2310.20698", "2612.22961"]
 
 [[problem]]
 id = "Q0423"
@@ -495,10 +518,11 @@ year = 2025
 cites = 34
 settled_by = "An amplitude that approaches the limit as closely as wanted, or a proof of a stricter limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Bootstrap papers now bound the forward cross-section at finite energy and find amplitudes that seem to grow as fast as allowed there (2506.04313). We found no proof or saturation for growth at fixed momentum transfer."
+looked = "2026-12-26"
 context = "the maximal growth rate that can be constructed is tantalizingly close to the proven Jin-Martin upper bound"
+latest = ["2506.04313", "2506.22546"]
 
 [[problem]]
 id = "Q0424"
@@ -511,10 +535,11 @@ year = 2026
 cites = 12
 settled_by = "Solutions of the strict equations that approach the known extreme values, or a gap showing that the extremes are not physical."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched strict-unitarity and neural bootstrap papers. 2607.24922 builds other fully unitary examples. Nothing found shows strict solutions approaching the known extreme values."
+looked = "2026-12-26"
 context = "they do not respect the detailed analytic structure of the scattering amplitude"
+latest = ["2601.22145", "2607.24922"]
 
 [[problem]]
 id = "Q0425"
@@ -527,10 +552,12 @@ year = 2026
 cites = 12
 settled_by = "A numerical solution with production suppressed for many values of spin, or a proven lower limit on production."
 also = ["2203.02421"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A lower limit on production does exist: 2301.13219 quotes one by Roy and Martin, but it is tiny and holds only at very high energy. Whether production can be hidden for all spins at ordinary energies is open."
+looked = "2026-12-26"
 context = "Our current methods could not solve the complex numerical problem of Aks screening beyond"
+latest = ["2301.13219", "2601.22145", "2612.00234"]
+flag = "The limit is older than the source"
 
 [[problem]]
 id = "Q0426"
@@ -543,10 +570,11 @@ year = 2026
 cites = 12
 settled_by = "An analytic high-energy expansion of the equations that matches the numerical decay rate."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for analytic high-energy work on these equations. Only the source paper appeared, and it reports the slow logarithmic decay numerically."
+looked = "2026-12-26"
 context = "we observed transparency and logarithmically decaying observables such as spectral densities"
+latest = ["2601.22145"]
 
 [[problem]]
 id = "Q0427"
@@ -559,10 +587,11 @@ year = 2024
 cites = 23
 settled_by = "A characterisation of the smallest term that keeps probabilities right for each allowed interaction strength."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched work on the double discontinuity. 2601.22145 solves models where it is generated and adjusted, but no paper we found identifies the smallest such term for each interaction strength."
+looked = "2026-12-26"
 context = "the double discontinuity is required to unitarize even the S-wave"
+latest = ["2412.09610", "2601.22145"]
 
 [[problem]]
 id = "Q0428"
@@ -575,10 +604,12 @@ year = 2022
 cites = 160
 settled_by = "A bootstrap calculation of pion collisions that includes the known high-energy laws and yields stronger low-energy limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "The gauge theory bootstrap feeds quark-level sum rules and high-energy form factors into pion collisions. Extra constraints shrink the solutions to a small set (2505.19332). It converges on solutions and does not prove strict limits."
+looked = "2026-12-26"
 context = "It would also be interesting to input hard scattering information into the S-matrix Bootstrap"
+latest = ["2309.12402", "2505.19332", "2611.38124"]
+flag = "Partly older than it looks: the same group has done this since 2023, so rigorous limits are the remaining gap"
 
 [[problem]]
 id = "Q0430"
@@ -591,10 +622,11 @@ year = 2023
 cites = 65
 settled_by = "The same calculation for pions or simple spinless particles, showing whether the thickness shrinks at the same rate."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched pion bootstrap papers. 2605.21582 adds tighter limits on pion constants from many-particle collisions, and 2606.14676 fills the allowed region with examples. Neither measures how fast its thickness shrinks."
+looked = "2026-12-26"
 context_after = "it would be interesting to examine whether flattening also occurs in the pion bootstrap or for abelian scalar models"
+latest = ["2605.21582", "2606.14676"]
 
 [[problem]]
 id = "Q0439"
@@ -607,10 +639,11 @@ year = 2022
 cites = 94
 settled_by = "A proof from causality and positive probabilities that these couplings are suppressed, or a consistent amplitude in which they are not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched positivity and large-N bootstrap work on photon couplings and composite Higgs counting rules. We found no proof or counterexample. 2612.41357 bounds the rho's magnetic coupling, which is a related question."
+looked = "2026-12-26"
 context = "for the question of whether the Higgs is composite or not"
+latest = ["2612.41357", "1703.10624", "2309.14079"]
 
 [[problem]]
 id = "Q0519"
@@ -623,10 +656,11 @@ year = 2022
 cites = 1
 settled_by = "A structure that maps one process to the other by design and predicts further such pairs that can be checked."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.04839 links the reversal to a symmetry of cluster algebras. 2610.00803 finds many more self-dual quantities in a related theory, using integrability. The 2026 papers still call the physical origin unknown."
+looked = "2026-12-26"
 context = "relations between different amplitudes of that type given by the antipode map"
+latest = ["2609.04839", "2610.00803", "2502.00862", "2212.02410"]
 
 [[problem]]
 id = "Q0637"

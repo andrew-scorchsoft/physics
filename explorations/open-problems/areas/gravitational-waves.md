@@ -2,7 +2,7 @@
 
 # Gravitational waves and dense stars
 
-49 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+53 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
@@ -501,4 +501,44 @@
 - **The question:** Three-dimensional simulations of the bubble around a young pulsar match its overall shape. When run forward to its true age, though, the magnetic field comes out much weaker than observed. What stops the real field from being used up so quickly?
 - **In the authors' words:** "Despite the important results introduced by this work, some problems are still unsolved" ... "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally" [1610.07956](https://arxiv.org/abs/1610.07956) (2016), A step forward: 3-D models.
 - **What would settle it:** Simulations run to the full age of the nebula, with different rules for how magnetic energy is lost, that reproduce the observed field and glow.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0877"></a>
+### Q0877 · What signal comes from a spinning black hole that feels an extra dimension?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If our world is a surface in a larger space, the extra dimension slightly bends space around black holes. The usual equation for small ripples around a spinning black hole then no longer splits into simple parts, so signals have been worked out fully only without spin. How do the waves from a small object spiralling into a spinning one change?
+- **In the authors' words:** "and incorporating the non-Ricci-flat character of the" ... "rotating spacetimes beyond GR is still a significant theoretical challenge" [2507.03380](https://arxiv.org/abs/2507.03380) (2025), Overview: existing vs present investigation.
+- **What would settle it:** A wave equation for spinning braneworld black holes that keeps the extra-dimensional terms, checked against direct simulation.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0878"></a>
+### Q0878 · How much would a real extra dimension change a black hole's ringing?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Searches for extra dimensions in gravitational waves often describe their effect on a black hole with one number, a 'tidal charge', put in by hand. Nobody has worked out its value from an actual shape of hidden space. Can it be calculated, and is it big enough to detect?
+- **In the authors' words:** "The expected sign in RS models is" ... "from a specific compactification remains an open problem" [2611.31279](https://arxiv.org/abs/2611.31279) (2026), QNM Shift from the Black-Hole~Background.
+- **What would settle it:** A derivation of the tidal charge from a specific higher-dimensional black hole solution, as a function of the black hole's mass and the hidden size.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0881"></a>
+### Q0881 · What does black hole ringing already say about the size of extra dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** After two black holes merge, the new one rings like a bell, and hidden dimensions would shift its notes. Detectors already limit how far the notes can stray from Einstein's prediction. For realistic hidden shapes, what sizes and numbers of extra dimensions do those limits rule out?
+- **In the authors' words:** "to what extent can we apply such constraints to place bounds on the size and number of extra dimensions" [2211.08489](https://arxiv.org/abs/2211.08489) (2022), Conclusions.
+- **What would settle it:** A calculation of the ringing for specific hidden shapes around spinning black holes, compared with public gravitational-wave data.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0899"></a>
+### Q0899 · Would merging leftovers of tiny black holes make detectable gravitational waves?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a theory with a micron-sized extra dimension and corrected gravity, tiny black holes stop evaporating and leave stable remnants. Pairs of these could merge and send out waves at enormous frequencies. Allowing for how the waves spread through the extra dimension, is the signal strong enough ever to be seen?
+- **In the authors' words:** "whether binary remnants can produce an observable ultra-high-frequency gravitational-wave signal remains an open question" [2611.28132](https://arxiv.org/abs/2611.28132) (2026), Modified Quasi-Normal Modes and Remnant Mergers.
+- **What would settle it:** A calculation of the merger rate and wave strength on our brane, compared with planned high-frequency detectors.
 - **Is it still open?** Later papers not checked yet.

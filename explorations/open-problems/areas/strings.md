@@ -2,7 +2,7 @@
 
 # String theory and supergravity
 
-69 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+95 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0038"></a>
 ### Q0038 · Do point-like branes stick together with exactly zero binding energy?
@@ -768,4 +768,265 @@
 - **The question:** One proposal for taming vacuum energy needs an extra dimension sliced in a special way and a set of particles whose effects nearly cancel. String theories without supersymmetry have similar cancellations. Can one give both at once?
 - **In the authors' words:** "Whether a more fundamental construction can simultaneously account for the projectable geometry and the required spectral cancellations is an interesting question" [2608.12460](https://arxiv.org/abs/2608.12460) (2026), Discussion.
 - **What would settle it:** An explicit string construction with both features, or an argument that they cannot occur together.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0846"></a>
+### Q0846 · Do a few leftover symmetry algebras have a string theory behind them?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Setting special mirror-like planes in string theory opposite each other reproduces almost every member of a famous list of infinite symmetry algebras. The exceptional ones and one with a threefold twist, called D4(3), are left over with no string picture. Is there a string background for each of them?
+- **In the authors' words:** "action on a covering string theory" ... "Constructing backgrounds corresponding to these algebras is an open problem." [hep-th/0107153](https://arxiv.org/abs/hep-th/0107153) (2001), Remarks.
+- **What would settle it:** An explicit string background whose open strings fill out each leftover algebra, or an argument that none can exist.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0853"></a>
+### Q0853 · Can string theory hold spacetimes that link holograms to an expanding universe?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A mathematical rescaling links well-understood holographic universes to small regions, flat space and even an expanding universe. This lets known quantum results be borrowed where no hologram is known. Do these rescaled spacetimes exist as real solutions of string theory or M-theory?
+- **In the authors' words:** "an open question is whether the geometries in this chapter can be embedded in string or M-theory" [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Discussion.
+- **What would settle it:** An explicit string or M-theory solution containing one of these geometries, or a proof that the equations forbid it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0861"></a>
+### Q0861 · Do thousands of three-dimensional gravity worlds come from string theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A highly symmetric theory of gravity in three dimensions has more than 2,700 resting points, including at least one that is stable without supersymmetry. Nobody knows how to get this theory by curling up the dimensions of string theory or M-theory in the usual way. Does it have a higher-dimensional origin at all?
+- **In the authors' words:** "a major unsolved problem here concerns the possible uplifts of these vacua to 10 or 11 dimensions, as these cannot correspond to standard Kaluza-Klein compactifications" [2005.07713](https://arxiv.org/abs/2005.07713) (2020), Conclusions.
+- **What would settle it:** An explicit ten- or eleven-dimensional construction of the SO(8)xSO(8) theory, or a proof that it has none.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0862"></a>
+### Q0862 · Why do the instabilities of one M-theory universe show such a neat pattern?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One M-theory universe without supersymmetry looked stable until heavier vibrations of its hidden dimensions were checked, and some were runaway modes. These appear only in patterns that treat the two halves of its symmetry equally. What hidden structure causes that, and could it predict which other universes are unstable?
+- **In the authors' words:** "it would be worthwhile to better analytically understand the structure of the Kaluza-Klein spectrum" ... "why do tachyons only appear in the symmetric representations" [2005.07713](https://arxiv.org/abs/2005.07713) (2020), Conclusions.
+- **What would settle it:** A formula for the vibration energies that explains which patterns are unstable.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0863"></a>
+### Q0863 · Can an unprotected M-theory universe be reshaped at no energy cost?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Without supersymmetry, the shape of a string universe's hidden dimensions is usually fixed or unstable. One M-theory solution surprisingly has 27 small reshapings that seem to cost no energy. Do they stay free when the change is large, giving a whole family of such universes?
+- **In the authors' words:** "It would be interesting to determine if these infinitesimal moduli can be integrated into finite deformations." [2005.07713](https://arxiv.org/abs/2005.07713) (2020), The Kaluza-Klein spectrum.
+- **What would settle it:** A calculation of the energy cost beyond first order, or an explicit family of exact solutions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0869"></a>
+### Q0869 · Can the extra coordinates that show string theory's symmetries form one whole space?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** String theory's hidden symmetries, called dualities, become visible if spacetime is given extra coordinates. This works on small patches, but nobody knows how to glue the patches into one consistent space in general. Is there a global geometry that covers string theory and M-theory backgrounds with any flux?
+- **In the authors' words:** "the globalisation of Extended Geometry is still an open problem, both in Doubled Field Theory and in Exceptional Field Theory" [2108.10297](https://arxiv.org/abs/2108.10297) (2021), Extended Field Theory.
+- **What would settle it:** A gluing rule that works for every allowed flux and gives back ordinary spacetime with its fields.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0870"></a>
+### Q0870 · Does a tiny energy shift in twisted string spaces cancel for realistic strings?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When strings move in a space glued together using their own hidden symmetry (a T-fold), a careful quantum treatment gives a small extra energy, like the zero-point energy of a spring. This was found for the simplest string, which has no matter particles. Does the shift vanish once the superstring's fermions are included?
+- **In the authors' words:** "it is a open question as to whether fermionic contributions might cancel this shift for the full superstring" [2108.10297](https://arxiv.org/abs/2108.10297) (2021), Metaplectic structure.
+- **What would settle it:** The same calculation for the superstring, including its fermions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0876"></a>
+### Q0876 · Does a six-dimensional theory built to tame dark energy come from strings?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A theory of gravity in six dimensions, with left-right lopsided matter, was used to try to explain why dark energy is so small. Close relatives of it follow from string theory, but this version has no complete derivation. Can string theory produce it with a finite hidden space, or does quantum gravity forbid it?
+- **In the authors' words:** "A complete string derivation of the chiral 6D theory is not yet known" [hep-th/0411140](https://arxiv.org/abs/hep-th/0411140) (2004), Embedding into More Fundamental Theories?.
+- **What would settle it:** A string construction that gives the theory with finite-strength gravity in six dimensions, or a consistency argument that excludes it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0880"></a>
+### Q0880 · Do expanding string universes survive when their branes sit at definite places?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many proposed string universes with accelerating expansion spread their special negative-energy planes evenly over the hidden space, to make the equations easy. In reality each plane sits at one place. A rule from light rays then needs negative energy at every point of the hidden space, so can any of these solutions survive?
+- **In the authors' words:** "the constraints must be satisfied point-by-point throughout the extra dimensions so that the NEC must be violated at every point" ... "While it remains an interesting open question whether smeared solutions survive intact upon localization" [1905.05864](https://arxiv.org/abs/1905.05864) (2019), Satisfying the Null Raychaudhuri Equation.
+- **What would settle it:** A solution with localised planes that meets the light-ray condition at every point, or a proof that none can.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0892"></a>
+### Q0892 · Do string theory's infinite distances come entirely from infinite towers of particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some changes to hidden dimensions are infinitely 'far away', and infinitely many light particles always appear there. The emergence idea says the particles cause the infinite distance. Does this work for the harder half of the possible changes, where branes acting as brief quantum events also matter?
+- **In the authors' words:** "A second open question is to address the issue of emergence in hypermultiplet moduli space." ... "infinite distances in moduli space could be emergent" [1905.00901](https://arxiv.org/abs/1905.00901) (2019), Conclusions.
+- **What would settle it:** A calculation that includes the tower and the instanton effects and reproduces, or fails to reproduce, the known distances.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0894"></a>
+### Q0894 · Does every allowed charge get a light particle unless hidden space is folded?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One form of the weak gravity conjecture says every possible charge has a particle that repels itself more than gravity attracts it. That fails in some string models, and all the known failures use a hidden space folded onto itself. In M-theory, does the rule always hold when the hidden space has no such folds?
+- **In the authors' words:** "we speculate that violations of the LWGC are somehow linked to orbifolding" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), Conclusions and Future Directions.
+- **What would settle it:** A proof for hidden spaces where every loop can be shrunk, or one such space that breaks the rule, found by counting its wrapped membranes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0896"></a>
+### Q0896 · Does 'gravity is weakest' for strings predict new facts about geometry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The weak gravity conjecture also applies to string-like objects, not only to particles. In M-theory such strings are branes wrapped on surfaces in the hidden space, so the rule turns into a statement about which surfaces must exist. What is that statement, and is it true?
+- **In the authors' words:** "the mild WGC for strings should have interesting, testable consequences in such theories" ... "We defer further consideration of these consequences and their geometric interpretation to future work." [2108.08309](https://arxiv.org/abs/2108.08309) (2021), Other dimensions.
+- **What would settle it:** The geometric form of the rule, tested on many known Calabi-Yau spaces.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0901"></a>
+### Q0901 · Do branes that break supersymmetry always make a universe expand faster?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** String theory rarely gives a universe with positive dark energy like ours. In one proposal, branes placed so that they break supersymmetry add a term to the vacuum energy, and in the worked example it comes out positive. Is it always positive, or was that example lucky?
+- **In the authors' words:** "For supersymmetry breaking branes, this contribution is never vanishing but, for generic situations, we do not know what its sign is." [1003.3774](https://arxiv.org/abs/1003.3774) (2010), Extremization and stability.
+- **What would settle it:** A general argument for the sign of the term, or a second example in which it is negative.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0903"></a>
+### Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One string theory solution without supersymmetry has four large dimensions and is held up by a flux through a finite interval. Nearly all its small vibrations have been checked and don't grow. One set, where three fields wobble together, resists the usual method: is it stable too?
+- **In the authors' words:** "the potential cannot be put in a symmetric form with the techniques used in the other cases" ... "together with a final statement on the stability region allowed by this sector" [2511.04367](https://arxiv.org/abs/2511.04367) (2025), Comments on Low--Lying Modes and the Issue of Stability.
+- **What would settle it:** A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0905"></a>
+### Q0905 · Does having tiny hidden dimensions force a universe to have little supersymmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The candidate string universes whose hidden dimensions are far smaller than the visible ones seem to have the least possible supersymmetry, or none. Our universe has both features too. Is there a deep reason, or have people just looked where solutions are easy to find?
+- **In the authors' words:** "whether this apparent correlation between scale separation and minimal, or even no, supersymmetry is a lamppost effect or a consequence of a more general principle of quantum gravity" [2611.13130](https://arxiv.org/abs/2611.13130) (2026), Conclusions.
+- **What would settle it:** A proof that more supersymmetry forces the hidden dimensions to be large, or an example with more supersymmetry and tiny ones.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0910"></a>
+### Q0910 · What are the equations of the theory living on a stack of M-theory's five-branes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** M-theory contains five-dimensional membranes, and a stack of them should carry a six-dimensional quantum theory with no gravity. It explains many facts about ordinary forces, yet nobody can write down its basic definition. What is it?
+- **In the authors' words:** "Even formulating just the field-theoretic decoupling limit of the worldvolume theory of M5-branes in M-theory remains an open problem" [2002.07737](https://arxiv.org/abs/2002.07737) (2020), Introduction.
+- **What would settle it:** A definition from which quantities can be calculated directly and which reproduces the known exact results.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0911"></a>
+### Q0911 · What is the full first correction to M-theory's equations for its three-form field?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** M-theory's low-energy equations include a field similar to electromagnetism but with more indices. Strong curvature changes its equation, and a separate quantum rule shifts its allowed values. What is the complete corrected equation once both effects are combined?
+- **In the authors' words:** "shifted flux quantization of the C-field" ... "the complete form of the higher curvature correction in" [2002.07737](https://arxiv.org/abs/2002.07737) (2020), For generic G_7-Bianchi identity.
+- **What would settle it:** A derivation of all the correction terms for this field, checked against supersymmetry and against the cancellation of quantum flaws on five-branes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0912"></a>
+### Q0912 · Can one precise rule for M-theory's fields replace a web of clues?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** M-theory is known through many conditions it must satisfy, such as which values its fields may take, and not through a definition. Most of those conditions follow if the fields are counted by one kind of topology, called cohomotopy. Is that the right rule, and can the full theory be built from it?
+- **In the authors' words:** "Despite the tight web of hints and consistency checks like these, actually formulating M-theory remains an open problem" [2008.08544](https://arxiv.org/abs/2008.08544) (2020), Introduction and overview.
+- **What would settle it:** A full quantum theory built on that rule that gives a known M-theory result it wasn't designed to give, or a condition it gets wrong.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [1904.10207](https://arxiv.org/abs/1904.10207), [2002.07737](https://arxiv.org/abs/2002.07737)
+
+<a id="q0915"></a>
+### Q0915 · Is a simpler theory really a slice of ten-dimensional supergravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Ten-dimensional supergravity with forces is the low-energy side of two string theories. A simpler theory shows the same cancellation of quantum flaws, so it may be an exact slice, or 'twist', of the full one that keeps only its most protected parts. Is it?
+- **In the authors' words:** "exhibits an anomaly that factorises as in" ... "we conjecture that this theory is the" [2507.06003](https://arxiv.org/abs/2507.06003) (2025), Abstract or front matter.
+- **What would settle it:** A direct calculation of the twist of full ten-dimensional supergravity, compared with the simpler theory.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0916"></a>
+### Q0916 · Do new equations for string theory's hidden forces come from string theory itself?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Cancelling a quantum flaw in a simplified string theory works if the hidden forces obey slightly changed equations. These were found because they make the mathematics work. Do they also follow from string theory's known corrections to gravity, or do they reflect a stability condition on the hidden space?
+- **In the authors' words:** "an open question is whether the particular deformed instanton equations introduced in" [2507.06003](https://arxiv.org/abs/2507.06003) (2025), Discussion and outlook.
+- **What would settle it:** A derivation of the changed equations from the first string corrections, or a proof that they are equivalent to the stability condition.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0917"></a>
+### Q0917 · What does a corrected string theory of hidden shapes look like for large changes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Realistic string models need to know how their hidden space can change shape. Quantum corrections to this are now understood for tiny changes. What is the full theory for changes of any size, and which tiny changes does it block?
+- **In the authors' words:** "it would be interesting to extend the quantum corrected quadratic action, with the corrected operator" ... "This is closely related to understanding the full" [2507.06003](https://arxiv.org/abs/2507.06003) (2025), Discussion and outlook.
+- **What would settle it:** A complete interacting action whose small-change limit matches the known corrected version and which is free of quantum flaws.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0918"></a>
+### Q0918 · Can string axions solve the strong force puzzle when the string force is strong?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** An axion could explain why the strong force treats matter and antimatter alike, but quantum gravity effects might push it off target. In string models with weak forces, those effects are usually tiny. Are they still tiny when the string force is strong?
+- **In the authors' words:** "large hierarchies among instanton actions lead to exponential suppression of dangerous PQ-violating effects" ... "It is unclear whether this should persist for compactifications outside the weakly-coupled regime." [2205.05708](https://arxiv.org/abs/2205.05708) (2022), IR Solutions.
+- **What would settle it:** A survey of strongly coupled string models that measures how far quantum gravity shifts each axion.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0920"></a>
+### Q0920 · Are very small numbers in nature rare unless something special causes them?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In string theory, the strengths of forces and the vacuum energy come from whole-number choices fed into complicated functions. A theorem-like bound says exact zeros are rare away from special points. Is the same true of tiny values that aren't zero, such as dark energy?
+- **In the authors' words:** "We conjecture that at each fixed minimum cutoff the same sparsity persists for ultra-small nonzero couplings outside shrinking neighborhoods of special loci." [2612.15655](https://arxiv.org/abs/2612.15655) (2026), Abstract or front matter.
+- **What would settle it:** A proof for a class of string-derived functions, or a computer search that finds many unexplained tiny values.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0921"></a>
+### Q0921 · How many string universes have a tiny vacuum term without a special reason?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One recipe for realistic string universes needs a certain energy term to be exceptionally small. Examples exist in simple cases, but in the most general setting, called F-theory, nobody knows how common they are. How many separate ones appear for a given amount of flux?
+- **In the authors' words:** "their distribution at various boundaries is less understood" ... "Determining how many distinct scalar locations in such families attain ultra-small" [2612.15655](https://arxiv.org/abs/2612.15655) (2026), Flux compactifications with a fixed period family.
+- **What would settle it:** A count of such solutions for explicit families, as the allowed flux grows.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0927"></a>
+### Q0927 · Do most string universes with a light Higgs have supersymmetry at low energies?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Supersymmetry was expected near collider energies to explain the light Higgs, but it hasn't turned up. If string theory allows a vast number of universes, the question becomes which kind is more common. Among those with a light Higgs, do more break supersymmetry at low energy or at high energy?
+- **In the authors' words:** "it is widely considered an open question whether low-energy supersymmetry is stringy natural in a multiverse setting" [1812.08975](https://arxiv.org/abs/1812.08975) (2018), Naturalness in the multiverse.
+- **What would settle it:** A count of string solutions with a small Higgs mass and small vacuum energy, sorted by the energy at which supersymmetry breaks.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0929"></a>
+### Q0929 · Which formula really fixes gravity's corrections: the simplified string or full theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Corrections to gravity in some string universes are often read off from a simplified 'topological' string. The two agree at first order, but some models disagree at second order. What is the exact link, and which one sets the energy where gravity breaks down?
+- **In the authors' words:** "the relation between the topological string free energy and the prepotential of the supergravity effective action" ... "the precise details of this relation are still elusive" [2306.08673](https://arxiv.org/abs/2306.08673) (2023), Discussion.
+- **What would settle it:** An explicit second-order comparison in the models that disagree, with a rule that explains the difference.
 - **Is it still open?** Later papers not checked yet.

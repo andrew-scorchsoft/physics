@@ -2,7 +2,7 @@
 
 # The early universe
 
-53 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+54 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
@@ -550,4 +550,14 @@
 - **The question:** Adding curvature-squared terms makes gravity better behaved at high energy, but brings in a heavy partner of the graviton with negative energy, which can act as if time runs backwards. Einstein's gravity sets a smallest possible three-point pattern in the early universe's ripples. Does this particle change it?
 - **In the authors' words:** "whether the massive spin-2 graviton ghost predicted by quadratic gravity (including conformal gravity) induces acausal effects that modify the minimal gravitational floor of primordial non-Gaussianities" [2510.05204](https://arxiv.org/abs/2510.05204) (2025), Conclusions.
 - **What would settle it:** A calculation of the three-point pattern in quadratic gravity during inflation, compared with the standard minimum.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0845"></a>
+### Q0845 · Did the early universe make twisted magnetic fields when the Higgs switched on?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When the Higgs field switched on, it probably left behind tangled magnetic fields. Whether they survived until today depends on whether the field lines twist more one way than the other, but the standard picture has no source for a preferred twist. How large a twist appears once left-right lopsided physics, from matter particles or new forces, is included?
+- **In the authors' words:** "if parity violation from the fermionic sector or extensions of the standard model can be incorporated in the Kibble mechanism, that can then be used to study the generation of helical magnetic fields" [2108.05357](https://arxiv.org/abs/2108.05357) (2021), Conclusions.
+- **What would settle it:** A simulation of the Higgs switching on with left-right asymmetric terms that gives the net twist of the resulting magnetic field.
 - **Is it still open?** Later papers not checked yet.

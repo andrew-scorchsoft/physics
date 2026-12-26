@@ -610,3 +610,34 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "the data were analyzed within the LL model Eq"
+
+[[problem]]
+id = "Q0924"
+title = "Why do light nuclei nearly look the same at different scales?"
+question = "Protons and neutrons attract each other with almost exactly the strength at which a two-particle bound state is on the edge of forming. This gives light nuclei an approximate repeating pattern at different sizes. Does it follow from the theory of quarks, or is it an accident of the quark masses?"
+quote = "it is unclear how the symmetry emerges in QCD"
+paper = "2003.09974"
+where = "Unclear naturalness?"
+year = 2020
+cites = 39
+settled_by = "Lattice calculations of nuclear forces at several quark masses that show when and why the near-critical strength appears."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0925"
+title = "What repeating energy pattern do five or more nucleons follow?"
+question = "Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?"
+quote = "four-component fermions the pattern of towers is not known"
+paper = "2003.09974"
+where = "Unraveling unnaturalness"
+year = 2020
+cites = 39
+settled_by = "Precise few-body calculations for five and six nucleon-like particles at the critical strength."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The replicating towers are a reflection of DSI"

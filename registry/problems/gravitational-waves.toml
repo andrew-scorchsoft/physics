@@ -752,3 +752,65 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally"
+
+[[problem]]
+id = "Q0877"
+title = "What signal comes from a spinning black hole that feels an extra dimension?"
+question = "If our world is a surface in a larger space, the extra dimension slightly bends space around black holes. The usual equation for small ripples around a spinning black hole then no longer splits into simple parts, so signals have been worked out fully only without spin. How do the waves from a small object spiralling into a spinning one change?"
+quote = "rotating spacetimes beyond GR is still a significant theoretical challenge"
+paper = "2507.03380"
+where = "Overview: existing vs present investigation"
+year = 2025
+cites = 19
+settled_by = "A wave equation for spinning braneworld black holes that keeps the extra-dimensional terms, checked against direct simulation."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "and incorporating the non-Ricci-flat character of the"
+
+[[problem]]
+id = "Q0878"
+title = "How much would a real extra dimension change a black hole's ringing?"
+question = "Searches for extra dimensions in gravitational waves often describe their effect on a black hole with one number, a 'tidal charge', put in by hand. Nobody has worked out its value from an actual shape of hidden space. Can it be calculated, and is it big enough to detect?"
+quote = "from a specific compactification remains an open problem"
+paper = "2611.31279"
+where = "QNM Shift from the Black-Hole~Background"
+year = 2026
+cites = 0
+settled_by = "A derivation of the tidal charge from a specific higher-dimensional black hole solution, as a function of the black hole's mass and the hidden size."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The expected sign in RS models is"
+
+[[problem]]
+id = "Q0881"
+title = "What does black hole ringing already say about the size of extra dimensions?"
+question = "After two black holes merge, the new one rings like a bell, and hidden dimensions would shift its notes. Detectors already limit how far the notes can stray from Einstein's prediction. For realistic hidden shapes, what sizes and numbers of extra dimensions do those limits rule out?"
+quote = "to what extent can we apply such constraints to place bounds on the size and number of extra dimensions"
+paper = "2211.08489"
+where = "Conclusions"
+year = 2022
+cites = 11
+settled_by = "A calculation of the ringing for specific hidden shapes around spinning black holes, compared with public gravitational-wave data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0899"
+title = "Would merging leftovers of tiny black holes make detectable gravitational waves?"
+question = "In a theory with a micron-sized extra dimension and corrected gravity, tiny black holes stop evaporating and leave stable remnants. Pairs of these could merge and send out waves at enormous frequencies. Allowing for how the waves spread through the extra dimension, is the signal strong enough ever to be seen?"
+quote = "whether binary remnants can produce an observable ultra-high-frequency gravitational-wave signal remains an open question"
+paper = "2611.28132"
+where = "Modified Quasi-Normal Modes and Remnant Mergers"
+year = 2026
+cites = 0
+settled_by = "A calculation of the merger rate and wave strength on our brane, compared with planned high-frequency detectors."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

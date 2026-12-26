@@ -518,3 +518,35 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "because quantum exact counting is as hard as classical exact counting"
+
+[[problem]]
+id = "Q0840"
+title = "How sharp can a scanning light microscope get before quantum physics stops it?"
+question = "Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?"
+quote = "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions."
+paper = "2607.21524"
+where = "sec_confocal"
+year = 2026
+cites = 2
+settled_by = "A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example."
+
+[[problem]]
+id = "Q0841"
+title = "Can four-dimensional black hole charges be read as a mixed quantum state?"
+question = "The formulas for some string theory black holes match formulas for entangled quantum bits. In five dimensions the black hole's charges can be read as a density matrix, which describes a mixed quantum state, and that removes some oddities of the original match. Is there a similar reading for four-dimensional black holes?"
+quote = "Unfortunately, we do not know how to proceed with the new interpretation"
+paper = "0809.4685"
+where = "D=4 and Freudenthal triples M"
+year = 2008
+cites = 138
+settled_by = "An explicit map from the four-dimensional charges to a density matrix that reproduces the entropy formula, or a proof that no such map respects the symmetries."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "black hole charges are described by the Freudenthal triple system"

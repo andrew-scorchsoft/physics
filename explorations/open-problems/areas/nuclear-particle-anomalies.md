@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+41 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
@@ -399,4 +399,24 @@
 - **The question:** Pairs of Lambda particles from heavy collisions show how strongly they attract each other, which matters for a possible six-quark particle. The fits also need an extra leftover term that nobody has explained. What makes it, and does it spoil the answer?
 - **In the authors' words:** "the data were analyzed within the LL model Eq" ... "a Gaussian term with two parameters taking account of the residual correlation at large" [1702.00486](https://arxiv.org/abs/1702.00486) (2017), correlation.
 - **What would settle it:** A simulation that tracks pairs coming from the decay of heavier particles and gives the leftover pattern, followed by a refit without the extra term.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0924"></a>
+### Q0924 · Why do light nuclei nearly look the same at different scales?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Protons and neutrons attract each other with almost exactly the strength at which a two-particle bound state is on the edge of forming. This gives light nuclei an approximate repeating pattern at different sizes. Does it follow from the theory of quarks, or is it an accident of the quark masses?
+- **In the authors' words:** "it is unclear how the symmetry emerges in QCD" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unclear naturalness?.
+- **What would settle it:** Lattice calculations of nuclear forces at several quark masses that show when and why the near-critical strength appears.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0925"></a>
+### Q0925 · What repeating energy pattern do five or more nucleons follow?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?
+- **In the authors' words:** "The replicating towers are a reflection of DSI" ... "four-component fermions the pattern of towers is not known" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unraveling unnaturalness.
+- **What would settle it:** Precise few-body calculations for five and six nucleon-like particles at the critical strength.
 - **Is it still open?** Later papers not checked yet.

@@ -1373,3 +1373,65 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0843"
+title = "Can particles that are their own antiparticles form the vacuum of a unified theory?"
+question = "In causal fermion systems, a proposed unified theory, empty space is built from a filled sea of negative-energy states. Majorana particles, which are their own antiparticles, can't form such a sea. Do certain other relativity-respecting states, once smoothed at tiny distances, minimise the theory's basic action and take the sea's place?"
+quote = "whether regularizing such distributions gives rise to minimizers of the causal action principle which could replace the Dirac sea configurations"
+paper = "2403.00360"
+where = "Description of Majorana Spinors in Causal Fermion Systems"
+year = 2024
+cites = 12
+settled_by = "A proof or careful numerical check of whether the smoothed Majorana states minimise the causal action."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0872"
+title = "Is there a provable lowest energy for gravity in a curved box?"
+question = "Holography says gravity in a box-like curved space must have a lowest possible energy. For a box whose edge is a sphere times a circle, a static bubble is the likely lowest state, but no one has proved it. For a simpler edge the proof was found recently, so can it be extended?"
+quote = "It remains an open problem to prove that the (lowest energy) static solution with"
+paper = "2507.22120"
+where = "sec:Conclusion"
+year = 2025
+cites = 1
+settled_by = "A mathematical proof that no solution with the same edge has lower energy, or a counterexample."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "if one tries to embed one of these small bubbles into AdS, the energy remains bounded from below"
+
+[[problem]]
+id = "Q0902"
+title = "Which candidate hidden shapes can actually close up on themselves?"
+question = "Some useful shapes for string theory's six hidden dimensions are built from symmetry groups by wrapping them up with a repeating grid, called a lattice. Without a suitable grid, the space stays infinite and can't be used. For which of the remaining six-dimensional solvable groups does one exist?"
+quote = "For the other six-dimensional indecomposable algebras, we do not know if a lattice exists."
+paper = "1003.3774"
+where = "Algebras admitting a lattice"
+year = 2010
+cites = 80
+settled_by = "For each group on the list, an explicit lattice or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "only almost abelian algebras have been considered"
+
+[[problem]]
+id = "Q0906"
+title = "Why does a formula counting energy valleys in a magnet model give zero?"
+question = "The Sherrington-Kirkpatrick model describes magnets with random forces and has a huge number of energy valleys. A method using supersymmetry gets the growth rate right, but the number in front of the formula comes out as zero, which makes no sense. What has gone wrong?"
+quote = "Resolving the tension of the zero prefactor in the SK model appears to be an open problem."
+paper = "2606.28298"
+where = "The Sherrington--Kirkpatrick model"
+year = 2026
+cites = 1
+settled_by = "A calculation of the correct number in front, checked against direct counts in small systems."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

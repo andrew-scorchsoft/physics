@@ -2,7 +2,7 @@
 
 # Quantum information and physics
 
-33 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+35 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0097"></a>
 ### Q0097 · Does entanglement across time obey the same key rule as entanglement across space?
@@ -348,4 +348,24 @@
 - **The question:** Many physics quantities, such as the entropy or heat capacity of a cold material, amount to roughly counting the low-energy states of a system. Exact counting is as hard as the hardest classical counting problems. Is rough counting truly easier?
 - **In the authors' words:** "because quantum exact counting is as hard as classical exact counting" ... "Nevertheless we conjecture that quantum approximate counting is not" [2302.11454](https://arxiv.org/abs/2302.11454) (2023), Abstract or front matter.
 - **What would settle it:** A proof that rough quantum counting sits below exact counting under standard assumptions, or a reduction showing it's just as hard.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0840"></a>
+### Q0840 · How sharp can a scanning light microscope get before quantum physics stops it?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?
+- **In the authors' words:** "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example." ... "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions." [2607.21524](https://arxiv.org/abs/2607.21524) (2026), sec_confocal.
+- **What would settle it:** A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0841"></a>
+### Q0841 · Can four-dimensional black hole charges be read as a mixed quantum state?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The formulas for some string theory black holes match formulas for entangled quantum bits. In five dimensions the black hole's charges can be read as a density matrix, which describes a mixed quantum state, and that removes some oddities of the original match. Is there a similar reading for four-dimensional black holes?
+- **In the authors' words:** "black hole charges are described by the Freudenthal triple system" ... "Unfortunately, we do not know how to proceed with the new interpretation" [0809.4685](https://arxiv.org/abs/0809.4685) (2008), D=4 and Freudenthal triples M.
+- **What would settle it:** An explicit map from the four-dimensional charges to a density matrix that reproduces the entropy formula, or a proof that no such map respects the symmetries.
 - **Is it still open?** Later papers not checked yet.

@@ -628,3 +628,49 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0898"
+title = "Do existing neutrino data allow masses that come from a micron-sized extra dimension?"
+question = "The dark dimension idea links dark energy to a hidden dimension about a thousandth of a millimetre across, and says neutrino masses come from it too. The authors say some published limits on such neutrinos allow states that would break relativity, so they need redoing. What do the data say once that is fixed?"
+quote = "it would be interesting to test this scenario in the context of recent searches for extra-dimensional sterile neutrinos"
+paper = "2512.09052"
+where = "Concluding thoughts on neutrino masses and GUTs"
+year = 2025
+cites = 17
+settled_by = "A reanalysis of oscillation and mass data using the corrected set of extra-dimensional neutrino states."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0922"
+title = "How do particles joined by an invisible string lose their energy?"
+question = "Some theories that explain the light Higgs predict 'quirks', pairs of particles tied together by a string of hidden force that never snaps. They swing to and fro and may shed energy as balls of hidden gluons. How quickly does this happen, and so what would a collider see?"
+quote = "The accurate modeling of this process in order to determine its effects on quirky bound states remains an interesting open question."
+paper = "2203.05531"
+where = "De-excitation and Decay"
+year = 2022
+cites = 42
+settled_by = "A simulation of the hidden force that gives the rate at which an oscillating pair emits glueballs."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "such estimates are a good guide to nonperturbative processes"
+
+[[problem]]
+id = "Q0923"
+title = "Can a hidden mirror world explain both the light Higgs and the quark masses?"
+question = "In some theories the Higgs stays light thanks to hidden partner particles that don't feel our strong force. Few of them say why quarks and leptons have such different masses. Can one complete theory do both, without causing rare decays that experiments have ruled out?"
+quote = "further explore solutions to the flavor puzzle within the neutral naturalness paradigm, particularly in the setting of concrete UV completions"
+paper = "2203.05531"
+where = "Connections to Flavors.Flavor"
+year = 2022
+cites = 42
+settled_by = "A complete high-energy model that fits all the masses and passes the rare-decay limits."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-54 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+57 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -563,4 +563,35 @@
 - **The question:** Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?
 - **In the authors' words:** "live within the same conformal family; the extension to a larger family of CFT states is still an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Circuits in the conformal group in d 2 sec.cft.
 - **What would settle it:** A finite definition with a worked calculation linking states from different symmetry families.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0844"></a>
+### Q0844 · How do you calculate collisions that make magnetic monopoles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many unified theories predict monopoles, particles with a single magnetic pole. Their force is so strong that the usual step-by-step method of particle physics fails, so searches rely on rough guesses for how often colliders would make them. Is there a consistent way to calculate this?
+- **In the authors' words:** "It has not yet proved possible to develop generally consistent schemes for calculating processes involving real or virtual magnetically charged particles." [hep-ex/0602040](https://arxiv.org/abs/hep-ex/0602040) (2006), Eikonal approximation.
+- **What would settle it:** A consistent calculation of monopole pair production in particle collisions with a controlled error, for example on a lattice.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [1510.07125](https://arxiv.org/abs/1510.07125)
+
+<a id="q0904"></a>
+### Q0904 · What rules govern the soft particles left by broken supersymmetry on a grid?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When supersymmetry breaks, it must leave behind a matter particle that costs almost no energy to excite. Grid models of electrons with exact supersymmetry show such particles, but their energies are only known roughly, model by model. Is there one general theory that predicts how their energy depends on momentum?
+- **In the authors' words:** "It would be a very interesting open problem to pursue this direction and construct a systematic theory for low-energy" [2308.03346](https://arxiv.org/abs/2308.03346) (2023), Dispersion of NG fermions.
+- **What would settle it:** A low-energy theory that gives the correct energy curve for several known models, checked by exact numerics.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0907"></a>
+### Q0907 · Can five-dimensional quantum theories stay self-similar without supersymmetry?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In five dimensions, forces like those of the Standard Model normally stop making sense at high energy. With supersymmetry, special theories exist that look the same at every scale and avoid the problem. Are there any without supersymmetry?
+- **In the authors' words:** "A still open question is whether non-supersymmetric ones exist." ... "Investigations in this direction have been done mostly using the" [2109.02662](https://arxiv.org/abs/2109.02662) (2021), Introduction and summary of results.
+- **What would settle it:** A lattice, bootstrap or brane calculation showing that such a theory exists, or a proof that none can.
 - **Is it still open?** Later papers not checked yet.
