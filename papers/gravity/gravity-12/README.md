@@ -9,13 +9,14 @@ A black brane is an idealised black hole with a spatially extended horizon. We w
 **The choice of experiment matters.** Two charged branes can agree in mass, charge, chemical potential and every entry on a preselected finite list of early optimised work readings, yet differ in entropy density by 3.0689%. We construct such a pair for each list in the specified window. One sufficiently long prescribed strain ramp separates these same states.
 
 > [!IMPORTANT]
-> **What changed in version 2.** Version 1 didn't say how much of this was already in [Mohsenvand's paper](https://arxiv.org/abs/2612.01537). Its Sections XXII and XXIII already have:
-> - horizons with different areas that finite shear readings can't tell apart, with gaps of about 59% and 65%
+> **What changed in version 2.** Version 1 didn't say how much of this was already in [Mohsenvand's paper](https://arxiv.org/abs/2612.01537). Its Sections XVIII to XXIII already have:
+> - horizons with different areas that finite shear readings can't tell apart, with gaps of about 59% and 65% (and as large as you like if the theory may vary)
 > - one fixed theory, with two neutral scalars, that contains such examples
 > - two-sided area estimates from finite readings, including the two-reading estimate in our Section 10
+> - frequency readings that leave the area uncertain, even at a known temperature
 > - the remark that a thermometer would settle it
 >
-> Its examples have no charge, and it shows they are unstable. It then asks what happens with charge and stability. That is the part we add, along with the single fixed pulse, the frequency results and the sampling limits. No theorem, proof or number has changed. [Version 1](horizon-entropy-from-shear-v1.pdf) is kept for the record.
+> The finite-pulse examples there have no charge, and it shows that every one with a varying scalar field is unstable. It then asks what happens in a charged theory with stable states. We take up part of that, along with the single fixed pulse, the frequency results and the sampling limits. No theorem, proof or number has changed. [Version 1](horizon-entropy-from-shear-v1.pdf) is kept for the record.
 
 **Temperature settles the question.** In these models the entropy follows from the temperature and the quantities we assume are known. The ambiguity is only there because temperature is left out.
 
