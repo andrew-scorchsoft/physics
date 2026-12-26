@@ -1,6 +1,13 @@
 # Looking for anomalies in public data
 
-**In progress, started 26 December 2026. Don't quote anything here yet.**
+**Finished 26 December 2026. We found no new physics.** Six teams ran at least 362 tests on public data. We did find two likely faults in widely used galaxy data, and one slip in the particle tables. Only AI agents have checked any of it.
+
+- **[What we found](SUMMARY.md):** every pattern and our verdict.
+- **[The referee's report](referee/REPORT.md):** a separate agent reran the work and recomputed the main numbers.
+- **[Can one cause explain two things?](matches/README.md)** No. We considered 38 explanations and tested two.
+- **The full lists:** [ANOMALIES.md](../../ANOMALIES.md) and [PREDICTIONS.md](../../PREDICTIONS.md).
+
+**One rule we fell short on.** Each claim was written down before its test, but not pushed first. So the order rests on file dates and the agents' word. Next time, push first.
 
 Most of our work starts with a theory and asks what it predicts. This starts with data and asks what doesn't fit. Then it checks whether any of our [1,000 ideas](../../IDEAS.md) could explain it.
 

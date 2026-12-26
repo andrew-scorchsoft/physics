@@ -1,0 +1,31 @@
+# Long runs, 26 December 2026. 'free four-gluon numbers' is the result; relations are on (aK0, aK1, ...).
+## K=5, reflection on
+K=5 label 1 mirror True: seeds 608, unknowns 4657 [14s]
+matrix (6672, 4657) [43s]
+  rank on non-a unknowns 4643 of 4654 rows 6672 ; free four-gluon numbers 1 of 3 ; relations [['1', '0', '-1/5'], ['0', '1', '-3/5']] [122s]
+K=5 label 4 mirror True: seeds 976, unknowns 5025 [15s]
+matrix (7040, 5025) [41s]
+  rank on non-a unknowns 5012 of 5022 rows 7040 ; free four-gluon numbers 1 of 3 ; relations [['1', '0', '-1/5'], ['0', '1', '-3/5']] [129s]
+## K=5, reflection off
+K=5 label 1 mirror False: seeds 976, unknowns 5025 [14s]
+matrix (11419, 5025) [38s]
+  rank on non-a unknowns 5005 of 5022 rows 11419 ; free four-gluon numbers 1 of 3 ; relations [['1', '0', '-1/5'], ['0', '1', '-3/5']] [202s]
+K=5 label 4 mirror False: seeds 976, unknowns 5025 [15s]
+matrix (11419, 5025) [45s]
+  rank on non-a unknowns 5006 of 5022 rows 11419 ; free four-gluon numbers 1 of 3 ; relations [['1', '0', '-1/5'], ['0', '1', '-3/5']] [208s]
+## K=6, label 1, reflection on
+K=6 label 1 mirror True: seeds 1936, unknowns 9956 [83s]
+matrix (13021, 9956) [214s]
+  rank on non-a unknowns 9894 of 9952 rows 13021 ; free four-gluon numbers 0 of 4 ; relations [['1', '0', '0', '0'], ['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1']] [584s]
+## K=6, label 4, reflection on
+K=6 label 4 mirror True: seeds 2944, unknowns 10964 [85s]
+matrix (14029, 10964) [201s]
+  rank on non-a unknowns 10900 of 10960 rows 14029 ; free four-gluon numbers 0 of 4 ; relations [['1', '0', '0', '0'], ['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1']] [636s]
+## label 4, second set of random points
+K=6 label 4 mirror True: seeds 2944, unknowns 10964 [94s]
+matrix (14029, 10964) [215s]
+  rank on non-a unknowns 10900 of 10960 rows 14029 ; free four-gluon numbers 0 of 4 ; relations [['1', '0', '0', '0'], ['0', '1', '0', '0'], ['0', '0', '1', '0'], ['0', '0', '0', '1']] [676s]
+## label 4, control: reflection off
+K=6 label 4 mirror False: seeds 2944, unknowns 10964 [87s]
+matrix (23709, 10964) [206s]
+  rank on non-a unknowns 10764 of 10960 rows 23709 ; free four-gluon numbers 1 of 4 ; relations [['1', '0', '0', '0'], ['0', '1', '0', '0'], ['0', '0', '1', '-1/2']] [1099s]

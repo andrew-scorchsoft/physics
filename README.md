@@ -28,6 +28,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See odd patterns in real data, and what might explain them | [ANOMALIES.md](ANOMALIES.md) |
 | See what we expect to be found, written down first | [PREDICTIONS.md](PREDICTIONS.md) |
 | Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
+| See who we've contacted about possible errors | [OUTBOX.md](OUTBOX.md) |
 | Find the data and who made it | [DATA.md](DATA.md) |
 | Look up a word | [GLOSSARY.md](GLOSSARY.md) |
 | Tell us we're wrong | [CONTRIBUTING.md](CONTRIBUTING.md) |

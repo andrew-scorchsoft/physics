@@ -8,11 +8,28 @@ Patterns in public data that didn't fit when we first saw them, and the ideas th
 
 | ID | What we saw | Status | Ideas that might explain it |
 | --- | --- | --- | --- |
-| [A01](#a01) | The microwave sky seems to break a Bell inequality | 🧱 Ordinary cause | None yet |
+| [A02](#a02) | About 34,000 Sloan galaxy distances in Cosmicflows-4 look reversed | ⚙️ Likely data fault | None |
+| [A03](#a03) | Older Sloan redshifts read low for galaxies full of old stars | ⚙️ Likely data fault | None |
+| [A07](#a07) | Supernovae that fit the template badly look brighter | 🌫️ Weak | None |
+| [A10](#a10) | Hydrogen-rich neighbours share the same line width | 🌫️ Weak | None |
+| [A01](#a01) | The microwave sky seems to break a Bell inequality | 🧱 Ordinary cause | None |
+| [A04](#a04) | Dark Energy Survey supernovae sit west of their host galaxies | 🧱 Ordinary cause | None |
+| [A11](#a11) | Star speeds in elliptical galaxies lean towards one side of the sky | 🧱 Ordinary cause | None |
+| [A15](#a15) | Guessed nuclear masses beat their stated errors | 🧱 Ordinary cause | None |
+| [A16](#a16) | New particle results drift away from the earlier average | 🧱 Ordinary cause | None |
+| [A05](#a05) | Repeat measurements of one supernova agree too well in Pantheon+ | 📚 Already known | None |
+| [A06](#a06) | Too many extreme outliers among Pantheon+ supernovae | 📚 Already known | None |
+| [A08](#a08) | Wiggles in galaxy rotation curves are weaker than the acceleration rule predicts | 📚 Already known | None |
+| [A09](#a09) | Outer stars read bluer than the centre in MaNGA galaxies | 📚 Already known | None |
+| [A12](#a12) | Black hole pairs bunch up at masses that repeat by a factor of about 1.84 | 📚 Already known | None |
+| [A14](#a14) | Particle resonance results scatter far beyond their error bars | 📚 Already known | None |
+| [A17](#a17) | Two pulsar teams disagree about the same pulsars | 📚 Already known | None |
+| [A13](#a13) | Auger shower energies depend on where the shower lands | 💨 Faded | None |
 
 ## What the labels mean
 
 - **🔎 Unexplained:** Survived our checks so far. Worth a closer look, but not a discovery.
+- **⚙️ Likely data fault:** Something in the data looks wrong. The cause isn't confirmed, and the people who made it haven't been asked.
 - **🌫️ Weak:** Interesting, but chance could easily explain it.
 - **🧱 Ordinary cause:** An everyday explanation accounts for it.
 - **📚 Already known:** Someone else reported it first.
@@ -31,3 +48,195 @@ Patterns in public data that didn't fit when we first saw them, and the ideas th
 - **Ordinary explanations:** It happens when the mask selects different directions for each pair. With one common selection, our classical sky returns to 2.00. See C10 in CLAIMS.md.
 - **Earlier reports:** Dale et al. (2025), arXiv:2502.13846, Table 2. Ours is a separate control and doesn't recreate every choice in their method.
 - **Working notes:** [papers/dark-sector/observations/survey/witness](papers/dark-sector/observations/survey/witness)
+
+<a id="a02"></a>
+### A02 · About 34,000 Sloan galaxy distances in Cosmicflows-4 look reversed
+
+**⚙️ Likely data fault** · 2026-12-26
+
+- **What we saw:** Galaxies that their source catalogue says are nearer than their redshift suggests are listed as farther away. Listed distance follows the source ratio with a slope of +4.98, where the source's formula gives -5. Southern (6dF) galaxies in the same table give -5.03. For the 45 galaxies in both surveys, the two sources agree with each other but the table enters them with opposite signs.
+- **Data:** Cosmicflows-4 (VizieR J/ApJ/944/94), the Sloan peculiar velocity catalogue (Zenodo 6824749) and 6dF
+- **Chance of a fluke:** Doesn't apply to the sign itself, which is a near-exact match across 34,045 rows and was found after the hidden run. Three separate pieces of AI-written code agree. The claim we locked was a smaller, related fault: hidden p = 0.017, or 1 after correcting for all 362 tests.
+- **Ordinary explanations:** This is itself an ordinary cause: probably a bookkeeping slip, not physics. The paper's own printed table shows it too, so VizieR didn't cause it. Raw Sloan sizes back the find without using anyone's formula: at the same redshift, star speed and surface brightness, bigger-looking galaxies are listed farther away in all 1,167 groups we compared. What counts against us: DESI's newer distances, as plotted in arXiv 2512.03226 Figure 15, agree with the list as it stands. A test using galaxy motions failed to confirm it (see P04), one published comparison leans the other way, and we haven't seen the original table or asked the authors.
+- **Earlier reports:** No correction notice found in a short search. The 2023 paper (arXiv:2209.11238) describes this step in words without giving the formula.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a03"></a>
+### A03 · Older Sloan redshifts read low for galaxies full of old stars
+
+**⚙️ Likely data fault** · 2026-12-26
+
+- **What we saw:** Catalogue redshifts are about right for young galaxies, but 10 to 15 km/s too low for old ones. The quoted error is about 4 km/s. MaNGA, DESI and radio surveys all show it.
+- **Data:** Sloan main galaxy sample, MaNGA, ALFALFA, HI-MaNGA and DESI Data Release 1
+- **Chance of a fluke:** Three locked claims passed on hidden data, at p = 0.01 or less after correcting for all 362 tests. A referee's own code gives +14.8 +/- 0.4 km/s against MaNGA and +10.3 +/- 0.7 against DESI.
+- **Ordinary explanations:** Probably the model spectra in the older Sloan software. That isn't shown. The DESI gap is smaller than the MaNGA one and doesn't grow with star speed as predicted, so one of the newer surveys may have a small fault too.
+- **Earlier reports:** Partly known. Maddox et al. (arXiv:1305.6154) saw offsets linked to colour and an unexplained 7.3 km/s shift. We didn't find the trend with stellar age measured before, after a short search.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a04"></a>
+### A04 · Dark Energy Survey supernovae sit west of their host galaxies
+
+**🧱 Ordinary cause** · 2026-12-26
+
+- **What we saw:** Released supernova positions are shifted west of their hosts by 0.13 arcseconds in the middle of the range, and by up to 0.96 for some camera chips.
+- **Data:** Dark Energy Survey 5-year supernova release, with Pan-STARRS as a check
+- **Chance of a fluke:** 5e-16 on the hidden half, still 2e-13 after correcting for all 362 tests.
+- **Ordinary explanations:** A fault in the released positions. It follows camera chip and season, not the sky. We saw no sign that it affects distances.
+- **Earlier reports:** The likely cause is published: Kessler et al. 2015 (arXiv:1507.05137, section 3.2.1) used a rough star catalogue at the discovery stage.
+- **Working notes:** [explorations/data-anomalies/expansion](explorations/data-anomalies/expansion)
+
+<a id="a05"></a>
+### A05 · Repeat measurements of one supernova agree too well in Pantheon+
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** When two surveys measured the same supernova, the differences are far smaller than the published error table expects.
+- **Data:** Pantheon+ supernova catalogue and its error table
+- **Chance of a fluke:** 2e-8 on the hidden half, 7e-6 after correcting for all 362 tests.
+- **Ordinary explanations:** The error table seems to leave out motion that both copies share, though the paper's equation 5 includes it.
+- **Earlier reports:** Posted on skydex.org on 22 December 2026, four days before we looked. We read that post through an automated summary only.
+- **Working notes:** [explorations/data-anomalies/expansion](explorations/data-anomalies/expansion)
+
+<a id="a06"></a>
+### A06 · Too many extreme outliers among Pantheon+ supernovae
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** Distance residuals have heavier tails than a bell curve.
+- **Data:** Pantheon+ supernova catalogue
+- **Chance of a fluke:** 0.0002 on the hidden half, 0.07 after correcting for all 362 tests.
+- **Ordinary explanations:** Uneven error bars between surveys explain about half. The Dark Energy Survey sample doesn't show it.
+- **Earlier reports:** Dainotti et al. (arXiv:2303.06974) found the heavier tails first.
+- **Working notes:** [explorations/data-anomalies/expansion](explorations/data-anomalies/expansion)
+
+<a id="a07"></a>
+### A07 · Supernovae that fit the template badly look brighter
+
+**🌫️ Weak** · 2026-12-26
+
+- **What we saw:** In Pantheon+, a worse light-curve fit goes with a brighter distance residual.
+- **Data:** Pantheon+ and Dark Energy Survey supernovae
+- **Chance of a fluke:** 0.0035 on the hidden half, but 1 after correcting for all 362 tests.
+- **Ordinary explanations:** It seems to follow how supernovae were chosen: it shows in 243 confirmed by spectrum, and not in 1,279 typed from light curves alone.
+- **Earlier reports:** Not found as a trend across the whole sample. Scolnic et al. 2022 (arXiv:2112.03863, section 2.2) compared good and bad fits.
+- **Working notes:** [explorations/data-anomalies/expansion](explorations/data-anomalies/expansion)
+
+<a id="a08"></a>
+### A08 · Wiggles in galaxy rotation curves are weaker than the acceleration rule predicts
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** Bumps in how fast galaxies rotate are 0.38 as strong as the visible matter predicts, where 1.00 +/- 0.09 is expected.
+- **Data:** SPARC rotation curves
+- **Chance of a fluke:** 0.001 on the hidden half, which is the smallest our simulations can give. 0.36 after correcting for all 362 tests.
+- **Ordinary explanations:** A smooth dark halo would give about 0.59. Telescope blurring could cover the rest, but we didn't model it. The test is weak: it caught a planted signal only 16% of the time.
+- **Earlier reports:** Ko et al. 2025 (arXiv:2508.03569) found the same in substance. We read the abstract and searched the rest.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a09"></a>
+### A09 · Outer stars read bluer than the centre in MaNGA galaxies
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** The average speed of a galaxy's two outer sides sits about 1.4 km/s below that of its centre, more so in tilted galaxies.
+- **Data:** MaNGA galaxy survey
+- **Chance of a fluke:** 5e-5 on the hidden half, estimated from the size of the effect. 0.02 after correcting for all 362 tests.
+- **Ordinary explanations:** Most likely the analysis software.
+- **Earlier reports:** Zhu et al. 2019 (arXiv:1901.05616) found a similar signal and called it likely spurious.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a10"></a>
+### A10 · Hydrogen-rich neighbours share the same line width
+
+**🌫️ Weak** · 2026-12-26
+
+- **What we saw:** At a given hydrogen mass, neighbouring galaxies have slightly more similar line widths than chance: 0.049 against 0.004 +/- 0.015.
+- **Data:** ALFALFA hydrogen survey
+- **Chance of a fluke:** 0.005 on the hidden half, but 1 after correcting for all 362 tests.
+- **Ordinary explanations:** Shared distance errors push the same way.
+- **Earlier reports:** We didn't do a dedicated search for this one.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a11"></a>
+### A11 · Star speeds in elliptical galaxies lean towards one side of the sky
+
+**🧱 Ordinary cause** · 2026-12-26
+
+- **What we saw:** At fixed light, size and colour, star speeds differ very slightly between two sides of the sky: 0.0037 in log units, where chance gives 0.0009.
+- **Data:** Sloan main galaxy sample
+- **Chance of a fluke:** 1e-8 on the hidden half, estimated from the size of the effect. 4e-6 after correcting for all 362 tests.
+- **Ordinary explanations:** It halves and changes direction when colour is left out, which points to small colour errors across the Sloan pictures.
+- **Earlier reports:** We didn't do a dedicated search for this one.
+- **Working notes:** [explorations/data-anomalies/galaxies](explorations/data-anomalies/galaxies)
+
+<a id="a12"></a>
+### A12 · Black hole pairs bunch up at masses that repeat by a factor of about 1.84
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** Chirp masses cluster near 8 and 28 Suns, with a gap between, as if on the rungs of a ladder.
+- **Data:** LIGO, Virgo and KAGRA catalogue to GWTC-6.0
+- **Chance of a fluke:** 0.0046 on the hidden half, but 1 after correcting for all 362 tests.
+- **Ordinary explanations:** Two or three ordinary bumps do as well. A test for extra rungs failed on the hidden half (p = 0.96).
+- **Earlier reports:** Tiwari and Fairhurst (arXiv:2011.04502) reported the ladder first.
+- **Working notes:** [explorations/data-anomalies/gravitational-waves](explorations/data-anomalies/gravitational-waves)
+
+<a id="a13"></a>
+### A13 · Auger shower energies depend on where the shower lands
+
+**💨 Faded** · 2026-12-26
+
+- **What we saw:** Cosmic ray showers landing on one side of the array were given slightly higher energies.
+- **Data:** Pierre Auger Observatory open data
+- **Chance of a fluke:** 0.018 on the hidden half, but 1 after correcting for all 362 tests. Not significant.
+- **Ordinary explanations:** The direction matches the slope of the ground. The extra evidence we had for that vanished once our referee allowed for which telescope site saw each shower.
+- **Earlier reports:** The array's tilt is known (arXiv:2008.06486).
+- **Working notes:** [explorations/data-anomalies/high-energy-sky](explorations/data-anomalies/high-energy-sky)
+
+<a id="a14"></a>
+### A14 · Particle resonance results scatter far beyond their error bars
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** Since 2010, results from partial-wave analyses miss the average of earlier ones by 2.27 times as much as they should.
+- **Data:** Particle Data Group 2026 database
+- **Chance of a fluke:** About 1e-4 on the hidden half, estimated from the size of the effect. 0.04 after correcting for all 362 tests.
+- **Ordinary explanations:** The quoted errors leave out the choice of model. The 654 results come from only 18 papers.
+- **Earlier reports:** Vrana, Dytman and Lee (arXiv:nucl-th/9910012) said the input errors were underrepresented.
+- **Working notes:** [explorations/data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers)
+
+<a id="a15"></a>
+### A15 · Guessed nuclear masses beat their stated errors
+
+**🧱 Ordinary cause** · 2026-12-26
+
+- **What we saw:** When nuclei with estimated masses were later measured, the typical miss was smaller than the stated error.
+- **Data:** Atomic Mass Evaluations from 1995 to 2020
+- **Chance of a fluke:** 0.00015 on the hidden half, 0.05 after correcting for all 362 tests.
+- **Ordinary explanations:** The table-makers are cautious on purpose. A few guesses miss badly, so the stated errors are about right overall.
+- **Earlier reports:** Partly known: the table-makers' 2003 lecture (arXiv:nucl-ex/0302020, section 4.1) says their guesses mostly agreed with later measurements.
+- **Working notes:** [explorations/data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers)
+
+<a id="a16"></a>
+### A16 · New particle results drift away from the earlier average
+
+**🧱 Ordinary cause** · 2026-12-26
+
+- **What we saw:** Since 1990, newly published results disagree slightly more with earlier ones as the years go on.
+- **Data:** Particle Data Group 2026 database
+- **Chance of a fluke:** 0.0005 on the hidden half, 0.18 after correcting for all 362 tests.
+- **Ordinary explanations:** Mostly bookkeeping. Old results that didn't fit were weeded out more often than recent ones. Putting them back more than halves the drift.
+- **Earlier reports:** This exact drift not found. Bailey 2017 (arXiv:1612.00778) covers heavy tails in the same data.
+- **Working notes:** [explorations/data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers)
+
+<a id="a17"></a>
+### A17 · Two pulsar teams disagree about the same pulsars
+
+**📚 Already known** · 2026-12-26
+
+- **What we saw:** NANOGrav and European distances and sky motions for shared pulsars differ by more than their error bars allow.
+- **Data:** NANOGrav 15-year and European Pulsar Timing Array DR2 tables
+- **Chance of a fluke:** 0.0007 on the hidden half after our referee allowed for linked errors. 0.25 after correcting for all 362 tests.
+- **Ordinary explanations:** Error bars slightly too small. Rounding in the published European values weakens it further.
+- **Earlier reports:** Known in kind. Lam et al. (arXiv:2506.03597) explain the biggest gap, for J1455-3330.
+- **Working notes:** [explorations/data-anomalies/pulsars-and-microwave-sky](explorations/data-anomalies/pulsars-and-microwave-sky)
