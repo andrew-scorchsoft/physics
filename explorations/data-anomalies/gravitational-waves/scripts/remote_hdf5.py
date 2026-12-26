@@ -38,6 +38,36 @@ class RangeFile(io.RawIOBase):
                 time.sleep(15 if getattr(e, 'code', 0) == 429 else 2 + 3 * attempt)
         raise IOError('gave up on ' + self.url)
 
+    def rows(self, offset, itemsize, starts, k):
+        """k consecutive rows at each start, using one multi-part request per 150 starts."""
+        out = []
+        for c in range(0, len(starts), 150):
+            spans = [(offset + int(a) * itemsize, offset + (int(a) + k) * itemsize) for a in starts[c:c + 150]]
+            for attempt in range(8):
+                try:
+                    q = urllib.request.Request(self.url, headers={
+                        'Range': 'bytes=' + ','.join(f'{a}-{b - 1}' for a, b in spans), 'User-Agent': 'research-client/1.0'})
+                    with urllib.request.urlopen(q, timeout=120) as h:
+                        d = h.read()
+                    p, got = 0, []
+                    for a, b in spans:
+                        m = b'Content-Range: bytes %d-%d/' % (a, b - 1)
+                        p = d.index(m, p)
+                        p = d.index(b'\n', d.index(b'\n', p) + 1) + 1        # header line, blank line
+                        got.append(d[p:p + b - a])
+                        p += b - a
+                    self.nreq += 1
+                    self.nbytes += len(d)
+                    if any(len(x) != k * itemsize for x in got):
+                        raise IOError('short part')
+                    out += got
+                    break
+                except (urllib.error.URLError, IOError, ValueError) as e:
+                    time.sleep(15 if getattr(e, 'code', 0) == 429 else 2 + 3 * attempt)
+            else:
+                raise IOError('gave up on ' + self.url)
+        return b''.join(out)
+
     def fill(self, i, j):
         d = self._get(i * self.block, min((j + 1) * self.block, self.size))
         for k in range(i, j + 1):

@@ -71,7 +71,7 @@ def samples(D, names, n=1200):
     out = {k: np.full((len(names), n), np.nan) for k in COLS}
     cal = {}
     for i, nm in enumerate(names):
-        f = glob.glob(f'{D}/pe/{nm}.npz')
+        f = glob.glob(f'{D}/pe/{nm}*.npz')          # early events have short names in the catalogue
         if not f:
             continue
         a = np.load(f[0])

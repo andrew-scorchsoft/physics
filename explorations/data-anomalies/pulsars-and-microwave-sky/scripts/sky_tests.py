@@ -118,12 +118,13 @@ def prepare():
         return hp.ud_grade(hp.alm2map(hp.almxfl(hp.map2alm(t, lmax=300, iter=1), beam / (bl * pw)), 256), NS)
     for n in ('hm1', 'hm2'):
         out[n] = go(hp.ud_grade(rd(n, 0), 512, order_in='NESTED', order_out='RING') * 1e6, hp.gauss_beam(np.radians(5 / 60), lmax=300))
-    for b, fw in (('V', .35), ('W', .22)):
+    for b, das in (('V', ('V1', 'V2')), ('W', ('W1', 'W2', 'W3', 'W4'))):
+        bl = np.mean([np.loadtxt(f'{DATA}/maps/bl_{d}.txt')[:301, 1] for d in das], 0)      # measured WMAP beams
         t = hp.reorder(rd('wmap_' + b, 0), n2r=True) * 1e3; N = hp.reorder(rd('wmap_' + b, 1), n2r=True)
-        out[b] = go(t, hp.gauss_beam(np.radians(fw), lmax=300)); out['N' + b] = hp.ud_grade(N, NS, power=0)
+        out[b] = go(t, bl); out['N' + b] = hp.ud_grade(N, NS, power=0)
         # noise level per nside-64 pixel after the same smoothing, from the published sigma0
         s0 = dict(V=3.137e3, W=6.549e3)[b]; r = R0(77); acc = 0
-        for i in range(12): acc = acc + go(r.standard_normal(len(N)) * s0 / np.sqrt(N), hp.gauss_beam(np.radians(fw), lmax=300)) ** 2
+        for i in range(12): acc = acc + go(r.standard_normal(len(N)) * s0 / np.sqrt(N), bl) ** 2
         out['S' + b] = np.sqrt(hp.smoothing(acc / 12, fwhm=np.radians(6)))
     np.savez_compressed(PREP, **out)
 

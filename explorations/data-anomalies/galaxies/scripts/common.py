@@ -91,9 +91,10 @@ def perm_dipole(y, v, groups=None, n=2000, seed=1):
         q = rng.permutation(len(y)); s.append(np.linalg.norm(fit(y[q], w[q])))
     return d, pval(np.linalg.norm(d), s), float(np.median(s))
 
-LOG = []
+LOG = []; ONLY = None      # ONLY = set of test ids: everything else is neither printed nor stored
 def log(id, data, what, n, stat, p, note=''):
-    LOG.append([id, data, what, n, stat, f'{p:.4g}', note]); print(f'{id:4s} n={n:<7} p={p:<8.4g} {stat} | {what} {note}', flush=True)
+    if ONLY is not None and id not in ONLY: return
+    LOG.append([id, data, what, int(n), stat, f'{p:.4g}', note]); print(f'{id:4s} n={n:<7} p={p:<8.4g} {stat} | {what} {note}', flush=True)
 def save(name):
     os.makedirs(os.path.join(HERE, 'results'), exist_ok=True)
     with open(os.path.join(HERE, 'results', name), 'w', newline='') as f:

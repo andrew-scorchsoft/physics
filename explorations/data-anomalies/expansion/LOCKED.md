@@ -18,3 +18,5 @@ What was already known when we locked: the whole-sample fit quality of all three
 Not locked: the other results with open p between 0.02 and 0.06 (P01, P08, P12, P22, P24, D07, D15). With 45 tests, about two of those would be expected by luck.
 
 X05 (lensed quasars) has six objects and no hidden half, so it can't pass by our rules.
+
+**Amendment, made before any hidden result existed.** The first launch crashed on P11 with no output, because at least one hidden supernova has zero spare data points (NDOF = 0), which makes the logarithm infinite. Such objects are now left out of P11. None occur in the open half, so the open result doesn't change.

@@ -2,12 +2,16 @@ id,dataset,question,n,statistic,p,note
 A1,ALFALFA,Hydrogen mass at fixed distance and line width: sky dipole,12596,"dipole 0.011 dex, shuffled 0.015",0.7151,
 A2,ALFALFA,Shape of the hydrogen line edges against ecliptic latitude,5982,r=-0.110,0.4388,
 A3,ALFALFA,Shape of the hydrogen line edges: sky dipole,5982,"dipole 0.0021 dex, shuffled 0.0021",0.5082,
-A4,ALFALFA,Do near neighbours in space share line width at fixed hydrogen mass?,18723,"correlation +0.1367, shuffled sd 0.0079",0.000999,
+A4,ALFALFA,Do near neighbours in space share line width at fixed hydrogen mass?,18723,"correlation +0.1367, shuffled +0.0102 +- 0.0089",0.000999,(flawed: signal-to-noise already contains the line width)
+A4c,ALFALFA,Do near neighbours in space share line width at fixed hydrogen mass?,18723,"correlation +0.0620, shuffled +0.0102 +- 0.0106",0.000999,(corrected)
 A5,ALFALFA,Distance between the hydrogen centre and the galaxy: against line width,8654,"r=-0.029, sd 0.011",0.007996,
 C1,Cosmicflows-4,Two ways of measuring distance to the same group disagree: sky dipole,341,"mean +0.065 mag, dipole 0.052, shuffled 0.087",0.8351,
 C2,Cosmicflows-4,Same disagreement against height above the Milky Way plane,341,r=-0.092,0.08396,
 C3,Cosmicflows-4,Inside groups (spiral-galaxy distances): do farther members have higher redshift?,937,"r=+0.1489, sd 0.0326",0.0004998,
 C4,Cosmicflows-4,Inside groups (elliptical-galaxy distances): do farther members have higher redshift?,6532,"r=+0.0988, sd 0.0125",0.0004998,
+C5,Cosmicflows-4,"Rich groups, northern sky (SDSS spectra): slope of distance against own redshift",2574,slope 0.71 +- 0.09 over 116 groups,0.00025,(p by resampling groups)
+C6,Cosmicflows-4,"Same, southern sky (6dF spectra)",576,slope 0.06 +- 0.10 over 28 groups,0.4905,(p by resampling groups)
+C7,Cosmicflows-4,North minus south difference in that slope,3150,+0.65 +- 0.13,0.0005,(p by resampling groups)
 L1,SLACS lenses,Lens mass over star-speed mass: does it depend on how far away the background galaxy is?,31,r=-0.078,0.6747,
 L2,SLACS lenses,Lens mass over star-speed mass: against lens redshift,31,r=+0.415,0.02499,
 L3,SLACS lenses,Lens mass over star-speed mass: sky dipole,31,"dipole 0.019 dex, shuffled 0.055",0.9565,

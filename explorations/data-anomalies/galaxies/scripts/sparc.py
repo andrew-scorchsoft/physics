@@ -2,7 +2,6 @@
 import sys, re, numpy as np
 from scipy.optimize import least_squares
 from common import *
-half = sys.argv[1] if len(sys.argv) > 1 else 'open'
 KPC = 3.0857e19; G0 = 1.2e-10
 def rar(gb, a=G0): return gb/(1-np.exp(-np.sqrt(gb/a)))
 
@@ -46,7 +45,8 @@ def fit(g):
     s = least_squares(f, [0, min(0, hi/2), 0, 0], bounds=([-1, -min(4*si, i0*.8), -1, -1], [1, max(hi, 1e-4), 1, 1]))
     r, b = res(s.x); return s.x, r, b, sig, [s.x[0]/sD, s.x[1]/si, s.x[2]/.1, s.x[3]/.1]
 
-if __name__ == '__main__':
+NSIM = 1000
+def main(half):
     if half == 'all':       # published check only: McGaugh, Lelli & Schombert 2016
         S = load('all'); x = []; y = []; n = 0
         for g in S.values():
@@ -55,7 +55,7 @@ if __name__ == '__main__':
         x, y = np.array(x), np.array(y)
         a = np.linspace(.8, 1.6, 401)*1e-10; r = [np.mean(abs(np.log10(y/rar(x, k)))) for k in a]
         d = np.log10(y/rar(x)); print('galaxies', n, 'points', len(x), 'best g+', a[np.argmin(r)], 'scatter dex rms', d.std(), 'robust', 1.4826*np.median(abs(d-np.median(d))))
-        sys.exit()
+        return
     S = load(half); G = [g for g in S.values() if g['Q'] < 3 and g['inc'] >= 30 and g['rc'].shape[1] >= 5]
     print(len(S), 'galaxies in half;', len(G), 'usable'); rng = np.random.default_rng(5)
     v = {k: np.array([g[k] for g in G], float) for k in 'T D eD fD inc einc L Reff SBeff Rd SBd MHI RHI Vf Q ra dec'.split()}
@@ -106,7 +106,7 @@ if __name__ == '__main__':
             num.append(loc(lo, x)@w); den.append(w@w)
         num, den = np.array(num), np.array(den); c = np.minimum(1, np.median(den)*3/den)
         return np.mean(cg), np.mean(cs), (c*num).sum()/(c*den).sum()
-    o = wiggle(False); q = np.array([wiggle(True) for _ in range(1000)]); c0 = q.mean(0)
+    o = wiggle(False); q = np.array([wiggle(True) for _ in range(NSIM)]); c0 = q.mean(0)
     for j, id, t in [(0, 'S9', 'Do leftover wiggles follow the gas?'), (1, 'S10', 'Do leftover wiggles follow the stars?'),
                      (2, 'S15', 'Strength of real wiggles relative to those the usual rule predicts (1 = equal)')]:
         log(id, 'SPARC', t, len(W), f'{o[j]:+.3f}, simulated {c0[j]:+.3f} +- {q[:, j].std():.3f}', pval(abs(o[j]-c0[j]), abs(q[:, j]-c0[j])))
@@ -131,4 +131,6 @@ if __name__ == '__main__':
     for _ in range(3000):
         e = sd*rng.normal(size=len(sd)); q.append(corr(rank(sb*rng.permutation(bt)/bt.std()+2*e), rank(sr*rng.permutation(rd)/rd.std()+e)))
     q = np.array(q); log('S14', 'SPARC', 'Mass-speed law: leftover against disc size, allowing for shared distance errors', k.sum(), f'r={r:+.3f}, expected from distance errors {q.mean():+.3f}', pval(abs(r-q.mean()), abs(q-q.mean())))
-    save(f'sparc_{half}.csv')
+if __name__ == '__main__':
+    main(sys.argv[1])
+    if sys.argv[1] != 'all': save(f'sparc_{sys.argv[1]}.csv')

@@ -1,5 +1,5 @@
 """Shared loaders, cosmology and the shuffle machinery. Set EXPANSION_DATA to the download folder."""
-import os
+import os, functools
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 import numpy as np, pandas as pd
 from pathlib import Path
@@ -22,6 +22,7 @@ def dm_shape(z, om, w0=-1., wa=0.):
 def mu_shape(zhd, zhel, om, **k):
     return 5*np.log10((1+zhel)*dm_shape(zhd, om, **k))
 
+@functools.cache
 def load_pp():
     d = pd.read_csv(D/"pp.dat", sep=r"\s+")
     cov = np.fromstring((D/"pp.cov").read_text(), sep="\n")
@@ -32,6 +33,7 @@ def load_pp():
     m = (d.zHD > .01).values
     return d[m].reset_index(drop=True), cov[np.ix_(m, m)]
 
+@functools.cache
 def load_des():
     f = next(D.glob("des/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv"))
     def rd(p): return pd.read_csv(p, sep=r"\s+", comment="#").drop(columns="VARNAMES:")

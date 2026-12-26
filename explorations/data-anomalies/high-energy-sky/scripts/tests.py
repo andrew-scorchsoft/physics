@@ -234,7 +234,9 @@ def F06(h):
 
 # ---------- Fermi GBM and BATSE ----------
 def gsky(h):
-    b = get(gbm, h); m = np.isfinite(b["ra_scx"]) & np.isfinite(b["geo_lat"]) & (b["geo_long"] < 361); b = {k: v[m] for k, v in b.items()}
+    b = get(gbm, h); m = np.isfinite(b["ra_scx"] + b["ra_scz"] + b["geo_lat"] + b["geo_long"])
+    m &= abs((vec(b["ra_scz"], b["dec_scz"]) * vec(b["ra_scx"], b["dec_scx"])).sum(-1)) < 0.02  # drop 15 with placeholder axes
+    b = {k: v[m] for k, v in b.items()}
     z = vec(b["ra_scz"], b["dec_scz"]); x = vec(b["ra_scx"], b["dec_scx"]); x -= (x * z).sum(-1)[:, None] * z; x /= np.linalg.norm(x, axis=1)[:, None]; A = np.stack([x, np.cross(z, x), z], 1)
     v = vec(b["ra"], b["dec"]); return b, v, A, vec(gmst(b["mjd"]) + b["geo_long"], b["geo_lat"])
 def gscr(v, A, E, rng, n):
@@ -322,6 +324,13 @@ def N04(h):
     a, g = get(icecube, h), R("N04"); m = (a["dec"] > -5) & (a["dec"] < 70) & (a["energy"] > 1000); v = vec(a["ra"][m], a["dec"][m]); p = get(fgl, "all"); k = (p["CLASS1"] == "") & (abs(p["GLAT"]) > 10) & (p["DEJ2000"] > -4) & (p["DEJ2000"] < 69)
     tr = cKDTree(v); L = 2 * np.sin(np.radians(.5)); s = lambda r: tr.query_ball_point(vec(r, p["DEJ2000"][k]), L, return_length=True).sum(); o = s(p["RAJ2000"][k]); sim = [s(p["RAJ2000"][k] + x) for x in g.uniform(5, 355, 500)]
     return "IceCube and Fermi unidentified", "Do neutrinos favour unidentified gamma-ray sources?", int(k.sum()), "tracks within 1 degree", o, f"source list rotated in right ascension (mean {np.mean(sim):.0f})", pval(o, sim)
+@test
+def N05(h):
+    """Added after N02 fired: southern events (cosmic-ray muons) act as a live-time monitor."""
+    a, g = get(icecube, h), R("N05"); m = abs(a["dec"]) > 5; t = a["mjd"][m]; z = np.exp(2j * np.pi * t); north = a["dec"][m] > 5; yr = ((t - t[0]) // 120).astype(int);
+    def s(lab): return 2 * abs(z[lab].mean() - z[~lab].mean())
+    o = s(north); sim = [s(north[shuffle(g, len(t), yr)]) for _ in range(500)]
+    return "IceCube north against south", "Is N02 still there once southern muons are used to track live time?", int(m.sum()), "difference in solar-day harmonic", o, "north/south labels shuffled within 120-day blocks", pval(o, sim)
 @test
 def X01(h):
     """Daily counts, slow trends removed, compared with counts shifted by 10 to 200 days."""

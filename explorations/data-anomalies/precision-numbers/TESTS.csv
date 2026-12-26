@@ -1,0 +1,76 @@
+id,data,question,n,statistic,value,null,p,p_x_75_tests,note
+P01,PDG,typical spread of measurements about each other,5737,robust sigma of leave-one-out pulls,1.141,1.001+-0.019,0.004975,0.37,"known: heavy tails, Bailey 2017"
+P02,PDG,far outliers,5737,fraction beyond 3 sigma,0.07007,0.005065+-0.0011,0.004975,0.37,"known: heavy tails, Bailey 2017"
+P03,PDG,quantities that agree too well,5737,fraction with mean pull^2 < 0.1,0.1506,0.1424+-0.0086,0.3532,1,
+P04,PDG,values shrink (or grow) with publication year,5737,mean of size-pull x year rank,0.01023,9.6e-05+-0.022,0.6424,1,
+P05,PDG,"same, branching fractions only",2279,mean of size-pull x year rank,-0.0515,0.000819+-0.033,0.1109,1,
+P06,PDG,less precise measurements give bigger values,5737,mean of size-pull x error rank,0.1868,0.00115+-0.022,0.000999,0.075,"error bars that grow with the value explain it, see 05_mechanical.py"
+P07,PDG,"same, branching fractions only",2279,mean of size-pull x error rank,0.2247,0.00087+-0.034,0.000999,0.075,"error bars that grow with the value explain it, see 05_mechanical.py"
+P08,PDG,first published value is high,5737,first minus rest,0.01817,0.000279+-0.016,0.2567,1,
+P09,PDG,neighbours in time agree with each other (bandwagon),5737,lag-1 product,-0.6674,-0.734+-0.034,0.04895,1,
+P10,PDG,older measurements are worse behaved,5737,|pull| x year rank,0.05093,0.000429+-0.01,0.000999,0.075,
+P11,PDG,some experiments lean high or low everywhere,5737,mean lean^2 of 34 experiments,2.402,1.45+-0.45,0.03397,1,BES -3.7; IPWA -3.6; BES2 +3.1; KLOE -2.6
+P12,PDG,some experiments scatter more than others,5737,between-experiment variance of |pull|,33.79,31.4+-0.52,0.000999,0.075,
+P13,PDG,systematics-dominated measurements scatter more,3649,|pull| x systematic share rank,0.08952,0.0676+-0.012,0.07592,1,
+P14,PDG,11-year (solar cycle) rhythm in values,5737,amplitude,0.02611,0.0164+-0.0084,0.1389,1,
+P15,PDG,first letter of the lead author (should do nothing),5737,size-pull x alphabet rank,-0.032,4.04e-05+-0.022,0.1469,1,negative control
+P16,PDG,lopsided error bars point the right way,786,pull x sign of (upper-lower error),-0.03471,-0.00123+-0.039,0.3796,1,
+P17,PDG,last digit of measured values uniform,8918,counts 0-9,1401 843 806 825 869 1055 816 767 812 724,flat,1.555e-80,1.2e-78,rounding and dropped trailing zeros
+P18,PDG,odd versus even last digits,8918,odd fraction,0.4725,0.5,2.226e-07,1.7e-05,rounding to 0 and 5
+P19,PDG,last digits other than 0 and 5 uniform,6462,counts,843 806 825 869 816 767 812 724,flat,0.01499,1,
+P20,PDG,jump in number of results just above 3 sigma,1114,below/above 556/558,0.5009,0.4934,0.6317,1,
+P21,PDG,jump in number of results just above 5 sigma,669,below/above 330/339,0.5067,0.4734,0.08844,1,
+P22a,PDG,matter-antimatter asymmetries lean one way,1,fraction positive,1,0.5,void,,"first attempt: filter matched 1 row, void"
+P23a,PDG,spread of small matter-antimatter asymmetries,1,robust sigma about zero,1.156,nan+-nan,void,,"first attempt: filter matched 1 row, void"
+P24,PDG,"particle versus antiparticle, same paper",13,median difference/sigma; rms,0.309; 1.02,0; 1,0.2334,1,
+P25,PDG,kind of quantity affects scatter,1607,mean |pull| mass/width/life/branching/other,1.137 1.282 0.886 0.9619 1.087,equal (Kruskal-Wallis),2.478e-05,0.0019,
+E01,PDG editions,typical size of revisions to PDG averages,3728,robust sigma,1.11,1+-0.019,0.0005,0.037,known: heavy tails
+E02,PDG editions,large revisions,3728,fraction beyond 3 sigma,0.0571,0.0027,6.5e-199,4.9e-197,known: heavy tails
+E03,PDG editions,averages shrink in size when revised,3728,mean size-revision (sigma),-0.197,0,0.014,1,same mechanical trap likely
+E04,PDG editions,"same, branching fractions",1854,mean size-revision (sigma),-0.238,0,0.0075,0.56,same mechanical trap likely
+E05,PDG editions,"same, masses",332,mean size-revision (sigma),0.0476,0,0.66,1,
+E06,PDG editions,"same, widths",174,mean size-revision (sigma),0.151,0,0.19,1,
+E07,PDG editions,successive revisions go the same way (slow drift to the truth),1721,mean product of consecutive revisions,0.0792,0,0.28,1,
+E08,PDG editions,quantities already flagged as inconsistent move more,3728,median |revision| flagged/unflagged,0.994/0.719,equal,2.4e-13,1.8e-11,
+E09,PDG editions,revisions getting better or worse with time,3728,"rank correlation year, |revision|",0.0318,0,0.052,1,
+P22,PDG editions,matter-antimatter asymmetries lean one way,144,fraction positive,0.444,0.5,0.21,1,"replaces first attempt, whose filter matched only 1 row"
+P23,PDG editions,spread of small matter-antimatter asymmetries,138,robust sigma about zero,0.911,1+-0.098,0.34,1,replaces first attempt
+N01,nuclear,revisions of masses 1995 to 2003,540,robust sigma; fraction beyond 3,2.51; 0.254,1+-0.083; 0.003,0.0005,0.037,see N25 for a fairer error allowance
+N02,nuclear,revisions of masses 2003 to 2012,572,robust sigma; fraction beyond 3,1.69; 0.178,1+-0.081; 0.003,0.0005,0.037,see N25
+N03,nuclear,revisions of masses 2012 to 2020,409,robust sigma; fraction beyond 3,1.74; 0.0733,1+-0.089; 0.003,0.0005,0.037,see N26
+N04,nuclear,measured masses always get revised the same way,1521,"mean revision (sigma, + is heavier)",0.185,0,0.35,1,
+N23,nuclear,"revisions of measured masses go one way, neutron-rich side",680,"mean revision (sigma, + is heavier)",0.294,0,0.14,1,
+N24,nuclear,"revisions of measured masses go one way, proton-rich side",841,"mean revision (sigma, + is heavier)",0.096,0,0.72,1,
+N25,nuclear,"masses 1995 to 2020 whose error at least halved, most generous error allowance",678,robust sigma; fraction beyond 3,2.05; 0.227,at most 1+-0.079; 0.003,0.0005,0.037,
+N26,nuclear,"masses 2012 to 2020 whose error at least halved, most generous error allowance",147,robust sigma; fraction beyond 3,1.4; 0.068,at most 1+-0.12; 0.003,0.0015,0.11,locked as C4; hidden half FAILED
+N05,nuclear,"extrapolated masses, once measured, miss by more than their stated error",317,robust sigma; fraction beyond 3,0.707; 0.0158,1; 0.003,5.5e-08,4.1e-06,direction is opposite to the test's name: they miss by less; locked as C3; hidden half passed
+N06,nuclear,extrapolated masses miss in one direction,317,"mean miss (sigma, + is heavier than guessed)",0.129,0,0.25,1,
+N07,nuclear,"same, neutron-rich side",134,mean miss (sigma),0.258,0,0.2,1,
+N08,nuclear,"same, proton-rich side",183,mean miss (sigma),0.0357,0,0.81,1,
+N09,nuclear,miss depends on odd or even numbers,317,mean miss even-even/even-odd/odd-even/odd-odd,0.12 0.01 0.12 0.27,equal,0.18,1,
+N10,nuclear,mass residual repeats every 3 nucleons,695,variance of class means,0.00384,0.0293+-0.02,0.14,1,away from magic numbers and N=Z
+N11,nuclear,mass residual repeats every 4 nucleons,695,variance of class means,0.005,0.0189+-0.019,0.42,1,away from magic numbers and N=Z
+N12,nuclear,mass residual repeats every 5 nucleons,695,variance of class means,0.00884,0.0598+-0.031,0.082,1,away from magic numbers and N=Z
+N13,nuclear,mass residual linked to how well the mass is measured,695,mean product,0.0188,0.00256+-0.063,0.81,1,
+N14,nuclear,size of mass residual linked to measurement error,695,mean product,0.0229,-0.00413+-0.053,0.61,1,
+N15,nuclear,mass residual linked to half-life,652,mean product,-0.0124,-0.000639+-0.075,0.86,1,
+N16,nuclear,mass residual linked to year of discovery,695,mean product,-0.00992,0.000407+-0.072,0.89,1,
+N17,nuclear,mass residual linked to nuclear spin,693,mean product,0.0498,-0.000759+-0.061,0.39,1,
+N18,nuclear,nuclei with isomers sit off the smooth surface,695,mean product,-0.0139,0.000503+-0.064,0.82,1,
+N19,nuclear,element number is prime (should do nothing),369,mean product,0.0993,-0.00128+-0.13,0.38,1,"negative control, odd Z only"
+N20,nuclear,first digits of half-lives follow Benford's law,1584,counts 1-9,425 318 209 154 143 107 69 76 83,477 279 198 154 125 106 92 81 72,0.0054,0.41,
+N21,nuclear,half-lives bunch at particular points in each factor of ten,1402,rhythm amplitude,0.0246,0.0237+-0.012,0.43,1,
+N22,nuclear,isomer energies cluster at shared values,583,pairs within 0.1 keV,74,48.2+-6.1,0.0005,0.037,rounded energies such as 41 and 100 keV
+F01,PDG follow-up,"less precise gives bigger, fractional errors: branching fractions, all",708,mean pair pull,-0.0464,0+-0.051,0.4,1,
+F02,PDG follow-up,"less precise gives bigger, fractional errors: branching fractions, typically over 5 sigma",207,mean pair pull,-0.371,0+-0.12,0.00025,0.019,
+F03,PDG follow-up,"less precise gives bigger, fractional errors: masses",138,mean pair pull,0.172,0+-0.073,0.02,1,
+F04,PDG follow-up,"less precise gives bigger, fractional errors: widths",125,mean pair pull,-0.179,0+-0.084,0.03,1,
+F05,PDG follow-up,"less precise gives bigger, fractional errors: lifetimes",12,mean pair pull,0.256,0+-0.17,0.12,1,
+F06,PDG follow-up,"less precise gives bigger, fractional errors: everything else",403,mean pair pull,-0.115,0+-0.098,0.28,1,
+F07,PDG follow-up,one experiment is always above another: all quantities,57,largest head-to-head Z,3.41,2.43+-0.34,0.0065,0.49,BES2>DM2 +3.4 n=21 mean +1.00; BES2>MRK3 +2.8 n=15 mean +0.90; BABR>CLEO -2.5 n=57 mean -0.37; BES>BES3 -2.5 n=19 mean -0.96; ALEP>OPAL -2.1 n=19 mean -0.34; driven by the same J/psi results
+F08,PDG follow-up,one experiment is always above another: masses only,2,largest head-to-head Z,0.637,1.14+-0.57,0.8,1,DPWA>IPWA -0.6 n=24 mean -0.14; BELL>LHCB +0.3 n=16 mean +0.07
+F09,PDG follow-up,one experiment is always above another: branching fractions only,23,largest head-to-head Z,3.56,2.16+-0.39,0.002,0.15,BES2>DM2 +3.6 n=17 mean +1.26; BABR>CLEO -2.8 n=36 mean -0.55; BES2>MRK3 +2.8 n=15 mean +0.90; BABR>LHCB +2.5 n=25 mean +0.60; BELL>LHCB +2.5 n=43 mean +0.38; J/psi results from BES2; too few such pairs in the hidden half to check
+F10,PDG follow-up,new results' distance from the earlier average changes with year,2387,rank correlation,0.128,0,3.9e-10,2.9e-08,"mostly partial-wave results, split into F11 and F12"
+F11,PDG follow-up,"new results vs earlier average, 1990 on, no partial-wave",1550,"rank correlation year, |pull|",0.103,0,0.0035,0.26,locked as C1; hidden half passed
+F12,PDG follow-up,"partial-wave results scatter more than others, 2010 on",328,log ratio of robust sigma,1.031,0,0.0005,0.037,locked as C2; hidden half passed
+F13,PDG follow-up,BaBar/Belle decay rates above LHCb,49,mean difference (sigma),0.418,0,0.0013,0.097,locked as C5; hidden half FAILED

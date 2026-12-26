@@ -1,0 +1,12 @@
+test,planted signal,trials,caught at p<0.05,caught after correcting for 41 tests,scrambled trials,false alarms at p<0.05
+A01,8% lopsided arrival rate,5,5,5,6,0
+A07,2% curvature change around the sky,10,10,10,6,1
+C01,20% day/night rate swing,10,10,0,20,0
+C03,15% of bursts moved to multiples of 187.5,10,10,10,20,2
+C05,half of close-in-time pairs share a distance,10,10,10,20,2
+F01,30% more variability within 15 deg of the ecliptic,10,10,10,20,1
+F04,30% shared yearly wobble in patches of sky,5,5,5,20,1
+G01,25% dipole,5,5,5,0,
+G04,40% longer bursts on one side,10,10,0,20,1
+G06,30 repeats added,5,5,5,0,
+N04,600 tracks moved onto sources,3,3,0,0,

@@ -16,12 +16,15 @@ def main(half):
     k = (a['SNR'] > 10) & (a['W20'] > a['W50']); q = np.log10(a['W20']/a['W50'].clip(1)); e = np.zeros(n); e[k] = binresid(q[k], np.c_[np.log10(a['W50']), np.log10(a['SNR']), lD, a['logMHI']][k]); k[k] &= clip(e[k])
     r, p, s = perm_corr(e[k], ecl_lat(a['_RAJ2000'], a['_DEJ2000'])[k], ce[k]); log('A2', 'ALFALFA', 'Shape of the hydrogen line edges against ecliptic latitude', k.sum(), f'r={r:+.3f}', p)
     v, p, nul = perm_dipole(e[k], U[k], ce[k]); log('A3', 'ALFALFA', 'Shape of the hydrogen line edges: sky dipole', k.sum(), f'dipole {np.linalg.norm(v):.4f} dex, shuffled {nul:.4f}', p)
-    X = U*a['Dist'][:, None]; t = cKDTree(X); pr = t.query_pairs(1.5, output_type='ndarray'); f = binresid(np.log10(a['W50']), np.c_[lD, a['logMHI'], np.log10(a['SNR'])]); o = np.mean(f[pr[:, 0]]*f[pr[:, 1]])/f.var(); rng = np.random.default_rng(3)
-    # shuffle only among galaxies at similar distance
-    od = np.argsort(a['Dist']); q = []
-    for _ in range(1000):
-        g = f.copy(); b = np.arange(n)//50; j = np.lexsort((rng.random(n), b)); g[od] = f[od][j]; q.append(np.mean(g[pr[:, 0]]*g[pr[:, 1]])/f.var())
-    log('A4', 'ALFALFA', 'Do near neighbours in space share line width at fixed hydrogen mass?', len(pr), f'correlation {o:+.4f}, shuffled sd {np.std(q):.4f}', pval(abs(o), np.abs(q)))
+    X = U*a['Dist'][:, None]; t = cKDTree(X); pr = t.query_pairs(1.5, output_type='ndarray'); rng = np.random.default_rng(3)
+    od = np.argsort(a['Dist'], kind='stable'); b = np.arange(n)//50
+    # First try controlled for signal-to-noise, which with mass and distance gives away the line width and leaves
+    # only the local noise level. The corrected version controls for that noise level directly.
+    for id, ctl, nt in [('A4', a['SNR'], '(flawed: signal-to-noise already contains the line width)'), ('A4c', a['rms'], '(corrected)')]:
+        f = binresid(np.log10(a['W50']), np.c_[lD, a['logMHI'], np.log10(ctl)]); o = np.mean(f[pr[:, 0]]*f[pr[:, 1]])/f.var(); q = []
+        for _ in range(1000):
+            g = f.copy(); j = np.lexsort((rng.random(n), b)); g[od] = f[od][j]; q.append(np.mean(g[pr[:, 0]]*g[pr[:, 1]])/f.var())
+        q = np.array(q); log(id, 'ALFALFA', 'Do near neighbours in space share line width at fixed hydrogen mass?', len(pr), f'correlation {o:+.4f}, shuffled {q.mean():+.4f} +- {q.std():.4f}', pval(abs(o-q.mean()), abs(q-q.mean())), nt)
     hr = lambda s, m: np.array([np.nan if len(x.split()) != 3 else (abs(float(x.split()[0]))+float(x.split()[1])/60+float(x.split()[2])/3600)*m*(-1 if x[0] == '-' else 1) for x in s])
     dx = (a['_RAJ2000']-hr(a['RAO'], 15))*np.cos(np.radians(a['_DEJ2000']))*3600; dy = (a['_DEJ2000']-hr(a['DEO'], 1))*3600; k = np.isfinite(dx+dy) & (np.hypot(dx, dy) < 90) & (a['SNR'] > 8)
     e = binresid(np.log(np.hypot(dx, dy)[k]+1), np.c_[np.log10(a['SNR']), lD, np.log10(a['HIflux'].clip(.05))][k]); r, p, s = perm_corr(e, np.log10(a['W50'])[k]); log('A5', 'ALFALFA', 'Distance between the hydrogen centre and the galaxy: against line width', k.sum(), f'r={r:+.3f}, sd {s:.3f}', p)
@@ -34,6 +37,17 @@ def main(half):
     r, p, s = perm_corr(e, gb[k]); log('C2', 'Cosmicflows-4', 'Same disagreement against height above the Milky Way plane', k.sum(), f'r={r:+.3f}', p)
     for id, col, nm in [('C3', 'DMtf', 'spiral-galaxy'), ('C4', 'DMfp', 'elliptical-galaxy')]:
         m, nn = gm(c[col]); k = np.isfinite(c[col]) & (nn[g] >= 3) & (V[g] > 1500); x = (c[col]-m[g])[k]; y = (c['Vcmb']-V[g])[k]; j = abs(x) < 1.5; r, p, s = perm_corr(x[j], y[j]); log(id, 'Cosmicflows-4', f'Inside groups ({nm} distances): do farther members have higher redshift?', j.sum(), f'r={r:+.4f}, sd {s:.4f}', p)
+    # how strongly do elliptical-galaxy distances inside one group follow each galaxy's own redshift?
+    # 0 = members really are at one distance; 1 = the distance simply repeats the redshift
+    k = np.isfinite(c['DMfp']); nn = np.bincount(g[k], minlength=ng); ids = np.where(nn >= 10)[0]; vm = np.full(ng, np.nan); mm = vm.copy()
+    for i in ids: q = k & (g == i); vm[i], mm[i] = np.median(c['Vcmb'][q]), np.median(c['DMfp'][q])
+    k &= (nn[g] >= 10) & (vm[g] > 1500); x = (c['DMfp']-mm[g])[k]; y = 5*np.log10(c['Vcmb'][k]/vm[g][k]); u = g[k]; no = (c['DEJ2000'][k] > 0); j = abs(x) < 1.5; x, y, u, no = x[j], y[j], u[j], no[j]
+    rng = np.random.default_rng(8); xy, yy = [np.bincount(u, v, minlength=ng) for v in (x*y, y*y)]; hn = np.bincount(u, no, minlength=ng) > 0
+    def boot(w): i = np.where(w & (yy > 0))[0]; B = rng.choice(i, (4000, len(i))); return xy[i].sum()/yy[i].sum(), xy[B].sum(1)/yy[B].sum(1), len(i)
+    (s1, b1, n1), (s2, b2, n2) = boot(hn), boot(~hn); pv = lambda b: max(2*min((b <= 0).mean(), (b >= 0).mean()), 1/4000)
+    log('C5', 'Cosmicflows-4', 'Rich groups, northern sky (SDSS spectra): slope of distance against own redshift', int(hn[u].sum()), f'slope {s1:.2f} +- {b1.std():.2f} over {n1} groups', pv(b1), '(p by resampling groups)')
+    log('C6', 'Cosmicflows-4', 'Same, southern sky (6dF spectra)', int((~hn[u]).sum()), f'slope {s2:.2f} +- {b2.std():.2f} over {n2} groups', pv(b2), '(p by resampling groups)')
+    log('C7', 'Cosmicflows-4', 'North minus south difference in that slope', len(x), f'{s1-s2:+.2f} +- {np.hypot(b1.std(), b2.std()):.2f}', pv(b1-b2), '(p by resampling groups)')
     # strong lenses
     s = read('slacs.tsv'); k = np.isfinite(s['RE']+s['Mass']+s['sigma']+s['zsrc']) & pick(s['SDSS'], half); s = sub(s, k)
     f = s['Mass']-2*np.log10(s['sigma'])-np.log10(s['RE']); e = resid(f, np.c_[np.log10(s['sigma']), s['zlens']]); n = len(f)

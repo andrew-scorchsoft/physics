@@ -12,8 +12,6 @@ from remote_hdf5 import RangeFile
 D = sys.argv[1]
 OUT = os.path.join(D, 'pe')
 os.makedirs(OUT, exist_ok=True)
-NS = 3
-NR = 400
 
 
 def url(rec, key):
@@ -63,13 +61,14 @@ def one(job):
                     raise
                 r.fill(*r.missing)
         r.lazy = False
-        starts = np.linspace(0, max(n - NR, 0), NS).astype(int)
-        if off is not None:              # plain layout: fetch the rows directly
-            rows = [np.frombuffer(r._get(off + int(a) * dt.itemsize, off + int(min(a + NR, n)) * dt.itemsize), dt)
-                    for a in starts]
+        # Rows are stored in order of increasing likelihood in the newer files, so rows must be
+        # spread evenly through the whole table: 300 starting points, 4 (or 2) rows each.
+        k = 4 if dt.itemsize < 4000 else 2
+        starts = ((np.arange(300) + .5) / 300 * (n - k)).astype(int)
+        if off is not None:
+            s = np.frombuffer(r.rows(off, dt.itemsize, starts, k), dt)
         else:
-            rows = [d[a:min(a + NR, n)] for a in starts]
-        s = np.concatenate(rows)
+            s = np.concatenate([d[a:a + k] for a in starts])
         cols = {c: s[c].astype('f8' if 'time' in c else 'f4') for c in s.dtype.names if s.dtype[c].kind in 'fiu'}
         np.savez_compressed(path, __group__=g, __groups__=np.array(groups), __n__=n, __rec__=rec, **cols)
         print(name, g, n, r.nreq, round(r.nbytes / 1e6, 1), flush=True)

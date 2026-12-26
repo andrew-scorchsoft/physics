@@ -67,6 +67,11 @@ def main(half):
     x = dv; t = abs(np.array([(x*rng.choice([-1, 1], len(x))).mean() for _ in range(4000)])); log('M14', 'MaNGA+HI', 'Radio hydrogen speed minus optical gas speed: is the mean zero?', len(x), f'mean {x.mean():+.2f} km/s, sd {x.std():.1f}', pval(abs(x.mean()), t))
     r, p, s = perm_corr(dv, z[j]); log('M15', 'MaNGA+HI', 'Radio minus optical speed against redshift', len(x), f'r={r:+.3f}', p)
     r, p, s = perm_corr(dv, lm[j]); log('M16', 'MaNGA+HI', 'Radio minus optical speed against galaxy mass', len(x), f'r={r:+.3f}', p)
+    # which optical redshift does the radio agree with, the old single-fibre one or the new one?
+    j = np.where(H >= 0)[0]; h = hi[H[j]]; w = (h['snr'] > 6) & (h['wf50'] > 40) & (h['confprob'] < .1); j, h = j[w], h[w]; col = m['ag']-m['ar']
+    for id, nm, opt in [('M19', 'old single-fibre', z), ('M20', 'new MaNGA star', m['stellar_z'])]:
+        x = h['vhi']-C*opt[j]; k = np.isfinite(x) & (abs(x) < 150); k[k] &= clip(x[k]); x, c = x[k], col[j][k]; Q = np.quantile(c, [1/3, 2/3]); u, v = x[c < Q[0]], x[c > Q[1]]
+        r, p, s = perm_corr(x, c); log(id, 'MaNGA+HI', f'Radio speed minus {nm} redshift, against colour', len(x), f'r={r:+.3f}, bluest third {u.mean():+.1f}+-{u.std()/len(u)**.5:.1f}, reddest third {v.mean():+.1f}+-{v.std()/len(v)**.5:.1f} km/s', p)
     # optical redshift: MaNGA against the older single-fibre value
     dz = C*(m['stellar_z']-z)/(1+z); k = clip(dz) & (m['snr_med_r'] > 5); r, p, s = perm_corr(dz[k], lm[k]); log('M17', 'MaNGA', 'New minus old redshift of the same galaxy against its mass', k.sum(), f'mean {dz[k].mean():+.2f} km/s r={r:+.3f}', p)
     d, p, nul = perm_dipole(dz[k], U[k], pl[k]); log('M18', 'MaNGA', 'New minus old redshift of the same galaxy: sky dipole', k.sum(), f'dipole {np.linalg.norm(d):.2f} km/s, shuffled {nul:.2f}', p)

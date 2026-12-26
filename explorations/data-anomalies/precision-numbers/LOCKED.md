@@ -19,3 +19,17 @@ Written 26 December 2026, after 75 tests on the open half and before any hidden-
 - C5 already has a dull explanation waiting: LHCb is usually more precise, and an error bar that grows with the measured value makes imprecise results look high.
 - C2 is close to common knowledge among specialists. We lock it to measure its size.
 - We expect C3 and C4 to have been noticed by the people who make the mass tables.
+
+---
+
+## What happened (added after the single run of `scripts/07_hidden.py`)
+
+| Claim | Hidden half | p | p × 5 claims | Verdict | Second check, shared papers removed |
+| --- | --- | --- | --- | --- | --- |
+| C1 | +0.101, n = 1,434 | 0.0005 | 0.0025 | Passed | Weakened: +0.056, p = 0.095 |
+| C2 | 0.822 (a factor of 2.3), n = 326 | 0.0005 | 0.0025 | Passed | Couldn't be done: too few partial-wave results left |
+| C3 | 0.613, n = 276 | 0.0005 | 0.0025 | Passed | Not applicable |
+| C4 | 1.06, n = 161 | 0.27 | 1 | **Failed** | Not applicable |
+| C5 | +0.13, n = 44 | 0.26 | 1 | **Failed** | +0.02, p = 0.48 |
+
+0.0005 is the smallest p that 2,000 resamples can give, so read it as "0.0005 or less".
