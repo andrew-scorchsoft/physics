@@ -33,3 +33,7 @@
 - **Building on the published "dust" kernel of 2605.05375.** Don't, says the fifth referee. It treats matter as held at rest with no stress, which isn't conserved. That leaves a stray term in the average density, and as printed it seems to give twice Newton's constant. The referee may have misread its convention, and we haven't settled that. Our loss term doesn't use that kernel.
 - **"Waves have built up since the early universe" as an assumption.** More than is needed. About three quarters of them date from after redshift 1.
 - **"0.11 micrometres" and "15 nm" of blur side by side.** Two different measures. The first is a radius that holds all the mass (0.04 as a Gaussian width). The second is a Gaussian width.
+- **"Letting the noise run with distance saves the theory", with nothing else changed.** FALSE if Newton's law holds inside nuclei, the theory is linear, and matter feels no friction. Copper still gains 5 x 10^8 times too much heat (claim 11). It does work if atoms are only known to be smaller than 3 angstroms.
+- **"Running can't help."** Too strong the other way. Nobody has tested gravity inside nuclei. If its pull fades below about 2 picometres, running can still end the clash between LIGO and heat.
+- **Leading with carbon-12 because its gap is bigger (10^20).** Dropped. Some 10^4 to 10^5 extra downward jumps a second would hide it, against the 10^13 the state already makes.
+- **"Friction can't hide the copper floor".** Not shown. About 0.01 per second at 0.01 kelvin would do it, from something at least as cold.

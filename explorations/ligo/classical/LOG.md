@@ -104,3 +104,18 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 51. **Quotations checked at the source:** the three pieces from 2402.17844, its "depends on the initial value", the last section of 2109.14980 on "classical channel gravity", and Oppenheim's sentence on heating (through an automated reader).
 52. **Cut to stay at 7 pages:** Figure 1 is smaller, the margins are 1 to 3 mm tighter, and "The full theory" is now one sentence.
 53. **Not checked by anyone but the author AI:** the wording changes in item 49, the added sentence on linearity (it follows the referee's suggestion), and the status box. **Not checked by the fifth referee:** the sodium beam average, four rows of Table 1, the 10^4 and 10^16 under "Blurred gravity", and the one-loop figure. Earlier checks cover the first three. The original copper paper is still unopened.
+
+## Eighth pass, adding Theorem 3 on changing strength (26 December 2026)
+
+54. **Added to the paper:** the referee's theorem from `../running/REFEREE.md`, part 5, as Theorem 3, with its proof, assumptions, table, caveats and credits. The paper is now 8 pages. The type went from 12 to 11 point to fit.
+55. **The proof, read line by line.** We agree. Checked in `scripts/heat.py` by separate code: the trade-off (positive just above the bound, negative below), the thermal-state step (random level systems, noise at any frequency), the copper heat two ways, and the carbon rate. The general formula gives back 2109.14980's own 4.6 x 10^-12 m at its own 10^-11 W/kg.
+56. **Changed from the referee's words:**
+    - "A solid in a thermal state" joins the assumptions, because the proof uses it.
+    - "Nuclei lie within a radius a" became "nuclei each lie within a radius a".
+    - The copper row gives one limit, 10^-10 W/kg, and Section 2 says it's ten times what 2109.14980 uses.
+    - "About 10^5" extra jumps for carbon became "some 10^4 to 10^5". The least shape needs 1.7 x 10^4 and a likely one 9 x 10^4.
+    - Credit: 2109.14980 rules out a cut-off near 10^-14 m using published experiments in general, with LISA Pathfinder as its example, so the paper doesn't say the copper limit did it.
+57. **Found while checking:** copper needs far less friction than the referee's text suggests. At 0.01 kelvin, slowing each atom at 0.012 per second would carry the floor's heat away. The free-atom test wouldn't notice that. The paper says so.
+58. **Left out: the sentence on waves** between 2 picometres and 10 micrometres. Its proof was being rewritten at the time, and we haven't checked it.
+59. **Sources opened:** 1911.08765 (copper-65's 3.9022 fm, which it takes from a 2013 compilation), 1312.5975, 0808.2868, 2611.17642, quant-ph/0001041 and quant-ph/0411019. **Abstracts only:** 2504.10587 and Pearle and Squires (1994). The referee's report gives quant-ph/0001041 no authors. They are Pearle, Ring, Collar and Avignone. Jones, Pearle and Ring wrote quant-ph/0411019, on deuterium.
+60. **Checked by nobody but the author AI:** the final wording of the new subsection, the new abstract, the new status box, and item 57.

@@ -121,6 +121,55 @@ def drag():
     return P/(3*si.kB*.01), P/(3*si.kB*300), si.GN*m*w**2/si.C**3*w*86400
 
 
+def least_noise(tries=300, seed=6):
+    """Theorem 3's trade-off. Average over the field phi of exp(-(phi - chi (p+m)/2)^2/2S - Sf (p-m)^2/2), hbar = 1:
+    its smallest eigenvalue just above and just below S Sf = chi^2/4, and the least (S + Sf)/|chi| over random S, chi."""
+    g = np.linspace(-3, 3, 41); p, m = np.meshgrid(g, g, indexing="ij"); r = np.random.default_rng(seed); lo = []
+    low = lambda S, chi, Sf: np.linalg.eigvalsh(np.exp(-(.4 - chi*(p + m)/2)**2/(2*S) - Sf*(p - m)**2/2)).min()
+    for S, chi in zip(10**r.uniform(-.3, .5, 6), r.uniform(.5, 1.5, 6)):
+        f = chi**2/(4*S); lo.append((low(S, chi, 1.02*f), low(S, chi, .8*f)))
+    S, chi = 10**r.uniform(-3, 3, tries), 10**r.uniform(-3, 3, tries)
+    return min(x[0] for x in lo), max(x[1] for x in lo), ((S + chi**2/(4*S))/chi).min()
+
+
+def thermal(seed=7, n=30, tries=200):
+    """Random level systems in a thermal state: least ratio of heat with extra noise at some frequencies (symmetric in
+    frequency) to heat with level noise, and how far the level-noise heat is from half the double commutator."""
+    r = np.random.default_rng(seed); worst, off = 9., 0.
+    for _ in range(tries):
+        E = np.sort(r.uniform(0, 5, n)); A = r.normal(size=(n, n)) + 1j*r.normal(size=(n, n)); T = 10**r.uniform(-1.5, 1.5)
+        p = np.exp(-(E - E[0])/T); p /= p.sum(); d = E[:, None] - E[None, :]; H = np.diag(E); A = A + A.conj().T
+        flat = (abs(A)**2*d*p).sum(); c = A@H - H@A
+        off = max(off, abs(flat - .5*np.trace((c@A - A@c)@np.diag(p)).real)/flat)
+        N = 1 + 10**r.uniform(-1, 3)*np.exp(-(abs(d) - r.uniform(0, 5))**2/r.uniform(.1, 2)**2); worst = min(worst, (abs(A)**2*d*N*p).sum()/flat)
+    return worst, off
+
+
+def floor_heat(size): return 1.5*si.hbar*si.GN/size**3                   # W/kg, Theorem 3: whatever the noise strength does
+def floor_ball(size):
+    """The same from wavelengths: 2 pi hbar G times the sum over k of |shape|^2 for an even ball."""
+    x = np.linspace(1e-6, 2000, 2000001); f = 3*(np.sin(x) - x*np.cos(x))/x**3
+    return 2*np.pi*si.hbar*si.GN*np.trapezoid(x*x*f*f, x)/(2*np.pi**2)/size**3
+def floor_real(rms=3.9022, edge=.55):
+    """The same for a copper nucleus with a soft edge (Fermi shape, fm) and the measured charge radius; and the share of it beyond 6 fm."""
+    r = np.linspace(0, 30, 30001); I = lambda y: np.trapezoid(y, r); shape = lambda R: 1/(1 + np.exp((r - R)/edge)); a, b = 3., 5.
+    for _ in range(50):
+        R = (a + b)/2; f = shape(R); a, b = (R, b) if I(r**4*f)/I(r**2*f) < rms**2 else (a, R)
+    return 2*np.pi*si.hbar*si.GN*I(4*np.pi*r**2*f**2)/I(4*np.pi*r**2*f)**2*1e45, I(np.where(r > 6, r**2*f, 0))/I(r**2*f)
+def floor_width(seen=COLD): return (si.hbar*si.GN/(4*np.pi**.5*seen))**(1/3)   # Gaussian width; 2109.14980's own formula
+
+
+def carbon(size=4e-15):
+    """Carbon-12 lifted to 4.44 MeV. Least rate for any shape inside `size`; for a surface-peaked shape; what Borexino
+    allows; friction (jumps down per s) that would hide the two rates."""
+    q = (2*si.u)**2*39.7e-60; k = si.GN/si.hbar*4*np.pi/5*q               # B(E2) 0.00397 e2b2, 1312.5975; mass = 2u per proton
+    r = np.linspace(1e-3, 14, 40001); y = np.exp((r - 2.1)/.45); t = r*y/(1 + y)**2; dr = r[1] - r[0]
+    t /= np.trapezoid(t*r**4, r); inner = np.cumsum(t*r**4)*dr
+    real = k*2*np.trapezoid(t*inner/r, r)*1e75; least = k/size**5
+    seen = 1329/(488*86400*1e8/120.19*9*6.02214e23)                      # 0808.2868: 1,329 events, 488 days, 100 t of C9H12
+    return least, real, seen, (least/2)**2/seen, (real/2)**2/seen
+
+
 def figure():
     import matplotlib; matplotlib.use("Agg")
     import matplotlib.pyplot as plt
