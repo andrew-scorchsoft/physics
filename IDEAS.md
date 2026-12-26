@@ -54,11 +54,14 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Done |
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
+| Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
+| Not scored yet | [T05-113 · Can a noise strength that changes with distance save classical gravity at all?](explorations/thousand-directions/territories/T05.md#t05-113) | T05-112 | Active |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
 | Not scored yet | [T19-104 · Can two horizons hide different areas in the same theory?](explorations/thousand-directions/territories/T19.md#t19-104) | D06 | Done |
 | Not scored yet | [T19-105 · Can any finite list of shear readings determine the area with analytic matter laws?](explorations/thousand-directions/territories/T19.md#t19-105) | T19-104 | Done |
+| Not scored yet | [T19-106 · Do stable charged horizons still hide entropy from finite shear observations?](explorations/thousand-directions/territories/T19.md#t19-106) | T19-105 | Active |
 
 ## Challenged scores
 
@@ -465,7 +468,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 261 | 64 | [T02-37 · Does the new path-integral derivation of the magnetic weak gravity bound survive a dilaton?](explorations/thousand-directions/territories/T02.md#t02-37) | Core bet | Not started |
 | 262 | 64 | [T04-09 · Does Standard Model matter destroy the healthy corner of quadratic gravity?](explorations/thousand-directions/territories/T04.md#t04-09) | Core bet | Not started |
 | 263 | 64 | [T04-24 · Is there any stable nonlocal wave operator on a four-dimensional causal set?](explorations/thousand-directions/territories/T04.md#t04-24) | Core bet | Not started |
-| 264 | 64 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](explorations/thousand-directions/territories/T05.md#t05-22) | Core bet | Not started |
+| 264 | 64 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](explorations/thousand-directions/territories/T05.md#t05-22) | Core bet | Done |
 | 265 | 64 | [T14-21 · Are causality limits tighter in an expanding universe than in flat space?](explorations/thousand-directions/territories/T14.md#t14-21) | Core bet | Not started |
 | 266 | 64 | [T17-13 · Can four commuting symmetries produce Mercury's orbit?](explorations/thousand-directions/territories/T17.md#t17-13) | Quick win | Not started |
 | 267 | 64 | [T10-09 · Sakharov on a real lattice: how much tuning does induced gravity need?](explorations/thousand-directions/territories/T10.md#t10-09) | Quick win | Not started |

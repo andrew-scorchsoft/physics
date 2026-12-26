@@ -85,6 +85,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R62](#r62) | Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R63](#r63) | Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 | [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
+| [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 
 ## Details
 
@@ -507,7 +509,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster.**
 
 - **Why:** Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637.
-- **Weak point:** The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
+- **Weak point:** Heat in solids is a far stronger test (R71), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
 - **Source:** [notes](explorations/ligo/classical)
 
 <a id="r45"></a>
@@ -675,3 +677,21 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The laws vary along this sequence. The area difference may shrink when the chosen range increases.
 - **Used in:** [C08](CLAIMS.md#c08)
 - **Source:** [G09](PAPERS.md#g09)
+
+<a id="r68"></a>
+### R68 · 🔢 Numerical
+
+**Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder.**
+
+- **Why:** Quiet noise makes matter jitter, and loud noise makes too many waves. The product has a floor that doesn't depend on how the noise changes with wavelength. A referee's own code agrees.
+- **Weak point:** It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028).
+- **Source:** [notes](explorations/ligo/blur)
+
+<a id="r71"></a>
+### R71 · 🔢 Numerical
+
+**If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10.**
+
+- **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
+- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could.
+- **Source:** [notes](explorations/ligo/classical)
