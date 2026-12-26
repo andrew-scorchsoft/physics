@@ -19,10 +19,12 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't write "proved" unless there's a written proof. A search that found nothing isn't one. Use PROVED, NUMERICAL, CONJECTURE, FALSE or KNOWN.
 - Don't cite from memory. Three titles written from memory were wrong, so open the source and check it.
 - Don't judge someone's paper without opening it. Quote the section and its scope, be fair, and say what would change our mind.
+- Copied a formula? Check it against something its source says about it, like where it peaks. We put a cube in the wrong place and got a limit three times too tight. Give blind agents the source, never your copy of it.
 - Don't trust one numerical method. Confirm with a second, independent one before you believe a surprise.
 - Don't referee your own result. Give a fresh agent the claim without your reasoning and ask it to break it. For a result that matters, give another one only the question, not the answer.
 - Changed a proof after its referee finished? It's unchecked again. Get a fresh referee for the new part, or say plainly that nobody has checked it.
 - Say how a proof was checked, not who approved it. Use the `checked` labels in `RESULTS.md`, and pick the weaker one if you're unsure.
+- Don't ask Andrew whether they know a physicist who could check something. Say plainly that no specialist has checked it, and carry on.
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 

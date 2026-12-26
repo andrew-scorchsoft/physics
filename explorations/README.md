@@ -11,6 +11,9 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | In progress |
 | [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
 | [data-anomalies](data-anomalies) | Patterns in public data that don't fit | Done. No new physics, but two likely faults in widely used galaxy data |
+| [ligo](ligo) | What LIGO's public data say about five of our ideas | Finished and checked by AI. One draft paper |
+| [one-force](one-force) | Whether gravity depends on size or packing, or comes in two kinds | Done. One small window is still open |
+| [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
 
 ## Start a new one
 

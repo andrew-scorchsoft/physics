@@ -1,0 +1,210 @@
+[
+ {
+  "id": "T05-108",
+  "scores": [
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3,
+   2
+  ],
+  "note": "The wave part and uniform noise are already done in explorations/ligo/classical (claim 5). Only the coloured part is open, and the method for it is not yet known. The sum covers noise added to the momentum equation and leaves out the weight the action gives to energy-constraint violations. The authors find a positive mean for scale noise only (2407.13820, opened).",
+  "settled": false,
+  "closest_add": "2605.05375"
+ },
+ {
+  "id": "T05-109",
+  "scores": [
+   3,
+   3,
+   2,
+   3,
+   2,
+   3,
+   3,
+   2
+  ],
+  "note": "The named kill cannot fire. 2203.01982 (opened) already mentions a kernel that creates diffusion only where there is mass density, and says its cosmology bound needs noise that ignores the potential. The open part is whether such a kernel passes the molecule, LIGO and wave-energy limits together, so the test needs rewriting.",
+  "settled": false,
+  "closest_add": ""
+ },
+ {
+  "id": "T05-110",
+  "scores": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3,
+   2
+  ],
+  "note": "Testable as a small optimisation, but the 20 powers have no band width attached, and a result between 10 and 20 powers is neither a pass nor a kill. Much of the answer follows from the 10^28 and 10^16 excesses already in explorations/ligo/classical (claim 4).",
+  "settled": false,
+  "closest_add": "2605.05375"
+ },
+ {
+  "id": "T05-111",
+  "scores": [
+   2,
+   2,
+   2,
+   3,
+   2,
+   3,
+   2,
+   2
+  ],
+  "note": "Only a one-loop version can be tested, and there the answer is close to power counting: a change of order D squared, or 1 part in 10^66. The authors expect a new scale from strong running that could sit anywhere (2402.17844, opened), and no one-loop sum can rule that out. The claim that it cannot grow is therefore untestable as worded.",
+  "settled": false,
+  "closest_add": "2605.05375"
+ },
+ {
+  "id": "T15-101",
+  "scores": [
+   2,
+   5,
+   4,
+   3,
+   1,
+   2,
+   2,
+   1
+  ],
+  "note": "Already answered in explorations/ligo/corrections: 33 to 76 times looser for a fixed mixture from gamma 0.5 to 0.99, falling without limit, with a purely scalar packet giving no resolvable advance. A second agent with separate code checked gamma 0.9, 0.95 and 0.99. Below 0.9 it rests on the high-l formula and one direct run.",
+  "settled": true,
+  "closest_add": ""
+ },
+ {
+  "id": "T15-102",
+  "scores": [
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2
+  ],
+  "note": "A clear calculation, with a rough answer already in explorations/ligo/corrections. But staying below the barrier is also a choice: 2112.05054 (opened) says that breaking it is no failure of the theory, only of the approximation. So it may swap one convention for another.",
+  "settled": false,
+  "closest_add": "2410.10973"
+ },
+ {
+  "id": "T15-103",
+  "scores": [
+   1,
+   5,
+   4,
+   5,
+   1,
+   2,
+   2,
+   1
+  ],
+  "note": "Settled by arithmetic on the table in 2610.36728 (opened): all 20 quartic lengths are 1.73 to 3.0 times GM/c^2 of the smaller hole, lowest for GW250119_190238. The older 150 km limit is far above. Only one of the 20 is a measured limit and the rest are forecasts. Two fall below the horizon radius 2GM/c^2, so the message depends on the yardstick.",
+  "settled": true,
+  "closest_add": ""
+ },
+ {
+  "id": "T15-104",
+  "scores": [
+   2,
+   5,
+   5,
+   5,
+   1,
+   2,
+   4,
+   2
+  ],
+  "note": "False as worded, by a short counterexample from this scorer that nobody has checked. Let the wave drive free oscillators at odd multiples of the basic frequency, and add decoupled states so that level N has exactly 2^N states. The needed numbers are whole and positive (computed to level 400). The response is the same at any drive strength, so the return survives.",
+  "settled": true,
+  "closest_add": ""
+ },
+ {
+  "id": "T15-105",
+  "scores": [
+   1,
+   5,
+   4,
+   3,
+   3,
+   2,
+   2,
+   1
+  ],
+  "note": "A standard calculation with a sharp test. But a 68-sun remnant has a Hawking temperature near 7e-14 eV, far below at least two neutrino masses, so three massless families is the wrong case for real mergers. At zero spin, photons and gravitons alone give 0.14 of the published fit, so the real lines would be narrower and not wider.",
+  "settled": false,
+  "closest_add": "1909.01254"
+ },
+ {
+  "id": "T15-106",
+  "scores": [
+   2,
+   4,
+   2,
+   4,
+   1,
+   2,
+   2,
+   1
+  ],
+  "note": "With the assumptions in its kill test this is Theorem 4 in explorations/ligo/moonshot/PROOF.md, so the kill cannot fire. Without them it is false: lines offset by half a step absorb everything until the return time, with no slow motion. The slow-pair numbers are also done. Only the link to soft hair is open.",
+  "settled": true,
+  "closest_add": ""
+ },
+ {
+  "id": "T19-101",
+  "scores": [
+   1,
+   2,
+   4,
+   5,
+   3,
+   3,
+   4,
+   2
+  ],
+  "note": "A sharp claim with a real counterexample test, and the numerical search is done. Alford et al. have it for two nuclear models. A proof over all matter is much harder than G08 because the tide is replaced by a two-branch comparison, and ordinary nuclear matter is not defined tightly enough to prove anything about.",
+  "settled": false,
+  "closest_add": ""
+ },
+ {
+  "id": "T19-102",
+  "scores": [
+   1,
+   2,
+   4,
+   5,
+   2,
+   3,
+   3,
+   2
+  ],
+  "note": "The same conjecture as T19-04, extended to other sound caps. The numbers and the conjecture are published (2512.19519 and 1808.02858) and our own local test is done. Only a proof would be new, and G08 has no tidal variable. We found no proof in the literature.",
+  "settled": false,
+  "closest_add": ""
+ },
+ {
+  "id": "T19-103",
+  "scores": [
+   1,
+   4,
+   3,
+   3,
+   3,
+   2,
+   3,
+   2
+  ],
+  "note": "Narrow is not given a number, and the claim does not say phase changes are fast. In this scorer's quick search, unchecked, fast changes gave bands only about 0.06 suns wide. Slow ones gave a single equation of state with Lambda below 10 from about 1.02 to 1.48 suns. The stated kill, 0.5 to 1.5 suns, was not reached.",
+  "settled": false,
+  "closest_add": "2606.30264"
+ }
+]

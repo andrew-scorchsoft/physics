@@ -84,3 +84,45 @@ date = "2026-12-26"
 by = "data search matching agent"
 tested_on = "2026-12-26"
 tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P06"
+title = "If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms"
+expect = "In GW250114, a return 9.89 +/- 0.3 ms after the direct signal, about 91% as high as the wave that fell in and never below 76%. In the detectors that's a signal-to-noise of about 55, never below 45. We said beforehand that we expected to find nothing."
+because = "T15-45: evenly spaced lines come back into step after 16 pi^2 / (8 pi x surface gravity). Extra assumptions: the horizon answers in step with the wave, however hard it's pushed; there's a line at zero area change as strong as the others; the steps add no travel time; and the strength scale in arXiv 2610.12429 is right."
+from = ["T15-45"]
+where = "Public LIGO data on GW250114, both detectors, 8.5 to 14 ms after the peak. The search was tuned on noise and fake signals only."
+fails_if = "A 95% upper limit on the return's signal-to-noise below 45."
+rivals = "Einstein's gravity expects nothing at this delay, and so do stepped horizons that scramble the wave, lack the zero line, or sit a Planck length from the horizon. Cardoso, Foit and Kleban (1902.10164) proposed echoes from area steps first."
+status = "failed"
+date = "2026-12-26"
+by = "moonshot agent, LIGO round"
+outcome = "No return. The registered search gave an upper limit of 8.6. The tester found that this search could miss gentle shapes, so a corrected one was fixed before looking, and its limit was below 10. Nothing stood above the noise. This excludes only the version described here, not equal steps in general."
+tested_on = "2026-12-26"
+tested_by = "a separate tester agent, run once at 14:50 UTC"
+
+[[prediction]]
+id = "P07"
+title = "If gravity is classical, with local noise equally strong at every scale, sodium clusters of a million atomic mass units at 25 m/s should show almost no quantum fringe"
+expect = "Setup: the 2025 Vienna machine (gratings of period 133 nm, 0.983 m apart) with clusters of 1 MDa at 25 m/s, so the paths part by 118 nm over a 79 ms flight. If the theory is right and the noise is as strong as LIGO allows, the fringe keeps at most exp(-6.6), about 0.1%, of its normal contrast. That's with the authors' own most lenient volume, the grating period cubed. If the mass stays inside the cluster, the exponent is at least about 8,000, so nothing at all is left. Weaker noise makes the loss worse. If the theory is wrong, quantum mechanics expects the full contrast, less ordinary losses. A run that allows no more loss than the 2025 one did (exponent 0.34) would need noise 19 times above LIGO's limit even with the lenient volume, and about 24,000 times with the mass inside the cluster."
+because = "T05-16. The theory's action multiplies the link between two paths by exp(-K (alpha - beta) x the squared difference in mass density). For any mass M kept inside a volume V, that loss is at least the uniform cluster's while the paths are apart, if the inside starts in the same state on both paths, uncorrelated with the path (theorem in the draft paper, in its fourth referee's wording). LIGO's background limit (2608.23477, uniform prior) caps 1/alpha at 2.4e-67. NUMERICAL from there. Extra assumptions: the noise is local and equally strong from nanometres to LIGO's wavelengths, which the theory's authors don't expect; alpha is at least 3 beta; sodium has its bulk density of 980 kg/m^3; the linear theory holds."
+from = ["T05-16"]
+where = "A slowed cluster beam in the Vienna interferometer. Its authors expect that about 25 m/s would let it tell quantum from classical fringes above 1 MDa (2507.21211, Fig. 3c). The 2025 run used 172 kDa at 160 m/s, so this needs clusters about 6 times heavier and 6 times slower. Measure the contrast at several grating powers, as they did, to separate quantum fringes from shadows."
+fails_if = "For the theory: a quantum fringe at 1 MDa and 25 m/s with at least 71% of the expected contrast. That would shut every published reading of the theory with equal noise at all scales, with one exception: the 2025 rule read as a limit on the scalar noise, if only alpha at least 3 beta is required, because LIGO then sets no limit on that noise. For our reasoning: a derivation from the action of a smaller loss than the theorem gives. On that stricter reading the theory has already failed, since the 2025 fringes contradict LIGO by a factor of about 640. A missing fringe alone wouldn't confirm the theory, because gas, vibration and heat blur fringes too. The loss would have to be independent of pressure and temperature, and grow with mass and flight time as the theory says."
+rivals = "Ordinary quantum mechanics expects the fringe to survive, as does quantum gravity, so seeing it favours neither. Collapse models (CSL) lose contrast in a similar way, so a lost fringe couldn't tell them apart by itself. Classical gravity survives a clear fringe if its noise is at least 19 times stronger at 100 nm than at LIGO's wavelengths, if gravity can't resolve mass below some length, or if the noise in waves isn't tied to the noise on matter. The idea of playing interference against LIGO is Hirotani and Matsumura's (2603.29230) and others'."
+status = "waiting"
+date = "2026-12-26"
+by = "classical gravity agent (T05-16). The third referee checked the bound for this run, not this entry"
+
+[[prediction]]
+id = "P08"
+title = "Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow"
+expect = "If the squared sound speed stays at or below 1/3 beyond nuclear saturation density, nuclear matter below it is as modelled, and phase changes are fast, every 1.4-sun star has tidal deformability of at least about 470 (463 to 512 as the nuclear pressure at saturation varies). Two such stars in a merger like GW170817 give a binary value of at least about 540. If phase changes are slow, the floor is no higher than 34 to 42. We don't predict which excuse is true. We predict that one of them must be."
+because = "Claims 5, 5a and 6 in explorations/ligo/tidal/README.md. NUMERICAL searches, so the floors are CONJECTURE. Extra assumptions: general relativity, stars that barely rotate, cold perfect-fluid matter, one kind of matter for all stars, and at least 2.0 suns for the heaviest one. The fast floor needs nuclear matter trusted to 0.81 to 0.86 of saturation, in five nuclear models and one family of matter."
+from = ["R48", "R49"]
+where = "Gravitational waves from neutron star mergers. If the true value is about 300, as in the SLy model, ruling out 470 at three sigma needs an error of about 57 on Lambda, for two alike stars. GW170817 gave 80 to 200 on the binary value at a signal-to-noise ratio of 33, so it takes a ratio of roughly 50 to 120 by simple scaling, or several quieter events put together. That is a planned-detector upgrade or a lucky nearby merger, not a new kind of machine. Reaching the slow floor of 34 to 42 needs errors of about 10, so a next-generation detector. Use the likelihood, not the posterior, because the priors on Lambda are wide."
+fails_if = "On paper: matter with squared sound speed at most 1/3 beyond saturation, fast phase changes and a 2-sun star, that also gives a stable 1.4-sun star with Lambda below about 460. Anyone with a star solver can look now. In the sky nothing can break the either-or statement itself, but a well-measured Lambda above 470 would leave the cap of 1/3 standing."
+rivals = "Plenty of standard nuclear models already expect a value below 470, with sound above 1/3. Of the five fits we used, SLy (296), AP4 (248) and WFF1 (152) do, and MPA1 (479) and MS1 (1379) don't. So seeing one favours no theory of ours. Alford et al. (1501.07902), Reed and Horowitz (1910.05463) and Drischler et al. (2009.06441) made close versions of the argument first. What we add is that fast phase changes can't be the way out, and slow ones can. GW170817 has already been looked at: a cap of 1/3 with fast changes fits at best 0.15 to 0.23 times as well as the favourite value, so this must be tested on other events. A black hole of 1.4 suns, with Lambda of zero, would mimic a pass, so the object must be shown to be a star."
+status = "waiting"
+date = "2026-12-26"
+by = "LIGO tidal agent"

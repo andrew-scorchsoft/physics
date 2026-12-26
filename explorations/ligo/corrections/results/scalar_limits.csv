@@ -1,0 +1,14 @@
+event,theory,phase,sqrt_alpha_km,zeta,alpha,omega_used_GM,cutoff_over_used_one_over_omega_gamma0.9,cutoff_over_used_packet_gamma0.9,length_over_published_bound,length_over_corrected_bound_gamma0.9,source
+GW230927_153832,sGB axial,ringdown,14.3,0.238,0.488,0.535,0.099,2,211,27,2607.19293 table map_to_tgr_ringdown
+GW230927_153832,sGB polar,ringdown,9.1,0.038,0.195,0.535,0.25,4.9,133,17,2607.19293 table map_to_tgr_ringdown
+GW230927_153832,dCS axial,ringdown,17.0,0.03,0.173,0.535,0.28,5.6,125,16,2607.19293 table map_to_tgr_ringdown (its alpha = 4x ours)
+GW230927_153832,dCS polar,ringdown,21.0,0.07,0.265,0.535,0.18,3.6,155,20,2607.19293 table map_to_tgr_ringdown (its alpha = 4x ours)
+GW250114_082203,dCS axial,ringdown,32.2,0.0454,0.213,0.535,0.23,4.5,139,18,2509.08099 text; mass 62.9 from 2607.19293
+GW250114_082203,dCS polar,ringdown,40.1,0.109,0.33,0.535,0.15,2.9,173,22,2509.08099 text; mass 62.9 from 2607.19293
+GW250114_082203,sGB axial,ringdown,17.8,0.068,0.261,0.535,0.18,3.7,154,20,OUR rough rescaling of 2607.19293 by the 0.022/0.077 widths; not published
+GW250114_082203,sGB polar,ringdown,11.3,0.0109,0.104,0.535,0.46,9.2,97,13,OUR rough rescaling of 2607.19293 by the 0.022/0.077 widths; not published
+GW230529_181500,sGB,inspiral,0.28,0.000387,0.0197,0.098,13,2.7e+02,42,5,2406.03568 text; masses 3.6 and 1.4 from the same paper
+GW230627_015337,sGB,inspiral,1.11,0.011,0.105,0.068,3.6,72,98,13,2612.13577 table I
+GW190814,sGB,inspiral,0.64,0.047,0.217,0.0137,8.7,1.7e+02,140,18,2612.13577 table I; masses 23.2 and 2.6 entered without a checked source
+GW150914,sGB,inspiral,11.44,0.27,0.52,0.068,0.73,15,217,28,2612.13577 table I
+GW241127_061008,sGB,inspiral,12.1,0.25,0.5,0.068,0.76,15,213,27,2607.19293 table map_to_tgr

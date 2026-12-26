@@ -1,0 +1,9 @@
+Tidal posteriors against priors for two light events, from scripts/events.py (public files, see README). Fractions per tenth of the range.
+GW190425 (no prior samples in the file; Lambda priors are flat by construction, not checked here)
+  low spin:  Lambda_tilde 5/50/95% = 121 / 398 / 1448.  high spin: 194 / 986 / 2450
+GW230529 (GWTC-4.1), Lambda_2 of the lighter object, 0 to 5000 in ten bins
+  IMRPhenomNSBH  posterior 0.064 0.071 0.075 0.097 0.098 0.114 0.115 0.124 0.128 0.112
+                 prior     0.101 0.105 0.097 0.105 0.101 0.096 0.098 0.097 0.095 0.106
+  SEOBNRv4 NSBH  posterior 0.079 0.097 0.095 0.118 0.129 0.094 0.101 0.105 0.099 0.082
+                 prior     0.106 0.101 0.105 0.096 0.100 0.103 0.098 0.097 0.096 0.097
+  So the data say almost nothing about Lambda_2.

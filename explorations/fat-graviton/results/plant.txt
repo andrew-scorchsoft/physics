@@ -1,0 +1,4 @@
+no fat graviton, 200 fake datasets: limit (6.17) median 100, middle 95% 88 to 113; at or below 91.6 in 10%
+  limit (3.84) median 96; false detection (chi2 better than Newton by 6.17) in 1.0%
+92 um planted, 120: wrongly excluded at 6.17 in 1.7%, at 3.84 in 4.2%; best fit median 90, middle 95% 20 to 106; beats Newton by 6.17 in 8%
+115 um planted, 60: wrongly excluded at 6.17 in 0.0%, at 3.84 in 1.7%; best fit median 113, middle 95% 106 to 121; beats Newton by 6.17 in 98%

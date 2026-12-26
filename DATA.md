@@ -49,6 +49,8 @@ We don't store big datasets. We link to the source and keep small extracts where
 | [Cobaya](https://github.com/CobayaSampler/cobaya) | Jesús Torrado and Antony Lewis | Software: a check on our Planck scoring | Nothing | LGPL with extra conditions |
 | [Mass and radius of PSR J0740+6620](https://arxiv.org/abs/2406.14466) | Tuomo Salmi and colleagues, using NICER and XMM-Newton | Checking whether the G08 limits say anything about a real star | Two numbers quoted from the paper: 2.073 solar masses and 12.49 km | Published values, cited |
 | [CAPD::DynSys](https://github.com/CAPDGroup/CAPD) | Tomasz Kapela, Marian Mrozek, Daniel Wilczak and Piotr Zgliczyński | Software: the independent rebuild of the G08 proof | Nothing | GPL |
+| [SPARC galaxy rotation curves](https://doi.org/10.5281/zenodo.16284118) | Federico Lelli, Stacy McGaugh and James Schombert | Testing what sorts missing mass in galaxies | Nothing | CC BY 4.0 |
+| [University of Washington short-range gravity test](http://hdl.handle.net/1773/45542) | J. G. Lee, E. G. Adelberger, T. S. Cook, S. M. Fleischer and B. R. Heckel | Limiting the size of a fat graviton | Nothing | Not stated |
 
 ## What to cite, and where we used it
 
@@ -95,6 +97,8 @@ Version numbers and commits are in [registry/data.toml](registry/data.toml).
 - **Cobaya:** Torrado & Lewis 2021, arXiv:2005.05290. Used in [deep-tests/likelihood](papers/dark-sector/observations/deep-tests/likelihood).
 - **Mass and radius of PSR J0740+6620:** Salmi et al. 2024, arXiv:2406.14466. Used in [gravity/gravity-08](papers/gravity/gravity-08).
 - **CAPD::DynSys:** Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097. Used in [gravity/gravity-08/rebuild](papers/gravity/gravity-08/rebuild).
+- **SPARC galaxy rotation curves:** Lelli, McGaugh & Schombert 2016, AJ 152, 157. Used in [explorations/one-force](explorations/one-force).
+- **University of Washington short-range gravity test:** Lee, Adelberger, Cook, Fleischer & Heckel 2020, arXiv:2002.11761. Used in [explorations/fat-graviton](explorations/fat-graviton).
 
 ## Sources listed elsewhere
 
@@ -106,6 +110,8 @@ We used these for one search and stored only small results. Each list says who m
 - [data-anomalies/high-energy-sky](explorations/data-anomalies/high-energy-sky/SOURCES.md)
 - [data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers/SOURCES.md)
 - [data-anomalies/pulsars-and-microwave-sky](explorations/data-anomalies/pulsars-and-microwave-sky/SOURCES.md)
+- [fat-graviton](explorations/fat-graviton/SOURCES.md)
+- [one-force](explorations/one-force/SOURCES.md)
 
 ## Published theory we lean on
 

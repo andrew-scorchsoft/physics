@@ -1,9 +1,27 @@
 #!/bin/bash
-# Rebuild the programs and rerun everything except the tiles. About a minute on two cores. Needs g++ and Python with numpy and scipy.
-set -e; cd "$(dirname "$0")"; F="-O3 -march=native -frounding-math -std=c++17"; PY=${PYTHON:-python3}; mkdir -p build
-g++ $F lemma.cpp -o build/lemma & g++ $F central.cpp -o build/central & g++ $F -DDEG=3 sharp2.cpp -o build/sharp2 & g++ $F -DDEG=3 sharp3.cpp -o build/sharp3 & wait
+# Build all four programs and check the archived tiles and stellar bounds.
+set -euo pipefail
+cd "$(dirname "$0")"
+F="-O3 -march=native -frounding-math -std=c++17"
+PY=${PYTHON:-python3}
+mkdir -p build
+pids=()
+for name in lemma central sharp2 sharp3; do
+    extra=()
+    if [[ $name == sharp* ]]; then extra=(-DDEG=3); fi
+    g++ $F "${extra[@]}" "$name.cpp" -o "build/$name" &
+    pids+=("$!")
+done
+for pid in "${pids[@]}"; do wait "$pid"; done
 ln -sf build/central central
-( ./build/lemma 3 .03 | tail -1 ) & 
-( ./build/central W .333 .0120 .0139 .262 .264 .329 .3465 .98 1.006 .6 .02246 .031 16 | tail -1 ) &
-( for u in .2640713057 .2640713058; do ./build/central star .333 $u $u 1e-10 .6 | sed -n 2p; done ) &
-wait; $PY cover.py; $PY low.py > low_check.txt; grep -c STABLE low_check.txt
+./build/lemma 3 .03 | tee build/lemma.log
+grep -q ': VERIFIED$' build/lemma.log
+./build/central W3 16
+for u in .2640713057 .2640713058; do
+    ./build/central star .333 "$u" "$u" 1e-10 .6 | tee "build/star-$u.log"
+    grep -q '^ok 1 ' "build/star-$u.log"
+done
+"$PY" cover.py
+"$PY" low.py > low_check.txt
+test "$(grep -c ' STABLE$' low_check.txt)" -eq "$(awk 'NF {n++} END {print n-1}' ../table.csv)"
+echo "All lower-bound stars stable"

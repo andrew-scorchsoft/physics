@@ -1,0 +1,13 @@
+Kerr mode 220 (0.5208741323872363-0.08176365694660889j) script (0.52087, 0.08176)
+Kerr mode 221 (0.508622329389896-0.24733182725293426j) script (0.50862, 0.24733)
+H1 script PSD / mine: median 1.005, 5-95% 0.859-1.153
+L1 script PSD / mine: median 1.002, 5-95% 0.857-1.160
+nominal 45: my integral 20-1000 Hz mean 44.99 (min 44.95 max 45.04); 20-1900 Hz mean 46.79; GR nominal 80: 79.98
+matched filter for the '45' return on pure noise: spread 1.007 (1 = correct normalisation)
+H1 windows 6076 chi2/dof mean 0.918 median 0.913 95% 1.044 max 1.360; whitened var per sample 0.885-0.956
+L1 windows 6076 chi2/dof mean 0.927 median 0.919 95% 1.081 max 4.375; whitened var per sample 0.889-0.958
+SNR  0: script stat median 3.15, mine 3.27, ratio 1.041 +- 0.089, corr 0.917
+SNR 10: script stat median 6.36, mine 6.61, ratio 1.019 +- 0.045, corr 0.989
+SNR 45: script stat median 29.25, mine 29.28, ratio 1.011 +- 0.014, corr 0.999
+noise-only fresh: p1,5,50,95,99,max [2.05 2.33 3.1  4.07 4.48 5.23]
+ideal Gaussian  :                  [2.15 2.36 3.12 4.12 4.55 4.97]

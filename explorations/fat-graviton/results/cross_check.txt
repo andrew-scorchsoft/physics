@@ -1,0 +1,4 @@
+range um: chi2 minus Newton  10:+0.00  15:+0.09  20:+0.56  25:+1.97  30:+5.30  40:+25.71
+limit at rise 3.84: 28.3 um
+limit at rise 6.17: 30.8 um
+thesis: range um and its negative 95% limit  [(22, np.float64(-2.41)), (25, np.float64(-1.27)), (28, np.float64(-0.886)), (32, np.float64(-0.507)), (35, np.float64(-0.36))]

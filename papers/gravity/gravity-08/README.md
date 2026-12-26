@@ -23,7 +23,9 @@ cd proof
 ./tiles.sh g0.6  # one row of the table. Use g0.35 to g1.0, or 5 for the exact limit at a cap of 1
 ```
 
-`tiles.sh` should finish with every tile certified. The saved output from our runs is in `proof/out*.txt`.
+`tiles.sh` writes `proof/rerun_CASE.txt` with the arguments for each tile. It checks coverage on that fresh output and exits unsuccessfully if a tile or coverage check fails. The archived runs are in `proof/out*.txt`.
+
+For Section 4, `proof/third.h` defines the box W and the first barrier segment. `sharp2.cpp` rounds the stopping box inwards and `central.cpp` rounds the verification box outwards. `./build/central W3 16` checks the signs over 256 subdivisions using the slope interval derived from the enclosed apex. It also checks that the upper bound on M at the surface stays below 0.03. The rerun gave an upper bound below 0.020783 and certified all 53 starting tiles (`proof/out6.txt`). These checks use the original interval implementation. The independent CAPD rebuild still checks 0.27074 at one third.
 
 | Folder or file | What it holds |
 | --- | --- |

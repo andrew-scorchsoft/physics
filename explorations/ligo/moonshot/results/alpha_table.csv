@@ -1,0 +1,7 @@
+alpha,value,T_over_M,T_ms,level_width_over_spacing,return_amplitude,return_amplitude_worst_case,inside_published_window
+4 ln 2,2.7726,267.82,89.61,0.1315,0.438,0.192,True
+4 ln 3,4.3944,168.98,56.54,0.0829,0.594,0.353,True
+8 ln 2,5.5452,133.91,44.81,0.0657,0.662,0.438,True
+4 pi,12.5664,59.09,19.77,0.029,0.833,0.695,True
+8 pi,25.1327,29.55,9.89,0.0145,0.913,0.833,False
+32 pi,100.531,7.39,2.47,0.0036,0.977,0.955,False

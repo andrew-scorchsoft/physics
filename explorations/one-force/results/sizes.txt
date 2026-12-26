@@ -1,0 +1,16 @@
+1. Two neutrons held together by gravity alone: lowest level, like an atom
+   size = 7.09e+22 m = 7.5 million light years; binding energy 8.2e-69 eV
+2. Lump whose own gravity matches its quantum spreading: R = hbar^2/(G M^3)
+   water: radius 0.137 micrometres, mass 1.1e-17 kg, 6.4e+09 nucleons
+   gold: radius 0.056 micrometres, mass 1.4e-17 kg, 8.6e+09 nucleons
+3. Body whose gravity rivals its chemical bonds (5 eV per 20 nucleons, density 3000)
+   radius about 6893 km for the whole binding energy
+   radius about 282 km where central pressure passes 100 MPa, roughly rock strength
+4. Neutron above a floor on Earth: lowest level
+   13.72 micrometres (Airy), 13.72 (direct); next level 23.99
+5. Length matching dark energy, (hbar c/rho)^(1/4)
+   88 micrometres
+6. Gravity over electric force
+   two protons 8.1e-37; ratio reaches 1 at mass 1.86e-09 kg
+7. Share of Earth's self-gravity from pairs closer than 40 micrometres
+   about 5e-23 (uniform ball)

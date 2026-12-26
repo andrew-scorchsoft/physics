@@ -1,0 +1,9 @@
+harmonic 120 size  90 um gap  56 um: direct -0.014648  model -0.014648  ratio 1.00000
+harmonic 120 size  90 um gap 100 um: direct -0.000885  model -0.000885  ratio 1.00000
+harmonic 120 size  90 um gap 300 um: direct -0.000000  model -0.000000  ratio 0.00000
+harmonic  18 size  90 um gap  56 um: direct -0.000761  model -0.000761  ratio 1.00000
+harmonic  18 size  90 um gap 100 um: direct -0.000046  model -0.000046  ratio 0.99998
+harmonic  18 size  90 um gap 300 um: direct -0.000000  model -0.000000  ratio 0.00000
+harmonic  54 size  90 um gap  56 um: direct -0.000253  model -0.000253  ratio 1.00000
+harmonic  54 size  90 um gap 100 um: direct -0.000015  model -0.000015  ratio 1.00000
+harmonic  54 size  90 um gap 300 um: direct -0.000000  model -0.000000  ratio 0.00000

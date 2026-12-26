@@ -1,0 +1,55 @@
+tables 131.0
+A main                           chi2N 280.12  best L>0 at  37.3, improvement  0.000  L95: 95.0 (6.17) 89.5 (3.84)
+   [(20, np.float64(-0.0)), (35, np.float64(0.0)), (45, np.float64(0.01)), (49, np.float64(0.02)), (53, np.float64(0.04)), (57, np.float64(0.09)), (61, np.float64(0.18)), (65, np.float64(0.31)), (69, np.float64(0.5)), (73, np.float64(0.78)), (77, np.float64(1.19)), (81, np.float64(1.76)), (85, np.float64(2.56)), (89, np.float64(3.68)), (93, np.float64(5.22)), (97, np.float64(7.33)), (101, np.float64(10.21)), (105, np.float64(14.08)), (109, np.float64(19.23)), (113, np.float64(26.02)), (117, np.float64(34.84)), (121, np.float64(46.18)), (125, np.float64(60.57)), (129, np.float64(78.63)), (130, np.float64(83.8)), (140, np.float64(153.03)), (150, np.float64(263.53)), (160, np.float64(430.52)), (170, np.float64(671.39)), (180, np.float64(1005.38)), (190, np.float64(1453.46)), (200, np.float64(2041.62)), (220, np.float64(3758.26)), (240, np.float64(6376.48)), (260, np.float64(10123.67)), (280, np.float64(15227.62)), (300, np.float64(21895.2))]
+A expected, no signal            chi2N 0.00  best L>0 at  39.5, improvement  0.000  L95: 103.1 (6.17) 98.9 (3.84)
+   L=53 amplitude of deviation (theory=1) -114.76 +- 77.89
+   L=65 amplitude of deviation (theory=1) -14.83 +- 10.67
+   L=77 amplitude of deviation (theory=1) -3.62 +- 2.78
+   L=89 amplitude of deviation (theory=1) -1.28 +- 1.04
+B main                           chi2N 275.87  best L>0 at  37.1, improvement  0.000  L95: 91.5 (6.17) 86.0 (3.84)
+   [(20, np.float64(-0.0)), (35, np.float64(0.0)), (45, np.float64(0.01)), (49, np.float64(0.03)), (53, np.float64(0.06)), (57, np.float64(0.13)), (61, np.float64(0.25)), (65, np.float64(0.43)), (69, np.float64(0.69)), (73, np.float64(1.09)), (77, np.float64(1.64)), (81, np.float64(2.42)), (85, np.float64(3.5)), (89, np.float64(4.99)), (93, np.float64(7.0)), (97, np.float64(9.73)), (101, np.float64(13.38)), (105, np.float64(18.21)), (109, np.float64(24.54)), (113, np.float64(32.76)), (117, np.float64(43.3)), (121, np.float64(56.68)), (125, np.float64(73.47)), (129, np.float64(94.33)), (130, np.float64(100.26)), (140, np.float64(178.74)), (150, np.float64(301.77)), (160, np.float64(485.02)), (170, np.float64(746.25)), (180, np.float64(1104.99)), (190, np.float64(1585.62)), (200, np.float64(2217.0)), (220, np.float64(4033.76)), (240, np.float64(6768.63)), (260, np.float64(10646.31)), (280, np.float64(15890.17)), (300, np.float64(22700.42))]
+B expected, no signal            chi2N 0.00  best L>0 at  39.4, improvement  0.000  L95: 101.8 (6.17) 97.7 (3.84)
+   L=53 amplitude of deviation (theory=1) -107.69 +- 63.84
+   L=65 amplitude of deviation (theory=1) -15.44 +- 9.33
+   L=77 amplitude of deviation (theory=1) -4.08 +- 2.53
+   L=89 amplitude of deviation (theory=1) -1.54 +- 0.97
+A no s0 prior                    chi2N 275.31  best L>0 at  37.5, improvement  0.000  L95: 92.6 (6.17) 87.1 (3.84)
+B no s0 prior                    chi2N 275.31  best L>0 at  37.2, improvement  0.000  L95: 90.9 (6.17) 85.4 (3.84)
+A s0 centre 3.9                  chi2N 278.09  best L>0 at  37.4, improvement  0.000  L95: 94.3 (6.17) 88.8 (3.84)
+B s0 centre 3.9                  chi2N 275.36  best L>0 at  37.2, improvement  0.000  L95: 91.0 (6.17) 85.5 (3.84)
+A s0 centre 0 (table literal)    chi2N 291.94  best L>0 at  37.1, improvement  0.000  L95: 97.7 (6.17) 92.4 (3.84)
+B s0 centre 0 (table literal)    chi2N 282.24  best L>0 at  36.9, improvement  0.000  L95: 93.7 (6.17) 88.3 (3.84)
+A no run offsets                 chi2N 292.00  best L>0 at  37.4, improvement  0.000  L95: 99.5 (6.17) 94.4 (3.84)
+B no run offsets                 chi2N 284.18  best L>0 at  37.2, improvement  0.000  L95: 95.4 (6.17) 90.1 (3.84)
+A offsets x0.8                   chi2N 282.38  best L>0 at  37.4, improvement  0.000  L95: 96.2 (6.17) 90.8 (3.84)
+B offsets x0.8                   chi2N 277.01  best L>0 at  37.1, improvement  0.000  L95: 92.6 (6.17) 87.1 (3.84)
+A offsets x1.2                   chi2N 279.59  best L>0 at  37.3, improvement  0.000  L95: 93.8 (6.17) 88.3 (3.84)
+B offsets x1.2                   chi2N 276.56  best L>0 at  37.1, improvement  0.000  L95: 90.5 (6.17) 85.0 (3.84)
+A no scale prior                 chi2N 279.45  best L>0 at  37.3, improvement  0.000  L95: 95.1 (6.17) 89.6 (3.84)
+B no scale prior                 chi2N 274.51  best L>0 at  37.1, improvement  0.000  L95: 91.7 (6.17) 86.2 (3.84)
+A eps sigma 1.5                  chi2N 276.40  best L>0 at  37.1, improvement  0.000  L95: 91.9 (6.17) 86.3 (3.84)
+B eps sigma 1.5                  chi2N 275.28  best L>0 at  37.0, improvement  0.000  L95: 90.6 (6.17) 85.0 (3.84)
+A ds x0                          chi2N 282.95  best L>0 at  37.4, improvement  0.000  L95: 93.4 (6.17) 88.0 (3.84)
+B ds x0                          chi2N 278.64  best L>0 at  37.2, improvement  0.000  L95: 90.2 (6.17) 84.9 (3.84)
+A ds x2                          chi2N 274.14  best L>0 at  37.2, improvement  0.000  L95: 98.2 (6.17) 92.7 (3.84)
+B ds x2                          chi2N 269.98  best L>0 at  37.0, improvement  0.000  L95: 94.0 (6.17) 88.4 (3.84)
+A drop s<50                      chi2N 270.75  best L>0 at  37.2, improvement  0.000  L95: 94.7 (6.17) 89.1 (3.84)
+B drop s<50                      chi2N 266.50  best L>0 at  37.0, improvement  0.000  L95: 91.2 (6.17) 85.7 (3.84)
+A drop s<60                      chi2N 190.72  best L>0 at  37.5, improvement  0.000  L95: 108.6 (6.17) 104.1 (3.84)
+B drop s<60                      chi2N 186.35  best L>0 at  37.6, improvement  0.000  L95: 104.2 (6.17) 99.3 (3.84)
+A drop s<70                      chi2N 121.67  best L>0 at  39.0, improvement  0.000  L95: 118.1 (6.17) 112.5 (3.84)
+B drop s<70                      chi2N 117.52  best L>0 at  39.0, improvement  0.000  L95: 113.5 (6.17) 107.7 (3.84)
+A no early                       chi2N 207.38  best L>0 at  37.7, improvement  0.000  L95: 97.6 (6.17) 92.0 (3.84)
+B no early                       chi2N 204.44  best L>0 at  37.5, improvement  0.000  L95: 94.2 (6.17) 88.6 (3.84)
+A no mid                         chi2N 171.88  best L>0 at  37.4, improvement  0.000  L95: 96.1 (6.17) 90.2 (3.84)
+B no mid                         chi2N 167.12  best L>0 at  37.2, improvement  0.000  L95: 91.9 (6.17) 86.1 (3.84)
+A no late                        chi2N 184.73  best L>0 at  20.0, improvement  0.000  L95: 113.0 (6.17) 108.4 (3.84)
+B no late                        chi2N 180.60  best L>0 at  20.0, improvement -0.000  L95: 107.0 (6.17) 101.9 (3.84)
+A only late                      chi2N 99.67  best L>0 at  37.7, improvement  0.000  L95: 99.3 (6.17) 93.4 (3.84)
+B only late                      chi2N 96.57  best L>0 at  37.5, improvement  0.000  L95: 95.0 (6.17) 89.0 (3.84)
+A 120w only                      chi2N 61.24  best L>0 at  37.3, improvement  0.000  L95: 95.9 (6.17) 90.4 (3.84)
+B 120w only                      chi2N 57.07  best L>0 at  37.2, improvement  0.000  L95: 93.4 (6.17) 87.9 (3.84)
+A 18+54                          chi2N 219.83  best L>0 at  36.9, improvement  0.000  L95: 139.8 (6.17) 128.6 (3.84)
+B 18+54                          chi2N 219.83  best L>0 at  36.9, improvement  0.000  L95: 139.8 (6.17) 128.6 (3.84)
+120w level free                  chi2N 275.53  best L>0 at  37.0, improvement  0.000  L95: 90.8 (6.17) 85.2 (3.84)
+168.7
