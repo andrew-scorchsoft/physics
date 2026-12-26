@@ -4,9 +4,10 @@
 
 | Statement | Status |
 | --- | --- |
-| **Theorem A.** If hypothesis (H*) holds for a cap `s`, no star with cap `s` that isn't unstable has `C > C_*(s)`, and only the critical linear star reaches `C_*(s)` | PROVED here, given (H*) |
+| **Theorem A.** If hypothesis (H*) holds for a cap `s`, no star with cap `s` that isn't unstable has `C > C_*(s)`, and only the critical linear star reaches `C_*(s)` | PROVED here by hand, given (H*) |
 | **Theorem B.** (H*) isn't needed when `s < s0`, for some `s0 > 0` | PROVED here, but the argument gives **no explicit `s0`** |
-| **(H*)** for `0 < s <= 1` | NUMERICAL here, with a wide margin (section 8). An interval arithmetic check covers every such cap ([`certificate`](certificate)), but it isn't refereed yet |
+| **(H*)** for `0 < s <= 1` | PROVED by computer, with every rounding error bounded. Two independent programs agree ([`certificate`](certificate)) |
+| **So Theorem A holds for every cap `0 < s <= 1`** | PROVED, computer-assisted |
 
 (H*) concerns linear stars only. It is stated exactly in section 5 and in a form fit for interval arithmetic in section 6. The algebra marked `[id]` is checked by [`scripts/identities.py`](scripts/identities.py).
 
@@ -15,7 +16,7 @@
 - a mode equation "whose coefficients contain no derivative of the density", so the sound speed of the background drops out (Part F, equation F.5);
 - a comparison of each star with the linear star that has "the same values of 2m/r and 4πr²p", followed by path lifting (Part T, section 3; Parts K and P for general stars).
 
-At `s = 1` Maeda's result also reaches further than ours. It covers slow as well as instant conversion at density jumps (Corollaries P.1 and Z.2), and rests on a computer-assisted proof where Theorem A rests on (H\*). For perturbations that follow the star's own `p(eps)`, Maeda assumes `dp/deps` is bounded below near the centre (Corollary V.4), which we don't. What this document adds is the argument for a general cap `s`, in a different variable that seems to need no fitted correction (section 5 proves this near the centre). We opened the record for these points but haven't checked its proof. More in [`LITERATURE.md`](LITERATURE.md).
+At `s = 1` Maeda's result also reaches further than ours. It covers slow as well as instant conversion at density jumps (Corollaries P.1 and Z.2), and like ours it rests on a computer-assisted proof. For perturbations that follow the star's own `p(eps)`, Maeda assumes `dp/deps` is bounded below near the centre (Corollary V.4), which we don't. What this document adds is the argument for a general cap `s`, in a different variable that seems to need no fitted correction (section 5 proves this near the centre). We opened the record for these points but haven't checked its proof. More in [`LITERATURE.md`](LITERATURE.md).
 
 **What Theorem A covers.** Radial perturbations that follow the star's own `p(eps)`, with instant conversion at every density jump. Nothing here covers slow conversion.
 
@@ -437,6 +438,8 @@ The proof of Theorem A uses only `h > 0` and the conclusion of Lemma 9. []
 
 ## 8. Numerical evidence for (H\*)
 
+The proof of (H\*) is in [`certificate`](certificate). This section came first and shows how much room there is.
+
 **NUMERICAL.** Ordinary double precision, not a proof. [`scripts/hypotheses.py`](scripts/hypotheses.py) solves the scaled system for 54 values of `th` at each cap:
 
 | `s` | smallest `h` | `1/(1+3s)` | smallest `c` | smallest `c` where `P <= 0` | smallest `(z-v)/v` |
@@ -449,7 +452,7 @@ The proof of Theorem A uses only `h > 0` and the conclusion of Lemma 9. []
 | 0.6 | 0.357143 | 0.357143 | 0.5000 | 0.5004 | 0.392 |
 | 1 | 0.250001 | 0.250000 | 0.5000 | 0.5005 | 0.408 |
 
-- The worst value of each is at the centre, where it's known exactly. So the numbers suggest `c >= 1/2` and `h >= 1/(1+3s)` everywhere. That is a CONJECTURE.
+- The worst value of each is at the centre, where it's known exactly. So the numbers suggest `c >= 1/2` and `h >= 1/(1+3s)` everywhere. That is a CONJECTURE. The certificate proves only the signs that (H\*) needs.
 - `T1`, divided by `(beta+n^2)(1+K^2)`, stays above 0.31 where `P > 0`.
 - [`scripts/layered.py`](scripts/layered.py) tested Lemmas 6 and 7 directly on random layered stars with density jumps: 300 stars and 1,500 points at each of `s = 0.01, 0.1, 1/3, 0.6, 1`. Neither `Delta >= 0` nor `u >= 0` failed by more than 1e-9.
 - The critical linear stars give `C_* = 0.27073365` at `s = 1/3` and `0.35404249` at `s = 1`, as in G08.

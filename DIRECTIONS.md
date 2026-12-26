@@ -8,7 +8,7 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
-| 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Active | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
+| 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
@@ -73,7 +73,7 @@ What mass and radius would prove that sound beats the 1/3 limit inside a neutron
 If sound inside a star never passes a given speed, how compact can the star be and stay stable?
 
 - **Why it matters:** It would turn a star's measured size and mass into a minimum speed of sound inside it. The answer when sound can reach light speed has already been claimed by Maeda (see C02).
-- **First step:** Done in [G08](PAPERS.md#g08): exact at a cap of 1/3, and within 0.0072 for every cap up to 1. The exact limit for every cap is still open.
+- **First step:** Done in [G08](PAPERS.md#g08): exact at a cap of 1/3, and within 0.0072 for every cap up to 1. D12 then found the exact limit for every cap (R72).
 - **What would kill it:** A stable star above the limit, or an earlier proof for slower sound.
 - **Grows from:** [G07](PAPERS.md#g07), [R23](RESULTS.md#r23), [C02](CLAIMS.md#c02)
 - **Working notes:** [explorations/star-compactness](explorations/star-compactness)
@@ -81,12 +81,12 @@ If sound inside a star never passes a given speed, how compact can the star be a
 <a id="d12"></a>
 ### D12 · Prove the exact limit for every sound speed cap at once
 
-**26 out of 35 · Active**
+**26 out of 35 · Done**
 
 For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity?
 
 - **Why it matters:** Urbano and Veermäe conjectured it in 2018. G08 proved the exact limit only at one third, with a separate computer proof for each cap. One argument for every cap would finish the question.
-- **First step:** Referee the reduction in explorations/all-caps, which turns the conjecture into a sign condition on one family of stars. Then check that condition with interval arithmetic.
+- **First step:** Done in explorations/all-caps. Yes, for every cap up to light speed, if phase changes are fast (R72). Maeda proved the light-speed case first. Still open: slow phase changes at other caps.
 - **What would kill it:** A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof.
 - **Grows from:** [G08](PAPERS.md#g08), [D11](DIRECTIONS.md#d11)
 - **Working notes:** [explorations/all-caps](explorations/all-caps)

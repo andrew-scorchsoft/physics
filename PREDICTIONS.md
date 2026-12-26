@@ -14,6 +14,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P07](#p07) | If gravity is classical, with local noise equally strong at every scale, sodium clusters of a million atomic mass units at 25 m/s should show almost no quantum fringe | ⏳ Waiting | T05-16 |
 | [P08](#p08) | Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow | ⏳ Waiting | R48, R49 |
 | [P09](#p09) | A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure | ⏳ Waiting | R65, R66 |
+| [P11](#p11) | Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30 | ⏳ Waiting | R72 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 
 ## Where results combine
@@ -119,3 +120,15 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Published surveys of starless cores that have dust masses, ammonia temperatures and line widths for the same cores. Pick the cores with narrow lines, so turbulence is small, before looking at which ones show infall.
 - **We'd be wrong if:** A round core with GM/(R s²) above 2.4345 by more than five times its error, using its hottest gas, no sign of infall, and spin, turbulence and magnetic support all measured and too small. That would mean the distances, dust masses or temperatures are wrong, or gravity in clouds isn't Newton's.
 - **Who else would predict it:** Astronomers already use the Bonnor-Ebert limit this way for gas at one temperature, so they'd expect much the same. All we add is that uneven temperature can't rescue a core, as long as the hottest gas is used. A pass would be no evidence for us over them. Dust masses are often uncertain by a factor of about two, so only extreme cores test it.
+
+<a id="p11"></a>
+### P11 · Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Take a star's compactness C = GM/(Rc²). Somewhere inside, the squared speed of sound must reach at least s(C), as a fraction of light's: 0.163 at C = 0.20, 0.25 at 0.2432, 1/3 at 0.2707, 0.465 at 0.30, and 1 at 0.3540. No stable star of ordinary matter passes 0.3540.
+- **Why:** R72, PROVED with computer help. Extra assumptions: general relativity, a perfect fluid, little spin, and phase changes that are fast compared with a star's wobble.
+- **Follows from:** [R72](RESULTS.md#r72)
+- **Where to look:** A star measured by X-ray timing or gravitational waves, compared with a speed of sound worked out some other way, such as heavy-ion collisions or nuclear theory. It needs a compactness above about 0.27 to say more than nuclear models already do. We had already seen PSR J0740+6620 (about 0.245, so at least 0.505 c), so that star is no test.
+- **We'd be wrong if:** On paper: a stable, still star with fast phase changes, whose squared speed of sound stays below s(C) everywhere. In the sky: a compact star whose matter is shown to have slower sound than this. That would point to slow phase changes, dark matter in the core, or gravity that isn't Einstein's.
+- **Who else would predict it:** Anyone who uses general relativity and trusts the 2018 conjecture expects the same, and nuclear models mostly predict faster sound anyway. A pass favours nobody.

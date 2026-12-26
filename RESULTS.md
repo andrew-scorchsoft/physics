@@ -82,6 +82,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R65](#r65) | If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [notes](explorations/critical-cloud) |
 | [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/critical-cloud) |
 | [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
+| [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [notes](explorations/all-caps) |
 
 ## Details
 
@@ -330,8 +331,8 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The same computer-assisted proof at 18 caps, with the upper limits confirmed by a separate program (0.27074 at the lowest cap). A star at or above a value in the table must have faster sound inside than that row allows.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
-- **Used in:** [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14)
+- **Weak point:** R72 now gives the exact limit at every cap, so this is no longer the best we have. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
+- **Used in:** [C02](CLAIMS.md#c02)
 - **Source:** [G08](PAPERS.md#g08)
 
 <a id="r27"></a>
@@ -634,3 +635,14 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Only if the gas has one temperature and one composition. A ball of constant density reaches 5 on average, above 4.06. Two referees caught it. R65 and R66 don't use it.
 - **Source:** [notes](explorations/critical-cloud)
+
+<a id="r72"></a>
+### R72 · ✅ Proved
+
+**Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows.**
+
+- **Why:** This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. Two referees re-derived the hand part.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps.
+- **Used in:** [C14](CLAIMS.md#c14)
+- **Source:** [notes](explorations/all-caps)

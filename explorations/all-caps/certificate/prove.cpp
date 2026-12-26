@@ -152,7 +152,7 @@ Hand steps (identities checked in sym.py and sym16.py). d=derivative in central 
     (da,dy/w) is a multiple of the mode (A,B), so A=0 iff X=0: the end x_e of PROOF.md is the first of Y=0 or Xi=0.
  2. W=P dq-q_tau da=2 s z0 dv omega/q, and omega'=k0X(1-omega)-(g+wE)omega. So W>0 by (i).
  3. H=dm+R dq/(z-v) obeys H_tau=R_m H+R_a|_{q,m} W/(z-v)-R M/(z-v)^2, M=-2 z0 dv(1-omega). eta=H D^2/(2 s z0 dv) obeys eta'=lam eta+sig, with lam, sig regular
-    at D=0. H=O(rho^2) at the centre, so eta is the bounded solution there and eta>=min sig/max(-lam) on the first slice; later slices use the scalar comparison.
+    at D=0, and the formula for c in step 4 extends there by continuity. H=O(rho^2) at the centre, so eta is the bounded solution there and eta>=min sig/max(-lam) on the first slice; later slices use the scalar comparison.
     Hence H D^2>0, i.e. C=R dq-q_tau dm=(z-v)H>0 in the projective sense, on all of S.
  4. c=n (d_a m)/R=n C/(W R)=a q U eta/(omega nu F). All factors are positive, so c>0 on all of S. This contains (I2).
  5. h=1-cP/n=S (z-v)/(R W), S=R da-P dm. For f=S/P, f_tau=R_m f+2n T1 W/(a P^2). f=O(rho^2) at the centre and R_m->3, so the homogeneous part
