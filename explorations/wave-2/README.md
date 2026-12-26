@@ -33,7 +33,7 @@ This is [one scorer's judgement](SCORES.md). The percentages are guesses. Run `p
 
 | | Direction | Chance of a clear answer | Chance it changes what physicists think |
 | --- | --- | --- | --- |
-| 1 | Can non-quantum gravity live with real, quantum matter and still leave empty space quiet? (T05-114 with T05-109, reworded) | 30% | 5% |
+| 1 | Can non-quantum gravity live with real, quantum matter and still leave empty space quiet? (T05-114 with T05-109, reworded) **Done: [it can](../quiet-vacuum/README.md), so this route stays open** | 30% | 5% |
 | 2 | Can gravity be half quantum, even with noise? (T05-31, reworded) | 25% | 5% |
 | 3 | Does non-quantum gravity fit with black hole heat and pulsar timing? (T05-61 with T05-13) | 40% | 4% |
 | 4 | How quiet can any non-quantum go-between be? (T05-116) | 20% | 4% |

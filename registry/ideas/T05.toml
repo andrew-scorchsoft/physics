@@ -1272,7 +1272,7 @@ no_prediction = "The surviving effect is far too small to see."
 
 [[idea]]
 id = "T05-120"
-status = "active"
+status = "done"
 title = "Can non-quantum gravity live with quantum matter and still leave empty space quiet?"
 claim = "Take gravity as a classical field on nearly flat space, with matter an ordinary relativistic quantum field. If the joint evolution obeys relativity and causality and leaves empty space undisturbed, then gravity can't keep any record of matter, even if the noise depends on the matter and has a memory. So classical gravity must either heat empty space or give up exact relativity or causality."
 why = "Noise that appears only where there is matter is the most physical way out left by our results. If quantum matter closes it, non-quantum gravity loses its best remaining hiding place. If not, we'd have the first consistent example we know of."
@@ -1284,3 +1284,22 @@ helps = ["T16", "T17", "T11"]
 spotted_in = "explorations/wave-2/t05-107"
 spotted_by = "independent scorer, wave 2"
 spark = "While scoring T05-114, the scorer saw that flashes tied to ordinary dust seem to allow frame dragging with a silent vacuum, but that a quantum field has no state where such flashes can be switched off locally."
+notes = "explorations/quiet-vacuum"
+verdict = "known"
+outcome = "False as worded: published theories leave empty space alone and still respond to matter. What survives is narrower. If a lasting classical record responds to matter, and chances are linear in the quantum state, then matter placed in empty space can draw energy from outside in some frame. The maths follows from a 1997 theorem of Kuckert. We found no earlier use of it for classical gravity with memory. No useful heating number came out."
+prior_check = "Searched on 26 December 2026 by a separate agent: arXiv, the web, GitHub and Zenodo. Closest: hep-th/9509155 Theorem 2.1, Myrvold 1709.03219, and a December 2026 note by Caponi (Zenodo 25095780). Several older papers couldn't be opened."
+no_prediction = "With a preferred frame the least glow can be zero, and in the one model we worked out it's far too faint to see."
+
+[[idea]]
+id = "T05-121"
+title = "Can one universal rule for quantum outcomes keep empty space quiet?"
+claim = "Suppose gravity follows an average of matter taken on the past light cone, so it adds no noise. If one universal rule, not linear in the quantum state, decides which measurement outcomes happen, and it obeys relativity and causality, then it can't also leave every state of empty space and slow matter free of heating."
+why = "Gravity that follows an average is the best way out left for non-quantum gravity. It only works if something else decides the outcomes. If no quiet rule can, that way closes too. If one can, we'd have a consistent rival to quantum gravity to test."
+first = "Read 2506.17149, 2611.24227 and 2611.31247 in full and write down what rule they use for outcomes. Then try the simplest state-dependent rule on two entangled detectors and look for faster-than-light signals or heating."
+kill = "A published or explicit rule that is relativistic, causal and universal, and heats nothing."
+closest = "2506.17149, 2611.24227 and 2611.31247 (opened by the escape agent) leave the quantum field version unfinished. 2608.26474 discusses state-dependent collapse. Not searched properly yet."
+spotted_in = "explorations/quiet-vacuum"
+spotted_by = "escape agent, T05-120"
+spark = "The no-go for quiet classical records fails for gravity that follows an average, but it applies again to any linear law that picks the outcomes. That leaves only laws that depend on the state."
+descendant = true
+helps = ["T16", "T11"]
