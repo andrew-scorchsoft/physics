@@ -623,3 +623,18 @@ helps = ["T05", "T18"]
 spotted_in = "explorations/price-of-conspiracy"
 spotted_by = "session agent, 26 December 2026"
 spark = "For one CHSH pair the common-cause price is nearly double, so either the gap fades with many copies, as the entanglement anomaly does, or causal structure has a lasting price."
+
+[[idea]]
+id = "T11-104"
+status = "active"
+title = "A one-run Bell test that needs only Clifford operations"
+claim = "Two players share n entangled qubit pairs. Each measures a random set of n commuting Pauli products, and the two sets share m of them. Quantum players always agree on the shared ones. Classical players agree with chance at most 2^-m plus about 4 times 2^-((n-m+1)/2), at every size."
+why = "The many-copy limit in T11-102 needs unrealistic measurements. This would bring large evidence per run down to tens of pairs, with operations that quantum computers already do."
+first = "Bound the average of one state picked from every stabiliser basis, using the exact fourth moment of stabiliser states. Check it by brute force for one, two and three qubits."
+kill = "A choice of one state per stabiliser basis whose average has purity above the bound, for two or three qubits. Or an earlier paper with the same game."
+closest = "unsearched so far. Magic square repeated many times is the obvious rival."
+descendant = true
+helps = ["T18", "T05"]
+spotted_in = "explorations/price-of-conspiracy"
+spotted_by = "session agent, 26 December 2026"
+spark = "DEAD-ENDS.md there drops this game because a second-moment bound was too weak. The fourth moment is strong enough, because one fixed state per basis can't line up with many Pauli products at once."
