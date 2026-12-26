@@ -111,7 +111,7 @@
 - **The question:** Pulsars slow down steadily but sometimes jump to a faster spin. The jump is thought to come from frictionless neutrons in the crust. The crust's lattice may drag most of them along, leaving too little spin stored, so must the core be involved too?
 - **In the authors' words:** "there is no need to invoke the core superfluid" ... "However, this is an open problem, and more detailed work has to be done" [2007.05116](https://arxiv.org/abs/2007.05116) (2020), Pulsar glitch and glitch crisis.
 - **What would settle it:** An agreed calculation of how strongly the crust lattice drags the neutrons, compared with the measured glitches of pulsars such as Vela.
-- **Is it still open?** 2612.39276 finds that about 90% of crust neutrons can flow freely once a missing effect is included, up from under 10%. It is a recent preprint, and the comparison with glitches is still to be done. Looked on 2026-12-26.
+- **Is it still open?** Recent calculations, summarised in 2612.39276, find that over 90% of the unbound crust neutrons can flow freely once a missing effect is included, up from under 10%. An agreed comparison with measured glitches was not found. Looked on 2026-12-26.
 - **Later papers opened:** [2503.21635](https://arxiv.org/abs/2503.21635), [2605.25600](https://arxiv.org/abs/2605.25600), [2612.39276](https://arxiv.org/abs/2612.39276)
 
 <a id="q0686"></a>

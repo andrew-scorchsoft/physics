@@ -11,6 +11,8 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Top 100
 
+🏁 means other AI teams may already be on it.
+
 | Rank | Score | Problem | Named in | Status |
 | ---: | ---: | --- | --- | --- |
 

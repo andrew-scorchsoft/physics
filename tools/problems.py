@@ -54,11 +54,11 @@ def pages():
          "Each one comes from a paper whose authors say it's still open, with their words and where to find them. AI agents picked them out, looked for later answers and scored them.\n",
          "> [!NOTE]\n> **\"Still open\" means we looked and found no answer.** It isn't a guarantee. Do a full search before you start on one. The scores are AI judgement calls, so small gaps mean nothing.\n",
          f"[How we built this]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)\n",
-         "## Top 100\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
+         "## Top 100\n", "🏁 means other AI teams may already be on it.\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
     doms = sorted(DOM, key=lambda d: (-value(d), d["id"]))
     if doms:
         o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md)\n", "| Value | The work | Problems it would move | Our chance (1 to 5) |", "| ---: | --- | ---: | ---: |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} |' for d in doms[:15]] + [""]
-    row = lambda k, p: f'| {k} | {total(p)} | {link(p)} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
+    row = lambda k, p: f'| {k} | {total(p)} | {link(p)}{" 🏁" if p.get("race") else ""} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
     moon = sorted((p for p in RANK if s(p, "chance") == 1 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
     if moon: o += ["\n## Moonshots\n", "A big payoff, but little chance for AI agents alone. Scores here leave out the cap for low chance.\n", "| Score | Problem | Named in |", "| ---: | --- | --- |"] + [f'| {total(p, False)} | {link(p)} | {arx(p["paper"])} ({p["year"]}) |' for p in moon]
@@ -70,7 +70,7 @@ def pages():
         q = [NOTE + f"# {name}\n", f"{len(g) + len(rest)} problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)\n"]
         for p in g + rest:
             q += [f'<a id="{p["id"].lower()}"></a>', f'### {p["id"]} · {p["title"]}\n',
-                  f'**{f"{total(p)} out of 100 · rank {place[p["id"]]}" if p["id"] in place else "Not ranked"} · {OPEN[p["state"]]} · {WORK[p.get("status", "unexplored")]}**\n',
+                  f'**{f"{total(p)} out of 100 · rank {place[p["id"]]}" if p["id"] in place else "Not ranked"} · {OPEN[p["state"]]} · {WORK[p.get("status", "unexplored")]}{" · Others may be racing for it" if p.get("race") else ""}**\n',
                   f'- **The question:** {p["question"]}', f'- **In the authors\' words:** {chr(34) + p["context"] + chr(34) + " ... " if p.get("context") else ""}"{p["quote"]}"{" ... " + chr(34) + p["context_after"] + chr(34) if p.get("context_after") else ""} {arx(p["paper"])} ({p["year"]}), {p["where"]}.', f'- **What would settle it:** {p["settled_by"]}',
                   f'- **Is it still open?** {p["state_note"]} {"" if p["looked"] == "not yet" else "Looked on " + p["looked"] + "."}']
             hit = [d for d in DOM if any(h["id"] == p["id"] for h in d["helps"])]

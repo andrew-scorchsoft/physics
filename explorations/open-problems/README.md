@@ -11,6 +11,12 @@
 5. **Score.** Agents that didn't pick the problem score it, using [a rubric](../../registry/problem_rubric.toml) written before any scoring.
 6. **Look for dominoes.** Which single piece of research would move the most problems at once? See below.
 
+## Problems others may be racing for
+
+While checking for later answers, we found several well-known problems that had been settled within the last few weeks, some by AI or with a computer-checked proof. They had something in common: a clean yes-or-no question that needs no outside knowledge. That's also what our rubric likes best.
+
+So the scorers mark problems like that as **likely to be raced for**. It doesn't change the score. It's a warning to search again on the day you start, and to prefer a problem that needs several fields or many papers joined up, where fewer people are looking.
+
 ## Dominoes
 
 Andrew suggested this one. Some problems share a root, so one result could settle or help with many of them. That's better value than the best single problem on its own.

@@ -905,7 +905,7 @@ cites = 165
 settled_by = "A finite definition with a worked calculation linking states from different symmetry families."
 also = []
 state = "open"
-state_note = "Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; the review 2503.10753 still lists it as open."
+state_note = "Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; nothing goes beyond the source review 2503.10753."
 looked = "2026-12-26"
 latest = ["2503.10753"]
 

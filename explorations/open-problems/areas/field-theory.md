@@ -608,7 +608,7 @@
 - **The question:** Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?
 - **In the authors' words:** "live within the same conformal family; the extension to a larger family of CFT states is still an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Circuits in the conformal group in d 2 sec.cft.
 - **What would settle it:** A finite definition with a worked calculation linking states from different symmetry families.
-- **Is it still open?** Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; the review 2503.10753 still lists it as open. Looked on 2026-12-26.
+- **Is it still open?** Searched for complexity between different conformal families and in interacting field theories. No finite definition with a worked example was found; nothing goes beyond the source review 2503.10753. Looked on 2026-12-26.
 - **Later papers opened:** [2503.10753](https://arxiv.org/abs/2503.10753)
 
 <a id="q0844"></a>
