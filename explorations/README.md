@@ -18,6 +18,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [all-caps](all-caps) | The most compact stable star, for every limit on the speed of sound | Done. A computer-assisted proof of a 2018 conjecture, checked by AI |
 | [price-of-conspiracy](price-of-conspiracy) | What it costs to fake a Bell test with hidden variables that know the settings | Done. Two theorems, refereed by AI, and [a paper](../papers/foundations/foundations-01) |
 | [geometric-unity](geometric-unity) | Two quick checks on matter living on the space of all metrics | Two questions logged |
+| [plasma-shear](plasma-shear) | Whether hot gluons lose energy the way a black hole does | Closed. A loose cap on viscosity, too weak to test gravity models |
 
 ## Start a new one
 

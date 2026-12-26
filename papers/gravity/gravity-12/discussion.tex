@@ -19,6 +19,9 @@ The rigorous distinction for their smooth and analytic replacements
 uses the common ratio bound, independent of these integrations.
 
 \paragraph{A two-setting timing design.}
+The secant estimate below is Mohsenvand's~\cite{camera}. Equation (184)
+there uses it at prescribed work settings, and (180) bounds its reciprocal.
+We add this choice of the first setting.
 For a fixed small error, put $\ell=H\log(1/\epsilon)$.
 Once $L>\ell+4H$, use $s_1=\ell+\sqrt{H(L-\ell)}$ and $L$.
 The estimate is $C_0$ times the secant slope. If
@@ -50,16 +53,48 @@ This explains why the finite-sample floor in \eqref{eq:sample_rate}
 does not follow from smoothness of a single solution.
 
 \paragraph{Relation to previous work.}
-Mohsenvand~\cite{camera} asks about stable charged profiles and the
-precision of finite observations. Our work concerns an idealised
-inverse timing experiment. It leaves the sharp geometric ceiling
-and trial counts in that paper open. Yan et al.~\cite{yan} reconstruct
+Mohsenvand~\cite{camera} already has several of the main ideas for
+optimised work. Sections XVIII and XIX of that paper show that any finite
+exact record allows arbitrarily small horizons if the potential may vary,
+and equation (150) gives the sharp two-sided area interval under a horizon
+curvature bound. Section XXII gives a two-reading area
+estimate with an exponential bias and a reading-error term, equation (180),
+and converging two-sided intervals, equations (181)--(186). Equation (187)
+gives uncharged
+Einstein--scalar exteriors with two different areas, in the ratio
+$4^{1/3}\simeq1.59$, whose work curves agree exactly up to any chosen time.
+Those exteriors need different potentials. Section XXIII then uses two
+neutral scalars and one fixed smooth action. Its solutions come arbitrarily
+close to Schwarzschild in any finite set of readings, while their area
+density tends to $e^{-1/2}\simeq0.61$ of the Schwarzschild value. So neither
+a common action nor a finite-record ambiguity begins with us, and those
+gaps are much larger than ours. That paper also notes that a thermometer
+would separate its cases. The same holds here, since
+$\mathcal A_h=g/(4\pi T)$.
+
+For frequency data, Section XX gives smooth geometries with area fractions
+0.53 and 0.70 that share the mass, the temperature and one response
+combination. It also gives a two-sided range when the lapse exponent is
+constant and the temperature is known. Our interval~\eqref{bracket} needs neither, but
+assumes a bound on $q_h$.
+
+Section XXIII also shows that every nonconstant neutral scalar profile,
+with a massless vacuum, fast falloff and fixed zero sources, has a growing
+radial mode. Section XXV asks what replaces that restriction in a charged
+theory with stable profiles. We take up part of that question. For
+optimised work we add
+charged pairs that agree exactly on the chosen list, share one analytic
+action and pass the linear mode tests, and the sampling rates of
+Section~\ref{sec:timing}. Unlike the action of Section XXIII, ours may
+depend on the list. Our single prescribed pulse is a different
+experiment. Its interval needs no optimisation, but its bias falls only as
+$d^{-2}$. We leave the sharp geometric ceiling
+and trial counts in~\cite{camera} open. Yan et al.~\cite{yan} reconstruct
 selected metrics from shear viscosity data. Fan and Yang~\cite{fan}
 study inversion of probe correlators with truncation and noise.
 Finite spectral interpolation is underdetermined in much broader
-settings~\cite{fei}. Our contribution is to realise the simultaneous
-constraints inside a common classical action with strict mode tests,
-and to bound what a different probe design can recover. The radial flow
+settings~\cite{fei}. Our contribution is to meet strict linear stability tests at nonzero
+charge, and to bound what a different probe design can recover. The radial flow
 and horizon formula are known~\cite{il}. Equation~\eqref{bracket}
 uses a cancellation between two finite scales. The single-pulse result
 bounds normalised dissipation on both sides, using the spectral minimum
@@ -67,6 +102,13 @@ and this cancellation. It complements the single-trial upper bound on
 area from the minimum raw work in \cite{camera}. Estimates of transport
 from a thermal operator expansion in specific models~\cite{rat} are
 compatible with the worst-case examples here.
+
+\paragraph{Changes in version 2.}
+Version 1, also dated 26 December 2026, cited~\cite{camera}
+without saying that it already contains the results listed above. This
+version adds that credit here, in the abstract, in Sections~\ref{model}
+and~\ref{summary}, and beside the timing design. It also says more plainly
+that temperature separates the states. No theorem, proof or number has changed.
 
 \paragraph{Reproducibility and disclosure.}
 The \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/explorations/stable-shear}{archived proof supplement}
@@ -102,7 +144,7 @@ admits a comparable pair remains open.
 {\small
 \begin{thebibliography}{99}\setlength{\itemsep}{2pt}
 \bibitem{il} N. Iqbal and H. Liu, \emph{Universality of the hydrodynamic limit in AdS/CFT and the membrane paradigm}, \arx{0809.3808}.
-\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XVIII, XX and XXII--XXV, Appendix E.
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XVIII--XX and XXII--XXV, Appendices D and E.
 \bibitem{g04} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-04}{\emph{Two black branes, one shear response}}, Gravity 04, research draft (2026).
 \bibitem{g09} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-09}{\emph{What can finite shear readings tell us about a horizon?}}, Gravity 09, research draft (2026).
 \bibitem{jrr} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein-Maxwell-scalar black holes}, \arx{1909.04049v2}.

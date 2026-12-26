@@ -1,12 +1,24 @@
 # How much horizon entropy can shear measurements reveal?
 
-**Gravity 12 · 26 December 2026 · Research draft for review**
+**Gravity 12 · Version 2, 26 December 2026 · Research draft for review**
 
 [Read the paper](horizon-entropy-from-shear.pdf) · [Single-pulse calculation](pulse.py) · [Frequency calculation](probes.py) · [Supporting proofs and exact checks](../../../explorations/stable-shear)
 
 A black brane is an idealised black hole with a spatially extended horizon. We work per unit transverse area. In these models the entropy density is proportional to the horizon area density. Imagine applying a small shear at the boundary and recording the energy dissipated. How much of the entropy could that tell you?
 
 **The choice of experiment matters.** Two charged branes can agree in mass, charge, chemical potential and every entry on a preselected finite list of early optimised work readings, yet differ in entropy density by 3.0689%. We construct such a pair for each list in the specified window. One sufficiently long prescribed strain ramp separates these same states.
+
+> [!IMPORTANT]
+> **What changed in version 2.** Version 1 didn't say how much of this was already in [Mohsenvand's paper](https://arxiv.org/abs/2612.01537). Its Sections XVIII to XXIII already have:
+> - horizons with different areas that finite shear readings can't tell apart, with gaps of about 59% and 65% (and as large as you like if the theory may vary)
+> - one fixed theory, with two neutral scalars, that contains such examples
+> - two-sided area estimates from finite readings, including the two-reading estimate in our Section 10
+> - frequency readings that leave the area uncertain, even at a known temperature
+> - the remark that a thermometer would settle it
+>
+> The finite-pulse examples there have no charge, and it shows that every one with a varying scalar field is unstable. It then asks what happens in a charged theory with stable states. We take up part of that, along with the single fixed pulse, the frequency results and the sampling limits. No theorem, proof or number has changed. [Version 1](horizon-entropy-from-shear-v1.pdf) is kept for the record.
+
+**Temperature settles the question.** In these models the entropy follows from the temperature and the quantities we assume are known. The ambiguity is only there because temperature is left out.
 
 ## The measurement to try
 
@@ -69,6 +81,6 @@ The code reports floating-point endpoints. The separation test itself uses exact
 - Separate AI readers checked the spectral variation, continuation, endpoint expansion, local shooting and timing arguments. A reader given only the finite-pulse question independently derived the spectral comparison and leading fixed-shape optimum. Another checked the proof allowing the shape to vary with duration. A further read checked the final cosine constant and error threshold.
 - [probes.py](probes.py) compares the canonical wave with the radial admittance, checks a solvable example and tests charged profiles. [pulse.py](pulse.py) checks spectral weights, their second moments, the rational decision threshold and the Reissner–Nordström response. It compares quadrature along real frequencies against a separate imaginary-frequency calculation at two cutoffs. These are cross-checks of parts of the paper. No specialist has reviewed it.
 - We searched arXiv, the web and indexed GitHub pages on 26 December 2026 for finite-time shear reconstruction, transport bounds at nonzero frequency, horizon area from work, Weyl asymptotics, truncated spectral problems and minimax extrapolation. We found no earlier example combining the common analytic action, stability tests, matched work and spectral data and a controlled opposite bound from a prescribed finite cosine ramp. This is a targeted search. The ingredients have substantial precedents.
-- [Mohsenvand, sections XVIII and XX and Appendix E](https://arxiv.org/html/2612.01537v2) gives the optimised work identity, a one-sided area comparison, the two-exponential pulse interpretation and truncation. The new claims to examine most closely are the **opposite** bound with $q_h$ controlled, the strict real-frequency minimum, its use for a compact cosine ramp and the leading infimum for normalised work. [Iqbal and Liu](https://arxiv.org/abs/0809.3808) give the horizon transport law. [Yan et al.](https://arxiv.org/abs/2004.12112) and [Fan and Yang](https://arxiv.org/abs/2511.12886) study metric reconstruction. See the paper for the differences in hypotheses and data.
+- [Mohsenvand, sections XVIII and XX and Appendix E](https://arxiv.org/html/2612.01537v2) gives the optimised work identity, a one-sided area comparison, the two-exponential pulse interpretation and truncation. Sections XXII and XXIII give the finite-record examples and intervals listed at the top of this page. The new claims to examine most closely are the **opposite** bound with $q_h$ controlled, the strict real-frequency minimum, its use for a compact cosine ramp and the leading infimum for normalised work. [Iqbal and Liu](https://arxiv.org/abs/0809.3808) give the horizon transport law. [Yan et al.](https://arxiv.org/abs/2004.12112) and [Fan and Yang](https://arxiv.org/abs/2511.12886) study metric reconstruction. See the paper for the differences in hypotheses and data.
 
 The most consequential open check is to test the bounds in a fixed model with an independently established microscopic interpretation. A violation of the lower dissipation inequality would require revisiting the shear equation, source calibration or geometric assumptions. We have no observed violation.

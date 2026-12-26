@@ -106,6 +106,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R81](#r81) | With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 | [R92](#r92) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
+| [R93](#r93) | If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/plasma-shear) |
 
 ## Details
 
@@ -813,7 +814,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed.
+- **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed. Larger gaps were already known for uncharged examples, where the states with scalar matter are unstable (Mohsenvand 2612.01537v2, Sections XVIII to XXIII). What we add is charge with linear stability.
 - **Source:** [notes](explorations/stable-shear)
 
 <a id="r74"></a>
@@ -863,7 +864,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows.
+- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows. Mohsenvand (Section XX) already has an uncharged example that one frequency combination can't settle, even at fixed temperature.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r79"></a>
@@ -883,7 +884,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm.
+- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r81"></a>
@@ -893,7 +894,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption.
+- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption. The two-reading estimate itself is Mohsenvand's (equations 180 and 184). We add the matching limits.
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r92"></a>
@@ -904,3 +905,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Field noise and its kicks on matter have a floor set only by gravity's pull. A blind agent derived it, and two referees checked it with their own code. The theory's authors count on changing strength as a way out.
 - **Weak point:** Known in substance (1706.01856, 2109.14980). Nobody has tested gravity inside nuclei, so it can be read as gravity fading below a few picometres. It also fails if gravity drags on matter or its noise is linked to its kicks.
 - **Source:** [notes](explorations/ligo/running)
+
+<a id="r93"></a>
+### R93 · 🔢 Numerical
+
+**If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it.**
+
+- **Why:** A linear programme searches every allowed spectrum at once, and a simpler bound at single points agrees with it. Simple gravity models always follow the no-peak pattern, by a short energy argument.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Assumes at least 70% of the free-gluon background above ten times the temperature. Error correlations aren't published. Comparing gravity models with this kind of data isn't new (Kajantie et al. 1302.1432).
+- **Source:** [notes](explorations/plasma-shear)
