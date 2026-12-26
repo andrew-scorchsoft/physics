@@ -12,8 +12,17 @@ def cov(iv,a,b):
     for l,h in sorted(iv):
         if l<=x: x=max(x,h)
     return x>=b
+if len(sys.argv)==3:
+    case, result = sys.argv[1:]
+    if case not in T:
+        raise SystemExit(f"Unknown case or missing archived configuration: {case}")
+    T = {case: T[case]}
+elif len(sys.argv)!=1:
+    raise SystemExit("usage: cover.py [case output]")
+if not T:
+    raise SystemExit("No coverage checks found")
 for c,(C0,P,Jv,J0,c1) in sorted(T.items()):
-    A=[l.split('| args: ')[1].split() for l in open(f'out{c}.txt') if 'CERTIFIED' in l and 'args' in l]; A=[[0.]+[float(q) for q in a[1:]] for a in A]; r=[]
+    A=[l.split('| args: ')[1].split() for l in open(result if len(sys.argv)==3 else f'out{c}.txt') if 'CERTIFIED' in l and 'args' in l]; A=[[0.]+[float(q) for q in a[1:]] for a in A]; r=[]
     m=lambda k,s=None:[a for a in A if a[1]==k and (s is None or a[2]==s)]
     one=m(1); r.append(('I',all(a[3]<=C0 and a[4]>=4/9 for a in one) and cov([(a[5],a[6]) for a in one],0,4/3)))
     for s,lo,hi in P: r.append((f'II{s}',any(a[3]<=lo and a[4]>=hi and a[5]<=.1 and a[6]>=3*(C0 if s==0 else c1) for a in m(2,s))))
@@ -27,3 +36,5 @@ for c,(C0,P,Jv,J0,c1) in sorted(T.items()):
     for k in (4,5): r.append((k,cov([(a[11],a[12]) for a in m(k) if a[3]<=0 and a[4]>=2/3 and a[5]<=0 and a[6]>=.1],Cm,C0)))
     r.append(('3',cov([(a[3],a[4]) for a in m(3) if a[5]+a[13]*(a[4]-a[3])/2/a[7]<=0 and a[14]<=.05 and a[6]-a[13]*(a[4]-a[3])/2/a[7]>=1],0,Jv)))
     print('case',c,'tiles',len(A),'ALL COVERED' if all(q[1] for q in r) else r)
+    if not all(q[1] for q in r):
+        raise SystemExit(f"Coverage failed for {c}")
