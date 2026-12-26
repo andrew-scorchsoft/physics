@@ -17,3 +17,15 @@ All times UTC, 26 December 2026, from file timestamps. Agent: the moonshot agent
 - 14:22 Second literature search, with the final claim. Found Liu's preprint (Zenodo 24076219), which tests the other version of area steps and points at the same tension we quantify. Credited in the README.
 - 14:24 A plan to use quieter sources died on one line of arithmetic (10^74 quanta). See DEAD-ENDS.md.
 - Stopped before the on-source run, as agreed. It needs a different agent.
+
+## After the referee's report
+
+- 14:35 Referee's report received. Two headline claims failed: Theorem 2 needed an unstated line at zero area change, and the "2.7 to 20.7" exclusion ignored depth and the wider published widths. Both agreed and marked FALSE as worded.
+- 14:42 `scripts/zero_line.py` run. The missing line isn't a detail: with evenly spaced levels and a coordinate of finite strength, the wave must start back by `T/2`. Written up as Theorem 4. Our numbers without the line (0.717 and 0.696 at 8 pi) match the referee's 0.72 and 0.70, by a separate method.
+- 14:38 to 14:46 Third literature search. Opened 2112.10109, 2411.05645, 2507.18709, 2507.16911 (first page only), 2511.06536 (abstract and introduction) and Zenodo 24970465 (abstract and section list), and reread section 3 of 2612.07567. Fahn and Pesci (2507.18709) already argue that an area gap keeps soft waves out of a horizon, so that ingredient isn't ours. Credited.
+- 14:46 `scripts/depth_map.py` run. Depth is now a variable.
+- Three small differences from the referee, none of which rescues an old claim:
+  - They put the lower edge at "about 4". With the least favourable width we read off 1909.01254 (F = 5.5) and the 7.7% limit, `alpha = sqrt(2 pi * 9 pi * 5.5 / (20 ln(1/0.077))) = 4.37`. We quote 4.4.
+  - They put the edge at Planck depth at "about 31", using the paper's rounded 292 ms. The paper's own formula gives 292.7 ms, so `alpha = 248.5/(300 - 292.7) = 34`. The edge is only 7 ms from the end of the search, so neither figure is firm.
+  - They say that if the steps belong to the whole hole "the claim stands". The timing does, but Corollary 5 shows the hole must then change far outside a Planck length.
+- 14:48 `verify.py` passes. README, PROOF and DEAD-ENDS updated. No new hidden event opened. `tester/` and `results/on_source.json` not opened.

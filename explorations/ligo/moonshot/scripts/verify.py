@@ -1,7 +1,7 @@
-"""Reruns the main numbers in under a minute. Needs numpy, scipy and mpmath. No detector data, no network."""
+"""Reruns the main numbers in about a minute. Needs numpy, scipy and mpmath. No detector data, no network."""
 import csv, os
 import numpy as np
-import comb, kerr_ladder as K, ladder, hawking_check
+import comb, kerr_ladder as K, ladder, hawking_check, zero_line, depth_map
 
 bad = 0
 def check(name, ok, note=""):
@@ -11,9 +11,22 @@ rows, r = K.main(); t = {x[0]: x for x in rows}
 check("spacing: first law matches the exact level formula", all(abs(K.spacing(a, K.CHI)/K.spacing_from_levels(a, K.CHI) - 1) < 1e-9 for _, a in K.ALPHAS))
 check("8 pi delay is 9.89 ms", abs(r["T8"] - 9.886) < 0.01, f"{r['T8']:.3f}")
 check("published window covers alpha 0.83 to 20.7", abs(r["a_lo"] - .828) < .01 and abs(r["a_hi"] - 20.70) < .02)
-worst = {n: np.exp(-4*np.pi*1.5*x[4]) for n, x in t.items()}
-check("4 ln 2 still exceeds the weakest per-delay limit (0.077) in the worst case", worst["4 ln 2"] > 0.077, f"{worst['4 ln 2']:.3f}")
-check("8 pi returns at least 0.75 in the worst case", worst["8 pi"] > 0.75, f"{worst['8 pi']:.3f}")
+
+d, q = depth_map.main(); d = {x[0]: x for x in d}
+check("depth: a Planck-length surface has a round trip near the published 292 ms", abs(q["planck_round_trip"] - 292) < 1.5, f"{q['planck_round_trip']:.1f}")
+check("depth: at Planck depth no named step up to 8 pi is excluded", not any(d[n][-1] for n in ("4 ln 2", "4 ln 3", "8 ln 2", "4 pi", "8 pi")))
+check("depth: at Planck depth, exclusion starts near a step of 34", abs(q["step_excluded_at_planck_depth_above"] - 34.1) < .5)
+check("widths: 4 ln 2 is above the limit with 2007.13761 and below it with 1909.01254", d["4 ln 2"][3] > .077 and max(d["4 ln 2"][4:7]) < .059, f"{d['4 ln 2'][3]} and {d['4 ln 2'][4:7]}")
+check("widths: 4 ln 3 is above the limit with both, just", min(d["4 ln 3"][3:7]) > .077, f"{min(d['4 ln 3'][3:7])}")
+check("whole hole: Planck depth needs steps below 0.85 (0.42 with no zero line)", abs(q["whole_hole_planck_max_step"] - .849) < .01 and abs(q["whole_hole_planck_max_step_no_zero_line"] - .424) < .01)
+
+z, zr = zero_line.main(); zr = {(x[0], x[1]): x[2:] for x in zr}
+check("Theorem 4a: K(T-t) = -K(t)* on 120 random ladders", z["identity"] < 1e-10, f"{z['identity']:.1e}")
+check("Theorem 4c: totals back by T/2 are at least 1/3", min(z["bounded comb: total |return| by T/2, by T"][0], z["smallest found, 12 starts"][0]) > 1/3, f"smallest found {z['smallest found, 12 starts'][0]:.3f}")
+check("Theorem 4d: odd lines return nothing before T/2, then all of it", z["odd lines only: total |return| before T/2, just after"][0] < 1e-9 and abs(z["odd lines only: total |return| before T/2, just after"][1] - 1) < .01)
+check("no zero line, 8 pi: matches the referee's 0.72 and 0.70", abs(zr["8 pi", "zero line absent"][0] - .72) < .01 and abs(zr["8 pi", "zero line absent"][1] - .70) < .01)
+check("zero line present: nothing before T", zr["8 pi", "zero line present"][0] < .005)
+check("escape: a slow pair with delta T = 0.3 restores the ordinary behaviour", zr["8 pi", "absent, slow pair at delta T = 0.3"][0] < .02)
 
 rows, rep = comb.main()
 for x in rows:
@@ -23,8 +36,8 @@ check("counterexample: same absorption, delays 0, 1, 5, 50", rep["absorption ide
 for k in ("energy: sum r_n^2, 1-mean(A)", "autocorrelation lag 1, -A_1", "Jensen bound, outer r_0"): check(k, abs(rep[k][0] - rep[k][1]) < 1e-9)
 
 L = ladder.main()
-check("harmonic ladder: a strong drive changes nothing", all(abs(x[4] - 1) < 1e-3 for x in L if x[0] == "harmonic"))
-check("random ladder: moving 2 levels kills the return", all(abs(x[4]) < 0.3 for x in L if x[0] != "harmonic" and x[2] > 1.5))
+check("harmonic ladder: a strong drive changes nothing (an identity)", all(abs(x[4] - 1) < 1e-3 for x in L if x[0] == "harmonic"))
+check("random links: after 2 levels the return no longer matches the original", all(abs(x[4]) < 0.3 for x in L if x[0] != "harmonic" and x[2] > 1.5))
 h, p = hawking_check.rate(); fit = K.alpha_crit(0)*K.kappa(0)/(8*np.pi); q = sum(h.values())/fit
 check("our zero-spin Hawking rate is 1.40 times the published fit", abs(q - 1.395) < .02, f"{q:.3f}")
 

@@ -4,7 +4,8 @@ G = c = 1, times in units of the remnant mass unless a name ends in _ms.
 Inputs that aren't ours, with the paper and place we read them:
   M_f = 67.93 Msun (detector frame), chi = 0.6725   arXiv:2610.12429, SM section I
   |R| < 0.059 at 90% for delays 12 to 300 ms         arXiv:2610.12429, eq. (7)
-  Gamma/spacing = alpha_crit(chi)/alpha              arXiv:2007.13761, eq. (6)
+  LEVEL width/spacing = alpha_crit(chi)/alpha        arXiv:2007.13761, eq. (6)
+Other published widths and the ladder's depth are in depth_map.py.
 """
 import csv, os
 import numpy as np
@@ -64,7 +65,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "alpha_table.csv"), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["alpha", "value", "T_over_M", "T_ms", "hawking_width_over_spacing",
+        w.writerow(["alpha", "value", "T_over_M", "T_ms", "level_width_over_spacing",
                     "return_amplitude", "return_amplitude_worst_case", "inside_published_window"])
         w.writerows(rows)
     T8 = delay(8*np.pi, CHI)*ms

@@ -1,12 +1,19 @@
 # What an evenly spaced ladder sends back
 
-**Status: PROVED under the stated assumptions.** Written and checked by one AI agent, not yet refereed. `scripts/comb.py` tests the results with a time-domain simulation that never uses the formulas below.
+**Status, revised 26 December 2026 after a [referee's report](REFEREE.md).**
+
+- Theorem 2 and Corollary 3 are **PROVED only if the comb includes a line at zero area change (`w = m Omega`) as strong as the others.** For evenly spaced levels coupled through a bounded coordinate that line has zero strength, and part of the wave then comes back before T.
+- Our first version said "PROVED under the stated assumptions" and never stated that one. That claim is **FALSE** as it stood.
+- Theorem 4 and Corollary 5 are new since the report. They turn the gap into a result. **PROVED** under their stated assumptions, but no second agent has checked them yet.
+
+`scripts/comb.py` tests Theorem 2 in the time domain, but it puts the zero line in by hand, which is why it missed the gap. `scripts/zero_line.py` tests Theorem 4.
 
 ## Set-up
 
 - A one-way wave channel ends at a horizon surface. The incoming wave is `b(t)` and the returned wave is `o(t)`. The surface feels the force `F = b + o` and moves with the flow `V = b - o`, in units where the channel has impedance 1.
 - The response is linear and causal: `V(t) = integral of Y(t - t') F(t') dt'`, with `Y = 0` for negative times.
 - **Ladder assumption.** Every transition the wave can drive has a frequency `m*Omega + n*D`, with `n` a whole number. For area steps of `alpha` at fixed change in spin, the first law gives `D = alpha*kappa/(8 pi)`.
+- **Zero-line assumption** (Theorem 2 and Corollary 3 only). The line at `n = 0`, where the area doesn't change, is there and is as strong as the others. Theorem 4 shows what this costs.
 - **Coherence assumption.** Each line's coherence decays at the same rate `g`. (`g = 0` is the ideal ladder.)
 
 Write `T = 2 pi/D`, `rho = exp(-g T)` and `z = exp(i (omega - m*Omega) T)`. In time, `z` means "wait `T` and turn the phase by `m*Omega*T`".
@@ -23,7 +30,9 @@ This is the same recurrence that Zhang and Liu prove for boosts of an evenly spa
 
 ## Theorem 2: swallow everything until T, then give it all back
 
-Suppose a sharp pulse sent in at time 0 returns nothing before time `T`. Then the whole returned signal is one pulse, at `T`, of size `rho`:
+This is close to a one-port version of a known result in optics: a matched comb of atomic lines takes in a pulse and gives it back after `2 pi`/spacing ([0805.4164](https://arxiv.org/abs/0805.4164), [1004.2469](https://arxiv.org/abs/1004.2469)).
+
+Suppose a sharp pulse sent in at time 0 returns nothing before time `T`. (Theorem 4 shows this needs the zero-line assumption.) Then the whole returned signal is one pulse, at `T`, of size `rho`:
 
 `R(omega) = -rho exp(i (omega - m*Omega) T)`.
 
@@ -47,6 +56,70 @@ The prompt pulse has size `|r0|`, and the first delayed one has size `rho (1 - r
 
 For an ideal ladder, `x = 0.618`. For wide lines it tends to `rho`. QED
 
+## Theorem 4: without the zero line, the wave starts back by T/2
+
+An ordinary horizon has a simple response to a kick. It moves, and it stays moved. A ladder can't do that.
+
+**Assumptions**
+
+1. The wave couples to a coordinate `x` of the horizon, through `-(F x* + h.c.)`. Then the power taken in is `F` times `dx/dt`, so `V` is `dx/dt`, seen in the frame that turns with the horizon.
+2. Every transition that `x` drives has frequency `m*Omega + n*D`, `n` whole. Any number of hidden states may share a level.
+3. The state is stationary: it doesn't change while nothing is sent in. It needn't be thermal.
+4. The strength of `x` on each line is finite. The `n = 0` line is the one that matters. High lines may be as strong as you like.
+5. The response is linear. The coordinate may lose coherence as `exp(-g|t|)`, the same for every line.
+
+Let `K(t)` be how far `x` has moved a time `t` after a unit kick, in the turning frame. An ordinary horizon has `K = 1` for all `t > 0`.
+
+**Claim**
+
+- (a) `K(T-t) = -exp(-g(T-2t)) K(t)*` for `0 < t < T`. So the real part of `K(T/2)` is zero, whatever `g` is.
+- (b) The horizon can't look ordinary past `T/2`. Some of the wave must come back by then.
+- (c) The total size of what comes back by `T/2`, after a unit pulse, is at least **1/3**. (Total size means the integral of `|r(t)|`. Put another way, some wave of height 1 returns with height at least 1/3 by `T/2`.)
+- (d) `T/2` is the best possible: some ladders return nothing before it.
+
+*Proof of (a).* Kubo's formula gives `K(t) = (i/hbar) sum over a, b of (p_a - p_b) |x_ab|^2 exp(i(E_a - E_b)t/hbar)`, times `exp(-g|t|)`. Write `K(t) = exp(-g|t|) k(t)`. In the turning frame every phase is `exp(-i n D t)`, so `k(t + T) = k(t)`. The weights `(p_a - p_b)|x_ab|^2` are real and the sum carries one factor of `i`, so `k(-t) = -k(t)*`. Together, `k(T - t) = k(-t) = -k(t)*`. By assumption 4 the sum on each line is finite, so `k` is a genuine periodic function (or distribution, if high lines are strong). QED
+
+*Proof of (b).* If nothing has come back before `t0`, then `o = 0`, `F = V`, and `K = 1` on `(0, t0)`. By (a), `K(T/2 - s)` and `K(T/2 + s)` can't both be 1. So `t0` is at most `T/2`. QED
+
+*Proof of (c).* Let `r` be the returned signal, `e` its total size up to `T/2 + s`, and suppose `e < 1`. Let `rho(t)` be the running total of `r`. From `V = b - o` and `F = b + o`, `K = 1 - rho - K*r` (`*` is convolution). So `|K| <= (1 + e)/(1 - e)` and `|K - 1| <= e + e(1 + e)/(1 - e) = 2e/(1 - e)` on that stretch. By (a), the real part of `K` is zero or negative at one of each pair `T/2 - s'`, `T/2 + s'`, so `|K - 1| >= 1` there. Hence `2e/(1 - e) >= 1`, which gives `e >= 1/3`. Let `s` go to 0. QED
+
+*Proof of (d).* Take equal lines at odd `n` only. Then `K` is 1 up to `T/2` and -1 from there to `T`, `Y = (1 - w)/(1 + w)` with `w = exp(i(omega - m*Omega)T/2)`, and `R = w`. Everything returns at `T/2` and nothing before. QED
+
+**Is 1/3 the best number? NUMERICAL.** The smallest total we could reach was 0.500, over 12 searches. We think the true value is 1/2 but haven't shown it.
+
+**What it means.** These can't all be true: evenly spaced levels, a wave that couples to a coordinate of finite strength, and an ordinary-looking horizon until `T`. Theorem 2 needs the first and last, so it has to give up the middle one.
+
+**Three ways out**
+
+- **A coordinate that can drift without limit.** A classical horizon's strain does exactly this: it keeps a memory of each push.
+- **Slow motion among hidden states at the same area.** Split the zero line into a slow pair at `+-d`. The 8 pi return before `T` falls from 0.72 to 0.42, 0.06 and 0.006 for `d T = 3, 1, 0.3` (**NUMERICAL**, `results/zero_line.csv`). So the levels must be nearly, but not exactly, evenly spaced, with a slow motion that takes longer than about `T`, and a coupling that grows as it slows.
+- **A strong, non-linear response, or a state that isn't stationary.** A merger may well be both.
+
+**Closest earlier work.** Fahn and Pesci ([2507.18709](https://arxiv.org/abs/2507.18709), section 3 and conclusions; also 2507.16911) already argue that an area gap stops soft waves entering a horizon, and that this gives it "sort of reflectivity at low frequencies". They assume a sharp cut-off and study quantum superpositions, not returned pulses. Zhang and Liu ([2612.07567](https://arxiv.org/abs/2612.07567), section 3) show that exact recurrence at `T` conflicts with the smooth horizon's shear. Their conflict is at `T` and in a correlation between the two sides. Ours is at `T/2` and in the wave sent back. That commutators are odd in time is textbook.
+
+## Corollary 5: whose steps are they?
+
+Close off the hole at a surface near the light ring, and suppose the levels of **everything inside it** are evenly spaced. Suppose the hole looks ordinary down to a depth with round-trip time `t_d`, so nothing comes back sooner. Then
+
+- `t_d <= T/2` under Theorem 4's assumptions
+- `t_d <= T` if the zero line is there and the lines keep any coherence.
+
+*Proof.* The first is Theorem 4(b). For the second, if nothing returned until after `T`, then `Y` would be a pulse at 0 and nothing else up to and beyond `T`. Lemma 1 says it repeats at `T` with weight `2 rho`, which isn't zero. QED
+
+So steps that belong to the whole hole already include the travel time, and `T` is the longest possible delay for the first return. But they also force the hole to differ from Einstein's far outside a Planck length. For GW250114's remnant (**NUMERICAL**, `scripts/depth_map.py`):
+
+| Whole-hole step | Change must start at least this far out, with the zero line | Without it |
+| --- | --- | --- |
+| 4 ln 2 | 0.17 micrometres | 27 cm |
+| 4 ln 3 | 6 mm | 51 m |
+| 8 ln 2 | 27 cm | 330 m |
+
+A hole that is ordinary down to a Planck length (293 ms) can have whole-hole steps only below 0.85 Planck areas, or 0.42 without the zero line.
+
+If instead the ladder lives on a surface at depth `t_d`, its return arrives at `T + t_d` (with the zero line). The levels of the whole hole are then more closely spaced than `D`, and not Bekenstein and Mukhanov's evenly spaced masses in the plain sense.
+
+*Weak spot.* "The levels of everything inside" means with the outer surface closed off. A real hole leaks through it, so its own levels are blurred at the frequencies a merger uses.
+
 ## The first version of this lemma was FALSE
 
 T15-45 guessed that evenly spaced **absorption lines**, with causality, force a pulse back at `2 pi/spacing`. They don't.
@@ -63,7 +136,8 @@ Theorem 2 escapes because it uses the positions of the **levels**, not the shape
 
 ## What the theorem doesn't cover
 
-- **Where the surface sits.** The theorem gives the delay at the surface. If that sits deep in the redshift region, the trip there and back adds to `T`. So `T` is the shortest delay, not the only one.
+- **Where the surface sits.** Theorem 2 gives the delay at the surface where the ladder sits. The trip there and back adds to it, and depth is a free quantity here. See Corollary 5.
+- **A missing zero line.** See Theorem 4. For equal lines without it, 0.72 of an 8 pi wave is back before `T` and 0.70 between `T` and `2T`.
 - **Uneven lines.** A random jitter of a quarter of a spacing cuts the return from 0.99 to 0.59 in the one case we ran.
 - **Scrambling.** The coherence assumption can fail when the wave is strong. See the README.
 - **Drifting spacing.** The hole's mass changes by about 1% during the ringdown, which shifts `T` by about as much.
