@@ -621,3 +621,33 @@ spotted_in = "explorations/wave-1/t04-01"
 spotted_by = "T04-01 team, wave 1"
 spark = "An optimised search with up to four jump lengths in one and three dimensions found no violation, although the integrand is negative in places. It says the infinite-order Renyi entropy of X_s/sqrt(s) never falls."
 scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T04-102"
+status = "active"
+title = "Can a finite network ever look the same to every moving observer?"
+claim = "In 3+1 dimensions, no network with a finite average number of causal links per event can be even approximately Lorentz invariant. However many links it has, some boost of rapidity h changes its spread of link directions by at least 1 - h/sinh h in total variation. In 1+1 dimensions there's no such limit."
+why = "Wolfram's hypergraph models, and any other bounded network, need Lorentz symmetry to emerge. The published fix is to coarse-grain until the number of links is very large. If the claim holds, that fix works in 1+1 dimensions and fails in ours."
+first = "Bound the overlap between a spread of directions and its boosted copy using the spectral gap of hyperbolic space, then try to beat the bound numerically with very wide spreads."
+kill = "One spread of future-pointing directions in 3+1 dimensions, with a finite total, whose average change under boosts of rapidity h is below 1 - h/sinh h."
+closest = "Bombelli, Henson and Sorkin, gr-qc/0605006, rule out exact invariance for finite-valency graphs on random sprinklings. Gorard, arXiv:2011.12174, end of section 3, argues that coarse-graining avoids it. Both opened."
+descendant = false
+helps = ["T10", "T18", "T03"]
+spotted_in = "Andrew's question about Wolfram's ruliad"
+spotted_by = "Session agent reading the Wolfram model papers"
+spark = "The Lorentz group in 2+1 dimensions and above isn't amenable, so it has no nearly invariant finite averages. In 1+1 dimensions boosts just add, so it is. Most pictures of these models are 1+1."
+
+[[idea]]
+id = "T04-103"
+status = "active"
+title = "Can Wolfram's models have both relativity and quantum outcomes?"
+claim = "If every branch of history gives the same causal graph, and energy is the flow of causal links as the Wolfram model says, then no measurement result can change where mass sits. Experiments where a quantum result decides where a heavy mass goes, and gravity follows, rule that combination out. Dropping causal invariance needn't lose freedom of time slicing, because each single history already has it."
+why = "Causal invariance is the principle those models use to get relativity. If it conflicts with quantum outcomes, it shows which part of the programme to replace, and with what."
+first = "Prove that anything read from the causal graph is the same on every branch. Then find small rules that branch, and check that each history alone keeps its freedom of slicing."
+kill = "A causally invariant rule whose causal graph records which branch happened, or a published definition of energy that differs between branches with the same causal graph."
+closest = "Aaronson, quant-ph/0206089, on Bell violations and causal invariance in the older one-history version. Gorard, Complex Systems 29(2), 2020, section 2.2, notes the tension and proposes completion rules. Both opened."
+descendant = false
+helps = ["T05", "T10"]
+spotted_in = "Andrew's question about Wolfram's ruliad"
+spotted_by = "Session agent reading the Wolfram model papers"
+spark = "Gorard writes that relativity needs all histories to agree and quantum behaviour needs them to differ, and calls it an apparent incompatibility. Nobody seems to have asked what experiments already say."
