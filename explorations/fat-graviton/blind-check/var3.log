@@ -1,0 +1,20 @@
+A nominal chi2N 280.12 best 1.0 limits [np.float64(34.7), np.float64(32.0)]
+B nominal chi2N 275.87 best 1.0 limits [np.float64(32.7), np.float64(29.9)]
+A thickness +1 sigma chi2N 278.51 best 1.0 limits [np.float64(34.4), np.float64(31.6)]
+B thickness +1 sigma chi2N 275.07 best 1.0 limits [np.float64(32.4), np.float64(29.6)]
+A glue 1.12 chi2N 282.10 best 1.0 limits [np.float64(34.6), np.float64(31.9)]
+B glue 1.12 chi2N 278.37 best 1.0 limits [np.float64(32.6), np.float64(29.9)]
+A no glue dips chi2N 280.59 best 1.0 limits [np.float64(35.2), np.float64(32.4)]
+B no glue dips chi2N 275.27 best 1.0 limits [np.float64(33.0), np.float64(30.3)]
+A offsets: early 0 chi2N 280.23 best 1.0 limits [np.float64(34.7), np.float64(31.9)]
+B offsets: early 0 chi2N 275.85 best 1.0 limits [np.float64(32.6), np.float64(29.9)]
+A offsets x1.2 chi2N 279.59 best 1.0 limits [np.float64(34.1), np.float64(31.3)]
+B offsets x1.2 chi2N 276.56 best 1.0 limits [np.float64(32.1), np.float64(29.4)]
+A offsets x0.8 chi2N 282.38 best 1.0 limits [np.float64(35.5), np.float64(32.7)]
+B offsets x0.8 chi2N 277.01 best 1.0 limits [np.float64(33.2), np.float64(30.5)]
+A centre prior 15um chi2N 279.51 best 1.0 limits [np.float64(34.3), np.float64(31.5)]
+B centre prior 15um chi2N 275.65 best 1.0 limits [np.float64(32.5), np.float64(29.8)]
+A alpha=+1 lam=34 dchi2=0.88; A alpha=+1 lam=38 dchi2=3.81; A alpha=+1 lam=38.6 dchi2=4.49; A alpha=+1 lam=42 dchi2=9.83; A alpha=+1 lam=46 dchi2=19.84; 
+A alpha=-1 lam=34 dchi2=8.49; A alpha=-1 lam=38 dchi2=15.24; A alpha=-1 lam=38.6 dchi2=16.61; A alpha=-1 lam=42 dchi2=26.60; A alpha=-1 lam=46 dchi2=44.48; 
+B alpha=+1 lam=34 dchi2=0.17; B alpha=+1 lam=38 dchi2=1.98; B alpha=+1 lam=38.6 dchi2=2.47; B alpha=+1 lam=42 dchi2=6.60; B alpha=+1 lam=46 dchi2=14.94; 
+B alpha=-1 lam=34 dchi2=12.93; B alpha=-1 lam=38 dchi2=21.71; B alpha=-1 lam=38.6 dchi2=23.45; B alpha=-1 lam=42 dchi2=35.84; B alpha=-1 lam=46 dchi2=57.34; 

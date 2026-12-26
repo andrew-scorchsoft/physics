@@ -53,3 +53,11 @@ We found no earlier fit of this force shape to data after 2006. But switching gr
 - Chen, Qin, Tan and Shao, Phys. Rev. D 99, 104008 (2019). HUST 2015 data, "nonlocal" gravity, 27 micrometres. We could read only the abstract.
 Someone still predicts this effect: Danielsson and Giri, arXiv 2606.20942, say gravity shuts off near 10 micrometres and link it to Sundrum's idea.
 Cross-check: our code run on the strength -1 case is in `results/cross_check.txt`.
+
+## Step 4: blind check, agrees
+
+A fresh agent got only the question, the paper and the thesis. It wrote its own code (`blind-check/`).
+- Newton fits best. Limit 32.7 micrometres when matched to the thesis's level for the 120 signal, 34.7 when using the stated geometry as it stands.
+- It found the same 4 micrometre mismatch in the gap table and the same missing off-centre distances.
+- **New from this check:** the thesis's 120 signal sits a steady 1.3% below what the stated masses and shapes give. We had put all of that down to the pendulum being off centre (38 to 53 micrometres). The blind agent uses smaller distances (6, 27 and 38) plus a flat 1.3% cut. Nobody has pinned down which is right. It moves the limit by about 2 micrometres, so we should quote the weaker figure, 35.
+- Slip of ours: we reused a folder holding old galaxy scripts. The agent noticed and didn't open them. They have nothing to do with gravitons, so the check was still blind.
