@@ -1,0 +1,14 @@
+Apparent mass of the Sun (true mass = 1) if raw local density sets gravity's strength
+  discs        measured density: Mercury 1.00000  Earth 1.00000  Mars 1.00001  Jupiter 1.01531  Saturn 1.11307   Saturn/Earth-1 = 1.1e-01
+  discs        generous density: Mercury 1.00000  Earth 1.00000  Mars 1.00000  Jupiter 1.00000  Saturn 1.00000   Saturn/Earth-1 = 7.0e-07
+  ellipticals  measured density: Mercury 1.00855  Earth 1.04994  Mars 1.10711  Jupiter 1.70978  Saturn 2.20484   Saturn/Earth-1 = 1.1e+00
+  ellipticals  generous density: Mercury 1.00181  Earth 1.00568  Mars 1.00899  Jupiter 1.03080  Saturn 1.05458   Saturn/Earth-1 = 4.9e-02
+
+Check by solving the field equation directly (discs, measured density), ratio to formula at Saturn:
+  1.000000
+
+Smallest averaging width that hides the effect (Saturn against Earth below 1e-9):
+  discs        sharp ball: 9.6 AU
+  discs        bell curve: 1.2 AU
+  ellipticals  sharp ball: 9.6 AU
+  ellipticals  bell curve: 1.7 AU

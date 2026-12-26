@@ -22,3 +22,9 @@ Andrew's question, split into versions that can each fail:
 - We expect p near 0, because this is close to a known result (McGaugh 2004). This is a check, not a discovery.
 
 **Solar System test, fixed in advance.** Use the published threshold density and formula of refracted gravity. If measured densities at Saturn give a change in the Sun's pull larger than the tracking limits, the version that uses the raw local density fails.
+
+## First results (not refereed)
+
+- **Galaxies:** best p = 0.0, range -0.1 to 0.1. Density (p = 1) is excluded and never won in 200 resamples. Planted density rules came back as 0.6 to 1.0, planted pull rules as -0.9 to 0.0, so the method leans slightly low.
+- **Sign:** in all 149 galaxies the outermost point is pulled harder than visible matter allows, 4.3 times harder in the middle case. Gravity that fades in sparse regions would do the opposite.
+- **Solar System:** with raw local density, Saturn would feel a Sun 11% to 120% heavier than Earth does. Densities and limits still need checking against sources.

@@ -1,0 +1,8 @@
+149 galaxies, 2700 points; best p = 0.0
+scatter (dex): pull 0.135  density 0.177  well depth 0.193  radius 0.270  none 0.281
+outermost points: median observed/visible pull = 4.29; below 1 in 0 of 149
+radius where missing mass passes half: 1.2 to 34.4 kpc (5-95%) in 63 galaxies
+best p, 95% range from resampling galaxies: -0.1 to 0.1
+density beats pull in 0.0% of resamples
+planted pull rule: recovered p = -0.20 (range -0.9 to 0.0), scatter 0.143
+planted density rule: recovered p = 0.81 (range 0.6 to 1.0), scatter 0.162
