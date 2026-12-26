@@ -803,7 +803,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10.**
 
 - **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
-- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R92 apply.
+- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity (1404.3214, 2109.14980). In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R92 apply.
 - **Source:** [notes](explorations/ligo/classical)
 
 <a id="r72"></a>
@@ -1012,7 +1012,7 @@ None of this says whether a result matters, or whether specialists already know 
 **Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow.**
 
 - **Why:** Field noise and its kicks on matter have a floor set only by gravity's pull. A blind agent derived it, and two referees checked it with their own code. The theory's authors count on changing strength as a way out.
-- **Weak point:** Known in substance (1706.01856, 2109.14980). Nobody has tested gravity inside nuclei, so it can be read as gravity fading below a few picometres. It also fails if gravity drags on matter or its noise is linked to its kicks.
+- **Weak point:** Known in substance: Kafri, Milburn and Taylor had about G hbar/a^3 per kilogram in 2014 (1404.3214), and the exact floor is in 1706.01856 and 2109.14980. Nobody has tested gravity inside nuclei, so it can be read as gravity fading below a few picometres. It also fails if gravity drags on matter or its noise is linked to its kicks.
 - **Source:** [notes](explorations/ligo/running)
 
 <a id="r93"></a>
