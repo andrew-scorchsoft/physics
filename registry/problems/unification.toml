@@ -80,9 +80,10 @@ year = 2024
 cites = 65
 settled_by = "A calculation in a string model showing the Higgs mass held down by this link, with a stated numerical relation."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2106.04622 and 2407.11160 build a string framework that ties the Higgs mass to modular symmetry linking high and low energies. We found no numerical relation that explains why the mass is small."
+looked = "2026-12-26"
+latest = ["2407.11160", "2106.04622"]
 
 [[problem]]
 id = "Q0180"
@@ -95,10 +96,11 @@ year = 2026
 cites = 0
 settled_by = "A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for stable strings without supersymmetry. 2602.07113 finds models with vanishing one-loop energy, and the review 2509.24703 lists unsolved instabilities. We found no proven stable vacuum or general argument."
+looked = "2026-12-26"
 context_after = "if present, SUSY must be broken at some higher scale"
+latest = ["2602.07113", "2509.24703"]
 
 [[problem]]
 id = "Q0184"
@@ -111,10 +113,11 @@ year = 2021
 cites = 249
 settled_by = "An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2301.07719 estimates a scale near a TeV by combining the dark dimension idea with a gravitino conjecture. This depends on unproven conjectures and is not a firm bound."
+looked = "2026-12-26"
 context = "Nonetheless, these arguments are independent from the scale of supersymmetry breaking"
+latest = ["2301.07719"]
 
 [[problem]]
 id = "Q0315"
@@ -127,10 +130,11 @@ year = 1997
 cites = 27
 settled_by = "A consistent high-energy theory in which the protecting rule follows automatically and survives gravity, or a proof that it cannot."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1009.0905 finds one suitable symmetry that fits SO(10), and 0708.2691 and 2103.14084 obtain such protection in heterotic string models. It is possible in these models but not forced on every theory."
+looked = "2026-12-26"
 context_after = "Why doesn't the proton decay in"
+latest = ["2607.07921", "2103.14084", "1810.10796", "1111.2481", "1009.0905", "0708.2691"]
 
 [[problem]]
 id = "Q0333"
@@ -143,10 +147,11 @@ year = 2024
 cites = 70
 settled_by = "An explicit model that ends up with all measured quark masses and mixings, with the leftover effect calculated and below the experimental limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.30413 builds a unified model joining quark colour and family that removes the unwanted phase and generates the bottom mass. We found no full fit of quark masses and mixings with the leftover effect."
+looked = "2026-12-26"
 context = "writing down a fully realistic model requires writing a predictive theory of the entire quark yukawa sector"
+latest = ["2605.30413", "2402.12453"]
 
 [[problem]]
 id = "Q0334"
@@ -159,10 +164,11 @@ year = 2024
 cites = 70
 settled_by = "A worked-out unified model that produces those symmetries and the measured quark masses, or a proof that the larger force forbids them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for unified origins of three copies of the strong force. 1712.05803 and hep-ph/0204074 are related product models. We found none that derives both the hand-picked symmetries and the masses."
+looked = "2026-12-26"
 context = "it seems non-trivial for such a PQ to appear starting with a flavor-unified theory"
+latest = ["2612.23135", "2605.30413", "1712.05803", "hep-ph/0204074"]
 
 [[problem]]
 id = "Q0337"
@@ -175,10 +181,11 @@ year = 2025
 cites = 34
 settled_by = "An explicit unified model, or string construction, with these rules and a working breaking pattern, or an argument that none works."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.32955 uses non-reversible rules inside an SU(5) unified model, and 2606.24571 does so in SO(10). We found no model that places matter and Higgs fields in one object."
+looked = "2026-12-26"
 context_after = "it may be very difficult to generate the desired breaking of such a unification model down to the SM"
+latest = ["2612.32955", "2606.24571", "2510.01680"]
 
 [[problem]]
 id = "Q0355"
@@ -191,9 +198,10 @@ year = 2025
 cites = 40
 settled_by = "A calculation of proton decay and of the running forces in an M-theory model with its fundamental scale below the unification energy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for M-theory unification with a low fundamental scale. 2510.25832 is related, but we found no calculation of proton decay in this regime."
+looked = "2026-12-26"
+latest = ["2510.25832", "2505.15884"]
 
 [[problem]]
 id = "Q0356"
@@ -206,10 +214,11 @@ year = 2025
 cites = 40
 settled_by = "A calculation of gluon scattering at the string energy that includes every heavy copy and the faster change of the force strengths."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for unitarity limits on extra-dimensional axions. We found no scattering calculation at the string energy that includes all heavy gluon copies."
+looked = "2026-12-26"
 context = "we may scatter in and out states in the KK-number singlet state"
+latest = ["2505.15884"]
 
 [[problem]]
 id = "Q0358"
@@ -222,9 +231,10 @@ year = 2025
 cites = 40
 settled_by = "Working out the main corrections for such lopsided shapes, or finding a larger, well-controlled example above the ceiling, or proving the ceiling."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.04142 surveys heterotic models and finds the lightest axion mass near 0.5 neV or above, with a handful of exceptions. We found neither a proof of the ceiling nor a controlled exception."
+looked = "2026-12-26"
+latest = ["2605.04142", "2505.15884"]
 
 [[problem]]
 id = "Q0359"
@@ -237,9 +247,10 @@ year = 2025
 cites = 40
 settled_by = "A classification of the ways to get more than one lowest point in extra-dimensional models, with the unwanted high-energy effects calculated for each."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for axion domain walls in extra dimensions. 2604.26010 and 2603.26867 treat four-dimensional models, and 2604.08700 studies unwanted effects in warped space. We found no classification of constructions."
+looked = "2026-12-26"
+latest = ["2604.26010", "2604.08700", "2603.26867"]
 
 [[problem]]
 id = "Q0363"
@@ -252,10 +263,11 @@ year = 2024
 cites = 24
 settled_by = "A proof from general principles that the forces must merge, or a fully consistent string model with our particles and no merging at any energy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for quantum gravity arguments that require unification. We found no general proof, and no fully consistent string model shown to avoid merging at every energy."
+looked = "2026-12-26"
 context = "whether or not grand unification of forces is necessary for a consistent realization of the SM in quantum gravity"
+latest = ["2409.01405", "1903.00009"]
 
 [[problem]]
 id = "Q0364"
@@ -268,10 +280,11 @@ year = 2024
 cites = 24
 settled_by = "An explicit string construction with this thick brane and the known particles, or an argument that rules it out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for dark dimension models with unified forces and thick branes. 2611.27602 and 2510.25832 discuss the setting, but we found no explicit string construction."
+looked = "2026-12-26"
 context_after = "the GUT-like representations of matter can emerge without any grand unification of forces"
+latest = ["2611.27602", "2510.25832", "2409.01405"]
 
 [[problem]]
 id = "Q0367"
@@ -284,9 +297,10 @@ year = 2024
 cites = 23
 settled_by = "A systematic comparison of predicted decay ratios across the main unified theories, using up-to-date nuclear inputs, showing which ones can be told apart."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.19036 compares proton decay across five minimal unified theories and shows one ratio, eta to neutral pion, separates two mechanisms. It covers minimal models, not a full set of decays with nuclear uncertainties."
+looked = "2026-12-26"
+latest = ["2612.19036", "2409.19633"]
 
 [[problem]]
 id = "Q0368"
@@ -299,10 +313,11 @@ year = 2025
 cites = 21
 settled_by = "A numerical fit of the repaired model to all measured masses and mixings, checked against limits on proton decay and axions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for composite axion models with SO(10) mass fits. 2604.26010 and 2508.21813 study related models, but we found no numerical fit of the repaired version."
+looked = "2026-12-26"
 context = "altering the mass relations via mixing the Standard Model generations with extra"
+latest = ["2604.26010", "2508.21813", "2505.08866"]
 
 [[problem]]
 id = "Q0369"
@@ -315,9 +330,10 @@ year = 2024
 cites = 11
 settled_by = "A model with fewer free numbers than data points that fits every known mass and mixing and correctly predicts one measured later."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for low-parameter flavour models. 2606.24571 fits nine quantities with seven numbers in an SO(10) model. We found no model covering everything with a prediction later confirmed."
+looked = "2026-12-26"
+latest = ["2606.24571", "2404.06520"]
 
 [[problem]]
 id = "Q0372"
@@ -330,10 +346,11 @@ year = 2023
 cites = 10
 settled_by = "An explicit definition of the 18-dimensional symmetry and its breaking down to four dimensions, or a proof that the sedenions' odd multiplication prevents it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for sedenion spacetimes in 18 dimensions. 2609.10569 uses sedenions for families only. We found no definition of the higher symmetry and no proof against it."
+looked = "2026-12-26"
 context = "the ten dimensional spacetime described by"
+latest = ["2609.10569", "2306.13098"]
 
 [[problem]]
 id = "Q0373"
@@ -346,9 +363,10 @@ year = 2026
 cites = 6
 settled_by = "An explicit map between the two symmetries that carries one set of three families onto the other, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.10569 argues that the sedenion symmetry is distinct from triality. It comes from a group close to the source, and we found no formal proof that no map exists."
+looked = "2026-12-26"
+latest = ["2609.10569", "2601.07857"]
 
 [[problem]]
 id = "Q0374"
@@ -361,10 +379,11 @@ year = 2026
 cites = 3
 settled_by = "Working out every Higgs energy function the algebra allows, finding its lowest points, and comparing the masses they give with measurement."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.29259 shows the original form cannot fit the masses, while a second allowed form fits leptons and down-type quarks with a chosen breaking term. Up-type quarks and quark mixing remain open."
+looked = "2026-12-26"
 context = "Realistic masses, mixing angles, and CP-violating phases are expected to require departures from this cyclically averaged Higgs limit"
+latest = ["2608.29259", "2605.24866", "2604.24795"]
 
 [[problem]]
 id = "Q0375"
@@ -377,9 +396,10 @@ year = 2024
 cites = 5
 settled_by = "An explicit geometry in which every coefficient is calculated and the resulting masses are compared with measurement."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for F-theory Yukawa coefficients calculated from geometry. We found no explicit geometry in which every coefficient is computed and compared with the masses."
+looked = "2026-12-26"
+latest = ["2407.06618"]
 
 [[problem]]
 id = "Q0376"
@@ -392,10 +412,11 @@ year = 2024
 cites = 5
 settled_by = "A unified model with half-whole weights drawn from a string construction, fitted to all known masses and mixings."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for half-whole modular weights in unified models. 2102.11286 and 2305.19155 derive the larger symmetries from string-like settings. We found no unified model fitted to all masses."
+looked = "2026-12-26"
 context = "Many explicit string constructions lead to half-integer modular weights, which would need the extension to the metaplectic group"
+latest = ["2305.19155", "2102.11286"]
 
 [[problem]]
 id = "Q0377"
@@ -408,7 +429,8 @@ year = 2024
 cites = 9
 settled_by = "A model with an explicit protecting symmetry, a list of the decays it still allows, and lifetimes to compare with proton decay searches."
 also = ["2304.05701"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for proton decay in gauge-Higgs unification. 1608.04065 estimates one decay in a related model. We found no protected version with a full list of decays and lifetimes."
+looked = "2026-12-26"
 context = "the dangerous baryon number violating interactions have to be forbidden by some symmetry"
+latest = ["2503.04090", "1608.04065"]

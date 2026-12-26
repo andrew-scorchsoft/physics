@@ -12,9 +12,10 @@ year = 2024
 cites = 65
 settled_by = "A derived general formula that agrees with direct string calculations in the cases already solved."
 also = ["2310.20559"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2402.01615 and 2407.13836 compute the normalisations numerically in heterotic examples, and 2508.13292 explains when terms vanish. We found no general formula covering matter fields."
+looked = "2026-12-26"
+latest = ["2508.13292", "2407.13836", "2402.01615"]
 
 [[problem]]
 id = "Q0142"
@@ -27,9 +28,10 @@ year = 2024
 cites = 65
 settled_by = "One explicit string model with all fields fixed in which gauge or anomaly mediation dominates, or a proof that this cannot happen."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for string models with gauge or anomaly mediation, sequestering and all fields fixed. 2309.05752 studies sequestered models. We found no complete model in which either mechanism dominates."
+looked = "2026-12-26"
+latest = ["2309.05752", "0906.3297"]
 
 [[problem]]
 id = "Q0322"
@@ -42,10 +44,11 @@ year = 2012
 cites = 10
 settled_by = "A joint fit to existing collider data in which the version without merging clearly fails, or both kept equally good with stated errors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for saturation fits and comparisons with ordinary evolution. 2604.22332 fits HERA data with saturation and 2203.05846 finds small differences for protons. We found no joint fit in which the version without saturation clearly fails."
+looked = "2026-12-26"
 context_after = "can one get away with using a purely-linear gluon distribution"
+latest = ["2604.22332", "2601.16391", "2203.05846"]
 
 [[problem]]
 id = "Q0323"
@@ -58,10 +61,11 @@ year = 2026
 cites = 2
 settled_by = "A calculation of how trapped neutrinos spread through magnetised quark matter, giving the cooling time and the net push on the star."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for neutrino diffusion and trapping in magnetised quark matter. 2609.00157 covers freely escaping neutrinos only. We found no calculation for the trapped stage."
+looked = "2026-12-26"
 context_after = "in which neutrino trapping and diffusion are essential, has not been addressed in the present study"
+latest = ["2609.00157", "2601.14450"]
 
 [[problem]]
 id = "Q0324"
@@ -74,10 +78,12 @@ year = 2023
 cites = 0
 settled_by = "First-principles computer calculations of the force at realistic particle masses, fed into nuclear calculations."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2003.07768 extrapolates lattice forces to real particle masses and finds light bound nuclei from five particles up. 1711.06470 reaches a similar view. We found no published lattice force computed directly at real masses."
+looked = "2026-12-26"
 context = "hinders progress in the long-standing issue regarding the existence of charm hypernuclei"
+latest = ["2003.07768", "1711.06470"]
+flag = "Main answers are older than the source"
 
 [[problem]]
 id = "Q0326"
@@ -90,10 +96,11 @@ year = 2019
 cites = 5
 settled_by = "A calculation from the theory, perhaps first in a simpler version or on a quantum computer, that predicts measured particle yields without tuning."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for hadronisation from lattice, quantum computing and fragmentation functions. 2611.00214, a roadmap, says the step still relies on models fitted to data. We found no parameter-free prediction of measured yields."
+looked = "2026-12-26"
 context_after = "They are treated by 'phenomenological\" methods requiring a back-and-forth zitterbewegung between predictions and observations"
+latest = ["2611.00214"]
 
 [[problem]]
 id = "Q0327"
@@ -106,10 +113,12 @@ year = 2025
 cites = 51
 settled_by = "A complete theory that calculates the Higgs mass and field strength from deeper quantities, passes current limits and predicts something testable."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched recent hierarchy-problem work, including relaxion and symmetry-based ideas. Many proposals exist, but we found none that calculates the Higgs strength and has been confirmed by data."
+looked = "2026-12-26"
 context = "the Hierarchy Problem is not a formal problem but rather our ignorance of a crucial physics explanation"
+latest = ["2505.00694"]
+flag = "Very broad; a restatement of the hierarchy problem"
 
 [[problem]]
 id = "Q0328"
@@ -122,9 +131,10 @@ year = 2025
 cites = 11
 settled_by = "A measurable process whose predicted rate depends on the relative sign, or a proof that the sign never affects any observable."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for observables sensitive to relative gauge-coupling signs. The source says it knows of none, and we found no later process or proof that the sign is always hidden."
+looked = "2026-12-26"
+latest = ["2604.07458", "2602.20849", "2508.02646"]
 
 [[problem]]
 id = "Q0329"
@@ -137,9 +147,10 @@ year = 2025
 cites = 11
 settled_by = "A complete model that keeps the symmetry's protection after quantum corrections and unifies the forces, or a proof that unification breaks it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for goofy symmetries with unification. 2612.27460 and 2602.20849 explain how these symmetries stay protected at all orders, but we found no unified model that keeps them."
+looked = "2026-12-26"
+latest = ["2612.27460", "2602.20849", "2508.02646"]
 
 [[problem]]
 id = "Q0331"
@@ -152,9 +163,10 @@ year = 2022
 cites = 2
 settled_by = "A smeared theory that respects the symmetry exactly, with the one-loop Higgs mass and the signs of all probabilities worked out."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for nonlocal Higgs, asymptotic nonlocality and composite form factors. 2605.25015 claims a nonlocal spectrum suppresses the Higgs self-energy, but its abstract does not show exact gauge symmetry together with positive probabilities."
+looked = "2026-12-26"
+latest = ["2605.25015", "2204.09916"]
 
 [[problem]]
 id = "Q0335"
@@ -167,9 +179,10 @@ year = 2025
 cites = 46
 settled_by = "A calculation of the lowest-energy state of both Higgs fields with supersymmetry breaking included, giving the leftover effect to compare with limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for modular strong CP models with two Higgs phases. 2505.20395 is related but does not settle the vacuum phases with supersymmetry breaking included."
+looked = "2026-12-26"
+latest = ["2505.20395", "2505.05142"]
 
 [[problem]]
 id = "Q0336"
@@ -182,9 +195,10 @@ year = 2025
 cites = 46
 settled_by = "A calculation, including quantum loops of the heavy particles from the extra dimensions, of the leftover effect and of the neutron's electric dipole."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for strong CP with six-dimensional orbifolds. 2410.01224 extends the same construction to leptons. We found no loop calculation of the leftover effect or the neutron's dipole."
+looked = "2026-12-26"
+latest = ["2410.01224", "2505.05142"]
 
 [[problem]]
 id = "Q0339"
@@ -197,10 +211,11 @@ year = 2026
 cites = 2
 settled_by = "A calculation of both effects for realistic versions of the model that fit the known masses, compared with current and planned limits."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for parity models of strong CP with muon conversion and electron dipole rates. 2608.19367, 2507.22113 and 2512.25028 build related models, but their abstracts give no such pair of predictions."
+looked = "2026-12-26"
 context = "and the electron electric dipole moment may be observable"
+latest = ["2608.19367", "2512.25028", "2507.22113", "2012.13416"]
 
 [[problem]]
 id = "Q0341"
@@ -213,9 +228,10 @@ year = 2023
 cites = 40
 settled_by = "A joint statistical fit for each good pattern, with its unknown order-one numbers averaged over in a stated way."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for Froggatt-Nielsen fits with flavour data. 2412.19484 fits masses only and 2402.16940 matches such models to low-energy operators. We found no joint fit of the good charge patterns to rare decays."
+looked = "2026-12-26"
+latest = ["2610.38705", "2412.19484", "2402.16940"]
 
 [[problem]]
 id = "Q0342"
@@ -228,9 +244,11 @@ year = 2023
 cites = 16
 settled_by = "A closed set of equations for the invariants at one loop and beyond, plus an algebraic search for combinations that stay constant or a proof that none do."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "Yes at one loop. 1007.3810 gives a closed set of invariant equations and exact combinations that never change. 1507.00328 extends the equations to two loops. We did not find constant combinations established beyond one loop."
+looked = "2026-12-26"
+latest = ["1507.00328", "1007.3810", "2107.06274"]
+flag = "Answer is older than the source"
 
 [[problem]]
 id = "Q0343"
@@ -243,10 +261,11 @@ year = 2023
 cites = 16
 settled_by = "A definition of entropy fixed in advance whose turning point gives the measured masses and mixings, tested on leptons too."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for entropy and information measures of quark masses. 2410.23343 finds entanglement is smallest near the observed mixing, but covers mixing only. We found no entropy that picks out both masses and mixings."
+looked = "2026-12-26"
 context_after = "it is feasible that the maximum correlation of orthogonal invariants corresponds to a stationary point of quantum information theoretic von Neumann or Shannon entropy"
+latest = ["2410.23343", "2308.00019"]
 
 [[problem]]
 id = "Q0347"
@@ -259,9 +278,10 @@ year = 2025
 cites = 123
 settled_by = "Running the same first-principles calculations for several nuclei with shared inputs varied together, then publishing the table of linked errors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2408.02169 runs the same 34 interactions across four nuclei, which is the needed input. 2308.15634 and 2605.21657 treat errors for single nuclei. We found no published table of linked errors from these methods."
+looked = "2026-12-26"
+latest = ["2605.21657", "2408.02169", "2308.15634"]
 
 [[problem]]
 id = "Q0350"
@@ -274,9 +294,10 @@ year = 2024
 cites = 21
 settled_by = "A method that gives correct error bars in repeated simulated experiments near the Standard Model values, at the data size expected from the upgraded collider."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for simulation-based inference with coverage near the Standard Model. 2612.05582 improves intervals and 2507.02032 nears optimal sensitivity, both for off-shell single-Higgs measurements. We found no coverage test for pair production at upgraded-collider data size."
+looked = "2026-12-26"
+latest = ["2612.05582", "2610.30245", "2507.02032"]
 
 [[problem]]
 id = "Q0351"
@@ -289,10 +310,12 @@ year = 2024
 cites = 21
 settled_by = "A combined method tested on public or simulated data with a hidden mismatch, showing correct error bars and better sensitivity than counting."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2506.06438 joins learned event-by-event inference to a background taken from data, on a simplified two-bottom, two-photon Higgs-pair search, with better sensitivity than classifiers. The harder four-bottom case and hidden-mismatch tests were not found."
+looked = "2026-12-26"
 context = "the current state-of-the-art is data-driven background estimates"
+latest = ["2506.06438"]
+flag = "One preprint, abstract read only"
 
 [[problem]]
 id = "Q0353"
@@ -305,9 +328,10 @@ year = 1994
 cites = 9
 settled_by = "A joint fit of older fixed-target data and newer collider data on charm differences with both explanations included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2503.23961 finds that LHCb charm differences need several joining mechanisms, with under one per cent hidden charm. Older beam data were fitted separately, as in hep-ph/0301253. We found no joint fit of both."
+looked = "2026-12-26"
+latest = ["2503.23961", "2501.02507", "2406.03943", "2211.11633", "hep-ph/0301253"]
 
 [[problem]]
 id = "Q0354"
@@ -320,10 +344,11 @@ year = 2016
 cites = 0
 settled_by = "A joint statistical comparison of both models with the same description of the soup, using several measurements at more than one collision energy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for Bayesian comparisons of weak and strong coupling energy loss. 2408.08247 fits weak coupling only, and 2607.25727 finds the path dependence cannot identify the mechanism. The older 1207.7158 favours weak coupling, without a full joint comparison."
+looked = "2026-12-26"
 context_after = "it has not yet been possible to disentangle the underlying theory (pQCD or AdS/CFT) with these measurements but we must find a way"
+latest = ["2607.25727", "2408.08247", "1207.7158"]
 
 [[problem]]
 id = "Q0446"

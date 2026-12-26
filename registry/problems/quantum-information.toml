@@ -12,9 +12,10 @@ year = 2025
 cites = 43
 settled_by = "A proof from general principles, or a simple theory such as free particles in which the inequality fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.11158 finds explicit violations in a time-dependent holographic space, using a different prescription, and 2106.03118 finds violations for the related pseudoentropy. Under the source's own definition, general quantum field theories remain open."
+looked = "2026-12-26"
+latest = ["2604.11158", "2106.03118", "2503.19342"]
 
 [[problem]]
 id = "Q0098"
@@ -27,9 +28,10 @@ year = 2025
 cites = 43
 settled_by = "A spin chain calculation that tends to the smooth theory's known complex value as the spacing shrinks."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.40867 and 2609.10967 find that a lattice of free bosons matches the smooth theory, including the imaginary part. We found no such match for an interacting spin chain. 2611.13085 uses another definition for free fermions."
+looked = "2026-12-26"
+latest = ["2612.40867", "2609.10967", "2611.13085"]
 
 [[problem]]
 id = "Q0100"
@@ -42,10 +44,12 @@ year = 2024
 cites = 17
 settled_by = "A proof that the unphysical strings never add a condition, or an inequality where they do."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.19239 proves that a check on physical strings always extends to all strings if maps may take fractional values. For the usual zero-or-one maps it says the answer is unknown. It also gives a counterexample to 2506.18086, which claimed more."
+looked = "2026-12-26"
 context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
+latest = ["2612.19239", "2506.18086", "2403.13283"]
+flag = "December 2026 preprint, not independently checked"
 
 [[problem]]
 id = "Q0101"
@@ -58,10 +62,11 @@ year = 2025
 cites = 13
 settled_by = "A formula for the limit for any five regions, with a choice of the sixth that reaches it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for six-party information, holographic upper bounds and conditional mutual information. The source bounds some families, but we found no exact general limit."
+looked = "2026-12-26"
 context_after = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
+latest = ["2505.11059"]
 
 [[problem]]
 id = "Q0102"
@@ -74,9 +79,10 @@ year = 2025
 cites = 13
 settled_by = "A general proof for changing spacetimes, or one that breaks a known inequality."
 also = ["1609.01287"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found."
+looked = "2026-12-26"
+latest = ["2407.07165", "2601.09987", "2602.04888", "2601.09989", "2508.21823", "2502.09894"]
 
 [[problem]]
 id = "Q0105"
@@ -106,9 +112,10 @@ year = 2024
 cites = 9
 settled_by = "A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them."
 also = ["1609.01287"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list."
+looked = "2026-12-26"
+latest = ["2409.17317", "2612.19239", "2601.19979", "2601.02472"]
 
 [[problem]]
 id = "Q0109"
@@ -121,9 +128,10 @@ year = 2024
 cites = 9
 settled_by = "A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family."
+looked = "2026-12-26"
+latest = ["2408.04741"]
 
 [[problem]]
 id = "Q0127"

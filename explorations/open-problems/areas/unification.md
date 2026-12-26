@@ -52,220 +52,242 @@
 <a id="q0143"></a>
 ### Q0143 · Do quantum gravity's links between large and small scales explain the light Higgs?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The Higgs boson is far lighter than simple estimates suggest. Quantum gravity appears to tie very high energies to very low ones, which ordinary field theory does not do. Can that link give a definite reason for the Higgs mass being small?
 - **In the authors' words:** "In what way this UV/IR mixing concretely addresses the electroweak hierarchy problem remains to be explored" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), THE STANDARD MODEL AND QUANTUM GRAVITY.
 - **What would settle it:** A calculation in a string model showing the Higgs mass held down by this link, with a stated numerical relation.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2106.04622 and 2407.11160 build a string framework that ties the Higgs mass to modular symmetry linking high and low energies. We found no numerical relation that explains why the mass is small. Looked on 2026-12-26.
+- **Later papers opened:** [2407.11160](https://arxiv.org/abs/2407.11160), [2106.04622](https://arxiv.org/abs/2106.04622)
 
 <a id="q0180"></a>
 ### Q0180 · Does a consistent theory of everything need supersymmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Supersymmetry pairs every particle of matter with a force-like partner, and most controlled string calculations use it. No partners have been found. Can string theory be fully consistent and stable without supersymmetry at any energy, or is it needed at some scale?
 - **In the authors' words:** "whether it is ultimately required for consistency remains unclear" ... "if present, SUSY must be broken at some higher scale" [2612.31519](https://arxiv.org/abs/2612.31519) (2026), Non-supersymmetric strings and the type 0'B model.
 - **What would settle it:** A string vacuum with no supersymmetry anywhere and proven stability, or an argument that every consistent theory restores it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for stable strings without supersymmetry. 2602.07113 finds models with vanishing one-loop energy, and the review 2509.24703 lists unsolved instabilities. We found no proven stable vacuum or general argument. Looked on 2026-12-26.
+- **Later papers opened:** [2602.07113](https://arxiv.org/abs/2602.07113), [2509.24703](https://arxiv.org/abs/2509.24703)
 
 <a id="q0184"></a>
 ### Q0184 · Does quantum gravity predict the energy at which supersymmetry breaks?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** If supersymmetry exists, it is broken at some unknown energy. Consistency rules for quantum gravity already link several quantities in particle physics. Do they also fix or limit this energy, for instance through the mass of the graviton's partner, the gravitino?
 - **In the authors' words:** "Nonetheless, these arguments are independent from the scale of supersymmetry breaking" ... "can tell us something about whether quantum gravity predicts some scale, but nothing concrete has been put forward yet" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), Supersymmetry breaking and towers of states.
 - **What would settle it:** An argument from tested quantum gravity rules giving a numerical bound on the supersymmetry breaking energy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2301.07719 estimates a scale near a TeV by combining the dark dimension idea with a gravitino conjecture. This depends on unproven conjectures and is not a firm bound. Looked on 2026-12-26.
+- **Later papers opened:** [2301.07719](https://arxiv.org/abs/2301.07719)
 
 <a id="q0315"></a>
 ### Q0315 · What stops protons decaying at once if supersymmetry is real?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Supersymmetry pairs every known particle with a heavier partner. In its general form these partners would make protons vanish in a flash, so physicists add a rule, R-parity, by hand to forbid it. Does a deeper theory, such as string theory or unified forces, force that rule or an equally good one on us?
 - **In the authors' words:** "we have selected a number of open questions that pertain to the MSSM itself" ... "Why doesn't the proton decay in" [hep-ph/9712322](https://arxiv.org/abs/hep-ph/9712322) (1997), text.
 - **What would settle it:** A consistent high-energy theory in which the protecting rule follows automatically and survives gravity, or a proof that it cannot.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1009.0905 finds one suitable symmetry that fits SO(10), and 0708.2691 and 2103.14084 obtain such protection in heterotic string models. It is possible in these models but not forced on every theory. Looked on 2026-12-26.
+- **Later papers opened:** [2607.07921](https://arxiv.org/abs/2607.07921), [2103.14084](https://arxiv.org/abs/2103.14084), [1810.10796](https://arxiv.org/abs/1810.10796), [1111.2481](https://arxiv.org/abs/1111.2481), [1009.0905](https://arxiv.org/abs/1009.0905), [0708.2691](https://arxiv.org/abs/0708.2691)
 
 <a id="q0333"></a>
 ### Q0333 · Can merging quark colours with quark families solve the strong force's symmetry puzzle?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The strong force shows no preference between matter and mirror-reversed antimatter, and nobody knows why. One idea merges the three colours of quarks with their three families, so that the troublesome number is wiped out at high energy. Can a complete model do this and still give the right quark masses?
 - **In the authors' words:** "writing down a fully realistic model requires writing a predictive theory of the entire quark yukawa sector" ... "This is a lofty and important goal, but for now we will attempt to factorize issues, and return to the task of flowing precisely to the SM in future work" [2402.12453](https://arxiv.org/abs/2402.12453) (2024), Non-Invertible Symmetry Breaking from Color-Flavor Unification.
 - **What would settle it:** An explicit model that ends up with all measured quark masses and mixings, with the leftover effect calculated and below the experimental limit.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2605.30413 builds a unified model joining quark colour and family that removes the unwanted phase and generates the bottom mass. We found no full fit of quark masses and mixings with the leftover effect. Looked on 2026-12-26.
+- **Later papers opened:** [2605.30413](https://arxiv.org/abs/2605.30413), [2402.12453](https://arxiv.org/abs/2402.12453)
 
 <a id="q0334"></a>
 ### Q0334 · Can three copies of the strong force come from one unified force?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A known solution to the strong force's symmetry puzzle gives each family of quarks its own copy of the strong force at high energy, and fits the quark masses. It does so with symmetries chosen by hand. Can the three copies come from a single larger force that explains those choices?
 - **In the authors' words:** "it seems non-trivial for such a PQ to appear starting with a flavor-unified theory" ... "it would be interesting to think more about a unified model embedding" [2402.12453](https://arxiv.org/abs/2402.12453) (2024), Further Issues and Directions.
 - **What would settle it:** A worked-out unified model that produces those symmetries and the measured quark masses, or a proof that the larger force forbids them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for unified origins of three copies of the strong force. 1712.05803 and hep-ph/0204074 are related product models. We found none that derives both the hand-picked symmetries and the masses. Looked on 2026-12-26.
+- **Later papers opened:** [2612.23135](https://arxiv.org/abs/2612.23135), [2605.30413](https://arxiv.org/abs/2605.30413), [1712.05803](https://arxiv.org/abs/1712.05803), [hep-ph/0204074](https://arxiv.org/abs/hep-ph/0204074)
 
 <a id="q0337"></a>
 ### Q0337 · Can new non-reversible symmetries survive when matter and Higgs fields are unified?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Some rules in quantum theory act like symmetries that cannot be undone. Such rules can solve the strong force's symmetry puzzle without an axion, and in one model matter and Higgs particles follow the same pattern. Can they be parts of one object in a larger unified theory that still breaks down to our world?
 - **In the authors' words:** "It would be interesting to study the unification of the matter sector, the Higgs sector, and the" ... "it may be very difficult to generate the desired breaking of such a unification model down to the SM" [2508.12287](https://arxiv.org/abs/2508.12287) (2025), Conclusions.
 - **What would settle it:** An explicit unified model, or string construction, with these rules and a working breaking pattern, or an argument that none works.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.32955 uses non-reversible rules inside an SU(5) unified model, and 2606.24571 does so in SO(10). We found no model that places matter and Higgs fields in one object. Looked on 2026-12-26.
+- **Later papers opened:** [2612.32955](https://arxiv.org/abs/2612.32955), [2606.24571](https://arxiv.org/abs/2606.24571), [2510.01680](https://arxiv.org/abs/2510.01680)
 
 <a id="q0355"></a>
 ### Q0355 · Do protons decay too fast in M-theory unification with a very light axion?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In eleven-dimensional M-theory, lowering the fundamental energy scale makes the axion (a proposed light particle) easier to fit. But that scale can then drop below the energy where the forces would merge, and no reliable description is known there. What happens to proton decay and to the merging of the forces?
 - **In the authors' words:** "where 11d supergravity and string theory do not provide an accurate description, and what this implies for proton decay rates and gauge unification" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), QCD axion in a 5D orbifold GUT.
 - **What would settle it:** A calculation of proton decay and of the running forces in an M-theory model with its fundamental scale below the unification energy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for M-theory unification with a low fundamental scale. 2510.25832 is related, but we found no calculation of proton decay in this regime. Looked on 2026-12-26.
+- **Later papers opened:** [2510.25832](https://arxiv.org/abs/2510.25832), [2505.15884](https://arxiv.org/abs/2505.15884)
 
 <a id="q0356"></a>
 ### Q0356 · How strongly does basic probability limit axions from extra dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** An axion from extra dimensions interacts more weakly the larger its decay constant, but probabilities must never exceed one. That gives an upper limit on the decay constant, so far worked out only at the energy where the extra dimensions show up. How much tighter is the limit at the higher string energy, once all the heavy copies of the gluon are counted?
 - **In the authors' words:** "we may scatter in and out states in the KK-number singlet state" ... "We leave such investigations to future work" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Axion from p-form field.
 - **What would settle it:** A calculation of gluon scattering at the string energy that includes every heavy copy and the faster change of the force strengths.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for unitarity limits on extra-dimensional axions. We found no scattering calculation at the string energy that includes all heavy gluon copies. Looked on 2026-12-26.
+- **Later papers opened:** [2505.15884](https://arxiv.org/abs/2505.15884)
 
 <a id="q0358"></a>
 ### Q0358 · Can string theory give an axion that interacts more weakly than expected?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Surveys of string models suggest a ceiling on the decay constant of the axion that would explain why the strong force treats matter and antimatter alike. One example with lopsided extra dimensions breaks the ceiling, but its extra dimensions are so small that the usual formulas may fail. Does the ceiling survive a reliable calculation?
 - **In the authors' words:** "we emphasize that the corrections to the Kähler metric are likely not under control in this example" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Simple non-factorizable examples.
 - **What would settle it:** Working out the main corrections for such lopsided shapes, or finding a larger, well-controlled example above the ceiling, or proving the ceiling.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2605.04142 surveys heterotic models and finds the lightest axion mass near 0.5 neV or above, with a handful of exceptions. We found neither a proof of the ceiling nor a controlled exception. Looked on 2026-12-26.
+- **Later papers opened:** [2605.04142](https://arxiv.org/abs/2605.04142), [2505.15884](https://arxiv.org/abs/2505.15884)
 
 <a id="q0359"></a>
 ### Q0359 · How can an axion from extra dimensions end up with several equal resting points?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The energy of an axion field can have one lowest point or several equal ones, and that number decides whether troublesome walls form in the early universe. Axions from extra dimensions usually have just one, and the known way to get more can bring back the very strong-force puzzle the axion should solve. Which other constructions work?
 - **In the authors' words:** "We leave a more detailed study on other possible mechanisms to generate a non-trivial DW number for future work" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Non-trivial N_DW.
 - **What would settle it:** A classification of the ways to get more than one lowest point in extra-dimensional models, with the unwanted high-energy effects calculated for each.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for axion domain walls in extra dimensions. 2604.26010 and 2603.26867 treat four-dimensional models, and 2604.08700 studies unwanted effects in warped space. We found no classification of constructions. Looked on 2026-12-26.
+- **Later papers opened:** [2604.26010](https://arxiv.org/abs/2604.26010), [2604.08700](https://arxiv.org/abs/2604.08700), [2603.26867](https://arxiv.org/abs/2603.26867)
 
 <a id="q0363"></a>
 ### Q0363 · Must the three forces merge into one for quantum gravity to make sense?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Grand unification says the electromagnetic, weak and strong forces are one force at very high energy. Known particles fit that pattern neatly, but some string models seem to give the same particles with no merging. Does a consistent theory of quantum gravity require it?
 - **In the authors' words:** "whether or not grand unification of forces is necessary for a consistent realization of the SM in quantum gravity" ... "Indeed there is no proof that this is the case, and there exist models in string theory with a SM-like spectrum which at least superficially do not seem to unify" [2409.01405](https://arxiv.org/abs/2409.01405) (2024), Grand Unification and the Dark Dimension.
 - **What would settle it:** A proof from general principles that the forces must merge, or a fully consistent string model with our particles and no merging at any energy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for quantum gravity arguments that require unification. We found no general proof, and no fully consistent string model shown to avoid merging at every energy. Looked on 2026-12-26.
+- **Later papers opened:** [2409.01405](https://arxiv.org/abs/2409.01405), [1903.00009](https://arxiv.org/abs/1903.00009)
 
 <a id="q0364"></a>
 ### Q0364 · Can string theory build unified forces alongside a micron-sized extra dimension?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The dark dimension idea links dark energy to one extra dimension about a thousandth of a millimetre wide. Merging the forces there needs a brane (a surface that holds particles) far thicker than the smallest length, and it predicts heavy copies of the known force carriers at 1 to 10 TeV. Does any string theory construction produce such a brane?
 - **In the authors' words:** "it would be interesting to try and find pathways within string theory where we can realize this scenario" ... "the GUT-like representations of matter can emerge without any grand unification of forces" [2409.01405](https://arxiv.org/abs/2409.01405) (2024), Experimental Consequences.
 - **What would settle it:** An explicit string construction with this thick brane and the known particles, or an argument that rules it out.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for dark dimension models with unified forces and thick branes. 2611.27602 and 2510.25832 discuss the setting, but we found no explicit string construction. Looked on 2026-12-26.
+- **Later papers opened:** [2611.27602](https://arxiv.org/abs/2611.27602), [2510.25832](https://arxiv.org/abs/2510.25832), [2409.01405](https://arxiv.org/abs/2409.01405)
 
 <a id="q0367"></a>
 ### Q0367 · Would the ways a proton decays tell us which unified theory is right?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Unified theories of the forces predict that protons eventually fall apart, but different theories favour different leftovers. Searches cover many possibilities because nobody knows which is commonest. Which set of measured decay types would single out one unified theory, once uncertainties in the calculations are included?
 - **In the authors' words:** "it is not known which proton decay mode is dominant and since the observation of multiple modes can be used to determine the GUT gauge group" [2409.19633](https://arxiv.org/abs/2409.19633) (2024), sec:intro.
 - **What would settle it:** A systematic comparison of predicted decay ratios across the main unified theories, using up-to-date nuclear inputs, showing which ones can be told apart.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.19036 compares proton decay across five minimal unified theories and shows one ratio, eta to neutral pion, separates two mechanisms. It covers minimal models, not a full set of decays with nuclear uncertainties. Looked on 2026-12-26.
+- **Later papers opened:** [2612.19036](https://arxiv.org/abs/2612.19036), [2409.19633](https://arxiv.org/abs/2409.19633)
 
 <a id="q0368"></a>
 ### Q0368 · Can a unified theory with a composite axion match every known particle mass?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One proposal builds the axion from smaller parts and protects it from gravity's disturbing effects, then merges the forces in a theory called SO(10). In its simplest form the predicted links between quark and lepton masses are wrong. Do the suggested repairs fit all measured masses and mixings while keeping the axion protected?
 - **In the authors' words:** "altering the mass relations via mixing the Standard Model generations with extra" ... "It would be interesting to perform a fit as considered in" [2505.08866](https://arxiv.org/abs/2505.08866) (2025), (10) Grand Unification.
 - **What would settle it:** A numerical fit of the repaired model to all measured masses and mixings, checked against limits on proton decay and axions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for composite axion models with SO(10) mass fits. 2604.26010 and 2508.21813 study related models, but we found no numerical fit of the repaired version. Looked on 2026-12-26.
+- **Later papers opened:** [2604.26010](https://arxiv.org/abs/2604.26010), [2508.21813](https://arxiv.org/abs/2508.21813), [2505.08866](https://arxiv.org/abs/2505.08866)
 
 <a id="q0369"></a>
 ### Q0369 · What principle fixes the masses and mixings of quarks and leptons?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The masses of quarks and leptons, and how they change into one another, have to be measured because no theory predicts them. Models based on modular symmetry, borrowed from the geometry of extra dimensions, cut down the number of free choices. Can any principle fit all the data with clearly fewer adjustable numbers than there are measurements?
 - **In the authors' words:** "are all determined from experiments, while the organizing principle behind them is a longstanding open question in particle physics" [2404.06520](https://arxiv.org/abs/2404.06520) (2024), sec:introduction.
 - **What would settle it:** A model with fewer free numbers than data points that fits every known mass and mixing and correctly predicts one measured later.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for low-parameter flavour models. 2606.24571 fits nine quantities with seven numbers in an SO(10) model. We found no model covering everything with a prediction later confirmed. Looked on 2026-12-26.
+- **Later papers opened:** [2606.24571](https://arxiv.org/abs/2606.24571), [2404.06520](https://arxiv.org/abs/2404.06520)
 
 <a id="q0372"></a>
 ### Q0372 · Could our spacetime descend from an 18-dimensional one built on exotic numbers?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Spacetimes of 3, 4, 6 and 10 dimensions match four number systems: the real numbers, complex numbers, quaternions and octonions. The sedenions, the next system up, have been used to explain three families of matter. Do they define an 18-dimensional spacetime with proper rotations and boosts that can shrink to our four dimensions?
 - **In the authors' words:** "the ten dimensional spacetime described by" ... "It would be interesting to see whether" [2306.13098](https://arxiv.org/abs/2306.13098) (2023), Outlook.
 - **What would settle it:** An explicit definition of the 18-dimensional symmetry and its breaking down to four dimensions, or a proof that the sedenions' odd multiplication prevents it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for sedenion spacetimes in 18 dimensions. 2609.10569 uses sedenions for families only. We found no definition of the higher symmetry and no proof against it. Looked on 2026-12-26.
+- **Later papers opened:** [2609.10569](https://arxiv.org/abs/2609.10569), [2306.13098](https://arxiv.org/abs/2306.13098)
 
 <a id="q0373"></a>
 ### Q0373 · Are two algebraic explanations for three particle families really the same?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** One proposal traces matter's three families to the symmetries of the sedenions, a 16-dimensional number system. Another takes it from triality, a three-way symmetry of rotations in eight dimensions. Both share a symmetry pattern called S3, so is one the other in disguise?
 - **In the authors' words:** "One additional direction for future work is to clarify the relationship between the" [2601.07857](https://arxiv.org/abs/2601.07857) (2026), Discussion.
 - **What would settle it:** An explicit map between the two symmetries that carries one set of three families onto the other, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.10569 argues that the sedenion symmetry is distinct from triality. It comes from a group close to the source, and we found no formal proof that no map exists. Looked on 2026-12-26.
+- **Later papers opened:** [2609.10569](https://arxiv.org/abs/2609.10569), [2601.07857](https://arxiv.org/abs/2601.07857)
 
 <a id="q0374"></a>
 ### Q0374 · Can an algebra that explains three particle families also explain their masses?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A model built from one algebra gives three families of matter and a Higgs field, but its simplest form treats the families alike, unlike nature. Breaking the symmetry between families should give different masses. Does the algebra itself force a breaking pattern that matches the measured masses and mixings?
 - **In the authors' words:** "Realistic masses, mixing angles, and CP-violating phases are expected to require departures from this cyclically averaged Higgs limit" ... "These questions, together with the scalar potential, will be studied in future work" [2604.24795](https://arxiv.org/abs/2604.24795) (2026), Introduction.
 - **What would settle it:** Working out every Higgs energy function the algebra allows, finding its lowest points, and comparing the masses they give with measurement.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2608.29259 shows the original form cannot fit the masses, while a second allowed form fits leptons and down-type quarks with a chosen breaking term. Up-type quarks and quark mixing remain open. Looked on 2026-12-26.
+- **Later papers opened:** [2608.29259](https://arxiv.org/abs/2608.29259), [2605.24866](https://arxiv.org/abs/2605.24866), [2604.24795](https://arxiv.org/abs/2604.24795)
 
 <a id="q0375"></a>
 ### Q0375 · Can the shape of extra dimensions fix particle masses with no free choices?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In F-theory, a form of string theory, particle masses come from how waves overlap on curves inside hidden dimensions. One unified model fits all the masses, but only because its coefficients were chosen freely. Can those coefficients be calculated from the geometry, and does the model still fit?
 - **In the authors' words:** "The realisation of a model with fewer parameters within the framework presented in this paper is left to future work, as well as the computation of the superpotential coefficients" [2407.06618](https://arxiv.org/abs/2407.06618) (2024), Numerical studysec:numerics.
 - **What would settle it:** An explicit geometry in which every coefficient is calculated and the resulting masses are compared with measurement.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for F-theory Yukawa coefficients calculated from geometry. We found no explicit geometry in which every coefficient is computed and compared with the masses. Looked on 2026-12-26.
+- **Later papers opened:** [2407.06618](https://arxiv.org/abs/2407.06618)
 
 <a id="q0376"></a>
 ### Q0376 · What do half-step symmetries from string theory predict for particle masses?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Modular symmetries tie particle masses to the shape of hidden dimensions, and each particle carries a number called its weight. Unified models of this kind have used whole-number weights, but many string constructions give half-whole ones, which need a larger symmetry. Can such models fit the measured masses?
 - **In the authors' words:** "Many explicit string constructions lead to half-integer modular weights, which would need the extension to the metaplectic group" ... "We leave these constructions for future work" [2407.06618](https://arxiv.org/abs/2407.06618) (2024), Fluxed GUTs and Finite Discrete Modular Symmetrysec:modular-f-gut.
 - **What would settle it:** A unified model with half-whole weights drawn from a string construction, fitted to all known masses and mixings.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for half-whole modular weights in unified models. 2102.11286 and 2305.19155 derive the larger symmetries from string-like settings. We found no unified model fitted to all masses. Looked on 2026-12-26.
+- **Later papers opened:** [2305.19155](https://arxiv.org/abs/2305.19155), [2102.11286](https://arxiv.org/abs/2102.11286)
 
 <a id="q0377"></a>
 ### Q0377 · If the Higgs is part of a unified force, how would protons decay?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In some theories with extra dimensions, the Higgs field is a hidden piece of a single unified force. Left alone, one such model makes protons decay so quickly that it is already ruled out, so an extra symmetry must block the process. With that symmetry in place, how do protons decay and how long do they last?
 - **In the authors' words:** "the dangerous baryon number violating interactions have to be forbidden by some symmetry" ... "It would be also interesting to study the main mode of the proton decay in our model" [2405.07463](https://arxiv.org/abs/2405.07463) (2024), Conclusion.
 - **What would settle it:** A model with an explicit protecting symmetry, a list of the decays it still allows, and lifetimes to compare with proton decay searches.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for proton decay in gauge-Higgs unification. 1608.04065 estimates one decay in a related model. We found no protected version with a full list of decays and lifetimes. Looked on 2026-12-26.
 - **Also named in:** [2304.05701](https://arxiv.org/abs/2304.05701)
+- **Later papers opened:** [2503.04090](https://arxiv.org/abs/2503.04090), [1608.04065](https://arxiv.org/abs/1608.04065)
