@@ -1,12 +1,12 @@
 # The most compact stable star for every sound speed cap
 
-**Status:** written by an AI. Nobody has refereed it and no specialist has seen it. The remark on the centre in section 5 was added last. We make no claim of priority.
+**Status:** written by an AI. One referee, another AI agent, re-derived every step and found no fatal error and no gap. It corrected one remark and some wording, and nobody has read those corrections since. No specialist has seen it. We make no claim of priority.
 
 | Statement | Status |
 | --- | --- |
 | **Theorem A.** If hypothesis (H*) holds for a cap `s`, no star with cap `s` that isn't unstable has `C > C_*(s)`, and only the critical linear star reaches `C_*(s)` | PROVED here, given (H*) |
 | **Theorem B.** (H*) isn't needed when `s < s0`, for some `s0 > 0` | PROVED here, but the argument gives **no explicit `s0`** |
-| **(H*)** for `0 < s <= 1` | NUMERICAL, with a wide margin (section 8). Not proved |
+| **(H*)** for `0 < s <= 1` | NUMERICAL here, with a wide margin (section 8). An interval arithmetic check covers every such cap ([`certificate`](certificate)), but it isn't refereed yet |
 
 (H*) concerns linear stars only. It is stated exactly in section 5 and in a form fit for interval arithmetic in section 6. The algebra marked `[id]` is checked by [`scripts/identities.py`](scripts/identities.py).
 
@@ -46,7 +46,7 @@ Since `eps` can't increase outwards, `z <= 3v`. Since `eps - k0 p` can't increas
 z >= k0 y,   and   (z - k0 y) e^(-2x)   never increases.                       (2)
 ```
 
-At the centre `v`, `y`, `z` tend to 0, `z/v -> 3` and `y/v -> 3 theta_c`, where `theta_c = p_c/eps_c`. This uses only that `p` and `eps` are finite and continuous at the centre. The softness may be unbounded there.
+At the centre `v`, `y`, `z` tend to 0, `z/v -> 3` and `y/v -> 3 theta_c`, where `theta_c = p_c/eps_c`. This uses only that `p` and `eps` are finite and have limits at the centre. If the central pressure is one where the density jumps, `eps_c` means the limit as `r -> 0`. The softness may be unbounded there.
 
 A **linear star** has `eps = eps_0 + k0 p`, so `sigma = 0`. Up to scale there is one for each `theta = p_c/eps_c` in `(0,s)`. Here `eps_0 > 0`, and `dp/dr <= -eps_0 (4 pi/3) eps_0 r` makes the radius finite. The value `theta = s` means `eps_0 = 0`, `p = s eps`. That one has `p > 0` for ever and no surface.
 
@@ -90,7 +90,7 @@ At a density jump `zeta` may jump. Since `d(1/b) = (g/b) d mu` there, the least 
 
 **Definitions.** A displacement is *allowed* if `xi -> 0` at the centre and `int b psi^2 d mu`, `int b Gam zeta^2 dx` and the kinetic norm `int K_w zeta^2 dr` are finite. A star is *unstable* if `W < 0` for some allowed displacement, *strictly stable* if `W > 0` for every one that isn't zero, and *marginal* if `W >= 0` with `W = 0` for some displacement that isn't zero.
 
-Linear motion conserves kinetic energy plus `W`. `Q/K_w = e^(2nu - 2 lam)[...]` is bounded, because `nu_r/r` is. So `W` is bounded below by a multiple of the kinetic norm, and `W < 0` gives a perturbation that grows exponentially.
+Linear motion conserves kinetic energy plus `W`. `Q/K_w = e^(2nu - 2 lam)[...]` is bounded, because `nu_r/r` is. So `W` is bounded below by a multiple of the kinetic norm, and by the standard energy principle `W < 0` gives a perturbation that grows exponentially. Theorem A doesn't use this. It uses only the definition of unstable below.
 
 ### The mode
 
@@ -234,7 +234,7 @@ d_a : along a, at fixed q  (that is, fixed v);        d_n : along n, at fixed a.
 Z_v -> 3,    Z_y -> 0,    t_L -> pi/4      as rho -> 0.                         (11)
 ```
 
-**Every star lifts to `S`.** Take any star of section 1, not linear. If `theta_c = s`, (2) gives `z = k0 y` throughout, so `p = s eps` and there is no surface. So `theta_c < s`. Its path `(v(x), y(x))` has `v -> 0`, `y/v -> 3 theta_c`, so near the centre it lifts to a unique path in `S` with `theta -> theta_c`, `rho -> 0`. Because `(v,y)` are local coordinates, the lift continues uniquely until it leaves every compact part of `S`. Let `x0 <= ln R` be the end of the lift. `Z`, `t_L`, `a`, `n` are now functions of `x` along the star.
+**Every star lifts to `S`.** Take any star of section 1, not linear. If `theta_c = s`, (2) gives `z = k0 y` throughout, so `p = s eps` and there is no surface. So `theta_c < s`. Its path `(v(x), y(x))` has `v -> 0`, `y/v -> 3 theta_c`, so near the centre it lifts to a unique path in `S` with `theta -> theta_c`, `rho -> 0`. Because `(v,y)` are local coordinates, the lift continues uniquely until it leaves every compact part of `S`. Let `x0 <= ln R` be the end of the lift. `Z`, `t_L`, `a`, `n` are now functions of `x` along the star. The linear star's own radius at the matching point is generally different from the star's, and `S` uses the linear star's.
 
 **Lemma 6.** *`Delta = Z - z >= 0` for `x < x0`.*
 
@@ -270,7 +270,7 @@ Everything here is in terms of angles, so the pole of `tan t` plays no part.
 
 - *`theta_1 = 0`* is impossible: these stars have `v <= C(theta_i) -> 0` (`v` rises along them, by part 4 of Lemma 3).
 - *`theta_1 = s`* is impossible. `Z - k0 y = (1 - k0 theta_i) rho -> 0`, so (2) and Lemma 6 give `z = k0 y` at `x0`. If `x0 < ln R`, (2) keeps `z = k0 y` outside `x0`, so `p = s eps` there and the pressure never reaches zero. If `x0 = ln R`, `y = 0`, but `y > 0` at every finite radius of the star `theta = s`.
-- *So `0 < theta_1 < s`.* If `y > 0` and `A > 0` at the limit point, it lies in `S`: zeros of `y` and `A` are crossings, so there was none before it. Then `(v,y)` are coordinates near it, and the lift would pass through it and go on. So `y = 0` or `A = 0` there.
+- *So `0 < theta_1 < s`.* If `y > 0` and `A > 0` at the limit point, it lies in `S`. Zeros of `y` and `A` are crossings, so `x_e(theta_i) -> x_e(theta_1)`. The limit radius is then at most `x_e(theta_1)`, and it isn't `x_e(theta_1)` itself, where `y` or `A` vanishes. Then `(v,y)` are coordinates near it, and the lift would pass through it and go on. So `y = 0` or `A = 0` there.
 - *If `y > 0`*, then `A = 0`, so `t_L -> T0`, and `u >= 0` gives `t >= T0` at `x0`. Since `y > 0`, `x0 < ln R`. By Lemma 2 the star is unstable.
 - *If `y = 0`*, `x0 = ln R`. Then `t_L -> T0 + F(theta_1)` and `F(theta_1) <= 0`, since `A >= 0` up to the end. And `u >= 0` gives `F(theta_1) <= t - T0`. []
 
@@ -292,7 +292,7 @@ So `H1` and `h` have the same sign.
 
 > **Hypothesis (H\*) for the cap `s`.** At every point of `S`: `h > 0`, and also `c >= 0` wherever `P <= 0`.
 
-Where `P <= 0`, `c >= 0` implies `h >= 1`. So (H\*) says: `c P/n < 1` where `P > 0`, and `c >= 0` where `P <= 0`.
+Where `P <= 0`, `c >= 0` implies `h >= 1`. So (H\*) says: `c P/n < 1` where `P > 0`, and `c >= 0` where `P <= 0`. It's enough for Theorem A but more than it needs: `c >= 0` is used only at zeros of `F`.
 
 **Lemma 9.** *Under (H\*), `F` has exactly one zero, `theta_*`. So `F < 0` exactly on `(0, theta_*)`, `C(theta)` rises strictly on `(0, theta_*]`, and linear stars lose stability once.*
 
@@ -326,7 +326,7 @@ d_n m_L = 2n (1 + O(rho)),     R1 = 4 n^2 (1 + O(rho)),
 so   h -> 2n (2/3) rho / (4 n^2) = 1/(1+3 theta) > 0.        [id]
 ```
 
-The derivative of `t_L` doesn't affect the limit, because `d_n = q d_v - n d_y` and `t_L` is smooth in `(theta, rho)`, so `n^2 d_n t_L = O(rho^2)` while `n sin 2t_L` is of order `rho`. So for each `theta` in `(0,s]` the plain comparison has the right sign near the centre, at leading order and for every cap. This part of (H\*) is PROVED. It says nothing about points further out.
+The derivative of `t_L` doesn't affect the limit, because `d_n = q d_v - n d_y` and `t_L` is smooth in `(theta, rho)`, so `n^2 d_n t_L = O(rho^2)` while `n sin 2t_L` is of order `rho`. So for each `theta` in `(0,s]` the plain comparison has the right sign near the centre, at leading order and for every cap. For each `theta`, this part of (H\*) is PROVED. It says nothing about points further out, or about how far "near" reaches as `theta -> 0`.
 
 **Maeda's variable behaves differently.** Maeda uses `-4 pi r^2 Delta p/(xi/r)`, with `xi` the displacement, which is `b = w psi/zeta` in our notation (in this remark only, `b` means this). If the perturbation has softness `kp` and the background any softness, `[id]`
 
@@ -340,7 +340,11 @@ The background's softness has gone, but `kp` hasn't. Maeda's reference problem f
 S_b = db'/dz - (d/dv - g d/dy) b_L = 9s - 9s - (2/15)(1 + 15s - 9(1-s) theta) rho + ...        [id]
 ```
 
-The leading terms cancel, and what's left is negative for every `theta <= s`. So the sign is wrong near the centre, for every cap. And `D <= 0` really does fail: at `s = 1`, for a star of constant softness 1.5 with `theta = 0.3`, `D` is positive near the centre (NUMERICAL, [`scripts/slow_variable.py`](scripts/slow_variable.py)). At `s = 1`, `-S_b = (32/15) rho = (16/5)(2m/r)`, which matches the value Maeda reports before adding the correction `H` (Part T, equation T.6 and the note after Corollary T.6).
+The leading terms cancel, and what's left is negative for every `theta <= s`. So `S_b` has the wrong sign near the centre, for every cap.
+
+That doesn't settle the sign of `D` for every star, because near the centre `Delta` is of order `rho^2`, so `Delta S_b` and `Delta^2/w` are both of order `rho^3`. `D <= 0` fails for stars slightly softer than the linear one, and the quadratic term restores it for much softer ones. At `s = 1` and `theta = 0.3`, `D` is positive for constant softness 1.5 and 2, and negative for 4, 8 and 20 (NUMERICAL, [`scripts/slow_variable.py`](scripts/slow_variable.py) and [the referee's own code](reviews)). An earlier version of this remark dropped the quadratic term.
+
+At `s = 1`, `-S_b = (32/15) rho = (16/5)(2m/r)`, which matches the value Maeda reports before adding the correction `H` (Part T, equation T.6 and the note after Corollary T.6).
 
 **Which stars each variable suits.** `w psi`, and so `b`, is continuous at a jump if matter there converts slowly, because then `Delta p` and `xi` are both continuous. Our `m` is built from `psi - g zeta`, which is continuous if matter converts at once (section 2), and its equation is free of the softness only when the perturbation follows the star's own `p(eps)`. That's why Theorem A is stated only for instant conversion with perturbations that follow `p(eps)`.
 
@@ -466,4 +470,6 @@ Slow conversion at a density jump, perturbations stiffer than the background, ro
 3. Y. Maeda, *Radial stability of relativistic stars with sound speed at most the speed of light: the compactness bound GM/(c²R) ≤ 0.35404… under the stability condition of the reference formulation*, version 6.0, [Zenodo 25660854](https://zenodo.org/records/25660854). Opened for the points credited above. Not refereed, and we haven't checked its proof.
 4. G08, [How compact can a star be if sound is slow?](../../papers/gravity/gravity-08), Section 1, for the mode equation.
 
-Sources 1 and 2 are cited through G08. We didn't open them for this document. What we checked is that the equation in section 2 gives G08's mode equation.
+5. K. D. Kokkotas and J. Ruoff, [gr-qc/0011093](https://arxiv.org/abs/gr-qc/0011093). The referee opened it and matched the pulsation equation, its kinetic weight and the surface condition with section 2.
+
+Sources 1 and 2 are cited through G08. We didn't open them for this document.
