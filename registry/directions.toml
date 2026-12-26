@@ -4,7 +4,7 @@
 [[direction]]
 id = "D01"
 title = "Prove how compact a star can be when sound is slower"
-status = "active"
+status = "done"
 importance = 4
 tractable = 3
 checkable = 5
@@ -13,7 +13,7 @@ novel = 3
 fit = 4
 question = "If sound inside a star never passes a given speed, how compact can the star be and stay stable?"
 why = "It would turn a star's measured size and mass into a minimum speed of sound inside it. The answer when sound can reach light speed has already been claimed by Maeda (see C02)."
-first = "Prove the case where the squared speed of sound is at most 1/3 of light's. Our calculations give a limit of about 0.271."
+first = "Done in [G08](PAPERS.md#g08): exact at a cap of 1/3, and within 0.0072 for every cap up to 1. The exact limit for every cap is still open."
 kill = "A stable star above the limit, or an earlier proof for slower sound."
 from = ["G07", "R23", "C02"]
 notes = "explorations/star-compactness"
@@ -47,7 +47,7 @@ novel = 2
 fit = 4
 question = "What mass and radius would prove that sound beats the 1/3 limit inside a neutron star?"
 why = "It's a central question about dense matter. If the limit holds, a stable star of 2 suns under about 10.9 km would settle it."
-first = "Prove the version of D01 with the squared speed of sound capped at 1/3, then compare it with published masses and radii."
+first = "The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation."
 kill = "D01 failing, or a published bound that already does better."
 from = ["D01", "C02"]
 
@@ -163,3 +163,19 @@ why = "The strongest evidence against our v10 models depends on this step."
 first = "Rebuild the acceleration field from public catalogues."
 kill = "The public data not being complete enough."
 from = ["DS10", "R04", "C11"]
+
+[[direction]]
+id = "D11"
+title = "Is the critical gas cloud the most compact stable cloud?"
+status = "idea"
+importance = 2
+tractable = 4
+checkable = 5
+data = 2
+novel = 2
+fit = 5
+question = "If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse?"
+why = "Clouds like this form stars. It's the weak-gravity version of G08, so it might have a proof that needs no computer, and that could show how to finish G08."
+first = "Repeat the G08 argument with Newton's gravity. Search first for an earlier proof."
+kill = "A stable cloud above 2.4345, or an earlier proof."
+from = ["G08", "R28"]

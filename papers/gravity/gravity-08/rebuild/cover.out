@@ -1,0 +1,13 @@
+k=3 k3 chart I: leaves=6691 {'C': 6691} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=3 k3 chart A: leaves=109 {'C': 109} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=3 k3 chart B0: leaves=16192 {'D': 59, 'C': 16133} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=3 k3 chart B1: leaves=2390 {'C': 2366, 'D': 24} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=3 k3 chart N: leaves=7679 {'C': 7613, 'D': 66} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+ALL OK
+k=1 k1 chart I: leaves=1968 {'C': 1968} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=1 k1 chart A: leaves=64 {'C': 64} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=1 k1 chart B0: leaves=6450 {'C': 6354, 'D': 96} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=1 k1 chart B1: leaves=3326 {'C': 3312, 'D': 14} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=1 k1 chart N: leaves=81776 {'C': 81621, 'D': 155} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+k=1 k1 chart R: leaves=12759 {'C': 12759} root covers domain=True uncovered=0 unused=0 discarded-not-proved-outside=0 -> OK
+ALL OK

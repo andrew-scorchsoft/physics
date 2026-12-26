@@ -6,6 +6,7 @@ Plain meanings for the words that come up most. They leave out detail, so use th
 | --- | --- |
 | **AdS, anti-de Sitter space** | A curved model universe that acts like a box. It isn't our universe, but its maths is easier to control. |
 | **Black brane** | A black hole whose horizon is a flat sheet instead of a sphere. |
+| **Bonnor-Ebert sphere** | A ball of cold gas squeezed from outside, right on the edge of collapsing. A simple model of a cloud about to form a star. |
 | **Butterfly velocity** | How fast a small disturbance spreads chaos through a system. |
 | **Compactness** | How much mass is packed into a radius, written GM/Rc². A black hole that isn't spinning has 0.5. |
 | **Conjecture** | A statement someone thinks is true but hasn't proved. |
@@ -16,6 +17,7 @@ Plain meanings for the words that come up most. They leave out detail, so use th
 | **Holography** | The idea that a theory with gravity can be written as a theory without gravity in one fewer dimension. |
 | **Horizon** | The boundary around a black hole that nothing gets back out of. |
 | **Lambda-CDM** | The standard model of cosmology: a constant dark energy plus cold dark matter. |
+| **Light ring** | A distance at which light can circle a very compact object. |
 | **Quasinormal mode** | The fading ring of a disturbed black hole. If one grows instead of fading, the black hole is unstable. |
 | **Reissner-Nordström** | The standard solution for a black hole or black brane with electric charge. |
 | **Scalar field** | A quantity with one value at each point, like temperature in a room. |

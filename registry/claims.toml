@@ -27,10 +27,10 @@ url = "https://arxiv.org/abs/1808.02858"
 where = "Zhao and Lattimer, near Eq. (21)"
 says = "The most compact stable stars have the stiffest matter that causality allows, giving GM/Rc² of about 0.354. Zhao and Lattimer call this conjectured and not proven."
 verdict = "supported"
-strength = "numerical"
-finding = "Our search over equations of state never beat it."
-evidence = ["R23"]
-fair = "Our search is support, not proof. Maeda's proof is computer-assisted and hasn't been refereed, and we haven't checked it."
+strength = "proof"
+finding = "Our own proof gives 0.35425, close to the claimed limit, and our search never beat it."
+evidence = ["R23", "R26"]
+fair = "Maeda proved it first. Ours is a separate computer-assisted proof that gets 0.35425 here. Neither has been refereed, and we haven't checked Maeda's."
 prior = "**Correction, 26 December 2026:** this page first said we'd found no proof. We'd missed one. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted a proof of this limit on Zenodo on 13 December 2026. In 2018, [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) had described a rigorous proof as missing."
 change = "One stable, causal star above the limit."
 
@@ -191,3 +191,18 @@ evidence = []
 fair = "It matches the charged hairless case. The gap may come from how thermodynamic volume is defined with hair."
 change = "A worked hairy example where both formulas agree."
 check = "explorations/sound-and-chaos/notes/agent-lit.md, section (d)"
+
+[[claim]]
+id = "C14"
+title = "The stiffest matter makes the most compact star, for any cap on the speed of sound"
+who = "Urbano and Veermäe (2018)"
+url = "https://arxiv.org/abs/1810.07137"
+where = "Around Eq. (22)"
+says = "States that matter with the highest allowed speed of sound gives the most compact stable star, whatever the cap. The authors say a rigorous analytic proof is missing."
+verdict = "partly-answered"
+strength = "proof"
+finding = "We have a computer-assisted proof of it when the squared speed of sound is capped at 1/3 of light's. For caps from 1/3 to 1 we prove it to within 0.0072."
+evidence = ["R25", "R26"]
+fair = "Our proof relies on a computer, so it isn't the analytic proof they asked for."
+prior = "[Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enrique Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability."
+change = "A stable star above any value in the G08 table."

@@ -5,7 +5,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | Folder | What it's about | Status |
 | --- | --- | --- |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
-| [star-compactness](star-compactness) | How compact a stable star can be | Active |
+| [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 
 ## Start a new one
 

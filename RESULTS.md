@@ -35,6 +35,10 @@ Every main claim we've made, including the ones that turned out to be wrong.
 | [R22](#r22) | Charged branes that pass every stability test we ran can have a slower butterfly velocity than Reissner-Nordstrom. | 🔢 Numerical | [notes](explorations/sound-and-chaos) |
 | [R23](#r23) | An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed). | 🔢 Numerical | [notes](explorations/star-compactness) |
 | [R24](#r24) | The heaviest star made from a given type of matter isn't always the most compact one. | 🔢 Numerical | [notes](explorations/star-compactness) |
+| [R25](#r25) | If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works. | ✅ Proved | [G08](PAPERS.md#g08) |
+| [R26](#r26) | For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | ✅ Proved | [G08](PAPERS.md#g08) |
+| [R27](#r27) | A stable star that sits inside its own light ring must have a squared speed of sound above 0.68 of light's somewhere inside. | ✅ Proved | [G08](PAPERS.md#g08) |
+| [R28](#r28) | The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | 🔢 Numerical | [G08](PAPERS.md#g08) |
 
 ## Details
 
@@ -257,3 +261,42 @@ Every main claim we've made, including the ones that turned out to be wrong.
 - **Weak point:** Needs a strong phase transition. Only 1 of 1,860 random realistic models did it. Someone else posted a counterexample first (see C01).
 - **Used in:** [C01](CLAIMS.md#c01), [D02](DIRECTIONS.md#d02)
 - **Source:** [notes](explorations/star-compactness)
+
+<a id="r25"></a>
+### R25 · ✅ Proved
+
+**If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works.**
+
+- **Why:** Computer-assisted proof, with every rounding error bounded. A separate program confirmed the slightly weaker limit 0.27074.
+- **Weak point:** No specialist has checked it. It leaves out rotation, crusts, magnetic fields and slow phase changes. The number was already known; the proof is what's new.
+- **Used in:** [C14](CLAIMS.md#c14)
+- **Source:** [G08](PAPERS.md#g08)
+
+<a id="r26"></a>
+### R26 · ✅ Proved
+
+**For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072.**
+
+- **Why:** The same computer-assisted proof at 18 caps. A star at or above a value in the table must have faster sound inside than that row allows.
+- **Weak point:** The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
+- **Used in:** [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14)
+- **Source:** [G08](PAPERS.md#g08)
+
+<a id="r27"></a>
+### R27 · ✅ Proved
+
+**A stable star that sits inside its own light ring must have a squared speed of sound above 0.68 of light's somewhere inside.**
+
+- **Why:** Follows from the table in G08, because light can circle outside a star only if GM/Rc² is at least 1/3.
+- **Weak point:** The exact threshold is only a calculation, about 0.721. The same assumptions as R25 apply.
+- **Source:** [G08](PAPERS.md#g08)
+
+<a id="r28"></a>
+### R28 · 🔢 Numerical
+
+**The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls.**
+
+- **Why:** At a cap of 0.001 the density ratio is 13.97, against 14.04 for the Bonnor-Ebert cloud. Both values close in as the cap falls.
+- **Weak point:** It follows quickly from known physics, so we don't claim to be first.
+- **Used in:** [D11](DIRECTIONS.md#d11)
+- **Source:** [G08](PAPERS.md#g08)

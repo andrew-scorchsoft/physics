@@ -7,11 +7,12 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Active | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
+| 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 24 | [D04 · The least squeezable star](#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
+| 22 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Idea | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
@@ -42,6 +43,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
 | [D10](#d10) | 3 | 2 | 4 | 5 | 3 | 2 | **22** |
+| [D11](#d11) | 2 | 4 | 5 | 2 | 2 | 5 | **22** |
 | [D05](#d05) | 2 | 3 | 4 | 1 | 4 | 5 | **21** |
 | [D07](#d07) | 2 | 3 | 5 | 1 | 4 | 4 | **21** |
 | [D08](#d08) | 5 | 1 | 3 | 1 | 3 | 2 | **20** |
@@ -57,19 +59,19 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 What mass and radius would prove that sound beats the 1/3 limit inside a neutron star?
 
 - **Why it matters:** It's a central question about dense matter. If the limit holds, a stable star of 2 suns under about 10.9 km would settle it.
-- **First step:** Prove the version of D01 with the squared speed of sound capped at 1/3, then compare it with published masses and radii.
+- **First step:** The limit is now proved in [G08](PAPERS.md#g08). PSR J0740+6620 gives about 0.245, well below 0.271. Next, use the full uncertainties for several stars, and allow for rotation.
 - **What would kill it:** D01 failing, or a published bound that already does better.
 - **Grows from:** [D01](DIRECTIONS.md#d01), [C02](CLAIMS.md#c02)
 
 <a id="d01"></a>
 ### D01 · Prove how compact a star can be when sound is slower
 
-**27 out of 35 · Active**
+**27 out of 35 · Done**
 
 If sound inside a star never passes a given speed, how compact can the star be and stay stable?
 
 - **Why it matters:** It would turn a star's measured size and mass into a minimum speed of sound inside it. The answer when sound can reach light speed has already been claimed by Maeda (see C02).
-- **First step:** Prove the case where the squared speed of sound is at most 1/3 of light's. Our calculations give a limit of about 0.271.
+- **First step:** Done in [G08](PAPERS.md#g08): exact at a cap of 1/3, and within 0.0072 for every cap up to 1. The exact limit for every cap is still open.
 - **What would kill it:** A stable star above the limit, or an earlier proof for slower sound.
 - **Grows from:** [G07](PAPERS.md#g07), [R23](RESULTS.md#r23), [C02](CLAIMS.md#c02)
 - **Working notes:** [explorations/star-compactness](explorations/star-compactness)
@@ -122,6 +124,18 @@ Does the dark force limit survive a realistic map of what surrounds each galaxy?
 - **First step:** Rebuild the acceleration field from public catalogues.
 - **What would kill it:** The public data not being complete enough.
 - **Grows from:** [DS10](PAPERS.md#ds10), [R04](RESULTS.md#r04), [C11](CLAIMS.md#c11)
+
+<a id="d11"></a>
+### D11 · Is the critical gas cloud the most compact stable cloud?
+
+**22 out of 35 · Idea**
+
+If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse?
+
+- **Why it matters:** Clouds like this form stars. It's the weak-gravity version of G08, so it might have a proof that needs no computer, and that could show how to finish G08.
+- **First step:** Repeat the G08 argument with Newton's gravity. Search first for an earlier proof.
+- **What would kill it:** A stable cloud above 2.4345, or an earlier proof.
+- **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
