@@ -1,0 +1,7 @@
+0.53 I: leaves=3171 discarded=0 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+0.53 A: leaves=64 discarded=0 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+0.53 B0: leaves=7278 discarded=20 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+0.53 B1: leaves=2309 discarded=18 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+0.53 N: leaves=7750 discarded=422 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+0.53 S: leaves=3087 discarded=11 failed=0 root=True uncovered=0 unused=0 bad-discards=0 OK
+CAP 0.53 C0=0.310814 tiles=23659 ALL OK

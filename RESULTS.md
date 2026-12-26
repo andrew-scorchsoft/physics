@@ -313,7 +313,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 **For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072.**
 
-- **Why:** The same computer-assisted proof at 18 caps. A star at or above a value in the table must have faster sound inside than that row allows.
+- **Why:** The same computer-assisted proof at 18 caps, with the upper limits confirmed by a separate program (0.27074 at the lowest cap). A star at or above a value in the table must have faster sound inside than that row allows.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
 - **Weak point:** The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it.
 - **Used in:** [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14)

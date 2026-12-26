@@ -210,7 +210,7 @@ paper = "G08"
 status = "proved"
 checked = "rerun"
 claim = "For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072."
-why = "The same computer-assisted proof at 18 caps. A star at or above a value in the table must have faster sound inside than that row allows."
+why = "The same computer-assisted proof at 18 caps, with the upper limits confirmed by a separate program (0.27074 at the lowest cap). A star at or above a value in the table must have faster sound inside than that row allows."
 weak = "The exact formula for every cap is still a conjecture. The heavy pulsar PSR J0740+6620 is too spread out for the table to say anything about it."
 
 [[result]]
