@@ -24,7 +24,7 @@ assert zero(L0v(v, e, c, cp)-(L0/v).subs(U, 3-v*e)), 'compact form of L0/v'
 print('algebra: all identities hold')
 
 # ---------- the function c(v) = (2U - v)/H(v) ----------
-H = [mpf(a)/10000 for a in (55181, -39658, 9915, -2063, 366)]
+H = [iv.mpf(a)/10000 for a in (55181, -39658, 9915, -2063, 366)]
 def poly(a, t):
     """interval value of a polynomial, expanded about the middle of the cell to keep it tight"""
     t = iv.mpf(t); m = iv.mpf((t.a+t.b)/2 if t.delta > 0 else t.a); m = iv.mpf(m.a); a = [iv.mpf(q) for q in a]; n = len(a)

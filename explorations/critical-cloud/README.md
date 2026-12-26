@@ -16,13 +16,13 @@ Bonnor and Ebert answered this in the 1950s for gas at one temperature. Real clo
 G M / (R s²)  ≤  2.4345
 ```
 
-Only the critical Bonnor-Ebert cloud reaches the limit. For molecular gas at 10 K, it's about 20 Suns of gas for each parsec of radius.
+Only the critical Bonnor-Ebert cloud reaches the limit. For molecular gas that stays at 10 K, it's about 20 Suns of gas for each parsec of radius.
 
 | Statement | Status | Checked |
 | --- | --- | --- |
 | **Theorem 1.** The limit above, when gas follows one pressure curve | PROVED by hand | Two AI referees, 5,000 random clouds, a search of 15.9 million layered clouds, and a third agent who was given only the question and found the same limit with its own proof |
 | **Theorem 2.** No cloud in balance passes 2.5176, stable or not, and the Bonnor-Ebert mass is the largest | KNOWN in substance | We prove it for clouds with density jumps too. See [who had it first](LITERATURE.md) |
-| **Theorem 3.** The limit still holds for slow phase changes, layers of different gas, and gas that can't shed heat in time | Computer-assisted, **not refereed yet** | [STRONGER.md](STRONGER.md) |
+| **Theorem 3.** The same limit for layers of different gas, and for matter that converts at once or not at all when squeezed. Here `s` must cap both how the cloud is built and how it responds | PROVED, with a computer checking two inequalities | One AI referee re-derived it and rebuilt the computer step with other software. Its three small fixes haven't been read again. [Proof](STRONGER.md) |
 
 ## Why it's true
 
