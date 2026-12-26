@@ -45,3 +45,11 @@ We tuned these two things to match Newton's curve and the published Yukawa table
 - **Torque, second way** (`direct.py`): adding up the pull between points in ordinary space matches the main code to 1 part in 100,000, for Newton and for sizes of 33 and 60 micrometres.
 - **Plant and recover** (`plant.py`): see `results/plant.txt`.
 - **Changing the assumptions** (`sensitivity.py`): the limit moves between 31 and 38 micrometres. It is 38 to 41 if the closest runs are dropped, 44 with only the early runs, and 54 without the 120 signal, which carries nearly all the power.
+
+## Search for earlier work, 26 December 2026
+
+We found no earlier fit of this force shape to data after 2006. But switching gravity off has been limited with newer data for two other shapes, both near 27 micrometres, and those deserve the credit:
+- Braccini et al., arXiv 2611.38148 (27 November 2026), section V.A. They point out that a Yukawa force of strength -1 is gravity from smeared-out masses, and read the limit off Lee et al.
+- Chen, Qin, Tan and Shao, Phys. Rev. D 99, 104008 (2019). HUST 2015 data, "nonlocal" gravity, 27 micrometres. We could read only the abstract.
+Someone still predicts this effect: Danielsson and Giri, arXiv 2606.20942, say gravity shuts off near 10 micrometres and link it to Sundrum's idea.
+Cross-check: our code run on the strength -1 case is in `results/cross_check.txt`.
