@@ -33,7 +33,7 @@ $\epsilon=2\cdot10^{-5}\sqrt h\,b_c^4$ and change only the formula for
 $D'$ to
 
 $$
-D'=[d+(b_c-d)W(r/h)-10b_c\epsilon r^4](1-P)+20\epsilon(2.5-r)P,
+D'=[d+(b_c-d)W(r/h)-10b_c\epsilon r^4] (1-P)+20\epsilon(2.5-r)P,
 $$
 
 where $W$ is smooth, nonincreasing, one up to $1/2$ and zero from 1

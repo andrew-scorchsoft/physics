@@ -79,6 +79,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
+| [R56](#r56) | For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R57](#r57) | Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R58](#r58) | For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
 
 ## Details
 
@@ -603,3 +606,36 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
 - **Source:** [notes](explorations/fat-graviton)
+
+<a id="r56"></a>
+### R56 · ✅ Proved
+
+**For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term.**
+
+- **Why:** An early charge deficit tightens the upper comparison. A thin scalar shell gives a smooth family with an exact fit. Integer intervals bound the errors in both calculations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The supremum is still unknown. Stability here tests the homogeneous scalar block at fixed flux. An engineered example passing that test could fail another.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)
+
+<a id="r57"></a>
+### R57 · ✅ Proved
+
+**Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference.**
+
+- **Why:** Join two scalar profiles of opposite sign with matching couplings at zero. A third work setting separates this pair. Both pass the homogeneous scalar test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The theory was designed for the example. Other observables, including the chemical potential, distinguish these states.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)
+
+<a id="r58"></a>
+### R58 · ✅ Proved
+
+**For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas.**
+
+- **Why:** Change one branch beyond the observed region and adjust two parameters to keep the horizon equation and the chemical potential. Strict stability inequalities on that region survive.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested.
+- **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
+- **Source:** [notes](explorations/shear-gap)

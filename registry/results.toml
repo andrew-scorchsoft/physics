@@ -455,3 +455,30 @@ exploration = "explorations/fat-graviton"
 status = "false"
 claim = "The 2020 data limit the fat graviton to 0.033 mm."
 why = "We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source."
+
+[[result]]
+id = "R56"
+exploration = "explorations/shear-gap"
+status = "proved"
+checked = "read"
+claim = "For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term."
+why = "An early charge deficit tightens the upper comparison. A thin scalar shell gives a smooth family with an exact fit. Integer intervals bound the errors in both calculations."
+weak = "The supremum is still unknown. Stability here tests the homogeneous scalar block at fixed flux. An engineered example passing that test could fail another."
+
+[[result]]
+id = "R57"
+exploration = "explorations/shear-gap"
+status = "proved"
+checked = "read"
+claim = "Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference."
+why = "Join two scalar profiles of opposite sign with matching couplings at zero. A third work setting separates this pair. Both pass the homogeneous scalar test."
+weak = "The theory was designed for the example. Other observables, including the chemical potential, distinguish these states."
+
+[[result]]
+id = "R58"
+exploration = "explorations/shear-gap"
+status = "proved"
+checked = "read"
+claim = "For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas."
+why = "Change one branch beyond the observed region and adjust two parameters to keep the horizon equation and the chemical potential. Strict stability inequalities on that region survive."
+weak = "The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested."

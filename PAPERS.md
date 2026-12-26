@@ -182,7 +182,7 @@ Count how often a field crosses zero and you know how many fast instabilities th
 
 Two measurements limit both the size of a horizon and how much of its energy is electrical.
 
-**Verdict:** Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right.
+**Verdict:** Answers part of a question from Mohsenvand's 2026 preprint. The paper gives 73.45% to 75.40%. [Later work](explorations/shear-gap) narrows that to 74.7664% to 75.09% for the homogeneous scalar test.
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
