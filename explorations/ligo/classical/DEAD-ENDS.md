@@ -20,3 +20,5 @@
 - **"The first three rows follow the action."** FALSE. Only the first does.
 - **Theorem 1 for moving parts, "at no more than its starting value, under any Hamiltonian".** FALSE. The proof bounds the trace norm, and the contrast is only the size of the trace, which can start smaller. Opposite labels on the two paths give a contrast of 0, and flipping one label lifts it to exp(-E). It needs the inside to start in the same state on both paths. Our own random test missed it, because it only tested the trace norm.
 - **"No model of the interferometer".** FALSE as a title. The check uses the three-grating geometry. It only does without the gratings' strength.
+- **Theorem 1 for moving parts, second wording: "if the inside starts in the same state on both paths".** FALSE for a mixed inside that is correlated with the path. Both paths can carry the same even mixture while the fringes cancel, and one sign flip lines them up. The start must be uncorrelated with the path as well.
+- **"A 1 MDa run would close every reading."** Too strong. If the 2025 rule's D2 means the scalar noise, and only alpha at least 3 beta is required, LIGO sets no limit on that noise at all.

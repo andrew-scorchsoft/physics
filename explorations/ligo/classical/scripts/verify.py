@@ -1,10 +1,18 @@
-"""Reruns the main numbers and checks them. About a minute. Prints PASS or FAIL per line."""
-import os, sys
+"""Reruns the main numbers and checks them, in under a minute. Prints PASS or FAIL per line.
+The slow simulations and fits run side by side in at most 3 processes, one thread each."""
+import multiprocessing, os, sys
+from concurrent.futures import ProcessPoolExecutor
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 import cosmo, kill_test, modes, cutoffs, phantom, fit
 import interference as si
 import bound as bd
+
+pool = ProcessPoolExecutor(3, mp_context=multiprocessing.get_context("fork"))
+FIT = {cl: pool.submit(fit.limit, cl) for cl in "AB"}
+WAVE = {E0: pool.submit(si.simulate, E0, runs=1200) for E0 in (.5, 1.5)}
+DUST = {k: (pool.submit(phantom.simulate, k, n=40000), pool.submit(phantom.simulate, k, n=200, noise=False)) for k in ("traceless", "trace")}
+MODE = pool.submit(modes.mc_rad, 10., 5.)
 
 bad = 0
 def check(name, ok, val=""):
@@ -20,7 +28,7 @@ check("noise/radiation ratio grows as time cubed", abs(rad(i)/rad(np.searchsorte
 for k in (3., 10., 30.):
     y = modes.moments_rad(k, 40., 5.); v = 25*(y[2]+k*k*y[0])/modes.closed_rad(k, 40., 5.)
     check(f"mode k={k}: moments match closed form", abs(v-1) < .01, round(v, 4))
-m, s, t = modes.mc_rad(10., 5.); check("Monte Carlo mode", abs(m-t) < 4*s, (round(m, 2), round(t, 2)))
+m, s, t = MODE.result(); check("Monte Carlo mode", abs(m-t) < 4*s, (round(m, 2), round(t, 2)))
 e1, e2 = modes.energy_sum_rad(40., 5.); check("sum over modes gives Q t/3", abs(e1/e2-1) < .01, round(e1/e2, 4))
 for k in (100., 300.):
     u, v = modes.moments_lcdm(k, 1e4); check(f"mode k={k} H0 to today", abs(u/v-1) < 1e-3, round(u, 4))
@@ -29,7 +37,7 @@ check("planted: no redshift is caught", abs(e1/(e2*3)-1) > .5)
 
 lim = {}
 for cl, want in (("A", cutoffs.QA), ("B", cutoffs.QB)):
-    q, c = fit.limit(cl); lim[cl] = q; check(f"expansion limit, closure {cl}", abs(q-want) < .05, round(q, 2))
+    q, c = FIT[cl].result(); lim[cl] = q; check(f"expansion limit, closure {cl}", abs(q-want) < .05, round(q, 2))
 (lo, hi), I = cutoffs.region(False), cutoffs.ligo(1)[1]
 check("LIGO limits", abs(lo/7.85e-68-1) < .01 and abs(hi/2.265e-67-1) < .01, (lo, hi))
 check("friction formula good to 6%", abs(I/.5-1) < .06, round(I, 3))
@@ -43,7 +51,7 @@ check("f(k) excluded by > 10^23, f(omega) by > 10^11", qk/cutoffs.QB > 1e23 and 
 less, tr, thr, ok = phantom.algebra()
 check("constraint drift 5 : -1/2, threshold 3/13", ok and (less, tr) == (5, -phantom.sp.Rational(1, 2)) and thr == phantom.sp.Rational(3, 13), (less, tr, thr))
 for k, want in (("traceless", -4e-4), ("trace", 1e-4)):
-    m, s = phantom.simulate(k, n=40000); m0 = phantom.simulate(k, n=200, noise=False)[0]
+    m, s = DUST[k][0].result(); m0 = DUST[k][1].result()[0]
     check(f"simulated dust from {k} noise", abs(m-m0-want) < 5*s, (round(m*1e4, 3), "+-", round(s*1e4, 3), "x 1e-4"))
 s2, s0, thr, vec, tt = phantom.conserved(); A = phantom.sp.Symbol("A")
 check("conserved kernel: 5 and -1/2 for uniform noise, threshold 3/10", (s2.subs(A, 1), s0.subs(A, 1), thr) == (5, -phantom.sp.Rational(1, 2), phantom.sp.Rational(3, 10)))
@@ -72,7 +80,7 @@ q3, q4 = bd.no_model(.66, .09, (4e5, 1.1e6), 170.), bd.no_model(.66, .09, (4e5, 
 check("the 140 is fragile: 33 if clusters reach 1.1 MDa, nothing at 1.2", abs(q3[2]-33) < 1 and q4[2] == 0, (round(q3[2]), round(q4[2])))
 check("letting the fastest clusters off still leaves 49", abs(bd.fast_tail()-49.1) < .5, round(bd.fast_tail(), 1))
 am = bd.all_missing(); check("all missing contrast blamed on gravity: above about 450 in 95% of draws, middle about 1,000", 440 < am[0] < 485 and 950 < am[1] < 1080, np.round(am))
-os_ = bd.other_spread(); check("spread of 107 nm: 2022 volume short by 29; 5.8 left; as printed 0.8 to 3.2 left", abs(os_[0]-29.1) < .3 and abs(1/os_[1]-5.83) < .05 and abs(1/os_[2]-.80) < .01 and abs(1/os_[3]-3.21) < .03, np.round([os_[0], 1/os_[1], 1/os_[2], 1/os_[3]], 2))
+os_ = bd.other_spread(); check("spread of 107 nm: 2024 rule short by 1.3 x 10^8; 2022 volume short by 29; 5.8 left; as printed 0.8 to 3.2 left", abs(os_[0]-29.1) < .3 and abs(1/os_[1]-5.83) < .05 and abs(1/os_[2]-.80) < .01 and abs(1/os_[3]-3.21) < .03 and abs(os_[4]/1.33e8-1) < .01 and abs(os_[2]-1.25) < .01, np.round([os_[0], 1/os_[1], 1/os_[2], 1/os_[3]], 2))
 rng = np.random.default_rng(3); worst = 9.
 for _ in range(200):                       # the inequality itself: random lumpy densities on a grid
     m = rng.exponential(1, 500)**rng.uniform(0, 4); worst = min(worst, (m**2).mean()/m.mean()**2)
@@ -80,8 +88,10 @@ check("Cauchy-Schwarz on 200 random densities", worst >= 1, round(worst, 3))
 # Theorem 1 with moving parts. Our first wording was FALSE. The counterexample is planted here for good.
 b0, b1, cap = bd.counterexample(); check("FALSE wording is caught: contrast rises from 0 to 0.549 above a claimed ceiling of 0", b0 < 1e-12 and abs(b1-np.exp(-.6)) < 1e-9)
 check("corrected ceiling (starting trace norm) holds, and is reached, in the counterexample", abs(b1/cap-1) < 1e-9, (round(b1, 3), round(cap, 3)))
+df, c0, c1, cap = bd.correlated_start(); check("second FALSE wording is caught: same inside on both paths, correlated with the path, contrast 0 to 0.449", df < 1e-12 and c0 < 1e-12 and abs(c1-np.exp(-.8)) < 1e-9, (round(c0, 3), round(c1, 3)))
+check("starting trace norm still gives the right ceiling there", abs(c1/cap-1) < 1e-9)
 sh = np.array([bd.internal_motion(seed=k) for k in range(300)]); ot = np.array([bd.internal_motion(seed=k, shared=False) for k in range(300)])
-check("corrected theorem: 300 random cases starting the same on both paths", sh.max() <= 1, np.round(sh.max(0), 3))
+check("corrected theorem: 300 random starts, inside uncorrelated with the path", sh.max() <= 1, np.round(sh.max(0), 3))
 check("any other start: the trace norm keeps its ceiling, the contrast breaks the old one", ot[:, 1].max() <= 1 < ot[:, 0].max(), np.round(ot.max(0), 3))
 check("ball: formula in space and in wavenumber agree", abs(si.ball()/si.ball(1e-11)-1) < .03)
 b1, b2, b3 = bd.blur(), bd.blur(2.6e-10), si.blur_from_xrays(hi)
@@ -91,10 +101,10 @@ check("1 MDa at 25 m/s: gap 118 nm, flight 79 ms", abs(si.h/(1e6*si.u*25)*si.L/s
 check("noise the fringes need: 1.6e-64; LIGO needs Omega 7e-11 to shut the weakest reading", abs(F["any mass inside the cluster, beam average"]*bd.ceiling(7.5e-10)/1.56e-64-1) < .01 and abs(7.5e-10*v["v2025_action"]/6.7e-11-1) < .02)
 check("loss of exp(-6.6) leaves about 0.1%", 1e-3 < np.exp(-n[2]) < 2e-3)
 check("speed spread of a cluster held to 1 fm is over 180 m/s", si.hbar/(2*1e-15*si.M) > 180, round(si.hbar/(2*1e-15*si.M)))
-check("one-loop running is far too small to help", si.running(hi) < 1e-60, si.running(hi))
+check("one-loop running over 14 powers of ten (25 Hz waves to 100 nm): one part in 10^66", 5e-67 < si.running(hi, 14) < 2e-66 and 13.9 < np.log10(si.C/25/1e-7) < 14.2, si.running(hi, 14))
 for E0 in (.5, 1.5):
-    r_, w_, s_ = si.simulate(E0, runs=1200); check(f"wave simulation, strength {E0}", abs(r_-w_) < 4*s_, (round(r_, 3), round(w_, 3), "+-", round(s_, 3)))
+    r_, w_, s_ = WAVE[E0].result(); check(f"wave simulation, strength {E0}", abs(r_-w_) < 4*s_, (round(r_, 3), round(w_, 3), "+-", round(s_, 3)))
 # planted failure: the wave-packet rule must not describe the simulated fringe
-r_, w_, s_ = si.simulate(1.5, runs=1200); rule = np.exp(-1.5*(4/3*np.pi*si.R**3)/si.d**3)
+r_, w_, s_ = WAVE[1.5].result(); rule = np.exp(-1.5*(4/3*np.pi*si.R**3)/si.d**3)
 check("planted: spread-cubed rule doesn't fit the simulation", abs(r_-rule) > 10*s_, (round(r_, 3), round(rule, 3)))
 print("all passed" if not bad else f"{bad} FAILED"); sys.exit(bad > 0)

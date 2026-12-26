@@ -59,3 +59,12 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 31. **Our own version of the referee's error test** gives a factor above 456 to 480 in 95% of draws (three seeds), and 469 with more draws. The referee has 454. The papers say "about 450".
 32. **Opened before citing:** 1601.03672 (source), 2603.26075 (source), 2511.10738 and 2611.38148 on heating (source). The Nature version of the sodium paper was read only through an automated reader on PubMed Central, because the publisher's page was down. It gives the same masses, contrasts, geometry and limit. It says that the source makes clusters beyond 1 MDa. The reader found no coherence length there, so that number is credited to the arXiv version.
 33. **Not refereed:** the wording of items 29 to 31 and of the draft paper as it now stands.
+
+## Fifth pass, after the fourth referee and a blind repeat (26 December 2026)
+
+34. **The second wording of Theorem 1 was FALSE too.** Checked by building the state by hand. An even mix of (path 1 + path 2) with the inside in 0 and (path 1 - path 2) with it in 1 gives the block B = diag(1/4, -1/4). Both paths carry the same inside state, half the identity, and the trace of B is 0. A sign flip on one path makes it 1/2. In item 29 we wrote "if both paths share an internal state, B is a number times a positive matrix". That's right only if the inside is also uncorrelated with the path. `verify.py` now plants this case (contrast 0 to 0.449).
+35. **The theorem and proof now use the fourth referee's words exactly**, with its three optional additions. All five required fixes and all seven optional ones are in. None is rejected. The new quotations from 2203.01982, 2511.10738 and 2605.05375 were found in the arXiv source.
+36. **One consequence we added ourselves.** The referee's point about the scalar reading also limits our statement on heavier clusters: that reading stays open if only alpha at least 3 beta is required. It's now in the paper, the README and the prediction. **Unchecked.**
+37. **Blind repeat** (`blind/`): 637 with our way of counting, and 671 with its own sharper bound for the time when the copies overlap. That bound comes within about 0.01% of the uniform ball's value.
+38. **`verify.py`** now runs its slow parts in up to 3 processes and takes about 30 seconds.
+39. **Not checked by anyone but the author:** the paper's paragraph "Why the start matters", the wording of the 107 nm figures under Table 1, the "14 powers of ten" and "one exception" in Section 5, and the status box.

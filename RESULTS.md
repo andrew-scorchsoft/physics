@@ -67,6 +67,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R41](#r41) | In the least noisy models of classical gravity without smearing, mirror-symmetric bodies shifted within 72 degrees of the line joining them never become entangled. | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-01) |
 | [R42](#r42) | Watching a quantum clock can't slow it by a fraction e without scrambling it at a rate of at least w√(2e). | ❌ False |  | [notes](explorations/wave-1/t05-101) |
 | [R43](#r43) | A two-level clock slowed by steady watching must scramble at a rate of at least w√(e(2-e)). | ✅ Proved | ✍️ Worked out again | [notes](explorations/wave-1/t05-101) |
+| [R44](#r44) | If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
+| [R45](#r45) | In the linear version of that theory, a body on two separated paths loses contrast at least as fast as a uniform one of the same mass and volume would, however its mass is arranged or moves inside. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/classical) |
+| [R46](#r46) | A horizon with evenly spaced levels, one line exactly at zero area change and a gentle, linear response can't swallow a wave and stay silent past half its return time. | ✅ Proved | ✍️ Worked out again | [notes](explorations/ligo/moonshot) |
+| [R47](#r47) | For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5. | 🔢 Numerical |  | [notes](explorations/ligo/corrections) |
 
 ## Details
 
@@ -482,3 +486,41 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Only for two levels and steady watching. Specialists may already know it, and textbooks on nuclear magnetic resonance weren't checked.
 - **Source:** [notes](explorations/wave-1/t05-101)
+
+<a id="r44"></a>
+### R44 · 🔢 Numerical
+
+**If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster.**
+
+- **Why:** Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637.
+- **Weak point:** The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
+- **Source:** [notes](explorations/ligo/classical)
+
+<a id="r45"></a>
+### R45 · ✅ Proved
+
+**In the linear version of that theory, a body on two separated paths loses contrast at least as fast as a uniform one of the same mass and volume would, however its mass is arranged or moves inside.**
+
+- **Why:** The Cauchy-Schwarz inequality, plus a trace-norm argument for moving parts. A referee proved it a second way.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The inside must start the same on both paths, with nothing linking it to the path. Our first two wordings missed that and were false. The inequality is elementary, so only its use here is ours.
+- **Source:** [notes](explorations/ligo/classical)
+
+<a id="r46"></a>
+### R46 · ✅ Proved
+
+**A horizon with evenly spaced levels, one line exactly at zero area change and a gentle, linear response can't swallow a wave and stay silent past half its return time.**
+
+- **Why:** Such a ladder's answer runs backwards after half a cycle, so it can't stay moved. A second referee proved the size of the smallest real return.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It says which models are consistent. LIGO couldn't see the effect. Lines offset by half a step escape it, and so may a hard push such as a merger.
+- **Source:** [notes](explorations/ligo/moonshot)
+
+<a id="r47"></a>
+### R47 · 🔢 Numerical
+
+**For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5.**
+
+- **Why:** The published formula expands in a quantity that is about 30 where the limit is set, and it needs to be small. Two separate codes agree.
+- **Weak point:** The number depends strongly on gamma: at 0.99 it is 4.9e-6. No physicist has checked it, and the paper's authors haven't been asked.
+- **Source:** [notes](explorations/ligo/corrections)

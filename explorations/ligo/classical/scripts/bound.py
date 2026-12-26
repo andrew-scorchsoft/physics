@@ -12,8 +12,9 @@ A uniform ball does slightly better than this because it also loses contrast whi
 The body need not be rigid. While the copies are apart the loss acts on the left and the right of
 the block B that links the paths, each time by at least exp(-K a (M^2/V) dt), whatever the parts are
 doing. So the trace norm of B falls at least that fast. The contrast is |Tr B|. It obeys the same
-ceiling IF THE INSIDE STARTS IN THE SAME STATE ON BOTH PATHS, because then the two are equal at the
-start. Our first wording left that condition out and was FALSE: see counterexample().
+ceiling IF THE INSIDE STARTS IN THE SAME STATE ON BOTH PATHS, UNCORRELATED WITH THE PATH, because then
+the two are equal at the start. Our first wording had no condition: FALSE, see counterexample(). Our
+second said only 'the same state': also FALSE for a mixed inside, see correlated_start().
 
 Averages: the published allowed loss is one number for the whole beam. So we ask for the alpha at which
 the beam-averaged fringe falls as much as it does at the experiment's own 95% limit."""
@@ -192,13 +193,14 @@ def all_missing(draws=6000, seed=5):
 
 def other_spread():
     """Table rows if 'spread' meant our largest gap (107 nm) and not the grating period (133 nm):
-    2022 volume, 2025 volume with the action's factors, 2025 rule as printed (two readings of D2)."""
+    2022 volume, 2025 volume with the action's factors, 2025 rule as printed (two readings of D2),
+    2024 rule."""
     v, x = window_rows(), si.d/si.SMAX
-    return v["v2022"]*x, v["v2025_action"]*x**3, v["v2025_tensor"]*x**3, v["v2025_scalar"]*x**3
+    return v["v2022"]*x, v["v2025_action"]*x**3, v["v2025_tensor"]*x**3, v["v2025_scalar"]*x**3, v["v2024"]*x**2
 
 
 def counterexample(loss=.6):
-    """Why Theorem 1 needs the inside to start the same on both paths. A uniform ball carries a label
+    """Why Theorem 1 needs a condition on the start (first wording FALSE). A uniform ball carries a label
     that doesn't change its density, up on one path and down on the other, so the contrast starts at 0.
     One path's Hamiltonian then flips the label. Returns the contrast before and after, and the
     corrected ceiling (starting trace norm times the loss)."""
@@ -207,6 +209,20 @@ def counterexample(loss=.6):
     flip = expm(-.5j*np.pi*np.array([[0, 1], [1, 0]]))            # acts on the second path only
     after = np.exp(-loss)*B @ flip.conj().T
     return abs(np.trace(B)), abs(np.trace(after)), np.linalg.svd(B, compute_uv=False).sum()*np.exp(-loss)
+
+
+def correlated_start(loss=.8):
+    """Why 'the same state on both paths' isn't enough (second wording FALSE). Half the time prepare
+    (path 1 + path 2) with the inside in 0, half the time (path 1 - path 2) with it in 1. The inside
+    is the same even mixture on both paths, but the fringes cancel. Then path 1 flips the sign of
+    state 1. The density is a uniform ball throughout. Returns the largest difference between the two
+    inside states, the contrast before and after, and the ceiling from the starting trace norm."""
+    plus, minus = np.array([1, 1])/2**.5, np.array([1, -1])/2**.5
+    rho = .5*np.kron(np.outer(plus, plus), np.diag([1, 0])) + .5*np.kron(np.outer(minus, minus), np.diag([0, 1]))
+    one, two, B = rho[:2, :2], rho[2:, 2:], rho[:2, 2:]            # inside given each path, and the block linking them
+    after = np.diag([1, -1]) @ B*np.exp(-loss)
+    return (abs(one - two).max(), 2*abs(np.trace(B)), 2*abs(np.trace(after)),
+            2*np.linalg.svd(B, compute_uv=False).sum()*np.exp(-loss))
 
 
 def internal_motion(n=5, seed=2, steps=60, dt=.02, shared=True):
@@ -248,14 +264,14 @@ def figure():
     plt.rcParams.update({"font.family": "sans-serif", "mathtext.fontset": "dejavusans"})
     ink, teal, rust = "#173348", "#006B6B", "#A33F19"
     r = window_rows()
-    rows = [("Mass in the nuclei (rms radius 3 fm)", r["nuclei"], r["nuclei"]),
-            ("Any mass kept inside the cluster (our bound)", r["any"], r["any"]),
-            ("2024 rule: nucleus \u00d7 spread \u00d7 spread", r["v2024"], r["v2024"]),
-            ("2022 volume: size \u00d7 size \u00d7 spread", r["v2022"], r["v2022"]),
-            ("2025 rule as printed: spread cubed", r["v2025_scalar"], r["v2025_tensor"]),
-            ("2025 volume with the action's factors", r["v2025_action"], r["v2025_action"])]
-    fig, ax = plt.subplots(figsize=(8.4, 3.7), dpi=170)
-    ax.axvspan(1e-4, 1, color=teal, alpha=.09, lw=0); ax.axvline(1, color=ink, lw=1.2)
+    rows = [("In the nuclei (3 fm)", r["nuclei"], r["nuclei"]),
+            ("Anywhere inside the\ncluster (our bound)", r["any"], r["any"]),
+            ("2024 rule: nucleus\n\u00d7 spread \u00d7 spread", r["v2024"], r["v2024"]),
+            ("2022 volume: size\n\u00d7 size \u00d7 spread", r["v2022"], r["v2022"]),
+            ("2025 rule as printed:\nspread cubed", r["v2025_scalar"], r["v2025_tensor"]),
+            ("2025 volume, with\nthe action's factors", r["v2025_action"], r["v2025_action"])]
+    fig, ax = plt.subplots(figsize=(6.5, 3.9), dpi=170)
+    ax.axvspan(1e-5, 1, color=teal, alpha=.09, lw=0); ax.axvline(1, color=ink, lw=1.2)
     ax.axvline(2.6/7.5, color=ink, lw=1, ls=(0, (3, 2)))
     for i, (name, a, b) in enumerate(rows[::-1]):
         c = rust if a > 1 else teal
@@ -264,13 +280,13 @@ def figure():
         else: ax.plot(a, i, "o" if a <= 1 else "s", color=c, ms=7)
         e = int(np.floor(np.log10(b)))
         t = ("%.2f to %.2f" % (a, b)) if b > a else ("%.2f" % a if a < 1 else "%.0f" % (float("%.2g" % a)) if a < 1e4 else r"$%.0f\times10^{%d}$" % (a/10.**e, e))
-        ax.text(b*2.2 if a > 1 else 6e-3 if b > a else a/2.2, i + .2, t, fontsize=8, color=ink, ha="left" if a > 1 else "center")
-    ax.text(.006, 5.62, "LIGO allows", ha="center", fontsize=8.5, color=ink); ax.text(1.5, 5.62, "LIGO forbids", fontsize=8.5, color=ink)
-    ax.set_xscale("log"); ax.set_xlim(1e-4, 1e20); ax.set_ylim(-.5, 6)
-    ax.set_yticks(range(6)); ax.set_yticklabels([x[0] for x in rows[::-1]], fontsize=8.5, color=ink)
-    ax.set_xlabel("Least noise the sodium fringes need, divided by the most LIGO allows", fontsize=9, color=ink)
+        ax.text((b if a > 1 else .8)*2.2, i + .2, t, fontsize=9.5, color=ink)
+    ax.text(2.5e-3, 5.62, "LIGO allows", ha="center", fontsize=9.5, color=ink); ax.text(1.5, 5.62, "LIGO forbids", fontsize=9.5, color=ink)
+    ax.set_xscale("log"); ax.set_xlim(1e-5, 1e20); ax.set_ylim(-.5, 6)
+    ax.set_yticks(range(6)); ax.set_yticklabels([x[0] for x in rows[::-1]], fontsize=9.5, color=ink)
+    ax.set_xlabel("Least noise the fringes need, over the most LIGO allows", fontsize=9.5, color=ink)
     for k in ("top", "right", "left"): ax.spines[k].set_visible(False)
-    ax.tick_params(axis="y", length=0); ax.tick_params(axis="x", labelsize=8, colors=ink)
+    ax.tick_params(axis="y", length=0); ax.tick_params(axis="x", labelsize=9, colors=ink)
     fig.tight_layout()
     fig.savefig(os.path.join(HERE, "../paper/window.pdf"), metadata={"CreationDate": None}); fig.savefig(os.path.join(HERE, "../window.png")); plt.close(fig)
 
@@ -289,6 +305,7 @@ if __name__ == "__main__":
     print("                                  0.4 to 1 MDa fringes", no_model(.66, .09, (4e5, 1e6), 170.))
     for c, x in step_by_step(): print("  %-50s %.0f" % (c, x))
     print("counterexample to the first wording: before, after, corrected ceiling:", counterexample())
+    print("correlated start: difference, before, after, ceiling:", correlated_start())
     print("shared start, worst of 60:", max(internal_motion(seed=q) for q in range(60)))
     print("other starts, worst contrast over the old ceiling:", max(internal_motion(seed=q, shared=False)[0] for q in range(60)))
     print("fast tail let off:", fast_tail(), " all missing contrast blamed on gravity (5%, 50%):", all_missing())

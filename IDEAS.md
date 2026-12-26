@@ -606,7 +606,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 408 | 61 | [T01-16 · How much can a light dilaton loosen the Gauss-Bonnet causality limit?](explorations/thousand-directions/territories/T01.md#t01-16) | Core bet | Not started |
 | 409 | 61 | [T03-11 · Stress-test the new strengthened null energy bound on free fields](explorations/thousand-directions/territories/T03.md#t03-11) | Core bet | Not started |
 | 410 | 61 | [T04-03 · Can gravity really predict the top mass? Test the ratio, not the numbers](explorations/thousand-directions/territories/T04.md#t04-03) | Quick win | Not started |
-| 411 | 61 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](explorations/thousand-directions/territories/T05.md#t05-16) | Quick win | Active |
+| 411 | 61 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](explorations/thousand-directions/territories/T05.md#t05-16) | Quick win | Done |
 | 412 | 61 | [T07-52 · Can non-invertible selection rules keep the Higgs light in a 4D GUT?](explorations/thousand-directions/territories/T07.md#t07-52) | Core bet | Not started |
 | 413 | 61 | [T09-38 · Audit asymptotically safe Standard Model extensions with the a-theorem](explorations/thousand-directions/territories/T09.md#t09-38) | Quick win | Not started |
 | 414 | 61 | [T12-21 · Hot early universe versus gravity's invisible coupling](explorations/thousand-directions/territories/T12.md#t12-21) | Quick win | Not started |
