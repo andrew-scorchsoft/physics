@@ -58,6 +58,8 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
+| Not scored yet | [T17-105 · Matter on the space of metrics can't be ordinary matter unless you add a second symmetry by hand](explorations/thousand-directions/territories/T17.md#t17-105) | explorations/geometric-unity | Not started |
+| Not scored yet | [T17-106 · A disguised third family always brings a crowd that the Higgs boson would have noticed](explorations/thousand-directions/territories/T17.md#t17-106) | explorations/geometric-unity | Not started |
 
 ## Challenged scores
 
