@@ -7,11 +7,12 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't do the same work as a live branch. Pick something else, or something that adds to it, and tell the user what you avoided. Never push to a branch another session is using.
 - Claim your work before you start: set the `status` of the idea or direction to `"active"`, commit and push. Work that isn't pushed is invisible to everyone else. Push again after each finding.
 - If a claim has had no commits for 3 days, treat it as abandoned. Read what it left before you take over.
-- When you finish or stop, change the status and write the `outcome`.
+- When you finish or stop, change the status and write the `outcome` and `verdict`.
+- Give out result, claim or prediction numbers last. `tools/active.py` shows the next free ones. If `main` has used yours by the time you merge, renumber yours.
 
 **Before you start**
 - Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
-- Search the literature before you calculate. Several "new" ideas here turned out to be published already.
+- Search the literature before you choose, not after. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
 - Write down what would kill the idea, then try that first.
 
 **While you work**
@@ -19,7 +20,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't cite from memory. Three titles written from memory were wrong, so open the source and check it.
 - Don't judge someone's paper without opening it. Quote the section and its scope, be fair, and say what would change our mind.
 - Don't trust one numerical method. Confirm with a second, independent one before you believe a surprise.
-- Don't referee your own result. Give a fresh agent the claim without your reasoning and ask it to break it.
+- Don't referee your own result. Give a fresh agent the claim without your reasoning and ask it to break it. For a result that matters, give another one only the question, not the answer.
+- Changed a proof after its referee finished? It's unchecked again. Get a fresh referee for the new part, or say plainly that nobody has checked it.
+- Say how a proof was checked, not who approved it. Use the `checked` labels in `RESULTS.md`, and pick the weaker one if you're unsure.
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 

@@ -26,6 +26,7 @@ descendant = false
 helps = ["T01", "T17"]
 scores = [4, 2, 4, 4, 3, 4, 3, 2]
 scorer_notes = ["Sharp lemma on 11D multiplets, high payoff, but five-point factorisation with towers of massive multiplets is heavy and may leave freedom.", "I confirm eleven-dimensional residues stay positive through level 14, so four points cannot kill it. Five-point supermultiplet factorisation in 11D is hard. Closest 2201.11575 and 2502.20372.", "No paper found on 11D factorisation (2212.00151 nearest). Level one fits a 2^16 long multiplet, so the first lemma may pass and the work moves to hard level-two, five-point systems."]
+verdict = "known"
 outcome = "The string's formula can't work in eleven dimensions, but the deciding step was published by Bossard, Howe and Stelle in 2010 (1009.0743). The hope that five particles alone would show it is false."
 prior_check = "Searched on 26 December 2026. 2604.27835 partly anticipates the side result about the string's rate."
 
@@ -69,6 +70,7 @@ descendant = false
 helps = ["T01", "T07", "T09"]
 scores = [3, 3, 4, 4, 4, 3, 4, 3]
 scorer_notes = ["Elvang et al 2601.11705 is maximal supersymmetry only; reduced case not found. Clear linear algebra, but N=2 superspace six-point setup is laborious."]
+verdict = "held"
 outcome = "No, not with the published condition. With eight supercharges, the rule on one six-scalar amplitude fixes none of the four-gluon numbers. Whether applying the rule to every six-scalar amplitude restores them is open."
 prior_check = "Searched on 26 December 2026 using the web, arXiv and the titles of 35 papers citing 2601.11705. That paper says sixteen supercharges are more restrictive, without a proof for eight. We found no earlier proof."
 no_prediction = "It shows what a mathematical argument for strings needs. It doesn't say which particles exist."

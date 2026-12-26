@@ -13,6 +13,7 @@ descendant = false
 helps = ["T07", "T08", "T02", "T18"]
 scores = [4, 5, 4, 5, 3, 3, 3, 3]
 scorer_notes = ["Euler-class argument checks out and gives a short proof. Fonseca 1504.03695 and Nesti-Percacci 0909.4537 treat only particular groups.", "Order-of-vanishing argument is right: excess of order 5 forces a ten-dimensional internal vector, then unique factorisation gives 0 or 1. Mirrors known in standard cases (0909.4537). All-embeddings version not found.", "Vanishing-order-five argument kills three families. But 0909.4537 counts two families for complex SO(1,13) spinors, so '0 or 1' needs fixing. That paper covers standard embeddings, not all."]
+verdict = "changed"
 outcome = "The original wording is false, because counting only spin-1/2 particles SO(7,15) gives 3 families and SO(3,19) gives 5. The corrected claim is proved: if the only unpaired matter is standard families, the group must have exactly 14 dimensions, and one irreducible multiplet holds one or two families, never three."
 prior_check = "Searched on 26 December 2026 for family unification, mirror families, fifth-order indices, gravity unification and E6 with Lorentz. Closest: 2611.24671 has the same argument without gravity, and Nesti and Percacci 0909.4537 list the four groups. We found no earlier version with gravity included."
 no_prediction = "It says that three families in one multiplet need something to deal with the leftovers. It doesn't say what the leftovers are, so it gives nothing to look for."
@@ -369,6 +370,7 @@ descendant = false
 helps = ["T10", "T03", "T09"]
 scores = [4, 3, 4, 4, 3, 4, 4, 3]
 scorer_notes = ["Integrating the conserved bulk tensor across the wall looks to give Weinberg-Witten directly; gapless-bulk convergence is the gap. No defect version found.", "Integrated bulk tensor looks conserved in 4D, so Weinberg-Witten plausibly applies; convergence with a gapless bulk is the real issue. Nearest are hep-th/0303249 and 2012.06409. Definitions leave some room for escape.", "Integrating the bulk tensor across the wall gives a covariant conserved 4D tensor, so Weinberg-Witten should apply. Clean class-wide no-go if convergence holds. Emergent-gravity discussion in 2010.04729; no defect version found."]
+verdict = "known"
 outcome = "Already stated as a remark by Elvang and Polchinski, hep-th/0209104. We add a written proof that assumes the local energy adds up to the total whatever the shape of the box."
 prior_check = "Searched on 26 December 2026 for brane, defect, domain-wall and edge-mode versions. Lopuszanski's 1984 paper is probably relevant and wasn't opened."
 

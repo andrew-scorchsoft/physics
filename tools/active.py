@@ -24,6 +24,13 @@ def marked_active(ref):
         elif v == "active": ids.add(last)
     return ids
 
+def used(ref):
+    """Highest number used on this branch for results, predictions, anomalies, claims and directions."""
+    out = git("grep", "-hE", r'^id = "[A-Z][0-9]+"', ref, "--", *(f"registry/{n}.toml" for n in ("results", "predictions", "anomalies", "claims", "directions")), need=False)
+    top = {}
+    for k, n in re.findall(r'"([A-Z])(\d+)"', out): top[k] = max(top.get(k, 0), int(n))
+    return top
+
 try: git("fetch", "--prune", "--quiet", "origin", "+refs/heads/*:refs/remotes/origin/*")
 except SystemExit as e: print(f"WARNING: couldn't refresh, so this may be out of date. {e}\n")
 
@@ -34,7 +41,7 @@ print("\nLatest on main:")
 print("\n".join(f"  {ago(l.split('|', 1)[0])}: {l.split('|', 1)[1]}" for l in git("log", "-5", "--format=%ct|%s", main).splitlines()))
 
 rows = [r.split("|", 1) for r in git("for-each-ref", "--sort=-committerdate", "--format=%(committerdate:unix)|%(refname:short)", "refs/remotes/origin").splitlines()]
-live = old = 0
+live = old = 0; top = used(main)
 print(f"\nBranches with unmerged work from the last {DAYS:g} days:")
 for t, ref in rows:
     if ref in (main, "origin", "origin/HEAD"): continue
@@ -42,6 +49,7 @@ for t, ref in rows:
     if not new: continue
     if time.time() - int(t) > DAYS * 86400: old += 1; continue
     live += 1
+    for k, n in used(ref).items(): top[k] = max(top.get(k, 0), n)
     files = git("diff", "--name-only", f"{main}...{ref}", need=False).splitlines()
     places = sorted({"/".join(f.split("/")[:3]) for f in files})
     print(f"\n  {ref.removeprefix('origin/')}{'  (this branch)' if ref == f'origin/{here}' else ''}: {len(new)} new commits, last one {ago(t)}")
@@ -49,4 +57,5 @@ for t, ref in rows:
     for c in new[-3:][::-1]: print("    commit:", git("log", "-1", "--format=%s", c))
     print("    touches:", ", ".join(places[:8]) + (f" and {len(places) - 8} more" if len(places) > 8 else ""))
 if not live: print("  none")
+print("\nNext free numbers, counting every branch above:", ", ".join(f"{k}{n + 1:02d}" for k, n in sorted(top.items())))
 if old: print(f"\n{old} older unmerged branch{'es' if old > 1 else ''} not shown. To see them: python tools/active.py 60")
