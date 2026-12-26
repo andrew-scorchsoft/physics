@@ -1,0 +1,249 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How tightly can a gas cloud be packed?},pdfauthor={Andrew Ward},pdfsubject={A sharp limit on self-gravitating gas with a capped sound speed}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Gas and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 11}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\D}{\mathrm d}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\zen}[1]{\href{https://zenodo.org/records/#1}{Zenodo #1}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 11\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+How tightly can a\\gas cloud be packed?\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}The critical Bonnor--Ebert sphere\\is the most compact cloud that can survive\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+\vspace{6mm}
+Stars form when cold clouds of gas collapse under their own weight. In the 1950s Bonnor~\cite{bonnor} and Ebert worked out how tightly a cloud can be packed before that happens, if all of its gas is at one temperature. Real clouds are less tidy. They can be warmer outside than in, layered, or change phase. Could some clever arrangement hold up a tighter cloud?
+
+We prove that it can't. Suppose the squared speed of sound never exceeds $s^2$ anywhere in a round, still cloud of mass $M$ and radius $R$. If the cloud isn't unstable, then
+\[
+ \boxed{\;\frac{GM}{Rs^2}\le2.4345\ldots\;}
+\]
+and only the critical Bonnor--Ebert cloud reaches the limit. The proof is short and needs no computer. With a computer's help, we also show that the same limit holds when the gas is layered and doesn't respond to a squeeze in the way its layers suggest.
+
+For molecular gas that stays at 10~K, the limit is about 20 Suns of gas for each parsec of radius.
+
+\tagline{\textbf{Status.} AI systems developed the argument and checked it. No specialist has reviewed it. The answer won't surprise anyone in the field: it's the weak-gravity end of a conjecture that Urbano and Veerm\"ae~\cite{uv} made about neutron stars. We found no earlier proof, but the mathematical literature was hard to search.}
+
+\newpage
+\section{The results}
+We use Newtonian gravity. A cloud is a static ball of gas with radius $R$, mass $M$, finite central density and a constant pressure outside. The pressure law $P(\rho)$ is continuous and piecewise smooth with $0\le\D P/\D\rho\le s^2$, and the density may jump at finitely many pressures. In Theorems~1 and~2, radial perturbations follow the same $P(\rho)$, and matter that crosses a jump converts at once.
+
+A cloud with $\D P/\D\rho=s^2$ throughout is \emph{isothermal}. Up to scale there is one regular isothermal cloud, cut off at any chosen radius. Its packing first reaches $v_\ast=2.434503\ldots$ at the critical Bonnor--Ebert radius, and the largest packing it ever has is $v_{\max}=2.517551\ldots$
+
+\textbf{Theorem 1.} \emph{If a cloud isn't unstable to radial perturbations, then $GM/(Rs^2)\le v_\ast$. Equality holds only for the critical isothermal cloud. Every strictly stable cloud lies below $v_\ast$, and no smaller limit works.}
+
+\textbf{Theorem 2 (mostly known).} \emph{Stable or not, every cloud has $GM/(Rs^2)\le v_{\max}$, and}
+\[
+ M\le1.18223\,\frac{s^3}{G^{3/2}\rho_R^{1/2}},
+\]
+\emph{where $\rho_R>0$ is the density just inside the surface. If the outside pressure $P_{\rm ext}$ is positive and the cap holds down to zero pressure, then also $M\le1.18223\,s^4/(G^3P_{\rm ext})^{1/2}$. This is the Bonnor--Ebert mass.}
+
+For smooth matter, the first part of Theorem~2 is a result of Cabrera Iglesias~\cite{cab}, and the rest follows quickly from the same curve.
+
+\textbf{Theorem 3 (computer-assisted).} \emph{Theorem~1's limit still holds if each piece of gas resists squeezing with its own squared sound speed $0<c_{\rm ad}^2\le s^2$, whatever the static slope, and if matter at a jump converts at once or not at all. The static cloud must satisfy $P(r_1)-P(r_2)\le s^2[\rho(r_1)-\rho(r_2)]$ for all $r_1<r_2$.}
+
+\begin{minipage}{\linewidth}\centering\includegraphics[width=.86\linewidth]{packing.pdf}\par\raggedright
+\figcap{1}{Clouds followed from the centre (top left) outwards. The teal curve is gas at one temperature, up to the critical radius. Beyond it that cloud is unstable (dashed). The red curves are four clouds with softer gas or a soft layer. Each becomes unstable at its cross. By Lemma~1 none of them can rise above the teal curve, and by Theorem~1 none can get past the dashed line without becoming unstable.}
+\end{minipage}
+
+\section{Proof of Theorem 1}
+Let $m$ be the mass inside $r$, $x=\ln r$, a prime mean $\D/\D x$, and
+\[
+ v=\frac{Gm}{rs^2},\qquad u=\frac{4\pi r^3\rho}m .
+\]
+Describe softness by a measure $\mu$ on $x$ with $v\,\D\mu=-\D\ln\rho$. Where $\D P/\D\rho>0$ this is $\D\mu=s^2(\D\rho/\D P)\,\D x$, and a density jump gives a point mass. Since $\D P=-s^2\rho v\,\D x$, the cap says $\D\mu\ge\D x$. The structure equations are
+\begin{equation}\label{st}
+ v'=v(u-1),\qquad \D u=u(3-u)\,\D x-uv\,\D\mu .
+\end{equation}
+At a jump, products with $\D\mu$ mean the limit of steep, smooth steps. At the centre $u\to3$ and $v\to0$, and $0<u\le3$.
+
+\sub{Step 1. Every cloud lies on or below the isothermal curve}
+With $\mu=x$, (\ref{st}) is a single curve $u=U(v)$ with $U'=U(3-v-U)$. On it $v$ rises and $U$ falls from 3 until $U=1$, at $v_{\max}>2$. Indeed $U+v>3$ near the centre and stays so while $U>1$, because $(U+v)'=v(U-1)$ where $U+v=3$. And $U$ must reach 1, since the only fixed point with $v>0$ is the focus $(2,1)$. Along the way $2U-v$ falls from 6 to $2-v_{\max}<0$, so it vanishes once, at $v_\ast$, and $2<v_\ast<v_{\max}$.
+
+\textbf{Lemma 1.} \emph{$u\le U(v)$ up to the first radius where $v=v_\ast$.}
+
+\emph{Proof.} Let $d=(U-u)/(U-1)$. Since $v'=v(u-1)$, the point $U(v(x))$ moves at $1-d$ times the isothermal rate. With $\D\mu\ge\D x$ this gives $\D(u-U)\le c\,(u-U)\,\D x$ with $c=3-v-u-U-U(3-v-U)/(U-1)$, which is bounded and tends to $-3$ at the centre. So $(u-U)(x)\le(u-U)(x_0)\exp\int_{x_0}^xc$, and the right side tends to 0 as $x_0\to-\infty$. $\square$
+
+So $d\ge0$ until $v=v_\ast$, and $d=0$ only on the isothermal curve.
+
+\sub{Step 2. A wobble without the softness}
+Let $\xi=rf$ be the radial displacement and $\Delta P=-s^2\rho p$ the pressure change following the gas. The zero-frequency mode satisfies
+\[
+ \D f=p\,\D\mu-3f\,\D x,\qquad \D p=-4vf\,\D x+vp\,\D\mu .
+\]
+Now put $n=up$ and $q=vf-p$. Up to a constant factor, $q$ is the change of enthalpy at a fixed place. The terms in $\D\mu$ cancel, and
+\begin{equation}\label{qn}
+ q'=uq+n,\qquad n'=-4uq-(1+u)n .
+\end{equation}
+Softness affects the mode only through $u$. Both $n$ and $q$ are continuous at a jump. Write $(q,n)=\varrho(\cos t,\sin t)$. Then
+\begin{equation}\label{t}
+ t'=-K(u,t),\qquad K=\sin^2t+(1+2u)\sin t\cos t+4u\cos^2t .
+\end{equation}
+At the centre $u=3$, and the regular mode is the one with $n=-3q$. So $t$ starts at $-\arctan3$, and solutions near there are drawn together at rate $-1$. Where $\sin t=0$, $K=4u>0$, so $t$ leaves $(-\pi,0)$ only downwards.
+
+\sub{Step 3. If $n$ vanishes before the surface, the cloud is unstable}
+Up to a positive factor, the second variation of the energy plus $P_{\rm ext}$ times the volume is
+\begin{equation}\label{W}
+ W[f]=\int mu\,(p^2\,\D\mu-4vf^2\,\D x).
+\end{equation}
+A cloud is \emph{unstable} if $W<0$ for some displacement with $\xi\to0$ at the centre and finite energy, \emph{strictly stable} if $W>0$ for all that aren't zero, and \emph{marginal} otherwise. Along the zero mode $\D(mnf)=mu(p^2\D\mu-4vf^2\D x)$, and $mnf\to0$ at the centre. So $W=0$ up to a point where $n=0$. Beyond that point use $f\propto r^{-3}$, which changes no density. It adds $-4\int muvf^2\D x$, which is negative if the point is inside the cloud, as $f=q/v\ne0$ there. If the softness is unbounded at the centre, subtract a small multiple of $r^{-3}$ from $f$ outside a tiny radius and set $f=0$ inside it. The change in $W$ tends to zero with that radius.
+
+\sub{Step 4. The comparison}
+Differentiating along the isothermal family gives its mode exactly: $f=1-1/U$, so
+\[
+ \frac nq=Y(v)=\frac{2U-v}{v-2}.
+\]
+Let $T(v)$ be the matching angle. It starts at $-\arctan3$ and first reaches $-\pi$ at $v=v_\ast$. Follow any cloud up to the first radius where $v=v_\ast$, and compare its angle $t(x)$ with $T(v(x))$, the isothermal angle at the same $v$. Along the cloud $T'=-(1-d)K(U,T)$. As $K$ is affine in $u$ and $u-(1-d)U=d$,
+\begin{equation}\label{key}
+\begin{gathered}
+ K(u,T)-(1-d)K(U,T)=d\,S(T),\\
+ S(T)=\sin^2T+3\sin T\cos T+4\cos^2T .
+\end{gathered}
+\end{equation}
+\textbf{This is where the proof is decided.} $S$ is positive for every angle, because $Y^2+3Y+4$ has discriminant $9-16<0$. So $\omega=t-T$ obeys
+\[
+ \omega'=\alpha(x)\,\omega-d\,S(T),
+\]
+with $\alpha$ bounded and $\alpha\to-1$ at the centre. As $\omega$ is bounded,
+\begin{equation}\label{sol}
+ \omega(x)=-\int_{-\infty}^xd\,S(T)\,\exp\Big(\int_y^x\alpha\Big)\D y\le0 .
+\end{equation}
+Equality needs $d=0$ all the way in, which makes the cloud isothermal.
+
+\sub{Step 5. The conclusion}
+If $GM/(Rs^2)>v_\ast$, then $v=v_\ast$ first at some radius inside the cloud. There $t\le T(v_\ast)=-\pi$, so $n$ has vanished inside, and the cloud is unstable by Step~3. If $GM/(Rs^2)=v_\ast$ and the cloud isn't unstable, then $t=-\pi$ exactly at $R$, and (\ref{sol}) makes the cloud isothermal.
+
+The limit can't be lowered. Cut an isothermal cloud off before $v$ first reaches $v_\ast$, and let $f_0=1-1/U$ and $n_0=2U-v$, both positive. For any allowed displacement $\eta$, in place of $f$,
+\[
+ W[\eta]=\int muf_0^2\big[(\eta/f_0)'\big]^2\D x+\frac{m\eta^2n_0}{f_0}\Big|_R>0\quad\text{unless }\eta=0 .
+\]
+So these clouds are strictly stable, with packing as close to $v_\ast$ as desired. At $v_\ast$ itself $n_0=0$ and $W[f_0]=0$, so the critical cloud is marginal. $\square$
+
+\section{Proof of Theorem 2}
+Let $D$ be the region $v\le v_{\max}$, $u\le U(v)$. While $v<v_{\max}$, Lemma~1's inequality keeps the cloud in $D$. If $v$ reaches $v_{\max}$ then $u\le1$ there. If $u<1$, $v$ falls. If $u=1$, then $\D u\le(2-v_{\max})\,\D x<0$ and $v$ falls just after. So the cloud never leaves $D$, which is the first claim. At the surface $4\pi G^3M^2\rho_R/s^6=v^3u\le v^3U(v)$. Along the isothermal curve $(v^3U)'=v^3U(2U-v)$, so the right side is largest at $v_\ast$. That gives the second claim. If the cap holds down to zero pressure, $\rho_R\ge P_{\rm ext}/s^2$, which gives the third. $\square$
+
+\section{Gas that doesn't follow one pressure law}
+Theorem~1 ties the way the gas responds to the way the cloud is built. Real gas needn't obey that. Layers may have different make-up, and a phase change may be too slow to happen during a wobble. Theorem~3 removes the link. Only the upper limit $s^2$ on each remains.
+
+\emph{Proof.} Unstable now means that $W<0$ for some allowed displacement, where $\xi$ is continuous at a jump if matter doesn't convert there. For any continuous $f$,
+\[
+ W[f]=\int mu\Big[\frac{c_{\rm ad}^2}{s^2}(f'+3f)^2-4vf^2\Big]\D x\ \le\ W_s[f]=\int mu\big[(f'+3f)^2-4vf^2\big]\D x .
+\]
+So it's enough to find a continuous $f$ with $W_s[f]<0$. Let $f$ be the regular zero-frequency solution for $W_s$, $X=(f'+3f)/f$ and $B=uX$. The softness cancels again:
+\begin{equation}\label{B}
+ B'=B(6-u)-4uv-\frac{B^2}u .
+\end{equation}
+$B\to9$ at the centre. If $B$ vanishes inside the cloud, continuing with $f\propto r^{-3}$ gives $W_s<0$ as in Step~3.
+
+On the isothermal curve $B=B_0(v)=U(2U-v)/(U-1)$, which vanishes at $v_\ast$. We claim that every cloud has
+\[
+ B\le\beta=B_0(v)+c(v)\,(U-u),\qquad c=\frac{2U-v}{H(v)},
+\]
+\[
+ H=5.5181-3.9658v+0.9915v^2-0.2063v^3+0.0366v^4,
+\]
+until $B$ vanishes or $v=v_\ast$. Let $I$ be the rate at which $\beta$ rises along (\ref{st}) with $\mu=x$, minus the right side of (\ref{B}) at $B=\beta$. Put $w=U-u\ge0$. An exact expansion gives
+\begin{equation}\label{I}
+\begin{aligned}
+ \frac Iw&=L_0(v)+w\Big[\frac{(c+B_0/U)^2}{U-w}-v\,\frac{\D c}{\D v}\Big],\\
+ L_0&=-v\frac{\D B_0}{\D v}-vc\,\frac{\D U}{\D v}+v(U-1)\frac{\D c}{\D v}-c\,(3+v+U)-B_0-4v+\frac{B_0^2}{U^2}+\frac{2cB_0}U .
+\end{aligned}
+\end{equation}
+So $I\ge0$ follows from two inequalities in $v$ alone, on $0<v\le v_\ast$:
+\[
+ \frac{L_0}v>0,\qquad \frac{(c+B_0/U)^2}U>v\,\frac{\D c}{\D v}.
+\]
+A computer checks both with interval arithmetic, which bounds every rounding error. Then $D=B-\beta$ obeys $\D D\le aD\,\D x-I\,\D x$, where $a=6-u-(B+\beta)/u$. Extra softness only helps, because it lowers $u$ and $c\ge0$. At the centre $D\to0$ and $a\to-3$, so $D\le0$ as in Lemma~1.
+
+If $GM/(Rs^2)>v_\ast$, then at the first radius with $v=v_\ast$ we have $B\le\beta=0$. So $B$ has vanished inside, and the cloud is unstable. In the case of equality $D=0$ at $R$. Where $v>2$, $u$ can't climb back through 1, because $\D u\le(2-v)\,\D x<0$ there. So $u\ge1$ just inside $R$, or else $v$ would be falling. Then $a$ is bounded near $R$, and $D(R)=0$ forces $I=0$. So $w=0$ throughout, and the cloud is isothermal. $\square$
+
+\section{What it means for real clouds}
+\sub{The temperature that counts}
+For gas at temperature $T$ that sheds heat quickly, $s^2=kT/\bar m$, where $\bar m$ is the mean mass of a particle. With $\bar m=2.33$ hydrogen masses and $T=10$~K the limit is 20.0 Suns per parsec, and it grows in proportion to $T$. If the temperature doesn't fall outwards, use the hottest gas in the cloud. No arrangement of layers gets round that.
+
+Gas that can't shed heat resists a squeeze more: $c_{\rm ad}^2=\gamma kT/\bar m$. If the gas has one temperature and one make-up, the limit rises by the factor $\gamma$. For $\gamma=\tfrac53$ and 10~K that's 33.4 Suns per parsec. An average temperature won't do instead. A ball of constant density with no outside pressure has $GM/R$ equal to 5 times the average of $kT/\bar m$.
+
+\sub{A test}
+The limit counts only gas pressure. Spin, turbulence and magnetic fields all help to hold real clouds up. So the prediction is this: \emph{a round, starless core with more than about 20 Suns of gas per parsec at 10~K is either collapsing or held up by something besides gas pressure.} Astronomers who use the Bonnor--Ebert limit expect much the same, so a pass wouldn't favour us. Masses measured from dust are often uncertain by a factor of about two, so only extreme cores would test it. We wrote this down before looking at any survey.
+
+\sub{The link to neutron stars}
+Our G08 paper~\cite{g08} noticed that the most compact neutron star with slow sound turns into the critical gas cloud as gravity weakens, and asked whether that cloud is the most compact too. Theorem~1 says yes. The companion paper~\cite{g10} takes the comparison of Step~4 back to Einstein's gravity, and proves the limit for every cap on the speed of sound.
+
+\section{How we checked it}
+All the checkers were AI agents, and none is a specialist.
+\begin{center}\small
+\begin{tabular}{@{}p{.22\linewidth}p{.72\linewidth}@{}}\toprule
+Check&Result\\\midrule
+Blind solver&Given only the question, it found the same limit and its own proof, in different variables. Its proof hinges on an equivalent positive quadratic.\\
+Two referees, Theorems 1 and 2&No fatal error. They found one wrong sign in a displayed equation, one false side remark and several missing steps, all fixed. Their own stability tests agreed in 69 of 69 cases.\\
+Referee, Theorem 3&No fatal error. It rebuilt the computer step with different software, and both inequalities hold. It found three small gaps, now filled.\\
+Two later readers&Read only the changes. They closed two more small gaps. Every proof step now stands.\\
+Attack&15.9 million layered clouds in one search and about 5 million in another. None is a counterexample.\\
+Control&With $c=0$ the first inequality of Section~4 fails, as it should.\\\bottomrule
+\end{tabular}
+\end{center}
+
+\sub{What the results don't cover}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Rotation, turbulence, magnetic fields, and clouds that aren't round. Non-radial perturbations can only make fewer clouds stable, so the limit survives them.
+\item Phase changes, or heating and cooling, that happen at a finite rate during the wobble.
+\item Convection. A cloud can obey the limit and still churn.
+\end{itemize}
+
+\section{Earlier work}
+\textbf{Clouds at one temperature.} Bonnor~\cite{bonnor} and Ebert found the critical cloud. Lombardi and Bertin~\cite{lb} extend Bonnor's condition to clouds of any shape, still at one temperature.
+
+\textbf{Other pressure laws.} McKee and Holliman~\cite{mh} and Curry and McKee~\cite{cm} find that the Bonnor--Ebert mass is the largest within some families of polytropes. McKee and Holliman also let the response differ from the static slope. Lin, Wang and Zhu~\cite{lwz} have a stability theory for layered gas that resists convection. We didn't find a limit of this kind in it.
+
+\textbf{The limit without stability.} Cabrera Iglesias~\cite{cab} proves $v_{\max}$ for smooth matter by comparing with the isothermal curve at equal $m/r$, as in Lemma~1. That work makes no claim about stability.
+
+\textbf{Neutron stars.} Urbano and Veerm\"ae~\cite{uv} conjecture that the stiffest matter gives the most compact star for any cap on sound. Theorem~1 is the weak-gravity limit of that. For sound up to light speed, Maeda~\cite{maeda} proved it with an approach close to our Theorem~3: a mode equation free of the density's derivative, and a comparison with a fitted correction.
+
+\textbf{What we add} is the limit for stable clouds, its proof and its extension to layered gas. We found no earlier proof or statement of it for gas clouds in Zenodo, arXiv, OpenAlex, Crossref, GitHub and the web on 26 December 2026. The thinnest part of the search was the mathematics of the Gelfand problem, which describes the same clouds in other words. We couldn't read Ebert's 1955 paper, or the books by Chandrasekhar and Horedt.
+
+\sub{Reproducibility}
+The \TeX{} source is at \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-11}{github.com/andrew-scorchsoft/physics}. The \texttt{README} there links to the longer proofs, the checking programs and the referees' code.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{bonnor} W. B. Bonnor, \emph{Boyle's law and gravitational instability}, Mon. Not. R. Astron. Soc. \textbf{116}, 351 (1956).
+\bibitem{uv} A. Urbano and H. Veerm\"ae, \emph{On gravitational echoes from ultracompact exotic stars}. \arx{1810.07137}.
+\bibitem{cab} E. Cabrera Iglesias, \emph{A uniformly sharp Lane--Emden envelope for response-bounded relativistic fluid spheres}. \zen{23740962}.
+\bibitem{g08} A. Ward, \emph{How compact can a star be if sound is slow?}, Gravity 08. \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-08}{github.com/andrew-scorchsoft/physics}.
+\bibitem{g10} A. Ward, \emph{The most compact stable star is made of the stiffest matter}, Gravity 10. \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-10}{github.com/andrew-scorchsoft/physics}.
+\bibitem{lb} M. Lombardi and G. Bertin, \emph{Boyle's law and gravitational instability}. \arx{astro-ph/0106336}.
+\bibitem{mh} C. F. McKee and J. H. Holliman II, \emph{Multi-pressure polytropes as models for the structure and stability of molecular clouds. I. Theory}. \arx{astro-ph/9903213}.
+\bibitem{cm} C. L. Curry and C. F. McKee, \emph{Composite polytrope models of molecular clouds. I. Theory}. \arx{astro-ph/9908071}.
+\bibitem{lwz} Z. Lin, Y. Wang and H. Zhu, \emph{Stability of non-isentropic gaseous stars}. \arx{2609.14250}.
+\bibitem{maeda} Y. Maeda, \emph{Radial stability of relativistic stars with sound speed at most the speed of light: the compactness bound $GM/(c^2R)\le0.35404\ldots$ under the stability condition of the reference formulation}, version 6.0. \zen{25660854}.
+\end{thebibliography}
+\endgroup
+\end{document}
