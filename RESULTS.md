@@ -82,6 +82,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R65](#r65) | If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [notes](explorations/critical-cloud) |
 | [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/critical-cloud) |
 | [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
+| [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
+| [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 | [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [notes](explorations/all-caps) |
 
 ## Details
@@ -505,7 +507,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's background limit and the 2025 sodium-cluster fringes contradict each other by a factor of about 640, wherever the mass sits inside the cluster.**
 
 - **Why:** Quieter gravity must blur superpositions more, and LIGO says it's quiet. One referee's code gave 643 and a blind repeat 637.
-- **Weak point:** The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
+- **Weak point:** Heat in solids is a far stronger test (R71), so 640 is what sodium alone needs, not what the theory needs. The theory's authors expect the noise to change with distance, which could avoid this. The idea of the contradiction was already published (2603.29230). The factor runs from 560 to 980 with the choices made.
 - **Source:** [notes](explorations/ligo/classical)
 
 <a id="r45"></a>
@@ -635,6 +637,24 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Only if the gas has one temperature and one composition. A ball of constant density reaches 5 on average, above 4.06. Two referees caught it. R65 and R66 don't use it.
 - **Source:** [notes](explorations/critical-cloud)
+
+<a id="r68"></a>
+### R68 · 🔢 Numerical
+
+**Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder.**
+
+- **Why:** Quiet noise makes matter jitter, and loud noise makes too many waves. The product has a floor that doesn't depend on how the noise changes with wavelength. A referee's own code agrees.
+- **Weak point:** It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028).
+- **Source:** [notes](explorations/ligo/blur)
+
+<a id="r71"></a>
+### R71 · 🔢 Numerical
+
+**If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10.**
+
+- **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
+- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could.
+- **Source:** [notes](explorations/ligo/classical)
 
 <a id="r72"></a>
 ### R72 · ✅ Proved
