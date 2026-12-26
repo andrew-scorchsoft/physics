@@ -26,7 +26,7 @@ cd proof
 | Folder or file | What it holds |
 | --- | --- |
 | `star.tex`, `*.pdf` | The paper and its figures |
-| `stars.py`, `small_s.py`, `plots.py` | An ordinary star solver, separate from the proof, and the figures |
+| `stars.py`, `small_s.py`, `plots.py`, `web.py` | An ordinary star solver, separate from the proof, and the figures |
 | `ident.py` | Checks the paper's main formulas with algebra software (needs SymPy) |
 | `proof/` | The interval programs, the tiles, their results and the AI's own report |
 | `rebuild/` | A second version of the main check, written from the statement alone with the CAPD library |
