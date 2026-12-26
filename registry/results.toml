@@ -497,7 +497,7 @@ exploration = "explorations/ligo/classical"
 status = "numerical"
 claim = "If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10."
 why = "Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers."
-weak = "It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R82 apply."
+weak = "It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R92 apply."
 
 [[result]]
 id = "R72"
@@ -510,7 +510,7 @@ why = "This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to
 weak = "No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps."
 
 [[result]]
-id = "R82"
+id = "R92"
 exploration = "explorations/ligo/running"
 status = "numerical"
 claim = "Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow."

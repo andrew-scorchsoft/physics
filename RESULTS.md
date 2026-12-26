@@ -85,7 +85,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
 | [R71](#r71) | If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10. | 🔢 Numerical |  | [notes](explorations/ligo/classical) |
 | [R72](#r72) | Whatever cap you put on the speed of sound, up to light's, the most compact stable star is made of the stiffest matter the cap allows. | ✅ Proved | ✍️ Worked out again | [G10](PAPERS.md#g10) |
-| [R82](#r82) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
+| [R92](#r92) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
 
 ## Details
 
@@ -654,7 +654,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If classical gravity's noise is local and equally strong at every scale, LIGO's limit means every solid should gain at least 580 watts per kilogram, wherever each atom's mass sits within 3 angstroms. Cold copper shows less than 1e-10.**
 
 - **Why:** Quieter gravity must disturb matter more, and that heats it. One AI worked it out blind and a second confirmed it with its own code. LISA Pathfinder's limit gives a gap of about 60 without gravitational waves. A third AI read the paper cold and got the same numbers.
-- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R82 apply.
+- **Weak point:** It needs equal strength over 17 powers of ten in distance, which the theory's authors don't expect. The heating formula is known (2511.00644). Heat had already been used against older models of classical gravity. In the linear theory only gravitational radiation can drain the heat, and it's far too weak: one AI derived that and another read it. Something outside the linear theory, such as friction, still could. Letting the strength change with distance avoids this only if Newton's law fails inside nuclei or the ways out in R92 apply.
 - **Source:** [notes](explorations/ligo/classical)
 
 <a id="r72"></a>
@@ -668,8 +668,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [C14](CLAIMS.md#c14)
 - **Source:** [G10](PAPERS.md#g10)
 
-<a id="r82"></a>
-### R82 · 🔢 Numerical
+<a id="r92"></a>
+### R92 · 🔢 Numerical
 
 **Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow.**
 
