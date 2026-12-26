@@ -1,5 +1,5 @@
-"""Leaner version of higher2.py: parity of Z1 is built in, so there are fewer unknowns and K = 6 is within reach.
-Unknown: sixteen-supercharge amplitude whose Z1 is (even part) - (odd part of twelve-supercharge six-scalar terms).
+"""Higher orders. Parity of Z1 is built in from the start, which keeps the number of unknowns down.
+Unknown: sixteen-supercharge amplitude whose Z1 is (even part) + (odd part of twelve-supercharge six-scalar terms).
 Everything is evaluated for many points at once. Usage: higher3.py K label [seed [file.npz to save a solution]]   (label 0 = no extra terms)"""
 import big; big.use_small_prime()
 import sys, time

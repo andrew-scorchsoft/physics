@@ -1,6 +1,6 @@
 """Check a saved solution at fresh momenta, using the older evaluation code (n4.py, n3.py), not the code that found it.
-The amplitude is Z1 = (sixteen-supercharge form with free numbers) with Levi-Civita part equal to minus that of a sum of
-twelve-supercharge local terms. So the total Z1 has no Levi-Civita term. Usage: certificate.py file.npz [points]"""
+The amplitude is Z1 = (sixteen-supercharge form with free numbers) minus twice a sum of twelve-supercharge
+local terms, chosen so that the total Z1 has no Levi-Civita term. Usage: certificate.py file.npz [points]"""
 import big; big.use_small_prime()
 import sys
 from n3 import dterm, drop
@@ -27,12 +27,12 @@ class Sol:
         T, Sm = drop(o.lab); d = dterm(k, Sm, [T])[0]; v = [k.s(*I) for I in PLANAR]; sd = monos(v, o.K-2)
         if o.K >= 4: sd += [k.eps(*e)*x % P for e in EPS5 for x in monos(v, o.K-4)]
         n = len(sd); return sum(c*d[i//n] % P*sd[i % n] for c, i in zip(o.w, o.sel)) % P
-    def n4part(o, k): return (o.even(k)-(o.local(k)-o.local(k.swap()))) % P      # sixteen-supercharge amplitude
+    def n4part(o, k): return (o.even(k)+o.local(k)-o.local(k.swap())) % P      # sixteen-supercharge amplitude
 def check(o, pts):
     ward_ok = tot = True
     for j in range(3*pts):                                     # generic points, then legs 1 and 4 collinear in either way
         k = kin(6) if j < pts else kin(6, par_b=(1,4)) if j < 2*pts else kin(6, par_a=(1,4)); c = wardx(k); ward_ok &= sum(ci*o.n4part(k.cyc(r)) for r, ci in enumerate(c)) % P == 0
-        z = lambda q: (o.n4part(q)+2*o.local(q)) % P           # total Z1
+        z = lambda q: (o.n4part(q)-2*o.local(q)) % P           # total Z1
         tot &= z(k) == z(k.swap())
     pole = True; S = o.S; h = lambda s5, e: sum(c*x for c, x in zip(o.five, S.five(s5, e))) % P
     for m in range(pts):                                       # five-point amplitude on its own pole, and as the residue at s34 = 0
