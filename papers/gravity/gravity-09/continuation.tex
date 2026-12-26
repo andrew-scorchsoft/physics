@@ -10,7 +10,7 @@ Use the $C^3$ norm for $U$ and $\log L$ on a closed field interval containing bo
  \dot\phi=e,\quad \dot H=(3+u)H+E/2,\qquad
  H\dot e=E_\phi-Ee/2,\qquad \dot q=uq .
 \]
-The first three equations close. Integrate $q$ afterwards from $q(0)=1$.
+The first three equations close. Integrate $q$ afterwards from $q(0)=1$. Conversely, $C=[(u-3)H-E/2]/(qb^3)$ gives $C_b=-L/q$ by differentiation and $C(0)=3$ by the expansion below.
 At a fixed interior radius match $(\phi,e,H)$ from the two sides. The three free numbers are the coefficient $a$ in $\phi\sim ab^2$, the horizon $b_h$ and the horizon field $\phi_h$.
 
 Here are details justifying differentiable shooting despite the endpoints. At zero put $\phi=b^2 p$, $e=b^2(2p+w)$ and $H=1+b^3 m$. Then
@@ -32,7 +32,7 @@ After subtracting starting values, both systems have the form $t y'=Ny+F(t,y)$, 
 \[
  y(t)\longmapsto\int_0^1 v^{-N} F(tv,y(tv))\,\mathrm dv/v
 \]
-is a contraction on a sufficiently large fixed ball for short intervals. The kernel is bounded. The same bounds on parameter derivatives give $C^1$ dependence by differentiating the fixed point (the inverse is a convergent geometric series). At zero the $w$ equation further gives $w=O(b^2)$. At the horizon the integral gives a finite first derivative by expanding its right side to first order. Ordinary interior integration completes the matching map.
+is a contraction on a sufficiently large fixed ball for short intervals. Indeed $N^2=-N$, so $v^{-N}=I+(1-v)N$. The weight supplies a factor $v$ cancelling $1/v$. The same bounds on parameter derivatives give $C^1$ dependence by differentiating the fixed point (the inverse is a convergent geometric series). At zero the $w$ equation further gives $w=O(b^2)$. At the horizon the integral gives a finite first derivative by expanding its right side to first order. For the final polynomial laws the same contraction on a small complex disc in the space of holomorphic corrections gives analytic horizon crossing. Ordinary interior integration completes the matching map.
 
 \newpage
 \section{No zero mode and no hidden gap assumption}
@@ -43,7 +43,7 @@ Take a variation in its kernel at fixed laws, $M$ and $Q$. Put $\chi=\delta\phi$
 \[
  [\delta R+R\ell-Re\chi/2]_b=0 .
 \]
-This follows by varying $2R_b=E/(qb^4)$ and using $(Re)_b=E_\phi/(qb^4)$. The bracket vanishes at zero since $R=b^{-3}-1+O(b)$ with fixed mass and $\ell=O(b^4)$. Thus $\delta H=He\chi/2$. At the simple horizon $\delta b_h=0$. Varying the scalar equation now gives precisely $\mathcal L\chi=0$ from Section~\ref{setup}.
+This follows by varying $2R_b=E/(qb^4)$ and using $(Re)_b=E_\phi/(qb^4)$. The bracket vanishes at zero since $R=b^{-3}-1+O(b)$ with fixed mass and $\ell=O(b^4)$. Thus $\delta H=He\chi/2$. At the simple horizon $\delta b_h=0$. Varying the scalar equation now gives precisely $\mathcal L\chi=0$ from Section~\ref{seed}.
 
 Put $\eta=\chi/e$. This is bounded with bounded derivative at both ends. At zero $e=2ab^2+O(b^4)$ with $a\ne0$. At the horizon $e\ne0$ and the variation is regular because $b_h$ is fixed. The zero equation is $-(K\eta')'-A'\eta=0$ in the shell coordinate. Integration against $\eta$ gives zero energy since $K$ vanishes at both ends. The strict positive term on the last interval forces $\eta$ to vanish there. Interior uniqueness forces $\chi=0$ throughout, so all three parameter variations vanish. The square matching derivative is invertible. The implicit function theorem continues both solutions for every sufficiently close law, keeping $M,Q$ and the zero source.
 
@@ -67,11 +67,15 @@ We show how to impose exact constraints after approximation. Fix finitely many d
 for any fixed finite $m\ge0$. The first two integrals fix $\tau_i$ and $s_i$. Since $\tau_s=1/(3b^2)$ and $b_s=1/(3b^2 W)$, these conditions also preserve derivatives of $\tau$ through order $m+2$. We preserve $b_h$ and $D_h$ separately on each branch.
 
 \sub{Independent controls before approximation}
-Keep $q$ and $\phi$ fixed. To change the horizon data use two smooth variations of $f$ supported after the last sample, one controlling its value at $b_h$ and one its first derivative. For a nearby profile the targets at the \emph{original} radius are $f(b_h)=0$ and $f_b(b_h)=-3(1-D_h)b_h^2/q_h$. Extend the seed slightly across this radius for the construction. Variations of $W$ below have support away from this patch.
+Keep $q$ and $\phi$ fixed. To change the horizon data use two smooth variations of $f$ supported after the last sample, one controlling its value at $b_h$ and one its first derivative. For every candidate, including the analytic approximants, use residuals at the \emph{original} horizon radius $b_*$,
+\[
+ f(b_*),\qquad q(b_*)f_b(b_*)/(3b_*^2)+1-D_h^{\rm seed}.
+\]
+Here $q$ is the candidate's function, which can change under approximation. Extend the seed slightly across this radius for the construction. Variations of $W$ below have support away from this patch.
 
 For each sample take cutoff polynomials supported near $b_i$ giving independent jets of $W$ there. To set the two integrals, take two nonnegative bumps in each gap $(b_{i-1},b_i)$, with $b_0=0$. Give them disjoint, ordered supports. Their ratios of second to first moment differ strictly. In order of increasing $i$ we can therefore correct both integrals at every point without changing any jet. All radii are positive and finite, so the supports can stay away from the endpoints.
 
-Recover $f=1/(qW)$ on the interior patches and $D=1+q f_b/(3b^2)$ everywhere away from zero. For small changes $D_b>0$ persists. Reconstruct both laws from Section~\ref{seed}. The changes vanish near the vacuum. The two signs of the monotone scalar let us perform these operations independently, giving a continuous finite family of common laws. The two reconstructed backgrounds coincide with their local continuations by uniqueness in Section~\ref{continuation}. All prescribed residuals, using $f,f_b$ at the old horizon for the last two, can be taken as the parameters of a small closed cube centred at zero. On this cube the residual map is the identity.
+Recover $f=1/(qW)$ on the interior patches and $D=1+q f_b/(3b^2)$ everywhere away from zero. For small changes $D_b>0$ persists. Reconstruct both laws from Section~\ref{seed}. The changes vanish near the vacuum. The two signs of the monotone scalar let us perform these operations independently, giving a continuous finite family of common laws. The two reconstructed backgrounds coincide with their local continuations by uniqueness in Section~\ref{continuation}. All prescribed residuals, including the two horizon residuals, can be taken as the parameters of a small closed cube centred at zero. On this cube the residual map is the identity.
 
 \newpage
 \section{From joined laws to analytic laws}
@@ -87,4 +91,4 @@ The continued solutions then converge uniformly in the quantities in (\ref{momen
 \sub{Why exact intervals give a different answer}
 For analytic laws, the background equations have analytic right sides throughout the open exterior. Thus $b(s)$ and $\tau(s)$ are real analytic for $0<s<\infty$. If two time curves agree on any open interval, the identity theorem makes them equal throughout. The common derivative gives $b(s)$ and the limit gives $b_h$. This conclusion needs neither stability nor equality of the laws.
 
-Conversely, start from the late-change pair of Section~\ref{pairs}, choosing the change beyond the entire prescribed finite list. The construction above preserves equal samples, equal derivatives of any prescribed finite orders and equal chemical potential, with the two original, distinct areas. It also gives a sequence of analytic pairs converging to the same seed records on any fixed compact range before the change: the cube radius can shrink to zero and the approximations can converge with it. The area difference stays fixed along that sequence. This rules out a uniform continuous inverse on that range across these laws. It says nothing about a uniform lower separation as the observed range grows.
+Conversely, start from the late-change pair of Section~\ref{pairs}, choosing the change beyond the entire prescribed finite list. The construction above preserves equal samples, equal derivatives of any prescribed finite orders and equal chemical potential, with the two original, distinct areas. It also gives a sequence of analytic pairs converging to the same seed records on any fixed compact range before the change: the cube radius can shrink to zero and the approximations can converge with it. The area difference stays fixed along that sequence. At $s=0$ use uniform convergence of the strictly increasing depth maps on a slightly larger radial interval and continuity of the limiting inverse. Thus area has no uniformly continuous inverse across these laws in the supremum norm on a fixed finite $s$ interval of positive length. It says nothing about a uniform lower separation as the observed range grows.

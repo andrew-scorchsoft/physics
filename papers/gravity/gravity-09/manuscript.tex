@@ -1,0 +1,223 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={What can finite shear measurements tell us about a horizon?},pdfauthor={Andrew Ward},pdfsubject={Finite observations of charged planar black branes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Horizon reconstruction}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 09}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\linebox}[1]{\par\medskip{\color{teal}\hrule height .7pt}\smallskip{\sffamily\color{ink}#1\par}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}\tight
+{\sffamily\small\bfseries\color{teal}RESEARCH DRAFT FOR REVIEW\hfill GRAVITY 09\quad / \quad DECEMBER 2026}
+
+\vspace{8mm}
+{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}
+What can finite shear readings\\tell us about a horizon?\par}
+\vspace{3mm}
+{\large Andrew Ward\par}
+{\small 26 December 2026\enspace $\cdot$ \enspace AI-assisted mathematical research\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\sub{The question}
+Consider two planar black holes with equal mass and electric charge, governed by the same equations. An observer measures the least work needed to shear their boundaries at several pulse durations. Could different horizon areas still give exactly the same answers?
+
+\sub{The proposed answer}
+Yes. For any finite list of settings we construct a common real-analytic matter law and two solutions with different areas. They agree even in chemical potential and in any prescribed finite number of derivatives of the readings. The law may depend on the list. For analytic laws an exact curve on any open interval, however short, fixes the area uniquely.
+
+\includegraphics[width=\linewidth]{readings.pdf}
+{\small\color{ink}\textbf{\sffamily Figure 1.} A separate example with a large area difference. The horizontal axis is the work setting $X$. The two settings in Figure 53 of Mohsenvand~\cite{camera} agree. An intermediate setting distinguishes the horizons. The lines illustrate limiting profiles. The proof preserves the three marked readings in passing to analytic laws within the bounds in Section~\ref{fits}.\par}
+
+\linebox{\textbf{Scope.} Both solutions in each pair pass the homogeneous scalar stability test at fixed electric flux. We make no claim about stability at nonzero momentum, thermal preference or a microscopic realisation. No outside specialist has checked this draft.}
+
+\newpage
+\section{The experiment and the claims}\label{setup}
+\tight
+Use four-dimensional Einstein gravity with AdS radius one and matter Lagrangian $-\frac12(\partial\phi)^2-U(\phi)-Z(\phi)F^2/4$. The neutral scalar has mass squared $-2$ at zero and vanishing source in standard quantisation. The Maxwell coupling $Z$ is positive. We use the metric and coordinates
+\[
+ \dd l^2=b^{-2}\{ f(-\dd t^2+\dd z^2)+\dd\mathbf x_2^2\},\quad
+ b_z=qf,\quad C=-\frac{(\log f)_z}{b^2}=3(1-D).
+\]
+At $b=0$, $q=f=1$ and $D=0$. We set the mass scale $M=C(0)/3$ and electric flux $Q$ to one. The nonextremal horizon $b_h$ is a simple zero of $f$. Then $\mu=3D_h$ and the area relative to the neutral scalar-free reference is $\mathcal R=b_h^{-2}$.
+
+\sub{What counts as a reading}
+For unit net strain use the optimised shear work $W_*$, wave normalisation $\gamma_{\rm w}$ and half-duration $z$ of Ref.~\cite{camera}, Section XVIII. We take its calibration as an input:
+\[
+ s=3\gamma_{\rm w}/(2W_*)=3\int_0^z b^2\,\dd z,\quad
+ X=1-e^{-s},\quad \tau(s)=z,\qquad
+ \tau_s=1/(3b^2).
+\]
+A reading specifies a point on this increasing curve. Knowing the time at a chosen work or the work at a chosen time gives equivalent local data. Arbitrary unoptimised pulses are outside the statement.
+
+\sub{Two distinct conclusions}
+\textbf{Theorem A.} For each finite list of positive settings $s_i$ and finite derivative orders there is a single law with $U$ and $\log Z$ polynomial and two solutions as above. Their areas differ. Their chemical potentials are equal. Their values and requested derivatives of $\tau$ agree at the listed settings. The pair can also match both specified readings of Figure 53 of Ref.~\cite{camera}. For any fixed finite observing range the two analytic curves can approach one another uniformly there with a fixed positive difference in area along the sequence.
+
+\textbf{Theorem B.} With just the two Figure 53 readings prescribed, one analytic law admits a pair whose areas differ by more than $10.48$ percentage points of the reference. Their chemical potentials differ. A third reading at $X=0.70$ separates this pair.
+
+Both constructions give nonnegative homogeneous scalar energy as defined in Section~\ref{seed}. The construction gives no area-gap bound independent of the observing range. It also holds for preassigned positive durations by starting with a pair equal beyond the last duration and preserving their sampled points. The proofs construct smooth exteriors with initially $C^3$ matter laws, then change the laws and restore all the prescribed data exactly.
+
+\linebox{\textbf{Order of choices.} First choose the measurements. Then construct a law shared by a pair of solutions. We have not shown that a single analytic law defeats every possible choice of measurements.}
+
+\newpage
+\section{Constructing the two branches}\label{seed}
+\tight
+Put $e=b\phi_b$, $u=e^2/4$, $R=qf/b^3$, $L=1/Z$ and $E=U+b^4L/2$. In these conventions the background equations are
+\[
+ bq_b=uq,\quad f_b=-Cb^2/q,\quad C_b=-L/q,\quad
+ 2R_b=E/(qb^4),\qquad (Re)_b=E_\phi/(qb^4).
+\]
+We use the constrained homogeneous scalar operator from Ref.~\cite{g5},
+\[
+ \mathcal L\chi=-(bR\chi_b)_b+
+ \left[\frac{E_{\phi\phi}}{qb^4}-\tfrac12(Re^2)_b\right]\chi .
+\]
+The last term includes the metric variation. We test $\int\chi\mathcal L\chi\,\dd b\ge0$ on the standard form core. Here $\chi/b$ has a Dirichlet condition at zero. The mass term cancels the inverse-square singularity there. The regular nonextremal horizon is at infinite optical distance. Compactly supported interior tests give the form by closure~\cite{g5}.
+
+\sub{A thin layer of scalar field}
+Let $r=b/b_c$, $B=b_c^3$, $c=1-D$, and let primes mean $r$ derivatives. Take $h>0$ small, $\epsilon=2\cdot10^{-5} b_c^4\sqrt h$. Write $P$ for a smooth nondecreasing step from zero to one on $[1-h,1+h]$, constant outside, and $W_0$ for a smooth decreasing cutoff equal to one up to $1/2$ and zero from 1 onwards. Choose $d,B,J$ as in Section~\ref{fits} and put
+\begin{align*}
+ q&=\exp(\epsilon r^4/4)J^P,\quad u=rq'/q,\quad f'=-3Br^2c/q,\\
+ D'&=[d+(b_c-d)W_0(r/h)-10b_c\epsilon r^4](1-P)
+                   +20\epsilon(2.5-r)P .
+\end{align*}
+For small $h$, $c,D',u>0$ on $0<r\le2$. Choose opposite signs of $e=\pm2\sqrt u$ for the two branches. Each field is strictly monotone. Reconstruct
+\[
+ L=3qD'/b_c,\qquad U=2q[-3cb^3-(3-u)qf]-b^4L/2 .
+\]
+The equation for $Re$ follows by differentiating the constraint for $E$ and dividing by the nonzero $\phi_b$ in the interior.
+
+\sub{One law across the vacuum}
+Near zero, $\phi=\pm\sqrt\epsilon\,r^2$, $D=b_c r-2b_c\epsilon r^5$. Consequently $L=3e^{\phi^2/4}(1-10\phi^2)$ and $U=-6-\phi^2+O(r^7)$. The expansions are analytic in $r$ there, so the remainder and its first three field derivatives vanish at zero. Joining the positive and negative field ranges gives a common $C^3$ law, smooth off zero. Continue both profiles slightly past their horizons and extend $U,\log L$ smoothly at the outer ends.
+
+\newpage
+\section{The scalar stability test}\label{stability}
+\tight
+For $\chi=\eta e$, direct differentiation gives $e\mathcal Le=-6 A_b$ with $A=c(1+u)+rD'$. This follows from $bR_b+(3-u)R=-C$, the scalar equation and $C_b=-L/q$. Thus the constrained energy divided by six is
+\[
+ \int (K\eta'^2-A'\eta^2)\,\dd r,\qquad K=\frac{2qfu}{3Br^2}.
+\]
+For any auxiliary function $g$ on a subinterval the same integral equals
+\[
+ \int\{K(\eta'-g\eta/K)^2+(-A'-g'-g^2/K)\eta^2\}\,\dd r
+ +[g\eta^2]_{\rm left}^{\rm right}.
+\]
+The estimates below apply to free values at the internal interfaces.
+
+\sub{Outside the step}
+On the left, $A'=cu'-uD'+rD''\le\epsilon(4r^3-20r^4)$ since $10b_c>5$ and $W_0'\le0$. This is strictly negative from $1/2$ to $1-h$. On $[0,1/2]$ use $g=-2\epsilon r^4(1-2r)$, zero at both ends. Then
+\[
+ A'+g'\le-4\epsilon r^3,\qquad
+ g^2/K\le6B\epsilon r^6/f,\qquad f\ge1-B/8 .
+\]
+Here $B<0.26$. The residual divided by $r^3$ has a strictly positive lower bound for fixed $h$. From $1+h$ to the horizon, $A'\le\epsilon(4r^3-20r)<0$ since the horizon lies before 2.
+
+\sub{Across the step}
+Solve $V'=-(V-A)^2/K$ with $V=A$ at the left edge. Set $g=V-A$. Now the residual vanishes. Write $k=1-d$ and $F=1-B(1-3d/4)$. Uniformly on the step $c\to k$, $f\to F>0$ and $rD'$ stays bounded. While $|V|\le2$,
+\[
+ V'=-\frac{3Br^2}{2qf}\{c^2u+O(1+1/u)\}.
+\]
+The error integrates to $O(h+h/\epsilon)=o(1)$. Also $\int u/q\,\dd r=-\int r(1/q)'\,\dd r\to1-1/J$. The leading loss is nonnegative with total below $0.2$ for small widths. Since $V$ starts at $1+o(1)$, it cannot exit $[-2,2]$. The right boundary term is positive because
+\[
+ g(1+h)\longrightarrow d-\frac{3Bk^2}{2F}(1-1/J)>2\cdot10^{-6}.
+\]
+Section~\ref{fits} checks the strict bound on the entire parameter rectangles. This proves nonnegativity and leaves a strictly positive contribution for any disturbance nonzero on the final open interval.
+
+\newpage
+\section{Two exact fits with widely different areas}\label{fits}
+\tight
+As $h\to0$, $D$ tends to $dr$ before $r=1$ and $d$ afterwards. The corresponding values of $q$ tend to 1 and $J$. Define
+\[
+ f_0=1-Br^3(1-3dr/4),\quad
+ s_c=3B\int_0^1\frac{r^2}{f_0}\,\dd r,\qquad
+ \tau_c=B^{1/3}\int_0^1\frac{\dd r}{f_0}.
+\]
+Put $Y=b^3$, $y=B+JF/k$ and $S(x)=\int_0^{x^{1/3}}\dd v/(1-v^3)$. On the later segment, $Y_s=Jf$, $f_s=-kf$, so
+\[
+ Y=y-(y-B)e^{-k(s-s_c)},\quad
+ \tau=\tau_c+\frac{S(Y/y)-S(B/y)}{k y^{2/3}},\qquad
+ \mathcal R=y^{-2/3}.
+\]
+Use the two rectangles with centres below and half-widths $10^{-7}$ in $B$ and $3\cdot10^{-7}$ in $J$. All three settings are later than $s_c$.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+$d$ & Centre of $B$ & Centre of $J$ & Area ratio\\
+\midrule
+0.1066 & 0.21795121144713 & 1.48499142079679 & $>0.747664$\\
+0.4 & 0.25818822331262 & 1.23189507501950 & $(0.642822,0.642823)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $X_i=0.30,0.93$ subtract the respective Figure 53 target
+\[
+ \int_0^{X_i^{1/3}}\frac{(1+0.8v^6)^{-2/3}}{1-v^3}\,\dd v
+\]
+from $\tau(-\log(1-X_i))$. In the limit both times increase with $B$ and decrease with $J$. Indeed at fixed $Y$, $c=1-d\min((Y/B)^{1/3},1)$, $q$ jumps from 1 to $J$ at $B$, and $f=1-\int_0^Y c/q\,\dd Y$. Increasing $B$ lowers $qf$ weakly, increasing $J$ raises it. Invert $s_Y=1/(qf)$ and integrate $\tau_s=Y^{-2/3}/3$ to obtain the ordering.
+
+The integer check in Section~\ref{audit} gives opposite signs on the two $B$ faces for the first residual, and on the $J$ faces for the second. It checks $y<8B$, hence $r_h<2$. All strict bounds persist uniformly for small positive widths. Indeed $1/q$ converges in integral norm, $D,f$ uniformly, and the horizon is a simple root. Near the finite readings $f$ stays bounded away from zero and the depth derivative is positive. Continuity and the rectangle intermediate value theorem give simultaneous exact fits. At $X=0.70$ the respective times lie in $(1.0978,1.0979)$ and $(1.1098,1.1099)$. The difference in area exceeds $0.747664-0.642823=0.104841$ of the reference. Retain all three settings when applying Sections~\ref{continuation}--\ref{analytic} to obtain Theorem B.
+
+\newpage
+\section{Hiding a change beyond the last reading}\label{pairs}
+\tight
+For Theorem A start with the larger-area solution of Section~\ref{fits}. Use its reflection in field space for the second branch, initially with identical $q,D$. Choose a finite observing range containing both Figure 53 points and every setting to be tested. Increase it if needed to include preassigned durations. At each finite depth $f>0$. The horizon is at infinite depth because the zero of $f$ is simple.
+
+\sub{Two constraints on the change}
+Write $R_0$ for the horizon in the coordinate $r$. Choose $a<R_0$ after the whole observed region and the step. On the negative branch choose smooth functions $w,v$ vanishing up to $a$. Take $w$ to be a nonnegative nonzero bump supported strictly inside $(a,R_0)$ and $v=1$ near $R_0$. Keep $q$ fixed and put
+\[
+ \widetilde D=D+\alpha w+\beta v .
+\]
+For a chosen $R_1\ne R_0$ sufficiently near $R_0$, set
+\begin{align*}
+ \beta&=D(R_0)-D(R_1),\\
+ \alpha&=\frac{-f(R_1)-\beta\int_a^{R_1}3Bt^2v(t)/q(t)\,\dd t}
+                    {\int_a^{R_1}3Bt^2w(t)/q(t)\,\dd t}.
+\end{align*}
+The denominator is positive. These choices give $\widetilde D(R_1)=D(R_0)$ and $\widetilde f(R_1)=0$. They fix the chemical potential while changing the area by the factor $(R_0/R_1)^2$. The temperature changes since $4\pi T=C_h b_h^2$.
+
+Both coefficients tend to zero as $R_1\to R_0$. The strict inequalities $D',c>0$ and $A'<0$ on $[a,2]$ persist for small changes in the $C^2$ norm at fixed positive width. Thus the new horizon is simple and the same scalar test holds. The fields still glue as in Section~\ref{seed} because only the negative branch away from the vacuum has changed.
+
+\sub{What remains to prove}
+Through $a$ the two optical geometries coincide. In particular they have the same work curve on the entire observed interval. The laws so far are only required to be $C^3$ at the vacuum. Also, away from the vacuum, the bumps can be smooth without being analytic. An analytic model cannot keep this exact interval agreement at unequal areas.
+
+We therefore keep the two separate areas and the sampled data. We will allow the curves to differ between the samples. The main technical problem is that approximating the matter law alone need not preserve two regular solutions at the prescribed mass and flux. We address this before imposing any measurement constraints.
+\input{continuation}
+
+\newpage
+\section{Checks, prior work and limits}\label{audit}
+\tight
+\sub{What the integer calculation certifies}
+Run \texttt{lower.py} in the linked \href{https://github.com/andrew-scorchsoft/physics/tree/0c1f8e79f076d9971619f3d188a2bbc4e935a868/explorations/shear-gap}{shear-gap directory}. It uses integer endpoints in units of $10^{-32}$ and rounds outwards. For $X=0.30$ the time residual is negative on the low-$B$ face and positive on the high face. At $0.93$ it is positive for low $J$ and negative for high $J$. All eight corners pass, with absolute margins above $10^{-9}$. The area, step exit margin, horizon position and intermediate time are bounded over whole rectangles.
+
+The program expands $1/f_0$ geometrically through degree 31 in $1-f_0$, integrating the polynomials with a remainder bounded by $B^{32}/(1-B)$. It uses 480 terms for $S$, the logarithm and the mock integral. In the last case the coefficients before integration are partial sums of the binomial series for $(1+0.8v^6)^{-2/3}$ multiplied by the geometric series in $v^3$. Their absolute values are at most 5. After extracting the leading power of $x$ or $x^{1/3}$, $5x^{480}/(1-x)$ bounds the tails. Cube roots use bisection. For $0\le t\le3$ the degree-50 exponential sum has remainder at most $2\cdot3^{51}/51!$ before inversion. A separate script, \texttt{crosscheck.py}, integrates in the radius coordinate and recovers the signs.
+
+\sub{What the construction adds}
+Fan and L\"u~\cite{fan} studied different black holes of equal mass and charge. Mohsenvand~\cite{camera} derived the geometric ceiling and studied late changes, fixed matter and neutral instability. Our extra conditions are exact finite work data in a common charged analytic theory and the stated scalar stability test. The unbounded sensitivity of analytic continuation itself is familiar~\cite{tref}. The issue here is whether the freedom survives the field equations, stability and both boundary conditions.
+
+\sub{Limits and a way to distinguish the pair}
+For fixed $M,Q$ in these units, knowing both $T$ and $\mu$ gives $b_h^2=4\pi T/(3-\mu)$. The ambiguity concerns the specified shear experiment. We do not claim that every observable agrees. Our proof gives no useful bound on polynomial degree, no explicit analytic coefficients and no proof of full dynamical stability. Its exact arithmetic covers the finite comparisons alone. The continuation and approximation steps are mathematical arguments open to review.
+
+{\footnotesize
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \href{https://arxiv.org/html/2612.01537v2}{arXiv:2612.01537v2}, Sections XVIII and XXII--XXV, especially Figure 53.
+\bibitem{fan} Z.-Y. Fan and H. L\"u, \href{https://inspirehep.net/files/0ff64b69d8121bd9fe67ea7f1feb23dc}{\emph{Charged black holes with scalar hair}} (2015), Sections 1 and 6.
+\bibitem{g5} A. Ward, \emph{Stability and the butterfly velocity of black branes}, \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-05}{Gravity 05}, Sections 2--5, AI-assisted draft (2026).
+\bibitem{tref} L. N. Trefethen, \href{https://doi.org/10.1007/s10543-020-00802-7}{\emph{Quantifying the ill-conditioning of analytic continuation}}, BIT 60 (2020), 901--915.
+\end{thebibliography}}
+\end{document}
