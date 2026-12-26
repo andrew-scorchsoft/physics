@@ -112,7 +112,8 @@ class Setup:
         rn=gso_series(r,0,0); rr=gso_series(r,1,0)
         A=B=0
         for t,n,z in s.light(sec,c,axes):
-            A+=z*L0*np.conj(rn.get(-n/2,0)); B+=z*L0*np.conj(rr.get(-n/2,0))
+            h=-sp.Rational(n)/2; h=F(int(h.p),int(h.q))  # a sympy key never matches a Fraction key, so this used to drop states
+            A+=z*L0*np.conj(rn.get(h,0)); B+=z*L0*np.conj(rr.get(h,0))
         return A,B
     def levelmatch(s,sec):
         """the pair (f, f^n) must equal (f,1): T^n acts trivially on Z[f,1]"""

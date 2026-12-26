@@ -1,23 +1,25 @@
 # Q0214: Q8 orbifolds with odd rank and no hypers
 
-26 December 2026. One agent's work. **No specialist has checked it, and no second agent has refereed it.**
+26 December 2026. One agent's work, then [rebuilt from scratch by another](../../referee-orbifold/REPORT.md) with its own code. **No specialist has checked it.**
+
+> **Corrected after the rebuild.** Model B (7 vector multiplets, no hypers) survives. Model A (11 and none) is **FALSE**: it has 3 hypers. A lookup in `q8.py` compared two kinds of fraction that never match, so it silently dropped every hyper of that type in frame 111p. We've fixed the code. `rerun_fixed.py` repeats three of the 5d frames. The text below is corrected. Struck-through lines show what we said first.
 
 ## Result
 
-Type II on T^5, divided by the quaternion group Q8 at a special Narain lattice, gives 5d theories with 8 supercharges and **no massless neutral hypermultiplets**, with an **odd** number of vector multiplets.
+Type II on T^5, divided by the quaternion group Q8 at a special Narain lattice, gives a 5d theory with 8 supercharges, **no massless neutral hypermultiplets** and **7** vector multiplets, an **odd** number.
 
 | Model | Untwisted | -1 sector | i, j, k sectors | n_V | n_H (neutral) | Status |
 |---|---|---|---|---|---|---|
-| A, 5d | 5 | 0 | 2 + 2 + 2 | **11** | **0** | NUMERICAL |
-| B, 5d | 5 | 2 | 0 | **7** | **0** | NUMERICAL; needs the cocycle for the last bit |
-| A or B on a circle, 4d | | | | 12 or 8 | 0 | follows from the 5d models |
+| ~~A, 5d~~ | 5 | 0 | 2 + 2 + 2 | 11 | ~~0~~ **3** | **FALSE** as a hyper-free model |
+| B, 5d | 5 | 2 | 0 | **7** | **0** | NUMERICAL. Rebuilt independently, last bit included |
+| B on a circle, 4d | | | | 8 | 0 | follows from the 5d model |
 | C, 4d, another lattice | 6 | 2 | 0 | 8 | 0 | NUMERICAL: 64 of 1024 lifts scanned, 16 pass level matching, split 8 and 8 between two anomaly classes; which 8 are consistent is not fixed |
 
 If right, the even-rank pattern in arXiv 2309.15152 (which its authors ask to have "explained" or broken) is an accident of cyclic orbifolds. The parity argument in `../SCREEN.md` would then need a loophole. These models do not touch the bound of 22.
 
 We found no model with exactly n_V = 5 and n_H = 0, so the "real magical" theory is **not** realised here. Its untwisted sector appears, but the twisted sectors always add something in the frames we scanned.
 
-"Neutral" means still massless at a generic point of the vector moduli space. Hypers are absent there, not merely unlisted: no candidate state with p_L = 0 and p_I = 0 survives the projection. We did not list charged hypers at special points of the 5d models.
+"Neutral" means still massless at a generic point of the vector moduli space. For model B, hypers are absent there, not merely unlisted: no candidate state with p_L = 0 and p_I = 0 survives the projection. We did not list charged hypers at special points of the 5d models.
 
 ## Construction
 
@@ -29,11 +31,11 @@ We found no model with exactly n_V = 5 and n_H = 0, so the "real magical" theory
 | Frame | x | y | z | Best outcome |
 |---|---|---|---|---|
 | 111 | (0,0;1,0,0,0) | (0,0;0,1,0,0) | (0,0;0,0,1,0) | always at least 1 hyper |
-| 111p | (1/2,-1/2;1/2,1/2,0,0) | (-1/2,1/2;1/2,1/2,0,0) | (1/2,1/2;1/2,-1/2,1,0) | **no hypers** |
+| 111p | (1/2,-1/2;1/2,1/2,0,0) | (-1/2,1/2;1/2,1/2,0,0) | (1/2,1/2;1/2,-1/2,1,0) | **no hypers** (model B) |
 | 222a | (0,0;1,1,0,0) | (0,0;1,-1,0,0) | (1,-1;0,0,0,0) | at least 1 hyper |
 | 222b | (0,0;1,1,0,0) | (0,0;1,-1,0,0) | (0,0;0,0,1,1) | fails level matching |
 
-**Why 111p has no hypers.** A massless neutral hyper in the -1 sector needs a vector of norm 1 in K* (plus shift) along x, y, z. In frame 111 the axes themselves are in K*. In 111p they are not: the shortest such vector has norm 2. That is model B. In model A the shift brings norm-1 vectors back, but the Q8 projection removes them all.
+**Why 111p has no hypers.** A massless neutral hyper in the -1 sector needs a vector of norm 1 in K* (plus shift) along x, y, z. In frame 111 the axes themselves are in K*. In 111p they are not: the shortest such vector has norm 2. That is model B. In model A the shift brings norm-1 vectors back, and three hypers survive. (We first said the projection removes them all. That was the bug.)
 
 **Which sectors can be lifted.** The -1 is a commutator, so a shift along the fixed directions cannot lift it. In model B it therefore contributes 2 vectors: twist-field doublet (2) times right spinor (2 + 2) contains two singlets.
 
@@ -45,7 +47,7 @@ Totals include the untwisted n_V = 5. "Anomaly" is the class in H^3(Q8,U(1)) = Z
 
 | Frame | Lifts | Level matching | Anomaly | n_V | n_H |
 |---|---|---|---|---|---|
-| 111p | 4 | pass | 0 | 11 | 0 |
+| 111p | 4 | pass | 0 | 11 | ~~0~~ 3 |
 | 111p | 6 | pass | 0 | 7 | 0 |
 | 111p | 6 | pass | 4, **inconsistent** | 7 | 0 |
 | 111p | 16 | fail | odd multiple of 2 | - | - |
@@ -94,7 +96,7 @@ We found no earlier example of an odd 5d rank without hypers. Searched 26 Decemb
 2. **The interface argument for model A.** We assume a simple, Q8-symmetric interface forces equal anomalies, and that the fermions add nothing because both sides carry the same rotations.
 3. **The alpha formula in `anomaly.py`.** It was built by reasoning, then tested as above. It was not derived in full.
 4. **One-loop blindness.** The last bit cannot be seen in the 111p partition function for model B.
-5. All spectra come from one code. The 6d and published checks are external, but nobody has rebuilt 111p separately.
+5. ~~Nobody has rebuilt 111p separately.~~ Done: see the referee's report. Frames 111 and 222a still come from one code.
 6. No low-energy check (cubic prepotential, 5d Chern-Simons integrality) has been done. It would be a good independent test.
 
 ## Files

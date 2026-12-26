@@ -86,11 +86,13 @@ Their equation cites Botvinnik and Gilkey, whose title covers degrees 4v-1 only.
 
 **Wrong statement in the author's section 6.** "Q8 alone gives no condition" for 16 supercharges holds only if the 4 of USp(4) becomes two copies of rho. At a D4 point, Q8 can act in one SU(2), and the 4 is rho plus two singlets. Then n_V gaugini plus one dilatino give n_V + 1 even, so **n_V is odd**. That matches the known odd ranks. It is a better result than C1, because it applies to any 16-supercharge moduli space with such a point.
 
+> **Added later:** the 11 model turned out to have 3 hypers, because of a bug in that folder's code. The 7 model stands. It doesn't change the conclusion here.
+
 **The sharpest test: the Q8 orbifolds in `../q0214/orbifold/`.** That folder reports n_V = 11 and 7 with no hypers. That looks like a refutation of C1. `clash_check.py` asks whether the R-symmetry Q8 survives there.
 
 | Frame | n_V, n_H | R-symmetry Q8 | Their world-sheet anomaly |
 |---|---|---|---|
-| 111p (16 lifts) | (11,0), (7,0) | **broken**: it does not commute with the orbifold group | |
+| 111p (16 lifts) | ~~(11,0)~~ (11,3), (7,0) | **broken**: it does not commute with the orbifold group | |
 | 111 (10 lifts) | (11,1), (11,3), (19,3): sums even | survives on the lattice | consistent |
 | 111 (6 lifts) | (7,2): sum **odd** | survives on the lattice | **inconsistent** |
 | 222a (16 lifts) | (11,1), (7,3) | broken | not computed |
