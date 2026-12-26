@@ -1,0 +1,1 @@
+Dephasing model: largest (evidence cost - (log d - I)) = 4.16e-15 (must be <= 0). Largest min(I, model)/log d = 0.1533 (must be <= 0.5)

@@ -284,3 +284,72 @@ This covers bad pairs, not faults inside the measuring circuits.
 **Proof.** *Upper bound.* The mixture of |0...0⟩ and |1...1⟩ is fully separable and has relative entropy distance 1 per copy. Use data processing as in Theorem B.
 
 *Lower bound.* Parties 3 to k measure all their qubits in the X basis, with no choice of setting, and get strings k_j in T = F_2^N. Alice and Bob are left with 2^{-N/2} Σ_t χ_κ(t)|t⟩|t⟩, where κ = Σ_j k_j. They play the game of Theorem D with D = N, each measuring as before. The extra factor χ_κ shifts the sum of the labels, so the answers multiply to z χ_{c+κ}, with the same probabilities as before. The referee knows κ from the answers and scores u_A v_B χ_κ instead. Quantum players win as often as in Theorem D. In a local model with deterministic responses, parties 3 to k have no input, so κ is a constant given λ, and replacing Bob's rule v_B by v_B χ_κ gives a legal strategy for the original game. So the classical value is the same. Finish as in Theorem C. ∎
+
+## 8. Theorem I: independent settings can't get past half
+
+So far the two settings could be correlated with each other. Van Dam, Gill and Grunwald thought the right test has **independent** settings, μ(x,y) = μ_A(x) μ_B(y). Then there's a hard ceiling at half the entanglement.
+
+**Theorem I.** *Let ρ be any state of two parties, with any finite sets of local measurements, and let μ be a product distribution. Let χ_x be the Holevo quantity of the states that Alice's measurement x prepares on Bob's side. Then*
+
+    E_μ(p) ≤ ½ E_x χ_x,   and   E_μ(p) ≤ ½ min(S(A), S(B)).
+
+*For a pure state this is half the entanglement entropy. By Theorem A the same number of bits is enough for a conspiracy.*
+
+**Proof.** We may split each measurement into rank-one pieces, because forgetting the extra detail can't raise the evidence. Write I_xy for the mutual information between the outcomes a and b at settings x, y.
+
+*First local model.* Alice and Bob draw their outcomes independently from the right marginals. The cost at (x,y) is D(p ‖ p_A p_B) = I_xy.
+
+*Second local model.* Fix one of Bob's settings, y0. The hidden variable c is the outcome of y0 on Bob's half, drawn with its quantum probability p(c). Alice answers with p(a|x,c). Bob is given a state τ_c, chosen below, and measures the real setting y on it. This is local, since y0 doesn't depend on x or y.
+
+Let β_a be Bob's state when Alice gets a at setting x, with average ρ_B. Let 𝒩 be the channel that measures y0 and records the outcome, and let ℛ be the recovery map for the pair (ρ_B, 𝒩). Put τ_c = ℛ(|c⟩⟨c|). In the model, Bob's state given a is Σ_c p(c|a) τ_c = ℛ𝒩(β_a), and Alice's marginal is right. So the cost at (x,y) is
+
+    Σ_a p(a) D( y on β_a ‖ y on ℛ𝒩(β_a) ) ≤ Σ_a p(a) D_M(β_a ‖ ℛ𝒩(β_a)),
+
+where D_M is the largest relative entropy any measurement can show. Sutter, Berta and Tomamichel ([1604.03023](https://arxiv.org/abs/1604.03023), Corollary 4.2) prove that D_M(β ‖ ℛ𝒩(β)) ≤ D(β‖ρ_B) - D(𝒩β‖𝒩ρ_B), for a map ℛ that depends only on ρ_B and 𝒩. Averaged over a, the right side is χ_x - I_{x,y0}. So the cost at (x,y) is at most χ_x - I_{x,y0}, **whatever y is**.
+
+*Together.* Average over x, and then over y0 drawn from μ_B. Because μ is a product, the average of I_{x,y0} is the same number Ī as the average of I_xy. So some y0 gives a model with cost at most χ̄ - Ī, where χ̄ = E_x χ_x. The first model costs Ī. The smaller of the two is at most χ̄/2.
+
+Lastly, χ_x ≤ S(B). Swapping the two parties' roles in the whole argument gives E_μ ≤ ½ E_y χ'_y ≤ ½ S(A), where χ'_y is the Holevo quantity on Alice's side. ∎
+
+**A direct proof for maximally entangled states and projective measurements.** Here no recovery theorem is needed. Dephase Bob's half in the basis y0. When Alice gets a, Bob really holds a pure state β_a, and in the model he holds its dephased version Δ(β_a). Then D(y on β_a ‖ y on Δβ_a) ≤ D(β_a ‖ Δβ_a) = S(Δβ_a), whose average is H(b0|a) = log d - I_{x,y0}. `scripts/half_cap.py` checks this on random bases.
+
+**What it means.** A test with independent settings is stuck between two failures. If the outcomes are weakly correlated on average, guessing independently does well. If they're strongly correlated on average, then every pair of settings nearly measures the same thing, so one measurement made in advance nearly answers all of them. This settles T11-105: entanglement entropy is **not** the exact price when the settings are independent. The price is at most half of it.
+
+## 9. Theorem J: magic squares over larger number systems
+
+This game has independent settings and perfect quantum play, and the classical chance falls exponentially.
+
+**The game Q(q), q = 2^k.** Let K = F_q. Alice gets u and Bob gets w, independent and uniform among the q+1 points of the projective line over K, written as fixed vectors u = (u1,u2) and w = (w1,w2). Alice answers α in K², Bob β in K². **They win if**
+
+    α·w + β·u = √(u1 u2 w1 w2).
+
+(Every element of K has exactly one square root.) For q = 2 this is the Mermin-Peres magic square.
+
+**Theorem J.**
+1. *Players who share n = 2k Bell pairs always win.*
+2. *Classical players win with probability at most 2^{1/3} N^{-1/3} + 2/N, with N = q+1. That's about 1.26 · 2^{-n/6}.*
+
+**Proof.** *1.* Label a basis of 2k qubits by t in K². Let X^a|t⟩ = |t+a⟩ and Z^b|t⟩ = (-1)^{Tr(b·t)}|t⟩ for a, b in K². For u, w in K² put
+
+    T(u,w) = X^a Z^b,   a = (u1w1, u1w2),   b = (u2w2, u2w1).
+
+Here a·b = 0, so T is real, symmetric and squares to 1. Also T(cu,w) = T(u,cw) for c in K. From Z^b X^{a'} = (-1)^{Tr(b·a')} X^{a'} Z^b, two such operators multiply to (-1)^{Tr(b·a')} times the operator of the sum.
+
+- *Fixed u.* b·a' = u1u2(w1w2' + w2w1'). So A_u(w) = (-1)^{Tr(u1u2w1w2)} T(u,w) satisfies A_u(w)A_u(w') = A_u(w+w'). These q² operators commute. Alice measures them together and gets α with A_u(w) = (-1)^{Tr(α·w)} for all w in K².
+- *Fixed w.* b·a' = u2u1'w1w2 + u2u1'w1w2 = 0. So T(u,w)T(u',w) = T(u+u',w). Bob measures them together and gets β with T(u,w) = (-1)^{Tr(β·u)} for all u in K².
+
+T is real and symmetric, so T⊗T has the value +1 on Bell pairs. For the actual questions u and w, both players measure T(u,cw) = T(cu,w) for every c in K. Equal values mean Tr(u1u2w1w2c²) + Tr(cα·w) = Tr(cβ·u) for all c. Since Tr(z²) = Tr(z), the first term is Tr(c√(u1u2w1w2)), and the rule follows.
+
+*2.* Take deterministic players, and call (u,w) *good* if they win on it.
+
+*No 3×3 block is all good.* Take three distinct points u_i and three distinct points w_j. There are nonzero λ_i with Σλ_i u_i = 0, and nonzero μ_j with Σμ_j w_j = 0. Multiply the winning equation at (i,j) by λ_iμ_j and add up. The left side vanishes. The right side is the product of Σ_i λ_i√(u_{i1}u_{i2}) and the same thing for w. Put v_i = λ_i u_i. The square of the first factor is v_{11}v_{12} + v_{21}v_{22} + (v_{11}+v_{21})(v_{12}+v_{22}) = v_{11}v_{22} + v_{12}v_{21} = det(v_1,v_2), which isn't zero, because u_1 and u_2 are different points. So the right side isn't zero, a contradiction.
+
+*Counting (Kővári, Sós and Turán).* Let d_w be the number of u that are good with w. Each triple of u's is good with at most two w's, so Σ_w C(d_w,3) ≤ 2 C(N,3). Let d be the average. If d > 2, convexity gives (d-2)³ ≤ d(d-1)(d-2) ≤ 2(N-1)(N-2) < 2N², so d ≤ 2 + (2N²)^{1/3}. The chance of winning is d/N. ∎
+
+**Small cases.** Using Σ C(d_w,3) ≤ 2C(N,3) in whole numbers, the classical value is at most 8/9 for two pairs (exact), 20/25 for four pairs (exact, since our search reaches it), and 52/81 for six pairs, where the best we found is 46/81. Six pairs therefore give at least 0.1065 bits per pair. `scripts/field_square.py` checks the quantum signs from the Pauli products and the 3×3 claim for q up to 16.
+
+**Corollary (independent settings, many copies).** *Let P_ind(ρ) be the best evidence over product distributions. For a pure state with entanglement entropy S, P_ind(ψ^{⊗N})/N ends up between S/6 and S/2: its lower limit is at least S/6 and its upper limit at most S/2.*
+
+**Proof.** The upper bound is Theorem I. For the lower one, concentrate the entanglement as in Theorem C, which uses no communication and no settings, and play Q(2^k) with 2k = D_N or D_N - 1. ∎
+
+The true constant is open. In Q(q) the outcomes share exactly n/2 bits, which is what a game at the ceiling would need. So what's missing is a better classical bound, or a better game.
