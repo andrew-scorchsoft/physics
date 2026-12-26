@@ -89,6 +89,8 @@ generates `q' = Gam q, p' = Gam p, W' = Gam W, pi' = Gam pi`, which is the rotat
 
 *Bounded energy.* H0 has no lowest value, but the state sits entirely on `H0 = 0`. Choose a smooth bounded function h with `h(s) = s` for `|s| <= delta`, and use `h(H0)` as the Hamiltonian. Its flow is that of H0 run at speed `h'(H0)`, which is 1 wherever `|H0| <= delta`. H0 is conserved between pushes. The support is compact, so all weak enough pushes over a given stretch of time keep `|H0| < delta`. There the two systems move identically, and all responses, being derivatives at zero push, are equal. ∎
 
+**What was known.** Take the state vector as a point of phase space and `f_A = <psi|A|psi>` as the classical partner of A. Then Schrödinger's equation is Hamiltonian and brackets of the f_A copy commutators (Dirac; Strocchi 1966; Ashtekar and Schilling, gr-qc/9706069). So all responses of single averages were already available classically, to every order. The products fail: `f_A f_B` isn't `<{A,B}>/2`. Theorem 2A gets products and brackets right together, up to third order.
+
 **What this imitator still lacks.** It isn't passive, unless H_q is a constant and nothing moves. Shift q by a and p by b, both small and chosen so that `b.Gam a < 0`: the energy falls below its starting value of zero. In fairness, small pushes on its readings don't reveal this. The work done by a push `-f(t) X_A` is fixed by the response of `<X_A>`, so through third order in f it equals the work done on the quantum system.
 
 The same idea works for a state that isn't stationary, but then we only claim the time-labelled version of Theorem 2.

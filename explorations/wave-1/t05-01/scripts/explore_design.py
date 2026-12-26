@@ -107,8 +107,22 @@ if __name__ == "__main__":
     print("\nStriped plates: smallest entangling angle found", round(np.degrees(np.arctan(best[0])), 2), "degrees, at", best[1:])
     print("Discs, nearly touching, huge shift: largest thickness", round(crossing(lambda t: discs(t, 1e-6, np.inf), 1e-3, 3), 3))
 
-    # Two equal uniform spheres of radius 1, centre distance d >= 2, both shifted sideways by a.
+    # Two equal uniform spheres of radius 1, any two shifts, every branch of one clear of every branch of the other.
+    # Al-Jiddah (Zenodo 25304596), theorem 6.5, proves G > 2. This random search only checks that it is not violated.
     F = lambda u: np.where(u < 2, 1.2 - u*u/2 + 3*u**3/16 - u**5/160, 1 / np.maximum(u, 1e-9))
-    a = np.geomspace(0.01, 1e4, 4000)
-    print("Spheres, equal sideways shifts: smallest G",
-          round(min(((1.2 - F(a)) / (F(d) - F(np.hypot(d, a)))).min() for d in np.linspace(2, 6, 81)), 4))
+    rng = np.random.default_rng(5)
+    unit = lambda n: (lambda v: v / np.linalg.norm(v, axis=1)[:, None])(rng.normal(size=(n, 3)))
+    n, low = 400000, 9.0
+    for parallel in (False, True):      # nearly parallel, long shifts of touching spheres are the worst case
+        d = np.array([0, 0, 1.0]) * (2 + rng.exponential(0.3, n) * (rng.random(n) < 0.7))[:, None]
+        l1, l2 = (10 ** rng.uniform(-1.5, 3, n) for _ in "ab")
+        a, b = unit(n) * l1[:, None], unit(n) * l2[:, None]
+        if parallel:
+            b = a + unit(n) * 10 ** rng.uniform(-3, 0.5, n)[:, None]
+            l2 = np.linalg.norm(b, axis=1)
+        r = [np.linalg.norm(v, axis=1) for v in (d, d + b, d - a, d + b - a)]
+        ok = np.min(r, axis=0) >= 2
+        E1, E2 = 2 * (F(0 * l1) - F(l1)), 2 * (F(0 * l1) - F(l2))
+        X = abs(F(r[0]) - F(r[1]) - F(r[2]) + F(r[3]))
+        low = min(low, (np.sqrt(E1 * E2) / np.maximum(X, 1e-300))[ok].min())
+    print("Spheres, 800,000 random pairs of shifts: smallest G", round(low, 4), "(published bound: G > 2)")

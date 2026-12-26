@@ -49,6 +49,7 @@ if __name__ == "__main__":
     root2 = arb(2).sqrt()
     rows = [("claim: t=0.1 gap=0.1 shift=1 sideways", ((1, 10), (1, 10), (1, 1), "side"), "<"),
             ("thinner: t=0.05 gap=0.05 shift=1 sideways", ((1, 20), (1, 20), (1, 1), "side"), "<"),
+            ("control: short shift, t=0.1 gap=0.1 shift=0.5 sideways", ((1, 10), (1, 10), (1, 2), "side"), ">"),
             ("control: thick t=1 gap=0.1 shift=1 sideways", ((1, 1), (1, 10), (1, 1), "side"), ">"),
             ("control: t=0.1 gap=0.1 shift=1 along the line", ((1, 10), (1, 10), (1, 1), "line"), ">")]
     good = True

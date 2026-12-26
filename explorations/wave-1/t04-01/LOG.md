@@ -16,7 +16,7 @@ Search phrases used: "spectral dimension positivity Källén-Lehmann unitarity d
 
 ## 2. Exact hypotheses first (pen and paper)
 
-Concavity is more than we need. The bound only uses "p^2 G(p^2) never decreases". That also covers a mass, a missing pole and a positive contact term, so the unit-weight massless pole in the registry claim isn't needed.
+Concavity is more than we need. The bound only uses "p^2 G(p^2) never decreases". That also covers a mass and a missing pole, so the unit-weight massless pole in the registry claim isn't needed.
 
 ## 3. Kill test, written before running it
 
@@ -31,7 +31,7 @@ Concavity is more than we need. The bound only uses "p^2 G(p^2) never decreases"
 
 ## 5. Published result reproduced
 
-Causal set d'Alembertian (1507.00330) rebuilt from its eq. 2. d = 2: value 2 at both ends, peak 2.26 near s = 1.7 (their figure 2 peaks just above 2.25). d = 4: 2.02 at s = 0.001, peak 4.17, then back to 4 from above, as they describe. New detail: in d = 2, p^2 G rises from 1 to 2.000, so it's a positive case and it obeys the bound. In d = 4, p^2 G rises to 1.17 and then falls to 0, so positivity is lost.
+Causal set d'Alembertian (1507.00330) rebuilt from its eq. 2. d = 2: value 2 at both ends, peak 2.26 near s = 1.7 (their figure 2 peaks just above 2.25). d = 4: 2.02 at s = 0.001, peak 4.17, then back to 4 from above, as they describe. New detail: in d = 2, p^2 G rises from 1 to 2.000, so theorem 1 applies and it obeys the bound. (Corrected in section 12: rising is necessary for a positive density, not sufficient.) In d = 4, p^2 G rises to 1.17 and then falls to 0, so positivity is lost.
 
 ## 6. Change of emphasis
 
@@ -60,3 +60,28 @@ Theorem 4 uses that exp(-sF) is a positive mixture of ordinary heat kernels, so 
 ## 11. Verdict on the kill test
 
 Claim survives and is proved. The registry wording can be strengthened: neither the massless pole nor its unit weight is needed. Novelty is modest. `scripts/verify.py` passes all checks.
+
+## 12. Settling the referee's points
+
+Each point was checked again, not taken on trust. `REFEREE.md` is unchanged.
+
+1. **False 1/ln x sentence. Referee right.** For G = 1/(a ln(1+x)), P is a beta function, finite for s > d/(2a), and d_s = 2sa[digamma(sa) - digamma(sa - d/2)] = 6 x 1.5 = 9 at a = 3, s = 1, d = 4. Sentence replaced, value added to `verify.py`.
+2. **"Firm for gauge-invariant fields". Referee right.** G ~ x^(D - d/2) gives F ~ x^(d/2 - D) and d_s = 2d/(d - 2D), which needs D < d/2. Claim withdrawn, and the README now says the bound is empty for the usual gauge-invariant operators in four dimensions.
+3. **Scalar field or one form factor. Referee right.** Added to claim 1 and the setting.
+4. **Contact term. Referee right.** With c > 0 F is bounded and P is infinite. The definition now has no constant. Section 2 above used to list the contact term as extra coverage, and that has been removed.
+5. **Theorem 4 on closed spaces. Referee right, and it can be partly repaired.** The simple bound is empty there. But the proof already contained a stronger statement: the dressed dimension is at least a positively weighted average of d_0(t). That isn't empty on a closed space or a finite lattice. Written out, and tested on a ring of 50 points with the weights computed explicitly.
+6. **Equality fixes the two-point function only. Referee right.** Reworded. We don't cite the theorem about the field itself because we haven't opened it.
+7. **"A positive case". Referee right.** Section 5 corrected.
+8. **Two missing papers. Referee right.** Opened both. 1005.1509 eq. 10 and the sentence after it, and 1705.05417 section 2.2.2, say what the referee quotes. Added to the table, novelty wording softened.
+
+**Our own finds.**
+
+- The graviton coefficient at alpha = 0 changes sign at four values of beta (-2.19, 1.72, 1.98, 7.93), not one. The README named only the first.
+- Claim 5's key inequality, psi(np) <= n^2 psi(p), follows from the subadditivity of sqrt(psi), a standard fact quoted in the introduction of 1105.5016 (Jacob, Knopova, Landwehr, Schilling). So claim 5 is a one-line corollary. That paper estimates the return density up to constants. We saw no bound on dimension in the parts we read.
+- The referee's entropy argument is sound in one dimension, given eq. 2 of cs/0605047, which we opened. For d > 1 it rests on that paper's remark 14, whose details are left to the reader, so it's labelled conditional.
+
+**Extra searches, 2026-12-26:** "symmetric Levy process transition density at origin t^{d/2} p_t(0) non-increasing"; "spectral dimension lower bound topological dimension positive spectral density Kallen-Lehmann every scale"; "Nash inequality Levy process heat kernel dimension at least d sqrt psi subadditive". No earlier example of the every-scale bound or of claim 5 found. That doesn't show they're new.
+
+**Scores.** There are two challenges to T04-01 in `proposals.jsonl`. We back the second, lower one: the closest papers are nearer than we first thought, and the bound is empty for most gauge-invariant operators.
+
+**Final status: PROVED**, for a scalar two-point function (or one scalar form factor) with a convergent positive density and a finite return probability.

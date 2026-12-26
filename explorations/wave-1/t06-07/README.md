@@ -29,7 +29,7 @@ ones do shift, and arXiv 2403.00051 already said so for electric holes.
 ## Why it matters, without overselling
 
 - Smoothness of an extremal horizon is close to a test for supersymmetry in the photon-graviton sector. Ordinary charged matter fails it: 2403.00051 (section 2.1) lists the
-  terms left by an electron-like fermion or a charged scalar, and both give a non-zero `c` in row 6, with opposite signs.
+  terms left by an electron-like fermion or a charged scalar. Their `F^4` parts, the largest for light charged matter, give a non-zero `c` in row 6 (proportional to `c_7 + c_8/4`), with opposite signs.
 - Row 6 means that choosing the sign of a coupling, as in the positivity and weak-gravity arguments, can't rescue holes with a generic mix of electric and magnetic charge.
 - It isn't evidence for supersymmetry, and it says nothing about black holes we can observe, which are nowhere near this charge.
 
@@ -43,7 +43,11 @@ ones do shift, and arXiv 2403.00051 already said so for electric holes.
 - checks the charge-rotation step directly on a mixed-charge hole;
 - repeats the key numbers with a second program (`static_check.py`) that shares no code and uses true fractions.
 
-`python3 all_l_even.py` (another minute) does the exact zeros for row 2. The reasoning is in [PROOF.md](PROOF.md).
+`python3 symbolic_l_even.py` (about 20 seconds, needs sympy) proves row 2 with `l` left as a symbol. The reasoning is in [PROOF.md](PROOF.md).
+
+## What would change our mind
+
+A second program disagreeing with a rank in `classify.py`, a missing on-shell term in the six-derivative list, or a non-zero residue for `K` with odd tides at some `l`.
 
 ## Limits
 
@@ -59,7 +63,7 @@ All opened on 2026-12-26 as arXiv source, unless noted.
 
 - **2403.00051** (Horowitz, Kolanowski, Remmen, Santos): four-derivative exponent shifts for electrically charged spinning holes, including the vector shifts at zero spin. No six-derivative
   terms for charged holes, no magnetic charge, no inverse question.
-- **2303.07358**, **2503.19646**: no shift for scalar tides in four dimensions. In fairness, both say which tides they cover.
+- **2303.07358**, **2503.19646**: no shift for scalar tides in four dimensions. In fairness, both papers say it's scalar perturbations they study.
 - **2611.39093** (Discussion): states that four-derivative corrections make "even linear tides produce a logarithm", citing a Letter "in preparation". **So the four-derivative logarithm isn't our discovery.**
   We add which terms cause it, the closed form and the inverse statement.
 - **2601.20962**: logarithms far from the hole for parity-odd tides, a different effect.

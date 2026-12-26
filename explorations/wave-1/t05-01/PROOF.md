@@ -1,6 +1,17 @@
 # Proofs for T05-01
 
-Status: theorems 1 to 4 are PROVED here on paper by an AI. The numbers marked "certified" come from interval arithmetic in `scripts/`. No outside specialist has checked any of it.
+Status: theorems 1 to 4 have complete written proofs here, by an AI. A second AI checked them line by line ([REFEREE.md](REFEREE.md)). No outside specialist has. The numbers marked "certified" come from interval arithmetic in `scripts/`.
+
+**What was already published.**
+
+- **Theorem 1 is KNOWN.** It is in Al-Jiddah, [Zenodo 25304596](https://doi.org/10.5281/zenodo.25304596) (16 December 2026), proof of theorem 5.5, and in Layton and Panella, [arXiv 2612.39828](https://arxiv.org/abs/2612.39828) (23 December 2026), appendix E.
+- **The conclusion of theorem 2 is KNOWN.** Al-Jiddah's proposition 3.1 and remark 3.2 have it, using cylinders of uneven density. Ours is a separate proof for cones of uniform density.
+- **Theorem 3 is known at zero angle, and for spheres at every angle** (Al-Jiddah, theorems 6.2 and 6.5). We found no earlier statement for other mirror-symmetric bodies between 0 and 72 degrees.
+- **Theorem 4** is a short observation. For shifts along the normal, Al-Jiddah's theorem 6.1 is much stronger.
+
+We wrote these proofs before we knew of either preprint.
+
+**Scope of every statement below.** Rigid bodies in two positions each; Newtonian, continuous, memoryless classical-gravity models; one noise kernel that is the same everywhere; measuring errors uncorrelated with the kick they cause. Dropping the last condition allows noise below the floor used here (arXiv 2612.39828, appendix F).
 
 ## 0. The model and the exact entanglement test
 
@@ -26,7 +37,7 @@ For equal E, define **G = E/|X|**. Entanglement happens exactly when G < sqrt(2)
 
 **More noise only helps separability.** If D(k) = D_*(k) + D'(k) with D' >= 0, B gains (1/2)[[E'_1, -X'],[-X', E'_2]], which is positive semidefinite. So every no-entanglement result below holds for all noise allowed by the trade-off.
 
-## 1. Thin plates shifted sideways entangle
+## 1. Thin plates shifted sideways entangle (KNOWN)
 
 **Theorem 1.** Take any flat plate shape with bounded surface density, thickness t. Face it with a copy across a clear gap g, and shift both sideways by the same fixed vector a (not zero). Then G -> 1 as t, g -> 0. So the pair entangles once t and g are small enough, though one fixed plane separates the bodies in every branch.
 
@@ -42,13 +53,14 @@ with S(y) = 2(y-1+e^{-y})/y^2 and C(y) = ((1-e^{-y})/y)^2. Both S and C lie in (
 | --- | --- | --- |
 | Discs, radius 1, thickness 0.1, gap 0.1, shift 1 | 1.373 +/- 0.0007 | entangle |
 | Discs, radius 1, thickness 0.05, gap 0.05, shift 1 | 1.182 +/- 0.0008 | entangle |
+| Control: discs, thickness 0.1, gap 0.1, shift only 0.5 | 1.50 +/- 0.0013 | don't |
 | Square plates, side 2, thickness 0.1, gap 0.1, shift 1 along an edge | 1.33427940 (all digits certified) | entangle |
-| Control: discs with thickness 1 | 2.845 | don't |
+| Control: discs with thickness 1, gap 0.1, shift 1 | 2.845 | don't |
 | Control: cubes, side 2, gap 0.1, shift 1 | 4.2457 | don't |
 
 **Smearing is not doing the work.** Smear the mass with any normalised kernel g_s. In Fourier space |g_s(k)| <= 1, so E can only fall, and X tends to its bare value as the smearing length goes to 0. So each strict inequality G < sqrt(2) survives all small enough smearing.
 
-## 2. Turning one body round breaks the collinear case too
+## 2. Turning one body round breaks the collinear case too (conclusion KNOWN)
 
 **Theorem 2.** Take a solid uniform cone with base radius 1 and height H. Face it, base to base, with the same cone turned round. Shift both along their common axis by a, leaving a clear gap g between bases in the closest branch. Then G -> 1 when H -> infinity and, for each H, a and g are taken small enough. So two congruent solid bodies, separated by one plane perpendicular to the line joining them in all branches, and shifted along that line, can be entangled.
 
@@ -63,11 +75,13 @@ with S(y) = 2(y-1+e^{-y})/y^2 and C(y) = ((1-e^{-y})/y)^2. Both S and C lie in (
 
 **Certified case.** A square spire of eight blocks, each 5 tall, with sides 2, 1.871, 1.732, 1.581, 1.414, 1.225, 1, 0.707. It faces its upside-down copy, wide ends together, shift 0.02 along the line, clear gap 0.02: **G = 1.30642895**. The same two spires the same way up give G = 7.455, which respects the published bound of 2.
 
-**What this does and doesn't say about arXiv 2611.38148.** Its proof uses one density profile rho for both bodies, in one orientation, so theorem 2 isn't a gap in the proof. It shows that "identical" there has to mean "identical and the same way up".
+**What this does and doesn't say about arXiv 2611.38148.** Its proof uses one density profile rho for both bodies, in one orientation, so theorem 2 isn't a gap in the proof. It shows that "identical" there has to mean "identical and the same way up". Al-Jiddah's remark 3.2 already says so: "plane separation and collinear displacement alone do not prevent entanglement in the TD model".
 
-## 3. A repaired and wider theorem
+**Why the spire is so tall.** Al-Jiddah's theorem 6.1 says that for shifts along the normal, no pair entangles unless the size along the line (the geometric mean of the two, counting all branches) is above 60.88 gaps. The spire above has about 2,000.
 
-**Theorem 3.** Let two rigid bodies, not necessarily of equal shape, size or mass, be separated by a plane z = const in all branches. Suppose each body is mirror-symmetric in some plane parallel to it. Shift body i by a vector making an angle θ_i with the normal, with any length and any sideways direction, and place the bodies with any sideways offset. If both angles are at most 72 degrees, then E_1 E_2 >= 2 X^2. So no continuous, memoryless, unsmeared classical-gravity model obeying the noise trade-off can entangle them.
+## 3. A safe zone for tilted shifts
+
+**Theorem 3.** Let two rigid bodies, not necessarily of equal shape, size or mass, be separated by a plane z = const in all branches. Suppose each body is mirror-symmetric in some plane parallel to it. Shift body i by a vector making an angle θ_i with the normal, with any length and any sideways direction, and place the bodies with any sideways offset. If both angles are at most 72 degrees, then E_1 E_2 >= 2 X^2. So no unsmeared model obeying the noise trade-off, within the scope at the top of this page (two-position rigid bodies, one uniform noise kernel, measuring errors uncorrelated with the kick), can entangle them.
 
 *Proof.* Split everything into lateral waves q, using 1/r -> (2 pi/q) e^{-q|z|}. Drop the common 2 pi/q. Fix q.
 
@@ -89,7 +103,7 @@ So |U_+| = |U_-| = U. Among all sources on the interval with given U_+ and U_-, 
 
 *Step 4: add up the waves.* |X| <= sum |X(q)| <= sum sqrt(E_1(q) E_2(q))/sqrt(2) <= sqrt(E_1 E_2)/sqrt(2). QED
 
-If a = 0 for one body, its angle is 90 degrees and the theorem doesn't apply to it. The published collinear theorem for symmetric bodies is the case phi = 0: then c = 1, b = 2/(1-e) >= 2.
+If a = 0 for one body, its angle is 90 degrees and the theorem doesn't apply to it. The case phi = 0 was already known: then c = 1 and b = 2/(1-e) >= 2. Al-Jiddah's theorem 6.2 is stronger there, because it needs only one of the two bodies to be symmetric.
 
 **Where 72 comes from.** The bound b drops below sqrt(2) first at 72.18 degrees, at s = 0.740, with a zero-thickness layer. A single wave has negative density, though, so a real body may need a steeper angle. The smallest entangling angle found, with thin striped plates, is about 79.1 degrees (NUMERICAL, a coarse search). Between 72.2 and 79.1 degrees is open.
 

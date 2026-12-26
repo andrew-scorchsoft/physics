@@ -27,8 +27,30 @@ def laplace_string_4d(k):   # exp(-(6+2k) phi); measure exp(34 phi); metric 4 dp
     e = -(6+2*k)
     return F(e*e + 34*e, 4)
 
+def laplace_root_4d(w):
+    """Laplacian eigenvalue of exp(w.b) on E7/SU(8), b = log radii of the seven-torus, from the 63 roots."""
+    n = 7; two_rho = [F(0)]*n
+    for i in range(n):
+        for j in range(i+1, n): two_rho[i] -= 1; two_rho[j] += 1          # metric
+    for r in (3, 6):                                                     # C_ijk and the C_{mu nu i} duals
+        for i in range(n): two_rho[i] += comb(n-1, r-1)
+    dot = lambda u, v: sum(F(a)*b for a, b in zip(u, v))-F(sum(u))*sum(v)/9
+    return (dot(w, w)-dot(two_rho, w))/2
+
+def constant_in(D, k):
+    """Weight in 4D of a constant (scalar-independent) D^{2k}R^4 coupling of D-dim supergravity."""
+    m = 11-D                                 # circles 1..m already used to reach D dimensions
+    v = [F(D-4, D-2)]*m+[F(1)]*(7-m)         # volume of the last D-4 circles in D-dim Planck units
+    return [(3+k)*x for x in v]
+
 def main():
     ok = True
+    # String-free source of the constants: the known supergravity divergences, one loop in 8D (R^4)
+    # and two loops in 7D (D^4R^4), are scalar-independent there (used this way in 1009.0743).
+    free = [laplace_root_4d(constant_in(8, 0)), laplace_root_4d(constant_in(7, 2))]
+    print("Constants without string theory, from 8D R^4 and 7D D^4R^4:", *free)
+    ok &= free == [-42, -60]
+    ok &= [laplace_root_4d(constant_in(11, k)) for k in (0, 2)] == [-42, F(-560, 9)]
     print("Controls in 4D from string tree level: need -42, -60")
     print("  ", laplace_string_4d(0), laplace_string_4d(2))
     ok &= laplace_string_4d(0) == -42 == lam(0, 4) and laplace_string_4d(2) == -60 == lam(2, 4)
@@ -55,13 +77,13 @@ def main():
     g0, g3 = F(1, 3*2**7), F(1, 15*2**15)   # M-theory, 1808.10554 eq (1.2)
     print("g3/g0^2: derived 3/10, published M-theory value", g3/g0**2, "(string tree has 1/2)")
     ok &= g3/g0**2 == F(3, 10)
-    # Theorem B: f_k = M^-(6+2k), x = |grad ln M|^2, y = Laplacian ln M, all in 4D.
+    # Theorem 2 of PROOF.md: f_k = M^-(6+2k), x = |grad ln M|^2, y = Laplacian ln M, all in 4D.
     # 36x - 6y = -42 and 100x - 10y = -60.
     x = (F(lam(2, 4), 10) - F(lam(0, 4), 6))/4; y = 6*x - F(lam(0, 4), 6)
     ok &= (36*x-6*y, 100*x-10*y) == (-42, -60)
     r4 = 2*x                                # canonical scalars: (1/2)R - (1/2)(d phi)^2
     g3 = 3/(-(144*x-12*y-lam(3, 4)))        # kappa^2 g3 / g0^2
-    print("Theorem B: 4D rate^2 =", r4, " kappa^2 g3/g0^2 =", g3)
+    print("Theorem 2: 4D rate^2 =", r4, " kappa^2 g3/g0^2 =", g3)
     ok &= r4 == F(1, 2) and g3 == F(1, 2)
     for D in range(5, 12):                  # remove the torus-volume part of the rate
         n = D-4; vol = 1/(4*(F(1, 2)+F(1, n)))

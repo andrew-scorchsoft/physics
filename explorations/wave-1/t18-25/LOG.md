@@ -68,7 +68,22 @@ These percentages depend on the box I drew couplings from. They aren't statement
 ## 6. Change of course: what is the right rule?
 
 - A list of counterexamples is less useful than a repair. For the alternative left-right model the full problem reduces to one variable, and the exact answer is a closed formula. See `PROOF.md`, Theorem 1. It agrees with the direct minimum at every point tried.
-- For the left-right model I proved a missing condition (Theorem 2) but not a complete list. In 500 random points the minimum never needed unequal left and right triplets, which suggests a complete one-variable rule. That is only a numerical hint.
+- For the left-right model I proved a missing condition (Theorem 2) but not a complete list. In 500 random points the minimum never needed unequal left and right triplets, which suggests a complete one-variable rule. That is only a numerical hint. **Later found FALSE: see section 7.**
 - Checked whether the paper's other demands rescue the rules. For both left-right models there are points that pass the published rule, have a stationary vacuum of the wanted shape with six Goldstone modes and no tachyons, and are still unbounded. For the 341 model the masses do rescue the short list (see README).
 - Looked for published corrections with two more web searches and the titles of the citing papers. Found none for 1907.07153, 2111.08582, 2002.08758, 2206.05024, 2203.11462 or 2606.26752. I didn't open every citing paper.
 - The two-singlet error is already known in substance. Kannike's 2401.15126 points out the same omission in a later note by one of the same authors (2401.13863).
+
+## 7. After the referee's report
+
+Each point was checked against the papers' own source files, not just against the report.
+
+- **Fix 1, erratum to 2011.11262: accepted, and taken further.** The English page at Springer still won't open (error 503). The Russian originals of the article and the erratum are free on mathnet.ru, and we read both. The erratum drops the words "b < 0" from the test for a positive quadratic, and drops the demand that lH20 and lH02 are negative from conditions (IXb) and (Xb). It accepts our first example. It still treats the two cases as covering all singlet directions at once, so it rejects lH20 = 3, lH02 = -1, which is stable. PROVED in `verify.py`. The English translation wasn't read.
+- INSPIRE lists no erratum for the other failing papers. A web search shows one for a sister paper by the author of 2203.11462 (2301.09256, general two-doublet potential). That is a different paper, and we haven't read its erratum.
+- **Fix 2, earlier work: accepted.** Both papers are now cited and the novelty line is narrower. We didn't use the referee's suggested example: it has l1 + 2 l2 < 0, which 2605.20794 rules out. Ours, with l2 = -49/100, passes that too, and has a vacuum without tachyons at toy sizes (1, 1, 2).
+- **One correction to the referee's wording.** The report says its example passes the end tests, in a sentence that covers both papers. That holds for 2211.08445. In 2109.01671v3 the k = 0 test uses the lowered value l1 + l2 together with the full range of the mixed term, so it rejects both examples. For the same reason it can reject stable potentials: l1 = 1, l2 = -49/100, r1 = r2 = 1, a1 = 0, a2 = -a3 = 4/5 satisfies Theorem 1 but fails that test, although the paper calls it necessary. This arises only when 2 lambda2 > lambda3 in that paper's notation. It rests on our reading of its substitution for lambda00, so it isn't counted in the table.
+- **Fix 3, 331: accepted.** The assumption is now stated in the README and in `criteria.py`.
+- **Fix 4, longer 341 list: accepted.** The two 341 papers now have separate rows.
+- **Fix 5, unequal triplets: accepted.** Recomputed with our own code in `verify.py`. We checked the referee's sketch step by step and wrote it out as Theorem 3. The three-kinds statement is PROVED for r4 = 0.
+- **Fix 6, scotogenic scan: accepted.** The table of input ranges in 2606.26752 has every quartic coupling positive.
+- **Fix 7, "same mistake": accepted.** Replaced by a plain list of causes.
+- Reran `verify.py` (all pass), `audit.py 60 5` (all three controls found) and `unequal_triplets.py 3000 2` (no exception to Theorem 3 in 1,415 points).

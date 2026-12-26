@@ -1,6 +1,6 @@
 """Second, independent implementation: pure Python, exact fractions, no C++ and no shared code with tides.py.
 Static diagonal metrics  -e^{2a}dt^2 + e^{2b}dy^2 + e^{2k}(dtheta^2+sin^2 dphi^2),  A=A_t dt,  about extremal RN (r_h=1).
-Written with electric Weyl matrix Q and electric field E:  S=-E.E, trW+W+=4 trQ^2, F+W+F+=-2 E.Q.E, F+WWF+=-4 E.QQ.E.
+Written with electric Weyl matrix Q and electric field E:  S=-E.E, trW+W+=4 trQ^2, F+W+F+=2 E.Q.E, F+WWF+=-4 E.QQ.E.
 Computes the obstruction residue (even tide, regular mode against singular mode) divided by int P_l^2, for any rational l."""
 from fractions import Fraction as Fr
 L=4
@@ -85,7 +85,7 @@ def fields(l,c,modes):
     E1=Ey*Ey*e2a*e2b; E2=Ec*Ec*e2a*e2k*s2; e12=Ey*Ec*e2a  # E1*E2 cross = e12 * (-sin e^{-b-k})
     EE=E1+E2; dens=x*x*powr(A[3],h)*powr(B[3],h)*K[3]
     q2=q12*q12*w
-    out=dict(S0=R+EE*2, SS=EE*EE, WFF=(E1*Q11+E2*Q22+e12*q12*w*2)*-2, trQ2=(Q11*Q11+Q22*Q22+Q33*Q33+q2*2)*4,
+    out=dict(S0=R+EE*2, SS=EE*EE, WFF=(E1*Q11+E2*Q22+e12*q12*w*2)*2, trQ2=(Q11*Q11+Q22*Q22+Q33*Q33+q2*2)*4,
       WWF=((Q11*Q11+q2)*E1+(Q22*Q22+q2)*E2+(Q11+Q22)*q12*e12*w*2)*-4, S=EE*-1)
     eqs=[R00-EE,R11+E1*2-EE,R22+E2*2-EE,R33-EE,r12+e12*2,None]
     return out,eqs,dens

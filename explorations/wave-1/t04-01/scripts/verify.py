@@ -2,7 +2,7 @@
 import numpy as np
 from math import factorial, log, pi, sqrt
 from scipy.integrate import quad
-from scipy.special import kv
+from scipy.special import i1e, kv
 from ds import ds, positive_G
 from gauge_loop import A_coeffs, published
 
@@ -30,6 +30,9 @@ for i in range(150):
     F = positive_G(rng, massless=rng.random() < .7)
     low = min(low, min(ds(F, s, d, h=.02)[0] - d for s in S[::3]))
 check("theorem 1: random positive densities have d_s >= d", low > -1e-6, "min excess %.1e" % low)
+
+v = [ds(lambda x: 3 * np.log1p(x), 1., 4)[0], ds(lambda x: 3 * np.log1p(x), .85, 4)[0]]
+check("  slowest useful fall-off, G = 1/(3 ln(1+x)): d_s = 9 at s = 1, larger at s = 0.85", abs(v[0] - 9) < 1e-6 and v[1] > 9, "%.4f %.2f" % tuple(v))
 
 # 2. Identity d_s - d = 2s <F^2 int m dmu/(x+m)^2>, on a density WITH negative parts
 P = [(.5, 3.), (-.6, 20.), (.4, 700.)]
@@ -85,6 +88,21 @@ for i in range(40):
     for s in ss:
         low = min(low, dim(F, s) - kappa)
 check("theorem 4: dressing on fractal backgrounds", low > -1e-3, "min excess over the geometry %.1e" % low)
+
+# finite lattice: kappa = 0 there, so test the averaged form, with the weights nu_s written out
+ring = 2 - 2 * np.cos(2 * pi * np.arange(50) / 50)
+low, bad = 9, 0
+for i in range(40):
+    Z0, w, m, s = 10 ** rng.uniform(-1, 1, 4)             # G = Z0/x + w/(x+m)
+    W = Z0 + w; n = Z0 * m / W; q = s * n * (m - n) / W    # sF = s(m-n)/W + s x/W - q/(x+n)
+    r = np.linspace(0, sqrt(q) / n + sqrt(40 / n), 20001)[1:]    # t = s/W + r^2
+    k = 2 * sqrt(q) * r
+    nu = np.exp(k - n * r * r - s * (m - n) / W) * i1e(k) * 2 * sqrt(q) * (r[1] - r[0]); nu[-1] *= .5
+    t = np.append(s / W + r * r, s / W); nu = np.append(nu, np.exp(-s * (m - n) / W))
+    H = np.exp(-np.outer(t, ring)); P0 = H.sum(1); wd = nu @ (2 * t * (H @ ring))    # sum of nu P_0 d_0
+    F = ring * (ring + m) / (W * (ring + n)); e = np.exp(-s * F)
+    bad = max(bad, abs(nu @ P0 / e.sum() - 1)); low = min(low, (2 * s * (F * e).sum() - wd) / e.sum())
+check("theorem 4: averaged form on a finite ring", bad < 1e-5 and low > -1e-6, "weights add to 1 within %.0e, min excess %.1e" % (bad, low))
 
 # 6. Genuine random walks: P(s/4) >= 2^d P(s)
 low = 9

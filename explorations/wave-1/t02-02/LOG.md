@@ -30,3 +30,30 @@
 **Entry 9. Search for Theorem 2.** Opened 2506.03253, and searched the text of 2310.07213, 2310.07708 and 2603.11157. Found the R^4 equation used for decay rates, not the pair of equations.
 
 **Next.** (a) Ask a specialist to check Lemma 2 and the torus step. (b) Prove 11D positivity at all levels. (c) Remove the single-scale assumption from Theorem 2.
+
+## 2026-12-26, after the referee's report
+
+A third agent weighed the author's work against REFEREE.md. It opened 1009.0743, 1804.00949, 1009.1643, 2506.03253 and 2604.27835, and reran every script.
+
+**Entry 10. The verdict is accepted.** 1009.0743, section 2, has the argument and the conclusion. "g2 = 0 in 11D" is now KNOWN, and the Virasoro-Shapiro statement is its one-line consequence. Entry 1's line "None states the target claim" was true of the papers opened then, but the decisive one was missing. The referee is also right that 1808.10554 already clashed with it, so entry 8 is not a new clash.
+
+**Entry 11. The eight fixes.** All made.
+
+1. 1009.0743 cited first and quoted.
+2. One massless multiplet and a mass gap now appear in README and in the theorems.
+3. The full "no" is separated from the string-only "no".
+4. The spin argument is written out (PROOF.md, Theorem 3, steps 7 to 9). The referee's sufficient reason is right. It also needs the fact that two massless multiplets fill exactly one copy of the supercharge algebra, so we added that, and the step showing that the moved residue stays polynomial in 11D.
+5. The level limit is restated as a positivity condition, checked to level 200.
+6. The loop remark is corrected. We recounted by derivatives: one loop gives 11, D^4R^4 has 12, two R^4 vertices give 14.
+7. Theorem 2 is called a uniqueness statement. `laplace.py` now gets -42 and -60 from the 8D and 7D supergravity divergences. One limit on the referee's suggestion: this frees the rate from string input, but not the g3 relation, whose source size still comes from the string.
+8. 1804.00949 cited.
+
+**Entry 12. Something both sides missed.** 2604.27835 (section 2, eqs 10 to 13) gets the string's rate in type IIB from the R^4 equation, as one of two solutions, and says the exponential rate "may be considered a consequence of the above Laplace equation". Theorem 2 is therefore partly anticipated. README and PROOF.md now say so. What remains ours, as far as we found, is adding the D^4R^4 equation, which removes the second solution and works from 4D up.
+
+**Entry 13. A new test, and a slip.** `regularity.py` tests the step the referee said nobody had tested on the author's side. Its first run printed FAIL (3 dimensions found, 2 expected at level 2). The expectation was wrong, not the residue: changing p3, p4 and p5 tilts the axis used, so all odd or even polynomials on the sphere are allowed, giving 3 and 1, then 10 and 6. We corrected the counts by argument, raised the sample size so that a larger rank could show, and it passes. Planted errors are caught.
+
+**Entry 14. Where the referee was wrong.** We found no error in the report. Two gaps are noted in entries 11 (item 7) and 12.
+
+**Entry 15. A lead on claim 2.** The t = 0 assumption may be removable. Averaging the spin-J polynomial P_J(1 - 2q^2/m^2) over q^2 between 0 and e^2, with weight (x(1-x))^((D-5)/2) in x = q^2/e^2, gives exactly P_J(sqrt(1 - e^2/m^2))^2. That is never negative, for every mass and spin at once. This is Gegenbauer's product formula, checked numerically here at D = 4.5, 7 and 11. The gap: the dispersion kernel for g2 also depends slightly on t/m^2, and that correction still has to be bounded. Status: CONJECTURE. Added to proposals.jsonl.
+
+**Final state.** Original claim: the five-point half is FALSE, the six-point half is KNOWN in substance. Claims 2, 3 and 4 stand with the limits above.

@@ -27,7 +27,7 @@ def ds(F, s, d, h=0.01, lo=-160.0, hi=160.0):
     return val, abs(a - b)
 
 
-def positive_G(rng, massless=True, contact=False):
+def positive_G(rng, massless=True):
     """A random positive density: poles, box continua and power-law tails."""
     n = rng.integers(1, 7)
     m = 10 ** rng.uniform(-5, 5, n)
@@ -40,10 +40,9 @@ def positive_G(rng, massless=True, contact=False):
     q = rng.uniform(0.15, 0.95)          # tail G ~ x^(-q), positive density
     t = 10 ** rng.uniform(-3, 2) if rng.random() < 0.5 else 0.0
     M = 10 ** rng.uniform(-3, 3)
-    c = 0.0
 
     def F(x):
-        G = z / x + c + t * (x + M) ** (-q)
+        G = z / x + t * (x + M) ** (-q)
         for mi, wi in zip(m, w):
             G = G + wi / (x + mi)
         for ai, bi, ri in zip(a, b, r):   # box: ri on a<mu<b

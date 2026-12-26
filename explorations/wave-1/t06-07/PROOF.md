@@ -78,17 +78,17 @@ tides makes the rank 3 of 3.
 
 ## Result B. K passes
 
-1. **Even tides, electric hole, all l (proved, computer-assisted).** `all_l_even.py` finds exact rational zeros at `l = 2,...,71` for all three pairings.
-   This is enough. The residue uses each mode only to relative order `y^2`. Mode coefficients come from 4x4 linear systems whose entries are polynomials in
-   `l` of degree at most 2. By Cramer's rule each mode's coefficients, up to order 2, have numerators of degree at most 22 over a common denominator. The action adds at most four
-   derivatives, so at most degree 4. The residue's numerator thus has degree at most 48, and it has 70 zeros.
+1. **Even tides, electric hole, all l (proved, computer-assisted).** `symbolic_l_even.py` keeps `l` as a symbol and works in the field of rational functions Q(l).
+   All three residues come out identically zero, while the control term `FWWF` gives a non-zero function. The modes' denominators vanish only at `l = 2, 1, -2, -3`.
+   `l=2` is checked separately with ordinary fractions (`static_check.py`). At `l=1` there are only `V` modes, whose denominators don't vanish there.
 2. **Everything else (exact randomised test, labelled NUMERICAL).** For both parities, mixed parity and hence every charge angle, `family.py` evaluates the residue mod `p` with `l`
    a random element of `F_p`. That's legitimate because only Legendre's equation is used, never a specific polynomial. A non-zero polynomial of
    degree `d` passes one trial with probability at most `d/p`, about `10^-7` for `d` near 100. Many trials with several primes all gave zero.
 3. **No logarithm implies smooth, with one check.** If all pairings vanish, the sourced equations can be solved in integer powers (the pairings with the singular
    solutions are the only obstructions) and the point `y=0` is a regular singular point, so the series converges. For exponent `g >= 2` every such tensor on the throat is
    smooth: `(H0,H2) y^g` is a combination of `y^g g_IJ` and `Hess(y^g)`. For `g=1`, the `l=2` even mode, one also needs `H0 = H2` at leading order.
-   `leading_response` in `tides.py` shows this holds for `K`, whichever parity drives it.
+   `leading_response` in `tides.py` shows this holds for `K`, whichever parity drives it. The odd modes with `g=1` need no extra condition: `y^2 dt` is smooth in
+   infalling coordinates.
 4. **K isn't a trivial term in disguise.** Its first-order effect on the free energy of a non-extremal hole (`r_+ = 1`, charge squared `q`) is proportional to
    `(1-q)(1-q/2)`. It vanishes only at extremality. Also its amplitude for two gravitons and two photons of the same helicity is non-zero:
 
@@ -124,4 +124,4 @@ For `R - F^2 + c (S^2 + Sbar^2)` on a hole of charge angle `phi`, the two expone
 
 `l - 1 + (c/r_h^2) b_l (cos 4phi ± 1)`,  `b_l = 4 l (l^2-1)/(4 l^2 - 1)`,
 
-and those at `l+1` have the same form with `4 l (l+1)(l+2)/((2l+1)(2l+3))`. At `phi=0` one of each pair is unshifted (the even tide) and the other is the published vector shift.
+and those at `l+1` have the same form with `4 l (l+1)(l+2)/((2l+1)(2l+3))`. The formula combines fits to the electric-frame residues with Lemma 2. At `phi=0` one of each pair is unshifted (the even tide) and the other is the published vector shift.

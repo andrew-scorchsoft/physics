@@ -29,3 +29,30 @@ Planted failure: the same discs shifted along the joining line must come out wit
 **A control that failed.** A random search over bodies without mirror symmetry was meant to find G < sqrt(2) and didn't (smallest 2.09). Replaced by a planted fading stack, which gives 1.159. Lesson noted in DEAD-ENDS.md.
 
 **Final run.** `verify.py`, `certify_discs.py` and `explore_design.py` all pass.
+
+## 2026-12-26, after the referee's report
+
+**Main change: the headline is now KNOWN, not a new counterexample.** The referee named two preprints our search missed. We opened both and checked the passages ourselves.
+
+- Al-Jiddah, Zenodo 25304596, 16 December 2026. The proof of theorem 5.5 has thin discs "translated laterally, parallel to their planes" with "r → 1", where r = 1/G. Proposition 3.1 and remark 3.2 have the turned-round pair and the same remark about 2611.38148. Correct as reported.
+- Layton and Panella, arXiv 2612.39828, 23 December 2026. Appendix E has the sideways plates. Correct as reported.
+
+**The referee's points, one by one.**
+
+1. *Mark claims 1 and 2 as KNOWN.* Accepted. Both preprints are credited at the top of README.md and PROOF.md, and the sentence saying we found neither example is gone.
+2. *Narrow the 72 degree claim.* Accepted. We also note that Al-Jiddah's theorem 6.2 is stronger than ours at zero angle, because one symmetric body is enough. The sphere line now cites theorem 6.5. We didn't check its proof line by line. Instead `explore_design.py` tests it on 800,000 random pairs of shifts: smallest G 2.40, so no violation.
+3. *Give the ordinary explanation.* Accepted, with both sides of the locality argument. We read only the abstracts of 2503.19774 and 2511.02683.
+4. *Be fair to 2611.38148.* Accepted, with one correction to the referee. In Corollary 2, "between spherical masses" describes the force test. The masses that would be entangled are only called "masses whose bare configurations are plane-separated". So a wide reading is still possible and still fails. README.md now says that, and that the supporting appendix treats identical spherically symmetric bodies.
+5. *State the scope inside the results.* Accepted.
+6. *Say that the shift size matters.* Accepted. We added a certified control: shift 0.5 gives G = 1.50 +/- 0.0013, no entanglement.
+7. *Quote the 60.88 rule.* Accepted.
+
+**Another credit.** The deepest partial transpose, -0.081, is also published: Haq, Zenodo 25513293, 18 December 2026.
+
+**A fresh search for the 72 degree range.** Web, arXiv and Zenodo searches for tilted shifts, critical angles and mirror-symmetric bodies. One new relevant record: Shmalo, Zenodo 25642913, 26 December 2026. Its text, searched but not read end to end, treats smeared point masses behind a slab, including tilted ones, but not unsmeared solid bodies. We found no earlier version of the range.
+
+**A weak test caught.** The first random search over sphere shifts gave a smallest G of 2.82, although our older sideways scan had reached 2.40. Random directions almost never give the worst case, which is two long, nearly parallel shifts. Half the samples now aim at it.
+
+**Idea list.** We checked the referee's challenges against the sources and kept them, merging two separate challenges to T05-04 into one.
+
+**Final run.** All three of our scripts and all five of the referee's pass.

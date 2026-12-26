@@ -62,7 +62,7 @@ the residue of a total derivative. The residue is a rational number, so there is
 ## 6. Dyons
 
 - The duality step (rotate the hole's charge, equivalently rotate the correction term) was tested by a direct calculation on a hole with
-  charge ratio 3:4, no rotation used: ten residues for (F^2)^2 and F^4 agree, up to one overall sign convention for the angle.
+  charge ratio 3:4, no rotation used: all residues for (F^2)^2 and F^4 (six pairings each at l=2) agree, up to one overall sign convention for the angle.
 - For c(S^2+Sbar^2) the two exponents gamma=l-1 shift by c b_l (cos 4phi +- 1). One goes down and one goes up whatever the sign of c.
 
 ## 7. A gap in my own argument: l=2 even tides have exponent 1
@@ -75,7 +75,13 @@ the residue of a total derivative. The residue is a rational number, so there is
 
 ## 8. Wrap-up
 
-- Minimal certificate: static aligned tides with l=2 and l=3 only. l=2 alone leaves four more directions open at six derivatives.
-- `verify.py` passes in 43 s. `all_l_even.py` gives 210 exact zeros in 52 s.
+- Minimal certificate: static aligned tides with l=2 and l=3 only. l=2 alone leaves three more directions open at six derivatives.
+- `verify.py` passes in 43 s.
 - Changed course once: from "prove injectivity" to "explain the kernel", because the kernel turned out to be the supersymmetric term.
 - Not done: non-linear tides for K, the full eight-derivative list, a short conceptual proof, a check of K's S^2 Sbar coefficient against the supergravity literature.
+- Correction made while checking the write-up. My first draft called K's even-tide result proved using exact zeros at 70 values of l plus a bound on the polynomial degree. I had
+  estimated that bound, not derived it, so it wasn't a proof. Replaced by `symbolic_l_even.py`: l is a symbol and the three residues are identically zero in Q(l) (21 s).
+- Also added the odd-to-even pairing to `dyon_check.py`. The sign in row 6 depends on it. It passes.
+- Checked the matter coefficients in 2403.00051 section 2.1: c7 + c8/4 is -1/1920 for a fermion and +1/3840 for a scalar (times q^4/(pi^2 m^4)).
+- Fixed a sign convention for the F+W+F+ term in `static_check.py` (it had the opposite sign to the engine; same size, no result used it).
+- The independent sympy check of the l=3 published shift was stopped before it finished. Only l=1 was confirmed that way.

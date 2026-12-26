@@ -1,8 +1,8 @@
 """Decisive check for T18-25. Runs in seconds: python verify.py
 Fields are explicit matrices with rational entries and potentials are typed from the papers, so
-nothing here is shared with criteria.py/audit.py. Every line is exact unless marked numerical."""
-from fractions import Fraction as F
-from sympy import Rational as R, sqrt, Matrix, eye, symbols, expand, simplify, I
+nothing here is shared with criteria.py/audit.py. Every line is exact unless marked numerical.
+The referee's separate check, which shares no code with this one, is in referee/."""
+from sympy import Rational as R, sqrt, Matrix, Poly, symbols, expand, simplify, I
 import numpy as np
 fails = []
 def check(name, ok):
@@ -31,11 +31,13 @@ check(f'V4 = {V} < 0', V < 0)
 
 print('2. Left-right model, 1907.07153v2 boxed conditions (false pass)')
 l1, l2, l3, l4, r1, r2, r3, r4, a1, a3 = 1, 0, R(-24, 25), 0, 1, R(1, 10), 3, 0, R(-97, 50), R(31, 10)
-g = [r1, r1 + r2, R(r3 + 2*r1, 4), (r3 - 2*abs(r4) + 2*(r1 + r2))/4]; f3 = l1 + l3 + 2*(l2 - abs(l4))
-check('neither conditional branch applies (2*l2+l3 > |l4|, |4*l2| > |l4|)', not 2*l2 + l3 > abs(l4) and not abs(4*l2) > abs(l4))
-check('published conditions all hold strictly', pos(l1, f3, *g,
-      *[a1 + c + 2*sqrt(l1*q) for c in (0, a3) for q in (g[0], g[2])],
-      *[a1 + a3/2 + 2*sqrt(l1*q) for q in (g[1], g[3])], a1 + a3/2 + 2*sqrt(f3*min(g))))
+def published_lr(l1, l2, l3, l4, r1, r2, r3, r4, a1, a3):
+    """Boxed list, for l2 = l4 = 0 and l3 <= 0, where neither conditional branch applies."""
+    assert l2 == l4 == 0 and l3 <= 0
+    g = [r1, r1 + r2, R(r3 + 2*r1)/4, R(r3 - 2*abs(r4) + 2*(r1 + r2))/4]; f3 = l1 + l3
+    return pos(l1, f3, *g) and pos(*[a1 + c + 2*sqrt(l1*q) for c in (0, a3) for q in (g[0], g[2])],
+      *[a1 + a3/2 + 2*sqrt(l1*q) for q in (g[1], g[3])], a1 + a3/2 + 2*sqrt(f3*min(g)))
+check('published conditions all hold strictly', published_lr(l1, l2, l3, l4, r1, r2, r3, r4, a1, a3))
 def VLR(P, DL, DR, l=(l1, l2, l3, l4, r1, r2, r3, r4, a1, a3)):
     l1, l2, l3, l4, r1, r2, r3, r4, a1, a3 = l; s2 = Matrix([[0, -I], [I, 0]]); Pt = s2*P.conjugate()*s2
     x, A, B, w = tr(dag(P)*P), tr(DL*dag(DL)), tr(DR*dag(DR)), tr(Pt*dag(P)); wb = tr(dag(Pt)*P)
@@ -47,15 +49,30 @@ V = VLR(Matrix([[2, 0], [0, 1]]), Matrix([[0, 0], [0, 0]]), Matrix([[0, 0], [R(9
 W = VLR(Matrix([[1, 0], [0, 2]]), Matrix([[0, 0], [0, 0]]), Matrix([[0, 0], [R(9, 5), 0]])); V = min(V, W)
 check(f'V4 = {V} < 0', V < 0)
 
+print('2b. Same list, a separate gap found by the referee: unequal triplets')
+c = (R(34, 5), 0, 0, 0, 1, R(-19, 20), R(1, 4), 0, R(-7, 2), 5)
+check('published conditions all hold strictly', published_lr(*c))
+V = VLR(Matrix([[0, 0], [0, 1]]), Matrix([[0, R(43, 50)], [0, 0]]), Matrix([[0, R(109, 50)], [R(93, 50), 0]]), c)
+check(f'V4 = {V} < 0 with triplets of different size and shape', V < 0)
+S = symbols('S', real=True)                                    # triplet shape, 0 to 1; the bidoublet angle is at its worst, u = 1
+for name, Q in (('one triplet', 1 - R(19, 20)*(1 - S**2)), ('two equal triplets', (2*(1 - R(19, 20)*(1 - S**2)) + R(1, 4))/4)):
+    q = Poly(4*R(34, 5)*Q - (-1 - R(5, 2)*S)**2, S)
+    check(f'{name}: positive in every direction (discriminant {q.discriminant()})', q.LC() > 0 and q.discriminant() < 0)
+
 print('3. Alternative left-right model, 2111.08582v2 boxed conditions and 2605.20794 (false pass)')
-l1, l2, r1, r2, a1, a2, a3 = 1, R(-2, 5), 1, 3, R(-9, 10), 0, 0
+l1, l2, r1, r2, a1, a2, a3 = 1, R(-49, 100), 1, 2, R(-7, 10), R(1, 5), R(-1, 5)
 check('published conditions, and the extra ones in 2605.20794, all hold', pos(l1, l1 + l2, r1, r1 + r2, l1 + 2*l2,
       *[a1 + c + sqrt(l1*q) for c in (a2, a3) for q in (r1, R(r1 + r2, 2))]) and r2 >= r1 and l2 <= 0 and a2 - a3 >= 0)
+G, m, d = min(r1, R(r1 + r2, 2)), a1 + (a2 + a3)/2, abs(a2 - a3)/2
+check('so do the tests at both ends of the angle range, the ones in 2211.08445 Appendix B', pos(m - d + sqrt(l1*G), m + sqrt((l1 + l2)*G)))
+check('line 3 of Theorem 1 applies and fails', d**2*l1 < G*l2**2 and simplify(m + sqrt((l1 + l2)*(G + d**2/l2))) < 0)
+check('side note: with l2 = -49/100, r1 = r2 = 1, a1 = 0, a2 = -a3 = 4/5 all three lines of Theorem 1 hold, but the k = 0 test of 2109.01671v3 fails',
+      pos(1, R(51, 100), -R(4, 5) + 1) and not R(16, 25) < R(49, 100)**2 and simplify(-R(4, 5) + sqrt(R(51, 100))) < 0)
 def VAL(P, cL, cR):
     s2 = Matrix([[0, -I], [I, 0]]); Pt = s2*P.conjugate()*s2; x, A, B = tr(dag(P)*P), ip(cL, cL), ip(cR, cR)
     return simplify(l1*x**2 + l2*tr(dag(Pt)*P)*tr(dag(P)*Pt) + r1*(A**2 + B**2) + 2*r2*A*B + 2*a1*x*(A + B)
         + 2*a2*((dag(cL)*P*dag(P)*cL)[0] + (dag(cR)*dag(P)*P*cR)[0]) + 2*a3*((dag(cL)*Pt*dag(Pt)*cL)[0] + (dag(cR)*dag(Pt)*Pt*cR)[0]))
-V = VAL(eye(2), Matrix([0, 0]), Matrix([0, R(4, 3)]))
+V = VAL(Matrix([[R(3, 4), 0], [0, 1]]), Matrix([1, 0]), Matrix([0, 0]))
 check(f'V4 = {V} < 0', V < 0)
 
 print('4. Compact 341 model, 2206.05024 eq. (az) and 2002.08758 (false pass and false alarm)')
@@ -64,7 +81,7 @@ def V341(l, e, r, c):
     return (l[0]*n[0]**2 + l[1]*n[1]**2 + l[2]*n[2]**2 + l[3]*n[0]*n[1] + l[4]*n[0]*n[2] + l[5]*n[1]*n[2]
             + l[6]*m(r, e) + l[7]*m(c, e) + l[8]*m(r, c))
 l = [1, 1, 1, R(1, 10), R(1, 10), R(1, 10), R(1, 10), -3, R(1, 10)]
-check('published conditions hold: l1,l2,l3 > 0, l4+2, l4+l7+2 > 0, and l5,l6,l7 > 0 (first case of 2002.08758)',
+check('published conditions hold: l1,l2,l3 > 0, l4+2, l4+l7+2 > 0, and l5,l6,l7 > 0 (first case of 2002.08758, read literally)',
       pos(l[0], l[1], l[2], l[3] + 2, l[3] + l[6] + 2, l[4], l[5], l[6]))
 e = Matrix([1, 0, 0, 0]); V = V341(l, e, 0*e, e); check(f'V4 = {V} < 0', V < 0)
 l = [1, 1, 1, 0, R(-1, 10), 3, 0, 0, 0]
@@ -86,6 +103,21 @@ h, p, q = symbols('h p q', real=True); h20, h11, h02 = 1, 0, -1
 check('published cases both fail: lH20 = 1, lH02 = -1', not (h20 >= 0 and h02 >= 0) and not (h20 < 0 and h02 < 0))
 check('but V4 = (H + (p^2-q^2)/2)^2 + 3/4 (p^2+q^2)^2 + p^2 q^2 > 0', expand(h**2 + h*(p**2 - q**2) + p**4 + 2*p**2*q**2 + q**4
       - ((h + (p**2 - q**2)/2)**2 + R(3, 4)*(p**2 + q**2)**2 + p**2*q**2)) == 0)
+
+def erratum_IXb(lH, l40, l31, l22, l13, l04, h20, h11, h02):
+    """Condition (IXb) as corrected in Theor. Math. Phys. 222 (2025) 522, open-region branch (Delta'' > 0)."""
+    a, e = 4*l40*lH - h20**2, 4*l04*lH - h02**2
+    if a <= 0 or e <= 0: return False
+    b, c_, d_ = 4*lH*l31 - 2*h20*h11, 4*lH*l22 - 2*h20*h02 - h11**2, 4*lH*l13 - 2*h02*h11; s = sqrt(a*e)
+    D = 4*(12*a*e - 3*b*d_ + c_**2)**3 - (72*a*c_*e + 9*b*c_*d_ - 2*c_**3 - 27*a*d_**2 - 27*b**2*e)**2
+    if not (D > 0 and nn(4*sqrt(a*c_*e + 2*a*e*s) - abs(b*sqrt(e) - d_*sqrt(a))) and c_ > -2*s): return False
+    return bool(c_ <= 6*s) or nn(4*sqrt(a*c_*e - 2*a*e*s) - abs(b*sqrt(e) + d_*sqrt(a)))
+check('the 2025 erratum repairs this example: its (IXb) accepts it', erratum_IXb(1, 1, 0, 2, 0, 1, 1, 0, -1))
+check('but the corrected list still rejects lH20 = 3, lH02 = -1: (IXa) needs lH02 >= 0 and (IXb) needs 4 l40 lH > lH20^2',
+      not (3 >= 0 and -1 >= 0) and not erratum_IXb(1, 1, 0, 2, 0, 1, 3, 0, -1))
+H = symbols('H', nonnegative=True)
+check('and that potential is (H - q^2/2)^2 + 3/4 q^4 + p^4 + 2 p^2 q^2 + 3 H p^2 with H >= 0, so positive', expand(H**2 + H*(3*p**2 - q**2)
+      + (p**2 + q**2)**2 - ((H - q**2/2)**2 + R(3, 4)*q**4 + p**4 + 2*p**2*q**2 + 3*H*p**2)) == 0)
 
 print('7. Edge case only: 331 model, 2001.08550, with its cubic term')
 t = symbols('t', positive=True); r = [t**2]*3
@@ -110,14 +142,19 @@ def VL(v, l=(1, 0, -.96, 0, 1, .1, 3, 0, -1.94, 3.1), k=1., vR=5.):
           + a1*x*(A + B) + a3*(T_(P@P.conj().T@L@L.conj().T) + T_(P.conj().T@P@Rr@Rr.conj().T)).real)
     return V4 - (l1*k*k + a1*vR**2/2)*x - (r1*vR**2 + a1*k*k/2)*(A + B)
 v0 = np.zeros(20); v0[0] = 1; v0[18] = 5; spectrum(VL, v0, 6, 'left-right point')
-def VA(v, k=4.):
-    l1, l2, r1, r2, a1, a2, a3 = 1, -.4, 1, 1 + k/2, -.9, 0, 0; mu3 = -k*np.sqrt(2); vu, vL, vR = 1, 1, 2
+def VA(v):
+    l1, l2, r1, r2, a1, a2, a3 = 1, -.49, 1, 2, -.7, .2, -.2; vu, vL, vR = 1, 1, 2; mu3 = np.sqrt(2)*(r1 - r2)*vL*vR/vu
     w = c2(v); P = w[:4].reshape(2, 2); L, Rr = w[4:6], w[6:8]; Pt = s2@P.conj()@s2; x, A, B = [np.sum(abs(M)**2) for M in (P, L, Rr)]
-    m1 = l1*vu**2 + a1*(vL**2 + vR**2) + mu3*vL*vR/(np.sqrt(2)*vu); m2 = (vL**2 + vR**2)*r1 + a1*vu**2
-    return (l1*x*x + l2*abs(T_(Pt.conj().T@P))**2 + r1*(A*A + B*B) + 2*r2*A*B + 2*a1*x*(A + B) + 2*mu3*(L.conj()@P@Rr).real
+    sz = lambda M: np.sum(abs(M)**2); a12 = a1 + a2
+    m1 = l1*vu**2 + a12*(vL**2 + vR**2) + mu3*vL*vR/(np.sqrt(2)*vu); m2 = (vL**2 + vR**2)*r1 + a12*vu**2
+    return (l1*x*x + l2*abs(T_(Pt.conj().T@P))**2 + r1*(A*A + B*B) + 2*r2*A*B + 2*a1*x*(A + B)
+            + 2*a2*(sz(P.conj().T@L) + sz(P@Rr)) + 2*a3*(sz(Pt.conj().T@L) + sz(Pt@Rr)) + 2*mu3*(L.conj()@P@Rr).real
             - m1*x - m2*(A + B))
-e = [13.2 + sg*np.sqrt((5 - .8 - 3 - 6)**2 + 16*1.8**2) for sg in (1, -1)] + [1.8 + 1 + sg*abs(1.8 - 1) for sg in (1, -1)]
-check('alternative left-right point: unitarity bounds e1 to e14 of 2605.20794 hold', max(map(abs, e)) < 8*np.pi and max(.9, 1, 3, .2, .6, abs(2*3 - 3)) < 4*np.pi)
+l1, l2, l3, l4, a12, a13 = 1, -.49, 1, 2, -.5, -.9             # names of 2605.20794: its l3, l4 are our r1, r2
+small = [a12, a13, l1, l3, l4, a12 - 2*a13, 2*a12 - a13, l1 + 2*l2, l1 + 4*l2, 2*l4 - 3*l3]
+big = [l1 - 2*l2 + l3 + sg*np.sqrt((l1 - 2*l2 - l3)**2 + 8*(a12 - a13)**2) for sg in (1, -1)]
+big += [5*l1 + 2*l2 + 3*l3 + 2*l4 + sg*np.sqrt((5*l1 + 2*l2 - 3*l3 - 2*l4)**2 + 16*(a12 + a13)**2) for sg in (1, -1)]
+check('alternative left-right point: unitarity bounds e1 to e14 of 2605.20794 hold', max(map(abs, small)) < 4*np.pi and max(map(abs, big)) < 8*np.pi)
 v0 = np.zeros(16); v0[6] = 1; v0[10] = 1; v0[14] = 2; spectrum(VA, v0, 6, 'alternative left-right point')
 print('\nALL CHECKS PASS' if not fails else f'\n{len(fails)} FAILED: {fails}')
 raise SystemExit(bool(fails))

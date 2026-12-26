@@ -57,6 +57,8 @@ def nontriv(l):
     R = np.diag([abs(c), abs(b), abs(a)]) @ np.array([[0, 1, 1], [1, 0, 1], [1, 1, 0]])
     return (R.T @ A @ R).tolist()
 def crit_331(l, four=True):
+    # M[0] is the matrix for aligned fields. The paper's last sentence names only the other matrices, but it
+    # demands M[0] earlier, so we assume it is always meant. Read literally, the list fails on an open region.
     q, (p, s, t), (a, b, c) = gram_mats(l)
     M = [q(p, s, t), q(p + a, s, t + c), q(p, s + b, t + c), q(p + a, s + b, t)]
     if four: M.append(q(p + a, s + b, t + c))

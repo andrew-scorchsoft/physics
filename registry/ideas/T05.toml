@@ -734,6 +734,7 @@ scorer_notes = ["No agreed relativistic classical-quantum gravity exists to boos
 
 [[idea]]
 id = "T05-101"
+status = "active"
 title = "Could being watched by gravity be what slows time?"
 claim = "It can't, by stop-start alone. If repeated observation, with nothing fed back, slows a clock of frequency w by a small fraction e, it must also scramble the clock at a rate of at least about w times the square root of 2e. This holds for any memoryless quantum process and any number of levels."
 why = "Splits gravity-as-observer ideas in two. If true, gravitational time dilation must come from something done with the measurement result, never from the act of measuring, which narrows what a non-quantum theory of gravity can look like."

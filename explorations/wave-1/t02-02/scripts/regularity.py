@@ -4,8 +4,9 @@ At string level n, hold p3, p4, p5 fixed and turn the direction of p1-p2.  Split
 into a, b, c (see PROOF.md):  f+ = a+c+2b,  f- = a+c-2b,  g = a-c.  Write h for the part of the
 direction at right angles to p3, p4, p5.  A regular 11D residue of top spin 2n-2 needs
     b = h * (odd polynomial, degree 2n-3)   and   c = h^2 * (even polynomial, degree 2n-4)
-in the other two components, so b/h and c/h^2 must span at most
-    level 1: 0 and 0,   level 2: 2 and 1,   level 3: 6 and 4   dimensions.
+in the direction.  Over many choices of p3, p4, p5 (which also tilt the h axis), b/h and c/h^2
+must therefore span at most the odd and even polynomials on the sphere of those degrees:
+    level 1: 0 and 0,   level 2: 3 and 1,   level 3: 10 and 6   dimensions.
 Uses the referee's residue formulas (referee/fivepoint_residues.py).  60 digits, not exact.
 """
 import os, random, sys
@@ -39,21 +40,25 @@ def abc(n, spect, turn):
 
 def main():
     ok = True; tiny = mp.mpf(10)**-40
-    for n, db, dc in ((1, 0, 0), (2, 2, 1), (3, 6, 4)):
+    for n, db, dc in ((1, 0, 0), (2, 3, 1), (3, 10, 6)):
         rt = random.Random(5); N = db+4; turns = [[draw(rt) for _ in range(3)] for _ in range(N)]
-        B, C = [], []; size = 0
+        B, C, H = [], [], []; size = 0
         for k in range(db+3):
             sp = setup(n, random.Random(100*n+k)); v = [abc(n, sp, x) for x in turns]
             size = max([size]+[max(abs(b), abs(c))/abs(a) for a, b, c, h in v])
-            B.append([b/h for a, b, c, h in v]); C.append([c/h**2 for a, b, c, h in v])
+            B.append([b/h for a, b, c, h in v]); C.append([c/h**2 for a, b, c, h in v]); H.append([1/h for a, b, c, h in v])
         if n == 1:
             good = size < tiny; print("level 1: b and c vanish:", good); ok &= good; continue
         unit = lambda M: [[x/max(map(abs, r)) for x in r] for r in M]
         rb, rc = rank(unit(B))[0], rank(unit(C))[0]
-        bad = [r[:] for r in unit(C)]; bad[0][0] *= 1+mp.mpf(10)**-6
-        good = rb == db and rc == dc and rank(bad)[0] > dc
+        def spoil(M):
+            M = unit(M); M[0][0] *= 1+mp.mpf(10)**-6; return rank(M)[0]
+        caught = spoil(B) > db and spoil(C) > dc
+        # planted failure: dividing b by h twice must not look regular
+        wrong = rank(unit([[x*k for x, k in zip(r, q)] for r, q in zip(B, H)]))[0]
+        good = rb == db and rc == dc and caught and wrong > db
         print("level %d: b/h spans %d (allowed %d), c/h^2 spans %d (allowed %d), planted error caught: %s"
-              % (n, rb, db, rc, dc, rank(bad)[0] > dc)); ok &= good
+              % (n, rb, db, rc, dc, caught)); ok &= good
     return ok
 
 if __name__ == "__main__":
