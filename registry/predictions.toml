@@ -54,6 +54,38 @@ date = "2026-12-26"
 by = "wave 1 predictions agent, repaired by a separate sceptic"
 
 [[prediction]]
+id = "P04"
+title = "If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts"
+expect = "Comparing listed distances with motions predicted from a map of galaxies (2M++) gives a slope of -0.73 +/- 0.19 for Sloan galaxies. A correct catalogue would give about +0.73. The 6dF control should give +0.86 +/- 0.22."
+because = "A02: the listed distances follow their source ratio with the wrong sign. This assumes the published match between the same Sloan galaxies and the motion map holds."
+where = "The 2M++ motion map in the public pvhub package."
+fails_if = "The Sloan slope falls outside -1.10 to -0.36, or is under three of its own errors below zero."
+rivals = "Any other fault that flips or scrambles the Sloan distances. A correct catalogue expects the opposite sign."
+status = "failed"
+outcome = "Failed as written. The slope was -0.35 +/- 0.15: negative, but too small and too uncertain. The control was weak too, at +0.32 +/- 0.13. A correct catalogue should have given a clearly positive slope, so this doesn't clear it either. A referee's own code gave -0.38 +/- 0.17. The prediction was saved before the test but not pushed first, so the order rests on file dates."
+from = ["A02"]
+date = "2026-12-26"
+by = "data search matching agent"
+tested_on = "2026-12-26"
+tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P05"
+title = "If older Sloan redshifts read low for old galaxies, DESI should show the same gap"
+expect = "DESI minus older Sloan redshifts, old galaxies minus young ones, is +15.1 +/- 5 km/s. It should also grow with the speed of the stars."
+because = "A03: MaNGA shows a gap of about 15 km/s. If the fault is in the older Sloan redshifts, any other good survey should show it."
+where = "DESI Data Release 1 redshifts for galaxies that also have older Sloan spectra."
+fails_if = "The gap is outside +10 to +20 km/s, or under five of its own errors above zero."
+rivals = "Any fault in the older Sloan redshifts that follows stellar age. The prediction doesn't pick out the cause."
+status = "passed"
+outcome = "Passed, but only just on size: +11.1 +/- 0.7 km/s. A referee's own code gave +10.3 +/- 0.7. The second part failed, because the gap didn't grow with star speed. The older Sloan redshifts are in both comparisons, so this isn't a fully independent test. The prediction was saved before the test but not pushed first, so the order rests on file dates."
+from = ["A03"]
+date = "2026-12-26"
+by = "data search matching agent"
+tested_on = "2026-12-26"
+tested_by = "a separate testing agent"
+
+[[prediction]]
 id = "P06"
 title = "If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms"
 expect = "In GW250114, a return 9.89 +/- 0.3 ms after the direct signal, about 91% as high as the wave that fell in and never below 76%. In the detectors that's a signal-to-noise of about 55, never below 45. We said beforehand that we expected to find nothing."
@@ -96,6 +128,19 @@ date = "2026-12-26"
 by = "LIGO tidal agent"
 
 [[prediction]]
+id = "P09"
+title = "A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure"
+expect = "Take a cold core with no star in it and a temperature that doesn't fall outwards. Let s² = kT/(2.33 m_H), with T the highest gas temperature inside radius R. If the mass inside R gives GM/(R s²) above 2.4345, the gas is falling in, or spin, turbulence or magnetic fields make up the difference. At 10 K that is 20.0 Suns per parsec, and it grows in proportion to T. This assumes the gas sheds heat quickly. If it couldn't shed any, the figure would be 33.4 Suns per parsec. No way of layering the temperature gets round it. Correction, 26 December 2026, made before looking at any data: the 33.4 is wrong. Gas with one temperature and one make-up can't pass 20.7 Suns per parsec at 10 K even if it sheds no heat. If the temperature varies and no heat is shed, s² must be the largest value of gamma times kT/m, and the cloud must be built as R66 asks. The 20.0 stands, for gas of one make-up that sheds heat quickly."
+because = "R65 and R66, PROVED for round clouds in balance under a steady outside pressure. Extra assumptions: one composition, 2.33 hydrogen masses per particle, round enough to trust M and R, and a mass good to better than the margin claimed."
+from = ["R65", "R66"]
+where = "Published surveys of starless cores that have dust masses, ammonia temperatures and line widths for the same cores. Pick the cores with narrow lines, so turbulence is small, before looking at which ones show infall."
+fails_if = "A round core with GM/(R s²) above 2.4345 by more than five times its error, using its hottest gas, no sign of infall, and spin, turbulence and magnetic support all measured and too small. That would mean the distances, dust masses or temperatures are wrong, or gravity in clouds isn't Newton's."
+rivals = "Astronomers already use the Bonnor-Ebert limit this way for gas at one temperature, so they'd expect much the same. All we add is that uneven temperature can't rescue a core, as long as the hottest gas is used. A pass would be no evidence for us over them. Dust masses are often uncertain by a factor of about two, so only extreme cores test it."
+status = "waiting"
+date = "2026-12-26"
+by = "critical cloud agent. Written before looking at any core data"
+
+[[prediction]]
 id = "P10"
 title = "If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields"
 expect = "In the two-constant theory with a Gaussian blur of each body, and noise cut off by the same function as the pull, Newton's pull between point masses falls to 43% of its usual size at a separation of twice the blur length, with the blur length between 0.07 and 37 micrometres (1 to 37 if the noise is white up to X-ray frequencies). The noise also needs a second new feature: in waves of that length it must be weaker than in still fields by at least 10^16 (because travelling noise is quieter, or because the gravitational-wave part has its own noise), or the waves must die within seconds, or not gravitate."
@@ -107,3 +152,16 @@ rivals = "Seeing gravity weaken wouldn't favour this theory. Fat gravitons and n
 status = "waiting"
 date = "2026-12-26"
 by = "LIGO blur agent"
+
+[[prediction]]
+id = "P11"
+title = "Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30"
+expect = "Take a star's compactness C = GM/(Rc²). Somewhere inside, the squared speed of sound must reach at least s(C), as a fraction of light's: 0.163 at C = 0.20, 0.25 at 0.2432, 1/3 at 0.2707, 0.465 at 0.30, and 1 at 0.3540. No stable star of ordinary matter passes 0.3540."
+because = "R72, PROVED with computer help. Extra assumptions: general relativity, a perfect fluid, little spin, and phase changes that are fast compared with a star's wobble."
+from = ["R72"]
+where = "A star measured by X-ray timing or gravitational waves, compared with a speed of sound worked out some other way, such as heavy-ion collisions or nuclear theory. It needs a compactness above about 0.27 to say more than nuclear models already do. We had already seen PSR J0740+6620 (about 0.245, so at least 0.505 c), so that star is no test."
+fails_if = "On paper: a stable, still star with fast phase changes, whose squared speed of sound stays below s(C) everywhere. In the sky: a compact star whose matter is shown to have slower sound than this. That would point to slow phase changes, dark matter in the core, or gravity that isn't Einstein's."
+rivals = "Anyone who uses general relativity and trusts the 2018 conjecture expects the same, and nuclear models mostly predict faster sound anyway. A pass favours nobody."
+status = "waiting"
+date = "2026-12-26"
+by = "all-caps agent"

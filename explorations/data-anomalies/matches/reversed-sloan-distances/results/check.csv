@@ -1,0 +1,15 @@
+check,map,number,result,spread,note
+sign of the arithmetic,,made-up galaxies,+1.0000,,should be +1; moving away means nearer than redshift suggests
+map column is outward speed,2M++,1097916,6.5e-05 km/s,,largest gap between the column and (velocity . direction)
+growth strength built in (x),2M++,800718,1.363,,ratio to the 2MPP_SDSS version (Said fit 0.314); 0.43 would give 1.37
+growth strength built in (y),2M++,800718,1.360,,ratio to the 2MPP_SDSS version (Said fit 0.314); 0.43 would give 1.37
+growth strength built in (z),2M++,800718,1.360,,ratio to the 2MPP_SDSS version (Said fit 0.314); 0.43 would give 1.37
+galaxies in both samples,,45,,,the definitions overlap
+Sloan: sizes,2M++,14316,97 cells,,"x scatter 0.00907, y scatter 0.0947, median error 0.098, 15 dropped"
+Sloan: scrambled,2M++,14316,-0.031,0.084,mean and spread of 300; typical quoted error 0.092; beyond 3 errors 0.007
+Sloan: planted +0.73,2M++,14316,+0.688,0.079,meets the rule for a pass 0% of the time
+Sloan: planted -0.73,2M++,14316,-0.760,0.080,meets the rule for a pass 100% of the time
+6dF: sizes,2M++,7031,187 cells,,"x scatter 0.01174, y scatter 0.1093, median error 0.130, 0 dropped"
+6dF: scrambled,2M++,7031,+0.088,0.084,mean and spread of 300; typical quoted error 0.101; beyond 3 errors 0.007
+6dF: planted +0.86,2M++,7031,+0.940,0.090,meets the rule for a working control 100% of the time
+6dF: planted -0.86,2M++,7031,-0.772,0.085,meets the rule for a working control 0% of the time

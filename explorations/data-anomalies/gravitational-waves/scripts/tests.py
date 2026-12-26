@@ -76,15 +76,6 @@ def psi_expect(rng, n=400000):
     return np.sum(w * np.cos(4 * psi)) / w.sum(), np.sum(w * np.sin(4 * psi)) / w.sum()
 
 
-def j_vector(ra, dec, thjn, psij):
-    """Direction in space of the total spin axis (up to the sign convention of psi_J, used for all alike)."""
-    N = vec(ra, dec)
-    east = np.stack([-np.sin(ra), np.cos(ra), 0 * ra], -1)
-    north = np.stack([-np.sin(dec) * np.cos(ra), -np.sin(dec) * np.sin(ra), np.cos(dec)], -1)
-    t = np.cos(psij)[..., None] * north + np.sin(psij)[..., None] * east
-    return -np.cos(thjn)[..., None] * N + np.sin(thjn)[..., None] * t
-
-
 def strata(run, x, k=3):
     s = np.zeros(len(x), int)
     for r in np.unique(run):
@@ -101,13 +92,28 @@ def shuffle_in(rng, s):
     return p
 
 
+def repeating(lm, rng, n=1000):
+    """Strongest repeat in log mass, against smoothed redraws with the same mean and spread."""
+    fr = np.linspace(1.2, 4, 90)                     # cycles per unit of ln(mass)
+    pwr = lambda x: abs(np.exp(2j * np.pi * fr[:, None] * x).mean(1)) ** 2 * len(x)
+    m, s, h = lm.mean(), lm.std(), .3
+    y = [m + (rng.choice(lm, len(lm)) - m + h * s * rng.normal(size=len(lm))) / np.sqrt(1 + h * h) for _ in range(n)]
+    o = pwr(lm)
+    return o.max(), np.exp(1 / fr[np.argmax(o)]), [pwr(x).max() for x in y]
+
+
+# Nine near-duplicates cut before looking at any result, to keep the list to 40.
+CUT = {'S07', 'S11', 'O06', 'T07', 'T08', 'T12', 'P08', 'P10', 'D07'}
+
+
 def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
     """C: catalogue rows (all good events); S, W: samples and weights for black hole pairs, rows C['bbh']."""
     rng = np.random.default_rng(seed)
     R = []
 
     def add(i, q, stat, exp, seen, p, how, n):
-        R.append(dict(id=i, question=q, statistic=stat, expected=exp, seen=seen, p=p, how=how, n=n))
+        if i not in CUT:
+            R.append(dict(id=i, question=q, statistic=stat, expected=exp, seen=seen, p=p, how=how, n=n))
 
     b = np.flatnonzero(C['bbh'])
     run, gps = C['run'][b], C['gps'][b]
@@ -155,7 +161,7 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
         i = np.triu_indices(len(m), 1)
         return np.sum(d[i] ** 3)
     nl = []
-    for k in range(400):
+    for k in range(min(400, nperm)):
         e = np.exp(1j * dg[k]) * cxy
         nl.append(pairs(np.stack([e.real, e.imag, mv[:, 2]], 1)))
     o = pairs(mv)
@@ -186,10 +192,12 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
         for i, q, f, mu in (('O05', 'Are orbits tilted a preferred way on the sky (1)?', np.cos(4 * S['psi']), ec), ('O06', 'Are orbits tilted a preferred way on the sky (2)?', np.sin(4 * S['psi']), es)):
             m, t, p, n = z_test(E(f), mu)
             add(i, q, 'mean ' + ('cos' if i == 'O05' else 'sin') + '(4 x polarisation angle)', mu, m, p, 'event scatter against a two-detector simulation', n)
-        J = np.sum(W[..., None] * j_vector(ra, dec, S['theta_jn'], S['psi_J']), 1)
+        # The part of the axis lying on the sky is only known up to a reversal, so only the part
+        # along our line of sight counts.
+        J = np.sum(W[..., None] * -ct[..., None] * V, 1)
         nl = [np.linalg.norm(np.mean(J * rng.choice([-1, 1], len(b))[:, None], 0)) for _ in range(nperm)]
         o = np.linalg.norm(J.mean(0))
-        add('O07', 'Do the spin axes of all the pairs point the same way in space?', 'length of mean spin-axis vector', np.mean(nl), o, mc_p(o, nl), 'axis reversed at random', len(b))
+        add('O07', 'Do the spin axes of all the pairs point the same way in space?', 'length of mean spin-axis vector (line-of-sight part)', np.mean(nl), o, mc_p(o, nl), 'axis reversed at random', len(b))
     # ---- time
     ab = np.arange(len(C['gps']))
     big = C['run'] >= 2
@@ -199,7 +207,7 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
     how_t = 'compared with times of simulated detections in the same run'
     for i, q, f in (('T01', 'Do events favour a time of day?', lambda t: utc_hour(t) / 24), ('T02', 'Do events favour a time of the star clock?', lambda t: gmst(t) / 2 / np.pi),
                     ('T03', 'Do events favour a day of the week?', lambda t: (jd_ut(t) / 7) % 1), ('T04', 'Do events follow the Moon?', moon_phase), ('T05', 'Do events follow the seasons?', year_phase)):
-        ref = f(inj['gps'][dr[:400].ravel()])
+        ref = np.sort(f(inj['gps'][dr[:400].ravel()]))
         o = kuiper(f(tg), ref)
         nl = [kuiper(f(inj['gps'][d]), ref) for d in dr[400:]]
         add(i, q, "Kuiper distance", np.mean(nl), o, mc_p(o, nl), how_t, big.sum())
@@ -210,9 +218,11 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
     o = gaps(tg)
     add('T06', 'Do events come in quick bursts?', 'number of gaps under six hours', nl[:, 0].mean(), o[0], mc_p(o[0], nl[:, 0], 'both'), how_t, big.sum())
     add('T07', 'Are the gaps between events too regular or too ragged?', 'spread of log gaps', nl[:, 1].mean(), o[1], mc_p(o[1], nl[:, 1], 'both'), how_t, big.sum())
+    tref = np.sort(inj['gps'][dr[:200].ravel()])
+    tref = {k: tref[run_of(tref) == k] for k in range(2, 7)}
     def drift(t):
         r = run_of(t)
-        return max(stats.ks_2samp(t[r == k], inj['gps'][dr[:200].ravel()][run_of(inj['gps'][dr[:200].ravel()]) == k]).statistic * np.sqrt((r == k).sum()) for k in range(2, 7))
+        return max(max(ecdf_gaps(t[r == k], tref[k])) * np.sqrt((r == k).sum()) for k in range(2, 7))
     nl = [drift(inj['gps'][d]) for d in dr[200:600]]
     o = drift(tg)
     add('T08', 'Does the event rate change during a run?', 'largest scaled KS distance over runs', np.mean(nl), o, mc_p(o, nl), how_t, big.sum())
@@ -237,7 +247,8 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
         paired('D01', 'Do the two LIGO sites match the predicted signal equally well?', 'mean (H residual - L residual), signal-to-noise units', res['H'] - res['L'])
         ang = {d: np.sum(W * np.sin(S[f'{d}1_matched_filter_snr_angle']) * S[f'{d}1_matched_filter_snr_abs'], 1) for d in 'HLV'}
         paired('D02', 'Is the signal phase shifted at Hanford relative to Livingston?', 'mean out-of-phase part (H - L)', ang['H'] - ang['L'])
-        paired('D03', 'Does Virgo see less than it should?', 'mean Virgo residual, signal-to-noise units', res['V'])
+        # The size of a noisy signal is always biased upwards, so test the out-of-phase part, whose average should be zero.
+        paired('D03', 'Is the signal phase shifted at Virgo?', 'mean out-of-phase part, signal-to-noise units', ang['V'])
         x = (res['H'] - res['L'])[both]
         h = utc_hour(gps[both]) / 24
         f = lambda x: abs(np.mean((x - x.mean()) * np.exp(2j * np.pi * h)))
@@ -251,24 +262,14 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
         nl = [np.nanstd(lr[d]) for d in dd]
         add('D05', 'Is the split of signal between sites more uneven than expected?', 'spread of log(H/L) signal strength', np.mean(nl), np.nanstd(r_[ok]), mc_p(np.nanstd(r_[ok]), nl, 'both'), 'simulated detections in the same run', ok.sum())
     if cal:
-        for i, q, key in (('D06', 'Do the events pull the amplitude calibration off zero?', 'amplitude'), ('D07', 'Do the events pull the phase calibration off zero?', 'phase')):
-            rows = {}
-            for nm, c in cal.items():
-                for k, x in c.items():
-                    if key in k and k[8:10] in ('H1', 'L1'):
-                        rows.setdefault(k, []).append(np.mean(x) / np.std(x) if np.std(x) > 0 else np.nan)
-            z = {k: np.nanmean(v) / (np.nanstd(v) / np.sqrt(np.sum(np.isfinite(v)))) for k, v in rows.items() if np.sum(np.isfinite(v)) > 20}
-            M = max(abs(np.array(list(z.values())))) if z else np.nan
-            kk = max(z, key=lambda k: abs(z[k])) if z else ''
-            # sign flips keep the correlation between frequency points
-            names = [n for n in cal if all(k in cal[n] for k in z)]
-            A = np.array([[np.mean(cal[n][k]) / max(np.std(cal[n][k]), 1e-9) for k in z] for n in names])
-            nl = []
-            for _ in range(nperm):
-                B = A * rng.choice([-1, 1], len(A))[:, None]
-                nl.append(np.max(abs(B.mean(0) / (B.std(0) / np.sqrt(len(B))))))
-            Mo = np.max(abs(A.mean(0) / (A.std(0) / np.sqrt(len(A)))))
-            add(i, q, f'largest shift in sigma over 20 points ({kk})', np.mean(nl), Mo, mc_p(Mo, nl), 'sign of each event flipped', len(A))
+        # pull = (average after seeing the event - value assumed beforehand) / assumed uncertainty
+        names = [n for n in cal if len([k for k in cal[n] if 'V1' not in k]) == 40]
+        ks = [k for k in cal[names[0]] if 'amplitude' in k and 'V1' not in k]
+        A = np.array([[cal[n][k] for k in ks] for n in names])
+        t = lambda B: np.max(abs(B.mean(0) / (B.std(0) / np.sqrt(len(B)))))
+        nl = [t(A * rng.choice([-1, 1], len(A))[:, None]) for _ in range(nperm)]
+        kk = ks[int(np.argmax(abs(A.mean(0) / A.std(0))))][8:]
+        add('D06', 'Do the events pull the amplitude calibration away from its measured value?', f'largest average pull over 20 points, in sigma ({kk})', np.mean(nl), t(A), mc_p(t(A), nl), 'sign of each event flipped', len(A))
     # ---- shapes and links between properties
     if np.isfinite(S['network_optimal_snr']).any():
         so = E(S['network_optimal_snr'])
@@ -282,13 +283,8 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
         o = np.mean(LN(x / thr))
         add('P01', 'Right number of very loud events?', 'mean log(loudness/12) above 12', mu, o, mc_p(o, nl, 'both'), 'simulated detections in the same run', len(x))
     # repeating pattern in log chirp mass
-    lm = np.sort(mcs)
-    fr = np.linspace(.8, 4, 120)                     # cycles per unit of ln(mass)
-    pwr = lambda x: np.max(abs(np.exp(2j * np.pi * fr[:, None] * x).mean(1)) ** 2 * len(x))
-    k = stats.gaussian_kde(lm, .35)
-    nl = [pwr(k.resample(len(lm), seed=int(s))[0]) for s in rng.integers(1, 2 ** 31, 1000)]
-    ff = fr[np.argmax(abs(np.exp(2j * np.pi * fr[:, None] * lm).mean(1)))]
-    add('P02', 'Do masses repeat at a fixed ratio?', f'strongest periodicity in ln(chirp mass) (ratio {np.exp(1/ff):.2f})', np.mean(nl), pwr(lm), mc_p(pwr(lm), nl), 'drawn from a smoothed version of the same masses', len(lm))
+    o, ratio, nl = repeating(mcs, rng)
+    add('P02', 'Do masses repeat at a fixed ratio?', f'strongest periodicity in ln(chirp mass) (ratio {ratio:.2f})', np.mean(nl), o, mc_p(o, nl), 'drawn from a smoothed version of the same masses', len(b))
     # ringdown pitch and the 60 Hz mains line
     fin = LN(32000 / (np.exp(E(LN(S['chirp_mass'] * (1 + S['mass_ratio']) ** 1.2 / S['mass_ratio'] ** .6))) * .95) * .53)
     nd = pop.draw(rng, run, 1000)
@@ -301,15 +297,30 @@ def run_all(C, S, W, pop, seed=0, nperm=2000, cal=None):
     sm = strata(run, mcs)
     pm = [shuffle_in(rng, sm) for _ in range(nperm)]
     def link(i, q, x, y, stat):
-        rx, ry = stats.rankdata(x), stats.rankdata(y)
-        # remove stratum means
-        f = lambda a, c: np.corrcoef(a - np.array([a[sm == s].mean() for s in sm]), c - np.array([c[sm == s].mean() for s in sm]))[0, 1]
-        nl = [f(rx[p], ry) for p in pm]
-        o = f(rx, ry)
+        def res(v):                       # ranks with each group's average removed
+            v = stats.rankdata(v)
+            return v - np.array([v[sm == s].mean() for s in sm])
+        rx, ry = res(x), res(y)
+        nl = [np.corrcoef(rx[p], ry)[0, 1] for p in pm]
+        o = np.corrcoef(rx, ry)[0, 1]
         add(i, q, stat, np.mean(nl), o, mc_p(o, nl, 'both'), how_r, len(x))
     lq = E(S['mass_ratio'])
     link('P04', 'Is spin linked to how unequal the pair is?', chi, lq, 'rank correlation of aligned spin and mass ratio')
-    link('P05', 'Is spin linked to distance?', chi, lz, 'rank correlation of aligned spin and redshift')
+    # Helpful spins make a merger louder, so it is seen further away, and measurement errors in spin and
+    # distance go together. Shuffling ignores both. Use simulated detections plus borrowed measurement errors.
+    q5 = rng.integers(0, S['chi_eff'].shape[1], (nperm, len(b)))
+    dc, dz = S['chi_eff'] - np.nanmean(S['chi_eff'], 1, keepdims=True), LN(S['redshift']) - np.nanmean(LN(S['redshift']), 1, keepdims=True)
+    ichi = (inj['m1'] * inj['a1'] * np.cos(inj['t1']) + inj['m2'] * inj['a2'] * np.cos(inj['t2'])) / (inj['m1'] + inj['m2'])
+    def rho(c, z, m, r):
+        g = strata(r, m)
+        c, z = [v - np.array([v[g == s].mean() for s in g]) for v in (stats.rankdata(c), stats.rankdata(z))]
+        return np.corrcoef(c, z)[0, 1]
+    nl = []
+    for d, u in zip(pop.draw(rng, run, nperm), q5):
+        e = np.argsort(mcs)[np.argsort(np.argsort(pop.mc[d]))]      # borrow errors from an event of like mass
+        nl.append(rho(ichi[d] + dc[e, u], LN(inj['z'][d]) + dz[e, u], LN(pop.mc[d]), run))
+    o = rho(chi, lz, mcs, run)
+    add('P05', 'Is spin linked to distance?', 'rank correlation of aligned spin and redshift', np.mean(nl), o, mc_p(o, nl, 'both'), 'simulated detections with measurement errors added', len(b))
     link('P06', 'Is the size of the spin (either way) linked to distance?', abs(chi - np.median(chi)), lz, 'rank correlation of |spin offset| and redshift')
     link('P07', 'Is spin linked to viewing angle?', chi, E(abs(ct)), 'rank correlation of aligned spin and |cos angle|')
     link('P08', 'Is mass ratio linked to viewing angle?', lq, E(abs(ct)), 'rank correlation of mass ratio and |cos angle|')

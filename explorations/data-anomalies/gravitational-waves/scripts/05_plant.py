@@ -4,7 +4,7 @@ Usage: python -I 05_plant.py DATA_DIR SPLIT.csv OUT.csv N"""
 import sys, os, csv
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from load import *
-from tests import run_all, shuffle_in
+from tests import run_all, repeating
 D, split, out, N = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
 C0, S0, W0, pop, _ = load(D, split, 'open')
 runs = np.sort(C0['run'][C0['bbh']])
@@ -37,11 +37,6 @@ def catalogue_with(kind):
     C, S, W = thin(C, S, W, keep)
     if kind == 'spin shifts by 0.05 for each doubling of distance':
         S['chi_eff'] = S['chi_eff'] + .05 * np.log2(S['redshift'] / np.median(S['redshift']))
-    if kind == 'a third of masses stacked at a repeating ratio of 1.9':
-        i = rng.uniform(size=len(keep)) < .33
-        l = np.log(S['chirp_mass_source'][:, 0])
-        l2 = np.where(i, np.round((l - 2.1) / np.log(1.9)) * np.log(1.9) + 2.1, l)
-        S['chirp_mass_source'] = np.exp(l2 + 0 * l)[:, None]
     return C, S, W
 
 
@@ -52,9 +47,23 @@ target = {1: 'S06', 2: 'O02', 3: 'T01', 4: 'S01', 5: 'P05', 6: 'P02'}
 rows = []
 for j, kind in enumerate(kinds):
     P = {}
+    if target.get(j) == 'P02' or j == 0:
+        # The simulated detections copy the real mass peaks, so this test gets its own two-lump masses.
+        nt = N if j == 0 else max(N // 3, 10)
+        for t in range(nt):
+            i = rng.uniform(size=len(runs)) < .3
+            l = np.where(i, rng.normal(np.log(9), .3, len(runs)), rng.normal(np.log(27), .4, len(runs)))
+            if j:
+                k = rng.uniform(size=len(runs)) < .33
+                l = np.where(k, np.round((l - 2.1) / np.log(1.9)) * np.log(1.9) + 2.1, l)
+            o, _, nl = repeating(l, rng, 300)
+            P.setdefault('P02', []).append(mc_p(o, nl))
     for t in range(N if j == 0 else max(N // 3, 10)):
+        if target.get(j) == 'P02':
+            break
         for r in run_all(*catalogue_with(kind), pop, seed=1000 * j + t, nperm=300):
-            P.setdefault(r['id'], []).append(r['p'])
+            if r['id'] != 'P02':
+                P.setdefault(r['id'], []).append(r['p'])
     if j == 0:
         a = np.array(list(P.values()))
         for i, p in P.items():

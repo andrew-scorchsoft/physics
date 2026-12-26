@@ -13,7 +13,11 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
 | [P07](#p07) | If gravity is classical, with local noise equally strong at every scale, sodium clusters of a million atomic mass units at 25 m/s should show almost no quantum fringe | ⏳ Waiting | T05-16 |
 | [P08](#p08) | Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow | ⏳ Waiting | R48, R49 |
+| [P09](#p09) | A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure | ⏳ Waiting | R65, R66 |
 | [P10](#p10) | If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields | ⏳ Waiting | T05-112, T05-16 |
+| [P11](#p11) | Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30 | ⏳ Waiting | R72 |
+| [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
+| [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 
 ## Where results combine
@@ -23,6 +27,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P01](#p01): If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise)
 - [P03](#p03): A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again
 - [P08](#p08): Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow
+- [P09](#p09): A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure
 - [P10](#p10): If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields
 
 ## What the labels mean
@@ -71,6 +76,32 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** A causal model of matter with no soft stretch in the core that still makes such a pair. Anyone with a computer can look for one now. Or, in the sky, a stable star of ordinary matter with a compactness above 0.354.
 - **Who else would predict it:** Mostly KNOWN. Schertler and co-authors proposed in 2000 that a lighter star with a smaller radius, a 'rising twin', would reveal a second family. The 0.354 ceiling is an older published limit too, and someone else posted a counterexample to 'heaviest means most compact' before us. Any model with a second family expects the same, and it all follows from general relativity. A sighting would refute the conjecture in arXiv 2510.12870. It wouldn't be evidence for a theory of ours.
 
+<a id="p04"></a>
+### P04 · If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts
+
+**❌ Wrong** · written down 2026-12-26
+
+- **What we'd expect:** Comparing listed distances with motions predicted from a map of galaxies (2M++) gives a slope of -0.73 +/- 0.19 for Sloan galaxies. A correct catalogue would give about +0.73. The 6dF control should give +0.86 +/- 0.22.
+- **Why:** A02: the listed distances follow their source ratio with the wrong sign. This assumes the published match between the same Sloan galaxies and the motion map holds.
+- **Follows from:** [A02](ANOMALIES.md#a02)
+- **Where to look:** The 2M++ motion map in the public pvhub package.
+- **We'd be wrong if:** The Sloan slope falls outside -1.10 to -0.36, or is under three of its own errors below zero.
+- **Who else would predict it:** Any other fault that flips or scrambles the Sloan distances. A correct catalogue expects the opposite sign.
+- **What happened (2026-12-26):** Failed as written. The slope was -0.35 +/- 0.15: negative, but too small and too uncertain. The control was weak too, at +0.32 +/- 0.13. A correct catalogue should have given a clearly positive slope, so this doesn't clear it either. A referee's own code gave -0.38 +/- 0.17. The prediction was saved before the test but not pushed first, so the order rests on file dates.
+
+<a id="p05"></a>
+### P05 · If older Sloan redshifts read low for old galaxies, DESI should show the same gap
+
+**✅ Came true** · written down 2026-12-26
+
+- **What we'd expect:** DESI minus older Sloan redshifts, old galaxies minus young ones, is +15.1 +/- 5 km/s. It should also grow with the speed of the stars.
+- **Why:** A03: MaNGA shows a gap of about 15 km/s. If the fault is in the older Sloan redshifts, any other good survey should show it.
+- **Follows from:** [A03](ANOMALIES.md#a03)
+- **Where to look:** DESI Data Release 1 redshifts for galaxies that also have older Sloan spectra.
+- **We'd be wrong if:** The gap is outside +10 to +20 km/s, or under five of its own errors above zero.
+- **Who else would predict it:** Any fault in the older Sloan redshifts that follows stellar age. The prediction doesn't pick out the cause.
+- **What happened (2026-12-26):** Passed, but only just on size: +11.1 +/- 0.7 km/s. A referee's own code gave +10.3 +/- 0.7. The second part failed, because the gap didn't grow with star speed. The older Sloan redshifts are in both comparisons, so this isn't a fully independent test. The prediction was saved before the test but not pushed first, so the order rests on file dates.
+
 <a id="p06"></a>
 ### P06 · If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms
 
@@ -108,6 +139,18 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** On paper: matter with squared sound speed at most 1/3 beyond saturation, fast phase changes and a 2-sun star, that also gives a stable 1.4-sun star with Lambda below about 460. Anyone with a star solver can look now. In the sky nothing can break the either-or statement itself, but a well-measured Lambda above 470 would leave the cap of 1/3 standing.
 - **Who else would predict it:** Plenty of standard nuclear models already expect a value below 470, with sound above 1/3. Of the five fits we used, SLy (296), AP4 (248) and WFF1 (152) do, and MPA1 (479) and MS1 (1379) don't. So seeing one favours no theory of ours. Alford et al. (1501.07902), Reed and Horowitz (1910.05463) and Drischler et al. (2009.06441) made close versions of the argument first. What we add is that fast phase changes can't be the way out, and slow ones can. GW170817 has already been looked at: a cap of 1/3 with fast changes fits at best 0.15 to 0.23 times as well as the favourite value, so this must be tested on other events. A black hole of 1.4 suns, with Lambda of zero, would mimic a pass, so the object must be shown to be a star.
 
+<a id="p09"></a>
+### P09 · A round, quiet, starless gas core with more than about 20 Suns of gas per parsec of radius at 10 K is either collapsing or held up by something other than gas pressure
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Take a cold core with no star in it and a temperature that doesn't fall outwards. Let s² = kT/(2.33 m_H), with T the highest gas temperature inside radius R. If the mass inside R gives GM/(R s²) above 2.4345, the gas is falling in, or spin, turbulence or magnetic fields make up the difference. At 10 K that is 20.0 Suns per parsec, and it grows in proportion to T. This assumes the gas sheds heat quickly. If it couldn't shed any, the figure would be 33.4 Suns per parsec. No way of layering the temperature gets round it. Correction, 26 December 2026, made before looking at any data: the 33.4 is wrong. Gas with one temperature and one make-up can't pass 20.7 Suns per parsec at 10 K even if it sheds no heat. If the temperature varies and no heat is shed, s² must be the largest value of gamma times kT/m, and the cloud must be built as R66 asks. The 20.0 stands, for gas of one make-up that sheds heat quickly.
+- **Why:** R65 and R66, PROVED for round clouds in balance under a steady outside pressure. Extra assumptions: one composition, 2.33 hydrogen masses per particle, round enough to trust M and R, and a mass good to better than the margin claimed.
+- **Follows from:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
+- **Where to look:** Published surveys of starless cores that have dust masses, ammonia temperatures and line widths for the same cores. Pick the cores with narrow lines, so turbulence is small, before looking at which ones show infall.
+- **We'd be wrong if:** A round core with GM/(R s²) above 2.4345 by more than five times its error, using its hottest gas, no sign of infall, and spin, turbulence and magnetic support all measured and too small. That would mean the distances, dust masses or temperatures are wrong, or gravity in clouds isn't Newton's.
+- **Who else would predict it:** Astronomers already use the Bonnor-Ebert limit this way for gas at one temperature, so they'd expect much the same. All we add is that uneven temperature can't rescue a core, as long as the hottest gas is used. A pass would be no evidence for us over them. Dust masses are often uncertain by a factor of about two, so only extreme cores test it.
+
 <a id="p10"></a>
 ### P10 · If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields
 
@@ -119,3 +162,15 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Short-range force tests at separations from 50 micrometres down to about 0.1. The 2020 balance reached 52 micrometres.
 - **We'd be wrong if:** Newton's pull is confirmed to 20% at a separation of 0.1 micrometres. Then no Gaussian blur, with noise cut off by the same function, can rescue the two-constant theory from LIGO, the sodium clusters, LISA Pathfinder and heat in cold matter. With the X-ray limit, 1.5 micrometres is enough. If the noise is louder at short wavelengths than that function allows, the lower edge goes and this test can't fail it, because LIGO sees only long waves.
 - **Who else would predict it:** Seeing gravity weaken wouldn't favour this theory. Fat gravitons and nonlocal gravity predict the same thing. Forces at a tenth of a micrometre are swamped by electric and Casimir forces, so only the upper part of the range is realistic for now.
+
+<a id="p11"></a>
+### P11 · Every slowly spinning neutron star contains matter where sound is at least as fast as its compactness demands: half the speed of light at 0.243, and 0.68 of it at 0.30
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** Take a star's compactness C = GM/(Rc²). Somewhere inside, the squared speed of sound must reach at least s(C), as a fraction of light's: 0.163 at C = 0.20, 0.25 at 0.2432, 1/3 at 0.2707, 0.465 at 0.30, and 1 at 0.3540. No stable star of ordinary matter passes 0.3540.
+- **Why:** R72, PROVED with computer help. Extra assumptions: general relativity, a perfect fluid, little spin, and phase changes that are fast compared with a star's wobble.
+- **Follows from:** [R72](RESULTS.md#r72)
+- **Where to look:** A star measured by X-ray timing or gravitational waves, compared with a speed of sound worked out some other way, such as heavy-ion collisions or nuclear theory. It needs a compactness above about 0.27 to say more than nuclear models already do. We had already seen PSR J0740+6620 (about 0.245, so at least 0.505 c), so that star is no test.
+- **We'd be wrong if:** On paper: a stable, still star with fast phase changes, whose squared speed of sound stays below s(C) everywhere. In the sky: a compact star whose matter is shown to have slower sound than this. That would point to slow phase changes, dark matter in the core, or gravity that isn't Einstein's.
+- **Who else would predict it:** Anyone who uses general relativity and trusts the 2018 conjecture expects the same, and nuclear models mostly predict faster sound anyway. A pass favours nobody.
