@@ -36,13 +36,10 @@ def rhs(t, y):  # t = ln r, y = potential, flux r^2 eps dphi/dr
 s = solve_bvp(rhs, lambda a, b: np.array([a[1] - 1, b[0]]), np.linspace(np.log(r0), np.log(r1), 200), np.zeros((2, 200)), tol=1e-8)
 print(f"  {s.sol(np.log(9.58), 1)[0] * 9.58 * eps(density(9.58), *f):.6f}")
 
-print("\nSmallest averaging width that hides the effect (no dust):")
-for name, f in FITS.items():
-    for shape in ("sharp ball", "bell curve"):
-        for L in np.geomspace(0.1, 1000, 2001):
-            def rb(r):
-                if shape == "sharp ball":
-                    return (MSUN * 3 / (4*np.pi*(L*AU)**3) if r < L else 0) + density(r)
-                return MSUN / ((2*np.pi)**1.5 * (L*AU)**3) * np.exp(-r*r/(2*L*L)) + density(r)
-            if abs(eps(rb(1.0), *f) / eps(rb(9.58), *f) - 1) < LIMIT:
-                print(f"  {name:15s} {shape}: {L:.1f} AU"); break
+# Averaging the density hides the effect only if the averaging ball is wide. An earlier version of this script
+# treated the Sun as alone and said 9.6 AU was enough. A referee showed that's wrong: Saturn has its own ball, so the
+# region of normal gravity is lopsided. Rough estimate of what is left at Saturn: about C (d/L)^4, for a ball of radius L.
+print("\nLeft over at Saturn after averaging over a ball: referee's 2D solution, and the scaling (d/L)^4 fixed at 12 AU")
+ref = {12: 5e-3, 120: 3e-7, 800: 1e-10}          # discs, from referee/
+for L, v in ref.items():
+    print(f"  ball {L:4d} AU: referee {v:.0e}, scaling {ref[12]*(12/L)**4:.0e}")

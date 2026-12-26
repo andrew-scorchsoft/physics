@@ -15,12 +15,7 @@ Extra pull of the Sun, as a fraction, if raw local density sets gravity's streng
 Check by solving the field equation directly (no dust), ratio to formula at Saturn:
   1.000000
 
-Smallest averaging width that hides the effect (no dust):
-  discs, one fit  sharp ball: 9.6 AU
-  discs, one fit  bell curve: 1.2 AU
-  discs, average  sharp ball: 9.6 AU
-  discs, average  bell curve: 1.3 AU
-  ellipticals     sharp ball: 9.6 AU
-  ellipticals     bell curve: 1.9 AU
-  cluster         sharp ball: 9.6 AU
-  cluster         bell curve: 1.1 AU
+Left over at Saturn after averaging over a ball: referee's 2D solution, and the scaling (d/L)^4 fixed at 12 AU
+  ball   12 AU: referee 5e-03, scaling 5e-03
+  ball  120 AU: referee 3e-07, scaling 5e-07
+  ball  800 AU: referee 1e-10, scaling 3e-10

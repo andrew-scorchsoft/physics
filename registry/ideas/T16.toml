@@ -610,3 +610,17 @@ descendant = false
 helps = ["T04", "T05", "T17"]
 scores = [2, 4, 3, 3, 2, 2, 3, 2]
 scorer_notes = ["Nearly foregone: best neutron limit (PRL 130, 201401) sits well above the natural size. A tidy table, little surprise."]
+
+[[idea]]
+id = "T16-101"
+title = "Does the sharpest short-range test leave any room for gravity that fades close up?"
+claim = "Fitted to the 2020 University of Washington torsion-balance data, Sundrum's fat graviton must be smaller than 0.06 mm, down from the 0.098 mm limit set with 2006 data. That still leaves part of the range above 0.02 mm that would explain why empty space weighs so little."
+why = "It's one of the few ideas linking quantum gravity to dark energy that a tabletop test can finish off."
+first = "Get the 2020 data and apparatus model from J. G. Lee's thesis. Reproduce its published limits for gravity getting stronger and weaker, then swap in the fat graviton force and fit again."
+kill = "The refitted limit stays above 0.06 mm, or drops below 0.02 mm and closes the window. Stop if we can't reproduce the published limits first."
+closest = "Opened hep-ph/0611223, eq. 17 (98 micrometres, older data), and 2002.11761, which fits other shapes only. No refit to the 2020 data found on 26 December 2026. Related to T05-22, which tests smearing in classical gravity."
+descendant = false
+helps = ["T05", "T13", "T18"]
+spotted_in = "explorations/one-force"
+spotted_by = "one-force session, from Andrew's question"
+spark = "Andrew asked whether gravity could have a smallest distance. The thesis limits gravity that weakens close up more tightly than gravity that strengthens: a full switch-off of the simplest shape is excluded above about 27 micrometres, so the 2006 fat graviton limit looks out of date."

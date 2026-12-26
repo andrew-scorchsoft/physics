@@ -491,3 +491,16 @@ terms = "GPL"
 cite = "Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097"
 version = "6.1.0"
 folders = ["papers/gravity/gravity-08/rebuild"]
+
+[[data]]
+id = "sparc"
+name = "SPARC galaxy rotation curves"
+who = "Federico Lelli, Stacy McGaugh and James Schombert"
+url = "https://doi.org/10.5281/zenodo.16284118"
+used = "Testing what sorts missing mass in galaxies"
+held = "Nothing"
+terms = "CC BY 4.0"
+cite = "Lelli, McGaugh & Schombert 2016, AJ 152, 157"
+version = "2025 Zenodo copy of the 2016 release"
+folders = ["explorations/one-force"]
+check = "explorations/one-force/README.md"

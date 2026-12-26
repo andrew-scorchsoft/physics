@@ -51,3 +51,19 @@ Take the pull that visible matter can't explain and call it the second force. If
 A fresh agent got the question but not our method or answer, and wrote its own code (`blind-check/`). It agrees: pull predicts missing mass best (typical miss 0.113 +- 0.007 dex), then enclosed density (0.153), local starlight density (0.154) and radius (0.223, nearly useless). Its best exponent is -0.09 +- 0.07, but moves between -0.26 and +0.23 with different choices, so trust the ranking more than the number.
 
 Its best objection: pull is itself a kind of packing. GM/R^2 is mass per unit **area**, up to a constant. So we've ruled against packing by volume, not packing in every sense.
+
+## The referee's report: two corrections
+
+A fresh agent was asked to break the second-force and Saturn results, with its own code (`referee/`).
+
+**Second force: we claimed too much. Corrected.**
+- FALSE as we put it: "any ordinary second force made by visible matter is excluded". What fails is one force that treats all visible mass the same.
+- Two escapes survive in SPARC. A force that couples differently to gas and stars does nearly as well as the square-root rule (scatter 0.160 against 0.143), and so does an additive force plus a constant pull that ignores mass (0.150). Both use many more free numbers.
+- The power depends on how you fit: 0.39 +- 0.04 one way, 0.55 +- 0.03 treating both sides equally, 0.77 the other way. "About 0.4 to 0.8, not 1" is fair. "0.42" on its own isn't.
+- KNOWN: the argument is Milgrom's and Sanders', and appears in Aguirre et al. (hep-ph/0105083).
+
+**Saturn: the main point holds, our averaging widths were FALSE.**
+- With raw density the published galaxy fits still miss badly. "At least 10^-5" isn't a strict floor: three times more dust gives 2x10^-7 for discs, still far above the limit of about 2x10^-10 from Saturn's orbit.
+- We said averaging over 9.6 AU (sharp ball) or 1 to 2 AU (bell curve) was enough. We'd left out Saturn's own mass. With it, 9.6 AU is necessary but not enough.
+- The referee's model needs roughly 1,000 AU for a sharp ball and 30 AU for a bell curve. Our rough scaling, (distance/width)^4, matches its trend for the ball. Nobody has checked the bell curve figure.
+- The covariant version of the theory escapes this argument, but hasn't been shown to be safe.

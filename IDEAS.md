@@ -40,7 +40,9 @@ Agents noticed these while working on something else, so they come with context 
 | 55 | [T17-104 · Can a local energy density see only perfectly parallel momenta?](explorations/thousand-directions/territories/T17.md#t17-104) | explorations/wave-1/t17-28 | Not started |
 | 55 | [T11-101 · When no two ticks share a frequency, can watching slow a quantum clock on the cheap?](explorations/thousand-directions/territories/T11.md#t11-101) | explorations/wave-1/t05-101 | Not started |
 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Done |
-| Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Active |
+| Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
+| Not scored yet | [T13-102 · Can a second force that treats gas and stars differently replace dark matter?](explorations/thousand-directions/territories/T13.md#t13-102) | explorations/one-force | Not started |
+| Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Not started |
 
 ## Challenged scores
 
