@@ -29,7 +29,7 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 15. **The calculation** (`scripts/interference.py`, `window.csv`). The experiment's own 95% limit on extra decoherence allows a loss exponent of 0.34 on the fringe. With nuclei, with a uniform ball, and with two of the authors' three volumes, the floor is above LIGO's limit. Only "spread cubed" leaves a window. A wave simulation with a random potential agrees with the formula at three noise strengths.
 16. **Slip avoided.** The first table mixed the footnote's N^(2/3) with the action's 16 pi^2. No paper uses both, so that row was dropped and the footnote formula is now used as printed.
 17. **Results.** Nuclei: short by 10^17. Smooth ball: short by 820. Spread cubed: a factor of 10 or 3.6 left, by prior. The kill test says the window isn't closed under every published convention, because of the newest one, but that convention doesn't follow from the action.
-18. **Loose ends checked.** Blur: 15 nm from sodium, 1 micrometre from XENONnT, 39 micrometres from force tests. Running of the coupling at the size of quadratic gravity: one part in 10^66.
+18. **Loose ends checked.** Blur: 15 nm from sodium, 1 micrometre from XENONnT, 39 micrometres from force tests. (The 39 was wrong for blur: see claim 9 in the README.) Running of the coupling at the size of quadratic gravity: one part in 10^66.
 19. **Negative dust, conserved kernel.** Uniform noise: agrees with the referee's 3/10. Wave part: same sign and size at every wavelength. Everything else at finite wavelength is not settled.
 20. **Referee's fixes.** All seven applied. Fix 1's numbers (300 to 750 m) are replaced: with the action's factors and the experiment's own limit on loss they become 450 to 630 m, in the weakest reading only. The referee's floor of 0.7 x 10^-68 and ours of 2.2 x 10^-68 use the same formula. Theirs allows a loss of exp(-1), ours the measured exp(-0.34).
     - One disagreement. The report says the window is "a factor of 2 to 30 wide" in the authors' own convention. That holds only for spread cubed. The authors' two earlier conventions already close it.
@@ -68,3 +68,39 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 37. **Blind repeat** (`blind/`): 637 with our way of counting, and 671 with its own sharper bound for the time when the copies overlap. That bound comes within about 0.01% of the uniform ball's value.
 38. **`verify.py`** now runs its slow parts in up to 3 processes and takes about 30 seconds.
 39. **Not checked by anyone but the author:** the paper's paragraph "Why the start matters", the wording of the 107 nm figures under Table 1, the "14 powers of ten" and "one exception" in Section 5, and the status box.
+
+## Sixth pass: heat first (26 December 2026)
+
+40. **The draft paper now leads with heat in solids,** after the blind calculation and the referee's report in `heating/`. Sodium is cut to one section, as the direct test of interference. The theorem on contrast is now Theorem 2, with its wording and proof unchanged. The old figure of six sodium readings is out of the paper and still in the README.
+41. **Rechecked by the author AI,** in `scripts/heat.py` and `verify.py`, written after reading both reports, so not blind:
+    - The proof of Theorem 1, line by line. The double commutator matches the sum over particles to 9 figures or better for two interacting, overlapping particles in a magnetic potential.
+    - The least value 45/4 pi, against 400 random shapes.
+    - The 25/9 in Pathfinder's route, by scanning beta.
+    - 0.11 micrometres and 0.7 nm, the powers of distance 0.77, 0.89 and 0.48, and CUORE's 10^11.
+42. **Changes to the referee's wording,** none rechecked by anyone else:
+    - "At least 590 watts per kilogram" became 580. The report used 1/alpha of 2.4 x 10^-67. LIGO's own limit gives 2.44 x 10^-67, so the heat is 584.
+    - The condition "if the noise is equally strong at every scale" now sits in the same sentence as each clash. In the referee's abstract it was in an earlier sentence. "Nothing drains the heat" joined the abstract's assumptions.
+    - The electrons "hold 0.03% of the mass or less" became "less than 0.06%". Hydrogen has 0.054%.
+    - "The rate per kilogram doesn't depend on the material" became "this least rate". The true rate depends on how the mass is laid out.
+    - The friction needed at 0.01 K is 150 per second for copper. The report's 200 is for rubidium.
+    - "The theory survives if" became "The theory passes these tests if", because blur has its own trouble with wave energy.
+    - "The authors expect the linear theory to fail" at nuclear distances became a quotation: "the short distance behaviour of the theory is not well understood" (2511.10738).
+43. **Opened for this pass:** 2109.14980, 1801.06857, 2511.00644, 1904.05745, 2510.07402 and 1407.6995 (arXiv source); 2307.02557, 2203.01982, 2511.10738, 2603.29230, 2605.05375, 2402.17844 and 2611.38148 again for the quotations, which were matched by machine; Oppenheim's post of 1 October 2026 through an automated reader. Only the abstract of Banks, Peskin and Susskind. **Not opened:** Gloos and others, Pobell's book, Nazaretski and others, and Penington's own thread.
+44. **The copper stage, from 2109.14980:** "of the order of 1 pW/mol, corresponding to about 15 pW/kg", with muons and radioactivity estimated at the same size, and 10 pW/kg taken as unexplained. We allow 100 pW/kg.
+45. **All eight fixes that the heating referee asked for** are in `heating/REPORT.md`, with the old wordings kept and marked. The arithmetic of the drain estimate was repeated. Its argument wasn't checked.
+46. **Not checked by anyone but the author AI:** items 41 and 42, the heat figure, the shortened text around both theorems, the status box, and the edits to `heating/REPORT.md`.
+47. **Two slips:** this agent was told to use no git at all, and typed two git commands by accident in chains of shell commands. One pointed at `/dev/null` and failed. The other asked for git's version number. Neither touched the repository.
+
+## Seventh pass, after the fifth referee (26 December 2026)
+
+48. **The fifth referee read the paper cold** and couldn't break either theorem, the LIGO conversion, the Pathfinder route or the copper limit. All five required fixes are in, and all the optional ones.
+49. **Words changed from the referee's:**
+    - Fix 1: "crediting Tilloy and Diosi" became "citing". 2402.17844 does cite 1706.01856 for "tests of anomalous heating". But the arXiv source of 1706.01856 never uses the word "heating". It says that decoherence rules the Diosi-Penrose model out below 10^-13 cm, from Helou and others' work.
+    - Fix 2: "One AI derived this and nobody has rechecked it" became "One AI derived this and another read it", after item 50.
+    - The status box was rewritten, so the referee's sentence for it isn't there word for word.
+50. **The drain argument, read line by line.** We agree. The weight in 2605.05375's action is a quadratic form in G[h] - 8 pi G T, times a phase h.dT. In the linear theory, if T is conserved there's a field h0 with G[h0] = 8 pi G T. Shifting h by h0 takes T out of the quadratic form altogether. What's left is h0.dT, which is Einstein's pull and doesn't depend on the gauge if dT is conserved, and a noise term that alone holds alpha and beta. We coded this separately (`own_pull()` in `scripts/heat.py`), with a planted case: matter held at rest does leave a term behind. `referee5_drain.py` runs and gives the numbers in the report.
+    - **What it doesn't cover:** gravity acting on itself, and the kicks themselves, which break conservation. The referee puts that at 6 x 10^-50 of the heat. We haven't derived it.
+    - The radiation figure, at most 3 x 10^-20 per second at 10^13 Hz, is an order of magnitude. At lower frequencies it grows as one over the frequency, but stays below about 3 x 10^-3.
+51. **Quotations checked at the source:** the three pieces from 2402.17844, its "depends on the initial value", the last section of 2109.14980 on "classical channel gravity", and Oppenheim's sentence on heating (through an automated reader).
+52. **Cut to stay at 7 pages:** Figure 1 is smaller, the margins are 1 to 3 mm tighter, and "The full theory" is now one sentence.
+53. **Not checked by anyone but the author AI:** the wording changes in item 49, the added sentence on linearity (it follows the referee's suggestion), and the status box. **Not checked by the fifth referee:** the sodium beam average, four rows of Table 1, the 10^4 and 10^16 under "Blurred gravity", and the one-loop figure. Earlier checks cover the first three. The original copper paper is still unopened.

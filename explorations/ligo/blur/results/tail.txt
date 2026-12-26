@@ -1,0 +1,6 @@
+share 0.003 in a tail 2 mm wide: spread 0.110 mm along one axis, 0.190 mm in all. Chi-squared change +0.06 (limit 6.17)
+share 0.003 in a tail 3 mm wide: spread 0.164 mm along one axis, 0.285 mm in all. Chi-squared change +0.24 (limit 6.17)
+share 0.003 in a tail 5 mm wide: spread 0.274 mm along one axis, 0.474 mm in all. Chi-squared change +0.27 (limit 6.17)
+share 0.005 in a tail 3 mm wide: spread 0.212 mm along one axis, 0.367 mm in all. Chi-squared change +1.94 (limit 6.17)
+share 0.020 in a tail 3 mm wide: spread 0.424 mm along one axis, 0.735 mm in all. Chi-squared change +55.98 (limit 6.17)
+thesis, 95%: a -alpha force at 2 mm may be up to 0.0144 of gravity, at 5 mm 0.0121. A share of 0.003 needs about 0.006.
