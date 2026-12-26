@@ -1,6 +1,8 @@
 # Working brief: can Wolfram-style networks have relativity?
 
-Status: draft, nothing here is checked yet. 26 December 2026.
+Status: the first draft, kept as the agents saw it. 26 December 2026.
+
+**Corrections since.** Claim B's wording is FALSE in three ways: a causal set has infinitely many events within one step, so its "finite dimension" must mean finitely many events per region; symmetries can also preserve a pair of light rays; and Leuenberger's full network doesn't have finite valence. If "Lorentz symmetry" means distances at large scales, Claim B is FALSE. See [grids/REPORT.md](grids/REPORT.md). [PROOF.md](PROOF.md) has the versions that stand.
 
 **Setting.** A network of events. Each link points from one event to a later one, along a light ray or slower. "Valence" is the average number of links per event.
 

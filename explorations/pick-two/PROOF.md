@@ -52,4 +52,6 @@ An even spread of mass over the ball of radius h + d has the property, with N la
 
 - It's about the network's own links. It doesn't show that anything made of matter would notice.
 - A network can hide its frame from slow observers by having many links at extreme speeds. Theorem C says how many. Theorem A then sees the difference only in those extreme links.
+- **It doesn't rule out relativity at large scales.** An agent trying to break these claims built a network with finite average valence and close to four-dimensional growth, whose longest paths tend to exact Minkowski proper time in every direction ([grids/PROOFS.md](grids/PROOFS.md), section 5). It adds ever sparser bundles of worldlines at ever more speeds. The links near each event still pick a frame, as Theorem A says. No fresh referee has checked that proof.
+- Theorem B is about exact symmetry of the network. Large-scale symmetry that no exact symmetry causes isn't covered.
 - A network with infinitely many links per event, or whose neighbourhoods grow exponentially, isn't covered.
