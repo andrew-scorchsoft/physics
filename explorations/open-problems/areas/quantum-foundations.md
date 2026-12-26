@@ -582,59 +582,68 @@
 <a id="q1058"></a>
 ### Q1058 · Do two copies always expose links that are too strong for quantum physics?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some imaginary devices share links stronger than quantum physics allows, yet send no signals. One simple rule about exclusive events is broken by two copies of the best-known such device. Is it broken by two copies of every extreme device shared by two people?
 - **In the authors' words:** "We conjecture that in bipartite Bell scenarios, two copies of any nonlocal ENS box always violate some" [2601.08924](https://arxiv.org/abs/2601.08924) (2026), text.
 - **What would settle it:** A search through the known lists of such devices that finds an exception, or a proof that there are none.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source (2601.08924, updated October 2026) finds every box it tested fails with two copies and calls the general claim a conjecture. Searched exclusivity principle and local orthogonality; found no proof or exception. Looked on 2026-12-26.
+- **Later papers opened:** [2601.08924](https://arxiv.org/abs/2601.08924)
 
 <a id="q1060"></a>
 ### Q1060 · Can an ordinary circuit imitate two events with no fixed order?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** In a 'quantum switch', two operations happen in both orders at once. With perfect operations, an ordinary circuit can copy the result if one of them is used an extra time. With general, noisy operations, is any finite number of extra uses enough to copy it exactly?
 - **In the authors' words:** "for general quantum channels it is still unknown whether the quantum switch can be deterministically simulated with a finite number of copies of each channel" [2506.04607](https://arxiv.org/abs/2506.04607) (2025), Concept.
 - **What would settle it:** A circuit that works with some fixed number of uses, or a proof that no finite number is enough.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.10615 and 2611.16229 independently prove that no circuit with finitely many calls reproduces the switch exactly for all channels, even on one qubit. Approximation is possible, with matching bounds. Both are recent preprints; 2611.10615 reports computer-checked proofs. Looked on 2026-12-26.
+- **Later papers opened:** [2611.10615](https://arxiv.org/abs/2611.10615), [2611.16229](https://arxiv.org/abs/2611.16229)
 
 <a id="q1061"></a>
 ### Q1061 · How strongly can three people sharing only pairwise quantum links beat classical limits?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a triangle, each pair of people shares its own quantum source and no source reaches all three. Two famous three-person tests have proved upper limits in this setting that are higher than any strategy found. Do the true maximum values equal the best known strategies?
 - **In the authors' words:** "respectively, by considering explicit bipartite quantum correlations" ... "It is an open question whether, when increasing the inflation and NPO hierarchies, one will find that the values for" [1909.10519](https://arxiv.org/abs/1909.10519) (2019), Optimization of linear functionals.
 - **What would settle it:** A larger computer calculation that lowers the upper limits to the known values, or a better quantum strategy.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Source limits are 3.085 and 4.405. Searched Mermin and Svetlichny with triangle networks. 2609.19310 lists completeness only for tree networks, and 2605.00981 treats a different triangle test. No tighter limit or better strategy found. Looked on 2026-12-26.
+- **Later papers opened:** [1909.10519](https://arxiv.org/abs/1909.10519), [2605.00981](https://arxiv.org/abs/2605.00981)
 
 <a id="q1062"></a>
 ### Q1062 · Can one finite experiment close almost every loophole in Bell's theorem?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Hidden-cause theories can survive Bell tests if the settings aren't quite free, or if the two sides secretly influence each other. A known quantum test rules out all such theories short of complete cheating, but only as the number of outcomes grows without limit. Is there a test with finitely many settings and outcomes that does the same?
 - **In the authors' words:** "We also illustrate by an explicit example that this condition is not sufficient." ... "We leave as an open question whether there is a finite input-output quantum correlation that proves" [2402.00801](https://arxiv.org/abs/2402.00801) (2024), Result 1: Quantum correlations that cannot be simulated if there is arbitrarily .
 - **What would settle it:** A specific finite test with a proof, or a proof that an unlimited number is needed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2512.18513 shows a two-setting, two-outcome test on two qubits beats any chosen incomplete relaxation of both assumptions. The qubit state must be retuned as the relaxation grows, so one fixed experiment that beats all of them is still missing. Looked on 2026-12-26.
+- **Later papers opened:** [2512.18513](https://arxiv.org/abs/2512.18513), [2402.00801](https://arxiv.org/abs/2402.00801)
+- **Note from the check:** Solved if a finite scenario with adjustable state counts as the answer..
 
 <a id="q1068"></a>
 ### Q1068 · Are some processes without definite order impossible to expose from their results alone?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Quantum theory allows processes in which two people's actions have no definite order. Some never break a limit on results that would prove it, unless the two also share extra entanglement. Is there one that stays hidden even with that help?
 - **In the authors' words:** "the existence of a causally nonseparable bipartite process matrix that cannot be certified in a device-independent way even when extended by entanglement" [1903.10526](https://arxiv.org/abs/1903.10526) (2019), Semi-device-independent.
 - **What would settle it:** An explicit two-person process proved to stay hidden with any shared entanglement, or a proof that entanglement always exposes it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1604.03391 already gave numerical evidence for two-person processes that obey every causal limit even with shared entanglement, but no proof. No later explicit proof or general activation theorem was found, including in 2609.22998. Looked on 2026-12-26.
+- **Later papers opened:** [1604.03391](https://arxiv.org/abs/1604.03391), [1903.10526](https://arxiv.org/abs/1903.10526), [2609.22998](https://arxiv.org/abs/2609.22998)
+- **Note from the check:** The numerical evidence predates the source; what is missing is a proof..
 
 <a id="q1070"></a>
 ### Q1070 · Does needing too many labels always reveal truly quantum behaviour?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Give a label to each of a set of quantum yes-or-no tests, so that tests which exclude each other never share one. Some sets need more labels than the quantum system has levels. Must some quantum state then give results that can't be explained as facts fixed in advance?
 - **In the authors' words:** "We do not know whether representational contextuality implies logical contextuality of some state" [2607.00507](https://arxiv.org/abs/2607.00507) (2026), Relation to Previous Work.
 - **What would settle it:** A computer search of known sets of tests that finds a counterexample, or a general proof.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** The source (2607.00507) says it does not know whether this always gives logical contextuality for some state, though it does in the examples examined. 2607.04289 adds new high-label sets but no proof or counterexample was seen. Looked on 2026-12-26.
+- **Later papers opened:** [2607.00507](https://arxiv.org/abs/2607.00507), [2607.04289](https://arxiv.org/abs/2607.04289)
+- **Note from the check:** Needs the source's precise wording: logical contextuality of some state for the same set of tests..

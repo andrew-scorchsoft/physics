@@ -1186,40 +1186,46 @@
 <a id="q1044"></a>
 ### Q1044 · Can a quantum counting formula be extended to mirror images of three-dimensional shapes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Some three-dimensional shapes have an attached series of whole numbers that also counts states in a quantum theory. The formula works for one class of shapes but breaks down for their mirror images. Is there a consistent definition that covers both?
 - **In the authors' words:** "is well understood for negative-definite plumbed three-manifolds" ... "For orientation-reversed manifolds, however, the known formulas fail to produce" [2610.00516](https://arxiv.org/abs/2610.00516) (2026), Abstract or front matter.
 - **What would settle it:** A definition for mirror images that gives a proper series, doesn't depend on how the shape is described and agrees with known examples.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2505.14441 builds dual series by crossing the natural boundary with resurgence. The source 2610.00516 proves this agrees with the mock modular definition and adds new families, but calls the general case a central open problem. Looked on 2026-12-26.
+- **Later papers opened:** [2505.14441](https://arxiv.org/abs/2505.14441), [2610.00516](https://arxiv.org/abs/2610.00516)
 
 <a id="q1045"></a>
 ### Q1045 · Can it be proved that quarks stay trapped as the simulation grid gets finer?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** On a grid, quarks are trapped if a loop drawn in spacetime costs an amount that grows with its area. This is proved when the force on the grid is strong. The real world corresponds to the weak setting. Can the area rule be proved there for the strong force in four dimensions?
 - **In the authors' words:** "Proving that the area law holds at weak coupling remains a largely open problem above dimension two" [2006.16229](https://arxiv.org/abs/2006.16229) (2020), Introduction.
 - **What would settle it:** A mathematical proof of the area rule at weak grid coupling for a non-abelian theory, first in three dimensions and then in four.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.38488 claims an area law at every coupling in three dimensions for U(1) and for unitary groups containing all scalar phases. SU(N) isn't covered, and four dimensions is untouched. The preprint is long and unchecked. Looked on 2026-12-26.
 - **Also named in:** [2406.16881](https://arxiv.org/abs/2406.16881)
+- **Later papers opened:** [2611.38488](https://arxiv.org/abs/2611.38488), [2602.00436](https://arxiv.org/abs/2602.00436), [2612.00849](https://arxiv.org/abs/2612.00849)
 
 <a id="q1057"></a>
 ### Q1057 · Does every state in a quantum field theory end up as separate particles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Physicists assume that, long after a collision, everything is just particles flying apart. In ordinary quantum mechanics this can be proved. In relativistic quantum field theory there's no general proof, even when forces are short-ranged. Is it true, and what conditions does it need?
 - **In the authors' words:** "the completeness of the particle interpretation in quantum field theory is still an open problem, even in the case of short range forces" [math-ph/0011044](https://arxiv.org/abs/math-ph/0011044) (2000), Particle analysis.
 - **What would settle it:** A proof for a class of interacting theories at all energies, or a sound theory with states that never become particles.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2111.04831 proves completeness for a class of massive wedge-local theories, which are not fully local. 2311.18680 proves detector convergence below the three-particle threshold in any gapped local theory. No all-energy proof for an interacting local theory in four dimensions found. Looked on 2026-12-26.
+- **Later papers opened:** [2111.04831](https://arxiv.org/abs/2111.04831), [2311.18680](https://arxiv.org/abs/2311.18680)
+- **Note from the check:** Older work also covers some solvable two-dimensional models..
 
 <a id="q1064"></a>
 ### Q1064 · Do vast swarms of stars really follow the smooth equation used to model them?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Galaxies and dark matter are modelled by the Vlasov-Poisson equation, which replaces countless particles with a smooth cloud. It has been derived from particles attracting by gravity only if the forces on them never get too large. Does that condition hold for typical starting arrangements?
 - **In the authors' words:** "a priori bound on the microscopic forces" ... "whether it is satisfied for generic initial data or not, remains an open problem" [1703.07363](https://arxiv.org/abs/1703.07363) (2017), Final remarks.
 - **What would settle it:** A proof that close encounters stay harmless for almost all starting arrangements, or a typical case where the smooth equation fails.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** 2608.04104 derives the equation in two dimensions from particles with Coulomb or attractive forces and no cutoff. In three dimensions, 2609.08640 needs random kicks and repulsion for short times. The noise-free three-dimensional gravity case remains open. Looked on 2026-12-26.
+- **Later papers opened:** [2608.04104](https://arxiv.org/abs/2608.04104), [2609.08640](https://arxiv.org/abs/2609.08640)
+- **Note from the check:** Two-dimensional case settled in a 2026 preprint; three dimensions still needs a small cutoff..

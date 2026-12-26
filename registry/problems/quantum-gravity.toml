@@ -2268,10 +2268,11 @@ year = 2024
 cites = 16
 settled_by = "A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched asymptotic causality with polynomial boundedness, Shapiro delay and nonlocal amplitudes. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. No counterexample found."
+looked = "2026-12-26"
 context = "which demands a positive time delay"
+latest = ["2512.17828"]
 
 [[problem]]
 id = "Q1028"
@@ -2284,9 +2285,10 @@ year = 2024
 cites = 28
 settled_by = "The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2603.10168 computes scalar scattering through gravitons with a cross-section respecting unitarity at high energy. 2602.21285 shows a fixed point alone doesn't bound amplitudes. 2610.29717 still calls unitarity and causality unsettled."
+looked = "2026-12-26"
+latest = ["2603.10168", "2602.21285", "2610.29717"]
 
 [[problem]]
 id = "Q1031"
@@ -2299,10 +2301,11 @@ year = 2015
 cites = 82
 settled_by = "A symmetry or structural argument that predicts exactly which infinities vanish, checked against the explicit calculations."
 also = ["2102.11390"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched enhanced cancellations and supergravity finiteness. 2602.01328 conjectures a rule for half-maximal supergravity divergences that fits most known results except one coefficient. No structural explanation covering the three-loop and four-loop cancellations found."
+looked = "2026-12-26"
 context = "supergravity at four loops are ultraviolet finite"
+latest = ["2602.01328", "2304.07392"]
 
 [[problem]]
 id = "Q1037"
@@ -2315,9 +2318,11 @@ year = 2019
 cites = 95
 settled_by = "A proof from consistency rules that the range can't be empty, or an example theory in which it is."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1905.01319 proves a state must lie below about c/8.5, so theories with nothing lighter than a black hole can't leave the range empty. 2610.31413 pushes this to c/12 under a spectral-statistics assumption. Theories with lighter states are not covered."
+looked = "2026-12-26"
+latest = ["1905.01319", "2610.31413", "2609.39930", "1903.06272"]
+flag = "Nearly answered in 2019, weeks after the source, for pure-gravity-like theories."
 
 [[problem]]
 id = "Q1040"
@@ -2330,9 +2335,10 @@ year = 2026
 cites = 2
 settled_by = "An explicit conserved operator that measures the magnetic charge and works in full, not just weak, gravity, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched magnetic and one-form symmetries of gravity. 2612.39790 finds effective higher-form symmetries for soft gravitons and 2610.04218 one-form symmetries in linearized gravity. Neither gives a magnetic partner valid in full gravity."
+looked = "2026-12-26"
+latest = ["2612.39790", "2610.04218", "2608.28736"]
 
 [[problem]]
 id = "Q1054"
@@ -2345,9 +2351,11 @@ year = 2026
 cites = 0
 settled_by = "One consistent calculation of the polarisation pattern for all three main versions, with the same inflation model and starting state."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The source 2610.37790 already computes tensor spectra for all three versions with one inflation model. It finds the usual ratio at pivot scale and differences only at very large scales, dependent on starting state. No independent full polarisation fit found."
+looked = "2026-12-26"
+latest = ["2610.37790"]
+flag = "Largely answered by the source itself, for one potential."
 
 [[problem]]
 id = "Q1056"
@@ -2360,9 +2368,11 @@ year = 2019
 cites = 5
 settled_by = "An explicit interaction that respects both relativity and the symmetry behind the forces, or a proof that none exists."
 also = ["1501.03298"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched quantum spacetime, covariant noncommutative interactions and gauge theory. 2302.09386 and 2502.14117 treat scalar interactions only. 1506.00035 writes a gauge theory in a related extended space, but no accepted covariant interacting theory or no-go theorem was found."
+looked = "2026-12-26"
+latest = ["2302.09386", "2502.14117", "1506.00035"]
+flag = "Older related gauge constructions (1506.00035, hep-th/0311035) need a careful read before starting."
 
 [[problem]]
 id = "Q1066"
@@ -2375,10 +2385,11 @@ year = 2020
 cites = 171
 settled_by = "A stated rule that agrees with every known string example and rules out specific topological theories."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.09781 argues that every topological theory decoupled from gravity is in the swampland, using sums over spacetime shapes and holography. That is a blanket rule argued in anti-de Sitter space, not a proved test checked against known string examples."
+looked = "2026-12-26"
 context = "the pure 5d CS theory should be in the Swampland, while BF is not"
+latest = ["2601.09781"]
 
 [[problem]]
 id = "Q1069"
@@ -2391,6 +2402,8 @@ year = 2026
 cites = 3
 settled_by = "A simple model with an interacting clock, worked out exactly in each method and compared."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.40791 unifies three approaches as one conditional-state framework with interactions. 2610.28732 links interacting conditional probabilities to relational observables, with unitary changes of frame. No exact interacting model compares every method."
+looked = "2026-12-26"
+latest = ["2610.40791", "2610.28732", "2603.08845"]
+flag = "Two October 2026 preprints do much of this; close to solved."

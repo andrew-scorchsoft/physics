@@ -731,102 +731,113 @@
 <a id="q1033"></a>
 ### Q1033 · Is there a critical state of matter that needs no tuning at all?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Most critical points need a knob, such as temperature, set exactly right. Consistency rules for electron-like particles in three dimensions show an unexplained jump that could be a 'dead-end' theory, where nothing can push the system away. Is it a real theory, or a quirk of the method?
 - **In the authors' words:** "effect couldn't fully explain the feature" ... "CFT remains open and merits further study" [2203.08117](https://arxiv.org/abs/2203.08117) (2022), 3d Fermionic Models.
 - **What would settle it:** A higher-precision or multi-quantity calculation that either isolates the theory in a small region or makes the jump disappear.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No study isolating or removing the jump found. 2602.13383 finds many strong unexplained features in three-dimensional stress-tensor bounds, which leaves room for unknown theories but does not identify this one. Looked on 2026-12-26.
+- **Later papers opened:** [2602.13383](https://arxiv.org/abs/2602.13383), [2609.13370](https://arxiv.org/abs/2609.13370)
 
 <a id="q1034"></a>
 ### Q1034 · What is the simplest supersymmetric scale-free theory in four dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Consistency rules for supersymmetric theories in four dimensions show a mysterious kink in their limits. In other cases kinks like this mark a real theory. Which theory, if any, sits here, and is it the simplest one?
 - **In the authors' words:** "Another intriguing target is a mysterious kink which appears in the bootstrap bound on the leading non-chiral operator appearing in the chiral-antichiral OPE." [2203.08117](https://arxiv.org/abs/2203.08117) (2022), 4d Gauge Theories.
 - **What would settle it:** A known construction whose properties match the kink, or sharper calculations that show the kink isn't a real theory.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2408.02953 finds a supersymmetric gauge-theory fixed point with smaller central charges than the earlier minimal candidate in 1602.04817. Neither has been shown to match the kink, whose predicted central charge is much lower. Looked on 2026-12-26.
+- **Later papers opened:** [2408.02953](https://arxiv.org/abs/2408.02953), [1602.04817](https://arxiv.org/abs/1602.04817)
 
 <a id="q1035"></a>
 ### Q1035 · Can we pin down a flat critical system that has no hidden regularity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Nearly all exactly solved two-dimensional critical systems are 'rational', meaning they are built from finitely many blocks. Three linked copies of a simple magnet, the three-state Potts model, seem to flow to one that isn't. Can this be proved?
 - **In the authors' words:** "It seems likely that this IR CFT is irrational, although this has not been proven yet." ... "without the rationality assumption, i.e. for infinitely many Virasoro primaries" [2509.02779](https://arxiv.org/abs/2509.02779) (2025), 1984 - Belavin, Polyakov, Zamolodchikov.
 - **What would settle it:** A proof that the final state has infinitely many basic blocks and no larger hidden symmetry, or the discovery of such a symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.03565 confines three coupled three-state Potts models to a small allowed region that excludes the decoupled theory, using Virasoro blocks. This is numerical support, not a proof of irrationality or of no hidden symmetry. 2405.19416 found a similar region. Looked on 2026-12-26.
+- **Later papers opened:** [2611.03565](https://arxiv.org/abs/2611.03565), [2405.19416](https://arxiv.org/abs/2405.19416), [2512.23664](https://arxiv.org/abs/2512.23664)
 
 <a id="q1036"></a>
 ### Q1036 · In six dimensions, is zooming out always a one-way trip?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In two and four dimensions, a number called a always falls as you look at a quantum theory at larger scales, so the trip can't be undone. The same is expected in six dimensions, where some of the strangest theories from string theory live. There is strong evidence for some special supersymmetric theories. Can it be proved in general?
 - **In the authors' words:** "The classification of 6d SCFTs has provided strong evidence for the" ... "it is still an open problem to establish the" [1912.09479](https://arxiv.org/abs/1912.09479) (2019), Supersymmetry and the a-theorem.
 - **What would settle it:** A general proof in six dimensions, or an explicit flow between two sound theories where the number goes up.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2312.17178 proves the inequality for Higgs-branch flows between the A-type orbi-instanton supersymmetric theories. No general six-dimensional proof or counterexample was found. Looked on 2026-12-26.
 - **Also named in:** [1506.03807](https://arxiv.org/abs/1506.03807)
+- **Later papers opened:** [2312.17178](https://arxiv.org/abs/2312.17178)
+- **Note from the check:** General case still open..
 
 <a id="q1038"></a>
 ### Q1038 · In three dimensions, when does scale symmetry guarantee the larger conformal symmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Critical points look the same at every zoom level. Most also have conformal symmetry, a larger one that preserves angles, and precise predictions for real magnets rely on it. In three dimensions, which conditions guarantee that the larger symmetry comes too?
 - **In the authors' words:** "it has been proven that Lorentz-invariance and unitarity are sufficient conditions" ... "the appropriate conditions are not known, but conformal invariance appears in many examples" [1602.07982](https://arxiv.org/abs/1602.07982) (2016), Landmarks in the Space of QFTs.
 - **What would settle it:** A proof from a stated list of conditions, together with examples that show what goes wrong when one is dropped.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No three-dimensional proof found. 2309.02514 studies the dipolar magnet fixed point, which is scale but not conformal invariant, and argues that a shift symmetry protects the virial current in all known local examples. That maps failures but proves no sufficient conditions. Looked on 2026-12-26.
+- **Later papers opened:** [2309.02514](https://arxiv.org/abs/2309.02514)
 
 <a id="q1041"></a>
 ### Q1041 · Does an ordinary calculation secretly know when a material will superconduct?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Step-by-step calculations for electrons in a metal never show the energy gap that makes a superconductor, however far they go. The conjecture is that the gap sets how fast the series blows up. This works in solvable one-dimensional models. Is it true in general, including in three dimensions?
 - **In the authors' words:** "we conjectured that this gap determines the large order behavior of conventional many-body perturbation theory" [2006.05131](https://arxiv.org/abs/2006.05131) (2020), text.
 - **What would settle it:** High-order series for models that aren't exactly solvable, compared with their known gap.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched superconducting gap with Borel, renormalon and large-order terms. Found only solvable one-dimensional models (2006.05131, 2010.16174). No high-order series for non-solvable or three-dimensional cases found. Looked on 2026-12-26.
 - **Also named in:** [2209.15386](https://arxiv.org/abs/2209.15386)
+- **Later papers opened:** [2006.05131](https://arxiv.org/abs/2006.05131), [2010.16174](https://arxiv.org/abs/2010.16174)
 
 <a id="q1042"></a>
 ### Q1042 · How do you calculate effects that step-by-step methods always miss, from scratch?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In theories like that of the strong force, the usual series diverges, and extra tiny terms must be added to get exact answers. We can sometimes guess these from the way the series fails, or read them from exact solutions. Is there a direct rule for calculating them?
 - **In the authors' words:** "a crucial open question will be to find a generalization of perturbation theory which makes it possible to calculate the trans-series from first principles" [2108.02647](https://arxiv.org/abs/2108.02647) (2021), Conclusions.
 - **What would settle it:** A general recipe that reproduces the known extra terms in solvable models without using their exact solutions, and then works in one that isn't solvable.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.28638 derives the leading renormalon ambiguity from a contour and the large-N path integral in the Gross-Neveu model, without fixing it by matching. 2504.12044 studies a simple superrenormalizable renormalon. No general recipe that works in non-solvable theories was found. Looked on 2026-12-26.
 - **Also named in:** [2006.05131](https://arxiv.org/abs/2006.05131), [2209.15386](https://arxiv.org/abs/2209.15386), [2112.13999](https://arxiv.org/abs/2112.13999)
+- **Later papers opened:** [2609.28638](https://arxiv.org/abs/2609.28638), [2504.12044](https://arxiv.org/abs/2504.12044)
 
 <a id="q1043"></a>
 ### Q1043 · Why does decoding a runaway series work in one theory but not its twin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Resurgence is a way to recover hidden physics from a series that never settles down. In two similar solvable two-dimensional theories, it succeeds in one and fails in the other when the number of fields is large. What makes the difference?
 - **In the authors' words:** "It would be also important to understand why resurgence seems to be so successful in the PCF model" [2108.02647](https://arxiv.org/abs/2108.02647) (2021), Conclusions.
 - **What would settle it:** A stated mathematical property that holds in the first model, fails in the second and correctly predicts the outcome in a third.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched median resummation, large N, sigma models and Gross-Neveu. 2204.13365 finds resurgence fails for the O(3) model but works for the related disk capacitor. No stated property with predictive power found. Looked on 2026-12-26.
+- **Later papers opened:** [2204.13365](https://arxiv.org/abs/2204.13365)
 
 <a id="q1047"></a>
 ### Q1047 · Is there an exact test for whether quarks are trapped when matter is hot?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Ordinary tests for trapped quarks fail once pairs of quarks can pop out of empty space. A newer test asks whether pulling charges apart always costs more energy with distance. It should fail in very hot matter, but nobody has found the quantity that shows this. Does one exist?
 - **In the authors' words:** "thereby demonstrating a sharp separation between the confinement and high temperature phases of QCD, is at present an open problem" [1708.08979](https://arxiv.org/abs/1708.08979) (2017), Finite temperature.
 - **What would settle it:** A calculable quantity that simulations show changing sharply between cold and very hot matter.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched separation-of-charge confinement, order parameters with dynamical quarks and later work by the same authors. 2604.01166 studies charged states in gauge Higgs theory. No calculable quantity showing the thermal change was found. Looked on 2026-12-26.
+- **Later papers opened:** [2604.01166](https://arxiv.org/abs/2604.01166)
 
 <a id="q1048"></a>
 ### Q1048 · How strongly do quark-like masses run at the edge of scale-free behaviour?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** With enough kinds of quark, a strong force stops trapping them and looks the same at every scale. One number, the mass anomalous dimension, says how fast masses change with scale. Its value just before trapping sets in decides whether some theories of a composite Higgs can work. What is it?
 - **In the authors' words:** "An open question relating to the loss of conformality in the CBZ fixed points is the anomalous mass dimension" [2005.01721](https://arxiv.org/abs/2005.01721) (2020), Bounds near the critical flavor number.
 - **What would settle it:** Agreement between grid simulations, consistency bounds and series methods on its value for one theory at the edge.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Lattice groups report fixed points for ten flavours (2306.07236) and twelve (2402.18038), but the edge itself is still disputed: 2611.30669 puts it at seven to eight flavours and 2608.23674 near 8.5. No agreed edge value found. Looked on 2026-12-26.
+- **Later papers opened:** [2306.07236](https://arxiv.org/abs/2306.07236), [2402.18038](https://arxiv.org/abs/2402.18038), [2611.30669](https://arxiv.org/abs/2611.30669), [2608.23674](https://arxiv.org/abs/2608.23674)

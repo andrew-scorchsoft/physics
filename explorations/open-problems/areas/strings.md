@@ -1424,19 +1424,22 @@
 <a id="q1039"></a>
 ### Q1039 · Does special arithmetic reveal which string theory shapes can be solved exactly?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A few of the hidden shapes in string theory give theories that can be solved exactly. An old conjecture says these are shapes with an unusual number symmetry called complex multiplication. Counterexamples show that it's false as stated. Is there a corrected version that is true?
 - **In the authors' words:** "it is still an open question whether some refinement might work at least in some class of higher dimensional CYs" [2605.30418](https://arxiv.org/abs/2605.30418) (2026), Concluding remarks and Outlook.
 - **What would settle it:** A precise revised statement that is proved, or that survives a check of every known solvable case in one class of shapes.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2212.13028 and 2408.00861 give a corrected statement and prove it for four-dimensional torus targets. 2510.25708 adds support for one direction in general, under assumptions. K3 and Calabi-Yau threefold shapes remain unproved. Looked on 2026-12-26.
+- **Later papers opened:** [2212.13028](https://arxiv.org/abs/2212.13028), [2408.00861](https://arxiv.org/abs/2408.00861), [2510.25708](https://arxiv.org/abs/2510.25708)
+- **Note from the check:** The torus proof predates the source..
 
 <a id="q1055"></a>
 ### Q1055 · Does every string theory universe decay before it fills with chance observers?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If a universe lasts long enough, random fluctuations could make more fleeting observers than evolution does, and then we couldn't trust our own memories. One escape is for every such universe to decay first. Does string theory's huge collection of universes obey this rule?
 - **In the authors' words:** "should have a larger decay rate than the fastest BB production rate" ... "Whether such conditions are satisfied in the string landscape remains an open question." [2106.12590](https://arxiv.org/abs/2106.12590) (2021), Quasi-equilibrium eternal inflation.
 - **What would settle it:** Lower limits on decay rates for well-understood families of string universes, compared with the rate for chance observers, or one long-lived counterexample.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** No survey of decay limits for string universes against observer rates found. 2105.00457 argues that small black hole formation counts as decay and always beats chance observers above the Planck mass, which could remove the need for the bound. Looked on 2026-12-26.
+- **Later papers opened:** [2105.00457](https://arxiv.org/abs/2105.00457), [2106.12590](https://arxiv.org/abs/2106.12590)

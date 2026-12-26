@@ -1426,91 +1426,104 @@
 <a id="q1027"></a>
 ### Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?
 - **In the authors' words:** "which demands a positive time delay" ... "whether locality and asymptotic causality imply each other" [2412.08634](https://arxiv.org/abs/2412.08634) (2024), Abstract or front matter.
 - **What would settle it:** A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched asymptotic causality with polynomial boundedness, Shapiro delay and nonlocal amplitudes. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. No counterexample found. Looked on 2026-12-26.
+- **Later papers opened:** [2512.17828](https://arxiv.org/abs/2512.17828)
 
 <a id="q1028"></a>
 ### Q1028 · Does asymptotically safe gravity respect cause and effect and conserve probability?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Asymptotic safety says gravity stays well behaved because its strengths settle to fixed values at very high energy. There is good evidence that such a point exists. It isn't known whether the low-energy physics it leads to passes the tests that causality and conservation of probability impose.
 - **In the authors' words:** "There is a critical open question, namely whether the theory is physically viable in that it respects causality and unitarity." [2405.08862](https://arxiv.org/abs/2405.08862) (2024), Abstract or front matter.
 - **What would settle it:** The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.10168 computes scalar scattering through gravitons with a cross-section respecting unitarity at high energy. 2602.21285 shows a fixed point alone doesn't bound amplitudes. 2610.29717 still calls unitarity and causality unsettled. Looked on 2026-12-26.
+- **Later papers opened:** [2603.10168](https://arxiv.org/abs/2603.10168), [2602.21285](https://arxiv.org/abs/2602.21285), [2610.29717](https://arxiv.org/abs/2610.29717)
 
 <a id="q1031"></a>
 ### Q1031 · Why do some gravity theories avoid infinities that nothing seems to forbid?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum gravity calculations usually give infinite answers. Two theories with extra supersymmetry stay finite at three and four loops, meaning high levels of precision, where symmetry seemed to allow an infinity. What cancels it, and does the cancellation go on?
 - **In the authors' words:** "supergravity at four loops are ultraviolet finite" ... "No satisfactory standard-symmetry explanation has been found as yet for these cases, despite some effort." [1510.03448](https://arxiv.org/abs/1510.03448) (2015), Introduction.
 - **What would settle it:** A symmetry or structural argument that predicts exactly which infinities vanish, checked against the explicit calculations.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched enhanced cancellations and supergravity finiteness. 2602.01328 conjectures a rule for half-maximal supergravity divergences that fits most known results except one coefficient. No structural explanation covering the three-loop and four-loop cancellations found. Looked on 2026-12-26.
 - **Also named in:** [2102.11390](https://arxiv.org/abs/2102.11390)
+- **Later papers opened:** [2602.01328](https://arxiv.org/abs/2602.01328), [2304.07392](https://arxiv.org/abs/2304.07392)
 
 <a id="q1037"></a>
 ### Q1037 · Must gravity in three dimensions have states just below its safe black hole range?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Quantum gravity in a three-dimensional box is described by a two-dimensional theory. At high enough energy, its number of states follows a universal black hole formula. Just above the lightest black hole there is a middle range that isn't understood. Must every such theory have at least one state there?
 - **In the authors' words:** "it is an open question whether there must be any states at all within this window" [1903.06272](https://arxiv.org/abs/1903.06272) (2019), 3d gravity and summary of existing bounds.
 - **What would settle it:** A proof from consistency rules that the range can't be empty, or an example theory in which it is.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1905.01319 proves a state must lie below about c/8.5, so theories with nothing lighter than a black hole can't leave the range empty. 2610.31413 pushes this to c/12 under a spectral-statistics assumption. Theories with lighter states are not covered. Looked on 2026-12-26.
+- **Later papers opened:** [1905.01319](https://arxiv.org/abs/1905.01319), [2610.31413](https://arxiv.org/abs/2610.31413), [2609.39930](https://arxiv.org/abs/2609.39930), [1903.06272](https://arxiv.org/abs/1903.06272)
+- **Note from the check:** Nearly answered in 2019, weeks after the source, for pure-gravity-like theories..
 
 <a id="q1040"></a>
 ### Q1040 · Does gravity have a magnetic partner to its newly found electric-like symmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Electromagnetism has a pair of symmetries that act on lines, one electric and one magnetic, and they explain much of its behaviour. A similar electric-like symmetry has been proposed for gravity. What is its magnetic partner, if there is one?
 - **In the authors' words:** "constructing the magnetic counterpart of our gravitational one-form symmetry stands as an open question" [2608.28736](https://arxiv.org/abs/2608.28736) (2026), Future Directions.
 - **What would settle it:** An explicit conserved operator that measures the magnetic charge and works in full, not just weak, gravity, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched magnetic and one-form symmetries of gravity. 2612.39790 finds effective higher-form symmetries for soft gravitons and 2610.04218 one-form symmetries in linearized gravity. Neither gives a magnetic partner valid in full gravity. Looked on 2026-12-26.
+- **Later papers opened:** [2612.39790](https://arxiv.org/abs/2612.39790), [2610.04218](https://arxiv.org/abs/2610.04218), [2608.28736](https://arxiv.org/abs/2608.28736)
 
 <a id="q1054"></a>
 ### Q1054 · Do hidden choices in loop quantum cosmology change what we'd see in the sky?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Loop quantum cosmology replaces the Big Bang with a bounce. Building it involves choices that ordinary physics doesn't settle, and different ones give different bounces. Do they lead to different patterns in the oldest light, or does the difference wash out?
 - **In the authors' words:** "It remains open whether the differences between the regularization prescriptions survive the bounce and the projection onto an observable CMB quantity." [2610.37790](https://arxiv.org/abs/2610.37790) (2026), Introduction.
 - **What would settle it:** One consistent calculation of the polarisation pattern for all three main versions, with the same inflation model and starting state.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source 2610.37790 already computes tensor spectra for all three versions with one inflation model. It finds the usual ratio at pivot scale and differences only at very large scales, dependent on starting state. No independent full polarisation fit found. Looked on 2026-12-26.
+- **Later papers opened:** [2610.37790](https://arxiv.org/abs/2610.37790)
+- **Note from the check:** Largely answered by the source itself, for one potential..
 
 <a id="q1056"></a>
 ### Q1056 · Can particles interact on a fuzzy spacetime without breaking relativity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum physics and gravity together suggest that points in spacetime can't be located exactly. A model of such fuzzy spacetime treats every steady observer alike as long as particles don't interact. Can interactions, including those of light and gluons, be added without spoiling that?
 - **In the authors' words:** "It is a deep open problem whether it is possible to define interactions of quantum fields on QST in such a way as to preserve Lorentz and gauge invariance." [1906.05855](https://arxiv.org/abs/1906.05855) (2019), Outlook.
 - **What would settle it:** An explicit interaction that respects both relativity and the symmetry behind the forces, or a proof that none exists.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched quantum spacetime, covariant noncommutative interactions and gauge theory. 2302.09386 and 2502.14117 treat scalar interactions only. 1506.00035 writes a gauge theory in a related extended space, but no accepted covariant interacting theory or no-go theorem was found. Looked on 2026-12-26.
 - **Also named in:** [1501.03298](https://arxiv.org/abs/1501.03298)
+- **Later papers opened:** [2302.09386](https://arxiv.org/abs/2302.09386), [2502.14117](https://arxiv.org/abs/2502.14117), [1506.00035](https://arxiv.org/abs/1506.00035)
+- **Note from the check:** Older related gauge constructions (1506.00035, hep-th/0311035) need a careful read before starting..
 
 <a id="q1066"></a>
 ### Q1066 · Which purely topological theories can sit beneath a theory of gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At very low energy, some theories contain no particles and depend only on how space is connected. Some of these turn up in string theory, while others seem impossible once gravity is included. What rule separates the allowed ones from the forbidden?
 - **In the authors' words:** "the pure 5d CS theory should be in the Swampland, while BF is not" ... "We leave the interesting question of the Swampland of low-energy tQFT's for future work." [2008.11729](https://arxiv.org/abs/2008.11729) (2020), Modulo 8 periodicity in d=8.
 - **What would settle it:** A stated rule that agrees with every known string example and rules out specific topological theories.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2601.09781 argues that every topological theory decoupled from gravity is in the swampland, using sums over spacetime shapes and holography. That is a blanket rule argued in anti-de Sitter space, not a proved test checked against known string examples. Looked on 2026-12-26.
+- **Later papers opened:** [2601.09781](https://arxiv.org/abs/2601.09781)
 
 <a id="q1069"></a>
 ### Q1069 · Do different ways of getting time from clocks still agree when things interact?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In quantum gravity, time may not be basic and must be read off from a clock inside the system. Several methods for doing this agree when the clock and everything else ignore each other. Gravity acts on everything, clocks included. Do the methods still agree when there are interactions?
 - **In the authors' words:** "it is unclear to what extent this equivalence is affected by non-zero interactions" [2603.08845](https://arxiv.org/abs/2603.08845) (2026), Discussion and conclusion.
 - **What would settle it:** A simple model with an interacting clock, worked out exactly in each method and compared.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** 2610.40791 unifies three approaches as one conditional-state framework with interactions. 2610.28732 links interacting conditional probabilities to relational observables, with unitary changes of frame. No exact interacting model compares every method. Looked on 2026-12-26.
+- **Later papers opened:** [2610.40791](https://arxiv.org/abs/2610.40791), [2610.28732](https://arxiv.org/abs/2610.28732), [2603.08845](https://arxiv.org/abs/2603.08845)
+- **Note from the check:** Two October 2026 preprints do much of this; close to solved..

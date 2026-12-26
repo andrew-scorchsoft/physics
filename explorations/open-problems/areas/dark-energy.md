@@ -318,9 +318,11 @@
 <a id="q1032"></a>
 ### Q1032 · Are any theories of dark energy secretly a 'square' of simpler ones?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The double copy builds gravity from two copies of a simpler theory, and it links a growing web of theories. Some dark energy models add a field to gravity to speed up the expansion of the universe. Do any of these models belong to the web?
 - **In the authors' words:** "those that drive the accelerated expansion at late times" ... "Whether these theories are within the web of theories related through double-copy relations is an open question." [2204.06547](https://arxiv.org/abs/2204.06547) (2022), Double Copy and Cosmology.
 - **What would settle it:** Collision formulas for the leading dark energy models tested for whether they split into two simpler halves.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched double copy with dark energy, Horndeski and scalar-tensor theories. Found nothing testing leading dark energy models. Known members of the web such as the special Galileon and Born-Infeld are not established dark energy models. Looked on 2026-12-26.
+- **Later papers opened:** [2204.06547](https://arxiv.org/abs/2204.06547)
+- **Note from the check:** Little literature either way..

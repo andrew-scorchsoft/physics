@@ -1176,10 +1176,11 @@ year = 2022
 cites = 90
 settled_by = "A higher-precision or multi-quantity calculation that either isolates the theory in a small region or makes the jump disappear."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No study isolating or removing the jump found. 2602.13383 finds many strong unexplained features in three-dimensional stress-tensor bounds, which leaves room for unknown theories but does not identify this one."
+looked = "2026-12-26"
 context = "effect couldn't fully explain the feature"
+latest = ["2602.13383", "2609.13370"]
 
 [[problem]]
 id = "Q1034"
@@ -1192,9 +1193,10 @@ year = 2022
 cites = 90
 settled_by = "A known construction whose properties match the kink, or sharper calculations that show the kink isn't a real theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2408.02953 finds a supersymmetric gauge-theory fixed point with smaller central charges than the earlier minimal candidate in 1602.04817. Neither has been shown to match the kink, whose predicted central charge is much lower."
+looked = "2026-12-26"
+latest = ["2408.02953", "1602.04817"]
 
 [[problem]]
 id = "Q1035"
@@ -1207,10 +1209,11 @@ year = 2025
 cites = 13
 settled_by = "A proof that the final state has infinitely many basic blocks and no larger hidden symmetry, or the discovery of such a symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.03565 confines three coupled three-state Potts models to a small allowed region that excludes the decoupled theory, using Virasoro blocks. This is numerical support, not a proof of irrationality or of no hidden symmetry. 2405.19416 found a similar region."
+looked = "2026-12-26"
 context_after = "without the rationality assumption, i.e. for infinitely many Virasoro primaries"
+latest = ["2611.03565", "2405.19416", "2512.23664"]
 
 [[problem]]
 id = "Q1036"
@@ -1223,10 +1226,12 @@ year = 2019
 cites = 11
 settled_by = "A general proof in six dimensions, or an explicit flow between two sound theories where the number goes up."
 also = ["1506.03807"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2312.17178 proves the inequality for Higgs-branch flows between the A-type orbi-instanton supersymmetric theories. No general six-dimensional proof or counterexample was found."
+looked = "2026-12-26"
 context = "The classification of 6d SCFTs has provided strong evidence for the"
+latest = ["2312.17178"]
+flag = "General case still open."
 
 [[problem]]
 id = "Q1038"
@@ -1239,10 +1244,11 @@ year = 2016
 cites = 509
 settled_by = "A proof from a stated list of conditions, together with examples that show what goes wrong when one is dropped."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No three-dimensional proof found. 2309.02514 studies the dipolar magnet fixed point, which is scale but not conformal invariant, and argues that a shift symmetry protects the virial current in all known local examples. That maps failures but proves no sufficient conditions."
+looked = "2026-12-26"
 context = "it has been proven that Lorentz-invariance and unitarity are sufficient conditions"
+latest = ["2309.02514"]
 
 [[problem]]
 id = "Q1041"
@@ -1255,9 +1261,10 @@ year = 2020
 cites = 24
 settled_by = "High-order series for models that aren't exactly solvable, compared with their known gap."
 also = ["2209.15386"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched superconducting gap with Borel, renormalon and large-order terms. Found only solvable one-dimensional models (2006.05131, 2010.16174). No high-order series for non-solvable or three-dimensional cases found."
+looked = "2026-12-26"
+latest = ["2006.05131", "2010.16174"]
 
 [[problem]]
 id = "Q1042"
@@ -1270,9 +1277,10 @@ year = 2021
 cites = 61
 settled_by = "A general recipe that reproduces the known extra terms in solvable models without using their exact solutions, and then works in one that isn't solvable."
 also = ["2006.05131", "2209.15386", "2112.13999"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.28638 derives the leading renormalon ambiguity from a contour and the large-N path integral in the Gross-Neveu model, without fixing it by matching. 2504.12044 studies a simple superrenormalizable renormalon. No general recipe that works in non-solvable theories was found."
+looked = "2026-12-26"
+latest = ["2609.28638", "2504.12044"]
 
 [[problem]]
 id = "Q1043"
@@ -1285,9 +1293,10 @@ year = 2021
 cites = 61
 settled_by = "A stated mathematical property that holds in the first model, fails in the second and correctly predicts the outcome in a third."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched median resummation, large N, sigma models and Gross-Neveu. 2204.13365 finds resurgence fails for the O(3) model but works for the related disk capacitor. No stated property with predictive power found."
+looked = "2026-12-26"
+latest = ["2204.13365"]
 
 [[problem]]
 id = "Q1047"
@@ -1300,9 +1309,10 @@ year = 2017
 cites = 46
 settled_by = "A calculable quantity that simulations show changing sharply between cold and very hot matter."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched separation-of-charge confinement, order parameters with dynamical quarks and later work by the same authors. 2604.01166 studies charged states in gauge Higgs theory. No calculable quantity showing the thermal change was found."
+looked = "2026-12-26"
+latest = ["2604.01166"]
 
 [[problem]]
 id = "Q1048"
@@ -1315,6 +1325,7 @@ year = 2020
 cites = 57
 settled_by = "Agreement between grid simulations, consistency bounds and series methods on its value for one theory at the edge."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Lattice groups report fixed points for ten flavours (2306.07236) and twelve (2402.18038), but the edge itself is still disputed: 2611.30669 puts it at seven to eight flavours and 2608.23674 near 8.5. No agreed edge value found."
+looked = "2026-12-26"
+latest = ["2306.07236", "2402.18038", "2611.30669", "2608.23674"]

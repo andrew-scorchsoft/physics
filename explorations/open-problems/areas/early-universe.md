@@ -689,60 +689,66 @@
 <a id="q1026"></a>
 ### Q1026 · Do basic principles limit inflation when its fields ripple at different speeds?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Causality and conservation of probability limit which low-energy theories can come from a sensible high-energy one. The usual argument assumes that all ripples share one top speed. During inflation, different fields can ripple at different speeds. Is there a version that still works?
 - **In the authors' words:** "arguably the most pressing open question is to determine whether positivity arguments can be constructed in theories with multiple distinct speeds of sound" [2210.10791](https://arxiv.org/abs/2210.10791) (2022), Conclusions.
 - **What would settle it:** A derived set of limits for two fields with different ripple speeds, tested on a model whose full theory is known.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched positivity with multiple speeds, broken boosts and multifield inflation. 2207.14224 gives a method for broken boosts using conserved currents, applied to superfluids, but no version for two fields with different sound speeds was found. Looked on 2026-12-26.
+- **Later papers opened:** [2207.14224](https://arxiv.org/abs/2207.14224)
 
 <a id="q1050"></a>
 ### Q1050 · Could ancient magnetic fields explain why two measures of cosmic expansion disagree?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Magnetic fields from the early universe would clump ordinary matter before the first atoms formed. Atoms would then form sooner, shrinking the ruler used to measure expansion. Is the effect large enough to bring the two measurements together without spoiling other data?
 - **In the authors' words:** "it remains an open question whether PMFs will play a key role in resolving the Hubble tension" [2307.05475](https://arxiv.org/abs/2307.05475) (2023), Introduction.
 - **What would settle it:** Full simulations of the clumping and atom formation, fed into a joint fit of the microwave background, galaxy maps and supernovae.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2503.09599 fits full simulations with radiative transfer to microwave, galaxy and supernova data: 5 to 10 picogauss fields are mildly preferred and raise the expansion rate. 2506.16517 finds clumping too small for red-tilted fields, so the size of the effect is unsettled. Looked on 2026-12-26.
 - **Also named in:** [2503.09599](https://arxiv.org/abs/2503.09599), [2105.03003](https://arxiv.org/abs/2105.03003)
+- **Later papers opened:** [2503.09599](https://arxiv.org/abs/2503.09599), [2506.16517](https://arxiv.org/abs/2506.16517)
 
 <a id="q1051"></a>
 ### Q1051 · Is a mismatch between two sky surveys misleading us about inflation?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A number called the spectral index says how the size of early ripples depends on scale, and it tests models of inflation. Its best value shifts when galaxy distance data are added to the microwave background, because the two disagree slightly. Is the shift real, an error in one dataset, or new physics?
 - **In the authors' words:** "The resolution of the BAO-CMB tension remains an open question, and so too does the fate of" [2507.12459](https://arxiv.org/abs/2507.12459) (2025), Discussion.
 - **What would settle it:** A joint reanalysis that splits both datasets into parts and finds which one drives the shift.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2512.05108 and 2512.10613 confirm the upward shift when DESI data are added and link it to the optical depth. 2607.26373 finds reionization data disfavour the large optical depth that would ease it. No analysis identifies the cause. Looked on 2026-12-26.
+- **Later papers opened:** [2512.05108](https://arxiv.org/abs/2512.05108), [2512.10613](https://arxiv.org/abs/2512.10613), [2607.26373](https://arxiv.org/abs/2607.26373)
 
 <a id="q1052"></a>
 ### Q1052 · Can inflation start in a universe that is already very lumpy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Inflation is meant to explain why the universe is so smooth, yet many calculations begin with a nearly smooth patch. Simulations with uneven starts look hopeful but cover few cases. Which kinds of lumpy beginning still lead to inflation, and how typical are they?
 - **In the authors' words:** "the major challenge left for inflation is to better determine the conditions under which it can naturally start from highly inhomogeneous initial conditions" [1902.03951](https://arxiv.org/abs/1902.03951) (2019), Conclusions.
 - **What would settle it:** A broad set of simulations in full gravity, or a theorem, giving a clear condition on the starting lumpiness for each type of model.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Full-gravity simulations keep widening: 2212.04479 adds momentum and gradients, 2406.00811 adds large tensor and vector modes, and both find large-field inflation robust. No general criterion or measure of typicality for all model types was found; 2505.22763 estimates probabilities. Looked on 2026-12-26.
+- **Later papers opened:** [2212.04479](https://arxiv.org/abs/2212.04479), [2406.00811](https://arxiv.org/abs/2406.00811), [2505.22763](https://arxiv.org/abs/2505.22763)
 
 <a id="q1053"></a>
 ### Q1053 · Can particles that exist only in an expanding universe interact with each other?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** An expanding universe allows 'partially massless' particles, a halfway house between massive and massless that can't exist in flat space. They would leave a recognisable pattern in the early universe. Can they have consistent interactions, or are they ruled out?
 - **In the authors' words:** "Whether consistent interacting theories of those PM fields (beyond gravity and gauge theory) exist remains an open problem" [1910.14051](https://arxiv.org/abs/1910.14051) (2019), Higher-spin exchange.
 - **What would settle it:** A complete interacting theory with no negative probabilities, or a theorem that excludes every kind.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2407.05865 shows spin-1, massless and partially massless spin-2 mixtures need wrong-sign terms to interact. 2508.18353 shows spin 2 and depth-0 spin 3 cannot couple unitarily to gravity in four dimensions. Higher spins and dimensions remain open. Looked on 2026-12-26.
+- **Later papers opened:** [2407.05865](https://arxiv.org/abs/2407.05865), [2508.18353](https://arxiv.org/abs/2508.18353), [1906.03868](https://arxiv.org/abs/1906.03868)
 
 <a id="q1067"></a>
 ### Q1067 · How hot did the universe get after inflation if its fields were badly clumped?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** After inflation, its energy had to turn into a hot soup of particles. In many models the field first breaks into dense clumps, and then the usual temperature estimate doesn't apply. The temperature affects how inflation is tested and how matter was made. How is it calculated?
 - **In the authors' words:** "The calculation of the reheating temperature in such models with highly inhomogeneous scalar field configurations remains an open challenge." [1907.04402](https://arxiv.org/abs/1907.04402) (2019), Non-perturbative effects.
 - **What would settle it:** A calculation that follows the clumps until heat balance is reached and gives a temperature with an error estimate for one standard model.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** 2308.16231 computes the reheating temperature after fragmentation for power-law potentials, and 2406.00108 simulates oscillon formation and decay with a coupling. No calculation follows clumps through to thermal equilibrium with an error estimate. Looked on 2026-12-26.
+- **Later papers opened:** [2308.16231](https://arxiv.org/abs/2308.16231), [2406.00108](https://arxiv.org/abs/2406.00108), [2404.16932](https://arxiv.org/abs/2404.16932)

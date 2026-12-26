@@ -704,10 +704,11 @@ year = 2021
 cites = 49
 settled_by = "A key rate above zero proved for all Bell-breaking results, or a specific one for which an attack leaves no key."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2103.02639 found no vanishing upper limit for the one-announcement method and left it open. Searched one-way announcements, attacks and small-nonlocality keys. Later work covers special families, not all Bell-breaking results."
+looked = "2026-12-26"
 context = "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime"
+latest = ["2103.02639"]
 
 [[problem]]
 id = "Q1063"
@@ -720,7 +721,8 @@ year = 2025
 cites = 7
 settled_by = "A proof for all switching schemes, or one scheme with every operation and no contextuality."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched contextuality with code switching and fault tolerance; found no general proof or contextuality-free switching scheme. 2610.06730 reaches universal gates on one code with no switching, so it sidesteps this question and may weaken its importance."
+looked = "2026-12-26"
 context = "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching"
+latest = ["2502.02553", "2610.06730"]

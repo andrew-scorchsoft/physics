@@ -442,19 +442,21 @@
 <a id="q1059"></a>
 ### Q1059 · Can any quantum link that beats Bell's test be turned into a secret code?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Two people can share a secret key using untrusted devices if their results break Bell's limit. In the standard method, where both announce their settings, some such results are useless. If only one person announces theirs, does every Bell-breaking link give a key?
 - **In the authors' words:** "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime" ... "Whether a secure key can be distilled from all nonlocal correlations using these protocols is an open question that deserves further investigation." [2103.02639](https://arxiv.org/abs/2103.02639) (2021), Abstract or front matter.
 - **What would settle it:** A key rate above zero proved for all Bell-breaking results, or a specific one for which an attack leaves no key.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source 2103.02639 found no vanishing upper limit for the one-announcement method and left it open. Searched one-way announcements, attacks and small-nonlocality keys. Later work covers special families, not all Bell-breaking results. Looked on 2026-12-26.
+- **Later papers opened:** [2103.02639](https://arxiv.org/abs/2103.02639)
 
 <a id="q1063"></a>
 ### Q1063 · Is a strange quantum feature essential for a fully error-proof quantum computer?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** No single error-correcting code allows every operation in the safest, piece-by-piece way, so designers switch between codes. In one widely used family, any scheme that manages it must show contextuality: results can't be read as facts fixed in advance. Is this true of every such scheme?
 - **In the authors' words:** "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching" ... "The general case remains open" [2502.02553](https://arxiv.org/abs/2502.02553) (2025), Necessity of Strong Contextuality for Universal Transversal Gates from Code-Swit.
 - **What would settle it:** A proof for all switching schemes, or one scheme with every operation and no contextuality.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched contextuality with code switching and fault tolerance; found no general proof or contextuality-free switching scheme. 2610.06730 reaches universal gates on one code with no switching, so it sidesteps this question and may weaken its importance. Looked on 2026-12-26.
+- **Later papers opened:** [2502.02553](https://arxiv.org/abs/2502.02553), [2610.06730](https://arxiv.org/abs/2610.06730)

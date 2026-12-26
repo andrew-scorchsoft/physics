@@ -935,9 +935,10 @@ year = 2026
 cites = 0
 settled_by = "A search through the known lists of such devices that finds an exception, or a proof that there are none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source (2601.08924, updated October 2026) finds every box it tested fails with two copies and calls the general claim a conjecture. Searched exclusivity principle and local orthogonality; found no proof or exception."
+looked = "2026-12-26"
+latest = ["2601.08924"]
 
 [[problem]]
 id = "Q1060"
@@ -950,9 +951,10 @@ year = 2025
 cites = 1
 settled_by = "A circuit that works with some fixed number of uses, or a proof that no finite number is enough."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2611.10615 and 2611.16229 independently prove that no circuit with finitely many calls reproduces the switch exactly for all channels, even on one qubit. Approximation is possible, with matching bounds. Both are recent preprints; 2611.10615 reports computer-checked proofs."
+looked = "2026-12-26"
+latest = ["2611.10615", "2611.16229"]
 
 [[problem]]
 id = "Q1061"
@@ -965,10 +967,11 @@ year = 2019
 cites = 128
 settled_by = "A larger computer calculation that lowers the upper limits to the known values, or a better quantum strategy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Source limits are 3.085 and 4.405. Searched Mermin and Svetlichny with triangle networks. 2609.19310 lists completeness only for tree networks, and 2605.00981 treats a different triangle test. No tighter limit or better strategy found."
+looked = "2026-12-26"
 context = "respectively, by considering explicit bipartite quantum correlations"
+latest = ["1909.10519", "2605.00981"]
 
 [[problem]]
 id = "Q1062"
@@ -981,10 +984,12 @@ year = 2024
 cites = 26
 settled_by = "A specific finite test with a proof, or a proof that an unlimited number is needed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.18513 shows a two-setting, two-outcome test on two qubits beats any chosen incomplete relaxation of both assumptions. The qubit state must be retuned as the relaxation grows, so one fixed experiment that beats all of them is still missing."
+looked = "2026-12-26"
 context = "We also illustrate by an explicit example that this condition is not sufficient."
+latest = ["2512.18513", "2402.00801"]
+flag = "Solved if a finite scenario with adjustable state counts as the answer."
 
 [[problem]]
 id = "Q1068"
@@ -997,9 +1002,11 @@ year = 2019
 cites = 46
 settled_by = "An explicit two-person process proved to stay hidden with any shared entanglement, or a proof that entanglement always exposes it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1604.03391 already gave numerical evidence for two-person processes that obey every causal limit even with shared entanglement, but no proof. No later explicit proof or general activation theorem was found, including in 2609.22998."
+looked = "2026-12-26"
+latest = ["1604.03391", "1903.10526", "2609.22998"]
+flag = "The numerical evidence predates the source; what is missing is a proof."
 
 [[problem]]
 id = "Q1070"
@@ -1012,6 +1019,8 @@ year = 2026
 cites = 3
 settled_by = "A computer search of known sets of tests that finds a counterexample, or a general proof."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source (2607.00507) says it does not know whether this always gives logical contextuality for some state, though it does in the examples examined. 2607.04289 adds new high-label sets but no proof or counterexample was seen."
+looked = "2026-12-26"
+latest = ["2607.00507", "2607.04289"]
+flag = "Needs the source's precise wording: logical contextuality of some state for the same set of tests."

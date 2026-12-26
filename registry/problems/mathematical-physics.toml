@@ -1915,10 +1915,11 @@ year = 2026
 cites = 2
 settled_by = "A definition for mirror images that gives a proper series, doesn't depend on how the shape is described and agrees with known examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2505.14441 builds dual series by crossing the natural boundary with resurgence. The source 2610.00516 proves this agrees with the mock modular definition and adds new families, but calls the general case a central open problem."
+looked = "2026-12-26"
 context = "is well understood for negative-definite plumbed three-manifolds"
+latest = ["2505.14441", "2610.00516"]
 
 [[problem]]
 id = "Q1045"
@@ -1931,9 +1932,10 @@ year = 2020
 cites = 27
 settled_by = "A mathematical proof of the area rule at weak grid coupling for a non-abelian theory, first in three dimensions and then in four."
 also = ["2406.16881"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.38488 claims an area law at every coupling in three dimensions for U(1) and for unitary groups containing all scalar phases. SU(N) isn't covered, and four dimensions is untouched. The preprint is long and unchecked."
+looked = "2026-12-26"
+latest = ["2611.38488", "2602.00436", "2612.00849"]
 
 [[problem]]
 id = "Q1057"
@@ -1946,9 +1948,11 @@ year = 2000
 cites = 18
 settled_by = "A proof for a class of interacting theories at all energies, or a sound theory with states that never become particles."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2111.04831 proves completeness for a class of massive wedge-local theories, which are not fully local. 2311.18680 proves detector convergence below the three-particle threshold in any gapped local theory. No all-energy proof for an interacting local theory in four dimensions found."
+looked = "2026-12-26"
+latest = ["2111.04831", "2311.18680"]
+flag = "Older work also covers some solvable two-dimensional models."
 
 [[problem]]
 id = "Q1064"
@@ -1961,7 +1965,9 @@ year = 2017
 cites = 5
 settled_by = "A proof that close encounters stay harmless for almost all starting arrangements, or a typical case where the smooth equation fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.04104 derives the equation in two dimensions from particles with Coulomb or attractive forces and no cutoff. In three dimensions, 2609.08640 needs random kicks and repulsion for short times. The noise-free three-dimensional gravity case remains open."
+looked = "2026-12-26"
 context = "a priori bound on the microscopic forces"
+latest = ["2608.04104", "2609.08640"]
+flag = "Two-dimensional case settled in a 2026 preprint; three dimensions still needs a small cutoff."

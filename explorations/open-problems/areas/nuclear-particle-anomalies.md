@@ -506,9 +506,11 @@
 <a id="q1046"></a>
 ### Q1046 · Could a hidden conducting layer inside neutron stars leave a visible sign?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Deep inside a neutron star, matter may change into a form where quarks pair up. New arguments say the boundary between the two must carry special surface particles that conduct heat in an unusual sideways manner. Would this change how the star cools, spins or shakes?
 - **In the authors' words:** "It is an interesting open question whether such anomalous surface layers inside dense stars have observable consequences." [2312.16898](https://arxiv.org/abs/2312.16898) (2023), Implications for the QCD Phase Diagram and Neutron Stars.
 - **What would settle it:** A calculated size for the layer's effect on cooling, spin or vibration, compared with what telescopes can measure.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched neutron stars with domain walls, colour superconductors, anomaly inflow and thermal Hall terms. No calculated size for cooling, spin or vibration effects was found. Looked on 2026-12-26.
+- **Later papers opened:** [2312.16898](https://arxiv.org/abs/2312.16898)
+- **Note from the check:** Nothing found beyond the source, in INSPIRE or a web search..

@@ -906,9 +906,10 @@ year = 2022
 cites = 46
 settled_by = "An explicit dual shape whose volume gives the known collision formulas, or a proof that none can exist."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2507.17620 defines a dual amplituhedron and shows that for k=m=2 it is again an amplituhedron, twisted. The physical m=4 case has no dual found; 2608.15606 extends dual volumes to other nonlinear geometries only."
+looked = "2026-12-26"
+latest = ["2507.17620", "2608.15606", "2610.27903", "2612.04015"]
 
 [[problem]]
 id = "Q1021"
@@ -921,10 +922,11 @@ year = 2025
 cites = 50
 settled_by = "The same matrix conditions worked out to higher levels, ending in a proof for all levels or a surviving rival."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2603.04485 uses large-level multipositivity bounds to forbid the simplest factorizable Gross satellite deformation of four-point string amplitudes. The general one-function family is not excluded at every level. 2612.00152 and 2610.02124 single out strings under other assumptions."
+looked = "2026-12-26"
 context = "regardless of the enhanced degeneracy of this model, and offers further evidence for the rigidity of string theory"
+latest = ["2603.04485", "2505.05553", "2612.00152", "2610.02124"]
 
 [[problem]]
 id = "Q1022"
@@ -937,9 +939,10 @@ year = 2023
 cites = 47
 settled_by = "A computed violation of probability conservation in a process with extra particles, or an explicit consistent completion."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No exclusion or completion found. 2601.22145 tunes multi-particle data to suppress particle production at the cost of large oscillations, and 2612.00234 shows the elastic part alone cannot satisfy locality, but neither computes a multi-particle violation for these amplitudes."
+looked = "2026-12-26"
+latest = ["2601.22145", "2612.00234"]
 
 [[problem]]
 id = "Q1023"
@@ -952,10 +955,11 @@ year = 2023
 cites = 47
 settled_by = "A converged numerical graviton formula that meets both conditions and matches gravity at long range, or a clear reason why the method fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched graviton S-matrix bootstrap, Mandelstam iteration and neural methods. 2601.22145 extends the method for scalars only, and 2512.17828 studies tree-level graviton completions. No converged unitary graviton amplitude found."
+looked = "2026-12-26"
 context_after = "These tentative amplitudes would be both crossing-symmetric and eikonalize correctly."
+latest = ["2601.22145", "2512.17828", "2303.08839"]
 
 [[problem]]
 id = "Q1024"
@@ -968,10 +972,11 @@ year = 2020
 cites = 165
 settled_by = "A complete proof, at least at every order of the step-by-step expansion, or an explicit diagram or theory with an extra singularity."
 also = ["2303.08839"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched maximal analyticity, Mandelstam analyticity, Landau singularities and crossing proofs. Found no all-orders proof or counterexample. 2111.12100 calls it an important open problem even in perturbation theory, and no later paper settling it turned up."
+looked = "2026-12-26"
 context_after = "The original attempts to prove maximal analyticity in perturbation theory were later found to have a loophole"
+latest = ["2111.12100", "2212.06157", "2612.25308"]
 
 [[problem]]
 id = "Q1025"
@@ -984,10 +989,12 @@ year = 2022
 cites = 51
 settled_by = "A derivation for a well-defined four-dimensional quantity, or a consistent example that grows faster."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.13780 derives an averaged s-squared bound for infrared-finite, smeared four-dimensional amplitudes, using eikonal scattering as input and an exponentially small energy resolution. 2610.19149 cites work finding an obstruction for another dressing, so it is not fully settled."
+looked = "2026-12-26"
 context_after = "we do not want to make such beforehand assumption on the UV behavior of the scattering amplitude"
+latest = ["2512.13780", "2610.19149", "2202.08280"]
+flag = "Close to solved: a derivation exists for one well-defined quantity, with assumptions."
 
 [[problem]]
 id = "Q1029"
@@ -1000,9 +1007,11 @@ year = 2021
 cites = 56
 settled_by = "A pair of simpler theories that reproduces its collision formulas, or a proof at some number of particles that no pair can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Einstein-Maxwell with double copy, colour-kinematics duality and Kerr-Newman. The review 2608.23686 and 2210.12800 cover related constructions with extra fields or classical maps, but no pair of factors or no-go for pure Einstein-Maxwell turned up."
+looked = "2026-12-26"
+latest = ["2608.23686", "2210.12800", "1907.07857"]
+flag = "Moderate confidence: 1907.07857 expands Einstein-Maxwell tree amplitudes into simpler ones, so read it closely before starting."
 
 [[problem]]
 id = "Q1030"
@@ -1015,6 +1024,7 @@ year = 2026
 cites = 10
 settled_by = "A map that works for all of them, or one instanton shown to have no gravitational partner."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched instantons, ADHM and gravitational instantons with double copy. The review 2608.23686 treats self-dual sectors, and 2610.23384 covers the 't Hooft ansatz sector with conformally flat gravity. No general map or excluded instanton found."
+looked = "2026-12-26"
+latest = ["2608.23686", "2610.23384"]

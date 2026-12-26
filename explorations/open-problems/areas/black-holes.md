@@ -972,19 +972,22 @@
 <a id="q1049"></a>
 ### Q1049 · Would collapsing matter settle into a black hole with no singularity and no heat?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One modified theory of gravity gives black holes with a smooth centre and zero temperature. That could avoid the instabilities that trouble other smooth models. Does real collapse end there, and do slow-growing disturbances at the horizon ruin it?
 - **In the authors' words:** "whether extremal regular BHs are the stable endpoint of collapse; (ii) whether they exhibit the Aretakis instability and its possible endpoint" [2508.00686](https://arxiv.org/abs/2508.00686) (2025), Abstract or front matter.
 - **What would settle it:** Computer simulations of collapse in this theory, run long enough to show a stable end state or a growing instability.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No full collapse simulation or horizon-instability test in this theory found. 2608.02908 models slow formation of extremal regular black holes with ingoing radiation solutions in quasi-topological gravity, a different theory, and does not evolve disturbances. Looked on 2026-12-26.
+- **Later papers opened:** [2608.02908](https://arxiv.org/abs/2608.02908), [2508.00686](https://arxiv.org/abs/2508.00686)
 
 <a id="q1065"></a>
 ### Q1065 · Is the inner boundary of a real spinning black hole always violent?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Inside a slightly disturbed spinning black hole there is an inner horizon, beyond which the future can't be predicted. It's proved that this boundary exists. It should also be singular enough to stop physics continuing past it. Is it, for typical disturbances in empty space?
 - **In the authors' words:** "who proved that the Cauchy horizon of small perturbations of Kerr is always non-empty" ... "Whether this Cauchy horizon is weakly singular or not is still open" [2001.11156](https://arxiv.org/abs/2001.11156) (2020), Introduction.
 - **What would settle it:** A proof that typical disturbances make curvature blow up along the boundary, or a family of them for which it stays gentle.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** 2604.04877 proves a weak null singularity forms, with the metric not Lipschitz extendible, if the horizon settles to rotating Kerr with suitable upper and lower bounds. 2603.17911 gets a similar result near timelike infinity. That typical data meet those bounds is unproved. Looked on 2026-12-26.
+- **Later papers opened:** [2604.04877](https://arxiv.org/abs/2604.04877), [2603.17911](https://arxiv.org/abs/2603.17911), [2503.24114](https://arxiv.org/abs/2503.24114)
+- **Note from the check:** Main nonlinear step claimed in 2026 preprints; what remains is genericity from starting data..

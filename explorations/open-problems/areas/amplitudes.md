@@ -567,80 +567,90 @@
 <a id="q1020"></a>
 ### Q1020 · Can particle collision odds be read off as the volume of a shape?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In one highly symmetric theory, collision formulas can be computed from a geometric object called the amplituhedron. In simple cases there is a partner shape, the dual, whose volume is the answer. Does a dual exist for the whole amplituhedron, and what is it?
 - **In the authors' words:** "The dual amplituhedron has been also studied from different perspectives but the actual construction is still a big open question." [2203.13018](https://arxiv.org/abs/2203.13018) (2022), Positive geometry of chiral integrals and the dual Amplituhedron.
 - **What would settle it:** An explicit dual shape whose volume gives the known collision formulas, or a proof that none can exist.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.17620 defines a dual amplituhedron and shows that for k=m=2 it is again an amplituhedron, twisted. The physical m=4 case has no dual found; 2608.15606 extends dual volumes to other nonlinear geometries only. Looked on 2026-12-26.
+- **Later papers opened:** [2507.17620](https://arxiv.org/abs/2507.17620), [2608.15606](https://arxiv.org/abs/2608.15606), [2610.27903](https://arxiv.org/abs/2610.27903), [2612.04015](https://arxiv.org/abs/2612.04015)
 
 <a id="q1021"></a>
 ### Q1021 · Do many-particle consistency rules rule out one last rival to string theory?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A family of formulas deforms string theory's collision formulas with one unknown function. New rules linking collisions of 4, 5, 6 and more particles force that function to vanish at the lowest three mass levels. Does it vanish at every level, leaving only string theory?
 - **In the authors' words:** "regardless of the enhanced degeneracy of this model, and offers further evidence for the rigidity of string theory" ... "but we leave the investigation of this possibility to future work" [2505.05553](https://arxiv.org/abs/2505.05553) (2025), Deformed Worldsheet Amplitudes.
 - **What would settle it:** The same matrix conditions worked out to higher levels, ending in a proof for all levels or a surviving rival.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.04485 uses large-level multipositivity bounds to forbid the simplest factorizable Gross satellite deformation of four-point string amplitudes. The general one-function family is not excluded at every level. 2612.00152 and 2610.02124 single out strings under other assumptions. Looked on 2026-12-26.
+- **Later papers opened:** [2603.04485](https://arxiv.org/abs/2603.04485), [2505.05553](https://arxiv.org/abs/2505.05553), [2612.00152](https://arxiv.org/abs/2612.00152), [2610.02124](https://arxiv.org/abs/2610.02124)
 
 <a id="q1022"></a>
 ### Q1022 · Do checks on many-particle collisions rule out the most elastic theories?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some collision formulas pass every known two-particle test while making as few new particles as the method allows. They sit very close to the edge of what is allowed, but seem slightly non-local, meaning that things act on each other across a gap. Do the rules for collisions with more particles exclude them?
 - **In the authors' words:** "We expect that the 2QE amplitudes could be excluded using multi-particle unitarity and it would be very interesting to show this explicitly." [2303.08839](https://arxiv.org/abs/2303.08839) (2023), Open directions.
 - **What would settle it:** A computed violation of probability conservation in a process with extra particles, or an explicit consistent completion.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No exclusion or completion found. 2601.22145 tunes multi-particle data to suppress particle production at the cost of large oscillations, and 2612.00234 shows the elastic part alone cannot satisfy locality, but neither computes a multi-particle violation for these amplitudes. Looked on 2026-12-26.
+- **Later papers opened:** [2601.22145](https://arxiv.org/abs/2601.22145), [2612.00234](https://arxiv.org/abs/2612.00234)
 
 <a id="q1023"></a>
 ### Q1023 · Can a full graviton collision formula be built that conserves probability?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A numerical method builds collision formulas for simple particles by repeatedly enforcing conservation of probability and the symmetry between the different ways to view a collision. Can it be made to work for gravitons, including the long-range behaviour that gravity must have when particles pass far apart?
 - **In the authors' words:** "Turning to gravity, it would be very interesting to construct quasi-elastic amplitudes in this case as well." ... "These tentative amplitudes would be both crossing-symmetric and eikonalize correctly." [2303.08839](https://arxiv.org/abs/2303.08839) (2023), Open directions.
 - **What would settle it:** A converged numerical graviton formula that meets both conditions and matches gravity at long range, or a clear reason why the method fails.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched graviton S-matrix bootstrap, Mandelstam iteration and neural methods. 2601.22145 extends the method for scalars only, and 2512.17828 studies tree-level graviton completions. No converged unitary graviton amplitude found. Looked on 2026-12-26.
+- **Later papers opened:** [2601.22145](https://arxiv.org/abs/2601.22145), [2512.17828](https://arxiv.org/abs/2512.17828), [2303.08839](https://arxiv.org/abs/2303.08839)
 
 <a id="q1024"></a>
 ### Q1024 · Are particle collision formulas as smooth as physicists assume?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Modern limits on particle theories assume 'maximal analyticity': collision formulas are smooth functions except where real particles can be made. This fits everything checked so far for the lightest particles, but even the proof order by order has a gap. Can it be proved, or does some theory break it?
 - **In the authors' words:** "However it is important to keep in mind that it has not been proven." ... "The original attempts to prove maximal analyticity in perturbation theory were later found to have a loophole" [2006.08221](https://arxiv.org/abs/2006.08221) (2020), Analyticity.
 - **What would settle it:** A complete proof, at least at every order of the step-by-step expansion, or an explicit diagram or theory with an extra singularity.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched maximal analyticity, Mandelstam analyticity, Landau singularities and crossing proofs. Found no all-orders proof or counterexample. 2111.12100 calls it an important open problem even in perturbation theory, and no later paper settling it turned up. Looked on 2026-12-26.
 - **Also named in:** [2303.08839](https://arxiv.org/abs/2303.08839)
+- **Later papers opened:** [2111.12100](https://arxiv.org/abs/2111.12100), [2212.06157](https://arxiv.org/abs/2212.06157), [2612.25308](https://arxiv.org/abs/2612.25308)
 
 <a id="q1025"></a>
 ### Q1025 · Is there a proven limit on graviton collisions in our four dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Many limits on low-energy physics with gravity assume that graviton collision strength grows more slowly than energy to the fourth power. This has been derived when spacetime has more than four dimensions. In four, gravity's long reach spoils the argument. Does the limit still hold for a suitable, finite quantity?
 - **In the authors' words:** "has to be regarded as an extra assumption at this stage" ... "we do not want to make such beforehand assumption on the UV behavior of the scattering amplitude" [2205.13332](https://arxiv.org/abs/2205.13332) (2022), Dispersions relations with graviton exchange.
 - **What would settle it:** A derivation for a well-defined four-dimensional quantity, or a consistent example that grows faster.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2512.13780 derives an averaged s-squared bound for infrared-finite, smeared four-dimensional amplitudes, using eikonal scattering as input and an exponentially small energy resolution. 2610.19149 cites work finding an obstruction for another dressing, so it is not fully settled. Looked on 2026-12-26.
+- **Later papers opened:** [2512.13780](https://arxiv.org/abs/2512.13780), [2610.19149](https://arxiv.org/abs/2610.19149), [2202.08280](https://arxiv.org/abs/2202.08280)
+- **Note from the check:** Close to solved: a derivation exists for one well-defined quantity, with assumptions..
 
 <a id="q1029"></a>
 ### Q1029 · Is an electrically charged black hole the 'square' of something simpler?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Many solutions of gravity can be built from two copies of a theory like electromagnetism. This 'double copy' is not known to work for pure gravity plus ordinary light, whose spinning charged black hole is the Kerr-Newman solution. Do that theory's collision formulas split into two simpler halves?
 - **In the authors' words:** "Whether or not the black hole can be understood as a double copy follows directly from whether or not the relevant Einstein-Maxwell scattering amplitudes can be understood as a double copy, which is an open question." [2109.07866](https://arxiv.org/abs/2109.07866) (2021), Not quite Weyl double copy for Kerr-Newman.
 - **What would settle it:** A pair of simpler theories that reproduces its collision formulas, or a proof at some number of particles that no pair can.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched Einstein-Maxwell with double copy, colour-kinematics duality and Kerr-Newman. The review 2608.23686 and 2210.12800 cover related constructions with extra fields or classical maps, but no pair of factors or no-go for pure Einstein-Maxwell turned up. Looked on 2026-12-26.
+- **Later papers opened:** [2608.23686](https://arxiv.org/abs/2608.23686), [2210.12800](https://arxiv.org/abs/2210.12800), [1907.07857](https://arxiv.org/abs/1907.07857)
+- **Note from the check:** Moderate confidence: 1907.07857 expands Einstein-Maxwell tree amplitudes into simpler ones, so read it closely before starting..
 
 <a id="q1030"></a>
 ### Q1030 · Does every gluon tunnelling event have a matching curved space?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Instantons are exact solutions of the strong force's equations that describe quantum tunnelling. Gravity has similar exact solutions. The double copy, which turns gluon physics into gravity, links some of the two sets. Does it link every one?
 - **In the authors' words:** "Whether every non-abelian instanton has a gravitational double copy remains an open question." [2608.23686](https://arxiv.org/abs/2608.23686) (2026), Non-perturbative self-dual solutions.
 - **What would settle it:** A map that works for all of them, or one instanton shown to have no gravitational partner.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched instantons, ADHM and gravitational instantons with double copy. The review 2608.23686 treats self-dual sectors, and 2610.23384 covers the 't Hooft ansatz sector with conformally flat gravity. No general map or excluded instanton found. Looked on 2026-12-26.
+- **Later papers opened:** [2608.23686](https://arxiv.org/abs/2608.23686), [2610.23384](https://arxiv.org/abs/2610.23384)

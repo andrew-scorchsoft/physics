@@ -1097,9 +1097,10 @@ year = 2022
 cites = 27
 settled_by = "A derived set of limits for two fields with different ripple speeds, tested on a model whose full theory is known."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched positivity with multiple speeds, broken boosts and multifield inflation. 2207.14224 gives a method for broken boosts using conserved currents, applied to superfluids, but no version for two fields with different sound speeds was found."
+looked = "2026-12-26"
+latest = ["2207.14224"]
 
 [[problem]]
 id = "Q1050"
@@ -1112,9 +1113,10 @@ year = 2023
 cites = 17
 settled_by = "Full simulations of the clumping and atom formation, fed into a joint fit of the microwave background, galaxy maps and supernovae."
 also = ["2503.09599", "2105.03003"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2503.09599 fits full simulations with radiative transfer to microwave, galaxy and supernova data: 5 to 10 picogauss fields are mildly preferred and raise the expansion rate. 2506.16517 finds clumping too small for red-tilted fields, so the size of the effect is unsettled."
+looked = "2026-12-26"
+latest = ["2503.09599", "2506.16517"]
 
 [[problem]]
 id = "Q1051"
@@ -1127,9 +1129,10 @@ year = 2025
 cites = 118
 settled_by = "A joint reanalysis that splits both datasets into parts and finds which one drives the shift."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2512.05108 and 2512.10613 confirm the upward shift when DESI data are added and link it to the optical depth. 2607.26373 finds reionization data disfavour the large optical depth that would ease it. No analysis identifies the cause."
+looked = "2026-12-26"
+latest = ["2512.05108", "2512.10613", "2607.26373"]
 
 [[problem]]
 id = "Q1052"
@@ -1142,9 +1145,10 @@ year = 2019
 cites = 127
 settled_by = "A broad set of simulations in full gravity, or a theorem, giving a clear condition on the starting lumpiness for each type of model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Full-gravity simulations keep widening: 2212.04479 adds momentum and gradients, 2406.00811 adds large tensor and vector modes, and both find large-field inflation robust. No general criterion or measure of typicality for all model types was found; 2505.22763 estimates probabilities."
+looked = "2026-12-26"
+latest = ["2212.04479", "2406.00811", "2505.22763"]
 
 [[problem]]
 id = "Q1053"
@@ -1157,9 +1161,10 @@ year = 2019
 cites = 341
 settled_by = "A complete interacting theory with no negative probabilities, or a theorem that excludes every kind."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2407.05865 shows spin-1, massless and partially massless spin-2 mixtures need wrong-sign terms to interact. 2508.18353 shows spin 2 and depth-0 spin 3 cannot couple unitarily to gravity in four dimensions. Higher spins and dimensions remain open."
+looked = "2026-12-26"
+latest = ["2407.05865", "2508.18353", "1906.03868"]
 
 [[problem]]
 id = "Q1067"
@@ -1172,6 +1177,7 @@ year = 2019
 cites = 217
 settled_by = "A calculation that follows the clumps until heat balance is reached and gives a temperature with an error estimate for one standard model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2308.16231 computes the reheating temperature after fragmentation for power-law potentials, and 2406.00108 simulates oscillon formation and decay with a coupling. No calculation follows clumps through to thermal equilibrium with an error estimate."
+looked = "2026-12-26"
+latest = ["2308.16231", "2406.00108", "2404.16932"]

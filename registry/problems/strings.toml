@@ -2282,9 +2282,11 @@ year = 2026
 cites = 2
 settled_by = "A precise revised statement that is proved, or that survives a check of every known solvable case in one class of shapes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2212.13028 and 2408.00861 give a corrected statement and prove it for four-dimensional torus targets. 2510.25708 adds support for one direction in general, under assumptions. K3 and Calabi-Yau threefold shapes remain unproved."
+looked = "2026-12-26"
+latest = ["2212.13028", "2408.00861", "2510.25708"]
+flag = "The torus proof predates the source."
 
 [[problem]]
 id = "Q1055"
@@ -2297,7 +2299,8 @@ year = 2021
 cites = 17
 settled_by = "Lower limits on decay rates for well-understood families of string universes, compared with the rate for chance observers, or one long-lived counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No survey of decay limits for string universes against observer rates found. 2105.00457 argues that small black hole formation counts as decay and always beats chance observers above the Planck mass, which could remove the need for the bound."
+looked = "2026-12-26"
 context = "should have a larger decay rate than the fastest BB production rate"
+latest = ["2105.00457", "2106.12590"]
