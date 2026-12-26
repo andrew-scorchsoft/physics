@@ -28,3 +28,15 @@ Andrew's question, split into versions that can each fail:
 - **Galaxies:** best p = 0.0, range -0.1 to 0.1. Density (p = 1) is excluded and never won in 200 resamples. Planted density rules came back as 0.6 to 1.0, planted pull rules as -0.9 to 0.0, so the method leans slightly low.
 - **Sign:** in all 149 galaxies the outermost point is pulled harder than visible matter allows, 4.3 times harder in the middle case. Gravity that fades in sparse regions would do the opposite.
 - **Solar System:** with raw local density, Saturn would feel a Sun 11% to 120% heavier than Earth does. Densities and limits still need checking against sources.
+
+## Version F, from Andrew mid-session: two kinds of gravity. Written before running
+
+"Maybe above some threshold it isn't gravity, it's a second, distinct force."
+
+Take the pull that visible matter can't explain and call it the second force. If it's an ordinary force made by visible matter, it adds up: at a given radius, twice the mass gives twice the force. That holds for **any** range or law of distance.
+
+- Test: SPARC, points beyond 3 disc scale lengths, same quality cuts as before. Fit log(extra pull) = a log(visible mass) + smooth function of radius. Resample whole galaxies for errors.
+- **An ordinary second force survives** if a is within its 95% range of 1. **It fails** if 1 is excluded.
+- a near 0.5 would mean a force that doesn't add up: four times the mass for twice the pull. Tully and Fisher's rule already suggests this, so expect it.
+- Controls: plant a = 1 and a = 0.5 with realistic errors and recover both.
+- Second method: compare pairs of galaxies at matching radii, with no fitted curve.

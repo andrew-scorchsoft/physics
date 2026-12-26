@@ -6,42 +6,43 @@ pull = G M / (eps r^2) exactly, so the Sun's apparent mass is M/eps(r).
 """
 import numpy as np
 from scipy.integrate import solve_bvp
-MH, MSUN, AU, PC = 1.6735e-24, 1.989e33, 1.496e13, 3.0857e18   # grams, cm
+MSUN, AU = 1.989e33, 1.496e13   # grams, cm
 eps = lambda rho, e0, Q, lc: e0 + (1 - e0) / 2 * (np.tanh(Q * np.log(rho / 10**lc)) + 1)
-# (eps0, Q, log10 rho_c in g/cm3); sources in README
-FITS = {"discs": (0.661, 1.79, -24.54), "ellipticals": (0.089, 0.47, -24.25)}
-PLANETS = {"Mercury": 0.387, "Earth": 1.0, "Mars": 1.524, "Jupiter": 5.203, "Saturn": 9.58}
+# (eps0, Q, log10 rho_c in g/cm3), all from the papers listed in README
+FITS = {"discs, one fit": (0.661, 1.79, -24.54), "discs, average": (0.56, 0.92, -25.30),
+        "ellipticals": (0.089, 0.47, -24.25), "cluster": (0.18, 5.21, -25.25)}
+PLANETS = {"Earth": 1.0, "Mars": 1.524, "Jupiter": 5.203, "Saturn": 9.58}
+LIMIT = 1e-10   # rough limit on a change in the Sun's pull at Saturn, see README
 
-def density(r, high=False):
-    """Solar wind falling as 1/r^2 plus interstellar hydrogen. 'high' piles on generous dust and gas."""
-    wind = (12 if high else 6) * MH * 1.2 / r**2
-    hyd = (0.2 if high else 0.1) * MH * 1.4
-    dust = 1e-22 / r if high else 0.0
-    return wind + hyd + dust
+def density(r, dust=None):
+    """Solar wind 1e-23 at Earth falling as 1/r^2, plus dust. Interstellar hydrogen is depleted near the Sun.
+    'full' dust: 1e-22 at Earth falling as r^-1.3. 'thin' dust: a tenth of that beyond Jupiter's distance."""
+    d = 0 if dust is None else 1e-22 * r**-1.3 * (1 if dust == "full" or r < 5.2 else 0.1)
+    return 1e-23 / r**2 + d
 
-print("Apparent mass of the Sun (true mass = 1) if raw local density sets gravity's strength")
+print("Extra pull of the Sun, as a fraction, if raw local density sets gravity's strength")
 for name, f in FITS.items():
-    for high in (False, True):
-        m = {p: 1 / eps(density(r, high), *f) for p, r in PLANETS.items()}
-        print(f"  {name:12s} {'generous' if high else 'measured'} density: " + "  ".join(f"{p} {v:.5f}" for p, v in m.items())
-              + f"   Saturn/Earth-1 = {m['Saturn']/m['Earth']-1:.1e}")
+    for dust in (None, "thin", "full"):
+        m = {p: 1 / eps(density(r, dust), *f) - 1 for p, r in PLANETS.items()}
+        gap = (1 + m["Saturn"]) / (1 + m["Earth"]) - 1
+        print(f"  {name:15s} {str(dust or 'no').rjust(4)} dust: " + "  ".join(f"{p} {v:.1e}" for p, v in m.items())
+              + f"   Saturn against Earth {gap:.1e} = {gap/LIMIT:.0e} times the limit")
 
-print("\nCheck by solving the field equation directly (discs, measured density), ratio to formula at Saturn:")
-f = FITS["discs"]; r0, r1 = 0.3, 30.0
-def rhs(t, y):  # t = ln r, y = potential, flux r^2 eps dphi/dr; source outside the Sun is the medium itself
+print("\nCheck by solving the field equation directly (no dust), ratio to formula at Saturn:")
+f = FITS["discs, one fit"]; r0, r1 = 0.3, 30.0
+def rhs(t, y):  # t = ln r, y = potential, flux r^2 eps dphi/dr
     r = np.exp(t); e = eps(density(r), *f)
     return np.vstack([y[1] / (e * r), 4 * np.pi * density(r) * (r * AU)**3 / MSUN])
 s = solve_bvp(rhs, lambda a, b: np.array([a[1] - 1, b[0]]), np.linspace(np.log(r0), np.log(r1), 200), np.zeros((2, 200)), tol=1e-8)
-t = np.log(9.58); g = s.sol(t, 1)[0] / 9.58
-print(f"  {g * 9.58**2 * eps(density(9.58), *f):.6f}")
+print(f"  {s.sol(np.log(9.58), 1)[0] * 9.58 * eps(density(9.58), *f):.6f}")
 
-print("\nSmallest averaging width that hides the effect (Saturn against Earth below 1e-9):")
+print("\nSmallest averaging width that hides the effect (no dust):")
 for name, f in FITS.items():
     for shape in ("sharp ball", "bell curve"):
-        for L in np.geomspace(0.1, 1000, 4001):
+        for L in np.geomspace(0.1, 1000, 2001):
             def rb(r):
                 if shape == "sharp ball":
                     return (MSUN * 3 / (4*np.pi*(L*AU)**3) if r < L else 0) + density(r)
                 return MSUN / ((2*np.pi)**1.5 * (L*AU)**3) * np.exp(-r*r/(2*L*L)) + density(r)
-            if abs(eps(rb(1.0), *f) / eps(rb(9.58), *f) - 1) < 1e-9:
-                print(f"  {name:12s} {shape}: {L:.1f} AU"); break
+            if abs(eps(rb(1.0), *f) / eps(rb(9.58), *f) - 1) < LIMIT:
+                print(f"  {name:15s} {shape}: {L:.1f} AU"); break
