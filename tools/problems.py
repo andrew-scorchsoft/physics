@@ -23,6 +23,11 @@ def total(p, cap=True):
 
 order = lambda p: (-total(p), -s(p, "payoff"), -s(p, "chance"), p["id"])
 RANK = sorted((p for p in ALL if "scores" in p and p["state"] != "solved"), key=order)
+DOM = tomllib.loads(f.read_text()).get("domino", []) if (f := ROOT / "registry/dominoes.toml").exists() else []
+PULL = {"settles": 1, "narrows": 0.5, "tool": 0.25}
+BY = {p["id"]: p for p in ALL}
+reach = lambda d: sum(PULL[h["how"]] * total(BY[h["id"]]) for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved") / 100
+value = lambda d: reach(d) * d["chance"] / 5
 link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
 arx = lambda a: f"[{a}](https://arxiv.org/abs/{a})"
 
@@ -36,6 +41,10 @@ def problems():
         if len(p.get("quote", "").split()) > 45: bad.append(f'{p["id"]}: quote is over 45 words')
         if "scores" in p and (len(p["scores"]) != len(CRIT) or any(x not in range(1, 6) for x in p["scores"])): bad.append(f'{p["id"]}: needs {len(CRIT)} scores from 1 to 5')
         if p.get("status") in ("done", "dropped") and not p.get("outcome"): bad.append(f'{p["id"]}: say what happened')
+    for d in DOM:
+        bad += [f'{d["id"]}: missing {k}' for k in ("title", "work", "helps", "chance", "first_step", "checked") if not d.get(k)]
+        bad += [f'{d["id"]}: {h["id"]} needs a known problem, how ({", ".join(PULL)}) and why' for h in d.get("helps", []) if h["id"] not in BY or h.get("how") not in PULL or not h.get("why")]
+        if len({h["id"] for h in d["helps"]}) != len(d["helps"]): bad.append(f'{d["id"]}: the same problem is linked twice')
     return bad
 
 def pages():
@@ -46,6 +55,9 @@ def pages():
          "> [!NOTE]\n> **\"Still open\" means we looked and found no answer.** It isn't a guarantee. Do a full search before you start on one. The scores are AI judgement calls, so small gaps mean nothing.\n",
          f"[How we built this]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)\n",
          "## Top 100\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
+    doms = sorted(DOM, key=lambda d: (-value(d), d["id"]))
+    if doms:
+        o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md)\n", "| Value | The work | Problems it would move | Our chance (1 to 5) |", "| ---: | --- | ---: | ---: |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} |' for d in doms[:15]] + [""]
     row = lambda k, p: f'| {k} | {total(p)} | {link(p)} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
     moon = sorted((p for p in RANK if s(p, "chance") == 1 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
@@ -61,11 +73,21 @@ def pages():
                   f'**{f"{total(p)} out of 100 · rank {place[p["id"]]}" if p["id"] in place else "Not ranked"} · {OPEN[p["state"]]} · {WORK[p.get("status", "unexplored")]}**\n',
                   f'- **The question:** {p["question"]}', f'- **In the authors\' words:** {chr(34) + p["context"] + chr(34) + " ... " if p.get("context") else ""}"{p["quote"]}"{" ... " + chr(34) + p["context_after"] + chr(34) if p.get("context_after") else ""} {arx(p["paper"])} ({p["year"]}), {p["where"]}.', f'- **What would settle it:** {p["settled_by"]}',
                   f'- **Is it still open?** {p["state_note"]} {"" if p["looked"] == "not yet" else "Looked on " + p["looked"] + "."}']
+            hit = [d for d in DOM if any(h["id"] == p["id"] for h in d["helps"])]
+            if hit: q.append("- **Dominoes that would move it:** " + ", ".join(f'[{d["title"]}](../DOMINOES.md#{d["id"].lower()})' for d in hit))
             if p.get("also"): q.append("- **Also named in:** " + ", ".join(map(arx, p["also"])))
             if "scores" in p: q.append("- **Scores:** " + ", ".join(f'{c["name"].lower()} {x}' for c, x in zip(CRIT, p["scores"])) + (f'. {p["score_note"]}' if p.get("score_note") else ""))
+            if p.get("latest"): q.append("- **Later papers opened:** " + ", ".join(map(arx, p["latest"])))
+            if p.get("flag"): q.append(f'- **Note from the check:** {p["flag"]}.')
             if p.get("outcome"): q.append(f'- **What happened:** {p["outcome"]}')
             q.append("")
         out[f"{HOME}/areas/{a}.md"] = "\n".join(q)
+    if doms:
+        w = [NOTE.replace("registry/problems/ and problem_rubric.toml", "registry/dominoes.toml") + "# Dominoes: one piece of work, many problems\n", f"What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)\n"]
+        for d in doms:
+            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5**\n', d["work"] + "\n", f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
+            w += [f'| {link(BY[h["id"]], "../../")} | {dict(settles="Settle it", narrows="Narrow it", tool="Give a tool")[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
+        out[f"{HOME}/DOMINOES.md"] = "\n".join(w)
     out["OPEN-PROBLEMS.md"] = "\n".join(o + [""])
     r = [NOTE + "# How we score an open problem\n", "Each question gets 1 to 5, multiplied by its weight. The most a problem can score is 100.\n", "| Question | Weight | 1 means | 3 means | 5 means |", "| --- | ---: | --- | --- | --- |"]
     r += [f'| **{c["name"]}** {c["question"]} | {c["weight"]} | {c["a1"]} | {c["a3"]} | {c["a5"]} |' for c in CRIT] + ["\n## Limits\n"] + [f"- {g}" for g in R["gates"]] + [""]

@@ -7,32 +7,34 @@
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The Sorkin-Johnston state is a way of picking out one preferred vacuum for a quantum field in any spacetime. In some expanding universes it has correlations on scales larger than the horizon, with no burst of inflation. Could these match the pattern seen in the cosmic microwave background?
 - **In the authors' words:** "It would be interesting to explore the phenomenological consequences of these findings regarding the SJ state" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), Primordial Quantum Fluctuations.
 - **What would settle it:** Computing the spectrum of ripples in this state for a realistic expansion history and comparing it with microwave background data.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched Sorkin-Johnston states with cosmology, power spectra and the microwave background. No computed spectrum compared with data was found since the source. Looked on 2026-12-26.
 
 <a id="q0053"></a>
 ### Q0053 · Does loop quantum cosmology always replace the Big Bang with a bounce?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Simple models from loop quantum gravity turn the Big Bang into a bounce from an earlier contracting universe. The result can depend on mathematical choices made when quantising. Is a bounce unavoidable, or only a result of certain choices?
 - **In the authors' words:** "It therefore remains unclear how generic bounces in loop quantum cosmology are, and by extension bounces of black-hole interiors" [2009.13565](https://arxiv.org/abs/2009.13565) (2020), Modifications suggested by loop quantum cosmology.
 - **What would settle it:** A classification of the allowed quantisations showing whether all of them bounce, or which principle removes those that do not.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2304.05426 reviews robust singularity resolution in loop quantum cosmology, and 2405.12296 finds a bounce in three versions of the quantisation. No classification of all allowed quantisations was found. Looked on 2026-12-26.
+- **Later papers opened:** [2304.05426](https://arxiv.org/abs/2304.05426), [2405.12296](https://arxiv.org/abs/2405.12296)
 
 <a id="q0054"></a>
 ### Q0054 · Does the bounce follow from full loop quantum gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Loop quantum cosmology applies the ideas of loop quantum gravity to a perfectly even universe and finds a bounce in place of the Big Bang. The simplification is made before quantising. Does the full theory give the same bounce when it describes a universe that is even on large scales?
 - **In the authors' words:** "the connection between LQC and the full theory of LQG has been a long-term open problem" [2101.07659](https://arxiv.org/abs/2101.07659) (2021), Introduction.
 - **What would settle it:** Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A bounce appears in the one-vertex model of quantum-reduced loop gravity (2604.00999), and a spin foam model on two hypercubes resembles one (2402.07984). Neither is the full theory with controlled errors. Looked on 2026-12-26.
+- **Later papers opened:** [2604.00999](https://arxiv.org/abs/2604.00999), [2402.07984](https://arxiv.org/abs/2402.07984)
 
 <a id="q0216"></a>
 ### Q0216 · Could string theory let a universe grow as a bubble out of nothing?

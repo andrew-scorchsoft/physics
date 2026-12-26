@@ -7,72 +7,81 @@
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Computer models of self-gravitating star clusters repeat one step over and over: guess the density, work out its gravity, find a new density, and rescale to a fixed mass. Can one prove that this fixed-mass map has a fixed point, meaning a density it leaves unchanged? The question arises in Newtonian gravity (Vlasov-Poisson) and in general relativity (Einstein-Vlasov).
 - **In the authors' words:** "It is an open problem to show that the map $T$ has a fixed point" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Existence of far-from spherically symmetric axially symmetric solutions.
 - **What would settle it:** A proof that the map has a fixed point for a stated class of models, or a counterexample.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2412.01544 proves steady states of the spherical Vlasov-Poisson system exist as fixed points of the mass-preserving algorithm. It says the flat axisymmetric and relativistic cases still need this analysis. Looked on 2026-12-26.
+- **Later papers opened:** [2412.01544](https://arxiv.org/abs/2412.01544)
+- **Note from the check:** Meets the "settled by" test for the spherical Newtonian case only.
 
 <a id="q0002"></a>
 ### Q0002 · Are relativistic star clusters stable against full, not just tiny, disturbances?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A cloud of stars held together only by its own gravity can sit in balance in general relativity. If you disturb such a spherical cloud slightly, does it stay close to that balance for all time under the full equations (the Einstein-Vlasov system)?
 - **In the authors' words:** "This observation is particularly exciting in view of the open problem of non-linear stability for the spherically symmetric Einstein-Vlasov system" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Motivations.
 - **What would settle it:** A proof of non-linear stability for a class of steady spherical solutions, or an explicit instability.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2305.02098 reviews stability results. 2612.29428 shows that certain minimisers are static solutions when compactness is small. No full non-linear stability proof for non-trivial steady states was found. Looked on 2026-12-26.
+- **Later papers opened:** [2305.02098](https://arxiv.org/abs/2305.02098), [2612.29428](https://arxiv.org/abs/2612.29428)
 
 <a id="q0011"></a>
 ### Q0011 · Does every region of space have a state whose natural clock is geometric?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A quantum state on a region defines its own internal flow of time, called modular flow. Recent entropy results assume that, for any region, some state has a flow that looks like a simple geometric motion on an initial surface and like a boost near the edge. Is that true for general quantum fields and general regions?
 - **In the authors' words:** "an important direction for future investigation would be to explore the validity of assumption" ... "determine further geometric constraints on the properties of the flow needed to produce a KMS state" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Geometric modular flow conjecture.
 - **What would settle it:** A proof of the geometric modular flow conjecture with precise conditions, or a region and field theory where it fails.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2607.20678 shows that on null slices, for a free massless field, a local modular flow is essentially unique, so the vacuum sector allows only the vacuum's. The spacelike claim remains open, says 2610.37904. Looked on 2026-12-26.
+- **Later papers opened:** [2607.20678](https://arxiv.org/abs/2607.20678), [2610.37904](https://arxiv.org/abs/2610.37904), [2403.18937](https://arxiv.org/abs/2403.18937)
 
 <a id="q0018"></a>
 ### Q0018 · Are massless particles in an expanding universe built from pairs of simpler objects?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In anti-de Sitter space, a theorem says that all massless particles are pairs of simpler objects called singletons. A version for de Sitter space, which resembles our accelerating universe, has been shown only for characters, which are summaries of the symmetry representations. Does it hold for the representations themselves?
 - **In the authors' words:** "an important open question is whether, and in what sense, it can be formulated at the level of" [2612.36103](https://arxiv.org/abs/2612.36103) (2026), Open questions and future directions.
 - **What would settle it:** An explicit construction of the tensor product of two de Sitter singleton modules and its decomposition into massless fields.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source 2612.36103 appeared on 22 December 2026 and proves the result for characters. No citing papers yet, and searches for singletons and the Flato-Fronsdal theorem found no module-level version. Looked on 2026-12-26.
+- **Later papers opened:** [2612.36103](https://arxiv.org/abs/2612.36103)
 
 <a id="q0058"></a>
 ### Q0058 · How much does the longest chain through random spacetime points vary?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension.
 - **In the authors' words:** "even though the exact value of $\beta_d$ is unknown, by knowing that it is smaller than one" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Proper times in Minkowski spacetimes.
 - **What would settle it:** A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found. Looked on 2026-12-26.
+- **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
+- **Note from the check:** Maths literature on random partial orders was only lightly searched.
 
 <a id="q0062"></a>
 ### Q0062 · Does counting points correctly also fix elapsed time in discrete spacetime?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A faithful match between a causal set and a smooth spacetime needs the number of points to track volume. It also needs the longest chains to track elapsed time. Given the right causal order and strong enough control of volume, does the second property follow automatically?
 - **In the authors' words:** "the strong volume control of (F2) may already constrain the longest-chain distances" ... "Whether (F2) implies (F3) is left to future work" [2607.05840](https://arxiv.org/abs/2607.05840) (2026), Well-Conditioned Embeddings.
 - **What would settle it:** A proof that the volume condition implies the time condition, or a configuration that satisfies one and breaks the other.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The July 2026 source 2607.05840 leaves this to future work. Neither of its two citing titles looks like an answer, and the one opened (2610.36695) assumes counting conditions. Looked on 2026-12-26.
+- **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840), [2610.36695](https://arxiv.org/abs/2610.36695)
 
 <a id="q0070"></a>
 ### Q0070 · Does the Page geometry have exactly one unstable direction?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The Page metric is a smooth closed four-dimensional solution of Einstein's equations that contributes to gravity's sum over histories. One unstable way of deforming it has been found, but only one type of deformation was searched. Is it the only one, which would make its contribution real and positive?
 - **In the authors' words:** "It would be interesting to show either analytically or numerically that there is a single unstable tensor mode in the geometry" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), Rotating black holes and the Page metric.
 - **What would settle it:** A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2412.19879 recomputes the known negative mode more precisely, and 2310.10109 proves the metric is unstable. Neither shows it is the only negative mode across all symmetry sectors. Looked on 2026-12-26.
+- **Later papers opened:** [2412.19879](https://arxiv.org/abs/2412.19879), [2310.10109](https://arxiv.org/abs/2310.10109), [2504.00900](https://arxiv.org/abs/2504.00900)
 
 <a id="q0077"></a>
 ### Q0077 · How do you add up infinitely many particles' effects on a black hole's entropy?

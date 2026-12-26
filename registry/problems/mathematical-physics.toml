@@ -12,9 +12,11 @@ year = 2023
 cites = 4
 settled_by = "A proof that the map has a fixed point for a stated class of models, or a counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2412.01544 proves steady states of the spherical Vlasov-Poisson system exist as fixed points of the mass-preserving algorithm. It says the flat axisymmetric and relativistic cases still need this analysis."
+looked = "2026-12-26"
+latest = ["2412.01544"]
+flag = "Meets the \"settled by\" test for the spherical Newtonian case only"
 
 [[problem]]
 id = "Q0002"
@@ -27,9 +29,10 @@ year = 2023
 cites = 4
 settled_by = "A proof of non-linear stability for a class of steady spherical solutions, or an explicit instability."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2305.02098 reviews stability results. 2612.29428 shows that certain minimisers are static solutions when compactness is small. No full non-linear stability proof for non-trivial steady states was found."
+looked = "2026-12-26"
+latest = ["2305.02098", "2612.29428"]
 
 [[problem]]
 id = "Q0011"
@@ -42,10 +45,11 @@ year = 2023
 cites = 197
 settled_by = "A proof of the geometric modular flow conjecture with precise conditions, or a region and field theory where it fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.20678 shows that on null slices, for a free massless field, a local modular flow is essentially unique, so the vacuum sector allows only the vacuum's. The spacelike claim remains open, says 2610.37904."
+looked = "2026-12-26"
 context_after = "determine further geometric constraints on the properties of the flow needed to produce a KMS state"
+latest = ["2607.20678", "2610.37904", "2403.18937"]
 
 [[problem]]
 id = "Q0018"
@@ -58,9 +62,10 @@ year = 2026
 cites = 0
 settled_by = "An explicit construction of the tensor product of two de Sitter singleton modules and its decomposition into massless fields."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2612.36103 appeared on 22 December 2026 and proves the result for characters. No citing papers yet, and searches for singletons and the Flato-Fronsdal theorem found no module-level version."
+looked = "2026-12-26"
+latest = ["2612.36103"]
 
 [[problem]]
 id = "Q0058"
@@ -73,9 +78,11 @@ year = 2024
 cites = 10
 settled_by = "A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found."
+looked = "2026-12-26"
+latest = ["2607.05840"]
+flag = "Maths literature on random partial orders was only lightly searched"
 
 [[problem]]
 id = "Q0062"
@@ -88,10 +95,11 @@ year = 2026
 cites = 2
 settled_by = "A proof that the volume condition implies the time condition, or a configuration that satisfies one and breaks the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The July 2026 source 2607.05840 leaves this to future work. Neither of its two citing titles looks like an answer, and the one opened (2610.36695) assumes counting conditions."
+looked = "2026-12-26"
 context = "the strong volume control of (F2) may already constrain the longest-chain distances"
+latest = ["2607.05840", "2610.36695"]
 
 [[problem]]
 id = "Q0070"
@@ -104,9 +112,10 @@ year = 2025
 cites = 37
 settled_by = "A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2412.19879 recomputes the known negative mode more precisely, and 2310.10109 proves the metric is unstable. Neither shows it is the only negative mode across all symmetry sectors."
+looked = "2026-12-26"
+latest = ["2412.19879", "2310.10109", "2504.00900"]
 
 [[problem]]
 id = "Q0077"

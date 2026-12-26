@@ -12,9 +12,10 @@ year = 2002
 cites = 320
 settled_by = "A consistent spacetime model for several interacting particles that reproduces the modified energy and momentum rules, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2105.12573 defines spacetime coordinates for a multi-particle system in which interactions are local. It covers a geometric construction, and no agreed spacetime for doubly special relativity was found."
+looked = "2026-12-26"
+latest = ["2105.12573"]
 
 [[problem]]
 id = "Q0013"
@@ -27,10 +28,12 @@ year = 2023
 cites = 197
 settled_by = "A model with only gravity and ordinary fields in which the clock variable and its algebra appear without being added."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2406.02116 builds the algebra with no added clock, using the rolling inflaton or an evaporating black hole. 2406.01669 does the same for inflation. General regions and empty de Sitter space are not covered."
+looked = "2026-12-26"
 context = "leads to the conclusion that there is an observer degree of freedom in the complementary subregion"
+latest = ["2406.02116", "2406.01669"]
+flag = "Meets the \"settled by\" test for special spacetimes, so narrow the question to general regions or exact de Sitter"
 
 [[problem]]
 id = "Q0014"
@@ -43,9 +46,10 @@ year = 2023
 cites = 165
 settled_by = "Finding the dominant stable solutions for a broad class of closed universes, and showing whether the state is normalisable."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Normalisation: with sphere slices in de Sitter the norm vanishes to all orders, but an observer makes it positive (2506.20547, 2601.20993). 2602.02682 and 2610.08596 disagree on how to normalise. Dominant geometries for general universes remain unknown."
+looked = "2026-12-26"
+latest = ["2506.20547", "2601.20993", "2602.02682", "2610.08596"]
 
 [[problem]]
 id = "Q0016"
@@ -58,9 +62,10 @@ year = 2026
 cites = 0
 settled_by = "Showing that a spin foam model has a well-defined refinement limit and computing its long-distance behaviour."
 also = ["2104.04394", "1703.09149"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched spin foam continuum and refinement papers. 2603.16999 calls the continuum limit a central open problem and proves a no-go result for some strong notions of it."
+looked = "2026-12-26"
+latest = ["2603.16999", "2612.40411"]
 
 [[problem]]
 id = "Q0017"
@@ -73,10 +78,11 @@ year = 2026
 cites = 0
 settled_by = "Identifying a regime where the model's correlations match those of a graviton, or showing that no such regime exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2612.40411 appeared on 24 December 2026 and has no citing papers. Searches for spin foams with Yang-Mills or asymptotic freedom found nothing later."
+looked = "2026-12-26"
 context = "follows the Yang--Mills dynamics, with the regular lattice as the background"
+latest = ["2612.40411"]
 
 [[problem]]
 id = "Q0019"
@@ -89,9 +95,10 @@ year = 2026
 cites = 0
 settled_by = "A full analysis of the free and interacting theory that shows a positive inner product, or finds an unavoidable negative-norm state."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2608.29594 gives reality conditions tied to an invariant norm for the single-particle supermultiplet. 2610.34475 has two versions unitary in the bosonic sector, with only possible (anti)unitarity with fermions. Unitarity of the interacting theory is unsettled."
+looked = "2026-12-26"
+latest = ["2608.29594", "2610.34475"]
 
 [[problem]]
 id = "Q0021"
@@ -104,10 +111,11 @@ year = 2019
 cites = 435
 settled_by = "Finding and measuring a coordinate-independent two-point quantity that shows, or rules out, local time behaviour."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for CDT time, correlators and proper time. 2612.33220 matches proper time to a stochastic time, but only for spatial universes in the two-dimensional generalised model. No local two-point test found."
+looked = "2026-12-26"
 context = "assumes the role of global, cosmological proper time"
+latest = ["2612.33220"]
 
 [[problem]]
 id = "Q0022"
@@ -120,9 +128,10 @@ year = 2019
 cites = 435
 settled_by = "Measuring its volume profile, dimension and curvature on larger simulations to see whether they approach a smooth geometry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2411.12668 finds gauge-field topology appears on thermalised CDT triangulations only in the de Sitter phase, which counts against the bifurcation phase being ordinary spacetime. No large-scale study of its own geometry found."
+looked = "2026-12-26"
+latest = ["2411.12668"]
 
 [[problem]]
 id = "Q0023"
@@ -135,9 +144,10 @@ year = 2024
 cites = 30
 settled_by = "Larger simulations near the phase boundaries that show scaling to zero block size with stable critical exponents, or its absence."
 also = ["1905.08669"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched CDT scaling and fixed points. 2411.02330 shows how to identify the ultraviolet limit with the functional method's, but no simulation found that confirms a continuum limit with stable exponents."
+looked = "2026-12-26"
+latest = ["2411.02330"]
 
 [[problem]]
 id = "Q0024"
@@ -150,10 +160,11 @@ year = 2024
 cites = 30
 settled_by = "A derived or measured map between the two scales, tested by both methods giving the same value for one physical quantity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2411.02330 uses a two-point function to define a correlation length and match the infrared and ultraviolet limits of CDT to those of the functional method. No quantity found on which both methods agree numerically."
+looked = "2026-12-26"
 context = "it is unclear to us if this can be directly compared to the corresponding critical exponent obtained using the FRG approach"
+latest = ["2411.02330"]
 
 [[problem]]
 id = "Q0026"
@@ -166,9 +177,10 @@ year = 2021
 cites = 644
 settled_by = "An explicit physical state whose large-scale geometry and small fluctuations match flat spacetime with gravitons."
 also = ["gr-qc/9710008"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for loop gravity vacuum, Minkowski and graviton states. Found new Fock-type representations (2606.28788) but no physical state shown to give flat spacetime with gravitons."
+looked = "2026-12-26"
+latest = ["2606.28788"]
 
 [[problem]]
 id = "Q0027"
@@ -181,9 +193,10 @@ year = 2021
 cites = 644
 settled_by = "Measuring quantities in the smooth limit that differ between full general covariance and a preferred slicing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched CDT foliation and Horava-Lifshitz papers. In 2+1 dimensions a version without slicing also gives a de Sitter universe (1307.5469), while 2212.11043 argues tuning is needed to reach general relativity. No 4D test found."
+looked = "2026-12-26"
+latest = ["1307.5469", "2212.11043"]
 
 [[problem]]
 id = "Q0030"
@@ -196,10 +209,11 @@ year = 2021
 cites = 345
 settled_by = "Constructing an operator for real spacetime gravity whose algebra matches the classical one, and showing how much freedom is left."
 also = ["gr-qc/9710008"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched constraint algebra and anomaly papers. An exact, anomaly-free quantisation exists only for the simpler Euclidean U(1)^3 model (2207.08302). None found for full Lorentzian gravity."
+looked = "2026-12-26"
 context_after = "these choices led to well-defined quantum constraints that could be imposed without anomalies"
+latest = ["2207.08302", "2207.08299"]
 
 [[problem]]
 id = "Q0031"
@@ -212,10 +226,11 @@ year = 2019
 cites = 284
 settled_by = "Finding a causal set wave operator in four dimensions with no growing modes, or proving that every one in the known family has them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched causal set d'Alembertians and stability. 2506.18745 builds a local operator that converges in flat spacetime but its abstract claims nothing on growing modes. 1403.1622 found evidence the original 4D operator is unstable."
+looked = "2026-12-26"
 context = "An infinite family of non-local d'Alembertians has been constructed by and shown to give the right continuum limit"
+latest = ["2506.18745", "1403.1622"]
 
 [[problem]]
 id = "Q0032"
@@ -228,10 +243,11 @@ year = 2019
 cites = 284
 settled_by = "A proof that the averaged discrete operator converges to the wave operator plus the curvature term in general spacetimes, or a counterexample."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The averaged operator tends to the wave operator minus R/2 in curved spacetime under conditions (1510.04656, 1510.04665). The averaged action gives Einstein-Hilbert plus a joint term for small curved diamonds (2007.13192). No general proof found."
+looked = "2026-12-26"
 context_after = "it can be used to find the discrete Ricci curvature and hence the action"
+latest = ["1510.04656", "1510.04665", "2007.13192"]
 
 [[problem]]
 id = "Q0034"
@@ -244,10 +260,11 @@ year = 2019
 cites = 284
 settled_by = "A dynamical rule, shown in simulations or analytically, that takes the discrete universe from one phase to the other."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched causal set phase transitions, sequential growth and quantum dynamics. 2603.25503 calls its quantum growth work only a step towards such a dynamics. No rule found that drives the change of phase."
+looked = "2026-12-26"
 context = "dominant causal sets satisfy some of the rudimentary features of early universe cosmology"
+latest = ["2603.25503", "2605.27514"]
 
 [[problem]]
 id = "Q0039"
@@ -260,9 +277,10 @@ year = 2023
 cites = 50
 settled_by = "Repeating the calculation with separate background and fluctuation couplings and comparing the fixed point and its exponents."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched essential schemes and fluctuation calculations. 2609.07829 finds the Reuter fixed point with a diffeomorphism-invariant flow, and 2607.06657 tests gauge dependence in an essential scheme. Neither abstract reports the separate-coupling test asked for."
+looked = "2026-12-26"
+latest = ["2609.07829", "2607.06657"]
 
 [[problem]]
 id = "Q0042"
@@ -275,10 +293,11 @@ year = 2024
 cites = 44
 settled_by = "An analytic explanation, or calculations with more couplings and different matter that keep or lose the planar shape."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched asymptotic safety landscapes and Wilson coefficients. The source 2405.08860 says the plane could be a universal feature. No explanation or wider test found, only four-fermion coefficients (2607.18398)."
+looked = "2026-12-26"
 context = "the entire landscape can be approximately embedded into a plane --- a non-trivial feature that has been observed before"
+latest = ["2405.08860", "2607.18398"]
 
 [[problem]]
 id = "Q0043"
@@ -291,10 +310,11 @@ year = 2023
 cites = 41
 settled_by = "A real-time calculation that includes the state-dependent terms on several backgrounds and shows whether the fixed point persists."
 also = ["2309.08258"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2502.05135 studies the real-time flow on de Sitter space and finds evidence of a fixed point for the most commonly used gauges. A comparison over several backgrounds and states was not found."
+looked = "2026-12-26"
 context = "an infinite family of interacting propagators for any given effective average action, indexed by a smooth function"
+latest = ["2502.05135", "2606.19321"]
 
 [[problem]]
 id = "Q0048"
@@ -307,9 +327,10 @@ year = 2021
 cites = 54
 settled_by = "Reconstructing the fundamental action from the fixed point well enough to show whether it ends at a finite number of derivatives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2206.10626 shows that reconstructing the bare action adds no non-local terms at quadratic order in curvature. 2605.11805 finds a matter form factor becomes local when the cutoff is removed. The full action is not known."
+looked = "2026-12-26"
+latest = ["2206.10626", "2605.11805"]
 
 [[problem]]
 id = "Q0049"
@@ -322,9 +343,10 @@ year = 2021
 cites = 54
 settled_by = "Showing that symmetry-breaking terms are always produced in asymptotically safe gravity with matter, or that an exact global symmetry survives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2110.09566 proves shift-symmetric scalar interactions form a closed set under the flow, so that symmetry can survive there. 2012.07868 finds evidence against Z_n symmetries with n above 4. Black hole and topology effects remain unsettled (2407.09595)."
+looked = "2026-12-26"
+latest = ["2110.09566", "2012.07868", "2407.09595"]
 
 [[problem]]
 id = "Q0050"
@@ -337,10 +359,11 @@ year = 2023
 cites = 84
 settled_by = "An action for general spacetimes whose static, spherical solutions are the proposed ones, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Covariant 4D actions now give some of these solutions: mimetic gravity (2212.04605), quasi-topological gravity for the quantum Oppenheimer-Snyder case (2509.00137) and dust models (2512.24960). 2401.15040 disputes the mimetic link, and none is derived from loop gravity."
+looked = "2026-12-26"
 context = "The question is whether there is a covariant action for the full theory"
+latest = ["2212.04605", "2509.00137", "2512.24960", "2401.15040"]
 
 [[problem]]
 id = "Q0055"
@@ -353,9 +376,10 @@ year = 1997
 cites = 922
 settled_by = "A prediction that depends on the number and can be measured, or a proof that it drops out of every physical result."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Immirzi parameter papers, including running (1402.4854) and black hole entropy. 2508.18324 claims to derive its value while 2612.40411 finds it drops out in one limit. No agreed answer."
+looked = "2026-12-26"
+latest = ["1402.4854", "2508.18324", "2612.40411"]
 
 [[problem]]
 id = "Q0056"
@@ -368,9 +392,11 @@ year = 1997
 cites = 922
 settled_by = "A generally covariant statistical mechanics that gives the known results as limits and yields black hole entropy without extra assumptions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched covariant statistical mechanics and thermal time. Found only partial or unrelated papers, and no framework that gives black hole entropy without extra assumptions."
+looked = "2026-12-26"
+latest = []
+flag = "Very broad: hard to say what would settle it"
 
 [[problem]]
 id = "Q0057"
@@ -383,9 +409,11 @@ year = 2024
 cites = 10
 settled_by = "A precise convergence theorem showing that causal sets approach a unique smooth spacetime, with clear conditions."
 also = ["2405.14059"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2607.05840 proves that two well-conditioned embeddings of one causal set are nearly isometric, with an explicit error that vanishes at high density, and that random sprinklings almost surely qualify. 2507.01907 proves a related probabilistic version."
+looked = "2026-12-26"
+latest = ["2607.05840", "2507.01907", "2503.01719"]
+flag = "Recent preprint, not independently checked. 2503.01719 shows one way of stating the conjecture is false, so the wording of the definition matters"
 
 [[problem]]
 id = "Q0059"
@@ -398,10 +426,11 @@ year = 2024
 cites = 6
 settled_by = "An exact asymptotic evaluation of the sum over two-layer sets just below the threshold, or an improved bound."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched layered-set suppression and papers citing the source. 2311.18238 completes the proof of suppression above an order-one multiple of the Planck scale. Nothing found that settles what happens below the bound."
+looked = "2026-12-26"
 context_after = "so two-layer causal sets are suppressed by a factor of order"
+latest = ["2311.18238"]
 
 [[problem]]
 id = "Q0061"
@@ -414,10 +443,12 @@ year = 2026
 cites = 0
 settled_by = "Larger simulations or a scaling argument that give the tube's shape and width as the interval grows."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched causal set geodesics and longest-path fluctuations. Nothing found beyond the November 2026 source, 2611.09056."
+looked = "2026-12-26"
 context_after = "Our results come from simulations; for example, in"
+latest = ["2611.09056"]
+flag = "Closely linked to Q0058: both concern longest paths among random points"
 
 [[problem]]
 id = "Q0064"
@@ -430,9 +461,10 @@ year = 2025
 cites = 102
 settled_by = "Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched JT closed universes, crunches and matrix models. 2505.20390 and 2611.03789 study non-perturbative or exact closed-universe states, but no all-orders two-point function near the crunch was found."
+looked = "2026-12-26"
+latest = ["2505.20390", "2611.03789"]
 
 [[problem]]
 id = "Q0066"
@@ -445,9 +477,10 @@ year = 2025
 cites = 102
 settled_by = "An exact calculation of the rank of the matrix of state overlaps with the observer included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2501.02632 estimates order exp(2 S0) for de Sitter JT gravity and leaves the exact size open. 2511.09624 recovers the area law for de Sitter by counting. No exact rank found."
+looked = "2026-12-26"
+latest = ["2501.02632", "2511.09624"]
 
 [[problem]]
 id = "Q0067"
@@ -460,9 +493,10 @@ year = 2026
 cites = 39
 settled_by = "An explicit calculation, in one controlled model, of the amplitudes with instantons included that satisfies all the positivity conditions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.32063 derives an axion bound from wormholes breaking into charged defects, but takes restored positivity from earlier work. No explicit check of all the positivity conditions with instantons was found."
+looked = "2026-12-26"
+latest = ["2609.32063"]
 
 [[problem]]
 id = "Q0069"
@@ -475,10 +509,11 @@ year = 2025
 cites = 37
 settled_by = "A derivation from a well-defined state space or real-time integral that says what quantity the sphere computes and accounts for its phase."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2412.14014 shows the phase cancels once an observer is included, and 2511.01400 finds a positive density with a black hole as observer. 2603.18068 shows only some observers work. What the phase means without one is unsettled."
+looked = "2026-12-26"
 context = "The phase of the gravitational path integral on"
+latest = ["2412.14014", "2511.01400", "2603.18068"]
 
 [[problem]]
 id = "Q0071"
@@ -491,9 +526,10 @@ year = 2025
 cites = 36
 settled_by = "A calculation in the exact dual matrix model that says what finite or infinite physical quantity the sphere represents."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2505.24633 quantises the closely related sine dilaton gravity and finds a finite sphere amplitude that matches a dual matrix integral. How this fits the infinite answer of the complex Liouville string was not explained in what I read."
+looked = "2026-12-26"
+latest = ["2505.24633"]
 
 [[problem]]
 id = "Q0072"
@@ -506,9 +542,10 @@ year = 2023
 cites = 34
 settled_by = "A controlled model of two-dimensional gravity with matter in which the narrow-wormhole contributions are finite and match a definite quantum system."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.30296 glues a wormhole with matter exactly at finite q in double-scaled SYK, with a closed-form weight for matter loops. It assumes Gaussian matter. No general physical cure for JT gravity with matter was found."
+looked = "2026-12-26"
+latest = ["2611.30296", "2509.01680", "2209.02131"]
 
 [[problem]]
 id = "Q0084"

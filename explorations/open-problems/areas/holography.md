@@ -7,42 +7,46 @@
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In holography, entropy is found by choosing a surface where the sum of area and quantum entropy is stationary. The entropy of a gravitating region can also be defined from its algebra of observables, meaning the set of things measurable there. What feature of these algebras forces the surface to be the stationary one?
 - **In the authors' words:** "it would be interesting to understand the extremization procedure in terms of some property of these von Neumann algebras" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Holographic applications.
 - **What would settle it:** A derivation of the quantum extremal surface rule in real time from properties of the gravitational algebras.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched gravitational algebras and extremal surfaces. 2512.04435 builds algebras for regions bounded by extremal surfaces, taking those surfaces as given. No derivation of extremality found. Looked on 2026-12-26.
+- **Later papers opened:** [2512.04435](https://arxiv.org/abs/2512.04435)
 
 <a id="q0065"></a>
 ### Q0065 · How does a hologram describe someone living inside it?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Holography describes a space with gravity using a theory on its boundary. That works well for measurements made from the edge. How does the boundary theory encode what a person inside sees, for example in a closed universe or behind a horizon?
 - **In the authors' words:** "Most notably, it is unclear how to holographically describe the experience of a bulk observer in generic settings" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Lessons for holography.
 - **What would settle it:** A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found. Looked on 2026-12-26.
+- **Later papers opened:** [2503.09681](https://arxiv.org/abs/2503.09681), [2512.17993](https://arxiv.org/abs/2512.17993)
 
 <a id="q0075"></a>
 ### Q0075 · How does gravity encode information in regions that change with time?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In holography, a region of space with gravity can hold information about a larger region called its entanglement wedge. This has been derived for general gravitating regions only when nothing changes with time. What is the right derivation in a changing spacetime?
 - **In the authors' words:** "An important direction for future work is the open problem of extending our methods to time-dependent settings" [2506.10064](https://arxiv.org/abs/2506.10064) (2025), Time Dependence.
 - **What would settle it:** A path integral derivation for time-dependent spacetimes that yields a definite wedge and the expected entropy inequalities.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.10684 proposes a path integral for gravitating regions. In a class of examples it gives the maximin surface, as the time-dependent proposal predicts. A general derivation is not claimed. Looked on 2026-12-26.
+- **Later papers opened:** [2609.10684](https://arxiv.org/abs/2609.10684), [2605.28958](https://arxiv.org/abs/2605.28958)
 
 <a id="q0076"></a>
 ### Q0076 · Can a protected state count reveal black holes surrounded by orbiting gas?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The superconformal index is a count of special states in a gauge theory that can be computed exactly and that also counts black holes. Fast-spinning black holes are thought to become a black hole plus a rotating cloud of gas, called a grey galaxy. Does the index at fixed rotation potential show this change?
 - **In the authors' words:** "It would be highly desirable to see an explicit phase transition in the superconformal index" [2602.05979](https://arxiv.org/abs/2602.05979) (2026), Discussion.
 - **What would settle it:** Evaluating the index at large size near the edge of its convergence region, or finding the matching geometries in imaginary time.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2502.01614 evaluates the index at small N and sees deviations from black hole entropy at unequal spins. 2501.17217 conjectures the large-N formula. Imaginary-time geometries for these states are still lacking, says 2602.05979. Looked on 2026-12-26.
+- **Later papers opened:** [2502.01614](https://arxiv.org/abs/2502.01614), [2501.17217](https://arxiv.org/abs/2501.17217), [2602.05979](https://arxiv.org/abs/2602.05979)
 
 <a id="q0078"></a>
 ### Q0078 · Can a four-dimensional calculation really capture an eleven-dimensional quantum correction?

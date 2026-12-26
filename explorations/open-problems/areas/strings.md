@@ -7,32 +7,37 @@
 <a id="q0038"></a>
 ### Q0038 · Do point-like branes stick together with exactly zero binding energy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** String theory needs groups of D0-branes, its point-like objects, to form bound states that weigh exactly the sum of their parts. The link to eleven-dimensional M-theory relies on this. Can it be proved for any number of them, including when the extra dimensions are curled up on a Calabi-Yau space?
 - **In the authors' words:** "the same is not true for the tower of D0-branes alone, since they could only form bound states at threshold" ... "proving that such bound states can be found is an interesting and difficult open problem by itself" [2212.03908](https://arxiv.org/abs/2212.03908) (2022), Preliminary considerations.
 - **What would settle it:** A proof that exactly the expected bound states exist for every number of D0-branes in the relevant setting.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A September 2026 OpenAI preprint claims a proof for every N in flat space (cited in 2611.09837). Earlier proofs covered small cases. I found no proof for branes on a curled-up Calabi-Yau space. Looked on 2026-12-26.
+- **Later papers opened:** [2611.09837](https://arxiv.org/abs/2611.09837), [2612.14822](https://arxiv.org/abs/2612.14822)
+- **Note from the check:** I opened the preprint on GitHub (openai/math). It is unrefereed and I did not check the proof. Consider keeping only the Calabi-Yau part.
 
 <a id="q0047"></a>
 ### Q0047 · Can string theory give a stable, realistic universe without low-energy supersymmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Supersymmetry pairs up particles and keeps string theory calculations under control, but we have not seen it. When it is broken at high energy, known string models tend to be unstable. Can one build a realistic universe that lasts long enough?
 - **In the authors' words:** "although a construction of realistic and (meta-) stable vacua is still an open problem" [2107.06897](https://arxiv.org/abs/2107.06897) (2021), Introduction.
 - **What would settle it:** An explicit string construction with broken supersymmetry, controlled corrections, a long lifetime and realistic particle content.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2504.19364 builds a perturbatively stable non-supersymmetric string model, but its vacuum has negative energy, so it is not our universe. No realistic, long-lived, controlled example found. Looked on 2026-12-26.
+- **Later papers opened:** [2504.19364](https://arxiv.org/abs/2504.19364)
 
 <a id="q0074"></a>
 ### Q0074 · Does string theory's state count match gravity's prediction for these black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** For some supersymmetric black holes, gravity in string theory predicts the entropy including its first logarithmic correction. In one theory with 24 supersymmetries (N=6), nobody has counted the string states directly. Does the count give the predicted correction for black holes carrying only NS-type charges?
 - **In the authors' words:** "In this case the microscopic result is not known" ... "gives the following prediction for the microscopic result in the limit" [2610.27073](https://arxiv.org/abs/2610.27073) (2026), Black holes carrying pure NSNS charges.
 - **What would settle it:** A direct count of the supersymmetric states in the asymmetric orbifold model, expanded at large charge and compared with the predicted coefficients.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.35619 counts states made of NS five-branes, monopoles, strings and momentum in the N=6 theory. The leading entropy and the logarithmic correction both match the gravity prediction. Looked on 2026-12-26.
+- **Later papers opened:** [2612.35619](https://arxiv.org/abs/2612.35619)
+- **Note from the check:** December 2026 preprint, not independently checked. It covers a special set of charges.
 
 <a id="q0106"></a>
 ### Q0106 · What does string theory say about entanglement beyond the first quantum correction?

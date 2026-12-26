@@ -12,10 +12,12 @@ year = 2022
 cites = 103
 settled_by = "A proof that exactly the expected bound states exist for every number of D0-branes in the relevant setting."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A September 2026 OpenAI preprint claims a proof for every N in flat space (cited in 2611.09837). Earlier proofs covered small cases. I found no proof for branes on a curled-up Calabi-Yau space."
+looked = "2026-12-26"
 context = "the same is not true for the tower of D0-branes alone, since they could only form bound states at threshold"
+latest = ["2611.09837", "2612.14822"]
+flag = "I opened the preprint on GitHub (openai/math). It is unrefereed and I did not check the proof. Consider keeping only the Calabi-Yau part"
 
 [[problem]]
 id = "Q0047"
@@ -28,9 +30,10 @@ year = 2021
 cites = 54
 settled_by = "An explicit string construction with broken supersymmetry, controlled corrections, a long lifetime and realistic particle content."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2504.19364 builds a perturbatively stable non-supersymmetric string model, but its vacuum has negative energy, so it is not our universe. No realistic, long-lived, controlled example found."
+looked = "2026-12-26"
+latest = ["2504.19364"]
 
 [[problem]]
 id = "Q0074"
@@ -43,10 +46,12 @@ year = 2026
 cites = 3
 settled_by = "A direct count of the supersymmetric states in the asymmetric orbifold model, expanded at large charge and compared with the predicted coefficients."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2612.35619 counts states made of NS five-branes, monopoles, strings and momentum in the N=6 theory. The leading entropy and the logarithmic correction both match the gravity prediction."
+looked = "2026-12-26"
 context_after = "gives the following prediction for the microscopic result in the limit"
+latest = ["2612.35619"]
+flag = "December 2026 preprint, not independently checked. It covers a special set of charges"
 
 [[problem]]
 id = "Q0106"

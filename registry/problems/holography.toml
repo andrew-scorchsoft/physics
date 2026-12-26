@@ -12,9 +12,10 @@ year = 2023
 cites = 197
 settled_by = "A derivation of the quantum extremal surface rule in real time from properties of the gravitational algebras."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched gravitational algebras and extremal surfaces. 2512.04435 builds algebras for regions bounded by extremal surfaces, taking those surfaces as given. No derivation of extremality found."
+looked = "2026-12-26"
+latest = ["2512.04435"]
 
 [[problem]]
 id = "Q0065"
@@ -27,9 +28,10 @@ year = 2025
 cites = 102
 settled_by = "A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found."
+looked = "2026-12-26"
+latest = ["2503.09681", "2512.17993"]
 
 [[problem]]
 id = "Q0075"
@@ -42,9 +44,10 @@ year = 2025
 cites = 17
 settled_by = "A path integral derivation for time-dependent spacetimes that yields a definite wedge and the expected entropy inequalities."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.10684 proposes a path integral for gravitating regions. In a class of examples it gives the maximin surface, as the time-dependent proposal predicts. A general derivation is not claimed."
+looked = "2026-12-26"
+latest = ["2609.10684", "2605.28958"]
 
 [[problem]]
 id = "Q0076"
@@ -57,9 +60,10 @@ year = 2026
 cites = 13
 settled_by = "Evaluating the index at large size near the edge of its convergence region, or finding the matching geometries in imaginary time."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2502.01614 evaluates the index at small N and sees deviations from black hole entropy at unequal spins. 2501.17217 conjectures the large-N formula. Imaginary-time geometries for these states are still lacking, says 2602.05979."
+looked = "2026-12-26"
+latest = ["2502.01614", "2501.17217", "2602.05979"]
 
 [[problem]]
 id = "Q0078"

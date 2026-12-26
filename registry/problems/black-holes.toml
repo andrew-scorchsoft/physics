@@ -12,9 +12,10 @@ year = 2023
 cites = 4
 settled_by = "A proof, or controlled high-resolution numerics, that a family of steady Einstein-Vlasov solutions converges to extremal Kerr, or an argument that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1803.11224 gives numerical evidence of a sequence approaching extremal Kerr, but predates the source. 2511.20567 finds the charged, spherical analogue and treats the rotating case as a possibility. No proof found."
+looked = "2026-12-26"
+latest = ["1803.11224", "2511.20567"]
 
 [[problem]]
 id = "Q0005"
@@ -27,9 +28,11 @@ year = 2023
 cites = 4
 settled_by = "An existence proof, or accurate numerical solutions, well away from the near-vacuum case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2202.10245 proves existence near Kerr only, and 2102.08170 has thick shells round a Schwarzschild hole for massless particles. No strongly self-gravitating axisymmetric solution with a black hole found."
+looked = "2026-12-26"
+latest = ["2202.10245", "2102.08170"]
+flag = "Spherical shells around a black hole are known, so the open part is the axisymmetric case"
 
 [[problem]]
 id = "Q0006"
@@ -42,10 +45,11 @@ year = 2023
 cites = 4
 settled_by = "Evolving slightly disturbed copies of these solutions at enough resolution, or a stability proof."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched axisymmetric Einstein-Vlasov evolution. 2010.15771 evolves non-stationary data. 2611.12831 presents a new three-dimensional code suited to the job, but its abstract reports no test of these rings."
+looked = "2026-12-26"
 context = "The highly compact solutions that were constructed in require very high resolution"
+latest = ["2010.15771", "2611.12831"]
 
 [[problem]]
 id = "Q0010"
@@ -58,9 +62,11 @@ year = 2023
 cites = 5
 settled_by = "A calculation with a physical short-distance cutoff that yields one quarter of the area for realistic fields, or a proof that another contribution is needed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched entanglement and black hole entropy papers since 2022. No calculation found that gives the exact factor of one quarter from entanglement alone for realistic fields."
+looked = "2026-12-26"
+latest = []
+flag = "The entanglement term depends on the cutoff and shifts Newton's constant, so the question needs a definite cutoff to be well posed"
 
 [[problem]]
 id = "Q0033"
@@ -73,10 +79,11 @@ year = 2019
 cites = 284
 settled_by = "Computing the entropy on causal sets scattered into a four-dimensional black hole spacetime and checking how it scales with area."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2008.07697 finds an area law for de Sitter horizons in 2D and 4D. For Schwarzschild, 2404.11670 counts horizon molecules, which is a different quantity. No entanglement entropy on a black hole causal set found."
+looked = "2026-12-26"
 context_after = "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy"
+latest = ["2008.07697", "2404.11670"]
 
 [[problem]]
 id = "Q0046"
@@ -89,9 +96,10 @@ year = 2025
 cites = 27
 settled_by = "A derivation of quantum black holes straight from the quantum effective action that either selects one scale choice or shows that none is right."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched scale identification. 2606.05507 proposes a self-consistent choice based on minimality and dimensional analysis. 2602.21285 shows that standard improvement recipes can fail. No principle that fixes the choice was found."
+looked = "2026-12-26"
+latest = ["2606.05507", "2602.21285"]
 
 [[problem]]
 id = "Q0051"
@@ -104,10 +112,11 @@ year = 2023
 cites = 84
 settled_by = "A calculation of the full evolution from collapse to final radiation, showing whether the final state is pure for distant observers."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2411.03125 argues that the black-to-white hole picture keeps information, and 2510.11921 uses islands on loop-inspired holes. Neither abstract reports a full collapse-to-radiation calculation with a pure final state."
+looked = "2026-12-26"
 context = "would not be that relevant for the issue of information loss and the S-matrix would be unitary"
+latest = ["2411.03125", "2510.11921"]
 
 [[problem]]
 id = "Q0052"
@@ -120,9 +129,10 @@ year = 2017
 cites = 209
 settled_by = "Building loop quantum gravity states that resemble a black hole and computing the emitted spectrum with matter included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Found many calculations on effective loop-inspired backgrounds, such as 2602.11828 and 2504.11998, which keep the thermal spectrum with altered rates. None derives the radiation from full loop quantum gravity states."
+looked = "2026-12-26"
+latest = ["2602.11828", "2504.11998"]
 
 [[problem]]
 id = "Q0073"
@@ -135,9 +145,10 @@ year = 2023
 cites = 34
 settled_by = "A derivation showing step by step how the geometric calculation equals the dimension of an explicit space of states."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched supersymmetric indices and BPS state counting. New work extends the saddles (2507.12650), but no step-by-step derivation found that links the smooth geometry to an exact, explicit list of states."
+looked = "2026-12-26"
+latest = ["2507.12650"]
 
 [[problem]]
 id = "Q0115"

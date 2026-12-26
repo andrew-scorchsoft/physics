@@ -12,10 +12,11 @@ year = 2023
 cites = 5
 settled_by = "A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2307.13743 fits supernova and microwave background data. Some variation before recombination reduces the Hubble tension, but the fluctuations favoured are smaller than typical in current models. No joint test of the S8 tension found."
+looked = "2026-12-26"
 context = "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other"
+latest = ["2307.13743"]
 
 [[problem]]
 id = "Q0035"
@@ -28,9 +29,10 @@ year = 2019
 cites = 284
 settled_by = "A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched fluctuating dark energy with spatial variation. 2307.13743 and 2304.03819 study fluctuations in time only, as far as their abstracts say. No covariant spatial model found."
+looked = "2026-12-26"
+latest = ["2307.13743", "2304.03819"]
 
 [[problem]]
 id = "Q0181"

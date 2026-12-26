@@ -7,23 +7,26 @@
 <a id="q0015"></a>
 ### Q0015 · At what energy, if any, would Einstein's relativity start to fail?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some approaches to quantum gravity suggest that high-energy light travels at a slightly different speed. Would such an effect set in only at the Planck scale, the natural energy of quantum gravity, or at a lower energy that is easier to reach?
 - **In the authors' words:** "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry" ... "Whether this happens effectively at an intermediate length/energy scale or at the fundamental QG scale is unclear and depends on the theoretical approach under consideration" [2312.00409](https://arxiv.org/abs/2312.00409) (2023), Theoretical challenges.
 - **What would settle it:** A derivation of the scale from a definite quantum gravity theory, checked against arrival times from distant bursts at different redshifts.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched recent time-delay limits. Found data searches but no derivation of the scale from a definite quantum gravity theory. Looked on 2026-12-26.
+- **Note from the check:** Two questions in one: a theory derivation and a data test.
 
 <a id="q0025"></a>
 ### Q0025 · Would spacetime having fewer dimensions at tiny scales leave a visible trace?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Several approaches to quantum gravity find that spacetime behaves as if it had about two dimensions, not four, at the smallest scales. Does this lead to any effect we could observe, for example in the early universe?
 - **In the authors' words:** "the phenomenological consequences of the dimensional reduction at the Planck scale are currently not known" [2604.05641](https://arxiv.org/abs/2604.05641) (2026), text.
 - **What would settle it:** A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1305.3153 derives a scale-invariant primordial spectrum from two dimensions at small scales. 1503.08794 tests a CDT-inspired version and finds it contradicts Planck and BICEP2 data. Both rely on assumed dispersion relations. Looked on 2026-12-26.
 - **Also named in:** [2111.05659](https://arxiv.org/abs/2111.05659)
+- **Later papers opened:** [1305.3153](https://arxiv.org/abs/1305.3153), [1503.08794](https://arxiv.org/abs/1503.08794)
+- **Note from the check:** The partial answers are older than the source.
 
 <a id="q0277"></a>
 ### Q0277 · Is there one formula for the Casimir force between a ball and a wall?

@@ -12,10 +12,11 @@ year = 2022
 cites = 118
 settled_by = "A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2402.00102 builds many finite-energy states with memory. 2612.31500 builds a separable space for gravitational modes where memory is not split into sectors. No no-go theorem or full scattering space found."
+looked = "2026-12-26"
 context_after = "Hilbert spaces with the desired properties for scattering theory"
+latest = ["2402.00102", "2612.31500", "2402.18637"]
 
 [[problem]]
 id = "Q0037"
@@ -28,9 +29,11 @@ year = 2022
 cites = 118
 settled_by = "A method that fixes a unique distribution for smeared nonlinear quantities such as the stress tensor, or an example where it is truly ambiguous."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1711.09477 finds the distribution by expanding the vacuum in eigenstates of the averaged operator, avoiding the moments. 1805.04281 gives explicit answers in two dimensions. No general four-dimensional uniqueness result found."
+looked = "2026-12-26"
+latest = ["1711.09477", "1805.04281", "1204.3570"]
+flag = "The partial answers are older than the source"
 
 [[problem]]
 id = "Q0044"
@@ -43,9 +46,11 @@ year = 2026
 cites = 0
 settled_by = "A proof that does not rely on weak coupling, or a unitary four-dimensional theory with scale but not conformal symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1402.6322 closes one loophole in the 4D argument, but a claimed full proof (1309.4095) was withdrawn by its authors. The December 2026 source 2612.09887 says it is still not established beyond perturbation theory."
+looked = "2026-12-26"
+latest = ["1402.6322", "1309.4095", "2612.09887"]
+flag = "INSPIRE lists 1309.4095 without showing it was withdrawn"
 
 [[problem]]
 id = "Q0060"
@@ -58,10 +63,11 @@ year = 2023
 cites = 5
 settled_by = "Computing both on large causal sets and comparing them with the known continuum result at the same order."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found."
+looked = "2026-12-26"
 context = "one sees that the series does not terminate, unlike the finite series of"
+latest = ["2611.38386"]
 
 [[problem]]
 id = "Q0099"

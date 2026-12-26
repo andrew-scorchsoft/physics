@@ -12,9 +12,10 @@ year = 2023
 cites = 5
 settled_by = "Computing the spectrum of ripples in this state for a realistic expansion history and comparing it with microwave background data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Sorkin-Johnston states with cosmology, power spectra and the microwave background. No computed spectrum compared with data was found since the source."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0053"
@@ -27,9 +28,10 @@ year = 2020
 cites = 69
 settled_by = "A classification of the allowed quantisations showing whether all of them bounce, or which principle removes those that do not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2304.05426 reviews robust singularity resolution in loop quantum cosmology, and 2405.12296 finds a bounce in three versions of the quantisation. No classification of all allowed quantisations was found."
+looked = "2026-12-26"
+latest = ["2304.05426", "2405.12296"]
 
 [[problem]]
 id = "Q0054"
@@ -42,9 +44,10 @@ year = 2021
 cites = 29
 settled_by = "Deriving the cosmological equations from states of the full theory with controlled errors, all the way through the high-density phase."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A bounce appears in the one-vertex model of quantum-reduced loop gravity (2604.00999), and a spin foam model on two hypercubes resembles one (2402.07984). Neither is the full theory with controlled errors."
+looked = "2026-12-26"
+latest = ["2604.00999", "2402.07984"]
 
 [[problem]]
 id = "Q0216"

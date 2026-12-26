@@ -12,10 +12,12 @@ year = 2023
 cites = 127
 settled_by = "A derivation of the scale from a definite quantum gravity theory, checked against arrival times from distant bursts at different redshifts."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched recent time-delay limits. Found data searches but no derivation of the scale from a definite quantum gravity theory."
+looked = "2026-12-26"
 context = "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry"
+latest = []
+flag = "Two questions in one: a theory derivation and a data test"
 
 [[problem]]
 id = "Q0025"
@@ -28,9 +30,11 @@ year = 2026
 cites = 5
 settled_by = "A derived, numerical prediction for an observable quantity that depends on the shrinking dimension, then a comparison with data."
 also = ["2111.05659"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1305.3153 derives a scale-invariant primordial spectrum from two dimensions at small scales. 1503.08794 tests a CDT-inspired version and finds it contradicts Planck and BICEP2 data. Both rely on assumed dispersion relations."
+looked = "2026-12-26"
+latest = ["1305.3153", "1503.08794"]
+flag = "The partial answers are older than the source"
 
 [[problem]]
 id = "Q0277"

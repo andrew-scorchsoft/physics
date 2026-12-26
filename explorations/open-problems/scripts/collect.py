@@ -1,6 +1,7 @@
 """Check the picked problems against the authors' own sentences and write registry/problems/*.toml.
 
-Usage: python collect.py HITS.jsonl PICKS_DIR
+Usage: python collect.py HITS.jsonl PICKS_DIR [CHECKED_DIR]
+CHECKED_DIR holds what the agents who looked for later answers found, one JSON object per line, matched by id.
 Each pick names a sentence by its paper and number, and gives a run of words from it. If those words aren't in the paper, the pick is refused."""
 import json, re, sys
 from pathlib import Path
@@ -34,6 +35,11 @@ for f in sorted(Path(sys.argv[2]).glob("*.jsonl")):
         seen.add((a, d["title"])); i = old.get((a, d["title"]))
         if not i: n += 1; i = f"Q{n:04d}"
         rows.append(dict(id=i, title=d["title"], question=d["question"], quote=tidy(d["quote"]), paper=a, where=h["where"][:80] if len(re.findall(r"[A-Za-z]{3,}", h["where"])) else "text", year=int(p["year"] or 0), cites=p["cites"], settled_by=d["settled_by"], also=[x for x in d.get("also", []) if x != a], state=d.get("state", "unclear"), state_note=d.get("state_note", "Later papers not checked yet."), looked=d.get("looked", "not yet"), area=d["area"], **({"context" if c in " ".join(norm(h["before"])) else "context_after": tidy(d["context"])} if c else {})))
+found = {(d := json.loads(l))["id"]: d for f in sorted(Path(sys.argv[3]).glob("*.jsonl")) for l in f.read_text().splitlines() if l.strip()} if len(sys.argv) > 3 else {}
+for r in rows:
+    if r["id"] in found:
+        d = found[r["id"]]; r.update(state=d["state"], state_note=d["state_note"], looked=d.get("looked", "2026-12-26"), latest=d.get("latest", []))
+        if d.get("flag"): r["flag"] = d["flag"]
 for a, name in AREAS.items():
     g = sorted((r for r in rows if r["area"] == a), key=lambda r: r["id"])
     if g: (ROOT / f"registry/problems/{a}.toml").write_text(f"[area]\nname = {q(name)}\n" + "".join("\n[[problem]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in r.items() if k != "area") for r in g))

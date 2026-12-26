@@ -7,92 +7,102 @@
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Take a sequence of steady, rapidly spinning rings of matter that get more and more compact. Can the sequence end exactly at an extremal Kerr black hole, one spinning as fast as is allowed? Numerical work with collisionless matter hints that it can.
 - **In the authors' words:** "A central open problem is whether or not a quasistationary transition to an extremal black hole is possible" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Highly relativistic solutions.
 - **What would settle it:** A proof, or controlled high-resolution numerics, that a family of steady Einstein-Vlasov solutions converges to extremal Kerr, or an argument that none can.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1803.11224 gives numerical evidence of a sequence approaching extremal Kerr, but predates the source. 2511.20567 finds the charged, spherical analogue and treats the rotating case as a possibility. No proof found. Looked on 2026-12-26.
+- **Later papers opened:** [1803.11224](https://arxiv.org/abs/1803.11224), [2511.20567](https://arxiv.org/abs/2511.20567)
 
 <a id="q0005"></a>
 ### Q0005 · Do steady solutions exist for heavy matter orbiting a black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** We can prove that a small amount of collisionless matter, such as stars, can sit in a steady arrangement around a black hole. Do steady, axially symmetric solutions also exist when the matter is heavy enough to change the spacetime strongly?
 - **In the authors' words:** "it remains an open problem to find general axially symmetric self-gravitating solutions of the Einstein-Vlasov system with a central black hole" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Regular solutions about central black holes.
 - **What would settle it:** An existence proof, or accurate numerical solutions, well away from the near-vacuum case.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2202.10245 proves existence near Kerr only, and 2102.08170 has thick shells round a Schwarzschild hole for massless particles. No strongly self-gravitating axisymmetric solution with a black hole found. Looked on 2026-12-26.
+- **Later papers opened:** [2202.10245](https://arxiv.org/abs/2202.10245), [2102.08170](https://arxiv.org/abs/2102.08170)
+- **Note from the check:** Spherical shells around a black hole are known, so the open part is the axisymmetric case.
 
 <a id="q0006"></a>
 ### Q0006 · Are extremely compact rings of spinning matter stable?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Computers have found steady, very compact, fast-spinning rings of collisionless matter in general relativity. If you nudge one, does it settle, fly apart or collapse to a black hole?
 - **In the authors' words:** "The highly compact solutions that were constructed in require very high resolution" ... "It is an outstanding problem to determine whether or not these solutions are stable" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Remarks on the evolution problem.
 - **What would settle it:** Evolving slightly disturbed copies of these solutions at enough resolution, or a stability proof.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched axisymmetric Einstein-Vlasov evolution. 2010.15771 evolves non-stationary data. 2611.12831 presents a new three-dimensional code suited to the job, but its abstract reports no test of these rings. Looked on 2026-12-26.
+- **Later papers opened:** [2010.15771](https://arxiv.org/abs/2010.15771), [2611.12831](https://arxiv.org/abs/2611.12831)
 
 <a id="q0010"></a>
 ### Q0010 · Is a horizon's entropy entirely due to quantum entanglement?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Black hole and cosmic horizons carry an entropy proportional to their area. Quantum fields on either side of a horizon are entangled, which also gives an area law. Does entanglement of all fields account for the whole entropy, with the exact factor of one quarter?
 - **In the authors' words:** "Whether or not the entanglement entropy of all fields in nature turns out to be the full story of horizon entropy remains to be seen" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), Entanglement Entropy.
 - **What would settle it:** A calculation with a physical short-distance cutoff that yields one quarter of the area for realistic fields, or a proof that another contribution is needed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched entanglement and black hole entropy papers since 2022. No calculation found that gives the exact factor of one quarter from entanglement alone for realistic fields. Looked on 2026-12-26.
+- **Note from the check:** The entanglement term depends on the cutoff and shifts Newton's constant, so the question needs a definite cutoff to be well posed.
 
 <a id="q0033"></a>
 ### Q0033 · Does a discrete spacetime give black holes the right entanglement entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In causal set theory, the entanglement of a quantum field across a boundary can be computed on a random web of points. With a suitable cutoff it follows an area law in simple spacetimes. Does the same method give an area law for a real black hole horizon?
 - **In the authors' words:** "Extending the above calculation to actual black hole spacetimes is an important open problem" ... "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), Entanglement entropy.
 - **What would settle it:** Computing the entropy on causal sets scattered into a four-dimensional black hole spacetime and checking how it scales with area.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2008.07697 finds an area law for de Sitter horizons in 2D and 4D. For Schwarzschild, 2404.11670 counts horizon molecules, which is a different quantity. No entanglement entropy on a black hole causal set found. Looked on 2026-12-26.
+- **Later papers opened:** [2008.07697](https://arxiv.org/abs/2008.07697), [2404.11670](https://arxiv.org/abs/2404.11670)
 
 <a id="q0046"></a>
 ### Q0046 · Which length sets the strength of gravity inside a quantum black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In asymptotic safety, gravity's strength depends on scale. To build black hole models, people swap that scale for a distance or a curvature, but the choice is not unique and changes the result. Is there a principle that fixes it?
 - **In the authors' words:** "A central open issue is the identification of the RG scale in curved spacetimes, which is not unique and may influence physical predictions" [2510.14552](https://arxiv.org/abs/2510.14552) (2025), Conclusions.
 - **What would settle it:** A derivation of quantum black holes straight from the quantum effective action that either selects one scale choice or shows that none is right.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched scale identification. 2606.05507 proposes a self-consistent choice based on minimality and dimensional analysis. 2602.21285 shows that standard improvement recipes can fail. No principle that fixes the choice was found. Looked on 2026-12-26.
+- **Later papers opened:** [2606.05507](https://arxiv.org/abs/2606.05507), [2602.21285](https://arxiv.org/abs/2602.21285)
 
 <a id="q0051"></a>
 ### Q0051 · Does loop quantum gravity preserve information when a black hole evaporates?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In loop quantum gravity the black hole singularity is replaced by a quantum region that spacetime may pass through. Does all the information that fell in come back out through it, so that the whole process can be run in reverse?
 - **In the authors' words:** "would not be that relevant for the issue of information loss and the S-matrix would be unitary" ... "Although the consensus in LQG favors this possibility, this issue is open" [2301.01309](https://arxiv.org/abs/2301.01309) (2023), Discussion.
 - **What would settle it:** A calculation of the full evolution from collapse to final radiation, showing whether the final state is pure for distant observers.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2411.03125 argues that the black-to-white hole picture keeps information, and 2510.11921 uses islands on loop-inspired holes. Neither abstract reports a full collapse-to-radiation calculation with a pure final state. Looked on 2026-12-26.
+- **Later papers opened:** [2411.03125](https://arxiv.org/abs/2411.03125), [2510.11921](https://arxiv.org/abs/2510.11921)
 
 <a id="q0052"></a>
 ### Q0052 · Can loop quantum gravity derive the glow of black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Hawking showed that black holes give off heat using quantum fields on a smooth, fixed spacetime. Loop quantum gravity says spacetime itself is grainy. Can its full equations reproduce Hawking's radiation, and do they predict any change to it?
 - **In the authors' words:** "The derivation of Hawking radiation from first principles in LQG remains an open problem" [1703.09149](https://arxiv.org/abs/1703.09149) (2017), Hawking radiation.
 - **What would settle it:** Building loop quantum gravity states that resemble a black hole and computing the emitted spectrum with matter included.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Found many calculations on effective loop-inspired backgrounds, such as 2602.11828 and 2504.11998, which keep the thermal spectrum with altered rates. None derives the radiation from full loop quantum gravity states. Looked on 2026-12-26.
+- **Later papers opened:** [2602.11828](https://arxiv.org/abs/2602.11828), [2504.11998](https://arxiv.org/abs/2504.11998)
 
 <a id="q0073"></a>
 ### Q0073 · Why does a smooth geometry know how many states a black hole has?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The Gibbons-Hawking recipe finds black hole entropy by evaluating gravity on a smooth geometry in imaginary time. For some supersymmetric black holes it gives exact whole numbers of states, yet no states are ever listed. Why does it work?
 - **In the authors' words:** "why the Gibbons-Hawking prescription yields an actual count over states is unclear" [2307.13051](https://arxiv.org/abs/2307.13051) (2023), Discussion.
 - **What would settle it:** A derivation showing step by step how the geometric calculation equals the dimension of an explicit space of states.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched supersymmetric indices and BPS state counting. New work extends the saddles (2507.12650), but no step-by-step derivation found that links the smooth geometry to an exact, explicit list of states. Looked on 2026-12-26.
+- **Later papers opened:** [2507.12650](https://arxiv.org/abs/2507.12650)
 
 <a id="q0115"></a>
 ### Q0115 · Does one unique quantum state describe a self-dual black hole?

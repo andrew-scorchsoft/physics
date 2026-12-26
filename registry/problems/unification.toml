@@ -12,10 +12,11 @@ year = 2026
 cites = 0
 settled_by = "Calculations of these shifts that agree across methods, gauges and approximations with the full Standard Model matter content."
 also = ["0912.0208"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2510.09572 reports that gravity anti-screens Yukawa couplings at next-to-leading order, resolving earlier unclear results. 2612.31072 still uses a heuristic parametrisation of the shifts. No cross-method agreement found, especially for scalar couplings."
+looked = "2026-12-26"
 context = "those for the Yukawa couplings only moderately, unless they arise from a fine-tuned cancellation"
+latest = ["2510.09572", "2612.31072"]
 
 [[problem]]
 id = "Q0040"
@@ -28,10 +29,11 @@ year = 2024
 cites = 44
 settled_by = "A proof that general consistency rules leave only string theory's set, or a consistent quantum gravity whose low-energy theory lies outside it."
 also = ["2107.06897"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Agreement with string theory has been tested in some highly supersymmetric or high-dimensional cases, for example bounds in six dimensions (2411.19155). 2612.25350 finds asymptotic safety breaks a swampland rule. No general proof found."
+looked = "2026-12-26"
 context_after = "According to the String Lamppost Principle, all such"
+latest = ["2411.19155", "2612.25350"]
 
 [[problem]]
 id = "Q0045"
@@ -44,10 +46,11 @@ year = 2026
 cites = 0
 settled_by = "A version of the argument built from observables that are well defined with gravity, or an example where gravity evades it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.03563 finds that gravity can complete the abelian gauge coupling at high energy for some gauge and regulator choices. The unitarity argument has not been extended to include gravity, as far as I found."
+looked = "2026-12-26"
 context = "its two-point function computed in a fixed gauge for the metric fluctuations is not required to have a positive spectral function"
+latest = ["2508.03563", "2612.09887"]
 
 [[problem]]
 id = "Q0068"
@@ -60,10 +63,11 @@ year = 2026
 cites = 39
 settled_by = "Building wormhole solutions with Standard Model fields switched on and checking whether the positivity problem persists at that scale."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched axion wormholes and the QCD axion among papers citing the source. No wormhole solutions with Standard Model fields switched on were found."
+looked = "2026-12-26"
 context = "The relevant Yang-Mills instantons would then be small and weakly coupled"
+latest = []
 
 [[problem]]
 id = "Q0143"

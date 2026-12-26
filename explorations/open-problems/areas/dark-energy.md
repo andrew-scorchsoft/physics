@@ -7,22 +7,24 @@
 <a id="q0009"></a>
 ### Q0009 · Can randomly varying dark energy ease two cosmic mismatches at once?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Causal set theory suggests that dark energy fluctuates randomly over cosmic history. Can such a model reduce both the disagreement over the expansion rate (the Hubble tension) and the disagreement over how clumpy matter is (the S8 tension) without worsening either?
 - **In the authors' words:** "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other" ... "Therefore it would be very interesting to see if Everpresent $\Lambda$ can alleviate both at the same time" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), The S_8 (or _8) Tension.
 - **What would settle it:** A full statistical fit of fluctuating dark energy histories to microwave background, supernova, galaxy and lensing data.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2307.13743 fits supernova and microwave background data. Some variation before recombination reduces the Hubble tension, but the fluctuations favoured are smaller than typical in current models. No joint test of the S8 tension found. Looked on 2026-12-26.
+- **Later papers opened:** [2307.13743](https://arxiv.org/abs/2307.13743)
 
 <a id="q0035"></a>
 ### Q0035 · Can randomly fluctuating dark energy vary from place to place consistently?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Causal set theory predicts a dark energy that varies randomly in time with about the observed size. A realistic model must also let it vary in space without spoiling the smooth microwave background. How can that be built in systematically?
 - **In the authors' words:** "incorporating inhomogeneities into the dynamics in a systematic way remains an important open question" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), The 1987 prediction for.
 - **What would settle it:** A covariant model of dark energy that fluctuates in space and time, with predictions compatible with microwave background data.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched fluctuating dark energy with spatial variation. 2307.13743 and 2304.03819 study fluctuations in time only, as far as their abstracts say. No covariant spatial model found. Looked on 2026-12-26.
+- **Later papers opened:** [2307.13743](https://arxiv.org/abs/2307.13743), [2304.03819](https://arxiv.org/abs/2304.03819)
 
 <a id="q0181"></a>
 ### Q0181 · Does everything fall at the same rate in the dark bubble universe?

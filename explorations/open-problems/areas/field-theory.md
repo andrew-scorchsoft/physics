@@ -7,42 +7,48 @@
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Collisions in gravity give off endless very soft gravitons, which break the usual mathematical space of incoming and outgoing states. The authors argue that no satisfactory replacement exists, but they have not proved it. Can the claim be proved, or is there a space that works?
 - **In the authors' words:** "We certainly have not proven that no such choice could work" ... "Hilbert spaces with the desired properties for scattering theory" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Non-Faddeev-Kulish representations.
 - **What would settle it:** A no-go theorem covering all choices of measure and memory space, or an explicit construction that meets the requirements.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2402.00102 builds many finite-energy states with memory. 2612.31500 builds a separable space for gravitational modes where memory is not split into sectors. No no-go theorem or full scattering space found. Looked on 2026-12-26.
+- **Later papers opened:** [2402.00102](https://arxiv.org/abs/2402.00102), [2612.31500](https://arxiv.org/abs/2612.31500), [2402.18637](https://arxiv.org/abs/2402.18637)
 
 <a id="q0037"></a>
 ### Q0037 · What are the odds of each result when measuring a quantum field's energy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** For simple measurements of a free quantum field, knowing all the averages fixes the probability of each result. For quantities such as energy density the averages grow too fast for the usual theorem to apply. How are the probabilities then determined?
 - **In the authors' words:** "Determining the probability distribution for general, nonlinear observables remains an open problem" [2203.14334](https://arxiv.org/abs/2203.14334) (2022), Algebraic scattering theory.
 - **What would settle it:** A method that fixes a unique distribution for smeared nonlinear quantities such as the stress tensor, or an example where it is truly ambiguous.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1711.09477 finds the distribution by expanding the vacuum in eigenstates of the averaged operator, avoiding the moments. 1805.04281 gives explicit answers in two dimensions. No general four-dimensional uniqueness result found. Looked on 2026-12-26.
+- **Later papers opened:** [1711.09477](https://arxiv.org/abs/1711.09477), [1805.04281](https://arxiv.org/abs/1805.04281), [1204.3570](https://arxiv.org/abs/1204.3570)
+- **Note from the check:** The partial answers are older than the source.
 
 <a id="q0044"></a>
 ### Q0044 · In four dimensions, does scale symmetry always bring conformal symmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A theory that looks the same at every zoom level often has a larger symmetry, called conformal symmetry, which preserves angles. In two dimensions this is proved under standard conditions. Is it always true in four dimensions for theories with sensible probabilities, even when interactions are strong?
 - **In the authors' words:** "it has not been established nonperturbatively that scale invariance implies conformal invariance in a unitary theory" [2612.09887](https://arxiv.org/abs/2612.09887) (2026), Spectral representation and the main theorem.
 - **What would settle it:** A proof that does not rely on weak coupling, or a unitary four-dimensional theory with scale but not conformal symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1402.6322 closes one loophole in the 4D argument, but a claimed full proof (1309.4095) was withdrawn by its authors. The December 2026 source 2612.09887 says it is still not established beyond perturbation theory. Looked on 2026-12-26.
+- **Later papers opened:** [1402.6322](https://arxiv.org/abs/1402.6322), [1309.4095](https://arxiv.org/abs/1309.4095), [2612.09887](https://arxiv.org/abs/2612.09887)
+- **Note from the check:** INSPIRE lists 1309.4095 without showing it was withdrawn.
 
 <a id="q0060"></a>
 ### Q0060 · What is the right way to compute interactions on discrete spacetime?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** On a causal set, a discrete version of spacetime, there are two natural formulas for how an interacting quantum field at one point relates to another. One is a finite series and the other is infinite. Which one matches ordinary quantum field theory in the smooth limit?
 - **In the authors' words:** "one sees that the series does not terminate, unlike the finite series of" ... "Let us leave the question of which object is the correct one for future investigations" [2306.12484](https://arxiv.org/abs/2306.12484) (2023), Interacting 2-point function.
 - **What would settle it:** Computing both on large causal sets and comparing them with the known continuum result at the same order.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.38386 proves several causal set field theory approaches are equivalent on a fixed causal set. No comparison of the two formulas with the continuum result at the same order was found. Looked on 2026-12-26.
+- **Later papers opened:** [2611.38386](https://arxiv.org/abs/2611.38386)
 
 <a id="q0099"></a>
 ### Q0099 · How entangled is a quantum theory once its smallest scales are deformed?

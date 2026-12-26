@@ -73,7 +73,7 @@ if __name__ == "__main__":
         if only and area not in only: continue
         for w in words:
             for extra, sort, n, era in PICKS:
-                for h in (ask(f't "{w}" and {extra}', n, sort) or ask(f'abs "{w}" and {extra} and primarch hep-th or abs "{w}" and {extra} and primarch gr-qc', n, sort)):
+                for h in (ask(f't "{w}" and {extra}', n, sort) or ask(f'abstracts.value:"{w}" and {extra} and primarch hep-th', n, sort)):
                     m = h["metadata"]
                     if not m.get("arxiv_eprints"): continue
                     a = m["arxiv_eprints"][0]["value"]
