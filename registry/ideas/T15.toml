@@ -315,6 +315,7 @@ settled = true
 
 [[idea]]
 id = "T15-25"
+status = "active"
 title = "Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?"
 claim = "The published GW250114 ringdown limit on the scalar Gauss-Bonnet coupling is weaker than the value at which infrared causality puts the theory's cut-off below the ringdown frequency. So the limit excludes only models that had already stopped being valid."
 why = "It says whether today's black hole spectroscopy tests a real rival to general relativity or only an inconsistent one."
@@ -540,6 +541,7 @@ settled = true
 
 [[idea]]
 id = "T15-45"
+status = "active"
 title = "Does a clean ringdown already rule out sharp area steps?"
 claim = "If black hole area comes in equal steps of 8 pi Planck areas and absorption lines are narrower than their spacing, the horizon must return a delayed pulse about 25 GM/c^3 after merger. The published GW250114 residual is small enough to exclude the first pulse, so either steps are smaller or lines overlap."
 why = "A moonshot. It would turn a famous idea from quantum gravity into something one loud event can reject."
@@ -579,6 +581,7 @@ scorer_notes = ["Loop-induced matter coupling depends on the cut-off, and causal
 
 [[idea]]
 id = "T15-48"
+status = "active"
 title = "When does the lightest merger beat the loudest one?"
 claim = "For quartic-curvature corrections with a fixed length scale, the published inspiral limits from binaries of total mass under 10 suns are stronger than any 5% ringdown measurement of a 60-solar-mass remnant. Ringdown would need better than 0.01% precision to compete."
 why = "It tells observers where consistent corrections to gravity would show first, and stops effort going to the wrong events."

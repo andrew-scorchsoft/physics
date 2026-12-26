@@ -495,7 +495,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 310 | 63 | [T12-24 · Is the second law blind to the sign that causality fixes?](explorations/thousand-directions/territories/T12.md#t12-24) | Quick win | Not started |
 | 311 | 63 | [T12-39 · Does a magnetic remnant need a right-handed neutrino to stay unitary?](explorations/thousand-directions/territories/T12.md#t12-39) | Quick win | Not started |
 | 312 | 63 | [T13-32 · Causality lets kinetic screening work only if the theory fails at galaxy-sized scales or larger](explorations/thousand-directions/territories/T13.md#t13-32) | Quick win | Not started |
-| 313 | 63 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](explorations/thousand-directions/territories/T15.md#t15-25) | Quick win | Not started |
+| 313 | 63 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](explorations/thousand-directions/territories/T15.md#t15-25) | Quick win | Active |
 | 314 | 63 | [T15-49 · Does the second law limit how much entropy matter can carry?](explorations/thousand-directions/territories/T15.md#t15-49) | Quick win | Not started |
 | 315 | 63 | [T17-27 · A composite graviton with tiny mass must look enormous](explorations/thousand-directions/territories/T17.md#t17-27) | Quick win | Not started |
 | 316 | 63 | [T06-05 · Five-dimensional static tides: does hidden symmetry protect the horizon even without supergravity?](explorations/thousand-directions/territories/T06.md#t06-05) | Core bet | Not started |
@@ -565,7 +565,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 380 | 62 | [T13-42 · Hidden companions can imitate every wide-binary gravity anomaly seen so far](explorations/thousand-directions/territories/T13.md#t13-42) | Core bet | Not started |
 | 381 | 62 | [T14-11 · Does finite action really pick a smooth beginning?](explorations/thousand-directions/territories/T14.md#t14-11) | Core bet | Not started |
 | 382 | 62 | [T15-40 · Can stars plus QCD show that the strong force's vacuum energy gravitates?](explorations/thousand-directions/territories/T15.md#t15-40) | Quick win | Not started |
-| 383 | 62 | [T15-48 · When does the lightest merger beat the loudest one?](explorations/thousand-directions/territories/T15.md#t15-48) | Quick win | Not started |
+| 383 | 62 | [T15-48 · When does the lightest merger beat the loudest one?](explorations/thousand-directions/territories/T15.md#t15-48) | Quick win | Active |
 | 384 | 62 | [T16-09 · Antihydrogen measurements add nothing new to the simplest theory of broken symmetry](explorations/thousand-directions/territories/T16.md#t16-09) | Core bet | Not started |
 | 385 | 62 | [T17-14 · Does four-U(1) gravity spread extra waves when matter spins?](explorations/thousand-directions/territories/T17.md#t17-14) | Quick win | Not started |
 | 386 | 62 | [T17-45 · Can the shape of seven extra dimensions match three measured force strengths?](explorations/thousand-directions/territories/T17.md#t17-45) | Quick win | Not started |
@@ -593,7 +593,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 408 | 61 | [T01-16 · How much can a light dilaton loosen the Gauss-Bonnet causality limit?](explorations/thousand-directions/territories/T01.md#t01-16) | Core bet | Not started |
 | 409 | 61 | [T03-11 · Stress-test the new strengthened null energy bound on free fields](explorations/thousand-directions/territories/T03.md#t03-11) | Core bet | Not started |
 | 410 | 61 | [T04-03 · Can gravity really predict the top mass? Test the ratio, not the numbers](explorations/thousand-directions/territories/T04.md#t04-03) | Quick win | Not started |
-| 411 | 61 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](explorations/thousand-directions/territories/T05.md#t05-16) | Quick win | Not started |
+| 411 | 61 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](explorations/thousand-directions/territories/T05.md#t05-16) | Quick win | Active |
 | 412 | 61 | [T07-52 · Can non-invertible selection rules keep the Higgs light in a 4D GUT?](explorations/thousand-directions/territories/T07.md#t07-52) | Core bet | Not started |
 | 413 | 61 | [T09-38 · Audit asymptotically safe Standard Model extensions with the a-theorem](explorations/thousand-directions/territories/T09.md#t09-38) | Quick win | Not started |
 | 414 | 61 | [T12-21 · Hot early universe versus gravity's invisible coupling](explorations/thousand-directions/territories/T12.md#t12-21) | Quick win | Not started |
@@ -723,7 +723,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 538 | 59 | [T10-25 · Planck-scale disorder in space would scatter PeV gamma rays](explorations/thousand-directions/territories/T10.md#t10-25) | Core bet | Not started |
 | 539 | 59 | [T10-38 · Fermion doubling without a crystal](explorations/thousand-directions/territories/T10.md#t10-38) | Core bet | Not started |
 | 540 | 59 | [T10-39 · Do mirror-fermion zeros really act as ghosts?](explorations/thousand-directions/territories/T10.md#t10-39) | Core bet | Not started |
-| 541 | 59 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](explorations/thousand-directions/territories/T15.md#t15-45) | Core bet | Not started |
+| 541 | 59 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](explorations/thousand-directions/territories/T15.md#t15-45) | Core bet | Active |
 | 542 | 59 | [T16-46 · No gauged charge can hide a long-range force from free fall and quantum gravity together](explorations/thousand-directions/territories/T16.md#t16-46) | Core bet | Not started |
 | 543 | 59 | [T17-38 · Are 'new' graded symmetries of scattering just supersymmetry in disguise?](explorations/thousand-directions/territories/T17.md#t17-38) | Core bet | Not started |
 | 544 | 59 | [T02-44 · How close do genuine string potentials come to our sound-speed limit?](explorations/thousand-directions/territories/T02.md#t02-44) | Quick win | Not started |

@@ -54,7 +54,7 @@ from = ["D01", "C02"]
 [[direction]]
 id = "D04"
 title = "The least squeezable star"
-status = "idea"
+status = "active"
 importance = 4
 tractable = 2
 checkable = 4

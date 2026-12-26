@@ -188,6 +188,7 @@ scorer_notes = ["Short logarithmic running integral closes an escape named in 26
 
 [[idea]]
 id = "T05-16"
+status = "active"
 title = "Extra radiation at nucleosynthesis limits classical gravity better than LIGO"
 claim = "If postquantum gravity's stochastic gravitational waves keep their predicted f^3 spectrum up to a millimetre cut-off, the measured number of light species at nucleosynthesis and in the microwave background rules out every noise coupling allowed by matter-wave coherence, even with cosmic expansion included."
 why = "Would close the remaining four-decade window for the leading relativistic theory of classical spacetime, or show exactly which assumption keeps it alive."

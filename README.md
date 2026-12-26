@@ -88,7 +88,7 @@ We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
-| 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
+| 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Active | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
 <!-- directions:end -->
