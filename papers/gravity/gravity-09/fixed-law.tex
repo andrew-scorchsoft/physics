@@ -1,0 +1,24 @@
+\newpage
+\section{Choose the law before the readings}\label{fixed}
+\tight
+The order of choices changes the answer. Theorem A gives a counterexample tailored to any preassigned finite experiment. Suppose instead we fix one analytic law and then choose the settings. The following applies Sontag's $2r+1$ identification principle~\cite{sontag} with one free boundary parameter. We give the argument because continuation to a regular horizon need not hold for all nearby boundary data.
+
+\sub{Almost every triple suffices}
+Fix $U,L$, $M=Q=1$ and the zero-source boundary condition of Section~\ref{continuation}. Consider all regular nonextremal solutions with that boundary expansion and the stated vacuum data. Outside a set of three-dimensional Lebesgue measure zero, a triple of positive settings separates every pair of different areas in this class. We need no stability or shooting nondegeneracy assumption for this assertion.
+
+Indeed, a solution is determined by the real coefficient $a$ of $b^2$ in the scalar expansion. The boundary contraction gives local uniqueness, then the interior equations give uniqueness up to the horizon. Between zero and any finite list of positive depths the curve $\tau(s;a)$ depends differentiably on $a$ locally, even if a nearby solution fails deeper in the interior. All its $s$ derivatives at the sample points likewise depend differentiably on $a$, by the regular analytic interior equations.
+
+For a pair of different areas put
+\[
+ F(s;a_1,a_2)=\tau(s;a_1)-\tau(s;a_2).
+\]
+By Section~\ref{analytic} this analytic function of $s$ cannot vanish identically. If all three readings coincide, let $k_i\ge1$ be the finite multiplicity of its zero at $s_i$. Fix this triple of integers. The three equations
+\[
+ \partial_s^{k_i-1}F(s_i;a_1,a_2)=0,\qquad i=1,2,3,
+\]
+have diagonal Jacobian in the three settings, with nonzero diagonal. Locally the coincidences \emph{of these multiplicities} lie on a differentiable graph of the settings over two real parameters. For this fixed triple of orders a countable collection of such charts suffices by second countability. Their projections into setting space have measure zero: each is contained in a $C^1$ image of a two-dimensional open set in three dimensions, locally Lipschitz on compact boxes. Take the countable union over multiplicities.
+
+\sub{When one reading suffices}
+Restrict further to solutions isolated among the matching triples $(a,b_h,\phi_h)$, as happens at an invertible shooting derivative. This set is countable because each isolated solution can be assigned a distinct basic open neighbourhood. For each pair with different areas the exceptional settings are isolated zeros of $F$. Their union over the countably many pairs is countable. Every other single setting separates all different areas in this subset.
+
+These are exact identifiability statements. They do not give a noise tolerance or an algorithm for finding the area. The exceptional settings depend on the law. Three is a sufficient count here, with no assertion of optimality.

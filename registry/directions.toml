@@ -88,18 +88,21 @@ notes = "explorations/sound-and-chaos"
 [[direction]]
 id = "D06"
 title = "Close the horizon area gap"
-status = "idea"
+status = "parked"
 importance = 2
 tractable = 3
 checkable = 5
 data = 1
 novel = 4
 fit = 5
-question = "What's the exact area limit between 73.45% and 75.40%?"
+question = "What's the exact area limit between 74.7664% and 75.09%?"
 why = "It would finish the answer to Mohsenvand's question."
-first = "Apply the sharp trial function from G07 to the two-reading problem."
-kill = "A stable example that reaches 75.40%."
-from = ["G06B", "G07", "C08"]
+first = "Try a radial trial that stays constant before the scalar shell. Can it close the remaining 0.3236 percentage points?"
+kill = "A counterexample to either side of R56, or a matching pair of sharp bounds."
+from = ["G06B", "G07", "C08", "R56", "R57", "R58"]
+notes = "explorations/shear-gap"
+outcome = "Narrowed the bracket by about 83%. The exact supremum is open."
+verdict = "unfinished"
 
 [[direction]]
 id = "D07"

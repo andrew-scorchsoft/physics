@@ -1,0 +1,238 @@
+\section{How many work readings are worth taking?}\label{sec:timing}
+
+An exact continuous curve determines the area for analytic laws.
+How quickly does a finite experiment approach that ideal?
+There are two distinct answers. For a common bound on the third derivative,
+each extra exact reading improves the exponential rate up to the fourth.
+At fixed small timing error, two well placed readings eventually
+attain the leading precision of the entire noisy curve.
+
+\subsection*{Experiment and model class}
+
+An observer sets $0<s\le L$ exactly and receives
+$\widetilde\tau(s)$ with $|\widetilde\tau(s)-\tau(s)|\le\epsilon$
+in the dimensionless units of the construction. Errors may be
+correlated and adversarial. We count inverse readings, without modelling
+the trials needed to locate work targets. $L$ bounds the setting, not
+the elapsed time. No derivatives, temperature or scalar expectation
+values are supplied.
+
+Fix $C_0,Q,g=C_h$ as in the two-scalar example and set
+\[
+ H=C_0/g,\qquad \xi=e^{-s/H},\qquad
+ \mathcal A(\xi)=b(s)^{-2},\qquad
+ \mathcal A_h=\mathcal A(0),\qquad C_0\,\tau_s=\mathcal A(\xi).
+\]
+Here $q(b)$ may vary. Use the source-free nonextremal analytic two-scalar class with the
+strict mode and thermodynamic tests above. Choose one analytic
+replacement of branch I with $h=1$ as a reference, denoted by a star.
+For fixed integer $r\ge3$ impose
+\begin{equation}\label{eq:timeprior}
+ \sup_{0\le\xi\le e^{-1}}|\mathcal A^{(r)}(\xi)|\le B
+\end{equation}
+with finite $B$ strictly above the reference value. This is a
+quantitative prior across theories. Analyticity of each law alone
+does not imply it. Indeed $\xi$ is regular at the horizon since
+$v_b(h)=-g h^2$ gives $ds/db=H/(h-b)+O(1)$.
+
+The observer knows this class and the common parameters. The action
+can vary and is not supplied. For a deterministic protocol using at
+most $n$ readings, take the largest spread (supremum of differences)
+of $\mathcal A_h$ consistent with a single possible transcript, then
+take the infimum over protocols. Denote it by $W_n(L,\epsilon)$.
+Adaptive settings are allowed. Write $W_\infty$ for the worst spread over all possible records given
+the entire noisy curve. The minimax absolute error is half the spread,
+by estimating the midpoint of the feasible extremes.
+
+\subsection*{Sampling theorem}
+
+For large $L$ and $0\le\epsilon\le\epsilon_0$ sufficiently small,
+$W_1\asymp 1/L$. For finite $n\ge2$ define
+\[
+ p=\min(n-1,r),\qquad
+ \ell_p=\frac H p\log(1/\epsilon),\qquad
+ D_p=\max(0,L-\ell_p),
+\]
+with $\ell_p=\infty$ for zero error. Then
+\begin{equation}\label{eq:sample_rate}
+ W_n\asymp\max\left\{e^{-pL/H},\frac{\epsilon}{1+D_p}\right\},
+ \qquad
+ W_n\sim \frac{4 C_0\epsilon}{D_p}\quad(D_p\to\infty).
+\end{equation}
+The comparison constants are independent of $L,\epsilon,n$ for fixed
+class parameters. The equivalent on the right allows varying
+$\epsilon$. For $\epsilon>0$ the same results hold for $W_\infty$
+with $p=r$. For $\epsilon=0$, $W_\infty=0$ by analytic continuation.
+Thus even arbitrarily many finite exact readings leave a positive
+worst-case spread at fixed large $L$. No common complex neighbourhood
+and norm are imposed on the analytic laws. Each lower-bound pair
+below shares an action.
+
+With exact data, two readings give spread of order $e^{-L/H}$.
+Each extra reading through the $(r+1)$st reduces this by a further
+factor of order $e^{-L/H}$.
+At fixed positive error the leading spread for every $n\ge2$ is
+$4C_0\epsilon/L$. The one-reading lower bound is independent of
+$\epsilon$, so two are necessary to reach this coefficient for
+sufficiently small fixed $\epsilon$.
+
+\subsection*{Upper bound and choice of settings}
+
+Since $q\ge1$ and $(\log f)_s=-C/C_0\ge-1$,
+\[
+ (b^3)_s=3q f/C_0\ge3e^{-s}/C_0,\qquad
+ \mathcal A\le \left(\frac{C_0}{3(1-e^{-s})}\right)^{2/3}.
+\]
+This last bound is integrable at $s=0$. It bounds the early part of
+the timing integral uniformly and bounds $\mathcal A$ on the interval
+in~\eqref{eq:timeprior}. Every lower derivative there is uniformly
+bounded too. For example, evaluate the Taylor polynomial of degree
+$r-1$ at $r$ fixed distinct points using the remainder bound, invert
+that fixed interpolation matrix and integrate the derivative bound.
+Consequently $C_0\tau(L)=\mathcal A_h L+O(1)$, giving the one-reading
+upper bound. More generally, for $s\ge H$ and $1\le p\le r$,
+\begin{equation}\label{eq:taylor_times}
+ C_0\tau(s)=\mathcal A_h s+P_{p-1}(\xi)+R(s),
+ \qquad |R(s)|\le \frac{H B_p}{p\,p!}\,\xi^p ,
+\end{equation}
+where $B_p$ bounds $|\mathcal A^{(p)}|$ and the polynomial has degree
+at most $p-1$. Integrate the Taylor expansion of $\mathcal A$,
+absorbing the full integral of its remainder into the constant term
+and bounding the tail from $s$ to infinity.
+
+Choose $H\le s_1<\cdots<s_p<L$ and read these and $L$.
+Use polynomial cancellation as in Richardson extrapolation
+\cite{sidi}. For $\xi_i=e^{-s_i/H}$ and $\xi_L=e^{-L/H}$ set
+\[
+ w_i=\prod_{j\ne i}\frac{\xi_L-\xi_j}{\xi_i-\xi_j},
+ \qquad d_L=L-\sum_i w_i s_i,\qquad
+ \widehat{\mathcal A}_h=
+ C_0\frac{\widetilde\tau(L)-\sum_i w_i\widetilde\tau(s_i)}{d_L}.
+\]
+The denominator is nonzero since the $p$th divided difference of
+$-H\log \xi$ has strict sign. The absolute error is at most
+\[
+ \frac{C_0\epsilon(1+\sum_i|w_i|)+
+ (H B_p/(p\,p!))(\xi_L^p+\sum_i |w_i|\xi_i^p)}{|d_L|}.
+\]
+For bounded $D_p$ take $s_i=L-(p+1-i)H$. The weights and
+denominator are independent of $L$, giving $O(e^{-pL/H}+\epsilon)$.
+For large $D_p$ take $s_i=\ell_p+i\sqrt{H D_p}$. The successive
+ratios $\xi_{i+1}/\xi_i$ and $\xi_L/\xi_p$ tend to zero, so
+$w_p\to1$, $w_i\to0$ for $i<p$ and $d_L/D_p\to1$. All remainders
+are $o(\epsilon)$. Twice this error gives the upper coefficient
+in~\eqref{eq:sample_rate}. One may use the second rule for
+$D_p>(p+1)^2 H$ and the first otherwise, since all formulas are
+continuous with nonzero denominator on bounded transition intervals.
+
+\subsection*{Which perturbations are physical?}
+
+We show that sufficiently small smooth changes to $\mathcal A_*$ in
+$C^r$ supported on $0\le\xi\le e^{-1}$ can be used for lower bounds.
+Write $x=b_*(s)$ and let $a(x)$ denote such a change by composition.
+Set
+\begin{equation}\label{eq:realised}
+ b=x(1+x^2a(x))^{-1/2},\qquad
+ f(b)=f_*(x),\quad C(b)=C_*(x),\quad
+ q(b)=(b/x)^2 b_x q_*(x).
+\end{equation}
+Indeed $s$ stays fixed, $d\tau/ds=1/(C_0 b^2)$ and
+$db/d\tau=(b/x)^2 b_x v_*(x)$, giving both radial identities for
+$q$ and $C$. The reference coordinate is regular at the horizon.
+The map remains increasing, and $C^3$ control of the area change
+gives $C^2$ control of $q,C,v$ and $C^1$ control of $S=\phi_b^2$
+on the changed region. The strict tests persist, including at
+the moved horizon. Use strict slack in~\eqref{eq:timeprior}. Reconstruct
+the two axes as before. We can compare opposite shifts $\pm a/2$,
+so their timing midpoint is exactly the reference.
+
+Use the same polynomial correction with opposite signs for the two states.
+For analyticity, approximate $a(x)/x^8$ by a polynomial $P$ in
+$C^{r+2}[0,1]$ and replace $a$ by $x^8P(x)$. The quotient vanishes
+near zero. For the approximants $b-x=O(x^{11})$ and
+$q(b)-q_*(x)=O(x^{10})$ at zero. These orders and differentiated
+bounds preserve the vacuum data and give continuity of the divided
+quantities, including $q_b/b$. The derivative prior persists since
+$x(\xi)$ is smooth on the late interval. Set $P(1)=a(1)$ to keep the
+horizon area change. To keep the timing changes at $m$ distinct
+settings exactly, also impose
+\[
+ \int_{x_{i-1}}^{x_i} (x^8 P(x)-a(x))\frac{ds}{dx}\,dx=0,
+ \qquad x_i=b_*(s_i),\quad x_0=0,
+\]
+with the settings ordered. These constraints and the endpoint value
+are independent on degree at most $m$. In the homogeneous system
+there is a root in each open interval by the positive weight, and
+one at the horizon. Correct the residuals with a polynomial of degree
+at most $m$ tending to zero in the required norm. Even if nodes become
+arbitrarily close, one can choose the approximation accuracy after
+fixing the list. To handle the entire noisy curve use only the endpoint
+condition. The timing discrepancy from approximation is bounded by
+$L\|x^8 P-a\|_\infty/C_0$ and can be made arbitrarily small.
+
+\subsection*{Lower bounds for arbitrary sampling strategies}
+
+Feed an arbitrary deterministic strategy the reference answers and
+record its settings. We may pad a shorter list to $n$ queries.
+We construct a timing difference $F(s)/C_0$
+between two states such that $|F|\le2C_0\epsilon$ at those settings.
+Use $a=F_s$ in~\eqref{eq:realised} with symmetric shifts. Since $F(0)=0$,
+the strategy can receive the same answers from either state, including
+after analytic correction. The horizon area difference is
+$\lim_{s\to\infty}F_s$. This also deals with repeated settings.
+
+Fix a smooth switch $\chi$ increasing from zero to one on $[0,1]$,
+constant outside it, and put $\eta(s)=\chi((s-H)/H)$.
+For one reading at $s_1$, take
+$F=c\,\eta(s)(s-s_1)/L$ with $c>0$ sufficiently small.
+It vanishes at the reading, its derivative has uniformly small
+$C^r$ norm in $\xi$, and the area difference is $c/L$.
+
+For $n\ge2$ write $D=D_p$ and $t=\min(L,\ell_p)$, choosing
+$\epsilon_0$ so $t\ge2H$ for large $L$. Clip the logarithm
+$s=-H\log\xi$ smoothly at $t$ by setting
+\[
+ J(s)=\int_0^s\chi((y-t)/H)\,dy,\qquad
+ G(\xi)=s-J(s),\qquad R=J(L).
+\]
+Thus $0\le J(s)\le R$ through $L$, $(D-H)_+\le R\le D$, and $G$
+is constant for $s\ge t+H$. For $j\ge1$,
+$\|G^{(j)}\|_\infty=O_j(e^{jt/H})$ by scaling $\xi$ by $e^{-t/H}$
+in the transition. Its value is $O(1+t)$.
+
+If $n\le r$, let $P$ interpolate $G$ at the distinct sampled
+$\xi$ values, with degree at most $p=n-1$. Its coefficients are
+$O(e^{pt/H})$ uniformly in the nodes. Indeed Newton's formula uses
+divided differences of order $j$ bounded by
+$\|G^{(j)}\|_\infty/j!$ and products of factors with nodes in $[0,1]$.
+For $n>r$, including the full record, take $P=G$ itself.
+Now set
+\[
+ F(s)=\alpha\,\eta(s)\bigl(s-P(\xi)-R/2\bigr).
+\]
+At every requested sample the bracket equals $J(s)-R/2$, so that
+$|F|\le\alpha R/2$ there. For $n>r$ this holds throughout the
+observing range. The derivative $F_s$ tends to $\alpha$ and satisfies
+\[
+ \|F_s\|_{C^r(\xi)}\le K\alpha\left(e^{pt/H}+R\right)
+\]
+for a fixed constant $K$. In the polynomial case use
+$P_s=-\xi P'(\xi)/H$ and the coefficient bounds. For $P=G$ use
+$1-P_s=\chi((s-t)/H)$ and $p=r$. Terms involving $\eta_s$
+are confined to $H\le s\le2H$.
+
+Take $\alpha=c e^{-pL/H}$ if $\epsilon\le e^{-pL/H}$, so $R=0$.
+Otherwise take $\alpha=c\epsilon/(1+D)$, since then
+$e^{pt/H}=1/\epsilon$. A sufficiently small fixed $c>0$ makes both
+the error and derivative bounds admissible. This proves the order
+lower bound since $(1+D)e^{-pD/H}$ is bounded. For $D\to\infty$
+take instead
+\[
+ \alpha=(1-o(1))\,4C_0\epsilon/R
+\]
+with a strictly positive relative slack tending to zero. The derivative
+bound is $O(1/R+\epsilon)$, small for large $D$ and sufficiently small
+fixed $\epsilon_0$. Hence the pairs are realisable and give the sharp
+coefficient. For the entire record we require $\epsilon>0$ so that
+the analytic approximation can use the timing slack. This finishes
+the proof.

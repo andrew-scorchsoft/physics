@@ -1,0 +1,174 @@
+\section{A single prescribed pulse}\label{pulse}
+
+A more direct experiment dispenses with optimisation and frequency
+resolution. Apply a small strain ramp of half-duration $d$ with rate
+\begin{equation}\label{cosine}
+ j_d(t)=\frac{\pi}{4d}\cos\left(\frac{\pi t}{2d}\right)
+ \quad (|t|\le d),\qquad j_d(t)=0\quad (|t|>d).
+\end{equation}
+It integrates to one. For any real rate $j$, impose a boundary shear
+$\delta g_{xy}(t)=\varepsilon\int_{-\infty}^t j(x)\,dx$. Write $W[j]$
+for the coefficient of $\varepsilon^2$ in the dissipated work per
+unit area. As in
+\cite{camera}, remove reversible endpoint work, including static pressure.
+Define the normalised work $\mathcal E[j]=A W[j]/\int j^2 dt$, where
+$A=16\pi G_4$. For this ramp $\int j_d^2 dt=\pi^2/(16d)$.
+
+\paragraph{Single-pulse theorem.}
+For the exteriors of Section~\ref{soft}, put
+$\Phi(x)=4x^2/3+4x^3$ and $D=3K_q\mathcal A_h/g$. Then
+\begin{equation}\label{ramp}
+ \boxed{\quad \mathcal A_h\le\mathcal E[j_d]\le
+             \mathcal A_h\{1+4\Phi(D/d)\} .\quad}
+\end{equation}
+For measured value $E$ with absolute uncertainty $\sigma$, set
+$U_*=\min\{E+\sigma,(C_0/3)^{2/3}\}$. The computable interval is
+\[
+ \frac{(E-\sigma)_+}{1+4\Phi(3K_q U_*/(gd))}
+ \le\mathcal A_h\le U_* .
+\]
+No temperature or area estimate is needed. Without any $q_h$ bound,
+$\mathcal A_h\le\mathcal E[j]$ still holds for every nonzero real
+rate $j\in H^1_0(-d,d)$.
+
+\rulebox{\textbf{A separation test.} In the pair of Section~\ref{analytic}
+take $d=600$ and $K_q=1.002$. Branch I has $\mathcal A_h=1$ and
+$D/d=0.04175$, hence $\mathcal E[j_d]<1.01047$.
+Branch II has $\mathcal E[j_d]\ge40000/38809>1.03068$.
+Even with absolute error $0.010$ in the normalised reading, a threshold
+of $1.02055$ separates the branches. This is a sufficient duration
+in the example's units. It does not assert an optimal duration.}
+
+The comparison is between early optimised experiments and a much longer
+ramp. At fixed absolute error in raw work, the error in the normalised
+reading grows linearly with $d$. The bound therefore trades a decreasing
+geometric uncertainty against increasing measurement error.
+
+\subsection{A real-frequency inequality}
+
+Write $R(\omega)=3\,\mathrm{Im}\, B(\omega)/\omega$ for $\omega>0$.
+Take the shear wave $F$ normalised to $e^{i\omega z}$ at the horizon.
+For every real phase $\theta$ the projection $u=\mathrm{Re}(e^{i\theta}F)$
+satisfies
+\[
+ (u^2+u'^2/\omega^2)'=-2(\mathcal A'/\mathcal A)u'^2/\omega^2\ge0.
+\]
+The horizon value of the expression in parentheses is one. Align the
+phase at any given point to get $|F|\le1$. The inequality is strict
+at finite depth, including the boundary, since $\mathcal A'<0$ in the
+exterior and no such projection has derivative identically zero.
+The conserved flux $\mathcal A\,\mathrm{Im}(\bar F F')$ then gives
+\begin{equation}\label{diss}
+ R(\omega)=\mathcal A_h/|F(0)|^2>\mathcal A_h .
+\end{equation}
+Thus the zero-frequency value is a strict global minimum. We do
+not need monotonicity in frequency.
+
+There is also a direct interval for a single real frequency.
+Set $Z_*=\mathcal A F'-i\omega\mathcal A_h F$. The wave equation gives
+\[
+ Z_*'+i\omega(\mathcal A_h/\mathcal A) Z_*
+ =-\omega^2(\mathcal A-\mathcal A_h^2/\mathcal A)F .
+\]
+Since $Z_*(\infty)=0$ and the integrating factor has unit modulus,
+$|Z_*|\le\omega^2 I(z)$ with $I$ from Section~\ref{soft}. The flux
+excludes zeros of $F$, so $|(|F|)'|\le\omega^2 I/\mathcal A$. Hence
+\[
+ R(\omega)\left(1-\omega^2 D^2/3\right)_+^2
+ \le\mathcal A_h\le R(\omega).
+\]
+Using $(1-y)_+^2\ge1-2y$ and solving the resulting quadratic for
+$\mathcal A_h$ gives a positive explicit lower bound at every frequency,
+\[
+ \frac{2R}{1+\sqrt{1+24(\omega K_q R/g)^2}}\le\mathcal A_h\le R .
+\]
+Both endpoints increase with $R$. This measurement assumes steady
+frequency resolution.
+
+\subsection{From two complex frequencies to one finite ramp}
+
+With $\widehat j(\omega)=\int e^{i\omega t}j(t)\,dt$, the work formula is
+\[
+ \mathcal E[j]=\int_0^\infty
+       \frac{|\widehat j(\omega)|^2}{\pi\|j\|_2^2}R(\omega)\,d\omega .
+\]
+Indeed the dissipative stress opposing the rate has real impedance
+$R/A$ by the unit-source expansion. Equivalently, multiply the inward
+response $3B/A$ by the strain transform $\widehat j/(-i\omega)$
+and take minus the real work against the rate. The static term is
+removed and $B(0)=0$ annihilates the delta term at zero frequency in the distributional strain transform. Parseval gives the formula for smooth rates and
+then for $H^1_0$ rates by density, since $R=O(1+\omega^2)$. The weight
+has unit mass. Equation~\eqref{diss} gives the lower bound.
+
+The auxiliary quantity $P_\kappa$ is another normalised average.
+It is exactly $\mathcal E[j]$ for the causal rate
+$j(t)=2\kappa(e^{-\kappa t}-e^{-2\kappa t})$ for $t\ge0$, zero before.
+This two-exponential identity and a truncation argument are in
+\cite{camera}, Appendix E, equations (210)--(212). Here
+$\|j\|_2^2=\kappa/3$. For the comparison with the compact cosine
+we use the corresponding spectral formula
+\[
+ P_\kappa=\int_0^\infty K_\kappa(\omega)R(\omega)\,d\omega,\qquad
+ K_\kappa(\omega)=\frac{12\kappa^3}
+ {\pi(\omega^2+\kappa^2)(\omega^2+4\kappa^2)} .
+\]
+Indeed close the contour of $\omega m(\omega)K_\kappa(\omega)$
+in the upper half-plane. The singularity at zero is removable and the
+large arc vanishes by Section~\ref{infinite}. Reflection makes the
+real-line integral $2i\int_0^\infty K_\kappa R$. The two residues
+give $P_\kappa=2\kappa[m(i\kappa)-m(2i\kappa)]$. Partial fractions
+give $\int_0^\infty K_\kappa=1$.
+
+For $a=\pi/2$ and $f(t)=\cos(at)$ on $[-1,1]$, zero elsewhere,
+$\|f\|_2=1$ and $|\widehat f(u)|=\pi|\sin(u-a)/(u-a)|/(u+a)$
+for $u\ge0$, using the continuous value at $a$. The ratio of the
+pulse weight to $K_{1/d}$, at $u=d\omega$, is
+\[
+ \frac{(1+u^2)(4+u^2)}{12}|\widehat f(u)|^2\le4.
+\]
+To check this use $|\sin v/v|\le\min(1,1/|v|)$. Through $a+1$ the
+derivative of $(1+u^2)(4+u^2)/(u+a)^2$ has the sign of
+$2u^4+4au^3+10au-8$, so the maximum is at an endpoint. Beyond
+$a+1$ each factor $(u^2+j^2)/(u^2-a^2)$ for $j=1,2$ decreases.
+The two endpoint bounds including $\pi^2/12$ are $4/3$ and less
+than $3.88$. Applying the weight comparison to the nonnegative
+$R-\mathcal A_h$ gives
+$\mathcal E[j_d]-\mathcal A_h\le4(P_{1/d}-\mathcal A_h)$.
+Section~\ref{soft} proves \eqref{ramp}.
+
+\subsection{Why a cosine?}
+
+For a fixed smooth geometry write $J_*=\int_0^\infty I/\mathcal A\,dz$.
+The following optimum concerns the excess of the normalised work.
+Minimising raw work at fixed net strain, as in Section~\ref{model},
+has a different objective.
+\begin{equation}\label{pulseopt}
+ \lim_{d\to\infty}d^2\inf_{0\ne j\in H^1_0(-d,d)}
+ (\mathcal E[j]-\mathcal A_h)
+ =2\mathcal A_h J_*\,\frac{\pi^2}{4}.
+\end{equation}
+The same limit holds with $\int j=1$. The cosine rate attains this
+leading term. No finite-duration optimality or optimality among
+all data estimators follows.
+
+To see this, $R=\mathcal A_h+c\omega^2+O(\omega^4)$ by the Laurent
+expansion of $m$ and reflection. The same expansion gives
+$P_\kappa=\mathcal A_h+2c\kappa^2+O(\kappa^3)$.
+Thus $c=2\mathcal A_h J_*>0$ by Section~\ref{soft}.
+The function $G=(R-\mathcal A_h)/\omega^2$ is bounded above and
+bounded away from zero. Indeed it is strictly positive at every
+positive frequency by \eqref{diss}, with limits $c$ and $1$ at zero
+and infinity. The bounds here may depend on the geometry.
+
+Rescale a rate to $p$ on $[-1,1]$ with $\|p\|_2=1$. The scaled
+excess is $\int_0^\infty u^2 G(u/d)|\widehat p(u)|^2\,du/\pi$.
+For a fixed shape this tends to $c\|p'\|_2^2$ by dominated convergence.
+The cosine gives the desired upper limit. Conversely, along any
+sequence approaching the lower limit choose rates within $o(d^{-2})$
+of the infimum. The positive lower bound on $G$ bounds their rescaled
+derivative norms. A subsequence converges weakly in $H^1_0$ and strongly
+in $L^2$, hence also in $L^1$ on the fixed interval. Its Fourier
+transforms converge pointwise. Fatou's lemma bounds the lower limit by
+at least $c\|p'\|_2^2$ for the unit-norm limit $p$. The Dirichlet
+Poincar\'e inequality gives $\|p'\|_2^2\ge\pi^2/4$. Since the cosine
+has nonzero integral, rescaling it to unit strain proves the final claim.
