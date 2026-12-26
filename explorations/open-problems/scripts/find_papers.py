@@ -1,6 +1,6 @@
 """Ask INSPIRE's public index for papers that say something is still open. Writes one JSON line per paper.
 
-Usage: python find_papers.py OUT.jsonl [AREA ... | lists]"""
+Usage: python find_papers.py OUT.jsonl [AREA ... | lists | more]"""
 import json, sys, time, urllib.parse, urllib.request
 
 TOPICS = {  # area: words that must appear in the title or abstract
@@ -22,6 +22,7 @@ TOPICS = {  # area: words that must appear in the title or abstract
     "mathematical-physics": ["algebraic quantum field theory", "general relativity mathematical", "topological quantum field theory", "von Neumann algebras gravity"],
     "nuclear-particle-anomalies": ["muon g-2", "neutron lifetime", "proton radius", "exotic hadrons", "neutrino anomalies"],
 }
+MORE = ["unification of gravity", "unified theory", "theory of everything", "noncommutative geometry standard model", "octonions", "exceptional groups", "three generations", "number of generations", "global structure standard model gauge group", "magnetic monopoles", "charge quantization", "emergent gravity", "emergent gauge", "Kaluza-Klein", "extra dimensions", "asymptotic safety matter", "asymptotic grand unification", "weak gravity conjecture", "dark dimension", "global symmetries quantum gravity", "supersymmetry breaking", "SO(10)", "E6", "heterotic standard model", "F-theory standard model", "anomaly cancellation", "spacetime and internal symmetry", "gravity as a gauge theory", "naturalness", "species scale"]  # a second pass for unification, whose first pass found mostly model building
 LISTS = {"hep-th": "field-theory", "gr-qc": "quantum-gravity", "hep-ph": "standard-model", "quant-ph": "quantum-foundations", "astro-ph.CO": "early-universe", "math-ph": "mathematical-physics", "hep-lat": "field-theory", "astro-ph.HE": "gravitational-waves"}  # papers that are lists of open problems
 PICKS = [  # (extra search terms, order, how many, label)
     ("de > 2022", "mostcited", 5, "recent"), ("de > 2025", "mostrecent", 4, "latest"), ("tc r and de > 2015", "mostcited", 3, "review"),
@@ -36,6 +37,15 @@ def ask(q, size, sort):
 
 if __name__ == "__main__":
     out, only, seen = sys.argv[1], sys.argv[2:], {}
+    if "more" in only:
+        for w in MORE:
+            for extra, sort, n in (("tc r and de > 2005", "mostcited", 4), ('fulltext "open problem" and de > 2017', "mostcited", 5), ('fulltext "open question" and de > 2017', "mostcited", 5), ('fulltext "open problem" and de < 2010', "mostcited", 2)):
+                for h in ask(f't "{w}" and {extra}', n, sort):
+                    m = h["metadata"]
+                    if m.get("arxiv_eprints"): seen.setdefault(m["arxiv_eprints"][0]["value"], dict(arxiv=m["arxiv_eprints"][0]["value"], title=m["titles"][0]["title"], year=m.get("earliest_date", "")[:4], cites=m.get("citation_count", 0), first=(m.get("authors") or [{}])[0].get("last_name", ""), area="unification", topic=w, era="more"))
+                time.sleep(0.35)
+        with open(out, "w") as f:
+            for r in seen.values(): f.write(json.dumps(r, ensure_ascii=False) + "\n")
     if "lists" in only:
         for cat, area in LISTS.items():
             for phrase in ("open problems", "open questions", "unsolved problems", "outstanding questions"):
