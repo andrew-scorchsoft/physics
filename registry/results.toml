@@ -484,7 +484,7 @@ why = "A valid p-value turns into a minimum number of bits by a short change-of-
 weak = "It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions."
 
 [[result]]
-id = "R65"
+id = "R69"
 exploration = "explorations/price-of-conspiracy"
 status = "proved"
 checked = "read"
@@ -493,7 +493,7 @@ why = "Leon Bankston published the game in 2022 with an exponential bound but no
 weak = "The two players' settings must be correlated in advance, so independent setting generators can't run it. Real circuits on 60 qubits make errors that we haven't modelled. We can't say it's the best possible bound."
 
 [[result]]
-id = "R66"
+id = "R70"
 exploration = "explorations/price-of-conspiracy"
 status = "proved"
 checked = "read"

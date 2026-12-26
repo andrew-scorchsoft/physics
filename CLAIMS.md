@@ -23,6 +23,7 @@ Science moves when people check each other's work. This page records published c
 | [C13](#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
 | [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
 | [C15](#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
+| [C16](#c16) | Classical players agree on hidden Pauli measurements exponentially rarely | Leon Bankston (2022) | 👍 Supported |
 
 ## Details
 
@@ -203,8 +204,21 @@ Science moves when people check each other's work. This page records published c
 
 - **Source:** [Van Dam, Gill and Grunwald (2003)](https://arxiv.org/abs/quant-ph/0307125), Section VI
 - **What they say:** Less entangled states can give stronger Bell tests. The authors call it 'one possibility' that this disappears with joint measurements on several pairs, and define the many-copy limit without giving its value.
-- **What we found:** For pure states it does disappear. The many-copy limit is exactly the entanglement entropy.
-- **In fairness:** They raised it as a possibility, not a claim. The mismatch for single pairs is real and still stands.
+- **What we found:** For pure states it does disappear, if the two settings may be correlated with each other. The many-copy limit is then exactly the entanglement entropy.
+- **In fairness:** They raised it as a possibility, not a claim. They preferred tests with independent settings, where we only have the upper bound. The mismatch for single pairs is real and still stands.
 - **Earlier work:** [Horodecki and Murta](https://arxiv.org/abs/1407.6999) already proved that the limit can't be higher.
 - **Evidence:** [R59](RESULTS.md#r59)
 - **What would change our mind:** A mistake in the game behind R60, or a classical strategy that beats its bound.
+
+<a id="c16"></a>
+### C16 · Classical players agree on hidden Pauli measurements exponentially rarely
+
+👍 Supported, based on a written proof
+
+- **Source:** [Leon Bankston (2022)](https://arxiv.org/abs/2212.09933), Corollary 2, Theorem 5 and Section 6
+- **What they say:** In games where two players must agree on the Pauli measurements they share, the classical value falls exponentially with the number of qubits. The paper gives no rate and asks for a better way to bound it.
+- **What we found:** It holds, by a different route, and the half-overlap game has a classical value below 6 x 2^(-n/2) for n pairs.
+- **In fairness:** The game, the perfect quantum strategy and the exponential fall are Bankston's. We only add the rate.
+- **Earlier work:** We found no earlier explicit rate in a search on 26 December 2026.
+- **Evidence:** [R69](RESULTS.md#r69)
+- **What would change our mind:** A classical strategy that beats the bound, or a mistake in Lemma F1 or H1 of our proof.

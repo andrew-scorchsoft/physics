@@ -15,7 +15,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 - **There's a limit to how compact a stable star can be, and slower sound lowers it.** We have a computer-assisted proof for ordinary stars and ordinary gravity. The number was already known, but we haven't found an earlier proof for slower sound. [Read G08](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf)
 - **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
 - **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Others [found examples first](CLAIMS.md#c01).
-- **Entanglement sets the exact price of faking a Bell test.** Measure many pairs of a pure state together, and the evidence against hidden variables tops out at the entanglement entropy. This answers a question asked in 2003, but only AI has checked the proof. [Read the notes](explorations/price-of-conspiracy)
+- **Entanglement sets the exact price of faking a Bell test.** Measure many pairs of a pure state together, and the evidence against hidden variables tops out at the entanglement entropy. We also prove how strong a known Clifford-only test is: one perfect run on 60 pairs is worth 27 bits, against 2.8 for ordinary tests. Both need the two sides' settings to be correlated, and only AI has checked the proofs. [Read the paper](papers/foundations/foundations-01)
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
 
 ## Find your way around
@@ -53,6 +53,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | **G06B** [Two shear readings bound horizon area and charge contribution](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf) | 🟢 Current | Two measurements limit both the size of a horizon and how much of its energy is electrical. | Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right. |
 | **G07** [Sound sets a minimum speed for chaos](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf) | 🟢 Current | In a family of black hole models, stability forces chaos to spread faster than sound. | Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature. |
 | **G08** [How compact can a star be if sound is slow?](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf) | 🟢 Current | If sound in a star never passes a set speed, the star can only be so compact before it collapses. | A computer-assisted proof of one case of a recognised conjecture, for ordinary stars in ordinary gravity. No specialist has checked it. It assumes no rotation and fast phase changes. |
+| **F01** [The price of a conspiracy](papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) | 🟢 Current | How many bits hidden variables must know about the settings to fake quantum entanglement, and a Bell test that makes the number large with simple circuits. | For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs. |
 <!-- papers:end -->
 
 [More on each paper](PAPERS.md), including which AI was used and how it was checked.
@@ -77,6 +78,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | [C13](CLAIMS.md#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
 | [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
 | [C15](CLAIMS.md#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
+| [C16](CLAIMS.md#c16) | Classical players agree on hidden Pauli measurements exponentially rarely | Leon Bankston (2022) | 👍 Supported |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.

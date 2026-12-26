@@ -28,6 +28,9 @@ flowchart TD
     G07["G07<br/>Sound and chaos"]
     G08["G08<br/>Star limit"]
   end
+  subgraph foundations["Quantum foundations"]
+    F01["F01<br/>Price of a conspiracy"]
+  end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
   DS09 -. corrected by .-> DS10
@@ -71,6 +74,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14) | None |
 | [R28](RESULTS.md#r28) The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | None | [D11](DIRECTIONS.md#d11) |
 | [R59](RESULTS.md#r59) For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | [C15](CLAIMS.md#c15) | None |
+| [R69](RESULTS.md#r69) In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | [C16](CLAIMS.md#c16) | None |
 
 ## The thread running through it
 

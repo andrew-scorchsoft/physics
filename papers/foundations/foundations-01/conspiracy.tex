@@ -47,7 +47,7 @@ For one pair of particles the price is tiny, 0.046 bits in the usual test. We pr
 
 \textbf{1. In the limit of many copies, the price is the entanglement.} For $N$ copies of any pure two-party state with entanglement entropy $S$, some Bell test forces a price of $(1-o(1))NS$ bits. No test forces more than $NS$. This gives the value, for pure states, of a many-copy limit described by van Dam, Gill and Gr\"unwald in 2003 and defined by Horodecki and Murta in 2014. It needs the two settings to be correlated with each other. For independent settings we have only the upper bound.
 
-\textbf{2. Large prices don't need exotic measurements.} Bankston~\cite{bankston} gave tests on $n$ entangled qubit pairs that use only Clifford circuits and ordinary readout. Quantum players always win and classical players win exponentially rarely, at a rate that paper doesn't work out. We prove an explicit one. The classical chance is at most $7\cdot2^{-n/2}$. One perfect run with 60 pairs has classical chance below $6.3\times10^{-9}$, worth 27 bits. Sixty ideal CHSH tests are worth 2.8 bits on average.
+\textbf{2. Large prices don't need exotic measurements.} Bankston~\cite{bankston} gave tests on $n$ entangled qubit pairs that use only Clifford circuits and ordinary readout. Quantum players always win and classical players win exponentially rarely, at a rate that paper doesn't work out. We prove an explicit one. The classical chance is at most $7\cdot2^{-n/2}$. One perfect run with 60 pairs has classical chance below $6.6\times10^{-9}$, worth 27 bits. Sixty ideal CHSH tests are worth 2.8 bits on average.
 
 \tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. No specialist has reviewed them. The equality between price and evidence (Theorem~1) and the upper bound (Theorem~2) are already published by others~\cite{grudka,hm}. The game in result~2 is Bankston's~\cite{bankston}, and the explicit bound is ours. We found no earlier example of either result as stated, after two searches of arXiv and the web in December 2026, but a search can't rule one out.}
 
@@ -93,7 +93,7 @@ Let
 \]
 \emph{For $n=2m$ this is at most $7\cdot2^{-n/2}$.}
 
-So one winning run gives about $n/2-2.8$ bits of evidence, and any conspiracy that copies the quantum players needs at least that many bits about the settings. The bound says nothing for $n\le4$.
+So one winning run gives about $n/2-2.8$ bits of evidence, and any conspiracy that copies the quantum players needs at least that many bits about the settings. In this form the bound says nothing for $n\le4$.
 
 \sub{One state from every basis}
 The proof has two parts. The first concerns one player: a classical rule picks one state from every stabiliser basis, and no such choice can be consistent.
@@ -142,7 +142,7 @@ Multiply by $d$ and divide by $\mu$ to get the first claim. If $\mu\ge(d+1)^{-2}
 In words: ask a classical player for the value of a Pauli product twice, each time hidden in a random set of $N$ commuting ones. For large $N$ the two answers agree barely more often than a coin toss would. That is contextuality, close to its largest possible size, in circuits that a classical computer can simulate easily.
 
 \sub{Forgetting everything but the overlap}
-The second part says that sharing $M$ tells the players almost nothing about each other's setting.
+The second part says that when $n-m$ is large, a shared $M$ links the two settings only weakly.
 
 \thm{Lemma 6.} \emph{Fix $P\ne I$. Draw a uniform maximal commuting set $x\ni P$, then a uniform $M$ of rank $m$ with $P\in M\subset x$, then a uniform maximal $y\supset M$. If $f$ and $g$ have mean zero, $|\E f(x)g(y)|\le\nu\norm f\norm g$, where $\norm f^2=\E f(x)^2$.}
 
@@ -163,7 +163,7 @@ Apart from constants, every eigenvalue of $T$ is $\theta_N$ or 0, so $\E\operato
 \sub{Proof of Theorem 3}
 \emph{Quantum.} For Bell pairs, $P\otimes P^{\mathsf T}$ has the value $+1$ for every $P$. Bob measures the transposes and gets Alice's sign for each $P\in M$.
 
-\emph{Classical.} By convexity take deterministic rules with signs $s^A,s^B$. The signs agree on all of $M$ with probability $\E\,2^{-m}\sum_{P\in M}s^A_x(P)s^B_y(P)$. $P=I$ gives $2^{-m}$. The rest is $1-2^{-m}$ times the average over a uniform $P\ne I$, and then $x,M,y$ as in Lemma~6. For fixed $P$, $s^A_x(P)$ has mean $\psi_A(P)$ and variance $1-\psi_A(P)^2$, and the same goes for Bob. So by Lemma~6 the average for that $P$ is at most
+\emph{Classical.} By convexity take deterministic rules with signs $s^A,s^B$. The product of the two players' signs is a homomorphism from $M$ to $\pm1$, so they agree on all of $M$ with probability $\E\,2^{-m}\sum_{P\in M}s^A_x(P)s^B_y(P)$. $P=I$ gives $2^{-m}$. The rest is $1-2^{-m}$ times the average over a uniform $P\ne I$, and then $x,M,y$ as in Lemma~6. For fixed $P$, $s^A_x(P)$ has mean $\psi_A(P)$ and variance $1-\psi_A(P)^2$, and the same goes for Bob. So by Lemma~6 the average for that $P$ is at most
 \[
  |\psi_A\psi_B|+\nu\sqrt{1-\psi_A^2}\sqrt{1-\psi_B^2}\ \le\ \nu+(1-\nu)|\psi_A\psi_B| .
 \]
@@ -180,13 +180,13 @@ Corollary~5 also gives a rate for the main inconsistency bound in that paper. If
 
 \sub{How it compares}
 \includegraphics[width=\linewidth]{evidence.pdf}
-\figcap{1}{Evidence against local models from $n$ noiseless pairs. For the Clifford game we show $\log(1/\omega)$ at the best $m$, using the cubic in Lemma~4. For the magic square we show $\tfrac n2\log\tfrac98$, the most that $n/2$ games can give, played one by one or together. For CHSH we show the exact average.}
+\figcap{1}{Evidence against local models from $n$ noiseless pairs. For the Clifford game we show $\log(1/\omega)$ at the best $m$, using the cubic in Lemma~4 up to $n=60$ and the closed form of $\eps_n$ beyond. For the magic square we show $\tfrac n2\log\tfrac98$, the most that $n/2$ games can give, played one by one or together. For CHSH we show the exact average.}
 
 The gain over the magic square is a constant factor, about 6 per pair at large $n$, and about 11 over CHSH. It isn't a new kind of growth. The best perfect two-party game we found in print, by exponent per pair, is Lau's~\cite{lau}, with classical value $31/35$ on two pairs. That is 0.088 bits per pair, against our $\tfrac12$ in the limit.
 
 Ara\'ujo, Hirsch and Quintino~\cite{ahq} asked how to rule out local models in a \emph{single} run. For a classical chance of $10^{-5}$ they prove that 67{,}683{,}296 pairs are enough with parallel CHSH games, and 577{,}079 with a Khot--Vishnoi game, which needs a joint measurement on all the pairs. They note that 113 parallel magic squares, or 226 pairs, would do if no better classical strategy exists than the ones they found. Theorem~3 does it with 39 noiseless pairs. Their CHSH figure leaves some room for noise and ours doesn't. If many runs are allowed, 98 perfect magic squares one after another, or 196 pairs, are enough, so in total pairs the gain is about fivefold.
 
-With the rule in Corollary~8 below, 82 pairs are enough if each suffers an error with probability 1\%, the circuits are perfect and quantum players win 99\% of the time.
+With the rule in Corollary~8 below, 82 pairs are enough if each independently suffers an error with probability 1\%, the circuits are perfect and quantum players win 99\% of the time.
 
 \textbf{The catch is that the two settings are correlated}, because both contain $M$. The referee's two setting generators must share randomness in advance. Two independent generators can't run this test, though they can run CHSH or the magic square. That matters for closing the locality loophole with independent sources, such as light from opposite sides of the sky.
 
@@ -197,7 +197,7 @@ Suppose unknown Pauli errors hit at most $t$ of the $n$ pairs. An error flips th
 
 \emph{Proof.} Fix one error. It multiplies the term for $P$ in the proof of Theorem~3 by a sign that depends only on $P$. That leaves the term $P=I$ alone, and can't change the bound for any other $P$. There are $K_t$ errors, so add up. \qed
 
-If each pair suffers an error with probability 1\% and the circuits are perfect, 60 pairs still give at least 16.8 bits per run, against 2.5 for CHSH on the same pairs. We haven't modelled faults inside the circuits. A random Clifford circuit on 60 qubits needs many gates, so those faults, and not the pairs, would probably set the limit in practice.
+Suppose each pair independently suffers an error with probability 1\%, and the circuits are perfect. Allowing one bad pair in 60, quantum players win 88\% of the time and a run still gives at least 16.8 bits on average. CHSH on the same pairs gives 2.5, if the three Pauli errors are equally likely. We haven't modelled faults inside the circuits. A random Clifford circuit on 60 qubits needs many gates, so those faults, and not the pairs, would probably set the limit in practice.
 
 \section{Many copies: the price is the entanglement}
 Let $P(\rho)$ be the supremum of $C_\mu(p)$ over all finite sets of settings, all $\mu$ and all local measurements on $\rho$.
@@ -249,7 +249,7 @@ For $S=0$ both sides are 0. Let $S>0$, fix a small $\delta>0$ and let $D=\lfloor
 So the lower limit of $P(\psi^{\otimes N})/N$ is at least $S-2\delta$, for every $\delta>0$. \qed
 
 \sub{What it means}
-Van Dam, Gill and Gr\"unwald noticed that less entangled states can give stronger Bell tests, and suggested the oddity might disappear with joint measurements on many copies~\cite[\S VI]{vdgg}. For pure states it does, if the settings may be correlated. Our game needs that, as the Clifford game does. They regarded independent settings as the right choice~\cite[\S IV]{vdgg}, and there the question is still open. In the limit, evidence orders pure states exactly as entanglement does. 
+Van Dam, Gill and Gr\"unwald noticed that less entangled states can give stronger Bell tests, and suggested the oddity might disappear with joint measurements on many copies~\cite[\S VI]{vdgg}. For pure states it does, if the settings may be correlated. Our game needs that, as the Clifford game does. They regarded independent settings as the right choice~\cite[\S\S IV, VI]{vdgg}, and there the question is still open. In the limit, evidence orders pure states exactly as entanglement does. 
 
 Horodecki and Murta~\cite[Def.~1]{hm} define the same limit with any distribution of settings, and with local operations and classical communication allowed first. Those can't raise $E_R$, so their asymptotic relative entropy of nonlocality is exactly $S$ for every pure state.
 
@@ -288,10 +288,10 @@ Both cosmic papers also report a second, weaker run, and we show the stronger on
 \sub{Checks}
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item A fresh AI referee tried to break Theorems 1, 2, 9 and 10 and Lemma~11, and rewrote Theorem~13. A second one, new to the work, checked Theorems 12 and 13, Lemma~4, Corollaries 5 and 8 and a weaker Theorem~3. Neither found a broken step.
-\item A third read the finished paper cold and rederived the proofs. It corrected how we described earlier work and showed that Lemma~4 gives a better rate than we had claimed. @@LAST@@
+\item A third read the finished paper cold and rederived the proofs. It corrected how we described earlier work and showed that Lemma~4 gives a better rate than we had claimed. A fourth checked the proof of that rate (Lemma~6, Theorem~3, Corollaries 7 and 8) and found no broken step. We then corrected only the wording.
 \item We built the operator in Lemma~6 for two and three qubits and every $m$. Its second eigenvalue matches $\nu$ to six figures.
 \item Another agent was given only the question behind Theorem~9. It reached the same limit with a different game.
-\item We checked the fourth moment in Lemma~4 by listing every stabiliser basis for one, two and three qubits. The most consistent rule found scores 0.822 at two qubits, where the search was exhaustive, and 0.751, 0.521, 0.365 and 0.256 at three to six. The proved limit is 1 up to four qubits, 0.73 at five and 0.50 at six.
+\item We checked the fourth moment in Lemma~4 by listing every stabiliser basis for one, two and three qubits. The most consistent rule found scores 0.822 at two qubits, where the search was exhaustive, and 0.751, 0.521, 0.365 and 0.256 at three to six. The closed-form limit is 1 up to four qubits, 0.73 at five and 0.50 at six.
 \item Three numerical methods agree on $E_\mu=0.0462738$ bits for CHSH.
 \end{itemize}
 The game itself is too large to search at sizes where the bound has content, so there we rely on the proof.

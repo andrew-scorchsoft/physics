@@ -1,0 +1,19 @@
+n=2: 15 settings x 4 answers
+  m=1: best win chance found 0.9111; bound with own consistency never broken, least slack 0.00e+00; boxed omega 1.0000
+  m=2: best win chance found 1.0000; bound with own consistency never broken, least slack 1.11e-16; boxed omega 1.0000
+  exact half overlap: best 0.8889; least slack 3.70e-02; omega with nu=2^-n/2 1.0000
+  Cor 8, t=1, m=1: K=7, least slack per error -1.11e-16, tolerant win chance seen 1.0000
+  Cor 8, t=1, m=2: K=7, least slack per error 1.11e-16, tolerant win chance seen 1.0000
+n=3: 135 settings x 8 answers
+  m=1: best win chance found 0.8756; bound with own consistency never broken, least slack -4.44e-16; boxed omega 1.0000
+  m=2: best win chance found 0.5619; bound with own consistency never broken, least slack 7.55e-02; boxed omega 1.0000
+  m=3: best win chance found 1.0000; bound with own consistency never broken, least slack 1.11e-16; boxed omega 1.0000
+  Cor 8, t=1, m=1: K=10, least slack per error -4.44e-16, tolerant win chance seen 1.0000
+  Cor 8, t=1, m=2: K=10, least slack per error 3.34e-02, tolerant win chance seen 0.9750
+  Cor 8, t=1, m=3: K=10, least slack per error -1.11e-15, tolerant win chance seen 1.0000
+n=4: 2295 settings x 16 answers
+  m=1: best win chance found 0.7597; bound with own consistency never broken, least slack -6.66e-16; boxed omega 1.0000
+  m=2: best win chance found 0.6725; bound with own consistency never broken, least slack 3.28e-02; boxed omega 1.0000
+  m=3: best win chance found 0.4183; bound with own consistency never broken, least slack 2.10e-01; boxed omega 1.0000
+  m=4: best win chance found 1.0000; bound with own consistency never broken, least slack 0.00e+00; boxed omega 1.0000
+  exact half overlap: best 0.6500; least slack 7.99e-02; omega with nu=2^-n/2 1.0000

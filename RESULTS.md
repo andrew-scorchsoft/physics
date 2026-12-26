@@ -82,6 +82,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R59](#r59) | For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | ✅ Proved | ✍️ Worked out again | [notes](explorations/price-of-conspiracy) |
 | [R60](#r60) | There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1)). | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R61](#r61) | If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R69](#r69) | In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R70](#r70) | For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 
 ## Details
 
@@ -614,7 +616,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The size needed is enormous. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
+- **Weak point:** The size needed is enormous, and the two settings must be correlated with each other. For independent settings we only have the ceiling. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
 - **Used in:** [C15](CLAIMS.md#c15)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
@@ -636,4 +638,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A valid p-value turns into a minimum number of bits by a short change-of-measure argument. A referee corrected our first version, which gave too many.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r69"></a>
+### R69 · ✅ Proved
+
+**In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence.**
+
+- **Why:** Leon Bankston published the game in 2022 with an exponential bound but no rate, and asked for a better one. Ours joins the exact fourth moment of stabiliser states to an exact eigenvalue of a random walk. The idea of using the eigenvalue came from the AI that read our paper cold.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The two players' settings must be correlated in advance, so independent setting generators can't run it. Real circuits on 60 qubits make errors that we haven't modelled. We can't say it's the best possible bound.
+- **Used in:** [C16](CLAIMS.md#c16)
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r70"></a>
+### R70 · ✅ Proved
+
+**For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties.**
+
+- **Why:** It follows from R60, because the extra parties can turn the state into pairs without choosing a setting.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It counts evidence against fully local models only. For single copies with ever more parties, one bit already followed from known games.
 - **Source:** [notes](explorations/price-of-conspiracy)

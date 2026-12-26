@@ -224,4 +224,4 @@ summary = "How many bits hidden variables must know about the settings to fake q
 verdict = "For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs."
 builds_on = []
 ai = "Claude"
-checks = "@@C@@"
+checks = "Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since."

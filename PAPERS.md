@@ -216,3 +216,15 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **AI used:** Claude
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
+
+<a id="f01"></a>
+## F01 · The price of a conspiracy
+
+🟢 Current · 2026-12-26 · [PDF](papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) · [Source and files](papers/foundations/foundations-01)
+
+How many bits hidden variables must know about the settings to fake quantum entanglement, and a Bell test that makes the number large with simple circuits.
+
+**Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
+
+- **AI used:** Claude
+- **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.

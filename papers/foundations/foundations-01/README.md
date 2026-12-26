@@ -7,7 +7,7 @@ Andrew Lee Ward · 26 December 2026 · AI-assisted working paper for external re
 Quantum entanglement can't be explained by hidden instructions carried by each particle, unless those instructions somehow know which measurements will be made. You can't rule that out, but you can count what it takes. How many bits about the settings must the instructions hold?
 
 1. **For many copies of a pure state, the price per copy is exactly the entanglement entropy.** For a single pair it can be as low as 0.046 bits in the usual test. Measure many pairs together and the discount disappears.
-2. **A simple test already makes the price large.** The test uses only Clifford circuits, which quantum computers handle well. One perfect run with 60 entangled pairs has a classical chance below 6.3 in a billion, worth 27 bits. Sixty ideal CHSH tests are worth 2.8.
+2. **A simple test already makes the price large.** The test uses only Clifford circuits, which quantum computers handle well. One perfect run with 60 entangled pairs has a classical chance below 6.6 in a billion, worth 27 bits. Sixty ideal CHSH tests are worth 2.8.
 
 **What isn't ours.** Grudka and others proved that price equals evidence. Horodecki and Murta proved the ceiling. [Leon Bankston](https://arxiv.org/abs/2212.09933) published the Clifford game in 2022, proved that classical players win it exponentially rarely, and asked for a better bound. We supply one. We found no earlier example of that bound, or of the limit in point 1.
 
@@ -34,7 +34,7 @@ python ../../../explorations/price-of-conspiracy/scripts/verify.py     # Theorem
 | Folder or file | What it holds |
 | --- | --- |
 | `conspiracy.tex`, `*.pdf` | The paper and its figure |
-| `reviews/` | What the last two AI reviewers found, with their code |
+| `reviews/` | What the last two AI reviewers found, with their code. The first read an earlier draft, with a weaker bound |
 | [explorations/price-of-conspiracy](../../../explorations/price-of-conspiracy) | Full proofs, code, literature search, earlier referees and failed attempts |
 
 ## What to try to break

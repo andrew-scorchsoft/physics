@@ -12,4 +12,4 @@ a.grid(axis='y', color='#d9e5e9', lw=.5); a.set_axisbelow(True)
 for y, col, ls, t in ((c, '#008F6F', '-', 'Clifford game (proved floor)'), (n/2*math.log2(9/8), '#C4551F', '--', 'n/2 magic squares (ceiling)'), (n*.0462738, '#4A6FB5', '-.', 'n CHSH tests (exact)')):
     a.plot(n, y, color=col, lw=2, ls=ls); a.annotate(t, (n[-1], y[-1]), (6, 0), textcoords='offset points', va='center', fontsize=7.6)
 a.set_xlim(0, 120); a.set_ylim(0, 60); a.set_xlabel('Entangled pairs used, n'); a.set_ylabel('Evidence against local models (bits)')
-fig.savefig('evidence.pdf', metadata={'CreationDate': None, 'Creator': 'Andrew Ward'}); fig.savefig('/tmp/claude-0/s/943554169899/scratchpad/evidence.png', dpi=130) if os.path.isdir('/tmp/claude-0/s/943554169899/scratchpad') else None
+fig.savefig('evidence.pdf', metadata={'CreationDate': None, 'Creator': 'Andrew Ward'})

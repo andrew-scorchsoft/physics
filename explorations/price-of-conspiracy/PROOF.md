@@ -265,7 +265,7 @@ since √(1-a²)√(1-b²) ≤ 1 - |ab|. Average over P, and use Cauchy-Schwarz 
 
 **Proof.** The win chance is E 2^{-n/2} Σ_{P in x∩y} s^A_x(P) s^B_y(P). For fixed P, (x,y) is a uniform edge of Bankston's graph G_P, whose spectral ratio is 2^{-n/2} (Proposition 2 there). Argue as in Theorem H with ν = 2^{-n/2}. The value is at most 2^{-n/2}(1 + 1 + √15(1 + 2/(2^n - 1))), which is below 6 · 2^{-n/2} for n ≥ 6. For n ≤ 4 the claim is empty. ∎
 
-So a perfect run on n pairs is worth about n/2 - 2.8 bits. At 60 pairs, ω < 6.3 × 10^{-9}, or 27 bits. The numbers are in `results/spectral.txt`, and replace those after Theorem F.
+So a perfect run on n pairs is worth about n/2 - 2.8 bits. At 60 pairs, ω < 6.3 × 10^{-9}, or 27 bits. The numbers are in `results/spectral.txt`, and replace those after Theorem F. A fresh referee checked this section and found no broken step ([report](../../papers/foundations/foundations-01/reviews/theorem-3.md)).
 
 ### 6.4 Noise
 

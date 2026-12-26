@@ -19,3 +19,4 @@ All entries 26 December 2026.
 15. **Paper.** Drafted Foundations 01, "The price of a conspiracy".
 16. **Cold read.** A fourth AI read the finished paper and found no fatal error, but four things to fix. We'd claimed too much about the 2003 question, compared ourselves with a weak rival, cited the wrong theorem number, and used only part of our own lemma.
 17. **Half a bit per pair (Theorem H).** Following that last point, we proved the eigenvalue exactly by revealing the shared set one element at a time. The Clifford game went from a third of a bit to half a bit per pair.
+18. **Last referee.** Checked Theorem H and found no broken step. The eigenvalue matches exact fractions up to 40 qubits. The paper is finished.
