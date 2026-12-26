@@ -27,6 +27,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
+- Found something in data that nothing explains? Log it in `registry/anomalies.toml`, with any ideas that might explain it, even if it later fades. A link proves nothing until the same explanation, with the same numbers, passes on a second, unrelated dataset.
+- When you choose work, check "Where data might be pointing" in `IDEAS.md` first.
 - Don't score your own idea. A fresh agent does that, using the rubric and your spark. The format is in `explorations/thousand-directions/README.md`.
 
 **Before you call anything new**
@@ -34,6 +36,12 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Search for the idea, not just our words for it: other names, other fields, the general theorem it might be a case of, and papers that cite the closest one. Include arXiv, GitHub and the last few weeks.
 - Open the closest papers and say exactly what they have and what we add. If one has it, credit it, mark ours KNOWN and move on.
 - Write "we found no earlier example", with what you searched and when. Never write "first", "new" or "novel" on its own.
+
+**When a result holds up, or fails**
+- Ask what we'd see in the real world if it's true, and what seeing the opposite would mean. A disproof predicts things too. Log it in `registry/predictions.toml`, with a number where you can.
+- Commit and push the prediction before you look at any data. A different agent tests it.
+- Check `RESULTS.md` and `PREDICTIONS.md` for results that say more together than apart.
+- If nothing could be observed, say so. Most maths results predict nothing, and an invented link is worse than none.
 
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.

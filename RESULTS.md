@@ -39,6 +39,21 @@ Every main claim we've made, including the ones that turned out to be wrong.
 | [R26](#r26) | For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | ✅ Proved | [G08](PAPERS.md#g08) |
 | [R27](#r27) | A stable star that sits inside its own light ring must have a squared speed of sound above 0.68 of light's somewhere inside. | ✅ Proved | [G08](PAPERS.md#g08) |
 | [R28](#r28) | The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | 🔢 Numerical | [G08](PAPERS.md#g08) |
+| [R29](#r29) | If gravity and the Standard Model sit in one group SO(p,q), and the only unpaired matter is standard families, then p+q = 14. A single irreducible multiplet then holds one family or two, never three. | ✅ Proved | [notes](explorations/wave-1/t17-01) |
+| [R30](#r30) | One half-spinor of any SO(p,q) that contains gravity and the Standard Model never holds three net families. | ❌ False | [notes](explorations/wave-1/t17-01) |
+| [R31](#r31) | If linear classical-quantum gravity around flat space has finite noise and finite Lorentz-invariant decoherence, and a causal, translation-invariant response, only the trace of matter's stress affects the average metric. That rules out frame dragging, and light bending if the response is Lorentz invariant too. | ✅ Proved | [notes](explorations/wave-1/t05-34) |
+| [R32](#r32) | No classical theory of gravity can combine finite heating, Lorentz symmetry and Newton's force. | ❌ False | [notes](explorations/wave-1/t05-34) |
+| [R33](#r33) | Six of ten published rules for when a Higgs potential is stable fail on open regions of couplings, as printed on arXiv. | ✅ Proved | [notes](explorations/wave-1/t18-25) |
+| [R34](#r34) | The alternative left-right Higgs model has a complete, closed-form stability rule. | ✅ Proved | [notes](explorations/wave-1/t18-25) |
+| [R35](#r35) | A classical system can match every one-, two- and three-reading average and small-push response of a quantum one, as closely as you like. | ✅ Proved | [notes](explorations/wave-1/t18-01) |
+| [R36](#r36) | With eight supercharges, the parity rule used in recent string uniqueness arguments fixes none of the four-gluon numbers. | ✅ Proved | [notes](explorations/wave-1/t02-05) |
+| [R37](#r37) | Through six derivatives and to first order in the corrections, only Einstein-Maxwell theory keeps every static extremal charged horizon smooth under aligned tides. | ✅ Proved | [notes](explorations/wave-1/t06-07) |
+| [R38](#r38) | For a scalar field with positive probabilities and Lorentz symmetry, the spectral dimension never falls below the real one at any scale. | ✅ Proved | [notes](explorations/wave-1/t04-01) |
+| [R39](#r39) | Gravity can't be trapped on a flat wall in a world without gravity, if local energy adds up to the total whatever the shape of the box. | ✅ Proved | [notes](explorations/wave-1/t17-28) |
+| [R40](#r40) | In eleven dimensions with maximal supersymmetry, no tree-level theory has the string's four-graviton amplitude. | ✅ Proved | [notes](explorations/wave-1/t02-02) |
+| [R41](#r41) | In the least noisy models of classical gravity without smearing, mirror-symmetric bodies shifted within 72 degrees of the line joining them never become entangled. | ✅ Proved | [notes](explorations/wave-1/t05-01) |
+| [R42](#r42) | Watching a quantum clock can't slow it by a fraction e without scrambling it at a rate of at least w√(2e). | ❌ False | [notes](explorations/wave-1/t05-101) |
+| [R43](#r43) | A two-level clock slowed by steady watching must scramble at a rate of at least w√(e(2-e)). | ✅ Proved | [notes](explorations/wave-1/t05-101) |
 
 ## Details
 
@@ -300,3 +315,135 @@ Every main claim we've made, including the ones that turned out to be wrong.
 - **Weak point:** It follows quickly from known physics, so we don't claim to be first.
 - **Used in:** [D11](DIRECTIONS.md#d11)
 - **Source:** [G08](PAPERS.md#g08)
+
+<a id="r29"></a>
+### R29 · ✅ Proved
+
+**If gravity and the Standard Model sit in one group SO(p,q), and the only unpaired matter is standard families, then p+q = 14. A single irreducible multiplet then holds one family or two, never three.**
+
+- **Why:** Character argument that covers every embedding, plus exact computer scans. Two AI referees checked it.
+- **Weak point:** Assumes no other unpaired matter, four dimensions and unbroken Lorentz symmetry. Complex groups such as SO(14,C) are open. The version without gravity was already known.
+- **Source:** [notes](explorations/wave-1/t17-01)
+
+<a id="r30"></a>
+### R30 · ❌ False
+
+**One half-spinor of any SO(p,q) that contains gravity and the Standard Model never holds three net families.**
+
+- **Why:** Counting only spin-1/2 particles, SO(7,15) gives 3 and SO(3,19) gives 5. Both have other unpaired particles left over.
+- **Source:** [notes](explorations/wave-1/t17-01)
+
+<a id="r31"></a>
+### R31 · ✅ Proved
+
+**If linear classical-quantum gravity around flat space has finite noise and finite Lorentz-invariant decoherence, and a causal, translation-invariant response, only the trace of matter's stress affects the average metric. That rules out frame dragging, and light bending if the response is Lorentz invariant too.**
+
+- **Why:** A record of spin-2 sources would need decoherence that is negative for some of them. Two AI referees checked the main steps.
+- **Weak point:** Weak fields around flat space only. Heavy-tailed noise might escape. The key symmetry step was already known (arXiv 2203.13187).
+- **Source:** [notes](explorations/wave-1/t05-34)
+
+<a id="r32"></a>
+### R32 · ❌ False
+
+**No classical theory of gravity can combine finite heating, Lorentz symmetry and Newton's force.**
+
+- **Why:** A simple theory in which gravity responds only to the trace does all three, over any range of distances you choose.
+- **Source:** [notes](explorations/wave-1/t05-34)
+
+<a id="r33"></a>
+### R33 · ✅ Proved
+
+**Six of ten published rules for when a Higgs potential is stable fail on open regions of couplings, as printed on arXiv.**
+
+- **Why:** Exact counterexamples in rational numbers, rebuilt from the authors' source files with separate code.
+- **Weak point:** We chose the ten papers by hand, so this says nothing about how common such errors are. Journal versions haven't all been checked.
+- **Source:** [notes](explorations/wave-1/t18-25)
+
+<a id="r34"></a>
+### R34 · ✅ Proved
+
+**The alternative left-right Higgs model has a complete, closed-form stability rule.**
+
+- **Why:** Exact minimisation over directions, checked by brute force on thousands of random couplings.
+- **Weak point:** Part of the third condition was already known for related models.
+- **Source:** [notes](explorations/wave-1/t18-25)
+
+<a id="r35"></a>
+### R35 · ✅ Proved
+
+**A classical system can match every one-, two- and three-reading average and small-push response of a quantum one, as closely as you like.**
+
+- **Why:** Explicit construction, with the exact condition for a perfect match.
+- **Weak point:** The classical system is built for the purpose and isn't meant to be natural.
+- **Source:** [notes](explorations/wave-1/t18-01)
+
+<a id="r36"></a>
+### R36 · ✅ Proved
+
+**With eight supercharges, the parity rule used in recent string uniqueness arguments fixes none of the four-gluon numbers.**
+
+- **Why:** Explicit supersymmetric interactions that leave the numbers free and still obey the rule.
+- **Weak point:** The rule is applied to one six-scalar amplitude. Applying it to all of them might restore some or all of the values.
+- **Source:** [notes](explorations/wave-1/t02-05)
+
+<a id="r37"></a>
+### R37 · ✅ Proved
+
+**Through six derivatives and to first order in the corrections, only Einstein-Maxwell theory keeps every static extremal charged horizon smooth under aligned tides.**
+
+- **Why:** Exact computer-assisted algebra. One six-derivative term passes at first order in the tide and fails at second.
+- **Weak point:** It can't be extended to eight derivatives as it stands. Much of the four-derivative half was already known.
+- **Source:** [notes](explorations/wave-1/t06-07)
+
+<a id="r38"></a>
+### R38 · ✅ Proved
+
+**For a scalar field with positive probabilities and Lorentz symmetry, the spectral dimension never falls below the real one at any scale.**
+
+- **Why:** Short inequality proof.
+- **Weak point:** A small step. It doesn't cover the graviton or the usual gauge-invariant operators.
+- **Source:** [notes](explorations/wave-1/t04-01)
+
+<a id="r39"></a>
+### R39 · ✅ Proved
+
+**Gravity can't be trapped on a flat wall in a world without gravity, if local energy adds up to the total whatever the shape of the box.**
+
+- **Why:** Slice-by-slice version of the Weinberg-Witten argument.
+- **Weak point:** The main point was already published as a remark in hep-th/0209104. The "adds up" assumption is needed.
+- **Source:** [notes](explorations/wave-1/t17-28)
+
+<a id="r40"></a>
+### R40 · ✅ Proved
+
+**In eleven dimensions with maximal supersymmetry, no tree-level theory has the string's four-graviton amplitude.**
+
+- **Why:** One line from a published result that supersymmetry forbids the D^4R^4 term.
+- **Weak point:** The deciding step is from 2010 (arXiv 1009.0743), so this isn't a new theorem.
+- **Source:** [notes](explorations/wave-1/t02-02)
+
+<a id="r41"></a>
+### R41 · ✅ Proved
+
+**In the least noisy models of classical gravity without smearing, mirror-symmetric bodies shifted within 72 degrees of the line joining them never become entangled.**
+
+- **Why:** Proof with certified numbers.
+- **Weak point:** The companion result, that plates shifted sideways can be entangled, was published days earlier (Zenodo 25304596 and arXiv 2612.39828).
+- **Source:** [notes](explorations/wave-1/t05-01)
+
+<a id="r42"></a>
+### R42 · ❌ False
+
+**Watching a quantum clock can't slow it by a fraction e without scrambling it at a rate of at least w√(2e).**
+
+- **Why:** Clocks with three or more levels, or a fast hidden stop-start, can beat it.
+- **Source:** [notes](explorations/wave-1/t05-101)
+
+<a id="r43"></a>
+### R43 · ✅ Proved
+
+**A two-level clock slowed by steady watching must scramble at a rate of at least w√(e(2-e)).**
+
+- **Why:** Short proof, and the limit is reached. Two AI referees checked different parts.
+- **Weak point:** Only for two levels and steady watching. Specialists may already know it, and textbooks on nuclear magnetic resonance weren't checked.
+- **Source:** [notes](explorations/wave-1/t05-101)

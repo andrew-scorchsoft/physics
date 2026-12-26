@@ -1,0 +1,3 @@
+Pantheon+ Om=0.3316+-0.0182 chi2=1402.9 N 1590
+DES-Dovekie Om=0.3303+-0.0153 chi2=1631.4 N 1820
+DESI DR2 Om=0.2975+-0.0086 chi2=10.3

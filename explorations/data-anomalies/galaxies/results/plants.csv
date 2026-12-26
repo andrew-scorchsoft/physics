@@ -1,0 +1,15 @@
+test,data,runs,fraction_p_below_0.05,median_p
+M17,scrambled,60,0.08,0.481
+M17,planted 1.0 km/s per standard step of mass,20,1.00,0.0005
+M6b,scrambled (signs flipped),60,0.08,0.455
+M6b,planted 1.0 km/s per standard step of tilt,20,1.00,0.0005
+W1,scrambled,200,0.04,0.484
+W1,planted 3% excess,100,0.98,0.000999
+C5,scrambled,60,0.02,0.549
+C7,scrambled,60,0.05,0.508
+C5,planted slope 0.5 in the north,30,1.00,0.00025
+C7,planted slope 0.5 in the north,30,1.00,0.00025
+H1,scrambled,200,0.05,0.514
+H1,planted 1.0 km/s per standard step of colour,100,0.96,0.00249
+S15,fake galaxies with full-strength wiggles,25,0.00,0.802
+S15,fake galaxies with wiggles at 0.4 strength,25,0.16,0.198

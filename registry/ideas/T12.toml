@@ -640,3 +640,37 @@ descendant = false
 helps = ["T08", "T14", "T16"]
 scores = [1, 5, 4, 5, 3, 2, 2, 1]
 scorer_notes = ["Reflection symmetry times CP gives the cancellation at once; tidy, true and minor. Vilenkin 1979 is the closest."]
+
+[[idea]]
+id = "T12-101"
+title = "Can a classical system that gives up no work copy a vacuum's three-point functions?"
+claim = "Some three-point data of a quantum ground state can't be matched by any classical system with a time-independent Hamiltonian bounded below, in a state that is a decreasing function of its energy."
+why = "Two-point zero-point noise can be copied by such a system. At third order a self-running copy with bounded energy also exists, but a tailor-made push can extract work from it. If no work-free copy exists, there is a low-order test of the vacuum that needs only energy conservation and the second law for one system."
+first = "Take one anharmonic oscillator to first order in the cubic coupling. Write the classical three-point averages and brackets for a density F(H), and test for a linear inequality linking the third moment to the second-order response."
+kill = "An explicit set of classical wells with one shared decreasing F(H) that matches an arbitrary finite-level Gibbs state's three-point functions at all times."
+closest = "Opened arXiv 2604.18416 (same Hamiltonian, classical against quantum evolution). 2508.12797 and 2001.09149 as cited in explorations/wave-1/t18-01, not opened by me. No passive three-point result found."
+descendant = true
+helps = ["T05", "T14", "T16", "T18"]
+scores = [2, 3, 3, 4, 3, 3, 4, 2]
+scorer_notes = ["Reasonable next step, but 'some three-point data' must be made concrete, because a flexible rival can always be redesigned. Start with a proved inequality for decreasing F(H), then look for the quantum violation."]
+spotted_in = "explorations/wave-1/t18-01"
+spotted_by = "T18-01 team, wave 1"
+spark = "The two-point copy works because each frequency can be placed at its own energy. Three-point data tie three frequencies to one trajectory, which removes that freedom."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T12-102"
+title = "One classical field that copies every three-point function of an interacting vacuum"
+claim = "For an interacting quantum field in its vacuum there is a single classical random field, with Poisson brackets that vanish between spacelike separated points, whose averages and nested brackets equal all one-, two- and three-point functions at all points at once, not just for a finite list of readings."
+why = "It would settle whether any amount of two- and three-point data about a field, gravitons included, can show it is quantum without extra assumptions."
+first = "Use a weakly coupled cubic scalar on a small lattice, then the continuum limit. Check that the padding taken from the two-point function to supply the third moments stays positive as the spacing shrinks."
+kill = "A continuity bound that every classical random field with these two-point functions must obey and that the quantum three-point function breaks when infinitely many smeared readings are used together."
+closest = "arXiv 1308.4239 and 2604.18416 (opened). Seen in search: hep-th/0507126 (classical simulation of quantum fields) and quant-ph/0607165 (classical random fields). None matches interacting three-point functions and brackets."
+descendant = true
+helps = ["T05", "T14", "T16", "T18"]
+scores = [2, 3, 3, 3, 3, 3, 3, 2]
+scorer_notes = ["Likely true: rare large bursts supply third moments at vanishing cost in spread, so an infinite list should converge. That makes it a technical extension. The continuum limit is the only real risk."]
+spotted_in = "explorations/wave-1/t18-01"
+spotted_by = "T18-01 team, wave 1"
+spark = "The referee check in explorations/wave-1/t18-01 shows brackets of commuting readings vanish identically, and that Reeh-Schlieder removes the zero-spread exception for any finite list of local readings. Only the infinite list is left."
+scored_by = "independent scorer, wave 1"

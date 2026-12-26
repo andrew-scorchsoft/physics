@@ -1,0 +1,23 @@
+all showers above 2.5 EeV                                  n= 21567  value=+0.0157  sigma=+3.27  one-sided p=0.0002
+above 3 EeV                                                n= 14572  value=+0.0115  sigma=+1.95  one-sided p=0.0246
+above 4 EeV                                                n=  8317  value=+0.0090  sigma=+1.20  one-sided p=0.1196
+above 5 EeV                                                n=  5526  value=+0.0049  sigma=+0.56  one-sided p=0.2829
+above 8 EeV                                                n=  2453  value=-0.0019  sigma=-0.17  one-sided p=0.5705
+2.5 to 3 EeV                                               n=  6995  value=+0.0002  sigma=+0.28  one-sided p=0.4003
+3 to 5 EeV                                                 n=  9046  value=-0.0001  sigma=-0.07  one-sided p=0.5257
+steep showers, under 38 degrees                            n= 10841  value=+0.0305  sigma=+4.52  one-sided p=0.0002
+slanted showers, 38 to 60 degrees                          n= 10726  value=+0.0008  sigma=+0.12  one-sided p=0.4563
+first half of the years                                    n= 10783  value=+0.0200  sigma=+2.98  one-sided p=0.0016
+second half of the years                                   n= 10784  value=+0.0115  sigma=+1.70  one-sided p=0.0404
+after removing altitude trend                              n= 21567  value=+0.0012  sigma=+0.25  one-sided p=0.3855
+after removing zenith and season                           n= 21567  value=+0.0159  sigma=+3.31  one-sided p=0.0006
+altitude quartile edges [1346. 1378. 1394. 1428. 1605.]
+mean log-energy residual by altitude quartile ['+0.0068+-0.0071', '+0.0094+-0.0071', '+0.0062+-0.0072', '-0.0225+-0.0068']
+by sector from east, anticlockwise ['0:+0.0064+-0.0094', '45:+0.0004+-0.0096', '90:-0.0168+-0.0103', '135:-0.0165+-0.0096', '180:-0.0116+-0.0117', '225:-0.0009+-0.0085', '270:+0.0376+-0.0104', '315:-0.0056+-0.0111']
+surface/fluorescence energy ratio, hybrids                 n=   383  value=+0.0390  sigma=+3.74  one-sided p=0.0002
+both halves, any direction: amplitude 0.0167 two-sided p 0.0033498325083745812
+rank correlation between altitude and the claimed direction -0.885
+downhill direction of the array, degrees from east: -22.7  slope, degrees: 0.19
+planted 0% change on scrambled energies: caught at p<0.05 in 4 of 40
+planted 2% change on scrambled energies: caught at p<0.05 in 33 of 40
+planted 4% change on scrambled energies: caught at p<0.05 in 40 of 40

@@ -1,0 +1,47 @@
+kind,test,planted,runs,share_p_below_0.05,median_p
+quiet,P01,,40,0.075,0.495
+quiet,P03,,40,0.075,0.6194
+quiet,P05,,40,0.05,0.4652
+quiet,P07,,40,0.15,0.4229
+quiet,P08,,40,0.025,0.5622
+quiet,P09,,40,0.05,0.5373
+quiet,P11,,40,0.075,0.5423
+quiet,P12,,40,0.075,0.4303
+quiet,P15,,40,0.125,0.49
+quiet,P16,,40,0.025,0.4975
+quiet,P17,,40,0.025,0.6816
+quiet,P19,,40,0.175,0.3532
+quiet,P20,,40,0.025,0.5007
+quiet,P21,,40,0.1,0.4399
+quiet,P22,,40,0.075,0.4254
+quiet,P23,,40,0.0,0.4975
+quiet,P24,,40,0.05,0.4428
+quiet,D01,,40,0.025,0.4925
+quiet,D03,,40,0.0,0.5672
+quiet,D05,,40,0.075,0.3557
+quiet,D07,,40,0.05,0.4129
+quiet,D09,,40,0.0,0.4925
+quiet,D10,,40,0.05,0.5174
+quiet,D11,,40,0.025,0.5124
+quiet,D12,,40,0.075,0.5746
+quiet,D13,,40,0.075,0.3856
+quiet,D14,,40,0.0,0.4826
+quiet,D15,,40,0.0,0.5323
+planted,P03,0.02 mag dipole,20,0.4,0.0871
+planted,P03,0.04 mag dipole,20,1.0,0.005
+planted,P11,0.015 mag per sd,20,0.6,0.0149
+planted,P11,0.03 mag per sd,20,1.0,0.005
+planted,P15,0.03 mag wiggle,20,0.6,0.0174
+planted,P15,0.06 mag wiggle,20,1.0,0.005
+planted,P19,0.4 mag outliers in 3%,20,1.0,0.005
+planted,P19,0.8 mag outliers in 3%,20,1.0,0.005
+planted,D01,0.03 mag offset of one field,20,0.2,0.1891
+planted,D01,0.05 mag offset of one field,20,0.75,0.0249
+planted,D10,0.05 mag chip scatter,20,1.0,0.005
+planted,D10,0.1 mag chip scatter,20,1.0,0.005
+planted,D15,0.03 mag wiggle,20,0.65,0.0124
+planted,D15,0.06 mag wiggle,20,1.0,0.005
+planted,D12,0.015 mag colour scatter between fields,20,0.65,0.0124
+planted,D12,0.03 mag colour scatter between fields,20,1.0,0.005
+planted,D14,0.05 arcsec shift,20,0.45,0.0815
+planted,D14,0.15 arcsec shift,20,1.0,0.0

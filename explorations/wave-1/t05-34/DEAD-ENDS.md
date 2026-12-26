@@ -1,0 +1,14 @@
+# Dead ends for T05-34
+
+- **"Finite heating rules out invariant classical gravity."** FALSE for the scalar part. Kernels that fall off with the invariant p^2 heat a free particle at a finite rate. Heating is the wrong lever. Positivity at spacelike momentum is the right one.
+- **"The noise blows up at the light cone, so a 1/r force is impossible."** Only for noise that is steady in time. If the field starts at some moment, the noise grows instead, and a free particle at rest still heats at a finite rate because it never sits on the light cone (except at zero momentum).
+- **"An invariant classical scalar always makes the vacuum glow."** FALSE if all coupled matter has mass. The kernel can be tuned so that the pair-creation rate is exactly zero at lowest order (Example B). It takes massless quanta to rule out the 1/r tail.
+- **Restricting the spin-2 noise and decoherence to timelike momentum.** It cures the negative rates but, with finite noise, switches off the spin-2 force. By causality it then switches off the waves too.
+- **Letting the field noise break Lorentz symmetry while decoherence doesn't.** No help. Zero decoherence already forces zero response.
+- **First version of the numerical cross-check.** It only showed that traceless tensors grow under boosts, which doesn't exclude a form that ignores them. It was replaced by a scan of all forms fixed by finite boosts.
+- **Letting decoherence be infinite only where it's awkward.** No help in a causal Gaussian theory with finite metric noise and Lorentz-invariant, lower semicontinuous decoherence. Symmetry spreads any one finite value to all spin-2 sources at nearby momenta, and there it must be zero (Theorem A4). So it's infinite for every compact spin-2 difference, or useless. The infinite case is consistent on paper, and only observed interference rules it out.
+- **Selling the symmetry argument as new.** It isn't. Bednorz and Belzig published it for noise in 2022 (2203.13187, section II.A).
+- **Theorem A4 with "traceless part" read as b - (1/4) eta tr b.** FALSE. Pure spin-0 sources have a non-zero one. The second referee's counterexample gives them zero decoherence, everything else infinite decoherence, and a spin-2 response. The spin-2 part has to be p^2 b - (1/3)(p^2 eta - p p) tr b.
+- **Extending decoherence "by continuity" in A4 when the theory has a start time.** FALSE step in our first proof, because A4 had given up continuity. It is replaced by a limit of cut-off sources, which needs lower semicontinuity.
+- **Cutting those sources off in time only.** Not enough. A boost tilts the cut, so the boosted source no longer begins at a finite time. Cut off in space as well.
+- **Applying A1 directly to an everlasting ring or a free light pulse.** Neither is a compact conserved source, which can have no net energy, momentum or angular momentum. Put the balancing part far away, or take a limit.

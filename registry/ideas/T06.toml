@@ -81,7 +81,7 @@ scorer_notes = ["Clean structural rule with named counterexample tests; regulari
 
 [[idea]]
 id = "T06-07"
-status = "active"
+status = "done"
 title = "Only the trivial theory keeps every charged extremal horizon smooth"
 claim = "Among photon-graviton effective theories with four- and six-derivative terms, the only one, up to field redefinitions, in which every static extremal black hole stays smooth under arbitrary small coaxial tides is Einstein-Maxwell itself with all invariant coefficients zero."
 why = "If true, smooth extremal horizons cannot survive integrating out charged particles, so real quantum matter must show up at zero-temperature horizons."
@@ -92,6 +92,9 @@ descendant = false
 helps = ["T01", "T02", "T17"]
 scores = [3, 3, 5, 4, 3, 3, 3, 2]
 scorer_notes = ["Finite injectivity matrix from published shifts (2403.00051). Sharp, though field redefinitions, six-derivative terms and log coefficients add work."]
+outcome = "Holds through six derivatives, to first order in the couplings. One six-derivative term hides from weak tides but shows up at second order. The claim can't be extended to eight derivatives as it stands."
+prior_check = "Searched on 26 December 2026 for tidal exponents, six-derivative charged holes and second-order tides. Much of the four-derivative half was in 2612.01349. We found no earlier example of the rest."
+no_prediction = "The mark appears only on black holes carrying almost all the charge they can, and real ones are thought to be nearly neutral."
 
 [[idea]]
 id = "T06-09"
@@ -679,3 +682,37 @@ descendant = false
 helps = ["T12", "T04", "T17"]
 scores = [3, 4, 4, 3, 3, 3, 3, 2]
 scorer_notes = ["Clean ODE problem with exact two-dimensional stress; related semiclassical inner-horizon work exists, and static ansatz limits the censorship claim."]
+
+[[idea]]
+id = "T06-101"
+title = "Does the supersymmetric correction also spare spinning charged horizons?"
+claim = "The six-derivative term K = S^2 Sbar - (1/2) S tr(W+W+) - F+W+W+F+ (plus conjugate) gives zero first-order shift to the exponent gamma=1 of the extremal Kerr-Newman throat, for every spin."
+why = "The gamma=1 shift is what makes tidal forces on near-extremal Kerr-Newman holes grow like 1/T. One term that avoids it at every spin would tie the effect to broken supersymmetry even though Kerr-Newman itself is never supersymmetric."
+first = "Expand the K-corrected Kerr-Newman throat to second order in spin and calculate the gamma=1 residue exactly."
+kill = "A non-zero shift at any spin, for instance at second order in the spin."
+closest = "Opened arXiv 2403.00051: four-derivative shifts of gamma=1 for Kerr-Newman. 2303.07358 (seen in search) has six-derivative terms for Kerr, uncharged. No charged spinning six-derivative result found."
+descendant = true
+helps = ["T01", "T12", "T17"]
+scores = [2, 4, 5, 4, 3, 2, 2, 1]
+scorer_notes = ["One exact number at second order in spin can kill it, so it is a good short test. K already failed once at second order in the tide, so expect failure here too."]
+spotted_in = "explorations/wave-1/t06-07"
+spotted_by = "T06-07 team, wave 1"
+spark = "K is invisible at first order to all tides of the non-spinning hole, including those that break supersymmetry, so its exponent shifts vanish for a reason stronger than the BPS property. (It fails at second order in the tide, but this claim is only about the first-order exponent.)"
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T06-102"
+title = "Does any real correction to Einstein-Maxwell theory survive aligned tides of every strength?"
+claim = "To first order in the couplings and at any derivative order, a photon-graviton correction in four dimensions leaves extremal Reissner-Nordstrom horizons of every size and charge mix smooth under all static coaxial tides, to every order in the tide, only if (up to field redefinitions) its field equations vanish on every static axisymmetric Einstein-Maxwell solution."
+why = "It would say that a perfectly smooth tided extremal horizon is a fingerprint of the exact integrability of Einstein-Maxwell theory, with no exception even for supersymmetric corrections."
+first = "Run explorations/wave-1/t06-07/scripts/second_order.py (exact fractions, about 2 seconds a term) on every eight-derivative term that survives first-order tides, then on l=2 with l=3."
+kill = "One eight-derivative combination that passes second- and third-order tides but has non-zero field equations on some static coaxial Einstein-Maxwell solution."
+closest = "Opened arXiv 2612.01349: Einstein-Maxwell stays smooth for common-axis tides, using an integrable harmonic map; no classification of corrections. Registry T06-06 is related, not the same."
+descendant = true
+helps = ["T01", "T02", "T17"]
+scores = [2, 2, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["A counterexample at eight derivatives would end it fast, but proving every order is a different matter. T06-06 covers integrability from the other side. Absorb the eight-derivative classification as step one."]
+spotted_in = "explorations/wave-1/t06-07"
+spotted_by = "T06-07 team, wave 1"
+spark = "The only six-derivative term that hides from linear tides fails at second order with coefficient exactly -6, and so does its whole family: (-1)^n (6/35) n(n-1)(4n-3)(6n-5). The one known survivor, (*W.W)^2, vanishes identically on static solutions."
+scored_by = "independent scorer, wave 1"

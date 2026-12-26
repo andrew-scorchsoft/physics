@@ -1,0 +1,16 @@
+# Patterns in data that didn't fit when we first saw them. Keep the ones that faded.
+# status: open, weak, ordinary, known or gone.
+# Each [[anomaly.match]] links to an idea in registry/ideas/. result: untested, passed, failed or inconclusive.
+# "passed" means the same explanation, with the same numbers, came true in a second, unrelated dataset, tested by a different agent.
+
+[[anomaly]]
+id = "A01"
+title = "The microwave sky seems to break a Bell inequality"
+what = "A 2025 paper reported Bell-type values above two, such as 2.43 in one WMAP band. Values above two usually point to entanglement."
+data = "Planck and WMAP microwave sky maps"
+odds = "Not the issue. A purely classical sky gives a similar value, 2.49."
+ordinary = "It happens when the mask selects different directions for each pair. With one common selection, our classical sky returns to 2.00. See C10 in CLAIMS.md."
+earlier = "Dale et al. (2025), arXiv:2502.13846, Table 2. Ours is a separate control and doesn't recreate every choice in their method."
+status = "ordinary"
+date = "2026-12-26"
+notes = "papers/dark-sector/observations/survey/witness"

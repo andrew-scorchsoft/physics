@@ -2,7 +2,7 @@
 
 [[idea]]
 id = "T05-01"
-status = "active"
+status = "known"
 title = "Two flat plates shifted sideways can be entangled by unsmeared classical gravity"
 claim = "In the least noisy classical-gravity model (Diosi-Penrose kernel, no smearing), two disjoint uniform discs facing each other across a gap one tenth of their radius, each superposed sideways by about one radius, become entangled. The published no-entanglement theorem covers only shifts along the line joining the masses."
 why = "Shows that gravity-made entanglement with intact Newtonian force need not prove gravity is quantum. It would correct how the flagship test is read."
@@ -13,6 +13,8 @@ descendant = false
 helps = ["T11", "T18", "T20"]
 scores = [3, 5, 5, 4, 4, 3, 3, 3]
 scorer_notes = ["Opened 2611.38148: theorem covers only collinear shifts, threshold sqrt2, though its corollary reads wider. Thin close discs push G towards 1; claim looks true.", "Reproduced: G=1.373 for the stated discs, below 1.414; thinner discs give 1.25. Contradicts the broad reading of 2611.38148's plane theorem. Sideways smeared point masses already entangle in 2411.02287.", "My form-factor integral gives ratio 1.373, below root 2, so it's true. 2611.38148 proves only collinear shifts though its abstract says any plane separation; 2411.02287 needs small gaps. Real correction, experimentally remote."]
+outcome = "True, but published in December 2026 (Zenodo 25304596, then arXiv 2612.39828 appendix E). We add certified numbers and a proved safe zone for shifts within 72 degrees of the joining line."
+prior_check = "Searched on 26 December 2026 for tilted and transverse shifts, critical angles and Diósi-Penrose plates. We found no earlier example of the 72-degree range."
 
 [[idea]]
 id = "T05-02"
@@ -392,6 +394,8 @@ descendant = false
 helps = ["T17", "T09", "T01"]
 scores = [4, 2, 3, 4, 3, 4, 4, 3]
 scorer_notes = ["Carney-Matsumura 2412.04839 covers only constant kernels and disclaims generality; 2507.06954 has no gravity. Scalar lemma is a checkable integral.", "Relativistic Markovian obstruction is argued by Diosi 2404.07723, and 2512.19346 names vacuum heating. The no-go needs classes of non-white kernels closed off, which is the hard part.", "Lorentz-invariant white noise giving infinite heating is long known in collapse models (2310.14969 review); 2511.10738 does the stochastic Klein-Gordon toy. The all-kernel gravity theorem is new but hard; non-Markovian escape 2507.06954."]
+outcome = "The original claim is false, because a Lorentz-invariant scalar theory gives finite heating and a Newton-like force. A replacement is proved: linear classical-quantum gravity around flat space, with finite noise, Poincaré-invariant decoherence and a causal, translation-invariant response, has no frame dragging or light bending. The main loophole is heavy-tailed noise."
+prior_check = "Searched on 26 December 2026 for covariant hybrid gravity, invariant noise kernels and spin-2 positivity. The key symmetry step is known (Bednorz and Belzig 2203.13187), and 2401.05514 states the local case without proof. We found no earlier proof for kernels with memory."
 
 [[idea]]
 id = "T05-35"
@@ -731,3 +735,126 @@ descendant = false
 helps = ["T01", "T02", "T09"]
 scores = [4, 2, 3, 2, 3, 3, 2, 2]
 scorer_notes = ["No agreed relativistic classical-quantum gravity exists to boost, so the conclusion rests on an assumed extrapolation of the Newtonian noise floor."]
+
+[[idea]]
+id = "T05-101"
+status = "done"
+title = "Could being watched by gravity be what slows time?"
+claim = "It can't, by stop-start alone. If repeated observation, with nothing fed back, slows a clock of frequency w by a small fraction e, it must also scramble the clock at a rate of at least about w times the square root of 2e. This holds for any memoryless quantum process and any number of levels."
+why = "Splits gravity-as-observer ideas in two. If true, gravitational time dilation must come from something done with the measurement result, never from the act of measuring, which narrows what a non-quantum theory of gravity can look like."
+first = "Two-level case: the slowed frequency squared is w^2 minus (g1-g2)^2/4 and the decay rate is (g1+g2)/2, which gives the limit directly. Then extend it to many levels and to clocks that share one overall slowdown."
+kill = "A memoryless process on a finite-level clock, with no feedback or extra energy term, that slows every transition by the same fraction while scrambling it more slowly than the limit allows."
+closest = "Khosla and Altamirano 1611.09919 treat gravity as a measurement-and-feedback channel acting on clocks (abstract read only). Tilloy and Diosi 1509.08705 get Newtonian gravity from collapse plus feedback. A short search on 26 December 2026 found no paper stating this limit."
+descendant = false
+helps = ["T11", "T16"]
+spotted_in = "a question from Andrew Lee Ward"
+spotted_by = "Andrew Lee Ward, made precise by the orchestrating agent"
+spark = "Andrew asked whether gravity might partly observe particles, and whether that stop-start could be why time runs slower near mass. The quantum Zeno effect does slow watched systems. But for a strontium clock, a quick two-level sum says Earth's full time dilation would scramble it in about 10 picoseconds, and even the shift across 1 millimetre would take under a microsecond."
+scores = [2, 5, 3, 5, 3, 2, 2, 2]
+scored_by = "independent scorer, who didn't see the results"
+notes = "explorations/wave-1/t05-101"
+outcome = "False as written. Watching alone can slow some clocks while scrambling them less than we claimed. The limit does hold for a two-level clock under steady watching, where matching Earth's full slowdown would scramble it in about 10 picoseconds. A weaker limit, averaged over all modes, holds for any number of levels. Clocks with spare levels, or a very fast hidden stop-start, escape it, but nothing explains why gravity would slow every clock alike. Two separate AI referees checked the proofs."
+prior_check = "Searched on 26 December 2026 by the explorer, scorer, referee and settling agent. We found no earlier statement of the two-level limit, the averaged limit or the example with nothing destroyed. The mechanisms are known, including that a watched two-level system runs slow (Goan and Milburn cond-mat/0103005). Textbooks on nuclear magnetic resonance are the likeliest place to find the two-level limit, and weren't checked."
+no_prediction = "The steady-watching version is already ruled out by existing clocks, so it's no longer a prediction. The fast stop-start version does predict something, and that's been proposed as its own idea."
+
+[[idea]]
+id = "T05-102"
+title = "The exact tilt at which classical gravity starts to entangle solid bodies"
+claim = "For two mirror-symmetric bodies with non-negative density, separated by a plane and shifted at an angle to its normal, minimal unsmeared classical gravity can entangle them if and only if the angle exceeds one critical value between 72.2 and 79.1 degrees."
+why = "Turns the no-entanglement theorem into a sharp design rule for experiments that shift flat or square masses at an angle."
+first = "Pose it as a linear programme over lateral autocorrelations that are non-negative and positive definite, for zero-thickness plates touching at closest approach. Solve it on a grid, then look for a dual certificate."
+kill = "Solid plates that entangle at 72.2 degrees, so positivity costs nothing, or a dual certificate showing that no solid body entangles below 79 degrees."
+closest = "Opened arXiv 2612.39828 appendix E: plates only at 0 and 90 degrees, spheres at 0 and 90. Zenodo 25304596 (abstract opened): sharp all-orientation bound for bodies with monopolar outside fields. No tilt threshold for other shapes found."
+descendant = false
+helps = ["T18"]
+scores = [2, 3, 4, 4, 3, 2, 3, 2]
+scorer_notes = ["Well posed as a linear programme with a dual certificate, and the 72.2 to 79.1 bracket is honest. Far from any laboratory. 'Can entangle' must mean some pair of bodies, not every pair."]
+spotted_in = "explorations/wave-1/t05-01"
+spotted_by = "T05-01 team, wave 1"
+spark = "The single-wave bound is exact at 72.18 degrees but its extremiser has negative density. Adding the uniform background moved the best example found to 79.1."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T05-103"
+title = "Chunky convex masses cannot be entangled by minimal classical gravity in any layout"
+claim = "There is an explicit aspect ratio, at least 2, such that two identical convex uniform bodies less elongated and less flat than that, separated by a plane in every branch, are never entangled by unsmeared classical gravity obeying the noise trade-off, whatever their orientations and shifts."
+why = "Gives experimenters one easy shape rule for solids that aren't spheres, closing the sideways-plate and turned-round-body loopholes together."
+first = "Bound the self-energy change from below and the cross-energy change from above using the bodies' inner and outer balls, then test cylinders, cones and boxes over all orientations."
+kill = "A convex pair with aspect ratio below 2, disjoint in all branches, with G < sqrt(2)."
+closest = "Zenodo 25304596 (abstract opened): bodies with monopolar outside fields, and a gap-width bound for shifts along the normal. arXiv 2612.39828 appendix E (opened): homogeneous spheres. No convex-shape rule found."
+descendant = false
+helps = ["T18"]
+scores = [2, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Checked touching boxes slid sideways: smallest G is 1.97 for a cube, 1.55 at aspect 2 and 1.38 at aspect 3. So the claim is plausible and the ratio must be below 3. Define aspect ratio first."]
+spotted_in = "explorations/wave-1/t05-01"
+spotted_by = "T05-01 team, wave 1"
+spark = "Every failure found needed extreme shapes: discs thinner than about 0.66 radii even for huge shifts at contact, cones taller than about 10 radii, while touching hemispheres sit at 2.94."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T05-104"
+title = "If time dilation is really fast stopping and starting, how fast must it flicker?"
+claim = "Suppose clocks near a mass fully stop for a fraction GM/(rc^2) of the time, in random bursts that are independent at places more than a length L apart. Then published atom interferometers with arms wider than L require a total switching rate above about 10^43 a second, roughly the Planck rate, while optical clocks alone require only about 10^24."
+why = "It turns the 'paused video' picture of gravity into a number. A flicker slower than the Planck rate would be excluded for any L below the arm separation, so the picture survives only at the Planck scale or with stops shared over long distances."
+first = "For a rest-mass phase of frequency mc^2/hbar in two arms with independent stops of fraction p and total rate K, the coherence decays at 2p(mc^2/hbar)^2/K. Put in rubidium, one second and p = 7e-10, then redo it for the heaviest interfering molecules and for a finite L."
+kill = "A published half-metre atom interferometer or molecule interferometer analysis which, with its true arm separation, time and visibility, allows a rate below 10^42 a second for independent stops."
+closest = "Opened arXiv 1604.07810: the same half-metre rubidium data used to bound another Planck-scale decoherence model (contrast 28% at 54 cm). Seen in search: gr-qc/0603112, quant-ph/9607011, 0812.0420, and 2507.21211 for clusters. None ties the mean redshift to a stopped fraction."
+descendant = true
+helps = ["T11", "T16"]
+scores = [2, 5, 3, 4, 3, 2, 2, 2]
+scorer_notes = ["Arithmetic holds: about 3e43 a second for half-metre rubidium. Heavy clusters (170 kDa, 10 ms) push far above the Planck rate for L below about 0.1 micrometres, so sharpen the claim. The picture itself is optional."]
+spotted_in = "explorations/wave-1/t05-101"
+spotted_by = "T05-101 team, wave 1"
+spark = "Theorem D in explorations/wave-1/t05-101 shows that fast stop-start slows every clock smoothly, with leftover scrambling p w^2/K. The stops there are put in by hand and need unequal switching rates. The rest mass is the fastest clock an atom has, so it should set the strongest limit."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T05-105"
+title = "How much must classical gravity break Lorentz symmetry to drag frames?"
+claim = "Any Gaussian classical-quantum gravity that reproduces the Einstein frame-dragging response, with finite metric noise, needs a decoherence kernel whose boost non-invariance is bounded below by a computable positive amount, and radiative corrections pass this on to matter at a level set by the decoherence strength."
+why = "Exact Lorentz invariance forces zero spin-2 response, so the only covariant-looking escape is a preferred frame. A lower bound would turn that escape into a testable prediction."
+first = "For a kernel with a fixed timelike vector u, minimise the boost-variation of D over all positive D and M with 4MD at least the squared Einstein response at static momentum."
+kill = "A family of admissible kernels whose boost-variation, in any fixed norm, goes to zero while the response and the metric noise stay fixed."
+closest = "Opened arXiv 2605.05375 section V and appendix C: a preferred-frame positive kernel, with Lorentz searches 'insensitive' to it. 2203.13187 has the exact symmetry step. No quantitative lower bound found."
+descendant = true
+helps = ["T16", "T17"]
+scores = [3, 3, 3, 4, 3, 3, 3, 3]
+scorer_notes = ["The first half looks provable: positivity plus one finite boost gives a floor set by response squared over noise. The radiative half is another problem and may be out of reach. Fix the norm before starting."]
+spotted_in = "explorations/wave-1/t05-34"
+spotted_by = "T05-34 team, wave 1"
+spark = "The proof uses only that decoherence vanishes on traceless spacelike sources, and that is a continuous condition, so near-invariance should force a near-zero response."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T05-106"
+title = "In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?"
+claim = "On a de Sitter background, a completely positive classical-quantum theory whose decoherence kernel is invariant under the full de Sitter group has zero response to traceless conserved sources, as in flat space."
+why = "Our universe is closer to de Sitter than to flat space, and curvature might open an escape because the symmetry group and its unitary representations change."
+first = "Classify positive de Sitter-invariant two-point kernels on conserved symmetric tensors using the known unitary representations of SO(4,1), and check whether any reduces to a static spin-2 force at short distance."
+kill = "One positive invariant kernel whose short-distance limit gives a non-zero response to a mass current."
+closest = "Opened arXiv 2301.00026: a cosmological horizon in the de Sitter invariant vacuum decoheres static superpositions, including gravitationally. 2203.13187 and explorations/wave-1/t05-34 are flat space only. Neither states nor implies a de Sitter classical-response theorem."
+descendant = true
+helps = ["T03", "T14"]
+scores = [3, 4, 4, 4, 4, 3, 4, 3]
+scorer_notes = ["Probably false, which makes it better. De Sitter horizons decohere static superpositions even in an invariant state, so positive invariant kernels needn't vanish there. The price may grow exponentially at short distance. Decidable."]
+spotted_in = "explorations/wave-1/t05-34"
+spotted_by = "T05-34 team, wave 1"
+spark = "The flat proof rests on boosts that fix a spacelike momentum. De Sitter space has no such stabiliser of momentum, so the argument doesn't carry over automatically, but the flat limit suggests the same answer."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T05-107"
+title = "Can jumpy noise rescue a relativistic classical gravity?"
+claim = "No random field on flat space whose statistics are unchanged by translations, rotations and boosts, Gaussian or not, gives finite, non-zero decoherence to a compact source with a spin-2 part at spacelike momentum. So noise made of rare, wild jumps doesn't escape the wave-1 theorem either."
+why = "The wave-1 no-go needs decoherence that grows like the square of a weak source. Heavy-tailed noise can break that rule while staying finite, and it's the last escape we know of that keeps finite metric noise, exact symmetry and no extra fields."
+first = "At one fixed spacelike momentum, classify the jump distributions on the five spin-2 components that boosts leave unchanged and that give finite decoherence. Expect none, because boost orbits run off to infinity. Then try the full space of fields."
+kill = "One explicit invariant random field with infinite variance whose characteristic function is finite and not constant on the spinning-ring source."
+closest = "Opened arXiv gr-qc/0605006: invariant sprinklings cannot pick out a frame, the same non-compactness argument. Seen in search: 1506.01329 and math-ph/0409057, convolved Levy noise fields. 2203.13187 covers two-point functions. No theorem for heavy-tailed tensor fields found."
+descendant = true
+helps = ["T16", "T17", "T11"]
+scores = [3, 3, 4, 4, 3, 3, 3, 2]
+scorer_notes = ["Sensible last escape. At fixed momentum, boost orbits have infinite invariant measure, so I expect the no-go to hold. The full field version needs care with sprinkling-type noise, which is invariant and non-Gaussian."]
+spotted_in = "explorations/wave-1/t05-34"
+spotted_by = "T05-34 team, wave 1"
+spark = "Theorem A4 in explorations/wave-1/t05-34 closes infinite Gaussian decoherence by smearing and boosting one source, and the same trick may work on characteristic functions."
+scored_by = "independent scorer, wave 1"

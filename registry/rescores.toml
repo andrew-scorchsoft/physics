@@ -1,1 +1,173 @@
 # Challenges to scores. The newest one for an idea counts. Format: explorations/thousand-directions/README.md
+
+[[rescore]]
+id = "T02-02"
+date = "2026-12-26"
+by = "T02-02 team, checked by an independent scorer"
+scores = [4, 5, 5, 5, 1, 3, 3, 3]
+why = "Confirmed in 1009.0743: 'there are no invariants of types d^4R^4 or d^6R^4 in eleven dimensions'. The rest is one line. verify.py passes. The settled gate caps it at 40."
+settled = true
+
+[[rescore]]
+id = "T02-04"
+date = "2026-12-26"
+by = "T02-05 team, checked by an independent scorer"
+scores = [3, 5, 4, 5, 1, 2, 3, 3]
+why = "Confirmed in 2601.11705: with Levi-Civita terms 'we find no constraints on the 4-point Wilson coefficients', checked to s^5, and the Coulomb branch must include them. Chance and checkability rise because it is done."
+settled = true
+
+[[rescore]]
+id = "T02-05"
+date = "2026-12-26"
+by = "T02-05 team, checked by an independent scorer"
+scores = [3, 5, 5, 5, 3, 3, 4, 3]
+why = "Evidence supports it. verify.py passes and first recovers the published sixteen-supercharge relations. Novelty 3 is right: 2601.11705 already calls N=4 'significantly more restrictive' than N=1 or 2."
+settled = true
+
+[[rescore]]
+id = "T04-01"
+date = "2026-12-26"
+by = "T04-01 team, checked by an independent scorer"
+scores = [2, 5, 5, 5, 2, 3, 3, 2]
+why = "Evidence supports it, including the drop in payoff to 2: the bound says nothing for standard gauge-invariant operators in four dimensions. Proved, small and mostly anticipated."
+settled = true
+
+[[rescore]]
+id = "T05-01"
+date = "2026-12-26"
+by = "T05-01 team, checked by an independent scorer"
+scores = [3, 5, 5, 4, 1, 3, 3, 3]
+why = "Confirmed. 2612.39828 appendix E, eqs E18 to E22, has transverse plates whose coupling ratio tends to 1, which is this claim. Published three days earlier."
+settled = true
+
+[[rescore]]
+id = "T05-02"
+date = "2026-12-26"
+by = "T05-01 team, checked by an independent scorer"
+scores = [3, 4, 4, 4, 1, 3, 3, 3]
+why = "Confirmed from the Zenodo record: negativity 0.081290 'for arbitrary 3D geometry, smearing kernel, and mass ratios'. It also claims CHSH at most 2 for two branches, but near-maximal violation with many branches."
+settled = true
+
+[[rescore]]
+id = "T05-05"
+date = "2026-12-26"
+by = "T05-01 team, checked by an independent scorer"
+scores = [2, 4, 4, 5, 1, 2, 4, 3]
+why = "Confirmed. The Zenodo abstract states a sharp all-orientation bound below one half for compact bodies with monopolar outside fields, which includes uniform spheres."
+settled = true
+
+[[rescore]]
+id = "T05-04"
+date = "2026-12-26"
+by = "T05-01 team, checked by an independent scorer"
+scores = [2, 5, 4, 5, 2, 2, 3, 2]
+why = "Supported. Eq E17 has two plates with interleaved branches shifted along the joining line and entangled without smearing. Only the literal comb shape is left, and it looks routine."
+
+[[rescore]]
+id = "T05-101"
+date = "2026-12-26"
+by = "T05-101 team, checked by an independent scorer"
+scores = [2, 5, 5, 5, 1, 2, 4, 2]
+why = "I rebuilt the counterexample: three even levels, one tilted state watched ever harder. The outer beat stays 0.25% slow while its scrambling falls as one over the watching rate. The registry claim is false. Reach 2."
+settled = true
+
+[[rescore]]
+id = "T05-34"
+date = "2026-12-26"
+by = "T05-34 team, checked by an independent scorer"
+scores = [4, 5, 5, 4, 1, 4, 4, 4]
+why = "Evidence supports it. verify.py passes and the scalar example defeats the claim as written. The replacement theorem is the valuable part, though its symmetry step was in 2203.13187 and theorem A4 is unrefereed."
+settled = true
+
+[[rescore]]
+id = "T05-18"
+date = "2026-12-26"
+by = "T05-34 team, checked by an independent scorer"
+scores = [3, 3, 3, 4, 2, 3, 3, 2]
+why = "Confirmed: 2605.05375 says 're-coherence is favored' in the vector sector, so failure is already visible at linear order. The next-order claim is still unproved, but matters less."
+
+[[rescore]]
+id = "T05-33"
+date = "2026-12-26"
+by = "T05-34 team, checked by an independent scorer"
+scores = [2, 5, 5, 5, 1, 2, 2, 2]
+why = "Supported. One constant kernel must be positive at every momentum, so only the trace survives, and free photons have none. The claim is false at lowest order, so I set novelty 1 under the settled gate."
+settled = true
+
+[[rescore]]
+id = "T06-01"
+date = "2026-12-26"
+by = "T06-07 team, checked by an independent scorer"
+scores = [2, 5, 4, 5, 1, 3, 3, 2]
+why = "Supported on the facts: vector modes shift, and dyons get shifts of both signs. But the full claim is false and the first half published, so novelty stays 1. It lives inside one model: payoff 2."
+settled = true
+
+[[rescore]]
+id = "T06-07"
+date = "2026-12-26"
+by = "T06-07 team, checked by an independent scorer"
+scores = [3, 5, 5, 5, 3, 3, 4, 3]
+why = "Evidence supports it. verify.py passes, reproduces published shifts and logarithms, gets exactly -6 at second order, and catches a 1% change in K. Limited to four and six derivatives at first order in couplings."
+settled = true
+
+[[rescore]]
+id = "T17-03"
+date = "2026-12-26"
+by = "T17-01 team, checked by an independent scorer"
+scores = [2, 5, 5, 5, 1, 2, 2, 2]
+why = "Supported. The 192-dimensional vector of SL(192,R) is an immediate counterexample, and verify.py confirms the less trivial 231 of SL(22,C). The claim is false."
+settled = true
+
+[[rescore]]
+id = "T17-04"
+date = "2026-12-26"
+by = "T17-01 team, checked by an independent scorer"
+scores = [2, 5, 5, 5, 2, 2, 3, 2]
+why = "I rechecked the argument: ranks add to six, the subalgebra must be regular, and the roots orthogonal to colour form A2+A2, with at most two mutually orthogonal roots. Three are needed. Proved."
+settled = true
+
+[[rescore]]
+id = "T17-28"
+date = "2026-12-26"
+by = "T17-28 team, checked by an independent scorer"
+scores = [3, 5, 4, 4, 2, 3, 3, 3]
+why = "Quotation confirmed in hep-th/0209104. The slice-by-slice proof needs 'energy adds up in more than one box shape', so it is settled only with that condition. verify.py passes."
+settled = true
+
+[[rescore]]
+id = "T17-26"
+date = "2026-12-26"
+by = "T17-28 team, checked by an independent scorer"
+scores = [2, 5, 4, 5, 2, 3, 2, 3]
+why = "Fair. The useful half is proved without locality, and the 1/q^2 escape can't be covariant for helicity two. 2004.13057 shows the literature does appeal to locality, so the clarification has some value."
+settled = true
+
+[[rescore]]
+id = "T17-27"
+date = "2026-12-26"
+by = "T17-28 team, checked by an independent scorer"
+scores = [3, 4, 3, 4, 2, 3, 3, 2]
+why = "Only half supported. My check of the rotation conditions shows some other element must grow like (q/m)^2, so something does change by order one near q of order m. The definition is the problem."
+
+[[rescore]]
+id = "T18-01"
+date = "2026-12-26"
+by = "T18-01 team, checked by an independent scorer"
+scores = [2, 5, 4, 5, 2, 4, 4, 4]
+why = "Supported. verify.py passes, including planted failures, and 1308.4239 does cover third moments and the exceptions. Payoff 2 is fair: it limits evidence, not theories."
+settled = true
+
+[[rescore]]
+id = "T19-38"
+date = "2026-12-26"
+by = "T18-01 team, checked by an independent scorer"
+scores = [2, 4, 3, 5, 2, 3, 3, 3]
+why = "Supported. For readings in one time order, small-push responses add nothing against noise-driven rivals, so part of the stated consequence is wrong. The large-N half still stands."
+
+[[rescore]]
+id = "T18-25"
+date = "2026-12-26"
+by = "T18-25 team, checked by an independent scorer"
+scores = [2, 5, 4, 5, 3, 3, 3, 4]
+why = "Supported. verify.py rebuilds every counterexample in exact arithmetic and passes. Hand-picked papers, so it says nothing about how common such errors are."
+settled = true

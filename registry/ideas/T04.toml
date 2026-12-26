@@ -13,6 +13,8 @@ descendant = false
 helps = ["T01", "T03", "T17", "T18"]
 scores = [3, 5, 5, 5, 3, 3, 3, 3]
 scorer_notes = ["Concavity plus integration by parts seems to prove it. 1605.08015 already notes the ultraviolet positivity conflict; scale-by-scale statement not found.", "I could prove it in lines: positivity makes the inverse propagator concave, then integrate by parts. Tension noted in 1605.08015 and 1507.00330, no bound found. Limits: 1810.03132 says dressed propagators evade it.", "I proved it in lines: inverse propagator is concave, so F>=xF', then integrate by parts; 300 random densities gave minimum 4.000. 1605.08015 states only the asymptotic tension. Gauge-dependent graviton densities limit reach."]
+outcome = "Proved for a scalar field or a single scalar form factor: the spectral dimension never drops below the real one, at any scale. It says nothing about the usual gauge-invariant operators or the graviton."
+prior_check = "Searched on 26 December 2026. Neighbouring papers (1005.1509, 1705.05417) have the short-distance or power-law versions. We found no earlier bound at every scale, and the novelty is small."
 
 [[idea]]
 id = "T04-02"
@@ -600,3 +602,20 @@ descendant = false
 helps = ["T01", "T16", "T17"]
 scores = [3, 2, 2, 2, 3, 3, 3, 2]
 scorer_notes = ["Requires marginal matter contributions, a large coupling scan and infrared control; the projectable theory's infrared strong coupling muddies any kill."]
+
+[[idea]]
+id = "T04-101"
+title = "Can any honest random walk ever look lower-dimensional than the space it lives in?"
+claim = "For every symmetric Levy process on R^d with a bounded density, s^{d/2} times the return density never increases with s, so its spectral dimension is at least d at every scale."
+why = "It would turn our averaged bound into a pointwise one, so any flow below d in a quantum gravity model would have to give up true probabilities, independent steps or flat space."
+first = "Write the claim as E[exp(-|X_s|^2/(4as))] not increasing in s and use the Mecke formula for the jumps. Try one jump length plus a Brownian part first."
+kill = "One explicit jump measure and scale with spectral dimension below d in interval arithmetic. The search must first catch exp(-s p^4), which isn't a true probability."
+closest = "Opened arXiv 1105.5016 (return density as the volume of a ball: two-sided bounds, no exact monotonicity). Seen in search: 1609.04897 and 1901.10616, order-infinity Renyi entropy power inequalities with a lossy constant. Statement not found."
+descendant = true
+helps = ["T04", "T18"]
+scores = [2, 3, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["My own search with up to six jump lengths plus Brownian motion in one dimension found no violation. The general infinite-order entropy inequality loses a constant, so infinite divisibility must be used. Clean probability problem."]
+spotted_in = "explorations/wave-1/t04-01"
+spotted_by = "T04-01 team, wave 1"
+spark = "An optimised search with up to four jump lengths in one and three dimensions found no violation, although the integrand is negative in places. It says the infinite-order Renyi entropy of X_s/sqrt(s) never falls."
+scored_by = "independent scorer, wave 1"

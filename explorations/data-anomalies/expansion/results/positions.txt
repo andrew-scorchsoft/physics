@@ -1,0 +1,28 @@
+212 field-chip-season groups with 10+ transients: spread of group medians 0.218 arcsec, 0.108 if groups are shuffled
+            east   n    err
+f  ccd yr                  
+S2 40  4  -0.957  13  0.106
+X2 19  5  -0.877  13  0.177
+S2 40  5  -0.837  26  0.069
+X1 53  5  -0.831  13  0.182
+   45  4  -0.806  11  0.127
+E2 22  5  -0.781  11  0.148
+by season {1: -0.108, 2: -0.155, 3: -0.162, 4: -0.209, 5: -0.312}
+175 hosts looked up in the 8 most and 8 least shifted groups, 173 matched
+median east (x) and north (y) in arcsec. h = host minus Pan-STARRS, t = transient minus Pan-STARRS
+                       x     hx     tx     hy     ty    n
+x                                                        
+least shifted      0.129 -0.165  0.020  0.229  0.236   67
+shifted >0.3 west -0.774 -0.079 -0.836  0.219  0.425  106
+group medians: transient-host v host error r=-0.51; v transient error r=1.00 (16 groups)
+               x     hx     tx
+f  ccd yr                     
+S2 40  4  -0.975 -0.067 -1.030
+S1 27  5  -0.927 -0.172 -1.110
+X2 19  5  -0.880 -0.026 -0.896
+X1 53  5  -0.849 -0.170 -0.958
+S1 25  4  -0.833 -0.100 -0.891
+S2 40  5  -0.795 -0.067 -0.821
+S1 25  5  -0.788 -0.087 -0.874
+X2 58  5  -0.618 -0.088 -0.801
+does the shift matter for distances? 207 DES supernovae in measured groups: residual v group shift +13+-77 mmag per arcsec

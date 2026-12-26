@@ -13,6 +13,8 @@ descendant = false
 helps = ["T07", "T08", "T02", "T18"]
 scores = [4, 5, 4, 5, 3, 3, 3, 3]
 scorer_notes = ["Euler-class argument checks out and gives a short proof. Fonseca 1504.03695 and Nesti-Percacci 0909.4537 treat only particular groups.", "Order-of-vanishing argument is right: excess of order 5 forces a ten-dimensional internal vector, then unique factorisation gives 0 or 1. Mirrors known in standard cases (0909.4537). All-embeddings version not found.", "Vanishing-order-five argument kills three families. But 0909.4537 counts two families for complex SO(1,13) spinors, so '0 or 1' needs fixing. That paper covers standard embeddings, not all."]
+outcome = "The original wording is false, because counting only spin-1/2 particles SO(7,15) gives 3 families and SO(3,19) gives 5. The corrected claim is proved: if the only unpaired matter is standard families, the group must have exactly 14 dimensions, and one irreducible multiplet holds one or two families, never three."
+prior_check = "Searched on 26 December 2026 for family unification, mirror families, fifth-order indices, gravity unification and E6 with Lorentz. Closest: 2611.24671 has the same argument without gravity, and Nesti and Percacci 0909.4537 list the four groups. We found no earlier version with gravity included."
 
 [[idea]]
 id = "T17-02"
@@ -355,7 +357,7 @@ scorer_notes = ["Interesting quantitative Weinberg-Witten, but covariant bound-s
 
 [[idea]]
 id = "T17-28"
-status = "active"
+status = "known"
 title = "Gravity can't be trapped on a wall in a world without gravity"
 claim = "In a unitary quantum field theory in five flat dimensions with a local conserved stress tensor and no bulk graviton, no codimension-one defect can support a massless helicity-two particle that couples to total energy. Weinberg-Witten thus extends to brane worlds, where only the bulk tensor is conserved and the wall breaks translations."
 why = "Closes the idea that our gravity could be an edge effect of ordinary higher-dimensional matter."
@@ -366,6 +368,8 @@ descendant = false
 helps = ["T10", "T03", "T09"]
 scores = [4, 3, 4, 4, 3, 4, 4, 3]
 scorer_notes = ["Integrating the conserved bulk tensor across the wall looks to give Weinberg-Witten directly; gapless-bulk convergence is the gap. No defect version found.", "Integrated bulk tensor looks conserved in 4D, so Weinberg-Witten plausibly applies; convergence with a gapless bulk is the real issue. Nearest are hep-th/0303249 and 2012.06409. Definitions leave some room for escape.", "Integrating the bulk tensor across the wall gives a covariant conserved 4D tensor, so Weinberg-Witten should apply. Clean class-wide no-go if convergence holds. Emergent-gravity discussion in 2010.04729; no defect version found."]
+outcome = "Already stated as a remark by Elvang and Polchinski, hep-th/0209104. We add a written proof that assumes the local energy adds up to the total whatever the shape of the box."
+prior_check = "Searched on 26 December 2026 for brane, defect, domain-wall and edge-mode versions. Lopuszanski's 1984 paper is probably relevant and wasn't opened."
 
 [[idea]]
 id = "T17-30"
@@ -784,3 +788,71 @@ helps = ["T02", "T09", "T10"]
 scores = [2, 4, 3, 5, 1, 2, 2, 2]
 scorer_notes = ["Weinberg-Witten already forbids massless helicity above one with a covariant stress tensor, so emergent supergravity is excluded; supercurrent version is a corollary."]
 settled = true
+
+[[idea]]
+id = "T17-101"
+title = "Can an SL-type group join gravity, forces and three families without anomalies?"
+claim = "No anomaly-free set of rank-1 and rank-2 antisymmetric or symmetric multiplets of SL(n,C) or SU(p,q) containing Lorentz symmetry times the Standard Model leaves exactly three net spin-half families and nothing else unpaired, unless the families are three copies put in by hand."
+why = "SL/SU type is the only simple class left once SO(p,q) is limited to 14 dimensions and E6 is excluded. This would finish the classification at low rank."
+first = "Take the vector as (2,1)A + (1,2)B + C. Write the unpaired spin-0, spin-1/2 and spin-1 parts of each rank-2 tensor in terms of A, B, C, then add the cubic anomaly condition."
+kill = "One explicit anomaly-free set with net three families, no other unpaired piece and no multiplet appearing three times. Integer branching decides each case."
+closest = "Opened arXiv 2611.24671: SU(n), up to two-index matter, three families without replication for m of 2 or more, no gravity. 2411.11854 (SL(2N,C) gravity models). No anomaly classification with Lorentz symmetry inside the group found."
+descendant = true
+helps = ["T07", "T08", "T17"]
+scores = [3, 3, 4, 5, 3, 3, 4, 2]
+scorer_notes = ["Exact integer test, and either answer is worth having. An explicit example would be striking. It says nothing about whether a non-compact unified group makes a healthy theory, so payoff stays 3."]
+spotted_in = "explorations/wave-1/t17-01"
+spotted_by = "T17-01 team, wave 1"
+spark = "The 231 of SL(22,C) already gives exactly three families from one multiplet, but its cubic anomaly coefficient is 18. Cancelling it with 18 conjugate fundamentals leaves unpaired spin-0 pieces in the 16bar."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T17-102"
+title = "Do complex rotation groups such as SO(14,C) allow more than one family per spinor?"
+claim = "Regard SO(n,C) as a real group containing SL(2,C) times the Standard Model group. If the unpaired matter is a non-zero number of standard families and nothing else, then n = 14 and no irreducible multiplet holds three families."
+why = "It is the one orthogonal case left open by the T17-01 theorem, and published gravity-plus-forces models use SO(1,9,C). It would complete the orthogonal classification."
+first = "Matter excesses lie in the ideal generated by the two products E(V1) and E(V2), with V2 the conjugate of V1. Write out the sketched n = 10 exclusion in full, then list all 14-dimensional complex V1 whose restriction to the compact part has seven non-zero weight pairs."
+kill = "An explicit SO(10,C) or SO(14,C) multiplet, of type R1 x conjugate(R2), with clean chirality and a different embedding or three families. Integer branching decides each case."
+closest = "explorations/wave-1/t17-01 PROOF.md section 7 names the gap. arXiv 2510.11674 (abstract page opened) builds on SO(1,9,C). 2611.24671 covers compact groups. No classification of complex groups found."
+descendant = true
+helps = ["T08", "T17"]
+scores = [2, 4, 4, 5, 3, 2, 3, 2]
+scorer_notes = ["Tidy completion of a proved theorem, with integer checks. Matters mainly because SO(1,9,C) models exist. Few people would change their minds, so reach is low."]
+spotted_in = "explorations/wave-1/t17-01"
+spotted_by = "T17-01 team, wave 1"
+spark = "The ideal argument seems to exclude SO(10,C) in a few lines, but for n = 14 the leading term is a sum of two products, so unique factorisation no longer fixes the embedding."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T17-103"
+title = "A blurred graviton must be big, or talk loudly to its slower-spinning partners"
+claim = "In a four-dimensional theory with a covariant conserved stress tensor and no built-in gravity, take helicity-two states whose mass is spread below mu. If their light-front energy form factor stays of order one up to momentum transfer q much larger than mu, then some stress-tensor element linking helicity two to a lower helicity grows at least like q/mu, relative to the energy. (The scorer says to reword this before starting: at sharp mass, elements linked to helicity two can all vanish while others grow like (q/m)^2. So claim growth of some lower-helicity element, then add the mass spread.)"
+why = "The exact ban on emergent gravitons misses resonances and tiny masses. This says what a nearly massless one must pay: either size, or strong coupling to extra partners."
+first = "Write the opposite-momentum zero as a sum over light-front helicities. The Wigner rotation between the two bases has angle of order mu/q, which should force the growth. Then check the free massive spin-two case and extend to a spread of masses."
+kill = "A covariant tensor and a helicity-two packet with a point-like light-front form factor, mu/q tending to zero, and every element to lower helicities bounded relative to the energy."
+closest = "Opened hep-ph/0301213 (Carlson and Ji): angular conditions for any spin nearly give the sharp-mass version. arXiv 0804.4672 and 1703.04408 opened: strong coupling and the massless limit. No mass-spread version found."
+descendant = true
+helps = ["T09", "T10", "T03"]
+scores = [3, 4, 4, 5, 2, 3, 3, 2]
+scorer_notes = ["Reword it. At sharp mass, elements linked to helicity two can all vanish while others grow like (q/m)^2. So claim growth of some lower-helicity element, at that stronger rate, then add the mass spread."]
+spotted_in = "explorations/wave-1/t17-28"
+spotted_by = "T17-28 team, wave 1"
+spark = "Our first guess, that blur forces size, is false: a free massive spin-two particle has a covariant tensor whose light-front helicity-two part is exactly point-like. In the same example the longitudinal elements grow like powers of q/m (verify.py, check H)."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T17-104"
+title = "Can a local energy density see only perfectly parallel momenta?"
+claim = "In a local quantum field theory, no covariant local tensor has one-particle matrix elements that are non-zero only when the two momenta are exactly parallel. So for a massless particle of helicity above one, on a wall or not, the energy density between one-particle states is exactly zero, with no assumption that energy adds up."
+why = "It would replace the 'local energy adds up' hypothesis in the ban on edge gravitons by locality, or show that locality isn't enough."
+first = "Compare tails: a parallel-only tensor spreads each packet's energy over planes, so its expectation value falls like 1/r, while massless cluster bounds for spacelike separated local operators suggest at least 1/r^2. Prove this survives projection onto one-particle states."
+kill = "A local field in any unitary theory whose one-particle block is supported on parallel momenta, or a proof that projecting onto one-particle states always spoils the tail bound."
+closest = "Opened arXiv 2004.13057: assuming a local theory, 'this argument can be made consistent', citing Lopuszanski. The 1984 paper itself was not found online. Seen in search: 1209.4876 and 2205.03412. No wall version found."
+descendant = true
+helps = ["T03", "T10"]
+scores = [2, 3, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["The right missing step for the wall theorem, but in ordinary four dimensions the literature credits locality with doing this already. Only the wall and gapless bulk are open. Open Lopuszanski 1984 first."]
+spotted_in = "explorations/wave-1/t17-28"
+spotted_by = "T17-28 team, wave 1"
+spark = "The referee's explicit helicity-two tensor supported on parallel momenta is covariant and conserved at every depth, and gives the right energy in any box of one fixed shape. What looks wrong with it is its planar 1/r tail, which points to locality as the missing hypothesis."
+scored_by = "independent scorer, wave 1"
