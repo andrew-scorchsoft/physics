@@ -1,4 +1,4 @@
-# A newer survey seems to disagree with us
+# DESI seems to disagree with us, but raw galaxy sizes back us
 
 Added 26 December 2026, after [RESULT.md](RESULT.md). One agent did this, and nobody has refereed it.
 
@@ -12,15 +12,22 @@ Added 26 December 2026, after [RESULT.md](RESULT.md). One agent did this, and no
 2. **DESI's own formula has the minus sign.** Equation 18 is modulus = redshift modulus - 5 x ratio. That's what we say Cosmicflows-4 should have used.
 3. **Supernovae can't settle it (NUMERICAL).** In shared groups, supernova distances follow the other surveys' distances (correlation +0.38 +/- 0.11, 120 groups) but not Sloan's as listed (-0.05 +/- 0.09, 93 groups). Correct Sloan distances should do better than that. Reversed ones should give a clear minus, and we don't see that either.
 
-## What it could mean
+## A check that uses nobody's formula
 
-- **We're wrong.** Something in how we read the Sloan ratio or the list is off, and the list is right.
-- **The figure has the same slip.** If DESI's points were also plotted with a plus sign, two reversed sets would agree with each other.
-- **DESI used a different copy of Cosmicflows-4** from the one served by VizieR.
+Agreement with DESI made us doubt the find, so we went back to raw Sloan measurements and ignored the published ratios.
 
-We can't tell which. Three things still point to a reversal: the published formula, the sizes of the galaxies, and 45 galaxies in both Sloan and 6dF that the list enters with opposite signs. DESI's fit of listed against listed distances wouldn't reveal a slip by itself, because the redshift sets most of both numbers.
+This kind of distance rests on one idea: elliptical galaxies with the same star speeds and surface brightness are about the same true size. So at the same redshift, the one that looks bigger must be nearer.
 
-**So this is a question for the authors, not a finding to announce.** The original database (edd.ifa.hawaii.edu) was still down on 26 December 2026.
+**The list has it backwards (NUMERICAL).** We sorted galaxies into 1,167 narrow boxes of redshift, star speed and surface brightness. In each box we compared the biggest-looking third with the smallest-looking third. The bigger ones look 1.43 times bigger, so they should be listed about 0.78 mag nearer. They're listed 0.80 +/- 0.01 mag **farther**, and the direction is wrong in every box. A fit to all 34,045 galaxies agrees: +5.7 for size where -5 is expected, and -5.8 for star speed where about +6 is expected.
+
+## What it means now
+
+The VizieR copy really does run the wrong way for these galaxies. So DESI's agreement needs another explanation. We can think of two, and we haven't shown either:
+
+- The figure has the same slip, so two reversed sets agree with each other.
+- DESI compared against a copy of Cosmicflows-4 that isn't the one on VizieR.
+
+We don't know what the authors' original table says. The database (edd.ifa.hawaii.edu) was still down on 26 December 2026. The raw-size check was done by one agent and hasn't been refereed. So we should ask the authors, not announce it.
 
 ## Why it matters
 
@@ -28,4 +35,4 @@ Large-scale galaxy flows measured from Cosmicflows-4 are used to test standard c
 
 ## Rerun it
 
-`scripts/desi_figure.py` and `scripts/other_distances.py`. Both use the files in [the galaxies team's list](../../galaxies/SOURCES.md).
+`scripts/raw_sizes.py`, `scripts/desi_figure.py` and `scripts/other_distances.py`. They use the files in [the galaxies team's list](../../galaxies/SOURCES.md).
