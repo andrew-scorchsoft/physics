@@ -2,7 +2,7 @@
 
 # Holography
 
-57 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+62 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
@@ -585,4 +585,54 @@
 - **The question:** A recent rule says that ordinary gravity follows if you assume a quantum theory is as random as it can be, given what you can measure. It reproduces some wormholes that solve Einstein's equations. Does it also give the right weight to spacetimes that do not solve them, which matter for quantum effects?
 - **In the authors' words:** "It would be interesting to further explore the consequences of this ansatz to off-shell gravitational configurations" [2311.08132](https://arxiv.org/abs/2311.08132) (2023), Discussion.
 - **What would settle it:** A comparison of the rule's prediction with an exact gravity calculation for such a wormhole, in two or three dimensions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0389"></a>
+### Q0389 · Can every particle state be made by acting at one point on spacetime's edge?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In ordinary conformal theories every quantum state corresponds to an operator placed at a point, which makes them very solvable. A proposed theory living at the light-like edge of flat space lacks a proof of this. Does the correspondence hold there?
+- **In the authors' words:** "Here we do not claim that any state can be represented by a local operator insertion on" ... "Proving or disproving this constitutes an open problem of prime importance" [2311.09869](https://arxiv.org/abs/2311.09869) (2023), Carrollian conformal Ward identities.
+- **What would settle it:** A proof for the theory of massless particles at the edge of flat space, or a state that no local operator can create.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0390"></a>
+### Q0390 · What stops the edge theory of flat space from being inconsistent?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In normal conformal theories, demanding that probabilities are positive puts lower limits on certain numbers called scaling dimensions. The theories proposed for the edge of flat space can have negative ones. Is there a matching limit there, and what is it?
+- **In the authors' words:** "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory" ... "whether unitarity imposes any bounds on their scaling dimensions, remains an important open question" [2612.35754](https://arxiv.org/abs/2612.35754) (2026), Discussion.
+- **What would settle it:** A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0441"></a>
+### Q0441 · Can string theory reproduce an exact result near a wall in a gluon theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Put a wall in the most symmetric gluon theory and some quantities, normally zero, take definite values near it. They have been worked out on the gluon side even when symmetry gives no protection. Can the matching string calculation be done for such an unprotected case?
+- **In the authors' words:** "a closed expression has not yet been found except in the case of chiral primaries" ... "an open problem is to perform a string theoretical computation of the one-point function of a non-protected operator" [1810.05697](https://arxiv.org/abs/1810.05697) (2018), Outlook.
+- **What would settle it:** A string calculation of one unprotected value at strong coupling that agrees with the exact gluon-side formula.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0492"></a>
+### Q0492 · Is gravity still the square of gluon physics in a curved box?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In flat space, graviton collisions come from squaring gluon collisions, even with some quantum corrections. In the curved space used for holography this has been seen only without quantum corrections. Does it continue to work with them?
+- **In the authors' words:** "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level" ... "the existence of a double copy relation at loop levels is currently a completely open question" [2202.08475](https://arxiv.org/abs/2202.08475) (2022), Open problems.
+- **What would settle it:** A one-loop graviton result in anti-de Sitter space written as a square of gluon results, or a proof that no such form exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0516"></a>
+### Q0516 · What is the full answer for the second exact probe of holography?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In the best-understood holographic theory, two averaged quantities can be calculated exactly. The first is known completely, including tiny effects of strings and branes. For the second, only part of the expansion for many colours is understood: what is the whole of it?
+- **In the authors' words:** "Another important open problem is understanding the complete large" ... "non-holomorphic Eisenstein series, we believe that" [2405.10204](https://arxiv.org/abs/2405.10204) (2024), Conclusions.
+- **What would settle it:** A complete expansion with all exponentially small terms that respects the strong-weak symmetry and matches exact values for few colours.
 - **Is it still open?** Later papers not checked yet.

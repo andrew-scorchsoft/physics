@@ -809,3 +809,209 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0385"
+title = "Can gravity's low-energy infinities be stripped out at every level of precision?"
+question = "Collision calculations with massless gravitons give infinite answers from very low-energy gravitons. It is thought that these infinities factor out as one simple exponential, leaving a finite remainder. This has been checked only at the first quantum correction: does it hold at all orders?"
+quote = "Verifying it for all loop orders is a computationally challenging task that remains open for future investigation"
+paper = "2308.16807"
+where = "Setup and Strategy"
+year = 2023
+cites = 47
+settled_by = "A proof by induction over the number of loops, or a two-loop example where the factorisation fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The result mentioned above has only been verified rigorously up to one-loop order"
+
+[[problem]]
+id = "Q0401"
+title = "Do two routes to quantum gravity in three dimensions agree?"
+question = "Three-dimensional gravity can be obtained by simplifying a six-dimensional theory. The two agree classically, but in the quantum theory the discarded parts can still contribute. Do the first quantum corrections match?"
+quote = "It would be interesting to compare the quantum Kodaira-Spencer (BCOV) theory of"
+paper = "2612.21964"
+where = "Summary"
+year = 2026
+cites = 0
+settled_by = "A one-loop calculation on both sides, compared through a known geometric quantity called torsion."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The reduction from 6D to 3D is a consistent truncation of the classical theory only"
+
+[[problem]]
+id = "Q0408"
+title = "How do you define conserved charges when gravity waves carry them away?"
+question = "Far from all matter, gravity has infinitely many symmetries, each of which should have a conserved quantity. Radiation escaping to infinity makes these quantities change and their definition depend on choices. Is there one right definition in the complete theory?"
+quote = "relies on a choice of asymptotic falloffs and gauge choices and remains an open problem in the full interacting theory"
+paper = "2203.13022"
+where = "Soft theorems and Asymptotic Symmetries"
+year = 2022
+cites = 138
+settled_by = "A definition of the charges in full gravity that does not depend on arbitrary choices and gives the correct flux balance."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "this analysis is complicated by the fact that charges can be radiated away"
+
+[[problem]]
+id = "Q0409"
+title = "Does gravity's infinite symmetry survive quantum corrections?"
+question = "At lowest order, graviton emission obeys an infinite set of symmetries. Quantum corrections add logarithms that change the low-energy laws behind them. Is the symmetry broken, deformed into a new one, or kept in a hidden form?"
+quote = "The fate of this infinite-dimensional algebra at loop-level remains an open question"
+paper = "2403.13053"
+where = "Introduction"
+year = 2024
+cites = 61
+settled_by = "The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure."
+also = ["1405.1410"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "only the leading soft theorem in QED and gravity is all-loop exact while"
+
+[[problem]]
+id = "Q0429"
+title = "Are Einstein's gravity and string theory the only simple graviton theories?"
+question = "It is conjectured that classical graviton collisions cannot grow too fast with energy. If that is assumed, are the formulas from Einstein's theory and from string theory the only possible ones?"
+quote = "an important open question is the uniqueness of Einstein gravity and the tree-level superstring amplitudes"
+paper = "2203.02421"
+where = "Unitarity versus Positivity"
+year = 2022
+cites = 160
+settled_by = "A proof of uniqueness from the growth limit, or a different classical graviton formula that also respects it."
+also = ["2406.03543"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "It is also interesting to consider classical S-matrices for gravitons"
+
+[[problem]]
+id = "Q0433"
+title = "Exactly how light can a massive graviton be before its theory fails?"
+question = "If gravitons had a small mass, the theory would only be valid up to some energy. Consistency rules say that the mass cannot be far below that energy, but the first estimate used only some of the rules. What is the exact limit?"
+quote = "it would be interesting to improve that analysis to find sharp bounds on the allowed ratio"
+paper = "2402.13327"
+where = "Discussion"
+year = 2024
+cites = 36
+settled_by = "The full set of consistency conditions solved numerically for a massive spin-two particle, giving the smallest allowed ratio."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale"
+
+[[problem]]
+id = "Q0434"
+title = "Can basic principles with gravity limit the masses of light hidden particles?"
+question = "Consistency with gravity seems to restrict what light, feebly interacting particles can exist, which would matter for dark matter searches. The usual arguments fail because the same light particles also change high-energy behaviour. Can a reliable limit still be proved?"
+quote = "whether robust unitarity-based arguments can yield interesting bounds on EFT spectra, such as the masses or relevant interactions of weakly coupled light particles"
+paper = "2406.07606"
+where = "Conclusion"
+year = 2024
+cites = 33
+settled_by = "A proven limit on the mass or charge of a light particle coupled to gravity that includes its high-energy effect, or an example that evades every such limit."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0436"
+title = "Can limits on new physics be made sharp once gravity is included?"
+question = "In our four dimensions, gravity's long reach makes standard consistency limits infinite. Placing the particles between reflecting walls removes the infinity but mixes many unknown strengths together. Can the walls method be tuned to limit each one separately?"
+quote = "Whether they can isolate a finite set of Wilson coefficients as in flat-space CSDRs remains open"
+paper = "2610.19149"
+where = "Low-energy amplitude and EFT bounds"
+year = 2026
+cites = 2
+settled_by = "A choice of test functions that keeps positivity and isolates a few strengths, or a proof that no such choice exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0437"
+title = "How strongly does gravity loosen the limits on light's self-interaction?"
+question = "Without gravity, basic principles fix the sign of the tiny force between light beams. Gravity should allow a small violation, but in four dimensions the calculation has been infinite. What is the finite allowance once photon polarisation is included?"
+quote = "We leave this construction to future work"
+paper = "2610.19149"
+where = "Conclusion"
+year = 2026
+cites = 2
+settled_by = "A finite inequality for the photon self-interaction strengths with gravity, using positive test functions for all polarisations."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts"
+
+[[problem]]
+id = "Q0495"
+title = "Which light particles can exist alongside gravity in a curved universe?"
+question = "In anti-de Sitter space, a consistent theory of gravity is the same as a consistent theory on its edge. That makes it possible to test which lists of particles are allowed. What are the limits on their masses and forces once gravity is included?"
+quote = "understand the full set of constraints that the bootstrap imposes on this class of theories"
+paper = "2202.11012"
+where = "Bootstrapping quantum gravity in AdS"
+year = 2022
+cites = 100
+settled_by = "Numerical or analytic bounds on particle masses and couplings for large curved universes, compared with known string examples."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity"
+
+[[problem]]
+id = "Q0499"
+title = "Can new symmetries fix the infinities in graviton collisions?"
+question = "Particles that interact by gravity never quite become free, which makes naive collision formulas infinite. Wrapping them in clouds of soft gravitons works poorly for gravity. A newly found symmetry gives another view of these clouds: does it give a consistent description?"
+quote = "it would be interesting to understand whether this perspective can help overcome issues with its implementation in the gravitational context"
+paper = "2612.39790"
+where = "Conclusion and Outlook"
+year = 2026
+cites = 0
+settled_by = "A construction of the particle states using the new symmetry that gives finite graviton collision formulas, or a proof that the old obstacle remains."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "further understand the implications of the biform symmetries for the infrared properties of gravity"
+
+[[problem]]
+id = "Q0509"
+title = "Which histories should be summed to describe the birth of the universe?"
+question = "Two rival pictures of how the universe began come from the same sum over histories, with different choices of which time intervals to include. The mathematics alone does not fix the choice. Is there a physical principle that does?"
+quote = "We leave such considerations for future work"
+paper = "2402.09981"
+where = "Conclusions"
+year = 2024
+cites = 27
+settled_by = "A principle, such as normalisable probabilities or stable ripples, that selects one choice and gives a sensible universe."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "To unambiguously determine the contour to be considered, we need some additional physical inputs"
+
+[[problem]]
+id = "Q0510"
+title = "How does full quantum gravity repair a series that never settles down?"
+question = "In three-dimensional gravity, corrections to a simple process form a series that grows without limit. Its growth points to an infinite set of strange geometries. Any complete theory must cancel this breakdown: how do heavy states such as black holes do it?"
+quote = "it is an open problem to specify the precise mechanism by which this is accomplished"
+paper = "2302.12851"
+where = "Introduction"
+year = 2023
+cites = 24
+settled_by = "An explicit complete example in which the heavy states cancel the breakdown, with the pattern they must follow."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs"

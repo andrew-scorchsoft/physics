@@ -63,3 +63,34 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0452"
+title = "Why do Lambda particles come out of collisions spinning the same way?"
+question = "When unpolarised protons collide, the Lambda particles produced have spins that line up strongly in one sideways direction. Simple theory expected almost no effect, and the puzzle has lasted about 50 years. Where does the spin come from?"
+quote = "One of the outstanding puzzles in nuclear and particle physics is the large transverse"
+paper = "2506.05499"
+where = "Abstract or front matter"
+year = 2025
+cites = 57
+settled_by = "A calculation from quark theory that fits the size, direction and energy dependence of the effect across the existing data sets."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0505"
+title = "Why do predictions of the muon's magnetism disagree with each other?"
+question = "The muon's magnetism is measured extremely well. Predictions need the effect of quarks, taken either from electron-positron collision data or from computer simulation, and these give different answers. Older and newer collision data also clash: which input is wrong, and why?"
+quote = "Since these tensions between the different SM predictions are not understood yet"
+paper = "2309.03870"
+where = "Anomalous magnetic moment of the muon (a_)"
+year = 2023
+cites = 97
+settled_by = "A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "which would render the SM prediction closer to the measurement"

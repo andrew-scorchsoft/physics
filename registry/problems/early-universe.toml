@@ -172,3 +172,34 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0467"
+title = "How strong would gravitational waves from an early hidden strong force be?"
+question = "A hidden cousin of the strong force could have changed phase suddenly in the early universe and made gravitational waves. The signal depends on how the hot fluid stores heat, flows and pushes on growing bubbles. What are these properties?"
+quote = "a better understanding of the thermodynamic and kinetic properties of the strongly coupled plasma that can have a significant effect on the dynamics"
+paper = "2508.10091"
+where = "Abstract or front matter"
+year = 2025
+cites = 13
+settled_by = "Lattice and theory values for the heat capacity, flow and bubble-wall friction of a pure gluon fluid, turned into a predicted wave signal."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0506"
+title = "Is the strength of electromagnetism slightly different across the sky?"
+question = "Light from distant quasars hints that a basic constant of nature varies from one side of the sky to the other. Two groups using nearly the same data get odds of about four and about two standard errors. Why do they differ, and what is the real evidence?"
+quote = "the origin of the difference between these significance levels is unclear"
+paper = "2203.06142"
+where = "The  Dipole"
+year = 2022
+cites = 1739
+settled_by = "A blind reanalysis of the public measurements with both methods that traces the difference to a definite choice."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "using a different type of analysis (likelihood with marginalisation over certain parameters), arrives at a lower dipole significance level of"

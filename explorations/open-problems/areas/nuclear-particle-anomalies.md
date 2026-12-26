@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-4 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+6 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
@@ -42,4 +42,24 @@
 - **The question:** MiniBooNE, at lower energy, saw more simple neutrino collisions with nuclei than NOMAD's higher-energy data suggest. Collisions with pairs of protons and neutrons raise the lower-energy count, but should also act at higher energy. Can one description fit both?
 - **In the authors' words:** "This brings us to a question that remains open: the compatibility of MiniBooNE results with the NOMAD one" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), The high E_ > 1~GeV region.
 - **What would settle it:** One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0452"></a>
+### Q0452 · Why do Lambda particles come out of collisions spinning the same way?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When unpolarised protons collide, the Lambda particles produced have spins that line up strongly in one sideways direction. Simple theory expected almost no effect, and the puzzle has lasted about 50 years. Where does the spin come from?
+- **In the authors' words:** "One of the outstanding puzzles in nuclear and particle physics is the large transverse" [2506.05499](https://arxiv.org/abs/2506.05499) (2025), Abstract or front matter.
+- **What would settle it:** A calculation from quark theory that fits the size, direction and energy dependence of the effect across the existing data sets.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0505"></a>
+### Q0505 · Why do predictions of the muon's magnetism disagree with each other?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The muon's magnetism is measured extremely well. Predictions need the effect of quarks, taken either from electron-positron collision data or from computer simulation, and these give different answers. Older and newer collision data also clash: which input is wrong, and why?
+- **In the authors' words:** "which would render the SM prediction closer to the measurement" ... "Since these tensions between the different SM predictions are not understood yet" [2309.03870](https://arxiv.org/abs/2309.03870) (2023), Anomalous magnetic moment of the muon (a_).
+- **What would settle it:** A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible.
 - **Is it still open?** Later papers not checked yet.

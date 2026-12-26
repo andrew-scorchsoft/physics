@@ -324,3 +324,157 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "it has not yet been possible to disentangle the underlying theory (pQCD or AdS/CFT) with these measurements but we must find a way"
+
+[[problem]]
+id = "Q0446"
+title = "Is there a critical point in the map of nuclear matter?"
+question = "Heating nuclear matter turns it smoothly into a soup of quarks. At higher density the change may become sudden, with a special critical point where the two behaviours meet. Does this point exist, and at what temperature and density?"
+quote = "Even the very existence is not established"
+paper = "2108.12423"
+where = "Open problems"
+year = 2021
+cites = 268
+settled_by = "A controlled calculation from the theory of quarks at moderate density, for example by extrapolating the complex zeros found in lattice data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the location of the critical point on the phase diagram is not known"
+
+[[problem]]
+id = "Q0447"
+title = "Can dense quark matter be simulated without a fatal cancellation of signs?"
+question = "Computer simulations of quarks work by random sampling with positive weights. At high density the weights become complex numbers that nearly cancel, and the effort explodes. Is there a method that gets around this for the real theory of quarks?"
+quote = "a new approach to the sign problem is needed to solve the open problems regarding the baryonic matter"
+paper = "2108.12423"
+where = "Properties of QCD at >m_/2 and the limitation of the simulation methods based on"
+year = 2021
+cites = 268
+settled_by = "An algorithm whose cost grows mildly with volume and gives checked results in dense matter, first in simpler models with known answers."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "solving these problems is extremely difficult as long as we work in the framework of the importance sampling"
+
+[[problem]]
+id = "Q0448"
+title = "How does cold empty space ignore a small push towards more matter?"
+question = "Adding a small energy bias in favour of matter should do nothing until it can pay for a whole proton or neutron. In simulations each snapshot reacts much earlier, and only cancellations between snapshots can hide it. How exactly do the cancellations work?"
+quote = "It is not known how the phase is distributed at"
+paper = "2108.12423"
+where = "Properties of QCD at >m_/2 and the limitation of the simulation methods based on"
+year = 2021
+cites = 268
+settled_by = "The distribution of the complex phase in the theory of quarks, or a solvable close relative, showing the cancellation up to the right threshold."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "have invented a simple model in which the cancellation does occur"
+
+[[problem]]
+id = "Q0449"
+title = "Is there free quark matter at the heart of a neutron star?"
+question = "The centre of a neutron star is several times denser than an atomic nucleus. Neutrons may dissolve there into quarks, or other particles may appear. Which phase is present, and how does its pressure depend on density?"
+quote = "Yet another open problem is the phase inside a neutron star"
+paper = "2108.12423"
+where = "Open problems"
+year = 2021
+cites = 268
+settled_by = "A combined analysis of dense-matter theory and star masses, sizes and merger signals that favours one phase decisively."
+also = ["2305.05515"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0450"
+title = "What carries the magnetic current that locks quarks together?"
+question = "Simulations suggest that empty space acts like a superconductor with electric and magnetic roles swapped, which squeezes the force between quarks into a tube. Something with magnetic charge must be flowing freely. What is it, described precisely?"
+quote = "we do not know yet the dual excitations : we only know that they carry magnetic charge in all abelian projections"
+paper = "hep-lat/0602011"
+where = "Mechanism of confinement: results and perspectives"
+year = 2006
+cites = 1
+settled_by = "An explicit field for the magnetic objects, independent of arbitrary choices, that predicts the measured force tube."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0451"
+title = "Are the two great mysteries of the strong force one and the same?"
+question = "The strong force does two things: it traps quarks, and it gives them most of their effective mass. In simulations both seem to switch off at about the same temperature. Does one cause the other, and how?"
+quote = "The precise mechanism linking the chiral symmetry breaking to the mass generation associated with quark confinement remains a profound open question"
+paper = "2506.05499"
+where = "Abstract or front matter"
+year = 2025
+cites = 57
+settled_by = "A derivation that shows how one effect sets the scale of the other, tested in lattice versions of the theory where the two can be pulled apart."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0453"
+title = "Does spinning make quark matter melt at a lower or higher temperature?"
+question = "Off-centre nuclear collisions make a rapidly rotating quark soup. Simple models say that rotation lowers the temperature at which nuclear matter melts, but several large computer simulations suggest the opposite. Which is right, and why do they differ?"
+quote = "The influence of rotation on the QCD transition therefore remains an open question"
+paper = "2612.40606"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "A calculation with the same edges, boundary conditions and rotation in both approaches that removes or explains the disagreement."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "differs qualitatively from the results of several lattice studies"
+
+[[problem]]
+id = "Q0456"
+title = "Do dense nuclear matter and quark matter blend smoothly into each other?"
+question = "At low temperature, dense nuclear matter and even denser quark matter share the same basic symmetries, so one might turn into the other with no sharp change. Newer arguments, based on how particles behave around vortices, suggest a real boundary. Which is right?"
+quote = "one of the fundamental open questions is whether a boundary between the quark-matter (Higgs) and nuclear-matter (confinement) phases actually exists"
+paper = "2109.07600"
+where = "Phase structure of QCD matter"
+year = 2021
+cites = 19
+settled_by = "A quantity that must jump between the two phases, computed in a controlled model, or an explicit smooth path between them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0457"
+title = "Why is empty space in gluon theories always magnetically disordered?"
+question = "Gluon theories in up to four dimensions seem to exist only in a state where magnetic fields fluctuate wildly at large distances. That disorder is what traps quarks. Why can't there be an ordered version?"
+quote = "the major problem of confinement remains, namely, to understand why pure YM theories with a non-trivial center symmetry in"
+paper = "2109.07600"
+where = "Summary"
+year = 2021
+cites = 19
+settled_by = "A proof that the disordered state is the only stable one for a gluon theory with this symmetry, starting with three dimensions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0488"
+title = "How many quark types would stop quarks being trapped?"
+question = "With enough kinds of light quark, the strong force would no longer trap them and would look the same at all scales. The smallest such number is disputed between simulations. Can general consistency rules give a firm limit?"
+quote = "Finding better bootstrap constraints on the QCD conformal window is an interesting open problem"
+paper = "1805.04405"
+where = "Theories with 3d N"
+year = 2018
+cites = 1013
+settled_by = "A rigorous lower limit on the number of quark types from consistency of the scale-free theory that is close to the lattice estimates."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

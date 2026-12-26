@@ -30,3 +30,125 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0378"
+title = "How does a spinning black hole respond to a strong, changing tide?"
+question = "When a companion pulls on a black hole, its shape and field shift, and this is well understood for weak tides. What is the response of a spinning black hole beyond that first approximation, especially when the tide varies in time?"
+quote = "it would be interesting to explore the non-linear tidal response function of Kerr BHs"
+paper = "2307.10391"
+where = "Future Directions"
+year = 2023
+cites = 133
+settled_by = "A second-order calculation of the time-varying tidal response of a rotating black hole, checked against a simulation or a second method."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0379"
+title = "How much does a black hole pair's own past radiation change its motion?"
+question = "Gravitational waves can scatter off curved space and push back on the black holes later, so the motion depends on the whole past and not just the present moment. How big is this memory-like effect at fifth order in the strength of gravity?"
+quote = "it would be very interesting to compare them with high-precision numerical relativity or self-force studies to assess the magnitude of the effects of time nonlocality"
+paper = "2512.23654"
+where = "Abstract or front matter"
+year = 2025
+cites = 78
+settled_by = "A comparison of the complete fifth-order formula, with and without the history-dependent part, against accurate computer simulations of black holes flying past each other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0380"
+title = "Can black hole fly-bys fully predict how black holes orbit each other?"
+question = "It is easier to calculate two black holes flying past each other than orbiting. Part of the orbit formula can be copied across, but one piece depends on the whole trajectory through the waves emitted earlier. Is there a rule that converts that piece too?"
+quote = "obtaining the non-universal part of the bound Hamiltonian from the unbound one is an important open problem"
+paper = "2204.05194"
+where = "Theoretical Structures structures"
+year = 2022
+cites = 206
+settled_by = "A general map from the fly-by result to the orbit result, tested on the known history-dependent terms at fourth order in gravity."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0381"
+title = "Does a simple imaginary shift turn ordinary black holes into spinning ones exactly?"
+question = "At lowest order, the kick a spinning black hole gives a passer-by follows from the non-spinning result by shifting its position by an imaginary amount. Does this trick, or a corrected version of it, survive at higher orders in the strength of gravity?"
+quote = "It remains an intriguing open question whether the relation holds at higher orders and how to exploit it"
+paper = "2204.05194"
+where = "Theoretical Structures structures"
+year = 2022
+cites = 206
+settled_by = "A derivation of the shift rule at the next orders, or an explicit second or third order term that it gets wrong."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "to obtain the impulse for spinning particles from that of spinless particles at leading"
+
+[[problem]]
+id = "Q0382"
+title = "Can orbiting black holes be described with the maths of particle collisions?"
+question = "Universal laws for faint, slow gravitational waves are derived for bodies that arrive from far away and leave again. Orbiting bodies never separate, so the usual in-and-out description fails. Is there a version for bound pairs that gives the same kind of laws?"
+quote = "important open problem is the formulation of an S-matrix framework for gravitationally"
+paper = "2609.29895"
+where = "Conclusions"
+year = 2026
+cites = 4
+settled_by = "A definition of scattering amplitudes for bound systems that reproduces the known late-time wave signals of an orbiting pair."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at"
+
+[[problem]]
+id = "Q0383"
+title = "Why does the energy lost in very fast black hole fly-bys seem infinite?"
+question = "Expanding step by step in the strength of gravity, the energy radiated in a near-light-speed fly-by appears to grow without limit. In simpler quantities this comes from expanding a formula that has no smooth expansion there. Does the same thing explain the blow-up in total radiated energy?"
+quote = "It would be interesting to elucidate the analogous mechanism at the basis of similar (albeit power-like) high-velocity singularities"
+paper = "2407.04128"
+where = "Introduction"
+year = 2024
+cites = 50
+settled_by = "A summed-up formula for the radiated energy that stays finite at light speed and reproduces the known third-order growth when expanded."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0384"
+title = "Why does one quantum radiation effect vanish from classical gravitational waves?"
+question = "The quantum rule for emitting very faint gravitational waves contains a term from particles reacting to their own radiation. That term is missing from the classical wave, and the reason is not understood when the objects collide nearly head-on. Where does it go?"
+quote = "the reason why the radiation reaction contribution to the quantum soft factor does not affect the classical waveform in the classical limit has not yet been resolved"
+paper = "2308.16807"
+where = "Summary and outlook"
+year = 2023
+cites = 47
+settled_by = "A derivation of the classical wave from the quantum rule for close collisions that shows how the term cancels."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0468"
+title = "Is there a mass range where dying stars cannot leave black holes?"
+question = "Theory says that very heavy stars blow themselves apart completely, so black holes above some mass should be missing. Gravitational-wave catalogues show heavy ones that may come from earlier mergers. Do the public data still show a cut-off, and where?"
+quote = "it is unclear from the current detection sample whether a PISN cut-off still exists around masses"
+paper = "2510.18867"
+where = "Astrophysical implications"
+year = 2025
+cites = 49
+settled_by = "A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

@@ -520,3 +520,409 @@ also = ["2601.07165"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0386"
+title = "What are all the possible particles under gravity's full symmetry group?"
+question = "Ordinary particles are classified by the symmetries of flat space. With gravity the symmetry far away is much larger, and the classic list of allowed particle types was built by one particular method. Does that method find every type when massless particles are included?"
+quote = "it is not known if McCarthy's induced representations are all possible irreducible representations"
+paper = "2402.18637"
+where = "BMS particles as improper states on memory Fock spaces"
+year = 2024
+cites = 41
+settled_by = "A completeness proof for the general case with point-like momentum patterns on the sky, or an explicit type that the method misses."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0391"
+title = "Can a number identity hidden in high-energy string collisions be proved?"
+question = "A link between two extreme kinds of string collision rests on an identity in which many leading terms cancel exactly. One limit of it has been proved, and the full version has been checked only for the first eleven cases. Is it true in general?"
+quote = "is an open question and may be an interesting one to study"
+paper = "2012.14726"
+where = "Hard Scattering Limit---Proving the Gross Conjecture from LSSAs"
+year = 2020
+cites = 9
+settled_by = "A proof of the general cancellation and of the first surviving coefficient, or a case beyond ten where it fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the new Stirling number identity proposed in Equation"
+
+[[problem]]
+id = "Q0402"
+title = "Can a black hole background in three dimensions still be a double copy?"
+question = "Building gravity from two gluon-like copies needs a special smooth geometric structure. Three-dimensional black holes do not have one. Would a weaker structure that is allowed to blow up in places be enough?"
+quote = "It would be interesting to know whether a weaker structure"
+paper = "2612.21964"
+where = "Summary"
+year = 2026
+cites = 0
+settled_by = "An explicit double-copy action on the three-dimensional black hole using a singular structure, or a proof that the obstruction cannot be avoided."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the gravity action exists, but the double-copy gauge fixing of Section does not"
+
+[[problem]]
+id = "Q0406"
+title = "Which special functions give the exact energies in a solvable two-dimensional theory?"
+question = "In a solvable cousin of particle physics, exact energies turn out to involve integrals over a curved four-dimensional shape called a K3 surface. This is known for one short case at first order. What is the full family of functions for every order and length?"
+quote = "it is also an open question what iterated integrals describe anomalous dimensions at all wrapping orders"
+paper = "2612.25129"
+where = "Conclusions"
+year = 2026
+cites = 0
+settled_by = "A proven list of the integrals that appear at all orders, checked against precise numerical solutions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "a complete set of forms that describe anomalous dimensions at all lengths and to all wrappings is an open problem"
+
+[[problem]]
+id = "Q0432"
+title = "Does using all of causality at once tighten the limits on materials?"
+question = "A material's response depends on both frequency and wavelength, and causality restricts the two together. Existing limits treat them one at a time. Do stronger limits follow from the full, many-variable mathematics?"
+quote = "It would be interesting to try to use the complete power of complex analysis with multiple variables"
+paper = "2405.09614"
+where = "Conclusions and future directions"
+year = 2024
+cites = 37
+settled_by = "New inequalities from the many-variable version that are strictly stronger, or a proof that the present ones are already the best possible."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we have only used single-variable complex analysis"
+
+[[problem]]
+id = "Q0438"
+title = "How do determinants built from squared factorials grow?"
+question = "Limits on pions in a simplified strong force reduce to the determinant of a grid of numbers whose entries are squares of factorials. A shortcut gives one ratio. What is the growth of the determinants themselves as the grid gets large?"
+quote = "Computing the asymptotic behavior of determinants of this type is an interesting open problem in mathematics"
+paper = "2211.12488"
+where = "Bounds on the leading Wilson coefficients"
+year = 2022
+cites = 94
+settled_by = "An asymptotic formula with proof, checked against exact values for grids of a few hundred rows."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0444"
+title = "What are the basic building blocks of supersymmetric vacuum spaces?"
+question = "The possible resting states of a supersymmetric theory form a space with nested singular layers. Moving from one layer to the next crosses an elementary piece, and many of these pieces have been listed. What is the complete list?"
+quote = "a classification of elementary slices (including those not from affine Grassmannians) is still not known"
+paper = "2108.05167"
+where = "Affine Grassmannians"
+year = 2021
+cites = 8
+settled_by = "A theorem that lists every elementary piece, or a method that generates them all with proof of completeness."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0445"
+title = "Can a finite check tell whether a geometry has a quantum theory partner?"
+question = "Placing branes at the tip of a cone-shaped space gives a quantum theory only if the space is 'K-stable'. Testing this directly means checking infinitely many cases. Is there always a finite list that is enough, and how long is it?"
+quote = "the problem for a general variety is still unsolved"
+paper = "2108.05167"
+where = "K-Stability and Chiral Rings"
+year = 2021
+cites = 8
+settled_by = "An algorithm with a proven bound on the number of checks for general cone-shaped spaces."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "How to determine the number of test symmetries one needs to check to determine K-stability for a general variety"
+
+[[problem]]
+id = "Q0455"
+title = "Can it be proved that light stays massless however you disturb it?"
+question = "Light has unusual symmetries that act on lines of force instead of on points. They are believed to survive any small change to the underlying system, which would explain why light has no mass even in models where it 'emerges'. Can this be proved?"
+quote = "although a rigorous proof of this is unknown"
+paper = "2612.20977"
+where = "Emergent 1-form symmetry in stabilizer quantum codes"
+year = 2026
+cites = 0
+settled_by = "A mathematical proof for a lattice model with an emergent light-like phase that small changes of any form leave it gapless."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "electromagnetism has a pair of 1-form symmetries"
+
+[[problem]]
+id = "Q0472"
+title = "Is a theory that traps quarks secretly exactly solvable?"
+question = "On a tiny circle, one gluon theory reduces to equations that look like the Toda chain, a famous exactly solvable system. This was seen at the first two orders of approximation. Do the corrections keep the hidden solvability?"
+quote = "We do not know whether this extends to higher order"
+paper = "0709.3269"
+where = "Outlook: Confinement and non-self-dual topological excitations"
+year = 2007
+cites = 265
+settled_by = "The next-order terms, with a test of whether they still allow the extra conserved quantities."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The dual theory hints at an integrable (generalized Toda) system behind QCD(adj)"
+
+[[problem]]
+id = "Q0477"
+title = "Can consistency rules alone pin down each simplest critical system?"
+question = "The simplest critical systems on a flat sheet are all solved exactly by special methods. General consistency rules isolate only one of them, the Ising magnet, as a small allowed island. What must be added to single out the others?"
+quote = "these questions are open even for the 2D minimal models"
+paper = "2311.15844"
+where = "Discussion and outlook"
+year = 2023
+cites = 111
+settled_by = "Islands for several known two-dimensional systems from a stated small set of assumptions, or an explanation of why it cannot work."
+also = ["2501.18711"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Can we find a systematic way to constrain minimal models into small bootstrap islands"
+
+[[problem]]
+id = "Q0479"
+title = "What is the basic three-point formula in Toda theory?"
+question = "Liouville theory, a model of random surfaces, is fully solved by one famous three-point formula. Its larger relatives, the Toda theories, have such a formula only for special cases. What is the general one?"
+quote = "point function is not known in physics"
+paper = "2403.12780"
+where = "Subsequent or related works and applications"
+year = 2024
+cites = 39
+settled_by = "An explicit formula for three general operators that reduces to the proven special cases and passes consistency checks."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "has been able to prove the formula of Fateev-Litvinov for the"
+
+[[problem]]
+id = "Q0480"
+title = "Is a faster tool for testing quantum theories missing anything?"
+question = "Limits on scale-free theories come from trial tests called functionals. A newer family built from one-dimensional pieces is fast and seems to work well. Does it contain every test needed to get the best possible limits?"
+quote = "The completeness of product functionals, however, remains an open question"
+paper = "2307.11144"
+where = "Product functional as a numerical bootstrap basis"
+year = 2023
+cites = 26
+settled_by = "A proof that these tests span all the needed ones, or a consistency condition that they cannot detect."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "which is strongly conjectured for the functionals considered in this study"
+
+[[problem]]
+id = "Q0481"
+title = "Does physics in 2.5 dimensions make mathematical sense?"
+question = "Physicists often treat the number of dimensions as a smooth dial, and results between two and three dimensions fit neatly together. Such theories cannot be fully consistent in the usual sense, since some probabilities go negative. Can they be defined rigorously?"
+quote = "We do not know of any rigorous treatment of this, but it seems likely that such continuation can be made well-defined"
+paper = "2501.18711"
+where = "Continuation in  d"
+year = 2025
+cites = 24
+settled_by = "A precise definition, with proofs, of one interacting critical theory at non-whole dimensions that agrees with the known cases at two and three."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there is a way to continue the tricritical Ising CFT across spacetime dimensions in a consistent way"
+
+[[problem]]
+id = "Q0485"
+title = "What is the full quantum theory behind random loops in critical systems?"
+question = "At a critical point, the edges of clusters form random loops with a precise mathematical description. Matching them to the language of quantum field theory is only partly done. What are the formulas linking four points for every type of loop system, including those that touch?"
+quote = "the full CFT structure of CLE has remained elusive, and bulk four-point functions are largely open"
+paper = "2612.41188"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "Proven formulas for four-point quantities over the whole range of loop models, including percolation, checked against simulations."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0486"
+title = "Which random curves obey a mysterious simplicity rule?"
+question = "The chance that a random critical curve passes near a point has a surprisingly simple form. Demanding that form fixes the roughness of the best-known curves and also gives unidentified solutions. What are all the solutions, and what do they describe?"
+quote = "It would be interesting to understand the full space of solutions to the cancellation condition"
+paper = "2612.14801"
+where = "Outlook: 3D and a new physical principle?"
+year = 2026
+cites = 0
+settled_by = "The complete set of solutions of the cancellation equations to high order, each matched to a random curve or shown to be spurious."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we do not know what physical context they correspond to"
+
+[[problem]]
+id = "Q0490"
+title = "Is the three-dimensional magnet the only theory of its kind?"
+question = "Water at its critical point and simple magnets share the same exact numbers. The explanation would be that only one scale-free theory exists with that symmetry and just two adjustable knobs. Numerical limits shrink towards one point, but can uniqueness be proved?"
+quote = "It would be very interesting to prove these conjectures analytically, perhaps by showing that the island in figure shrinks to a point as"
+paper = "1502.02033"
+where = "Results"
+year = 2015
+cites = 526
+settled_by = "A mathematical proof that the allowed region shrinks to one point, or a second theory with the same symmetry and knobs."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "give further evidence for the conjecture that the 3d Ising CFT is the unique"
+
+[[problem]]
+id = "Q0497"
+title = "How many ways can several vibrating fields bounce off a wall?"
+question = "For massless fields on a line, some simple walls conserve energy and a chosen set of charges. When fewer charges than fields are conserved, there may be many more possible walls. What is the full list?"
+quote = "In general there could be many solutions and the classification is not known"
+paper = "2306.07318"
+where = "text"
+year = 2023
+cites = 108
+settled_by = "A classification of energy-conserving walls for two or more free fields with a given smaller set of charges."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "by imposing a more restrictive condition"
+
+[[problem]]
+id = "Q0502"
+title = "When does an unusual symmetry force a system to stay interesting?"
+question = "Some symmetries that cannot be undone prevent a system from ever settling into a plain, featureless state. An algebraic test is believed to tell exactly when this happens. Is the test right in our four spacetime dimensions?"
+quote = "It is believed (although not proven) that compatibility with a trivially-gapped phase is equivalent to the existence of such an algebra"
+paper = "2308.11707"
+where = "Introduction"
+year = 2023
+cites = 117
+settled_by = "A proof that the test and the physical statement agree in four dimensions, or a system where they differ."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0504"
+title = "Are two new quantum anomalies real or old ones in disguise?"
+question = "Theories where the speed of light is taken to zero appear in the study of horizons and flat-space holography. A search for quantum breakdowns of their symmetries found two extra candidates tied to coordinate changes. Are they new, or can they be removed by redefinition?"
+quote = "we could neither prove nor disprove their non-triviality, and it would be interesting to settle whether they are genuinely new or cohomologous to the Weyl-boost anomalies"
+paper = "2612.23126"
+where = "Conclusions"
+year = 2026
+cites = 0
+settled_by = "A calculation showing either a local term that removes each candidate or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0507"
+title = "How do you define simple electron phases on one-sided surfaces?"
+question = "Some electron systems at low energy depend only on the shape of the space they live in. To test their mirror or time-reversal symmetry, they must be placed on one-sided spaces like a Mobius strip. Is there a complete recipe for doing so?"
+quote = "learning how to define spin TQFTs on unoriented manifolds, which is an open problem"
+paper = "2101.02218"
+where = "Introduction and Summary"
+year = 2021
+cites = 91
+settled_by = "A general construction in three spacetime dimensions with proven consistency, reproducing the known partial results."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0511"
+title = "Do all building blocks of two-dimensional theories hide the same pattern?"
+question = "In two-dimensional scale-free theories, a basic building block has a series whose growth is set by a neat list of special states. This was shown when nothing is exchanged. A similar list is conjectured when a particle is exchanged: is it right?"
+quote = "we conjecture that there will be poles in the Borel plane corresponding to the exchange of operators of dimension"
+paper = "2302.12851"
+where = "Discussion and future directions"
+year = 2023
+cites = 24
+settled_by = "High-order terms of the block for several exchanged particles, computed by the known recursion, whose growth matches or breaks the predicted list."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Non-vacuum blocks should likewise have an asymptotic series in"
+
+[[problem]]
+id = "Q0512"
+title = "When does a dark wave in an ultracold gas become unstable?"
+question = "A dark soliton is a moving dip in a cloud of ultracold atoms. In a V-shaped trap, computer results show narrow ranges of atom number where it becomes unstable. Do the width and growth rate settle to fixed values for very large clouds, and what are they?"
+quote = "it remains to be seen whether the scaled maximal growth rate and the relative width of the instability windows approach finite values in the TF limit, and their analytic calculation is an open problem"
+paper = "2612.40466"
+where = "Summary and discussion"
+year = 2026
+cites = 0
+settled_by = "An analytic formula for both quantities in the large-cloud limit that matches the computed ranges."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0513"
+title = "Do two ways of summing a supersymmetric theory give the same number?"
+question = "Some supersymmetric gluon theories have an exact answer in one form and a divergent series in another. A standard method turns the series into a definite number, and the two match in tests. Are they always equal in four dimensions?"
+quote = "we compare the Nekrasov partition function with a certain Borel re-summation of the perturbative free energy, and in the 4d case we conjecture that the two should be equal"
+paper = "2612.26118"
+where = "Abstract or front matter"
+year = 2026
+cites = 1
+settled_by = "A proof for the simplest theory with two colours, or a point where high-precision numbers disagree."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0514"
+title = "Is a pattern in a famous random-matrix integral always true?"
+question = "An integral used across random-matrix physics has an approximation series whose breakdown is controlled by other special points. It is conjectured that only points differing by one swap matter first, always with the same simple constant. This is proved for size two and checked for three and four: does it hold for all sizes?"
+quote = "the first Borel singularities appear only at the saddles related by a transposition, with the Stokes constant"
+paper = "2612.20536"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A proof for matrices of any size, or a numerical counterexample at size five or above."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0517"
+title = "Can every quantum theory be split into sums around its classical solutions?"
+question = "A quantum theory sums over all histories, which is hard to define. In simple cases the sum can be bent and split into well-behaved pieces, one for each classical solution, including complex ones. Does this work for realistic field theories?"
+quote = "of integration of the path integral can be decomposed as a sum of thimbles"
+paper = "1411.3585"
+where = "Outlook"
+year = 2014
+cites = 303
+settled_by = "A proof for an interacting field theory in at least two dimensions, including which pieces count, or a clear obstruction."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "The infinite dimensional analog of Lefschetz thimbles in QFT and QM is far from being completely understood"

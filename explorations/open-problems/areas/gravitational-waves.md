@@ -2,7 +2,7 @@
 
 # Gravitational waves and dense stars
 
-2 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+10 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
@@ -22,4 +22,84 @@
 - **The question:** Pulsar timing arrays see a background hum of very slow gravitational waves. Unified theories can predict cosmic strings, thin threads of old high energy that eventually snap. Do strings that snap fit the pulsar data better than pairs of giant black holes, without breaking limits at higher frequencies?
 - **In the authors' words:** "The possibility that metastable cosmic strings or superstrings may be the source of the observed SGWB remains open" [2308.05799](https://arxiv.org/abs/2308.05799) (2023), Introduction.
 - **What would settle it:** A joint fit of pulsar and ground-based detector data using an agreed calculation of the waves from snapping strings.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0378"></a>
+### Q0378 · How does a spinning black hole respond to a strong, changing tide?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When a companion pulls on a black hole, its shape and field shift, and this is well understood for weak tides. What is the response of a spinning black hole beyond that first approximation, especially when the tide varies in time?
+- **In the authors' words:** "it would be interesting to explore the non-linear tidal response function of Kerr BHs" [2307.10391](https://arxiv.org/abs/2307.10391) (2023), Future Directions.
+- **What would settle it:** A second-order calculation of the time-varying tidal response of a rotating black hole, checked against a simulation or a second method.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0379"></a>
+### Q0379 · How much does a black hole pair's own past radiation change its motion?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Gravitational waves can scatter off curved space and push back on the black holes later, so the motion depends on the whole past and not just the present moment. How big is this memory-like effect at fifth order in the strength of gravity?
+- **In the authors' words:** "it would be very interesting to compare them with high-precision numerical relativity or self-force studies to assess the magnitude of the effects of time nonlocality" [2512.23654](https://arxiv.org/abs/2512.23654) (2025), Abstract or front matter.
+- **What would settle it:** A comparison of the complete fifth-order formula, with and without the history-dependent part, against accurate computer simulations of black holes flying past each other.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0380"></a>
+### Q0380 · Can black hole fly-bys fully predict how black holes orbit each other?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** It is easier to calculate two black holes flying past each other than orbiting. Part of the orbit formula can be copied across, but one piece depends on the whole trajectory through the waves emitted earlier. Is there a rule that converts that piece too?
+- **In the authors' words:** "obtaining the non-universal part of the bound Hamiltonian from the unbound one is an important open problem" [2204.05194](https://arxiv.org/abs/2204.05194) (2022), Theoretical Structures structures.
+- **What would settle it:** A general map from the fly-by result to the orbit result, tested on the known history-dependent terms at fourth order in gravity.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0381"></a>
+### Q0381 · Does a simple imaginary shift turn ordinary black holes into spinning ones exactly?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** At lowest order, the kick a spinning black hole gives a passer-by follows from the non-spinning result by shifting its position by an imaginary amount. Does this trick, or a corrected version of it, survive at higher orders in the strength of gravity?
+- **In the authors' words:** "to obtain the impulse for spinning particles from that of spinless particles at leading" ... "It remains an intriguing open question whether the relation holds at higher orders and how to exploit it" [2204.05194](https://arxiv.org/abs/2204.05194) (2022), Theoretical Structures structures.
+- **What would settle it:** A derivation of the shift rule at the next orders, or an explicit second or third order term that it gets wrong.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0382"></a>
+### Q0382 · Can orbiting black holes be described with the maths of particle collisions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Universal laws for faint, slow gravitational waves are derived for bodies that arrive from far away and leave again. Orbiting bodies never separate, so the usual in-and-out description fails. Is there a version for bound pairs that gives the same kind of laws?
+- **In the authors' words:** "important open problem is the formulation of an S-matrix framework for gravitationally" ... "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at" [2609.29895](https://arxiv.org/abs/2609.29895) (2026), Conclusions.
+- **What would settle it:** A definition of scattering amplitudes for bound systems that reproduces the known late-time wave signals of an orbiting pair.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0383"></a>
+### Q0383 · Why does the energy lost in very fast black hole fly-bys seem infinite?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Expanding step by step in the strength of gravity, the energy radiated in a near-light-speed fly-by appears to grow without limit. In simpler quantities this comes from expanding a formula that has no smooth expansion there. Does the same thing explain the blow-up in total radiated energy?
+- **In the authors' words:** "It would be interesting to elucidate the analogous mechanism at the basis of similar (albeit power-like) high-velocity singularities" [2407.04128](https://arxiv.org/abs/2407.04128) (2024), Introduction.
+- **What would settle it:** A summed-up formula for the radiated energy that stays finite at light speed and reproduces the known third-order growth when expanded.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0384"></a>
+### Q0384 · Why does one quantum radiation effect vanish from classical gravitational waves?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The quantum rule for emitting very faint gravitational waves contains a term from particles reacting to their own radiation. That term is missing from the classical wave, and the reason is not understood when the objects collide nearly head-on. Where does it go?
+- **In the authors' words:** "the reason why the radiation reaction contribution to the quantum soft factor does not affect the classical waveform in the classical limit has not yet been resolved" [2308.16807](https://arxiv.org/abs/2308.16807) (2023), Summary and outlook.
+- **What would settle it:** A derivation of the classical wave from the quantum rule for close collisions that shows how the term cancels.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0468"></a>
+### Q0468 · Is there a mass range where dying stars cannot leave black holes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Theory says that very heavy stars blow themselves apart completely, so black holes above some mass should be missing. Gravitational-wave catalogues show heavy ones that may come from earlier mergers. Do the public data still show a cut-off, and where?
+- **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
+- **What would settle it:** A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated.
 - **Is it still open?** Later papers not checked yet.

@@ -2,7 +2,7 @@
 
 # String theory and supergravity
 
-55 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+68 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0038"></a>
 ### Q0038 · Do point-like branes stick together with exactly zero binding energy?
@@ -564,4 +564,135 @@
 - **The question:** In some string models particles live where branes cross, and masses come from how three crossings overlap. Fixing branes rigidly at special points of the extra dimensions removes unwanted particles, but adds contributions tied to those points. What do these do to the particle masses?
 - **In the authors' words:** "the interpretation of twisted sector contributions to Yukawas in the rigid setup is still an open problem" [2512.21141](https://arxiv.org/abs/2512.21141) (2025), Conclusion.
 - **What would settle it:** A direct string calculation of the three-particle couplings for rigid branes that gives a formula for the extra contributions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0392"></a>
+### Q0392 · What is the full hidden symmetry of colliding strings?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Four-particle collisions of a string in any vibration state obey an exact, large symmetry when three of the particles are the lowest state. Can collisions of five or more, all in arbitrary states, be solved exactly, and what symmetry do they reveal?
+- **In the authors' words:** "Can one calculate exactly five-point, six-point and even higher point functions for arbitrary higher spin string states" ... "Solving these issues would be important to uncover the whole spacetime symmetry structure of string theory" [2012.14726](https://arxiv.org/abs/2012.14726) (2020), Conclusions and Future Works.
+- **What would settle it:** Exact formulas for general five-particle and higher collisions and the symmetry group that acts on them.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0400"></a>
+### Q0400 · Is gravity in three dimensions secretly a simple string theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A recent construction rewrites three-dimensional gravity as part of a six-dimensional theory that also describes a simplified kind of string. The match is proved only without quantum effects. Is there a real string theory behind it?
+- **In the authors' words:** "Whether three dimensional gravity has a genuine topological string interpretation" [2612.21964](https://arxiv.org/abs/2612.21964) (2026), Summary.
+- **What would settle it:** A string calculation that gives the quantum corrections of three-dimensional gravity, or a mismatch in the first one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0405"></a>
+### Q0405 · Does an unusually symmetric particle theory come from string theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The special Galileon is a theory of one massless particle with remarkable symmetry, and it is the square of a pion theory. It stops making sense at high energy, and no complete version is known. Can a string-like formula complete it?
+- **In the authors' words:** "look for a possible stringy generalization of the special Galileon" ... "The SG inherits all the zeros from the NLSM via the KLT double copy" [2403.12939](https://arxiv.org/abs/2403.12939) (2024), Conclusions.
+- **What would settle it:** A string-like amplitude with positive probabilities that reduces to the special Galileon at low energy, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0410"></a>
+### Q0410 · Do all theories agree on how string theory's extra light particle fades out?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** String theory predicts a partner of the graviton called the dilaton. A law for emitting very low-energy dilatons, including quantum corrections, has been shown only in the simplest string theory for one kind of particle. Does the same law hold in every string theory?
+- **In the authors' words:** "Universality of the loop soft theorem for the gravity-dilaton is still an open issue" ... "The loop factorization properties for this kind of particle have been derived only in bosonic string theory" [2203.07957](https://arxiv.org/abs/2203.07957) (2022), Discussions.
+- **What would settle it:** A derivation of the law with quantum corrections in superstring theory for general particles, or a counterexample.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0413"></a>
+### Q0413 · What are all the consistent string-like formulas for particle collisions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** String theory gives neat formulas in which infinitely many particles are exchanged. Other formulas may obey the same basic rules, and one of them should describe a version of the strong nuclear force. What does the full set look like?
+- **In the authors' words:** "Charting out the space of stringy tree-level amplitudes is largely an open problem" [2311.13631](https://arxiv.org/abs/2311.13631) (2023), Conclusions.
+- **What would settle it:** A map of all formulas that satisfy causality, positive probabilities and good high-energy behaviour, or a proof that a small set is complete.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2406.03543](https://arxiv.org/abs/2406.03543)
+
+<a id="q0419"></a>
+### Q0419 · What are the exact formulas for the unknown neighbours of string theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A numerical search for consistent collision rules lands on a series of sharp corners. One of them is exactly the open string, and the others are unidentified. Can their exact formulas be written down, and do they describe real theories?
+- **In the authors' words:** "we do not know a closed form of the generic" [2406.03543](https://arxiv.org/abs/2406.03543) (2024), Setup and Summary of Results.
+- **What would settle it:** A closed formula that reproduces the numerical particle masses and couplings at another corner, or a proof that those corners are inconsistent.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0420"></a>
+### Q0420 · Do a few basic rules single out string theory uniquely?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Feeding a little data about the lightest particles into consistency rules leaves a small allowed island around the string. With more computing the island shrinks. Does it shrink to string theory alone, or do other theories survive inside?
+- **In the authors' words:** "there can be reasonably good agreement between the dual and primal bounds" ... "we can test if the scalar-input islands somehow do not continue to shrink to include the string alone" [2406.03543](https://arxiv.org/abs/2406.03543) (2024), Discussion.
+- **What would settle it:** Explicit consistent formulas that sit inside the island away from the string, or an extrapolation or proof that it shrinks to a point.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0435"></a>
+### Q0435 · Do real string models show light particles leaving marks at high energy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A simplified string calculation suggests that light particles change how collisions behave at very high energy, weakening popular consistency limits. It assumed the formulas vary smoothly. Is this true in a complete string model with small extra dimensions?
+- **In the authors' words:** "near the graviton Regge pole that we assumed" ... "It would be interesting to confirm that explicit string compactifications indeed lead to scattering amplitudes that satisfy these properties" [2406.07606](https://arxiv.org/abs/2406.07606) (2024), Conclusion.
+- **What would settle it:** A one-loop string amplitude in an explicit compact model that matches low-energy theory at one end and shows the predicted high-energy form at the other.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0440"></a>
+### Q0440 · What does it mean when a tower of particles piles up at one mass?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One neat relative of the string formula has infinitely many particles whose masses crowd towards a limit, followed by a continuous range. It passes the basic consistency tests. Does any physical system behave this way, and what is the continuous part?
+- **In the authors' words:** "there is a branch cut starting at the accumulation point" ... "Although the physical meaning of this kind of singularities is unclear" [2211.12488](https://arxiv.org/abs/2211.12488) (2022), The Coon amplitude.
+- **What would settle it:** A theory or string set-up whose collisions reproduce the formula, or a consistency test with more particles that rules it out.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0442"></a>
+### Q0442 · Can an expanding universe come from classical string theory with parallel branes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** No one has found an accelerating universe in classical string theory when all the branes and their mirror-like partners, the orientifolds, lie along the same directions. It is conjectured to be impossible, at least for a well-defined simple class of extra dimensions. Is it?
+- **In the authors' words:** "There is indeed no known example of such solution" ... "But there is also no proof of this conjecture, despite important constraints on such solutions" [1902.10093](https://arxiv.org/abs/1902.10093) (2019), Introduction.
+- **What would settle it:** A proof from the field equations on this class of spaces, or an explicit solution.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0443"></a>
+### Q0443 · Can a theory with doubled space describe every ordinary string universe?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Double field theory gives space twice as many coordinates to make a string symmetry visible. When its pieces are glued into a whole space, it seems to lose universes threaded by a twisted magnetic-like flux. Is there a version that keeps them?
+- **In the authors' words:** "it does not seem possible to recover a general geometric string background made of a smooth manifold" ... "since DFT was introduced to extend supergravity, the impossibility of recovering supergravity poses a problem" [2007.04969](https://arxiv.org/abs/2007.04969) (2020), Can DFT actually recover bosonic supergravity?.
+- **What would settle it:** A global definition of the doubled space that includes backgrounds with any allowed flux, or a proof that it cannot be an ordinary smooth space.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0493"></a>
+### Q0493 · What is the exact formula for string collisions in curved space?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In flat space, one compact formula from the 1960s gives the collision of two closed strings. In the curved space of holography only a flat-space limit and some corrections are known. Is there an exact formula at any curvature?
+- **In the authors' words:** "devise a strategy to obtain all-order results and find the analogue of Virasoro-Shapiro amplitude in AdS" [2202.08475](https://arxiv.org/abs/2202.08475) (2022), Open problems.
+- **What would settle it:** A closed formula that reproduces the known curvature corrections and the exact energies of the dual gluon theory.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0508"></a>
+### Q0508 · How do five-dimensional branes correct the shape of string vacua?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Wrapped branes cause tiny quantum corrections to the space of possible string universes. Those from ordinary D-branes are fully understood. The even smaller ones from another type, the NS5-brane, are known only in the simplest approximation: what is the full answer?
+- **In the authors' words:** "are poorly understood, beyond linear order around the D-instanton corrected twistor space" [2311.17638](https://arxiv.org/abs/2311.17638) (2023), Five-brane instanton corrections and dual partition functions.
+- **What would settle it:** An exact description of the corrected space that includes these branes and respects all known string symmetries.
 - **Is it still open?** Later papers not checked yet.

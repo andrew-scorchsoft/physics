@@ -2,7 +2,7 @@
 
 # Foundations of quantum theory
 
-6 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+7 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0063"></a>
 ### Q0063 · What does it mean for quantum events to respect cause and effect?
@@ -63,4 +63,14 @@
 - **The question:** In a theory called Trace Dynamics, quantum mechanics is an average over deeper motion, like temperature is for atoms. Leftover jitters could make large objects act classically, but only if the jitters matter more for larger things. Why should they?
 - **In the authors' words:** "fluctuations around equilibrium correspond to stochastic modifications of quantum theory" ... "Why the effect of stochasticity must be larger for larger systems remains to be understood" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Stochastic modification of the Schr\"o.
 - **What would settle it:** A derivation from the deeper theory showing how the jitter scales with the number of particles.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0503"></a>
+### Q0503 · Could odd neutrino and quark results mean that quantum probabilities are slightly wrong?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Several experiments on particles changing type disagree with each other. One idea is that the rule for quantum probabilities, the Born rule, fails a little at high energy. If so, why would it show up only where the weak force acts?
+- **In the authors' words:** "All of the cited anomalies involve weak interactions" ... "Why Born violations might affect this sector in particular is, again, a question for future work" [2612.40078](https://arxiv.org/abs/2612.40078) (2026), Conclusion.
+- **What would settle it:** A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force.
 - **Is it still open?** Later papers not checked yet.

@@ -859,3 +859,206 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0392"
+title = "What is the full hidden symmetry of colliding strings?"
+question = "Four-particle collisions of a string in any vibration state obey an exact, large symmetry when three of the particles are the lowest state. Can collisions of five or more, all in arbitrary states, be solved exactly, and what symmetry do they reveal?"
+quote = "Solving these issues would be important to uncover the whole spacetime symmetry structure of string theory"
+paper = "2012.14726"
+where = "Conclusions and Future Works"
+year = 2020
+cites = 9
+settled_by = "Exact formulas for general five-particle and higher collisions and the symmetry group that acts on them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Can one calculate exactly five-point, six-point and even higher point functions for arbitrary higher spin string states"
+
+[[problem]]
+id = "Q0400"
+title = "Is gravity in three dimensions secretly a simple string theory?"
+question = "A recent construction rewrites three-dimensional gravity as part of a six-dimensional theory that also describes a simplified kind of string. The match is proved only without quantum effects. Is there a real string theory behind it?"
+quote = "Whether three dimensional gravity has a genuine topological string interpretation"
+paper = "2612.21964"
+where = "Summary"
+year = 2026
+cites = 0
+settled_by = "A string calculation that gives the quantum corrections of three-dimensional gravity, or a mismatch in the first one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0405"
+title = "Does an unusually symmetric particle theory come from string theory?"
+question = "The special Galileon is a theory of one massless particle with remarkable symmetry, and it is the square of a pion theory. It stops making sense at high energy, and no complete version is known. Can a string-like formula complete it?"
+quote = "look for a possible stringy generalization of the special Galileon"
+paper = "2403.12939"
+where = "Conclusions"
+year = 2024
+cites = 51
+settled_by = "A string-like amplitude with positive probabilities that reduces to the special Galileon at low energy, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "The SG inherits all the zeros from the NLSM via the KLT double copy"
+
+[[problem]]
+id = "Q0410"
+title = "Do all theories agree on how string theory's extra light particle fades out?"
+question = "String theory predicts a partner of the graviton called the dilaton. A law for emitting very low-energy dilatons, including quantum corrections, has been shown only in the simplest string theory for one kind of particle. Does the same law hold in every string theory?"
+quote = "Universality of the loop soft theorem for the gravity-dilaton is still an open issue"
+paper = "2203.07957"
+where = "Discussions"
+year = 2022
+cites = 1
+settled_by = "A derivation of the law with quantum corrections in superstring theory for general particles, or a counterexample."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "The loop factorization properties for this kind of particle have been derived only in bosonic string theory"
+
+[[problem]]
+id = "Q0413"
+title = "What are all the consistent string-like formulas for particle collisions?"
+question = "String theory gives neat formulas in which infinitely many particles are exchanged. Other formulas may obey the same basic rules, and one of them should describe a version of the strong nuclear force. What does the full set look like?"
+quote = "Charting out the space of stringy tree-level amplitudes is largely an open problem"
+paper = "2311.13631"
+where = "Conclusions"
+year = 2023
+cites = 93
+settled_by = "A map of all formulas that satisfy causality, positive probabilities and good high-energy behaviour, or a proof that a small set is complete."
+also = ["2406.03543"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0419"
+title = "What are the exact formulas for the unknown neighbours of string theory?"
+question = "A numerical search for consistent collision rules lands on a series of sharp corners. One of them is exactly the open string, and the others are unidentified. Can their exact formulas be written down, and do they describe real theories?"
+quote = "we do not know a closed form of the generic"
+paper = "2406.03543"
+where = "Setup and Summary of Results"
+year = 2024
+cites = 54
+settled_by = "A closed formula that reproduces the numerical particle masses and couplings at another corner, or a proof that those corners are inconsistent."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0420"
+title = "Do a few basic rules single out string theory uniquely?"
+question = "Feeding a little data about the lightest particles into consistency rules leaves a small allowed island around the string. With more computing the island shrinks. Does it shrink to string theory alone, or do other theories survive inside?"
+quote = "we can test if the scalar-input islands somehow do not continue to shrink to include the string alone"
+paper = "2406.03543"
+where = "Discussion"
+year = 2024
+cites = 54
+settled_by = "Explicit consistent formulas that sit inside the island away from the string, or an extrapolation or proof that it shrinks to a point."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there can be reasonably good agreement between the dual and primal bounds"
+
+[[problem]]
+id = "Q0435"
+title = "Do real string models show light particles leaving marks at high energy?"
+question = "A simplified string calculation suggests that light particles change how collisions behave at very high energy, weakening popular consistency limits. It assumed the formulas vary smoothly. Is this true in a complete string model with small extra dimensions?"
+quote = "It would be interesting to confirm that explicit string compactifications indeed lead to scattering amplitudes that satisfy these properties"
+paper = "2406.07606"
+where = "Conclusion"
+year = 2024
+cites = 33
+settled_by = "A one-loop string amplitude in an explicit compact model that matches low-energy theory at one end and shows the predicted high-energy form at the other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "near the graviton Regge pole that we assumed"
+
+[[problem]]
+id = "Q0440"
+title = "What does it mean when a tower of particles piles up at one mass?"
+question = "One neat relative of the string formula has infinitely many particles whose masses crowd towards a limit, followed by a continuous range. It passes the basic consistency tests. Does any physical system behave this way, and what is the continuous part?"
+quote = "Although the physical meaning of this kind of singularities is unclear"
+paper = "2211.12488"
+where = "The Coon amplitude"
+year = 2022
+cites = 94
+settled_by = "A theory or string set-up whose collisions reproduce the formula, or a consistency test with more particles that rules it out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there is a branch cut starting at the accumulation point"
+
+[[problem]]
+id = "Q0442"
+title = "Can an expanding universe come from classical string theory with parallel branes?"
+question = "No one has found an accelerating universe in classical string theory when all the branes and their mirror-like partners, the orientifolds, lie along the same directions. It is conjectured to be impossible, at least for a well-defined simple class of extra dimensions. Is it?"
+quote = "But there is also no proof of this conjecture, despite important constraints on such solutions"
+paper = "1902.10093"
+where = "Introduction"
+year = 2019
+cites = 97
+settled_by = "A proof from the field equations on this class of spaces, or an explicit solution."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "There is indeed no known example of such solution"
+
+[[problem]]
+id = "Q0443"
+title = "Can a theory with doubled space describe every ordinary string universe?"
+question = "Double field theory gives space twice as many coordinates to make a string symmetry visible. When its pieces are glued into a whole space, it seems to lose universes threaded by a twisted magnetic-like flux. Is there a version that keeps them?"
+quote = "it does not seem possible to recover a general geometric string background made of a smooth manifold"
+paper = "2007.04969"
+where = "Can DFT actually recover bosonic supergravity?"
+year = 2020
+cites = 8
+settled_by = "A global definition of the doubled space that includes backgrounds with any allowed flux, or a proof that it cannot be an ordinary smooth space."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "since DFT was introduced to extend supergravity, the impossibility of recovering supergravity poses a problem"
+
+[[problem]]
+id = "Q0493"
+title = "What is the exact formula for string collisions in curved space?"
+question = "In flat space, one compact formula from the 1960s gives the collision of two closed strings. In the curved space of holography only a flat-space limit and some corrections are known. Is there an exact formula at any curvature?"
+quote = "devise a strategy to obtain all-order results and find the analogue of Virasoro-Shapiro amplitude in AdS"
+paper = "2202.08475"
+where = "Open problems"
+year = 2022
+cites = 140
+settled_by = "A closed formula that reproduces the known curvature corrections and the exact energies of the dual gluon theory."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0508"
+title = "How do five-dimensional branes correct the shape of string vacua?"
+question = "Wrapped branes cause tiny quantum corrections to the space of possible string universes. Those from ordinary D-branes are fully understood. The even smaller ones from another type, the NS5-brane, are known only in the simplest approximation: what is the full answer?"
+quote = "are poorly understood, beyond linear order around the D-instanton corrected twistor space"
+paper = "2311.17638"
+where = "Five-brane instanton corrections and dual partition functions"
+year = 2023
+cites = 30
+settled_by = "An exact description of the corrected space that includes these branes and respects all known string symmetries."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

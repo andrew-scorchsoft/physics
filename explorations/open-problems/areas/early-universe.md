@@ -2,7 +2,7 @@
 
 # The early universe
 
-11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+13 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
@@ -114,4 +114,24 @@
 - **The question:** Heavy particles made during inflation could leave a pattern in the way cosmic ripples line up in triangles. The pattern can show that the particle's spin is odd, but its shape seems to blur whether the spin is one or higher. Is there any measurable quantity that fixes the spin?
 - **In the authors' words:** "it would be interesting to explore the possibility of determining the spin of a particle observed in cosmological collider physics" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
 - **What would settle it:** A calculation of the patterns for several spins showing a feature unique to each, or a proof that different spins can give the same pattern.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0467"></a>
+### Q0467 · How strong would gravitational waves from an early hidden strong force be?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A hidden cousin of the strong force could have changed phase suddenly in the early universe and made gravitational waves. The signal depends on how the hot fluid stores heat, flows and pushes on growing bubbles. What are these properties?
+- **In the authors' words:** "a better understanding of the thermodynamic and kinetic properties of the strongly coupled plasma that can have a significant effect on the dynamics" [2508.10091](https://arxiv.org/abs/2508.10091) (2025), Abstract or front matter.
+- **What would settle it:** Lattice and theory values for the heat capacity, flow and bubble-wall friction of a pure gluon fluid, turned into a predicted wave signal.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0506"></a>
+### Q0506 · Is the strength of electromagnetism slightly different across the sky?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Light from distant quasars hints that a basic constant of nature varies from one side of the sky to the other. Two groups using nearly the same data get odds of about four and about two standard errors. Why do they differ, and what is the real evidence?
+- **In the authors' words:** "using a different type of analysis (likelihood with marginalisation over certain parameters), arrives at a lower dipole significance level of" ... "the origin of the difference between these significance levels is unclear" [2203.06142](https://arxiv.org/abs/2203.06142) (2022), The  Dipole.
+- **What would settle it:** A blind reanalysis of the public measurements with both methods that traces the difference to a definite choice.
 - **Is it still open?** Later papers not checked yet.

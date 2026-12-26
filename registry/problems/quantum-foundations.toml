@@ -92,3 +92,19 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "fluctuations around equilibrium correspond to stochastic modifications of quantum theory"
+
+[[problem]]
+id = "Q0503"
+title = "Could odd neutrino and quark results mean that quantum probabilities are slightly wrong?"
+question = "Several experiments on particles changing type disagree with each other. One idea is that the rule for quantum probabilities, the Born rule, fails a little at high energy. If so, why would it show up only where the weak force acts?"
+quote = "Why Born violations might affect this sector in particular is, again, a question for future work"
+paper = "2612.40078"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "All of the cited anomalies involve weak interactions"
