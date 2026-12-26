@@ -1,0 +1,5 @@
+rule/start pairs 1000, mean events 13.1, pairs that met a conflict 247
+reorderings tried 10000 (order really changed in 9511): valid with same graph and end state 10000, failed 0
+control 1, orders breaking a causal link: 917 tried, 917 refused
+control 2, 'put straight back' edges treated as only read: 505 pairs, 5050 reorderings, 531 not valid
+time 2s

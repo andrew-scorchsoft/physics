@@ -639,7 +639,7 @@ spark = "The Lorentz group in 2+1 dimensions and above isn't amenable, so it has
 
 [[idea]]
 id = "T04-103"
-status = "active"
+status = "done"
 title = "Can Wolfram's models have both relativity and quantum outcomes?"
 claim = "If every branch of history gives the same causal graph, and energy is the flow of causal links as the Wolfram model says, then no measurement result can change where mass sits. Experiments where a quantum result decides where a heavy mass goes, and gravity follows, rule that combination out. Dropping causal invariance needn't lose freedom of time slicing, because each single history already has it."
 why = "Causal invariance is the principle those models use to get relativity. If it conflicts with quantum outcomes, it shows which part of the programme to replace, and with what."
@@ -651,6 +651,10 @@ helps = ["T05", "T10"]
 spotted_in = "Andrew's question about Wolfram's ruliad"
 spotted_by = "Session agent reading the Wolfram model papers"
 spark = "Gorard writes that relativity needs all histories to agree and quantum behaviour needs them to differ, and calls it an apparent incompatibility. Nobody seems to have asked what experiments already say."
+verdict = "changed"
+outcome = "False as worded. Gorard only asks for causal graphs of the same shape, and there are rules where two outcomes send the heavy flow different ways through graphs of the same shape. A narrower version holds: if the match must keep every event the branches share in place, no outcome can change the total flow. Experiments like Page and Geilker's count against that stricter rule, not against Gorard. Free time slicing within one history is known. See explorations/pick-two/rules."
+prior_check = "arXiv, INSPIRE, the web and GitHub, 26 December 2026, by two agents. The slicing part is in Baldan and others (2006) and van Oostrom (2303.15783). We found no earlier use of outcome-dependent masses against causal invariance."
+no_prediction = "The narrower rule is already ruled out by past experiments, and Gorard's version makes no different prediction."
 
 [[idea]]
 id = "T04-104"

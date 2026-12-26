@@ -1,0 +1,2 @@
+systems with 2-60 complete histories: 17514; same causal graph in all: 13040; of those, not the same once shared events are held fixed: 18; of those, with a shared past that has no symmetry: 16
+example: ([([('z', 'z'), ('x', 'z')], [('z', 'p'), ('q', 'x')])], [(0, 0), (1, 1), (1, 1), (1, 1), (1, 0)], [(1, 2)], [(3, 14)], [1])

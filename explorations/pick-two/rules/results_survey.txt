@@ -1,0 +1,54 @@
+1654 systems, 527s
+   ('1-input', 'all', 'no conflict') 136
+   ('1-input', 'sampled', 'no conflict') 929
+   ('2-input', 'all', 'graphs agree') 90
+   ('2-input', 'all', 'graphs agree, only swapped matches') 10
+   ('2-input', 'all', 'graphs differ') 76
+   ('2-input', 'all', 'no conflict') 6
+   ('2-input', 'sampled', 'graphs agree') 19
+   ('2-input', 'sampled', 'graphs agree, only swapped matches') 45
+   ('2-input', 'sampled', 'graphs differ') 341
+   ('2-input', 'sampled', 'no conflict') 2
+growth of the causal graph (usual step order):
+   ('1-input', 'faster than any fixed power so far', 'no conflict') 580
+   ('1-input', 'power', 'no conflict') 349
+   ('1-input', 'stops', 'no conflict') 136
+   ('2-input', 'faster than any fixed power so far', 'graphs agree') 2
+   ('2-input', 'faster than any fixed power so far', 'graphs agree, only swapped matches') 5
+   ('2-input', 'faster than any fixed power so far', 'graphs differ') 183
+   ('2-input', 'power', 'graphs agree') 16
+   ('2-input', 'power', 'graphs agree, only swapped matches') 40
+   ('2-input', 'power', 'graphs differ') 112
+   ('2-input', 'power', 'no conflict') 2
+   ('2-input', 'stops', 'graphs agree') 91
+   ('2-input', 'stops', 'graphs agree, only swapped matches') 10
+   ('2-input', 'stops', 'graphs differ') 122
+   ('2-input', 'stops', 'no conflict') 6
+smallest of each kind:
+   ('all', 'graphs agree', 'stops') (6, ([('x',), ('z',)], [('x',)]), [(1,), (2,), (0,)], 0)
+   ('all', 'graphs agree', 'stops') (6, ([('x',), ('x',)], [('x',)]), [(3,), (3,), (3,)], 0)
+   ('all', 'graphs agree, only swapped matches', 'stops') (7, ([('x',), ('x',)], [('p',)]), [(1,), (1,), (0,), (0,)], 0)
+   ('all', 'graphs agree, only swapped matches', 'stops') (8, ([('x',), ('x',)], [('q',), ('p',)]), [(0,), (0,), (1,), (1,)], 0)
+   ('all', 'graphs differ', 'stops') (7, ([('x',), ('x',)], [('x',)]), [(0,), (0,), (0,), (0,)], 0)
+   ('all', 'graphs differ', 'stops') (7, ([('x',), ('z',)], [('p',)]), [(0,), (0,), (0,), (0,)], 0)
+   ('all', 'no conflict', 'stops') (5, ([('y', 'y')], [('p',)]), [(0, 0), (0, 0)], 0)
+   ('all', 'no conflict', 'stops') (6, ([('y',)], [('y', 'y')]), [(1,), (0,), (0, 1)], 0)
+   ('sampled', 'graphs agree', 'faster than any fixed power so far') (10, ([('x',), ('x',)], [('q',), ('p',), ('q',), ('p',)]), [(0,), (0,), (0,), (0,)], 2.0)
+   ('sampled', 'graphs agree', 'faster than any fixed power so far') (15, ([('y', 'x'), ('x',)], [('x',), ('x', 'q'), ('q',), ('p', 'q')]), [(2,), (2, 0), (0,), (2,), (2,), (0,)], 1.62)
+   ('sampled', 'graphs agree', 'power') (7, ([('y',), ('y',)], [('q',), ('q',)]), [(0,), (0,), (0,)], 1.0)
+   ('sampled', 'graphs agree', 'power') (8, ([('x',), ('x',)], [('p',), ('p',), ('p',)]), [(0,), (0,), (0,)], 1.0)
+   ('sampled', 'graphs agree', 'stops') (20, ([('z', 'y', 'u'), ('u', 'u', 'z')], [('z', 'p', 'z'), ('z', 'z', 'q'), ('q', 'u', 'u')]), [(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)], 0)
+   ('sampled', 'graphs agree, only swapped matches', 'faster than any fixed power so far') (8, ([('z',), ('z',)], [('q',), ('z',), ('q',), ('z',)]), [(0,), (0,)], 2.0)
+   ('sampled', 'graphs agree, only swapped matches', 'faster than any fixed power so far') (8, ([('x',), ('x',)], [('p',), ('x',), ('p',), ('x',)]), [(1,), (1,)], 2.0)
+   ('sampled', 'graphs agree, only swapped matches', 'power') (6, ([('y',), ('y',)], [('y',), ('y',)]), [(0,), (0,)], 1.0)
+   ('sampled', 'graphs agree, only swapped matches', 'power') (6, ([('y',), ('z',)], [('y',), ('y',)]), [(0,), (0,)], 1.0)
+   ('sampled', 'graphs differ', 'faster than any fixed power so far') (7, ([('u',), ('x',)], [('x',), ('q',), ('u',)]), [(2,), (1,)], 1.5)
+   ('sampled', 'graphs differ', 'faster than any fixed power so far') (7, ([('u',), ('z',)], [('u',), ('q',), ('u',)]), [(2,), (2,)], 1.5)
+   ('sampled', 'graphs differ', 'power') (7, ([('x',), ('z',)], [('z',), ('p',)]), [(0,), (2,), (2,)], 1.0)
+   ('sampled', 'graphs differ', 'power') (7, ([('x',), ('u',)], [('u',), ('x',)]), [(0,), (0,), (0,)], 1.0)
+   ('sampled', 'graphs differ', 'stops') (9, ([('y',), ('y',)], [('y',)]), [(0,), (0,), (0,), (0,), (0,), (0,)], 0)
+   ('sampled', 'graphs differ', 'stops') (9, ([('x',), ('y',)], [('y',)]), [(2,), (0,), (2,), (0,), (2,), (2,)], 0)
+   ('sampled', 'no conflict', 'faster than any fixed power so far') (5, ([('x',)], [('q',), ('q',)]), [(0,), (0,)], 2.0)
+   ('sampled', 'no conflict', 'faster than any fixed power so far') (5, ([('y',)], [('y',), ('y',)]), [(0,), (0,)], 2.0)
+   ('sampled', 'no conflict', 'power') (4, ([('z',)], [('z',)]), [(2,), (1, 1)], 1.0)
+   ('sampled', 'no conflict', 'power') (4, ([('y',)], [('y',)]), [(3,), (0,)], 1.0)
