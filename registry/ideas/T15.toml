@@ -780,12 +780,15 @@ claim = "Take an evenly spaced ladder with exp(A/4) states per level, driven thr
 why = "It decides whether gravitational waves can ever test equal area steps."
 first = "Simulate ladders with 2^N states at level N and random links of equal size, and measure how much of the return survives as the drive grows."
 kill = "Such a ladder that keeps more than half its return after being moved by ten levels."
-closest = "2201.03245 argues that merger emission washes the lines out. 2612.07567 proves the recurrence without strong driving. Both opened for T15-104."
+closest = "2201.03245 argues that merger emission washes the lines out. 2612.07567 proves the recurrence without strong driving. Both opened for T15-104. Scorer: Add explorations/ligo/moonshot: scripts/ladder.py with results/ladder_blurring.csv, and CHECK-IDEAS.md part A. 2201.03245 and 2612.07567 (both opened) are described fairly, and a word search finds neither treats random links or strong driving. Searched 26 December 2026: nothing found that states the claim. The search was thin on the quantum-chaos side."
 descendant = true
 helps = ["T01", "T12"]
 spotted_in = "T15-104"
 spotted_by = "checking agent, LIGO round"
 spark = "The counterexample to T15-104 works only because most of its states sit idle. In a toy with weak random links added, 0.89 of the response survived, against 0.93 with none, so the links have to be strong."
+scores = [2, 4, 3, 3, 2, 2, 3, 2]
+scorer_notes = ["The first step is largely done: our toy with 2^N states and random links loses its return after about 2 levels. 'Comparable strength' has no number, and the ten-level kill is hard to reach because the states double at each level."]
+scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T15-108"
