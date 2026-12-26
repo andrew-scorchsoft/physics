@@ -124,21 +124,17 @@ def prefix(Y, d, m):
     return total + I(0, (power/(1-Y)).hi)
 
 
-D = I('.1066')
-K = 1-D
-YS = [I('.21795111144713'), I('.21795131144713')]
-JS = [I('1.48499112079679'), I('1.48499172079679')]
-
-
-def bounds(Y, J):
+def bounds(Y, J, D):
+    K = 1-D
     f = 1-(1-3*D/4)*Y
     y = Y+J*f/K
     margin = D-3*K*K*Y*(1-1/J)/(2*f)
     return y, margin
 
 
-def times(Y, J, readings):
-    y, _ = bounds(Y, J)
+def times(Y, J, D, readings):
+    K = 1-D
+    y, _ = bounds(Y, J, D)
     sc = 3*Y*prefix(Y, D, 2)
     tc = cube_root(Y)*prefix(Y, D, 0)
     start = series(Y/y, 'S')
@@ -150,18 +146,24 @@ def times(Y, J, readings):
     return out
 
 
-def main():
-    assert __debug__
+def verify(d, b, j, high):
+    D = I(d)
+    YS = [I(b)+sign*I('1e-7') for sign in (-1, 1)]
+    JS = [I(j)+sign*I('3e-7') for sign in (-1, 1)]
     readings = [(series(x, 'log'), series(x, 'mock')) for x in [I('.3'), I('.93')]]
     Y, J = I(YS[0].lo, YS[1].hi), I(JS[0].lo, JS[1].hi)
-    y, margin = bounds(Y, J)
+    y, margin = bounds(Y, J, D)
     area = 1/cube_root(y)**2
     print('area', area, 'stability margin', margin)
-    assert area.lo > I('.747664').hi and margin.lo > I('.000002').hi
+    assert margin.lo > I('.000002').hi
+    if high:
+        assert area.lo > I('.747664').hi
+    else:
+        assert I('.642822').hi < area.lo and area.hi < I('.642823').lo
     assert y.hi < 8*Y.lo
     for i, u in enumerate(YS):
         for j, v in enumerate(JS):
-            t, w = times(u, v, readings)
+            t, w = times(u, v, D, readings)
             print('corner', i, j, 'time errors', t, w)
             assert ((2*i-1)*t).lo > I('1e-9').hi
             assert ((1-2*j)*w).lo > I('1e-9').hi
@@ -170,4 +172,5 @@ def main():
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run with assertions enabled')
-    main()
+    verify('.1066', '.21795121144713', '1.48499142079679', True)
+    verify('.4', '.25818822331262', '1.23189507501950', False)
