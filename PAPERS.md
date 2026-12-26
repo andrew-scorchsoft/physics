@@ -266,7 +266,7 @@ If sound in a gas cloud never passes a set speed, no arrangement of the gas beat
 
 Two charged horizons can hide a 3.0689% entropy difference from any chosen finite list of early shear tests. A single longer strain ramp separates them.
 
-**Verdict:** The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. No microscopic realisation or specialist review.
+**Verdict:** The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. Version 2 credits Mohsenvand, who already had larger but unstable uncharged examples and two-sided estimates. No microscopic realisation or specialist review.
 
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
