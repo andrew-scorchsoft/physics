@@ -1,10 +1,11 @@
 """T11-106: what do faulty circuits do to one run? Circuit-level Pauli noise, simulated with Stim (pip install stim).
 Model: every two-qubit gate has depolarising error p2, every one-qubit layer p1, every readout flips with pm, all-to-all links.
-Each party measures its stabiliser basis with one-qubit gates and CZs only. Usage: hardware.py p2 p1 pm shots label"""
-import sys, math, numpy as np, stim
+Each party measures its stabiliser basis with one-qubit gates and CZs only. IDLE is the depolarising chance per qubit per layer of gates, with a greedy schedule. Usage: [IDLE=x] hardware.py p2 p1 pm shots label"""
+import sys, os, math, numpy as np, stim
 from multiprocessing import Pool
 from spectral import omega, kl
 from field_square import F, kst
+IDLE = float(os.environ.get('IDLE', 0))
 def rand_iso(rng, n, r, start=()):
     """random independent commuting Pauli products (x|z bits) extending start"""
     J = lambda a, b: (a[:n]@b[n:]+a[n:]@b[:n]) & 1
@@ -50,7 +51,13 @@ def add_noisy(full, c, off, n, p2, p1):
     for op in c:
         t = [q.value+off for q in op.targets_copy()]
         if op.name in ("CZ", "CX", "CY"):
-            for i in range(0, len(t), 2): full.append(op.name, t[i:i+2]); full.append("DEPOLARIZE2", t[i:i+2], p2); cz += 1
+            pairs = [t[i:i+2] for i in range(0, len(t), 2)]; cz += len(pairs)          # these all commute, so any order will do
+            deg = np.bincount(np.array(t)-off, minlength=n); pairs.sort(key=lambda e: -deg[e[0]-off]-deg[e[1]-off])
+            while pairs:
+                used, layer, rest = set(), [], []
+                for e in pairs: (rest if used & set(e) else layer).append(e); used |= set(e) if e in layer[-1:] else set()
+                full.append(op.name, sum(layer, [])); full.append("DEPOLARIZE2", sum(layer, []), p2); pairs = rest; DEPTH[0] += 1
+                if IDLE: full.append("DEPOLARIZE1", range(off, off+n), IDLE)
         else: full.append(op.name, t); full.append("DEPOLARIZE1", t, p1)
     return cz
 def win_rate(x, y, M, n, p2, p1, pm, shots):
@@ -78,6 +85,7 @@ def job_field(a):
     B = [(1 << i, 0) for i in range(k)]+[(0, 1 << i) for i in range(k)]
     x = [T(u, z) for z in B]; y = [T(z, w) for z in B]; M = [T((mul(1 << i, u[0]), mul(1 << i, u[1])), w) for i in range(k)]
     return win_rate(x, y, M, N, p2, p1, pm, shots)
+DEPTH = [0]
 FS = {k: F(k) for k in range(1, 8)}; DB = {k: None for k in range(1, 8)}
 if __name__ == "__main__":
     p2, p1, pm = map(float, sys.argv[1:4]); shots = int(sys.argv[4]); label = " ".join(sys.argv[5:])
@@ -85,11 +93,11 @@ if __name__ == "__main__":
     # sanity: with no noise quantum players always win
     if p2 == 0: shots = 50
     R = 24
-    with Pool(4) as P:
+    with Pool(2) as P:
         print("Clifford game (correlated settings): n, best m, two-qubit gates, win chance, classical limit, bits per run | CHSH, magic square bits on the same pairs")
         ch = .5+math.sqrt(2)/4*(1-16/15*p2)*(1-4/3*p1)**4*(1-2*pm)**2; ms_w = None
         ms = np.mean([r[0] for r in P.map(job_field, [(1, p2, p1, pm, shots, 900+s) for s in range(48)])])
-        for n in (6, 8, 10, 12, 16, 20, 24, 30, 40, 60):
+        for n in (6, 8, 10, 12, 16, 20, 24, 30, 40, 60) if p2 == 0 or not IDLE else (6, 10, 16, 20, 24, 30, 40):
             best = (-1,)
             for m in sorted({max(1, n//2-2), n//2-1, n//2}) if n < 20 else (n//2,) if p2 == 0 else (max(2, n//3), n//2):
                 r = P.map(job_cliff, [(n, m, p2, p1, pm, shots, 100*n+m+1000*s) for s in range(R)]); w = float(np.mean([a[0] for a in r])); g = np.mean([a[1] for a in r])+n

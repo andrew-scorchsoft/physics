@@ -660,13 +660,16 @@ spark = "A reviewer noticed that our lower bound uses strongly correlated settin
 
 [[idea]]
 id = "T11-106"
-status = "active"
+status = "done"
 title = "Play the Clifford game on a real quantum computer"
 claim = "A current machine can win the hidden-measurement game often enough on 15 to 30 pairs to give more evidence per run than ideal CHSH tests on the same pairs."
 why = "Published Bell tests on quantum computers build up evidence over many runs. Here one run could carry several bits."
 first = "Simulate random Clifford circuits with published gate errors and find the size where the evidence per run peaks. Commit that as a prediction before anyone runs it."
 kill = "Circuit faults push the evidence per run below ideal CHSH at every size, at the best published error rates."
 closest = "Magic square and GHZ games on hardware (2206.12042, 2512.02284). Both use many runs."
+verdict = "held"
+outcome = "In simulation with Quantinuum Helios error rates, 20 pairs win 52% to 59% of runs against a local limit of 0.66%, and give 2.7 to 3.3 bits a run against 0.9 for ideal-sized CHSH tests with the same noise. Above about 24 pairs the faults win. Registered as P12."
+prior_check = "Searched on 26 December 2026 for Pauli and stabiliser games, magic square and GHZ games, and random Clifford runs on quantum computers. No earlier run of this game found."
 descendant = true
 helps = ["T18"]
 spotted_in = "explorations/price-of-conspiracy"
