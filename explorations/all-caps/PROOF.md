@@ -1,6 +1,6 @@
 # The most compact stable star for every sound speed cap
 
-**Status:** written by an AI. Nobody has refereed it and no specialist has seen it. We make no claim of priority.
+**Status:** written by an AI. Nobody has refereed it and no specialist has seen it. The remark on the centre in section 5 was added last. We make no claim of priority.
 
 | Statement | Status |
 | --- | --- |
@@ -9,6 +9,15 @@
 | **(H*)** for `0 < s <= 1` | NUMERICAL, with a wide margin (section 8). Not proved |
 
 (H*) concerns linear stars only. It is stated exactly in section 5 and in a form fit for interval arithmetic in section 6. The algebra marked `[id]` is checked by [`scripts/identities.py`](scripts/identities.py).
+
+**Credit.** Yukie Maeda's proof for `s = 1` ([Zenodo 25660854](https://zenodo.org/records/25660854), version 6.0) already has the two main ideas used here:
+
+- a mode equation "whose coefficients contain no derivative of the density", so the sound speed of the background drops out (Part F, equation F.5);
+- a comparison of each star with the linear star that has "the same values of 2m/r and 4πr²p", followed by path lifting (Part T, section 3; Parts K and P for general stars).
+
+At `s = 1` Maeda's result also reaches further than ours. It covers slow as well as instant conversion at density jumps (Corollaries P.1 and Z.2), and rests on a computer-assisted proof where Theorem A rests on (H\*). For perturbations that follow the star's own `p(eps)`, Maeda assumes `dp/deps` is bounded below near the centre (Corollary V.4), which we don't. What this document adds is the argument for a general cap `s`, in a different variable that seems to need no fitted correction (section 5 proves this near the centre). We opened the record for these points but haven't checked its proof. More in [`LITERATURE.md`](LITERATURE.md).
+
+**What Theorem A covers.** Radial perturbations that follow the star's own `p(eps)`, with instant conversion at every density jump. Nothing here covers slow conversion.
 
 ## 1. Setting
 
@@ -307,6 +316,34 @@ By continuity (H\*) gives `d_a m_L >= 0` here, since `P = -n^2 < 0`, and `d_n m_
 
 **If only `h > 0` is known**, the same proof without Lemma 9 gives `C <= sup { C(theta) : F(theta) <= 0 }`.
 
+### Remark: why no correction is needed near the centre
+
+The comparison needs one sign: how the linear star's angle and the star's own angle separate when `Delta > 0`. In terms of `m = n^2 tan t` that sign is the sign of `h = d_n m_L (Z-v)/R1`, by (14) and (15). Near the centre, with `rho = 4 pi r^2 eps_c` and `theta = p_c/eps_c`,
+
+```text
+n = (1/3 + theta) rho + ...,   Z - v = (2/3) rho + ...,   tan t_L = 1 + O(rho),
+d_n m_L = 2n (1 + O(rho)),     R1 = 4 n^2 (1 + O(rho)),
+so   h -> 2n (2/3) rho / (4 n^2) = 1/(1+3 theta) > 0.        [id]
+```
+
+The derivative of `t_L` doesn't affect the limit, because `d_n = q d_v - n d_y` and `t_L` is smooth in `(theta, rho)`, so `n^2 d_n t_L = O(rho^2)` while `n sin 2t_L` is of order `rho`. So for each `theta` in `(0,s]` the plain comparison has the right sign near the centre, at leading order and for every cap. This part of (H\*) is PROVED. It says nothing about points further out.
+
+**Maeda's variable behaves differently.** Maeda uses `-4 pi r^2 Delta p/(xi/r)`, with `xi` the displacement, which is `b = w psi/zeta` in our notation (in this remark only, `b` means this). If the perturbation has softness `kp` and the background any softness, `[id]`
+
+```text
+b' = -w Gam + b (5 - 2g - wE) - kp b^2/w.
+```
+
+The background's softness has gone, but `kp` hasn't. Maeda's reference problem fixes it at 1. The matching choice for a cap `s` is `kp = k0`. Let `D = b - b_L`, with the linear star's `b_L` at the same `(v,y)`. As in Lemma 7, `D' = (...) D - Delta S_b + O(Delta^2/w)`, and showing `D <= 0` this way needs `S_b >= 0`. But
+
+```text
+S_b = db'/dz - (d/dv - g d/dy) b_L = 9s - 9s - (2/15)(1 + 15s - 9(1-s) theta) rho + ...        [id]
+```
+
+The leading terms cancel, and what's left is negative for every `theta <= s`. So the sign is wrong near the centre, for every cap. And `D <= 0` really does fail: at `s = 1`, for a star of constant softness 1.5 with `theta = 0.3`, `D` is positive near the centre (NUMERICAL, [`scripts/slow_variable.py`](scripts/slow_variable.py)). At `s = 1`, `-S_b = (32/15) rho = (16/5)(2m/r)`, which matches the value Maeda reports before adding the correction `H` (Part T, equation T.6 and the note after Corollary T.6).
+
+**Which stars each variable suits.** `w psi`, and so `b`, is continuous at a jump if matter there converts slowly, because then `Delta p` and `xi` are both continuous. Our `m` is built from `psi - g zeta`, which is continuous if matter converts at once (section 2), and its equation is free of the softness only when the perturbation follows the star's own `p(eps)`. That's why Theorem A is stated only for instant conversion with perturbations that follow `p(eps)`.
+
 **What this says about marginal stars.** By definition a marginal star isn't unstable, so Theorem A covers it: it has `C <= C_*(s)`, with equality only for the critical linear star. We don't show that a star with `A = 0` exactly at its surface is marginal in general. We don't need it.
 
 ## 6. The hypothesis in a form for interval arithmetic
@@ -426,6 +463,7 @@ Slow conversion at a density jump, perturbations stiffer than the background, ro
 
 1. S. Chandrasekhar, Astrophys. J. 140, 417 (1964), for the pulsation equation and its variational form.
 2. J. M. Bardeen, K. S. Thorne and D. W. Meltzer, Astrophys. J. 145, 505 (1966), for the form used in section 2.
-3. G08, [How compact can a star be if sound is slow?](../../papers/gravity/gravity-08), Section 1, for the mode equation.
+3. Y. Maeda, *Radial stability of relativistic stars with sound speed at most the speed of light: the compactness bound GM/(c²R) ≤ 0.35404… under the stability condition of the reference formulation*, version 6.0, [Zenodo 25660854](https://zenodo.org/records/25660854). Opened for the points credited above. Not refereed, and we haven't checked its proof.
+4. G08, [How compact can a star be if sound is slow?](../../papers/gravity/gravity-08), Section 1, for the mode equation.
 
 Sources 1 and 2 are cited through G08. We didn't open them for this document. What we checked is that the equation in section 2 gives G08's mode equation.

@@ -67,3 +67,26 @@ O0 = -n0*Zza/d0; c0 = n0*mma/RR; h0 = 1-c0*P0/n0
 rn = (nn*diff(Rf, nn)/Rf).subs({aa: A0, nn: n0, m_: mm}); ra = (nn*diff(Rf, aa)/Rf).subs({aa: A0, nn: n0, m_: mm})
 print('sec 6  Omega_tau:', S(tau(O0)-(k0*n0*(n0*Q0+ww)/d0+O0*(3*Q0-k0*n0-2*A0+4*n0+N0/n0-2*Q0*z1/d0)-P0/n0*O0**2)),
       ' c_tau:', S(tau(c0)-(h0*(rn+ra+O0)-c0*(2*A0-4*n0-N0/n0+d0/n0*rn))))
+# the centre (remark in section 5). Linear star with eps_c = 1, rh = 4 pi r^2, th = p_c/eps_c, softness k0 = 1/s
+rh, th, s_, T1, X1, kb, kp, Bs = symbols('rho theta s T1 X1 kb kp b'); k_ = 1/s_
+d1 = (1+th)*(1+3*th)/6                       # p = th - d1 rho + ..., eps = 1 - k0 d1 rho + ...
+cen = {v: rh/3-k_*d1*rh**2/5, y: th*rh-d1*rh**2, z: rh-k_*d1*rh**2, k: k_, k0: k_}
+lead = lambda ff, j: S(series(ff, rh, 0, j+1).removeO())
+print('sec 5  centre, structure:', [lead(2*rh*diff(cen[U_], rh)-F_.subs(cen), 2) for U_, F_ in ((v, z-v), (y, 2*y-w*g), (z, 2*z-k0*w*g))])
+Jc = Matrix([cen[v], cen[y]]).jacobian([th, rh]).inv()
+dvy = lambda ff: Matrix([[diff(ff, th), diff(ff, rh)]])*Jc         # (d/dv at fixed y, d/dy at fixed v)
+Kc = 1+2*T1*rh                               # tan t_L, with t_L = pi/4 + T1 rho + ...
+rR = (1+2*y)*Ks**2+(1-2*n**2)*Ks+2             # a R1/n^2; the factors of q combine, so everything below is rational
+T1v = solve(limit(cancel((((1-2*v)/(1+y-v)*rR-2*Ks*N*(1-2*v)/(v+y)).subs(cen).subs(Ks, Kc)-2*rh*diff(Kc, rh))/rh), rh, 0), T1)[0]
+Kc = Kc.subs(T1, T1v); mL = cancel((n**2).subs(cen)*Kc)
+dvm, dym = dvy(mL)                           # d_n at fixed a is q d_v - n d_y, since dq = -dn and a stays fixed
+quot = cancel((1+y-v).subs(cen)*dvm-((v+y)*(1+y-v)/(1-2*v)).subs(cen)*dym)*cancel(((z-v)/(n**2*rR)).subs(cen).subs(Ks, Kc))
+print('sec 5  centre, d_n m_L (z-v)/R1 - 1/(1+3 theta):', S(limit(cancel(quot), rh, 0)-1/(1+3*th)))
+# b = w psi/zeta when the perturbation has its own softness kp, on a background of softness kb
+bp = lambda B_: -w*Gam+B_*(5-2*g-w*E)-kp*B_**2/w
+Xs = Bs/w; dw = 2*w-w*g-kb*w*g
+print('sec 5  b equation (no kb in it):', S(Bs/w*dw+w*(-Gam+Xs*(3-g-w*E)+kb*g*Xs-kp*Xs**2)-bp(Bs)))
+XL = 3*s_+X1*rh; eqX = ((-Gam+Xs*(3-g-w*E)+k0*g*Xs-k0*Xs**2).subs(Bs, w*Symbol('XX'))).subs(cen).subs(Symbol('XX'), XL)
+XL = XL.subs(X1, solve(lead(eqX, 1).coeff(rh, 1)-2*X1, X1)[0]); bL = w.subs(cen)*XL; bv, by = dvy(bL)
+src = diff(bp(Bs), z).subs(kp, k0).subs(cen).subs(Bs, bL)-(bv-g.subs(cen)*by)
+print('sec 5  centre, S_b + (2/15)(1+15s-9(1-s)theta) rho:', S(rh*limit(cancel(src/rh), rh, 0)+Rational(2, 15)*(1+15*s_-9*(1-s_)*th)*rh))
