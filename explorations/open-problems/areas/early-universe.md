@@ -2,7 +2,7 @@
 
 # The early universe
 
-5 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
@@ -52,4 +52,64 @@
 - **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
 - **In the authors' words:** "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach" ... "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
 - **What would settle it:** A real-time calculation of the creation rate that fixes the sign and shows that small ripples do not grow without limit.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0318"></a>
+### Q0318 · Can several axions together drive inflation without breaking quantum gravity's rules?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Inflation, the early burst of cosmic expansion, could have been driven by a field rolling a very long way. One axion probably cannot roll that far, but several together might. Is that allowed by quantum gravity?
+- **In the authors' words:** "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation" ... "Determining whether or not such models are compatible with quantum gravity, either through an explicit example in string theory or a strict no-go theorem, remains a significant open question" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
+- **What would settle it:** An explicit, well-controlled string model with such a long roll, or a proof that no consistent theory of gravity allows one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0346"></a>
+### Q0346 · Could the Higgs field have doomed the universe just after inflation?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Higgs field may sit in a state that is not the deepest possible. In some histories the universe passes through a stage after inflation when fast-moving energy makes the Higgs unstable and violently shaken. Simulations so far ignore quantum tunnelling: does it, or the heat that follows, rule out more of these histories?
+- **In the authors' words:** "it would be interesting to extend our understanding of vacuum stability during kination beyond the classical framework" [2402.06000](https://arxiv.org/abs/2402.06000) (2024), Conclusions.
+- **What would settle it:** A calculation of the tunnelling rate and heating during this stage, turned into limits on the energy of inflation and the top quark mass.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0349"></a>
+### Q0349 · How many black holes would a bump during inflation really make?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A small bump in the energy landscape of inflation can cause dense spots that collapse into black holes soon after the Big Bang. The number made depends hugely on how rare extreme spots are, and most estimates assume a simple bell curve. How does the count change with the true curve when the field also has unusual motion energy?
+- **In the authors' words:** "we have not taken the effect of non-Gaussianity (brought by the bump in the potential and non-canonical kinetic term) into account on the PBHs abundance" [2309.01239](https://arxiv.org/abs/2309.01239) (2023), PBHs mass spectrum.
+- **What would settle it:** A calculation of the full distribution of dense spots in these models, for example with stochastic or simulation methods, and the black hole count from it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0360"></a>
+### Q0360 · Could the early universe's patterns reveal a whole ladder of unification particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If the forces unite in a small extra dimension, new heavy particles come in evenly spaced ladders of mass. One rung could have left a wiggle in the pattern of cosmic ripples from inflation. What would the pattern look like if several rungs were produced at once, and could it be recognised as a ladder?
+- **In the authors' words:** "It would be interesting for future work to consider the case where more than one of the lowest lying KK modes are accessible" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Realising the chemical potential coupling.
+- **What would settle it:** A calculation of the three-point pattern of cosmic ripples with several rungs included, plus a forecast of whether surveys could separate them.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0361"></a>
+### Q0361 · Could charged unification particles leave a mark on the early universe?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Inflation may have made very heavy particles that left traces in cosmic ripples, but making them one at a time works only for particles that carry none of the charges we know. Particles made in pairs could carry them, which would include the ones that make protons decay. How large would the trace be?
+- **In the authors' words:** "now each member of the pair may be SM-charged" ... "We leave this exploration to future work" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
+- **What would settle it:** A one-loop calculation of the ripple pattern from pairs of charged heavy particles, compared with what sky surveys could detect.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0362"></a>
+### Q0362 · Can cosmic ripples reveal the exact spin of a superheavy particle?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Heavy particles made during inflation could leave a pattern in the way cosmic ripples line up in triangles. The pattern can show that the particle's spin is odd, but its shape seems to blur whether the spin is one or higher. Is there any measurable quantity that fixes the spin?
+- **In the authors' words:** "it would be interesting to explore the possibility of determining the spin of a particle observed in cosmological collider physics" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
+- **What would settle it:** A calculation of the patterns for several spins showing a feature unique to each, or a proof that different spins can give the same pattern.
 - **Is it still open?** Later papers not checked yet.

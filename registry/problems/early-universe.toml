@@ -77,3 +77,95 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach"
+
+[[problem]]
+id = "Q0318"
+title = "Can several axions together drive inflation without breaking quantum gravity's rules?"
+question = "Inflation, the early burst of cosmic expansion, could have been driven by a field rolling a very long way. One axion probably cannot roll that far, but several together might. Is that allowed by quantum gravity?"
+quote = "Determining whether or not such models are compatible with quantum gravity, either through an explicit example in string theory or a strict no-go theorem, remains a significant open question"
+paper = "2203.08026"
+where = "Axions in quantum gravity"
+year = 2022
+cites = 21
+settled_by = "An explicit, well-controlled string model with such a long roll, or a proof that no consistent theory of gravity allows one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation"
+
+[[problem]]
+id = "Q0346"
+title = "Could the Higgs field have doomed the universe just after inflation?"
+question = "The Higgs field may sit in a state that is not the deepest possible. In some histories the universe passes through a stage after inflation when fast-moving energy makes the Higgs unstable and violently shaken. Simulations so far ignore quantum tunnelling: does it, or the heat that follows, rule out more of these histories?"
+quote = "it would be interesting to extend our understanding of vacuum stability during kination beyond the classical framework"
+paper = "2402.06000"
+where = "Conclusions"
+year = 2024
+cites = 26
+settled_by = "A calculation of the tunnelling rate and heating during this stage, turned into limits on the energy of inflation and the top quark mass."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0349"
+title = "How many black holes would a bump during inflation really make?"
+question = "A small bump in the energy landscape of inflation can cause dense spots that collapse into black holes soon after the Big Bang. The number made depends hugely on how rare extreme spots are, and most estimates assume a simple bell curve. How does the count change with the true curve when the field also has unusual motion energy?"
+quote = "we have not taken the effect of non-Gaussianity (brought by the bump in the potential and non-canonical kinetic term) into account on the PBHs abundance"
+paper = "2309.01239"
+where = "PBHs mass spectrum"
+year = 2023
+cites = 42
+settled_by = "A calculation of the full distribution of dense spots in these models, for example with stochastic or simulation methods, and the black hole count from it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0360"
+title = "Could the early universe's patterns reveal a whole ladder of unification particles?"
+question = "If the forces unite in a small extra dimension, new heavy particles come in evenly spaced ladders of mass. One rung could have left a wiggle in the pattern of cosmic ripples from inflation. What would the pattern look like if several rungs were produced at once, and could it be recognised as a ladder?"
+quote = "It would be interesting for future work to consider the case where more than one of the lowest lying KK modes are accessible"
+paper = "2409.07524"
+where = "Realising the chemical potential coupling"
+year = 2024
+cites = 28
+settled_by = "A calculation of the three-point pattern of cosmic ripples with several rungs included, plus a forecast of whether surveys could separate them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0361"
+title = "Could charged unification particles leave a mark on the early universe?"
+question = "Inflation may have made very heavy particles that left traces in cosmic ripples, but making them one at a time works only for particles that carry none of the charges we know. Particles made in pairs could carry them, which would include the ones that make protons decay. How large would the trace be?"
+quote = "We leave this exploration to future work"
+paper = "2409.07524"
+where = "Discussion"
+year = 2024
+cites = 28
+settled_by = "A one-loop calculation of the ripple pattern from pairs of charged heavy particles, compared with what sky surveys could detect."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "now each member of the pair may be SM-charged"
+
+[[problem]]
+id = "Q0362"
+title = "Can cosmic ripples reveal the exact spin of a superheavy particle?"
+question = "Heavy particles made during inflation could leave a pattern in the way cosmic ripples line up in triangles. The pattern can show that the particle's spin is odd, but its shape seems to blur whether the spin is one or higher. Is there any measurable quantity that fixes the spin?"
+quote = "it would be interesting to explore the possibility of determining the spin of a particle observed in cosmological collider physics"
+paper = "2409.07524"
+where = "Discussion"
+year = 2024
+cites = 28
+settled_by = "A calculation of the patterns for several spins showing a feature unique to each, or a proof that different spins can give the same pattern."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-47 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+50 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
@@ -481,4 +481,34 @@
 - **The question:** In quantum gravity most quantities depend on how you label points, so they are not physical. In nearly flat space the results of particle collisions are safe to use. Are there any other well-defined quantities that would also say what happens in the middle?
 - **In the authors' words:** "In asymptotically Minkowski space the S-matrix provides a sharp observable" ... "it remains unclear whether it is possible to go beyond this by defining additional gauge-invariant observables, analogous to Wilson lines" [2603.24429](https://arxiv.org/abs/2603.24429) (2026), Discussion.
 - **What would settle it:** A precisely defined quantity, finite and independent of labels, that cannot be worked out from collision data, or a proof that there is none.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0317"></a>
+### Q0317 · Does quantum gravity spoil the axion's fix for the strong force?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The axion was invented to explain why the strong force treats matter and mirror-reversed antimatter alike. The fix needs an almost perfect symmetry, and quantum gravity is expected to break such symmetries. Is the damage small enough in a real theory of quantum gravity, and do the proposed protections work there?
+- **In the authors' words:** "it is an open question within quantum gravity to determine whether or not these approaches can be successfully implemented or if the quality problem itself is even of concern" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
+- **What would settle it:** A string theory model where every effect on the axion's energy is calculated, showing the fix survives, or a general argument that it cannot.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0319"></a>
+### Q0319 · What exact limit does quantum gravity put on axions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The weak gravity conjecture limits how weakly an axion can interact, given the size of the tunnelling effects that act on it. The limit contains a number of about one whose exact value is disputed, and results for cosmology hinge on it. What is that number?
+- **In the authors' words:** "The precise version of the axion Weak Gravity Conjecture is also an open question: the conjecture implies a bound" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
+- **What would settle it:** A derivation from wormhole-like solutions of gravity with axion fields, checked against known string theory examples.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0320"></a>
+### Q0320 · Does every far edge of string theory's fields lie at an axion string's core?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The fields that set the size and shape of extra dimensions can in principle be pushed without limit. It has been conjectured that every such extreme is what you would meet on moving in towards the core of some axion string, a thin thread around which an axion field winds. Is that always true?
+- **In the authors' words:** "infinite-distance limit of moduli space corresponds to an RG flow UV endpoint of an axionic string , and proving this conjecture remains an interesting open problem" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
+- **What would settle it:** A proof for a broad class of theories, or one consistent theory with an extreme that no axion string reaches.
 - **Is it still open?** Later papers not checked yet.

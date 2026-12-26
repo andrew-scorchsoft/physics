@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+15 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -112,4 +112,44 @@
 - **The question:** Colliders make drops of nearly perfect fluid from only a few particles, where random kicks are as big as the flow. Fluid laws should not depend on how you label space and time. Is there a full theory of fluids with large random kicks that keeps this freedom?
 - **In the authors' words:** "also unsolved problem of keeping this "general covariance" in hydrodynamics in a regime where fluctuations are not negligible" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
 - **What would settle it:** A set of equations that keeps the symmetry exactly with large fluctuations, and can be solved for a simple flow.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0316"></a>
+### Q0316 · How do magnetic monopoles affect axions once electrons are included?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Short-lived quantum monopoles, particles with a single magnetic pole, can give an axion some energy and mass. If charged particles such as electrons had no mass, that effect should vanish completely. How does the calculation produce this, and how large is the effect for charged particles with real masses?
+- **In the authors' words:** "It still remains to be shown how to incorporate the fermions in the computation of dyonic loops, which could reproduce this special limit" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axion potential from virtual magnetic-monopole loops.
+- **What would settle it:** A calculation of the axion's energy that includes charged particles and falls smoothly to zero as their mass goes to zero.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0332"></a>
+### Q0332 · Can confinement in extra dimensions trap light on a surface we live on?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Gravity may look weak because it spreads into extra dimensions while light and matter stay on a surface. One way to trap light is for the space outside to confine, as the strong force confines quarks. Does that kind of confinement happen in five or six dimensions, and does it leave ordinary light on the surface?
+- **In the authors' words:** "we do not know how confinement works in a higher dimensional theory" ... "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap" [hep-ph/9803315](https://arxiv.org/abs/hep-ph/9803315) (1998), Localization of Gauge Fields.
+- **What would settle it:** Computer simulations or an exact argument for such a theory in five or six dimensions, showing confinement outside and a massless photon inside.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0340"></a>
+### Q0340 · Does anything measurable depend on the strong force's overall twists?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The puzzle of the strong force's hidden angle rests on sorting its fields by how many times they wind around space as a whole. Some physicists argue that local fluctuations explain all the data, so the sorting may be an extra assumption. Is there any quantity that truly needs it?
+- **In the authors' words:** "It would be particularly valuable to identify an observable, if one exists, whose description genuinely requires the global topological classification" [2601.07165](https://arxiv.org/abs/2601.07165) (2026), Open questions and outlook.
+- **What would settle it:** A calculable, measurable quantity that comes out differently with and without the sorting, or a proof that no such quantity exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0344"></a>
+### Q0344 · Can every measurable quantity be written using only label-free combinations?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Particle theories contain arbitrary choices of labels that no experiment can see. Certain combinations of their numbers, called basis invariants, do not depend on those choices. Is there a general recipe that writes any measurable rate in terms of them alone?
+- **In the authors' words:** "presently it is unclear how basis invariants can, in general, be related to all possible physical observables of a theory" [2308.00019](https://arxiv.org/abs/2308.00019) (2023), Discussion and Comments.
+- **What would settle it:** A recipe with a proof that it covers all scattering rates and decays, tested on quark mixing and on models with two Higgs fields.
 - **Is it still open?** Later papers not checked yet.

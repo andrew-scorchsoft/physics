@@ -2,7 +2,7 @@
 
 # String theory and supergravity
 
-50 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+55 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0038"></a>
 ### Q0038 · Do point-like branes stick together with exactly zero binding energy?
@@ -509,4 +509,54 @@
 - **The question:** Some strings that appear for an instant could make gravity's pull jitter at random, and so make quantum objects act classically. The jitter may be truly random, which would change quantum theory. Or it may only look random because we ignore part of the system, so which is it?
 - **In the authors' words:** "this in turn induces an apparently stochastic contribution to the Newtonian potential" ... "The key question is whether this stochasticity should be regarded as fundamental, namely as an intrinsic random component of" [2603.24429](https://arxiv.org/abs/2603.24429) (2026), Discussion.
 - **What would settle it:** A calculation in string theory of the full quantum state of matter plus strings, showing whether it stays pure.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0338"></a>
+### Q0338 · Can string theory's fix for the strong force work while its dimensions stay stable?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A field called a four-form can cancel the strong force's unwanted preference between matter and mirror-reversed antimatter, and string theory contains such fields. But string models must also fix the size of the hidden dimensions and break supersymmetry. Can all three work together without undoing each other?
+- **In the authors' words:** "it is unclear whether this four-form construction can coexist consistently with standard moduli stabilization and supersymmetry breaking schemes" [2608.15611](https://arxiv.org/abs/2608.15611) (2026), Introduction.
+- **What would settle it:** One string model with all three worked out and the leftover effect calculated, or an argument that they conflict.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0345"></a>
+### Q0345 · Do other shapes of hidden dimensions explain quark and lepton masses?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In string theory the shape of the hidden dimensions can produce the symmetries that shape particle masses. So far a full study from string theory down to the measured masses has been done only for one shape, with three-fold symmetry. Do shapes with two-, four- or six-fold symmetry work as well or better?
+- **In the authors' words:** "phenomenology of eclectic flavor symmetries has only been studied in models based on the" ... "It remains to be seen whether similar results can be obtained for other cases like" [2308.14810](https://arxiv.org/abs/2308.14810) (2023), Messages and Open Questions.
+- **What would settle it:** Deriving the symmetries and particle content for those shapes and fitting them to all measured masses and mixings.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0357"></a>
+### Q0357 · What does the rule 'gravity is weakest' say when there are many axions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The weak gravity conjecture says an axion's decay constant cannot be too large compared with how strongly quantum tunnelling acts on it. Some explicit string models with many axions appear to break the simple version. What is the right rule for many axions, and which tunnelling effects should it count?
+- **In the authors' words:** "there are subtleties in applying the electric WGC to these compactifications" ... "all have more than one axion; secondly, it is unclear whether bare contributions to the instanton potential should be accounted for in the discussion" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Axion from p-form field.
+- **What would settle it:** A precise many-axion version of the rule, tested against the known list of string models, that either holds in all of them or fails in a controlled one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0370"></a>
+### Q0370 · Which of 24 classes of string models can give a realistic world?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some string models twist left-moving and right-moving vibrations differently, which freezes unwanted fields. Those with a Pati-Salam symmetry, which treats leptons like a fourth colour of quark, fall into 24 classes. Which starting choices in each class allow the right Higgs particles and no unwanted, unseen ones?
+- **In the authors' words:** "identifying the optimal basis sets within each of the 24 classes remains an important open problem requiring more in depth analysis" [2604.07950](https://arxiv.org/abs/2604.07950) (2026), Conclusion.
+- **What would settle it:** A computer search or proof for each of the 24 classes showing whether a model with the needed Higgs and no unwanted particles exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0371"></a>
+### Q0371 · How do particles get their masses when string theory's branes cannot move?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In some string models particles live where branes cross, and masses come from how three crossings overlap. Fixing branes rigidly at special points of the extra dimensions removes unwanted particles, but adds contributions tied to those points. What do these do to the particle masses?
+- **In the authors' words:** "the interpretation of twisted sector contributions to Yukawas in the rigid setup is still an open problem" [2512.21141](https://arxiv.org/abs/2512.21141) (2025), Conclusion.
+- **What would settle it:** A direct string calculation of the three-particle couplings for rigid branes that gives a formula for the extra contributions.
 - **Is it still open?** Later papers not checked yet.

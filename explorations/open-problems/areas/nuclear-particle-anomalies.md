@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-1 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+4 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
@@ -12,4 +12,34 @@
 - **The question:** The number of cosmic rays drops sharply at the very highest energies. Is this because their sources cannot accelerate particles any further, or do collisions with background light on the way here also play a large part?
 - **In the authors' words:** "data is complicated by propagation effects" ... "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Ultra-high-energy cosmic rays.
 - **What would settle it:** Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0312"></a>
+### Q0312 · Why do neutrino collisions with nuclei make a surprising number of pions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When neutrinos hit nuclei they often knock out light particles called pions. Theory predicted fewer than the MiniBooNE experiment counted, and no single model has easily matched all experiments. What is missing: the first collision, or what happens to the pion on its way out of the nucleus?
+- **In the authors' words:** "significant discrepancies between data and theoretical predictions exist and have not yet been understood" ... "state of the art microscopic approaches fail to describe" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), Concluding remarks.
+- **What would settle it:** One model, with stated uncertainties, that fits the published pion data from several experiments at once, or proof that the data disagree.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0313"></a>
+### Q0313 · What made the extra electron-like flashes in the MiniBooNE neutrino experiment?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** MiniBooNE recorded more low-energy events that look like electrons than expected. One suspect was single flashes of light made when neutrinos bounce off nuclei, but calculations say there are too few. What else explains the excess: an underestimated background, or new particles?
+- **In the authors' words:** "the predictions based on the models of Refs are compatible with the MiniBooNE determination" ... "observed at MiniBooNE, which remains an open question" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), NC photon emission.
+- **What would settle it:** A single explanation that fits the energies and angles of the events and also agrees with later neutrino experiments.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0314"></a>
+### Q0314 · Do two neutrino experiments at different energies agree about how neutrinos hit nuclei?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** MiniBooNE, at lower energy, saw more simple neutrino collisions with nuclei than NOMAD's higher-energy data suggest. Collisions with pairs of protons and neutrons raise the lower-energy count, but should also act at higher energy. Can one description fit both?
+- **In the authors' words:** "This brings us to a question that remains open: the compatibility of MiniBooNE results with the NOMAD one" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), The high E_ > 1~GeV region.
+- **What would settle it:** One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict.
 - **Is it still open?** Later papers not checked yet.

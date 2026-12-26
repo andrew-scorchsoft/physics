@@ -16,3 +16,50 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "data is complicated by propagation effects"
+
+[[problem]]
+id = "Q0312"
+title = "Why do neutrino collisions with nuclei make a surprising number of pions?"
+question = "When neutrinos hit nuclei they often knock out light particles called pions. Theory predicted fewer than the MiniBooNE experiment counted, and no single model has easily matched all experiments. What is missing: the first collision, or what happens to the pion on its way out of the nucleus?"
+quote = "significant discrepancies between data and theoretical predictions exist and have not yet been understood"
+paper = "1403.2673"
+where = "Concluding remarks"
+year = 2014
+cites = 174
+settled_by = "One model, with stated uncertainties, that fits the published pion data from several experiments at once, or proof that the data disagree."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "state of the art microscopic approaches fail to describe"
+
+[[problem]]
+id = "Q0313"
+title = "What made the extra electron-like flashes in the MiniBooNE neutrino experiment?"
+question = "MiniBooNE recorded more low-energy events that look like electrons than expected. One suspect was single flashes of light made when neutrinos bounce off nuclei, but calculations say there are too few. What else explains the excess: an underestimated background, or new particles?"
+quote = "observed at MiniBooNE, which remains an open question"
+paper = "1403.2673"
+where = "NC photon emission"
+year = 2014
+cites = 174
+settled_by = "A single explanation that fits the energies and angles of the events and also agrees with later neutrino experiments."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the predictions based on the models of Refs are compatible with the MiniBooNE determination"
+
+[[problem]]
+id = "Q0314"
+title = "Do two neutrino experiments at different energies agree about how neutrinos hit nuclei?"
+question = "MiniBooNE, at lower energy, saw more simple neutrino collisions with nuclei than NOMAD's higher-energy data suggest. Collisions with pairs of protons and neutrons raise the lower-energy count, but should also act at higher energy. Can one description fit both?"
+quote = "This brings us to a question that remains open: the compatibility of MiniBooNE results with the NOMAD one"
+paper = "1403.2673"
+where = "The high E_ > 1~GeV region"
+year = 2014
+cites = 174
+settled_by = "One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

@@ -2,7 +2,7 @@
 
 # Black holes
 
-45 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+47 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
@@ -455,4 +455,24 @@
 - **The question:** A four-dimensional calculation of a black hole forming and evaporating ends in a 'thunderbolt', a singularity that spreads far outside the hole. That suggests the standard equations fail even where space is only gently curved. Can better starting conditions or better equations remove it?
 - **In the authors' words:** "whether, and how, the description can be improved to give a more plausible view of gravitational collapse in four spacetime dimensions" ... "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged" [2605.00780](https://arxiv.org/abs/2605.00780) (2026), Introductionsec:Introduction.
 - **What would settle it:** A solution that forms and evaporates without the thunderbolt, or a proof that every solution of these equations has one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0330"></a>
+### Q0330 · Does a simple black hole model stay chaotic when all its vibrations count?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The brick wall model puts a mirror just outside a black hole's horizon and lists the allowed energies of a field there. With vibrations that differ only in their spin, the energies show the pattern expected of quantum chaos. Does that survive when vibrations towards and away from the hole are included?
+- **In the authors' words:** "Whether it continues to dominate the spectral correlations once the radial degrees of freedom are properly included is an open question" [2603.23108](https://arxiv.org/abs/2603.23108) (2026), Spectral Correlations vs. Spectral Density.
+- **What would settle it:** A numerical calculation of the full list of energies with standard tests for chaos, for several wall positions.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0352"></a>
+### Q0352 · Are cold black holes wrapped in a Higgs-like field stable?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Standard black holes have no features beyond mass, spin and charge. In a theory with an upside-down Higgs-like energy, magnetised black holes can wear an extra field, and as they cool to absolute zero they grow an endlessly long throat. Do small disturbances of these black holes die away or grow?
+- **In the authors' words:** "An important direction for future work is to determine the dynamical stability of the hairy black holes through perturbation analysis" [2612.05533](https://arxiv.org/abs/2612.05533) (2026), Discussions.
+- **What would settle it:** A calculation of their vibrations and growth rates across the range of temperatures and field strengths, including near absolute zero.
 - **Is it still open?** Later papers not checked yet.

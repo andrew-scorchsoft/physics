@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-32 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+33 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
@@ -323,4 +323,15 @@
 - **The question:** A famous theorem says an isolated system's total mass cannot be negative, provided energy is never negative anywhere. Quantum fields break that condition in places. A new version allows for this, but its examples use only the simplest kind of field, so does it also cover light and electrons?
 - **In the authors' words:** "so it would be interesting to see if the same would hold for more complex field types" ... "Quantum energy inequalities for Dirac and spin-one fields have been derived" [2612.03733](https://arxiv.org/abs/2612.03733) (2026), Discussion.
 - **What would settle it:** A proof that electromagnetic and electron fields meet the averaged energy condition the theorem needs, or an example that does not.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0325"></a>
+### Q0325 · Can it be proved that the grid version of the strong force is real?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Computer studies of the strong force replace smooth space and time with a grid, then shrink the spacing. The results match experiment, but nobody has proved that a well-defined limit exists or that it is the true theory. This lies at the heart of a million-dollar maths prize on forces of this kind.
+- **In the authors' words:** "It is an open theoretical question to prove that the continuum limit of a lattice field theory exists" [1112.4515](https://arxiv.org/abs/1112.4515) (2011), The lattice results..
+- **What would settle it:** A mathematical proof that the limit exists in four dimensions, has the expected properties, and keeps a gap between empty space and the lightest particle.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2601.07165](https://arxiv.org/abs/2601.07165)

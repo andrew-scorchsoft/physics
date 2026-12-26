@@ -496,3 +496,18 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "Quantum energy inequalities for Dirac and spin-one fields have been derived"
+
+[[problem]]
+id = "Q0325"
+title = "Can it be proved that the grid version of the strong force is real?"
+question = "Computer studies of the strong force replace smooth space and time with a grid, then shrink the spacing. The results match experiment, but nobody has proved that a well-defined limit exists or that it is the true theory. This lies at the heart of a million-dollar maths prize on forces of this kind."
+quote = "It is an open theoretical question to prove that the continuum limit of a lattice field theory exists"
+paper = "1112.4515"
+where = "The lattice results."
+year = 2011
+cites = 43
+settled_by = "A mathematical proof that the limit exists in four dimensions, has the expected properties, and keeps a gap between empty space and the lightest particle."
+also = ["2601.07165"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

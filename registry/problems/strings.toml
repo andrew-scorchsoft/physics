@@ -777,3 +777,80 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "this in turn induces an apparently stochastic contribution to the Newtonian potential"
+
+[[problem]]
+id = "Q0338"
+title = "Can string theory's fix for the strong force work while its dimensions stay stable?"
+question = "A field called a four-form can cancel the strong force's unwanted preference between matter and mirror-reversed antimatter, and string theory contains such fields. But string models must also fix the size of the hidden dimensions and break supersymmetry. Can all three work together without undoing each other?"
+quote = "it is unclear whether this four-form construction can coexist consistently with standard moduli stabilization and supersymmetry breaking schemes"
+paper = "2608.15611"
+where = "Introduction"
+year = 2026
+cites = 0
+settled_by = "One string model with all three worked out and the leftover effect calculated, or an argument that they conflict."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0345"
+title = "Do other shapes of hidden dimensions explain quark and lepton masses?"
+question = "In string theory the shape of the hidden dimensions can produce the symmetries that shape particle masses. So far a full study from string theory down to the measured masses has been done only for one shape, with three-fold symmetry. Do shapes with two-, four- or six-fold symmetry work as well or better?"
+quote = "It remains to be seen whether similar results can be obtained for other cases like"
+paper = "2308.14810"
+where = "Messages and Open Questions"
+year = 2023
+cites = 11
+settled_by = "Deriving the symmetries and particle content for those shapes and fitting them to all measured masses and mixings."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "phenomenology of eclectic flavor symmetries has only been studied in models based on the"
+
+[[problem]]
+id = "Q0357"
+title = "What does the rule 'gravity is weakest' say when there are many axions?"
+question = "The weak gravity conjecture says an axion's decay constant cannot be too large compared with how strongly quantum tunnelling acts on it. Some explicit string models with many axions appear to break the simple version. What is the right rule for many axions, and which tunnelling effects should it count?"
+quote = "all have more than one axion; secondly, it is unclear whether bare contributions to the instanton potential should be accounted for in the discussion"
+paper = "2505.15884"
+where = "Axion from p-form field"
+year = 2025
+cites = 40
+settled_by = "A precise many-axion version of the rule, tested against the known list of string models, that either holds in all of them or fails in a controlled one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there are subtleties in applying the electric WGC to these compactifications"
+
+[[problem]]
+id = "Q0370"
+title = "Which of 24 classes of string models can give a realistic world?"
+question = "Some string models twist left-moving and right-moving vibrations differently, which freezes unwanted fields. Those with a Pati-Salam symmetry, which treats leptons like a fourth colour of quark, fall into 24 classes. Which starting choices in each class allow the right Higgs particles and no unwanted, unseen ones?"
+quote = "identifying the optimal basis sets within each of the 24 classes remains an important open problem requiring more in depth analysis"
+paper = "2604.07950"
+where = "Conclusion"
+year = 2026
+cites = 6
+settled_by = "A computer search or proof for each of the 24 classes showing whether a model with the needed Higgs and no unwanted particles exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0371"
+title = "How do particles get their masses when string theory's branes cannot move?"
+question = "In some string models particles live where branes cross, and masses come from how three crossings overlap. Fixing branes rigidly at special points of the extra dimensions removes unwanted particles, but adds contributions tied to those points. What do these do to the particle masses?"
+quote = "the interpretation of twisted sector contributions to Yukawas in the rigid setup is still an open problem"
+paper = "2512.21141"
+where = "Conclusion"
+year = 2025
+cites = 1
+settled_by = "A direct string calculation of the three-particle couplings for rigid branes that gives a formula for the extra contributions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

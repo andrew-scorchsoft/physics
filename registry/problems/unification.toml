@@ -111,3 +111,300 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "Nonetheless, these arguments are independent from the scale of supersymmetry breaking"
+
+[[problem]]
+id = "Q0315"
+title = "What stops protons decaying at once if supersymmetry is real?"
+question = "Supersymmetry pairs every known particle with a heavier partner. In its general form these partners would make protons vanish in a flash, so physicists add a rule, R-parity, by hand to forbid it. Does a deeper theory, such as string theory or unified forces, force that rule or an equally good one on us?"
+quote = "we have selected a number of open questions that pertain to the MSSM itself"
+paper = "hep-ph/9712322"
+where = "text"
+year = 1997
+cites = 27
+settled_by = "A consistent high-energy theory in which the protecting rule follows automatically and survives gravity, or a proof that it cannot."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Why doesn't the proton decay in"
+
+[[problem]]
+id = "Q0333"
+title = "Can merging quark colours with quark families solve the strong force's symmetry puzzle?"
+question = "The strong force shows no preference between matter and mirror-reversed antimatter, and nobody knows why. One idea merges the three colours of quarks with their three families, so that the troublesome number is wiped out at high energy. Can a complete model do this and still give the right quark masses?"
+quote = "This is a lofty and important goal, but for now we will attempt to factorize issues, and return to the task of flowing precisely to the SM in future work"
+paper = "2402.12453"
+where = "Non-Invertible Symmetry Breaking from Color-Flavor Unification"
+year = 2024
+cites = 70
+settled_by = "An explicit model that ends up with all measured quark masses and mixings, with the leftover effect calculated and below the experimental limit."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "writing down a fully realistic model requires writing a predictive theory of the entire quark yukawa sector"
+
+[[problem]]
+id = "Q0334"
+title = "Can three copies of the strong force come from one unified force?"
+question = "A known solution to the strong force's symmetry puzzle gives each family of quarks its own copy of the strong force at high energy, and fits the quark masses. It does so with symmetries chosen by hand. Can the three copies come from a single larger force that explains those choices?"
+quote = "it would be interesting to think more about a unified model embedding"
+paper = "2402.12453"
+where = "Further Issues and Directions"
+year = 2024
+cites = 70
+settled_by = "A worked-out unified model that produces those symmetries and the measured quark masses, or a proof that the larger force forbids them."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it seems non-trivial for such a PQ to appear starting with a flavor-unified theory"
+
+[[problem]]
+id = "Q0337"
+title = "Can new non-reversible symmetries survive when matter and Higgs fields are unified?"
+question = "Some rules in quantum theory act like symmetries that cannot be undone. Such rules can solve the strong force's symmetry puzzle without an axion, and in one model matter and Higgs particles follow the same pattern. Can they be parts of one object in a larger unified theory that still breaks down to our world?"
+quote = "It would be interesting to study the unification of the matter sector, the Higgs sector, and the"
+paper = "2508.12287"
+where = "Conclusions"
+year = 2025
+cites = 34
+settled_by = "An explicit unified model, or string construction, with these rules and a working breaking pattern, or an argument that none works."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "it may be very difficult to generate the desired breaking of such a unification model down to the SM"
+
+[[problem]]
+id = "Q0355"
+title = "Do protons decay too fast in M-theory unification with a very light axion?"
+question = "In eleven-dimensional M-theory, lowering the fundamental energy scale makes the axion (a proposed light particle) easier to fit. But that scale can then drop below the energy where the forces would merge, and no reliable description is known there. What happens to proton decay and to the merging of the forces?"
+quote = "where 11d supergravity and string theory do not provide an accurate description, and what this implies for proton decay rates and gauge unification"
+paper = "2505.15884"
+where = "QCD axion in a 5D orbifold GUT"
+year = 2025
+cites = 40
+settled_by = "A calculation of proton decay and of the running forces in an M-theory model with its fundamental scale below the unification energy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0356"
+title = "How strongly does basic probability limit axions from extra dimensions?"
+question = "An axion from extra dimensions interacts more weakly the larger its decay constant, but probabilities must never exceed one. That gives an upper limit on the decay constant, so far worked out only at the energy where the extra dimensions show up. How much tighter is the limit at the higher string energy, once all the heavy copies of the gluon are counted?"
+quote = "We leave such investigations to future work"
+paper = "2505.15884"
+where = "Axion from p-form field"
+year = 2025
+cites = 40
+settled_by = "A calculation of gluon scattering at the string energy that includes every heavy copy and the faster change of the force strengths."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we may scatter in and out states in the KK-number singlet state"
+
+[[problem]]
+id = "Q0358"
+title = "Can string theory give an axion that interacts more weakly than expected?"
+question = "Surveys of string models suggest a ceiling on the decay constant of the axion that would explain why the strong force treats matter and antimatter alike. One example with lopsided extra dimensions breaks the ceiling, but its extra dimensions are so small that the usual formulas may fail. Does the ceiling survive a reliable calculation?"
+quote = "we emphasize that the corrections to the Kähler metric are likely not under control in this example"
+paper = "2505.15884"
+where = "Simple non-factorizable examples"
+year = 2025
+cites = 40
+settled_by = "Working out the main corrections for such lopsided shapes, or finding a larger, well-controlled example above the ceiling, or proving the ceiling."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0359"
+title = "How can an axion from extra dimensions end up with several equal resting points?"
+question = "The energy of an axion field can have one lowest point or several equal ones, and that number decides whether troublesome walls form in the early universe. Axions from extra dimensions usually have just one, and the known way to get more can bring back the very strong-force puzzle the axion should solve. Which other constructions work?"
+quote = "We leave a more detailed study on other possible mechanisms to generate a non-trivial DW number for future work"
+paper = "2505.15884"
+where = "Non-trivial N_DW"
+year = 2025
+cites = 40
+settled_by = "A classification of the ways to get more than one lowest point in extra-dimensional models, with the unwanted high-energy effects calculated for each."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0363"
+title = "Must the three forces merge into one for quantum gravity to make sense?"
+question = "Grand unification says the electromagnetic, weak and strong forces are one force at very high energy. Known particles fit that pattern neatly, but some string models seem to give the same particles with no merging. Does a consistent theory of quantum gravity require it?"
+quote = "Indeed there is no proof that this is the case, and there exist models in string theory with a SM-like spectrum which at least superficially do not seem to unify"
+paper = "2409.01405"
+where = "Grand Unification and the Dark Dimension"
+year = 2024
+cites = 24
+settled_by = "A proof from general principles that the forces must merge, or a fully consistent string model with our particles and no merging at any energy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "whether or not grand unification of forces is necessary for a consistent realization of the SM in quantum gravity"
+
+[[problem]]
+id = "Q0364"
+title = "Can string theory build unified forces alongside a micron-sized extra dimension?"
+question = "The dark dimension idea links dark energy to one extra dimension about a thousandth of a millimetre wide. Merging the forces there needs a brane (a surface that holds particles) far thicker than the smallest length, and it predicts heavy copies of the known force carriers at 1 to 10 TeV. Does any string theory construction produce such a brane?"
+quote = "it would be interesting to try and find pathways within string theory where we can realize this scenario"
+paper = "2409.01405"
+where = "Experimental Consequences"
+year = 2024
+cites = 24
+settled_by = "An explicit string construction with this thick brane and the known particles, or an argument that rules it out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "the GUT-like representations of matter can emerge without any grand unification of forces"
+
+[[problem]]
+id = "Q0367"
+title = "Would the ways a proton decays tell us which unified theory is right?"
+question = "Unified theories of the forces predict that protons eventually fall apart, but different theories favour different leftovers. Searches cover many possibilities because nobody knows which is commonest. Which set of measured decay types would single out one unified theory, once uncertainties in the calculations are included?"
+quote = "it is not known which proton decay mode is dominant and since the observation of multiple modes can be used to determine the GUT gauge group"
+paper = "2409.19633"
+where = "sec:intro"
+year = 2024
+cites = 23
+settled_by = "A systematic comparison of predicted decay ratios across the main unified theories, using up-to-date nuclear inputs, showing which ones can be told apart."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0368"
+title = "Can a unified theory with a composite axion match every known particle mass?"
+question = "One proposal builds the axion from smaller parts and protects it from gravity's disturbing effects, then merges the forces in a theory called SO(10). In its simplest form the predicted links between quark and lepton masses are wrong. Do the suggested repairs fit all measured masses and mixings while keeping the axion protected?"
+quote = "It would be interesting to perform a fit as considered in"
+paper = "2505.08866"
+where = "(10) Grand Unification"
+year = 2025
+cites = 21
+settled_by = "A numerical fit of the repaired model to all measured masses and mixings, checked against limits on proton decay and axions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "altering the mass relations via mixing the Standard Model generations with extra"
+
+[[problem]]
+id = "Q0369"
+title = "What principle fixes the masses and mixings of quarks and leptons?"
+question = "The masses of quarks and leptons, and how they change into one another, have to be measured because no theory predicts them. Models based on modular symmetry, borrowed from the geometry of extra dimensions, cut down the number of free choices. Can any principle fit all the data with clearly fewer adjustable numbers than there are measurements?"
+quote = "are all determined from experiments, while the organizing principle behind them is a longstanding open question in particle physics"
+paper = "2404.06520"
+where = "sec:introduction"
+year = 2024
+cites = 11
+settled_by = "A model with fewer free numbers than data points that fits every known mass and mixing and correctly predicts one measured later."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0372"
+title = "Could our spacetime descend from an 18-dimensional one built on exotic numbers?"
+question = "Spacetimes of 3, 4, 6 and 10 dimensions match four number systems: the real numbers, complex numbers, quaternions and octonions. The sedenions, the next system up, have been used to explain three families of matter. Do they define an 18-dimensional spacetime with proper rotations and boosts that can shrink to our four dimensions?"
+quote = "It would be interesting to see whether"
+paper = "2306.13098"
+where = "Outlook"
+year = 2023
+cites = 10
+settled_by = "An explicit definition of the 18-dimensional symmetry and its breaking down to four dimensions, or a proof that the sedenions' odd multiplication prevents it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the ten dimensional spacetime described by"
+
+[[problem]]
+id = "Q0373"
+title = "Are two algebraic explanations for three particle families really the same?"
+question = "One proposal traces matter's three families to the symmetries of the sedenions, a 16-dimensional number system. Another takes it from triality, a three-way symmetry of rotations in eight dimensions. Both share a symmetry pattern called S3, so is one the other in disguise?"
+quote = "One additional direction for future work is to clarify the relationship between the"
+paper = "2601.07857"
+where = "Discussion"
+year = 2026
+cites = 6
+settled_by = "An explicit map between the two symmetries that carries one set of three families onto the other, or a proof that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0374"
+title = "Can an algebra that explains three particle families also explain their masses?"
+question = "A model built from one algebra gives three families of matter and a Higgs field, but its simplest form treats the families alike, unlike nature. Breaking the symmetry between families should give different masses. Does the algebra itself force a breaking pattern that matches the measured masses and mixings?"
+quote = "These questions, together with the scalar potential, will be studied in future work"
+paper = "2604.24795"
+where = "Introduction"
+year = 2026
+cites = 3
+settled_by = "Working out every Higgs energy function the algebra allows, finding its lowest points, and comparing the masses they give with measurement."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Realistic masses, mixing angles, and CP-violating phases are expected to require departures from this cyclically averaged Higgs limit"
+
+[[problem]]
+id = "Q0375"
+title = "Can the shape of extra dimensions fix particle masses with no free choices?"
+question = "In F-theory, a form of string theory, particle masses come from how waves overlap on curves inside hidden dimensions. One unified model fits all the masses, but only because its coefficients were chosen freely. Can those coefficients be calculated from the geometry, and does the model still fit?"
+quote = "The realisation of a model with fewer parameters within the framework presented in this paper is left to future work, as well as the computation of the superpotential coefficients"
+paper = "2407.06618"
+where = "Numerical studysec:numerics"
+year = 2024
+cites = 5
+settled_by = "An explicit geometry in which every coefficient is calculated and the resulting masses are compared with measurement."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0376"
+title = "What do half-step symmetries from string theory predict for particle masses?"
+question = "Modular symmetries tie particle masses to the shape of hidden dimensions, and each particle carries a number called its weight. Unified models of this kind have used whole-number weights, but many string constructions give half-whole ones, which need a larger symmetry. Can such models fit the measured masses?"
+quote = "We leave these constructions for future work"
+paper = "2407.06618"
+where = "Fluxed GUTs and Finite Discrete Modular Symmetrysec:modular-f-gut"
+year = 2024
+cites = 5
+settled_by = "A unified model with half-whole weights drawn from a string construction, fitted to all known masses and mixings."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Many explicit string constructions lead to half-integer modular weights, which would need the extension to the metaplectic group"
+
+[[problem]]
+id = "Q0377"
+title = "If the Higgs is part of a unified force, how would protons decay?"
+question = "In some theories with extra dimensions, the Higgs field is a hidden piece of a single unified force. Left alone, one such model makes protons decay so quickly that it is already ruled out, so an extra symmetry must block the process. With that symmetry in place, how do protons decay and how long do they last?"
+quote = "It would be also interesting to study the main mode of the proton decay in our model"
+paper = "2405.07463"
+where = "Conclusion"
+year = 2024
+cites = 9
+settled_by = "A model with an explicit protecting symmetry, a list of the decays it still allows, and lifetimes to compare with proton decay searches."
+also = ["2304.05701"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the dangerous baryon number violating interactions have to be forbidden by some symmetry"

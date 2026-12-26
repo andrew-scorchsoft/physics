@@ -696,3 +696,33 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"
+
+[[problem]]
+id = "Q0330"
+title = "Does a simple black hole model stay chaotic when all its vibrations count?"
+question = "The brick wall model puts a mirror just outside a black hole's horizon and lists the allowed energies of a field there. With vibrations that differ only in their spin, the energies show the pattern expected of quantum chaos. Does that survive when vibrations towards and away from the hole are included?"
+quote = "Whether it continues to dominate the spectral correlations once the radial degrees of freedom are properly included is an open question"
+paper = "2603.23108"
+where = "Spectral Correlations vs. Spectral Density"
+year = 2026
+cites = 6
+settled_by = "A numerical calculation of the full list of energies with standard tests for chaos, for several wall positions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0352"
+title = "Are cold black holes wrapped in a Higgs-like field stable?"
+question = "Standard black holes have no features beyond mass, spin and charge. In a theory with an upside-down Higgs-like energy, magnetised black holes can wear an extra field, and as they cool to absolute zero they grow an endlessly long throat. Do small disturbances of these black holes die away or grow?"
+quote = "An important direction for future work is to determine the dynamical stability of the hairy black holes through perturbation analysis"
+paper = "2612.05533"
+where = "Discussions"
+year = 2026
+cites = 0
+settled_by = "A calculation of their vibrations and growth rates across the range of temperatures and field strengths, including near absolute zero."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

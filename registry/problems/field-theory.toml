@@ -170,3 +170,64 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0316"
+title = "How do magnetic monopoles affect axions once electrons are included?"
+question = "Short-lived quantum monopoles, particles with a single magnetic pole, can give an axion some energy and mass. If charged particles such as electrons had no mass, that effect should vanish completely. How does the calculation produce this, and how large is the effect for charged particles with real masses?"
+quote = "It still remains to be shown how to incorporate the fermions in the computation of dyonic loops, which could reproduce this special limit"
+paper = "2203.08026"
+where = "Axion potential from virtual magnetic-monopole loops"
+year = 2022
+cites = 21
+settled_by = "A calculation of the axion's energy that includes charged particles and falls smoothly to zero as their mass goes to zero."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0332"
+title = "Can confinement in extra dimensions trap light on a surface we live on?"
+question = "Gravity may look weak because it spreads into extra dimensions while light and matter stay on a surface. One way to trap light is for the space outside to confine, as the strong force confines quarks. Does that kind of confinement happen in five or six dimensions, and does it leave ordinary light on the surface?"
+quote = "we do not know how confinement works in a higher dimensional theory"
+paper = "hep-ph/9803315"
+where = "Localization of Gauge Fields"
+year = 1998
+cites = 7933
+settled_by = "Computer simulations or an exact argument for such a theory in five or six dimensions, showing confinement outside and a massless photon inside."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Nevertheless, we believe and will postulate that the higher dimensional theory in the bulk will posses a mass gap"
+
+[[problem]]
+id = "Q0340"
+title = "Does anything measurable depend on the strong force's overall twists?"
+question = "The puzzle of the strong force's hidden angle rests on sorting its fields by how many times they wind around space as a whole. Some physicists argue that local fluctuations explain all the data, so the sorting may be an extra assumption. Is there any quantity that truly needs it?"
+quote = "It would be particularly valuable to identify an observable, if one exists, whose description genuinely requires the global topological classification"
+paper = "2601.07165"
+where = "Open questions and outlook"
+year = 2026
+cites = 5
+settled_by = "A calculable, measurable quantity that comes out differently with and without the sorting, or a proof that no such quantity exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0344"
+title = "Can every measurable quantity be written using only label-free combinations?"
+question = "Particle theories contain arbitrary choices of labels that no experiment can see. Certain combinations of their numbers, called basis invariants, do not depend on those choices. Is there a general recipe that writes any measurable rate in terms of them alone?"
+quote = "presently it is unclear how basis invariants can, in general, be related to all possible physical observables of a theory"
+paper = "2308.00019"
+where = "Discussion and Comments"
+year = 2023
+cites = 16
+settled_by = "A recipe with a proof that it covers all scattering rates and decays, tested on quark mixing and on models with two Higgs fields."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

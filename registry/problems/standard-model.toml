@@ -30,3 +30,297 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0322"
+title = "Have colliders already seen protons so crowded with gluons that they overlap?"
+question = "Fast protons fill up with gluons, the carriers of the strong force, and at high enough energy the gluons should start to merge, a state called saturation. Many collider results fit this picture, but ordinary theory with adjustable inputs often fits too, so does any existing data demand it?"
+quote = "A big open question: is parton saturation relevant at today's collider"
+paper = "1212.3482"
+where = "A big open question: is parton saturation relevant at today's collider?"
+year = 2012
+cites = 10
+settled_by = "A joint fit to existing collider data in which the version without merging clearly fails, or both kept equally good with stated errors."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "can one get away with using a purely-linear gluon distribution"
+
+[[problem]]
+id = "Q0323"
+title = "How do trapped neutrinos escape a newborn star of magnetised quark matter?"
+question = "Some newborn neutron stars may contain free quarks in enormous magnetic fields. In the first moments neutrinos are trapped and leak out slowly, but calculations so far cover only the later stage when they fly out freely. How does the magnetic field change that slow leak, and could it give the star a kick?"
+quote = "at least two directions warrant further investigation"
+paper = "2601.14450"
+where = "Summary and Outlook"
+year = 2026
+cites = 2
+settled_by = "A calculation of how trapped neutrinos spread through magnetised quark matter, giving the cooling time and the net push on the star."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "in which neutrino trapping and diffusion are essential, has not been addressed in the present study"
+
+[[problem]]
+id = "Q0324"
+title = "Can a particle with a charm quark be bound inside an atomic nucleus?"
+question = "Nuclei with a strange particle inside, called hypernuclei, are well known. A version with a heavier charmed particle may exist, but models disagree on how strongly it is attracted to protons and neutrons, and only some predict that it binds to a single one. Is there a bound charmed nucleus, and which is the lightest?"
+quote = "interactions would be important to calibrate the strength of the potential responsible for binding the"
+paper = "2307.15552"
+where = "Hadronic phase and rescattering"
+year = 2023
+cites = 0
+settled_by = "First-principles computer calculations of the force at realistic particle masses, fed into nuclear calculations."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "hinders progress in the long-standing issue regarding the existence of charm hypernuclei"
+
+[[problem]]
+id = "Q0326"
+title = "Can the theory of quarks explain how they turn into the particles we detect?"
+question = "Quarks and gluons made in collisions never reach a detector: they turn into sprays of ordinary particles. This step is described by adjustable recipes, such as stretching strings that snap, and not by the quantum theory itself. Can it be calculated from the theory of the strong force?"
+quote = "are not understood at the quite satisfactory level of its hard scattering and QCD shower parts"
+paper = "1910.13891"
+where = "Confronting reality in full detail"
+year = 2019
+cites = 5
+settled_by = "A calculation from the theory, perhaps first in a simpler version or on a quantum computer, that predicts measured particle yields without tuning."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "They are treated by 'phenomenological\" methods requiring a back-and-forth zitterbewegung between predictions and observations"
+
+[[problem]]
+id = "Q0327"
+title = "What makes the Higgs field switch on, and can its strength be calculated?"
+question = "The Higgs field fills space and gives particles mass, but the Standard Model only assumes it does so, with a strength fitted to data. This gap is one way to state the hierarchy problem. Is there a theory where the Higgs field's behaviour can be calculated and that agrees with everything colliders have seen?"
+quote = "Without the solution to this problem, we cannot make progress on the major questions of our field"
+paper = "2505.00694"
+where = "Abstract or front matter"
+year = 2025
+cites = 51
+settled_by = "A complete theory that calculates the Higgs mass and field strength from deeper quantities, passes current limits and predicts something testable."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the Hierarchy Problem is not a formal problem but rather our ignorance of a crucial physics explanation"
+
+[[problem]]
+id = "Q0328"
+title = "Could any experiment notice a hidden minus sign in the forces on quarks?"
+question = "New symmetries proposed to explain the light Higgs are equivalent to flipping the sign of some force strengths for some quarks compared with others. No known measurement is sensitive to such a flip. Is there one, or can the sign always be hidden by relabelling?"
+quote = "Currently we are not aware of any observable that is sensitive to either of such relative gauge coupling sign flips"
+paper = "2508.02646"
+where = "Abstract or front matter"
+year = 2025
+cites = 11
+settled_by = "A measurable process whose predicted rate depends on the relative sign, or a proof that the sign never affects any observable."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0329"
+title = "Can an odd new symmetry protect the Higgs mass and fit with unified forces?"
+question = "So-called goofy symmetries flip the signs of terms that normal symmetries leave alone, and can forbid the Higgs mass term that causes the hierarchy problem. It is not known whether they fit with unified forces or with an answer to the strong force's own puzzle. Does a consistent larger theory have such a symmetry?"
+quote = "It would be interesting to explore how further puzzles could be addressed in (extensions of) the goofy-symmetric SM"
+paper = "2507.22111"
+where = "Conclusion"
+year = 2025
+cites = 11
+settled_by = "A complete model that keeps the symmetry's protection after quantum corrections and unifies the forces, or a proof that unification breaks it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0331"
+title = "Can a Higgs with fuzzy inner structure obey the rules of the other forces?"
+question = "If the Higgs were made of smaller parts, its interactions would be smeared out, which could tame the quantum effects that push its mass up. The simple smeared version clashes with gauge symmetry, the rule behind the electroweak force. Can it be made consistent without bringing back large effects or negative probabilities?"
+quote = "Constructing the smeared gauge interactions gauge invariantly, with Wilson lines as in Ref., is the main open problem of the effective Lagrangian"
+paper = "2204.09916"
+where = "Effective Lagrangian"
+year = 2022
+cites = 2
+settled_by = "A smeared theory that respects the symmetry exactly, with the one-loop Higgs mass and the signs of all probabilities worked out."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0335"
+title = "Does a two-Higgs loophole undo a proposed fix for the strong force's puzzle?"
+question = "Some models use modular symmetry, a pattern from the geometry of hidden dimensions, to explain why the strong force treats matter and mirror-reversed antimatter alike, with no axion. They need two Higgs fields. If the two carry different phases, the fix could fail: does the symmetry force the phases to match?"
+quote = "it is unclear whether they should always share the same phase in order to render the determinants of the quark mass matrices real"
+paper = "2505.05142"
+where = "Introduction"
+year = 2025
+cites = 46
+settled_by = "A calculation of the lowest-energy state of both Higgs fields with supersymmetry breaking included, giving the leftover effect to compare with limits."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0336"
+title = "Does curling up two extra dimensions really solve the strong force's symmetry puzzle?"
+question = "One proposal curls two extra dimensions into a triangle-like shape so that the strong force treats matter and mirror-reversed antimatter alike, while the weak force does not. Effects of the shape may sneak the unwanted difference back in at everyday energies. Do they?"
+quote = "it is unclear whether such compactification successfully avoids generating CP violation at low energies"
+paper = "2505.05142"
+where = "Introduction"
+year = 2025
+cites = 46
+settled_by = "A calculation, including quantum loops of the heavy particles from the extra dimensions, of the leftover effect and of the neutron's electric dipole."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0339"
+title = "What rare decays would betray a hidden mirror version of the weak force?"
+question = "The strong force's symmetry puzzle is solved if nature has a mirror partner of the weak force that becomes visible at higher energy. With dark matter included, that energy must lie below about 150 TeV. How often would muons then turn into electrons, and how lopsided would the electron's charge be?"
+quote = "The rates of these processes will depend on the details of the UV Yukawa structure, which we leave for future work"
+paper = "2607.20600"
+where = "Summary and outlook"
+year = 2026
+cites = 2
+settled_by = "A calculation of both effects for realistic versions of the model that fit the known masses, compared with current and planned limits."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "and the electron electric dipole moment may be observable"
+
+[[problem]]
+id = "Q0341"
+title = "Which simple charge patterns behind the quark masses survive all rare-decay data?"
+question = "The Froggatt-Nielsen idea explains the wide spread of quark masses by giving quarks new charges, so that lighter ones need more steps to gain mass. Many charge patterns work about equally well. Which of them survive a joint fit to all precise data on rare quark processes, and what energy scale does each allow?"
+quote = "it would be interesting to perform such fits for each of the natural FN models identified in Table, using well-defined priors for the unknown"
+paper = "2306.08026"
+where = "Conclusions"
+year = 2023
+cites = 40
+settled_by = "A joint statistical fit for each good pattern, with its unknown order-one numbers averaged over in a stated way."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0342"
+title = "Can the change of quark masses with energy be written without arbitrary choices?"
+question = "Quark masses and mixings change slowly with energy, but the equations are written in a form that depends on arbitrary labels. A small set of combinations, called invariants, holds all the real content. Can their change with energy be written exactly using only themselves, and does any combination never change?"
+quote = "Formulating the running of invariants directly and exactly in terms of the invariants themselves is a formidable task for future work"
+paper = "2308.00019"
+where = "Renormalization group evolution of the orthogonal invariants"
+year = 2023
+cites = 16
+settled_by = "A closed set of equations for the invariants at one loop and beyond, plus an algebraic search for combinations that stay constant or a proof that none do."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0343"
+title = "Do quark masses sit at a special point of maximum information?"
+question = "Written without arbitrary labels, the quark masses and mixings lie very close to an extreme corner of what is mathematically possible. The authors suggest this could be a turning point of an entropy, a measure of information. Is there such an entropy, and does it pick out the observed values?"
+quote = "It remains to be seen whether the necessary alignment and the resulting parameters can be explained in a conventional QFT"
+paper = "2308.00019"
+where = "Discussion and Comments"
+year = 2023
+cites = 16
+settled_by = "A definition of entropy fixed in advance whose turning point gives the measured masses and mixings, tested on leptons too."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "it is feasible that the maximum correlation of orthogonal invariants corresponds to a stationary point of quantum information theoretic von Neumann or Shannon entropy"
+
+[[problem]]
+id = "Q0347"
+title = "How are the errors linked in calculations of a decay that tests neutrinos' nature?"
+question = "Experiments look for a rare nuclear decay that would show neutrinos are their own antiparticles. Turning results from different nuclei into one neutrino mass limit needs calculated nuclear numbers, whose errors are linked. The links have only rough estimates: what do modern first-principles methods say they are?"
+quote = "that, however, are still focused on single NME uncertainties and not yet on pairwise correlations"
+paper = "2503.07752"
+where = "Neutrinoless  decay and m_"
+year = 2025
+cites = 123
+settled_by = "Running the same first-principles calculations for several nuclei with shared inputs varied together, then publishing the table of linked errors."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0350"
+title = "Can machine learning be precise enough to measure how the Higgs acts on itself?"
+question = "Pairs of Higgs particles reveal the shape of the Higgs field's energy, which affects the fate of the universe. Neural networks can pull more from each collision than normal counting, but are least accurate near the best-fit answer. What training method gives trustworthy error bars there?"
+quote = "It would be interesting to explore additional proposals for improving the likelihood-ratio estimation and we hypothesize that additional methods are required"
+paper = "2405.15847"
+where = "Conclusions"
+year = 2024
+cites = 21
+settled_by = "A method that gives correct error bars in repeated simulated experiments near the Standard Model values, at the data size expected from the upgraded collider."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0351"
+title = "Can Higgs-pair searches learn from every collision without trusting simulated background?"
+question = "Machine-learning searches for pairs of Higgs particles rely on simulated copies of everything else that happens in collisions. Those simulations are not accurate enough, so real analyses estimate the background from data. Can the two be joined without bias or loss of sensitivity?"
+quote = "It may be possible to combine such approaches with nSBI, which would be interesting to explore in the future"
+paper = "2405.15847"
+where = "Conclusions"
+year = 2024
+cites = 21
+settled_by = "A combined method tested on public or simulated data with a hidden mismatch, showing correct error bars and better sensitivity than counting."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the current state-of-the-art is data-driven background estimates"
+
+[[problem]]
+id = "Q0353"
+title = "Why does a particle beam's own make-up change which charm particles come out?"
+question = "Charm particles that share a quark with the incoming beam tend to come out faster and more often. The effect depends on how quarks join up afterwards, or perhaps on charm already hidden inside the proton. Which explains the measured differences between charm particles and their antiparticles?"
+quote = "intriguing open questions remain also concerning charm production, such as the nature of leading particle effects"
+paper = "hep-ph/9408235"
+where = "Abstract or front matter"
+year = 1994
+cites = 9
+settled_by = "A joint fit of older fixed-target data and newer collider data on charm differences with both explanations included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0354"
+title = "Does quark matter slow fast particles like a gas or like a strong fluid?"
+question = "Smashing heavy nuclei makes a hot soup of quarks and gluons, and fast particles lose energy crossing it. Ordinary particle theory and a method borrowed from string theory predict different ways of losing it, yet both can be tuned to the data. Can existing data tell them apart?"
+quote = "open problems of jet physics in heavy-ion collisions"
+paper = "1602.04607"
+where = "Conclusions"
+year = 2016
+cites = 0
+settled_by = "A joint statistical comparison of both models with the same description of the soup, using several measurements at more than one collision energy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "it has not yet been possible to disentangle the underlying theory (pQCD or AdS/CFT) with these measurements but we must find a way"

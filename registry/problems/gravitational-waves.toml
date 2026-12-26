@@ -15,3 +15,18 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0366"
+title = "Do breaking cosmic strings explain the gravitational-wave hum seen by pulsar timing?"
+question = "Pulsar timing arrays see a background hum of very slow gravitational waves. Unified theories can predict cosmic strings, thin threads of old high energy that eventually snap. Do strings that snap fit the pulsar data better than pairs of giant black holes, without breaking limits at higher frequencies?"
+quote = "The possibility that metastable cosmic strings or superstrings may be the source of the observed SGWB remains open"
+paper = "2308.05799"
+where = "Introduction"
+year = 2023
+cites = 52
+settled_by = "A joint fit of pulsar and ground-based detector data using an agreed calculation of the waves from snapping strings."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
