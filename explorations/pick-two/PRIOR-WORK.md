@@ -7,6 +7,7 @@ Searched on 26 December 2026 by an agent that didn't write the claims. It used a
 | Finite links and Lorentz symmetry clash because the Lorentz group is non-amenable, and 1+1 dimensions are different | **KNOWN** | [Boguñá and Krioukov, 2 October 2026](https://arxiv.org/abs/2610.03247), sections I, III and IV |
 | The number of links grows like exp(2h) in 3+1 dimensions | **KNOWN** scaling | The same paper, equation 24, for random sprinklings |
 | No exactly Lorentz-invariant network with finitely many links | **KNOWN** | [Bombelli, Henson and Sorkin](https://arxiv.org/abs/gr-qc/0605006), section 2. [Hossenfelder](https://arxiv.org/abs/1504.06070), sections 3 and 4 |
+| A lattice with a discrete Lorentz symmetry gives each point infinitely many neighbours | **KNOWN** | [Jacobson, Liberati and Mattingly, 2004](https://arxiv.org/abs/gr-qc/0404067), section 2.3, for regular lattices. Found by the data agent |
 | Any finite spread of links changes by at least tanh(h/2), and that's the best constant (Theorem A) | We found no earlier example | Mathematicians may see it as a sharp form of a standard fact about hyperbolic space |
 | Pick two of finite links, finite dimension and Lorentz symmetry (Theorem B) | We found no earlier example in physics | A short step from known mathematics on graphs and groups, such as [Tessera and Tointon](https://arxiv.org/abs/2210.02867) |
 | Each history already has free time slicing, without causal invariance | **KNOWN** for strings | [Van Oostrom](https://arxiv.org/abs/2303.15783), section 5 |
