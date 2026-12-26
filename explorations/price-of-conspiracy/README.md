@@ -1,6 +1,6 @@
 # What does a cosmic conspiracy cost?
 
-*26 December 2026. AI did this work and refereed it. No specialist has checked it. The papers are [The price of a conspiracy](../../papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) and [Free choice costs half](../../papers/foundations/foundations-02/free-choice-costs-half.pdf).*
+*26 December 2026. AI did this work and refereed it. No specialist has checked it. The papers are [The price of a conspiracy](../../papers/foundations/foundations-01/the-price-of-a-conspiracy.pdf) and [Independent settings cost at least half](../../papers/foundations/foundations-02/independent-settings-cost-at-least-half.pdf).*
 
 **For pure states, entanglement entropy is exactly the most evidence per copy that Bell tests can ever gather against a local, hidden-variable world. It's also exactly how much a conspiracy would have to know to fake them.** Van Dam, Gill and Grunwald described this limit in 2003 without giving its value, and we found no earlier answer. The proof needs the two settings to be correlated with each other. For independent settings, the case they preferred, the limit is between a sixth and a half of that (I and J below).
 

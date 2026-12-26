@@ -228,3 +228,16 @@ How many bits hidden variables must know about the settings to fake quantum enta
 
 - **AI used:** Claude
 - **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
+
+<a id="f02"></a>
+## F02 · Independent settings cost at least half
+
+🟢 Current · 2026-12-26 · [PDF](papers/foundations/foundations-02/independent-settings-cost-at-least-half.pdf) · [Source and files](papers/foundations/foundations-02)
+
+What Bell tests lose when the two sides choose their settings independently, and a test that today's quantum computers might pass.
+
+**Verdict:** Independent settings can demand at most half the entanglement, and at least a sixth. A simulation says a 20-pair test should work on a current machine, but nobody has run it. No specialist has checked the proofs.
+
+- **Builds on:** [F01](PAPERS.md#f01)
+- **AI used:** Claude
+- **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.

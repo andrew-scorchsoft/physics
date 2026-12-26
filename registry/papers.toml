@@ -225,3 +225,17 @@ verdict = "For many copies of a pure state the price is exactly the entanglement
 builds_on = []
 ai = "Claude"
 checks = "Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since."
+
+[[paper]]
+id = "F02"
+title = "Independent settings cost at least half"
+date = "2026-12-26"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-02"
+pdf = "independent-settings-cost-at-least-half.pdf"
+summary = "What Bell tests lose when the two sides choose their settings independently, and a test that today's quantum computers might pass."
+verdict = "Independent settings can demand at most half the entanglement, and at least a sixth. A simulation says a 20-pair test should work on a current machine, but nobody has run it. No specialist has checked the proofs."
+builds_on = ["F01"]
+ai = "Claude"
+checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."

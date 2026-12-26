@@ -154,6 +154,7 @@ The Clifford game of Foundations 01, a variant of two games of Bankston~\cite{ba
 
 We simulated it gate by gate, with error rates published for Quantinuum's 98-qubit Helios~\cite{helios}. Any two of its qubits can interact. Model A takes the component errors: average infidelity $7.9\times10^{-4}$ per two-qubit gate, $2.5\times10^{-5}$ per one-qubit gate, $4.8\times10^{-4}$ for preparation and readout, and $5.7\times10^{-4}$ per qubit per layer of gates for waiting. Model B uses the machine's whole-device figure, $2.0\times10^{-3}$ per two-qubit gate, which includes one-qubit and waiting errors. We add the same readout error as in model A. That figure comes from circuits in which no qubit sits out a layer, so model B may be too kind here.
 
+\noindent\begin{minipage}{\linewidth}
 {\small\color{ink}\textbf{\sffamily Table 1.} Simulated runs with $m=n/2$. The bits compare the simulated win rate with the classical limit. The last two columns give $n/2$ magic squares and $n$ CHSH tests on the same pairs, under the same two models.\par}
 \begin{center}\small
 \begin{tabular}{@{}rrccccc@{}}\toprule
@@ -164,6 +165,8 @@ Pairs & Gates & Win rate, A and B & Classical limit & Bits per run & Magic squar
 30 & 463 & 23\%, 31\% & 0.021\% & 2.1, 2.9 & 2.3, 2.2 & 1.4\\
 40 & 819 & 7\%, 13\% & 0.0006\% & 0.9, 1.7 & 3.0, 2.9 & 1.8\\\bottomrule
 \end{tabular}\end{center}
+\end{minipage}
+
 
 The Clifford game is at its best at 20 to 24 pairs, where it gives about twice as much per run as magic squares. At 40 pairs magic squares win, and they allow independent settings. They can also be repeated faster, so bits per run isn't bits per hour.
 
@@ -171,7 +174,7 @@ As a rough check, the same models give fidelities of 0.75 and 0.86 for an entang
 
 \textbf{Prediction, registered on 26 December 2026.} \emph{With 20 pairs, $m=10$ and a fresh random choice each run, Helios wins between 45\% and 65\% of runs.} The simulation gives 52\% and 59\%. We widened that by hand for what the models leave out, so it isn't an error bar. The models ignore leakage, and the part of the waiting error that grows with the square of the time. In the reviewer's estimates that part moves model A's win rate to anywhere from 26\% to 70\%, depending on how long each layer takes and with nothing done to cancel it. So a result outside our range is quite possible.
 
-Bell-type games have been played on trapped-ion computers before, such as the graph-colouring game of @@GC@@~\cite{gc}. We found no run of this one.
+Bell-type games have been played on trapped-ion computers before, such as the graph-colouring game of Than and co-authors~\cite{gc}. We found no run of this one.
 
 \sub{Putting a limit on nature's budget}
 Suppose nature is a conspiracy, with outcomes that are local but hidden variables that hold at most $B$ bits per run about the settings. By the theorem of Grudka and co-authors, a win rate $w$ then needs $w\log\frac w\omega+(1-w)\log\frac{1-w}{1-\omega}\le B$. Here $w$ is the true win rate, and we still assume that the two halves don't influence each other. At 20 pairs:
@@ -222,7 +225,7 @@ The code, results, referee reports and failed attempts are in the public reposit
 \bibitem{oeis} \emph{The On-Line Encyclopedia of Integer Sequences}, \href{https://oeis.org/A001198}{A001198}. The entry for 17 rests on a computer proof from 2026.
 \bibitem{bankston} L. Bankston, \emph{Hidden variables for Pauli measurements}. \arx{2212.09933}.
 \bibitem{helios} A. Ransford et al., \emph{Helios: a 98-qubit trapped-ion quantum computer}. \arx{2511.05465}.
-\bibitem{gc} @@GCREF@@
+\bibitem{gc} A. T. Than et al., \emph{Nonlocal games as cross-platform quantum benchmarks: exceeding unconditional classical bounds on trapped-ion processors}. \arx{2603.18323}.
 \bibitem{ghz} S. Dasu et al., \emph{Computing with many encoded logical qubits beyond break-even}. \arx{2602.22211}, Table~VI.
 \end{thebibliography}
 \end{document}

@@ -84,6 +84,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R61](#r61) | If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R69](#r69) | In a known Clifford-only game on n entangled qubit pairs, which quantum players always win, classical players win with chance at most 7 x 2^(-n/2). So one perfect run with 60 pairs gives 27 bits of evidence. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 | [R70](#r70) | For many copies of a GHZ state measured together, the most Bell evidence per copy tends to exactly 1 bit, whatever the number of parties. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R76](#r76) | If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R77](#r77) | A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4). | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 
 ## Details
 
@@ -659,4 +661,24 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** It follows from R60, because the extra parties can turn the state into pairs without choosing a setting.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It counts evidence against fully local models only. For single copies with ever more parties, one bit already followed from known games.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r76"></a>
+### R76 · ✅ Proved
+
+**If the two sides of a Bell test choose their settings independently of each other, the evidence per run is at most half the entanglement entropy of the pair, for every state and every test.**
+
+- **Why:** Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r77"></a>
+### R77 · ✅ Proved
+
+**A magic square over the number system with 2^k elements has independent settings, and quantum players with n = 2k entangled pairs always win. Classical players win with chance about 1.26 x 2^(-n/6) at most, and for even k at least 2^(-n/4).**
+
+- **Why:** So for many copies of a pure state, tests with independent settings can demand at least a sixth of the entanglement. For six pairs the best classical score is exactly 46 of 81, by two separate computer searches.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Perfect games with independent settings, and exponentially small classical scores, were already known. We don't know the true rate, and for odd k we have no matching strategy.
 - **Source:** [notes](explorations/price-of-conspiracy)
