@@ -3,6 +3,7 @@ import sys
 import numpy as np
 import cosmo, kill_test, modes, cutoffs, phantom, fit
 import interference as si
+import bound as bd
 
 bad = 0
 def check(name, ok, val=""):
@@ -48,16 +49,37 @@ check("conserved kernel: 5 and -1/2 for uniform noise, threshold 3/10", (s2.subs
 check("wave part of the conserved kernel is 1 per wave at every k", tt == [1, 1])
 check("vector part has negative power for slow noise (w < k)", vec.subs(A, .25/(.25-1)) < 0, vec)
 
-eps = si.loss_allowed(); check("allowed loss exponent from the experiment's own limit", abs(eps-.34) < .005, round(eps, 3))
-rows = dict(si.conventions(eps)); D = list(rows.values())
-check("window shut for nuclei, ball, and two of three published volumes", min(D[:5]) > hi, "%.1e" % min(D[:5]))
-check("ball reading shut by about 800", 700 < D[2]/hi < 950, round(D[2]/hi))
-check("window left by spread cubed: 10 (uniform), 3.6 (log-uniform)", abs(hi/D[6]-10.4) < .2 and abs(lo/D[6]-3.6) < .1, (round(hi/D[6], 1), round(lo/D[6], 1)))
-check("floor used in cutoffs.py is the same number", abs(D[6]/cutoffs.FLOOR_T-1) < .01)
+eps = si.loss_allowed(); check("allowed loss exponent from the experiment's own limit", abs(eps-.3385) < .002 and abs(bd.allowed(si.M, si.V)/eps-1) < 1e-3, round(eps, 4))
+check("radius 4.1 nm, gap 107 nm, flight 12.3 ms", abs(si.R-4.11e-9) < 2e-11 and abs(si.SMAX-1.07e-7) < 1e-9 and abs(si.T-12.29e-3) < 1e-5)
+check("LIGO ceilings, formula of 2605.05375", abs(bd.ceiling(7.5e-10)/2.44e-67-1) < .005 and abs(bd.ceiling(2.6e-10)/8.47e-68-1) < .005)
+check("model fringe contrast near the measured 0.10 with no fitted scale", .10 < 2*abs(bd.fringe(si.M, si.V)[0])/bd.fringe(si.M, si.V)[1] < .16)
+F = dict(bd.cases()); f = list(F.values())
+for name, want in zip(F, (640, 1847, 677, 668, 673, 789, 592, 647, 610, 675, 720, 563, 981)):
+    check("factor: "+name, abs(F[name]/want-1) < .01, round(F[name]))
+check("from 820 to 640, step by step", all(abs(x/w-1) < .01 for (c, x), w in zip(bd.step_by_step(), (825, 758, 703, 668, 640))), [round(x) for c, x in bd.step_by_step()])
+m1, m2, y1, y2 = bd.overlap_check(); check("flight averages 0.97 (ball), 0.92 (any mass), by brute force", abs(m1-m2) < 1e-4 and abs(y1-y2) < 1e-4, (round(m2, 3), round(y2, 3)))
+v = bd.window_rows(); pick = lambda k: (float("%.3g" % v[k]), float("%.3g" % (v[k]*7.5/2.6)))
+check("nuclei short by 10^17; 2024 rule by 9 x 10^7; 2022 volume by 23 and 68", 1e17 < v["nuclei"] < 1.5e17 and abs(v["v2024"]/8.67e7-1) < .01 and abs(v["v2022"]-23.4) < .2, (pick("nuclei"), pick("v2024"), pick("v2022")))
+check("2025 rule as printed, wave noise: 1.5 left, then short by 1.9", abs(1/v["v2025_tensor"]-1.53) < .02 and abs(pick("v2025_tensor")[1]-1.88) < .02, pick("v2025_tensor"))
+check("2025 rule as printed, scalar noise: 6.1 left, then 2.1 left", abs(1/v["v2025_scalar"]-6.14) < .05 and abs(1/pick("v2025_scalar")[1]-2.13) < .02, pick("v2025_scalar"))
+check("2025 volume, action's factors: 11 and 3.9 left", abs(1/v["v2025_action"]-11.1) < .1 and abs(1/pick("v2025_action")[1]-3.86) < .03, pick("v2025_action"))
+bl = si.floor(si.points(np.hypot(si.zero_point(), si.SN)), eps)/bd.ceiling(7.5e-10); check("nuclei averaged over their vibration: short by 2 x 10^5", 1.5e5 < bl < 2e5, bl)
+check("floor used in cutoffs.py is the same number", abs(v["v2025_action"]*bd.ceiling(7.5e-10)/cutoffs.FLOOR_T-1) < .02)
+q1, q2 = bd.no_model(.10, .01, (143e3, 197e3), 180.), bd.no_model(.66, .09, (4e5, 1e6), 170.)
+check("no interference model: factor 50 (2025 run), 140 (0.4 to 1 MDa)", abs(q1[2]-52.5) < 1 and abs(q2[2]-138.5) < 2, (round(q1[2]), round(q2[2])))
+rng = np.random.default_rng(3); worst = 9.
+for _ in range(200):                       # the inequality itself: random lumpy densities on a grid
+    m = rng.exponential(1, 500)**rng.uniform(0, 4); worst = min(worst, (m**2).mean()/m.mean()**2)
+check("Cauchy-Schwarz on 200 random densities", worst >= 1, round(worst, 3))
+nrm = [bd.internal_motion(seed=k) for k in range(20)]; check("moving parts can't beat the bound (20 random cases)", all(a <= b for a, b in nrm), round(max(a/b for a, b in nrm), 3))
 check("ball: formula in space and in wavenumber agree", abs(si.ball()/si.ball(1e-11)-1) < .03)
-b1, b2 = si.blur_from_sodium(hi, eps), si.blur_from_xrays(hi)
-check("blur must exceed 15 nm (sodium) and 1 micrometre (X-rays)", 1.4e-8 < b1 < 1.7e-8 and 1e-6 < b2 < 1.1e-6, (b1, b2))
-c1, c2 = si.next_cluster(); check("a 1 MDa, 25 m/s run shuts every reading, by about 20", 18 < c1/hi < 24, round(c1/hi, 1))
+b1, b2, b3 = bd.blur(), bd.blur(2.6e-10), si.blur_from_xrays(hi)
+check("blur must exceed 15 nm (sodium) and 1 micrometre (X-rays)", 1.45e-8 < b1 < 1.6e-8 and 2e-8 < b2 < 2.2e-8 and 1e-6 < b3 < 1.1e-6, (b1, b2, b3))
+n = bd.next_run(); check("1 MDa at 25 m/s: 19 times over LIGO in the weakest reading; loss exponents 6.6 and 8,000", abs(n[0]-19.4) < .3 and abs(n[2]-6.57) < .05 and abs(n[3]-7978) < 80, np.round(n, 1))
+check("1 MDa at 25 m/s: gap 118 nm, flight 79 ms", abs(si.h/(1e6*si.u*25)*si.L/si.d-1.18e-7) < 1e-9 and abs(2*si.L/25-.0786) < 1e-3)
+check("noise the fringes need: 1.6e-64; LIGO needs Omega 7e-11 to shut the weakest reading", abs(F["any mass inside the cluster, beam average"]*bd.ceiling(7.5e-10)/1.56e-64-1) < .01 and abs(7.5e-10*v["v2025_action"]/6.7e-11-1) < .02)
+check("loss of exp(-6.6) leaves about 0.1%", 1e-3 < np.exp(-n[2]) < 2e-3)
+check("speed spread of a cluster held to 1 fm is over 180 m/s", si.hbar/(2*1e-15*si.M) > 180, round(si.hbar/(2*1e-15*si.M)))
 check("one-loop running is far too small to help", si.running(hi) < 1e-60, si.running(hi))
 for E0 in (.5, 1.5):
     r_, w_, s_ = si.simulate(E0, runs=1200); check(f"wave simulation, strength {E0}", abs(r_-w_) < 4*s_, (round(r_, 3), round(w_, 3), "+-", round(s_, 3)))

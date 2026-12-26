@@ -1,0 +1,184 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Can gravity be quiet enough for LIGO and noisy enough for sodium?},pdfauthor={Andrew Ward},pdfsubject={LIGO and matter-wave interference as a joint test of postquantum classical gravity}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Classical gravity}
+\fancyhead[R]{\small\sffamily\color{teal}DRAFT}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad Draft. AI-assisted. No specialist has checked it.}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\D}{\mathrm d}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}}
+\newcommand{\smax}{s_{\max}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}DRAFT. AI-ASSISTED. NO SPECIALIST HAS CHECKED IT.\hfill DECEMBER 2026}
+
+\vspace{8mm}
+{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{ink}
+Can gravity be quiet enough\\for LIGO and noisy enough\\for sodium?\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A bound on postquantum classical gravity that doesn't\\depend on where a cluster keeps its mass\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+\vspace{5mm}
+\tight
+Oppenheim's postquantum theory keeps gravity classical and gives it random noise. The noise makes gravitational waves, so LIGO limits it from above. It must also be strong enough that heavy objects can still interfere with themselves, so interference experiments limit it from below. Suppose the noise in the theory's local, two-constant version is \textbf{equally strong at every scale}, from nanometres to LIGO's wavelengths. Then the 2025 interference of sodium clusters and LIGO's latest limit contradict each other by a factor of
+\[
+ \boxed{\;\text{about }640\quad(560\text{ to }980\text{ across the choices we tried})\;}
+\]
+wherever the mass sits inside the cluster. With LIGO's other prior the factor is about $1{,}850$. The published window survives only through a rule that spreads the mass over the cluster's wave packet. We can't derive that rule from the theory's action.
+
+The bound itself is a theorem. The factor is a numerical result, from published experimental limits. If the noise is some 640 times stronger at 100~nanometres than at LIGO's wavelengths, there is no contradiction.
+
+\tagline{\textbf{Status.} AI systems did the calculations and wrote this draft. A separate AI referee tried to break the main claim and couldn't. It hasn't seen Theorem~1 for moving parts, the average over the beam or this text. \textbf{No specialist has checked any of it.}}
+
+\sub{Earlier work}
+\textbf{The idea of the contradiction isn't ours.} Hirotani and Matsumura~\cite{hm} wrote this year that when limits from interference and gravitational waves ``are naively combined, one finds that the original Oppenheim et al.\ model is observationally excluded''. They used an earlier molecule limit. Oppenheim and Sajjad~\cite{os} worked out the theory's waves and its decoherence, and found it ``viable given current observational bounds, but care needs to be taken''. Braccini and co-authors~\cite{br} name the sodium experiment and set it aside, because it ``lies outside our two-branch approximation''. We do that calculation, and we replace the choice of a volume by a bound. We found no earlier example of either, after searching arXiv, the web and the papers citing the closest ones on 26 December 2026.
+
+\newpage
+\section{What the action says about two paths}
+The theory has two constants, $\alpha$ and $\beta$. For slow matter, the action in~\cite{os} multiplies the part of the quantum state that links two histories by
+\begin{equation}\label{rate}
+ \exp\Big[-K(\alpha-\beta)\int\D t\int\D^3x\,\big(m_1(x,t)-m_2(x,t)\big)^2\Big],\qquad K=\frac{8\pi^2G^2}{c^3},
+\end{equation}
+where $m_1$ and $m_2$ are the mass densities in the two histories. Integrating out the gravitational field only adds to the loss~\cite{os}, so we leave that part out.
+
+\textbf{The factor depends on positions, not on the packet.} In a rigid body, the position $X$ of the centre fixes the whole mass density. So~\eqref{rate} is a number set by the two positions $X_1(t)$ and $X_2(t)$. It's the same number whether the state is a narrow packet or a wide one. In the words of~\cite{os}, ``the map on matrix elements is a Schur multiplier''. A rule that gives the same two positions different numbers in different packets isn't a linear map, so it can't be this one.
+
+\textbf{Theorem 1.} \emph{Let a body have mass $M$ and a bounded density $m\ge0$ that always stays within a distance $R$ of its centre, in a ball of volume $V$. Let the centre be in a superposition of two given paths, a distance $s(t)$ apart. The parts may move inside the body, under any Hamiltonian. If $\alpha>\beta$, then \eqref{rate} leaves the contrast between the paths at no more than its starting value times}
+\begin{equation}\label{thm}
+ \exp\Big[-2K(\alpha-\beta)\,\frac{M^2}{V}\;t_{\rm apart}\Big],
+\end{equation}
+\emph{where $t_{\rm apart}$ is the total time for which $s>2R$.}
+
+\emph{Proof.} When $s>2R$ the two copies don't overlap, so $\int(m_1-m_2)^2=\int m_1^2+\int m_2^2$. By the Cauchy--Schwarz inequality,
+\[
+ M^2=\Big(\int m\cdot1\;\D^3x\Big)^2\le V\int m^2\,\D^3x .
+\]
+So the space integral in~\eqref{rate} is at least $2M^2/V$. For a rigid body that is the whole proof, because the integral is never negative.
+
+If the parts move, let $B$ be the block of the internal state that links the two paths. Its trace is the contrast. While $s>2R$ the loss is a sum of a term for each path, so it acts on each side of $B$ separately:
+\[
+ \dot B=-\tfrac{i}{\hbar}(H_1B-BH_2)-K(\alpha-\beta)(NB+BN),\qquad N=\int m^2\,\D^3x\;\ge\;\frac{M^2}{V}.
+\]
+Each side shrinks at a rate of at least $K(\alpha-\beta)M^2/V$, whatever $H_1$ and $H_2$ are. So the trace norm of $B$ falls at least as fast as~\eqref{thm}. While $s\le2R$, each short step multiplies the entries of $B$ by a Gaussian function of $m_1-m_2$. That is an inner product of unit vectors, so it can't raise the trace norm. Neither can $H_1$ and $H_2$. The trace of $B$ is never larger than its trace norm. \hfill$\square$
+
+A uniform body reaches the bound while the copies are apart. Any clumping, into atoms or nuclei, makes the loss larger.
+
+\textbf{What is proved and what isn't.} Theorem~1 is proved for a loss of the form~\eqref{rate}. That this form is right for the full nonlinear theory isn't proved. The authors call their own linear results ``preliminary''~\cite{os}. Everything in the next two sections is numerical.
+
+\bigskip\section{The sodium clusters}
+Pedalino and co-authors~\cite{ped} sent sodium clusters through three gratings of light. We use their published values: a mean mass of 172~kDa (about 7,500 atoms), a speed of 160~m/s, gratings with a period of 133~nm set 0.983~m apart, and a density of 980~kg/m$^3$. That density gives a radius of 4.1~nm.
+
+The fringe comes from pairs of paths that start together, are $\smax=hL/(Mvd)=107$~nm apart at the middle grating, and meet again at the last. The flight takes $T=2L/v=12.3$~ms. The gap grows and shrinks evenly, so the copies are clear of each other for a fraction $1-2R/\smax=0.92$ of the time. Theorem~1 then says that the loss exponent is at least
+\begin{equation}\label{E}
+ E=2K(\alpha-\beta)\,\frac{M^2}{V}\,T\Big(1-\frac{2R}{\smax}\Big).
+\end{equation}
+
+\textbf{How much loss do the data allow?} The authors tested a general family of models that destroy interference. Their 95\% limit, put through their own formula, allows the fringe to fall by a factor of $e^{-0.34}$. That formula assumes a different kind of noise. We take from it only the total loss.
+
+\textbf{The beam isn't uniform.} It holds masses from 143 to 197~kDa and speeds that spread by about 10~m/s. We average the fringe over both, weighted by the paper's own model of the gratings. We then find the noise at which the averaged fringe falls to the experiment's limit.
+
+\textbf{A check by simulation.} We also sent simulated waves through three gratings and a random potential whose loss for a uniform ball follows~\eqref{rate}. For predicted fringe factors of 0.615 and 0.233 the simulation gave $0.61\pm0.02$ and $0.22\pm0.03$. The wave-packet rule of Section~4 predicts almost no loss in the stronger case, so it fails in this model.
+
+\bigskip\section{LIGO, and the factor of 640}
+The noise makes a background of waves whose energy rises as frequency cubed. From~\cite{os}, the strength in the waves is limited by
+\[
+ \frac1\alpha\le12\pi^2\,\Omega_{\rm GW}(f)\Big(\frac{H_0}{2\pi f}\Big)^3 .
+\]
+For this spectrum, data to April 2025 give $\Omega_{\rm GW}\le7.5\times10^{-10}$ at 25~Hz with a uniform prior, or $2.6\times10^{-10}$ with a log-uniform one~\cite{lvk}. So $1/\alpha\le2.4\times10^{-67}$ or $8.5\times10^{-68}$. We follow~\cite{os} in giving these values without units.
+
+\textbf{From matter to waves.} LIGO limits $\alpha$, but the clusters limit $\alpha-\beta$. The noise must be positive, which needs $\alpha\ge3\beta$ for its transverse parts~\cite{os}. So $\alpha-\beta\ge\tfrac23\alpha$, and a limit on one is a limit on the other. If all of its parts must be positive, then $\beta\le\alpha/4$ and $\tfrac23$ becomes $\tfrac34$. That raises our factor to 720. This tie is special to the two-constant theory.
+
+\textbf{The result.} The fringes need $1/\alpha$ above $1.6\times10^{-64}$. That is 640 times what LIGO allows with the uniform prior, and 1,850 times with the other. Table~1 compares this with each published rule.
+
+\begin{minipage}{\textwidth}
+{\small\color{ink}\textbf{\sffamily Table 1.} How far the fringes and LIGO disagree. ``Short by 640'' means the fringes need 640 times more noise than LIGO allows. Only the first row follows the action exactly. The second is the bound of Theorem~1, averaged over the beam. The rest are for the mean cluster.\par}
+\vspace{4pt}\small
+\begin{tabular}{@{}p{72mm}p{34mm}p{50mm}@{}}\toprule
+\textbf{Where the mass is taken to be}&\textbf{Uniform prior}&\textbf{Log-uniform prior}\\\midrule
+In point-like nuclei&short by $10^{17}$&short by $4\times10^{17}$\\
+\textbf{Anywhere inside the cluster}&\textbf{short by 640}&\textbf{short by 1,850}\\
+2024 rule~\cite{gr}: nucleus $\times$ spread $\times$ spread&short by $9\times10^7$&short by $3\times10^8$\\
+2022 volume~\cite{oswd}: size $\times$ size $\times$ spread&short by 23&short by 68\\
+2025 rule as printed~\cite{op}: spread cubed&1.5 to 6 left&from short by 1.9 to 2.1 left\\
+2025 volume, with the action's factors&11 left&3.9 left\\\bottomrule
+\end{tabular}
+\end{minipage}
+
+The fifth row has a range because the rule's $D_2$ could mean the noise in the waves or in the Newtonian potential. Reference~\cite{os} uses it both ways.
+
+\begin{minipage}{\textwidth}
+\includegraphics[width=\textwidth]{window.pdf}
+\figcap{1}{The same six readings with the uniform prior. Only readings in the shaded region are allowed. The dashed line is LIGO's limit with the log-uniform prior.}
+\end{minipage}
+
+\textbf{How firm is 640?} Taking the mean cluster gives 670. Taking every cluster at 143 or 197~kDa gives 790 or 590. Lowering the density by 5\% gives 610, and using the real expansion history for LIGO's limit gives 675. Pushing every choice the same way gives 560 or 980. Both experimental limits are at 95\%.
+
+\textbf{A check with no model of the interferometer.} No pattern of counts can have a contrast above 2, because counts can't be negative. The measured contrast was $0.10\pm0.01$. So at least one cluster in the beam kept 4\% of its fringe or more, taking two standard errors off. That alone leaves a factor of 50, for speeds up to 180~m/s. The same paper shows fringes with a contrast of $0.66\pm0.09$ for clusters of 0.4 to 1~MDa. These give a factor of 140, if no cluster is heavier than 1~MDa or faster than 170~m/s.
+
+\bigskip\section{The authors' wave-packet rule}
+The authors divide $M^2$ by a volume $V$ too, but theirs is set partly by the wave packet. They've been open that this step is uncertain, and their choice has changed.
+
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{2022}~\cite{oswd}, ``Decoherence rate example''. The volume comes in here, where the mass density is replaced by its average in each branch, $m_L(x)\approx\langle L|\hat m(x)|L\rangle$. They take size $\times$ size $\times$ spread, because ``we could imagine measuring the $y,z$ directions without effecting the coherence''. They add that ``one imagines that using a filter to create narrower wave-packets in an interference experiment is unlikely to change the decoherence rate''. We agree.
+\item \textbf{2024}~\cite{gr}. $V$ is ``the probability density over which the mass of the particle is distributed''. Localising to nucleons ``would not in principle effect the experiment and would improve the bound to match the upper bound coming from precision gravity measurements''.
+\item \textbf{2025}~\cite{op}, in a footnote. The volume becomes the spread cubed, because the 2024 choice made ``the unrealistic assumption that further longitudinal localisation of the molecule would not effect the interference pattern''.
+\item \textbf{2026}~\cite{br}, ``The entanglement condition''. For rigid bodies, ``the matter distribution is fixed around the centres of mass'', which are operators. There is no packet volume. This is the treatment we use.
+\end{itemize}
+
+The 2025 objection to the 2024 choice is right. Holding a cluster to the size of a nucleus would spread its speed by more than 180~m/s, which is more than the speed of the beam. But the experiment's longitudinal coherence length is only 160 to 350~femtometres~\cite{ped}. So holding a cluster to its own size, 8~nm, would do no harm.
+
+Our difficulty is with the averaging step. The action squares the difference between two densities and then acts on the state. The rule averages each density over the packet and then squares. For a small body in a wide packet, the second gives a far smaller loss.
+
+\textbf{What would justify the rule?} A derivation, from the action, of a loss that depends on the packet as well as the two positions. By the argument in Section~1 it would have to break the linear map in~\eqref{rate}. Another route is to say that gravity itself can't resolve mass below some length. That would be a different theory, but a consistent one may exist. We'd change our minds if either were shown.
+
+\bigskip\section{What keeps the theory alive, and what could close the gap}
+\textbf{Stronger noise at short distances.} This is the weakest point of our argument. LIGO tests waves thousands of kilometres long, and the clusters test nanometres. The authors say that the diffusion may become ``larger at shorter distances'' and call this ``another area where further work is needed''~\cite{gr}. A growth of about 640 would be enough. At one loop, in the gravity sector, the known running of quadratic gravity~\cite{ag} changes $1/\alpha$ by only one part in $10^{66}$ over 22 powers of ten. So it would take some stronger effect.
+
+\textbf{Blurred gravity.} If gravity only feels mass smeared over more than about 15~nm, the sodium limit is met. The noise is then no longer local.
+
+\textbf{No tie between the two kinds of noise.} If the noise in waves and the noise that acts on matter have separate strengths, LIGO and the clusters test different things.
+
+\textbf{Heavier clusters could close the last rows of Table~1.} Pedalino and co-authors expect that slowing clusters to about 25~m/s would let the same machine test masses above 1~MDa~\cite{ped}. Take 1~MDa at 25~m/s, with the same relative loss allowed. Fringes would then need 19 times more noise than LIGO allows, even with the 2025 volume, which is the weakest reading in the table. At LIGO's limit the fringe would fall by at least $e^{-6.6}$, to about 0.1\% of its normal contrast. LIGO alone would have to reach $\Omega_{\rm GW}\approx7\times10^{-11}$ to do the same. A closed window would still rest on equal noise at every scale.
+
+\tagline{\textbf{Not covered.} This says nothing against classical gravity in general. It tests one family: local noise, two constants, equal strength at every scale.}
+
+\sub{Reproducibility}
+\code{scripts/verify.py} checks every number of ours here, in about a minute. The code, both referees' reports and a list of failed ideas are at \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/ligo/classical}{github.com/andrew-scorchsoft/physics}, along with related notes on cut-offs, cosmology and blurring that this draft leaves out.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{hm} T. Hirotani and A. Matsumura, \emph{Testing classical-quantum gravity with geodesic deviation}, v2, ``Experimental constraints''. \arx{2603.29230}.
+\bibitem{os} J. Oppenheim and M. Sajjad, \emph{Stochastic modes in postquantum classical gravity}, v2. \arx{2605.05375}.
+\bibitem{br} L. Braccini, E. Panella, A. Serafini, S. Bose and J. Oppenheim, \emph{Millimetre-scale experiments can test the quantum nature of spacetime}, v1. \arx{2611.38148}.
+\bibitem{ped} S. Pedalino, B. E. Ram\'irez-Galindo, R. Ferstl, K. Hornberger, M. Arndt and S. Gerlich, \emph{Probing quantum mechanics using nanoparticle Schr\"odinger cats}, v1 and supplement. \arx{2507.21211}.
+\bibitem{lvk} LIGO, Virgo and KAGRA Collaborations, \emph{Updated upper limits on the isotropic gravitational-wave background from LIGO, Virgo, and KAGRA data through April 2025}, v1. \arx{2608.23477}.
+\bibitem{oswd} J. Oppenheim, C. Sparaciari, B. \v{S}oda and Z. Weller-Davies, \emph{Gravitationally induced decoherence vs space-time diffusion: testing the quantum nature of gravity}. \arx{2203.01982}.
+\bibitem{gr} A. Grudka, T. R. Morris, J. Oppenheim, A. Russo and M. Sajjad, \emph{Renormalisation of postquantum-classical gravity}, v3. \arx{2402.17844}.
+\bibitem{op} J. Oppenheim and E. Panella, \emph{Diffusion in the stochastic Klein-Gordon equation}, v1. \arx{2511.10738}.
+\bibitem{ag} A. Salvio and A. Strumia, \emph{Agravity}. \arx{1403.4226}.
+\end{thebibliography}
+\endgroup
+\end{document}

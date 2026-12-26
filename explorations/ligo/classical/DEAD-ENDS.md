@@ -10,7 +10,11 @@
 - **Expecting a tight limit from today's expansion.** The fit allows a quarter to three quarters of the total. Late energy mimics dark energy.
 - **The 30 to 42 m cut-off from 2011 molecules.** FALSE as a headline. It rested on old data, a coherence time that looks too long, and the spread-cubed volume.
 - **"No LIGO test worth running, because the window is 10,000 wide."** FALSE. That used the same 2011 floor.
-- **Smoothing the cluster's mass over its whole size to save the theory.** It still misses by a factor of 800.
+- **Smoothing the cluster's mass over its whole size to save the theory.** It still misses by a factor of about 640, and no other arrangement inside the cluster does better.
 - **Negative dust "unless beta is above 3/13 of alpha".** FALSE above 1/4, where the local noise has a negative variance.
 - **Extending the negative-dust sum to every wavelength with ordinary noise.** Blocked. The conserved kernel isn't white in time at finite wavelength, and its vector part has negative power at low frequency.
 - **Estimating the vertical size of the sodium wave packet from the beam slits.** Dropped. It gives something far smaller than the cluster, which only makes the contradiction worse, and it isn't needed.
+- **"Shut by 1.3" for the authors' newest rule with LIGO's log-uniform prior.** FALSE. We had multiplied their printed formula by 2/3, which it doesn't contain. As printed, it's between short by 1.9 and 2.1 left, depending on which noise its D2 means.
+- **"The 2024 choice looks realistic for this experiment."** FALSE. Holding a cluster to the size of a nucleus would spread its speed by 185 m/s, more than the beam's own speed.
+- **The factor of 820.** Superseded by 640. It used a rounded radius and our own version of LIGO's limit, and it didn't average over the beam.
+- **"The first three rows follow the action."** FALSE. Only the first does.

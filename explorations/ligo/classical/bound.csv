@@ -1,0 +1,14 @@
+case,contradiction_factor
+"any mass inside the cluster, beam average",640
+"the same, log-uniform prior",1847
+"uniform ball, beam average",677
+"any mass, mean cluster only",668
+"any mass, flat weights",673
+"any mass, all clusters 143 kDa",789
+"any mass, all clusters 197 kDa",592
+"any mass, speed 5% faster",647
+"any mass, density 5% lower",610
+"any mass, LIGO ceiling with the real expansion history",675
+"any mass, full positivity (beta <= alpha/4)",720
+all choices that lower it at once,563
+all choices that raise it at once,981

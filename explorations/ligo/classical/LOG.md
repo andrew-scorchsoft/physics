@@ -39,3 +39,12 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 **Searches for the final claims, 26 December 2026.** arXiv API: postquantum gravity; Pedalino with gravity; sodium clusters with collapse; classical gravity with XENONnT, with spontaneous radiation, with collapse models; spacetime diffusion; classical-quantum gravity; decoherence-diffusion. Web: two searches on LIGO, interference, nuclei and collapse models for this theory. Citations on Semantic Scholar: 2203.01982, 2603.29230, 2507.21211, 2403.08912. Opened: 2603.26075, 2403.08912, 2506.05507, 2202.01343, 1403.4226, 2002.11761, quant-ph/9902046, 1605.01891, 1807.11450. Keyword search of the text only: 2501.13030, 2602.19377, 2503.05350. None applies the sodium experiment to this theory. Some citing papers without an arXiv number were seen by title only.
 
 22. **Slip.** The task said not to run git. I ran one read-only `git status` while checking the file list. Nothing was changed by it.
+
+## Third pass, after the second referee (26 December 2026)
+
+23. **All eight fixes applied**, in the referee's wording apart from one: fix 6's sentence about "the limits we checked" is joined to our own. No fix is disputed. Our figures for the authors' rule as printed (1.5 to 6 left; short by 1.9 or 2.1 left) agree with the referee's.
+24. **Why 820 and 700 to 780 differ.** Three input choices, no disagreement about physics: the radius (4.0 or 4.1 nm), our own cosmic history or the published formula for LIGO's limit, and beta at alpha/3 or alpha/4. `bound.py` changes them one at a time: 825, 758, 703, then 668 for any arrangement of mass, then 640 for the beam average.
+25. **A correction to the referee's wording.** The report says the ball is the least decoherence any placement can give. That's proved only while the copies are apart. While they overlap, some other arrangement could lose less than a ball. So we count zero loss then, which costs 5% (677 to 640).
+26. **Moving parts.** The rigid-body assumption isn't needed for the bound. While the copies are apart the loss acts on each side separately, and each is at least the uniform cluster's. Proof in the paper. Tested on 20 random small systems.
+27. **The referee's extra test** (0.4 to 1 MDa fringes) gives a factor of 140 with no model of the interferometer. It's sensitive to the heaviest and fastest clusters, because the gap there is only just wider than the cluster. So it's a check and not the headline.
+28. **Not refereed:** items 24 to 27 and the draft paper.

@@ -1,8 +1,9 @@
-convention,floor_on_D,LIGO_limit_over_floor_uniform,LIGO_limit_over_floor_loguniform
-Point nuclei (3 fm),2.99e-50,7.58e-18,2.63e-18
-Nuclei blurred by their own vibration (0.15 angstrom),4.17e-62,5.43e-06,1.88e-06
-Smooth ball the size of the cluster (8 nm),1.86e-64,1.22e-03,4.23e-04
-2402.17844 formula: nucleus x spread^2,1.40e-59,1.61e-08,5.59e-09
-2203.01982 volume: size^2 x spread,6.02e-66,3.76e-02,1.30e-02
-2511.10738 formula as printed: spread^3,1.06e-67,2.15e+00,7.44e-01
-"2511.10738 volume, action's factors: spread^3",2.18e-68,1.04e+01,3.60e+00
+reading,"noise needed / LIGO ceiling, uniform prior",log-uniform prior
+nuclei,1.23e+17,3.55e+17
+any,640,1.85e+03
+ball,677,1.95e+03
+v2022,23.4,67.6
+v2024,8.67e+07,2.5e+08
+v2025_action,0.0897,0.259
+v2025_tensor,0.652,1.88
+v2025_scalar,0.163,0.47

@@ -1,0 +1,227 @@
+"""The headline number. How far do the sodium clusters (2507.21211) and LIGO contradict each other,
+whatever the arrangement of mass inside the cluster?
+
+Theorem (proof in paper/note.tex). Let a rigid body have mass density m >= 0, total mass M, kept
+inside a ball of radius R and volume V. If the two paths are s > 2R apart, the copies don't touch, so
+    int (m(x) - m(x-s))^2 d^3x = 2 int m^2 >= 2 M^2/V        (Cauchy-Schwarz).
+When they're closer than that the integral is at least zero. So over a flight in which the gap
+rises evenly from 0 to s_max and falls back, the loss exponent is at least
+    2 K a (M^2/V) T (1 - 2R/s_max),    a = alpha - beta >= (2/3) alpha.
+A uniform ball does slightly better than this because it also loses contrast while the copies overlap.
+
+The body need not be rigid. While the copies are apart the loss acts on the left and the right of
+the state separately, each time by at least exp(-K a (M^2/V) dt), whatever the parts are doing.
+
+Averages: the published allowed loss is one number for the whole beam. So we ask for the alpha at which
+the beam-averaged fringe falls as much as it does at the experiment's own 95% limit."""
+import csv, os
+import numpy as np
+from scipy.optimize import brentq
+from scipy.special import jv, sici, spherical_jn
+import interference as si
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RHO = si.RHO                    # kg/m^3, the density the experiment's supplement uses (sec. 1.3)
+H0_LVK = 67.9e3/3.0856776e22    # 2608.23477 and 2605.05375 define Omega with 67.9 km/s/Mpc
+eps0, lamL = 8.8541878e-12, 266e-9
+
+
+def radius(M, rho=RHO): return (3*M/(4*np.pi*rho))**(1/3)
+
+
+def ceiling(om25, published=True):
+    """LIGO's ceiling on 1/alpha. published: eq. tensorbound of 2605.05375 (constant friction).
+    Otherwise the same source over the real expansion history (cutoffs.ligo's integral)."""
+    pre = 12*np.pi**2 if published else 6*np.pi**2/si.ligo(1.)[1]
+    return pre*om25*(H0_LVK/(2*np.pi*25))**3
+
+
+def per_alpha(M, v, rho=RHO, how="any", R=None):
+    """Loss exponent per unit alpha. how='any': the theorem. 'ball': uniform ball."""
+    R = radius(M, rho) if R is None else R
+    dens = M/(4/3*np.pi*R**3); s = si.h/(M*v)*si.L/si.d; y = 2*R/s
+    gone = 1 - y if how == "any" else 1 - 3/8*y    # a ball's overlap 1 - 1.5t + .5t^3 averages 3/8
+    return 2*si.K*(2/3)*dens*M*(2*si.L/v)*gone
+
+
+_z = np.linspace(1e-6, 10, 4001)
+def allowed(M, v, rho=RHO, tau=2.84e15, width=10e-9):
+    """The experiment's R_l exponent (Methods, 'Macroscopicity assessment') at its 95% limit."""
+    R = radius(M, rho); LT = M*v*si.d**2/si.h
+    I = np.trapezoid(np.exp(-_z**2/2)*spherical_jn(1, R/width*_z)**2*si.f(si.d/width*si.L/LT*_z), _z)
+    return 2*np.sqrt(2/np.pi)*(3*si.hbar*M/(R*si.hbar/width*si.me))**2*si.L/(v*tau)*I
+
+
+def fringe(M, v, P=(62e-3, 15.2e-3, 68e-3), wy=(620e-6, 575e-6, 575e-6)):
+    """S_1 and S_0 of the quantum model in the paper's Methods, with its powers and beam heights."""
+    kDa = M/si.u/1e3; xi = si.L/(M*v*si.d**2/si.h)
+    n0 = [8*(.537*kDa - 1.5)*1e-20*p*lamL/(np.sqrt(2*np.pi)*si.h*si.C*w*v) for p, w in zip(P, wy)]
+    pol = -4*np.pi*eps0*4.5e-30*M/si.MN
+    phi = np.sqrt(8/np.pi)*pol*P[1]/(si.hbar*si.C*eps0*wy[1]*v)
+    def B(n, x, n0, phi):
+        co, io = phi*np.sin(np.pi*x), n0/2*np.cos(np.pi*x); q = complex(co**2 - io**2)
+        return np.exp(-n0/2)*(((co - io)/(co + io) + 0j)**(n/2)*jv(n, np.sign(co + io)*np.sqrt(q))).real
+    one = B(1, 0, n0[0], 0.)*B(2, xi, n0[1], phi)*B(1, 0, n0[2], 0.)
+    return one, B(0, 0, n0[0], 0.)*B(0, 0, n0[1], phi)*B(0, 0, n0[2], 0.)
+
+
+def factor(how="any", om25=7.5e-10, published=True, rho=RHO, weight="fringe",
+           masses=(143., 197.), vmean=160., vsd=10., eps_width=10e-9):
+    """Least 1/alpha the clusters need, over LIGO's ceiling. Above 1 is a contradiction."""
+    M = np.linspace(*masses, 13)*1e3*si.u if masses[0] < masses[1] else np.array([masses[0]])*1e3*si.u
+    x = np.linspace(-2.5, 2.5, 11) if vsd else np.array([0.])
+    w, e, k = [], [], []
+    for m in M:
+        for t in x:
+            v = vmean + vsd*t
+            w.append(np.exp(-t*t/2)*(abs(fringe(m, v)[0]) if weight == "fringe" else 1))
+            e.append(allowed(m, v, rho, width=eps_width)); k.append(per_alpha(m, v, rho, how))
+    w, e, k = map(np.array, (w, e, k)); w /= w.sum()
+    left = (w*np.exp(-e)).sum()                                 # fringe left at the experiment's limit
+    alpha = brentq(lambda la: (w*np.exp(-k*np.exp(la))).sum() - left, np.log(1e55), np.log(1e75))
+    return 1/np.exp(alpha)/ceiling(om25, published)
+
+
+def cases():
+    one = dict(masses=(172., 172.), vsd=0.)
+    return [
+        ("any mass inside the cluster, beam average", factor()),
+        ("the same, log-uniform prior", factor(om25=2.6e-10)),
+        ("uniform ball, beam average", factor("ball")),
+        ("any mass, mean cluster only", factor(**one)),
+        ("any mass, flat weights", factor(weight="flat")),
+        ("any mass, all clusters 143 kDa", factor(masses=(143., 143.))),
+        ("any mass, all clusters 197 kDa", factor(masses=(197., 197.))),
+        ("any mass, speed 5% faster", factor(vmean=168.)),
+        ("any mass, density 5% lower", factor(rho=.95*RHO)),
+        ("any mass, LIGO ceiling with the real expansion history", factor(published=False)),
+        ("any mass, full positivity (beta <= alpha/4)", 9/8*factor()),
+        ("all choices that lower it at once", factor(masses=(197., 197.), rho=.95*RHO)),
+        ("all choices that raise it at once", 9/8*factor(masses=(143., 143.), rho=1.05*RHO, published=False)),
+    ]
+
+
+def window_rows():
+    """The authors' three volumes for the mean cluster (rows of the paper's table), and nuclei.
+    'any' and 'ball' use the beam average above. Each entry: least 1/alpha over LIGO's uniform ceiling."""
+    e, R = allowed(si.M, si.V), radius(si.M); up = ceiling(7.5e-10); d = si.d
+    lit = lambda vol: 2*si.GN**2*si.N**(2/3)*si.M**2*si.T/(e*si.C**3*vol)   # footnote, exactly as printed
+    return dict(nuclei=si.floor(si.points(si.SN), e)/up, any=factor(), ball=factor("ball"),
+                v2022=si.two_blobs((2*R)**2*d, e)/up, v2024=lit(1e-15*d*d)/up,
+                v2025_action=si.two_blobs(d**3, e)/up,
+                v2025_tensor=lit(d**3)/up, v2025_scalar=lit(d**3)/up/4)
+
+
+def next_run(mass=1e6, speed=25.):
+    """1 MDa at 25 m/s with the same allowed loss as the 2025 run: the spread-cubed reading and the
+    theorem, over LIGO's ceiling. Then the loss exponent at LIGO's ceiling in each."""
+    M, e, up = mass*si.u, allowed(si.M, si.V), ceiling(7.5e-10); T = 2*si.L/speed
+    return (si.two_blobs(si.d**3, e, mass=M, t=T)/up, per_alpha(M, speed)/e/up,
+            si.two_blobs(si.d**3, 1., mass=M, t=T)/up, per_alpha(M, speed)/up)
+
+
+def overlap_check(R=1., smax=26.):
+    """Second method for the flight averages: brute-force sums on a grid for the ball."""
+    s = np.linspace(0, smax, 200001); y = np.minimum(s/(2*R), 1)
+    return np.trapezoid(1.5*y - .5*y**3, s)/smax, 1 - 3/8*2*R/smax, np.mean(s > 2*R), 1 - 2*R/smax
+
+
+def blur(om25=7.5e-10):
+    """Gaussian blur at which the uniform mean cluster just meets LIGO's ceiling."""
+    e, up, R = allowed(si.M, si.V), ceiling(om25), radius(si.M)
+    return brentq(lambda r: si.floor(si.ball(r, R=R), e)/up - 1, 1e-9, 1e-6)
+
+
+def no_model(vis, err, masses, fastest):
+    """Uses no interference model at all. The first harmonic of a non-negative signal has contrast
+    2|S1|/S0 <= 2, so some cluster in the beam keeps at least (vis - 2 err)/2 of it. Returns the
+    most loss allowed, the least loss the theorem gives at LIGO's ceiling for any cluster in the
+    mass range up to the fastest speed, and their ratio."""
+    m = np.linspace(*masses, 601)*si.u; most = -np.log((vis - 2*err)/2)
+    least = min(per_alpha(x, fastest) for x in m)/ceiling(7.5e-10)
+    return most, least, least/most
+
+
+def step_by_step():
+    """From the first version's 820 to the headline, one change at a time (mean cluster first)."""
+    e, own, pub = allowed(si.M, si.V), ceiling(7.5e-10, False), ceiling(7.5e-10)
+    f = lambda how, R, c: per_alpha(si.M, si.V, how=how, R=R)/e/c
+    first = si.ligo(7.5e-10)[0]
+    return [("first version: 4.0 nm ball, own LIGO ceiling", f("ball", 4e-9, first)),
+            ("density 980 kg/m^3 (radius 4.1 nm)", f("ball", None, first)),
+            ("LIGO ceiling as published in 2605.05375", f("ball", None, pub)),
+            ("any mass, not just a ball", f("any", None, pub)),
+            ("averaged over the beam", factor())]
+
+
+def internal_motion(n=12, t=1., seed=2):
+    """Small test of the last step of the proof. n internal arrangements with random densities in a
+    fixed volume and a random Hamiltonian; two branches far apart. Returns the trace norm of the
+    off-diagonal block and the bound exp(-2 M^2/V t)."""
+    from scipy.linalg import expm
+    r = np.random.default_rng(seed); m = r.exponential(1, (n, 400)); m /= m.mean(1, keepdims=True)
+    N = np.diag((m**2).mean(1))                                  # int m^2 in units of M^2/V
+    H = r.standard_normal((n, n)); H = 5*(H + H.T)
+    left, right = expm((-1j*H - N)*t), expm((1j*H - N)*t)
+    psi = r.standard_normal(n) + 1j*r.standard_normal(n); psi /= np.linalg.norm(psi)
+    return np.linalg.svd(left @ np.outer(psi, psi.conj()) @ right, compute_uv=False).sum(), np.exp(-2*t)
+
+
+def table():
+    rows = cases()
+    with open(os.path.join(HERE, "../bound.csv"), "w") as fh:
+        w = csv.writer(fh); w.writerow(["case", "contradiction_factor"]); w.writerows((c, "%.0f" % f) for c, f in rows)
+    with open(os.path.join(HERE, "../window.csv"), "w") as fh:
+        w = csv.writer(fh); w.writerow(["reading", "noise needed / LIGO ceiling, uniform prior", "log-uniform prior"])
+        w.writerows((c, "%.3g" % x, "%.3g" % (x*7.5/2.6)) for c, x in window_rows().items())
+    return rows
+
+
+def figure():
+    import matplotlib; matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    plt.rcParams.update({"font.family": "sans-serif", "mathtext.fontset": "dejavusans"})
+    ink, teal, rust = "#173348", "#006B6B", "#A33F19"
+    r = window_rows()
+    rows = [("Mass in the nuclei (the action, as written)", r["nuclei"], r["nuclei"]),
+            ("Any mass kept inside the cluster (our bound)", r["any"], r["any"]),
+            ("2024 rule: nucleus \u00d7 spread \u00d7 spread", r["v2024"], r["v2024"]),
+            ("2022 volume: size \u00d7 size \u00d7 spread", r["v2022"], r["v2022"]),
+            ("2025 rule as printed: spread cubed", r["v2025_scalar"], r["v2025_tensor"]),
+            ("2025 volume with the action's factors", r["v2025_action"], r["v2025_action"])]
+    fig, ax = plt.subplots(figsize=(8.4, 3.7), dpi=170)
+    ax.axvspan(1e-4, 1, color=teal, alpha=.09, lw=0); ax.axvline(1, color=ink, lw=1.2)
+    ax.axvline(2.6/7.5, color=ink, lw=1, ls=(0, (3, 2)))
+    for i, (name, a, b) in enumerate(rows[::-1]):
+        c = rust if a > 1 else teal
+        ax.plot([a, 1e20], [i, i], color=c, lw=1.2, alpha=.3)
+        if b > a: ax.plot([a, b], [i, i], color=c, lw=6, solid_capstyle="round")
+        else: ax.plot(a, i, "o" if a <= 1 else "s", color=c, ms=7)
+        e = int(np.floor(np.log10(b)))
+        t = ("%.2f to %.2f" % (a, b)) if b > a else ("%.2f" % a if a < 1 else "%.0f" % (float("%.2g" % a)) if a < 1e4 else r"$%.0f\times10^{%d}$" % (a/10.**e, e))
+        ax.text(b*2.2 if a > 1 else 6e-3 if b > a else a/2.2, i + .2, t, fontsize=8, color=ink, ha="left" if a > 1 else "center")
+    ax.text(.006, 5.62, "LIGO allows", ha="center", fontsize=8.5, color=ink); ax.text(1.5, 5.62, "LIGO forbids", fontsize=8.5, color=ink)
+    ax.set_xscale("log"); ax.set_xlim(1e-4, 1e20); ax.set_ylim(-.5, 6)
+    ax.set_yticks(range(6)); ax.set_yticklabels([x[0] for x in rows[::-1]], fontsize=8.5, color=ink)
+    ax.set_xlabel("Least noise the sodium fringes need, divided by the most LIGO allows", fontsize=9, color=ink)
+    for k in ("top", "right", "left"): ax.spines[k].set_visible(False)
+    ax.tick_params(axis="y", length=0); ax.tick_params(axis="x", labelsize=8, colors=ink)
+    fig.tight_layout()
+    fig.savefig(os.path.join(HERE, "../paper/window.pdf"), metadata={"CreationDate": None}); fig.savefig(os.path.join(HERE, "../window.png")); plt.close(fig)
+
+
+if __name__ == "__main__":
+    print("radius %.3g nm, gap %.3g nm, allowed loss %.4f" % (radius(si.M)*1e9, si.SMAX*1e9, allowed(si.M, si.V)))
+    print("LIGO ceilings, published formula:", ceiling(7.5e-10), ceiling(2.6e-10), " own:", ceiling(7.5e-10, False), ceiling(2.6e-10, False))
+    for p in (5e-3, 10e-3, 15.2e-3, 25e-3, 50e-3):
+        a = [fringe(m*1e3*si.u, v, (62e-3, p, 68e-3)) for m in np.linspace(143, 197, 9) for v in np.linspace(145, 175, 7)]
+        print("G2 power %.1f mW: model visibility %.3f" % (p*1e3, 2*abs(sum(x[0] for x in a))/sum(x[1] for x in a)))
+    for c, x in table(): print("%-58s %.0f" % (c, x))
+    for c, x in window_rows().items(): print("%-14s needs/ceiling %.3g   ceiling/needs %.3g   log-uniform %.3g" % (c, x, 1/x, 2.6/7.5/x))
+    print("next run:", next_run(), " blur (m), two priors:", blur(), blur(2.6e-10))
+    print("overlap averages:", overlap_check())
+    print("no interference model (allowed, predicted, ratio): 2025 run", no_model(.10, .01, (143e3, 197e3), 180.))
+    print("                                  0.4 to 1 MDa fringes", no_model(.66, .09, (4e5, 1e6), 170.))
+    for c, x in step_by_step(): print("  %-50s %.0f" % (c, x))
+    print("internal motion: block norm, bound:", internal_motion())
+    figure()
