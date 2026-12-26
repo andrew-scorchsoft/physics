@@ -1,0 +1,23 @@
+  zero (-25.384041310112806+3.79522481694399j) rest-frame rate 0.3755983314406442
+L 3 b [  1.633 -14.697  26.128 -13.064] a -1.633 sum b^2 1072.0 int tau G^2 1252291659.28529
+  IND sharp rate of rms: 1.9067839795377248
+  eps 1: rms rate (nonlocal units) 0.8786  asymptotic sqrt 102426.4325 | per discreteness length 0.8786
+  eps 0.3: rms rate (nonlocal units) 0.6056  asymptotic sqrt 56101.2676 | per discreteness length 0.4482
+  eps 0.1: rms rate (nonlocal units) 0.4375  asymptotic sqrt 32390.0819 | per discreteness length 0.2460
+  eps 0.05: rms rate (nonlocal units) nan  asymptotic sqrt 22903.2466 | per discreteness length nan
+  eps 0.03: rms rate (nonlocal units) nan  asymptotic sqrt 17740.7785 | per discreteness length nan
+  eps 0.01: rms rate (nonlocal units) nan  asymptotic sqrt 10242.6432 | per discreteness length nan
+  eps 0.001: rms rate (nonlocal units) nan  asymptotic sqrt 3239.0082 | per discreteness length nan
+  eps 0.0001: rms rate (nonlocal units) nan  asymptotic sqrt 1024.2643 | per discreteness length nan
+  eps 1e-06: rms rate (nonlocal units) nan  asymptotic sqrt 102.4264 | per discreteness length nan
+L 5 b [   1.595  -19.2     64.044 -107.675   93.897  -32.66 ] a -1.5182 sum b^2 25950.2 int tau G^2 0.22865550823951836
+  IND sharp rate of rms: 2.412303367723597
+  eps 1: rms rate (nonlocal units) 0.8377  asymptotic sqrt 1.2867 | per discreteness length 0.8377
+  eps 0.3: rms rate (nonlocal units) 0.5379  asymptotic sqrt 0.7048 | per discreteness length 0.3981
+  eps 0.1: rms rate (nonlocal units) 0.3465  asymptotic sqrt 0.4069 | per discreteness length 0.1949
+  eps 0.05: rms rate (nonlocal units) 0.2578  asymptotic sqrt 0.2877 | per discreteness length 0.1219
+  eps 0.03: rms rate (nonlocal units) 0.2055  asymptotic sqrt 0.2229 | per discreteness length 0.0855
+  eps 0.01: rms rate (nonlocal units) 0.1237  asymptotic sqrt 0.1287 | per discreteness length 0.0391
+  eps 0.001: rms rate (nonlocal units) 0.0404  asymptotic sqrt 0.0407 | per discreteness length 0.0072
+  eps 0.0001: rms rate (nonlocal units) 0.0129  asymptotic sqrt 0.0129 | per discreteness length 0.0013
+  eps 1e-06: rms rate (nonlocal units) 0.0013  asymptotic sqrt 0.0013 | per discreteness length 0.0000
