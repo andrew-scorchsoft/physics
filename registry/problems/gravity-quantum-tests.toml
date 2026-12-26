@@ -18,6 +18,9 @@ looked = "2026-12-26"
 context = "can be used as a guiding principle to identify the scale and the type of deviations from local Lorentz symmetry"
 latest = []
 flag = "Two questions in one: a theory derivation and a data test"
+scores = [4, 1, 2, 3, 3, 2, 2]
+scorers = 1
+score_note = "Important if answerable, but no quantum gravity theory gives a firm scale to derive."
 
 [[problem]]
 id = "Q0025"
@@ -35,6 +38,9 @@ state_note = "1305.3153 derives a scale-invariant primordial spectrum from two d
 looked = "2026-12-26"
 latest = ["1305.3153", "1503.08794"]
 flag = "The partial answers are older than the source"
+scores = [4, 2, 2, 3, 3, 3, 4]
+scorers = 1
+score_note = "Links quantum gravity to observation, but predictions so far rest on assumed dispersion relations."
 
 [[problem]]
 id = "Q0277"
@@ -51,6 +57,9 @@ state = "partly"
 state_note = "1802.01326 gives a semi-analytic formula for real metals said to hold at all separations. It needs the ball to be much larger than about a micrometre, so tiny balls are not covered, and no error bound is proved."
 looked = "2026-12-26"
 latest = ["1802.01326", "2205.10819"]
+scores = [2, 4, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: numerical scattering-matrix Casimir energies for small dielectric spheres, then fit and bound an interpolating formula."
 
 [[problem]]
 id = "Q0278"
@@ -68,6 +77,9 @@ state_note = "Searched for shielded entanglement designs that tolerate placement
 looked = "2026-12-26"
 context = "the dominant non-gravitational couplings arise from Casimir interactions of the particles with the shield"
 latest = ["2611.05044"]
+scores = [3, 4, 3, 2, 5, 3, 4]
+scorers = 1
+score_note = "First calculation: numerical optimisation of geometry and pulse sequence against Casimir and placement errors. Useful to experiments testing quantum gravity."
 
 [[problem]]
 id = "Q0279"
@@ -85,6 +97,9 @@ state_note = "Searched nuclear clocks and gravity tests. 2610.38832 studies thor
 looked = "2026-12-26"
 context = "Table compares this requirement for candidate nuclear clock systems"
 latest = ["2610.38832", "2508.17538", "2606.11048"]
+scores = [2, 5, 4, 2, 5, 5, 4]
+scorers = 1
+score_note = "First calculation: filter public nuclear data tables for long-lived, drivable, well-shielded isomers and estimate coherence. Direct help for experiment design."
 
 [[problem]]
 id = "Q0285"
@@ -102,6 +117,9 @@ state_note = "2203.01332 classifies every memoryless rule linking classical and 
 looked = "2026-12-26"
 context = "requiring consistency with principles of general relativity and the correct classical limit puts tight constraints on the possible choices of stress-energy tensors"
 latest = ["2203.01332", "2301.10261"]
+scores = [5, 2, 4, 4, 3, 3.5, 4]
+scorers = 4
+score_note = "A classification would show whether gravity can stay classical. Known no-go theorems help, but full general relativity makes the proof hard."
 
 [[problem]]
 id = "Q0286"
@@ -119,6 +137,9 @@ state_note = "2611.31247 and 2611.24227 propose causal collapse rules with class
 looked = "2026-12-26"
 context = "not based on any elaborate model for wave function collapse but rather on ad-hoc expectations"
 latest = ["2611.31247", "2611.24227", "2402.17024"]
+scores = [4, 2, 4, 4, 3, 4, 4]
+scorers = 1
+score_note = "Decides whether gravity can stay classical. Checking two unreviewed proposals is feasible; a full law or no-go isn't."
 
 [[problem]]
 id = "Q0290"
@@ -136,6 +157,9 @@ state_note = "2611.07447 says single gravitons could be detected, but 2308.12988
 looked = "2026-12-26"
 context_after = "the enormous number of occupations of typical gravitational wave backgrounds renders individual gravitons effectively unobservable"
 latest = ["2611.07447", "2308.12988", "2607.27313", "2608.08803"]
+scores = [4, 1, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Deep test of quantum gravity's observability, but a theorem covering all detectors has no clear starting point."
 
 [[problem]]
 id = "Q0291"
@@ -153,6 +177,9 @@ state_note = "2607.20107 solves graviton to sound conversion in a resonant bar, 
 looked = "2026-12-26"
 context = "It would also be intriguing to explore analogous processes involving magnons or phonons"
 latest = ["2607.20107", "1903.04843"]
+scores = [2, 4, 3.5, 2, 3, 3, 3]
+scorers = 4
+score_note = "First calculation: put published phonon, magnon and photon conversion rates on one footing and add losses. Doable, though detection stays remote."
 
 [[problem]]
 id = "Q0292"
@@ -170,6 +197,9 @@ state_note = "2607.20867 gives an exact squeezed-wave result for a mass in two p
 looked = "2026-12-26"
 context = "the squeezing angle of the gravitational wave affects the decoherence rate"
 latest = ["2607.20867"]
+scores = [1, 4, 3, 1, 2, 3, 2]
+scorers = 1
+score_note = "First calculation: numerically exact spin state under squeezed waves. Likely just a failure of the approximation, as a related case shows."
 
 [[problem]]
 id = "Q0293"
@@ -186,6 +216,9 @@ state = "open"
 state_note = "Searched the equivalence principle together with decoherence by gravitational waves. 2108.08438 tests the principle through a phase, not a rate. We found no calculation comparing two different quantum systems."
 looked = "2026-12-26"
 latest = ["2108.08438"]
+scores = [2, 3, 3, 2, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: apply the standard influence functional to two systems, such as a mass pair and an atom."
 
 [[problem]]
 id = "Q0294"
@@ -202,6 +235,9 @@ state = "partly"
 state_note = "1911.02018 and 2205.01799 argue that jitters grow with the length measured and give an estimated size. The argument is heuristic and debated. We found no accepted derivation of both strength and timing."
 looked = "2026-12-26"
 latest = ["1911.02018", "2205.01799", "2411.13523"]
+scores = [4, 2, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "A firm predicted number would focus experiments, but no theory gives one without heuristic guesses."
 
 [[problem]]
 id = "Q0295"
@@ -219,6 +255,9 @@ state_note = "2608.06121 derives a master equation to leading order in gravity a
 looked = "2026-12-26"
 context = "in the high temperature Markovian case"
 latest = ["2608.06121", "2512.01590"]
+scores = [2, 4, 4, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: integrate the memory equation numerically at low temperature and check with a second method."
 
 [[problem]]
 id = "Q0296"
@@ -235,6 +274,9 @@ state = "open"
 state_note = "Searched gravitational decoherence with internal parts and a second environment. 2609.08584 treats the gravitational bath alone. We found no solvable model with both kinds of surroundings."
 looked = "2026-12-26"
 latest = ["2609.08584", "2602.22517"]
+scores = [2, 4, 4, 1, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: solve a linear model with both baths and compare rates. Easy, asked in passing."
 
 [[problem]]
 id = "Q0297"
@@ -251,6 +293,9 @@ state = "partly"
 state_note = "Horizons, including expanding-universe ones, destroy superpositions (2301.00026, 2501.00213). 2607.18407 finds the rate in anti-de Sitter space, with some coherence returning. None treats the source's composite object in both settings."
 looked = "2026-12-26"
 latest = ["2301.00026", "2501.00213", "2607.18407"]
+scores = [2, 4, 4, 1, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: put the known noise formula into Schwarzschild and expanding backgrounds. Routine and asked in passing."
 
 [[problem]]
 id = "Q0298"
@@ -268,6 +313,9 @@ state_note = "2403.03106 derives neutrino decoherence from a gravitational wave 
 looked = "2026-12-26"
 context_after = "one could study how (amplified) graviton-induced decoherence affects neutrino oscillations"
 latest = ["2403.03106", "2610.14144", "2405.05000"]
+scores = [3, 3, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: extend the known noise rate to fast particles and compare with neutrino telescope limits."
 
 [[problem]]
 id = "Q0299"
@@ -285,6 +333,9 @@ state_note = "2607.20867 already does a finite-time calculation with a smooth pa
 looked = "2026-12-26"
 context_after = "Its applicability requires the phase coarse graining to remain valid near"
 latest = ["2607.20867", "2609.08584"]
+scores = [2, 4, 4, 1, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: redo the finite-time rate for other time histories. A recent paper did the main case."
 
 [[problem]]
 id = "Q0305"
@@ -302,6 +353,9 @@ state_note = "1404.0624 derives the centre-of-mass equation for many particles, 
 looked = "2026-12-26"
 context = "providing a natural route toward classical localization in many-body contexts"
 latest = ["1404.0624"]
+scores = [3, 4, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: many-particle mean-field stability analysis giving critical mass and settling time, then small numerical simulations."
 
 [[problem]]
 id = "Q0310"
@@ -319,6 +373,9 @@ state_note = "Searched thermal graviton baths, moving frames and decoherence. 19
 looked = "2026-12-26"
 context = "Lorentz invariance has been broken by gauge-fixing prior to quantization"
 latest = ["1911.10207", "2606.09344"]
+scores = [3, 4, 4, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: boost a thermal graviton spectrum and recompute the noise rate for a moving mass."
 
 [[problem]]
 id = "Q0311"
@@ -336,6 +393,9 @@ state_note = "2605.12955 derives a decoherence rate for spin-half particles emit
 looked = "2026-12-26"
 context = "their gravitational interactions do not involve derivatives of the metric"
 latest = ["2605.12955"]
+scores = [3, 3, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: derive the noise equation for a Dirac field in weak gravity and take the slow limit."
 
 [[problem]]
 id = "Q0935"

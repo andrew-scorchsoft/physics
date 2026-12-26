@@ -16,6 +16,9 @@ state = "partly"
 state_note = "2603.25503 tests three ways of writing quantum Bell causality for growing causal sets. The two natural ones force the operators to commute, and a third gives only partial constraints. No condition that all relativistic quantum theory obeys was found."
 looked = "2026-12-26"
 latest = ["2603.25503"]
+scores = [3, 2, 3, 3, 3, 4, 5]
+scorers = 1
+score_note = "Needed for quantum causal sets, but twenty years of attempts found only conditions that are too strong or too weak."
 
 [[problem]]
 id = "Q0300"
@@ -34,6 +37,9 @@ looked = "2026-12-26"
 context = "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water"
 latest = ["1604.05932"]
 flag = "Partly a philosophical question"
+scores = [2, 1, 2, 3, 4, 2, 2]
+scorers = 1
+score_note = "Partly philosophical; universality theorems cover only classes that exclude unknown quantum gravity."
 
 [[problem]]
 id = "Q0306"
@@ -50,6 +56,9 @@ state = "open"
 state_note = "Many derivations exist, all contested. 2603.06211 argues that additivity is an indispensable assumption in five major derivations, including the many-worlds one. No agreed assumption-free derivation was found."
 looked = "2026-12-26"
 latest = ["2603.06211", "2504.06495", "1405.7907"]
+scores = [3, 1, 2, 5, 4, 1, 2]
+scorers = 1
+score_note = "A very old interpretation dispute; people will not agree on which assumptions are innocent."
 
 [[problem]]
 id = "Q0307"
@@ -66,6 +75,9 @@ state = "partly"
 state_note = "2605.29374 constructs candidate noise correlators from trace dynamics that avoid present limits, but says itself that it is conditional and not a parameter-free derivation. No derivation from known physics was found."
 looked = "2026-12-26"
 latest = ["2605.29374", "2610.10569"]
+scores = [3, 2, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "A derivation from known physics needs a new idea; comparing candidates with limits is easy but done."
 
 [[problem]]
 id = "Q0308"
@@ -82,6 +94,9 @@ state = "partly"
 state_note = "Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found."
 looked = "2026-12-26"
 latest = ["2507.06954", "2610.10980", "2012.02627", "2506.07959"]
+scores = [2, 2, 4, 4, 3, 3, 4]
+scorers = 1
+score_note = "A free or simple interacting grid model can be tested, but the relativistic limit is contested."
 
 [[problem]]
 id = "Q0309"
@@ -99,6 +114,9 @@ state_note = "2609.10571 and 2610.10569 are the latest trace dynamics papers ope
 looked = "2026-12-26"
 context = "fluctuations around equilibrium correspond to stochastic modifications of quantum theory"
 latest = ["2609.10571", "2610.10569"]
+scores = [2, 1, 3, 2, 2, 2, 2]
+scorers = 1
+score_note = "Belongs to one speculative theory, with no agreed starting calculation."
 
 [[problem]]
 id = "Q0503"
@@ -116,6 +134,9 @@ state_note = "Searched for Born-rule violation in neutrino and quark data. Only 
 looked = "2026-12-26"
 context = "All of the cited anomalies involve weak interactions"
 latest = ["2612.40078"]
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "A speculative idea that nobody else asks about, with weak data support."
 
 [[problem]]
 id = "Q0608"
@@ -134,6 +155,9 @@ looked = "2026-12-26"
 context_after = "CMB maps bring information about a measurement that had to take place in the early Universe"
 latest = []
 flag = "Partly a question of interpretation, so it may not be settleable by data."
+scores = [3, 1, 2, 5, 4, 1, 2]
+scorers = 1
+score_note = "Mostly an interpretation question with rival accounts that may never be separated by data."
 
 [[problem]]
 id = "Q0721"
@@ -151,6 +175,9 @@ state_note = "Searched for links between coarse-grained and six-level limits and
 looked = "2026-12-26"
 context = "since the systems of even dimension behave like the continuous ones"
 latest = ["2611.06917"]
+scores = [1, 2, 3, 2, 4, 3, 2]
+scorers = 1
+score_note = "A bridge between two results that may have no common cause, with little at stake for physics."
 
 [[problem]]
 id = "Q0729"
@@ -167,6 +194,9 @@ state = "open"
 state_note = "Searched for detector-based derivations of relativistic spin. A 2012 paper derives one for Stern-Gerlach magnets (1208.6434), but no agreement or test that separates the rival formulas was found."
 looked = "2026-12-26"
 latest = ["1208.6434", "2406.04402"]
+scores = [2, 3, 3, 4, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: model a relativistic Stern-Gerlach measurement of an entangled pair. People may dispute the detector model."
 
 [[problem]]
 id = "Q0732"
@@ -184,6 +214,10 @@ state_note = "2607.27757 proves ordinary measurements suffice for all qubit pair
 looked = "2026-12-26"
 context = "the existence of an LHS model for all projective measurements implies the existence of one for all POVMs"
 latest = ["2607.27757", "2612.03902"]
+scores = [1, 3, 5, 3, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: semidefinite search over two-qubit states for a gap between ordinary and general measurements. Abstract."
+race = true
 
 [[problem]]
 id = "Q0733"
@@ -217,6 +251,9 @@ state = "open"
 state_note = "Searched for the share of nonlocal states that CHSH misses. The source (2612.28059) found none in its sample and left about 10% of states undecided. No better bounds found."
 looked = "2026-12-26"
 latest = ["2612.28059"]
+scores = [2, 4, 4, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: sample two-qubit states and optimise tests with more settings plus local-model checks."
 
 [[problem]]
 id = "Q0735"
@@ -267,6 +304,9 @@ state = "open"
 state_note = "Searched for exact no-signalling limits in the triangle. Only outer bounds and a conjecture for the classical symmetric set were found (2503.16654). No exact no-signalling set or impossibility proof."
 looked = "2026-12-26"
 latest = ["2503.16654", "2305.03745"]
+scores = [2, 2, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "A known hard problem with only outer bounds; a loop network may have no finite description."
 
 [[problem]]
 id = "Q0738"
@@ -283,6 +323,9 @@ state = "partly"
 state_note = "2508.14421 shows incompatible measurements in every dimension give nonlocality when the inputs are quantum states. For ordinary Bell tests beyond qubits, no proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2508.14421", "2403.10564"]
+scores = [2, 2, 4, 2, 2, 3, 3]
+scorers = 1
+score_note = "All-dimensions proof is tied to the famous bound-entanglement question. Special measurement families are the only reachable part."
 
 [[problem]]
 id = "Q0739"
@@ -300,6 +343,10 @@ state_note = "Searched for explicit states, including GHZ and Dicke states, that
 looked = "2026-12-26"
 context_after = "Can they be restricted to specific known families of states, such as GHZ states or Dicke states?"
 latest = ["2403.10564"]
+scores = [1, 4, 5, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: test GHZ and Dicke states on nearly compatible qubit measurements and look for a failure."
+race = true
 
 [[problem]]
 id = "Q0740"
@@ -316,6 +363,10 @@ state = "partly"
 state_note = "One class is settled: faces where one party has two settings with two and any number of outcomes are all violated by two qubits (2612.25647, recent preprint). The general two-party case isn't proved."
 looked = "2026-12-26"
 latest = ["2612.25647", "2004.07673"]
+scores = [2, 3, 5, 4, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: enumerate facets of larger two-party polytopes and test quantum violation numerically for a counterexample."
+race = true
 
 [[problem]]
 id = "Q0741"
@@ -334,6 +385,10 @@ looked = "2026-12-26"
 context = "extended the result of Werner to the most general (non-sequential) quantum measurements"
 latest = ["2612.41286", "2612.28059"]
 flag = "Now equals finding Grothendieck's constant of order three."
+scores = [1, 2, 5, 4, 3, 3, 4]
+scorers = 1
+score_note = "Threshold now equals a Grothendieck constant of order three, so only bound tightening by polytope search remains."
+race = true
 
 [[problem]]
 id = "Q0742"
@@ -350,6 +405,10 @@ state = "partly"
 state_note = "Two independent December 2026 preprints prove it for every distillable state, which covers all entangled qubit pairs (2612.24527, 2612.26335). Bound entangled states are still not covered."
 looked = "2026-12-26"
 latest = ["2612.24527", "2612.26335"]
+scores = [2, 2, 4, 5, 1, 2, 3]
+scorers = 1
+score_note = "December 2026 papers did most of it. The rest hangs on bound entanglement, which is very hard."
+race = true
 
 [[problem]]
 id = "Q0743"
@@ -366,6 +425,10 @@ state = "partly"
 state_note = "The exact value is unknown, but 2026 preprints narrowed the bounds: at least 6 pi/11, about 1.7136 (2608.11195), and at most about 1.7799 (2610.24417)."
 looked = "2026-12-26"
 latest = ["2608.11195", "2609.20074", "2610.24417"]
+scores = [1, 3, 5, 4, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: optimise rounding schemes or kernels to tighten the bounds. Exact value is unlikely and fundamental physics gains little."
+race = true
 
 [[problem]]
 id = "Q0744"
@@ -383,6 +446,10 @@ state_note = "Weakly entangled pairs need only one bit, and one three-valued mes
 looked = "2026-12-26"
 context = "A case of particular interest is that of partially entangled qubit states"
 latest = ["2207.12457", "2308.10771"]
+scores = [1, 2, 5, 4, 2, 4, 3]
+scorers = 1
+score_note = "First step is a numerical protocol search, already done by others; an exact proof is still missing."
+race = true
 
 [[problem]]
 id = "Q0745"
@@ -416,6 +483,10 @@ state_note = "Searched for later work on the two norms. The source (2205.12668) 
 looked = "2026-12-26"
 context = "cannot be shown to be equal using a simple chain of inequalities"
 latest = ["2205.12668"]
+scores = [1, 3, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: numerical search over small XOR games for equal norms. Tidy mathematics with little physics at stake."
+race = true
 
 [[problem]]
 id = "Q0752"
@@ -432,6 +503,9 @@ state = "partly"
 state_note = "Small, imperfect frames do behave differently: 2512.19343 finds back-reaction and restricted states, and 2612.29554 finds extra information. Neither says whether a classical relabelling picture can cover them."
 looked = "2026-12-26"
 latest = ["2512.19343", "2612.29554"]
+scores = [1, 2, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "Interpretive question about reference frames; small examples are computable but the disputed meaning is loose."
 
 [[problem]]
 id = "Q0754"
@@ -448,6 +522,9 @@ state = "open"
 state_note = "Searched for ways to build every measurement from relative steps with an imperfect clock. The source (2612.29554) shows sequences give some extra information, but not every case. It's nine days old."
 looked = "2026-12-26"
 latest = ["2612.29554", "2512.19343"]
+scores = [2, 3, 4, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: small finite-dimensional clock model, compute effects reachable by sequences and compare with the algebra."
 
 [[problem]]
 id = "Q0756"
@@ -466,6 +543,9 @@ looked = "2026-12-26"
 context = "they do not find a general unitary relation between the states they reconstruct"
 latest = ["2303.14002", "2508.09540", "2612.27338"]
 flag = "A partial answer is older than the source."
+scores = [2, 3, 4, 1, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: apply the known operational frame-change map to the source's setting."
 
 [[problem]]
 id = "Q0757"
@@ -483,6 +563,9 @@ state_note = "Searched for reusable frames for infinite and relativistic symmetr
 looked = "2026-12-26"
 context_after = "allow for the treatment of unitary representations of non-compact and non-abelian groups"
 latest = ["2612.29838", "2510.26432", "2301.09877"]
+scores = [2, 3, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: bound the damage for large frames of the Lorentz group using known finite proofs."
 
 [[problem]]
 id = "Q0758"
@@ -500,6 +583,9 @@ state_note = "Searched for a thermodynamic version of the low-damage result. 200
 looked = "2026-12-26"
 context = "a quantum reference frame that can implement any unitary transformation to high accuracy on a given system must automatically be"
 latest = ["2006.16290", "2301.09877"]
+scores = [2, 2, 4, 2, 4, 3, 2]
+scorers = 1
+score_note = "Abstract resource-theory proof with no numerical handle."
 
 [[problem]]
 id = "Q0759"
@@ -516,6 +602,10 @@ state = "open"
 state_note = "Searched for smaller sets and better bounds in three dimensions. The lower limit of 25 now has a computer-checked proof (2611.35799), but the range up to 31 remains."
 looked = "2026-12-26"
 latest = ["2612.27917", "2611.35799"]
+scores = [1, 2, 5, 3, 5, 4, 4]
+scorers = 1
+score_note = "Exhaustive search from 25 to 31 vectors is beyond four cores; only bound improvements are realistic."
+race = true
 
 [[problem]]
 id = "Q0760"
@@ -532,6 +622,10 @@ state = "open"
 state_note = "Searched for the exact cost for rings of seven or more. Found only a paper on a different entropy measure (2604.23898). The source is from December 2026 and has no follow-up."
 looked = "2026-12-26"
 latest = ["2604.23898"]
+scores = [1, 4, 5, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: numerically minimise the deficit for seven and nine rings, then guess and prove the formula."
+race = true
 
 [[problem]]
 id = "Q0761"
@@ -549,6 +643,10 @@ state_note = "For ordinary directions, 13 is proved smallest in any dimension (1
 looked = "2026-12-26"
 latest = ["1606.01848", "2011.04048", "2506.15071"]
 flag = "The rank-one part was answered before the source."
+scores = [1, 2, 5, 4, 3, 4, 4]
+scorers = 1
+score_note = "A finite but enormous search over measurement graphs. Clean, with little reach into gravity."
+race = true
 
 [[problem]]
 id = "Q0762"
@@ -565,6 +663,10 @@ state = "open"
 state_note = "Searched for explicit graphs with near-linear quantum-to-classical ratios. Found only small-graph and numerical studies, and no family with a proof. The source review (2102.13036) still states it as open."
 looked = "2026-12-26"
 latest = ["2102.13036"]
+scores = [1, 4, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: derandomised products of explicit graphs, checking the ratio of Lovasz number to independence number. Pure combinatorics."
+race = true
 
 [[problem]]
 id = "Q0763"
@@ -598,6 +700,9 @@ state_note = "Searched for arrival and tunnelling times in pilot-wave theory. 24
 looked = "2026-12-26"
 context = "whether some proposed hidden-variable theories predict deviations from quantum mechanics"
 latest = ["2405.04607", "2604.17507"]
+scores = [2, 3, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: simulate particle, clock and detector together and compare arrival times. Including the detector probably forces agreement."
 
 [[problem]]
 id = "Q0765"
@@ -614,6 +719,10 @@ state = "partly"
 state_note = "2209.02670 shows some of these inequalities also test preparation contextuality, and 2605.14395 treats cycle graphs. A proof for every graph wasn't found."
 looked = "2026-12-26"
 latest = ["2209.02670", "2605.14395"]
+scores = [1, 3, 5, 1, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: polytope and semidefinite checks on small graph inequalities for one that cannot be turned. Stays inside foundations."
+race = true
 
 [[problem]]
 id = "Q0766"
@@ -631,6 +740,9 @@ state_note = "Searched for a condition a lab can check. The source itself weaken
 looked = "2026-12-26"
 context = "this condition is not something one can experimentally guarantee"
 latest = ["2409.13024", "2512.10000"]
+scores = [2, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Needs a new conceptual condition, not a calculation, and labs would still have to accept it."
 
 [[problem]]
 id = "Q0767"
@@ -648,6 +760,10 @@ state_note = "Searched for real coordinates for the seven-context set. Found rea
 looked = "2026-12-26"
 latest = ["2603.16988"]
 flag = "Looks small enough for a direct algebra calculation."
+scores = [1, 5, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: exact polynomial equations for the 21 directions over real numbers, solved by algebra or shown impossible."
+race = true
 
 [[problem]]
 id = "Q0770"
@@ -664,6 +780,9 @@ state = "open"
 state_note = "Searched for physical protocols and no-go proofs. The 2026 review (2606.19438) says none of the known realisable processes breaks causal inequalities, and 2502.15579 also calls realisability open."
 looked = "2026-12-26"
 latest = ["2606.19438", "2502.15579"]
+scores = [3, 2, 4, 5, 5, 3, 3]
+scorers = 1
+score_note = "Central in quantum foundations, but what counts as physical is argued over and no principle is agreed."
 
 [[problem]]
 id = "Q0771"
@@ -681,6 +800,9 @@ state_note = "Searched for the three-party loop process in the clock picture. 25
 looked = "2026-12-26"
 context = "for how to describe the reverse Lugano process within our non-causal Page-Wootters framework"
 latest = ["2502.15579", "2606.19438"]
+scores = [2, 4, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: write a three-clock global state for the known loop process, or show numerically that none fits."
 
 [[problem]]
 id = "Q0772"
@@ -697,6 +819,9 @@ state = "open"
 state_note = "Searched for causal inequalities that quantum processes always respect. The 2026 review says several faces are violated but not all are known to be (2606.19438). No proof either way."
 looked = "2026-12-26"
 latest = ["2606.19438", "2403.02749"]
+scores = [2, 4, 5, 2, 5, 5, 4]
+scorers = 1
+score_note = "First calculation: enumerate facets of small causal polytopes and run seesaw optimisation for quantum process violations on each."
 
 [[problem]]
 id = "Q0773"
@@ -713,6 +838,9 @@ state = "open"
 state_note = "Searched for follow-ups on two-way devices. The published source proves it only for up to three settings (2403.02749). A later paper cites it as covering every inequality (2406.18489), but adds no proof."
 looked = "2026-12-26"
 latest = ["2403.02749", "2406.18489"]
+scores = [2, 4, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: linear and semidefinite searches for two labs with four settings. Clean, but abstract."
 
 [[problem]]
 id = "Q0774"
@@ -730,6 +858,10 @@ state_note = "Searched for two-use discrimination of quantum operations. The 202
 looked = "2026-12-26"
 context = "general strategies was found in scenarios involving discrimination of unitary channels using only"
 latest = ["2606.19438"]
+scores = [2, 3, 5, 3, 5, 5, 3]
+scorers = 1
+score_note = "First calculation: semidefinite programs on random small channel sets to hunt for a two-use advantage. Clean yes or no."
+race = true
 
 [[problem]]
 id = "Q0775"
@@ -747,6 +879,9 @@ state_note = "Searched for how the gaps grow with the number of uses. The 2026 r
 looked = "2026-12-26"
 context_after = "the advantage of sequential over parallel strategies and of general over sequential strategies"
 latest = ["2606.19438"]
+scores = [1, 2, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "Asymptotic strategy gaps are semidefinite problems that explode in size; growth proofs need new ideas."
 
 [[problem]]
 id = "Q0780"
@@ -765,6 +900,9 @@ looked = "2026-12-26"
 context = "involves only very few (two) copies of an agent, with the property that the future observations of each copy"
 latest = ["2402.08727"]
 flag = "Partly philosophical, so hard to settle."
+scores = [1, 2, 2, 2, 4, 2, 2]
+scorers = 1
+score_note = "Partly philosophical, so the answer depends on the principles chosen."
 
 [[problem]]
 id = "Q0802"
@@ -781,3 +919,6 @@ state = "partly"
 state_note = "2511.21644 gives a test for which local operations respect causality, using a local scattering matrix. Which update rule applies to general field measurements still depends on the framework chosen."
 looked = "2026-12-26"
 latest = ["2511.21644"]
+scores = [3, 2, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "Foundational for quantum field measurements, but rival frameworks each give their own update rule."

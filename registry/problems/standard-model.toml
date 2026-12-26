@@ -16,6 +16,9 @@ state = "partly"
 state_note = "2402.01615 and 2407.13836 compute the normalisations numerically in heterotic examples, and 2508.13292 explains when terms vanish. We found no general formula covering matter fields."
 looked = "2026-12-26"
 latest = ["2508.13292", "2407.13836", "2402.01615"]
+scores = [3, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "No general formula is in sight. Numerical examples are already being done by strong groups."
 
 [[problem]]
 id = "Q0142"
@@ -32,6 +35,9 @@ state = "open"
 state_note = "Searched for string models with gauge or anomaly mediation, sequestering and all fields fixed. 2309.05752 studies sequestered models. We found no complete model in which either mechanism dominates."
 looked = "2026-12-26"
 latest = ["2309.05752", "0906.3297"]
+scores = [3, 1, 4, 3, 4, 2, 2]
+scorers = 1
+score_note = "Explicit models with every field fixed are beyond current control."
 
 [[problem]]
 id = "Q0322"
@@ -49,6 +55,9 @@ state_note = "Searched for saturation fits and comparisons with ordinary evoluti
 looked = "2026-12-26"
 context_after = "can one get away with using a purely-linear gluon distribution"
 latest = ["2604.22332", "2601.16391", "2203.05846"]
+scores = [2, 2, 2, 4, 4, 2, 4]
+scorers = 1
+score_note = "Global fits are done by large collaborations, and adjustable inputs keep both pictures alive."
 
 [[problem]]
 id = "Q0323"
@@ -66,6 +75,9 @@ state_note = "Searched for neutrino diffusion and trapping in magnetised quark m
 looked = "2026-12-26"
 context_after = "in which neutrino trapping and diffusion are essential, has not been addressed in the present study"
 latest = ["2609.00157", "2601.14450"]
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "A niche transport calculation needing microphysics in quark matter that is poorly known."
 
 [[problem]]
 id = "Q0324"
@@ -84,6 +96,9 @@ looked = "2026-12-26"
 context = "hinders progress in the long-standing issue regarding the existence of charm hypernuclei"
 latest = ["2003.07768", "1711.06470"]
 flag = "Main answers are older than the source"
+scores = [1, 1, 2, 3, 2, 1, 2]
+scorers = 1
+score_note = "Needs lattice QCD at real quark masses."
 
 [[problem]]
 id = "Q0326"
@@ -101,6 +116,9 @@ state_note = "Searched for hadronisation from lattice, quantum computing and fra
 looked = "2026-12-26"
 context_after = "They are treated by 'phenomenological\" methods requiring a back-and-forth zitterbewegung between predictions and observations"
 latest = ["2611.00214"]
+scores = [2, 1, 3, 5, 5, 1, 3]
+scorers = 1
+score_note = "Real-time strong-force dynamics is beyond classical computers; only toy versions exist."
 
 [[problem]]
 id = "Q0327"
@@ -119,6 +137,9 @@ looked = "2026-12-26"
 context = "the Hierarchy Problem is not a formal problem but rather our ignorance of a crucial physics explanation"
 latest = ["2505.00694"]
 flag = "Very broad; a restatement of the hierarchy problem"
+scores = [4, 1, 1, 5, 4, 1, 3]
+scorers = 1
+score_note = "Restates the hierarchy problem, with no finish line."
 
 [[problem]]
 id = "Q0328"
@@ -135,6 +156,9 @@ state = "open"
 state_note = "Searched for observables sensitive to relative gauge-coupling signs. The source says it knows of none, and we found no later process or proof that the sign is always hidden."
 looked = "2026-12-26"
 latest = ["2604.07458", "2602.20849", "2508.02646"]
+scores = [2, 4, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: compare quark-antiquark production from gluons with the sign flipped, where the triple-gluon vertex interferes. Quick yes or no."
 
 [[problem]]
 id = "Q0329"
@@ -151,6 +175,9 @@ state = "open"
 state_note = "Searched for goofy symmetries with unification. 2612.27460 and 2602.20849 explain how these symmetries stay protected at all orders, but we found no unified model that keeps them."
 looked = "2026-12-26"
 latest = ["2612.27460", "2602.20849", "2508.02646"]
+scores = [3, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: embed the sign-flip symmetry in SU(5) and test whether the gauge and Yukawa terms survive."
 
 [[problem]]
 id = "Q0331"
@@ -167,6 +194,9 @@ state = "open"
 state_note = "Searched for nonlocal Higgs, asymptotic nonlocality and composite form factors. 2605.25015 claims a nonlocal spectrum suppresses the Higgs self-energy, but its abstract does not show exact gauge symmetry together with positive probabilities."
 looked = "2026-12-26"
 latest = ["2605.25015", "2204.09916"]
+scores = [2, 2, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "Gauge-invariant smearing could be tried at one loop, but proving positive probabilities is hard."
 
 [[problem]]
 id = "Q0335"
@@ -183,6 +213,9 @@ state = "open"
 state_note = "Searched for modular strong CP models with two Higgs phases. 2505.20395 is related but does not settle the vacuum phases with supersymmetry breaking included."
 looked = "2026-12-26"
 latest = ["2505.20395", "2505.05142"]
+scores = [3, 4, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: minimise the two-Higgs potential with modular soft terms and read off the phase sum. Could sink or save a class of axion-free models."
 
 [[problem]]
 id = "Q0336"
@@ -199,6 +232,9 @@ state = "open"
 state_note = "Searched for strong CP with six-dimensional orbifolds. 2410.01224 extends the same construction to leptons. We found no loop calculation of the leftover effect or the neutron's dipole."
 looked = "2026-12-26"
 latest = ["2410.01224", "2505.05142"]
+scores = [3, 3, 4, 2, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: estimate loop-induced strong CP angle on the published orbifold with boundary terms included."
 
 [[problem]]
 id = "Q0339"
@@ -216,6 +252,9 @@ state_note = "Searched for parity models of strong CP with muon conversion and e
 looked = "2026-12-26"
 context = "and the electron electric dipole moment may be observable"
 latest = ["2608.19367", "2512.25028", "2507.22113", "2012.13416"]
+scores = [3, 4, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: fit lepton masses in the mirror model, scan the free couplings and compute muon conversion and electron dipole rates."
 
 [[problem]]
 id = "Q0341"
@@ -232,6 +271,9 @@ state = "open"
 state_note = "Searched for Froggatt-Nielsen fits with flavour data. 2412.19484 fits masses only and 2402.16940 matches such models to low-energy operators. We found no joint fit of the good charge patterns to rare decays."
 looked = "2026-12-26"
 latest = ["2610.38705", "2412.19484", "2402.16940"]
+scores = [2, 4, 4, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: average each charge pattern's unknown coefficients and compare with public rare-decay limits."
 
 [[problem]]
 id = "Q0342"
@@ -266,6 +308,9 @@ state_note = "Searched for entropy and information measures of quark masses. 241
 looked = "2026-12-26"
 context_after = "it is feasible that the maximum correlation of orthogonal invariants corresponds to a stationary point of quantum information theoretic von Neumann or Shannon entropy"
 latest = ["2410.23343", "2308.00019"]
+scores = [2, 4, 2, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: evaluate candidate entropies on measured masses and mixings. High risk of picking the entropy to fit the answer."
 
 [[problem]]
 id = "Q0347"
@@ -282,6 +327,9 @@ state = "partly"
 state_note = "2408.02169 runs the same 34 interactions across four nuclei, which is the needed input. 2308.15634 and 2605.21657 treat errors for single nuclei. We found no published table of linked errors from these methods."
 looked = "2026-12-26"
 latest = ["2605.21657", "2408.02169", "2308.15634"]
+scores = [2, 2, 4, 4, 3, 2, 4]
+scorers = 1
+score_note = "Needs the nuclear codes and computers of specialist groups; published samples might allow a rough table."
 
 [[problem]]
 id = "Q0350"
@@ -298,6 +346,9 @@ state = "open"
 state_note = "Searched for simulation-based inference with coverage near the Standard Model. 2612.05582 improves intervals and 2507.02032 nears optimal sensitivity, both for off-shell single-Higgs measurements. We found no coverage test for pair production at upgraded-collider data size."
 looked = "2026-12-26"
 latest = ["2612.05582", "2610.30245", "2507.02032"]
+scores = [1, 2, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "Coverage tests need heavy network training. A technique, not physics."
 
 [[problem]]
 id = "Q0351"
@@ -316,6 +367,9 @@ looked = "2026-12-26"
 context = "the current state-of-the-art is data-driven background estimates"
 latest = ["2506.06438"]
 flag = "One preprint, abstract read only"
+scores = [1, 3, 3, 2, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: toy simulation-based inference with data-driven background. A methods question for collider teams."
 
 [[problem]]
 id = "Q0353"
@@ -332,6 +386,9 @@ state = "partly"
 state_note = "2503.23961 finds that LHCb charm differences need several joining mechanisms, with under one per cent hidden charm. Older beam data were fitted separately, as in hep-ph/0301253. We found no joint fit of both."
 looked = "2026-12-26"
 latest = ["2503.23961", "2501.02507", "2406.03943", "2211.11633", "hep-ph/0301253"]
+scores = [1, 3, 2, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: fit old and LHCb charm asymmetries together with an event generator. Many adjustable parts blur the answer."
 
 [[problem]]
 id = "Q0354"
@@ -349,6 +406,9 @@ state_note = "Searched for Bayesian comparisons of weak and strong coupling ener
 looked = "2026-12-26"
 context_after = "it has not yet been possible to disentangle the underlying theory (pQCD or AdS/CFT) with these measurements but we must find a way"
 latest = ["2607.25727", "2408.08247", "1207.7158"]
+scores = [1, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Needs heavy collision simulations and a joint fit by a large team."
 
 [[problem]]
 id = "Q0446"
@@ -366,6 +426,9 @@ state_note = "Recent estimates conflict: 2611.37783 sees hints near 96 MeV, 2606
 looked = "2026-12-26"
 context = "the location of the critical point on the phase diagram is not known"
 latest = ["2611.37783", "2606.28282", "2612.03935", "2401.08820"]
+scores = [2, 1, 5, 5, 5, 1, 3]
+scorers = 1
+score_note = "Needs heavy-ion data or lattice methods blocked by the sign problem."
 
 [[problem]]
 id = "Q0447"
@@ -383,6 +446,9 @@ state_note = "Searched for sign-problem methods applied to real dense quark matt
 looked = "2026-12-26"
 context = "solving these problems is extremely difficult as long as we work in the framework of the importance sampling"
 latest = ["2604.24290"]
+scores = [2, 1, 3, 5, 4, 1, 4]
+scorers = 1
+score_note = "Famous computational barrier that many groups have attacked for decades."
 
 [[problem]]
 id = "Q0448"
@@ -400,6 +466,9 @@ state_note = "2601.21053 explains the two-flavour isospin case, and baryon bias 
 looked = "2026-12-26"
 context = "have invented a simple model in which the cancellation does occur"
 latest = ["2601.21053"]
+scores = [1, 2, 2, 4, 3, 2, 3]
+scorers = 1
+score_note = "The full phase distribution needs strong-coupling theory. Part explained already, and the finish is vague."
 
 [[problem]]
 id = "Q0449"
@@ -416,6 +485,9 @@ state = "open"
 state_note = "Papers disagree: 2509.02554 favours quark matter in heavy stars, while 2608.10259 disfavours pure quark cores. No decisive combined analysis was found."
 looked = "2026-12-26"
 latest = ["2509.02554", "2608.10259", "2611.05362", "2412.20442"]
+scores = [2, 2, 2, 5, 4, 1, 4]
+scorers = 1
+score_note = "Many groups with better codes already fit this and the data cannot yet decide."
 
 [[problem]]
 id = "Q0450"
@@ -432,6 +504,9 @@ state = "partly"
 state_note = "2204.11514 and 2405.07221 propose gauge-independent monopole currents and report lattice support. Other proposals (2612.28122, 2601.01928) differ, so no agreed answer was found."
 looked = "2026-12-26"
 latest = ["2204.11514", "2405.07221", "2612.28122", "2601.01928"]
+scores = [2, 1, 2, 4, 2, 1, 2]
+scorers = 1
+score_note = "Several rival definitions exist, and there is no agreed test to choose between them."
 
 [[problem]]
 id = "Q0451"
@@ -448,6 +523,9 @@ state = "partly"
 state_note = "2404.02967 and 2509.06190 argue that trapping implies the mass-giving symmetry breaking in theories like the strong force. A link that sets one scale from the other was not found."
 looked = "2026-12-26"
 latest = ["2404.02967", "2509.06190"]
+scores = [2, 1, 3, 5, 3, 2, 3]
+scorers = 1
+score_note = "Confinement and mass from the strong force: decades of work, no controlled derivation in sight."
 
 [[problem]]
 id = "Q0453"
@@ -465,6 +543,9 @@ state_note = "2511.22464 explains the opposite signs by the choice of observer i
 looked = "2026-12-26"
 context = "differs qualitatively from the results of several lattice studies"
 latest = ["2511.22464", "2602.23094", "2505.15487", "2503.17291", "2612.40606"]
+scores = [1, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "Needs lattice runs with matching boundaries; model comparisons already offer partial explanations."
 
 [[problem]]
 id = "Q0456"
@@ -481,6 +562,9 @@ state = "partly"
 state_note = "Model studies split: 2303.02129 supports a smooth change, 2411.03676 finds a transition only on the vortices, and 2007.08539 argued for a sharp boundary. Not settled for real quark matter."
 looked = "2026-12-26"
 latest = ["2303.02129", "2312.16898", "2411.03676", "2007.08539"]
+scores = [2, 2, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "A sharp order parameter in real quark matter isn't agreed; models give both answers."
 
 [[problem]]
 id = "Q0457"
@@ -497,6 +581,9 @@ state = "open"
 state_note = "Searched for proofs that the disordered state is the only one. 0707.2179 (older) claims a derivation of confinement at all couplings for two colours; I did not establish whether it is accepted."
 looked = "2026-12-26"
 latest = ["0707.2179"]
+scores = [2, 1, 4, 4, 3, 1, 3]
+scorers = 1
+score_note = "A version of the confinement problem, one of the hardest proofs in physics."
 
 [[problem]]
 id = "Q0488"
@@ -513,6 +600,9 @@ state = "open"
 state_note = "Bootstrap work bounds related quantities only: 1605.04052 limits the mass exponent for eight flavours. Lattice papers 2611.30669, 2611.18828 and 2608.23674 still give conflicting estimates."
 looked = "2026-12-26"
 latest = ["1605.04052", "2005.01721", "2611.30669", "2611.18828", "2608.23674", "2602.14489"]
+scores = [2, 2, 4, 4, 4, 3, 3]
+scorers = 1
+score_note = "Existing bootstrap bounds are weak and the extra assumptions needed aren't known."
 
 [[problem]]
 id = "Q0618"
@@ -531,6 +621,9 @@ looked = "2026-12-26"
 context = "which renders EDM limits irrelevant"
 latest = ["1404.4873", "2608.19651"]
 flag = "A partial answer is older than the source."
+scores = [2, 3, 4, 2, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: enumerate two-loop diagrams linking top-charm couplings to dipole moments and rank them. Mostly bookkeeping."
 
 [[problem]]
 id = "Q0687"
@@ -548,6 +641,9 @@ state_note = "Searched for one description of gentle and violent collisions. EPO
 looked = "2026-12-26"
 context_after = "Applying Regge parameterizations for soft processes is common practice"
 latest = ["2608.10578"]
+scores = [1, 1, 2, 4, 4, 1, 2]
+scorers = 1
+score_note = "Non-perturbative strong force physics with no controlled method."
 
 [[problem]]
 id = "Q0730"
@@ -565,6 +661,9 @@ state_note = "Searched for Sigma-b to Lambda-b production ratios. Only older est
 looked = "2026-12-26"
 context = "the probability to form the spin-singlet, isospin-singlet diquark state"
 latest = ["1505.02771", "2406.04402"]
+scores = [1, 2, 4, 2, 4, 2, 3]
+scorers = 1
+score_note = "A strong-interaction input number that really needs LHC data; agents could only reanalyse old measurements."
 
 [[problem]]
 id = "Q0796"
@@ -582,6 +681,9 @@ state_note = "A special symmetry of the nuclear force explains cases with no mag
 looked = "2026-12-26"
 latest = ["2606.17148", "2610.06791", "2405.10268"]
 flag = "May just be where a phase-shift difference crosses a special value."
+scores = [1, 5, 3, 2, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: plot magic from public nucleon phase shifts and locate the crossing. Probably a coincidence of phases."
 
 [[problem]]
 id = "Q0809"
@@ -598,6 +700,9 @@ state = "partly"
 state_note = "The third neutrino now looks heaviest, but the preference falls from 14.2 to 2.1 in chi-squared when atmospheric data are dropped (2612.27390). It doesn't yet survive removing one data set."
 looked = "2026-12-26"
 latest = ["2612.27390", "2612.18488", "2612.34662", "2609.37895"]
+scores = [2, 2, 5, 5, 4, 1, 3]
+scorers = 1
+score_note = "New detectors such as JUNO will decide this; global fits are done by expert groups."
 
 [[problem]]
 id = "Q0817"
@@ -616,6 +721,9 @@ looked = "2026-12-26"
 context = "the size of the 12th-order term might be as large as"
 latest = ["2512.18382"]
 flag = "A rough estimate already exists, so little is at stake."
+scores = [1, 2, 4, 3, 2, 2, 3]
+scorers = 1
+score_note = "A rough estimate already exists and lies below the measurement error."
 
 [[problem]]
 id = "Q0818"
@@ -633,6 +741,9 @@ state_note = "2501.17036 calculates the leading powers for masses and similar qu
 looked = "2026-12-26"
 context = "with different values of the exponent"
 latest = ["2501.17036", "2501.19162"]
+scores = [1, 2, 4, 4, 3, 2, 4]
+scorers = 1
+score_note = "Heavy lattice perturbation theory left to specialists, important only for the muon prediction."
 
 [[problem]]
 id = "Q0819"
@@ -649,6 +760,9 @@ state = "open"
 state_note = "Searched for grid errors at short distance. 2411.09656 studies the extra logarithms that appear there, but no complete rule was found."
 looked = "2026-12-26"
 latest = ["2411.09656"]
+scores = [1, 3, 4, 3, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: free-field lattice expansion of the short-distance integral with leading logarithms, compared with published fine-grid data."
 
 [[problem]]
 id = "Q0898"
@@ -666,6 +780,9 @@ state_note = "2609.10668 uses the corrected states against reactor, beta decay a
 looked = "2026-12-26"
 latest = ["2609.10668", "2508.04274", "2601.00790", "2610.15209"]
 flag = "Recent preprint, but most of the question is done"
+scores = [2, 3, 4, 3, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: refit public oscillation data with the corrected states. A 2026 preprint already does most of it."
 
 [[problem]]
 id = "Q0922"
@@ -683,6 +800,9 @@ state_note = "Searched for lattice or real-time simulations of glueball emission
 looked = "2026-12-26"
 context = "such estimates are a good guide to nonperturbative processes"
 latest = ["2504.02940", "2512.20696"]
+scores = [1, 2, 4, 3, 4, 2, 3]
+scorers = 1
+score_note = "Needs real-time simulation of a strongly coupled hidden force. Useful for collider searches only."
 
 [[problem]]
 id = "Q0923"
@@ -700,3 +820,6 @@ state_note = "1706.05548 fits the mass pattern in one hidden mirror model, and 1
 looked = "2026-12-26"
 latest = ["1706.05548", "1512.03427", "2003.01320"]
 flag = "All are older than the source"
+scores = [2, 2, 2, 3, 3, 3, 3]
+scorers = 1
+score_note = "Model building with no unique answer. Any complete model would be one of many."

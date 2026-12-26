@@ -16,6 +16,9 @@ state = "open"
 state_note = "Searched gravitational algebras and extremal surfaces. 2512.04435 builds algebras for regions bounded by extremal surfaces, taking those surfaces as given. No derivation of extremality found."
 looked = "2026-12-26"
 latest = ["2512.04435"]
+scores = [4, 2, 3, 4, 4, 3, 3]
+scorers = 1
+score_note = "Would explain a central holographic rule, but needs a new idea in operator algebras."
 
 [[problem]]
 id = "Q0065"
@@ -32,6 +35,9 @@ state = "open"
 state_note = "Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found."
 looked = "2026-12-26"
 latest = ["2503.09681", "2512.17993"]
+scores = [4, 1, 2, 5, 4, 2, 3]
+scorers = 1
+score_note = "Among the deepest holography questions, but rival proposals exist and no test decides between them."
 
 [[problem]]
 id = "Q0075"
@@ -48,6 +54,9 @@ state = "partly"
 state_note = "2609.10684 proposes a path integral for gravitating regions. In a class of examples it gives the maximin surface, as the time-dependent proposal predicts. A general derivation is not claimed."
 looked = "2026-12-26"
 latest = ["2609.10684", "2605.28958"]
+scores = [3, 2, 3, 3, 2, 2, 3]
+scorers = 1
+score_note = "Needs a new path integral derivation. A competing proposal already covers a class of examples."
 
 [[problem]]
 id = "Q0076"
@@ -64,6 +73,9 @@ state = "partly"
 state_note = "2502.01614 evaluates the index at small N and sees deviations from black hole entropy at unequal spins. 2501.17217 conjectures the large-N formula. Imaginary-time geometries for these states are still lacking, says 2602.05979."
 looked = "2026-12-26"
 latest = ["2502.01614", "2501.17217", "2602.05979"]
+scores = [3, 3, 4, 3, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: evaluate the index at unequal spins to larger rank and test for a change of dominance."
 
 [[problem]]
 id = "Q0078"
@@ -81,6 +93,9 @@ state_note = "2606.01167 sums the full Kaluza-Klein tower in four-dimensional la
 looked = "2026-12-26"
 context = "repeat our 4d KK supergravity analysis to account for the contribution of these 'KK ghosts' to the coefficient of the"
 latest = ["2606.01167"]
+scores = [2, 2, 4, 2, 2, 4, 2]
+scorers = 1
+score_note = "The sum has already been done and matches; only the justification for the method is left."
 
 [[problem]]
 id = "Q0081"
@@ -97,6 +112,9 @@ state = "open"
 state_note = "2604.22582 studies a Carrollian version of ABJM theory, while 2512.05072 argues such boundary theories must be non-local. No theory was found that produces a four-graviton amplitude on its own."
 looked = "2026-12-26"
 latest = ["2512.05072", "2604.22582"]
+scores = [4, 1, 4, 4, 4, 2, 3]
+scorers = 1
+score_note = "Nobody has a flat-space boundary theory that computes graviton scattering on its own; no first step known."
 
 [[problem]]
 id = "Q0082"
@@ -114,6 +132,9 @@ state_note = "Searched Carrollian ABJM and enhanced rotation symmetry. 2604.2258
 looked = "2026-12-26"
 context_after = "in order to make contact with the algebra at the boundary"
 latest = ["2604.22582", "2603.28269"]
+scores = [3, 3, 4, 2, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: take the flat limit of known stress-tensor multiplet correlators and test their components for SU(8) relations."
 
 [[problem]]
 id = "Q0083"
@@ -132,6 +153,9 @@ looked = "2026-12-26"
 context_after = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
 latest = ["2610.27097", "2512.19946"]
 flag = "Rests on a recent preprint"
+scores = [3, 3, 4, 3, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: solve the matching equations at small sizes and pair each solution with a known spacetime."
 
 [[problem]]
 id = "Q0085"
@@ -149,6 +173,9 @@ state_note = "2402.03977 studies the exact formula with unequal spins and finds 
 looked = "2026-12-26"
 context = "the flat-connection phase of the"
 latest = ["2402.03977", "2104.13932", "2612.17254"]
+scores = [3, 4, 5, 3, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: numerically evaluate the published unequal-spin index at growing rank and fit exponentially small terms against brane actions."
 
 [[problem]]
 id = "Q0086"
@@ -167,6 +194,9 @@ looked = "2026-12-26"
 context = "The holographic duality can be understood as a precise string reformulation of the large-"
 latest = ["2506.21663"]
 flag = "Very broad: settling it needs a general theorem."
+scores = [5, 1, 2, 5, 4, 2, 2]
+scorers = 1
+score_note = "Would decide how general holography is, but needs a sweeping theorem nobody knows how to begin."
 
 [[problem]]
 id = "Q0087"
@@ -184,6 +214,9 @@ state_note = "2610.20493 redoes the exact side and confirms the mismatch for bot
 looked = "2026-12-26"
 context = "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry"
 latest = ["2610.20493", "1404.4952", "1708.05778"]
+scores = [2, 2, 5, 3, 3, 3, 2]
+scorers = 1
+score_note = "Clean mismatch, but the missing brane back-reaction calculation is hard and specialists have failed for years."
 
 [[problem]]
 id = "Q0088"
@@ -201,6 +234,9 @@ state_note = "2611.21843 writes structure constants using only quantum spectral 
 looked = "2026-12-26"
 latest = ["2611.21843", "2504.07922", "2611.41892"]
 flag = "Preprint from November 2026"
+scores = [2, 2, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "A preprint already covers the simplest case, and the general case is a specialist programme."
 
 [[problem]]
 id = "Q0089"
@@ -218,6 +254,9 @@ state_note = "Searched for slopes and structure constants from the quantum spect
 looked = "2026-12-26"
 context_after = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
 latest = ["1911.13065", "2611.41892", "2611.21843"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: fit numerical slopes from the spectral curve against candidate formulas. Specialist but testable."
 
 [[problem]]
 id = "Q0093"
@@ -235,6 +274,9 @@ state_note = "Searched later work on symmetric orbifolds deformed by a wall. 250
 looked = "2026-12-26"
 latest = ["2505.09226", "2504.20227", "2312.05317", "2607.12103"]
 flag = "Checked at abstract level only"
+scores = [2, 2, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "A specialist operator search in one worldsheet duality, checkable but with few people asking."
 
 [[problem]]
 id = "Q0094"
@@ -251,6 +293,9 @@ state = "open"
 state_note = "2612.16036 and 2612.17034 write wound-string correlators in terms of unwound ones, which helps on the string side. We found no complete boundary dictionary for the unwound strings."
 looked = "2026-12-26"
 latest = ["2612.16036", "2612.17034"]
+scores = [2, 2, 3, 2, 3, 2, 3]
+scorers = 1
+score_note = "Needs a full worldsheet dictionary, and specialists are advancing on it."
 
 [[problem]]
 id = "Q0095"
@@ -268,6 +313,9 @@ state_note = "2504.20227 matches three-point functions for the superstring at se
 looked = "2026-12-26"
 context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
 latest = ["2504.20227", "2510.15732", "2312.05317"]
+scores = [3, 3, 4, 3, 3, 4, 5]
+scorers = 1
+score_note = "First calculation: extend the matched four-point comparison to the next order on both sides, partly automated algebra."
 
 [[problem]]
 id = "Q0096"
@@ -285,6 +333,9 @@ state_note = "Searched for D-brane and instanton effects in the deformed orbifol
 looked = "2026-12-26"
 context = "is reproduced by the boundary theory we have proposed, such effects should go like"
 latest = ["2110.05509", "2506.15776"]
+scores = [3, 2, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "Non-perturbative saddles in the copied theory could test an exact duality, but no candidate is identified."
 
 [[problem]]
 id = "Q0103"
@@ -302,6 +353,9 @@ state_note = "Searched conditions for smooth spacetime duals and geometric state
 looked = "2026-12-26"
 context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
 latest = ["2512.24490"]
+scores = [4, 2, 4, 5, 4, 3, 4]
+scorers = 1
+score_note = "A full test for smooth spacetime would be a major step, but no sufficiency proof is in sight."
 
 [[problem]]
 id = "Q0107"
@@ -319,6 +373,9 @@ state_note = "Searched for sparse spectrum, large gap and deformed symmetric orb
 looked = "2026-12-26"
 context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
 latest = []
+scores = [4, 2, 3, 4, 4, 3, 4]
+scorers = 1
+score_note = "Ties couplings to the existence of a gravity dual, but strong coupling blocks a direct map. Only solvable families are reachable."
 
 [[problem]]
 id = "Q0110"
@@ -337,6 +394,9 @@ looked = "2026-12-26"
 context = "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function"
 latest = ["2601.21206"]
 flag = "The groups count covers one team only"
+scores = [2, 3, 4, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: random holographic networks with thin branes, checking whether the candidate number ever rises."
 
 [[problem]]
 id = "Q0112"
@@ -353,6 +413,9 @@ state = "partly"
 state_note = "2310.02186 and 2406.06690 relate the two versions for massless particles by an explicit transform. 2410.20296 finds soft terms that are usually dropped, so the general statement does not look finished."
 looked = "2026-12-26"
 latest = ["2310.02186", "2406.06690", "2410.20296"]
+scores = [2, 3, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: apply the published transform to exchange diagrams and keep the dropped soft terms."
 
 [[problem]]
 id = "Q0114"
@@ -370,6 +433,9 @@ state_note = "2604.12854 builds a closed mixed-helicity algebra for gravity when
 looked = "2026-12-26"
 context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
 latest = ["2604.12854"]
+scores = [4, 2, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "A consistent two-helicity algebra would be a big step for flat holography, but attempts keep hitting associativity failures."
 
 [[problem]]
 id = "Q0117"
@@ -387,6 +453,9 @@ state_note = "2612.34264, 2604.27736 and 2409.05936 study the Liouville descript
 looked = "2026-12-26"
 context = "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves"
 latest = ["2612.34264", "2604.27736", "2409.05936"]
+scores = [2, 2, 2, 2, 4, 3, 2]
+scorers = 1
+score_note = "What the swap 'means' is open to interpretation."
 
 [[problem]]
 id = "Q0121"
@@ -404,6 +473,9 @@ state_note = "Searched for loop-level consequences of the w(1+infinity) symmetry
 looked = "2026-12-26"
 context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
 latest = ["2609.13381", "2204.05301", "2604.12854"]
+scores = [4, 2, 3, 5, 4, 3, 4]
+scorers = 1
+score_note = "Would show whether the celestial symmetry has content, but genuinely new one-loop relations are hard to find."
 
 [[problem]]
 id = "Q0124"
@@ -420,6 +492,9 @@ state = "open"
 state_note = "2312.13574 and 2204.13133 rebuild free fields from data on the null edge, and 2608.08593 maps the curved-space recipe to flat space. No formula using only celestial data for interacting fields was found."
 looked = "2026-12-26"
 latest = ["2312.13574", "2204.13133", "2608.08593"]
+scores = [3, 2, 3, 3, 5, 3, 3]
+scorers = 1
+score_note = "No agreed formula even for interacting fields in simple cases."
 
 [[problem]]
 id = "Q0125"
@@ -436,6 +511,9 @@ state = "open"
 state_note = "Several rival proposals remain, on the future boundary, the horizon and elsewhere. 2508.14478 still works on entropy rules without a known twin. No theory meeting both tests in three or more dimensions was found."
 looked = "2026-12-26"
 latest = ["2508.14478", "2509.02775"]
+scores = [5, 1, 2, 5, 5, 1, 3]
+scorers = 1
+score_note = "Central to quantum gravity in our universe, but decades of rival proposals and no agreed test calculation."
 
 [[problem]]
 id = "Q0126"
@@ -452,6 +530,9 @@ state = "open"
 state_note = "Searched static patch holography. Recent work (2508.14478, 2604.00108) studies entropy rules. No definite quantum system matching de Sitter space above two dimensions was found."
 looked = "2026-12-26"
 latest = ["2508.14478", "2604.00108"]
+scores = [4, 1, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "No candidate theory above two dimensions, so nothing definite can be calculated."
 
 [[problem]]
 id = "Q0128"
@@ -468,6 +549,9 @@ state = "partly"
 state_note = "2508.14478 applies the copies method to the static patch in three dimensions, 2601.08756 uses real-time copies and 2509.02775 the future boundary. No single derivation settling the rival rules, including the exterior, was found."
 looked = "2026-12-26"
 latest = ["2508.14478", "2601.08756", "2509.02775"]
+scores = [4, 3, 3, 4, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: replica saddle in three-dimensional or two-dimensional de Sitter gravity including the exterior, testing each proposed rule."
 
 [[problem]]
 id = "Q0129"
@@ -484,6 +568,9 @@ state = "open"
 state_note = "Searched for a complete gravity or string dual of SYK. 2607.05258 studies its signals away from low temperature and hints at a geometry. No two-dimensional theory reproducing the four-point functions was found."
 looked = "2026-12-26"
 latest = ["2607.05258"]
+scores = [4, 2, 3, 4, 4, 2, 2]
+scorers = 1
+score_note = "An exact gravity twin would be a major model of holography, but no candidate theory reproduces the four-point data."
 
 [[problem]]
 id = "Q0130"
@@ -500,6 +587,9 @@ state = "open"
 state_note = "Searched for light cones in emergent dimensions. 2602.20295 rebuilds geometry from two-point functions of a theory with time only, and 2408.12642 defines a causal depth. Neither settles the relativistic higher-dimensional question."
 looked = "2026-12-26"
 latest = ["2408.12642", "2602.20295"]
+scores = [2, 3, 5, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: run the entanglement-based lattice construction for a relativistic free field and measure leakage outside the cone."
 
 [[problem]]
 id = "Q0132"
@@ -517,6 +607,9 @@ state_note = "Searched entanglement wedge reconstruction, modular flow and pytho
 looked = "2026-12-26"
 latest = []
 flag = "Few relevant search hits, so weak evidence"
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Important for black hole interiors, but no real-time formula is suggested by existing work."
 
 [[problem]]
 id = "Q0134"
@@ -534,6 +627,9 @@ state_note = "2612.35754 builds Carrollian operators for massive spinning partic
 looked = "2026-12-26"
 latest = ["2612.35754", "2610.07548", "2603.11993"]
 flag = "Rests on a December 2026 preprint"
+scores = [2, 3, 3, 2, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: build operators for one induced representation and check two-point functions. A December preprint has much of it."
 
 [[problem]]
 id = "Q0135"
@@ -550,6 +646,9 @@ state = "partly"
 state_note = "1805.08891 explains area laws in changing spacetimes by discarding low-energy data, with a full account in two boundary dimensions. We found no general proved count that falls with scale and matches the known one at rest."
 looked = "2026-12-26"
 latest = ["1805.08891", "2008.01755"]
+scores = [3, 1, 2, 4, 3, 2, 3]
+scorers = 1
+score_note = "Deep question, yet no candidate quantity is named and experts have tried for nearly two decades."
 
 [[problem]]
 id = "Q0136"
@@ -566,6 +665,9 @@ state = "open"
 state_note = "2404.10128 builds a family of three-dimensional theories where the ghosts drop out. We found no condition proved both necessary and sufficient for general modified gravity."
 looked = "2026-12-26"
 latest = ["2404.10128"]
+scores = [3, 2, 4, 2, 3, 2, 4]
+scorers = 1
+score_note = "General necessary and sufficient test is far off. Known examples are three-dimensional."
 
 [[problem]]
 id = "Q0149"
@@ -582,6 +684,9 @@ state = "partly"
 state_note = "2612.27348 gives AdS4 gravity solutions with an unbounded spin-two gap, which is the gravity side. No explicit boundary theory was found. 2509.25313 argues such theories conflict with holography, and 2612.24438 disputes a related no-go, so it stays contested."
 looked = "2026-12-26"
 latest = ["2612.27348", "2509.25313", "2512.11031", "2612.24438"]
+scores = [5, 2, 4, 5, 4, 3, 4]
+scorers = 1
+score_note = "Decides whether small extra dimensions are possible at all. Contested, and direct bootstrap bounds are only partial."
 
 [[problem]]
 id = "Q0155"
@@ -598,6 +703,9 @@ state = "open"
 state_note = "Searched symmetric products of topological theories and their string duals. Nothing beyond the source, a December 2026 paper, was found."
 looked = "2026-12-26"
 latest = []
+scores = [2, 2, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "Extends one new exact duality; no clear starting example."
 
 [[problem]]
 id = "Q0166"
@@ -614,6 +722,9 @@ state = "open"
 state_note = "Recent papers such as 2608.02743, 2512.13807 and 2605.28748 separate or filter out the erratic part. We found none that calculates it from gravity for one definite boundary theory."
 looked = "2026-12-26"
 latest = ["2608.02743", "2512.13807", "2605.28748"]
+scores = [4, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Deep question about what gravity describes; only toy models give a first calculation, and those exist already."
 
 [[problem]]
 id = "Q0168"
@@ -631,6 +742,9 @@ state_note = "Searched papers citing the source for the classical part with more
 looked = "2026-12-26"
 context = "this formula is very close to the partition function of the symmetric orbifold"
 latest = ["2012.01445", "2207.01293"]
+scores = [2, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "A clean formula to derive, but higher-genus covering maps need specialist machinery with no quick first test."
 
 [[problem]]
 id = "Q0169"
@@ -648,6 +762,9 @@ state_note = "Searched papers citing the source for the extra poles and their sp
 looked = "2026-12-26"
 context = "there is a singularity appearing from a large number of excited tensionless strings"
 latest = ["2207.01293"]
+scores = [2, 2, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "Singularities at special torus shapes may have no gravity meaning. No candidate solution to test."
 
 [[problem]]
 id = "Q0171"
@@ -665,6 +782,9 @@ state_note = "2604.05919 takes the weak-coupling series to its last calculable o
 looked = "2026-12-26"
 context = "that the free energy density takes the form of"
 latest = ["2604.05919", "2105.02101"]
+scores = [2, 1, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "Intermediate coupling needs lattice simulations of a supersymmetric theory far beyond this machine."
 
 [[problem]]
 id = "Q0173"
@@ -682,6 +802,9 @@ state_note = "1709.01932 tests the method in a lattice simulation and shows it w
 looked = "2026-12-26"
 context = "it should be possible to read off the black hole geometry from matrices"
 latest = ["1709.01932"]
+scores = [3, 1, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "Needs supercomputer simulations of large matrices at low temperature."
 
 [[problem]]
 id = "Q0202"
@@ -699,6 +822,9 @@ state_note = "2609.07928, 2511.04596 and 2609.14497 treat the half-supersymmetri
 looked = "2026-12-26"
 context = "Similar expressions for Wilson loops in other representations are available in the literature"
 latest = ["2609.07928", "2511.04596", "2609.14497", "2509.16545"]
+scores = [2, 3, 4, 2, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: classify supersymmetric membrane embeddings with multiple windings and compare exponents with the exact formulas."
 
 [[problem]]
 id = "Q0227"
@@ -717,6 +843,9 @@ looked = "2026-12-26"
 context_after = "is the maximal ignorance prescription the single 'correct\" way of ensemble-averaging the boundary theory"
 latest = ["2609.20697", "2609.16113"]
 flag = "Recent preprints"
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Recent preprints circle this; comparing averages needs a case where gravity can tell them apart."
 
 [[problem]]
 id = "Q0228"
@@ -734,6 +863,9 @@ state_note = "2612.23141 finds random-matrix-like level repulsion among near-BPS
 looked = "2026-12-26"
 latest = ["2612.23141"]
 flag = "Preprint from December 2026"
+scores = [3, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Links gravity to chaos in quantum theories, but large-N evidence is much harder than the small-N work done."
 
 [[problem]]
 id = "Q0229"
@@ -752,6 +884,9 @@ looked = "2026-12-26"
 context = "any high-energy state with an initially diffuse distribution of energy in the bulk suffices"
 latest = []
 flag = "Search returned little, so weak evidence"
+scores = [2, 3, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: simulate particle clouds or scalar shells in a reflecting box and fit formation time to energy."
 
 [[problem]]
 id = "Q0230"
@@ -770,6 +905,9 @@ looked = "2026-12-26"
 context = "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free"
 latest = []
 flag = "Few relevant search hits, so weak evidence"
+scores = [2, 2, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "Two-point functions at strong coupling in the right states are known only in limits, so testing is hard."
 
 [[problem]]
 id = "Q0232"
@@ -786,6 +924,9 @@ state = "open"
 state_note = "Searched for minimum two-point functions at fixed energy. 2508.02895 proposes a related monotonic rule for heavy states, but no general proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2508.02895"]
+scores = [2.5, 4, 4, 2, 5, 4, 3.5]
+scorers = 4
+score_note = "First calculation: compare geodesic lengths for shells and stars with a black hole of equal mass. A counterexample search is cheap."
 
 [[problem]]
 id = "Q0237"
@@ -803,6 +944,9 @@ state_note = "2612.04522 derives the brane expansion from branes for the simples
 looked = "2026-12-26"
 context_after = "for such charges the number (counted with signs) of"
 latest = ["2612.04522", "2611.18539", "2611.17274", "2611.21754"]
+scores = [3, 3, 5, 4, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: compare brane expansions with the low-rank index to higher order and look for a missed term."
 
 [[problem]]
 id = "Q0238"
@@ -820,6 +964,9 @@ state_note = "Searched index, cohomology and non-graviton state papers. 2511.095
 looked = "2026-12-26"
 context = "they provide two different interpretations of the very same contributions to the index at large charges of order"
 latest = ["2512.19946", "2511.09519", "2506.13887"]
+scores = [2, 2, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Explicit operators at large charge are out of reach and small charges may not show the split."
 
 [[problem]]
 id = "Q0239"
@@ -836,6 +983,9 @@ state = "open"
 state_note = "2306.04673 calculates many one-loop energies and finds hints of a gap, at small rank. We found no large-charge expansion of the full count with forces switched on."
 looked = "2026-12-26"
 latest = ["2306.04673", "2512.19946"]
+scores = [3, 2, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "One-loop energies at small rank are computable; the large-charge limit with forces on is far beyond."
 
 [[problem]]
 id = "Q0240"
@@ -853,6 +1003,9 @@ state_note = "2612.11902 classifies continuous families for several gauge groups
 looked = "2026-12-26"
 context = "to which the Bethe Ansatz formula does not apply as it stands"
 latest = ["2612.11902", "2506.15296"]
+scores = [3, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: compute the SU(3) or SU(4) index directly by residues and compare with isolated solutions to infer family contributions."
 
 [[problem]]
 id = "Q0241"
@@ -870,6 +1023,9 @@ state_note = "2611.08618 and 2610.27097 find dressed black holes in the related 
 looked = "2026-12-26"
 context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
 latest = ["2611.08618", "2610.27097", "2501.17217", "2612.35637"]
+scores = [3, 3, 4, 2, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: numerically solve the Bethe equations at moderate rank and look for solutions matching the brane-cloud entropy."
 
 [[problem]]
 id = "Q0271"
@@ -886,6 +1042,9 @@ state = "open"
 state_note = "2611.18520, 2611.13261 and 2603.13469 study false singularity marks and bouncing light paths in more cases. No general proof of the link, or example without such a path, was found."
 looked = "2026-12-26"
 latest = ["2611.18520", "2611.13261", "2603.13469"]
+scores = [2, 2, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Requires general asymptotic analysis; case-by-case tests are already being published."
 
 [[problem]]
 id = "Q0272"
@@ -902,6 +1061,9 @@ state = "open"
 state_note = "2610.30915, 2611.10998 and 2609.31309 test proposed signals, and 2609.31309 argues they vanish at finite gravitational strength. No signal proved to appear exactly when there is a singularity was found."
 looked = "2026-12-26"
 latest = ["2610.30915", "2611.10998", "2609.31309"]
+scores = [3, 2, 4, 4, 4, 3, 4]
+scorers = 1
+score_note = "Testing proposed signals on known awkward black holes is feasible; an if-and-only-if proof isn't likely."
 
 [[problem]]
 id = "Q0273"
@@ -920,6 +1082,9 @@ looked = "2026-12-26"
 context = "which are eliminated by the integration over"
 latest = ["2611.10998", "2610.30134", "2611.03791"]
 flag = "Recent preprints, abstract level only"
+scores = [2, 3, 4, 2, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: large-frequency numerical correlators for charged black branes compared with bouncing geodesics. Recent papers cover much of it."
 
 [[problem]]
 id = "Q0275"
@@ -936,6 +1101,9 @@ state = "open"
 state_note = "Searched for timelike extremal surfaces in charged black holes and their boundary meaning. 2604.20170 studies complexity near extremality but does not define this boundary quantity."
 looked = "2026-12-26"
 latest = ["2604.20170"]
+scores = [2, 2, 3, 1, 4, 2, 3]
+scorers = 1
+score_note = "Needs a new boundary quantity to be invented before anything can be checked."
 
 [[problem]]
 id = "Q0280"
@@ -952,6 +1120,9 @@ state = "open"
 state_note = "Searched maximum-ignorance rules and off-shell wormholes. 2609.31825 studies random-matrix statistics in two-dimensional theories. No comparison of the rule's weights with an exact off-shell gravity result was found."
 looked = "2026-12-26"
 latest = ["2311.08132", "2609.31825"]
+scores = [3, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: apply the maximum-ignorance weight to the two-boundary wormhole and compare with the exact two- and three-dimensional results."
 
 [[problem]]
 id = "Q0389"
@@ -969,6 +1140,9 @@ state_note = "2406.17451 shows the usual correspondence fails for simple Carroll
 looked = "2026-12-26"
 context = "Here we do not claim that any state can be represented by a local operator insertion on"
 latest = ["2406.17451", "2612.35754", "2610.40878", "2609.31055", "2501.00462", "2604.22745"]
+scores = [3, 3, 4, 3, 3, 3, 2]
+scorers = 1
+score_note = "First calculation: list states of the free Carrollian theory by symmetry labels and look for ones no local operator makes."
 
 [[problem]]
 id = "Q0390"
@@ -986,6 +1160,9 @@ state_note = "Searched for unitarity bounds in Carrollian and flat-space edge th
 looked = "2026-12-26"
 context = "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory"
 latest = ["2612.35754"]
+scores = [3, 3, 4, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: decompose massive and massless exchange into flat-space edge modes and read off allowed dimensions."
 
 [[problem]]
 id = "Q0441"
@@ -1003,6 +1180,9 @@ state_note = "Searched for string calculations of unprotected one-point function
 looked = "2026-12-26"
 context = "a closed expression has not yet been found except in the case of chiral primaries"
 latest = ["2004.09514", "2507.15462"]
+scores = [2, 1, 4, 3, 4, 2, 2]
+scorers = 1
+score_note = "A hard strong-coupling string calculation that experts have left undone since 2018."
 
 [[problem]]
 id = "Q0492"
@@ -1020,6 +1200,9 @@ state_note = "Searched for one-loop double copy in anti-de Sitter space in sever
 looked = "2026-12-26"
 context = "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level"
 latest = []
+scores = [3, 2, 4, 3, 4, 4, 2]
+scorers = 1
+score_note = "Clear test, but one-loop graviton results in curved space are hard to bring to a comparable form."
 
 [[problem]]
 id = "Q0516"
@@ -1037,6 +1220,10 @@ state_note = "Searched for a complete expansion of the second integrated correla
 looked = "2026-12-26"
 context_after = "non-holomorphic Eisenstein series, we believe that"
 latest = ["2310.12322", "2602.06727", "2611.13086"]
+scores = [2, 3, 4, 3, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: fit a duality-symmetric ansatz to exact values at two to five colours. Same method worked for the first quantity."
+race = true
 
 [[problem]]
 id = "Q0578"
@@ -1054,6 +1241,9 @@ state_note = "Searched for the meaning of pole-skipping points outside the energ
 looked = "2026-12-26"
 context = "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density"
 latest = ["2610.31752", "2512.11024"]
+scores = [2, 3, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: find skipped points for charge and matter fields in several models and test links to measurable rates."
 
 [[problem]]
 id = "Q0579"
@@ -1071,6 +1261,9 @@ state_note = "Searched for crystal diffusion bounds tied to chaos. 2104.13084 fi
 looked = "2026-12-26"
 context = "which is the same value as the thermal diffusion in the EXB case"
 latest = ["2104.13084"]
+scores = [1, 3, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: alter the model's couplings and see if the two rates split. A detail of one model family."
 
 [[problem]]
 id = "Q0580"
@@ -1104,6 +1297,9 @@ state_note = "2112.01153 finds that strong momentum relaxation gives Homes' law 
 looked = "2026-12-26"
 context_after = "In high-temperature superconductors and some conventional superconductors, there is a universal property called"
 latest = ["2112.01153"]
+scores = [2, 3, 3, 3, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: vary impurity strength in a holographic superconductor. Gives one more model rather than a reason."
 
 [[problem]]
 id = "Q0704"
@@ -1120,6 +1316,9 @@ state = "open"
 state_note = "Searched for local stress tensors of generalised free fields in curved space. Nothing beyond the source thesis 2612.38554, from this month, was found."
 looked = "2026-12-26"
 latest = ["2612.38554"]
+scores = [2, 2, 4, 2, 5, 3, 2]
+scorers = 1
+score_note = "A thesis question in algebraic field theory; free scalar in flat space already shows the obstruction."
 
 [[problem]]
 id = "Q0781"
@@ -1136,6 +1335,9 @@ state = "open"
 state_note = "2606.04470 shows that a related minimal-web formula fails in random tensor networks for higher replica numbers, a warning rather than an answer. No gravity derivation of the quantum version was found."
 looked = "2026-12-26"
 latest = ["2606.04470", "2604.13261", "2612.38772"]
+scores = [3, 2, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "A gravity path integral proof is hard, and random tensor network checks already hint at trouble."
 
 [[problem]]
 id = "Q0782"
@@ -1152,6 +1354,9 @@ state = "open"
 state_note = "Searched for tripartite holographic codes and multi-entropy codes. 2609.38815 and 2606.04470 work nearby, but no three-party code with an equivalence proof was found."
 looked = "2026-12-26"
 latest = ["2609.38815", "2606.04470"]
+scores = [2.5, 2, 3, 3, 4, 3, 3]
+scorers = 4
+score_note = "Would tie three-party entropy to codes, but the right definition is missing and there's no first calculation beyond toy tensor networks."
 
 [[problem]]
 id = "Q0784"
@@ -1168,6 +1373,9 @@ state = "open"
 state_note = "Searched for time-separated reflected entropy and Schwinger-Keldysh states. 2508.20397 and 2612.40867 define objects that replace the quantum state across time, but no matching mirror-copy definition was found."
 looked = "2026-12-26"
 latest = ["2508.05158", "2508.20397", "2612.40867"]
+scores = [2, 2, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "A definition rather than a calculation; many variants could be proposed."
 
 [[problem]]
 id = "Q0785"
@@ -1186,6 +1394,9 @@ looked = "2026-12-26"
 context = "the timelike entanglement wedge does not appear to serve the same role as its spacelike counterpart"
 latest = ["2212.13266", "2412.21058", "2508.05158"]
 flag = "The partial answer is older than the source."
+scores = [2, 2, 2, 3, 3, 3, 3]
+scorers = 1
+score_note = "The algebraic half is known; what the drawn wedge means is an interpretive question."
 
 [[problem]]
 id = "Q0790"
@@ -1202,6 +1413,9 @@ state = "partly"
 state_note = "2510.17975 shows the delay appears in one spreading measure for a solvable model, and 2503.20943 studies the gravity side. No theorem on which distance rules always give it was found."
 looked = "2026-12-26"
 latest = ["2510.17975", "2503.20943", "2503.10753"]
+scores = [2, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "General theorem over loosely defined distance rules. Small examples exist already."
 
 [[problem]]
 id = "Q0791"
@@ -1218,6 +1432,9 @@ state = "open"
 state_note = "Searched for corrected Lloyd bounds and limits on complexity growth. 2312.12349 finds models that break the usual bound, and the review 2503.10753 lists the right bound as open."
 looked = "2026-12-26"
 latest = ["2503.10753", "2312.12349"]
+scores = [2, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "No agreed definition of complexity, so no clean first calculation for the bound."
 
 [[problem]]
 id = "Q0793"
@@ -1234,6 +1451,9 @@ state = "open"
 state_note = "2606.20220 extends the match between complexity and wormhole length to higher quantum order. No separate calculation of the complexity of fields inside, compared term by term, was found."
 looked = "2026-12-26"
 latest = ["2503.10753", "2606.20220"]
+scores = [2, 3, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: compute spread complexity of a free field on the two-dimensional background and compare one term."
 
 [[problem]]
 id = "Q0854"
@@ -1251,6 +1471,9 @@ state_note = "2008.12673 derives the matching equation in a two-dimensional quan
 looked = "2026-12-26"
 latest = ["2008.12673"]
 flag = "Close to solved in the lowest dimension; the higher-dimensional version is only proposed"
+scores = [3, 2, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "Done in two dimensions if complexity equals volume. Higher dimensions need a field theory definition of complexity that nobody agrees on."
 
 [[problem]]
 id = "Q0864"
@@ -1268,6 +1491,9 @@ state_note = "1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4
 looked = "2026-12-26"
 latest = ["1201.5394", "1311.4550"]
 flag = "Both partial answers are older than the source"
+scores = [2, 4, 5, 3, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: solve the coupled angular equations numerically for one Y(p,q) and check protected levels. Tedious and finite, but one technical table."
 
 [[problem]]
 id = "Q0865"
@@ -1286,6 +1512,9 @@ looked = "2026-12-26"
 context = "one has to analyze the operator spectrum along the full LS conformal manifold"
 latest = ["2611.33072", "2601.02692"]
 flag = "May need the perturbation method in 2607.24914"
+scores = [1, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: second-order perturbation around the known gravity solution. Heavy algebra that explains a few numbers in one theory."
 
 [[problem]]
 id = "Q0879"
@@ -1304,6 +1533,9 @@ looked = "2026-12-26"
 context = "we have a possible candidate for a large"
 latest = ["0912.4918"]
 flag = "The spectrum half was already done in 2009"
+scores = [2, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Half was done in 2009. The strong-force check of the gaps has no direct method beyond special protected quantities."
 
 [[problem]]
 id = "Q0882"
@@ -1321,6 +1553,9 @@ state_note = "2503.05862 and 2511.21809 propose one form of the rule, and 2301.0
 looked = "2026-12-26"
 latest = ["2503.05862", "2511.21809", "2301.08262", "2206.06703", "2612.08194"]
 flag = "The disproof has no known gravity twin"
+scores = [3, 3, 3, 5, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: test the candidate inequalities on charge tables of known holographic theories. Popular topic, and one general version has already failed."
 
 [[problem]]
 id = "Q0890"
@@ -1338,6 +1573,9 @@ state_note = "Searched for a universal lower bound on viscosity over entropy. We
 looked = "2026-12-26"
 context = "it is at least in principle possible to bound"
 latest = ["1005.5274", "2202.10473", "2510.21602"]
+scores = [3, 2, 4, 4, 4, 3, 4]
+scorers = 1
+score_note = "A universal floor would link gravity's consistency to fluids, but strong groups have only case-by-case bounds and no route to a full proof."
 
 [[problem]]
 id = "Q0933"
@@ -1355,6 +1593,9 @@ state_note = "Simulations agree with gravity at the lowest temperatures reached 
 looked = "2026-12-26"
 context = "of IR superconformal behaviour in the worldvolume theory on the D0-brane"
 latest = ["2210.04881", "2611.25022", "2611.14512"]
+scores = [3, 2, 4, 4, 4, 2, 4]
+scorers = 1
+score_note = "Tests a leading definition of M-theory, but very low temperature simulations with large matrices need far more than 4 cores."
 
 [[problem]]
 id = "Q0949"

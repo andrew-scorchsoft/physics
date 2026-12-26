@@ -18,6 +18,9 @@ looked = "2026-12-26"
 context_after = "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the"
 latest = ["2610.19149", "2501.17949"]
 flag = "Overlaps with Q0151"
+scores = [4, 2, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "Infrared divergences in four dimensions are the known obstacle, and strong groups are advancing. Affects most gravity bounds."
 
 [[problem]]
 id = "Q0116"
@@ -34,6 +37,9 @@ state = "open"
 state_note = "Searched twistor gravity at loop level. 2611.12096 gives two-loop gravity amplitudes with a chiral fermion, but only when all gravitons share one handedness. No mixed-handed twistor loop formula found."
 looked = "2026-12-26"
 latest = ["2611.12096"]
+scores = [4, 2, 4, 4, 4, 3, 4]
+scorers = 1
+score_note = "Big prize, but mixed-handed loop amplitudes have resisted twistor methods for decades."
 
 [[problem]]
 id = "Q0119"
@@ -51,6 +57,9 @@ state_note = "2409.05936 already covers graviton amplitudes and small-coupling c
 looked = "2026-12-26"
 context = "provide a concrete language for smooth celestial correlators in selected Yang-Mills and MHV sectors"
 latest = ["2409.05936", "2310.16687", "2604.09771"]
+scores = [2, 3, 4, 2, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: celestial transform of a six-gluon next-to-simplest amplitude, then an ansatz search for annihilating differential operators."
 
 [[problem]]
 id = "Q0122"
@@ -67,6 +76,9 @@ state = "partly"
 state_note = "Partial wave poles and channel dependence of scalar amplitudes are mapped (2612.41109), and logarithms from loops add branch cuts (2206.01757). 2612.35730 finds local operators cannot supply the full multiparticle spectrum. No complete map for loops found."
 looked = "2026-12-26"
 latest = ["2612.41109", "2206.01757", "2612.35730"]
+scores = [3, 3, 3, 3, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: map singularities of tree and one-loop scalar celestial amplitudes. Several recent papers cover parts."
 
 [[problem]]
 id = "Q0144"
@@ -84,6 +96,9 @@ state_note = "2202.08280 finds full gravitational amplitudes obey dispersion rel
 looked = "2026-12-26"
 context = "was argued to be controlled by the 'local growth' of the quantum amplitude"
 latest = ["2202.08280", "2102.03122", "2405.10100"]
+scores = [4, 2, 5, 4, 3, 3, 2]
+scorers = 1
+score_note = "Underpins most limits on quantum gravity, but the strict bound has eluded the experts who need it."
 
 [[problem]]
 id = "Q0145"
@@ -101,6 +116,9 @@ state_note = "Searched single-trajectory and infinite-spin amplitudes. 2606.0998
 looked = "2026-12-26"
 context = "there may exist an exact solution with a single trajectory that violates one of the assumptions"
 latest = ["2606.09980", "2612.07430"]
+scores = [3, 3, 5, 3, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: rerun the boundary bootstrap to high precision and guess the residues analytically. Would give a non-string graviton formula."
 
 [[problem]]
 id = "Q0146"
@@ -117,6 +135,9 @@ state = "partly"
 state_note = "For massless scalars without gravity, 2612.25308 follows one boundary into the other: at weak coupling the leading trajectory matches and the lower ones decouple. We found no matching study for gravitons."
 looked = "2026-12-26"
 latest = ["2612.25308"]
+scores = [3, 3, 2, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: run small versions of both graviton searches and compare spectra as weak coupling is relaxed. 'Explain' leaves room for argument."
 
 [[problem]]
 id = "Q0148"
@@ -133,6 +154,9 @@ state = "partly"
 state_note = "With maximal supersymmetry and extra assumptions, six-point consistency leaves only the Veneziano form (2609.29919). 2610.10712 finds many all-multiplicity completions once spectrum conditions are dropped. No general answer without supersymmetry. These are recent preprints."
 looked = "2026-12-26"
 latest = ["2609.29919", "2610.10712", "2612.00152"]
+scores = [3, 3, 5, 3, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: impose six-point factorisation on bespoke amplitudes with computer algebra and look for survivors."
 
 [[problem]]
 id = "Q0151"
@@ -150,6 +174,9 @@ state_note = "2610.19149 gives a finite four-dimensional positivity bound for sc
 looked = "2026-12-26"
 latest = ["2610.19149", "2612.37743"]
 flag = "Overlaps with Q0041"
+scores = [4, 2, 4, 5, 4, 4, 5]
+scorers = 1
+score_note = "Needed before any graviton limits apply to our world. Scalar bounds with walls exist; the graviton step needs new theory."
 
 [[problem]]
 id = "Q0194"
@@ -167,6 +194,9 @@ state_note = "1712.03928 gave detailed one-loop evidence that a finite counterte
 looked = "2026-12-26"
 context = "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function"
 latest = ["1712.03928", "2612.41288"]
+scores = [3, 3, 5, 2, 5, 5, 3]
+scorers = 1
+score_note = "First calculation: match the soft-scalar limits of the new invariants to published one-loop anomalous amplitudes. Bears on hidden finiteness of supergravity."
 
 [[problem]]
 id = "Q0209"
@@ -184,6 +214,9 @@ state_note = "2612.37743 extends the bound from eleven to five dimensions and st
 looked = "2026-12-26"
 context = "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation"
 latest = ["2612.37743", "2612.06779"]
+scores = [5, 3, 5, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: rerun the published supergravity bound with a minimum absorption at small impact parameter. Tests whether consistency alone forces string theory."
 
 [[problem]]
 id = "Q0210"
@@ -201,6 +234,9 @@ state_note = "Searched graviton bootstrap trial expressions and neural amplitude
 looked = "2026-12-26"
 context = "ansatz that can satisfy unitarity at all energies and for all spins, with a finite number of parameters"
 latest = ["2601.22145", "2612.37743"]
+scores = [3, 2, 5, 3, 4, 4, 2]
+scorers = 1
+score_note = "Sharp yes or no for the graviton bootstrap, but nobody knows how to build or exclude such an ansatz."
 
 [[problem]]
 id = "Q0220"
@@ -218,6 +254,9 @@ state_note = "The source is from December 2026 and nothing cites it yet. Six-poi
 looked = "2026-12-26"
 context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"
 latest = ["2612.39162", "2610.02124"]
+scores = [3, 3, 5, 1.5, 5, 4, 3]
+scorers = 4
+score_note = "First calculation: solve six-point factorisation conditions order by order for photon-like forces. Finite algebra testing how far symmetry fixes string theory."
 
 [[problem]]
 id = "Q0387"
@@ -235,6 +274,9 @@ state_note = "2512.13780 builds finite amplitudes that are analytic, crossing sy
 looked = "2026-12-26"
 context = "the formal frequency expansion of the standard S-matrix amplitudes results in a tower of"
 latest = ["2512.13780", "2505.04702", "2611.29691"]
+scores = [2, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Partly met by a rival formulation; a proof for the source's own probabilities is technical."
 
 [[problem]]
 id = "Q0388"
@@ -252,6 +294,9 @@ state_note = "Searched for infinity-free scattering with massless charges and gl
 looked = "2026-12-26"
 context = "that arise in such theories has not been completed"
 latest = ["2611.29691", "2608.18205", "2603.06297"]
+scores = [3, 2, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Collinear divergences have blocked this for decades, and a gluon version is harder still."
 
 [[problem]]
 id = "Q0394"
@@ -270,6 +315,9 @@ looked = "2026-12-26"
 context = "A natural expectation is that the kinematic Jacobi identities are due to an infinite-dimensional Lie algebra"
 latest = ["2111.15649", "2403.04614", "2612.22944", "2508.17933"]
 flag = "The tree-level answer (2111.15649) is older than the source"
+scores = [3, 2, 4, 5, 2, 4, 4]
+scorers = 1
+score_note = "Tree level is solved; extending the algebra to loops has resisted several strong groups."
 
 [[problem]]
 id = "Q0395"
@@ -286,6 +334,9 @@ state = "open"
 state_note = "Searched double copy papers on Kerr-Schild coordinates and general rules. We found many new examples, including the black ring in curvature form, but no procedure that outputs coordinates for a general spacetime."
 looked = "2026-12-26"
 latest = ["2611.36550", "2609.25209"]
+scores = [2, 2, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "No general criterion is suggested, though many worked examples exist to learn from."
 
 [[problem]]
 id = "Q0396"
@@ -303,6 +354,10 @@ state_note = "For pure gluons, local arrangements are ruled out at two loops wit
 looked = "2026-12-26"
 latest = ["2309.16558", "2609.10693", "2108.03030", "2608.05973"]
 flag = "The strong form looks false for pure gluon theory; the answer depends on whether non-local pieces are allowed"
+scores = [4, 2, 4, 5, 3, 4, 5]
+scorers = 1
+score_note = "Famous gravity-gauge link. Ruled out in local pure-gluon form; supersymmetric cases need very large loop computations."
+race = true
 
 [[problem]]
 id = "Q0397"
@@ -319,6 +374,9 @@ state = "partly"
 state_note = "2608.14512 and 2610.23384 give an exact map for one restricted family of gluon fields and conformally flat gravity. Nothing we found covers the complete theories."
 looked = "2026-12-26"
 latest = ["2608.14512", "2610.23384", "2205.02136"]
+scores = [4, 1, 3, 5, 3, 2, 4]
+scorers = 1
+score_note = "A true link between gauge theory and gravity, but far beyond a short calculation."
 
 [[problem]]
 id = "Q0398"
@@ -353,6 +411,9 @@ state = "partly"
 state_note = "2402.11595 obtains gravity's supertranslations from Maxwell symmetries at linear order. 2604.05262 finds that a different recipe, Kerr-Schild, does not map the symmetries. No version for interacting gluons and full gravity was found."
 looked = "2026-12-26"
 latest = ["2402.11595", "2612.04631", "2604.05262"]
+scores = [3, 2, 3, 3, 2, 3, 3]
+scorers = 1
+score_note = "Linear version is known, and one obvious extension has just failed. The full map has no clear start."
 
 [[problem]]
 id = "Q0403"
@@ -369,6 +430,9 @@ state = "partly"
 state_note = "2305.05688 finds that the conditions cut the allowed pion corrections sharply as particles are added. 2612.16426 classifies corrections that keep the zeros for any number, but leaves the double copy test open."
 looked = "2026-12-26"
 latest = ["2305.05688", "2612.16426"]
+scores = [3, 3, 5, 4, 3, 5, 5]
+scorers = 1
+score_note = "First calculation: extend the kinematic relations test of pion corrections to more particles with exact linear algebra."
 
 [[problem]]
 id = "Q0404"
@@ -403,6 +467,9 @@ state_note = "1411.2230 says the unusual order would spoil the cancellation of l
 looked = "2026-12-26"
 latest = ["1411.2230", "1405.3413", "2205.11477"]
 flag = "The main counter-argument is from 2014, before the source"
+scores = [3, 3, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: one simple inclusive rate with a soft graviton, taking the soft limit before removing the regulator."
 
 [[problem]]
 id = "Q0411"
@@ -420,6 +487,9 @@ state_note = "Partial lists exist: 1801.01496 for photons, 2104.10693 for photon
 looked = "2026-12-26"
 context = "For scalars, the situation is very well understood"
 latest = ["1801.01496", "2104.10693", "2611.38141"]
+scores = [2, 3, 4, 2, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: search soft-limit ansatz for photons and scalars order by order. A full proof is harder."
 
 [[problem]]
 id = "Q0414"
@@ -437,6 +507,9 @@ state_note = "2508.09246 and 2610.01101 derive string formulas from other assump
 looked = "2026-12-26"
 context = "needed to prove the uniqueness of the high-energy limit of the amplitude does not follow from basic principles, and is thus genuinely an extra assumption"
 latest = ["1607.04253", "2508.09246", "2610.01101"]
+scores = [5, 2, 5, 4, 3, 4, 4]
+scorers = 1
+score_note = "Would show strings are forced at high energy. Agents could hunt for counterexample amplitudes, but this is well worked."
 
 [[problem]]
 id = "Q0415"
@@ -454,6 +527,9 @@ state_note = "2610.27084 finds that extra high-energy softness does pick out the
 looked = "2026-12-26"
 context = "to strengthen this conclusion it would be desirable to extend our primal ansatzes both for the closed and open string cases"
 latest = ["2610.27084", "2610.27667"]
+scores = [3, 4, 3, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: build graviton amplitudes from sums of known ones and compare allowed low-energy coefficients with a small bootstrap."
 
 [[problem]]
 id = "Q0418"
@@ -472,6 +548,9 @@ looked = "2026-12-26"
 context_after = "A natural next step in this direction would be to revisit modified crossing rules in Chern-Simons-matter theories"
 latest = ["2210.07272"]
 flag = "The proposal predates the source"
+scores = [2, 2, 4, 3, 3, 3.5, 3]
+scorers = 4
+score_note = "Deriving the conjectured crossing rule needs new theory rather than computing. Matters mainly for two-dimensional systems."
 
 [[problem]]
 id = "Q0421"
@@ -489,6 +568,9 @@ state_note = "Searched flux tube bootstrap and lattice work. The source paper's 
 looked = "2026-12-26"
 context = "the optimal S-matrices at this point of the Matrioska choose to"
 latest = ["2602.15097", "2411.03435"]
+scores = [2, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: rebuild the flux tube bootstrap at the extreme point and add the extra state to spectrum predictions."
 
 [[problem]]
 id = "Q0422"
@@ -506,6 +588,9 @@ state_note = "Lattice data now fit an almost solvable string with an axion (2411
 looked = "2026-12-26"
 context = "thus enhancing approximate low energy integrability"
 latest = ["2411.03435", "2310.20698", "2612.22961"]
+scores = [2, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "Needs a multi-particle flux tube bootstrap that has only been set up in simpler cases."
 
 [[problem]]
 id = "Q0423"
@@ -523,6 +608,9 @@ state_note = "Bootstrap papers now bound the forward cross-section at finite ene
 looked = "2026-12-26"
 context = "the maximal growth rate that can be constructed is tantalizingly close to the proven Jin-Martin upper bound"
 latest = ["2506.04313", "2506.22546"]
+scores = [2, 3, 5, 4, 5, 5, 4]
+scorers = 1
+score_note = "First calculation: optimise the published ansatz amplitudes with a larger basis and extrapolate the growth exponent. Settles a basic field theory gap."
 
 [[problem]]
 id = "Q0424"
@@ -540,6 +628,9 @@ state_note = "Searched strict-unitarity and neural bootstrap papers. 2607.24922 
 looked = "2026-12-26"
 context = "they do not respect the detailed analytic structure of the scattering amplitude"
 latest = ["2601.22145", "2607.24922"]
+scores = [2, 3, 3, 2, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: iterate the strict unitarity equations in low dimensions towards known extreme amplitudes. Convergence is delicate."
 
 [[problem]]
 id = "Q0425"
@@ -558,6 +649,9 @@ looked = "2026-12-26"
 context = "Our current methods could not solve the complex numerical problem of Aks screening beyond"
 latest = ["2301.13219", "2601.22145", "2612.00234"]
 flag = "The limit is older than the source"
+scores = [2, 3, 4, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: numerical bootstrap minimising particle production over many spins. Known codes, but heavy at high spin."
 
 [[problem]]
 id = "Q0426"
@@ -575,6 +669,9 @@ state_note = "Searched for analytic high-energy work on these equations. Only th
 looked = "2026-12-26"
 context = "we observed transparency and logarithmically decaying observables such as spectral densities"
 latest = ["2601.22145"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: insert a log-decay ansatz into the elastic unitarity equations and solve for the exponent."
 
 [[problem]]
 id = "Q0427"
@@ -592,6 +689,9 @@ state_note = "Searched work on the double discontinuity. 2601.22145 solves model
 looked = "2026-12-26"
 context = "the double discontinuity is required to unitarize even the S-wave"
 latest = ["2412.09610", "2601.22145"]
+scores = [2, 2, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "Hard non-linear bootstrap problem; only solvable toy models are within reach."
 
 [[problem]]
 id = "Q0428"
@@ -610,6 +710,9 @@ looked = "2026-12-26"
 context = "It would also be interesting to input hard scattering information into the S-matrix Bootstrap"
 latest = ["2309.12402", "2505.19332", "2611.38124"]
 flag = "Close to solved: the method exists and shrinks the solutions, but strict limits are the remaining gap"
+scores = [2, 2, 4, 3, 2, 3, 3]
+scorers = 1
+score_note = "The gauge theory bootstrap already does most of this; strict limits are a hard addition."
 
 [[problem]]
 id = "Q0430"
@@ -627,6 +730,9 @@ state_note = "Searched pion bootstrap papers. 2605.21582 adds tighter limits on 
 looked = "2026-12-26"
 context_after = "it would be interesting to examine whether flattening also occurs in the pion bootstrap or for abelian scalar models"
 latest = ["2605.21582", "2606.14676"]
+scores = [3, 4, 3, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: small semidefinite programs for pion-like scattering, measuring how the allowed region's thickness shrinks with order."
 
 [[problem]]
 id = "Q0439"
@@ -644,6 +750,9 @@ state_note = "Searched positivity and large-N bootstrap work on photon couplings
 looked = "2026-12-26"
 context = "for the question of whether the Higgs is composite or not"
 latest = ["2612.41357"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: numerical positivity bounds on pion-photon amplitudes, looking for an extremal one with an unsuppressed coupling."
 
 [[problem]]
 id = "Q0519"
@@ -661,6 +770,9 @@ state_note = "2609.04839 links the reversal to a symmetry of cluster algebras. 2
 looked = "2026-12-26"
 context = "relations between different amplitudes of that type given by the antipode map"
 latest = ["2609.04839", "2610.00803", "2502.00862", "2212.02410"]
+scores = [2, 3, 3, 2, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: test reversal symmetry on published symbols with cluster algebra automorphisms. Specialists are moving quickly."
 
 [[problem]]
 id = "Q0637"
@@ -677,6 +789,9 @@ state = "open"
 state_note = "Searched for high-energy limits of spinning scattering at third order and looked at all ten citing papers. The source 2603.04214 states it as a conjecture, and no proof or counterexample was found."
 looked = "2026-12-26"
 latest = ["2603.04214"]
+scores = [2, 3, 5, 2, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: take the high-energy limit of published third-order results at quadratic spin, then push one order further. One conjecture."
 
 [[problem]]
 id = "Q0638"
@@ -694,6 +809,10 @@ state_note = "Searched for relations between radiated and conservative parts of 
 looked = "2026-12-26"
 context_after = "holds at arbitrary order in the heavy black hole spin"
 latest = ["2603.04214"]
+scores = [2, 3, 5, 2, 5, 5, 2]
+scorers = 1
+score_note = "First calculation: extend the known one-loop fly-by amplitude to sixth power in spin and test the relation."
+race = true
 
 [[problem]]
 id = "Q0639"
@@ -711,6 +830,9 @@ state_note = "2610.40101 fixes the simpler four-point contact terms to sixth ord
 looked = "2026-12-26"
 context = "genuine five-point contact terms begin to contribute"
 latest = ["2603.04214", "2610.40101", "2608.18218", "2512.24549"]
+scores = [2, 2, 4, 4, 5, 4, 4]
+scorers = 1
+score_note = "Specialist teams are extracting these terms from black hole perturbation theory; five points is a large step."
 
 [[problem]]
 id = "Q0640"
@@ -728,6 +850,9 @@ state_note = "Searched for heavy-mass effective theory at fourth and fifth order
 looked = "2026-12-26"
 context = "particularly the fourth and fifth orders, is another avenue"
 latest = ["2603.04214", "2612.21281"]
+scores = [2, 1, 5, 3, 3, 4, 3]
+scorers = 1
+score_note = "Fourth-order integrals took expert teams years, and the answer is already known by other methods."
 
 [[problem]]
 id = "Q0999"

@@ -16,6 +16,9 @@ state = "open"
 state_note = "Searched Sorkin-Johnston states with cosmology, power spectra and the microwave background. No computed spectrum compared with data was found since the source."
 looked = "2026-12-26"
 latest = []
+scores = [3, 4, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: mode-by-mode Sorkin-Johnston spectrum for radiation then matter expansion, against the measured tilt and amplitude."
 
 [[problem]]
 id = "Q0053"
@@ -32,6 +35,9 @@ state = "partly"
 state_note = "2304.05426 reviews robust singularity resolution in loop quantum cosmology, and 2405.12296 finds a bounce in three versions of the quantisation. No classification of all allowed quantisations was found."
 looked = "2026-12-26"
 latest = ["2304.05426", "2405.12296"]
+scores = [3, 3, 3, 4, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: numerically evolve a wide family of quantisation choices and classify which bounce."
 
 [[problem]]
 id = "Q0054"
@@ -48,6 +54,9 @@ state = "partly"
 state_note = "A bounce appears in the one-vertex model of quantum-reduced loop gravity (2604.00999), and a spin foam model on two hypercubes resembles one (2402.07984). Neither is the full theory with controlled errors."
 looked = "2026-12-26"
 latest = ["2604.00999", "2402.07984"]
+scores = [4, 2, 3, 5, 3, 3, 4]
+scorers = 1
+score_note = "A long-standing gap for loop gravity, but controlled errors in the full theory are far away."
 
 [[problem]]
 id = "Q0216"
@@ -65,6 +74,9 @@ state_note = "2411.05912 finds a positive finite brane tension in a bottom-up mo
 looked = "2026-12-26"
 context = "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes"
 latest = ["2411.05912"]
+scores = [3, 2, 4, 3, 4, 3, 2]
+scorers = 1
+score_note = "Searching orientifold brane set-ups is possible, but a controlled lifetime without supersymmetry isn't."
 
 [[problem]]
 id = "Q0217"
@@ -82,6 +94,9 @@ state_note = "Real-time calculations for simple cosmologies still disagree and f
 looked = "2026-12-26"
 context = "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach"
 latest = ["1805.01609", "2404.18609", "2612.16351", "2607.08815"]
+scores = [3, 2, 3, 4, 2, 3, 3]
+scorers = 1
+score_note = "Real-time calculations have been fought over since 2017, and the choice of rule may not be settled by calculation."
 
 [[problem]]
 id = "Q0318"
@@ -99,6 +114,9 @@ state_note = "2106.09853 claims an explicit string model of aligned axions meets
 looked = "2026-12-26"
 context = "surveys of axion landscapes in string theory have so far found them to be barren of large-field natural inflation"
 latest = ["2106.09853", "1603.01259", "2608.14780"]
+scores = [4, 2, 4, 4, 3, 3, 4]
+scorers = 1
+score_note = "A verdict would test quantum gravity against inflation, but full control of string examples has eluded experts."
 
 [[problem]]
 id = "Q0346"
@@ -115,6 +133,9 @@ state = "open"
 state_note = "Searched Higgs stability during kination. 2604.01084 and its companion study a dark scalar coupled to the Higgs instead. We found no tunnelling or heating calculation for the plain Standard Model case."
 looked = "2026-12-26"
 latest = ["2604.01084"]
+scores = [2, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: tunnelling rate with a time-varying curvature term using bounce solvers with running couplings."
 
 [[problem]]
 id = "Q0349"
@@ -131,6 +152,9 @@ state = "open"
 state_note = "2506.11795 gets the full distribution from lattice simulations for ordinary kinetic energy, and 2211.14900 treats unusual kinetic terms without it. We found no paper doing both."
 looked = "2026-12-26"
 latest = ["2506.11795", "2211.14900", "2609.29743"]
+scores = [1, 4, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: stochastic simulation of the bump model with an altered kinetic term, reading off the tail. One model family."
 
 [[problem]]
 id = "Q0360"
@@ -147,6 +171,9 @@ state = "open"
 state_note = "2608.01762 treats a continuous spread of extra-dimensional gravitons and finds it can wash out the oscillation. 2510.19900 studies warped dimensions. We found no calculation with several evenly spaced unification rungs and a forecast."
 looked = "2026-12-26"
 latest = ["2608.01762", "2510.19900"]
+scores = [3, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: add several exchanged ladder rungs to the known three-point template and compare shapes."
 
 [[problem]]
 id = "Q0361"
@@ -180,6 +207,9 @@ state = "partly"
 state_note = "2610.10693 gives a general theory of spin-one particles and their three-point and higher signals. 2509.08888 shows two common descriptions of spinning particles agree for observables. Neither gives a feature that separates spin one from higher spins."
 looked = "2026-12-26"
 latest = ["2610.10693", "2509.08888"]
+scores = [2, 4, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: compare exchange three-point shapes for spins one to four and test for degeneracy numerically."
 
 [[problem]]
 id = "Q0467"
@@ -196,6 +226,9 @@ state = "partly"
 state_note = "2512.14530 predicts weak wave signals for all numbers of colours using lattice inputs, and 2603.22088 simulates a critical bubble. Lattice values for fluid flow and wall friction are still missing."
 looked = "2026-12-26"
 latest = ["2512.14530", "2603.22088", "2608.13557"]
+scores = [2, 1, 2, 3, 4, 2, 4]
+scorers = 1
+score_note = "Transport and wall friction need lattice gauge simulations not feasible here."
 
 [[problem]]
 id = "Q0506"
@@ -213,6 +246,9 @@ state_note = "2212.00791 shows that a common blinding step biases such measureme
 looked = "2026-12-26"
 context = "using a different type of analysis (likelihood with marginalisation over certain parameters), arrives at a lower dipole significance level of"
 latest = ["2212.00791", "2212.02458", "2401.00888", "2512.14441"]
+scores = [3, 4, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: refit the public quasar table with both statistics and swap choices one at a time. Result may only explain a weak hint."
 
 [[problem]]
 id = "Q0552"
@@ -230,6 +266,9 @@ state_note = "2602.10178 disputes a claimed joint detection because the tests we
 looked = "2026-12-26"
 context = "Certain violations of statistical isotropy or other anomalies on large scales in the CMB have also been reported"
 latest = ["2602.10178", "2612.10516"]
+scores = [3, 3, 3, 4, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: fix one joint statistic on simulations, then apply it to public Planck polarisation and lensing maps."
 
 [[problem]]
 id = "Q0566"
@@ -247,6 +286,9 @@ state_note = "We searched for two-fluid initial conditions with streaming. 2008.
 looked = "2026-12-26"
 context = "enables an extension of Lagrangian Perturbation theory for multiple fluids"
 latest = ["2008.09124"]
+scores = [1, 3, 4, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: second-order two-fluid perturbation theory with a stream solved numerically. Useful to cosmologists only."
 
 [[problem]]
 id = "Q0567"
@@ -264,6 +306,9 @@ state_note = "2511.10005 and Euclid papers 2503.15333 and 2503.13602 measure how
 looked = "2026-12-26"
 context = "the impact it leaves on galaxies and dark matter haloes is still a matter of ongoing research"
 latest = ["2511.10005", "2503.15333", "2503.13602", "2304.12346"]
+scores = [1, 2, 2, 4, 2, 2, 4]
+scorers = 1
+score_note = "Big surveys are measuring this now, and no single number would settle it."
 
 [[problem]]
 id = "Q0583"
@@ -281,6 +326,9 @@ state_note = "2404.08416 finds early pairs dominate mergers, and 2410.01876 simu
 looked = "2026-12-26"
 context_after = "Another complication is that the perturbation of early binaries and their formation by three-body capture may significantly contribute to the merger rate"
 latest = ["2404.08416", "2410.01876", "2607.06737"]
+scores = [2, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Needs large N-body simulations from early times to today; groups with codes are on it."
 
 [[problem]]
 id = "Q0584"
@@ -299,6 +347,9 @@ looked = "2026-12-26"
 context = "binaries are not expected to be disrupted"
 latest = ["2404.08416", "2608.26247", "2604.19316"]
 flag = "We did not read the full rate sections of these papers"
+scores = [2, 3, 4, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: small few-body simulations of disturbed pairs with mixed masses, fitted to a derived formula."
 
 [[problem]]
 id = "Q0585"
@@ -315,6 +366,9 @@ state = "open"
 state_note = "2205.06065 and 2012.03705 build models with sharp turns that make black holes. Lattice studies such as 2403.12811 and 2607.01780 cover other models. We found no lattice study of a sharp turn."
 looked = "2026-12-26"
 latest = ["2205.06065", "2012.03705", "2403.12811", "2607.01780"]
+scores = [1.5, 2.5, 3, 4, 4, 2.5, 3.5]
+scorers = 4
+score_note = "Needs lattice simulations of strongly interacting ripples far into the tail. Concerns one way of making early black holes."
 
 [[problem]]
 id = "Q0587"
@@ -333,6 +387,9 @@ looked = "2026-12-26"
 context_after = "to test the enhanced exponential tails that"
 latest = ["2210.04812", "2207.06317"]
 flag = "Both papers are older than the source"
+scores = [2, 3, 2, 3, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: put non-Gaussian tails into mass functions and compare with public galaxy counts. Astrophysical uncertainty blurs it."
 
 [[problem]]
 id = "Q0589"
@@ -351,6 +408,9 @@ looked = "2026-12-26"
 context = "scalar waves are expected to be relativistic"
 latest = ["2607.19469", "2612.13695", "2601.21878"]
 flag = "Recent unchecked preprints"
+scores = [2, 3, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: feed the published lattice pressure history into a collapse threshold model and count black holes. Assumptions remain."
 
 [[problem]]
 id = "Q0590"
@@ -368,6 +428,9 @@ state_note = "2306.11810 finds the starting spin is negligible unless the matter
 looked = "2026-12-26"
 context = "to the small spins generic to collapse out of a radiation background"
 latest = ["2306.11810"]
+scores = [1, 1, 3, 1, 4, 1, 2]
+scorers = 1
+score_note = "Needs three-dimensional relativistic collapse simulations."
 
 [[problem]]
 id = "Q0602"
@@ -386,6 +449,9 @@ looked = "2026-12-26"
 context = "why the volume average of the compaction function has a critical threshold which does not depend on the profile"
 latest = ["2405.05208", "2612.11403", "2510.02006", "2410.03451"]
 flag = "Newer results suggest the rule is only approximate"
+scores = [1.5, 3, 3, 3.5, 2, 3, 4]
+scorers = 4
+score_note = "First calculation: spherical collapse runs over many density shapes. Newer papers already suggest the rule is only approximate."
 
 [[problem]]
 id = "Q0603"
@@ -403,6 +469,9 @@ state_note = "2502.01617 finds that birth clustering hardly matters in common mo
 looked = "2026-12-26"
 context_after = "It may significantly affect the merger rates of coalescing binaries"
 latest = ["2502.01617", "2609.01331", "2604.19316"]
+scores = [2, 2, 3, 4, 2, 2, 4]
+scorers = 1
+score_note = "Common models already show birth clustering barely matters; the rest needs big simulations."
 
 [[problem]]
 id = "Q0604"
@@ -437,6 +506,9 @@ state = "open"
 state_note = "We searched for loop corrections in warm inflation and found none. 2610.36591 studies black holes in a simple warm model but does not compute quantum corrections."
 looked = "2026-12-26"
 latest = ["2610.36591"]
+scores = [2, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: one-loop correction with a thermal bath from stochastic mode functions, though renormalisation is subtle."
 
 [[problem]]
 id = "Q0606"
@@ -453,6 +525,9 @@ state = "open"
 state_note = "2304.14260 discusses when multi-field black hole models stay calculable, and 2601.08675 computes one loop for gravitational waves with an extra field. We found no one-loop density calculation in a standard two-field model checked on a lattice."
 looked = "2026-12-26"
 latest = ["2304.14260", "2601.08675", "2504.13251"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: one-loop spectrum correction in a standard two-field model from numerical mode functions."
 
 [[problem]]
 id = "Q0609"
@@ -489,6 +564,9 @@ looked = "2026-12-26"
 context = "exquisite control of the large-scale systematics for the power spectrum and bispectrum constraints has to be achieved"
 latest = ["2411.14947", "2512.04266"]
 flag = "Search for imaging-flaw tests was brief"
+scores = [1, 2, 3, 4, 2, 3, 4]
+scorers = 1
+score_note = "Survey teams with mock catalogues and computing are already doing this."
 
 [[problem]]
 id = "Q0611"
@@ -507,6 +585,9 @@ looked = "2026-12-26"
 context = "need not be a good approximation for modes with"
 latest = ["2612.25875"]
 flag = "Rests on a recent unchecked preprint"
+scores = [2, 2, 3, 3, 1, 3, 2]
+scorers = 1
+score_note = "A December 2026 preprint seems to have done the main calculation."
 
 [[problem]]
 id = "Q0612"
@@ -525,6 +606,9 @@ looked = "2026-12-26"
 context_after = "super-Hubble evolution during inflation acts to diagonalize the density matrix in a field basis"
 latest = ["2606.07663"]
 flag = "The key paper was seen as an abstract on INSPIRE with no arXiv ID"
+scores = [2, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "Conceptual link between inflation and quantum theory, but results depend on the chosen environment and reheating model."
 
 [[problem]]
 id = "Q0613"
@@ -541,6 +625,9 @@ state = "partly"
 state_note = "2206.01120 shows the old source vanishes at leading order. 2607.28321 derives transport equations order by order but leaves out mixing between particle types, which is the part being asked about."
 looked = "2026-12-26"
 latest = ["2206.01120", "2607.28321"]
+scores = [2, 3, 4, 4, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: extend the known expansion to two mixing species. Laborious algebra; matters for matter-creation models."
 
 [[problem]]
 id = "Q0614"
@@ -557,6 +644,9 @@ state = "open"
 state_note = "2609.07467 computes the rate precisely in the Standard Model only near thermal balance. We found no derivation for disturbed particle speeds near bubble walls."
 looked = "2026-12-26"
 latest = ["2609.07467", "2607.24026"]
+scores = [2, 2, 4, 3, 4, 2, 4]
+scorers = 1
+score_note = "Needs non-equilibrium lattice or kinetic theory for the gauge fields."
 
 [[problem]]
 id = "Q0615"
@@ -575,6 +665,9 @@ looked = "2026-12-26"
 context = "the generated baryon asymmetry is much smaller than the observed value"
 latest = ["2606.04229", "2102.12490", "2210.16305", "2111.02393"]
 flag = "Singlet results are older than the source"
+scores = [2, 3, 3, 4, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: scan one richer Higgs model for both signals. Many groups do such scans already."
 
 [[problem]]
 id = "Q0616"
@@ -593,6 +686,9 @@ looked = "2026-12-26"
 context_after = "The electron EDM only constrains one combination of CPV phases"
 latest = ["2108.04249", "2103.16569", "2601.21374"]
 flag = "Answer may be older than the source, so check which two calculations it compares"
+scores = [2, 3, 4, 2, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: rerun transport equations with both source terms on identical inputs. Probably answered already for the main pair."
 
 [[problem]]
 id = "Q0617"
@@ -610,6 +706,9 @@ state_note = "2402.14468 covers matter made by fast walls in other models. We fo
 looked = "2026-12-26"
 context = "may give rise to very large bubble wall velocities"
 latest = ["2402.14468", "2306.01305"]
+scores = [2, 3, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: transport equations at high wall speed for a composite Higgs benchmark. Model dependent."
 
 [[problem]]
 id = "Q0619"
@@ -627,6 +726,9 @@ state_note = "2412.14239 claims monopoles can help make matter through a hidden 
 looked = "2026-12-26"
 context = "during which the plasma is driven out of equilibrium in the vicinity of the expanding bubble walls"
 latest = ["2412.14239", "2612.37779"]
+scores = [2, 2, 4, 1, 4, 3, 3]
+scorers = 1
+score_note = "Needs transport near bubble walls plus uncertain monopole reaction rates; one passing suggestion."
 
 [[problem]]
 id = "Q0620"
@@ -643,6 +745,9 @@ state = "open"
 state_note = "2505.19066 computes exchange patterns with a regular wobble but does not prove or break the probability rule. We found no proof with loops."
 looked = "2026-12-26"
 latest = ["2505.19066", "2401.10212"]
+scores = [2, 4, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: tree exchange diagrams with discrete scale symmetry, testing the proposed rule beyond contact terms."
 
 [[problem]]
 id = "Q0621"
@@ -659,6 +764,9 @@ state = "partly"
 state_note = "2511.00152 and 2505.19066 extend the rule-based method to regular wobbles during inflation. We found no formula for a single sudden step."
 looked = "2026-12-26"
 latest = ["2511.00152", "2505.19066"]
+scores = [2, 4, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: in-in three-point function for a sharp step, compared with a rule-based ansatz. Direct formulas are already known."
 
 [[problem]]
 id = "Q0622"
@@ -676,6 +784,9 @@ state_note = "2604.14549 gives equations for the simplest loop with massive part
 looked = "2026-12-26"
 latest = ["2604.14549", "2611.31214", "2604.22918"]
 flag = "Close to solved, but recent preprints. 2604.14549 was corrected in October 2026"
+scores = [2, 4, 5, 2, 2, 5, 3]
+scorers = 1
+score_note = "First calculation: numerically integrate the simplest loop and check the recently published equations. Mostly solved by others."
 
 [[problem]]
 id = "Q0623"
@@ -692,6 +803,9 @@ state = "open"
 state_note = "We checked all 11 citing papers and searched by keyword. None names a theory behind the solution or rules one out."
 looked = "2026-12-26"
 latest = []
+scores = [2, 3, 4, 2, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: decompose the solution into exchanged particles and check positivity. Negative weights would rule it out."
 
 [[problem]]
 id = "Q0624"
@@ -709,6 +823,9 @@ state_note = "We searched for exact unitarity statements for the wavefunction. 2
 looked = "2026-12-26"
 context = "we can refer to the collective constraints coming from the cosmological cutting rules as a"
 latest = ["2408.17406", "2512.22652", "2609.20925"]
+scores = [3, 2, 3, 4, 4, 3, 3]
+scorers = 1
+score_note = "Would firm up cosmological correlators at strong coupling, but the exact form is unknown."
 
 [[problem]]
 id = "Q0625"
@@ -726,6 +843,9 @@ state_note = "2506.19198 and 2512.20706 derive limits on inflation signals from 
 looked = "2026-12-26"
 context = "The consequences of the positivity of this spectral density have not been fully explored"
 latest = ["2506.19198", "2512.20706", "2306.00090"]
+scores = [3, 2, 3, 5, 3, 4, 4]
+scorers = 1
+score_note = "Widely wanted and suits computation, but no rigorous positivity setup is agreed, so there is no sure first step."
 
 [[problem]]
 id = "Q0628"
@@ -743,6 +863,9 @@ state_note = "2203.16450 shows walls trigger the change in a simpler singlet mod
 looked = "2026-12-26"
 latest = ["2203.16450", "2605.31194"]
 flag = "2203.16450 is older than the source"
+scores = [2, 3, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: solve wall profiles and seeded bubbles in a two-Higgs potential and compare tunnelling actions."
 
 [[problem]]
 id = "Q0629"
@@ -760,6 +883,9 @@ state_note = "2512.04986 and 2606.30087 study black holes and relics from flat s
 looked = "2026-12-26"
 context = "If eternal inflation is a problem, this sets limits on model building"
 latest = ["2512.04986", "2606.30087", "2602.08338"]
+scores = [2, 4, 4, 2, 4.5, 4, 3]
+scorers = 4
+score_note = "First calculation: scan flat-spot shapes and apply the published endless inflation test. Quick, but it stays inside one family of models."
 
 [[problem]]
 id = "Q0630"
@@ -777,6 +903,9 @@ state_note = "2512.04986 compares relic bubbles with ordinary collapse on a flat
 looked = "2026-12-26"
 context_after = "of PBHs contains a baby universe, and what is the detailed space-time structure at the interface"
 latest = ["2512.04986", "2601.21878", "2606.30087"]
+scores = [2, 2, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Needs random inflation joined to numerical relativity over a huge range of scales."
 
 [[problem]]
 id = "Q0631"
@@ -793,6 +922,9 @@ state = "open"
 state_note = "We searched for newer measures. 2205.09772 proposes a local quantum-gravity measure, and 2605.27107 (May 2026) still calls the measure problem unsolved."
 looked = "2026-12-26"
 latest = ["2205.09772", "2605.27107"]
+scores = [4, 1, 2, 5, 5, 2, 3]
+scorers = 1
+score_note = "Famous problem with no agreed idea of what a right answer would look like."
 
 [[problem]]
 id = "Q0632"
@@ -810,6 +942,9 @@ state_note = "2307.13614 finds upward jumps allowed with rates that fit detailed
 looked = "2026-12-26"
 context_after = "For most of our analysis we will remain agnostic about the nature of transition rates"
 latest = ["2307.13614", "2608.00159", "2612.02575"]
+scores = [3, 2, 4, 3, 2, 2.5, 3]
+scorers = 4
+score_note = "Matters for which universes are common. Several recent papers already recover the usual rate, and definitions of the process are disputed."
 
 [[problem]]
 id = "Q0633"
@@ -828,6 +963,9 @@ looked = "2026-12-26"
 context_after = "It is also violated by the mechanism of nucleating localized, high-energy regions proposed recently"
 latest = ["1909.01975", "2310.00284"]
 flag = "Main result is older than the source"
+scores = [3, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Needs a trusted constraint-equation calculation with the degenerate point handled; experts still disagree."
 
 [[problem]]
 id = "Q0634"
@@ -846,6 +984,9 @@ looked = "2026-12-26"
 context = "the interplay between such a classical NEC-violating background and its superimposed quantum fluctuations could introduce novel stochastic dynamics"
 latest = ["2503.19955", "2512.04934"]
 flag = "Both papers are older than the source"
+scores = [2, 4, 4, 1, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: integrate the negative-energy bound along light rays in each published bounce model. Several are already done."
 
 [[problem]]
 id = "Q0635"
@@ -862,6 +1003,9 @@ state = "open"
 state_note = "The source is days old. We searched for scans of this model and found none."
 looked = "2026-12-26"
 latest = ["2612.40851"]
+scores = [2, 4, 3, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: scan heavy neutrino masses with running couplings and look for an exception. One new model."
 
 [[problem]]
 id = "Q0636"
@@ -880,6 +1024,9 @@ looked = "2026-12-26"
 context_after = "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways"
 latest = ["1312.4447", "1510.06305", "2410.12180"]
 flag = "High-energy case answered after the source"
+scores = [3, 2, 3, 4, 2, 4, 4]
+scorers = 1
+score_note = "High-energy versions are already covered; escape routes at low energy make a full no-go unlikely."
 
 [[problem]]
 id = "Q0777"
@@ -896,6 +1043,9 @@ state = "open"
 state_note = "Searched for graviton three-point patterns in quadratic and Weyl gravity, ghosts and fakeons during inflation. No calculation answering it was found beyond the source 2510.05204."
 looked = "2026-12-26"
 latest = ["2510.05204"]
+scores = [3, 3, 4, 2, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: the in-in three-graviton integral with a massive spin-2 ghost. Heavy algebra, but it tests a candidate quantum gravity theory."
 
 [[problem]]
 id = "Q0845"
@@ -913,6 +1063,9 @@ state_note = "1704.08888 simulates a cold, sudden switch-on and finds a twist pr
 looked = "2026-12-26"
 latest = ["1704.08888"]
 flag = "The partial answer is older than the source"
+scores = [1, 2, 4, 3, 3, 2, 3]
+scorers = 1
+score_note = "Needs large three-dimensional lattice simulations with lopsided terms. Matters for cosmic magnetic fields, not for unification."
 
 [[problem]]
 id = "Q1016"

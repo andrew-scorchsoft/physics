@@ -17,6 +17,9 @@ state_note = "2412.01544 proves steady states of the spherical Vlasov-Poisson sy
 looked = "2026-12-26"
 latest = ["2412.01544"]
 flag = "Meets the \"settled by\" test for the spherical Newtonian case only"
+scores = [1, 2, 4, 1, 2, 3, 3]
+scorers = 1
+score_note = "Fixed-point proof for a numerical recipe; the spherical case is done and the rest is technical."
 
 [[problem]]
 id = "Q0002"
@@ -33,6 +36,9 @@ state = "open"
 state_note = "2305.02098 reviews stability results. 2612.29428 shows that certain minimisers are static solutions when compactness is small. No full non-linear stability proof for non-trivial steady states was found."
 looked = "2026-12-26"
 latest = ["2305.02098", "2612.29428"]
+scores = [1, 1, 5, 3, 4, 1, 2]
+scorers = 1
+score_note = "A hard nonlinear stability theorem in mathematical relativity."
 
 [[problem]]
 id = "Q0011"
@@ -50,6 +56,9 @@ state_note = "2607.20678 shows that on null slices, for a free massless field, a
 looked = "2026-12-26"
 context_after = "determine further geometric constraints on the properties of the flow needed to produce a KMS state"
 latest = ["2607.20678", "2610.37904", "2403.18937"]
+scores = [3, 3, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: test on lattice free fields whether any Gaussian state gives a near-geometric flow. Underpins recent gravitational entropy results."
 
 [[problem]]
 id = "Q0018"
@@ -66,6 +75,9 @@ state = "open"
 state_note = "The source 2612.36103 appeared on 22 December 2026 and proves the result for characters. No citing papers yet, and searches for singletons and the Flato-Fronsdal theorem found no module-level version."
 looked = "2026-12-26"
 latest = ["2612.36103"]
+scores = [2, 4, 4, 2, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: decompose the tensor product of explicit singleton modules by computing lowest or compact weight vectors order by order."
 
 [[problem]]
 id = "Q0058"
@@ -83,6 +95,10 @@ state_note = "Searched INSPIRE and the web, and tried arXiv, for longest chains 
 looked = "2026-12-26"
 latest = ["2607.05840"]
 flag = "Maths literature on random partial orders was only lightly searched"
+scores = [2, 5, 5, 2, 4, 5, 5]
+scorers = 1
+score_note = "First calculation: simulate longest chains in three and four dimensions by dynamic programming and fit the fluctuation exponent."
+race = true
 
 [[problem]]
 id = "Q0062"
@@ -100,6 +116,9 @@ state_note = "The July 2026 source 2607.05840 leaves this to future work. Neithe
 looked = "2026-12-26"
 context = "the strong volume control of (F2) may already constrain the longest-chain distances"
 latest = ["2607.05840", "2610.36695"]
+scores = [2, 4, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: try to build a point set with right volumes but wrong chain lengths. Clean, but only one paper asks."
 
 [[problem]]
 id = "Q0070"
@@ -116,6 +135,9 @@ state = "open"
 state_note = "2412.19879 recomputes the known negative mode more precisely, and 2310.10109 proves the metric is unstable. Neither shows it is the only negative mode across all symmetry sectors."
 looked = "2026-12-26"
 latest = ["2412.19879", "2310.10109", "2504.00900"]
+scores = [2, 4, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: separate the Lichnerowicz operator by symmetry sector and solve the radial eigenvalue problems. Finite, but only one saddle."
 
 [[problem]]
 id = "Q0077"
@@ -134,6 +156,9 @@ looked = "2026-12-26"
 context_after = "what can be learned from the bootstrap constraints"
 latest = ["2606.01167"]
 flag = "Overlaps Q0078"
+scores = [3, 3, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: apply the recent summation rule to black hole backgrounds on other seven-dimensional spaces and compare with dual indices."
 
 [[problem]]
 id = "Q0079"
@@ -150,6 +175,9 @@ state = "open"
 state_note = "Searched equivariant localisation and extremal principles. 2503.01950 reviews the well-understood cases. No definition of the set of shapes for the general cases was found."
 looked = "2026-12-26"
 latest = ["2503.01950"]
+scores = [1, 2, 3, 2, 4, 2, 3]
+scorers = 1
+score_note = "Formal definition question inside supergravity solution methods."
 
 [[problem]]
 id = "Q0080"
@@ -167,6 +195,9 @@ state_note = "Searched existence results. Later papers such as 2611.12802 and 26
 looked = "2026-12-26"
 context = "reveals how the new equivariant calculus can be used and, in particular, we will see that the details depend on which class of examples"
 latest = ["2503.01950", "2611.12802", "2612.27367"]
+scores = [2, 2, 4, 4, 4, 3, 3]
+scorers = 1
+score_note = "A few numerical solutions are possible, but an existence test needs new geometry theorems."
 
 [[problem]]
 id = "Q0090"
@@ -184,6 +215,9 @@ state_note = "Searched derivations of the quantum spectral curve from the quanti
 looked = "2026-12-26"
 context = "SYM is a quantization of the classical curve for the string sigma model"
 latest = ["1911.13065"]
+scores = [2, 1, 4, 3, 4, 2, 2]
+scorers = 1
+score_note = "Requires quantising the classical curve from first principles, unsolved for over a decade."
 
 [[problem]]
 id = "Q0091"
@@ -200,6 +234,9 @@ state = "open"
 state_note = "2507.18626 finds a spin chain for one dipole deformation, and 2207.14748 and 2406.09811 treat classical and nearly classical strings in related deformations. No full set of exact equations was found."
 looked = "2026-12-26"
 latest = ["2507.18626", "2207.14748", "2406.09811"]
+scores = [2, 1, 4, 3, 4, 3, 2]
+scorers = 1
+score_note = "Building a full quantum spectral curve for a deformed theory is long specialist work."
 
 [[problem]]
 id = "Q0092"
@@ -216,6 +253,9 @@ state = "partly"
 state_note = "2611.21843 finds a separated-variables form for some N=4 three-point functions at finite coupling, and 2603.26617 does so for the scalar sector. Neither abstract claims a full set of separated coordinates for all states."
 looked = "2026-12-26"
 latest = ["2611.21843", "2603.26617", "2507.00110"]
+scores = [2, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Expert integrability groups are advancing steadily and a full basis is a long project."
 
 [[problem]]
 id = "Q0111"
@@ -233,6 +273,9 @@ state_note = "2603.08705 proves matching conditions for a defined class of space
 looked = "2026-12-26"
 latest = ["2603.08705", "2609.39253"]
 flag = "Recent preprints"
+scores = [3, 2, 4, 4, 2, 2, 3]
+scorers = 1
+score_note = "Hard mathematical relativity. Specialists have proved special classes and are pushing on."
 
 [[problem]]
 id = "Q0113"
@@ -249,6 +292,9 @@ state = "open"
 state_note = "2512.05882, 2410.20296 and 2612.41109 study the form and analytic properties of these correlators. No general theorem on where they are smooth was found."
 looked = "2026-12-26"
 latest = ["2512.05882", "2410.20296", "2612.41109"]
+scores = [2, 2, 3, 2, 4, 2, 3]
+scorers = 1
+score_note = "Needs functional analysis across general theories. Only free examples are quick."
 
 [[problem]]
 id = "Q0118"
@@ -265,6 +311,9 @@ state = "partly"
 state_note = "2609.13381 finds one algebra that contains two of the known versions, including the curved-space one. 2602.03365 covers higher spin. No map joining all of them was found."
 looked = "2026-12-26"
 latest = ["2609.13381", "2602.03365"]
+scores = [3, 3, 4, 3, 2, 5, 4]
+scorers = 1
+score_note = "First calculation: compare deformed brackets and seek an invariant that separates the algebras. Partly unified already."
 
 [[problem]]
 id = "Q0123"
@@ -283,6 +332,9 @@ looked = "2026-12-26"
 context = "the aim is to decompose quasi-regular representations on homogeneous spaces as direct integrals of unitary irreps"
 latest = []
 flag = "Too broad as worded; needs a named class and a mathematics literature check"
+scores = [1, 2, 1, 1, 2, 2, 2]
+scorers = 1
+score_note = "Too broad as worded, and much is already known to mathematicians."
 
 [[problem]]
 id = "Q0147"
@@ -301,6 +353,9 @@ looked = "2026-12-26"
 context = "The proof proceeds by using the explicit form of the fusion rules in"
 latest = ["2603.14836"]
 flag = "May be a short combinatorial problem; check the fusion ring literature"
+scores = [1, 5, 5, 2, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: test larger levels by computer, then prove with known fusion rules. Easy, but a small point."
 
 [[problem]]
 id = "Q0152"
@@ -318,6 +373,9 @@ state_note = "The source reports a numerical low point only. 2612.11903 proves t
 looked = "2026-12-26"
 context = "we have minimized numerically over the 42 moduli, and found a local minimum with"
 latest = ["2612.37743", "2612.11903"]
+scores = [2, 3, 5, 1, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: evaluate the symmetric function at other special points and descend from many starts. No other group asks."
 
 [[problem]]
 id = "Q0174"
@@ -351,6 +409,9 @@ state = "open"
 state_note = "Searched spin bordism ring structure on INSPIRE and the web. 2605.00316 and 2611.24725 only work on related calculations. No complete set of generators and relations, or proved algorithm, was found."
 looked = "2026-12-26"
 latest = ["2605.00316", "2611.24725"]
+scores = [1, 1, 4, 2, 4, 3, 4]
+scorers = 1
+score_note = "Old hard algebraic topology with little needed by physics in low dimensions."
 
 [[problem]]
 id = "Q0189"
@@ -367,6 +428,9 @@ state = "partly"
 state_note = "Elliptic Calabi-Yau threefolds are proved to form a bounded family in 2112.01352, so that large class is finite up to deformation. We found no proof or infinite family for the general case."
 looked = "2026-12-26"
 latest = ["2112.01352", "1706.01268"]
+scores = [3, 1, 5, 5, 3, 2, 4]
+scorers = 1
+score_note = "Famous geometry conjecture that strong mathematicians have worked on for years."
 
 [[problem]]
 id = "Q0198"
@@ -384,6 +448,9 @@ state_note = "2311.09295 reviews the finiteness theorems and poses conjectures o
 looked = "2026-12-26"
 context = "The latter states that, under similar conditions, the number of points in"
 latest = ["2609.19262", "2311.09295", "2404.12422"]
+scores = [2.5, 1, 5, 3, 4, 2, 2]
+scorers = 4
+score_note = "A wide open finiteness problem at the edge of modern geometry. Computer searches can only collect examples."
 
 [[problem]]
 id = "Q0199"
@@ -401,6 +468,10 @@ state_note = "2407.16758 confirms linear growth in one special model but with a 
 looked = "2026-12-26"
 context = "for the locus of Hodge classes with self-intersection bounded by"
 latest = ["2407.16758"]
+scores = [3, 4, 5, 4, 4, 5, 5]
+scorers = 1
+score_note = "First calculation: search flux matrices in explicit lattice models for violations of the conjectured linear bound."
+race = true
 
 [[problem]]
 id = "Q0201"
@@ -417,6 +488,9 @@ state = "open"
 state_note = "2112.00031 links a sigma model to one-parameter changes of shape, and 2609.38307 is later work. We found no action equivalent to the full condition everywhere."
 looked = "2026-12-26"
 latest = ["2112.00031", "2609.38307"]
+scores = [2, 1, 4, 2, 4, 2, 2]
+scorers = 1
+score_note = "Constructing a full action is an open-ended creative step in Hodge theory."
 
 [[problem]]
 id = "Q0225"
@@ -433,6 +507,9 @@ state = "open"
 state_note = "2512.10101 gives a quantum-group description of the chords. No subfactor or similar inclusion of algebras that explains them was found."
 looked = "2026-12-26"
 latest = ["2512.10101"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: test known algebra inclusions against chord-counting rules. Stays inside one solvable model."
 
 [[problem]]
 id = "Q0231"
@@ -450,6 +527,9 @@ state_note = "Searched Tauberian theorems and heavy-state averages. 2307.02587 p
 looked = "2026-12-26"
 context_after = "the average is over all operators (primaries and descendants)"
 latest = ["2307.02587"]
+scores = [3, 2, 5, 2, 4, 2, 2]
+scorers = 1
+score_note = "Needs new analytic number-theory style estimates. A counterexample theory is hard to construct."
 
 [[problem]]
 id = "Q0242"
@@ -467,6 +547,9 @@ state_note = "The source follows solutions at low rank and conjectures uniquenes
 looked = "2026-12-26"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
+scores = [2, 4, 5, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: solve the equations numerically at higher rank and hunt for a second solution."
 
 [[problem]]
 id = "Q0243"
@@ -485,6 +568,10 @@ looked = "2026-12-26"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
 flag = "Source is only days or weeks old"
+scores = [1, 3, 5, 1, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
+race = true
 
 [[problem]]
 id = "Q0244"
@@ -502,6 +589,9 @@ state_note = "The source leaves an error of order N log N in general, and its nu
 looked = "2026-12-26"
 context = "in general for the part that comes from the matter"
 latest = ["2612.35637", "2608.18209"]
+scores = [2, 3, 5, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
 
 [[problem]]
 id = "Q0246"
@@ -519,6 +609,9 @@ state_note = "2609.17666 treats a circular cut in three-dimensional gravity and 
 looked = "2026-12-26"
 context = "The most immediate one is to go beyond spherical symmetry"
 latest = ["2609.17666", "2603.21941"]
+scores = [3, 2, 5, 3, 3, 4, 4]
+scorers = 1
+score_note = "Representation theory of infinite groups by orbits; possible in pieces, not the full list."
 
 [[problem]]
 id = "Q0282"
@@ -536,6 +629,9 @@ state_note = "The source is from December 2026 and we found no follow-up. One we
 looked = "2026-12-26"
 context_after = "Quantum energy inequalities for Dirac and spin-one fields have been derived"
 latest = ["2612.03733"]
+scores = [3, 4, 4, 1, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: evaluate the averaged condition for Dirac and Maxwell squeezed states. Known energy inequalities should help."
 
 [[problem]]
 id = "Q0325"
@@ -553,6 +649,9 @@ state_note = "Claimed constructions such as 2506.00284 are not accepted as far a
 looked = "2026-12-26"
 latest = ["2506.00284", "2612.00849"]
 flag = "Clay Millennium problem"
+scores = [2, 1, 5, 5, 4, 1, 3]
+scorers = 1
+score_note = "Clay prize problem, far beyond days of work."
 
 [[problem]]
 id = "Q0386"
@@ -569,6 +668,9 @@ state = "open"
 state_note = "Searched for completeness of the classification of BMS particles. 2505.05368 revisits the classic list but assumes connected little groups up to a sign, and no completeness proof was found."
 looked = "2026-12-26"
 latest = ["2505.05368", "2412.06002", "2601.00662", "2603.06297", "2602.12965"]
+scores = [3, 2, 5, 2, 4, 3, 3]
+scorers = 1
+score_note = "Completeness proof is delicate measure theory for an infinite-dimensional group, though it sets the particle list for gravity."
 
 [[problem]]
 id = "Q0391"
@@ -587,6 +689,9 @@ looked = "2026-12-26"
 context = "the new Stirling number identity proposed in Equation"
 latest = ["1012.5225", "2612.18612", "2412.19640"]
 flag = "Looks like a small calculation: probably provable in a page."
+scores = [1, 5, 5, 1, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: a finite-difference proof already sketched and numerically checked. Easy, but only tidies one string identity."
 
 [[problem]]
 id = "Q0402"
@@ -604,6 +709,9 @@ state_note = "Searched for double copy on the three-dimensional black hole with 
 looked = "2026-12-26"
 context = "the gravity action exists, but the double-copy gauge fixing of Section does not"
 latest = ["2605.12359"]
+scores = [2, 3, 4, 1, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: allow poles in the Lie algebra-valued structure on the three-dimensional black hole and test the kinematic identities."
 
 [[problem]]
 id = "Q0406"
@@ -621,6 +729,9 @@ state_note = "Searched for K3 periods and exact energies in integrable two-dimen
 looked = "2026-12-26"
 context = "a complete set of forms that describe anomalous dimensions at all lengths and to all wrappings is an open problem"
 latest = ["2612.25129"]
+scores = [1, 3, 4, 1, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: expand exact equations for the next cases and fit integrals to high-precision numbers."
 
 [[problem]]
 id = "Q0432"
@@ -638,6 +749,9 @@ state_note = "2512.10843 writes dispersion relations in frequency and wavelength
 looked = "2026-12-26"
 context = "we have only used single-variable complex analysis"
 latest = ["2512.10843", "2611.38176", "2502.04215", "2612.26691"]
+scores = [1, 3, 4, 2, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: optimise bounds using joint frequency and wavevector positivity and compare with one-variable limits. Materials focus."
 
 [[problem]]
 id = "Q0438"
@@ -655,6 +769,10 @@ state_note = "Searched INSPIRE, arXiv and the web for determinants built from sq
 looked = "2026-12-26"
 latest = []
 flag = "Looks like a tractable random-matrix style calculation."
+scores = [1, 5, 5, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: exact determinants to a few hundred rows, then fit and derive growth through the Bessel weight's equilibrium measure."
+race = true
 
 [[problem]]
 id = "Q0444"
@@ -671,6 +789,9 @@ state = "partly"
 state_note = "2504.05373 gives a complete list for one large class, the Coulomb branches of unitary quivers. 2608.06451 finds further new families, so the general list is still growing."
 looked = "2026-12-26"
 latest = ["2504.05373", "2608.06451"]
+scores = [1, 2, 5, 2, 2, 4, 5]
+scorers = 1
+score_note = "A classification theorem inside supersymmetric theory, still growing with new families."
 
 [[problem]]
 id = "Q0445"
@@ -689,6 +810,9 @@ looked = "2026-12-26"
 context_after = "How to determine the number of test symmetries one needs to check to determine K-stability for a general variety"
 latest = ["1512.07213"]
 flag = "The special-case answer is older than the source."
+scores = [1, 2, 5, 3, 3, 4, 3]
+scorers = 1
+score_note = "Algebraic geometry theorem; low-symmetry examples can be tested but a general bound isn't near."
 
 [[problem]]
 id = "Q0455"
@@ -707,6 +831,9 @@ looked = "2026-12-26"
 context = "electromagnetism has a pair of 1-form symmetries"
 latest = ["2301.05261", "2612.20977"]
 flag = "A physics-level answer is older than the source."
+scores = [2, 1, 4, 3, 3, 2, 2]
+scorers = 1
+score_note = "Needs a rigorous stability proof for gapless phases, beyond present methods."
 
 [[problem]]
 id = "Q0472"
@@ -724,6 +851,9 @@ state_note = "Searched for Toda integrability, bions and next-order terms in adj
 looked = "2026-12-26"
 context = "The dual theory hints at an integrable (generalized Toda) system behind QCD(adj)"
 latest = []
+scores = [2, 3, 4, 2, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: compute the next-order terms and test conserved quantities by algebra. The terms themselves are heavy to get."
 
 [[problem]]
 id = "Q0477"
@@ -741,6 +871,9 @@ state_note = "Searched for islands of minimal models beyond Ising. 2512.07706 re
 looked = "2026-12-26"
 context_after = "Can we find a systematic way to constrain minimal models into small bootstrap islands"
 latest = ["2512.07706", "2611.03565", "2401.06818"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: run mixed-correlator bootstrap for the tricritical magnet with one extra gap assumption."
 
 [[problem]]
 id = "Q0479"
@@ -759,6 +892,9 @@ looked = "2026-12-26"
 context = "has been able to prove the formula of Fateev-Litvinov for the"
 latest = ["1409.6313", "1412.3395", "1712.10225", "2503.20548", "2609.22717"]
 flag = "The proposed general formula is older than the source."
+scores = [1, 2, 5, 3, 3, 3, 4]
+scorers = 1
+score_note = "A clean formula is wanted, though a proposed general form exists and proof is specialist probability work."
 
 [[problem]]
 id = "Q0480"
@@ -776,6 +912,9 @@ state_note = "Searched for completeness of product functionals. 2608.06497 uses 
 looked = "2026-12-26"
 context = "which is strongly conjectured for the functionals considered in this study"
 latest = ["2608.06497"]
+scores = [2, 2, 4, 3, 4, 4, 3]
+scorers = 1
+score_note = "A functional analysis proof or hidden counterexample; numerics can hint but not settle."
 
 [[problem]]
 id = "Q0481"
@@ -793,6 +932,9 @@ state_note = "Searched for rigorous definitions of non-integer dimensions. 2607.
 looked = "2026-12-26"
 context = "there is a way to continue the tricritical Ising CFT across spacetime dimensions in a consistent way"
 latest = ["2607.05338", "2601.19977", "1911.07895"]
+scores = [2, 1, 3, 2, 5, 2, 2]
+scorers = 1
+score_note = "Needs a new mathematical definition, and no first step is agreed."
 
 [[problem]]
 id = "Q0485"
@@ -809,6 +951,9 @@ state = "open"
 state_note = "Searched for four-point formulas of touching loop models. The source from this month proves a large class; 2311.17558 conjectures structure constants numerically, and touching cases remain."
 looked = "2026-12-26"
 latest = ["2612.41188", "2611.27767", "2311.17558"]
+scores = [1, 1, 3, 2, 5, 2, 3]
+scorers = 1
+score_note = "Rigorous probability programme led by a few specialist groups."
 
 [[problem]]
 id = "Q0486"
@@ -826,6 +971,9 @@ state_note = "Searched for further solutions of the cancellation equations and b
 looked = "2026-12-26"
 context = "we do not know what physical context they correspond to"
 latest = ["2612.14801", "2612.41188"]
+scores = [1, 3, 4, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: solve the cancellation equations order by order with computer algebra and catalogue solutions."
 
 [[problem]]
 id = "Q0490"
@@ -843,6 +991,9 @@ state_note = "Searched for uniqueness proofs. 2612.37258 proposes an extremal pr
 looked = "2026-12-26"
 context = "give further evidence for the conjecture that the 3d Ising CFT is the unique"
 latest = ["2612.37258", "2610.20701"]
+scores = [2, 1, 5, 4, 4, 3, 2]
+scorers = 1
+score_note = "Rigorous uniqueness from crossing equations is a famous target with no analytic handle."
 
 [[problem]]
 id = "Q0497"
@@ -860,6 +1011,9 @@ state_note = "Searched for conformal boundary conditions of several free bosons 
 looked = "2026-12-26"
 context_after = "by imposing a more restrictive condition"
 latest = ["2610.40818", "2504.00367"]
+scores = [1, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: classify two-field walls at simple radii with one charge kept, using consistency equations."
 
 [[problem]]
 id = "Q0502"
@@ -877,6 +1031,9 @@ state_note = "2212.14605 (older) proves which one-form self-dual theories cannot
 looked = "2026-12-26"
 latest = ["2212.14605", "2602.12335", "2602.11696", "2611.03164"]
 flag = "Part of the answer is older than the source."
+scores = [2, 2, 4, 4, 2, 2, 3]
+scorers = 1
+score_note = "General proof in four dimensions needs new mathematics. Special families are partly proved."
 
 [[problem]]
 id = "Q0504"
@@ -893,6 +1050,9 @@ state = "open"
 state_note = "Searched for Carrollian anomalies and removable terms. 2608.02987 studies related tensionless-string anomalies but does not settle these two candidates."
 looked = "2026-12-26"
 latest = ["2608.02987"]
+scores = [2, 4, 5, 1, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: list all local counterterms and solve the cohomology condition as linear algebra. Clean, very new and narrow."
 
 [[problem]]
 id = "Q0507"
@@ -910,6 +1070,9 @@ state_note = "State sums on one-sided spaces exist for Gu-Wen phases and pin+ th
 looked = "2026-12-26"
 latest = ["1905.05902", "1611.02728", "2104.14567", "2606.28682", "2609.12042"]
 flag = "Two of the partial answers are older than the source."
+scores = [2, 1, 3, 3, 3, 2, 2]
+scorers = 1
+score_note = "General topological construction for specialists in higher category theory."
 
 [[problem]]
 id = "Q0511"
@@ -928,6 +1091,9 @@ looked = "2026-12-26"
 context = "Non-vacuum blocks should likewise have an asymptotic series in"
 latest = ["2412.04387", "2508.19059"]
 flag = "Overlaps with Q0510 (same source)."
+scores = [2, 5, 5, 2, 4, 5, 3.5]
+scorers = 4
+score_note = "First calculation: high-order recursion for several blocks and a Borel analysis of the growth. Very doable, but purely two-dimensional."
 
 [[problem]]
 id = "Q0512"
@@ -944,6 +1110,9 @@ state = "open"
 state_note = "Searched INSPIRE and the web for dark soliton instability windows in a V-shaped trap at large atom number. No asymptotic formula was found."
 looked = "2026-12-26"
 latest = []
+scores = [1, 4, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: solve the stability equations at larger atom number and fit the limit. No link to fundamentals."
 
 [[problem]]
 id = "Q0513"
@@ -960,6 +1129,9 @@ state = "open"
 state_note = "Searched for resummed instanton or perturbative series against exact localisation results in four dimensions. Only the source from this month states the equality as unproved."
 looked = "2026-12-26"
 latest = ["2612.26118", "2612.37680"]
+scores = [2, 4, 5, 1, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: high-precision numbers for both sums at two colours and look for a mismatch."
 
 [[problem]]
 id = "Q0514"
@@ -976,6 +1148,10 @@ state = "open"
 state_note = "Searched for Stokes constants of the Itzykson-Zuber integral. Only the source from this month addresses it; 2612.16307 studies the related Dunkl kernel but not this pattern."
 looked = "2026-12-26"
 latest = ["2612.20536", "2612.16307"]
+scores = [1, 4, 5, 1, 5, 5, 2]
+scorers = 1
+score_note = "First calculation: high-order series at size five from the exact determinant formula, then locate Borel singularities. Pure mathematics, tiny scope."
+race = true
 
 [[problem]]
 id = "Q0517"
@@ -993,6 +1169,9 @@ state_note = "Searched for rigorous thimble decompositions in interacting field 
 looked = "2026-12-26"
 context_after = "The infinite dimensional analog of Lefschetz thimbles in QFT and QM is far from being completely understood"
 latest = []
+scores = [3, 1, 4, 4, 4, 2, 3]
+scorers = 1
+score_note = "A rigorous result for interacting field theory is far off."
 
 [[problem]]
 id = "Q0653"
@@ -1009,6 +1188,9 @@ state = "partly"
 state_note = "2510.18956 shows mode sums that converge for non-spinning black holes, partly by numerics. 2407.04098 and 2407.04612 give rigorous definitions for spinning ones. No general theorem for leaky systems was found."
 looked = "2026-12-26"
 latest = ["2510.18956", "2407.04612", "2407.04098", "2506.14635"]
+scores = [2, 1, 2, 4, 3, 2, 4]
+scorers = 1
+score_note = "Too broad to finish; rigorous results arrive one class of black holes at a time."
 
 [[problem]]
 id = "Q0658"
@@ -1026,6 +1208,9 @@ state_note = "Searched for null principal tensors and off-shell Kerr-NUT-AdS cla
 looked = "2026-12-26"
 latest = ["2112.03282", "1712.08070"]
 flag = "Some examples are older than the source; only the full list is missing."
+scores = [2, 2, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "Classification proof with several examples known; the full list may be long and specialised."
 
 [[problem]]
 id = "Q0693"
@@ -1043,6 +1228,9 @@ state_note = "Searched for direct convergence proofs for dipole and bound-charge
 looked = "2026-12-26"
 context_after = "Find a direct proof of convergence of the Mayer expansion for dipoles at low activity"
 latest = ["1311.2305", "2412.05122"]
+scores = [1, 1, 4, 2, 3, 2, 2]
+scorers = 1
+score_note = "Rigorous convergence proof open since 2000, with no computational route."
 
 [[problem]]
 id = "Q0694"
@@ -1060,6 +1248,9 @@ state_note = "Searched for two-dimensional localisation at weak disorder. Recent
 looked = "2026-12-26"
 context_after = "is always localized but with exponentially small localization length when the coupling constant tends to 0"
 latest = ["2612.36895", "2611.02724"]
+scores = [1, 1, 5, 4, 4, 1, 4]
+scorers = 1
+score_note = "A famous unsolved problem in mathematical physics."
 
 [[problem]]
 id = "Q0695"
@@ -1076,6 +1267,9 @@ state = "open"
 state_note = "Searched for rigorous wetting fixed points and renormalisation with exponential wall forces. No construction was found, and no later paper naming the problem was opened."
 looked = "2026-12-26"
 latest = ["math-ph/0006017"]
+scores = [1, 1, 5, 1, 3, 2, 2]
+scorers = 1
+score_note = "Rigorous renormalisation proof for wetting surfaces; no link to fundamental physics."
 
 [[problem]]
 id = "Q0696"
@@ -1092,6 +1286,9 @@ state = "open"
 state_note = "2608.25167 derives the scaling for a simplified random model of turbulence and calls the real fluid equations the central problem. No derivation from the fluid equations was found."
 looked = "2026-12-26"
 latest = ["2608.25167"]
+scores = [2, 1, 3, 5, 4, 1, 3]
+scorers = 1
+score_note = "The central turbulence problem, unsolved after eighty years of trying."
 
 [[problem]]
 id = "Q0697"
@@ -1109,6 +1306,9 @@ state_note = "2607.19078 treats gaps for one-dimensional network states, and 230
 looked = "2026-12-26"
 context_after = "under which one can guarantee that the given PEPS is"
 latest = ["2607.19078", "2301.08241"]
+scores = [1, 1, 4, 4, 4, 2, 3]
+scorers = 1
+score_note = "General gap questions in two dimensions are undecidable or very hard."
 
 [[problem]]
 id = "Q0698"
@@ -1127,6 +1327,10 @@ looked = "2026-12-26"
 context = "is optimal just by invoking the optimality of the classical Wielandt inequality"
 latest = ["2504.21638"]
 flag = "One unreviewed preprint claims the stated bound fails at D=2 for general channels, so the wording may need a restriction."
+scores = [1, 3, 5, 3, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: search small dimensions for channels with the longest mixing time. Several unreviewed claims already."
+race = true
 
 [[problem]]
 id = "Q0699"
@@ -1160,6 +1364,9 @@ state = "open"
 state_note = "Searched for combinatorial and tableau formulas for Jack and Macdonald polynomials in superspace. No formula covering all coefficients was found after the source."
 looked = "2026-12-26"
 latest = ["1903.07777"]
+scores = [1, 4, 4, 2, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: compute superpolynomials to high degree by computer algebra and guess a tableau rule. Little physics at stake."
 
 [[problem]]
 id = "Q0701"
@@ -1176,6 +1383,9 @@ state = "open"
 state_note = "Searched for modular flow of massive fields in a ball. 2312.08525 gives numerical results and says the explicit form is unknown; no exact formula was found."
 looked = "2026-12-26"
 latest = ["2312.08525"]
+scores = [2, 2, 5, 3, 4, 3, 2]
+scorers = 1
+score_note = "A clean target, but known numerics show no simple form and experts have not found one."
 
 [[problem]]
 id = "Q0702"
@@ -1193,6 +1403,9 @@ state_note = "Searched for the thermal condition, large-box limits and time cont
 looked = "2026-12-26"
 context = "transform norm-continuously under the action of the time evolution"
 latest = ["2305.12923"]
+scores = [1, 1, 5, 1, 4, 2, 2]
+scorers = 1
+score_note = "Technical point in algebraic field theory that needs a new proof idea."
 
 [[problem]]
 id = "Q0703"
@@ -1209,6 +1422,9 @@ state = "open"
 state_note = "Searched for charge classes seen inside a light cone. 1304.2794 classifies the simple charges and 2503.02342 continues light-cone work, but no classification of the others was found."
 looked = "2026-12-26"
 latest = ["1304.2794", "2503.02342"]
+scores = [2, 1, 3, 2, 4, 2, 2]
+scorers = 1
+score_note = "Long algebraic field theory classification raised mainly by its authors."
 
 [[problem]]
 id = "Q0705"
@@ -1226,6 +1442,9 @@ state_note = "2611.34369 builds states with growing trapped waves in flat half-s
 looked = "2026-12-26"
 latest = ["2611.34369", "2611.36243", "2612.38554"]
 flag = "The partial answer appeared a month before the source."
+scores = [1, 2, 4, 1, 2, 2, 3]
+scorers = 1
+score_note = "Flat case just done elsewhere. Curved spacetimes need formal analysis, and the point is narrow."
 
 [[problem]]
 id = "Q0706"
@@ -1243,6 +1462,9 @@ state_note = "Searched for stress-energy of interacting fields near boundaries a
 looked = "2026-12-26"
 context = "the stress-energy tensor becomes quadratic in the underlying fields"
 latest = ["2612.38554"]
+scores = [1, 3, 4, 1, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: second-order perturbation theory for the field near a boundary. Minor technical point."
 
 [[problem]]
 id = "Q0707"
@@ -1260,6 +1482,9 @@ state_note = "2212.02546 shows the two versions match for free gauge theories. 2
 looked = "2026-12-26"
 context = "We expect, but currently do not know how to prove, that"
 latest = ["2212.02546", "2412.07318", "2504.15759"]
+scores = [1, 1, 5, 3, 3, 2, 2]
+scorers = 1
+score_note = "Abstract category theory proof with no effect on what physicists calculate."
 
 [[problem]]
 id = "Q0708"
@@ -1277,6 +1502,9 @@ state_note = "Searched for perturbative algebraic and factorisation methods with
 looked = "2026-12-26"
 context = "has a natural expression in terms of Feynman diagrams"
 latest = ["2607.13765"]
+scores = [2, 2, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "Formal higher-algebra comparison at all orders. A one-loop match is possible but slow."
 
 [[problem]]
 id = "Q0709"
@@ -1293,6 +1521,9 @@ state = "open"
 state_note = "2610.40041 builds theories in any dimension if the positivity and finiteness conditions hold. The Ising-type rule itself is still only a conjecture in higher dimensions in 2409.17103, with no proof found."
 looked = "2026-12-26"
 latest = ["2409.17103", "2610.40041", "2612.20827"]
+scores = [1, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: evaluate the Ising-type rule on handles in five dimensions and test positivity and finiteness."
 
 [[problem]]
 id = "Q0710"
@@ -1309,6 +1540,9 @@ state = "partly"
 state_note = "2307.06284 builds the theory in a cut-down form for flat targets, and 2606.04502 treats related cases. A construction for general curved targets was not found."
 looked = "2026-12-26"
 latest = ["2307.06284", "2606.04502", "2401.16192"]
+scores = [1, 1, 4, 3, 3, 3, 4]
+scorers = 1
+score_note = "Specialist mathematical construction needing new category theory."
 
 [[problem]]
 id = "Q0711"
@@ -1325,6 +1559,9 @@ state = "partly"
 state_note = "2409.20249 shows one added piece is enough for many known examples, while 2304.01504 shows one is not always enough. The source calls whether enough pieces always work an open problem (Kirby list 4.33)."
 looked = "2026-12-26"
 latest = ["2409.20249", "2304.01504", "2207.11847", "2307.16266", "2612.28058"]
+scores = [1, 1, 5, 2, 5, 2, 2]
+scorers = 1
+score_note = "A hard four-dimensional topology problem from Kirby's list with no clear physics use."
 
 [[problem]]
 id = "Q0716"
@@ -1341,6 +1578,9 @@ state = "open"
 state_note = "Searched for anomaly indicators with continuous symmetries. Later work opened (2606.08558, 2510.24834) does not address in its abstract whether the formula always has size one."
 looked = "2026-12-26"
 latest = ["2606.08558", "2510.24834"]
+scores = [1, 3, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: evaluate the formula group by group and seek a general index argument. No bearing on fundamental forces."
 
 [[problem]]
 id = "Q0717"
@@ -1357,6 +1597,9 @@ state = "partly"
 state_note = "2309.15118 gives a framework with worked lists for several crystal patterns and phases, and 2606.08558 is later related work. A complete list for every pattern was not found."
 looked = "2026-12-26"
 latest = ["2309.15118", "2606.08558", "2410.03607"]
+scores = [1, 3, 4, 3, 2, 5, 4]
+scorers = 1
+score_note = "First calculation: extend existing anomaly-matching code to every two-dimensional crystal group. A tedious finite list for materials physics."
 
 [[problem]]
 id = "Q0718"
@@ -1374,6 +1617,9 @@ state_note = "2001.02288 proves a broad class of these theories cannot separate 
 looked = "2026-12-26"
 latest = ["2001.02288", "2206.10031", "2612.00066", "2402.10452"]
 flag = "If a proof that a broad class fails counts as an answer, 2001.02288 already gives one."
+scores = [3, 1, 4, 3, 3, 2, 3]
+scorers = 1
+score_note = "Famous problem in four-dimensional topology, partly answered by a no-go theorem."
 
 [[problem]]
 id = "Q0727"
@@ -1391,6 +1637,9 @@ state_note = "2501.13513 proves the slope exists for independent particles on a 
 looked = "2026-12-26"
 latest = ["2501.13513", "2312.07225"]
 flag = "Closely tied to Q0728."
+scores = [1, 1, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "Functional analysis question with no effect on fundamental physics."
 
 [[problem]]
 id = "Q0728"
@@ -1409,6 +1658,10 @@ looked = "2026-12-26"
 context_after = "important for the complete foundation of the Lieb functional-based KS scheme"
 latest = ["2312.07225", "2501.13513"]
 flag = "Depends on whether mixed (ensemble) states are allowed. Closely tied to Q0727."
+scores = [1, 2, 5, 4, 2, 3, 3]
+scorers = 1
+score_note = "Clean yes or no in density functional theory with recent claimed answers. Says nothing about gravity."
+race = true
 
 [[problem]]
 id = "Q0731"
@@ -1425,6 +1678,10 @@ state = "open"
 state_note = "Searched for superactivation, filtering and many-copy nonlocality in infinite systems. Nothing beyond the source 2612.31712, from this month, was found."
 looked = "2026-12-26"
 latest = ["2612.31712"]
+scores = [1, 3, 5, 1, 5, 3, 2]
+scorers = 1
+score_note = "First calculation: algebraic search for a state needing two copies both ways. Tiny abstract question."
+race = true
 
 [[problem]]
 id = "Q0800"
@@ -1442,6 +1699,10 @@ state_note = "2612.28645 claims a counting rule that matches almost all of the n
 looked = "2026-12-26"
 latest = ["2612.28645"]
 flag = "The question for every coefficient is still open."
+scores = [1, 1, 5, 5, 3, 4, 2]
+scorers = 1
+score_note = "A famous combinatorics problem open for over eighty years, with little tie to physics."
+race = true
 
 [[problem]]
 id = "Q0843"
@@ -1458,6 +1719,9 @@ state = "open"
 state_note = "Searched for Majorana vacua in causal fermion systems. The latest paper we opened (2609.24888) studies which gauge groups are allowed, not this question."
 looked = "2026-12-26"
 latest = ["2609.24888", "2403.00360"]
+scores = [2, 3, 4, 1, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: minimise the causal action numerically for small regularised Majorana systems. Only matters within one framework."
 
 [[problem]]
 id = "Q0872"
@@ -1475,6 +1739,9 @@ state_note = "The simpler doughnut-shaped edge is proved in several dimensions (
 looked = "2026-12-26"
 context = "if one tries to embed one of these small bubbles into AdS, the energy remains bounded from below"
 latest = ["2504.16812"]
+scores = [2, 2, 5, 3, 5, 2, 3]
+scorers = 1
+score_note = "A clean geometry theorem. It needs a new proof idea, though numerical searches for counterexamples could help a little."
 
 [[problem]]
 id = "Q0902"
@@ -1493,6 +1760,9 @@ looked = "2026-12-26"
 context = "only almost abelian algebras have been considered"
 latest = ["0903.2926", "1206.5977", "2412.02325"]
 flag = "May already be fully answered; compare the source's list with 0903.2926 before starting"
+scores = [1, 5, 5, 3, 2, 5, 4]
+scorers = 1
+score_note = "First calculation: compare the list with published classifications, then search integer matrices for lattices. It may already be answered."
 
 [[problem]]
 id = "Q0906"
@@ -1510,6 +1780,9 @@ state_note = "cond-mat/0403261 traces the zero to broken supersymmetry and avoid
 looked = "2026-12-26"
 latest = ["cond-mat/0403261", "2609.04006", "2612.23434", "2606.28298"]
 flag = "The explanation is from 2004, older than the source, which still calls it open"
+scores = [1, 3, 5, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: exact determinant averages in small systems to extract the prefactor. A narrow point about one magnet model."
 
 [[problem]]
 id = "Q0944"

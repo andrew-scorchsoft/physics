@@ -17,6 +17,9 @@ state_note = "2307.13743 fits supernova and microwave background data. Some vari
 looked = "2026-12-26"
 context = "tensions are correlated tensions, namely, many proposed models that alleviate one tension tend to worsen the other"
 latest = ["2307.13743"]
+scores = [3, 3, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: generate fluctuating dark energy histories and fit supernova, background and clustering data together."
 
 [[problem]]
 id = "Q0035"
@@ -33,6 +36,9 @@ state = "open"
 state_note = "Searched fluctuating dark energy with spatial variation. 2307.13743 and 2304.03819 study fluctuations in time only, as far as their abstracts say. No covariant spatial model found."
 looked = "2026-12-26"
 latest = ["2307.13743", "2304.03819"]
+scores = [3, 3, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: add spatial correlations to the random model and compare with microwave background data. Covariance is the obstacle."
 
 [[problem]]
 id = "Q0181"
@@ -49,6 +55,9 @@ state = "partly"
 state_note = "2507.03748 finds protons in the model would badly break the equivalence principle, while the electroweak sector behaves. We found no ten-dimensional derivation of the edge condition. This comes from papers on the model itself."
 looked = "2026-12-26"
 latest = ["2507.03748", "2606.16547", "2612.31519"]
+scores = [3, 2, 4, 1, 3, 3, 2]
+scorers = 1
+score_note = "Tests one dark energy model from string theory; the ten-dimensional derivation is demanding."
 
 [[problem]]
 id = "Q0520"
@@ -66,6 +75,9 @@ state_note = "Several models give an apparent crossing without a sick field, suc
 looked = "2026-12-26"
 latest = ["2607.28721", "2612.35494", "2612.17194", "2609.10133", "2610.14354"]
 flag = "Mostly recent preprints"
+scores = [3, 3, 3, 5, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: scan simple stable theories that can cross and fit public data. Extremely crowded, and 'natural' is arguable."
 
 [[problem]]
 id = "Q0521"
@@ -82,6 +94,9 @@ state = "partly"
 state_note = "2212.08098 uses dark matter as the trigger and 2305.08895 a second field. 2612.07982 finds the neutrino-triggered version is held to about one percent, too little to help. No trigger is confirmed."
 looked = "2026-12-26"
 latest = ["2212.08098", "2305.08895", "2612.07982"]
+scores = [2, 2, 3, 5, 3, 3, 3]
+scorers = 1
+score_note = "Model building on a crowded topic; triggers found so far are tightly limited by data."
 
 [[problem]]
 id = "Q0522"
@@ -99,6 +114,9 @@ state_note = "Searched twisted-space (teleparallel) ripples at early times. 2403
 looked = "2026-12-26"
 context_after = "It requires solving the full finite-wavelength system with consistent primordial data"
 latest = ["2612.35398", "2403.13708"]
+scores = [2, 4, 4, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: expand the ripple equations at early times and look for a finite series. Only one paper asks."
 
 [[problem]]
 id = "Q0523"
@@ -115,6 +133,9 @@ state = "partly"
 state_note = "2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction."
 looked = "2026-12-26"
 latest = ["2506.18477", "2612.08161", "2612.13793"]
+scores = [2, 4, 3, 5, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: sign-free joint fit to public supernova, BAO and growth data. Crowded, and data can't yet decide."
 
 [[problem]]
 id = "Q0524"
@@ -132,6 +153,9 @@ state_note = "0910.1934 and 1702.04720 map the end states for some linked fields
 looked = "2026-12-26"
 latest = ["0910.1934", "1702.04720", "2101.04496"]
 flag = "0910.1934 and 1702.04720 are older than the source"
+scores = [2, 4, 2, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: fixed points of the two-field system with general potentials. Earlier maps already suggest little help, and 'natural' is vague."
 
 [[problem]]
 id = "Q0525"
@@ -150,6 +174,9 @@ looked = "2026-12-26"
 context = "It is assumed that HDE does not have density fluctuations"
 latest = ["astro-ph/0611623"]
 flag = "The partial answer is older than the source"
+scores = [2, 2, 2, 2, 3, 3, 2]
+scorers = 1
+score_note = "The model has no agreed definition for its own fluctuations, so any answer depends on the choice."
 
 [[problem]]
 id = "Q0528"
@@ -166,6 +193,9 @@ state = "open"
 state_note = "2612.09813 only estimates sizes. 1703.00543 and 1809.08277 argue that fluctuations could hide a large vacuum energy, but assume much. We found no complete relativistic calculation of every term."
 looked = "2026-12-26"
 latest = ["2612.09813", "1703.00543", "1809.08277"]
+scores = [3, 3, 3, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: sum each term for a free scalar with covariant regularisation. Results may depend on the scheme."
 
 [[problem]]
 id = "Q0529"
@@ -183,6 +213,9 @@ state_note = "Searched work on this 2026 mechanism. 2608.12460 shows only that w
 looked = "2026-12-26"
 context = "non-linear interactions do not reintroduce the additional scalar degree of freedom, analogous to the"
 latest = ["2608.12460", "2604.08659"]
+scores = [3, 4, 5, 2, 5, 5, 2]
+scorers = 1
+score_note = "First calculation: nonlinear constraint count for the five-dimensional action with preferred slices. A finite algebra test that could kill a vacuum-energy proposal."
 
 [[problem]]
 id = "Q0531"
@@ -200,6 +233,9 @@ state_note = "2009.01720 gives models that cancel vacuum energy with a normal co
 looked = "2026-12-26"
 context_after = "screening comes with its own set of problems pertaining to its UV sensitivity in the non-linear regime"
 latest = ["2009.01720", "2012.03965", "2502.07321"]
+scores = [4, 3, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: extend Weinberg's argument to self-interacting scalars around a point mass and look for an obstruction."
 
 [[problem]]
 id = "Q0532"
@@ -217,6 +253,9 @@ state_note = "1208.3373 finds a long matter-like era and stability conditions. 2
 looked = "2026-12-26"
 latest = ["1208.3373", "1502.05878", "1507.05942", "2306.14855"]
 flag = "1208.3373 is older than the source"
+scores = [2, 4, 3, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: scan the theory's functions for one trajectory through all eras. The theory is already strongly limited by gravitational-wave speed."
 
 [[problem]]
 id = "Q0533"
@@ -234,6 +273,9 @@ state_note = "Flat, stable-looking solutions with ordinary matter on the sheet e
 looked = "2026-12-26"
 context = "It avoids problems with naked bulk singularities, which plagued earlier co-dimension one self-tuning models"
 latest = ["1904.02727", "2003.05767", "1807.09794", "2001.05510", "2203.16322"]
+scores = [3, 3, 3, 4, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: scan bulk potentials for self-tuning solutions that also give normal gravity and expansion."
 
 [[problem]]
 id = "Q0534"
@@ -251,6 +293,9 @@ state_note = "2410.21459 finds early dark energy with friction can ease both, if
 looked = "2026-12-26"
 context = "proposed DM-DE scattering as a potential solution to the"
 latest = ["2410.21459", "2610.37836", "2305.08895"]
+scores = [2, 3, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: joint chain with an early and late component in a public Boltzmann code. Phenomenology with contested data."
 
 [[problem]]
 id = "Q0535"
@@ -269,6 +314,9 @@ looked = "2026-12-26"
 context_after = "My claim is not based on a proof in a strict sense, but rather on a number of independent hints"
 latest = ["2010.04158", "2604.25813", "2105.10421"]
 flag = "2010.04158 is older than the source"
+scores = [2, 3, 3, 5, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: fit expansion and age data with a free early universe. Many groups work on it, and general proofs need assumptions."
 
 [[problem]]
 id = "Q0536"
@@ -286,6 +334,9 @@ state_note = "2208.11169 and 2604.12587 find that a jump near 20 megaparsecs imp
 looked = "2026-12-26"
 context = "there is also some evidence supporting the existence of the local void model"
 latest = ["2208.11169", "2109.04406", "2604.12587", "2610.04048"]
+scores = [2, 4, 3, 4, 4, 3, 5]
+scorers = 1
+score_note = "First calculation: blinded change-point test on the public distance ladder data with look-elsewhere correction. Quick and useful to the expansion debate."
 
 [[problem]]
 id = "Q0537"
@@ -303,6 +354,9 @@ state_note = "2606.17550 fits a simple damped wiggle. Whether data prefer it dep
 looked = "2026-12-26"
 context = "Presumably, once fitted back to DESI data, such models should perform significantly better than both"
 latest = ["2606.17550"]
+scores = [2, 3, 2, 2, 3, 1, 3]
+scorers = 1
+score_note = "First calculation: fit a wiggle model to public supernova and distance data. Crowded field and inconclusive data."
 
 [[problem]]
 id = "Q0538"
@@ -320,6 +374,9 @@ state_note = "2611.38373 states it has no mechanism for the mirror matter if mad
 looked = "2026-12-26"
 context_after = "The symmetry needs the baryon loading of the mirror plasma to equal the visible one"
 latest = ["2611.38373", "2502.14981"]
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "Model-building repair for one dark-energy idea, raised only by its source."
 
 [[problem]]
 id = "Q0539"
@@ -338,6 +395,9 @@ looked = "2026-12-26"
 context = "knowledge of the foreground and lens mass distributions"
 latest = ["2610.14781", "2610.14881"]
 flag = "Recent preprints from one collaboration"
+scores = [2, 2, 2, 5, 3, 2, 3]
+scorers = 1
+score_note = "Data limited, and large lensing teams own the modelling."
 
 [[problem]]
 id = "Q0540"
@@ -355,6 +415,9 @@ state_note = "The source itself shows that one lensing-related hint vanishes wit
 looked = "2026-12-26"
 context = "This preference is more pronounced in the absence of lensing constraints"
 latest = ["2411.12026", "2609.21912", "2606.23936", "2612.35347"]
+scores = [3, 3, 3, 4, 2.5, 3, 4]
+scorers = 4
+score_note = "Public data and a clear swap test, starting with a fit to compressed likelihoods. Full lensing chains strain 4 cores and others are on it."
 
 [[problem]]
 id = "Q0545"
@@ -372,6 +435,9 @@ state_note = "2001.07619 states that no nonlocal action is known that gives this
 looked = "2026-12-26"
 context = "The Deser--Woodard model does not contain any extra scale"
 latest = ["2001.07619"]
+scores = [2, 2, 4, 3, 4, 3, 2]
+scorers = 1
+score_note = "First step would be an integrability test for an action; experts suspect only an effective equation exists."
 
 [[problem]]
 id = "Q0548"
@@ -389,6 +455,9 @@ state_note = "Searched conformal gravity and the microwave background. 2009.0684
 looked = "2026-12-26"
 context = "a fully consistent and complete analysis of their cosmology is still lacking"
 latest = ["2212.13942", "2009.06841", "recid1993537"]
+scores = [2, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: evolve the published ripple equations from recombination to today and compare peak positions with Planck data."
 
 [[problem]]
 id = "Q0550"
@@ -407,6 +476,9 @@ looked = "2026-12-26"
 context = "How does one account for such many particle systems?"
 latest = ["1905.07340", "1209.3364", "1408.4759", "1306.3219", "2003.02648"]
 flag = "Two-body results of 2012 are in part a repeat of the question"
+scores = [2, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: solve cubic Galileon screening for many point masses on a grid. Useful only for one theory family."
 
 [[problem]]
 id = "Q0551"
@@ -425,3 +497,6 @@ looked = "2026-12-26"
 context = "energy between bulk and brane, and an effective four dimensional Newton's"
 latest = ["hep-th/0406158", "hep-th/0501098", "1508.01124", "1512.03800"]
 flag = "Much of the answer is older than the source; mostly negative"
+scores = [3, 2, 4, 3, 2, 4, 4]
+scorers = 1
+score_note = "Earlier work already gives mostly negative answers; closing the remaining set-ups could make a modest no-go."

@@ -16,6 +16,9 @@ state = "partly"
 state_note = "2407.08775 shows a wide class of higher-derivative vacuum gravity theories can be made well-posed with regularising terms, and 2306.04725 evolves a binary in quadratic gravity. A full list at strong coupling is still missing."
 looked = "2026-12-26"
 latest = ["2407.08775", "2306.04725", "2611.24420"]
+scores = [3, 2, 3, 5, 3, 3, 5]
+scorers = 1
+score_note = "Matters for testing gravity, but each theory needs its own strong-coupling proof or breakdown."
 
 [[problem]]
 id = "Q0366"
@@ -32,6 +35,9 @@ state = "partly"
 state_note = "2604.28097 updates the wave calculation and finds the favoured tension marginally excluded by ground detectors, leaving the pulsar fit for later. 2601.04320 argues strings break much earlier than assumed. The agreed joint fit is still missing."
 looked = "2026-12-26"
 latest = ["2604.28097", "2601.04320", "2306.16219"]
+scores = [3, 3, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: fit public pulsar spectra with updated snapping-string waves and LIGO limits. The wave formula itself is disputed."
 
 [[problem]]
 id = "Q0378"
@@ -48,6 +54,9 @@ state = "partly"
 state_note = "2609.25522 measures the second-order response of a spinning black hole to incoming waves numerically. 2612.29245 and 2611.25059 cover symmetry or steady strong tides. A general formula for changing tides is missing."
 looked = "2026-12-26"
 latest = ["2609.25522", "2612.29245", "2611.25059"]
+scores = [2, 3, 4, 3, 2, 4, 4]
+scorers = 1
+score_note = "Second-order Teukolsky-type calculation is known in outline but heavy. Matters for wave modelling more than unification."
 
 [[problem]]
 id = "Q0379"
@@ -64,6 +73,9 @@ state = "partly"
 state_note = "The history-dependent tail part at fifth order is computed in 2604.25916 and a complete fifth-order impulse in 2612.21281. Neither was seen to compare results with and without that part against computer simulations."
 looked = "2026-12-26"
 latest = ["2604.25916", "2612.21281", "2601.16256"]
+scores = [2, 4, 4, 2, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: evaluate the published fifth-order angle with and without the tail part against published simulation angles."
 
 [[problem]]
 id = "Q0380"
@@ -81,6 +93,9 @@ state_note = "2612.37714 gives the missing rule for the leading history-dependen
 looked = "2026-12-26"
 latest = ["2612.37714", "2611.41896"]
 flag = "Close to solved, but a December 2026 preprint nobody has checked"
+scores = [2, 2, 4, 4, 2, 4, 4]
+scorers = 1
+score_note = "The leading piece has just been done; what remains needs heavy post-Minkowskian work beyond days of Python."
 
 [[problem]]
 id = "Q0381"
@@ -98,6 +113,9 @@ state_note = "2304.04287 finds that a related symmetry breaks at fifth order in 
 looked = "2026-12-26"
 context = "to obtain the impulse for spinning particles from that of spinless particles at leading"
 latest = ["2304.04287", "2406.17658", "2606.23450", "2502.08961"]
+scores = [2, 3, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: test the shift on known second-order spinning results. Later work already shows related breaking."
 
 [[problem]]
 id = "Q0382"
@@ -115,6 +133,9 @@ state_note = "Searched for soft laws and amplitudes for bound orbits. 2611.37852
 looked = "2026-12-26"
 context_after = "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at"
 latest = ["2611.37852", "2610.07134", "2610.20770", "2609.39253", "2611.41896"]
+scores = [3, 2, 3, 3, 4, 3, 4]
+scorers = 1
+score_note = "A framework is wanted rather than a number; a simple electromagnetic toy is the realistic limit."
 
 [[problem]]
 id = "Q0383"
@@ -132,6 +153,9 @@ state_note = "2605.18544 sums the leading high-speed terms, matches the known st
 looked = "2026-12-26"
 latest = ["2605.18544", "2612.11900", "2609.09378", "2601.21687"]
 flag = "Close to solved, but recent unchecked preprints"
+scores = [2, 2, 4, 3, 2, 3, 2]
+scorers = 1
+score_note = "Recent preprints seem to have done most of it."
 
 [[problem]]
 id = "Q0384"
@@ -148,6 +172,9 @@ state = "open"
 state_note = "2511.17204 extends the quantum rule to large deflections, but for electromagnetism. We opened 2501.02904 and 2409.12898 too, and none shows where the term goes for close collisions."
 looked = "2026-12-26"
 latest = ["2511.17204", "2409.12898", "2501.02904", "2612.28807"]
+scores = [2, 3, 4, 3, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: expand the quantum soft factor's radiation term at small impact parameter to next order and trace its cancellation."
 
 [[problem]]
 id = "Q0468"
@@ -164,6 +191,9 @@ state = "partly"
 state_note = "A cut-off is seen in public data, but its place is disputed: near 44 solar masses in 2509.04637, about 68 in 2510.22698, with a new low-spin group between. Catalogue papers 2605.27226 and 2612.23189 still find steepening, not one agreed edge."
 looked = "2026-12-26"
 latest = ["2509.04637", "2510.22698", "2605.27226", "2612.23189", "2612.23941", "2607.22011"]
+scores = [2, 3, 3, 5, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: refit masses and spins in the public catalogue. Very crowded, with results that depend on the model."
 
 [[problem]]
 id = "Q0559"
@@ -180,6 +210,9 @@ state = "partly"
 state_note = "2506.16539 follows giant black hole pairs in simulated mergers, and 2401.14450 proposes drag from self-interacting dark matter. Several routes work, but none is agreed to match both timing and the hum."
 looked = "2026-12-26"
 latest = ["2506.16539", "2401.14450", "2601.13019"]
+scores = [1, 1, 2, 5, 3, 1, 4]
+scorers = 1
+score_note = "Astrophysics question with many workable answers, limited by simulations and data."
 
 [[problem]]
 id = "Q0600"
@@ -196,6 +229,9 @@ state = "partly"
 state_note = "2608.05974 and 2611.31916 recover hidden test signals across wide starting ranges, and 2510.20891 detects most signals, but in idealised noise. We found no success with gaps, glitches and overlapping sources together."
 looked = "2026-12-26"
 latest = ["2608.05974", "2611.31916", "2510.20891", "2612.40252", "2606.13728"]
+scores = [1, 1, 4, 4, 3, 1, 3]
+scorers = 1
+score_note = "Large collaborations and heavy computing are already on this."
 
 [[problem]]
 id = "Q0607"
@@ -213,6 +249,9 @@ state_note = "2601.00378 calculates the short-wave end through the close of infl
 looked = "2026-12-26"
 context = "taking into account a scale-dependence of the tensor spectral index"
 latest = ["2601.00378", "1512.03134"]
+scores = [2, 4, 3, 3, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: numerically follow tensor modes through several inflation endings, then redo the energy limit with that spread."
 
 [[problem]]
 id = "Q0626"
@@ -229,6 +268,9 @@ state = "partly"
 state_note = "2611.23371 finds that realistic assumptions cut the preference for an early-universe source from 2.8 to 1.5 sigma. 2510.22713 also finds no clear winner. We found no joint fit to all teams' data."
 looked = "2026-12-26"
 latest = ["2611.23371", "2510.22713", "2608.02808", "2603.13643"]
+scores = [3, 2, 3, 5, 3, 2, 4]
+scorers = 1
+score_note = "Could expose early-universe physics, but joint pulsar fits need heavy computing and large teams already do them."
 
 [[problem]]
 id = "Q0627"
@@ -247,6 +289,9 @@ looked = "2026-12-26"
 context = "produce a different terminal Lorentz factor"
 latest = ["2112.07686", "2511.10415"]
 flag = "Main result is older than the source"
+scores = [2, 2, 3, 4, 2, 3, 3]
+scorers = 1
+score_note = "Largely settled by one resummation; finding the other calculation's error is useful but technical."
 
 [[problem]]
 id = "Q0641"
@@ -263,6 +308,9 @@ state = "open"
 state_note = "2609.20185 gives a slow-motion check at second power in spin. No second calculation at all speeds, or extension of these formulas to tilted spins, was found."
 looked = "2026-12-26"
 latest = ["2612.29283", "2609.20185", "2610.26822"]
+scores = [2, 2, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "An independent fourth-order spin calculation is a specialist multi-year job; partial slow-motion checks are possible."
 
 [[problem]]
 id = "Q0642"
@@ -279,6 +327,9 @@ state = "partly"
 state_note = "2405.09687 gets bound-orbit quantities for tilted spins when one body is very light. 2606.24432 says it lays foundations for the general map. No tested general rule was found."
 looked = "2026-12-26"
 latest = ["2405.09687", "2606.24432", "2612.37714"]
+scores = [2, 3, 4, 4, 3, 5, 4]
+scorers = 1
+score_note = "First calculation: match an ansatz for tilted spins to known slow-motion orbit formulas. Heavy but exact algebra."
 
 [[problem]]
 id = "Q0643"
@@ -295,6 +346,9 @@ state = "partly"
 state_note = "2611.36737 computes neutron star shape numbers up to seventh power in spin for two matter models. The numbers for terms quadratic in curvature are still not known in general."
 looked = "2026-12-26"
 latest = ["2611.36737", "2512.24549"]
+scores = [2, 2, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Higher-curvature coefficients need delicate matching for rotating stars; first groups are working through them."
 
 [[problem]]
 id = "Q0645"
@@ -312,6 +366,9 @@ state_note = "2305.10739 gives the relativity generators for spinning bodies at 
 looked = "2026-12-26"
 latest = ["2305.10739", "2406.09086"]
 flag = "The first-order result is slightly older than the source."
+scores = [2, 3, 5, 3, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: solve the symmetry algebra order by order with a spin ansatz. Exact but long."
 
 [[problem]]
 id = "Q0646"
@@ -328,6 +385,9 @@ state = "open"
 state_note = "Searched for coordinate-free energy and angular momentum in post-Newtonian gravity. Only the source 2612.19286, from this month, was found on this."
 looked = "2026-12-26"
 latest = ["2612.19286"]
+scores = [1, 4, 4, 1, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: covariant charge integral at first post-Newtonian order against the known Hamiltonian. Reformulates known results."
 
 [[problem]]
 id = "Q0647"
@@ -344,6 +404,9 @@ state = "open"
 state_note = "Searched for overtone instability in modified gravity. 2604.01631 finds strongly suppressed deviations in one other theory, but no general argument for or against was found."
 looked = "2026-12-26"
 latest = ["2404.11110", "2604.01631"]
+scores = [2, 4, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: high-overtone shifts for several modified potentials by WKB and continued fractions, looking for a case under control."
 
 [[problem]]
 id = "Q0648"
@@ -360,6 +423,9 @@ state = "open"
 state_note = "Searched for mode loudness from first principles. Work found relies on small mass ratios or on fits to simulations, such as 2504.17021 for tilted spins; the review 2505.23895 covers the wider state of play."
 looked = "2026-12-26"
 latest = ["2404.11110", "2504.17021", "2505.23895"]
+scores = [2, 1, 3, 4, 4, 2, 4]
+scorers = 1
+score_note = "Important for wave astronomy, but strong-field merger physics resists analytic work."
 
 [[problem]]
 id = "Q0649"
@@ -377,6 +443,9 @@ state_note = "2612.27375 sets up the needed equations as a starting point, and 2
 looked = "2026-12-26"
 context = "the amplitude associated to perturbations of polar parity to be larger than those of axial parity"
 latest = ["2404.11110", "2612.27375", "2601.13411", "2604.01631"]
+scores = [2, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: numerically solve corrected perturbation equations with a plunging particle source and compare mode amplitudes."
 
 [[problem]]
 id = "Q0650"
@@ -393,6 +462,9 @@ state = "partly"
 state_note = "2612.25305 finds that for a light body falling in, oval orbits keep the shared shapes but tilted orbits break them. A count across full simulations with tilted spins was not found."
 looked = "2026-12-26"
 latest = ["2612.25305", "2612.05446"]
+scores = [2, 4, 4, 2, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: singular value decomposition of public precessing waveforms and a count of shapes. Easy and useful."
 
 [[problem]]
 id = "Q0660"
@@ -409,6 +481,9 @@ state = "open"
 state_note = "2512.12130 finds a maximum near 2.1 solar masses, but the value depends on assumptions made beforehand. No agreed sharp cut-off was found."
 looked = "2026-12-26"
 latest = ["2512.12130", "2605.00437", "2606.29146"]
+scores = [1, 2, 3, 5, 3, 3, 4]
+scorers = 1
+score_note = "Few heavy stars are measured, so any cut-off depends on prior assumptions."
 
 [[problem]]
 id = "Q0661"
@@ -426,6 +501,9 @@ state_note = "2507.09099 finds no gap in merger data, with a peak at the low end
 looked = "2026-12-26"
 context = "This is the basis for hypothesizing the LMG in the astrophysical mass distribution"
 latest = ["2507.09099", "2612.23189"]
+scores = [1, 3, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: hierarchical fit of public merger and X-ray binary masses with selection. Large collaborations already work on it."
 
 [[problem]]
 id = "Q0662"
@@ -444,6 +522,9 @@ looked = "2026-12-26"
 context = "it is broader than the Galactic distribution"
 latest = ["2001.01747", "2106.15745", "2609.06369"]
 flag = "Mostly answered before the source; what is left is the size of the shift for future detectors."
+scores = [1, 4, 4, 2, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: simulated catalogues analysed with wrong and right mass spreads. Mostly answered by earlier work."
 
 [[problem]]
 id = "Q0666"
@@ -461,6 +542,9 @@ state_note = "Searched for spin limits of accreting neutron stars. The review 26
 looked = "2026-12-26"
 context = "there is still room for refinements and/or additional torques"
 latest = ["2608.23704"]
+scores = [2, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Accretion physics is too uncertain for timing fits to settle it."
 
 [[problem]]
 id = "Q0667"
@@ -477,6 +561,9 @@ state = "partly"
 state_note = "2510.15661 uses a population model to test whether spin-up by a companion can make most fast pulsars. A joint match to numbers, speeds and search biases for all of them was not found."
 looked = "2026-12-26"
 latest = ["2510.15661"]
+scores = [1, 3, 2, 3, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: population synthesis against pulsar catalogues. Many tunable astrophysical inputs."
 
 [[problem]]
 id = "Q0668"
@@ -493,6 +580,9 @@ state = "partly"
 state_note = "2602.17755 simulates twisting and reconnection outside the star and reproduces the spike and tail of giant flares. 2508.12567 simulates crust quakes in 3D. No test comparing both triggers with recorded flares was found."
 looked = "2026-12-26"
 latest = ["2602.17755", "2508.12567", "2508.13419"]
+scores = [1, 1, 3, 4, 3, 1, 3]
+scorers = 1
+score_note = "Needs large plasma and crust simulations plus private burst data."
 
 [[problem]]
 id = "Q0669"
@@ -509,6 +599,9 @@ state = "open"
 state_note = "Searched for the Crab radio particles. 2308.08809 explains the radio spectrum by random acceleration in turbulence, but no 3D comparison of all three options with radio maps was found."
 looked = "2026-12-26"
 latest = ["2308.08809"]
+scores = [1, 1, 3, 3, 3, 1, 3]
+scorers = 1
+score_note = "Needs large three-dimensional plasma simulations."
 
 [[problem]]
 id = "Q0671"
@@ -526,6 +619,9 @@ state_note = "2512.11404 finds in one-dimensional models that fallback is set by
 looked = "2026-12-26"
 context = "the SN is not energetic enough to unbind the entire stellar envelope and SN fallback is expected"
 latest = ["2512.11404", "2612.02774"]
+scores = [1, 1, 2, 3, 3, 1, 2]
+scorers = 1
+score_note = "Needs long three-dimensional supernova simulations on supercomputers."
 
 [[problem]]
 id = "Q0672"
@@ -542,6 +638,9 @@ state = "open"
 state_note = "2609.30378 still calls the origin of these mergers a central open problem. Several recent models and data studies exist, but none singles out one setting."
 looked = "2026-12-26"
 latest = ["2602.11030", "2609.30378", "2612.24350"]
+scores = [1, 3, 2, 4, 5, 2, 4]
+scorers = 1
+score_note = "First calculation: compare published channel predictions with public candidates. Small sample and waveform uncertainty keep it open."
 
 [[problem]]
 id = "Q0673"
@@ -558,6 +657,9 @@ state = "partly"
 state_note = "2510.04332 maps errors using simulated signals, and 2601.02260 studies when oval orbits and wobbling spins can be told apart. A full map with several models that include both effects was not found."
 looked = "2026-12-26"
 latest = ["2510.04332", "2601.02260", "2612.24350"]
+scores = [1, 3, 2, 3, 2, 2, 4]
+scorers = 1
+score_note = "First calculation: inject simulated eccentric signals and refit with spinning models. Others are already mapping this."
 
 [[problem]]
 id = "Q0674"
@@ -574,6 +676,9 @@ state = "partly"
 state_note = "2409.05614 simulates strongly magnetised, turbulent discs and finds that the small gas discs around single black holes tilt randomly. A resulting prediction for merger spins was not found."
 looked = "2026-12-26"
 latest = ["2409.05614"]
+scores = [1, 1, 2, 3, 2, 1, 3]
+scorers = 1
+score_note = "Needs expensive turbulent disc simulations and many astrophysical assumptions."
 
 [[problem]]
 id = "Q0676"
@@ -591,6 +696,9 @@ state_note = "2610.15053 finds that clouds generally speed up mergers over mass 
 looked = "2026-12-26"
 context = "while the origin of the delayed mergers is not entirely clear"
 latest = ["2610.15053", "2507.18934"]
+scores = [1, 1, 3, 2, 2, 1, 3]
+scorers = 1
+score_note = "Needs many long numerical relativity runs with a scalar field."
 
 [[problem]]
 id = "Q0677"
@@ -607,6 +715,9 @@ state = "open"
 state_note = "Searched for confusion between scalar clouds, oval orbits and spin. 2510.17967 looks for such clouds in data, but no wide search over ordinary oval and spinning signals was found."
 looked = "2026-12-26"
 latest = ["2510.20037", "2510.17967", "2606.27429"]
+scores = [2, 3, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: match cloud signals against a bank of eccentric spinning waveforms. Depends on getting the simulated signals."
 
 [[problem]]
 id = "Q0678"
@@ -624,6 +735,9 @@ state_note = "The review 2405.02197 lists surroundings among the causes of false
 looked = "2026-12-26"
 context = "models of modified gravity such as scalar Gauss-Bonnet gravity or effective field theories of gravity yield a similar"
 latest = ["2510.20037", "2405.02197"]
+scores = [3, 2, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Useful for testing gravity, but comparing every theory with every environment has no clear end."
 
 [[problem]]
 id = "Q0679"
@@ -640,6 +754,9 @@ state = "partly"
 state_note = "2609.24837 simulates a seven-to-one mass ratio and finds that the larger hole dominates the jet power. No simple formula for power across mass ratios was found."
 looked = "2026-12-26"
 latest = ["2609.24837", "2611.28237", "2609.25260"]
+scores = [1, 1, 3, 3, 2, 1, 2]
+scorers = 1
+score_note = "Needs supercomputer simulations of magnetised gas around merging black holes."
 
 [[problem]]
 id = "Q0681"
@@ -657,6 +774,9 @@ state_note = "Searched for burst and blazar emission mechanisms. 2603.01633 stil
 looked = "2026-12-26"
 latest = ["2603.01633", "2506.02101", "2605.31089", "2510.05324"]
 flag = "Very broad: bursts and quasar jets may have different answers."
+scores = [1, 1, 2, 5, 4, 1, 3]
+scorers = 1
+score_note = "Broad jet astrophysics needing plasma simulations and polarisation data."
 
 [[problem]]
 id = "Q0683"
@@ -674,6 +794,9 @@ state_note = "2508.20093 rules out no evolution and finds that beaming or simple
 looked = "2026-12-26"
 context_after = "Are massive star GRBs good tracers of star formation history of the universe"
 latest = ["2508.20093", "2510.23945"]
+scores = [1, 3, 2, 3, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: likelihood fit of burst redshift catalogues. Selection effects keep the answer arguable."
 
 [[problem]]
 id = "Q0684"
@@ -690,6 +813,9 @@ state = "open"
 state_note = "Searched for warm corona versus disc reflection. 2611.12595 models a warm corona with reflection included, but no test on many objects using both shape and time delays was found."
 looked = "2026-12-26"
 latest = ["2611.12595"]
+scores = [1, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "Needs careful fits with specialist models over many objects."
 
 [[problem]]
 id = "Q0688"
@@ -707,6 +833,9 @@ state_note = "2610.28751 uses separate proton and helium measurements that sugge
 looked = "2026-12-26"
 context_after = "Both a propagation and sources maximum energy origin of this feature remain viable candidates"
 latest = ["2611.41198", "2610.28751", "2608.15892"]
+scores = [1, 2, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Astrophysics of cosmic rays; new detector data are doing the work."
 
 [[problem]]
 id = "Q0689"
@@ -723,6 +852,9 @@ state = "partly"
 state_note = "LHAASO limits on the young remnant Cas A (2310.17082) challenge the idea that remnants reach the knee. Models that still allow it in special conditions continue to appear, so it is not settled."
 looked = "2026-12-26"
 latest = ["2310.17082", "2612.29556", "2504.20601", "2608.15892"]
+scores = [1, 1, 3, 5, 3, 1, 3]
+scorers = 1
+score_note = "Plasma simulations and gamma-ray data decide this, not agents with a small computer."
 
 [[problem]]
 id = "Q0690"
@@ -739,6 +871,9 @@ state = "open"
 state_note = "Searched for source studies with magnetic fields and composition. 2608.23107 finds that well-known galaxy catalogues cannot reproduce the observed large-scale pattern, so the sources remain unknown."
 looked = "2026-12-26"
 latest = ["2608.23107", "2611.14038"]
+scores = [1, 2, 3, 5, 4, 2, 4]
+scorers = 1
+score_note = "Limited by unknown magnetic fields and particle types. Large teams hold the data."
 
 [[problem]]
 id = "Q0691"
@@ -755,6 +890,9 @@ state = "open"
 state_note = "2611.14038 studies composition at fixed rigidity, and 2612.36949 finds that uncertainty in the shower-depth scale dominates. No agreed trend of rigidity with energy was found."
 looked = "2026-12-26"
 latest = ["2611.14038", "2612.36949"]
+scores = [1, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: turn published shower depths into rigidity for each collision model. The energy scale error dominates."
 
 [[problem]]
 id = "Q0803"
@@ -772,6 +910,9 @@ state_note = "2612.21281 gives the complete fifth-order result with both parts m
 looked = "2026-12-26"
 context = "the physical motivation for this prescription is opaque and may not capture all conservative effects"
 latest = ["2612.21281", "2607.24335", "2512.23654"]
+scores = [2, 1, 3, 4, 5, 3, 3]
+scorers = 1
+score_note = "Needs a physical principle plus fifth-order integrals that only specialist teams can handle."
 
 [[problem]]
 id = "Q0805"
@@ -788,6 +929,9 @@ state = "open"
 state_note = "Recent models with a wandering magnetic axis (2609.17436) or wind braking (2606.19856) give indices below three. No single model fitting every measured pulsar was found."
 looked = "2026-12-26"
 latest = ["2609.17436", "2606.19856", "2607.27046", "2511.18744"]
+scores = [1, 1, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Pulsar wind and interior physics with too many free parameters."
 
 [[problem]]
 id = "Q0806"
@@ -805,6 +949,9 @@ state_note = "Searched arXiv and OpenAlex for Crab simulations, magnetic loss an
 looked = "2026-12-26"
 context_after = "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally"
 latest = []
+scores = [1, 1, 2, 3, 3, 1, 3]
+scorers = 1
+score_note = "Needs large three-dimensional plasma simulations; purely astrophysical."
 
 [[problem]]
 id = "Q0877"
@@ -823,6 +970,9 @@ looked = "2026-12-26"
 context = "and incorporating the non-Ricci-flat character of the"
 latest = ["gr-qc/0311074", "2612.19587"]
 flag = "The brane equation is from 2003, older than the source"
+scores = [2, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: solve the brane wave equation for rotating tidal-charge holes. The missing bulk information limits how much it means."
 
 [[problem]]
 id = "Q0878"
@@ -841,6 +991,9 @@ looked = "2026-12-26"
 context = "The expected sign in RS models is"
 latest = ["1105.2558", "2311.03556"]
 flag = "The numerical solutions in 1105.2558 may be enough to answer it"
+scores = [2, 4, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: read the tidal term from existing numerical braneworld black holes. Probably tiny, which would undercut several data searches."
 
 [[problem]]
 id = "Q0881"
@@ -858,6 +1011,9 @@ state_note = "Searched for ringing limits on compact extra dimensions. 2311.0355
 looked = "2026-12-26"
 latest = ["2311.03556", "2606.14549"]
 flag = "Close to Q0878"
+scores = [2, 3, 4, 3, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: ringing of holes with a compact dimension. Likely shows that realistic tiny dimensions leave no visible trace."
 
 [[problem]]
 id = "Q0899"
@@ -875,3 +1031,6 @@ state_note = "Searched for high-frequency waves from merging remnants with extra
 looked = "2026-12-26"
 latest = ["2612.18703"]
 flag = "Depends on Q0900: no stable remnants means no signal"
+scores = [1, 5, 4, 1, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: an order-of-magnitude merger rate and strain. Easy, but it rests on several unproven assumptions and is likely unobservable."

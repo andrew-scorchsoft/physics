@@ -17,6 +17,9 @@ state_note = "2507.08573 and 2412.13077 use the mix of nuclei and arrival direct
 looked = "2026-12-26"
 context = "data is complicated by propagation effects"
 latest = ["2507.08573", "2412.13077"]
+scores = [1, 1, 2, 5, 4, 1, 3]
+scorers = 1
+score_note = "Needs cosmic ray observatory data on composition above the cutoff."
 
 [[problem]]
 id = "Q0312"
@@ -34,6 +37,9 @@ state_note = "One model has been compared with several experiments, but the data
 looked = "2026-12-26"
 context_after = "state of the art microscopic approaches fail to describe"
 latest = ["2507.20539", "2604.20508"]
+scores = [1, 1, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Datasets disagree with each other and nuclear models need expert tuning."
 
 [[problem]]
 id = "Q0313"
@@ -51,6 +57,9 @@ state_note = "MicroBooNE excludes the single light sterile neutrino explanation 
 looked = "2026-12-26"
 context = "the predictions based on the models of Refs are compatible with the MiniBooNE determination"
 latest = ["2512.07159", "2610.17207", "2609.26965"]
+scores = [3, 2, 3, 5, 5, 2, 4]
+scorers = 1
+score_note = "A real anomaly, but the answer sits in new detector data that collaborations hold."
 
 [[problem]]
 id = "Q0314"
@@ -68,6 +77,9 @@ state_note = "2407.21587 and 2611.10465 are the closest later papers opened. Mul
 looked = "2026-12-26"
 latest = ["2407.21587", "2611.10465"]
 flag = "Older NOMAD comparisons were not all opened"
+scores = [1, 3, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: run one public event generator against both datasets. Narrow and dated."
 
 [[problem]]
 id = "Q0452"
@@ -84,6 +96,9 @@ state = "open"
 state_note = "Searched for quark-level calculations that fit Lambda polarisation over size, direction and energy. None was found that covers the existing data sets."
 looked = "2026-12-26"
 latest = []
+scores = [1, 2, 2, 4, 5, 1, 4]
+scorers = 1
+score_note = "Half-century puzzle needing non-perturbative quark input."
 
 [[problem]]
 id = "Q0505"
@@ -101,6 +116,9 @@ state_note = "2612.23117 finds that other collision data prefer the larger cross
 looked = "2026-12-26"
 context = "which would render the SM prediction closer to the measurement"
 latest = ["2612.23117", "2603.12929", "2607.06352", "2601.11966", "2603.03835"]
+scores = [2, 2, 4, 5, 2, 2, 5]
+scorers = 1
+score_note = "Very important puzzle, but it turns on experimental systematics that large collaborations control."
 
 [[problem]]
 id = "Q0659"
@@ -118,6 +136,9 @@ state_note = "Searched for joint fits with nuclear theory bands and star data. 2
 looked = "2026-12-26"
 context = "so that the transitions found here are not covered by this classification"
 latest = ["2606.06378"]
+scores = [1, 3, 4, 2, 5, 3, 4]
+scorers = 1
+score_note = "First calculation: Bayesian fit of a phase-change equation of state with chiral theory bands and public star data."
 
 [[problem]]
 id = "Q0663"
@@ -134,6 +155,9 @@ state = "partly"
 state_note = "2302.11359 varies only the heat part in merger simulations and finds its mark could be measured for strong signals after the merger. A full link to nuclear theory was not found."
 looked = "2026-12-26"
 latest = ["2302.11359", "2512.05118"]
+scores = [2, 1, 3, 4, 2, 1, 4]
+scorers = 1
+score_note = "Needs large merger simulations and nuclear theory; the useful first test is already published."
 
 [[problem]]
 id = "Q0664"
@@ -150,6 +174,9 @@ state = "partly"
 state_note = "2602.22722 claims to reconcile two conflicting nuclear skin measurements, giving a wider range for the slope. No single agreed value was found."
 looked = "2026-12-26"
 latest = ["2602.22722"]
+scores = [1, 2, 3, 5, 2, 2, 4]
+scorers = 1
+score_note = "Large nuclear teams are on it, and the answer waits for better data."
 
 [[problem]]
 id = "Q0665"
@@ -167,6 +194,9 @@ state_note = "Recent calculations, summarised in 2612.39276, find that over 90% 
 looked = "2026-12-26"
 context = "there is no need to invoke the core superfluid"
 latest = ["2503.21635", "2605.25600", "2612.39276"]
+scores = [1, 2, 3, 3, 3, 1, 4]
+scorers = 1
+score_note = "Nuclear superfluid calculations are specialist and still changing; matters only to neutron star physics."
 
 [[problem]]
 id = "Q0686"
@@ -184,6 +214,9 @@ state_note = "2508.07105 claims an updated collision model solves the problem, b
 looked = "2026-12-26"
 context_after = "An excess in the muon number of"
 latest = ["2508.07105", "2612.36949"]
+scores = [1, 1, 3, 5, 2, 1, 3]
+scorers = 1
+score_note = "Needs new collider and air-shower data, and big teams are on it."
 
 [[problem]]
 id = "Q0804"
@@ -201,6 +234,9 @@ state_note = "Searched for moment of inertia curves and sudden core changes. Onl
 looked = "2026-12-26"
 context = "NSs collapse to BHs because of a sudden decrease in"
 latest = ["2305.07411"]
+scores = [1, 5, 3, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: solve slow-rotation star equations for thousands of public and random matter models and count false alarms. Quick but narrow."
 
 [[problem]]
 id = "Q0807"
@@ -217,6 +253,9 @@ state = "partly"
 state_note = "Disputed. One calculation says a rate about 20% lower removes the gap (2512.20560); a shell-model test finds no such drop (2611.09788); others also keep the anomaly (2507.13103, 2610.22219)."
 looked = "2026-12-26"
 latest = ["2512.20560", "2611.09788", "2507.13103", "2610.22219"]
+scores = [2, 2, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Decides if sterile neutrinos are hinted at, but reliable germanium nuclear calculations are specialist and disputed."
 
 [[problem]]
 id = "Q0808"
@@ -233,6 +272,9 @@ state = "open"
 state_note = "Searched for joint fits to all the odd neutrino results. A 2026 study finds one extra neutrino can't describe MiniBooNE and MicroBooNE together (2609.26965). No single explanation that fits everything was found."
 looked = "2026-12-26"
 latest = ["2609.26965"]
+scores = [2, 3, 2, 5, 5, 1, 4]
+scorers = 1
+score_note = "First calculation: global fit of public anomaly data, but experimental likelihoods are complicated and big groups do this."
 
 [[problem]]
 id = "Q0810"
@@ -249,6 +291,9 @@ state = "open"
 state_note = "Searched for reanalyses of bottle and beam lifetimes. J-PARC's electron-counting beam result sits nearer the bottle value (2412.19519), but a November 2026 paper still calls the puzzle open (2611.29328)."
 looked = "2026-12-26"
 latest = ["2412.19519", "2611.29328"]
+scores = [2, 2, 3, 5, 5, 2, 3]
+scorers = 4
+score_note = "The answer needs hidden experimental details or new beam data. A public reanalysis can only repeat known tensions."
 
 [[problem]]
 id = "Q0811"
@@ -265,6 +310,9 @@ state = "open"
 state_note = "Searched for ultracold neutron wall losses, impurities and roughness. No calculation explaining the measured loss at all temperatures was found after the source 2302.07805."
 looked = "2026-12-26"
 latest = ["2302.07805"]
+scores = [1, 1, 3, 2, 4, 1, 3]
+scorers = 1
+score_note = "Surface physics needing experiments and materials modelling."
 
 [[problem]]
 id = "Q0812"
@@ -281,6 +329,9 @@ state = "open"
 state_note = "Searched for simulations of the J-PARC background excess. A July 2026 journal paper (INSPIRE 3187398, abstract only) says pressure-dependent detector effects could shift the lifetime, but gives no simulation with the gaps included."
 looked = "2026-12-26"
 latest = ["2412.19519"]
+scores = [1, 1, 4, 2, 4, 1, 2]
+scorers = 1
+score_note = "Needs the experiment's own detector model and data."
 
 [[problem]]
 id = "Q0813"
@@ -298,6 +349,9 @@ state_note = "Dispersion fits to the older scattering data also give 0.840 fm (2
 looked = "2026-12-26"
 latest = ["2202.08626", "2211.05419", "2501.11195", "2604.15546"]
 flag = "Part of the answer is older than the source paper."
+scores = [1, 3, 2, 3, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: refit public scattering data with several extraction methods to isolate bias. Community mostly regards it as settled."
 
 [[problem]]
 id = "Q0814"
@@ -316,6 +370,9 @@ looked = "2026-12-26"
 context = "must be fit with some functional form and then extrapolated to"
 latest = ["2109.12961"]
 flag = "The partial answer is older than the source."
+scores = [2, 2, 4, 4, 2, 3, 2]
+scorers = 1
+score_note = "Dispersive fits already fix the shape closely; argument is now about data."
 
 [[problem]]
 id = "Q0815"
@@ -333,6 +390,9 @@ state_note = "2607.00564 sets out a lattice calculation of the corrections, 2605
 looked = "2026-12-26"
 context_after = "that low energy hadronic cross--sections are sufficiently well under control"
 latest = ["2607.00564", "2605.12205", "2610.28506"]
+scores = [1, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Matters for muon magnetism, but needs lattice calculations of isospin corrections."
 
 [[problem]]
 id = "Q0816"
@@ -349,6 +409,9 @@ state = "partly"
 state_note = "2207.03495 includes the pion structure using general principles, and 2603.28621 and 2609.00912 extend this to the collision programs. The full effect on the measured data is still being worked out."
 looked = "2026-12-26"
 latest = ["2207.03495", "2603.28621", "2607.24642", "2609.00912"]
+scores = [2, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Important for the muon puzzle, but specialist dispersive groups and detector programs are already doing it."
 
 [[problem]]
 id = "Q0820"
@@ -366,6 +429,9 @@ state_note = "2609.19749 assigns spin 1/2 to the 4440 state and 3/2 to the 4457 
 looked = "2026-12-26"
 context = "is in agreement with the analysis of the LHCb invariant mass distributions by the pionful EFT"
 latest = ["2609.19749", "2608.25106"]
+scores = [1, 1, 4, 3, 2, 1, 2]
+scorers = 1
+score_note = "Needs a hard lattice calculation or new spin measurements."
 
 [[problem]]
 id = "Q0821"
@@ -383,6 +449,9 @@ state_note = "Searched for lattice forces between charmed baryons and anticharme
 looked = "2026-12-26"
 context = "is much stronger than that provided by the heavy meson exchanges"
 latest = ["2603.12251", "2609.19749"]
+scores = [1, 1, 3, 3.5, 4, 1, 2.5]
+scorers = 4
+score_note = "Needs large lattice simulations of charmed baryon forces. Settles a nuclear model dispute only."
 
 [[problem]]
 id = "Q0822"
@@ -399,6 +468,9 @@ state = "open"
 state_note = "Searched for three-body weak decays worked out from quark theory. Found only fits and rescattering models with adjustable constants, such as 2408.11454. No calculation without fitted inputs turned up."
 looked = "2026-12-26"
 latest = ["2408.11454"]
+scores = [1, 1, 2, 2, 3, 1, 2]
+scorers = 1
+score_note = "No method exists to compute three-body decays from quark theory, and the goal is vague."
 
 [[problem]]
 id = "Q0823"
@@ -415,6 +487,9 @@ state = "open"
 state_note = "Searched for production models of X(3872) and Tcc in proton collisions. A 2026 cascade and coalescence study (2605.19550) finds the predicted spectra depend strongly on the assumed structure, so how they form isn't settled."
 looked = "2026-12-26"
 latest = ["2605.19550"]
+scores = [1, 2, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Hadron production models depend on assumed structure; nothing here bears on fundamentals."
 
 [[problem]]
 id = "Q0824"
@@ -433,6 +508,9 @@ looked = "2026-12-26"
 context = "Possible explanations involve break-up of the"
 latest = ["2006.15044", "2012.13499"]
 flag = "Both calculations are older than the source and they disagree."
+scores = [1, 2, 2, 3, 2, 2, 4]
+scorers = 1
+score_note = "Hadron physics with competing models and tunable break-up rates."
 
 [[problem]]
 id = "Q0825"
@@ -450,6 +528,9 @@ state_note = "2602.02252 reports three states, each above five sigma, that inter
 looked = "2026-12-26"
 context_after = "Decomposition of the observed mass spectrum into resonant contributions is assumption-dependent"
 latest = ["2506.07944", "2602.02252", "2411.12062"]
+scores = [1, 3, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: unitary coupled-channel fit to published spectra, counting poles. Past fits show the count depends on the model."
 
 [[problem]]
 id = "Q0826"
@@ -466,6 +547,9 @@ state = "open"
 state_note = "2609.19749 gives a model with both compact and loose five-quark states. No search for broad bumps in existing collision data was found."
 looked = "2026-12-26"
 latest = ["2609.19749", "2403.04051"]
+scores = [1, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Broad bumps need collider data access and unreliable quark models."
 
 [[problem]]
 id = "Q0827"
@@ -483,6 +567,9 @@ state_note = "Searched for lattice and effective-theory work on d*(2380). Lattic
 looked = "2026-12-26"
 context = "It is also important to investigate possible dibaryon states"
 latest = ["2006.00856", "2605.31578"]
+scores = [1, 1, 3, 3, 4, 1, 3]
+scorers = 1
+score_note = "Needs lattice calculations at physical masses."
 
 [[problem]]
 id = "Q0828"
@@ -500,6 +587,9 @@ state_note = "Searched for assignments of the 2P charmonium states. Joint fits e
 looked = "2026-12-26"
 context_after = "The small mass gap between the"
 latest = ["2212.00631", "2402.02765", "2602.19887"]
+scores = [1, 2, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "Overlapping states and unpublished event data make any assignment model-dependent."
 
 [[problem]]
 id = "Q0829"
@@ -517,6 +607,9 @@ state_note = "Searched for the compact share of Tcc. One refit finds compact and
 looked = "2026-12-26"
 context = "allows for both diquark-antidiquark and molecule configurations, especially given the small binding energy observed"
 latest = ["2511.13003", "2609.08289"]
+scores = [1, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Refits of the peak already disagree, and a firm answer needs lattice work."
 
 [[problem]]
 id = "Q0830"
@@ -534,6 +627,9 @@ state_note = "Refits with rescattering included exist for single particles: Zc(3
 looked = "2026-12-26"
 latest = ["2604.25607", "2511.20428", "2603.09315"]
 flag = "Broad programme, not a single question."
+scores = [1, 2, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Broad programme needing unpublished event data, with no single answer."
 
 [[problem]]
 id = "Q0831"
@@ -550,6 +646,9 @@ state = "partly"
 state_note = "Lattice-guided Born-Oppenheimer work reports a sign that the missing decay follows from the mix of two tetraquark configurations (2603.29581). The authors call the evidence early, and it's a conference paper."
 looked = "2026-12-26"
 latest = ["2603.29581", "2601.03697"]
+scores = [1, 1, 3, 3, 3, 1, 3]
+scorers = 1
+score_note = "Needs lattice forces between bottom mesons, and an explanation is emerging."
 
 [[problem]]
 id = "Q0832"
@@ -566,6 +665,9 @@ state = "open"
 state_note = "Searched for coupled-channel fits near 10.9 GeV. A unitary fit to all the electron-positron data exists (2204.11915), but it didn't compare one state with two. No later test found."
 looked = "2026-12-26"
 latest = ["2204.11915", "2603.09315"]
+scores = [1, 3, 3, 2, 4, 2, 3]
+scorers = 1
+score_note = "First calculation: fit published cross-sections with one and two poles. Stays inside bottom-quark spectroscopy."
 
 [[problem]]
 id = "Q0833"
@@ -583,6 +685,9 @@ state_note = "Searched for Z(4430) fits that test all four pictures. LHCb saw it
 looked = "2026-12-26"
 context = "The amplitude analysis has established its spin--parity quantum numbers to be"
 latest = ["2511.20428", "2601.20740"]
+scores = [1, 3, 3, 3, 4, 2, 2]
+scorers = 1
+score_note = "First calculation: refit published amplitude and phase points with four line shapes. Full event data is not public, so the answer may stay unclear."
 
 [[problem]]
 id = "Q0834"
@@ -600,6 +705,9 @@ state_note = "Searched for links between X17 and exotic charm particles. Only th
 looked = "2026-12-26"
 latest = ["2610.15436"]
 flag = "Rests on a possible numerical coincidence."
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "Two numbers being close is weak evidence of a link, and quark theory cannot be computed simply here."
 
 [[problem]]
 id = "Q0835"
@@ -616,6 +724,9 @@ state = "partly"
 state_note = "1609.09350 shows how levels rearrange for three identical charged particles with an added short-range force. The mixed case of a kaon and two protons was not found worked out this way."
 looked = "2026-12-26"
 latest = ["1609.09350", "1411.2411", "1201.3173"]
+scores = [1, 4, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: few-body variational solution with Coulomb plus a tunable short-range force, following level rearrangement."
 
 [[problem]]
 id = "Q0836"
@@ -633,6 +744,9 @@ state_note = "2606.06180 fits one family of states between 4.1 and 4.6 GeV with 
 looked = "2026-12-26"
 context = "there are eight charmonium states below"
 latest = ["2606.06180"]
+scores = [1, 1, 2, 3, 3, 1, 2]
+scorers = 1
+score_note = "Hadron spectroscopy with coupled channels needs many inputs, and \"few adjustable numbers\" is arguable."
 
 [[problem]]
 id = "Q0837"
@@ -650,6 +764,9 @@ state_note = "1905.07209 fits Lambda pairs from smaller collisions. No simulatio
 looked = "2026-12-26"
 context = "the data were analyzed within the LL model Eq"
 latest = ["1905.07209"]
+scores = [1, 1, 3, 3, 4, 1, 2]
+scorers = 1
+score_note = "Needs full heavy-ion event simulations and raw detector details."
 
 [[problem]]
 id = "Q0924"
@@ -666,6 +783,9 @@ state = "open"
 state_note = "Searched for the quark-level cause of the near-critical force. 2511.12522 and 2504.13353 show how it simplifies nuclear forces but don't derive it. We found no conclusive lattice study."
 looked = "2026-12-26"
 latest = ["2511.12522", "2504.13353"]
+scores = [1, 1, 2, 3, 4, 1, 3]
+scorers = 1
+score_note = "Needs large lattice QCD runs at several quark masses. The answer is about nuclear forces only."
 
 [[problem]]
 id = "Q0925"
@@ -683,3 +803,6 @@ state_note = "Searched for five and six nucleon-like particles at critical stren
 looked = "2026-12-26"
 context = "The replicating towers are a reflection of DSI"
 latest = ["1903.08900", "1910.12627"]
+scores = [1, 3, 5, 2, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: variational five-body energies at critical strength. Heavy but clean, and it only concerns few-body physics."

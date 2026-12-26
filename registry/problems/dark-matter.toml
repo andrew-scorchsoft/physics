@@ -16,6 +16,9 @@ state = "open"
 state_note = "The source calls flat solutions a central open problem. We searched Einstein-Vlasov disc work and found nothing later that builds realistic thin discs or proves a halo is needed."
 looked = "2026-12-26"
 latest = ["2310.00776"]
+scores = [2, 3, 4, 2, 4, 3, 4]
+scorers = 1
+score_note = "First calculation: iterate stationary Einstein-Vlasov discs towards thin shapes with and without a halo. Tough numerics."
 
 [[problem]]
 id = "Q0321"
@@ -33,6 +36,9 @@ state_note = "2601.19463 studies the emission spectrum of global strings and 261
 looked = "2026-12-26"
 context = "we do not have a completely satisfactory analytic understanding of this behavior"
 latest = ["2601.19463", "2612.31357"]
+scores = [2, 2, 3, 5, 4, 2, 4]
+scorers = 1
+score_note = "Axion mass predictions hang on it, but simulations by large teams still disagree and theory is phenomenological."
 
 [[problem]]
 id = "Q0348"
@@ -50,6 +56,10 @@ state_note = "2612.40034 has a model in which the heavier kind is nearly half of
 looked = "2026-12-26"
 context = "scattering could also account for the LZ observation which would require a different cosmological history with freeze-in being favoured"
 latest = ["2612.40034", "2609.35650", "2609.15027"]
+scores = [2, 4, 3, 2, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: rate equations for the excited state after freeze-out plus a recoil fit. One event, and many teams are rushing."
+race = true
 
 [[problem]]
 id = "Q0365"
@@ -66,6 +76,9 @@ state = "partly"
 state_note = "2612.28640 works out one such history, with inflaton decay to right-handed neutrinos giving both quantities. It needs TeV neutrinos with a tiny mass splitting and leaves out their coherent mixing. A December 2026 preprint, not independently checked."
 looked = "2026-12-26"
 latest = ["2612.28640", "2610.29335"]
+scores = [2, 3, 3, 1, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: solve coupled reheating and lepton asymmetry equations. One recent model already does much of it."
 
 [[problem]]
 id = "Q0553"
@@ -84,6 +97,9 @@ looked = "2026-12-26"
 context_after = "Future progress in lattice QCD calculations could help resolve this issue"
 latest = ["2612.40369", "2612.06247", "2605.22957"]
 flag = "Very recent preprints"
+scores = [2, 1, 4, 4, 2, 1, 3]
+scorers = 1
+score_note = "Needs supercomputer lattice calculations at real quark masses; other groups already run them."
 
 [[problem]]
 id = "Q0554"
@@ -100,6 +116,9 @@ state = "partly"
 state_note = "2508.03569 runs this test. One galaxy, NGC 1560, supports the rule, but a wider survey shows many rotation wiggles with no matching light wiggles. It is one study, limited by data quality."
 looked = "2026-12-26"
 latest = ["2508.03569"]
+scores = [2, 4, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: matched-feature statistics on public rotation curves against randomised and simulated galaxies. One study already did much."
 
 [[problem]]
 id = "Q0555"
@@ -117,6 +136,9 @@ state_note = "1602.04832 and 2512.18577 find that simulated galaxies roughly rep
 looked = "2026-12-26"
 context = "Originally identified as an empirical relation between a galaxy's luminosity and its HI line-width"
 latest = ["1602.04832", "2512.18577", "1612.06329"]
+scores = [3, 2, 2, 5, 2, 3, 3]
+scorers = 1
+score_note = "First calculation would be a simple halo model for the scatter, but decades of tuned models show results depend on assumptions."
 
 [[problem]]
 id = "Q0556"
@@ -134,6 +156,9 @@ state_note = "2312.00889 solves idealised round clusters of hot gas and finds pa
 looked = "2026-12-26"
 context_after = "it is not clear how the theory can explain the behaviour of the bullet cluster and of ordinary galaxy clusters"
 latest = ["2312.00889", "2304.05134"]
+scores = [3, 3, 4, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: solve the round static equations with fixed parameters and fit public X-ray cluster profiles."
 
 [[problem]]
 id = "Q0557"
@@ -152,6 +177,9 @@ looked = "2026-12-26"
 context_after = "the total matter density (including normal matter) averaged over a neighborhood of a few hundred parsecs around the location"
 latest = ["2105.14030", "2506.02956", "2305.13358"]
 flag = "2105.14030 is older than the source"
+scores = [2, 3, 2, 4, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: fit public Gaia motions with a non-steady disc model. Many groups work on it and systematics dominate."
 
 [[problem]]
 id = "Q0558"
@@ -170,6 +198,9 @@ looked = "2026-12-26"
 context = "data indicate a higher flux and a harder spectrum"
 latest = ["2007.00703", "2510.03854"]
 flag = "Close to solved, and older than the source"
+scores = [1, 4, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: refit the public spectra with one energy shift per instrument and stated priors. Mostly done, and only a calibration issue."
 
 [[problem]]
 id = "Q0560"
@@ -188,6 +219,9 @@ looked = "2026-12-26"
 context = "we find in favour of the presence of ULDM signal is still inconclusive"
 latest = ["2605.02172", "2612.31329", "2605.05679"]
 flag = "The two null searches weaken the original bump"
+scores = [2, 3, 4, 3, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: joint pulsar search with both signals. Recent null results have weakened the bump."
 
 [[problem]]
 id = "Q0561"
@@ -205,6 +239,9 @@ state_note = "Partial explanations compete. 2404.16247 blames non-circular gas m
 looked = "2026-12-26"
 context = "the spread in the velocity at 2 kpc is a factor of"
 latest = ["recid3033700", "2203.16652", "2404.16247", "2407.15005"]
+scores = [1, 2, 3, 5, 3, 2, 4]
+scorers = 1
+score_note = "Depends on large galaxy simulations, and several groups dispute it already."
 
 [[problem]]
 id = "Q0562"
@@ -222,6 +259,9 @@ state_note = "Limits conflict. 2503.13650 disfavours more than about 0.2 cm2/g i
 looked = "2026-12-26"
 context = "cores needed to resolve dwarf-scale anomalies"
 latest = ["2510.05682", "2503.13650", "2407.15005", "2605.31335"]
+scores = [2, 2, 3, 4, 3, 1, 4]
+scorers = 1
+score_note = "Many groups already fit this, with conflicting limits driven by galaxy physics and simulation accuracy."
 
 [[problem]]
 id = "Q0563"
@@ -240,6 +280,9 @@ looked = "2026-12-26"
 context_after = "so large that the scattering depth approaches unity, in which case self-interactions enter the optically thick regime and merging"
 latest = ["1608.08630", "2109.10035", "2310.07769", "2605.00093"]
 flag = "1608.08630 is older than the source; the likely answer is no"
+scores = [2, 2, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "Known simulations already suggest the answer is no; a full scan needs many cluster runs."
 
 [[problem]]
 id = "Q0564"
@@ -257,6 +300,9 @@ state_note = "2207.11276 and astro-ph/0608580 combine star encounters and tides 
 looked = "2026-12-26"
 latest = ["2207.11276", "astro-ph/0608580", "2601.19863", "2512.13804", "2309.05707"]
 flag = "astro-ph/0608580 is older than the source"
+scores = [2, 2, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "Analytic survival estimates exist; a firm fraction everywhere needs high-resolution simulations."
 
 [[problem]]
 id = "Q0565"
@@ -274,6 +320,9 @@ state_note = "2611.09531 argues that the mixing time grows only slowly with part
 looked = "2026-12-26"
 context = "it quantifies the divergence of orbits in phase space"
 latest = ["2611.09531", "2309.05707"]
+scores = [2, 2, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Sheet simulations in full dimensions are costly; a one-dimensional version is feasible but limited."
 
 [[problem]]
 id = "Q0569"
@@ -291,6 +340,9 @@ state_note = "2409.11469 calibrates a formula against simulations when up to abo
 looked = "2026-12-26"
 context_after = "particularly important to search for evidence of sub-dominant ULAs"
 latest = ["2409.11469", "2209.13445", "2606.06599", "2606.06969"]
+scores = [2, 1, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Needs large wave dark matter simulations on specialist computers."
 
 [[problem]]
 id = "Q0570"
@@ -308,6 +360,9 @@ state_note = "2610.33370 finds three clusters consistent with the standard steep
 looked = "2026-12-26"
 context_after = "Gravitational lensing measurements appear to be in conflict with cuspy profiles"
 latest = ["2610.33370", "2601.07909"]
+scores = [2, 3, 2, 3, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: stack public cluster lensing profiles. Needs matched simulations and central galaxy modelling."
 
 [[problem]]
 id = "Q0571"
@@ -325,6 +380,9 @@ state_note = "2603.24394 finds that slow travel near two nearby pulsars keeps th
 looked = "2026-12-26"
 latest = ["2603.24394", "2602.20882"]
 flag = "2603.24394 is a recent preprint"
+scores = [2, 1, 3, 5, 3, 2, 4]
+scorers = 1
+score_note = "Long-running data problem held back by unknown cosmic-ray travel and nearby pulsars."
 
 [[problem]]
 id = "Q0572"
@@ -343,6 +401,9 @@ looked = "2026-12-26"
 context_after = "all estimates suggest that present concentrations would still be rather large, at least"
 latest = ["1811.08418", "1802.07720", "0712.2681", "1705.05370"]
 flag = "Main calculations are older than the source"
+scores = [2, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "Depends on strongly interacting capture rates that nobody can calculate reliably."
 
 [[problem]]
 id = "Q0573"
@@ -360,6 +421,9 @@ state_note = "2611.33292 finds that one more nuclear reaction roughly doubles th
 looked = "2026-12-26"
 latest = ["2611.33292"]
 flag = "Recent preprint"
+scores = [2, 1, 2, 5, 3, 2, 4]
+scorers = 1
+score_note = "Reliable answer needs supernova simulations with convection and uncertain nuclear physics."
 
 [[problem]]
 id = "Q0574"
@@ -377,6 +441,9 @@ state_note = "2411.02492, a review, says the axion strength needed has shifted a
 looked = "2026-12-26"
 context = "any putative deviation between standard stellar theory and observations is unlikely to be very specific"
 latest = ["2411.02492", "1205.6180"]
+scores = [2, 3, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: run public star models with varied inner layers against published drift rates. Extends known fits."
 
 [[problem]]
 id = "Q0575"
@@ -394,6 +461,9 @@ state_note = "2508.15161 uses 25 years of a second camera's data and finds cooli
 looked = "2026-12-26"
 context = "to contribute significantly after all, the constraint on the neutron coupling would improve, not diminish"
 latest = ["2508.15161"]
+scores = [2, 2, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Public X-ray data exist, but instrument calibration needs expert judgement and will not be settled by us."
 
 [[problem]]
 id = "Q0576"
@@ -412,6 +482,9 @@ looked = "2026-12-26"
 context = "The gravitational potential oscillates on all scales at twice the Compton frequency"
 latest = ["2209.02741", "2605.02172", "2607.24912"]
 flag = "Largely answered for pulsar timing before the source"
+scores = [2, 4, 3, 2, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: tabulate pulsing size against timing, lensing and survey reach by mass. Timing part is already done."
 
 [[problem]]
 id = "Q0577"
@@ -430,6 +503,9 @@ looked = "2026-12-26"
 context = "If the field does not decay, the resonance remains outside most neutron stars and they could contribute"
 latest = ["2408.14786", "2404.03458", "2510.15661"]
 flag = "The source abstract is about white dwarfs, not neutron stars"
+scores = [1, 2, 3, 2, 3, 2, 3]
+scorers = 1
+score_note = "Population modelling with sparse data on very old stars; it matters only for one search method."
 
 [[problem]]
 id = "Q0582"
@@ -446,6 +522,9 @@ state = "partly"
 state_note = "2211.03414 fits three bright quasars and finds no sign of axion-like particles. 2011.01073 finds mixed evidence on where the rays start. We found no joint fit testing both ideas together at the highest energies."
 looked = "2026-12-26"
 latest = ["2211.03414", "2411.08577", "2011.01073", "2403.13713", "1310.2829"]
+scores = [2, 3, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: joint fit of public quasar spectra with both ideas under one set of values. Data are sparse at the highest energies."
 
 [[problem]]
 id = "Q0591"
@@ -462,6 +541,9 @@ state = "partly"
 state_note = "2203.13735 models star motions in ten clusters, finds no evidence for dark matter and sets upper limits. We found no joint analysis that also uses pulsar timing."
 looked = "2026-12-26"
 latest = ["2203.13735", "2205.01270"]
+scores = [2, 3, 3, 3, 2, 2, 4]
+scorers = 1
+score_note = "First calculation: fit star motions in public Gaia data for a few clusters with separate dark components. Dead stars mimic the signal."
 
 [[problem]]
 id = "Q0592"
@@ -479,6 +561,9 @@ state_note = "0811.0828 links packing to growth history across several universes
 looked = "2026-12-26"
 latest = ["0811.0828", "1407.4730", "2506.03240"]
 flag = "Main formulas are older than the source"
+scores = [1, 2, 3, 4, 2, 2, 4]
+scorers = 1
+score_note = "Large halo simulations and fits exist already; improvements would be small."
 
 [[problem]]
 id = "Q0593"
@@ -496,6 +581,9 @@ state_note = "2510.01907 refines the numbers, but we found no calculation of how
 looked = "2026-12-26"
 context_after = "The biggest uncertainties probably come from hadronic contributions in the transition region between the quark and hadron phases of the primordial plasma"
 latest = ["2510.01907", "2609.31340"]
+scores = [2, 1, 4, 4, 4, 2, 4]
+scorers = 1
+score_note = "Demands controlled strong-coupling calculations at the quark transition, where lattice inputs are missing."
 
 [[problem]]
 id = "Q0594"
@@ -514,6 +602,9 @@ looked = "2026-12-26"
 context_after = "any quantitative bounds based on the number of dark"
 latest = ["2404.14498"]
 flag = "Close to solved for the brighter companions"
+scores = [2, 3, 2, 5, 2, 3, 4]
+scorers = 1
+score_note = "First calculation: compare public satellite surveys with simulated lookalikes. Mostly answered for bright companions."
 
 [[problem]]
 id = "Q0595"
@@ -531,6 +622,9 @@ state_note = "Searched simulations of these theories. 2304.05134 solves only sti
 looked = "2026-12-26"
 context = "the MOND terms will become relevant and the correspondence with"
 latest = ["2404.06584", "2304.05134", "2602.21975"]
+scores = [3, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: spherical collapse in the theory's own equations from smooth starting data, reading off the final force law."
 
 [[problem]]
 id = "Q0596"
@@ -547,6 +641,9 @@ state = "partly"
 state_note = "1612.06329 gets the scale from ordinary halos, without explaining the match to cosmic expansion. 2604.22613 finds a larger scale in distant galaxies, using 79 galaxies and model-dependent mass estimates. We found no accepted derivation."
 looked = "2026-12-26"
 latest = ["2604.22613", "1612.06329"]
+scores = [3, 2, 3, 5, 4, 3, 4]
+scorers = 1
+score_note = "Important coincidence, though no accepted route to a derivation; data tests at high redshift are noisy."
 
 [[problem]]
 id = "Q0597"
@@ -564,6 +661,9 @@ state_note = "1404.2202 finds that ordinary gravity fits NGC 2419 far better, ev
 looked = "2026-12-26"
 latest = ["1404.2202", "0911.4485", "1101.1952"]
 flag = "0911.4485 and 1101.1952 are older than the source"
+scores = [2, 3, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: MOND cluster evolution with an external field for a few measured globular clusters."
 
 [[problem]]
 id = "Q0598"
@@ -581,6 +681,9 @@ state_note = "2209.07831 simulates this fluid and recovers the expected settled 
 looked = "2026-12-26"
 context_after = "The presence of this stationary DM fluid being necessary to reproduce Milgrom's law in stellar systems"
 latest = ["2209.07831"]
+scores = [2, 3, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: spherical collapse of the polarised fluid with expansion. Stays inside one dark matter model."
 
 [[problem]]
 id = "Q0599"
@@ -598,6 +701,9 @@ state_note = "0810.4065 derives the low-acceleration rules from a scaling symmet
 looked = "2026-12-26"
 context = "field equation in the MOND limit is conformally invariant in three spatial dimensions"
 latest = ["0810.4065", "2601.04290"]
+scores = [3, 2, 2, 3, 3, 2, 2]
+scorers = 1
+score_note = "A symmetry in search of a theory; relativistic extensions of this gravity rule are contested."
 
 [[problem]]
 id = "Q0601"
@@ -615,3 +721,6 @@ state_note = "Disputed. 2311.08915 claims the flicker shows many compact dark le
 looked = "2026-12-26"
 context = "his later analysis yielded a lower density"
 latest = ["2311.08915", "2409.04534"]
+scores = [2, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "Disputed light-curve analysis; lensing limits already weaken the claim."

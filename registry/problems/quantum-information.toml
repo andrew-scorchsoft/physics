@@ -16,6 +16,9 @@ state = "partly"
 state_note = "2604.11158 finds explicit violations in a time-dependent holographic space, using a different prescription, and 2106.03118 finds violations for the related pseudoentropy. Under the source's own definition, general quantum field theories remain open."
 looked = "2026-12-26"
 latest = ["2604.11158", "2106.03118", "2503.19342"]
+scores = [2, 4, 4, 3, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: evaluate the continued entropy for free massive fields and test the inequality on many interval pairs."
 
 [[problem]]
 id = "Q0098"
@@ -32,6 +35,9 @@ state = "partly"
 state_note = "2612.40867 and 2609.10967 find that a lattice of free bosons matches the smooth theory, including the imaginary part. We found no such match for an interacting spin chain. 2611.13085 uses another definition for free fermions."
 looked = "2026-12-26"
 latest = ["2612.40867", "2609.10967", "2611.13085"]
+scores = [2, 4, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: continue interval entropies of a small interacting spin chain and compare with the complex value."
 
 [[problem]]
 id = "Q0100"
@@ -50,6 +56,10 @@ looked = "2026-12-26"
 context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
 latest = ["2612.19239", "2506.18086", "2403.13283"]
 flag = "December 2026 preprint, not independently checked"
+scores = [1, 3, 5, 2, 3, 5, 2]
+scorers = 1
+score_note = "First calculation: search small inequalities for one where unphysical strings block the zero-one map."
+race = true
 
 [[problem]]
 id = "Q0101"
@@ -67,6 +77,9 @@ state_note = "Searched for six-party information, holographic upper bounds and c
 looked = "2026-12-26"
 context_after = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
 latest = ["2505.11059"]
+scores = [2, 3, 5, 2, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: maximise six-party information over small holographic graphs and guess the formula."
 
 [[problem]]
 id = "Q0102"
@@ -83,6 +96,10 @@ state = "partly"
 state_note = "2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found."
 looked = "2026-12-26"
 latest = ["2407.07165", "2601.09987", "2602.04888", "2601.09989", "2508.21823", "2502.09894"]
+scores = [3, 3, 5, 5, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: search shock-wave geometries for a broken multi-region inequality. Failure would be big news, but tests so far pass."
+race = true
 
 [[problem]]
 id = "Q0105"
@@ -100,6 +117,9 @@ state_note = "1412.5472 maps the inequality for tiny regions to a statement abou
 looked = "2026-12-26"
 latest = ["1412.5472", "1304.3398"]
 flag = "1412.5472 predates the source"
+scores = [3, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Would link quantum entropy to spacetime energy conditions; one integrated version exists and the local one resists."
 
 [[problem]]
 id = "Q0108"
@@ -116,6 +136,10 @@ state = "partly"
 state_note = "2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list."
 looked = "2026-12-26"
 latest = ["2409.17317", "2612.19239", "2601.19979", "2601.02472"]
+scores = [2, 2, 5, 4, 4, 5, 5]
+scorers = 1
+score_note = "A huge finite search over entropy rays; three doubtful ones remain, but completeness needs serious computing."
+race = true
 
 [[problem]]
 id = "Q0109"
@@ -132,6 +156,10 @@ state = "open"
 state_note = "Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family."
 looked = "2026-12-26"
 latest = ["2408.04741"]
+scores = [2, 4, 5, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: scan parameters with contraction-map searches and graph counterexamples. Fits the machine, though it stays inside holographic entropy."
+race = true
 
 [[problem]]
 id = "Q0127"
@@ -148,6 +176,9 @@ state = "open"
 state_note = "2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule."
 looked = "2026-12-26"
 latest = ["2511.03779", "2508.14478"]
+scores = [3, 4, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: exact diagonalisation and chord counting for the entropy of a fraction of fermions, against the bilayer rule."
 
 [[problem]]
 id = "Q0131"
@@ -165,6 +196,9 @@ state_note = "Searched recent modular flow papers. 2608.29329 studies how entrop
 looked = "2026-12-26"
 context_after = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"
 latest = ["2608.29329"]
+scores = [2, 2, 3, 1, 4, 2, 2]
+scorers = 1
+score_note = "'Typical holographic state' is undefined, and proofs need operator algebra methods."
 
 [[problem]]
 id = "Q0712"
@@ -181,6 +215,9 @@ state = "open"
 state_note = "Searched for shape-only measures of magic. Only the source (2604.14271, April 2026) was found to discuss it, with no follow-up."
 looked = "2026-12-26"
 latest = ["2604.14271"]
+scores = [1, 2, 3, 1, 4, 3, 2]
+scorers = 1
+score_note = "Definition hunt from one recent paper, with little at stake."
 
 [[problem]]
 id = "Q0713"
@@ -198,6 +235,9 @@ state_note = "Searched for an explicit shape giving the Toffoli gate. Only the s
 looked = "2026-12-26"
 context = "all leakage components throughout the operation must cancel by destructive interference"
 latest = ["2604.14271"]
+scores = [1, 3, 4, 1, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: numerical search over surgery words in SU(2) level 3 for a Toffoli approximation. Little physics follows."
 
 [[problem]]
 id = "Q0714"
@@ -214,6 +254,10 @@ state = "open"
 state_note = "Searched for one topological theory giving all the gates. Only the source (2604.14271) was found on this exact question."
 looked = "2026-12-26"
 latest = ["2604.14271"]
+scores = [1, 3, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: enumerate small manifold sums for a few finite-group theories and list the gates reached."
+race = true
 
 [[problem]]
 id = "Q0715"
@@ -230,6 +274,9 @@ state = "open"
 state_note = "Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found."
 looked = "2026-12-26"
 latest = ["2511.02900", "2604.14271"]
+scores = [2, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: classify gate levels for small finite groups and twists and fit a rule."
 
 [[problem]]
 id = "Q0719"
@@ -296,6 +343,9 @@ state = "open"
 state_note = "No fast algorithm for the full problem found. A December 2026 preprint decides network sameness quickly on a quantum computer, but only when each point has few links (2612.37693)."
 looked = "2026-12-26"
 latest = ["2612.37693"]
+scores = [1, 1, 5, 5, 5, 1, 3]
+scorers = 1
+score_note = "Famous algorithm problem that has resisted decades of effort."
 
 [[problem]]
 id = "Q0724"
@@ -312,6 +362,9 @@ state = "open"
 state_note = "Searched for general fast transforms. Work covers specific families: shuffles (2612.17325) and continuous matrix groups (2612.37677). 2608.28573 says few non-abelian finite families are done."
 looked = "2026-12-26"
 latest = ["2612.17325", "2612.37677", "2608.28573"]
+scores = [1, 1, 5, 3, 5, 2, 4]
+scorers = 1
+score_note = "Famous algorithm problem over all finite groups. No link to gravity."
 
 [[problem]]
 id = "Q0725"
@@ -328,6 +381,10 @@ state = "partly"
 state_note = "2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint."
 looked = "2026-12-26"
 latest = ["2607.23066"]
+scores = [1, 3, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: numerical search for channels in dimension three or four that resist equal-mixture decomposition."
+race = true
 
 [[problem]]
 id = "Q0726"
@@ -346,6 +403,9 @@ looked = "2026-12-26"
 context_after = "basis used to write the density matrix, i.e., the solution can be expressed"
 latest = []
 flag = "Thin literature. Standard invariant theory may already give an answer."
+scores = [1, 3, 5, 1, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: standard invariant theory for small orbital numbers by computer algebra. A chemistry tool."
 
 [[problem]]
 id = "Q0768"
@@ -380,6 +440,9 @@ state = "open"
 state_note = "Searched for a qubit definition matching hardness exactly. 2612.13818 covers only odd prime levels, and 2611.34872 finds multi-qubit states that can't be purified. No proved match for qubits."
 looked = "2026-12-26"
 latest = ["2612.13818", "2611.34872"]
+scores = [2, 1, 4, 5, 4, 3, 3]
+scorers = 1
+score_note = "Hard computing foundations question with many failed refinements; little tie to gravity."
 
 [[problem]]
 id = "Q0783"
@@ -397,6 +460,9 @@ state_note = "Searched for formulas linking tensor eigenvalues to copy-based inv
 looked = "2026-12-26"
 context = "local unitary invariants such as the so-called tensor eigenvalues"
 latest = ["2604.02269", "2612.12047"]
+scores = [1, 3, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: compare tensor eigenvalue polynomials with trace invariants for small tensors using computer algebra."
 
 [[problem]]
 id = "Q0786"
@@ -413,6 +479,9 @@ state = "open"
 state_note = "Searched for complete three-party conversion rules. Found bounds on rates (1709.09693) and new partial conditions (2604.02269), but no complete set."
 looked = "2026-12-26"
 latest = ["1709.09693", "2604.02269"]
+scores = [2, 1, 4, 4, 4, 2, 4]
+scorers = 1
+score_note = "A complete set of conditions is a famous hard problem. Partial conditions keep appearing."
 
 [[problem]]
 id = "Q0787"
@@ -461,6 +530,10 @@ state = "partly"
 state_note = "2612.34759 proves plain one-dimensional brickwork matches random operations to second order in logarithmic depth, and 2612.39505 treats two dimensions. Higher orders aren't proved. Recent preprints."
 looked = "2026-12-26"
 latest = ["2612.34759", "2612.39505"]
+scores = [1, 2, 5, 5, 1, 3, 4]
+scorers = 1
+score_note = "Partly proved in December 2026, and top theorists are racing on it."
+race = true
 
 [[problem]]
 id = "Q0795"
@@ -478,6 +551,9 @@ state_note = "The source (2406.04190) finds a universal curve per measure, with 
 looked = "2026-12-26"
 context = "strong indications of universality numerically for"
 latest = ["2406.04190", "2506.02127"]
+scores = [1, 3, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: simulate doped Clifford circuits for several stabiliser entropies and compare saturation curves."
 
 [[problem]]
 id = "Q0797"
@@ -495,6 +571,9 @@ state_note = "2610.08769 predicts a crossing in one localised model, and 2605.04
 looked = "2026-12-26"
 context = "calls for an analytical framework that can provide a physical understanding"
 latest = ["2605.04155", "2610.08769"]
+scores = [1, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "A general predictive rule looks unlikely; more examples add little."
 
 [[problem]]
 id = "Q0798"
@@ -511,6 +590,9 @@ state = "partly"
 state_note = "2609.16160 finds noise creates easy-to-simulate phases in circuits with added hard gates, and 2603.00235 solves noisy encoding circuits. The fate of the original sharp change isn't settled directly."
 looked = "2026-12-26"
 latest = ["2609.16160", "2603.00235", "2610.22318"]
+scores = [1, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: simulate noisy doped Clifford circuits at moderate sizes and scale the transition."
 
 [[problem]]
 id = "Q0799"
@@ -527,6 +609,9 @@ state = "open"
 state_note = "Searched for a measure that is small for paired states. The source (2610.31792, October 2026) was the only relevant paper found, and it leaves the question open."
 looked = "2026-12-26"
 latest = ["2610.31792"]
+scores = [1, 3, 3, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: test bond dimension and Gaussian-type measures on paired states. Useful to nuclear theorists only."
 
 [[problem]]
 id = "Q0801"
@@ -544,6 +629,9 @@ state_note = "Searched for the complexity of rough quantum counting. 2410.23811 
 looked = "2026-12-26"
 context = "because quantum exact counting is as hard as classical exact counting"
 latest = ["2410.23811", "2411.02602"]
+scores = [1, 1, 5, 3, 4, 2, 2]
+scorers = 1
+score_note = "A complexity theory conjecture needing a deep proof or new reduction."
 
 [[problem]]
 id = "Q0840"
@@ -562,6 +650,9 @@ looked = "2026-12-26"
 context = "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example."
 latest = ["2101.03649", "2508.01026"]
 flag = "Not a unification problem; a short, well-defined calculation"
+scores = [1, 5, 5, 2, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: quantum Fisher information for a focused scanning beam and two sources. Very doable, but nothing to do with unification."
 
 [[problem]]
 id = "Q0841"
@@ -579,6 +670,9 @@ state_note = "Searched for a mixed-state reading of four-dimensional charges. 24
 looked = "2026-12-26"
 context = "black hole charges are described by the Freudenthal triple system"
 latest = ["2408.08429", "1612.02480"]
+scores = [1, 4, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: use representation theory to test whether any symmetric map to a density matrix exists. Finite, but mostly a mathematical curiosity."
 
 [[problem]]
 id = "Q0979"

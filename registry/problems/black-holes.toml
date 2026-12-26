@@ -16,6 +16,9 @@ state = "open"
 state_note = "1803.11224 gives numerical evidence of a sequence approaching extremal Kerr, but predates the source. 2511.20567 finds the charged, spherical analogue and treats the rotating case as a possibility. No proof found."
 looked = "2026-12-26"
 latest = ["1803.11224", "2511.20567"]
+scores = [2, 3, 4, 2, 3, 2, 2]
+scorers = 1
+score_note = "First calculation: spectral solutions for increasingly compact rotating rings. Earlier numerics suggest yes, and a proof is hard."
 
 [[problem]]
 id = "Q0005"
@@ -33,6 +36,9 @@ state_note = "2202.10245 proves existence near Kerr only, and 2102.08170 has thi
 looked = "2026-12-26"
 latest = ["2202.10245", "2102.08170"]
 flag = "Spherical shells around a black hole are known, so the open part is the axisymmetric case"
+scores = [1, 3, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: iterate the axisymmetric Einstein-Vlasov equations with a hole boundary, raising the mass. Little effect outside mathematics."
 
 [[problem]]
 id = "Q0006"
@@ -50,6 +56,9 @@ state_note = "Searched axisymmetric Einstein-Vlasov evolution. 2010.15771 evolve
 looked = "2026-12-26"
 context = "The highly compact solutions that were constructed in require very high resolution"
 latest = ["2010.15771", "2611.12831"]
+scores = [1, 2, 4, 2, 4, 2, 3]
+scorers = 1
+score_note = "Needs a high-resolution relativistic kinetic code run well beyond small machines."
 
 [[problem]]
 id = "Q0010"
@@ -67,6 +76,9 @@ state_note = "Searched entanglement and black hole entropy papers since 2022. No
 looked = "2026-12-26"
 latest = []
 flag = "The entanglement term depends on the cutoff and shifts Newton's constant, so the question needs a definite cutoff to be well posed"
+scores = [4, 1, 2, 4, 4, 3, 2]
+scorers = 1
+score_note = "Fundamental, but ill posed without a definite cutoff, so no single calculation would settle it."
 
 [[problem]]
 id = "Q0033"
@@ -84,6 +96,9 @@ state_note = "2008.07697 finds an area law for de Sitter horizons in 2D and 4D. 
 looked = "2026-12-26"
 context_after = "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy"
 latest = ["2008.07697", "2404.11670"]
+scores = [3, 3, 4, 3, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: sprinkle a two-dimensional black hole and compute the causal set entropy. Four dimensions lacks a known propagator."
 
 [[problem]]
 id = "Q0046"
@@ -100,6 +115,9 @@ state = "open"
 state_note = "Searched scale identification. 2606.05507 proposes a self-consistent choice based on minimality and dimensional analysis. 2602.21285 shows that standard improvement recipes can fail. No principle that fixes the choice was found."
 looked = "2026-12-26"
 latest = ["2606.05507", "2602.21285"]
+scores = [3, 2, 2, 3, 5, 2, 3]
+scorers = 1
+score_note = "Affects many quantum black hole models, but no agreed principle or first calculation exists."
 
 [[problem]]
 id = "Q0051"
@@ -117,6 +135,9 @@ state_note = "2411.03125 argues that the black-to-white hole picture keeps infor
 looked = "2026-12-26"
 context = "would not be that relevant for the issue of information loss and the S-matrix would be unitary"
 latest = ["2411.03125", "2510.11921"]
+scores = [4, 1, 4, 4, 4, 1, 3]
+scorers = 1
+score_note = "Needs a full quantum collapse calculation that loop gravity cannot yet do."
 
 [[problem]]
 id = "Q0052"
@@ -133,6 +154,9 @@ state = "open"
 state_note = "Found many calculations on effective loop-inspired backgrounds, such as 2602.11828 and 2504.11998, which keep the thermal spectrum with altered rates. None derives the radiation from full loop quantum gravity states."
 looked = "2026-12-26"
 latest = ["2602.11828", "2504.11998"]
+scores = [4, 1, 4, 5, 4, 2, 3]
+scorers = 1
+score_note = "Needs full loop gravity states for a black hole with matter, which nobody has."
 
 [[problem]]
 id = "Q0073"
@@ -149,6 +173,9 @@ state = "open"
 state_note = "Searched supersymmetric indices and BPS state counting. New work extends the saddles (2507.12650), but no step-by-step derivation found that links the smooth geometry to an exact, explicit list of states."
 looked = "2026-12-26"
 latest = ["2507.12650"]
+scores = [4, 1, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Central to why gravity knows entropy, but nobody has a step-by-step map to states."
 
 [[problem]]
 id = "Q0115"
@@ -166,6 +193,9 @@ state_note = "Searched self-dual Taub-NUT with celestial and twistor terms. 2507
 looked = "2026-12-26"
 context = "so the linearized Taub-NUT metric can be reproduced in terms of an expectation value in"
 latest = ["2507.18605", "2608.07774", "2408.14324"]
+scores = [2, 2, 4, 1, 4, 2, 2]
+scorers = 1
+score_note = "Uniqueness proof in one self-dual toy setting, with no named first step."
 
 [[problem]]
 id = "Q0133"
@@ -182,6 +212,9 @@ state = "partly"
 state_note = "Boundary correlators of charged black holes show signs of the inner, timelike singularity (2511.09638, 2610.30134). That suggests some information is present. We found no boundary formula for a field beyond the inner horizon, and no proof against one."
 looked = "2026-12-26"
 latest = ["2511.09638", "2610.30134"]
+scores = [3, 2, 4, 2, 3, 2, 3]
+scorers = 1
+score_note = "No boundary formula in sight. Correlators already show signs of the inner region."
 
 [[problem]]
 id = "Q0161"
@@ -199,6 +232,9 @@ state_note = "Searched INSPIRE and arXiv for D1-D5 states dual to bubbling micro
 looked = "2026-12-26"
 context = "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography"
 latest = ["2503.17310"]
+scores = [3, 1, 4, 4, 4, 3, 2]
+scorers = 1
+score_note = "A precise state for bubbling geometries has resisted the microstate programme for over a decade."
 
 [[problem]]
 id = "Q0162"
@@ -215,6 +251,9 @@ state = "partly"
 state_note = "1601.05805 builds smooth geometries with fractional momentum, a limited part of the long-loop vibrations. 2610.15918 studies more of these, and 2608.13647 follows a brane-based route. We found no solutions for the typical states."
 looked = "2026-12-26"
 latest = ["1601.05805", "2610.15918", "2608.13647"]
+scores = [3, 1, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Typical black hole states in smooth solutions have resisted experts for twenty years."
 
 [[problem]]
 id = "Q0163"
@@ -232,6 +271,9 @@ state_note = "1907.03878 counts one large class, superstrata, and finds far too 
 looked = "2026-12-26"
 context_after = "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity"
 latest = ["1907.03878", "2609.35688"]
+scores = [3, 1, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Central to black hole microstates, but a full count of classical solutions looks out of reach."
 
 [[problem]]
 id = "Q0164"
@@ -249,6 +291,9 @@ state_note = "Rotating smooth solutions now exist close to a boosted Kerr black 
 looked = "2026-12-26"
 context_after = "construct and such microstate geometries and analyze their multipole moments"
 latest = ["2510.05200", "2611.38169", "2504.12235", "2008.01445"]
+scores = [3, 3, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: read multipoles from published smooth near-Kerr solutions and compare. Known examples already disagree, so universality looks doubtful."
 
 [[problem]]
 id = "Q0165"
@@ -265,6 +310,9 @@ state = "open"
 state_note = "Searched for supersymmetric D1-D5 solutions varying both space and internal dimensions. We found none with a state count. 2608.13647 adds momentum waves to M5-brane examples and is the closest paper opened."
 looked = "2026-12-26"
 latest = ["2608.13647", "2503.17310"]
+scores = [3, 1, 3, 3, 4, 3, 2]
+scorers = 1
+score_note = "New supersymmetric solutions of this breadth need a major advance in construction methods."
 
 [[problem]]
 id = "Q0170"
@@ -281,6 +329,9 @@ state = "partly"
 state_note = "1608.03276 derives the small ten-dimensional black hole's energy law from the gauge theory, but relies on an assumption and a heuristic argument. 2207.05172 matches small charged supersymmetric black holes. No controlled calculation for the ordinary case found."
 looked = "2026-12-26"
 latest = ["1608.03276", "2207.05172"]
+scores = [4, 1, 4, 5, 3, 2, 3]
+scorers = 1
+score_note = "Deep test of holography, but needs strong-coupling control of the gauge theory at low energy."
 
 [[problem]]
 id = "Q0193"
@@ -298,6 +349,9 @@ state_note = "2412.06902 and 2510.07804 study random matrix behaviour within cha
 looked = "2026-12-26"
 context = "supports the proposal that the supermultiplets are statistically independent"
 latest = ["2412.06902", "2510.07804"]
+scores = [2, 5, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: exact diagonalisation of N=2 SYK at several sizes, measuring level correlations between charge sectors over many samples."
 
 [[problem]]
 id = "Q0197"
@@ -314,6 +368,9 @@ state = "partly"
 state_note = "2408.12642 defines horizons through nested boundary algebras and applies this to hot gauge theory. 1605.01070 rebuilds the outside geometry from boundary data. We found no check for a black hole changing in time."
 looked = "2026-12-26"
 latest = ["2408.12642", "1605.01070"]
+scores = [4, 2, 3, 5, 3, 3, 4]
+scorers = 1
+score_note = "Central to black hole information, with algebra-based proposals; a changing black hole check is hard but could be tried in simple cases."
 
 [[problem]]
 id = "Q0224"
@@ -331,6 +388,9 @@ state_note = "2609.19267 studies the recovery protocol and its complexity, and 2
 looked = "2026-12-26"
 context = "it is necessary to derive this emergent spacetime description from the underlying microscopic theory"
 latest = ["2609.19267", "2605.14794"]
+scores = [4, 2, 1, 5, 3, 2, 4]
+scorers = 1
+score_note = "Central puzzle, but 'describe the infalling observer' has no agreed test and no definite first model."
 
 [[problem]]
 id = "Q0226"
@@ -347,6 +407,9 @@ state = "open"
 state_note = "2309.15897 gives algebras for black holes in de Sitter space and 2210.12176 recovers information in a two-dimensional model. We found no nested pair with a calculated index for a black hole in de Sitter space."
 looked = "2026-12-26"
 latest = ["2309.15897", "2210.12176", "2609.19267"]
+scores = [2, 2, 4, 1, 4, 2, 3]
+scorers = 1
+score_note = "Abstract algebra problem with no known candidate pair to start from."
 
 [[problem]]
 id = "Q0233"
@@ -363,6 +426,9 @@ state = "open"
 state_note = "2305.11723 (2023), by the same author, develops the matter-gravity entanglement idea further but does not calculate the horizon state. Our searches found no independent model that tests it."
 looked = "2026-12-26"
 latest = ["2305.11723"]
+scores = [3, 1, 3, 2, 4, 1, 2]
+scorers = 1
+score_note = "Rests on one author's proposal with no model that contains both matter and gravity."
 
 [[problem]]
 id = "Q0235"
@@ -379,6 +445,9 @@ state = "open"
 state_note = "The source itself only gives plausibility arguments, and 2305.11723 again says this may possibly be so. We searched for photon and graviton entropy in evaporation and found no calculation."
 looked = "2026-12-26"
 latest = ["2305.11723"]
+scores = [2, 5, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: integrate known photon and graviton emission rates for their entropies. A simple bound probably answers it in hours."
 
 [[problem]]
 id = "Q0236"
@@ -395,6 +464,9 @@ state = "open"
 state_note = "A 2014 review (1412.8366) describes the endless-production objection as still debated. Later searches for a remnant model with a calculated, finite production rate found nothing."
 looked = "2026-12-26"
 latest = ["1412.8366"]
+scores = [4, 1, 3, 3, 4, 2, 2]
+scorers = 1
+score_note = "Bears on information loss, but no quantum gravity model lets anyone calculate remnant production."
 
 [[problem]]
 id = "Q0247"
@@ -411,6 +483,9 @@ state = "open"
 state_note = "The source dates from October 2026 and nothing cites it. Searches for crossed-product entropy with collapse found nothing."
 looked = "2026-12-26"
 latest = []
+scores = [3, 2, 3, 2, 5, 2, 2]
+scorers = 1
+score_note = "Conceptual gap in the algebraic entropy programme. Only a thin-shell toy model seems approachable."
 
 [[problem]]
 id = "Q0251"
@@ -427,6 +502,9 @@ state = "partly"
 state_note = "2312.07659 builds an entropy order by order that obeys a second law for large changes, as long as the black hole stays within effective field theory. Outside that regime we found no proof or counterexample."
 looked = "2026-12-26"
 latest = ["2312.07659", "2212.09777"]
+scores = [4, 2, 3, 5, 3, 2, 4]
+scorers = 1
+score_note = "A second law beyond Einstein would constrain gravity theories widely; proof outside effective theory looks very hard."
 
 [[problem]]
 id = "Q0252"
@@ -444,6 +522,9 @@ state_note = "The source is from December 2026 and nothing cites it. Searches fo
 looked = "2026-12-26"
 context = "is neither an upper bound nor an exact prediction for the coupled microscopic problem"
 latest = ["2612.07457"]
+scores = [2, 3, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: solve the wave equations around a string and black hole with a resolved core. One new paper."
 
 [[problem]]
 id = "Q0253"
@@ -461,6 +542,9 @@ state_note = "The source is from December 2026 and nothing cites it. Searches fo
 looked = "2026-12-26"
 context = "For general quantum fields in four dimensions, no corresponding general lower bound is available for the energy sampled along a null ray"
 latest = []
+scores = [3, 3, 4, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: put grey-body factors into the negative-energy bound for near-extremal charge, then spin."
 
 [[problem]]
 id = "Q0257"
@@ -477,6 +561,9 @@ state = "open"
 state_note = "Searched cosmic censorship with vacuum decay and string vacua. The only match was the source itself, and its two citing papers are on other topics."
 looked = "2026-12-26"
 latest = []
+scores = [3, 3, 4, 2, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: spherically symmetric collapse code for a scalar with a false vacuum, tuning initial data at the threshold."
 
 [[problem]]
 id = "Q0258"
@@ -494,6 +581,9 @@ state_note = "Searched for generic proofs or stable counterexamples. 2607.07134 
 looked = "2026-12-26"
 latest = ["2607.07134", "2605.16235", "2204.09891"]
 flag = "Very broad, famous question"
+scores = [4, 1, 4, 5, 5, 1, 3]
+scorers = 1
+score_note = "A famous conjecture that has defeated decades of work; agents can't settle the generic case."
 
 [[problem]]
 id = "Q0259"
@@ -511,6 +601,9 @@ state_note = "Searched continuous inextendibility. 2511.13422 shows how non-uniq
 looked = "2026-12-26"
 context = "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)"
 latest = ["2511.13422", "2611.02133", "2105.04604"]
+scores = [2, 1, 5, 3, 4, 2, 2]
+scorers = 1
+score_note = "A hard low-regularity geometry proof with no computable first step."
 
 [[problem]]
 id = "Q0260"
@@ -528,6 +621,9 @@ state_note = "2609.05167 proves no round-symmetric extension with integrable slo
 looked = "2026-12-26"
 context = "in dramatic contrast with the vacuum perturbations of Kerr considered in and the weak null singularities from"
 latest = ["2609.05167", "2409.18838"]
+scores = [2, 1, 4, 2, 3, 1, 3]
+scorers = 1
+score_note = "Rigorous low-regularity geometry with no numerical route to a proof."
 
 [[problem]]
 id = "Q0261"
@@ -544,6 +640,9 @@ state = "partly"
 state_note = "2604.04877 proves a weak null singularity forms inside black holes settling to Kerr, given suitable upper and lower decay bounds on the horizon. 2603.17911 gives a similar result. That generic small disturbances obey those bounds is not proved."
 looked = "2026-12-26"
 latest = ["2604.04877", "2603.17911", "2503.24114"]
+scores = [2, 1, 5, 4, 3, 1, 3]
+scorers = 1
+score_note = "Hard analysis at the edge of mathematical relativity, with leading groups close behind."
 
 [[problem]]
 id = "Q0262"
@@ -562,6 +661,9 @@ looked = "2026-12-26"
 context = "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes"
 latest = ["1810.00886", "2404.03724", "2611.09606", "2309.14420"]
 flag = "The charged half was simulated before the source paper"
+scores = [3, 1, 4, 3, 3, 2, 4]
+scorers = 1
+score_note = "Proof is hard analysis, and accurate spinning simulations near the inner horizon need heavy computing."
 
 [[problem]]
 id = "Q0263"
@@ -578,6 +680,9 @@ state = "partly"
 state_note = "Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found."
 looked = "2026-12-26"
 latest = ["2609.03009", "2205.13072"]
+scores = [2, 4, 4, 2, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: track every tone numerically across spin and size and find where families join."
 
 [[problem]]
 id = "Q0264"
@@ -594,6 +699,9 @@ state = "open"
 state_note = "Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found."
 looked = "2026-12-26"
 latest = ["2412.17927", "2511.23242"]
+scores = [2, 1, 5, 3, 5, 2, 2]
+scorers = 1
+score_note = "A hard analysis proof about coupled non-linear equations."
 
 [[problem]]
 id = "Q0265"
@@ -611,6 +719,9 @@ state_note = "Searched extremal Kerr interiors in vacuum. 2610.35836 builds vacu
 looked = "2026-12-26"
 context = "one can extend the metric as a weak solution"
 latest = ["2610.35836"]
+scores = [2, 1, 5, 3, 5, 2, 2]
+scorers = 1
+score_note = "Hard mathematical analysis of the vacuum equations without symmetry."
 
 [[problem]]
 id = "Q0266"
@@ -629,6 +740,9 @@ looked = "2026-12-26"
 context = "For these asymptotically Schwarzschildean black holes"
 latest = ["2004.11831", "2004.00692"]
 flag = "Partial answers predate the source"
+scores = [2, 1, 4, 3, 3, 2, 2]
+scorers = 1
+score_note = "Hard mathematical relativity proof."
 
 [[problem]]
 id = "Q0267"
@@ -645,6 +759,9 @@ state = "open"
 state_note = "Searched strong cosmic censorship in five and more dimensions. We found quasinormal mode and black string studies, but no agreed precise statement or proof."
 looked = "2026-12-26"
 latest = []
+scores = [3, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Finding the right statement comes first, and higher-dimensional interiors are hard to evolve."
 
 [[problem]]
 id = "Q0268"
@@ -663,6 +780,9 @@ looked = "2026-12-26"
 context = "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case"
 latest = ["1810.00886", "2506.08075", "2309.14420"]
 flag = "Overlaps with Q0262; the simulation predates the source"
+scores = [3, 3, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: double-null evolution of charged round collapse with a cosmological constant, reading off the decay rate. Tests whether physics stays predictable."
 
 [[problem]]
 id = "Q0269"
@@ -679,6 +799,9 @@ state = "partly"
 state_note = "Bounces are now proved for some vacuum spacetimes that vary in space, with Gowdy symmetry (2408.12427, 2612.34109). We found no proof without symmetry, and Gowdy data give finitely many bounces."
 looked = "2026-12-26"
 latest = ["2408.12427", "2612.34109"]
+scores = [3, 1, 5, 5, 4, 2, 4]
+scorers = 1
+score_note = "Famous hard conjecture in Einstein's equations; proofs exist only with much symmetry."
 
 [[problem]]
 id = "Q0270"
@@ -696,6 +819,9 @@ state_note = "2009.08968 proves that solutions with crossing or single null dust
 looked = "2026-12-26"
 context = "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial"
 latest = ["2009.08968"]
+scores = [2, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Needs a two or three-dimensional numerical relativity code with distributional null data."
 
 [[problem]]
 id = "Q0274"
@@ -730,6 +856,9 @@ state_note = "2610.13286, from the same programme, matches all disc-topology amp
 looked = "2026-12-26"
 context = "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion"
 latest = ["2610.13286"]
+scores = [2, 3, 4, 2, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: push the recursion to two ends and one handle and compare with the exact answer."
 
 [[problem]]
 id = "Q0287"
@@ -747,6 +876,9 @@ state_note = "2612.39598 solves an improved four-dimensional model. The thunderb
 looked = "2026-12-26"
 context_after = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"
 latest = ["2612.39598", "2606.13539"]
+scores = [3, 2, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "Improved models are being solved, but removing the singularity depends on unknown equations."
 
 [[problem]]
 id = "Q0330"
@@ -763,6 +895,9 @@ state = "partly"
 state_note = "2610.37038 finds the radial frequencies of the BTZ brick wall show no chaos, and argues the ramp seen across spins is not from chaotic level correlations. We did not find tests on the merged full spectrum."
 looked = "2026-12-26"
 latest = ["2610.37038", "2603.29443"]
+scores = [2, 5, 4, 1, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: list the merged brick-wall frequencies and run spacing and form-factor tests. Quick, but part is already reported."
 
 [[problem]]
 id = "Q0352"
@@ -779,6 +914,9 @@ state = "open"
 state_note = "The source is from December 2026 and nothing cites it. Searched stability of magnetised hairy black holes with inverted Higgs potentials and found no calculation of growth rates."
 looked = "2026-12-26"
 latest = []
+scores = [2, 4, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: solve radial perturbation equations numerically for the hairy black holes. Routine and model-specific."
 
 [[problem]]
 id = "Q0544"
@@ -797,6 +935,9 @@ looked = "2026-12-26"
 context = "This implies that singular solutions exist in the theory"
 latest = ["1707.01119", "1803.00309", "1804.08195", "2307.07285"]
 flag = "Both sides (2017-18) are older than the source"
+scores = [2, 3, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: solve linearised nonlocal gravity for a point source and check both disputed claims."
 
 [[problem]]
 id = "Q0547"
@@ -831,6 +972,9 @@ state = "open"
 state_note = "Searched higher-dimensional accelerating black holes and C-metrics. 0804.3839 has only a small-acceleration approximation, and 1005.2444 is a C-metric-like vacuum. We found no exact five-dimensional solution and no proof that none exists."
 looked = "2026-12-26"
 latest = ["1005.2444", "0804.3839"]
+scores = [2, 1, 5, 5, 4, 2, 2]
+scorers = 1
+score_note = "Sought for two decades by experts in exact solutions without success."
 
 [[problem]]
 id = "Q0568"
@@ -848,6 +992,9 @@ state_note = "2011.11646 finds clouds usually settle gently before bursting. 261
 looked = "2026-12-26"
 latest = ["2011.11646", "2611.15865", "2012.03473", "2503.10347"]
 flag = "2611.15865 is a recent preprint"
+scores = [2, 2, 4, 4, 2, 2, 3]
+scorers = 1
+score_note = "A recent set of about 300 simulations nearly settles it; the leftover corners need heavy runs."
 
 [[problem]]
 id = "Q0586"
@@ -865,6 +1012,9 @@ state_note = "Disputed. 2608.12139 argues the slowdown does not happen, 2610.189
 looked = "2026-12-26"
 context = "If the process of black hole evaporation is well established theoretically, its existence is not proven observationally"
 latest = ["2610.18997", "2608.12139", "2604.06858"]
+scores = [3, 2, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Affects dark matter limits widely, but late evaporation needs full quantum gravity."
 
 [[problem]]
 id = "Q0588"
@@ -882,6 +1032,9 @@ state_note = "Very active, with no single seed agreed. 2612.35148 says light see
 looked = "2026-12-26"
 context = "this proposal is becoming increasingly challenged by the high mass and redshift of some SMBHs"
 latest = ["2612.35148", "2609.09274", "2612.13562"]
+scores = [2, 1, 3, 5, 4, 1, 3]
+scorers = 1
+score_note = "Driven by new telescope data and huge simulations; agents would add little."
 
 [[problem]]
 id = "Q0651"
@@ -898,6 +1051,9 @@ state = "partly"
 state_note = "2608.21532 shows the match follows from a phase-rotation symmetry linking the two families, including for spinning holes, and that it breaks in anti-de Sitter space. Its conditions are sufficient, not necessary. Recent preprint, unchecked."
 looked = "2026-12-26"
 latest = ["2608.21532", "2605.03018", "2610.03701", "2605.04147"]
+scores = [2, 2, 3, 3, 1, 3, 3]
+scorers = 1
+score_note = "A recent paper appears to supply the symmetry, leaving mostly interpretation."
 
 [[problem]]
 id = "Q0654"
@@ -915,6 +1071,9 @@ state_note = "2612.37839 proposes a regularity rule that selects a slicing for K
 looked = "2026-12-26"
 context = "gauge is one of many"
 latest = ["2612.37839", "2506.04326"]
+scores = [1, 3, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "First calculation: write all regular slicings for Kerr-de Sitter and impose the proposed condition. Affects convenience, not physics."
 
 [[problem]]
 id = "Q0655"
@@ -931,6 +1090,9 @@ state = "open"
 state_note = "Searched for extremal Kerr modes on horizon-regular slices. 2506.04326 studies the approach to maximal spin and 2407.04098 covers only slower spins; no extension of the new method was found."
 looked = "2026-12-26"
 latest = ["2612.37839", "2506.04326", "2407.04098"]
+scores = [1, 3, 4, 2, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: derive the double-confluent radial form for extremal Kerr and compute modes on horizon-regular slices."
 
 [[problem]]
 id = "Q0657"
@@ -947,6 +1109,9 @@ state = "open"
 state_note = "Searched for Proca fields, Kerr-AdS, separability and missing modes. Only the source 2112.03282 was found raising this, with no direct solution of the full equations to compare."
 looked = "2026-12-26"
 latest = ["2112.03282"]
+scores = [1, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: solve slowly rotating Proca perturbations directly by spectral methods and compare modes with the separable ansatz."
 
 [[problem]]
 id = "Q0860"
@@ -964,6 +1129,9 @@ state_note = "Energy arguments point to a stable bubble with no horizon (1105.18
 looked = "2026-12-26"
 latest = ["1105.1854", "2112.11474", "2406.19330", "2210.13501"]
 flag = "The neutral case has been simulated (2210.13501), so the method exists"
+scores = [2, 3, 4, 2, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: evolve a perturbed magnetic string in five dimensions with symmetry imposed. Method exists, but following it to the end is delicate."
 
 [[problem]]
 id = "Q0867"
@@ -981,6 +1149,9 @@ state_note = "1709.03985 conjectures an algebraic test, but we found no proof an
 looked = "2026-12-26"
 context = "must be imposed on the harmonic functions everywhere on their domain"
 latest = ["1709.03985", "1810.10019", "2602.16243"]
+scores = [1, 4, 5, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: algebraic elimination for two and three centres, then test inequalities on random cases. Tedious, clean and narrow."
 
 [[problem]]
 id = "Q0868"
@@ -998,6 +1169,9 @@ state_note = "The meeting point has been worked out in five, six and ten dimensi
 looked = "2026-12-26"
 context = "in the latter even the whole NBS branch becomes entropically favored over the UBSs"
 latest = ["1706.02323", "1806.11129", "2411.14998"]
+scores = [1, 3, 5, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: solve static black hole equations in twelve dimensions with spectral methods. Heavy but known numerics, with a narrow result."
 
 [[problem]]
 id = "Q0873"
@@ -1016,6 +1190,9 @@ looked = "2026-12-26"
 context = "would in fact yield a finite answer, resolving the problem of infinite pair production"
 latest = ["hep-th/9407173", "gr-qc/9410035", "2512.13833"]
 flag = "Both papers appeared within a year of the 1993 source"
+scores = [3, 3, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "First calculation: apply the newer near-extremal density of states to the old tunnelling rate. Counting every internal state needs more than that."
 
 [[problem]]
 id = "Q0885"
@@ -1032,6 +1209,9 @@ state = "partly"
 state_note = "2207.11703 finds that a charged spin-one field, like the W boson, removes the known counterexamples above a minimum charge. We found no version with charged matter particles of spin one half."
 looked = "2026-12-26"
 latest = ["2207.11703", "2401.07866"]
+scores = [3, 3, 4, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: add a charged fermion to the known static counterexample. Links hidden singularities to weak gravity, though quantum fermions complicate it."
 
 [[problem]]
 id = "Q0888"
@@ -1050,6 +1230,9 @@ looked = "2026-12-26"
 context = "the black holes we are interested in are spherically symmetric"
 latest = ["2607.12020", "2608.24843"]
 flag = "2608.24843 is a recent preprint"
+scores = [3, 3, 5, 3, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: perturb round extremal holes with several charges and scalars and check the mass. It would secure a common assumption."
 
 [[problem]]
 id = "Q0891"
@@ -1068,6 +1251,9 @@ looked = "2026-12-26"
 context = "whether there is a choice of higher-derivative terms such that the singular solutions are removed"
 latest = ["2207.11703", "2401.07866"]
 flag = "Could share one numerical code with Q0885"
+scores = [3, 3, 4, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: add first-order corrections to the known static counterexample and track peak curvature. Links hidden singularities to weak gravity."
 
 [[problem]]
 id = "Q0895"
@@ -1085,6 +1271,9 @@ state_note = "Searched for a calculation at the collapse point and found none. 2
 looked = "2026-12-26"
 context = "BPS black holes should exist throughout the moduli space whenever"
 latest = ["2603.11173"]
+scores = [2, 3, 4, 3, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: count wrapped membranes near the collapse point using known curve tables. Tests one consequence of the weak gravity rule."
 
 [[problem]]
 id = "Q0900"
@@ -1101,6 +1290,9 @@ state = "open"
 state_note = "Searched for late-stage evaporation with recoil and quantum corrections. Work on memory burden (2605.12948, 2612.18703) treats a long-lived remnant as a hypothesis, not a result."
 looked = "2026-12-26"
 latest = ["2605.12948", "2612.18703"]
+scores = [3, 1, 2, 4, 5, 2, 3]
+scorers = 1
+score_note = "The last stage of evaporation lies beyond any controlled calculation, so any answer rests on assumptions about quantum gravity."
 
 [[problem]]
 id = "Q0931"
@@ -1119,6 +1311,9 @@ looked = "2026-12-26"
 context = "a clear argument why a truncation of the higher derivative terms suffices to capture the existence and parametric dependence of the stretched horizon"
 latest = ["2611.25022", "2604.00116", "2612.25096"]
 flag = "2612.25096 now gives the full leading string correction, which makes a direct check possible"
+scores = [2, 4, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: put the newly published full leading correction into the near-horizon equations and see if the horizon survives. Controlling every order is harder."
 
 [[problem]]
 id = "Q0932"
@@ -1135,6 +1330,9 @@ state = "open"
 state_note = "Searched for emission rates from a gas of light species. 2406.17851 derives the matching entropy and temperature rules, not the emission rate. 2608.00590 looks at particles made near this scale."
 looked = "2026-12-26"
 latest = ["2406.17851", "2608.00590"]
+scores = [2, 4, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: emission from a thermal gas of light species compared with Hawking's rate. Quick, but how the gas is held together is unclear."
 
 [[problem]]
 id = "Q0934"
@@ -1151,6 +1349,9 @@ state = "open"
 state_note = "Several papers study when corrections spoil extremal horizons (2408.05549, 2411.07295, 2605.30411, 2509.07058). We found no single rule that also covers the small holes that get healed."
 looked = "2026-12-26"
 latest = ["2408.05549", "2411.07295", "2605.30411", "2509.07058"]
+scores = [3, 3, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: near-horizon scaling exponents for small and large black holes under the same corrections. A single rule would constrain gravity's corrections."
 
 [[problem]]
 id = "Q0966"
