@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **22 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **23 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
 | Held up | 7 | 60.9 | 4.3 | 2.6 |
 | Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
-| False | 4 | 55.2 | 4.2 | 2.0 |
+| False | 5 | 57.0 | 4.0 | 2.2 |
 | Already published | 5 | 64.0 | 3.6 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -35,6 +35,7 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](../../explorations/thousand-directions/territories/T18.md#t18-25) | 69 | 4 | 3 | Held up |
 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](../../explorations/thousand-directions/territories/T02.md#t02-02) | 67 | 2 | 3 | Already published |
 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](../../explorations/thousand-directions/territories/T05.md#t05-34) | 65 | 2 | 3 | Wrong as written, but a corrected version holds |
+| [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](../../explorations/thousand-directions/territories/T05.md#t05-22) | 64 | 3 | 3 | False |
 | [T05-101 · Could being watched by gravity be what slows time?](../../explorations/thousand-directions/territories/T05.md#t05-101) | 64 | 5 | 3 | Wrong as written, but a corrected version holds |
 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](../../explorations/thousand-directions/territories/T15.md#t15-25) | 63 | 4 | 3 | No answer |
 | [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |

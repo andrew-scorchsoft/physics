@@ -13,6 +13,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
 | [P07](#p07) | If gravity is classical, with local noise equally strong at every scale, sodium clusters of a million atomic mass units at 25 m/s should show almost no quantum fringe | ⏳ Waiting | T05-16 |
 | [P08](#p08) | Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow | ⏳ Waiting | R48, R49 |
+| [P09](#p09) | If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields | ⏳ Waiting | T05-112, T05-16 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 
 ## Where results combine
@@ -22,6 +23,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P01](#p01): If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise)
 - [P03](#p03): A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again
 - [P08](#p08): Given 2-sun pulsars, a 1.4-sun star with Lambda clearly below 470 means sound beats 1/3 of light's speed squared, or nuclear matter is wrong below saturation, or phase changes inside stars are slow
+- [P09](#p09): If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields
 
 ## What the labels mean
 
@@ -105,3 +107,15 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Gravitational waves from neutron star mergers. If the true value is about 300, as in the SLy model, ruling out 470 at three sigma needs an error of about 57 on Lambda, for two alike stars. GW170817 gave 80 to 200 on the binary value at a signal-to-noise ratio of 33, so it takes a ratio of roughly 50 to 120 by simple scaling, or several quieter events put together. That is a planned-detector upgrade or a lucky nearby merger, not a new kind of machine. Reaching the slow floor of 34 to 42 needs errors of about 10, so a next-generation detector. Use the likelihood, not the posterior, because the priors on Lambda are wide.
 - **We'd be wrong if:** On paper: matter with squared sound speed at most 1/3 beyond saturation, fast phase changes and a 2-sun star, that also gives a stable 1.4-sun star with Lambda below about 460. Anyone with a star solver can look now. In the sky nothing can break the either-or statement itself, but a well-measured Lambda above 470 would leave the cap of 1/3 standing.
 - **Who else would predict it:** Plenty of standard nuclear models already expect a value below 470, with sound above 1/3. Of the five fits we used, SLy (296), AP4 (248) and WFF1 (152) do, and MPA1 (479) and MS1 (1379) don't. So seeing one favours no theory of ours. Alford et al. (1501.07902), Reed and Horowitz (1910.05463) and Drischler et al. (2009.06441) made close versions of the argument first. What we add is that fast phase changes can't be the way out, and slow ones can. GW170817 has already been looked at: a cap of 1/3 with fast changes fits at best 0.15 to 0.23 times as well as the favourite value, so this must be tested on other events. A black hole of 1.4 suns, with Lambda of zero, would mimic a pass, so the object must be shown to be a star.
+
+<a id="p09"></a>
+### P09 · If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields
+
+**⏳ Waiting** · written down 2026-12-26
+
+- **What we'd expect:** In the two-constant theory with a Gaussian blur of each body, and noise cut off by the same function as the pull, Newton's pull between point masses falls to 43% of its usual size at a separation of twice the blur length, with the blur length between 0.07 and 37 micrometres (1 to 37 if the noise is white up to X-ray frequencies). The noise also needs a second new feature: in waves of that length it must be weaker than in still fields by at least 10^16 (because travelling noise is quieter, or because the gravitational-wave part has its own noise), or the waves must die within seconds, or not gravitate.
+- **Why:** Claims 1 to 7 in explorations/ligo/blur/README.md. NUMERICAL. It needs the linear theory, the two-constant action, LIGO's limit, the sodium fringes, LISA Pathfinder and the 2020 torsion balance.
+- **Follows from:** [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112), [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](explorations/thousand-directions/territories/T05.md#t05-16)
+- **Where to look:** Short-range force tests at separations from 50 micrometres down to about 0.1. The 2020 balance reached 52 micrometres.
+- **We'd be wrong if:** Newton's pull is confirmed to 20% at a separation of 0.1 micrometres. Then no Gaussian blur, with noise cut off by the same function, can rescue the two-constant theory from LIGO, the sodium clusters, LISA Pathfinder and heat in cold matter. With the X-ray limit, 1.5 micrometres is enough. If the noise is louder at short wavelengths than that function allows, the lower edge goes and this test can't fail it, because LIGO sees only long waves.
+- **Who else would predict it:** Seeing gravity weaken wouldn't favour this theory. Fat gravitons and nonlocal gravity predict the same thing. Forces at a tenth of a micrometre are swamped by electric and Casimir forces, so only the upper part of the range is realistic for now.

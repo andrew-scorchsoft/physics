@@ -79,6 +79,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
+| [R56](#r56) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
 
 ## Details
 
@@ -603,3 +604,12 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
 - **Source:** [notes](explorations/fat-graviton)
+
+<a id="r56"></a>
+### R56 · 🔢 Numerical
+
+**Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder.**
+
+- **Why:** Quiet noise makes matter jitter, and loud noise makes too many waves. The product has a floor that doesn't depend on how the noise changes with wavelength. A referee's own code agrees.
+- **Weak point:** It needs waves and still fields to share one noise strength at each wavelength, as they do in the plain theory. A modified theory needn't obey that. The squeeze was known in outline for another model (gr-qc/9302028).
+- **Source:** [notes](explorations/ligo/blur)

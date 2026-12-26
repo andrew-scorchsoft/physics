@@ -260,7 +260,7 @@ scorer_notes = ["No cluster version of the Oppenheim et al. molecular limit foun
 
 [[idea]]
 id = "T05-22"
-status = "active"
+status = "done"
 title = "Short-range force data push gravity's smearing length below a tenth of a millimetre"
 claim = "For every positive, normalised, spherically symmetric smearing of mass, published torsion-balance limits on departures from the inverse-square law force the root-mean-square smearing length below 0.1 mm, compared with 1.7 mm from sphere-only data."
 why = "The smearing length sets the least possible noise of classical gravity. Tightening it raises that target and brings a decisive noise test closer."
@@ -271,6 +271,11 @@ descendant = false
 helps = ["T16", "T13", "T18"]
 scores = [3, 3, 4, 3, 3, 3, 3, 3]
 scorer_notes = ["Linear programme against public residuals is good; 2611.38148 already discusses Gaussian torsion-balance limits, and published residual geometry adds modelling risk."]
+notes = "explorations/ligo/blur"
+verdict = "false"
+outcome = "False as worded. With 0.3% of the mass in a faint tail 3 mm wide, the spread is 0.16 mm along one axis, and the 2020 torsion balance can't tell it from no blur. For five ordinary shapes the spread per body is at most 31 to 39 micrometres, against 1.7 mm from sphere data. A referee's own fit supports two of the five. The tail example hasn't been refereed."
+prior_check = "Opened on 26 December 2026: 2611.38148 gives 27 micrometres for one shape and 1.7 mm for others, and already warns that slowly fading tails escape such limits. We made no separate search for torsion-balance limits on other blur shapes."
+no_prediction = "It says what an existing experiment can and can't rule out. Ordinary gravity expects no blur."
 
 [[idea]]
 id = "T05-23"
@@ -941,7 +946,7 @@ scored_by = "independent scorer, LIGO round"
 
 [[idea]]
 id = "T05-112"
-status = "active"
+status = "done"
 title = "Can blurry gravity save a classical spacetime?"
 claim = "No single blur length saves the two-constant postquantum theory. If matter is blurred over a length l and the noise is cut off at the same length, every l that passes the interference, X-ray and short-range force limits leaves the noise-made gravitational waves with more energy than the universe's expansion allows."
 why = "Blur is the most testable place left for this theory to hide once LIGO and the sodium clusters are combined. It closes a hiding place, or tells experimenters which blur to look for."
@@ -953,3 +958,7 @@ helps = ["T16", "T18", "T13"]
 spotted_in = "T05-16"
 spotted_by = "orchestrating agent, LIGO round"
 spark = "Blur weakens the sodium limit enormously, so the noise can be far quieter and the wave energy far smaller. But a blur of micrometres also lets in very short waves, which carry the most energy. Which effect wins hasn't been worked out."
+notes = "explorations/ligo/blur"
+verdict = "changed"
+outcome = "Holds, with a condition the claim left out. If waves and still fields share one noise strength at each wavelength, as in the plain theory, no blur saves it. At the largest Gaussian blur that force tests allow, 37 micrometres, the waves carry 10^6 times too much energy with the sodium clusters alone and 10^17 with LISA Pathfinder. For any blur shape it's at least 10^4.1 and 10^15.9. These are numerical. If the wave part has its own noise, which a wavelength-dependent theory allows, blur isn't excluded. Other ways out are noise that is quieter in travelling waves, waves that die within seconds or don't gravitate, and noise that began recently. One AI referee checked the numbers with its own code. The corrected wording hasn't been rechecked, and no specialist has read it."
+prior_check = "Searched on 26 December 2026 by the explorer and a referee: arXiv, the web, GitHub and some citing lists. Several lists were refused. The squeeze is known in outline for Karolyhazy's model (Diosi and Lukacs, gr-qc/9302028). We found no earlier example of wave energy combined with blur for this theory."

@@ -94,3 +94,16 @@ rivals = "Plenty of standard nuclear models already expect a value below 470, wi
 status = "waiting"
 date = "2026-12-26"
 by = "LIGO tidal agent"
+
+[[prediction]]
+id = "P09"
+title = "If blur is what saves the postquantum theory, gravity between small bodies weakens somewhere between 0.07 and 37 micrometres, and its short waves are at least 10^16 times quieter than its still fields"
+expect = "In the two-constant theory with a Gaussian blur of each body, and noise cut off by the same function as the pull, Newton's pull between point masses falls to 43% of its usual size at a separation of twice the blur length, with the blur length between 0.07 and 37 micrometres (1 to 37 if the noise is white up to X-ray frequencies). The noise also needs a second new feature: in waves of that length it must be weaker than in still fields by at least 10^16 (because travelling noise is quieter, or because the gravitational-wave part has its own noise), or the waves must die within seconds, or not gravitate."
+because = "Claims 1 to 7 in explorations/ligo/blur/README.md. NUMERICAL. It needs the linear theory, the two-constant action, LIGO's limit, the sodium fringes, LISA Pathfinder and the 2020 torsion balance."
+from = ["T05-112", "T05-16"]
+where = "Short-range force tests at separations from 50 micrometres down to about 0.1. The 2020 balance reached 52 micrometres."
+fails_if = "Newton's pull is confirmed to 20% at a separation of 0.1 micrometres. Then no Gaussian blur, with noise cut off by the same function, can rescue the two-constant theory from LIGO, the sodium clusters, LISA Pathfinder and heat in cold matter. With the X-ray limit, 1.5 micrometres is enough. If the noise is louder at short wavelengths than that function allows, the lower edge goes and this test can't fail it, because LIGO sees only long waves."
+rivals = "Seeing gravity weaken wouldn't favour this theory. Fat gravitons and nonlocal gravity predict the same thing. Forces at a tenth of a micrometre are swamped by electric and Casimir forces, so only the upper part of the range is realistic for now."
+status = "waiting"
+date = "2026-12-26"
+by = "LIGO blur agent"
