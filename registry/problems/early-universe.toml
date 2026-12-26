@@ -823,3 +823,18 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways"
+
+[[problem]]
+id = "Q0777"
+title = "Would a backwards-in-time graviton leave a mark on the Big Bang's ripples?"
+question = "Adding curvature-squared terms makes gravity better behaved at high energy, but brings in a heavy partner of the graviton with negative energy, which can act as if time runs backwards. Einstein's gravity sets a smallest possible three-point pattern in the early universe's ripples. Does this particle change it?"
+quote = "whether the massive spin-2 graviton ghost predicted by quadratic gravity (including conformal gravity) induces acausal effects that modify the minimal gravitational floor of primordial non-Gaussianities"
+paper = "2510.05204"
+where = "Conclusions"
+year = 2025
+cites = 10
+settled_by = "A calculation of the three-point pattern in quadratic gravity during inflation, compared with the standard minimum."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

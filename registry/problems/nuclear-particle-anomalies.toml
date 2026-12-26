@@ -99,3 +99,81 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "which would render the SM prediction closer to the measurement"
+
+[[problem]]
+id = "Q0659"
+title = "Can quark matter appear in light neutron stars without breaking nuclear theory?"
+question = "One analysis of neutron star data finds matter changing to a quark core in stars as light as a quarter to half the Sun's mass. That is close to the density inside ordinary nuclei, where a well-tested theory of nuclear forces (chiral effective theory) applies. Do the two fit together?"
+quote = "The compatibility of such an early onset with"
+paper = "2612.19195"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A joint analysis that uses the nuclear theory's error bands and the star data together, and reports whether an early change survives."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "so that the transitions found here are not covered by this classification"
+
+[[problem]]
+id = "Q0663"
+title = "How does heat change the matter in merging neutron stars?"
+question = "Before they merge, neutron stars are effectively cold. Afterwards the remains are extremely hot, and heat adds pressure that can mimic stiffer matter. How can the effect of heat be separated from the properties of the cold matter in merger signals?"
+quote = "the importance of disentangling thermal effects from the cold EOS in future work"
+paper = "1904.10002"
+where = "Introduction"
+year = 2019
+cites = 117
+settled_by = "Calculations of hot dense matter from nuclear theory, put into merger simulations that vary only the heat part and show its mark on the signal."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0664"
+title = "How much energy does it cost to have more neutrons than protons?"
+question = "Nuclear matter prefers equal numbers of neutrons and protons, and the price of an imbalance is called the symmetry energy. How fast that price rises with density largely sets the size of a neutron star, but different experiments and methods disagree. What is the true value?"
+quote = "Matter with nonzero isospin asymmetry remains unknown, largely due to the uncertainty in the symmetry energy"
+paper = "2007.05116"
+where = "Symmetry energy effects on neutron star structure"
+year = 2020
+cites = 87
+settled_by = "A single analysis of nuclear experiments, theory and neutron star data that explains the conflicts and agrees on how fast it rises."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0665"
+title = "Can the crust of a neutron star store enough spin to explain pulsar glitches?"
+question = "Pulsars slow down steadily but sometimes jump to a faster spin. The jump is thought to come from frictionless neutrons in the crust. The crust's lattice may drag most of them along, leaving too little spin stored, so must the core be involved too?"
+quote = "However, this is an open problem, and more detailed work has to be done"
+paper = "2007.05116"
+where = "Pulsar glitch and glitch crisis"
+year = 2020
+cites = 87
+settled_by = "An agreed calculation of how strongly the crust lattice drags the neutrons, compared with the measured glitches of pulsars such as Vela."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there is no need to invoke the core superfluid"
+
+[[problem]]
+id = "Q0686"
+title = "Why do the biggest cosmic-ray showers contain too many muons?"
+question = "When a very high-energy particle hits the air it makes a shower of particles, including muons, heavy cousins of the electron. Detectors count about 30% more muons than simulations predict. What is wrong with our picture of how particles collide at these energies?"
+quote = "there is the muon discrepancy that is still not understood"
+paper = "1903.06714"
+where = "Hadronic Interactions at Ultrahigh Energies"
+year = 2019
+cites = 319
+settled_by = "A change to the collision model that fixes the muon count without spoiling the depth of the showers or the collider data."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "An excess in the muon number of"

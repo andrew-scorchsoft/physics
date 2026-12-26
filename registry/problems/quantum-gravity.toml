@@ -1117,3 +1117,160 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "it is not clear whether the Hawking-Penrose theorem would be the same"
+
+[[problem]]
+id = "Q0747"
+title = "How does gravitational entropy change as an observer's clock gets fuzzier?"
+question = "In quantum gravity, a region's entropy can depend on the clock an observer carries. Formulas exist for a very sharp clock and for a very fuzzy one. What is the formula in between?"
+quote = "It would be very useful to understand how to interpolate between them"
+paper = "2412.15502"
+where = "Antisemiclassical regime"
+year = 2024
+cites = 80
+settled_by = "An entropy formula valid for any amount of clock fuzziness that gives both known limits."
+also = ["2612.37167"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "we will have described two regimes, semiclassical and antisemiclassical"
+
+[[problem]]
+id = "Q0748"
+title = "Does gravitational entropy still make sense if observers' clocks affect each other?"
+question = "Recent work makes the entropy of a region of space finite by including observers with clocks. It assumes the clocks never influence each other or the matter around them. With gravity everything interacts, so does the result survive?"
+quote = "It would be interesting to see whether much headway can be made in the gravitational setting"
+paper = "2412.15502"
+where = "Conclusion"
+year = 2024
+cites = 80
+settled_by = "A worked model with interacting clocks showing whether the entropy is still well defined and how it changes."
+also = ["2612.37167"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "Interacting QRFs have not been studied in much detail in the literature"
+
+[[problem]]
+id = "Q0749"
+title = "When must small ripples of gravity obey an extra energy rule?"
+question = "In a closed universe with symmetry, small ripples of gravity must obey an extra condition, or they can't be the start of a true solution. Recent definitions of gravitational entropy use the same condition for ordinary regions of space, where that reason doesn't apply. What justifies it there?"
+quote = "it remains an important open question, and one which must be answered in order to obtain a full understanding of the scope of gravitational crossed product constructions"
+paper = "2612.37167"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A derivation of the condition for general regions, or an example where leaving it out is consistent and changes the entropy."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "We provided some initial exploratory discussion on this issue."
+
+[[problem]]
+id = "Q0750"
+title = "Does Einstein's falling-lift idea hold for an observer in two states at once?"
+question = "Einstein said that gravity and acceleration feel the same nearby. Suppose the observer is a quantum object in a mixture of different accelerations. Is that equivalent to being in a mixture of different gravitational fields?"
+quote = "One interesting open problem which relates to frames and the relations between them is that of the equivalence principle in the presence of quantum effects"
+paper = "2612.37167"
+where = "A semiclassical equivalence principle"
+year = 2026
+cites = 0
+settled_by = "A precise quantum version of the principle proved in semiclassical gravity, or a measurable effect that breaks it."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0751"
+title = "Does a region's gravitational entropy depend on how you describe its edge?"
+question = "Cutting space into regions adds extra variables at the edge, called edge modes. Choosing them is like choosing an observer's frame of reference. Do different choices really give different entropies for the same region, and by how much?"
+quote = "It would be interesting to understand this from the point of view of QRFs"
+paper = "2612.37167"
+where = "Outlook"
+year = 2026
+cites = 0
+settled_by = "A calculation of the entropy for two choices of edge variables in one theory, with a formula linking the two."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "a choice of dynamical edge modes yields a particular map from the physical phase space of a classical field theory to its extended phase space"
+
+[[problem]]
+id = "Q0753"
+title = "How do you count possible universes without the choice of coordinates mattering?"
+question = "To say that a kind of universe is likely, you need a way of counting solutions of Einstein's equations. The count should respect every symmetry of the theory, including the freedom to relabel space and time. Does such a measure exist?"
+quote = "This open technical problem is in fact one of the main formal obstructions to obtaining a canonical formulation of quantum gravity."
+paper = "2509.14720"
+where = "Objections from mathematical and conceptual ambiguity"
+year = 2025
+cites = 1
+settled_by = "A rigorous measure with all the symmetries, at least for a non-trivial class of spacetimes, or a proof that none exists."
+also = ["2402.10267"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "defining any measure on the phase space of general relativity invariant under all spacetime symmetries is far from being solved"
+
+[[problem]]
+id = "Q0755"
+title = "How much can an observer learn before their clock collapses into a black hole?"
+question = "A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?"
+quote = "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work."
+paper = "2612.29554"
+where = "Discussion and Outlook"
+year = 2026
+cites = 0
+settled_by = "A formula for the most information available in a region of given size when gravity limits the frame."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0776"
+title = "Would the laws of physics themselves prevent time-travel paradoxes?"
+question = "If a wormhole let something travel into its own past, one idea says that only consistent stories can happen. Is that something the equations force, or an extra rule added by hand? The authors ask whether the pilot-wave version of quantum theory, with its definite particle paths, could supply the reason."
+quote = "It remains unclear whether such self-consistency is a dynamical consequence of the underlying physics or merely an ad hoc selection of globally consistent histories"
+paper = "2611.17906"
+where = "Conclusion and final remarks"
+year = 2026
+cites = 1
+settled_by = "A model with a time loop where the equations alone always give consistent paths, or one where they don't."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "concerns Novikov self-consistency on closed timelike curves"
+
+[[problem]]
+id = "Q0778"
+title = "Is space in loop quantum gravity mostly built from its smallest pieces?"
+question = "In loop quantum gravity, space is a network whose links carry units of area. Many calculations assume that nearly every link carries the smallest unit, spin one half. Do the theory's own equations say so?"
+quote = "a definitive derivation from first principles remains an open problem in spin-foam dynamics"
+paper = "2605.16316"
+where = "The  j = 1/2  Sector"
+year = 2026
+cites = 0
+settled_by = "A calculation of how likely each link size is from the theory's dynamics, showing whether the smallest one wins."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "at the Planck scale, the spin-network state is dominated by the"
+
+[[problem]]
+id = "Q0779"
+title = "Could matter particles come from the quantum structure of space itself?"
+question = "One proposal treats the network of loop quantum gravity as an unusual phase of matter with special behaviour at its edges. Arguments suggest that ripples at the edges would act like electrons and quarks, with half-integer spin. Can that be shown within the theory?"
+quote = "in our spin-network context should be fermionic, though a complete derivation in the LQG setting remains an open problem"
+paper = "2605.16316"
+where = "Edge Modes and Matter Degrees of Freedom"
+year = 2026
+cites = 0
+settled_by = "A derivation of the edge ripples from the loop gravity equations with their spin and statistics worked out, or a proof that they aren't fermions."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

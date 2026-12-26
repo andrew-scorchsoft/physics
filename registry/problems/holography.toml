@@ -1095,3 +1095,124 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "In high-temperature superconductors and some conventional superconductors, there is a universal property called"
+
+[[problem]]
+id = "Q0704"
+title = "Can a field without its own equation of motion still carry local energy?"
+question = "Generalised free fields appear on the edge of holographic universes when gravity is switched off. They don't interact, yet obey no ordinary wave equation, so it's unclear how much energy sits at each point. When can a local energy be defined on curved spacetime?"
+quote = "it would be interesting to determine under which assumptions on the generalized free field one can define a local quantum stress-energy tensor"
+paper = "2612.38554"
+where = "Generalized free fields"
+year = 2026
+cites = 0
+settled_by = "A set of conditions on the field with a constructed, conserved local energy, or a proof that none exists for a given class."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0781"
+title = "How do quantum corrections change entanglement shared by three or more regions?"
+question = "In holography, entanglement among several regions is given by the smallest web of surfaces stretched through a higher-dimensional space. The authors conjecture that quantum effects are included by minimising the web's area plus the entanglement of matter in the space, at every order. Is that right?"
+quote = "we conjecture a formula that is valid to all orders in"
+paper = "2304.06082"
+where = "Quantum correction"
+year = 2023
+cites = 68
+settled_by = "A derivation of the formula from the gravity path integral, or a worked example where it fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0782"
+title = "Is there a quantum error-correcting code behind entanglement of three regions?"
+question = "Holographic space acts like a code: a point inside can be rebuilt from some regions of the edge and not others. With three regions, a web of surfaces splits the inside into three parts. What kind of code matches that split?"
+quote = "It would be very interesting to find this new notion of multi-partite quantum error correction."
+paper = "2304.06082"
+where = "Application to bulk reconstruction"
+year = 2023
+cites = 68
+settled_by = "A definition of a three-party code with a proof that it's equivalent to the three-party entropy formula."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0784"
+title = "What does shared entanglement mean between two regions separated by time?"
+question = "Reflected entropy measures how correlated two regions are, by adding a mirror copy of the system. When the regions lie at different times, the object that replaces the quantum state is no longer an ordinary one, so the mirror trick breaks. Is there a proper definition for that case?"
+quote = "it remains unclear how to generalize the definition of reflected entropy based on purification to the timelike case"
+paper = "2508.05158"
+where = "Summary and discussion"
+year = 2025
+cites = 21
+settled_by = "A definition that works for any quantum system and matches the known geometric quantity in holographic theories."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0785"
+title = "What does a slice of time on the edge know about the space inside?"
+question = "In holography, a region of the edge at one moment encodes a definite part of the space inside, called its entanglement wedge. A similar wedge can be drawn for a stretch of time, but it doesn't seem to encode its contents in the usual way. What does it tell you?"
+quote = "to further investigate the new potential role of timelike entanglement wedges in holography"
+paper = "2508.05158"
+where = "Summary and discussion"
+year = 2025
+cites = 21
+settled_by = "A theorem saying which inside quantities can be rebuilt from data on a time strip, and how that relates to this wedge."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the timelike entanglement wedge does not appear to serve the same role as its spacelike counterpart"
+
+[[problem]]
+id = "Q0790"
+title = "Why is a black hole's growth delayed when you disturb it?"
+question = "A small early disturbance of a black hole delays the growth of its interior, an effect called the switchback. The same delay should appear when you count the steps needed to build a quantum state. Which ways of measuring the length of the shortest path produce it, and why?"
+quote = "a comprehensive picture of the emergence of the switchback effect from the complexity geometry is still lacking and is an open question for future research"
+paper = "2503.10753"
+where = "Constraints on the cost function from expected time dynamics"
+year = 2025
+cites = 165
+settled_by = "A theorem stating which distance rules on quantum operations always give the delay found in black holes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0791"
+title = "Is there a real speed limit on how fast black holes compute?"
+question = "Lloyd's bound says that a system's energy limits how many simple operations it can do per second. Black holes were thought to reach it, but the assumptions behind the bound don't fit their case. What's the correct limit on how fast their complexity grows?"
+quote = "the adaptation of Lloyd's bound to holographic complexity is an open problem"
+paper = "2503.10753"
+where = "Time-dependent properties of the holographic proposals"
+year = 2025
+cites = 165
+settled_by = "A bound proved for the right kind of quantum evolution and checked against the growth rate of several black holes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0793"
+title = "Does complexity match across a hologram once quantum effects are included?"
+question = "In a solvable model, the volume inside a two-dimensional black hole equals the complexity of a matching quantum system. The first quantum correction looks as if it comes from the complexity of fields inside the space. Is that exactly what it is?"
+quote = "the correction exhibits a behavior compatible with the expectations for the spread complexity of bulk quantum fields, but a precise relation remains unknown"
+paper = "2503.10753"
+where = "Spread complexity in double-scaled SYK model equals wormhole length"
+year = 2025
+cites = 165
+settled_by = "A calculation of the complexity of the fields inside, compared term by term with the known correction."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

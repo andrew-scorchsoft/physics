@@ -2,7 +2,7 @@
 
 # Holography
 
-66 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+74 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
@@ -735,4 +735,84 @@
 - **The question:** Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?
 - **In the authors' words:** "There is an interesting open problem regarding holographic superconductors" ... "In high-temperature superconductors and some conventional superconductors, there is a universal property called" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Superconductivity.
 - **What would settle it:** A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0704"></a>
+### Q0704 · Can a field without its own equation of motion still carry local energy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Generalised free fields appear on the edge of holographic universes when gravity is switched off. They don't interact, yet obey no ordinary wave equation, so it's unclear how much energy sits at each point. When can a local energy be defined on curved spacetime?
+- **In the authors' words:** "it would be interesting to determine under which assumptions on the generalized free field one can define a local quantum stress-energy tensor" [2612.38554](https://arxiv.org/abs/2612.38554) (2026), Generalized free fields.
+- **What would settle it:** A set of conditions on the field with a constructed, conserved local energy, or a proof that none exists for a given class.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0781"></a>
+### Q0781 · How do quantum corrections change entanglement shared by three or more regions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In holography, entanglement among several regions is given by the smallest web of surfaces stretched through a higher-dimensional space. The authors conjecture that quantum effects are included by minimising the web's area plus the entanglement of matter in the space, at every order. Is that right?
+- **In the authors' words:** "we conjecture a formula that is valid to all orders in" [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Quantum correction.
+- **What would settle it:** A derivation of the formula from the gravity path integral, or a worked example where it fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0782"></a>
+### Q0782 · Is there a quantum error-correcting code behind entanglement of three regions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Holographic space acts like a code: a point inside can be rebuilt from some regions of the edge and not others. With three regions, a web of surfaces splits the inside into three parts. What kind of code matches that split?
+- **In the authors' words:** "It would be very interesting to find this new notion of multi-partite quantum error correction." [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Application to bulk reconstruction.
+- **What would settle it:** A definition of a three-party code with a proof that it's equivalent to the three-party entropy formula.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0784"></a>
+### Q0784 · What does shared entanglement mean between two regions separated by time?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Reflected entropy measures how correlated two regions are, by adding a mirror copy of the system. When the regions lie at different times, the object that replaces the quantum state is no longer an ordinary one, so the mirror trick breaks. Is there a proper definition for that case?
+- **In the authors' words:** "it remains unclear how to generalize the definition of reflected entropy based on purification to the timelike case" [2508.05158](https://arxiv.org/abs/2508.05158) (2025), Summary and discussion.
+- **What would settle it:** A definition that works for any quantum system and matches the known geometric quantity in holographic theories.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0785"></a>
+### Q0785 · What does a slice of time on the edge know about the space inside?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In holography, a region of the edge at one moment encodes a definite part of the space inside, called its entanglement wedge. A similar wedge can be drawn for a stretch of time, but it doesn't seem to encode its contents in the usual way. What does it tell you?
+- **In the authors' words:** "the timelike entanglement wedge does not appear to serve the same role as its spacelike counterpart" ... "to further investigate the new potential role of timelike entanglement wedges in holography" [2508.05158](https://arxiv.org/abs/2508.05158) (2025), Summary and discussion.
+- **What would settle it:** A theorem saying which inside quantities can be rebuilt from data on a time strip, and how that relates to this wedge.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0790"></a>
+### Q0790 · Why is a black hole's growth delayed when you disturb it?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A small early disturbance of a black hole delays the growth of its interior, an effect called the switchback. The same delay should appear when you count the steps needed to build a quantum state. Which ways of measuring the length of the shortest path produce it, and why?
+- **In the authors' words:** "a comprehensive picture of the emergence of the switchback effect from the complexity geometry is still lacking and is an open question for future research" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Constraints on the cost function from expected time dynamics.
+- **What would settle it:** A theorem stating which distance rules on quantum operations always give the delay found in black holes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0791"></a>
+### Q0791 · Is there a real speed limit on how fast black holes compute?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Lloyd's bound says that a system's energy limits how many simple operations it can do per second. Black holes were thought to reach it, but the assumptions behind the bound don't fit their case. What's the correct limit on how fast their complexity grows?
+- **In the authors' words:** "the adaptation of Lloyd's bound to holographic complexity is an open problem" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Time-dependent properties of the holographic proposals.
+- **What would settle it:** A bound proved for the right kind of quantum evolution and checked against the growth rate of several black holes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0793"></a>
+### Q0793 · Does complexity match across a hologram once quantum effects are included?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a solvable model, the volume inside a two-dimensional black hole equals the complexity of a matching quantum system. The first quantum correction looks as if it comes from the complexity of fields inside the space. Is that exactly what it is?
+- **In the authors' words:** "the correction exhibits a behavior compatible with the expectations for the spread complexity of bulk quantum fields, but a precise relation remains unknown" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Spread complexity in double-scaled SYK model equals wormhole length.
+- **What would settle it:** A calculation of the complexity of the fields inside, compared term by term with the known correction.
 - **Is it still open?** Later papers not checked yet.

@@ -2,7 +2,7 @@
 
 # Mathematical physics
 
-59 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+86 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0001"></a>
 ### Q0001 · Does the standard recipe for building model galaxies always have a solution?
@@ -636,4 +636,275 @@
 - **The question:** A quantum theory sums over all histories, which is hard to define. In simple cases the sum can be bent and split into well-behaved pieces, one for each classical solution, including complex ones. Does this work for realistic field theories?
 - **In the authors' words:** "of integration of the path integral can be decomposed as a sum of thimbles" ... "The infinite dimensional analog of Lefschetz thimbles in QFT and QM is far from being completely understood" [1411.3585](https://arxiv.org/abs/1411.3585) (2014), Outlook.
 - **What would settle it:** A proof for an interacting field theory in at least two dimensions, including which pieces count, or a clear obstruction.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0653"></a>
+### Q0653 · Is there a general mathematical theory for vibrations that leak their energy away?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The vibrations of a guitar string can be added up to describe any motion of the string. Black holes ring too, but lose energy into space and down the hole, and the usual theorems no longer apply. Is there a general theory that says when leaky vibrations describe every motion?
+- **In the authors' words:** "Whether or not boundary value problems for dissipative systems can be treated in the framework of a sufficiently general mathematical theory appears to be an open question" [0905.2975](https://arxiv.org/abs/0905.2975) (2009), Outlook.
+- **What would settle it:** Theorems that say, for a broad class of leaky systems including black holes, when the ringing tones form a complete and stable description.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0658"></a>
+### Q0658 · What are all the spacetimes with a black hole's hidden symmetry in light-like form?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Spinning black holes have a hidden symmetry that makes their equations solvable, held in an object called the principal tensor. One family of spacetimes with this symmetry is fully known. A second kind, where a key quantity changes along the direction of light, is not: what are all its members?
+- **In the authors' words:** "with a principal tensor built from eigenvalues with null gradient, an issue that it is far from being fully understood, and is currently an open problem" [2112.03282](https://arxiv.org/abs/2112.03282) (2021), Kerr-AdS metric and the principal tensor in Kerr-AdS.
+- **What would settle it:** A complete list of spacetimes with this light-like version of the hidden symmetry, with a proof that none are missing.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0693"></a>
+### Q0693 · Can a gas of tiny magnets be solved directly by adding up small corrections?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A thin gas of dipoles, like tiny bar magnets, has forces that reach very far. The standard series for gases should still add up, but the known proofs take an indirect route. Is there a direct proof, and does the same work for a flat gas of charges bound in pairs?
+- **In the authors' words:** "Here is a list of open problems for which we thank D. Brydges" ... "Find a direct proof of convergence of the Mayer expansion for dipoles at low activity" [math-ph/0006017](https://arxiv.org/abs/math-ph/0006017) (2000), Coulomb gases.
+- **What would settle it:** A direct proof that the series converges for thin dipole gases, then for the bound phase of the two-dimensional charge gas.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0694"></a>
+### Q0694 · Does the faintest disorder trap every electron in a flat material?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Physicists expect that in two dimensions any amount of random disorder stops electrons from spreading, though over huge distances when the disorder is weak. Proofs exist only for strong disorder or special energies. Can it be proved for weak disorder at all energies?
+- **In the authors' words:** "we feel that the main area for open problems is the weak-coupling phase" ... "is always localized but with exponentially small localization length when the coupling constant tends to 0" [math-ph/0006017](https://arxiv.org/abs/math-ph/0006017) (2000), Anderson model of an electron in a random potential.
+- **What would settle it:** A proof of trapping for the two-dimensional random lattice model at arbitrarily weak disorder, or a proof that some states spread.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0695"></a>
+### Q0695 · Can the critical point of a wetting surface be built rigorously?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When a liquid film starts to coat a wall, its surface feels a push and a pull that both fade exponentially with distance. Theory says the change is governed by a special scale-free point. Can that point be proved to exist?
+- **In the authors' words:** "to construct the non-trivial renormalization group fixed point for a solid-on-solid model of an interface with two competing exponentials" [math-ph/0006017](https://arxiv.org/abs/math-ph/0006017) (2000), Wetting.
+- **What would settle it:** A rigorous construction of the fixed point, at least where a small parameter keeps it close to the free case.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0696"></a>
+### Q0696 · Why does turbulence come in sudden violent bursts?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In strong turbulence, the largest swings in speed at small scales are far more common than simple scaling predicts. This has been explained for a substance carried along by a random flow. Can it be derived from the equations of the fluid itself?
+- **In the authors' words:** "an explanation of the origin of intermittency in the general case of developed turbulence remains one of the main open problems of theoretical hydrodynamics" [math-ph/0006017](https://arxiv.org/abs/math-ph/0006017) (2000), Classical Chaos, Turbulence.
+- **What would settle it:** A calculation from the fluid equations of how velocity differences scale with distance, matching measured values without fitted numbers.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0697"></a>
+### Q0697 · Which quantum network states are the stable ground state of a simple system?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Tensor networks describe states of many particles on a grid using small local pieces. From the pieces you can always write down a local energy rule that the state satisfies. When is it the only lowest-energy state, with a gap to everything else?
+- **In the authors' words:** "The basic open question here is the following" ... "under which one can guarantee that the given PEPS is" [1903.09439](https://arxiv.org/abs/1903.09439) (2020), Are all PEPS the GS of a local gapped Hamiltonian?.
+- **What would settle it:** Checkable conditions on the local piece that guarantee a unique ground state and a gap on a two-dimensional grid.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0698"></a>
+### Q0698 · How many uses of a noisy quantum channel are enough to mix everything?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Apply certain quantum channels over and over and every starting state eventually spreads over all possible states. For D levels, the number of uses needed is known to grow like D squared, with an upper bound of 2(D-1) squared. What's the exact worst case?
+- **In the authors' words:** "is optimal just by invoking the optimality of the classical Wielandt inequality" ... "However, the exact optimal bound is still unknown" [1903.09439](https://arxiv.org/abs/1903.09439) (2020), Wielandt inequalities.
+- **What would settle it:** A proof of the exact largest number for every D, with a channel that reaches it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0699"></a>
+### Q0699 · Is there a proved energy gap in a famous magnet on a square grid?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The AKLT model is a solvable quantum magnet whose ground state is known exactly. Exciting it should always cost at least a fixed amount of energy. That's been proved on a honeycomb grid and some others, but is it true on the plain square grid?
+- **In the authors' words:** "the spectral gap of even the simplest non-trivial PEPS --the AKLT model as the paradigmatic example-- is still open" [1903.09439](https://arxiv.org/abs/1903.09439) (2020), Spectral gap in PEPS.
+- **What would settle it:** A proof, computer-assisted if needed, that the gap stays above a fixed value for the square grid of any size.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0700"></a>
+### Q0700 · Is there a counting rule for the wave patterns of a supersymmetric solvable system?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Jack polynomials describe the exact states of particles on a circle that repel each other. Their coefficients follow a known counting rule. The version with supersymmetry has similar polynomials, so what is its counting rule?
+- **In the authors' words:** "We end this section by mentioning an interesting open problem related to the integral form of the Jack superpolynomials." [1903.07777](https://arxiv.org/abs/1903.07777) (2019), Integral form of the Jack superpolynomials.
+- **What would settle it:** A combinatorial formula for all the coefficients, proved or checked to high order, that reduces to the known rule.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0701"></a>
+### Q0701 · What natural clock does empty space give a finite region?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum theory gives every region of empty space its own inner time flow, tied to its entanglement. For a ball-shaped region and massless particles it's a simple geometric motion. What is it for particles with mass, even when they don't interact?
+- **In the authors' words:** "Even in case of a non-interacting massive scalar field the specific properties of the modular groups for double cones and the vacuum state are not yet known." [2305.12923](https://arxiv.org/abs/2305.12923) (2023), Thermal states and modular theory.
+- **What would settle it:** An exact formula for the flow of a free massive field in a ball-shaped region, checked against existing numerical results.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0702"></a>
+### Q0702 · Do all hot quantum fields obey the textbook rule for thermal equilibrium?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A precise condition, called KMS, defines what it means for a quantum system to be at a given temperature. It's proved for a field in an endless box if the measured quantities change smoothly enough in time. Is that smoothness really needed?
+- **In the authors' words:** "transform norm-continuously under the action of the time evolution" ... "It is an open problem whether this technical assumption can be dropped." [2305.12923](https://arxiv.org/abs/2305.12923) (2023), Thermal states and modular theory.
+- **What would settle it:** A proof that the limit of ever larger hot boxes always meets the condition, or a field theory where it fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0703"></a>
+### Q0703 · What kinds of electric charge can exist if you only see your own future?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Electric charge is hard to define exactly because it always comes with a cloud of faint light. Limiting an observer to events in their future light cone removes that problem, and the simplest charges have been classified this way. What about all the others?
+- **In the authors' words:** "It would be desirable to extend it to all elementary cone-localized systems in lightcones in order to determine their possible structures." [2305.12923](https://arxiv.org/abs/2305.12923) (2023), Sectors, statistics, and charged fields.
+- **What would settle it:** A full classification of the charges and their statistics seen within a light cone, including those with more complex symmetry.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0705"></a>
+### Q0705 · Do waves trapped at the edge of space spoil a sensible vacuum?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When spacetime has an edge, some boundary rules let waves get stuck there, and some of these can grow with time. A physically sensible vacuum needs a particular short-distance behaviour. Does it still exist when trapped waves are present?
+- **In the authors' words:** "it remains unclear whether the presence of such boundary-localized modes obstructs the construction of Hadamard and ground states or modifies their singularity structure in an essential way" [2612.38554](https://arxiv.org/abs/2612.38554) (2026), Introduction.
+- **What would settle it:** A construction of the vacuum with trapped waves included, or a proof that the short-distance behaviour goes wrong.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0706"></a>
+### Q0706 · Does energy stay simple when interactions near the edge of space are included?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The authors find that, at the order they calculate, the energy of an interacting field can be rewritten in a much simpler form by adding a harmless piece. Does the trick still work when finer corrections are included?
+- **In the authors' words:** "the stress-energy tensor becomes quadratic in the underlying fields" ... "it is unclear whether this property would survive at higher orders in perturbation theory" [2612.38554](https://arxiv.org/abs/2612.38554) (2026), Introduction.
+- **What would settle it:** A calculation at the next order, or a general argument that the simple form always or never survives.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0707"></a>
+### Q0707 · Are two rigorous versions of quantum field theory the same for gauge forces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One approach builds quantum field theory from what can be measured in each region. Another builds it from ways of multiplying quantities in separate regions. They're proved equivalent for simple theories, but are they for theories with gauge symmetry, such as electromagnetism?
+- **In the authors' words:** "We expect, but currently do not know how to prove, that" ... "A formal model categorical proof of this claim, which would generalize the Comparison Theorem from" [2305.03372](https://arxiv.org/abs/2305.03372) (2023), sec:homotopy.
+- **What would settle it:** A proof that the two frameworks are equivalent when gauge symmetry is included, or an example that fits only one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0708"></a>
+### Q0708 · Do two ways of quantising a gauge theory with a boundary agree?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Two methods handle gauge forces in a region with an edge: one works in real spacetime, the other cuts the region into pieces and glues them. They agree when interactions are switched off. Do they agree at every order once interactions are on?
+- **In the authors' words:** "has a natural expression in terms of Feynman diagrams" ... "We conjecture that this diagrammatic expansion should agree with the higher" [2607.13765](https://arxiv.org/abs/2607.13765) (2026), Comparision to local BV-BFV approach.
+- **What would settle it:** A term-by-term match for an interacting gauge theory, or a mismatch at some order.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0709"></a>
+### Q0709 · Can an exactly solvable four-dimensional model be built in any dimension?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Topological field theories depend only on the overall shape of space. A new method builds one in four dimensions from a rule about surfaces that resembles a simple magnet. Does the same rule give a consistent theory in every higher dimension?
+- **In the authors' words:** "We conjecture that the construction of the 3+1 TQFT of Ising type works in higher dimensions as well." [2409.17103](https://arxiv.org/abs/2409.17103) (2024), Introduction.
+- **What would settle it:** A proof that the rule's positivity and finiteness conditions hold in every dimension, or a dimension where one fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0710"></a>
+### Q0710 · Can a famous topological theory from supersymmetry be defined rigorously?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Rozansky-Witten theory comes from a supersymmetric model in three dimensions and gives invariants of shapes and knots. The standard rules for topological theories assume finitely many simple building blocks, and this one has infinitely many. Can it still be built for general target spaces?
+- **In the authors' words:** "it is an important open problem to construct Rozansky--Witten theory as a TQFT" [2401.16192](https://arxiv.org/abs/2401.16192) (2024), Background and motivation.
+- **What would settle it:** A construction that assigns consistent data to surfaces and three-dimensional shapes for a broad class of target spaces.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0711"></a>
+### Q0711 · Does adding one simple handle always undo a strangely knotted surface?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In four dimensions, two surfaces can match if you allow rough stretching and yet differ if every move must be smooth. Adding a simple extra piece to the surrounding space often removes the difference. Does enough of this always work?
+- **In the authors' words:** "it is an open problem whether external stabilization erases all exotic knottings in general" [2612.28058](https://arxiv.org/abs/2612.28058) (2026), Invariants of knotted surfaces in 4-manifolds and a Kirby problem.
+- **What would settle it:** A proof for all such pairs of surfaces, or a pair that stays different however many pieces are added.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0716"></a>
+### Q0716 · Does a formula for quantum anomalies always give a pure phase?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some flat quantum materials have a symmetry with a hidden inconsistency, called an anomaly. It can be calculated from a theory in one dimension more, whose result should be a pure phase with size exactly one. For continuous symmetries, does the authors' formula always give size one?
+- **In the authors' words:** "still have norm 1, but we do not have a direct proof" [2210.02444](https://arxiv.org/abs/2210.02444) (2022), Generalization to connected Lie groups.
+- **What would settle it:** A direct proof that the formula has size one for every connected continuous symmetry group, or a case where it doesn't.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0717"></a>
+### Q0717 · Which exotic quantum phases can exist in a given crystal?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Topological orders are phases with long-range entanglement and unusual particles. The positions and symmetries of atoms in a crystal rule some of them out. Can you list, for every crystal pattern, exactly which ones are possible?
+- **In the authors' words:** "provides a possible route to solve the open problem of classifying topological orders with lattice symmetries" [2210.02444](https://arxiv.org/abs/2210.02444) (2022), Discussion.
+- **What would settle it:** A complete list for every two-dimensional crystal symmetry, tested against known solvable models.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0718"></a>
+### Q0718 · Can the algebra behind three-dimensional quantum theories work in four dimensions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Structures called quantum groups turn a classical symmetry into an exactly solvable topological theory in three dimensions. That gave powerful knot invariants. Is there similar algebra in four dimensions that produces theories as rich as those from the strong and weak forces?
+- **In the authors' words:** "we do not yet know to what extent this miracle can be generalized to higher dimensions" [q-alg/9503002](https://arxiv.org/abs/q-alg/9503002) (1995), Quantization.
+- **What would settle it:** An algebraic construction of a four-dimensional theory that can tell apart shapes that match roughly but not smoothly, or a proof that a broad class can't.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0727"></a>
+### Q0727 · Does the main formula of computational chemistry have a well-defined slope?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Density functional theory works out a material's energy from its electron density alone. The method needs the slope (derivative) of an exact energy formula called the Lieb functional, but in the strict sense the slope doesn't exist. Does it exist in some weaker sense that still justifies the method?
+- **In the authors' words:** "The existence of a derivative of the Lieb functional in the general case thus still represents an open question." [2102.03637](https://arxiv.org/abs/2102.03637) (2021), Introduction.
+- **What would settle it:** A proof that a restricted derivative exists for every physically allowed density, or a density where it fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0728"></a>
+### Q0728 · Can non-interacting electrons always copy the density of real electrons?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Most material simulations replace real electrons, which repel each other, with independent ones in a made-up potential that gives the same density. This Kohn-Sham trick assumes that such a potential always exists. Does it, for every ground-state density of interacting electrons?
+- **In the authors' words:** "There is (even conjecturing that a KS potential can rigorously be defined from the Lieb functional) no proof that the sets" ... "important for the complete foundation of the Lieb functional-based KS scheme" [2102.03637](https://arxiv.org/abs/2102.03637) (2021), Non-interacting v-representability conjecture.
+- **What would settle it:** A proof that the two sets of densities match, exactly or as closely as you like, or an interacting density that no such potential gives.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2111.14236](https://arxiv.org/abs/2111.14236)
+
+<a id="q0731"></a>
+### Q0731 · Can quantum weirdness be set to appear after any chosen number of copies?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some states of systems with infinitely many parts look classical until you test enough copies together. Preparing the copies with a filter first can reveal it sooner. For the operator algebra studied, can you choose any two numbers p and n, with p at most n, as the number of copies needed with and without filtering?
+- **In the authors' words:** "It remains open whether every pair of positive integers" [2612.31712](https://arxiv.org/abs/2612.31712) (2026), Locality and the first violation.
+- **What would settle it:** A construction for every pair, starting with p and n both equal to 2, or a proof that some pair is impossible.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0800"></a>
+### Q0800 · Do certain symmetry numbers count anything you can list?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Combine two symmetry types of n identical particles and count how often a third type appears. The answers, called Kronecker coefficients, are whole numbers that are never negative. Is there a natural set of objects, easy to check one by one, whose size is always this number?
+- **In the authors' words:** "Whether or not the Kronecker coefficients of the symmetric group count some set of combinatorial objects is a longstanding open question." [2302.11454](https://arxiv.org/abs/2302.11454) (2023), Abstract or front matter.
+- **What would settle it:** A rule that defines such objects for every coefficient, or a proof that no easily checked set exists under standard assumptions.
 - **Is it still open?** Later papers not checked yet.

@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-6 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
@@ -67,4 +67,54 @@
 - **The question:** The muon's magnetism is measured extremely well. Predictions need the effect of quarks, taken either from electron-positron collision data or from computer simulation, and these give different answers. Older and newer collision data also clash: which input is wrong, and why?
 - **In the authors' words:** "which would render the SM prediction closer to the measurement" ... "Since these tensions between the different SM predictions are not understood yet" [2309.03870](https://arxiv.org/abs/2309.03870) (2023), Anomalous magnetic moment of the muon (a_).
 - **What would settle it:** A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0659"></a>
+### Q0659 · Can quark matter appear in light neutron stars without breaking nuclear theory?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One analysis of neutron star data finds matter changing to a quark core in stars as light as a quarter to half the Sun's mass. That is close to the density inside ordinary nuclei, where a well-tested theory of nuclear forces (chiral effective theory) applies. Do the two fit together?
+- **In the authors' words:** "so that the transitions found here are not covered by this classification" ... "The compatibility of such an early onset with" [2612.19195](https://arxiv.org/abs/2612.19195) (2026), Discussion.
+- **What would settle it:** A joint analysis that uses the nuclear theory's error bands and the star data together, and reports whether an early change survives.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0663"></a>
+### Q0663 · How does heat change the matter in merging neutron stars?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Before they merge, neutron stars are effectively cold. Afterwards the remains are extremely hot, and heat adds pressure that can mimic stiffer matter. How can the effect of heat be separated from the properties of the cold matter in merger signals?
+- **In the authors' words:** "the importance of disentangling thermal effects from the cold EOS in future work" [1904.10002](https://arxiv.org/abs/1904.10002) (2019), Introduction.
+- **What would settle it:** Calculations of hot dense matter from nuclear theory, put into merger simulations that vary only the heat part and show its mark on the signal.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0664"></a>
+### Q0664 · How much energy does it cost to have more neutrons than protons?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Nuclear matter prefers equal numbers of neutrons and protons, and the price of an imbalance is called the symmetry energy. How fast that price rises with density largely sets the size of a neutron star, but different experiments and methods disagree. What is the true value?
+- **In the authors' words:** "Matter with nonzero isospin asymmetry remains unknown, largely due to the uncertainty in the symmetry energy" [2007.05116](https://arxiv.org/abs/2007.05116) (2020), Symmetry energy effects on neutron star structure.
+- **What would settle it:** A single analysis of nuclear experiments, theory and neutron star data that explains the conflicts and agrees on how fast it rises.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0665"></a>
+### Q0665 · Can the crust of a neutron star store enough spin to explain pulsar glitches?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Pulsars slow down steadily but sometimes jump to a faster spin. The jump is thought to come from frictionless neutrons in the crust. The crust's lattice may drag most of them along, leaving too little spin stored, so must the core be involved too?
+- **In the authors' words:** "there is no need to invoke the core superfluid" ... "However, this is an open problem, and more detailed work has to be done" [2007.05116](https://arxiv.org/abs/2007.05116) (2020), Pulsar glitch and glitch crisis.
+- **What would settle it:** An agreed calculation of how strongly the crust lattice drags the neutrons, compared with the measured glitches of pulsars such as Vela.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0686"></a>
+### Q0686 · Why do the biggest cosmic-ray showers contain too many muons?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When a very high-energy particle hits the air it makes a shower of particles, including muons, heavy cousins of the electron. Detectors count about 30% more muons than simulations predict. What is wrong with our picture of how particles collide at these energies?
+- **In the authors' words:** "there is the muon discrepancy that is still not understood" ... "An excess in the muon number of" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Hadronic Interactions at Ultrahigh Energies.
+- **What would settle it:** A change to the collision model that fixes the muon count without spoiling the depth of the showers or the collider data.
 - **Is it still open?** Later papers not checked yet.

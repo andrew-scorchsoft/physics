@@ -2,7 +2,7 @@
 
 # Particle scattering and its rules
 
-39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+43 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0041"></a>
 ### Q0041 · What do causality and probability allow once massless gravitons are included?
@@ -413,4 +413,44 @@
 - **The question:** In the most symmetric gluon theory, one process turns into another when the formula, written as a string of symbols, is reversed. The match holds to high order, with no known reason. Is there an underlying algebra that explains it?
 - **In the authors' words:** "relations between different amplitudes of that type given by the antipode map" ... "It would be interesting to understand these relations from the point of view of homotopy algebras and their morphisms" [2211.08098](https://arxiv.org/abs/2211.08098) (2022), Outlook.
 - **What would settle it:** A structure that maps one process to the other by design and predicts further such pairs that can be checked.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0637"></a>
+### Q0637 · Do the worst high-speed terms cancel however fast the black holes spin?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When two black holes fly past each other at close to light speed, some terms in the calculation grow dangerously large. At third order in the strength of gravity the authors conjecture that the largest ones cancel at every order in the spins. Is that true?
+- **In the authors' words:** "we conjecture that the leading high-energy scattering terms cancel at all orders in spin" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Introduction.
+- **What would settle it:** A proof of the cancellation at third order for any power of the spins, or one explicit order in spin where a leading term survives.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0638"></a>
+### Q0638 · Does a newly spotted shortcut for spinning black hole fly-bys always work?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A relation links the part of a black hole fly-by caused by emitted waves to the part that conserves energy. It has been checked up to the fifth power of the heavier black hole's spin. Does it hold for every power?
+- **In the authors' words:** "we conjecture that our novel relation, in eq." ... "holds at arbitrary order in the heavy black hole spin" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Spin resummation and the Kerr singularity at third post-Minkowskian order.
+- **What would settle it:** A derivation of the relation for any power of the heavy black hole's spin, or a check at sixth power that fails.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0639"></a>
+### Q0639 · What are the missing contact terms that make a spinning object a black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Physicists can treat a spinning black hole like a heavy particle that scatters gravity waves. From the sixth power of the spin, extra terms appear that act only at a single point, and no recipe is known for finding them. What are they for a real spinning (Kerr) black hole?
+- **In the authors' words:** "genuine five-point contact terms begin to contribute" ... "These terms remain unknown, and no systematic method for constructing them for the Kerr black hole at the point of writing exists" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Conclusions and Outlook.
+- **What would settle it:** A method that produces these five-point terms and agrees with the exact equation for waves around a spinning black hole (the Teukolsky equation).
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0640"></a>
+### Q0640 · Can a simplified heavy-particle method reach fourth and fifth order for black hole fly-bys?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One efficient way to calculate black hole fly-bys treats the black holes as very heavy particles from the start. It works at third order in the strength of gravity. Can it be made to work at fourth and fifth order, where the effects of emitted waves get much harder?
+- **In the authors' words:** "particularly the fourth and fifth orders, is another avenue" ... "Application of the heavy-mass effective field theory framework at these orders, even for low-spin or non-spinning cases, remains an open problem" [2603.04214](https://arxiv.org/abs/2603.04214) (2026), Conclusions and Outlook.
+- **What would settle it:** A calculation of the fourth order result with this method that matches the answer already found by other routes.
 - **Is it still open?** Later papers not checked yet.

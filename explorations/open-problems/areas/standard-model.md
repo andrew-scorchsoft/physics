@@ -2,7 +2,7 @@
 
 # Gaps in the Standard Model
 
-32 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+35 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0140"></a>
 ### Q0140 · What formula fixes how matter particles are normalised in string theory?
@@ -349,4 +349,34 @@
 - **The question:** A force that turns top quarks into charm quarks could explain why matter won over antimatter. Simple estimates say precise tests of how round the electron and neutron are would miss it. Is there a stronger, overlooked effect?
 - **In the authors' words:** "which renders EDM limits irrelevant" ... "It would be interesting to study if there are more efficient paths to EDMs for CPV flavor-changing neutral currents" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Avoiding EDM constraints.
 - **What would settle it:** A full list of the leading quantum effects linking such forces to these tests, with their sizes compared with present limits.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0687"></a>
+### Q0687 · Where do gentle particle collisions end and violent ones begin?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When protons collide, most encounters are gentle and a few are violent. Physicists use two unrelated descriptions for them and stitch the two together by hand. Is there one description, based on the theory of quarks, that covers the crossover?
+- **In the authors' words:** "processes with small and large momentum transfer) is not understood at all" ... "Applying Regge parameterizations for soft processes is common practice" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Hadronic Interactions at Ultrahigh Energies.
+- **What would settle it:** One framework that fits collision rates and particle counts from low energy up to collider data without a hand-chosen dividing line.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0730"></a>
+### Q0730 · How often does a bottom quark pair up with a spinning light-quark duo?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When a bottom quark turns into a heavy cousin of the proton, it picks up two light quarks whose spins either cancel or add. A simple thermal model says the adding case is about 2.6 times as likely, which decides how much of the quark's spin survives for entanglement tests. Is that number right?
+- **In the authors' words:** "the probability to form the spin-singlet, isospin-singlet diquark state" ... "but it is unclear how accurate this number is" [2406.04402](https://arxiv.org/abs/2406.04402) (2025), Polarization retention factors.
+- **What would settle it:** A better calculation or a reanalysis of collider data on Sigma-b and Lambda-b particles that fixes the ratio with a reliable error.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0796"></a>
+### Q0796 · Why does quantum 'magic' vanish when two nucleons collide at one special energy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Magic measures how far a quantum state is from ones that ordinary computers handle easily. For one group of starting spins, a proton hitting a neutron with momentum near 128 MeV gives no magic but the most entanglement. Is there a reason, or is it chance?
+- **In the authors' words:** "The physical meaning of this dip in the magic remains unclear" [2405.10268](https://arxiv.org/abs/2405.10268) (2024), The Magic in NN and YN scattering.
+- **What would settle it:** An explanation from the symmetries or range of the nuclear force that predicts the momentum, or a check showing that it moves freely when the force is changed.
 - **Is it still open?** Later papers not checked yet.

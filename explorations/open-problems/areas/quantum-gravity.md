@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-68 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+78 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
@@ -750,4 +750,107 @@
 - **The question:** In Einstein's theory, a singularity is where the paths of falling objects come to a sudden end. In theories built on twisting, the right paths and the right measures of trouble are not agreed. How should a singularity be defined there, and must they still form?
 - **In the authors' words:** "it is not clear whether the Hawking-Penrose theorem would be the same" ... "it is still open as to how a singularity in the context of TG can be defined" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The H_0.
 - **What would settle it:** A definition that does not depend on the choice of frame, followed by a theorem saying when singularities must form.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0747"></a>
+### Q0747 · How does gravitational entropy change as an observer's clock gets fuzzier?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In quantum gravity, a region's entropy can depend on the clock an observer carries. Formulas exist for a very sharp clock and for a very fuzzy one. What is the formula in between?
+- **In the authors' words:** "we will have described two regimes, semiclassical and antisemiclassical" ... "It would be very useful to understand how to interpolate between them" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Antisemiclassical regime.
+- **What would settle it:** An entropy formula valid for any amount of clock fuzziness that gives both known limits.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2612.37167](https://arxiv.org/abs/2612.37167)
+
+<a id="q0748"></a>
+### Q0748 · Does gravitational entropy still make sense if observers' clocks affect each other?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Recent work makes the entropy of a region of space finite by including observers with clocks. It assumes the clocks never influence each other or the matter around them. With gravity everything interacts, so does the result survive?
+- **In the authors' words:** "Interacting QRFs have not been studied in much detail in the literature" ... "It would be interesting to see whether much headway can be made in the gravitational setting" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Conclusion.
+- **What would settle it:** A worked model with interacting clocks showing whether the entropy is still well defined and how it changes.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2612.37167](https://arxiv.org/abs/2612.37167)
+
+<a id="q0749"></a>
+### Q0749 · When must small ripples of gravity obey an extra energy rule?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a closed universe with symmetry, small ripples of gravity must obey an extra condition, or they can't be the start of a true solution. Recent definitions of gravitational entropy use the same condition for ordinary regions of space, where that reason doesn't apply. What justifies it there?
+- **In the authors' words:** "We provided some initial exploratory discussion on this issue." ... "it remains an important open question, and one which must be answered in order to obtain a full understanding of the scope of gravitational crossed product constructions" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Conclusion.
+- **What would settle it:** A derivation of the condition for general regions, or an example where leaving it out is consistent and changes the entropy.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0750"></a>
+### Q0750 · Does Einstein's falling-lift idea hold for an observer in two states at once?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Einstein said that gravity and acceleration feel the same nearby. Suppose the observer is a quantum object in a mixture of different accelerations. Is that equivalent to being in a mixture of different gravitational fields?
+- **In the authors' words:** "One interesting open problem which relates to frames and the relations between them is that of the equivalence principle in the presence of quantum effects" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), A semiclassical equivalence principle.
+- **What would settle it:** A precise quantum version of the principle proved in semiclassical gravity, or a measurable effect that breaks it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0751"></a>
+### Q0751 · Does a region's gravitational entropy depend on how you describe its edge?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Cutting space into regions adds extra variables at the edge, called edge modes. Choosing them is like choosing an observer's frame of reference. Do different choices really give different entropies for the same region, and by how much?
+- **In the authors' words:** "a choice of dynamical edge modes yields a particular map from the physical phase space of a classical field theory to its extended phase space" ... "It would be interesting to understand this from the point of view of QRFs" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Outlook.
+- **What would settle it:** A calculation of the entropy for two choices of edge variables in one theory, with a formula linking the two.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0753"></a>
+### Q0753 · How do you count possible universes without the choice of coordinates mattering?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** To say that a kind of universe is likely, you need a way of counting solutions of Einstein's equations. The count should respect every symmetry of the theory, including the freedom to relabel space and time. Does such a measure exist?
+- **In the authors' words:** "defining any measure on the phase space of general relativity invariant under all spacetime symmetries is far from being solved" ... "This open technical problem is in fact one of the main formal obstructions to obtaining a canonical formulation of quantum gravity." [2509.14720](https://arxiv.org/abs/2509.14720) (2025), Objections from mathematical and conceptual ambiguity.
+- **What would settle it:** A rigorous measure with all the symmetries, at least for a non-trivial class of spacetimes, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2402.10267](https://arxiv.org/abs/2402.10267)
+
+<a id="q0755"></a>
+### Q0755 · How much can an observer learn before their clock collapses into a black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?
+- **In the authors' words:** "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work." [2612.29554](https://arxiv.org/abs/2612.29554) (2026), Discussion and Outlook.
+- **What would settle it:** A formula for the most information available in a region of given size when gravity limits the frame.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0776"></a>
+### Q0776 · Would the laws of physics themselves prevent time-travel paradoxes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** If a wormhole let something travel into its own past, one idea says that only consistent stories can happen. Is that something the equations force, or an extra rule added by hand? The authors ask whether the pilot-wave version of quantum theory, with its definite particle paths, could supply the reason.
+- **In the authors' words:** "concerns Novikov self-consistency on closed timelike curves" ... "It remains unclear whether such self-consistency is a dynamical consequence of the underlying physics or merely an ad hoc selection of globally consistent histories" [2611.17906](https://arxiv.org/abs/2611.17906) (2026), Conclusion and final remarks.
+- **What would settle it:** A model with a time loop where the equations alone always give consistent paths, or one where they don't.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0778"></a>
+### Q0778 · Is space in loop quantum gravity mostly built from its smallest pieces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In loop quantum gravity, space is a network whose links carry units of area. Many calculations assume that nearly every link carries the smallest unit, spin one half. Do the theory's own equations say so?
+- **In the authors' words:** "at the Planck scale, the spin-network state is dominated by the" ... "a definitive derivation from first principles remains an open problem in spin-foam dynamics" [2605.16316](https://arxiv.org/abs/2605.16316) (2026), The  j = 1/2  Sector.
+- **What would settle it:** A calculation of how likely each link size is from the theory's dynamics, showing whether the smallest one wins.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0779"></a>
+### Q0779 · Could matter particles come from the quantum structure of space itself?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One proposal treats the network of loop quantum gravity as an unusual phase of matter with special behaviour at its edges. Arguments suggest that ripples at the edges would act like electrons and quarks, with half-integer spin. Can that be shown within the theory?
+- **In the authors' words:** "in our spin-network context should be fermionic, though a complete derivation in the LQG setting remains an open problem" [2605.16316](https://arxiv.org/abs/2605.16316) (2026), Edge Modes and Matter Degrees of Freedom.
+- **What would settle it:** A derivation of the edge ripples from the loop gravity equations with their spin and statistics worked out, or a proof that they aren't fermions.
 - **Is it still open?** Later papers not checked yet.

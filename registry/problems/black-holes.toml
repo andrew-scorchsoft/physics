@@ -873,3 +873,79 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "this proposal is becoming increasingly challenged by the high mass and redshift of some SMBHs"
+
+[[problem]]
+id = "Q0651"
+title = "Why do a black hole's two kinds of vibration have exactly the same pitch?"
+question = "Black holes in Einstein's theory can vibrate in two quite different ways, yet both give identical sets of tones. The match is lost in most other theories of gravity. The mathematics behind it is known, but what physical reason or symmetry causes it?"
+quote = "The physical origin of the isospectrality is still unclear"
+paper = "2103.01249"
+where = "Introduction"
+year = 2021
+cites = 37
+settled_by = "A physical symmetry of Einstein's equations that forces the match for spinning as well as still black holes, and explains when it breaks."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0654"
+title = "Is there one best way to slice spacetime for a ringing black hole?"
+question = "Black hole tones look infinite at the horizon unless time is sliced in the right way. In an expanding universe, for example, many slicings work equally well. Does a simple extra demand, such as slices that behave like those of an ordinary spinning black hole, pick out exactly one?"
+quote = "Whether a criterion of this kind fixes the residual freedom uniquely, and how it carries over to the other weakly regular cases, is left to future work"
+paper = "2612.31154"
+where = "Abstract or front matter"
+year = 2026
+cites = 1
+settled_by = "A proof that a stated extra condition leaves a single slicing, or two different slicings that both meet it."
+also = ["2612.37839"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "gauge is one of many"
+
+[[problem]]
+id = "Q0655"
+title = "Can the ringing of a maximally spinning black hole be written without infinities?"
+question = "A new method picks coordinates in which a black hole's ringing tones stay finite right up to its edge. It fails when the black hole spins as fast as it can, because the horizon becomes mathematically harsher. Can the method be extended to that case?"
+quote = "Its extension to extremal black holes, which requires deciding how many irregular points the criterion admits, is left to future work"
+paper = "2612.37839"
+where = "Parameterized Field Regularization"
+year = 2026
+cites = 0
+settled_by = "A finite form of the tones for a maximally spinning black hole that reproduces its known pitches, or a proof that this method cannot give one."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0656"
+title = "Can the new equations for ringing charged, spinning black holes be made easy to solve?"
+question = "When a black hole has both charge and spin, ripples of light and gravity mix. Separate equations for the mix were found only in 2026, and for decades people used an approximation, the Dudley-Finley equation. Can the exact equations be written without infinities, and how good was the approximation?"
+quote = "relating them to the Dudley--Finley equation, is left to future work, although the height-function derivatives of"
+paper = "2612.37839"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A finite form of the exact equations, and a comparison of its tones with those from the older approximation over the range of charge and spin."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0657"
+title = "Does a famous shortcut miss some vibrations of heavy light around spinning black holes?"
+question = "Proca fields are like light whose particles have mass. A clever method splits their equations around spinning black holes into easy pieces, but in an anti-de Sitter universe, one with a built-in inward pull, it may miss whole types of vibration. Does it, and which ones?"
+quote = "It is still unclear whether the FKKS method covers all the degrees of freedom, including polarizations and quasinormal modes, of the Proca field"
+paper = "2112.03282"
+where = "Introduction"
+year = 2021
+cites = 51
+settled_by = "A direct solution of the full equations for spinning black holes in such universes, compared mode by mode with the shortcut's list."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

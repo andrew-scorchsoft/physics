@@ -828,3 +828,33 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "both frames should be equivalent at least where the field re-definition is well defined"
+
+[[problem]]
+id = "Q0792"
+title = "Can a measure of spreading tell chaotic quantum fields from orderly ones?"
+question = "Krylov complexity tracks how far a simple operation spreads through a quantum system as time passes. In small systems it helps to separate chaotic from exactly solvable behaviour, but in quantum field theory the usual signal can look the same for both. Is there a finer version that works?"
+quote = "Whether and how precisely Krylov complexity distinguishes chaotic from integrable QFTs remains an open question"
+paper = "2503.10753"
+where = "Epilogue"
+year = 2025
+cites = 165
+settled_by = "A quantity computed in one chaotic and one solvable field theory that differs clearly, with a reason why."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0794"
+title = "How hard is it to build a general state of an interacting quantum field?"
+question = "Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?"
+quote = "live within the same conformal family; the extension to a larger family of CFT states is still an open question"
+paper = "2503.10753"
+where = "Circuits in the conformal group in d 2 sec.cft"
+year = 2025
+cites = 165
+settled_by = "A finite definition with a worked calculation linking states from different symmetry families."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

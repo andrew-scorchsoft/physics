@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-52 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+54 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -543,4 +543,24 @@
 - **The question:** In flat space it is proved that rewriting a theory in new variables leaves every collision result unchanged. Theories of modified gravity rely on the same trick in curved space, where even the idea of a collision is harder to define. Does the result still hold?
 - **In the authors' words:** "both frames should be equivalent at least where the field re-definition is well defined" ... "there is no proof that field re-definitions leave the S-matrix invariant in curved spacetimes" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Small-scale Effects in f() Theories.
 - **What would settle it:** A theorem for a stated class of curved spacetimes, or a clear example in which a measurable prediction changes.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0792"></a>
+### Q0792 · Can a measure of spreading tell chaotic quantum fields from orderly ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Krylov complexity tracks how far a simple operation spreads through a quantum system as time passes. In small systems it helps to separate chaotic from exactly solvable behaviour, but in quantum field theory the usual signal can look the same for both. Is there a finer version that works?
+- **In the authors' words:** "Whether and how precisely Krylov complexity distinguishes chaotic from integrable QFTs remains an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Epilogue.
+- **What would settle it:** A quantity computed in one chaotic and one solvable field theory that differs clearly, with a reason why.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0794"></a>
+### Q0794 · How hard is it to build a general state of an interacting quantum field?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Complexity counts the simple steps needed to make one quantum state from another. In theories that look the same at every scale, it can be calculated only for states linked by the symmetry itself. How do you define and calculate it for states that aren't?
+- **In the authors' words:** "live within the same conformal family; the extension to a larger family of CFT states is still an open question" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Circuits in the conformal group in d 2 sec.cft.
+- **What would settle it:** A finite definition with a worked calculation linking states from different symmetry families.
 - **Is it still open?** Later papers not checked yet.

@@ -2,7 +2,7 @@
 
 # Quantum information and physics
 
-10 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+33 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0097"></a>
 ### Q0097 · Does entanglement across time obey the same key rule as entanglement across space?
@@ -117,3 +117,235 @@
 - **What would settle it:** A proof that no extra fixed quantities exist for a stated class of states, or an example with one.
 - **Is it still open?** Searched recent modular flow papers. 2608.29329 studies how entropy changes under the flow. No proof, or example of an extra fixed operator, was found for typical holographic states. Looked on 2026-12-26.
 - **Later papers opened:** [2608.29329](https://arxiv.org/abs/2608.29329)
+
+<a id="q0712"></a>
+### Q0712 · Can a shape alone decide how hard a quantum computation is to simulate?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some quantum gates can be made by summing a topological theory over a curved shape. How hard they are to simulate is measured by magic, but the current measure depends on an adjustable setting. Is there a version that depends only on the shape and the loops in it?
+- **In the authors' words:** "Whether or not a genuinely topological magic measure exists, stable under homeomorphisms and solely dependent on the topology of the manifold and Wilson loop insertion, remains unknown." [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
+- **What would settle it:** A measure proved unchanged by any smooth reshaping and shown to track the difficulty of simulation, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0713"></a>
+### Q0713 · Which curved shape computes a key three-qubit logic gate?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A topological theory called SU(2) at level 3 should be able to produce the Toffoli gate by summing over some three-dimensional shape. The shape is argued to exist, at least to any accuracy you like, but nobody has written it down. What is it, and do the unwanted outcomes cancel?
+- **In the authors' words:** "all leakage components throughout the operation must cancel by destructive interference" ... "and identify the details of this leakage cancellation as an open problem" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Logical Encoding and Structure of the Toffoli Manifold.
+- **What would settle it:** An explicit recipe for the shape as surgery on a knot, with a calculation showing how well the unwanted parts cancel.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0714"></a>
+### Q0714 · Can one topological theory produce every gate a quantum computer needs?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Different topological theories produce different hard-to-simulate gates when summed over shapes. The known examples each need their own theory and their own way of storing qubits. Can a single theory with one encoding make them all?
+- **In the authors' words:** "or whether each non-Clifford operation necessarily requires a different topological theory, remains an open problem" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
+- **What would settle it:** One theory and one encoding with explicit shapes for the Ising, Toffoli and T gates, or a proof that this is impossible.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0715"></a>
+### Q0715 · Does the type of a topological theory limit which quantum gates it allows?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum gates are ranked in levels by how hard they are to run and protect from errors. In simple topological gauge theories, a number that labels the theory seems to decide which level it can reach. What is the exact rule?
+- **In the authors' words:** "the cohomological data of the topological action constrains the level of the Clifford hierarchy accessible to the theory, an observation that would be interesting to make precise" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
+- **What would settle it:** A theorem linking the label of each theory to the highest level of gate it can produce.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0719"></a>
+### Q0719 · Does a perfectly symmetric quantum measurement exist in every dimension?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a quantum system with d levels, can you always find d squared measurement directions that all overlap equally? These sets are called SIC measurements, and Zauner conjectured that they exist for every d. Examples are known in many dimensions, but there is no general proof.
+- **In the authors' words:** "the general conjecture of Zauner remains unproven" [2002.03233](https://arxiv.org/abs/2002.03233) (2020), Existence of SIC POVMs.
+- **What would settle it:** A proof that such a set exists in every dimension or in an infinite family of dimensions, or a dimension with none.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0720"></a>
+### Q0720 · How many perfectly complementary measurements does a six-level quantum system have?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Two measurements are mutually unbiased when knowing one result tells you nothing about the other. A system with six levels could in principle have seven such measurements, but nobody has found more than three. Is three the maximum?
+- **In the authors' words:** "but otherwise the number of existing MUBs remains unknown" ... "but up till now only solutions containing three bases were found" [2002.03233](https://arxiv.org/abs/2002.03233) (2020), MUBs in dimension six.
+- **What would settle it:** A proof that no fourth measurement exists in dimension six, or an explicit example of one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0722"></a>
+### Q0722 · Is there entanglement that fails a standard test yet can never be purified?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some weakly entangled states can never be turned into perfect entangled pairs, however many copies you have. All proven examples pass one simple test, called positive partial transpose. Is there a state that fails the test and still can't be purified?
+- **In the authors' words:** "The existence of NPT bound entangled states is a longstanding important open problem in quantum information" [2403.10564](https://arxiv.org/abs/2403.10564) (2024), Abstract or front matter.
+- **What would settle it:** A proof that some state failing the test can't be distilled from any number of copies, or a method that distils all of them.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2002.03233](https://arxiv.org/abs/2002.03233)
+
+<a id="q0723"></a>
+### Q0723 · Can a quantum computer quickly find hidden symmetries among shuffles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Shor's algorithm works by finding a hidden repeating pattern in a simple group of symmetries. Is there a fast quantum algorithm for the same task when the symmetries are all the ways of shuffling n objects? It would also decide quickly whether two networks are the same.
+- **In the authors' words:** "The main open problem in the field is finding an efficient quantum algorithm for the symmetric group" [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), The Quantum Fourier Transform over Z.
+- **What would settle it:** A polynomial-time quantum algorithm, or a proof that a broad class of quantum methods can't do it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0724"></a>
+### Q0724 · Is there a fast quantum Fourier transform for every finite symmetry group?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The quantum Fourier transform sorts a state by how it changes under a group of symmetries, and it drives many quantum algorithms. Fast circuits exist for many groups. Does every finite group have one, with a size that grows only polynomially with the number of qubits?
+- **In the authors' words:** "Efficient QFT quantum circuits are not known for all finite groups." [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), A Note on Probabilistic Algorithms.
+- **What would settle it:** A general construction of fast circuits, or a family of groups for which none can exist.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0725"></a>
+### Q0725 · Can every noisy quantum process be split evenly into simple ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A quantum channel describes how noise changes a state. The Audenaert-Ruskai conjecture says that any channel with a d-level output is an equal mixture of d channels, each needing at most d basic operations. It's known to be true for two-level outputs.
+- **In the authors' words:** "We conjecture that this result extends to arbitrary CPT maps." [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Extreme points of CPT maps.
+- **What would settle it:** A proof for all output dimensions, or a channel that can't be split this way.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0726"></a>
+### Q0726 · Which numbers fully describe a pair of electrons taken from a crowd?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The energy of many electrons depends only on the state of a typical pair of them. The rules for which pair states are possible can't depend on how the single-electron states are labelled. What is a smallest complete list of label-free quantities for a pair of identical particles?
+- **In the authors' words:** "we consider only one which may be amenable to quantum information theorists" ... "basis used to write the density matrix, i.e., the solution can be expressed" [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Local invariants for N-representability.
+- **What would settle it:** An explicit minimal set of invariants with a proof that it's complete.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0768"></a>
+### Q0768 · Can every truly quantum state be refined into fuel for a quantum computer?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Easy quantum operations become a full quantum computer when supplied with special 'magic' states. For systems with an odd number of levels, the states that can be simulated easily are known exactly. Can every other state be purified into useful magic, or are some useless in between?
+- **In the authors' words:** "Proving this conjecture would require proving that any state" ... "While substantial progress in this direction has been made, it is still an open problem." [1401.4174](https://arxiv.org/abs/1401.4174) (2014), Abstract or front matter.
+- **What would settle it:** A purification method that works for all states outside the easy set, or a state proved impossible to purify.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0769"></a>
+### Q0769 · Is contextuality the ingredient that makes qubit computers fast?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** For quantum systems with an odd prime number of levels, being useful for computing goes hand in hand with contextuality, where results depend on what else is measured. For ordinary qubits the link breaks, because even easy operations show contextuality. Is there a refined version that singles out the useful cases?
+- **In the authors' words:** "it is a pressing open question whether a suitable operationally-motivated refinement or quantification of contextuality can align more precisely with the potential to provide a quantum speed-up" [1401.4174](https://arxiv.org/abs/1401.4174) (2014), Abstract or front matter.
+- **What would settle it:** A definition of contextuality for qubits that is proved to be present exactly when efficient classical simulation fails.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2102.13036](https://arxiv.org/abs/2102.13036)
+
+<a id="q0783"></a>
+### Q0783 · Do standard entanglement measures capture everything about many-party states?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Entanglement among many parties can be described by quantities that don't change when each party acts alone. The usual ones multiply copies of the state together. Another type, tensor eigenvalues, generalises the eigenvalues of a matrix, so can those be built from the usual ones?
+- **In the authors' words:** "local unitary invariants such as the so-called tensor eigenvalues" ... "We do not know whether it is possible to express those in terms of simple products of" [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Classification of multi-partite entanglement measures.
+- **What would settle it:** An explicit formula for tensor eigenvalues from products of copies of the state, or a proof that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0786"></a>
+### Q0786 · What are the rules for converting one many-party entangled state into another?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** For two parties, one short list of numbers decides whether local operations and phone calls can turn one pure entangled state into another. For three or more, that list isn't enough. Can the theory of symmetry between copies of a state supply the missing conditions?
+- **In the authors' words:** "it would be central to extend our approach to the multipartite case, where not all entanglement monotones are determined by the spectrum of the reduced states" [2610.37785](https://arxiv.org/abs/2610.37785) (2026), Conclusions.
+- **What would settle it:** A complete set of conversion conditions for three-party pure states, at least for many copies, with proof.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0787"></a>
+### Q0787 · Is there a finite set of building blocks for three-way entanglement?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** With two parties, many copies of any noise-free entangled state can be converted into standard pairs and back with almost no loss. With three parties, no finite list of standard states is known that does the same. Does one exist?
+- **In the authors' words:** "It is currently an open question whether under LOCC operations any finite MREGS actually exists." [quant-ph/0504163](https://arxiv.org/abs/quant-ph/0504163) (2007), Infinite dimensional systems.
+- **What would settle it:** A finite list with proof that every three-party pure state can be made from it and turned back, or a proof that no such list exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0788"></a>
+### Q0788 · Can losing one qubit destroy a huge amount of usable entanglement?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some ways of measuring entanglement can collapse when a single qubit is lost. It isn't known whether this can happen to the amount of perfect entanglement, or secret key, that two people can extract when both can send messages. Can it?
+- **In the authors' words:** "it is unknown whether the Distillable entanglement or Distillable Key are lockable" [quant-ph/0504163](https://arxiv.org/abs/quant-ph/0504163) (2007), Summary, Conclusions, and Open Problems.
+- **What would settle it:** A family of states where losing one qubit costs an unlimited amount, or a proof that the loss is always limited.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0789"></a>
+### Q0789 · How quickly do ordinary random quantum circuits become fully scrambled?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Random gates laid out like brickwork soon look like a perfectly random operation. Special layouts are proved to do this in a time that grows only with the logarithm of the number of qubits. Does the plain brickwork layout do it just as fast?
+- **In the authors' words:** "Improving the design depth of random quantum circuits in a standard brickwork layout to the same near optimal scaling is currently an open problem." [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Linear growth of approximate circuit complexity.
+- **What would settle it:** A proof of logarithmic depth for standard brickwork circuits, or a proof that they need longer.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0795"></a>
+### Q0795 · Do all measures of quantum 'magic' fill up in the same universal way?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Magic is the ingredient that makes a quantum state hard to simulate. As random hard gates are added to an easy circuit, one family member of a set of magic measures is proved to saturate along a universal curve. Do all the others?
+- **In the authors' words:** "strong indications of universality numerically for" ... "We believe universality holds for all" [2406.04190](https://arxiv.org/abs/2406.04190) (2024), Discussion.
+- **What would settle it:** A formula for the saturation curve of every measure in the family, or one that doesn't follow it.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0797"></a>
+### Q0797 · Why can a more complex quantum state become simple faster?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In the Mpemba effect, a system that starts further from equilibrium gets there first. Simulations show the same thing for measures of quantum complexity, such as magic. What theory explains when it happens?
+- **In the authors' words:** "calls for an analytical framework that can provide a physical understanding" ... "This is a particularly challenging task, as the systems considered here offer no immediate connection to physical degrees of freedom" [2509.22176](https://arxiv.org/abs/2509.22176) (2025), Conclusion.
+- **What would settle it:** An analytic result that predicts, from the starting state alone, whether two complexity curves will cross.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0798"></a>
+### Q0798 · Does a sudden jump in quantum complexity survive noise?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Adding a few hard gates to an easy quantum circuit causes a sharp change in how quickly magic, the ingredient that makes circuits hard to simulate, builds up. That's shown for perfect gates. Is the change still sharp when every gate has errors?
+- **In the authors' words:** "It remains to be seen whether the observed dynamical transition of magic persists under noisy evolution, or if it is qualitatively altered by different error channels" [2506.02127](https://arxiv.org/abs/2506.02127) (2025), Discussion and conclusion.
+- **What would settle it:** An exact or large-scale numerical result for random circuits with noise, showing whether the transition stays, moves or smooths out.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0799"></a>
+### Q0799 · Why are paired particles in a nucleus so simple to describe?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When particles in a nucleus pair up as in a superfluid, their joint state can be written very compactly. Yet the usual measures of quantum complexity, including entanglement and magic, are all large. What makes the state simple?
+- **In the authors' words:** "the underlying microscopic mechanism for compression of the many-body state in the pairing regime remains unclear" [2610.31792](https://arxiv.org/abs/2610.31792) (2026), Summary and Conclusions.
+- **What would settle it:** A measure that is small for paired states, with a proof that it limits the size of the description.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0801"></a>
+### Q0801 · Is roughly counting quantum states easier than counting them exactly?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many physics quantities, such as the entropy or heat capacity of a cold material, amount to roughly counting the low-energy states of a system. Exact counting is as hard as the hardest classical counting problems. Is rough counting truly easier?
+- **In the authors' words:** "because quantum exact counting is as hard as classical exact counting" ... "Nevertheless we conjecture that quantum approximate counting is not" [2302.11454](https://arxiv.org/abs/2302.11454) (2023), Abstract or front matter.
+- **What would settle it:** A proof that rough quantum counting sits below exact counting under standard assumptions, or a reduction showing it's just as hard.
+- **Is it still open?** Later papers not checked yet.

@@ -627,3 +627,66 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "relations between different amplitudes of that type given by the antipode map"
+
+[[problem]]
+id = "Q0637"
+title = "Do the worst high-speed terms cancel however fast the black holes spin?"
+question = "When two black holes fly past each other at close to light speed, some terms in the calculation grow dangerously large. At third order in the strength of gravity the authors conjecture that the largest ones cancel at every order in the spins. Is that true?"
+quote = "we conjecture that the leading high-energy scattering terms cancel at all orders in spin"
+paper = "2603.04214"
+where = "Introduction"
+year = 2026
+cites = 10
+settled_by = "A proof of the cancellation at third order for any power of the spins, or one explicit order in spin where a leading term survives."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0638"
+title = "Does a newly spotted shortcut for spinning black hole fly-bys always work?"
+question = "A relation links the part of a black hole fly-by caused by emitted waves to the part that conserves energy. It has been checked up to the fifth power of the heavier black hole's spin. Does it hold for every power?"
+quote = "we conjecture that our novel relation, in eq."
+paper = "2603.04214"
+where = "Spin resummation and the Kerr singularity at third post-Minkowskian order"
+year = 2026
+cites = 10
+settled_by = "A derivation of the relation for any power of the heavy black hole's spin, or a check at sixth power that fails."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "holds at arbitrary order in the heavy black hole spin"
+
+[[problem]]
+id = "Q0639"
+title = "What are the missing contact terms that make a spinning object a black hole?"
+question = "Physicists can treat a spinning black hole like a heavy particle that scatters gravity waves. From the sixth power of the spin, extra terms appear that act only at a single point, and no recipe is known for finding them. What are they for a real spinning (Kerr) black hole?"
+quote = "These terms remain unknown, and no systematic method for constructing them for the Kerr black hole at the point of writing exists"
+paper = "2603.04214"
+where = "Conclusions and Outlook"
+year = 2026
+cites = 10
+settled_by = "A method that produces these five-point terms and agrees with the exact equation for waves around a spinning black hole (the Teukolsky equation)."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "genuine five-point contact terms begin to contribute"
+
+[[problem]]
+id = "Q0640"
+title = "Can a simplified heavy-particle method reach fourth and fifth order for black hole fly-bys?"
+question = "One efficient way to calculate black hole fly-bys treats the black holes as very heavy particles from the start. It works at third order in the strength of gravity. Can it be made to work at fourth and fifth order, where the effects of emitted waves get much harder?"
+quote = "Application of the heavy-mass effective field theory framework at these orders, even for low-spin or non-spinning cases, remains an open problem"
+paper = "2603.04214"
+where = "Conclusions and Outlook"
+year = 2026
+cites = 10
+settled_by = "A calculation of the fourth order result with this method that matches the answer already found by other routes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "particularly the fourth and fifth orders, is another avenue"

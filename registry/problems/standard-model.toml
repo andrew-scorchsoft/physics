@@ -519,3 +519,50 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "which renders EDM limits irrelevant"
+
+[[problem]]
+id = "Q0687"
+title = "Where do gentle particle collisions end and violent ones begin?"
+question = "When protons collide, most encounters are gentle and a few are violent. Physicists use two unrelated descriptions for them and stitch the two together by hand. Is there one description, based on the theory of quarks, that covers the crossover?"
+quote = "processes with small and large momentum transfer) is not understood at all"
+paper = "1903.06714"
+where = "Hadronic Interactions at Ultrahigh Energies"
+year = 2019
+cites = 319
+settled_by = "One framework that fits collision rates and particle counts from low energy up to collider data without a hand-chosen dividing line."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Applying Regge parameterizations for soft processes is common practice"
+
+[[problem]]
+id = "Q0730"
+title = "How often does a bottom quark pair up with a spinning light-quark duo?"
+question = "When a bottom quark turns into a heavy cousin of the proton, it picks up two light quarks whose spins either cancel or add. A simple thermal model says the adding case is about 2.6 times as likely, which decides how much of the quark's spin survives for entanglement tests. Is that number right?"
+quote = "but it is unclear how accurate this number is"
+paper = "2406.04402"
+where = "Polarization retention factors"
+year = 2025
+cites = 84
+settled_by = "A better calculation or a reanalysis of collider data on Sigma-b and Lambda-b particles that fixes the ratio with a reliable error."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the probability to form the spin-singlet, isospin-singlet diquark state"
+
+[[problem]]
+id = "Q0796"
+title = "Why does quantum 'magic' vanish when two nucleons collide at one special energy?"
+question = "Magic measures how far a quantum state is from ones that ordinary computers handle easily. For one group of starting spins, a proton hitting a neutron with momentum near 128 MeV gives no magic but the most entanglement. Is there a reason, or is it chance?"
+quote = "The physical meaning of this dip in the magic remains unclear"
+paper = "2405.10268"
+where = "The Magic in NN and YN scattering"
+year = 2024
+cites = 66
+settled_by = "An explanation from the symmetries or range of the nuclear force that predicts the momentum, or a check showing that it moves freely when the force is changed."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

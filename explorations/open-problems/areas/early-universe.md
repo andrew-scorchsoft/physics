@@ -2,7 +2,7 @@
 
 # The early universe
 
-52 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+53 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
@@ -540,4 +540,14 @@
 - **The question:** Heavy relatives of neutrinos may have made the excess of matter in the early universe, but they would be far too heavy to produce in a laboratory. Which set of possible measurements would kill the idea for good, for every version of it?
 - **In the authors' words:** "we do not know how to prove that leptogenesis is the correct theory, we might ask if there is any chance to falsify it" ... "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways" [0802.2962](https://arxiv.org/abs/0802.2962) (2008), Conclusions.
 - **What would settle it:** A proof that certain results on neutrino masses or lepton-number-breaking decays leave no room for any version, or an explicit version that escapes each one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0777"></a>
+### Q0777 · Would a backwards-in-time graviton leave a mark on the Big Bang's ripples?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Adding curvature-squared terms makes gravity better behaved at high energy, but brings in a heavy partner of the graviton with negative energy, which can act as if time runs backwards. Einstein's gravity sets a smallest possible three-point pattern in the early universe's ripples. Does this particle change it?
+- **In the authors' words:** "whether the massive spin-2 graviton ghost predicted by quadratic gravity (including conformal gravity) induces acausal effects that modify the minimal gravitational floor of primordial non-Gaussianities" [2510.05204](https://arxiv.org/abs/2510.05204) (2025), Conclusions.
+- **What would settle it:** A calculation of the three-point pattern in quadratic gravity during inflation, compared with the standard minimum.
 - **Is it still open?** Later papers not checked yet.

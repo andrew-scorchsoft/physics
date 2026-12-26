@@ -2,7 +2,7 @@
 
 # Black holes
 
-53 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+58 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
@@ -585,3 +585,54 @@
 - **What would settle it:** A growth model that matches the observed numbers, masses and host galaxies of early black holes with one kind of seed, and shows that the other kinds fail.
 - **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [2511.12902](https://arxiv.org/abs/2511.12902)
+
+<a id="q0651"></a>
+### Q0651 · Why do a black hole's two kinds of vibration have exactly the same pitch?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Black holes in Einstein's theory can vibrate in two quite different ways, yet both give identical sets of tones. The match is lost in most other theories of gravity. The mathematics behind it is known, but what physical reason or symmetry causes it?
+- **In the authors' words:** "The physical origin of the isospectrality is still unclear" [2103.01249](https://arxiv.org/abs/2103.01249) (2021), Introduction.
+- **What would settle it:** A physical symmetry of Einstein's equations that forces the match for spinning as well as still black holes, and explains when it breaks.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0654"></a>
+### Q0654 · Is there one best way to slice spacetime for a ringing black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Black hole tones look infinite at the horizon unless time is sliced in the right way. In an expanding universe, for example, many slicings work equally well. Does a simple extra demand, such as slices that behave like those of an ordinary spinning black hole, pick out exactly one?
+- **In the authors' words:** "gauge is one of many" ... "Whether a criterion of this kind fixes the residual freedom uniquely, and how it carries over to the other weakly regular cases, is left to future work" [2612.31154](https://arxiv.org/abs/2612.31154) (2026), Abstract or front matter.
+- **What would settle it:** A proof that a stated extra condition leaves a single slicing, or two different slicings that both meet it.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2612.37839](https://arxiv.org/abs/2612.37839)
+
+<a id="q0655"></a>
+### Q0655 · Can the ringing of a maximally spinning black hole be written without infinities?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A new method picks coordinates in which a black hole's ringing tones stay finite right up to its edge. It fails when the black hole spins as fast as it can, because the horizon becomes mathematically harsher. Can the method be extended to that case?
+- **In the authors' words:** "Its extension to extremal black holes, which requires deciding how many irregular points the criterion admits, is left to future work" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Parameterized Field Regularization.
+- **What would settle it:** A finite form of the tones for a maximally spinning black hole that reproduces its known pitches, or a proof that this method cannot give one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0656"></a>
+### Q0656 · Can the new equations for ringing charged, spinning black holes be made easy to solve?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When a black hole has both charge and spin, ripples of light and gravity mix. Separate equations for the mix were found only in 2026, and for decades people used an approximation, the Dudley-Finley equation. Can the exact equations be written without infinities, and how good was the approximation?
+- **In the authors' words:** "relating them to the Dudley--Finley equation, is left to future work, although the height-function derivatives of" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Discussion.
+- **What would settle it:** A finite form of the exact equations, and a comparison of its tones with those from the older approximation over the range of charge and spin.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0657"></a>
+### Q0657 · Does a famous shortcut miss some vibrations of heavy light around spinning black holes?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Proca fields are like light whose particles have mass. A clever method splits their equations around spinning black holes into easy pieces, but in an anti-de Sitter universe, one with a built-in inward pull, it may miss whole types of vibration. Does it, and which ones?
+- **In the authors' words:** "It is still unclear whether the FKKS method covers all the degrees of freedom, including polarizations and quasinormal modes, of the Proca field" [2112.03282](https://arxiv.org/abs/2112.03282) (2021), Introduction.
+- **What would settle it:** A direct solution of the full equations for spinning black holes in such universes, compared mode by mode with the shortcut's list.
+- **Is it still open?** Later papers not checked yet.

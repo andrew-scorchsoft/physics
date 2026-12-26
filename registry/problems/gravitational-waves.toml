@@ -231,3 +231,601 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "produce a different terminal Lorentz factor"
+
+[[problem]]
+id = "Q0641"
+title = "Are new formulas for energy lost by spinning black holes correct at every speed?"
+question = "New formulas give the energy and spin carried off by gravitational waves when two spinning bodies fly past each other, at fourth order in the strength of gravity. The spin terms have not been checked by a second method at all speeds, and only spins lined up with the orbit are covered. Do they hold up, and what happens for tilted spins?"
+quote = "Open problems are an independent all-velocity check of the spin-dependent terms, generic spin orientations, for which the spins precess"
+paper = "2612.29283"
+where = "Conclusions"
+year = 2026
+cites = 0
+settled_by = "A second calculation by a different method that gives the same spin terms at all speeds, followed by a version for tilted spins."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0642"
+title = "Can fly-by results be turned into orbits when black hole spins are tilted?"
+question = "There is a neat rule that turns the formula for two black holes flying past each other into one for two black holes in orbit. It is known when the spins line up with the orbit. If the spins are tilted, the orbit wobbles: does a similar rule still exist?"
+quote = "a relevant open problem consists in the extension of he Boundary-to-Bound map to generic spin alignments"
+paper = "2308.11470"
+where = "Conclusions"
+year = 2023
+cites = 47
+settled_by = "A map from fly-by to orbit quantities for tilted spins, tested against the known slow-motion results for wobbling orbits."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0643"
+title = "How does what an object is made of show up when it spins?"
+question = "In calculations of orbiting objects, a set of numbers says how each one changes shape and responds as it spins. They differ between black holes, neutron stars and other objects, and beyond the first few they are not known in general. How do you work them out from the object's inner structure?"
+quote = "fixing the Wilson coefficients of this EFT in general depending on the nature of the colliding objects represents an outstanding open problem"
+paper = "2308.11470"
+where = "Conclusions"
+year = 2023
+cites = 47
+settled_by = "A matching calculation that gives these numbers from the structure of a neutron star or black hole, beyond second order in spin."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0644"
+title = "Is there a quick route to how lost waves push on spinning black holes?"
+question = "When black holes fly past each other, the waves they lose push back on their motion. Without spin, a shortcut gives this push from just the energy and spin carried away. Does the shortcut still work when the black holes themselves are spinning?"
+quote = "It would be desirable to achieve the same in the presence of spin, building on the results of"
+paper = "2308.11470"
+where = "Conclusions"
+year = 2023
+cites = 47
+settled_by = "A derivation of the shortcut with spins included, checked against a direct calculation of the wave push-back."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "was adapted to the eikonal framework in , for the non-spinning case"
+
+[[problem]]
+id = "Q0645"
+title = "Do the equations for two spinning black holes fully respect relativity?"
+question = "Any correct description of two orbiting bodies must give consistent answers to observers moving at different speeds. This has been shown in a neat form at second order in the strength of gravity for bodies that do not spin. Can it be done for spinning ones?"
+quote = "Even for a binary system at 2PM, including the spin effects is a challenging open problem"
+paper = "2307.05626"
+where = "Discussion"
+year = 2023
+cites = 7
+settled_by = "Explicit formulas for the energy, momentum and change-of-speed quantities of two spinning bodies at second order that obey the rules of relativity."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0646"
+title = "Can energy and spin be defined directly in the slow-motion version of gravity?"
+question = "Orbiting stars are often studied by expanding Einstein's equations in powers of their speed. Energy and angular momentum are usually found there by a roundabout route that fixes a set of coordinates. Can they be defined directly, without that choice, and do they agree with the older method?"
+quote = "It would be interesting to use this approach to define conserved charges directly in a PN framework"
+paper = "2612.19286"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A coordinate-free formula for energy and angular momentum at each order in the expansion, compared with the known Hamiltonian results."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0647"
+title = "Must every small change to Einstein's gravity fail for a black hole's fastest-fading tones?"
+question = "A struck black hole rings with a main tone and many quickly fading ones called overtones. In one modified theory of gravity with a new length scale, the higher overtones shift so much that the theory can no longer be trusted. Is that true for every such theory?"
+quote = "we conjecture that this is a general feature of any extension to general relativity that introduces a new lengthscale"
+paper = "2404.11110"
+where = "Abstract or front matter"
+year = 2024
+cites = 64
+settled_by = "A general argument that overtone shifts grow without limit for any added length scale, or a theory in which they all stay under control."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0648"
+title = "Can we work out from first principles how loudly each black hole tone rings?"
+question = "After two black holes merge, the new one rings like a bell. The pitches can be calculated, but for two black holes of similar mass the loudness of each tone is read off computer simulations. Can the loudness be derived from the masses and spins that went in?"
+quote = "an ab initio description of the ringdown for the astrophysically relevant case of comparable mass binary-black hole coalescence remains an outstanding open problem"
+paper = "2404.11110"
+where = "Introduction"
+year = 2024
+cites = 64
+settled_by = "A calculation from the properties of the original pair that predicts the strength of each tone and matches the simulations."
+also = ["0905.2975"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0649"
+title = "Which of a black hole's two sets of vibrations rings louder in modified gravity?"
+question = "Black hole vibrations come in two families, one like a stretch and one like a twist. In Einstein's theory the stretch family rings louder in the cases studied. Small corrections to the theory give the two families different pitches, so it matters which is louder there: is it still the stretch one?"
+quote = "We conjecture that this will also be the case in the EFT studied here"
+paper = "2404.11110"
+where = "The effective quasinormal mode amplitude"
+year = 2024
+cites = 64
+settled_by = "A calculation of an object falling into a black hole in the corrected theory, comparing the strength of the two families."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the amplitude associated to perturbations of polar parity to be larger than those of axial parity"
+
+[[problem]]
+id = "Q0650"
+title = "How many basic shapes make up the fading signal after black holes merge?"
+question = "The signal after two black holes merge depends on their masses and spins, and mixes many tones. For untilted spins the paper finds that a few basic shapes describe nearly all cases. How many are needed in general, including tilted spins and very unequal masses, and why so few?"
+quote = "it remains unclear how many independent variations in the overall temporal structure arise from this dependence"
+paper = "2612.05446"
+where = "Introduction"
+year = 2026
+cites = 3
+settled_by = "A count of the basic shapes needed across public simulations with tilted spins and unequal masses, with an explanation from the ringing tones."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0652"
+title = "Would mergers really set off the extra vibrations predicted by other gravity theories?"
+question = "Many alternatives to Einstein's gravity add a new field, which gives a black hole extra ringing tones. Those tones only help us test the theory if a real merger makes them loud enough. Are they produced, and how strong are they?"
+quote = "The key question from the observational perspectives is that whether these additional dynamical degrees of freedom are excited or not in reality"
+paper = "2103.01249"
+where = "Isospectrality"
+year = 2021
+cites = 37
+settled_by = "Simulated mergers in a well-behaved alternative theory that measure the strength of the extra tones against detector noise."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0660"
+title = "What is the heaviest a neutron star can be?"
+question = "Above some mass, no force can hold a neutron star up and it becomes a black hole. Theory and observed stars suggest a limit somewhere above twice the Sun's mass, but not exactly where. Does the pile of measured masses show a sharp cut-off, and at what value?"
+quote = "long-standing problems, such as the maximum mass of neutron stars and the black hole lower mass gap"
+paper = "2301.07780"
+where = "Abstract or front matter"
+year = 2023
+cites = 9
+settled_by = "A joint analysis of pulsar masses and gravitational-wave mergers that finds a clear cut-off and fits it to the physics of dense matter."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0661"
+title = "Is there really a gap between the heaviest neutron stars and lightest black holes?"
+question = "Few objects have been found between roughly three and five times the Sun's mass. Nature may rarely make them, or our ways of looking may miss them or get their masses wrong. Which is it?"
+quote = "it is still unclear whether the existence of such a gap is supported by any solid theoretical or observational evidence"
+paper = "2311.06061"
+where = "Astrophysical implications of the new events"
+year = 2023
+cites = 103
+settled_by = "A joint study of public merger data and X-ray binary masses that allows for selection effects and measurement errors in both."
+also = ["2301.07780"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "This is the basis for hypothesizing the LMG in the astrophysical mass distribution"
+
+[[problem]]
+id = "Q0662"
+title = "Will guessing neutron star masses wrongly spoil what mergers tell us about dense matter?"
+question = "Future detectors will use neutron star mergers to learn how squashable their matter is. Forecasts assume that merging pairs have the masses seen in our own galaxy, yet one merger was much heavier. How far would a wrong assumption shift the answer?"
+quote = "It is unclear how this difference will affect the constraint on the equation of state"
+paper = "2401.02604"
+where = "Abstract or front matter"
+year = 2024
+cites = 55
+settled_by = "Simulated catalogues with different mass spreads, analysed with the wrong and the right assumption, to measure the shift."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it is broader than the Galactic distribution"
+
+[[problem]]
+id = "Q0666"
+title = "Do gravitational waves stop feeding neutron stars from spinning faster?"
+question = "Neutron stars that pull in gas spin up, yet none is seen near the speed at which it would fly apart. Magnetic fields may hold them back, or small bumps may make them lose spin through gravitational waves. Do the timing data need the waves?"
+quote = "Whether this means that there is scope for a gravitational-wave element or not remains unclear"
+paper = "1602.01081"
+where = "Spin distribution and evolution"
+year = 2016
+cites = 404
+settled_by = "A fit of public X-ray timing data for several stars that compares the best magnetic model with and without a gravitational-wave brake."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "there is still room for refinements and/or additional torques"
+
+[[problem]]
+id = "Q0667"
+title = "Were all the fastest pulsars spun up by stealing gas from a companion?"
+question = "Some pulsars turn hundreds of times a second. The standard story is that old, slow ones were spun up by gas from a partner star. Does that account for all of them, in the right numbers and with the right speeds?"
+quote = "how precisely the recycling scenario progresses - and whether it does indeed account for the formation of the entire MSP population"
+paper = "1602.01081"
+where = "Spin distribution and evolution"
+year = 2016
+cites = 404
+settled_by = "A population model of the spin-up process compared with the catalogues of fast pulsars and gas-feeding neutron stars, with search biases included."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0668"
+title = "What sets off giant flares from the most magnetic stars?"
+question = "Magnetars are neutron stars with enormous magnetic fields that sometimes let out huge bursts of X-rays and gamma rays. The trigger could be the crust cracking, like an earthquake, or the magnetic field outside snapping into a new shape. Which is it?"
+quote = "What triggers the flares remains unknown, but most likely involves either starquakes or magnetospheric instabilities"
+paper = "1602.01081"
+where = "Asteroseismology"
+year = 2016
+cites = 404
+settled_by = "Simulations of both triggers that predict different rise times, energies and vibrations, tested against the archive of recorded flares."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0669"
+title = "Where do the radio-glowing particles in the Crab Nebula come from?"
+question = "Pulsars blow glowing bubbles of fast particles, such as the Crab Nebula. The particles behind the radio glow could stream out of the pulsar today, be left over from its youth, or gain speed somewhere else in the bubble. Which is right?"
+quote = "The open problems concern the exact origin of the low-energy emitting particles, that can be either continuously injected in the nebula"
+paper = "1610.07956"
+where = "Summary and conclusions"
+year = 2016
+cites = 62
+settled_by = "Three-dimensional simulations of each option compared with radio maps and with how the glow changes over the years."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0670"
+title = "Do gravitational waves show a mass range where stars cannot make black holes?"
+question = "Very heavy stars should blow themselves apart and leave nothing, so black holes from about 50 to 120 times the Sun's mass should be rare. Heavier ones would come from earlier mergers and spin in a telltale way. Is this pattern really in the data?"
+quote = "PISN mass gap and a population of hierarchical mergers remains elusive"
+paper = "2406.19044"
+where = "Abstract or front matter"
+year = 2024
+cites = 106
+settled_by = "A study of the public merger catalogue showing whether black holes above a certain mass have the spins expected of merger remnants, whatever the model used."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0671"
+title = "How much of an exploding star falls back to build a black hole?"
+question = "Some dying stars explode too weakly to throw off all their gas. Part of it falls back on to the core, which can turn into a black hole. How much falls back decides the black hole's mass, so what sets it?"
+quote = "It remains unknown how much mass falls back and hence what is the resulting BH mass"
+paper = "2305.02380"
+where = "sec:compact-remnant-masses"
+year = 2023
+cites = 86
+settled_by = "Three-dimensional explosion simulations run for long enough to track the falling gas across a range of star masses and make-ups."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the SN is not energetic enough to unbind the entire stellar envelope and SN fallback is expected"
+
+[[problem]]
+id = "Q0672"
+title = "Where do black hole pairs with oval orbits come from?"
+question = "Gravitational waves should round off an orbit long before two black holes merge. A few mergers show signs of oval orbits, which hints at a disturbance from outside. Was it a crowded star cluster, a third star, a far-off passer-by, or gas around a giant black hole?"
+quote = "formation channel eccentric binary black-hole mergers would originate: dense star clusters, hierarchical field triples, active galactic nuclei, or wide binaries in the Galaxy could all be culprits"
+paper = "2505.13589"
+where = "Abstract or front matter"
+year = 2025
+cites = 20
+settled_by = "Predictions of orbit shape, spin and mass for each setting, compared together with the public list of possible oval mergers."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0673"
+title = "Can we tell an oval black hole orbit from the effects of spin?"
+question = "An oval orbit and the spins of the black holes both change the shape of a gravitational-wave signal. If the two get mixed up, or are linked by how the pair formed, conclusions about origins could be wrong. How are the two related in real measurements?"
+quote = "establishing robust correlations between measurable eccentricity and binary spin remains an open problem in the field"
+paper = "2505.13589"
+where = "Conclusion"
+year = 2025
+cites = 20
+settled_by = "Tests on simulated signals and public data, using several models that include both effects, to map how one is mistaken for the other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0674"
+title = "Does churning gas around giant black holes tilt the small ones merging there?"
+question = "Pairs of black holes may meet and merge inside the gas disc around a giant black hole. Smooth gas should line up their spins, but churning gas could knock them out of line. How strong is that effect, and what spins should we expect to see?"
+quote = "The details on strength effect of turbulence in AGN disks and its role in shaping the evolution of BBHs remain an open problem in astrophysics"
+paper = "2510.07952"
+where = "Caveats"
+year = 2025
+cites = 12
+settled_by = "Simulations of black hole pairs in a turbulent disc that measure how spins and orbits tilt, turned into a prediction for the merger catalogue."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0675"
+title = "Can black holes in a giant's gas disc keep eating faster than light allows?"
+question = "Light from infalling gas pushes back, which sets a rough limit on how fast a black hole can grow, called the Eddington limit. Small black holes in the gas disc of a giant one may beat it for a while. Can they keep doing so, or do heat and jets cut off the supply?"
+quote = "Whether sustained super-Eddington accretion is possible in AGN disks is still an unresolved problem"
+paper = "2510.07952"
+where = "Caveats"
+year = 2025
+cites = 12
+settled_by = "Simulations with light, gas and jets that follow the feeding for long enough to show whether a rate above the limit lasts."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0676"
+title = "Does a dark matter cloud make black holes merge sooner or later?"
+question = "If dark matter is a very light wave-like field, it can gather in clouds around black holes. In simulations, some clouds speed up a merger and others delay it, and the reason for the delay is not clear. Which effect wins over a full, long inspiral?"
+quote = "may reveal whether the acceleration becomes always dominant or if the delay becomes more prominent"
+paper = "2510.20037"
+where = "Trends of physical observables"
+year = 2025
+cites = 14
+settled_by = "Longer simulations over a range of cloud densities, checked against a formula for the drag and pull of the cloud."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "while the origin of the delayed mergers is not entirely clear"
+
+[[problem]]
+id = "Q0677"
+title = "Could an oval orbit or spin be mistaken for a dark matter cloud?"
+question = "A cloud of light dark matter around two black holes would make their signal drift out of step with the usual prediction. Oval orbits and spinning black holes also shift the timing. Is there anything in the signal that only a cloud could cause?"
+quote = "it is unclear whether the dephasing and frequency shift is unique to the presence of a massive scalar cloud"
+paper = "2510.20037"
+where = "Conclusions"
+year = 2025
+cites = 14
+settled_by = "A search over ordinary oval and spinning signals for the best match to the simulated cloud signals, and a measure of the mismatch that is left."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0678"
+title = "Could gas or dark matter around black holes fake a failure of Einstein's theory?"
+question = "Changes to Einstein's gravity would slightly shift the timing of a merger signal. So would gas, stars or dark matter near the black holes. If the two look alike, how could we ever claim that Einstein was wrong?"
+quote = "signatures of modified gravity are degenerate with environmental effects on"
+paper = "2510.20037"
+where = "Conclusions"
+year = 2025
+cites = 14
+settled_by = "A comparison of signals from several modified theories and several surroundings that finds a feature separating them, or shows there is none."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "yield a similar"
+
+[[problem]]
+id = "Q0679"
+title = "How bright are merging giant black holes when one is much smaller?"
+question = "Two giant black holes moving through magnetic fields can launch beams of energy, a flash that telescopes might catch alongside the gravitational waves. How does its power depend on how unequal the two masses are?"
+quote = "The exact dependence of the Poynting luminosity on the MBHB mass ratio is yet to be determined"
+paper = "2109.03262"
+where = "Effect of dynamical spacetime on magnetic fields and formation of jets"
+year = 2021
+cites = 169
+settled_by = "Computer simulations of mergers in magnetised gas across a range of mass ratios, boiled down to a simple formula for the power."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0680"
+title = "How far out does the gas disc around two giant black holes reach?"
+question = "A pair of giant black holes is often surrounded by a gas disc that can shrink or widen their orbit. How big the disc is, and whether it has a definite edge, affects how fast they merge and how they look. Where does the disc end, and what decides it?"
+quote = "the existence and location of such an outer truncation radius are still open questions"
+paper = "2109.03262"
+where = "Interactions with the circumbinary disk"
+year = 2021
+cites = 169
+settled_by = "Models of large, self-gravitating discs that follow both gas and stars and show where the disc breaks up."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "beyond which the transport of angular momentum transitions from accretion torques to some other mechanism"
+
+[[problem]]
+id = "Q0681"
+title = "What makes gamma-ray bursts, and the glowing jets of quasars, shine?"
+question = "The jets from collapsing stars and giant black holes move at almost the speed of light. It is still not settled which process turns their energy into the gamma rays and X-rays we see, for example in the first flash of a burst. Which one is it?"
+quote = "the origin of the prompt and afterglow emission in GRBs"
+paper = "1001.5122"
+where = "Radiative Effects"
+year = 2010
+cites = 0
+settled_by = "A jet model that predicts the full spectrum, timing and light polarisation together and matches archive data for many bursts."
+also = ["1104.0932"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0682"
+title = "How many separate flows make the afterglow of a gamma-ray burst?"
+question = "After a gamma-ray burst, a glow lasts for days in X-rays, visible light and radio. Its ups and downs do not fit a single simple blast wave. How many separate streams of matter are glowing, and by which process does each one shine?"
+quote = "the number of distinct outflow components observed at any given phase of the afterglow evolution"
+paper = "1001.5122"
+where = "Uncertainties involving the emission mechanism"
+year = 2010
+cites = 0
+settled_by = "Fits of public multi-wavelength afterglow data that show how many streams are needed in each phase."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "The origin of the afterglow emission also remains a puzzle"
+
+[[problem]]
+id = "Q0683"
+title = "Do gamma-ray bursts track how fast the universe made stars?"
+question = "Long gamma-ray bursts come from dying massive stars, so they might count star births across cosmic time. But early bursts seem too common for that simple picture. Do bursts prefer stars with few heavy elements, or did they become brighter in the past?"
+quote = "Several open questions of GRBs within the cosmological context include the following"
+paper = "1104.0932"
+where = "Cosmological Setting"
+year = 2011
+cites = 113
+settled_by = "A reanalysis of burst catalogues with known distances that separates the effects of star make-up, changing brightness and what telescopes miss."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Are massive star GRBs good tracers of star formation history of the universe"
+
+[[problem]]
+id = "Q0684"
+title = "Why do feeding giant black holes give off too many low-energy X-rays?"
+question = "Gas falling into a giant black hole gives off X-rays with a well-known pattern, plus an unexplained extra glow at low energies. It might be warm gas scattering light, or the disc reflecting it. Which one is it?"
+quote = "The origin of the soft X-ray excess is still an open issue both in radio-quiet and radio-loud AGN"
+paper = "1309.5366"
+where = "X-ray observations"
+year = 2013
+cites = 1
+settled_by = "A fit of public X-ray data for many objects that tests both explanations using the same shape and the same timing delays."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0685"
+title = "How does gas falling into a giant black hole launch a jet?"
+question = "Some giant black holes fire narrow jets at nearly the speed of light, and others with similar gas supplies do not. The jet's power may come from the disc, from the black hole's spin, or from magnetic field dragged inwards. What decides whether a jet forms?"
+quote = "the nature of the coupling between the accretion disk and the jet is still among the outstanding open questions in high-energy astrophysics"
+paper = "1309.5366"
+where = "Introduction"
+year = 2013
+cites = 1
+settled_by = "Simulations that link gas supply, spin and magnetic field to jet power, tested against measured jets of black holes of all sizes."
+also = ["1001.5122"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0688"
+title = "Why does the number of cosmic rays suddenly fall faster at one energy?"
+question = "Cosmic rays get rarer at higher energy, and at a few million billion electronvolts they start to drop off faster. This bend is called the knee. Either sources in our galaxy run out of power there or the particles start to leak out: which is it?"
+quote = "The physical origin of the knee feature remains unclear"
+paper = "1903.06714"
+where = "Galactic to Extragalactic Transition"
+year = 2019
+cites = 319
+settled_by = "A model that fits the recent separate measurements for protons, helium and heavier nuclei, along with their directions of arrival."
+also = ["2202.11618"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "Both a propagation and sources maximum energy origin of this feature remain viable candidates"
+
+[[problem]]
+id = "Q0689"
+title = "Can exploded stars speed particles up to the highest energies made in our galaxy?"
+question = "The shells of exploded stars have long been the favourite source of our galaxy's cosmic rays. To reach the energy where the count drops, known as the knee, their magnetic fields must be greatly boosted. Can they really manage it?"
+quote = "whether SNRs are actually able to accelerate up to the knee energy (3 PeV) remains an open question"
+paper = "1903.06714"
+where = "Galactic to Extragalactic Transition"
+year = 2019
+cites = 319
+settled_by = "Simulations of particle acceleration in young remnants, together with the public gamma-ray limits on those remnants at the highest energies."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0690"
+title = "Which galaxies fire off the most energetic particles ever seen?"
+question = "The very highest-energy cosmic rays come from outside our galaxy, but magnetic fields bend their paths and hide where they started. Which kinds of galaxy make them?"
+quote = "the question of which galaxies or galaxy types host UHE accelerators remains open"
+paper = "1903.06714"
+where = "Source Identification Beyond the Ankle"
+year = 2019
+cites = 319
+settled_by = "A comparison of public arrival directions with galaxy catalogues that includes up-to-date magnetic field maps and the mix of nuclei."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0691"
+title = "Do the highest-energy cosmic rays get easier or harder to bend with energy?"
+question = "How much magnetic fields bend a cosmic ray depends on its energy divided by its electric charge. As energy goes up, the particles also seem to become heavier nuclei with more charge. Does the ratio still rise, so that arrival directions become more useful, or does it level off?"
+quote = "Another important open question related to mass composition is the evolution of the rigidity"
+paper = "1903.06714"
+where = "Composition at Ultrahigh Energies"
+year = 2019
+cites = 319
+settled_by = "An analysis of public shower-depth data that gives this ratio with energy for each collision model and says where they agree."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0692"
+title = "How far wrong are the energies we give to cosmic rays seen from the ground?"
+question = "Ground detectors see only the shower a cosmic ray makes, and turn its size into an energy using simulations and a guess at the type of particle. Different experiments then disagree. Can the energy scale be fixed without that guess?"
+quote = "the reconstruction of the energy is typically strongly model-dependent"
+paper = "2202.11618"
+where = "Detection Techniques"
+year = 2022
+cites = 14
+settled_by = "A joint calibration of several experiments, for example using the Moon's shadow or satellite data, that brings their energy curves together."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "shower fluctuations are much larger, making it difficult to interpret the data"
