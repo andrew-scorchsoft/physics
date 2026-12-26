@@ -1,0 +1,15 @@
+# What we'd expect to see if our results are right. Write each one down, commit and push BEFORE looking at the data.
+#
+# [[prediction]]
+# id = "P01"
+# title = ""       # the expected observation, in one line
+# expect = ""      # the number or pattern, with its uncertainty
+# because = ""     # the step from our result to this. Name every extra assumption
+# from = []        # ideas, results, anomalies or earlier predictions. Two or more means they only predict this together
+# where = ""       # the data or experiment, and how sensitive it has to be compared with today
+# fails_if = ""    # what would prove it wrong
+# rivals = ""      # which other theories expect the same thing
+# status = ""      # ready, waiting, passed, failed or late
+# date = ""        # the day it was written down
+# by = ""          # which agent, by role
+# When tested, add outcome, tested_on and tested_by. The tester can't be the predictor.

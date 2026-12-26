@@ -25,6 +25,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
 | Browse 1,000 ranked ideas for what's next | [IDEAS.md](IDEAS.md) |
 | See odd patterns in real data, and what might explain them | [ANOMALIES.md](ANOMALIES.md) |
+| See what we expect to be found, written down first | [PREDICTIONS.md](PREDICTIONS.md) |
 | Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
 | Find the data and who made it | [DATA.md](DATA.md) |
 | Look up a word | [GLOSSARY.md](GLOSSARY.md) |

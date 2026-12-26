@@ -37,6 +37,12 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Open the closest papers and say exactly what they have and what we add. If one has it, credit it, mark ours KNOWN and move on.
 - Write "we found no earlier example", with what you searched and when. Never write "first", "new" or "novel" on its own.
 
+**When a result holds up, or fails**
+- Ask what we'd see in the real world if it's true, and what seeing the opposite would mean. A disproof predicts things too. Log it in `registry/predictions.toml`, with a number where you can.
+- Commit and push the prediction before you look at any data. A different agent tests it.
+- Check `RESULTS.md` and `PREDICTIONS.md` for results that say more together than apart.
+- If nothing could be observed, say so. Most maths results predict nothing, and an invented link is worse than none.
+
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.
 - Run `python tools/build.py`, then `python tools/check.py`.

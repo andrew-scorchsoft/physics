@@ -51,8 +51,34 @@ The calculated column of Table I in Itano and others (1, 2, 4, 8, 16 looks) is r
 
 The first run of check 2a failed by a rounding error, because it worked out the constant from a small difference of two large sums. It now uses the traces directly. The identity linking the two is still checked separately.
 
-## 6. Not done
+## 6. Not done at that stage
 
-- No second agent has refereed this.
+- No second agent had refereed this.
 - Best constant for non-Hermitian jumps.
 - Best trade-off when every transition must stay sharp.
+
+## 7. Settling after the referee's report
+
+The settling agent reran the referee's scripts r5 to r8 and worked through each point. r1 to r4 were read, not rerun. In r4's place, a separate weak-watching search was written.
+
+| Referee's point | Decision |
+| --- | --- |
+| "Timed looks cost about ew" isn't the least cost | **Right. Corrected.** Worked out again by hand: the full-strength step has eigenvalues -cos u and 0. Table row, clock column, DEAD-ENDS.md and E4 changed |
+| A brief stop isn't "looking alone" | **Right. Corrected.** The repair with N "go" settings reduces to the same 2 x 2 equations. Checked in verify.py |
+| Kill condition can be met with nothing destroyed | **Right, and strengthened.** The referee's example was NUMERICAL. The tie condition turns out to be a polynomial with fractions as coefficients, which gave an exact example and a proof (Theorem E) |
+| Add levels 0,0,1 and the group of N atoms | **Added.** Both rechecked by hand |
+| The "100 billion" mixes two clocks | **Right. Replaced** by two matched comparisons, 2e7 and 1e13. The old figure assumed that the 118 second clock is slowed at least as much as the Skytree difference |
+| E1's modes can fail when levels coincide | **Right. Proof rewritten** |
+| The averaged budget includes population modes | **Right. Reworded.** The 99.94% figure is now checked in verify.py |
+| Extra papers | **Added.** Opened and the quoted words found in the text, except 1410.3826 (abstract and word search) |
+
+We didn't disagree with any point. One of the referee's figures needs care: "no violation at small e for three different levels" is a search, not a proof. Our own search agrees (worst ratio 1.031 with one, two, three or four jumps) and is labelled NUMERICAL.
+
+**Found while settling**
+- 2506.12679, equation 28, is the exact case that reaches the two-level limit. So the equality case is KNOWN.
+- 1706.08577 is the turning-axis escape, done in the lab.
+- At s^2 = 0.01 and above, Theorem E's example grows a tiny frequency between its two equal levels, because two decay rates merge. The theorem is for small enough s, and verify.py now tests s^2 = 0.003 and 0.001.
+
+**Searched on 2026-12-26 while settling:** anisotropic Bloch relaxation and frequency shift; Zeno dragging, turning axis and stroboscopic locking; Torrey, transient nutation and NMR damping; sums of squared Lindblad frequencies and rates. Nothing found that states Theorems A, B or E. 1704.00826, 2505.24467 and 2611.09540 were word-searched only.
+
+**Proposals.** The T11 proposal was rewritten. Its lower limit, taken over all modes, already follows from Theorem B, so the open part is now stated for clocks whose transitions all differ in frequency.

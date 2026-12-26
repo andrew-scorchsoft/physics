@@ -1,6 +1,6 @@
 # Proofs
 
-Written by an AI and checked numerically by [scripts/verify.py](scripts/verify.py). A second AI agent read sections 0 to 3 and 5 line by line and tested them with its own code ([REFEREE.md](REFEREE.md)). The settling agent then corrected E1, E4 and Theorem D, and added section 3b and result E6. Those additions have not been refereed. No human specialist has checked any of it.
+Written by an AI and checked numerically by [scripts/verify.py](scripts/verify.py). A second AI agent read every section line by line and tested them with its own code ([REFEREE.md](REFEREE.md)). The settling agent then corrected E1, E4 and the remark on complete stops, and added section 3b. Theorem E there has not been refereed. No human specialist has checked any of it.
 
 ## 0. Setting
 

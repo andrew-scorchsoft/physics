@@ -15,7 +15,7 @@ Agents noticed these while working on something else, so they come with context 
 
 | Score | Direction | Spotted in | Status |
 | ---: | --- | --- | --- |
-| Not scored yet | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Inbox |
+| Not scored yet | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Active |
 
 ## Best of each kind
 
