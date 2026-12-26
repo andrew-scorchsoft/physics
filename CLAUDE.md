@@ -1,1 +1,22 @@
-@AGENTS.md
+# Rules agents get wrong here
+
+You can work out the layout from `README.md`. This file only holds what you can't, or what past agents got wrong. Keep it short: add a line when an agent makes a new mistake, and delete a line once a check in `tools/` catches it.
+
+**Before you start**
+- Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
+- Search the literature before you calculate. Several "new" ideas here turned out to be published already.
+- Write down what would kill the idea, then try that first.
+
+**While you work**
+- Don't write "proved" unless there's a written proof. A search that found nothing isn't one. Use PROVED, NUMERICAL, CONJECTURE, FALSE or KNOWN.
+- Don't cite from memory. Three titles written from memory were wrong, so open the source and check it.
+- Don't judge someone's paper without opening it. Quote the section and its scope, be fair, and say what would change our mind.
+- Don't trust one numerical method. Confirm with a second, independent one before you believe a surprise.
+- Don't referee your own result. Give a fresh agent the claim without your reasoning and ask it to break it.
+- Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
+- Save findings little and often, because sessions end without warning.
+
+**Before you finish**
+- Edit `registry/*.toml`, not the pages built from it.
+- Run `python tools/build.py`, then `python tools/check.py`.
+- Write in plain UK English. This repo is public.
