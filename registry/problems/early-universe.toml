@@ -35,9 +35,9 @@ state = "partly"
 state_note = "2304.05426 reviews robust singularity resolution in loop quantum cosmology, and 2405.12296 finds a bounce in three versions of the quantisation. No classification of all allowed quantisations was found."
 looked = "2026-12-26"
 latest = ["2304.05426", "2405.12296"]
-scores = [3, 3, 3, 4, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: numerically evolve a wide family of quantisation choices and classify which bounce."
+scores = [3, 3, 2.5, 4, 3, 3.5, 4]
+scorers = 2
+score_note = "First calculation: evolve the simple model under each family of quantisation choices. \"All allowed quantisations\" is hard to pin down."
 
 [[problem]]
 id = "Q0054"
@@ -266,9 +266,9 @@ state_note = "2602.10178 disputes a claimed joint detection because the tests we
 looked = "2026-12-26"
 context = "Certain violations of statistical isotropy or other anomalies on large scales in the CMB have also been reported"
 latest = ["2602.10178", "2612.10516"]
-scores = [3, 3, 3, 4, 4, 3, 4]
-scorers = 1
-score_note = "First calculation: fix one joint statistic on simulations, then apply it to public Planck polarisation and lensing maps."
+scores = [2.5, 3, 3, 4.5, 4, 3.5, 4]
+scorers = 2
+score_note = "First calculation: fix one joint statistic, then run it on public Planck polarisation and lensing simulations. Noise may leave the answer weak."
 
 [[problem]]
 id = "Q0566"
@@ -803,9 +803,9 @@ state = "open"
 state_note = "We checked all 11 citing papers and searched by keyword. None names a theory behind the solution or rules one out."
 looked = "2026-12-26"
 latest = []
-scores = [2, 3, 4, 2, 4, 4, 2]
-scorers = 1
-score_note = "First calculation: decompose the solution into exchanged particles and check positivity. Negative weights would rule it out."
+scores = [2, 2.5, 3.5, 2, 3.5, 3.5, 2]
+scorers = 2
+score_note = "No obvious candidate theory to test against, and few people have asked. Matching the solution would mostly be guesswork."
 
 [[problem]]
 id = "Q0624"
@@ -1178,9 +1178,9 @@ state = "partly"
 state_note = "2407.05865 shows spin-1, massless and partially massless spin-2 mixtures need wrong-sign terms to interact. 2508.18353 shows spin 2 and depth-0 spin 3 cannot couple unitarily to gravity in four dimensions. Higher spins and dimensions remain open."
 looked = "2026-12-26"
 latest = ["2407.05865", "2508.18353", "1906.03868"]
-scores = [3, 3, 5, 4, 3, 3, 4]
-scorers = 1
-score_note = "Extend the cubic vertex algebra to more spins and test unitarity by exact algebra. Low spins are done."
+scores = [3, 3, 4.5, 4, 3, 3.5, 4]
+scorers = 2
+score_note = "First calculation: list cubic couplings for the next spins and test closure of their algebra. Extends known no-go results step by step."
 
 [[problem]]
 id = "Q1067"

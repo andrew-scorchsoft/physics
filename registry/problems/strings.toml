@@ -38,9 +38,9 @@ state = "open"
 state_note = "2504.19364 builds a perturbatively stable non-supersymmetric string model, but its vacuum has negative energy, so it is not our universe. No realistic, long-lived, controlled example found."
 looked = "2026-12-26"
 latest = ["2504.19364"]
-scores = [4, 1, 3, 5, 4, 2, 4]
-scorers = 1
-score_note = "One of string theory's hardest construction problems; decades of model building haven't managed it."
+scores = [4, 1, 3, 5, 4, 2.5, 3.5]
+scorers = 2
+score_note = "The central model-building goal, but it demands stability, control and realism together, which nobody has managed in decades."
 
 [[problem]]
 id = "Q0074"
@@ -434,8 +434,8 @@ looked = "2026-12-26"
 context = "The solution in this case is to expand around a stable vacuum (global minimum) where"
 latest = ["2603.29926"]
 scores = [3, 1, 4, 4, 4, 2, 3]
-scorers = 1
-score_note = "A famous string field theory problem with no convergent approach."
+scorers = 2
+score_note = "A famous problem where level truncation has been inconclusive for decades. Needs closed string field theory at high order."
 
 [[problem]]
 id = "Q0188"
@@ -452,9 +452,9 @@ state = "partly"
 state_note = "2602.07113 and 2607.15349 classify models whose one-loop vacuum energy vanishes. Cancellation at higher loops is only called possible, and we found no proof or no-go theorem."
 looked = "2026-12-26"
 latest = ["2607.15349", "2602.07113"]
-scores = [4, 2, 4.5, 4.5, 4, 3, 4]
-scorers = 2
-score_note = "A calm vacuum without supersymmetry would reshape string model building, but higher-loop checks are very hard."
+scores = [4, 1.5, 4.5, 4.5, 4, 3, 3.5]
+scorers = 3
+score_note = "Decades of model building have not controlled higher loops. A real answer would matter greatly, but days of computing will not reach it."
 
 [[problem]]
 id = "Q0190"
@@ -1196,9 +1196,9 @@ state_note = "Searched for formulas matching the other corners. 2412.13368 and t
 looked = "2026-12-26"
 latest = ["2412.13368", "2406.03543"]
 flag = "Overlaps with Q0413 and Q0420."
-scores = [3, 3, 4, 3, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: get precise masses and couplings at the next corner and fit them to deformed string formulas by integer-relation search."
+scores = [3, 2.5, 4, 2.5, 3.5, 4.5, 3]
+scorers = 2
+score_note = "Suits formula hunting, but the numerics carry errors, need heavy optimisation, and the corners may have no closed formula."
 
 [[problem]]
 id = "Q0420"
@@ -1396,9 +1396,9 @@ state = "open"
 state_note = "Searched for string or M-theory solutions containing these rescaled spacetimes and found nothing."
 looked = "2026-12-26"
 latest = []
-scores = [3, 3, 5, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: put the rescaled geometry into the ten-dimensional equations with fluxes and look for solutions or an obstruction."
+scores = [2.5, 2.5, 4.5, 1.5, 3.5, 4, 3]
+scorers = 2
+score_note = "One thesis asks for it. An ansatz search is possible, but failure to find a solution would prove little."
 
 [[problem]]
 id = "Q0861"
@@ -1533,9 +1533,9 @@ looked = "2026-12-26"
 context = "the constraints must be satisfied point-by-point throughout the extra dimensions so that the NEC must be violated at every point"
 latest = ["1902.08209", "2406.01690", "2403.09873"]
 flag = "Disputed area"
-scores = [3.5, 2, 4, 4.5, 3, 3, 4]
-scorers = 2
-score_note = "Tests a common shortcut behind claimed de Sitter solutions, but the field is disputed and localised solutions are very hard."
+scores = [3.5, 2, 4, 4.5, 3, 3, 3.5]
+scorers = 3
+score_note = "Decides whether a large class of accelerating string universes is real, but localised solutions are hard and experts dispute the constraints."
 
 [[problem]]
 id = "Q0892"
@@ -1611,9 +1611,9 @@ state = "open"
 state_note = "Searched for the sign of this term in other examples or a general argument, and found nothing."
 looked = "2026-12-26"
 latest = []
-scores = [3, 3, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: evaluate the brane term's sign in a second known supersymmetry-breaking solution. One negative example would answer it."
+scores = [3, 3, 4, 2.5, 2.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: work out the term for branes in another solvable toric geometry. One negative case settles it. Old, thinly checked source."
 
 [[problem]]
 id = "Q0903"
@@ -1633,8 +1633,8 @@ context = "the potential cannot be put in a symmetric form with the techniques u
 latest = ["2309.04026", "2511.04367"]
 flag = "Small numerical job"
 scores = [2, 5, 5, 2, 4.5, 4, 2.5]
-scorers = 2
-score_note = "First calculation: solve the three coupled eigenvalue equations with a spectral method and look for growing modes. One solution only."
+scorers = 3
+score_note = "First calculation: solve the three linked radial equations as an eigenvalue problem. Small, clear and checkable, but concerns one special vacuum."
 
 [[problem]]
 id = "Q0905"
@@ -1651,9 +1651,9 @@ state = "partly"
 state_note = "2203.05559 rules out some four-dimensional cases with extra supersymmetry by assuming the weak gravity conjecture. 2604.26755 proposes three-dimensional candidates with more supersymmetry, not confirmed as full string solutions."
 looked = "2026-12-26"
 latest = ["2203.05559", "2604.26755", "2611.13130"]
-scores = [3.5, 2.5, 3, 4, 4, 3.5, 4]
-scorers = 2
-score_note = "Would show whether low supersymmetry and small hidden dimensions go together. Needs trusted new string solutions or a general proof."
+scores = [3.5, 2.5, 3.5, 3.5, 4, 3.5, 4]
+scorers = 3
+score_note = "Would say whether our universe's features are linked. Low-supersymmetry examples are easy to scan, but a proof needs control nobody has."
 
 [[problem]]
 id = "Q0910"
@@ -2085,9 +2085,9 @@ state_note = "2503.00107 confirms the pattern to the next order in some computab
 looked = "2026-12-26"
 context = "taking into account the large warping associated to decompactifying to a running solution"
 latest = ["2503.00107"]
-scores = [3, 3, 5, 3, 4, 3, 2]
-scorers = 1
-score_note = "Solve the light spectrum numerically on the known warped nine-dimensional background. A failure would break a widely used rule."
+scores = [2.5, 3.5, 5, 3, 4, 3.5, 2]
+scorers = 2
+score_note = "First calculation: solve for light particle masses on the known warped interval and test the rule. Finite, though only one corner."
 
 [[problem]]
 id = "Q1001"

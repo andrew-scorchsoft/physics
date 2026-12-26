@@ -274,9 +274,9 @@ state = "partly"
 state_note = "2605.04142 surveys heterotic models and finds the lightest axion mass near 0.5 neV or above, with a handful of exceptions. We found neither a proof of the ceiling nor a controlled exception."
 looked = "2026-12-26"
 latest = ["2605.04142", "2505.15884"]
-scores = [3, 3, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: volumes and leading corrections for lopsided toric shapes near the ceiling. Would set targets for axion searches."
+scores = [3, 2.5, 3.5, 3, 3, 4, 4]
+scorers = 2
+score_note = "Known model surveys can be extended, but controlling corrections for lopsided shapes is the hard part and has no ready method."
 
 [[problem]]
 id = "Q0359"
@@ -705,8 +705,8 @@ state_note = "2201.02020 and later work find energy functions whose lowest point
 looked = "2026-12-26"
 latest = ["2201.02020", "2304.14437", "2601.09542", "2512.24804", "2611.23381"]
 scores = [3, 2.5, 3.5, 4, 3, 3.5, 3.5]
-scorers = 2
-score_note = "Would replace a fitted number with a prediction. Finding a potential is easy, but deriving it from a specific theory is not."
+scorers = 3
+score_note = "Potentials can be scanned easily, but deriving one from a specific string model that also fits every mass is much harder."
 
 [[problem]]
 id = "Q0909"
@@ -743,9 +743,9 @@ state_note = "2612.12244 shows that, for the simplest case, all four balance con
 looked = "2026-12-26"
 latest = ["2612.12244", "2404.08641"]
 flag = "Six-page December 2026 preprint by the source's author"
-scores = [2, 4.5, 4.5, 1, 3, 5, 4]
-scorers = 2
-score_note = "First calculation: enumerate superalgebra representations and solve the four balance conditions. Few physicists use this approach."
+scores = [2, 4.5, 4.5, 1, 3, 5, 3.5]
+scorers = 3
+score_note = "First calculation: enumerate superalgebra representations and test the four trace conditions. Easy to do, but few physicists use this framework."
 
 [[problem]]
 id = "Q0914"

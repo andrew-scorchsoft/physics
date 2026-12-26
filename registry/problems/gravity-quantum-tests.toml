@@ -393,9 +393,9 @@ state_note = "2605.12955 derives a decoherence rate for spin-half particles emit
 looked = "2026-12-26"
 context = "their gravitational interactions do not involve derivatives of the metric"
 latest = ["2605.12955"]
-scores = [3, 3, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: derive the noise equation for a Dirac field in weak gravity and take the slow limit."
+scores = [2.5, 3, 4, 2.5, 3, 3.5, 3.5]
+scorers = 2
+score_note = "First calculation: trace out weak gravitational noise for a Dirac field and check the slow limit. Effects are unmeasurably small."
 
 [[problem]]
 id = "Q0935"
@@ -489,9 +489,9 @@ state = "partly"
 state_note = "2512.17789 renormalises stress-energy fluctuations and gives a criterion that some squeezed states fail. 2605.24103 proposes a test where the shortcut breaks. Neither proves a bound on the error against full quantum gravity."
 looked = "2026-12-26"
 latest = ["2512.17789", "2605.24103", "2509.02051"]
-scores = [3, 3, 3, 4, 3, 3, 4]
-scorers = 1
-score_note = "Compare average-sourced and fully quantum evolution in a linearised model for several states. The general error bound is harder."
+scores = [3, 3, 3, 3, 3, 3, 4]
+scorers = 2
+score_note = "First calculation: compare mean-field gravity with a full treatment in a solvable model across squeezed and superposed states."
 
 [[problem]]
 id = "Q0940"
@@ -528,9 +528,9 @@ state = "open"
 state_note = "No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only."
 looked = "2026-12-26"
 latest = ["2511.02683", "2401.14342", "2612.39828"]
-scores = [3.5, 3, 3, 4, 4, 3.5, 4]
-scorers = 2
-score_note = "First calculation: redo the two-mass phase with corrected propagators from several quantum gravity proposals. Differences are probably tiny."
+scores = [3.5, 3, 3, 4, 4, 3.5, 3.5]
+scorers = 3
+score_note = "First calculation: put each theory's weak-field potential into the two-mass setup. Differences will probably be far too small to see."
 
 [[problem]]
 id = "Q0942"

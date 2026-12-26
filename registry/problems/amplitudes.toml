@@ -730,9 +730,9 @@ state_note = "Searched pion bootstrap papers. 2605.21582 adds tighter limits on 
 looked = "2026-12-26"
 context_after = "it would be interesting to examine whether flattening also occurs in the pion bootstrap or for abelian scalar models"
 latest = ["2605.21582", "2606.14676"]
-scores = [3, 4, 3, 2, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: small semidefinite programs for pion-like scattering, measuring how the allowed region's thickness shrinks with order."
+scores = [2.5, 4, 3.5, 2, 4, 4, 3.5]
+scorers = 2
+score_note = "First calculation: solve the pion dispersion bounds as linear programmes at rising order and measure the region's thickness."
 
 [[problem]]
 id = "Q0439"
@@ -750,9 +750,9 @@ state_note = "Searched positivity and large-N bootstrap work on photon couplings
 looked = "2026-12-26"
 context = "for the question of whether the Higgs is composite or not"
 latest = ["2612.41357"]
-scores = [2, 3, 4, 2, 4, 4, 3]
-scorers = 1
-score_note = "First calculation: numerical positivity bounds on pion-photon amplitudes, looking for an extremal one with an unsuppressed coupling."
+scores = [2, 3, 4, 2.5, 4, 4, 3]
+scorers = 2
+score_note = "First calculation: write dispersion relations for photon and scalar scattering, then search for an unsuppressed example. Useful but indirect."
 
 [[problem]]
 id = "Q0519"
@@ -930,9 +930,9 @@ state_note = "2603.04485 uses large-level multipositivity bounds to forbid the s
 looked = "2026-12-26"
 context = "regardless of the enhanced degeneracy of this model, and offers further evidence for the rigidity of string theory"
 latest = ["2603.04485", "2505.05553", "2612.00152", "2610.02124"]
-scores = [3, 3, 5, 3, 3, 4, 4]
-scorers = 1
-score_note = "Push the multipositivity matrices to higher mass levels with exact algebra. A proof at all levels is less certain."
+scores = [3, 3.5, 4.5, 3, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: extend the published matrix conditions to higher mass levels with exact algebra. Finite, though it covers one family of rivals."
 race = true
 
 [[problem]]
@@ -1031,9 +1031,9 @@ state_note = "Searched Einstein-Maxwell with double copy, colour-kinematics dual
 looked = "2026-12-26"
 latest = ["2608.23686", "2210.12800", "1907.07857"]
 flag = "Moderate confidence: 1907.07857 expands Einstein-Maxwell tree amplitudes into simpler ones, so read it closely before starting."
-scores = [3, 3, 5, 3, 4, 4, 3]
-scorers = 1
-score_note = "Try factorising low-point pure Einstein-Maxwell amplitudes into two numerators and seek an obstruction. Finite linear algebra at five or six points."
+scores = [3, 3, 4.5, 3, 4, 4.5, 3.5]
+scorers = 2
+score_note = "First calculation: test at four, five and six particles whether any pair of factors reproduces the amplitudes. Check earlier expansions first."
 
 [[problem]]
 id = "Q1030"

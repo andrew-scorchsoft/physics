@@ -7,7 +7,7 @@
 <a id="q0102"></a>
 ### Q0102 · Do holographic entropy rules still apply when spacetime is changing?
 
-**70 out of 100 · rank 46 · Partly solved · Not started · Others may be racing for it**
+**70 out of 100 · rank 45 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** For spacetimes that do not change in time, a large set of inequalities limits how different regions can be entangled. The proofs do not carry over to changing spacetimes such as a forming black hole. Do all the same inequalities hold there?
 - **In the authors' words:** "a rigorous proof of all holographic entropy inequalities in a general bulk spacetime without any topological or geometrical restrictions remains an open question" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Conclusion and discussion.
@@ -45,7 +45,7 @@
 <a id="q0098"></a>
 ### Q0098 · Can entanglement across time be defined and measured in a chain of spins?
 
-**67 out of 100 · rank 107 · Partly solved · Not started**
+**67 out of 100 · rank 98 · Partly solved · Not started**
 
 - **The question:** Entanglement across time has been defined by rotating a region of space into a region of time in smooth theories. Real materials are made of discrete parts with no exact light cone. Does the definition survive in a chain of quantum spins, and does it match other proposals?
 - **In the authors' words:** "study the analytic continuation pursued in the present paper from the perspective of quantum many-body systems" [2507.17847](https://arxiv.org/abs/2507.17847) (2025), Outlook.
@@ -57,7 +57,7 @@
 <a id="q0127"></a>
 ### Q0127 · Does a solvable quantum model confirm the entropy rule for expanding universes?
 
-**66 out of 100 · rank 130 · Still open · Not started**
+**66 out of 100 · rank 122 · Still open · Not started**
 
 - **The question:** A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?
 - **In the authors' words:** "compute the entropies of subsystems in this double-scaling limit of the SYK model" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Preference for the bilayer over the monolayer proposal.
@@ -69,7 +69,7 @@
 <a id="q0108"></a>
 ### Q0108 · What are all the entropy rules for six regions in a holographic universe?
 
-**66 out of 100 · rank 175 · Partly solved · Not started · Others may be racing for it**
+**66 out of 100 · rank 167 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** In spaces with a gravity twin, the entanglement entropies of several regions obey extra inequalities. All are known for up to five regions. For six regions, 1877 new independent ones have been found by computer search. Is that the full list, and what is the pattern for any number?
 - **In the authors' words:** "A complete characterization of the HEC for six(and higher)-regions remains an open problem" [2408.04741](https://arxiv.org/abs/2408.04741) (2024), Introduction.
@@ -83,7 +83,7 @@
 <a id="q0101"></a>
 ### Q0101 · How much can six regions share at once in a holographic universe?
 
-**65 out of 100 · rank 210 · Still open · Not started**
+**65 out of 100 · rank 198 · Still open · Not started**
 
 - **The question:** Six-party information measures correlation shared by six regions together, after taking out all smaller groupings. With five of the regions fixed, the sixth can be chosen to make it as large as possible in a holographic theory. Is there an exact general limit?
 - **In the authors' words:** "we do not know its exact general upper bound except in some special" ... "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration" [2505.11059](https://arxiv.org/abs/2505.11059) (2025), Entanglement wedge connectivity in upper bound configurations.
@@ -95,7 +95,7 @@
 <a id="q0840"></a>
 ### Q0840 · How sharp can a scanning light microscope get before quantum physics stops it?
 
-**64 out of 100 · rank 265 · Still open · Not started**
+**64 out of 100 · rank 258 · Still open · Not started**
 
 - **The question:** Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?
 - **In the authors' words:** "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example." ... "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions." [2607.21524](https://arxiv.org/abs/2607.21524) (2026), sec_confocal.
@@ -104,18 +104,6 @@
 - **Scores:** step towards unification 1, chance of real progress by ai agents 4.5, clear finish line 4.5, do physicists want it? 1.5, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: quantum Fisher information for a scanned Gaussian beam. Quick, but it has nothing to do with unification.
 - **Later papers opened:** [2101.03649](https://arxiv.org/abs/2101.03649), [2508.01026](https://arxiv.org/abs/2508.01026)
 - **Note from the check:** Not a unification problem; a short, well-defined calculation.
-
-<a id="q0715"></a>
-### Q0715 · Does the type of a topological theory limit which quantum gates it allows?
-
-**62 out of 100 · rank 335 · Still open · Not started**
-
-- **The question:** Quantum gates are ranked in levels by how hard they are to run and protect from errors. In simple topological gauge theories, a number that labels the theory seems to decide which level it can reach. What is the exact rule?
-- **In the authors' words:** "the cohomological data of the topological action constrains the level of the Clifford hierarchy accessible to the theory, an observation that would be interesting to make precise" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
-- **What would settle it:** A theorem linking the label of each theory to the highest level of gate it can produce.
-- **Is it still open?** Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: classify gate levels for small finite groups and twists and fit a rule.
-- **Later papers opened:** [2511.02900](https://arxiv.org/abs/2511.02900), [2604.14271](https://arxiv.org/abs/2604.14271)
 
 <a id="q0979"></a>
 ### Q0979 · Can nearly calm quantum states hide how entangled they are?
@@ -129,10 +117,22 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. Links complexity and holography. Known constructions use huge energy, and a low-energy version needs a new idea.
 - **Later papers opened:** [2411.04978](https://arxiv.org/abs/2411.04978)
 
+<a id="q0725"></a>
+### Q0725 · Can every noisy quantum process be split evenly into simple ones?
+
+**60 out of 100 · rank 473 · Partly solved · Not started · Others may be racing for it**
+
+- **The question:** A quantum channel describes how noise changes a state. The Audenaert-Ruskai conjecture says that any channel with a d-level output is an equal mixture of d channels, each needing at most d basic operations. It's known to be true for two-level outputs.
+- **In the authors' words:** "We conjecture that this result extends to arbitrary CPT maps." [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Extreme points of CPT maps.
+- **What would settle it:** A proof for all output dimensions, or a channel that can't be split this way.
+- **Is it still open?** 2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint. Looked on 2026-12-26.
+- **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2.5, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 3. First calculation: search numerically for a four-level channel that resists the split. Clean, but far from gravity or unification.
+- **Later papers opened:** [2607.23066](https://arxiv.org/abs/2607.23066)
+
 <a id="q0105"></a>
 ### Q0105 · Which energy condition on spacetime matches the basic inequality of quantum entropy?
 
-**59 out of 100 · rank 485 · Partly solved · Not started**
+**59 out of 100 · rank 482 · Partly solved · Not started**
 
 - **The question:** Strong subadditivity is a law obeyed by all quantum entropies. In three-dimensional holographic space, its version for tiny regions looks like a rule that energy seen by light rays is positive. That link fails in higher dimensions. What takes its place?
 - **In the authors' words:** "ascertain what is the connection between the infinitesimal form of strong subadditivity encoded in the entanglement density and constraints on geometry" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
@@ -145,7 +145,7 @@
 <a id="q0769"></a>
 ### Q0769 · Is contextuality the ingredient that makes qubit computers fast?
 
-**59 out of 100 · rank 517 · Still open · Not started**
+**59 out of 100 · rank 514 · Still open · Not started**
 
 - **The question:** For quantum systems with an odd prime number of levels, being useful for computing goes hand in hand with contextuality, where results depend on what else is measured. For ordinary qubits the link breaks, because even easy operations show contextuality. Is there a refined version that singles out the useful cases?
 - **In the authors' words:** "it is a pressing open question whether a suitable operationally-motivated refinement or quantification of contextuality can align more precisely with the potential to provide a quantum speed-up" [1401.4174](https://arxiv.org/abs/1401.4174) (2014), Abstract or front matter.
@@ -155,22 +155,22 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 1, clear finish line 4, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. Hard computing foundations question with many failed refinements; little tie to gravity.
 - **Later papers opened:** [2612.13818](https://arxiv.org/abs/2612.13818), [2611.34872](https://arxiv.org/abs/2611.34872)
 
-<a id="q0725"></a>
-### Q0725 · Can every noisy quantum process be split evenly into simple ones?
+<a id="q0715"></a>
+### Q0715 · Does the type of a topological theory limit which quantum gates it allows?
 
-**59 out of 100 · rank 521 · Partly solved · Not started · Others may be racing for it**
+**59 out of 100 · rank 515 · Still open · Not started · Others may be racing for it**
 
-- **The question:** A quantum channel describes how noise changes a state. The Audenaert-Ruskai conjecture says that any channel with a d-level output is an equal mixture of d channels, each needing at most d basic operations. It's known to be true for two-level outputs.
-- **In the authors' words:** "We conjecture that this result extends to arbitrary CPT maps." [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Extreme points of CPT maps.
-- **What would settle it:** A proof for all output dimensions, or a channel that can't be split this way.
-- **Is it still open?** 2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint. Looked on 2026-12-26.
-- **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 2. First calculation: numerical search for channels in dimension three or four that resist equal-mixture decomposition.
-- **Later papers opened:** [2607.23066](https://arxiv.org/abs/2607.23066)
+- **The question:** Quantum gates are ranked in levels by how hard they are to run and protect from errors. In simple topological gauge theories, a number that labels the theory seems to decide which level it can reach. What is the exact rule?
+- **In the authors' words:** "the cohomological data of the topological action constrains the level of the Clifford hierarchy accessible to the theory, an observation that would be interesting to make precise" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Discussion.
+- **What would settle it:** A theorem linking the label of each theory to the highest level of gate it can produce.
+- **Is it still open?** Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 1.5, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3.5. First calculation: compute gate levels for small twisted gauge theories by label and fit a rule. Clean, but not about gravity.
+- **Later papers opened:** [2511.02900](https://arxiv.org/abs/2511.02900), [2604.14271](https://arxiv.org/abs/2604.14271)
 
 <a id="q0783"></a>
 ### Q0783 · Do standard entanglement measures capture everything about many-party states?
 
-**59 out of 100 · rank 522 · Still open · Not started**
+**59 out of 100 · rank 519 · Still open · Not started**
 
 - **The question:** Entanglement among many parties can be described by quantities that don't change when each party acts alone. The usual ones multiply copies of the state together. Another type, tensor eigenvalues, generalises the eigenvalues of a matrix, so can those be built from the usual ones?
 - **In the authors' words:** "local unitary invariants such as the so-called tensor eigenvalues" ... "We do not know whether it is possible to express those in terms of simple products of" [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Classification of multi-partite entanglement measures.
@@ -182,7 +182,7 @@
 <a id="q0795"></a>
 ### Q0795 · Do all measures of quantum 'magic' fill up in the same universal way?
 
-**59 out of 100 · rank 523 · Partly solved · Not started**
+**59 out of 100 · rank 520 · Partly solved · Not started**
 
 - **The question:** Magic is the ingredient that makes a quantum state hard to simulate. As random hard gates are added to an easy circuit, one family member of a set of magic measures is proved to saturate along a universal curve. Do all the others?
 - **In the authors' words:** "strong indications of universality numerically for" ... "We believe universality holds for all" [2406.04190](https://arxiv.org/abs/2406.04190) (2024), Discussion.
@@ -194,7 +194,7 @@
 <a id="q0841"></a>
 ### Q0841 · Can four-dimensional black hole charges be read as a mixed quantum state?
 
-**58 out of 100 · rank 567 · Still open · Not started**
+**58 out of 100 · rank 563 · Still open · Not started**
 
 - **The question:** The formulas for some string theory black holes match formulas for entangled quantum bits. In five dimensions the black hole's charges can be read as a density matrix, which describes a mixed quantum state, and that removes some oddities of the original match. Is there a similar reading for four-dimensional black holes?
 - **In the authors' words:** "black hole charges are described by the Freudenthal triple system" ... "Unfortunately, we do not know how to proceed with the new interpretation" [0809.4685](https://arxiv.org/abs/0809.4685) (2008), D=4 and Freudenthal triples M.
@@ -206,7 +206,7 @@
 <a id="q0789"></a>
 ### Q0789 · How quickly do ordinary random quantum circuits become fully scrambled?
 
-**58 out of 100 · rank 573 · Partly solved · Not started · Others may be racing for it**
+**58 out of 100 · rank 569 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** Random gates laid out like brickwork soon look like a perfectly random operation. Special layouts are proved to do this in a time that grows only with the logarithm of the number of qubits. Does the plain brickwork layout do it just as fast?
 - **In the authors' words:** "Improving the design depth of random quantum circuits in a standard brickwork layout to the same near optimal scaling is currently an open problem." [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Linear growth of approximate circuit complexity.
@@ -218,7 +218,7 @@
 <a id="q0100"></a>
 ### Q0100 · Can one class of checks be dropped when testing holographic entropy rules?
 
-**57 out of 100 · rank 603 · Partly solved · Not started · Others may be racing for it**
+**57 out of 100 · rank 599 · Partly solved · Not started · Others may be racing for it**
 
 - **The question:** A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?
 - **In the authors' words:** "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant" ... "We leave the proof of this statement for future work" [2403.13283](https://arxiv.org/abs/2403.13283) (2024), Aside: Unphysical H_M Vertices.
@@ -232,7 +232,7 @@
 <a id="q0786"></a>
 ### Q0786 · What are the rules for converting one many-party entangled state into another?
 
-**56 out of 100 · rank 652 · Still open · Not started**
+**56 out of 100 · rank 649 · Still open · Not started**
 
 - **The question:** For two parties, one short list of numbers decides whether local operations and phone calls can turn one pure entangled state into another. For three or more, that list isn't enough. Can the theory of symmetry between copies of a state supply the missing conditions?
 - **In the authors' words:** "it would be central to extend our approach to the multipartite case, where not all entanglement monotones are determined by the spectrum of the reduced states" [2610.37785](https://arxiv.org/abs/2610.37785) (2026), Conclusions.
@@ -244,7 +244,7 @@
 <a id="q0726"></a>
 ### Q0726 · Which numbers fully describe a pair of electrons taken from a crowd?
 
-**56 out of 100 · rank 659 · Still open · Not started**
+**56 out of 100 · rank 656 · Still open · Not started**
 
 - **The question:** The energy of many electrons depends only on the state of a typical pair of them. The rules for which pair states are possible can't depend on how the single-electron states are labelled. What is a smallest complete list of label-free quantities for a pair of identical particles?
 - **In the authors' words:** "we consider only one which may be amenable to quantum information theorists" ... "basis used to write the density matrix, i.e., the solution can be expressed" [0708.1902](https://arxiv.org/abs/0708.1902) (2007), Local invariants for N-representability.
@@ -256,7 +256,7 @@
 <a id="q0723"></a>
 ### Q0723 · Can a quantum computer quickly find hidden symmetries among shuffles?
 
-**56 out of 100 · rank 665 · Still open · Not started**
+**56 out of 100 · rank 662 · Still open · Not started**
 
 - **The question:** Shor's algorithm works by finding a hidden repeating pattern in a simple group of symmetries. Is there a fast quantum algorithm for the same task when the symmetries are all the ways of shuffling n objects? It would also decide quickly whether two networks are the same.
 - **In the authors' words:** "The main open problem in the field is finding an efficient quantum algorithm for the symmetric group" [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), The Quantum Fourier Transform over Z.
@@ -268,7 +268,7 @@
 <a id="q0713"></a>
 ### Q0713 · Which curved shape computes a key three-qubit logic gate?
 
-**55 out of 100 · rank 706 · Still open · Not started**
+**55 out of 100 · rank 703 · Still open · Not started**
 
 - **The question:** A topological theory called SU(2) at level 3 should be able to produce the Toffoli gate by summing over some three-dimensional shape. The shape is argued to exist, at least to any accuracy you like, but nobody has written it down. What is it, and do the unwanted outcomes cancel?
 - **In the authors' words:** "all leakage components throughout the operation must cancel by destructive interference" ... "and identify the details of this leakage cancellation as an open problem" [2604.14271](https://arxiv.org/abs/2604.14271) (2026), Logical Encoding and Structure of the Toffoli Manifold.
@@ -280,7 +280,7 @@
 <a id="q1059"></a>
 ### Q1059 · Can any quantum link that beats Bell's test be turned into a secret code?
 
-**55 out of 100 · rank 708 · Still open · Not started · Others may be racing for it**
+**55 out of 100 · rank 705 · Still open · Not started · Others may be racing for it**
 
 - **The question:** Two people can share a secret key using untrusted devices if their results break Bell's limit. In the standard method, where both announce their settings, some such results are useless. If only one person announces theirs, does every Bell-breaking link give a key?
 - **In the authors' words:** "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime" ... "Whether a secure key can be distilled from all nonlocal correlations using these protocols is an open question that deserves further investigation." [2103.02639](https://arxiv.org/abs/2103.02639) (2021), Abstract or front matter.
@@ -292,7 +292,7 @@
 <a id="q0798"></a>
 ### Q0798 · Does a sudden jump in quantum complexity survive noise?
 
-**54 out of 100 · rank 758 · Partly solved · Not started**
+**54 out of 100 · rank 755 · Partly solved · Not started**
 
 - **The question:** Adding a few hard gates to an easy quantum circuit causes a sharp change in how quickly magic, the ingredient that makes circuits hard to simulate, builds up. That's shown for perfect gates. Is the change still sharp when every gate has errors?
 - **In the authors' words:** "It remains to be seen whether the observed dynamical transition of magic persists under noisy evolution, or if it is qualitatively altered by different error channels" [2506.02127](https://arxiv.org/abs/2506.02127) (2025), Discussion and conclusion.
@@ -304,7 +304,7 @@
 <a id="q0724"></a>
 ### Q0724 · Is there a fast quantum Fourier transform for every finite symmetry group?
 
-**54 out of 100 · rank 763 · Still open · Not started**
+**54 out of 100 · rank 760 · Still open · Not started**
 
 - **The question:** The quantum Fourier transform sorts a state by how it changes under a group of symmetries, and it drives many quantum algorithms. Fast circuits exist for many groups. Does every finite group have one, with a size that grows only polynomially with the number of qubits?
 - **In the authors' words:** "Efficient QFT quantum circuits are not known for all finite groups." [quant-ph/0411037](https://arxiv.org/abs/quant-ph/0411037) (2004), A Note on Probabilistic Algorithms.

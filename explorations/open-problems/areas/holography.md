@@ -20,7 +20,7 @@
 <a id="q0986"></a>
 ### Q0986 · Does a proposed entanglement formula for our kind of universe obey quantum rules?
 
-**70 out of 100 · rank 47 · Still open · Not started**
+**70 out of 100 · rank 46 · Still open · Not started**
 
 - **The question:** Any real entanglement measure must obey an inequality called strong subadditivity. A recent proposal defines entanglement for an observer in an expanding de Sitter universe and passes the cases tried so far. Does it obey the inequality for every pair of regions, including moving ones?
 - **In the authors' words:** "It would be interesting to examine the complete condition of the finite SSA using the proposed holographic entanglement entropy in static patch holography." [2508.14478](https://arxiv.org/abs/2508.14478) (2025), Finite entropy inequalities: bulk causality vs boundary causality.
@@ -44,7 +44,7 @@
 <a id="q0095"></a>
 ### Q0095 · Does a proposed exact match for very curved string universes pass detailed tests?
 
-**68 out of 100 · rank 76 · Partly solved · Not started**
+**68 out of 100 · rank 75 · Partly solved · Not started**
 
 - **The question:** A duality has been proposed between strings in extremely curved three-dimensional space and a deformed set of identical copies of a simple theory. It was built from the list of states. Do interactions between three or more strings also agree?
 - **In the authors' words:** "to be unique given the features of the model that have already been deduced from the bulk analysis" ... "It would be interesting to compute such correlators and test this expectation" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
@@ -57,7 +57,7 @@
 <a id="q0882"></a>
 ### Q0882 · What does 'gravity is the weakest force' mean in a curved, box-like universe?
 
-**67 out of 100 · rank 100 · Partly solved · Not started**
+**67 out of 100 · rank 90 · Partly solved · Not started**
 
 - **The question:** The weak gravity conjecture says some charged particle must repel itself more strongly than gravity pulls it together. In the box-like universes used in holography, several different statements all reduce to this rule when the box is huge. Which one is right, and can the matching quantum theory prove it?
 - **In the authors' words:** "so the proper formulation of the WGC in AdS remains an open problem" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), WGC in asymptotically AdS spacetimes.
@@ -70,7 +70,7 @@
 <a id="q0237"></a>
 ### Q0237 · Do wrapped branes explain every term in the black hole state count?
 
-**67 out of 100 · rank 104 · Partly solved · Not started**
+**67 out of 100 · rank 95 · Partly solved · Not started**
 
 - **The question:** A protected count of states in a well-studied quantum theory grows fast enough to explain black hole entropy. Some of its terms can be sorted by how many branes, or tiny membranes, are wrapped inside the matching string universe. Does that sorting account for the entire count, or are other string objects needed at high charge?
 - **In the authors' words:** "Whether this organizational pattern continues to hold for the complete" ... "for such charges the number (counted with signs) of" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), Introduction.
@@ -82,7 +82,7 @@
 <a id="q0114"></a>
 ### Q0114 · Can one celestial theory handle both spins of graviton at once?
 
-**66 out of 100 · rank 121 · Partly solved · Not started**
+**66 out of 100 · rank 112 · Partly solved · Not started**
 
 - **The question:** Gravitons come in left- and right-handed kinds. In celestial holography each kind alone gives a neat infinite symmetry algebra, called w(1+infinity). Nobody has fitted both into one consistent theory, although real gravity contains both. Can it be done?
 - **In the authors' words:** "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously" ... "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Introduction.
@@ -96,7 +96,7 @@
 <a id="q0121"></a>
 ### Q0121 · Does gravity's newly found infinite symmetry predict anything about gravitons?
 
-**66 out of 100 · rank 122 · Still open · Not started**
+**66 out of 100 · rank 113 · Still open · Not started**
 
 - **The question:** Low-energy gravitons in flat space seem to obey an infinite set of symmetries, called w(1+infinity). A symmetry should tie different measurements together. What does this one say about ordinary gravity, including quantum loops, beyond what is already known?
 - **In the authors' words:** "A similar analysis can be done for gravitons, where the analog of was identified with a" ... "for gravity in AFS remains a fascinating open problem" [2107.02075](https://arxiv.org/abs/2107.02075) (2021), Holographic symmetry algebras.
@@ -109,7 +109,7 @@
 <a id="q0240"></a>
 ### Q0240 · How do you add continuous families of solutions into the black hole count?
 
-**66 out of 100 · rank 136 · Partly solved · Not started**
+**66 out of 100 · rank 128 · Partly solved · Not started**
 
 - **The question:** A state count that matches black holes can be written as a sum over solutions of certain algebraic equations. For three or more colours, some solutions come in continuous families, and the usual formula breaks down for them. What is the right contribution of each family?
 - **In the authors' words:** "to which the Bethe Ansatz formula does not apply as it stands" ... "Their contribution to the index does not vanish, and how to compute it in general is not known" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Introduction and results.
@@ -121,7 +121,7 @@
 <a id="q0272"></a>
 ### Q0272 · What signal would prove that a black hole has a singularity inside?
 
-**66 out of 100 · rank 151 · Still open · Not started**
+**66 out of 100 · rank 142 · Still open · Not started**
 
 - **The question:** Some quantum theories describe a black hole completely from outside. Certain spikes in their signals usually mean there is a singularity inside, but at least one black hole breaks the rule. Is there any outside signal that appears if, and only if, there is a singularity?
 - **In the authors' words:** "The most important question that remains open is what precisely are the unique and unambiguous signatures of the black hole singularities" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Discussion.
@@ -134,7 +134,7 @@
 <a id="q0890"></a>
 ### Q0890 · Is there a true lower limit on how runny a fluid can be?
 
-**66 out of 100 · rank 155 · Still open · Not started**
+**66 out of 100 · rank 146 · Still open · Not started**
 
 - **The question:** Holography once suggested that no fluid can have a ratio of stickiness to entropy below a certain value, but later examples went slightly lower. Rules about energy and black hole entropy seem to give a new, lower floor in some cases. Do they give one for every consistent theory?
 - **In the authors' words:** "it is at least in principle possible to bound" ... "To what extent this can be done generically is still an open question." [1912.11161](https://arxiv.org/abs/1912.11161) (2019), Discussion.
@@ -146,7 +146,7 @@
 <a id="q0083"></a>
 ### Q0083 · Have all the spacetimes that make up a black hole's exact count been found?
 
-**66 out of 100 · rank 159 · Partly solved · Not started**
+**66 out of 100 · rank 151 · Partly solved · Not started**
 
 - **The question:** A protected count of states in the theory dual to M-theory can be written as a sum over many spacetimes, each labelled by a pair of whole numbers. Is the known list complete, and does the full sum give the exact count?
 - **In the authors' words:** "we do not know if this is an exhaustive set of saddles" ... "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on" [2301.00763](https://arxiv.org/abs/2301.00763) (2023), Introduction and summary of results.
@@ -159,7 +159,7 @@
 <a id="q0864"></a>
 ### Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?
 
-**66 out of 100 · rank 173 · Partly solved · Not started**
+**66 out of 100 · rank 165 · Partly solved · Not started**
 
 - **The question:** In holography, each vibration of the hidden dimensions matches a quantity in a quantum theory. New methods give the whole list for very symmetric shapes, but they don't reach famous families such as the ones called Y(p,q). What is the full list for those?
 - **In the authors' words:** "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), Discussion.
@@ -173,7 +173,7 @@
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
 
-**65 out of 100 · rank 179 · Still open · Not started**
+**65 out of 100 · rank 171 · Still open · Not started**
 
 - **The question:** In holography, entropy is found by choosing a surface where the sum of area and quantum entropy is stationary. The entropy of a gravitating region can also be defined from its algebra of observables, meaning the set of things measurable there. What feature of these algebras forces the surface to be the stationary one?
 - **In the authors' words:** "it would be interesting to understand the extremization procedure in terms of some property of these von Neumann algebras" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Holographic applications.
@@ -185,7 +185,7 @@
 <a id="q0128"></a>
 ### Q0128 · Can the entropy rules proposed for de Sitter space be derived from gravity?
 
-**65 out of 100 · rank 184 · Partly solved · Not started**
+**65 out of 100 · rank 176 · Partly solved · Not started**
 
 - **The question:** For saddle-shaped spaces, the rule that entropy equals the area of a surface has been derived by adding up copies of spacetime. For expanding universes, similar rules have been guessed. Can the same method derive them, and does it choose between rival guesses?
 - **In the authors' words:** "from first principles, by studying the replica path integral in this time-dependent cosmological context" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Entropy of two arcs on both screens in  dS_3.
@@ -197,7 +197,7 @@
 <a id="q0103"></a>
 ### Q0103 · What makes a quantum state describe a smooth spacetime?
 
-**65 out of 100 · rank 186 · Still open · Not started**
+**65 out of 100 · rank 178 · Still open · Not started**
 
 - **The question:** Only some states of a holographic theory look like a smooth curved space. Several tests are known that every such state must pass, including special entropy inequalities and few low-energy states. Which set of tests is enough to guarantee a smooth space?
 - **In the authors' words:** "the full set of criteria which are necessary and sufficient for one to trust the geometric description" ... "but it remains to be seen whether this list is sufficient" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Local quenches.
@@ -209,7 +209,7 @@
 <a id="q0280"></a>
 ### Q0280 · Does the 'know as little as possible' rule predict quantum gravity's stranger spacetimes?
 
-**65 out of 100 · rank 188 · Still open · Not started**
+**65 out of 100 · rank 180 · Still open · Not started**
 
 - **The question:** A recent rule says that ordinary gravity follows if you assume a quantum theory is as random as it can be, given what you can measure. It reproduces some wormholes that solve Einstein's equations. Does it also give the right weight to spacetimes that do not solve them, which matter for quantum effects?
 - **In the authors' words:** "It would be interesting to further explore the consequences of this ansatz to off-shell gravitational configurations" [2311.08132](https://arxiv.org/abs/2311.08132) (2023), Discussion.
@@ -218,22 +218,10 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. First calculation: apply the maximum-ignorance weight to the two-boundary wormhole and compare with the exact two- and three-dimensional results.
 - **Later papers opened:** [2311.08132](https://arxiv.org/abs/2311.08132), [2609.31825](https://arxiv.org/abs/2609.31825)
 
-<a id="q0390"></a>
-### Q0390 · What stops the edge theory of flat space from being inconsistent?
-
-**65 out of 100 · rank 190 · Still open · Not started**
-
-- **The question:** In normal conformal theories, demanding that probabilities are positive puts lower limits on certain numbers called scaling dimensions. The theories proposed for the edge of flat space can have negative ones. Is there a matching limit there, and what is it?
-- **In the authors' words:** "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory" ... "whether unitarity imposes any bounds on their scaling dimensions, remains an important open question" [2612.35754](https://arxiv.org/abs/2612.35754) (2026), Discussion.
-- **What would settle it:** A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples.
-- **Is it still open?** Searched for unitarity bounds in Carrollian and flat-space edge theories. The source from this month is the latest paper found that raises it. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 4. First calculation: decompose massive and massless exchange into flat-space edge modes and read off allowed dimensions.
-- **Later papers opened:** [2612.35754](https://arxiv.org/abs/2612.35754)
-
 <a id="q0232"></a>
 ### Q0232 · Do black holes always make distant signals as weak as they can be?
 
-**65 out of 100 · rank 199 · Still open · Not started**
+**65 out of 100 · rank 188 · Still open · Not started**
 
 - **The question:** The link between measurements at two points seems to be weakest when a given amount of energy sits in a black hole, compared with other arrangements of the same energy. Is that a general law? If so, what principle forces it?
 - **In the authors' words:** "It would be interesting to see whether there is a more general principle at play causing two-point functions in a black hole background to have the smallest magnitude possible at fixed energies" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Discussion.
@@ -245,7 +233,7 @@
 <a id="q0076"></a>
 ### Q0076 · Can a protected state count reveal black holes surrounded by orbiting gas?
 
-**65 out of 100 · rank 200 · Partly solved · Not started**
+**65 out of 100 · rank 189 · Partly solved · Not started**
 
 - **The question:** The superconformal index is a count of special states in a gauge theory that can be computed exactly and that also counts black holes. Fast-spinning black holes are thought to become a black hole plus a rotating cloud of gas, called a grey galaxy. Does the index at fixed rotation potential show this change?
 - **In the authors' words:** "It would be highly desirable to see an explicit phase transition in the superconformal index" [2602.05979](https://arxiv.org/abs/2602.05979) (2026), Discussion.
@@ -257,7 +245,7 @@
 <a id="q0949"></a>
 ### Q0949 · Can sphere packing geometry tighten the limit on the lightest black hole?
 
-**65 out of 100 · rank 202 · Still open · Not started · Others may be racing for it**
+**65 out of 100 · rank 190 · Still open · Not started · Others may be racing for it**
 
 - **The question:** In three-dimensional gravity, consistency rules cap the mass of the lightest thing beyond gravitons. A geometric trick improves the matching limit for sphere packing, and computer results suggest a similar gain should exist for gravity. What replaces the trick there?
 - **In the authors' words:** "For the Virasoro bootstrap, we do not know of any analogue of spherical codes or the geometric argument above." [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Discussion.
@@ -269,7 +257,7 @@
 <a id="q0130"></a>
 ### Q0130 · Does an emergent dimension inherit a strict speed limit?
 
-**65 out of 100 · rank 211 · Still open · Not started**
+**65 out of 100 · rank 199 · Still open · Not started**
 
 - **The question:** A recipe can build an extra dimension of space from the correlations of a simple quantum theory. If the original theory has a strict speed of light in several dimensions, does the space it builds have one too, or can signals in it leak outside the light cone?
 - **In the authors' words:** "an open question is whether the emergent bulk also has strict light cone" [2306.16687](https://arxiv.org/abs/2306.16687) (2023), Discussion and Conclusions.
@@ -281,7 +269,7 @@
 <a id="q0082"></a>
 ### Q0082 · Does the edge of flat space have more symmetry than its curved-space parent?
 
-**64 out of 100 · rank 226 · Still open · Not started**
+**64 out of 100 · rank 216 · Still open · Not started**
 
 - **The question:** Flattening curved-space holography gives a boundary theory with one kind of rotation symmetry among its supersymmetries. The flat-space gravity theory has a larger one. Does the boundary theory gain the larger symmetry, going from SO(8) to SU(8) in the main example?
 - **In the authors' words:** "It would be interesting to investigate whether the" ... "in order to make contact with the algebra at the boundary" [2504.10291](https://arxiv.org/abs/2504.10291) (2025), Superconformal Carrollian algebra.
@@ -290,10 +278,22 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 2. First calculation: take the flat limit of known stress-tensor multiplet correlators and test their components for SU(8) relations.
 - **Later papers opened:** [2604.22582](https://arxiv.org/abs/2604.22582), [2603.28269](https://arxiv.org/abs/2603.28269)
 
+<a id="q0390"></a>
+### Q0390 · What stops the edge theory of flat space from being inconsistent?
+
+**64 out of 100 · rank 220 · Still open · Not started**
+
+- **The question:** In normal conformal theories, demanding that probabilities are positive puts lower limits on certain numbers called scaling dimensions. The theories proposed for the edge of flat space can have negative ones. Is there a matching limit there, and what is it?
+- **In the authors' words:** "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory" ... "whether unitarity imposes any bounds on their scaling dimensions, remains an important open question" [2612.35754](https://arxiv.org/abs/2612.35754) (2026), Discussion.
+- **What would settle it:** A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples.
+- **Is it still open?** Searched for unitarity bounds in Carrollian and flat-space edge theories. The source from this month is the latest paper found that raises it. Looked on 2026-12-26.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3.5, do physicists want it? 1.5, how sure are we that it's open? 5, suits ai agents 3.5, worth it even if we fall short 4. First calculation: impose positive norms on massive and massless flat-space states and read off allowed dimensions. Fresh, but raised by one paper.
+- **Later papers opened:** [2612.35754](https://arxiv.org/abs/2612.35754)
+
 <a id="q0933"></a>
 ### Q0933 · Does a quantum model of tiny branes become scale-free at the lowest energies?
 
-**64 out of 100 · rank 243 · Still open · Not started**
+**64 out of 100 · rank 237 · Still open · Not started**
 
 - **The question:** A model made of large matrices describes D0-branes, and is also a leading candidate definition of M-theory. String corrections to gravity suggest that at very low energy the model should look the same at every scale. Does it?
 - **In the authors' words:** "of IR superconformal behaviour in the worldvolume theory on the D0-brane" ... "It would be interesting to find further quantitative evidence for this proposal from the field theory side." [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
@@ -305,7 +305,7 @@
 <a id="q0978"></a>
 ### Q0978 · What do extra infinities in a curved-space string theory mean for its twin?
 
-**64 out of 100 · rank 261 · Partly solved · Not started**
+**64 out of 100 · rank 254 · Partly solved · Not started**
 
 - **The question:** String theory in three-dimensional curved space has a proposed twin in two dimensions. Collision formulas on the string side become infinite at a grid of special energies, but the twin explains only one row of the grid. What produces the rest?
 - **In the authors' words:** "is understood from the dual CFT perspective" ... "it would be interesting to understand the roles that the poles" [2404.07296](https://arxiv.org/abs/2404.07296) (2024), Future directions.
@@ -317,7 +317,7 @@
 <a id="q0166"></a>
 ### Q0166 · Where does the random-looking noise of quantum chaos come from in gravity?
 
-**63 out of 100 · rank 268 · Still open · Not started**
+**63 out of 100 · rank 261 · Still open · Not started**
 
 - **The question:** In simple models, gravity reproduces only the average over many quantum theories. A single chaotic theory also has erratic, noise-like fluctuations on top of that average. What in the gravity description produces the noise for one particular theory?
 - **In the authors' words:** "it is an important open problem to explain where the random noise comes from in the gravitational description" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Introduction.
@@ -329,7 +329,7 @@
 <a id="q0516"></a>
 ### Q0516 · What is the full answer for the second exact probe of holography?
 
-**63 out of 100 · rank 286 · Still open · Not started · Others may be racing for it**
+**63 out of 100 · rank 280 · Still open · Not started · Others may be racing for it**
 
 - **The question:** In the best-understood holographic theory, two averaged quantities can be calculated exactly. The first is known completely, including tiny effects of strings and branes. For the second, only part of the expansion for many colours is understood: what is the whole of it?
 - **In the authors' words:** "Another important open problem is understanding the complete large" ... "non-holomorphic Eisenstein series, we believe that" [2405.10204](https://arxiv.org/abs/2405.10204) (2024), Conclusions.
@@ -341,7 +341,7 @@
 <a id="q0107"></a>
 ### Q0107 · Which strengths of force make a quantum theory turn into gravity?
 
-**62 out of 100 · rank 300 · Still open · Not started**
+**62 out of 100 · rank 294 · Still open · Not started**
 
 - **The question:** A theory with a gravity twin must have few states at low energy and a rapid rise later. This is a statement about its spectrum, not about the dials that define it. For which values of its couplings and particle content does a theory pass this test?
 - **In the authors' words:** "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space" ... "This remains as of this writing an interesting open question" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
@@ -352,7 +352,7 @@
 <a id="q0980"></a>
 ### Q0980 · How do you measure entanglement when gravity has extra curvature terms?
 
-**62 out of 100 · rank 310 · Partly solved · Not started**
+**62 out of 100 · rank 304 · Partly solved · Not started**
 
 - **The question:** In holography, entanglement is the area of a surface in curved space. When the gravity theory has terms with curvature cubed or higher, the area formula gains corrections that can be split up in more than one way, giving different answers. Which way is right?
 - **In the authors' words:** "the determination of the correct splitting remains an open question in the case of cubic and higher curvature gravity" [2303.13711](https://arxiv.org/abs/2303.13711) (2023), Holographic Entanglement Entropy.
@@ -365,7 +365,7 @@
 <a id="q0239"></a>
 ### Q0239 · What does counting high-charge states look like once forces are switched on?
 
-**62 out of 100 · rank 315 · Still open · Not started**
+**62 out of 100 · rank 310 · Still open · Not started**
 
 - **The question:** The best checks of black hole entropy use a count that does not change when forces are switched on. The true count does change. How does the full count of nearly protected states in N=4 Yang-Mills theory behave at large charge when the forces are not zero?
 - **In the authors' words:** "It would be very interesting to study the large charge expansion of the partition function at non-vanishing coupling" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), State-counting at large charges.
@@ -377,7 +377,7 @@
 <a id="q0781"></a>
 ### Q0781 · How do quantum corrections change entanglement shared by three or more regions?
 
-**62 out of 100 · rank 319 · Still open · Not started**
+**62 out of 100 · rank 314 · Still open · Not started**
 
 - **The question:** In holography, entanglement among several regions is given by the smallest web of surfaces stretched through a higher-dimensional space. The authors conjecture that quantum effects are included by minimising the web's area plus the entanglement of matter in the space, at every order. Is that right?
 - **In the authors' words:** "we conjecture a formula that is valid to all orders in" [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Quantum correction.
@@ -389,7 +389,7 @@
 <a id="q0578"></a>
 ### Q0578 · What do the hidden 'skipped' points in a hot quantum system mean?
 
-**62 out of 100 · rank 334 · Still open · Not started**
+**62 out of 100 · rank 333 · Still open · Not started**
 
 - **The question:** In theories with a gravity twin, special values exist where the system's response has no single answer. For energy flow, such points reveal how fast chaos spreads. What do the same points tell us for every other quantity?
 - **In the authors' words:** "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density" ... "This is an interesting and important open question" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Pole-skipping and the complex plane.
@@ -497,10 +497,22 @@
 - **Scores:** step towards unification 5, chance of real progress by ai agents 1, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3. Would settle whether quantum gravity means one theory or an average, but exact wormhole cancellation in string theory is out of reach.
 - **Later papers opened:** [2609.16113](https://arxiv.org/abs/2609.16113), [2611.23392](https://arxiv.org/abs/2611.23392), [2602.15120](https://arxiv.org/abs/2602.15120)
 
+<a id="q0065"></a>
+### Q0065 · How does a hologram describe someone living inside it?
+
+**60 out of 100 · rank 409 · Still open · Not started**
+
+- **The question:** Holography describes a space with gravity using a theory on its boundary. That works well for measurements made from the edge. How does the boundary theory encode what a person inside sees, for example in a closed universe or behind a horizon?
+- **In the authors' words:** "Most notably, it is unclear how to holographically describe the experience of a bulk observer in generic settings" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Lessons for holography.
+- **What would settle it:** A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved.
+- **Is it still open?** Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 2, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3.5. A central question, but there is no agreed definition of an inside observer and no first calculation that would settle it.
+- **Later papers opened:** [2503.09681](https://arxiv.org/abs/2503.09681), [2512.17993](https://arxiv.org/abs/2512.17993)
+
 <a id="q0081"></a>
 ### Q0081 · Can a theory on the edge of flat space produce graviton scattering by itself?
 
-**60 out of 100 · rank 410 · Still open · Not started**
+**60 out of 100 · rank 411 · Still open · Not started**
 
 - **The question:** Taking a known example of holography and flattening the curved space gives graviton scattering in our kind of empty space. It is written in terms of a strange boundary theory where light does not move, called Carrollian. Can that boundary theory be defined and used on its own to calculate the same scattering?
 - **In the authors' words:** "it is still unclear how to obtain the scattering amplitudes of this paper from a 3D Carrollian boundary theory from first principles" [2504.10291](https://arxiv.org/abs/2504.10291) (2025), Conclusion.
@@ -512,7 +524,7 @@
 <a id="q1015"></a>
 ### Q1015 · Can a universe contain nothing but gravity and black holes?
 
-**60 out of 100 · rank 418 · Partly solved · Not started**
+**60 out of 100 · rank 419 · Partly solved · Not started**
 
 - **The question:** The simplest possible quantum gravity would have only gravitons and black holes, in three-dimensional curved space. Its twin would be a two-dimensional quantum theory with a large gap before the first heavy state, and none is known. Does one exist, or do consistency rules forbid it?
 - **In the authors' words:** "these would be theories of 'pure" 3D gravity, consisting only of gravitons and BTZ black holes" ... "It is an open question whether pure gravity exists as a quantum theory" [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Overview of existing bounds.
@@ -524,7 +536,7 @@
 <a id="q0124"></a>
 ### Q0124 · How do you rebuild events inside flat space from data on the sky?
 
-**60 out of 100 · rank 425 · Still open · Not started**
+**60 out of 100 · rank 426 · Still open · Not started**
 
 - **The question:** Celestial holography stores physics in flat spacetime as a theory on a sphere at infinity. In curved-space holography there is a recipe for finding a field at a point inside from data on the edge. What is the recipe here?
 - **In the authors' words:** "The problem of bulk reconstruction from celestial data is largely unsolved" [2608.07568](https://arxiv.org/abs/2608.07568) (2026), Key Results and Open Challenges.
@@ -536,7 +548,7 @@
 <a id="q0241"></a>
 ### Q0241 · What in the quantum theory matches a black hole wrapped in branes?
 
-**60 out of 100 · rank 434 · Still open · Not started**
+**60 out of 100 · rank 435 · Still open · Not started**
 
 - **The question:** In some string universes, branes can sit in a stable cloud around a black hole. The matching quantum theory has a state count that should know about them. Which solutions of its equations describe the cloud?
 - **In the authors' words:** "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole" ... "What these configurations correspond to in the index at fixed chemical potentials, and among the solutions of the BAEs, is not known" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Introduction and results.
@@ -548,7 +560,7 @@
 <a id="q0089"></a>
 ### Q0089 · Can one formula tell how a state's energy changes as the coupling changes?
 
-**60 out of 100 · rank 441 · Still open · Not started**
+**60 out of 100 · rank 442 · Still open · Not started**
 
 - **The question:** For N=4 super Yang-Mills, exact equations give a state's energy at one coupling strength at a time. The rate at which it changes with coupling equals a basic interaction strength. Can that rate be found from the solution at a single coupling?
 - **In the authors' words:** "At present it is not yet known how to compute" ... "for the cusped Wilson line setup this was done in in the ladders limit which we are considering" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), From the QSC to correlators: example.
@@ -560,7 +572,7 @@
 <a id="q0202"></a>
 ### Q0202 · Which membranes explain the exact formulas for complicated Wilson loops?
 
-**60 out of 100 · rank 444 · Still open · Not started**
+**60 out of 100 · rank 445 · Still open · Not started**
 
 - **The question:** Wilson loops track the effect of carrying a charge round a closed path. In the theory dual to M-theory in four curved dimensions, exact formulas are known for many kinds of charge. Which membranes in eleven dimensions reproduce the formulas for the more complicated charges?
 - **In the authors' words:** "Similar expressions for Wilson loops in other representations are available in the literature" ... "explain these results directly from the gravitational theory through a correct embedding of M2-branes" [2505.21633](https://arxiv.org/abs/2505.21633) (2025), Wilson loops.
@@ -569,22 +581,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 5, suits ai agents 3, worth it even if we fall short 3. First calculation: classify supersymmetric membrane embeddings with multiple windings and compare exponents with the exact formulas.
 - **Later papers opened:** [2609.07928](https://arxiv.org/abs/2609.07928), [2511.04596](https://arxiv.org/abs/2511.04596), [2609.14497](https://arxiv.org/abs/2609.14497), [2509.16545](https://arxiv.org/abs/2509.16545)
 
-<a id="q0065"></a>
-### Q0065 · How does a hologram describe someone living inside it?
-
-**59 out of 100 · rank 477 · Still open · Not started**
-
-- **The question:** Holography describes a space with gravity using a theory on its boundary. That works well for measurements made from the edge. How does the boundary theory encode what a person inside sees, for example in a closed universe or behind a horizon?
-- **In the authors' words:** "Most notably, it is unclear how to holographically describe the experience of a bulk observer in generic settings" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Lessons for holography.
-- **What would settle it:** A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved.
-- **Is it still open?** Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found. Looked on 2026-12-26.
-- **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 2, do physicists want it? 5, how sure are we that it's open? 4, suits ai agents 2, worth it even if we fall short 3. Among the deepest holography questions, but rival proposals exist and no test decides between them.
-- **Later papers opened:** [2503.09681](https://arxiv.org/abs/2503.09681), [2512.17993](https://arxiv.org/abs/2512.17993)
-
 <a id="q0126"></a>
 ### Q0126 · What are the quantum bits on the horizons of an expanding universe?
 
-**59 out of 100 · rank 478 · Still open · Not started**
+**59 out of 100 · rank 475 · Still open · Not started**
 
 - **The question:** One proposal says all of de Sitter space is encoded by quantum systems on two screens at the horizons of opposite observers. The size of these systems should match the horizon's area. What are they made of, and what are their laws of motion?
 - **In the authors' words:** "The precise microscopic nature of the theory living on the screens is not known" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Location of the dual holographic system.
@@ -596,7 +596,7 @@
 <a id="q0982"></a>
 ### Q0982 · Does the hologram of flat space have nothing in it in some dimensions?
 
-**59 out of 100 · rank 484 · Still open · Not started**
+**59 out of 100 · rank 481 · Still open · Not started**
 
 - **The question:** A number called the central charge usually counts how much is going on in a quantum theory. For the proposed hologram of flat space, a calculation gives zero whenever the hologram's dimension is a multiple of four, checked up to twenty. Is there really nothing there, or does the count miss something?
 - **In the authors' words:** "at least up to the largest value we checked" ... "This raises the tantalizing question of whether CCFTs with" [2412.09485](https://arxiv.org/abs/2412.09485) (2024), Results for EREs.
@@ -608,7 +608,7 @@
 <a id="q0132"></a>
 ### Q0132 · Is there a practical recipe for the hidden part of a holographic region?
 
-**59 out of 100 · rank 486 · Still open · Not started**
+**59 out of 100 · rank 483 · Still open · Not started**
 
 - **The question:** Part of the edge of a holographic universe encodes a deep region inside, sometimes including the inside of a black hole. Existing recipes prove this but use imaginary time and are hard to apply. Is there an explicit recipe using only real time?
 - **In the authors' words:** "Bulk reconstruction for general entanglement wedges is an interesting open problem in AdS/CFT" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Discussion.
@@ -620,7 +620,7 @@
 <a id="q0227"></a>
 ### Q0227 · Is there only one correct way to blur a quantum theory into smooth gravity?
 
-**59 out of 100 · rank 491 · Partly solved · Not started**
+**59 out of 100 · rank 487 · Partly solved · Not started**
 
 - **The question:** Ordinary gravity seems to match a quantum theory whose fine details have been averaged away. Several ways of averaging have been proposed. Is one of them the correct one, or can different averages give the same gravity?
 - **In the authors' words:** "point out that several open questions remain" ... "is the maximal ignorance prescription the single 'correct" way of ensemble-averaging the boundary theory" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Introduction.
@@ -633,7 +633,7 @@
 <a id="q0112"></a>
 ### Q0112 · Are two rival versions of flat-space holography the same theory in disguise?
 
-**59 out of 100 · rank 504 · Partly solved · Not started**
+**59 out of 100 · rank 501 · Partly solved · Not started**
 
 - **The question:** Celestial holography rewrites physics in flat space as a theory on the sphere of the night sky. One version uses scattering of real particles, and another uses correlations of fields taken to the edge. For massless particles, how do you get the first from the second?
 - **In the authors' words:** "see if the two prescriptions for celestial correlators can be related and how the S-matrix is embedded within celestial correlators" [2301.01810](https://arxiv.org/abs/2301.01810) (2023), Conclusions.
@@ -642,22 +642,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 4, worth it even if we fall short 3. First calculation: apply the published transform to exchange diagrams and keep the dropped soft terms.
 - **Later papers opened:** [2310.02186](https://arxiv.org/abs/2310.02186), [2406.06690](https://arxiv.org/abs/2406.06690), [2410.20296](https://arxiv.org/abs/2410.20296)
 
-<a id="q0096"></a>
-### Q0096 · What causes the tiny effects that ordinary calculations miss in this string duality?
-
-**58 out of 100 · rank 532 · Still open · Not started**
-
-- **The question:** String calculations usually miss effects as small as an exponential of one over the string coupling. In a proposed dual theory made of p copies of a simple system, these would be of size exp(-square root of p). What in the dual theory produces them?
-- **In the authors' words:** "is reproduced by the boundary theory we have proposed, such effects should go like" ... "It would be interesting to understand their origin in this theory" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
-- **What would settle it:** A set of solutions in the copied theory whose size and strength match branes in the string theory.
-- **Is it still open?** Searched for D-brane and instanton effects in the deformed orbifold. 2110.05509 matches D-branes with boundary states at k = 1, but that is a different background. No solutions with the required size were found. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. Non-perturbative saddles in the copied theory could test an exact duality, but no candidate is identified.
-- **Later papers opened:** [2110.05509](https://arxiv.org/abs/2110.05509), [2506.15776](https://arxiv.org/abs/2506.15776)
-
 <a id="q0984"></a>
 ### Q0984 · Can the whole shape of space be read from its edge?
 
-**58 out of 100 · rank 539 · Still open · Not started**
+**58 out of 100 · rank 535 · Still open · Not started**
 
 - **The question:** In holography, sharp signals in the edge theory reveal which points inside can be joined by light. That gives the shape of space up to an overall stretch at each point. How can the missing local scale be found from the edge in general, including when there are extra dimensions?
 - **In the authors' words:** "To completely determine the bulk geometry, one also needs to know the conformal factor." ... "This remains an open problem in general, however it is known how do to this for some special asymptotically AdS spacetimes" [2003.08409](https://arxiv.org/abs/2003.08409) (2020), Introduction.
@@ -669,7 +657,7 @@
 <a id="q0229"></a>
 ### Q0229 · How long does a spread-out cloud take to form a small black hole?
 
-**58 out of 100 · rank 546 · Still open · Not started**
+**58 out of 100 · rank 542 · Still open · Not started**
 
 - **The question:** In a universe with a reflecting boundary, matter spread thinly should eventually clump into a small black hole by chance or by gravity. Nobody has a reliable estimate of how long that takes, or how much of the matter ends up inside. What is the time, as a function of the energy and the strength of gravity?
 - **In the authors' words:** "any high-energy state with an initially diffuse distribution of energy in the bulk suffices" ... "this is not very practical, as we do not know the timescale for black hole formation" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Other ways to create an AdS black hole microstate.
@@ -681,7 +669,7 @@
 <a id="q0273"></a>
 ### Q0273 · Do singularity signals survive in more complicated black holes?
 
-**58 out of 100 · rank 547 · Partly solved · Not started**
+**58 out of 100 · rank 543 · Partly solved · Not started**
 
 - **The question:** For simple black holes, light bouncing off the singularity leaves two sets of marks in the outside theory: real ones and false ones that cancel out. Charged, spinning or less symmetric black holes have a different structure inside. Which marks survive for them?
 - **In the authors' words:** "which are eliminated by the integration over" ... "What precisely is the situation for other, more complicated black holes remains an open, but important question" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Discussion.
@@ -694,7 +682,7 @@
 <a id="q0793"></a>
 ### Q0793 · Does complexity match across a hologram once quantum effects are included?
 
-**58 out of 100 · rank 554 · Still open · Not started**
+**58 out of 100 · rank 549 · Still open · Not started**
 
 - **The question:** In a solvable model, the volume inside a two-dimensional black hole equals the complexity of a matching quantum system. The first quantum correction looks as if it comes from the complexity of fields inside the space. Is that exactly what it is?
 - **In the authors' words:** "the correction exhibits a behavior compatible with the expectations for the spread complexity of bulk quantum fields, but a precise relation remains unknown" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Spread complexity in double-scaled SYK model equals wormhole length.
@@ -706,7 +694,7 @@
 <a id="q0088"></a>
 ### Q0088 · Can the exact solution for particle energies also give their interactions?
 
-**58 out of 100 · rank 556 · Partly solved · Not started**
+**58 out of 100 · rank 551 · Partly solved · Not started**
 
 - **The question:** In the theory N=4 super Yang-Mills with many colours, a set of equations called the quantum spectral curve gives the energy of every state at any coupling strength. The other basic data describe how three states interact. Can the same equations give those too?
 - **In the authors' words:** "A longstanding open problem is to find out whether the QSC can provide a new approach to computing 3-point structure constants in" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), From the QSC to correlators: example.
@@ -720,7 +708,7 @@
 <a id="q0168"></a>
 ### Q0168 · Why does the classical part of a string calculation match gravity's energy exactly?
 
-**57 out of 100 · rank 596 · Still open · Not started**
+**57 out of 100 · rank 592 · Still open · Not started**
 
 - **The question:** For the simplest strings in three-dimensional curved space, the string answer equals the boundary theory's answer if the classical part takes a particular exponential form. That form was checked when the boundary is a doughnut. Is it true for boundaries with any number of holes?
 - **In the authors' words:** "this formula is very close to the partition function of the symmetric orbifold" ... "but we do not know a general argument for this formula" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Full string partition function.
@@ -732,7 +720,7 @@
 <a id="q0136"></a>
 ### Q0136 · Which modified theories of gravity can have a sensible quantum twin?
 
-**56 out of 100 · rank 614 · Still open · Not started**
+**56 out of 100 · rank 611 · Still open · Not started**
 
 - **The question:** Changing Einstein's equations often adds 'ghost' particles, which would give negative probabilities in the twin quantum theory. Some modified theories escape because a change of variables hides the problem. What is the exact condition that separates the healthy theories?
 - **In the authors' words:** "explore the most general requirements for a bulk theory to admit a unitary dual CFT" [1508.00766](https://arxiv.org/abs/1508.00766) (2015), Construction of the most general gravitational model.
@@ -744,7 +732,7 @@
 <a id="q0228"></a>
 ### Q0228 · Why does chaos appear at energies too low for a large black hole?
 
-**56 out of 100 · rank 615 · Partly solved · Not started**
+**56 out of 100 · rank 612 · Partly solved · Not started**
 
 - **The question:** Some quantum theories have an equivalent description as gravity in a box-like universe. Small, unstable black holes in that universe imply that the quantum theory has chaotic states at fairly low energies. What in the quantum theory itself makes those states chaotic?
 - **In the authors' words:** "The existence of chaotic sectors in CFTs for conformal dimensions in the small, unstable black hole range, well below the threshold for large black holes, is mysterious from the CFT point of view" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Introduction.
@@ -757,7 +745,7 @@
 <a id="q0854"></a>
 ### Q0854 · What does gravity's law for small regions say in the hologram's language?
 
-**56 out of 100 · rank 621 · Partly solved · Not started**
+**56 out of 100 · rank 618 · Partly solved · Not started**
 
 - **The question:** In gravity, a small change to a ball-shaped region ties together its edge area, its largest inner volume and the vacuum energy. In the hologram these should be entanglement, something like computational complexity, and the number of basic ingredients. Is there one equation in the quantum theory linking all three?
 - **In the authors' words:** "It would be interesting to find a variational relation in the CFT between these quantities dual to the bulk area, maximal volume, and the thermodynamic volume of the maximal slice." [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Future research directions.
@@ -770,7 +758,7 @@
 <a id="q0991"></a>
 ### Q0991 · Does a family of holographic theories go on forever or loop round?
 
-**56 out of 100 · rank 625 · Still open · Not started**
+**56 out of 100 · rank 622 · Still open · Not started**
 
 - **The question:** Some three-dimensional quantum theories come in families joined by a dial. In one family found from string theory, the gravity picture breaks down as the dial is turned to one end. Does the theory there become simple and free, as a leading conjecture suggests, or is the end only apparent?
 - **In the authors' words:** "so the question whether this conformal manifold is compact or whether it has a free locus remains open" [2312.13370](https://arxiv.org/abs/2312.13370) (2023), Introduction and summary.
@@ -782,7 +770,7 @@
 <a id="q0087"></a>
 ### Q0087 · Why do brane calculations disagree with exact results for large charges?
 
-**56 out of 100 · rank 642 · Partly solved · Not started**
+**56 out of 100 · rank 639 · Partly solved · Not started**
 
 - **The question:** Wilson loops track a charge carried round a closed path. For very large charges they are described by a brane in curved space. The main term agrees with an exact formula, but the first quantum corrections reported so far do not. Which side is missing something?
 - **In the authors' words:** "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry" ... "It would be very interesting to resolve this apparent contradiction" [1608.02963](https://arxiv.org/abs/1608.02963) (2016), Higher representations and D-branes.
@@ -794,7 +782,7 @@
 <a id="q0238"></a>
 ### Q0238 · What are the two families of states behind a black hole's count?
 
-**56 out of 100 · rank 643 · Still open · Not started**
+**56 out of 100 · rank 640 · Still open · Not started**
 
 - **The question:** At large charge, the protected count of states in N=4 Yang-Mills theory is dominated by a pair of mirror-image contributions that match a black hole. The pair suggests that the states split into two groups under a hidden two-valued symmetry. Which actual states are in each group?
 - **In the authors' words:** "they provide two different interpretations of the very same contributions to the index at large charges of order" ... "What are the two groups of 1/16 BPS states that carry charge" [2308.05191](https://arxiv.org/abs/2308.05191) (2023), Introduction.
@@ -806,7 +794,7 @@
 <a id="q0271"></a>
 ### Q0271 · Do false signals of a singularity always come from light bouncing at the centre?
 
-**56 out of 100 · rank 644 · Still open · Not started**
+**56 out of 100 · rank 641 · Still open · Not started**
 
 - **The question:** In theories with a gravity twin, a black hole's singularity can leave marks in measurable signals. Some calculations also show false marks that cancel out in the end, and these seem to match paths that bounce at the centre in a way that real light cannot. Is that always where false marks come from?
 - **In the authors' words:** "It would be interesting to understand whether the phantom points always arise as fictitious singularities corresponding to piecewise null geodesics" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Phantom singularities and k.
@@ -818,7 +806,7 @@
 <a id="q0865"></a>
 ### Q0865 · Why are some unprotected quantities in a strongly coupled theory suspiciously simple?
 
-**56 out of 100 · rank 660 · Still open · Not started**
+**56 out of 100 · rank 657 · Still open · Not started**
 
 - **The question:** In a strongly coupled quantum theory called Leigh-Strassler, some quantities have simple fractional values with no known reason. They may be leftovers of protected quantities that merged as the theory's adjustable forces were changed. Checking needs the matching gravity solutions with the forces changed, and those aren't known.
 - **In the authors' words:** "one has to analyze the operator spectrum along the full LS conformal manifold" ... "this analysis is unfortunately out of reach" [2012.07089](https://arxiv.org/abs/2012.07089) (2020), The full KK spectrum.
@@ -831,7 +819,7 @@
 <a id="q0983"></a>
 ### Q0983 · Do quantum effects make one observer's expanding universe differ from another's?
 
-**55 out of 100 · rank 676 · Still open · Not started**
+**55 out of 100 · rank 673 · Still open · Not started**
 
 - **The question:** A smooth expanding de Sitter universe looks the same to every observer. If each observer's region has a finite number of quantum states, that symmetry can't be exact, so different regions may have different laws of motion. Does averaging over many theories bring the symmetry back?
 - **In the authors' words:** "although the coarse grained spectra must be the same to insure a universal semiclassical limit" ... "it is an interesting conjecture that the symmetry-violation is washed out by some form of ensemble averaging" [2106.03964](https://arxiv.org/abs/2106.03964) (2021), Conclusion.
@@ -843,7 +831,7 @@
 <a id="q0969"></a>
 ### Q0969 · Can you put a finite wall in quantum gravity's hologram in real dimensions?
 
-**55 out of 100 · rank 679 · Still open · Not started**
+**55 out of 100 · rank 676 · Still open · Not started**
 
 - **The question:** In two dimensions, a special change to a quantum theory seems to match cutting off its curved-space twin at a finite wall. In our number of dimensions the same change is defined only when the theory has endlessly many parts, so gravity is classical. Does it make sense at finite size?
 - **In the authors' words:** "Similar ideas have been pursued in other dimensions" ... "it is still an open question how to define the deformation outside the semi-classical large" [2006.01835](https://arxiv.org/abs/2006.01835) (2020), Introduction.
@@ -855,7 +843,7 @@
 <a id="q0110"></a>
 ### Q0110 · Does a junction in a quantum network always lose complexity at low energies?
 
-**55 out of 100 · rank 681 · Partly solved · Not started**
+**55 out of 100 · rank 678 · Partly solved · Not started**
 
 - **The question:** For a quantum system with an edge, a number called g counts the edge's states and always falls as you look at lower energies. Several wires meeting at a node form a network, which also has a gravity description. Is there a matching number for the node that always falls?
 - **In the authors' words:** "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function" ... "Resolving these questions remains a compelling task for future investigations" [2611.32224](https://arxiv.org/abs/2611.32224) (2026), Conclusion.
@@ -868,7 +856,7 @@
 <a id="q0791"></a>
 ### Q0791 · Is there a real speed limit on how fast black holes compute?
 
-**55 out of 100 · rank 698 · Still open · Not started**
+**55 out of 100 · rank 695 · Still open · Not started**
 
 - **The question:** Lloyd's bound says that a system's energy limits how many simple operations it can do per second. Black holes were thought to reach it, but the assumptions behind the bound don't fit their case. What's the correct limit on how fast their complexity grows?
 - **In the authors' words:** "the adaptation of Lloyd's bound to holographic complexity is an open problem" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Time-dependent properties of the holographic proposals.
@@ -880,7 +868,7 @@
 <a id="q0782"></a>
 ### Q0782 · Is there a quantum error-correcting code behind entanglement of three regions?
 
-**54 out of 100 · rank 725 · Still open · Not started**
+**54 out of 100 · rank 722 · Still open · Not started**
 
 - **The question:** Holographic space acts like a code: a point inside can be rebuilt from some regions of the edge and not others. With three regions, a web of surfaces splits the inside into three parts. What kind of code matches that split?
 - **In the authors' words:** "It would be very interesting to find this new notion of multi-partite quantum error correction." [2304.06082](https://arxiv.org/abs/2304.06082) (2023), Application to bulk reconstruction.
@@ -892,7 +880,7 @@
 <a id="q0581"></a>
 ### Q0581 · Why do so many superconductors obey one simple rule, called Homes' law?
 
-**54 out of 100 · rank 730 · Partly solved · Not started**
+**54 out of 100 · rank 727 · Partly solved · Not started**
 
 - **The question:** Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?
 - **In the authors' words:** "There is an interesting open problem regarding holographic superconductors" ... "In high-temperature superconductors and some conventional superconductors, there is a universal property called" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Superconductivity.
@@ -904,7 +892,7 @@
 <a id="q0704"></a>
 ### Q0704 · Can a field without its own equation of motion still carry local energy?
 
-**54 out of 100 · rank 742 · Still open · Not started**
+**54 out of 100 · rank 739 · Still open · Not started**
 
 - **The question:** Generalised free fields appear on the edge of holographic universes when gravity is switched off. They don't interact, yet obey no ordinary wave equation, so it's unclear how much energy sits at each point. When can a local energy be defined on curved spacetime?
 - **In the authors' words:** "it would be interesting to determine under which assumptions on the generalized free field one can define a local quantum stress-energy tensor" [2612.38554](https://arxiv.org/abs/2612.38554) (2026), Generalized free fields.
@@ -916,7 +904,7 @@
 <a id="q0579"></a>
 ### Q0579 · Why do two different kinds of spreading hit the same speed limit?
 
-**54 out of 100 · rank 754 · Still open · Not started**
+**54 out of 100 · rank 751 · Still open · Not started**
 
 - **The question:** In a gravity model of a crystal at low temperature, the crystal's own shifts and its heat spread out at rates tied to chaos by exactly the same number. Is that an accident of the model, or a general rule for strongly interacting matter?
 - **In the authors' words:** "which is the same value as the thermal diffusion in the EXB case" ... "It would be interesting to understand if this is just a coincidence or there is some deeper physics behind" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Bounds on thermal and crystal diffusion.
@@ -928,7 +916,7 @@
 <a id="q0134"></a>
 ### Q0134 · Which operators create particles in three-dimensional flat-space holography?
 
-**53 out of 100 · rank 774 · Partly solved · Not started**
+**53 out of 100 · rank 771 · Partly solved · Not started**
 
 - **The question:** In ordinary two-dimensional scale-free theories, each state is matched by an operator at a point. Real particles in three-dimensional flat space belong to a different kind of symmetry family, called an induced representation, with no such match known. Is there one?
 - **In the authors' words:** "it remains unclear how to populate these representations with operators, as there are no established state-operator correspondences" [2505.20084](https://arxiv.org/abs/2505.20084) (2025), Operator reconstruction.
@@ -942,7 +930,7 @@
 <a id="q0075"></a>
 ### Q0075 · How does gravity encode information in regions that change with time?
 
-**52 out of 100 · rank 800 · Partly solved · Not started**
+**52 out of 100 · rank 797 · Partly solved · Not started**
 
 - **The question:** In holography, a region of space with gravity can hold information about a larger region called its entanglement wedge. This has been derived for general gravitating regions only when nothing changes with time. What is the right derivation in a changing spacetime?
 - **In the authors' words:** "An important direction for future work is the open problem of extending our methods to time-dependent settings" [2506.10064](https://arxiv.org/abs/2506.10064) (2025), Time Dependence.
@@ -951,10 +939,22 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 2, worth it even if we fall short 3. Needs a new path integral derivation. A competing proposal already covers a class of examples.
 - **Later papers opened:** [2609.10684](https://arxiv.org/abs/2609.10684), [2605.28958](https://arxiv.org/abs/2605.28958)
 
+<a id="q0096"></a>
+### Q0096 · What causes the tiny effects that ordinary calculations miss in this string duality?
+
+**52 out of 100 · rank 805 · Still open · Not started**
+
+- **The question:** String calculations usually miss effects as small as an exponential of one over the string coupling. In a proposed dual theory made of p copies of a simple system, these would be of size exp(-square root of p). What in the dual theory produces them?
+- **In the authors' words:** "is reproduced by the boundary theory we have proposed, such effects should go like" ... "It would be interesting to understand their origin in this theory" [2109.00065](https://arxiv.org/abs/2109.00065) (2021), Deviation from holomorphy for general operators.
+- **What would settle it:** A set of solutions in the copied theory whose size and strength match branes in the string theory.
+- **Is it still open?** Searched for D-brane and instanton effects in the deformed orbifold. 2110.05509 matches D-branes with boundary states at k = 1, but that is a different background. No solutions with the required size were found. Looked on 2026-12-26.
+- **Scores:** step towards unification 2.5, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 2.5, how sure are we that it's open? 3.5, suits ai agents 3, worth it even if we fall short 2.5. Needs new non-perturbative solutions in a deformed orbifold theory. No clear starting calculation, and a narrow audience.
+- **Later papers opened:** [2110.05509](https://arxiv.org/abs/2110.05509), [2506.15776](https://arxiv.org/abs/2506.15776)
+
 <a id="q0230"></a>
 ### Q0230 · Does a black hole test found in a simple model survive strong forces?
 
-**52 out of 100 · rank 810 · Still open · Not started**
+**52 out of 100 · rank 809 · Still open · Not started**
 
 - **The question:** In gravity, signals sent between two points are weaker when a black hole is present than when the same energy is held by ordinary hot gas or other states. A toy model without forces shows the same ordering. Does the ordering remain when the particles interact strongly, as they must for the match with gravity to hold?
 - **In the authors' words:** "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free" ... "It would be interesting to see if this hierarchy persists at strong coupling" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Two-point functions.
@@ -966,7 +966,7 @@
 <a id="q0790"></a>
 ### Q0790 · Why is a black hole's growth delayed when you disturb it?
 
-**52 out of 100 · rank 818 · Partly solved · Not started**
+**52 out of 100 · rank 817 · Partly solved · Not started**
 
 - **The question:** A small early disturbance of a black hole delays the growth of its interior, an effect called the switchback. The same delay should appear when you count the steps needed to build a quantum state. Which ways of measuring the length of the shortest path produce it, and why?
 - **In the authors' words:** "a comprehensive picture of the emergence of the switchback effect from the complexity geometry is still lacking and is an open question for future research" [2503.10753](https://arxiv.org/abs/2503.10753) (2025), Constraints on the cost function from expected time dynamics.
@@ -978,7 +978,7 @@
 <a id="q0879"></a>
 ### Q0879 · Is one simple gauge theory secretly a string theory with fewer than ten dimensions?
 
-**52 out of 100 · rank 821 · Still open · Not started**
+**52 out of 100 · rank 820 · Still open · Not started**
 
 - **The question:** Most known holographic pairs involve string theory in ten dimensions. One four-dimensional theory with some supersymmetry has just the right balance of particles to match a gravity theory with fewer dimensions. Does its list of protected quantities fit that idea?
 - **In the authors' words:** "we have a possible candidate for a large" ... "It would be interesting to look into this more closely; a good starting point would be to study the BPS spectrum of this and other related models." [1906.01477](https://arxiv.org/abs/1906.01477) (2019), Abstract or front matter.
@@ -991,7 +991,7 @@
 <a id="q0171"></a>
 ### Q0171 · Does a hot gauge theory's pressure change smoothly from weak to strong coupling?
 
-**52 out of 100 · rank 823 · Partly solved · Not started**
+**52 out of 100 · rank 822 · Partly solved · Not started**
 
 - **The question:** In the theory called N=4 super Yang-Mills, the heat content at very strong coupling is three quarters of its value at zero coupling. Both ends are known, with small corrections. Is there one smooth function of the coupling joining them, and what is it?
 - **In the authors' words:** "that the free energy density takes the form of" ... "actually exists is an important open problem" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), (3+1)-d SYM and precision test of AdS_5/CFT_4 correspondence.

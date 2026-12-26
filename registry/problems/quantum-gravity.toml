@@ -428,8 +428,8 @@ looked = "2026-12-26"
 context = "The question is whether there is a covariant action for the full theory"
 latest = ["2212.04605", "2509.00137", "2512.24960", "2401.15040"]
 scores = [3, 2.5, 3.5, 3.5, 2.5, 3.5, 3.5]
-scorers = 2
-score_note = "Several covariant actions already give some solutions. What remains is a link to loop gravity itself, with no clear first calculation."
+scorers = 3
+score_note = "First calculation: solve backwards for a covariant action giving each static solution. Actions already exist for some, but not from loop gravity."
 
 [[problem]]
 id = "Q0055"
@@ -739,9 +739,9 @@ state = "open"
 state_note = "Searched off-shell strings and string field theory. 2211.16448 uses an off-shell method for black hole entropy at leading order. No general definition that reproduces an exact answer was found."
 looked = "2026-12-26"
 latest = ["2211.16448"]
-scores = [4, 1, 3, 4, 4, 1, 3]
-scorers = 1
-score_note = "Defining strings away from solutions is a deep foundational problem with no first calculation we could finish."
+scores = [4, 1, 2.5, 4, 3.5, 1.5, 3]
+scorers = 2
+score_note = "Deep, but has no agreed framework for spacetimes that are not solutions, and no first calculation that we can name."
 
 [[problem]]
 id = "Q0183"
@@ -1176,9 +1176,9 @@ state_note = "Searched for bootstrap bounds on spectra with gravity in anti-de S
 looked = "2026-12-26"
 context_after = "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity"
 latest = ["2106.10274"]
-scores = [4, 2, 2, 3, 3, 3, 4]
-scorers = 1
-score_note = "Broad programme rather than a question. Numerical bounds with gravity in curved space are still technically hard."
+scores = [3.5, 2, 2, 3, 3, 3, 4]
+scorers = 2
+score_note = "Important programme, but open-ended. Bootstrap numerics at large radius are demanding and there is no single finishing point."
 
 [[problem]]
 id = "Q0499"
@@ -1319,9 +1319,9 @@ state_note = "2406.19355 finds a ghost-free class, but it is equivalent to ordin
 looked = "2026-12-26"
 latest = ["2406.19355", "2609.04448", "2503.18972"]
 flag = "Closely related to Q0541."
-scores = [3, 3, 3, 4, 3, 3, 5]
-scorers = 1
-score_note = "First calculation: Hamiltonian and perturbation analysis of teleparallel Lagrangian classes by computer algebra, checking ghosts and strong coupling."
+scores = [3, 3, 3, 4, 3, 4, 4.5]
+scorers = 2
+score_note = "First calculation: count the moving parts of quadratic and cubic torsion theories around curved backgrounds. Tedious algebra that suits us."
 
 [[problem]]
 id = "Q0543"
@@ -1779,9 +1779,9 @@ looked = "2026-12-26"
 context = "a large integer could be obtained as a product of smaller integers, as in the clockwork scenario"
 latest = ["1709.02392", "1810.05647"]
 flag = "Older than the source; same limit as Q0883"
-scores = [3, 3, 4, 3, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: search tadpole-limited charge matrices in intersecting-brane models for long chains. A limit would remove a loophole for tiny photon masses."
+scores = [3, 3, 3.5, 2.5, 3, 4, 3.5]
+scorers = 2
+score_note = "First calculation: search brane charge matrices under tadpole limits for long chains. A bound in one class is realistic, a general one is not."
 
 [[problem]]
 id = "Q0886"
@@ -2273,9 +2273,9 @@ state_note = "Searched asymptotic causality with polynomial boundedness, Shapiro
 looked = "2026-12-26"
 context = "which demands a positive time delay"
 latest = ["2512.17828"]
-scores = [4, 4, 4, 3, 4, 4, 4]
-scorers = 1
-score_note = "Compute eikonal time delays for simple nonlocal amplitudes and look for one that obeys one rule and breaks the other."
+scores = [3.5, 3.5, 4, 2.5, 4, 4, 4]
+scorers = 2
+score_note = "First calculation: build trial amplitudes with exponential growth and compute their time delays. One explicit counterexample would settle a direction."
 
 [[problem]]
 id = "Q1028"
@@ -2292,9 +2292,9 @@ state = "partly"
 state_note = "2603.10168 computes scalar scattering through gravitons with a cross-section respecting unitarity at high energy. 2602.21285 shows a fixed point alone doesn't bound amplitudes. 2610.29717 still calls unitarity and causality unsettled."
 looked = "2026-12-26"
 latest = ["2603.10168", "2602.21285", "2610.29717"]
-scores = [5, 3, 3, 5, 3, 3, 4]
-scorers = 1
-score_note = "Take published flow results, extract low-energy strengths and compare with causality bounds. Truncation errors limit the conclusion."
+scores = [4.5, 2.5, 3, 5, 3.5, 3, 4]
+scorers = 2
+score_note = "Would make or break a leading rival to strings, but the approximations carry uncontrolled errors that days of computing will not remove."
 
 [[problem]]
 id = "Q1031"
@@ -2332,9 +2332,10 @@ state_note = "1905.01319 proves a state must lie below about c/8.5, so theories 
 looked = "2026-12-26"
 latest = ["1905.01319", "2610.31413", "2609.39930", "1903.06272"]
 flag = "Nearly answered in 2019, weeks after the source, for pure-gravity-like theories."
-scores = [3, 3, 5, 3, 3, 4, 3]
-scorers = 1
-score_note = "Run modular bootstrap for spectra with light states to see if the window can be empty. Pure-gravity-like theories are done."
+scores = [3, 3, 5, 3, 2.5, 4, 3]
+scorers = 2
+score_note = "First calculation: check spectra of known theories with light states for an empty window. Mostly answered for pure gravity."
+race = true
 
 [[problem]]
 id = "Q1040"

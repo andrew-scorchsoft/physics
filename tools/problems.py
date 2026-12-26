@@ -26,7 +26,8 @@ RANK = sorted((p for p in ALL if "scores" in p and p["state"] != "solved"), key=
 DOM = tomllib.loads(f.read_text()).get("domino", []) if (f := ROOT / "registry/dominoes.toml").exists() else []
 PULL = {"settles": 1, "narrows": 0.5, "tool": 0.25}
 BY = {p["id"]: p for p in ALL}
-reach = lambda d: sum(PULL[h["how"]] * total(BY[h["id"]]) for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved") / 100
+# A linked problem counts by how big a step it would be (payoff, turned from 1-5 into 0-1), not by how easy it is.
+reach = lambda d: sum(PULL[h["how"]] * (BY[h["id"]]["scores"][0] - 1) / 4 for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved")
 value = lambda d: reach(d) * d["chance"] / 5
 link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
 arx = lambda a: f"[{a}](https://arxiv.org/abs/{a})"
@@ -57,7 +58,7 @@ def pages():
          "## Top 100\n", "🏁 means other AI teams may already be on it.\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
     doms = sorted(DOM, key=lambda d: (-value(d), d["id"]))
     if doms:
-        o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md)\n", "| Value | The work | Problems it would move | Our chance (1 to 5) |", "| ---: | --- | ---: | ---: |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} |' for d in doms[:15]] + [""]
+        o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md). **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.\n", "| Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked |", "| ---: | --- | ---: | ---: | --- |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} | {d["matters"]} |' for d in doms[:8]] + [""]
     row = lambda k, p: f'| {k} | {total(p)} | {link(p)}{" 🏁" if p.get("race") else ""} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
     moon = sorted((p for p in RANK if s(p, "chance") < 1.5 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
@@ -85,7 +86,7 @@ def pages():
     if doms:
         w = [NOTE.replace("registry/problems/ and problem_rubric.toml", "registry/dominoes.toml") + "# Dominoes: one piece of work, many problems\n", f"What single piece of research would move the most problems at once? [How we work this out](README.md#dominoes). [Back to the list](../../OPEN-PROBLEMS.md)\n"]
         for d in doms:
-            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5**\n', d["work"] + "\n", f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
+            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5**\n', d["work"] + "\n", f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
             w += [f'| {link(BY[h["id"]], "../../")} | {dict(settles="Settle it", narrows="Narrow it", tool="Give a tool")[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
         out[f"{HOME}/DOMINOES.md"] = "\n".join(w)
     out["OPEN-PROBLEMS.md"] = "\n".join(o + [""])

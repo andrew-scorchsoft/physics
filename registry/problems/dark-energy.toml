@@ -273,9 +273,9 @@ state_note = "Flat, stable-looking solutions with ordinary matter on the sheet e
 looked = "2026-12-26"
 context = "It avoids problems with naked bulk singularities, which plagued earlier co-dimension one self-tuning models"
 latest = ["1904.02727", "2003.05767", "1807.09794", "2001.05510", "2203.16322"]
-scores = [3, 3, 3, 4, 3, 4, 3]
-scorers = 1
-score_note = "First calculation: scan bulk potentials for self-tuning solutions that also give normal gravity and expansion."
+scores = [3, 2.5, 3, 4, 3, 3.5, 3]
+scorers = 2
+score_note = "Equations can be scanned numerically, but experts have tried for years and must meet gravity, stability and cosmic history together."
 
 [[problem]]
 id = "Q0534"

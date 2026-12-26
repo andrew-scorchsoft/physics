@@ -7,7 +7,7 @@
 <a id="q0976"></a>
 ### Q0976 · Why does hiding singularities need gravity to be the weakest force?
 
-**75 out of 100 · rank 10 · Still open · Not started**
+**75 out of 100 · rank 8 · Still open · Not started**
 
 - **The question:** Strong electric fields in a curved box can expose a singularity, a point of infinite curvature, to outside view. That is prevented if there is a charged particle light enough that gravity is the weakest force on it, with exactly the same limit. Why should two separate ideas agree so precisely?
 - **In the authors' words:** "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated" [1901.11096](https://arxiv.org/abs/1901.11096) (2019), Introduction and Summary.
@@ -33,7 +33,7 @@
 <a id="q0033"></a>
 ### Q0033 · Does a discrete spacetime give black holes the right entanglement entropy?
 
-**67 out of 100 · rank 102 · Still open · Not started**
+**67 out of 100 · rank 93 · Still open · Not started**
 
 - **The question:** In causal set theory, the entanglement of a quantum field across a boundary can be computed on a random web of points. With a suitable cutoff it follows an area law in simple spacetimes. Does the same method give an area law for a real black hole horizon?
 - **In the authors' words:** "Extending the above calculation to actual black hole spacetimes is an important open problem" ... "simulations for causal sets obtained from sprinklings into 4d de Sitter spacetime show that this double truncation procedure gives the right de Sitter horizon entropy" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), Entanglement entropy.
@@ -45,7 +45,7 @@
 <a id="q0867"></a>
 ### Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?
 
-**67 out of 100 · rank 112 · Still open · Not started**
+**67 out of 100 · rank 103 · Still open · Not started**
 
 - **The question:** Many five-dimensional solutions with several black holes and bubbles can be written with a short list of numbers. To be physical, one quantity must stay positive everywhere, and at present that has to be checked point by point. Can the condition be turned into a direct test on the list of numbers?
 - **In the authors' words:** "must be imposed on the harmonic functions everywhere on their domain" ... "Much like in the asymptotically flat case, it is currently an open problem to reformulate" [2306.09933](https://arxiv.org/abs/2306.09933) (2023), Regularity.
@@ -57,7 +57,7 @@
 <a id="q0251"></a>
 ### Q0251 · Does black hole entropy always grow in theories beyond Einstein's?
 
-**66 out of 100 · rank 115 · Partly solved · Not started**
+**66 out of 100 · rank 106 · Partly solved · Not started**
 
 - **The question:** In Einstein's theory, the total area of horizons never shrinks. Other theories of gravity have a different formula for entropy. While a black hole is changing violently, is there a formula that always grows in those theories too?
 - **In the authors' words:** "the issue of whether this dynamical entropy in general obeys a 'second law" of black hole mechanics remains open" [gr-qc/9403028](https://arxiv.org/abs/gr-qc/9403028) (1994), Abstract or front matter.
@@ -70,7 +70,7 @@
 <a id="q0257"></a>
 ### Q0257 · Can fine-tuned starting conditions make a naked singularity in a string vacuum?
 
-**66 out of 100 · rank 137 · Still open · Not started**
+**66 out of 100 · rank 129 · Still open · Not started**
 
 - **The question:** A naked singularity is a point of infinite curvature that is not hidden inside a black hole. In some string vacua, a test for hidden singularities can fail, though so far this seems to signal only that the vacuum decays. Can finely tuned starting data make a real naked singularity instead?
 - **In the authors' words:** "While we have certainly not proven that naked singularities are impossible, we have rigorously shown that any PI-violating initial data must necessarily include field excursions outside of the basin of the false vacuum" [2611.21722](https://arxiv.org/abs/2611.21722) (2026), What does it mean?.
@@ -81,7 +81,7 @@
 <a id="q0268"></a>
 ### Q0268 · Do waves fade fast enough to break predictability in an expanding universe?
 
-**66 out of 100 · rank 138 · Partly solved · Not started**
+**66 out of 100 · rank 130 · Partly solved · Not started**
 
 - **The question:** In a universe with a cosmological constant, waves outside a black hole fade quickly. If they fade quickly enough, the inner horizon survives and physics loses the power to predict what lies beyond. For round, charged black holes with typical starting data, do they?
 - **In the authors' words:** "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case" ... "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Non-vanishing cosmological constant.
@@ -95,7 +95,7 @@
 <a id="q0934"></a>
 ### Q0934 · Why do string corrections heal some black holes and damage others?
 
-**66 out of 100 · rank 143 · Still open · Not started**
+**66 out of 100 · rank 135 · Still open · Not started**
 
 - **The question:** Small corrections to Einstein's equations seem to give some singular tiny black holes a smooth horizon. For some large, maximally charged black holes, the same kind of correction makes the horizon singular. What decides which happens?
 - **In the authors' words:** "It would be interesting to better understand the mechanisms that make it such that curvature corrections can seemingly both create and smooth out singularities" [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
@@ -107,7 +107,7 @@
 <a id="q0975"></a>
 ### Q0975 · Does the rule for information escaping black holes hold beyond the simplest models?
 
-**66 out of 100 · rank 145 · Partly solved · Not started**
+**66 out of 100 · rank 137 · Partly solved · Not started**
 
 - **The question:** A formula with 'islands' inside a black hole gives the right history for information leaking out. It has been derived by summing over wormholes only in one very simple two-dimensional gravity. Can the same derivation be done in other theories, including ones where space is flat?
 - **In the authors' words:** "It remains an open question how to generalize the derivation for other theories of gravity, including non-JT 2D dilaton theories of gravity" [2111.06912](https://arxiv.org/abs/2111.06912) (2021), Discussion.
@@ -119,7 +119,7 @@
 <a id="q0931"></a>
 ### Q0931 · Does a tiny horizon really form around the simplest point-like branes?
 
-**66 out of 100 · rank 165 · Still open · Not started**
+**66 out of 100 · rank 157 · Still open · Not started**
 
 - **The question:** Einstein's equations give point-like D0-branes a singularity with no horizon. Adding the first string corrections seems to give them a tiny horizon as wide as the distance where gravity breaks down. But there are infinitely many corrections, so why should the first few be enough?
 - **In the authors' words:** "a clear argument why a truncation of the higher derivative terms suffices to capture the existence and parametric dependence of the stretched horizon" ... "It would be interesting to argue for this, for instance by looking for general scaling properties of the higher derivative terms in the type IIA effective action with the dilaton." [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Introduction.
@@ -132,7 +132,7 @@
 <a id="q0885"></a>
 ### Q0885 · Can spinning charged particles stop naked singularities from forming?
 
-**65 out of 100 · rank 193 · Partly solved · Not started**
+**65 out of 100 · rank 183 · Partly solved · Not started**
 
 - **The question:** Strong electric fields in a curved universe could expose a singularity, breaking the rule that singularities stay hidden. This is known to be prevented if there is a spinless particle with enough charge for its mass, just as the weak gravity conjecture demands. Would particles with spin, or matter particles, protect the rule just as well?
 - **In the authors' words:** "whether or not superextremal bosonic fields of nonzero spin similarly prevent violations of cosmic censorship" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Implications for general relativity.
@@ -145,7 +145,7 @@
 <a id="q0197"></a>
 ### Q0197 · What marks a black hole's horizon in its description without gravity?
 
-**64 out of 100 · rank 220 · Partly solved · Not started**
+**64 out of 100 · rank 208 · Partly solved · Not started**
 
 - **The question:** Holography describes a black hole as hot matter in a theory with no gravity. In gravity, the horizon is a clear boundary of no return. What precise property of the hot matter tells you where that boundary is, and whether something has crossed it?
 - **In the authors' words:** "It would be interesting to understand more precisely what the horizon means from the gauge theory point of view" [hep-th/9711200](https://arxiv.org/abs/hep-th/9711200) (1997), Abstract or front matter.
@@ -158,7 +158,7 @@
 <a id="q0966"></a>
 ### Q0966 · Do smooth, horizonless shapes contribute to string theory's count of black hole states?
 
-**64 out of 100 · rank 234 · Still open · Not started**
+**64 out of 100 · rank 226 · Still open · Not started**
 
 - **The question:** A protected count of states can be found in two ways: from gravity, and from strings directly. New gravity solutions for this count include black rings, holes with several centres and shapes with no horizon at all. Which of them match terms in the string count?
 - **In the authors' words:** "It would be valuable to carry out a more precise comparison between the predictions for the gravitational index with asymptotically flat boundary conditions obtained here and computations of the corresponding microscopic index directly in string theory." ... "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral" [2602.13702](https://arxiv.org/abs/2602.13702) (2026), Supersymmetric on-shell action and holography.
@@ -170,7 +170,7 @@
 <a id="q0973"></a>
 ### Q0973 · Can long-distance quantum effects make a black hole's entropy infinite?
 
-**64 out of 100 · rank 235 · Still open · Not started**
+**64 out of 100 · rank 227 · Still open · Not started**
 
 - **The question:** Quantum effects of light particles add long-range terms to the equations of gravity. With the first of these terms, a standard entropy formula gives an infinite answer for an ordinary black hole. Do the next terms cancel the infinity, or are such terms ruled out?
 - **In the authors' words:** "It is still an open question whether similar cubic and higher-order terms in the curvature expansion of the effective action could dramatically change this conclusion" ... "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action" [2303.17621](https://arxiv.org/abs/2303.17621) (2023), Abstract or front matter.
@@ -182,7 +182,7 @@
 <a id="q0193"></a>
 ### Q0193 · Are separate families of energy levels in a supersymmetric black hole model truly independent?
 
-**64 out of 100 · rank 246 · Still open · Not started**
+**64 out of 100 · rank 240 · Still open · Not started**
 
 - **The question:** A solvable model called N=2 SYK behaves like a supersymmetric black hole. Its energy levels split into families labelled by charge. Theory says different families should behave like unrelated random matrices. Does a careful simulation confirm there is no correlation between them?
 - **In the authors' words:** "supports the proposal that the supermultiplets are statistically independent" ... "A more precise verification of this claim in an SYK simulation is an open problem" [2305.19438](https://arxiv.org/abs/2305.19438) (2023), Check By Simulation of =2 SYK.
@@ -191,22 +191,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4.5, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 2.5. First calculation: diagonalise small N=2 SYK models and measure cross-sector spectral correlations. The expected answer is probably right.
 - **Later papers opened:** [2412.06902](https://arxiv.org/abs/2412.06902), [2510.07804](https://arxiv.org/abs/2510.07804)
 
-<a id="q0263"></a>
-### Q0263 · Are a black hole's three families of ringing tones really three?
-
-**64 out of 100 · rank 248 · Partly solved · Not started**
-
-- **The question:** A disturbed black hole in an expanding universe rings with a set of fading tones. Approximate maths finds three families, linked to the universe, to orbiting light and to the horizon, but some seem to merge as the spin and size change. Are they truly separate?
-- **In the authors' words:** "we do not know if these 3 families are distinct or whether e.g. two of them describe the same family that happens to be captured by two distinct analytical analysis" [2203.13830](https://arxiv.org/abs/2203.13830) (2022), Quasinormal mode spectra of equal angular momenta MP-dS.
-- **What would settle it:** A tracking of every tone across the full range of spins, showing how the families join, backed by an exact argument.
-- **Is it still open?** Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 2, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 4. First calculation: track every tone numerically across spin and size and find where families join.
-- **Later papers opened:** [2609.03009](https://arxiv.org/abs/2609.03009), [2205.13072](https://arxiv.org/abs/2205.13072)
-
 <a id="q0164"></a>
 ### Q0164 · Would horizonless stand-ins for real black holes have the same gravitational shape?
 
-**63 out of 100 · rank 273 · Partly solved · Not started**
+**63 out of 100 · rank 266 · Partly solved · Not started**
 
 - **The question:** A black hole's gravitational shape is captured by numbers called multipole moments. For special charged black holes, horizon-free string solutions approach the same numbers. Is this also true for solutions that mimic ordinary Schwarzschild and spinning Kerr black holes?
 - **In the authors' words:** "It is unclear whether the coincidence of the fuzzball multipole moments to those of the black hole in the scaling limit is an artifact of extremal black hole, or is rather a universal feature" ... "construct and such microstate geometries and analyze their multipole moments" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multipole moments, shadows and echoes.
@@ -218,7 +206,7 @@
 <a id="q0888"></a>
 ### Q0888 · Is the lightest black hole for a given charge always perfectly round?
 
-**63 out of 100 · rank 275 · Partly solved · Not started**
+**63 out of 100 · rank 269 · Partly solved · Not started**
 
 - **The question:** Proofs that gravity is the weakest force compare particles with the lightest possible black holes of the same charge. They assume those black holes are perfectly round. With many forces and extra fields present, could a lopsided black hole be lighter?
 - **In the authors' words:** "the black holes we are interested in are spherically symmetric" ... "Whether this holds in general is not established in the literature, to our knowledge." [2401.14449](https://arxiv.org/abs/2401.14449) (2024), Self-repulsiveness vs. superextremality and the WGC.
@@ -232,7 +220,7 @@
 <a id="q0895"></a>
 ### Q0895 · Do certain predicted black holes survive where a hidden shape shrinks to nothing?
 
-**63 out of 100 · rank 290 · Still open · Not started**
+**63 out of 100 · rank 284 · Still open · Not started**
 
 - **The question:** In M-theory, some perfectly balanced charged black holes can be written down only until their centre reaches a place where part of the hidden space collapses, because there a strongly interacting quantum theory takes over and the usual equations fail. A general argument says the black holes still exist, but do they?
 - **In the authors' words:** "BPS black holes should exist throughout the moduli space whenever" ... "Verifying (or refuting) this conclusion through a more careful study of the" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), BPS versus extremal.
@@ -244,7 +232,7 @@
 <a id="q0586"></a>
 ### Q0586 · Could quantum gravity let tiny black holes from the Big Bang live longer?
 
-**62 out of 100 · rank 317 · Still open · Not started**
+**62 out of 100 · rank 312 · Still open · Not started**
 
 - **The question:** Small black holes should evaporate, which rules out the lightest ones as today's dark matter. Quantum gravity or extra dimensions might slow this down. By how much, and would that let black holes lighter than an asteroid be all of the dark matter?
 - **In the authors' words:** "If the process of black hole evaporation is well established theoretically, its existence is not proven observationally" ... "it is still unclear whether quantum gravity effects would affect or not this process" [2310.19857](https://arxiv.org/abs/2310.19857) (2023), Discussion and limitations.
@@ -257,7 +245,7 @@
 <a id="q0235"></a>
 ### Q0235 · Is a dead black hole's light more entangled with gravity waves than expected?
 
-**62 out of 100 · rank 324 · Still open · Not started**
+**62 out of 100 · rank 322 · Still open · Not started**
 
 - **The question:** Suppose a black hole evaporates entirely into light and gravitational waves, and the final state is pure. The light on its own would then look random, and its entropy would equal its entanglement with the gravitational waves. Is that entropy bigger than the entropy the black hole started with?
 - **In the authors' words:** "this might have a (matter-gravity entanglement) entropy greater than that of the freshly formed black hole although whether it does remains an open question still to be investigated" [2206.07445](https://arxiv.org/abs/2206.07445) (2022), Abstract or front matter.
@@ -265,6 +253,18 @@
 - **Is it still open?** The source itself only gives plausibility arguments, and 2305.11723 again says this may possibly be so. We searched for photon and graviton entropy in evaporation and found no calculation. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 4, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 2. First calculation: Page's emission rates. Gravitons carry about a tenth of the entropy, which already caps the entanglement and suggests no.
 - **Later papers opened:** [2305.11723](https://arxiv.org/abs/2305.11723)
+
+<a id="q0263"></a>
+### Q0263 · Are a black hole's three families of ringing tones really three?
+
+**62 out of 100 · rank 338 · Partly solved · Not started**
+
+- **The question:** A disturbed black hole in an expanding universe rings with a set of fading tones. Approximate maths finds three families, linked to the universe, to orbiting light and to the horizon, but some seem to merge as the spin and size change. Are they truly separate?
+- **In the authors' words:** "we do not know if these 3 families are distinct or whether e.g. two of them describe the same family that happens to be captured by two distinct analytical analysis" [2203.13830](https://arxiv.org/abs/2203.13830) (2022), Quasinormal mode spectra of equal angular momenta MP-dS.
+- **What would settle it:** A tracking of every tone across the full range of spins, showing how the families join, backed by an exact argument.
+- **Is it still open?** Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found. Looked on 2026-12-26.
+- **Scores:** step towards unification 1.5, chance of real progress by ai agents 4.5, clear finish line 3.5, do physicists want it? 2, how sure are we that it's open? 2.5, suits ai agents 4, worth it even if we fall short 4. First calculation: continued-fraction tracking of every tone over spin and size. Very doable, but only tidies labels for one black hole family.
+- **Later papers opened:** [2609.03009](https://arxiv.org/abs/2609.03009), [2205.13072](https://arxiv.org/abs/2205.13072)
 
 <a id="q0253"></a>
 ### Q0253 · Can quantum negative energy expose the inside of a realistic spinning black hole?
@@ -330,7 +330,7 @@
 <a id="q0073"></a>
 ### Q0073 · Why does a smooth geometry know how many states a black hole has?
 
-**60 out of 100 · rank 409 · Still open · Not started**
+**60 out of 100 · rank 410 · Still open · Not started**
 
 - **The question:** The Gibbons-Hawking recipe finds black hole entropy by evaluating gravity on a smooth geometry in imaginary time. For some supersymmetric black holes it gives exact whole numbers of states, yet no states are ever listed. Why does it work?
 - **In the authors' words:** "why the Gibbons-Hawking prescription yields an actual count over states is unclear" [2307.13051](https://arxiv.org/abs/2307.13051) (2023), Discussion.
@@ -342,7 +342,7 @@
 <a id="q0258"></a>
 ### Q0258 · Does nature always hide singularities inside black holes?
 
-**60 out of 100 · rank 414 · Still open · Not started**
+**60 out of 100 · rank 415 · Still open · Not started**
 
 - **The question:** Penrose guessed that when matter or gravity collapses into a point of infinite curvature, a horizon hides it from the outside. Finely tuned exceptions are known. Is the guess true for typical starting conditions in Einstein's theory?
 - **In the authors' words:** "The status of the weak cosmic censorship conjecture(s) in any reasonable form is open" [2205.01680](https://arxiv.org/abs/2205.01680) (2022), Cosmic censorship: From Penrose to.
@@ -356,7 +356,7 @@
 <a id="q0170"></a>
 ### Q0170 · Can the holographic theory count the states of an ordinary-sized black hole?
 
-**60 out of 100 · rank 419 · Partly solved · Not started**
+**60 out of 100 · rank 420 · Partly solved · Not started**
 
 - **The question:** In holography, a black hole in curved space is a hot state of a quantum theory without gravity. Calculations work best for large or highly symmetric black holes. Can the same theory give the entropy of one much smaller than the curvature of space, which is nearly like a black hole in flat space?
 - **In the authors' words:** "it would be interesting to compute the entropy of a small Schwarzschild black hole, much smaller than the radius of" [hep-th/9905111](https://arxiv.org/abs/hep-th/9905111) (1999), D-Branes.
@@ -368,7 +368,7 @@
 <a id="q0967"></a>
 ### Q0967 · Does gravity still give exact black hole counts with less supersymmetry?
 
-**60 out of 100 · rank 428 · Partly solved · Not started**
+**60 out of 100 · rank 429 · Partly solved · Not started**
 
 - **The question:** With the most supersymmetry allowed, gravity's sum over spacetimes gives exactly the whole number of black hole states that string theory finds. That needed one ingredient, the measure that weights each spacetime. Does the same measure work when there's less supersymmetry?
 - **In the authors' words:** "will be necessary to reproduce the sum in the Rademacher expansion" ... "it is an open question whether it gets corrections in situation with less supersymmetry" [2209.13602](https://arxiv.org/abs/2209.13602) (2022), The integration measure along the localization locus.
@@ -380,7 +380,7 @@
 <a id="q0269"></a>
 ### Q0269 · Does space really shake chaotically as it approaches a singularity?
 
-**60 out of 100 · rank 431 · Partly solved · Not started**
+**60 out of 100 · rank 432 · Partly solved · Not started**
 
 - **The question:** An old idea says that near a typical singularity each point of space stretches and squeezes in a chaotic sequence, independent of its neighbours. It is proved only for very uniform universes. Does it happen in empty space with no symmetry?
 - **In the authors' words:** "the mathematical confirmation of the mixmaster/BKL heuristics for the Einstein vacuum equations remains an open problem" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Summary and future directions.
@@ -392,7 +392,7 @@
 <a id="q1065"></a>
 ### Q1065 · Is the inner boundary of a real spinning black hole always violent?
 
-**60 out of 100 · rank 433 · Partly solved · Not started**
+**60 out of 100 · rank 434 · Partly solved · Not started**
 
 - **The question:** Inside a slightly disturbed spinning black hole there is an inner horizon, beyond which the future can't be predicted. It's proved that this boundary exists. It should also be singular enough to stop physics continuing past it. Is it, for typical disturbances in empty space?
 - **In the authors' words:** "who proved that the Cauchy horizon of small perturbations of Kerr is always non-empty" ... "Whether this Cauchy horizon is weakly singular or not is still open" [2001.11156](https://arxiv.org/abs/2001.11156) (2020), Introduction.
@@ -405,7 +405,7 @@
 <a id="q0276"></a>
 ### Q0276 · Does a proposed cure for a two-dimensional black hole singularity hold in full?
 
-**60 out of 100 · rank 446 · Partly solved · Not started**
+**60 out of 100 · rank 447 · Partly solved · Not started**
 
 - **The question:** In a solvable two-dimensional model of gravity, quantum effects seem to add an energy barrier that stops space collapsing to a singularity. The barrier was matched to only the first few terms of the exact answer. Can it be built, step by step, to match every term?
 - **In the authors' words:** "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion" ... "Establishing this recursive relation in a precise manner, however, requires additional consistency checks" [2603.00450](https://arxiv.org/abs/2603.00450) (2026), Perturbative expansions of the partition function.
@@ -430,7 +430,7 @@
 <a id="q1049"></a>
 ### Q1049 · Would collapsing matter settle into a black hole with no singularity and no heat?
 
-**60 out of 100 · rank 459 · Still open · Not started**
+**60 out of 100 · rank 458 · Still open · Not started**
 
 - **The question:** One modified theory of gravity gives black holes with a smooth centre and zero temperature. That could avoid the instabilities that trouble other smooth models. Does real collapse end there, and do slow-growing disturbances at the horizon ruin it?
 - **In the authors' words:** "whether extremal regular BHs are the stable endpoint of collapse; (ii) whether they exhibit the Aretakis instability and its possible endpoint" [2508.00686](https://arxiv.org/abs/2508.00686) (2025), Abstract or front matter.
@@ -442,7 +442,7 @@
 <a id="q0330"></a>
 ### Q0330 · Does a simple black hole model stay chaotic when all its vibrations count?
 
-**59 out of 100 · rank 498 · Partly solved · Not started**
+**59 out of 100 · rank 495 · Partly solved · Not started**
 
 - **The question:** The brick wall model puts a mirror just outside a black hole's horizon and lists the allowed energies of a field there. With vibrations that differ only in their spin, the energies show the pattern expected of quantum chaos. Does that survive when vibrations towards and away from the hole are included?
 - **In the authors' words:** "Whether it continues to dominate the spectral correlations once the radial degrees of freedom are properly included is an open question" [2603.23108](https://arxiv.org/abs/2603.23108) (2026), Spectral Correlations vs. Spectral Density.
@@ -454,7 +454,7 @@
 <a id="q0932"></a>
 ### Q0932 · Can a cloud of light particles glow exactly like a tiny black hole?
 
-**59 out of 100 · rank 502 · Still open · Not started**
+**59 out of 100 · rank 499 · Still open · Not started**
 
 - **The question:** The smallest possible black holes have the same entropy as a box filled with all the light kinds of particle in the theory. That suggests such a black hole simply is that collection. Does the collection also give off energy at the right rate and temperature?
 - **In the authors' words:** "it would be interesting to understand if and how this system made out of species could radiate and reproduce the evaporation of the black hole" [2310.04488](https://arxiv.org/abs/2310.04488) (2023), Conclusions.
@@ -466,7 +466,7 @@
 <a id="q0161"></a>
 ### Q0161 · Which exact quantum states match black-hole-like geometries made of many bubbles?
 
-**58 out of 100 · rank 541 · Still open · Not started**
+**58 out of 100 · rank 537 · Still open · Not started**
 
 - **The question:** Some solutions of string theory look like black holes from afar but end in a smooth set of bubbles with no horizon. Each should match one pure state of a two-dimensional quantum theory, the D1-D5 theory. Which states are they?
 - **In the authors' words:** "multi-centered bubbling microstate geometries pose an intriguing, unsolved problem in holography" ... "we currently have no proof of this" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
@@ -478,7 +478,7 @@
 <a id="q0549"></a>
 ### Q0549 · What is the exact shape of an accelerating black hole in five dimensions?
 
-**58 out of 100 · rank 565 · Still open · Not started**
+**58 out of 100 · rank 561 · Still open · Not started**
 
 - **The question:** In four dimensions there is an exact formula for a black hole being pulled along. In five it is missing, and it is the key to describing a black hole stuck to a sheet-like universe such as ours might be. Does an exact formula exist?
 - **In the authors' words:** "Such an accelerated black hole requires knowledge of the AdS C-metric, but this solution is unknown in five dimensions" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), The RS2 model.
@@ -490,7 +490,7 @@
 <a id="q0657"></a>
 ### Q0657 · Does a famous shortcut miss some vibrations of heavy light around spinning black holes?
 
-**58 out of 100 · rank 569 · Still open · Not started**
+**58 out of 100 · rank 565 · Still open · Not started**
 
 - **The question:** Proca fields are like light whose particles have mass. A clever method splits their equations around spinning black holes into easy pieces, but in an anti-de Sitter universe, one with a built-in inward pull, it may miss whole types of vibration. Does it, and which ones?
 - **In the authors' words:** "It is still unclear whether the FKKS method covers all the degrees of freedom, including polarizations and quasinormal modes, of the Proca field" [2112.03282](https://arxiv.org/abs/2112.03282) (2021), Introduction.
@@ -502,7 +502,7 @@
 <a id="q0352"></a>
 ### Q0352 · Are cold black holes wrapped in a Higgs-like field stable?
 
-**57 out of 100 · rank 585 · Still open · Not started**
+**57 out of 100 · rank 581 · Still open · Not started**
 
 - **The question:** Standard black holes have no features beyond mass, spin and charge. In a theory with an upside-down Higgs-like energy, magnetised black holes can wear an extra field, and as they cool to absolute zero they grow an endlessly long throat. Do small disturbances of these black holes die away or grow?
 - **In the authors' words:** "An important direction for future work is to determine the dynamical stability of the hairy black holes through perturbation analysis" [2612.05533](https://arxiv.org/abs/2612.05533) (2026), Discussions.
@@ -513,7 +513,7 @@
 <a id="q0544"></a>
 ### Q0544 · Does smeared-out gravity really have black holes with a singular centre?
 
-**57 out of 100 · rank 590 · Partly solved · Not started**
+**57 out of 100 · rank 586 · Partly solved · Not started**
 
 - **The question:** In nonlocal gravity, interactions are spread over a tiny distance, which should remove infinities. Yet the ordinary singular black hole still solves its equations in empty space. Can any real matter produce it, or is it only a mathematical leftover?
 - **In the authors' words:** "This implies that singular solutions exist in the theory" ... "the issue of whether such black holes are physical or not is still open" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Singularity Problem.
@@ -526,7 +526,7 @@
 <a id="q0010"></a>
 ### Q0010 · Is a horizon's entropy entirely due to quantum entanglement?
 
-**56 out of 100 · rank 610 · Still open · Not started**
+**56 out of 100 · rank 606 · Still open · Not started**
 
 - **The question:** Black hole and cosmic horizons carry an entropy proportional to their area. Quantum fields on either side of a horizon are entangled, which also gives an area law. Does entanglement of all fields account for the whole entropy, with the exact factor of one quarter?
 - **In the authors' words:** "Whether or not the entanglement entropy of all fields in nature turns out to be the full story of horizon entropy remains to be seen" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), Entanglement Entropy.
@@ -538,7 +538,7 @@
 <a id="q0267"></a>
 ### Q0267 · What should predictability inside black holes mean in more than four dimensions?
 
-**56 out of 100 · rank 616 · Still open · Not started**
+**56 out of 100 · rank 613 · Still open · Not started**
 
 - **The question:** In our four dimensions, there is a precise guess about whether general relativity can always predict the future inside black holes. With more dimensions, black holes can be rings, can break up and can be unstable. What is the right version of the guess there, and is it true?
 - **In the authors' words:** "an hypothetical higher-dimensional analogue of Conjecture remains completely open at present" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Strong Cosmic Censorship in higher-dimensional gravity.
@@ -549,7 +549,7 @@
 <a id="q0970"></a>
 ### Q0970 · Does squeezing mass through a small enough hoop always make a black hole?
 
-**56 out of 100 · rank 648 · Still open · Not started**
+**56 out of 100 · rank 645 · Still open · Not started**
 
 - **The question:** The hoop conjecture says a black hole forms whenever enough mass-energy fits inside a small enough ring, whichever way the ring is turned. Many arguments for a smallest possible length depend on it. Can it be stated precisely and proved for any shape of matter?
 - **In the authors' words:** "The Hoop conjecture is unproven, but we know from both analytical and numerical studies that it holds to very good precision." [1203.6191](https://arxiv.org/abs/1203.6191) (2012), The general relativistic Heisenberg microscope.
@@ -563,7 +563,7 @@
 <a id="q0264"></a>
 ### Q0264 · Does a massive field always destroy the inner horizon of a charged black hole?
 
-**56 out of 100 · rank 649 · Still open · Not started**
+**56 out of 100 · rank 646 · Still open · Not started**
 
 - **The question:** General relativity can predict the future only if the inner horizon of a black hole breaks down. For round black holes with a massive field, that depends on how slowly the field fades outside, and the expected rate is proved only when the field does not bend space. Does it hold when it does?
 - **In the authors' words:** "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), The Klein--Gordon equation for massive scalar fields.
@@ -576,7 +576,7 @@
 <a id="q0655"></a>
 ### Q0655 · Can the ringing of a maximally spinning black hole be written without infinities?
 
-**56 out of 100 · rank 656 · Still open · Not started**
+**56 out of 100 · rank 653 · Still open · Not started**
 
 - **The question:** A new method picks coordinates in which a black hole's ringing tones stay finite right up to its edge. It fails when the black hole spins as fast as it can, because the horizon becomes mathematically harsher. Can the method be extended to that case?
 - **In the authors' words:** "Its extension to extremal black holes, which requires deciding how many irregular points the criterion admits, is left to future work" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Parameterized Field Regularization.
@@ -588,7 +588,7 @@
 <a id="q0046"></a>
 ### Q0046 · Which length sets the strength of gravity inside a quantum black hole?
 
-**55 out of 100 · rank 672 · Still open · Not started**
+**55 out of 100 · rank 669 · Still open · Not started**
 
 - **The question:** In asymptotic safety, gravity's strength depends on scale. To build black hole models, people swap that scale for a distance or a curvature, but the choice is not unique and changes the result. Is there a principle that fixes it?
 - **In the authors' words:** "A central open issue is the identification of the RG scale in curved spacetimes, which is not unique and may influence physical predictions" [2510.14552](https://arxiv.org/abs/2510.14552) (2025), Conclusions.
@@ -600,7 +600,7 @@
 <a id="q0972"></a>
 ### Q0972 · Why does counting black hole states still work slightly away from perfect symmetry?
 
-**55 out of 100 · rank 675 · Partly solved · Not started**
+**55 out of 100 · rank 672 · Partly solved · Not started**
 
 - **The question:** Exact counts of black hole states rely on supersymmetry, which holds only for special cold black holes. Yet a simple formula from the matching quantum theory still gives the right heat behaviour a little above that point, where the protection should fail. What protects it?
 - **In the authors' words:** "The more important open problem is why the microscopic description of nearBPS black holes is even possible." [1907.02505](https://arxiv.org/abs/1907.02505) (2019), Summary and Outlook.
@@ -612,7 +612,7 @@
 <a id="q0162"></a>
 ### Q0162 · Can smooth solutions capture the states that hold most of a black hole's entropy?
 
-**55 out of 100 · rank 677 · Partly solved · Not started**
+**55 out of 100 · rank 674 · Partly solved · Not started**
 
 - **The question:** Most of a black hole's states in string theory come from strands joined into very long loops, called twisted sectors. Known horizon-free solutions show the right energy scale but not these states' own vibrations. Can such vibrations be written as solutions of gravity?
 - **In the authors' words:** "A major open problem is how to access coherent twisted-sector excitations of microstate geometries" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Multi-bubbled geometries.
@@ -624,7 +624,7 @@
 <a id="q0262"></a>
 ### Q0262 · Is the future still predictable inside black holes in an expanding universe?
 
-**55 out of 100 · rank 678 · Partly solved · Not started**
+**55 out of 100 · rank 675 · Partly solved · Not started**
 
 - **The question:** In a universe with a cosmological constant, small waves can pass smoothly through the inner horizon of a charged black hole, so the past does not fix what happens beyond. Spinning black holes seem to avoid this. Both results use weak waves that do not bend space, so do they hold in full general relativity?
 - **In the authors' words:** "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes" ... "it remains an open problem to show that these extend to the full nonlinear theory" [2203.13830](https://arxiv.org/abs/2203.13830) (2022), Introduction.
@@ -637,7 +637,7 @@
 <a id="q0270"></a>
 ### Q0270 · What spacetime does a lopsided collapsing shell of light leave behind?
 
-**55 out of 100 · rank 691 · Partly solved · Not started**
+**55 out of 100 · rank 688 · Partly solved · Not started**
 
 - **The question:** A thin shell of light collapsing in empty flat space can be given any shape and any spread of energy. Space stays flat inside, but outside there are gravitational waves and usually a black hole, and no one has the solution unless the shell is perfectly round. What is it?
 - **In the authors' words:** "there are two free functions of two variables which may be specified arbitrarily, characterizing the initial" ... "the solution exterior to the shell is not known" [gr-qc/9710068](https://arxiv.org/abs/gr-qc/9710068) (1997), Failed counterexamples.
@@ -649,7 +649,7 @@
 <a id="q0236"></a>
 ### Q0236 · Can a tiny black hole remnant hold all the information that fell in?
 
-**54 out of 100 · rank 714 · Still open · Not started**
+**54 out of 100 · rank 711 · Still open · Not started**
 
 - **The question:** Perhaps an evaporating black hole stops at a tiny leftover that keeps everything that ever fell in. There would then be endlessly many kinds of leftover, and simple estimates say they would pour out of every energetic event. Is there a consistent theory of remnants in which that does not happen?
 - **In the authors' words:** "one could postulate that the information remains in a Planck size remnant (if they somehow can avoid the infinite-production disaster), but we can as yet do no calculation supporting this hypothesis" [hep-th/9305040](https://arxiv.org/abs/hep-th/9305040) (1993), Abstract or front matter.
@@ -661,7 +661,7 @@
 <a id="q0133"></a>
 ### Q0133 · Does a black hole's hologram know what lies beyond its inner horizon?
 
-**54 out of 100 · rank 715 · Partly solved · Not started**
+**54 out of 100 · rank 712 · Partly solved · Not started**
 
 - **The question:** Spinning and charged black holes have a second, inner horizon, beyond which Einstein's equations no longer predict what happens. A holographic theory at the edge should describe the whole black hole. Does it hold any information about the region past the inner horizon?
 - **In the authors' words:** "It remains an open question if the region beyond the inner horizon is accessible to the boundary CFT(s)" [2407.15949](https://arxiv.org/abs/2407.15949) (2024), Introduction.
@@ -673,7 +673,7 @@
 <a id="q0900"></a>
 ### Q0900 · Do tiny black holes in a world with extra dimensions leave stable remnants?
 
-**54 out of 100 · rank 724 · Still open · Not started**
+**54 out of 100 · rank 721 · Still open · Not started**
 
 - **The question:** If gravity is stronger in extra dimensions, tiny black holes might be made in powerful collisions. The usual calculation says they burst into a few energetic particles, but it treats gravity as a smooth background just where that may fail. Do quantum effects stop the evaporation and leave something behind?
 - **In the authors' words:** "our calculation cannot definitively exclude remnant formation, as unknown effects may intervene" [2611.28132](https://arxiv.org/abs/2611.28132) (2026), Suppressed Multiplicity and Hard Particle Emission..
@@ -685,7 +685,7 @@
 <a id="q0568"></a>
 ### Q0568 · Can a cloud of light particles around a black hole suddenly explode?
 
-**54 out of 100 · rank 740 · Partly solved · Not started**
+**54 out of 100 · rank 737 · Partly solved · Not started**
 
 - **The question:** A spinning black hole can grow a huge cloud of very light particles, if they exist. If the particles attract each other, the cloud might collapse and burst in a 'bosenova'. Does that ever happen in practice, or does the cloud always settle gently first?
 - **In the authors' words:** "An outstanding question is in what, if any, circumstances a so-called 'bosenova" may occur, where nonlinear effects lead to a violent collapse/explosion of the ultralight boson cloud" [2203.07984](https://arxiv.org/abs/2203.07984) (2022), Numerical and theoretical opportunities in superradiance.
@@ -698,7 +698,7 @@
 <a id="q0968"></a>
 ### Q0968 · Can gravity's exact count include groups of several black holes?
 
-**54 out of 100 · rank 745 · Partly solved · Not started**
+**54 out of 100 · rank 742 · Partly solved · Not started**
 
 - **The question:** In string theories with 16 supersymmetries, the count of certain black hole states includes groups of black holes bound together, and it jumps as conditions change. Gravity's sum over spacetimes gets the single black hole right. Can it also give the part from groups?
 - **In the authors' words:** "It would be interesting to understand whether the contribution of such configurations to the gravitational path integral can also be computed from asymptotic flat space and matched to the string theory answer." [2209.13602](https://arxiv.org/abs/2209.13602) (2022), Future directions.
@@ -710,7 +710,7 @@
 <a id="q0265"></a>
 ### Q0265 · Can spacetime continue past the inner horizon of a maximally spinning black hole?
 
-**54 out of 100 · rank 746 · Still open · Not started**
+**54 out of 100 · rank 743 · Still open · Not started**
 
 - **The question:** For black holes that settle to the largest possible charge, space can be extended through the inner horizon as a valid solution of the equations. That breaks the usual idea that the past fixes the future, though only in finely tuned cases. Is the same true in empty space for black holes that settle to the largest possible spin?
 - **In the authors' words:** "one can extend the metric as a weak solution" ... "An analogous statement for asymptotically extremal solutions of the Einstein vacuum equations (without any symmetry assumptions) remains open" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Exceptional  dynamical black holes arising from  finite co-dimension initial dat.
@@ -722,7 +722,7 @@
 <a id="q0247"></a>
 ### Q0247 · Does a black hole made by collapse need a second observer to have entropy?
 
-**53 out of 100 · rank 764 · Still open · Not started**
+**53 out of 100 · rank 761 · Still open · Not started**
 
 - **The question:** One new derivation of black hole entropy uses two reference frames, one on each side of an eternal black hole. A real black hole formed by collapse has only one outside. What plays the part of the second frame, and does the entropy still come out right?
 - **In the authors' words:** "such as black holes formed by collapse, where no bifurcation surface exists and the role of the second frame is unclear" [2610.37750](https://arxiv.org/abs/2610.37750) (2026), Conclusion.
@@ -733,7 +733,7 @@
 <a id="q0287"></a>
 ### Q0287 · Can an evaporating black hole avoid a runaway singularity spreading outside it?
 
-**53 out of 100 · rank 765 · Partly solved · Not started**
+**53 out of 100 · rank 762 · Partly solved · Not started**
 
 - **The question:** A four-dimensional calculation of a black hole forming and evaporating ends in a 'thunderbolt', a singularity that spreads far outside the hole. That suggests the standard equations fail even where space is only gently curved. Can better starting conditions or better equations remove it?
 - **In the authors' words:** "whether, and how, the description can be improved to give a more plausible view of gravitational collapse in four spacetime dimensions" ... "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged" [2605.00780](https://arxiv.org/abs/2605.00780) (2026), Introductionsec:Introduction.
@@ -745,7 +745,7 @@
 <a id="q0163"></a>
 ### Q0163 · Can every state of a three-charge black hole be approached by classical solutions?
 
-**53 out of 100 · rank 771 · Partly solved · Not started**
+**53 out of 100 · rank 768 · Partly solved · Not started**
 
 - **The question:** For a simpler two-charge system, every quantum state can be approached using solutions of string theory's version of gravity. Is this also true of the three-charge black holes, whose horizons are large? If so, how densely do the classical solutions fill the space of states?
 - **In the authors' words:** "it is natural to ask if these could also all be approached through solutions in classical supergravity" ... "condensates of strings are known to generate microstate geometries, which are again described by classical supergravity" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Sampling and supporting microstructure.
@@ -757,7 +757,7 @@
 <a id="q0252"></a>
 ### Q0252 · How brightly does a black hole shine when a cosmic string runs through it?
 
-**53 out of 100 · rank 777 · Still open · Not started**
+**53 out of 100 · rank 774 · Still open · Not started**
 
 - **The question:** Some unified theories of the forces predict cosmic strings, thin threads left over from the early universe. A string threading a small black hole can make it give off more neutrinos, by an estimated factor of up to about 2.6 in an ideal case. What is the exact brightness and spectrum once the string's core is modelled properly?
 - **In the authors' words:** "is neither an upper bound nor an exact prediction for the coupled microscopic problem" ... "Its precise luminosity, energy spectrum and angular distribution remain to be determined" [2612.07457](https://arxiv.org/abs/2612.07457) (2026), Conclusion.
@@ -769,7 +769,7 @@
 <a id="q0261"></a>
 ### Q0261 · Do ordinary collapsing objects create gentle singularities inside black holes?
 
-**53 out of 100 · rank 793 · Partly solved · Not started**
+**53 out of 100 · rank 790 · Partly solved · Not started**
 
 - **The question:** Theory allows a mild kind of singularity inside spinning black holes, where tides grow without limit but the total stretching stays finite. Examples have been built by hand. Do they appear by themselves from any small disturbance of a normal spinning black hole?
 - **In the authors' words:** "their dynamical formation from an 'open set' of data with no symmetry assumption is still an open problem" [2105.04604](https://arxiv.org/abs/2105.04604) (2021), Weak null singularities and blue-shift instability.
@@ -782,7 +782,7 @@
 <a id="q0977"></a>
 ### Q0977 · Could unknown short-distance physics switch off a black hole's glow early?
 
-**52 out of 100 · rank 799 · Partly solved · Not started**
+**52 out of 100 · rank 796 · Partly solved · Not started**
 
 - **The question:** Hawking's glow starts out as waves with wavelengths far shorter than any physics we have tested. Some models suggest that new effects at those lengths stop the glow long before the black hole has shrunk. Does string theory or another full theory really do this?
 - **In the authors' words:** "while such corrections are yet unknown, they may as well turn off Hawking radiation, and resolve the information paradox" [2411.01105](https://arxiv.org/abs/2411.01105) (2024), Introduction.
@@ -794,7 +794,7 @@
 <a id="q0165"></a>
 ### Q0165 · Can bubbles in space and in the extra dimensions be treated together?
 
-**52 out of 100 · rank 804 · Still open · Not started**
+**52 out of 100 · rank 801 · Still open · Not started**
 
 - **The question:** Horizon-free solutions replace a black hole with changes in the shape of space. Counting arguments suggest most of the states come from changes in the hidden dimensions, which existing supersymmetric solutions keep fixed. Can one solution let both change at once?
 - **In the authors' words:** "put the topological transitions in the compactification manifold and the space-time on the same footing" [2204.13113](https://arxiv.org/abs/2204.13113) (2022), Overview.
@@ -806,7 +806,7 @@
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
 
-**52 out of 100 · rank 808 · Still open · Not started**
+**52 out of 100 · rank 806 · Still open · Not started**
 
 - **The question:** Take a sequence of steady, rapidly spinning rings of matter that get more and more compact. Can the sequence end exactly at an extremal Kerr black hole, one spinning as fast as is allowed? Numerical work with collisionless matter hints that it can.
 - **In the authors' words:** "A central open problem is whether or not a quasistationary transition to an extremal black hole is possible" [2310.00776](https://arxiv.org/abs/2310.00776) (2023), Highly relativistic solutions.
@@ -818,7 +818,7 @@
 <a id="q0259"></a>
 ### Q0259 · Is a new kind of black hole singularity truly an end of spacetime?
 
-**52 out of 100 · rank 824 · Still open · Not started**
+**52 out of 100 · rank 823 · Still open · Not started**
 
 - **The question:** In some charged black holes, matter waves that fade slowly make a singularity travelling at the speed of light. It is proved that space and time cannot continue past it in a perfectly symmetric way. Could they continue in some less symmetric way?
 - **In the authors' words:** "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)" ... "inextendibility of the spacetime remains open" [2105.04604](https://arxiv.org/abs/2105.04604) (2021), Introduction.
@@ -830,7 +830,7 @@
 <a id="q0588"></a>
 ### Q0588 · How did giant black holes grow so quickly after the Big Bang?
 
-**52 out of 100 · rank 827 · Still open · Not started**
+**52 out of 100 · rank 826 · Still open · Not started**
 
 - **The question:** Black holes of up to a billion Suns already existed when the universe was under a billion years old. Can they grow from dead stars or collapsing gas clouds in that time, or must the seeds have formed earlier?
 - **In the authors' words:** "this proposal is becoming increasingly challenged by the high mass and redshift of some SMBHs" ... "It is unclear that such objects can form quickly enough in the standard model" [2306.03903](https://arxiv.org/abs/2306.03903) (2023), Introduction.

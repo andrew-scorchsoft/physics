@@ -36,9 +36,9 @@ state_note = "2601.19463 studies the emission spectrum of global strings and 261
 looked = "2026-12-26"
 context = "we do not have a completely satisfactory analytic understanding of this behavior"
 latest = ["2601.19463", "2612.31357"]
-scores = [2, 2, 3, 5, 4, 2, 4]
-scorers = 1
-score_note = "Axion mass predictions hang on it, but simulations by large teams still disagree and theory is phenomenological."
+scores = [2, 2, 3, 4.5, 4, 2, 3.5]
+scorers = 2
+score_note = "Matters for axion searches, but simulations disagree and a trustworthy analytic model needs physical judgement and large simulations."
 
 [[problem]]
 id = "Q0348"

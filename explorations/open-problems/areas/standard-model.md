@@ -7,7 +7,7 @@
 <a id="q0339"></a>
 ### Q0339 · What rare decays would betray a hidden mirror version of the weak force?
 
-**66 out of 100 · rank 128 · Still open · Not started**
+**66 out of 100 · rank 120 · Still open · Not started**
 
 - **The question:** The strong force's symmetry puzzle is solved if nature has a mirror partner of the weak force that becomes visible at higher energy. With dark matter included, that energy must lie below about 150 TeV. How often would muons then turn into electrons, and how lopsided would the electron's charge be?
 - **In the authors' words:** "and the electron electric dipole moment may be observable" ... "The rates of these processes will depend on the details of the UV Yukawa structure, which we leave for future work" [2607.20600](https://arxiv.org/abs/2607.20600) (2026), Summary and outlook.
@@ -19,7 +19,7 @@
 <a id="q0341"></a>
 ### Q0341 · Which simple charge patterns behind the quark masses survive all rare-decay data?
 
-**66 out of 100 · rank 163 · Still open · Not started**
+**66 out of 100 · rank 155 · Still open · Not started**
 
 - **The question:** The Froggatt-Nielsen idea explains the wide spread of quark masses by giving quarks new charges, so that lighter ones need more steps to gain mass. Many charge patterns work about equally well. Which of them survive a joint fit to all precise data on rare quark processes, and what energy scale does each allow?
 - **In the authors' words:** "it would be interesting to perform such fits for each of the natural FN models identified in Table, using well-defined priors for the unknown" [2306.08026](https://arxiv.org/abs/2306.08026) (2023), Conclusions.
@@ -31,7 +31,7 @@
 <a id="q0335"></a>
 ### Q0335 · Does a two-Higgs loophole undo a proposed fix for the strong force's puzzle?
 
-**65 out of 100 · rank 198 · Still open · Not started**
+**65 out of 100 · rank 187 · Still open · Not started**
 
 - **The question:** Some models use modular symmetry, a pattern from the geometry of hidden dimensions, to explain why the strong force treats matter and mirror-reversed antimatter alike, with no axion. They need two Higgs fields. If the two carry different phases, the fix could fail: does the symmetry force the phases to match?
 - **In the authors' words:** "it is unclear whether they should always share the same phase in order to render the determinants of the quark mass matrices real" [2505.05142](https://arxiv.org/abs/2505.05142) (2025), Introduction.
@@ -43,7 +43,7 @@
 <a id="q0336"></a>
 ### Q0336 · Does curling up two extra dimensions really solve the strong force's symmetry puzzle?
 
-**64 out of 100 · rank 227 · Still open · Not started**
+**64 out of 100 · rank 217 · Still open · Not started**
 
 - **The question:** One proposal curls two extra dimensions into a triangle-like shape so that the strong force treats matter and mirror-reversed antimatter alike, while the weak force does not. Effects of the shape may sneak the unwanted difference back in at everyday energies. Do they?
 - **In the authors' words:** "it is unclear whether such compactification successfully avoids generating CP violation at low energies" [2505.05142](https://arxiv.org/abs/2505.05142) (2025), Introduction.
@@ -55,7 +55,7 @@
 <a id="q0328"></a>
 ### Q0328 · Could any experiment notice a hidden minus sign in the forces on quarks?
 
-**62 out of 100 · rank 326 · Still open · Not started**
+**62 out of 100 · rank 324 · Still open · Not started**
 
 - **The question:** New symmetries proposed to explain the light Higgs are equivalent to flipping the sign of some force strengths for some quarks compared with others. No known measurement is sensitive to such a flip. Is there one, or can the sign always be hidden by relabelling?
 - **In the authors' words:** "Currently we are not aware of any observable that is sensitive to either of such relative gauge coupling sign flips" [2508.02646](https://arxiv.org/abs/2508.02646) (2025), Abstract or front matter.
@@ -67,7 +67,7 @@
 <a id="q0809"></a>
 ### Q0809 · Is the third kind of neutrino the heaviest or the lightest?
 
-**62 out of 100 · rank 338 · Partly solved · Not started**
+**62 out of 100 · rank 337 · Partly solved · Not started**
 
 - **The question:** Neutrinos come in three masses. We know the gaps between them but not whether the one that stands apart is heavier or lighter than the other two. Which order is right, and do neutrinos and antimatter neutrinos behave differently?
 - **In the authors' words:** "Important questions nevertheless remain open, including the neutrino mass ordering, which specifies the relative arrangement of the three masses" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), Introduction.
@@ -79,7 +79,7 @@
 <a id="q0488"></a>
 ### Q0488 · How many quark types would stop quarks being trapped?
 
-**60 out of 100 · rank 465 · Still open · Not started**
+**60 out of 100 · rank 463 · Still open · Not started**
 
 - **The question:** With enough kinds of light quark, the strong force would no longer trap them and would look the same at all scales. The smallest such number is disputed between simulations. Can general consistency rules give a firm limit?
 - **In the authors' words:** "Finding better bootstrap constraints on the QCD conformal window is an interesting open problem" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Theories with 3d N.
@@ -92,7 +92,7 @@
 <a id="q0446"></a>
 ### Q0446 · Is there a critical point in the map of nuclear matter?
 
-**60 out of 100 · rank 469 · Still open · Not started**
+**60 out of 100 · rank 467 · Still open · Not started**
 
 - **The question:** Heating nuclear matter turns it smoothly into a soup of quarks. At higher density the change may become sudden, with a special critical point where the two behaviours meet. Does this point exist, and at what temperature and density?
 - **In the authors' words:** "the location of the critical point on the phase diagram is not known" ... "Even the very existence is not established" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Open problems.
@@ -104,7 +104,7 @@
 <a id="q0329"></a>
 ### Q0329 · Can an odd new symmetry protect the Higgs mass and fit with unified forces?
 
-**59 out of 100 · rank 481 · Still open · Not started**
+**59 out of 100 · rank 478 · Still open · Not started**
 
 - **The question:** So-called goofy symmetries flip the signs of terms that normal symmetries leave alone, and can forbid the Higgs mass term that causes the hierarchy problem. It is not known whether they fit with unified forces or with an answer to the strong force's own puzzle. Does a consistent larger theory have such a symmetry?
 - **In the authors' words:** "It would be interesting to explore how further puzzles could be addressed in (extensions of) the goofy-symmetric SM" [2507.22111](https://arxiv.org/abs/2507.22111) (2025), Conclusion.
@@ -113,23 +113,10 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. First calculation: embed the sign-flip symmetry in SU(5) and test whether the gauge and Yukawa terms survive.
 - **Later papers opened:** [2612.27460](https://arxiv.org/abs/2612.27460), [2602.20849](https://arxiv.org/abs/2602.20849), [2508.02646](https://arxiv.org/abs/2508.02646)
 
-<a id="q0140"></a>
-### Q0140 · What formula fixes how matter particles are normalised in string theory?
-
-**59 out of 100 · rank 488 · Partly solved · Not started**
-
-- **The question:** To predict particle masses from string theory you need the Kähler potential, the function that sets the strength of each matter field's motion term. It is known in simple cases only. What is its general form once the matter fields are included?
-- **In the authors' words:** "potential including the chiral fields of the compactification remains as an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), Yukawa Couplings.
-- **What would settle it:** A derived general formula that agrees with direct string calculations in the cases already solved.
-- **Is it still open?** 2402.01615 and 2407.13836 compute the normalisations numerically in heterotic examples, and 2508.13292 explains when terms vanish. We found no general formula covering matter fields. Looked on 2026-12-26.
-- **Also named in:** [2310.20559](https://arxiv.org/abs/2310.20559)
-- **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 4. No general formula is in sight. Numerical examples are already being done by strong groups.
-- **Later papers opened:** [2508.13292](https://arxiv.org/abs/2508.13292), [2407.13836](https://arxiv.org/abs/2407.13836), [2402.01615](https://arxiv.org/abs/2402.01615)
-
 <a id="q0819"></a>
 ### Q0819 · What rule governs grid errors at very short distances in quark simulations?
 
-**59 out of 100 · rank 524 · Still open · Not started**
+**59 out of 100 · rank 521 · Still open · Not started**
 
 - **The question:** Simulating quarks on a grid gives errors that a general theory predicts for most quantities. For the very short-distance part of the muon's magnetism, no such theory exists, and people guess the formula. What is the right one?
 - **In the authors' words:** "there is no theory analogous to Symanzik's for the discretization errors of this short-distance quantity" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Short-distance window.
@@ -138,10 +125,23 @@
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 3. First calculation: free-field lattice expansion of the short-distance integral with leading logarithms, compared with published fine-grid data.
 - **Later papers opened:** [2411.09656](https://arxiv.org/abs/2411.09656)
 
+<a id="q0140"></a>
+### Q0140 · What formula fixes how matter particles are normalised in string theory?
+
+**58 out of 100 · rank 529 · Partly solved · Not started**
+
+- **The question:** To predict particle masses from string theory you need the Kähler potential, the function that sets the strength of each matter field's motion term. It is known in simple cases only. What is its general form once the matter fields are included?
+- **In the authors' words:** "potential including the chiral fields of the compactification remains as an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), Yukawa Couplings.
+- **What would settle it:** A derived general formula that agrees with direct string calculations in the cases already solved.
+- **Is it still open?** 2402.01615 and 2407.13836 compute the normalisations numerically in heterotic examples, and 2508.13292 explains when terms vanish. We found no general formula covering matter fields. Looked on 2026-12-26.
+- **Also named in:** [2310.20559](https://arxiv.org/abs/2310.20559)
+- **Scores:** step towards unification 3, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3.5, how sure are we that it's open? 3, suits ai agents 2.5, worth it even if we fall short 3.5. A general formula is wanted for real mass predictions, but experts reach only special cases and numerical examples.
+- **Later papers opened:** [2508.13292](https://arxiv.org/abs/2508.13292), [2407.13836](https://arxiv.org/abs/2407.13836), [2402.01615](https://arxiv.org/abs/2402.01615)
+
 <a id="q0618"></a>
 ### Q0618 · Can tests of electron and neutron roundness expose hidden quark-changing forces?
 
-**58 out of 100 · rank 551 · Partly solved · Not started**
+**58 out of 100 · rank 547 · Partly solved · Not started**
 
 - **The question:** A force that turns top quarks into charm quarks could explain why matter won over antimatter. Simple estimates say precise tests of how round the electron and neutron are would miss it. Is there a stronger, overlooked effect?
 - **In the authors' words:** "which renders EDM limits irrelevant" ... "It would be interesting to study if there are more efficient paths to EDMs for CPV flavor-changing neutral currents" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Avoiding EDM constraints.
@@ -154,7 +154,7 @@
 <a id="q0347"></a>
 ### Q0347 · How are the errors linked in calculations of a decay that tests neutrinos' nature?
 
-**58 out of 100 · rank 557 · Partly solved · Not started**
+**58 out of 100 · rank 553 · Partly solved · Not started**
 
 - **The question:** Experiments look for a rare nuclear decay that would show neutrinos are their own antiparticles. Turning results from different nuclei into one neutrino mass limit needs calculated nuclear numbers, whose errors are linked. The links have only rough estimates: what do modern first-principles methods say they are?
 - **In the authors' words:** "that, however, are still focused on single NME uncertainties and not yet on pairwise correlations" [2503.07752](https://arxiv.org/abs/2503.07752) (2025), Neutrinoless  decay and m_.
@@ -166,7 +166,7 @@
 <a id="q0898"></a>
 ### Q0898 · Do existing neutrino data allow masses that come from a micron-sized extra dimension?
 
-**57 out of 100 · rank 593 · Partly solved · Not started**
+**57 out of 100 · rank 589 · Partly solved · Not started**
 
 - **The question:** The dark dimension idea links dark energy to a hidden dimension about a thousandth of a millimetre across, and says neutrino masses come from it too. The authors say some published limits on such neutrinos allow states that would break relativity, so they need redoing. What do the data say once that is fixed?
 - **In the authors' words:** "it would be interesting to test this scenario in the context of recent searches for extra-dimensional sterile neutrinos" [2512.09052](https://arxiv.org/abs/2512.09052) (2025), Concluding thoughts on neutrino masses and GUTs.
@@ -179,7 +179,7 @@
 <a id="q0456"></a>
 ### Q0456 · Do dense nuclear matter and quark matter blend smoothly into each other?
 
-**56 out of 100 · rank 646 · Partly solved · Not started**
+**56 out of 100 · rank 643 · Partly solved · Not started**
 
 - **The question:** At low temperature, dense nuclear matter and even denser quark matter share the same basic symmetries, so one might turn into the other with no sharp change. Newer arguments, based on how particles behave around vortices, suggest a real boundary. Which is right?
 - **In the authors' words:** "one of the fundamental open questions is whether a boundary between the quark-matter (Higgs) and nuclear-matter (confinement) phases actually exists" [2109.07600](https://arxiv.org/abs/2109.07600) (2021), Phase structure of QCD matter.
@@ -192,7 +192,7 @@
 <a id="q0449"></a>
 ### Q0449 · Is there free quark matter at the heart of a neutron star?
 
-**55 out of 100 · rank 693 · Still open · Not started**
+**55 out of 100 · rank 690 · Still open · Not started**
 
 - **The question:** The centre of a neutron star is several times denser than an atomic nucleus. Neutrons may dissolve there into quarks, or other particles may appear. Which phase is present, and how does its pressure depend on density?
 - **In the authors' words:** "Yet another open problem is the phase inside a neutron star" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Open problems.
@@ -205,7 +205,7 @@
 <a id="q0818"></a>
 ### Q0818 · How do errors shrink as the grid gets finer in quark simulations?
 
-**55 out of 100 · rank 712 · Partly solved · Not started**
+**55 out of 100 · rank 709 · Partly solved · Not started**
 
 - **The question:** Computers simulate quarks on a grid and then shrink the grid spacing to zero. The best muon predictions depend on how the error fades, which includes slow corrections with unknown powers. What are those powers for the most widely used type of quark grid?
 - **In the authors' words:** "with different values of the exponent" ... "is not yet known for our lattice action and observables" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Fit functions.
@@ -217,7 +217,7 @@
 <a id="q0322"></a>
 ### Q0322 · Have colliders already seen protons so crowded with gluons that they overlap?
 
-**54 out of 100 · rank 735 · Still open · Not started**
+**54 out of 100 · rank 732 · Still open · Not started**
 
 - **The question:** Fast protons fill up with gluons, the carriers of the strong force, and at high enough energy the gluons should start to merge, a state called saturation. Many collider results fit this picture, but ordinary theory with adjustable inputs often fits too, so does any existing data demand it?
 - **In the authors' words:** "A big open question: is parton saturation relevant at today's collider" ... "can one get away with using a purely-linear gluon distribution" [1212.3482](https://arxiv.org/abs/1212.3482) (2012), A big open question: is parton saturation relevant at today's collider?.
@@ -229,7 +229,7 @@
 <a id="q0326"></a>
 ### Q0326 · Can the theory of quarks explain how they turn into the particles we detect?
 
-**54 out of 100 · rank 747 · Still open · Not started**
+**54 out of 100 · rank 744 · Still open · Not started**
 
 - **The question:** Quarks and gluons made in collisions never reach a detector: they turn into sprays of ordinary particles. This step is described by adjustable recipes, such as stretching strings that snap, and not by the quantum theory itself. Can it be calculated from the theory of the strong force?
 - **In the authors' words:** "are not understood at the quite satisfactory level of its hard scattering and QCD shower parts" ... "They are treated by 'phenomenological" methods requiring a back-and-forth zitterbewegung between predictions and observations" [1910.13891](https://arxiv.org/abs/1910.13891) (2019), Confronting reality in full detail.
@@ -241,7 +241,7 @@
 <a id="q0447"></a>
 ### Q0447 · Can dense quark matter be simulated without a fatal cancellation of signs?
 
-**54 out of 100 · rank 748 · Still open · Not started**
+**54 out of 100 · rank 745 · Still open · Not started**
 
 - **The question:** Computer simulations of quarks work by random sampling with positive weights. At high density the weights become complex numbers that nearly cancel, and the effort explodes. Is there a method that gets around this for the real theory of quarks?
 - **In the authors' words:** "solving these problems is extremely difficult as long as we work in the framework of the importance sampling" ... "a new approach to the sign problem is needed to solve the open problems regarding the baryonic matter" [2108.12423](https://arxiv.org/abs/2108.12423) (2021), Properties of QCD at >m_/2 and the limitation of the simulation methods based on.
@@ -253,7 +253,7 @@
 <a id="q0796"></a>
 ### Q0796 · Why does quantum 'magic' vanish when two nucleons collide at one special energy?
 
-**54 out of 100 · rank 752 · Partly solved · Not started**
+**54 out of 100 · rank 749 · Partly solved · Not started**
 
 - **The question:** Magic measures how far a quantum state is from ones that ordinary computers handle easily. For one group of starting spins, a proton hitting a neutron with momentum near 128 MeV gives no magic but the most entanglement. Is there a reason, or is it chance?
 - **In the authors' words:** "The physical meaning of this dip in the magic remains unclear" [2405.10268](https://arxiv.org/abs/2405.10268) (2024), The Magic in NN and YN scattering.
@@ -266,7 +266,7 @@
 <a id="q0142"></a>
 ### Q0142 · Can string theory fully realise supersymmetry breaking that isn't carried by gravity?
 
-**53 out of 100 · rank 770 · Still open · Not started**
+**53 out of 100 · rank 767 · Still open · Not started**
 
 - **The question:** If supersymmetry is real, something must pass its breaking on to ordinary particles. Two alternatives to gravity, called gauge mediation and anomaly mediation, have been sketched in string theory but not completed with every extra field fixed. Can either be built in full?
 - **In the authors' words:** "Alternatives to gravity mediated supersymmetry breaking have also been explored in string theory setups, but their full realization remains an open problem" [2401.01939](https://arxiv.org/abs/2401.01939) (2024), MSSM and Supersymmetry Breaking.
@@ -278,7 +278,7 @@
 <a id="q0451"></a>
 ### Q0451 · Are the two great mysteries of the strong force one and the same?
 
-**52 out of 100 · rank 825 · Partly solved · Not started**
+**52 out of 100 · rank 824 · Partly solved · Not started**
 
 - **The question:** The strong force does two things: it traps quarks, and it gives them most of their effective mass. In simulations both seem to switch off at about the same temperature. Does one cause the other, and how?
 - **In the authors' words:** "The precise mechanism linking the chiral symmetry breaking to the mass generation associated with quark confinement remains a profound open question" [2506.05499](https://arxiv.org/abs/2506.05499) (2025), Abstract or front matter.
@@ -290,7 +290,7 @@
 <a id="q0350"></a>
 ### Q0350 · Can machine learning be precise enough to measure how the Higgs acts on itself?
 
-**52 out of 100 · rank 830 · Still open · Not started**
+**52 out of 100 · rank 829 · Still open · Not started**
 
 - **The question:** Pairs of Higgs particles reveal the shape of the Higgs field's energy, which affects the fate of the universe. Neural networks can pull more from each collision than normal counting, but are least accurate near the best-fit answer. What training method gives trustworthy error bars there?
 - **In the authors' words:** "It would be interesting to explore additional proposals for improving the likelihood-ratio estimation and we hypothesize that additional methods are required" [2405.15847](https://arxiv.org/abs/2405.15847) (2024), Conclusions.

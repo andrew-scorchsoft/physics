@@ -274,9 +274,10 @@ state = "open"
 state_note = "Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found."
 looked = "2026-12-26"
 latest = ["2511.02900", "2604.14271"]
-scores = [2, 3, 4, 2, 4, 4, 4]
-scorers = 1
-score_note = "First calculation: classify gate levels for small finite groups and twists and fit a rule."
+scores = [1.5, 3, 4, 2, 4, 4, 3.5]
+scorers = 2
+score_note = "First calculation: compute gate levels for small twisted gauge theories by label and fit a rule. Clean, but not about gravity."
+race = true
 
 [[problem]]
 id = "Q0719"
@@ -381,9 +382,9 @@ state = "partly"
 state_note = "2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint."
 looked = "2026-12-26"
 latest = ["2607.23066"]
-scores = [1, 3, 5, 2, 4, 5, 2]
-scorers = 1
-score_note = "First calculation: numerical search for channels in dimension three or four that resist equal-mixture decomposition."
+scores = [1, 3, 5, 2.5, 3.5, 4.5, 3]
+scorers = 2
+score_note = "First calculation: search numerically for a four-level channel that resists the split. Clean, but far from gravity or unification."
 race = true
 
 [[problem]]

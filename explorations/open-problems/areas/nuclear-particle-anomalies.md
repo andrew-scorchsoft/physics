@@ -7,7 +7,7 @@
 <a id="q0313"></a>
 ### Q0313 · What made the extra electron-like flashes in the MiniBooNE neutrino experiment?
 
-**66 out of 100 · rank 152 · Still open · Not started**
+**66 out of 100 · rank 143 · Still open · Not started**
 
 - **The question:** MiniBooNE recorded more low-energy events that look like electrons than expected. One suspect was single flashes of light made when neutrinos bounce off nuclei, but calculations say there are too few. What else explains the excess: an underestimated background, or new particles?
 - **In the authors' words:** "the predictions based on the models of Refs are compatible with the MiniBooNE determination" ... "observed at MiniBooNE, which remains an open question" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), NC photon emission.
@@ -55,7 +55,7 @@
 <a id="q0810"></a>
 ### Q0810 · Why do two ways of timing a neutron's life give different answers?
 
-**60 out of 100 · rank 467 · Still open · Not started**
+**60 out of 100 · rank 465 · Still open · Not started**
 
 - **The question:** A free neutron lasts about 15 minutes. Counting the neutrons left in a bottle gives a life about nine seconds shorter than counting the protons made in a beam. Is one method missing something, or are some neutrons vanishing in an unknown way?
 - **In the authors' words:** "remains an open anomaly in nuclear and particle physics" [2611.29328](https://arxiv.org/abs/2611.29328) (2026), Abstract or front matter.
@@ -65,22 +65,10 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 5, suits ai agents 2, worth it even if we fall short 3. Published data can be recombined, but the cause probably needs new experiments or unreleased beam details.
 - **Later papers opened:** [2412.19519](https://arxiv.org/abs/2412.19519), [2611.29328](https://arxiv.org/abs/2611.29328)
 
-<a id="q0925"></a>
-### Q0925 · What repeating energy pattern do five or more nucleons follow?
-
-**59 out of 100 · rank 525 · Still open · Not started**
-
-- **The question:** Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?
-- **In the authors' words:** "The replicating towers are a reflection of DSI" ... "four-component fermions the pattern of towers is not known" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unraveling unnaturalness.
-- **What would settle it:** Precise few-body calculations for five and six nucleon-like particles at the critical strength.
-- **Is it still open?** Searched for five and six nucleon-like particles at critical strength. Studies near that limit cover up to four and some six-body nuclei (1903.08900, 1910.12627) without giving a general pattern. Looked on 2026-12-26.
-- **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 4. First calculation: variational five-body energies at critical strength. Heavy but clean, and it only concerns few-body physics.
-- **Later papers opened:** [1903.08900](https://arxiv.org/abs/1903.08900), [1910.12627](https://arxiv.org/abs/1910.12627)
-
 <a id="q0659"></a>
 ### Q0659 · Can quark matter appear in light neutron stars without breaking nuclear theory?
 
-**58 out of 100 · rank 570 · Still open · Not started**
+**58 out of 100 · rank 566 · Still open · Not started**
 
 - **The question:** One analysis of neutron star data finds matter changing to a quark core in stars as light as a quarter to half the Sun's mass. That is close to the density inside ordinary nuclei, where a well-tested theory of nuclear forces (chiral effective theory) applies. Do the two fit together?
 - **In the authors' words:** "so that the transitions found here are not covered by this classification" ... "The compatibility of such an early onset with" [2612.19195](https://arxiv.org/abs/2612.19195) (2026), Discussion.
@@ -92,7 +80,7 @@
 <a id="q1046"></a>
 ### Q1046 · Could a hidden conducting layer inside neutron stars leave a visible sign?
 
-**57 out of 100 · rank 595 · Still open · Not started**
+**57 out of 100 · rank 591 · Still open · Not started**
 
 - **The question:** Deep inside a neutron star, matter may change into a form where quarks pair up. New arguments say the boundary between the two must carry special surface particles that conduct heat in an unusual sideways manner. Would this change how the star cools, spins or shakes?
 - **In the authors' words:** "It is an interesting open question whether such anomalous surface layers inside dense stars have observable consequences." [2312.16898](https://arxiv.org/abs/2312.16898) (2023), Implications for the QCD Phase Diagram and Neutron Stars.
@@ -105,7 +93,7 @@
 <a id="q0835"></a>
 ### Q0835 · How does the nuclear force change an atom made of three odd particles?
 
-**56 out of 100 · rank 654 · Partly solved · Not started**
+**56 out of 100 · rank 651 · Partly solved · Not started**
 
 - **The question:** In an exotic atom, a particle such as a kaon replaces the electron. For two bodies, theory shows how a nearly bound nuclear state shifts the energy levels. What happens with three, such as a kaon and two protons?
 - **In the authors' words:** "The case of three-body exotic atoms with a combination of Coulomb interaction and short-range hadronic interaction remains to be clarified" [1606.08593](https://arxiv.org/abs/1606.08593) (2016), Dibaryons.
@@ -117,7 +105,7 @@
 <a id="q0816"></a>
 ### Q0816 · How do pions really give off light?
 
-**55 out of 100 · rank 699 · Partly solved · Not started**
+**55 out of 100 · rank 696 · Partly solved · Not started**
 
 - **The question:** When collisions make pions, they also give off extra light that must be corrected for. The usual method treats each pion as a point with no parts, though it is made of quarks. How wrong is that, and does it matter for the muon's magnetism?
 - **In the authors' words:** "We should mention here once more that photon radiation by hadrons is poorly understood theoretically" [0902.3360](https://arxiv.org/abs/0902.3360) (2009), Hadronic -Decays and Isospin Violations.
@@ -129,7 +117,7 @@
 <a id="q0814"></a>
 ### Q0814 · What is the exact shape of the proton's electric charge?
 
-**54 out of 100 · rank 744 · Partly solved · Not started**
+**54 out of 100 · rank 741 · Partly solved · Not started**
 
 - **The question:** To get the proton's size from electron scattering, you must extend the measured curve to a point that no experiment can reach. The answer depends on the shape assumed for the curve. Can theory fix the shape well enough to remove the guesswork?
 - **In the authors' words:** "must be fit with some functional form and then extrapolated to" ... "This has proven to be a challenge, as the true functional form of" [2304.10058](https://arxiv.org/abs/2304.10058) (2023), Motivation.
@@ -142,7 +130,7 @@
 <a id="q0825"></a>
 ### Q0825 · What are the new particles made only of charm quarks?
 
-**54 out of 100 · rank 759 · Partly solved · Not started**
+**54 out of 100 · rank 756 · Partly solved · Not started**
 
 - **The question:** Pairs of charm particles made at the LHC pile up at certain energies, near 6.6, 6.9 and 7.3 GeV. These may be new particles made of four charm quarks, or side effects of how the pairs bounce off each other. How many real particles are there?
 - **In the authors' words:** "the nature of the observed four-quark mass structure is unclear" ... "Decomposition of the observed mass spectrum into resonant contributions is assumption-dependent" [2403.04051](https://arxiv.org/abs/2403.04051) (2024), HIDDEN DOUBLE CHARM TETRAQUARK CANDIDATES.
@@ -154,7 +142,7 @@
 <a id="q0807"></a>
 ### Q0807 · Why do neutrino sources turn too few gallium atoms into germanium?
 
-**52 out of 100 · rank 819 · Partly solved · Not started**
+**52 out of 100 · rank 818 · Partly solved · Not started**
 
 - **The question:** Strong radioactive sources placed beside tanks of gallium cause about a fifth fewer neutrino reactions than expected. Either neutrinos are vanishing, or the predicted reaction rate is wrong. Can nuclear physics alone explain the gap?
 - **In the authors' words:** "The deficit therefore persists under conventional capture calculations, while its nuclear interpretation remains open" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), The gallium anomaly.
@@ -162,6 +150,18 @@
 - **Is it still open?** Disputed. One calculation says a rate about 20% lower removes the gap (2512.20560); a shell-model test finds no such drop (2611.09788); others also keep the anomaly (2507.13103, 2610.22219). Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 4. Decides if sterile neutrinos are hinted at, but reliable germanium nuclear calculations are specialist and disputed.
 - **Later papers opened:** [2512.20560](https://arxiv.org/abs/2512.20560), [2611.09788](https://arxiv.org/abs/2611.09788), [2507.13103](https://arxiv.org/abs/2507.13103), [2610.22219](https://arxiv.org/abs/2610.22219)
+
+<a id="q0925"></a>
+### Q0925 · What repeating energy pattern do five or more nucleons follow?
+
+**52 out of 100 · rank 830 · Still open · Not started**
+
+- **The question:** Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?
+- **In the authors' words:** "The replicating towers are a reflection of DSI" ... "four-component fermions the pattern of towers is not known" [2003.09974](https://arxiv.org/abs/2003.09974) (2020), Unraveling unnaturalness.
+- **What would settle it:** Precise few-body calculations for five and six nucleon-like particles at the critical strength.
+- **Is it still open?** Searched for five and six nucleon-like particles at critical strength. Studies near that limit cover up to four and some six-body nuclei (1903.08900, 1910.12627) without giving a general pattern. Looked on 2026-12-26.
+- **Scores:** step towards unification 1, chance of real progress by ai agents 2.5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 3.5, suits ai agents 2.5, worth it even if we fall short 3.5. Five and six body calculations at critical strength are heavy for four cores, and the answer stays inside few-body physics.
+- **Later papers opened:** [1903.08900](https://arxiv.org/abs/1903.08900), [1910.12627](https://arxiv.org/abs/1910.12627)
 
 <a id="q0664"></a>
 ### Q0664 · How much energy does it cost to have more neutrons than protons?

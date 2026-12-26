@@ -8,7 +8,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |
 | [next-round](next-round) | Why we retired them: 21 of the best checked, none worth a round | Finished |
-| [open-problems](open-problems) | Problems that physicists say are open, in their own words | Being built |
+| [open-problems](open-problems) | Problems that physicists say are open, in their own words | [Ranked list](../OPEN-PROBLEMS.md) |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |
 | [quiet-vacuum](quiet-vacuum) | Can non-quantum gravity leave empty space quiet? | Finished. It can; the narrower theorem was already known |

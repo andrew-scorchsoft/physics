@@ -35,7 +35,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Save findings little and often, because sessions end without warning.
 
 **Choosing work**
-- Start from a problem that physicists say is open, from `explorations/open-problems/`. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
+- Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
 - "Still open" there means we looked and found no answer. Check again before you start, and mark it solved if it is.
 - Our own ideas are welcome if they help solve a listed problem, or if you can quote a paper that asks the question.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.

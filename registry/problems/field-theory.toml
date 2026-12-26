@@ -870,9 +870,9 @@ state = "open"
 state_note = "We searched for classifications of theories with this much supersymmetry, including ones without a usual formula. We found no proof and no outside candidate."
 looked = "2026-12-26"
 latest = []
-scores = [2.5, 2, 5, 4, 3.5, 3.5, 3]
-scorers = 2
-score_note = "Widely believed. Bootstrap constraints help, but a proof covering theories without formulas is distant."
+scores = [2.5, 1.5, 5, 3.5, 3.5, 3.5, 3]
+scorers = 3
+score_note = "A clean and widely believed claim, but no known method handles theories without a formula, so a general proof looks out of reach."
 
 [[problem]]
 id = "Q0494"

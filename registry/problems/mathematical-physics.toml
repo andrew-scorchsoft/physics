@@ -156,9 +156,9 @@ looked = "2026-12-26"
 context_after = "what can be learned from the bootstrap constraints"
 latest = ["2606.01167"]
 flag = "Overlaps Q0078"
-scores = [3, 3, 3, 3, 3, 4, 3]
-scorers = 1
-score_note = "First calculation: apply the recent summation rule to black hole backgrounds on other seven-dimensional spaces and compare with dual indices."
+scores = [3, 3, 3.5, 3, 2.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: apply the new summation rule to other backgrounds and compare with known logarithms. Part may already be done."
 
 [[problem]]
 id = "Q0079"
@@ -311,9 +311,9 @@ state = "partly"
 state_note = "2609.13381 finds one algebra that contains two of the known versions, including the curved-space one. 2602.03365 covers higher spin. No map joining all of them was found."
 looked = "2026-12-26"
 latest = ["2609.13381", "2602.03365"]
-scores = [3, 3, 4, 3, 2, 5, 4]
-scorers = 1
-score_note = "First calculation: compare deformed brackets and seek an invariant that separates the algebras. Partly unified already."
+scores = [2.5, 3, 3.5, 2.5, 2.5, 4.5, 4]
+scorers = 2
+score_note = "First calculation: compare commutators of the deformed algebras order by order. Useful mathematics, but the partial merger already published takes some of the prize."
 
 [[problem]]
 id = "Q0123"
@@ -1820,9 +1820,9 @@ state = "open"
 state_note = "2606.13771 applies bootstrap-style semidefinite bounds to lattices and gets sharp cases in 2, 4, 8 and 24 dimensions. It is not an exact map between stronger packing bounds and stronger quantum-theory bounds."
 looked = "2026-12-26"
 latest = ["2606.13771", "2205.00025"]
-scores = [2, 3, 3, 3, 4, 4, 3]
-scorers = 1
-score_note = "Compare three-point packing bounds with spinning modular constraints in small cases. Elegant link, limited effect on real gravity."
+scores = [2, 2.5, 3, 3.5, 4, 4, 3]
+scorers = 2
+score_note = "Attractive bridge between fields, but strong groups have looked and an exact map may simply not exist."
 
 [[problem]]
 id = "Q0961"

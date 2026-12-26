@@ -17,34 +17,10 @@
 - **Later papers opened:** [2606.18397](https://arxiv.org/abs/2606.18397), [2604.14067](https://arxiv.org/abs/2604.14067), [2603.29839](https://arxiv.org/abs/2603.29839)
 - **Note from the check:** Self-contained numerical check with new tools available..
 
-<a id="q1027"></a>
-### Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?
-
-**77 out of 100 · rank 4 · Still open · Not started**
-
-- **The question:** One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?
-- **In the authors' words:** "which demands a positive time delay" ... "whether locality and asymptotic causality imply each other" [2412.08634](https://arxiv.org/abs/2412.08634) (2024), Abstract or front matter.
-- **What would settle it:** A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other.
-- **Is it still open?** Searched asymptotic causality with polynomial boundedness, Shapiro delay and nonlocal amplitudes. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. No counterexample found. Looked on 2026-12-26.
-- **Scores:** step towards unification 4, chance of real progress by ai agents 4, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. Compute eikonal time delays for simple nonlocal amplitudes and look for one that obeys one rule and breaks the other.
-- **Later papers opened:** [2512.17828](https://arxiv.org/abs/2512.17828)
-
-<a id="q1028"></a>
-### Q1028 · Does asymptotically safe gravity respect cause and effect and conserve probability?
-
-**76 out of 100 · rank 5 · Partly solved · Not started**
-
-- **The question:** Asymptotic safety says gravity stays well behaved because its strengths settle to fixed values at very high energy. There is good evidence that such a point exists. It isn't known whether the low-energy physics it leads to passes the tests that causality and conservation of probability impose.
-- **In the authors' words:** "There is a critical open question, namely whether the theory is physically viable in that it respects causality and unitarity." [2405.08862](https://arxiv.org/abs/2405.08862) (2024), Abstract or front matter.
-- **What would settle it:** The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity.
-- **Is it still open?** 2603.10168 computes scalar scattering through gravitons with a cross-section respecting unitarity at high energy. 2602.21285 shows a fixed point alone doesn't bound amplitudes. 2610.29717 still calls unitarity and causality unsettled. Looked on 2026-12-26.
-- **Scores:** step towards unification 5, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. Take published flow results, extract low-energy strengths and compare with causality bounds. Truncation errors limit the conclusion.
-- **Later papers opened:** [2603.10168](https://arxiv.org/abs/2603.10168), [2602.21285](https://arxiv.org/abs/2602.21285), [2610.29717](https://arxiv.org/abs/2610.29717)
-
 <a id="q0433"></a>
 ### Q0433 · Exactly how light can a massive graviton be before its theory fails?
 
-**76 out of 100 · rank 7 · Still open · Not started**
+**76 out of 100 · rank 5 · Still open · Not started**
 
 - **The question:** If gravitons had a small mass, the theory would only be valid up to some energy. Consistency rules say that the mass cannot be far below that energy, but the first estimate used only some of the rules. What is the exact limit?
 - **In the authors' words:** "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale" ... "it would be interesting to improve that analysis to find sharp bounds on the allowed ratio" [2402.13327](https://arxiv.org/abs/2402.13327) (2024), Discussion.
@@ -55,7 +31,7 @@
 <a id="q0429"></a>
 ### Q0429 · Are Einstein's gravity and string theory the only simple graviton theories?
 
-**74 out of 100 · rank 11 · Still open · Not started**
+**74 out of 100 · rank 9 · Still open · Not started**
 
 - **The question:** It is conjectured that classical graviton collisions cannot grow too fast with energy. If that is assumed, are the formulas from Einstein's theory and from string theory the only possible ones?
 - **In the authors' words:** "It is also interesting to consider classical S-matrices for gravitons" ... "an important open question is the uniqueness of Einstein gravity and the tree-level superstring amplitudes" [2203.02421](https://arxiv.org/abs/2203.02421) (2022), Unitarity versus Positivity.
@@ -68,7 +44,7 @@
 <a id="q0437"></a>
 ### Q0437 · How strongly does gravity loosen the limits on light's self-interaction?
 
-**74 out of 100 · rank 13 · Still open · Not started**
+**74 out of 100 · rank 11 · Still open · Not started**
 
 - **The question:** Without gravity, basic principles fix the sign of the tiny force between light beams. Gravity should allow a small violation, but in four dimensions the calculation has been infinite. What is the finite allowance once photon polarisation is included?
 - **In the authors' words:** "give a positive semidefinite kernel on the joint space of modes and polarizations on both physical cuts" ... "We leave this construction to future work" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Conclusion.
@@ -79,10 +55,22 @@
 - **Later papers opened:** [2203.08164](https://arxiv.org/abs/2203.08164), [2603.15755](https://arxiv.org/abs/2603.15755), [2611.17408](https://arxiv.org/abs/2611.17408), [2404.07254](https://arxiv.org/abs/2404.07254), [2610.19149](https://arxiv.org/abs/2610.19149)
 - **Note from the check:** Same source as Q0436, which needs a similar tool..
 
+<a id="q1028"></a>
+### Q1028 · Does asymptotically safe gravity respect cause and effect and conserve probability?
+
+**73 out of 100 · rank 14 · Partly solved · Not started**
+
+- **The question:** Asymptotic safety says gravity stays well behaved because its strengths settle to fixed values at very high energy. There is good evidence that such a point exists. It isn't known whether the low-energy physics it leads to passes the tests that causality and conservation of probability impose.
+- **In the authors' words:** "There is a critical open question, namely whether the theory is physically viable in that it respects causality and unitarity." [2405.08862](https://arxiv.org/abs/2405.08862) (2024), Abstract or front matter.
+- **What would settle it:** The low-energy strengths it predicts, computed with controlled errors and compared with the known limits from causality and unitarity.
+- **Is it still open?** 2603.10168 computes scalar scattering through gravitons with a cross-section respecting unitarity at high energy. 2602.21285 shows a fixed point alone doesn't bound amplitudes. 2610.29717 still calls unitarity and causality unsettled. Looked on 2026-12-26.
+- **Scores:** step towards unification 4.5, chance of real progress by ai agents 2.5, clear finish line 3, do physicists want it? 5, how sure are we that it's open? 3.5, suits ai agents 3, worth it even if we fall short 4. Would make or break a leading rival to strings, but the approximations carry uncontrolled errors that days of computing will not remove.
+- **Later papers opened:** [2603.10168](https://arxiv.org/abs/2603.10168), [2602.21285](https://arxiv.org/abs/2602.21285), [2610.29717](https://arxiv.org/abs/2610.29717)
+
 <a id="q0541"></a>
 ### Q0541 · What are the extra moving parts in twisted-space gravity?
 
-**73 out of 100 · rank 21 · Still open · Not started**
+**73 out of 100 · rank 19 · Still open · Not started**
 
 - **The question:** When gravity is described by the twisting of space and then modified, the maths shows more independent motions than Einstein's theory has. What are they, how many are there, and why do they vanish around simple universes?
 - **In the authors' words:** "It is very interesting to study the degrees of freedom in" ... "the precise meaning of the extra degrees of freedom is an open question in the field" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The Einstein-Hilbert Action -- Nonlinear Extensions.
@@ -91,6 +79,18 @@
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 5, suits ai agents 5, worth it even if we fall short 4.5. Published counts contradict each other. First calculation: an independent computer-algebra constraint count for generic f(T) backgrounds.
 - **Later papers opened:** [2405.14184](https://arxiv.org/abs/2405.14184), [2502.07890](https://arxiv.org/abs/2502.07890), [2410.03422](https://arxiv.org/abs/2410.03422)
 - **Note from the check:** Closely related to Q0542 and Q0543 (same source)..
+
+<a id="q1027"></a>
+### Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?
+
+**72 out of 100 · rank 21 · Still open · Not started**
+
+- **The question:** One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?
+- **In the authors' words:** "which demands a positive time delay" ... "whether locality and asymptotic causality imply each other" [2412.08634](https://arxiv.org/abs/2412.08634) (2024), Abstract or front matter.
+- **What would settle it:** A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other.
+- **Is it still open?** Searched asymptotic causality with polynomial boundedness, Shapiro delay and nonlocal amplitudes. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. No counterexample found. Looked on 2026-12-26.
+- **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: build trial amplitudes with exponential growth and compute their time delays. One explicit counterexample would settle a direction.
+- **Later papers opened:** [2512.17828](https://arxiv.org/abs/2512.17828)
 
 <a id="q0032"></a>
 ### Q0032 · Does the discrete formula for curvature work in every spacetime?
@@ -119,7 +119,7 @@
 <a id="q0919"></a>
 ### Q0919 · Can quantum gravity exist without making the Higgs particle enormously heavy?
 
-**70 out of 100 · rank 33 · Still open · Not started**
+**70 out of 100 · rank 32 · Still open · Not started**
 
 - **The question:** Any new heavy physics tends to drag the Higgs mass up towards its own scale, and gravity's scale is about 17 powers of ten higher. Some people hope quantum gravity 'takes care of itself' and leaves the Higgs alone. Is there even one worked example where it does?
 - **In the authors' words:** "proponents of this idea should then commit to demonstrating a proof of principle, as it is a highly non-trivial thing to ask from the theory of gravity" [2205.05708](https://arxiv.org/abs/2205.05708) (2022), The Electroweak Hierarchy Problem.
@@ -132,7 +132,7 @@
 <a id="q0926"></a>
 ### Q0926 · What share of sensible-looking theories can come from string theory?
 
-**70 out of 100 · rank 34 · Partly solved · Not started**
+**70 out of 100 · rank 33 · Partly solved · Not started**
 
 - **The question:** Many theories of particles look consistent at low energy, but only some can be joined to quantum gravity. If string theory allows nearly all of them, it predicts little, and if it allows very few, it predicts a lot. For a well-defined family of theories, what fraction survives?
 - **In the authors' words:** "what, precisely, is the space on which one seeks to define a measure" ... "it is unclear how much volume of the space of" [1812.08975](https://arxiv.org/abs/1812.08975) (2018), Naturalness in the multiverse.
@@ -145,7 +145,7 @@
 <a id="q0039"></a>
 ### Q0039 · Does evidence for safe quantum gravity survive a fairer treatment of the background?
 
-**70 out of 100 · rank 38 · Still open · Not started**
+**70 out of 100 · rank 37 · Still open · Not started**
 
 - **The question:** The evidence that gravity has a well-behaved high-energy fixed point often splits spacetime into a fixed background plus ripples and then treats the two alike. The minimal essential scheme keeps only physically meaningful couplings. Does its stable fixed point survive when background and ripples are treated separately?
 - **In the authors' words:** "a critical open question is the extension of the MES to setups beyond the background field approximation" [2312.03831](https://arxiv.org/abs/2312.03831) (2023), Discussion.
@@ -157,7 +157,7 @@
 <a id="q0207"></a>
 ### Q0207 · What rule truly links the size of vacuum energy to light particles?
 
-**70 out of 100 · rank 40 · Still open · Not started**
+**70 out of 100 · rank 39 · Still open · Not started**
 
 - **The question:** The anti-de Sitter distance conjecture says that as negative vacuum energy tends to zero, an infinite set of particles becomes light at a fixed rate. Some string solutions break the strongest version, and others may break a refined one. What is the correct statement?
 - **In the authors' words:** "The correct formulation of the ADC is therefore an open question" [2107.00019](https://arxiv.org/abs/2107.00019) (2021), Conclusions.
@@ -169,7 +169,7 @@
 <a id="q0883"></a>
 ### Q0883 · Does quantum gravity limit how strongly charged a Higgs-like field can be?
 
-**69 out of 100 · rank 51 · Partly solved · Not started**
+**69 out of 100 · rank 50 · Partly solved · Not started**
 
 - **The question:** The weak gravity conjecture demands light charged particles, but a Higgs-like field with a huge charge could make them far heavier or more highly charged than expected. That loophole weakens many predictions about our world. Does quantum gravity put an upper limit on such a field's charge?
 - **In the authors' words:** "upper bound on the charge" ... "Very little work has gone into arguing for such an upper bound" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Higgsing.
@@ -233,7 +233,7 @@
 <a id="q0436"></a>
 ### Q0436 · Can limits on new physics be made sharp once gravity is included?
 
-**68 out of 100 · rank 71 · Still open · Not started**
+**68 out of 100 · rank 70 · Still open · Not started**
 
 - **The question:** In our four dimensions, gravity's long reach makes standard consistency limits infinite. Placing the particles between reflecting walls removes the infinity but mixes many unknown strengths together. Can the walls method be tuned to limit each one separately?
 - **In the authors' words:** "Whether they can isolate a finite set of Wilson coefficients as in flat-space CSDRs remains open" [2610.19149](https://arxiv.org/abs/2610.19149) (2026), Low-energy amplitude and EFT bounds.
@@ -244,23 +244,23 @@
 - **Later papers opened:** [2610.19149](https://arxiv.org/abs/2610.19149), [2611.14595](https://arxiv.org/abs/2611.14595), [2611.03510](https://arxiv.org/abs/2611.03510)
 - **Note from the check:** Same source as Q0437, which needs a similar tool..
 
-<a id="q1037"></a>
-### Q1037 · Must gravity in three dimensions have states just below its safe black hole range?
+<a id="q0542"></a>
+### Q0542 · Is there any healthy twisted-space theory that is truly new?
 
-**68 out of 100 · rank 75 · Partly solved · Not started**
+**68 out of 100 · rank 72 · Partly solved · Not started**
 
-- **The question:** Quantum gravity in a three-dimensional box is described by a two-dimensional theory. At high enough energy, its number of states follows a universal black hole formula. Just above the lightest black hole there is a middle range that isn't understood. Must every such theory have at least one state there?
-- **In the authors' words:** "it is an open question whether there must be any states at all within this window" [1903.06272](https://arxiv.org/abs/1903.06272) (2019), 3d gravity and summary of existing bounds.
-- **What would settle it:** A proof from consistency rules that the range can't be empty, or an example theory in which it is.
-- **Is it still open?** 1905.01319 proves a state must lie below about c/8.5, so theories with nothing lighter than a black hole can't leave the range empty. 2610.31413 pushes this to c/12 under a spectral-statistics assumption. Theories with lighter states are not covered. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 3. Run modular bootstrap for spectra with light states to see if the window can be empty. Pure-gravity-like theories are done.
-- **Later papers opened:** [1905.01319](https://arxiv.org/abs/1905.01319), [2610.31413](https://arxiv.org/abs/2610.31413), [2609.39930](https://arxiv.org/abs/2609.39930), [1903.06272](https://arxiv.org/abs/1903.06272)
-- **Note from the check:** Nearly answered in 2019, weeks after the source, for pure-gravity-like theories..
+- **The question:** Gravity can be written using twisting instead of curving. Changed versions tend to be unstable, or turn out to be ordinary curved-space theories in disguise. Is there one that is both healthy and different?
+- **In the authors' words:** "are there any consistent teleparallel modified gravity models that do not have a metric equivalent?" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Modified Gravity.
+- **What would settle it:** An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists.
+- **Is it still open?** 2406.19355 finds a ghost-free class, but it is equivalent to ordinary scalar-tensor theories. No healthy and inequivalent example, and no theorem against one, was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 4.5. First calculation: count the moving parts of quadratic and cubic torsion theories around curved backgrounds. Tedious algebra that suits us.
+- **Later papers opened:** [2406.19355](https://arxiv.org/abs/2406.19355), [2609.04448](https://arxiv.org/abs/2609.04448), [2503.18972](https://arxiv.org/abs/2503.18972)
+- **Note from the check:** Closely related to Q0541..
 
 <a id="q0064"></a>
 ### Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?
 
-**68 out of 100 · rank 78 · Still open · Not started**
+**68 out of 100 · rank 77 · Still open · Not started**
 
 - **The question:** In a simple two-dimensional closed universe that ends in a crunch, what an observer measures grows without limit near the end. Do very small effects from spacetimes with extra handles or wormholes make the answer finite?
 - **In the authors' words:** "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Discussion.
@@ -273,7 +273,7 @@
 <a id="q0104"></a>
 ### Q0104 · Can a shortcut through space ever beat light on the edge?
 
-**67 out of 100 · rank 90 · Partly solved · Not started**
+**67 out of 100 · rank 88 · Partly solved · Not started**
 
 - **The question:** A theorem says that in Einstein's gravity with ordinary matter, no signal through the inside of a holographic space can beat one travelling along its edge. The dual theory needs this to keep cause before effect. Which other theories of gravity obey it?
 - **In the authors' words:** "the aforementioned requirement was satisfied in smooth dual geometries" ... "Extensions of the statement to other forms of gravitational dynamics are unknown" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
@@ -283,36 +283,23 @@
 - **Later papers opened:** [1604.03944](https://arxiv.org/abs/1604.03944), [2107.01219](https://arxiv.org/abs/2107.01219)
 - **Note from the check:** 1604.03944 predates the source.
 
-<a id="q0542"></a>
-### Q0542 · Is there any healthy twisted-space theory that is truly new?
+<a id="q1037"></a>
+### Q1037 · Must gravity in three dimensions have states just below its safe black hole range?
 
-**67 out of 100 · rank 95 · Partly solved · Not started**
+**67 out of 100 · rank 89 · Partly solved · Not started · Others may be racing for it**
 
-- **The question:** Gravity can be written using twisting instead of curving. Changed versions tend to be unstable, or turn out to be ordinary curved-space theories in disguise. Is there one that is both healthy and different?
-- **In the authors' words:** "are there any consistent teleparallel modified gravity models that do not have a metric equivalent?" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Modified Gravity.
-- **What would settle it:** An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists.
-- **Is it still open?** 2406.19355 finds a ghost-free class, but it is equivalent to ordinary scalar-tensor theories. No healthy and inequivalent example, and no theorem against one, was found. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 5. First calculation: Hamiltonian and perturbation analysis of teleparallel Lagrangian classes by computer algebra, checking ghosts and strong coupling.
-- **Later papers opened:** [2406.19355](https://arxiv.org/abs/2406.19355), [2609.04448](https://arxiv.org/abs/2609.04448), [2503.18972](https://arxiv.org/abs/2503.18972)
-- **Note from the check:** Closely related to Q0541..
-
-<a id="q0884"></a>
-### Q0884 · Can string theory make enormous charge ratios out of small ones?
-
-**67 out of 100 · rank 98 · Partly solved · Not started**
-
-- **The question:** A 'clockwork' chain of fields turns many small numbers into one giant one, so light particles could have charges differing by a factor like 100 trillion. This would allow a tiny photon mass that quantum gravity otherwise seems to disfavour. Does any real string construction contain such a chain?
-- **In the authors' words:** "a large integer could be obtained as a product of smaller integers, as in the clockwork scenario" ... "It remains to be seen if such scenarios can be found in the Landscape." [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Mass of the photon or dark photons.
-- **What would settle it:** A string model with a working clockwork chain of charges, or a general limit on how long such a chain can be.
-- **Is it still open?** 1709.02392 finds that string theory limits the length and size of such chains in the models it studies. We found no working string example and no general limit. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 4. First calculation: search tadpole-limited charge matrices in intersecting-brane models for long chains. A limit would remove a loophole for tiny photon masses.
-- **Later papers opened:** [1709.02392](https://arxiv.org/abs/1709.02392), [1810.05647](https://arxiv.org/abs/1810.05647)
-- **Note from the check:** Older than the source; same limit as Q0883.
+- **The question:** Quantum gravity in a three-dimensional box is described by a two-dimensional theory. At high enough energy, its number of states follows a universal black hole formula. Just above the lightest black hole there is a middle range that isn't understood. Must every such theory have at least one state there?
+- **In the authors' words:** "it is an open question whether there must be any states at all within this window" [1903.06272](https://arxiv.org/abs/1903.06272) (2019), 3d gravity and summary of existing bounds.
+- **What would settle it:** A proof from consistency rules that the range can't be empty, or an example theory in which it is.
+- **Is it still open?** 1905.01319 proves a state must lie below about c/8.5, so theories with nothing lighter than a black hole can't leave the range empty. 2610.31413 pushes this to c/12 under a spectral-statistics assumption. Theories with lighter states are not covered. Looked on 2026-12-26.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 2.5, suits ai agents 4, worth it even if we fall short 3. First calculation: check spectra of known theories with light states for an empty window. Mostly answered for pure gravity.
+- **Later papers opened:** [1905.01319](https://arxiv.org/abs/1905.01319), [2610.31413](https://arxiv.org/abs/2610.31413), [2609.39930](https://arxiv.org/abs/2609.39930), [1903.06272](https://arxiv.org/abs/1903.06272)
+- **Note from the check:** Nearly answered in 2019, weeks after the source, for pure-gravity-like theories..
 
 <a id="q0857"></a>
 ### Q0857 · Can a fluid-like system ever obey Einstein's equations?
 
-**66 out of 100 · rank 116 · Still open · Not started**
+**66 out of 100 · rank 107 · Still open · Not started**
 
 - **The question:** Sound in an ultracold gas moves as if through curved spacetime, so gravity might also emerge from something like a fluid. But the gas's effective spacetime follows fluid equations, not Einstein's. Is there any such many-particle system whose effective spacetime does obey Einstein's equations, and if not, why not?
 - **In the authors' words:** "to understand how the Einstein equations could be recovered, and if this is not possible, to at least understand why" ... "This is largely an open problem, although some promising steps have been taken" [0907.2839](https://arxiv.org/abs/0907.2839) (2009), Diffeomorphism invariance at the dynamical level.
@@ -325,7 +312,7 @@
 <a id="q1031"></a>
 ### Q1031 · Why do some gravity theories avoid infinities that nothing seems to forbid?
 
-**66 out of 100 · rank 118 · Still open · Not started**
+**66 out of 100 · rank 109 · Still open · Not started**
 
 - **The question:** Quantum gravity calculations usually give infinite answers. Two theories with extra supersymmetry stay finite at three and four loops, meaning high levels of precision, where symmetry seemed to allow an infinity. What cancels it, and does the cancellation go on?
 - **In the authors' words:** "supergravity at four loops are ultraviolet finite" ... "No satisfactory standard-symmetry explanation has been found as yet for these cases, despite some effort." [1510.03448](https://arxiv.org/abs/1510.03448) (2015), Introduction.
@@ -338,7 +325,7 @@
 <a id="q0855"></a>
 ### Q0855 · Is empty space the most entangled it can be once gravitons count?
 
-**66 out of 100 · rank 119 · Still open · Not started**
+**66 out of 100 · rank 110 · Still open · Not started**
 
 - **The question:** Einstein's equations follow if entanglement in a small ball of empty space doesn't change under tiny disturbances. That only shows it is at a flat point, not a true maximum. At the next order gravitons join in: does empty space really have the most entanglement?
 - **In the authors' words:** "One would expect that graviton contributions would appear at this order, and it would be interesting to examine how they play into the entanglement equilibrium story." [1908.05469](https://arxiv.org/abs/1908.05469) (2019), Future research directions.
@@ -350,7 +337,7 @@
 <a id="q0049"></a>
 ### Q0049 · Does asymptotically safe gravity forbid exact global symmetries?
 
-**66 out of 100 · rank 120 · Partly solved · Not started**
+**66 out of 100 · rank 111 · Partly solved · Not started**
 
 - **The question:** Black hole and string theory arguments say that quantum gravity allows no exact global symmetry, such as strict conservation of a charge with no force attached. Is this also true if gravity is an ordinary quantum field theory with a safe high-energy fixed point?
 - **In the authors' words:** "is supported by a variety of arguments from black-hole physics, string theory and holography, and it would be interesting to explore this foundational issue further in the direction that we have outlined in this paper" [2107.06897](https://arxiv.org/abs/2107.06897) (2021), Conclusions.
@@ -363,7 +350,7 @@
 <a id="q0030"></a>
 ### Q0030 · What is the right equation of motion for loop quantum gravity?
 
-**66 out of 100 · rank 125 · Still open · Not started**
+**66 out of 100 · rank 117 · Still open · Not started**
 
 - **The question:** The Hamiltonian constraint is the equation that says how quantum space evolves. In loop quantum gravity it can be written in several ways, and the finished versions do not faithfully mirror the symmetry algebra of Einstein's theory. Is there a version that does, and is it unique?
 - **In the authors' words:** "this construction requires a number of choices in the gravitational part of the quantum Hamiltonian constraint, and the physical meaning and implications of these choices still remain unclear" ... "these choices led to well-defined quantum constraints that could be imposed without anomalies" [2104.04394](https://arxiv.org/abs/2104.04394) (2021), Discussion.
@@ -376,7 +363,7 @@
 <a id="q0067"></a>
 ### Q0067 · Do instantons really repair gravity's negative probabilities?
 
-**66 out of 100 · rank 134 · Still open · Not started**
+**66 out of 100 · rank 126 · Still open · Not started**
 
 - **The question:** Wormholes carrying axion fields can make the gravitational sum over histories give forbidden negative results. Requiring tunnelling events, called instantons, to step in gives a bound on axions. Do they really restore every positivity condition?
 - **In the authors' words:** "we have not proved that positivity is in fact restored once instantons proliferate" [2605.05305](https://arxiv.org/abs/2605.05305) (2026), Discussion.
@@ -388,7 +375,7 @@
 <a id="q0066"></a>
 ### Q0066 · How many quantum states can an observer in an expanding universe access?
 
-**66 out of 100 · rank 147 · Still open · Not started**
+**66 out of 100 · rank 138 · Still open · Not started**
 
 - **The question:** When an observer is included, the space of quantum states of a de Sitter universe is estimated to be huge but finite, instead of having just one state. In the two-dimensional model of de Sitter gravity called JT gravity, what is its exact size?
 - **In the authors' words:** "determine the precise dimension of the Hilbert space" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Observers in de-Sitter space.
@@ -401,7 +388,7 @@
 <a id="q0059"></a>
 ### Q0059 · How coarse must discrete spacetime be to suppress non-spacetime webs?
 
-**66 out of 100 · rank 157 · Still open · Not started**
+**66 out of 100 · rank 149 · Still open · Not started**
 
 - **The question:** Most webs of cause and effect look nothing like spacetime. In causal set theory, quantum interference has been shown to suppress a large class of them, if the basic length is above about 1.1 times the Planck length. Is that the true threshold, or does the suppression also work below it?
 - **In the authors' words:** "We do not know whether these limits are sharp" ... "so two-layer causal sets are suppressed by a factor of order" [2405.14059](https://arxiv.org/abs/2405.14059) (2024), Suppression of ``bad'' causal sets.
@@ -414,7 +401,7 @@
 <a id="q0960"></a>
 ### Q0960 · Can counting triples of points at a horizon give black hole entropy?
 
-**66 out of 100 · rank 161 · Still open · Not started**
+**66 out of 100 · rank 153 · Still open · Not started**
 
 - **The question:** If spacetime is made of discrete points, a black hole's entropy might count small patterns of linked points that straddle the horizon. Counting pairs works in two dimensions but gives infinity in more. Does counting triples give a finite number proportional to the horizon's size in three dimensions?
 - **In the authors' words:** "there are indications that the case" ... "it would be interesting to explicitly test the triplets proposals" [2307.04150](https://arxiv.org/abs/2307.04150) (2023), The triplet proposal.
@@ -427,7 +414,7 @@
 <a id="q0434"></a>
 ### Q0434 · Can basic principles with gravity limit the masses of light hidden particles?
 
-**65 out of 100 · rank 181 · Still open · Not started**
+**65 out of 100 · rank 173 · Still open · Not started**
 
 - **The question:** Consistency with gravity seems to restrict what light, feebly interacting particles can exist, which would matter for dark matter searches. The usual arguments fail because the same light particles also change high-energy behaviour. Can a reliable limit still be proved?
 - **In the authors' words:** "whether robust unitarity-based arguments can yield interesting bounds on EFT spectra, such as the masses or relevant interactions of weakly coupled light particles" [2406.07606](https://arxiv.org/abs/2406.07606) (2024), Conclusion.
@@ -439,7 +426,7 @@
 <a id="q0014"></a>
 ### Q0014 · What does the no-boundary state look like in a general closed universe?
 
-**65 out of 100 · rank 185 · Partly solved · Not started**
+**65 out of 100 · rank 177 · Partly solved · Not started**
 
 - **The question:** The Hartle-Hawking proposal gives a natural quantum state for a closed universe by summing over smooth geometries with no beginning edge. For most closed universes nobody knows which geometry dominates that sum, or even whether the state can be normalised. Can either be determined?
 - **In the authors' words:** "a stable Euclidean solution that is a candidate to dominate the evaluation of $\Psi_\HH$ is not known" [2308.03663](https://arxiv.org/abs/2308.03663) (2023), Unnormalizable States and Unbounded Entropies.
@@ -451,7 +438,7 @@
 <a id="q0886"></a>
 ### Q0886 · How does 'gravity is weakest' work when forces are tangled together?
 
-**65 out of 100 · rank 194 · Partly solved · Not started**
+**65 out of 100 · rank 184 · Partly solved · Not started**
 
 - **The question:** The weak gravity conjecture limits each force separately. In string theory, forces are often linked by extra terms, called Chern-Simons terms, so that a charge of one kind can act as a charge of another. What is the right statement when forces are mixed like this?
 - **In the authors' words:** "the statement of the WGC in the presence of Chern-Simons terms is, at present, not well understood" [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Implications for general relativity.
@@ -464,7 +451,7 @@
 <a id="q0965"></a>
 ### Q0965 · Which complex-valued spacetimes really count in quantum gravity's sum?
 
-**65 out of 100 · rank 196 · Partly solved · Not started**
+**65 out of 100 · rank 185 · Partly solved · Not started**
 
 - **The question:** Gravity's version of a sum over histories is often estimated from a few special spacetimes, some with distances that are complex numbers. Many such solutions exist, but some give nonsense, so not all can count. What rule tells the genuine ones from the fakes?
 - **In the authors' words:** "it would be important to clarify what are the criteria for a complex geometry to be counted as a genuine saddle" [2602.13702](https://arxiv.org/abs/2602.13702) (2026), Supersymmetric on-shell action and holography.
@@ -476,7 +463,7 @@
 <a id="q0849"></a>
 ### Q0849 · Does a new entropy-based theory of gravity stay finite at tiny distances?
 
-**65 out of 100 · rank 207 · Still open · Not started**
+**65 out of 100 · rank 195 · Still open · Not started**
 
 - **The question:** A recent proposal gets Einstein's gravity as the large-scale limit of a quantum theory built from entropy, with only dimensionless constants in its equations. That is often a sign that a theory can be made sense of at any energy. Do quantum corrections really stay under control, or do the constants run off to infinity?
 - **In the authors' words:** "the investigation of its renormalization group properties and ultraviolet behavior represents a natural direction for future research" [2611.40067](https://arxiv.org/abs/2611.40067) (2026), Conclusions.
@@ -489,7 +476,7 @@
 <a id="q0871"></a>
 ### Q0871 · Does every negative-energy bubble of nothing start by growing?
 
-**65 out of 100 · rank 208 · Partly solved · Not started**
+**65 out of 100 · rank 196 · Partly solved · Not started**
 
 - **The question:** If space has a curled-up extra dimension, it can hold a bubble where that dimension shrinks away and space simply ends. Such bubbles can have total energy below zero, as low as you like. Do all of them, starting at rest, begin by expanding, or can one start by shrinking and form a naked singularity?
 - **In the authors' words:** "It remains an open question whether any time-symmetric Kaluza-Klein bubble spacetime with a negative energy always starts out expanding." [2507.22120](https://arxiv.org/abs/2507.22120) (2025), subsec:Acceleration.
@@ -502,7 +489,7 @@
 <a id="q0957"></a>
 ### Q0957 · Can any realistic collapsing matter avoid a singularity in covariant loop gravity?
 
-**65 out of 100 · rank 209 · Partly solved · Not started**
+**65 out of 100 · rank 197 · Partly solved · Not started**
 
 - **The question:** Models inspired by loop quantum gravity are often said to replace the crushing centre of a black hole with a bounce. In versions that respect Einstein's freedom of coordinates, simple collapsing dust still becomes singular. Does adding pressure, other matter or faster dust change that?
 - **In the authors' words:** "still an open question whether the collapse of other matter fields, or even of dust beyond the marginal LTB and Oppenheimer-Snyder collapse models or the introduction of pressure, can lead to nonsingular geometries" [2412.18054](https://arxiv.org/abs/2412.18054) (2024), Conclusions.
@@ -515,7 +502,7 @@
 <a id="q1066"></a>
 ### Q1066 · Which purely topological theories can sit beneath a theory of gravity?
 
-**64 out of 100 · rank 219 · Partly solved · Not started**
+**64 out of 100 · rank 207 · Partly solved · Not started**
 
 - **The question:** At very low energy, some theories contain no particles and depend only on how space is connected. Some of these turn up in string theory, while others seem impossible once gravity is included. What rule separates the allowed ones from the forbidden?
 - **In the authors' words:** "the pure 5d CS theory should be in the Swampland, while BF is not" ... "We leave the interesting question of the Swampland of low-energy tQFT's for future work." [2008.11729](https://arxiv.org/abs/2008.11729) (2020), Modulo 8 periodicity in d=8.
@@ -527,7 +514,7 @@
 <a id="q0747"></a>
 ### Q0747 · How does gravitational entropy change as an observer's clock gets fuzzier?
 
-**64 out of 100 · rank 232 · Still open · Not started**
+**64 out of 100 · rank 223 · Still open · Not started**
 
 - **The question:** In quantum gravity, a region's entropy can depend on the clock an observer carries. Formulas exist for a very sharp clock and for a very fuzzy one. What is the formula in between?
 - **In the authors' words:** "we will have described two regimes, semiclassical and antisemiclassical" ... "It would be very useful to understand how to interpolate between them" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Antisemiclassical regime.
@@ -540,7 +527,7 @@
 <a id="q0951"></a>
 ### Q0951 · Is there a true upper limit on gravity's strength at tiny scales?
 
-**64 out of 100 · rank 233 · Partly solved · Not started**
+**64 out of 100 · rank 225 · Partly solved · Not started**
 
 - **The question:** In the asymptotic safety approach, gravity becomes well behaved at very high energy. Above a certain strength, called the weak-gravity bound, matter seems to lose its own well-behaved solution. Is this a true limit on allowed theories or only a sign that the approximation has failed?
 - **In the authors' words:** "it is not established whether the WGB is a strict boundary for asymptotically safe theories, or whether it merely indicates the transition to a more strongly-coupled regime" [2212.07456](https://arxiv.org/abs/2212.07456) (2022), Step 2: The symmetry-preserving interactions which are generated by gravity feat.
@@ -552,7 +539,7 @@
 <a id="q0510"></a>
 ### Q0510 · How does full quantum gravity repair a series that never settles down?
 
-**64 out of 100 · rank 238 · Still open · Not started**
+**64 out of 100 · rank 232 · Still open · Not started**
 
 - **The question:** In three-dimensional gravity, corrections to a simple process form a series that grows without limit. Its growth points to an infinite set of strange geometries. Any complete theory must cancel this breakdown: how do heavy states such as black holes do it?
 - **In the authors' words:** "it is an open problem to specify the precise mechanism by which this is accomplished" ... "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs" [2302.12851](https://arxiv.org/abs/2302.12851) (2023), Introduction.
@@ -565,7 +552,7 @@
 <a id="q0893"></a>
 ### Q0893 · How should 'gravity is weakest' be stated when a force's strength keeps drifting?
 
-**64 out of 100 · rank 239 · Still open · Not started**
+**64 out of 100 · rank 233 · Still open · Not started**
 
 - **The question:** A stronger form of the weak gravity conjecture demands an infinite tower of charged particles. In our four dimensions, massless charged particles make a force's strength fade to zero at long distances, so the simple statement breaks down. At what distance should the force be measured, and what is the corrected rule?
 - **In the authors' words:** "due to these infrared divergences the 4d T/sLWGC cannot be defined using a strict infrared limit" ... "precise renormalized versions of these conjectures are not yet known" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), Supersymmetry and a conifold conundrum.
@@ -577,7 +564,7 @@
 <a id="q0072"></a>
 ### Q0072 · What makes the wormhole sum finite when ordinary matter is included?
 
-**64 out of 100 · rank 241 · Partly solved · Not started**
+**64 out of 100 · rank 235 · Partly solved · Not started**
 
 - **The question:** Wormhole contributions explain several puzzles about black hole information in simple models of gravity. When ordinary matter is added without supersymmetry, very narrow wormholes make the sums infinite. What physical effect cures this?
 - **In the authors' words:** "such loop corrections result in a well-known divergence for wormholes of higher genus whose regularization is still not understood" [2307.13051](https://arxiv.org/abs/2307.13051) (2023), Introduction.
@@ -589,7 +576,7 @@
 <a id="q0889"></a>
 ### Q0889 · What is the least you must assume to prove gravity is the weakest force?
 
-**63 out of 100 · rank 269 · Partly solved · Not started**
+**63 out of 100 · rank 262 · Partly solved · Not started**
 
 - **The question:** Basic rules such as cause coming before effect, and probabilities adding to one, limit theories with gravity. By themselves they don't always give the weak gravity conjecture, especially for magnetic-like gravitational charges. Which extra assumption about high energies is just enough?
 - **In the authors' words:** "understanding the minimal set of additional UV assumptions needed to imply the WGC is an important open problem" [2011.06083](https://arxiv.org/abs/2011.06083) (2020), Conclusions.
@@ -602,7 +589,7 @@
 <a id="q0304"></a>
 ### Q0304 · What can be measured in quantum gravity besides particle collisions in flat space?
 
-**63 out of 100 · rank 270 · Still open · Not started**
+**63 out of 100 · rank 263 · Still open · Not started**
 
 - **The question:** In quantum gravity most quantities depend on how you label points, so they are not physical. In nearly flat space the results of particle collisions are safe to use. Are there any other well-defined quantities that would also say what happens in the middle?
 - **In the authors' words:** "In asymptotically Minkowski space the S-matrix provides a sharp observable" ... "it remains unclear whether it is possible to go beyond this by defining additional gauge-invariant observables, analogous to Wilson lines" [2603.24429](https://arxiv.org/abs/2603.24429) (2026), Discussion.
@@ -614,7 +601,7 @@
 <a id="q0509"></a>
 ### Q0509 · Which histories should be summed to describe the birth of the universe?
 
-**63 out of 100 · rank 271 · Still open · Not started**
+**63 out of 100 · rank 264 · Still open · Not started**
 
 - **The question:** Two rival pictures of how the universe began come from the same sum over histories, with different choices of which time intervals to include. The mathematics alone does not fix the choice. Is there a physical principle that does?
 - **In the authors' words:** "To unambiguously determine the contour to be considered, we need some additional physical inputs" ... "We leave such considerations for future work" [2402.09981](https://arxiv.org/abs/2402.09981) (2024), Conclusions.
@@ -623,10 +610,23 @@
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2, clear finish line 2.5, do physicists want it? 4.5, how sure are we that it's open? 4.5, suits ai agents 2.5, worth it even if we fall short 3. Matters for how the universe began, but choosing a principle is a matter of argument more than calculation.
 - **Later papers opened:** [2610.23743](https://arxiv.org/abs/2610.23743), [2607.08815](https://arxiv.org/abs/2607.08815), [2605.16150](https://arxiv.org/abs/2605.16150), [2611.03789](https://arxiv.org/abs/2611.03789), [2612.18844](https://arxiv.org/abs/2612.18844)
 
+<a id="q0884"></a>
+### Q0884 · Can string theory make enormous charge ratios out of small ones?
+
+**63 out of 100 · rank 268 · Partly solved · Not started**
+
+- **The question:** A 'clockwork' chain of fields turns many small numbers into one giant one, so light particles could have charges differing by a factor like 100 trillion. This would allow a tiny photon mass that quantum gravity otherwise seems to disfavour. Does any real string construction contain such a chain?
+- **In the authors' words:** "a large integer could be obtained as a product of smaller integers, as in the clockwork scenario" ... "It remains to be seen if such scenarios can be found in the Landscape." [2201.08380](https://arxiv.org/abs/2201.08380) (2022), Mass of the photon or dark photons.
+- **What would settle it:** A string model with a working clockwork chain of charges, or a general limit on how long such a chain can be.
+- **Is it still open?** 1709.02392 finds that string theory limits the length and size of such chains in the models it studies. We found no working string example and no general limit. Looked on 2026-12-26.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3.5, do physicists want it? 2.5, how sure are we that it's open? 3, suits ai agents 4, worth it even if we fall short 3.5. First calculation: search brane charge matrices under tadpole limits for long chains. A bound in one class is realistic, a general one is not.
+- **Later papers opened:** [1709.02392](https://arxiv.org/abs/1709.02392), [1810.05647](https://arxiv.org/abs/1810.05647)
+- **Note from the check:** Older than the source; same limit as Q0883.
+
 <a id="q1040"></a>
 ### Q1040 · Does gravity have a magnetic partner to its newly found electric-like symmetry?
 
-**63 out of 100 · rank 277 · Still open · Not started**
+**63 out of 100 · rank 271 · Still open · Not started**
 
 - **The question:** Electromagnetism has a pair of symmetries that act on lines, one electric and one magnetic, and they explain much of its behaviour. A similar electric-like symmetry has been proposed for gravity. What is its magnetic partner, if there is one?
 - **In the authors' words:** "constructing the magnetic counterpart of our gravitational one-form symmetry stands as an open question" [2608.28736](https://arxiv.org/abs/2608.28736) (2026), Future Directions.
@@ -638,7 +638,7 @@
 <a id="q0281"></a>
 ### Q0281 · How do you find the true solutions when quantum matter bends space?
 
-**63 out of 100 · rank 278 · Still open · Not started**
+**63 out of 100 · rank 272 · Still open · Not started**
 
 - **The question:** When the energy of the quantum vacuum is put into Einstein's equations, they gain extra terms that allow runaway, unphysical solutions. The usual fix is to simplify the equations, which may change the answer. Is there a principled way to pick out the physical solutions of the full equations?
 - **In the authors' words:** "from which it is unclear how to extract physically meaningful solutions without resorting to further approximations, in particular order reduction as explained below" [2310.12668](https://arxiv.org/abs/2310.12668) (2023), The AHS-RSET and stellar spacetimes.
@@ -651,7 +651,7 @@
 <a id="q0946"></a>
 ### Q0946 · What does a spinning black hole look like in loop quantum gravity?
 
-**63 out of 100 · rank 279 · Still open · Not started**
+**63 out of 100 · rank 273 · Still open · Not started**
 
 - **The question:** Loop quantum gravity replaces the singularity in a still black hole with a smooth region. Real black holes spin, and so far spinning versions are made with a mathematical trick, not from the theory's own equations. What is the true spinning solution?
 - **In the authors' words:** "The construction of rotating LQGBHs from holonomy-corrected effective equations in LQG is still an open problem." [2012.08785](https://arxiv.org/abs/2012.08785) (2020), Discussions.
@@ -663,7 +663,7 @@
 <a id="q1017"></a>
 ### Q1017 · What sets the smallest scale for entanglement in a discrete spacetime?
 
-**63 out of 100 · rank 282 · Still open · Not started**
+**63 out of 100 · rank 276 · Still open · Not started**
 
 - **The question:** On a web of discrete points, entanglement across a horizon comes out far too large unless some contributions are cut off by hand. In simple flat cases the cut can be justified by a shortest wavelength. What rule tells you where to cut in a curved spacetime, such as around a black hole?
 - **In the authors' words:** "It is an open question how to motivate a minimum eigenvalue of the spectrum of" [2111.05879](https://arxiv.org/abs/2111.05879) (2021), A Covariant Truncation Scheme.
@@ -675,7 +675,7 @@
 <a id="q0061"></a>
 ### Q0061 · What shape do the straightest paths trace out in discrete spacetime?
 
-**63 out of 100 · rank 283 · Still open · Not started**
+**63 out of 100 · rank 277 · Still open · Not started**
 
 - **The question:** In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?
 - **In the authors' words:** "The question of whether this result holds for large intervals is still open" ... "Our results come from simulations; for example, in" [2611.09056](https://arxiv.org/abs/2611.09056) (2026), Shape of the tube and long-term behavior of the thickness.
@@ -689,7 +689,7 @@
 <a id="q1019"></a>
 ### Q1019 · Which discrete universes go through repeated Big Bangs?
 
-**63 out of 100 · rank 284 · Partly solved · Not started**
+**63 out of 100 · rank 278 · Partly solved · Not started**
 
 - **The question:** Causal set theory grows spacetime point by point using random rules. In some rules, single points appear that every other point lies before or after, like the pinch between one universe and the next. Which rules give endless pinches, and which give none?
 - **In the authors' words:** "The question then arises of which csg models have posts: this is currently an open problem, but it is possible to suggest an answer." [1510.05612](https://arxiv.org/abs/1510.05612) (2015), Growth processes.
@@ -702,7 +702,7 @@
 <a id="q0750"></a>
 ### Q0750 · Does Einstein's falling-lift idea hold for an observer in two states at once?
 
-**62 out of 100 · rank 294 · Still open · Not started**
+**62 out of 100 · rank 288 · Still open · Not started**
 
 - **The question:** Einstein said that gravity and acceleration feel the same nearby. Suppose the observer is a quantum object in a mixture of different accelerations. Is that equivalent to being in a mixture of different gravitational fields?
 - **In the authors' words:** "One interesting open problem which relates to frames and the relations between them is that of the equivalence principle in the presence of quantum effects" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), A semiclassical equivalence principle.
@@ -714,7 +714,7 @@
 <a id="q0084"></a>
 ### Q0084 · What simple rules make wormholes harmless in quantum gravity?
 
-**62 out of 100 · rank 296 · Partly solved · Not started**
+**62 out of 100 · rank 290 · Partly solved · Not started**
 
 - **The question:** Wormholes joining separate universes seem to make their physics depend on each other. One view is that they only describe an average over separate worlds, each with ordinary independent physics. Which basic rules for adding up spacetimes guarantee this?
 - **In the authors' words:** "simple axioms (say, regarding spacetime wormholes) that would allow us to take a general non-factorizing path integral and to write it as a direct sum" [2310.02189](https://arxiv.org/abs/2310.02189) (2023), Future directions.
@@ -726,7 +726,7 @@
 <a id="q0043"></a>
 ### Q0043 · Does gravity's high-energy fixed point survive in real time?
 
-**62 out of 100 · rank 299 · Partly solved · Not started**
+**62 out of 100 · rank 293 · Partly solved · Not started**
 
 - **The question:** Most evidence that gravity stays well behaved at high energies uses imaginary time, where space and time are treated alike. In real time, extra effects depend on the background spacetime and the quantum state. Could these change or remove the fixed point?
 - **In the authors' words:** "an infinite family of interacting propagators for any given effective average action, indexed by a smooth function" ... "Whether the choice of specific backgrounds and states can significantly alter this mechanism will be addressed in future works" [2310.20603](https://arxiv.org/abs/2310.20603) (2023), Conclusions.
@@ -739,7 +739,7 @@
 <a id="q0069"></a>
 ### Q0069 · Why does the count of an expanding universe's states come out complex?
 
-**62 out of 100 · rank 301 · Partly solved · Not started**
+**62 out of 100 · rank 295 · Partly solved · Not started**
 
 - **The question:** Gravity's sum over histories on a sphere is meant to count the states of a de Sitter universe, one with a positive cosmological constant. The answer carries a complex phase, which makes no sense for a count or a probability. What does the phase mean?
 - **In the authors' words:** "The phase of the gravitational path integral on" ... "The ultimate interpretation of this result is still open" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), de Sitter and S^D.
@@ -751,7 +751,7 @@
 <a id="q0284"></a>
 ### Q0284 · Can any quantum state reach the proposed limit on negative energy?
 
-**62 out of 100 · rank 305 · Still open · Not started**
+**62 out of 100 · rank 298 · Still open · Not started**
 
 - **The question:** The smeared null energy condition is a proposed limit on how much negative energy a light ray can meet when gravity is included. If no state ever reaches the limit, the true limit may be tighter. Is there a state that reaches it exactly?
 - **In the authors' words:** "It would be useful to have an explicit state that saturates the SNEC, but we do not know of one" ... "An obstacle to constructing such states is that gravitational backreaction cannot be neglected" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Comments.
@@ -763,7 +763,7 @@
 <a id="q0748"></a>
 ### Q0748 · Does gravitational entropy still make sense if observers' clocks affect each other?
 
-**62 out of 100 · rank 307 · Still open · Not started**
+**62 out of 100 · rank 300 · Still open · Not started**
 
 - **The question:** Recent work makes the entropy of a region of space finite by including observers with clocks. It assumes the clocks never influence each other or the matter around them. With gravity everything interacts, so does the result survive?
 - **In the authors' words:** "Interacting QRFs have not been studied in much detail in the literature" ... "It would be interesting to see whether much headway can be made in the gravitational setting" [2412.15502](https://arxiv.org/abs/2412.15502) (2024), Conclusion.
@@ -776,13 +776,13 @@
 <a id="q0050"></a>
 ### Q0050 · What full theory lies behind loop gravity's singularity-free black holes?
 
-**62 out of 100 · rank 311 · Partly solved · Not started**
+**62 out of 100 · rank 305 · Partly solved · Not started**
 
 - **The question:** Loop quantum gravity suggests corrected equations in which a perfectly round black hole has no singularity. These equations are written only for that special shape. Is there a full theory, with no symmetry assumed, that reduces to them?
 - **In the authors' words:** "The question is whether there is a covariant action for the full theory" ... "This is a technically difficult issue that is still open" [2301.01309](https://arxiv.org/abs/2301.01309) (2023), Discussion.
 - **What would settle it:** An action for general spacetimes whose static, spherical solutions are the proposed ones, or a proof that none exists.
 - **Is it still open?** Covariant 4D actions now give some of these solutions: mimetic gravity (2212.04605), quasi-topological gravity for the quantum Oppenheimer-Snyder case (2509.00137) and dust models (2512.24960). 2401.15040 disputes the mimetic link, and none is derived from loop gravity. Looked on 2026-12-26.
-- **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 2.5, suits ai agents 3.5, worth it even if we fall short 3.5. Several covariant actions already give some solutions. What remains is a link to loop gravity itself, with no clear first calculation.
+- **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 2.5, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: solve backwards for a covariant action giving each static solution. Actions already exist for some, but not from loop gravity.
 - **Later papers opened:** [2212.04605](https://arxiv.org/abs/2212.04605), [2509.00137](https://arxiv.org/abs/2509.00137), [2512.24960](https://arxiv.org/abs/2512.24960), [2401.15040](https://arxiv.org/abs/2401.15040)
 
 <a id="q0042"></a>
@@ -1015,7 +1015,7 @@
 <a id="q0959"></a>
 ### Q0959 · Can discrete spacetime explain why Einstein's equations hold?
 
-**60 out of 100 · rank 417 · Still open · Not started**
+**60 out of 100 · rank 418 · Still open · Not started**
 
 - **The question:** In most theories, local rules plus freedom of coordinates almost force Einstein's equations at large scales. Causal set theory builds spacetime from points linked only by cause and effect, and its rules can't be local. Why should Einstein's equations still appear?
 - **In the authors' words:** "it remains an open question whether CST or a similarly non-local discrete approach to quantum gravity can explain how the geometry of emergent spacetime conforms to GR" [2009.02951](https://arxiv.org/abs/2009.02951) (2020), Lorentz symmetry and discreteness entail non-locality.
@@ -1027,7 +1027,7 @@
 <a id="q0527"></a>
 ### Q0527 · Could a quantum jolt in dark energy save a tiny universe from collapse?
 
-**60 out of 100 · rank 420 · Still open · Not started**
+**60 out of 100 · rank 421 · Still open · Not started**
 
 - **The question:** In one version of gravity, dark energy and the total volume of spacetime cannot both be sharp, much as position and speed cannot in quantum theory. In a tiny universe the jitter in dark energy is huge. Could it make the universe grow large?
 - **In the authors' words:** "it renders small universes inconsistent" ... "It would be interesting to see whether such a small universe, that would quickly collapse in the ordinary GR setting, could grow large due to such fluctuation" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Quantum fluctuations.
@@ -1039,7 +1039,7 @@
 <a id="q0751"></a>
 ### Q0751 · Does a region's gravitational entropy depend on how you describe its edge?
 
-**60 out of 100 · rank 421 · Partly solved · Not started**
+**60 out of 100 · rank 422 · Partly solved · Not started**
 
 - **The question:** Cutting space into regions adds extra variables at the edge, called edge modes. Choosing them is like choosing an observer's frame of reference. Do different choices really give different entropies for the same region, and by how much?
 - **In the authors' words:** "a choice of dynamical edge modes yields a particular map from the physical phase space of a classical field theory to its extended phase space" ... "It would be interesting to understand this from the point of view of QRFs" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Outlook.
@@ -1051,7 +1051,7 @@
 <a id="q0928"></a>
 ### Q0928 · At exactly what energy does gravity stop being simple when strings are light?
 
-**60 out of 100 · rank 422 · Partly solved · Not started**
+**60 out of 100 · rank 423 · Partly solved · Not started**
 
 - **The question:** With many light particles around, gravity breaks down at a lower energy, called the species scale. When strings are the light objects, simple counting gives that energy times an extra logarithm, while symmetry arguments give only an added one. Which is right?
 - **In the authors' words:** "the species scale receives additive logarithmic corrections" ... "we could not find any multiplicative logarithmic correction, whose existence remains thus an open problem" [2306.08673](https://arxiv.org/abs/2306.08673) (2023), Discussion.
@@ -1065,7 +1065,7 @@
 <a id="q0971"></a>
 ### Q0971 · Does it matter when you remove gravity's fake variables: before or after quantising?
 
-**60 out of 100 · rank 424 · Still open · Not started**
+**60 out of 100 · rank 425 · Still open · Not started**
 
 - **The question:** General relativity has more variables than real freedoms. You can turn it into a quantum theory first and then remove the extras, or remove them first. The two routes agree in simple systems, but is that true for gravity, where it affects whether information could be stored at the edge of space?
 - **In the authors' words:** "The question whether or not Dirac and reduced phase space quantization are equivalent remains open" [1904.04434](https://arxiv.org/abs/1904.04434) (2019), Introduction.
@@ -1077,7 +1077,7 @@
 <a id="q0401"></a>
 ### Q0401 · Do two routes to quantum gravity in three dimensions agree?
 
-**60 out of 100 · rank 449 · Still open · Not started**
+**60 out of 100 · rank 450 · Still open · Not started**
 
 - **The question:** Three-dimensional gravity can be obtained by simplifying a six-dimensional theory. The two agree classically, but in the quantum theory the discarded parts can still contribute. Do the first quantum corrections match?
 - **In the authors' words:** "The reduction from 6D to 3D is a consistent truncation of the classical theory only" ... "It would be interesting to compare the quantum Kodaira-Spencer (BCOV) theory of" [2612.21964](https://arxiv.org/abs/2612.21964) (2026), Summary.
@@ -1087,22 +1087,10 @@
 - **Later papers opened:** [2608.19309](https://arxiv.org/abs/2608.19309), [2512.03142](https://arxiv.org/abs/2512.03142)
 - **Note from the check:** Same source as Q0400, and settled by nearly the same calculation..
 
-<a id="q0495"></a>
-### Q0495 · Which light particles can exist alongside gravity in a curved universe?
-
-**59 out of 100 · rank 476 · Still open · Not started**
-
-- **The question:** In anti-de Sitter space, a consistent theory of gravity is the same as a consistent theory on its edge. That makes it possible to test which lists of particles are allowed. What are the limits on their masses and forces once gravity is included?
-- **In the authors' words:** "understand the full set of constraints that the bootstrap imposes on this class of theories" ... "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity" [2202.11012](https://arxiv.org/abs/2202.11012) (2022), Bootstrapping quantum gravity in AdS.
-- **What would settle it:** Numerical or analytic bounds on particle masses and couplings for large curved universes, compared with known string examples.
-- **Is it still open?** Searched for bootstrap bounds on spectra with gravity in anti-de Sitter space. 2106.10274 bounds interaction strengths in terms of the heavy gap, not which light particles are allowed. Looked on 2026-12-26.
-- **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 2, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. Broad programme rather than a question. Numerical bounds with gravity in curved space are still technically hard.
-- **Later papers opened:** [2106.10274](https://arxiv.org/abs/2106.10274)
-
 <a id="q0499"></a>
 ### Q0499 · Can new symmetries fix the infinities in graviton collisions?
 
-**59 out of 100 · rank 492 · Partly solved · Not started**
+**59 out of 100 · rank 488 · Partly solved · Not started**
 
 - **The question:** Particles that interact by gravity never quite become free, which makes naive collision formulas infinite. Wrapping them in clouds of soft gravitons works poorly for gravity. A newly found symmetry gives another view of these clouds: does it give a consistent description?
 - **In the authors' words:** "further understand the implications of the biform symmetries for the infrared properties of gravity" ... "it would be interesting to understand whether this perspective can help overcome issues with its implementation in the gravitational context" [2612.39790](https://arxiv.org/abs/2612.39790) (2026), Conclusion and Outlook.
@@ -1114,7 +1102,7 @@
 <a id="q0017"></a>
 ### Q0017 · Can the spin foam model that acts like gluons also give gravity?
 
-**58 out of 100 · rank 527 · Still open · Not started**
+**58 out of 100 · rank 523 · Still open · Not started**
 
 - **The question:** In one regime, a leading spin foam model of quantum spacetime was found to behave like the theory of gluons, on a regular lattice background. Is there another regime of the same model, perhaps with large spins, where the same field behaves like gravity?
 - **In the authors' words:** "follows the Yang--Mills dynamics, with the regular lattice as the background" ... "It is open whether, and in which regime of the same amplitude, this connection acquires the dynamics of gravity" [2612.40411](https://arxiv.org/abs/2612.40411) (2026), Discussion.
@@ -1126,7 +1114,7 @@
 <a id="q0071"></a>
 ### Q0071 · Why is the state count infinite in a solvable two-dimensional universe?
 
-**58 out of 100 · rank 530 · Partly solved · Not started**
+**58 out of 100 · rank 526 · Partly solved · Not started**
 
 - **The question:** In an exactly solvable model of two-dimensional gravity, the sum over sphere-shaped histories is infinite. The same sum is supposed to give the entropy of an expanding universe. Does the infinity mean infinitely many states, a leftover symmetry that was not removed, or something else?
 - **In the authors' words:** "The correct interpretation of the divergence of the sphere partition function for this dilaton theory remains an open question" [2501.10265](https://arxiv.org/abs/2501.10265) (2025), Two-sphere partition function.
@@ -1135,22 +1123,22 @@
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 3, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 3. First calculation: compute the regulated sphere from the dual matrix integral and compare with the finite cousin model.
 - **Later papers opened:** [2505.24633](https://arxiv.org/abs/2505.24633)
 
-<a id="q0167"></a>
-### Q0167 · How can string theory add up spacetimes that don't solve its own equations?
+<a id="q0495"></a>
+### Q0495 · Which light particles can exist alongside gravity in a curved universe?
 
-**57 out of 100 · rank 574 · Still open · Not started**
+**57 out of 100 · rank 570 · Still open · Not started**
 
-- **The question:** Quantum gravity should add up all possible shapes of spacetime. String theory's standard method works only on shapes that already solve its equations. Is there a consistent way for it to include all the others?
-- **In the authors' words:** "we do not know even in principle how to include non-saddle geometries, since these do not correspond to consistent worldsheet theories" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Computing string partition functions.
-- **What would settle it:** A definition of the string path integral away from solutions that reproduces a known exact answer in a solvable case.
-- **Is it still open?** Searched off-shell strings and string field theory. 2211.16448 uses an off-shell method for black hole entropy at leading order. No general definition that reproduces an exact answer was found. Looked on 2026-12-26.
-- **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 1, worth it even if we fall short 3. Defining strings away from solutions is a deep foundational problem with no first calculation we could finish.
-- **Later papers opened:** [2211.16448](https://arxiv.org/abs/2211.16448)
+- **The question:** In anti-de Sitter space, a consistent theory of gravity is the same as a consistent theory on its edge. That makes it possible to test which lists of particles are allowed. What are the limits on their masses and forces once gravity is included?
+- **In the authors' words:** "understand the full set of constraints that the bootstrap imposes on this class of theories" ... "what are the bounds on the spectra of light particles and their low-energy couplings in the presence of gravity" [2202.11012](https://arxiv.org/abs/2202.11012) (2022), Bootstrapping quantum gravity in AdS.
+- **What would settle it:** Numerical or analytic bounds on particle masses and couplings for large curved universes, compared with known string examples.
+- **Is it still open?** Searched for bootstrap bounds on spectra with gravity in anti-de Sitter space. 2106.10274 bounds interaction strengths in terms of the heavy gap, not which light particles are allowed. Looked on 2026-12-26.
+- **Scores:** step towards unification 3.5, chance of real progress by ai agents 2, clear finish line 2, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 3, worth it even if we fall short 4. Important programme, but open-ended. Bootstrap numerics at large radius are demanding and there is no single finishing point.
+- **Later papers opened:** [2106.10274](https://arxiv.org/abs/2106.10274)
 
 <a id="q0055"></a>
 ### Q0055 · What does loop quantum gravity's free number mean?
 
-**57 out of 100 · rank 581 · Still open · Not started**
+**57 out of 100 · rank 577 · Still open · Not started**
 
 - **The question:** Loop quantum gravity contains a number, the Immirzi parameter, that sets the size of the smallest areas but drops out of Einstein's classical equations. Is it a real constant of nature with observable effects, does it change with scale, or is it a side effect of how the theory is built?
 - **In the authors' words:** "In particular, the meaning of $\gamma$ is unclear" [gr-qc/9710008](https://arxiv.org/abs/gr-qc/9710008) (1997), Physical.
@@ -1163,7 +1151,7 @@
 <a id="q0954"></a>
 ### Q0954 · Do different ways of fixing spacetime's volume give different quantum theories?
 
-**57 out of 100 · rank 594 · Partly solved · Not started**
+**57 out of 100 · rank 590 · Partly solved · Not started**
 
 - **The question:** Unimodular gravity is Einstein's theory with the local volume of spacetime held fixed, and it may ease the vacuum energy problem. There are several ways to impose this in a quantum calculation, and they give different-looking results. Are they really different theories?
 - **In the authors' words:** "The unimodularity condition is imposed differently from the procedure we adopt in this work" ... "It is unclear if such different prescriptions lead to inequivalent theories at the quantum level." [1907.11173](https://arxiv.org/abs/1907.11173) (2019), Higgs-Yukawa and (non-)Abelian gauge sector in unimodular gravity.
@@ -1175,7 +1163,7 @@
 <a id="q0013"></a>
 ### Q0013 · Where does the observer in quantum gravity's equations come from?
 
-**56 out of 100 · rank 608 · Partly solved · Not started**
+**56 out of 100 · rank 604 · Partly solved · Not started**
 
 - **The question:** To give a region of space a finite entropy, recent work adds an observer carrying a clock by hand. Can that observer be shown to arise from gravity itself, or from its holographic description, instead of being put in?
 - **In the authors' words:** "leads to the conclusion that there is an observer degree of freedom in the complementary subregion" ... "it remains an open question how this degree of freedom emerges from either a bulk quantum gravitational or holographic description" [2306.01837](https://arxiv.org/abs/2306.01837) (2023), Interpretation of the observer.
@@ -1185,10 +1173,22 @@
 - **Later papers opened:** [2406.02116](https://arxiv.org/abs/2406.02116), [2406.01669](https://arxiv.org/abs/2406.01669)
 - **Note from the check:** Meets the "settled by" test for special spacetimes, so narrow the question to general regions or exact de Sitter.
 
+<a id="q0167"></a>
+### Q0167 · How can string theory add up spacetimes that don't solve its own equations?
+
+**56 out of 100 · rank 607 · Still open · Not started**
+
+- **The question:** Quantum gravity should add up all possible shapes of spacetime. String theory's standard method works only on shapes that already solve its equations. Is there a consistent way for it to include all the others?
+- **In the authors' words:** "we do not know even in principle how to include non-saddle geometries, since these do not correspond to consistent worldsheet theories" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Computing string partition functions.
+- **What would settle it:** A definition of the string path integral away from solutions that reproduces a known exact answer in a solvable case.
+- **Is it still open?** Searched off-shell strings and string field theory. 2211.16448 uses an off-shell method for black hole entropy at leading order. No general definition that reproduces an exact answer was found. Looked on 2026-12-26.
+- **Scores:** step towards unification 4, chance of real progress by ai agents 1, clear finish line 2.5, do physicists want it? 4, how sure are we that it's open? 3.5, suits ai agents 1.5, worth it even if we fall short 3. Deep, but has no agreed framework for spacetimes that are not solutions, and no first calculation that we can name.
+- **Later papers opened:** [2211.16448](https://arxiv.org/abs/2211.16448)
+
 <a id="q0755"></a>
 ### Q0755 · How much can an observer learn before their clock collapses into a black hole?
 
-**56 out of 100 · rank 611 · Still open · Not started**
+**56 out of 100 · rank 608 · Still open · Not started**
 
 - **The question:** A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?
 - **In the authors' words:** "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work." [2612.29554](https://arxiv.org/abs/2612.29554) (2026), Discussion and Outlook.
@@ -1200,7 +1200,7 @@
 <a id="q0019"></a>
 ### Q0019 · Is supersymmetric higher-spin gravity consistent in an expanding universe?
 
-**56 out of 100 · rank 612 · Partly solved · Not started**
+**56 out of 100 · rank 609 · Partly solved · Not started**
 
 - **The question:** Higher-spin gravity extends gravity with infinitely many massless fields. Some papers say its supersymmetric version in de Sitter space gives unphysical negative probabilities, and others say it does not. Which is right?
 - **In the authors' words:** "The unitarity properties of the corresponding theory of supersymmetric higher-spin gravity in Lorentzian signature have not been settled" [2612.36103](https://arxiv.org/abs/2612.36103) (2026), A list of main results accompanied by technical details.
@@ -1212,7 +1212,7 @@
 <a id="q0022"></a>
 ### Q0022 · Is the strange second phase of simulated spacetime also a real universe?
 
-**56 out of 100 · rank 613 · Partly solved · Not started**
+**56 out of 100 · rank 610 · Partly solved · Not started**
 
 - **The question:** Simulations of quantum spacetime by causal dynamical triangulations have a phase that looks like an expanding de Sitter universe. Next to it lies a bifurcation phase with a less even structure. Does that phase also turn into a sensible classical spacetime at large scales?
 - **In the authors' words:** "also the bifurcation phase is interesting from a quantum gravity point of view, and has a good classical limit" [1905.08669](https://arxiv.org/abs/1905.08669) (2019), The bifurcation phase.
@@ -1224,7 +1224,7 @@
 <a id="q0749"></a>
 ### Q0749 · When must small ripples of gravity obey an extra energy rule?
 
-**56 out of 100 · rank 619 · Partly solved · Not started**
+**56 out of 100 · rank 616 · Partly solved · Not started**
 
 - **The question:** In a closed universe with symmetry, small ripples of gravity must obey an extra condition, or they can't be the start of a true solution. Recent definitions of gravitational entropy use the same condition for ordinary regions of space, where that reason doesn't apply. What justifies it there?
 - **In the authors' words:** "We provided some initial exploratory discussion on this issue." ... "it remains an important open question, and one which must be answered in order to obtain a full understanding of the scope of gravitational crossed product constructions" [2612.37167](https://arxiv.org/abs/2612.37167) (2026), Conclusion.
@@ -1236,7 +1236,7 @@
 <a id="q0778"></a>
 ### Q0778 · Is space in loop quantum gravity mostly built from its smallest pieces?
 
-**56 out of 100 · rank 620 · Still open · Not started**
+**56 out of 100 · rank 617 · Still open · Not started**
 
 - **The question:** In loop quantum gravity, space is a network whose links carry units of area. Many calculations assume that nearly every link carries the smallest unit, spin one half. Do the theory's own equations say so?
 - **In the authors' words:** "at the Planck scale, the spin-network state is dominated by the" ... "a definitive derivation from first principles remains an open problem in spin-foam dynamics" [2605.16316](https://arxiv.org/abs/2605.16316) (2026), The  j = 1/2  Sector.
@@ -1248,7 +1248,7 @@
 <a id="q0964"></a>
 ### Q0964 · Can matter on simulated quantum spacetime be solved exactly?
 
-**56 out of 100 · rank 647 · Partly solved · Not started**
+**56 out of 100 · rank 644 · Partly solved · Not started**
 
 - **The question:** Causal dynamical triangulations build quantum spacetime from small triangles with a built-in direction of time. In two dimensions the empty version is solved exactly, but with matter such as tiny magnets on it, most of what is known comes from computers. Is there an exact solution, and does matter change the geometry?
 - **In the authors' words:** "it is a pressing open problem in the study of CDT to find a method by which matter coupled to CDT can be analysed analytically" [1202.4322](https://arxiv.org/abs/1202.4322) (2012), Introduction.
@@ -1260,7 +1260,7 @@
 <a id="q0847"></a>
 ### Q0847 · Can gravity emerge from something simpler and still treat everything equally?
 
-**55 out of 100 · rank 667 · Still open · Not started**
+**55 out of 100 · rank 664 · Still open · Not started**
 
 - **The question:** Gravity might be a large-scale effect of something else, as sound is of atoms, and so stop making sense below some distance. But if everything falls in exactly the same way, there is no coordinate-free way to say where gravity stops. Can an emergent theory avoid this clash, or must it break the equal-falling rule by a detectable amount?
 - **In the authors' words:** "the key problem for emergent gravity is that exact equivalence implies a general coordinate invariance that prevents gravity from having a" [0904.0453](https://arxiv.org/abs/0904.0453) (2009), Principle of equivalence.
@@ -1273,7 +1273,7 @@
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
 
-**55 out of 100 · rank 670 · Partly solved · Not started**
+**55 out of 100 · rank 667 · Partly solved · Not started**
 
 - **The question:** Doubly special relativity changes Einstein's rules so that all observers agree on a tiny length or a huge energy as well as on the speed of light. The rules are worked out for energy and momentum. What spacetime, if any, goes with them?
 - **In the authors' words:** "It is unclear which type of spacetime picture is required by the DSR framework" [gr-qc/0210063](https://arxiv.org/abs/gr-qc/0210063) (2002), Which spacetimes are compatible with the DSR framework?.
@@ -1285,7 +1285,7 @@
 <a id="q0034"></a>
 ### Q0034 · How could a discrete quantum universe turn into smooth spacetime?
 
-**55 out of 100 · rank 671 · Still open · Not started**
+**55 out of 100 · rank 668 · Still open · Not started**
 
 - **The question:** Simulations of tiny two-dimensional causal sets, discrete webs of cause and effect, find a phase that is very uniform but does not look like spacetime at all. It could make a good starting state for a universe. What would drive it into a smooth, spacetime-like phase?
 - **In the authors' words:** "dominant causal sets satisfy some of the rudimentary features of early universe cosmology" ... "it is an open question how one exits this phase into a manifold-like phase" [1903.11544](https://arxiv.org/abs/1903.11544) (2019), A continuum-inspired dynamics.
@@ -1297,7 +1297,7 @@
 <a id="q0753"></a>
 ### Q0753 · How do you count possible universes without the choice of coordinates mattering?
 
-**55 out of 100 · rank 674 · Still open · Not started**
+**55 out of 100 · rank 671 · Still open · Not started**
 
 - **The question:** To say that a kind of universe is likely, you need a way of counting solutions of Einstein's equations. The count should respect every symmetry of the theory, including the freedom to relabel space and time. Does such a measure exist?
 - **In the authors' words:** "defining any measure on the phase space of general relativity invariant under all spacetime symmetries is far from being solved" ... "This open technical problem is in fact one of the main formal obstructions to obtaining a canonical formulation of quantum gravity." [2509.14720](https://arxiv.org/abs/2509.14720) (2025), Objections from mathematical and conceptual ambiguity.
@@ -1310,7 +1310,7 @@
 <a id="q0526"></a>
 ### Q0526 · Does fixing the volume of spacetime cure the vacuum energy problem?
 
-**54 out of 100 · rank 720 · Unclear · Not started**
+**54 out of 100 · rank 717 · Unclear · Not started**
 
 - **The question:** Quantum theory suggests empty space should have a huge energy that would tear the universe apart. In unimodular gravity, where local volume is fixed, that energy seems to drop out. Is the problem truly solved there, or only moved into a starting condition?
 - **In the authors' words:** "the old CC problem remains present in UG as well" ... "the discussion on this topic is not settled and a consensus has not been reached" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Introduction.
@@ -1323,7 +1323,7 @@
 <a id="q0858"></a>
 ### Q0858 · Why do no lab materials imitate Einstein's gravity properly?
 
-**54 out of 100 · rank 722 · Still open · Not started**
+**54 out of 100 · rank 719 · Still open · Not started**
 
 - **The question:** Lab materials can imitate particles in curved space, but not gravity itself. The likely reason is that in every known material, the relativity-like behaviour breaks down at an energy far below the one that sets its version of gravity's strength. Is there a deep reason for that ordering, or could a material be designed the other way round?
 - **In the authors' words:** "Einstein equations might simply be due to the fact that all known real laboratory condensed matter systems have" ... "It remains to be seen whether a fundamental reason can be given for this relation." [0907.2839](https://arxiv.org/abs/0907.2839) (2009), Summary.
@@ -1336,7 +1336,7 @@
 <a id="q0408"></a>
 ### Q0408 · How do you define conserved charges when gravity waves carry them away?
 
-**54 out of 100 · rank 723 · Still open · Not started**
+**54 out of 100 · rank 720 · Still open · Not started**
 
 - **The question:** Far from all matter, gravity has infinitely many symmetries, each of which should have a conserved quantity. Radiation escaping to infinity makes these quantities change and their definition depend on choices. Is there one right definition in the complete theory?
 - **In the authors' words:** "this analysis is complicated by the fact that charges can be radiated away" ... "relies on a choice of asymptotic falloffs and gauge choices and remains an open problem in the full interacting theory" [2203.13022](https://arxiv.org/abs/2203.13022) (2022), Soft theorems and Asymptotic Symmetries.
@@ -1348,7 +1348,7 @@
 <a id="q0385"></a>
 ### Q0385 · Can gravity's low-energy infinities be stripped out at every level of precision?
 
-**54 out of 100 · rank 727 · Partly solved · Not started**
+**54 out of 100 · rank 724 · Partly solved · Not started**
 
 - **The question:** Collision calculations with massless gravitons give infinite answers from very low-energy gravitons. It is thought that these infinities factor out as one simple exponential, leaving a finite remainder. This has been checked only at the first quantum correction: does it hold at all orders?
 - **In the authors' words:** "The result mentioned above has only been verified rigorously up to one-loop order" ... "Verifying it for all loop orders is a computationally challenging task that remains open for future investigation" [2308.16807](https://arxiv.org/abs/2308.16807) (2023), Setup and Strategy.
@@ -1361,7 +1361,7 @@
 <a id="q0958"></a>
 ### Q0958 · What becomes of the bounce when a lumpy cloud collapses?
 
-**54 out of 100 · rank 732 · Partly solved · Not started**
+**54 out of 100 · rank 729 · Partly solved · Not started**
 
 - **The question:** In some models with quantum gravity corrections, an even ball of dust bounces but leaves a new kind of singularity beyond the bounce. Real clouds are uneven, and then shells of dust cross and the equations break down first. Does the new singularity still form?
 - **In the authors' words:** "the fate of the timelike singularity in the nonhomogeneous collapse scenario remains unknown" [2410.22943](https://arxiv.org/abs/2410.22943) (2024), Is there a timelike singularity?.
@@ -1375,7 +1375,7 @@
 <a id="q0021"></a>
 ### Q0021 · Does the time step in simulated quantum universes act like local time?
 
-**54 out of 100 · rank 733 · Still open · Not started**
+**54 out of 100 · rank 730 · Still open · Not started**
 
 - **The question:** Causal dynamical triangulations simulate quantum spacetime as stacked slices. The slice number acts like cosmic time for the universe as a whole. Is there anything measurable for which it also acts like time at a particular place?
 - **In the authors' words:** "assumes the role of global, cosmological proper time" ... "whose behaviour allows for an interpretation of $t$ in terms of a specific, more local notion of time is currently not known" [1905.08669](https://arxiv.org/abs/1905.08669) (2019), Causal structure, Wick rotation, time and all that.
@@ -1387,7 +1387,7 @@
 <a id="q1069"></a>
 ### Q1069 · Do different ways of getting time from clocks still agree when things interact?
 
-**53 out of 100 · rank 773 · Partly solved · Not started**
+**53 out of 100 · rank 770 · Partly solved · Not started**
 
 - **The question:** In quantum gravity, time may not be basic and must be read off from a clock inside the system. Several methods for doing this agree when the clock and everything else ignore each other. Gravity acts on everything, clocks included. Do the methods still agree when there are interactions?
 - **In the authors' words:** "it is unclear to what extent this equivalence is affected by non-zero interactions" [2603.08845](https://arxiv.org/abs/2603.08845) (2026), Discussion and conclusion.
@@ -1400,7 +1400,7 @@
 <a id="q0848"></a>
 ### Q0848 · Can every curved spacetime emerge from light-like fields on a fuzzy space?
 
-**52 out of 100 · rank 802 · Still open · Not started**
+**52 out of 100 · rank 799 · Still open · Not started**
 
 - **The question:** One idea gets gravity from electromagnetic-style fields on a space whose coordinates don't commute. So far it is built only when a background field, called the B-field, has no source-like part (its H-flux is zero). Can it be extended to any B-field, and does that give all the symmetries and spacetimes of general relativity?
 - **In the authors' words:** "the B-fields induce a diffeomorphism symmetry that is strictly richer than the ordinary symplectic case" ... "although a fully general construction of emergent gravity in this setting remains an open problem" [2102.03167](https://arxiv.org/abs/2102.03167) (2021), Conclusion.
@@ -1412,7 +1412,7 @@
 <a id="q0955"></a>
 ### Q0955 · How do you pick out the sensible quantum states of spacetime?
 
-**52 out of 100 · rank 806 · Still open · Not started**
+**52 out of 100 · rank 803 · Still open · Not started**
 
 - **The question:** In ordinary quantum theory there's a clear lowest-energy state, and in curved space there are rules for which states behave properly at short distances. When spacetime itself is quantum, neither rule applies directly. What replaces them?
 - **In the authors' words:** "In quantum gravity the formulation of analogous selection criteria is an open problem." [gr-qc/0610018](https://arxiv.org/abs/gr-qc/0610018) (2006), Abstract or front matter.

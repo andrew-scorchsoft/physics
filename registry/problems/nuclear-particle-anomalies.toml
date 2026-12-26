@@ -803,9 +803,9 @@ state_note = "Searched for five and six nucleon-like particles at critical stren
 looked = "2026-12-26"
 context = "The replicating towers are a reflection of DSI"
 latest = ["1903.08900", "1910.12627"]
-scores = [1, 3, 5, 2, 4, 3, 4]
-scorers = 1
-score_note = "First calculation: variational five-body energies at critical strength. Heavy but clean, and it only concerns few-body physics."
+scores = [1, 2.5, 4.5, 2, 3.5, 2.5, 3.5]
+scorers = 2
+score_note = "Five and six body calculations at critical strength are heavy for four cores, and the answer stays inside few-body physics."
 
 [[problem]]
 id = "Q1046"

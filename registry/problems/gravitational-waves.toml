@@ -93,9 +93,10 @@ state_note = "2612.37714 gives the missing rule for the leading history-dependen
 looked = "2026-12-26"
 latest = ["2612.37714", "2611.41896"]
 flag = "Close to solved, but a December 2026 preprint nobody has checked"
-scores = [2, 2, 4, 4, 2, 4, 4]
-scorers = 1
-score_note = "The leading piece has just been done; what remains needs heavy post-Minkowskian work beyond days of Python."
+scores = [2, 2.5, 4, 4.5, 1.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: check the new rule against known fourth-order terms, then extend it. A recent preprint may already have won."
+race = true
 
 [[problem]]
 id = "Q0381"

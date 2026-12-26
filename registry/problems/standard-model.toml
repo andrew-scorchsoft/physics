@@ -16,9 +16,9 @@ state = "partly"
 state_note = "2402.01615 and 2407.13836 compute the normalisations numerically in heterotic examples, and 2508.13292 explains when terms vanish. We found no general formula covering matter fields."
 looked = "2026-12-26"
 latest = ["2508.13292", "2407.13836", "2402.01615"]
-scores = [3, 2, 3, 4, 3, 2, 4]
-scorers = 1
-score_note = "No general formula is in sight. Numerical examples are already being done by strong groups."
+scores = [3, 2, 3, 3.5, 3, 2.5, 3.5]
+scorers = 2
+score_note = "A general formula is wanted for real mass predictions, but experts reach only special cases and numerical examples."
 
 [[problem]]
 id = "Q0142"

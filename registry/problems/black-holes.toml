@@ -680,9 +680,9 @@ state = "partly"
 state_note = "Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found."
 looked = "2026-12-26"
 latest = ["2609.03009", "2205.13072"]
-scores = [2, 4, 4, 2, 3, 4, 4]
-scorers = 1
-score_note = "First calculation: track every tone numerically across spin and size and find where families join."
+scores = [1.5, 4.5, 3.5, 2, 2.5, 4, 4]
+scorers = 2
+score_note = "First calculation: continued-fraction tracking of every tone over spin and size. Very doable, but only tidies labels for one black hole family."
 
 [[problem]]
 id = "Q0264"

@@ -7,7 +7,7 @@
 <a id="q0366"></a>
 ### Q0366 · Do breaking cosmic strings explain the gravitational-wave hum seen by pulsar timing?
 
-**66 out of 100 · rank 139 · Partly solved · Not started**
+**66 out of 100 · rank 131 · Partly solved · Not started**
 
 - **The question:** Pulsar timing arrays see a background hum of very slow gravitational waves. Unified theories can predict cosmic strings, thin threads of old high energy that eventually snap. Do strings that snap fit the pulsar data better than pairs of giant black holes, without breaking limits at higher frequencies?
 - **In the authors' words:** "The possibility that metastable cosmic strings or superstrings may be the source of the observed SGWB remains open" [2308.05799](https://arxiv.org/abs/2308.05799) (2023), Introduction.
@@ -19,7 +19,7 @@
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
 
-**66 out of 100 · rank 149 · Partly solved · Not started**
+**66 out of 100 · rank 140 · Partly solved · Not started**
 
 - **The question:** A theory can only be simulated if small changes in the starting point give small changes later, which is called well-posedness. Beyond weak corrections to general relativity, which modified theories have this property for violent events such as black hole mergers?
 - **In the authors' words:** "addressing the open problem of well-posedness and nonlinear evolution beyond GR" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Classical modified gravity as an effective description of quantum gravity.
@@ -31,7 +31,7 @@
 <a id="q0642"></a>
 ### Q0642 · Can fly-by results be turned into orbits when black hole spins are tilted?
 
-**66 out of 100 · rank 168 · Partly solved · Not started**
+**66 out of 100 · rank 160 · Partly solved · Not started**
 
 - **The question:** There is a neat rule that turns the formula for two black holes flying past each other into one for two black holes in orbit. It is known when the spins line up with the orbit. If the spins are tilted, the orbit wobbles: does a similar rule still exist?
 - **In the authors' words:** "a relevant open problem consists in the extension of he Boundary-to-Bound map to generic spin alignments" [2308.11470](https://arxiv.org/abs/2308.11470) (2023), Conclusions.
@@ -43,7 +43,7 @@
 <a id="q0645"></a>
 ### Q0645 · Do the equations for two spinning black holes fully respect relativity?
 
-**66 out of 100 · rank 169 · Partly solved · Not started**
+**66 out of 100 · rank 161 · Partly solved · Not started**
 
 - **The question:** Any correct description of two orbiting bodies must give consistent answers to observers moving at different speeds. This has been shown in a neat form at second order in the strength of gravity for bodies that do not spin. Can it be done for spinning ones?
 - **In the authors' words:** "Even for a binary system at 2PM, including the spin effects is a challenging open problem" [2307.05626](https://arxiv.org/abs/2307.05626) (2023), Discussion.
@@ -56,7 +56,7 @@
 <a id="q0379"></a>
 ### Q0379 · How much does a black hole pair's own past radiation change its motion?
 
-**64 out of 100 · rank 250 · Partly solved · Not started**
+**64 out of 100 · rank 243 · Partly solved · Not started**
 
 - **The question:** Gravitational waves can scatter off curved space and push back on the black holes later, so the motion depends on the whole past and not just the present moment. How big is this memory-like effect at fifth order in the strength of gravity?
 - **In the authors' words:** "it would be very interesting to compare them with high-precision numerical relativity or self-force studies to assess the magnitude of the effects of time nonlocality" [2512.23654](https://arxiv.org/abs/2512.23654) (2025), Abstract or front matter.
@@ -68,7 +68,7 @@
 <a id="q0650"></a>
 ### Q0650 · How many basic shapes make up the fading signal after black holes merge?
 
-**64 out of 100 · rank 254 · Partly solved · Not started**
+**64 out of 100 · rank 247 · Partly solved · Not started**
 
 - **The question:** The signal after two black holes merge depends on their masses and spins, and mixes many tones. For untilted spins the paper finds that a few basic shapes describe nearly all cases. How many are needed in general, including tilted spins and very unequal masses, and why so few?
 - **In the authors' words:** "it remains unclear how many independent variations in the overall temporal structure arise from this dependence" [2612.05446](https://arxiv.org/abs/2612.05446) (2026), Introduction.
@@ -80,7 +80,7 @@
 <a id="q0647"></a>
 ### Q0647 · Must every small change to Einstein's gravity fail for a black hole's fastest-fading tones?
 
-**64 out of 100 · rank 256 · Still open · Not started**
+**64 out of 100 · rank 249 · Still open · Not started**
 
 - **The question:** A struck black hole rings with a main tone and many quickly fading ones called overtones. In one modified theory of gravity with a new length scale, the higher overtones shift so much that the theory can no longer be trusted. Is that true for every such theory?
 - **In the authors' words:** "we conjecture that this is a general feature of any extension to general relativity that introduces a new lengthscale" [2404.11110](https://arxiv.org/abs/2404.11110) (2024), Abstract or front matter.
@@ -92,7 +92,7 @@
 <a id="q0468"></a>
 ### Q0468 · Is there a mass range where dying stars cannot leave black holes?
 
-**64 out of 100 · rank 258 · Partly solved · Not started**
+**64 out of 100 · rank 251 · Partly solved · Not started**
 
 - **The question:** Theory says that very heavy stars blow themselves apart completely, so black holes above some mass should be missing. Gravitational-wave catalogues show heavy ones that may come from earlier mergers. Do the public data still show a cut-off, and where?
 - **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
@@ -105,7 +105,7 @@
 <a id="q0881"></a>
 ### Q0881 · What does black hole ringing already say about the size of extra dimensions?
 
-**63 out of 100 · rank 289 · Still open · Not started**
+**63 out of 100 · rank 283 · Still open · Not started**
 
 - **The question:** After two black holes merge, the new one rings like a bell, and hidden dimensions would shift its notes. Detectors already limit how far the notes can stray from Einstein's prediction. For realistic hidden shapes, what sizes and numbers of extra dimensions do those limits rule out?
 - **In the authors' words:** "to what extent can we apply such constraints to place bounds on the size and number of extra dimensions" [2211.08489](https://arxiv.org/abs/2211.08489) (2022), Conclusions.
@@ -118,7 +118,7 @@
 <a id="q0626"></a>
 ### Q0626 · What is making the low hum of gravitational waves across the galaxy?
 
-**62 out of 100 · rank 318 · Partly solved · Not started**
+**62 out of 100 · rank 313 · Partly solved · Not started**
 
 - **The question:** Pulsars used as clocks show a background of very slow gravitational waves. It may come from pairs of giant black holes or from events just after the Big Bang. Does the shape of the signal already favour one, and do all the teams' data agree?
 - **In the authors' words:** "whether the data from different PTAs can be consistently explained within these models" [2306.14856](https://arxiv.org/abs/2306.14856) (2023), Introduction.
@@ -131,7 +131,7 @@
 <a id="q0381"></a>
 ### Q0381 · Does a simple imaginary shift turn ordinary black holes into spinning ones exactly?
 
-**62 out of 100 · rank 331 · Partly solved · Not started**
+**62 out of 100 · rank 329 · Partly solved · Not started**
 
 - **The question:** At lowest order, the kick a spinning black hole gives a passer-by follows from the non-spinning result by shifting its position by an imaginary amount. Does this trick, or a corrected version of it, survive at higher orders in the strength of gravity?
 - **In the authors' words:** "to obtain the impulse for spinning particles from that of spinless particles at leading" ... "It remains an intriguing open question whether the relation holds at higher orders and how to exploit it" [2204.05194](https://arxiv.org/abs/2204.05194) (2022), Theoretical Structures structures.
@@ -139,6 +139,19 @@
 - **Is it still open?** 2304.04287 finds that a related symmetry breaks at fifth order in spin at second order in gravity. 2406.17658 suggests that a dynamic form of the shift governs spinning results. No proven higher-order rule was found. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 2.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: compare the shift rule with published second-order spinning results term by term. A computing aid, not new physics.
 - **Later papers opened:** [2304.04287](https://arxiv.org/abs/2304.04287), [2406.17658](https://arxiv.org/abs/2406.17658), [2606.23450](https://arxiv.org/abs/2606.23450), [2502.08961](https://arxiv.org/abs/2502.08961)
+
+<a id="q0380"></a>
+### Q0380 · Can black hole fly-bys fully predict how black holes orbit each other?
+
+**62 out of 100 · rank 336 · Partly solved · Not started · Others may be racing for it**
+
+- **The question:** It is easier to calculate two black holes flying past each other than orbiting. Part of the orbit formula can be copied across, but one piece depends on the whole trajectory through the waves emitted earlier. Is there a rule that converts that piece too?
+- **In the authors' words:** "obtaining the non-universal part of the bound Hamiltonian from the unbound one is an important open problem" [2204.05194](https://arxiv.org/abs/2204.05194) (2022), Theoretical Structures structures.
+- **What would settle it:** A general map from the fly-by result to the orbit result, tested on the known history-dependent terms at fourth order in gravity.
+- **Is it still open?** 2612.37714 gives the missing rule for the leading history-dependent piece and matches known orbit results. It leaves open using fly-by results cut off at a fixed order, and pieces beyond the leading one. Looked on 2026-12-26.
+- **Scores:** step towards unification 2, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 4.5, how sure are we that it's open? 1.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: check the new rule against known fourth-order terms, then extend it. A recent preprint may already have won.
+- **Later papers opened:** [2612.37714](https://arxiv.org/abs/2612.37714), [2611.41896](https://arxiv.org/abs/2611.41896)
+- **Note from the check:** Close to solved, but a December 2026 preprint nobody has checked.
 
 <a id="q0378"></a>
 ### Q0378 · How does a spinning black hole respond to a strong, changing tide?
@@ -192,7 +205,7 @@
 <a id="q0382"></a>
 ### Q0382 · Can orbiting black holes be described with the maths of particle collisions?
 
-**60 out of 100 · rank 426 · Still open · Not started**
+**60 out of 100 · rank 427 · Still open · Not started**
 
 - **The question:** Universal laws for faint, slow gravitational waves are derived for bodies that arrive from far away and leave again. Orbiting bodies never separate, so the usual in-and-out description fails. Is there a version for bound pairs that gives the same kind of laws?
 - **In the authors' words:** "important open problem is the formulation of an S-matrix framework for gravitationally" ... "In the hyperbolic case the standard S-matrix applies: the initial and final states are well-defined asymptotic states at" [2609.29895](https://arxiv.org/abs/2609.29895) (2026), Conclusions.
@@ -204,7 +217,7 @@
 <a id="q0607"></a>
 ### Q0607 · Where does the spectrum of gravitational waves from inflation come to an end?
 
-**60 out of 100 · rank 436 · Partly solved · Not started**
+**60 out of 100 · rank 437 · Partly solved · Not started**
 
 - **The question:** Inflation should leave gravitational waves of many wavelengths, but not below some shortest one. Limits that use their total energy depend strongly on where the cut is placed. What sets it, and can limits be quoted without guessing?
 - **In the authors' words:** "taking into account a scale-dependence of the tensor spectral index" ... "the choice of the scale of the UV cutoff is still an open issue, which can significantly influence the results of data analysis" [1605.01615](https://arxiv.org/abs/1605.01615) (2016), Current constraints.
@@ -217,7 +230,7 @@
 <a id="q0878"></a>
 ### Q0878 · How much would a real extra dimension change a black hole's ringing?
 
-**60 out of 100 · rank 437 · Still open · Not started**
+**60 out of 100 · rank 438 · Still open · Not started**
 
 - **The question:** Searches for extra dimensions in gravitational waves often describe their effect on a black hole with one number, a 'tidal charge', put in by hand. Nobody has worked out its value from an actual shape of hidden space. Can it be calculated, and is it big enough to detect?
 - **In the authors' words:** "The expected sign in RS models is" ... "from a specific compactification remains an open problem" [2611.31279](https://arxiv.org/abs/2611.31279) (2026), QNM Shift from the Black-Hole~Background.
@@ -227,23 +240,10 @@
 - **Later papers opened:** [1105.2558](https://arxiv.org/abs/1105.2558), [2311.03556](https://arxiv.org/abs/2311.03556)
 - **Note from the check:** The numerical solutions in 1105.2558 may be enough to answer it.
 
-<a id="q0380"></a>
-### Q0380 · Can black hole fly-bys fully predict how black holes orbit each other?
-
-**60 out of 100 · rank 464 · Partly solved · Not started**
-
-- **The question:** It is easier to calculate two black holes flying past each other than orbiting. Part of the orbit formula can be copied across, but one piece depends on the whole trajectory through the waves emitted earlier. Is there a rule that converts that piece too?
-- **In the authors' words:** "obtaining the non-universal part of the bound Hamiltonian from the unbound one is an important open problem" [2204.05194](https://arxiv.org/abs/2204.05194) (2022), Theoretical Structures structures.
-- **What would settle it:** A general map from the fly-by result to the orbit result, tested on the known history-dependent terms at fourth order in gravity.
-- **Is it still open?** 2612.37714 gives the missing rule for the leading history-dependent piece and matches known orbit results. It leaves open using fly-by results cut off at a fixed order, and pieces beyond the leading one. Looked on 2026-12-26.
-- **Scores:** step towards unification 2, chance of real progress by ai agents 2, clear finish line 4, do physicists want it? 4, how sure are we that it's open? 2, suits ai agents 4, worth it even if we fall short 4. The leading piece has just been done; what remains needs heavy post-Minkowskian work beyond days of Python.
-- **Later papers opened:** [2612.37714](https://arxiv.org/abs/2612.37714), [2611.41896](https://arxiv.org/abs/2611.41896)
-- **Note from the check:** Close to solved, but a December 2026 preprint nobody has checked.
-
 <a id="q0641"></a>
 ### Q0641 · Are new formulas for energy lost by spinning black holes correct at every speed?
 
-**59 out of 100 · rank 516 · Still open · Not started**
+**59 out of 100 · rank 513 · Still open · Not started**
 
 - **The question:** New formulas give the energy and spin carried off by gravitational waves when two spinning bodies fly past each other, at fourth order in the strength of gravity. The spin terms have not been checked by a second method at all speeds, and only spins lined up with the orbit are covered. Do they hold up, and what happens for tilted spins?
 - **In the authors' words:** "Open problems are an independent all-velocity check of the spin-dependent terms, generic spin orientations, for which the spins precess" [2612.29283](https://arxiv.org/abs/2612.29283) (2026), Conclusions.
@@ -255,7 +255,7 @@
 <a id="q0678"></a>
 ### Q0678 · Could gas or dark matter around black holes fake a failure of Einstein's theory?
 
-**58 out of 100 · rank 536 · Still open · Not started**
+**58 out of 100 · rank 532 · Still open · Not started**
 
 - **The question:** Changes to Einstein's gravity would slightly shift the timing of a merger signal. So would gas, stars or dark matter near the black holes. If the two look alike, how could we ever claim that Einstein was wrong?
 - **In the authors' words:** "models of modified gravity such as scalar Gauss-Bonnet gravity or effective field theories of gravity yield a similar" ... "binaries is an open question" [2510.20037](https://arxiv.org/abs/2510.20037) (2025), Conclusions.
@@ -267,7 +267,7 @@
 <a id="q0677"></a>
 ### Q0677 · Could an oval orbit or spin be mistaken for a dark matter cloud?
 
-**58 out of 100 · rank 553 · Still open · Not started**
+**58 out of 100 · rank 548 · Still open · Not started**
 
 - **The question:** A cloud of light dark matter around two black holes would make their signal drift out of step with the usual prediction. Oval orbits and spinning black holes also shift the timing. Is there anything in the signal that only a cloud could cause?
 - **In the authors' words:** "it is unclear whether the dephasing and frequency shift is unique to the presence of a massive scalar cloud" [2510.20037](https://arxiv.org/abs/2510.20037) (2025), Conclusions.
@@ -279,7 +279,7 @@
 <a id="q0877"></a>
 ### Q0877 · What signal comes from a spinning black hole that feels an extra dimension?
 
-**58 out of 100 · rank 555 · Partly solved · Not started**
+**58 out of 100 · rank 550 · Partly solved · Not started**
 
 - **The question:** If our world is a surface in a larger space, the extra dimension slightly bends space around black holes. The usual equation for small ripples around a spinning black hole then no longer splits into simple parts, so signals have been worked out fully only without spin. How do the waves from a small object spiralling into a spinning one change?
 - **In the authors' words:** "and incorporating the non-Ricci-flat character of the" ... "rotating spacetimes beyond GR is still a significant theoretical challenge" [2507.03380](https://arxiv.org/abs/2507.03380) (2025), Overview: existing vs present investigation.
@@ -292,7 +292,7 @@
 <a id="q0691"></a>
 ### Q0691 · Do the highest-energy cosmic rays get easier or harder to bend with energy?
 
-**57 out of 100 · rank 605 · Still open · Not started**
+**57 out of 100 · rank 601 · Still open · Not started**
 
 - **The question:** How much magnetic fields bend a cosmic ray depends on its energy divided by its electric charge. As energy goes up, the particles also seem to become heavier nuclei with more charge. Does the ratio still rise, so that arrival directions become more useful, or does it level off?
 - **In the authors' words:** "Another important open question related to mass composition is the evolution of the rigidity" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Composition at Ultrahigh Energies.
@@ -304,7 +304,7 @@
 <a id="q0662"></a>
 ### Q0662 · Will guessing neutron star masses wrongly spoil what mergers tell us about dense matter?
 
-**56 out of 100 · rank 653 · Partly solved · Not started**
+**56 out of 100 · rank 650 · Partly solved · Not started**
 
 - **The question:** Future detectors will use neutron star mergers to learn how squashable their matter is. Forecasts assume that merging pairs have the masses seen in our own galaxy, yet one merger was much heavier. How far would a wrong assumption shift the answer?
 - **In the authors' words:** "it is broader than the Galactic distribution" ... "It is unclear how this difference will affect the constraint on the equation of state" [2401.02604](https://arxiv.org/abs/2401.02604) (2024), Abstract or front matter.
@@ -317,7 +317,7 @@
 <a id="q0672"></a>
 ### Q0672 · Where do black hole pairs with oval orbits come from?
 
-**56 out of 100 · rank 657 · Still open · Not started**
+**56 out of 100 · rank 654 · Still open · Not started**
 
 - **The question:** Gravitational waves should round off an orbit long before two black holes merge. A few mergers show signs of oval orbits, which hints at a disturbance from outside. Was it a crowded star cluster, a third star, a far-off passer-by, or gas around a giant black hole?
 - **In the authors' words:** "formation channel eccentric binary black-hole mergers would originate: dense star clusters, hierarchical field triples, active galactic nuclei, or wide binaries in the Galaxy could all be culprits" [2505.13589](https://arxiv.org/abs/2505.13589) (2025), Abstract or front matter.
@@ -329,7 +329,7 @@
 <a id="q0660"></a>
 ### Q0660 · What is the heaviest a neutron star can be?
 
-**56 out of 100 · rank 663 · Still open · Not started**
+**56 out of 100 · rank 660 · Still open · Not started**
 
 - **The question:** Above some mass, no force can hold a neutron star up and it becomes a black hole. Theory and observed stars suggest a limit somewhere above twice the Sun's mass, but not exactly where. Does the pile of measured masses show a sharp cut-off, and at what value?
 - **In the authors' words:** "long-standing problems, such as the maximum mass of neutron stars and the black hole lower mass gap" [2301.07780](https://arxiv.org/abs/2301.07780) (2023), Abstract or front matter.
@@ -341,7 +341,7 @@
 <a id="q0690"></a>
 ### Q0690 · Which galaxies fire off the most energetic particles ever seen?
 
-**56 out of 100 · rank 664 · Still open · Not started**
+**56 out of 100 · rank 661 · Still open · Not started**
 
 - **The question:** The very highest-energy cosmic rays come from outside our galaxy, but magnetic fields bend their paths and hide where they started. Which kinds of galaxy make them?
 - **In the authors' words:** "the question of which galaxies or galaxy types host UHE accelerators remains open" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Source Identification Beyond the Ankle.
@@ -353,7 +353,7 @@
 <a id="q0666"></a>
 ### Q0666 · Do gravitational waves stop feeding neutron stars from spinning faster?
 
-**55 out of 100 · rank 697 · Still open · Not started**
+**55 out of 100 · rank 694 · Still open · Not started**
 
 - **The question:** Neutron stars that pull in gas spin up, yet none is seen near the speed at which it would fly apart. Magnetic fields may hold them back, or small bumps may make them lose spin through gravitational waves. Do the timing data need the waves?
 - **In the authors' words:** "there is still room for refinements and/or additional torques" ... "Whether this means that there is scope for a gravitational-wave element or not remains unclear" [1602.01081](https://arxiv.org/abs/1602.01081) (2016), Spin distribution and evolution.
@@ -365,7 +365,7 @@
 <a id="q0803"></a>
 ### Q0803 · Which part of a black hole fly-by truly conserves energy at fifth order?
 
-**55 out of 100 · rank 701 · Still open · Not started**
+**55 out of 100 · rank 698 · Still open · Not started**
 
 - **The question:** Fly-by calculations split the motion into a part that conserves energy and a part due to waves carrying energy away. At fifth order in the strength of gravity the usual rule for the split gives infinities, so a replacement rule was chosen because it gives finite answers. What is the physically right split?
 - **In the authors' words:** "the physical motivation for this prescription is opaque and may not capture all conservative effects" ... "We leave it to future work to elucidate this important question" [2601.16256](https://arxiv.org/abs/2601.16256) (2026), Abstract or front matter.
@@ -377,7 +377,7 @@
 <a id="q0661"></a>
 ### Q0661 · Is there really a gap between the heaviest neutron stars and lightest black holes?
 
-**55 out of 100 · rank 705 · Partly solved · Not started**
+**55 out of 100 · rank 702 · Partly solved · Not started**
 
 - **The question:** Few objects have been found between roughly three and five times the Sun's mass. Nature may rarely make them, or our ways of looking may miss them or get their masses wrong. Which is it?
 - **In the authors' words:** "This is the basis for hypothesizing the LMG in the astrophysical mass distribution" ... "it is still unclear whether the existence of such a gap is supported by any solid theoretical or observational evidence" [2311.06061](https://arxiv.org/abs/2311.06061) (2023), Astrophysical implications of the new events.
@@ -390,7 +390,7 @@
 <a id="q0643"></a>
 ### Q0643 · How does what an object is made of show up when it spins?
 
-**54 out of 100 · rank 741 · Partly solved · Not started**
+**54 out of 100 · rank 738 · Partly solved · Not started**
 
 - **The question:** In calculations of orbiting objects, a set of numbers says how each one changes shape and responds as it spins. They differ between black holes, neutron stars and other objects, and beyond the first few they are not known in general. How do you work them out from the object's inner structure?
 - **In the authors' words:** "fixing the Wilson coefficients of this EFT in general depending on the nature of the colliding objects represents an outstanding open problem" [2308.11470](https://arxiv.org/abs/2308.11470) (2023), Conclusions.
@@ -402,7 +402,7 @@
 <a id="q0646"></a>
 ### Q0646 · Can energy and spin be defined directly in the slow-motion version of gravity?
 
-**54 out of 100 · rank 753 · Still open · Not started**
+**54 out of 100 · rank 750 · Still open · Not started**
 
 - **The question:** Orbiting stars are often studied by expanding Einstein's equations in powers of their speed. Energy and angular momentum are usually found there by a roundabout route that fixes a set of coordinates. Can they be defined directly, without that choice, and do they agree with the older method?
 - **In the authors' words:** "It would be interesting to use this approach to define conserved charges directly in a PN framework" [2612.19286](https://arxiv.org/abs/2612.19286) (2026), Discussion.
@@ -414,7 +414,7 @@
 <a id="q0688"></a>
 ### Q0688 · Why does the number of cosmic rays suddenly fall faster at one energy?
 
-**54 out of 100 · rank 762 · Partly solved · Not started**
+**54 out of 100 · rank 759 · Partly solved · Not started**
 
 - **The question:** Cosmic rays get rarer at higher energy, and at a few million billion electronvolts they start to drop off faster. This bend is called the knee. Either sources in our galaxy run out of power there or the particles start to leak out: which is it?
 - **In the authors' words:** "The physical origin of the knee feature remains unclear" ... "Both a propagation and sources maximum energy origin of this feature remain viable candidates" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Galactic to Extragalactic Transition.
@@ -427,7 +427,7 @@
 <a id="q0627"></a>
 ### Q0627 · How hard does hot matter push back on a very fast bubble wall?
 
-**53 out of 100 · rank 789 · Partly solved · Not started**
+**53 out of 100 · rank 786 · Partly solved · Not started**
 
 - **The question:** Particles crossing the wall of an early-universe bubble shed other particles, which slows the wall. Does this drag grow with the wall's speed or with its square? Two calculations disagree, and the size of the gravitational waves depends on it.
 - **In the authors' words:** "produce a different terminal Lorentz factor" ... "To the best of our knowledge, the correct result is an open question so that we include both results in our implementation" [2404.19037](https://arxiv.org/abs/2404.19037) (2024), Gravitational Wave Spectrum.
@@ -440,7 +440,7 @@
 <a id="q0648"></a>
 ### Q0648 · Can we work out from first principles how loudly each black hole tone rings?
 
-**53 out of 100 · rank 794 · Still open · Not started**
+**53 out of 100 · rank 791 · Still open · Not started**
 
 - **The question:** After two black holes merge, the new one rings like a bell. The pitches can be calculated, but for two black holes of similar mass the loudness of each tone is read off computer simulations. Can the loudness be derived from the masses and spins that went in?
 - **In the authors' words:** "an ab initio description of the ringdown for the astrophysically relevant case of comparable mass binary-black hole coalescence remains an outstanding open problem" [2404.11110](https://arxiv.org/abs/2404.11110) (2024), Introduction.
