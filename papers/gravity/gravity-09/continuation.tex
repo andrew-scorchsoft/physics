@@ -1,0 +1,90 @@
+\newpage
+\section{Keeping the solutions when the law changes}
+\label{continuation}
+\tight
+We now pass from the joined laws to analytic ones. Fix a sufficiently small \emph{positive} width throughout this step. We need two facts. The static boundary problem is locally invertible at each seed solution, and the scalar energy remains nonnegative for nearby solutions. The second fact needs care because the continuous spectrum reaches zero.
+
+\sub{Shooting from both ends}
+Use the $C^3$ norm for $U$ and $\log L$ on a closed field interval containing both profiles in its interior, where $L=1/Z$. Preserve the derivatives through order two of $U$ and through order one of $L$ at zero. In particular $L'(0)=0$. Set $H=q^2 f$, $E=U+b^4L/2$ and let a dot denote $b\,\mathrm d/\mathrm db$. With $Q=1$ the background equations become
+\[
+ \dot\phi=e,\quad \dot H=(3+u)H+E/2,\qquad
+ H\dot e=E_\phi-Ee/2,\qquad \dot q=uq .
+\]
+The first three equations close. Integrate $q$ afterwards from $q(0)=1$.
+At a fixed interior radius match $(\phi,e,H)$ from the two sides. The three free numbers are the coefficient $a$ in $\phi\sim ab^2$, the horizon $b_h$ and the horizon field $\phi_h$.
+
+Here are details justifying differentiable shooting despite the endpoints. At zero put $\phi=b^2 p$, $e=b^2(2p+w)$ and $H=1+b^3 m$. Then
+\[
+ \dot p=w,\qquad \dot w=-w+O(b^2),\qquad \dot m=O(b),
+ \qquad (p,w,m)(0)=(a,0,-1).
+\]
+These bounds also hold for derivatives of the remainders in the bounded unknowns and admissible law variations. Indeed $U_\phi+2\phi=O(\phi^2)$ and $U_{\phi\phi}+2=O(|\phi|)$. The constant $-1$ fixes $M=1$.
+
+At $x=b_h-b$ put $H=xj$. The equations for $x\,\mathrm d/\mathrm dx$ have right sides
+\[
+ -xe/b,\qquad -[(3+u)xj+E/2]/b-j,\qquad
+ -(E_\phi-Ee/2)/(bj)
+\]
+in order $(\phi,j,e)$. The starting values are $(\phi_h,-E_h/(2b_h),2E_{\phi,h}/E_h)$ with $E_h<0$. The limiting Jacobian is triangular with diagonal $0,-1,-1$.
+
+\sub{Why these endpoint expansions suffice}
+After subtracting starting values, both systems have the form $t y'=Ny+F(t,y)$, with $N$ diagonalisable, eigenvalues in $\{0,-1\}$, $F(t,0)=O(t)$ and $F_y\to0$ at the origin. The horizon matrix has no coupling between the two $-1$ entries. In the norm $\sup |y(t)|/t$ the map
+\[
+ y(t)\longmapsto\int_0^1 v^{-N} F(tv,y(tv))\,\mathrm dv/v
+\]
+is a contraction on a sufficiently large fixed ball for short intervals. The kernel is bounded. The same bounds on parameter derivatives give $C^1$ dependence by differentiating the fixed point (the inverse is a convergent geometric series). At zero the $w$ equation further gives $w=O(b^2)$. At the horizon the integral gives a finite first derivative by expanding its right side to first order. Ordinary interior integration completes the matching map.
+
+\newpage
+\section{No zero mode and no hidden gap assumption}
+\label{open}
+\tight
+\sub{The matching derivative has no kernel}
+Take a variation in its kernel at fixed laws, $M$ and $Q$. Put $\chi=\delta\phi$, $\ell=\delta\log q$ and $R=qf/b^3$. Then $\ell_b=e\chi_b/2$ and
+\[
+ [\delta R+R\ell-Re\chi/2]_b=0 .
+\]
+This follows by varying $2R_b=E/(qb^4)$ and using $(Re)_b=E_\phi/(qb^4)$. The bracket vanishes at zero since $R=b^{-3}-1+O(b)$ with fixed mass and $\ell=O(b^4)$. Thus $\delta H=He\chi/2$. At the simple horizon $\delta b_h=0$. Varying the scalar equation now gives precisely $\mathcal L\chi=0$ from Section~\ref{setup}.
+
+Put $\eta=\chi/e$. This is bounded with bounded derivative at both ends. At zero $e=2ab^2+O(b^4)$ with $a\ne0$. At the horizon $e\ne0$ and the variation is regular because $b_h$ is fixed. The zero equation is $-(K\eta')'-A'\eta=0$ in the shell coordinate. Integration against $\eta$ gives zero energy since $K$ vanishes at both ends. The strict positive term on the last interval forces $\eta$ to vanish there. Interior uniqueness forces $\chi=0$ throughout, so all three parameter variations vanish. The square matching derivative is invertible. The implicit function theorem continues both solutions for every sufficiently close law, keeping $M,Q$ and the zero source.
+
+\sub{Why the perturbation test persists}
+Keep the original $b_c$ as a coordinate scale on each branch. On the central step the coefficients in the Riccati equation vary continuously and $K$ stays positive. The exit value keeps its sign. Away from zero the strict inequalities $A'<0$ on the other outer pieces persist, including at the slightly displaced horizon. Here one uses the regular endpoint expansion above. The scalar derivative keeps its sign by compactness and the nonzero leading coefficient at zero.
+
+Near zero, $K/r^2$ and $A'/r^3$ extend continuously and depend continuously on the law. Indeed $e/b^2\to2a$, $\dot e/b^2\to4a$, and $D'=b_c L/(3q)$, so $D''=O(r^3)$ with a continuous scaled limit because $L_\phi(0)=0$. Thus the strict residual $(-A'-g'-g^2/K)/r^3$ on $[0,1/2]$ persists with the original auxiliary $g$. This proves openness here directly from the local inequalities. Positivity of a form with continuous spectrum starting at zero would not by itself imply openness.
+
+\sub{Local freedom}
+The argument works for each joined pair, including the pair changed beyond a chosen depth. Fix the laws on a slightly larger field interval by smooth continuation at the outer ends. Small deformations there are allowed. The control of both branches is simultaneous since their two open neighbourhoods of the common law intersect.
+
+\newpage
+\section{Matching any finite collection of readings}
+\label{samples}
+\tight
+We show how to impose exact constraints after approximation. Fix finitely many distinct $s_i>0$ on each branch of a seed pair. They may include the two Figure~53 settings. Write $b_i=b(s_i)$ for the corresponding radii in that branch, and put $W=1/(qf)$. Prescribe the seed values of
+\begin{equation}\label{moments}
+ \int_0^{b_i} W\,\dd b,\qquad \int_0^{b_i}3b^2 W\,\dd b ,
+ \qquad W^{(j)}(b_i)\quad (0\le j\le m)
+\end{equation}
+for any fixed finite $m\ge0$. The first two integrals fix $\tau_i$ and $s_i$. Since $\tau_s=1/(3b^2)$ and $b_s=1/(3b^2 W)$, these conditions also preserve derivatives of $\tau$ through order $m+2$. We preserve $b_h$ and $D_h$ separately on each branch.
+
+\sub{Independent controls before approximation}
+Keep $q$ and $\phi$ fixed. To change the horizon data use two smooth variations of $f$ supported after the last sample, one controlling its value at $b_h$ and one its first derivative. For a nearby profile the targets at the \emph{original} radius are $f(b_h)=0$ and $f_b(b_h)=-3(1-D_h)b_h^2/q_h$. Extend the seed slightly across this radius for the construction. Variations of $W$ below have support away from this patch.
+
+For each sample take cutoff polynomials supported near $b_i$ giving independent jets of $W$ there. To set the two integrals, take two nonnegative bumps in each gap $(b_{i-1},b_i)$, with $b_0=0$. Give them disjoint, ordered supports. Their ratios of second to first moment differ strictly. In order of increasing $i$ we can therefore correct both integrals at every point without changing any jet. All radii are positive and finite, so the supports can stay away from the endpoints.
+
+Recover $f=1/(qW)$ on the interior patches and $D=1+q f_b/(3b^2)$ everywhere away from zero. For small changes $D_b>0$ persists. Reconstruct both laws from Section~\ref{seed}. The changes vanish near the vacuum. The two signs of the monotone scalar let us perform these operations independently, giving a continuous finite family of common laws. The two reconstructed backgrounds coincide with their local continuations by uniqueness in Section~\ref{continuation}. All prescribed residuals, using $f,f_b$ at the old horizon for the last two, can be taken as the parameters of a small closed cube centred at zero. On this cube the residual map is the identity.
+
+\newpage
+\section{From joined laws to analytic laws}
+\label{analytic}
+\tight
+\sub{The approximation must preserve the fit}
+Approximate $U$ and $\log L$ by polynomials on a common compact field interval. We require $C^3$ convergence everywhere and convergence through order $m+5$ on closed subintervals away from the vacuum that contain the sample fields and their small neighbourhoods. This is possible uniformly and continuously in the cube parameters.
+
+Indeed, near zero the same germ is shared throughout the cube. Replace its difference from the cubic Taylor polynomial by that difference times a smooth cutoff, zero inside $|\phi|<\delta$ and one outside $2\delta$. Taylor's remainder with three continuous derivatives makes the error $o(1)$ in $C^3$, including all derivatives of the cutoff. For each fixed $\delta$ the smoothed family is compact in $C^{m+5}$ on the field interval. Approximate its highest derivative by Bernstein polynomials and integrate back from zero with the lower Taylor data fixed. Uniform approximation for the family follows from a finite uniform net and the sup-norm contraction of the Bernstein operator. Equivalently, its error on a single function tends to zero by uniform continuity and the binomial variance bound. Exponentiating the polynomial for $\log L$ gives an everywhere positive analytic coupling.
+
+The continued solutions then converge uniformly in the quantities in (\ref{moments}), by the shooting argument and ordinary differentiation of the interior equations near each sample. Near the old horizon one may evaluate $f,f_b$ on either side by the regular horizon construction with signed $x$ (use the same integral on the other side). All convergence statements are uniform after shrinking the parameter cube into the two continuation neighbourhoods. The approximating residual map differs uniformly from the identity by less than half the cube radius. It must have a zero: the map from a parameter to itself minus its residual sends the cube into itself, so apply Brouwer's fixed point theorem. At that zero both original horizon radii and both chemical potentials are preserved. The continued simple zeros are unique locally, and the exterior remains positive away from them.
+
+\sub{Why exact intervals give a different answer}
+For analytic laws, the background equations have analytic right sides throughout the open exterior. Thus $b(s)$ and $\tau(s)$ are real analytic for $0<s<\infty$. If two time curves agree on any open interval, the identity theorem makes them equal throughout. The common derivative gives $b(s)$ and the limit gives $b_h$. This conclusion needs neither stability nor equality of the laws.
+
+Conversely, start from the late-change pair of Section~\ref{pairs}, choosing the change beyond the entire prescribed finite list. The construction above preserves equal samples, equal derivatives of any prescribed finite orders and equal chemical potential, with the two original, distinct areas. It also gives a sequence of analytic pairs converging to the same seed records on any fixed compact range before the change: the cube radius can shrink to zero and the approximations can converge with it. The area difference stays fixed along that sequence. This rules out a uniform continuous inverse on that range across these laws. It says nothing about a uniform lower separation as the observed range grows.
