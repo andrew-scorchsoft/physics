@@ -585,3 +585,18 @@ descendant = false
 helps = ["T02", "T08", "T10", "T17"]
 scores = [3, 4, 3, 2, 3, 3, 3, 2]
 scorer_notes = ["Quick growth-rate estimate, but slowing the haloes needs nonlinear simulation; Lasenby 2020 already covers near-gravitational-strength charges."]
+
+[[idea]]
+id = "T13-101"
+status = "active"
+title = "Does gravity care how closely matter is packed? A test with galaxies and the Solar System"
+claim = "If the strength of gravity depends on local matter density, so that sparse regions pull harder and dark matter isn't needed, then the density must be averaged over a region wider than Saturn's orbit. Without that averaging, the thin gas around Saturn would already show the effect."
+why = "It turns a simple hunch, that matter must be packed closely for gravity to act normally, into something data can rule out."
+first = "Take the published density at which gravity is said to change, compare it with measured densities between the planets, and work out the change in the Sun's pull on Saturn."
+kill = "Interplanetary density at Saturn stays far above the published threshold, or the published theory already answers this."
+closest = "Search under way: refracted gravity, arXiv 1603.04943, and papers that cite it."
+descendant = false
+helps = ["T16", "T04"]
+spotted_in = "explorations/one-force"
+spotted_by = "one-force session, from Andrew's question"
+spark = "Andrew asked whether galaxy edges behave differently because matter there is too spread out to 'bump up against' its neighbours. Published theories say something similar with density as the trigger."
