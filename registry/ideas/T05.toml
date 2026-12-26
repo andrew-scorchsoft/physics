@@ -1141,3 +1141,18 @@ verdict = "false"
 outcome = "False as worded. Ordinary gravity with a very narrow gap at 10 per millimetre still passes the 2020 torsion balance, with chi-squared up by 5.1 against 6.17 allowed. If the pull may only fall with wavenumber, at least about 0.70 of it must survive there. One AI's fit, not rechecked."
 prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web. No limit for every shape found."
 no_prediction = "It says what an existing experiment can rule out."
+
+[[idea]]
+id = "T05-130"
+status = "active"
+title = "Can any gravity that isn't quantum avoid heating matter?"
+claim = "If gravity can only pass classical messages between regions of size a, and Newton's law holds on average between them, a many-atom solid gains at least a fixed number times G hbar/a^3 per kilogram. That holds for noise of any kind: linked to its kicks, with memory, or jumping."
+why = "Linked noise is one of the last ways out of our heat floor. A theorem would cover every theory where gravity isn't quantum, not only Oppenheim's, and would show how far today's data are from settling the question."
+first = "Search for what followed Kafri, Milburn and Taylor (1404.3214). Then try to beat the floor for three or more bodies with linked noise, by semidefinite programming."
+kill = "One classical-message theory with Newton's law on average between regions of size a, whose solids heat by less than a thousandth of G hbar/a^3 per kilogram."
+closest = "1404.3214 (opened) has the G hbar/a^3 heating by an approximate argument on a lattice, and a much larger than 10^-12 m from the Earth. 2611.17642 (opened) lets one object's noise vanish if another's is louder. 2603.26075 (opened) has two-body floors without memory."
+descendant = true
+helps = ["T04", "T16", "T17", "T18"]
+spotted_in = "T05-113"
+spotted_by = "orchestrating agent, LIGO round"
+spark = "Our heat floor fails if a theory links its noise to its kicks, and 2611.17642 shows one object can then be perfectly quiet. But in a solid every atom has neighbours, so they can't all be quiet at once."
