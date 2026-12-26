@@ -1,0 +1,11 @@
+n=9 naturally labelled posets 116473461; log2 count height2 22.4 height3 25.9 all 26.8
+  beta/pi 0.34  log2|Z| h=2:   7.27  h=3:  19.01  h=4:  17.73   all:  18.70
+  beta/pi 0.36  log2|Z| h=2:   5.88  h=3:  17.47  h=4:  17.64   all:  18.24
+  beta/pi 0.40  log2|Z| h=2:   3.06  h=3:  13.50  h=4:  12.40   all:  13.52
+  beta/pi 0.44  log2|Z| h=2:   0.44  h=3:  13.17  h=4:  17.08   all:  16.99
+  beta/pi 0.48  log2|Z| h=2:   0.23  h=3:  12.51  h=4:  15.53   all:  16.28
+  beta/pi 0.50  log2|Z| h=2:   0.00  h=3:  13.13  h=4:  14.09   all:  10.31
+  beta/pi 0.54  log2|Z| h=2:   0.40  h=3:  15.24  h=4:  15.06   all:  14.62
+  beta/pi 0.58  log2|Z| h=2:   1.57  h=3:  15.48  h=4:  17.35   all:  17.53
+  beta/pi 0.62  log2|Z| h=2:   4.48  h=3:  15.85  h=4:  16.88   all:  17.27
+  beta/pi 0.66  log2|Z| h=2:   7.27  h=3:  19.01  h=4:  17.73   all:  18.70

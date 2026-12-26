@@ -1,0 +1,18 @@
+n=5 brute labelled (-14.42333652 - 6.241535063j)  formula (-14.42333652 - 6.241535063j)
+n=5 brute once    (-2.437345101 + 1.496259792j)  formula (-2.437345100893059+1.4962597921975922j) classes 21
+U 9 8 methods agree to 3.827554505680882e-15
+U 12 13 methods agree to 6.374290393102744e-15
+beta/pi 0.30 n 40  log2|once|=83.81 (R=3; ratio to theorem 1.3678 arg 1.888; leading rate 0.0773 n^2)  log2|labelled|=129.71  vs log2 n!=159.2
+beta/pi 0.30 n 50  log2|once|=139.43 (R=3; ratio to theorem 2.6830 arg 0.218; leading rate 0.0773 n^2)  log2|labelled|=193.77  vs log2 n!=214.2
+beta/pi 0.36 n 40  log2|once|=85.79 (R=3; ratio to theorem 0.4708 arg 0.709; leading rate 0.0795 n^2)  log2|labelled|=39.31  vs log2 n!=159.2
+beta/pi 0.36 n 50  log2|once|=144.01 (R=3; ratio to theorem 1.4148 arg -0.120; leading rate 0.0795 n^2)  log2|labelled|=47.43  vs log2 n!=214.2
+beta/pi 0.40 n 40  log2|once|=81.98 (R=2; ratio to theorem 1.0734 arg 0.025; leading rate 0.0868 n^2)  log2|labelled|=26.25  vs log2 n!=159.2
+beta/pi 0.40 n 50  log2|once|=138.13 (R=2; ratio to theorem 1.0828 arg 0.038; leading rate 0.0868 n^2)  log2|labelled|=30.84  vs log2 n!=214.2
+beta/pi 0.45 n 40  log2|once|=128.64 (R=2; ratio to theorem 0.9909 arg -0.045; leading rate 0.1160 n^2)  log2|labelled|=15.19  vs log2 n!=159.2
+beta/pi 0.45 n 50  log2|once|=211.01 (R=2; ratio to theorem 0.9958 arg -0.029; leading rate 0.1160 n^2)  log2|labelled|=17.27  vs log2 n!=214.2
+beta/pi 0.50 n 40  log2|once|=143.13 (R=2; ratio to theorem 0.9865 arg 0.000; leading rate 0.1250 n^2)  log2|labelled|=1.00  vs log2 n!=159.2
+beta/pi 0.50 n 50  log2|once|=233.63 (R=2; ratio to theorem 0.9919 arg 0.000; leading rate 0.1250 n^2)  log2|labelled|=1.00  vs log2 n!=214.2
+beta/pi 0.55 n 40  log2|once|=128.64 (R=2; ratio to theorem 0.9909 arg 0.045; leading rate 0.1160 n^2)  log2|labelled|=15.19  vs log2 n!=159.2
+beta/pi 0.55 n 50  log2|once|=211.01 (R=2; ratio to theorem 0.9958 arg 0.029; leading rate 0.1160 n^2)  log2|labelled|=17.27  vs log2 n!=214.2
+beta/pi 0.63 n 40  log2|once|=80.39 (R=3; ratio to theorem 0.5204 arg -0.459; leading rate 0.0760 n^2)  log2|labelled|=35.49  vs log2 n!=159.2
+beta/pi 0.63 n 50  log2|once|=135.20 (R=3; ratio to theorem 1.3327 arg 0.146; leading rate 0.0760 n^2)  log2|labelled|=41.85  vs log2 n!=214.2
