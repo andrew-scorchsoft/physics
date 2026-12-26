@@ -260,6 +260,7 @@ scorer_notes = ["No cluster version of the Oppenheim et al. molecular limit foun
 
 [[idea]]
 id = "T05-22"
+status = "active"
 title = "Short-range force data push gravity's smearing length below a tenth of a millimetre"
 claim = "For every positive, normalised, spherically symmetric smearing of mass, published torsion-balance limits on departures from the inverse-square law force the root-mean-square smearing length below 0.1 mm, compared with 1.7 mm from sphere-only data."
 why = "The smearing length sets the least possible noise of classical gravity. Tightening it raises that target and brings a decisive noise test closer."
@@ -937,3 +938,18 @@ spark = "Borrowing the running of quadratic gravity, D changes by one part in 10
 scores = [2, 2, 2, 3, 2, 3, 2, 2]
 scorer_notes = ["Only a one-loop version can be tested, and there the answer is close to power counting: a change of order D squared, or 1 part in 10^66. The authors expect a new scale from strong running that could sit anywhere (2402.17844, opened), and no one-loop sum can rule that out. The claim that it cannot grow is therefore untestable as worded."]
 scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-112"
+status = "active"
+title = "Can blurry gravity save a classical spacetime?"
+claim = "No single blur length saves the two-constant postquantum theory. If matter is blurred over a length l and the noise is cut off at the same length, every l that passes the interference, X-ray and short-range force limits leaves the noise-made gravitational waves with more energy than the universe's expansion allows."
+why = "Blur is the most testable place left for this theory to hide once LIGO and the sodium clusters are combined. It closes a hiding place, or tells experimenters which blur to look for."
+first = "For each l from 10 nm to 1 mm, find the least noise the sodium clusters allow with blurred mass, then the wave energy that much noise makes by today with the same cut-off. Compare with the expansion limit already worked out in explorations/ligo/classical."
+kill = "One blur length, with any allowed noise strength, that passes the sodium, LIGO, X-ray, short-range force and wave-energy limits together."
+closest = "2611.38148 limits blur from both sides for a related model without wave energy. 2605.05375 has the wave energy without blur. Both opened earlier for T05-16. A search for the combination comes first."
+descendant = true
+helps = ["T16", "T18", "T13"]
+spotted_in = "T05-16"
+spotted_by = "orchestrating agent, LIGO round"
+spark = "Blur weakens the sodium limit enormously, so the noise can be far quieter and the wave energy far smaller. But a blur of micrometres also lets in very short waves, which carry the most energy. Which effect wins hasn't been worked out."
