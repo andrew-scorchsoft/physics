@@ -1,0 +1,144 @@
+# Proofs
+
+Written by AI on 26 December 2026. **No specialist has read any of it.** See README.md for how it was checked and what was already known. Logs are base 2 and entropies are in bits, unless we write ln.
+
+## 0. Setting
+
+Two parties get settings x, y with distribution μ(x,y) and give outcomes a, b with probabilities p(ab|xy). All sets are finite.
+
+- **Local model.** A hidden variable λ, independent of the settings, with p_L(ab|xy) = Σ_λ r(λ) P(a|x,λ) Q(b|y,λ). Call the set of these correlations LOC.
+- **Conspiratorial model.** The same, except that λ may depend on the settings: p(ab|xy) = Σ_λ q(λ|xy) P(a|x,λ) Q(b|y,λ). This covers superdeterminism, retrocausal models, and anything else where outcomes stay local but "statistical independence" fails. The cause of the dependence doesn't matter here.
+- **Conspiracy cost.** C_μ(p) = the least mutual information I(λ;XY) of any conspiratorial model that gives p exactly.
+- **Bell evidence.** E_μ(p) = min over p_L in LOC of Σ μ(xy) D(p(·|xy) ‖ p_L(·|xy)). Van Dam, Gill and Grunwald call this the statistical strength of the test. It's the average evidence per run, in bits, against the best local model.
+
+## 1. Theorem A: the conspiracy costs exactly what the evidence is worth
+
+**Theorem A.** *C_μ(p) = E_μ(p), for every p and μ.*
+
+**Proof.** *Cost is at least evidence.* Take a conspiratorial model. Let q(λ) = Σ μ(xy) q(λ|xy), so that I(λ;XY) = Σ μ(xy) D(q(·|xy) ‖ q). For fixed (x,y), feed λ through the channel that outputs (a,b) with probability P(a|x,λ)Q(b|y,λ). It turns q(·|xy) into p(·|xy), and turns q into some p_L(·|xy). That p_L is local, because q doesn't depend on (x,y). Relative entropy can't grow under a channel, so I ≥ Σ μ D(p‖p_L) ≥ E_μ(p).
+
+*Cost is at most evidence.* Take a local p_L with finite Σ μ D(p‖p_L). Write it with deterministic responses, a = f_λ(x) and b = g_λ(y), and weights r(λ). Define
+
+    q(λ|xy) = r(λ) p(ab|xy) / p_L(ab|xy),   with a = f_λ(x), b = g_λ(y).
+
+Group the λ by the outcome they give at (x,y). Each group has total weight p_L(ab|xy) under r, so it has total weight p(ab|xy) under q. So q is a probability distribution and reproduces p. Also D(q(·|xy) ‖ r) = D(p(·|xy) ‖ p_L(·|xy)), because the ratio depends only on the group. Mutual information is the smallest average relative entropy to any fixed reference, so I ≤ Σ μ D(q(·|xy) ‖ r) = Σ μ D(p ‖ p_L). LOC is compact and D is lower semicontinuous, so a best p_L exists. ∎
+
+**Remarks.**
+1. Nothing used two parties. Swap LOC for any set of correlations made by mixing a fixed list of allowed responses, such as many-party local models or noncontextual ones, and the same proof works.
+2. The second half says how a cheapest conspiracy works. Take the local model that fits best, then lean on the hidden values that happen to give the right answers.
+
+## 2. Theorem B: no conspiracy costs more than the entanglement
+
+**Theorem B.** *If p comes from local measurements on a state ρ, then C_μ(p) ≤ E_R(ρ), the relative entropy of entanglement. For a pure state that is the entanglement entropy S.*
+
+**Proof.** Let σ be a separable state. The same measurements on σ give a local p_L. For each (x,y), D(p‖p_L) ≤ D(ρ‖σ), because measuring is a channel. Average over μ, minimise over σ, and use Theorem A. For pure states E_R = S (Vedral and Plenio, 1998). ∎
+
+A cruder bound needs no quantum theory. Let λ be the pair of outcomes, chosen after the settings. Then the cost is at most the entropy of the outcomes.
+
+## 3. Theorem D: a game quantum players nearly always win and classical players nearly never do
+
+Let D ≥ 1, d = 2^D, T = F_2^D, and χ_c(t) = (-1)^{c·t} for c, t in T. Let H = {χ_c} inside the cube {±1}^d of sign functions on T.
+
+**The game G(D; m, q, η).** The referee picks
+
+- u, uniform in {±1}^d
+- c_1, ..., c_m, independent and uniform in T
+- g_1, ..., g_m, independent standard Gaussians
+- f(t), independent signs, each equal to -1 with probability η.
+
+Put G(t) = m^{-1/2} Σ_i g_i χ_{c_i}(t) and z(t) = f(t) sgn G(t). Alice is told the coset x = uH. Bob is told y = uzH. Alice answers with one element u_A of x and Bob with one element v_B of y, so each has d possible answers. Let L be the set of sums c_J = Σ_{i in J} c_i over subsets J of {1..m} with at most q elements. **They win if u_A v_B = z χ_c for some c in L.**
+
+**Theorem D.** *With m = ⌈2^{√D}⌉, q = ⌈D^{1/4}⌉ and η = D^{-1/4}, as D grows:*
+
+1. *players who share a d-dimensional maximally entangled state can win with probability 1 - O(D^{-1/8})*
+2. *no classical players, with any shared randomness, win with probability above d^{-1 + O(D^{-1/4} log D)}.*
+
+### 3.1 The quantum strategy
+
+They share Σ_t |t⟩|t⟩/√d. Alice measures in the orthonormal basis {uχ_a/√d} and answers uχ_a. Bob uses {uzχ_b/√d} and answers uzχ_b. The bases depend only on the cosets. These vectors are real, so
+
+    Pr(a,b) = (1/d) (⟨uχ_a, uzχ_b⟩/d)² = (1/d) ẑ(a+b)²,   ẑ(c) = d^{-1} Σ_t z(t)χ_c(t).
+
+The answers multiply to zχ_{a+b}, so Pr(win) = Σ_{c in L} ẑ(c)². In L²(T) with normalised counting measure, that is 1 - dist(z, span{χ_c : c in L})².
+
+Let s_q be the Hermite expansion of sgn cut off at degree q. Then h(t) = s_q(G(t)) is in that span, since each product of at most q of the χ_{c_i} is a χ_{c_J} with |J| ≤ q (repeats cancel in pairs). For each t, given the c_i, G(t) is exactly a standard Gaussian. So by Minkowski's inequality, in L² over T and the referee's choices,
+
+    ‖z - h‖ ≤ ‖(f-1) sgn G‖ + ‖sgn G - s_q(G)‖ = 2√η + √(τ_q),
+
+where τ_q = Σ_{k>q} (squared Hermite coefficients of sgn) = Σ_{2j+1>q} (2/π) binom(2j,j) / (4^j (2j+1)) = O(q^{-1/2}). So Pr(win) ≥ 1 - (2√η + √τ_q)² = 1 - O(D^{-1/8}). ∎(1)
+
+### 3.2 A formula for classical players
+
+By convexity, take deterministic players. Let A = {u : Alice picks u when told uH} and define B the same way. Each contains exactly one element per coset, so both have density α = 1/d in the cube. The choice of u is independent of z.
+
+For fixed z and J, write u_A = uχ_a and v_B = uzχ_b. They win through J when a + b = c_J. Replacing u by uχ_e shifts a and b by the same e, so whether a + b = c_J depends only on the coset, and each value of a is equally likely. So
+
+    Pr(win through J) = d · Pr(a = 0 and b = c_J) = d · Pr(u in A and u z χ_{c_J} in B).
+
+Expand 1_A and 1_B in the characters w_S(u) = Π_{t in S} u(t), for S inside T:
+
+    Pr(win through J) = d Σ_S Â(S) B̂(S) λ_J(S),   λ_J(S) = E Π_{t in S} z(t) χ_{c_J}(t).
+
+Given the c_i, the factor Π_S χ_{c_J}(t) is a fixed sign. So, with K the event of a given choice of c,
+
+    |λ_J(S)| ≤ (1-2η)^{|S|} · E_c | E_g Π_{t in S} sgn G(t) |.      (*)
+
+### 3.3 Lemma: signs of almost independent Gaussians
+
+**Lemma.** *Let G_1..G_ℓ be jointly Gaussian, with mean 0, variance 1 and covariances at most ε in size, where 8e·ε·ℓ ≤ 1. Then |E Π sgn G_t| ≤ (50 ε ℓ)^{ℓ/2}.*
+
+**Proof.** Let I + K be the covariance. Its off-diagonal part has operator norm at most εℓ ≤ 1/(8e) < 1/8. Relative to independent Gaussians x, the density is det(I+K)^{-1/2} exp(½ xᵀMx) with M = I - (I+K)^{-1} = K - K(I+K)^{-1}K. Since ‖K e_t‖ ≤ ε√ℓ, the second term has entries at most (8/7)ε²ℓ ≤ ε/7. So |M_ts| ≤ 2ε off the diagonal and |M_tt| ≤ ε/7.
+
+Fix the sizes |x_t| and average over the signs σ_t. We need E_σ [Π σ_t · exp(Σ_{t<s} M_ts |x_t||x_s| σ_t σ_s)]. Expand the exponential. A term with k factors survives only if every index t appears an odd number of times, so 2k ≥ ℓ. Hence with κ = ⌈ℓ/2⌉ and Y = Σ_{t<s} 2ε|x_t||x_s| ≤ εℓ|x|², the average is at most Σ_{k≥κ} Y^k/k! ≤ (Y^κ/κ!) e^Y. The diagonal of M adds a factor of at most exp(ε|x|²/14). The total exponent is at most (εℓ + ε)|x|² ≤ |x|²/4. Now
+
+    E[ |x|^{2κ} e^{|x|²/4} ] = 2^{ℓ/2} 2^κ E|x|^{2κ} = 2^{ℓ/2} 2^κ Π_{j<κ} (ℓ + 2j) ≤ 2^{ℓ/2} (4ℓ)^κ.
+
+With κ! ≥ (κ/e)^κ ≥ (ℓ/2e)^κ and det(I+K)^{-1/2} ≤ (8/7)^{ℓ/2}, the total is at most (16/7)^{ℓ/2} (8eεℓ)^κ ≤ ((16/7)·8e·εℓ)^{ℓ/2} ≤ (50εℓ)^{ℓ/2}. The step from κ to ℓ/2 used 8eεℓ ≤ 1. ∎
+
+**Use.** Given the c_i, the covariance of G(t) and G(s) for t ≠ s is m^{-1} Σ_i χ_{c_i}(t+s), an average of m independent fair signs. By Hoeffding, it exceeds ε with probability at most 2e^{-mε²/2}. Over all pairs in S, with ℓ = |S|, (*) gives
+
+    |λ_J(S)| ≤ (1-2η)^ℓ [ ℓ² e^{-mε²/2} + (50εℓ)^{ℓ/2} ]   whenever 8eεℓ ≤ 1.      (**)
+
+### 3.4 Adding up
+
+Split the sum over S by size, with ℓ_1 = δ ln d, δ = D^{-1/4}, and ℓ_2 = (ln d)/(2η).
+
+- **|S| ≤ ℓ_1.** Use |λ| ≤ 1, Cauchy-Schwarz and the level-k inequality (O'Donnell, *Analysis of Boolean Functions*, section 9.5): for a set of density α and k ≤ 2 ln(1/α), Σ_{|S|≤k} Â(S)² ≤ α² (2e ln(1/α)/k)^k. That bound grows with k in this range. The contribution is at most d · d^{-2} (2e/δ)^{δ ln d}.
+- **ℓ_1 < |S| ≤ ℓ_2.** Σ_S |Â B̂| ≤ (αα)^{1/2} = 1/d by Parseval. The contribution is at most the largest |λ_J(S)| in this range.
+- **|S| > ℓ_2.** |λ| ≤ (1-2η)^{ℓ_2} ≤ e^{-ln d} = 1/d, so the contribution is at most 1/d.
+
+Take ε = m^{-1/4}. Then mε²/2 = √m/2 ≥ 2^{√D/2}/2, which is far larger than D. Also ℓ_2 ≤ D^{5/4}, so 8eεℓ_2 → 0 and (50εℓ)^{ℓ/2} ≤ (50 D^{5/4} 2^{-√D/4})^{ℓ_1/2} = 2^{-Ω(D^{1/2} · D^{3/4})} = 2^{-Ω(D^{5/4})}, far below 1/d. So for each J
+
+    Pr(win through J) ≤ d^{-1} (2e/δ)^{δ ln d} + 2/d = d^{-1 + O(D^{-1/4} log D)}.
+
+There are at most (1+m)^q = 2^{O(D^{3/4})} = d^{O(D^{-1/4})} choices of J. Add them up. ∎(2)
+
+## 4. Theorem C: entanglement entropy is the exact price per copy
+
+**Theorem C.** *Let ψ be a pure state of two parties with entanglement entropy S. Let P(ρ) be the largest value of C_μ(p) = E_μ(p) over all finite sets of settings, all μ, and all local measurements on ρ. Then P(ψ^{⊗N})/N → S.*
+
+**Proof.** *Upper bound.* Theorem B gives P(ψ^{⊗N}) ≤ NS for every N.
+
+*Lower bound.* Assume S > 0 and fix a small δ > 0. Put D_N = ⌊N(S - 2δ)⌋. Before looking at the settings, each party measures the type of its N-copy Schmidt basis label. Both always get the same type, and the state left is maximally entangled with dimension equal to the size of the type class. With probability tending to 1 that size is at least 2^{N(S-δ)} (Bennett, Bernstein, Popescu and Schumacher, 1996). Each then cuts the type class into blocks of 2^{D_N} basis labels and measures which block it's in. The leftover has probability at most 2^{-δN}. Otherwise they share a maximally entangled state of dimension 2^{D_N}, and no message was sent. They play the game of Theorem D at D = D_N, answering anything if something failed. So they win with probability w → 1.
+
+The players' real settings are only (x,y). The referee's other choices, z and the c_i, depend on (x,y) but not on the answers or on λ once (x,y) is known, so including them changes neither side of Theorem A. Now apply data processing to the event "win". Any local p_L wins with probability at most ω = 2^{-D_N(1-o(1))}, so
+
+    E_μ(p) ≥ w log(w/ω) + (1-w) log((1-w)/(1-ω)) ≥ w log(1/ω) - 1 = (1-o(1)) D_N.
+
+So the lower limit of P(ψ^{⊗N})/N is at least S - 2δ, for every δ > 0. ∎
+
+The referee's Gaussians are only a way to choose z. The pair (x,y) takes finitely many values, so the settings are finite.
+
+**Corollary (no discount).** *Any theory that keeps outcomes local, and lets hidden variables hold at most (1-δ) bits about the settings per unit of entanglement entropy used, disagrees with quantum mechanics. One bit per unit is always enough.*
+
+## 5. Theorem E: turning a real experiment's p-value into bits
+
+Let s be the full list of settings in an experiment, drawn from a known distribution, and o the full list of outcomes. The null hypothesis is "local hidden variables, possibly with memory of earlier runs, and λ independent of s". Suppose the published test is valid, so that Pr(p-value ≤ α) ≤ α under any such null.
+
+**Theorem E.** *Suppose the world is really a conspiratorial version of the same model: outcomes come from the same kind of local rule, but λ and s have joint distribution q(λ,s). Let i = log [q(λ,s) / q(λ)q(s)] be the information λ actually carries about the settings used, whose average is I(λ;s). Then for every α and k*
+
+    Pr( p-value ≤ α and i < log(1/α) - k ) ≤ 2^{-k}.
+
+**Proof.** With λ and s drawn independently from q(λ)q(s), the null holds, so the event R = {p-value ≤ α} has probability at most α. Changing measure, q(R and i < t) ≤ 2^t Pr_{q×q}(R) ≤ 2^t α. Put t = log(1/α) - k. ∎
+
+So a Bell test with p-value 10^{-31} shows that either something with chance below 2^{-k} happened, or the hidden variables held at least 103 - k bits about the settings that were used. Strictly, α should be fixed before the run.
