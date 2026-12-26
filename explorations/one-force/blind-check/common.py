@@ -1,6 +1,6 @@
 import numpy as np
 from scipy.optimize import minimize
-P='/tmp/claude-0/s/069628448717/scratchpad/sparc/'
+import os; P=os.environ['SPARC_DIR']+'/'  # folder holding the two .mrt files
 LN10=np.log(10); KPC=3.0857e19
 def gtab():
     G={}

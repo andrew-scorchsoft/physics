@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/tmp/claude-0/s/069628448717/scratchpad/blind')
+import sys; sys.path.insert(0,'.')
 from common import *
 import time,pickle
 gs=prep(load()); t=time.time(); out={}

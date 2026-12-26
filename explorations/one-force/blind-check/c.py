@@ -1,8 +1,8 @@
-import sys; sys.path.insert(0,'/tmp/claude-0/s/069628448717/scratchpad/blind')
+import sys; sys.path.insert(0,'.')
 from common import *
 import pickle,time
 which,seed=sys.argv[1],int(sys.argv[2]); T=float(sys.argv[3])
-gs=prep(load()); out=pickle.load(open('/tmp/claude-0/s/069628448717/scratchpad/blind/b.pkl','rb')); rng=np.random.default_rng(seed)
+gs=prep(load()); out=pickle.load(open('b.pkl','rb')); rng=np.random.default_rng(seed)
 if which=='boot':
     r=[];t=time.time();p0=out['free'][0]
     while time.time()-t<T:
@@ -31,5 +31,5 @@ def fake():
 t=time.time();n=0
 while time.time()-t<T:
     F=fake(); fr=fit(F,'g',None,np.r_[p,th*.5]) ; o=[fit(F,'g',a,out[k][0])[1] for k,a in(('acc',0.),('rho',np.pi/4))]
-    exec(open('/tmp/claude-0/s/069628448717/scratchpad/blind/loo.py').read())
+    exec(open('loo.py').read())
     print(which,'theta',np.degrees(fr[0][7]).round(1),'beta',np.tan(fr[0][7]).round(2),'lnL(acc)-lnL(rho)',round(o[1]-o[0],1),'NN acc,rho,radius',*[round(np.mean(summ(loo(F,x))),4) for x in([g['lg'] for g in F],[g['lg']-g['lr'] for g in F],[g['lr'] for g in F])],flush=True)

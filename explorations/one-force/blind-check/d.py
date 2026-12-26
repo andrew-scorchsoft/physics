@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/tmp/claude-0/s/069628448717/scratchpad/blind')
+import sys; sys.path.insert(0,'.')
 from common import *
 def go(tag,s,free=True):
     a=fit(s,'g',0.);r=fit(s,'g',np.pi/4); R=fit(s,'g',np.pi/2); f=fit(s,'g',None,np.r_[a[0],0.])
