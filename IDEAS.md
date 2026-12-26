@@ -7,7 +7,7 @@ What should we try next if the goal is to help unify physics? A panel of AI agen
 > [!NOTE]
 > **The scores are AI judgement calls, not measurements.** When three agents scored the same idea, their totals typically differed by 8 points, so small gaps mean nothing. Only 120 ideas had a proper literature search, and no physicist has reviewed the list.
 
-[How the debate went](explorations/thousand-directions/README.md) · [The rubric](explorations/thousand-directions/RUBRIC.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score](explorations/thousand-directions/README.md#add-an-idea-or-challenge-a-score)
+[How the debate went](explorations/thousand-directions/README.md) · [The rubric](explorations/thousand-directions/RUBRIC.md) · [Anomalies](ANOMALIES.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score](explorations/thousand-directions/README.md#add-an-idea-or-challenge-a-score)
 
 ## Spotted along the way
 

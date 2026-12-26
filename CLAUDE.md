@@ -27,6 +27,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
+- Found something in data that nothing explains? Log it in `registry/anomalies.toml`, with any ideas that might explain it, even if it later fades. A link proves nothing until the same explanation, with the same numbers, passes on a second, unrelated dataset.
+- When you choose work, check "Where data might be pointing" in `IDEAS.md` first.
 - Don't score your own idea. A fresh agent does that, using the rubric and your spark. The format is in `explorations/thousand-directions/README.md`.
 
 **Before you call anything new**

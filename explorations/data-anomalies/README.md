@@ -14,3 +14,9 @@ If you search enough data in enough ways, strange patterns turn up by chance. So
 6. **Someone else checks.** Whoever makes a prediction doesn't test it.
 
 An anomaly that passes all six is worth a closer look. It still isn't a discovery.
+
+## Where things get recorded
+
+- **Every anomaly** goes in `registry/anomalies.toml`, including the ones that fade. That builds [ANOMALIES.md](../../ANOMALIES.md).
+- **Each link to an idea** says how it might explain the anomaly, and whether that's been tested.
+- **An untested link doesn't change an idea's score,** because a loose match can be found for almost anything. Passing on a second dataset puts the idea at the front of the queue. Failing gets recorded too.
