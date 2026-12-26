@@ -688,3 +688,45 @@ descendant = true
 helps = ["T03", "T12", "T06"]
 scores = [2, 4, 4, 3, 3, 2, 2, 1]
 scorer_notes = ["Routine TOV scan with a clear failing result; the bulk star family is special and holographic meaning is loose."]
+
+[[idea]]
+id = "T19-101"
+title = "Prove that fast twin stars can't hide 1.4 suns when sound stays below 1/3"
+claim = "If phase changes are fast, matter is ordinary nuclear matter up to saturation density and dp/deps stays at or below 1/3 beyond it, no separate stable branch can hold a star between 0.5 and 1.9 suns once another branch has reached 2 suns."
+why = "It would turn a numerical search into a theorem: a single small tidal reading would prove sound beats 1/3, that nuclear matter is wrong below saturation, or that phase changes are slow."
+first = "Reuse the G08 interval method: bound the thickness of the low-density coat from the central enthalpy of the 2-sun star, then show no stable dense core fits inside it."
+kill = "One allowed equation of state, with fast phase changes, that has a second-branch star between 0.5 and 1.9 suns."
+closest = "Alford et al. 1501.07902 (two nuclear models); Essick 2405.05395; Zhao and Lattimer 1808.02858; Drischler et al. 2009.06441. All opened."
+descendant = true
+helps = ["T19", "T18"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "At a cap of 1/3 separate branches turn up below 0.48 suns and near 2 suns, but not between. At 0.394 they reach 1.4 suns. With slow phase changes they reach 1.4 suns at any cap that allows a 2-sun star."
+
+[[idea]]
+id = "T19-102"
+title = "Prove that the least squeezable star is the most compact one"
+claim = "For every cap s from 1/3 to 1, the tidal deformability of a stable star is at least that of the heaviest star made of p = s(eps - eps0), which is 22.92 at s = 1/3."
+why = "It gives a proven line between stars and black holes for gravitational-wave detectors."
+first = "Add the tidal variable y to the G08 state and look for a barrier that combines compactness and y."
+kill = "A stable star below the value, or a first-order change to the matter that lowers it."
+closest = "Russo and Urbano 2512.19519 and Zhao and Lattimer 1808.02858, both numerical. Opened."
+descendant = true
+helps = ["T15", "T19"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "Every small jump or soft slice we tried raised Lambda, at all 39 places and four caps, so the star is a strict corner minimum."
+
+[[idea]]
+id = "T19-103"
+title = "What would a population of second-branch impostors look like?"
+claim = "One equation of state can put second-branch stars with Lambda below 10 across at most a narrow band of masses, so several black-hole-like objects spread over a wide sub-solar range can't all be stars."
+why = "A single small tidal reading no longer proves a black hole. A spread of masses might."
+first = "For each jump, record the mass width of the second branch where Lambda is below 10, and maximise it."
+kill = "A single equation of state with Lambda below 10 from 0.5 to 1.5 suns."
+closest = "Essick 2405.05395 makes the remark in words but gives no width. Opened."
+descendant = true
+helps = ["T13", "T14"]
+spotted_in = "D04"
+spotted_by = "LIGO tidal agent"
+spark = "T15-20 fell to a 0.9-sun star with Lambda 2.5, but each jump size gave only a short second branch."

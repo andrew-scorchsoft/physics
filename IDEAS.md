@@ -50,6 +50,9 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T15-104 · Does an evenly stepped horizon have to scramble?](explorations/thousand-directions/territories/T15.md#t15-104) | T15-45 | Not started |
 | Not scored yet | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](explorations/thousand-directions/territories/T15.md#t15-105) | T15-45 | Not started |
 | Not scored yet | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Not started |
+| Not scored yet | [T19-101 · Prove that fast twin stars can't hide 1.4 suns when sound stays below 1/3](explorations/thousand-directions/territories/T19.md#t19-101) | D04 | Not started |
+| Not scored yet | [T19-102 · Prove that the least squeezable star is the most compact one](explorations/thousand-directions/territories/T19.md#t19-102) | D04 | Not started |
+| Not scored yet | [T19-103 · What would a population of second-branch impostors look like?](explorations/thousand-directions/territories/T19.md#t19-103) | D04 | Not started |
 
 ## Challenged scores
 
