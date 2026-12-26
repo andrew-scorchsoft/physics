@@ -257,175 +257,192 @@
 <a id="q0247"></a>
 ### Q0247 · Does a black hole made by collapse need a second observer to have entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One new derivation of black hole entropy uses two reference frames, one on each side of an eternal black hole. A real black hole formed by collapse has only one outside. What plays the part of the second frame, and does the entropy still come out right?
 - **In the authors' words:** "such as black holes formed by collapse, where no bifurcation surface exists and the role of the second frame is unclear" [2610.37750](https://arxiv.org/abs/2610.37750) (2026), Conclusion.
 - **What would settle it:** A version of the calculation for a collapsing star or shell that gives the known area law, or shows why it fails.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source dates from October 2026 and nothing cites it. Searches for crossed-product entropy with collapse found nothing. Looked on 2026-12-26.
 
 <a id="q0251"></a>
 ### Q0251 · Does black hole entropy always grow in theories beyond Einstein's?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In Einstein's theory, the total area of horizons never shrinks. Other theories of gravity have a different formula for entropy. While a black hole is changing violently, is there a formula that always grows in those theories too?
 - **In the authors' words:** "the issue of whether this dynamical entropy in general obeys a 'second law" of black hole mechanics remains open" [gr-qc/9403028](https://arxiv.org/abs/gr-qc/9403028) (1994), Abstract or front matter.
 - **What would settle it:** A proof that a precisely defined entropy never decreases for large changes in a wide class of theories, or a clear counterexample.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2312.07659 builds an entropy order by order that obeys a second law for large changes, as long as the black hole stays within effective field theory. Outside that regime we found no proof or counterexample. Looked on 2026-12-26.
 - **Also named in:** [2403.07140](https://arxiv.org/abs/2403.07140)
+- **Later papers opened:** [2312.07659](https://arxiv.org/abs/2312.07659), [2212.09777](https://arxiv.org/abs/2212.09777)
 
 <a id="q0252"></a>
 ### Q0252 · How brightly does a black hole shine when a cosmic string runs through it?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some unified theories of the forces predict cosmic strings, thin threads left over from the early universe. A string threading a small black hole can make it give off more neutrinos, by an estimated factor of up to about 2.6 in an ideal case. What is the exact brightness and spectrum once the string's core is modelled properly?
 - **In the authors' words:** "is neither an upper bound nor an exact prediction for the coupled microscopic problem" ... "Its precise luminosity, energy spectrum and angular distribution remain to be determined" [2612.07457](https://arxiv.org/abs/2612.07457) (2026), Conclusion.
 - **What would settle it:** A full numerical solution of the particle equations around the string and black hole, giving the spectrum for realistic string cores.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source is from December 2026 and nothing cites it. Searches for Hawking radiation with a resolved cosmic string core found only the source. Looked on 2026-12-26.
+- **Later papers opened:** [2612.07457](https://arxiv.org/abs/2612.07457)
 
 <a id="q0253"></a>
 ### Q0253 · Can quantum negative energy expose the inside of a realistic spinning black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum fields can briefly carry negative energy, which could strip away a black hole's horizon. In a simplified model of a highly charged black hole there is a sharp limit on this. Does the limit survive when the black hole spins and when its surroundings are treated realistically?
 - **In the authors' words:** "For general quantum fields in four dimensions, no corresponding general lower bound is available for the energy sampled along a null ray" ... "realistic transmission and rotation remain open" [2612.20685](https://arxiv.org/abs/2612.20685) (2026), Conclusion.
 - **What would settle it:** The same bound worked out for a near-extremal spinning black hole with realistic leakage of radiation, or a case where light escapes from inside.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source is from December 2026 and nothing cites it. Searches for negative-energy limits near spinning, near-extremal black holes found no matching bound. Looked on 2026-12-26.
 
 <a id="q0257"></a>
 ### Q0257 · Can fine-tuned starting conditions make a naked singularity in a string vacuum?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A naked singularity is a point of infinite curvature that is not hidden inside a black hole. In some string vacua, a test for hidden singularities can fail, though so far this seems to signal only that the vacuum decays. Can finely tuned starting data make a real naked singularity instead?
 - **In the authors' words:** "While we have certainly not proven that naked singularities are impossible, we have rigorously shown that any PI-violating initial data must necessarily include field excursions outside of the basin of the false vacuum" [2611.21722](https://arxiv.org/abs/2611.21722) (2026), What does it mean?.
 - **What would settle it:** A simulation showing one from tuned data, or a proof that decay always happens first.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched cosmic censorship with vacuum decay and string vacua. The only match was the source itself, and its two citing papers are on other topics. Looked on 2026-12-26.
 
 <a id="q0258"></a>
 ### Q0258 · Does nature always hide singularities inside black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Penrose guessed that when matter or gravity collapses into a point of infinite curvature, a horizon hides it from the outside. Finely tuned exceptions are known. Is the guess true for typical starting conditions in Einstein's theory?
 - **In the authors' words:** "The status of the weak cosmic censorship conjecture(s) in any reasonable form is open" [2205.01680](https://arxiv.org/abs/2205.01680) (2022), Cosmic censorship: From Penrose to.
 - **What would settle it:** A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for generic proofs or stable counterexamples. 2607.07134 builds naked singularities with scalar matter without symmetry, and 2605.16235 finds some stable only for limited-smoothness data. The generic question stays open. Looked on 2026-12-26.
 - **Also named in:** [2005.07032](https://arxiv.org/abs/2005.07032), [gr-qc/9808043](https://arxiv.org/abs/gr-qc/9808043), [2505.17220](https://arxiv.org/abs/2505.17220), [2501.13180](https://arxiv.org/abs/2501.13180)
+- **Later papers opened:** [2607.07134](https://arxiv.org/abs/2607.07134), [2605.16235](https://arxiv.org/abs/2605.16235), [2204.09891](https://arxiv.org/abs/2204.09891)
+- **Note from the check:** Very broad, famous question.
 
 <a id="q0259"></a>
 ### Q0259 · Is a new kind of black hole singularity truly an end of spacetime?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In some charged black holes, matter waves that fade slowly make a singularity travelling at the speed of light. It is proved that space and time cannot continue past it in a perfectly symmetric way. Could they continue in some less symmetric way?
 - **In the authors' words:** "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)" ... "inextendibility of the spacetime remains open" [2105.04604](https://arxiv.org/abs/2105.04604) (2021), Introduction.
 - **What would settle it:** A proof that no continuous extension exists at all, or an explicit extension without the symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched continuous inextendibility. 2511.13422 shows how non-unique continuous extensions can be across weak null singularities, and recent proofs cover Vaidya and Kerr. None treats the oscillating charged-field singularity without symmetry. Looked on 2026-12-26.
+- **Later papers opened:** [2511.13422](https://arxiv.org/abs/2511.13422), [2611.02133](https://arxiv.org/abs/2611.02133), [2105.04604](https://arxiv.org/abs/2105.04604)
 
 <a id="q0260"></a>
 ### Q0260 · Are the waves inside a charged black hole strong enough to break Einstein's equations?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At the inner horizon of a charged or spinning black hole, space may stay continuous while its slopes blow up. How badly the slopes blow up decides whether the equations of physics can carry on past it. In a model with slowly fading charged matter, do they blow up so strongly that no continuation makes sense in any coordinates?
 - **In the authors' words:** "in dramatic contrast with the vacuum perturbations of Kerr considered in and the weak null singularities from" ... "inextendibility result on the metric is however a difficult (albeit very interesting) open problem due to the geometric nature of such a statement" [2105.04604](https://arxiv.org/abs/2105.04604) (2021), W11.thm.intro.
 - **What would settle it:** A proof that covers every choice of coordinates, or a clever choice in which the blow-up goes away.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.05167 proves no round-symmetric extension with integrable slopes for uncharged scalar matter. 2409.18838 rules out Lipschitz extensions without symmetry when curvature blows up. The slowly fading charged case in arbitrary coordinates was not found. Looked on 2026-12-26.
+- **Later papers opened:** [2609.05167](https://arxiv.org/abs/2609.05167), [2409.18838](https://arxiv.org/abs/2409.18838)
 
 <a id="q0261"></a>
 ### Q0261 · Do ordinary collapsing objects create gentle singularities inside black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Theory allows a mild kind of singularity inside spinning black holes, where tides grow without limit but the total stretching stays finite. Examples have been built by hand. Do they appear by themselves from any small disturbance of a normal spinning black hole?
 - **In the authors' words:** "their dynamical formation from an 'open set' of data with no symmetry assumption is still an open problem" [2105.04604](https://arxiv.org/abs/2105.04604) (2021), Weak null singularities and blue-shift instability.
 - **What would settle it:** A proof that all, or nearly all, small disturbances of a spinning black hole in empty space lead to one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.04877 proves a weak null singularity forms inside black holes settling to Kerr, given suitable upper and lower decay bounds on the horizon. 2603.17911 gives a similar result. That generic small disturbances obey those bounds is not proved. Looked on 2026-12-26.
 - **Also named in:** [2501.13180](https://arxiv.org/abs/2501.13180)
+- **Later papers opened:** [2604.04877](https://arxiv.org/abs/2604.04877), [2603.17911](https://arxiv.org/abs/2603.17911), [2503.24114](https://arxiv.org/abs/2503.24114)
 
 <a id="q0262"></a>
 ### Q0262 · Is the future still predictable inside black holes in an expanding universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In a universe with a cosmological constant, small waves can pass smoothly through the inner horizon of a charged black hole, so the past does not fix what happens beyond. Spinning black holes seem to avoid this. Both results use weak waves that do not bend space, so do they hold in full general relativity?
 - **In the authors' words:** "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes" ... "it remains an open problem to show that these extend to the full nonlinear theory" [2203.13830](https://arxiv.org/abs/2203.13830) (2022), Introduction.
 - **What would settle it:** A proof or an accurate simulation of the full equations near the inner horizon of charged and of spinning black holes with a cosmological constant.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** A 2018 simulation with round symmetry, 1810.00886, found charged black holes keep a mild inner horizon near the maximum charge in the full equations. For spinning ones we found only linear studies (2404.03724, 2611.09606). Looked on 2026-12-26.
+- **Later papers opened:** [1810.00886](https://arxiv.org/abs/1810.00886), [2404.03724](https://arxiv.org/abs/2404.03724), [2611.09606](https://arxiv.org/abs/2611.09606), [2309.14420](https://arxiv.org/abs/2309.14420)
+- **Note from the check:** The charged half was simulated before the source paper.
 
 <a id="q0263"></a>
 ### Q0263 · Are a black hole's three families of ringing tones really three?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A disturbed black hole in an expanding universe rings with a set of fading tones. Approximate maths finds three families, linked to the universe, to orbiting light and to the horizon, but some seem to merge as the spin and size change. Are they truly separate?
 - **In the authors' words:** "we do not know if these 3 families are distinct or whether e.g. two of them describe the same family that happens to be captured by two distinct analytical analysis" [2203.13830](https://arxiv.org/abs/2203.13830) (2022), Quasinormal mode spectra of equal angular momenta MP-dS.
 - **What would settle it:** A tracking of every tone across the full range of spins, showing how the families join, backed by an exact argument.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found. Looked on 2026-12-26.
+- **Later papers opened:** [2609.03009](https://arxiv.org/abs/2609.03009), [2205.13072](https://arxiv.org/abs/2205.13072)
 
 <a id="q0264"></a>
 ### Q0264 · Does a massive field always destroy the inner horizon of a charged black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** General relativity can predict the future only if the inner horizon of a black hole breaks down. For round black holes with a massive field, that depends on how slowly the field fades outside, and the expected rate is proved only when the field does not bend space. Does it hold when it does?
 - **In the authors' words:** "proving such a statement is indeed key to a complete resolution of the spherically-symmetric version of Strong Cosmic Censorship for the (massive)" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), The Klein--Gordon equation for massive scalar fields.
 - **What would settle it:** A proof of the predicted fading rate for the full equations with round symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found. Looked on 2026-12-26.
+- **Later papers opened:** [2412.17927](https://arxiv.org/abs/2412.17927), [2511.23242](https://arxiv.org/abs/2511.23242)
 
 <a id="q0265"></a>
 ### Q0265 · Can spacetime continue past the inner horizon of a maximally spinning black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** For black holes that settle to the largest possible charge, space can be extended through the inner horizon as a valid solution of the equations. That breaks the usual idea that the past fixes the future, though only in finely tuned cases. Is the same true in empty space for black holes that settle to the largest possible spin?
 - **In the authors' words:** "one can extend the metric as a weak solution" ... "An analogous statement for asymptotically extremal solutions of the Einstein vacuum equations (without any symmetry assumptions) remains open" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Exceptional  dynamical black holes arising from  finite co-dimension initial dat.
 - **What would settle it:** A proof that such solutions exist and extend, or that the horizon always breaks down.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched extremal Kerr interiors in vacuum. 2610.35836 builds vacuum data whose horizon becomes exactly extremal Kerr, but the abstract does not treat extension through the inner horizon. Looked on 2026-12-26.
+- **Later papers opened:** [2610.35836](https://arxiv.org/abs/2610.35836)
 
 <a id="q0266"></a>
 ### Q0266 · What is the singularity like in a black hole that settles to no spin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Some finely tuned collapses settle to a black hole with no spin and no charge. Inside, curvature grows without limit, but we do not know whether the singularity is a moment in time that everything hits or an edge moving at the speed of light. Which is it, and how fast does curvature grow?
 - **In the authors' words:** "For these asymptotically Schwarzschildean black holes" ... "However, the causal nature (null or spacelike) of the singularity, and quantitative estimates in its vicinity remain open, even within spherical symmetry" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Exceptional  dynamical black holes arising from  finite co-dimension initial dat.
 - **What would settle it:** Bounds on the solution near the singularity, first with round symmetry and then in empty space without it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** With round symmetry, 2004.11831 finds curvature blow-up rates near late times at a spacelike singularity, faster than Schwarzschild. 2004.00692 finds a stable spacelike singularity in vacuum with axial symmetry. The general vacuum case was not found. Looked on 2026-12-26.
+- **Later papers opened:** [2004.11831](https://arxiv.org/abs/2004.11831), [2004.00692](https://arxiv.org/abs/2004.00692)
+- **Note from the check:** Partial answers predate the source.
 
 <a id="q0267"></a>
 ### Q0267 · What should predictability inside black holes mean in more than four dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In our four dimensions, there is a precise guess about whether general relativity can always predict the future inside black holes. With more dimensions, black holes can be rings, can break up and can be unstable. What is the right version of the guess there, and is it true?
 - **In the authors' words:** "an hypothetical higher-dimensional analogue of Conjecture remains completely open at present" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Strong Cosmic Censorship in higher-dimensional gravity.
 - **What would settle it:** A precise statement for five dimensions that survives known examples, followed by a proof or counterexample in a symmetric case.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched strong cosmic censorship in five and more dimensions. We found quasinormal mode and black string studies, but no agreed precise statement or proof. Looked on 2026-12-26.
 
 <a id="q0268"></a>
 ### Q0268 · Do waves fade fast enough to break predictability in an expanding universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In a universe with a cosmological constant, waves outside a black hole fade quickly. If they fade quickly enough, the inner horizon survives and physics loses the power to predict what lies beyond. For round, charged black holes with typical starting data, do they?
 - **In the authors' words:** "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case" ... "Whether or not generic spherically-symmetric solutions decay sufficiently fast on the event horizon for this scenario to materialize remains open, however" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Non-vanishing cosmological constant.
 - **What would settle it:** A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1810.00886 simulated the full round equations and found no mass inflation near the maximum charge. 2506.08075 proves rough data can restore the instability. We found no theorem on decay for typical data. Looked on 2026-12-26.
+- **Later papers opened:** [1810.00886](https://arxiv.org/abs/1810.00886), [2506.08075](https://arxiv.org/abs/2506.08075), [2309.14420](https://arxiv.org/abs/2309.14420)
+- **Note from the check:** Overlaps with Q0262; the simulation predates the source.
 
 <a id="q0269"></a>
 ### Q0269 · Does space really shake chaotically as it approaches a singularity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** An old idea says that near a typical singularity each point of space stretches and squeezes in a chaotic sequence, independent of its neighbours. It is proved only for very uniform universes. Does it happen in empty space with no symmetry?
 - **In the authors' words:** "the mathematical confirmation of the mixmaster/BKL heuristics for the Einstein vacuum equations remains an open problem" [2501.13180](https://arxiv.org/abs/2501.13180) (2025), Summary and future directions.
 - **What would settle it:** A proof that an open set of starting conditions leads to this behaviour, or that spatial variations destroy it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Bounces are now proved for some vacuum spacetimes that vary in space, with Gowdy symmetry (2408.12427, 2612.34109). We found no proof without symmetry, and Gowdy data give finitely many bounces. Looked on 2026-12-26.
+- **Later papers opened:** [2408.12427](https://arxiv.org/abs/2408.12427), [2612.34109](https://arxiv.org/abs/2612.34109)
 
 <a id="q0270"></a>
 ### Q0270 · What spacetime does a lopsided collapsing shell of light leave behind?
@@ -440,52 +457,56 @@
 <a id="q0274"></a>
 ### Q0274 · Do light paths that bounce off a singularity matter for real black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** In a box-like universe, light paths that bounce off a black hole's singularity leave marks in signals measured far away. Our universe is close to flat and expanding, with no box. Do similar marks show up in the ringing of black holes there?
 - **In the authors' words:** "Another natural direction for future research is to examine the consequences of the bouncing geodesics for cases beyond the standard gauge/gravity duality" ... "These include asymptotically flat and asymptotically de Sitter spacetimes" [2603.15598](https://arxiv.org/abs/2603.15598) (2026), Discussion.
 - **What would settle it:** A calculation of the response of a black hole in flat or expanding space, showing whether the bouncing paths leave any mark.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Bouncing null paths give complex-time singularities that set where the ringing expansion converges, for Schwarzschild (2605.16489) and Kerr (2611.03791). 2606.11297 covers flat and de Sitter black holes. The mark is mathematical, not an observed echo. Looked on 2026-12-26.
+- **Later papers opened:** [2605.16489](https://arxiv.org/abs/2605.16489), [2611.03791](https://arxiv.org/abs/2611.03791), [2606.11297](https://arxiv.org/abs/2606.11297)
 
 <a id="q0276"></a>
 ### Q0276 · Does a proposed cure for a two-dimensional black hole singularity hold in full?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In a solvable two-dimensional model of gravity, quantum effects seem to add an energy barrier that stops space collapsing to a singularity. The barrier was matched to only the first few terms of the exact answer. Can it be built, step by step, to match every term?
 - **In the authors' words:** "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion" ... "Establishing this recursive relation in a precise manner, however, requires additional consistency checks" [2603.00450](https://arxiv.org/abs/2603.00450) (2026), Perturbative expansions of the partition function.
 - **What would settle it:** A recursion for the barrier that reproduces the known exact answers for wormholes with any number of ends and handles, or a term that cannot match.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.13286, from the same programme, matches all disc-topology amplitudes with any number of ends, and one-ended amplitudes with any number of handles. Amplitudes with both handles and several ends are left for later. Looked on 2026-12-26.
+- **Later papers opened:** [2610.13286](https://arxiv.org/abs/2610.13286)
 
 <a id="q0287"></a>
 ### Q0287 · Can an evaporating black hole avoid a runaway singularity spreading outside it?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A four-dimensional calculation of a black hole forming and evaporating ends in a 'thunderbolt', a singularity that spreads far outside the hole. That suggests the standard equations fail even where space is only gently curved. Can better starting conditions or better equations remove it?
 - **In the authors' words:** "whether, and how, the description can be improved to give a more plausible view of gravitational collapse in four spacetime dimensions" ... "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged" [2605.00780](https://arxiv.org/abs/2605.00780) (2026), Introductionsec:Introduction.
 - **What would settle it:** A solution that forms and evaporates without the thunderbolt, or a proof that every solution of these equations has one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.39598 solves an improved four-dimensional model. The thunderbolt can still form, but the authors discuss added matter ending the radiation smoothly. No solution of the equations without it, and no general proof, found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.39598](https://arxiv.org/abs/2612.39598), [2606.13539](https://arxiv.org/abs/2606.13539)
 
 <a id="q0330"></a>
 ### Q0330 · Does a simple black hole model stay chaotic when all its vibrations count?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The brick wall model puts a mirror just outside a black hole's horizon and lists the allowed energies of a field there. With vibrations that differ only in their spin, the energies show the pattern expected of quantum chaos. Does that survive when vibrations towards and away from the hole are included?
 - **In the authors' words:** "Whether it continues to dominate the spectral correlations once the radial degrees of freedom are properly included is an open question" [2603.23108](https://arxiv.org/abs/2603.23108) (2026), Spectral Correlations vs. Spectral Density.
 - **What would settle it:** A numerical calculation of the full list of energies with standard tests for chaos, for several wall positions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.37038 finds the radial frequencies of the BTZ brick wall show no chaos, and argues the ramp seen across spins is not from chaotic level correlations. We did not find tests on the merged full spectrum. Looked on 2026-12-26.
+- **Later papers opened:** [2610.37038](https://arxiv.org/abs/2610.37038), [2603.29443](https://arxiv.org/abs/2603.29443)
 
 <a id="q0352"></a>
 ### Q0352 · Are cold black holes wrapped in a Higgs-like field stable?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Standard black holes have no features beyond mass, spin and charge. In a theory with an upside-down Higgs-like energy, magnetised black holes can wear an extra field, and as they cool to absolute zero they grow an endlessly long throat. Do small disturbances of these black holes die away or grow?
 - **In the authors' words:** "An important direction for future work is to determine the dynamical stability of the hairy black holes through perturbation analysis" [2612.05533](https://arxiv.org/abs/2612.05533) (2026), Discussions.
 - **What would settle it:** A calculation of their vibrations and growth rates across the range of temperatures and field strengths, including near absolute zero.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source is from December 2026 and nothing cites it. Searched stability of magnetised hairy black holes with inverted Higgs potentials and found no calculation of growth rates. Looked on 2026-12-26.
 
 <a id="q0544"></a>
 ### Q0544 · Does smeared-out gravity really have black holes with a singular centre?

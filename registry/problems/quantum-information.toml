@@ -136,9 +136,10 @@ year = 2023
 cites = 30
 settled_by = "The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule."
+looked = "2026-12-26"
+latest = ["2511.03779", "2508.14478"]
 
 [[problem]]
 id = "Q0131"
@@ -151,7 +152,8 @@ year = 2024
 cites = 8
 settled_by = "A proof that no extra fixed quantities exist for a stated class of states, or an example with one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched recent modular flow papers. 2608.29329 studies how entropy changes under the flow. No proof, or example of an extra fixed operator, was found for typical holographic states."
+looked = "2026-12-26"
 context_after = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"
+latest = ["2608.29329"]

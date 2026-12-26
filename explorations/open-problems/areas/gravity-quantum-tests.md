@@ -173,12 +173,13 @@
 <a id="q0299"></a>
 ### Q0299 · How quickly do low-energy gravitons erase quantum superpositions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A new calculation says that background gravitational waves from the early universe erase a quantum superposition at a rate that rises with the fourth power of the time you wait. It relies on a sharp cut in the maths that ties the lowest energy to the waiting time. Does a proper finite-time calculation give the same law?
 - **In the authors' words:** "is not established here as a universal finite-time law" ... "Its applicability requires the phase coarse graining to remain valid near" [2609.08584](https://arxiv.org/abs/2609.08584) (2026), Frequency integral and infrared scaling.
 - **What would settle it:** A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2607.20867 already does a finite-time calculation with a smooth path. For inflation's gravitational waves its exponent has no fourth-power growth. 2609.08584 says its own fourth power is not an established law. Other time histories were not checked. Looked on 2026-12-26.
+- **Later papers opened:** [2607.20867](https://arxiv.org/abs/2607.20867), [2609.08584](https://arxiv.org/abs/2609.08584)
 
 <a id="q0305"></a>
 ### Q0305 · Does gravity make large objects pick one place in a many-particle theory?

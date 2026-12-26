@@ -91,19 +91,21 @@
 <a id="q0127"></a>
 ### Q0127 · Does a solvable quantum model confirm the entropy rule for expanding universes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?
 - **In the authors' words:** "compute the entropies of subsystems in this double-scaling limit of the SYK model" [2305.12861](https://arxiv.org/abs/2305.12861) (2023), Preference for the bilayer over the monolayer proposal.
 - **What would settle it:** The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule. Looked on 2026-12-26.
+- **Later papers opened:** [2511.03779](https://arxiv.org/abs/2511.03779), [2508.14478](https://arxiv.org/abs/2508.14478)
 
 <a id="q0131"></a>
 ### Q0131 · Does a quantum field's own inner clock leave anything standing still?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Every region of a quantum field has a natural flow in time, called modular flow, set by its entanglement. A new way to locate events inside a black hole relies on this flow leaving nothing unchanged except certain expected operators. Is this true for typical states in holographic theories?
 - **In the authors' words:** "It is unclear to us whether this is true in general" ... "there appear to be no general theorems about when modular flow in quantum field theory is ergodic" [2403.02377](https://arxiv.org/abs/2403.02377) (2024), Bulk reconstruction for full-rank codes.
 - **What would settle it:** A proof that no extra fixed quantities exist for a stated class of states, or an example with one.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Searched recent modular flow papers. 2608.29329 studies how entropy changes under the flow. No proof, or example of an extra fixed operator, was found for typical holographic states. Looked on 2026-12-26.
+- **Later papers opened:** [2608.29329](https://arxiv.org/abs/2608.29329)

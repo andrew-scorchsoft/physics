@@ -93,9 +93,10 @@ year = 2025
 cites = 51
 settled_by = "A definition of the boundary theory from which at least a four-graviton amplitude is calculated without using the curved-space theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2604.22582 studies a Carrollian version of ABJM theory, while 2512.05072 argues such boundary theories must be non-local. No theory was found that produces a four-graviton amplitude on its own."
+looked = "2026-12-26"
+latest = ["2512.05072", "2604.22582"]
 
 [[problem]]
 id = "Q0082"
@@ -108,10 +109,11 @@ year = 2025
 cites = 51
 settled_by = "The extra symmetry generators found in the boundary theory, or a correlation function that breaks the larger symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Carrollian ABJM and enhanced rotation symmetry. 2604.22582 and 2603.28269 are the closest papers opened. Neither abstract gives the extra SU(8) generators or a correlator that breaks the symmetry."
+looked = "2026-12-26"
 context_after = "in order to make contact with the algebra at the boundary"
+latest = ["2604.22582", "2603.28269"]
 
 [[problem]]
 id = "Q0083"
@@ -124,10 +126,12 @@ year = 2023
 cites = 48
 settled_by = "A formula for the count whose terms each match one spacetime, checked against exact values at small sizes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.27097 finds all solutions of the matching equations for a related count up to N = 21, some with no known gravity partner. This suggests the known list is incomplete, but no full formula matched to spacetimes was found."
+looked = "2026-12-26"
 context_after = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
+latest = ["2610.27097", "2512.19946"]
+flag = "Rests on a recent preprint"
 
 [[problem]]
 id = "Q0085"
@@ -140,10 +144,11 @@ year = 2026
 cites = 3
 settled_by = "The tiny corrections extracted from the exact formula for unequal spins and compared with the brane predictions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2402.03977 studies the exact formula with unequal spins and finds large extra terms whose cancellation is not understood. The source itself says deriving its unequal-spin predictions from that formula would be interesting."
+looked = "2026-12-26"
 context = "the flat-connection phase of the"
+latest = ["2402.03977", "2104.13932", "2612.17254"]
 
 [[problem]]
 id = "Q0086"
@@ -205,10 +210,11 @@ year = 2019
 cites = 38
 settled_by = "A closed formula using the functions at one coupling, tested against the numerical slope for simple states."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for slopes and structure constants from the quantum spectral curve. The source reports it only for special cusps in the ladder limit. 2611.41892 treats fishnet theories and 2611.21843 only correlators with two protected operators, not this one."
+looked = "2026-12-26"
 context_after = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
+latest = ["1911.13065", "2611.41892", "2611.21843"]
 
 [[problem]]
 id = "Q0093"
@@ -221,9 +227,11 @@ year = 2021
 cites = 78
 settled_by = "An explicit operator with the right symmetries whose correlation functions agree with the string calculation."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched later work on symmetric orbifolds deformed by a wall. 2505.09226, 2504.20227 and 2607.12103 develop related duals, but we saw no operator for the supersymmetry-breaking wall in their abstracts."
+looked = "2026-12-26"
+latest = ["2505.09226", "2504.20227", "2312.05317", "2607.12103"]
+flag = "Checked at abstract level only"
 
 [[problem]]
 id = "Q0094"
@@ -236,9 +244,10 @@ year = 2021
 cites = 78
 settled_by = "A complete dictionary for the non-winding strings, or a proof that each equals a winding one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.16036 and 2612.17034 write wound-string correlators in terms of unwound ones, which helps on the string side. We found no complete boundary dictionary for the unwound strings."
+looked = "2026-12-26"
+latest = ["2612.16036", "2612.17034"]
 
 [[problem]]
 id = "Q0095"
@@ -251,10 +260,11 @@ year = 2021
 cites = 78
 settled_by = "The same three- and four-point functions calculated on both sides, beyond those used to set up the proposal."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2504.20227 matches three-point functions for the superstring at second order in the deformation, and 2510.15732 matches part of the four-point functions. A complete match was not found."
+looked = "2026-12-26"
 context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
+latest = ["2504.20227", "2510.15732", "2312.05317"]
 
 [[problem]]
 id = "Q0096"
@@ -267,10 +277,11 @@ year = 2021
 cites = 78
 settled_by = "A set of solutions in the copied theory whose size and strength match branes in the string theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for D-brane and instanton effects in the deformed orbifold. 2110.05509 matches D-branes with boundary states at k = 1, but that is a different background. No solutions with the required size were found."
+looked = "2026-12-26"
 context = "is reproduced by the boundary theory we have proposed, such effects should go like"
+latest = ["2110.05509", "2506.15776"]
 
 [[problem]]
 id = "Q0103"
@@ -299,10 +310,11 @@ year = 2016
 cites = 431
 settled_by = "A region of couplings in a definite family of theories shown to have few enough low-energy states, and a proof that others do not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for sparse spectrum, large gap and deformed symmetric orbifold work. Conditions on the spectrum are known, but we found no map from couplings to that condition for a definite family of theories."
+looked = "2026-12-26"
 context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
+latest = []
 
 [[problem]]
 id = "Q0110"
@@ -315,10 +327,12 @@ year = 2026
 cites = 0
 settled_by = "A definition of the number for networks with a proof that it decreases, or an example in which it rises."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.21206 defines network entropies and checks, partly numerically, that two of them fall in gravity models. We found no proof for general networks and no counterexample."
+looked = "2026-12-26"
 context = "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function"
+latest = ["2601.21206"]
+flag = "The groups count covers one team only"
 
 [[problem]]
 id = "Q0112"
@@ -331,9 +345,10 @@ year = 2023
 cites = 68
 settled_by = "An explicit formula that extracts massless scattering from the field version, checked on simple diagrams."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2310.02186 and 2406.06690 relate the two versions for massless particles by an explicit transform. 2410.20296 finds soft terms that are usually dropped, so the general statement does not look finished."
+looked = "2026-12-26"
+latest = ["2310.02186", "2406.06690", "2410.20296"]
 
 [[problem]]
 id = "Q0114"
@@ -363,10 +378,11 @@ year = 2026
 cites = 14
 settled_by = "Scattering amplitudes at finite b written out in both forms, with a physical reading of the swap, or proof that it has none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.34264, 2604.27736 and 2409.05936 study the Liouville description of gluon scattering, including beyond small b. None was seen to give a meaning for swapping b and 1/b."
+looked = "2026-12-26"
 context = "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves"
+latest = ["2612.34264", "2604.27736", "2409.05936"]
 
 [[problem]]
 id = "Q0121"
@@ -379,10 +395,11 @@ year = 2021
 cites = 392
 settled_by = "A relation between graviton amplitudes that follows from the symmetry and was not known before, tested at one loop."
 also = ["2605.16641"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for loop-level consequences of the w(1+infinity) symmetry. Recent work (2609.13381, 2604.12854) studies the algebra itself. We found no new relation between graviton amplitudes tested at one loop."
+looked = "2026-12-26"
 context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
+latest = ["2609.13381", "2204.05301", "2604.12854"]
 
 [[problem]]
 id = "Q0124"
@@ -395,9 +412,10 @@ year = 2026
 cites = 0
 settled_by = "An explicit formula for a field at a point inside, using celestial data only, that gives the right commutation rules."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2312.13574 and 2204.13133 rebuild free fields from data on the null edge, and 2608.08593 maps the curved-space recipe to flat space. No formula using only celestial data for interacting fields was found."
+looked = "2026-12-26"
+latest = ["2312.13574", "2204.13133", "2608.08593"]
 
 [[problem]]
 id = "Q0125"
@@ -410,9 +428,10 @@ year = 2026
 cites = 6
 settled_by = "One theory defined without gravity that gives both the horizon entropy and the correlations of fields in three or more dimensions."
 also = ["2511.16098"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Several rival proposals remain, on the future boundary, the horizon and elsewhere. 2508.14478 still works on entropy rules without a known twin. No theory meeting both tests in three or more dimensions was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2509.02775"]
 
 [[problem]]
 id = "Q0126"
@@ -425,9 +444,10 @@ year = 2023
 cites = 30
 settled_by = "A definite quantum system whose number of states and time evolution match de Sitter space in at least one dimension above two."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched static patch holography. Recent work (2508.14478, 2604.00108) studies entropy rules. No definite quantum system matching de Sitter space above two dimensions was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2604.00108"]
 
 [[problem]]
 id = "Q0128"
@@ -440,9 +460,10 @@ year = 2023
 cites = 30
 settled_by = "A calculation with copies of de Sitter space showing which surface sets the entropy, including the exterior region."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.14478 applies the copies method to the static patch in three dimensions, 2601.08756 uses real-time copies and 2509.02775 the future boundary. No single derivation settling the rival rules, including the exterior, was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2601.08756", "2509.02775"]
 
 [[problem]]
 id = "Q0129"
@@ -455,9 +476,10 @@ year = 2023
 cites = 16
 settled_by = "A two-dimensional theory with stated interactions that reproduces the model's two- and four-point functions at any temperature."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for a complete gravity or string dual of SYK. 2607.05258 studies its signals away from low temperature and hints at a geometry. No two-dimensional theory reproducing the four-point functions was found."
+looked = "2026-12-26"
+latest = ["2607.05258"]
 
 [[problem]]
 id = "Q0130"
@@ -470,9 +492,10 @@ year = 2023
 cites = 16
 settled_by = "A proof that the built space respects a light cone for given correlations, or a relativistic example in which it does not."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for light cones in emergent dimensions. 2602.20295 rebuilds geometry from two-point functions of a theory with time only, and 2408.12642 defines a causal depth. Neither settles the relativistic higher-dimensional question."
+looked = "2026-12-26"
+latest = ["2408.12642", "2602.20295"]
 
 [[problem]]
 id = "Q0132"
@@ -485,9 +508,11 @@ year = 2024
 cites = 8
 settled_by = "A real-time formula that rebuilds an operator behind a horizon, tested in a solvable model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched entanglement wedge reconstruction, modular flow and python's lunch. No explicit real-time formula for an operator behind a horizon, tested in a solvable model, was found."
+looked = "2026-12-26"
+latest = []
+flag = "Few relevant search hits, so weak evidence"
 
 [[problem]]
 id = "Q0134"
@@ -500,9 +525,11 @@ year = 2025
 cites = 21
 settled_by = "A construction giving an operator for each state in these families, with the correct two-point functions."
 also = ["2312.13574"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.35754 builds Carrollian operators for massive spinning particles in three dimensions and extracts amplitudes from them. Other families, and full agreement with two-point functions of a boundary theory, were not confirmed."
+looked = "2026-12-26"
+latest = ["2612.35754", "2610.07548", "2603.11993"]
+flag = "Rests on a December 2026 preprint"
 
 [[problem]]
 id = "Q0135"
@@ -561,9 +588,10 @@ year = 2026
 cites = 1
 settled_by = "A string theory for a non-trivial example whose correlation functions equal those of the copies at every order."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched symmetric products of topological theories and their string duals. Nothing beyond the source, a December 2026 paper, was found."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0166"
@@ -576,9 +604,10 @@ year = 2021
 cites = 103
 settled_by = "A gravity or string calculation that reproduces the detailed fluctuations of one definite boundary theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Recent papers such as 2608.02743, 2512.13807 and 2605.28748 separate or filter out the erratic part. We found none that calculates it from gravity for one definite boundary theory."
+looked = "2026-12-26"
+latest = ["2608.02743", "2512.13807", "2605.28748"]
 
 [[problem]]
 id = "Q0168"
@@ -591,10 +620,11 @@ year = 2021
 cites = 103
 settled_by = "A derivation of the classical part for boundaries with two or more holes, agreeing with the proposed formula or correcting it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched papers citing the source for the classical part with more than one hole. 2012.01445 covers higher-genus worldsheets, a different question from boundaries with several holes. No derivation was found."
+looked = "2026-12-26"
 context = "this formula is very close to the partition function of the symmetric orbifold"
+latest = ["2012.01445", "2207.01293"]
 
 [[problem]]
 id = "Q0169"
@@ -607,10 +637,11 @@ year = 2021
 cites = 103
 settled_by = "A gravity solution matching each extra singular point, or a proof that no spacetime corresponds to it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched papers citing the source for the extra poles and their spacetime meaning. Nothing on them was found."
+looked = "2026-12-26"
 context = "there is a singularity appearing from a large number of excited tensionless strings"
+latest = ["2207.01293"]
 
 [[problem]]
 id = "Q0171"
@@ -655,10 +686,11 @@ year = 2025
 cites = 44
 settled_by = "An explicit set of membrane shapes whose quantum contribution equals the known formulas, including the shifted partition functions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.07928, 2511.04596 and 2609.14497 treat the half-supersymmetric loop in the simplest representation. No membrane shapes giving the formulas for more complicated charges were found."
+looked = "2026-12-26"
 context = "Similar expressions for Wilson loops in other representations are available in the literature"
+latest = ["2609.07928", "2511.04596", "2609.14497", "2509.16545"]
 
 [[problem]]
 id = "Q0227"
@@ -671,10 +703,12 @@ year = 2026
 cites = 4
 settled_by = "A calculation in which two averaging rules give different predictions that can be compared with gravity, or a proof that they always agree at the level gravity can see."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.20697 argues that a gravity path integral has a unique completion, with averaging appearing as a projection. 2609.16113 gives exact conditions for it to be a true average. Neither compares rival averages against gravity."
+looked = "2026-12-26"
 context_after = "is the maximal ignorance prescription the single 'correct\" way of ensemble-averaging the boundary theory"
+latest = ["2609.20697", "2609.16113"]
+flag = "Recent preprints"
 
 [[problem]]
 id = "Q0228"
@@ -704,10 +738,12 @@ year = 2026
 cites = 4
 settled_by = "A formula or simulation giving the formation time for generic diffuse starting states, checked against a second method."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched gravitational collapse, black hole nucleation and small black holes in anti-de Sitter space, plus one web search. No formula or simulation for generic spread-out matter was found."
+looked = "2026-12-26"
 context = "any high-energy state with an initially diffuse distribution of energy in the bulk suffices"
+latest = []
+flag = "Search returned little, so weak evidence"
 
 [[problem]]
 id = "Q0230"
@@ -720,10 +756,12 @@ year = 2026
 cites = 4
 settled_by = "A calculation of the two-point signals at strong coupling, for example in a solvable two-dimensional theory, that keeps or breaks the ordering."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for two-point signals comparing black hole and thermal gas states at strong coupling. Nothing beyond the source was found."
+looked = "2026-12-26"
 context = "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free"
+latest = []
+flag = "Few relevant search hits, so weak evidence"
 
 [[problem]]
 id = "Q0232"
@@ -736,9 +774,10 @@ year = 2026
 cites = 4
 settled_by = "A proof that the black hole gives the minimum for a wide class of states at fixed energy, or an example that gives a smaller signal."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for minimum two-point functions at fixed energy. 2508.02895 proposes a related monotonic rule for heavy states, but no general proof or counterexample was found."
+looked = "2026-12-26"
+latest = ["2508.02895"]
 
 [[problem]]
 id = "Q0237"
@@ -751,10 +790,11 @@ year = 2023
 cites = 31
 settled_by = "A proof that the brane expansion equals the full count for any size of the theory, or a specific term that it misses."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.04522 derives the brane expansion from branes for the simplest protected count, building on a known general formula for some matrix models. We found no proof that wrapped branes account for the whole black hole count."
+looked = "2026-12-26"
 context_after = "for such charges the number (counted with signs) of"
+latest = ["2612.04522", "2611.18539", "2611.17274", "2611.21754"]
 
 [[problem]]
 id = "Q0238"
@@ -767,10 +807,11 @@ year = 2023
 cites = 31
 settled_by = "An explicit operator in the quantum theory that acts with values plus and minus one on these states and explains the two contributions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched index, cohomology and non-graviton state papers. 2511.09519 and 2506.13887 study which states survive, but no operator splitting the dominant states into two groups was found."
+looked = "2026-12-26"
 context = "they provide two different interpretations of the very same contributions to the index at large charges of order"
+latest = ["2512.19946", "2511.09519", "2506.13887"]
 
 [[problem]]
 id = "Q0239"
@@ -783,9 +824,10 @@ year = 2023
 cites = 31
 settled_by = "The first few terms of the large-charge expansion at non-zero coupling, compared with the gravity prediction for almost-extremal black holes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2306.04673 calculates many one-loop energies and finds hints of a gap, at small rank. We found no large-charge expansion of the full count with forces switched on."
+looked = "2026-12-26"
+latest = ["2306.04673", "2512.19946"]
 
 [[problem]]
 id = "Q0240"
@@ -798,10 +840,11 @@ year = 2026
 cites = 0
 settled_by = "A general formula for the families that reproduces the directly computed count for several gauge groups."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.11902 classifies continuous families for several gauge groups and finds what they add in some examples. 2506.15296 shows that they are needed. No general formula was found."
+looked = "2026-12-26"
 context = "to which the Bethe Ansatz formula does not apply as it stands"
+latest = ["2612.11902", "2506.15296"]
 
 [[problem]]
 id = "Q0241"
@@ -814,10 +857,11 @@ year = 2026
 cites = 0
 settled_by = "A set of solutions whose contribution matches the energy and charge of the black hole with its brane cloud."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2611.08618 and 2610.27097 find dressed black holes in the related three-dimensional counts, the second through explicit solutions. 2501.17217 covers the four-dimensional gravity side. No matching solutions for the four-dimensional count were found."
+looked = "2026-12-26"
 context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
+latest = ["2611.08618", "2610.27097", "2501.17217", "2612.35637"]
 
 [[problem]]
 id = "Q0271"
@@ -830,9 +874,10 @@ year = 2026
 cites = 42
 settled_by = "A general proof linking the two, or an example of a false mark with no such path."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2611.18520, 2611.13261 and 2603.13469 study false singularity marks and bouncing light paths in more cases. No general proof of the link, or example without such a path, was found."
+looked = "2026-12-26"
+latest = ["2611.18520", "2611.13261", "2603.13469"]
 
 [[problem]]
 id = "Q0272"
@@ -845,9 +890,10 @@ year = 2026
 cites = 42
 settled_by = "A precise signal with a proof that it appears exactly when curvature blows up inside, tested on the known awkward examples."
 also = ["hep-th/0506202", "2102.11891"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.30915, 2611.10998 and 2609.31309 test proposed signals, and 2609.31309 argues they vanish at finite gravitational strength. No signal proved to appear exactly when there is a singularity was found."
+looked = "2026-12-26"
+latest = ["2610.30915", "2611.10998", "2609.31309"]
 
 [[problem]]
 id = "Q0273"
@@ -860,10 +906,12 @@ year = 2026
 cites = 42
 settled_by = "The full pattern of marks worked out for at least one charged and one spinning black hole, both by formula and by numerical integration."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The marks have been worked out for charged black holes in 2611.10998, a charged brane in 2610.30134 and a spinning (Kerr) case in 2611.03791. We did not confirm that each gives both real and false marks numerically."
+looked = "2026-12-26"
 context = "which are eliminated by the integration over"
+latest = ["2611.10998", "2610.30134", "2611.03791"]
+flag = "Recent preprints, abstract level only"
 
 [[problem]]
 id = "Q0275"
@@ -876,9 +924,10 @@ year = 2025
 cites = 3
 settled_by = "A quantity defined in the quantum theory that reproduces the volume of these surfaces in one solvable case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for timelike extremal surfaces in charged black holes and their boundary meaning. 2604.20170 studies complexity near extremality but does not define this boundary quantity."
+looked = "2026-12-26"
+latest = ["2604.20170"]
 
 [[problem]]
 id = "Q0280"
@@ -891,9 +940,10 @@ year = 2023
 cites = 71
 settled_by = "A comparison of the rule's prediction with an exact gravity calculation for such a wormhole, in two or three dimensions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched maximum-ignorance rules and off-shell wormholes. 2609.31825 studies random-matrix statistics in two-dimensional theories. No comparison of the rule's weights with an exact off-shell gravity result was found."
+looked = "2026-12-26"
+latest = ["2311.08132", "2609.31825"]
 
 [[problem]]
 id = "Q0389"

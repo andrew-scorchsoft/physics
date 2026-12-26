@@ -266,10 +266,11 @@ year = 2026
 cites = 1
 settled_by = "A calculation for a real start and stop time, with no sharp cut, that confirms the fourth power or replaces it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2607.20867 already does a finite-time calculation with a smooth path. For inflation's gravitational waves its exponent has no fourth-power growth. 2609.08584 says its own fourth power is not an established law. Other time histories were not checked."
+looked = "2026-12-26"
 context_after = "Its applicability requires the phase coarse graining to remain valid near"
+latest = ["2607.20867", "2609.08584"]
 
 [[problem]]
 id = "Q0305"

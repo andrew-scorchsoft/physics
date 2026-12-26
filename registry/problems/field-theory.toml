@@ -110,10 +110,11 @@ year = 2016
 cites = 43
 settled_by = "A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2606.18396 explains the small effect at high temperature: symmetry delays the phase to tenth order, with a tiny coefficient. It argues the phase matters in the continuum and may grow at low temperature. Not a full proof there."
+looked = "2026-12-26"
 context = "The reason behind it is the absence of the correlation between the phase and observables"
+latest = ["2606.18396"]
 
 [[problem]]
 id = "Q0222"
@@ -157,10 +158,12 @@ year = 1996
 cites = 349
 settled_by = "A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "The guess is false for a free massless scalar field. gr-qc/0208045 builds states whose energy density is uniformly negative throughout the chosen region at one instant, and as negative as you like."
+looked = "2026-12-26"
 context_after = "The corresponding object when one instead averages over all points"
+latest = ["gr-qc/0208045", "gr-qc/9602052"]
+flag = "Answered in 2002; the guess is a footnote in the source"
 
 [[problem]]
 id = "Q0302"

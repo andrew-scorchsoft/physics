@@ -7,12 +7,13 @@
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The number of cosmic rays drops sharply at the very highest energies. Is this because their sources cannot accelerate particles any further, or do collisions with background light on the way here also play a large part?
 - **In the authors' words:** "data is complicated by propagation effects" ... "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute" [2111.05659](https://arxiv.org/abs/2111.05659) (2021), Ultra-high-energy cosmic rays.
 - **What would settle it:** Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.08573 and 2412.13077 use the mix of nuclei and arrival directions to study the cutoff. No measurement separating source limits from losses on the way was found. Looked on 2026-12-26.
+- **Later papers opened:** [2507.08573](https://arxiv.org/abs/2507.08573), [2412.13077](https://arxiv.org/abs/2412.13077)
 
 <a id="q0312"></a>
 ### Q0312 · Why do neutrino collisions with nuclei make a surprising number of pions?
@@ -39,12 +40,14 @@
 <a id="q0314"></a>
 ### Q0314 · Do two neutrino experiments at different energies agree about how neutrinos hit nuclei?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** MiniBooNE, at lower energy, saw more simple neutrino collisions with nuclei than NOMAD's higher-energy data suggest. Collisions with pairs of protons and neutrons raise the lower-energy count, but should also act at higher energy. Can one description fit both?
 - **In the authors' words:** "This brings us to a question that remains open: the compatibility of MiniBooNE results with the NOMAD one" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), The high E_ > 1~GeV region.
 - **What would settle it:** One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2407.21587 and 2611.10465 are the closest later papers opened. Multi-nucleon collisions explain much of the low-energy excess, but no single calculation covering both experiments with their selection rules was found. Looked on 2026-12-26.
+- **Later papers opened:** [2407.21587](https://arxiv.org/abs/2407.21587), [2611.10465](https://arxiv.org/abs/2611.10465)
+- **Note from the check:** Older NOMAD comparisons were not all opened.
 
 <a id="q0452"></a>
 ### Q0452 · Why do Lambda particles come out of collisions spinning the same way?

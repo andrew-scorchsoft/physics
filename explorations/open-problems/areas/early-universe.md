@@ -89,22 +89,24 @@
 <a id="q0360"></a>
 ### Q0360 · Could the early universe's patterns reveal a whole ladder of unification particles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** If the forces unite in a small extra dimension, new heavy particles come in evenly spaced ladders of mass. One rung could have left a wiggle in the pattern of cosmic ripples from inflation. What would the pattern look like if several rungs were produced at once, and could it be recognised as a ladder?
 - **In the authors' words:** "It would be interesting for future work to consider the case where more than one of the lowest lying KK modes are accessible" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Realising the chemical potential coupling.
 - **What would settle it:** A calculation of the three-point pattern of cosmic ripples with several rungs included, plus a forecast of whether surveys could separate them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2608.01762 treats a continuous spread of extra-dimensional gravitons and finds it can wash out the oscillation. 2510.19900 studies warped dimensions. We found no calculation with several evenly spaced unification rungs and a forecast. Looked on 2026-12-26.
+- **Later papers opened:** [2608.01762](https://arxiv.org/abs/2608.01762), [2510.19900](https://arxiv.org/abs/2510.19900)
 
 <a id="q0361"></a>
 ### Q0361 · Could charged unification particles leave a mark on the early universe?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** Inflation may have made very heavy particles that left traces in cosmic ripples, but making them one at a time works only for particles that carry none of the charges we know. Particles made in pairs could carry them, which would include the ones that make protons decay. How large would the trace be?
 - **In the authors' words:** "now each member of the pair may be SM-charged" ... "We leave this exploration to future work" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
 - **What would settle it:** A one-loop calculation of the ripple pattern from pairs of charged heavy particles, compared with what sky surveys could detect.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.22978 calculates the one-loop pattern for pairs of charged scalars with a chemical potential, applied to coloured Higgs particles in SU(5). It finds a signal near 0.01, perhaps reachable by 21 cm surveys. Looked on 2026-12-26.
+- **Later papers opened:** [2507.22978](https://arxiv.org/abs/2507.22978)
 
 <a id="q0362"></a>
 ### Q0362 · Can cosmic ripples reveal the exact spin of a superheavy particle?

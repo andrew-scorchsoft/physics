@@ -12,10 +12,12 @@ year = 2024
 cites = 44
 settled_by = "A rigorous derivation of four-dimensional bounds that handles the graviton pole and the infrared logarithms."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.19149 derives an infrared-finite positivity bound in 4D gravity for scalars by adding reflecting walls. 2501.17949 shows how graviton loops weaken bounds. We found no rigorous wall-free bounds for photons and gravitons in four dimensions."
+looked = "2026-12-26"
 context_after = "since we allow for massless graviton fluctuations, we will observe a logarithmic running in the"
+latest = ["2610.19149", "2501.17949"]
+flag = "Overlaps with Q0151"
 
 [[problem]]
 id = "Q0116"
@@ -28,9 +30,10 @@ year = 2026
 cites = 14
 settled_by = "A twistor formula for a mixed-handed graviton amplitude at one loop or beyond that agrees with the standard result."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched twistor gravity at loop level. 2611.12096 gives two-loop gravity amplitudes with a chiral fermion, but only when all gravitons share one handedness. No mixed-handed twistor loop formula found."
+looked = "2026-12-26"
+latest = ["2611.12096"]
 
 [[problem]]
 id = "Q0119"
@@ -59,9 +62,10 @@ year = 2023
 cites = 22
 settled_by = "A complete map of the infinities of a four- or five-particle celestial amplitude, including one loop."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Partial wave poles and channel dependence of scalar amplitudes are mapped (2612.41109), and logarithms from loops add branch cuts (2206.01757). 2612.35730 finds local operators cannot supply the full multiparticle spectrum. No complete map for loops found."
+looked = "2026-12-26"
+latest = ["2612.41109", "2206.01757", "2612.35730"]
 
 [[problem]]
 id = "Q0144"
@@ -90,10 +94,11 @@ year = 2024
 cites = 78
 settled_by = "An explicit formula passing every consistency test in the search, or a proof that extra families must appear at higher mass."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched single-trajectory and infinite-spin amplitudes. 2606.09980 finds the same single linear trajectory at the heterotic boundary, only numerically. 2612.07430 limits trajectories in planar amplitudes. No explicit graviton formula found."
+looked = "2026-12-26"
 context = "there may exist an exact solution with a single trajectory that violates one of the assumptions"
+latest = ["2606.09980", "2612.07430"]
 
 [[problem]]
 id = "Q0146"
@@ -106,9 +111,10 @@ year = 2024
 cites = 78
 settled_by = "An explanation that predicts the particle content each method finds at its boundary, checked by moving between the two."
 also = ["2212.00151"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "For massless scalars without gravity, 2612.25308 follows one boundary into the other: at weak coupling the leading trajectory matches and the lower ones decouple. We found no matching study for gravitons."
+looked = "2026-12-26"
+latest = ["2612.25308"]
 
 [[problem]]
 id = "Q0148"
@@ -121,9 +127,10 @@ year = 2023
 cites = 69
 settled_by = "A deformed formula that splits correctly for five, six and more particles, or a proof that only the string's own formula does."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "With maximal supersymmetry and extra assumptions, six-point consistency leaves only the Veneziano form (2609.29919). 2610.10712 finds many all-multiplicity completions once spectrum conditions are dropped. No general answer without supersymmetry. These are recent preprints."
+looked = "2026-12-26"
+latest = ["2609.29919", "2610.10712", "2612.00152"]
 
 [[problem]]
 id = "Q0151"
@@ -136,9 +143,11 @@ year = 2026
 cites = 0
 settled_by = "A finite, well-defined four-dimensional quantity obeying the same rules, with a numerical bound derived from it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.19149 gives a finite four-dimensional positivity bound for scalars with gravity by adding reflecting walls. It is a recent preprint, and it is not the nonperturbative graviton bound asked for."
+looked = "2026-12-26"
+latest = ["2610.19149", "2612.37743"]
+flag = "Overlaps with Q0041"
 
 [[problem]]
 id = "Q0194"
@@ -151,10 +160,11 @@ year = 2026
 cites = 0
 settled_by = "The function written down explicitly, with its scattering amplitudes shown to cancel the known one-loop ones."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1712.03928 gave detailed one-loop evidence that a finite counterterm cancels the anomalous amplitudes. 2612.41288 supplies the family of invariants. We found no paper that picks the function and checks every amplitude."
+looked = "2026-12-26"
 context = "Its supersymmetric completion should therefore be one of the invariants derived here, for a non-constant holomorphic function"
+latest = ["1712.03928", "2612.41288"]
 
 [[problem]]
 id = "Q0209"
@@ -167,10 +177,11 @@ year = 2022
 cites = 74
 settled_by = "A bound calculated with a justified minimum amount of black hole production at high energy, compared with string theory's lowest value."
 also = ["2612.37743"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.37743 extends the bound from eleven to five dimensions and still finds it just below string theory. 2612.06779 also uses no black hole input. We found no bound that puts in a minimum amount of black hole production."
+looked = "2026-12-26"
 context = "the small gap between the bootstrap and String theory values reported in table could have a simple inelasticity explanation"
+latest = ["2612.37743", "2612.06779"]
 
 [[problem]]
 id = "Q0210"
@@ -183,10 +194,11 @@ year = 2022
 cites = 74
 settled_by = "An explicit family with finitely many parameters proved to obey the rule at all energies and spins, or a proof that this is impossible."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched graviton bootstrap trial expressions and neural amplitudes. 2601.22145 builds four-dimensional scalar amplitudes with particle production, but not gravitons. We found no graviton family shown to obey unitarity at every energy and spin."
+looked = "2026-12-26"
 context = "ansatz that can satisfy unitarity at all energies and for all spins, with a finite number of parameters"
+latest = ["2601.22145", "2612.37743"]
 
 [[problem]]
 id = "Q0220"
@@ -199,10 +211,11 @@ year = 2026
 cites = 0
 settled_by = "A solution of the six-particle conditions for photon-like forces, showing one answer or a family of them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is from December 2026 and nothing cites it yet. Six-point work we opened treats maximally supersymmetric cases (2610.02124, 2609.29919), not photon-like forces in half-maximal supergravity."
+looked = "2026-12-26"
 context = "The two branches nevertheless give four-point candidates by restriction, with vanishing Yang--Mills contributions"
+latest = ["2612.39162", "2610.02124"]
 
 [[problem]]
 id = "Q0387"

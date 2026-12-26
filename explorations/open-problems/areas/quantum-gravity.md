@@ -402,33 +402,37 @@
 <a id="q0120"></a>
 ### Q0120 · Is there a complete example of holography for a universe like ours?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The best-understood examples of holography need space to curve inwards like a saddle. Our universe is close to flat and expanding. Is there a definite quantum theory with one dimension fewer that is exactly equal to gravity in a space that is not saddle-like at large distances?
 - **In the authors' words:** "a theory of gravity in an arbitrary number of dimensions should be dual to a quantum theory in one dimension less" ... "A concrete realization of this duality in any but asymptotically negatively curved backgrounds remains an important open problem" [2107.02075](https://arxiv.org/abs/2107.02075) (2021), Introduction.
 - **What would settle it:** A boundary theory defined without gravity whose results match graviton scattering or black hole entropy in such a space.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched flat-space and de Sitter holography. 2606.13889 only has a flat region inside a curved-space example, and 2604.22745 covers free boundary theories. No accepted exact dual with a separately defined boundary theory was found. Looked on 2026-12-26.
 - **Also named in:** [2504.10291](https://arxiv.org/abs/2504.10291), [2606.24285](https://arxiv.org/abs/2606.24285)
+- **Later papers opened:** [2606.13889](https://arxiv.org/abs/2606.13889), [2604.22745](https://arxiv.org/abs/2604.22745)
+- **Note from the check:** Matrix models may count as a partial answer and were not checked in depth.
 
 <a id="q0150"></a>
 ### Q0150 · Is every vacuum without supersymmetry doomed to decay into nothing?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a 'bubble of nothing', the extra dimensions shrink away and leave a hole in spacetime that expands. A conjecture says the geometry always allows this. Does the energy balance always favour it too, so that every vacuum without supersymmetry decays?
 - **In the authors' words:** "If in addition the nucleation is always dynamically favourable then this provides a universal decay process" ... "Of course the latter condition is crucial and not proven up to date" [2311.12105](https://arxiv.org/abs/2311.12105) (2023), Decay to nothing.
 - **What would settle it:** A general proof that the bubble can always form, or a vacuum without supersymmetry in which every such bubble is forbidden.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2305.17838 shows how known obstructions can be avoided, while 2312.00133 and 2205.00884 study which energies allow the decay. No general proof, or protected vacuum without supersymmetry, was found. Looked on 2026-12-26.
+- **Later papers opened:** [2205.00884](https://arxiv.org/abs/2205.00884), [2305.17838](https://arxiv.org/abs/2305.17838), [2312.00133](https://arxiv.org/abs/2312.00133), [2404.13917](https://arxiv.org/abs/2404.13917)
 
 <a id="q0167"></a>
 ### Q0167 · How can string theory add up spacetimes that don't solve its own equations?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum gravity should add up all possible shapes of spacetime. String theory's standard method works only on shapes that already solve its equations. Is there a consistent way for it to include all the others?
 - **In the authors' words:** "we do not know even in principle how to include non-saddle geometries, since these do not correspond to consistent worldsheet theories" [2102.12355](https://arxiv.org/abs/2102.12355) (2021), Computing string partition functions.
 - **What would settle it:** A definition of the string path integral away from solutions that reproduces a known exact answer in a solvable case.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched off-shell strings and string field theory. 2211.16448 uses an off-shell method for black hole entropy at leading order. No general definition that reproduces an exact answer was found. Looked on 2026-12-26.
+- **Later papers opened:** [2211.16448](https://arxiv.org/abs/2211.16448)
 
 <a id="q0183"></a>
 ### Q0183 · Must gravity always be the weakest force?
@@ -445,93 +449,103 @@
 <a id="q0191"></a>
 ### Q0191 · Can a theory of quantum gravity have a dial that nothing sets?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In string theory, every constant of nature is the value of some field, so it could in principle vary from place to place. A conjecture says this must be true of any theory of quantum gravity: no truly fixed, freely chosen numbers. Can that be proved?
 - **In the authors' words:** "imagine a consistent quantum gravitational theory for which the parameters are fixed (and in particular cannot be varied locally)" ... "We conjecture that such gravitational theories cannot exist as a fully consistent quantum gravitational theory" [hep-th/0605264](https://arxiv.org/abs/hep-th/0605264) (2006), Abstract or front matter.
 - **What would settle it:** A proof from general principles for spacetimes of four or more dimensions, or a consistent theory with a free parameter that is not a field.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched free parameters and (-1)-form symmetries in quantum gravity. No proof from general principles in four or more dimensions, and no accepted counterexample, was found. Looked on 2026-12-26.
+- **Note from the check:** Search was thin.
 
 <a id="q0192"></a>
 ### Q0192 · Do new light particles always appear when a field is pushed very far?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The distance conjecture says that moving a field a long way in a theory of gravity always makes an infinite set of particles light, so the original description fails. It holds in many string examples. Can it be derived without assuming string theory?
 - **In the authors' words:** "the points near infinity are points where a tower of massless modes appear" [hep-th/0605264](https://arxiv.org/abs/hep-th/0605264) (2006), Abstract or front matter.
 - **What would settle it:** A proof from general principles that fixes the slowest allowed rate, or a counterexample.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2405.00674 proves part of the conjecture, with bounds on the rate, for gravity in three-dimensional anti-de Sitter space. 2306.16450 recovers its main features from entropy bounds. No general proof or counterexample was found. Looked on 2026-12-26.
+- **Later papers opened:** [2405.00674](https://arxiv.org/abs/2405.00674), [2306.16450](https://arxiv.org/abs/2306.16450), [2603.02304](https://arxiv.org/abs/2603.02304)
 
 <a id="q0207"></a>
 ### Q0207 · What rule truly links the size of vacuum energy to light particles?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The anti-de Sitter distance conjecture says that as negative vacuum energy tends to zero, an infinite set of particles becomes light at a fixed rate. Some string solutions break the strongest version, and others may break a refined one. What is the correct statement?
 - **In the authors' words:** "The correct formulation of the ADC is therefore an open question" [2107.00019](https://arxiv.org/abs/2107.00019) (2021), Conclusions.
 - **What would settle it:** A precise rule that every controlled string solution obeys, with a reason from general principles or from the dual boundary theory.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.08779 derives a new bound that supports a version of the rule, and 2612.02879 discusses stability. No agreed statement obeyed by every controlled string solution was found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.08779](https://arxiv.org/abs/2603.08779), [2612.02879](https://arxiv.org/abs/2612.02879)
 
 <a id="q0281"></a>
 ### Q0281 · How do you find the true solutions when quantum matter bends space?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** When the energy of the quantum vacuum is put into Einstein's equations, they gain extra terms that allow runaway, unphysical solutions. The usual fix is to simplify the equations, which may change the answer. Is there a principled way to pick out the physical solutions of the full equations?
 - **In the authors' words:** "from which it is unclear how to extract physically meaningful solutions without resorting to further approximations, in particular order reduction as explained below" [2310.12668](https://arxiv.org/abs/2310.12668) (2023), The AHS-RSET and stellar spacetimes.
 - **What would settle it:** A selection rule with a proof that it gives unique, stable solutions, tested against simplified versions for a star or a black hole.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.01047 proves that empty flat space is linearly unstable in one version of the full equations. 2212.09375 uses the usual simplification. No selection rule proved to give unique, stable solutions was found. Looked on 2026-12-26.
 - **Also named in:** [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052)
+- **Later papers opened:** [2604.01047](https://arxiv.org/abs/2604.01047), [2212.09375](https://arxiv.org/abs/2212.09375), [2205.11671](https://arxiv.org/abs/2205.11671)
 
 <a id="q0284"></a>
 ### Q0284 · Can any quantum state reach the proposed limit on negative energy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The smeared null energy condition is a proposed limit on how much negative energy a light ray can meet when gravity is included. If no state ever reaches the limit, the true limit may be tighter. Is there a state that reaches it exactly?
 - **In the authors' words:** "It would be useful to have an explicit state that saturates the SNEC, but we do not know of one" ... "An obstacle to constructing such states is that gravitational backreaction cannot be neglected" [2610.38713](https://arxiv.org/abs/2610.38713) (2026), Comments.
 - **What would settle it:** An explicit state, with its own gravity included, that reaches the limit, or a proof of a stronger limit.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2405.05963 and 2606.08003 use limits of this kind to restrict wormholes. No state that reaches the proposed limit, and no proof of a tighter one, was found. Looked on 2026-12-26.
+- **Later papers opened:** [2405.05963](https://arxiv.org/abs/2405.05963), [2606.08003](https://arxiv.org/abs/2606.08003), [2412.10618](https://arxiv.org/abs/2412.10618)
 
 <a id="q0288"></a>
 ### Q0288 · Do quantum effects in empty curved space ever break the averaged energy rule?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A rule called ANEC says that the energy met along a whole light ray adds up to zero or more. If it holds, it blocks wormholes and time machines. To test it for passing gravitational waves, one needs the vacuum's reaction to second order in the ripple size, so does that reaction obey the rule?
 - **In the authors' words:** "arises at sufficiently high order in our long-wavelength expansion that it can be neglected" ... "we can derive a condition that this unknown vacuum term must satisfy in order for ANEC not to be violated" [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052) (1996), Second order vacuum polarization.
 - **What would settle it:** A calculation of the second-order vacuum energy for incoming gravitational waves, checked against the condition in the paper.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched averaged null energy papers since 2005 and the web for a second-order calculation with incoming gravitational waves. Only the source itself was found. Looked on 2026-12-26.
+- **Later papers opened:** [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052)
+- **Note from the check:** Old question; later general proofs may bear on it and were not all opened.
 
 <a id="q0301"></a>
 ### Q0301 · Can horizon noise be treated as an ordinary theory on every spacetime?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One idea treats a horizon as an open system, with its own lower-dimensional theory that supplies noise and friction. The maths works with an imaginary time and must be turned back into real time. Is that step possible for spacetimes in general, or only for special ones?
 - **In the authors' words:** "constrained by the invariance of derivatives of" ... "it remains to be seen to what extent can this integral be analytically continued for a general spacetime" [2210.08586](https://arxiv.org/abs/2210.08586) (2022), Quantum field theory and general covariance qft.
 - **What would settle it:** A clear condition on spacetimes for which the step works, with an example that fails it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched horizons as open quantum systems and the return from imaginary time. No general condition on spacetimes, or failing example, was found. Looked on 2026-12-26.
+- **Note from the check:** Few relevant search hits, so weak evidence.
 
 <a id="q0304"></a>
 ### Q0304 · What can be measured in quantum gravity besides particle collisions in flat space?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In quantum gravity most quantities depend on how you label points, so they are not physical. In nearly flat space the results of particle collisions are safe to use. Are there any other well-defined quantities that would also say what happens in the middle?
 - **In the authors' words:** "In asymptotically Minkowski space the S-matrix provides a sharp observable" ... "it remains unclear whether it is possible to go beyond this by defining additional gauge-invariant observables, analogous to Wilson lines" [2603.24429](https://arxiv.org/abs/2603.24429) (2026), Discussion.
 - **What would settle it:** A precisely defined quantity, finite and independent of labels, that cannot be worked out from collision data, or a proof that there is none.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2412.05384 defines energy detectors in perturbative gravity, but these still sit at the far edge. No finite, label-free quantity describing the middle was found. Looked on 2026-12-26.
+- **Later papers opened:** [2412.05384](https://arxiv.org/abs/2412.05384), [2510.27348](https://arxiv.org/abs/2510.27348)
 
 <a id="q0317"></a>
 ### Q0317 · Does quantum gravity spoil the axion's fix for the strong force?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The axion was invented to explain why the strong force treats matter and mirror-reversed antimatter alike. The fix needs an almost perfect symmetry, and quantum gravity is expected to break such symmetries. Is the damage small enough in a real theory of quantum gravity, and do the proposed protections work there?
 - **In the authors' words:** "it is an open question within quantum gravity to determine whether or not these approaches can be successfully implemented or if the quality problem itself is even of concern" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
 - **What would settle it:** A string theory model where every effect on the axion's energy is calculated, showing the fix survives, or a general argument that it cannot.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2406.08543 and 2509.03578 estimate axion quality in extra-dimensional and heterotic models. We found no string model with every effect on the axion's energy calculated. Looked on 2026-12-26.
+- **Later papers opened:** [2406.08543](https://arxiv.org/abs/2406.08543), [2509.03578](https://arxiv.org/abs/2509.03578)
 
 <a id="q0319"></a>
 ### Q0319 · What exact limit does quantum gravity put on axions?
@@ -548,12 +562,13 @@
 <a id="q0320"></a>
 ### Q0320 · Does every far edge of string theory's fields lie at an axion string's core?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The fields that set the size and shape of extra dimensions can in principle be pushed without limit. It has been conjectured that every such extreme is what you would meet on moving in towards the core of some axion string, a thin thread around which an axion field winds. Is that always true?
 - **In the authors' words:** "infinite-distance limit of moduli space corresponds to an RG flow UV endpoint of an axionic string , and proving this conjecture remains an interesting open problem" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
 - **What would settle it:** A proof for a broad class of theories, or one consistent theory with an extreme that no axion string reaches.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2205.04532 reviews the conjecture. 2607.21700, 2607.22519 and 2610.24062 are later papers in the area. No general proof or accepted counterexample was found. Looked on 2026-12-26.
+- **Later papers opened:** [2205.04532](https://arxiv.org/abs/2205.04532), [2607.21700](https://arxiv.org/abs/2607.21700), [2607.22519](https://arxiv.org/abs/2607.22519), [2610.24062](https://arxiv.org/abs/2610.24062)
 
 <a id="q0385"></a>
 ### Q0385 · Can gravity's low-energy infinities be stripped out at every level of precision?

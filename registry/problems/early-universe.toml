@@ -138,9 +138,10 @@ year = 2024
 cites = 28
 settled_by = "A calculation of the three-point pattern of cosmic ripples with several rungs included, plus a forecast of whether surveys could separate them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2608.01762 treats a continuous spread of extra-dimensional gravitons and finds it can wash out the oscillation. 2510.19900 studies warped dimensions. We found no calculation with several evenly spaced unification rungs and a forecast."
+looked = "2026-12-26"
+latest = ["2608.01762", "2510.19900"]
 
 [[problem]]
 id = "Q0361"
@@ -153,10 +154,11 @@ year = 2024
 cites = 28
 settled_by = "A one-loop calculation of the ripple pattern from pairs of charged heavy particles, compared with what sky surveys could detect."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2507.22978 calculates the one-loop pattern for pairs of charged scalars with a chemical potential, applied to coloured Higgs particles in SU(5). It finds a signal near 0.01, perhaps reachable by 21 cm surveys."
+looked = "2026-12-26"
 context = "now each member of the pair may be SM-charged"
+latest = ["2507.22978"]
 
 [[problem]]
 id = "Q0362"

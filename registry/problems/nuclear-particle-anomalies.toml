@@ -12,10 +12,11 @@ year = 2021
 cites = 644
 settled_by = "Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2507.08573 and 2412.13077 use the mix of nuclei and arrival directions to study the cutoff. No measurement separating source limits from losses on the way was found."
+looked = "2026-12-26"
 context = "data is complicated by propagation effects"
+latest = ["2507.08573", "2412.13077"]
 
 [[problem]]
 id = "Q0312"
@@ -62,9 +63,11 @@ year = 2014
 cites = 174
 settled_by = "One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2407.21587 and 2611.10465 are the closest later papers opened. Multi-nucleon collisions explain much of the low-energy excess, but no single calculation covering both experiments with their selection rules was found."
+looked = "2026-12-26"
+latest = ["2407.21587", "2611.10465"]
+flag = "Older NOMAD comparisons were not all opened"
 
 [[problem]]
 id = "Q0452"

@@ -73,12 +73,13 @@
 <a id="q0172"></a>
 ### Q0172 · Why can a troublesome phase be ignored when simulating black holes on computers?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Computer simulations of the matrix theory that describes some black holes should include a varying complex phase. Leaving it out gives the same answers within error, wherever this has been tested. Why does this work, and where should it fail?
 - **In the authors' words:** "The reason behind it is the absence of the correlation between the phase and observables" ... "This has been confirmed only numerically; it should be related to supersymmetry, although the actual mechanism has not been understood yet" [1604.05421](https://arxiv.org/abs/1604.05421) (2016), Dynamical fermion, sign problem and RHMC.
 - **What would settle it:** A proof that the phase is uncorrelated with the measured quantities under stated conditions, or a quantity for which it matters.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2606.18396 explains the small effect at high temperature: symmetry delays the phase to tenth order, with a tiny coefficient. It argues the phase matters in the continuum and may grow at low temperature. Not a full proof there. Looked on 2026-12-26.
+- **Later papers opened:** [2606.18396](https://arxiv.org/abs/2606.18396)
 
 <a id="q0222"></a>
 ### Q0222 · What overall shape is formed by all versions of certain scale-free theories?
@@ -103,12 +104,14 @@
 <a id="q0289"></a>
 ### Q0289 · Can a whole box be filled with as much negative energy as you like?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** Quantum fields can have negative energy density at a point, with no limit on how negative. Take a box at one instant and look at its least negative spot. The authors guess that this value cannot be pushed down without limit, so is that true?
 - **In the authors' words:** "is bounded below, when the maximum is taken over a box in flat spacetime on a particular timeslice" ... "The corresponding object when one instead averages over all points" [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052) (1996), ACKNOWLEDGMENTS.
 - **What would settle it:** A proof of the lower bound, or a sequence of states whose energy density goes to minus infinity everywhere in the box at once.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The guess is false for a free massless scalar field. gr-qc/0208045 builds states whose energy density is uniformly negative throughout the chosen region at one instant, and as negative as you like. Looked on 2026-12-26.
+- **Later papers opened:** [gr-qc/0208045](https://arxiv.org/abs/gr-qc/0208045), [gr-qc/9602052](https://arxiv.org/abs/gr-qc/9602052)
+- **Note from the check:** Answered in 2002; the guess is a footnote in the source.
 
 <a id="q0302"></a>
 ### Q0302 · How do you write coordinate-free laws for fluids with large random kicks?

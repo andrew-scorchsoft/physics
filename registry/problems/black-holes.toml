@@ -392,9 +392,10 @@ year = 2026
 cites = 0
 settled_by = "A version of the calculation for a collapsing star or shell that gives the known area law, or shows why it fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source dates from October 2026 and nothing cites it. Searches for crossed-product entropy with collapse found nothing."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0251"
@@ -407,9 +408,10 @@ year = 1994
 cites = 2591
 settled_by = "A proof that a precisely defined entropy never decreases for large changes in a wide class of theories, or a clear counterexample."
 also = ["2403.07140"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2312.07659 builds an entropy order by order that obeys a second law for large changes, as long as the black hole stays within effective field theory. Outside that regime we found no proof or counterexample."
+looked = "2026-12-26"
+latest = ["2312.07659", "2212.09777"]
 
 [[problem]]
 id = "Q0252"
@@ -422,10 +424,11 @@ year = 2026
 cites = 0
 settled_by = "A full numerical solution of the particle equations around the string and black hole, giving the spectrum for realistic string cores."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is from December 2026 and nothing cites it. Searches for Hawking radiation with a resolved cosmic string core found only the source."
+looked = "2026-12-26"
 context = "is neither an upper bound nor an exact prediction for the coupled microscopic problem"
+latest = ["2612.07457"]
 
 [[problem]]
 id = "Q0253"
@@ -438,10 +441,11 @@ year = 2026
 cites = 0
 settled_by = "The same bound worked out for a near-extremal spinning black hole with realistic leakage of radiation, or a case where light escapes from inside."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is from December 2026 and nothing cites it. Searches for negative-energy limits near spinning, near-extremal black holes found no matching bound."
+looked = "2026-12-26"
 context = "For general quantum fields in four dimensions, no corresponding general lower bound is available for the energy sampled along a null ray"
+latest = []
 
 [[problem]]
 id = "Q0257"
@@ -454,9 +458,10 @@ year = 2026
 cites = 2
 settled_by = "A simulation showing one from tuned data, or a proof that decay always happens first."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched cosmic censorship with vacuum decay and string vacua. The only match was the source itself, and its two citing papers are on other topics."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0258"
@@ -469,9 +474,11 @@ year = 2022
 cites = 34
 settled_by = "A theorem for generic starting data without special symmetry, or a stable example of a visible singularity in our four dimensions."
 also = ["2005.07032", "gr-qc/9808043", "2505.17220", "2501.13180"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for generic proofs or stable counterexamples. 2607.07134 builds naked singularities with scalar matter without symmetry, and 2605.16235 finds some stable only for limited-smoothness data. The generic question stays open."
+looked = "2026-12-26"
+latest = ["2607.07134", "2605.16235", "2204.09891"]
+flag = "Very broad, famous question"
 
 [[problem]]
 id = "Q0259"
@@ -484,10 +491,11 @@ year = 2021
 cites = 26
 settled_by = "A proof that no continuous extension exists at all, or an explicit extension without the symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched continuous inextendibility. 2511.13422 shows how non-unique continuous extensions can be across weak null singularities, and recent proofs cover Vaidya and Kerr. None treats the oscillating charged-field singularity without symmetry."
+looked = "2026-12-26"
 context = "statement of the metric across a null spacetime boundary (albeit within a restricted spherically symmetric class)"
+latest = ["2511.13422", "2611.02133", "2105.04604"]
 
 [[problem]]
 id = "Q0260"
@@ -500,10 +508,11 @@ year = 2021
 cites = 26
 settled_by = "A proof that covers every choice of coordinates, or a clever choice in which the blow-up goes away."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.05167 proves no round-symmetric extension with integrable slopes for uncharged scalar matter. 2409.18838 rules out Lipschitz extensions without symmetry when curvature blows up. The slowly fading charged case in arbitrary coordinates was not found."
+looked = "2026-12-26"
 context = "in dramatic contrast with the vacuum perturbations of Kerr considered in and the weak null singularities from"
+latest = ["2609.05167", "2409.18838"]
 
 [[problem]]
 id = "Q0261"
@@ -516,9 +525,10 @@ year = 2021
 cites = 26
 settled_by = "A proof that all, or nearly all, small disturbances of a spinning black hole in empty space lead to one."
 also = ["2501.13180"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.04877 proves a weak null singularity forms inside black holes settling to Kerr, given suitable upper and lower decay bounds on the horizon. 2603.17911 gives a similar result. That generic small disturbances obey those bounds is not proved."
+looked = "2026-12-26"
+latest = ["2604.04877", "2603.17911", "2503.24114"]
 
 [[problem]]
 id = "Q0262"
@@ -531,10 +541,12 @@ year = 2022
 cites = 22
 settled_by = "A proof or an accurate simulation of the full equations near the inner horizon of charged and of spinning black holes with a cosmological constant."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "A 2018 simulation with round symmetry, 1810.00886, found charged black holes keep a mild inner horizon near the maximum charge in the full equations. For spinning ones we found only linear studies (2404.03724, 2611.09606)."
+looked = "2026-12-26"
 context = "Christodoulou’s version of SCC is true for linear perturbations of RN-dS black holes"
+latest = ["1810.00886", "2404.03724", "2611.09606", "2309.14420"]
+flag = "The charged half was simulated before the source paper"
 
 [[problem]]
 id = "Q0263"
@@ -547,9 +559,10 @@ year = 2022
 cites = 22
 settled_by = "A tracking of every tone across the full range of spins, showing how the families join, backed by an exact argument."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Tones with coinciding frequencies are generic in Kerr-de Sitter (2609.03009), and Kerr-Newman families repel and mix (2205.13072), so labels are not clean. No exact argument or full tracking of all families found."
+looked = "2026-12-26"
+latest = ["2609.03009", "2205.13072"]
 
 [[problem]]
 id = "Q0264"
@@ -562,9 +575,10 @@ year = 2025
 cites = 7
 settled_by = "A proof of the predicted fading rate for the full equations with round symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched decay of massive fields on dynamical black holes. 2412.17927 proves tails for massless uncharged fields, and 2511.23242 treats massless waves settling to Schwarzschild. No massive result for the full round equations found."
+looked = "2026-12-26"
+latest = ["2412.17927", "2511.23242"]
 
 [[problem]]
 id = "Q0265"
@@ -577,10 +591,11 @@ year = 2025
 cites = 7
 settled_by = "A proof that such solutions exist and extend, or that the horizon always breaks down."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched extremal Kerr interiors in vacuum. 2610.35836 builds vacuum data whose horizon becomes exactly extremal Kerr, but the abstract does not treat extension through the inner horizon."
+looked = "2026-12-26"
 context = "one can extend the metric as a weak solution"
+latest = ["2610.35836"]
 
 [[problem]]
 id = "Q0266"
@@ -593,10 +608,12 @@ year = 2025
 cites = 7
 settled_by = "Bounds on the solution near the singularity, first with round symmetry and then in empty space without it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "With round symmetry, 2004.11831 finds curvature blow-up rates near late times at a spacelike singularity, faster than Schwarzschild. 2004.00692 finds a stable spacelike singularity in vacuum with axial symmetry. The general vacuum case was not found."
+looked = "2026-12-26"
 context = "For these asymptotically Schwarzschildean black holes"
+latest = ["2004.11831", "2004.00692"]
+flag = "Partial answers predate the source"
 
 [[problem]]
 id = "Q0267"
@@ -609,9 +626,10 @@ year = 2025
 cites = 7
 settled_by = "A precise statement for five dimensions that survives known examples, followed by a proof or counterexample in a symmetric case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched strong cosmic censorship in five and more dimensions. We found quasinormal mode and black string studies, but no agreed precise statement or proof."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0268"
@@ -624,10 +642,12 @@ year = 2025
 cites = 7
 settled_by = "A theorem giving the fading rate for typical data in the full equations, or a simulation precise enough to show which side of the threshold it falls."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1810.00886 simulated the full round equations and found no mass inflation near the maximum charge. 2506.08075 proves rough data can restore the instability. We found no theorem on decay for typical data."
+looked = "2026-12-26"
 context = "the Cauchy horizon is not weakly singular and the Hawking mass remains bounded in this case"
+latest = ["1810.00886", "2506.08075", "2309.14420"]
+flag = "Overlaps with Q0262; the simulation predates the source"
 
 [[problem]]
 id = "Q0269"
@@ -640,9 +660,10 @@ year = 2025
 cites = 7
 settled_by = "A proof that an open set of starting conditions leads to this behaviour, or that spatial variations destroy it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Bounces are now proved for some vacuum spacetimes that vary in space, with Gowdy symmetry (2408.12427, 2612.34109). We found no proof without symmetry, and Gowdy data give finitely many bounces."
+looked = "2026-12-26"
+latest = ["2408.12427", "2612.34109"]
 
 [[problem]]
 id = "Q0270"
@@ -671,10 +692,11 @@ year = 2026
 cites = 42
 settled_by = "A calculation of the response of a black hole in flat or expanding space, showing whether the bouncing paths leave any mark."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "Bouncing null paths give complex-time singularities that set where the ringing expansion converges, for Schwarzschild (2605.16489) and Kerr (2611.03791). 2606.11297 covers flat and de Sitter black holes. The mark is mathematical, not an observed echo."
+looked = "2026-12-26"
 context_after = "These include asymptotically flat and asymptotically de Sitter spacetimes"
+latest = ["2605.16489", "2611.03791", "2606.11297"]
 
 [[problem]]
 id = "Q0276"
@@ -687,10 +709,11 @@ year = 2026
 cites = 1
 settled_by = "A recursion for the barrier that reproduces the known exact answers for wormholes with any number of ends and handles, or a term that cannot match."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.13286, from the same programme, matches all disc-topology amplitudes with any number of ends, and one-ended amplitudes with any number of handles. Amplitudes with both handles and several ends are left for later."
+looked = "2026-12-26"
 context = "The full perturbative expansion of the effective potential could be reconstructed recursively from the genus expansion"
+latest = ["2610.13286"]
 
 [[problem]]
 id = "Q0287"
@@ -703,10 +726,11 @@ year = 2026
 cites = 3
 settled_by = "A solution that forms and evaporates without the thunderbolt, or a proof that every solution of these equations has one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.39598 solves an improved four-dimensional model. The thunderbolt can still form, but the authors discuss added matter ending the radiation smoothly. No solution of the equations without it, and no general proof, found."
+looked = "2026-12-26"
 context_after = "is it possible to eliminate the thunderbolt by fine-tuning the initial data while leaving the field equations unchanged"
+latest = ["2612.39598", "2606.13539"]
 
 [[problem]]
 id = "Q0330"
@@ -719,9 +743,10 @@ year = 2026
 cites = 6
 settled_by = "A numerical calculation of the full list of energies with standard tests for chaos, for several wall positions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.37038 finds the radial frequencies of the BTZ brick wall show no chaos, and argues the ramp seen across spins is not from chaotic level correlations. We did not find tests on the merged full spectrum."
+looked = "2026-12-26"
+latest = ["2610.37038", "2603.29443"]
 
 [[problem]]
 id = "Q0352"
@@ -734,9 +759,10 @@ year = 2026
 cites = 0
 settled_by = "A calculation of their vibrations and growth rates across the range of temperatures and field strengths, including near absolute zero."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source is from December 2026 and nothing cites it. Searched stability of magnetised hairy black holes with inverted Higgs potentials and found no calculation of growth rates."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q0544"

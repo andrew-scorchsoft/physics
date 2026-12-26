@@ -18,12 +18,14 @@
 <a id="q0300"></a>
 ### Q0300 · Can a lab copy of a black hole tell us about real ones?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Labs make copies of black hole horizons using flowing water, cold atoms or light, and these seem to glow as Hawking predicted. The maths is alike, but the copies are not made of gravity. Under what conditions does a result in the copy count as evidence about real black holes?
 - **In the authors' words:** "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water" ... "it remains unclear, per definition, whether the same physics applies to the case involving actual gravity" [1706.05677](https://arxiv.org/abs/1706.05677) (2017), Proposed tests of Quantized Gravity.
 - **What would settle it:** A theorem that Hawking's glow does not depend on small-scale physics for a class that includes both, or an example where it does.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1604.05932 argues that analogue experiments can count as evidence if Hawking radiation is universal, but a 2025 paper (INSPIRE record 2943827) calls such universality arguments broadly unconvincing. No theorem covering both cases was found. Looked on 2026-12-26.
+- **Later papers opened:** [1604.05932](https://arxiv.org/abs/1604.05932)
+- **Note from the check:** Partly a philosophical question.
 
 <a id="q0306"></a>
 ### Q0306 · Where does quantum theory's rule for probabilities come from?
@@ -62,12 +64,13 @@
 <a id="q0309"></a>
 ### Q0309 · Why would quantum randomness grow with the size of an object?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In a theory called Trace Dynamics, quantum mechanics is an average over deeper motion, like temperature is for atoms. Leftover jitters could make large objects act classically, but only if the jitters matter more for larger things. Why should they?
 - **In the authors' words:** "fluctuations around equilibrium correspond to stochastic modifications of quantum theory" ... "Why the effect of stochasticity must be larger for larger systems remains to be understood" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Stochastic modification of the Schr\"o.
 - **What would settle it:** A derivation from the deeper theory showing how the jitter scales with the number of particles.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.10571 and 2610.10569 are the latest trace dynamics papers opened. No derivation of how the noise grows with particle number was found. Looked on 2026-12-26.
+- **Later papers opened:** [2609.10571](https://arxiv.org/abs/2609.10571), [2610.10569](https://arxiv.org/abs/2610.10569)
 
 <a id="q0503"></a>
 ### Q0503 · Could odd neutrino and quark results mean that quantum probabilities are slightly wrong?

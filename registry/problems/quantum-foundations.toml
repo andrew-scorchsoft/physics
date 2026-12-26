@@ -28,10 +28,12 @@ year = 2017
 cites = 240
 settled_by = "A theorem that Hawking's glow does not depend on small-scale physics for a class that includes both, or an example where it does."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1604.05932 argues that analogue experiments can count as evidence if Hawking radiation is universal, but a 2025 paper (INSPIRE record 2943827) calls such universality arguments broadly unconvincing. No theorem covering both cases was found."
+looked = "2026-12-26"
 context = "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water"
+latest = ["1604.05932"]
+flag = "Partly a philosophical question"
 
 [[problem]]
 id = "Q0306"
@@ -92,10 +94,11 @@ year = 2012
 cites = 1080
 settled_by = "A derivation from the deeper theory showing how the jitter scales with the number of particles."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.10571 and 2610.10569 are the latest trace dynamics papers opened. No derivation of how the noise grows with particle number was found."
+looked = "2026-12-26"
 context = "fluctuations around equilibrium correspond to stochastic modifications of quantum theory"
+latest = ["2609.10571", "2610.10569"]
 
 [[problem]]
 id = "Q0503"
