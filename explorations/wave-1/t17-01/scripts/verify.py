@@ -1,4 +1,4 @@
-"""Decisive checks for T17-01. Exact integers and fractions only. About half a minute."""
+"""Decisive checks for T17-01. Exact integers and fractions only. About ten seconds."""
 import random
 from collections import Counter
 from fractions import Fraction as Fr
@@ -73,25 +73,27 @@ for K, nmax, ch in (("su5", 26, None), ("so10", 26, None), ("sm", 14, [-3, -2, -
     reps, fam = setup(K, ch) if ch else setup(K)
     assert planted(fam)
     bl = blocks(reps, nmax)
-    clean, loose, tested = [], {}, 0
+    clean, loose, cancel, tested = [], {}, {}, 0
     for n, idx in sums(bl, nmax):
         V = Counter()
         for i in idx:
             V.update(bl[i][2])
         D = excess(V)
         tested += 1
-        assert reduce(gcd, D.values()) == 1           # Theorem 3: never two copies of anything
+        assert reduce(gcd, D.values()) == 1           # Theorem 3 (connected H): no common factor
         N, M, rest, _, _ = classify(D, fam)
         name = " + ".join(bl[i][1] for i in idx)
         if (N or M) and not rest:
             clean.append((n, N, M, name))
         elif N and swap_symmetric(name):
-            loose[(n, N)] = name
+            assert M in (N, -N)               # Y = +X or -X, as proved
+            (loose if M == -N else cancel)[(n, N)] = name
     print(f"C. {K}: {tested} embeddings, n <= {nmax}. Clean cases: {clean}")
-    print("   spin-1/2-only counts, with other unpaired spins left over:", sorted(loose))
+    print("   not clean, but the spin-1/2 part alone has net families (n, N):", sorted(loose))
+    print("   not clean, and the spin-1/2 count cancels too, because Y = +X (n, X):", sorted(cancel))
     assert len(clean) == 1 and clean[0][:3] == (14, 1, -1)
     if K != "sm":
-        assert (22, 3) in loose and (22, 5) in loose
+        assert sorted(loose) == [(22, 3), (22, 5)] and sorted(cancel) == [(18, -2), (26, -20), (26, -2)]
 
 # D. Independent count for the standard embeddings, straight from sign strings.
 for n, extra in ((14, 0), (18, 2)):
@@ -134,4 +136,25 @@ fam = plus(S, dual(S), -1)
 N, M, rest, _, Y = classify(plus(L2, dual(L2), -1), fam)
 print("F. 231 of SL(22,C): net families", N, "other unpaired spins", rest)
 assert N == 3 and not rest and not Y
+
+# G. Theorem 3 needs connected H. On the centre Z4 of Spin(14) the common factor is 64.
+c = Counter()
+for s in product((1, -1), repeat=7):      # the generator turns all seven planes by pi
+    c[sum(s) % 4] += reduce(int.__mul__, s)
+c = {k: v for k, v in c.items() if v}
+print("G. S+ - S- on the centre of Spin(14):", c)
+assert reduce(gcd, c.values()) == 64
+
+# H. PROOF.md section 8: extra forces that hide the mirrors aren't asymptotically free for k >= 8.
+#    Index normalised so that the vector has index 1; then C(so(k)) = k - 2.
+def spinor_index(k):                      # trace of J12^2 on a half-spinor, over the same for the vector
+    w = [Fr(s[0], 2) ** 2 for s in product((1, -1), repeat=k // 2) if reduce(int.__mul__, s) == 1]
+    return sum(w) / 2
+for k in range(8, 29, 4):
+    gauge, matter = Fr(11, 3) * (k - 2), Fr(2, 3) * 16 * 2 * spinor_index(k)
+    assert spinor_index(k) == 2 ** (k // 2 - 4) and (gauge > matter) == (k == 8)
+dual_coxeter = {"A1": (3, 2), "A2": (8, 3), "A3": (15, 4), "A4": (24, 5), "B2": (10, 3), "B3": (21, 5),
+                "C3": (21, 4), "G2": (14, 4)}    # every simple algebra of rank <= 4 and dimension < 28
+assert all(Fr(11, 3) * h < Fr(64, 3) for _, h in dual_coxeter.values())
+print("H. SO(18): the full SO(8) has 22 against 64/3; the best smaller subgroup has 55/3 against at least 64/3")
 print("ALL CHECKS PASSED")

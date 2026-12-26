@@ -220,3 +220,24 @@ def recon(rs,ps):
     a,b,u,v=m,x%m,0,1; B=isqrt(m//2)
     while b>B: q=a//b; a,b,u,v=b,a-q*b,v,u-q*v
     return Fraction(b,v) if v else None
+def unit(L,n): return [int(i==n) for i in range(L)]
+def leading_response(c,l,op,par,f=None):
+    """First-order response of the even sector, at the leading power y^(l-1), to the regular tide (par,'Ur').
+    Returns (H0-H2, solvable). H0-H2 != 0 at l=2 means tidal curvature ~1/y at the horizon even without a logarithm."""
+    p,L=c.p,c.L; e=EXP['Ur'](l); h=c.m(l,par,'Ur'); NM=('H0','H2','K','a'); src=[];rows=[]; ini=((1,0),(0,1)); q=OPS[op]
+    for t in NM:
+        V=[];
+        for i1 in ini:
+            for i2 in ini:
+                F=Fields(p,L,2);F.mode(1,l,h,i1);F.mode(2,l,{t:unit(L,0)},i2);o,ov=F.run(e,-1-e,1,c.im);r=c.at(o,ov,q,3,0)
+                F.mode(4,0,c.g1[q]);o,ov=F.run(e,-1-e,0);V.append((r+c.at(o,ov,0,7,0))%p)
+        src.append(c.ang(l,{2:V})); row=[]
+        for u in NM:
+            V=[]
+            for i1 in ini:
+                for i2 in ini: F=Fields(p,L,2);F.mode(1,l,{u:unit(L,0)},i1);F.mode(2,l,{t:unit(L,0)},i2);o,ov=F.run(e,-1-e,0);V.append(c.at(o,ov,0,3,0))
+            row.append(c.ang(l,{2:V}))
+        rows.append(row)
+    s=1 if par=='e' else pow(c.im,-1,p)
+    M,piv=rref([r+[-x*s%p] for r,x in zip(rows,src)],p,(2,3,0,1)); ok=all(r[-1]==0 for r in M[len(piv):]); free=[u for u in (0,1) if u not in piv]
+    v=[M[piv[j]][-1] if j in piv else 0 for j in range(4)]; return (v[0]-v[1])%p,ok,free,v

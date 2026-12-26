@@ -107,6 +107,8 @@ def planted(fam):
 
 
 def main():
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
     K, nmax = sys.argv[1], int(sys.argv[2])
     charges = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else range(-6, 7)
     reps, fam = setup(K, charges)
@@ -135,8 +137,9 @@ def main():
     print("  DIRTY (families plus other unpaired spins):", len(dirty))
     real = [r for r in dirty if r[1] and swap_symmetric(r[3])]
     print("  of these, allowed in some real SO(p,q):", len(real))
+    print("  (N counts spin (1/2,0) only. If M = +N the (0,1/2) part cancels it and the true net number is zero.)")
     for r in real:
-        print("    n=%d N=%d  %s" % (r[0], r[1], r[3]))
+        print("    n=%d N=%d M=%d  %s" % r[:4])
     print(f"  {time.time()-t0:.1f} s")
 
 

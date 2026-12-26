@@ -3,7 +3,7 @@
 Every list was typed in from the arXiv sources. Each example is a rational coupling point plus
 explicit rational (or Gaussian rational) fields, and V4 is evaluated from the matrices as printed.
 Square roots in the lists are compared by a sign-exact routine, so nothing rests on floats.
-Run: python independent.py   (about 20 seconds)
+Run: python independent.py   (about 10 seconds)
 """
 from fractions import Fraction as F
 import random, math

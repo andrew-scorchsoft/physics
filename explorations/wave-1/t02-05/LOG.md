@@ -27,3 +27,23 @@ With Levi-Civita terms I get five extra solutions at order s^3 where their Table
 **10. Unfinished corner.** Strongest condition with matter included. `scripts/n2.py` starts from the N=4 solution with a20, a21, a00^2 independent and tries to cancel its Levi-Civita part with full-superspace six-point terms alone. That works in all orderings only when the two vector scalars sit opposite each other. Not a no-go: four-matter couplings, which also change the pole terms, were not included. A form-factor calculation (act with all eight supercharges on the form factor of a four-matter operator) would settle it.
 
 **11. Consequence.** The infinite-spin amplitude meets the four-point assumptions of the 2026 uniqueness proofs and is only removed by the six-point relations. With eight supercharges it is not removed.
+
+## Response to the referee (2026-12-26)
+
+Each point was checked against the source papers and by calculation.
+
+**12. Fix 1, other choices of supercharges: accepted, with two corrections.** The gap is real: for labels {1,4} a new vertex does fit in Z1. The referee's argument (the matter pair is an SU(2)_R triplet, so only the auxiliary field D can carry it, so only three momenta are independent) is right and is now in the proof. Two refinements:
+- There are six pairs of labels, not three. {1,4} and {2,3} share the same gluon partners but are not the same case. For {2,3} the matter pair is a *flavour* triplet and the diagram vanishes, so Z1 is unchanged. `verify.py` now checks all six.
+- "For any choice of which eight supercharges" goes too far. Supercharges that mix the labels aren't covered by either argument. Theorem 1 now says "any two of the four labels".
+
+**13. Fix 2, symmetry of F_alt: accepted.** Cyclic relabelling alone maps A[- + - +] to the opposite-helicity amplitude. Reflection symmetry is needed. Now stated as an assumption, with the count of six when it is dropped.
+
+**14. Fix 3, caveat in the headline: accepted.** 2601.11705 section 1.1 confirms that with sixteen supercharges parity of Z1 implies parity of every six-scalar amplitude. With eight, Theorem 1 and Proposition 2 together show it doesn't. The README now puts this next to the answer. The earlier phrase "under the same assumptions" has been replaced by "parity of Z1" in Corollary 2.
+
+**15. Fix 4, average of two strings: accepted.** Section 2.4 of 2609.29919 was read again. Every condition there survives an average with positive weights. 68/125 recomputed. The ratio is above 2/5 for any two different tensions. Added as Corollary 2b, credited to the referee.
+
+**16. Fix 5, "massless scattering alone": accepted.** Replaced by the exact list of ingredients.
+
+**17. Fix 6, missing papers: accepted.** 1505.07093, 2612.39162 and 2610.10712 opened and quotations checked. 2610.12318 also added. A fresh web search and three arXiv queries found no earlier example.
+
+**18. Small corrections of our own.** The infinite-spin amplitude is credited to 2601.11705 section 3.4.2, where it is ruled out with sixteen supercharges. Entry 7 above says Z1 is untouched. That is right for five of the six pairs of labels only. In `proposals.jsonl`, the line on averaged strings said they pass "every published four-point test". They fail string monodromy, which some papers impose, so it now names section 2.4 of 2609.29919.

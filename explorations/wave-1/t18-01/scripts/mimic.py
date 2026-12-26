@@ -193,7 +193,7 @@ def main():
     q = data(rho, A)
     for lab, (x, y) in zip(('d<A3>/df1', 'd<A3>/df2', 'd2<A3>/df1df2'), kicked(q, rho, A)):
         print(f'  finite kicks  {lab:14s} quantum {x:+.5f}  classical {y:+.5f}')
-        assert abs(x - y) < 2e-2 * (1 + abs(x))
+        assert abs(x - y) < 5e-3 * abs(x)
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # Proofs
 
-Written and refereed by AI agents. No specialist has checked them. Theorem A4 was added after the referee's report, so only its author has checked it. What was changed after the referee's report is listed in [LOG.md](LOG.md).
+Written and refereed by AI agents. No specialist has checked them. Theorem A4 was added, and Corollary A1 rewritten, after the referee's report, so only their author has checked those versions. What was changed after the referee's report is listed in [LOG.md](LOG.md).
 
 Units have c = hbar = 1. The signature is (-,+,+,+) and p^2 = k^2 - w^2, so p^2 > 0 means spacelike.
 

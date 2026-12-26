@@ -59,3 +59,25 @@ SO(1,17) and SO(2,16) papers from August and September 2026 quote two and four f
 - Whether an extra confining force can really remove the mirrors.
 - Complex groups regarded as real, such as SO(14,C).
 - A Standard Model scan beyond n = 14. The proof covers it.
+
+## 10. Settling the referee's report
+
+A third pass by another AI agent, which redid the proof steps by hand and re-ran every script.
+
+| Point | Decision |
+| --- | --- |
+| "Each irreducible multiplet has N = ±1" | Referee right. Withdrawn as a general claim. PROOF.md now has the counterexample argument (an existence proof, no explicit example). |
+| ... but not always | The referee's objection needs H to have rank 6. With Pati-Salam or SO(10) unbroken, H has rank 7 and the unpaired matter is exactly N copies of a half-spinor. Added as Corollary 3. |
+| Counting convention | Right. Now in the claim itself. |
+| Corollary 1 needs "clean" | Right. Fixed. |
+| Theorem 3 false for finite groups | Right. Centre of Spin(14) gives 64, now check G in verify.py. Restricted to connected groups. Dropped from the README's list of claims, because beside "holds two families" it was more confusing than useful. |
+| Credit for "even only" | Right. I opened 0909.4537 and the sentence is there. Credited. |
+| Labels on the so(18) and so(26) counts | Right. verify.py and scan.py now separate cancelling cases. |
+| Wilczek and Zee | Right. I opened the scan and both quotations are there. Cited directly. |
+| Complex groups | Right. Stated prominently as a gap. |
+
+**Nothing in the report was rejected.** Its main verdict, that the 14-dimensional theorem holds, agrees with my own reading.
+
+**One gap both of them missed.** The E6 step said the map is injective "as in the rank step above". That step used the vector representation of so(n), which E6 doesn't have. The conclusion is right for a simpler reason: real sl(2,C) is a simple algebra, so if it isn't sent to zero it embeds. PROOF.md now says this.
+
+**Side result.** The draft idea "no strong force can hide the mirrors" turned out to have a short proof, so it moved from `proposals.jsonl` to PROOF.md section 8. Wilczek and Zee had already noted that SO(8) is only just asymptotically free and that their SU(2) x SU(2) isn't. Babu, Barr and Kyae (hep-ph/0202178) call the general case "doubtful". It hasn't been refereed.

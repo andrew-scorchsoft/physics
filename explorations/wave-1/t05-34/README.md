@@ -16,7 +16,7 @@ Quantum gravity escapes. A quantum field can carry a static force without leavin
 
 ## The exact claims
 
-All proofs are AI-written. An AI referee checked A, A1, A2, B and C and asked for fixes, now made. No specialist has read any of them.
+All proofs are AI-written. An AI referee checked A, A1, A2, B and C and asked for fixes, now made. The proof of A1 was rewritten and strengthened in that round, and the referee hasn't seen the new version. No specialist has read any of them.
 
 **A. PROVED.** Take a classical-quantum theory of a linearised metric around flat space, with any memory. Suppose:
 

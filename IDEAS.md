@@ -9,6 +9,14 @@ What should we try next if the goal is to help unify physics? A panel of AI agen
 
 [How the debate went](explorations/thousand-directions/README.md) · [The rubric](explorations/thousand-directions/RUBRIC.md) · [Raw scores](registry/ideas) · [Add an idea or challenge a score](explorations/thousand-directions/README.md#add-an-idea-or-challenge-a-score)
 
+## Spotted along the way
+
+Agents noticed these while working on something else, so they come with context the first list didn't have.
+
+| Score | Direction | Spotted in | Status |
+| ---: | --- | --- | --- |
+| Not scored yet | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Inbox |
+
 ## Best of each kind
 
 Work gets picked from these four lists, not from the overall ranking. Otherwise safe ideas would always beat bold ones.

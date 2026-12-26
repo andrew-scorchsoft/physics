@@ -64,3 +64,18 @@ the residue of a total derivative. The residue is a rational number, so there is
 - The duality step (rotate the hole's charge, equivalently rotate the correction term) was tested by a direct calculation on a hole with
   charge ratio 3:4, no rotation used: ten residues for (F^2)^2 and F^4 agree, up to one overall sign convention for the angle.
 - For c(S^2+Sbar^2) the two exponents gamma=l-1 shift by c b_l (cos 4phi +- 1). One goes down and one goes up whatever the sign of c.
+
+## 7. A gap in my own argument: l=2 even tides have exponent 1
+
+- "No logarithm" is not quite "smooth". The part h_IJ of the tide along the throat is smooth at order y^g only if (H0,H2) y^g is a combination of
+  y^g g_IJ and Hess(y^g). That covers every (H0,H2) for g>=2 but only H0=H2 for g=1, which is the l=2 even mode. If H0-H2 is nonzero
+  there, the tidal curvature along infalling geodesics grows like (H2-H0)/y without any log. GR has H0=H2=0 at that order. Must check K.
+
+- Checked (`leading_response`): H0-H2 = 0 at leading order for every solvable four- and six-derivative term at l=2, K included. Gap closed.
+
+## 8. Wrap-up
+
+- Minimal certificate: static aligned tides with l=2 and l=3 only. l=2 alone leaves four more directions open at six derivatives.
+- `verify.py` passes in 43 s. `all_l_even.py` gives 210 exact zeros in 52 s.
+- Changed course once: from "prove injectivity" to "explain the kernel", because the kernel turned out to be the supersymmetric term.
+- Not done: non-linear tides for K, the full eight-derivative list, a short conceptual proof, a check of K's S^2 Sbar coefficient against the supergravity literature.

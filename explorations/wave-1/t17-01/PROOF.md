@@ -1,6 +1,6 @@
 # Proofs
 
-Status: PROVED here, by AI, with no outside review. Sections 1 and 2 are mostly known material, marked as such.
+Status: PROVED here, by AI. A second AI agent checked it line by line ([REFEREE.md](REFEREE.md)) and its corrections are included. No human specialist has reviewed it. Sections 1 and 2 are mostly known material, marked as such. Section 8 and Corollary 3 were added after the referee's report, so nobody but the author agent has checked them.
 
 ## 0. Setting
 
@@ -20,7 +20,7 @@ where ±v_1, ..., ±v_5 are the weights of the 10 = (3,1)_{-1/3} + (1,2)_{1/2} +
 
 So every unpaired piece has spin 1/2, and the left-handed unpaired pieces are exactly N families. Everything else comes in dual pairs or is self-dual. Y is not assumed.
 
-If D has any other piece, that piece has no invariant mass term with anything else in R. Bringing in the conjugate field doesn't help: the proof below shows that conjugation sends D to ±D, so the total excess is 2D or 0. A clean spectrum is therefore the usual "families plus things that can be made heavy", with Lorentz symmetry and K unbroken.
+If D has any other piece, that piece has no invariant mass term with anything else in R. Bringing in the conjugate field doesn't help for so(n): the proof below shows that conjugation sends D to ±D, so the total excess is 2D or 0. A clean spectrum is therefore the usual "families plus things that can be made heavy", with Lorentz symmetry and K unbroken.
 
 ## 1. Lemma 1: the factorisation (KNOWN)
 
@@ -54,7 +54,7 @@ Agrawal, Nee and Reig (2611.24671, section S3) already give this argument, in th
 
 1. *n = 14, and V restricted to H is (2,2) + 10. The 10 has the standard hypercharges.*
 2. *Y = -X.*
-3. *If R is irreducible over the complex numbers, it is one of the two half-spinors, and N = ±1.*
+3. *If R is itself irreducible over the complex numbers (and so, by assumption, clean on its own), it is one of the two half-spinors, and N = ±1.* Here N counts the (2,1) part of R. Section 4 turns that into numbers of particles.
 4. *G is locally Spin(3,11), Spin(1,13), Spin(7,7) or Spin(5,9), up to swapping p and q. If K contains SU(5), only the first two are possible.*
 
 **Proof.**
@@ -94,16 +94,22 @@ In Theorem 1, D is the excess of a complex representation R. A field can be of t
 - **Real field** (Majorana-Weyl or any other real representation), with R its complexification. The (1,2) part is the conjugate of the (2,1) part, so the field holds N left-handed families.
 - **Complex field** valued in R. The conjugate of its (1,2) part is a separate set of left-handed particles. The total is X - Y = 2X, so 2N families.
 
-**Corollary 1.** *One irreducible multiplet of any kind holds at most two net families, never three.*
+**Corollary 1.** *One irreducible multiplet with clean chirality holds at most two net families, never three.*
 
 - *p - q ≡ 0 mod 8, that is Spin(3,11) and Spin(7,7): half-spinors are real. A real one holds one family, a complex one holds two.*
 - *p - q ≡ 4 mod 8, that is Spin(1,13) and Spin(5,9): half-spinors are quaternionic, so no reality condition is possible and one holds two.*
 
-This agrees with Nesti and Percacci's counts of one for SO(3,11) and two for SO(1,13).
+This agrees with Nesti and Percacci's counts of one for SO(3,11) and two for SO(1,13). "Clean" can't be dropped: section 7 has an irreducible real multiplet with five spin-1/2 families and other unpaired spins.
 
-**Corollary 2.** *In Spin(1,13) and Spin(5,9), the net family number is even for any matter whatever, however many multiplets there are.* So three net families need Spin(3,11) or Spin(7,7).
+**Corollary 2.** *In Spin(1,13) and Spin(5,9), the net family number is even for any matter whatever, however many multiplets there are.* So three net families need Spin(3,11) or Spin(7,7). Nesti and Percacci (0909.4537, "Summary and outlook") already say that SO(1,13) "leads to an even number of families". What is added here is a proof for every embedding and all matter, and the Spin(5,9) case.
 
 **Proof.** The element -1 of Spin(p,q) is the image of a 2π rotation in SL(2,C). Tensor-type pieces of R therefore contain only whole-number spin, so by cleanness their excess vanishes by itself. For p - q ≡ 4 mod 8 the spinor-type irreducibles are quaternionic: p and q are odd, so they are self-conjugate, and each sits once in (half-spinor) x (a real tensor representation, that of highest weight λ minus the half-spinor's). They therefore appear an even number of times in the complexification of any real representation. So P is twice a virtual character, and N is even. A complex field counts 2N, which is even anyway. ∎
+
+**Corollary 3.** *Suppose K is big enough that v_1, ..., v_5 are linearly independent on its torus. This is so if K contains Pati-Salam's su(4)+su(2)+su(2), or is Spin(10). Then clean chirality with N ≠ 0 means R - R* = ±N(S+ - S-) already as representations of Spin(14). The unpaired matter is exactly |N| copies of one half-spinor, and every other multiplet comes paired with its dual or is self-dual.*
+
+**Proof.** The image of H now has rank 7, so its maximal torus is a maximal torus of Spin(14). The leading-term argument in Theorem 1 works on that torus and gives E(V) = ±(χ_L - χ_R)(F - F*) there, so P = ±N on the whole torus. A character is fixed by its values there, so P is ±N times the trivial character. ∎
+
+**This fails when K is only the Standard Model or SU(5).** Then H has rank 6. The representation ring of Spin(15) is a polynomial ring on seven generators, and its image in functions on a six-dimensional torus has at most six algebraically independent ones. So there is a non-zero virtual character Q = Σ q_μ [μ] that vanishes on H. Add |q_μ| copies of the irreducible representation of highest weight μ + (1/2, ..., 1/2), or of its dual when q_μ is negative, to one 64. By Lemma 1 the total excess is ±E(V)(1 + Q), which on H is that of the 64 alone. The total is clean with |N| = 1, but by Theorem 1(3) the extra irreducible pieces with μ ≠ 0 aren't clean one by one. We haven't built the smallest example, and it is probably very large. So "each multiplet holds N = ±1" would be wrong in general, and isn't claimed.
 
 ## 5. Theorem 2: which simple groups are left
 
@@ -111,7 +117,7 @@ This agrees with Nesti and Percacci's counts of one for SO(3,11) and two for SO(
 
 **Proof.** B_n, C_n, D_{2k}, E7, E8, F4 and G2 have only self-dual representations, so D = 0. D_{odd} is Theorem 1. That leaves E6.
 
-E6 can't contain the algebra at all. The map from sl(2)+sl(2)+sl(3)+sl(2)+u(1) must be injective, as in the rank step above. The image has rank 6, so it contains a Cartan subalgebra of E6, and its roots form a subsystem of E6's roots. That needs an A2 and three mutually orthogonal roots orthogonal to it. All A2 subsystems of E6 are conjugate, and the roots orthogonal to one form A2 + A2. That contains at most two orthogonal roots. ∎
+E6 can't contain the algebra at all. The map from sl(2)+sl(2)+sl(3)+sl(2)+u(1) must be injective. For sl(3), sl(2) and u(1) this is because each acts non-trivially in X. For the two Lorentz factors, X ≠ 0 shows the real algebra sl(2,C) isn't sent to zero. It is simple as a real algebra, so it embeds, and so does its complexification sl(2)+sl(2). The image has rank 6, so it contains a Cartan subalgebra of E6, and its roots form a subsystem of E6's roots. That needs an A2 and three mutually orthogonal roots orthogonal to it. All A2 subsystems of E6 are conjugate, and the roots orthogonal to one form A2 + A2. That contains at most two orthogonal roots. ∎
 
 The sl(n) case is a real escape. Take V = 3(2,1) + 16 for SL(22,C). The antisymmetric square is
 
@@ -121,11 +127,13 @@ and 120 is self-dual. So the 231 of SL(22,C) holds exactly three net SO(10) fami
 
 ## 6. Theorem 3: a half-spinor never repeats itself
 
-**Theorem 3.** *Let H be any group mapping to Spin(2m) in any way. Restricted to H, the multiplicities in S+ - S- are either all zero or have greatest common divisor 1.*
+**Theorem 3.** *Let H be a connected Lie group mapping to Spin(2m) in any way. Restricted to H, the multiplicities of irreducible pieces in S+ - S- are either all zero or have greatest common divisor 1. The same holds for a disconnected H whose identity component already has a non-zero excess.*
 
-**Proof.** E(V) is, up to a unit, ∏(1 - e^{w_i}). Each non-zero factor is a Laurent polynomial with coefficients of greatest common divisor 1. By Gauss's lemma so is the product. Going from weight multiplicities to irreducible multiplicities is an integer change of basis with integer inverse, so it keeps the greatest common divisor. ∎
+**Proof.** Take H connected. Replacing it by the Zariski closure of its image, and then dividing out the unipotent radical, changes no multiplicity, so H may be taken to be connected and reductive. Its weights then form a lattice with no torsion. E(V) is, up to a unit, ∏(1 - e^{w_i}). Each non-zero factor is a Laurent polynomial with coefficients of greatest common divisor 1. By Gauss's lemma so is the product. Going from weight multiplicities to irreducible multiplicities is an integer change of basis with integer inverse, so it keeps the greatest common divisor. If H is disconnected, any common factor for H is also one for its identity component, so it is 1 when that excess isn't zero. ∎
 
-For m odd, S- = S+*. So the unpaired part of a half-spinor is never two or more copies of the same thing, for any gauge group and any definition of a family. This isn't special to the Standard Model.
+**It is false for finite groups.** On the centre Z4 of Spin(14), S+ - S- is 64 copies of one character minus 64 of another (`verify.py`, check G). Inside Spin(18), Spin(10) x Z3 can give a common factor of 3 (`referee/wording.py`). An earlier version of this page wrongly said "any group".
+
+For m odd, S- = S+*. So for a connected unbroken group, the whole unpaired part of a half-spinor is never two or more copies of the same thing, whatever is called a family. This is about the complex representation S+ and all its unpaired pieces together. It doesn't say a field holds only one family: a complex 64 of Spin(1,13) holds two once conjugates are counted, as in section 4. Nor does it cover the spin-1/2 part on its own, which is five copies in the SO(3,19) example below. Theorem 1 doesn't use Theorem 3.
 
 ## 7. Where it stops
 
@@ -137,10 +145,29 @@ For m odd, S- = S+*. So the unpaired part of a half-spinor is never two or more 
 | so(22), such as SO(3,19) | 3(2,2) + 10 | 5 | (4,1), (3,2) and mirror images |
 | so(30), such as SO(11,19) | (2,2) + (2,4) + (4,2) + 10 | 3 | many, up to spin 7/2 in one factor |
 
+The count is for a real multiplet, and holds because the (1,2) part has the opposite sign to the (2,1) part. In so(18) and so(26) the scans also find a non-zero (2,1) part, but there the (1,2) part has the same sign and the true net number is zero.
+
 The last two keep the usual link between spin and statistics; the first doesn't. By hand, for the second: (χ_L - χ_R)^3 contains χ_L^3 → 2χ_L and 3χ_Lχ_R^2 → 3χ_L, so 5.
 
-**A confining extra force evades it.** SO(18) → SO(10) x SO(5) gives 3(16,1) + (16,5) + 2(16bar,4). Under SO(10) x SO(5) this is chiral but isn't clean. If SO(5) confined, the three singlets would be left. This is Wilczek and Zee's idea. The theorem says some such helper is compulsory.
+**A confining extra force evades it.** SO(18) → SO(10) x SO(5) gives 3(16,1) + (16,5) + 2(16bar,4). Under SO(10) x SO(5) this is chiral but isn't clean. If SO(5) confined, the three singlets would be left. Wilczek and Zee (1982) develop this idea and credit it to Gell-Mann and co-authors. The theorem says some such helper is compulsory. Section 8 shows how hard it is to arrange.
 
 **Assumed throughout:** four dimensions, linear finite-dimensional representations, and Lorentz x K left exactly unbroken as a subgroup of G. Extra dimensions, orbifold projections, infinite towers and copies added by hand are outside it.
 
-**Not covered:** complex groups regarded as real ones, such as SO(n,C). Their complexification isn't simple.
+**Not covered: complex groups such as SO(n,C), regarded as real groups.** Their complexification isn't simple, so Theorems 1 and 2 say nothing about them. This is a real gap, since [2510.11674](https://arxiv.org/abs/2510.11674) builds a gravity-plus-forces model on SO(1,9,C). REFEREE.md sketches why n = 10 probably fails; n = 14 is open.
+
+## 8. Side result: the extra force can't grow strong by itself
+
+Wilczek and Zee noted in 1982 that SO(8) is asymptotically free "albeit by a tiny margin" and that their unbroken SU(2) x SU(2) isn't. Babu, Barr and Kyae (hep-ph/0202178, section 1) call it "doubtful" that any four-dimensional model does better. For a single half-spinor it's a short proof.
+
+**Proposition 4.** *Take one half-spinor of Spin(10+k), as left-handed fermions in four dimensions, with no supersymmetry and all of it light. Let C be a connected simple subgroup of Spin(k). If the C-singlets contain a non-zero net number of SO(10) families and C is asymptotically free at one loop, then k = 4, C is one of the two SU(2) factors of Spin(4), and the net number is ±2.*
+
+**Proof.** The half-spinor is (16, s+) + (16bar, s-). The net number is dim(s+)^C - dim(s-)^C. It is zero for odd k, where s+ = s-, and for k ≡ 2 mod 4, where s- is dual to s+. For k = 4 the simple subgroups are the two SU(2) factors, giving ±2, and the diagonal one, giving 0.
+
+Let k be a multiple of 4 with k ≥ 8. Scale the index T so that the vector of so(k) has T = 1. Then so(k) itself has adjoint index k - 2 and T(s±) = 2^(k/2-4), so its matter index is 32·2^(k/2-4). If C has embedding index j ≥ 1, its matter index is j times this. Its adjoint index c obeys c ≤ j(k - 2), because the adjoint of so(k) contains the adjoint of C. Asymptotic freedom needs (11/3)c > (2/3)·32·j·2^(k/2-4).
+
+- *k ≥ 12.* This would need (11/3)(k - 2) > (64/3)·2^(k/2-4), which already fails at k = 12 (110/3 against 256/3) and gets worse.
+- *k = 8.* If C is all of Spin(8) there are no singlets. Otherwise C has rank at most 4 and dimension below 28, so it is A1 to A4, B2, B3, C3 or G2, all with c ≤ 5. Then (11/3)c ≤ 55/3 < 64/3 ≤ (64/3)j. ∎
+
+Scalars or supersymmetric partners make it worse, and so do extra fermions. A product of forces fails in the same way, factor by factor, for k ≥ 8.
+
+**This doesn't rule the idea out.** A force that isn't asymptotically free could already be strong when SO(8) breaks, which is what Wilczek and Zee assumed. Heavy intermediate scales that remove some of the fermions, or extra dimensions, would also change the sum. The arithmetic is in `verify.py`, check H. We did only a light literature search for this side result, so it may be known.

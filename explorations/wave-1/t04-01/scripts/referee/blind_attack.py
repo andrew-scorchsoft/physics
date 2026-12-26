@@ -33,7 +33,8 @@ for t in range(1500):
         v = ds(f, d, sig)
         if np.isfinite(v): worst = min(worst, v-d); n += 1
         if s.min() > 0:           # rival convention: remove the gap first
-            f0 = 1/sum(r/s); v = ds(f-f0, d, sig)
+            # f - f0 written without the subtraction, which loses digits
+            G0 = sum(r/s); v = ds(sum(a*x/(m*(x+m)) for a, m in zip(r, s))*f/G0, d, sig)
             if np.isfinite(v): worst_sub = min(worst_sub, v-d)
 print("trials", n, "min(ds-d) %.2e" % worst, " gap-subtracted %.2e" % worst_sub)
 
@@ -41,3 +42,11 @@ print("ghost control, G=1/x-1/(x+1), d=4:", [round(ds(x*(x+1), 4, q), 3) for q i
 print("free, weight 7.3, d=4:", round(ds(x/7.3, 4, .2), 6))
 print("contact term c>0 (f bounded), trace converges?", np.isfinite(ds(1/(1/x+.1), 4, 1)))
 print("f=log(1+x), d=4, critical sigma 2:", [(q, round(ds(np.log1p(x), 4, q), 3)) for q in (1.5, 3, 5, 50)])
+print("scale-invariant field, G=x^(D-d/2), d=4, D=1.5: %.4f, formula 2d/(d-2D) = 8"
+      % ds(x**.5, 4, 1))
+# "G falling no faster than 1/ln x" does NOT make the trace diverge at every scale:
+print("G=1/(3 ln(1+x)), d=4: diverges at s=0.5, but s=1 gives %.3f (exact 9)" % ds(3*np.log1p(x), 4, 1))
+# Theorem 4 on a closed space: kappa = inf d_0(t) is 0, so the bound says nothing.
+lam = np.arange(-400, 401)**2.
+for t in (1e-3, 1., 10.):
+    e = np.exp(-t*lam); print("circle, bare geometry, t=%g: d_0 = %.4f" % (t, 2*t*(lam*e).sum()/e.sum()))
