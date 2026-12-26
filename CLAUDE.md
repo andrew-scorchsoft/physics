@@ -54,6 +54,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Check `RESULTS.md` and `PREDICTIONS.md` for results that say more together than apart.
 - If nothing could be observed, say so. Most maths results predict nothing, and an invented link is worse than none.
 
+**If Andrew mentions a reply or an email**
+- Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
+
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.
 - Run `python tools/build.py`, then `python tools/check.py`.
