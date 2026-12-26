@@ -40,7 +40,7 @@ How tightly can a\\gas cloud be packed?\par}
 \vspace{6mm}
 Stars form when cold clouds of gas collapse under their own weight. In the 1950s Bonnor~\cite{bonnor} and Ebert~\cite{ebert} worked out how tightly a cloud can be packed before that happens, if all of its gas is at one temperature. Real clouds are less tidy. They can be warmer outside than in, layered, or change phase. Could some clever arrangement hold up a tighter cloud?
 
-We prove that it can't, if packing is measured against the fastest sound in the cloud. Suppose the squared speed of sound never exceeds $s^2$ anywhere in a round, still cloud of mass $M$ and radius $R$. If the cloud isn't unstable, then
+We prove that it can't, if packing is measured against the fastest sound in the cloud and the pressure depends only on the density. Suppose the squared speed of sound never exceeds $s^2$ anywhere in such a cloud, which is round and still, with mass $M$ and radius $R$. If the cloud isn't unstable, then
 \[
  \boxed{\;\frac{GM}{Rs^2}\le2.4345\ldots\;}
 \]
@@ -84,7 +84,7 @@ Describe softness by a measure $\mu$ on $x$ with $v\,\D\mu=-\D\ln\rho$. Where $\
 At a jump, products with $\D\mu$ mean the limit of steep, smooth steps. At the centre $u\to3$ and $v\to0$, and $0<u\le3$.
 
 \sub{Step 1. Every cloud lies on or below the isothermal curve}
-With $\mu=x$, (\ref{st}) is a single curve $u=U(v)$ with $U'=U(3-v-U)$. On it $v$ rises and $U$ falls from 3 until $U=1$, at $v_{\max}>2$. Indeed $U+v>3$ near the centre and stays so while $U>1$, because $(U+v)'=v(U-1)$ where $U+v=3$. And $U$ must reach 1. A large $v$ would drive it there, so $v$ can't grow without limit, and the only fixed point with $v>0$ is the focus $(2,1)$, which nothing reaches while $v$ only rises. Along the way $2U-v$ falls from 6 to $2-v_{\max}<0$, so it vanishes once, at $v_\ast$, and $2<v_\ast<v_{\max}$.
+With $\mu=x$, (\ref{st}) is a single curve $u=U(v)$ with $U'=U(3-v-U)$. On it $v$ rises and $U$ falls from 3 until $U=1$, at $v_{\max}>2$. Indeed $U+v>3$ near the centre and stays so while $U>1$, because $(U+v)'=v(U-1)$ where $U+v=3$. And $U$ must reach 1. A large $v$ would drive it there, so $v$ can't grow without limit, and the only fixed point with $v>0$ is the focus $(2,1)$, which nothing closes in on while $v$ only rises. Along the way $2U-v$ falls from 6 to $2-v_{\max}<0$, so it vanishes once, at $v_\ast$, and $2<v_\ast<v_{\max}$.
 
 \textbf{Lemma 1.} \emph{$u\le U(v)$ up to the first radius where $v=v_\ast$.}
 
@@ -113,7 +113,7 @@ Up to a positive factor, the second variation of the energy plus $P_{\rm ext}$ t
  W[f]=\int mu\,(p^2\,\D\mu-4vf^2\,\D x),
 \end{equation}
 where $\D f=p\,\D\mu-3f\,\D x$ defines $p$ for any displacement.
-A cloud is \emph{unstable} if $W<0$ for some displacement with $\xi\to0$ at the centre and finite energy, \emph{strictly stable} if $W>0$ for all that aren't zero, and \emph{marginal} otherwise. Along the zero mode $\D(mnf)=mu(p^2\D\mu-4vf^2\D x)$, and $mnf\to0$ at the centre. So $W=0$ up to a point where $n=0$. Beyond that point use $f\propto r^{-3}$, which changes no density. It adds $-4\int muvf^2\D x$, which is negative if the point is inside the cloud, as $f=q/v\ne0$ there. If the softness is unbounded at the centre, $\xi$ may not tend to 0. Then pick a tiny radius $e$, use $f-f(e)(e/r)^3$ outside it and 0 inside. This leaves $p$ alone outside $e$, and the change in $W$ tends to zero with $e$, because $r^2f\to0$.
+A cloud is \emph{unstable} if $W<0$ for some displacement with $\xi\to0$ at the centre and finite energy, \emph{strictly stable} if $W>0$ for all that aren't zero, and \emph{marginal} otherwise. Along the zero mode $\D(mnf)=mu(p^2\D\mu-4vf^2\D x)$, and $mnf\to0$ at the centre. So $W=0$ up to a point where $n=0$. Beyond that point use $f\propto r^{-3}$, which changes no density. It adds $-4\int muvf^2\D x$, which is negative if the point is inside the cloud, as $f=q/v\ne0$ there. If the softness is unbounded at the centre, $\xi$ may not tend to 0. Then pick a tiny radius $e$, use $f-f(e)(e/r)^3$ outside it and 0 inside. This leaves $p$ alone outside $e$, and the change in $W$ tends to zero with $e$, because $vf=q+n/u\to0$ at the centre, and so $r^2f\to0$.
 
 \sub{Step 4. The comparison}
 Differentiating along the isothermal family gives its mode exactly: $f=1-1/U$, so
@@ -188,11 +188,11 @@ If $GM/(Rs^2)>v_\ast$, then at the first radius with $v=v_\ast$ we have $B\le\be
 \sub{The temperature that counts}
 For gas at temperature $T$ that sheds heat quickly, $s^2=kT/\bar m$, where $\bar m$ is the mean mass of a particle. With $\bar m=2.33$ hydrogen masses and $T=10$~K the limit is 20.0 Suns per parsec, and it grows in proportion to $T$. If all the gas has one make-up and its temperature doesn't fall outwards, use the hottest gas in the cloud. No arrangement of temperatures like that gets round the limit.
 
-If the make-up varies, it's $kT/\bar m$ that mustn't fall outwards, and its largest value counts. That condition matters. Take gas at one temperature and put an outer layer on it whose particles are twice as heavy. In our calculations it passes the radial test up to $GM/R=2.58\,kT/\bar m$ of the light gas. The cap in Theorem~3 rules it out, and such a cloud would tend to overturn.
+If the make-up varies, it's $kT/\bar m$ that mustn't fall outwards, and its largest value counts. That condition matters. Take gas at one temperature and put an outer layer on it whose particles are twice as heavy. In our calculations, with the layer starting in the best place, it passes the radial test up to $GM/R=2.58\,kT/\bar m$ of the light gas. The cap in Theorem~3 rules it out, and such a cloud would tend to overturn.
 
-Gas that can't shed heat resists a squeeze more: $c_{\rm ad}^2=\gamma kT/\bar m$. Then $s^2$ must be at least the largest $\gamma kT/\bar m$ in the cloud. But a cloud with one temperature and one make-up gains little. Theorem~2 still holds it to $2.5176\,kT/\bar m$ however it responds, which is 20.7 Suns per parsec at 10~K.
+Gas that can't shed heat resists a squeeze more: $c_{\rm ad}^2=\gamma kT/\bar m$. To use Theorem~3, $s^2$ must then be at least the largest $\gamma kT/\bar m$ in the cloud, and must still cap how the cloud is built. But a cloud with one temperature and one make-up gains little. Theorem~2 still holds it to $2.5176\,kT/\bar m$ however it responds, which is 20.7 Suns per parsec at 10~K.
 
-An average temperature won't do in place of the largest. A ball of constant density with no outside pressure has $GM/R$ equal to 5 times the average of $kT/\bar m$. That ball lies outside our theorems, because its pressure falls while its density doesn't. It only shows that an average is the wrong measure.
+We can't promise that an average temperature would do in place of the largest. A ball of constant density with no outside pressure has $GM/R$ equal to 5 times the average of $kT/\bar m$. If it can't shed heat and $\gamma=\tfrac53$, it passes the radial test, yet $\tfrac53\times2.4345$ is only 4.06. That ball lies outside our theorems, because its pressure falls while its density doesn't. It's a warning, not a counterexample for the clouds we cover.
 
 \sub{A test}
 The limit counts only gas pressure. Spin, turbulence and magnetic fields all help to hold real clouds up. So the prediction is this: \emph{take a round, starless core of one make-up, whose hottest gas is at 10~K and whose temperature doesn't fall outwards. If it has more than about 20 Suns of gas per parsec, it can't sit in stable balance on gas pressure alone.} This assumes that it sheds heat quickly. Astronomers who use the Bonnor--Ebert limit expect much the same, so a pass wouldn't favour us. Masses measured from dust are often uncertain by a factor of about two, so only extreme cores would test it. We wrote this down before looking at any survey.
@@ -210,7 +210,8 @@ First two referees&Checked Theorems~1 and~2. No fatal error. They found one wron
 Referee, Theorem 3&No fatal error. It rebuilt the computer step with different software, and both inequalities hold. It found three small gaps, now filled.\\
 Two later readers&Read only the changes. They closed two more small gaps, and found a false remark about gas that can't shed heat, which no proof used.\\
 Attack&15.9 million layered clouds in one search and about 5 million in another. None is a counterexample. The agents that ran these searches reported the counts, and we kept no logs.\\
-Cold reader&Given only this paper, it re-derived every equation and found nothing fatal. It did find two false statements about real clouds in Section~5, one on the first page, and several steps cut too short. We've fixed them, and another fresh reader is checking the new text.\\
+Cold reader&Given only this paper, it re-derived every equation and found nothing fatal. It did find two false statements about real clouds in Section~5, one on the first page, and several steps cut too short. We've fixed them.\\
+Reader of the fixes&Checked only the new text. Every proof step is right. It found one more overstatement on the first page and two reasons that were too thin. We've changed those too, and nobody has checked those last changes.\\
 Control&With $c=0$ the first inequality of Section~4 fails, so the program can say no.\\\bottomrule
 \end{tabular}
 \end{center}
@@ -225,7 +226,7 @@ Control&With $c=0$ the first inequality of Section~4 fails, so the program can s
 \section{Earlier work}
 \textbf{Clouds at one temperature.} Bonnor~\cite{bonnor} and Ebert~\cite{ebert} found the critical cloud. Lombardi and Bertin~\cite{lb} extend Bonnor's condition to clouds of any shape, still at one temperature.
 
-\textbf{Other pressure laws.} McKee and Holliman~\cite{mh} and Curry and McKee~\cite{cm} find that the Bonnor--Ebert mass is the largest within some families of polytropes. For a cloud with a hotter envelope at one temperature, Curry and McKee already found that the mass can't pass the Bonnor--Ebert mass of the envelope. McKee and Holliman also let the response differ from the static slope. Lin, Wang and Zhu~\cite{lwz} have a stability theory for layered gas that resists convection. We didn't find a limit of this kind in it.
+\textbf{Other pressure laws.} McKee and Holliman~\cite{mh} and Curry and McKee~\cite{cm} find that the Bonnor--Ebert mass is the largest within some families of polytropes. For a cold core inside a hotter envelope, each at one temperature, Curry and McKee already found that the mass can't pass the Bonnor--Ebert mass of the envelope. McKee and Holliman also let the response differ from the static slope. Lin, Wang and Zhu~\cite{lwz} have a stability theory for layered gas that resists convection. We didn't find a limit of this kind in it.
 
 \textbf{The limit without stability.} Cabrera Iglesias~\cite{cab} proves the limit for smooth relativistic stars, which gives $v_{\max}$ in weak gravity, by comparing with the isothermal curve at equal $m/r$, as in Lemma~1. That work makes no claim about stability.
 
@@ -238,8 +239,8 @@ The \TeX{} source is at \href{https://github.com/andrew-scorchsoft/physics/tree/
 
 \begingroup
 \renewcommand{\refname}{Sources}
-\small
-\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\footnotesize
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}
 \bibitem{bonnor} W. B. Bonnor, \emph{Boyle's law and gravitational instability}, Mon. Not. R. Astron. Soc. \textbf{116}, 351 (1956).
 \bibitem{ebert} R. Ebert, Z. Astrophys. \textbf{37}, 216 (1955), as cited in~\cite{cm}. Not read.
 \bibitem{uv} A. Urbano and H. Veerm\"ae, \emph{On gravitational echoes from ultracompact exotic stars}. \arx{1810.07137}.

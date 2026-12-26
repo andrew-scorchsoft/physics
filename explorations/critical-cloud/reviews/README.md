@@ -12,6 +12,7 @@ All of these were AI agents. No physicist has checked it.
 | Referee 5 | Only the sentences added after the other reviews | Nothing fatal. Two small gaps: a definition that missed one odd kind of matter, and a wrong reason in the equality case of Theorem 3. One false remark about gas that can't shed heat, which no proof used |
 | Referee 6 | Only the changes made after referee 5 | Every proof step is right. Our remark on gas at one temperature also needed one composition, which it now says |
 | Cold reader | The finished paper, [G11](../../../papers/gravity/gravity-11) | Nothing fatal, and every equation re-derived. Two false remarks about real clouds, seven steps cut too short, and some overclaiming. All fixed |
+| Reader of those fixes | Only the changed text | Every proof step is right. One more overstatement on page 1 and two thin reasons, now changed |
 
 The last wording changes, which touch only remarks and the statement of the equality case, haven't been read again.
 

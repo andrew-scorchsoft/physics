@@ -4,7 +4,7 @@ Andrew Lee Ward · 26 December 2026 · AI-assisted working paper for external re
 
 [Gravity 11 (PDF)](how-tightly-can-a-gas-cloud-be-packed.pdf)
 
-Stars form when cold clouds of gas collapse. If all the gas is at one temperature, we've known since the 1950s how tightly a cloud can be packed before it goes. We prove that no other arrangement does better. If sound never travels faster than `s` in a round, still cloud, and the cloud can survive a small squeeze, then `GM/(R s²)` is at most 2.4345.
+Stars form when cold clouds of gas collapse. If all the gas is at one temperature, we've known since the 1950s how tightly a cloud can be packed before it goes. We prove that changing the pressure law doesn't help, as long as packing is measured against the fastest sound in the cloud. If pressure depends only on density, sound never travels faster than `s` in a round, still cloud, and the cloud can survive a small squeeze, then `GM/(R s²)` is at most 2.4345.
 
 The main proof is by hand. An extension to layered gas uses a computer for two inequalities in one variable.
 

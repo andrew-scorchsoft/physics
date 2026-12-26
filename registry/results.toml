@@ -462,7 +462,7 @@ paper = "G11"
 exploration = "explorations/critical-cloud"
 status = "proved"
 checked = "blind"
-claim = "If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it."
+claim = "If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it."
 why = "Proved by hand for matter that follows one pressure curve. A second agent, given only the question, found the same limit and its own proof. Two referees re-derived ours, and 15.9 million clouds gave no counterexample."
 weak = "No specialist has checked it. It's the weak-gravity end of a published conjecture, so experts would expect it. It leaves out spin, turbulence and magnetic fields. We found no earlier proof, but the maths literature was hard to search."
 
@@ -481,7 +481,7 @@ id = "R67"
 exploration = "explorations/critical-cloud"
 status = "false"
 claim = "For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma."
-why = "A ball of constant density reaches 5 on average, above 4.06. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it."
+why = "A ball of constant density reaches 5 on average, above 4.06, the figure for gamma = 5/3. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it."
 
 [[result]]
 id = "R68"

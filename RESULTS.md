@@ -79,7 +79,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
-| [R65](#r65) | If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [G11](PAPERS.md#g11) |
+| [R65](#r65) | If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it. | ✅ Proved | 👥 Found twice | [G11](PAPERS.md#g11) |
 | [R66](#r66) | The same limit holds for clouds with layers of different gas, and for matter that converts at once or not at all when squeezed, if s caps both how the cloud is built and how it responds. | ✅ Proved | ✍️ Worked out again | [G11](PAPERS.md#g11) |
 | [R67](#r67) | For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma. | ❌ False |  | [notes](explorations/critical-cloud) |
 | [R68](#r68) | Blurring how gravity feels mass can't save the two-constant classical theory by itself. Any blur that passes short-range force tests leaves its waves with at least 10^4 times too much energy, or 10^16 with LISA Pathfinder. | 🔢 Numerical |  | [notes](explorations/ligo/blur) |
@@ -613,7 +613,7 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r65"></a>
 ### R65 · ✅ Proved
 
-**If sound in a round, still gas cloud never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it.**
+**If pressure depends only on density in a round, still gas cloud, sound never passes speed s, and the cloud can survive a small squeeze, then GM/(R s²) is at most 2.4345. Only the critical Bonnor-Ebert cloud reaches it.**
 
 - **Why:** Proved by hand for matter that follows one pressure curve. A second agent, given only the question, found the same limit and its own proof. Two referees re-derived ours, and 15.9 million clouds gave no counterexample.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
@@ -635,7 +635,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 **For gas that can't shed heat, the limit in terms of temperature is simply higher by the factor gamma.**
 
-- **Why:** A ball of constant density reaches 5 on average, above 4.06. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it.
+- **Why:** A ball of constant density reaches 5 on average, above 4.06, the figure for gamma = 5/3. Gas with one temperature and one composition can't pass 2.5176, well below 4.06. Three referees caught parts of it. R65 and R66 don't use it.
 - **Source:** [notes](explorations/critical-cloud)
 
 <a id="r68"></a>

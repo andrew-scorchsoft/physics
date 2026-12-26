@@ -243,4 +243,4 @@ If sound in a gas cloud never passes a set speed, no arrangement of the gas beat
 - **Builds on:** [G08](PAPERS.md#g08)
 - **Results:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
 - **AI used:** Claude
-- **Checks so far:** Being checked: a fresh AI reader has the corrected paper.
+- **Checks so far:** Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes.

@@ -238,4 +238,4 @@ summary = "If sound in a gas cloud never passes a set speed, no arrangement of t
 verdict = "A short proof by hand, plus a computer-assisted extension to layered gas. Experts would expect the answer, but we found no earlier proof. No specialist has checked it."
 builds_on = ["G08"]
 ai = "Claude"
-checks = "Being checked: a fresh AI reader has the corrected paper."
+checks = "Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes."
