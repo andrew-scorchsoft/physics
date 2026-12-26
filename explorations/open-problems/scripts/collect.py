@@ -1,6 +1,6 @@
 """Check the picked problems against the authors' own sentences and write registry/problems/*.toml.
 
-Usage: python collect.py HITS.jsonl PICKS_DIR [CHECKED_DIR]
+Usage: python collect.py HITS.jsonl PICKS_DIR [CHECKED_DIR [SCORES.json]]
 CHECKED_DIR holds what the agents who looked for later answers found, one JSON object per line, matched by id.
 Each pick names a sentence by its paper and number, and gives a run of words from it. If those words aren't in the paper, the pick is refused."""
 import json, re, sys
@@ -40,6 +40,8 @@ for r in rows:
     if r["id"] in found:
         d = found[r["id"]]; r.update(state=d["state"], state_note=d["state_note"], looked=d.get("looked", "2026-12-26"), latest=d.get("latest", []))
         if d.get("flag"): r["flag"] = d["flag"]
+marks = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}   # id -> scores, score_note, scorers, race
+for r in rows: r.update(marks.get(r["id"], {}))
 for a, name in AREAS.items():
     g = sorted((r for r in rows if r["area"] == a), key=lambda r: r["id"])
     if g: (ROOT / f"registry/problems/{a}.toml").write_text(f"[area]\nname = {q(name)}\n" + "".join("\n[[problem]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in r.items() if k != "area") for r in g))

@@ -17,9 +17,9 @@ def s(p, key): return p["scores"][[c["key"] for c in CRIT].index(key)]
 
 def total(p, cap=True):
     t = sum(c["weight"] * x for c, x in zip(CRIT, p["scores"]))
-    if s(p, "finish") == 1: t = min(t, 40)
-    if cap and s(p, "chance") == 1: t = min(t, 60)
-    return t
+    if s(p, "finish") < 1.5: t = min(t, 40)
+    if cap and s(p, "chance") < 1.5: t = min(t, 60)
+    return round(t)
 
 order = lambda p: (-total(p), -s(p, "payoff"), -s(p, "chance"), p["id"])
 RANK = sorted((p for p in ALL if "scores" in p and p["state"] != "solved"), key=order)
@@ -39,7 +39,7 @@ def problems():
         bad += [f'{p["id"]}: missing {k}' for k in ("title", "question", "quote", "paper", "where", "year", "settled_by", "state", "state_note", "looked") if not p.get(k)]
         if p.get("state") not in OPEN: bad.append(f'{p["id"]}: state must be one of {", ".join(OPEN)}')
         if len(p.get("quote", "").split()) > 45: bad.append(f'{p["id"]}: quote is over 45 words')
-        if "scores" in p and (len(p["scores"]) != len(CRIT) or any(x not in range(1, 6) for x in p["scores"])): bad.append(f'{p["id"]}: needs {len(CRIT)} scores from 1 to 5')
+        if "scores" in p and (len(p["scores"]) != len(CRIT) or any(not 1 <= x <= 5 for x in p["scores"])): bad.append(f'{p["id"]}: needs {len(CRIT)} scores from 1 to 5')
         if p.get("status") in ("done", "dropped") and not p.get("outcome"): bad.append(f'{p["id"]}: say what happened')
     for d in DOM:
         bad += [f'{d["id"]}: missing {k}' for k in ("title", "work", "helps", "chance", "first_step", "checked") if not d.get(k)]
@@ -60,7 +60,7 @@ def pages():
         o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[All {len(doms)}, with every link explained]({HOME}/DOMINOES.md)\n", "| Value | The work | Problems it would move | Our chance (1 to 5) |", "| ---: | --- | ---: | ---: |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} |' for d in doms[:15]] + [""]
     row = lambda k, p: f'| {k} | {total(p)} | {link(p)}{" 🏁" if p.get("race") else ""} | {arx(p["paper"])} ({p["year"]}) | {WORK[p.get("status", "unexplored")]} |'
     o += [row(k, p) for k, p in enumerate(RANK[:100], 1)]
-    moon = sorted((p for p in RANK if s(p, "chance") == 1 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
+    moon = sorted((p for p in RANK if s(p, "chance") < 1.5 and s(p, "payoff") >= 4 and s(p, "finish") >= 3), key=lambda p: -total(p, False))[:20]
     if moon: o += ["\n## Moonshots\n", "A big payoff, but little chance for AI agents alone. Scores here leave out the cap for low chance.\n", "| Score | Problem | Named in |", "| ---: | --- | --- |"] + [f'| {total(p, False)} | {link(p)} | {arx(p["paper"])} ({p["year"]}) |' for p in moon]
     o += ["\n## By area\n", "| Area | Problems | Best one |", "| --- | ---: | --- |"]
     out, place = {}, {p["id"]: k for k, p in enumerate(RANK, 1)}
