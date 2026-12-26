@@ -1,6 +1,6 @@
 # The most compact stable star for every sound speed cap
 
-**Status:** written by an AI. One referee, another AI agent, re-derived every step and found no fatal error and no gap. It corrected one remark and some wording, and nobody has read those corrections since. No specialist has seen it. We make no claim of priority.
+**Status:** written by an AI. One referee, another AI agent, re-derived every step and found no fatal error and no gap. It corrected one remark and some wording. A second one read the corrections and fixed the remark again. No theorem uses it. No specialist has seen it. We make no claim of priority.
 
 | Statement | Status |
 | --- | --- |
@@ -292,7 +292,7 @@ So `H1` and `h` have the same sign.
 
 > **Hypothesis (H\*) for the cap `s`.** At every point of `S`: `h > 0`, and also `c >= 0` wherever `P <= 0`.
 
-Where `P <= 0`, `c >= 0` implies `h >= 1`. So (H\*) says: `c P/n < 1` where `P > 0`, and `c >= 0` where `P <= 0`. It's enough for Theorem A but more than it needs: `c >= 0` is used only at zeros of `F`.
+Where `P <= 0`, `c >= 0` implies `h >= 1`. So (H\*) says: `c P/n < 1` where `P > 0`, and `c >= 0` where `P <= 0`. It's enough for Theorem A but more than it needs: `c >= 0` is used only in Lemma 9, as a limit at the surface of stars with `F = 0`.
 
 **Lemma 9.** *Under (H\*), `F` has exactly one zero, `theta_*`. So `F < 0` exactly on `(0, theta_*)`, `C(theta)` rises strictly on `(0, theta_*]`, and linear stars lose stability once.*
 
@@ -342,7 +342,7 @@ S_b = db'/dz - (d/dv - g d/dy) b_L = 9s - 9s - (2/15)(1 + 15s - 9(1-s) theta) rh
 
 The leading terms cancel, and what's left is negative for every `theta <= s`. So `S_b` has the wrong sign near the centre, for every cap.
 
-That doesn't settle the sign of `D` for every star, because near the centre `Delta` is of order `rho^2`, so `Delta S_b` and `Delta^2/w` are both of order `rho^3`. `D <= 0` fails for stars slightly softer than the linear one, and the quadratic term restores it for much softer ones. At `s = 1` and `theta = 0.3`, `D` is positive for constant softness 1.5 and 2, and negative for 4, 8 and 20 (NUMERICAL, [`scripts/slow_variable.py`](scripts/slow_variable.py) and [the referee's own code](reviews)). An earlier version of this remark dropped the quadratic term.
+That doesn't settle the sign of `D` for every star. If the softness is bounded near the centre, `Delta` is of order `rho^2` there, so `Delta S_b` and `Delta^2/w` are both of order `rho^3`. Near the centre `D <= 0` fails for stars slightly softer than the linear one, and the quadratic term restores it for much softer ones. At `s = 1` and `theta = 0.3`, `D` near the centre is positive for softness 1.5 and 2, and negative for 4, 8 and 20 (NUMERICAL, [the referee's own code](reviews/referee-4/dsign.py); [`scripts/slow_variable.py`](scripts/slow_variable.py) shows the change of sign between 1.5 and 3). Further out the sign can change: for softness 1.5 and 2, `D` turns negative before the surface. An earlier version of this remark dropped the quadratic term.
 
 At `s = 1`, `-S_b = (32/15) rho = (16/5)(2m/r)`, which matches the value Maeda reports before adding the correction `H` (Part T, equation T.6 and the note after Corollary T.6).
 

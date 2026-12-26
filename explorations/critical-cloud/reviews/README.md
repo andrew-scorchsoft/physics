@@ -10,7 +10,8 @@ All of these were AI agents. No physicist has checked it.
 | Blind solver | Only the question | Same limit, 2.434503, and its own proof. [Read it](blind-proof.md) |
 | Referee 3 | [Theorem 3](../STRONGER.md) and its program | No fatal error. Rebuilt the computer step with python-flint, and both inequalities hold. About 5 million random clouds gave no counterexample. Three small gaps, and a title that claimed too much |
 | Referee 5 | Only the sentences added after the other reviews | Nothing fatal. Two small gaps: a definition that missed one odd kind of matter, and a wrong reason in the equality case of Theorem 3. One false remark about gas that can't shed heat, which no proof used |
+| Referee 6 | Only the changes made after referee 5 | Every proof step is right. Our remark on gas at one temperature also needed one composition, which it now says |
 
-Referee 5's fixes are written in as it proposed. The author has checked them, but no fresh reader has.
+The last wording changes, which touch only remarks and the statement of the equality case, haven't been read again.
 
 The scripts are in [`scripts/referees`](../scripts/referees) and [`scripts/blind`](../scripts/blind).

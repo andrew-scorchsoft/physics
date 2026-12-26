@@ -1,6 +1,6 @@
 # The same limit when the gas doesn't follow one pressure curve
 
-**Status:** written by an AI. Computer-assisted: two inequalities in one variable are checked with interval arithmetic by [`scripts/certify.py`](scripts/certify.py). A referee, another AI agent, re-derived it and rebuilt the computer step with different software. It found no fatal error and three small gaps, all filled. A second one checked those repairs and corrected one more step, in the equality case. That last correction has been read only by the author. No specialist has checked it.
+**Status:** written by an AI. Computer-assisted: two inequalities in one variable are checked with interval arithmetic by [`scripts/certify.py`](scripts/certify.py). A referee, another AI agent, re-derived it and rebuilt the computer step with different software. It found no fatal error and three small gaps, all filled. A second one checked those repairs and corrected one more step, in the equality case, and a third confirmed that step. No specialist has checked it.
 
 [PROOF.md](PROOF.md) assumes the gas always follows one curve `P(rho)`, and that matter crossing a density jump converts at once. This page drops both assumptions. The cap `s` now has to bound two things: how the static cloud is built, and how each piece of it responds to a squeeze. It uses the notation and Lemmas 0 and 1 of that page.
 
@@ -11,13 +11,13 @@ Take a static ball of gas in Newtonian gravity with finite central density and c
 - **how it's built:** `P(r1) - P(r2) <= s^2 (rho(r1) - rho(r2))` for any radii `r1 < r2` in the static cloud, with density jumps allowed;
 - **how it responds:** each piece of gas resists squeezing with a squared sound speed `0 < c_ad^2 <= s^2`. It can be different at every radius and needn't equal the static slope `dP/drho`. At a density jump, matter converts at once or not at all.
 
-**If the ball isn't unstable to radial perturbations, then `GM/(R s^2) <= v* = 2.4345...`. Equality needs the static cloud to be the critical isothermal one.**
+**If the ball isn't unstable to radial perturbations, then `GM/(R s^2) <= v* = 2.4345...`. Equality needs the static cloud to be the critical isothermal one, meaning `dP/drho = s^2` at every density inside it.**
 
 *Unstable* means that the second variation `W` below is negative for some allowed radial displacement. *Allowed* means `xi -> 0` at the centre with `W` and its kinetic norm finite, and `xi` continuous at a jump where matter doesn't convert. Where it converts at once, `xi` may jump, and `W` gains a term proportional to the square of that jump. If the matter always converts at the same pressure, it's the point-mass part of (5) in PROOF.md. The proof only uses displacements that don't jump, for which the term is zero.
 
 So at a fixed `s`, it doesn't matter whether the layers have the same composition, or how the response compares with the static slope.
 
-**Take care with what `s` is.** Gas that can't shed heat responds with `c_ad^2 = gamma c_T^2`, where `c_T` is the local isothermal sound speed. So `s^2` must be at least the largest `gamma c_T^2` in the cloud, and it must also cap how the cloud is built. If all the gas is at one temperature, `s^2 = gamma c_T^2` does both, and the bound becomes `GM/(R c_T^2) <= gamma v*`. We don't claim any cloud reaches that. If the temperature varies, the bound can fail when `c_T^2` is an average over the cloud.
+**Take care with what `s` is.** Gas that can't shed heat responds with `c_ad^2 = gamma c_T^2`, where `c_T` is the local isothermal sound speed. So `s^2` must be at least the largest `gamma c_T^2` in the cloud, and it must also cap how the cloud is built. If all the gas has one temperature and one composition, so that `c_T` and `gamma` are the same everywhere, `s^2 = gamma c_T^2` does both, and the bound becomes `GM/(R c_T^2) <= gamma v*`. No cloud reaches that if `gamma > 1`, because equality needs `dP/drho = s^2`. If the temperature varies, the bound can fail when `c_T^2` is an average over the cloud. A ball of constant density with no outside pressure has `GM/(R <c_T^2>) = 5`.
 
 ## Proof
 
