@@ -209,14 +209,14 @@
 <a id="q0062"></a>
 ### Q0062 · Does counting points correctly also fix elapsed time in discrete spacetime?
 
-**62 out of 100 · rank 322 · Still open · Not started**
+**62 out of 100 · rank 322 · Partly solved · Not started**
 
 - **The question:** A faithful match between a causal set and a smooth spacetime needs the number of points to track volume. It also needs the longest chains to track elapsed time. Given the right causal order and strong enough control of volume, does the second property follow automatically?
 - **In the authors' words:** "the strong volume control of (F2) may already constrain the longest-chain distances" ... "Whether (F2) implies (F3) is left to future work" [2607.05840](https://arxiv.org/abs/2607.05840) (2026), Well-Conditioned Embeddings.
 - **What would settle it:** A proof that the volume condition implies the time condition, or a configuration that satisfies one and breaks the other.
-- **Is it still open?** The July 2026 source 2607.05840 leaves this to future work. Neither of its two citing titles looks like an answer, and the one opened (2610.36695) assumes counting conditions. Looked on 2026-12-26.
+- **Is it still open?** We have a counterexample in flat spacetime: correct counting doesn't fix time exactly, only up to slowly growing (logarithmic) factors. One fresh AI agent checked and repaired it, and nobody has checked the repairs. It's in LEADS.md. The author's later paper, 2610.36695, avoids needing the condition. Looked on 2026-12-26.
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2. First calculation: try to build a point set with right volumes but wrong chain lengths. Clean, but only one paper asks.
-- **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840), [2610.36695](https://arxiv.org/abs/2610.36695)
+- **Later papers opened:** [2610.36695](https://arxiv.org/abs/2610.36695), [1408.3464](https://arxiv.org/abs/1408.3464)
 
 <a id="q0472"></a>
 ### Q0472 · Is a theory that traps quarks secretly exactly solvable?
