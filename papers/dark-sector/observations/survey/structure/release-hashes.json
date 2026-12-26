@@ -1,0 +1,17 @@
+{
+  "data/lya_data.pkl": "fac3546c926f669d687785ee4052051fee1f12d5",
+  "emu/emu_N100/model_cdm_fold0.pth": "b7b4501e164f018f26a4f9f16b313654800f6c21",
+  "emu/emu_N100/model_cdm_fold1.pth": "2ca621dc37d4fb27bba853fcd34ff07d7ed36df0",
+  "emu/emu_N100/model_cdm_fold2.pth": "b7a42bff040df080962dd40abca21f0f086c1af3",
+  "emu/emu_N100/model_cdm_fold3.pth": "0a3c3dfabb2469bd0aa4a735bd52d9a3da6837a0",
+  "emu/emu_N100/model_cdm_fold4.pth": "d353e70bc8b6352296defc9216ac6fb3e33123b8",
+  "emu/emu_N100/model_res_fold0.pth": "f0fddabf49665b7683c6b0d376b992a14b827205",
+  "emu/emu_N100/model_res_fold1.pth": "65d916030f4def4511a149c3f641b011862354d1",
+  "emu/emu_N100/model_res_fold2.pth": "fa28bfa29d0a16bf5279d9796d94e3a8d3ceeef2",
+  "emu/emu_N100/model_res_fold3.pth": "216b19f45e189bc9fa0097654c62b3e50c024241",
+  "emu/emu_N100/model_res_fold4.pth": "ee4fc459d8398a944489f2050f7ea9632d094e69",
+  "emu/emu_N100/scaler_cdm.pkl": "010bdc18d05e468d8f29bd0c7fc1bc3b9ef5ac23",
+  "emu/emu_N100/scaler_res.pkl": "9c3c582e3a014e3be3b7f5d14ece725f7ba7e8f4",
+  "emu/lya_corrector_with_patchy.pkl": "a112d8d8455e80b4af727943dc2ac062375a901f",
+  "emu/tgu_interpolator.pkl": "0ad75776476b2e46f41b36257fd1611c801d041d"
+}

@@ -1,0 +1,44 @@
+\section{What ordered density spectroscopy could establish}
+\label{sec:ordering}
+A real, stationary classical density field obeys
+\(S(\mathbf q,\omega)=S(-\mathbf q,-\omega)\), even with arbitrary spatial correlations. This follows by commuting the two density values and using stationarity. The reversal of both arguments matters. A travelling classical wave can put all its power at one temporal frequency for a selected \(\mathbf q\). For the quantum source define the ordered spectrum
+\[
+ S(\mathbf q,\omega)=\int dt\,e^{i\omega t}
+ \langle D_{\mathbf q}(t)D_{-\mathbf q}(0)\rangle,\qquad
+ \mathcal A=S(\mathbf q,\omega)-S(-\mathbf q,-\omega).
+\]
+The symmetrised spectrum averages the same two quantities. For a conjugate drive coupled with a minus sign in the Hamiltonian, the dissipative susceptibility obeys \(2\hbar\chi''=\mathcal A\). An ideal weak two-level detector prepared separately in its upper and lower levels can sample these ordered spectra through downward and upward transition rates, respectively, for the appropriate reciprocal coupling. A single Hermitian standing-wave probe avoids momentum-direction ambiguity. The golden-rule rate is \(g^2|Q_{eg}|^2 S(\pm\omega)/\hbar^2\) for a coupling \(gQX\) to the source observable \(X\). In thermal equilibrium the excitation-to-relaxation ratio is \(e^{-\hbar\omega/(k_{\rm B}T)}\). This extra assumption requires a physical thermal state or independent tests of equilibrium \cite{orderingaguado,orderingclerk}.
+
+For the free number-conserving scalar in the periodic patch, with \(\epsilon_{\mathbf p}=\hbar^2p^2/(2m)\), the bilinear commutator gives exactly
+\[
+ \mathcal A(\mathbf q,\omega)=2\pi\sum_{\mathbf p}
+ (\langle n_{\mathbf p}\rangle-\langle n_{\mathbf p+\mathbf q}\rangle)
+ \delta\!\left(\omega-\frac{\epsilon_{\mathbf p+\mathbf q}-\epsilon_{\mathbf p}}{\hbar}\right).
+\]
+Consequently even perfect quantum ordering leaves the odd spectrum identical in the four-mode minus, plus and dephased states of two particles. At either tested diagonal its line weights are \((-1,0,+1)\) at \(\hbar\omega/E_R=(-4,0,4)\), with the overall Fourier factor \(2\pi\) removed. The entanglement-sensitive difference in that preparation occurs in the even elastic part. More generally a classical linear source can reproduce the entire symmetrised covariance matrix and the entire measured retarded response at once. For externally prescribed test forces \(f_j\), define \(x_i(t)=\eta_i(t)+\sum_j\int_{-\infty}^t\chi_{ij}(t-t')f_j(t')\,dt'\). Choose real Gaussian \(\eta_i\) with the observed symmetrised covariance of the Hermitian probes, which is positive semidefinite by construction. This model applies to unrestricted classical noise and causal response. A physical equilibrium bath with independently known temperature supplies additional constraints. For a single harmonic oscillator, choosing its stationary energy \(\hbar\omega_0(\bar n+1/2)\) reproduces the quantum oscillator's symmetrised position noise. An independently calibrated absorption/emission measurement tests a stronger null than passive timing or a response reconstructed from that noise.
+
+\paragraph{A measured laboratory example.}
+We refitted the eight free-space heterodyne sidebands of a levitated nanoparticle published by Dania et al.\ \cite{orderingdania,orderingdata}. The common-width Lorentzian fits give the following anti-Stokes/Stokes area ratios \(r\). Occupations use \(r/(1-r)\). A second fit frees the two linewidths.
+\begin{center}
+\begin{tabular}{ccccc}
+\hline
+Detuning & \(r\), shared width & \(r\), free widths & \multicolumn{2}{c}{Occupation}\\
+(MHz) &&& our fit & source release\\
+\hline
+0.83 & \(0.638\pm0.013\) & 0.614 & 1.77 & 1.80\\
+0.93 & \(0.636\pm0.023\) & 0.699 & 1.74 & 1.74\\
+1.03 & \(0.496\pm0.035\) & 0.494 & 0.98 & 0.94\\
+1.13 & \(0.359\pm0.085\) & 0.252 & 0.56 & 0.53\\
+\hline
+\end{tabular}
+\end{center}
+These uncertainties describe the released binned spectra, with no common instrument-calibration errors. The authors separately tested the optical transfer function and used free-space collection to avoid cavity-output phase-noise artefacts.
+
+A constructive classical control shows what inference the excess spectra alone permit. At each setting let \(H=(1-i\nu/\gamma)^{-1}\) be a causal response to detuning \(\nu\) from the line centre and \(\gamma\) its half-width. Two independent unit-power classical complex envelopes \(\xi_1,\xi_2\) enter the readout, and an independent force \(F\) has power \(P_F\). Let
+\[
+ y_j=\xi_j+H[F+\lambda(\xi_1-\xi_2)],\qquad
+ P_{1,2}=1+(P_F+2\lambda^2\pm2\lambda)|H|^2 .
+\]
+This follows from \(\mathop{\rm Re}H=|H|^2\). For fitted excess heights \(h_1,h_2\), take \(\lambda=(h_1-h_2)/4\) and \(P_F=(h_1+h_2)/2-2\lambda^2\). All four force powers are positive. This causal readout reproduces both baseline-subtracted fitted profiles at each setting to numerical precision. A more restrictive control with one common dimensional correlation coefficient \(\gamma\lambda\) across all detunings gives \(\chi^2=10.58\) for three degrees of freedom (conditional \(p=0.014\)). Thus the exact construction uses setting-dependent correlations. It leaves the experiment's independent optical calibrations untested. Detector-dependent interference mechanisms of this type have been examined explicitly in optomechanics \cite{orderingborkje}.
+
+For the scalar example with \(mc^2=3\times10^{-20}\) eV and \(v/c=10^{-3}\), the density recoil frequency \(4E_R/h=2mv^2/h=1.45\times10^{-11}\) Hz has a period of about 2184 years. This is a kinetic-energy difference, distinct from the relativistic pressure oscillation at \(2mc^2/h\). A passive astronomical timing residual samples the received phase. Inferring a density commutator would require a calibrated coupling to the same source mode in emission and absorption, independent control of back-action and other baths, and a model transferring dark stress fluctuations to the detector. Published pulsar timing searches for deterministic ultralight-dark-matter signals supply timing residuals and their likelihoods \cite{orderingpta}. They supply neither transition preparation. The laboratory example tests the analysis and its classical controls. It provides no observational evidence about the quantum state of dark matter.

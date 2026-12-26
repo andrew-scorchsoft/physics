@@ -1,0 +1,423 @@
+{
+  "1.2": {
+    "CMASS": [
+      {
+        "omega_over_H_at_formation": 5.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.7119605067058034
+          ]
+        ],
+        "width_H0_inverse": [
+          0.06794451242540284
+        ],
+        "width_Gyr_for_H0_70": [
+          0.9490802250771285
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.6292836990189449
+          ]
+        ],
+        "width_H0_inverse": [
+          0.03376692807976988
+        ],
+        "width_Gyr_for_H0_70": [
+          0.47167199466324233
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 20.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5911962634956762
+          ]
+        ],
+        "width_H0_inverse": [
+          0.016837625954647543
+        ],
+        "width_Gyr_for_H0_70": [
+          0.2351957098573093
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 1.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5980666329562919
+          ]
+        ],
+        "width_H0_inverse": [
+          0.019949844441819336
+        ],
+        "width_Gyr_for_H0_70": [
+          0.27866861027052753
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.7195553872225849
+          ]
+        ],
+        "width_H0_inverse": [
+          0.07091859941033193
+        ],
+        "width_Gyr_for_H0_70": [
+          0.9906236410837486
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_physical_frequency",
+        "zf_inside95": [
+          [
+            0.555,
+            0.6273575621510977
+          ]
+        ],
+        "width_H0_inverse": [
+          0.03292948989094739
+        ],
+        "width_Gyr_for_H0_70": [
+          0.45997427256083645
+        ]
+      }
+    ],
+    "LOWZ": [
+      {
+        "omega_over_H_at_formation": 5.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.4651884057456014
+          ]
+        ],
+        "width_H0_inverse": [
+          0.0875665206377391
+        ],
+        "width_Gyr_for_H0_70": [
+          1.2231694679880356
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.38670791291632656
+          ]
+        ],
+        "width_H0_inverse": [
+          0.043616870080902786
+        ],
+        "width_Gyr_for_H0_70": [
+          0.609260518559055
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 20.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.35047406994220615
+          ]
+        ],
+        "width_H0_inverse": [
+          0.021770741757033345
+        ],
+        "width_Gyr_for_H0_70": [
+          0.30410374214615976
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 1.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.35793891012728873
+          ]
+        ],
+        "width_H0_inverse": [
+          0.026356368691151363
+        ],
+        "width_Gyr_for_H0_70": [
+          0.36815788997054405
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.4627141886692963
+          ]
+        ],
+        "width_H0_inverse": [
+          0.08624727665162286
+        ],
+        "width_Gyr_for_H0_70": [
+          1.2047416607291417
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_physical_frequency",
+        "zf_inside95": [
+          [
+            0.316,
+            0.3850102413582021
+          ]
+        ],
+        "width_H0_inverse": [
+          0.0426161666474286
+        ],
+        "width_Gyr_for_H0_70": [
+          0.5952822323667761
+        ]
+      }
+    ]
+  },
+  "1.8": {
+    "CMASS": [
+      {
+        "omega_over_H_at_formation": 5.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.6227035871657374
+          ]
+        ],
+        "width_H0_inverse": [
+          0.030897960745977376
+        ],
+        "width_Gyr_for_H0_70": [
+          0.431596938331295
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5880868708736046
+          ]
+        ],
+        "width_H0_inverse": [
+          0.015420465194522396
+        ],
+        "width_Gyr_for_H0_70": [
+          0.21540015602701668
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 20.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5713601584066663
+          ]
+        ],
+        "width_H0_inverse": [
+          0.0077034104835086254
+        ],
+        "width_Gyr_for_H0_70": [
+          0.10760478358832716
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 1.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5726905391407525
+          ]
+        ],
+        "width_H0_inverse": [
+          0.008323026600470254
+        ],
+        "width_Gyr_for_H0_70": [
+          0.11625986672536495
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.555,
+            0.6619902707438435
+          ]
+        ],
+        "width_H0_inverse": [
+          0.04769346670036259
+        ],
+        "width_Gyr_for_H0_70": [
+          0.6662042966366948
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_physical_frequency",
+        "zf_inside95": [
+          [
+            0.555,
+            0.5877342291033639
+          ]
+        ],
+        "width_H0_inverse": [
+          0.015259401052293817
+        ],
+        "width_Gyr_for_H0_70": [
+          0.2131503379489786
+        ]
+      }
+    ],
+    "LOWZ": [
+      {
+        "omega_over_H_at_formation": 5.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.4095934833189398
+          ]
+        ],
+        "width_H0_inverse": [
+          0.05689428263959854
+        ],
+        "width_Gyr_for_H0_70": [
+          0.7947255289008986
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.36129261489483105
+          ]
+        ],
+        "width_H0_inverse": [
+          0.02840199946239062
+        ],
+        "width_Gyr_for_H0_70": [
+          0.39673220220692984
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 20.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.33829192649814177
+          ]
+        ],
+        "width_H0_inverse": [
+          0.01419021014385548
+        ],
+        "width_Gyr_for_H0_70": [
+          0.1982153871809503
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 1.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.34127974255676274
+          ]
+        ],
+        "width_H0_inverse": [
+          0.016060666794659055
+        ],
+        "width_Gyr_for_H0_70": [
+          0.22434278666874116
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.0,
+        "frequency_law": "fixed_ratio",
+        "zf_inside95": [
+          [
+            0.316,
+            0.43186802255051976
+          ]
+        ],
+        "width_H0_inverse": [
+          0.06944617126211168
+        ],
+        "width_Gyr_for_H0_70": [
+          0.970056086936428
+        ]
+      },
+      {
+        "omega_over_H_at_formation": 10.0,
+        "damping_ratio": 0.5,
+        "frequency_law": "fixed_physical_frequency",
+        "zf_inside95": [
+          [
+            0.316,
+            0.3606362207352213
+          ]
+        ],
+        "width_H0_inverse": [
+          0.02800232999080387
+        ],
+        "width_Gyr_for_H0_70": [
+          0.39114943505606586
+        ]
+      }
+    ]
+  },
+  "max_com_relative_error": 8.162004405676271e-11
+}

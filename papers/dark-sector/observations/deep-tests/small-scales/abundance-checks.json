@@ -1,0 +1,8 @@
+{
+  "z": 5.9,
+  "hff_published_to_branch_shell_volume_density_factor": 0.9442764555414956,
+  "hff_published_to_branch_shell_Muv_shift": -0.04721507441221697,
+  "table3_finite_window_minus19_to_minus14_Mpc3": 0.15625,
+  "table2_fiducial_same_window_Mpc3": 0.1462186887445147,
+  "camb_table_downsample_2x_relative_change": -1.0819154463437286e-06
+}

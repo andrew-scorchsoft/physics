@@ -1,0 +1,61 @@
+{
+  "n_data": 13,
+  "redshifts": [
+    0.295,
+    0.51,
+    0.706,
+    0.934,
+    1.321,
+    1.484,
+    2.33
+  ],
+  "omega_m": 0.2974618195058567,
+  "delta_chi2_one_interval": [
+    0.28898463357806686,
+    0.3062199331316966
+  ],
+  "scale": 29.524633413120316,
+  "rd_h_Mpc": 101.53977318030867,
+  "chi2": 10.271041002565006,
+  "nominal_dof": 11,
+  "designer_at_best_fit": [
+    {
+      "initial_radius": 1.2,
+      "phase_over_reference_today": 0.42778673405379214,
+      "mass_today_over_mass_at_highest_z": 0.5682870626634468,
+      "chi2": 10.27104100222372,
+      "scale": 29.5246334131249,
+      "delta_chi2": -3.412861104834519e-10,
+      "max_fractional_distance_observable_error": 2.3350210653916292e-12
+    },
+    {
+      "initial_radius": 1.8,
+      "phase_over_reference_today": 0.31260328157434436,
+      "mass_today_over_mass_at_highest_z": 0.6234121684169269,
+      "chi2": 10.27104100204787,
+      "scale": 29.524633413124622,
+      "delta_chi2": -5.171365557998797e-10,
+      "max_fractional_distance_observable_error": 3.1947777756613505e-12
+    }
+  ],
+  "designer_as_in_v10": [
+    {
+      "initial_radius": 1.2,
+      "phase_over_reference_today": 0.42718561017108825,
+      "mass_today_over_mass_at_highest_z": 0.567556776389371,
+      "chi2": 10.35700142080913,
+      "scale": 29.582731087948204,
+      "delta_chi2": -3.3092995010974846e-10,
+      "max_fractional_distance_observable_error": 2.1607160505254797e-12
+    },
+    {
+      "initial_radius": 1.8,
+      "phase_over_reference_today": 0.3122514099203519,
+      "mass_today_over_mass_at_highest_z": 0.6227813017766447,
+      "chi2": 10.357001420655326,
+      "scale": 29.58273108794871,
+      "delta_chi2": -4.847340306923797e-10,
+      "max_fractional_distance_observable_error": 2.921218822393712e-12
+    }
+  ]
+}

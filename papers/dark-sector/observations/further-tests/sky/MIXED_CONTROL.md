@@ -1,0 +1,3 @@
+# Soft-response sensitivity, fixed before reading Planck statistic outputs
+
+Use a half-width of 570 μK for a soft sign response q(T)=clip(T/epsilon,-1,1), for the restored residual and pure dipole of each pipeline. This scale is the stated monopole uncertainty in Dale et al. Table 1; uniform pixel error here is an explicit sensitivity choice, not a reconstruction of all of their per-pixel errors. The algebra q_i q_j follows exactly from their equations (3)–(6). The primary/common and pair-conditioned statistics follow from the same geometry and mask. This endpoint asks whether the false positive requires a discontinuous sign rule. No tuning of epsilon or pipelines.

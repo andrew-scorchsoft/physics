@@ -1,0 +1,23 @@
+# Searching for a dark-sector signature
+
+[The PDF](../notes/dark-sector-evidence-survey.pdf) is a five-page research note accompanying Andrew Ward's v10 paper. The folders contain the analysis inputs or pinned retrieval instructions, runnable scripts, numerical outputs and survey-specific limitations. These pilots use different levels of data and assumptions. They do not form a joint likelihood or a discovery test.
+
+| Folder | What was processed | How to reproduce |
+| --- | --- | --- |
+| witness | Nine-year WMAP Q and V sky maps and masks, a deterministic dipole control, a two-qubit state example, and Delft Bell-trial events | See witness/README.md. In that folder run `python prepare_sky.py .` once to create the WMAP arrays, then run sky_audit.py and sky_holdout.py, run state_witness.py, and run python delft.py. The original NASA FITS products can optionally be verified and used to regenerate the compact arrays. |
+| planck | Official binned TT (R3.01), TE and EE (R3.02) point estimates | Run python planck/check_spectra.py. The script intersects the published effective bin centres before building a classical covariance per matched bin. It does not fit a physical transfer function, optimise across cosmologies or use a likelihood for parameters. |
+| distortions | 43-channel COBE/FIRAS monopole residual and published frequency covariance | Run python distortions/firas.py. Parameters in the output labelled mu_times_1e6 or y_times_1e6 are in millionths. One single foreground extraction is used; alternative foreground choices and full instrument-systematics modelling are outside this calculation. |
+| dynamics | ACT/Planck lensing and BOSS velocities, plus six DESI bins with HSC and KiDS imaging | See dynamics/EG_README.md and run python dynamics/eg_pilot.py. The first curves are digitised vector posterior summaries. The independent dataset supplies marginal uncertainties. |
+| supernova | 1,590 Pantheon+ light curves, statistical and systematic covariance; previous DESI-trained templates | See supernova/SUPERNOVA.md. The analysis fetches and verifies the original measurement files. |
+| primordial | Original isocurvature posteriors from three public ACT DR6.02 release archives | See primordial/README.md. Run `python analyse_cdi.py --from-archives` once to rebuild the compact samples from the original archives. Subsequent runs use the local samples offline. These are reanalyses of public chains. |
+| timing | Times and formal arrival-time uncertainties from seven InPTA DR2 J1909−3744 files, alongside dedicated published searches | See timing/timing_readme.md. Run python timing/timing_test.py. This is a sensitivity calculation for one pulsar at the benchmark masses. |
+| structure | 48 measured Lyman-alpha flux-power points, simulation emulator, released confidence construction | See structure/README.md. Download the pinned upstream release for a new fit. The numerical results from the original run, including random starting points and per-redshift controls, are included. |
+
+## Additional primary inputs
+
+Planck 2018 [official product index](https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/) links the three binned spectra. The temperature-only bins have a slightly different high-multipole endpoint. We matched all common centres exactly (65).
+The [FIRAS archive](https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_spect.html) supplies the released spectral residual, uncertainties and Galactic template. The Toeplitz correlation vector is from section 3.3 of [Fixsen et al.](https://arxiv.org/abs/astro-ph/9605054). The code uses the residual-intensity column. It profiles out a temperature shift and Galactic-template amplitude. The combined fit has 39 nominal degrees of freedom.
+
+In the WMAP test the mask can select different rotations for each directional pair. With each sign available jointly, the standard CHSH expression has magnitude two for every quadruple. The selection issue is related to the overlap argument of [Larsson and Gill (2004)](https://doi.org/10.1209/epl/i2004-10124-7). The positive laboratory control uses the original [Delft data](https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31). No WMAP analysis here recreates every choice in the published cosmic Bell paper. The two-point and Bell calculations do not imply that the primordial state was classical.
+
+Run python plot_survey.py to reproduce the two figures printed in the note. Run tectonic survey.tex or latexmk -pdf survey.tex in the top directory to typeset it. Standard Python requirements are numpy, scipy and matplotlib. The sky audits also require astropy and astropy-healpix. Individual folders specify their dependencies and tested versions.

@@ -1,0 +1,5 @@
+n 2 a 0.2 ClaimA -2.5 step chi -1.1111111111111112 step det -0.8333333333333334 RN -0.6988097118757931
+   neg min ln(delta/d)/a =-7.3435 | refined grid: -7.3432 neg 1 F 0.6000 det 0.4875
+   neg min ln(delta/d)/a =-2.5361 | refined grid: -2.5348 neg 1 F 0.6000 det 0.4875
+   F min ln(delta/d)/a =-8.7830 | refined grid: -8.7785 neg 1 F 0.6000 det 0.4875
+   F min ln(delta/d)/a =-51.2919 | refined grid: -51.2925 neg 1 F 0.6000 det 0.4875

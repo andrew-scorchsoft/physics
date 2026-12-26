@@ -1,0 +1,71 @@
+\section{Which response can witness entanglement?}\label{sec:cavity-witness}
+
+A putative entanglement origin for a field must specify which microscopic probe couples to that field. Here a stationary, interacting two-mode model lets us change the entanglement while holding the Hamiltonian and local states fixed. The calculation is a controlled laboratory analogue. The final paragraph tests a state witness on published mechanical-resonator tomography.
+
+\paragraph{A positive information metric with an invisible direction of response.}
+Consider two boson modes, with occupation operators \(n_A,n_B\), and a dispersive interaction
+\[
+ H=\hbar\omega(n_A+n_B)+\hbar\kappa n_A n_B,\qquad \omega,\kappa>0 .
+\]
+Both coefficients are angular frequencies. Number-resolved cross-Kerr interactions have been realised in coupled microwave cavities \cite{crosskerr}. Write \(u=|N,0\rangle,w=|0,N\rangle\) and
+\[
+ \rho_v=\tfrac12\bigl(|u\rangle\langle u|+|w\rangle\langle w|
+      +v|u\rangle\langle w|+v^*|w\rangle\langle u|\bigr),
+ \qquad |v|\leq1 .
+\]
+The two kets have the same energy. Every state in this family is stationary and has the same reduced state at each site, an equal mixture of \(0\) and \(N\) quanta. The dephased state \(\rho_0\) is separable. Partial transposition places \(v/2\) in the \(\{|0,0\rangle,|N,N\rangle\}\) block with vanishing diagonal, so every \(v\ne0\) gives negativity \(|v|/2\) \cite{peres}. Quantum relative entropy nevertheless varies smoothly:
+\[
+ D(\rho_v\Vert\rho_0)=\tfrac12[(1+|v|)\log(1+|v|)+(1-|v|)\log(1-|v|)]
+ =\tfrac12|v|^2+O(|v|^4).
+\]
+Thus its Hessian at \(v=0\) is the identity in the real and imaginary coherence coordinates. The full local relative-entropy metric is also explicit. Since the density matrix is affine in these Cartesian coordinates, the Hessian of \({\rm Tr}\,\rho\log\rho\) gives the metric throughout the open disk. Writing \(v=r e^{i\phi}\), one obtains
+\[
+ ds_{\rm info}^2=\frac{dr^2}{1-r^2}+r\,{\rm arctanh}(r)\,d\phi^2,\qquad
+ s_r=\arcsin r .
+\]
+Here \(s_r\) is dimensionless radial distance and \(\phi\) has period \(2\pi\). This is an explicit two-dimensional information geometry with circular orbits. Its orbit radius \(\sqrt{\sin(s_r)\,{\rm arctanh}(\sin s_r)}\) has no dynamics until a microscopic Hamiltonian and probes are specified.
+
+For \(N\geq2\), \emph{all} ordered two-time correlations of probes linear in \(a_j,a_j^\dagger\) are independent of \(v\). Since \(H\) is diagonal in occupation, time evolution of one such insertion preserves its single-occupation selection rule. Two insertions can bridge at most two single-quantum steps. The off-diagonal matrix element distinguishing \(\rho_v\) from \(\rho_0\) instead spans \(2N\) steps. The argument extends to every ordered product of fewer than \(2N\) elementary insertions, with arbitrary sites, quadratures and times. Thus for each finite measurement order one can choose an allowed \(N\) for which an entangled state and a separable state are indistinguishable at that order. This statement uses the diagonal Hamiltonian and the specified elementary probes. At second order it includes both commutator response and symmetrised noise. For \(X_A=(a_A+a_A^\dagger)/\sqrt{2}\), for example,
+\[
+ \hbar\chi_{AA}^{XX}(t)=\tfrac12\Theta(t)
+  [\sin(\omega t)+\sin((\omega+N\kappa)t)] .
+\]
+Here \(\chi_{AB}(t)=(i/\hbar)\Theta(t)\langle[A(t),B(0)]\rangle\) corresponds to a perturbation \(-h_B(t)B\), with \(h_B\) an energy \cite{kubo}. The mode frequencies \emph{and} residues in this response coincide between the entangled and dephased states. The states are non-Gaussian. For a trusted two-mode Gaussian state, its full equal-time covariance determines separability through partial transposition \cite{simon}. A covariance-only inference for a generic number-state superposition lacks that premise.
+
+\paragraph{A pair probe and a separable counterfeit.}
+Set \(N=2\) and \(Q_j=a_j^2+a_j^{\dagger2}\). These are dimensionless observables. A weak source driving \(Q_B\) measures a response linear in source strength, although its kernel is fourth order in the elementary oscillator operators. For real \(v\),
+\begin{equation}
+ \hbar\chi_{AB}^{QQ}(t)=2v\,\Theta(t)
+ \{\sin[(2\omega+4\kappa)t]-\sin(2\omega t)\}.
+ \label{eq:pair-kerr}
+\end{equation}
+The two contributions pass through \(|2,2\rangle\) and \(|0,0\rangle\), respectively. For complex \(v\), replace \(v\) in the sine combination by \({\rm Re}\,v\) and add \(2\,{\rm Im}\,v\,\Theta(t)\{\cos(2\omega t)-\cos[(2\omega+4\kappa)t]\}\) to the right side. Both frequencies are set by \(H\). The amplitude carries the coherence. The time kernel has units of inverse action; its Fourier transform has units of inverse energy. For the illustrative choices \(\omega/(2\pi)=1\) MHz and \(\kappa/(2\pi)=0.05\) MHz, the doublet frequencies are 2.0 and 2.2 MHz. At \(1.25\,\mu{\rm s}\), \(\hbar\chi_{AB}^{QQ}=-2\) for \(v=1\) and zero for \(\rho_0\). Switching off \(\kappa\) makes the two paths cancel even in the pure entangled state.
+
+A stationary separable control reproduces the \emph{entire} pair cross-response of \(\rho_{1/2}\). Average the product \(|\psi_\phi\rangle_A|\psi_\phi\rangle_B\) over a uniform shared phase, with \(|\psi_\phi\rangle=(|0\rangle+e^{i\phi}|2\rangle)/\sqrt2\). The result has the same local density matrices and the same coherence \(c=\langle2,0|\rho|0,2\rangle=1/4\) as \(\rho_{1/2}\). Its four diagonal populations \(P_{00},P_{20},P_{02},P_{22}\) all equal \(1/4\). Diagonal populations contribute zero to this cross-commutator. Equation~\eqref{eq:pair-kerr} consequently gives identical traces, despite negativities \(0\) and \(1/4\). Direct Fock-space evaluation over 101 times reproduced the analytic kernels within \(9\times10^{-16}\) in units of \(\hbar\chi\) and found zero discrepancy for all 16 ordered elementary quadrature pairs in the entangled versus dephased comparison.
+
+\paragraph{Completing the witness with joint occupations.}
+For any separable two-mode state, positivity under partial transpose implies
+\[
+ |c|^2\leq P_{00}P_{NN},\qquad c=\langle N,0|\rho|0,N\rangle .
+\]
+A violation is a sufficient witness even with leakage into other states. It follows from a single principal minor; related mode-moment witnesses also exist \cite{hz}. Defining negativity as the sum of the absolute values of the negative eigenvalues of the partial transpose, this minor provides a lower bound
+\[
+ {\cal N}\geq \max\!\left\{0,\,
+ [\sqrt{(P_{00}-P_{NN})^2+4|c|^2}-P_{00}-P_{NN}]/2\right\}.
+\]
+In the ideal model, calibrated pair spectroscopy and occupation readout suffice if the spectral signal can be attributed to the stated coherence. With arbitrary leakage, tomography or separate estimates of nuisance coherences are needed to extract \(c\) from the spectrum.
+
+We evaluated this minor on the source workbook of Chou et al. \cite{chou}, who reconstructed states of two surface-acoustic-wave resonators. The relevant sheets give magnitudes and diagonal populations; the test requires no element phases.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\hline
+Source and state & \(P_{00}\)& \(P_{NN}\)& \(|c|\)& minor & \({\cal N}\) lower bound\\
+\hline
+Fig.~3e, \(N=1\) & .23155 & .00000 & .38049 & \(-.14477\) & .28194\\
+Fig.~4e, \(N=2\) & .29496 & .00098 & .27347 & \(-.07450\) & .16250\\
+\hline
+\end{tabular}
+\end{center}
+For the two-phonon reconstruction, separability would permit \(|c|\leq0.01696\) at those populations. The minor remains negative if all three entries have worst-case absolute errors smaller than \(0.08838\), obtained by imposing \((|c|-\delta)^2>(P_{00}+\delta)(P_{NN}+\delta)\). This is a deterministic margin for the released central reconstruction, not an experimental confidence level. The source sheet provides no joint sampling distribution for these entries. This calculation uses the authors' reconstructed state, not their raw tomography shots. Their experiment measured the state witness; the specific retarded doublet above remains a prediction for the prescribed Hamiltonian.
+
+The inference about cosmology is limited and precise. A positive relative-entropy Hessian can coexist with complete insensitivity of an entire set of dynamic two-point functions to an entangling coherence. To apply a positive witness to a gravitational setting one needs an operational subsystem split, a physically calibrated metric or matter probe, a prediction for its higher correlations, and a separable bound valid for the same observables and dynamics. This two-mode calculation supplies no map from those operators to cosmological perturbations.

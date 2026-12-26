@@ -1,0 +1,67 @@
+\section{An exact separability boundary from four density powers}
+\label{sec:density-frontier}
+A pair of densities at distinct spatial wavevectors can reveal coherence, but fluctuating particle numbers allow separable sources to imitate a deficit. Two additional wavevectors resolve this ambiguity on a certified input support. Assume that only four plane-wave modes \(x_\pm=\pm k\hat{\mathbf x}\) and \(y_\pm=\pm k\hat{\mathbf y}\) of the nonrelativistic scalar may initially contain particles. Off-shell modes remain available to the density operator during recoil. The entanglement partition is the two \(x\) modes versus the two \(y\) modes. Allow arbitrary mixed states, particle-number fluctuations, classical source correlations, and local number coherences, with finite second number moments. Use the full unnormalised power \(S(q)=\langle D_qD_{-q}\rangle\), including the self term and any coherent mean. Earlier structure-factor and moment witnesses motivate this approach \cite{frontierkrammer,frontierhz}.
+
+Set \(n=\langle N\rangle,\ C=\langle N_X N_Y\rangle,\ B_i=a_{i+}a_{i-}\) and \(\bar S=[S(k_y-k_x)+S(k_y+k_x)]/2\), where \(k_x,k_y\) denote vectors. Normal ordering gives
+\[
+ \bar S=n+C/2+2\,{\rm Re}\langle B_X^\dagger B_Y\rangle,\qquad
+ S(2k_i)=n+\langle n_{i+}n_{i-}\rangle .
+\]
+Consequently
+\[
+ U={\langle N^2\rangle\over2}-2\{S(2k_x)+S(2k_y)-2n\}
+  =C+\tfrac12\sum_{i=X,Y}\langle(n_{i+}-n_{i-})^2\rangle\ge C.
+\]
+All four powers and both total-count moments commute at equal time. A position-resolved counting image measures \(D_q=\sum_j e^{-i q\cdot r_j}\) and \(N\) in each trial. Independent group-number measurements, when available, give \(C=(\langle N^2-N_X^2-N_Y^2\rangle)/2\) directly.
+
+\paragraph{Tight boundary.}
+For an \(X|Y\)-separable state, either choice \(z=C\) or \(z=U\) satisfies
+\begin{equation}
+ \boxed{\bar S\ge F(n,z)\equiv
+ \max\left\{ {n\over2},\
+ n+{z-\sqrt{z(z+2n+4)}\over2}\right\}.}
+ \label{eq:density-frontier}
+\end{equation}
+To prove this, let \(x=\langle N_X\rangle,\ y=\langle N_Y\rangle\) in one product component. Cauchy--Schwarz bounds \(|\langle B_X\rangle|^2\) by each of \(\langle n_{x+}\rangle(\langle n_{x-}\rangle+1)\) and its sign exchange. Their average is at most \(x(x+2)/4\). The analogous result holds for \(Y\). The product bound is \(4|\langle B_X^\dagger B_Y\rangle|\le\sqrt{xy(x+2)(y+2)}\). Cauchy--Schwarz over mixture weights then gives \(4|\langle B_X^\dagger B_Y\rangle|\le\sqrt{C(C+2n+4)}\). Within each product component \(4xy\le(x+y)^2\) also implies \(\bar S\ge(x+y)/2\); mixing gives the first branch. \(F(n,z)\) decreases until \(z=n^2/4\) and is constant thereafter, so \(U\ge C\) gives the screen-only version.
+
+Every point on this lower boundary is realised. If \(0\le z\le n^2/4\), take a product of two local two-mode squeezed vacua with opposite pair phases and distinct mean group populations \(x,y\) solving \(x+y=n,\ xy=z\). Each local state has \(|\langle B\rangle|=\sqrt{x(x+2)}/2\) for mean \(x\). If \(z>n^2/4\), mix vacuum with a product having \(x=y=2z/n\), assigning the latter probability \(n^2/(4z)\). Both constructions have \(U=C=z\); averaging over the global number phase preserves their moments and separability. Thus a stronger lower bound from \(n,z\) alone would exclude physical separable states. The plateau at \(n/2\) is also the unconditional quantum recoil floor on this support: averaging opposite kicks leaves \(n/2\) of the power in mutually orthogonal, initially empty recoil modes, in addition to nonnegative within-shell power.
+
+\paragraph{Loss and finite precision.}
+For \(\lvert\Psi_K\rangle\propto(B_X^\dagger-B_Y^\dagger)^K\lvert0\rangle\), write \(N_0=2K\) and \(C_0=2K(K-1)/3\). The alternating equal-magnitude amplitudes give \(\bar S=N_0/2,\ U=C_0\). Independent uniform single-particle survival of probability \(\eta\) gives the observed moments
+\[
+ n'=\eta N_0,\quad C'=\eta^2C_0,\quad
+ U'=\eta^2 C_0+\tfrac12\eta(1-\eta)N_0,\quad
+ \bar S'=\eta N_0-\tfrac12\eta^2N_0 .
+\]
+These formulas apply to all trials, including empty images. For \(K=1\) the four density powers witness entanglement when \(\eta>1/\sqrt2\). With a separate measurement of \(C'=0\), any positive efficiency gives a strict ideal violation. For \(K=2,8,25\) the screen-only thresholds are \(0.7890,0.9359,0.9797\). At unit efficiency the absolute margin tends to \(1/2\) as \(K\) increases while \(\bar S=K\); occupation suppresses the fractional contrast. Unknown spatially varying selection or a background altering these powers requires an independent measurement model.
+
+Data analysis can fix a single linear witness before looking at the data. For any \(\lambda>0\), a positive partial transpose (PPT) across \(X|Y\) requires
+\[
+ W_\lambda=\bar S-\left(1-\frac1{2\lambda}\right)n+
+ {(\lambda-1)^2\over4\lambda}\,U+{1\over\lambda}\ge0 .
+\]
+Indeed let \(F_{ij}=a_{xi}a_{yj}\), \(H_{ij}=a^\dagger_{x,-i}a^\dagger_{y,-j}\) for \(i,j=\pm\). On the input support the tagged witness (using \(C\)) is exactly the expectation of \(Q_\lambda^{T_Y}\), with partial transpose in the number basis and
+\[
+ Q_\lambda={1\over4}\sum_{i,j}
+  (\sqrt{\lambda} F_{ij}+H_{ij}/\sqrt{\lambda})^\dagger
+  (\sqrt{\lambda} F_{ij}+H_{ij}/\sqrt{\lambda})\ge0 .
+\]
+Using \(U\) adds a nonnegative sum of number-imbalance squares. Optimising over \(\lambda\) gives the curved branch in Eq.~\eqref{eq:density-frontier}; hence a violation certifies a negative partial transpose. This is a decomposable moment witness in the sense of the PPT moment criteria \cite{frontierppt}. In the ideal two-particle target the relative-position density is proportional to \((\cos k\Delta x-\cos k\Delta y)^2\). At \(\lambda=4\), exact integration gives \(\langle W_4\rangle=-1/2,\ {\rm Var}(W_4)=419/64\) per independent image. Thus 655 images correspond to five standard errors at the expected target mean. With at most two particles in every trial, the per-image range is \([-39/8,49/8]\). For independent images, observing a mean at most \(-1/2\) after 3646 trials bounds its one-sided separable probability below \(2.87\times10^{-7}\) by Hoeffding's inequality. These are design calculations. For \(\eta=0.9\) and \(0.8\), weights optimised on the theoretical target give five-standard-error counts of 1691 and 8265, respectively.
+
+\paragraph{Support and gravitational transfer.}
+An independently measured leakage probability \(\epsilon\) can bound support errors. Project onto vacuum in all exterior modes and normalise the result. If that projection is separable under the null and the complete ensemble has \(N\le2\), its trace distance from the input is at most \(\sqrt{\epsilon}\), by applying the projection to a purification. The range above then allows a shift of at most \(11\sqrt{\epsilon}\) in \(\langle W_4\rangle\). An ideal measured value of \(-1/2\) tolerates \(\epsilon<1/484\), with a smaller allowance when statistical errors are included. For unbounded \(N\) the same range cannot be used without controlling number-weighted tails. Position data alone cannot certify the four-mode input. A phase depending on the particles' relative position changes their momentum support while preserving the entire position distribution. The same distribution admits a classical point-process description if the quantum-mode restriction is dropped.
+
+\paragraph{Can density response independently certify support?}
+In the free periodic box the dissipative density response supplies a second route to a bound on leakage. Use lattice units of \(k\), and let \(g_d(s)=\sum_{p:\,p\cdot d=s}\langle n_p\rangle\) for an integer vector \(d\). The reciprocal density commutator gives a signed integrated line weight
+\[
+ L_d(s)=g_d(s)-g_d(s+|d|^2),\qquad
+ \hbar\omega/E_R=2s+|d|^2,\quad E_R=\hbar^2 k^2/(2m),
+\]
+with the Fourier factor \(2\pi\) divided out. The formula follows by applying the one-body kinetic-energy difference to every recoil and shifting the momentum summation index in the commutator. The shell consists exactly of integer momenta satisfying \(p_x+p_y=\pm1,\ p_x-p_y=\pm1,\ p_z=0\). For each \(d=(1,\pm1,0)\) define \(T_d=L_d(1)+L_{-d}(1)\), using the line at \(4E_R\) in both directions. It equals \(g_d(1)+g_d(-1)-g_d(3)-g_d(-3)\) and thus lower-bounds the occupation satisfying the corresponding condition. For \(z=(0,0,1)\) define \(T_z=[L_z(0)+L_{-z}(0)]/2\), measured at \(E_R\); it is \(g_z(0)-[g_z(1)+g_z(-1)]/2\). The union bound gives
+\[
+ \Pr(N_{\rm out}>0)\le\langle N_{\rm out}\rangle
+ \le 3n-T_{(1,1,0)}-T_{(1,-1,0)}-T_z .
+\]
+This finite-frequency bound makes no assumption that unmeasured high-momentum tails vanish. On the exact shell its right-hand side is zero, including for unequal populations. The reconstruction tests support within the stated free dynamics. It requires calibrated retarded response to controlled probes and sufficiently resolved lines, beyond the passive position images. For \(n=2\) and the leakage tolerance above, the combined error on an ideal sum of six must be below \(1/484\), including the uncertainty on \(3n\). Bragg spectroscopy resolving an atomic momentum distribution provides a laboratory precedent \cite{frontierbragg}. At the illustrative dark-matter mass and speed, \(4E_R/h\) and \(E_R/h\) correspond to periods of about 2184 and 8737 years.
+
+A matter-wave experiment could calibrate support by time of flight on separately prepared samples and record the four powers in situ. Bragg-controlled four-mode atom-pair interferometry provides a relevant experimental precedent \cite{frontieratoms}. A gravitational implementation additionally needs four calibrated longitudinal tidal powers from the same ensemble, the patch mass and its second moment, the particle mass, windows and contamination, a justified coupling to stress fluctuations, and independent support information. In the periodic weak-field model a unit difference of \(\bar S\) corresponds to a tidal power difference \((4\pi Gm/V)^2\). At \(mc^2=3\times10^{-20}\) eV, \(v=10^{-3}c\), and one de Broglie wavelength per box edge, this is about \(4.0\times10^{-229}\ {\rm s}^{-4}\). No astronomical measurement in this work provides these inputs. The result is a state-dependent witness within a specified quantum model, distinct from a local Bell test.

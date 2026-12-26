@@ -1,0 +1,71 @@
+{
+  "Planck_TT_input_sha256": "ed2b8b51b033e668e661f6cf4eb7705f15bcaf358189dfc4a4481cc7020130cd",
+  "Planck_TT_peak_bin_centres": [
+    225.164945,
+    524.78532,
+    824.681596
+  ],
+  "Planck_TT_successive_bin_peak_spacings": [
+    299.62037499999997,
+    299.89627600000006
+  ],
+  "z_match": 3,
+  "match_U_Uprime_Usecond": [
+    2.111171212068487,
+    2.6510540282193866,
+    116.8877240572816
+  ],
+  "quadratic_global_U_min": 2.0811078007170343,
+  "max_relative_H_formulation_difference": 1.858513343222512e-13,
+  "original_designer_z_total_effective_dust_equals_radiation": 3414.926796361579,
+  "original_designer_z_particle_phase_plus_baryons_equals_radiation": 3370.547034718099,
+  "conventional_recombination_reference": {
+    "z_at_Hydrogen_tau1_from_z20": 1090.4290792314498,
+    "z_at_largest_sampled_conformal_visibility": 1089.7828992188793,
+    "visibility_peaks_at_grid_boundary": false,
+    "transmission_from_z500_to20": 0.9904066149061352,
+    "transmission_from_z200_to20": 0.9983463364253967
+  },
+  "quadratic_recombination_diagnostic": {
+    "z_at_Hydrogen_tau1_from_z20": 2445.0294302728366,
+    "z_at_largest_sampled_conformal_visibility": 6000.000000000005,
+    "visibility_peaks_at_grid_boundary": true,
+    "transmission_from_z500_to20": 0.9807936924251003,
+    "transmission_from_z200_to20": 0.9934535092247668
+  },
+  "conservative_z500_transmission_with_all_helium_double_ionised": 0.5773205443247368,
+  "three_level_hydrogen_sensitivity_F1": {
+    "z_at_Hydrogen_tau1_from_z20": 2429.5315837080816,
+    "z_at_largest_sampled_conformal_visibility": 6000.000000000005,
+    "visibility_peaks_at_grid_boundary": true,
+    "transmission_from_z500_to20": 0.9782757964390352,
+    "transmission_from_z200_to20": 0.9925599896413203
+  },
+  "three_level_hydrogen_sensitivity_start_z2000": {
+    "z_at_Hydrogen_tau1_from_z20": 2445.038820061357,
+    "z_at_largest_sampled_conformal_visibility": 6000.000000000005,
+    "visibility_peaks_at_grid_boundary": true,
+    "transmission_from_z500_to20": 0.9807936924251031,
+    "transmission_from_z200_to20": 0.9934535092247633
+  },
+  "c_light_horizon_upper_bounds": {
+    "at_or_before_z200": {
+      "max_100theta_lightspeed": 0.350734514059449,
+      "max_100theta_half_radiation_Hfloor": 0.3589843966037067,
+      "early_light_tail_max_Mpc": 2.4691407786130957
+    },
+    "at_or_before_z500": {
+      "max_100theta_lightspeed": 0.0728457507203465,
+      "max_100theta_half_radiation_Hfloor": 0.08107278789462241,
+      "early_light_tail_max_Mpc": 2.4691407786130957
+    },
+    "at_or_before_z1089": {
+      "max_100theta_lightspeed": 0.030728437145479195,
+      "max_100theta_half_radiation_Hfloor": 0.03895201183498353,
+      "early_light_tail_max_Mpc": 2.4691407786130957
+    }
+  },
+  "exact_reference_rough_hydrogen_control_100theta": 1.0409734462600717,
+  "model_baryon_physical_density": 0.022259524000000003,
+  "model_baryon_offset_LUNA_sigma": -0.19576666666665665
+}

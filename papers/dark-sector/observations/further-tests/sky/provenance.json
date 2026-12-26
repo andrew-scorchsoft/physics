@@ -1,0 +1,30 @@
+{
+  "nilc": {
+    "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/maps/component-maps/cmb/COM_CMB_IQU-nilc_2048_R3.00_full.fits",
+    "fields": [
+      "I_STOKES",
+      "TMASK"
+    ],
+    "offset": 8640,
+    "original_nside": 2048,
+    "pixels_per_chunk": 262144,
+    "input_data_bytes": 1610612736,
+    "sha256_of_ordered_binary_chunk_hashes": "7c5247ed830c7b75ec02d28e981940c72c1472ef971df66c33e1d2c5df974512",
+    "derived_I_little_f8_sha256": "eeebe44b3c4c55088949b700c72e6cbf3b155add203494835f6e7a9ea5edeb06",
+    "derived_mask_little_f8_sha256": "9017d87027ef3a180c63da6c1e55030eab9b4f69b81852bd4247617a9e682b32"
+  },
+  "commander": {
+    "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/maps/component-maps/cmb/COM_CMB_IQU-commander_2048_R3.00_full.fits",
+    "fields": [
+      "I_STOKES",
+      "TMASK"
+    ],
+    "offset": 8640,
+    "original_nside": 2048,
+    "pixels_per_chunk": 262144,
+    "input_data_bytes": 1610612736,
+    "sha256_of_ordered_binary_chunk_hashes": "6eda3a4cfc36212b98d7983512dbd962bd3b9d876fb4eff6d7497b4710aa08fc",
+    "derived_I_little_f8_sha256": "9f41008df027570c9f90d56b41eb233b942bc0dd44aca8a89089651c45c5ae68",
+    "derived_mask_little_f8_sha256": "2431aac0408d45098ebf9185f7ccebca9dc102a6cafab853d15e9b8065cd75d5"
+  }
+}

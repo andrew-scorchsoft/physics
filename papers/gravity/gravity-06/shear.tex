@@ -1,0 +1,275 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Two shear readings bound horizon area and charge contribution},pdfauthor={Andrew Ward},pdfsubject={Stable charged planar black branes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 06B}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+
+\newcommand{\op}{\mathcal L}
+\newcommand{\Sop}{\mathsf H}
+\newcommand{\J}{\mathcal J}
+\newcommand{\vb}{v_{\mathrm B}}
+\newcommand{\vv}{\vb^2}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 06B\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{29}{34}\selectfont\color{ink}
+Two shear readings bound\\horizon area and charge\\contribution\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A comparison for stable charged planar black branes\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+{\small 26 December 2026\enspace $\cdot$ \enspace Working paper for independent review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\sub{Question}
+How closely can stable charged states approach the geometric area ceiling of Mohsenvand~\cite{camera}, Eq.~(143)? Fix the mass scale and two nondegenerate optimised shear readings. For a specified Einstein--Maxwell system with neutral scalar fields we obtain a strict separation from that ceiling. One comparison curve gives both an upper bound on area and a lower bound on the ratio of the electrical and thermal terms in the enthalpy.
+
+\sub{An illustration}
+For the mock readings of Figure 53 of~\cite{camera}, the geometric ceiling is about $77.56\%$ of the reference area. Our comparison requires
+\[
+ \boxed{\mathcal R<0.75398145\ \text{ and }\ \mu\rho/(T s_{\rm th})>0.09595009}
+\]
+with limits displayed to eight decimal places. The exact inequalities use the fitted parameters on page 4. A numerical example on page 7 is stable to every homogeneous scalar disturbance, matches both readings and has $\mathcal R\simeq0.7345$. If that calculation is right, the best possible ceiling for this class lies between those two values.
+
+\tagline{\textbf{How to check the claim.} Page 2 defines the calibration. Page 3 states the stability input. Pages 4--5 give the comparison proof. Page 6 reproduces the numerical test. Page 7 gives the stable example.}
+
+\vfill
+{\footnotesize This note isolates and develops Eq.~(18) of Gravity 05. This revision adds Section 6 and gives each quantity its own symbol. AI systems assisted with the derivation, checks and writing. No independent peer review or priority claim.\par}
+
+\newpage
+\linespread{1.08}\selectfont
+\section{What the two experiments specify}
+\tight
+Use a smooth, static, electrically charged or neutral, nonextremal planar AdS$_4$ exterior of two-derivative Einstein gravity with canonical neutral scalars and a positive Maxwell coupling $Z(\phi)$. In units with AdS radius one, use inward optical coordinate $z$ and inverse area radius $b$,
+\[
+ \D s^2=b^{-2}[f(-\D t^2+\D z^2)+\D\mathbf r_2^2],\quad
+ b_z=qf,\quad C=-(\log f)_z/b^2 .
+\]
+At the boundary $b=0$, $f=q=1$. At the regular horizon $f\to0$ and $q_h,C_h$ are finite and positive. Write $C_0=3M$ at the boundary. The field equations and horizon thermodynamics give
+\[
+ (\log q)_b=b|\phi_b|^2/4,\quad C_b=-Q^2/(q Z),\quad
+ H=C_0/C_h=1+\frac{\mu\rho}{T s_{\rm th}},\quad
+ C_h=4\pi T/b_h^2 .
+\]
+The flux is $Q$, $\rho=Q/(16\pi G)$ and $s_{\rm th}=1/(4G b_h^2)$. Take $A_t=0$ on the horizon. Then $C_0-C_h=Q\mu$.
+
+Use the calibrated minimum shear work $W_*$ for unit net strain and half-duration $z_i$ of~\cite{camera}. Write $\gamma_{\rm w}$ for its wave normalisation. The measured integral is $I_i=\gamma_{\rm w}/(2W_*)=\int_0^{z_i} b^2 \D z$. For variable upper endpoint set
+\[
+ s=C_0 I,\quad X=1-e^{-s},\quad Y=M b^3,\quad D=1-C/C_0 .
+\]
+Thus $D$ increases weakly from zero to $1-1/H$, strictly at nonzero charge. Write $y=Y(X=1)$ for the horizon limit. Direct differentiation gives
+\[
+ f_s=-(1-D)f,\quad Y_s=q f,\quad Y_X=q\exp\!\left(\int_0^s D(\sigma)\D\sigma\right).
+\]
+Hence $Y$ is convex and $Y\ge X$. The area ratio relative to the neutral scalar-free reference at fixed $M$ is $\mathcal R=y^{-2/3}$. At $0<X_1<X_2<1$ let $s_i=-\log(1-X_i)$. We must match
+\begin{equation}\label{work}
+ \tau_i=M^{1/3}z_i=\frac13\int_0^{s_i}Y^{-2/3}\D s .
+\end{equation}
+Two arbitrary pulses need not give these optimal readings.
+
+\newpage
+\section{The dynamical input}
+\tight
+Let $\nu=-\D f$ be a probability measure on $0\le s<\infty$, $m=\int D\,\D\nu$. The comparison below requires just one extra condition beyond the preceding monotonicity and calibration assumptions,
+\begin{equation}\label{input}
+ \boxed{y\ge q_h H^2(1-5m/3).}
+\end{equation}
+We give the reduction so the input can be audited separately. The full constrained perturbation derivation and boundary terms appear in~\cite{ward}, pp.~3--6 and 15. Require a semibounded self-adjoint homogeneous scalar problem with essential spectrum starting at zero. The variation $\sqrt f\,e$, $e=b\phi_b$, must preserve the source and lie in the quadratic form domain. Fast normalisable fall-off is an example. A boundary deformation can invalidate this step.
+
+\sub{Reduction of the trial energy}
+With $r=qf/b^3$, $u=|e|^2/4$, $w=-bC_b/C$, $U$ the scalar potential and $\mathcal U=U+Q^2 b^4/(2Z)$, the fixed-flux constrained radial operator is
+\[
+ \mathcal L\chi=-(br\chi_b)_b+
+ \left[\frac{\nabla^2\mathcal U}{qb^4}-\tfrac12(ree^{\mathsf T})_b\right]\chi .
+\]
+The last term accounts for the perturbed metric. Differentiating $(re)_b=\nabla\mathcal U/(qb^4)$ using $br_b+(3-u)r=-C$ gives $e\cdot\mathcal Le=-2[C(1+u+w)]_b$. Use $x=1-f$, $c=C/C_h$, $\varrho=Cb^3/q$ and $\delta=\varrho(1)$. Then $\varrho_x=3-u-w$, $\varrho c_x=-cw$. Pairing the trial and retaining its boundary form gives
+\begin{align*}
+ \frac{E}{2 C_h}&=\frac1{2 C_h}\int_0^{b_h}
+    [f e\cdot\mathcal Le+br|e|^2(\partial_b\sqrt f)^2]\D b\\
+ &=H-\int_0^1 c(1+u/2+w)\D x
+ =H+\delta/2-\tfrac52\int_0^1 c\,\D x .
+\end{align*}
+Here $u,w\to0$ at the boundary, and the last equality integrates $(c\varrho)_x$. Stability requires $E\ge0$. Since $\int c\,\D x=H(1-m)$ and $y=q_h H\delta/3$, this gives (\ref{input}). Passing this single trial cannot certify stability.
+
+\newpage
+\section{One comparison curve for both limits}\label{fit}
+\tight
+Let $S(x)=\int_0^{x^{1/3}}\D\sigma/(1-\sigma^3)$ and assume the strict data condition in~\cite{camera},
+\[
+ 0<\frac{\tau_2-\tau_1}{S(X_2)-S(X_1)}<\frac{\tau_1}{S(X_1)}<1 .
+\]
+To fit both times in (\ref{work}), set
+\[
+ K_t=1-2t/3,\quad P_t(s)=K_t-e^{-s/(1+t)},\quad
+ F_t(s)=\max\{1-e^{-s},N P_t(s)\}.
+\]
+Choose $0<t<3/2$, $N>0$ to reproduce both times, integrating $F_t^{-2/3}\D s/3$. The fit is unique. Denote it by $t_*,N_*$. We claim
+\begin{equation}\label{joint}
+ \boxed{\displaystyle \frac{\mu\rho}{T s_{\rm th}}>t_*,\qquad
+ \mathcal R < (N_*K_{t_*})^{-2/3}.}
+\end{equation}
+
+\sub{Why the fit exists}
+For fixed $t$, $P_t$ is increasing and convex in $X$, with zero at $x_0=1-K_t^{1+t}$. Once the second term in $F_t$ overtakes $X$ it stays above. With the crossover inside the first interval, increasing $N$ decreases the first time continuously and strictly from $S(X_1)$ towards $S(x_0)$. Fit $N$ to $\tau_1$ until $x_0$ reaches $S^{-1}(\tau_1)<X_1$. There $N$ diverges and the second time increment tends to zero.
+
+At $t=0$ the first fit is a multiple of $X$, so the second increment is too large. It decreases strictly with $t$. Indeed, wherever $P_t>0$,
+\[
+ (\partial_s\log P_t)^{-1}=(1+t)(K_t e^{s/(1+t)}-1)
+\]
+decreases strictly with $t$ since $e^a(1-a)\le1$ for $a\ge0$. Thus the ratio of the later active curve to the earlier one increases strictly wherever both are positive. Equal first times force the later curve above the earlier one by $s_1$, and throughout the second interval. This proves existence and uniqueness.
+
+\sub{Comparison to the original ceiling}
+Mohsenvand fits $J=X+\alpha(X-X_c)_+$ with $0<X_c<X_1$, $\alpha>0$. Our fitted $F$ is convex, agrees with $X$ initially and is strictly convex on its active segment. On $[X_c,1]$, $F-J$ is convex. Before $X_c$ it is nonnegative. If the fits coincide through $X_1$ they would share a linear active interval, which is impossible. The first time therefore requires $F-J<0$ somewhere before $X_1$. Matching the second interval then forces a positive crossing by $X_2$ and a strictly positive difference at $1$. Thus $N_*K_{t_*}>J(1)$, improving the ceiling in Eq.~(143) of~\cite{camera}.
+
+\newpage
+\section{Why neither limit can be crossed}\label{cross}
+\tight
+Write $H_*=1+t_*$, $k=1/H_*$, $p_0=1-k$, $B=N_*P_{t_*}$ and $y=Y(1)$ in the $X$ coordinate. Subscripts $s$ denote differentiation. An upward crossing of $B$ is essential if $Y$ goes below it before $s_1$. Indeed $Y\ge X$ before the fitted bend. If $Y$ never falls below $B$ by $s_1$, the first time forces equality with $B$ on the active interval. If $Y$ falls below and stays below, the second time is too long. Thus a strict inequality $Y_s<B_s$ wherever $Y=B$ would contradict the data.
+
+\sub{The electrical contribution}
+Equation~(\ref{input}) gives
+\[
+ y\ge q_h H^2(1-5m/3),\qquad m\le1-1/H .
+\]
+Suppose $H\le H_*$. Set $t=H-1$. We have $f\le e^{-s/H}$ because $D\le1-1/H$. Integrating $Y_s$ on the remaining tail and using $H(1-5(1-1/H)/3)=K_t$ gives
+\[
+ Y\ge y-q_h H e^{-s/H}\ge q_h H P_t,\qquad
+ Y_s\le q_h e^{-s/H}.
+\]
+Thus $\partial_s\log Y\le\partial_s\log P_t\le\partial_s\log B$ where $B>0$. For $H<H_*$ the second comparison is strict. For $H=H_*>1$ the charge is nonzero and $D$ increases strictly in the interior, so $m<1-1/H$ and the first comparison is strict. Both cases contradict the times.
+
+\sub{The area}
+Suppose $y\le N_*K_{t_*}$. At each finite $s$ let $p_s$ be the conditional mean of $D$ on the remaining tail under $\nu$. If $p_s\ge p_0$, we have $Y_s<(1-p_s)(y-Y)$. At $Y=B$ this is at most $k(N_*K_{t_*}-B)=B_s$. Indeed, using monotonicity of $q$,
+\[
+ y-Y\ge q(s)\int_s^\infty f\,\D\sigma
+ =Y_s\,\mathbb E_\nu[(1-D)^{-1}\mid\sigma\ge s]>Y_s/(1-p_s) .
+\]
+Jensen is strict because nonzero charge makes $D$ nonconstant on every tail.
+
+If $p_s<p_0$, use $m\le p_s$ and $D\le p_s$ before $s$. Then
+\[
+ Y_s\le\frac{y e^{-(1-p_s)s}}{H_*^2(1-5p_s/3)}
+ <\frac{N_* K_{t_*} e^{-ks}}{H_*^2(1-5p_0/3)}=B_s ,
+\]
+since $K_{t_*}=H_*^2 k(1-5p_0/3)$. This again precludes a crossing or an interval of equality, proving (\ref{joint}).
+
+\newpage
+\section{Testing the comparison}
+\tight
+\includegraphics[width=\linewidth]{fit.pdf}
+\figcap{1}{Figure 53 mock data of~\cite{camera}. A. Difference between the two fitted curves at identical times. The vertical lines mark the readings. B. The two area ceilings, the stable example in Section~\ref{example} and the area of the generating mock curve.}
+
+For $Y=X+0.8X^3$, $X_1=0.30$, $X_2=0.93$, quadrature gives $\tau_1\simeq0.72494726$, $\tau_2\simeq1.52224776$. The two-line fit gives $0.775566$ as the area ceiling. Fitting the comparison instead yields
+\[
+ t_*\simeq0.0959500933,\qquad N_*\simeq1.6318029951,\qquad
+ (N_*K_{t_*})^{-2/3}\simeq0.753981446 .
+\]
+For a numerical check on the active interval, set $V=P_t/K_t$. The time increment from $a$ to $b$ there equals
+\[
+ (1+t)(NK_t)^{-2/3}[S(V(b))-S(V(a))].
+\]
+The script \code{area.py} fits the crossover at $X\simeq0.207274$, checks both times by direct integration and tests 24 combinations of model and interval. For example, a Gubser--Rocha brane with parameter one in~\cite{ward} at $X_1=0.3$, $X_2=0.7$ gives a floor of $0.02539$ on a ratio of one and a ceiling of $0.91531$ on an area of $0.70711$.
+
+The bounds are necessary. We have not proved that they are optimal.
+
+\newpage
+\section{A stable state with the same readings}\label{example}
+\tight
+Can a stable charged state produce the Figure 53 readings, and how close to the ceiling can it come? We searched numerically for one with a single scalar and a large area.
+
+\sub{A test against every homogeneous disturbance}
+If $\phi_b\ne0$ for $b>0$, every admissible scalar disturbance can be written $\chi=\eta e$. Put $A=C(1+u+w)$ and $\kappa=2qfu/b^2$. The energy of Section 2 becomes
+\[
+ \tfrac12E[\eta]=C_0\eta(0)^2-A(b_h)\eta(b_h)^2+\int_0^{b_h}(2A\eta\eta_b+\kappa\eta_b^2)\,\D b .
+\]
+Suppose $g_b=-A_b-g^2/\kappa$ with $g(0)=0$ has a finite solution with $g(b_h)\ge0$. Completing the square gives
+\[
+ \tfrac12E[\eta]=\int_0^{b_h}\kappa\,(\eta_b-g\eta/\kappa)^2\,\D b+g(b_h)\eta(b_h)^2\ge0 .
+\]
+
+\sub{The example}
+Take $D$ and $u$ to be cubic splines in $b/b_h$ on 14 cells, with coefficients in \code{stable-state.csv}. These coefficients make $D_b$ and $u$ positive away from the boundary. In the first cell $D$ is linear and $u=0.003(b/b_h)^4$, so $\phi\propto b^2$ there and the source vanishes. Quadrature gives $q$ and $f$. The field equations then give $Z$ and $U$ as functions of the monotone scalar.
+
+\includegraphics[width=\linewidth]{stable.pdf}
+\figcap{2}{A. The scalar is concentrated in a shell. B. The solution $g$ stays finite and is positive at the horizon. Units have $M=1$.}
+
+\begin{center}\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Area ratio $\mathcal R$ & 0.73451 & Reading error & $<10^{-8}$\\
+$\mu\rho/(Ts_{\rm th})$ & 0.14818 & $g(b_h)$, $M=1$ & 0.00048\\
+Scalar range & 0.929 & Largest/smallest $Q^2/Z$ & 83\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A separate finite element version of $E$ has no negative direction on grids of 2,000, 8,000 and 32,000 cells. The script \code{stable.py} repeats all these checks.
+
+\sub{What this does not show}
+The arithmetic is double precision, without rigorous error bounds. The search does not prove that $0.7345$ is the largest attainable area. The potentials were chosen to fit, and have no derivation from a more fundamental theory. We test one scalar and disturbances uniform along the horizon. Other fields or finite-wavelength disturbances could still destabilise the state.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{9}
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, Eqs.~(129)--(143), Fig.~53, Sec.~XXIII and conclusion. \arx{2612.01537v2}.
+\bibitem{ward} A. Ward, \emph{Stability and the butterfly velocity of black branes}, Gravity 05, 25 December 2026. AI-assisted working paper, especially Eqs.~(11) and (18).
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,53 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{amsmath,booktabs,xcolor,graphicx,hyperref}
+\definecolor{ink}{HTML}{19344A}\definecolor{teal}{HTML}{176469}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Testing a hidden force and a gravitational entanglement witness}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\newcommand{\kicker}[1]{\par{\sffamily\bfseries\color{teal}\small #1}\par}
+\newcommand{\heading}[1]{\par{\sffamily\bfseries\color{ink}\LARGE #1}\par}
+\newcommand{\subhead}[1]{\par\medskip{\sffamily\bfseries\color{ink}\large #1}\par}
+\raggedbottom
+\begin{document}
+\kicker{DARK-SECTOR RESEARCH NOTE \hfill 5 DECEMBER 2026}
+\heading{How much dark force can the examples hide?}
+The earlier v10 examples reproduce a standard cosmological expansion exactly, but predict extra attraction between dark particles equal to 36.5\% or 19.5\% of Newtonian gravity. A survey of 3,968 warped galaxy discs reports a conservative upper envelope of 0.17\% under its field and stellar-response calibration. Here we tested how that comparison changes if we alter the particle history, the acceleration field or the motion assigned to the galaxies.
+\begin{center}\includegraphics[width=.96\linewidth]{force.pdf}\end{center}
+\subhead{A weaker example survives the published envelope}
+We specified a canonical polar field with present radius $64M_{\rm Pl}$, particle mass proportional to inverse radius and present true particle density $\Omega_{\theta0}=0.265$. The chosen reference cold matter density is $0.265/0.999$. The reconstructed potential gives a decreasing radius and a particle mass that rises by 0.113\% between redshift three and today. The expansion matches the flat reference with a maximum relative discrepancy of $3.2\times10^{-12}$ in an independent numerical evolution. The present extra force is 0.0488\%. The large orbit radius, potential and initial abundance are choices. A microscopic explanation and an early-universe fit remain open.
+ 
+Evaluating the fixed force against the galaxy-level warp likelihood increases $-2\ln L$ by 4.02 relative to zero, or 2.26 under an alternative disc-radius calibration. The zero-force model therefore fits these data better. The model's present force range is 2,238 Mpc. The survey's 8 Mpc calibration provides a conditional test.
+\subhead{Why the small difference in the two densities matters}
+Exact expansion matching requires $\rho_{c,\rm ref}-\rho_\theta=\dot\chi^2$ in this model. If the densities become exactly equal, the radial speed must vanish. Along a rolling solution the reconstructed potential obeys $U_{,\chi}=\ddot\chi$. For smooth $U$ this gives zero radial jerk at such an endpoint. But the dynamical equation $2\ddot\chi+3H\dot\chi=\rho_\theta/\chi$ there implies $\dddot\chi=-9H\ddot\chi/2$, with $\ddot\chi\ne0$. Thus a rolling, smoothly matched branch cannot reach exact equality at a finite expanding epoch under these assumptions. A 0.1\% gap today is consistent.
+ 
+{\footnotesize\href{https://arxiv.org/abs/2610.24618}{Desmond \& Ferreira, warp analysis} $\cdot$ \href{https://doi.org/10.5281/zenodo.23343105}{Warp catalogue and inference products} $\cdot$ \href{https://doi.org/10.1103/PhysRevLett.93.121301}{Dual-axion precedent}}
+\newpage
+\kicker{QUANTUM MECHANISM \hfill TWO MEASUREMENTS AND A COUNTEREXAMPLE}
+\heading{What would gravity have to measure?}
+Cosmological matter power records fluctuations in density. In a particular four-mode model those fluctuations can carry an entanglement signature that survives shifts of the spatial origin. The important qualification is unusually concrete: we can write down a separable state that gives exactly the same density power once the total particle number is allowed to fluctuate.
+\subhead{Four travelling modes, one reference count}
+Take two opposite momenta along the $x$ axis and two along the $y$ axis, all of the same magnitude. Group the modes by axis. A superposition can place one opposite-momentum pair on either axis with a relative minus sign. Each branch has the same energy, zero net momentum and exactly two particles. The density fluctuation at a wavevector connecting the axes has two indistinguishable contributions that interfere destructively. With $D_q$ the particle-number Fourier mode, write $S(q)=\langle D_q D_{-q}\rangle$. The entangled state gives $S=1$, and its dephased version gives $S=2$. For states separable across the two axes, with only those four modes populated and a fixed total number $N$, the lower bound is $S\geq N$ at these wavevectors. The construction extends to $N=2K$ with $S=N/2$.
+\begin{center}\includegraphics[width=.98\linewidth]{witness.pdf}\end{center}
+The orange example is separable across the axes. With mean count two, it gives the same density power but a count variance of six. Independent number information can reject it. In the four-mode model there is also a finite-tolerance test: at $\langle N\rangle=2$ and $S=1$, a measured fourth factorial moment $\langle N(N-1)(N-2)(N-3)\rangle<6$ suffices. Selecting a fixed-count subset after the fact can itself prepare entanglement.
+
+The green example is classical and lies outside the four-mode restriction. Place particle pairs at random centres and choose a separation giving a relative Fourier phase of $2\pi/3$ at both tested wavevectors. Each pair contributes $|1+e^{2\pi i/3}|^2=1$ to the power. The total is $N/2$ with exactly $N$ particles. At twice one tested wavevector the quantum state predicts power $N$ and these classical pairs predict $N/2$. This extra scale distinguishes the specified imitation. Other classical position distributions can reproduce equal-time density statistics, so the four-mode support still needs independent evidence.
+\subhead{The missing cosmological measurement}
+Weak Newtonian gravity transfers a density Fourier component into a tidal field. Reading the quantum matter structure factor through gravitational fluctuations requires an explicit gravity--detector model. Mean-field gravity sourced only by $\langle T_{\mu\nu}\rangle$ does not provide that measurement. A halo contains many wavevectors, a varying background and uncertain particle content. A cosmological test still requires independent mode and population information for the same patch, along with a calibrated transfer to gravitational measurements.
+ 
+{\footnotesize\href{https://doi.org/10.1103/PhysRevLett.96.050503}{Hillery \& Zubairy, mode entanglement criteria} $\cdot$ Calculations and matched states are in the accompanying research archive.}
+\newpage
+\kicker{OBSERVATIONAL CHECKS \hfill WHICH ASSUMPTIONS DRIVE THE ANSWER?}
+\heading{What the released data can distinguish}
+\subhead{Local galaxies respond to the direction of the force}
+We fitted a uniform external acceleration and a slowly varying tidal field as extra degrees of freedom in the earlier 3,968-galaxy analysis. The upper limit on constant force strength moved by less than 1\% in the fiducial fit. These eight smooth components explained only 6.5--8.0\% of the squared change in the field across the four matched 8-to-20 Mpc reconstructions. Adding seven measured changes between alternative field reconstructions raised the two fiducial 95\% ceilings from about 0.00075 to 0.00133. Alternative disc radii raised them to 0.00226--0.00227. These checks retain the 8 Mpc prediction variances. An exploratory fit that discarded direction and allowed four scatter scales peaked above zero. After averaging over its uniform force prior, the odds from the data favoured zero by about 1.6--2 to one.
+ 
+A separate cluster-only calculation used 80 Manticore realisations and selected 1,303 warp targets. Increasing the cluster force range from 8 to 2,238 Mpc reversed the predicted direction along the disc normal for about one in four targets, with the same sources and selection. The cluster map omits most matter. This measures sensitivity to the assumed range in one partial reconstruction. It supplies no replacement force limit.
+\subhead{Changing mass also changes the response to motion}
+On a growing perturbation, the mass-change term reinforces the gradient force in the original v10 examples. We applied a published four-redshift velocity and lensing reconstruction to the predicted signals. With velocities inherited from the halo constituents, the covariance-weighted discrepancies are 31.08 and 13.17 against 2.59 for the matched reference. If the observed galaxies follow the freely falling baryons they become 2.56 and 2.53. This tests a galaxy-motion assumption. Several earlier comparisons reuse these observations.
+\subhead{Timing a pressure wave has a quantum sensitivity ceiling}
+For two opposite modes of a free real scalar, a separable state satisfies $p_{\rm amp}\leq\eta\rho$, with $\eta=1-k^2/(3\omega^2)$. Even the most favourable quantum state can exceed this by a fraction of only $\sqrt{1+1/n}-1$, where $n$ is the mean occupation per mode. At $10^{-22}$ eV, assigning 0.4 GeV/cm$^3$ to just two modes in a one-wavelength box at speed $10^{-3}c$ gives $n=3.81\times10^{93}$. The maximum excess is $1.31\times10^{-94}$. A classical pressure wave can give an ordinary timing signal. Separately, the corrected NANOGrav 15-year free spectrum measures gravitational-wave power. In its first frequency bin, the freely propagating tensor interpretation gives an occupation equivalent of $1.9\times10^{73}$ per polarisation. The release supplies no independent measurement of the opposite-mode phase correlation. These are distinct scalar and tensor observables.
+ 
+Full implementation details, selected data, upstream checksums, numerical controls and exclusions are in the repository. The comparisons are exploratory and have not undergone independent specialist review.
+ 
+{\footnotesize\href{https://digitaltwin.fysik.su.se/data-access.html}{Manticore data} $\cdot$ \href{https://arxiv.org/abs/2502.12843}{Grimm et al., velocity and lensing} $\cdot$ \href{https://arxiv.org/abs/1309.5888}{Scalar-pressure timing} $\cdot$ \href{https://doi.org/10.5281/zenodo.21844115}{NANOGrav corrected release}}
+\end{document}

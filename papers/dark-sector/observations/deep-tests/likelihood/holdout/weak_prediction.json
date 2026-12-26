@@ -1,0 +1,27 @@
+{
+  "model": "weak",
+  "parameters": {
+    "H0": 66.12581194598957,
+    "omega_b": 0.02207701944471308,
+    "omega_c_ref": 0.12353115423669299,
+    "ln_1e10_As": 3.037337411106319,
+    "n_s": 0.9598057239514317,
+    "tau": 0.051634011509375556,
+    "A_planck": 1.000463840990847
+  },
+  "train_components": [
+    206.84557640177815,
+    23.871375248658637,
+    395.8834050893988,
+    0.03442375436639781
+  ],
+  "train_total": 626.634780494202,
+  "heldout_high_l_TE_EE_given_TT": 383.57489050723746,
+  "joint_high_l_TT_TE_given_TT_EE_given_TT_TE": [
+    206.84557640177815,
+    185.89088342189925,
+    197.68400708533824
+  ],
+  "native_joint_total": 1010.2096710014393,
+  "report": "Plug-in predictions at TT+lowT+lowE+calibration fit; parameters not integrated."
+}

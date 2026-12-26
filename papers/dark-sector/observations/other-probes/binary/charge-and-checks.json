@@ -1,0 +1,21 @@
+{
+  "radius": 64,
+  "phase_charge": -0.015625,
+  "phase_pair_force": 0.00048828125,
+  "eta_DM_95": 0.004,
+  "portal_charge_difference_limit": 0.128,
+  "max_admixture_signal": 0.00048828125,
+  "admixture_fraction_limit": 8.192,
+  "phase_pair_equivalent_detectability_radius": 22.360679774997898,
+  "sources_all_phase": true,
+  "minimal_neutral_eotvos_value": 0.0,
+  "Be_minus_Ti_charge_central": 0.00128,
+  "Be_minus_Ti_charge_1sigma": 0.00224,
+  "Be_minus_Ti_approx_gaussian_95_interval": [
+    -0.0031103999999999993,
+    0.005670399999999999
+  ],
+  "max_Bessel_vs_Kepler_absolute_error": 5.551115123125783e-17,
+  "coefficient_GSI_at_100d": 1.598728443108593e-17,
+  "density_GeV_cm3": 0.3
+}

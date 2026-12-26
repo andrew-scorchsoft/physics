@@ -1,0 +1,53 @@
+\section{A spatial gravitational witness and its separable counterfeit}
+\label{sec:spatial-gravity-witness}
+
+Consider the harmonic, nonrelativistic limit of a free minimally coupled real scalar in a periodic patch of physical volume \(V\). Work to leading order in \(G\), on times short compared with expansion and gravitational relaxation. The emergent particle number is conserved in this approximation. For physical wavevectors \(\mathbf q\ne0\) set
+\[
+ D_{\mathbf q}=\sum_{\mathbf p}a_{\mathbf p}^{\dagger}a_{\mathbf p+\mathbf q},
+ \qquad \delta\rho_{\mathbf q}=(m/V)D_{\mathbf q},\qquad
+ S(\mathbf q)=\langle D_{\mathbf q}D_{-\mathbf q}\rangle .
+\]
+Here \(\rho\) is mass density and our Fourier coefficients include \(1/V\). For homogeneous states the nonzero Fourier modes have zero mean. The weak-field Poisson equation gives the Newtonian tidal Hessian \(E_{ij,\mathbf q}=\partial_i\partial_j\Phi_{\mathbf q}
+=4\pi G(q_iq_j/q^2)(m/V)D_{\mathbf q}\). Thus the longitudinal tidal variance has units \({\rm s}^{-4}\) and equals \((4\pi Gm/V)^2 S(\mathbf q)\) if the source's symmetrised fluctuations are accessible. At equal time the full number-density Fourier operators commute. The semiclassical mean-field equation alone only specifies \(\langle E_{ij}\rangle\). A noise or quantum measurement model is an additional input \cite{huverdaguer}; the nonrelativistic scalar-gravity limit is familiar from wave dark matter \cite{hugruzinov}.
+
+There is an exact blindness result for the retarded observable. The free-field stress tensor is quadratic in the canonical field operators. Free evolution preserves quadratic operators, whose commutator is again quadratic up to a constant. Two states with identical first and second field moments therefore have identical mean stresses and all retarded stress--stress response functions in this fixed-background calculation, including the mean of any quadratic contact term. Their \emph{symmetrised} stress fluctuations need not coincide. For instance, a two-quantum superposition of \(|2_{+\mathbf k},0\rangle\) and \(|0,2_{-\mathbf k}\rangle\) carries coherence between different total momenta. Averaging over the unknown origin exactly dephases it. A statistic \(\langle D_{2\mathbf k}^2\rangle\) can detect this coherence only with a spatial phase reference. All translation-invariant observables of the isolated pair give the same answer as for its dephased mixture. Global particle-number symmetry is a different condition; these two branches already have equal particle number \cite{bartlett}.
+
+\paragraph{A homogeneous counterexample to blindness of the noise.}
+Let \(x_\pm,y_\pm\) denote the four modes \(\pm k\hat{\mathbf{x}},\pm k\hat{\mathbf{y}}\). The bipartition compares the pair of \(x\) modes with the pair of \(y\) modes. Define
+\[
+ A=|1,1;0,0\rangle,\qquad B=|0,0;1,1\rangle,\qquad
+ |\Psi_1^\pm\rangle=(A\pm B)/\sqrt2 .
+\]
+Both alternatives have the same energy and zero total momentum. Their relative sign survives translations without a spatial phase origin. At either \(\mathbf q=\mathbf k_y\pm\mathbf k_x\), and at its negative, the full recoil operator includes initially empty modes. For a state supported on \(A,B\), its structure factor is \(S=2+2\,{\rm Re}\langle A|\rho|B\rangle\). In the minus state it equals \(1\); in the equal dephased mixture, \(2\); and in the plus state, \(3\). These are unnormalised structure factors for two quanta. Of the two recoil paths, one remains on the occupied momentum shell and the other reaches an empty mode at excitation energy \(4E_R\), where \(E_R=\hbar^2 k^2/(2m)\). The ordered dynamic spectrum of the minus state has integrated weights \(0,1\) in the elastic and recoil lines. The dephased mixture gives \(1,1\). A purely imaginary coherence is invisible to these two real weights. The four symmetry-related \(\mathbf q\)'s yield the same contrast; this finite set supplies no prediction for a continuum halo.
+
+Why is a deficit informative? On the certified four-mode input support, normal ordering at \(\mathbf q=\mathbf k_y-\mathbf k_x\) gives
+\[
+ S=\langle N\rangle+
+ \langle n_{x+}n_{y+}+n_{x-}n_{y-}\rangle+
+ 2\,{\rm Re}\langle a_{x+}^{\dagger}a_{x-}^{\dagger}a_{y+}a_{y-}\rangle .
+\]
+The other diagonal exchanges \(y+\) and \(y-\) in the occupation terms. The full commutator produces the shot term \(\langle N\rangle\); projecting the density operator before taking its product can lose it. If the ensemble has a sharp total number, an \(X|Y\)-separable state is a mixture of products with sharp local group numbers: each product supported at fixed total \(N\) has zero variance of both group numbers. Pair transfer then has zero expectation. Hence \(\boxed{S(\mathbf q)\ge N}\) is necessary for separability under these support conditions. A calibrated tidal variance below this floor witnesses entanglement between the specified momentum groups. A positive excess has no such converse. For example, the equiprobable separable mixture placing one particle in an \(x\) mode and one in a \(y\) mode gives \(S=2.5\) on both diagonals, matching an entangled state with \({\rm Re}\langle A|\rho|B\rangle=1/4\), including its elastic and recoil weights.
+
+\paragraph{A bound under particle-number leakage.}
+The four-mode support also permits a sufficient witness when \(N\) fluctuates. Write \(B_X=a_{x+}a_{x-}\), \(B_Y=a_{y+}a_{y-}\) and \(F_4=\langle N(N-1)(N-2)(N-3)\rangle\). For a product across \(X|Y\), Cauchy--Schwarz bounds \(|\langle B_X^\dagger\rangle|^2\) by \(\langle B_X^\dagger B_X\rangle\), and similarly in \(Y\). Convexity of squared modulus extends the bound to any separable mixture (cf.\ moment witnesses in \cite{hz}):
+\[
+ |\langle B_X^\dagger B_Y\rangle|^2
+ \le \langle n_{x+}n_{x-}n_{y+}n_{y-}\rangle \le F_4/24.
+\]
+The last inequality counts ways of choosing four particles, one from each mode. Other ways contribute positively to \(\binom{N}{4}\). Dropping the nonnegative cross-occupation term gives the necessary separable bound
+\[
+ \boxed{S(\mathbf q)\ \ge\ \langle N\rangle-2\sqrt{F_4/24}} .
+\]
+For \(\langle N\rangle=2,\ S=1\), a measured upper bound \(F_4<6\) suffices. At general fluctuating number, its variance alone cannot upper-bound this factorial moment without tail information. For an explicit robustness check, mix the minus state with vacuum and the state \(|1,1;1,1\rangle\) with weights \(0.92,0.04,0.04\), respectively. The exact calculation gives \(\langle N\rangle=2,\ F_4=0.96,\ S=1.16\), below the separable floor \(1.60\). As a control, give each group pair probability \(1/4\) in a coherent superposition of its local vacuum and one pair, with opposite pair signs in the two groups. Global number twirling leaves this product preparation separable. Its \(\langle N\rangle=1,\ F_4=1.5,\ S=0.75\) respect the floor \(0.50\) despite the sub-shot value. Both criteria assume independently certified mode support as well as number statistics. Even at sharp \(N\), classically placed particles with spatial anticorrelations can yield \(S=N/2\) outside that support.
+
+\paragraph{Occupation scaling and the missing cosmological control.}
+For each integer \(K\ge1\), the normalised state
+\[
+ |\Psi_K\rangle\ \propto\
+ (a_{x+}^\dagger a_{x-}^\dagger-a_{y+}^\dagger a_{y-}^\dagger)^K|0\rangle
+\]
+has \(N=2K\). Its \(K+1\) coefficients in the \(|j,j;K-j,K-j\rangle\) basis have equal magnitudes and alternating signs. Related multipair states occur in optical down-conversion \cite{simonbouw}. The two within-shell recoil paths cancel on the pair creator, while recoil into the empty modes contributes \(K\). Thus \(S=N/2\) at the selected wavevectors at every occupation. The corresponding dephased state gives \(2K+K(K-1)/3\). Exact Fock-space calculations with all recoil destinations reproduce these results at \(K=1,2,8,25\).
+
+If the total particle number fluctuates, a homogeneous separable source reproduces both tested lines. Consider the product of two independent two-mode squeezed vacua in \(X\) and \(Y\), with opposite squeezing phases and mean occupation \(n\) per mode. Here \(\langle N\rangle=4n\), the occupation contribution is \(2n^2\), and the pair-transfer contribution is \(-2n(n+1)\). Therefore \(S=2n=\langle N\rangle/2\), even though the state is separable across \(X|Y\). Global number twirling preserves this separability and yields a stationary mixture of the \(\Psi_K\) sectors. The global number variance is \(8n(n+1)\); an independent measurement of number fluctuations distinguishes it from the prepared fixed-number state. Postselecting a global number sector can itself create entanglement and does not certify the unselected source.
+
+For scale, \(mc^2=3\times10^{-20}\) eV and \(\hbar k/m=10^{-3}c\) give a fundamental box length \(2\pi/k=4.13\times10^{16}\) m. The per-particle tidal factor in that box is only \(6.35\times10^{-115}\ {\rm s}^{-2}\). This is a few-particle illustration. Even when the occupation is large, a cosmological application would need the contributing momentum modes, the mass and number statistics in the same patch, the tidal noise transfer, and control of competing matter and gravitational fluctuations. The prototype supplies a conditional criterion and an exact counterfeit; it supplies no dark-sector measurement or entanglement-of-spatial-regions claim.

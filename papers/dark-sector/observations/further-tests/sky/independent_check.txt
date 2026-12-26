@@ -1,0 +1,2 @@
+45 deg: cross-checked 8948115 pairs and correlation 0.6196001057205903
+133 deg: cross-checked 9242683 pairs and correlation -0.6029001535593074

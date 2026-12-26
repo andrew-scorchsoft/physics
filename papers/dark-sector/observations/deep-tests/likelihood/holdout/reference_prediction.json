@@ -1,0 +1,27 @@
+{
+  "model": "reference",
+  "parameters": {
+    "H0": 67.31560988321428,
+    "omega_b": 0.022101798800040425,
+    "omega_c_ref": 0.12048902962472124,
+    "ln_1e10_As": 3.039719199800454,
+    "n_s": 0.9614059107024326,
+    "tau": 0.05206104153540488,
+    "A_planck": 1.000387044729705
+  },
+  "train_components": [
+    204.61262976175453,
+    24.087166797213797,
+    395.83825241079853,
+    0.02396857964678245
+  ],
+  "train_total": 624.5620175494136,
+  "heldout_high_l_TE_EE_given_TT": 381.39282606945,
+  "joint_high_l_TT_TE_given_TT_EE_given_TT_TE": [
+    204.61262976175453,
+    184.35715133911404,
+    197.035674730336
+  ],
+  "native_joint_total": 1005.9548436188637,
+  "report": "Plug-in predictions at TT+lowT+lowE+calibration fit; parameters not integrated."
+}

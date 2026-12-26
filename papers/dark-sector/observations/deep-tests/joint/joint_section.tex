@@ -1,0 +1,14 @@
+\subsection{Joint fit to the primary CMB, ACT lensing and DESI distances}
+We jointly vary $H_0,\omega_b,\omega_{c,\rm ref},\ln(10^{10}A_s),n_s,\tau$ and the Planck calibration at each radius. The fit uses the compressed Planck primary likelihood, the cosmology-dependent ACT DR6 lensing likelihood and the 13 correlated DESI DR2 BAO measurements. Each proposed parameter point has its own CLASS drag horizon. The final spectra use tighter solver settings through $\ell=3100$. All three analyses retain their released within-probe correlations. We neglect cross-probe covariance and assume the DESI distance template transfers to the reconstructed family.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\hline
+Model & $H_0$ & Planck & ACT & DESI & Total\\
+\hline
+Standard reference & 68.52 & 1005.23 & 16.73 & 11.29 & 1033.25 \\
+$x_0=64$ & 68.28 & 1018.93 & 19.41 & 14.93 & 1053.27 \\
+$x_0=128$ & 68.43 & 1007.53 & 17.32 & 12.17 & 1037.02 \\
+\hline
+\end{tabular}
+\end{center}
+Costs are $-2\ln\mathcal L$ up to common likelihood constants, with Planck calibration included in the primary column. At the joint optimum $x_0=64$ incurs an additional $\Delta\chi^2=20.02$, of which 13.70 comes from Planck. At $x_0=128$, with $F_0=[1+(1/0.999-1)/4]^{-1}$, the extra cost falls to 3.76. The larger radius approaches the reference along the specified decoupling family. The fits cover two finite radii, with a new potential reconstructed at each background parameter point. As a sensitivity test, we apply the same standard-cosmology Halofit correction to both models' lensed primary spectra and ACT reconstruction response. Reprofiling gives $\Delta\chi^2=17.93$ for $x_0=64$. A nonlinear prediction specific to the coupled sector remains open.

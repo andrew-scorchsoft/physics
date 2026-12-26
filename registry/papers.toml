@@ -1,0 +1,199 @@
+# One entry per paper. After editing, run: python tools/build.py
+# status: current | superseded | failed.  Nothing here has had external specialist review.
+
+[[paper]]
+id = "ORIGINAL"
+title = "Emergent Spacetime from Quantum Entanglement (v5)"
+date = "2024-10-01"
+line = "origin"
+status = "failed"
+folder = "papers/2024-original"
+pdf = "unification-of-general-relativity-and-quantum-mechanics-v5.pdf"
+summary = "The 2024 experiment that started this: asking an AI to unify quantum mechanics and gravity."
+verdict = "It didn't work. Its scalar field formula gives zero whatever you put in, and it cites plots that aren't there."
+ai = "OpenAI o1-preview and GPT-4o"
+checks = "Audited in 2026. See R01."
+
+[[paper]]
+id = "DS09"
+title = "Second-Order Entanglement Disequilibrium as a Dark-Sector Effective Theory (v9)"
+date = "2026-06-02"
+line = "dark"
+status = "superseded"
+folder = "papers/dark-sector/v09"
+pdf = "entanglement-disequilibrium-dark-sector-v9.pdf"
+summary = "Proposes that dark matter and dark energy are two behaviours of one entanglement field."
+verdict = "A key step fails: a term it treats as zero generally isn't. Version 10 corrects it."
+builds_on = ["ORIGINAL"]
+ai = "GPT-5.5 Pro"
+checks = "Audited by v10. See R02."
+
+[[paper]]
+id = "DS10"
+title = "Entanglement disequilibrium and the dark sector: what survives a consistency audit? (v10)"
+date = "2026-12-05"
+line = "dark"
+status = "superseded"
+folder = "papers/dark-sector/v10"
+pdf = "entanglement-disequilibrium-dark-sector-v10.pdf"
+summary = "Audits v9 and builds models that hide perfectly inside the standard expansion history."
+verdict = "The audit stands. Its two example models predict a dark force far above what galaxy shapes appear to allow."
+builds_on = ["DS09"]
+corrects = ["DS09"]
+ai = "AI-assisted; systems not named in the paper"
+checks = "Internal numerical checks."
+
+[[paper]]
+id = "DS11"
+title = "Cosmological perturbations and a four-mode quantum test (v11)"
+date = "2026-12-05"
+line = "dark"
+status = "superseded"
+folder = "papers/dark-sector/v11"
+pdf = "entanglement-disequilibrium-dark-sector-v11.pdf"
+summary = "Runs the model against Planck, ACT and DESI data, and designs a test for entanglement."
+verdict = "The data prefer standard cosmology: the benchmark model scores 20 points worse. No sign of entanglement."
+builds_on = ["DS10"]
+ai = "AI-assisted; systems not named in the paper"
+checks = "Internal numerical checks against released likelihoods."
+
+[[paper]]
+id = "DS12"
+title = "Can entanglement link dark matter and dark energy? (v12)"
+date = "2026-12-25"
+line = "dark"
+status = "current"
+folder = "papers/dark-sector/v12"
+pdf = "entanglement-disequilibrium-dark-sector-v12.pdf"
+summary = "A fully specified quantum model, an energy test for entanglement and a new fit to DESI distances."
+verdict = "The model survives by becoming almost impossible to tell from standard cosmology. That isn't evidence for it."
+builds_on = ["DS11"]
+ai = "AI-assisted; systems not named in the paper"
+checks = "Internal checks, including a second integration method."
+
+[[paper]]
+id = "G01"
+title = "Can entanglement recover gravity?"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-01"
+pdf = "can-entanglement-recover-gravity.pdf"
+summary = "What small spheres can and can't tell you about the shape of spacetime."
+verdict = "Total area misses a passing gravitational wave. Directional data from three observers recovers it."
+builds_on = ["ORIGINAL"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Internal numerical checks."
+
+[[paper]]
+id = "G02"
+title = "The energy of a quantum signal and a gravitational wave"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-02"
+pdf = "the-energy-of-a-quantum-signal-and-a-gravitational-wave.pdf"
+summary = "The least energy needed to explain a short recording of a quantum system."
+verdict = "In an ideal model, that energy equals a gravitational wave's. The attempt to quantise the interacting version failed."
+builds_on = ["G01"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Internal numerical checks."
+
+[[paper]]
+id = "G03"
+title = "How much of spacetime can a quantum record reveal?"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-03"
+pdf = "how-much-of-spacetime-can-a-quantum-record-reveal.pdf"
+summary = "Two recordings of different lengths can reveal the geometry between two depths."
+verdict = "The geometry formula stands under its assumptions. A consistency check in it proves much less than first thought (see G04B)."
+builds_on = ["G02"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Internal numerical checks."
+
+[[paper]]
+id = "G04"
+title = "Two black branes, one shear response"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-04"
+pdf = "two-black-branes-one-shear-response.pdf"
+summary = "Two black branes that look identical to one experiment but scramble information at different speeds."
+verdict = "Shear alone can't pin down the geometry. Adding an electric current recovers much more."
+builds_on = ["G03"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Exact positivity certificates, conditional on published master equations."
+
+[[paper]]
+id = "G04B"
+title = "Which tests can a quantum fluid pass?"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-04"
+pdf = "which-tests-can-a-quantum-fluid-pass.pdf"
+summary = "Controls for G03 and G04, including published graphene measurements."
+verdict = "An ordinary noisy fluid passes the G03 check, so passing it isn't evidence of gravity."
+builds_on = ["G03", "G04"]
+corrects = ["G03"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Internal checks, with graph readings from published figures."
+
+[[paper]]
+id = "G05"
+title = "Stability and the butterfly velocity of black branes"
+date = "2026-12-25"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-05"
+pdf = "stability-and-the-butterfly-velocity-of-black-branes.pdf"
+summary = "If a black brane is stable, how slowly can chaos spread, and how big can its horizon be?"
+verdict = "Gives a minimum speed and a tighter area limit. G06, G06B and G07 sharpen its three main results."
+builds_on = ["G04"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Internal checks. The area bound was re-derived by a second AI system."
+
+[[paper]]
+id = "G06"
+title = "Counting fast instabilities of planar black branes"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-06"
+pdf = "counting-fast-instabilities-of-planar-black-branes.pdf"
+summary = "Count how often a field crosses zero and you know how many fast instabilities there are."
+verdict = "A proposed theorem for one type of field on a fixed background. The numbers agree in all 17 examples."
+builds_on = ["G05"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra"
+checks = "Two independent numerical methods."
+
+[[paper]]
+id = "G06B"
+title = "Two shear readings bound horizon area and charge contribution"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-06"
+pdf = "two-shear-readings-and-the-horizon-area.pdf"
+summary = "Two measurements limit both the size of a horizon and how much of its energy is electrical."
+verdict = "Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right."
+builds_on = ["G05"]
+ai = "GPT-6.3 Astra Pro and GPT-6.3 Astra. Claude checked it and found the stable example"
+checks = "Re-derived by a second AI system."
+
+[[paper]]
+id = "G07"
+title = "Sound sets a minimum speed for chaos"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-07"
+pdf = "sound-sets-a-minimum-speed-for-chaos.pdf"
+summary = "In a family of black hole models, stability forces chaos to spread faster than sound."
+verdict = "Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature."
+builds_on = ["G05"]
+ai = "Claude"
+checks = "Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit."

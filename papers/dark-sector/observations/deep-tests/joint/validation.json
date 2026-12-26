@@ -1,0 +1,72 @@
+{
+  "independently_built_CLASS": {
+    "reference": {
+      "total": 1033.2538679960837,
+      "rs_drag_Mpc": 147.512914,
+      "max_component_difference": 0.0
+    },
+    "weak": {
+      "total": 1053.273088984997,
+      "rs_drag_Mpc": 147.112576,
+      "max_component_difference": 0.0
+    },
+    "weak128": {
+      "total": 1037.01634847389,
+      "rs_drag_Mpc": 147.407896,
+      "max_component_difference": 0.0
+    },
+    "halofit_reference": {
+      "total": 1028.5548835845666,
+      "rs_drag_Mpc": 147.534416,
+      "max_component_difference": 0.0
+    },
+    "halofit_weak": {
+      "total": 1046.4818580380233,
+      "rs_drag_Mpc": 147.120459,
+      "max_component_difference": 0.0
+    }
+  },
+  "native_background_check": {
+    "reference": {
+      "independent_native_total": 1033.2538728260872,
+      "max_block_difference": 4.830359074503576e-06,
+      "direct_CLASS_native_bao": 11.28809009885361,
+      "drag_horizon_Mpc": 147.512913,
+      "anal_vs_native_distance_relative": 1.4585275209810789e-09
+    },
+    "weak": {
+      "independent_native_total": 1053.2730691282018,
+      "max_block_difference": 1.9856391626049685e-05,
+      "direct_CLASS_native_bao": 14.929049427583232,
+      "drag_horizon_Mpc": 147.112578,
+      "anal_vs_native_distance_relative": 1.5119340224245548e-09
+    },
+    "weak128": {
+      "independent_native_total": 1037.016354870661,
+      "max_block_difference": 6.395561095828839e-06,
+      "direct_CLASS_native_bao": 12.16542735213193,
+      "drag_horizon_Mpc": 147.407895,
+      "anal_vs_native_distance_relative": 1.5396318664429032e-09
+    }
+  },
+  "fixed_cosmology_native_floor_calibration": {
+    "weak": {
+      "original_cal": 1.0034175540843795,
+      "tested_cal": 1.0034473837810225,
+      "delta_native_score": -0.0033739022711642974,
+      "tested_candidates": 794
+    },
+    "reference": {
+      "original_cal": 1.0019570653834813,
+      "tested_cal": 1.002009664000692,
+      "delta_native_score": -0.0007285226337216955,
+      "tested_candidates": 676
+    },
+    "weak128": {
+      "original_cal": 1.0023585490876552,
+      "tested_cal": 1.002397569227082,
+      "delta_native_score": -0.004690477634767376,
+      "tested_candidates": 688
+    }
+  }
+}

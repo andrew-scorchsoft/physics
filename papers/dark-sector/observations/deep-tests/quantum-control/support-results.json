@@ -1,0 +1,32 @@
+{
+  "fourier_grid_checks": [
+    {
+      "delayed_u": 0.05,
+      "original_S_diagonal_at_delay": 1,
+      "twin_S_diagonal_at_delay_fft": 1.9476259398850573,
+      "twin_S_diagonal_at_delay_analytic": 1.9476259398850568,
+      "grid": 128,
+      "J0_zero": 2.404825557695773,
+      "position_total_variation": 5.0748974527285036e-17,
+      "original_four_mode_support_weight": 0.9999999999999996,
+      "twin_four_mode_support_weight": 1.6794951646691388e-32,
+      "twin_mean_kinetic_energy_over_original": 73.28982453683479
+    },
+    {
+      "delayed_u": 0.05,
+      "original_S_diagonal_at_delay": 1,
+      "twin_S_diagonal_at_delay_fft": 1.947625939885057,
+      "twin_S_diagonal_at_delay_analytic": 1.9476259398850568,
+      "grid": 256,
+      "J0_zero": 2.404825557695773,
+      "position_total_variation": 5.273298860737555e-17,
+      "original_four_mode_support_weight": 1.0,
+      "twin_four_mode_support_weight": 9.120807400499577e-33,
+      "twin_mean_kinetic_energy_over_original": 73.28982453683484
+    }
+  ],
+  "illustrative_independent_calibration_trials": 1000,
+  "outside_detection_lower_efficiency": 0.9,
+  "zero_flags_95pct_upper_weight_outside": 0.0033236106056614397,
+  "max_S_change_fixed_N2": 0.23060305655082508
+}

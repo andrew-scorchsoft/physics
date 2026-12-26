@@ -1,0 +1,641 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\definecolor{ink}{HTML}{193546}
+\definecolor{teal}{HTML}{156572}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Entanglement disequilibrium and the dark sector}}
+\fancyhead[R]{\small\textcolor{ink}{Ward \enspace / \enspace v10}}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.43em plus .10em minus .07em}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Entanglement disequilibrium and the dark sector: what survives a consistency audit?},pdfauthor={Andrew Ward},pdfsubject={Version 10, December 2026. AI-assisted research note.}}
+\begin{document}
+\thispagestyle{empty}
+{\small\bfseries\color{teal} AI-ASSISTED RESEARCH NOTE \hfill VERSION 10 \quad / \quad 5 DECEMBER 2026}\par
+\vspace{5mm}
+{\huge\bfseries\color{ink} Entanglement disequilibrium\\[2pt] and the dark sector}\par
+{\Large What survives a consistency audit?}\par
+\vspace{2mm}
+{\large Andrew Ward}\par
+{\small Independent project. AI-assisted derivations, numerical experiments and manuscript preparation.}\par
+\medskip
+\textbf{Abstract.} Can second-order entanglement information determine an exchange of energy between dark matter and dark energy? We re-examine the proposed derivation in the June 2026 manuscript. Its area-subtracted residual generally contains a first-order term. Two explicit families of density operators then show why a positive information metric and Berry curvature permit both flat and curved response spaces. A compact field with orbit radius $f(\chi)$ and periodic potential of amplitude $B(\chi)$ has harmonic mass $m=\sqrt{B}/f$. The earlier inverse-radius law survives with additional assumptions and has a direct dual-axion precedent.
+
+Within the restricted, oscillation-averaged theory we derive a test requiring one radial scale to fit the expansion and phase density across successive epochs. We construct rolling solutions with exactly the reference $\Lambda$CDM expansion on a finite interval, so distances alone cannot perform the test. Direct integrations check the averaged transfer law and expose its failure at large oscillation amplitudes. The June benchmark potential also loses its local minimum above a calculable density. Finally, exact radiation-era matching revises the conditional inflationary tensor limit at $m=10^{-20}$ eV from $9.4\times10^{-6}$ to $2.42\times10^{-5}$ for the same Planck input in a prescribed, frozen-radius calibration. None of these calculations supplies observational evidence for an entanglement origin. They specify mathematical results that can be checked, and where a physical test would have to begin.
+\medskip
+
+{\color{teal}\hrule height .6pt}
+\smallskip
+\textbf{How to read this edition.} Sections~\ref{sec:statgeom}--\ref{sec:eft} audit the mechanism. Sections~\ref{sec:reconstruction}--\ref{sec:tracking} ask what the effective theory predicts. Section~\ref{sec:calibrated-onset} revises the inflationary benchmark. The June edition and executable source bundle accompany the \href{https://www.andrewleeward.com/blog/dark-matter-dark-energy-hidden-information-structure-of-spacetime/}{project article}. This is an independently checkable, unrefereed manuscript.
+\medskip
+{\small\bfseries Contents}\par
+{\small
+\begin{tabular}{@{}lp{.66\linewidth}r@{}}
+ & \hyperref[sec:statgeom]{The entropy residual and two quantum examples} & \pageref{sec:statgeom}\\
+ & \hyperref[sec:eft]{The effective action and its established precedent} & \pageref{sec:eft}\\
+ & \hyperref[sec:reconstruction]{Reconstructing the radius across epochs} & \pageref{sec:reconstruction}\\
+ & \hyperref[sec:designer]{Matching a standard expansion history} & \pageref{sec:designer}\\
+ & \hyperref[sec:phase-test]{Oscillator and expanding-universe simulations} & \pageref{sec:phase-test}\\
+ & \hyperref[sec:tracking]{Tracking and a finite-density limit} & \pageref{sec:tracking}\\
+ & \hyperref[sec:calibrated-onset]{Inflationary initial conditions and the tensor limit} & \pageref{sec:calibrated-onset}\\
+ & \hyperref[sec:evidence]{What would distinguish the models?} & \pageref{sec:evidence}
+\end{tabular}}
+\newpage
+\section{The question carried forward from June}
+The original hypothesis was that ordinary gravity reflects local entanglement equilibrium and that a residual response contributes a dark sector. The June paper~\cite{v9} proposed a two-dimensional collective coordinate. Its radial coordinate supplied smooth energy when it rolled slowly, while a compact angle oscillated and clustered as an ultralight particle. This edition examines three logically separate issues: the derivation of those fields, their consequences if postulated, and the observations that could distinguish them.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.32\linewidth}p{.62\linewidth}@{}}\toprule
+June claim & December assessment\\\midrule
+Positive residual (Eqs.~14--16) & Ordinary relative entropy has a positive Hessian. Subtracting gravitational area introduces an independent variation.\\
+Complex response (Eqs.~19--26) & A local complex chart allows different orbit geometries. A propagating mode, a circle isometry and kinetic matching each need a physical argument.\\
+Fixed transfer (Eqs.~39--47) & An inverse radius gives the stated exchange in the harmonic adiabatic regime if the breaking amplitude is constant. A 2004 dual-axion model already contains this law~\cite{dual}.\\
+Tensor ceiling (Eqs.~53--58) & A numerical coefficient and the isocurvature fraction convention change the benchmark. Inflationary and late-time radii can also differ.\\
+Observational signatures (Sec.~10) & Density and growth information matter. Matching an expansion history, or observing a single compatible signal, cannot establish the origin of the field.\\\bottomrule
+\end{tabular}
+\end{center}
+We use natural units $c=\hbar=1$, metric signature $(-+++)$ and reduced Planck mass $M=(8\pi G)^{-1/2}$. We distinguish \emph{state-space} geometry, measured by comparing density operators, from \emph{field-space} geometry, measured by the coefficient of a spacetime kinetic term. Associating the two would be a physical matching result.
+\section{What relative entropy can supply}
+\label{sec:statgeom}
+
+\subsection{The area-subtracted residual fails its first-order check}
+Consider differentiable states $\sigma(t)$ on the same algebra with a fixed reference
+$\sigma_0=\sigma(0)$ and modular Hamiltonian $K_0=-\log\sigma_0$.
+For faithful finite-dimensional states, Umegaki relative entropy satisfies
+\begin{equation}
+ D(\sigma(t)\Vert\sigma_0)
+   =\Delta\langle K_0\rangle-\Delta S_{\rm m}
+   =\tfrac12 t^2 g_{\rm BKM}(\dot\sigma,\dot\sigma)+O(t^3)
+ \label{eq:bkm-ward}
+\end{equation}
+for a sufficiently smooth family. Here $g_{\rm BKM}$ is the
+Bogoliubov--Kubo--Mori metric \cite{petz}.
+The linear term vanishes by the entanglement first law.
+In a gravitational application one must also specify how to identify the algebras
+when the geometry varies.
+
+Version 9, Eq.~(14), subtracted the change in area entropy from this expression,
+defining $I=D-\Delta A/(4G)$. Differentiating on the reference configuration at
+fixed volume gives
+\begin{equation}
+ I'(0)=-\frac{A'(0)}{4G}=S_{\rm m}'(0)
+ \qquad\text{if}\qquad
+ \frac{A'(0)}{4G}+S_{\rm m}'(0)=0 .
+ \label{eq:residualcheck}
+\end{equation}
+An energy-density perturbation with nonzero $\delta\langle K_0\rangle$ therefore
+already generates a linear term. Even for a perturbation with $A'(0)=0$,
+$I''(0)=D''(0)-A''(0)/(4G)$ has no sign fixed by relative entropy alone.
+We withdraw the asserted stationarity and positivity of this residual
+(v9, Eqs.~(15)--(16)). Equation~\eqref{eq:bkm-ward} remains available as a
+measure of state distinguishability.
+
+Two established gravitational results delimit this conclusion. Jacobson's
+equivalence concerns first-order variations about a locally maximally symmetric
+vacuum in small fixed-volume balls, for conformal matter, with an additional
+conjecture for nonconformal matter \cite{jacobson}. Lashkari and
+Van Raamsdonk identify the relative-entropy Hessian of a ball in a holographic
+CFT near its vacuum with the bulk canonical energy of the corresponding
+AdS wedge \cite{canonical}. Extending either result to propagating extra
+cosmological fields would require a dynamical matching calculation.
+A positive static Hessian can quantify the statistical cost of a displacement
+even in a system with no low-frequency propagating mode.
+
+\subsection{A local complex coordinate and a physical angular field}
+Let $g$ be a positive metric on a real two-dimensional patch. If a specified
+curvature projection yields a nowhere-zero scalar two-form $\omega$, then
+$\omega=k\,\mathrm{vol}_g$ for a function $k\ne0$ and
+$J=k^{-1}g^{-1}\omega$ obeys $J^2=-1$.
+This is the usual complex structure of an oriented Riemannian surface
+(up to the orientation convention). It implies neither zero Gaussian curvature
+nor a continuous isometry of the metric. A Berry phase is a holonomy of a
+bundle over parameter space \cite{berry}. In a modular Berry construction
+the connection can act on modular zero modes \cite{czech}. A choice of fibre
+or projection is needed to compare its curvature to a scalar two-form.
+In particular, returning an eigenvector to itself up to a phase does not
+identify two distinct points on the base with one another.
+
+For an angular field one can instead postulate an effective circle action
+by isometries. Away from fixed points and on a regular orbit patch, choose
+proper distance $\chi$ transverse to the orbits and an angle $\theta$ of
+period $2\pi$. The metric then reads
+\begin{equation}
+ d\ell^2=d\chi^2+f(\chi)^2 d\theta^2,\qquad
+ f(\chi)=\frac{\text{length of one orbit}}{2\pi},\qquad
+ K_{\rm field}=-\frac{f''(\chi)}{f(\chi)} .
+ \label{eq:orbitgeometry}
+\end{equation}
+Thus $f$ is measurable intrinsically. Flatness makes $f$ affine on such a
+patch. A regular axis at $\chi=0$ fixes $f(0)=0$ and $f'(0)=1$ if $\chi$
+increases away from the axis. Only with these additional geometric
+conditions does the familiar $f=\chi$ follow on a connected flat patch
+extending to that axis.
+
+\subsection{Two quantum state families that distinguish the possibilities}
+Both examples below use natural logarithms. Their state-space distances are
+dimensionless. Relating them to the kinetic metric of a spacetime field,
+including its mass normalisation, is a separate physical assumption.
+
+\paragraph{Flat example.}
+For an oscillator with $[a,a^\dagger]=1$, put
+$\tau_0=(1-e^{-b})e^{-b a^\dagger a}$ with $b>0$, and
+$\tau_\alpha=D_\alpha\tau_0D_\alpha^\dagger$, where
+$D_\alpha=\exp(\alpha a^\dagger-\alpha^*a)$ and $\alpha=x+iy$.
+The logarithm of $\tau_\alpha$ is a constant minus
+$b(a^\dagger-\alpha^*)(a-\alpha)$. Taking its expectation in the relative
+entropy gives the exact identity
+\begin{equation}
+ D(\tau_\alpha\Vert\tau_\gamma)=b|\alpha-\gamma|^2,
+ \qquad d\ell^2=2b(dx^2+dy^2).
+\end{equation}
+For any nondegenerate modular eigenline spanned by $D_\alpha|n\rangle$,
+the connection $i\langle n|D_\alpha^\dagger\,dD_\alpha|n\rangle
+=y\,dx-x\,dy$ has curvature $-2\,dx\wedge dy$. Rotation of $\alpha$
+acts by isometries; all its orbits away from the origin are circles.
+In proper polar coordinates this example gives $f=\chi$ exactly.
+
+\paragraph{Curved counterexample.}
+For a unit vector $\mathbf n\in S^2$, fix $0<s<1$ and let
+$\sigma_{\mathbf n}=(1+s\mathbf n\cdot\boldsymbol\sigma)/2$, where
+$\boldsymbol\sigma$ are the Pauli matrices. Since
+$\log\sigma_{\mathbf n}=c\,1+\operatorname{arctanh}(s)
+\mathbf n\cdot\boldsymbol\sigma$, direct evaluation gives
+\begin{align}
+ D(\sigma_{\mathbf n}\Vert\sigma_{\mathbf m})
+   &=L^2(1-\mathbf n\cdot\mathbf m),\qquad
+ L^2=s\operatorname{arctanh}s,\\
+ d\ell^2&=L^2(d\vartheta^2+\sin^2\vartheta\,d\theta^2).
+\end{align}
+The two modular eigenlines have opposite Berry curvatures,
+$\pm\tfrac12\sin\vartheta\,d\vartheta\wedge d\theta$, proportional to the
+area form. Rotations about a chosen axis again give an isometric circle
+action. But $\chi=L\vartheta$ now gives
+$f=L\sin(\chi/L)$ and $K_{\rm field}=1/L^2$. At the equator the orbit
+radius is finite and stationary, so a phase mass proportional to $1/f$
+would have zero first derivative there.
+
+The comparison even survives exact normalisation of the two-form: setting $b=1$ in the oscillator and $s\operatorname{arctanh}s=1/2$ in the qubit makes the magnitude of each projected curvature equal to its metric area form. The two metrics still have different Gaussian curvatures.
+The remaining physical task is to exhibit a microscopic system with two light
+modes, compute their real-time, low-momentum response and its kinetic
+normalisation, demonstrate a compact isometry, and match the angular
+potential. Each of those steps carries information beyond the Hessian.
+There is also a domain issue for the flat ansatz: if $B$ stays nonzero,
+$B(1-\cos\theta)$ has a direction-dependent limit at a regular polar
+origin. A constant-$B$ model is well-defined on an annulus; extrapolation
+through the origin requires a prescription for symmetry breaking there.
+\section{The effective theory once the circle is postulated}
+\label{sec:eft}
+Take a real field $\chi$ measuring proper radial distance and an angle $\theta$ of period $2\pi$. On an interval with $f(\chi)>0$ and $B(\chi)>0$, choose the following leading two-derivative action:
+\begin{equation}
+ S=\int d^4x\sqrt{-g}\left[\frac{M^2R}{2}
+ -\frac{(\nabla\chi)^2}{2}-\frac{f^2(\nabla\theta)^2}{2}
+ -U(\chi)-B(\chi)(1-\cos\theta)\right]+S_{\rm vis}[g,\psi].
+ \label{eq:EFT}
+\end{equation}
+This truncation assumes minimal coupling to visible matter and a single angular harmonic. $\chi,f,M$ have dimensions of mass, $\theta$ is dimensionless and $B,U$ are energy densities. Positivity of $f^2$ gives a healthy angular kinetic term on the stated interval. A shallow, radiatively stable $U$ and a small vacuum energy are separate requirements. The action provides no symmetry calculation that protects a quintessence mass of order $H_0$ or fixes today's dark-energy density.
+
+In spatially flat FLRW, $H=\dot a/a$, the homogeneous field equations are
+\begin{align}
+ \ddot\theta+(3H+2\dot f/f)\dot\theta+(B/f^2)\sin\theta&=0,\\
+ \ddot\chi+3H\dot\chi+U_{,\chi}
+ &=ff_{,\chi}\dot\theta^2-B_{,\chi}(1-\cos\theta).
+\end{align}
+For small librations about a minimum, the physical frequency is $m=\sqrt B/f$ at fixed $\chi$. Suppose $H/m$, $|\dot f/(fm)|$ and $|\dot m/m^2|$ are small, the background is smooth over many cycles and the phase has no significant gradients or particle production. The harmonic oscillator's comoving action is $a^3\langle\rho_\theta\rangle/m$ to leading order~\cite{action}. Writing $\rho_\theta$ for its averaged density and $n=\rho_\theta/m$ gives
+\begin{align}
+ \dot n+3Hn&=0,\qquad
+ \dot\rho_\theta+3H\rho_\theta=\dot\chi\,\rho_\theta
+ \left(\frac{B_{,\chi}}{2B}-\frac{f_{,\chi}}{f}\right),\\
+ \ddot\chi+3H\dot\chi+U_{,\chi}&=-n m_{,\chi}.
+ \label{eq:average}
+\end{align}
+The exchange cancels between the radial and angular energy budgets. For $f=\chi$, $B=\mu^4$ constant and $\chi>0$, $m=\mu^2/\chi$ and the right-hand side of the phase continuity equation becomes $-\dot\chi\rho_\theta/\chi$. If $B\propto f^2$, the same field-space geometry instead gives constant mass and zero averaged transfer. The extra choice of potential has an observable consequence even with the metric held fixed.
+
+\paragraph{Priority and physical interpretation.}
+Mainini and Bonometto~\cite{dual} already obtained a phase playing the role of dark matter, a radial quintessence field, and the late-time coupling $1/\chi$ (their Eqs.~7--9 and discussion of inhomogeneities). Their motivation is Peccei--Quinn symmetry, with temperature-dependent axion physics and a specific tracking potential. Version 9's proposed microscopic motivation differs, but the common late-time equations cannot identify which origin is correct. At the homogeneous level slow roll means $\dot\chi^2/2\ll U$ so $w_\chi=(\dot\chi^2/2-U)/(\dot\chi^2/2+U)$ approaches $-1$. The slope that drives the field includes the force from $nm$.
+\section{Can the inverse-radius law be tested without choosing a potential?}
+\label{sec:reconstruction}
+Version 9 linked dark-energy rolling to phase-mass drift in its Eq.~(47).
+A canonical field's equation of state fixes the magnitude of its velocity
+only after its energy density is known. It supplies neither its absolute
+radius nor the direction of motion. We can remove the unknown radial
+potential and test whether a \emph{single} radius scale fits more than one
+epoch. Interacting dark-sector reconstruction has a substantial history~\cite{rosenfeld}. The result applies equally to the low-temperature dual-axion
+scaling of Mainini and Bonometto~\cite{dual}.
+
+Let $N=\ln a$, use $a=1$ today and denote $d/dN$ by a prime within this
+section. Take a spatially flat, expanding FLRW background. Specify the
+densities of all separately conserved components $j$ (including any
+additional cold matter) and set $W=\sum_j(\rho_j+p_j)$.
+The phase has positive oscillation-averaged density $\rho_\theta$,
+negligible pressure and conserved comoving particle number. All
+equalities below concern this leading adiabatic, harmonic limit. Form
+two functions from a proposed history of expansion and phase density.
+\begin{equation}
+ X(N)=\frac{\rho_{\theta0}}{a^3\rho_\theta(N)}
+      =\frac{m_0}{m(N)},\qquad
+ E(N)=-2M^2\frac{H'}{H}-\frac{W+\rho_\theta}{H^2}.
+ \label{eq:inverse-data}
+\end{equation}
+$X$ is dimensionless and $E$ has dimensions of field squared. By the
+Raychaudhuri equation $E=(\chi')^2$. The flat-polar, constant-amplitude
+branch $m\propto 1/\chi$ also requires $\chi=\chi_0 X$, with the radial
+origin chosen at the zero of the extrapolated orbit radius. It follows that
+\begin{equation}
+ E(N)=C[X'(N)]^2,\qquad C=\chi_0^2>0.
+ \label{eq:inverse-criterion}
+\end{equation}
+A negative $E$ excludes this canonical decomposition. A positive,
+time-varying ratio $E/(X')^2$ on a rolling segment excludes the strict
+inverse-radius mass law even when the radial potential is completely free.
+
+This condition is also locally sufficient for a homogeneous solution of the
+averaged equations on a smooth interval with $X>0$, $X'\ne0$ and $H>0$.
+Take $\chi=\sqrt C X$ and reconstruct
+\begin{equation}
+ U(\chi(N))=3M^2H^2-\sum_j\rho_j-\rho_\theta-\tfrac12 H^2 E.
+ \label{eq:inverse-potential}
+\end{equation}
+Monotonicity makes $U$ single-valued. The definition of $X$ gives
+$\dot\rho_\theta+3H\rho_\theta=-(\dot\chi/\chi)\rho_\theta$.
+Differentiating the Friedmann equation, applying Raychaudhuri and
+subtracting the known continuity equations then gives
+$\ddot\chi+3H\dot\chi+U_{,\chi}=\rho_\theta/\chi$ after dividing by
+$\dot\chi$. The proof does not extend by division at a turning point.
+There $E$ must vanish, the branches of $U(\chi)$ and its derivative
+must agree, and the radial equation must hold by continuity. On an
+interval with $X'=0$ and nonzero phase abundance, an exactly stationary
+finite radius would require a fixed $U_{,\chi}$ to balance
+$\rho_\theta/\chi\propto a^{-3}$ throughout. A slowly moving radius can
+nevertheless approximate constant mass. This reconstruction alone says
+nothing about the initial abundance or the scale of any microscopic
+phase-breaking interaction.
+
+\paragraph{Three-epoch null test.}
+For successive epochs $N_i<N_j$, define
+\begin{align}
+ S_{ij}&=-2M^2\ln(H_j/H_i)
+       -\int_{N_i}^{N_j}\frac{W+\rho_\theta}{H^2}\,dN, &
+ T_{ij}&=\int_{N_i}^{N_j}(X')^2\,dN .
+ \label{eq:inverse-integrals}
+\end{align}
+Integrating Eq.~\eqref{eq:inverse-criterion} gives $S_{ij}=CT_{ij}$.
+Intervals with $T_{12},T_{23}>0$ must therefore satisfy
+\begin{equation}
+ S_{12}T_{23}-S_{23}T_{12}=0,\qquad S_{12}/T_{12}>0 .
+ \label{eq:inverse-null}
+\end{equation}
+This comparison avoids differentiating $H$ and remains defined across an
+isolated turn. The integrals use the histories within each bin. Three
+point measurements alone do not determine them. With several bins one
+can fit the single $C$ jointly and propagate the covariance of the
+reconstructed $H$, $\rho_\theta$ and other components. Near a constant
+mass $T_{ij}$ becomes small and the test loses sensitivity. Expansion
+data alone also leave the split between matter and dark energy
+undetermined~\cite{kunz}. Independent component information, or a joint
+fit with an explicit model for growth, bias and phase clustering, is
+needed. Supplying $\rho_\theta$ from a fit that already imposes
+$m\propto1/\chi$ would make the check circular.
+
+\paragraph{An exact negative control.}
+Choose units with $M=H_0=1$. Keep only the radial and phase fluids,
+take $\rho_{\theta0}=0.75$, and set $\chi=\chi_0+uN$ with
+$u=0.5$. Choose $f=f_0\exp[c(\chi-\chi_0)/u]$ with $c=0.2$ and
+constant cosine amplitude $B$. This smooth alternative gives
+$X=e^{cN}$, $\rho_\theta=0.75\exp[-(3+c)N]$ and
+\begin{equation}
+ H^2=(1-b)e^{-u^2N}+b e^{-(3+c)N},\qquad b=\frac{0.75}{3+c-u^2}.
+ \label{eq:inverse-negative}
+\end{equation}
+Substitution into $(H^2)'+u^2H^2=-\rho_\theta$ gives $E=u^2$. Equation~\eqref{eq:inverse-potential}
+defines a regular potential near $0\le z\le1$. The apparent $C$ inferred
+from the strict branch is $(u/c)^2 e^{-2cN}$, which rises from $6.25$
+today to $8.25$ at $z=1$. No choice of $U$ in the strict branch can
+repair the mismatch for these same two histories. These are synthetic expansion and phase-density histories. Integrating Eq.~\eqref{eq:inverse-integrals} on successive redshift intervals $1$ to $0.4$ and $0.4$ to $0$ returns $C=7.673$ and $6.680$ in the chosen units.
+
+\paragraph{How much geometry can be recovered?}
+On a rolling interval, $d\chi/dN=\pm\sqrt E$ reconstructs the canonical
+field up to origin and orientation. Given the orbit metric
+$d\chi^2+f(\chi)^2d\theta^2$, its Gaussian curvature is
+$\mathcal K=-f_{,\chi\chi}/f$. If the cosine amplitude $B$ is constant,
+$m=\sqrt B/f$ gives the local identity
+\begin{equation}
+ \mathcal K=-\frac{(1/m)_{,\chi\chi}}{1/m}.
+ \label{eq:inverse-curvature}
+\end{equation}
+Zero reconstructed curvature then selects an affine inverse mass
+on the sampled field interval, including the constant case. Neither
+the angular period nor the slope at a possible regular axis is measured
+by this local identity. If $B(\chi)$ can vary, any smooth $s(\chi)$
+gives the same mass under $f\mapsto e^sf$ and $B\mapsto e^{2s}B$,
+even as the curvature changes. Oscillation-averaged homogeneous
+histories determine only the ratio $\sqrt B/f$ along the trajectory,
+up to mass normalisation. Even a successful test cannot identify a
+relative-entropy origin.
+\section{How a rolling field can hide in a standard expansion history}
+\label{sec:designer}
+There is a constructive reason to ask for growth or phase-density information. The dark degeneracy is familiar~\cite{kunz}, and coupled scalar models with an imposed $\Lambda$CDM background have been studied for other couplings~\cite{barros}. Here is an exact family for the restricted $m\propto1/\chi$ branch of Eq.~\eqref{eq:average}.
+
+Take a reference flat $\Lambda$CDM background with $\rho_c^{\rm ref}=C a^{-3}$ and constant $\rho_\Lambda>0$. Keep the reference baryons, radiation or other separately specified species. For any $b>0$ with units of field, choose a monotone solution in $\chi>b$ of
+\begin{equation}
+ \rho_\theta=\rho_c^{\rm ref}\frac b\chi,\qquad
+ \dot\chi=\pm\sqrt{\rho_c^{\rm ref}(1-b/\chi)},\qquad
+ U(\chi(a))=\rho_\Lambda+\tfrac12\dot\chi^2 .
+ \label{eq:designer}
+\end{equation}
+Use $dt=d\ln a/H_{\rm ref}$ to integrate. Monotonicity makes the potential a function of $\chi$ on the sampled interval. The total dark-sector density is then $\rho_c^{\rm ref}+\rho_\Lambda$ and its pressure is $-\rho_\Lambda$ at every epoch. Differentiation gives $2\ddot\chi+3H\dot\chi=\rho_\theta/\chi$ and $U_{,\chi}=\ddot\chi$, so the radial equation also holds. The number density scales as $a^{-3}$ by construction. Hence $H=H_{\rm ref}$ exactly in the averaged homogeneous equations, although the mass and density of the phase evolve relative to standard dust.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.88\linewidth]{designer.pdf}
+\caption{Two histories with the same $H(a)$ and different reconstructed potentials. Both begin at $a=0.25$ with increasing $\chi$ and $b=M$. Reference fractions today are $0.25$ in cold dark matter, $0.05$ in baryons and $0.70$ in $\Lambda$, with radiation omitted for this late-time example. The phase densities are fractions of the \emph{reference cold density}, not of all energy. Neither example is fitted to observations.}
+\label{fig:designer}
+\end{figure}
+
+In Fig.~\ref{fig:designer} the two phase fractions end at 0.427 and 0.312 of the reference cold density. A distance-only observation over the illustrated interval, with a common distance calibration, would return the same answer for each. Equality of the early sound horizon or of the matter power spectra does not follow. The construction freely reconstructs $U$ and leaves the true present phase abundance free. An independent measurement fixing $\rho_{\theta0}$ or restricting $U$ can remove this freedom.
+
+More generally, an analysis that subtracts a putative dust density $\rho_d^{\rm fit}\propto a^{-3}$ infers $\rho_{\rm DE}^{\rm fit}=\rho_\chi+\rho_\theta-\rho_d^{\rm fit}$. Where this is positive, its inferred $1+w^{\rm fit}$ equals $(\dot\chi^2+\rho_\theta-\rho_d^{\rm fit})/\rho_{\rm DE}^{\rm fit}$. Even a negative result can therefore arise from the assumed matter split. In Eq.~\eqref{eq:designer} subtraction of the reference dust gives exactly $w^{\rm fit}=-1$.
+\section{A numerical test of the transfer law}
+\label{sec:phase-test}
+
+Can the same evolving field-space radius produce either sign of energy transfer?
+We isolate this question by prescribing $H>0$ constant and the history of $f(\chi)$
+for two e-folds, $0\leq N=\ln a\leq2$. Set $f/f_0=e^{sN}$ and
+$B/B_0=(f/f_0)^u$, where $V_\theta=B(1-\cos\theta)$. The small-displacement
+frequency is $m=\sqrt{B}/f$, hence $g\equiv d\ln m/dN=s(u/2-1)$.
+For each run we start at a positive turning point, $\theta(0)=A_0$,
+$\theta_N(0)=0$, and integrate the full equation
+\begin{equation}
+ \theta_{NN}+(3+2s)\theta_N+R^2 e^{2gN}\sin\theta=0,
+ \qquad R=m(0)/H .
+ \label{eq:phase-benchmark}
+\end{equation}
+The density is measured from the solution,
+$\rho_\theta=f^2H^2\theta_N^2/2+B(1-\cos\theta)$.
+With $p_\theta=f^2H^2\theta_N^2/2-B(1-\cos\theta)$, the same equation
+gives the exact identity
+\begin{equation}
+ \frac{d\ln(a^3\rho_\theta)}{dN}
+ = g-(3+2s+g)\frac{p_\theta}{\rho_\theta}.
+ \label{eq:pressure-transfer}
+\end{equation}
+This identifies the pressure correction hidden by harmonic dust averaging.
+
+We compare the initial and last positive turning points to suppress a
+spurious dependence on the final oscillation phase. Write $N_*$ for the last
+turn and $\widehat g=\ln[(a^3\rho_\theta)_*/(a^3\rho_\theta)_0]/N_*$.
+Table~\ref{tab:phase-benchmark} gives both this slope and
+$D_X=\max_{\rm positive\ turns}|X/X_0-1|$ for two candidate invariants.
+The first is $P=a^3\rho_\theta/m$. The second is the frozen-pendulum action
+per unit comoving coordinate volume, $I=(2\pi)^{-1}\oint
+a^3 f^2\dot\theta\,d\theta$. At a turning amplitude $A<\pi$,
+\begin{equation}
+ I=a^3 f^2 m\,\frac{8k^2}{\pi}
+ \int_0^{\pi/2}\!\frac{\cos^2 z}{\sqrt{1-k^2\sin^2 z}}\,dz,
+ \qquad k=\sin(A/2).
+ \label{eq:pendulum-action-benchmark}
+\end{equation}
+This expression follows by substituting $\sin(\theta/2)=k\sin z$ in
+the phase-space integral. It reduces to $P$ as $A\to0$.
+Its adiabatic use requires background variation to be slow relative to the
+actual libration frequency, which falls towards zero at the separatrix.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Direct cosine dynamics. The column labelled cycles counts complete
+librations. The final two columns give maximum fractional departures from
+the initial invariant, in per cent.}
+\label{tab:phase-benchmark}
+\begin{tabular}{rrrrrrrr}
+\hline
+$s$ & $u$ & $R$ & $A_0$ (rad) & Cycles & $\widehat g$ & $100D_P$ & $100D_I$\\
+\hline
+0.30 & 0 & 16  & 0.001 & 3   & $-0.304239$ & 0.61956 & 0.61956\\
+0.30 & 0 & 64  & 0.001 & 15  & $-0.300310$ & 0.06018 & 0.06018\\
+0.30 & 0 & 256 & 0.001 & 61  & $-0.300020$ & 0.00390 & 0.00390\\
+0.30 & 2 & 256 & 0.001 & 81  & $+0.000000$ & $<0.00001$ & $<0.00001$\\
+0.30 & 4 & 256 & 0.001 & 111 & $+0.300012$ & 0.00234 & 0.00233\\
+0    & 0 & 256 & 0.001 & 81  & $+0.000000$ & $<0.00001$ & $<0.00001$\\
+0.30 & 0 & 256 & 2.600 & 57  & $-0.202079$ & 21.36766 & 0.05892\\
+\hline
+\end{tabular}
+\end{table}
+
+Holding the polar radius history fixed, $u=0,2,4$ gives predicted harmonic
+slopes $-0.30,0,+0.30$, respectively. The measured values resolve all three.
+At the large initial angle $2.6$ rad, $P$ drifts by over a fifth even with
+$R=256$. Using the full libration action brings its maximum drift below
+$0.06\%$. Fast oscillation and small amplitude are distinct assumptions.
+
+\paragraph{Numerical controls.}
+The standard-library implementation integrates in
+$x=\int_0^N (m/H)\,dN$ using fourth-order Runge--Kutta, with
+$128,256,512$ steps per $2\pi$ in $x$; turning points are bracketed by
+the angular velocity and refined by bisection. The last two resolutions
+change each listed slope by less than $4.3\times10^{-8}$.
+An independent DOP853 integration of Eq.~\eqref{eq:phase-benchmark}
+directly in $N$ reproduces the finest-grid slopes within $3.0\times10^{-9}$,
+with relative tolerance $10^{-12}$ and component-wise absolute tolerances
+$(10^{-16},10^{-14})$. These runs isolate the angular dynamics on prescribed backgrounds.
+
+\subsection{Allowing the radius and expansion rate to respond}
+
+We also evolve a spatially flat universe containing the two fields and
+pressureless baryons. Set $M_{\rm Pl}=H_i=1$, $f=\chi$, $\chi_i=3$ and
+$\dot\chi_i=0$. Choose $U=2.1$ constant, $\rho_{b,i}=0.15$,
+$\rho_{\theta,i}=0.75$ and $B_i=(R\chi_i)^2$. This deliberately supplies
+vacuum energy as an input. For each run the full phase starts at rest at
+$A_0=2\arcsin\sqrt{\rho_{\theta,i}/(2B_i)}$; its averaged counterpart
+starts with the same density. With $B=B_i(\chi/\chi_i)^u$, the exact
+radial and expansion equations used alongside the angular equation are
+\begin{align}
+ \ddot\chi+3H\dot\chi&=\chi\dot\theta^2-B_{,\chi}(1-\cos\theta),
+ \\
+ -2\dot H&=\rho_b+\dot\chi^2+\chi^2\dot\theta^2 .
+\end{align}
+The averaged run uses the radial force $-\rho_\theta\,\partial_\chi\ln m$,
+replaces $\chi^2\dot\theta^2$ by $\rho_\theta$ in $\dot H$, and evolves
+$\dot\rho_\theta=(-3H+\dot m/m)\rho_\theta$.
+Both integrations start on the Friedmann constraint. We then evolve
+$H$ independently and monitor the residual $|\rho_{\rm tot}/(3H^2)-1|$.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Self-consistent full and averaged runs, $R=256$, from $N=0$ to $1$.
+The final columns give maximum relative differences between the two runs on
+401 equally spaced $N$ samples.}
+\label{tab:coupled-background}
+\begin{tabular}{rrrrrr}
+\hline
+$u$ & $\chi_{\rm end}$ & $\bar\chi_{\rm end}$ & $100\Delta m/m_i$
+& $\max |H/\bar H-1|$ & $\max |\chi/\bar\chi-1|$ \\
+\hline
+0 & 3.0268793 & 3.0268794 & $-0.8880$ & $7.01\times10^{-4}$ & $6.04\times10^{-7}$ \\
+2 & 2.9999963 & 3.0000000 & $0$       & $7.01\times10^{-4}$ & $1.27\times10^{-6}$ \\
+4 & 2.9730050 & 2.9730123 & $-0.8998$ & $7.01\times10^{-4}$ & $2.51\times10^{-6}$ \\
+\hline
+\end{tabular}
+\end{table}
+
+The averaged radial force explains a sign change between the two
+experiments. At release from rest on a flat $U$, it gives
+\begin{equation}
+ \left.\frac{d^2\ln m}{dt^2}\right|_i
+ =-\rho_{\theta,i}\bigl(\partial_\chi\ln m\bigr)_i^2 .
+\end{equation}
+The $u=0$ branch moves outwards and the $u=4$ branch inwards, both
+towards a smaller mass. Prescribing an outward trajectory, as in the
+first experiment, allows the latter branch to increase its mass. A sign
+prediction for an evolving universe therefore requires radial forces and
+initial conditions. Across all six runs ($R=64$ and $256$), the sampled
+Friedmann residual stays below $2.4\times10^{-11}$. This is a homogeneous
+test with illustrative inputs. It supplies neither a perturbation spectrum
+nor a likelihood for cosmological observations.
+\section{When the phase density sets the radial equilibrium}
+\label{sec:tracking}
+After averaging the phase oscillations, let $n\propto a^{-3}$ be the physical number density, $\rho_\theta=nm(\chi)$, and $N=\ln a$. At fixed $n$ the radial potential is
+$V_{\rm eff}(\chi,n)=U(\chi)+nm(\chi)$.
+Consider a local minimum at $U_{,\chi}+nm_{,\chi}=0$ with curvature
+$m_{\rm r}^2=U_{,\chi\chi}+nm_{,\chi\chi}>0$.
+Suppose $m_{\rm r}\gg H$, that the minimum changes slowly on its response time, and that the radial field follows it with negligible kinetic energy and transients. Differentiating the minimum condition gives
+\begin{equation}
+ \frac{d\chi_{\min}}{dN}=\frac{3nm_{,\chi}}{m_{\rm r}^2},\qquad
+ D\equiv\frac{d\ln m}{dN}
+ =\frac{3n m_{,\chi}^2}{m m_{\rm r}^2}\geq 0.
+ \label{eq:trackingdrift}
+\end{equation}
+These identities hold on the sequence of minima, to tracking accuracy for the evolving field. For flat polar geometry $f=\chi$ and constant angular amplitude $B$, $m=\sqrt B/\chi$ and $D=3\rho_\theta/(\chi^2m_{\rm r}^2)$. The mass grows as the universe expands on this branch. A mass decrease would rule out tracking under these assumptions.
+
+The combined fluid has $\epsilon\simeq U+nm$ and $p\simeq-U$. Along its minima $d\epsilon/dn=m$ and $dp/dn=-nm_{,\chi}^2/m_{\rm r}^2$, so
+\begin{equation}
+ c_{\rm ad}^2\equiv \frac{dp}{d\epsilon}=-\frac{D}{3}.
+ \label{eq:trackingca}
+\end{equation}
+This is the low-frequency response of the coupled fluid. Both microscopic fields can have positive kinetic terms. The sign is an instance of the adiabatic instability studied by Bean, Flanagan and Trodden~\cite{bean}. A fast-growing mode requires an available range of physical wavenumbers $K=k/a$. For $D>0$, a sufficient hierarchy for the negative pressure term to dominate Hubble drag and the nonrelativistic phase gradient pressure $K^4/(4m^2)$ is
+$H\ll\sqrt{D/3}\,K$, $K^2/(4m^2)\ll D/3$, with $K\ll m,m_{\rm r}$ and $\sqrt{D/3}\,K\ll m_{\rm r}$. This estimate ignores ordinary gravitational clustering and assumes slowly varying coefficients. The hierarchy can have no overlap.
+
+For example, $U=U_\Lambda+\kappa\chi^p/p$ with $p,\kappa>0$ and $m\propto1/\chi$ gives $\chi_{\min}\propto a^{-3/(p+1)}$ and $\rho_\theta\propto a^{-3p/(p+1)}$. For $p=2$, $D=1$ and $c_{\rm ad}^2=-1/3$. A constant $U_\Lambda$ changes the background expansion but drops out of these derivatives.
+\subsection{A finite-density limit for the v9 benchmark}
+The specific potential in v9, Eq.~(28), permits a sharper check. Write
+$U=U_0+L^4(1-e^{-s})^2$ with $s=\lambda(\chi-\chi_c)/M$, $M$ the reduced Planck mass, $\lambda>0$, $b=\lambda\chi_c/M>0$. For $f=\chi$, constant $B$ and $A=\sqrt B$, the phase mass is $m=A/\chi$. There is no minimum for $\chi\leq\chi_c$ at positive phase density. For $s>0$, stationary radii obey
+\begin{equation}
+ \eta\equiv\frac{n A\lambda}{2L^4M}
+ =h_b(s)=(b+s)^2 e^{-s}(1-e^{-s}).
+ \label{eq:fold}
+\end{equation}
+The logarithmic slope $2/(b+s)-1+1/(e^s-1)$ decreases strictly from $+\infty$ to $-1$. Thus $h_b$ has a unique maximum. For $0<\eta<\max h_b$, the inner stationary point is a local minimum and the outer one a local maximum (the sign of $V_{\rm eff,\chi\chi}$ there equals the sign of $h_b'$). They coalesce at equality. At larger $\eta$ the effective potential has no stationary point. This excludes continuation of the moving-minimum branch to arbitrarily high phase number density within the averaged regime; rolling solutions can still exist.
+
+For $b=1$, the maximum occurs at $s=1.636999$ and equals $1.089712$. For illustration, set the present radius $\chi(a=1)=\chi_c$, $\Omega_{\theta0}=0.265$, and $L^4/(3M^2H_0^2)=0.685$. With $n_0 A=\rho_{\theta0}\chi_c$, these choices give $\eta_0=0.193431$ and, since $\eta=\eta_0a^{-3}$, the stationary points appear at $a=(\eta_0/\max h_b)^{1/3}=0.5620$ ($z=0.7794$). This is a parameter example, independent of whether the field occupies the minimum. Its assumed present radius lies at the bare-potential minimum, where the finite phase density exerts a nonzero radial force. Adiabatic tracking itself fails near the coalescence as $m_{\rm r}^2$ tends to zero.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.85\linewidth]{fold-illustration.pdf}
+\caption{At fixed number density, a horizontal line locates the stationary radii of the June potential. The left crossing gives a minimum, the right a maximum. Raising the density brings them together. At the top the radial restoring curvature vanishes, invalidating the tracking approximation.}
+\end{figure}
+\section{A calibrated inflation and abundance test}\label{sec:calibrated-onset}
+
+Version 9 used the same phase normalisation to compute inflationary fluctuations and the present relic density. The EFT permits three scales: the orbit radius \(f_*\) when a CMB mode left the horizon, \(f_3\) during the onset of oscillations, and \(f_0\) today. These can differ even when \(B\) is constant. We first hold the radius fixed to check the original numerical benchmark, then exhibit the dependence on its history.
+
+\subsection{Solving through the onset of oscillations}
+
+Take a homogeneous, initially stationary, small angle \(\theta_i\), a radiation-dominated onset with negligible scalar backreaction, constant relativistic degrees of freedom, and constant \(f_3,m_3=\sqrt{B}/f_3\) through the transition. Write \(X=f_3\theta\), \(H_R=H_0\sqrt{\Omega_r}\), and normalise the scale factor to unity today. In this limit \(a^2=2H_Rt\) and \(\ddot X+(3/2t)\dot X+m_3^2X=0\). With \(x=m_3t\), the regular solution is \cite{rozner}
+\begin{equation}
+ \frac{X(x)}{X_i}=2^{1/4}\Gamma(5/4)x^{-1/4}J_{1/4}(x),
+ \qquad X_i=f_3\theta_i .
+\end{equation}
+For \(x\gg1\) the oscillation envelope is \(2^{1/4}\Gamma(5/4)\sqrt{2/\pi}\,x^{-3/4}\). Define the reference scale \(a_3=(3H_R/m_3)^{1/2}\) by \(3H=m_3\). Matching the oscillation-averaged number to this scale gives
+\begin{equation}
+ a^3\frac{\langle\rho_\theta\rangle}{m}
+  \simeq \frac{C_0}{2}a_3^3 m_3 X_i^2,\qquad
+ C_0=\left[2^{1/4}\Gamma(5/4)\sqrt{2/\pi}\right]^2(2/3)^{3/2}
+ =0.402625 .\label{eq:onsetmatch}
+\end{equation}
+The coefficient is exact in the late-time limit of this radiation solution. The subsequent use of its comoving number requires harmonic motion and adiabatic mass and radius evolution. The earlier estimate set \(C_0=1\). Consequently it overstated the relic density at a fixed initial angle by a factor of \(2.48\). The amplitude needed for a given density increases by \(1/\sqrt{C_0}=1.576\). A matching prescription calibrated to the exact solution is known from axion cosmology \cite{rozner}; the change here is its application to the earlier benchmark.
+
+\subsection{What a tensor measurement tests}
+
+Assume a light, canonically normalised spectator at horizon exit with nearly constant \(f_*\), no symmetry restoration, negligible radial perturbations, and an initially uncorrelated angular perturbation that is conserved up to misalignment. For harmonic misalignment at fixed radial history the density scales as \(\theta_i^2\). At a common pivot, standard vacuum tensor production in Einstein gravity gives \(H_*^2=\pi^2 M^2 A_s r/2\), and \(\delta\theta_{\rm rms}=H_*/(2\pi f_*)\) per logarithmic interval. Let \(F\) denote the phase fraction of cold dark matter in the regime where the conventional CDI transfer applies. Then
+\begin{equation}
+ \frac{\mathcal P_S}{A_s}=
+ \frac{r}{2}\left(\frac{F M}{f_*\theta_i}\right)^2,\qquad
+ r_{\rm lim}=2\,\frac{\beta_{\rm lim}}{1-\beta_{\rm lim}}
+ \left(\frac{f_*\theta_i}{F M}\right)^2 .\label{eq:iso_v10}
+\end{equation}
+The factor \(1-\beta_{\rm lim}\) follows from the definition
+\(\beta=\mathcal P_S/(A_s+\mathcal P_S)\). The Planck scale-invariant, uncorrelated CDI analysis gave \(\beta<0.038\) at 95\% confidence \cite{planck}. This is an input from a specified likelihood. An evolving coupled sector would require its own transfer calculation and likelihood.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\hline
+\(m_0\) [eV] & \(z(3H=m)\) & \(\left|f_3\theta_i\right|\) [GeV] & \(r_{\rm lim}\)\\
+\hline
+\(10^{-20}\) & \(1.55\times10^7\) & \(4.26\times10^{16}\) & \(2.42\times10^{-5}\)\\
+\(3\times10^{-20}\) & \(2.69\times10^7\) & \(3.24\times10^{16}\) & \(1.40\times10^{-5}\)\\
+\(10^{-19}\) & \(4.92\times10^7\) & \(2.40\times10^{16}\) & \(7.66\times10^{-6}\)\\
+\hline
+\end{tabular}
+\end{center}
+Here \(F=1\), \(f_*=f_3=f_0\), \(m_3=m_0\), \(M=2.435\times10^{18}\) GeV, \(H_0=67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\), \(\Omega_r=9.2\times10^{-5}\) and \(\Omega_{\rm dm}=0.265\), as in the v9 benchmark. We set \(\rho_{\theta0}=3M^2H_0^2\Omega_{\rm dm}\). The tabulated epoch is a convention; the field starts moving continuously. An exactly frozen finite radius throughout an expanding era with phase matter would violate the coupled radial equation. The calibration describes the spectator limit of negligible radius evolution. These are prescribed-background comparisons. The lowest mass is already under pressure in published constant-mass, all-dark-matter Lyman-\(\alpha\) analyses \cite{rogers}.
+
+At the same \(0.05\,\mathrm{Mpc}^{-1}\) pivot, a subsequent scale-invariant CDI reanalysis gives 95\% upper bounds of \(0.0245\), \(0.0336\), and \(0.0262\) on \(\beta\) for its Planck, Planck--ACT and Planck--SPT selections, respectively \cite{petretti}. For the first row these translate to \(r_{\rm lim}=1.54,\ 2.13,\ 1.65\) in units of \(10^{-5}\). This illustrates the dataset dependence of the inferred ceiling.
+
+If \(f\) changes adiabatically after the matching epoch, the present density is
+\[\rho_{\theta0}\simeq C_0 a_3^3 m_0m_3(f_3\theta_i)^2/2 .\]
+For \(F=1\), using a constant-radius benchmark evaluated at today's mass, this gives
+\begin{equation}
+ \frac{r_{\rm lim}}{r_{\rm lim}^{\rm const}(m_0)}
+ =\left(\frac{f_*}{f_3}\right)^2\left(\frac{m_3}{m_0}\right)^{1/2}.
+ \label{eq:radiusratio}
+\end{equation}
+For example, at \(m_0=m_3=3\times10^{-20}\) eV, a detection \(r=10^{-3}\) would exceed the tabulated ceiling by a factor of \(71.5\). Retaining every other assumption, an inflationary radius about \(8.46\) times the onset radius or larger would put that value at or below the illustrative ceiling. A larger inflationary radius suppressing isocurvature is an established possibility \cite{fairbairn}. Demonstrating such a history for a particular radial potential would require evolving the radial field and its perturbations through inflation and reheating. For time-dependent fractions, anharmonic initial angles, correlated modes or nontrivial transfer one must instead compute the response of the final density to the initial perturbations \cite{petretti}. A tensor detection can reject a specified history; an upper limit alone supplies no evidence for its entanglement interpretation.
+
+\paragraph{An exact check with a moving radius.}
+To test the sensitivity of the matching step itself, prescribe \(f/f_3=(a/a_3)^p\) across a radiation-dominated transition, with constant \(B\), so \(m/m_3=(a/a_3)^{-p}\). The angular equation is \(\ddot\theta+(3+2p)H\dot\theta+m^2\theta=0\). For \(-1/2<p<2\) the past-regular constant-angle solution has
+\[
+ x=\frac{m}{(2-p)H},\quad \nu=\frac{1+2p}{2(2-p)},\qquad
+ \frac{\theta}{\theta_i}=2^\nu\Gamma(1+\nu)x^{-\nu}J_\nu(x).
+\]
+Matching its large-\(x\) envelope replaces \(C_0\) in Eq.~\eqref{eq:onsetmatch} by
+\[
+ C(p)=\frac{2^{2\nu+1}\Gamma(1+\nu)^2}{\pi}
+       \left(\frac{2-p}{3}\right)^{2\nu+1}.
+\]
+For \(p=1\) this gives \(1/9\). Direct numerical integration of the original angular equation in \(\ln a\), sampling the comoving number over ten late oscillations, reproduces \(C(p)\) to a relative difference below \(10^{-5}\) for \(p=-1/4,0,1\). This family checks the oscillator on prescribed histories. Radial energetics and compatibility with a chosen \(U(\chi)\) require a separate solution.
+\section{Which observation would change the conclusion?}\label{sec:evidence}
+A claim about microscopic origin and a test of the low-energy action require different evidence. To derive the proposed origin one would need an explicit reference state and algebra, a prescription for a change of geometry, and a response calculation yielding two light poles with a positive kinetic matrix. One could then measure the proper length of a compact orbit and the angular dependence of the symmetry-breaking energy in that system. The two state-space examples in Section~\ref{sec:statgeom} supply calculable checks of geometry only.
+
+At the effective level there is a possible way to break the degeneracy between $B$ and $f$. Hold $\chi$ fixed and write the canonical angular displacement as $q=f\theta$. In this single-cosine action, an expansion of the potential gives
+\[
+ V_\theta=\tfrac12m^2q^2+\tfrac{1}{4!}\lambda_4 q^4+\cdots,\qquad
+ \lambda_4=-B/f^4,\qquad f=\frac{m}{\sqrt{|\lambda_4|}} .
+\]
+A separate determination of the angular mass and quartic coefficient would identify the orbit scale in this truncation. In a scattering observable one must also account for radial exchange, derivative interactions and any higher harmonics. The abundance or expansion history alone gives neither measurement.
+
+For the cosmological test, compute the perturbations of Eq.~\eqref{eq:EFT} with a specified $U,f,B$, initial phase fraction and inflationary history. Compare the background and perturbation predictions jointly to distances, CMB temperature/polarisation and lensing, clustering and growth. Include a constant-mass ultralight control and the dual-axion late-time limit alongside $\Lambda$CDM. Vary bias and initial-condition assumptions and specify in advance which independent component information enters Eq.~\eqref{eq:inverse-null}. A fit to a phenomenological $w_0,w_a$ form, such as the analyses reported for DESI DR2~\cite{desi}, cannot be imported as evidence for this interaction. Likewise, a birefringence signal would require a quantified photon coupling and a treatment of oscillatory averaging; Eq.~\eqref{eq:EFT} contains no such portal.
+
+\paragraph{Outcome of the December experiment.}
+Version 9's route from a gravitational entropy residual to a unique dark-sector coupling fails two explicit checks. The surviving inverse-radius model has prior art, a computable regime of validity, and tests that can exclude specified histories. One of the most informative results is an exact ambiguity: even perfect measurements of the background expansion over an interval could assign it to the wrong dark sector. A physical discovery would require evidence selecting the model over alternatives and, separately, a microscopic derivation to establish the entanglement hypothesis.
+
+\paragraph{Provenance and reproducibility.}
+Andrew Ward's public record begins with the September 2024 AI experiment and the June 2026 v9 paper. For this revision parallel AI reviews examined information geometry, homogeneous dynamics, reconstruction, radial tracking and inflationary transfer. Calculations were checked by direct integration, independent solver implementations for the prescribed oscillator, and analytic controls. These are internal checks. This work has had no external specialist peer review and reports no observational likelihood or discovery. The public article retains the earlier papers and provides a ZIP with editable \LaTeX{}, figures, Python scripts, benchmark CSVs and reproduction instructions.
+\small\begin{thebibliography}{99}\setlength{\parskip}{0pt}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\bibitem{v9} A. Ward, \href{https://www.andrewleeward.com/media/blog/dark-matter-energy-entanglement/entanglement-disequilibrium-dark-sector-v9.pdf}{Second-Order Entanglement Disequilibrium as a Dark-Sector Effective Theory}, v9, 2 June 2026. AI-assisted, unrefereed manuscript.
+\bibitem{dual} R. Mainini and S. A. Bonometto, \href{https://doi.org/10.1103/PhysRevLett.93.121301}{Dark Matter and Dark Energy from the Solution of the Strong CP Problem}, Phys. Rev. Lett. \textbf{93}, 121301 (2004).
+\bibitem{petz} D. Petz, \href{https://doi.org/10.1063/1.530611}{Geometry of canonical correlation on the state space of a quantum system}, J. Math. Phys. \textbf{35}, 780 (1994).
+\bibitem{jacobson} T. Jacobson, \href{https://doi.org/10.1103/PhysRevLett.116.201101}{Entanglement Equilibrium and the Einstein Equation}, Phys. Rev. Lett. \textbf{116}, 201101 (2016).
+\bibitem{canonical} N. Lashkari and M. Van Raamsdonk, \href{https://doi.org/10.1007/JHEP04(2016)153}{Canonical energy is quantum Fisher information}, JHEP \textbf{04}, 153 (2016).
+\bibitem{berry} M. V. Berry, \href{https://doi.org/10.1098/rspa.1984.0023}{Quantal phase factors accompanying adiabatic changes}, Proc. R. Soc. Lond. A \textbf{392}, 45--57 (1984).
+\bibitem{czech} B. Czech, L. Lamprou, S. McCandlish and J. Sully, \href{https://doi.org/10.1103/PhysRevLett.120.091601}{Modular Berry Connection for Entangled Subregions in AdS/CFT}, Phys. Rev. Lett. \textbf{120}, 091601 (2018).
+\bibitem{action} E. Mass\'o, F. Rota and G. Zsembinszki, \href{https://doi.org/10.1103/PhysRevD.72.084007}{Scalar field oscillations contributing to dark energy}, Phys. Rev. D \textbf{72}, 084007 (2005).
+\bibitem{kunz} M. Kunz, \href{https://doi.org/10.1103/PhysRevD.80.123001}{Degeneracy between the dark components resulting from the fact that gravity only measures the total energy-momentum tensor}, Phys. Rev. D \textbf{80}, 123001 (2009).
+\bibitem{rosenfeld} R. Rosenfeld, \href{https://doi.org/10.1103/PhysRevD.75.083509}{Reconstruction of interacting dark energy models from parametrizations}, Phys. Rev. D \textbf{75}, 083509 (2007).
+\bibitem{barros} B. J. Barros, L. Amendola, T. Barreiro and N. J. Nunes, \href{https://doi.org/10.1088/1475-7516/2019/01/007}{Coupled quintessence with a $\Lambda$CDM background}, JCAP \textbf{01}, 007 (2019).
+\bibitem{bean} R. Bean, \'E. \'E. Flanagan and M. Trodden, \href{https://doi.org/10.1103/PhysRevD.78.023009}{Adiabatic instability in coupled dark energy/dark matter models}, Phys. Rev. D \textbf{78}, 023009 (2008).
+\bibitem{rozner} M. Rozner and V. Desjacques, \href{https://doi.org/10.1103/PhysRevD.98.023530}{Backreaction of axion coherent oscillations}, Phys. Rev. D \textbf{98}, 023530 (2018), Appendix A.
+\bibitem{planck} Planck Collaboration, \href{https://doi.org/10.1051/0004-6361/201833887}{Planck 2018 results. X. Constraints on inflation}, A\&A \textbf{641}, A10 (2020), Eq.~(88).
+\bibitem{rogers} K. K. Rogers and H. V. Peiris, \href{https://doi.org/10.1103/PhysRevLett.126.071302}{Strong Bound on Canonical Ultralight Axion Dark Matter from the Lyman-Alpha Forest}, Phys. Rev. Lett. \textbf{126}, 071302 (2021).
+\bibitem{petretti} C. Petretti et al., \href{https://arxiv.org/abs/2606.11312}{CMB Constraints on Pre-Inflationary Axion Dark Matter Isocurvature}, arXiv:2606.11312 (2026), Table 2.
+\bibitem{fairbairn} M. Fairbairn, R. Hogan and D. J. E. Marsh, \href{https://doi.org/10.1103/PhysRevD.91.023509}{Unifying inflation and dark matter with the Peccei--Quinn field}, Phys. Rev. D \textbf{91}, 023509 (2015).
+\bibitem{desi} DESI Collaboration, \href{https://arxiv.org/abs/2503.14738}{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}, arXiv:2503.14738 (2025).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "local_deterministic_ceiling": 2,
+  "enumerated_cases": 48,
+  "max_formula_error": 1.7763568394002505e-15,
+  "ideal_chsh": 2.4142135623730936,
+  "minimum_efficiency_ideal_visibility": 0.9165032596159309,
+  "at_eta_095_S": 2.1523670353876496,
+  "at_eta_095_minimum_visibility": 0.8677238339768436,
+  "at_eta_095_gaussian_relative_phase_sigma_ceiling_rad": 0.5326946190224151,
+  "at_eta_095_per_setting_TV_tolerance": 0.019045879423456202,
+  "at_eta_095_setting_independent_contamination_tolerance": 0.07618351769382481,
+  "at_eta1_independent_port_flip_ceiling": 0.04149797839766439,
+  "at_eta_02_S_for_our_protocol": 1.821462741699797
+}

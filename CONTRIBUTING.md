@@ -1,0 +1,20 @@
+# Tell us we're wrong
+
+The most useful thing you can do is break something here. You don't need to be polite about the physics.
+
+- **Found a mistake or counterexample?** [Open an issue](../../issues/new/choose) with the result's ID, such as R19, and the smallest example that shows the problem.
+- **Know an earlier paper that did this first?** Send the link and the page or equation. We'll credit it and change the claim.
+- **Did we get your paper wrong?** Tell us what we misread. We'll fix [the record](CLAIMS.md) and say so.
+- **Have a better direction?** Score it with [the guide](DIRECTIONS.md#how-scoring-works) and say what would kill it.
+
+## House rules
+
+1. **Say how you know.** Is it proved, calculated, measured or guessed?
+2. **Write down the kill test first.** What result would make you drop the idea?
+3. **Keep failures.** Change the status to false. Don't delete the entry.
+4. **Quote other people's scope fairly.** Give the section or equation, and include what they didn't claim.
+5. **Link to big datasets.** Files over 1 MB don't go in the repo.
+6. **Cite data properly.** Add every outside source to `registry/data.toml`.
+7. **Say which AI you used,** and what a person checked.
+
+After editing `registry/`, run `python tools/build.py` and `python tools/check.py`.

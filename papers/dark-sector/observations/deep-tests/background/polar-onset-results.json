@@ -1,0 +1,152 @@
+{
+  "baseline": {
+    "theta_i": 0.0002668152326773231,
+    "a_i": 3e-10,
+    "a_f": 1.3e-06,
+    "potential_nodes": 1401,
+    "relative_tolerance": 5e-10,
+    "post_onset_matches": {
+      "4": {
+        "a": 1.2825902903554973e-06,
+        "relative_displacement": 7.296995476730947e-06,
+        "relative_velocity": -5.167333572260501e-05
+      },
+      "8": {
+        "a": 1.2682385648739177e-06,
+        "relative_displacement": 7.628144369271287e-06,
+        "relative_velocity": -5.163129405078557e-05
+      }
+    },
+    "positive_crossings": 95,
+    "ending_mH": 1198.7377380687929,
+    "action_over_target": 0.9999999957563565,
+    "change_if_four_instead_of_eight_cycles": -1.1105827368851351e-10,
+    "tail_z_range": [
+      771320.418052894,
+      806050.3294920251
+    ],
+    "tail_minmax": {
+      "E_minus_ref": [
+        -2.376621480393304e-06,
+        2.3760364677993806e-06
+      ],
+      "displacement_minus_ref": [
+        6.982749578110514e-06,
+        8.278756102209073e-06
+      ],
+      "xN_minus_ref": [
+        -5.4077408292219076e-05,
+        -4.899827798121592e-05
+      ],
+      "phase_density_minus_av": [
+        -0.0013599806464512643,
+        0.0013607881510961928
+      ],
+      "action_minus_target": [
+        -3.0649324223031016e-07,
+        3.1053898252864087e-07
+      ]
+    }
+  },
+  "earlier_start_refined_grid_and_tolerance": {
+    "theta_i": 0.0002668152326773231,
+    "a_i": 1e-10,
+    "a_f": 1.3e-06,
+    "potential_nodes": 2801,
+    "relative_tolerance": 5e-11,
+    "post_onset_matches": {
+      "4": {
+        "a": 1.2825902903291417e-06,
+        "relative_displacement": 7.281436255755953e-06,
+        "relative_velocity": -5.173670636808136e-05
+      },
+      "8": {
+        "a": 1.2682385648476e-06,
+        "relative_displacement": 7.612869986317085e-06,
+        "relative_velocity": -5.1697601987253086e-05
+      }
+    },
+    "positive_crossings": 95,
+    "ending_mH": 1198.7377380375178,
+    "action_over_target": 1.0000000060215257,
+    "change_if_four_instead_of_eight_cycles": 3.175504303953858e-11,
+    "tail_z_range": [
+      771320.4180685149,
+      806050.3295091527
+    ],
+    "tail_minmax": {
+      "E_minus_ref": [
+        -2.3766022601012793e-06,
+        2.376056477126909e-06
+      ],
+      "displacement_minus_ref": [
+        6.966940316432968e-06,
+        8.264062679730344e-06
+      ],
+      "xN_minus_ref": [
+        -5.4145673765937374e-05,
+        -4.906977298613224e-05
+      ],
+      "phase_density_minus_av": [
+        -0.0013599690582001278,
+        0.0013608001624503263
+      ],
+      "action_minus_target": [
+        -2.968592394125835e-07,
+        3.203456746536659e-07
+      ]
+    }
+  },
+  "post_annihilation_start_a_1em8": {
+    "theta_i": 0.0002668152326773231,
+    "a_i": 1e-08,
+    "a_f": 1.3e-06,
+    "potential_nodes": 2801,
+    "relative_tolerance": 5e-11,
+    "post_onset_matches": {
+      "4": {
+        "a": 1.2825902912149709e-06,
+        "relative_displacement": 4.671609046506299e-06,
+        "relative_velocity": -3.5874742516172654e-05
+      },
+      "8": {
+        "a": 1.2682385657186486e-06,
+        "relative_displacement": 4.8995535842019655e-06,
+        "relative_velocity": -3.5893701819690853e-05
+      }
+    },
+    "positive_crossings": 95,
+    "ending_mH": 1198.7377361607012,
+    "action_over_target": 0.9999997289052672,
+    "change_if_four_instead_of_eight_cycles": 3.207201171306906e-11,
+    "tail_z_range": [
+      771320.4175338183,
+      806050.3289607054
+    ],
+    "tail_minmax": {
+      "E_minus_ref": [
+        -2.376185149866039e-06,
+        2.376471712750572e-06
+      ],
+      "displacement_minus_ref": [
+        4.4557811362810895e-06,
+        5.347931250954119e-06
+      ],
+      "xN_minus_ref": [
+        -3.8413976968243446e-05,
+        -3.3380751932376995e-05
+      ],
+      "phase_density_minus_av": [
+        -0.0013602471212724732,
+        0.0013605213341114641
+      ],
+      "action_minus_target": [
+        -5.739851394181983e-07,
+        4.322661273370443e-08
+      ]
+    }
+  },
+  "first_principles_constant_mass_radiation_Bessel_angle_rad": 0.00026679747916198194,
+  "target_comoving_action_M2H0": 1.142989517143728e-13,
+  "normalisation_protocol": "initial angle shot on final eight complete oscillations"
+}

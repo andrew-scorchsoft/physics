@@ -1,0 +1,165 @@
+# Possible research directions, scored 1 (poor) to 5 (excellent). See DIRECTIONS.md for what each score means.
+# status: active | next | parked | idea | done | dropped.  Scores are judgement calls: record why when you change one.
+
+[[direction]]
+id = "D01"
+title = "Prove how compact a stable star can be"
+status = "active"
+importance = 4
+tractable = 2
+checkable = 5
+data = 4
+novel = 3
+fit = 4
+question = "Is 0.354 really the limit for any stable star in which sound is slower than light?"
+why = "Astronomers use the limit, but we've only found it described as unproven. A proof would mean anything more compact can't be an ordinary star."
+first = "Put a trial function into Chandrasekhar's stability test, as G07 does for black branes."
+kill = "A stable, causal star above the limit, or an existing proof. A December 2026 search found no proof, but others are working on it."
+from = ["G07", "R23", "C02"]
+notes = "explorations/star-compactness"
+
+[[direction]]
+id = "D02"
+title = "Repair the 'heaviest is most compact' rule"
+status = "idea"
+importance = 2
+tractable = 4
+checkable = 5
+data = 3
+novel = 2
+fit = 4
+question = "Is the heaviest star always the most compact one within a single connected family?"
+why = "The rule fails if separate families count. A repaired version would still help astronomers turn a mass limit into a size limit."
+first = "Look for a proof within one family, or one smooth example that breaks it."
+kill = "One connected stable family where a lighter star is more compact."
+from = ["R24", "C01"]
+notes = "explorations/star-compactness"
+
+[[direction]]
+id = "D03"
+title = "Use one star to test the speed of sound in dense matter"
+status = "next"
+importance = 5
+tractable = 3
+checkable = 4
+data = 5
+novel = 2
+fit = 4
+question = "What mass and radius would prove that sound beats the 1/3 limit inside a neutron star?"
+why = "It's a central question about dense matter. If the limit holds, a stable star of 2 suns under about 10.9 km would settle it."
+first = "Prove the version of D01 with the squared speed of sound capped at 1/3, then compare it with published masses and radii."
+kill = "D01 failing, or a published bound that already does better."
+from = ["D01", "C02"]
+
+[[direction]]
+id = "D04"
+title = "The least squeezable star"
+status = "idea"
+importance = 4
+tractable = 2
+checkable = 4
+data = 4
+novel = 3
+fit = 3
+question = "What's the smallest tidal deformability a stable star can have?"
+why = "Gravitational-wave detectors measure it. A proven minimum would help tell stars from black holes."
+first = "Extend the D01 search to compute tidal deformability."
+kill = "A stable star below the conjectured minimum."
+from = ["D01"]
+
+[[direction]]
+id = "D05"
+title = "The true minimum speed of chaos with charge"
+status = "parked"
+importance = 2
+tractable = 3
+checkable = 4
+data = 1
+novel = 4
+fit = 5
+question = "How slowly can chaos spread in a charged brane that's stable in every way?"
+why = "It would complete G07. Our best fully tested examples are upper estimates only."
+first = "Look for a proof using the exact thermodynamic criterion in the notes."
+kill = "Stable examples whose speed goes to zero at moderate charge."
+from = ["G07", "R22"]
+notes = "explorations/sound-and-chaos"
+
+[[direction]]
+id = "D06"
+title = "Close the horizon area gap"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 5
+data = 1
+novel = 4
+fit = 5
+question = "What's the exact area limit between 73.45% and 75.40%?"
+why = "It would finish the answer to Mohsenvand's question."
+first = "Apply the sharp trial function from G07 to the two-reading problem."
+kill = "A stable example that reaches 75.40%."
+from = ["G06B", "G07", "C08"]
+
+[[direction]]
+id = "D07"
+title = "Make the instability count watertight"
+status = "idea"
+importance = 2
+tractable = 3
+checkable = 5
+data = 1
+novel = 4
+fit = 4
+question = "Can computer-assisted proof show that the starting solutions in G06 exist?"
+why = "The theorem currently assumes them."
+first = "Enclose the first two solutions with interval arithmetic."
+kill = "A missing solution or a miscount."
+from = ["G06", "R16"]
+
+[[direction]]
+id = "D08"
+title = "Get direction from entanglement alone"
+status = "idea"
+importance = 5
+tractable = 1
+checkable = 3
+data = 1
+novel = 3
+fit = 2
+question = "Can a quantum state supply the directional information that G01 needs, without assuming any geometry?"
+why = "It's the closest thing here to the original question: why does gravity exist at all?"
+first = "Find a small quantum model where the directional data can be computed exactly."
+kill = "Two states with the same entanglement but different directional data."
+from = ["G01", "R08"]
+
+[[direction]]
+id = "D09"
+title = "A laboratory test for the entangled fluid"
+status = "idea"
+importance = 3
+tractable = 2
+checkable = 4
+data = 2
+novel = 3
+fit = 3
+question = "Could a cold-atom or optical experiment run the v12 energy test?"
+why = "It would turn a mathematical example into a measurement."
+first = "Work out how much noise and loss the 42% margin can take."
+kill = "Realistic losses removing the margin."
+from = ["DS12", "R07"]
+
+[[direction]]
+id = "D10"
+title = "Redo the galaxy warp test with full surroundings"
+status = "parked"
+importance = 3
+tractable = 2
+checkable = 4
+data = 5
+novel = 3
+fit = 2
+question = "Does the dark force limit survive a realistic map of what surrounds each galaxy?"
+why = "The strongest evidence against our v10 models depends on this step."
+first = "Rebuild the acceleration field from public catalogues."
+kill = "The public data not being complete enough."
+from = ["DS10", "R04", "C11"]

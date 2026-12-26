@@ -1,0 +1,122 @@
+{
+  "z": [
+    0.1791,
+    0.1993,
+    0.3519,
+    0.3802,
+    0.4004,
+    0.4247,
+    0.4497,
+    0.4783,
+    0.5929,
+    0.6797,
+    0.7812,
+    0.8754,
+    1.037,
+    1.363,
+    1.965
+  ],
+  "n": 15,
+  "checks": {
+    "notebook_all": {
+      "reference_profile_H0": 68.7032243152094,
+      "five_radius_signed_z_against_reference": -0.4528578008276586,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.437899610467099,
+      "profiled_chi2_reference": 6.307947465300781,
+      "profiled_chi2_five": 6.896821818267573
+    },
+    "notebook_up_to_1": {
+      "reference_profile_H0": 67.6833080994597,
+      "five_radius_signed_z_against_reference": 0.16639560741524564,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3960045965334542,
+      "profiled_chi2_reference": 3.512161602341295,
+      "profiled_chi2_five": 3.5372247892473645
+    },
+    "notebook_within_systematics_grid": {
+      "reference_profile_H0": 68.86876637507189,
+      "five_radius_signed_z_against_reference": -0.45548456774096235,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.4389004780704516,
+      "profiled_chi2_reference": 6.238718597730823,
+      "profiled_chi2_five": 6.831699723893438
+    },
+    "notebook_heldout_z_above_1": {
+      "conditional_predictive_delta_minus2logp": 0.5594957557499143
+    },
+    "quoted_diagonal_all": {
+      "reference_profile_H0": 68.36069460896827,
+      "five_radius_signed_z_against_reference": -0.45997703808340024,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.43713048094217366,
+      "profiled_chi2_reference": 6.317547299903779,
+      "profiled_chi2_five": 6.910882907362241
+    },
+    "quoted_diagonal_up_to_1": {
+      "reference_profile_H0": 67.79732401941715,
+      "five_radius_signed_z_against_reference": 0.1676102389514403,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3967865955342695,
+      "profiled_chi2_reference": 3.513194326548074,
+      "profiled_chi2_five": 3.537629447039229
+    },
+    "quoted_diagonal_within_systematics_grid": {
+      "reference_profile_H0": 68.41099465356184,
+      "five_radius_signed_z_against_reference": -0.46530971880329974,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.43734187986798795,
+      "profiled_chi2_reference": 6.2553756890496865,
+      "profiled_chi2_five": 6.853757740942976
+    },
+    "quoted_diagonal_heldout_z_above_1": {
+      "conditional_predictive_delta_minus2logp": 0.5668234226171904
+    },
+    "diagonal_of_notebook_all": {
+      "reference_profile_H0": 68.59723631917225,
+      "five_radius_signed_z_against_reference": -0.6323159038148175,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3608061630220771,
+      "profiled_chi2_reference": 5.435658752272072,
+      "profiled_chi2_five": 6.022263443670272
+    },
+    "diagonal_of_notebook_up_to_1": {
+      "reference_profile_H0": 67.82552905548052,
+      "five_radius_signed_z_against_reference": 0.0003158715741451694,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3219921063162395,
+      "profiled_chi2_reference": 2.8452990872251114,
+      "profiled_chi2_five": 2.9487872400157737
+    },
+    "diagonal_of_notebook_within_systematics_grid": {
+      "reference_profile_H0": 68.67479255281145,
+      "five_radius_signed_z_against_reference": -0.631987689452813,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.36121226304685494,
+      "profiled_chi2_reference": 5.36649733810336,
+      "profiled_chi2_five": 5.953674095109981
+    },
+    "diagonal_of_notebook_heldout_z_above_1": {
+      "conditional_predictive_delta_minus2logp": 0.4805368028527859
+    },
+    "all_SPS_instead_all": {
+      "reference_profile_H0": 68.81985217326165,
+      "five_radius_signed_z_against_reference": -0.48460362426009423,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3911005929647234,
+      "profiled_chi2_reference": 6.311924629495337,
+      "profiled_chi2_five": 6.844961953160539
+    },
+    "all_SPS_instead_up_to_1": {
+      "reference_profile_H0": 65.44206853794736,
+      "five_radius_signed_z_against_reference": 0.0269901606910462,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.35291385976791445,
+      "profiled_chi2_reference": 3.3977645356559827,
+      "profiled_chi2_five": 3.503422449927342
+    },
+    "all_SPS_instead_within_systematics_grid": {
+      "reference_profile_H0": 69.3066709038083,
+      "five_radius_signed_z_against_reference": -0.45560292386107737,
+      "expected_shift_if_five_radius_at_its_own_fitted_H0": 0.3916263642100103,
+      "profiled_chi2_reference": 6.235608847135696,
+      "profiled_chi2_five": 6.746848078380171
+    },
+    "all_SPS_instead_heldout_z_above_1": {
+      "conditional_predictive_delta_minus2logp": 0.42117791154066353
+    }
+  },
+  "source_input_hashes": {
+    "HzTable_MM_BC03.dat": "32ce92caf251cb60a7a837c71f1856bea2b44fa5c1041f85410d11cb8164da98",
+    "data_MM20.dat": "577ac2f346e346fe7cf94daa7b7000c05d04ebc8a029cda31e0d8643b956a485"
+  }
+}
