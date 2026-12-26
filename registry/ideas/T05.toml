@@ -207,7 +207,7 @@ scores = [3, 4, 3, 3, 2, 3, 3, 2]
 scorer_notes = ["2605.05375 already bounds the stochastic wave energy in an FLRW background; result hangs on the assumed millimetre cut-off."]
 notes = "explorations/ligo/classical"
 verdict = "false"
-outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, LIGO's limit means solids should give off at least 580 watts per kilogram, with each atom's mass anywhere within 3 angstroms. Cold copper shows less than 1e-10, so the gap is about 6e12. On the same condition LISA Pathfinder's limit misses by about 60, and the 2025 sodium fringes by about 640. The heating formula is Piccione's (2511.00644), the authors expected heating to be the strictest limit, and 2603.29230 had the idea of the clash. The authors expect the noise to change with distance, which could avoid all of it. There's a draft paper. AI referees checked the main results. No human specialist has read it."
+outcome = "False: nucleosynthesis doesn't limit this noise. Work on it led to a different result. If the noise is local and equally strong at every scale, LIGO's limit means solids should give off at least 580 watts per kilogram, with each atom's mass anywhere within 3 angstroms. Cold copper shows less than 1e-10, so the gap is about 6e12. On the same condition LISA Pathfinder's limit misses by about 60, and the 2025 sodium fringes by about 640. The heating formula is Piccione's (2511.00644), the authors expected heating to be the strictest limit, and 2603.29230 had the idea of the clash. The authors expect the noise to change with distance, which could avoid all of it. That isn't enough by itself if Newton's law holds inside nuclei and gravity doesn't drag on matter. There's a draft paper. AI referees checked the main results. No human specialist has read it."
 prior_check = "Searched on 26 December 2026 by the author and two referees: arXiv, the web, and papers citing the closest ones. The citing list for 2603.29230 was refused. We found no earlier example of the sodium calculation or of this use of the bound."
 
 [[idea]]
@@ -981,18 +981,182 @@ prior_check = "Searched on 26 December 2026 by the explorer and a referee: arXiv
 
 [[idea]]
 id = "T05-113"
-status = "active"
+status = "done"
 title = "Can a noise strength that changes with distance save classical gravity at all?"
 claim = "In linear postquantum gravity, with waves and still fields equally noisy at each wavelength, no dependence of the noise on wavelength passes both the measured heat in cold solids and the limit on energy in gravitational waves. If the strength depends instead on p^2, the combination every observer agrees on, the wave energy is zero or infinite. So the theory survives only by picking a preferred frame, or by treating waves and still fields differently."
 why = "Changing strength is the authors' own way out of both problems, but the two problems pull it in opposite directions. If this holds, it closes the main escape in our draft paper and turns a limit on the simplest version into one on a whole class of theories."
 first = "Search for the squeeze under other names. Then redo the least-energy sum in explorations/ligo/blur with heat in solids in place of the sodium clusters and no blur, by two methods, and check how the authors' running couplings treat waves."
 kill = "One noise function of wavelength that passes the heat, LIGO and wave-energy limits together, or a consistent p^2-dependent theory with finite, non-zero wave energy."
-closest = "2605.05375 uses running couplings to avoid too much wave energy, and 2402.17844 wants the noise to grow at short distances. Both opened. Pearle (quant-ph/9902046) has the p^2 step for collapse models. The combination is unsearched."
+closest = "2605.05375 uses running couplings to avoid too much wave energy, and 2402.17844 wants the noise to grow at short distances. Both opened. Pearle (quant-ph/9902046) has the p^2 step for collapse models. The combination is unsearched. Scorer: Add 1706.01856 (least decoherence for a classical Newtonian field) and 2109.14980 (that floor against cold copper). Both opened. They already hold the heat half in substance. Searched 26 December 2026 and found no paper that sets heat against wave energy for noise that runs. 2605.05375 and 2402.17844 say what the line claims."
 descendant = true
 helps = ["T16", "T17", "T18"]
 spotted_in = "T05-112"
 spotted_by = "orchestrating agent, LIGO round"
 spark = "Heat needs louder noise at atomic distances and the wave-energy limit needs quieter noise there. A rough, unchecked sum puts the least wave energy about 10^54 times over the limit for any wavelength dependence, with each atom's mass spread over 3 angstroms."
+scores = [3, 4, 4, 4, 3, 3, 4, 2]
+scorer_notes = ["Scored from the spark, before the work. Two halves that are each partly known, a sharp kill and code in hand, but the claim covers only noise shared by waves and still fields."]
+scored_by = "independent scorer, LIGO round"
+notes = "explorations/ligo/running"
+verdict = "changed"
+outcome = "No, not on its own, but for a simpler reason than the claim. If Newton's pull holds inside nuclei, noise of any strength at each frequency and wavelength heats cold copper by at least 0.049 watts per kilogram, 5e8 times what we allow. That floor is known in substance. Changing strength does remove the clash between LIGO and heat if atoms are only known to be smaller than 3 angstroms. The original claim, from wave energy, holds if waves and still fields share one strength at each wavelength and there's no friction: at least 10^50 times too much. The first version's headline was false and one theorem was infinite as written. Both are repaired and rechecked by an AI. Ways out are gravity that fades below about 2 picometres, friction in gravity's own response, or noise linked to its kicks. No specialist has read it."
+prior_check = "Searched INSPIRE's citing lists, arXiv and the web on 26 December 2026. The floor is Tilloy and Diosi (1706.01856), the trade-off 2203.01982, the copper limit Vinante and Ulbricht (2109.14980), who already found a least blur of 4.6 picometres. The wave squeeze is in outline in gr-qc/9302028. We found no earlier limit on this noise from exciting carbon-12, or the wave product."
+
+[[idea]]
+id = "T05-122"
+title = "Which quiet thing in nature limits blurred classical gravity best?"
+claim = "Spontaneous excitation of cold matter between 1 and 100 micrometres in wavelength closes the last gap for blurred classical gravity with quiet waves, below the 37 micrometres that force tests allow."
+why = "It would join the bound from quiet atoms to the bound from force tests, and leave only waves that don't gravitate."
+first = "List materials with a strong quadrupole transition from 10 to 300 micrometres and a measured limit on self-heating, then put each through Theorem 1 in explorations/ligo/running/PROOF.md."
+kill = "No known material gets above about 13 micrometres, even with perfect limits on heat."
+closest = "explorations/ligo/running has one rough case, molecular hydrogen in dark clouds. Not searched further. Scorer: Searched 26 December 2026: no earlier use of the 28 micrometre line, or of any cold molecule, for this. Scorer's rough scaling of h2_line, unchecked: a limit of 10^-11 W/kg on solid hydrogen would give about 17 micrometres and on solid deuterium about 24, so rotating molecules alone don't reach 37."
+descendant = true
+helps = ["T16", "T17"]
+spotted_in = "T05-113"
+spotted_by = "LIGO running agent"
+spark = "Hydrogen's 28 micrometre line gives 10^2.7 too much wave energy at 1/k = 4.5 micrometres, which means a Gaussian blur above about 11 (8 if only the noise that blurred matter feels is counted). It needs level noise near the light cone and no extra friction. A referee confirmed the numbers."
+scores = [2, 3, 3, 3, 3, 2, 2, 1]
+scorer_notes = ["A bounded survey with a named method, but it needs level noise and no friction, and any answer between 13 and 37 micrometres is neither a pass nor a kill."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-123"
+title = "Does any classical gravity make nuclei jump by themselves?"
+claim = "If matter feels a classical metric in the usual way, and Einstein's response holds at 10^-14 metres, every deuteron must break up faster than 10^-21 per second, about 10^14 times above what heavy water allows, whatever the noise."
+why = "It uses no wave energy and no cosmology, so it would test classical gravity's waves alone."
+first = "Work out the least rate with the full stress tensor and a real deuteron, and check whether linked noise of the kind in 2611.17642 is allowed in a theory where matter only feels the metric."
+kill = "A consistent theory where the field's noise and the kicks cancel (2611.17642 allows it for one object in Regime II), or where extra friction hides the kicks, while matter still moves in the metric."
+closest = "Tilloy and Diosi (1706.01856) have the same step for Newton's pull. quant-ph/0411019 uses heavy water for collapse models. Both opened. Scorer: 2611.17642 (opened): its Regime II is a local classical-record model in which the single-object noise 'is then unrestricted', so 'whatever the noise' is too strong as worded. Add 2412.04839 (opened): classical-quantum scattering, where the classical field can be excited. It has no rate for nuclei. Also running/blind/REPORT.md and running/DEAD-ENDS.md, for carbon-12 and the friction escape (10^17 per second for deuterium)."
+descendant = true
+helps = ["T04", "T17"]
+spotted_in = "T05-113"
+spotted_by = "LIGO running agent"
+spark = "squeeze.py gives at least 1.5e-21 per second for the wave part alone, against a limit of 4e-36. Heat already demands a blur above 2e-12 metres, so this matters only as a cleaner argument. Unchecked. Partly done since: blind/REPORT.md has carbon-12 at 10^20 too much from Newton's pull alone, confirmed by a referee."
+scores = [3, 3, 3, 4, 2, 3, 3, 2]
+scorer_notes = ["Mostly overtaken by our carbon-12 floor, which is larger and refereed. The open part is linked noise, and a published model already leaves one object's noise unrestricted."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-124"
+title = "Does the noise in postquantum gravity really grow at short distances?"
+claim = "At one loop, with the pole rule that makes the noise positive, the couplings of postquantum gravity don't run as a sign-flipped copy of quantum quadratic gravity, and the strength for real waves doesn't run at all."
+why = "The authors rest two opposite hopes on this running, and it hasn't been calculated."
+first = "Do the one-loop correction to the two-point function in a scalar model with noise and a cubic term, using their mod-squared pole rule, and compare with the sign-flip guess."
+kill = "The one-loop result matches the sign-flipped beta functions."
+closest = "2402.17844 gives the sign-flip argument and says further work is needed. 1403.4226 has the quantum running. Not searched further. Scorer: 2402.17844 (opened) does say this, and also that 'a greater understanding of the pole prescriptions in loop diagrams' is needed. Add 2403.02397 (abstract only): the usual beta functions of quadratic gravity don't describe how amplitudes depend on momentum, so the claim must say which running it means. None of the 17 papers citing 2402.17844 has a title that suggests a loop calculation (INSPIRE, 26 December 2026)."
+descendant = true
+helps = ["T17"]
+spotted_in = "T05-113"
+spotted_by = "LIGO running agent"
+spark = "2402.17844 wants more noise at short distances, and 2605.05375 cites the same running as a way to cut wave energy, which needs less."
+scores = [2, 2, 2, 3, 3, 3, 3, 2]
+scorer_notes = ["The question is real and the authors leave it open, but a scalar toy can't settle a claim about gravity, and 'running' has two meanings that give different answers."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-125"
+title = "How much friction would hide classical gravity's heat, and would we have seen it?"
+claim = "Any friction strong enough to hide 0.049 watts per kilogram in copper below a thousandth of a kelvin, and that couples to mass, would already show up as damping in vibrating solids or free atoms."
+why = "Friction is the one way out that keeps gravity's pull unchanged. Closing it would leave only a change to gravity at short range."
+first = "Write the least drag at each frequency as Down - Up >= 2 x (floor squared)/(noise allowed) for copper's vibrations, with a bath colder than the sample, and compare with the best quality factors of crystals and with atoms in free fall."
+kill = "The drag needed at every frequency is below what has been measured."
+closest = "1408.6460 (abstract opened) adds friction to the Diosi-Penrose model and says it still contradicts known facts unless the cut-off is large. 2109.14980 says a bath near 1 kelvin changes nothing. Not searched further. Scorer: Add 2401.04665 and 1907.06046 (opened): measured limits on drag in dissipative Diosi-Penrose and CSL models, from levitated particles. Add 2301.07661 (opened): the many-body friction model. 1408.6460 is now opened in full, not just the abstract: it takes a bath of a few kelvin and still finds the model unphysical unless the cut-off is large. No paper found that asks how much drag would hide the heat floor. Scorer's rough sum, unchecked: about 100 per second at copper's top frequency is enough, far below ordinary damping there, but the same drag with a cold bath would pull about 10^7 W/kg out of copper at room temperature. Reword the test around that. The way out is a bath that is always as warm as the sample."
+descendant = true
+helps = ["T05", "T17"]
+spotted_in = "T05-113"
+spotted_by = "LIGO running agent"
+spark = "A referee showed that a record of the lowering operator obeys the trade-off and never excites the ground state. For noise with a sharp hole, only about 100 per second hides xenon's kicks. Copper at millikelvins looks much harder to hide, but nobody has done the sum."
+scores = [3, 4, 3, 4, 3, 3, 3, 2]
+scorer_notes = ["Cheap, and probably right, but not by the route given: the drag is hidden inside a vibrating solid, and it should show instead as warm matter cooling by itself.", "Later check by the paper's author, unrefereed: the warm-matter test gives 10^7 W/kg only for the 150 per second needed at LIGO's cap with atoms 3 angstroms wide. For the friction that would hide the 0.049 W/kg floor it gives about 2e-8 W/kg, so it doesn't close that way out."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-126"
+status = "done"
+title = "How quickly can classical gravity's noise fade between a still field and a wave?"
+claim = "For noise that is positive and causal in the cosmic rest frame, no smooth kernel drops by the 10^16 needed between a pattern at rest in the lab and a light-speed wave of the same wavelength, while meeting LISA Pathfinder's limit at millihertz."
+why = "It's the best way left to keep the two-constant theory alive with blur. Closing it would leave only waves that don't gravitate or that die out."
+first = "Take N(w, k) as a function of w/(c k), move the lab at 370 km/s through the cosmic frame, and find the steepest fall allowed by positivity and a causal response."
+kill = "One explicit positive, causal kernel that drops by 10^16 and passes Pathfinder and the sodium fringes."
+closest = "T05-110 asks for the size of the drop without blur. 2605.05375 finds memory after integrating fields out, but doesn't use it as a cure. Not searched further. Scorer: Kernel: N = 1/(1 + (w/(0.01 c k))^10) in the cosmic frame. It is positive, smooth for k > 0 and, being rational in w, has a causal filter. A lab pattern has w/(ck) at most 0.0012, so N is 1 there to nine figures. For light it's 10^-20. Still-field tests (Pathfinder, sodium) then read the same as in explorations/ligo/blur. The survivor in running/blind/REPORT.md is already a kernel of this kind. The idea's own references are described correctly. The live question is what this costs: the loss for matter at light-speed frequencies rises by the same factor."
+descendant = true
+helps = ["T17", "T04"]
+spotted_in = "T05-112"
+spotted_by = "LIGO blur agent"
+spark = "Every noise function of wavelength alone fails by at least 10^15.9, so all the freedom left is in frequency."
+scores = [2, 5, 4, 5, 1, 2, 3, 2]
+scorer_notes = ["False as worded, by a one-line kernel from this scorer that nobody has checked."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/running/scores.json"
+verdict = "false"
+outcome = "False as worded. The scorer wrote down a positive, smooth, causal noise strength that is unchanged for a pattern at rest in the lab and 10^-20 of that for light. It works in one preferred frame. Nobody has checked it, but the blind agent's surviving model for T05-113 is of the same kind."
+prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web."
+no_prediction = "It's about which noise functions are allowed, not what nature does."
+
+[[idea]]
+id = "T05-127"
+title = "Does the Galaxy turn classical gravity's noise into light?"
+claim = "If short gravitational waves made by the noise don't gravitate, infrared sky surveys still rule out blur below about 3 micrometres, because the Galaxy's magnetic field turns some of the waves into light."
+why = "It tests the one escape that the energy argument can't touch."
+first = "Repeat the conversion with a published model of the Galaxy's field and gas, and compare with measured infrared brightness at 4 to 30 micrometres."
+kill = "Predicted light below the measured sky for every blur above 1 micrometre."
+closest = "2309.14765 limits any wave background this way, from 10^7 to 10^35 Hz. Opened. It doesn't mention this theory. Scorer: 2406.17853 (opened) is closer than 2309.14765. It uses the Jansson-Farrar model of the Galaxy's field and measured backgrounds from 10^9 to 10^26 Hz, infrared included, and is 10 to 100 times tighter in strain. Also 2611.15218 (opened): turbulence, 10^12 to 10^18 Hz, up to 100 times tighter again for its thin-gas case. Neither mentions this theory. Read by eye from Fig. 6 of 2406.17853, unchecked: our waves are about 600 times over the strain limit at 1 micrometre, several times over at 3, and about level at 5."
+descendant = true
+helps = ["T16", "T15"]
+spotted_in = "T05-112"
+spotted_by = "LIGO blur agent"
+spark = "At 1 micrometre the waves come to about 2e23 critical densities near 6e13 Hz, above the limits read off that paper's Figure 3 for both field strengths. At 3 micrometres only the stronger field excludes them. At 5 neither does."
+scores = [2, 5, 3, 3, 2, 2, 2, 1]
+scorer_notes = ["Half done: the published-model calculation it asks for already exists, and reading that graph gives roughly the claimed 3 micrometres. It tests one odd case, waves that don't gravitate but still turn into light."]
+scored_by = "independent scorer, LIGO round"
+
+[[idea]]
+id = "T05-128"
+status = "done"
+title = "LISA Pathfinder and LIGO already contradict unblurred classical gravity"
+claim = "With mass in atomic nuclei and noise that is equally strong at every scale, the two-constant theory makes LISA Pathfinder's cubes jitter so much that it would need about 10^30 times more noise than LIGO allows."
+why = "It would replace a contradiction of 640, which rests on a delicate interference experiment, with a far larger one that needs no quantum superposition."
+first = "Check that the action's loss term really kicks a solid cube at millihertz as a sum over its nuclei, then redo the number with the measured nuclear sizes."
+kill = "A reason why the loss term doesn't push the cube's centre of mass, or an earlier paper with the number."
+closest = "2511.10738 expects heating to give the most stringent bound. 2603.26075 and 2605.05375 use Pathfinder for the other half of the trade-off. All opened. Scorer: Add explorations/ligo/blur/REFEREE.md, section 1 and its table. 2603.29230 (opened) has the limits from both sides with LIGO and Pathfinder, and says the original model 'is observationally excluded' when they are 'naively combined'. 2603.26075 has both halves with Pathfinder, for smooth cubes. The 10^30 needs mass in nuclei. The referee found that it all but vanishes for a smooth cube, so it isn't a like-for-like replacement for 640. Heat in copper and cold atoms already do that job."
+descendant = true
+helps = ["T16", "T18"]
+spotted_in = "T05-112"
+spotted_by = "LIGO blur agent"
+spark = "blur.py with no blur gives a factor of 7e30 for Pathfinder against 1e17 for sodium. Unchecked."
+scores = [2, 5, 4, 4, 1, 2, 2, 2]
+scorer_notes = ["Already done: our own referee derived the recoil, simulated it and got 10^30.8 with mass in nuclei."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/blur/REFEREE.md"
+verdict = "held"
+outcome = "Already done here before it was logged. The blur referee derived the recoil, simulated it and got 10^30.8. The size needs mass in nuclei and all but vanishes for a smooth cube, so it doesn't replace the sodium figure like for like. Heat in copper is the better test."
+prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web. 2603.29230 already calls the original model excluded when interference and gravitational-wave limits are naively combined."
+no_prediction = "It compares limits that have already been measured."
+
+[[idea]]
+id = "T05-129"
+status = "done"
+title = "One number for how much blur gravity can hide"
+claim = "Published torsion-balance data force at least half of Newton's pull to survive at a wavenumber of 10 per millimetre, for every blur shape that is never negative in wavenumber."
+why = "A limit with no assumed shape can be used by any theory of blurred, fat or nonlocal gravity. It would also settle T05-22 in a form that can't be dodged by a faint tail."
+first = "Use the linear templates in explorations/ligo/blur/scripts/anyshape.py to minimise R at one wavenumber at a time, with chi-squared at most 6.17 above Newton."
+kill = "A shape with less than half left there that still fits."
+closest = "2611.38148 bounds spheres with a kurtosis condition. T05-22 asks for a length and not a curve. Scorer: 2611.38148 (opened) is described correctly. Searched 26 December 2026: no limit for every shape found. 2509.02801 (opened) recasts the same balance data as a gravity strength that runs with wavenumber, for light fields only. Scorer's check, in a full refit with force.py that nobody has rechecked: R = 0 at 10 per millimetre, back to 1 within 0.3% on either side and exactly Newton elsewhere, raises chi-squared by 5.1, inside the 6.17 allowed. If R may only fall with wavenumber, at least about 0.70 must survive there (linearised, 160 steps). So the reworded claim holds and is nearly answered."
+descendant = true
+helps = ["T16", "T19"]
+spotted_in = "T05-112"
+spotted_by = "LIGO blur agent"
+spark = "The balance's torque is linear in R(k), so the worst shape is a convex problem. Our least-energy shape keeps about 0.74 at 10 per millimetre and nothing past 25."
+scores = [2, 5, 5, 4, 1, 2, 3, 2]
+scorer_notes = ["False as worded: ordinary gravity with a very narrow notch down to zero at 10 per millimetre still passes the balance's test."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/running/scores.json"
+verdict = "false"
+outcome = "False as worded. Ordinary gravity with a very narrow gap at 10 per millimetre still passes the 2020 torsion balance, with chi-squared up by 5.1 against 6.17 allowed. If the pull may only fall with wavenumber, at least about 0.70 of it must survive there. One AI's fit, not rechecked."
+prior_check = "Short search by the scorer on 26 December 2026: arXiv and the web. No limit for every shape found."
+no_prediction = "It says what an existing experiment can rule out."
 
 [[idea]]
 id = "T05-114"

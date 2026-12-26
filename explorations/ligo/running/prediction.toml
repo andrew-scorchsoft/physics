@@ -1,0 +1,12 @@
+# Proposed prediction from T05-113. No id: the parent session assigns one. A referee gave 11 for the lower edge. Nobody has checked this wording.
+[[prediction]]
+title = "If blur plus quiet waves is what saves the postquantum theory, gravity between small bodies weakens somewhere between about 11 and 37 micrometres"
+expect = "With a Gaussian blur of length l on every body, for waves as well as still fields, Newton's pull between point masses falls to 43% of its usual size at a separation of 2l, with l between about 11 and 37 micrometres. The lower edge is 8 if only the noise that blurred matter feels is counted."
+because = "Theorem 1 in explorations/ligo/running/PROOF.md, with cold molecular hydrogen's 28 micrometre line. NUMERICAL, and the lower edge is rough. It needs the linear theory, waves that gravitate, noise that stays level within 50% of the light cone near that wavelength, and matter that loses energy to gravity no faster than Einstein says. A blur of 1 micrometre survives if the noise has a deep hole there (blind/REPORT.md)."
+from = ["T05-113", "T05-112"]
+where = "Short-range force tests at separations from 50 micrometres down to about 15. The 2020 balance reached 52 micrometres."
+fails_if = "Newton's pull is confirmed to 20% at a separation of 16 micrometres. Then blur survives only if the waves don't gravitate, matter has extra friction, or the noise has a hole where waves live."
+rivals = "Seeing gravity weaken wouldn't favour this theory. Fat gravitons and nonlocal gravity predict the same thing."
+status = "waiting"
+date = "2026-12-26"
+by = "LIGO running agent"

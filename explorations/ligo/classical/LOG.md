@@ -104,3 +104,35 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 51. **Quotations checked at the source:** the three pieces from 2402.17844, its "depends on the initial value", the last section of 2109.14980 on "classical channel gravity", and Oppenheim's sentence on heating (through an automated reader).
 52. **Cut to stay at 7 pages:** Figure 1 is smaller, the margins are 1 to 3 mm tighter, and "The full theory" is now one sentence.
 53. **Not checked by anyone but the author AI:** the wording changes in item 49, the added sentence on linearity (it follows the referee's suggestion), and the status box. **Not checked by the fifth referee:** the sodium beam average, four rows of Table 1, the 10^4 and 10^16 under "Blurred gravity", and the one-loop figure. Earlier checks cover the first three. The original copper paper is still unopened.
+
+## Eighth pass, adding Theorem 3 on changing strength (26 December 2026)
+
+54. **Added to the paper:** the referee's theorem from `../running/REFEREE.md`, part 5, as Theorem 3, with its proof, assumptions, table, caveats and credits. The paper is now 8 pages. The type went from 12 to 11 point to fit.
+55. **The proof, read line by line.** We agree. Checked in `scripts/heat.py` by separate code: the trade-off (positive just above the bound, negative below), the thermal-state step (random level systems, noise at any frequency), the copper heat two ways, and the carbon rate. The general formula gives back 2109.14980's own 4.6 x 10^-12 m at its own 10^-11 W/kg.
+56. **Changed from the referee's words:**
+    - "A solid in a thermal state" joins the assumptions, because the proof uses it.
+    - "Nuclei lie within a radius a" became "nuclei each lie within a radius a".
+    - The copper row gives one limit, 10^-10 W/kg, and Section 2 says it's ten times what 2109.14980 uses.
+    - "About 10^5" extra jumps for carbon became "some 10^4 to 10^5". The least shape needs 1.7 x 10^4 and a likely one 9 x 10^4.
+    - Credit: 2109.14980 rules out a cut-off near 10^-14 m using published experiments in general, with LISA Pathfinder as its example, so the paper doesn't say the copper limit did it.
+57. **WRONG, see item 61. Found while checking:** copper needs far less friction than the referee's text suggests. At 0.01 kelvin, slowing each atom at 0.012 per second would carry the floor's heat away. The free-atom test wouldn't notice that. The paper says so.
+58. **Left out: the sentence on waves** between 2 picometres and 10 micrometres. Its proof was being rewritten at the time, and we haven't checked it.
+59. **Sources opened:** 1911.08765 (copper-65's 3.9022 fm, which it takes from a 2013 compilation), 1312.5975, 0808.2868, 2611.17642, quant-ph/0001041 and quant-ph/0411019. **Abstracts only:** 2504.10587 and Pearle and Squires (1994). The referee's report gives quant-ph/0001041 no authors. They are Pearle, Ring, Collar and Avignone. Jones, Pearle and Ring wrote quant-ph/0411019, on deuterium.
+60. **Checked by nobody but the author AI:** the final wording of the new subsection, the new abstract, the new status box, and item 57.
+
+## Ninth pass, after the sixth referee (26 December 2026)
+
+61. **The sixth referee read the 8-page paper cold.** It couldn't break the numbers of any theorem. It found the friction paragraph wrong in substance (item 57 was wrong) and "within 6 fm" false for real copper. All eight fixes are in, and four of the optional ones.
+62. **Checked by our own derivation first:**
+    - *0.60 hbar G/s^3.* Agree. The integral of f(1 - r^2/R^2) is 1 - s^2/R^2, Cauchy-Schwarz bounds it by the root of (int f^2)(32 pi R^3/105), and R^2 = 7s^2/3 is the best choice.
+    - *Carbon with no edge.* Agree, by a different route. For a density growing as r^2 out to X, the potential inside is linear in r^2, and 1/r^5 lies above that line outside. The kernel is positive, so no other one-sign shape with the same s has less energy: 14/9 x (7/9)^2.5 = 0.830. Rate 3.1 x 10^-16 per second, gap 4.5 x 10^19.
+    - *Friction.* Agree that (rate up) x (rate down) is at least the floor squared, that a separate bath can't lower the rate up, and that the field's own drag can. We get a lag of 9 picoseconds, or 4.5 x 10^-4 per second.
+63. **Where we differ from the referee, on friction:**
+    - *"From a bath below about 0.2 kelvin" became "from a cold bath".* The 0.2 multiplies the drag by the heat in the vibrations. That holds for kicks with wavelengths longer than the atom's spread, but these are about 1,000 times shorter. An exact sum for one bound atom shows the simple formula failing (`one_atom` in `scripts/heat.py`). Our own rough limit is tens of kelvin. 2109.14980 also says that a bath near 1 kelvin wouldn't help, using the simple formula. We haven't settled that with its authors' model.
+    - *Added "on nuclei faster than about 100 km/s (slower ones feel far less)".* With the least noise, a slow nucleus can't lose energy by recoiling, for the same reason.
+64. **Other words changed:** "for noise 8 pi times stronger than here" after 0.54 angstroms, because 2111.13490 uses Penrose's convention (its heating formula is 8 pi times 2109.14980's, and 2506.05507 says the two conventions differ by 8 pi). "Where that's positive" in the proof. A short proof sketch for carbon in the appendix.
+65. **Warm matter.** The idea was that such friction would cool copper at room temperature by 10^7 W/kg. It doesn't hold for the friction Theorem 3 needs: about 2 x 10^-8 W/kg. So it isn't in the paper. At LIGO's cap (150 per second) the classical formula does give 1.1 x 10^7. That isn't in the paper either.
+66. **Layout:** the proof of Theorem 3 is now an appendix, the margins are 1 to 3 mm smaller, and the figure is a little smaller. 8 pages.
+67. **Sources opened:** 2604.06891, 1408.6460, 2111.13490 and 2506.05507, at the passages cited. 2504.10587 was searched, not read in full.
+68. **Not taken:** the newer carbon strength (2005.04072, 4% lower), and the estimate that a fixed-frame drag would slow the Earth in about a year. We haven't checked either.
+69. **Checked by nobody but the author AI:** items 62 to 65, the final wording, the new abstract and the status box.
