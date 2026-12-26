@@ -136,3 +136,14 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 67. **Sources opened:** 2604.06891, 1408.6460, 2111.13490 and 2506.05507, at the passages cited. 2504.10587 was searched, not read in full.
 68. **Not taken:** the newer carbon strength (2005.04072, 4% lower), and the estimate that a fixed-frame drag would slow the Earth in about a year. We haven't checked either.
 69. **Checked by nobody but the author AI:** items 62 to 65, the final wording, the new abstract and the status box.
+
+## Tenth pass, a missed credit (26 December 2026)
+
+70. **Kafri, Milburn and Taylor, [1404.3214](https://arxiv.org/abs/1404.3214), read in full.** Six AI referees and three searches missed it. What it has:
+    - *Section 1.* Newton's law on a lattice of spacing a, made by weakly measuring the mass at each site and feeding it back as a force. The noise has no memory. They say this reaches the least noise for any theory that carries only classical information, relying on their two earlier papers.
+    - *Section 4.* Heat of about (G hbar/a^3) x mass, marked "~". It multiplies a damping rate, about G m^2/(hbar a), by the kinetic energy that particles tend to once their momentum is fully scrambled over the lattice. No constant is derived, and "a detailed description requires the addition of other forces and particle species". A rubidium condensate gives a well above 10^-13 m. The Earth, set against the 10^17 W of sunlight it absorbs, gives a well above 10^-12 m. We get the same two lengths from their inputs.
+    - *Section 5.* Such models "most likely" break down at lengths longer than expected for new gravitational physics, but tests of Newton's law at short distances "remain before these bounds become complete". So the way out that we call the weak point is theirs too.
+    - *Not in it:* noise that varies with frequency or wavelength, a solid with binding, the constant 0.60 for real nuclei, cold copper, or exciting a nucleus.
+71. **[1311.4558](https://arxiv.org/abs/1311.4558) and [1401.0946](https://arxiv.org/abs/1401.0946), read in full.** The first proves that a classical force between two oscillators, with no memory, adds noise of at least twice the coupling. The second applies that to gravity, and finds a least noise, a heating rate, and agreement with Diosi's model. That's our trade-off for two bodies, before 2203.01982. Both are now credited.
+72. **Changed in the paper:** "Earlier work", the credits, and "What's ours is small". That no longer claims "any thermal state" by itself. With memoryless noise the heat doesn't depend on the state, so only the wider noise is ours. The credits were shortened to stay at 8 pages, and Layton and co-authors are now paraphrased, not quoted.
+73. **Checked by nobody but the author AI:** the new sentences.
