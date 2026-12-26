@@ -94,6 +94,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R73](#r73) | Two charged horizons can differ in entropy density and shear viscosity by 3.0689% while agreeing in mass, flux, chemical potential and any finite list of optimised shear readings through s = 2.7. Both pass the linear mode tests at all real momenta. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
 | [R74](#r74) | With a common third-derivative bound near the horizon and small fixed worst-case timing error, four well-placed work settings match the full record's leading worst-case accuracy as the last setting increases. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear/bounds) |
 | [R75](#r75) | In the one-scalar class of G09, the finite-list ambiguity can survive the coupled stability tests for every real momentum, with a positive gap depending on the range. | 🔗 Conditional | 👀 Read only | [notes](explorations/stable-shear) |
+| [R78](#r78) | Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R79](#r79) | The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R80](#r80) | One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
+| [R81](#r81) | With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record. | 🔗 Conditional | 👀 Read only | [G12](PAPERS.md#g12) |
 
 ## Details
 
@@ -771,3 +775,43 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Uses the stated mode reduction with standard quantisation and the G09 shooting argument. No percentage or mock-value fit follows for this pair.
 - **Source:** [notes](explorations/stable-shear)
+
+<a id="r78"></a>
+### R78 · 🔗 Conditional
+
+**Any prescribed finite list of nonzero shear frequencies, derivatives and finite work data can leave unequal horizon areas. The exact complex response on any infinite set of distinct frequencies fixes the radial profile under the analyticity assumptions.**
+
+- **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r79"></a>
+### R79 · 🔗 Conditional
+
+**The dissipative shear response divided by frequency has its strict minimum at zero. One real frequency or two imaginary ones give an area interval with relative width quadratic in the low-frequency scale.**
+
+- **Why:** The energy of each real wave projection increases inwards. A second argument controls the difference of two imaginary-frequency radial flows. The existing two-frequency area ceiling is due to Mohsenvand.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The quantitative lower bounds use a cap on q at the horizon, a known nonextremal parameter g and the massless shear wave equation. Frequency resolution or long causal records are required.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r80"></a>
+### R80 · 🔗 Conditional
+
+**One finite cosine strain-rate pulse separates the R73 pair at half-duration 600 with absolute error 0.010 in normalised work. At fixed geometry the cosine minimises the leading excess of normalised work over area as duration grows.**
+
+- **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm.
+- **Source:** [G12](PAPERS.md#g12)
+
+<a id="r81"></a>
+### R81 · 🔗 Conditional
+
+**With a common derivative bound of order r at least three, the worst-case rate improves through r+1 exact settings. For small fixed timing errors, two well-placed settings achieve the leading precision of the entire noisy record.**
+
+- **Why:** Cancellation of decaying terms gives an upper bound. A clipped logarithm supplies matching examples even for adaptive settings, after a change of the physical area profile and analytic correction.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The action is unknown and can vary. Work settings are exact. The timing errors are bounded and may be correlated. The result counts readings rather than trials and has no uniform analytic norm assumption.
+- **Source:** [G12](PAPERS.md#g12)

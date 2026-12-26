@@ -30,6 +30,7 @@ flowchart TD
     G09["G09<br/>Finite shear readings"]
     G10["G10<br/>Every sound limit"]
     G11["G11<br/>Gas clouds"]
+    G12["G12<br/>Horizon entropy from shear"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -52,6 +53,8 @@ flowchart TD
   G08 --> G10
   G11 --> G10
   G08 --> G11
+  G04 --> G12
+  G09 --> G12
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

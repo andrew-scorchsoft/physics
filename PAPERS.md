@@ -258,3 +258,17 @@ If sound in a gas cloud never passes a set speed, no arrangement of the gas beat
 - **Results:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
 - **AI used:** Claude
 - **Checks so far:** Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes.
+
+<a id="g12"></a>
+## G12 · How much horizon entropy can shear measurements reveal?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-12/horizon-entropy-from-shear.pdf) · [Source and files](papers/gravity/gravity-12)
+
+Two charged horizons can hide a 3.0689% entropy difference from any chosen finite list of early shear tests. A single longer strain ramp separates them.
+
+**Verdict:** The normalised work of a cosine strain rate gives a two-sided area estimate with a known geometric bound. The examples use designed gravity models. No microscopic realisation or specialist review.
+
+- **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
+- **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
+- **AI used:** OpenAI Codex with parallel research and review agents
+- **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
