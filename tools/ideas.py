@@ -16,7 +16,7 @@ for c in RESCORES:
     i = next((i for i in EVERY if i["id"] == c["id"]), None)
     if not i: raise SystemExit(f'rescores.toml: unknown id {c["id"]}')
     if "scores" not in i: raise SystemExit(f'rescores.toml: {c["id"]} has no first score yet')
-    i["history"].append((i["scores"], c)); i["scores"] = c["scores"]
+    i["history"].append(({k: i[k] for k in ("scores", "settled") if k in i}, {"scores": c["scores"], "settled": c.get("settled", i.get("settled", False))}, c)); i.update(i["history"][-1][1])
 IDEAS, INBOX = [i for i in EVERY if "scores" in i], [i for i in EVERY if "scores" not in i]
 CRIT, TERR = R["criterion"], {t["id"]: t["name"] for t in R["territory"]}
 TIER = {t["key"]: t["name"] for t in R["tier"]}
@@ -87,7 +87,7 @@ def pages():
         o += [f'| {total(i)} | {link(i)} | {i["spotted_in"]} | {STATUS[i.get("status", "unexplored")]} |' for i in late] + [f'| Not scored yet | {link(i)} | {i["spotted_in"]} | {STATUS[i.get("status", "unexplored")]} |' for i in INBOX] + [""]
     if RESCORES:
         o += ["## Challenged scores\n", "| Date | Direction | Change | Why |", "| --- | --- | ---: | --- |"]
-        o += [f'| {c["date"]} | {link(i)} | {total({**i, "scores": old})} → {total({**i, "scores": c["scores"]})} | {c["why"]} |' for i in IDEAS for old, c in i["history"]] + [""]
+        o += [f'| {c["date"]} | {link(i)} | {total(old)} → {total(new)} | {c["why"]} |' for i in IDEAS for old, new, c in i["history"]] + [""]
     lit = sorted((i for i in EVERY if anomalies.lead(i["id"])), key=lambda i: (-anomalies.lead(i["id"]), -total(i) if "scores" in i else 0, i["id"]))
     if lit:
         o += ["## Where data might be pointing\n", "These ideas might explain [something odd in real data](ANOMALIES.md). One that passed a test on a second, unrelated dataset goes to the front of the queue. An untested link is only a hint.\n", "| Direction | Anomaly | Second dataset | Score |", "| --- | --- | --- | ---: |"]
@@ -116,7 +116,7 @@ def pages():
             if i.get("settled"): o.append("- **Capped at 40:** a scorer or a later search judged this already settled.")
             if "doubt" in i: o.append(f'- **One scorer thinks this is already settled:** {i["doubt"]}')
             if "spotted_in" in i: o.append(f'- **Spotted in:** {i["spotted_in"]}. {i["spark"]}')
-            for old, c in i["history"]: o.append(f'- **Score challenged on {c["date"]} by {c["by"]}:** {total({**i, "scores": old})} became {total({**i, "scores": c["scores"]})}. {c["why"]}')
+            for old, new, c in i["history"]: o.append(f'- **Score challenged on {c["date"]} by {c["by"]}:** {total(old)} became {total(new)}. {c["why"]}')
             o += extras(i)
             o.append("")
         for i in (i for i in INBOX if i["id"][:3] == t):

@@ -561,3 +561,54 @@ descendant = false
 helps = ["T07", "T08", "T17", "T20"]
 scores = [2, 3, 3, 3, 3, 3, 3, 3]
 scorer_notes = ["Good benchmark idea; the 8 of 20 threshold is arbitrary and success depends on how generously the universes are designed."]
+
+[[idea]]
+id = "T18-101"
+title = "Do pushes help at fourth order if the classical rival must obey mechanics?"
+claim = "There is a finite quantum data set at fourth order whose moments with no push have a classical model, but whose full set of averages and Poisson-bracket responses can't come from any classical Hamiltonian system in which the pushed quantity is the one read out."
+why = "At third order such a system copies everything, and against freely chosen noise models pushes never help. If mechanics changes that, pushing becomes a new kind of quantum test that needs no known bounds on the outcomes."
+first = "Write positivity of averages of squares built from 1, X_i, X_iX_j and {X_i,X_j}. Evaluate that matrix with quantum data for two readings of a qubit and of a weakly anharmonic oscillator, with enough readout noise that the plain moments are classical."
+kill = "An explicit phase-space construction, like the third-order one in explorations/wave-1/t18-01, that matches all fourth-order averages and brackets whenever the plain moments are strictly classical."
+closest = "Opened arXiv 1308.4239 (fourth-order moments violate classical models, no responses). Seen in search: 1103.1245 and 2212.06017 (dynamics-based criteria assuming a known Hamiltonian). No fourth-order test with Poisson-bracket responses found."
+descendant = true
+helps = ["T05", "T11", "T12", "T16"]
+scores = [2, 4, 4, 5, 3, 3, 3, 3]
+scorer_notes = ["Best of this folder. Brackets must obey ordinary positivity, which quantum commutators needn't, so a violation looks likely and a small semidefinite programme can find it. Would give a new kind of test."]
+spotted_in = "explorations/wave-1/t18-01"
+spotted_by = "T18-01 team, wave 1"
+spark = "The free top-order term that makes pushes useless in Theorem 4 is tied to the readings once responses must be Poisson brackets, so the proof breaks exactly there."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T18-102"
+title = "A complete stability rule for the left-right model with triplets"
+claim = "For the bidoublet and two-triplet potential with alpha2 = beta = 0 and rho4 = 0, the three kinds of direction in Theorem 3 of T18-25 can be minimised in closed form. That gives a finite list of inequalities that is exactly right, and it still exists for rho4 non-zero."
+why = "The published list (1907.07153) is a common stability gate for left-right models, a usual halfway house to SO(10). The unequal pair is missed because the paper assumes the minimum sits at the symmetric point."
+first = "Use Theorem 3 in explorations/wave-1/t18-25/PROOF.md. Solve the unequal pair, then minimise over the bidoublet angle. After that try rho4 non-zero."
+kill = "The unequal-pair minimum needs roots of a polynomial of degree five or more with no simplification, or an exact rational point where the finished list and a direct minimum disagree."
+closest = "Opened arXiv 1907.07153 (claims the full list), 2109.01671 (full conditions 'very complicated', doublets instead) and 2609.38431 (2026 left-right model, copositivity called necessary but not sufficient, checked numerically). No corrected list found."
+descendant = true
+helps = ["T07", "T18"]
+scores = [2, 4, 3, 5, 3, 2, 2, 2]
+scorer_notes = ["Useful repair for a standard model. The rho4 clause is empty, because a finite list always exists in principle, so drop it. The kill test is weak: 'too messy' isn't 'false'."]
+spotted_in = "explorations/wave-1/t18-25"
+spotted_by = "T18-25 team, wave 1"
+spark = "Theorem 3 is proved: only one triplet, an equal pair, or a pair whose smaller member has Tr ΔΔ = 0 need testing. The published list misses the last kind and fails on an open region."
+scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T18-103"
+title = "Do published left-right benchmark points and scans survive the corrected stability rule?"
+claim = "At least one published benchmark point or plotted allowed region for left-right models with triplets, chosen using the 1907.07153 list, has a quartic potential with no floor."
+why = "A wrong list matters only if someone used it on couplings where it fails. This turns a mathematical error into a statement about actual models on the way to SO(10)."
+first = "List the papers citing 1907.07153 that print quartic couplings with alpha3 > 0. Test each point with the directions in Theorem 3 of T18-25, and confirm any failure in exact arithmetic."
+kill = "Every printed benchmark that relied on the list is stable, after the test has flagged both T18-25 counterexamples planted among them."
+closest = "arXiv 1907.07153 (opened). 2609.38431 (opened) checks its points numerically, so it is probably safe. Registry T18-43 is the nearest entry. No audit of this rule found."
+descendant = true
+helps = ["T07", "T18"]
+scores = [1, 4, 4, 5, 3, 2, 2, 1]
+scorer_notes = ["Cheap and definite, but only a footnote unless a well-used point fails. Many papers also check numerically. Distinct from T18-43, which looks at limits from other fields."]
+spotted_in = "explorations/wave-1/t18-25"
+spotted_by = "T18-25 team, wave 1"
+spark = "The second gap appears at large positive alpha3 with rho2 near -rho1, and a large alpha3 is what makes the heavy bidoublet scalars heavy."
+scored_by = "independent scorer, wave 1"

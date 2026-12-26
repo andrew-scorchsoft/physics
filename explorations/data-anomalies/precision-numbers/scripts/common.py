@@ -1,6 +1,6 @@
 """Loaders and the open/hidden split. Set PN_DATA to the download folder
 (it must hold pdg/all26.sqlite and ame/*.txt; see ../SOURCES.md)."""
-import os, re, sqlite3
+import json, os, re, sqlite3
 import numpy as np
 D = os.environ["PN_DATA"]
 SEED = 20261226
@@ -23,11 +23,25 @@ def groups(rows, minn=2, used=True):
         if r["lim"] or not r["ep"] or not r["en"]: continue
         if used and not (r["used"] and r["place"] == "U"): continue
         g.setdefault(r["id"], []).append(r)
-    return {k: v for k, v in g.items() if len(v) >= minn}
+    return {k: v for k, v in g.items() if len(v) >= minn and not twosign(v)}
+
+def twosign(v):
+    """True if one entry really holds two answers, such as the neutrino mass
+    splitting listed for both mass orderings: clearly positive AND clearly
+    negative values under one heading. Those are not disagreements."""
+    s = [r["x"] / (r["en"] if r["x"] > 0 else r["ep"]) for r in v]
+    s = [abs(a) * (1 if r["x"] > 0 else -1) for a, r in zip(s, v)]
+    return max(s) > 5 and min(s) < -5
 
 def particle(i): return i[:4]
 
 def pdg_split(rows=None):
+    """The recorded split. It was drawn by make_split() before any test ran, and
+    is read from file so that later cleaning rules can't reshuffle it."""
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "split-pdg.json")
+    j = json.load(open(f)); return {k: h for h in ("open", "hidden") for k in j[h]}
+
+def make_split(rows=None):
     """Pair particles by how many usable measurements they have; a fair coin
     sends one of each pair to 'open'. Uses counts only, never values."""
     rows = rows or pdg_rows()

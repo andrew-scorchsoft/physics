@@ -6,6 +6,7 @@ class RangeFile(io.RawIOBase):
     def __init__(self, url, size, block=1 << 18):
         self.url, self.size, self.block = url, size, block
         self.pos, self.cache, self.nreq, self.nbytes = 0, {}, 0, 0
+        self.lazy, self.missing = False, None
 
     def readable(self): return True
     def seekable(self): return True
@@ -37,6 +38,11 @@ class RangeFile(io.RawIOBase):
                 time.sleep(15 if getattr(e, 'code', 0) == 429 else 2 + 3 * attempt)
         raise IOError('gave up on ' + self.url)
 
+    def fill(self, i, j):
+        d = self._get(i * self.block, min((j + 1) * self.block, self.size))
+        for k in range(i, j + 1):
+            self.cache[k] = d[(k - i) * self.block:(k - i + 1) * self.block]
+
     def readinto(self, buf):
         n = min(len(buf), self.size - self.pos)
         if n <= 0:
@@ -51,9 +57,10 @@ class RangeFile(io.RawIOBase):
             j = i
             while j + 1 <= i1 and (j + 1) not in self.cache:
                 j += 1
-            d = self._get(i * self.block, min((j + 1) * self.block, self.size))
-            for k in range(i, j + 1):
-                self.cache[k] = d[(k - i) * self.block:(k - i + 1) * self.block]
+            if self.lazy:                    # report what is needed instead of waiting here
+                self.missing = (i, j)
+                raise IOError('block not here yet')
+            self.fill(i, j)
             i = j + 1
         out = b''.join(self.cache[k] for k in range(i0, i1 + 1))
         off = a - i0 * self.block

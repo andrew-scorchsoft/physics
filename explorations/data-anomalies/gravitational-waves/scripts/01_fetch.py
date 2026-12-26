@@ -1,0 +1,98 @@
+"""Fetch the parts we need: about 1200 posterior samples per event (one waveform
+model, IMRPhenomXPHM, for every event so that all runs are treated alike) and an evenly
+spaced sample of the collaboration's simulated signals.
+Usage: python -I 01_fetch.py DATA_DIR   (Zenodo record lists z<id>.json must be there)"""
+import sys, os, json
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import h5py
+from concurrent.futures import ThreadPoolExecutor
+from remote_hdf5 import RangeFile
+
+D = sys.argv[1]
+OUT = os.path.join(D, 'pe')
+os.makedirs(OUT, exist_ok=True)
+NS = 3
+NR = 400
+
+
+def url(rec, key):
+    return f'https://zenodo.org/api/records/{rec}/files/{key}/content'
+
+
+def event_files():
+    for rec in ('24406113', '20348006', '20348005', '20275769', '22685054', sys.argv[2]):
+        for f in json.load(open(os.path.join(D, f'z{rec}.json')))['files']:
+            k = f['key']
+            if '-GW' not in k or 'SummaryTable' in k or 'nocosmo' in k or not k.endswith(('.h5', '.hdf5')):
+                continue
+            name = [p for p in k.replace('_PEData', '-').split('-') if p.startswith('GW') and not p.startswith('GWTC')][0]
+            yield rec, name, k, f['size']
+
+
+def choose(keys):
+    c = [k for k in keys if 'XPHM' in k]
+    for want in ('XPHM-SpinTaylor:Bilby', 'XPHM-SpinTaylor'):
+        m = [k for k in c if k.endswith(want)]
+        if m:
+            return m[0]
+    m = [k for k in c if k.endswith('XPHM')]
+    return m[0] if m else (c[0] if c else None)
+
+
+def one(job):
+    rec, name, key, size = job
+    path = os.path.join(OUT, name + '.npz')
+    if os.path.exists(path):
+        return
+    try:
+        r = RangeFile(url(rec, key), size)
+        r.lazy = True                    # h5py holds a global lock, so download outside it
+        for _ in range(60):
+            try:
+                r.missing = None
+                r.seek(0)
+                h = h5py.File(r, 'r')
+                groups = [k for k in h if k not in ('history', 'version')]
+                g = choose(groups) or ([k for k in groups if 'Mixed' in k or 'PHM' in k or 'Pv2' in k] or groups)[0]
+                d = h[g]['posterior_samples']
+                n, dt, off = len(d), d.dtype, d.id.get_offset()
+                break
+            except Exception:
+                if r.missing is None:
+                    raise
+                r.fill(*r.missing)
+        r.lazy = False
+        starts = np.linspace(0, max(n - NR, 0), NS).astype(int)
+        if off is not None:              # plain layout: fetch the rows directly
+            rows = [np.frombuffer(r._get(off + int(a) * dt.itemsize, off + int(min(a + NR, n)) * dt.itemsize), dt)
+                    for a in starts]
+        else:
+            rows = [d[a:min(a + NR, n)] for a in starts]
+        s = np.concatenate(rows)
+        cols = {c: s[c].astype('f8' if 'time' in c else 'f4') for c in s.dtype.names if s.dtype[c].kind in 'fiu'}
+        np.savez_compressed(path, __group__=g, __groups__=np.array(groups), __n__=n, __rec__=rec, **cols)
+        print(name, g, n, r.nreq, round(r.nbytes / 1e6, 1), flush=True)
+    except Exception as e:
+        print('FAILED', name, repr(e)[:200], flush=True)
+
+
+with ThreadPoolExecutor(8) as ex:
+    list(ex.map(one, event_files()))
+
+path = os.path.join(D, 'injections.npz')
+if not os.path.exists(path):
+    f = [f for f in json.load(open(os.path.join(D, 'z22286569.json')))['files']
+         if 'mixture-real' in f['key'] and 'polar' in f['key']][0]
+    r = RangeFile(url('22286569', f['key']), f['size'])
+    h = h5py.File(r, 'r')
+    d = h['events']
+    n = len(d)
+    parts = []
+    for a in np.linspace(0, n - 5000, 200).astype(int):   # 1.0 million of 2.58 million rows
+        r.cache.clear()
+        parts.append(d[a:a + 5000])
+    s = np.concatenate(parts)
+    np.savez_compressed(path, __n__=n, __total_generated__=h.attrs['total_generated'],
+                        __time__=h.attrs['total_analysis_time'], **{c: s[c] for c in s.dtype.names})
+    print('injections', n, r.nbytes / 1e6)

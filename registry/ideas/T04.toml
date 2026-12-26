@@ -600,3 +600,20 @@ descendant = false
 helps = ["T01", "T16", "T17"]
 scores = [3, 2, 2, 2, 3, 3, 3, 2]
 scorer_notes = ["Requires marginal matter contributions, a large coupling scan and infrared control; the projectable theory's infrared strong coupling muddies any kill."]
+
+[[idea]]
+id = "T04-101"
+title = "Can any honest random walk ever look lower-dimensional than the space it lives in?"
+claim = "For every symmetric Levy process on R^d with a bounded density, s^{d/2} times the return density never increases with s, so its spectral dimension is at least d at every scale."
+why = "It would turn our averaged bound into a pointwise one, so any flow below d in a quantum gravity model would have to give up true probabilities, independent steps or flat space."
+first = "Write the claim as E[exp(-|X_s|^2/(4as))] not increasing in s and use the Mecke formula for the jumps. Try one jump length plus a Brownian part first."
+kill = "One explicit jump measure and scale with spectral dimension below d in interval arithmetic. The search must first catch exp(-s p^4), which isn't a true probability."
+closest = "Opened arXiv 1105.5016 (return density as the volume of a ball: two-sided bounds, no exact monotonicity). Seen in search: 1609.04897 and 1901.10616, order-infinity Renyi entropy power inequalities with a lossy constant. Statement not found."
+descendant = true
+helps = ["T04", "T18"]
+scores = [2, 3, 4, 5, 3, 3, 3, 2]
+scorer_notes = ["My own search with up to six jump lengths plus Brownian motion in one dimension found no violation. The general infinite-order entropy inequality loses a constant, so infinite divisibility must be used. Clean probability problem."]
+spotted_in = "explorations/wave-1/t04-01"
+spotted_by = "T04-01 team, wave 1"
+spark = "An optimised search with up to four jump lengths in one and three dimensions found no violation, although the integrand is negative in places. It says the infinite-order Renyi entropy of X_s/sqrt(s) never falls."
+scored_by = "independent scorer, wave 1"

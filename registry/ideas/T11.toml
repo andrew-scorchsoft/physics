@@ -573,3 +573,20 @@ descendant = false
 helps = ["T18", "T17"]
 scores = [1, 3, 3, 5, 3, 2, 2, 2]
 scorer_notes = ["Exact certificates checkable, but wagers on a stray misprint; importance is narrow and 150 rational certificates is laborious."]
+
+[[idea]]
+id = "T11-101"
+title = "When no two ticks share a frequency, can watching slow a quantum clock on the cheap?"
+claim = "Take a clock whose transitions all have different frequencies, watched steadily with nothing fed back. If every transition slows by the same small fraction e, then in the limit of small e at least one of them scrambles at a rate of at least w sqrt(2e), where w is its own frequency."
+why = "The general version is false, but every small-slowdown escape found so far either wrecks one level or uses levels that share an energy. This is the version left standing, and it would say that slowing a whole clock cleanly needs a spare or repeated level."
+first = "For three levels and weak watching, minimise the worst ratio exactly. Searches in explorations/wave-1/t05-101 always stop at 1.031, near levels 0, 0.564, 1. Turn that into a certified lower bound, then try five or more levels."
+kill = "An explicit Hermitian process on a clock with all transition frequencies different, a common slowdown e that can be made as small as you like, and every transition scrambling below 0.99 of w sqrt(2e)."
+closest = "Theorems B, C and E of explorations/wave-1/t05-101. Seen in search: 2409.00436 and 2505.24467, universal limits on relaxation rates, with nothing on frequency shifts in the summaries. No limit of this kind found."
+descendant = true
+helps = ["T05"]
+scores = [1, 3, 4, 5, 3, 2, 2, 1]
+scorer_notes = ["My own weak-watching searches agree: worst ratio never below 1.029 for three levels or 1.093 for four. A sharp, provable-looking inequality. But it's a clock-measurement fact with no bearing on unification."]
+spotted_in = "explorations/wave-1/t05-101"
+spotted_by = "T05-101 team, wave 1"
+spark = "The referee's searches broke the limit easily with levels 0, 0, 1 but never at small slowdown with three different levels. A separate search with up to four jumps stopped at the same number."
+scored_by = "independent scorer, wave 1"

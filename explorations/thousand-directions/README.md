@@ -58,6 +58,7 @@ date = "2026-12-26"
 by = ""           # which agent, by role
 scores = []       # all eight, in the order used in registry/rubric.toml
 why = ""          # the evidence, not a feeling
+settled = false   # true if the answer is now known, which caps it at 40
 ```
 
 **Rules**

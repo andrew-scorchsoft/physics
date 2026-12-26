@@ -18,4 +18,5 @@ for h in ("open", "hidden"):
 a = ame("mass20.txt")
 for h in ("open", "hidden"): print(h, "nuclei", sum(tile_half(*k) == h and not v[2] for k, v in a.items()))
 if len(sys.argv) > 1:
+    sp = make_split(rows)  # note: the recorded file was drawn before twosign() was added to common.py
     json.dump(dict(seed=SEED, open=sorted(k for k, v in sp.items() if v == "open"), hidden=sorted(k for k, v in sp.items() if v == "hidden")), open(sys.argv[1], "w"))
