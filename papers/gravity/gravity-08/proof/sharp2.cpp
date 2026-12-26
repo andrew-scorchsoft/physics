@@ -1,5 +1,6 @@
 // Validated check of the completion-argument sheets. Interval-coefficient Taylor models in (a,b), Taylor steps in t.
 // Rounding: FE_UPWARD throughout, intervals stored as (-lo,hi). Compile: g++ -O2 -frounding-math -std=c++17
+#include "third.h"
 #include <cfenv>
 #include <cmath>
 #include <cstdio>
@@ -220,8 +221,8 @@ int main(int argc,char**argv){
   int sc=atoi(argv[1]); K=I(sc==5?1.0:3.0); SV=I(1.0)/K;
   if(sc==5){J0=1;nM=3;double m[]={0,1,2.25};I c[]={I(.3540424888,.3540424904,0),I(.32784),I(.3095)};for(int i=0;i<3;i++){Mq[i]=m[i];Mc[i]=c[i];} nP=6;double p[]={0.3095,-0.0036,-0.1053,0.1749,-0.1767,0.0491};for(int i=0;i<6;i++)pc[i]=p[i];
     USEW=true; double w[]={.0120,.0139,.660,.673,.32,.35,2.93,3.02};for(int i=0;i<8;i++)WB[i]=w[i];}
-  else {J0=.6;nM=3;double m[]={0,.5,1.6};I c[]={I(.2707336512,.2707336515,0),I(.2595),I(.2269)};for(int i=0;i<3;i++){Mq[i]=m[i];Mc[i]=c[i];} nP=5;double p[]={0.2269,-0.0336,0.0274,-0.0342,-0.0066};for(int i=0;i<5;i++)pc[i]=p[i];
-    USEW=true; double w[]={.0120,.0139,.257,.269,.32,.35,.98,1.006};for(int i=0;i<8;i++)WB[i]=w[i];}
+  else {J0=third::j0;nM=3;double m[]={0,third::m1,1.6};I c[]={I(third::apex_lo,third::apex_hi,0),I(third::c1),I(.2269)};for(int i=0;i<3;i++){Mq[i]=m[i];Mc[i]=c[i];} nP=5;double p[]={0.2269,-0.0336,0.0274,-0.0342,-0.0066};for(int i=0;i<5;i++)pc[i]=p[i];
+    USEW=true; for(int i=0;i<8;i++)WB[i]=third::endpoint(i,false);}
   Box b0;int mode=atoi(argv[2]);int sub=atoi(argv[3]);double a0=atof(argv[4]),a1=atof(argv[5]),bb0=atof(argv[6]),bb1=atof(argv[7]);int na=atoi(argv[8]),nb=atoi(argv[9]),md=atoi(argv[10]);double sec=atof(argv[11]);double c0=argc>13?atof(argv[12]):0,c1=argc>13?atof(argv[13]):0;
   double slope=argc>14?atof(argv[14]):0; if(argc>15)BMIN=atof(argv[15]); vector<Box> S; for(int i=0;i<na;i++)for(int j=0;j<nb;j++){ double l=a0+(a1-a0)*i/na,h=a0+(a1-a0)*(i+1)/na,l2=bb0+(bb1-bb0)*j/nb,h2=bb0+(bb1-bb0)*(j+1)/nb; double m=.5*(l+h),r=max(h-m,m-l)*(1+1e-12)+1e-15,m2=.5*(l2+h2),r2=max(h2-m2,m2-l2)*(1+1e-12)+1e-15; S.push_back({m,r,m2,r2,.5*(c0+c1),.5*(c1-c0)*(1+1e-12),mode,sub,0,slope});}
   long ok=0,fail=0,n=0;double T0=clock(),tm=0;int whyc[12]={0}; int shown=0;
