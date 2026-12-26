@@ -27,3 +27,22 @@ Not certified: the implication V => M/R<=C0 (only partly re-derived), the X equa
 - endcheck6.py: P vs finite differences at s=0.6, one point per chart, agrees to ~1e-6. NUMERICAL
 - s=0.4 (C0=.28737, 25,499 tiles) and s=0.6 (C0=.320343, 24,593 tiles): V(C0) PROVED (computer-assisted), 0 failed, coverage ALL OK.
 - s=0.8 (.340482; 27,851), s=0.5 (.306164; 23,221), s=0.43 (.293629; 21,719): V(C0) PROVED, 0 failed, coverage ALL OK. Later caps: see G/<s>.cover (ALL OK = proved).
+- From s=0.73 on, charts I and B0 use Taylor order 6 (speed only). s=1.0 looser barrier skipped: the tighter .35405 is already proved at s=1 (exact, k0=1).
+## Caps certified (V(C0) PROVED, computer-assisted; 0 failed, coverage replay ALL OK)
+CAP 0.35 C0=0.27542 tiles=21459 ALL OK
+CAP 0.37 C0=0.280453 tiles=22300 ALL OK
+CAP 0.4 C0=0.28737 tiles=25499 ALL OK
+CAP 0.43 C0=0.293629 tiles=21719 ALL OK
+CAP 0.455 C0=0.298409 tiles=22191 ALL OK
+CAP 0.48 C0=0.302842 tiles=22640 ALL OK
+CAP 0.5 C0=0.306164 tiles=23221 ALL OK
+CAP 0.53 C0=0.310814 tiles=23659 ALL OK
+CAP 0.56 C0=0.315106 tiles=23970 ALL OK
+CAP 0.6 C0=0.320343 tiles=24593 ALL OK
+CAP 0.64 C0=0.325099 tiles=27957 ALL OK
+CAP 0.68 C0=0.329442 tiles=26184 ALL OK
+CAP 0.73 C0=0.334369 tiles=30932 ALL OK
+CAP 0.8 C0=0.340482 tiles=27851 ALL OK
+CAP 0.86 C0=0.345116 tiles=34897 ALL OK
+CAP 0.93 C0=0.349941 tiles=36231 ALL OK
+Not certified: V=>M/R<=C0; X equation NUMERICAL only; formula strings checked by finite differences only.

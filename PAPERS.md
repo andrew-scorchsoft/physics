@@ -210,9 +210,9 @@ In a family of black hole models, stability forces chaos to spread faster than s
 
 If sound in a star never passes a set speed, the star can only be so compact before it collapses.
 
-**Verdict:** A computer-assisted proof for real gravity and ordinary stars, using a recognised open conjecture. No specialist has checked it. It assumes no rotation and fast phase changes.
+**Verdict:** A computer-assisted proof of one case of a recognised conjecture, for ordinary stars in ordinary gravity. No specialist has checked it. It assumes no rotation and fast phase changes.
 
 - **Builds on:** [G07](PAPERS.md#g07)
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **AI used:** Claude
-- **Checks so far:** Two AI referees attacked it, another AI rebuilt part of the computer proof from scratch, and a fourth read the finished paper cold. No fatal errors found.
+- **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.

@@ -14,6 +14,7 @@ for n in ("papers", "results", "claims", "directions"):
     for r in rows:
         for a in ("importance", "tractable", "checkable", "data", "novel", "fit"):
             if n == "directions" and r[a] not in range(1, 6): bad.append(f'{r["id"]}: {a} must be 1 to 5')
+        if n == "results" and (r["status"] == "proved" or "checked" in r) and r.get("checked") not in ("software", "rerun", "blind", "again", "read", "author"): bad.append(f'{r["id"]}: add checked, saying how the proof was checked. RESULTS.md explains the labels')
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]

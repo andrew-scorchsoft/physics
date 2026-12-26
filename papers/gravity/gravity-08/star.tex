@@ -282,7 +282,7 @@ Probably not. We compared $C_\ast(\tfrac13)$ with 71,750 simple combinations of 
 Check&Result\\\midrule
 Main computation&$s=\tfrac13$, exact apex: all 53 starting tiles pass. The other 17 caps in Table~1 pass too.\\
 Tile coverage&A separate script confirms that the tiles cover both sheets for every cap. Random sampling by a referee found no gap.\\
-Independent rebuild&A second AI agent wrote its own program from the statement alone, using the CAPD library~\cite{capd}. It confirmed the hypothesis of Proposition~3 for $c(0)=0.27074$ at $s=\tfrac13$ (33,061 tiles) and $c(0)=0.35405$ at $s=1$ (106,343 tiles). It has also confirmed the upper values in Table~1 for $s=0.4$, $0.43$, $0.5$, $0.56$, $0.6$ and $0.8$.\\
+Independent rebuild&A second AI agent wrote its own program from the statement alone, using the CAPD library~\cite{capd}. It confirmed the hypothesis of Proposition~3 for $c(0)=0.27074$ at $s=\tfrac13$ (33,061 tiles) and $c(0)=0.35405$ at $s=1$ (106,343 tiles). It has also confirmed the upper values in Table~1 for the 16 caps in between.\\
 Hostile referee&A third agent tried to break the argument and the code. It found no fatal error. It found one gap in the code, slivers about $5\times10^{-17}$ wide between tiles. We closed the gap and reran the tiles. It also found three steps in Section~4 that needed repair, and the text above includes the repairs.\\
 Arithmetic&The interval operations agreed with exact fractions in random tests. More than 35,000 separately computed trajectories all lay inside their enclosures.\\
 Attack&3,860 layered stars tuned to the edge of stability at $s=\tfrac13$ all stayed below $C_\ast$. The closest came within $4\times10^{-9}$.\\
@@ -317,7 +317,7 @@ Maeda has since posted two computer-assisted proofs for $s=1$. One gives $C\le0.
 For smaller caps, Cabrera Iglesias~\cite{cab1} gives $C\le\tfrac3{10}$ at $s=\tfrac13$ and shows~\cite{cab2} that $C<\tfrac13$ when $s<0.6234$. Both hold for smooth equations of state without assuming stability. Stability lowers the first limit to $0.27073\ldots$ These four records are also recent and unrefereed.
 
 \sub{Reproducibility}
-The programs, tile lists, results, reviewers' reports and \TeX{} source are at \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-08}{github.com/andrew-scorchsoft/physics}. The \texttt{README} gives the commands.
+The programs, tile lists, results, reviewers' reports and \TeX{} source are at \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-08}{github.com/andrew-scorchsoft/physics}. The \texttt{README} gives the commands. This is version 2. It adds the rest of the independent rebuild to the table in Section~6. The results haven't changed.
 
 \begingroup
 \renewcommand{\refname}{Sources}
