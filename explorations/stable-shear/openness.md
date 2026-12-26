@@ -270,7 +270,8 @@ This strict test persists by continuity. Rescaling back multiplies
 the Hessian by a positive scalar. All charge derivatives are taken within
 each action. The intermediate splines need only pass the inequalities.
 The physical mode and thermodynamic conclusions apply to the repaired
-analytic profiles.
+analytic profiles and the smoothed pair below. The latter remain analytic
+near both endpoints, so the same local shooting argument applies.
 
 ## Analytic transfer for finite data
 

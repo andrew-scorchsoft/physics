@@ -92,7 +92,7 @@ def check(sol, rows):
                 bound = certify(p,l,r)
                 minima[name] = min(minima.get(name,bound),bound)
         assert C.eval(h)==g and F.eval(h)==0
-        # 2Q^2 times a lower bound for the determinant times 2/C0.
+        # Lower bound for the rescaled thermal determinant times 4Q^2/C0.
         muQ = sol[c0]-g
         eh2 = h*h*s/D.eval(h)
         lower = muQ+h*u.eval(h)-g*eh2/2-muQ**2/sol[c0]
@@ -104,7 +104,7 @@ def check(sol, rows):
     step = knots[0]/512
     bound = sol[c0]*step*sum(t*t*D.eval(t)/F.eval(t)
                              for t in (i*step for i in range(512)))
-    assert bound > R(27,10)
+    assert bound > R(139,50)
     assert sum(R(27,10)**j / factorial(j)
                for j in range(12)) > R(100,7)
     print('s at the first knot >',float(bound), 'area gap',hs[1]**-2-1)

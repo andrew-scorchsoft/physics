@@ -63,6 +63,11 @@ The increase relative to branch I is exactly $1191/38809$.
    Under worst-case absolute timing errors at exact work settings, four
    suitably placed readings match the asymptotic accuracy of the entire
    record. That result has its own assumptions and units.
+5. **A fixed model.** In [planar Reissner–Nordström](fixed-law.md)
+   the mass and charge already determine the area. When the charge
+   is hidden, one optimally placed timing reading attains the same
+   worst-case precision as the full record. The error near extremality
+   scales as the square root of the timing tolerance.
 
 Even an estimator allowed to use the common parameters and the full
 finite list must assign the same answer to the two exact transcripts.
@@ -114,10 +119,10 @@ This large coefficient is a deliberate choice in an effective model.
 
 The splines supply strict inequalities. They are intermediate data.
 [The transfer proof](openness.md) smooths the joins on the right,
-then, for the analytic version, approximates each $v$ separately by
-polynomials with the horizon and slope fixed. It restores the two
-integrals per sample and any requested derivatives exactly. The
-Jacobian is nonsingular by counting sign changes. The final analytic
+then, for the analytic version, removes the horizon pole from $1/v$ on each branch and approximates
+the remaining regular part by polynomials, preserving the pole and its residue. It restores the two
+integrals per sample and any requested derivatives exactly. The linear
+correction system is nonsingular by counting sign changes. The final analytic
 couplings are given by an existence proof, without a degree estimate.
 
 ## What the exact calculation certifies
