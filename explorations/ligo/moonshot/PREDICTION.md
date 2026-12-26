@@ -49,3 +49,12 @@ We tuned the search on noise and fake signals only. Nothing within 8 seconds of 
 **The command, for one run by an agent that didn't write it:**
 
 `python3 explorations/ligo/moonshot/scripts/return_search.py --on-source`
+
+## Added 26 December 2026, 14:36 UTC: a referee's caveat, still before the merger was looked at
+
+The prediction, the search and the decision rule above are unchanged. A [referee](REFEREE.md) found that they rest on two assumptions we hadn't stated:
+
+- **A line at zero area change, as strong as the others.** The usual kind of coupling gives that line no strength. Without it, about 0.7 of the wave's height returns before 9.9 ms and about 0.7 after, so the return isn't one clean pulse.
+- **No extra travel time.** If the steps sit a Planck length outside the horizon, light needs about 292 ms more for the round trip, and nothing would arrive at 9.9 ms.
+
+So a silent result at 9.9 ms rules out only the version that meets both.
