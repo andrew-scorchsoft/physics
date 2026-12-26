@@ -2,6 +2,12 @@
 
 You can work out the layout from `README.md`. This file only holds what you can't, or what past agents got wrong. Keep it short: add a line when an agent makes a new mistake, and delete a line once a check in `tools/` catches it.
 
+**What we're aiming for**
+- A real step forward in physics, ideally towards unification. That's the bar. Don't call a correction, a side result or a tidy proof a breakthrough.
+- Before you pick work, ask: if this comes out as hoped, would physicists change what they think or do next? If not, pick something bigger. Don't drift into small, safe wins because they're easier to finish.
+- Failed ideas count when they rule something out. Write down what they rule out and what that points to next.
+- When you report, say plainly whether anything has met the bar. So far nothing has.
+
 **Other sessions may be running that you can't see**
 - Run `python tools/active.py` before you choose any work, even if you're only told to "carry on". It lists recent unmerged branches and what they claim.
 - Don't do the same work as a live branch. Pick something else, or something that adds to it, and tell the user what you avoided. Never push to a branch another session is using.
