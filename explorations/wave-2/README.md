@@ -1,6 +1,6 @@
 # Wave 2: must gravity be quantum, and four other bets
 
-**In progress, started 26 December 2026. Don't quote anything here yet.** All nine explorers have finished. Referees are now trying to break the results, so any claim in these folders may still be wrong.
+**In progress, started 26 December 2026. Don't quote anything here yet.** All nine explorers and nine AI referees have finished. Every main result survived, but the referees found wrong or overstated claims in all nine folders. **Those corrections aren't in these pages yet**, so read each folder's `REFEREE.md` before you trust its `README.md`.
 
 [Wave 1](../wave-1/README.md) suggested where to go next. Four of the nine jobs are about whether gravity has to be quantum. One of those has the sole task of breaking our own result.
 
