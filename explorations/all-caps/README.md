@@ -7,6 +7,6 @@ The question: if the squared speed of sound in a star never passes a fraction `s
 Where it stands on 26 December 2026:
 
 - The argument from [critical-cloud](../critical-cloud) seems to extend to relativity if a star is compared with the whole family of stiffest stars and not just one. It reduces the conjecture to a sign condition on that family. **Not refereed.**
-- The sign condition holds by a wide margin in ordinary numerics, for caps from 0.0001 to 1. **Not proved.**
+- The sign condition holds by a wide margin in ordinary numerics. It has also passed an interval arithmetic check for every cap from 0 to 1 ([certificate](certificate)). **That check isn't refereed yet**, so treat the condition as unproved for now.
 
 What would kill it: a gap in the reduction, a stiffest star that breaks the sign condition, or an earlier proof.
