@@ -2,9 +2,10 @@
 import ctypes, os, subprocess, tempfile, sys
 import numpy as np
 from fractions import Fraction
-HERE=os.path.dirname(os.path.abspath(__file__)); NOPS=37
+HERE=os.path.dirname(os.path.abspath(__file__)); NOPS=48
 OPS=dict(WFF=15,FF_FF=16,FF_FbFb=17,WWW=18,WW_FF=19,FWWF=20,WW_FbFb=21,WFF_FF=22,WFF_FbFb=23,FF3=24,FF2_FbFb=25,dFF2=26,dFF_dFbFb=27,FbFdFdF=28,
-         R2=29,Ric2=30,Riem2=31,RFF=32,RicFF=33,RiemFF=34,F2sq=35,F4=36)
+         R2=29,Ric2=30,Riem2=31,RFF=32,RicFF=33,RiemFF=34,F2sq=35,F4=36,
+         PW2=37,WWbar=38,SSWW=39,SFWWF=40,WFFsq=41,S3Sb=42,SFbdF=43,SSWWb=44,WWWS=45,PF2=46,TOWER=47)
 PRIMES=[2147483629,2147483549,2147483477,2147483269,2147483249,2147483237,2147483053,2147482949,2147482937,2147482817]
 _lib=None
 def build():
@@ -66,14 +67,22 @@ class Fields:
     def put(s,arr,i,m,r,j):
         for n in range(s.L):
             for k in range(s.K): arr[i,m,n,k]=(arr[i,m,n,k]+r[n]*j[k])%s.p
-    def mode(s,m,l,f):
-        p,L,K=s.p,s.L,s.K; P=legendre(l); Pj=jet(P,s.c0,K,p)
+    def pjet(s,l,ini,n):
+        """Taylor jet of a solution of (1-c^2)P''-2cP'+l(l+1)P=0 at c0 with P,P'=ini. Works for any l in F_p."""
+        p,c=s.p,s.c0; a=[ini[0]%p,ini[1]%p]; lam=l*(l+1)%p; iv=pow(1-c*c,-1,p)
+        for k in range(n-2): a.append((2*c*(k+1)*(k+1)*a[k+1]+(k*(k-1)+2*k-lam)*a[k])*iv*pow((k+1)*(k+2),-1,p)%p)
+        return a
+    def mode(s,m,l,f,ini=None):
+        p,L,K=s.p,s.L,s.K
+        if l==0: ini=(1,0)
+        if ini is None: P=legendre(l); ini=(jet(P,s.c0,2,p))
+        Pf=s.pjet(l,ini,K+1); Pj=Pf[:K]
         jm=lambda a,b:cv(a,b,K,p)
         for key,i in (('H0',0),('H2',5),('K',10),('K',15)):
             if key in f: v,r,j=s.b[i]; s.put(s.g,i,m,cv(r,f[key],L,p),jm(j,Pj))
         if 'a' in f: s.put(s.A,0,m,f['a'],Pj)
         if 'h' in f or 'b' in f:
-            dP=[P[i]*i for i in range(1,len(P))]; O=jet(pmul(dP,[Fraction(1),Fraction(0),Fraction(-1)]),s.c0,K,p)
+            O=jm([(k+1)*Pf[k+1]%p for k in range(K)],s.sin2)
             if 'h' in f:
                 for i in (3,12): s.gv[i]=1; s.put(s.g,i,m,f['h'],O)
             if 'b' in f: s.Av[3]=0; s.put(s.A,3,m,f['b'],O)
@@ -96,7 +105,7 @@ def gr_mode(p,l,par,e,L,extra=4):
         for nm in names:
             col=[]
             for c0 in (2,3,5):
-                F=Fields(p,N,c0); u=[0]*N;u[n]=1; F.mode(1,l,{nm:u}); o,ov=F.run(e,0,0)
+                F=Fields(p,N,c0); u=[0]*N;u[n]=1; F.mode(1,l,{nm:u},(3*c0+1,7*c0+2)); o,ov=F.run(e,0,0)
                 for q in range(1,15): col+=[(q,c0,int(ov[q])+i,int(o[q,1,i])) for i in range(N)] if ov[q]!=999 else []
             cols.append(col)
     keys=sorted({k[:3] for c in cols for k in c}); lo={}
@@ -162,6 +171,36 @@ class Calc:
                 F.g,F.A=F0[0].copy(),F0[1].copy(); F.mode(4,0,s.g1[q]); o2,ov2=F.run(es,et,0); r+=s.at(o2,ov2,0,7,i0)
                 tot[k]=(tot[k]+w*r)%p
         return tot
+    def ang(s,l,vals):
+        """vals[c0]=(A,B1,B2,C): integrand A P^2+(B1+B2)PP'+C P'^2, a rotational scalar. Returns its integral / int P^2 dc.
+        Uses int |grad P|^2 = lam int P^2, int |grad grad P|^2 = lam(lam-1) int P^2; three points check the reduction."""
+        p=s.p; lam=l*(l+1)%p; rs=set()
+        for c,(A,B1,B2,C) in vals.items():
+            x3=-(B1+B2)*pow(2*lam*c,-1,p)%p; x2=(C-2*c*c*x3)*pow(1-c*c,-1,p)%p; x1=(A-lam*lam*x3)%p
+            rs.add((x1,x2,x3))
+        assert len(rs)==1,'not a rotational scalar'
+        x1,x2,x3=rs.pop(); return (x1+lam*x2+lam*(lam-1)*x3)%p
+    def resf(s,l,reg,sing,ops,pts=(2,3)):
+        """Same residues as res(), divided by int P_l^2 dc, for any l in F_p (l formal)."""
+        p,L=s.p,s.L; a=s.m(l,*reg);b=s.m(l,*sing);es,et=EXP[reg[1]](l),EXP[sing[1]](l); i0=-1-es-et; V={k:{c:[] for c in pts} for k in ops}
+        for c0 in pts:
+            for i1 in ((1,0),(0,1)):
+                for i2 in ((1,0),(0,1)):
+                    F=Fields(p,L,c0);F.mode(1,l,a,i1);F.mode(2,l,b,i2);o,ov=F.run(es,et,1,s.im); F0=(F.g.copy(),F.A.copy())
+                    for k in ops:
+                        q=OPS[k]; r=s.at(o,ov,q,3,i0); F.g,F.A=F0[0].copy(),F0[1].copy(); F.mode(4,0,s.g1[q]); o2,ov2=F.run(es,et,0); V[k][c0].append((r+s.at(o2,ov2,0,7,i0))%p)
+        return {k:s.ang(l,V[k]) for k in ops}
+    def normf(s,l,par,ch,pts=(2,3)):
+        p=s.p;a=s.m(l,par,ch+'r');b=s.m(l,par,ch+'s');es,et=EXP[ch+'r'](l),EXP[ch+'s'](l);v=[]
+        for d in (-1,1):
+            V={}
+            for c0 in pts:
+                V[c0]=[]
+                for i1 in ((1,0),(0,1)):
+                    for i2 in ((1,0),(0,1)):
+                        F=Fields(p,s.L,c0);F.mode(1,l,a,i1);F.mode(2,l,b,i2);o,ov=F.run(es+d,et-d,0);V[c0].append(s.at(o,ov,0,3,-1-es-et))
+            v.append(s.ang(l,V))
+        return (v[1]-v[0])*pow(2,-1,p)%p
     def norm(s,l,par,ch):
         """W: residue of S0''[log(y) h_reg, h_sing], from the exact quadratic dependence on the exponent.
         The exponents move oppositely, so total derivatives still have no residue."""

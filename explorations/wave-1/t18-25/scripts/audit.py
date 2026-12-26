@@ -17,6 +17,13 @@ def direct_min(l, red, k, Y, polish=4):
             if r.fun < best: best, at = r.fun, r.x
     return best, at
 
+def second_look(l, red, k, rng, n=60000):
+    """Denser search near the edges, used before calling anything a false alarm. The first pass
+    once missed a thin valley, so a false alarm must survive this as well."""
+    Y = rng.random((k, n)); p = rng.choice([1, 3, 6], (k, n))
+    Y = np.where(rng.random((k, n)) < .5, Y**p, 1 - Y**p)
+    return min(direct_min(l, red, k, Y, 20)[0], direct_min(l, red, k, np.where(rng.random((k, n)) < .4, np.round(2*Y)/2, Y), 20)[0])
+
 if __name__ == '__main__':
     print(f'{"model":46s} {"stable":>6s} {"false pass":>10s} {"false alarm":>11s} {"unclear":>7s}')
     for name, (crit, red, k, samp) in MODELS.items():
@@ -27,6 +34,8 @@ if __name__ == '__main__':
         for _ in range(N):
             l = samp(rng); c = bool(crit(l)); m, y = direct_min(l, red, k, Y)
             if abs(m) < MARGIN: uc += 1; continue
+            if not c and m > 0:
+                m = min(m, second_look(l, red, k, np.random.default_rng(99)))
             st += m > 0
             if c and m < 0:
                 fp += 1

@@ -14,3 +14,16 @@ All entries dated 2026-12-26.
 **4. Topology.** In Z1 = A[z1 z2 z3 zbar3 zbar1 zbar2] the vector-multiplet scalars sit at 1 and 5, matter at 2, 3, 4, 6. A new vertex needs at least four vector-multiplet legs, and in a planar tree these cut the six labels into at least four arcs, each with an even number of matter legs. At most three fit. So the new couplings do not touch Z1 at all.
 
 **5. Objection to my own answer.** Condition on one amplitude may be too easy with half the supersymmetry (in N=4 it implies the same for all six-scalar amplitudes). So also test the strongest version: *every* six-scalar amplitude free of Levi-Civita terms.
+
+**6. Published result recovered.** `scripts/n4.py` rebuilds Z1 with exact arithmetic modulo a prime. With sixteen supercharges and no Levi-Civita terms it returns a20 = (2/5) a00^2, a21 = (1/10) a00^2 and a31 = 2 a30 - a10 a00 (g = 1), matching eq. (3.21) of 2601.11705. With Levi-Civita terms allowed it finds no relation through k = 3. So the solver does detect the relations when they are there. First run failed because I had two signs wrong when copying eqs. (3.11) and (3.12) out of the PDF text; the two-derivative Ward identity caught it.
+With Levi-Civita terms I get five extra solutions at order s^3 where their Table 3 lists none. Five momenta in four dimensions obey sum p_i eps(jklm) = 0, so my list of basis terms has redundancies. Counted directly: exactly 5 at order s^3 and 45 at order s^4. The 59 solutions at s^4 are then 45 redundant + 3 four-point data + 11 others, which fits their 9 six-point terms plus 2 five-point ones. No real mismatch.
+
+**7. Kill test result: the idea survives.** The eight-supercharge theory in PROOF.md, Theorem 1, has every four-gluon coefficient free and leaves Z1 untouched.
+
+**8. Stronger version, matter included.** If every six-scalar amplitude must be free of Levi-Civita terms, the double gluon pole forces the two four-gluon functions to be equal and symmetric (Proposition 2). That is the N=4 form, but not the N=4 relations.
+
+**9. Stronger version, vector multiplet only.** The a00^2 term can be written in closed form and is manifestly free of Levi-Civita terms (Proposition 3). So a00 nonzero with a20 = a21 = 0 is allowed at six points through order s^3, even with the strongest condition.
+
+**10. Unfinished corner.** Strongest condition with matter included. `scripts/n2.py` starts from the N=4 solution with a20, a21, a00^2 independent and tries to cancel its Levi-Civita part with full-superspace six-point terms alone. That works in all orderings only when the two vector scalars sit opposite each other. Not a no-go: four-matter couplings, which also change the pole terms, were not included. A form-factor calculation (act with all eight supercharges on the form factor of a four-matter operator) would settle it.
+
+**11. Consequence.** The infinite-spin amplitude meets the four-point assumptions of the 2026 uniqueness proofs and is only removed by the six-point relations. With eight supercharges it is not removed.

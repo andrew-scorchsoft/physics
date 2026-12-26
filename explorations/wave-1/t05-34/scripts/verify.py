@@ -132,6 +132,36 @@ for kind, name in (((-1, 1, 1), "spacelike"), ((1, 1, 1), "timelike")):
         check("finite rotations, timelike (planted success): they do",
               dim == 2 and frac > 0.05, f"fraction {frac:.3f}")
 
+# ---------- 2b. The polynomial spin-2 operator (Corollary A1) and the spanning step (Theorem A4) ----------
+q = sp.Matrix(sp.symbols("w kx ky kz"))
+eta = sp.diag(-1, 1, 1, 1)
+ql = eta * q
+q2 = (q.T * ql)[0]
+S = sp.Matrix(4, 4, lambda i, j: sp.Symbol(f"s{min(i, j)}{max(i, j)}"))
+A4 = q2 * sp.eye(4) - q * ql.T
+b4 = A4 * S * A4.T  # a general conserved source, polynomial in p
+Y = q2 * b4 - (q2 * eta - q * q.T) * (eta * b4).trace() / 3
+check("p^2 b - (1/3)(p^2 eta - pp) tr b is conserved and traceless for every conserved b",
+      sp.expand(b4 * ql) == sp.zeros(4, 1) and sp.expand(Y * ql) == sp.zeros(4, 1)
+      and sp.expand((eta * Y).trace()) == 0)
+
+
+def orbit_rank(kind, v, n=40):
+    vecs = np.array([lift(element(kind)) @ v for _ in range(n)])
+    sv = np.linalg.svd(vecs, compute_uv=False)
+    return int((sv > 1e-8 * sv[0]).sum())
+
+
+g3 = np.array([-1.0, 0, 0, 1, 0, 1])  # diagonal metric in the (00,01,02,11,12,22) basis
+ranks = []
+for _ in range(20):
+    v = rng.normal(size=6)
+    tl = v - g3 * (g3 @ v) / 3  # traceless part
+    ranks.append((orbit_rank((-1, 1, 1), v), orbit_rank((-1, 1, 1), tl)))
+check("boosts of one source span all 6 components, or all 5 if it is traceless",
+      set(ranks) == {(6, 5)}, str(set(ranks)))
+check("planted: a pure-trace source spans only 1", orbit_rank((-1, 1, 1), g3) == 1)
+
 # ---------- 3. A spinning ring against a published covariant kernel ----------
 # Hirotani-Matsumura 2603.29230 eq (34): D(p) = D0 (P P + P P - 2/3 P P), constant D0 > 0.
 # Ring radius R, Gaussian thickness s, difference of mass currents dT_0phi only (static).
@@ -266,6 +296,16 @@ rB = [float(ratio(FBmp, r)) for r in (20, 60)]
 check("Example A: force law is 1/r at long range", max(abs(x - 1) for x in rA) < 1e-3, str(rA))
 check("Example B: force law is close to 1/r inside its window",
       max(abs(x - 1) for x in rB) < 0.06, str(rB))
+
+check("planted: Example B is not 1/r beyond its window", float(ratio(FBmp, 2e4)) < 0.1)
+
+# ---------- 5. Size of the scalar heating quoted in LOG.md, section 7 ----------
+# Slow limit, N = |F| with F = 4 pi G m^2 f/k^2: P/mass = (hbar G/pi) int k^2 f(k) dk, f from Example A.
+J = quad(lambda x: x * x * float(fA(x * x).real), 0, np.inf)[0]
+heat = [1.054571817e-34 * 6.6743e-11 / np.pi * J / L ** 3 for L in (50e-6, 1e-12)]
+check("scalar heating: 2.6e-33 W/kg at 50 micrometres, 3.2e-10 W/kg at 1 picometre",
+      abs(heat[0] / 2.6e-33 - 1) < 0.03 and abs(heat[1] / 3.2e-10 - 1) < 0.03,
+      f"{heat[0]:.2e}, {heat[1]:.2e}")
 
 print("\nALL CHECKS PASSED" if ok else "\nSOMETHING FAILED")
 raise SystemExit(0 if ok else 1)

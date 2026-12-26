@@ -4,39 +4,62 @@
 
 ## The short answer
 
-**As first stated, the claim is wrong. The reason is more interesting than the claim.**
+**Yes for a very simple kind of gravity, no for Einstein's kind.** So the claim we set out to test is wrong as written, but a sharper one holds.
 
-- A classical *scalar* gravity can do all three. We give explicit examples.
-- But scalar gravity is all you can get. In this class of theories, a classical field that treats all moving observers alike can't bend light, can't drag frames around a spinning planet and can't carry tensor gravitational waves.
-- So the real choice isn't heating against Newton. It's **relativity or Einstein's gravity**: a classical metric in this class can't have both.
+- A classical gravity that responds only to one number at each point (the "trace" of matter's energy, momentum and stress) can do all three. We give an explicit example.
+- That's as far as it goes. If such a field treats all steadily moving observers alike, with a finite amount of noise, it can't drag space around a spinning planet, can't bend light and can't carry the gravitational waves we detect.
+- So, for weak gravity, the real choice isn't heating against Newton. It's **exact relativity or Einstein's gravity**: a classical, finitely noisy metric can't have both.
 
-**Why, in plain English.** Put a ring in a superposition of spinning left and spinning right. Both versions weigh the same, but their spin drags spacetime in opposite directions. If the metric is classical, it records which way the ring spins, and that record must destroy the superposition at some positive rate. Relativity fixes how that rate depends on mass, mass flow and stress. For the spin-2 part, the flow and stress terms come with opposite signs, like time and space in Minkowski's metric. The only way neither rate is negative is for both to be zero. No lost coherence means no record, and no record means no frame dragging.
+**Why, in plain English.** Put a ring in a superposition of spinning left and spinning right. Both versions weigh the same, but their spin drags space in opposite directions. If gravity is classical, it records which way the ring spins, and that record must destroy the superposition at some positive rate. Relativity fixes how that rate depends on mass, mass flow and stress. Apart from the trace, the flow and stress terms come with opposite signs, like time and space in Minkowski's metric. The only way neither rate is negative is for both to be zero. No lost superposition means no record, and no record means no dragging.
 
 Quantum gravity escapes. A quantum field can carry a static force without leaving a record.
 
 ## The exact claims
 
-**A. PROVED (AI-written proof, not reviewed by a specialist).** Take any classical-quantum theory of a linearised metric around flat space, with any memory. Suppose its decoherence kernel is unchanged by translations, rotations and boosts, and the metric has finite noise (it may grow like a power of time). Then the metric doesn't respond at all to conserved, traceless sources at spacelike momentum. If the response is also causal and Lorentz invariant, its whole spin-2 part is zero, and only the trace of the stress tensor gravitates. The noise itself needn't be Gaussian or Lorentz invariant. [Proof](PROOF.md#3-theorem-a-classical-spin-2-forces-cant-be-lorentz-invariant)
+All proofs are AI-written. An AI referee checked A, A1, A2, B and C and asked for fixes, now made. No specialist has read any of them.
 
-**A2. PROVED, same proof.** A classical electromagnetic field of this kind has no Coulomb force. Of the force carriers with finitely many components, only spin-0 can be classical in this sense.
+**A. PROVED.** Take a classical-quantum theory of a linearised metric around flat space, with any memory. Suppose:
 
-**B. FALSE: the registry claim.** Explicit invariant kernels give a 1/r force and finite heating of a free particle, with no preferred frame. [Two examples](PROOF.md#4-the-scalar-analogue)
+- its decoherence kernel is finite, and unchanged by translations, rotations and boosts
+- the metric has finite noise, which may grow like a power of time
+- the response is unchanged by translations.
 
-**C. PROVED, in the scalar analogue.**
+Then the metric doesn't respond at all to conserved, traceless sources at spacelike momentum. [Proof](PROOF.md#3-theorem-a-classical-spin-2-forces-cant-be-lorentz-invariant)
+
+**A1. PROVED.** If the response is also causal, only the trace of the stress tensor affects the mean metric, at any momentum. If it's Lorentz invariant too, the mean metric is conformally flat, so light isn't bent. The noise itself needn't be Gaussian or Lorentz invariant.
+
+**A2. PROVED.** A classical electromagnetic field of this kind has no Coulomb force. The same lemma stops any finite set of components from decohering at spacelike momentum unless boosts leave them alone. We've only written out the consequences for vectors and two-index tensors.
+
+**A4. PROVED, but added after the referee's report, so only its author has checked it.** Allowing infinite decoherence doesn't help. If decoherence is finite for even one compact source with a spin-2 part, the conclusion of A1 (only the trace counts) still holds. The alternative is infinite decoherence for every such source, which would wipe out all matter-wave interference. This assumes Gaussian noise and a mild continuity condition.
+
+**B. FALSE: the registry claim.** [Example B](PROOF.md#4-the-scalar-analogue) is an invariant scalar theory with no preferred frame, steady finite noise, finite heating of a free particle, and a 1/r force over any range of distances you choose.
+
+**C. PROVED, for a scalar field.**
+
 - If Newton's law holds down to zero distance, the heating is infinite. So the registry claim is true in that narrower form.
-- A classical field whose noise is steady in time can't carry an exact 1/r force out to infinity. Its noise would grow for ever.
-- If the scalar couples to massless quanta at every energy, it can't have both a 1/r tail and a vacuum that doesn't glow (lowest order only).
+- An invariant field whose noise is steady in time can't carry an exact 1/r force out to infinity.
+- If the scalar couples to massless quanta at every energy, it can't have both a 1/r tail and a vacuum that doesn't glow.
+
+## What each scalar example can't do
+
+| | Force | Noise | Catch |
+| --- | --- | --- | --- |
+| Example A | Exact 1/r at long range | Grows with time | Must start at some moment. The laws treat all observers alike, but the state of the field doesn't. |
+| Example B | 1/r between two chosen lengths | Steady | The force dies away beyond the longer length. |
+
+By claim C, no example can do everything.
 
 ## What it means
 
-- **For unification.** It narrows the ways to avoid quantising gravity. Within linear response, you must break exact Lorentz symmetry, let the noise be infinite, or let the noise depend on the matter or on extra fields that pick out a direction. It doesn't show that gravity is quantum.
-- **For the postquantum programme.** Oppenheim and Sajjad (September 2026) found this sign problem in their own local model. They listed two repairs: a preferred frame, or a kernel "restrict[ed] ... to time-like p". Theorem A closes the second for the full spin-2 field: with no decoherence at spacelike momentum, there's no spin-2 response either.
+- **For unification.** It narrows the ways to avoid quantising gravity. Within linear response, you must break exact Lorentz symmetry, let the noise be infinite, or let it depend on the matter or on extra fields that pick out a direction. It doesn't show that gravity is quantum.
+- **For the postquantum programme.** Oppenheim and Sajjad found this sign problem in their own local model. One repair they mention is to keep only timelike momentum. They already suspected trouble with that for slow matter. Theorem A shows that it fails for the full spin-2 field when noise and decoherence are both finite. Their other repair, a preferred frame, isn't touched.
 - **Against data.** Pure trace gravity bends no light. Will's review quotes gamma - 1 = (2.1 ± 2.3) x 10^-5 from Cassini, while a trace-only theory has gamma = -1. Gravity Probe B measured frame dragging of -37.2 ± 7.2 milliarcseconds a year, where a trace-only theory gives none.
 
 ## Limits
 
 - It's a statement about linear response around flat, empty space. Curved backgrounds aren't covered.
 - It covers non-linear theories only if their weak-source limit has the assumed form. A theory whose spreading noise spoils the symmetry of empty space is outside it.
+- Decoherence must grow like the square of a weak source. Gaussian noise does this. "Jumpy" noise, with finite decoherence that grows more slowly than the square, isn't covered.
 - Noise that follows the matter's own motion, or an extra "aether" field, is an escape. So are fields with infinitely many components.
 - Infinite metric noise is an escape on paper, but matter would then be shaken infinitely hard.
 - The scalar examples have an invariant length below which Newton's law fails. Some readers may call that a cut-off. It isn't a preferred frame or a frequency cut-off.
@@ -49,31 +72,37 @@ Quantum gravity escapes. A quantum field can carry a static force without leavin
 python scripts/verify.py
 ```
 
-It takes about five seconds and needs NumPy, SciPy, SymPy and mpmath. It does the group theory exactly, repeats it with finite boosts, runs the spinning ring through a published kernel, and tests both scalar examples. Planted failures (white noise, and Newton's law at all scales) and a planted success (timelike momentum) are included.
+It takes about six seconds and needs NumPy, SciPy, SymPy and mpmath. It does the group theory exactly, repeats it with finite boosts, runs the spinning ring through a published kernel, and tests both scalar examples. Planted failures and a planted success are included. The measure-theory steps in PROOF.md are checked by hand only.
 
 ## Closest earlier work
 
-Searched on 2026-12-26, with the search terms listed in [LOG.md](LOG.md). A search that finds nothing doesn't prove a result is new.
+**The key symmetry step was already published.** Bednorz and Belzig (2022) show, "just assuming invariance and positivity", that the noise of a conserved tensor at spacelike momentum keeps only its trace. Oppenheim, Russo and Weller-Davies (2024) state, without proof, that a positive local kernel can't capture the rest of Einstein's equations.
+
+What we add is the step from noise to force: apply the symmetry result to decoherence, for all kernels with memory, and use the trade-off and causality to show that the response vanishes too. We found no earlier example of that general statement. We searched arXiv and the web on 2026-12-26, with the terms in [LOG.md](LOG.md). Our first two passes missed the 2022 paper, so another miss is quite possible.
 
 | Paper | What it has | What this adds |
 | --- | --- | --- |
-| [Oppenheim and Sajjad, 2605.05375v2](https://arxiv.org/abs/2605.05375) | Spin-2 noise of one local kernel is positive only for timelike and null momentum. They also say "re-coherence is favored" in the vector sector, and that dropping spacelike modes from the action implies "infinite diffusion" there. Repairs left to "future work". | All invariant kernels, with memory. The link from no decoherence to no response. Growing noise and an initial surface don't help. |
-| [Oppenheim and Weller-Davies, 2302.07283v3](https://arxiv.org/abs/2302.07283) | The trace-only theory works, and recovering the rest of Einstein's equations is "the challenge". | A reason why the trace is the only option. |
-| [Grudka and others, 2402.17844v3](https://arxiv.org/abs/2402.17844) | Section V calls the spin-2 correlation "overall ... positive and semi-definite". | True for timelike momentum, not for spacelike. |
+| [Bednorz and Belzig, 2203.13187v2](https://arxiv.org/abs/2203.13187) | Section II.A, eqs (5) to (10): the symmetry and positivity argument for vectors and symmetric tensors, used for vacuum noise. | Decoherence instead of noise, and the link to a classical force. |
+| [Oppenheim, Russo and Weller-Davies, 2401.05514v1](https://arxiv.org/abs/2401.05514) | Before eq (19): a positive D0 "capturing the transverse part of the Einstein equations is not possible in Lorentzian signature". Trace-only fallback. Nordström gravity "does not predict the bending of light". | A proof, kernels with memory, and the response. |
+| [Oppenheim and Sajjad, 2605.05375v2](https://arxiv.org/abs/2605.05375) | Spin-2 noise of one local kernel is positive only for timelike and null momentum. "Re-coherence is favored" in the vector sector. Infinite decoherence is named as an option in section II. | All invariant kernels, and the response. |
+| [Oppenheim and Weller-Davies, 2302.07283v3](https://arxiv.org/abs/2302.07283) | Near eq (27): kernels with memory "may have an advantage in terms of suppressing heating and diffusion". Recovering all of Einstein's equations is "the challenge". | Memory does cure heating for a scalar. It can't rescue spin-2. |
+| [Grudka and others, 2402.17844v3](https://arxiv.org/abs/2402.17844) | Calls the spin-2 correlation "overall ... positive and semi-definite". Also says D0 "is not positive semi-definite" and that its negative directions "appear benign". | The correlation is positive at timelike momentum, not at spacelike. |
 | [Hirotani and Matsumura, 2603.29230v2](https://arxiv.org/abs/2603.29230) | Two covariant spin-2 models, eqs (32) to (34) and (38) to (39). | The first isn't positive at spacelike momentum. The second has no noise there, so it can't meet the trade-off for a static field. |
 | [Carney and Matsumura, 2412.04839v1](https://arxiv.org/abs/2412.04839) | A scalar mediator with constant kernels. | Scalar kernels that depend on momentum. |
-| [Gundhi, Diosi and Carlesso, 2507.06954v2](https://arxiv.org/abs/2507.06954) | Invariant scalar noise with memory and finite heating, but no force. | A force and the trade-off added. |
+| [Gundhi, Diosi and Carlesso, 2507.06954v2](https://arxiv.org/abs/2507.06954) | Invariant scalar noise with memory and finite heating, but no force. | A force and the trade-off. |
+| [Pietsch and others, 2605.12172v1](https://arxiv.org/abs/2605.12172) | Mass currents in a hybrid model. Its positivity condition uses "the 4 x 4 identity matrix". | That matrix picks out a frame, which is the kind of price the theorem demands. |
 | [Diosi, 2404.07723v2](https://arxiv.org/abs/2404.07723) | Memoryless hybrid noise diverges in relativity. | Memory doesn't rescue spin-2. |
 
-**In fairness.** Oppenheim and Sajjad say plainly that the vector sector is unresolved and that either repair looks problematic. Grudka and co-authors warn that their theory "may no longer be covariant". Hirotani and Matsumura say they "do not verify" the trade-off for their non-local kernels. The indefinite sign was already known. The general no-go is what we haven't found elsewhere.
+**In fairness.** Oppenheim and Sajjad say it "is not fully clear" how to handle the vector sector, and they note that a preferred frame need not conflict with current Lorentz tests. Grudka and co-authors warn that their theory "may no longer be covariant". Hirotani and Matsumura say they "do not verify" the trade-off for their non-local kernels.
 
-**What would change our mind.** A positive, boost-invariant decoherence kernel that gives a non-zero rate for the spinning ring, or an earlier paper with the same theorem.
+**What would change our mind.** A finite, positive, boost-invariant decoherence kernel that gives a non-zero rate for the spinning ring, a gap in section 3 of the proof, or an earlier paper with the same theorem.
 
 Data quoted from [Will's review, 1403.7377](https://arxiv.org/abs/1403.7377) and [Gravity Probe B, 1105.3456](https://arxiv.org/abs/1105.3456). Both were opened.
 
 ## Files
 
 - [PROOF.md](PROOF.md): the proofs.
+- [REFEREE.md](REFEREE.md): the referee's report on the version before these fixes.
 - [LOG.md](LOG.md): what happened, in order.
 - [DEAD-ENDS.md](DEAD-ENDS.md): what didn't work.
-- `scripts/verify.py`: the checks.
+- `scripts/verify.py`: the checks. `scripts/referee/`: the referee's own.

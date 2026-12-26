@@ -92,7 +92,7 @@ def residues(top=40, D=11):
                 P = [x-c*y for x, y in zip(P, C)][:-1]
         return None
     r11, r24 = run(D, top), run(24, 6)
-    print("D=11: every even spin 0..2n-2 strictly positive to level %d: %s;  D=24 first fails at (level, spin) %s"
+    print("D=11: every even spin 0..2n-2 strictly positive to level %d: %s;  D=24 first non-positive at (level, spin) %s"
           % (top, r11 is None, r24))
     return r11 is None and r24 is not None
 

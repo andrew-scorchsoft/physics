@@ -55,6 +55,18 @@ def main():
     g0, g3 = F(1, 3*2**7), F(1, 15*2**15)   # M-theory, 1808.10554 eq (1.2)
     print("g3/g0^2: derived 3/10, published M-theory value", g3/g0**2, "(string tree has 1/2)")
     ok &= g3/g0**2 == F(3, 10)
+    # Theorem B: f_k = M^-(6+2k), x = |grad ln M|^2, y = Laplacian ln M, all in 4D.
+    # 36x - 6y = -42 and 100x - 10y = -60.
+    x = (F(lam(2, 4), 10) - F(lam(0, 4), 6))/4; y = 6*x - F(lam(0, 4), 6)
+    ok &= (36*x-6*y, 100*x-10*y) == (-42, -60)
+    r4 = 2*x                                # canonical scalars: (1/2)R - (1/2)(d phi)^2
+    g3 = 3/(-(144*x-12*y-lam(3, 4)))        # kappa^2 g3 / g0^2
+    print("Theorem B: 4D rate^2 =", r4, " kappa^2 g3/g0^2 =", g3)
+    ok &= r4 == F(1, 2) and g3 == F(1, 2)
+    for D in range(5, 12):                  # remove the torus-volume part of the rate
+        n = D-4; vol = 1/(4*(F(1, 2)+F(1, n)))
+        ok &= r4 - vol == F(1, D-2)
+    print("  rate^2 needed in D dimensions is 1/(D-2) for D=5..11:", ok, "(11D has no scalar, so 0)")
     return ok
 
 if __name__ == "__main__":

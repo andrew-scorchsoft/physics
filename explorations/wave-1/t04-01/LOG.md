@@ -24,3 +24,39 @@ Concavity is more than we need. The bound only uses "p^2 G(p^2) never decreases"
 - **It fails if** any converged value is below d by more than 1e-6.
 - **Planted failures that must be caught first.** (a) A ghost, G = 1/x - 1/(x+M^2), must reach 2 in d = 4. (b) A *weak* ghost, one in which 2% of the weight is negative, must show d_s < d.
 - **Published result to reproduce.** Causal set d'Alembertian of 1507.00330 in d = 2: value 2 at both ends with a peak near 2.2. In d = 4: value 2 at small s.
+
+## 4. Kill test result: the claim survived
+
+`scripts/kill_test.py`. Planted ghost: d_s goes 4 to 2.0001. Planted 2% ghost: minimum 3.9817, so the test can see small violations. Then 600 random positive densities, d = 1 to 11, 10,200 scales: min(d_s - d) = -9e-16, which is rounding. Nothing below d.
+
+## 5. Published result reproduced
+
+Causal set d'Alembertian (1507.00330) rebuilt from its eq. 2. d = 2: value 2 at both ends, peak 2.26 near s = 1.7 (their figure 2 peaks just above 2.25). d = 4: 2.02 at s = 0.001, peak 4.17, then back to 4 from above, as they describe. New detail: in d = 2, p^2 G rises from 1 to 2.000, so it's a positive case and it obeys the bound. In d = 4, p^2 G rises to 1.17 and then falls to 0, so positivity is lost.
+
+## 6. Change of emphasis
+
+The bound is a three-line proof and its main lemma was published in 2010. So the more useful output is:
+1. an exact identity and a sum rule for the *area* under d_s - d;
+2. the version for broken Lorentz symmetry (positivity alone gives d_s >= 1);
+3. the version on any background geometry, including fractal ones;
+4. what gauge dependence does to all this for gravitons.
+
+## 7. Gauge dependence: independent one-loop calculation
+
+2102.02217 (appendix "Gauge dependence") gives the coefficient A of the low-energy logarithm in the TT graviton propagator for all alpha, beta, and says its gauge dependence "does ... not agree with" Kallosh, Tarasov and Tyutin (1978), cause unknown. I recomputed it from scratch (`scripts/gauge_loop.py`): cubic vertices from the Gamma-Gamma action, ghosts, logarithmic part of the bubbles. It matches 2102.02217 to 8 digits at six values of beta, for all three powers of alpha. A changes sign inside the gauge family, so the sign of the graviton spectral density at low energy is a gauge choice.
+
+## 8. Second meaning of "positive probability"
+
+1304.7247 asks for diffusion that is a true probability. I tried to build a positive walk with d_s < d and failed (see DEAD-ENDS.md). The failure gave a short proof that the *average* over any factor n^2 in s is at least d, from psi(np) <= n^2 psi(p). The pointwise version survived an optimised search but isn't proved, so it stays a CONJECTURE.
+
+## 9. Extended to other backgrounds and to broken Lorentz symmetry
+
+Theorem 4 uses that exp(-sF) is a positive mixture of ordinary heat kernels, so it covers any geometry or ensemble of geometries. Theorem 3 is theorem 1 in the energy variable alone. Horava-Lifshitz shows it can't be improved.
+
+## 10. Published densities put through the sum rule
+
+2606.19321: pole weight 1/Z_IR, total weight 1. TT mode, coupled systems (i) Z = 2.5 and (ii) Z = 2.6: areas 4 ln 2.5 = 3.67 and 4 ln 2.6 = 3.82. Scalar mode in (ii), Z = 0.60: area 4 ln 0.60 = -2.04, so its d_s must dip below 4 somewhere. This assumes the propagators stay positive at Euclidean momenta, which we did not check. Only their text and tables were used, not the figures.
+
+## 11. Verdict on the kill test
+
+Claim survives and is proved. The registry wording can be strengthened: neither the massless pole nor its unit weight is needed. Novelty is modest. `scripts/verify.py` passes all checks.

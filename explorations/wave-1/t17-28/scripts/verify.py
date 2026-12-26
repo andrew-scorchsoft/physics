@@ -1,4 +1,4 @@
-"""Re-run the decisive checks for T17-28. Needs numpy, scipy, sympy. About 10 seconds.
+"""Re-run the decisive checks for T17-28. Needs numpy, scipy, sympy. A few seconds.
 
 A  Count covariant matrix elements on one slice; recover the Weinberg-Witten thresholds.
 A2 Explicit Weyl and Maxwell kernels pass a random-Lorentz test; a planted graviton
@@ -7,6 +7,9 @@ B  A gapless bulk with a normalisable edge fermion: the energy is found, slice b
 C  A gapless bulk where a covariant conserved tensor has a cut-off dependent total.
 D  Contributions hidden at exactly parallel momenta scale as the wrong power of energy.
 E  A wall that localises helicity two in a massive spin-two field needs negative mass squared.
+F  An exact free-field case where the integral across the wall diverges.
+G  A helicity-two tensor that gives the right energy in boxes of one shape only.
+H  A light massive spin-two particle isn't covered: its helicity-two part can be point-like.
 """
 import numpy as np, sympy as sp
 from scipy.integrate import quad
@@ -117,6 +120,46 @@ prof = sp.sech(z); m2 = sp.simplify(sp.diff(prof, z, 2)/prof)
 tot = quad(sp.lambdify(z, sp.diff(prof,z)**2 + m2*prof**2, ['numpy', {'sech': lambda x: 1/np.cosh(x)}]), -30, 30)[0]
 check("E  zero mode sech z needs m^2 = 1 - 2 sech^2 z, negative at the wall",
       m2.subs(z, 0) == -1 and abs(tot) < 1e-9, "int(psi'^2 + m^2 psi^2) = 0")
+
+# ---------- F: exact failure of "integrate across the wall first" ----------
+u = 1/sp.sqrt(sp.pi*(1+z**2)); Vz = (2*z**2-1)/(1+z**2)**2; c = sp.pi*(1+z**2)
+check("F  free edge mode: u''=Vu, normalised, V -> 0; added T^00 is -2v|q|^2 at every depth",
+      sp.simplify(sp.diff(u, z, 2)-Vz*u) == 0 and sp.integrate(u**2, (z, -sp.oo, sp.oo)) == 1
+      and sp.limit(Vz, z, sp.oo) == 0 and sp.simplify(c*u**2) == 1, "so its integral over depth diverges")
+
+# ---------- G: one shape of box isn't enough (referee's tensor, our own cut-off) ----------
+def cut(t):                               # 1 below t=1, 0 above t=2, twice differentiable
+    w = np.clip(abs(t)-1, 0, 1); return 1-w**3*(10-15*w+6*w*w)
+def cut2(t):                              # second derivative of cut on 1 < t < 2
+    w = t-1; return -(60*w-180*w*w+120*w**3)
+def depth(L):                             # int chi(y/L) k(y) dy, k = -d^2/dy^2 (1+y^2)^(-1/2)
+    return -2*quad(lambda t: cut2(t)/np.sqrt(1+L*L*t*t), 1, 2)[0]/L
+def plane(s): return 2*np.pi*quad(lambda r: r*cut(r), abs(s), 2, points=[1] if abs(s) < 1 else None)[0] if abs(s) < 2 else 0.
+def total(b, R, L):                       # helicity 2 packet: |phi0|^2 = (b^2+u^2)^-4
+    top = min(2*R, 60*b)
+    return depth(L)*R*R*2*quad(lambda x: plane(x/R)/(b*b+x*x)**4, 0, top, limit=200)[0]
+energy = lambda b: b**-7                  # int w^2|a|^2 dw for this packet, up to a constant
+C0 = total(1, 300, 300)/energy(1)
+same = [total(b, R, R)/energy(b)/C0 for b in (1, 2) for R in (200, 400)]
+shape = [total(1, 300, r*300)/energy(1)/C0 for r in (.5, 1, 2)]
+check("G  helicity-2 tensor: right energy whenever L=R, wrong when the shape changes",
+      all(abs(x-1) < 2e-3 for x in same) and np.allclose(shape, [4, 1, .25], rtol=2e-3),
+      "L/R=1/2,1,2: "+", ".join(f"{x:.3f}" for x in shape))
+
+# ---------- H: a tiny mass escapes ----------
+# Tensor (e.e'*)^2 (p p' + p' p - g(p.p'-m^2)) for a free massive spin-two particle, m = 1.
+def lf(p):                                # light-front helicity +1 vector about the z axis
+    t = np.array([1, 1j])/np.sqrt(2); m_ = t@p[1:3]/(p[0]+p[3]); return np.array([m_, *t, -m_])
+good = []; growth = []
+for q in (1., 10., 100., 1000.):
+    k1 = np.array([0, q/2, 0, 5*q]); k2 = np.array([0, -q/2, 0, 5*q]); k1[0] = k2[0] = np.sqrt(1+k1@k1)
+    e1, e2 = lf(k1), lf(k2); tr = max(abs(k1@g@e1), abs(k2@g@e2))
+    M = np.outer(k1, k2)+np.outer(k2, k1)-g*(k1@g@k2-1); cons = abs((g@(k2-k1))@M).max()/abs(M).max()
+    good.append(tr < 1e-9 and cons < 1e-9 and abs((e1@g@e2.conj())**2-1) < 1e-9)
+    growth.append((1+q*q/2)**2)           # helicity 0 to 0 analogue (longitudinal vectors, opposite momenta)
+h1, h2 = np.array([0, 0, 1, 1j])/np.sqrt(2), np.array([0, 0, 1, -1j])/np.sqrt(2)   # helicity +1 along x and -x
+check("H  massive spin two: light-front helicity-2 part is 1 at q/m = 1 to 1000", all(good) and abs(h1@g@h2.conj()) < 1e-12,
+      f"yet zero for opposite momenta; longitudinal parts grow to {growth[-1]:.1e}")
 
 print("\nALL PASS" if ok else "\nSOMETHING FAILED")
 raise SystemExit(0 if ok else 1)

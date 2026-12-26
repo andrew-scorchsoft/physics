@@ -44,7 +44,11 @@ static S D(const S&x,int a){ if(a==1)return dy(x); if(a==2)return dc(x); return 
 static int eps4(int a,int b,int c,int d){int p[4]={a,b,c,d},s=1;for(int i=0;i<4;i++)for(int j=i+1;j<4;j++){if(p[i]==p[j])return 0;if(p[i]>p[j])s=-s;}return s;}
 typedef S T2[4][4]; 
 struct T4{S x[4][4][4][4];};
+static u64 NN=2;
+// (x)^n for x with leading body coefficient 1 at y=0, any n in F_p; valuation of x must be 0
+static S pown(const S&x,u64 n){ if(x.v!=0||x.a[0][0][0]!=1)return S(); /* rotated background: tower not evaluated */ S u=add(x,con(1),P-1),r=con(1),t=con(1);u64 c=1; for(int k=1;k<=L+K+4;k++){t=mul(t,u);c=c*((n+P-(u64)(k-1))%P)%P*inv(k)%P;r=add(r,t,c);} return r;}
 extern "C" {
+void set_n(u64 n){NN=n;}
 // g: 16 blocks, A: 4 blocks each [8][L][K]; gv,Av valuations (999 = zero). mode bit0: full operator list, else only S0 and field equations.
 // out: nops blocks [8][L] (jet order 0) ; outv
 int run(u64 p,int L_,int K_,i64 es,i64 et,u64 im,const u64*g_,const int*gv,const u64*A_,const int*Av,int mode,u64*out,int*outv){
@@ -102,7 +106,7 @@ int run(u64 p,int L_,int K_,i64 es,i64 et,u64 im,const u64*g_,const int*gv,const
   raise(Fp,FpM,FpU);raise(Fm,FmM,FmU); S Sp=dot(Fp,FpU),Sm=dot(Fm,FmU);
   auto lin=[&](T4&w,T2&f,T2&o){for(int c=0;c<4;c++)for(int d=0;d<4;d++){S t;if(c!=d)for(int a=0;a<4;a++)for(int b=0;b<4;b++)if(a!=b)t=add(t,mul(f[a][b],w.x[a][b][c][d]));o[c][d]=t;}};
   static T4 WW; for(int a=0;a<4;a++)for(int b=0;b<4;b++)for(int c=0;c<4;c++)for(int d=0;d<4;d++){S t;if(a!=b&&c!=d)for(int e=0;e<4;e++)for(int f=0;f<e;f++)t=add(t,mul(Wp.x[a][b][e][f],Wp.x[e][f][c][d]),2);WW.x[a][b][c][d]=t;}
-  S tr2,tr3; for(int a=0;a<4;a++)for(int b=0;b<4;b++)if(a!=b)tr2=add(tr2,WW.x[a][b][a][b]);
+  S tr2,tr3,tr2m; for(int a=0;a<4;a++)for(int b=0;b<4;b++)for(int c=0;c<4;c++)for(int d=0;d<4;d++)if(a!=b&&c!=d)tr2m=add(tr2m,mul(Wm.x[a][b][c][d],Wm.x[c][d][a][b])); for(int a=0;a<4;a++)for(int b=0;b<4;b++)if(a!=b)tr2=add(tr2,WW.x[a][b][a][b]);
   for(int a=0;a<4;a++)for(int b=0;b<4;b++)for(int c=0;c<4;c++)for(int d=0;d<4;d++)if(a!=b&&c!=d)tr3=add(tr3,mul(WW.x[a][b][c][d],Wp.x[c][d][a][b]));
   static T2 wf,wwf; lin(Wp,Fp,wf); S A1=dot(wf,FpU); lin(Wp,wf,wwf); S B3=dot(wwf,FpU);
   S gSS,gSSb; {S d1=dy(Sp),d2=dc(Sp),e1=dy(Sm),e2=dc(Sm); S u1=add(mul(gi[1][1],d1),mul(gi[1][2],d2)),u2=add(mul(gi[2][1],d1),mul(gi[2][2],d2)); gSS=add(mul(u1,d1),mul(u2,d2)); gSSb=add(mul(u1,e1),mul(u2,e2));}
@@ -111,7 +115,7 @@ int run(u64 p,int L_,int K_,i64 es,i64 et,u64 im,const u64*g_,const int*gv,const
   S B11; for(int a=0;a<4;a++)for(int b=0;b<4;b++){if(a==b)continue; S t;for(int c=0;c<4;c++)for(int e=0;e<4;e++){S u;for(int d=0;d<4;d++)u=add(u,mul(FpM[c][d],DF[a][d][e]));t=add(t,mul(u,DF[b][e][c]));}B11=add(B11,mul(FmU[a][b],t));}
   S Sp2=mul(Sp,Sp);
   emit(mul(sg,A1)); emit(mul(sg,Sp2)); emit(mul(sg,mul(Sp,Sm))); // 15,16,17
-  emit(mul(sg,tr3)); emit(mul(sg,mul(tr2,Sp))); emit(mul(sg,B3)); emit(mul(sg,mul(tr2,Sm))); // 18..21
+  emit(mul(sg,tr3)); emit(mul(sg,mul(tr2,Sp))); emit(mul(sg,B3)); emit(mul(sg,mul(tr2,Sm))); // 18..21 (tr2,tr3: self-dual Weyl traces; tr2m: anti-self-dual)
   emit(mul(sg,mul(A1,Sp))); emit(mul(sg,mul(A1,Sm))); emit(mul(sg,mul(Sp2,Sp))); emit(mul(sg,mul(Sp2,Sm))); // 22..25
   emit(mul(sg,gSS)); emit(mul(sg,gSSb)); emit(mul(sg,B11)); // 26..28
   // checks: R^2, Ric^2, Riem^2, R F^2, Ric.FF, Riem FF, (F2)^2, F^4   (29..36)
@@ -120,5 +124,11 @@ int run(u64 p,int L_,int K_,i64 es,i64 et,u64 im,const u64*g_,const int*gv,const
   for(int a=0;a<4;a++)for(int b=0;b<4;b++){rf=add(rf,mul(RicM[a][b],FFM[b][a]));f4=add(f4,mul(FFM[a][b],FFM[b][a]));}
   static T2 rmf; lin(Rm,F,rmf); wff=dot(rmf,FU);
   emit(mul(sg,mul(Rs,Rs)));emit(mul(sg,rr));emit(mul(sg,ri));emit(mul(sg,mul(Rs,F2)));emit(mul(sg,rf));emit(mul(sg,wff));emit(mul(sg,mul(F2,F2)));emit(mul(sg,f4));
+  // eight-derivative samples (37..45)
+  S pd=add(tr2,tr2m,P-1); emit(mul(sg,mul(pd,pd))); emit(mul(sg,mul(tr2,tr2m)));
+  emit(mul(sg,mul(Sp2,tr2))); emit(mul(sg,mul(Sp,B3))); emit(mul(sg,mul(A1,A1))); emit(mul(sg,mul(Sp2,mul(Sp,Sm)))); emit(mul(sg,mul(Sp,B11))); emit(mul(sg,mul(Sp2,tr2m))); emit(mul(sg,mul(tr3,Sp)));
+  S pf=add(Sp,Sm,P-1); emit(mul(sg,mul(pf,pf))); // 46: (F.*F)^2 up to sign
+  // 47: tower term for f(S)=(-S)^n:  f'/2 trW+^2 + f'' F+W+W+F+ - 2 f Sbar, n = NN any element of F_p
+  {S m=sc(Sp,-1); u64 n=NN%P; S p2=pown(m,(n+P-2)%P),p1=mul(p2,m),p0=mul(p1,m); S t=mul(mul(p1,tr2),con((P-n*h%P)%P)); t=add(t,mul(p2,B3),n*((n+P-1)%P)%P); t=add(t,mul(p0,Sm),P-2); emit(mul(sg,t));}
   return no; }
 }

@@ -12,7 +12,7 @@ Papers opened, and what matters here:
 - Grudka, Morris, Oppenheim, Russo and Sajjad 2402.17844v3. Section V calls the spin-2 correlation kernel "overall ... positive and semi-definite".
 - Oppenheim and Sajjad 2605.05375v2 (September 2026). **The closest work.** Section III shows that the spin-2 noise of their local kernel is positive only for timelike and null momentum. The subsection "The Vector Sector" says "re-coherence is favored" there. Appendix C offers two repairs, a preferred frame or a kernel "restrict[ed] ... to time-like p", and leaves a "detailed investigation to future work".
 - Hirotani and Matsumura 2603.29230v2. Two more covariant spin-2 noise models, eqs (32) to (34) and (38) to (39).
-- Carney and Matsumura 2412.04839v1. A scalar mediator with constant kernels. "We make no claims" about other kernels.
+- Carney and Matsumura 2412.04839v1. A scalar mediator with constant kernels. "We make no claims about what happens when these are allowed to be field-dependent functionals." (Reworded after the referee's report: this isn't about every other kernel.)
 - Gundhi, Diosi and Carlesso 2507.06954v2. An invariant scalar noise with memory gives finite heating. No gravity in it.
 - Diosi 2404.07723v2 and 2501.18486v2, Vaidhyanathan and Milburn 2512.19346v1, Oppenheim and Panella 2511.10738v1, Fabiano and others 2603.26075v2, Freidel and Oberfrank 2601.17849v3. Background.
 
@@ -59,8 +59,29 @@ First run: one false alarm. The Example A convergence check used too tight a tol
 
 ## 7. Rough size of the scalar heating
 
-For the least noise allowed, with Newton's law modified below a length L by Example A's f (n = 12), a nucleon gas heats at about 3e-33 W/kg for L = 50 micrometres and 3e-10 W/kg for L = 1 picometre. NUMERICAL, non-relativistic, nucleons treated as independent. So heating data don't kill the scalar version by themselves. Light bending does.
+For the least noise allowed, with Newton's law modified below a length L by Example A's f (n = 12), a nucleon gas heats at about 3e-33 W/kg for L = 50 micrometres and 3e-10 W/kg for L = 1 picometre. NUMERICAL, non-relativistic, nucleons treated as independent. The figures, 2.6e-33 and 3.2e-10, are now computed in `scripts/verify.py`. So heating data don't kill the scalar version by themselves. Light bending does.
 
 ## 8. State at the end
 
 Theorem A: PROVED on paper, algebra checked by machine in two ways. Best next step: a hostile referee on section 3 of PROOF.md, then the minimum amount of Lorentz violation needed to get frame dragging back.
+
+## 9. After the referee's report
+
+Verdict: holds with fixes. We checked each point ourselves. The papers in question were reopened and the quotations confirmed.
+
+| Referee's point | What we did |
+| --- | --- |
+| Finite decoherence missing from the headline | **Right.** Added. We then went further. Theorem A4 shows infinite decoherence is all or nothing on the full space of sources, not just at one momentum. The referee had this as a sketch. |
+| 2401.05514 missed | **Right.** Cited and quoted. The local no-go and the trace-only fallback aren't ours. |
+| 2302.07283 on memory and heating | **Right.** Quoted. |
+| Misreading of 2605.05375 | **Right.** "Either choice" is about two ways of excluding spacelike vector modes, not about the preferred frame. Reworded. |
+| Neither scalar example does everything | **Right.** The README now has a table. "No preferred frame" is tied to Example B. |
+| Causality of G, not of F2 | **Right, and the repair is simpler than suggested.** Theorem A applies directly to f * b for any compact, conserved, traceless b, so the special operator isn't needed. It only shows that many such sources exist, and p^2 does the job where the referee used p^4. Result: without assuming a Lorentz-invariant response, only the trace of the source matters. |
+| Continuity of G in step 5 | **Handled another way.** Continuity isn't needed. Step 5 now takes the limit of cut-off sources directly. |
+| Complex Hermitian K, "only spin-0" wording, heating script, Carney and Matsumura, Grudka and others | **Right.** All fixed. |
+
+**One thing both of us missed.** A fresh search ("positive definite Lorentz covariant tensor two-point function, spacelike momentum, SO(2,1)") found Bednorz and Belzig, 2203.13187v2. Section II.A already has the symmetry and positivity argument for conserved vectors and symmetric tensors, including the trace-only result, eq (8), and the spin-2 operator, eq (10). They use it for vacuum noise, and say they "do not need quantum mechanics at all to show it". So Lemma 2 and its use on tensors are now marked KNOWN. What's left as ours is the use on decoherence, the step to zero response, the causality step and Theorem A4. A second search ("no-go, Lorentz-invariant classical-quantum gravity, positive decoherence kernel, spacelike, trace only") found nothing closer.
+
+**Status.** Registry claim: FALSE. Theorems A, A1, A2 and A4: PROVED on paper, by AI. A4 and the rewritten A1 came after the report, so the referee hasn't seen them.
+
+**New gap noticed.** The proof needs decoherence that grows like the square of a weak source. Noise made of rare, wild jumps can have finite decoherence without that. It's listed under Limits and in `proposals.jsonl`. The referee's proposal on zero-or-infinite decoherence was replaced by that question, because A4 answers it.

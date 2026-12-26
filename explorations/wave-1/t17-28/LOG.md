@@ -6,7 +6,7 @@
 
 **Literature, first pass.** Found an important earlier statement. Elvang and Polchinski, "The Quantum Hall Effect on R^4" (hep-th/0209104), conclusions, p. 22, discuss Zhang and Hu's proposal that gravitons live on the edge of a five-dimensional quantum Hall liquid. They say Weinberg-Witten would remove the helicity-two states if the edge became Poincaré invariant, and add in brackets that the energy-momentum tensor in four spatial dimensions "reduces to an energy-momentum tensor in the three-dimensional boundary theory by integrating over x4". So the headline of T17-28 was written down in 2002, as a remark. They don't discuss convergence. (KNOWN as a remark.)
 
-**Also opened.** Nitti (0801.4793, p. 13) and the related paper hep-th/0611344 (p. 29) say the failure to find 4D gravitons in their holographic models "reflects" Weinberg-Witten, but they mean the theorem in the 4D dual theory, not for a wall. Benedetti, Casini and Magan (2205.03412, sec. 6) give a different proof from generalised symmetries and extend it to other dimensions, not to walls. Loebbert's review essay (Ann. Phys. 17, 803) treats the forward limit p' -> p with care. Chen, Joung and Mkrtchyan (2604.11884) get linearised 4D gravity as edge modes of a 5D topological field: a natural candidate counterexample, see below.
+**Also opened.** hep-th/0611344 says the failure to find 4D gravitons in its holographic models "reflects" Weinberg-Witten. Nitti (0801.4793, p. 13) says the theorem "does not straightforwardly apply to our case" but may explain some of the difficulties. (Corrected after the referee's report: an earlier version credited "reflects" to both.) Both mean the theorem in the 4D dual theory, not for a wall. Benedetti, Casini and Magan (2205.03412, sec. 6) give a different proof from generalised symmetries and extend it to other dimensions, not to walls. Loebbert's review essay (Ann. Phys. 17, 803) treats the forward limit p' -> p with care. Chen, Joung and Mkrtchyan (2604.11884) get linearised 4D gravity as edge modes of a 5D topological field: a natural candidate counterexample, see below.
 
 **Idea.** The wall keeps 4D Poincare symmetry, so for each fixed depth z the 4D block T^{mu nu}(x,z) is already a 4D tensor field. Run the rotation part of Weinberg-Witten on each slice first, before integrating. If every slice gives zero, there is nothing to converge.
 
@@ -30,3 +30,19 @@
 **Verdict.** PROVED under hypotheses H1 to H3. KNOWN as a remark (2002). The entry's first lemma is FALSE in general. The remaining gaps are resonances, and whether "the local energy adds up" follows from locality. Both are now ideas in `proposals.jsonl`.
 
 **Sources not opened.** Lopuszanski's 1984 and 1988 papers (abstracts not found either), the original Weinberg-Witten paper, and arXiv:1601.07825 (download failed). No novelty is claimed for the 4D part of step 3.
+
+## 2026-12-26, after the referee's report
+
+The referee's verdict was "holds with fixes". We rechecked each point.
+
+1. **"When H3 is guaranteed" was false as written. Referee right.** We rederived the counterexample by hand: scaling weights `2 + 2 - 4 = 0`, Parseval for the energy, a factor `R^2` from the plane and `1/L^2` from the depth profile. A separate calculation with a different cut-off gives 4, 1 and 1/4 (`verify.py`, check G). The section now needs `R` and `L` to grow independently, or `L = cR` for a whole interval of `c`. Step 3 is written out for that weaker case. Time averaging is treated as another box length.
+2. **H3 and the headline must say "whatever the shape of the box". Referee right.** Done.
+3. **"Zero energy density at every point" was too strong. Referee right.** A packet always contains momenta parallel to themselves. Reworded in README.md and PROOF.md.
+4. **The first-order scalar example isn't a complete theory. Referee right.** Its limits are now stated. The referee's exact free-field example is added after a symbolic check (check F).
+5. **Missing sources. Referee right.** We opened Lorce and Lowdon, arXiv:2004.13057, and Loebbert's essay, and checked both quotations. Loebbert disputes the charge that Weinberg and Witten's proof is "inconclusive", which the report doesn't mention, so README.md says so. The "reflects" attribution is corrected above.
+
+**Where the referee was wrong:** nowhere that matters. The remark that the assumed bound on the order `N` is "probably removable" is only a sketch, so the assumption stays.
+
+**One of our own ideas failed.** We had proposed that a blurred helicity-two resonance must be as large as its blur. A free massive spin-two particle is a counterexample (check H). The line is withdrawn from `proposals.jsonl` and replaced by a weaker trade-off. The same example counts against T17-27, so there is now a challenge for that.
+
+**Final verdict.** PROVED under H1 to H3 in their corrected form. KNOWN as a remark (Elvang and Polchinski, 2002). The registry claim for every local unitary theory is not proved.

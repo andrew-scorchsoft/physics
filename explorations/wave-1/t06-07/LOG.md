@@ -26,3 +26,41 @@ Count on-shell independent photon-graviton terms from self-dual (chiral) buildin
 Method: if h1 is a regular tide and h2 a singular static solution of the same l, any smooth corrected solution forces
 Res_{horizon} [ second variation of the action correction (h1,h2) + background shift term ] = 0, because the left side is
 the residue of a total derivative. The residue is a rational number, so there is nothing to round.
+
+## 3. Engine built and checked
+
+- `scripts/engine.cpp` + `tides.py`: exact tensor calculus mod p, answers rebuilt as fractions from several primes.
+- First bug, caught by the reproduction step: my first normalisation W let a total derivative of a logarithm leak into the residue, and gave
+  a published shift as 384/7 instead of 128/5. Cure: move the two exponents in opposite directions. Zero/nonzero results weren't affected.
+- REPRODUCED: 2403.00051's appendix, taken to Z=1, gives vector-mode shifts (128/5, 1536/35) for d7 and (32/5, 384/35) for d8, zero for d2 and d6.
+  We get exactly those four numbers. A separate symbolic near-horizon calculation (sympy) also gives 128/5.
+- Consequence: the scorer's note "no four-derivative exponent shift in D=4" is only true for the scalar (even) modes. Vector modes do shift.
+- Planted failures: R^2 gives 0 everywhere, Riem^2 = 4 Ric^2 (Gauss-Bonnet drops out), Ric.FF = 2 F^4 - F2^2/2 as the field equations demand.
+
+## 4. Kill test result
+
+- Four derivatives: full rank, claim survives. Purely electric holes and l=2,3 are enough.
+- Six derivatives: CLAIM KILLED at linear order. Using holes of every electric/magnetic mix, 10 of the 11 terms are visible, and exactly one
+  combination has zero obstruction in every channel for l=2..8:
+      K = S^2 Sbar - (1/2) S tr(W+ W+) - F+ W+ W+ F+ ,  S = F+.F+ .
+- I expected full rank, so this was a surprise. First worry: is K secretly trivial? No: its first-order free-energy shift on a non-extremal RN hole is
+  proportional to (r+^2-Q^2)(r+^2-Q^2/2), nonzero away from extremality.
+- Reason found: its four-point amplitude h+h+A+A+ is [12]^2(a^2+b^2+c^2), a=[12][34], b=[13][24], c=[14][23], the unique one allowed by N=2 supersymmetry.
+
+## 5. From one exception to a family
+
+- Guess: K is the supersymmetric F-term int d^4theta (W^2)^2 of N=2 supergravity. Then (W^2)^n should work as well. The ratio of the two Weyl terms is then
+  forced to be n/2 : n(n-1). A blind fit to eight-derivative terms (S^2 trWW, S FWWF, (WFF)^2, S^3 Sbar, S Fb F dF dF; l=2..8) found a one-dimensional
+  kernel with exactly that ratio for n=3, and fixed the last coefficient at -2.
+- Formula: L_f = (1/2) f'(S) tr(W+W+) + f''(S) F+W+W+F+ - 2 f(S) Sbar. Tested with f = S^n, both n and l random elements of F_p, three primes,
+  all 12 channels: always 0. n=0 and n=1 are the known trivial cases (charge rescaling, Gauss-Bonnet), which is a check, not a result.
+- Second implementation (`static_check.py`, no shared code, true fractions, even tides, electric hole) agrees with every number compared and gives exact 0 for n=1,2,3,
+  including at l=22/7.
+- Side example that needs no calculation: the eight-derivative term (W.*W)^2. *W.W is zero in every static spacetime, so its field equations vanish on
+  every static solution. It is visible to stationary (magnetic, parity-odd) tides.
+
+## 6. Dyons
+
+- The duality step (rotate the hole's charge, equivalently rotate the correction term) was tested by a direct calculation on a hole with
+  charge ratio 3:4, no rotation used: ten residues for (F^2)^2 and F^4 agree, up to one overall sign convention for the angle.
+- For c(S^2+Sbar^2) the two exponents gamma=l-1 shift by c b_l (cos 4phi +- 1). One goes down and one goes up whatever the sign of c.
