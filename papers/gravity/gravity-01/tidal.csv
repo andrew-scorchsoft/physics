@@ -1,0 +1,4 @@
+speed,rest_rank,rest_x_rank,rest_x_y_rank,trials,max_curvature_error,fourth_frame_electric_error
+0.2,5,9,10,100,5.32907e-15,2.88658e-15
+0.6,5,9,10,100,3.05311e-15,7.10543e-15
+0.9,5,9,10,100,2.88658e-15,2.4869e-14

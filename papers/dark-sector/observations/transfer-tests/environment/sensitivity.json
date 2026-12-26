@@ -1,0 +1,129 @@
+{
+  "range_r100_R200x2": {
+    "n": 403,
+    "angle_percentiles_deg": [
+      5.01742269327649,
+      19.629872978331168,
+      81.63010148228933
+    ],
+    "projected_sign_agreement": 0.7642679900744417,
+    "projected_spearman": 0.7477368824990346,
+    "median_magnitude_ratio_b_over_a": 15.713230169969329
+  },
+  "range_r150_R200x2": {
+    "n": 1303,
+    "angle_percentiles_deg": [
+      5.660743584682894,
+      25.818557175960784,
+      94.64863070735892
+    ],
+    "projected_sign_agreement": 0.7490406753645433,
+    "projected_spearman": 0.7372485574628053,
+    "median_magnitude_ratio_b_over_a": 9.754535254050133
+  },
+  "range_r200_R200x2": {
+    "n": 2488,
+    "angle_percentiles_deg": [
+      6.196102222251555,
+      28.402962245186306,
+      96.86167728764593
+    ],
+    "projected_sign_agreement": 0.7439710610932476,
+    "projected_spearman": 0.726847994062179,
+    "median_magnitude_ratio_b_over_a": 10.727533702331412
+  },
+  "range_r150_R200x1": {
+    "n": 1324,
+    "angle_percentiles_deg": [
+      5.328882208590171,
+      25.387976131985624,
+      94.46158627211886
+    ],
+    "projected_sign_agreement": 0.7515105740181269,
+    "projected_spearman": 0.7455430886181451,
+    "median_magnitude_ratio_b_over_a": 9.452982585238448
+  },
+  "range_r150_R200x3": {
+    "n": 1264,
+    "angle_percentiles_deg": [
+      6.203373229921805,
+      26.74939780707855,
+      96.07377719839303
+    ],
+    "projected_sign_agreement": 0.7412974683544303,
+    "projected_spearman": 0.7155789327195694,
+    "median_magnitude_ratio_b_over_a": 10.522331101447147
+  },
+  "tracer_H68.1_MK-24.6_rmin2": {
+    "sources": 4910,
+    "change_vs_fiducial": {
+      "n": 734,
+      "sign_flip_rate": 0.14577656675749318
+    },
+    "comparison_to_published": {
+      "n": 734,
+      "sign_flip_rate": 0.3419618528610354
+    }
+  },
+  "tracer_H73_MK-24.6_rmin2": {
+    "sources": 4230,
+    "change_vs_fiducial": {
+      "n": 734,
+      "sign_flip_rate": 0.17438692098092642
+    },
+    "comparison_to_published": {
+      "n": 734,
+      "sign_flip_rate": 0.30517711171662126
+    }
+  },
+  "tracer_H70_MK-25_rmin2": {
+    "sources": 1622,
+    "change_vs_fiducial": {
+      "n": 734,
+      "sign_flip_rate": 0.1893732970027248
+    },
+    "comparison_to_published": {
+      "n": 734,
+      "sign_flip_rate": 0.33923705722070846
+    }
+  },
+  "tracer_H70_MK-24.6_rmin4": {
+    "sources": 4683,
+    "change_vs_fiducial": {
+      "n": 734,
+      "sign_flip_rate": 0.05994550408719346
+    },
+    "comparison_to_published": {
+      "n": 734,
+      "sign_flip_rate": 0.3133514986376022
+    }
+  },
+  "cartesian_equatorial_direct_8": 4.023366116320828e-06,
+  "source_strict_vs_fiducial_8": {
+    "n": 77,
+    "sign_flip_rate": 0.09090909090909091
+  },
+  "cartesian_equatorial_direct_long": 2.023682621578224e-06,
+  "source_strict_vs_fiducial_long": {
+    "n": 77,
+    "sign_flip_rate": 0.07792207792207792
+  },
+  "strict_vs_fiducial_all_inner_8": {
+    "n": 1303,
+    "sign_flip_rate": 0.10667689946277821
+  },
+  "strict_vs_fiducial_all_inner_long": {
+    "n": 1303,
+    "sign_flip_rate": 0.09746738296239447
+  },
+  "conditional_linear_source_ratio": {
+    "baryon_tracer": 0.9988990908705528,
+    "phase_tracer": 0.999,
+    "matter_tracer": 0.9989842516914372
+  },
+  "Yukawa_kernel_suppression": {
+    "0.01": 0.998008291663884,
+    "0.1": 0.9999800435667182,
+    "1.0": 0.9999998004317244
+  }
+}

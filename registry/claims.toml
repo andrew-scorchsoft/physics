@@ -1,0 +1,193 @@
+# Claims made by other people that our work supports, limits or disputes.
+# verdict: supported | proved-in-a-class | reproduced | partly-answered | disputed | counterexample | reinterpreted
+# strength: algebra | proof | numerical | reading
+# Be fair: quote the scope the authors gave, and say what would change our mind.
+
+[[claim]]
+id = "C01"
+title = "The heaviest star is also the most compact"
+who = "Rezzolla and Ecker, SciPost Phys. 20, 014 (2026)"
+url = "https://arxiv.org/abs/2510.12870"
+where = "Section 4, Eq. (7)"
+says = "Conjectures that, for any equation of state, the star with the maximum mass also has the maximum compactness. The authors say a general proof is lacking."
+verdict = "counterexample"
+strength = "numerical"
+finding = "Matter with a strong phase transition can make a second family of lighter, smaller, stable stars that are more compact. If every stable star counts, the conjecture fails."
+evidence = ["R24"]
+fair = "All the models in their own sample obey it, and realistic counterexamples look rare. It may still hold within a single connected family of stars."
+prior = "We weren't first. A clean counterexample was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026, before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture."
+check = "Run `python tools/checks/heaviest_star.py`. It works through the example from the key-problems repo using our own code."
+change = "An error in the second family's stability test, or a scope that excludes separate stellar families."
+
+[[claim]]
+id = "C02"
+title = "No stable star is more compact than about 0.354"
+who = "Koranda, Stergioulas and Friedman (1997); discussed by Zhao and Lattimer (2018)"
+url = "https://arxiv.org/abs/1808.02858"
+where = "Zhao and Lattimer, near Eq. (21)"
+says = "The most compact stable stars have the stiffest matter that causality allows, giving GM/Rc² of about 0.354. Zhao and Lattimer call this conjectured and not proven."
+verdict = "supported"
+strength = "numerical"
+finding = "Our search over equations of state never beat it."
+evidence = ["R23"]
+fair = "This is support, not proof. We looked for a published proof and didn't find one, though we couldn't open every older paper."
+prior = "[Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137) also say a rigorous proof is missing. The best proved limit we found is 3/7, about 0.429, from [Heinzle (2007)](https://arxiv.org/abs/0708.3352)."
+change = "One stable, causal star above the limit."
+
+[[claim]]
+id = "C03"
+title = "Sound can't outrun chaos"
+who = "Lucas (2017)"
+url = "https://arxiv.org/abs/1710.01005"
+where = "Eq. (4)"
+says = "Conjectures that the speed of sound never exceeds the butterfly velocity in systems with few degrees of freedom per site."
+verdict = "proved-in-a-class"
+strength = "proof"
+finding = "Holds for every stable uncharged brane in the G07 class. It fails for highly charged branes."
+evidence = ["R19"]
+fair = "Lucas didn't claim it for large holographic models. He noted that sound often looks faster there."
+change = "A stable uncharged brane in the class with sound faster than chaos."
+
+[[claim]]
+id = "C04"
+title = "Sound has a maximum speed in holographic fluids"
+who = "Cherman, Cohen and Nellore (2009); Hohler and Stephanov (2009)"
+url = "https://arxiv.org/abs/0905.0903"
+where = "Sound bound conjecture"
+says = "In stable four-dimensional theories with gravity duals and no chemical potential, the squared speed of sound is at most 1/3 at high temperature."
+verdict = "proved-in-a-class"
+strength = "proof"
+finding = "Holds at every temperature for stable uncharged branes in the G07 class."
+evidence = ["R19"]
+fair = "They proved the leading high-temperature result for one scalar field and suggested it may hold more broadly."
+change = "A stable uncharged brane in the class above the limit."
+
+[[claim]]
+id = "C05"
+title = "The sound limit is proved at every temperature and chemical potential"
+who = "Yang and Yuan (2017)"
+url = "https://arxiv.org/abs/1705.07587"
+where = "Eqs. (17) and (27) to (31)"
+says = "Presents a general proof of the maximum speed of sound."
+verdict = "disputed"
+strength = "reading"
+finding = "As we read it, the potential changes with the horizon position, so the derivative compares black branes in different theories."
+evidence = ["R19"]
+fair = "We agree with the conclusion for stable uncharged branes. Our objection is to the argument."
+change = "Showing that the potential stays fixed as the horizon moves."
+
+[[claim]]
+id = "C06"
+title = "Uncharged branes can break the sound limit"
+who = "Anabalón, Andrade, Astefanesei and Mann (2017)"
+url = "https://arxiv.org/abs/1702.00017"
+where = "Fig. 2"
+says = "Reports uncharged solutions with a squared speed of sound up to about 0.47, above 1/3."
+verdict = "reinterpreted"
+strength = "numerical"
+finding = "We reproduced the high value, but all 12 states we tested are unstable to uniform disturbances."
+evidence = ["R19"]
+fair = "Their boundary conditions lie outside our theorem. Our low-field limit also differs from the one they describe, and we haven't resolved that."
+change = "One of their solutions shown to be dynamically stable above the limit."
+
+[[claim]]
+id = "C07"
+title = "Chaos outruns sound in every charged AdS5 black brane"
+who = "Amrahi, Asadi and Taghinavaz (2023)"
+url = "https://arxiv.org/abs/2305.00298"
+where = "Eqs. (61) and (62) and the line after"
+says = "States that the squared butterfly velocity is at least 1/3 for every AdS-Reissner-Nordström solution."
+verdict = "disputed"
+strength = "algebra"
+finding = "Their own Eq. (61) gives 2πT/(3r) = (2/3)(1 − M/2r⁴). The text has M/4r⁴. With the factor corrected, the butterfly velocity falls to zero at maximum charge."
+evidence = []
+fair = "This concerns one sentence about one example. We haven't tested their other results."
+change = "A different definition of M or T that restores the factor."
+check = "Differentiate h(r) in their Eq. (60) at the horizon, or run tools/checks/rn_ads5.py."
+
+[[claim]]
+id = "C08"
+title = "How closely can stable charged branes approach the area limit?"
+who = "Mohsenvand (2026)"
+url = "https://arxiv.org/abs/2612.01537v2"
+where = "Eq. (143) and the conclusion"
+says = "Gives a sharp area limit in a broad class and asks how closely stable charged solutions can approach it."
+verdict = "partly-answered"
+strength = "proof"
+finding = "In our class there's a strict gap. For the Figure 53 example the best limit lies between 73.45% and 75.40%, against 77.56%."
+evidence = ["R17", "R18"]
+fair = "The original limit isn't contradicted. The preprint also has the uncharged instability argument first."
+change = "A stable charged brane in the class above 75.40% for the same readings."
+
+[[claim]]
+id = "C09"
+title = "Growing modes of conformal black branes"
+who = "Buchel (2020)"
+url = "https://arxiv.org/abs/2011.11509"
+where = "Fig. 11"
+says = "Shows that these black branes are unstable, with one growing mode plotted for each."
+verdict = "reproduced"
+strength = "numerical"
+finding = "All three plotted modes match. We also find three faster ones."
+evidence = ["R15", "R16"]
+fair = "The instability itself is Buchel's result."
+change = "A calculation that finds a different number of fast modes."
+
+[[claim]]
+id = "C10"
+title = "The microwave sky breaks a Bell inequality"
+who = "Dale et al. (2025)"
+url = "https://arxiv.org/abs/2502.13846"
+where = "Table 2"
+says = "Reports Bell-type values above two, such as 2.43 in one WMAP band."
+verdict = "reinterpreted"
+strength = "numerical"
+finding = "A purely classical sky gives 2.49 when the mask selects different directions for each pair. Use one common selection and it returns to 2.00."
+evidence = []
+fair = "Ours is a separate sign-map control. It doesn't recreate every choice in their pipeline."
+change = "A value above two that survives a common sky selection."
+check = "papers/dark-sector/observations/survey/witness"
+
+[[claim]]
+id = "C11"
+title = "Galaxy warps limit a dark fifth force"
+who = "Desmond and Ferreira (2026)"
+url = "https://arxiv.org/abs/2610.24618"
+where = "Constant-force limits"
+says = "Uses 3,968 galaxy discs to set limits on an extra force between dark particles."
+verdict = "reproduced"
+strength = "numerical"
+finding = "Our refit matches their constant-force limits to within 0.04%."
+evidence = ["R04"]
+fair = "We used their released data and method, so this is a check of the calculation, not new evidence."
+change = "Not applicable."
+
+[[claim]]
+id = "C12"
+title = "DESI's matter density from galaxy distances"
+who = "DESI Collaboration (2025)"
+url = "https://arxiv.org/abs/2503.14738"
+where = "Eq. (17)"
+says = "Flat standard cosmology gives a matter fraction of 0.2975 ± 0.0086."
+verdict = "reproduced"
+strength = "numerical"
+finding = "We get 0.29746, with errors of +0.0088 and −0.0085."
+evidence = []
+fair = "Same data and covariance. This checks our pipeline."
+change = "Not applicable."
+check = "papers/dark-sector/observations/first-tests"
+
+[[claim]]
+id = "C13"
+title = "An exact butterfly velocity formula that survives scalar hair"
+who = "Feng and Lü (2017)"
+url = "https://arxiv.org/abs/1701.05204"
+where = "Eq. (1.7)"
+says = "Gives the butterfly velocity from thermodynamic quantities, and says it holds even with scalar hair."
+verdict = "disputed"
+strength = "reading"
+finding = "For an uncharged hairy brane it appears to give the hairless value, while the shock-wave formula gives a strictly smaller one."
+evidence = []
+fair = "It matches the charged hairless case. The gap may come from how thermodynamic volume is defined with hair."
+change = "A worked hairy example where both formulas agree."
+check = "explorations/sound-and-chaos/notes/agent-lit.md, section (d)"

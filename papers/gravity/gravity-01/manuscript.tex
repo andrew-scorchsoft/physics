@@ -1,0 +1,267 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Can entanglement recover gravity?},pdfauthor={Andrew Ward},pdfsubject={What small spheres can tell us about spacetime.}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 01}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH NOTE\hfill GRAVITY 01\quad / \quad 25 DECEMBER 2026}
+\par\vspace{9mm}
+{\sffamily\bfseries\color{ink}\fontsize{28}{33}\selectfont Can entanglement\\recover gravity?\par}
+\vspace{2mm}
+{\sffamily\Large\color{teal}What small spheres can tell us about spacetime\par}
+\vspace{4mm}
+{\large\bfseries Andrew Ward}\quad Independent research project\par
+{\small AI-assisted derivations, programming and writing. No external specialist peer review.}
+\bigskip
+
+Imagine two laboratories. One floats in flat spacetime. A gravitational wave passes through the other. Both draw a small sphere of prescribed volume and carefully measure its total surface area. Could they tell which laboratory the wave passed through?
+
+There is an order of approximation at which even a whole fleet of observers, travelling at different speeds, would miss the wave. Yet the pattern of area around the sphere contains precisely the kind of information they need. The distinction matters for attempts to infer spacetime from quantum entanglement.
+
+\sub{Abstract}
+We revisit the proposal that entanglement determines gravity, independently of any particular mechanism for dark matter or dark energy. Starting from Jacobson's small-ball equilibrium argument, we specify the assumptions needed to obtain the first variation of the semiclassical Einstein equation for conformal matter. We give an explicit reconstruction from ten observer projections and derive sharp bounds on the propagation of absolute errors.
+
+At leading order in the radius, all integrated fixed-volume area measurements together leave the ten components of the Weyl tensor undetermined. An exact vacuum plane wave illustrates this degeneracy. With the Ricci tensor known, we prove that the additional trace-free angular area moments of three suitably moving observers suffice to recover the full local curvature. Two observers always leave at least one undetermined component. We verify the construction with independent angular quadrature on 300 synthetic curvature tensors.
+
+The angular data in this calculation are geometric inputs. Deriving them from independently specified quantum observables is the missing physical step. The results neither require a dark-sector model nor provide a microscopic theory of quantum gravity.
+
+\tagline{\textbf{Reading guide.} Section 1 separates the two questions in the original paper. Sections 2--4 derive and test a local equation. Sections 5--6 show what it misses and how extra data repair the loss. Section 7 sets out a test for any proposed quantum reconstruction.}
+
+\newpage
+\section{Two questions in the original paper}
+The 2024 paper~\cite{ward} took a question about the dark sector and expanded it into a claim about the origin of gravity. That made it easy to overlook two different tasks. One is to obtain the law relating geometry to matter. The other is to specify the matter the universe contains. In a familiar notation they appear in the same equation,
+\begin{equation}
+ G_{ab}+\Lambda g_{ab}=8\pi G_{\rm N}\avg{T_{ab}}_{\rm ren}.
+ \label{ein}
+\end{equation}
+The left side involves the Einstein tensor of a spacetime metric and a cosmological constant. The right side contains a renormalised stress tensor. A new field could contribute to the latter without explaining the former. Conversely, recovering this equation would leave a choice of matter theory. The division is conceptual. An underlying theory could, in principle, determine both.
+
+\sub{What would a failed observation rule out?}
+The separate dark-sector study~\cite{dark} assumes Einstein gravity and investigates a radial degree of freedom and an oscillating phase. It makes specific choices about their interactions, initial conditions and clustering. Its observations probe those choices. To use a failed test to exclude an entanglement origin for gravity, we would need an argument that every admissible realisation required that mechanism and a signal large enough for the test to see. No such implication was proved.
+
+There is a useful converse. A successful fit by the two fields would still leave the origin of equation~\eqref{ein} open. A person who started by assuming classical gravity could calculate the same expansion history. This paper sets those fields aside altogether.
+
+\sub{What survives from the original programme?}
+The original equation for extracting boundary data on pp.~10--11 sends its proposed asymptotic mode to zero for positive boundary dimension. Its cancellation conditions on p.~47 fail already for a diagonal index with positive representation dimensions. These mathematical problems are independent of the quality of astronomical data. We withdraw those steps. This paper supplies neither a de Sitter duality nor a Standard Model construction.
+
+There are established, narrower results. In holography, entanglement first laws for boundary balls can imply gravitational equations linearised about anti-de Sitter space under a specified dictionary~\cite{faulkner}. We instead examine Jacobson's local equilibrium proposal~\cite{jacobson}, which starts with a spacetime and small balls in it. Its assumptions are unusually easy to separate from its consequences. Our focus is how much information survives the angular averaging, and how many observer frames it takes to recover the rest.
+
+\tagline{\textbf{Scope.} We work at an event in four spacetime dimensions, use signature $(-+++)$, and set $c=\hbar=k_{\rm B}=1$. No preferred matter abundance, common dark field, particle mass or galaxy model enters any derivation below.}
+
+\newpage
+\section{The geometry of a small sphere}
+Fix a unit future timelike vector $u$ at an event $p$. Shoot spacelike geodesics orthogonally to $u$ from $p$ in every spatial direction $n$. They define a local spacelike slice whose extrinsic curvature vanishes at $p$. Let $S_{ij}$ denote its intrinsic Ricci tensor there and $S$ its trace. We use the sign of curvature for which a round sphere has positive Ricci curvature.
+
+In geodesic normal coordinates on the slice the volume density is $1-S_{ij}x^ix^j/6+O(|x|^3)$. Let $s$ be the geodesic radius. Integrate first over direction, using $\int n_i n_j\,\dd\Omega=4\pi\delta_{ij}/3$, then over radius. Odd terms cancel on a complete sphere. For smooth curvature this gives
+\begin{align}
+ \frac{\dd A}{\dd\Omega}&=s^2-\frac{s^4}{6}S_{ij}n^i n^j+O(s^5),\label{area}\\
+ A(s)&=4\pi s^2\left(1-\frac{S s^2}{18}\right)+O(s^6),\\
+ V(s)&=\frac{4\pi s^3}{3}\left(1-\frac{S s^2}{30}\right)+O(s^7).
+\end{align}
+
+\sub{The result depends on what is held fixed}
+Specify the volume by $V=4\pi R^3/3$. Inverting the last equation gives $s=R+SR^3/90+O(R^5)$. Substitution changes the leading coefficient in the area difference. The Gauss equation at the centre gives $S=2G_{ab}u^a u^b$ because the extrinsic curvature vanishes there. Consequently
+\begin{equation}
+ A|_V-4\pi R^2=-\frac{2\pi R^4}{15}S+O(R^6)
+ =-\frac{4\pi R^4}{15}G_{ab}u^a u^b+O(R^6). \label{deficit}
+\end{equation}
+A spatial slice of constant sectional curvature $k$ has $S=6k$. Its exact sphere area $4\pi\sin^2(\sqrt{k}s)/k$ for $k>0$ yields the same result after the volume adjustment. Keeping $s$ fixed throughout would give the wrong coefficient.
+
+\sub{Varying the reference state}
+Take a maximally symmetric reference $\bar G_{ab}=-\Lambda\bar g_{ab}$ and a first-order metric variation $h_{ab}=\delta g_{ab}$ at fixed $\Lambda$. Transport the observer so it remains unit. Differentiating $g(u,u)=-1$ gives $2\bar g(\bar u,\delta u)=-h(\bar u,\bar u)$, and hence
+\begin{equation}
+ \delta [G_{ab}u^a u^b]=(\delta G_{ab}+\Lambda h_{ab})\bar u^a\bar u^b .
+\end{equation}
+This accounts for the cosmological term in the variation even though the area formula contains only $G_{ab}$. Equations~\eqref{area}--\eqref{deficit} so far use ordinary differential geometry alone. We will return to the directional information discarded in the first integral.
+
+\newpage
+\section{Where quantum theory enters}
+For a state variation about a faithful regulated reference density operator $\rho_0$, define its modular Hamiltonian $K=-\ln\rho_0$. The entropy first law $\delta S_{\rm m}=\delta\avg{K}$ follows by differentiating $-\mathrm{Tr}(\rho\ln\rho)$ at fixed algebra and using $\mathrm{Tr}(\delta\rho)=0$. This statement, understood with a common regulator or through relative entropy, has no gravitational equation in it.
+
+\sub{The assumptions that do the work}
+Use a conformal field in its vacuum as the matter reference. Assume a ball much larger than the microscopic cutoff and much smaller than the scales of spacetime curvature and variations in the excitation, in every frame used. Use the local vacuum modular Hamiltonian for a ball, with the geometric ultraviolet response assigned to the area term. Absorb the reference vacuum stress into $\Lambda$. Assume all other geometric contributions through order $R^4$ vanish or have been accounted for. In particular we omit higher-curvature terms and extra scalar contributions.
+
+Then with $\delta T_{uu}=\delta\avg{T_{ab}}_{\rm ren}\bar u^a\bar u^b$ at the centre, the state term is~\cite{jacobson}
+\begin{align}
+ \delta S_{\rm m}
+ &=2\pi\int_{|\boldsymbol x|<R}\!\frac{R^2-|\boldsymbol x|^2}{2R}
+       \,\delta\avg{T_{uu}(\boldsymbol x)}\,\dd^3x+o(R^4)\\
+ &=\frac{8\pi^2 R^4}{15}\,\delta T_{uu}+o(R^4).
+\end{align}
+The last step uses $4\pi\int_0^R(R^2-r^2)r^2\,\dd r/(2R)=4\pi R^4/15$. We now impose an independent equilibrium postulate. The entropy $S_{\rm gen}=A/(4G_{\rm N})+S_{\rm m}$ is stationary at fixed volume to this order for the perturbations under consideration. From~\eqref{deficit},
+\begin{align}
+ \delta S_{\rm gen}|_V&=-\frac{\pi R^4}{15G_{\rm N}}\cE_{ab}\bar u^a\bar u^b+o(R^4),\label{stationary}\\
+ \cE_{ab}&=\delta G_{ab}+\Lambda h_{ab}-8\pi G_{\rm N}\delta\avg{T_{ab}}_{\rm ren} .
+\end{align}
+If the leading coefficient vanishes for all observers, $\cE=0$ by the reconstruction on the next page. This is the linearised semiclassical Einstein equation. Stationarity alone gives no sign for a second variation. The argument supplies neither an entropy maximum nor a quantum state of geometry. The factor $G_{\rm N}$ entered with the area law.
+
+\sub{What would change the equation?}
+Taking a state derivative at fixed geometry does not justify every term in a simultaneous metric variation. The split above is a hypothesis about that joint variation. Relevant deformations of conformal theories can change the small-region expansion~\cite{casini,speranza}. More general entropy functionals can instead lead to higher-order gravitational equations~\cite{bueno}. We have no general extension to all massive Standard Model fields. The small-$R$ notation extracts coefficients within the scale hierarchy, not a prescription to shrink a laboratory below its cutoff.
+
+
+\newpage
+\section{Ten observers and an error bound}
+At a point, a symmetric tensor $X_{ab}$ has ten independent entries. Use $X=\cE$ for an equilibrium test or $X=G$ for a geometric reconstruction from~\eqref{deficit}. For each unit observer the scalar reading is $X(u,u)$. In a common orthonormal tetrad take one observer at rest with reading $r=X_{00}$. Put $w=1-v^2$ for a speed $0<v<1$. Each other observer has $u=(1,v n)/\sqrt w$. The six axis directions $\pm e_i$ give readings $p_i^\pm$ and the three directions $(e_i+e_j)/\sqrt2$ for $i<j$ give $q_{ij}$.
+
+\sub{Proposition 1. Ten scalar coefficients suffice}
+Set $a_i=w(p_i^++p_i^-)/2$, $d_i=w(p_i^+-p_i^-)/2$. Expanding the quadratic form gives $a_i=r+v^2X_{ii}$ and $d_i=2vX_{0i}$. Subtracting these known terms from each face-diagonal reading yields the inverse
+\begin{equation}
+ X_{0i}=\frac{d_i}{2v},\quad X_{ii}=\frac{a_i-r}{v^2},\quad
+ X_{ij}=\frac{wq_{ij}-(a_i+a_j)/2-(d_i+d_j)/\sqrt2}{v^2}. \label{inverse}
+\end{equation}
+All zero readings force $X=0$. Fewer than ten scalar projections cannot determine a general symmetric tensor. Even infinitely many directions at just one nonzero speed miss the tensor $\mathrm{diag}(-v^2,1,1,1)$. The rest reading removes this degeneracy.
+
+If the error in each raw reading is bounded by $\epsilon$, the sharp component bounds in units of $\epsilon$ for $00,0i,ii,ij$ are respectively
+\begin{equation}
+ 1,\quad\frac{w}{2v},\quad\frac{1+w}{v^2},\quad
+ \frac{(1+\sqrt2)w}{v^2}.
+\end{equation}
+These are the absolute row sums in~\eqref{inverse} after collecting coefficients of the same reading. Choosing errors with the signs of one row attains its bound. A bound on entropy errors and omitted terms in~\eqref{stationary} must first be multiplied by $15G_{\rm N}/(\pi R^4)$.
+
+\includegraphics[width=\linewidth]{conditioning.pdf}
+\figcap{1}{The worst absolute gain is $41/9$ at $v=0.6$. For relative errors, multiply the largest gain by the forward matrix norm $(1+\sqrt2 v)^2/w$. The resulting maximum-norm condition number is smallest near $v=0.6668$ for these directions and this basis. High boosts also constrain the available small-ball regime.}
+
+\newpage
+\section{The gravitational wave that gets missed}
+How much of the metric have we recovered? Equation~\eqref{deficit} gives access to $G_{ab}$, provided we know the geometric areas. In four dimensions $\Ric_{ab}=G_{ab}-g_{ab}G^c{}_c/2$. The Riemann tensor has twenty independent components at a point. Its trace-free part, the Weyl tensor $C_{abcd}$, accounts for the remaining ten. Every contraction in~\eqref{deficit} is blind to those ten, however many observers supply data.
+
+\sub{An explicit counterexample}
+Take flat space as reference and consider the plane wave in Brinkmann coordinates~\cite{harte},
+\begin{equation}
+ \dd s^2=-2\,\dd U\,\dd V+\dd x^2+\dd y^2+
+ F(U)(x^2-y^2)\,\dd U^2 . \label{wave}
+\end{equation}
+For a profile $H=F(U)(x^2-y^2)$ the only independent nonzero curvature entries, up to symmetries, are $R_{UiUj}=-\partial_i\partial_j H/2$ for $i,j=x,y$. Thus
+\begin{equation}
+ R_{UxUx}=-F(U),\qquad R_{UyUy}=F(U),\qquad
+ \Ric_{UU}=-\tfrac12(\partial_x^2+\partial_y^2)H=0.
+\end{equation}
+All other Ricci entries vanish. Flat space and this wave have the same leading fixed-volume area for every frame, and both satisfy the vacuum equation. Nevertheless the wave drives opposite relative accelerations along the two transverse axes. Taking $F$ arbitrarily small also supplies a counterexample at first order. At higher orders in radius there are vacuum curvature contributions~\cite{deficits}. We have shown a loss at one particular order, not equality of all possible entropies.
+
+\sub{Retain the angular pattern}
+Register directions with respect to the central orthonormal triad. The fixed-volume radius correction is isotropic, so it drops out of the trace-free second moment
+\begin{equation}
+ Q_{ij}(u)=\int\left(n_i n_j-\frac{\delta_{ij}}3\right)\dd A
+ =-\frac{4\pi R^4}{45}\stf(S_{ij})+O(R^6). \label{quad}
+\end{equation}
+Here $\stf(X)=X-\mathbf1\,\mathrm{tr}(X)/3$ on the spatial slice. Equation~\eqref{quad} follows from~\eqref{area} and $\int n_i n_j n_k n_l\,\dd\Omega=4\pi(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})/15$. The order-$R^5$ term is odd and integrates to zero.
+
+Write $E_{ij}=C_{i0j0}$ in the observer's frame. At the centre the Gauss equation gives $S_{ij}=\Ric_{ij}+R_{i0j0}$. Substituting the four-dimensional Ricci decomposition and removing the trace yields
+\begin{equation}
+ \stf(S_{ij})=E_{ij}+\tfrac12\stf(\Ric_{ij}). \label{electric}
+\end{equation}
+Thus a calibrated quadrupole, together with the Ricci tensor, recovers the local electric part of the Weyl tensor. This extra measurement is absent from the scalar entropy argument.
+
+\newpage
+\section{How many directional views are enough?}
+\textbf{Proposition 2.} Suppose we know the metric at the event, the Ricci tensor and the relative tetrads. At leading order, one rest-frame area quadrupole and two quadrupoles boosted along orthogonal axes recover the entire Riemann tensor. No pair of observers suffices for arbitrary curvature. We count observer frames that supply the extra angular data. They can be drawn from the ten frames in Section 4.
+
+\sub{Proof of sufficiency}
+Use a right-handed triad with $\varepsilon_{123}=1$ and write the magnetic part as $B_{ij}=\varepsilon_{ikl}C_{klj0}/2$. Both $E$ and $B$ are symmetric and trace-free by the Weyl symmetries, vanishing traces and first Bianchi identity. The remaining components are
+\begin{equation}
+ C_{klj0}=\varepsilon_{klm}B_{mj},\qquad
+ C_{ijkl}=-\varepsilon_{ijm}\varepsilon_{kln}E_{mn}. \label{weyl}
+\end{equation}
+Obtain $E$ from~\eqref{electric} at rest. Let $X$ be the electric part obtained in a frame boosted along $e_k$, with $(k,i,j)$ cyclic and $\gamma=(1-v^2)^{-1/2}$. Its time and longitudinal legs are $e'_0=\gamma(e_0+v e_k)$ and $e'_k=\gamma(e_k+v e_0)$. The transverse legs are unchanged. In $C_{k'0'i0'}$ the first antisymmetric pair $e'_k\wedge e'_0=e_k\wedge e_0$ is invariant. Expanding the other leg using~\eqref{weyl} gives
+\begin{equation}
+ X_{ki}/\gamma=E_{ki}-v B_{jk},\qquad
+ X_{kj}/\gamma=E_{kj}+v B_{ik}.
+\end{equation}
+Expanding the transverse pair gives
+\begin{equation}
+ X_{ij}/\gamma^2=(1+v^2)E_{ij}+v(B_{ii}-B_{jj}).
+\end{equation}
+Here $C_{ikjk}=E_{ij}$ for distinct cyclic indices. For $k=1,2$ these equations supply all three off-diagonal entries and the differences $B_{22}-B_{33}$ and $B_{33}-B_{11}$. The trace fixes the last freedom. Equations~\eqref{weyl} and the known Ricci part finish the reconstruction.
+
+\sub{Why a second frame alone fails}
+Choose the first observer as the rest frame and align axis 1 with the second observer's velocity. Consider a change with zero Ricci part, $E=0$ and $B=\mathrm{diag}(-2b,b,b)$ for arbitrary nonzero $b$. This defines a nonzero algebraic Weyl tensor by~\eqref{weyl}. All boosted off-diagonal electric entries vanish by the equations above. The longitudinal entry is unchanged and $X_{ii}=\gamma^2(E_{ii}-v^2 E_{jj}-2v B_{ij})$ with the opposite cross term for $X_{jj}$. Both vanish since $B_{23}=0$. Thus both observers miss this entire one-parameter family. Coincident observers supply even less information.
+
+\tagline{A single additional boost sees four of the five missing magnetic components. The next boost resolves the remaining ambiguity. This is a pointwise geometric result. It supplies no spacetime evolution, boundary conditions or microscopic quantum observables.}
+
+\newpage
+\section{What would make this a quantum result?}
+\sub{Reproducible checks}
+The source package includes two complementary tests. The first explicitly contracts ten symmetric basis tensors with unit observer velocities. It verifies~\eqref{inverse} at thirteen speeds and compares the predicted maximum error with all $2^{10}$ sign choices in the raw readings. At $v=0.6$ the largest absolute deviation of the inverse times the forward matrix from the identity is $5.56\times10^{-16}$ or less. Ten readings always interpolate some tensor. An eleventh direction would test the quadratic dependence independently.
+
+The second test generates a symmetric Ricci tensor and two independent symmetric trace-free matrices. It builds the full Riemann tensor, checks its traces and cyclic identity, projects it onto each spatial slice and integrates the directional area density. The numerical integral uses five Gauss--Legendre nodes in $\cos\vartheta$ and twelve equally spaced azimuths. The inverse receives these moments and the Ricci tensor. It has no access to the original tidal matrices.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Speed & Rest rank & With $x$ & With $x,y$ & Largest absolute error\\
+\midrule
+0.2 &5&9&10&$5.33\times10^{-15}$\\
+0.6 &5&9&10&$3.05\times10^{-15}$\\
+0.9 &5&9&10&$2.89\times10^{-15}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Ranks refer to the map from ten Weyl components to measured quadrupoles. Errors are rounded maxima over 100 synthetic tensors per speed, in arbitrary curvature units. These calculations verify the algebra at leading order. A fourth observer moving along $-e_3$ at the same speed was held back. The recovered tensor predicts that observer's electric components to within $10^{-11}$ in all trials. These tests contain no observational data or finite-radius noise. Related gravitational compass constructions infer curvature from relative accelerations~\cite{compass}. We make no priority claim for curvature reconstruction.
+
+\sub{A test for a proposed quantum dictionary}
+A candidate microscopic theory should supply a state, a rule identifying the relevant subsystems and a directional observable whose trace-free second moment predicts~\eqref{quad}. It must fix the observer transformations and normalisation without reading the target metric to generate its answer. A whole-region entropy has no canonical additive density on its boundary. Assigning a share to each solid angle requires independent justification.
+
+A concrete challenge is to supply states for the two signs of a weak wave profile in~\eqref{wave}. At the same event, their total leading area deficits vanish. The directional signal must reverse sign. A proposed rule that reads only the leading scalar coefficients must give identical answers and therefore fails. A rule that predicts the angular data should reconstruct the curvature in three frames and then correctly predict a fourth, unused frame.
+
+\tagline{The original proposal asked one number to explain too much. We can recover a conditional equation for how matter curves spacetime, and still miss the passage of a gravitational wave. The open question is which quantum information carries the direction of the stretching. It can be pursued even if the dark-sector hypothesis fails.}
+
+
+\newpage
+\begingroup
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{5pt}
+\bibitem{ward} A. Ward, \href{https://www.andrewleeward.com/media/pdf/unification-of-general-relativity-and-quantum-mechanics-v5.pdf}{\emph{Emergent Spacetime from Quantum Entanglement}}, version 5 (1 October 2024). Original AI-assisted paper. \href{https://www.andrewleeward.com/blog/i-solved-grand-unification-theory/}{Account of the experiment and corrections}.
+\bibitem{dark} A. Ward, \href{https://www.andrewleeward.com/media/blog/dark-matter-energy-entanglement/entanglement-disequilibrium-dark-sector-v12.pdf}{\emph{Can entanglement link dark matter and dark energy?}}, version 12 (25 December 2026). Separate model and observational tests.
+\bibitem{faulkner} T. Faulkner, M. Guica, T. Hartman, R. C. Myers and M. Van Raamsdonk, \emph{Gravitation from Entanglement in Holographic CFTs}. \arx{1312.7856}.
+\bibitem{jacobson} T. Jacobson, \emph{Entanglement Equilibrium and the Einstein Equation}. \arx{1505.04753}. See especially the small-ball volume and area calculations and Appendix A.
+\bibitem{casini} H. Casini, D. A. Galante and R. C. Myers, \emph{Comments on Jacobson's ``Entanglement equilibrium and the Einstein equation''}. \arx{1601.00528}.
+\bibitem{speranza} A. J. Speranza, \emph{Entanglement entropy of excited states in conformal perturbation theory and the Einstein equation}. \arx{1602.01380}.
+\bibitem{bueno} P. Bueno, V. S. Min, A. J. Speranza and M. R. Visser, \emph{Entanglement equilibrium for higher order gravity}. \arx{1612.04374}.
+\bibitem{harte} A. I. Harte, \emph{Optics in a nonlinear gravitational plane wave}. \arx{1502.03658}.
+\bibitem{deficits} T. Jacobson, J. M. M. Senovilla and A. J. Speranza, \emph{Area deficits and the Bel-Robinson tensor}. \arx{1710.07379}.
+\bibitem{compass} D. Puetzfeld and Y. N. Obukhov, \emph{Generalized deviation equation and determination of the curvature in General Relativity}. \arx{1511.08465}.
+\end{thebibliography}
+\endgroup
+\sub{What each calculation assumes}
+The small-ball calculation in Sections 2--3 rederives established results in the setting of~\cite{jacobson}. The finite set of frames, error bounds, counterexample and directional inverse in Sections 4--7 are worked out here so that each step can be checked. A literature search cannot establish novelty. None of these calculations uses a fit from the dark-sector paper.
+
+\sub{Source material}
+The companion ZIP includes the editable \LaTeX{} manuscript, the vector figure, Python programs \code{verify.py} and \code{tidal.py}, both CSV tables and reproduction instructions. The code uses dimensionless input tensors generated locally. AI systems assisted with the derivations, redrafting, code and checks. Independent human review remains necessary, particularly of the joint geometric and quantum variations in Section 3.
+\end{document}
+

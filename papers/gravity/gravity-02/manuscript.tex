@@ -1,0 +1,562 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={The energy of a quantum signal and a gravitational wave},pdfauthor={Andrew Ward},pdfsubject={A finite interval in a boundary theory and the limits of a reduced quantisation.}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 02}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH NOTE\hfill GRAVITY 02\quad / \quad 25 DECEMBER 2026}
+\par\vspace{8mm}
+{\sffamily\bfseries\color{ink}\fontsize{27}{31}\selectfont The energy of a quantum signal\\and a gravitational wave\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}A finite interval, a radial wave and a quantisation that freezes\par}
+\vspace{3mm}
+{\large\bfseries Andrew Ward}\quad Independent research project\par
+{\small AI-assisted mathematics, code and writing. No external specialist peer review.}
+\bigskip
+
+Suppose you can observe a quantum system for one second. You know how its stress changes during that second. You have no record of what came before or afterwards. What is the least energy any state could have needed to produce what you saw?
+
+In a particular class of theories that question has a geometric answer. The duration you observed determines a depth. The minimum energy equals the energy of a gravitational wave down to that depth. We can generate the wave itself by asking how the minimum changes when we add a small constant to the signal.
+
+\sub{Abstract}
+We study a vacuum conformal field theory in $2+1$ dimensions and a spatially homogeneous, traceless shear perturbation. In the zero-momentum spectral limit the sharp quadratic energy cost on an interval is a Dirichlet inverse-Laplacian form. The response to a constant shear offset obeys the radial graviton equation. We derive its vacuum commutator and recover the missing polarisation information from boosted disc entanglement variations. With the Einstein normalisation in four-dimensional anti-de Sitter space, the cost equals a radial mass difference at second order. This identification requires a holographic dictionary.
+
+We then solve a nonlinear gravitational constraint for a family of initial data and attempt a direct quantisation of the reduced Hamiltonian. Our positive lattice construction has unitary evolution at each fixed spacing. Its continuum dynamics freeze, even after separate ground-energy subtractions. We prove this failure for the specified ordering.
+
+A separate test of metric reconstruction shows why a successful fit to finitely many point correlations can be misleading. A suitably prepared field in flat spacetime reproduces all 2,310 sampled correlations of a curved plane wave in our example.
+
+\tagline{\textbf{Status.} These are restricted calculations towards a theory of quantum gravity. We do not derive an interacting quantum spacetime, identify a theory of our universe or report a detection. No step relies on a dark-matter or dark-energy hypothesis.}
+
+\newpage
+\section{Where the previous argument stopped}
+The original paper~\cite{ward} tried to recover spacetime from entanglement. Its proposed boundary map and anomaly argument failed elementary checks. In the first gravity note~\cite{one} we revisited Jacobson's small-ball proposal~\cite{jac}. A fixed-volume area variation gives access to the Einstein tensor. A passing vacuum wave can change the tidal field while leaving that leading scalar measurement unchanged. We could recover the missing information by adding angular area moments, but we supplied those moments as geometric data.
+
+Here we ask whether a quantum system can supply both the directional signal and a law for its propagation. We start with a quantum theory in one fewer spatial dimension, with no dynamical metric in that theory. We deliberately restrict the problem to a wave that is uniform across a transverse plane. Keep one polarisation initially. Two independent copies of the linear calculation give the two polarisations.
+
+\sub{Three tests of the argument}
+\textbf{1. Can we derive a wave from an energy question?} We minimise the energy compatible with a time record. A derivative of that minimum obeys a wave equation in a new coordinate, the half-duration of the record. We can do this before assigning the coordinate a gravitational interpretation. Sections 2--5 give the proof and a version for finitely many discs.
+
+\textbf{2. Is it the right wave?} Anti-de Sitter space (AdS) provides a precise comparison. The response has the correct mode function, boundary stress, vacuum commutator and quadratic energy for a restricted graviton sector. Sections 6--9 identify the assumptions in that comparison and show what changes at finite amplitude.
+
+\textbf{3. Can the interacting system be quantised this way?} Sections 10--11 construct an operator and test its continuum limit. This is where the proposed solution fails. Sections 12--13 then try a different route, using a scalar field as a probe, and prove an independent ambiguity.
+
+\sub{How this relates to existing work}
+Bulk graviton reconstruction from boundary stress, entanglement in boosted regions, and gravitational equations from entanglement first laws have extensive precedents~\cite{kab,noz,bhat,faulkner}. Relative entropy and quantum Fisher information are already related to gravitational energy in ball-shaped regions~\cite{lash,beach,positive}. Our variational problem fixes a history of a shear expectation over a time interval. Its energy is the ordinary positive generator of boundary time translation. We do not identify a boundary time interval with a spatial subregion or its modular Hamiltonian. We make no priority claim.
+
+\tagline{We set $c=\hbar=1$, use signature $(-+++)$ in the bulk, and take all logarithms to be natural. Numerical examples use a fixed reference length. A dot means a time derivative. A subscript $z$ means a derivative with respect to depth.}
+
+\newpage
+\section{The quantum input}
+Take a unitary relativistic conformal field theory (CFT) on flat $2+1$ dimensional spacetime with a conserved stress tensor, a vacuum of zero energy and time generator $H\geq0$. Write $\widehat P=T_{xy}$ or $(T_{xx}-T_{yy})/2$. Consider a family through the vacuum, twice differentiable in the energy form norm $\|\psi\|+\|H^{1/2}\psi\|$, with differentiable smeared stress expectations given by the usual state variation. Write the shear expectation as $\lambda P(t)+O(\lambda^2)$. The energy starts at order $\lambda^2$. We call its coefficient per unit area $\mathcal E_2$. In particular this is half the second derivative. We take the derivatives before the homogeneous limit.
+
+\sub{Normalisation from the two-point function}
+For separated Euclidean points $X=(\tau,\boldsymbol x)$ use the conventional normalisation~\cite{ct}
+\begin{align}
+ \avg{T_{ab}(X)T_{cd}(0)}
+ &=\frac{\CT}{|X|^6}\left[\frac{I_{ac} I_{bd}+I_{ad} I_{bc}}{2}
+                      -\frac{\delta_{ab}\delta_{cd}}3\right],&
+ I_{ab}&=\delta_{ab}-\frac{2X_a X_b}{|X|^2}.
+\end{align}
+At spatial radius $r$ the angular average of the $xy,xy$ bracket is $\tau^4/[2(\tau^2+r^2)^2]$. Integration over the plane yields the zero-momentum correlator. For $\tau>0$,
+\begin{equation}
+ \int\D^2 x\,\avg{\widehat P(\tau,\boldsymbol x)\widehat P(0)}
+ =\frac{\pi\CT}{8\tau^4}
+ =\int_0^\infty\!\rho(q)e^{-q\tau}\D q,\qquad
+ \rho(q)=\frac{\pi\CT}{48}q^3=\frac{q^3}{\pi A},
+ \quad A=\frac{48}{\pi^2\CT}. \label{rho}
+\end{equation}
+The other polarisation has identical weight and the cross term vanishes. No contact term at coincident Euclidean points is needed. Our Fourier measure is $\D q$, with no hidden $2\pi$.
+
+\sub{What an infinite plane means}
+We work in the spectral space defined by~\eqref{rho}. To see the origin of the correlator, first smear in two spatial directions with real smooth windows $w_R(\boldsymbol x)=R^{-1}w(\boldsymbol x/R)$ of unit $L^2$ norm. Their autocorrelations tend to one at fixed separation and are bounded by one. This proves the limit above at positive Euclidean time. A large nearly uniform window of area $\area$ sees a homogeneous signal $\sqrt{\area}\,P$ and an extensive energy $\area\,\mathcal E_2$. One may take the large-scale limit for each smooth profile and then approximate a plateau.
+
+For the inverse-energy weights used below, consider the spatial Fourier momentum $\boldsymbol k$. Boosting the traceless rest-frame projector gives, for $q>|\boldsymbol k|$ and $u=(q^2-|\boldsymbol k|^2)^{1/2}$,
+\begin{equation}
+ \rho_{xy}(q,\boldsymbol k)=\frac{(u^2+k_x^2)(u^2+k_y^2)}{\pi A u}.
+\end{equation}
+The spectral density vanishes outside the forward cone. Indeed each transverse index uses the projector $\delta_{ij}+k_i k_j/u^2$ and the mixed terms cancel in $xy,xy$. Changing variables gives $\rho_{xy}\D q/q^j\le q^{3-j}\D u/(\pi A)$ for $j=1,2$. Against the squared Fourier transform of a smooth compact time test this is integrably dominated uniformly in spatial momentum. The window weights concentrate at zero momentum, giving the same two weighted norm limits. Rotate by $45^\circ$ for the other shear.
+
+A nonzero homogeneous energy density has infinite total energy on the plane. Our infimum refers to energy per area in the limiting shear channel. It allows arbitrary finite-energy first variations there, with no imposed frequency cutoff, source protocol or analyticity requirement. A laboratory with a restricted set of preparations could have a larger minimum.
+
+\tagline{The data specify only the real expectation history $P$. States orthogonal to the shear excitations may carry extra energy without contributing any first-order signal.}
+
+\newpage
+\section{The least energy in a finite record}
+Fix $I=(t-z,t+z)$ with $z>0$. For a real signal smooth on a neighbourhood of the closed interval write $F'=P$ and let $\bar F_I$ denote its interval average. No choice of integration constant will affect the answer.
+
+\textbf{Theorem 1.} In the limiting sector of Section 2 the infimum of $\mathcal E_2$ compatible with the record is
+\begin{equation}
+ \boxed{\cost(t,z)=\frac A4\int_I (F-\bar F_I)^2\,\D s
+  =\frac A4\avg{P,(-\partial_s^2)^{-1}_{D,I}P}.} \label{minimum}
+\end{equation}
+The last pairing is the real $L^2$ pairing, with zero endpoint values for the inverse problem.
+
+\sub{Lower bound}
+Write $\ket{\psi_\lambda}=\ket0+\lambda\ket\xi+O(\lambda^2)$ with $\xi$ orthogonal to the vacuum. In the spectral normalisation, $\mathcal E_2=\|H^{1/2}\xi\|^2$. For real $f\in C_c^\infty(I)$, let $O(f)=\int f(s)\widehat P(s)\D s$ in that channel. Use $\widetilde f(q)=\int e^{iqs}f(s)\D s$. Equation~\eqref{rho} and Parseval give
+\begin{equation}
+ \|H^{-1/2}O(f)\ket0\|^2=\int_0^\infty\!\frac{\rho(q)}q|\widetilde f(q)|^2\D q
+ =\frac1A\int_I |f'|^2\D s .
+\end{equation}
+Apply Cauchy--Schwarz to the real part of the state variation,
+\begin{equation}
+ \left|\int_I fP\,\D s\right|^2
+ =4|{\rm Re}\langle\xi|O(f)|0\rangle|^2
+ \leq\frac{4\mathcal E_2}{A}\int_I |f'|^2\D s .
+\end{equation}
+In the closure $H^1_0(I)$ the derivatives $f'$ span exactly the square-integrable functions of zero mean. Integrating by parts and optimising proves the first bound. The maximiser $f_*$ satisfies $-f_*''=P$, $f_*|_{\partial I}=0$ and $f_*'=\bar F_I-F$, proving the second expression.
+
+\sub{Sharpness and the endpoints}
+Extend $f_*$ by zero. In the spectral energy form take $\ket{\xi_*}=(A/2)H^{-1}O(f_*)\ket0$. This notation denotes the completion from smooth functions. The norm integral has weight $\rho/q^2\propto q$ and is finite. Polarising the preceding norm identity gives $2{\rm Re}\langle\xi_*|O(f)|0\rangle=\int f_*'f'=\int fP$ for every interior test. Its energy is exactly~\eqref{minimum}.
+
+The optimal primitive is $F-\bar F_I$ inside and zero outside. Its jumps can produce endpoint impulses. For smooth records up to the ends one can continue this primitive through arbitrarily thin exterior collars, then remove the small residual integral with a smooth exterior bump. The resulting primitives have zero integral, finite state norm and costs approaching the infimum. This argument does not impose a bound on higher energy moments.
+
+\newpage
+\section{The wave is a derivative of the minimum}
+Add a small constant $b$ to the specified shear on the interval. Ask how much more or less energy the changed record requires. The response is
+\begin{align}
+ h(t,z)&=\left.\partial_b\cost[P+b](t,z)\right|_{b=0}
+ =\frac A2\int_{-z}^z s F(t+s)\D s \notag\\
+ &=\frac A4\int_{-z}^z (z^2-s^2)P(t+s)\D s . \label{kernel}
+\end{align}
+In the last step the integration by parts has no endpoint term. A time-independent shear on the interval gives $h=Az^3P/3$. For general smooth signals write $F_\pm=F(t\pm z)$ and $B=\bar F_I$. Then
+\begin{equation}
+ h_z=\frac{Az}{2}(F_+-F_-),\qquad
+ \dot h=\frac{Az}{2}(F_++F_--2B). \label{gradient}
+\end{equation}
+
+\sub{A radial equation without assuming gravity}
+Using $\partial_t B=(F_+-F_-)/(2z)$ gives
+\begin{equation}
+ \boxed{h_{zz}-\frac{2}{z}h_z-\ddot h=0},\qquad
+ h=\frac{A z^3}3 P(t)+O(z^5). \label{pde}
+\end{equation}
+Here $z$ still means half the observation time. A mode $e^{-iqt}$ has transfer function
+\begin{equation}
+ K_z(q)=A\frac{\sin(qz)-qz\cos(qz)}{q^3}. \label{mode}
+\end{equation}
+This is the normalisable radial response of a transverse traceless perturbation in four-dimensional AdS at zero transverse momentum~\cite{noz,kab}. That interpretation requires the dictionary in Section 6. The equation itself followed from the spectral measure and the choice of a uniform change in the record.
+
+\sub{An energy identity at every depth}
+Differentiating~\eqref{minimum} with respect to $z$ leaves just the two endpoint deviations squared. The derivative of the mean drops out. Substitution of~\eqref{gradient} yields
+\begin{equation}
+ \boxed{\cost(t,Z)=\frac1{2A}\int_0^Z\frac{h_z^2+\dot h^2}{z^2}\D z},
+ \qquad
+ \partial_t\cost(t,Z)=\left.\frac{\dot h h_z}{A z^2}\right|_{z=Z}. \label{energy}
+\end{equation}
+The first equality uses $\cost(t,0)=0$. The second gives the flux across the far end of the radial interval. Knowledge of a longer record can only raise the minimum. A different state could carry extra energy deeper in the bulk.
+
+\tagline{\textbf{Why this particular derivative?} We chose to vary the signal by a constant. A different variation probes a different moment of $F$. The agreement of the resulting response, energy and commutator with one gravitational sector gives us a reason to study this choice. Other constructions remain possible.}
+
+
+\newpage
+\section{How entanglement supplies the signal}
+The first law of entanglement relates a first-order entropy variation to a vacuum modular energy. For a disc of proper radius $R$ in a CFT vacuum, this is the local stress integral with weight $2\pi(R^2-r^2)/(2R)$~\cite{chm,faulkner}. Assume the homogeneous first-order stress has only the spatial components
+\begin{equation}
+ \mathsf P=\begin{pmatrix}P_+&P_\times\\ P_\times&-P_+\end{pmatrix}.
+\end{equation}
+Every disc at rest then gives zero. Boost the disc along a unit vector $n$ at speed $v>0$, with $\gamma=(1-v^2)^{-1/2}$. Its normal stress is $\gamma^2 v^2 P_n$, where $P_n=n^\top\mathsf P n$. Along the boost axis a proper displacement $x$ samples time $t+\gamma vx$. Integrating the perpendicular chord gives, with $a=\gamma v R$,
+\begin{equation}
+ D_a(t)=\frac{2\,\delta S_n(t,R)}{\pi^2 R^3\gamma^2 v^2}
+ =\int_{-a}^a f_a(s)P_n(t+s)\D s,\qquad
+ f_a(s)=\frac{8}{3\pi a}(1-s^2/a^2)^{3/2}. \label{disc}
+\end{equation}
+Take $n=e_x$ and $(e_x+e_y)/\sqrt2$ to separate the two polarisations. We measure changes about the vacuum. An entropy at one state alone does not give this derivative. We assume the standard vacuum ball modular Hamiltonian without additional operator terms at the entangling surface. The disc transfer $8J_2(qa)/(qa)^2$ and the role of boosts are established in~\cite{bhat}. Its first positive zero at $qa\simeq5.13562$ makes an individual mode invisible at that radius. The small-disc limit gives $P_n(t)$, with bias bounded by $a^2\sup_I|P_n''|/12$ on its window.
+
+\sub{A sharp bound with finitely many discs}
+Fix one polarisation. For any collection of windows in $I$ let $d_j=\int f_j P$ with each kernel translated to its centre and extended by zero. Define the Gram matrix $G_{ij}=\int f_i'f_j'$. Optimising over their span in Theorem 1 gives
+\begin{equation}
+ \mathcal E_2\geq\frac A4\,d^\top G^+ d .
+\end{equation}
+The superscript denotes the Moore--Penrose inverse. For consistent data this is sharp in the same spectral limit. Take the optimal test $f_*=\sum_i (G^+d)_i f_i$ in the state construction. For one disc $\int |f_a'|^2=256/(15\pi^2 a^3)$, so
+\begin{equation}
+ \boxed{\mathcal E_2\geq\frac{45 a^3}{64\CT}\,D_a^2
+ =\frac{45\,(\delta S_n)^2}{16\pi^4\CT\,\gamma v R^3}.} \label{single}
+\end{equation}
+These bounds concern exact variations. For noisy measurements minimise the quadratic form over the allowed data region, including consistency constraints. A naive substitution of noisy estimates can overstate a lower bound. Centred windows also miss signals odd about their common centre, irrespective of how many radii are used.
+
+\newpage
+\sub{A packet with two independent energy calculations}
+Use $A=1$ and choose $F(s)=s e^{-s^2}$, so $P=(1-2s^2)e^{-s^2}$. In the convention $P(t)=\int_0^\infty [p(q)e^{-iqt}+\mathrm{c.c.}]\D q$, the positive-frequency amplitude is $p(q)=q^2e^{-q^2/4}/(4\sqrt\pi)$. The full-history spectral minimum is
+\begin{equation}
+ \int_0^\infty \frac{q |p(q)|^2}{\rho(q)}\D q
+ =\frac A4\int_{\mathbb R} F^2\D t=0.07833213\ldots .
+\end{equation}
+First integrate the primitive variance over each time interval. Independently integrate the mode solution~\eqref{mode} and its first derivatives, then integrate the energy over depth. The two routes agree to $1.1\times10^{-15}$ in absolute units or better across 28 combinations of centre and depth. A centred difference in the constant offset recovers $h$ within $4.3\times10^{-15}$. The flux residual stays below $1.6\times10^{-13}$. These are numerical consistency checks of the analytic identity.
+
+\includegraphics[width=\linewidth]{costs.pdf}
+\figcap{1}{The two energies in the left panel coincide at the sampled depths. On the right each level keeps the previous discs and adds those for the next bisection of $[-1,1]$. The denominator is the exact continuous-record minimum on that interval. It excludes the unconstrained exterior.}
+
+\sub{What do the finite records buy us?}
+For the full interval $[-1,1]$ the minimum is about $0.05785$. A single disc spanning that interval already gives $0.05660$, about 97.83\% of the minimum. With 31 discs the fraction rises to 99.59\%, while the Gram condition number grows from 1 to about 5,007. The improvement assumes exact signals. The packet happens to align well with the first kernel.
+
+For a counterexample substitute $P(t)=(4t^3-6t)e^{-t^2}$. Every disc centred at zero has zero response, while the continuous record has a positive energy cost. One can lose an entire component of the signal by choosing the wrong family of measurements. The results in Figure 1 give no general efficiency guarantee.
+
+\tagline{In this example the observation window itself determines how far the energy integral extends. Equality with the energy of the whole state would additionally require knowing that no other channels or exterior data carry energy.}
+
+\newpage
+\section{Reconstructing the tidal field}
+To interpret the response as spacetime geometry, now assume a semiclassical dual with the Einstein normalisation in AdS$_4$ of curvature radius $L$ and Newton constant $G_4$. In Poincar\'e coordinates use a source-free transverse, traceless perturbation,
+\begin{equation}
+ \D s^2=\frac{L^2}{z^2}\left[\D z^2-\D t^2+
+ (\delta_{ij}+\lambda h_{ij})\D x^i \D x^j\right]+O(\lambda^2),
+ \qquad i,j=x,y .
+\end{equation}
+Holographic renormalisation and the stress two-point coefficient give~\cite{deharo,ct}
+\begin{equation}
+ \CT=\frac{3L^2}{\pi^3 G_4},\qquad
+ A=\frac{16\pi G_4}{L^2},\qquad
+ \mathsf P=\frac3A\lim_{z\to0}\frac{h_{ij}}{z^3}.
+\end{equation}
+The last relation is componentwise, with $h$ obtained from the corresponding component of $\mathsf P$. Each entry of~\eqref{kernel} obeys the linearised Einstein equation in this gauge and the required boundary condition. The two identifiable polarisations are the homogeneous tensor modes. We have not derived the entire metric from an arbitrary state.
+
+\sub{Four small-disc limits determine a local wave}
+In an orthonormal bulk frame take the first variations of the electric and magnetic Weyl tensors, $E_{ij}=C_{i0j0}$ and $B_{ij}=\varepsilon_{ikl} C_{klj0}/2$, using $\varepsilon_{xyz}=1$. Set $\mathsf P_\pm=\mathsf P(t\pm z)$, $J_{ik}=\varepsilon_{ikz}$ and $K=8\pi G_4 z^3/L^4$. For the transverse blocks,
+\begin{equation}
+ \boxed{E=-\frac K2(\mathsf P_-+\mathsf P_+),\qquad
+ B=\frac K2 J(\mathsf P_--\mathsf P_+).} \label{tidal}
+\end{equation}
+The axial entries vanish. To see the factors, strip off the conformal factor. In the flat representative the transverse electric block is $-(\partial_t^2+\partial_z^2)h/4$ and the magnetic block is $-J\partial_t\partial_z h/2$. In the physical orthonormal frame multiply both by $z^2/L^2$. Differentiating~\eqref{gradient} gives~\eqref{tidal}. Two orientations in~\eqref{disc} at each of the two times suffice. One time lies in the future of $t$, so this is a reconstruction from a record, not a causal forecast.
+
+\sub{A geometric cross-check}
+We computed the area variation of the boosted hemispheres directly and compared it with the boundary modular integral for three frequencies. The normalised differences stayed below $2\times10^{-15}$. We also differentiated the full metric connection independently at nine events. At $t=0.27,z=0.67,L=1.3,G_4=0.017$, the test gives $(E_{xx},E_{xy},B_{xx},B_{xy})\simeq(-0.04454,0.02200,0.00892,0.01282)$. At $v=0.6$ the largest error falls from $4.96\times10^{-4}$ to $3.13\times10^{-5}$ as $R$ falls from 0.2 to 0.05. A fixed absolute error in raw entropy grows as $R^{-3}$ after normalisation. The synthetic Fourier modes check the local formulas only.
+
+For reproduction, the $+$ and $\times$ components at frequencies $(0.85,2.30,4.15)$ are the real parts of $e^{-iqt}$ times the rows of
+\[
+ \begin{pmatrix}
+ 0.8+0.1i&-0.4+0.2i\\
+ -0.35+0.3i&0.6-0.1i\\
+ 0.15-0.45i&-0.1+0.3i
+ \end{pmatrix}.
+\]
+The first-order area integral uses the extremal surface of the vacuum. Its embedding variation vanishes at fixed anchor.
+
+\newpage
+\section{The quantum commutator}
+A wave equation for an expectation value is still compatible with a classical field. To test the quantum algebra we need more input than first variations of entropy. Use the spectral weight~\eqref{rho} and define $\widehat h$ by applying the linear map~\eqref{kernel} to the stress operator in the zero-momentum channel. We use unit-$L^2$ plane windows for fluctuations. These are distributions, to be integrated against smooth tests in the remaining coordinates.
+
+\sub{Equal times}
+At positive $z,w$ the vacuum expectation of the equal-time bracket is
+\begin{align}
+ \avg{[\widehat h(t,z),\partial_t \widehat h(t,w)]}
+ &=2i\int_0^\infty q\,\rho(q)K_z(q)K_w(q)\D q \notag\\
+ &=i A z^2\delta(z-w). \label{comm}
+\end{align}
+Use $K_z=A z^2 j_1(qz)/q$ and spherical Bessel closure $\int_0^\infty q^2 j_1(qz) j_1(qw)\D q=\pi\delta(z-w)/(2z^2)$~\cite{dlmf}. This is the normalisation of the momentum $\widehat\pi=\partial_t\widehat h/(Az^2)$ for a single polarisation in~\eqref{energy}. The pointwise variance need not exist. At high frequency $\rho |K_z|^2$ has a logarithmically divergent integral.
+
+\sub{A check away from equal time}
+Let $\tau=t-t'$ and $\phi_z(s)=(z^2-s^2)_+/4$. The boundary shear commutator in vacuum is $-2i\delta'''(\tau)/A$ by Fourier transformation. Convolve with $A\phi_z$ and $A\phi_w$. For $|\tau|<|z-w|$ the smaller support sits inside the larger and the convolution is quadratic in $\tau$. For $|\tau|>z+w$ the supports are disjoint. In the overlap interval differentiating the elementary polynomial integral three times gives
+\begin{equation}
+ \avg{[\widehat h(t,z),\widehat h(t',w)]}
+ =-\frac{iA}{4}\operatorname{sgn}(\tau)(z^2+w^2-\tau^2)
+ \mathbf{1}_{\{|z-w|<|\tau|<z+w\}} . \label{cone}
+\end{equation}
+Taking the distributional derivative in $t'$ at equal time recovers~\eqref{comm}. There is no signal outside the radial light cone. At $z=0.7,w=1.1,\tau=0.7$ the imaginary part divided by $A$ is $-0.3025$. A direct spectral integral with Gaussian factor $e^{-(q/160)^2}$ gives $-0.30248047$. At $\tau=0.2$ its magnitude is below $10^{-15}$.
+
+\sub{Which assertion is quantum?}
+The expectation of the commutator follows from the vacuum two-point function. An operator identity follows in a generalised free limit, where the normalised fluctuations have Gaussian correlations and a central commutator. The vacuum calculation alone cannot establish that limit for an interacting CFT. Spatial averaging also removes the transverse separation needed to test full bulk microcausality. Neither the entanglement first law nor the wave reconstruction by itself proves a quantum theory of the metric.
+
+
+\newpage
+\section{When the wave itself gravitates}
+Return to classical vacuum Einstein gravity with $\Lambda=-3/L^2$. We now assume its full equations. Keep one polarisation, two planar translations and reflection symmetry in each transverse axis. On a patch with $f>0$ use the area of the transverse sections to choose $z$,
+\begin{equation}
+ \D s^2=\frac{L^2}{z^2}\left[-f e^{-2\delta}\D t^2+\frac{\D z^2}f
+                  +e^B\D x^2+e^{-B}\D y^2\right],\qquad f=1-z^3m .
+\end{equation}
+Fix $\delta(t,0)=0$ and the boundary metric to be flat. Here $B$ is the nonlinear shear, distinct from the magnetic tensor in Section 6. Put $\Pi=e^\delta\dot B/f$ and $Q=(B_z^2+\Pi^2)/(4z^2)$. The constraint and evolution equations in this gauge are
+\begin{align}
+ m_z&=-fQ,& \delta_z&=z^3 Q,&
+ \dot m&=-\frac{f\dot B B_z}{2z^2}, \label{constraint}\\
+ \dot B&=f e^{-\delta}\Pi,&
+ \dot\Pi&=z^2\partial_z(z^{-2}f e^{-\delta}B_z). && \label{motion}
+\end{align}
+For a check on the signs, the spatial curvature is $L^2\,{}^{(3)}R=2zf_z-6f-z^2 f B_z^2/2$ and the extrinsic contribution is $L^2(K^2-K_{ij}K^{ij})=-z^2 f\Pi^2/2$. Their sum is $-6$. The mean of the two transverse Einstein equations gives $3f-z f_z+zf\delta_z=3$. Their difference gives~\eqref{motion} and the mixed $tz$ equation gives the flux in~\eqref{constraint}.
+
+\sub{Matching the energy}
+Near the source-free boundary write $B=B_3 z^3+\cdots$, $m\to m_0$. In Fefferman--Graham radial coordinate $\zeta=z(1+m_0 z^3/6+\cdots)$ the order-three coefficient of the rescaled metric is $\mathrm{diag}(2m_0/3,m_0/3+B_3,m_0/3-B_3)$. Hence the boundary energy density is $2m_0/A$ and the shear is $3B_3/A$~\cite{deharo}. The flux through the boundary vanishes.
+
+Take $B=\lambda h+O(\lambda^2)$ and $m=\lambda^2m_2+O(\lambda^3)$ around empty AdS. Then $\Pi=\lambda\dot h+O(\lambda^2)$. Integrating the first constraint through quadratic order gives the promised identification,
+\begin{equation}
+ \boxed{\frac{2}{A}\big[m_2(t,0)-m_2(t,Z)\big]=\cost(t,Z).} \label{match}
+\end{equation}
+This is a mass \emph{difference}. Information in the time window does not fix the interior contribution. A planar black brane with $B=0$, $\delta=0$ and $m$ a positive constant has no shear signal at all, yet its total energy is positive. It illustrates the integration constant without assuming such a spacetime belongs to the perturbative vacuum family.
+
+\tagline{The energy functional emerged from a quantum optimisation. Its identification with gravitational backreaction uses the classical Einstein constraint. Equation~\eqref{match} checks consistency at second order.}
+
+\newpage
+\section{An exact nonlinear calculation}
+The first two constraints imply $(m e^{-\delta})_z=-e^{-\delta}Q$. Thus, even at finite amplitude, on an initial slice with a specified interior value at $z_*$,
+\begin{equation}
+ m_0=e^{-\delta_*}m_*+\int_0^{z_*}e^{-\delta(z)} Q(z)\D z,\qquad
+ \delta(z)=\int_0^z s^3 Q(s)\D s . \label{mass}
+\end{equation}
+This $m_*$ denotes the mass at the interior endpoint. Vary the integral at fixed endpoint mass. Reversing integration order in the terms containing $\mathrm d\delta$ gives
+\begin{equation}
+ \mathrm d m_0=\int_0^{z_*}e^{-\delta(z)} f(z)\,\mathrm d Q(z)\D z . \label{vary}
+\end{equation}
+In area gauge the transverse trace of the extrinsic curvature vanishes. The radial metric then has zero conjugate momentum and the difference of the two transverse mixed momenta gives $p_B=\Pi/(A z^2)$ per unit area. Equivalently, vary $2m_0/A$ using~\eqref{vary} with this canonical pair. Hamilton's equations give exactly~\eqref{motion} after integration by parts with vanishing surface terms. This suggests a precise interacting Hamiltonian to try quantising.
+
+\sub{An initial slice one can solve by hand}
+Choose a reference depth of one, $B=0$ and
+\begin{equation}
+ \Pi=2\lambda z^{-5/2}\exp[-1/(2z^3)],\qquad
+ Q=\lambda^2 z^{-7}e^{-1/z^3},\qquad
+ \delta=a e^{-1/z^3},\qquad a=\lambda^2/3.
+\end{equation}
+Take $m(\infty)=0$. Substituting $u=z^{-3}$ gives the exact and free estimates
+\begin{align}
+ m_0&=a\int_0^\infty u e^{-u}\exp(-a e^{-u})\D u
+ =\int_0^a\frac{1-e^{-s}}{s}\D s
+ =a-\frac{a^2}4+\frac{a^3}{18}+\cdots,\\
+ m_{\rm free}&=\int_0^\infty Q(z)\D z=a.
+\end{align}
+The second equality follows by substituting $s=a e^{-u}$ and integrating by parts. The comparison fixes canonical initial data. The coordinate velocity and boundary history may change. At $a=1$ the exact mass is $0.79659960$, about 20.34\% below the free estimate. At $a=10$ it is $2.87980491$, a reduction of 71.20\%.
+
+There is a useful check on the allowed patch. With $d(u)=a e^{-u}$, integration of the mass constraint gives $f=u^{-1}\int_0^u\exp[d(u)-d(s)]\D s>0$. The spatial slice stays in the chosen gauge. The calculation says nothing about subsequent collapse. Across eight amplitudes direct quadrature and a separate radial differential-equation solver reproduce the boundary mass to absolute error below $2\times10^{-14}$.
+
+\tagline{The nonlinear answer is available here because we have supplied both canonical fields on a slice and imposed an interior condition. A first variation of disc entropy by itself does not specify those data at finite amplitude.}
+
+\newpage
+\section{A direct attempt at quantisation}
+We now put operators into the exact Hamiltonian, keeping the two planar translations imposed before quantisation. Fix a finite transverse coordinate area $\area$ and let $g=A/\area$. This is a different limit from the large-area spectral calculation. Use a radial interval $[a,b]$, $0<a<b$, with $a$ now the inner coordinate cutoff. Take a fixed left field value and zero mass at the far end, with $B_z(b)=0$ at the free right endpoint so no energy flows through it. We study the regulated mass functional with the integral beginning at $a$ and lapse normalised there. It is a proposed regularisation of the reduced dynamics.
+
+Divide the interval into $N$ cells of width $\Delta$ and midpoints $z_i$. On $L^2(\mathbb R^N)$ take $[B_i,p_j]=i\delta_{ij}$ and $B_0$ fixed. Use
+\begin{equation}
+ q_i=\frac{1}{4z_i^2}\left[
+ \left(\frac{B_i-B_{i-1}}{\Delta}\right)^2+
+ \left(\frac{g z_i^2 p_i}{\Delta}\right)^2\right],\qquad w_i=z_i^{-3}.
+\end{equation}
+The momentum discretises $\Delta\Pi_i/(g z_i^2)$. For commuting data, freezing $Q$ and $z^3$ in each cell and integrating its exponential lapse exactly gives a contribution $w_i(1-e^{-\Delta z_i^3 q_i})$ times the incoming attenuation. Adjacent quantum cells need not commute. We choose an ordering that keeps each contribution positive.
+
+\sub{A bounded Hamiltonian for every finite mesh}
+Allow independent scalar subtractions $s_i$ no larger than the spectral floor of $q_i$. Define
+\begin{equation}
+ U_i=\exp[-\Delta z_i^3(q_i-s_i)/2],\quad
+ C_0=1,\quad C_i=U_i C_{i-1},\quad T_i=C_i^\dagger C_i.
+\end{equation}
+\begin{equation}
+ H_\Delta=\frac2g\sum_{i=1}^N w_i C_{i-1}^\dagger(1-U_i^2)C_{i-1}
+ =\frac2g\sum_{i=1}^N w_i(T_{i-1}-T_i). \label{reg}
+\end{equation}
+Each $q_i$ is a harmonic oscillator in $B_i$ with centre $B_{i-1}$, defined by the direct integral over the other coordinates. Functional calculus gives bounded positive contractions $U_i$. Thus $0\le H_\Delta\le 2w_1/g$ and the finite system has unitary time evolution. Rearranging the sum gives the exact identity
+\begin{equation}
+ w_1\,\mathbf1-\frac g2 H_\Delta
+ =\sum_{i=1}^{N-1}(w_i-w_{i+1})T_i+w_N T_N . \label{tele}
+\end{equation}
+
+\sub{A problem before subtraction}
+The two squared variables in $q_i$ have commutator $ig z_i^2/\Delta^2$. Thus the oscillator levels are $(2n+1)g/(4\Delta^2)$. With $s_i=0$, every $T_i$ for $i\geq1$ has norm at most $\exp[-g a^3/(4\Delta)]$ by the first cell alone. Equation~\eqref{tele} then says $H_\Delta$ approaches a multiple of the identity. Subtracting a constant from the total energy only changes a phase. Can we instead remove each cell's ground energy before exponentiating?
+
+\newpage
+\section{Why the dynamics freeze}
+\textbf{Theorem 2.} For this ordering, at fixed $g>0$, $0<a<b$ and every choice $s_i\le g/(4\Delta^2)$,
+\begin{equation}
+ \left\|H_\Delta-\frac{2w_1}g\,\mathbf1\right\|=O(\Delta).
+\end{equation}
+This is a norm estimate on each mesh relative to its own identity. It requires no identification of Hilbert spaces with different numbers of cells.
+
+\sub{Proof}
+Take the largest allowed subtraction. Smaller ones multiply each $U_i$ by a scalar of magnitude at most one. If $P_i$ projects onto the conditional oscillator ground state, the spectral gap gives
+\begin{equation}
+ \|U_i-P_i\|\leq e^{-ga^3/(4\Delta)} .
+\end{equation}
+The normalised ground wavefunction is proportional to $\exp[-(B_i-B_{i-1})^2/(2\sigma_i^2)]$ with $\sigma_i=\sqrt g z_i$. Two adjacent projections cannot both retain a vector at full norm.
+
+To see this, fix $B_{i-1}$ and project at $i$. The remaining amplitude is a function of $B_{i+1}$ and spectator variables. The squared norm retained at the next step is its expectation of a mixture $\rho$ of ground-state projectors in $B_{i+1}$ translated by $X$, where $X$ is Gaussian with mean $B_{i-1}$ and variance $\sigma_i^2/2$. For two independent draws $X,X'$,
+\begin{equation}
+ \mathrm{Tr}\rho^2=\mathbb E\,e^{-(X-X')^2/(2\sigma_{i+1}^2)}
+ =\left(1+\frac{z_i^2}{z_{i+1}^2}\right)^{-1/2}.
+\end{equation}
+This calculation is uniform in the fixed centre. Since $\|\rho\|\leq\sqrt{\mathrm{Tr}\rho^2}$, we have $\|P_{i+1}P_i\|\leq(1+a^2/b^2)^{-1/8}<1$. Including twice the exponentially small error, all adjacent pairs of half-steps have norm at most some fixed $r<1$ for sufficiently small $\Delta$. Pairing neighbours gives $\|T_i\|\le r^{2\lfloor i/2\rfloor}$. From~\eqref{tele},
+\begin{equation}
+ \left\|w_1\mathbf1-\tfrac g2 H_\Delta\right\|
+ \leq3\Delta a^{-4}\frac{1+r^2}{1-r^2}+w_N r^{2\lfloor N/2\rfloor}.
+\end{equation}
+This proves the claim. For any uniformly bounded observable $O$, the norm of its change by fixed time $t$ is at most $2|t|\|O\|\|H_\Delta-2w_1\mathbf1/g\|$.
+
+\sub{Scope of the failure}
+The system loses all finite-time dynamics under this refinement, even with maximal subtraction. We have ruled out a particular positive product ordering with local scalar shifts. A different representation, interactions between counterterms on neighbouring cells or a joint scaling of transverse area and spacing fall outside the proof. No conclusion follows about the impossibility of quantum gravity.
+
+\newpage
+\sub{Is this just a problem at the boundary?}
+There is a stronger local statement. Let a bounded observable $O$ act only on sites $m,\ldots,N$ with $z_m\ge d>0$. Terms $T_i$ with $i<m$ commute with $O$. For $i\ge m$ the operator product already contains all the adjacent pairs that can be packed into $[d/2,d)$, provided the first cutoff is below $d/2$. On that interval use the same projected oscillator argument with $z_i/z_{i+1}\ge1/2$ and $z_i\ge d/2$.
+
+If $k$ such disjoint pairs fit, then $k=d/(4\Delta)+O(1)$ and $\|T_i\|\le r_d^{2k}$ there and thereafter, for a fixed $r_d<1$ at sufficiently small spacing. Summing only the remaining coefficients in~\eqref{tele} gives
+\begin{equation}
+ \|[H_\Delta,O]\|\le \frac{4}{g d^3}\,r_d^{2k}\|O\| .
+\end{equation}
+The dynamics of observables supported a fixed distance into the bulk therefore freeze even if the inner cutoff tends to zero. The scalar multiple at the boundary need not have a finite limit for this statement to hold.
+
+\includegraphics[width=\linewidth]{dynamics.pdf}
+\figcap{2}{Left, the exact classical mass for the initial data of Section 9 and the estimate that neglects the effect of the wave on the lapse. Right, an upper bound on $\|H_\Delta-2w_1\mathbf1/g\|/(2w_1/g)$ with local ground-energy subtraction, for $[1,2]$ and $g=1$. The graph uses analytic bounds.}
+
+\sub{A numerical check and a clear rejection criterion}
+For $r_0=z_i/z_{i+1}$ there is also an exact check. The overlap kernel of the translates on $\D\mu(y)=e^{-y^2}\D y/\sqrt\pi$ is $\exp[-r_0^2(x-y)^2/4]$. Gaussian integration gives the positive eigenfunction $\exp[-(\sqrt{1+r_0^2}-1)x^2/2]$ with eigenvalue $2/(1+\sqrt{1+r_0^2})$. The top eigenfunction can be taken nonnegative by positivity of the kernel, so it cannot be orthogonal to this one. The adjacent projection norm is the square root of this eigenvalue.
+
+The script computes the trace-purity bound and separately uses Gaussian quadrature on the kernel of the ground-state mixture. At 32,768 cells the largest adjacent projection norm estimated by quadrature is 0.91018 and its analytic upper bound is 0.91701. Summing the geometric estimate on the right of~\eqref{tele} with the actual cell weights bounds the relative distance to the scalar by 0.001058. No occupation cutoff is needed for this calculation.
+
+A successful replacement must retain finite evolution for observables supported in the interior, reproduce the weak-field commutator at the appropriate normalisation and recover the classical mass on smooth data. The order of limits matters. In particular the gap estimate assumes fixed transverse area, whereas the spectral calculation in Section 2 takes an area limit. The failure is a property of the attempted interacting regulator. It does not invalidate the earlier free-field identity.
+
+
+\newpage
+\section{An independent route through correlations}
+The radial construction traded generality for control. Can one recover directional curvature on an arbitrary smooth background from quantum measurements instead? Consider a canonically normalised free scalar in four dimensions. We now assume an existing smooth Lorentzian spacetime, a coordinate chart and a Hadamard state, whose short-distance singularity takes a prescribed form. This is an inverse problem on a classical spacetime. The two-point function contains more information than a scalar entanglement entropy.
+
+Reconstructing geometry from propagators and detector correlations is established work~\cite{prop,det,fast,uv}. Here we analyse a finite arrangement of spacelike point pairs, the differentiability needed for curvature recovery, and a class of states that defeats any finite test of this type.
+
+\sub{One scale of measurements}
+Let $W(a,b)=\avg{\phi(a)\phi(b)}$ for spacelike separated points in a common convex normal neighbourhood. Write $\sigma$ for half the squared geodesic interval, $U$ for the van Vleck square root, $V,S$ for smooth coefficients to the needed order and $\ell$ for a reference length. Locally
+\begin{equation}
+ 8\pi^2 W=U/\sigma+V\ln(\sigma/\ell^2)+S .
+\end{equation}
+Given a chart direction $v$ known to be strictly spacelike throughout the test neighbourhood, define
+\begin{equation}
+ H_h(x,v)=\frac{1}{4\pi^2 h^2 W(x-hv/2,x+hv/2)} .
+\end{equation}
+Here $h$ denotes a sampling step. Let $s_h=2\sigma/h^2$ at the same endpoints. Midpoint symmetry and smoothness give $s_h=g_x(v,v)+O_{C^2}(h^2)$ and $U=1+O_{C^2}(h^2)$, where the norm includes two derivatives in $x$. With $s_h$ uniformly bounded away from zero,
+\begin{equation}
+ H_h=\frac{s_h}{U+(h^2s_h/2)[V\ln(h^2s_h/2\ell^2)+S]}
+ =g_x(v,v)+O_{C^2}(h^2|\ln h|).
+\end{equation}
+The midpoint derivative bounds are essential. A pointwise error of this size would not by itself survive a second difference.
+
+\sub{Recovering the tensor}
+Choose ten directions whose outer products span the symmetric matrices. In the test chart these are the three spatial coordinate vectors, their three pairwise sums, $e_x\pm e_t/2$, $e_y+e_t/2$ and $e_z+e_t/2$. Invert the ten quadratic forms at each midpoint. Use the centre, eight neighbouring axial points and four diagonal points for each of six coordinate pairs. These 33 midpoints require 330 pair values.
+
+Centred first and second differences of this approximate metric give the Christoffel symbols and all components of the Riemann tensor. The uniform derivative estimate and ordinary truncation error give $O(h^2|\ln h|)$ curvature error for a fixed smooth geometry and fixed state. Independent relative errors $\epsilon$ in $W$ can instead cost $O(\epsilon/h^2)$ in curvature. The method requires accurate labels, field normalisation and a local spacelike cone.
+
+\newpage
+\section{A flat state that imitates a wave}
+Use $U=(t-z)/\sqrt2$, $V=(t+z)/\sqrt2$ as null coordinates. On the symmetric plane wave
+\begin{equation}
+ \D s^2=-2\D U\D V+\D x^2+\D y^2+\kappa(x^2-y^2)\D U^2
+\end{equation}
+the exact curvature has $R_{UxUx}=-\kappa$, $R_{UyUy}=\kappa$. For $\kappa=1$ the geodesic transfer functions involve $\sinh d$ and $\sin d$ for $d=U-U'$. Use the exact local massless two-point function $W=\sqrt{\Delta_{\rm vV}}/(8\pi^2\sigma)$, with $\Delta_{\rm vV}=d^2/(\sinh d\sin d)$ before the first conjugate plane~\cite{harte,shore}. The code computes the geodesic interval from these functions. The inverse receives only the labelled values of $W$.
+
+For steps $0.2$ down to $0.003125$ the largest absolute curvature-component error at the origin falls from $8.34\times10^{-4}$ to $2.03\times10^{-7}$. A rotation by $45^\circ$ gives a cross polarisation. Opposite signs are rotation-related, and we compare them in a fixed labelled frame. The ten pairs centred at the origin alone then give identical data for opposite signs of the wave, yet the full calculation recovers $R_{txty}=\mp0.5$ to within $2\times10^{-10}$ at the finest fitted step. The displaced centres are carrying real directional information.
+
+\sub{Proposition 3. A finite set of values does not identify the geometry}
+Fix finitely many distinct labelled events and a consistent list of real target correlations for pairs of different events spacelike separated in the proposed flat chart. For a massless free scalar on Minkowski space, a zero-mean Hadamard state can reproduce all those values. Its mean total energy above vacuum can be arbitrarily small. We put no bound on local energy density.
+
+\textbf{Proof.} For event $i$, prescribe at its time a smooth radial classical field $f(r/\epsilon)$ centred there with zero time derivative. Choose $f$ even, supported in $[-1,1]$ and $f(0)=1$. For elapsed time $s$ the radial wave solution $u_i$ satisfies
+\begin{equation}
+ 2r u_i=(r+s) f((r+s)/\epsilon)+(r-s) f((r-s)/\epsilon).
+\end{equation}
+Take the smooth limit at $r=0$. Choose $\epsilon$ smaller than all nonzero absolute arguments $|r\pm s|$ among the unscaled event separations. At a distinct lightlike event the potentially surviving term has a zero prefactor. Thus $u_i(j)=\delta_{ij}$, even if some unmeasured pairs lie on one another's light cones.
+
+For each measured edge $(i,j)$ let $d_{ij}$ be the target minus the Minkowski vacuum value. Shift the field by the sum of the solutions
+\begin{equation}
+ \xi_{ij}\sqrt{|d_{ij}|}\,(u_i+\operatorname{sgn}(d_{ij})u_j)
+\end{equation}
+with independent equiprobable signs $\xi_{ij}$. Average the resulting coherent states. The added covariance is positive semidefinite, smooth and changes precisely the requested off-diagonal entries. The extra diagonal is unconstrained. Each unit pulse costs $2\pi\epsilon\int_0^1 v^2 f'(v)^2\D v$. The triangle inequality in the energy norm and independence bound the total mean cost by four times this amount times $\sum |d_{ij}|$. At fixed data the bound tends to zero.
+
+\newpage
+\sub{A test designed to fool the reconstruction}
+We took all seven resolutions of the positive plane wave on the previous page. They use 3,878 distinct events and 2,310 pairs. We built a single flat-space state for those data. The construction needs 1,617 nonzero covariance corrections. For $f(v)=\exp[-v^2/(1-v^2)]$ on $|v|<1$ and zero elsewhere, $|f'|\le8/e$ and $\sum |d_{ij}|\simeq5.98823$. A compact radial pulse of width $10^{-8}$ gives an upper bound of $4.35\times10^{-6}$ on the mean excess energy in these units. The numerical test of the pulse construction classifies all event pairs on an integer grid, including 19,220 distinct unordered null pairs.
+
+The script also builds an independent interpolation from smooth functions of one null coordinate, with a cutoff on the initial data outside the sampled domain of dependence. We used this interpolation to evaluate two new resolutions. The pulse bound above applies to the radial construction only.
+
+\includegraphics[width=\linewidth]{imitation.pdf}
+\figcap{3}{Left, convergence for a fixed plane wave, with and without a smooth constant addition to the two-point function. Right, the same flat-space state imitates the wave at every fitted scale. The two finer tests separate the states. All comparisons use the same coordinate labels.}
+
+On the seven fitted scales the numerical reconstruction could not distinguish the flat interpolation from the wave. At $h=0.003125$ it inferred $R_{txtx}=-0.49999995$ on a genuinely flat background. At the two finer scales, which had been excluded from the construction, the largest inferred curvature in flat spacetime fell below $1.1\times10^{-9}$.
+
+\sub{Why the two results are consistent}
+The limiting result of Section 12 holds for a fixed state as the step tends to zero. Proposition 3 permits a different state for each enlarged finite set. Smoothness does not supply a uniform bound on the derivatives over that family. The energy can be small because the high gradients occupy ever smaller volumes in three spatial dimensions.
+
+This result concerns off-diagonal point values. The point field is an operator-valued distribution with divergent vacuum variance. A finite detector measures smeared observables and carries its own noise and energetic cost. The proof gives no guarantee of the same ambiguity for finite-width measurements with uniform bounds on state preparation. It also neglects any gravitational backreaction of concentrated stress. Its role is to expose an inference error in a proposed test-field reconstruction.
+
+\newpage
+\section{What would count as a solution?}
+\sub{The strongest positive result}
+We asked for the least energy needed to produce a record in a quantum field theory. Its change under a uniform shift of that record obeys a radial wave equation. Its value equals the integrated wave energy. In the homogeneous shear sector of an Einstein AdS dual the same number measures a second-order gravitational mass difference. This chain of equalities can be checked without using observations of dark matter or assuming a microscopic model of dark energy.
+
+The wave also answers a question left by the previous paper. In a specified holographic setting we can supply its directional information from first variations of entanglement on tilted discs. The quantity measured in the boundary theory is different from the geometric area moments in the first note. The AdS dictionary supplies the bridge. It does not give us a rule for an arbitrary spacetime.
+
+\sub{Why this cannot select the quantum theory of gravity}
+A simple comparison exposes the limitation. A free complex scalar and a free Dirac fermion in three spacetime dimensions have the same stress two-point coefficient $\CT=3/(16\pi^2)$ in this convention. Their parity-even stress three-point parameters are $t_4=+4$ and $-4$, while the two-derivative Einstein value is zero~\cite{ct}. Their identical shear weights therefore give the same minimum and vacuum commutator. Their higher correlations differ. We have not shown either free theory has a pure Einstein dual.
+
+Even in gravitational models, higher-curvature terms can change the stress three-point function while one adjusts Newton's constant to preserve $\CT$~\cite{cubic}. A future test must distinguish these theories with other data. Three generic stress insertions with non-collinear momenta would probe interactions that the homogeneous two-point sector cannot see.
+
+\sub{The failure that matters most}
+The nonlinear constraint supplies a closed classical mass functional. Its direct positive quantisation loses all finite-time motion upon refinement. The proof identifies the mechanism. Neighbouring local oscillator ground states are incompatible, so the ordered lapse factors suppress contributions from the interior. Changing a constant in the energy cannot repair this. We would need a different construction with a controlled continuum limit, followed by checks of the gravitational constraints and commutators beyond the restricted symmetry sector.
+
+The scalar-field example adds a separate warning. A finite set of exact measurements can agree with a curved spacetime when the data came from a tailored state in flat space. Recovering a metric given a state class, quantising a propagating perturbation and explaining why spacetime obeys interacting gravitational dynamics are three different achievements.
+
+\tagline{The finite-time energy identity is the result worth testing further. Its duration becomes a radial distance and its response becomes a wave. At present we can establish that correspondence in a restricted sector. We cannot yet explain why the full quantum dynamics of our universe should generate spacetime.}
+
+
+\newpage
+\begingroup
+\small
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{ward} A. Ward, \href{https://www.andrewleeward.com/media/pdf/unification-of-general-relativity-and-quantum-mechanics-v5.pdf}{\emph{Emergent Spacetime from Quantum Entanglement}}, v5 (2024). Original AI-assisted exercise.
+\bibitem{one} A. Ward, \emph{Can entanglement recover gravity?} Gravity 01 (2026). Companion research note. The present calculation is self-contained.
+\bibitem{jac} T. Jacobson, \emph{Entanglement Equilibrium and the Einstein Equation}. \arx{1505.04753}.
+\bibitem{kab} D. Kabat, G. Lifschytz, S. Roy and D. Sarkar, \emph{Holographic representation of bulk fields with spin in AdS/CFT}. \arx{1204.0126}.
+\bibitem{noz} M. Nozaki, T. Numasawa, A. Prudenziati and T. Takayanagi, \emph{Dynamics of Entanglement Entropy from Einstein Equation}, Section 4. \arx{1304.7100}.
+\bibitem{bhat} J. Bhattacharya and T. Takayanagi, \emph{Entropic Counterpart of Perturbative Einstein Equation}, Eq.~(3.10) and Section 5. \arx{1308.3792}.
+\bibitem{faulkner} T. Faulkner et al., \emph{Gravitation from Entanglement in Holographic CFTs}. \arx{1312.7856}.
+\bibitem{lash} N. Lashkari and M. Van Raamsdonk, \emph{Canonical Energy is Quantum Fisher Information}. \arx{1508.00897}.
+\bibitem{beach} M. J. S. Beach et al., \emph{Entanglement entropy from one-point functions in holographic states}. \arx{1604.05308}.
+\bibitem{positive} N. Lashkari et al., \emph{Gravitational Positive Energy Theorems from Information Inequalities}. \arx{1605.01075}.
+\bibitem{ct} P. Bueno and W. Witczak-Krempa, \emph{Bounds on corner entanglement in quantum critical states}, Appendix C, Table IV. \arx{1511.04077}.
+\bibitem{chm} H. Casini, M. Huerta and R. C. Myers, \emph{Towards a derivation of holographic entanglement entropy}. \arx{1102.0440}.
+\bibitem{deharo} S. de Haro, K. Skenderis and S. N. Solodukhin, \emph{Holographic Reconstruction of Spacetime and Renormalization in the AdS/CFT Correspondence}. \arx{hep-th/0002230}.
+\bibitem{dlmf} NIST, \emph{Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/1.17.E14}{Eq.~1.17.14}, spherical Bessel closure.
+\bibitem{prop} M. Saravani, S. Aslanbeigi and A. Kempf, \emph{Spacetime Curvature in terms of Scalar Field Propagators}. \arx{1510.02725}.
+\bibitem{det} T. R. Perche and E. Mart\'in-Mart\'inez, \emph{The geometry of spacetime from quantum measurements}. \arx{2111.12724}.
+\bibitem{fast} T. R. Perche and A. Shalabi, \emph{Spacetime curvature from ultra rapid measurements of quantum fields}. \arx{2202.11108}.
+\bibitem{uv} M. H. Zambianco and A. Kempf, \emph{The Einstein Tensor from UV-regulated Field Correlations}. \arx{2609.05558}.
+\bibitem{harte} A. I. Harte and T. D. Drivas, \emph{Caustics and wave propagation in curved spacetimes}, Section III. \arx{1202.0540}.
+\bibitem{shore} T. J. Hollowood and G. M. Shore, \emph{The Effect of Gravitational Tidal Forces on Renormalized Quantum Fields}, Eq.~(2.29). \arx{1111.3174}.
+\bibitem{cubic} P. Bueno, P. A. Cano and A. Ruip\'erez, \emph{Holographic studies of Einsteinian cubic gravity}. \arx{1802.00018}.
+\end{thebibliography}
+\endgroup
+\end{document}
+

@@ -1,0 +1,3 @@
+# Do DESI distances see the deformation that time delays miss?
+
+Before evaluating these measurements against the new template, choose the existing six-lens example gamma=0.2, the undeformed reference gamma=0, and a one-parameter signed shape scan. Compare both fixed and freely profiled reference matter fraction and sound-ruler calibration. Remove the complete highest-redshift tracer bin as a sensitivity check. For finite-interval inverse-radius reconstructions only the verified physically admissible positive-gamma branch has been demonstrated. Signed scans are kinematic sensitivity checks. The same DESI data were used in earlier tests, so this supplies a new model prediction from reused observations.

@@ -1,0 +1,40 @@
+{
+  "m0_eV": 1e-20,
+  "frozen_m_over_today": 0.9799400876524039,
+  "k_m_equals_H_Mpcinv": 57.48418168052365,
+  "z_m_equals_H": 26657242.92863707,
+  "exact_adiabatic_q_zero_field_max_scaled_error": 3.2358107748819975e-08,
+  "tolerance_rerun_max_abs_amplitude_ratio": 4.796546942964497e-07,
+  "epochs": [
+    {
+      "mt": 60,
+      "z": 2433461.303438693,
+      "m_over_H": 120,
+      "first_half_k_Mpcinv": 63.91378154716226,
+      "P_at_canonical_Hu_k": 0.8870348889592216,
+      "longwave_P_ratio": 1.0006243944804918,
+      "formal_reference_matter_to_rad": 0.0014037311330175853,
+      "fractional_mass_change_since_onset": 0.00018439087445942803
+    },
+    {
+      "mt": 225,
+      "z": 1256633.5299788795,
+      "m_over_H": 450,
+      "first_half_k_Mpcinv": 57.52544289981941,
+      "P_at_canonical_Hu_k": 0.8894787418515137,
+      "longwave_P_ratio": 0.9999078034097314,
+      "formal_reference_matter_to_rad": 0.002718313650364988,
+      "fractional_mass_change_since_onset": 0.0002874658180023193
+    },
+    {
+      "mt": 900,
+      "z": 628316.2649894397,
+      "m_over_H": 1800,
+      "first_half_k_Mpcinv": 52.29882148766764,
+      "P_at_canonical_Hu_k": 0.8631140162686394,
+      "longwave_P_ratio": 0.9999688676049497,
+      "formal_reference_matter_to_rad": 0.005436627300729976,
+      "fractional_mass_change_since_onset": 0.00043862903186009383
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "data_doi": "10.5281/zenodo.21844115",
+  "data_sha256": "9784c9d047f437a138bb8ede41b6a93aa87d530e9557f7225617df4cb82068a5",
+  "input_product": "ceffyl_data/30f_fs{hd}_ceffyl ",
+  "spectrum": "Hellings-Downs correlated free spectrum, 30 one-dimensional marginals",
+  "time_span_julian_years": 16.029777268872294,
+  "min_max_integral_of_exp_logkde": [
+    0.9999959442105365,
+    1.0000218467852657
+  ],
+  "illustrative_phase_delay_julian_years": 10000000000.0,
+  "top_hat_response_amplitude_upper_bound": 2.551218289003127e-10,
+  "selected_bins": [
+    {
+      "bin": 1,
+      "frequency_nHz": 1.976826457568005,
+      "log10rho_s_q05": -6.8898529755752485,
+      "log10rho_s_q50": -6.51336312896453,
+      "log10rho_s_q95": -6.248981651307404,
+      "hc_q05": 2.7724011167431756e-15,
+      "hc_q50": 6.596991305804332e-15,
+      "hc_q95": 1.21262743417994e-14,
+      "n_q05": 3.3656328244622043e+72,
+      "n_q50": 1.905664430383489e+73,
+      "n_q95": 6.438865942702049e+73,
+      "relative_excess_at_median": 2.6237567959401005e-74,
+      "phase_sigma_rad_at_median": 2.290745204487003e-37
+    },
+    {
+      "bin": 5,
+      "frequency_nHz": 9.884132287840023,
+      "log10rho_s_q05": -8.555864386090532,
+      "log10rho_s_q50": -7.502248031406539,
+      "log10rho_s_q95": -7.19588331634116,
+      "hc_q05": 6.688052307863878e-16,
+      "hc_q50": 7.566865522191456e-15,
+      "hc_q95": 1.5320774867756573e-14,
+      "n_q05": 7.834547499227936e+69,
+      "n_q50": 1.0028745891809192e+72,
+      "n_q95": 4.111270551314133e+72,
+      "relative_excess_at_median": 4.985668251983197e-73,
+      "phase_sigma_rad_at_median": 9.985657967288082e-37
+    }
+  ],
+  "nuisance_control_time_span_julian_years": 16.039560848733743,
+  "hd_with_monopole_dipole_uncorrelated_control_n_q50_bins_1_5": [
+    2.4927408942371963e+72,
+    2.303919373790352e+71
+  ]
+}

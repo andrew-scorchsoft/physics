@@ -1,0 +1,450 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Can entanglement link dark matter and dark energy?},pdfauthor={Andrew Ward},pdfsubject={A quantum model, an energy witness and a test of cosmic expansion. Version 12.}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace The dark sector}
+\fancyhead[R]{\small\sffamily\color{teal}RESEARCH NOTE\enspace / \enspace 12}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH NOTE\hfill VERSION 12\quad / \quad 25 DECEMBER 2026}
+\par\vspace{7mm}
+{\sffamily\bfseries\color{ink}\fontsize{28}{32}\selectfont Can entanglement link dark\\matter and dark energy?\par}
+\vspace{1mm}
+{\sffamily\large\color{teal}A quantum model, an energy witness and a test of cosmic expansion\par}
+\vspace{3mm}
+{\large\bfseries Andrew Ward}\quad Independent research project\par
+{\small AI-assisted derivations, programming and writing. No external specialist peer review.}
+\medskip
+
+\textbf{Abstract.} What would have to follow from an entanglement hypothesis for gravity to test it? We construct a lattice of doubled, two-mode squeezed states coupled to slow coordinates. A gapped quantum response supplies inertia and a neighbour exchange supplies spatial stiffness. Two specified local operators then generate a shallow radial potential $U$ and an angular oscillation with mass $m$. To leading order both are proportional to the same function, $\sech^2(\chi/2L)$, of the canonically normalised radius. We give a separable imitation of the geometry and prove an energy bound that the entangled system exceeds by 42\% in a controlled numerical example.
+
+Assuming minimal coupling to general relativity and a rapidly oscillating, small angle, the radial component can accelerate expansion while the phase behaves as pressureless matter on sufficiently large scales. We prove an expansion-history criterion and exclude an exact flat \LCDM{} match on any open interval of the rolling branch. Near matches survive. One example changes the phase mass by $-0.0277\%$ from redshift three to today. Its profiled distance statistic differs from standard cosmology by $-0.00084$ on 13 DESI measurements. In a separate cold, static limit, 3,968 galaxy warps favour zero extra force over the examples tested. These data cannot determine whether the microscopic degrees of freedom are entangled.
+
+\tagline{\textbf{What changed since version 11.} Previously we chose a field geometry and adjusted the radial potential to hide changes in mass. Here a particular quantum model fixes both shapes. Its assumptions are open to challenge and give it less freedom to fit the sky.}
+\medskip
+
+\begin{tabular}{@{}p{.36\linewidth}p{.58\linewidth}@{}}
+\textbf{The microscopic question} & Sections 1--5 derive the response and a calibrated test.\\
+\textbf{The cosmological question} & Sections 6--8 identify an expansion history the model cannot reproduce exactly.\\
+\textbf{The evidence} & Sections 9--12 report the sky comparisons, numerical controls and unresolved physics.\\
+\end{tabular}
+
+\newpage
+\section{What would count as a connection?}
+My original question was whether the attraction attributed to dark matter and the acceleration attributed to dark energy could be two effects of a single quantum structure. The 2024 paper~\cite{v5} left a simple test unanswered. If we removed the word \emph{entanglement}, which calculation would change?
+
+The paper reported galaxy curves without supplying them. Its scalar boundary limit on p.~10, evaluated with its own fall-off on p.~11, gives $\lim_{r\to\infty}r^{-d}\Phi_0=0$ for $d>0$. Its two anomaly equations on p.~47 require a sum of positive dimensions to vanish for a fixed diagonal index. We discard those claims, the proposed unification and the primordial tensor predictions. A changed microscopic hypothesis deserves a fresh derivation.
+
+\sub{What earlier work establishes}
+Entanglement can constrain geometry under precise conditions. For instance, in appropriate holographic conformal field theories, entanglement first laws for balls give the gravitational equations linearised about anti-de Sitter space~\cite{faulkner}. Jacobson's small-ball equilibrium proposal has its own vacuum, variation and matter assumptions~\cite{jacobson}. Neither result selects the extra degrees of freedom below. The area-subtracted relative-entropy argument in our June paper fails a first-variation test, as detailed in versions 10 and 11~\cite{ward}. We leave that argument withdrawn.
+
+The radial and angular division of labour has close precedents. Mainini and Bonometto obtained a coupled dark sector from a complex scalar in 2004~\cite{dual}. Smith et al.\ studied an axio-dilaton with a field-dependent kinetic factor and followed its perturbations~\cite{smith}. Hyperbolic field spaces have been used in inflation and axion dynamics~\cite{brown,tad}. We make no priority claim for these ingredients. We examine a particular choice of quantum couplings that links two functions that would otherwise be independent.
+
+\sub{Three distinct statements}
+\textbf{Existence.} One can build a quantum system whose slow coordinates have a calculable kinetic response and whose angular restoring energy depends on pair coherence. We specify the system, including a physical split into two arms. It sits on an existing lattice.
+
+\textbf{Conditional prediction.} We promote its leading continuum dynamics to fields in an expanding universe. The ratio of the oscillation mass to the radial potential must then remain constant. This choice can fail observationally.
+
+\textbf{Identification.} Even perfect agreement with this prediction would leave the quantum origin ambiguous. We give a second system that explains why, and specify an extra measurement that can discriminate between the two with calibrated operators.
+
+\tagline{Throughout, $\hbar=c=1$, $M=(8\pi G)^{-1/2}$ and the spacetime signature is $(-+++)$. Field-space curvature measures distances between field configurations. It is distinct from the spacetime curvature that enters Einstein's equations.}
+
+\newpage
+\section{A quantum system with two slow coordinates}
+At each site of a three-dimensional cubic lattice of spacing $b$ place two copies, labelled $+$ and $-$, of a pair of oscillator modes $A,B$. Work at zero temperature. Put
+\begin{equation}
+ z=t e^{i\theta},\quad t=\tanh r,\quad P=1-t^2,\quad
+ \ket{z}=\sqrt{P}\sum_{n=0}^\infty z^n\ket{n}_A\ket{n}_B,\qquad
+ \ket{G}=\ket{z}_+\ket{z^*}_- .
+ \label{state}
+\end{equation}
+Here $0<t<1$, $\theta$ is periodic with period $2\pi$, and $t$ is a state parameter, never cosmic time. The two copies have opposite phase. Treat $q=(r,\theta)$ as slow classical variables varied along with the fast quantum state. This is a hybrid model. If a laboratory holds $q$ fixed externally, the calculation gives the response to a control. Independent propagation requires that $q$ can move.
+
+\sub{A geometry and an entropy that can be calculated}
+The geometric sum gives $\langle z|w\rangle=\sqrt{(1-|z|^2)(1-|w|^2)}/(1-z^*w)$. Expand the squared overlap of the doubled state at nearby points. To second order,
+\begin{equation}
+ 1-|\langle G(q)|G(q+\dd q)\rangle|^2
+ =g_{ab}\dd q^a\dd q^b+O(|\dd q|^3),\qquad
+ g_{ab}\dd q^a\dd q^b=2\left(\dd r^2+\frac{t^2}{P^2}\dd\theta^2\right).
+ \label{metric}
+\end{equation}
+This is twice the single-pair Fubini--Study metric on the disc~\cite{chapman}. The two Berry connections cancel by complex conjugation. Tracing over both $B$ modes gives probabilities $P^2 t^{2(n_++n_-)}$ for the two $A$ occupations. The largest is $P^2$, so the entanglement min-entropy across the specified arms is
+\begin{equation}
+ S_\infty(A)=-\ln\|\rho_A\|_\infty=-2\ln P .
+ \label{entropy}
+\end{equation}
+It determines the radius in this family but contains no phase information. Many other purifications have the same reduced density operator.
+
+\sub{Put dynamics into the model}
+Choose a positive gap $\Delta$ and a positive exchange energy $J$. Write $\mathsf S_{ij}$ for the swap of entire cells on a nearest-neighbour bond. The fast Hamiltonian is
+\begin{equation}
+ H_0(q)=\Delta\sum_i (1-\ket{G_i}\bra{G_i})+
+ J\sum_{\langle ij\rangle}(1-\mathsf S_{ij}).
+ \label{parent}
+\end{equation}
+Each term is positive semidefinite. At uniform $q$, the product of $G$ states has zero energy and is the unique ground state on a finite periodic lattice. Any orthogonal state costs at least $\Delta$ by the first sum alone. A uniform single-site excitation delocalised over the lattice attains the gap. We choose a flat on-site excited spectrum for tractability. With infinitely many occupation levels per mode this spectrum needs regulation for finite-temperature thermodynamics.
+
+
+\newpage
+\section{Why the coordinates acquire inertia}
+A state-space distance alone says nothing about the time a disturbance takes to propagate. To obtain dynamics we use the action $\int\dd\tau\,\bra{\Psi}(i\partial_\tau-H_0)\ket{\Psi}$, varying both the normalised fast state and $q$. Set the bare kinetic and gradient terms for $q$ to zero. The dependence of inertia on gaps is essential in this construction~\cite{dalessio}.
+
+\sub{The exact quadratic response about a uniform state}
+Write $u_a=\partial_a\ket G$. Our choice of opposite phases gives $\langle G|u_a\rangle=0$ and $\langle u_a|u_b\rangle=g_{ab}$ real. Differentiating the projector excites just one cell with amplitude $-\Delta u_a$. The swap moves such a defect between neighbours without changing its internal vector. A spatial Fourier mode therefore has energy
+\begin{equation}
+ E_{\boldsymbol k}=\Delta+J\lambda_{\boldsymbol k},\qquad
+ \lambda_{\boldsymbol k}=4\sum_{j=1}^3\sin^2(k_j b/2).
+\end{equation}
+In a real standing-wave basis let $v$ be its complex excitation vector and $x^a$ the corresponding small displacement of $q$. At quadratic order the only driven sector has Lagrangian
+\begin{equation}
+ i v^\dagger\dot v-E_{\boldsymbol k}v^\dagger v+
+ \Delta(v^\dagger u_a+u_a^\dagger v)x^a-\Delta g_{ab}x^a x^b .
+\end{equation}
+The last term is the energy cost of moving the projector with the state fixed, from~\eqref{metric}. Solving gives $v(\omega)=\Delta u_a x^a(\omega)/(E_{\boldsymbol k}-\omega)$. Combine the two frequency signs for real $x$. The coefficient of $g_{ab}x^a(-\omega)x^b(\omega)$ per site, with no factor of one half, is
+\begin{equation}
+ \frac{\Delta^2 E_{\boldsymbol k}}{E_{\boldsymbol k}^2-\omega^2}-\Delta
+ =\frac{\omega^2}{\Delta}-J\lambda_{\boldsymbol k}
+ +O\!\left(\frac{(J\lambda_{\boldsymbol k})^2}{\Delta}
+ +\frac{J\lambda_{\boldsymbol k}\omega^2}{\Delta^2}
+ +\frac{\omega^4}{\Delta^3}\right).
+ \label{response}
+\end{equation}
+The zero of this kernel gives $\omega^2=E_{\boldsymbol k}(E_{\boldsymbol k}-\Delta)$. The positive frequency-squared term at low frequency comes from virtual excitations of the fast state.
+
+\sub{The effective metric}
+Take $|\omega|,J\lambda_{\boldsymbol k}\ll\Delta$ and $|\boldsymbol k|b\ll1$. Divide by $b^3$ and repeat the expansion at each uniform background. The two-derivative kinetic term is half the squared speed in
+\begin{equation}
+ \dd\chi^2+f^2\dd\theta^2,\qquad L^2=\frac1{\Delta b^3},\quad
+ \chi=2Lr,\quad f=L\sinh(\chi/L)=\frac{2Lt}{P}. \label{fields}
+\end{equation}
+Its Gaussian curvature is $-f''/f=-1/L^2$. The spatial term has the same metric times $-c_s^2$ relative to the time term, with $c_s^2=J\Delta b^2$. We tune this to unity. The lattice still defines a rest frame and higher derivatives retain its imprint. No argument here enforces a universal speed for other matter or supplies a dynamical spacetime metric.
+
+\newpage
+\section{One choice that locks mass to potential}
+Define a bounded lowering operator on each pair by $T=\sum_{n\geq0}\ket{n,n}\bra{n+1,n+1}$, zero on unequal occupations. It has unit matrix elements and differs from a product of two ordinary annihilation operators. Let $D_\pm=T_\pm^\dagger T_\pm$ and add to each cell
+\begin{equation}
+ \epsilon Q+\eta W,\qquad Q=(T_+-T_-)^\dagger(T_+-T_-),\qquad
+ W=1-\tfrac12(D_++D_-). \label{operators}
+\end{equation}
+Here $\epsilon,\eta>0$, with $4\epsilon+\eta\ll\Delta$. Both operators are positive, with norms bounded by 4 and 1 respectively. The first couples two pair amplitudes. The second counts the average failure to find a lowerable pair.
+
+\sub{A calculable link}
+Since $T\ket z=z\ket z$, the first-order energy per physical volume at fixed coordinates is
+\begin{equation}
+ V(\chi,\theta)=U(\chi)+\frac{4\epsilon}{b^3}t^2\sin^2\theta,\qquad
+ U=A P,\qquad A=\frac{\eta}{b^3},\qquad P=\sech^2(\chi/2L).
+ \label{pot}
+\end{equation}
+At $\theta=0$ the two amplitudes agree and $Q\ket G=0$ exactly. Even at finite $\epsilon$, setting $\eta=0$ leaves the entire radial valley at zero energy. Thus an $\epsilon^2/\Delta$ contribution alone cannot overwhelm a very small radial potential at this minimum. There is no similar general protection against other interactions.
+
+The mass of a small angular oscillation at frozen radius is the curvature with respect to canonical displacement $f\,\delta\theta$. Equations~\eqref{fields} and~\eqref{pot} give
+\begin{equation}
+ m^2=\frac{\partial_\theta^2 V|_0}{f^2}=2\epsilon\Delta P^2,\qquad
+ \boxed{\frac{m}{m_*}=\frac{U}{A}=e^{-S_\infty/2}},\qquad m_*=\sqrt{2\epsilon\Delta}.
+ \label{lock}
+\end{equation}
+This equality uses the unperturbed entropy and leading potential and kinetic terms. Corrections to the response and wavefunction enter at finite coupling. The same fractional drift applies to $m$ and $U$ within this approximation. It does not apply to the total energy in either component.
+
+\sub{Two ways to break the inference}
+\textbf{Change one interaction.} Replace $W$ by $(1-D_+)(1-D_-)$. Its expectation is $P^2$. All the same entanglement and geometry now give $U/A=(m/m_*)^2$. The proportionality in~\eqref{lock} comes from a choice of probe.
+
+\textbf{Change the physical encoding.} Within each copy interchange $\ket{n,n}$ and $\ket{n,0}$ for every $n\geq1$. This fixed unitary preserves all overlaps, the gap and the swap. Now both $B$ modes are in vacuum, so the family is separable across the arms. Conjugating every operator as well preserves all predictions of the effective action. Keeping the actual $T_\pm$ fixed instead gives zero lowering amplitudes, $Q\ket{G_{\rm control}}=0$ and $W\ket{G_{\rm control}}=\ket{G_{\rm control}}$. The angular restoring force disappears.
+
+\newpage
+\section{A test that depends on entanglement}
+Hold $t$ fixed and impose the same angle at every site. Let $e(\theta)$ be the exact ground energy per cell. A product of identical on-site ground states minimises every swap term, so the on-site calculation suffices. Energy can witness entanglement if one bounds what all separable states can do~\cite{energy}. Here we use a difference of ground energies.
+
+\sub{Proposition 1. A separable ceiling}
+Use the calibrated operators~\eqref{operators} and the physical split $(A_+,A_-)|(B_+,B_-)$. If a ground state at zero twist is separable across these arms, then
+\begin{equation}
+ \mathcal W=\frac{e(\pi/2)-e(0)}{\epsilon}\ \leq\ 1. \label{witness}
+\end{equation}
+This statement allows arbitrary correlations within each arm and classical mixtures across arms. It assumes the specified twist dependence, including the absence of an extra classical energy cost of turning the dial.
+
+\textbf{Proof.} The rotation $\exp[i\theta(N_{A+}-N_{A-})]$ sends $G(0)$ to $G(\theta)$, where $N$ denotes number. Conjugate the Hamiltonian back to the zero-angle frame. The projectors, swaps, $W$ and $D_\pm$ are then fixed. Only the two cross terms $-C_{\rm op}-C_{\rm op}^\dagger$ in $Q$ acquire opposite phases of magnitude $2\theta$, with $C_{\rm op}=T_+^\dagger T_-$. At $\pi/2$ both change sign. The zero-angle ground state as a trial state at $\pi/2$ gives
+\begin{equation}
+ e(\pi/2)-e(0)\leq4\epsilon\,{\rm Re}\,\avg{C_{\rm op}}_0.
+\end{equation}
+In a product state with arm amplitudes $u_k,v_k$, index each arm by $k=(n_+,n_-)$. Only matched occupations $\ket{k}_A\ket{k}_B$ contribute. The operator maps each to the matched occupation $k+(1,-1)$ if $n_-\geq1$. Define $a_k=|u_k v_k|$. The edges form paths at fixed total number, each edge occurring once, always from one parity of $n_+$ to the other. Consequently
+\begin{equation}
+ |\avg{C_{\rm op}}|\leq\sum_{\{i,j\}\ {\rm edge}}a_i a_j
+ \leq\left(\sum_{i\ {\rm even}}a_i\right)\left(\sum_{j\ {\rm odd}}a_j\right)
+ \leq\tfrac14\left(\sum_k a_k\right)^2\leq\tfrac14 .
+\end{equation}
+The last step uses Cauchy--Schwarz, even when unmatched occupations have nonzero probability. Convexity extends the bound to mixed separable states, proving~\eqref{witness}. The coherence bound is attained with equal superpositions on two adjacent vertices in each arm. A value below the ceiling is inconclusive by this test alone.
+
+\sub{What a laboratory would need to check}
+The trial argument also works for any separable zero-angle preparation with measured mean energy $E_0$. If the measured twisted preparation has energy $E_\pi$ per cell and verified excess over its ground energy at most $\delta_\pi$, a sufficient test is $E_\pi-E_0-\delta_\pi>\epsilon$ after experimental uncertainties. An uncontrolled excess at the second setting could mimic a violation.
+
+Our projector already favours a specific entangled state. With absolute calibration, the largest Schmidt weight also gives a simpler separable energy floor $\Delta(1-P^2)$ at zero twist since the other terms are positive. The difference test cancels a common unknown energy offset. Neither approach explains why nature should select the projector.
+
+\newpage
+\sub{Does the exact ground state clear the ceiling?}
+A first-order calculation might fail close to the threshold. Write $X=\epsilon Q+\eta W$. For $4\epsilon+\eta<\Delta$ the trial energy in $G$ lies below $\Delta$. The rank-one projector in the on-site Hamiltonian gives a unique low eigenvalue satisfying
+\begin{equation}
+ 1=\Delta\bra G(\Delta+X-e)^{-1}\ket G,\qquad
+ e=\Delta\bra G X(\Delta+X-e)^{-1}\ket G.
+ \label{secular}
+\end{equation}
+A sharp analytic bound follows at $\pi/2$. Amplitudes alternate in sign along each path, so $Q\ket G=2(D_++D_-)\ket G$. The two $D$ outcomes are independent Bernoulli variables of mean $t^2$. Hence the trial mean and variance are $\mu=4\epsilon t^2+\eta P$ and $\sigma^2=2Pt^2(2\epsilon-\eta/2)^2$. On $G^\perp$ the compressed Hamiltonian is at least $\Delta$. Eliminating that block gives $0\leq\mu-e\leq\sigma^2/(\Delta-e)\leq\sigma^2/(\Delta-\mu)$. Since $e(0)\leq\eta P$,
+\begin{equation}
+ \mathcal W\geq4t^2-\frac{2Pt^2(2\epsilon-\eta/2)^2}{\epsilon(\Delta-\mu)} .
+\end{equation}
+At $t=0.6$, $\epsilon/\Delta=0.01$, this exceeds 1.421 for $\eta=0$ and 1.423 for $\eta/\Delta=0.0025$. The 42\% excess survives without any numerical truncation.
+
+\includegraphics[width=\linewidth]{witness.pdf}
+\figcap{1}{At $\epsilon/\Delta=0.01$, $\eta=0$, the points use~\eqref{secular}. Lines in A connect samples for $t=0.6$ and show the unentangled control. In B the grey curve is the leading $4t^2$ estimate. Shading marks the region in which the witness cannot decide.}
+
+\sub{Numerical audit}
+At total pair number $n$, $Q$ is the path Laplacian on $n+1$ vertices. $W$ gives weight one half at the ends, zero inside and one for the singleton. The omitted probability above $n=K$ is $t^{2(K+1)}[1+(K+1)P]$. Bound its contribution to the first equation in~\eqref{secular} between this probability times $\Delta/(\Delta+4\epsilon+\eta-e)$ and times $\Delta/(\Delta-e)$. The code uses rational bounds on the retained tridiagonal solves and brackets the root.
+
+For the highlighted point $K=48$ leaves $5.88\times10^{-21}$ or less. We obtain $1.4216066752155\leq\mathcal W\leq1.4216066752159$. With $\eta/\Delta=0.0025$ the result is $1.42390$. As a separate floating-point check at $\eta=\theta=0$, resolve~\eqref{response} in eigenmodes of $\Delta+\epsilon Q$ at zero momentum, weighted by the squared angular tangent projections. The low pole of the propagator gives $\omega^2/\Delta^2=0.00822038$ compared with $0.008192$ in~\eqref{lock}. The witness is exact within the model. The mass formula is approximate.
+
+
+\newpage
+\section{The extra step from a lattice to a universe}
+Assume the leading action can be used locally in a curved spacetime and that the lattice scales are fixed in physical units. This is an additional hypothesis. In particular, a fixed comoving lattice would dilute the number of cells per physical volume and change the result. We supply no microscopic mechanism for maintaining their density as space expands.
+
+Take Einstein gravity, minimally coupled baryons and radiation ($S_{\rm vis}$), no other dark component and no independent cosmological constant. The proposed effective action is
+\begin{equation}
+ S=S_{\rm vis}+\int\!\dd^4 x\sqrt{-g}\left[
+ \frac{M^2}{2}R-\frac12(\partial\chi)^2-\frac12 f^2(\partial\theta)^2
+ -U-\frac12 m^2 f^2\sin^2\theta\right]. \label{action}
+\end{equation}
+Here $g$ is the spacetime metric determinant. We use the functions in~\eqref{fields} and~\eqref{lock}, and absorb no free additive constant into $U$. This choice leaves the vacuum energy problem open.
+
+\sub{What the angle does}
+In a spatially flat homogeneous universe with scale factor $a$ and $H=\dot a/a$, consider small oscillations about zero. The harmonic equation is $\partial_\tau(a^3 f^2\dot\theta)+a^3 f^2m^2\theta=0$. During one cycle require $m\gg H,|\dot f/f|,|\dot m/m|$, with higher derivatives also slow. The action of this oscillator, its energy per comoving volume divided by frequency, is then an adiabatic invariant. Cycle-averaged kinetic and potential energies agree, so to leading order
+\begin{equation}
+ a^3\rho_\theta/m=n_0,\qquad p_\theta=0,\qquad
+ \rho_\theta=C y U,\qquad C=\frac{n_0m_*}{A}>0,\quad y=a^{-3}. \label{dust}
+\end{equation}
+Normalise $a=1$ today. This describes a pressureless background. Clustering as cold matter also requires pressure gradients to be negligible on the wavelengths of interest, which a homogeneous calculation cannot establish.
+
+\sub{What the radius does}
+For each comoving volume the angular energy $n_0m$ exerts a force $-n_0m_{,\chi}$. Equivalently the two $f_{,\chi}$ contributions in the radial equation cancel on cycle averaging. Thus
+\begin{align}
+ \ddot\chi+3H\dot\chi+(1+Cy)U_{,\chi}&=0, \qquad
+ \beta=-M\partial_\chi\ln m=\frac{Mt}{L},\label{radial}\\
+ \dot\rho_\theta+3H\rho_\theta&=-\frac{\beta}{M}\dot\chi\rho_\theta .
+\end{align}
+The radius receives precisely the energy lost by the angle beyond ordinary dilution. Write $K=\dot\chi^2/2$. The total dark density $D$ and pressure $p$ obey
+\begin{equation}
+ D=K+(1+Cy)U,\qquad p=K-U,\qquad \dot D+3H(D+p)=0. \label{fluid}
+\end{equation}
+Acceleration requires $2U>4K+\rho_\theta+\rho_b+2\rho_r$. Initial abundance $n_0$ and the scale $A$ remain inputs. A common origin for the functions does not explain the measured abundances.
+
+\newpage
+\section{A test using the expansion history alone}
+Suppose $H>0$ is smooth and accurately known over an interval in $N=\ln a$. With spatial flatness, Einstein gravity and separately conserved known components of density $\rho_v$ and pressure $p_v$, recover the residual fluid from
+\begin{equation}
+ D=3M^2 H^2-\rho_v,\qquad p=-M^2(3H^2+2H H_N)-p_v .
+\end{equation}
+A subscript $N$ denotes differentiation. Fix a trial $C>0$. Solving~\eqref{fluid} gives two functions entirely specified by that choice and the history,
+\begin{equation}
+ U=\frac{D-p}{2+C y},\qquad K=p+U . \label{inverse}
+\end{equation}
+This substitution is useful precisely because $m/U$ is fixed. A model with independent functions would leave an extra degree of freedom in splitting the same fluid.
+
+\sub{Proposition 2. A straight-line criterion}
+On a connected interval with $U,K>0$ the history is realised by a rolling solution of the leading averaged equations with finite $L$ and $0<t<1$ if and only if there exist constants $g_0,g_1>0$ such that
+\begin{equation}
+ \boxed{Y=\frac{M^2H^2}{2K}\big[(\ln U)_N\big]^2=g_0-g_1 U>0.} \label{line}
+\end{equation}
+The condition concerns background dynamics alone. It cannot verify that the separation of microscopic time scales is valid.
+
+\textbf{Necessity.} From~\eqref{lock}, $\partial_\chi\ln U=-t/L$ and $t^2=1-U/A$. Since $\chi_N^2=2K/H^2$, we have $Y=(M/L)^2(1-U/A)=\beta^2$.
+
+\textbf{Sufficiency.} Choose $L=M/\sqrt{g_0}$, $A=g_0/g_1$ and $n_0m_*=CA$. Positivity ensures $0<U<A$, so set $\chi=2L\arcosh\sqrt{A/U}$. Differentiating and using~\eqref{line} gives $H^2\chi_N^2=2K$. The derivative cannot vanish. Substitute~\eqref{inverse} into conservation in~\eqref{fluid}. The result is $\dot\chi$ times the left side of~\eqref{radial}. Division by $\dot\chi$ proves the field equation. The two Friedmann equations hold by construction.
+
+\sub{A version with one fewer derivative}
+A practical difficulty is the second derivative of $H$ in $Y$. On a monotone segment, direct integration of $|\chi_N|$ gives the necessary interval test
+\begin{equation}
+ 2L\left|\left[\arcosh\sqrt{A/U}\right]_{N_1}^{N_2}\right|
+ =\int_{N_1}^{N_2}\frac{\sqrt{2K}}{H}\,\dd N. \label{interval}
+\end{equation}
+For a common trial $C,A$ every segment must return the same $L$. Even this integral uses $H_N$ through $p$. One must propagate the correlated uncertainties in $H$, its slope and the subtracted densities. For the sparse distance data below we fit the forward equations directly.
+
+\newpage
+\section{Can the model hide exactly?}
+Version 11 could reconstruct a radial potential to match a chosen reference expansion while its dark-matter mass evolved. Equation~\eqref{lock} removes that freedom. We can now distinguish the mathematical question of an exact match from the observational question of a detectable difference.
+
+\sub{Proposition 3. An obstruction to an exact match}
+With the same baryons and radiation in both models, no solution of~\eqref{dust}--\eqref{fluid} with $0<t<1$, finite $L$ and $C>0$ matches $H(a)$ of a flat \LCDM{} history with positive constant energy density $\Lambda$ and positive cold density $B$ today throughout any open time interval.
+
+\textbf{Proof.} Assume a match. The residual density and pressure must be $D=\Lambda+B y$ and $p=-\Lambda$. Set $\delta=B-C\Lambda$. Equations~\eqref{inverse} force
+\begin{equation}
+ K=\frac{\delta y}{2+Cy},\qquad
+ U=\Lambda+K=\frac{2\Lambda+B y}{2+C y}.
+\end{equation}
+For $\delta<0$ this is negative kinetic energy. For $\delta=0$ the field must be stationary, incompatible with~\eqref{radial} since $U_{,\chi}=-tU/L\ne0$ in the stated domain. If $\delta>0$, differentiating $U$ gives
+\begin{equation}
+ Y=\frac{18 M^2H^2\delta y}{(2+Cy)(2\Lambda+B y)^2}.
+\end{equation}
+Equate this with $(M/L)^2(1-U/A)$ from~\eqref{line}. In terms of $x=a^{-1}$, $y=x^3$ and the reference $3M^2H^2=\Lambda+(B+\rho_{b0})x^3+\rho_{r0}x^4$. Clearing denominators gives a polynomial identity in $x$ because the equality holds on an open interval. Its constant term, equivalently evaluation at $x=0$ where the denominators are nonzero, requires $A=\Lambda$. But then $U=\Lambda+K>A$, contradicting $P<1$. This exhausts the cases.
+
+The constant-term argument makes no physical extrapolation to the infinite future. It uses the coefficients of the reference functions. The argument would need revision if one added another vacuum term, changed the known species, used a different $W$ or retained corrections to the effective description. The polar axis $t=0$ has $f=0$ and falls outside the angular dust construction.
+
+\sub{Why an arbitrarily close match is possible}
+Release the field from rest at fixed $t_i$ and fixed initial densities. Put $\ell=L/M$. On a fixed finite interval with nonsingular expansion, the driving term in units of $M H^2$ is $O(1/\ell)$, so $\chi_N/M=O(1/\ell)$. Since $(\ln m)_N=-\beta\chi_N/M$, the cumulative mass drift is $O(1/\ell^2)$. The kinetic fraction also falls as $1/\ell^2$. Taking $\ell$ sufficiently large therefore hides the change at any fixed finite precision in the averaged background.
+
+\tagline{The theorem excludes exact equality at finite coupling under specific hypotheses. It offers no lower bound on the observable size of the discrepancy.}
+
+
+\newpage
+\section{Thirteen distance measurements}
+We fit the DESI DR2 combined baryon acoustic oscillation (BAO) distances~\cite{desi1,desi2} at seven redshifts from 0.295 to 2.33. This tests the shape of the late expansion. We leave the sound horizon free and make no prediction here for recombination or the microwave sky.
+
+\sub{A reproducible initial-value problem}
+Use units $3M^2H_*^2$ for energy density with a reference rate $H_*$, and set $h=H/H_*$. Fix $b_m=0.049$ for baryons and $r_s=0.000092$ for radiation (here $r_s$ is a density coefficient). Start at $N_i=-\ln4$, redshift 3, with $t_i=0.6$ and $u=\chi_N/M=0$. Put $s=P/P_i$, choose $c$ for the cold coefficient and set $d=1-b_m-r_s-c$, so that $\rho_\theta=cys$ and $U=ds$ in these units. Thus $C=c/d$. Today $h$ need not equal one. The solver uses
+\begin{align}
+ h^2&=\frac{b_m y+r_s a^{-4}+s(c y+d)}{1-u^2/6},&
+ G&=\frac{H_N}{H}=-\frac{\tfrac32(b_m y+cys)+2r_s a^{-4}}{h^2}-\frac{u^2}{2},\\
+ t_N&=\frac{Pu}{2\ell},&
+ u_N&=-(3+G)u+\frac{3t}{\ell}\frac{s(cy+d)}{h^2}.
+\end{align}
+Release from rest is a choice at the start of the calculation. Evolving from a specified early universe could give a different velocity.
+
+Let $E=H/H_0$. Build a vector $F$ from $F_M=\int_0^z\dd z'/E(z')$, $F_H=1/E(z)$ and $F_V=(zF_M^2 F_H)^{1/3}$ in the released row order. For data $d_{\rm obs}$ and full covariance $\Sigma$, profile the common ruler $\mathcal R=c_{\rm light}/(H_0 r_d)$ analytically at each $c$,
+\begin{equation}
+ \widehat{\mathcal R}=\frac{F^\top\Sigma^{-1} d_{\rm obs}}{F^\top\Sigma^{-1} F},\qquad
+ \chi^2=(d_{\rm obs}-\widehat{\mathcal R} F)^\top\Sigma^{-1}(d_{\rm obs}-\widehat{\mathcal R} F).
+\end{equation}
+We bracket the minimum with 32 evenly spaced trials in $[0.14,0.45]$ then refine it. Each row fits two parameters at fixed $\ell,t_i$. The last two columns use a separate galaxy test in Section 10.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$\ell$ & $c$ & $\widehat{\mathcal R}$ & BAO $\chi^2$ & $100(s_0-1)$ & Warp, fiducial & Warp, alternative\\
+\midrule
+$\infty$ & .248137 &29.52193&10.28401&0&0&0\\
+80 &.248120&29.52198&10.28380&$-0.00694$&1.011&0.549\\
+40 &.248071&29.52215&10.28317&$-0.02774$&3.714&2.123\\
+30 &.248020&29.52232&10.28252&$-0.04932$&6.778&3.674\\
+20 &.247874&29.52283&10.28065&$-0.11097$&13.453&7.980\\
+10 &.247087&29.52557&10.27041&$-0.44383$&76.276&37.690\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $\ell=40$, $q_0=-1-G_0=-0.5541$ and the modelled min-entropy rises by $0.000555$ in natural units. The BAO improvement is only $0.00084$. It provides no persuasive evidence for the coupling, much less for its proposed quantum origin. The limiting row is the flat reference.
+
+\newpage
+\section{A second test using bent galaxy discs}
+If dark matter responds to a new force and the stars do not, the stellar disc can bend relative to its halo. In the unscreened static limit a point mass has scalar charge $\partial_\chi m=-\beta m/M$. Exchange between two such sources gives an attractive potential proportional to $\beta^2/(4\pi M^2)$, compared with $G_{\rm Newton}=1/(8\pi M^2)$. The fractional extra attraction is therefore
+\begin{equation}
+ \alpha(z)=2\beta^2=2t^2/\ell^2=2Y .
+\end{equation}
+The last equality applies on the rolling branch. In principle the same history that fixes the line in~\eqref{line} predicts a force between dark particles. This is a second way to test the coupling.
+
+\includegraphics[width=\linewidth]{history.pdf}
+\figcap{2}{Selected distance fits for $t_i=0.6$. Time runs to the right in A. In B, positive bars favour zero force in the static test. The two calibrations use the same galaxies. The $\ell=10$ row lies outside the plotted range and appears in the table.}
+
+\sub{What we actually fitted}
+We reuse the 8 Mpc external-field template of Desmond and Ferreira~\cite{warps} for 3,968 galaxies and evaluate $\alpha$ at each catalogue redshift. For a mixture component of mean $\mu_j$ and variance $V_j$, the Student likelihood uses mean $\alpha\mu_j$ and squared scale $\sigma_{\rm obs}^2+\alpha^2 V_j+\sigma_{\rm int}^2$. We sum the weighted densities within each galaxy and multiply across galaxies. We integrate over uniform $\sigma_{\rm int}\in[0.0002,0.003]$ and uniform $\ln\nu$ for degrees of freedom $\nu\in[0.5,100]$. Increasing the Gauss--Hermite order from 7 to 11 changes each tabulated penalty $-2\ln[\mathcal L(\alpha)/\mathcal L(0)]$ by less than 0.001. The alternative uses the face-on disc radius relation.
+
+\sub{Why the penalty is conditional}
+For $\ell=40$ today, $\alpha=0.0004502$. At fixed particle number density the radial curvature is $(U+\rho_\theta)(3t^2-1)/(2L^2)$, only $7.18\times10^{-5}H_0^2$ here. The 8 Mpc template samples a small part of a much longer range. We have neither rebuilt the environments nor modelled the halo response to a changing mass.
+
+In particular the peculiar acceleration contains $-\dot{\ln m}\,\boldsymbol v_\theta$. For a perfectly aligned linear growing mode with growth rate $f_g\simeq\Omega_m^{0.55}$, comparison with the dark gravitational acceleration gives $-2f_g(\ln m)_N/(3\Omega_\theta)\simeq0.000364$ today. This rough estimate is comparable to the static signal. It is not a correction we can add to every galaxy. We report no combined significance.
+
+\newpage
+\section{How good is the dust approximation?}
+The distance calculation takes a limit. We can test it by resolving the oscillations in~\eqref{action}, keeping the full sine potential and allowing both fields to affect $H$. Use the $\ell=40$ fit without refitting. Set $v=\dot\chi/(M H_*)$, $w=f\dot\theta/(M H_*)$, $j=mf\sin\theta/(M H_*)$, $\gamma=P/(2\ell t)$ and $\omega=m\cos\theta/H_*$. Then
+\begin{align}
+ h^2&=b_m y+r_s a^{-4}+ds+(v^2+w^2+j^2)/6,\qquad t_N=Pv/(2\ell h),\\
+ v_N&=-3v+\big[(\gamma+\beta)w^2-\gamma j^2+3\beta ds\big]/h,\\
+ w_N&=-3w-\big[(\gamma+\beta)vw+\omega j\big]/h,\qquad
+ j_N=(\gamma vj+\omega w)/h .
+\end{align}
+At release take $v_i=0$ and $(w_i,j_i)=\sqrt{6cy_i}(\cos\varphi,\sin\varphi)$ with $\varphi=0,\pi/4,\pi/2$. Use the well about zero. All sampled $|\sin\theta|$ stay below 0.1. The chosen phases have equal initial energy but can have different adiabatic invariants beyond leading order.
+
+\includegraphics[width=\linewidth]{oscillations.pdf}
+\figcap{3}{Maxima on 5,001 equally spaced values of $N$ between release and today. A shows $|a^3(w^2+j^2)/(6cs)-1|$ with $s$ from the full run. B shows $|H_{\rm full}/H_{\rm dust}-1|$. Symbols denote starting phases in radians. We do not average away the rapid oscillations in these checks.}
+
+At $m_*/H_*=100,400,1600$ the respective minimum sampled $m/H$ values are 14.4, 57.6 and 230.5. The largest sampled action errors across phases fall from 22.37\% to 5.30\% to 1.31\%. The corresponding expansion errors fall from 8.52\% to 2.10\% to 0.523\%. Tightening the final run's relative tolerance tenfold changes the peak fractional errors by less than $10^{-7}$.
+
+The largest frequency here still gives $m_0/H_0\simeq1024$, a reduced Compton wavelength about a thousandth of the Hubble radius. At galactic speeds the reduced de Broglie wavelength would be much longer. These runs test homogeneous evolution only. Section 10 assumes a separate, much colder regime capable of forming galactic haloes.
+
+\sub{A numerical check on the inverse test}
+We reconstructed $D,p$ from the averaged histories and evaluated~\eqref{interval} on three disjoint interiors bounded by $N=-1.2,-0.8,-0.4,0$. Across seven finite cases the worst relative error in the recovered $\ell$ was $3.31\times10^{-11}$ or less. With $A$ deliberately raised by 10\%, the $\ell=40$ case returns 43.11098, 43.11030 and 43.10945. The difference is real but extremely small. Passing a numerical consistency check on noiseless inputs tells us little about statistical power on the sky.
+
+
+\newpage
+\section{What the experiment leaves open}
+\sub{Which effects could actually be seen?}
+To test the approximation on an integrated observable, divide each model's comoving distance by its value at $z=2.33$. At the seven DESI redshifts the maximum fractional difference between the averaged $\ell=40$ model and the flat limit at the \emph{same} $c$ is $4.89\times10^{-5}$. At $m_*/H_*=1600$ the corresponding full-versus-averaged differences are $3.77\times10^{-6}$, $7.99\times10^{-4}$ and $4.29\times10^{-6}$ in starting-phase order. For one phase the approximation error is sixteen times the physical effect in this diagnostic. A finite-frequency detection claim would require controlled initial conditions and a calculation through the survey's redshift windows.
+
+There is a second degeneracy. Take $(t_i,\ell)=(0.3,20),(0.6,40),(0.9,60)$. All have the same initial charge. After refitting, their BAO scores differ by less than $4\times10^{-6}$ and $\alpha_0$ ranges only from 0.0004500 to 0.0004513. Their initial entropies differ substantially. For $t_i=0.3$ the radial curvature is negative. A local instability analysis and a structure calculation are needed before assigning viability to that example.
+
+\sub{The price of a weak interaction}
+The tuning in Section 3 has a direct implication. Eliminating $b$ yields
+\begin{equation}
+ L^4=J^3\Delta,\qquad \max(J,\Delta)\geq L,\qquad
+ \frac{\eta}{\epsilon}=\frac{2A}{L^2m_*^2}.
+\end{equation}
+The $\ell=40$ example needs at least one microscopic energy parameter of forty reduced Planck masses or more. For $m_*/H_*=1600$, it also needs $\eta/\epsilon\simeq1.61\times10^{-9}$. The witness examples probe a model family and do not calibrate these scales. The toy Hamiltonian allows them algebraically. We have no quantum-gravity completion that justifies them, nor an argument for their stability under radiative corrections.
+
+\sub{Two questions that can fail independently}
+A robust failure of the expansion criterion for all allowed $C,A,L$ would exclude this averaged model under its assumptions. A force incompatible with $2Y$ would challenge its unscreened static limit. A first serious comparison would evolve perturbations through the early universe, refit the microwave and distance data, and propagate velocities into the warp response. The version 11 microwave scores belong to a different model.
+
+The original gravity question survives independently. This paper assumes Einstein's equations from the outset. Removing both fields from~\eqref{action} leaves that assumption in place. Conversely, an argument that obtains Einstein's equations from entanglement would still have to identify the sources of curvature. Nothing here establishes that it must select these two fields.
+
+\tagline{There is now a reason to measure a particular energy difference and a reason to compare two independent astronomical effects. Success in the first test would establish entanglement in the apparatus. Success in the second would still leave open what the universe is made of.}
+
+\newpage
+\begingroup
+\small
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{v5} A. Ward, \href{https://www.andrewleeward.com/media/pdf/unification-of-general-relativity-and-quantum-mechanics-v5.pdf}{\emph{Emergent Spacetime from Quantum Entanglement}}, version 5 (1 October 2024). Original AI-assisted exercise.
+\bibitem{faulkner} T. Faulkner, M. Guica, T. Hartman, R. C. Myers and M. Van Raamsdonk, \emph{Gravitation from Entanglement in Holographic CFTs}. \arx{1312.7856}.
+\bibitem{jacobson} T. Jacobson, \emph{Entanglement Equilibrium and the Einstein Equation}. \arx{1505.04753}.
+\bibitem{ward} A. Ward, \href{https://www.andrewleeward.com/media/blog/dark-matter-energy-entanglement/entanglement-disequilibrium-dark-sector-v11.pdf}{\emph{Entanglement disequilibrium and the dark sector}}, version 11 (5 December 2026). \href{https://www.andrewleeward.com/blog/dark-matter-dark-energy-hidden-information-structure-of-spacetime/}{Version history and source files}.
+\bibitem{dual} R. Mainini and S. A. Bonometto, \emph{Dark Matter and Dark Energy from the solution of the strong CP problem}. \arx{astro-ph/0406114}.
+\bibitem{smith} A. Smith et al., \emph{A Minimal Axio-dilaton Dark Sector}. \arx{2410.11099}.
+\bibitem{brown} A. R. Brown, \emph{Hyperinflation}. \arx{1705.03023}.
+\bibitem{tad} S. C. Tadepalli, \emph{Axions on a Hyperbolic Ride}. \arx{2601.22221}.
+\bibitem{chapman} S. Chapman, M. P. Heller, H. Marrochio and F. Pastawski, \emph{Towards Complexity for Quantum Field Theory States}. \arx{1707.08582}.
+\bibitem{dalessio} L. D'Alessio and A. Polkovnikov, \emph{Emergent Newtonian dynamics and the geometric origin of mass}. \arx{1309.6354}.
+\bibitem{energy} M. R. Dowling, A. C. Doherty and S. D. Bartlett, \emph{Energy as an Entanglement Witness for Quantum Many-Body Systems}. \arx{quant-ph/0408086}.
+\bibitem{desi1} DESI Collaboration, \emph{DESI DR2 Results I}, Lyman-alpha forest. \arx{2503.14739}.
+\bibitem{desi2} DESI Collaboration, \emph{DESI DR2 Results II}, BAO measurements and cosmological constraints. \arx{2503.14738}. \href{https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2}{Pinned all-GCcomb files}.
+\bibitem{warps} H. Desmond and P. G. Ferreira, \emph{Galactic warps constrain equivalence-principle violation in the dark sector}. \arx{2610.24618}. \href{https://doi.org/10.5281/zenodo.23343105}{Data release} and \href{https://doi.org/10.1103/PhysRevD.102.104060}{earlier forward model}.
+\end{thebibliography}
+
+\sub{Data, acknowledgements and reproduction}
+We use the DESI mean and covariance unchanged apart from filenames. We credit Lawrence Berkeley National Laboratory, DOE and NERSC (DE-AC02-05CH11231), NSF (AST-0950945), UK STFC, the Moore and Heising-Simons foundations, CEA, CONAHCYT, MICINN and the DESI member institutions. We recognise the significance of I'oligam Du'ag to the Tohono O'odham Nation. The interpretation is the author's responsibility. See the \href{https://data.desi.lbl.gov/doc/acknowledgments/}{full DESI acknowledgements and terms}.
+
+The warp input adapts Desmond and Ferreira's release by selecting galaxies, matching NASA-Sloan Atlas redshifts and applying the response factors. Both data sets are credited under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The accompanying source archive contains the compact inputs, checksums, scripts, tables, figures and a reproduction guide. No physical experiment was conducted for this paper.
+\endgroup
+\end{document}
+

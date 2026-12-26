@@ -1,0 +1,30 @@
+{
+  "countermodels": {
+    "max_bus_identity_error": 3.1401849173675503e-16,
+    "max_two_histories_state_difference": 0.0,
+    "entangled_probe_negativity": 0.4999999999999999,
+    "one_phase_only_probe_negativity_for_bell_source": -0.0,
+    "phase_only_probe_change_after_source_dephasing": 0.0
+  },
+  "gravity_estimates": {
+    "rb87_triangular_pair": {
+      "mass_kg": 1.4431608971954693e-25,
+      "nominal_centre_spacing_m": 0.2,
+      "maximum_arm_separation_m": 0.12,
+      "half_interrogation_s": 0.7,
+      "absolute_nonlocal_phase_rad": 2.8648742761144394e-26,
+      "concurrence_for_initial_plus_plus": 1.4324371380572197e-26,
+      "closest_branch_light_crossing_s": 2.6685127615852167e-10,
+      "numerical_integral_relative_error": 1.9984014443252818e-15
+    },
+    "bose_proposal_static_hold": {
+      "mass_kg": 1e-14,
+      "centre_spacing_m": 0.00045,
+      "arm_separation_m": 0.00025,
+      "hold_s": 2.5,
+      "absolute_nonlocal_phase_rad": 0.31393449238281457,
+      "concurrence_for_initial_plus_plus": 0.15632346122860497,
+      "closest_branch_light_crossing_s": 6.67128190396304e-13
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "heldout_z_gt1_conditional_chi2_given_low": [
+    19.314348522477633,
+    17.289740724859314
+  ],
+  "heldout_delta_chi2": -2.0246077976183194,
+  "delta_chi2_due_to_lower_omega_in_LCDM": 15.742993264531833,
+  "delta_chi2_due_to_switching_branch_at_fixed_lower_omega": -0.423628823331228,
+  "independently_integrated_LCDM_max_mag_difference": 1.2113821057369023e-10,
+  "covariance_symmetrisation_max_fixed_shape_chi2_difference": 4.774847184307873e-12
+}

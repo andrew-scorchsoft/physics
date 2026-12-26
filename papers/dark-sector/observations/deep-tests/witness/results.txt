@@ -1,0 +1,24 @@
+Asymmetric finite-Fock product mixtures tested: 100 ; smallest margin: 1.2606373725488553
+frontier case=unequal squeezed groups mean_N=2 tag_C=0.64 density_U=0.64 Sbar=1.1442449 separable_floor=1.1442449
+frontier case=balanced squeezed groups mean_N=2 tag_C=1 density_U=1 Sbar=1 separable_floor=1
+frontier case=overdispersed mixture mean_N=1.28 tag_C=1.024 density_U=1.024 Sbar=0.64 separable_floor=0.64
+frontier case=one occupied group mean_N=1 tag_C=0 density_U=0 Sbar=1 separable_floor=1
+frontier case=entangled K=1 mean_N=2 tag_C=0 density_U=0 Sbar=1 separable_floor=2
+frontier case=entangled K=2 mean_N=4 tag_C=1.3333333 density_U=1.3333333 Sbar=2 separable_floor=2.5584816
+frontier case=entangled K=4 mean_N=8 tag_C=8 density_U=8 Sbar=4 separable_floor=4.5166852
+frontier case=entangled K=8 mean_N=16 tag_C=37.333333 density_U=37.333333 Sbar=8 separable_floor=8.5047775
+frontier case=entangled K=25 mean_N=50 tag_C=400 density_U=400 Sbar=25 separable_floor=25.500557
+frontier case=separable unequal losses mean_N=0.71266488 tag_C=0.11437904 density_U=0.37336537 Sbar=0.63163255 separable_floor=0.35633244
+loss K=1 N=2 tag_threshold=0 density_threshold=0.70710678 ideal_margin=1
+loss K=2 N=4 tag_threshold=0.68989795 density_threshold=0.78901032 ideal_margin=0.55848156
+loss K=4 N=8 tag_threshold=0.86037961 density_threshold=0.87616609 ideal_margin=0.51668523
+loss K=8 N=16 tag_threshold=0.93377175 density_threshold=0.93590861 ideal_margin=0.50477751
+loss K=25 N=50 tag_threshold=0.97960724 density_threshold=0.97967904 ideal_margin=0.50055679
+loss K=100 N=200 tag_threshold=0.99497512 density_threshold=0.99497625 ideal_margin=0.50003677
+sampling efficiency=1 weight_lambda=3.5839903 mean_W=-0.44196278 sd_per_trial=2.2284772 five_standard_errors_trials=636
+sampling efficiency=0.95 weight_lambda=3.8613814 mean_W=-0.37232016 sd_per_trial=2.3494412 five_standard_errors_trials=996
+sampling efficiency=0.9 weight_lambda=4.1704885 mean_W=-0.30018684 sd_per_trial=2.4688088 five_standard_errors_trials=1691
+sampling efficiency=0.85 weight_lambda=4.5188862 mean_W=-0.22576386 sd_per_trial=2.5885061 five_standard_errors_trials=3287
+sampling efficiency=0.8 weight_lambda=4.9161192 mean_W=-0.14907627 sd_per_trial=2.7105026 five_standard_errors_trials=8265
+sampling efficiency=0.75 weight_lambda=5.3744511 mean_W=-0.069986136 sd_per_trial=2.8368884 five_standard_errors_trials=41078
+sampling efficiency=0.72 weight_lambda=5.6852761 mean_W=-0.021261201 sd_per_trial=2.9157811 five_standard_errors_trials=470191

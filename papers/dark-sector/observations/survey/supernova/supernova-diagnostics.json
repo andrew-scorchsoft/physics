@@ -1,0 +1,34 @@
+{
+  "covariance_raw_max_asymmetry": 3.0000000000038676e-08,
+  "selections": {
+    "full": {
+      "n_light_curves": 1590,
+      "n_unique_CID": 1473,
+      "zmin": 0.01016,
+      "zmax": 2.26137,
+      "five_radius_diagnostic": {
+        "template_distance": 2.4336852832214224,
+        "Z_given_LCDM": -1.9305167451637888,
+        "Z_given_branch5": -4.364202028385211,
+        "amplitude": -0.79324831294883,
+        "amplitude_sigma": 0.4108994728670583,
+        "delta_chi2_from_projection": 15.319364441203803
+      }
+    },
+    "through_z1": {
+      "n_light_curves": 1565,
+      "n_unique_CID": 1448,
+      "zmin": 0.01016,
+      "zmax": 0.97423,
+      "five_radius_diagnostic": {
+        "template_distance": 2.2736969948164845,
+        "Z_given_LCDM": -2.677198026451226,
+        "Z_given_branch5": -4.95089502126771,
+        "amplitude": -1.1774647336714754,
+        "amplitude_sigma": 0.4398123418730702,
+        "delta_chi2_from_projection": 17.343972238779063
+      }
+    }
+  },
+  "delta_chi2_branch5_z_above1_conditional_on_lower_SN": -2.0246077975752605
+}

@@ -1,0 +1,23 @@
+\subsection{A finite encounter in the Bullet Cluster}
+A dark force accelerates the diffuse subcluster halo towards the main cluster before pericentre and back towards it after passage. Its stellar displacement depends on the internal restoring force and the time of observation. The gas shock traces a different component. Hydrodynamical simulations by Springel and Farrar already showed that a shock near $4500\,{\rm km\,s^{-1}}$ can coexist with a halo speed of $2600\,{\rm km\,s^{-1}}$ and explored the effect of dark forces (\href{https://arxiv.org/abs/astro-ph/0703232}{astro-ph/0703232}).
+
+We use all 40,010 rows of the released CANUCS lens-model posterior for the Bullet Cluster at $z=0.296$. With west and north positive, the brightest subcluster galaxy (BCG) lies $(+3.81,-0.51)$ kpc from the fitted diffuse halo centre (component-wise medians). Its radial displacement is $3.90^{+2.73}_{-2.21}$ kpc. The same chain gives a diffuse core radius of $49.4^{+10.0}_{-9.5}$ kpc, with correlation 0.87 between this radius and the compact BCG component's velocity dispersion. The independent free-form strong-only and joint strong/weak estimators of Cha et al. give 4.09 and 17.78 kpc; we treat these as examples of reconstruction uncertainty. They use overlapping observations (\href{https://doi.org/10.1051/0004-6361/202659214}{Rihtar\v{s}i\v{c} et al., 2026}; \href{https://arxiv.org/abs/2503.21870}{Cha et al., 2025}).
+
+In a controlled plane-of-sky encounter we use the three fitted main-cluster dark halos as the force source and the subcluster's cored density profile as the restoring force. We keep these extended profiles static, integrate the reference halo backwards from a $2600\,{\rm km\,s^{-1}}$ outbound velocity, and evolve the luminous centre forward by 1 Gyr. The halo passes pericentre about 0.24 Gyr before observation. Write $\boldsymbol h$ for the halo position, $\boldsymbol d$ for BCG minus halo displacement, $\boldsymbol g$ for the main-cluster Newtonian field, $\boldsymbol s(\boldsymbol d)$ for the subcluster restoring acceleration, and $q\in[0,1]$ for the effective coupled fraction of a compact composite BCG whose components remain bound. With $\kappa=-\dot{\ln m}$, the relative equation is
+\begin{align}
+ \ddot{\boldsymbol d}={}&(1+q\alpha)\{\boldsymbol g(\boldsymbol h+\boldsymbol d)-\boldsymbol g(\boldsymbol h)+\boldsymbol s(\boldsymbol d)\}\nonumber\\
+ &+(q-1)[\alpha\boldsymbol g(\boldsymbol h)+\kappa\dot{\boldsymbol h}]+q\kappa\dot{\boldsymbol d}.
+\end{align}
+The two background histories give $\alpha=0.432$ and 0.223 at the cluster redshift. We sample their time dependence and the source chain's correlated halo parameters. The zero-coupling and equal-charge controls give coincident centres under the specified initial conditions.
+
+\begin{table}[htbp]\centering\small
+\caption{Conditional Bullet Cluster result for the reference encounter and sphericalised halo profiles. $d_\parallel$ is the median BCG lead along the outward axis in 6,000 lens draws. $R$ compares the two-dimensional centre measurement to the same model centred on zero, with 3 kpc intrinsic scatter per coordinate.}
+\begin{tabular}{lrr|rr}\hline
+& \multicolumn{2}{c|}{$x_i=1.2$} & \multicolumn{2}{c}{$x_i=1.8$}\\
+Effective charge $q$ & $d_\parallel$ (kpc) & $R$ & $d_\parallel$ (kpc) & $R$\\\hline
+0 & 39.1 & 0.027 & 17.9 & 0.25\\
+0.5 & 12.9 & 0.40 & 7.2 & 0.88\\
+0.9 & 1.75 & 1.26 & 1.21 & 1.22\\\hline
+\end{tabular}\end{table}
+
+For each trajectory we replace the source's uniform two-dimensional halo-centre prior with a normal distribution centred on the predicted displacement, with the same support, leaving its other lens priors fixed. The ratio to the co-centred model follows from posterior reweighting. Increasing the assumed scatter from 3 to 10 kpc changes the $q=0$ ratios to 0.10 and 0.49. A positive-density triaxial deprojection retaining the measured sky ellipticities gives leads of 46 and 24 kpc at $q=0$, and 3.3 and 2.0 kpc at $q=0.9$. Varying the orbit and release conditions also changes the offsets. Integrating the reference-encounter likelihood under a uniform illustrative prior on $q$ gives $R=0.56$ and 0.83 at 3 kpc scatter. The centroid therefore offers little discrimination once the response of the luminous tracer is allowed to vary. The lens posterior does not supply the effective charge. Live halo stripping, BCG binding, ordinary substructure and a mock application of the same lensing estimator remain essential for a dynamical constraint (see also \href{https://doi.org/10.1093/mnras/stw2670}{Robertson et al., 2017}).

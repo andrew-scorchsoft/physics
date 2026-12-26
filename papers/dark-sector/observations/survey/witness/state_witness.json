@@ -1,0 +1,13 @@
+{
+  "s": 0.6479182290296027,
+  "p": 0.8239591145148013,
+  "equal_marginals": true,
+  "coherent": {
+    "log_negativity": 0.5662848702899288,
+    "XX_plus_ZZ": 1.7617098978555705
+  },
+  "dephased": {
+    "log_negativity": 2.2204460492503128e-16,
+    "XX_plus_ZZ": 1.0000000000000002
+  }
+}

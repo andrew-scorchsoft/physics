@@ -1,0 +1,14 @@
+{
+  "reference": {
+    "selected_source": "crossed",
+    "independent_start_native_difference": 0.01735468490051062,
+    "independent_start_smoothed_difference": 0.008592406253228546,
+    "largest_parameter_displacement_in_finite_difference_units": 0.16437841444058676
+  },
+  "weak": {
+    "selected_source": "crossed",
+    "independent_start_native_difference": 0.002527584523477344,
+    "independent_start_smoothed_difference": 0.019107502474525973,
+    "largest_parameter_displacement_in_finite_difference_units": 0.18199391833120604
+  }
+}

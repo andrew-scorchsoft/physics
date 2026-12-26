@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=19mm,bottom=20mm]{geometry}
+\usepackage{amsmath,booktabs,xcolor,graphicx,hyperref}
+\definecolor{teal}{HTML}{176469}
+\definecolor{ink}{HTML}{19344A}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Testing the v10 dark-sector model with public observations}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\kicker}[1]{{\sffamily\small\color{teal}\bfseries #1}\par}
+\newcommand{\heading}[1]{{\sffamily\LARGE\bfseries\color{ink}#1}\par}
+\newcommand{\subhead}[1]{\par\medskip{\sffamily\large\bfseries\color{ink}#1}\par}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\Mpl}{M_{\rm Pl}}
+\raggedbottom
+\begin{document}
+\kicker{OBSERVATIONAL NOTE TO VERSION 10 \hfill 5 DECEMBER 2026}
+\heading{Testing the dark-sector model with public observations}
+Can the expansion of the Universe or the way that matter bends light distinguish the proposed dark sector from ordinary cold dark matter and a cosmological constant? We tested these questions with public distance and lensing measurements. The distances penalise a restricted model once its potential and present motion are fixed. Two models constructed to share the standard expansion remain indistinguishable in those distances, and a four-bin lensing test gives little separation.
+\subhead{Recovering the published distance fit}
+The DESI DR2 baryon acoustic oscillation (BAO) analysis reports 13 measurements at seven redshifts from 0.295 to 2.33. For a flat expansion with $E(z)=H(z)/H_0$, the predicted comoving transverse distance is proportional to $\int_0^z dz'/E(z')$ and the radial distance to $1/E(z)$. The lowest redshift combines both directions. We used the measured vector and its full $13\times13$ covariance, and fitted the common calibration $A=c/(H_0r_d)$, where $r_d$ is the sound horizon. This leaves the early Universe unconstrained.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule & This analysis & DESI, Eq.\ 17 \\ \midrule
+Matter fraction $\Omega_m$ & $0.29746\,^{+0.00876}_{-0.00848}$ & $0.2975\pm0.0086$ \\
+Distance scale $h\,r_d$ & $101.54$ Mpc & $101.54\pm0.73$ Mpc \\
+\bottomrule
+\end{tabular}
+\end{center}
+The minimum is $\chi^2=10.271$ for 13 measurements and two fitted parameters. Our matter interval uses a rise of one in the profiled $\chi^2$. The agreement with the collaboration checks the ordering, units and covariance of our implementation.
+\subhead{Hiding a changing dark mass from a distance survey}
+In v10 Eq.\ 19, a potential $U(\chi)$ can be reconstructed so that the expansion is exactly the standard one throughout the observed interval. We integrated the two examples from $z=3$ and recomputed their BAO distances from the sum of their energy densities. At the fitted reference matter density, both give $\chi^2=10.271$. Their phase densities today are only 42.8\% and 31.3\% of the reference cold-dark-matter density. The corresponding phase particle masses fall by 43.2\% and 37.7\% between $z=2.33$ and today.
+ 
+Both distance vectors agree with the reference to within $4\times10^{-12}$ fractionally. The equality follows from the construction and a shared fitted ruler. Agreement demonstrates the limitation of this observable. It supplies no independent evidence for a microscopic entanglement mechanism.
+ 
+{\footnotesize\href{https://arxiv.org/html/2503.14738v2}{DESI Collaboration, DR2 BAO analysis (2025), Eq.\ 17}
+\quad$\vert$\quad\href{https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2}{Released distance vector and covariance}}
+\newpage
+\kicker{DESI DR2 \hfill CONDITIONAL MODEL TEST}
+\heading{Fixing the potential exposes a measurable difference}
+For a second test we fixed $U$ to a constant, set the radial velocity to zero today and assigned all nonbaryonic matter to the oscillating phase. Its particle mass varies as $1/\chi$. We fixed the present baryon fraction to 0.05 and assumed a flat, late-time Universe. Each radius below has the same freedom to refit $\Omega_{m0}$ and $A$. Here $\Mpl$ is the reduced Planck mass. The infinite-radius limit recovers flat \LCDM.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Present radius & Fitted $\Omega_{m0}$ & $\chi^2$ & $\Delta\chi^2$ & $\Delta\chi^2$ without $z=2.33$ \\
+\midrule
+$\infty$ & 0.2975 & 10.27 & 0.00 & 0.00 \\
+$10\Mpl$ & 0.2846 & 12.27 & 2.00 & 0.46 \\
+$5\Mpl$ & 0.2557 & 25.97 & 15.70 & 1.97 \\
+$3\Mpl$ & 0.2167 & 66.07 & 55.80 & 5.87 \\
+$2\Mpl$ & 0.1812 & 128.64 & 118.37 & 13.39 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\linewidth]{figures/branch_bao.pdf}\end{center}
+{\small Each column compares fits to the same data selection. The band in panel B is the measured radial distance's marginal uncertainty. The line shows the lower-redshift best fit, with its parameters fixed.}
+\subhead{What the highest redshift adds}
+At $5\Mpl$, the radial kinetic energy grows backwards to 17.5\% of the total density at $z=2.33$ in the all-data fit. It changes the predicted expansion most strongly there. Using only the six lower redshifts gives a predicted $D_H(2.33)/r_d$ of 8.09, versus 8.62 for flat \LCDM. DESI measures $8.63\pm0.10$. The fit penalty falls from 15.70 to 1.97 when both measurements at that redshift are removed and both models refitted. The plotted measurement error alone cannot supply a predictive significance.
+ 
+Changing the imposed baryon fraction to 0.045 or 0.055 moves the full-data penalty at $5\Mpl$ to 16.81 or 14.64. An independent Raychaudhuri integration reproduces all seven tabulated full-data fits in the companion code to within $5\times10^{-8}$ in $\chi^2$. These comparisons constrain the specified potential and boundary condition. They do not determine a radius bound for the full theory.
+\newpage
+\kicker{DARK ENERGY SURVEY AND BICEP/KECK \hfill INDEPENDENT OBSERVABLES}
+\heading{What lensing and primordial tensors can resolve}
+Gravitational lensing responds to the potential sourced by clustered matter. Two universes can expand identically and still bend light differently. We used a published reconstruction combining DES Year 3 galaxy clustering and galaxy--galaxy lensing. Four correlated amplitudes measure the Weyl potential at $z=0.295$, 0.467, 0.626 and 0.771.
+ 
+We extracted weighted means and the full covariance from 20,353 posterior samples for the conservative scale cuts and no CMB prior. We then fitted just the overall amplitude of each predicted shape. For the original v10 histories ($\Omega_{m,\rm ref}=0.30$), the Gaussian shape scores are \textbf{2.46} for \LCDM, \textbf{2.73} for initial radius $1.2b$ and \textbf{2.93} for $1.8b$ ($b=\Mpl$). The lensing data have little power to distinguish these three shapes.
+\begin{center}\includegraphics[width=0.91\linewidth]{figures/weyl.pdf}\end{center}
+{\small Bars show marginal errors. The fits use correlations between bins. Each line has its own fitted amplitude. The curves give predictions only on the observed late-time interval.}
+ 
+We assumed equal baryon and phase perturbations at $z=3$ with the standard growing-mode rate, a standard transfer-function shape, a cold phase, and a light radial field on subhorizon scales. The calculation includes the phase's variable-mass drag and scalar-mediated force. The authors' posterior compression also carries their distance and nuisance assumptions. A direct joint fit to the original angular correlations would test these approximations. The score differences quoted here cannot be added to DESI as a joint likelihood.
+\subhead{A tensor sensitivity check}
+We integrated the public 100-point BICEP/Keck BK18 likelihood for the primordial tensor-to-scalar ratio $r$. A flat prior on the nonnegative tabulated range yields a 95th percentile of 0.0367. The largest of v10's constant-radius benchmark ceilings is $2.42\times10^{-5}$, more than 32 times below the first positive grid point. The released likelihood cannot distinguish those benchmark amplitudes. Their interpretation still depends on the paper's inflation and abundance assumptions.
+ 
+{\footnotesize\href{https://doi.org/10.1038/s41467-024-53363-6}{Tutusaus, Bonvin \& Grimm (2024)}
+\quad$\vert$\quad\href{https://github.com/itutusaus/cosmosis_weyl/tree/main/chains}{Weyl posterior chains}
+\quad$\vert$\quad\href{https://lambda.gsfc.nasa.gov/product/bicepkeck/bicep2k_r_likelihood21_get.html}{NASA LAMBDA, BK18 likelihood}}
+\end{document}

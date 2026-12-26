@@ -1,0 +1,6 @@
+knots=100, first positive r=0.00079295722, max r=0.078502765
+likelihood peak at grid r=0.0142732
+L(0)/L_gridmax=0.4610298, r95=0.0366695
+m=1e-20 eV, r=2.4235e-05, L(r)/L(0) linear=1.0030789, log-linear=1.0029378
+m=3e-20 eV, r=1.3992e-05, L(r)/L(0) linear=1.0017776, log-linear=1.0016951
+m=1e-19 eV, r=7.6639e-06, L(r)/L(0) linear=1.0009736, log-linear=1.0009281

@@ -1,0 +1,89 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,graphicx,hyperref}
+\definecolor{ink}{HTML}{19344A}\definecolor{teal}{HTML}{176469}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Searching for a dark-sector signature}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\kicker}[1]{\par{\sffamily\bfseries\color{teal}\small #1}\par}
+\newcommand{\heading}[1]{\par{\sffamily\bfseries\color{ink}\LARGE #1}\par}
+\newcommand{\subhead}[1]{\par\medskip{\sffamily\bfseries\color{ink}\large #1}\par}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\LCDM}{$\Lambda$CDM}
+\raggedbottom\setlength{\emergencystretch}{2.5em}
+\begin{document}
+\kicker{DARK-SECTOR RESEARCH NOTE \hfill 5 DECEMBER 2026}
+\heading{Searching for a dark-sector signature}
+\textit{Follow-up to Entanglement disequilibrium and the dark sector, version 10}
+ 
+Our most informative result came from trying to falsify a tempting piece of evidence. A published analysis reported a Bell-like statistic above two on the microwave sky. In our test, an entirely classical sky produced a value at least as large as the real map with its dipole restored. Changing how the sky mask selected observations brought both values back inside the classical bound.
+
+A second search found a genuine observational distinction. The paper's two examples have the same expansion history as standard cosmology, yet they predict a different ratio between the gravity that bends light and the gravity inferred from galaxy motions. Existing measurements can challenge both examples if galaxies follow the dark field's motion. Precisely which motion a galaxy inherits is now a consequential physical question.
+\subhead{Which evidence could select entanglement?}
+A single region can have exactly the same state in an entangled universe and in a classically correlated one. For an explicit example, compare these two bipartite preparations:
+\[
+ |\psi\rangle=\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle,\qquad
+ \rho_{\rm mix}=p|00\rangle\langle00|+(1-p)|11\rangle\langle11|.
+\]
+For $0<p<1$ only the first is entangled. The local states, all local measurement probabilities, and the joint outcomes in the displayed basis agree. Rotating either preparation by the same local unitary gives an entire family with the same local relative-entropy geometry. Even perfect measurements of that geometry cannot distinguish the two families. Their correlation in a second basis does differ: $\langle X\otimes X\rangle=2\sqrt{p(1-p)}$ for the pure state and zero for the mixture.
+
+This example sharpens the microscopic task in v10. A model would have to identify the two physical subsystems, an accessible joint observable, and a dynamical link from their correlations to a dark-sector field. The alternative route is a microscopic derivation that fixes several measurable coefficients together. The ordinary coupled-scalar and dual-axion alternatives must then face exactly the same measurements.
+\subhead{How to read the tests}
+The sky-map and laboratory checks examine what an entanglement witness can establish. The remaining searches test possible consequences of a compact field, mass drift or energy release. Their assumptions differ, and several reuse observations or underlying cosmological fits. We quote each result individually. We assign no survey-wide discovery significance.
+\newpage
+\kicker{QUANTUM CORRELATIONS \hfill SKY MAPS AND LABORATORY CONTROL}
+\heading{A classical sky can mimic a cosmic Bell signal}
+Dale et al. report $|S|=2.4262$ for one four-angle WMAP configuration. We fixed the four angles in their Table 2 and used NASA's nine-year V-band temperature map with the KQ85 Galactic mask at $N_{\rm side}=64$. We evaluated 2,097,152 random rotations. The classical control was a 3.355 mK dipole with the published direction, generated without primordial fluctuations. This is a test of the estimator's interpretation, with a different implementation from the published pipeline.
+\begin{center}\includegraphics[width=.98\linewidth]{figures/sky.pdf}\end{center}
+Averaging each pair on its own accepted sky gave $|S|=2.4855$ for WMAP plus the restored dipole, $2.4886$ for the artificial dipole alone, and $0.0129$ for the residual map alone. Sampling error from rotating the dipole is about $0.0008$. This is integration error for a fixed map. It does not describe astrophysical uncertainty.
+
+When all four directions had to pass the mask on the same rotation, the three values became $1.99988$, $1.99999$ and $0.03489$, respectively. For recorded signs $A,A',B,B'$, the expression $A(B+B')+A'(B-B')$ is exactly $+2$ or $-2$ on every such rotation. A separate-pair cut changes the population behind each term, breaking that algebraic argument for its averages. An independent run with finite angle bins gave 2.489 in both the Q and V bands. Rotating the artificial dipole to the Galactic pole with the stricter KQ75 mask gave 3.310. On the full sky the same check agreed with the exact classical value of two.
+\subhead{Two further controls}
+\textbf{Planck spectra.} Of 65 matching temperature and polarisation band centres, 64 measured central covariance matrices admit an exact two-variable classical Gaussian representation. In the remaining band the estimated polarisation power is negative. A shift of $0.56$ quoted marginal standard errors makes the matrix admissible at fixed other entries. Constructing a separate covariance per band explains why a two-point pattern, including 13 sign changes in the temperature--polarisation correlation, cannot certify quantum origin. It supplies no cosmological mechanism for generating those spectra.
+ 
+\textbf{Delft laboratory trial.} Reapplying the released acceptance rules to 4,746 candidate events gave 245 accepted trials, 196 wins and $S=2.4225$. The published random-setting correction gives a local-realist $p$ upper bound of 0.0392. Independently chosen measurement settings made that experiment physically different from reading four values out of a recorded sky.
+ 
+{\footnotesize\src{https://arxiv.org/html/2502.13846v2}{Dale et al., Table 2} $\cdot$ \src{https://lambda.gsfc.nasa.gov/product/wmap/dr5/m_products.html}{WMAP release} $\cdot$ \src{https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/}{Planck spectra} $\cdot$ \src{https://arxiv.org/abs/1508.05949}{Hensen et al., Delft trial}}
+\newpage
+\kicker{LATE-TIME DYNAMICS \hfill LENSING, VELOCITIES AND DISTANCES}
+\heading{A test that identical expansion cannot hide}
+The observed statistic $E_G$ compares gravitational lensing with the coherent motions of galaxies. A force acting on the dark phase can alter velocities relative to the lensing potential. We evolved the two v10 examples from $z=3$ under the same subhorizon, cold-phase, light-radial-field assumptions as in the observational note. We compared them to published lensing and redshift-space measurements, without fitting a power-spectrum amplitude.
+\begin{center}\includegraphics[width=\linewidth]{figures/growth.pdf}\end{center}
+The shaded bands are central 95\% intervals reconstructed from the probability curves published by Wenzl et al. for ACT and Planck lensing with BOSS galaxies. The horizontal axis varies the assumed dark-phase weight $q$ in a galaxy velocity $v_g=(1-q)v_b+qv_\theta$. It is a diagnostic for halo response, rather than a measurement of halo composition.
+ 
+At $z=0.555$ the measured central interval is $[0.254,0.460]$. If galaxies move with ordinary matter, the two v10 examples predict 0.328 and 0.272. If they follow the dark phase, they predict 0.170 and 0.176. The equal-mixture example also falls below the interval in both cases. The comparison at $z=0.316$ has the same pattern. Each interval is evaluated separately. An additional DESI galaxy-lensing comparison using HSC and KiDS imaging also puts the phase-velocity predictions below the mean measurements, with differing strength. Its six published marginal errors do not provide a joint covariance.
+\subhead{A matter-density effect in the supernovae}
+We used the full Pantheon+ statistical and systematic covariance for 1,590 light curves and fitted an unconstrained brightness zero point. For a different model, with constant potential, zero field speed today and radius $5M_{\rm Pl}$, carrying over the previously fitted DESI parameters gives a $\Delta\chi^2=15.32$ penalty against the DESI-trained reference. Holding the dynamics at \LCDM{} and changing just the matter density costs 15.74. Switching on the field dynamics at the new density improves the fit by 0.42. When the supernovae choose their own matter density, the penalty is only 0.24. Almost the entire fixed-template disagreement thus arises from the matter density along this comparison path.
+ 
+{\footnotesize\src{https://arxiv.org/html/2405.12795v2}{Wenzl et al., Fig. 16} $\cdot$ \src{https://doi.org/10.5281/zenodo.15726063}{DESI lensing data} $\cdot$ \src{https://arxiv.org/abs/2202.04077}{Pantheon+ cosmology and sample}}
+\newpage
+\kicker{RELICS AND AFTERGLOWS \hfill FREQUENCY AND SCALE}
+\heading{Where a surviving signal could appear}
+\subhead{A heat imprint in the microwave background}
+Photon heating can leave a chemical-potential distortion ($\mu$) or a Compton distortion ($y$). We fitted the 43 measured COBE/FIRAS residual intensities with the frequency covariance from Fixsen et al., allowing the temperature and the supplied Galactic template to float. Adding both distortions improved $\chi^2$ by only 0.30, from 49.77 to 49.48. Separate fits gave $\mu=(-1.31\pm3.70)\times10^{-5}$ and $y=(-0.23\pm3.90)\times10^{-6}$ (one standard error). The fit uses one published monopole reduction. The collaboration also varied foreground cuts and calibration treatments.
+ 
+A quantitative dark-sector claim needs the redshift, amount and channel of photon energy deposition. The minimal v10 action specifies no direct photon coupling. These data constrain a thermal imprint an extension could produce.
+\subhead{A periodic gravitational signal in pulsar clocks}
+A harmonic scalar can generate an oscillating gravitational potential at twice its field angular frequency. The three v10 masses $10^{-20}$, $3\times10^{-20}$ and $10^{-19}$ eV imply periods of 2.39 days, 19.1 hours and 5.74 hours. We audited 4,160 published arrival-time uncertainties for pulsar J1909$-$3744 across 155 observing dates. Even an optimistic coherent, independent-white-noise calculation gives a maximum signal-to-noise ratio of $5.4\times10^{-9}$ for the strongest benchmark, assuming the entire chosen local halo density of $0.4$ GeV/cm$^3$ resides in the phase. This calculation tests sensitivity in that pulsar. Dedicated timing-array analyses reach lighter masses, with limits that vary with the treatment of noise and priors.
+\subhead{Primordial dark-matter fluctuations}
+We processed three original public chains from the ACT DR6.02 release. For an uncorrelated, scale-invariant cold-dark-matter isocurvature mode, the Planck-only chain gives a 95\% upper fraction of 4.11\% at $k=0.05\,\mathrm{Mpc}^{-1}$. For v10's frozen, harmonic, all-phase spectator this implies $H_*/(f_*|\theta_i|)<2.99\times10^{-5}$. Two specified histories with a shrinking radius during inflation weaken the conditional ceilings to $6.61\times10^{-5}$ and $9.83\times10^{-5}$. No radius history is detected. Inflationary initial conditions and the fraction of dark matter supplied by the phase are important here.
+ 
+{\footnotesize\src{https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_spect.html}{FIRAS data} $\cdot$ \src{https://arxiv.org/abs/astro-ph/9605054}{Frequency covariance} $\cdot$ \src{https://arxiv.org/html/2605.02172v1}{Comparison of timing limits} $\cdot$ \src{https://lambda.gsfc.nasa.gov/product/act/act_dr6.02/act_dr6.02_chains_iso_get.html}{ACT public chains}}
+\newpage
+\kicker{SMALL-SCALE STRUCTURE \hfill A PAIRED PREDICTION}
+\heading{Can one mass describe two different signals?}
+Light scalar dark matter suppresses small-scale structure. We used a public analysis of 48 measured Lyman-$\alpha$ forest flux powers at $z=4.2$, 4.6 and 5.0. The release includes a hydrodynamic simulation emulator, gas and opacity nuisance parameters, and a simulation-calibrated profile for a constant-mass scalar that supplies all dark matter.
+ 
+Reconstructing the calibrated profile gives a 95\% lower endpoint of $1.15\times10^{-21}$ eV, reproducing the released endpoint. Local optimisation against the 48 data points gave penalised scores of approximately 21.9, 20.4 and 20.7 for the three v10 numerical mass benchmarks treated as constant masses. All three lie inside the released confidence set. Allowing three redshift bins to select different constant-history templates improved the penalised fit by just 0.27 for two additional parameters. Translating it directly to a moving mass would discard the previous evolution that generated the flux power. These spectra predate the start of the two illustrated v10 late-time histories at $z=3$. An early completion is needed to connect them.
+\subhead{A cross-check with a fixed mathematical target}
+Let $C_4$ multiply $k^4\delta_\theta$ in the phase density equation in physical time, with comoving wave number $k$. A cold nonrelativistic scalar with slowly varying mass has $C_4=1/(4a^4m^2)$ in natural units. In the same harmonic regime the angular frequency of its oscillating gravitational potential is $\omega_{\Phi}=2m$. Hence measurements at a common epoch and common local mass would have to satisfy
+\[
+                     a^4 C_4\,\omega_\Phi^2=1 .
+\]
+For a conserved comoving phase particle number $n_0$, the independent relation $a^5\rho_\theta\sqrt{C_4}=n_0/2$ also holds. These offer two ways to confront the mass drift. They need a calibrated mapping from gas spectra to phase pressure, and from a local timing measurement to the cosmological field. Ordinary coherent scalars share these identities. Their failure, after those mappings were validated, would weigh against that shared physical interpretation.
+\subhead{Where the next calculation earns its cost}
+\textbf{For the surviving v10 examples,} derive or simulate how bound galaxy haloes accelerate in the two-fluid model, lock the tracer prescription, and project it through the published lensing and redshift-space windows. The $E_G$ comparison already locates a regime in which the answer changes the verdict.
+ 
+\textbf{For the entanglement hypothesis,} specify a microscopic state, subsystem split and retarded response. Derive which two propagating modes emerge, how they couple to gravity, and an observable relation that a classical model with matched mass, power and initial conditions fails to reproduce. A noiseless single-region density matrix still leaves the counterexample on page 1 intact. A search for an unspecified transient would add choices of time, frequency and width without giving a discovery an identifiable cause.
+ 
+{\footnotesize\src{https://arxiv.org/abs/2606.06969}{Liu, Gong \& Zhou, forest constraints} $\cdot$ \src{https://github.com/jianxiangl-astro/lya-mfdm/tree/9182aa4d48abed181323fa97b487707a9f0cbb43}{Released emulator and fits} $\cdot$ \src{https://doi.org/10.1088/1475-7516/2014/02/019}{Oscillating gravitational potential}}
+\end{document}

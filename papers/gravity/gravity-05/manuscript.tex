@@ -1,0 +1,899 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Stability and the butterfly velocity of black branes},pdfauthor={Andrew Ward},pdfsubject={A variational test for neutral scalar hair in Einstein-Maxwell gravity}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 05}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+
+\newcommand{\op}{\mathcal L}
+\newcommand{\Sop}{\mathsf H}
+\newcommand{\J}{\mathcal J}
+\newcommand{\vb}{v_{\mathrm B}}
+\newcommand{\vv}{\vb^2}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 05\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+Stability and the butterfly\\velocity of black branes\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A variational test for neutral scalar hair\\in Einstein--Maxwell gravity\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+{\small 25 December 2026\enspace $\cdot$ \enspace Working paper for independent review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\sub{Abstract}
+Can a hot planar horizon carry a nonconstant scalar field without becoming unstable? We study nonextremal asymptotically AdS solutions of two-derivative Einstein gravity with canonical neutral scalars and one electric Maxwell field. The scalar potential and positive gauge coupling can vary freely subject to regularity. We require a specific radial variation to respect the boundary conditions.
+
+Extending Mohsenvand's neutral instability test, we count fast modes on two excited branches of Buchel's model. We find three growing modes above the range shown in his Figure 11. At nonzero charge the same variation yields a necessary condition for stability in $n\ge2$ planar directions,
+\[
+ \boxed{\displaystyle \vv\ \ge\ \frac{n+1}{2n}
+              -\frac{n-1}{n}\frac{\mu\rho}{Ts}.}
+\]
+A family of variations gives a positive lower bound at every fixed finite enthalpy ratio and positive dimensionless thermal scale. A second test uses regular conductivity. Two optimised shear readings give both a minimum electrical contribution to enthalpy and a strict gap below the geometric area ceiling, partially answering a question raised by Mohsenvand.
+
+\tagline{\textbf{Scope.} The proof uses classical field equations. Holography motivates the interpretation in terms of information spreading. A quantum theory of spacetime and an empirical observation of this effect remain separate problems.}
+
+\vfill
+{\footnotesize\color{ink}AI systems contributed the proposed derivations, calculations, literature search and writing. This draft awaits independent expert review. The author makes no priority claim.\par}
+\newpage
+\linespread{1.09}\selectfont
+\section{Why ask about stability?}
+A black brane is a black hole extended along flat directions. An early disturbance creates a shock near the horizon. The size of its effect can grow rapidly with time while falling off with distance. The butterfly velocity $\vb$ describes the motion of a contour of fixed shock strength. In the corresponding holographic calculation it tracks the spread of a large change in an out-of-time-order correlator~\cite{blake,mezei}. The earliest causal signal is a different observable.
+
+The immediate motivation was a failed example. In Gravity 04~\cite{ward} we tried to make this velocity arbitrarily small while leaving a shear response unchanged. The geometries solved the static equations. A scalar perturbation could grow. That raised a question about the whole class of models. Does the requirement that a state persist already limit the speed?
+
+\sub{What to check}
+\textbf{Neutral theorem.} Under the hypotheses on the following pages, suppose the electric flux vanishes. Every solution with a nonconstant scalar profile has a spatially homogeneous growing mode. This statement allows several scalars, including trajectories that turn in field space. It says nothing adverse about the scalar-free solution.
+
+\textbf{Charged theorem.} Suppose instead that the homogeneous scalar operator is nonnegative. Set $d=n+1$, $H=1+\mu\rho/(Ts)$ and $\lambda=d/(4\pi T b_h)$, with $b_h$ fixed by the area density. We obtain
+\[
+ 2n\vv\ \ge\ (3n-1)\max(1,\lambda)-2(n-1)H .
+\]
+Section~\ref{family} gives a positive lower bound even when this expression is negative. It need not be uniform as $H$ diverges or $\lambda$ tends to zero.
+
+\textbf{Relation to existing work.} Mohsenvand~\cite{camera}, Section XXIII and Appendix G, already proves the neutral trial identity and growth bound in four bulk dimensions for a massless multiplet with fast decay. Our most direct extensions are the charged bounds and the strict area gap in Sections~\ref{area}--\ref{twolimits}. Sections~\ref{fast}--\ref{verifyrates} give a separate application to the spectrum of an existing model.
+
+\sub{What would change the conclusion?}
+A fixed scalar source can prohibit the variation used here. A charged order parameter changes the flux constraint. Curvature couplings, spatial gradients and extremal horizons change the equations or their endpoints. None of these cases is covered. The results concern a necessary test of linear stability. Passing all our trial tests still leaves other perturbations to examine.
+
+\newpage
+\section{Geometry and normalisations}\label{geo}
+\tight
+Set the AdS radius to one, $A=16\pi G_{n+2}$, and take the action
+\[
+ A^{-1}\int\sqrt{-g}\left[R-\tfrac12|\partial\phi|^2-U(\phi)
+                 -\tfrac14\Z(\phi)F_{MN}F^{MN}\right]\D^{n+2}x .
+\]
+The real scalar vector $\phi$ has a Euclidean target metric. Take $\Z>0$, $K=1/\Z$ and a purely electric field. Work with smooth background solutions in the exterior, at least twice differentiable couplings along them and regular nonextremal horizon expansions. The planar area coordinate $b$ increases from zero to $b_h$. With $z$ the inward optical distance,
+\begin{equation}\label{metric}
+ \D s^2=b^{-2}\left[f(-\D t^2+\D z^2)+\D\mathbf x_n^2\right],
+ \quad b_z=v=q f,\quad q(0)=f(0)=1 .
+\end{equation}
+Here $q>0$, $f>0$ outside, $q_h$ is finite and positive, $v\sim\gamma(b_h-b)$, $\gamma=4\pi T$. Set $A_t(b_h)=0$, $A_t(0)=\mu$. The flux $Q$ has sign chosen so that $\rho=Q/A$. Define
+\[
+ C=-\frac{(\log f)_z}{b^n},\quad C_h=\frac{\gamma}{b_h^n},\quad
+ e=b\phi_b,\quad u=\frac{|e|^2}{2n},\quad
+ r=\frac{v}{b^d},\quad X=U+\frac{Q^2 b^{2n}}2 K .
+\]
+The field equations reduce to
+\begin{align}
+ \frac{b q_b}{q}=u,\quad f_b=-\frac{C b^n}{q},\quad
+ C_b=Q A_{t,b}=-\frac{Q^2 b^{n-2}K}{q},\label{background}\\
+ n r_b=\frac{X}{q b^{n+2}},\qquad
+ (r e)_b=\frac{\nabla X}{q b^{n+2}},\qquad
+ b r_b+(d-u)r=-C .\label{scalar}
+\end{align}
+Gradients act at fixed $b,Q$. In particular $q\ge1$, $C\ge C_h>0$ and $C_0=C_h+Q\mu$. The area law gives $s=4\pi/(A b_h^n)$ and $H=C_0/C_h$. With ordinary extensive thermodynamics $H$ equals enthalpy density divided by $Ts$.
+
+For the shock formula use an outward coordinate $\D R=-\D b/(qb^2)$ and spatial metric coefficient $h=1/b^2$. The Einstein result~\cite{blake} gives $\vv=\gamma/[n h_R(R_h)]$, hence
+\begin{equation}\label{shock}
+ \delta\equiv 2n\vv=\gamma b_h/q_h .
+\end{equation}
+
+\newpage
+\section{Eliminating the gravitational constraints}\label{constraints}
+\tight
+Use the homogeneous, isotropic sector. Choose diagonal areal gauge in the exterior, keeping $b^{-2}\D\mathbf x_n^2$ fixed. Write the remaining metric as $-N^2\D t^2+B^2\D b^2$ with $N^2=v/(qb^2)$ and $B^2=1/(qvb^2)$. Maxwell's equations fix the electric flux in both $t$ and $b$, so $\delta Q=0$ at nonzero frequency. They give $F_{bt}=-Q b^{n-2} K/q$ even with time dependence.
+
+\sub{The radial reduction}
+The flat spatial warp factor $1/b$ gives $R_{tb}=n(\log(qv))_t/(2b)$, $R_{bb}+v^{-2}R_{tt}=n(\log q)_b/b$ and $R^i{}_i=q b^{n+2}r_b$ for a single spatial index. The first two combinations cancel the potential and electric terms. The third has matter side $X/n$. In the static system the difference $R^t{}_t-R^i{}_i$ gives the equation for $C_b$ in (\ref{background}). The scalar equation before linearisation reads
+\[
+ -\partial_t(b^{-n}\phi_t/v)+\partial_b(b^{-n}v\phi_b)
+       =\nabla X/(q b^{n+2}) .
+\]
+Let $\chi=\delta\phi$ have time dependence $\exp(-i\omega t)$, $\omega\ne0$, and $\ell=\delta\log q$. The first two Einstein combinations imply
+\begin{equation}\label{constraints2}
+ \delta\log(qv)=e\cdot\chi/n,\qquad
+ \ell_b=e\cdot\chi_b/n,\qquad
+ (\delta\log v)_b=e_b\cdot\chi/n .
+\end{equation}
+The linearised spatial equation $n(\delta r_b+\ell r_b)=(r e)_b\cdot\chi$ follows directly. On the scalar and Maxwell equations, the residual trace-reversed orbit components must now equal a multiple of the orbit metric. Undoing trace reversal leaves just an isotropic spatial residual. Its radial divergence vanishes by the Bianchi identity and forces that multiple to vanish because the area varies.
+
+\sub{The constrained scalar equation}
+In the scalar variation the metric contributions are $(re)_b\,e\cdot\chi/n+re\,e_b\cdot\chi/n$. Moving terms gives
+\begin{equation}\label{op}
+ \op\chi=-(br\chi_b)_b+
+ \left[\frac{\nabla^2 X}{q b^{n+2}}-\frac{(ree^{\mathsf T})_b}{n}\right]\chi
+     =\frac{\omega^2}{b^n v}\chi .
+\end{equation}
+The last matrix term retains the response of the metric. Freezing the metric would change the test.
+
+\newpage
+\section{What counts as an allowed perturbation?}\label{domain}
+\tight
+Write $\psi=b^{-n/2}\chi$. The norm and the operator on $0<z<\infty$ are
+\[
+ \int\frac{|\chi|^2}{b^n v}\D b=\int|\psi|^2\D z,\qquad
+ \Sop\psi=b^{n/2}v\,\op(b^{n/2}\psi)=-\psi_{zz}+V\psi .
+\]
+We assume a semibounded self-adjoint source-preserving realisation with essential spectrum $[0,\infty)$, as for a subcritical AdS endpoint with a separated boundary condition and an exponentially decaying horizon potential. The latter decay follows from (\ref{op}) for smooth nonextremal data. Boundary terms can matter~\cite{anabalon,kw,witten}.
+
+\sub{The domain hypothesis}
+We use $\chi=\eta e$ with $\eta=1+O(b^d)$ at the boundary and $\eta=O(\sqrt f)$ at the horizon, with corresponding derivative control. Require the resulting $\psi$ to lie in the form domain, with the pairing obtained from the differential expression or its cutoff limit. Two sufficient cases explain the content of this assumption.
+
+\textbf{Fast fall-off.} Take the standard source-free extension with $\phi-\phi_{\rm UV}$ and its first two dilation derivatives $O(b^{d/2+\epsilon})$ for some $\epsilon>0$. Then $\psi=O(z^{1/2+\epsilon})$ and $\psi_z=O(z^{-1/2+\epsilon})$. Cutting off on $[\ell,2\ell]$ costs $O(\ell^{2\epsilon})$ in the form, including an inverse-square potential. The horizon cutoff costs exponentially little.
+
+\textbf{A regular endpoint in AdS$_4$.} For $m^2=-2$, $\phi=\alpha b+\beta b^2+\cdots$ with no logarithms and bounded $V$, the trial gives $\psi(0)=\alpha$, $\psi_z(0)=2\beta$. Pure standard $\alpha=0$ and pure alternate $\beta=0$ work. So does $\beta=\nabla W(\alpha)$ with $W$ homogeneous cubic, since $W''(\alpha)\alpha=2\beta$. Here the linearised Robin condition belongs to the operator itself. Use its boundary form, including $\psi(0)^{\mathsf T}W''\psi(0)$, in integrations by parts.
+
+A generic deformation need not work. We exclude logarithmic and threshold cases without a separate domain check. We assume also that $K$ stays finite and positive at both endpoints and $u\to0$ in the ultraviolet.
+
+\newpage
+\section{The radial identity}\label{identity}
+\tight
+The key step uses the tangent $e=b\phi_b$. It never divides by a scalar derivative. Differentiate the scalar background equation with respect to $b$. The explicit $b$ dependence of $X$ supplies the last term in the following identity.
+\[
+ \frac{\nabla^2 X\,e}{q b^{n+2}}
+    =b(re)_{bb}+(n+2+u)(re)_b-\frac{nQ^2 b^{n-2}}{q}\nabla K .
+\]
+Also $(ree^{\mathsf T})_b e/n=2u(re)_b+r e u_b$. Substituting in (\ref{op}) leaves terms proportional to $e_b$ and $e$. The first coefficient is $b r_b+(d-u)r=-C$ and the second is its derivative. Thus
+\begin{equation}\label{dilation}
+ \boxed{\displaystyle \op e=-(C e)_b-\frac{nQ^2 b^{n-2}}{q}\nabla K.}
+\end{equation}
+A second useful identity follows by taking the scalar product. Define
+\[
+ w=-b C_b/C,\qquad g=u+w,\qquad
+ e\cdot\op e=-n\big[C(n-1+g)\big]_b .
+\]
+Indeed $Q^2 b^{n-1} K_b/q= (n-2-u)C_b-b C_{bb}$ by (\ref{background}). Both $u$ and $w$ are nonnegative. Here $w$ denotes a radial logarithmic slope, not the boundary enthalpy density.
+
+\sub{Why a static dilation is not a zero mode}
+For $Q=0$, rescale a static solution by replacing $b$ by $\exp(a)b$ in $\phi,q,v$. The derivative at $a=0$ has $\delta\phi=e$, but also $\delta\log(qv)=2u-C/r$. The dynamical constraint (\ref{constraints2}) instead demands $2u$. A static change of horizon and mass therefore cannot be inserted into the nonzero-frequency problem as a dynamical zero mode.
+
+\sub{The weight that removes the first derivative}
+For $h=\sqrt f$ we have $br h_b=-Ch/2$. Expanding the product,
+\[
+ \op(h e)=h\op e-2br h_b e_b-(br h_b)_b e .
+\]
+The term in $e_b$ cancels exactly. At zero charge this leaves only $C h_b e/2$.
+
+\newpage
+\section{A growing mode at zero charge}\label{neutral}
+\tight
+When $Q=0$, $C=C_h$ and $h_b/h=-C_h b^n/(2v)$. The previous cancellation gives the pointwise vector identity
+\begin{equation}\label{key}
+ \boxed{\displaystyle \Sop\Psi=-\frac{C_h^2 b^{2n}}4\Psi,\qquad
+                 \Psi=b^{-n/2}\sqrt f\,e .}
+\end{equation}
+This reduces to Eq.~(194) of~\cite{camera} for $n=2$, $R=1/b$, $C_h=3m$ with the massless fast fall-off. The multiplier varies with position. If the scalar profile is nonconstant the Rayleigh quotient is strictly negative. The spectral hypothesis puts a discrete eigenvalue below zero. Writing the lowest as $-\Omega_{\max}^2$ gives
+\begin{equation}\label{rate}
+ \left(\frac{\Omega_{\max}}{2\pi T}\right)^2
+ \ge \frac{\int_0^\infty (b/b_h)^{2n}|\Psi|^2\D z}
+           {\int_0^\infty |\Psi|^2\D z}>0 .
+\end{equation}
+
+\sub{Is this a physical perturbation?}
+A negative eigenvalue $-\Omega^2$ gives a growing solution with $\omega=i\Omega$. At the future horizon normalisability selects the decaying radial branch $\chi\sim e^{-\Omega z}$, so the full perturbation is regular in the ingoing coordinate $t-z$. The scalar in areal gauge is invariant under the residual time shift.
+
+In a horizon patch choose the lapse integration constant so $\ell_h=0$. Then
+\[
+ \ell-e\cdot\chi/n=\int_b^{b_h} e_{\tilde b}\cdot\chi(\tilde b)\,\D\tilde b/n
+                  = O((b_h-b)e^{-\Omega z}).
+\]
+The fractional $tt$ and $bb$ variations are $e\cdot\chi/n-2\ell$ and $-e\cdot\chi/n$. Their difference cancels the apparent pole in the ingoing radial metric. Restore the boundary clock with a time shift supported away from the horizon. Its time derivative can cancel the boundary lapse because $\Omega\ne0$. The two patches impose one physical clock condition.
+
+For the charged problem the same reconstruction fixes the field strength by the flux. A time-dependent uniform boundary potential can be removed by a gauge transformation supported in a boundary collar. These steps explain why a negative test in the constrained sector signals a spacetime instability.
+
+\newpage
+\section{Counting and bounding the instability}\label{count}
+\tight
+For one scalar with $e$ of one strict sign in the interior, write a test as $\psi=\Psi a$. The ground-state transform of (\ref{key}) gives
+\[
+ \langle\psi,\Sop\psi\rangle+
+ \int\frac{C_h^2 b^{2n}}{4}|\psi|^2\D z
+     =\int \Psi^2 |a_z|^2\D z .
+\]
+Use compactly supported functions followed by closure for the fast extension. At a regular Robin endpoint use the same boundary condition for $\Psi$ so the surface term cancels. This implies $\Omega_{\max}\le2\pi T$ in this scalar sector. The factor $2\pi T$ here comes from the radial identity. This is a bound on a growing linear mode and has no implication for saturation of a quantum chaos bound.
+
+If $\Psi$ has $j$ distinct interior zeros, split it at those points into $j+1$ functions extended by zero. They lie in the form domain with zero cross terms, and each has a negative form by (\ref{key}). Provided each piece is nontrivial, the min--max principle gives at least $j+1$ negative eigenvalues counted with multiplicity. For a multiplet the same argument needs simultaneous vector zeros. The scalar upper bound need not extend to transverse directions in field space.
+
+\sub{An exact family for a numerical check}
+Take $n=2$, $b_h=1$, $m=1$ or $3$, $c=2/5$ and
+\begin{align*}
+ q&=(1-c b^{2m})^{-1},\qquad
+ \phi=2\sqrt{n/m}\,\arcsin(\sqrt c\, b^m),\\
+ f&=1-C_h\left(\frac{b^d}d-\frac{c b^{d+2m}}{d+2m}\right),\qquad
+ C_h=\left(\frac1d-\frac{c}{d+2m}\right)^{-1},\\
+ U&=n q(bv_b-dv),\qquad v=q f .
+\end{align*}
+Each choice defines a potential on its scalar range by monotonicity. The equations give $U''(0)=m(m-d)$. For $m=1$ the quadratic profile coefficient vanishes, so we impose the alternate condition. For $m=3$ the mode is fast. Since $|\Psi|^2\D z=4nmc\, b^{2m-n}\D b$, the squared lower ratio in (\ref{rate}) is $(2m-n+1)/(2m+n+1)$.
+
+\newpage
+\section{Solving for the mode directly}\label{modes}
+\tight
+The code \code{modes.py} differentiates the reconstructed potential twice with respect to $\phi$. If $M$ denotes the bracket in (\ref{op}), the potential used for the eigenvalue computation is
+\[
+ V=b^n v M+\frac{n(n+2)v^2}{4b^2}-\frac{n v v_b}{2b}.
+\]
+This calculation uses the Hessian, independently of (\ref{key}). A separate symbolic simplification verifies (\ref{key}) on both examples. We integrate $b_z=v$ and diagonalise a centred tridiagonal stencil at cell midpoints. The outer end $z=L$ uses a Dirichlet wall. The left ghost value has even or odd parity for the Neumann or Dirichlet problem respectively.
+
+\includegraphics[width=\linewidth]{eigenmodes.pdf}
+\figcap{1}{Trial and numerical lowest mode with unit peak amplitude for each profile. The operator acts on the rescaled scalar $\psi$. Its unstable eigenfunction decays more slowly into the horizon than the trial function does.}
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+$\Omega/(2\pi T)$ & Lower limit & $8/800$ & $12/2400$ & $12/9600$\\
+\midrule
+$m=1$, alternate &0.447214&0.531391&0.531388&0.531387\\
+$m=3$, standard &0.745356&0.772841&0.772830&0.772826\\
+$m=1$, fixed source &---&0.282378&0.282569&0.282567\\
+\bottomrule
+\end{tabular}
+\end{center}
+Columns show $L/$cell count. The final row keeps the same background but fixes its nonzero leading coefficient. The trial now fails the Dirichlet condition. The numerical rate falls below the first row's lower limit. This is a useful control against extending the argument to arbitrary sources. The table reports convergence checks, without rigorous error intervals.
+
+\newpage
+\section{How many modes can grow quickly?}\label{fast}
+\tight
+For a single scalar suppose the tangent has exactly $j$ interior zeros. There are at least $j+1$ growing modes by Section~\ref{count}. We can also bound how many grow at a rate of at least $2\pi T$.
+
+\sub{A count from the shifted operator}
+Impose zero values at the $j$ points on test functions. On this subspace apply the scalar square in Section~\ref{count} to each interval separately. One can approximate by functions vanishing in a neighbourhood of each cut because the imposed traces vanish. Therefore
+\[
+ \langle\psi,(\Sop+\gamma^2/4)\psi\rangle
+ \ \ge\ \frac{\gamma^2}4\int_0^\infty
+       [1-(b/b_h)^{2n}]|\psi|^2\D z>0
+\]
+for every nonzero function in the subspace. Its codimension is at most $j$. A span of $j+1$ eigenfunctions with $\Omega\ge\gamma/2$ would intersect it nontrivially. This is impossible. Thus at most $j$ modes reach that rate, and at least one growing mode lies strictly below it. The argument concerns homogeneous scalar modes with the chosen extension. It does not require a regular scalar gauge at each turn.
+
+\sub{An existing numerical result to test}
+Buchel~\cite{buchel2} studied ordered phases with a quartic potential in four bulk dimensions. Figure 11 shows one positive imaginary frequency for each of three backgrounds in the large negative coupling limit. We asked whether additional levels could lie above the displayed range. Counting growing modes of excited profiles has precedents. For example, Ficek and Maliborski~\cite{fm} find a related pattern numerically for a different nonlinear scalar on a fixed spherical background.
+
+Write $b_B<0$ for Buchel's quartic coupling, $x=b$ for our radial coordinate in units $b_h=1$, and $a=-1/b_B$. Put $\phi=\sqrt a\,F$, so
+\[
+ U=-6+2\phi^2+b_B\phi^4=-6+a(2F^2-F^4).
+\]
+As $a\downarrow0$ the limiting geometry is neutral Schwarzschild--AdS. The Hessian $4-12F^2$ still depends on the rescaled profile. Setting $\phi$ to zero at a fixed coupling would remove precisely the term we want to test.
+
+\newpage
+\section{An analytic count for excited branches}\label{buchel}
+\tight
+Put $v=1-x^3$, $\D z=\D x/v$, $\sigma=\Omega/(4\pi T)$ and $\gamma=3$ in the limit. The equations of~\cite{buchel2}, (31), (104)--(109), read
+\begin{align*}
+ x^2 v F_{xx}-x(2+x^3)F_x+4(F^2-1)F&=0,\\
+ \Sop=-\partial_z^2+V_0-12v y^2,\quad V_0&=v(6+x^3)/x^2,\quad y=F/x .
+\end{align*}
+Eigenvalues are $-9\sigma^2$. The fast solution has $F=O(x^4)$. Use a nontrivial, regular profile with $i$ interior zeros. The tangent identity (\ref{key}) survives after division by $\sqrt a$ and passage to the limit, or by direct substitution of $\Psi=\sqrt v\, F_x$ in this operator.
+
+\sub{Count the turns}
+For $\mathcal E=x^2v F_x^2/2+F^4-2F^2$ the background equation gives
+\[
+ \mathcal E_x=\tfrac32 x(2-x^3)F_x^2,\qquad \mathcal E(0)=0 .
+\]
+Every turn has $|F|>\sqrt2$ and $F_{xx}$ opposite in sign to $F$. Thus every finite lobe between zeros, counting the boundary as the first zero, has exactly one turn. At the horizon $F_x(1)=4F(1)(F(1)^2-1)/3$ has the sign of $F(1)$, as $\mathcal E(1)>0$. The final lobe has no turn. Section~\ref{fast} gives at most $i$ rates $\sigma\ge1/2$ and at least $i+1$ positive rates altogether.
+
+\sub{Force fast modes from the background alone}
+Now $-y_{zz}+V_0y=4v y^3$. On each finite lobe of optical length $\ell$, extend $y$ by zero elsewhere. Integrating between its zeros gives
+\[
+ \langle y,\Sop y\rangle=-2\int(|y_z|^2+V_0y^2)\,\D z
+         \le -\frac{2\pi^2}{\ell^2}\|y\|^2 .
+\]
+These trials have disjoint interiors. If all such lengths are below $2\sqrt2\pi/3$, the min--max principle forces at least $i$ modes above $1/2$. Combined with the upper count this fixes the number of fast modes exactly.
+
+\newpage
+\section{Checking the length condition}\label{bootstrap}
+\tight
+The argument can avoid estimating any interior zero. Choose the overall sign so $y(\infty)=F(1)=A_h>0$. Suppose $3\le A_h\le12$. On $x\ge x_0=0.998$, as long as $y\ge A_h/2$ we have
+\[
+ y_{zz}=v\left[(6+x^3)/x^2-4y^2\right]y\le0,
+\]
+since $(6+x^3)/x^2<9$ there. Because $y_z(\infty)=0$, this implies $y_z\ge0$ and $y\le A_h$. Integrating twice from infinity gives
+\begin{align*}
+ A_h-y(z)&\le4 A_h^3\int_z^\infty (s-z)v(s)\,\D s\\
+ &=4 A_h^3\int_x^1\frac{\D t}{1+t+t^2}
+ \le\frac{4 A_h^3(1-x_0)}{1+x_0+x_0^2}<0.385 A_h .
+\end{align*}
+The equality exchanges the order of integration using $x_z=v$. The estimate improves the assumed lower bound strictly, so continuation excludes any zero on this tail. Every finite lobe therefore has length bounded by
+\[
+ z(x_0)=-\frac{\log(1-x_0)}3+\frac{\log(1+x_0+x_0^2)}6
+  +\frac1{\sqrt3}\left[\arctan\frac{2x_0+1}{\sqrt3}-\frac{\pi}{6}\right]
+ <2.557 .
+\]
+In particular $\sqrt2\pi/[3z(x_0)]>0.579$, safely above $1/2$.
+
+\sub{Conditional conclusion}
+For any such regular solution with $i$ nodes, exactly $i$ homogeneous scalar modes have $\sigma\ge1/2$, and at least one has $0<\sigma<1/2$. This statement depends only on the background assumptions. We have not proved existence or uniqueness of the nonlinear shooting solutions. Buchel's table on page 9 of~\cite{buchel2} reports horizon magnitudes $3.114,6.789,11.233$ for $i=0,1,2$. Our independent background integrations give the same rounded values and node counts.
+
+The optical lengths from those numerical profiles are $1.428$ for $i=1$ and $0.914,0.877$ for $i=2$. Using the nodal integrals before the Poincar\'e estimate improves the numerical lower rates to $1.857$ on branch 1 and $2.986,1.839$ on branch 2, rounded to three decimals.
+
+\newpage
+\section{Three rates beyond the plotted range}\label{rates}
+\tight
+We use Buchel's convention $\exp(-i\omega t)$, $\sigma=\operatorname{Im}\omega/(4\pi T)$. Positive values signal growth. The values in the left column below the plot are computed in the rescaled limit. The right column uses the fully coupled equations at $b_B=-100$.
+
+\includegraphics[width=\linewidth]{instability.pdf}
+\figcap{2}{Each dot represents one computed homogeneous growing mode. The dashed line is $\sigma=1/2$. This threshold follows from the tangent test. The figure uses our solutions, with no digitised frequencies as input.}
+
+\begin{center}\small
+\begin{tabular}{cll}
+\toprule
+$i$ & $b_B\to-\infty$ & $b_B=-100$\\
+\midrule
+0 & 0.461602 & 0.457253\\
+1 & \textbf{1.930454}, 0.485859 & 1.825687, 0.439921\\
+2 & \textbf{3.090324}, \textbf{1.970221}, 0.492735 & 2.280661, 1.615493, 0.313130\\
+\bottomrule
+\end{tabular}
+\end{center}
+The slowest rate on each limiting branch agrees visually with the positive points in Figure 11 of~\cite{buchel2}. For $i=0$ our result is about $0.0006$ above the printed $0.461$ in Eq.~(100). The bold rates are above the plotted range of Figure 11. The original instability conclusion stands. We found no statement there excluding additional fast modes on the excited branches.
+
+At $b_B=-4$ on branch 0 we obtain $0.348303$ and the tangent lower bound $0.339778$ in these units. The count in Section~\ref{bootstrap} refers to the limiting equations. We do not infer a complete list of slow modes or the absence of further levels near threshold from numerical sampling.
+
+\newpage
+\section{Can the rates be reproduced?}\label{verifyrates}
+\tight
+In \code{buchel.py} put $G=qv$ and $P=F_x$. At finite $a$ the background and constraints give
+\begin{align*}
+ (\log q)_x&=a x P^2/4,\qquad G_x=(3G+U/2)/x+G(\log q)_x,\\
+ G P_x&=4F(1-F^2)/x^2-(G+U/2)P/x .
+\end{align*}
+We start at the regular horizon, adjust $F(1)$ to remove the slow boundary solution and normalise $q(0)=1$. For the wave $\psi=\delta\phi/x$, the equation $-(v\psi_x)_x+W\psi=-\Omega^2\psi/v$ uses
+\[
+ W=\frac{2v}{x^2}-\frac{v_x}x+\frac{4-12F^2}{q x^2}
+                   -\frac{a x^2}{2}(vP^2/x)_x .
+\]
+First solve a tridiagonal problem in optical distance. Then bracket each frequency and match two integrations of the radial equation by a vanishing Wronskian. The fast boundary solution is proportional to $x^3$ in $\psi$, hence $x^4$ in the physical scalar. At the horizon use $(1-x)^\sigma$. In the notation of~\cite{buchel2} the rescaled field of Eq.~(105) tends to a constant. We apply the $x^4$ fall-off mentioned near Eq.~(109) to the physical field, consistently with the indicial roots of Eqs.~(102) and (106).
+
+\sub{An ingoing calculation without a horizon wall}
+For $a=0$, \code{ingoing.py} independently matches two background amplitudes at $x=0.79$. With $\psi=e^{-3\sigma z}x^3 h$ the regular equation is
+\[
+ x v h_{xx}+(6-9x^3)h_x+(12F^2/x-16x^2)h
+           =6\sigma(xh_x+3h).
+\]
+Chebyshev collocation retains both endpoint equations. The horizon indices of $h$ are $0,-2\sigma$, selecting the regular ingoing solution for $\sigma>0$. Degrees 100, 160 and 250 reproduce the six limiting growth rates to within $10^{-6}$ of two-sided shooting. The 24,000-cell optical scheme agrees with shooting to within $2.5\,10^{-6}$ across all thirteen rates tested. These are internal convergence checks. The analytic count provides a separate check on how many levels must lie above the line.
+
+\newpage
+\section{What charge changes}\label{charge}
+\tight
+Return to arbitrary $Q$. Write $c=C/C_h$, $x=1-f$ and
+\[
+ \J=\int_0^1 c\,\D x,\qquad R=\frac{C b^d}{q},\qquad
+ R_x=d-g,\quad R(0)=0,\quad R(1)=\delta,\quad R c_x=-c w .
+\]
+Here $x_b=R/b$. The same half-weight trial as in (\ref{key}) now gives a boundary term and an integral. For clarity, for any real multiplier $\eta$ the product identity for the form is
+\begin{equation}\label{form}
+ E[\eta]=\int_0^{b_h}\left(\eta^2 e\cdot\op e+br |e|^2\eta_b^2\right)\D b .
+\end{equation}
+At a regular Robin end this follows by applying the differential expression to $\eta e$, retaining the prescribed surface form. The leftover product term $br |e|^2\eta\eta_b$ vanishes at the endpoints for the weights used here. For $\eta^2=f$ the second term integrates to $(n C_h/2)\int c u\,\D x$. Thus
+\begin{align*}
+ \frac{E[\sqrt f]}{n C_h}
+ &= (n-1)H-\int_0^1 c\left(n-1+\frac{g+w}{2}\right)\D x\\
+ &= (n-1)H+\frac{\delta}{2}-\frac{3n-1}{2}\J .
+\end{align*}
+The second line uses $(c R)_x=c(d-g-w)$. Nonnegativity requires
+\begin{equation}\label{strong}
+ \boxed{\displaystyle \delta\ge(3n-1)\J-2(n-1)H .}
+\end{equation}
+Since $c\ge1$, $\J\ge1$. Also $\int C b^n\D b/q=1$. Cauchy--Schwarz gives
+\[
+ C_h\J=\int\frac{C^2 b^n}q\D b
+    \ge\left(\int\frac{b^n}q\D b\right)^{-1}\ge d/b_h^d .
+\]
+This proves $\J\ge\max(1,\lambda)$ and both bounds on the opening pages. Equality in (\ref{strong}) for a nonzero trial would put it in the zero eigenspace. For an exponentially decaying matrix potential a square-integrable zero mode must vanish. Indeed its constant and linear asymptotic coefficients vanish, and integration twice from infinity gives a contraction on a sufficiently late tail.
+
+\newpage
+\section{A positive bound at every finite charge ratio}\label{family}
+\tight
+The first inequality can become vacuous. We now allow the trial to extend further towards the horizon. Set $\tau=-\log f$, $J=R/f$, $s_\eta=\eta^2$ and use dots for $\tau$ derivatives. For $\eta(0)=1$ decaying as $e^{-\tau/2}$, (\ref{form}) and $e\cdot\op e=-n[C(n-1+g)]_b$ give the necessary inequality
+\begin{equation}\label{weights}
+ (n-1)H\ \ge\
+ \int_0^\infty c\left[(n-1)(-\dot s_\eta)
+  +g(-\dot s_\eta-2\dot\eta^2)+2w\dot\eta^2\right]\D\tau .
+\end{equation}
+For any $L\ge0$ take a linear segment with an exponential tail,
+\[
+ s_\eta(\tau)=\frac{1}{L+1}
+ \begin{cases}
+ L+1-\tau&0\le\tau\le L,\\
+ e^{L-\tau}&\tau>L.
+ \end{cases}
+\]
+The coefficient of $g$ is at least $h/[2(L+1)]$, $h=\min(1,e^{L-\tau})$. As $c\ge1$ and $w\ge0$, we have
+\[
+ \int_0^\infty h g\,\D\tau\le2(L+1)(n-1)(H-1).
+\]
+From $\dot J=J+d-g$, $J(0)=0$ and $e^{-\tau}J\to\delta$, integrating first from $L$ to infinity with factor $e^{-\tau}$, then from zero to $L$, gives
+\begin{equation}\label{J}
+ \int_0^L J\,\D\tau=\delta e^L-d(L+1)+\int_0^\infty h g\,\D\tau .
+\end{equation}
+
+\sub{The geometric cost of a long interval}
+Put $y=b/b_h$. From $C\le C_0$ and $q\ge1$, $x\le\min(1,H y^d/\lambda)$, so $H/\lambda\ge1$. Since $\D\tau/J=\D\log y$,
+\[
+ \int_0^L \frac{x^2}{J}\D\tau
+ \le\int_0^1\min(1,H y^d/\lambda)^2\frac{\D y}y
+ =\frac{D}{d},\qquad D=\tfrac12+\log(H/\lambda) .
+\]
+Applying Cauchy--Schwarz gives $\int_0^L J\,\D\tau\ge d(L-1+e^{-L})^2/D$. The quadratic growth here will exceed the linear allowance from stability.
+
+\newpage
+\section{An explicit floor and a refinement}\label{floor}
+\tight
+Combining the last two estimates with (\ref{J}) gives for every $L\ge0$
+\begin{equation}\label{floorfamily}
+ \delta\ge e^{-L}\left[\frac{d(L-1+e^{-L})^2}{D}
+  +d(L+1)-2(n-1)(H-1)(L+1)\right].
+\end{equation}
+Define $\kappa=\max(0,2(n-1)(H-1)/d-1)$ and choose $L=3+\kappa D$. Using $(L-1+e^{-L})^2\ge (L-1)^2$ at this value gives
+\begin{equation}\label{uniform}
+ \boxed{\displaystyle 2n\vv\ \ge\ \frac{4d}{D}\exp[-3-\kappa D]>0 .}
+\end{equation}
+This rules out a sequence of stable examples with $\vb\to0$ at fixed $n,H,\lambda$. It says little about near-extremal sequences in which the input ratios themselves diverge or vanish. Direct use of (\ref{strong}) or (\ref{floorfamily}) can give a much larger number.
+
+\sub{An admissible refinement}
+For numerical use replace $2(L+1)$ multiplying $(n-1)(H-1)$ in (\ref{floorfamily}) by $a(P)$, where
+\[
+ F(p)=\tfrac12(p-1-\log p),\qquad
+ a(p)=\tfrac12(p+2+1/p),\qquad P\ge1,\quad L=F(P).
+\]
+To see this, solve $F(p)=L-\tau$, $p\ge1$ up to the join. Set $s_\eta=a(p)/a(P)$ there and $s_\eta=2e^{L-\tau}/a(P)$ thereafter. On the first interval $\dot s_\eta=-(1+1/p)/a(P)$. On both intervals
+\[
+ -\dot s_\eta-\dot s_\eta^2/(2s_\eta)=h/a(P).
+\]
+The trial is continuously differentiable at the join. Only its form is required. Equation~(\ref{weights}) proves the replacement. We make no optimality claim.
+
+\sub{A bound without an area calibration}
+Drop the nonnegative $D$ term in the refined estimate. With $\alpha=(n-1)(H-1)/d$, a positive limit on $\delta$ still follows for $0<\alpha<1$ by taking $P$ large. For this reduced estimate the best $P>1$ solves
+\[
+ \alpha=\frac{P-1-\log P}{P-1/P},\qquad
+ \delta\ge d e^{-F(P)}[1-\alpha(1+1/P)].
+\]
+Indeed $\D a/\D L=1+1/P$. Differentiating the bound gives the stated stationarity condition. The ratio increases from zero to one since $(P^2+1)\log P>2(P-1)$, by $\log P>2(P-1)/(P+1)$. For $n=2$ this works up to $H<4$. At $H=3$ it gives $\vv\ge0.00844$ without knowing $\lambda$.
+
+\sub{A test using only equilibrium scales}
+Since $q_h\ge1$, $\delta\le d/\lambda$. Equation~(\ref{strong}) therefore implies
+\[
+ (3n-1)\lambda^2-2(n-1)H\lambda\le d.
+\]
+A violation would exclude homogeneous stability under our assumptions, even without measuring a speed.
+
+\newpage
+\section{Two shear readings and a strict area gap}\label{area}
+\tight
+Mohsenvand~\cite{camera}, Eqs.~(129)--(143), derives an area ceiling from two optimised shear experiments. He asks in the conclusion how closely stable charged states can approach it. Here is a partial answer. We prove a strictly positive gap for fixed, nondegenerate data in the class of Section~\ref{geo} with the stability and endpoint hypotheses above. We do not determine the sharp new ceiling.
+
+\sub{Using the same data}
+For $n=2$ use his shear law, known mass parameter $M=C_0/3$ and optimised work $W_*$ for unit net strain. The half-duration $Z$ gives $I=\mathcal C/(2W_*)=\int_0^Z b^2\D z$, with $\mathcal C$ his wave normalisation. The dynamic stress cost in Gravity 04 gives this same integral by a different experiment. Two arbitrary, nonoptimised pulses cannot be substituted. Use new coordinates
+\[
+ s_*=C_0 I,\quad X_*=1-e^{-s_*},\quad Y=M b^3,\quad
+ \mathcal R=Y(1)^{-2/3}.
+\]
+Here $\mathcal R$ is area relative to the scalar-free neutral reference at the same $M$. The horizontal coordinate $X_*$ generally differs from $1-f$. Write $Y'$ for $\D Y/\D X_*$. Define $D_*=1-C/C_0$, nondecreasing from zero to $1-1/H$. Then
+\[
+ f_{s_*}=-(1-D_*)f,\qquad
+ Y'=q e^{s_*} f=q\exp\left(\int_0^{s_*}D_*(u)\,\D u\right).
+\]
+In particular $Y$ is convex with unit initial slope. For $0<X_1<X_2<1$, suppose the observations admit the strict two-line fit of~\cite{camera}
+\begin{align*}
+ Z_*(X)&=X+\alpha(X-c_*)_+,\qquad \alpha>0,\quad 0<c_*<X_1,\\
+ M^{1/3}Z_i&=\int_0^{X_i}\frac{\D X}{3(1-X)Y(X)^{2/3}}
+          =\int_0^{X_i}\frac{\D X}{3(1-X)Z_*(X)^{2/3}} .
+\end{align*}
+The comparison in~\cite{camera} yields $Y(X_1)\le Z_*(X_1)$ and $Y(X_2)\ge Z_*(X_2)$. Indeed $Y-Z_*\ge0$ up to the bend and is convex after it. The first integral forces a negative value before $X_1$ unless there is agreement throughout. Any subsequent positive crossing persists, so matching the second interval forces the indicated signs. It follows that $Y'\ge A_*=1+\alpha$ from $X_2$ onwards.
+
+\newpage
+\section{Proof of the gap}\label{areagap}
+\tight
+Set $s_i=-\log(1-X_i)$, $L=s_2-s_1$, $h=1-X_2$, $g_*=L/(e^L-1)$. Write $\Delta=Y(1)-Z_*(1)$. We claim
+\begin{equation}\label{margin}
+ \boxed{\displaystyle \Delta\ge
+ \frac{\alpha c_* h}{h+2/3+(s_1-g_*)_+}>0 .}
+\end{equation}
+Let $\nu=-\D f$ be a probability measure, $p$ the conditional mean of $D_*$ for $s_*\ge s_2$ and $t=p/(1-p)$. Since $D_*$ increases weakly, (\ref{strong}) implies
+\[
+ 1-1/H\ge p\ge\int D_*\,\D\nu=1-\J/H
+       \ge\tfrac35\theta,\qquad \theta=1-\delta/(3H).
+\]
+
+\sub{The tail}
+From $Y'(X_2)\ge A_*$ and monotonicity of $q$, integration gives
+\[
+ \Delta\ge A_* h\left[\int_{s_2}^\infty\!\frac{f(s)}{f(s_2)}\,\D s-1\right]
+        \ge A_* h\,t .
+\]
+The integral is the conditional mean of $1/(1-D_*)$ on the tail. The second step is Jensen's inequality.
+
+\sub{The measured interval}
+On $s_1\le s\le s_2$ we have $D_*\le p$. The secant bound from the two signs on the preceding page and $q\le q_h$ imply
+\[
+ \frac{A_*}{q_h}\le
+ \frac{\int_{s_1}^{s_2} e^{-(1-p)s}\D s}{\int_{s_1}^{s_2} e^{-s}\D s}
+ \le (1+t)e^{(s_1-g_*)p}.
+\]
+The last step uses the tangent at $p=0$ to the concave function $\log(1-e^{-(1-p)L})$. Now $Y(1)=(1-\theta)H^2 q_h$. For $t<3/2$, $H\ge1+t$ and $\theta\le5p/3$ give
+\[
+ \frac{Y(1)}{A_*}\ge(1-2t/3)e^{(g_*-s_1)p}
+       \ge 1-[2/3+(s_1-g_*)_+]t .
+\]
+The final linear bound also holds trivially for $t\ge3/2$. Use $Z_*(1)=A_*-\alpha c_*$ and $t\le\Delta/(A_*h)$ to obtain (\ref{margin}).
+
+\newpage
+\section{Using the whole interval}\label{wholebin}
+\tight
+The endpoint proof only used the two times to compare slopes. Using the time equality once more gives a stronger computable gap. At each $X_1<x<X_2$ take the actual secant
+\[
+ a_x=\frac{Y(x)-Y(X_1)}{x-X_1},\qquad B_x=X_1 a_x-Y(X_1)\ge0 .
+\]
+Convexity gives $Y'(x)\ge a_x$. Let $s(x)=-\log(1-x)$ and set
+\[
+ l_x=s(x)-s_1,\quad g_x=\frac{l_x}{e^{l_x}-1},\quad
+ r_x=\frac{1-x}{1-x+2/3+(s_1-g_x)_+}.
+\]
+Repeat the proof of (\ref{margin}) with this secant instead of $A_*$, its intercept $-B_x$ and the tail starting at $x$. Neither step needs a time fit on the shorter interval. The result is
+\[
+ Y(1)\ge a_x-(1-r_x)B_x .
+\]
+Set $W=Y-Z_*$ on the measured interval. Substitution gives
+\[
+ \Delta\ge r_x\alpha c_*+
+   \frac{1-X_1+r_x X_1}{x-X_1} W(x) .
+\]
+The omitted term is $-[1-(1-r_x)x]W(X_1)/(x-X_1)\ge0$.
+
+\sub{Remove the unknown profile}
+Convexity of $Y\mapsto Y^{-2/3}$ and equality of the time increments imply
+\[
+ \int_{X_1}^{X_2}\frac{W(x) Z_*(x)^{-5/3}}{1-x}\,\D x\ge0.
+\]
+Thus, putting $w(x)=(x-X_1) Z_*(x)^{-5/3}/[(1-x)(1-X_1+r_x X_1)]$,
+\begin{equation}\label{weighted}
+ \boxed{\displaystyle \Delta\ge\alpha c_*
+     \frac{\int_{X_1}^{X_2} r_x w(x)\,\D x}
+          {\int_{X_1}^{X_2} w(x)\,\D x} .}
+\end{equation}
+Only two positive quadratures over the fitted straight line remain. The function $r_x$ decreases strictly since $g_x$ decreases with $x$, while $1-x$ decreases. Its weighted mean therefore improves on the endpoint value in (\ref{margin}).
+
+\newpage
+\section{What the area gap buys}\label{areaexample}
+\tight
+Let $\Delta_*$ denote the right side of (\ref{margin}). Within our hypotheses the area ratio satisfies
+\[
+ \mathcal R\le [1+\alpha(1-c_*)+\Delta_*]^{-2/3}.
+\]
+Only the calibrated pair of readings enters this bound. A sequence of stable charged branes at that same pair cannot converge to the broader geometric ceiling. This remains true even if $H$ is allowed to vary along the sequence. As the data become degenerate the gap may shrink to zero.
+
+\sub{Revisiting a published illustration}
+For the mock curve $Y=X+0.8 X^3$ in Figure 53 of~\cite{camera}, at $X_1=0.30$, $X_2=0.93$, direct integration gives dimensionless half-times $0.72494726$ and $1.52224776$. Fitting the two-line curve gives $\alpha\simeq0.588863$, $c_*\simeq0.211864$. The gap in $Y(1)$ is at least $0.01042$. The area ceiling moves from about $0.775566$ to $0.771905$. Using (\ref{weighted}) gives a gap of about $0.03164$, reducing the ceiling to $0.764589$. We have not shown that a stable charged model realises these mock readings.
+
+\sub{Examples with known exteriors}
+\code{area.py} integrates the background equations or their explicit solutions and then gives the fit just the two readings. It uses a cube-root substitution on each segment to regularise the endpoint. Here $X_1=0.3$ and $X_2=0.7$. Values are rounded to show the scale of the comparison.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Geometry & Geometric & (\ref{margin}) & (\ref{weighted}) & Actual\\
+\midrule
+Gubser--Rocha, $a=1$ &0.92475&0.92107&0.92008&0.70711\\
+Gubser--Rocha, $a=3$ &0.88339&0.87821&0.87683&0.50000\\
+Reissner--Nordstr\"om, $a=1$ &0.92211&0.91785&0.91671&0.62996\\
+Both Gravity 04 branches &0.91676&0.91247&0.91132&0.66554\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the Gubser--Rocha and Reissner--Nordstr\"om rows the parameters are defined in the following sections. The readings themselves can leave a wide range of areas. The result concerns strict separation at fixed readings, not high precision. It neither invalidates sharpness in the larger class of~\cite{camera} nor supplies a stable solution attaining the new bound. The sharp stable optimisation remains open.
+
+\newpage
+\section{One comparison curve for both limits}\label{fit}
+\tight
+The same two readings can also put a positive lower bound on the electrical contribution $\mu\rho/(Ts)$. Neither a charge measurement nor an area measurement enters the fit. Keep the strict data and hypotheses of Section~\ref{area}. On these pages write $s=-\log(1-X)$ for the optical variable, using $s_{\rm th}$ for entropy density. Put
+\[
+ K_t=1-2t/3,\quad P_t(s)=K_t-e^{-s/(1+t)},\quad
+ F_t(s)=\max\{1-e^{-s},N P_t(s)\}.
+\]
+Here $K_t$ is a number unrelated to the gauge coupling. Choose $0<t<3/2$, $N>0$ to reproduce both times, integrating $F_t^{-2/3}\D s/3$. The fit is unique. Denote it by $t_*,N_*$. We claim
+\begin{equation}\label{joint}
+ \boxed{\displaystyle \frac{\mu\rho}{T s_{\rm th}}>t_*,\qquad
+ \mathcal R < (N_*K_{t_*})^{-2/3}.}
+\end{equation}
+
+\sub{Why the fit exists}
+Write $\tau_i=M^{1/3}Z_i$ and $S(x)=\int_0^{x^{1/3}}\D u/(1-u^3)$. The strict two-line fit gives
+\[
+ 0<\frac{\tau_2-\tau_1}{S(X_2)-S(X_1)}
+   <\frac{\tau_1}{S(X_1)}<1
+\]
+because $Z_*(X)/X$ increases after the bend. For fixed $t$, $P_t$ is increasing and convex in $X$, with zero at $x_0=1-K_t^{1+t}$. Once the second term in $F_t$ overtakes $X$ it stays above. Once the crossover lies in the first interval, increasing $N$ decreases the first time continuously and strictly from $S(X_1)$ towards $S(x_0)$. Fit $N$ to $\tau_1$ until $x_0$ reaches $S^{-1}(\tau_1)<X_1$. There $N$ diverges and the second time increment tends to zero.
+
+At $t=0$ the first fit is a multiple of $X$, so the second increment is too large. It decreases strictly with $t$. Indeed, wherever $P_t>0$,
+\[
+ (\partial_s\log P_t)^{-1}=(1+t)(K_t e^{s/(1+t)}-1)
+\]
+decreases strictly with $t$ since $e^u(1-u)\le1$ for $u\ge0$. Thus the ratio of the later active curve to the earlier one increases strictly wherever both are positive. Equal first times force the later curve above the earlier one by $s_1$, and throughout the second interval. This proves existence and uniqueness.
+
+\newpage
+\section{Why neither limit can be crossed}\label{cross}
+\tight
+Write $H_*=1+t_*$, $k=1/H_*$, $p_0=1-k$, $B=N_*P_{t_*}$ and $y=Y(1)$ in the $X$ coordinate. Subscripts $s$ denote differentiation. An upward crossing of $B$ is essential if $Y$ goes below it before $s_1$. Indeed $Y\ge X$ before the fitted bend. If $Y$ never falls below $B$ by $s_1$, the first time forces equality with $B$ on the active interval. If $Y$ falls below and stays below, the second time is too long. Thus a strict inequality $Y_s<B_s$ wherever $Y=B$ would contradict the data.
+
+\sub{The electrical contribution}
+Let $m=\int D_*\D\nu$. The stability inequality on page~\pageref{areagap} gives
+\[
+ y\ge q_h H^2(1-5m/3),\qquad m\le1-1/H .
+\]
+Suppose $H\le H_*$. Set $t=H-1$. Since $D_*\le1-1/H$, $f\le e^{-s/H}$ and $Y_s=q f$. Integrating $Y_s$ on the remaining tail and using $H(1-5(1-1/H)/3)=K_t$ gives
+\[
+ Y\ge y-q_h H e^{-s/H}\ge q_h H P_t,\qquad
+ Y_s\le q_h e^{-s/H}.
+\]
+Thus $\partial_s\log Y\le\partial_s\log P_t\le\partial_s\log B$ where $B>0$. For $H<H_*$ the second comparison is strict. For $H=H_*>1$ the charge is nonzero and $D_*$ increases strictly in the interior, so $m<1-1/H$ and the first comparison is strict. Both cases contradict the times.
+
+\sub{The area}
+Suppose $y\le N_*K_{t_*}$. At each finite $s$ let $p_s$ be the conditional mean of $D_*$ on the remaining tail under $\nu$. If $p_s\ge p_0$, the strict Jensen step of Section~\ref{areagap} gives $Y_s<(1-p_s)(y-Y)$. At $Y=B$ this is at most $k(N_*K_{t_*}-B)=B_s$. Strictness holds because nonzero charge makes $D_*$ nonconstant on each tail.
+
+If $p_s<p_0$, use $m\le p_s$ and $D_*\le p_s$ before $s$. Then
+\[
+ Y_s\le\frac{y e^{-(1-p_s)s}}{H_*^2(1-5p_s/3)}
+ <\frac{N_* K_{t_*} e^{-ks}}{H_*^2(1-5p_0/3)}=B_s ,
+\]
+since $K_{t_*}=H_*^2 k(1-5p_0/3)$. This again precludes a crossing or an interval of equality, proving (\ref{joint}).
+
+\newpage
+\section{Two limits from the same readings}\label{twolimits}
+\tight
+\includegraphics[width=\linewidth]{comparison.pdf}
+\figcap{3}{A. The two fitted profiles differ even though the optimal work agrees at both specified durations. Dotted markers indicate the ends of the measured intervals. B. Successive upper bounds on relative area for the mock data in Figure 53 of~\cite{camera}. The vertical scale is expanded.}
+
+\sub{Reproduction}
+Use $V=P_t/K_t$. On the active portion of the curve the time from $s_a$ to $s_b$ is
+\[
+ (1+t)(NK_t)^{-2/3}\big[S(V(s_b))-S(V(s_a))\big].
+\]
+This follows by differentiating the primitive. In \code{area.py} we solve first for the crossover using the first time, then for $t$ using the second. We integrate again in $s$ to verify the fit. For the illustration on page~\pageref{areaexample} the crossover occurs at $X\simeq0.207274$. We find
+\[
+ t_*\simeq0.09595009,\quad N_*\simeq1.631803,\quad
+ (N_*K_{t_*})^{-2/3}\simeq0.75398145 .
+\]
+Thus a stable solution in our class matching those readings would need $\mu\rho$ greater than about $9.6\%$ of $T s_{\rm th}$. The geometric area ceiling falls by about $2.16$ percentage points. This is a test of two assumed readings, with no claim of a physical realisation.
+
+\sub{A check against exact model data}
+For the $a=1$ Gubser--Rocha example at $X_1=0.3$ and $X_2=0.7$, we get $t_*\simeq0.02539$ and an area ceiling of $0.91531$. The actual electrical ratio is $1$ and the area is $0.70711$. Both checks pass by wide margins. The data file gives all 24 model and interval combinations. Strictness excludes equality, but it does not determine the optimal bounds over the space of stable solutions.
+
+\newpage
+\section{An independent upper test}\label{upper}
+\tight
+Take $\eta=1$ out to $z=L$, then taper it smoothly to zero by $2L$, with derivative of order $1/L$~\cite{winstanley}. The second term of (\ref{form}) is $\int b^{-n}|e|^2\eta_z^2\,\D z=O(1/L)$, since the profile is regular at the horizon. The first term integrates the radial derivative in Section~\ref{identity}. As $u,w\to0$ at the boundary, the limiting necessary condition is
+\begin{equation}\label{upper1}
+ u_h+w_h\le(n-1)(H-1),\qquad
+ w_h=\frac{Q^2 b_h^{n-1}}{C_h q_h\Z_h}.
+\end{equation}
+This also implies the absence of neutral stable hair if $e_h\ne0$. The half-weight test treats interior variation even if the horizon derivative vanishes.
+
+\sub{A measurable version, given the dictionary}
+Assume $Q\ne0$ and the usual clean single-current holographic transport relation~\cite{davison,chak}
+\[
+ \sigma_{\rm reg}=\frac{b_h^{2-n}\Z_h}{A H^2}.
+\]
+Here the direct-current limit excludes the zero-frequency momentum delta function. The normalisation follows by evaluating the conserved low-frequency wave flux at the horizon, where the regular static current wave with unit source has value $C_h/C_0$. From (\ref{upper1}), dropping $u_h\ge0$,
+\begin{equation}\label{dc}
+ \boxed{\displaystyle
+      2n\vv\le(n-1)\gamma\,\frac{\mu}{\rho}\,H^2\sigma_{\rm reg} .}
+\end{equation}
+Both signs of charge give $\mu/\rho>0$. Combining (\ref{dc}) with (\ref{uniform}) gives a strictly positive necessary floor for the regular conductivity at fixed data. In some examples the elementary geometric bound $\delta\le d$, obtained from $R_x=d-g$, is much sharper.
+
+\sub{Reissner--Nordstr\"om check}
+For constant scalars at a common critical point of $U,K$, take $K=1$ and $b_h=1$. Put $a=Q^2/[2n(n-1)]$. Then $q=1$, $f=1-(1+a)b^d+a b^{2n}$, $\gamma=d-(n-1)a>0$. Here $g=w$ and $C(n-1+g)$ is constant. Equations~(\ref{strong}) and (\ref{dc}) are equalities. The trial vanishes identically, so other unstable scalar directions are still possible.
+
+\newpage
+\section{An analytic charged example}\label{gr}
+\tight
+For an independent test take the four-dimensional Gubser--Rocha solution in the source-free marginal quantisation of Chagnet, Balm and Schalm~\cite{gr}. Set their horizon radius to one and denote their positive charge parameter by $a$ (distinct from our flux $Q$). With outward radius $r_{\rm out}$ and $p=a/(r_{\rm out}+a)$, rewrite the fields as
+\begin{align*}
+ b&=\frac{p}{a(1-p)^{1/4}},\quad
+ q=\frac{4-3p}{4(1-p)^{3/4}},\quad
+ \phi=-\frac{\sqrt3}{2}\log(1-p),\\
+ x&=1-f=\left[\frac{(1+a)p}{a}\right]^3,\quad
+ c=(1+a)(1-p),\quad 0<p\le\frac{a}{1+a}.
+\end{align*}
+Here $U=-6\cosh(\phi/\sqrt3)$, $K=e^{-\phi/\sqrt3}$ and $Q^2=3a(1+a)^3$. The thermodynamic and shock data are
+\[
+ \gamma=3\sqrt{1+a},\quad H=1+a,\quad
+ \lambda=(1+a)^{1/4},\quad \J=1+a/4,\quad \vv=3/(4+a).
+\]
+Thus (\ref{strong}) requires $\vv\ge3/4-3a/16$. The excess is $3a^2/[16(4+a)]$, positive for any $a>0$.
+
+\sub{A direct stability test in the same block}
+The boundary coefficients obey $\beta=\alpha^2/(2\sqrt3)$, with $\alpha=\sqrt3 a/2$. The linear condition is $\psi_z(0)=(a/2)\psi(0)$. The tangent $e/b$ satisfies it. Moreover
+\[
+ e=\frac{2\sqrt3\,p}{4-3p},\qquad
+ C(1+g)=C_0\left(1-\frac{p^2}{(4-3p)^2}\right).
+\]
+The last function decreases strictly into the interior. Hence $e\cdot\op e=-2[C(1+g)]_b>0$. Since $e$ has no interior zeros and $e/b$ is finite and nonzero at the boundary, we may write every smooth scalar test as $e\eta$. Equation~(\ref{form}) is positive for nonzero tests, extending by closure to exclude negative spectrum. No positive spectral gap is implied.
+
+\tagline{This check uses the chosen scalar boundary condition and the homogeneous scalar block of a one-field truncation. Other fields, other boundary conditions and spatially modulated modes require separate analysis.}
+
+\newpage
+\section{How informative are the limits?}\label{limits}
+\tight
+\includegraphics[width=\linewidth]{charged-limits.pdf}
+\figcap{4}{A. Equation~(\ref{strong}) and its thermal relaxation evaluated on the analytic charged solution. Only positive values are shown. B. The refinement on a grid $1\le P\le200$ with step $0.01$, and the explicit floor (\ref{uniform}). Each point gives a necessary inequality.}
+
+At $a=5$ the exact squared speed is $1/3$. The radial integral alone gives a negative lower limit, while the explicit bound gives $0.00110$ and the refined trial gives about $0.0110$. The sign theorem survives well beyond the range in which the estimate is tight. The solution itself approaches zero speed as $H\to\infty$, so no positive universal constant could replace our dependence on state data.
+
+\sub{A partial measurement of the integral}
+For the $n=2$ inverse problem in Gravity 04, suppose the two duration costs give nodal upper enclosures $B_i^+$ for $B=C_0/C$ and $f_i^+$ for $f$. Use monotone enclosures starting at $1$. Then
+\[
+ \J\ge 1+\sum_{i=1}^N
+     \max(0,H/B_i^+-1)\,(f_{i-1}^+-f_i^+) .
+\]
+Indeed, bound $c-1$ from below in each bin by the displayed nonincreasing weight. Summation by parts then permits the cumulative $x$ values to be replaced by their lower bounds, and the remaining tail contributes nonnegatively.
+
+Combining (\ref{strong}) with the geometric upper test gives the following outward-rounded bounds for 400 samples per unit up to $z=6$ and absolute error $10^{-6}$ per input.
+\[
+ 0.44443\le \underbrace{0.621868\ldots}_{\vv\ {\rm on\ branch\ 1}}\le0.62881,\qquad
+ 0.45224\le \underbrace{0.611589\ldots}_{\vv\ {\rm on\ branch\ 2}}\le0.61855.
+\]
+The reproducible calculation is \code{cost\_floor.py} in the Gravity 04 archive. Its inputs come from numerical quadrature with exact thermodynamic calibration. These figures illustrate the inequalities with floating-point data.
+
+\newpage
+\section{A curved scalar target}\label{target}
+\tight
+The tangent test extends beyond the Euclidean scalar kinetic term. Replace the constant scalar metric by a smooth positive Riemannian metric $G_{IJ}(\phi)$, assume a regular target along the solution, and keep all scalars neutral. Use a parallel orthonormal frame along the background curve and impose the same boundary and spectral hypotheses in covariant variables. The curve need not be a geodesic.
+
+Write $D_b$ for the target covariant derivative along the profile and $\langle\, ,\,\rangle$ for its metric. The constraint variations now read
+\[
+ \delta\log(qv)=\langle e,\chi\rangle/n,\qquad
+ \ell_b=\langle e,D_b\chi\rangle/n .
+\]
+Metric compatibility gives the third constraint as before. With curvature convention $\mathcal R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}$, variation of the background scalar divergence gives
+\[
+ D_b(br D_b\chi+re\,\delta\log v)+br\,\mathcal R(\chi,\phi_b)\phi_b .
+\]
+Consequently the spatial operator becomes
+\begin{align*}
+ \op\chi={}&-D_b(br D_b\chi)-br\,\mathcal R(\chi,\phi_b)\phi_b\\
+ &+\frac{\nabla_\chi \operatorname{grad}X}{q b^{n+2}}
+    -\frac1n D_b(r e\otimes e^\flat)\,\chi .
+\end{align*}
+The index on $e^\flat$ is lowered with $G$. The last derivative acts on the tensor in parentheses. The curvature term is symmetric and vanishes for every trial parallel to $e$. Differentiating $D_b(re)=\operatorname{grad}X/(q b^{n+2})$ along the background uses the same derivative twice, so there is no curvature commutator. Thus (\ref{dilation}) holds with covariant derivatives, and the proofs of (\ref{key}), (\ref{strong}), (\ref{uniform}) and (\ref{upper1}) go through with the target norm.
+
+\sub{Where this extension stops}
+There is no restriction on the sign of sectional curvature. The argument uses positivity of the kinetic metric and trivialises the frame only on a radial interval. It does not handle gauge-covariant scalar gradients or a scalar current sourcing the Maxwell constraint. Nor does the parallel test control transverse target fluctuations. A charged solution may pass every test here and fail in a direction orthogonal to its profile.
+
+\newpage
+\section{Two checks against overinterpretation}\label{pitfalls}
+\tight
+\sub{A restricted family of time-dependent profiles}
+Take the minimally coupled Class 2 solutions of Fan and L\"u~\cite{fan}, Eqs.~(70)--(75), in four spacetime dimensions with their exponent equal to one. On a regular static brane $\phi=a b$ for a constant $a>0$. With the source-free alternate condition $\psi_z(0)=0$, there is an especially short test. In (\ref{dilation}) the unweighted $e/b=a$ is constant. Applying the differential expression to that constant fixes the entire scalar Schr\"odinger potential,
+\[
+ V(z)=-C_h b v,\qquad
+ \int_0^\infty V(z)\,\D z=-C_h b_h^2/2 .
+\]
+A constant with a long cutoff therefore has negative form. Fan and L\"u discuss marginal stability after Eq.~(82) in the context of a special ansatz with time-dependent scalar charge. Our conclusion concerns unrestricted radial profiles with the stated boundary condition. A perturbation need not stay within that ansatz. The distinction matters before comparing the statements. Their nonminimally coupled examples lie outside the theorem.
+
+\sub{A larger theory can add an unstable direction}
+The converse caution applies to Section~\ref{gr}. Consider the four-charge energy function of Anabal\'on et al.~\cite{stu}, Eq.~(3.2), in their units with radius one. For area density $\mathcal A$ and independent charges $Q_i$,
+\[
+ E=\mathcal A^{-1/2}\prod_{i=1}^4(\mathcal A^2+Q_i^2)^{1/4}.
+\]
+At $\mathcal A^2=(1+a)^3$, $Q_1=Q_2=Q_3=\sqrt{a}\,\mathcal A$ and $Q_4=0$, we have $E=\mathcal A^2$. At fixed area, vary the first three charges with zero sum. The outer product of the log-gradient drops out of the Hessian on this subspace. The two equal eigenvalues are
+\[
+ \frac{E(\mathcal A^2-Q_1^2)}{2(\mathcal A^2+Q_1^2)^2}
+   =\frac{1-a}{2(1+a)^2}.
+\]
+For $a>1$ the wider thermodynamic system thus has negative curvature in charge-imbalance directions. The one-field calculation holds the single flux fixed. It cannot detect this effect. This Hessian check alone does not calculate a growing dynamical frequency.
+
+\newpage
+\section{What was known and what to verify}
+\sub{The instability question has a history}
+Buchel constructed models of spontaneous thermal order~\cite{buchel1} and found unstable quasinormal modes in an explicit ordered phase~\cite{buchel2}. His later discussion~\cite{buchel3} treats instability as a feature of two-derivative examples. The static entropy comparison also has a direct precedent. Herzog and Stergiou~\cite{hs} derive the neutral three-dimensional boundary entropy ceiling and its strictness for nontrivial gradients. Comparing entropies alone cannot establish a local dynamical instability. Scalar--Gauss--Bonnet examples~\cite{buchel4} change the equations used here.
+
+\sub{Much of the perturbation machinery is established}
+Springer~\cite{springer} and Springer, Gale and Jeon~\cite{sgj} give gauge-invariant neutral multiscalar equations. In their notation $k_i=-e_i/2$ and Eq.~(43) of~\cite{sgj} contains the neutral operator in five bulk dimensions. G\"ursoy's single-scalar equation~\cite{gursoy} also contains the tangent reduction where the scalar is monotone. More general charged master equations appear in~\cite{jansen}. Holographic fluctuations with target curvature occur in~\cite{berg}. Scaling tests for hairy AdS solutions~\cite{park}, variational horizon cutoffs~\cite{winstanley} and shock-wave bounds~\cite{mezei,feng} have established precedents.
+
+\sub{The specific questions for independent review}
+Mohsenvand~\cite{camera} proves the neutral trial result in Eqs.~(191)--(195) for his class. The proposed extensions concern other dimensions and boundary conditions, counts of fast modes, and especially the charged stability tests and area gap. A targeted search has not settled priority. A referee can test the calculation most efficiently by checking (\ref{constraints2}) and (\ref{dilation}) independently, tracking the endpoint form in (\ref{form}), and trying to violate (\ref{weights}) on a stable charged background. The supplied solver uses the Hessian before applying the trial identity, which helps catch one class of sign error.
+
+\tagline{A static metric can satisfy every background equation and still fail as a model of a persistent state. Here the same field variation that detects that failure limits how slowly a disturbance can spread in the charged models. The result is conditional on classical dynamics. It does not derive those dynamics from entanglement.}
+
+\newpage
+\begingroup
+\renewcommand{\refname}{Research sources}
+\fontsize{9.35pt}{10.8pt}\selectfont
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.5pt}
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, v2, 15 December 2026, Sections XVIII--XXIII, conclusion and Appendix G. \arx{2612.01537v2}.
+\bibitem{fm} F. Ficek and M. Maliborski, \emph{Dynamics of nonlinear scalar field with Robin boundary condition on the Schwarzschild--Anti-de Sitter background}, Section 3. \arx{2312.02760}.
+\bibitem{blake} M. Blake, \emph{Universal Charge Diffusion and the Butterfly Effect}. \arx{1603.08510}.
+\bibitem{mezei} M. Mezei, \emph{On entanglement spreading from holography}. \arx{1612.00082}.
+\bibitem{ward} A. Ward, \emph{Two black branes, one shear response}. Gravity 04, December 2026. AI-assisted working paper. See the \href{https://www.andrewleeward.com/blog/i-solved-grand-unification-theory/}{project article and draft history}.
+\bibitem{anabalon} A. Anabal\'on, D. Astefanesei and J. Oliva, \emph{Hairy Black Hole Stability in AdS, Quantum Mechanics on the Half-Line and Holography}. \arx{1507.05520}.
+\bibitem{kw} I. R. Klebanov and E. Witten, \emph{AdS/CFT Correspondence and Symmetry Breaking}. \arx{hep-th/9905104}.
+\bibitem{witten} E. Witten, \emph{Multi-Trace Operators, Boundary Conditions, And AdS/CFT Correspondence}. \arx{hep-th/0112258}.
+\bibitem{winstanley} E. Winstanley, \emph{Instability of sphaleron black holes in asymptotically anti-de Sitter space-time}, Section 3. \arx{1604.01137}.
+\bibitem{davison} R. A. Davison, B. Gout\'eraux and S. A. Hartnoll, \emph{Incoherent transport in clean quantum critical metals}. \arx{1507.07137}.
+\bibitem{chak} S. K. Chakrabarti, S. Chakrabortty and S. Jain, \emph{Proof of universality of electrical conductivity at finite chemical potential}. \arx{1011.3499}.
+\bibitem{gr} N. Chagnet, F. Balm and K. Schalm, \emph{Quantization and variational problem of the Gubser--Rocha Einstein--Maxwell--Dilaton model}, Eqs.~(2.4), (3.17)--(3.18), case (i). \arx{2209.13951}.
+\bibitem{fan} Z.-Y. Fan and H. L\"u, \emph{Static and Dynamic Hairy Planar Black Holes}, Sections 5.1.2--5.2. \arx{1505.03557}.
+\bibitem{stu} A. Anabal\'on, S. Maurelli, M. Oyarzo and M. Trigiante, \emph{The Instability of Low-Temperature Black Holes in Gauged $\mathcal N=8$ Supergravity}. \arx{2411.09454}.
+\bibitem{buchel1} A. Buchel, \emph{Thermal order in holographic CFTs and no-hair theorem violation in black branes}. \arx{2005.07833}.
+\bibitem{buchel2} A. Buchel, \emph{The fate of the conformal order}. \arx{2011.11509}.
+\bibitem{buchel3} A. Buchel, \emph{Holographic conformal order with higher derivatives}. \arx{2312.15764}.
+\bibitem{hs} C. P. Herzog and A. Stergiou, \emph{The Free Scalar as a Thermal Envelope for Three-Dimensional CFTs}, supplement (S7)--(S10). \arx{2610.33179}.
+\bibitem{buchel4} A. Buchel, \emph{Entropically favored scalar hair on AdS black branes}. \arx{2610.38226}.
+\bibitem{springer} T. Springer, \emph{Sound Mode Hydrodynamics from Bulk Scalar Fields}. \arx{0810.4354}.
+\bibitem{sgj} T. Springer, C. Gale and S. Jeon, \emph{Bulk spectral functions in single and multi-scalar gravity duals}. \arx{1010.2760}.
+\bibitem{gursoy} U. G\"ursoy, \emph{Continuous Hawking--Page transitions in Einstein-scalar gravity}, Eq.~(5.9). \arx{1007.0500}.
+\bibitem{jansen} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein--Maxwell--scalar black holes}. \arx{1909.04049}.
+\bibitem{berg} M. Berg, M. Haack and W. M\"uck, \emph{Bulk Dynamics in Confining Gauge Theories}, Eq.~(4.38). \arx{hep-th/0507285}.
+\bibitem{park} D. H. Park, \emph{Scaling arguments and scalar hairs in asymptotically anti-de Sitter spacetime}. \href{https://doi.org/10.1088/0264-9381/25/9/095002}{Class. Quantum Grav. 25 (2008) 095002}.
+\bibitem{feng} X.-H. Feng and H. L\"u, \emph{Butterfly Velocity Bound and Reverse Isoperimetric Inequality}. \arx{1701.05204}.
+\end{thebibliography}
+\endgroup
+\end{document}

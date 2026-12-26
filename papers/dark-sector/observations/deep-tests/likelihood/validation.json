@@ -1,0 +1,16 @@
+{
+  "source_revision": "b76b6fed2a6c8c5594c6f92d5058bef10079746a",
+  "TT": {
+    "published_minus2loglike": 24.161971576104804,
+    "independent": 24.16197157610469,
+    "difference": -1.1368683772161603e-13
+  },
+  "EE": {
+    "published_minus2loglike": 407.7353922332701,
+    "independent": 407.7353922332701,
+    "difference": 0.0
+  },
+  "high_logL": -291.3348123541802,
+  "published_high_TT_logL": -101.58123068722583,
+  "high_TT_logL": -101.58123068722578
+}

@@ -1,0 +1,11 @@
+#Constraint on Gamma with current data
+#Measurement at MagLim redshifts
+#z	Gamma	Gamma_error
+0.295000	0.912445	0.165114
+0.467000	1.039699	0.169409
+0.626000	0.990042	0.198841
+0.771000	1.149852	0.269116
+
+#Constant fifth force in observed redshift range
+#Gamma	Gamma_error
+0.929702	0.140368

@@ -1,0 +1,35 @@
+{
+  "Omega_b0": 0.049,
+  "Omega_phase0": 0.265,
+  "Omega_reference_c0": 0.2652652652652653,
+  "Omega_r0": 9.2e-05,
+  "Omega_lambda_ref": 0.6856427347347347,
+  "chi0_M": 64.0,
+  "b_M": 63.936,
+  "reference_H0_kmsMpc": 67.4,
+  "alpha0": 0.00048828125,
+  "alpha_envelope": 0.0017,
+  "force_fraction_of_envelope": 0.28722426470588236,
+  "implicit_solution_max_s_error": 5.973693761873733e-14,
+  "independent_KG_Raychaudhuri": {
+    "max_rel_expansion_error": 3.1881164375135995e-12,
+    "max_abs_field_over_M_error": 6.0964566728216596e-12,
+    "max_abs_Friedmann_residual": 6.373124250558249e-12
+  },
+  "science_interval_z": [
+    0,
+    3
+  ],
+  "future_check_a": 1.1,
+  "max_force_scalar_growth_over_H": 0.02438334268503457,
+  "range_span_Mpc": [
+    411.3678654482582,
+    2238.4850808296887
+  ],
+  "mass_change_z3_to_z0": 0.0011324737503992655,
+  "field_excursion_z3_to_z0_M": 0.07247832002555299,
+  "effective_mass_over_H_minmax": [
+    1.9870399653764022,
+    2.3698271313070616
+  ]
+}

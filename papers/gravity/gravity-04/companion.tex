@@ -1,0 +1,499 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Which tests can a quantum fluid pass?},pdfauthor={Andrew Ward},pdfsubject={Stationarity, finite-duration tests, Monte Carlo estimates and graphene}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 04B}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}COMPANION TO TWO BLACK BRANES, ONE SHEAR RESPONSE\hfill GRAVITY 04B}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+Which tests can a\\quantum fluid pass?\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}Controls for a proposed gravity reconstruction,\\from stationary noise to graphene\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+{\small December 2026\enspace $\cdot$ \enspace AI-assisted working paper for independent review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+\sub{What changed}
+A proposed check in Gravity 03 connects the costs of sustaining a momentum pattern and a shear stress. We show that a classical fluid with random forcing can reproduce it exactly. The general explanation uses stationarity and conservation. A successful check of that identity gives much less evidence for a gravitational description than one might infer from its original derivation.
+
+\sub{What we can test independently}
+We study necessary conditions for a restricted neutral Einstein model and examine independent inputs from free fermions, a critical vector model and published simulations. For an effective Maxwell description we give a lower bound on how much its coupling must vary, using imaginary frequencies directly. We then revisit measured heat and electrical transport in graphene. A simple peak fit masks a failure in a separate comparison of the two conductivities.
+
+\sub{What we cannot test here}
+The measurements do not supply the two real-time cost curves in Gravity 04. No result here detects quantum gravity. An independent experiment can still expose a bad assumption long before a gravitational interpretation is justified.
+
+\tagline{\textbf{Reading guide.} The first three pages address the earlier consistency test. Sections~\ref{neutral}--\ref{mc} concern shear. Sections~\ref{conduct}--\ref{graphend} compare conductivity and laboratory data. The final calculation asks what survives at the next order in the disturbance.}
+
+\vfill
+{\footnotesize\color{ink}AI systems assisted with analysis, code, writing and internal checks. Results from published tables, approximate plot readings and synthetic calculations are identified separately. All cited data remain attributable to their original authors. This work has not undergone external peer review.\par}
+
+\newpage
+\linespread{1.12}\selectfont
+\section{A consistency test with a wider explanation}
+\tight
+For any observable $O$, set
+\[
+ \mathcal S_O(Z)=\sup_{\operatorname{supp} h\subset(-Z,Z)}
+ \frac{|\int h|^2}{2K_O(h,h)}.
+\]
+Here $K$ is the connected thermal covariance in the Bogoliubov--Kubo--Mori inner product, or ordinary covariance in the classical case. This is the least quadratic relative entropy cost of shifting the mean of $O$ by one throughout the interval, per unit area for a spatial mode. See Gravity 04 for the tangent-space qualifications and normalisations.
+
+\sub{An exact finite-sample identity}
+Take one real spatial Fourier mode, with the phase chosen so that transverse momentum $g$ and stress $T$ obey $\dot g=-k T$ at $k>0$. Observe $n$ equally spaced momenta with real positive definite stationary covariance $\Sigma_n$. Centre their times in the vector $t$ and write
+\[
+ I_n=\mathbf1^\mathsf T\Sigma_n^{-1}\mathbf1,\qquad
+ F_n=t^\mathsf T\Sigma_n^{-1}t.
+\]
+Reflection makes the constant and ramp orthogonal. The momentum cost is $S_n=I_n/2$. A unit mean shear in each intervening time bin requires a ramp of slope $-k$ and leaves the intercept free. Eliminating it gives $R_n=k^2 F_n/2$.
+
+Append one sample at spacing $2a$. For the two fixed test vectors the change of the inverse-covariance Gram matrix has rank at most one, by the Schur complement. Relative to the old origin the new time vector is the recentred vector plus $a\mathbf1$. Thus
+\[
+ \det\begin{pmatrix}
+ I_{n+1}-I_n & a I_{n+1}\\
+ a I_{n+1} & F_{n+1}-F_n+a^2 I_{n+1}
+ \end{pmatrix}=0.
+\]
+Rearrangement yields
+\begin{equation}\label{id}
+ \boxed{\left(\frac{1}{S_n}-\frac{1}{S_{n+1}}\right)(R_{n+1}-R_n)=k^2 a^2.}
+\end{equation}
+Cauchy--Schwarz on a sum of steps gives the lower bound $k^2(\Delta Z)^2$ for the product over a longer interval. No metric, gravitational field equation or quantum commutator entered the argument.
+
+\newpage
+\section{A classical fluid that passes}
+\tight
+For a continuum version on $[0,L]$, suppose the momentum covariance is the coercive operator $K_L=c\,\mathrm{Id}+\mathcal K_L$, $c>0$, with a continuous even convolution kernel. For a fixed function $h$, put $u_h=K_L^{-1}h$. Differentiating the integral equation as the endpoint moves gives
+\[
+ \frac{\D}{\D L}\langle h,K_L^{-1}j\rangle=c\,u_h(L)u_j(L).
+\]
+Indeed the extra integral at the endpoint subtracts $(h(L)-c u_h(L))u_j(L)$ from the direct term. The derivative has rank one. Recentring $t$ shifts the off-diagonal derivative by $I/2$, giving $I_L' F_L'=I^2/4$. With $L=2Z$,
+\[
+ -\partial_Z(1/S_k)\,\partial_Z R_k=k^2 .
+\]
+For distributional kernels a separate limit argument is required. Nor does this justify the interchange of $k\to0$, static projection and optimisation.
+
+\sub{Independent example}
+Consider the classical Maxwell--Cattaneo equations
+\[
+ \dot g=-kT,\qquad \tau\dot T=D k g-T+\xi,\qquad D=\eta/\chi,
+ \quad\langle\xi(t)\xi(s)\rangle=2\eta\delta(t-s)/\beta .
+\]
+Positive $\tau,\chi,\eta$ give stationary variances $\chi/\beta,\eta/(\beta\tau)$ with zero cross term. The cost of a mean path is the initial Gaussian cost plus $\beta/(4\eta)$ times the integrated square of the required forcing. For $g=1$, $T=0$. For $T=-1$, $g=a+kt$ and minimising gives $a=0$ on the centred interval. Hence
+\[
+ S_k=\frac{\beta}{2\chi}(1+Dk^2 Z),\qquad
+ R_k=\frac{\beta}{2\eta}\left(\tau+Z+Dk^2 Z^2+\frac{D^2k^4 Z^3}{3}\right).
+\]
+Direct differentiation gives precisely the same product. \code{control.py} also checks (\ref{id}) using the stationary covariance alone at three wave numbers and six resolutions.
+
+\tagline{This corrects the interpretation of the crossed shear test in Gravity 03. The conditional geometric derivation still stands. What fails is the inference from this agreement alone to a gravitational mechanism.}
+
+\newpage
+\section{A more restrictive neutral test}\label{neutral}
+\tight
+Assume a neutral planar Einstein exterior in four dimensions with canonical radial scalars and a decoupled tensor response. In the notation of Gravity 04,
+\[
+ \D s^2=b^{-2}[f(-\D t^2+\D z^2)+\D x^2+\D y^2],\qquad
+ q=b'/f,\quad q(0)=1,\quad q'\ge0 .
+\]
+Write $A=16\pi G_4$, $\gamma=4\pi T$, $\beta=1/T$, $w=Ts$, and take the dynamic uniform shear cost $\cR=\mathcal S^d_{T_{xy}}$. With $u=\gamma Z$, set
+\[
+ r=\frac{2w\cR}{\beta},\quad X=1-e^{-r},\quad
+ Y=(\D r/\D u)^{3/2}=(b/b_h)^3,\quad \lambda=\frac3{\gamma b_h}.
+\]
+Mohsenvand~\cite{camera}, Eqs.~(131), (136)--(139), gives the same area integral and convexity structure from least shear work. The neutral equations are $f=e^{-r}$ and $Aw=\gamma/b_h^2$. Thus $Y_X=\lambda q$ increases weakly. Convexity with endpoints $(0,0),(1,1)$ gives
+\[
+ 0<\lambda\le1,\qquad \lambda X\le Y\le X .
+\]
+Normalise the stress two-point coefficient by $A=48/(\pi^2 C_T)$, equivalently the vacuum commutator weight is $\omega^3/(\pi A)$ at positive frequency. Then
+\begin{equation}\label{xi}
+ \boxed{\quad\xi=\lambda^2=\frac{9Aw}{\gamma^3}
+       =\frac{w}{(4\pi^5/27) C_T T^3}\le1.\quad}
+\end{equation}
+Kovtun and Ritz~\cite{kovtun} give the Einstein ratio. Herzog and Stergiou~\cite{herzog} already prove this ceiling and its strictness for nonconstant scalars in the source-free case, Eqs.~(S7)--(S10).
+
+\sub{A finite-duration consequence}
+Define $G(r)=\int_0^r(1-e^{-v})^{-2/3}\,\D v$. Then
+\begin{equation}\label{range}
+ \xi^{1/3}\le\frac{\D G(r(u))}{\D u}=(Y/X)^{2/3}\le1 .
+\end{equation}
+The middle term is nondecreasing because $Y$ is convex through zero. Thus $G(r(u))$ must be convex, with every secant slope between the two bounds. This checks the whole curve. A single test with $G(r)>u$ is enough for rejection under the assumptions.
+
+\newpage
+\section{A free fermion fails the duration test}
+\tight
+Mohsenvand~\cite{camera} already shows that a free Dirac field passes the mass comparison and fails a three-frequency shear test. Here we use duration costs. At zero chemical potential and unit speed a massless two-component field gives
+\[
+ A=256,\qquad w=\frac{9\zeta(3)}{4\pi}T^3,\qquad
+ \xi=\frac{81\zeta(3)}{\pi^4}=0.999564\ldots .
+\]
+It nearly saturates (\ref{xi}). The collisionless shear response offers a sharper distinction. With the Hamiltonian $\boldsymbol\sigma\cdot\mathbf p$ the shear vertex is $(p_x\sigma_y+p_y\sigma_x)/2$. The angular mean of its squared interband matrix element is $p^2/8$. Integrating $p\,\D p/(2\pi)$ at $\omega=2p$ and including pair blocking gives
+\[
+ \BS_d(\omega)=\frac{\omega^3}{\pi A}\tanh\frac{\omega}{4T}.
+\]
+The diagonal occupation variance instead gives $\beta D=3\varepsilon/8$, with energy density $\varepsilon=2w/3$. We remove this exactly static term. \code{shorttime.py} reproduces the vertex, normalisation and thermal integrals. For related graphene stress calculations see~\cite{link}.
+
+\sub{A rejection without fitting a spectrum}
+The dynamic weight never exceeds the vacuum weight. The parabolic test $h=3(1-t^2/Z^2)/(4Z)$ inside the window and zero outside has integral one. It is in the zero-boundary Sobolev closure of the smooth tests. The vacuum covariance is $2\int|h'|^2/(\beta A)=3/(\beta A Z^3)$. Hence
+\[
+ \cR\ge\beta A Z^3/6,\qquad r\ge r_0=AwZ^3/3=\xi u^3/27 .
+\]
+For $0<v<1$, $1/(1-e^{-v})\ge1/v+1/2$ and $(1+v/2)^{2/3}\ge1+v/4$. At $u=1$ this proves
+\[
+ G(r)\ge G(r_0)\ge \xi^{1/3}(1+\xi/432)>1.002 .
+\]
+This contradicts (\ref{range}). A free fermion is not expected to have the assumed two-derivative Einstein description. It is valuable precisely because the thermodynamic number alone looks deceptively close. The dynamical comparison concerns the specified static projection and the strict collisionless limit.
+
+\newpage
+\section{A short-window shear moment}
+\tight
+Suppose the vacuum-subtracted moment
+\[
+ I=2\int_0^\infty\frac{\BS(\omega)-\omega^3/(\pi A)}{\omega}\,\D\omega
+\]
+is absolutely convergent after removing any exactly static atom. Then
+\begin{equation}\label{moment}
+ \frac{\beta}{2\cR(Z)}=\frac{3}{AZ^3}+I+o(1),\qquad Z\downarrow0 .
+\end{equation}
+To see this write $h(t)=g(t/Z)/Z$ with $\int g=1$ and $g(\pm1)=0$. The vacuum term is $2\|g'\|_2^2/(AZ^3)$, minimised by the parabola. The subtracted term is bounded in absolute value by a constant times $\|g\|_1^2\le c\|g'\|_2^2$. Comparing with the parabola bounds $\|g'\|_2$ uniformly along near minimisers. Their Fourier transforms at $\omega Z$ tend to one pointwise, with a common bound. Dominated convergence gives the same correction for the trial and near-minimising sequences, proving (\ref{moment}).
+
+\sub{Where three-point data can enter}
+In a parity-even three-dimensional conformal field theory with the subtractions and operator content of the shear sum rule~\cite{sum}, no extra thermal contributions from low-dimension operators and no static atom, that rule gives
+\[
+ I/\varepsilon=3/8+t_4/32 .
+\]
+Here $t_4$ is the stress three-point parameter in the convention of Eq.~(4.3) of~\cite{sum}. Using $r_0=AwZ^3/3$ and $G(r)=3r^{1/3}(1+r/12+O(r^2))$ gives
+\[
+ \frac{G(r)}{\xi^{1/3}u}=1-\frac{t_4}{144}r_0+o(r_0).
+\]
+The lower bound in (\ref{range}) requires $t_4\le0$ under those hypotheses. At $\xi=1$ the two bounds coincide and give $t_4=0$. The hypotheses are essential. In the collisionless fermion calculation $I/\varepsilon=-1/8$ for the dynamic part. Restoring $\beta D/\varepsilon=3/8$ gives $1/4$ for the full moment. The Einstein brane calculation gives $3/8$. The numerical check uses a horizon series and nested even Legendre trials, with the leading vacuum divergence integrated analytically.
+
+\newpage
+\section{The interacting vector model}
+\tight
+As a further control, consider the critical $O(N)$ model at leading large $N$~\cite{rom}. Work per real component, at $T=1$. The saddle has thermal mass $m=2\operatorname{arsinh}(1/2)$ and
+\[
+ w=\frac{6\zeta(3)}{5\pi},\qquad C_T=\frac{3}{32\pi^2},
+ \qquad \xi=\frac{72w}{\pi^3}=1.0662\ldots .
+\]
+This already violates (\ref{xi}). One can also test a specific duration without resolving the line shape of its low-frequency peak.
+
+\sub{A bound that allows a broadened peak}
+The pair spectrum divided by its vacuum value is zero below $2m$ and
+\[
+ (1-4m^2/\omega^2)^2\coth(\omega/4)
+\]
+above threshold. This ratio is at most one. Write $E=\omega/2$. Below $\sqrt2m$ use $(1-m^2/E^2)^2\le1/4<\tanh(m/2)$. Above it use $1-(1-m^2/E^2)^2\ge3m^2/(2E^2)>2/(e^E+1)$.
+
+The static variance is
+\[
+ D=\frac{1}{16\pi}\int_m^\infty\frac{(E^2-m^2)^2}{E}
+                  n_B(E)[1+n_B(E)]\,\D E\le5w/16
+\]
+by setting the mass to zero in this positive integral. Keep this atom or spread the same total weight over an arbitrary positive peak. The parabolic trial still has $|\widehat h|\le1$. It follows that with the full cost used in $r$,
+\[
+ \left.\frac{G(r)}u\right|_{u=1}\ge
+ \left(\frac{\xi}{1+(D/w)\xi/27}\right)^{1/3}>1.017 .
+\]
+Removing the atom increases the cost and preserves this rejection. \code{vector.py} obtains about $1.0301$ for the dynamic trial optimum and $1.0270$ for the full one. A Lorentzian of half-width $0.05T$ gives $1.0270$ at this precision. This last shape is a numerical stress test. A controlled finite-$N$ calculation would also change the rest of the spectrum. The mass-dependent high-frequency correction precludes direct use of the preceding absolute-moment argument.
+
+\newpage
+\section{What published numbers say}\label{mc}
+\tight
+For a periodic critical slab, write the excess dimensionless free energy per unit area as $\Delta/L^2$. Taking $L=1/T$ as Euclidean time gives free-energy density $\Delta T^3$, so $w/T^3=-3\Delta$. With $\rho_T=C_T/[3N/(32\pi^2)]$,
+\[
+ \xi=\frac{216(-\Delta/N)}{\pi^3\rho_T}.
+\]
+We use Table II of Bulgarelli et al.~\cite{slab} and independent stress normalisations~\cite{ising,o2,o3}. Herzog and Stergiou already tabulate the corresponding Monte Carlo entropy ratios~\cite{herzog}. We reproduce those and vary the input method. The thermal bootstrap column uses the thermal bootstrap amplitudes as reported in the slab paper, including its qualification about private communication~\cite{barrat}.
+
+\begin{center}\small
+\begin{tabular}{lccr}
+\toprule
+Model & $\xi$ from simulation & $\xi$ from thermal bootstrap & $\rho_T$\\
+\midrule
+Ising & 1.1268 & 1.0488 & 0.94654\\
+$O(2)$ & 1.1215 & 1.0108 & 0.94420\\
+$O(3)$ & 1.1100 & 0.9662 & 0.94452\\
+\bottomrule
+\end{tabular}
+\end{center}
+\includegraphics[width=\linewidth]{neutral.pdf}
+\figcap{1}{A. Moving both inputs over their quoted ranges gives the bars, without a probabilistic interpretation. B. A different calculation on a synthetic neutral brane, detailed on the next page.}
+
+The simulation inputs all lie above one. The thermal bootstrap ranges for $O(2)$ and $O(3)$ include one. The method spread exceeds some of the nominal error ranges, so we assign no significance level. We used published estimates, not raw Monte Carlo histories. Different theories can readily fail this restricted model. None of these numbers by itself rules out a more general gravitational dual.
+
+\newpage
+\section{A neutral speed bound from two durations}
+\tight
+For a neutral geometry let $m=Y_X(1)=3/(4v_B^2)$. Convexity implies
+\[
+ Y\ge\max\{\lambda X,1-m(1-X)\}.
+\]
+The lower bounds come from the initial and final tangents. Thus for two observations $r_1<r_2$,
+\[
+ G(r_2)-G(r_1)\le\Delta u\le
+ \int_{r_1}^{r_2}\max\{\lambda(1-e^{-v}),1-m e^{-v}\}^{-2/3}\,\D v .
+\]
+The upper integral increases weakly in $m$. Its smallest compatible $m\ge1$ gives an upper bound on the squared speed. Widen the interval in $r$ for a conservative bound with input errors. An interval can also be inconsistent with the model.
+
+\sub{A resolution trade-off}
+In \code{speed.py}, $b_h=1$, $q=1+b^2/2$ and the boundary condition $f(1)=0$ in the $b$ coordinate fixes $\gamma=[\int_0^1 b^2/q\,\D b]^{-1}$. The true $v_B^2$ is $0.64310213$. With exact inputs a unit interval starting at $u=1$ gives a cap of $0.73671$ and one starting at $u=18$ gives about $0.64310215$. At absolute error $10^{-6}$ on each input, the best tested start is $u=8$, giving $0.64388$ after rounding up. Figure~1B shows the effect of the error floor.
+
+\sub{A finite prefix cannot determine the asymptote}
+For a separate family put $\lambda=0.75$ and
+\[
+ Y(X)=\lambda X+0.1 X^{5/3}+0.15 P_n(X),\quad
+ P_n=\begin{cases}
+  0,&X\le0.75,\\
+  \exp[n(1-1/t)],& t=4X-3>0 .
+ \end{cases}
+\]
+For $n\ge2$, $P_n''\ge0$. Integrating $\D u/\D X=[(1-X)Y^{2/3}]^{-1}$ fixes the same prefix up to $u\simeq4.4072$. Yet $v_B$ falls from $0.5953$ to $0.1381$ as $n$ changes from 2 to 64. \code{twins.py} reconstructs the radial scalar and checks its equations. These examples allow different potentials beyond the common prefix. They illustrate the information loss in a fixed initial window without assuming stability.
+
+\newpage
+\section{What imaginary frequencies can test}\label{conduct}
+\tight
+A simulation may provide current response at imaginary frequencies without giving the real-time kernel. At zero density in two spatial dimensions a two-derivative Maxwell field with positive bounded coupling $\Z(z)$ obeys
+\[
+ (\Z A')'=p^2\Z A,\quad p=2\pi n T>0,\quad A(0)=1,\quad A(\infty)=0 .
+\]
+Here $p$ labels Euclidean frequency, not the current cost of Gravity 04. Absorb one common positive normalisation into the conductivity and remove source contact terms. In optical coordinates $x=pz$ gives
+\[
+ \sigma(p)=-\Z(0)A'(0)/p
+  =\min_{a(0)=1,\,a(\infty)=0}\int_0^\infty
+                    \Z(x/p)(a_x^2+a^2)\,\D x .
+\]
+For constant $\Z$ the minimiser is $e^{-x}$ and $\sigma$ is constant, the familiar self-dual case~\cite{duality}. Other interactions can also break this prediction~\cite{myers}. Suppose $\Z$ is smooth and bounded away from zero. For $p_i<p_j$, comparing the two minima gives
+\[
+ \frac{\sigma_i}{\sigma_j}\le\sup_z\frac{\Z(z)}{\Z(zp_i/p_j)}
+ \le \min\left[\frac{\sup\Z}{\inf\Z},(p_j/p_i)^m\right],
+ \qquad m=\sup_z s(z),\quad s=\frac{\D\ln\Z}{\D\ln z}.
+\]
+Thus two unequal frequencies can force a minimum coupling contrast without assuming monotonicity.
+
+\sub{A stronger test from three frequencies}
+Let $L=\sup|s|<\infty$, $B=-\Z A'/p$ and $w_p=p(\Z A^2+B^2/\Z)/\sigma$. Its integral in $z$ is one. Differentiating the minimum at fixed $x$ gives $\rho=\D\ln\sigma/\D\ln p=-\int s w_p\,\D z$. At fixed $z$ the derivative instead gives the difference between the two positive energy fractions, hence $|\rho|\le\min(1,L)$.
+
+Both $A$ and $B/\sigma$ decrease pointwise as $p$ increases, by the maximum principle applied to the original problem and its dual with coupling $1/\Z$. For $h\ge\min(1,L)$, both $p^{-h}\sigma$ and $p^{-h}/\sigma$ decrease. Expressing the two terms of $w_p$ using $A$ and $B/\sigma$ therefore makes $w_p/p^{1+h}$ nonincreasing.
+
+\newpage
+\section{Seven conductivity estimates}
+\tight
+Since $m-s\ge0$, its integral against $w_p/p^{1+h}$ decreases. Equivalently $(m+\rho)/p^{1+h}$ decreases, so $\ln\sigma+m\ln p$ is concave as a function of $p^{1+h}$. For $i<j<k$, put $x_n=n^{1+h}$ and
+\[
+ D_h[F]=\frac{F_j-F_i}{x_j-x_i}-\frac{F_k-F_j}{x_k-x_j},
+ \qquad E_h=-\frac{D_h[\ln\sigma]}{D_h[\ln n]} .
+\]
+The denominator is positive. We have $m\ge E_1$ and, for any fixed $h>0$, $L\ge\min(h,E_h)$. For the latter, either $L>h$ already or the concavity argument applies.
+
+\sub{An independent input}
+Katz et al.~\cite{katz} plot extrapolated quantum Monte Carlo conductivities for the $O(2)$ critical point, based on~\cite{villain}. We digitised the open red symbols for the first seven Matsubara frequencies in their Figure~1. These are numerical estimates, distinct from laboratory measurements.
+
+\begin{center}\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+$n$ &1&2&3&4&5&6&7\\
+\midrule
+$2\pi\sigma/\sigma_Q$ & .4033 & .3777 & .3700 & .3668 & .3649 & .3639 & .3632\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first and last readings give a minimum coupling ratio of about $1.111$. The first two give $m\gtrsim0.0949$. The first three strengthen this to $m\gtrsim0.1189$, and $h=0.15$ yields $L\gtrsim0.1472$.
+
+\sub{How much precision should we trust?}
+Moving each reading adversely by $0.001$ leaves a contrast bound of about $1.105$, a signed slope bound of $0.100$ and an absolute slope bound of $0.118$ (using indices $1,2,4$ for the last). These are sensitivity checks. The shifts exceed a marker radius, but do not model shared extrapolation uncertainties. The authors' rounded fit differs from the first reading by roughly $0.0012$. No continuation to real time was used.
+
+\tagline{The reported variation is incompatible with an exactly constant coupling under these assumptions. It neither fixes a unique radial profile nor identifies the gravitational description as the cause of the variation.}
+
+\newpage
+\section{Graphene offers a different kind of check}
+\tight
+A heated graphene sheet can carry heat and charge very differently near charge neutrality. The measurements of Crossno et al.~\cite{crossno} are real material data. A spatially homogeneous, translation-invariant quantum system with a conserved momentum pole would be a poor literal description of a disordered sample. The useful question is narrower. If a simple fluid fit looks successful, does it also get the separate channels right?
+
+\sub{One fit, one further prediction}
+At 60 K, take the plotted Lorenz ratio $\mathcal L=\kappa/(\sigma T)$ normalised by $L_0=\pi^2 k_B^2/(3e^2)$. The simple constant-parameter form used in~\cite{crossno,lucas} gives
+\[
+ \frac{\mathcal L(n)}{L_0}=\frac{R_0}{[1+(n/n_0)^2]^2},\qquad
+ \mathcal H=\pi k_BT n_0\sqrt{R_0/3}.
+\]
+The second equation follows by multiplying the amplitude by the squared width in the original formulas. Under the same density-independent coefficients at any fixed temperature, Eq.~(2) of~\cite{lucas} also requires
+\[
+ \frac{\sigma(n)\kappa(n)}{\sigma(0)\kappa(0)}=1.
+\]
+This eliminates both the peak height and the width. The second check below uses 75 K throughout, without carrying a fitted 60 K parameter across temperatures.
+
+\includegraphics[width=\linewidth]{graphene-check.pdf}
+\figcap{2}{A. Selected visible 60 K marker centres from Crossno et al., Figure 3C, with our unweighted refits. B. Approximate readings of the red measurements in Lucas et al., Figure 1. Bars move the vertical coordinates adversely by five pixels. The central ratio is one by definition. This is one experimental programme at two temperatures. The bars represent a digitisation sensitivity exercise.}
+
+\newpage
+\section{The apparent enthalpy is fragile}\label{graphend}
+\tight
+\code{graphene.py} fits 20 blue S1 and 19 red S2 marker centres. These are manual readings of visible points with overlap and occlusion. We used equal weights and fixed the centre to the plotted neutrality point. We did not fit the dashed curves or reproduce the original multi-temperature analysis.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Sample & $R_0$ & $n_0$ ($\mu$m$^{-2}$) & $\mathcal H$ (eV/$\mu$m$^2$) & Separate sides\\
+\midrule
+S1 &17.76&68.55&2.709&2.457, 3.115\\
+S2 &7.69&89.93&2.338&2.279, 2.407\\
+\bottomrule
+\end{tabular}
+\end{center}
+Our S1 value lies about 18\% above even the top of the authors' reported clean-sample range of 1.1--2.3 eV/$\mu$m$^2$. Moving the selected markers inward or outward by one original pixel in density, with adverse vertical shifts, gives 2.50--2.92 for S1. The side dependence and the mismatch with the primary analysis are reasons to avoid interpreting our fit as an accurate equation of state.
+
+For scale only, take four free Dirac species, $C_T=4\times3/(16\pi^2)$ and $v_F=10^6$ m/s. Restoring the factor $(k_BT)^3/(\hbar v_F)^2$ in (\ref{xi}) gives a reference ceiling of $1.09913$ eV/$\mu$m$^2$, compared with $1.09865$ for free fermions. None of the fit assumptions establishes that this clean reference applies to the devices.
+
+\sub{A result less sensitive to the peak fit}
+Reading the two 75 K panels at $n=-100,+100$ per $\mu$m$^2$ gives normalised products near $0.54,0.56$. At $-150,+150$ they are roughly $0.37,0.32$. Even the adverse five-pixel stress test leaves both first ratios at or below about $0.80$. This exercise does not propagate the experimental uncertainties or determine their correlations.
+
+The authors already highlight the different density dependence of electrical and thermal transport and discuss inhomogeneity~\cite{crossno,lucas}. The product tests the constant-coefficient approximation. The inhomogeneous model need not give one. Inferring a gravitational scale from the peak while ignoring the failed joint prediction would overstate what the observations support.
+
+\newpage
+\section{A nonlinear question we can answer}
+\tight
+Quadratic costs alone hide interactions. There is one controlled way to access a particular third derivative. For a fixed Hamiltonian $\mathsf H$ take $\sigma_\beta=e^{-\beta\mathsf H}/Z_\beta$ and a collection of odd probes under an exact parity symmetry of the thermal state. Hold their definitions, times and means $y$ fixed. Let $I_\beta(y)$ be the minimum relative entropy and $\rho_y$ the minimiser. In a faithful finite system with nonsingular response on the independent constraints, the envelope theorem gives
+\[
+ \partial_\beta I_\beta(y)
+   =\operatorname{Tr}[(\rho_y-\sigma_\beta)\mathsf H].
+\]
+Indeed only the reference Gibbs state has explicit $\beta$ dependence in the minimisation. For parity-odd probes $I_\beta=M_\beta+O(|y|^4)$, where $M_\beta=\tfrac12 y^\mathsf T K_\beta^{-1}y$. The induced energy starts at $\partial_\beta M_\beta$.
+
+\sub{Constrain energy too}
+Write $J_\beta(y,e)$ for the additional constraint of a mean energy shift $e$, and $C=\operatorname{Var}_\beta\mathsf H$. Parity sets the energy--probe covariance to zero. At the free optimum the first derivative in $e$ vanishes and the second is $1/C+O(|y|^2)$. Hence for $e=O(|y|^2)$,
+\[
+ J_\beta(y,e)-I_\beta(y)
+  =\frac{(e-\partial_\beta M_\beta(y))^2}{2C}+O(|y|^6).
+\]
+This fixes the mixed cubic $-e\,\partial_\beta M_\beta/C$ and the leading quartic penalty at $e=0$. The insertion is the total energy. It does not determine an arbitrary stress three-point function.
+
+\sub{An independent calculation}
+\code{cubic.py} uses two interacting spins with $\beta=0.8$, one odd observable at times 0 and 1.2, and a further even probe. It solves the constrained matrix exponential, including a case where the even observable does not commute with $\mathsf H$. For the energy case with $y=(a,a)$, the predicted induced coefficient is $0.802433$ and the direct value at $a=0.0025$ is $0.802436$. The predicted quartic coefficient is $0.331194$, compared with $0.331198$ directly. Errors fall by about a factor of four under each amplitude halving.
+
+\newpage
+\section{How much energy can the record induce?}
+\tight
+On a neutral self-similar branch with $w\propto T^3$, suppose that the cost and its temperature derivative are attained in the same branch, with no varying sources and no static subtraction changing the constraints. Then $\cR=\beta r(u)/(2w)$ with $u=4\pi Z/\beta$. At fixed physical duration, the quadratic induced energy coefficient $E_2$ obeys
+\[
+ \frac{\beta E_2}{\cR}=4-\frac{uY^{2/3}}{r}.
+\]
+Using convexity of $G(r(u))$ gives $uY^{2/3}\ge G(r)X^{2/3}>r$ and an upper bound below 3. The lower bound depends on $\lambda$. Let $a\ge\sqrt3$ solve $a^3-3a=2(1-\lambda)/\lambda$. Then
+\begin{equation}\label{en}
+ 4-a^2\le\frac{\beta E_2}{\cR}\le4-\frac{G(r)X^{2/3}}{r}.
+\end{equation}
+
+\sub{Proof of the lower bound}
+Fix $x=X$ and $y=Y(x)$. On $[0,x]$ the least allowed profile in the convex closure is the maximum of $\lambda t$ and the line through $(x,y)$ and $(1,1)$. This maximises $u$ by pointwise comparison. Call their intersection $w_0$. With $p=Y(t)$ the ratio $uy^{2/3}/r$ is an average of $(y/p)^{2/3}$ with measure $\D p/(\lambda-p)$ up to $\lambda w_0$ and $\D p/(1-p)$ thereafter. Put $h=\lambda w_0/y$. Geometric expansion gives a convex combination over $n\ge1$ of
+\[
+ E_n=\frac{n}{n-2/3}
+ \frac{1+(\lambda^{-n}-1)h^{n-2/3}}{1+(\lambda^{-n}-1)h^n}.
+\]
+For $E_n\le a^2$ the worst $h$ maximises $h^{n-2/3}[n-(n-2/3)a^2 h^{2/3}]$ at $h=a^{-3}$. The condition becomes
+\[
+ \lambda^{-n}\le1+a^{3n}[(3n/2)(1-a^{-2})-1].
+\]
+At $n=1$ this is the defining cubic. For $n\ge2$ use $\lambda^{-1}\le a^3$ and the bracket is at least $n-1$. At $\lambda=1$ the unique profile is $Y=X$, giving the result directly. \code{energy.py} checks the bounds on several profile families.
+
+\newpage
+\section{Where the evidence stops}
+The energy bound is a consequence of the shape restrictions and scaling. It does not assert that a quantum field theory realises each shape. In particular, introducing a fixed dimensionful scalar source generally spoils the scaling assumption. For a scale-invariant source-free branch, $P=Ts/3$. If the scalar-free solution is allowed it has higher pressure than any branch with $\xi<1$ at the same temperature. Under the domain assumptions of Gravity 05, a varying neutral profile also has a growing mode. Our shape tests then describe static backgrounds only. A negative lower bound in (\ref{en}) does not by itself demonstrate cooling.
+
+\sub{Which observations are genuinely independent?}
+\textbf{The classical control} retains stationarity and the conservation law but changes the dynamics. It tells us which cost identities are too general to distinguish gravity.
+
+\textbf{The independently specified quantum models} test necessary conditions. Near equality of a thermodynamic ratio can coexist with a rigorous failure of the time-dependent condition. An error bar on an input parameter and an uncertainty in which model to use are different things.
+
+\textbf{The conductivity calculations} use published numerical values in imaginary time and measurements of material transport at zero frequency. The first can bound variation in a model coupling. If the neutral scalar must be constant by stability, so is $\Z(\phi)$ and that simple model fails the frequency test. The second exposes a failure of a simple approximation to disorder. Neither supplies a measured time-dependent shear spectrum for the same system.
+
+\sub{An experiment worth doing}
+Choose a single microscopic system and specify its temperature, density, translation breaking and operator normalisations. First check whether the observed static weights can be separated. Before fitting a metric, measure the two covariances at several time separations and report their joint uncertainty. Independently estimate a spreading observable with a definition appropriate to that system. Only then compare it with the permitted range inferred from the retained record. A failure of that prediction would be meaningful even if the two input curves were fitted perfectly.
+
+\tagline{The most informative check in this companion was the one the theory appeared to pass. Finding a non-gravitational system that passes it too changed what we could honestly infer.}
+
+\vfill
+{\small\color{ink}The shared Gravity 04 archive contains the numerical inputs, test programs and figure sources. The readme records the exact plot-reading procedures, the adopted constants and the differences between laboratory data, simulated data and synthetic reconstructions.\par}
+
+\newpage
+\begingroup
+\renewcommand{\refname}{Research and data sources}
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, version 2, 15 December 2026, Sections XVIII--XXIII. \arx{2612.01537v2}.
+\bibitem{kovtun} P. Kovtun and A. Ritz, \emph{Black holes and universality classes of critical points}. \arx{0801.2785}.
+\bibitem{herzog} C. P. Herzog and A. Stergiou, \emph{The Free Scalar as a Thermal Envelope for Three-Dimensional CFTs}, Table 1, Eq.~(37) and supplement (S7)--(S10). \arx{2610.33179}.
+\bibitem{link} J. M. Link, D. E. Sheehy, B. N. Narozhny and J. Schmalian, \emph{Elastic response of the electron fluid in intrinsic graphene: The collisionless regime}. \arx{1808.04658}.
+\bibitem{sum} S. Dutta Chowdhury, J. R. David and S. Prakash, \emph{Spectral sum rules for conformal field theories in arbitrary dimensions}, Eqs.~(4.3), (4.10)--(4.12). \arx{1612.00609}.
+\bibitem{rom} P. Romatschke, \emph{Finite temperature CFT results for all couplings: $O(N)$ model in $2+1$ dimensions}, especially Eq.~(17). \arx{1904.09995}.
+\bibitem{slab} A. Bulgarelli, M. Caselle, A. Nada and M. Panero, \emph{Casimir effect in critical $O(N)$ models from non-equilibrium Monte Carlo simulations}, Phys. Rev. E 112, 064126, Table II. \arx{2505.20403}.
+\bibitem{ising} C.-H. Chang et al., \emph{Bootstrapping the 3d Ising Stress Tensor}, Table 1. \arx{2411.15300}.
+\bibitem{o2} M. Reehorst, E. Trevisani and A. Vichi, \emph{Mixed Scalar-Current bootstrap in three dimensions}, Eq.~(4). \arx{1911.05747}.
+\bibitem{o3} S. M. Chester et al., \emph{Bootstrapping Heisenberg Magnets and their Cubic Instability}, Eq.~(25). \arx{2011.14647}.
+\bibitem{barrat} J. Barrat, E. Marchetto, A. Miscioscia and E. Pomoni, \emph{The thermal bootstrap for the critical $O(N)$ model}. \arx{2411.00978}.
+\bibitem{duality} C. P. Herzog, P. Kovtun, S. Sachdev and D. T. Son, \emph{Quantum critical transport, duality, and M-theory}. \arx{hep-th/0701036}.
+\bibitem{myers} R. C. Myers, S. Sachdev and A. Singh, \emph{Holographic Quantum Critical Transport without Self-Duality}. \arx{1010.0443}.
+\bibitem{katz} E. Katz, S. Sachdev, E. S. S{\o}rensen and W. Witczak-Krempa, \emph{Conformal field theories at non-zero temperature: operator product expansions, Monte Carlo, and holography}, Figure~1, p.~12. \arx{1409.3841}.
+\bibitem{villain} W. Witczak-Krempa, E. S. S{\o}rensen and S. Sachdev, \emph{The dynamics of quantum criticality via Quantum Monte Carlo and holography}. \arx{1309.2941}.
+\bibitem{crossno} J. Crossno et al., \emph{Observation of the Dirac fluid and the breakdown of the Wiedemann-Franz law in graphene}, Figure~3C, Eqs.~(2)--(3). \arx{1509.04713}.
+\bibitem{lucas} A. Lucas, J. Crossno, K. C. Fong, P. Kim and S. Sachdev, \emph{Transport in inhomogeneous quantum critical fluids and in the Dirac fluid in graphene}, Figure~1, Eqs.~(2)--(4). \arx{1510.01738}.
+\end{thebibliography}
+\endgroup
+\end{document}

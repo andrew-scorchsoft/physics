@@ -1,0 +1,38 @@
+[
+  {
+    "coupled": true,
+    "thermal": false,
+    "conditional_half_Mpcinv": 201.05836310524538,
+    "preloaded_Hu_half_Mpcinv": 35.489183655364116,
+    "at_Hu_half_conditional_P": 0.9993702445654544,
+    "cold_amplitude_over_CAMB_final_k1": 0.9931113343309587,
+    "cold_amplitude_over_CAMB_final_k100": 0.999667476967407
+  },
+  {
+    "coupled": true,
+    "thermal": true,
+    "conditional_half_Mpcinv": 199.38158530672143,
+    "preloaded_Hu_half_Mpcinv": 35.4890263013686,
+    "at_Hu_half_conditional_P": 0.9993491771743761,
+    "cold_amplitude_over_CAMB_final_k1": 0.9930577819624259,
+    "cold_amplitude_over_CAMB_final_k100": 0.7569326013022987
+  },
+  {
+    "coupled": false,
+    "thermal": false,
+    "conditional_half_Mpcinv": 201.60444892628792,
+    "preloaded_Hu_half_Mpcinv": 35.48923392929059,
+    "at_Hu_half_conditional_P": 0.9993769739892163,
+    "cold_amplitude_over_CAMB_final_k1": 1.0000055831354446,
+    "cold_amplitude_over_CAMB_final_k100": 1.006637106915034
+  },
+  {
+    "coupled": false,
+    "thermal": true,
+    "conditional_half_Mpcinv": 199.93610188716724,
+    "preloaded_Hu_half_Mpcinv": 35.48907896032011,
+    "at_Hu_half_conditional_P": 0.9993562258760323,
+    "cold_amplitude_over_CAMB_final_k1": 0.9999518229348165,
+    "cold_amplitude_over_CAMB_final_k100": 0.7629160329726423
+  }
+]

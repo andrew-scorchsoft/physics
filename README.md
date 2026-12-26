@@ -1,2 +1,139 @@
-# physics
-For physics exploration
+# Physics experiments with AI
+
+**What happens when a curious non-physicist points AI at the hardest questions in physics, then tries to prove it wrong?**
+
+I'm [Andrew Lee Ward](https://www.andrewleeward.com). In 2024 I asked an AI to unify quantum mechanics and gravity. It gave me 54 confident pages, and [they don't work](RESULTS.md#r01). I kept going, but with a different rule: check everything, and keep the failures.
+
+This repo holds all of it: the papers, code, data sources, working notes, dead ends and what we might try next. "We" means me and the AI systems I work with.
+
+> [!IMPORTANT]
+> **No outside specialist has reviewed any of this.** AI wrote most of the maths and code, and AI did the checking. Treat every result as a claim to test, not a fact to cite.
+
+## What we've found so far
+
+- **In one family of black hole models, chaos must outrun sound.** If the black hole is stable and has no charge, there's an exact minimum speed. It's our strongest result, but it covers idealised models, not all of nature. [Read G07](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf)
+- **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
+- **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Someone else [posted an example first](CLAIMS.md#c01).
+- **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
+
+## Find your way around
+
+| If you want to | Go to |
+| --- | --- |
+| See how everything connects | [MAP.md](MAP.md) |
+| Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
+| See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
+| Pick up a research question | [DIRECTIONS.md](DIRECTIONS.md) |
+| Find the data and who made it | [DATA.md](DATA.md) |
+| Look up a word | [GLOSSARY.md](GLOSSARY.md) |
+| Tell us we're wrong | [CONTRIBUTING.md](CONTRIBUTING.md) |
+
+## The papers
+
+<!-- papers:start -->
+| Paper | Status | What it asks | Verdict |
+| --- | --- | --- | --- |
+| **ORIGINAL** [Emergent Spacetime from Quantum Entanglement (v5)](papers/2024-original/unification-of-general-relativity-and-quantum-mechanics-v5.pdf) | 🔴 Failed | The 2024 experiment that started this: asking an AI to unify quantum mechanics and gravity. | It didn't work. Its scalar field formula gives zero whatever you put in, and it cites plots that aren't there. |
+| **DS09** [Second-Order Entanglement Disequilibrium as a Dark-Sector Effective Theory (v9)](papers/dark-sector/v09/entanglement-disequilibrium-dark-sector-v9.pdf) | 🟡 Superseded | Proposes that dark matter and dark energy are two behaviours of one entanglement field. | A key step fails: a term it treats as zero generally isn't. Version 10 corrects it. |
+| **DS10** [Entanglement disequilibrium and the dark sector: what survives a consistency audit? (v10)](papers/dark-sector/v10/entanglement-disequilibrium-dark-sector-v10.pdf) | 🟡 Superseded | Audits v9 and builds models that hide perfectly inside the standard expansion history. | The audit stands. Its two example models predict a dark force far above what galaxy shapes appear to allow. |
+| **DS11** [Cosmological perturbations and a four-mode quantum test (v11)](papers/dark-sector/v11/entanglement-disequilibrium-dark-sector-v11.pdf) | 🟡 Superseded | Runs the model against Planck, ACT and DESI data, and designs a test for entanglement. | The data prefer standard cosmology: the benchmark model scores 20 points worse. No sign of entanglement. |
+| **DS12** [Can entanglement link dark matter and dark energy? (v12)](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf) | 🟢 Current | A fully specified quantum model, an energy test for entanglement and a new fit to DESI distances. | The model survives by becoming almost impossible to tell from standard cosmology. That isn't evidence for it. |
+| **G01** [Can entanglement recover gravity?](papers/gravity/gravity-01/can-entanglement-recover-gravity.pdf) | 🟢 Current | What small spheres can and can't tell you about the shape of spacetime. | Total area misses a passing gravitational wave. Directional data from three observers recovers it. |
+| **G02** [The energy of a quantum signal and a gravitational wave](papers/gravity/gravity-02/the-energy-of-a-quantum-signal-and-a-gravitational-wave.pdf) | 🟢 Current | The least energy needed to explain a short recording of a quantum system. | In an ideal model, that energy equals a gravitational wave's. The attempt to quantise the interacting version failed. |
+| **G03** [How much of spacetime can a quantum record reveal?](papers/gravity/gravity-03/how-much-of-spacetime-can-a-quantum-record-reveal.pdf) | 🟢 Current | Two recordings of different lengths can reveal the geometry between two depths. | The geometry formula stands under its assumptions. A consistency check in it proves much less than first thought (see G04B). |
+| **G04** [Two black branes, one shear response](papers/gravity/gravity-04/two-black-branes-one-shear-response.pdf) | 🟢 Current | Two black branes that look identical to one experiment but scramble information at different speeds. | Shear alone can't pin down the geometry. Adding an electric current recovers much more. |
+| **G04B** [Which tests can a quantum fluid pass?](papers/gravity/gravity-04/which-tests-can-a-quantum-fluid-pass.pdf) | 🟢 Current | Controls for G03 and G04, including published graphene measurements. | An ordinary noisy fluid passes the G03 check, so passing it isn't evidence of gravity. |
+| **G05** [Stability and the butterfly velocity of black branes](papers/gravity/gravity-05/stability-and-the-butterfly-velocity-of-black-branes.pdf) | 🟢 Current | If a black brane is stable, how slowly can chaos spread, and how big can its horizon be? | Gives a minimum speed and a tighter area limit. G06, G06B and G07 sharpen its three main results. |
+| **G06** [Counting fast instabilities of planar black branes](papers/gravity/gravity-06/counting-fast-instabilities-of-planar-black-branes.pdf) | 🟢 Current | Count how often a field crosses zero and you know how many fast instabilities there are. | A proposed theorem for one type of field on a fixed background. The numbers agree in all 17 examples. |
+| **G06B** [Two shear readings bound horizon area and charge contribution](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf) | 🟢 Current | Two measurements limit both the size of a horizon and how much of its energy is electrical. | Answers part of a question from Mohsenvand's 2026 preprint. The best limit lies between 73.45% and 75.40% if both calculations are right. |
+| **G07** [Sound sets a minimum speed for chaos](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf) | 🟢 Current | In a family of black hole models, stability forces chaos to spread faster than sound. | Our strongest result: a proof with an exact limit, for idealised uncharged models. It isn't a law of nature. |
+<!-- papers:end -->
+
+[More on each paper](PAPERS.md), including which AI was used and how it was checked.
+
+## Other people's claims we've tested
+
+<!-- claims:start -->
+| ID | Claim | Who | Our verdict |
+| --- | --- | --- | --- |
+| [C01](CLAIMS.md#c01) | The heaviest star is also the most compact | Rezzolla and Ecker, SciPost Phys. 20, 014 (2026) | ❌ Counterexample found |
+| [C02](CLAIMS.md#c02) | No stable star is more compact than about 0.354 | Koranda, Stergioulas and Friedman (1997); discussed by Zhao and Lattimer (2018) | 👍 Supported |
+| [C03](CLAIMS.md#c03) | Sound can't outrun chaos | Lucas (2017) | ✅ Proved for some models |
+| [C04](CLAIMS.md#c04) | Sound has a maximum speed in holographic fluids | Cherman, Cohen and Nellore (2009); Hohler and Stephanov (2009) | ✅ Proved for some models |
+| [C05](CLAIMS.md#c05) | The sound limit is proved at every temperature and chemical potential | Yang and Yuan (2017) | ⚠️ Disputed |
+| [C06](CLAIMS.md#c06) | Uncharged branes can break the sound limit | Anabalón, Andrade, Astefanesei and Mann (2017) | 🔍 Explained differently |
+| [C07](CLAIMS.md#c07) | Chaos outruns sound in every charged AdS5 black brane | Amrahi, Asadi and Taghinavaz (2023) | ⚠️ Disputed |
+| [C08](CLAIMS.md#c08) | How closely can stable charged branes approach the area limit? | Mohsenvand (2026) | 🧩 Partly answered |
+| [C09](CLAIMS.md#c09) | Growing modes of conformal black branes | Buchel (2020) | 🔁 Reproduced |
+| [C10](CLAIMS.md#c10) | The microwave sky breaks a Bell inequality | Dale et al. (2025) | 🔍 Explained differently |
+| [C11](CLAIMS.md#c11) | Galaxy warps limit a dark fifth force | Desmond and Ferreira (2026) | 🔁 Reproduced |
+| [C12](CLAIMS.md#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
+| [C13](CLAIMS.md#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
+<!-- claims:end -->
+
+[The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
+
+## What we might try next
+
+These are the five highest scores out of 35.
+
+<!-- directions:start -->
+| Score | Direction | Status | The question |
+| ---: | --- | --- | --- |
+| 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
+| 26 | [D01 · Prove how compact a stable star can be](DIRECTIONS.md#d01) | Active | Is 0.354 really the limit for any stable star in which sound is slower than light? |
+| 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
+| 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
+| 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
+<!-- directions:end -->
+
+[See them all, and how scoring works](DIRECTIONS.md).
+
+## What's where
+
+```text
+papers/         Finished papers, with their source, code and results
+explorations/   Working notes, half-finished ideas and dead ends
+registry/       The records behind the tables. Edit these, not the tables
+tools/          Builds the pages and checks the repo
+```
+
+## Run something
+
+Most calculations need Python 3.11 or later with NumPy, SciPy and Matplotlib. Each folder's README lists its own steps. A good one to start with is G07:
+
+```bash
+pip install -r requirements.txt
+cd papers/gravity/gravity-07
+python verify.py
+```
+
+Some studies need outside data that we can't share copies of. This fetches it and checks each file matches the one we used:
+
+```bash
+python tools/fetch_data.py
+```
+
+After changing anything in `registry/`, run this from the top folder:
+
+```bash
+python tools/build.py
+python tools/check.py
+```
+
+## Credits
+
+- **Questions, direction and publishing:** Andrew Lee Ward
+- **Maths, code, writing and checking:** AI systems, named for each paper in [PAPERS.md](PAPERS.md)
+- **Data and earlier results:** the scientists listed in [DATA.md](DATA.md), and in each paper's references. [Thank you](ACKNOWLEDGEMENTS.md)
+
+To cite this work, use [CITATION.cff](CITATION.cff) and name the paper you used. Please cite the original scientists for their data and results.
+
+## Reuse
+
+Our code is under the [MIT licence](LICENSE). Our papers, notes and figures are under [CC BY 4.0](LICENSE-TEXT.md), so you can share and adapt them if you credit Andrew Lee Ward. Outside data keeps [its own terms](DATA.md), and the Planck files are for non-commercial use only.
+
+## The story behind it
+
+- [How it started, and the gravity papers](https://www.andrewleeward.com/blog/quantum-information-and-gravity/)
+- [The dark matter and dark energy papers](https://www.andrewleeward.com/blog/dark-matter-dark-energy-hidden-information-structure-of-spacetime/)

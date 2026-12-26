@@ -1,0 +1,10 @@
+{
+  "late_designer_dimensionless_third_derivatives_near_join": [
+    4687.806313485222,
+    4687.8062668447255,
+    4687.806204351773
+  ],
+  "quadratic_third_derivative": 0,
+  "number_of_horizon_comparisons": 6,
+  "bridge_finished_by_redshift_200_in_backwards_integration": true
+}

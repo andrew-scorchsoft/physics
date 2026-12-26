@@ -1,0 +1,27 @@
+{
+  "theta_i_rad": 0.0002668152326773231,
+  "dlogN_dlogtheta": 2.0001575433175547,
+  "difference_checks": [
+    {
+      "logtheta_step": 0.01,
+      "action_plus": 1.0202029686166905,
+      "action_minus": 0.9801971493698965,
+      "dlog_action_dlog_angle": 2.000157553202655
+    },
+    {
+      "logtheta_step": 0.0025,
+      "action_plus": 1.0050129227598794,
+      "action_minus": 0.9950120933063445,
+      "dlog_action_dlog_angle": 2.0001575433175547
+    }
+  ],
+  "external_CDI_template_beta95": 0.038,
+  "pivot_wavenumber_Mpc": 0.05,
+  "scalar_curvature_power": 2.1e-09,
+  "Hinf_over_Mpl": 4.986036158253898e-07,
+  "Hinf_GeV": 1214099804534.8242,
+  "r_upper_tensor_to_curvature": 2.3989533503077104e-05,
+  "chi_inflation_assumed_over_Mpl": 65.31534571186131,
+  "angle_fluctuation_rms_per_logk_over_theta": 4.553545759462306e-06,
+  "fractional_CDI_number_perturbation_per_logk": 9.107808899630193e-06
+}

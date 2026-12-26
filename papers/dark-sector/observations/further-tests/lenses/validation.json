@@ -1,0 +1,62 @@
+{
+  "scipy_gaussian_kde_logdensity_absolute_error": {
+    "J1206": 3.197442310920451e-14,
+    "WFI2033": 1.6431300764452317e-13
+  },
+  "field_equation_checks": [
+    {
+      "gamma": 0.05,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 2.1104277771729796e-10,
+      "mass_ratio_zmax": 0.8718416105460814,
+      "q0": -0.45380727090000006,
+      "max_H_over_mass_example": 5.3365212513639495e-11,
+      "max_abs_dotmass_over_mass_squared_example": 9.142638100340682e-12
+    },
+    {
+      "gamma": 0.1,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 8.836373771542652e-11,
+      "mass_ratio_zmax": 0.8362081774432842,
+      "q0": -0.3538072709,
+      "max_H_over_mass_example": 6.178654814958332e-11,
+      "max_abs_dotmass_over_mass_squared_example": 1.2910362476704624e-11
+    },
+    {
+      "gamma": 0.2,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 8.349127523378847e-11,
+      "mass_ratio_zmax": 0.7951261878639249,
+      "q0": -0.15380727090000001,
+      "max_H_over_mass_example": 7.892468496850299e-11,
+      "max_abs_dotmass_over_mass_squared_example": 1.9428442667286057e-11
+    },
+    {
+      "gamma": 0.5,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 1.6181422809490744e-11,
+      "mass_ratio_zmax": 0.7375666173594513,
+      "q0": 0.44619272909999996,
+      "max_H_over_mass_example": 1.389487475876965e-10,
+      "max_abs_dotmass_over_mass_squared_example": 3.9348992122452294e-11
+    },
+    {
+      "gamma": 0.75,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 5.732982403892819e-10,
+      "mass_ratio_zmax": 0.7128901087416231,
+      "q0": 0.9461927291,
+      "max_H_over_mass_example": 2.0058733567056254e-10,
+      "max_abs_dotmass_over_mass_squared_example": 5.874279834554367e-11
+    },
+    {
+      "gamma": 1.0,
+      "X0": 5.0,
+      "max_fractional_scalar_eom_residual": 2.1408743296152174e-11,
+      "mass_ratio_zmax": 0.6961488212524996,
+      "q0": 1.4461927290999999,
+      "max_H_over_mass_example": 2.7327727999524706e-10,
+      "max_abs_dotmass_over_mass_squared_example": 8.124910135512748e-11
+    }
+  ]
+}

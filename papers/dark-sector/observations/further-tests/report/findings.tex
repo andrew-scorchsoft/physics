@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{amsmath,booktabs,xcolor,graphicx,hyperref}
+\definecolor{ink}{HTML}{19344A}\definecolor{teal}{HTML}{176469}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Galactic forces, hidden distance changes and quantum controls}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\newcommand{\kicker}[1]{\par{\sffamily\bfseries\color{teal}\small #1}\par}
+\newcommand{\heading}[1]{\par{\sffamily\bfseries\color{ink}\LARGE #1}\par}
+\newcommand{\subhead}[1]{\par\medskip{\sffamily\bfseries\color{ink}\large #1}\par}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\raggedbottom
+\begin{document}
+\kicker{DARK-SECTOR RESEARCH NOTE \hfill 5 DECEMBER 2026}
+\heading{A galactic test of a cosmologically hidden force}
+The v10 paper constructed two dark-sector histories with exactly the standard expansion. The phase supplies the dark matter and its particle mass varies as $1/\chi$. This freedom has a local cost. Phase particles attract one another through the radial field. For a canonical unscreened field, the extra pairwise force relative to Newtonian gravity is $\alpha=2(M_{\rm Pl}/\chi)^2$. Stars do not feel this force directly. Differential acceleration can bend a stellar disc relative to its halo in an external dark-matter field.
+ 
+Desmond and Ferreira measured 3,968 galaxy discs. We refitted the individual warp estimates for the redshift dependence of each v10 example in the survey's 8 Mpc force template, allowing today's strength to vary. Both posteriors peaked at zero. The 95\% upper limits were 0.000748 and 0.000751, rising to 0.001405 and 0.001411 with an alternative disc radius. The constant-force control reproduced the authors' limits to within 0.04\%.
+
+The authors' conservative long-range envelope is 0.0017. The two v10 examples predict 0.365 and 0.195, about 215 and 115 times that envelope. Their cosmological force ranges are 2,600--2,700 Mpc. Four matched external-field realisations gave tighter limits at 20 Mpc than at 8 Mpc. The acceleration field at gigaparsec ranges remains uncalibrated for these models. A separate 200 kpc uniform-halo calculation found negligible screening for a smooth local continuation of the potential.
+\begin{center}\includegraphics[width=.94\linewidth]{mass-history.pdf}\end{center}
+If the published envelope transfers to the present cosmological field value, it also bounds the mass drift. Write $N=\ln a$. Along the exact-expansion family the speed obeys $|d\chi/dN|\le M_{\rm Pl}\sqrt{3\Omega_{c,\rm ref}(a)}$. Using $m_0/m(z)=\chi(z)/\chi_0$ gives
+\[
+ \left|m_0/m(z)-1\right|\leq\sqrt{0.0017/2}
+ \int_{-\ln(1+z)}^0\sqrt{3\Omega_{c,\rm ref}(a)}\,dN .
+\]
+At $z=3$ the right-hand side is 5.36\% for the reference densities used in v10. The examples give 48.7\% and 43.8\%. This is a conditional translation of a galaxy measurement into a cosmological bound. It requires a long-range, unscreened force, an appreciable phase charge in both the sources and responding haloes, compatible inferred environments, and the same local and cosmological background value. The multipliers compare force amplitudes.
+ 
+{\footnotesize\src{https://arxiv.org/abs/2610.24618}{Desmond \& Ferreira, survey and model} $\cdot$ \src{https://doi.org/10.5281/zenodo.23343105}{Released warp measurements and inference products}}
+\newpage
+\kicker{GALAXY VELOCITIES AND EXPANSION \hfill TESTS WITH DIFFERENT SENSITIVITIES}
+\heading{Which observations break a degeneracy?}
+\subhead{A bound galaxy retains a memory of its constituents}
+We summed the momenta of phase particles and baryons in a halo subject to a slowly varying external force. If the constituents retain their bulk velocities at assembly and the halo then retains its mass carriers, changing the assembly time alone cannot reset the centre of mass to the slower baryon flow. For the two v10 examples, using their cosmological baryon-to-phase ratios as illustrative halo compositions, the predicted lensing-to-velocity ratios $E_G$ are 0.197 and 0.202 at $z=0.555$. The central 95\% observational band is 0.254--0.460. At $z=0.316$ the predictions are 0.220 and 0.228 against 0.277--0.691. We evaluated the redshifts separately.
+ 
+A gravitationally bound stellar centre can temporarily move more slowly than the bulk. An illustrative, momentum-conserving restoring-force model reaches the observed intervals for 0.22--0.61 Gyr after the two components begin to bind, across the cases tested. The force constant, damping and halo population weights matter. These windows do not estimate the ages or transient fraction of BOSS galaxies.
+\subhead{Gravitational time delays can miss a large change in expansion}
+For dimensionless comoving distance $r=H_0D_M/c$, a flat-space lens time delay depends on $(1/r_l-1/r_s)^{-1}$. Adding a constant $\gamma$ to both inverse distances leaves the delay unchanged. This fractional-linear transformation has prior art in lensing cosmography. We constructed a rolling inverse-mass scalar history that realises it and tested it on the six H0LiCOW lenses. At $\gamma=0.2$ the expansion rate at $z=1.789$ increases by 50.65\% relative to the specified reference. All six time-delay distances agree to better than one part in $10^{10}$. Including the released absolute lens distances changes the profiled deviance by only 0.059.
+ 
+DESI can see the same deformation. Transverse and radial ruler distances acquire factors $(1+\gamma r)^{-1}$ and $(1+\gamma r)^{-2}$, respectively. With the reference matter density fixed as in the lens example, the BAO penalty is 1,127.71 in $\chi^2$. Letting the reference matter density refit reduces the penalty to 11.75 and changes that density to 0.0682. The latter fit has a different history and requires its own lens calculation.
+\subhead{A common matter density sharpens the five-radius test}
+For the distinct constant-potential branch, sharing one matter fraction across DESI and Pantheon+ gives a fit penalty of 29.10 at present radius $5M_{\rm Pl}$. Omitting the two DESI measurements at $z=2.33$, retaining the 1,590 supernova light curves, reduces it to 3.93. A separate test with 15 cosmic chronometer rates gives a penalty of only 0.59, profiling out $H_0$. The joint fit uses separate calibration parameters and assumes zero cross-survey covariance.
+ 
+{\footnotesize\src{https://arxiv.org/html/2405.12795v2}{Wenzl et al.} $\cdot$ \src{https://doi.org/10.1086/498079}{Bernstein, Eq. 32} $\cdot$ \src{https://shsuyu.github.io/H0LiCOW/site/h0licow_data.html}{H0LiCOW data} $\cdot$ \src{https://arxiv.org/html/2503.14738v2}{DESI DR2} $\cdot$ \src{https://arxiv.org/abs/2003.07362}{Chronometers}}
+\newpage
+\kicker{ENTANGLEMENT \hfill INDEPENDENT INSTRUMENT AND LABORATORY CONTROLS}
+\heading{What would a positive entanglement test look like?}
+\subhead{A Planck replication of the classical sky control}
+Dale et al. reported a Bell-like angular statistic from Planck temperature data. We used two full-mission Planck reductions and their corresponding confidence masks, the previously fixed angular configuration, and every eligible pixel pair in finite angular bins after downsampling. A uniform 570 $\mu$K softening around zero was fixed before inspecting the Planck values. It approximates part of the processing in the published comparison.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule Pipeline and mask & Published $|S|$ & Restored map & Artificial dipole only \\
+\midrule NILC & 2.4376 & 2.4381 & 2.4416 \\
+Commander & 2.1960 & 2.1965 & 2.2002 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Swapping the processed temperature maps at fixed mask changed the hard-sign statistic by less than 0.00059. Changing the mask shifted it by about 0.245. With one common sky selection for all four directions, the restored-map soft scores fell to 1.996 and 1.978. These are different pipelines observing the same underlying sky. An artificial dipole alone accounts for both the magnitude and its sensitivity to the pipeline's mask. This comparison rules out using this statistic alone as evidence of a dark-sector entanglement origin.
+\subhead{A quantum system where the proposed signal can be fooled}
+We built a two-mode model with two quanta shared coherently between modes. Its entangled state and a separable mixture have the same local states and the same ordinary linear response and noise at all times. A probe that changes occupation by two reveals coherence, but a different separable state with shared random phase can reproduce an entire cross-response trace. Independent measurements of joint populations discriminate between these cases.
+ 
+For occupations $|20\rangle$ and $|02\rangle$, every separable state obeys $|\rho_{20,02}|\leq\sqrt{P_{00}P_{22}}$. From the central tomography reconstruction in Chou et al.'s two-resonator experiment we obtained a coherence of 0.27347 against a separable ceiling of 0.01696. A two-dimensional principal minor bounds the negativity from below by 0.16250. This is a calculation on the published central reconstruction. The selected data sheet provides no joint shot covariance for attaching a new confidence level.
+ 
+The sky test and the laboratory test clarify different parts of the paper. A cosmological claim still needs physically defined subsystems, a gravitationally measurable joint observable and enough independent information to rule out a matched classical or separable source. None of the galaxy or distance fits measures that quantum observable.
+ 
+{\footnotesize\src{https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/matrix_cmb.html}{Planck map products} $\cdot$ \src{https://arxiv.org/html/2502.13846v2}{Dale et al., Table 3} $\cdot$ \src{https://doi.org/10.1038/s41467-025-56454-0}{Chou et al., Fig. 4e}}
+\end{document}

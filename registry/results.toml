@@ -1,0 +1,188 @@
+# Our own claims, including the ones that failed.
+# status: proved | numerical | conditional | conjecture | false
+# "proved" means a written proof checked by AI. No specialist has reviewed any of it.
+
+[[result]]
+id = "R01"
+paper = "ORIGINAL"
+status = "false"
+claim = "Quantum entanglement unifies quantum mechanics and gravity in a consistent model with testable predictions."
+why = "The scalar field formula on page 10 gives zero once you use the boundary condition on page 11. Other sums fail too, and page 33 cites plots that aren't there."
+
+[[result]]
+id = "R02"
+paper = "DS09"
+status = "false"
+claim = "After subtracting an area term, the leftover entropy has no first-order part."
+why = "Relative entropy has no first-order part, but the subtracted area can. Found in the v10 audit."
+
+[[result]]
+id = "R03"
+paper = "DS10"
+status = "proved"
+claim = "A rolling dark-sector model can match the standard expansion history exactly over a finite period."
+why = "Explicit construction. It means distance measurements alone can't test this family of models."
+weak = "The potential is built backwards from the answer."
+
+[[result]]
+id = "R04"
+paper = "DS10"
+status = "numerical"
+claim = "The two v10 examples predict an extra dark force of 36.5% and 19.5% of gravity, against a survey ceiling of 0.17%."
+why = "Refit of 3,968 galaxy discs from Desmond and Ferreira's data."
+weak = "Assumes a long-range, unscreened force and the survey's model of how galaxies respond."
+
+[[result]]
+id = "R05"
+paper = "DS11"
+status = "numerical"
+claim = "The v11 benchmark fits Planck, ACT and DESI together 20.0 points worse than standard cosmology. Doubling the field radius cuts that to 3.8."
+why = "Joint refit with a modified CLASS solver. Smaller scores are better."
+weak = "Compressed likelihoods, flat space and massless neutrinos."
+
+[[result]]
+id = "R06"
+paper = "DS12"
+status = "proved"
+claim = "The v12 model can never match flat standard cosmology exactly over any continuous period while its field is rolling."
+why = "Proof in the limit of fast, small oscillations."
+weak = "Near matches survive. One differs by only 0.0008 points on 13 DESI distances."
+
+[[result]]
+id = "R07"
+paper = "DS12"
+status = "proved"
+claim = "An energy measurement can separate the entangled model from any unentangled imitation, given calibrated equipment. One example exceeds the ceiling by 42%."
+why = "Analytic bound plus a controlled numerical example."
+weak = "A proposed laboratory test. Nobody has measured it, and telescopes can't."
+
+[[result]]
+id = "R08"
+paper = "G01"
+status = "proved"
+claim = "The total area of small spheres at fixed volume misses the ten Weyl curvature components, however many observers you use."
+why = "Leading-order calculation, with an exact gravitational plane wave as the example."
+
+[[result]]
+id = "R09"
+paper = "G02"
+status = "conditional"
+claim = "The least energy that explains a finite shear recording equals a gravitational mass difference."
+why = "Analytic, at quadratic order about the vacuum."
+weak = "Needs the holographic dictionary."
+
+[[result]]
+id = "R10"
+paper = "G02"
+status = "false"
+claim = "The interacting version can be quantised with the regulator we tried."
+why = "Its operators stop moving as the grid is refined."
+
+[[result]]
+id = "R11"
+paper = "G03"
+status = "conditional"
+claim = "Subtract the reciprocals of two recording costs and you get the horizon area between two depths."
+why = "Exact cancellation, tested on geometries hidden from part of the calculation."
+weak = "Assumes Einstein gravity from the start. One part per million of noise can ruin the wide-strip limit."
+
+[[result]]
+id = "R12"
+paper = "G03"
+status = "false"
+claim = "Passing the crossed shear check is good evidence of a gravitational description."
+why = "A classical fluid with random forcing passes it exactly. Shown in G04B."
+
+[[result]]
+id = "R13"
+paper = "G04"
+status = "conditional"
+claim = "Two charged black branes can agree in their thermodynamics and at every shear frequency, yet have butterfly velocities of 0.789 and 0.782."
+why = "Explicit pair with exact positivity certificates."
+weak = "Relies on published master equations and boundary conditions."
+
+[[result]]
+id = "R14"
+paper = "G04B"
+status = "numerical"
+claim = "In graphene at 75 K, a product that a simple fluid model holds constant falls to about 54% and 56% of its central value."
+why = "Read from the published graphs of Lucas and co-workers, who already discuss the model's limits."
+weak = "Approximate graph readings with no error bars."
+
+[[result]]
+id = "R15"
+paper = "G05"
+status = "numerical"
+claim = "Buchel's unstable black branes have three more growing modes, all faster than the ones plotted."
+why = "Finite differences, two-sided matching and an ingoing spectral method agree."
+
+[[result]]
+id = "R16"
+paper = "G06"
+status = "conditional"
+claim = "A field profile with i zero crossings has exactly i modes growing faster than 2 pi T."
+why = "Proposed theorem. The computed counts agree in 17 examples."
+weak = "One type of field on a fixed geometry, assuming the starting solution exists."
+
+[[result]]
+id = "R17"
+paper = "G06B"
+status = "proved"
+claim = "For the readings in Mohsenvand's Figure 53, a stable charged brane has at most 75.40% of the reference area, down from 77.56%."
+why = "Comparison argument, re-derived by a second AI system."
+weak = "One family of theories."
+
+[[result]]
+id = "R18"
+paper = "G06B"
+status = "numerical"
+claim = "A charged brane that passes the uniform scalar stability test matches both readings at 73.45% of the reference area."
+why = "Direct solution, tested for stability in two ways."
+weak = "Engineered ingredients, and only uniform disturbances tested."
+
+[[result]]
+id = "R19"
+paper = "G07"
+status = "proved"
+claim = "In a stable uncharged brane of this class, chaos spreads faster than sound, and sound has a maximum speed."
+why = "Variational proof. 476 stable cases, charged and uncharged, obey the general limit."
+weak = "Two-derivative gravity with neutral scalars only."
+
+[[result]]
+id = "R20"
+paper = "G07"
+status = "proved"
+claim = "The minimum speed of chaos has an exact formula in terms of the speed of sound, and no better formula of that kind exists for uncharged branes."
+why = "Optimal trial function, plus models built to come within 0.1% to 1.6% of the limit."
+weak = "The near-limit models are finely tuned, and only uniform disturbances were tested."
+
+[[result]]
+id = "R21"
+exploration = "explorations/sound-and-chaos"
+status = "false"
+claim = "Every quantum system has a universal minimum speed of chaos set by its thermodynamics."
+why = "SYK chains, magnetic branes and other published models are counterexamples."
+
+[[result]]
+id = "R22"
+exploration = "explorations/sound-and-chaos"
+status = "numerical"
+claim = "Charged branes that pass every stability test we ran can have a slower butterfly velocity than Reissner-Nordstrom."
+why = "Uniform, thermodynamic and finite-wavelength tests in two flat directions."
+weak = "The true minimum is unknown. Finite-wavelength scans could miss a close pair of thresholds."
+
+[[result]]
+id = "R23"
+exploration = "explorations/star-compactness"
+status = "numerical"
+claim = "An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed)."
+why = "Zero-frequency radial stability test with 6 or 12 adjustable sound speeds."
+weak = "A search, not a proof."
+
+[[result]]
+id = "R24"
+exploration = "explorations/star-compactness"
+status = "numerical"
+claim = "The heaviest star made from a given type of matter isn't always the most compact one."
+why = "15 of 72 simple models, plus one realistic model: 2.02 suns at 13.0 km, against 1.94 suns at 10.5 km."
+weak = "Needs a strong phase transition. Only 1 of 1,860 random realistic models did it. Someone else posted a counterexample first (see C01)."

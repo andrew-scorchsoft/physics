@@ -1,0 +1,19 @@
+{
+  "matched_centres": 65,
+  "exact_positive_covariances": 64,
+  "nonpositive_central_values": [
+    {
+      "ell": 1784.58394,
+      "EE": -4.81607776,
+      "sigma_EE": 9.72174708,
+      "required_EE": 0.6692080077116621,
+      "change_in_quoted_EE_errors": 0.5642283966630062
+    }
+  ],
+  "rho_min_max_among_admissible_point_estimates": [
+    -0.899968497859939,
+    0.6170273925000342
+  ],
+  "negative_TE_exact_bins": 44,
+  "point_estimate_TE_sign_changes": 13
+}

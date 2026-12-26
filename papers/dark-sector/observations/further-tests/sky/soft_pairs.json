@@ -1,0 +1,25 @@
+{
+  "epsilon_K": 0.00057,
+  "exact_pixel_pair_S": {
+    "nilc": {
+      "primary": {
+        "dipole": -2.441601941071638,
+        "restored": -2.4381341439756277
+      },
+      "complement": {
+        "dipole": 2.4413407221833054,
+        "restored": 2.4369578975780524
+      }
+    },
+    "commander": {
+      "primary": {
+        "dipole": -2.2002355800382043,
+        "restored": -2.196474756441811
+      },
+      "complement": {
+        "dipole": 2.2004945956456163,
+        "restored": 2.1962592986030334
+      }
+    }
+  }
+}

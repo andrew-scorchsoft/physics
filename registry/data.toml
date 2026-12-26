@@ -1,0 +1,469 @@
+# Outside data and software. cite = what to cite when you use it. Terms checked in December 2026; check again before you rely on them.
+
+[[data]]
+id = "desi-dr2-bao"
+name = "DESI DR2 galaxy distances"
+who = "DESI Collaboration"
+url = "https://arxiv.org/abs/2503.14738"
+used = "Measuring how fast the universe has expanded"
+held = "Distances and their errors, unchanged"
+terms = "CC BY 4.0"
+cite = "DESI Collaboration, DR2 Results II, arXiv:2503.14738, plus the DESI acknowledgement in full"
+version = "commit bb0c1c9009dc76d1391300e169e8df38fd1096db"
+folders = ["papers/dark-sector/observations/first-tests", "papers/dark-sector/observations/deep-tests/bao", "papers/dark-sector/observations/further-tests/distance-ratios"]
+
+[[data]]
+id = "planck-binned"
+name = "Planck 2018 microwave background spectra"
+who = "Planck Collaboration, ESA"
+url = "https://doi.org/10.26131/IRSA559"
+used = "Comparing models with the early universe"
+held = "Small binned tables, unchanged"
+terms = "CC BY-NC 3.0 IGO: non-commercial use only"
+cite = "Planck 2018 V (doi:10.1051/0004-6361/201936386) and VI (arXiv:1807.06209); ESA credit line; IRSA acknowledgement"
+version = "R3.01 / R3.02"
+folders = ["papers/dark-sector/observations/survey/planck", "papers/dark-sector/observations/other-probes/early"]
+
+[[data]]
+id = "planck-lite"
+name = "Planck 2018 likelihood inputs"
+who = "Planck Collaboration, packaged by Prince and Dunkley and by Cobaya"
+url = "https://github.com/heatherprince/planck-lite-py"
+used = "Scoring models against Planck"
+held = "Band powers next to our predictions. A script fetches the rest"
+terms = "CC BY-NC 3.0 IGO: non-commercial use only"
+cite = "Planck 2018 V, arXiv:1907.12875; Prince & Dunkley 2019, arXiv:1909.05869"
+version = "commit 2c0d0f67e59ce781654cf62dd7fb10757b0e60be; planck_native_data v1"
+folders = ["papers/dark-sector/observations/deep-tests/likelihood"]
+
+[[data]]
+id = "planck-maps"
+name = "Planck microwave sky maps"
+who = "Planck Collaboration, ESA"
+url = "https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/matrix_cmb.html"
+used = "Testing the cosmic Bell claim"
+held = "Two maps we averaged down to low resolution (0.7 MB)"
+terms = "CC BY-NC 3.0 IGO: non-commercial use only"
+cite = "Planck 2018 IV (arXiv:1807.06208); ESA credit line; IRSA acknowledgement"
+version = "COM_CMB_IQU-nilc/commander_2048_R3.00_full"
+folders = ["papers/dark-sector/observations/further-tests/sky"]
+
+[[data]]
+id = "wmap-dr5"
+name = "WMAP nine-year sky maps"
+who = "WMAP Science Team, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/product/wmap/dr5/maps_forered_band_r9_i_9yr_get.html"
+used = "Testing the cosmic Bell claim"
+held = "Our results only. A script fetches the maps"
+terms = "No licence found, so we don't copy it"
+cite = "Bennett et al. 2013, ApJS 208, 20; LAMBDA acknowledgement"
+version = "DR5"
+folders = ["papers/dark-sector/observations/survey/witness"]
+
+[[data]]
+id = "act-lensing"
+name = "ACT DR6 lensing"
+who = "ACT Collaboration, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/product/act/actadv_dr6_lensing_lh_info.html"
+used = "Measuring how matter bends the microwave background"
+held = "Our results only. A script fetches the data"
+terms = "No licence found, so we don't copy it"
+cite = "Qu et al. arXiv:2304.05202; Madhavacheril et al. arXiv:2304.05203; LAMBDA acknowledgement"
+version = "v1.2"
+folders = ["papers/dark-sector/observations/deep-tests/lensing"]
+
+[[data]]
+id = "act-dr602-iso"
+name = "ACT DR6.02 chains"
+who = "ACT Collaboration, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/product/act/act_dr6.02/act_dr6.02_chains_iso_get.html"
+used = "Limiting early fluctuations in the dark field"
+held = "Our results only. A script fetches the data"
+terms = "No licence found, so we don't copy it"
+cite = "Calabrese, Hill et al., arXiv:2503.14454; LAMBDA acknowledgement"
+version = "DR6.02"
+folders = ["papers/dark-sector/observations/survey/primordial"]
+
+[[data]]
+id = "act-spt-tt"
+name = "ACT and South Pole Telescope spectra"
+who = "ACT and SPT-3G Collaborations, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/education/lambda_graphics/more/tt_spectrum_source.html"
+used = "Checking the spacing of sound peaks"
+held = "Nothing. `python tools/fetch_data.py acoustic` fetches it"
+terms = "No licence found, so we don't copy it"
+cite = "Louis et al. arXiv:2503.14452; Camphuis et al. arXiv:2506.20707; LAMBDA acknowledgement"
+version = "TT_data_2026feb_csv_format.dat"
+folders = ["papers/dark-sector/observations/other-probes/acoustic"]
+
+[[data]]
+id = "bk18-r"
+name = "BICEP/Keck BK18 likelihood"
+who = "BICEP/Keck Collaboration, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/product/bicepkeck/bicep2k_r_likelihood21_get.html"
+used = "Checking predicted gravitational waves are allowed"
+held = "Nothing. `python tools/fetch_data.py bicep` fetches it"
+terms = "No licence found, so we don't copy it"
+cite = "Ade et al. 2021, doi:10.1103/PhysRevLett.127.151301; data doi:10.71662/5etq-eh39; LAMBDA acknowledgement"
+version = "BK18_r_likelihood_20210607.txt"
+folders = ["papers/dark-sector/observations/first-tests"]
+
+[[data]]
+id = "firas"
+name = "COBE/FIRAS spectrum"
+who = "Fixsen and co-workers, NASA LAMBDA"
+url = "https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_spect.html"
+used = "Looking for distortions in the afterglow of the Big Bang"
+held = "Nothing. `python tools/fetch_data.py firas` fetches it"
+terms = "No licence found, so we don't copy it"
+cite = "Fixsen et al. 1996, ApJ 473, 576; Fixsen & Mather 2002, ApJ 581, 817; LAMBDA acknowledgement"
+version = "v1, May 2005"
+folders = ["papers/dark-sector/observations/survey/distortions"]
+
+[[data]]
+id = "desmond-warps"
+name = "Galaxy warp measurements"
+who = "Harry Desmond and Pedro G. Ferreira"
+url = "https://doi.org/10.5281/zenodo.23343105"
+used = "Testing for an extra dark force"
+held = "Compact arrays we repackaged from 3,968 galaxies (under 1 MB each), with redshifts joined from the NASA-Sloan Atlas"
+terms = "CC BY 4.0"
+cite = "Desmond & Ferreira 2026, arXiv:2610.24618; 2020, doi:10.1103/PhysRevD.102.104060; Blanton et al. 2011, AJ 142, 31; Abdurro'uf et al. 2022, ApJS 259, 35"
+version = "1.0; code commit 75dcf94212cdca265f11882740631adbaab72830"
+folders = ["papers/dark-sector/observations/further-tests/local-gravity", "papers/dark-sector/observations/transfer-tests/warp"]
+
+[[data]]
+id = "manticore"
+name = "Manticore-Local haloes"
+who = "Manticore team"
+url = "https://digitaltwin.fysik.su.se/data-access.html"
+used = "Mapping mass near the warped galaxies"
+held = "Our totals only. A script fetches the data"
+terms = "Free for scientific use, with no named licence"
+cite = "Manticore, arXiv:2505.10682; doi:10.33232/001c.159142"
+version = "see fetch_inputs.py"
+folders = ["papers/dark-sector/observations/transfer-tests/environment"]
+
+[[data]]
+id = "2mpp"
+name = "2M++ galaxy catalogue"
+who = "Guilhem Lavaux and Michael Hudson, via VizieR"
+url = "https://doi.org/10.26093/cds/vizier.74162840"
+used = "A second map of nearby mass"
+held = "Our totals only. A script fetches the data"
+terms = "VizieR (CDS) terms"
+cite = "Lavaux & Hudson 2011, doi:10.1111/j.1365-2966.2011.19233.x; CDS/VizieR"
+version = "J/MNRAS/416/2840"
+folders = ["papers/dark-sector/observations/transfer-tests/environment"]
+
+[[data]]
+id = "ramos-sgr"
+name = "Sagittarius stream stars"
+who = "Ramos and co-workers, from Gaia DR2, via VizieR"
+url = "https://doi.org/10.26093/cds/vizier.36380104"
+used = "Comparing the two arms of a torn-apart galaxy"
+held = "Nothing. `python tools/fetch_data.py sagittarius` fetches it"
+terms = "VizieR (CDS) terms"
+cite = "Ramos et al. 2020, doi:10.1051/0004-6361/202037819; CDS/VizieR; Gaia acknowledgement"
+version = "J/A+A/638/A104, table E.1"
+folders = ["papers/dark-sector/observations/other-probes/streams"]
+
+[[data]]
+id = "canucs-bullet"
+name = "Bullet Cluster lens model"
+who = "Rihtaršič and co-workers, CANUCS"
+url = "https://niriss.github.io/lensing.html"
+used = "Checking how dark matter moved in a collision"
+held = "Our calculations only. A script fetches the model"
+terms = "No licence found for the model files"
+cite = "Rihtaršič et al. 2026, A&A 710, A207"
+version = "V1"
+folders = ["papers/dark-sector/observations/other-probes/mergers"]
+
+[[data]]
+id = "h0licow"
+name = "H0LiCOW lens distances"
+who = "H0LiCOW Collaboration"
+url = "https://shsuyu.github.io/H0LiCOW/site/h0licow_data.html"
+used = "Checking distances with bent light"
+held = "Our fits only. A script fetches the chains"
+terms = "No licence found, so we don't copy it"
+cite = "Suyu 2010, 2014; Jee 2019; Chen 2019; Wong 2017, 2020; Birrer 2019; Rusu 2020; doi:10.5281/zenodo.3632967"
+version = "commit 57cf97357e16a94ba0065472bd4185cfbc604aa3; Zenodo v1.0"
+folders = ["papers/dark-sector/observations/further-tests/lenses"]
+
+[[data]]
+id = "pantheon-plus"
+name = "Pantheon+ supernovae"
+who = "Brout, Scolnic and co-workers"
+url = "https://github.com/PantheonPlusSH0ES/DataRelease"
+used = "Checking distances with exploding stars"
+held = "Our fits only. A script fetches the data"
+terms = "No licence found, so we don't copy it"
+cite = "Brout et al. 2022, doi:10.3847/1538-4357/ac8e04; Scolnic et al. 2022, arXiv:2112.03863"
+version = "commit 82af1443540fa9e046c317545c9b93cbbad573f8"
+folders = ["papers/dark-sector/observations/survey/supernova", "papers/dark-sector/observations/further-tests/lenses"]
+
+[[data]]
+id = "moresco-cc"
+name = "Cosmic chronometers"
+who = "Moresco and co-workers"
+url = "https://gitlab.com/mmoresco/CCcovariance"
+used = "Measuring expansion from the ages of galaxies"
+held = "Nothing. `python tools/fetch_data.py chronometers` fetches it"
+terms = "No licence found, so we don't copy it"
+cite = "Moresco et al. 2012 (doi:10.1088/1475-7516/2012/08/006); 2015 (doi:10.1093/mnrasl/slv037); 2016 (doi:10.1088/1475-7516/2016/05/014); 2020 (doi:10.3847/1538-4357/ab9eb0)"
+version = "commit 881413330a7f1e1e5203607d6964db49b4c6c461"
+folders = ["papers/dark-sector/observations/further-tests/geometry-independent"]
+
+[[data]]
+id = "des-weyl"
+name = "Gravitational well measurements"
+who = "Tutusaus, Bonvin and Grimm, from Dark Energy Survey data"
+url = "https://github.com/itutusaus/cosmosis_weyl"
+used = "Testing how gravity wells change over time"
+held = "Averages we worked out. A script fetches the chains"
+terms = "No licence found, so we don't copy it"
+cite = "Tutusaus et al. 2024, doi:10.1038/s41467-024-53363-6"
+version = "commit 2e438b2a575ae07c2ade1f4cb6e31a8db2520b24"
+folders = ["papers/dark-sector/observations/first-tests/growth"]
+
+[[data]]
+id = "grimm-gamma"
+name = "Tests of how dark matter falls"
+who = "Grimm, Bonvin and Tutusaus"
+url = "https://doi.org/10.5281/zenodo.17078450"
+used = "Checking dark matter falls like ordinary matter"
+held = "Small extracts"
+terms = "CC BY 4.0"
+cite = "Grimm et al. 2025, doi:10.1038/s41467-025-65100-8; doi:10.5281/zenodo.17078450"
+version = "v0.1; covariance from arXiv:2502.12843v2"
+folders = ["papers/dark-sector/observations/transfer-tests/velocity"]
+
+[[data]]
+id = "wenzl-eg"
+name = "Lensing and galaxy speed curves"
+who = "Wenzl and co-workers"
+url = "https://arxiv.org/abs/2405.12795"
+used = "Comparing lensing with galaxy speeds"
+held = "Nothing. `python tools/fetch_data.py wenzl` fetches it"
+terms = "No reuse licence found"
+cite = "Wenzl et al. 2025, PRD 111, 043535"
+version = "v2; PDF SHA-256 cd068e05..."
+folders = ["papers/dark-sector/observations/survey/dynamics", "papers/dark-sector/observations/further-tests/halo"]
+
+[[data]]
+id = "blake-eg"
+name = "Galaxy speeds and lensing table"
+who = "Chris Blake; paper by Rauhut, Blake and co-workers"
+url = "https://doi.org/10.5281/zenodo.15726063"
+used = "A second check of lensing against galaxy speeds"
+held = "One small table, unchanged"
+terms = "CC BY 4.0"
+cite = "Blake 2025, doi:10.5281/zenodo.15726063; Rauhut et al. arXiv:2507.16098"
+version = "record 15726063"
+folders = ["papers/dark-sector/observations/survey/dynamics"]
+
+[[data]]
+id = "nanograv-15-timing"
+name = "NANOGrav 15-year data"
+who = "NANOGrav Collaboration"
+url = "https://doi.org/10.5281/zenodo.16051178"
+used = "Looking for a dark field in pulsar timing"
+held = "Our scan results only. The source file is 639 MB"
+terms = "CC BY 4.0"
+cite = "NANOGrav dataset DOI; Agazie et al. 2023, doi:10.3847/2041-8213/acda9a"
+version = "v2.1.0"
+folders = ["papers/dark-sector/observations/other-probes/binary"]
+
+[[data]]
+id = "nanograv-15-kde"
+name = "NANOGrav free-spectrum results"
+who = "NANOGrav Collaboration"
+url = "https://doi.org/10.5281/zenodo.21844115"
+used = "Asking whether gravitational waves could look quantum"
+held = "Summary numbers"
+terms = "CC BY 4.0"
+cite = "NANOGrav KDE DOI; Agazie et al. 2023, doi:10.3847/2041-8213/acdac6; erratum doi:10.3847/2041-8213/ae8764; Lamb et al. doi:10.1103/PhysRevD.108.103019"
+version = "2.0.0"
+folders = ["papers/dark-sector/observations/transfer-tests/skyquantum"]
+
+[[data]]
+id = "inpta-dr2"
+name = "Indian Pulsar Timing Array DR2"
+who = "InPTA Collaboration"
+url = "https://github.com/inpta/InPTA.DR2"
+used = "Estimating what one pulsar could show"
+held = "Nothing. `python tools/fetch_data.py inpta` fetches it"
+terms = "No licence found, so we don't copy it"
+cite = "InPTA DR2 paper, arXiv:2506.16769"
+version = "commit e2806fcb2c238ec38dd80784dfcb1e6c82f54728"
+folders = ["papers/dark-sector/observations/survey/timing"]
+
+[[data]]
+id = "liu-lya"
+name = "Lyman-alpha forest models"
+who = "Liu, Gong and Zhou"
+url = "https://github.com/jianxiangl-astro/lya-mfdm"
+used = "Limiting how light a dark particle can be"
+held = "Our fits only. The README fetches the release"
+terms = "No licence found, so we don't copy it"
+cite = "Liu et al. 2026, doi:10.1088/1475-7516/2026/09/051; Boera et al. 2019, doi:10.3847/1538-4357/aafee4"
+version = "commit 9182aa4d48abed181323fa97b487707a9f0cbb43"
+folders = ["papers/dark-sector/observations/survey/structure"]
+
+[[data]]
+id = "bouwens-hff"
+name = "Early galaxy counts"
+who = "Bouwens and co-workers"
+url = "https://arxiv.org/abs/2205.11526"
+used = "Checking the model makes enough early galaxies"
+held = "A few table entries"
+terms = "CC BY 4.0"
+cite = "Bouwens et al., arXiv:2205.11526"
+version = "v2"
+folders = ["papers/dark-sector/observations/deep-tests/small-scales"]
+
+[[data]]
+id = "zhu-pulsars"
+name = "Binary pulsar measurements"
+who = "Zhu, Freire, Shao, Schlamminger and co-workers"
+url = "https://arxiv.org/abs/1802.09206"
+used = "Limiting changes in pulsar orbits"
+held = "A few quoted numbers"
+terms = "Quoted with credit"
+cite = "See BINARY.md"
+version = "published values"
+folders = ["papers/dark-sector/observations/other-probes/binary"]
+
+[[data]]
+id = "delft-bell"
+name = "Delft Bell test records"
+who = "Hensen and co-workers, TU Delft"
+url = "https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31"
+used = "A genuine Bell violation to test our method on"
+held = "Our recount only. A script fetches the data"
+terms = "4TU terms of use"
+cite = "Hensen et al. 2015, arXiv:1508.05949, doi:10.1038/nature15759; dataset DOI"
+version = "1"
+folders = ["papers/dark-sector/observations/survey/witness"]
+
+[[data]]
+id = "helium-bell"
+name = "Helium atom correlations"
+who = "Athreya, Kannan, Yan and co-workers"
+url = "https://doi.org/10.5281/zenodo.17939482"
+used = "A laboratory control for entangled atoms"
+held = "Three small tables, unchanged"
+terms = "CC BY 4.0"
+cite = "arXiv:2502.12392; doi:10.5281/zenodo.17939482"
+version = "record 17939482"
+folders = ["papers/dark-sector/observations/deep-tests/quantum-control"]
+
+[[data]]
+id = "chou-phonon"
+name = "Two entangled vibrating objects"
+who = "Chou, Qiao and co-workers"
+url = "https://doi.org/10.1038/s41467-025-56454-0"
+used = "Testing an entanglement measure"
+held = "Nothing. `python tools/fetch_data.py chou` fetches it"
+terms = "CC BY-NC-ND 4.0, so we don't share our extract"
+cite = "Chou et al. 2025, Nat. Commun. 16, 1450"
+version = "Source Data workbook MOESM3"
+folders = ["papers/dark-sector/observations/further-tests/response"]
+
+[[data]]
+id = "dania-eth"
+name = "Levitated particle measurements"
+who = "Dania and co-workers, ETH Zurich"
+url = "https://doi.org/10.3929/ethz-b-000738936"
+used = "Checking which measurements prove quantum noise"
+held = "Our fits only"
+terms = "In copyright, non-commercial use only"
+cite = "Dania et al. 2025, doi:10.1038/s41567-025-02976-9; dataset DOI"
+version = "fig2abc.zip"
+folders = ["papers/dark-sector/observations/other-probes/ordering"]
+
+[[data]]
+id = "crossno-graphene"
+name = "Graphene heat flow"
+who = "Crossno and co-workers"
+url = "https://arxiv.org/abs/1509.04713"
+used = "Comparing the theory with a real material"
+held = "Points we read by eye from a published graph"
+terms = "Quoted with credit"
+cite = "Crossno et al. 2016, Science 351, 1058"
+version = "arXiv PDF"
+folders = ["papers/gravity/gravity-04"]
+
+[[data]]
+id = "lucas-graphene"
+name = "Graphene conductivity"
+who = "Lucas and co-workers"
+url = "https://arxiv.org/abs/1510.01738"
+used = "Comparing charge flow and heat flow"
+held = "Five points we read by eye from a published graph"
+terms = "Quoted with credit"
+cite = "Lucas et al. 2016, PRB 93, 075426"
+version = "arXiv PDF"
+folders = ["papers/gravity/gravity-04"]
+
+[[data]]
+id = "katz-qmc"
+name = "Quantum Monte Carlo conductivities"
+who = "Katz, Sachdev, Sørensen and Witczak-Krempa"
+url = "https://arxiv.org/abs/1409.3841"
+used = "Comparing a gravity model with a simulation"
+held = "Seven points we read by eye from a published graph"
+terms = "Quoted with credit"
+cite = "Katz et al. 2014, PRB 90, 245109; Witczak-Krempa et al. arXiv:1309.2941"
+version = "v2"
+folders = ["papers/gravity/gravity-04"]
+
+[[data]]
+id = "class"
+name = "CLASS"
+who = "Lesgourgues, Tram, Schöneberg and co-workers"
+url = "https://github.com/lesgourg/class_public"
+used = "Software: works out what a model universe looks like"
+held = "Our patch only. A script downloads CLASS"
+terms = "Free to use if you cite it (v3.3.4)"
+cite = "Blas, Lesgourgues & Tram 2011, arXiv:1104.2933"
+version = "v3.3.4"
+folders = ["papers/dark-sector/observations/deep-tests/boltzmann"]
+
+[[data]]
+id = "camb"
+name = "CAMB"
+who = "Antony Lewis and Anthony Challinor"
+url = "https://github.com/cmbant/CAMB"
+used = "Software: starting patterns of matter"
+held = "Our outputs only"
+terms = "LGPL with extra conditions"
+cite = "Lewis, Challinor & Lasenby 2000, arXiv:astro-ph/9911177"
+version = "not pinned here"
+folders = ["papers/dark-sector/observations/deep-tests/small-scales"]
+
+[[data]]
+id = "superrad"
+name = "SuperRad"
+who = "Siemonsen, May and East"
+url = "https://pypi.org/project/superrad/0.3.0/"
+used = "Software: clouds around spinning black holes"
+held = "Our outputs only"
+terms = "BSD 3-Clause"
+cite = "arXiv:2211.03845 and arXiv:2410.21442"
+version = "0.3.0"
+folders = ["papers/dark-sector/observations/other-probes/kerr"]
+
+[[data]]
+id = "cobaya"
+name = "Cobaya"
+who = "Jesús Torrado and Antony Lewis"
+url = "https://github.com/CobayaSampler/cobaya"
+used = "Software: a check on our Planck scoring"
+held = "Nothing"
+terms = "LGPL with extra conditions"
+cite = "Torrado & Lewis 2021, arXiv:2005.05290"
+version = "commit b76b6fed2a6c8c5594c6f92d5058bef10079746a"
+folders = ["papers/dark-sector/observations/deep-tests/likelihood"]

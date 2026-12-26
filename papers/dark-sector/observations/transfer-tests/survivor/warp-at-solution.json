@@ -1,0 +1,20 @@
+{
+  "fixed_alpha0": 0.00048828125,
+  "shape_min_over_today": 0.9999477009159903,
+  "shape_max_over_today": 0.999998802989519,
+  "galaxies": 3968,
+  "data_sha256": "a8c5bfe8cd85f2eab19af3b29a86dd3cc5af3b12dcdd336458d580fcd893978f",
+  "likelihood_source_sha256": "ad6f939389ee9d9c39ccbdd32864203e57e361e98fe24795cb96995e98d1dd06",
+  "delta_minus2ln_marginal_likelihood_nuisance_order_3": {
+    "fiducial": 4.018685987961362,
+    "alternative_radius": 2.2626417293577106
+  },
+  "delta_minus2ln_marginal_likelihood_nuisance_order_5": {
+    "fiducial": 4.018698624095123,
+    "alternative_radius": 2.262665405884036
+  },
+  "delta_minus2ln_marginal_likelihood_nuisance_order_7": {
+    "fiducial": 4.018697593128309,
+    "alternative_radius": 2.262665203954384
+  }
+}

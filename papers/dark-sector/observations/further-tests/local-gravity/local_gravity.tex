@@ -1,0 +1,159 @@
+\subsection{A local dark-force test of two identical-expansion histories}
+\label{sec:galaxy-warps}
+
+Consider the two increasing-radius solutions of v10 Eq.~(19), with
+$M=(8\pi G)^{-1/2}$, $b=M$, $a_i=0.25$, $x_i=\chi_i/M=1.2$ or $1.8$.
+Both have reference $(\Omega_{c0}^{\rm ref},\Omega_{b0},\Omega_\Lambda)
+=(0.25,0.05,0.70)$ and the same $H(a)$. In a locally harmonic phase
+with $m\propto 1/\chi$, the dimensionless charge per unit mass is
+$\beta=M\partial_\chi\ln m=-1/x$. An unscreened pair of phase elements feels
+an attractive scalar force of strength $\alpha=2\beta^2$ relative to their
+Newtonian attraction at separations short compared with the range. Stars
+have zero direct charge. At fixed phase number $n$, the curvature setting
+that range is $\mu^2=U_{,\chi\chi}+n m_{,\chi\chi}
+=U_{,\chi\chi}+2\rho_\theta/\chi^2$.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Local charge and mediator range for the v10 designer histories.
+Ranges use $H_0=70\,{\rm km\,s^{-1}\,Mpc^{-1}}$. The force ratio compares
+the static prediction to the published systematic envelope, under the
+source and halo assumptions in the text.}
+\begin{tabular}{rrrrrr}
+\hline
+$x_i$ & $x_0$ & $\Omega_{\theta0}$ & $\mu_0^2/H_0^2$ &
+$c/\mu_0$ (Mpc) & $\alpha_0$ (ratio to envelope)\\
+\hline
+1.2 & 2.3409 & 0.1068 & 2.514 & 2701 & 0.3650 (215)\\
+1.8 & 3.2025 & 0.0781 & 2.719 & 2597 & 0.1950 (115)\\
+\hline
+\end{tabular}
+\end{table}
+
+Desmond and Ferreira measured U-shaped warps in 3,968 edge-on SDSS disks.
+They compared the bending direction with a reconstructed external field,
+allowing for disk self-gravity, measurement error, baryonic scatter and
+outliers. Their fiducial 95\% bound is $\alpha<7.7\times10^{-4}$ at
+8 Mpc. Their systematic envelope is $1.7\times10^{-3}$, which they also
+adopt at longer range. The release gives the operation explicitly. The
+largest calibrated systematic factor is 1.882 (the face-on effective-radius
+prescription), with an additional 14.36\% Monte Carlo allowance, giving
+0.001645. This envelope spans model variations and has no single posterior
+(\href{https://arxiv.org/abs/2610.24618}{arXiv:2610.24618}, Table I).
+
+\paragraph{A fit to the individual galaxies.}
+We refit the public matched-filter $r$-band warp statistics and the density-field
+realisations at 8 Mpc (\href{https://doi.org/10.5281/zenodo.23343105}{data release}).
+For each NSA redshift $z_i$ we set $A_i=A[x_0/x(z_i)]^2$, with $A$ the present
+effective force in the published static template. We use the original 3,968
+galaxies, their published errors $e_i$ and 27,531 nonzero mixture weights. With
+$M_{ik},C_{ik}$ the mean and variance of the unit-strength predicted warp
+including the disk response and $W_{ik}$ its mixture weights, the likelihood is
+\begin{equation}
+ \mathcal L=\prod_i\sum_k W_{ik}\,t_\nu\!\left(w_i-A_iM_{ik};
+            \sqrt{\sigma^2+e_i^2+A_i^2 C_{ik}}\right).
+\end{equation}
+Here $t_\nu(y;s)$ denotes the centred Student density with scale $s$.
+This retains the released approximation of adding prediction and noise variances.
+We integrate $\sigma$ and $\ln\nu$ by two-dimensional Gauss--Hermite quadrature,
+using flat priors on $A\in[0,0.02]$, $\sigma\in[0.0002,0.003]$ and
+$\ln\nu\in[\ln 0.5,\ln 100]$. For constant strength our limits reproduce
+both released 95\% quantiles to within 0.04\%. Changing the quadrature order
+from three to five per dimension or doubling the near-zero amplitude spacing
+changes all six upper limits by less than 0.05\%.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Direct static-template fits to the warp statistics. Entries give the
+one-sided posterior 95\% limit on effective present strength $A$ and, in
+parentheses, its fraction of the designer prediction $\alpha_0$.}
+\begin{tabular}{lcc}
+\hline
+Strength shape & Fiducial disk radius & Face-on radius alternative \\
+\hline
+Constant & $0.0007645$ & $0.0014385$ \\
+$x_i=1.2$ & $0.0007476$ ($0.00205$) & $0.0014046$ ($0.00385$)\\
+$x_i=1.8$ & $0.0007510$ ($0.00385$) & $0.0014114$ ($0.00724$)\\
+\hline
+\end{tabular}
+\end{table}
+All six posteriors peak at zero. The galaxies span $z=0.00136$--$0.05893$,
+across which the template reaches at most $1.034\alpha_0$ and $1.027\alpha_0$.
+With a common prior on $A$, the fiducial marginal likelihood ratios for the two
+rolling shapes relative to a constant are 0.984 and 0.987. The data constrain
+their normalisations while providing negligible discrimination of their slopes.
+A separate refit of four matched field realisations at 8 and 20 Mpc gives ratios
+of upper limits $A_{95}(20)/A_{95}(8)=0.721$--$0.834$ for the rolling shapes.
+All eight constant-force controls reproduce the corresponding released quantile
+to within 0.14\%. Larger volumes are needed to model the actual cosmological
+radial range. The full designer strengths also lie above the $A=0.02$ upper
+edge of the weak-response fit. The reported fractions quantify the suppression
+required to enter its allowed region, without extrapolating its likelihood to
+unsuppressed amplitudes.
+
+The two predictions exceed the envelope if the phase sources the mapped
+dark density, dominates the responding halo and produces the static
+unscreened galaxy response used to calibrate the warp. Their phase
+fractions of \emph{reference} dust are 0.427 and 0.312. There is no extra
+uncoupled dust in these examples. In a different, mixed model, if the
+external source and accelerated halo contain phase fractions $F_s,F_h$
+of the dark mass assigned in that template and are otherwise co-spatial
+and locked, the differential response scales as $\alpha F_s F_h$.
+Reconciliation by dilution alone would require $F_sF_h\lesssim0.0047$
+or $0.0087$, respectively. Relative spatial bias or segregation would
+require remodelling. The survey reconstructs the force field assuming
+$\Lambda$CDM growth, and the large couplings here could change that field,
+halo profiles and disk response. Rolling mass also produces a relative
+acceleration $-\dot{\ln m}\,\boldsymbol v_\theta$. It points along the
+peculiar velocity on these outward-rolling solutions and can reinforce
+infall. A recalibrated likelihood would require velocities and the
+time-dependent force direction for each system.
+
+\paragraph{Environmental check.}
+We solve the spherical, quasistatic field equation at $a=1$ for a toy
+phase halo with 200 kpc radius and excess number density chosen to give
+$200\rho_{\rm crit}$ at the background field value. We subtract the
+homogeneous source, retain the full inverse-mass dependence inside the
+sphere and match to a decaying exterior Yukawa solution.
+The reconstruction defines $U$ only along the background path. For the
+small excursions beyond its endpoint we use a quadratic continuation
+matching its first two derivatives. The centre shifts by only
+$\delta\chi/\chi_0=1.19\times10^{-7}$ and $6.38\times10^{-8}$.
+The resulting surface force ratios are 0.364975 and 0.195002.
+The curvature ranges inside these illustrative halos are 288 and
+391 Mpc. Even evaluating the same local curvature at a uniform phase
+density of $0.4\,{\rm GeV\,cm^{-3}}$ gives 14.7 and 20.1 Mpc, much
+larger than a galactic radius. The latter values are in-medium lengths,
+not the propagation range across intergalactic space. This checks one
+minimal continuation. A separate screening sector or sharp new structure
+in the unmeasured potential would change the test.
+
+Satellite simulations illustrate the dependence on astrophysical modelling.
+The Sagittarius leading/trailing stream ratio challenges a force near a
+tenth of gravity in the models of Kesden and Kamionkowski
+(\href{https://doi.org/10.1103/PhysRevLett.97.131303}{PRL 97, 131303}).
+Keselman, Nusser and Peebles produced symmetric streams even for a strong
+force when the halo separates before a centrally star-dominated progenitor
+disrupts (\href{https://doi.org/10.1103/PhysRevD.80.063517}{PRD 80, 063517}).
+For Fornax, Zamlung and Nusser found extensive disruption for forces roughly
+$0.6$ times gravity or greater in their simulated histories
+(\href{https://doi.org/10.1103/tqzj-28gz}{PRD 113, 023511}). Neither of
+our present strengths reaches that threshold. These benchmarks do not
+supply a likelihood for our time-varying force.
+
+\paragraph{A bound on otherwise hidden mass drift.}
+If the unscreened warp envelope applies to the local field, it demands
+$\chi_0/M>\sqrt{2/0.0017}=34.3$. For any $b>0$ on the designer family,
+$|dx/d\ln a|=\sqrt{3\Omega_c^{\rm ref}(a)(1-b/\chi)}
+\leq\sqrt{3\Omega_c^{\rm ref}(a)}$. The inverse mass law gives
+\begin{equation}
+ \left|\frac{m_0}{m(z)}-1\right|=\frac{|x(z)-x_0|}{x_0}
+ \ \leq\sqrt{\frac{0.0017}{2}}\int_{1/(1+z)}^1
+ \sqrt{3\Omega_c^{\rm ref}(a)}\,d\ln a.
+\end{equation}
+At the reference fractions above, the cap is 2.34\% since $z=1$,
+4.53\% since $z=2.33$ and 5.36\% since $z=3$. The two illustrated
+solutions give 48.74\% and 43.79\% since $z=3$. This conversion uses
+the local upper envelope once, at the present epoch, and permits the
+coupling to vary over the trajectory. Its application requires the same
+halo and force-template assumptions as the local comparison.

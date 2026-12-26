@@ -1,0 +1,298 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Counting fast instabilities of planar black branes},pdfauthor={Andrew Ward},pdfsubject={Quartic scalar in the fixed geometry limit}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 06}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+
+\newcommand{\op}{\mathcal L}
+\newcommand{\Sop}{\mathsf H}
+\newcommand{\J}{\mathcal J}
+\newcommand{\vb}{v_{\mathrm B}}
+\newcommand{\vv}{\vb^2}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 06\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+Counting fast instabilities\\of planar black branes\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A nodal theorem for a quartic scalar in the\\fixed Schwarzschild--AdS$_4$ geometry\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+{\small 26 December 2026\enspace $\cdot$ \enspace Working paper for independent review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\sub{Abstract}
+Consider a nonzero regular static scalar profile with $i$ interior zeros, fast source-free decay and potential derivative $m^2 F-gF^3$, where $m^2\ge0$ and $g>0$. We give an argument that the homogeneous linear scalar equation has
+\[
+ \boxed{\text{exactly }i\text{ modes with growth rate }\Omega>2\pi T.}
+\]
+There is no mode at equality and at least one more growing mode lies below this rate. A weighted derivative controls the upper count. Each finite interval between zeros supplies a fast trial. A phase estimate near the horizon removes the restriction on the horizon amplitude used in our earlier draft.
+
+The large negative coupling limit studied by Buchel is one case. Two numerical formulations agree on the fast counts for indices zero through ten. Six further profiles test two other masses. We give a finite momentum corollary and a counterexample to counting from a single profile in a general multiplet.
+
+\tagline{\textbf{Scope.} The count assumes the specified background exists. It covers the linear scalar sector of a fixed geometry. It gives neither a complete slow spectrum nor a universal law of gravitational instability.}
+
+\vfill
+{\footnotesize AI systems contributed the proposed proof, computations, literature search and writing. The author invites independent verification and makes no priority claim.\par}
+\newpage
+\linespread{1.08}\selectfont
+\section{The question and the operator}
+\tight
+Buchel~\cite{buchel} found an instability in a holographic ordered phase. Figure 11 shows growing modes for three backgrounds. Does the number of zero crossings of the background tell us how many rapidly growing disturbances can occur? Earlier nodal counts in Einstein--Yang--Mills theory~\cite{volkov} and numerical evidence on a spherical background~\cite{fm} motivate the question. Our focus is a split at a nonzero growth rate.
+
+Set the horizon radius in the inverse radial coordinate and the AdS radius to one. With $v=1-x^3$, $0<x<1$ and $\D z=\D x/v$ measured from $x=0$, use
+\[
+ \D s^2=x^{-2}[-v\D t^2+v^{-1}\D x^2+\D\mathbf r_2^2],
+ \qquad 4\pi T=3 .
+\]
+Let $F$ solve the fixed-metric equation $\Box F=m^2 F-g F^3$ statically,
+\begin{equation}\label{bg}
+ x^2v F_{xx}-x(2+x^3)F_x-m^2 F+g F^3=0 .
+\end{equation}
+Assume a smooth regular horizon, $F(1)\ne0$, and $F\sim a x^{\Delta}$ with $a\ne0$, $\Delta=(3+\sqrt{9+4m^2})/2$ and differentiated asymptotics. Take $m^2\ge0$, $g>0$. For $m^2=g=4$ these are Buchel's rescaled limiting equations (31), (106)--(109). In that limit the physical field tends to zero but its rescaled profile remains in the Hessian. Changing $g$ alone rescales $F$.
+
+For $\delta F=x\psi(z)e^{\Omega t}$ the scalar equation reads
+\begin{align}
+ \mathsf H\psi&=-\Omega^2\psi,\quad
+ \mathsf H=-\partial_z^2+V-3gv y^2,\qquad y=F/x,\label{spec}\\
+ V&=v(m^2+2+x^3)/x^2,\qquad -y_{zz}+Vy=gv y^3 .\nonumber
+\end{align}
+Use the fast extension in $L^2(\D z)$. The positive inverse-square coefficient at zero is at least two. The potential at infinity decays exponentially, giving essential spectrum $[0,\infty)$ by half-line Schr\"odinger theory~\cite{teschl}. A negative eigenvalue selects $e^{-\Omega z}$ at the horizon, regular in $t-z$. Conversely a growing ingoing mode is square integrable and its squared frequency real, so it grows without oscillation. Count multiplicities. Set $\sigma=\Omega/3$ throughout.
+
+\newpage
+\section{How the turns bound the count}
+\tight
+Label the $i$ interior zeros of $F$ in order. A finite lobe runs from the boundary to the first zero or between successive zeros. Equation~(\ref{bg}) implies
+\[
+ E=\tfrac12 x^2vF_x^2+\tfrac g4 F^4-\tfrac{m^2}2 F^2,
+ \qquad E_x=3x(1-x^3/2)F_x^2 .
+\]
+Since $E(0)=0$, $E>0$ in the interior. At a turn $gF^2>2m^2$, so $F_{xx}$ has sign opposite to $F$. Each finite lobe therefore has exactly one turn. Horizon regularity gives $3F_x(1)=gF(1)^3-m^2F(1)$, with the sign of $F(1)$ by the same energy argument. The last lobe cannot turn. Hence there are exactly $i$ turns.
+
+\sub{A weighted derivative}
+Direct differentiation of (\ref{bg}), or the limiting neutral variation of~\cite{ward,camera}, gives
+\begin{equation}\label{key}
+ \Psi=\sqrt v F_x,\qquad \mathsf H\Psi=-\tfrac94 x^4\Psi .
+\end{equation}
+For a check, substitute $F_{xx}=[x(2+x^3)F_x+m^2F-gF^3]/(x^2v)$ before applying $v\partial_x$ a second time. The script \code{verify.py} checks this identity symbolically. The multiplier varies with position. The function $\Psi$ is $O(x^{\Delta-1})$ near zero and $O(e^{-3z/2})$ at infinity.
+
+Split $\Psi$ at its $i$ zeros. Extension of each part by zero preserves the form domain. Equation~(\ref{key}) gives $i+1$ disjoint negative trials, hence at least $i+1$ growing modes. Conversely impose zero trace at all $i$ turns on a general test $u$. Integrating on the pieces gives
+\[
+ \langle u,(\mathsf H+9/4)u\rangle
+ =\int\Psi^2 |(u/\Psi)_z|^2\,\D z+\tfrac94\int(1-x^4)|u|^2\,\D z>0
+\]
+for nonzero $u$, first on functions supported away from the cuts and then by form closure (the lower bound suffices). The fixed traces cost at most $i$ dimensions. A span of $i+1$ eigenmodes with $\Omega\ge3/2$ would intersect that subspace. Thus at most $i$ can be that fast.
+
+\newpage
+\section{One fast trial per finite lobe}
+\tight
+Let $[a,b]$ denote a finite lobe in optical distance $z$. Test with $y=F/x$ there, extended by zero elsewhere. Integrate (\ref{spec}) to obtain
+\[
+ \langle y,\mathsf H y\rangle=-2\int_a^b(y_z^2+Vy^2)\,\D z .
+\]
+It suffices to make the integral strictly larger than $(9/8)\|y\|^2$ on every finite lobe. The trials have disjoint interiors. Write $L=\sqrt{2}\pi/3$.
+
+\sub{Two immediate cases}
+If $b-a\le 2L$, Dirichlet Poincar\'e gives $\int y_z^2\ge\pi^2\|y\|^2/(2L)^2$ and $V>0$ supplies strictness. Suppose instead $b-a>2L$. If $V(b-L)\ge9/8$, use the decreasing potential on $[a,b-L]$ and the one-ended Poincar\'e inequality on $[b-L,b]$. The latter follows by reflection at $b-L$, since $y(b)=0$. Its constant is $\pi^2/(4L^2)=9/8$. The positive potential on that last segment again gives strictness.
+
+\sub{What a remaining long lobe would require}
+We are left with $b>2L$ and $V(b-L)<9/8$. Write $x_b=x(b)$ and $v_b=v(x_b)$. The primitive
+\[
+ z(x)=-\tfrac13\log(1-x)+\tfrac16\log(1+x+x^2)
+ +\tfrac1{\sqrt3}\big[\arctan((2x+1)/\sqrt3)-\pi/6\big]
+\]
+gives $z(0.95)<L$ and $z(0.9994)<2L$. Thus $x_b>0.9994$ and $v_b<0.0018$. Since $(\log v)_z=-3x^2$ and $V/v=(m^2+2)/x^2+x$ decreases, we have
+\[
+ V(b)<(9/8)e^{-2.7L}<0.021 .
+\]
+We will use the solution beyond $b$ to bound its slope at $b$, then integrate backwards to force a previous zero much sooner than $2L$. The size of the horizon value never enters.
+
+\newpage
+\section{The outgoing slope and the return}
+\tight
+\sub{Forward from the zero}
+Choose the sign so that $Y(u)=\pm\sqrt{g v_b}\,y(b+u)$ starts with $Y'(0)=A>0$. Up to its first stationary point,
+\[
+ Y''=V(b+u)Y-G Y^3,\qquad G=v(b+u)/v_b\le e^{-\alpha u},
+ \quad V(b+u)\le0.024 e^{-\alpha u},\quad\alpha=2.99 .
+\]
+Here and below $v(z)$ denotes $v(x(z))$. If there is no stationary point use the limit $Y'(\infty)=0$ from regularity. Integrating twice and dropping the negative cubic yields $Y(u)/u\le A+\int_0^u tV(b+t)[Y(t)/t]\D t$. Gronwall gives $Y\le Au\exp(0.024/\alpha^2)$. Integrating the equation for $Y'$ to its first zero or the stated limit now gives
+\[
+ A\le A^3 e^{3(0.024)/\alpha^2}\int_0^\infty u^3 e^{-\alpha u}\D u,
+ \qquad A^2\ge\frac{\alpha^4}{6e^{3(0.024)/\alpha^2}}>3.5^2 .
+\]
+
+\sub{Back towards the boundary}
+Put $r=e^{b-z}$, $U(r)=\mp\sqrt{g v_b r}\,y(b-\log r)$, with the sign giving $U'(1)=A$. On $1\le r\le4$, a direct change of variable gives
+\[
+ U''=-J U^3+W U,\quad J=\frac{v(b-\log r)}{v_b r^3},
+ \quad W=\frac{V(b-\log r)-1/4}{r^2}.
+\]
+Since $v\le v_b r^3<0.1152$, $x>0.95$ here. Also $\D\log J/\D\log r=-3(1-x^2)\in[-3v,0]$. Hence $1\ge J\ge\exp[-0.0018(4^3-1)]>0.87$. The factor $V/v$ grows by at most $1/0.95^2$ relative to its value at $b$. Thus $V\le0.024r^3$ and
+\[
+ W\le0.096,\qquad \int_1^4|W|\D r\le3/16+0.024(15/2)<0.368 .
+\]
+
+\newpage
+\section{The phase forces a zero of the field}
+\tight
+Keep $r$ as the independent variable. Let $D=U'^2/2+JU^4/4$. The solution cannot have both $U$ and $U'$ zero at a regular point, so $D>0$. Since $J'\le0$,
+\[
+ (D/J)'=WUU'/J-J'U'^2/(2J^2)\ge-|WUU'|/J .
+\]
+Use $|UU'|\le2\sqrt J(D/J)^{3/4}$ to get $[(D/J)^{1/4}]'\ge-|W|/(2\sqrt J)$. The slope estimate and integrated bound on $W$ give, throughout $[1,4]$,
+\[
+ D\ge 0.87\left[(3.5^2/2)^{1/4}-0.368/(2\sqrt{0.87})\right]^4>3 .
+\]
+Take $\omega=9/4$ and the continuous angle $\theta=\arg(U'+i\omega U)$ starting at zero. It obeys
+\[
+ \theta'=\omega\frac{U'^2+JU^4-WU^2}{U'^2+\omega^2U^2}.
+\]
+Indeed $U'^2/2+JU^4=D+3JU^4/4\ge\sqrt{3DJ}\,U^2$, and $\sqrt{3DJ}-0.096>\omega^2/2$. Thus $\theta'\ge\omega/2$ and $\theta(4)\ge27/8>\pi$. Reaching $\pi$ forces a zero within $\log 4<2L$ before $b$. This contradicts the remaining long-lobe case.
+
+\sub{Conclusion of the proof}
+The $i$ finite trials give an $i$-dimensional subspace strictly below $-9/4$. Together with the upper count on page 3, this gives exactly $i$ fast modes and none at equality. At least one of the $i+1$ or more negative eigenvalues lies strictly between $-9/4$ and zero. This also covers $i=0$.
+
+\tagline{The proof restricts neither the horizon amplitude nor the number of nodes. It does require a regular source-free profile with the stated nodes. The slope and phase estimates replace the amplitude check on page 12 of Gravity 05.}
+
+\newpage
+\section{Where the rule holds and fails}
+\tight
+\sub{Finite spatial momentum}
+In this same fixed metric a Fourier wave with planar wave vector of magnitude $k$ adds $k^2v$ to $\mathsf H$ by the spatial Laplacian. As $0<v\le1$, min--max bounds each discrete eigenvalue's upward shift by $k^2$ while below the continuum. Hence the fast count cannot increase. For $i>0$ let $R_j$ be twice the integral on page 4 divided by the norm squared on finite lobe $j$. All $i$ fast modes persist if
+\[
+ k^2<\min_{1\le j\le i}R_j-9/4 .
+\]
+The right side is strictly positive by the proof. For a measured longest finite length $\ell$ one may use $2\pi^2/\ell^2-9/4$ instead whenever positive. In the other direction, $k^2\ge 3g\sup y^2$ makes the full potential nonnegative. The count at $k=0$ cannot hold for all wavelengths on an excited branch.
+
+\sub{A counterexample with another field}
+Give a second canonical scalar $\chi$ zero background and add to the potential
+\[
+ \tfrac12[M^2-\Lambda h(F)]\chi^2,\qquad M^2\ge0 .
+\]
+Choose smooth $h\ge0$ vanishing near $F=0$ and strictly positive on some interior field range traversed by the profile. This preserves the active solution, its nodes, temperature and the second field's boundary mass. The linearised sectors decouple. The transverse radial operator acquires a term $-\Lambda v h(F)/x^2$.
+
+Choose any finite number $N$ of disjoint smooth nonzero test functions supported in an interior interval on which $v h(F)/x^2$ has a positive lower bound. All their Rayleigh quotients fall below $-9/4$ for sufficiently large $\Lambda$. Disjoint support gives at least $N$ fast transverse modes. The same active profile therefore permits arbitrarily many additional fast modes across different actions.
+
+\tagline{Counting all instabilities from the shape of one field alone fails. Charge, dynamical metric perturbations at finite coupling and additional matter require their own perturbation operators. The threshold in this proof comes from (\ref{key}). No statement about quantum chaos follows.}
+
+\newpage
+\section{Eleven backgrounds in the quartic limit}
+\tight
+\includegraphics[width=\linewidth]{rates.pdf}
+\figcap{1}{The 66 resolved rates at $m^2=g=4$. On the left each column represents one background. On the right the distance below threshold uses a logarithmic scale. The dashed threshold on the left corresponds to $\Omega=2\pi T$.}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+Nodes & Fast modes & Fastest fast & Lowest fast & Resolved slow\\
+\midrule
+\input{rates-table.tex}
+\end{tabular}
+\end{center}
+Entries are $\sigma=\operatorname{Im}\omega/(4\pi T)$ for $e^{-i\omega t}$, rounded numerical estimates. For index two the fastest exponential rate is about $6.27$ times the slow one. Figure 11 of~\cite{buchel} shows the slower growing modes on indices zero through two. Our three faster rates on the two excited backgrounds lie above the plotted range. We do not infer an assertion of completeness from that figure.
+
+The slowest resolved rate approaches $0.5$ over this sample. We have no asymptotic theorem for it and cannot exclude further near-zero modes from these calculations.
+
+\newpage
+\section{Independent checks and limitations}
+\tight
+\sub{Background and frequency calculations}
+We match $F$ and $F_x$ from the two endpoints, repeating with different cutoffs and matching points. For $m^2=g=4$ we use
+\[
+ F=a x^4(1+2x^3/3+\cdots),\qquad F_x(1)=4F(1)(F(1)^2-1)/3 .
+\]
+The seeds select particular roots. Counts of crossings and turns agree between shots. The largest observed finite lobe has optical length about $1.428$. These numerical checks do not enclose the nonlinear solutions or prove their uniqueness.
+
+\code{spectrum.py} diagonalises a centred difference operator on $0<z<10$ with 18,000 and 36,000 cells, extrapolates the rates assuming second-order convergence and checks a length-12 box at the fine spacing. Separately put $\psi=x^3e^{-3\sigma z}u(x)$ in (\ref{spec}). The regular ingoing problem is
+\[
+ xv u''+(6-9x^3)u'+(12F^2/x-16x^2)u
+   =6\sigma(xu'+3u).
+\]
+Chebyshev collocation of degree $240+20i$ retains both regular endpoint equations. We compare real positive roots above $0.01$ to the box results. Across the 66 matched rates, the largest absolute difference is below $1.4\times10^{-6}$. These formulations share the same equations, so agreement cannot exclude a shared modelling error.
+
+\sub{Changing the mass}
+At $m^2=0$, $g=4$, direct substitution verifies an exact nodeless solution
+\[
+ F(x)=\frac{3x^3}{\sqrt2(2-x^3)} .
+\]
+The sampled discrepancy from the shot was below $10^{-9}$. The file \code{mass\_check.py} also uses $m^2=7/4$. At each mass we tested indices zero, one and two with two background fits and the three optical grids. The two-node fast pairs were $(2.77366,1.90793)$ and $(2.93934,1.94083)$ respectively. Across all 17 profiles the tests resolved 61 fast and 17 slower growing modes. These are computations in a scalar model. They are not observations of astrophysical black holes.
+
+\newpage
+\section{Relation to earlier work}
+Buchel~\cite{buchel} established the instability motivating this calculation. Volkov et al.~\cite{volkov} proved a precise index count in a different gravitational system. Ficek and Maliborski~\cite{fm} reported numerical evidence of $i+1$ unstable modes for an $i$-node scalar solution on a spherical background. Our proposed contribution is the exact split at a nonzero thermal rate in the planar limiting problem. Our argument permits additional slow instabilities.
+
+Mohsenvand~\cite{camera} gives the neutral weighted variation for a fast massless multiplet. Our earlier draft~\cite{ward} used the scalar version and a length estimate restricted to $3\le |F(1)|\le12$ at $m^2=g=4$. The new analytic step is on pages 4--6. Checking both changes of radial variable, the phase inequality and the assumed endpoint behaviour would be particularly useful.
+
+\sub{Reproducibility}
+The accompanying archive contains the full numerical tables, the scripts to regenerate them and the TeX sources. \code{verify.py} checks symbolic identities and uses interval arithmetic for the numerical margins in the analytic argument. The shooting and eigenvalue calculations use ordinary floating-point arithmetic. No conclusion depends on interpreting a numerical non-detection as a theorem.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{9}
+\bibitem{buchel} A. Buchel, \emph{The fate of the conformal order}, Eqs.~(31), (106)--(109) and Fig.~11. \arx{2011.11509v2}.
+\bibitem{volkov} M. S. Volkov et al., \emph{The number of sphaleron instabilities of the Bartnik--McKinnon solitons and non-Abelian black holes}. \arx{hep-th/9502045}.
+\bibitem{fm} F. Ficek and M. Maliborski, \emph{Dynamics of nonlinear scalar field with Robin boundary condition on the Schwarzschild--Anti-de Sitter background}, Sec.~3. \arx{2312.02760}.
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, Sec.~XXIII and Appendix G. \arx{2612.01537v2}.
+\bibitem{ward} A. Ward, \emph{Stability and the butterfly velocity of black branes}, Gravity 05, pp.~7--14 (25 December 2026). AI-assisted working paper.
+\bibitem{teschl} G. Teschl, \emph{Mathematical Methods in Quantum Mechanics}, 2nd ed., AMS, 2014, Chs.~4 and 9.
+\end{thebibliography}
+\endgroup
+\end{document}

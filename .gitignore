@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+*.aux
+*.synctex.gz
+.DS_Store
+
+# Outside data without a clear licence for copies. Run: python tools/fetch_data.py
+papers/dark-sector/observations/first-tests/data/bk18/BK18_r_likelihood_20210607.txt
+papers/dark-sector/observations/survey/distortions/monopole.txt
+papers/dark-sector/observations/further-tests/geometry-independent/data/HzTable_MM_BC03.dat
+papers/dark-sector/observations/further-tests/geometry-independent/data/data_MM20.dat
+papers/dark-sector/observations/survey/timing/j1909_timing.csv
+papers/dark-sector/observations/other-probes/acoustic/bandpowers.csv
+papers/dark-sector/observations/other-probes/streams/ramos_counts_by_degree.csv
+papers/dark-sector/observations/survey/dynamics/wenzl_cmass.csv
+papers/dark-sector/observations/survey/dynamics/wenzl_lowz.csv
+papers/dark-sector/observations/further-tests/halo/wenzl_cmass.csv
+papers/dark-sector/observations/further-tests/halo/wenzl_lowz.csv
+papers/dark-sector/observations/further-tests/response/chou_matrix_entries.csv
+compact_samples.npz

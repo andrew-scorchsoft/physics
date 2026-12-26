@@ -1,0 +1,973 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Two black branes, one shear response},pdfauthor={Andrew Ward},pdfsubject={A charged inverse problem with finite-duration shear and current data}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 04}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}25 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 04\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+Two black branes,\\one shear response\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}What an electric current adds to the reconstruction\\of a charged spacetime\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+{\small 25 December 2026\enspace $\cdot$ \enspace Working paper for independent review\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\sub{Abstract}
+Could two horizons look identical to a shear experiment at every frequency and still spread a disturbance at different speeds? We construct two planar black branes in a single four-dimensional Einstein--Maxwell theory with two neutral scalars. They agree in temperature, entropy density, chemical potential, charge density, pressure and homogeneous shear spectrum. Their squared butterfly speeds differ by a factor of $e^{-1/60}$. We check local thermodynamic stability and give rational positivity certificates, including the longitudinal sector at every positive momentum conditional on the stated master equations and boundary reduction.
+
+We then study what one more response can determine. For each duration we minimise the quadratic cost of sustaining a weak mean shear stress, and separately an electric current. After accounting for conserved momentum, the two curves determine the exterior redshift factor through coupled first-order equations. We bound the effect of absolute errors, give an enclosure for discrete samples and derive an upper bound on the butterfly speed. We also construct a smooth ambiguity for any open gap in the retained current costs, even if one fixes finitely many additional current frequencies. A wave calculation tests the inverse on both branches.
+
+\tagline{\textbf{Scope.} These results assume classical field equations. The interpretation of the costs as quantum relative entropy also assumes a thermal response dictionary. Neither the microscopic origin of gravity nor the existence of a quantum dual for the examples follows from this calculation.}
+
+\vfill
+{\footnotesize\color{ink}AI systems contributed the derivations, computer experiments and writing. The calculations here use synthetic data. A separate companion examines published numerical and laboratory results. Neither text has undergone independent peer review. No priority claim is made.\par}
+
+\newpage
+\linespread{1.12}\selectfont\section{What can the experiment distinguish?}
+Place a detector in a hot planar system. Ask how the transverse stress responds to a uniform shear, however rapidly you oscillate it. Now ask how quickly the squared commutator with distant observables becomes appreciable in a shock-wave calculation. The earliest causal signal can arrive sooner. In the gravitational models considered here, the first answer can be exactly the same for two states with different answers to the second question.
+
+\sub{An explicit obstruction}
+A black brane is a black hole with an extended planar horizon. In the example below, two branches of the same classical theory have the same sources. A scalar expectation value distinguishes them, so they are different states. An experiment restricted to uniform shear misses that difference even with an unlimited frequency range. The shock-wave calculation gives
+\[
+  v_{B,1}\simeq0.788586,\qquad v_{B,2}\simeq0.782042
+\]
+in units of the boundary speed of light. This small separation is exact. A more dramatic construction fails a stability check in Section~\ref{failed}.
+
+\sub{A constructive answer}
+The second detector measures uniform electric current. Replace each response by a curve of costs, one number for every duration $2Z$. The cost measures how far a state must move from equilibrium to sustain a given mean signal. We specify the measurements and their normalisations in Sections~\ref{costs}--\ref{inverse}. With the thermodynamic scales fixed, the two dimensionless curves $r,p$ give
+\begin{equation}\label{answer}
+ \boxed{\qquad \D\log f=-\frac{\D r}{B},\qquad \D B=f\,\D p,\qquad f(0)=B(0)=1 .\qquad}
+\end{equation}
+Here $f$ is the squared local speed parallel to the boundary in the chosen coordinates. $B$ tracks the electric contribution to the radial Einstein equation. Only the parts of the curves up to $Z$ enter the answer at depth $Z$.
+
+\sub{How to read this paper}
+Sections~\ref{setup}--\ref{failed} construct and test the example. Sections~\ref{costs}--\ref{cap} solve the inverse problem for a broader class. Sections~\ref{gap}--\ref{freq} explain why even one missing interval can matter. Sections~\ref{waves}--\ref{limits} test the procedure and compare it with earlier work. The companion asks which features can also occur in systems with no assumed gravitational description.
+
+\newpage
+\section{The class of exteriors}\label{setup}
+\tight
+Fix the anti-de Sitter radius to one, $A=16\pi G_4$ and $\beta=1/T$. Take real canonical neutral scalars, a single electric field and the bulk action
+\[
+ I=\frac1A\int \D^4x\sqrt{-g}\left[R-\frac12\sum_i(\partial\phi_i)^2
+           -U(\phi)-\frac14\Z(\phi) F_{\mu\nu}F^{\mu\nu}\right],\qquad \Z>0 .
+\]
+The backgrounds are static, translation invariant and spatially isotropic. In optical distance $z$, increasing inwards, write
+\begin{equation}\label{metric}
+ \D s^2=b^{-2}\left[f(-\D t^2+\D z^2)+\D x^2+\D y^2\right],
+ \quad q=\frac{b'}f,\quad C=-\frac{(\log f)'}{b^2}.
+\end{equation}
+A prime denotes $\D/\D z$ unless specified. At the boundary $b(0)=0$, $b'(0)=f(0)=1$. At a regular nonextremal horizon $z\to\infty$, assume $b\to b_h>0$, $f\sim f_*e^{-\gamma z}$, $\gamma=4\pi T$, with $q_h,\Z_h$ finite and positive. Use the regular gauge $A_t(\infty)=0$, $A_t(0)=\mu$.
+
+\sub{Three useful field equations}
+Maxwell flux, the difference of time and transverse Einstein equations, and radial null contraction give, respectively,
+\begin{equation}\label{base}
+ A_t'=-Q f/\Z,\qquad C'=Q A_t',\qquad
+ 4f q'/b=\sum_i(\phi_i')^2 .
+\end{equation}
+Indeed $R^t{}_t-R^x{}_x=b^4 C'/(2f)$ and $R_{tt}+R_{zz}=2f q'/b$. Thus $q$ increases weakly while $C$ decreases weakly. With $s$ the entropy density and $w$ the enthalpy density, the usual flux and horizon normalisations give
+\[
+ \rho=Q/A,\quad s=\frac{4\pi}{A b_h^2},\quad
+ C_h=\frac{\gamma}{b_h^2}=A Ts,\quad C=C_h+QA_t,\quad C_0=Aw ,
+\]
+using $w=Ts+\mu\rho$ at fixed sources. Subscripts $0,h$ denote endpoints.
+Set $B=C_0/C$ and $H=C_0/C_h=w/(Ts)$. Then $1\le B\le H$. We exclude additional work terms, broken translations, magnetic backgrounds and higher-derivative couplings. The inverse uses these restrictions.
+
+\newpage
+\section{Two branches of one theory}\label{construction}
+\tight
+Here and in the numerical examples $b_h=1$. Use $b$ as radial coordinate and write $v=\D b/\D z=q f$. A subscript $b$ denotes an ordinary derivative. Take
+\[
+ a=\frac{3}{100},\quad d=1-\frac{a b^2}{2},\quad Q=2,\quad
+ C_*=\gamma+3-4b+b^3,\quad \gamma=\frac{20021}{7928}.
+\]
+Define $F(b)=1-\int_0^b x^2 d(x)C_*(x)\,\D x$ and $v=F/d$. The value of $\gamma$ makes $F(1)=0$. The integrand is positive inside, so $F>0$ before the horizon and $v_b(1)=-\gamma$. For $j=1,2$ choose $\epsilon=0,1/10$ respectively and put
+\begin{equation}\label{pair}
+ \begin{aligned}
+ J&=\epsilon b^6/6,& q&=e^J/d,& f&=F e^{-J},\\
+ C&=C_*+\epsilon v b^3,& \Z_j&=-4/(q C_b),& A_t&=(C-\gamma)/2,\\
+ S&=4a/d+4\epsilon b^4,& \phi_j(b)&=\int_0^b\sqrt{S(x)}\,\D x .
+ \end{aligned}
+\end{equation}
+Define the potential along this axis by
+\begin{equation}\label{potential}
+ U_j(\phi_j(b))=2q(bv_b-3v)-\frac{Q^2 b^4}{2\Z_j}.
+\end{equation}
+Strict monotonicity of $\phi_j$ makes both couplings single-valued functions of their argument. Section~\ref{cert} verifies $C_b<0$ by rational arithmetic.
+
+\sub{One action, two scalar directions}
+Take the following couplings, using the same functions on both branches,
+\[
+ U=U_1(\phi_1)+U_2(\phi_2)+6+50\phi_1^2\phi_2^2,\qquad
+ \Z=\Z_1(\phi_1)\Z_2(\phi_2).
+\]
+The solution on axis $j$ excites only $\phi_j$. The cross term leaves each background unchanged and raises the mass of the other scalar. The formulas define analytic couplings in neighbourhoods of the sampled intervals. Smooth continuations with positive $\Z$ elsewhere suffice. The construction prescribes the required part of an effective action. It supplies no ultraviolet completion.
+
+\newpage
+\section{Why both solutions work}
+\tight
+The design holds $v$ fixed. From (\ref{pair}),
+\[
+ v_b=\frac{q_b}{q}v-b^2 C,\qquad
+ \frac{4q_b}{bq}=S,\qquad C_b=-\frac{Q^2}{q\Z_j}.
+\]
+These imply (\ref{base}). The transverse Ricci component is $R^x{}_x=q(bv_b-3v)$, so its equation gives (\ref{potential}). The remaining diagonal equations follow from the two independent combinations on page~3. The contracted Bianchi identity and Maxwell equation imply the active scalar equation since $\phi_{j,b}>0$. The inactive scalar equation vanishes on the axis.
+
+\sub{The boundary condition matters}
+At $b=0$, $\phi_j=2\sqrt a\, b+O(b^3)$,
+\[
+ U_j=-6-\phi_j^2+O(\phi_j^4),\qquad
+ \Z_j=1+\left(\tfrac34+\tfrac34\epsilon-\tfrac a2\right)b^2+O(b^3).
+\]
+In particular, the first derivatives of both couplings vanish there. Each scalar has mass squared $-2$. Use the dimension-one alternative quantisation on both axes, with no finite cubic boundary deformation~\cite{kw,witten}. The radial coordinate in Fefferman--Graham gauge equals $b+O(b^3)$, so the quadratic coefficients, which specify the scalar sources here, vanish. The linear coefficients point in different directions. Treating those linear coefficients as sources would change the comparison.
+
+\sub{A thermodynamic cross-check}
+The two branches share $T=\gamma/(4\pi)$, $s=4\pi/A$, $\rho=2/A$, $\mu=3/2$ and $Aw=\gamma+3$. The source-free trace relation gives equal pressure $A P=(\gamma+3)/3=1.84178\ldots$ in the same scheme. A scalar-free Reissner--Nordstr\"om brane also exists. At the same $T,\mu$, its horizon $u$ satisfies $\gamma=3/u-\mu^2 u/4$ and $A P=u^{-3}+\mu^2/(4u)=1.65254\ldots$.
+This checks one competitor. It does not establish dominance over every possible phase, including spatially varying ones.
+
+\tagline{The two branches agree on the listed equilibrium quantities. Resolving the scalar direction is another way to tell them apart.}
+
+\newpage
+\section{What shear cannot see}\label{blind}
+For a homogeneous perturbation $h=b^2\delta g_{xy}$, there is no independent matter fluctuation with the same tensor symmetry. The scalar and electric background stresses cancel the algebraic metric terms in the linearised Einstein equation. Equivalently, the two kinetic coefficients are $\sqrt{-g}\,g^{zz}=-\sqrt{-g}\,g^{tt}=1/b^2$. Hence
+\begin{equation}\label{shear}
+ (b^{-2}h')'+\omega^2 b^{-2} h=0,\qquad
+ E_s=\frac{1}{2A}\int_0^\infty\frac{\dot h^2+h'^2}{b^2}\,\D z .
+\end{equation}
+Use $e^{-i\omega t}$ time dependence and ingoing waves at the horizon. The source is the boundary value. For vanishing source the stress is $\lim_{z\downarrow0}h'/(A b^2)$ in our orientation. The spectral response at every frequency depends only on $b(z)$ and $A$. Real local contact terms are separate. Yan et al.\ identified the missing metric information in this channel~\cite{yan}.
+
+\sub{The same wave equation, inequivalent geometries}
+The two branches have the same solution to $b'=v(b)$, $b(0)=0$, for the entire exterior. They have different $f$ at the same transverse area. This cannot be removed by changing the radial coordinate once the boundary clock and spatial units are fixed. One invariant consequence uses the shock-wave result in two boundary spatial dimensions~\cite{blake,mezei},
+\begin{equation}\label{speed}
+ v_B^2=\frac{\gamma b_h}{4q_h}.
+\end{equation}
+For example, put the metric in Schwarzschild gauge with outward radius $u$ defined by $\D u=-f\,\D z/b^2$. Then $\partial_u g_{xx}=2q/b$ and the horizon formula is $\gamma/(2\partial_u g_{xx})$. The velocity measures the spread of influence in the classical holographic chaos calculation. Its interpretation as a boundary operator front presupposes the usual shock-wave regime.
+
+Since $q_h=e^{\epsilon/6}/(1-a/2)$ we find
+\[
+ v_{B,1}^2=\frac{\gamma(1-a/2)}4=0.62186822\ldots,\qquad
+ v_{B,2}^2=e^{-1/60}v_{B,1}^2=0.61158964\ldots .
+\]
+A rule assigning a unique $v_B$ to these thermodynamic numbers and the entire uniform shear spectrum would have to give the same answer twice. It would be wrong on at least one branch.
+
+\newpage
+\section{The active scalar and the constraints}\label{active}
+\tight
+A solution can satisfy the background equations and still be unusable because a small perturbation grows. Here we reduce the homogeneous scalar stability problem. Methods for master equations and scalar boundary conditions are discussed in~\cite{jansen,anabalon}. In this section use subscripts $b$ throughout for radial derivatives.
+
+In areal gauge take $\D s^2=b^{-2}[-(v/q)\D t^2+\D b^2/(qv)+\D\mathbf x^2]$. A spatially uniform mode of nonzero frequency has fixed electric flux. Eliminating the electric field by a Legendre transform gives $X=U+Q^2b^4/(2\Z)$. Up to total derivatives the reduced bulk density times $A$ is
+\[
+ \frac{2v(\log q)_b}{b^3}-\frac{v\phi_b^2}{2b^2}
+       +\frac{\dot\phi^2}{2vb^2}-\frac{X}{qb^4}.
+\]
+Here $\phi$ is the active scalar. Set $e=b\phi_b$, $n=v/b^3$, $D=vS$, $S=\phi_b^2$ and $L=ne$. The static equations give $X/(qb^4)=2n_b$, $X_\phi/(qb^4)=L_b$. In a scalar variation $\chi$, the radial constraint gives $(\delta\log q)_b=e\chi_b/2$. The mixed Einstein equation fixes $\delta\log(qv)=e\chi/2$ for a nonzero-frequency mode. Inserting these relations in the scalar equation gives
+\[
+ \mathcal L\chi=-(bn\chi_b)_b+
+ \left[\frac{X_{\phi\phi}}{qb^4}-(Le/2)_b\right]\chi
+ =\frac{\omega^2}{vb^2}\chi .
+\]
+The partial derivatives of $X$ hold its explicit $b^4$ fixed. This distinction matters at nonzero charge.
+
+\sub{A cancellation that avoids differentiating the potential twice}
+Let $T_*=bq_b/q=e^2/4$. Differentiating $L_b$ along the solution gives
+\[
+ \frac{eX_{\phi\phi}}{qb^4}=b L_{bb}+(4+T_*)L_b
+                -2Q^2(1/\Z)_\phi/q.
+\]
+Use $bn_b+3n-T_*n=-C$ and $Q^2/\Z=-q C_b$. Then
+$e\mathcal L e=-(Ce^2/2)_b+2b C_{bb}$. Thus $\chi=e\eta$ obeys
+\begin{equation}\label{rad}
+ -(D\eta_b)_b-P_b\eta=\omega^2 S\eta/v,\qquad
+ P=\tfrac12 b^2 S C-2b C_b+2C .
+\end{equation}
+The source condition is $\eta_b(0)=0$ because $\phi_{bb}(0)=0$. A growing ingoing mode decays spatially at the horizon. These conditions remove both endpoint terms.
+
+\newpage
+\section{An exact stability certificate}\label{cert}
+\tight
+Complete a square in the left side of (\ref{rad}). For a putative growing mode the quadratic form is
+\[
+ \int_0^1\left[D|\eta_b+b\eta|^2+M|\eta|^2\right]\D b,\qquad
+ M=(bD)_b-b^2D-P_b .
+\]
+The omitted endpoint term vanishes since $bD$ vanishes at both ends. On each branch $M>0$. The norm on the right of (\ref{rad}) is positive. A nonzero growing mode would therefore have $\omega^2$ real and positive, which is impossible for $\operatorname{Im}\omega>0$.
+
+\sub{The other scalar}
+Write its perturbation as $b\psi$. The first derivatives of its couplings vanish at zero, so it decouples. Its Schr\"odinger potential divided by $v$ is
+\[
+ W_\perp=\frac{2(v-1/q)}{b^2}-\frac{v_b}{b}
+       +\frac{b^2 C_b}{2}\Z_{\rm other}''(0)+\frac{100\phi^2}{q b^2}.
+\]
+Here the double prime is a scalar derivative. On branches 1 and 2 it gives $27/2$ and $49/4$ respectively. We have $q<21/20$, $1/q\le d$ and $\phi\ge2\sqrt a\,b$. Replacing $1/q$ in the first term by $d$ and the last term by $80/7$ gives a lower bound $W_*$ with removable endpoint singularities. Positivity and $\psi'(0)=0$ exclude a growing mode here too.
+
+\sub{Reproducible certificate}
+For a degree-$n$ polynomial $\sum_i c_i b^i$, the Bernstein coefficients are $\sum_{i\le k}c_i \binom{k}{i}/\binom{n}{i}$, $0\le k\le n$. Their minimum bounds the polynomial below on $[0,1]$. The table gives the degree and a rounded-down lower bound for each minimum. \code{pair.py} uses exact fractions.
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+ & $-d^2 C_b$ & $d^3 M$ & $d^2 W_*$\\
+\midrule
+$\epsilon=0$ & $6,\ 0.9702$ & $12,\ 0.0647$ & $8,\ 1.7542$\\
+$\epsilon=1/10$ & $12,\ 1.2152$ & $20,\ 0.0868$ & $14,\ 3.1795$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\code{active.py} independently forms $X_{\phi\phi}$ and checks the reduction symbolically. The certificate excludes growing homogeneous scalar modes. It proves neither a spectral gap nor stability of the coupled finite-momentum problem.
+
+\newpage
+\section{A second way to split the branches}\label{thermo}
+\tight
+Even their common equation-of-state values hide a difference. Vary $Q$ at fixed $b_h=1$, holding the action and scalar sources fixed. A dot in this section denotes this derivative. Set $K=1/\Z$ and use $e,n,D,P$ from Section~\ref{active}. Write $\dot\phi=e\eta$, $\ell=\dot{\log q}$. The static constraints give
+\[
+ \ell_b=e\dot\phi_b/2,\qquad
+ \dot n=n(e\dot\phi/2-\ell)-A_t/2 .
+\]
+The second equation follows by differentiating $2n_b=X/(qb^4)$ and using the fixed horizon. Substitution in $L_b=X_\phi/(qb^4)$ gives
+\[
+ \mathcal T\eta=F_Q,\qquad \mathcal T y=-(D y_b)_b-P_b y,\qquad J_Q=\frac{\gamma(e^2)_b}{4Q},\]
+\[
+ F_Q=-(A_t e/2)_b e-Qe K_\phi/q
+       =-\frac{P_b}{2Q}+J_Q.
+\]
+The source is fixed and the horizon is regular. Positivity in Section~\ref{cert} excludes a static kernel with those endpoint conditions. Equivalently, the local nonextremal shooting map has a nonzero scalar source derivative, allowing smooth continuation.
+
+Differentiating $\mu=\int_0^1 Q K/q\,\D b$ and integrating by parts gives $\dot\mu=\mu/Q-\int F_Q\eta$. Since $\mathcal T(1)=-P_b$, this is
+\[
+ \dot\mu=\frac{\mu}{Q}-\frac{P(0)-P(1)+\gamma S(1)}{4Q^2}
+                    -\langle J_Q,\mathcal T^{-1}J_Q\rangle .
+\]
+For $m=5,4$ respectively, $d^3(M-mJ_Q)$ has minimum Bernstein coefficient $105219/3171200$, $142101/1982000$. Thus $M\ge mJ_Q\ge0$. Testing the inverse form with constants and bounding it above by the multiplication form gives
+\[
+ \frac{(\int J_Q)^2}{P(0)-P(1)}
+ \le\langle J_Q,\mathcal T^{-1}J_Q\rangle\le \frac1m\int J_Q .
+\]
+Consequently $0.48269<\dot\mu_1<0.49001$ and $0.44920<\dot\mu_2<0.48082$. The intervals are disjoint. This measures the response of each branch at fixed entropy density. We follow the same saddle as the charge varies, excluding changes of phase fraction.
+
+\newpage
+\section{Local stability and nonuniform modes}
+\tight
+For $\sigma=A s/(4\pi)$ the intensities $(\gamma,\mu)$ scale as $\sqrt{\sigma}$ times their unit-horizon values at $A\rho/\sigma$. The first law gives $\dot\gamma+Q\dot\mu=\mu/2$. At $\sigma=1$ the Hessian of $A$ times the energy density with respect to $(\sigma,A\rho)$ is
+\[
+ \begin{pmatrix}\gamma/2-Q\dot\gamma&\dot\gamma\\
+                   \dot\gamma&\dot\mu\end{pmatrix},\qquad
+ \det=\frac{\gamma+Q\mu}{2}\dot\mu-\frac{\mu^2}{4}.
+\]
+The determinant exceeds $0.67$ on both branches. Their local grand canonical susceptibilities are positive. Changing $\dot\mu$ changes the Hessian by a multiple of $(-Q,1)(-Q,1)^\mathsf T$. Inverting reverses this order, so branch 2 has greater pressure curvature transverse to the common scaling ray. These branches agree at the chosen point, without having identical local equations of state. Direct nonlinear shooting in \code{thermodynamics.py} gives $\dot\mu\simeq0.48995,0.47876$.
+
+\sub{Separate checks at $k>0$}
+The spectator gains the positive potential $k^2 f$. For the transverse masters of~\cite{jansen}, after rescaling by $b$ and a choice of signs, the potential is
+\[
+ \operatorname{diag}\left(\frac{(\sqrt{\Z})''}{\sqrt{\Z}},\frac{b''}{b}\right)
+ +f\begin{pmatrix}k^2+Q^2 b^2/\Z&-Qkb/\sqrt{\Z}\\
+                 -Qkb/\sqrt{\Z}& k^2\end{pmatrix}.
+\]
+Both masters vanish at the source-free boundary. Completing the two derivative squares leaves the displayed matrix with determinant $k^4$ before multiplication by $f$. This sector has no growing mode.
+
+The longitudinal sector couples three fields. For a numerical diagnostic use the symmetric master equation $-\psi''+vW\psi=\omega^2\psi$ of~\cite{jansen}. With boundary matrix $R$ the square completion requires a finite $Y$ obeying $Y_b=Y^2/v-W$, $Y(1)=0$ and $R+Y(0)\ge0$. The next page details the boundary convention and the limits of this check.
+
+\newpage
+\section{A numerical search for growing modes}\label{finite}
+\tight
+The boundary term matters in this test. In the notation of Jansen et al.~\cite{jansen} put the areal radius equal to $1/b$, $n=2$, $\eta=1/2$, curvature zero, metric coefficients $f/b^2,1/q$, and master fields $\Phi=b\psi$. Their tortoise coordinate increases outwards. In scalar, electric, gravitational order, the necessary source-free boundary data at $k>0$ reduce to $\psi_b(0)=R\psi(0)$ with
+\[
+ R=\begin{pmatrix}0&0&-\phi_b(0)/2\\
+ 0&0&-Q/k\\ -\phi_b(0)/2&-Q/k&-C_0/k^2\end{pmatrix}.
+\]
+To obtain the rows, set the quadratic coefficient of the invariant scalar and the constant electric source to zero. In the metric invariant with one radial and one spatial index the term linear in $b$ must vanish. In Fefferman--Graham gauge the first subleading spatial metric term is isotropic. The source-free anisotropy starts one order later. The three expansions, signs and radial conversion are recorded in \code{finite\_k.py}.
+
+\sub{The test}
+For a mode growing in time and decaying at the horizon the spatial form including the boundary term can be written
+\[
+ \int_0^1 v\,|\psi_b+Y\psi/v|^2\,\D b+
+       \psi(0)^\dagger [R+Y(0)]\psi(0).
+\]
+The Riccati equation on the previous page follows by expansion. A pole would invalidate this argument. The computation integrates backwards at two resolutions and checks the eigenvalues of the boundary remainder. It tests 34 momenta on each branch between $0.08$ and $20$ in the stated horizon units.
+
+No pole or negative boundary eigenvalue was detected. The smallest sampled eigenvalue of the fine remainder is about $3.70\,10^{-6}$ at $k=0.08$. It is a property of this boundary form, not a mode frequency. Near small $k$ a term of order $k^{-2}$ cancels against the radial solution. The code interpolates a regularised numerator and records the dependence on resolution.
+
+\tagline{The grid leaves open what happens between samples. We next give a separate certificate for the whole interval $k>0$. Both calculations use the same master-field reduction.}
+
+\newpage
+\section{Checking the boundary reduction}\label{master}
+\tight
+Here and in the next two sections take the master system and invariant definitions of Jansen et al.~\cite{jansen}, Eqs.~(3.4), (3.11)--(3.14) and Appendix C, as input. The three longitudinal fields in \code{finite\_k.py} use their signs. Put $p_0=\phi_b(0)$. Expansion of (C.1) and (C.4) gives the invariant fields
+\begin{align*}
+ \varphi&=-\sqrt2 b\psi_0-p_0 b^2\psi_2/\sqrt2+O(b^3),\\
+ a_t&=\sqrt2(\psi_{1,b}+Q\psi_2/k)/k+O(b),\\
+ h_{rx}&=-\frac{\sqrt2 b}{k^2}
+   \left(\psi_{2,b}+p_0\psi_0/2+Q\psi_1/k+C_0\psi_2/k^2\right)+O(b^2).
+\end{align*}
+In the first line both leading metric corrections to the scalar dressing start at order $b^3$ for source-free data. In the last line the apparent constant cancels. The factor $1/(k^2+qbC)$ generates the $C_0$ term. These necessary conditions suffice for an exclusion test.
+
+\sub{A check for exceptional frequencies}
+Use $r=1/b$, $\mathfrak f=f/b^2$, $\zeta=1/q$, $\mathcal D=2\zeta^2(k^2+qbC)$, $a=A_t$, and $\nu=-i\omega$. Here radial subscripts $r$ on the background mean outward derivatives. Eliminate $\partial_r\Phi_2$ between (C.3) and (C.4) and use (C.1). With $a_r^{\rm inv}$ the radial electric invariant the inverse reads
+\begin{align*}
+ \Phi_2&=\frac{2\sqrt2\,\mathfrak f^2}{\zeta^2\mathcal D}
+  \left(\frac{k^2\zeta^2 h_{rx}}{r\mathfrak f}-h_{rr}
+     +\frac{\zeta^2 r\phi_r\varphi}{2\mathfrak f}\right),\\
+ \Phi_0&=r\phi_r\Phi_2/2-\varphi/\sqrt2,\quad
+ \Phi_1=-\frac{k\mathfrak f\sqrt{\Z}\,a_r^{\rm inv}}{\sqrt2 r\zeta\nu}
+            -\frac{r a_r\sqrt\Z}{k\zeta}\Phi_2 .
+\end{align*}
+There is no exceptional frequency denominator for $\Re\nu>0$. For a regular ingoing mode the radial parts of $\varphi,\mathfrak f a_r^{\rm inv},\mathfrak f h_{rx},\mathfrak f^2 h_{rr}$ are $O(e^{-\Re\nu z})$ by transforming the regular ingoing fields in Eq.~(3.4). Thus the masters decay as required. We use the homogeneous equations separately, without inferring their boundary domain from a singular $k\to0$ substitution.
+
+
+\sub{Counting radial data}
+On an ordinary exterior slice, seven even fields in radial gauge supply fourteen radial data before constraints. The two tangential metric momentum constraints and Gauss law have independent momentum divergences. The Hamiltonian constraint also contains the scalar momentum with nonzero coefficient because $\phi_r\ne0$. Four residual gauge functions act freely, as can be checked on $\phi,g_{xx},g_{tt},A_x$ in that order at $k\nu\ne0$. Thus at most six independent data remain. The three second-order master equations with the algebraic inverse supply six, assuming the forward map of~\cite{jansen}.
+\newpage
+\section{A positive form at all momenta}\label{allk}
+\tight
+We give the certificate in enough detail to reproduce the polynomial test. All definitions here are local to this calculation. Use $p=\phi_b$, $S=p^2$, $t=2/\sqrt{\Z}$, $l=\Z_\phi/\Z$, $L=k^2$, $D=L+b C q$, $u=-C_b=t^2/q$, $\ell=bS/4$, $m=L/q$, $\Delta=m+bC$. Start with the form $\int(v|\psi_b|^2+\psi^\dagger W\psi)\D b+\psi(0)^\dagger R\psi(0)$. Complete a square as in Section~\ref{finite} using
+\[
+ \frac{Y}{v}=\begin{pmatrix}
+ b-p_b/p&-bktp/(2D)&Lp/(2D)\\
+ -bktp/(2D)&pl/2-bt^2/D&kt/D\\
+ Lp/(2D)&kt/D&Cq/D
+ \end{pmatrix}.
+\]
+This cancels the boundary term. The interior remainder is $W+Y_b-Y^2/v$. Put
+\[
+ x=\psi_0/p,\quad h=k\psi_1/t,\quad r=L\psi_2/q,\quad
+ g=(r-bu h)/\Delta,\]\[ X=(x,h,g)^{\mathsf T},\quad \xi=(x,h,r)^{\mathsf T}=JX .
+\]
+For $k>0$ these changes are invertible. With $P_*=\operatorname{diag}(S,u/m,1/m^2)$ and
+\[
+ H_*=\begin{pmatrix}
+ b&0&1/2\\
+ -mbS/(2\Delta)&0&1\\
+ m^2 S/(2\Delta)&u(1+b\ell)&C+\ell\Delta
+ \end{pmatrix},
+\]
+the integrand becomes $v|\xi_b+H_*X|_{P_*}^2+X^\dagger N X$, where $|a|_P^2=a^\dagger P a$. The symmetric matrix $N$ has entries
+\begin{align*}
+ N_{11}&=M+E,\quad N_{22}=u,\quad N_{33}=\Delta,\quad N_{23}=0,\\
+ N_{12}&=b(u_b+\ell u),\qquad N_{13}=-b S(v-bC+mSv/(4\Delta))/2,\\
+ E&=S m\left[1-\frac{b^3 S C}{2\Delta}+\frac{b v S_b}{2\Delta}
+                +\frac{S v(b^2 m S+2b^2u+2m)}{8\Delta^2}\right].
+\end{align*}
+Here $M$ is from Section~\ref{cert}. The function \code{symbolic\_identity} in \code{low\_k.py} verifies the first completion before rescaling $k\psi_1$ by $t$ and $L\psi_2$ by $q$. Use $t_b/t=-pl/2$ and $q_b/q=\ell$ for these last two steps.
+
+\newpage
+\section{The polynomial certificate}\label{poly}
+\tight
+Add the total derivative $(v\xi^\dagger F_*\xi)_b$, with $F_*(0)=0$. Its other endpoint vanishes as $v(1)=0$. The new square has bracket $\xi_b+H_*X+P_*^{-1}F_*\xi$. The remaining matrix is
+\[
+ V=N+J^{\mathsf T}(vF_*)_b J
+ -v(H_*^{\mathsf T}F_*J+J^{\mathsf T}F_*H_*+J^{\mathsf T}F_*P_*^{-1}F_*J).
+\]
+Set $K=1+m/r_0$ and take
+\[
+ F_*=\begin{pmatrix}
+ A_1/K&A_2/K&A_4/K^2\\
+ A_2/K&A_3/K&0\\ A_4/K^2&0&0
+ \end{pmatrix}.
+\]
+The arrays \code{ZERO} and \code{TENTH} in \code{all\_k.py} give the coefficients of $10^8 A_i$ in powers $(1,2,3,5,8)$ and $(1,2,4,8)$ of $b$ respectively. Use $r_0=67,30$ respectively and $A_4=0$ on branch 2. Numerical optimisation suggested these integers. The verification uses rational arithmetic throughout.
+
+Differentiate at fixed $k$, so $m_b=-\ell m$. All entries are now rational in $b,m$. Multiply $V$ by $d^6(d\Delta)^2 K^4(dS)(d^2u)>0$. For each leading minor in reversed coordinate order, substitute $m=35t_*/(1-t_*)$ and multiply by $(1-t_*)^{\deg_m}$. The bidegrees before substitution and the numbers of rectangles after exact midpoint subdivision are
+\begin{center}\small
+\begin{tabular}{lccc}
+\toprule
+Branch & First minor & Second & Third\\
+\midrule
+1 & $(62,7)$, 3 & $(112,13)$, 4 & $(164,20)$, 9\\
+2 & $(64,7)$, 1 & $(137,13)$, 1 & $(211,20)$, 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+The tensor Bernstein coefficients are nonnegative on each rectangle, with strict positivity in its interior and on required edges by the lower-dimensional coefficient tests. Sylvester's criterion gives $V>0$ for every $k>0$. A growing ingoing mode would have positive real $\omega^2$, a contradiction. The scripts \code{verify\_k.py} and \code{quadrant.py} separately check the matrix and signs using six rational quadratic forms and direct polynomial substitutions. This argument assumes the master equations and the stated boundary data. Neither a uniform spectral gap nor nonlinear stability follows.
+
+\newpage
+\section{A stronger claim that failed}\label{failed}
+\tight
+One can enlarge the velocity separation dramatically while preserving the shear data. The same stability test explains why we do not use that construction as evidence for a pair of thermal phases.
+
+Set $Q^2=3$, $\gamma=35/9$, $d=1-b^2/2+b^3-b^4$,
+$F=1-\gamma\int_0^b x^2d(x)\,\D x$, $v=F/d$. Take $W=0$ for $b\le1/2$ and $W=\exp[1-1/(2b-1)]$ otherwise. For $\delta>0$ let
+\[
+ h=\frac{e^{-b-b^2/2}(1-b)}{1-b+\delta W},\quad C=\gamma+3h,\quad
+ J_b=3 b^2h/v,\quad J(0)=0,\quad q=e^J/d .
+\]
+Use $f=v/q$, $S=4q_b/(bq)$, $\Z=-3/(q C_b)$ and (\ref{potential}). These regular solutions have $S>0$, $S(0)=4$, $S_b(0)=0$. At the horizon $J(1)=(3e^{-3/2}/\gamma)\log(1/\delta)+O(1)$ as $\delta\downarrow0$, by isolating the simple layer at $1-b=O(\delta)$. Thus $v_B$ can approach zero, with divergent curvature scale and vanishing gauge coupling function in the limit.
+
+\sub{Why the large effect is misleading}
+In (\ref{rad}) use $\eta=1$ up to a large optical distance and let it fall to zero over a comparably long stretch. The derivative term costs $O(1/Z)$ since $S$ is bounded for fixed $\delta$. The quadratic form tends to
+\[
+ P(0)-P(1)=6-8\gamma-12 e^{-3/2}/\delta<0 .
+\]
+This supplies a negative trial direction. The half-line potential tends to zero at the horizon, so there is spectrum below the continuum and a growing mode. \code{charged.py} retains the failed examples.
+
+\sub{A genuine finite-duration ambiguity}
+For the stable homogeneous example instead perturb $J=0$ by $\epsilon j(b)$ with $j$ smooth, zero up to any prescribed $b_c<1$, constant and nonzero near $1$. Replace $C_*$ by $C_*+v\epsilon j_b/b^2$ in the deformed branch. The strict positivity checks persist for sufficiently small $\epsilon$ by continuity. All data through $b_c$ agree, including the current costs derived below, although $q_h$ differs. This uses smooth couplings. An exactly shared open interval need not be possible for analytic profiles. Each chosen pair defines one theory.
+
+\newpage
+\section{From measurements to two costs}\label{costs}
+\tight
+For $O=T_{xy}$ or $J_x$ at spatial momentum zero, take a real test $h\in C_c^\infty(-Z,Z)$, $\widehat h(\omega)=\int e^{i\omega t}h(t)\,\D t$. Use connected fluctuations of the spatial integral divided by the square root of area in the thermodynamic limit. Select one branch in a grand canonical rest frame with fluctuating total momentum. The equilibrium Bogoliubov--Kubo--Mori covariance is
+\begin{equation}\label{cov}
+ K_O(h,h)=D_O|\widehat h(0)|^2+
+ \frac{2}{\beta}\int_0^\infty\frac{\BS_O(\omega)}{\omega}|\widehat h(\omega)|^2\D\omega .
+\end{equation}
+For positive transition frequency $E_j-E_i$, the commutator measure $\BS_O$ counts $(p_i-p_j)|O_{ij}|^2$, where $p_i$ are equilibrium probabilities. Both probes are charge neutral. The weight $D_O$ contains the exactly static component. A narrow peak of nonzero width belongs in the integral.
+
+\sub{The least cost of a sustained signal}
+Define
+\begin{equation}\label{cost}
+ \mathcal S_O(Z)=\sup_{h\ne0}\frac{|\int h|^2}{2K_O(h,h)}
+       =\left[2\inf_{\int h=1}K_O(h,h)\right]^{-1}.
+\end{equation}
+This is a property of the full covariance on a window. A single short recording or a list of conductivities at zero frequency does not determine it.
+
+To interpret the expression, start with a faithful finite regulator and independent smeared probes (otherwise invert on the covariance range). The Hessian of $\log\operatorname{Tr}\exp(\log\sigma+\sum_i j_i O_i)$ at $j=0$ is the covariance matrix $K$, by differentiating the exponential under the trace. Its Legendre transform gives the least relative entropy to quadratic order, $\tfrac12 y^\mathsf T K^{-1}y$, for attainable mean shifts $y$~\cite{zorzi}. A unit sustained mean pairs with each test as $\int h$. Optimising the linear combination gives (\ref{cost}). In the continuum use the closed span of these probes in the susceptibility norm. A bounded functional has a minimum-norm representative by Hilbert projection. An unbounded one has infinite cost.
+
+We work per unit area and quote the coefficient of the squared signal amplitude. This tangent-space statement does not ensure a finite-amplitude preparation in every microscopic system. Superscript $d$ below removes $D_O$. Exactly,
+$\mathcal S_O^{-1}=(\mathcal S_O^d)^{-1}+2D_O$.
+
+\newpage
+\section{Two waves, two zero-frequency solutions}
+\tight
+Assume the commutator spectra have the classical bulk normalisations below. Take smooth short-range potentials, regular canonical endpoints, vanishing sources for state variations and the finite-energy completion of compact data. Singular boundary asymptotics can require different subtractions.
+
+\sub{Shear}
+Define $P_s=h'/b$ and $V_s^{(1)}=\dot h/b$ in (\ref{shear}), now using $h$ for the metric perturbation. Then
+\[
+ \dot P_s=(\partial_z+b'/b)V_s^{(1)},\qquad
+ \dot V_s^{(1)}=(\partial_z-b'/b)P_s,\qquad
+ \ddot P_s=P_s''-(b''/b)P_s .
+\]
+The boundary conditions are $P_s(0)=0$, $P_s'(0)=A\,T_{xy}$. The zero-frequency solution with unit initial derivative is $b$ itself.
+
+\sub{Electric current}
+Put $a_x=\delta A_x$ and $h_x=b^2\delta g_{tx}$ in radial gauge. The $zx$ constraint at nonzero frequency is $h_x'=Qb^2 f a_x$ and the Maxwell flux is $\Z a_x'-Q h_x$. Therefore
+\[
+ (\Z a_x')'+(\omega^2\Z-Q^2 b^2 f)a_x=0 .
+\]
+The canonical field $\psi=\sqrt{\Z}\,a_x$ sees a Dirichlet wave potential
+\begin{equation}\label{elec}
+ V_e=\frac{(\sqrt{\Z})''}{\sqrt{\Z}}+\frac{Q^2 b^2 f}{\Z},\qquad
+ J_x=\sqrt{\Z_0}\,\psi'(0)/A
+\end{equation}
+for source-free dynamical variations. The regular static solution with unit boundary value for $a_x$ is $C/C_0$, since $(\Z C')'=-Q^2 f'=Q^2 b^2 f C$. Hence the corresponding canonical solution is
+\[
+ u(z)=\sqrt{\Z(z)/\Z_0}\,C(z)/C_0>0,\qquad u(0)=1 .
+\]
+This regular mode underlies established conductivity formulas~\cite{chak,davison}. Both wave factorisations have close precedents~\cite{jansen}. Positivity follows by completing the spatial squares using the positive zero solutions. In particular $u$ stays bounded away from zero and is not Dirichlet. With the assumed endpoint decay, positive-energy solutions have oscillatory tails. There are no omitted square-integrable modes.
+
+\newpage
+\section{What the time window fixes}\label{diamond}
+\tight
+For a canonical wave with action normalisation $1/A$, let $e_\omega$ be real continuum modes normalised to $\delta(\omega-\omega')$. A derivative observable $c\psi'(0)/A$ has commutator weight $c^2|e_\omega'(0)|^2/(2A\omega)$. Its time-smearing has squared dual norm
+\[
+ \frac{c^2}{\beta A}\int_0^\infty
+   |e_\omega'(0)\widehat h(\omega)|^2\,\frac{\D\omega}{\omega^2}
+\]
+against the norm $2\beta E$, by resolving the initial displacements and velocities into cosines and sines. This agrees with (\ref{cov}) for the dynamic part. The shear variable $P_s$ is a spatial derivative of a canonical mode and carries an extra factor $\omega$ in amplitude. Indeed its factorised spatial derivative has squared norm $\omega^2$ on a normalised mode of the original wave. Use the energy in (\ref{shear}) for its minimisation.
+
+\sub{The interior and the free continuation}
+Both value and derivative are fixed on the boundary interval. Interchanging $t,z$ in the one-dimensional wave equation gives uniqueness on $z+|t|<Z$. For the difference of two solutions, the retarded integral over the smaller diamond has zero free term and bounded potential. Iteration gives zero, with time mollification on smaller windows for energy data. Conversely the prescribed interior data at $t=0$ suffice by finite propagation.
+
+In shear this forces $P_s=A b$ and $V_s^{(1)}=0$ inside. A term proportional to $1/b$ in the latter would have infinite energy. Outside one can take both to vanish. The constant metric tail is allowed in the energy completion.
+
+For current rescale $\psi$ to unit derivative. Inside, take $y''=V_e y$, $y(0)=0$, $y'(0)=1$. The exterior minimiser is $y(Z)u(z)/u(Z)$ with zero velocity. Completing the square with $u'/u$ proves minimality, and cutting off the bounded tail over length $L$ costs $O(1/L)$. The total unit energy without $1/A$ is
+\[
+ M=\tfrac12 y(Z)[y'(Z)-y(Z)u'(Z)/u(Z)]=\frac{y(Z)}{2u(Z)} .
+\]
+The Wronskian gives $M'=1/(2u^2)$. Thus, writing $\cR=\mathcal S_{T_{xy}}^d$ and $\PP_d=\mathcal S_{J_x}^d$,
+\begin{equation}\label{two}
+ \boxed{\quad\cR(Z)=\frac{\beta A}{2}\int_0^Z b^2\,\D z,\qquad
+ \PP_d'(Z)=\frac{\beta A C_0^2}{2\Z(Z) C(Z)^2} .\quad}
+\end{equation}
+The second normalisation uses $\PP_d=\beta A M/\Z_0$. Both costs start at zero.
+
+\newpage
+\section{The charged reconstruction}\label{inverse}
+\tight
+At zero wave number a translationally invariant charged fluid has a static momentum contribution. Assume this exhausts the exactly static current susceptibility, and the shear has no static atom or has been corrected independently. In a selected rest-frame branch, differentiating $\exp[-\beta(\hat H-\mu\hat Q-u\hat P_x)]$ gives $\beta K_{PP}=w$, $\beta K_{JP}=\rho$ by the linear boost laws. Projection onto momentum gives
+\[
+ D_J=\frac{\rho^2}{\beta w},\qquad
+ J_\perp=J_x-(\rho/w)T^{tx}.
+\]
+This separation is standard in incoherent transport~\cite{davison}. If other exactly conserved components are present, the simple conversion below needs modification.
+
+\sub{Theorem}
+Let $\PP$ be the full current cost. For $Q\ne0$ define the cumulative inputs
+\begin{equation}\label{inputs}
+ r=\frac{2w}{\beta}\cR,\qquad \tau=2D_J\PP,\qquad
+ p=\frac{\tau}{1-\tau}=2D_J\PP_d.
+\end{equation}
+On each finite window $0\le\tau<1$. Under the assumptions of Sections~\ref{setup} and \ref{costs}--\ref{diamond}, these curves determine $f,B$ uniquely by (\ref{answer}). Where derivatives exist, they also give
+\begin{equation}\label{local}
+ b^2=\frac{r'}{C_0},\qquad
+ \Z=\frac{Q^2 B^2}{C_0 p'} .
+\end{equation}
+Thus they recover the exterior metric given the clock, thermodynamic scales and stress normalisation. The scalar action away from the solution remains undetermined.
+
+\sub{Proof}
+Equation~(\ref{two}) gives $r'=C_0 b^2$ and $p'=Q^2 C_0/(\Z C^2)$. Use $C'=-Q^2 f/\Z$ to obtain $B'=fp'$, and $(\log f)'=-b^2 C=-r'/B$. Positivity implies $f\le1$, $1\le B\le1+p$. Ordinary uniqueness applies, also for continuous increasing data after using $Z+r+p$ as a common clock. In particular
+\[
+ H=1+\int_0^\infty f\,\D p,\qquad
+ e^{-r}\le f\le e^{-r/H}.
+\]
+This gives a check if $s$ is measured separately. At zero density $B=1$, $f=e^{-r}$, recovering the more restrictive neutral result of Gravity 03. At nonzero density substituting the same exponential discards an electric contribution.
+
+\newpage
+\section{Can one skip a range of durations?}\label{gap}
+\tight
+\textbf{Sampling theorem.} Suppose we know $\cR$ for all positive durations, the calibrations and the equilibrium quantities listed in Section~\ref{construction} and on page 5. In the class allowing smooth couplings, the values of the full current \emph{cost} on a set of durations suffice in general to fix $v_B$ exactly if and only if the set is dense. This remains true if the regular DC conductivity and local thermodynamic Hessian are supplied. For each gap we construct a pair in one action tailored to that gap. We do not fix one action in advance for all sampling sets.
+
+Continuity and the inverse give sufficiency. For necessity take a closed interval strictly inside an omitted open interval, with corresponding radii $0<b_a<b_c<1$. Use branch 1 of (\ref{pair}) as reference, denoted by a star. Keep $v$ fixed throughout. Write
+\[
+ q=q_*e^J,\quad f=f_*e^{-J},\quad
+ C=C_*+\frac{vJ_b}{b^2},\quad B=C_0/C .
+\]
+Take $J=0$ up to $b_a$. Beyond $b_c$ solve backwards from $B(1)=H$, $J(1)=s_0$ for a small nonzero parameter $s_0$,
+\begin{equation}\label{tail}
+ B_b=e^{-J}B_{*,b},\qquad
+ J_b=\frac{b^2 C_0}{v}(1/B-1/B_*) .
+\end{equation}
+The first equation imposes $\D p=\D p_*$ on the entire tail. The second preserves the background equation. In particular $q_h$ changes by $e^{s_0}$ and $v_B^2$ by $e^{-s_0}$.
+
+\sub{The apparent horizon singularity}
+Divide $B-B_*$ by $1-b$ and write the result as
+\[
+ \int_0^1 [1-e^{-J(x)}] B_{*,b}(x)\,\D t,\qquad x=b+t(1-b).
+\]
+As $v/(1-b)$ has positive limit $\gamma$, substitution in the second equation removes the singularity. The resulting integral equation for $J$ is locally Lipschitz in the uniform norm, with a contraction on a short enough end interval after integration. Differentiating the average bootstraps the solution to smoothness. The same differentiated equations give continuous dependence through $C^3$, extending small solutions back past $b_c$. This leaves a constant offset in $p$ to remove.
+
+\newpage
+\section{Hiding the change in a gap}\label{offset}
+\tight
+Splice the tail $J$ smoothly to zero within the gap. The identity
+\begin{equation}\label{off}
+ p(Z)=\frac{B(Z)}{f(Z)}-1-C_0\int_0^Z\frac{b^2}{f}\,\D z
+\end{equation}
+follows by differentiation. Evaluate it at the finite join $b_c$, before the two terms diverge. Adding a bump $\alpha j$ to $e^J$ inside the gap changes the tail offset by exactly $-\alpha C_0\int j b^2\,\D z/f_*$. One nonnegative nonzero bump therefore cancels the offset. Then $p$ and $\tau$ coincide everywhere outside the gap. Their common late slope for $p$ also fixes the same regular DC conductivity.
+
+\sub{Matching the thermodynamic Hessian as well}
+For this stronger version use two bumps. We show that the variations of the offset and $\dot\mu$ are independent. Work at the reference solution. Let $y=\mathcal T^{-1}J_Q$ in Section~\ref{thermo}. A compact variation $\delta J=j$ fixes all endpoint terms in $\dot\mu$. Write primes in this paragraph for $\D/\D b$. Then
+\[
+ \delta D=4v j'/b,\quad \delta C=v j'/b^2,\quad
+ \delta P=2b C j'+(b^2 S/2+2)\delta C-2b\,\delta C',\quad
+ \delta J_Q=\gamma(bj')'/Q .
+\]
+Varying the inverse form gives $\delta\dot\mu=\int[\delta D(y')^2-\delta P' y^2-2y\delta J_Q]\,\D b=-\int W' j\,\D b$, with
+\[
+ W=\frac{8v(y')^2+4v y y''}{b}
+   +[4b C+(S+8/b^2)v]y y'+\frac{2\gamma}{Q}b y'.
+\]
+The positive form and $J_Q>0$ inside imply $y\ge0$ by testing its negative part. Write $S_0=4a$. The equation for $y$ at zero yields
+\[
+ y''=-(C_0 y_0+\gamma/(2Q))b+(6+12/S_0)y_0 b^2+O(b^3).
+\]
+Thus $y_0>0$, since zero data with $y'(0)=0$ would force negative values. Substitution gives $W'(0)=\tfrac{20}{3}(6+12/S_0)y_0^2>0$. The other weight, $C_0 b^2/(v f_*)$, tends to zero. Both are real analytic inside the reference interval, so they cannot be proportional on any open subinterval.
+
+\newpage
+\section{What the sampling theorem does and does not say}
+Choose two interior points where the ratios of the two weights differ. Two sufficiently narrow smooth bumps there give an invertible two-by-two Jacobian. By the implicit function theorem their coefficients can be chosen as smooth functions of $s_0$ to keep both the offset and $\dot\mu$ fixed. The static inverse depends smoothly on these small changes because its regular homogeneous problem has no zero mode. Scaling then fixes the entire two-variable Hessian of Section~\ref{thermo} and the following page.
+
+\sub{Why the deformed fields still solve the equations}
+Set $S=4q_b/(bq)$, take $\phi_b=\sqrt S$, reconstruct $\Z$ and $U$ by the field equations and combine the two axes as in Section~\ref{construction}. The deformation vanishes near zero, so both axes now have the same small-field expansions as branch 1. All the strict bounds on $S$, $-C_b$ and the completed active square persist for sufficiently small $|s_0|$ by continuity on the compact radial interval. The spectator bound at the reference uses the same or a smaller $\Z_{\rm other}''(0)$ than in the original branch 1 test. It too persists. The all-momentum certificate also persists as explained below.
+
+\sub{An important distinction}
+This proof matches the \emph{optimised cost} for every duration outside the gap. For a bounded gap, one raw covariance window extending beyond it supplies the missing costs by restriction. Combined with the retained later costs this removes the ambiguity. A finite window alone need not fix the speed. We make no such construction for a fixed analytic action. The smooth cutoff is essential to the proof as written.
+
+\sub{Why the all-momentum check survives}
+On $b\ge b_a>0$ the three compactified minors in Section~\ref{poly} are positive even at $t_*=0,1$, as verified by the edge tests. For smooth perturbations keep the same correction and positive clearing factors. The degree ceilings in $m$ remain $7,13,20$ since $V_{11},V_{33}=O(m)$ and all other entries stay bounded at large $m$. Thus the normalised minors vary continuously on the closed rectangle with $C^3$ changes of $J$. Below $b_a$ nothing changes. This proves persistence for sufficiently small deformations without a quantitative radius.
+
+\tagline{Even a perfect shear experiment and arbitrarily long cost records do not generally replace a missing interval of current costs. Precisely what information was retained from the experiment matters.}
+
+\newpage
+\section{Adding finitely many frequencies}\label{freq}
+\tight
+The ambiguity persists if we also prescribe the complex regular current response at any finite list of distinct positive real frequencies. Here we give the rank argument, which is separate from the numerical examples.
+
+Write $a=u^2=k_*/p'$ with $k_*=Q^2/(C_0\Z_0)$ and primes again denoting $z$ derivatives. Dividing the ingoing electric wave by $u$ gives
+\[
+ (a w')'+\omega^2 a w=0,\qquad w(0)=1,\qquad
+ w\sim d_\omega e^{i\omega z}.
+\]
+The conserved flux excludes an ingoing Dirichlet zero at real $\omega>0$, and $d_\omega\ne0$. The boundary derivative of $u$ stays fixed. Thus we need only match $w'(0)$. Changes of $a$ have compact support because the tail has fixed $p'$. The unconjugated Wronskian with a variation has zero far endpoint, giving
+\[
+ \delta w'(0)=\int F_\omega\,\delta p'\,\D z,\qquad
+ F_\omega=k_*[(w')^2-\omega^2 w^2]/(p')^2 .
+\]
+For a compact variation $\delta J=j$ at the reference solution let $N=C_0 v/(b^2 C^2)$. Since $\delta B=-N j_b$, we have $\delta p_b=j p_b-(N j_b)_b/f$. Two integrations by parts give the weight on $j$ in $\D b$,
+\[
+ G_\omega=F_\omega p_b-[N(F_\omega/f)_b]_b .
+\]
+All reference weights are analytic in $0<b<1$. Near $x=1-b=0$, $N\sim n_1x$, $f\sim f_1x$, $p'$ has a positive finite limit and $F_\omega\sim d_1 x^{-2i\omega/\gamma}$ with $d_1\ne0$. These are differentiable Frobenius expansions since the background is analytic with a simple horizon. Consequently
+\[
+ G_\omega\sim-\frac{n_1d_1}{f_1}(1+2i\omega/\gamma)^2 x^{-2-2i\omega/\gamma}.
+\]
+Multiply a putative real linear dependence by $x^2$. The offset contributes a nonzero constant, the thermodynamic weight tends to zero and each frequency supplies a sine and cosine in $\log x$. A finite trigonometric polynomial tending to zero has zero mean square and all coefficients zero. The remaining static weight is nonzero by Section~\ref{offset}. Analytic continuation gives independence on every gap. For $N_f$ frequencies use $2N_f+2$ interior bumps and the same implicit function argument. This does not match a continuous spectrum.
+
+\newpage
+\section{Matching a frequency in practice}
+\tight
+\sub{Three numerical checks of the construction}
+First, \code{gap.py} uses $b_a=0.35$, $b_c=0.85$ and $s_0=3\,10^{-5}$. The peak change in $p$ inside the gap is about $0.00208$. After the offset correction the sampled tail differences are below $10^{-11}$, while $v_B^2$ changes from $0.62186822$ to $0.62184956$. Next, \code{gap\_static.py} tests the two-weight Jacobian of Section~\ref{offset}. Its determinant is $-0.02368474$ from the variation and $-0.02368551$ by finite differences.
+
+Finally, \code{match.py} uses $b_a=0.10$, $b_c=0.98$, $s_0=-2\,10^{-7}$ and four smooth bumps centred at $0.31,0.45,0.62,0.775$. We adjust their coefficients to match the offset, the fixed-entropy derivative of $\mu$ and both parts of the complex admittance at $\omega=5$. The fit uses 2,000 cells. A second solve doubles the resolution without re-fitting. We hold back $\omega=2$ throughout. Using $a=\Z(C/C_0)^2$ the admittance $Y=a w'/w$ obeys
+\[
+ Y_b=-(\omega^2 a+Y^2/a)/v,\qquad Y_h=i\omega a_h .
+\]
+The horizon condition selects the ingoing solution. The code starts just outside the horizon on the common tail and integrates towards the boundary.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Absolute difference & 2,000 cells & 4,000 cells\\
+\midrule
+Largest fitted residual & $1.33\,10^{-12}$ & $7.55\,10^{-11}$\\
+Peak change in $p$ & $1.253\,10^{-5}$ & $1.253\,10^{-5}$\\
+Withheld $|Y(0,2)-Y_*(0,2)|$ & $4.29\,10^{-5}$ & $4.29\,10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The squared speed changes by the factor $e^{2\,10^{-7}}$. The Jacobian condition number in these coordinates is about $4.5\,10^5$, so small residuals are a poor guide to parameter precision. The calculation illustrates a small ambiguity. The exact existence statement rests on the rank proof.
+
+\newpage
+\section{What needs calibration?}
+\tight
+The finite-window formula takes $\beta,w,|\rho|$ as inputs. Recovering $b$ in the stated units also needs $A$. With ideal data extending to arbitrarily short and long windows there is an alternative. This is an identifiability argument, sensitive to errors in the asymptotic tails.
+
+\sub{Clock and static component}
+Suppose $f\sim f_*e^{-\gamma Z}$ and $q_h>0$. Then $b_h-b\sim q_h f/\gamma$, so for any fixed $\ell>0$,
+\[
+ L=\lim_{Z\to\infty}\frac{\cR(Z)}Z,\qquad
+ E_\ell(Z)=L\ell-[\cR(Z+\ell)-\cR(Z)]\sim c_\ell e^{-\gamma Z}
+\]
+with $c_\ell>0$. The log slope fixes $\gamma$ and $\beta=4\pi/\gamma$. At the other endpoint $A=\lim_{Z\downarrow0}6\cR(Z)/(\beta Z^3)$. Since $\PP_d'$ tends to a positive constant, the plateau fixes $D_J=1/(2\PP(\infty))$. This gives $p$ without knowing $w$. In the neutral case the plateau is absent and $p=0$.
+
+\sub{One scalar equation fixes the enthalpy}
+For trial $\kappa>0$ feed $r=\kappa\cR$ and this $p$ into (\ref{answer}). The physical value satisfies
+\begin{equation}\label{cal}
+ \frac{\kappa L}{B_\infty(\kappa)}=\gamma,\qquad
+ w=\beta\kappa/2,\quad |\rho|=\sqrt{\beta w D_J}.
+\end{equation}
+The comparison proof on the next page makes $B_\infty$ nonincreasing in $\kappa$. It is finite. Indeed on the tail $\D\cR\ge c\,\D p$ for some $c>0$ by (\ref{two}), and $-\D f\ge\kappa c\,\D\log B$. This also bounds $B$ uniformly on compact positive $\kappa$ intervals. Consequently $f$ decays uniformly exponentially there, and $\int f\,\D p$ is continuous in $\kappa$ by tail control and finite-interval continuity. The left side of (\ref{cal}) increases strictly from zero to infinity. This proves uniqueness. Neither even spectrum fixes the sign of charge.
+
+\tagline{This argument assumes the curves actually arise from the stated class. Solving one calibration equation cannot certify the field content of an unknown system.}
+
+\newpage
+\section{What survives noisy sampling?}\label{order}
+\tight
+Consider continuous nondecreasing curves starting at zero. The order is on cumulative values, even if their slopes cross. Increasing $p$ pointwise or decreasing $r$ pointwise can only increase both $f$ and $B$.
+
+\sub{Proof by interpolation}
+Interpolate linearly between two input pairs on a finite interval. A common clock $Z+r_1+r_2+p_1+p_2$ makes all curves Lipschitz. Let $X$ and $Y$ be derivatives of $\log f$ and $B$ in the interpolation parameter. Write $\delta$ for the difference of the two inputs and $\sigma=-\log f$. Differentiating the integral equations yields
+\begin{equation}\label{var}
+ X=-\int\frac{\D\delta r}{B}+\int\frac{Y}{B}\D\sigma,\qquad
+ Y=\int f\,\D\delta p+\int X\,\D B .
+\end{equation}
+All integrals run from zero to the evaluation point. For $\delta r\le0$ and $\delta p\ge0$ the first terms are nonnegative by integration by parts, since $1/B$ and $f$ decrease. The remaining kernels are positive. Successive substitution proves the claim. For arbitrary differences with uniform bounds $e_r,e_p$, the two forcing terms have absolute values at most $e_r,e_p$ by the same integration by parts.
+
+\sub{A finite set of samples}
+With known nodal values, the least possible pair $(f,B)$ at each next node is obtained by spending the entire increase $\Delta r$ first. The largest pair uses $\Delta p$ first. For each bin use the ordered updates
+\[
+ \begin{array}{ll}
+ \text{lower:}& f\leftarrow f e^{-\Delta r/B},\quad B\leftarrow B+f\Delta p,\\
+ \text{upper:}& B\leftarrow B+f\Delta p,\quad f\leftarrow f e^{-\Delta r/B}.
+ \end{array}
+\]
+To see this, compress one increase against the left end and the other against the right and apply cumulative comparison, or take the limiting step paths. Disjoint ordered ramps attain the node bounds. Coincident jumps require an ordering convention.
+
+For independent nodal boxes replace lower endpoints by running maxima from the left and upper endpoints by running minima from the right. Reject inconsistent boxes. For the lower trajectory use the upper $r$ levels and the lower $p$ levels, and conversely for the upper. Raw $\tau$ endpoints below one can be transformed first. These bounds are sharp among monotone paths. Einstein solutions can obey additional restrictions.
+
+\newpage
+\section{Absolute errors in the redshift factor}\label{stability}
+\tight
+Two uniform bounds separate the reconstruction of $f$ from the differentiation needed for $b$ and $\Z$. All errors below refer to the dimensionless inputs with their normalisations held fixed.
+\begin{equation}\label{bounds}
+ \boxed{\quad
+ \|\Delta f\|_\infty\le e_r+\frac{e_p}{\mathrm e},
+ \qquad
+ \|\Delta f\|_\infty\le e_r+\frac{H e_\tau}{\mathrm e} .\quad}
+\end{equation}
+Here $\mathrm e$ is Euler's number, $H$ bounds both trajectories' $B$, and $e_\tau$ bounds the full current input error before static subtraction. For $H>1$ neither current coefficient can be reduced for general monotone inputs.
+
+\sub{Projected current}
+Treat each input separately. Put $U=e_r+\int|Y|\D\sigma/B$. Then $|X|\le U$ and $|Y|/B\le e_p/B+(1-1/B)U$, by (\ref{var}) and monotonicity of $U$. Thus $\D U\le\max(e_p,U)\D\sigma$. With $e_p=0$ one has $f U\le e_r$. With $e_r=0$ use $U\le e_p\sigma$ up to $\sigma=1$, then $U\le e_p e^{\sigma-1}$. Integrating the parameter derivative $fX$ proves the first bound.
+
+\sub{Full current}
+Compare each trajectory to the common lower input pair $(\max r,\min\tau)$. First decrease $r$ and then increase $\tau$, retaining $B\le H$ by comparison. It suffices to bound the positive response per unit uniform change of $\tau$ on this last interpolation. Since $\partial p=(1+p)^2\partial\tau$, integration by parts bounds the forcing in $Y$ by
+\[
+ f(1+p)^2+\int(1+p)^2(-\D f)=1+2\int(1+p)\,\D B.
+\]
+Thus $X,Y$ are majorised by $U,V$ solving
+\[
+ \D U=V\,\D\sigma/B,\quad \D V=[U+2(1+p)]\D B,\quad (U,V)_0=(0,1).
+\]
+Define $u=fU/B$, $v=fV/B^2$, $w_*=f(1+p)/B$ and $h=\log B$, temporarily reusing $u,v$. Then
+\[
+ \begin{aligned}
+ \D u&=(v-u)\D\sigma-u\D h,\\
+ \D v&=-v\D\sigma+(u+2w_*-2v)\D h,\\
+ \D w_*&=-w_*\D\sigma+(1-w_*)\D h .
+ \end{aligned}
+\]
+
+\newpage
+\section{Why static subtraction stays controllable}
+\tight
+Although $\tau/(1-\tau)$ is ill-conditioned near the plateau, the factor multiplying its increments becomes small. The following proof quantifies that compensation in $f$.
+
+\sub{Finishing the proof of (\ref{bounds})}
+The cone $0\le v\le w_*\le1-u$ is invariant. Indeed the two gaps $G=1-u-w_*$ and $J=w_*-v$ start at zero and satisfy
+\[
+ \D G=(u+J)\D\sigma-G\D h,\qquad
+ \D J=-J\D\sigma+(G-2J)\D h.
+\]
+Consider
+\[
+ L(u,v)=\sup_{x\ge0}e^{-x}(u+xv)=
+ \begin{cases}u,&u\ge v,\\ v e^{u/v-1},&u<v.\end{cases}
+\]
+Increasing $\sigma$ alone advances along the very trajectory in the supremum, so $L$ cannot increase. Increasing $h$ alone decreases $L$ when $u\ge v$. Otherwise put $\theta=u/v<1$. The derivative of $\log L$ in $h$ is
+\[
+ -\theta^2+2(1-\theta)(w_*/v-1).
+\]
+Whenever $L\ge1/\mathrm e$, $v\ge e^{-\theta}$ and $w_*\le1-u$. The expression is therefore at most $-\theta^2+2(1-\theta)(e^\theta-1-\theta)\le0$ by expanding the exponential. The two pieces of $L$ join differentiably for $v>0$. Starting at $1/\mathrm e$ it cannot rise above that value. Consequently $fX\le fU=B u\le H/\mathrm e$, as required.
+
+\sub{Sharpness and a failure of relative control}
+First increase $p$ to $H-1$ with $r=0$, then increase $r$ to $H$. The final $f$ is $e^{-1}$. Varying the first level from below gives raw sensitivity $H/\mathrm e$. Projected sensitivity is $1/(\mathrm e H)$, tending to $1/\mathrm e$ as the chosen first level tends to zero. An initial $r$ increment gives unit sensitivity in $r$ at the origin.
+
+There is no comparable general raw-input guarantee for $B$. At $r=R\gg1$, starting from $p=0$, raise both paths to $p=a e^R$ and one further to $b e^R$, $0<a<b<H-1$. The raw difference is at most $e^{-R}/a$, but $B$ differs by $b-a$. A common unit increase in $r$ then separates $\log f$ by a fixed amount. These sharpness examples use the monotone class, without imposing field equations.
+
+\newpage
+\section{A finite bound on the speed of spreading}\label{cap}
+\tight
+Define $x=1-f$, $y=(b/b_h)^3$, $\lambda=3/(\gamma b_h)$. A consequence of (\ref{base}) is
+\begin{equation}\label{convex}
+ \frac{\D y}{\D x}=\lambda q B/H,\qquad
+ m=\left.\frac{\D y}{\D x}\right|_{x=1}=\frac{3}{4v_B^2}.
+\end{equation}
+This derivative increases weakly. Thus $y$ is convex from $(0,0)$ to $(1,1)$, $m\ge1$ and $1-y\le mf$. The familiar bound $v_B^2\le3/4$ follows~\cite{mezei}. Finite data can improve it.
+
+\sub{A three-endpoint test}
+Take $Z_0<Z_1<Z_2$. Write $\Delta_i$ for the increment on interval $i$, and
+\[
+ a_*=\sqrt{\frac{\Delta_1 r}{\gamma H\Delta_1 Z}},\qquad
+ L_2=\Delta_2 Z-\frac{\Delta_2 r}{\gamma H},\qquad
+ g(a)=\frac{1+a}{1+a+a^2}.
+\]
+Since $r'=\gamma H(b/b_h)^2$, $a_*$ is the root mean square of $b/b_h$ on the first interval. The ratio is at least $a_*$ throughout the second. For $t=b/b_h$ and $L_2>0$, integrate $1-t^2=g(t)(1-y)\le g(a_*)mf$ to obtain
+\begin{equation}\label{capformula}
+ \boxed{\displaystyle v_B^2\le\frac34\,g(a_*)\,
+                  \frac{\int_{Z_1}^{Z_2} f(z)\,\D z}{L_2}.}
+\end{equation}
+No numerical derivative is needed. Three shear endpoints suffice if the redshift integral is supplied. With sampled data use the upper $f$ values from Section~\ref{order} in a left sum. Decrease the first shear increment and increase the second within their error boxes, clipping the former at zero. If the lower bound on $L_2$ vanishes or is negative, discard this refinement.
+
+\sub{Why late data help, then hurt}
+For fixed widths moving towards the horizon, $(1-y)/f\to m$ and $g(a_*)\to2/3$. With exact continuous inputs the bound converges to the true speed squared. But $L_2$ shrinks exponentially. Fixed absolute errors eventually dominate it. Refining the time grid also matters for the left sum, even with exact nodal values.
+
+\newpage
+\section{Generating data from travelling waves}\label{waves}
+\tight
+To test the reconstruction, we want a forward calculation that does not insert (\ref{two}) as its answer. We use the time-domain response of two half-line wave equations. This approach follows the characteristic construction of Avdonin, Mikhaylov and Rybkin~\cite{avd}.
+
+For $V=b''/b$ or $V_e$ in (\ref{elec}), apply a boundary impulse. Write the causal solution as $\delta(t-z)+\Theta(t-z)W(z,t)$. Then $W(0,t)=0$ and $W(z,z)=-\tfrac12\int_0^z V$. For $a=(t+z)/2$, $c=(t-z)/2$, the regular part satisfies
+\[
+ W_a(a,c)=-\tfrac12V(a)-\int_0^c V(a-y)W(a,y)\,\D y,\qquad
+ W(a,c)=\int_c^a W_a(x,c)\,\D x .
+\]
+Since $W$ vanishes on $a=c$, $d(2a)=W_a(a,a)$ is the regular boundary normal derivative. The ingoing logarithmic derivative is
+$m(\omega)=i\omega+\int_0^\infty d(t)e^{i\omega t}\D t$ with an upper-half-plane prescription.
+
+\sub{From the impulse to the thermal covariance}
+The Dirichlet mode Wronskian gives $|e_\omega'(0)|^2=2\omega\operatorname{Im}m/\pi$. Hence $\BS_{xy}=\omega^2\operatorname{Im} m_s/(\pi A)$ and $\BS_J=\Z_0\operatorname{Im}m_e/(\pi A)$. With even Fourier inversion the full kernels in (\ref{cov}) obey
+\begin{equation}\label{kernels}
+ \begin{aligned}
+ \tfrac{\beta A}{2}K_s(t)&=-\delta''(t)+d_s(0^+)\delta(t)
+                                   +\tfrac12 d_s'(|t|),\\
+ \tfrac{\beta A}{2\Z_0}K_J(t)&=\delta(t)+\frac{\Z'_0}{4\Z_0}
+                                  -\tfrac12\int_0^{|t|} d_e(y)\,\D y .
+ \end{aligned}
+\end{equation}
+For shear take half the distributional derivative of the odd extension of $d_s$. A nondecaying tail is understood by Abel regularisation. No independent shear atom is added. For current the regular dynamic part is $\tfrac12[m_e(0)-\int_0^{|t|}d_e]$. The static solution gives $m_e(0)=\Z'_0/(2\Z_0)-Q^2/(\Z_0 C_0)$, and momentum restores $Q^2/(2\Z_0 C_0)$ in these units. Thus a window of length $2Z$ needs only the potentials up to $Z$. This locality uses the stated contact and static terms.
+
+\newpage
+\linespread{1.06}\selectfont\section{Can the calculation see the difference?}
+\tight
+\code{response.py} uses implicit trapezoidal integration on the characteristic triangle, then solves the two covariance systems with constant right-hand side. The shear derivative term uses zero endpoints. Current uses midpoint samples. The inverse receives only the costs and calibrations, with a symmetric half shear, full current, half shear update in each bin.
+
+\includegraphics[width=\linewidth]{branches.pdf}
+\figcap{1}{Both branches in one theory. The separation in panel B peaks near 0.0021. Symbols use the two wave kernels. Lines use the background fields. The dashed curve in A shows what happens if one omits the charge term.}
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+ & \multicolumn{2}{c}{Maximum $|f_{\rm est}-f|$} & \multicolumn{2}{c}{Maximum $|\tau_{\rm est}-\tau|$}\\
+Steps per unit $z$ & 1 & 2 & 1 & 2\\
+\midrule
+80 & $8.99\,10^{-5}$ & $9.02\,10^{-5}$ & $1.47\,10^{-5}$ & $1.60\,10^{-5}$\\
+160 & $2.25\,10^{-5}$ & $2.26\,10^{-5}$ & $3.67\,10^{-6}$ & $4.01\,10^{-6}$\\
+320 & $5.62\,10^{-6}$ & $5.65\,10^{-6}$ & $9.17\,10^{-7}$ & $1.00\,10^{-6}$\\
+640 & $9.06\,10^{-7}$ & $9.08\,10^{-7}$ & $2.29\,10^{-7}$ & $2.51\,10^{-7}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The maxima use evaluated nodes through $Z=2.5$. The final inversion grid is capped at 320 increments per unit. Separately, (\ref{orderbox}) below gives a conservative interval at $Z=1.5$ using all the intervening nodes and the actual maximum synthetic errors as box radii,
+\begin{equation}\label{orderbox}
+ 0.14975 < f_1 < 0.15051,\qquad
+ 0.14808 < f_2 < 0.14883 .
+\end{equation}
+The ordered update encloses the known answers on all four grids. These error radii require ground truth. An experiment would need independent covariance and calibration uncertainties. The reconstruction tests internal consistency alone.
+
+\newpage
+\section{When the bound rules out one branch}
+In a separate test we integrate the static expressions (\ref{two}) to supply cost centres out to $Z=6$. This isolates the finite-sampling question from the wave solver's discretisation error. \code{cap.py} receives $r,\tau$ with specified absolute tolerances. We use successive half-unit intervals and the preceding half-unit for $a_*$.
+
+\includegraphics[width=\linewidth]{speed-limit.pdf}
+\figcap{2}{Upper limits from branch 2. The horizontal lines mark the true squared speeds of branches 1 and 2. A bound below line 1 excludes that value. Panel A uses absolute error $10^{-6}$ in both curves. Panel B fixes 1,600 samples per unit. The vertical axis enlarges the useful range, omitting bounds near $0.75$.}
+
+\sub{A specific exclusion}
+Take 400 samples per unit, absolute errors at most $10^{-6}$ around the ideal centres and $[3,3.5]$ for the final interval. Equation~(\ref{capformula}) gives $v_B^2\le0.61855$ after rounding upwards. This is below $0.62186$ and above $0.61158$. At error $10^{-4}$ even the best of the eleven tested windows at this density gives only $0.62803$. These are deterministic error budgets, with exact thermodynamic inputs. No experimental precision is asserted.
+
+\sub{A less expensive way to tell this pair apart}
+If the only goal is to choose between these particular branches, the regular zero-frequency conductivity suffices. Conserved radial flux at low frequency and the static solution give $\sigma_{\rm reg}=\Z_h/(A H^2)$~\cite{davison}. Thus $A\sigma_{\rm reg}$ is $0.82304$ or $0.64624$. The delta function due to momentum is excluded. One can also measure a scalar expectation value. Neither shortcut supplies the full redshift profile.
+
+\tagline{The inverse problem asks what an entire function of time can determine. The cheaper discrimination experiment asks a different question and depends on the competing models being known in advance.}
+
+\newpage
+\section{How much of this was known?}\label{limits}
+\sub{The missing direction was already identified}
+Yan et al.~\cite{yan} discuss the one combination of metric functions visible to shear and suggest supplementing it with entanglement data. Fan and Yang~\cite{fan,fan2} reconstruct static metrics from correlation functions by inverse scattering. Their discussion of charged reconstruction explicitly anticipates adding a shear correlator to current data. The idea of combining these probes already exists.
+
+We use both probes at zero spatial momentum, retain electric mixing and allow a running gauge coupling. The link is (\ref{answer}). Unlike a sign flip of a scalar in an even model~\cite{scalarisation}, the pair in (\ref{pair}) has distinct metric invariants.
+
+\sub{The mathematical ingredients are established}
+Mohsenvand~\cite{camera} already obtains precisely $\int_0^Z b^2\D z$ by optimising work at fixed net strain, Eq.~(131). His convexity and finite-precision results are directly relevant. Our shear cost uses a different variational problem with the same integral. Gravity 05 compares his area ceiling with a stability bound at nonzero charge.
+
+The cost is a zero-frequency evaluation norm. Makarov and Poltoratski~\cite{mp} relate evaluation kernels for truncated convolutions to diagonal canonical Hamiltonians. The current identity has this structure after transforming by its positive zero solution. The unmodified shear weight grows as $\omega^2$ and needs the derivative energy space. The wave factorisations, horizon conductivity and shock-wave formula likewise have direct precedents. Review should focus on the matched example, coupled inverse and sampling theorem.
+
+\sub{A correction to the interpretation of Gravity 03}
+A consistency relation between transverse momentum and stress costs in the preceding draft~\cite{ward} has a broader explanation. A stationary covariance, a time ramp and momentum conservation already generate the adjacent-window identity. A classical noisy fluid passes it. The companion derives this result and describes the qualifications in taking continuum and zero-momentum limits. Agreement with that test alone carries no distinctive evidence for an Einstein description.
+
+\sub{What the measurements say}
+The companion compares a neutral restriction with published quantum Monte Carlo estimates, and checks a fluid assumption against graphene measurements. The sources do not contain both real-time correlations needed here. The results constrain simplifying assumptions. They cannot validate the two constructed branches or establish that gravity emerges in nature.
+
+\newpage
+\section{Conclusions and checks for a referee}
+The original question behind this series was whether quantum information determines spacetime. A useful answer must say which information, which spacetime and which alternatives have been excluded.
+
+In the stated theory the complete uniform shear response misses a physical difference between two charged horizons. This remains true after fixing the ordinary thermodynamic quantities on page~5 and checking the homogeneous scalar modes. The result is stronger than counting unknown functions. Both alternatives satisfy the field equations in one action with one boundary condition.
+
+Adding current changes what can be inferred. The coupled integral equations recover a redshift profile with absolute error bounds. A separate convexity argument converts part of the record into an upper limit on a horizon quantity. The conversion loses precision late in the record. And if we leave a gap in the retained current costs, even exact data at every other duration can fail to determine the horizon speed. That claim concerns a compression of the data. A raw covariance window extending beyond a bounded gap would restore those missing costs when combined with the retained record.
+
+\sub{What would change the assessment?}
+\textbf{Boundary conditions.} Reproduce the source-free variation in the scalar quantisation used here. A change of ensemble, scalar boundary term or static current content can change the answer. An independent derivation of the flux normalisation and thermal contact terms would be especially valuable.
+
+\textbf{Physical viability.} Check the master-field boundary reduction independently and compare other saddles and nonlinear evolution. The example establishes an obstruction in classical response. A claim about stable equilibrium states in a specific quantum field theory needs substantially more.
+
+\textbf{Independent prediction.} Supply the measured shear and current covariances of a boundary theory whose dynamics were specified without using the candidate metric. A stringent test would infer a geometry before inspecting a separate observable, such as the front of a suitable four-point function. A disagreement would force a revision of the assumed dictionary or dynamics.
+
+\tagline{Recovering a geometry after assuming its equations is an inverse problem. Explaining why those equations should arise from quantum dynamics is still the open part of the programme.}
+
+\vfill
+{\small\color{ink}\textbf{Reproducibility.} The source archive contains both texts, vector figures, Python programs and data tables. The companion separates synthetic tests from published estimates and readings of experimental plots. AI-assisted checks within this project do not substitute for external review.\par}
+
+\newpage
+\linespread{1.12}\selectfont\section*{Wave checks and sources}
+\pdfbookmark[1]{Wave checks and sources}{refs}
+\sub{An exactly soluble check on the wave calculation}
+A resonance at zero can easily lead to a spurious static term. For a numerical control take $b=\tanh z$, $V_s=-2\sech^2 z$. The unit ingoing solution is $e^{i\omega z}(\omega+i\tanh z)/(\omega+i)$. Its boundary logarithmic derivative is $i\omega+i/(\omega+i0)$, so $d_s=1$ and the normalised kernel is $-\delta''+\delta$. Shift the potential to $-2\sech^2(z+a)$, put $u=\tanh a=0.6$, $c=1-u^2$, and use the dynamic current kernel. Then $d_e(t)=c e^{-ut}$ and the normalised covariance is $\delta+c e^{-u|t|}/(2u)$. Inverting the two restricted kernels against a constant gives the costs in units of $\beta A$ for unit boundary coupling,
+\[
+ \frac{Z-\tanh Z}{2},\qquad
+ \frac12\left[u^2 Z+\frac{cu\sinh Z}{\sinh Z+u\cosh Z}\right].
+\]
+At 640 steps per unit, \code{benchmark.py} reproduces them at eight durations through $Z=2$ with maximum absolute errors $4.21\,10^{-7}$ and $1.37\,10^{-7}$ or less. These are auxiliary waves, with no claim of a common gravitational background.
+
+\begingroup
+\renewcommand{\refname}{Boundary conditions and response}
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, version 2, 15 December 2026, Sections XVIII--XXIII. \arx{2612.01537v2}.
+\bibitem{kw} I. R. Klebanov and E. Witten, \emph{AdS/CFT Correspondence and Symmetry Breaking}. \arx{hep-th/9905104}.
+\bibitem{witten} E. Witten, \emph{Multi-Trace Operators, Boundary Conditions, And AdS/CFT Correspondence}. \arx{hep-th/0112258}.
+\bibitem{yan} Y.-K. Yan, S.-F. Wu, X.-H. Ge and Y. Tian, \emph{Deep learning black hole metrics from shear viscosity}, Eqs.~(16)--(17). \arx{2004.12112}.
+\bibitem{blake} M. Blake, \emph{Universal Charge Diffusion and the Butterfly Effect}. \arx{1603.08510}.
+\bibitem{mezei} M. Mezei, \emph{On entanglement spreading from holography}. \arx{1612.00082}.
+\bibitem{jansen} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein--Maxwell--scalar black holes}, especially Appendix B.3. \arx{1909.04049}.
+\bibitem{anabalon} A. Anabal\'on, D. Astefanesei and J. Oliva, \emph{Hairy Black Hole Stability in AdS, Quantum Mechanics on the Half-Line and Holography}. \arx{1507.05520}.
+
+\newpage
+\item[] {\Large\bfseries\sffamily\color{ink}Transport and inverse problems}
+\bibitem{zorzi} M. Zorzi, F. Ticozzi and A. Ferrante, \emph{Minimum Relative Entropy for Quantum Estimation: Feasibility and General Solution}. \arx{1301.6658}.
+\bibitem{chak} S. K. Chakrabarti, S. Chakrabortty and S. Jain, \emph{Proof of universality of electrical conductivity at finite chemical potential}. \arx{1011.3499}.
+\bibitem{davison} R. A. Davison, B. Gout\'eraux and S. A. Hartnoll, \emph{Incoherent transport in clean quantum critical metals}, Sections 2--3. \arx{1507.07137}.
+\bibitem{avd} S. Avdonin, V. Mikhaylov and A. Rybkin, \href{https://web.ma.utexas.edu/mp_arc/c/06/06-342.pdf}{\emph{The boundary control approach to the Titchmarsh--Weyl $m$-function. I. The response operator and the $A$-amplitude}}, Section 2.
+\bibitem{fan} B.-W. Fan and R.-Q. Yang, \emph{Inverse problem of correlation functions in holography}. \arx{2310.10419}.
+\bibitem{fan2} B.-W. Fan and R.-Q. Yang, \emph{Application of Solving Inverse Scattering Problem in Holographic Bulk Reconstruction}, Section 3.3 and conclusions. \arx{2511.12886}.
+\bibitem{scalarisation} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti de Sitter charged black holes in Einstein--Maxwell--Scalar theory}. \arx{2302.04654}.
+\bibitem{mp} N. Makarov and A. Poltoratski, \emph{Etudes for the inverse spectral problem}, Theorems 4.3 and 4.7. \arx{2204.08395}.
+\bibitem{ward} A. Ward, \emph{How much of spacetime can a quantum record reveal?} Gravity 03, December 2026, AI-assisted working paper. See the \href{https://www.andrewleeward.com/blog/i-solved-grand-unification-theory/}{project article and earlier drafts}.
+\end{thebibliography}
+\endgroup
+
+\sub{Guide to the accompanying files}
+\code{pair.py} constructs both exteriors. \code{charged\_check.py} differentiates metric samples with a nine-point stencil in areal coordinates. Across 96 radial locations on each of the two branches the largest refined field residual divided by one plus the sum of the absolute equation terms is below $3.5\,10^{-9}$. \code{stability.py} separately stress-tests the bound on $f$ using finite products of exact updates, numerical optimisation and high-precision checks. Its extremisers are monotone inputs.
+
+\code{response.py} and \code{cap.py} address distinct error questions. The first uses synthetic impulse data. The second supposes that absolute errors on the cost samples are already known. See the archive readme for inputs, precision and the additional tests in the companion.
+\end{document}

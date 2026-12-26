@@ -1,0 +1,37 @@
+"""Repo checks: IDs, scores, links, file sizes and private details. Usage: python tools/check.py"""
+import re, subprocess, sys, tomllib
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]; bad = []
+LIMIT = 1_000_000   # bytes. Link to bigger files at their source instead.
+files = [f for f in ROOT.rglob("*") if f.is_file() and ".git" not in f.relative_to(ROOT).parts and "__pycache__" not in f.parts]
+ids = []
+for n in ("papers", "results", "claims", "directions"):
+    rows = next(iter(tomllib.loads((ROOT / f"registry/{n}.toml").read_text()).values())); ids += [r["id"] for r in rows]
+    for r in rows:
+        for a in ("importance", "tractable", "checkable", "data", "novel", "fit"):
+            if n == "directions" and r[a] not in range(1, 6): bad.append(f'{r["id"]}: {a} must be 1 to 5')
+        for k in ("folder", "exploration", "notes"):
+            if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
+bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
+for f in files:
+    rel = f.relative_to(ROOT)
+    if f.stat().st_size > LIMIT: bad.append(f"{rel}: over {LIMIT:,} bytes")
+    if f.suffix not in {".md", ".py", ".tex", ".txt", ".toml", ".csv", ".json", ".yml", ".cff", ".ini", ".dat"}: continue
+    t = f.read_text(errors="replace")
+    for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t): bad.append(f"{rel}: email address {m}")
+    if f.name != "check.py":
+        for m in set(re.findall(r"/home/user/|/root/|/tmp/claude", t)): bad.append(f"{rel}: private path {m}")
+    if f.suffix == ".md":
+        body = re.sub(r"```.*?```", "", t, flags=re.S)
+        anchors = set(re.findall(r'<a id="([^"]+)"', t)) | {re.sub(r"[^\w\- ]", "", h.lower()).strip().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", t, re.M)}
+        for link in re.findall(r"\]\(([^)\s]+)\)", body):
+            if re.match(r"[a-z]+:", link) or link.startswith("../../issues"): continue
+            path, _, frag = unquote(link).partition("#"); target = (f.parent / path) if path else f
+            if not target.exists(): bad.append(f"{rel}: broken link {link}")
+            elif frag and target.suffix == ".md":
+                tt = target.read_text(); known = set(re.findall(r'<a id="([^"]+)"', tt)) | {re.sub(r"[^\w\- ]", "", h.lower()).strip().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", tt, re.M)}
+                if frag not in known: bad.append(f"{rel}: broken anchor {link}")
+if subprocess.run([sys.executable, str(ROOT / "tools/build.py"), "--check"]).returncode: bad.append("generated pages are out of date")
+print("\n".join(bad) or f"All good: {len(files)} files checked."); sys.exit(bool(bad))

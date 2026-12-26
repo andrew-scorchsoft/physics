@@ -1,0 +1,8 @@
+n 2 Ham constraint residual 0
+  mom constraint G_tb-T_tb = -Derivative(p1(t, b), b)*Derivative(p1(t, b), t)/2 - Derivative(p2(t, b), b)*Derivative(p2(t, b), t)/2 - 2*Derivative(B(t, b), t)/(b*B(t, b))
+  mom residual vs n B_t/(bB)*(-1)... : -Derivative(p1(t, b), b)*Derivative(p1(t, b), t)/2 - Derivative(p2(t, b), b)*Derivative(p2(t, b), t)/2 - 2*Derivative(B(t, b), t)/(b*B(t, b))
+  static residuals [0, 0, 0]
+n 3 Ham constraint residual 0
+  mom constraint G_tb-T_tb = -Derivative(p1(t, b), b)*Derivative(p1(t, b), t)/2 - Derivative(p2(t, b), b)*Derivative(p2(t, b), t)/2 - 3*Derivative(B(t, b), t)/(b*B(t, b))
+  mom residual vs n B_t/(bB)*(-1)... : -Derivative(p1(t, b), b)*Derivative(p1(t, b), t)/2 - Derivative(p2(t, b), b)*Derivative(p2(t, b), t)/2 - 3*Derivative(B(t, b), t)/(b*B(t, b))
+  static residuals [0, 0, 0]

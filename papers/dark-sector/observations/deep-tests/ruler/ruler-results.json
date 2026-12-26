@@ -1,0 +1,53 @@
+{
+  "fourier_primary_shift_pct": [
+    -0.011307877272170863,
+    -0.010029695474844669
+  ],
+  "fourier_all_shift_pct": [
+    -0.013189559020765351,
+    -0.000776004635560934
+  ],
+  "fourier_primary_rms_logP": [
+    0.00010178358462603858,
+    0.00010820529460307663
+  ],
+  "fourier_primary_residual_over_wiggle_rms": [
+    0.0039625651846486665,
+    0.004128720972578602
+  ],
+  "fourier_refined_all_shift_pct": [
+    -0.013264247031663512,
+    -0.0010369536630583376
+  ],
+  "max_main_base_vs_refined_percentage_points": 0.00020698339169289426,
+  "reference_injection_absolute_alpha_error": 6.554402132152859e-09,
+  "weak_wiggle_injection_absolute_alpha_error": 0.0001245851634104067,
+  "xi_constant_amplitude_shift_pct": [
+    -0.015638452884752758,
+    -0.007451237493847916
+  ],
+  "xi_tilt_pass_count": 12,
+  "xi_tilt_fail_count": 42,
+  "xi_tilt_pass_shift_pct": [
+    -0.05455989246963382,
+    -0.007420052774595189
+  ],
+  "xi_tilt_fail_shift_pct": [
+    -1.2250583264268144,
+    0.33648169881078205
+  ],
+  "xi_tilt_fail_injection_response": [
+    0.12828076250572806,
+    0.9162101737970829
+  ],
+  "DESI_lowest_diagonal_percent": 0.7498344864675308,
+  "DESI_common_scale_percent_from_published_mean_direction": 0.2769847642334529,
+  "baryon_primary_shift_pct": [
+    -0.0117490891005545,
+    -0.010386679527507603
+  ],
+  "baryon_all_shift_pct": [
+    -0.014165325785675531,
+    -0.0015305637810603123
+  ]
+}

@@ -1,0 +1,18 @@
+\subsection{Temperature, polarisation and lensing of the weak branch}
+We integrated the linear equations for the reconstructed rolling radial field and its variable-mass phase dust within CLASS~3.3.4, alongside the photon, baryon and massless-neutrino hierarchies. For the stated adiabatic early continuation, the true phase density at last scattering is approximately 98.72\% of the reference cold density. The complementary energy resides in a canonical field with pressure perturbations. Equal background expansion therefore permits different acoustic and lensing amplitudes.
+
+In Newtonian gauge write $x=\chi/M$, $q=\delta x$, $P=q'-x'\Psi$, $\mathcal{H}=aH$, and let primes denote conformal-time derivatives in this section. Let $n$ be the phase number-density contrast, $\theta$ its velocity divergence and $\rho$ the phase density in reduced-Planck units. The equations implemented are
+\begin{align}
+ n'&=-\theta+3\Phi',&
+ \theta'&=-(\mathcal H-x'/x)\theta+k^2(\Psi-q/x),\\
+ q'&=P+x'\Psi,&
+ P'&=-2\mathcal H P-(k^2+a^2m_r^2)q+3x'\Phi'
+       -a^2(U_x-\rho/x)\Psi+a^2\rho n/x ,
+ \qquad m_r^2=U_{xx}+2\rho/x^2 .
+\end{align}
+The code includes $\delta\rho_\theta=\rho(n-q/x)$ and
+$\delta\rho_\chi,\delta p_\chi=x'P/a^2\mathbin{\pm}U_x q$ in Einstein's equations, with total dark momentum divergence $\rho\theta+k^2x'q/a^2$. We initialise the common time-shift mode with zero independent dark-sector entropy. Standard recombination and reionisation then source both temperature and polarisation; the calculated Weyl potential lenses the spectra.
+
+At fixed $h=0.674$, $A_s=2.1\times10^{-9}$, $n_s=0.965$ and $\tau=0.0544$, the $x_0=64$ example changes the lensed TT and EE powers at $\ell=220$ by $+1.30\%$ and $+2.15\%$ relative to its matched reference. The lens-potential power changes by $-4.76\%$ at $L=100$ and $-7.41\%$ at $L=1000$. The native CLASS reference agrees with the model-disabled calculation to output precision. A doubled-radius solution in the same family yields approximately one quarter of the TT, TE and EE response and 0.259 of the lensing response in a least-squares comparison over multipoles 30--2500.
+
+For the illustrative phase mass $10^{-20}\,\mathrm{eV}$, all modes with $k\leq0.3\,\mathrm{Mpc}^{-1}$ initialise at $m/H>182$ and $k/(aH)\leq0.071$. The solver's largest lensing-tail mode, $4.03\,\mathrm{Mpc}^{-1}$, would initialise near $m/H=1$. Requiring every mode to start after $m/H=101$ changes the matched lensing-power difference by at most $3.2\times10^{-7}$ of the reference power on the tested multipoles; the highest mode then starts at $k/(aH)=0.705$. This is a sensitivity check on superhorizon matching. The calculation assumes oscillation-averaged dust, linear metric sources, a common adiabatic primordial spectrum and negligible phase wave pressure on these scales. Nonlinear structure, independent entropy perturbations and a fully oscillatory perturbation hierarchy would require further modelling.

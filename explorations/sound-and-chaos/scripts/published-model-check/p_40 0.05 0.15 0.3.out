@@ -1,0 +1,10 @@
+a=40.00 phih=0.1 Q2=0.27226 x=0.0916 v2=0.73309 bound=0.70422 FL=0.73322 neg=0 nodes=0 phib-zeros=0 q_h=1.0010 sharp=0.70424 OK
+a=40.00 phih=0.1 Q2=1.14115 x=0.4167 v2=0.67544 bound=0.54167 FL=0.67925 neg=1 nodes=1 phib-zeros=1 q_h=1.0074 sharp=0.54321 OK
+a=40.00 phih=0.1 Q2=2.45020 x=1.0176 v2=0.58765 bound=0.24121 FL=0.59790 neg=1 nodes=2 phib-zeros=2 q_h=1.0200 sharp=0.26867 OK
+a=40.00 phih=0.1 Q2=3.98262 x=1.9677 v2=0.48470 bound=-0.23383 FL=0.50271 neg=2 nodes=3 phib-zeros=3 q_h=1.0405 sharp=0.01658 OK
+a=40.00 phih=0.1 Q2=5.53556 x=3.3838 v2=0.38067 bound=-0.94189 FL=0.40630 neg=3 nodes=4 phib-zeros=4 q_h=1.0714 sharp=0.00000 OK
+a=40.00 phih=0.1 Q2=6.96225 x=5.4410 v2=0.28583 bound=-1.97048 FL=0.31776 neg=3 nodes=5 phib-zeros=5 q_h=1.1164 sharp=0.00000 OK
+a=40.00 phih=0.1 Q2=8.18299 x=8.3946 v2=0.20583 bound=-3.44728 FL=0.24204 neg=3 nodes=6 phib-zeros=6 q_h=1.1813 sharp=0.00000 OK
+a=40.00 phih=0.1 Q2=9.17396 x=12.6122 v2=0.14243 bound=-5.55612 FL=0.18059 neg=3 nodes=7 phib-zeros=7 q_h=1.2741 sharp=0.00000 OK
+a=40.00 phih=0.1 Q2=9.94757 x=18.6200 v2=0.09478 bound=-8.55998 FL=0.13263 neg=3 nodes=8 phib-zeros=8 q_h=1.4063 sharp=0.00000 OK
+a=40.00 phih=0.1 Q2=11.68430 x=116.1096 v2=0.00707 bound=-57.30481 FL=0.02498 neg=3 nodes=13 phib-zeros=13 q_h=3.5532 sharp=0.00000 OK

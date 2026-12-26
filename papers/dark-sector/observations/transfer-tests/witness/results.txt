@@ -1,0 +1,19 @@
+finite_leakage_entangled mean N, factorial4, separable floor, S 2.0 0.96 1.6 1.16
+finite_separable_number_twirl mean N, factorial4, separable floor, S 1.0 1.5 0.5 0.75
+opposite_pairs_minus S = 1.0 elastic/recoil 0.0 1.0
+opposite_pairs_dephased S = 2.0 elastic/recoil 1.0 1.0
+opposite_pairs_plus S = 3.0 elastic/recoil 2.0 1.0
+opposite_pairs_plus_half S = 2.5 elastic/recoil 1.5 1.0
+separable_excess_mimic S = 2.5 elastic/recoil 1.5 1.0
+finite_leakage_entangled S = 1.16 elastic/recoil 0.16 1.0
+finite_separable_number_twirl S = 0.75 elastic/recoil 0.25 0.5
+opposite_pairs_imaginary S = 2.0 elastic/recoil 1.0 1.0
+two_mode_NOON S = 2.0 elastic/recoil 1.0 1.0
+two_mode_dephased S = 2.0 elastic/recoil 1.0 1.0
+Largest change in retarded density responses for the two controls: 1.1102230246251565e-16
+Illustration: box metres, tidal scale [s^-2] 4.132806613333333e+16 6.3543418979859375e-115
+K 1 ordinary structure factor, coherent/dephased 1.0 2.0
+K 2 ordinary structure factor, coherent/dephased 2.0 4.6666667
+K 8 ordinary structure factor, coherent/dephased 8.0 34.6666667
+K 25 ordinary structure factor, coherent/dephased 25.0 250.0
+separable fluctuating-N product: total, variance, S 0.7999999999999996 1.9199999999999902 0.39999999999999974

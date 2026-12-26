@@ -1,0 +1,22 @@
+# Log
+## 2026-12-26
+- Mass functional checked on one exact neutral family. Stability energy is its second variation.
+- Literature agent: neutral mass functional already published. No precedent found for a lower bound on v_B from stability.
+- Sharp exponential bound found. Rechecked the lower-bound proof line by line and found no gap.
+- Independent check on Einstein-Maxwell with a massless scalar (arXiv:2302.04654): every solution found obeys the bound. The nodeless branch has no negative mode.
+- Global agent found the same threshold x=(n+1)/(n-1) separately.
+- Prosecutor: general law false. Sourced extension through c_s found. Combining it with the sharp trial gives claim 6.
+- Second literature search (`agent-lit2.md`): v_B >= c_s is an open conjecture of Lucas. No proof from stability found for it or for the 2009 sound bound.
+- Short scaling proof written (`notes/03`). It gives both in one line for neutral stable flows.
+- Own n=3 check with a quark-gluon-type potential and m^2=-3: finite-difference c_s^2 agrees with the variational formula to between 1e-5 and 2e-3 for phi_h up to 4, and every row obeys the bounds. My sign count and the m^2=-1.44 energy column are numerically unreliable. Do not use them.
+- Read 1705.07587 closely. Its eqs. (14)-(17) hold the warp factor w(z) fixed while z_H varies, but the potential V in (17) contains g, which depends on z_H. Its derivative (27) therefore compares black holes in different theories, so it does not prove c_s^2 <= 1/d within one theory. Point to state politely in any paper.
+- With charge, zeta=1 gives c_s^2 <= 1 - (n-1+u_h+w_h)/(nH) < 1: stability implies sound slower than light in this class.
+- Fresh referee: claim 2 correct, no algebra error. Its extremal states are thermodynamically unstable, so do not call it sharp for physical branes. Claims 5 to 7 are unaffected, because they only use stability as a necessary condition.
+- Derived the full local-stability form (`notes/04`).
+- Sound agent: claim 6 proved with a repaired derivation, and sharp for neutral flows with a source. No violation in 520 one-scalar, 156 two-scalar and 113 alternate-quantisation stable flows. The kill agent's off-shell derivation was wrong with sources, although its final identity was right. `notes/03` uses the same shortcut, so use the Wronskian proof in print.
+- Second fresh referee: the neutral inequalities are correct. Over 27,000 boundary conditions tried, no stable counterexample.
+- Wrote Gravity 07 (`papers/gravity/gravity-07/`), the public PDF, the ZIP and a new article section. Live only after a merge to main.
+- Three citation titles written from memory were wrong or loose. Always check titles against arXiv.
+- Third referee read the finished Gravity 07 cold. Theorem survives. Fixed: missing boundary term lim b^(1-d)|e|^2 zeta zeta_b for general zeta; the bound is empty for S>=2, so it says nothing about RN near T=0; dropped the unproved charged sharpness claim from the paper (evidence stays in notes/04); Cherman et al. conjecture is high-temperature only.
+- Full-stability study of charged branes finished (`notes/agent-full-stability-charged.md`). The states near the charged exponential bound are thermodynamically unstable. New exact criterion (T) for local thermodynamic stability. Best fully tested n=2 states have v_B^2 = 0.678, 0.539, 0.402, 0.228 at xi = 0.3, 1, 2, 5, below Reissner-Nordstrom. True infimum still open.
+- Next direction: neutron stars, see `explorations/star-compactness/`.

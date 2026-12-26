@@ -1,0 +1,11 @@
+# Enough for most scripts. A few folders need more and say so in their README.
+numpy
+scipy
+matplotlib
+sympy
+mpmath
+
+# Only for particular studies:
+# superrad==0.3.0   papers/dark-sector/observations/other-probes/kerr
+# astropy-healpix   papers/dark-sector/observations/further-tests/sky
+# pymupdf==1.26.7   tools/fetch_data.py wenzl

@@ -1,0 +1,23 @@
+{
+  "nilc": {
+    "unmasked_sky": 0.7764892578125,
+    "abs_S_by_restored_map": {
+      "nilc": 2.4792311762629957,
+      "commander": 2.4798138279348603
+    }
+  },
+  "commander": {
+    "unmasked_sky": 0.8683268229166666,
+    "abs_S_by_restored_map": {
+      "nilc": 2.234108979028959,
+      "commander": 2.2344159845867884
+    }
+  },
+  "intersection": {
+    "unmasked_sky": 0.7741292317708334,
+    "abs_S_by_restored_map": {
+      "nilc": 2.48270498027473,
+      "commander": 2.483208048932838
+    }
+  }
+}

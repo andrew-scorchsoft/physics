@@ -1,0 +1,15 @@
+{
+  "source_doi": "10.5281/zenodo.17939482",
+  "paired": {
+    "points": 11,
+    "unweighted_harmonic_amplitude": 0.8797564929867504,
+    "rms_residual": 0.06818260729606533
+  },
+  "uncorrelated": {
+    "points": 11,
+    "unweighted_harmonic_amplitude": 0.085234706762158,
+    "rms_residual": 0.08378245417826234
+  },
+  "largest_tabulated_C": 1.751901949,
+  "phase_at_largest_C": 3.06230407
+}

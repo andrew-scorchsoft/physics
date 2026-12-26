@@ -1,0 +1,14 @@
+quantity,value
+area_ratio,0.734514
+charge_ratio,0.148176
+Y_horizon,1.58855
+q_horizon,1.50886
+reading_error,<1e-8
+stability_input_slack,0.00537754
+certificate_min,-4.16047
+certificate_end,0.000475744
+negative_directions_32000,0
+scalar_range,0.929395
+coupling_variation,82.9607
+U_min,-12.5577
+U_max,-4.84427

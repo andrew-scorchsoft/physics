@@ -1,0 +1,358 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\definecolor{rust}{HTML}{A33F19}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={Sound sets a minimum speed for chaos},pdfauthor={Andrew Ward},pdfsubject={Stability, sound and the butterfly velocity of black branes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Entanglement and gravity}
+\fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 07}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}26 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\LARGE}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\newcommand{\stf}{\operatorname{TF}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cE}{\mathcal E}
+
+\newcommand{\cost}{\mathcal M}
+\newcommand{\area}{\mathcal V}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\CT}{C_T}
+\newcommand{\order}{\mathcal O}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathrm d}
+
+\newcommand{\Sch}[2]{\left\{#1,#2\right\}}
+\newcommand{\SSk}{\mathcal S_k}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\BS}{\mathcal B}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\tight}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}}
+
+\newcommand{\op}{\mathcal L}
+\newcommand{\Sop}{\mathsf H}
+\newcommand{\J}{\mathcal J}
+\newcommand{\vb}{v_{\mathrm B}}
+\newcommand{\vv}{\vb^2}
+\newcommand{\cs}{c_s^2}
+\newcommand{\E}{E}
+\newcommand{\Lop}{L}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 07\quad / \quad DECEMBER 2026}
+
+\vspace{10mm}
+{\sffamily\bfseries\fontsize{30}{34}\selectfont\color{ink}
+Sound sets a minimum\\speed for chaos\par}
+\vspace{4mm}
+{\sffamily\Large\color{teal}A stability bound on the butterfly velocity\\of holographic black branes\par}
+\vspace{5mm}
+{\large Andrew Ward\par}
+\vspace{6mm}
+\tight
+We prove that stability ties two speeds together in a class of holographic models. The first is the speed of sound $c_s$. The second is the butterfly velocity $\vb$, the speed at which chaos spreads. We consider black branes with $n\ge2$ flat directions and ask only for stability to perturbations that are uniform along them. Every such stable neutral brane in the class obeys
+\[
+ \boxed{\;\cs\;\le\;\vv-\frac{n-1}{2n}\;\le\;\frac1n\;}
+\]
+The left inequality implies $\vb>c_s$, the ordering Lucas conjectured in 2017 for many-body systems without a large number of components~\cite{lucas}. The outer pair gives $\cs\le1/n$. Cherman, Cohen and Nellore conjectured the $n=3$ limit at high temperature in 2009, and suggested that it may hold more broadly~\cite{ccn}. We prove both only for the class defined in Section~1.
+
+A better trial function gives the sharp form
+\[
+ \vv\ \ge\ \frac{n+1}{2n}\exp\!\left[2-\frac{2(n+1)}{n(1+\cs)}\right],\qquad -1<\cs\le\frac1n .
+\]
+No larger function of $\cs$ can replace the right-hand side: we construct stable flows that approach it as closely as desired. A similar bound holds with charge (Section~4).
+
+The models are two-derivative gravity with neutral scalars. They may have a fixed uniform source, so they include bottom-up models with a running coupling. The proof compares two responses to a change in the size of the brane: the true one and a trial. Stability means that their difference has non-negative energy.
+
+\tagline{\textbf{Status.} AI systems developed the argument, wrote the code and checked the proof. No specialist has reviewed it. We found no earlier proof, but our search cannot rule one out. Section~7 lists what the result does not cover.}
+
+\newpage
+\section{Setting and assumptions}
+Set the AdS radius to one, $d=n+1$ and $A=16\pi G$. The action is
+\[
+ \frac1A\int\!\sqrt{-g}\,\Big[R-\half|\partial\phi|^2-U(\phi)-\tfrac14Z(\phi)F^2\Big],\qquad K=1/Z>0,
+\]
+with one or more neutral scalars $\phi$. A static, isotropic brane has
+\[
+ \D s^2=b^{-2}\big[f(-\D t^2+\D z^2)+\D\vec x^{\,2}\big],\qquad b_z=qf,\qquad f(0)=q(0)=1,\quad f(b_h)=0 .
+\]
+Define $e=b\phi_b$, $u=|e|^2/2n\ge0$, $C=-(\log f)_z/b^n$, $r=qf/b^d$ and $X=U+\half Q^2b^{2n}K$. The field equations are
+\begin{equation}\label{bg}
+ b\,q_b=uq,\quad f_b=-\frac{Cb^n}{q},\quad C_b=-\frac{Q^2b^{n-2}K}{q},\quad n r_b=\frac{X}{qb^{n+2}},\quad (re)_b=\frac{X_\phi}{qb^{n+2}} .
+\end{equation}
+Put $w=-bC_b/C\ge0$, $C_0=C(0)$ and $C_h=C(b_h)$. The horizon gives $Ts=C_h/A$. Integrating the Gauss law gives $\varepsilon+P=Ts+\mu\rho=C_0/A$. The shock-wave formula for the butterfly velocity becomes~\cite{rs,mezei}
+\begin{equation}\label{vb}
+ 2n\,\vv=\frac{C_hb_h^{d}}{q(b_h)} .
+\end{equation}
+
+\sub{The source and the sound speed}
+Near the boundary each scalar behaves as $\phi_i\sim J_ib^{s_i}$ with $0<s_i\le d/2$, or $J_ib^{d/2}\log b$ when $s_i=d/2$. With several scalars we exclude couplings for which $\psi-e$ below fails to preserve the source. This can happen when $s_k>s_i+s_j$ for three coupled scalars. We hold every source $J_i$ fixed. A perturbation \emph{preserves the source} if it is $O(b^{d-s_i})$ in each component. The sound speed is
+\[
+ \cs=\frac{\partial P}{\partial\varepsilon}\quad\text{at fixed }s/\rho\text{ and fixed }J .
+\]
+
+\sub{Stability}
+At fixed $b_h$ and $Q$, a homogeneous static perturbation $\chi$ of the scalars, with the metric response included, obeys $\Lop\chi=0$, where
+\[
+ \Lop\chi=-(b\,r\,\chi_b)_b+\Big[\frac{X_{\phi\phi}}{qb^{n+2}}-\frac{(r\,e\,e^{T})_b}{n}\Big]\chi .
+\]
+We call the brane \emph{stable} if $\mathcal Q[\chi]=\int_0^{b_h}\chi\cdot\Lop\chi\,\D b\ge0$ for every source-preserving $\chi$. Homogeneous time-dependent perturbations obey $b^{-n}\chi_{tt}/(qf)+\Lop\chi=0$, so a negative value of $\mathcal Q$ gives a growing mode. Our bounds therefore also hold for fully stable branes. We also assume that $\Lop$ has no source-preserving zero mode. The branes with fixed $J$ and $s/\rho$ then form a smooth family near the one we study.
+
+Equations~(\ref{bg}) give $e\cdot\Lop e=-n[C(n-1+u+w)]_b$. For a trial $\zeta e$ we define
+\begin{equation}\label{E}
+ \E[\zeta]=\int_0^{b_h}\!\Big\{-n\zeta^2\,[C(n-1+u+w)]_b+b\,r\,|e|^2\zeta_b^2\Big\}\D b .
+\end{equation}
+This equals $\int\zeta e\cdot\Lop(\zeta e)\,\D b$ minus the boundary term $\lim_{b\to0}b^{1-d}|e|^2\zeta\zeta_b$, which vanishes when $\zeta-1=O(b^d)$.
+
+\newpage
+\section{Sound from a variational principle}
+\textbf{Proposition.} \emph{If $\zeta(0)=1$ and $(\zeta-1)e$ preserves the source, then}
+\begin{equation}\label{id}
+ n\,\cs=1+\frac{\E[\zeta]-\mathcal Q[\zeta e-\psi]}{n\,C_0}\ \le\ 1+\frac{\E[\zeta]}{n\,C_0},
+\end{equation}
+\emph{where $\psi=\partial\phi/\partial\log b_h+e$ is defined by the family at fixed $J$ and $s/\rho$.}
+
+\sub{Step 1. The response of the boundary data}
+Let $\Lop\psi=0$ at fixed $b_h$ and $Q$, and write $\sigma=\delta\log q$, so $\sigma_b=e\cdot\psi_b/n$. The last two equations in (\ref{bg}) imply
+\[
+ \big[n(\delta r+\sigma r)-r\,e\cdot\psi\big]_b=0 .
+\]
+The bracket vanishes at the horizon, so $\delta r/r=e\cdot\psi/n-\sigma$. Since $\delta\log f=\delta\log r-\sigma$,
+\[
+ (\delta\log f)_b=\frac1n\big(e_b\cdot\psi-e\cdot\psi_b\big).
+\]
+Near the boundary $f=1-C_0b^d/d+\cdots$. Hence
+\begin{equation}\label{dC}
+ \delta C_0=\frac1n\lim_{b\to0}b^{1-d}\big(e\cdot\psi_b-e_b\cdot\psi\big).
+\end{equation}
+
+\sub{Step 2. What thermodynamics says}
+Move along the family by $\D\lambda=\D\log b_h$, so $\D\log s=-n\,\D\lambda$. At fixed $J$ and $s/\rho$, $\D(\varepsilon+P)=(1+\cs)(\varepsilon+P)\,\D\log s$. Therefore $\partial_\lambda C_0=-n(1+\cs)C_0$.
+
+Now subtract a rescaling of $b$. It changes $\phi$ by $-e$ and $C_0$ by $-d\,C_0$, and returns $b_h$ and $Q$ to their starting values. The difference is the perturbation $\psi$, which satisfies $\Lop\psi=0$, $\psi-e=O(b^{d-s})$ and
+\begin{equation}\label{th}
+ \delta C_0=-n(1+\cs)C_0+(n+1)C_0=C_0\,(1-n\cs).
+\end{equation}
+
+\sub{Step 3. Compare with a trial}
+Set $\chi=\zeta e-\psi$, which preserves the source. Because $\Lop\psi=0$,
+\begin{align*}
+ \int_0^{b_h}\!\zeta e\cdot\Lop(\zeta e)\,\D b-\mathcal Q[\chi]&=\int_0^{b_h}\!\big(\psi\cdot\Lop\chi-\chi\cdot\Lop\psi\big)\D b
+ =\lim_{b\to0}b^{1-d}\big(\psi\cdot\chi_b-\chi\cdot\psi_b\big)\\
+ &=-n\,\delta C_0+\lim_{b\to0}b^{1-d}|e|^2\zeta\zeta_b .
+\end{align*}
+The horizon contributes nothing because $r=0$ there. The last term is the one removed in the definition of $\E$. Equation~(\ref{th}) then leaves $\E[\zeta]-\mathcal Q[\chi]=-nC_0(1-n\cs)$, which is (\ref{id}). Stability gives $\mathcal Q[\chi]\ge0$ and hence the inequality.\hfill$\square$
+
+The identity never divides by $e$, so zeros of $\phi_b$ and several scalars cause no difficulty. The comparison in Step~3 is closely related to a general lemma of Schiffrin and Wald~\cite{sw}. What we add is the explicit planar form and its use for sound and chaos.
+
+\newpage
+\section{Two short consequences for neutral branes}
+For $Q=0$ we have $w=0$ and $C=C_0=C_h$.
+
+\sub{A maximum speed of sound}
+Take $\zeta=1$. The scalar profile stays fixed as a function of $b$ while the horizon moves. Equation~(\ref{E}) gives $\E[1]=-nC_0u_h$, where $u_h$ is the horizon value of $u$, and
+\begin{equation}\label{gn}
+ n\,\cs\le1-u_h\le1 .
+\end{equation}
+At the horizon $e=nU'/U$ for one scalar. The middle expression is therefore $1-nU'^2/2U^2$, the adiabatic estimate of Gubser and Nellore~\cite{gn} evaluated at the horizon. On a stable branch their estimate is also a rigorous upper bound.
+
+\sub{Chaos is faster than sound}
+Take $\zeta=\sqrt f$, which vanishes at the horizon, and use $x=1-f$ as the coordinate. With
+\begin{equation}\label{R}
+ R=\frac{Cb^d}{q},\qquad \frac{\D R}{\D x}=d-u-w,\qquad R(0)=0,\qquad R(1)=2n\vv,
+\end{equation}
+direct integration of (\ref{E}) gives
+\[
+ \frac{\E[\sqrt f]}{nC_0}=n\vv-\frac{n+1}{2} .
+\]
+Inserting this in (\ref{id}) gives $\cs\le\vv-(n-1)/2n$. Since $u\ge0$, (\ref{R}) also gives $2n\vv\le d$, which is the known upper bound on $\vv$~\cite{mezei,fl}. Together these prove the first boxed result.\hfill$\square$
+
+{\centering\includegraphics[width=\linewidth]{window.pdf}\par}
+\figcap{1}{Neutral branes with a scalar source. The shaded region lies between the new lower limit, given by the sharp form on page 1, and the known upper limit. Circles are stable flows in ordinary potentials. Diamonds use potentials built to approach the lower limit. The dashed line marks $\vb=c_s$. Flows with $\cs<0$ are not shown.}
+
+At $\cs=0$ the sharp limit is $\frac{n+1}{2n}e^{-2/n}$, or about $0.342$ for $n=3$. A stable brane with $\cs\ge0$ in this class cannot scramble more slowly than that.
+
+\newpage
+\section{The sharp trial function}
+Let $H=C_0/C_h=1+\mu\rho/(Ts)$ and define
+\[
+ S=(1-\cs)\,\frac{\varepsilon+P}{Ts},\qquad a=\frac{nS-(n-1)}{n+1} .
+\]
+For neutral branes $S=1-\cs$. Without a source $\cs=1/n$, so $a=\frac{n-1}{n+1}\frac{\mu\rho}{Ts}$.
+
+\textbf{Theorem.} \emph{Every stable brane in the class has $a\ge0$. If $S<2$, then $a<1$ and}
+\begin{equation}\label{main}
+ \boxed{\;\vv\ \ge\ \frac{n+1}{2n}\,e^{-2a/(1-a)}=\frac{n+1}{2n}\exp\!\left[2-\frac{2(n+1)}{n(2-S)}\right]\;}
+\end{equation}
+
+\emph{Proof.} Use $\tau=-\log f$, a dot for $\D/\D\tau$, $c=C/C_h\ge1$ and $g=u+w$. For $\zeta(0)=1$ and $\zeta=O(\sqrt f)$ at the horizon, integrating (\ref{E}) by parts turns (\ref{id}) into
+\begin{equation}\label{ineq}
+ nS\ \ge\int_0^\infty\! c\,\Big[-(n-1)(\zeta^2)\dot{\phantom{x}}+g\,G+2w\,\dot\zeta^2\Big]\D\tau,\qquad G=-(\zeta^2)\dot{\phantom{x}}-2\dot\zeta^2 .
+\end{equation}
+The choice $\zeta=1$ in (\ref{id}) gives $nS\ge n-1+g(b_h)$, so $a\ge0$. Let $\tau_1=2a/(1-a)$ and take
+\[
+ \zeta=1-\half(1-a)\tau\ \ (\tau\le\tau_1),\qquad \zeta=(1-a)\,e^{-(\tau-\tau_1)/2}\ \ (\tau\ge\tau_1).
+\]
+Its value and slope match at $\tau_1$. Every term in (\ref{ineq}) is non-negative for this $\zeta$. We may therefore replace $c$ by $1$ and drop the $w\dot\zeta^2$ term, which leaves
+\begin{equation}\label{gG}
+ \int_0^\infty gG\,\D\tau\le nS-(n-1)=d\,a .
+\end{equation}
+Next put $W=Ge^{\tau}$, so that $\int gG\,\D\tau=\int_0^1gW\,\D x$. For $\tau\le\tau_1$,
+\[
+ \dot We^{-\tau}=(1-a)\big[a-\half(1-a)\tau\big]\ge0,
+\]
+and $W=W_1$ is constant afterwards. Let $\Gamma(x)=\int_0^xg\,\D x'$. Because $R\ge0$, (\ref{R}) gives $\Gamma(x)\le d\,x$. With $x_1=1-e^{-\tau_1}$, integration by parts gives
+\[
+ \int_0^1gW\,\D x\ \ge\ W_1\big[\Gamma(1)-d\,x_1\big]+d\int_0^{\tau_1}\!G\,\D\tau .
+\]
+A direct calculation gives $\int_0^{\tau_1}G\,\D\tau=a$. Combining this with (\ref{gG}) yields $\Gamma(1)\le d\,x_1$. Finally, $2n\vv=R(1)=d-\Gamma(1)\ge d\,e^{-\tau_1}$.\hfill$\square$
+
+With charge the same argument also bounds sound itself. From $\zeta=1$, $\cs\le1-\frac{n-1+g(b_h)}{nH}<1$, so sound in a stable brane of this class is slower than light.
+
+\newpage
+\section{Why the neutral bound is sharp}
+In the neutral case $C$ is constant, and (\ref{R}) reads $\D R/\D x=d-u$. We may choose $u(b)>0$ freely and then read off the potential, because $\phi$ is monotonic. Choose three stages:
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Stage & Choice & Effect\\\midrule
+$0<x<\epsilon$ & $u$ small & $R$ grows to about $d\,\epsilon$\\
+$\epsilon<x$, until $\tau=\tau_1$ & $u=d$ & $R$ stays constant\\
+$\tau>\tau_1$ & $u$ small & $R$ grows to about $d\,e^{-\tau_1}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last entry already equals the right side of (\ref{main}). It remains to find the sound speed. In the limit $\epsilon\to0$ the least value of $\E$ comes from the middle stage alone, where $\zeta$ is linear in $\tau$:
+\[
+ \frac{\E}{nC_0}=\min_y\Big\{d(y^2-1)+\frac{2d(1-y)^2}{\tau_1}\Big\}=-\frac{d\,\tau_1}{\tau_1+2} .
+\]
+The equality case of (\ref{id}) gives $1-n\cs=d\,\tau_1/(\tau_1+2)$. Since neutral branes have $1-n\cs=d\,a$, this is $\tau_1=2a/(1-a)$, and the two sides of (\ref{main}) meet.
+
+In the first stage take $u=\delta\,(b/b_\epsilon)^{2s}$, where $b_\epsilon$ is the end of the stage, $0<s<d/2$ and $\epsilon\ll\delta\ll1$. Then $\int\D\tau/u\approx d\,\epsilon/[(d-2s)\delta]\to0$, and the Cauchy--Schwarz inequality prevents $\zeta$ from changing there at finite cost. For source-preserving perturbations $\zeta$ starts from zero, and the form tends to $nC_0d\,[y^2+2\int\dot\zeta^2\D\tau]>0$. The flows are therefore stable in the sense of Section~1. The sound speed varies continuously with $\tau_1$, so the construction reaches every value in $-1<\cs<1/n$. Equality in (\ref{main}) is not attained by any smooth brane with a varying scalar. We have shown sharpness only for neutral branes.
+
+\sub{What these flows look like}
+The potential has a long stretch proportional to $-e^{\sqrt{2d/n}\,\phi}$ followed by a flat region. These are deliberately tuned models. We have not tested their stability at finite wavelength, and we do not know whether any comes from string theory. Ordinary potentials stay further from the limit (Section~6).
+
+\bigskip\section{Numerical tests}
+We solved 19 one-scalar models in $n=2$ and $n=3$ with fixed potentials, eight of them charged. They include QCD-inspired potentials from Refs.~\cite{gn,dgr,critelli}. We obtained $\cs$ in two ways: from finite differences of the thermodynamics at fixed source, and from the minimum of (\ref{E}). We tested stability by counting zeros of the regular solution of $\Lop\psi=0$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Solutions & Below the bound (\ref{main})\\\midrule
+Stable & 520 & 0\\
+Unstable & 292 & 124\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The two values of $\cs$ differ by at most $1.6\times10^{-3}$ over the 481 stable solutions whose $\phi_b$ has no zero. In the other 39 the minimum over $\zeta e$ is only an upper bound on $\cs$, as (\ref{id}) allows. The bound applies when $S<2$, which holds for 476 of the stable solutions. Of the 124 failures, 69 have $S<(n-1)/n$, which no stable brane can have. The failures show that the stability assumption matters.
+
+{\centering\includegraphics[width=\linewidth]{charged.pdf}\par}
+\figcap{2}{All models, neutral and charged, against $S=(1-\cs)(\varepsilon+P)/(Ts)$. The curve is (\ref{main}). The dotted line is $S=(n-1)/n$, the least value a stable brane can have. Solutions outside the plotted range are included in the table.}
+
+We then rebuilt eight potentials from profiles close to those in Section~5 and solved each one again from scratch. Every flow was stable:
+
+\begin{center}\small
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+$n$ & $\cs$ & $\vv$ & Bound & Ratio\\\midrule
+2 & 0.3374 & 0.5927 & 0.5882 & 1.0077 \\
+2 & 0.3136 & 0.5690 & 0.5647 & 1.0076 \\
+2 & 0.2999 & 0.5551 & 0.5512 & 1.0070 \\
+2 & 0.2358 & 0.4970 & 0.4891 & 1.0161 \\
+3 & 0.2314 & 0.5659 & 0.5649 & 1.0017 \\
+3 & 0.2228 & 0.5572 & 0.5564 & 1.0014 \\
+3 & 0.2210 & 0.5553 & 0.5547 & 1.0012 \\
+3 & 0.1684 & 0.5042 & 0.5027 & 1.0031 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All arithmetic is double precision. The numerics support the theorem but do not form part of its proof.
+
+\newpage
+\section{What the result does not cover}
+\sub{The conjectures remain open in general}
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \textbf{Charge.} The inequality $\vb\ge c_s$ fails for a charged brane near zero temperature. For Reissner--Nordstr\"om $\cs=1/n$ while $\vv\to0$. Bound (\ref{main}) applies only while $S<2$. For $n=2$ the ordering already fails for $2<\mu\rho/(Ts)<3$, where (\ref{main}) applies and holds. Closer to zero temperature it gives no limit. Known models at finite density also have $\cs>1/n$~\cite{hoyos}.
+\item \textbf{Other gravity theories.} Higher-derivative terms, magnetic fields, broken translations and charged scalars lie outside the proof. Gauss--Bonnet corrections can lower $\vv$ below the two-derivative value, so the unsourced result does not extend unchanged.
+\item \textbf{Other quantum systems.} We make no claim about real QCD or about systems without a gravity dual of this type.
+\item \textbf{Boundary conditions.} Double-trace deformations and irrelevant sources are not covered.
+\end{itemize}
+
+\sub{Charged branes without a source}
+Setting $\cs=1/n$ in (\ref{main}) gives a lower limit fixed by $\mu\rho/(Ts)$ alone. For $n=2$ and $\xi=\mu\rho/(Ts)<3$,
+\[
+ \vv\ge\tfrac34\,e^{-2\xi/(3-\xi)} .
+\]
+This improves the linear bound in our earlier draft~\cite{g5}. We have not shown that it is the best possible bound for charged branes.
+
+\bigskip\section{Relation to earlier work}
+Lucas~\cite{lucas} argued for $c_s\le\vb$ in systems with few degrees of freedom per site. For large-$N$ holographic models he remarked that sound often appears to be faster than $\vb$, and he suggested that the first scrambling of a few degrees of freedom then travels at the larger of the two speeds. Our result identifies a holographic class in which stability forces the original ordering. Roberts and Swingle~\cite{rs} had noted that ordering for conformal theories.
+
+Cherman, Cohen and Nellore~\cite{ccn} and Hohler and Stephanov~\cite{hs} derived the limit on sound at leading order at high temperature. The first paper conjectured the high-temperature limit for all stable four-dimensional theories with gravity duals and no chemical potential. We need no high-temperature expansion, but we do assume stability.
+
+Yang and Yuan~\cite{yy} presented a proof at all temperatures. As we read it, they hold the warp factor fixed while the horizon moves. Their Eq.~(17) then gives a potential that depends on the horizon position, so the derivative compares branes in different theories. Our family stays within one theory, and stability enters as an explicit assumption. Thermodynamic stability is not enough on its own. Buchel and Pagnutti~\cite{bp} found a neutral phase with positive specific heat, then showed that it has a growing homogeneous mode~\cite{bp2}. Anabal\'on et al.~\cite{anabalon} reported neutral solutions with $\cs$ up to about $0.47$ for $n=3$. Their scalar boundary conditions lie outside our theorem. We reproduced that value, and all 12 of their states we tested were unstable to homogeneous perturbations.
+
+Mezei~\cite{mezei} and Feng and L\"u~\cite{fl} derived upper limits on $\vv$. Feng and L\"u also proposed an exact formula for $\vv$ in terms of thermodynamic volume. We have not used it.
+
+\sub{What to check first}
+Most of the argument rests on three steps: the boundary term in Section~2, inequality (\ref{ineq}) and the monotonicity of $W$ in Section~4. A stable flow in this class with $\vv$ below (\ref{main}) would show that something is wrong.
+
+\sub{Reproducibility}
+The archive contains the scripts, tables and \TeX\ source. \code{verify.py} checks the algebra symbolically. \code{scan.py} and \code{extremal.py} solve the flows, and \code{plots.py} draws the figures.
+
+\begingroup
+\renewcommand{\refname}{Sources}
+\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{lucas} A. Lucas, \emph{Constraints on hydrodynamics from many-body quantum chaos}, Eq.~(4). \arx{1710.01005}.
+\bibitem{ccn} A. Cherman, T. D. Cohen and A. Nellore, \emph{A bound on the speed of sound from holography}. \arx{0905.0903}.
+\bibitem{hs} P. M. Hohler and M. A. Stephanov, \emph{Holography and the speed of sound at high temperatures}. \arx{0905.0900}.
+\bibitem{rs} D. A. Roberts and B. Swingle, \emph{Lieb--Robinson and the butterfly effect}. \arx{1603.09298}.
+\bibitem{mezei} M. Mezei, \emph{On entanglement spreading from holography}, Eqs.~(3.8)--(3.9). \arx{1612.00082}.
+\bibitem{fl} X.-H. Feng and H. L\"u, \emph{Butterfly velocity bound and reverse isoperimetric inequality}. \arx{1701.05204}.
+\bibitem{sw} J. S. Schiffrin and R. M. Wald, \emph{Turning point instabilities for relativistic stars and black holes}. \arx{1310.5117}.
+\bibitem{gn} S. S. Gubser and A. Nellore, \emph{Mimicking the QCD equation of state with a dual black hole}, Eq.~(18). \arx{0804.0434}.
+\bibitem{dgr} O. DeWolfe, S. S. Gubser and C. Rosen, \emph{A holographic critical point}. \arx{1012.1864}.
+\bibitem{critelli} R. Critelli et al., \emph{Critical point in the phase diagram of primordial quark-gluon matter from black hole physics}. \arx{1706.00455}.
+\bibitem{yy} Y. Yang and P.-H. Yuan, \emph{Universal behaviors of speed of sound from holography}. \arx{1705.07587}.
+\bibitem{bp} A. Buchel and C. Pagnutti, \emph{Exotic hairy black holes}. \arx{0904.1716}.
+\bibitem{bp2} A. Buchel and C. Pagnutti, \emph{Correlated stability conjecture revisited}. \arx{1010.5748}.
+\bibitem{anabalon} A. Anabal\'on, T. Andrade, D. Astefanesei and R. Mann, \emph{Universal formula for the holographic speed of sound}. \arx{1702.00017}.
+\bibitem{hoyos} C. Hoyos et al., \emph{Breaking the sound barrier in AdS/CFT}. \arx{1609.03480}.
+\bibitem{g5} A. Ward, \emph{Stability and the butterfly velocity of black branes}, Gravity 05 (25 December 2026). AI-assisted working paper.
+\end{thebibliography}
+\endgroup
+\end{document}

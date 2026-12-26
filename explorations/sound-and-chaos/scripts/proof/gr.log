@@ -1,0 +1,12 @@
+a=0.5: C0 exact 10.125  functional-exact -4.58e-21  q_h err 3.94e-31
+  1-b^2/bh^2    E=0.2806764827438 | bc-preserving path: C0'=2.46e-17, (n/d)C0''-E=3.11e-13 | straight path: (n/d)C0''-E=-0.015625 predicted -(2/3)al*be=-0.015625
+  1 (dilation)  E=0.25 | bc-preserving path: C0'=-4.74e-17, (n/d)C0''-E=1.28e-13 | straight path: (n/d)C0''-E=-0.015625 predicted -(2/3)al*be=-0.015625
+  cos(3b)       E=0.6397696382819 | bc-preserving path: C0'=9.05e-17, (n/d)C0''-E=2.54e-13 | straight path: (n/d)C0''-E=-0.015625 predicted -(2/3)al*be=-0.015625
+  sqrt f: E/C_h 0.041666666666667  3a^2/(4(4+a)) = 0.041666666666667  nH.. formula 0.041666666666667
+  sqrt f: (n/d)C0''/C_h from the functional 0.04166666705  C0' 1.04e-15
+a=3.0: C0 exact 192.0  functional-exact 3.94e-20  q_h err 0.0
+  1-b^2/bh^2    E=39.62667322551 | bc-preserving path: C0'=-5.66e-16, (n/d)C0''-E=-1.68e-11 | straight path: (n/d)C0''-E=-3.375 predicted -(2/3)al*be=-3.375
+  1 (dilation)  E=70.5306122449 | bc-preserving path: C0'=5.57e-16, (n/d)C0''-E=-9.15e-12 | straight path: (n/d)C0''-E=-3.375 predicted -(2/3)al*be=-3.375
+  cos(3b)       E=41.62223142141 | bc-preserving path: C0'=-1.73e-16, (n/d)C0''-E=-2.69e-11 | straight path: (n/d)C0''-E=-3.375 predicted -(2/3)al*be=-3.375
+  sqrt f: E/C_h 0.96428571428571  3a^2/(4(4+a)) = 0.96428571428571  nH.. formula 0.96428571428571
+  sqrt f: (n/d)C0''/C_h from the functional 0.9642857185  C0' 2.17e-11

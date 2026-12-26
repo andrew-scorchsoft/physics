@@ -1,0 +1,14 @@
+[
+  {
+    "model": "reference",
+    "official_chi2": 15.693018936017806,
+    "binned_chi2": 15.693018936017792,
+    "absolute_difference": 1.4210854715202004e-14
+  },
+  {
+    "model": "weak",
+    "official_chi2": 19.74883228027917,
+    "binned_chi2": 19.74883228027917,
+    "absolute_difference": 0.0
+  }
+]

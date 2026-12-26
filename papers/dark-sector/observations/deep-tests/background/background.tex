@@ -1,0 +1,124 @@
+\subsection{Past endpoint and the primordial adiabatic mode}
+Let $x=\chi/M$, $N=\ln a$, $E=H/H_0$, $U=V/(M^2H_0^2)$, and
+$F=\rho_\theta/\rho_{c,\rm ref}$. In the matched example $x_0=64$,
+$F_0=0.999$, $b=x_0F_0$, $\Omega_{c,\rm ref}=0.265/F_0$,
+$\Omega_b=0.049$, and $\Omega_r=9.2\times10^{-5}$. Write
+$x=b(1+s^2)$, $G(s)=\operatorname{arsinh}s+s\sqrt{1+s^2}$ and $u=\sqrt a$.
+The past solution has $s>0$ and
+\[
+ \frac{dG}{du}=-\frac{2\sqrt{3\Omega_{c,\rm ref}}}
+ {b\sqrt{\Omega_r+\Omega_{m,\rm ref}u^2+\Omega_\Lambda u^8}} .
+\]
+The integral converges at $u=0$. It gives $x_\infty=65.31534571$,
+$F_\infty=0.97888175$ and $m_\infty/m_0=0.97986161$ for the averaged
+continuation. The field is monotone and its potential is single-valued
+at every past finite $a>0$.
+
+A conditional obstruction follows directly from the Einstein equations.
+For exact flat reference expansion, a canonical radial field and
+pressureless phase, subtracting the reference Raychaudhuri equation gives
+$\dot\chi^2=(1-F)\rho_{c,\rm ref}$. Matching the total pressure gives
+$V=\rho_\Lambda+\dot\chi^2/2$. In radiation domination, if
+$D=1-F_\infty>0$ and the phase mass and its first two field derivatives
+remain finite, choose the orientation $\psi=x_\infty-x>0$. Then
+\[
+ \psi\sim A\sqrt a,\quad A^2=12\Omega_{c,\rm ref}D/\Omega_r,
+ \qquad U\sim\kappa\psi^{-6},\quad
+ \kappa=\tfrac32\Omega_{c,\rm ref} D A^6 .
+\]
+These powers follow from the missing dust density and the radiation
+expansion law. They apply beyond an inverse-radius mass under the stated
+hypotheses. No potential bounded at this endpoint can realise the
+formal exact averaged continuation with a nonzero limiting deficit.
+The matched example gives $A=27.0312$, $\kappa=3.27812\times10^6$.
+Both the homogeneous kinetic and potential density scale as $a^{-3}$,
+so $w_\chi\to0$ and $\Omega_\chi\propto a$. The fixed-number curvature
+$m_r^2/H^2\to21/4$, since the matter contribution is subleading.
+The corresponding radiation solution is the familiar inverse-power tracker
+\cite{swztracking}. In the test-field limit a homogeneous radial disturbance
+has $\delta\psi\propto t^{-1/4\,\pm\, i\sqrt5/2}$, and its amplitude relative
+to the tracker decays as $a^{-1}$ with increasing time. This stability
+statement concerns the leading radiation-era radial equation.
+
+Finite angular mass forces an earlier change of description. For
+$m_0=10^{-20}\,\mathrm{eV}$ and
+$H_0=67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $m/H=3$ at
+$z=1.5390\times10^7$ and $m/H=100$ at $z=2.6651\times10^6$.
+At $k=0.2\,\mathrm{Mpc}^{-1}$, horizon entry occurs at $z=91\,053$ with
+$m/H=84\,252$. The small-amplitude, non-relativistic wave-pressure
+acceleration in Hubble units, $[k/(a\sqrt{2mH})]^4$ in natural units,
+is $3.52\times10^{-11}$ there \cite{hufuzzy,passaglia}.
+A common interval with $m/H\ge100$ and $k/(aH)\le0.1$ exists for
+$k\le0.5751\,\mathrm{Mpc}^{-1}$. For $k=0.2$ it extends from
+$z=925\,756$ to $2\,665\,100$, and for $k=0.3$ from $1\,389\,488$ to
+$2\,665\,100$. These margins specify numerical control choices. A
+smaller-scale mode can require explicit evolution from before oscillation.
+
+With $g=d\ln m/dN$, a growing adiabatic mode on this interval has
+the proper-time shift $T=-\Psi/(2H)$ in Newtonian gauge to leading order
+in radiation domination and $k/(aH)$, where $g_{00}=-a^2(1+2\Psi)$
+in conformal coordinates \cite{weinbergadiabatic}. Thus
+\[
+ \delta x=\tfrac12 x_N\Psi,\quad
+ \delta x'-x'\Psi=-\tfrac34 x'\Psi,\quad
+ \frac{\delta n}{n}=-\tfrac32\Psi,\quad
+ \frac{\delta\rho_\theta}{\rho_\theta}=\tfrac12(-3+g)\Psi .
+\]
+Primes here are conformal-time derivatives. The proper-momentum result
+uses $x_N\propto\sqrt a$. The initial phases of independent primordial
+fluctuations remain an initial-condition choice.
+
+We also integrated the unaveraged polar Klein--Gordon equations, the
+full cosine and the Friedmann constraint from $a=3\times10^{-10}$ to
+$1.3\times10^{-6}$ with the same radial potential, separately conserved
+baryons and an ideal radiation fluid. One regular, initially frozen
+angle, $\theta_i=2.66815\times10^{-4}$ radians, reproduces the stipulated
+phase abundance when shot on the late comoving oscillator action. An
+independent radiation-only check at fixed $x=x_\infty$ gives
+$\theta/\theta_i=2^{1/4}\Gamma(5/4)y^{-1/4}J_{1/4}(y)$, $y=m/(2H)$.
+Its asymptotic action predicts $2.66797\times10^{-4}$ radians, within
+$6.7\times10^{-5}$ fractionally of the full nonlinear solution. Across
+the last eight complete cycles, at $z=0.771$--$0.806$ million, the
+instantaneous departures from the averaged expansion stay below
+$2.38\times10^{-6}$, and fractional radial displacement and velocity
+departures stay below $8.3\times10^{-6}$ and $5.5\times10^{-5}$,
+respectively. Starting three times earlier, doubling the potential grid
+and reducing the integrator tolerance tenfold changes the averaged action
+by $1.1\times10^{-8}$ or less in relative terms. An additional start
+at $a=10^{-8}$, after electron--positron annihilation and still before
+angular oscillation, reproduces the target action to $3\times10^{-7}$. Continuing the averaged radial
+equations with the measured cycle-averaged displacement and velocity
+yields $|\Delta H/H|<4.1\times10^{-10}$ at $z=1089$ across four- and
+eight-cycle matches. These figures quantify trajectory matching for this
+ideal-fluid calculation. A primordial thermal history, perturbation
+transfer through onset, and the generation of an isocurvature spectrum
+require additional physical inputs.
+
+\paragraph{Conditional isocurvature scale.}
+Varying the numerically shot misalignment at fixed radial initial
+conditions gives $q=d\ln J/d\ln\theta_i=2.000158$ for the comoving
+post-oscillation action $J$. Centred differences at logarithmic steps
+$0.01$ and $0.0025$ agree to $10^{-8}$. Suppose the angular symmetry is
+broken before inflation and never restored, the angle is a light
+spectator at horizon exit, and the inflationary radius $\chi_I$ varies
+slowly. If this misalignment supplies all the cold dark matter and
+independent radial or correlated fluctuations are negligible, then
+$\mathcal P_S^{1/2}\simeq q H_I/(2\pi\chi_I\theta_i)$. Planck's
+uncorrelated, scale-invariant cold-dark-matter entropy template gives
+$\beta_{\rm iso}<0.038$ at $k=0.05\,\mathrm{Mpc}^{-1}$ (95\%,
+Eq.~88 of Ref.~\cite{planckinflation}). Taking
+$\mathcal P_{\mathcal R}=2.1\times10^{-9}$ implies the template
+sensitivity
+\[
+ H_I\lesssim 1.21\times10^{12}
+   \left(\frac{\chi_I}{65.315M}\right)\mathrm{GeV},\qquad
+ r\lesssim2.40\times10^{-5}
+   \left(\frac{\chi_I}{65.315M}\right)^2 .
+\]
+Here $\mathcal P_S/\mathcal P_{\mathcal R}
+=\beta_{\rm iso}/(1-\beta_{\rm iso})$ and standard primordial vacuum
+tensors have $r=2H_I^2/(\pi^2M^2\mathcal P_{\mathcal R})$.
+The numerical radius parametrises a hypothetical inflationary
+completion close in field value to the early radiation trajectory.
+The late reconstruction does not specify that completion, and the
+coupled entropy transfer function has not been fitted to Planck here.

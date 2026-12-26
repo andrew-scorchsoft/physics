@@ -1,0 +1,376 @@
+{
+  "sources": {
+    "Wenzl_et_al": "https://doi.org/10.1103/PhysRevD.111.043535"
+  },
+  "inputs": {
+    "Omega_b": 0.05,
+    "Omega_c_ref": 0.25,
+    "a_initial": 0.25,
+    "ratio_reference": 5.0
+  },
+  "data": {
+    "CMASS": {
+      "z": 0.555,
+      "quantiles": [
+        0.25370670617803925,
+        0.2960961855450678,
+        0.3441777172441375,
+        0.39884629992859655,
+        0.4604637718144633
+      ]
+    },
+    "LOWZ": {
+      "z": 0.316,
+      "quantiles": [
+        0.27692510586970975,
+        0.3437650446667418,
+        0.43324804674309303,
+        0.5480862159164568,
+        0.6909940235266508
+      ]
+    }
+  },
+  "models": {
+    "1.2": {
+      "CMASS": {
+        "q_max_inherited": 0.31461398869079743,
+        "cosmic_q_at_obs": 0.7145522678212571,
+        "inherited_reference_EG": 0.19716168834472997,
+        "baryon_EG": 0.327621037730461,
+        "phase_EG": 0.17010293257798675,
+        "two_population_min_baryon_tracer_weight": 0.5597047230007574,
+        "ratios": {
+          "reference": {
+            "present_bin_q": 0.7145522678212571,
+            "largest_z_form_baryon_seed": 1.4291987751483741,
+            "largest_z_form_quarter_phase_seed": 0.8234942197446379,
+            "min_bulk_speed_reduction_to_enter_95": 0.2228755348454553
+          },
+          "80_percent_at_obs": {
+            "present_bin_q": 0.7999999999999999,
+            "largest_z_form_baryon_seed": 1.323523741753568,
+            "largest_z_form_quarter_phase_seed": 0.7743201971755186,
+            "min_bulk_speed_reduction_to_enter_95": 0.2581985403662066
+          },
+          "50_percent_at_obs": {
+            "present_bin_q": 0.5,
+            "largest_z_form_baryon_seed": 1.8901804822944066,
+            "largest_z_form_quarter_phase_seed": 1.1417028368586326,
+            "min_bulk_speed_reduction_to_enter_95": 0.11734075497751895
+          }
+        },
+        "initial_growth_sensitivity": [
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.20755355107479068,
+            "baryon_at_z1_EG": 0.2843431840321795
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.19997193043117875,
+            "baryon_at_z1_EG": 0.26836294643724357
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.19428282613680375,
+            "baryon_at_z1_EG": 0.2567937687250744
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.20450475625747966,
+            "baryon_at_z1_EG": 0.2967430431715493
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.19716168834472997,
+            "baryon_at_z1_EG": 0.2828292488432555
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.19164540561839283,
+            "baryon_at_z1_EG": 0.2725836167715259
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.2023338281177083,
+            "baryon_at_z1_EG": 0.30650624291164913
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.1951584277869274,
+            "baryon_at_z1_EG": 0.2944218379675148
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.1897637897979235,
+            "baryon_at_z1_EG": 0.2854016870388449
+          }
+        ]
+      },
+      "LOWZ": {
+        "q_max_inherited": 0.34452572528117614,
+        "cosmic_q_at_obs": 0.7004090729888035,
+        "inherited_reference_EG": 0.2201848691086054,
+        "baryon_EG": 0.36897254559423337,
+        "phase_EG": 0.18779343295517317,
+        "two_population_min_baryon_tracer_weight": 0.5081078493015415,
+        "ratios": {
+          "reference": {
+            "present_bin_q": 0.7004090729888035,
+            "largest_z_form_baryon_seed": 1.3819253022217455,
+            "largest_z_form_quarter_phase_seed": 0.7601595361224458,
+            "min_bulk_speed_reduction_to_enter_95": 0.20489379820910858
+          },
+          "80_percent_at_obs": {
+            "present_bin_q": 0.8,
+            "largest_z_form_baryon_seed": 1.2281020132692924,
+            "largest_z_form_quarter_phase_seed": 0.6640703110231422,
+            "min_bulk_speed_reduction_to_enter_95": 0.2480111728064438
+          },
+          "50_percent_at_obs": {
+            "present_bin_q": 0.5,
+            "largest_z_form_baryon_seed": 1.9307584633419914,
+            "largest_z_form_quarter_phase_seed": 1.2525078479783605,
+            "min_bulk_speed_reduction_to_enter_95": 0.10118682612450025
+          }
+        },
+        "initial_growth_sensitivity": [
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.229744407340597,
+            "baryon_at_z1_EG": 0.30159078791207616
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.22322935977700567,
+            "baryon_at_z1_EG": 0.28830465666713034
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.21830571784082833,
+            "baryon_at_z1_EG": 0.2785452170577867
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.2265009933367387,
+            "baryon_at_z1_EG": 0.31216071582860905
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.2201848691086054,
+            "baryon_at_z1_EG": 0.3009864594787966
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.2154071107300256,
+            "baryon_at_z1_EG": 0.2926539024087452
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.2241883797891572,
+            "baryon_at_z1_EG": 0.3203648226106329
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.21801211728343503,
+            "baryon_at_z1_EG": 0.3109825817286309
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.21333704837558373,
+            "baryon_at_z1_EG": 0.30390302819112686
+          }
+        ]
+      }
+    },
+    "1.8": {
+      "CMASS": {
+        "q_max_inherited": 0.13216657561579465,
+        "cosmic_q_at_obs": 0.639405524347087,
+        "inherited_reference_EG": 0.20171301860866644,
+        "baryon_EG": 0.2719730490608347,
+        "phase_EG": 0.17606271329502157,
+        "two_population_min_baryon_tracer_weight": 0.7932977264299472,
+        "ratios": {
+          "reference": {
+            "present_bin_q": 0.639405524347087,
+            "largest_z_form_baryon_seed": 0.9317422291202234,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.20493619720436607
+          },
+          "80_percent_at_obs": {
+            "present_bin_q": 0.7999999999999999,
+            "largest_z_form_baryon_seed": 0.8519319408194003,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.2533797981437327
+          },
+          "50_percent_at_obs": {
+            "present_bin_q": 0.5,
+            "largest_z_form_baryon_seed": 1.0464726015962957,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.15748308596204108
+          }
+        },
+        "initial_growth_sensitivity": [
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.21824678206653256,
+            "baryon_at_z1_EG": 0.2548838274114121
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.20445094911645897,
+            "baryon_at_z1_EG": 0.2363939283932897
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.19473934605696222,
+            "baryon_at_z1_EG": 0.22359728902472994
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.21520832321760364,
+            "baryon_at_z1_EG": 0.2678121779316203
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.20171301860866644,
+            "baryon_at_z1_EG": 0.25088884393692656
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.19221165061236145,
+            "baryon_at_z1_EG": 0.23898443013434717
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.21295389272986232,
+            "baryon_at_z1_EG": 0.27855600783309314
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.19968128057390352,
+            "baryon_at_z1_EG": 0.26314847191298263
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.19033573393272443,
+            "baryon_at_z1_EG": 0.25216065193473053
+          }
+        ]
+      },
+      "LOWZ": {
+        "q_max_inherited": 0.20549405495733164,
+        "cosmic_q_at_obs": 0.6266500625413054,
+        "inherited_reference_EG": 0.2275215742181999,
+        "baryon_EG": 0.3097415179310475,
+        "phase_EG": 0.19645262380548192,
+        "two_population_min_baryon_tracer_weight": 0.6720752661797005,
+        "ratios": {
+          "reference": {
+            "present_bin_q": 0.6266500625413054,
+            "largest_z_form_baryon_seed": 0.9773952736881993,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.17840033497993368
+          },
+          "80_percent_at_obs": {
+            "present_bin_q": 0.8,
+            "largest_z_form_baryon_seed": 0.8204161511655962,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.2346037475849705
+          },
+          "50_percent_at_obs": {
+            "present_bin_q": 0.5,
+            "largest_z_form_baryon_seed": 1.1725956621211486,
+            "largest_z_form_quarter_phase_seed": null,
+            "min_bulk_speed_reduction_to_enter_95": 0.13182393898447897
+          }
+        },
+        "initial_growth_sensitivity": [
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.2430985594919896,
+            "baryon_at_z1_EG": 0.278763278482927
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.2306022143204036,
+            "baryon_at_z1_EG": 0.2623672691377545
+          },
+          {
+            "phase_seed": 0.8,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.22170533567134004,
+            "baryon_at_z1_EG": 0.2508492880558089
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.23974760347534113,
+            "baryon_at_z1_EG": 0.29060273428695715
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.2275215742181999,
+            "baryon_at_z1_EG": 0.27604128060104155
+          },
+          {
+            "phase_seed": 1.0,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.2188176400238094,
+            "baryon_at_z1_EG": 0.26565810450473143
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 0.7,
+            "inherited_EG": 0.23725708997687509,
+            "baryon_at_z1_EG": 0.3003158321323705
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.0,
+            "inherited_EG": 0.22523209764620836,
+            "baryon_at_z1_EG": 0.2874401600687421
+          },
+          {
+            "phase_seed": 1.2,
+            "rate_seed": 1.3,
+            "inherited_EG": 0.21667164403101125,
+            "baryon_at_z1_EG": 0.278144271898337
+          }
+        ]
+      }
+    }
+  },
+  "max_com_velocity_relative_error": 6.988465361956742e-11
+}
