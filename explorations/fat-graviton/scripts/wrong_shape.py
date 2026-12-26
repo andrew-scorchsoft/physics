@@ -1,4 +1,4 @@
-"""How big can a fat graviton be? Force: Newton times (1 - exp(-0.914 r/L))^3 (hep-ph/0611223, eq. 17)."""
+"""WRONG FORMULA, kept as a record. This cubes the whole bracket. The paper cubes inside the exponential: see fat.py."""
 import sys, csv, pathlib
 import numpy as np, model as M, fit as F
 from scipy.interpolate import CubicSpline
@@ -42,5 +42,5 @@ if __name__ == "__main__":
     for rise in (2.71, 3.84, 6.17): print(f"  limit at rise {rise}: {limit(chi, best, rise, lo)*1e3:.1f} um")
     x, p, V = F.solve(change(limit(chi, best, 6.17, lo))); print("offsets at the limit: shift %+.1f um, scale %.4f, edge %.2f um" % (p[0]*1e3, p[1], p[2]*1e3))
     if F.CASE == "A":
-        with open(pathlib.Path(__file__).parent.parent / "results/scan.csv", "w", newline="") as fh:
+        with open(pathlib.Path(__file__).parent.parent / "results/wrong-shape/scan.csv", "w", newline="") as fh:
             w = csv.writer(fh); w.writerow(["size_um", "chi2_minus_newton"]); w.writerows([(round(L*1e3, 1), round(v - c0, 3)) for L, v in zip(Ls, c)])

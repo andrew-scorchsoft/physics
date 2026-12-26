@@ -1,5 +1,7 @@
 # Log
 
+> **Correction, 26 December 2026.** Steps 2, 3 and 4 below used the wrong formula, so their limits of 33 to 35 micrometres are **FALSE** as limits on the fat graviton. We cubed the whole bracket. The paper (hep-ph/0611223, eq. 17) cubes inside the exponential: 1 - exp(-(0.914 r/L)^3). That one peaks at r = L, as the paper says it should. Ours peaks at 0.83 L, and we never checked. A referee found it. The blind check missed it because we gave that agent the wrong formula. Step 1 doesn't use the formula, so it stands. The redo is at the end.
+
 ## 26 December 2026: plan, written before any fit
 
 **Question.** How big can Sundrum's fat graviton be, given the 2020 University of Washington data? The last published limit we found is 98 micrometres, from 2006 data.
