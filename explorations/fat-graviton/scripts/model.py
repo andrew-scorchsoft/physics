@@ -39,26 +39,16 @@ def geometry(m, N, eps):
     # kg = 1e-6 mg twice, m^-1 = 1e3 mm^-1, fN m = 1e15
     return g * 2 * m * G * 1e-12 * 1e3 * 1e15
 
-def vertical(alpha, tp, ta, s):
-    return (1 - np.exp(-alpha * tp)) * (1 - np.exp(-alpha * ta)) * np.exp(-alpha * s) / alpha**3
-
 def torque(kind, size, s, eps=0.0002):
-    """kind: 'newton', 'yukawa' (size = range) or 'fat' (size = L; returns the CHANGE from Newton).  s: array, mm.  -> (len(s), 3)"""
-    s = np.atleast_1d(s); out = np.empty((len(s), 3))
-    for j, (N, m) in enumerate(HARM):
-        g = geometry(m, N, eps) * K * W; tp, ta = PAT[N]["tp"], PAT[N]["ta"]
-        if kind == "fat":
-            # force change -3e^{-ar}+3e^{-2ar}-e^{-3ar} over r^2; e^{-br}/r^2 is the force of  integral_0^1 du  exp(-br/u)/r
-            x, w = np.polynomial.legendre.leggauss(40); u = (x + 1) / 2; w = w / 2; a = 0.914 / size
-            for i, si in enumerate(s):
-                out[i, j] = sum(c * wi * (g @ vertical(np.sqrt(K**2 + (n * a / ui)**2), tp, ta, si))
-                                for n, c in ((1, -3), (2, 3), (3, -1)) for ui, wi in zip(u, w))
-        else:
-            al = K if kind == "newton" else np.sqrt(K**2 + 1 / size**2)
-            for i, si in enumerate(s): out[i, j] = g @ vertical(al, tp, ta, si)
-    return out
+    """kind 'newton' or 'yukawa' (size = range, strength 1).  s: gaps in mm.  Returns (len(s), 3): 120, 18, 54."""
+    s = np.atleast_1d(s); al = K if kind == "newton" else np.sqrt(K**2 + 1 / size**2)
+    E = np.exp(-np.outer(s, al)); out = []
+    for N, m in HARM:
+        tp, ta = PAT[N]["tp"], PAT[N]["ta"]
+        out.append(E @ (geometry(m, N, eps) * K * W * (1 - np.exp(-al * tp)) * (1 - np.exp(-al * ta)) / al**3))
+    return np.array(out).T
 
+SHAPE = ((1, -3), (2, 3), (3, -1))       # (1 - e^-x)^3 - 1 = -3e^-x + 3e^-2x - e^-3x, with x = 0.914 r/L
 if __name__ == "__main__":
-    import time; t = time.time()
     s = np.array([.0521, .1606, .3664, 1.2318])
-    print("Newton torque [fN m] at", s, "mm\n", torque("newton", 0, s).round(4)); print(time.time() - t, "s")
+    print("Newton torque [fN m] at", s, "mm\n", torque("newton", 0, s).round(4)); 

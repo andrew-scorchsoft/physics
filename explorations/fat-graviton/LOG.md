@@ -32,3 +32,10 @@
 4. **Final.** Newton chi-squared 275.51 (published 274.99). Yukawa strengths from 10 to 200 micrometres agree to 0.05 of an error bar, and the error bars to 3%.
 
 We tuned these two things to match Newton's curve and the published Yukawa table. Neither was tuned to the fat graviton, which hadn't been run yet.
+
+## Step 2: first scan. Not yet checked by anyone
+
+- Newton's law fits best. No fat graviton is preferred at any size from 5 to 150 micrometres.
+- Limit at a rise of 6.17: 32.7 micrometres (33.0 in case B). At 3.84: 30.0. Offsets at the limit are ordinary.
+- The kill rule was a limit above 60 or below 20. It falls between, so the idea is neither killed nor found.
+- Still to do: a second way to compute the torque, plant and recover, a blind agent, a referee, a final literature search.

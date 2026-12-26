@@ -57,7 +57,8 @@ def solve(extra=None, x0=(0, 1, .0004), prior=(0, 1, .0002), free=False, N=None)
         p = np.append(np.array(prior) + z[:3] * sig, z[3:]); m = model(p); h = p.copy(); h[0] += 1e-4
         e = np.sqrt(D["dN"] ** 2 + (dS[:, None] * (model(h) - m) / 1e-4) ** 2)
         return np.concatenate([((N - m) / e).ravel(), z[:3]])
-    o = least_squares(res, [0, 0, 0] + ([0.] if free else []), x_scale="jac")
+    top = np.array([12., 12, 12] + ([np.inf] if free else []))        # stops the search trying impossible gaps
+    o = least_squares(res, [0, 0, 0] + ([0.] if free else []), x_scale="jac", bounds=(-top, top))
     return 2 * o.cost, np.append(np.array(prior) + o.x[:3] * sig, o.x[3:]), np.linalg.inv(o.jac.T @ o.jac)
 
 def yukawa(lam):
