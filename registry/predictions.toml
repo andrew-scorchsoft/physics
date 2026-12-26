@@ -52,3 +52,19 @@ rivals = "Mostly KNOWN. Schertler and co-authors proposed in 2000 that a lighter
 status = "waiting"
 date = "2026-12-26"
 by = "wave 1 predictions agent, repaired by a separate sceptic"
+
+[[prediction]]
+id = "P06"
+title = "If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms"
+expect = "In GW250114, a return 9.89 +/- 0.3 ms after the direct signal, about 91% as high as the wave that fell in and never below 76%. In the detectors that's a signal-to-noise of about 55, never below 45. We said beforehand that we expected to find nothing."
+because = "T15-45: evenly spaced lines come back into step after 16 pi^2 / (8 pi x surface gravity). Extra assumptions: the horizon answers in step with the wave, however hard it's pushed; there's a line at zero area change as strong as the others; the steps add no travel time; and the strength scale in arXiv 2610.12429 is right."
+from = ["T15-45"]
+where = "Public LIGO data on GW250114, both detectors, 8.5 to 14 ms after the peak. The search was tuned on noise and fake signals only."
+fails_if = "A 95% upper limit on the return's signal-to-noise below 45."
+rivals = "Einstein's gravity expects nothing at this delay, and so do stepped horizons that scramble the wave, lack the zero line, or sit a Planck length from the horizon. Cardoso, Foit and Kleban (1902.10164) proposed echoes from area steps first."
+status = "failed"
+date = "2026-12-26"
+by = "moonshot agent, LIGO round"
+outcome = "No return. The registered search gave an upper limit of 8.6. The tester found that this search could miss gentle shapes, so a corrected one was fixed before looking, and its limit was below 10. Nothing stood above the noise. This excludes only the version described here, not equal steps in general."
+tested_on = "2026-12-26"
+tested_by = "a separate tester agent, run once at 14:50 UTC"

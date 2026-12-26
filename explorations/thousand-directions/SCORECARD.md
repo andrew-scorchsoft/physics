@@ -5,13 +5,15 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **11 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **14 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
 | Held up | 4 | 71.8 | 3.8 | 3.2 |
-| Wrong as written, but a corrected version holds | 4 | 70.8 | 4.0 | 3.0 |
+| Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
+| False | 1 | 62.0 | 4.0 | 3.0 |
 | Already published | 3 | 73.3 | 3.3 | 3.3 |
+| No answer | 1 | 63.0 | 4.0 | 3.0 |
 
 ## What to look for
 
@@ -34,3 +36,6 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](../../explorations/thousand-directions/territories/T02.md#t02-02) | 67 | 2 | 3 | Already published |
 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](../../explorations/thousand-directions/territories/T05.md#t05-34) | 65 | 2 | 3 | Wrong as written, but a corrected version holds |
 | [T05-101 · Could being watched by gravity be what slows time?](../../explorations/thousand-directions/territories/T05.md#t05-101) | 64 | 5 | 3 | Wrong as written, but a corrected version holds |
+| [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](../../explorations/thousand-directions/territories/T15.md#t15-25) | 63 | 4 | 3 | No answer |
+| [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |
+| [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |

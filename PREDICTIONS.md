@@ -11,6 +11,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
+| [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 
 ## Where results combine
 
@@ -64,3 +65,16 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Mass and radius measurements by X-ray timing, and future gravitational-wave detectors. For a pair like our example, the 1.94-sun star must be smaller than 12.5 km, and it would be 10.5 km. So radius errors of about 0.4 km give five sigma, if the heavier star is known better.
 - **We'd be wrong if:** A causal model of matter with no soft stretch in the core that still makes such a pair. Anyone with a computer can look for one now. Or, in the sky, a stable star of ordinary matter with a compactness above 0.354.
 - **Who else would predict it:** Mostly KNOWN. Schertler and co-authors proposed in 2000 that a lighter star with a smaller radius, a 'rising twin', would reveal a second family. The 0.354 ceiling is an older published limit too, and someone else posted a counterexample to 'heaviest means most compact' before us. Any model with a second family expects the same, and it all follows from general relativity. A sighting would refute the conjecture in arXiv 2510.12870. It wouldn't be evidence for a theory of ours.
+
+<a id="p06"></a>
+### P06 · If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms
+
+**❌ Wrong** · written down 2026-12-26
+
+- **What we'd expect:** In GW250114, a return 9.89 +/- 0.3 ms after the direct signal, about 91% as high as the wave that fell in and never below 76%. In the detectors that's a signal-to-noise of about 55, never below 45. We said beforehand that we expected to find nothing.
+- **Why:** T15-45: evenly spaced lines come back into step after 16 pi^2 / (8 pi x surface gravity). Extra assumptions: the horizon answers in step with the wave, however hard it's pushed; there's a line at zero area change as strong as the others; the steps add no travel time; and the strength scale in arXiv 2610.12429 is right.
+- **Follows from:** [T15-45 · Does a clean ringdown already rule out sharp area steps?](explorations/thousand-directions/territories/T15.md#t15-45)
+- **Where to look:** Public LIGO data on GW250114, both detectors, 8.5 to 14 ms after the peak. The search was tuned on noise and fake signals only.
+- **We'd be wrong if:** A 95% upper limit on the return's signal-to-noise below 45.
+- **Who else would predict it:** Einstein's gravity expects nothing at this delay, and so do stepped horizons that scramble the wave, lack the zero line, or sit a Planck length from the horizon. Cardoso, Foit and Kleban (1902.10164) proposed echoes from area steps first.
+- **What happened (2026-12-26):** No return. The registered search gave an upper limit of 8.6. The tester found that this search could miss gentle shapes, so a corrected one was fixed before looking, and its limit was below 10. Nothing stood above the noise. This excludes only the version described here, not equal steps in general.

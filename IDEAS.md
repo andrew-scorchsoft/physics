@@ -40,6 +40,16 @@ Agents noticed these while working on something else, so they come with context 
 | 55 | [T17-104 · Can a local energy density see only perfectly parallel momenta?](explorations/thousand-directions/territories/T17.md#t17-104) | explorations/wave-1/t17-28 | Not started |
 | 55 | [T11-101 · When no two ticks share a frequency, can watching slow a quantum clock on the cheap?](explorations/thousand-directions/territories/T11.md#t11-101) | explorations/wave-1/t05-101 | Not started |
 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | a question from Andrew Lee Ward | Done |
+| Not scored yet | [T05-108 · Does the covariant noise leave negative dark matter behind?](explorations/thousand-directions/territories/T05.md#t05-108) | T05-16 | Not started |
+| Not scored yet | [T05-109 · Classical gravity whose noise lives only inside matter](explorations/thousand-directions/territories/T05.md#t05-109) | T05-16 | Not started |
+| Not scored yet | [T05-110 · What must a classical spacetime's noise look like, in one map?](explorations/thousand-directions/territories/T05.md#t05-110) | T05-16 | Not started |
+| Not scored yet | [T05-111 · Can noisy classical gravity get stronger at short distances?](explorations/thousand-directions/territories/T05.md#t05-111) | T05-16 | Not started |
+| Not scored yet | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Not started |
+| Not scored yet | [T15-102 · A causality test that does not depend on how close the wave is to the barrier top](explorations/thousand-directions/territories/T15.md#t15-102) | explorations/ligo/corrections | Not started |
+| Not scored yet | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Not started |
+| Not scored yet | [T15-104 · Does an evenly stepped horizon have to scramble?](explorations/thousand-directions/territories/T15.md#t15-104) | T15-45 | Not started |
+| Not scored yet | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](explorations/thousand-directions/territories/T15.md#t15-105) | T15-45 | Not started |
+| Not scored yet | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Not started |
 
 ## Challenged scores
 
@@ -495,7 +505,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 310 | 63 | [T12-24 · Is the second law blind to the sign that causality fixes?](explorations/thousand-directions/territories/T12.md#t12-24) | Quick win | Not started |
 | 311 | 63 | [T12-39 · Does a magnetic remnant need a right-handed neutrino to stay unitary?](explorations/thousand-directions/territories/T12.md#t12-39) | Quick win | Not started |
 | 312 | 63 | [T13-32 · Causality lets kinetic screening work only if the theory fails at galaxy-sized scales or larger](explorations/thousand-directions/territories/T13.md#t13-32) | Quick win | Not started |
-| 313 | 63 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](explorations/thousand-directions/territories/T15.md#t15-25) | Quick win | Active |
+| 313 | 63 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](explorations/thousand-directions/territories/T15.md#t15-25) | Quick win | Done |
 | 314 | 63 | [T15-49 · Does the second law limit how much entropy matter can carry?](explorations/thousand-directions/territories/T15.md#t15-49) | Quick win | Not started |
 | 315 | 63 | [T17-27 · A composite graviton with tiny mass must look enormous](explorations/thousand-directions/territories/T17.md#t17-27) | Quick win | Not started |
 | 316 | 63 | [T06-05 · Five-dimensional static tides: does hidden symmetry protect the horizon even without supergravity?](explorations/thousand-directions/territories/T06.md#t06-05) | Core bet | Not started |
@@ -565,7 +575,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 380 | 62 | [T13-42 · Hidden companions can imitate every wide-binary gravity anomaly seen so far](explorations/thousand-directions/territories/T13.md#t13-42) | Core bet | Not started |
 | 381 | 62 | [T14-11 · Does finite action really pick a smooth beginning?](explorations/thousand-directions/territories/T14.md#t14-11) | Core bet | Not started |
 | 382 | 62 | [T15-40 · Can stars plus QCD show that the strong force's vacuum energy gravitates?](explorations/thousand-directions/territories/T15.md#t15-40) | Quick win | Not started |
-| 383 | 62 | [T15-48 · When does the lightest merger beat the loudest one?](explorations/thousand-directions/territories/T15.md#t15-48) | Quick win | Active |
+| 383 | 62 | [T15-48 · When does the lightest merger beat the loudest one?](explorations/thousand-directions/territories/T15.md#t15-48) | Quick win | Done |
 | 384 | 62 | [T16-09 · Antihydrogen measurements add nothing new to the simplest theory of broken symmetry](explorations/thousand-directions/territories/T16.md#t16-09) | Core bet | Not started |
 | 385 | 62 | [T17-14 · Does four-U(1) gravity spread extra waves when matter spins?](explorations/thousand-directions/territories/T17.md#t17-14) | Quick win | Not started |
 | 386 | 62 | [T17-45 · Can the shape of seven extra dimensions match three measured force strengths?](explorations/thousand-directions/territories/T17.md#t17-45) | Quick win | Not started |
@@ -723,7 +733,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 538 | 59 | [T10-25 · Planck-scale disorder in space would scatter PeV gamma rays](explorations/thousand-directions/territories/T10.md#t10-25) | Core bet | Not started |
 | 539 | 59 | [T10-38 · Fermion doubling without a crystal](explorations/thousand-directions/territories/T10.md#t10-38) | Core bet | Not started |
 | 540 | 59 | [T10-39 · Do mirror-fermion zeros really act as ghosts?](explorations/thousand-directions/territories/T10.md#t10-39) | Core bet | Not started |
-| 541 | 59 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](explorations/thousand-directions/territories/T15.md#t15-45) | Core bet | Active |
+| 541 | 59 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](explorations/thousand-directions/territories/T15.md#t15-45) | Core bet | Done |
 | 542 | 59 | [T16-46 · No gauged charge can hide a long-range force from free fall and quantum gravity together](explorations/thousand-directions/territories/T16.md#t16-46) | Core bet | Not started |
 | 543 | 59 | [T17-38 · Are 'new' graded symmetries of scattering just supersymmetry in disguise?](explorations/thousand-directions/territories/T17.md#t17-38) | Core bet | Not started |
 | 544 | 59 | [T02-44 · How close do genuine string potentials come to our sound-speed limit?](explorations/thousand-directions/territories/T02.md#t02-44) | Quick win | Not started |
