@@ -76,7 +76,7 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Done |
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
-| Not scored yet | [T04-102 · Can a finite network ever look the same to every moving observer?](explorations/thousand-directions/territories/T04.md#t04-102) | Andrew's question about Wolfram's ruliad | Active |
+| Not scored yet | [T04-102 · Can a finite network ever look the same to every moving observer?](explorations/thousand-directions/territories/T04.md#t04-102) | Andrew's question about Wolfram's ruliad | Done |
 | Not scored yet | [T04-103 · Can Wolfram's models have both relativity and quantum outcomes?](explorations/thousand-directions/territories/T04.md#t04-103) | Andrew's question about Wolfram's ruliad | Done |
 | Not scored yet | [T04-104 · Can a network that's blurry about its own links obey relativity exactly?](explorations/thousand-directions/territories/T04.md#t04-104) | T04-102 | Active |
 | Not scored yet | [T04-105 · Can a simple rule grow a network with relativity at large scales?](explorations/thousand-directions/territories/T04.md#t04-105) | T04-102 | Not started |

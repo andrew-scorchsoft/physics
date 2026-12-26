@@ -117,6 +117,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R91](#r91) | The Higgs couplings printed in 2612.12540 (its benchmark and scan), 1401.3345 (its computer-code settings) and 2501.14669 (Appendix D) give potentials with no floor at the simplest level of calculation. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/wave-2/t18-103) |
 | [R92](#r92) | Letting classical gravity's noise change strength with frequency or distance can't save it by itself. If Newton's pull holds inside nuclei, cold copper still gains at least 0.049 watts per kilogram, 5e8 times what we allow. | 🔢 Numerical |  | [notes](explorations/ligo/running) |
 | [R93](#r93) | If the shear response of hot gluons divided by frequency is never lower than at zero frequency, published lattice data at 1.5 Tc allow viscosity over entropy up to about 0.40 (2022 data) or 0.52 (2026 data). That is far above the gravity value of 0.080, so the data can't test it. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/plasma-shear) |
+| [R94](#r94) | In 3+1 dimensions, any finite spread of causal link directions changes by at least tanh(h/2), in total variation, under a boost of rapidity h averaged over its direction. An even spread of light rays meets this exactly. In 1+1 dimensions there's no such limit. | ✅ Proved | 👥 Found twice | [notes](explorations/pick-two) |
+| [R95](#r95) | If a connected network has finitely many causal links per event, and the events within r steps grow slower than exponentially, its exact symmetries can't include the full Lorentz group in 2+1 dimensions or more. They keep one frame, one light ray or a pair of light rays fixed. | ✅ Proved | 👥 Found twice | [notes](explorations/pick-two) |
+| [R96](#r96) | There's a network with a finite average number of links per event, and close to four-dimensional growth, whose longest paths tend to exact Minkowski proper time in every fixed direction. | ✅ Proved | ✍️ Worked out again | [notes](explorations/pick-two/grids) |
 
 ## Details
 
@@ -1024,3 +1027,33 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Assumes at least 70% of the free-gluon background above ten times the temperature. Error correlations aren't published. Comparing gravity models with this kind of data isn't new (Kajantie et al. 1302.1432).
 - **Source:** [notes](explorations/plasma-shear)
+
+<a id="r94"></a>
+### R94 · ✅ Proved
+
+**In 3+1 dimensions, any finite spread of causal link directions changes by at least tanh(h/2), in total variation, under a boost of rapidity h averaged over its direction. An even spread of light rays meets this exactly. In 1+1 dimensions there's no such limit.**
+
+- **Why:** For any link, a random direction gives at least that chance that the link's lengthwise speed sits in the window the boost carries across. A blind agent found its own proof and the same constant.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Why it happens was already published (2610.03247, gr-qc/0605006). It concerns the network's links, not what matter would notice. Specialists may call it a short exercise.
+- **Source:** [notes](explorations/pick-two)
+
+<a id="r95"></a>
+### R95 · ✅ Proved
+
+**If a connected network has finitely many causal links per event, and the events within r steps grow slower than exponentially, its exact symmetries can't include the full Lorentz group in 2+1 dimensions or more. They keep one frame, one light ray or a pair of light rays fixed.**
+
+- **Why:** Averaging link directions over large balls gives a spread that every symmetry must keep, and only small groups keep one. A blind agent proved it too, and a referee checked each step.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Steps must be allowed both ways along a link. It's a short step from known mathematics, and it says nothing about symmetry that only appears at large scales.
+- **Source:** [notes](explorations/pick-two)
+
+<a id="r96"></a>
+### R96 · ✅ Proved
+
+**There's a network with a finite average number of links per event, and close to four-dimensional growth, whose longest paths tend to exact Minkowski proper time in every fixed direction.**
+
+- **Why:** Add ever sparser bundles of straight worldlines, at ever more speeds, to one lattice. A referee rebuilt it and reached 99.6% of proper time at 0.6 of light speed.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It's built by hand, so it isn't evidence that a simple rule could do it. Fast enough observers still see the lattice's frame at any finite scale. Sparse fast lanes are a known trick for ordinary distances.
+- **Source:** [notes](explorations/pick-two/grids)

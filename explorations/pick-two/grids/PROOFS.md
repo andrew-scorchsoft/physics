@@ -45,6 +45,14 @@ O is on every grid. Its valence in M_n is 14N, and it is infinite in M_∞. So i
 
 ## 5. Large-scale distances escape Claim B
 
+**Fixes from the referee, 26 December 2026** ([report](../referee/REFEREE.md), R4). Read the construction below with these added:
+1. Boarding and leaving links must last proper time 2 or more. Without that the upper bound can fail.
+2. Light-like links count zero.
+3. The stretch saved for landing runs along F's rest direction.
+4. "Every direction" means each fixed direction. It's even over all speeds below a fixed limit, but not over all speeds. At any finite scale, fast enough observers see F's frame.
+
+Sparse fast lanes are a known trick for ordinary distances: Häggström and Meester (1995), Pach, Pollack and Spencer (1990), and Burago and Ivanov (2015), as described in arXiv:2110.00055 and arXiv:2507.23105.
+
 **Network H.** Start with one frame-grid F. List 4-velocities u_1, u_2, … dense in H^3, with Lorentz factors γ_j. Choose R_j growing, with R_j ≥ 2^j and R_j ≥ exp(γ_(j+1)). For each j add straight worldlines x = l_j(k + (½,½,½)) + v_j·t, for k in Z^3 and l_j = 100·R_j, ticking every proper time 2. Link each tick from a nearby F point in its past and to a nearby F point in its future.
 
 - *Finite valence.* Bundle j misses the ball of radius R_j about the origin, so any bounded region meets finitely many worldlines. Ticks per unit volume are at most Σ l_j^−3, so mean valence is finite too.

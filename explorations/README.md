@@ -20,6 +20,9 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [price-of-conspiracy](price-of-conspiracy) | What it costs to fake a Bell test with hidden variables that know the settings | Done. Two theorems, refereed by AI, and [a paper](../papers/foundations/foundations-01) |
 | [geometric-unity](geometric-unity) | Two quick checks on matter living on the space of all metrics | Two questions logged |
 | [plasma-shear](plasma-shear) | Whether hot gluons lose energy the way a black hole does | Closed. A loose cap on viscosity, too weak to test gravity models |
+| [pick-two](pick-two) | Whether networks like Wolfram's can obey relativity | Finished. Not exactly, but perhaps at large scales |
+| [branch-tax](branch-tax) | Whether many quantum branches cost a quantum computer accuracy | Finished. No sign of it at 56 qubits |
+| [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | In progress |
 
 ## Start a new one
 

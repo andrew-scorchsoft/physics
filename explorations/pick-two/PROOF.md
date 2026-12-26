@@ -26,9 +26,9 @@ and TV is at least this. Now average over u. For a fixed x with |**x**|/x0 = v <
 
 **A shorter proof of the exact version** needs only three observers: see [quantum/PROOF.md](quantum/PROOF.md), Theorem 1. It carries over to superpositions of networks. The session's main agent read it and tested its angle step at random, but it has had no fresh referee.
 
-## Theorem B. Pick two
+## Theorem B. Pick two (exact symmetry only)
 
-Let G be an infinite connected network in which every event has at least one outgoing link and at most k links in all. Let H be any group of symmetries of G that acts on link directions through Lorentz transformations: dir(g e) = rho(g) dir(e), with rho a homomorphism from H into the Lorentz group. Suppose the number |B(r)| of events within r steps of some event o grows slower than exponentially: |B(r)|^(1/r) tends to 1. Then in n+1 dimensions, n >= 2, rho(H) fixes a frame, or fixes a light-ray direction, or preserves a pair of them. In particular rho(H) isn't dense in the Lorentz group.
+Let G be an infinite connected network in which every event has at least one outgoing link and at most k links in all. A *step* follows a link either way, forwards or backwards in time. Let H be any group of symmetries of G that acts on link directions through Lorentz transformations: dir(g e) = rho(g) dir(e), with rho a homomorphism from H into the Lorentz group. Suppose the number |B(r)| of events within r steps of some event o grows slower than exponentially: |B(r)|^(1/r) tends to 1. Then in n+1 dimensions, n >= 2, rho(H) fixes a frame, or fixes a light-ray direction, or preserves a pair of them. In particular rho(H) isn't dense in the Lorentz group.
 
 **Proof.** *Step 1, averaging.* For each whole number s, |B(r+s)|/|B(r)| comes as close to 1 as we like for some arbitrarily large r. Otherwise it would stay above some q > 1 from some r on, and growth would be exponential. So pick r_1 < r_2 < ... with |B(r_s + s)| <= (1 + 1/s)|B(r_s)|. Let nu_s be the even average of the directions of all links leaving events in B(r_s). It's a probability measure on the compact ball B, so a subsequence converges weakly to a probability measure nu.
 
@@ -37,6 +37,8 @@ Let G be an infinite connected network in which every event has at least one out
 *Step 3, what fixes a measure.* If nu gives mass to the inside of B, restrict it there. It's a finite measure on hyperbolic space preserved by rho(H). Some closed ball K holds more than half its mass, so g K meets K for every g in rho(H). Then rho(H) has a bounded orbit, and it fixes the centre of the smallest ball holding that orbit. That's a preferred frame. Otherwise nu lives on the sphere of light rays. If some point has mass at least 1/2, there are at most two such points, and rho(H) preserves the set of them. If no point does, nu has a conformal barycentre: a unique point of hyperbolic space that moves with nu (Douady and Earle, 1986). rho(H) fixes it, which is again a preferred frame. ∎
 
 **In 1+1** the conclusion is empty: there are only two light-ray directions and every boost fixes both.
+
+**Steps must run both ways.** If steps only run forwards in time, the theorem is FALSE: the referee found a counterexample ([referee/REFEREE.md](referee/REFEREE.md), R2). The referee also says that k can be dropped by counting each event once instead of each link. Nobody has checked that version.
 
 **What B doesn't need.** Events needn't all look alike, the network needn't be random, and no background spacetime is needed, only directions for links.
 
@@ -50,12 +52,14 @@ Let L be a measure of total mass N on hyperbolic space in 3+1 dimensions. If L(b
 
 **Proof.** Integrate L(ball(x, d)) over x in the ball of radius h. It's at least c Vol(h). Swapping the order, each unit of mass is counted at most Vol(d) times, so it's at most N Vol(d). And Vol(r) = pi (sinh 2r - 2r). ∎
 
+For d of about 1 or more, the blind agent's bound is better: N >= 2c/(1 - sqrt(1 - sinh^2 d/sinh^2 h)), for h > d ([blind/PROOF.md](blind/PROOF.md), Q4). At d = 1 and h = 4 it gives 2,156c instead of 911c.
+
 An even spread of mass over the ball of radius h + d has the property, with N larger only by a factor Vol(h+d)/Vol(h), which tends to exp(2d).
 
 ## What this doesn't show
 
 - It's about the network's own links. It doesn't show that anything made of matter would notice.
 - A network can hide its frame from slow observers by having many links at extreme speeds. Theorem C says how many. Theorem A then sees the difference only in those extreme links.
-- **It doesn't rule out relativity at large scales.** An agent trying to break these claims built a network with finite average valence and close to four-dimensional growth, whose longest paths tend to exact Minkowski proper time in every direction ([grids/PROOFS.md](grids/PROOFS.md), section 5). It adds ever sparser bundles of worldlines at ever more speeds. The links near each event still pick a frame, as Theorem A says. No fresh referee has checked that proof.
+- **It doesn't rule out relativity at large scales.** An agent trying to break these claims built a network with finite average valence and close to four-dimensional growth, whose longest paths tend to exact Minkowski proper time in every direction ([grids/PROOFS.md](grids/PROOFS.md), section 5). It adds ever sparser bundles of worldlines at ever more speeds. The links near each event still pick a frame, as Theorem A says. A fresh referee rebuilt it, and it stands with the fixes listed there.
 - Theorem B is about exact symmetry of the network. Large-scale symmetry that no exact symmetry causes isn't covered.
 - A network with infinitely many links per event, or whose neighbourhoods grow exponentially, isn't covered.

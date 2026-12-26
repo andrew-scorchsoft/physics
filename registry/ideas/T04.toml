@@ -624,7 +624,7 @@ scored_by = "independent scorer, wave 1"
 
 [[idea]]
 id = "T04-102"
-status = "active"
+status = "done"
 title = "Can a finite network ever look the same to every moving observer?"
 claim = "In 3+1 dimensions, no network with a finite average number of causal links per event can be even approximately Lorentz invariant. However many links it has, some boost of rapidity h changes its spread of link directions by at least 1 - h/sinh h in total variation. In 1+1 dimensions there's no such limit."
 why = "Wolfram's hypergraph models, and any other bounded network, need Lorentz symmetry to emerge. The published fix is to coarse-grain until the number of links is very large. If the claim holds, that fix works in 1+1 dimensions and fails in ours."
@@ -636,6 +636,10 @@ helps = ["T10", "T18", "T03"]
 spotted_in = "Andrew's question about Wolfram's ruliad"
 spotted_by = "Session agent reading the Wolfram model papers"
 spark = "The Lorentz group in 2+1 dimensions and above isn't amenable, so it has no nearly invariant finite averages. In 1+1 dimensions boosts just add, so it is. Most pictures of these models are 1+1."
+verdict = "changed"
+outcome = "It holds in a sharper form: the change is at least tanh(h/2), and an even spread of light rays meets it. The reason was already published in October 2026. Exact symmetry also fails for any network with finite links and slower than exponential growth. But a hand-built network gives exact proper time at large scales, so relativity isn't ruled out there. See explorations/pick-two."
+prior_check = "arXiv, INSPIRE, the web and GitHub, 26 December 2026. Closest: 2610.03247, gr-qc/0605006, 1504.06070 and gr-qc/0404067. We found no earlier example of the constant tanh(h/2) in 3+1 dimensions."
+no_prediction = "It concerns a network's own links. Ordinary waves can cross a lattice without showing its frame, so no measured number follows from this alone."
 
 [[idea]]
 id = "T04-103"
