@@ -152,3 +152,80 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0559"
+title = "How do pairs of giant black holes cross the last few light years?"
+question = "When galaxies merge, their central black holes should sink towards each other, but simple estimates say they stall about a parsec (three light years) apart. What brings them close enough for gravitational waves to finish the job, and how quickly?"
+quote = "SMBHBs merge in nature, thus overcoming the `final parsec problem' , which is still an open question in our understanding of galaxy and structure formation"
+paper = "2306.16227"
+where = "Introduction"
+year = 2023
+cites = 684
+settled_by = "A model of stars, gas and third black holes that predicts merger times and matches the strength and shape of the gravitational-wave hum seen by pulsar timing."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0600"
+title = "How can we decode a small object's long spiral into a giant black hole?"
+question = "The planned LISA detector will hear small objects spiral into giant black holes over many thousands of orbits, mixed with thousands of other sources. How can one find such a signal and measure its source without an impossible amount of computing?"
+quote = "EMRI parameter estimation is a challenging and open problem, which requires developing accurate waveform models"
+paper = "2109.02170"
+where = "Abstract or front matter"
+year = 2021
+cites = 46
+settled_by = "A method that recovers hidden test signals correctly from realistic simulated LISA data containing gaps, glitches and overlapping sources."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0607"
+title = "Where does the spectrum of gravitational waves from inflation come to an end?"
+question = "Inflation should leave gravitational waves of many wavelengths, but not below some shortest one. Limits that use their total energy depend strongly on where the cut is placed. What sets it, and can limits be quoted without guessing?"
+quote = "the choice of the scale of the UV cutoff is still an open issue, which can significantly influence the results of data analysis"
+paper = "1605.01615"
+where = "Current constraints"
+year = 2016
+cites = 449
+settled_by = "A calculation of the short-wave end of the spectrum through the close of inflation and reheating, and limits that include this uncertainty."
+also = ["2611.35100"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "taking into account a scale-dependence of the tensor spectral index"
+
+[[problem]]
+id = "Q0626"
+title = "What is making the low hum of gravitational waves across the galaxy?"
+question = "Pulsars used as clocks show a background of very slow gravitational waves. It may come from pairs of giant black holes or from events just after the Big Bang. Does the shape of the signal already favour one, and do all the teams' data agree?"
+quote = "whether the data from different PTAs can be consistently explained within these models"
+paper = "2306.14856"
+where = "Introduction"
+year = 2023
+cites = 183
+settled_by = "A joint fit to all public pulsar data with the same noise model and realistic uncertainty in every candidate source, tested on simulated signals."
+also = ["2307.00646", "2306.16227"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0627"
+title = "How hard does hot matter push back on a very fast bubble wall?"
+question = "Particles crossing the wall of an early-universe bubble shed other particles, which slows the wall. Does this drag grow with the wall's speed or with its square? Two calculations disagree, and the size of the gravitational waves depends on it."
+quote = "To the best of our knowledge, the correct result is an open question so that we include both results in our implementation"
+paper = "2404.19037"
+where = "Gravitational Wave Spectrum"
+year = 2024
+cites = 75
+settled_by = "A calculation that adds up soft emission correctly in the wall's changing background, agrees with a second method and explains the error in the other."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "produce a different terminal Lorentz factor"

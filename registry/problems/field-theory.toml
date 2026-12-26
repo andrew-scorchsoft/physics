@@ -800,3 +800,19 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0546"
+title = "Does relabelling the fields change the physics when spacetime is curved?"
+question = "In flat space it is proved that rewriting a theory in new variables leaves every collision result unchanged. Theories of modified gravity rely on the same trick in curved space, where even the idea of a collision is harder to define. Does the result still hold?"
+quote = "there is no proof that field re-definitions leave the S-matrix invariant in curved spacetimes"
+paper = "2105.12582"
+where = "Small-scale Effects in f() Theories"
+year = 2021
+cites = 517
+settled_by = "A theorem for a stated class of curved spacetimes, or a clear example in which a measurable prediction changes."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "both frames should be equivalent at least where the field re-definition is well defined"

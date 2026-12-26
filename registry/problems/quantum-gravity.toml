@@ -558,9 +558,10 @@ year = 2023
 cites = 46
 settled_by = "A short set of rules with a proof that any theory obeying them splits into independent sectors, and an example showing each rule is needed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.16113 gives necessary and sufficient positivity conditions for the path integral to be a statistical average, with toy models that meet the weaker set but fail. These constrain amplitudes; they are not simple rules for which spacetimes to sum."
+looked = "2026-12-26"
+latest = ["2609.16113", "2607.01322", "2609.20697"]
 
 [[problem]]
 id = "Q0104"
@@ -573,10 +574,12 @@ year = 2016
 cites = 431
 settled_by = "A proof for a stated class of modified gravity theories, or a solution in which the inside route is faster."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1604.03944 gives a necessary and sufficient condition for perturbative corrections: a limit on how far light cones open along bulk null geodesics. It does not list which modified gravity theories satisfy it."
+looked = "2026-12-26"
 context = "the aforementioned requirement was satisfied in smooth dual geometries"
+latest = ["1604.03944", "2107.01219"]
+flag = "1604.03944 predates the source"
 
 [[problem]]
 id = "Q0120"
@@ -636,9 +639,10 @@ year = 2021
 cites = 249
 settled_by = "A proof from stated principles without loopholes, or a consistent theory of gravity that breaks the rule."
 also = ["hep-th/0601001"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Proved for perturbative bosonic strings in six or more dimensions (2401.14449). 2607.12020 closes a possible loophole. No proof from general principles, and the superstring version is still announced as forthcoming in 2605.03525."
+looked = "2026-12-26"
+latest = ["2401.14449", "2607.12020", "2605.03525"]
 
 [[problem]]
 id = "Q0191"
@@ -791,9 +795,11 @@ year = 2022
 cites = 21
 settled_by = "A derivation from wormhole-like solutions of gravity with axion fields, checked against known string theory examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2605.05305 derives the bound with exact numerical constants by requiring positive inner products once axion wormholes are included. 2605.22912 checks that coefficient across string examples and finds a tighter one for supersymmetric instantons."
+looked = "2026-12-26"
+latest = ["2605.05305", "2605.22912"]
+flag = "Recent preprints; derivation assumes multi-boundary wormholes are subleading"
 
 [[problem]]
 id = "Q0320"
@@ -1015,3 +1021,82 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs"
+
+[[problem]]
+id = "Q0526"
+title = "Does fixing the volume of spacetime cure the vacuum energy problem?"
+question = "Quantum theory suggests empty space should have a huge energy that would tear the universe apart. In unimodular gravity, where local volume is fixed, that energy seems to drop out. Is the problem truly solved there, or only moved into a starting condition?"
+quote = "the discussion on this topic is not settled and a consensus has not been reached"
+paper = "2301.01662"
+where = "Introduction"
+year = 2023
+cites = 24
+settled_by = "A calculation of how quantum corrections shift the observed dark energy in this theory, with every assumption stated, that both sides can check."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the old CC problem remains present in UG as well"
+
+[[problem]]
+id = "Q0527"
+title = "Could a quantum jolt in dark energy save a tiny universe from collapse?"
+question = "In one version of gravity, dark energy and the total volume of spacetime cannot both be sharp, much as position and speed cannot in quantum theory. In a tiny universe the jitter in dark energy is huge. Could it make the universe grow large?"
+quote = "It would be interesting to see whether such a small universe, that would quickly collapse in the ordinary GR setting, could grow large due to such fluctuation"
+paper = "2301.01662"
+where = "Quantum fluctuations"
+year = 2023
+cites = 24
+settled_by = "A quantum calculation of a small closed universe in this theory that gives the odds of growing instead of collapsing."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it renders small universes inconsistent"
+
+[[problem]]
+id = "Q0541"
+title = "What are the extra moving parts in twisted-space gravity?"
+question = "When gravity is described by the twisting of space and then modified, the maths shows more independent motions than Einstein's theory has. What are they, how many are there, and why do they vanish around simple universes?"
+quote = "the precise meaning of the extra degrees of freedom is an open question in the field"
+paper = "2105.12582"
+where = "The Einstein-Hilbert Action -- Nonlinear Extensions"
+year = 2021
+cites = 517
+settled_by = "An agreed count of the independent motions on any background, with a physical meaning for each and a check that none grows out of control."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "It is very interesting to study the degrees of freedom in"
+
+[[problem]]
+id = "Q0542"
+title = "Is there any healthy twisted-space theory that is truly new?"
+question = "Gravity can be written using twisting instead of curving. Changed versions tend to be unstable, or turn out to be ordinary curved-space theories in disguise. Is there one that is both healthy and different?"
+quote = "are there any consistent teleparallel modified gravity models that do not have a metric equivalent?"
+paper = "2105.12582"
+where = "Modified Gravity"
+year = 2021
+cites = 517
+settled_by = "An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0543"
+title = "What counts as a singularity if gravity is twisting and not curving?"
+question = "In Einstein's theory, a singularity is where the paths of falling objects come to a sudden end. In theories built on twisting, the right paths and the right measures of trouble are not agreed. How should a singularity be defined there, and must they still form?"
+quote = "it is still open as to how a singularity in the context of TG can be defined"
+paper = "2105.12582"
+where = "The H_0"
+year = 2021
+cites = 517
+settled_by = "A definition that does not depend on the choice of frame, followed by a theorem saying when singularities must form."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it is not clear whether the Hawking-Penrose theorem would be the same"

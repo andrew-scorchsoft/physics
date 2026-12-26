@@ -76,10 +76,11 @@ year = 2023
 cites = 64
 settled_by = "A complete four-dimensional sum including ghosts that gives the known coefficient, with a proof that the two orders of calculation agree."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2606.01167 sums the full Kaluza-Klein tower in four-dimensional language and recovers the known quarter log N, from a two-form ghost mode. It verifies part of its regularisation in examples and says it has no general proof."
+looked = "2026-12-26"
 context = "repeat our 4d KK supergravity analysis to account for the contribution of these 'KK ghosts' to the coefficient of the"
+latest = ["2606.01167"]
 
 [[problem]]
 id = "Q0081"
@@ -187,9 +188,11 @@ year = 2019
 cites = 38
 settled_by = "A formula in terms of the spectral curve's functions that matches known three-state interactions at weak and strong coupling."
 also = ["2103.15800"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.21843 writes structure constants using only quantum spectral curve data and matches weak and strong coupling, for two protected operators and one Konishi-type state. It rests on a conjectured formula. Cases with two or three unprotected operators remain."
+looked = "2026-12-26"
+latest = ["2611.21843", "2504.07922", "2611.41892"]
+flag = "Preprint from November 2026"
 
 [[problem]]
 id = "Q0089"
@@ -343,10 +346,11 @@ year = 2023
 cites = 49
 settled_by = "One consistent algebra or set of product rules containing both kinds, matched to a scattering process that uses both."
 also = ["2606.24285"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.12854 builds a closed mixed-helicity algebra for gravity when one helicity is restricted to the wedge sector, using a shadow charge. Its abstract notes known difficulties in combining both sectors, and claims no unrestricted algebra."
+looked = "2026-12-26"
 context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
+latest = ["2604.12854"]
 
 [[problem]]
 id = "Q0117"
@@ -541,9 +545,10 @@ year = 2023
 cites = 67
 settled_by = "An explicit family of such theories with a gap that grows without limit, or a proof that the gap is bounded."
 also = ["2305.01722"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.27348 gives AdS4 gravity solutions with an unbounded spin-two gap, which is the gravity side. No explicit boundary theory was found. 2509.25313 argues such theories conflict with holography, and 2612.24438 disputes a related no-go, so it stays contested."
+looked = "2026-12-26"
+latest = ["2612.27348", "2509.25313", "2512.11031", "2612.24438"]
 
 [[problem]]
 id = "Q0155"
@@ -682,9 +687,11 @@ year = 2026
 cites = 4
 settled_by = "A derivation from the quantum theory alone, or numerical evidence of random-matrix statistics among operators in that energy range."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.23141 finds random-matrix-like level repulsion among near-BPS states at small N in deformations of Sym^N(T^4). It fades towards Poisson as N grows. No derivation for small-black-hole energies in a large-N holographic theory was found."
+looked = "2026-12-26"
+latest = ["2612.23141"]
+flag = "Preprint from December 2026"
 
 [[problem]]
 id = "Q0229"
@@ -967,3 +974,66 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context_after = "non-holomorphic Eisenstein series, we believe that"
+
+[[problem]]
+id = "Q0578"
+title = "What do the hidden 'skipped' points in a hot quantum system mean?"
+question = "In theories with a gravity twin, special values exist where the system's response has no single answer. For energy flow, such points reveal how fast chaos spreads. What do the same points tell us for every other quantity?"
+quote = "This is an interesting and important open question"
+paper = "2101.01892"
+where = "Pole-skipping and the complex plane"
+year = 2021
+cites = 100
+settled_by = "A derivation that links the points for charge, momentum or matter fields to something measurable, or an example showing that no such link exists."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density"
+
+[[problem]]
+id = "Q0579"
+title = "Why do two different kinds of spreading hit the same speed limit?"
+question = "In a gravity model of a crystal at low temperature, the crystal's own shifts and its heat spread out at rates tied to chaos by exactly the same number. Is that an accident of the model, or a general rule for strongly interacting matter?"
+quote = "It would be interesting to understand if this is just a coincidence or there is some deeper physics behind"
+paper = "2101.01892"
+where = "Bounds on thermal and crystal diffusion"
+year = 2021
+cites = 100
+settled_by = "A proof that any system with the same low-temperature geometry gives this number, or a variation of the model in which the two numbers differ."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "which is the same value as the thermal diffusion in the EXB case"
+
+[[problem]]
+id = "Q0580"
+title = "Can a gravity model fully explain the odd behaviour of strange metals?"
+question = "Some metals, including high-temperature superconductors, have an electrical resistance and a response to magnetic fields that change with temperature in unusual ways. Gravity models copy this only if the charges are too few to bend the extra-dimensional space. Does the match survive when they do bend it?"
+quote = "The realisation of strange metal scalings using holography beyond the probe approximation is still an open question"
+paper = "2101.01892"
+where = "The scalings of strange metals"
+year = 2021
+cites = 100
+settled_by = "A full black hole solution, including the charges' own gravity, that gives these temperature laws together, or a proof that none can."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0581"
+title = "Why do so many superconductors obey one simple rule, called Homes' law?"
+question = "Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?"
+quote = "There is an interesting open problem regarding holographic superconductors"
+paper = "2101.01892"
+where = "Superconductivity"
+year = 2021
+cites = 100
+settled_by = "A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "In high-temperature superconductors and some conventional superconductors, there is a universal property called"

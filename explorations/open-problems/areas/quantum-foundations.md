@@ -2,17 +2,18 @@
 
 # Foundations of quantum theory
 
-7 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+8 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0063"></a>
 ### Q0063 · What does it mean for quantum events to respect cause and effect?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Bell's condition says how probabilities behave if influences never travel faster than light, and quantum physics breaks it. What is the matching condition for quantum theory itself? It is needed to write down laws for a growing discrete quantum universe.
 - **In the authors' words:** "it is proving difficult to find the required Quantum Bell Causality condition" [gr-qc/0508109](https://arxiv.org/abs/gr-qc/0508109) (2005), The quantum case.
 - **What would settle it:** A condition on quantum histories that all of relativistic quantum theory obeys, that rules out stronger correlations, and that gives a workable growth law.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.25503 tests three ways of writing quantum Bell causality for growing causal sets. The two natural ones force the operators to commute, and a third gives only partial constraints. No condition that all relativistic quantum theory obeys was found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.25503](https://arxiv.org/abs/2603.25503)
 
 <a id="q0300"></a>
 ### Q0300 · Can a lab copy of a black hole tell us about real ones?
@@ -27,33 +28,36 @@
 <a id="q0306"></a>
 ### Q0306 · Where does quantum theory's rule for probabilities come from?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum theory gives the chance of each result as the square of a number called the amplitude. In the many-worlds view every result happens, so it is unclear what a chance even means. Can the rule be derived from the rest of the theory without assuming it in disguise?
 - **In the authors' words:** "the origin of the Born probability rule continues to be not understood, and as of now is essentially added as a postulate" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Decoherence + Many-Worlds.
 - **What would settle it:** A derivation whose assumptions are all listed and agreed not to contain the rule, or a proof that some extra assumption is always needed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Many derivations exist, all contested. 2603.06211 argues that additivity is an indispensable assumption in five major derivations, including the many-worlds one. No agreed assumption-free derivation was found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.06211](https://arxiv.org/abs/2603.06211), [2504.06495](https://arxiv.org/abs/2504.06495), [1405.7907](https://arxiv.org/abs/1405.7907)
 
 <a id="q0307"></a>
 ### Q0307 · What causes the random noise in theories where quantum states really collapse?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Some theories say quantum states collapse because of a random field that fills space. The noise is put in by hand. Can it be derived from known physics, such as gravity or the early universe, with the right strength and without breaking current experimental limits?
 - **In the authors' words:** "An outstanding open question with regard to the dynamical reduction models is the origin of the random noise, or the randomly fluctuating classical scalar field, which induces collapse" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Quantum theory is an approximation to a more general theory.
 - **What would settle it:** A derivation that predicts the noise's strength and spectrum, compared with existing limits from X-ray and cold-atom experiments.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2605.29374 constructs candidate noise correlators from trace dynamics that avoid present limits, but says itself that it is conditional and not a parameter-free derivation. No derivation from known physics was found. Looked on 2026-12-26.
 - **Also named in:** [1706.05677](https://arxiv.org/abs/1706.05677)
+- **Later papers opened:** [2605.29374](https://arxiv.org/abs/2605.29374), [2610.10569](https://arxiv.org/abs/2610.10569)
 
 <a id="q0308"></a>
 ### Q0308 · Can a collapse theory obey relativity without giving infinite answers?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Collapse theories explain why large objects are never seen in two places at once. The simplest version that obeys Einstein's relativity makes infinite energy out of nothing. A version on a grid of points avoids this, so do the infinities stay away as the grid is made finer?
 - **In the authors' words:** "it would be important to understand if, in the continuum limit, one can get rid of the divergences which plague the relativistic CSL model" [1204.4325](https://arxiv.org/abs/1204.4325) (2012), Generalizations of the CSL model and relativistic models.
 - **What would settle it:** A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found. Looked on 2026-12-26.
+- **Later papers opened:** [2507.06954](https://arxiv.org/abs/2507.06954), [2610.10980](https://arxiv.org/abs/2610.10980), [2012.02627](https://arxiv.org/abs/2012.02627), [2506.07959](https://arxiv.org/abs/2506.07959)
 
 <a id="q0309"></a>
 ### Q0309 · Why would quantum randomness grow with the size of an object?
@@ -73,4 +77,15 @@
 - **The question:** Several experiments on particles changing type disagree with each other. One idea is that the rule for quantum probabilities, the Born rule, fails a little at high energy. If so, why would it show up only where the weak force acts?
 - **In the authors' words:** "All of the cited anomalies involve weak interactions" ... "Why Born violations might affect this sector in particular is, again, a question for future work" [2612.40078](https://arxiv.org/abs/2612.40078) (2026), Conclusion.
 - **What would settle it:** A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0608"></a>
+### Q0608 · How did the early universe pick one pattern out of all quantum possibilities?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The seeds of galaxies are thought to be quantum jitters, which describe every possible pattern at once. Yet we see one sky, and there was no observer or laboratory then. What turned possibilities into one actual pattern?
+- **In the authors' words:** "How a single outcome is produced still continues to be an open question, that in cosmology takes the name of" ... "CMB maps bring information about a measurement that had to take place in the early Universe" [1605.01615](https://arxiv.org/abs/1605.01615) (2016), The issue of the quantum to classical transition for inflationary perturbations.
+- **What would settle it:** A consistent account that gives one outcome in an expanding universe and predicts a difference in the sky, or a proof that the rival accounts can never be told apart.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2308.01383](https://arxiv.org/abs/2308.01383)

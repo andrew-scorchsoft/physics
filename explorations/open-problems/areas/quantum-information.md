@@ -58,12 +58,14 @@
 <a id="q0105"></a>
 ### Q0105 · Which energy condition on spacetime matches the basic inequality of quantum entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Strong subadditivity is a law obeyed by all quantum entropies. In three-dimensional holographic space, its version for tiny regions looks like a rule that energy seen by light rays is positive. That link fails in higher dimensions. What takes its place?
 - **In the authors' words:** "ascertain what is the connection between the infinitesimal form of strong subadditivity encoded in the entanglement density and constraints on geometry" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
 - **What would settle it:** A statement about matter or curvature in higher dimensions shown to be equivalent to the inequality for tiny regions.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1412.5472 maps the inequality for tiny regions to a statement about integrated null energy in the gravity dual. We found no local condition proved equivalent to it in higher dimensions. Looked on 2026-12-26.
+- **Later papers opened:** [1412.5472](https://arxiv.org/abs/1412.5472), [1304.3398](https://arxiv.org/abs/1304.3398)
+- **Note from the check:** 1412.5472 predates the source.
 
 <a id="q0108"></a>
 ### Q0108 · What are all the entropy rules for six regions in a holographic universe?

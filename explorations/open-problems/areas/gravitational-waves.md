@@ -2,7 +2,7 @@
 
 # Gravitational waves and dense stars
 
-10 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+15 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
@@ -102,4 +102,56 @@
 - **The question:** Theory says that very heavy stars blow themselves apart completely, so black holes above some mass should be missing. Gravitational-wave catalogues show heavy ones that may come from earlier mergers. Do the public data still show a cut-off, and where?
 - **In the authors' words:** "it is unclear from the current detection sample whether a PISN cut-off still exists around masses" [2510.18867](https://arxiv.org/abs/2510.18867) (2025), Astrophysical implications.
 - **What would settle it:** A model-independent analysis of masses and spins in the public catalogue that finds or excludes a cut-off once repeat mergers are separated.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0559"></a>
+### Q0559 · How do pairs of giant black holes cross the last few light years?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When galaxies merge, their central black holes should sink towards each other, but simple estimates say they stall about a parsec (three light years) apart. What brings them close enough for gravitational waves to finish the job, and how quickly?
+- **In the authors' words:** "SMBHBs merge in nature, thus overcoming the `final parsec problem' , which is still an open question in our understanding of galaxy and structure formation" [2306.16227](https://arxiv.org/abs/2306.16227) (2023), Introduction.
+- **What would settle it:** A model of stars, gas and third black holes that predicts merger times and matches the strength and shape of the gravitational-wave hum seen by pulsar timing.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0600"></a>
+### Q0600 · How can we decode a small object's long spiral into a giant black hole?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The planned LISA detector will hear small objects spiral into giant black holes over many thousands of orbits, mixed with thousands of other sources. How can one find such a signal and measure its source without an impossible amount of computing?
+- **In the authors' words:** "EMRI parameter estimation is a challenging and open problem, which requires developing accurate waveform models" [2109.02170](https://arxiv.org/abs/2109.02170) (2021), Abstract or front matter.
+- **What would settle it:** A method that recovers hidden test signals correctly from realistic simulated LISA data containing gaps, glitches and overlapping sources.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0607"></a>
+### Q0607 · Where does the spectrum of gravitational waves from inflation come to an end?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Inflation should leave gravitational waves of many wavelengths, but not below some shortest one. Limits that use their total energy depend strongly on where the cut is placed. What sets it, and can limits be quoted without guessing?
+- **In the authors' words:** "taking into account a scale-dependence of the tensor spectral index" ... "the choice of the scale of the UV cutoff is still an open issue, which can significantly influence the results of data analysis" [1605.01615](https://arxiv.org/abs/1605.01615) (2016), Current constraints.
+- **What would settle it:** A calculation of the short-wave end of the spectrum through the close of inflation and reheating, and limits that include this uncertainty.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2611.35100](https://arxiv.org/abs/2611.35100)
+
+<a id="q0626"></a>
+### Q0626 · What is making the low hum of gravitational waves across the galaxy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Pulsars used as clocks show a background of very slow gravitational waves. It may come from pairs of giant black holes or from events just after the Big Bang. Does the shape of the signal already favour one, and do all the teams' data agree?
+- **In the authors' words:** "whether the data from different PTAs can be consistently explained within these models" [2306.14856](https://arxiv.org/abs/2306.14856) (2023), Introduction.
+- **What would settle it:** A joint fit to all public pulsar data with the same noise model and realistic uncertainty in every candidate source, tested on simulated signals.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2307.00646](https://arxiv.org/abs/2307.00646), [2306.16227](https://arxiv.org/abs/2306.16227)
+
+<a id="q0627"></a>
+### Q0627 · How hard does hot matter push back on a very fast bubble wall?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Particles crossing the wall of an early-universe bubble shed other particles, which slows the wall. Does this drag grow with the wall's speed or with its square? Two calculations disagree, and the size of the gravitational waves depends on it.
+- **In the authors' words:** "produce a different terminal Lorentz factor" ... "To the best of our knowledge, the correct result is an open question so that we include both results in our implementation" [2404.19037](https://arxiv.org/abs/2404.19037) (2024), Gravitational Wave Spectrum.
+- **What would settle it:** A calculation that adds up soft emission correctly in the wall's changing background, agrees with a second method and explains the error in the other.
 - **Is it still open?** Later papers not checked yet.

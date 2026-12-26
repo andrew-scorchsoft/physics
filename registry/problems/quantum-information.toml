@@ -89,9 +89,11 @@ year = 2016
 cites = 431
 settled_by = "A statement about matter or curvature in higher dimensions shown to be equivalent to the inequality for tiny regions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1412.5472 maps the inequality for tiny regions to a statement about integrated null energy in the gravity dual. We found no local condition proved equivalent to it in higher dimensions."
+looked = "2026-12-26"
+latest = ["1412.5472", "1304.3398"]
+flag = "1412.5472 predates the source"
 
 [[problem]]
 id = "Q0108"

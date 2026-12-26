@@ -28,10 +28,11 @@ year = 2014
 cites = 174
 settled_by = "One model, with stated uncertainties, that fits the published pion data from several experiments at once, or proof that the data disagree."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "One model has been compared with several experiments, but the data do not fit together well: 2507.20539 finds MINERvA wants minimal nuclear effects and MicroBooNE maximal. 2604.20508 compares two models with T2K, MINERvA and MiniBooNE."
+looked = "2026-12-26"
 context_after = "state of the art microscopic approaches fail to describe"
+latest = ["2507.20539", "2604.20508"]
 
 [[problem]]
 id = "Q0313"
@@ -44,10 +45,11 @@ year = 2014
 cites = 174
 settled_by = "A single explanation that fits the energies and angles of the events and also agrees with later neutrino experiments."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "MicroBooNE excludes the single light sterile neutrino explanation (2512.07159), and 2610.17207 still calls the MiniBooNE excess unexplained while testing which dark-sector models survive. No single accepted explanation was found."
+looked = "2026-12-26"
 context = "the predictions based on the models of Refs are compatible with the MiniBooNE determination"
+latest = ["2512.07159", "2610.17207", "2609.26965"]
 
 [[problem]]
 id = "Q0314"

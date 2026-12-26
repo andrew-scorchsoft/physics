@@ -2,7 +2,7 @@
 
 # Quantum gravity
 
-63 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+68 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0007"></a>
 ### Q0007 · What kind of spacetime allows both a universal speed and a universal length?
@@ -379,22 +379,25 @@
 <a id="q0084"></a>
 ### Q0084 · What simple rules make wormholes harmless in quantum gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Wormholes joining separate universes seem to make their physics depend on each other. One view is that they only describe an average over separate worlds, each with ordinary independent physics. Which basic rules for adding up spacetimes guarantee this?
 - **In the authors' words:** "simple axioms (say, regarding spacetime wormholes) that would allow us to take a general non-factorizing path integral and to write it as a direct sum" [2310.02189](https://arxiv.org/abs/2310.02189) (2023), Future directions.
 - **What would settle it:** A short set of rules with a proof that any theory obeying them splits into independent sectors, and an example showing each rule is needed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.16113 gives necessary and sufficient positivity conditions for the path integral to be a statistical average, with toy models that meet the weaker set but fail. These constrain amplitudes; they are not simple rules for which spacetimes to sum. Looked on 2026-12-26.
+- **Later papers opened:** [2609.16113](https://arxiv.org/abs/2609.16113), [2607.01322](https://arxiv.org/abs/2607.01322), [2609.20697](https://arxiv.org/abs/2609.20697)
 
 <a id="q0104"></a>
 ### Q0104 · Can a shortcut through space ever beat light on the edge?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A theorem says that in Einstein's gravity with ordinary matter, no signal through the inside of a holographic space can beat one travelling along its edge. The dual theory needs this to keep cause before effect. Which other theories of gravity obey it?
 - **In the authors' words:** "the aforementioned requirement was satisfied in smooth dual geometries" ... "Extensions of the statement to other forms of gravitational dynamics are unknown" [1609.01287](https://arxiv.org/abs/1609.01287) (2016), Criteria for geometric duals.
 - **What would settle it:** A proof for a stated class of modified gravity theories, or a solution in which the inside route is faster.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1604.03944 gives a necessary and sufficient condition for perturbative corrections: a limit on how far light cones open along bulk null geodesics. It does not list which modified gravity theories satisfy it. Looked on 2026-12-26.
+- **Later papers opened:** [1604.03944](https://arxiv.org/abs/1604.03944), [2107.01219](https://arxiv.org/abs/2107.01219)
+- **Note from the check:** 1604.03944 predates the source.
 
 <a id="q0120"></a>
 ### Q0120 · Is there a complete example of holography for a universe like ours?
@@ -430,13 +433,14 @@
 <a id="q0183"></a>
 ### Q0183 · Must gravity always be the weakest force?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The weak gravity conjecture says that any electric-type force coupled to gravity must include a particle on which the force beats gravity. It holds in every string example checked. Can it be proved from basic principles such as causality, or from black holes?
 - **In the authors' words:** "there are some subtleties and potential loopholes in these arguments and a rigorous proof is still an open question" [2107.00087](https://arxiv.org/abs/2107.00087) (2021), The Weak Gravity Conjecture and beyond.
 - **What would settle it:** A proof from stated principles without loopholes, or a consistent theory of gravity that breaks the rule.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Proved for perturbative bosonic strings in six or more dimensions (2401.14449). 2607.12020 closes a possible loophole. No proof from general principles, and the superstring version is still announced as forthcoming in 2605.03525. Looked on 2026-12-26.
 - **Also named in:** [hep-th/0601001](https://arxiv.org/abs/hep-th/0601001)
+- **Later papers opened:** [2401.14449](https://arxiv.org/abs/2401.14449), [2607.12020](https://arxiv.org/abs/2607.12020), [2605.03525](https://arxiv.org/abs/2605.03525)
 
 <a id="q0191"></a>
 ### Q0191 · Can a theory of quantum gravity have a dial that nothing sets?
@@ -532,12 +536,14 @@
 <a id="q0319"></a>
 ### Q0319 · What exact limit does quantum gravity put on axions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** The weak gravity conjecture limits how weakly an axion can interact, given the size of the tunnelling effects that act on it. The limit contains a number of about one whose exact value is disputed, and results for cosmology hinge on it. What is that number?
 - **In the authors' words:** "The precise version of the axion Weak Gravity Conjecture is also an open question: the conjecture implies a bound" [2203.08026](https://arxiv.org/abs/2203.08026) (2022), Axions in quantum gravity.
 - **What would settle it:** A derivation from wormhole-like solutions of gravity with axion fields, checked against known string theory examples.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2605.05305 derives the bound with exact numerical constants by requiring positive inner products once axion wormholes are included. 2605.22912 checks that coefficient across string examples and finds a tighter one for supersymmetric instantons. Looked on 2026-12-26.
+- **Later papers opened:** [2605.05305](https://arxiv.org/abs/2605.05305), [2605.22912](https://arxiv.org/abs/2605.22912)
+- **Note from the check:** Recent preprints; derivation assumes multi-boundary wormholes are subleading.
 
 <a id="q0320"></a>
 ### Q0320 · Does every far edge of string theory's fields lie at an axion string's core?
@@ -679,4 +685,54 @@
 - **The question:** In three-dimensional gravity, corrections to a simple process form a series that grows without limit. Its growth points to an infinite set of strange geometries. Any complete theory must cancel this breakdown: how do heavy states such as black holes do it?
 - **In the authors' words:** "it is an open problem to specify the precise mechanism by which this is accomplished" ... "more concretely how this carves out the spectrum and CFT data of heavy states of holographic CFTs" [2302.12851](https://arxiv.org/abs/2302.12851) (2023), Introduction.
 - **What would settle it:** An explicit complete example in which the heavy states cancel the breakdown, with the pattern they must follow.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0526"></a>
+### Q0526 · Does fixing the volume of spacetime cure the vacuum energy problem?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Quantum theory suggests empty space should have a huge energy that would tear the universe apart. In unimodular gravity, where local volume is fixed, that energy seems to drop out. Is the problem truly solved there, or only moved into a starting condition?
+- **In the authors' words:** "the old CC problem remains present in UG as well" ... "the discussion on this topic is not settled and a consensus has not been reached" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Introduction.
+- **What would settle it:** A calculation of how quantum corrections shift the observed dark energy in this theory, with every assumption stated, that both sides can check.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0527"></a>
+### Q0527 · Could a quantum jolt in dark energy save a tiny universe from collapse?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In one version of gravity, dark energy and the total volume of spacetime cannot both be sharp, much as position and speed cannot in quantum theory. In a tiny universe the jitter in dark energy is huge. Could it make the universe grow large?
+- **In the authors' words:** "it renders small universes inconsistent" ... "It would be interesting to see whether such a small universe, that would quickly collapse in the ordinary GR setting, could grow large due to such fluctuation" [2301.01662](https://arxiv.org/abs/2301.01662) (2023), Quantum fluctuations.
+- **What would settle it:** A quantum calculation of a small closed universe in this theory that gives the odds of growing instead of collapsing.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0541"></a>
+### Q0541 · What are the extra moving parts in twisted-space gravity?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When gravity is described by the twisting of space and then modified, the maths shows more independent motions than Einstein's theory has. What are they, how many are there, and why do they vanish around simple universes?
+- **In the authors' words:** "It is very interesting to study the degrees of freedom in" ... "the precise meaning of the extra degrees of freedom is an open question in the field" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The Einstein-Hilbert Action -- Nonlinear Extensions.
+- **What would settle it:** An agreed count of the independent motions on any background, with a physical meaning for each and a check that none grows out of control.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0542"></a>
+### Q0542 · Is there any healthy twisted-space theory that is truly new?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Gravity can be written using twisting instead of curving. Changed versions tend to be unstable, or turn out to be ordinary curved-space theories in disguise. Is there one that is both healthy and different?
+- **In the authors' words:** "are there any consistent teleparallel modified gravity models that do not have a metric equivalent?" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Modified Gravity.
+- **What would settle it:** An example shown to have no unstable or strongly coupled motions and no curved-space version, or a theorem that none exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0543"></a>
+### Q0543 · What counts as a singularity if gravity is twisting and not curving?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In Einstein's theory, a singularity is where the paths of falling objects come to a sudden end. In theories built on twisting, the right paths and the right measures of trouble are not agreed. How should a singularity be defined there, and must they still form?
+- **In the authors' words:** "it is not clear whether the Hawking-Penrose theorem would be the same" ... "it is still open as to how a singularity in the context of TG can be defined" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), The H_0.
+- **What would settle it:** A definition that does not depend on the choice of frame, followed by a theorem saying when singularities must form.
 - **Is it still open?** Later papers not checked yet.

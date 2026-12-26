@@ -17,22 +17,24 @@
 <a id="q0312"></a>
 ### Q0312 · Why do neutrino collisions with nuclei make a surprising number of pions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** When neutrinos hit nuclei they often knock out light particles called pions. Theory predicted fewer than the MiniBooNE experiment counted, and no single model has easily matched all experiments. What is missing: the first collision, or what happens to the pion on its way out of the nucleus?
 - **In the authors' words:** "significant discrepancies between data and theoretical predictions exist and have not yet been understood" ... "state of the art microscopic approaches fail to describe" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), Concluding remarks.
 - **What would settle it:** One model, with stated uncertainties, that fits the published pion data from several experiments at once, or proof that the data disagree.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** One model has been compared with several experiments, but the data do not fit together well: 2507.20539 finds MINERvA wants minimal nuclear effects and MicroBooNE maximal. 2604.20508 compares two models with T2K, MINERvA and MiniBooNE. Looked on 2026-12-26.
+- **Later papers opened:** [2507.20539](https://arxiv.org/abs/2507.20539), [2604.20508](https://arxiv.org/abs/2604.20508)
 
 <a id="q0313"></a>
 ### Q0313 · What made the extra electron-like flashes in the MiniBooNE neutrino experiment?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** MiniBooNE recorded more low-energy events that look like electrons than expected. One suspect was single flashes of light made when neutrinos bounce off nuclei, but calculations say there are too few. What else explains the excess: an underestimated background, or new particles?
 - **In the authors' words:** "the predictions based on the models of Refs are compatible with the MiniBooNE determination" ... "observed at MiniBooNE, which remains an open question" [1403.2673](https://arxiv.org/abs/1403.2673) (2014), NC photon emission.
 - **What would settle it:** A single explanation that fits the energies and angles of the events and also agrees with later neutrino experiments.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** MicroBooNE excludes the single light sterile neutrino explanation (2512.07159), and 2610.17207 still calls the MiniBooNE excess unexplained while testing which dark-sector models survive. No single accepted explanation was found. Looked on 2026-12-26.
+- **Later papers opened:** [2512.07159](https://arxiv.org/abs/2512.07159), [2610.17207](https://arxiv.org/abs/2610.17207), [2609.26965](https://arxiv.org/abs/2609.26965)
 
 <a id="q0314"></a>
 ### Q0314 · Do two neutrino experiments at different energies agree about how neutrinos hit nuclei?

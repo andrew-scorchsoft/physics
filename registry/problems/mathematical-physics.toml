@@ -128,10 +128,12 @@ year = 2023
 cites = 64
 settled_by = "A summation rule derived from the eleven-dimensional theory that reproduces the logarithms already known from the dual quantum theory."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2606.01167 gives a prescription for summing the tower on AdS4 x S7 that reproduces the known logarithm for the free energy. It covers that background, not black hole entropy generally, and parts are checked only in examples."
+looked = "2026-12-26"
 context_after = "what can be learned from the bootstrap constraints"
+latest = ["2606.01167"]
+flag = "Overlaps Q0078"
 
 [[problem]]
 id = "Q0079"
@@ -206,9 +208,10 @@ year = 2021
 cites = 53
 settled_by = "An explicit set of coordinates in which the states factorise, shown to reproduce a known correlation function."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.21843 finds a separated-variables form for some N=4 three-point functions at finite coupling, and 2603.26617 does so for the scalar sector. Neither abstract claims a full set of separated coordinates for all states."
+looked = "2026-12-26"
+latest = ["2611.21843", "2603.26617", "2507.00110"]
 
 [[problem]]
 id = "Q0111"
@@ -314,9 +317,11 @@ year = 2023
 cites = 99
 settled_by = "A proof of an upper limit on the lowest eigenvalue in a given dimension, or a sequence of spaces that breaks every limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2612.27348 (December 2026 letter, 20 authors) announces a Lean-checked proof that closed seven-dimensional Einstein spaces of fixed positive curvature can be arbitrarily small, so the lowest eigenvalue is unbounded. The readable proof is still to come. They expect Sasaki-Einstein spaces to stay bounded."
+looked = "2026-12-26"
+latest = ["2612.27348"]
+flag = "Recent preprint; shown in seven dimensions, not in every dimension"
 
 [[problem]]
 id = "Q0179"
@@ -344,9 +349,10 @@ year = 2022
 cites = 314
 settled_by = "A proof of finiteness with a bound on the Hodge numbers, or an infinite family of different shapes."
 also = ["hep-th/0509212"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Elliptic Calabi-Yau threefolds are proved to form a bounded family in 2112.01352, so that large class is finite up to deformation. We found no proof or infinite family for the general case."
+looked = "2026-12-26"
+latest = ["2112.01352", "1706.01268"]
 
 [[problem]]
 id = "Q0198"
@@ -517,9 +523,11 @@ year = 2011
 cites = 43
 settled_by = "A mathematical proof that the limit exists in four dimensions, has the expected properties, and keeps a gap between empty space and the lightest particle."
 also = ["2601.07165"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Claimed constructions such as 2506.00284 are not accepted as far as we could find. 2612.00849 proves a gap only for SU(2) on a lattice with two compact directions at weak coupling. No accepted four-dimensional limit."
+looked = "2026-12-26"
+latest = ["2506.00284", "2612.00849"]
+flag = "Clay Millennium problem"
 
 [[problem]]
 id = "Q0386"

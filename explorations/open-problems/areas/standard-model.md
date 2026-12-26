@@ -2,7 +2,7 @@
 
 # Gaps in the Standard Model
 
-31 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+32 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0140"></a>
 ### Q0140 · What formula fixes how matter particles are normalised in string theory?
@@ -314,4 +314,14 @@
 - **The question:** With enough kinds of light quark, the strong force would no longer trap them and would look the same at all scales. The smallest such number is disputed between simulations. Can general consistency rules give a firm limit?
 - **In the authors' words:** "Finding better bootstrap constraints on the QCD conformal window is an interesting open problem" [1805.04405](https://arxiv.org/abs/1805.04405) (2018), Theories with 3d N.
 - **What would settle it:** A rigorous lower limit on the number of quark types from consistency of the scale-free theory that is close to the lattice estimates.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0618"></a>
+### Q0618 · Can tests of electron and neutron roundness expose hidden quark-changing forces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A force that turns top quarks into charm quarks could explain why matter won over antimatter. Simple estimates say precise tests of how round the electron and neutron are would miss it. Is there a stronger, overlooked effect?
+- **In the authors' words:** "which renders EDM limits irrelevant" ... "It would be interesting to study if there are more efficient paths to EDMs for CPV flavor-changing neutral currents" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Avoiding EDM constraints.
+- **What would settle it:** A full list of the leading quantum effects linking such forces to these tests, with their sizes compared with present limits.
 - **Is it still open?** Later papers not checked yet.

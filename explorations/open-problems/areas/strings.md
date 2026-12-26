@@ -2,7 +2,7 @@
 
 # String theory and supergravity
 
-68 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+69 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0038"></a>
 ### Q0038 · Do point-like branes stick together with exactly zero binding energy?
@@ -695,4 +695,14 @@
 - **The question:** Wrapped branes cause tiny quantum corrections to the space of possible string universes. Those from ordinary D-branes are fully understood. The even smaller ones from another type, the NS5-brane, are known only in the simplest approximation: what is the full answer?
 - **In the authors' words:** "are poorly understood, beyond linear order around the D-instanton corrected twistor space" [2311.17638](https://arxiv.org/abs/2311.17638) (2023), Five-brane instanton corrections and dual partition functions.
 - **What would settle it:** An exact description of the corrected space that includes these branes and respects all known string symmetries.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0530"></a>
+### Q0530 · Can string theory supply the ingredients of a new vacuum energy cure?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One proposal for taming vacuum energy needs an extra dimension sliced in a special way and a set of particles whose effects nearly cancel. String theories without supersymmetry have similar cancellations. Can one give both at once?
+- **In the authors' words:** "Whether a more fundamental construction can simultaneously account for the projectable geometry and the required spectral cancellations is an interesting question" [2608.12460](https://arxiv.org/abs/2608.12460) (2026), Discussion.
+- **What would settle it:** An explicit string construction with both features, or an argument that they cannot occur together.
 - **Is it still open?** Later papers not checked yet.

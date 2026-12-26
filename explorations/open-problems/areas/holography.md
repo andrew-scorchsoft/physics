@@ -2,7 +2,7 @@
 
 # Holography
 
-62 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+66 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0012"></a>
 ### Q0012 · Why does gravity pick out surfaces of extreme entropy?
@@ -51,12 +51,13 @@
 <a id="q0078"></a>
 ### Q0078 · Can a four-dimensional calculation really capture an eleven-dimensional quantum correction?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A known quantum correction in M-theory comes, in eleven dimensions, from a single 'ghost' field, a bookkeeping device needed for consistency. Redoing it in four dimensions needs infinitely many fields and their ghosts. Does this give the same answer, and why should it be trusted?
 - **In the authors' words:** "repeat our 4d KK supergravity analysis to account for the contribution of these 'KK ghosts' to the coefficient of the" ... "it is still unclear to us why such an analysis is justified" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), Outlook.
 - **What would settle it:** A complete four-dimensional sum including ghosts that gives the known coefficient, with a proof that the two orders of calculation agree.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2606.01167 sums the full Kaluza-Klein tower in four-dimensional language and recovers the known quarter log N, from a two-form ghost mode. It verifies part of its regularisation in examples and says it has no general proof. Looked on 2026-12-26.
+- **Later papers opened:** [2606.01167](https://arxiv.org/abs/2606.01167)
 
 <a id="q0081"></a>
 ### Q0081 · Can a theory on the edge of flat space produce graviton scattering by itself?
@@ -122,13 +123,15 @@
 <a id="q0088"></a>
 ### Q0088 · Can the exact solution for particle energies also give their interactions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In the theory N=4 super Yang-Mills with many colours, a set of equations called the quantum spectral curve gives the energy of every state at any coupling strength. The other basic data describe how three states interact. Can the same equations give those too?
 - **In the authors' words:** "A longstanding open problem is to find out whether the QSC can provide a new approach to computing 3-point structure constants in" [1911.13065](https://arxiv.org/abs/1911.13065) (2019), From the QSC to correlators: example.
 - **What would settle it:** A formula in terms of the spectral curve's functions that matches known three-state interactions at weak and strong coupling.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.21843 writes structure constants using only quantum spectral curve data and matches weak and strong coupling, for two protected operators and one Konishi-type state. It rests on a conjectured formula. Cases with two or three unprotected operators remain. Looked on 2026-12-26.
 - **Also named in:** [2103.15800](https://arxiv.org/abs/2103.15800)
+- **Later papers opened:** [2611.21843](https://arxiv.org/abs/2611.21843), [2504.07922](https://arxiv.org/abs/2504.07922), [2611.41892](https://arxiv.org/abs/2611.41892)
+- **Note from the check:** Preprint from November 2026.
 
 <a id="q0089"></a>
 ### Q0089 · Can one formula tell how a state's energy changes as the coupling changes?
@@ -223,13 +226,14 @@
 <a id="q0114"></a>
 ### Q0114 · Can one celestial theory handle both spins of graviton at once?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Gravitons come in left- and right-handed kinds. In celestial holography each kind alone gives a neat infinite symmetry algebra, called w(1+infinity). Nobody has fitted both into one consistent theory, although real gravity contains both. Can it be done?
 - **In the authors' words:** "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously" ... "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory" [2302.06661](https://arxiv.org/abs/2302.06661) (2023), Introduction.
 - **What would settle it:** One consistent algebra or set of product rules containing both kinds, matched to a scattering process that uses both.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.12854 builds a closed mixed-helicity algebra for gravity when one helicity is restricted to the wedge sector, using a shadow charge. Its abstract notes known difficulties in combining both sectors, and claims no unrestricted algebra. Looked on 2026-12-26.
 - **Also named in:** [2606.24285](https://arxiv.org/abs/2606.24285)
+- **Later papers opened:** [2604.12854](https://arxiv.org/abs/2604.12854)
 
 <a id="q0117"></a>
 ### Q0117 · What does a famous strong-weak swap mean for gluon scattering?
@@ -357,13 +361,14 @@
 <a id="q0149"></a>
 ### Q0149 · Can a quantum theory have a few light operators and a huge gap above?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A universe with extra dimensions far smaller than its own curvature would be described by a boundary quantum theory with very few simple operators and then an arbitrarily large gap. No such boundary theory is known. Can one exist?
 - **In the authors' words:** "would imply a parametrically large gap in conformal dimensions between a few low-lying operators and an infinite number of others and it is unclear if CFT's with such properties can exist" [2311.12105](https://arxiv.org/abs/2311.12105) (2023), Introduction.
 - **What would settle it:** An explicit family of such theories with a gap that grows without limit, or a proof that the gap is bounded.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.27348 gives AdS4 gravity solutions with an unbounded spin-two gap, which is the gravity side. No explicit boundary theory was found. 2509.25313 argues such theories conflict with holography, and 2612.24438 disputes a related no-go, so it stays contested. Looked on 2026-12-26.
 - **Also named in:** [2305.01722](https://arxiv.org/abs/2305.01722)
+- **Later papers opened:** [2612.27348](https://arxiv.org/abs/2612.27348), [2509.25313](https://arxiv.org/abs/2509.25313), [2512.11031](https://arxiv.org/abs/2512.11031), [2612.24438](https://arxiv.org/abs/2612.24438)
 
 <a id="q0155"></a>
 ### Q0155 · Which string theory matches many identical copies of any topological theory?
@@ -449,12 +454,14 @@
 <a id="q0228"></a>
 ### Q0228 · Why does chaos appear at energies too low for a large black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Some quantum theories have an equivalent description as gravity in a box-like universe. Small, unstable black holes in that universe imply that the quantum theory has chaotic states at fairly low energies. What in the quantum theory itself makes those states chaotic?
 - **In the authors' words:** "The existence of chaotic sectors in CFTs for conformal dimensions in the small, unstable black hole range, well below the threshold for large black holes, is mysterious from the CFT point of view" [2601.22077](https://arxiv.org/abs/2601.22077) (2026), Introduction.
 - **What would settle it:** A derivation from the quantum theory alone, or numerical evidence of random-matrix statistics among operators in that energy range.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.23141 finds random-matrix-like level repulsion among near-BPS states at small N in deformations of Sym^N(T^4). It fades towards Poisson as N grows. No derivation for small-black-hole energies in a large-N holographic theory was found. Looked on 2026-12-26.
+- **Later papers opened:** [2612.23141](https://arxiv.org/abs/2612.23141)
+- **Note from the check:** Preprint from December 2026.
 
 <a id="q0229"></a>
 ### Q0229 · How long does a spread-out cloud take to form a small black hole?
@@ -635,4 +642,44 @@
 - **The question:** In the best-understood holographic theory, two averaged quantities can be calculated exactly. The first is known completely, including tiny effects of strings and branes. For the second, only part of the expansion for many colours is understood: what is the whole of it?
 - **In the authors' words:** "Another important open problem is understanding the complete large" ... "non-holomorphic Eisenstein series, we believe that" [2405.10204](https://arxiv.org/abs/2405.10204) (2024), Conclusions.
 - **What would settle it:** A complete expansion with all exponentially small terms that respects the strong-weak symmetry and matches exact values for few colours.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0578"></a>
+### Q0578 · What do the hidden 'skipped' points in a hot quantum system mean?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In theories with a gravity twin, special values exist where the system's response has no single answer. For energy flow, such points reveal how fast chaos spreads. What do the same points tell us for every other quantity?
+- **In the authors' words:** "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density" ... "This is an interesting and important open question" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Pole-skipping and the complex plane.
+- **What would settle it:** A derivation that links the points for charge, momentum or matter fields to something measurable, or an example showing that no such link exists.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0579"></a>
+### Q0579 · Why do two different kinds of spreading hit the same speed limit?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In a gravity model of a crystal at low temperature, the crystal's own shifts and its heat spread out at rates tied to chaos by exactly the same number. Is that an accident of the model, or a general rule for strongly interacting matter?
+- **In the authors' words:** "which is the same value as the thermal diffusion in the EXB case" ... "It would be interesting to understand if this is just a coincidence or there is some deeper physics behind" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Bounds on thermal and crystal diffusion.
+- **What would settle it:** A proof that any system with the same low-temperature geometry gives this number, or a variation of the model in which the two numbers differ.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0580"></a>
+### Q0580 · Can a gravity model fully explain the odd behaviour of strange metals?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some metals, including high-temperature superconductors, have an electrical resistance and a response to magnetic fields that change with temperature in unusual ways. Gravity models copy this only if the charges are too few to bend the extra-dimensional space. Does the match survive when they do bend it?
+- **In the authors' words:** "The realisation of strange metal scalings using holography beyond the probe approximation is still an open question" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), The scalings of strange metals.
+- **What would settle it:** A full black hole solution, including the charges' own gravity, that gives these temperature laws together, or a proof that none can.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0581"></a>
+### Q0581 · Why do so many superconductors obey one simple rule, called Homes' law?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?
+- **In the authors' words:** "There is an interesting open problem regarding holographic superconductors" ... "In high-temperature superconductors and some conventional superconductors, there is a universal property called" [2101.01892](https://arxiv.org/abs/2101.01892) (2021), Superconductivity.
+- **What would settle it:** A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why.
 - **Is it still open?** Later papers not checked yet.

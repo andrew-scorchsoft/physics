@@ -86,12 +86,14 @@
 <a id="q0077"></a>
 ### Q0077 · How do you add up infinitely many particles' effects on a black hole's entropy?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Small corrections to black hole entropy contain a logarithm that any full theory must get right. In M-theory every one of an infinite set of particles contributes, and the plain sum is infinite. Is there a justified rule for giving it a finite value?
 - **In the authors' words:** "We do not know of a rigorous way to regularize the infinite sums on the right-hand side" ... "what can be learned from the bootstrap constraints" [2312.08909](https://arxiv.org/abs/2312.08909) (2023), text.
 - **What would settle it:** A summation rule derived from the eleven-dimensional theory that reproduces the logarithms already known from the dual quantum theory.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2606.01167 gives a prescription for summing the tower on AdS4 x S7 that reproduces the known logarithm for the free energy. It covers that background, not black hole entropy generally, and parts are checked only in examples. Looked on 2026-12-26.
+- **Later papers opened:** [2606.01167](https://arxiv.org/abs/2606.01167)
+- **Note from the check:** Overlaps Q0078.
 
 <a id="q0079"></a>
 ### Q0079 · What exactly is being minimised when holographic charges are found without solving the equations?
@@ -136,12 +138,13 @@
 <a id="q0092"></a>
 ### Q0092 · Can N=4 theory's quantum states be split into independent one-variable pieces?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Many solvable systems become simple in special coordinates, where a complicated wave function becomes a product of one-variable functions. The hydrogen atom is an example. Do such coordinates exist for N=4 super Yang-Mills at any coupling, and what are they?
 - **In the authors' words:** "the basis realising the separation of variables (SoV) remains unknown in" [2103.15800](https://arxiv.org/abs/2103.15800) (2021), Abstract or front matter.
 - **What would settle it:** An explicit set of coordinates in which the states factorise, shown to reproduce a known correlation function.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2611.21843 finds a separated-variables form for some N=4 three-point functions at finite coupling, and 2603.26617 does so for the scalar sector. Neither abstract claims a full set of separated coordinates for all states. Looked on 2026-12-26.
+- **Later papers opened:** [2611.21843](https://arxiv.org/abs/2611.21843), [2603.26617](https://arxiv.org/abs/2603.26617), [2507.00110](https://arxiv.org/abs/2507.00110)
 
 <a id="q0111"></a>
 ### Q0111 · Does Einstein's theory force the distant past and distant future to match up?
@@ -206,12 +209,14 @@
 <a id="q0174"></a>
 ### Q0174 · Can a curved shape ring at any pitch while its curvature stays fixed?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** Every closed shape has a lowest note, set by an equation like the one for a drum. For the special shapes called Einstein spaces with fixed positive curvature, no family is known whose lowest note rises without limit. Is there a ceiling in each dimension? If not, string theory could hide its extra dimensions far better.
 - **In the authors' words:** "we do not know of positively curved Einstein geometries for which the first eigenvalue of the (generalised) Laplace operator can be tuned arbitrarily high" [2305.01722](https://arxiv.org/abs/2305.01722) (2023), Ads with scale separation from supergravity/strings?.
 - **What would settle it:** A proof of an upper limit on the lowest eigenvalue in a given dimension, or a sequence of spaces that breaks every limit.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.27348 (December 2026 letter, 20 authors) announces a Lean-checked proof that closed seven-dimensional Einstein spaces of fixed positive curvature can be arbitrarily small, so the lowest eigenvalue is unbounded. The readable proof is still to come. They expect Sasaki-Einstein spaces to stay bounded. Looked on 2026-12-26.
+- **Later papers opened:** [2612.27348](https://arxiv.org/abs/2612.27348)
+- **Note from the check:** Recent preprint; shown in seven dimensions, not in every dimension.
 
 <a id="q0179"></a>
 ### Q0179 · How do spinning shapes combine in high dimensions?
@@ -226,13 +231,14 @@
 <a id="q0189"></a>
 ### Q0189 · Is the number of possible shapes for string theory's hidden dimensions finite?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Many string models curl up six extra dimensions into a Calabi-Yau threefold. Huge lists exist, and their measures of complexity, the Hodge numbers, stop at around 500. Is the number of such shapes, up to smooth deformation, finite?
 - **In the authors' words:** "it is unclear whether the number of Calabi--Yau threefolds is even finite" [2212.06187](https://arxiv.org/abs/2212.06187) (2022), Examples of Calabai--Yau manifolds.
 - **What would settle it:** A proof of finiteness with a bound on the Hodge numbers, or an infinite family of different shapes.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Elliptic Calabi-Yau threefolds are proved to form a bounded family in 2112.01352, so that large class is finite up to deformation. We found no proof or infinite family for the general case. Looked on 2026-12-26.
 - **Also named in:** [hep-th/0509212](https://arxiv.org/abs/hep-th/0509212)
+- **Later papers opened:** [2112.01352](https://arxiv.org/abs/2112.01352), [1706.01268](https://arxiv.org/abs/1706.01268)
 
 <a id="q0198"></a>
 ### Q0198 · Are there only finitely many isolated, exactly balanced string vacua of one kind?
@@ -337,13 +343,15 @@
 <a id="q0325"></a>
 ### Q0325 · Can it be proved that the grid version of the strong force is real?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Computer studies of the strong force replace smooth space and time with a grid, then shrink the spacing. The results match experiment, but nobody has proved that a well-defined limit exists or that it is the true theory. This lies at the heart of a million-dollar maths prize on forces of this kind.
 - **In the authors' words:** "It is an open theoretical question to prove that the continuum limit of a lattice field theory exists" [1112.4515](https://arxiv.org/abs/1112.4515) (2011), The lattice results..
 - **What would settle it:** A mathematical proof that the limit exists in four dimensions, has the expected properties, and keeps a gap between empty space and the lightest particle.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Claimed constructions such as 2506.00284 are not accepted as far as we could find. 2612.00849 proves a gap only for SU(2) on a lattice with two compact directions at weak coupling. No accepted four-dimensional limit. Looked on 2026-12-26.
 - **Also named in:** [2601.07165](https://arxiv.org/abs/2601.07165)
+- **Later papers opened:** [2506.00284](https://arxiv.org/abs/2506.00284), [2612.00849](https://arxiv.org/abs/2612.00849)
+- **Note from the check:** Clay Millennium problem.
 
 <a id="q0386"></a>
 ### Q0386 · What are all the possible particles under gravity's full symmetry group?

@@ -2,7 +2,7 @@
 
 # Quantum field theory
 
-51 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+52 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0036"></a>
 ### Q0036 · Is there truly no space of states for gravitational scattering?
@@ -521,4 +521,14 @@
 - **The question:** In some theories, massless ingredients produce a massive particle, an effect invisible in the usual step-by-step series. An idea called resurgence says that the way the series diverges encodes the missing mass. Is this true for a simple two-dimensional cousin of the strong force?
 - **In the authors' words:** "We conjecture that the mass gap is a resurgent function, at least in the small" [1210.2423](https://arxiv.org/abs/1210.2423) (2012), Conclusion: Towards a non-perturbative continuum  definition of QFT.
 - **What would settle it:** An exact or high-order calculation that rebuilds the mass from the series on a small circle, then without the circle.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0546"></a>
+### Q0546 · Does relabelling the fields change the physics when spacetime is curved?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In flat space it is proved that rewriting a theory in new variables leaves every collision result unchanged. Theories of modified gravity rely on the same trick in curved space, where even the idea of a collision is harder to define. Does the result still hold?
+- **In the authors' words:** "both frames should be equivalent at least where the field re-definition is well defined" ... "there is no proof that field re-definitions leave the S-matrix invariant in curved spacetimes" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Small-scale Effects in f() Theories.
+- **What would settle it:** A theorem for a stated class of curved spacetimes, or a clear example in which a measurable prediction changes.
 - **Is it still open?** Later papers not checked yet.

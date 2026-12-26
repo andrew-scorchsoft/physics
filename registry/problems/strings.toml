@@ -1062,3 +1062,18 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0530"
+title = "Can string theory supply the ingredients of a new vacuum energy cure?"
+question = "One proposal for taming vacuum energy needs an extra dimension sliced in a special way and a set of particles whose effects nearly cancel. String theories without supersymmetry have similar cancellations. Can one give both at once?"
+quote = "Whether a more fundamental construction can simultaneously account for the projectable geometry and the required spectral cancellations is an interesting question"
+paper = "2608.12460"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "An explicit string construction with both features, or an argument that they cannot occur together."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

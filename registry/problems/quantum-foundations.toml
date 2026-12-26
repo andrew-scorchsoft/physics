@@ -12,9 +12,10 @@ year = 2005
 cites = 79
 settled_by = "A condition on quantum histories that all of relativistic quantum theory obeys, that rules out stronger correlations, and that gives a workable growth law."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2603.25503 tests three ways of writing quantum Bell causality for growing causal sets. The two natural ones force the operators to commute, and a third gives only partial constraints. No condition that all relativistic quantum theory obeys was found."
+looked = "2026-12-26"
+latest = ["2603.25503"]
 
 [[problem]]
 id = "Q0300"
@@ -43,9 +44,10 @@ year = 2012
 cites = 1080
 settled_by = "A derivation whose assumptions are all listed and agreed not to contain the rule, or a proof that some extra assumption is always needed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Many derivations exist, all contested. 2603.06211 argues that additivity is an indispensable assumption in five major derivations, including the many-worlds one. No agreed assumption-free derivation was found."
+looked = "2026-12-26"
+latest = ["2603.06211", "2504.06495", "1405.7907"]
 
 [[problem]]
 id = "Q0307"
@@ -58,9 +60,10 @@ year = 2012
 cites = 1080
 settled_by = "A derivation that predicts the noise's strength and spectrum, compared with existing limits from X-ray and cold-atom experiments."
 also = ["1706.05677"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.29374 constructs candidate noise correlators from trace dynamics that avoid present limits, but says itself that it is conditional and not a parameter-free derivation. No derivation from known physics was found."
+looked = "2026-12-26"
+latest = ["2605.29374", "2610.10569"]
 
 [[problem]]
 id = "Q0308"
@@ -73,9 +76,10 @@ year = 2012
 cites = 1080
 settled_by = "A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found."
+looked = "2026-12-26"
+latest = ["2507.06954", "2610.10980", "2012.02627", "2506.07959"]
 
 [[problem]]
 id = "Q0309"
@@ -108,3 +112,19 @@ state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
 context = "All of the cited anomalies involve weak interactions"
+
+[[problem]]
+id = "Q0608"
+title = "How did the early universe pick one pattern out of all quantum possibilities?"
+question = "The seeds of galaxies are thought to be quantum jitters, which describe every possible pattern at once. Yet we see one sky, and there was no observer or laboratory then. What turned possibilities into one actual pattern?"
+quote = "How a single outcome is produced still continues to be an open question, that in cosmology takes the name of"
+paper = "1605.01615"
+where = "The issue of the quantum to classical transition for inflationary perturbations"
+year = 2016
+cites = 449
+settled_by = "A consistent account that gives one outcome in an expanding universe and predicts a difference in the sky, or a proof that the rival accounts can never be told apart."
+also = ["2308.01383"]
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "CMB maps bring information about a measurement that had to take place in the early Universe"

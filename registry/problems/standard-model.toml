@@ -478,3 +478,19 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0618"
+title = "Can tests of electron and neutron roundness expose hidden quark-changing forces?"
+question = "A force that turns top quarks into charm quarks could explain why matter won over antimatter. Simple estimates say precise tests of how round the electron and neutron are would miss it. Is there a stronger, overlooked effect?"
+quote = "It would be interesting to study if there are more efficient paths to EDMs for CPV flavor-changing neutral currents"
+paper = "2508.09989"
+where = "Avoiding EDM constraints"
+year = 2025
+cites = 57
+settled_by = "A full list of the leading quantum effects linking such forces to these tests, with their sizes compared with present limits."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "which renders EDM limits irrelevant"
