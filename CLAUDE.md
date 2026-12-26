@@ -23,19 +23,17 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 
-<<<<<<< HEAD
 **Challenge the priority list**
 - `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
 - Don't score your own idea. A fresh agent does that, using the rubric and your spark. The format is in `explorations/thousand-directions/README.md`.
-=======
+
 **Before you call anything new**
 - Check whether someone got there first, every time. Search again once you have the final result, because it's rarely the claim you started with.
 - Search for the idea, not just our words for it: other names, other fields, the general theorem it might be a case of, and papers that cite the closest one. Include arXiv, GitHub and the last few weeks.
 - Open the closest papers and say exactly what they have and what we add. If one has it, credit it, mark ours KNOWN and move on.
 - Write "we found no earlier example", with what you searched and when. Never write "first", "new" or "novel" on its own.
->>>>>>> origin/main
 
 **Before you finish**
 - Edit `registry/*.toml`, not the pages built from it.

@@ -36,3 +36,4 @@ why = ""          # the evidence, not a feeling
 2. New ideas compete on equal terms with the first 1,000.
 3. Ideas and challenges get scored before each new wave of work, so the order can change every time.
 4. When work on an idea ends, set its `status` and write the `outcome`, including when it failed.
+5. Nothing scores above 3 for novelty until someone has searched and named the closest papers. Finished ideas also need a `prior_check`: what you searched for earlier work, and when.

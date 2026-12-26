@@ -51,6 +51,8 @@ def problems():
         for k in ("title", "claim", "why", "first", "kill", "closest"):
             if not i.get(k): bad.append(f'{i["id"]}: missing {k}')
         if "scores" in i and (len(i["scores"]) != len(CRIT) or any(x not in range(1, 6) for x in i["scores"])): bad.append(f'{i["id"]}: needs {len(CRIT)} scores from 1 to 5')
+        if "scores" in i and s(i, "novelty") > 3 and "unsearched" in i["closest"].lower(): bad.append(f'{i["id"]}: novelty above 3 needs a search, with the closest papers named')
+        if i.get("status") == "done" and "prior_check" not in i: bad.append(f'{i["id"]}: add prior_check, saying what you searched for earlier work and when')
         if "spotted_in" in i and not i.get("spark"): bad.append(f'{i["id"]}: say what sparked it')
         if "scores" in i and "spotted_in" in i and i.get("scored_by", i.get("spotted_by")) == i.get("spotted_by"): bad.append(f'{i["id"]}: someone other than the proposer must score it')
         if "notes" in i and not (ROOT / i["notes"]).exists(): bad.append(f'{i["id"]}: missing {i["notes"]}')
@@ -95,6 +97,7 @@ def pages():
             if i.get("settled"): o.append("- **Capped at 40:** a scorer or a later search judged this already settled.")
             if "spotted_in" in i: o.append(f'- **Spotted in:** {i["spotted_in"]}. {i["spark"]}')
             for old, c in i["history"]: o.append(f'- **Score challenged on {c["date"]} by {c["by"]}:** {total({**i, "scores": old})} became {total({**i, "scores": c["scores"]})}. {c["why"]}')
+            if "prior_check" in i: o.append(f'- **Search for earlier work:** {i["prior_check"]}')
             if "outcome" in i: o.append(f'- **What happened:** {i["outcome"]}')
             if "notes" in i: o.append(f'- **Working notes:** [{i["notes"]}](../../../{i["notes"]})')
             o.append("")
