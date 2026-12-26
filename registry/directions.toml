@@ -88,7 +88,7 @@ notes = "explorations/sound-and-chaos"
 [[direction]]
 id = "D06"
 title = "Close the horizon area gap"
-status = "idea"
+status = "active"
 importance = 2
 tractable = 3
 checkable = 5
