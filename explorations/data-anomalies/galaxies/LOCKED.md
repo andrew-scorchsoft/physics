@@ -16,3 +16,5 @@ Half membership comes from a hash of an identifier with the salt `galaxies-20261
 | 8 | G8c | The random star speed of early-type galaxies, at fixed light, size, colour and dust, has a sky dipole | Dipole size; plates shuffled. Direction must also be within 60 degrees of the open one (RA 222, Dec -49) | 0.0058 dex against 0.0009, p = 0.0005 |
 
 What we expect before looking: 1, 2 and 3 are one cause, a redshift error in the older SDSS spectra that depends on galaxy type. 4 looks like bookkeeping in how distances were worked out. 5 to 8 probably have ordinary explanations. None looks like new physics.
+
+Power note added after the planted-signal runs, still before the hidden run: the S15 method is weak (it catches 0.4-strength fake wiggles only 16% of the time), so a hidden-half miss for claim 5 would mean little.

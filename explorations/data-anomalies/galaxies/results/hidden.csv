@@ -1,0 +1,10 @@
+id,dataset,question,n,statistic,p,note
+S15,SPARC,Strength of real wiggles relative to those the usual rule predicts (1 = equal),54,"+0.379, simulated +0.996 +- 0.093",0.000999,
+M6b,MaNGA,Receding minus approaching side (stars) against tilt,2304,r=-0.0848,0.0004998,
+M19,MaNGA+HI,"Radio speed minus old single-fibre redshift, against colour",585,"r=+0.172, bluest third -0.1+-1.0, reddest third +4.9+-1.4 km/s",0.0004998,
+M20,MaNGA+HI,"Radio speed minus new MaNGA star redshift, against colour",566,"r=+0.003, bluest third +2.7+-0.7, reddest third +2.4+-0.9 km/s",0.948,
+M17,MaNGA,New minus old redshift of the same galaxy against its mass,3868,mean +5.50 km/s r=+0.372,0.0004998,
+G8c,SDSS,Early-type leftover after also allowing for dust-map errors: sky dipole,97585,"dipole 0.0037 dex, shuffled 0.0009, toward RA 215 Dec -46",0.0004998,
+H1,ALFALFA x SDSS,Radio minus optical redshift of the same galaxy: against colour,2799,"r=+0.1799; mean +2.47; bluest fifth -0.34+-0.76, reddest fifth +7.63+-0.78 km/s",0.0004998,
+A4c,ALFALFA,Do near neighbours in space share line width at fixed hydrogen mass?,7091,"correlation +0.0488, shuffled +0.0037 +- 0.0147",0.004995,(corrected)
+C7,Cosmicflows-4,North minus south difference in that slope,3831,+0.40 +- 0.17,0.0165,(p by resampling groups)

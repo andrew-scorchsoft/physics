@@ -46,7 +46,7 @@ def one(job):
     try:
         r = RangeFile(url(rec, key), size, block=1 << 17)
         r.lazy = True                    # h5py holds a global lock, so download outside it
-        for _ in range(60):
+        for _ in range(200):
             try:
                 r.missing = None
                 r.seek(0)
@@ -55,6 +55,10 @@ def one(job):
                 g = choose(groups) or ([k for k in groups if 'Mixed' in k or 'PHM' in k or 'Pv2' in k] or groups)[0]
                 d = h[g]['posterior_samples']
                 n, dt, off = len(d), d.dtype, d.id.get_offset()
+                if off is None:
+                    # older files: compressed blocks of 4096 rows already in random order; one block will do
+                    j = (n // 4096 // 2) * 4096
+                    block = (d[j:min(j + 4096, n)][::3] if n > 8192 else d[:][:: max(1, n // 1200)])[:1200]
                 break
             except Exception:
                 if r.missing is None:
@@ -68,10 +72,7 @@ def one(job):
         if off is not None:
             s = np.frombuffer(r.rows(off, dt.itemsize, starts, k), dt)
         else:
-            # older files: compressed blocks of 4096 rows already in random order; one block will do
-            j = (n // 4096 // 2) * 4096
-            s = d[j:min(j + 4096, n)][::3] if n > 8192 else d[:][:: max(1, n // 1200)]
-            s = s[:1200]
+            s = block
         cols = {c: s[c].astype('f8' if 'time' in c else 'f4') for c in s.dtype.names if s.dtype[c].kind in 'fiu'}
         np.savez_compressed(path, __group__=g, __groups__=np.array(groups), __n__=n, __rec__=rec, **cols)
         print(name, g, n, r.nreq, round(r.nbytes / 1e6, 1), flush=True)
@@ -90,10 +91,10 @@ if not os.path.exists(path):
     h = h5py.File(r, 'r')
     d = h['events']
     n = len(d)
-    parts = []
-    for a in np.linspace(0, n - 5000, 200).astype(int):   # 1.0 million of 2.58 million rows
-        r.cache.clear()
-        parts.append(d[a:a + 5000])
+    off, dt = d.id.get_offset(), d.dtype
+    get = lambda a: np.frombuffer(r._get(off + int(a) * dt.itemsize, off + int(a + 5000) * dt.itemsize), dt)
+    with ThreadPoolExecutor(6) as ex:                      # 1.0 million of 2.58 million rows
+        parts = list(ex.map(get, np.linspace(0, n - 5000, 200).astype(int)))
     s = np.concatenate(parts)
     np.savez_compressed(path, __n__=n, __total_generated__=h.attrs['total_generated'],
                         __time__=h.attrs['total_analysis_time'], **{c: s[c] for c in s.dtype.names})
