@@ -819,10 +819,12 @@ year = 2008
 cites = 1530
 settled_by = "A proof that certain results on neutrino masses or lepton-number-breaking decays leave no room for any version, or an explicit version that escapes each one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1312.4447 and 1510.06305 show which lepton-number-breaking signals would rule out the high-energy versions. 2410.12180 gives a low-energy version that escapes. We found no test that kills every version."
+looked = "2026-12-26"
 context_after = "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways"
+latest = ["1312.4447", "1510.06305", "2410.12180"]
+flag = "High-energy case answered after the source"
 
 [[problem]]
 id = "Q0777"

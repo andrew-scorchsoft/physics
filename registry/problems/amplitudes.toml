@@ -604,12 +604,12 @@ year = 2022
 cites = 160
 settled_by = "A bootstrap calculation of pion collisions that includes the known high-energy laws and yields stronger low-energy limits."
 also = []
-state = "solved"
+state = "partly"
 state_note = "The gauge theory bootstrap feeds quark-level sum rules and high-energy form factors into pion collisions. Extra constraints shrink the solutions to a small set (2505.19332). It converges on solutions and does not prove strict limits."
 looked = "2026-12-26"
 context = "It would also be interesting to input hard scattering information into the S-matrix Bootstrap"
 latest = ["2309.12402", "2505.19332", "2611.38124"]
-flag = "Partly older than it looks: the same group has done this since 2023, so rigorous limits are the remaining gap"
+flag = "Close to solved: the method exists and shrinks the solutions, but strict limits are the remaining gap"
 
 [[problem]]
 id = "Q0430"
@@ -643,7 +643,7 @@ state = "open"
 state_note = "Searched positivity and large-N bootstrap work on photon couplings and composite Higgs counting rules. We found no proof or counterexample. 2612.41357 bounds the rho's magnetic coupling, which is a related question."
 looked = "2026-12-26"
 context = "for the question of whether the Higgs is composite or not"
-latest = ["2612.41357", "1703.10624", "2309.14079"]
+latest = ["2612.41357"]
 
 [[problem]]
 id = "Q0519"

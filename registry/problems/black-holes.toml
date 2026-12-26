@@ -791,10 +791,12 @@ year = 2021
 cites = 517
 settled_by = "Working out what matter source the solution needs and following a collapse in the full theory to see whether a singular centre appears."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Disputed. 1707.01119 reports that a collapsing thin shell of radiation makes the singular solution in one class of theories. 1803.00309 and 1804.08195 argue a smeared point mass forbids it. We found no paper that reconciles them."
+looked = "2026-12-26"
 context = "This implies that singular solutions exist in the theory"
+latest = ["1707.01119", "1803.00309", "1804.08195", "2307.07285"]
+flag = "Both sides (2017-18) are older than the source"
 
 [[problem]]
 id = "Q0547"
@@ -807,10 +809,12 @@ year = 2025
 cites = 9
 settled_by = "A construction of the full action for the general case, or a condition that shows which round-only equations can never come from one."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2603.06786 shows that the general round-only equations come from full, coordinate-independent theories in four or more dimensions, and writes out examples. The full theories include derivatives of the curvature."
+looked = "2026-12-26"
 context = "we demonstrated the existence of a covariant action that, after spherical reduction, yields the desired theory"
+latest = ["2603.06786", "2602.16773", "2608.17158", "2607.07790"]
+flag = "Answered by one 2026 paper; its use of derivative terms may not satisfy everyone"
 
 [[problem]]
 id = "Q0549"
@@ -823,9 +827,10 @@ year = 2011
 cites = 4769
 settled_by = "An exact solution of Einstein's equations in five dimensions with a negative vacuum energy, or a proof that none exists with the expected symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched higher-dimensional accelerating black holes and C-metrics. 0804.3839 has only a small-acceleration approximation, and 1005.2444 is a C-metric-like vacuum. We found no exact five-dimensional solution and no proof that none exists."
+looked = "2026-12-26"
+latest = ["1005.2444", "0804.3839"]
 
 [[problem]]
 id = "Q0568"
@@ -838,9 +843,11 @@ year = 2022
 cites = 111
 settled_by = "Simulations or a proof covering the full range of particle mass, attraction strength and black hole spin, showing where a burst happens, if anywhere."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2011.11646 finds clouds usually settle gently before bursting. 2611.15865 confirms this for most of about 300 cases but leaves small regions unresolved. 2012.03473 suggests bursts may be unavoidable for fast-moving clouds."
+looked = "2026-12-26"
+latest = ["2011.11646", "2611.15865", "2012.03473", "2503.10347"]
+flag = "2611.15865 is a recent preprint"
 
 [[problem]]
 id = "Q0586"
@@ -853,10 +860,11 @@ year = 2023
 cites = 222
 settled_by = "A calculation, not an assumption, of the evaporation rate after a large part of the mass has gone, combined with updated limits from gamma rays and the early universe."
 also = ["2306.03903"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Disputed. 2608.12139 argues the slowdown does not happen, 2610.18997 gives a conditional no-go, and 2604.06858 assumes a rate and works out consequences. We found no agreed calculation of the late rate."
+looked = "2026-12-26"
 context = "If the process of black hole evaporation is well established theoretically, its existence is not proven observationally"
+latest = ["2610.18997", "2608.12139", "2604.06858"]
 
 [[problem]]
 id = "Q0588"
@@ -869,10 +877,11 @@ year = 2023
 cites = 270
 settled_by = "A growth model that matches the observed numbers, masses and host galaxies of early black holes with one kind of seed, and shows that the other kinds fail."
 also = ["2511.12902"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Very active, with no single seed agreed. 2612.35148 says light seeds suffice, while other recent papers favour different routes. We found no model that shows the other seeds fail."
+looked = "2026-12-26"
 context = "this proposal is becoming increasingly challenged by the high mass and redshift of some SMBHs"
+latest = ["2612.35148", "2609.09274", "2612.13562"]
 
 [[problem]]
 id = "Q0651"

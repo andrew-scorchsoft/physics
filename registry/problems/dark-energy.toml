@@ -61,9 +61,11 @@ year = 2025
 cites = 633
 settled_by = "A stable theory with few free numbers that makes the switch and fits the public galaxy, supernova and early-universe data better than constant dark energy, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Several models give an apparent crossing without a sick field, such as 2607.28721. 2610.14354 rules out one class. None is agreed to be natural and clearly preferred by data."
+looked = "2026-12-26"
+latest = ["2607.28721", "2612.35494", "2612.17194", "2609.10133", "2610.14354"]
+flag = "Mostly recent preprints"
 
 [[problem]]
 id = "Q0521"
@@ -76,9 +78,10 @@ year = 2023
 cites = 367
 settled_by = "A theory in which matter or neutrinos trigger the burst, and which then fits early-universe and galaxy data with fewer free numbers than a hand-set burst."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2212.08098 uses dark matter as the trigger and 2305.08895 a second field. 2612.07982 finds the neutrino-triggered version is held to about one percent, too little to help. No trigger is confirmed."
+looked = "2026-12-26"
+latest = ["2212.08098", "2305.08895", "2612.07982"]
 
 [[problem]]
 id = "Q0522"
@@ -91,10 +94,11 @@ year = 2026
 cites = 0
 settled_by = "Solving the full ripple equations at early times to find a finite solution, or a proof that none exists."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched twisted-space (teleparallel) ripples at early times. 2403.13708 builds a code for one model, but its abstract does not derive finite starting ripples. We found no general solution or proof."
+looked = "2026-12-26"
 context_after = "It requires solving the full finite-wavelength system with consistent primordial data"
+latest = ["2612.35398", "2403.13708"]
 
 [[problem]]
 id = "Q0523"
@@ -107,9 +111,10 @@ year = 2016
 cites = 772
 settled_by = "A joint fit to public expansion and galaxy growth data that lets the flow run either way or change sign, with a check from heat and entropy arguments."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction."
+looked = "2026-12-26"
+latest = ["2506.18477", "2612.08161", "2612.13793"]
 
 [[problem]]
 id = "Q0524"
@@ -122,9 +127,11 @@ year = 2017
 cites = 553
 settled_by = "A general map of where these equations settle for any linked energy curve, showing whether any end state keeps matter and dark energy in balance."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "0910.1934 and 1702.04720 map the end states for some linked fields and find little or no help with the balance. We found no general map for every energy curve."
+looked = "2026-12-26"
+latest = ["0910.1934", "1702.04720", "2101.04496"]
+flag = "0910.1934 and 1702.04720 are older than the source"
 
 [[problem]]
 id = "Q0525"
@@ -137,10 +144,12 @@ year = 2016
 cites = 546
 settled_by = "A definition of the theory that allows quantum ripples, followed by a calculation of their size for comparison with early-universe data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "astro-ph/0611623 works out how this energy tilts the ripples, but it corrects the usual inflation ripples and does not treat jitter in the energy itself. We found no such calculation."
+looked = "2026-12-26"
 context = "It is assumed that HDE does not have density fluctuations"
+latest = ["astro-ph/0611623"]
+flag = "The partial answer is older than the source"
 
 [[problem]]
 id = "Q0528"
@@ -153,9 +162,10 @@ year = 2026
 cites = 0
 settled_by = "A calculation of all the terms in one explicit model with a treatment that respects relativity, showing what is left over."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.09813 only estimates sizes. 1703.00543 and 1809.08277 argue that fluctuations could hide a large vacuum energy, but assume much. We found no complete relativistic calculation of every term."
+looked = "2026-12-26"
+latest = ["2612.09813", "1703.00543", "1809.08277"]
 
 [[problem]]
 id = "Q0529"
@@ -168,10 +178,11 @@ year = 2026
 cites = 0
 settled_by = "A full count of the theory's independent motions at the nonlinear level, showing whether the extra one is always removed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched work on this 2026 mechanism. 2608.12460 shows only that weak ripples can be healthy. We found no count of the motions at the nonlinear level."
+looked = "2026-12-26"
 context = "non-linear interactions do not reintroduce the additional scalar degree of freedom, analogous to the"
+latest = ["2608.12460", "2604.08659"]
 
 [[problem]]
 id = "Q0531"
@@ -184,10 +195,11 @@ year = 2022
 cites = 31
 settled_by = "A wider proof that covers such hidden forces, or a working model that cancels vacuum energy and still passes Solar System tests."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2009.01720 gives models that cancel vacuum energy with a normal cosmic history, and 2502.07321 argues nonlocal gravity escapes the theorem. We found no model shown to pass Solar System tests as well."
+looked = "2026-12-26"
 context_after = "screening comes with its own set of problems pertaining to its UV sensitivity in the non-linear regime"
+latest = ["2009.01720", "2012.03965", "2502.07321"]
 
 [[problem]]
 id = "Q0532"
@@ -200,9 +212,11 @@ year = 2022
 cites = 31
 settled_by = "One choice of the theory's functions whose solution runs through all the eras and is stable, or a proof that the self-adjustment forbids it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1208.3373 finds a long matter-like era and stability conditions. 2306.14855 treats the eras as separate scenarios. We found no single stable version run through all three in order."
+looked = "2026-12-26"
+latest = ["1208.3373", "1502.05878", "1507.05942", "2306.14855"]
+flag = "1208.3373 is older than the source"
 
 [[problem]]
 id = "Q0533"
@@ -215,10 +229,11 @@ year = 2022
 cites = 31
 settled_by = "A solution with ordinary gravity at tested distances, a stable extra dimension and a cosmic history that fits data, or a proof that these conflict."
 also = ["hep-th/0603057"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Flat, stable-looking solutions with ordinary matter on the sheet exist, and 2003.05767 studies cosmic expansion only for a light sheet. We found no version with normal gravity and a history fitted to data."
+looked = "2026-12-26"
 context = "It avoids problems with naked bulk singularities, which plagued earlier co-dimension one self-tuning models"
+latest = ["1904.02727", "2003.05767", "1807.09794", "2001.05510", "2203.16322"]
 
 [[problem]]
 id = "Q0534"
@@ -231,10 +246,11 @@ year = 2023
 cites = 452
 settled_by = "A full joint fit of the combined model to current public early-universe, galaxy, lensing and supernova data, compared fairly with the standard model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2410.21459 finds early dark energy with friction can ease both, if the friction acts late. 2610.37836 finds an energy-swapping version gets squeezed out by the data. We found no full fit of late friction with the newest data."
+looked = "2026-12-26"
 context = "proposed DM-DE scattering as a potential solution to the"
+latest = ["2410.21459", "2610.37836", "2305.08895"]
 
 [[problem]]
 id = "Q0535"
@@ -247,10 +263,12 @@ year = 2023
 cites = 452
 settled_by = "A model-independent bound on the expansion rate for any change made only before atoms formed, using public data, or an early model that beats every hint."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2010.04158 shows that only shrinking the sound horizon cannot fully work. 2604.25813 finds that early changes satisfying the basic distance limits do exist. So there is no general proof yet."
+looked = "2026-12-26"
 context_after = "My claim is not based on a proof in a strict sense, but rather on a number of independent hints"
+latest = ["2010.04158", "2604.25813", "2105.10421"]
+flag = "2010.04158 is older than the source"
 
 [[problem]]
 id = "Q0536"
@@ -263,10 +281,11 @@ year = 2023
 cites = 353
 settled_by = "A blind reanalysis of the public distance data that tests for a jump, allows for having looked in many places and tries different dust and calibration choices."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2208.11169 and 2604.12587 find that a jump near 20 megaparsecs improves the fit. 2610.04048 rules out a matching jump in gravity's strength at 3 to 4 sigma. We found no blind test."
+looked = "2026-12-26"
 context = "there is also some evidence supporting the existence of the local void model"
+latest = ["2208.11169", "2109.04406", "2604.12587", "2610.04048"]
 
 [[problem]]
 id = "Q0537"
@@ -279,10 +298,11 @@ year = 2024
 cites = 249
 settled_by = "A model with few free numbers fitted to the latest public data, and mock data tests showing how often chance would make similar wiggles."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2606.17550 fits a simple damped wiggle. Whether data prefer it depends on the dataset, and the evidence is inconclusive. We found no agreed law."
+looked = "2026-12-26"
 context = "Presumably, once fitted back to DESI data, such models should perform significantly better than both"
+latest = ["2606.17550"]
 
 [[problem]]
 id = "Q0538"
@@ -295,10 +315,11 @@ year = 2026
 cites = 0
 settled_by = "A mechanism that makes the needed mirror matter after the first nuclei formed, without spoiling the light elements, or a proof that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2611.38373 states it has no mechanism for the mirror matter if made after the light elements formed. 2502.14981 makes mirror matter much earlier, for another purpose. We found no late mechanism."
+looked = "2026-12-26"
 context_after = "The symmetry needs the baryon loading of the mirror plasma to equal the visible one"
+latest = ["2611.38373", "2502.14981"]
 
 [[problem]]
 id = "Q0539"
@@ -311,10 +332,12 @@ year = 2021
 cites = 2663
 settled_by = "A joint model of star motions, lensing and nearby galaxies for public lens samples that removes the ambiguity and gives one expansion rate with full errors."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The 2026 joint analysis of 11 lenses with space telescope star motions gives an expansion rate of 71.1 to about 3.3 percent, including the known ambiguity. The data now limit the mass arrangement, but do not fix it uniquely."
+looked = "2026-12-26"
 context = "knowledge of the foreground and lens mass distributions"
+latest = ["2610.14781", "2610.14881"]
+flag = "Recent preprints from one collaboration"
 
 [[problem]]
 id = "Q0540"
@@ -327,10 +350,11 @@ year = 2024
 cites = 119
 settled_by = "A reanalysis of public data that swaps early-universe and lensing sets one at a time and tests the method on fake universes that obey Einstein's gravity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "The source itself shows that one lensing-related hint vanishes with newer Planck data. 2606.23936 shows how fitting choices can shift results. We found no full swap-and-test study of the changing dark energy case."
+looked = "2026-12-26"
 context = "This preference is more pronounced in the absence of lensing constraints"
+latest = ["2411.12026", "2609.21912", "2606.23936", "2612.35347"]
 
 [[problem]]
 id = "Q0545"
@@ -343,10 +367,11 @@ year = 2021
 cites = 517
 settled_by = "An explicit action whose variation gives exactly these equations, ideally derived from quantum effects in Einstein's theory, or a proof that there is none."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2001.07619 states that no nonlocal action is known that gives this model's equation. We searched for a later one and found none."
+looked = "2026-12-26"
 context = "The Deser--Woodard model does not contain any extra scale"
+latest = ["2001.07619"]
 
 [[problem]]
 id = "Q0548"
@@ -359,10 +384,11 @@ year = 2011
 cites = 4769
 settled_by = "A full calculation of ripples in this theory from the early universe to today, compared with the measured pattern of spots."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched conformal gravity and the microwave background. 2009.06841 solves the ripples exactly around the time atoms formed, and 2212.13942 estimates scales. We found no full predicted spectrum compared with data."
+looked = "2026-12-26"
 context = "a fully consistent and complete analysis of their cosmology is still lacking"
+latest = ["2212.13942", "2009.06841", "recid1993537"]
 
 [[problem]]
 id = "Q0550"
@@ -375,10 +401,12 @@ year = 2011
 cites = 4769
 settled_by = "A proof or simulation that gives the shielded region of many bodies in terms of their masses and spacing, including the full theory's corrections."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1209.3364 and 1905.07340 solve two bodies and find the shielding does not simply add. 1408.4759 shows shape matters. We found no general rule for many bodies."
+looked = "2026-12-26"
 context = "How does one account for such many particle systems?"
+latest = ["1905.07340", "1209.3364", "1408.4759", "1306.3219", "2003.02648"]
+flag = "Two-body results of 2012 are in part a repeat of the question"
 
 [[problem]]
 id = "Q0551"
@@ -391,7 +419,9 @@ year = 2011
 cites = 4769
 settled_by = "Solutions with a changing angle that show whether our space stays flat when vacuum energy shifts, and whether gravity then varies too much."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "hep-th/0501098 allowed warping and shapes beyond simple cones and still found no self-adjustment. 1512.03800 finds either our space curves too much or the extra dimensions are too large. Other set-ups are not excluded."
+looked = "2026-12-26"
 context = "energy between bulk and brane, and an effective four dimensional Newton's"
+latest = ["hep-th/0406158", "hep-th/0501098", "1508.01124", "1512.03800"]
+flag = "Much of the answer is older than the source; mostly negative"

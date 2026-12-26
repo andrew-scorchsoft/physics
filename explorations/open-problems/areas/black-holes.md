@@ -527,64 +527,73 @@
 <a id="q0544"></a>
 ### Q0544 · Does smeared-out gravity really have black holes with a singular centre?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In nonlocal gravity, interactions are spread over a tiny distance, which should remove infinities. Yet the ordinary singular black hole still solves its equations in empty space. Can any real matter produce it, or is it only a mathematical leftover?
 - **In the authors' words:** "This implies that singular solutions exist in the theory" ... "the issue of whether such black holes are physical or not is still open" [2105.12582](https://arxiv.org/abs/2105.12582) (2021), Singularity Problem.
 - **What would settle it:** Working out what matter source the solution needs and following a collapse in the full theory to see whether a singular centre appears.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Disputed. 1707.01119 reports that a collapsing thin shell of radiation makes the singular solution in one class of theories. 1803.00309 and 1804.08195 argue a smeared point mass forbids it. We found no paper that reconciles them. Looked on 2026-12-26.
+- **Later papers opened:** [1707.01119](https://arxiv.org/abs/1707.01119), [1803.00309](https://arxiv.org/abs/1803.00309), [1804.08195](https://arxiv.org/abs/1804.08195), [2307.07285](https://arxiv.org/abs/2307.07285)
+- **Note from the check:** Both sides (2017-18) are older than the source.
 
 <a id="q0547"></a>
 ### Q0547 · Do simple equations for smooth black holes come from a full theory of gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** Black holes without a singularity can be built from shortened equations that assume a perfectly round shape. A full theory must work for every shape. When the shortened equations depend on all the basic measures of curvature, does a full theory behind them exist?
 - **In the authors' words:** "we demonstrated the existence of a covariant action that, after spherical reduction, yields the desired theory" ... "remains an open and intriguing question that warrants further investigation" [2511.12902](https://arxiv.org/abs/2511.12902) (2025), Conclusions.
 - **What would settle it:** A construction of the full action for the general case, or a condition that shows which round-only equations can never come from one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.06786 shows that the general round-only equations come from full, coordinate-independent theories in four or more dimensions, and writes out examples. The full theories include derivatives of the curvature. Looked on 2026-12-26.
+- **Later papers opened:** [2603.06786](https://arxiv.org/abs/2603.06786), [2602.16773](https://arxiv.org/abs/2602.16773), [2608.17158](https://arxiv.org/abs/2608.17158), [2607.07790](https://arxiv.org/abs/2607.07790)
+- **Note from the check:** Answered by one 2026 paper; its use of derivative terms may not satisfy everyone.
 
 <a id="q0549"></a>
 ### Q0549 · What is the exact shape of an accelerating black hole in five dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In four dimensions there is an exact formula for a black hole being pulled along. In five it is missing, and it is the key to describing a black hole stuck to a sheet-like universe such as ours might be. Does an exact formula exist?
 - **In the authors' words:** "Such an accelerated black hole requires knowledge of the AdS C-metric, but this solution is unknown in five dimensions" [1106.2476](https://arxiv.org/abs/1106.2476) (2011), The RS2 model.
 - **What would settle it:** An exact solution of Einstein's equations in five dimensions with a negative vacuum energy, or a proof that none exists with the expected symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched higher-dimensional accelerating black holes and C-metrics. 0804.3839 has only a small-acceleration approximation, and 1005.2444 is a C-metric-like vacuum. We found no exact five-dimensional solution and no proof that none exists. Looked on 2026-12-26.
+- **Later papers opened:** [1005.2444](https://arxiv.org/abs/1005.2444), [0804.3839](https://arxiv.org/abs/0804.3839)
 
 <a id="q0568"></a>
 ### Q0568 · Can a cloud of light particles around a black hole suddenly explode?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A spinning black hole can grow a huge cloud of very light particles, if they exist. If the particles attract each other, the cloud might collapse and burst in a 'bosenova'. Does that ever happen in practice, or does the cloud always settle gently first?
 - **In the authors' words:** "An outstanding question is in what, if any, circumstances a so-called 'bosenova" may occur, where nonlinear effects lead to a violent collapse/explosion of the ultralight boson cloud" [2203.07984](https://arxiv.org/abs/2203.07984) (2022), Numerical and theoretical opportunities in superradiance.
 - **What would settle it:** Simulations or a proof covering the full range of particle mass, attraction strength and black hole spin, showing where a burst happens, if anywhere.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2011.11646 finds clouds usually settle gently before bursting. 2611.15865 confirms this for most of about 300 cases but leaves small regions unresolved. 2012.03473 suggests bursts may be unavoidable for fast-moving clouds. Looked on 2026-12-26.
+- **Later papers opened:** [2011.11646](https://arxiv.org/abs/2011.11646), [2611.15865](https://arxiv.org/abs/2611.15865), [2012.03473](https://arxiv.org/abs/2012.03473), [2503.10347](https://arxiv.org/abs/2503.10347)
+- **Note from the check:** 2611.15865 is a recent preprint.
 
 <a id="q0586"></a>
 ### Q0586 · Could quantum gravity let tiny black holes from the Big Bang live longer?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Small black holes should evaporate, which rules out the lightest ones as today's dark matter. Quantum gravity or extra dimensions might slow this down. By how much, and would that let black holes lighter than an asteroid be all of the dark matter?
 - **In the authors' words:** "If the process of black hole evaporation is well established theoretically, its existence is not proven observationally" ... "it is still unclear whether quantum gravity effects would affect or not this process" [2310.19857](https://arxiv.org/abs/2310.19857) (2023), Discussion and limitations.
 - **What would settle it:** A calculation, not an assumption, of the evaporation rate after a large part of the mass has gone, combined with updated limits from gamma rays and the early universe.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Disputed. 2608.12139 argues the slowdown does not happen, 2610.18997 gives a conditional no-go, and 2604.06858 assumes a rate and works out consequences. We found no agreed calculation of the late rate. Looked on 2026-12-26.
 - **Also named in:** [2306.03903](https://arxiv.org/abs/2306.03903)
+- **Later papers opened:** [2610.18997](https://arxiv.org/abs/2610.18997), [2608.12139](https://arxiv.org/abs/2608.12139), [2604.06858](https://arxiv.org/abs/2604.06858)
 
 <a id="q0588"></a>
 ### Q0588 · How did giant black holes grow so quickly after the Big Bang?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Black holes of up to a billion Suns already existed when the universe was under a billion years old. Can they grow from dead stars or collapsing gas clouds in that time, or must the seeds have formed earlier?
 - **In the authors' words:** "this proposal is becoming increasingly challenged by the high mass and redshift of some SMBHs" ... "It is unclear that such objects can form quickly enough in the standard model" [2306.03903](https://arxiv.org/abs/2306.03903) (2023), Introduction.
 - **What would settle it:** A growth model that matches the observed numbers, masses and host galaxies of early black holes with one kind of seed, and shows that the other kinds fail.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Very active, with no single seed agreed. 2612.35148 says light seeds suffice, while other recent papers favour different routes. We found no model that shows the other seeds fail. Looked on 2026-12-26.
 - **Also named in:** [2511.12902](https://arxiv.org/abs/2511.12902)
+- **Later papers opened:** [2612.35148](https://arxiv.org/abs/2612.35148), [2609.09274](https://arxiv.org/abs/2609.09274), [2612.13562](https://arxiv.org/abs/2612.13562)
 
 <a id="q0651"></a>
 ### Q0651 · Why do a black hole's two kinds of vibration have exactly the same pitch?

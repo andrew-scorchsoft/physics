@@ -407,14 +407,14 @@
 <a id="q0428"></a>
 ### Q0428 · Can high-energy quark behaviour sharpen limits on low-energy collisions?
 
-**Not ranked · Solved · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** At high energy, collisions of composite particles follow simple laws set by the quarks inside. The numerical method that limits low-energy collisions cannot yet use this. Is there a way to feed it in, and does it tighten the limits?
 - **In the authors' words:** "It would also be interesting to input hard scattering information into the S-matrix Bootstrap" ... "at the moment it is unclear how to make use of purely high energy properties like this" [2203.02421](https://arxiv.org/abs/2203.02421) (2022), UV information.
 - **What would settle it:** A bootstrap calculation of pion collisions that includes the known high-energy laws and yields stronger low-energy limits.
 - **Is it still open?** The gauge theory bootstrap feeds quark-level sum rules and high-energy form factors into pion collisions. Extra constraints shrink the solutions to a small set (2505.19332). It converges on solutions and does not prove strict limits. Looked on 2026-12-26.
 - **Later papers opened:** [2309.12402](https://arxiv.org/abs/2309.12402), [2505.19332](https://arxiv.org/abs/2505.19332), [2611.38124](https://arxiv.org/abs/2611.38124)
-- **Note from the check:** Partly older than it looks: the same group has done this since 2023, so rigorous limits are the remaining gap.
+- **Note from the check:** Close to solved: the method exists and shrinks the solutions, but strict limits are the remaining gap.
 
 <a id="q0430"></a>
 ### Q0430 · Do basic principles leave almost no freedom in low-energy physics?
@@ -436,7 +436,7 @@
 - **In the authors' words:** "for the question of whether the Higgs is composite or not" ... "it would be interesting to prove this in the wider context of dispersion relations" [2211.12488](https://arxiv.org/abs/2211.12488) (2022), Conclusions.
 - **What would settle it:** A proof from causality and positive probabilities that these couplings are suppressed, or a consistent amplitude in which they are not.
 - **Is it still open?** Searched positivity and large-N bootstrap work on photon couplings and composite Higgs counting rules. We found no proof or counterexample. 2612.41357 bounds the rho's magnetic coupling, which is a related question. Looked on 2026-12-26.
-- **Later papers opened:** [2612.41357](https://arxiv.org/abs/2612.41357), [1703.10624](https://arxiv.org/abs/1703.10624), [2309.14079](https://arxiv.org/abs/2309.14079)
+- **Later papers opened:** [2612.41357](https://arxiv.org/abs/2612.41357)
 
 <a id="q0519"></a>
 ### Q0519 · Why do two different collision formulas become equal when read backwards?

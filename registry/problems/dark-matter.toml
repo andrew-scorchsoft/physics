@@ -78,10 +78,12 @@ year = 2024
 cites = 767
 settled_by = "A lattice calculation at realistic quark masses of the six-quark state's binding energy and of how weakly it couples to pairs of ordinary baryons."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.40369 reports a six-quark-like state just above the lightest pair of particles, which argues against that state being tightly bound. 2612.06247 finds binding only at unphysically heavy quark masses. A separate deep state is not excluded."
+looked = "2026-12-26"
 context_after = "Future progress in lattice QCD calculations could help resolve this issue"
+latest = ["2612.40369", "2612.06247", "2605.22957"]
+flag = "Very recent preprints"
 
 [[problem]]
 id = "Q0554"
@@ -94,9 +96,10 @@ year = 2024
 cites = 767
 settled_by = "A statistical test of matched features across a public set of rotation curves, compared with the same test on galaxies made in standard cosmological simulations."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.03569 runs this test. One galaxy, NGC 1560, supports the rule, but a wider survey shows many rotation wiggles with no matching light wiggles. It is one study, limited by data quality."
+looked = "2026-12-26"
+latest = ["2508.03569"]
 
 [[problem]]
 id = "Q0555"
@@ -109,10 +112,11 @@ year = 2011
 cites = 928
 settled_by = "A calculation from standard galaxy formation, with no tuning to the relation, that gives its slope, height and scatter, or a proof that the scatter must come out too large."
 also = ["2406.01705"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1602.04832 and 2512.18577 find that simulated galaxies roughly reproduce the relation, and 1612.06329 explains related trends with a simple halo model. The simulations are tuned to other galaxy data, so the scatter is not derived from scratch."
+looked = "2026-12-26"
 context = "Originally identified as an empirical relation between a galaxy's luminosity and its HI line-width"
+latest = ["1602.04832", "2512.18577", "1612.06329"]
 
 [[problem]]
 id = "Q0556"
@@ -125,10 +129,11 @@ year = 2024
 cites = 767
 settled_by = "Solutions of the theory's full equations for relaxed and colliding clusters, compared with public lensing and X-ray data."
 also = ["1112.3960", "1605.04909"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2312.00889 solves idealised round clusters of hot gas and finds partial likeness to real ones. We found no fit to real clusters with fixed numbers and no Bullet Cluster solution."
+looked = "2026-12-26"
 context_after = "it is not clear how the theory can explain the behaviour of the bullet cluster and of ordinary galaxy clusters"
+latest = ["2312.00889", "2304.05134"]
 
 [[problem]]
 id = "Q0557"
@@ -141,10 +146,12 @@ year = 2024
 cites = 767
 settled_by = "An analysis of public Gaia star motions that drops the usual assumption of a settled disc, passes tests on simulated galaxies and gives one agreed number with an honest error."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2105.14030 uses the disc's moving spiral instead of assuming it is settled, and gets 0.32 with a wide error of 0.15. Settled-disc studies 2506.02956 and 2305.13358 give 0.44 and 0.47. These agree within errors, but remain imprecise."
+looked = "2026-12-26"
 context_after = "the total matter density (including normal matter) averaged over a neighborhood of a few hundred parsecs around the location"
+latest = ["2105.14030", "2506.02956", "2305.13358"]
+flag = "2105.14030 is older than the source"
 
 [[problem]]
 id = "Q0558"
@@ -157,10 +164,12 @@ year = 2024
 cites = 767
 settled_by = "A joint fit to the published spectra that lets each instrument's energy scale shift, and shows whether shifts of the allowed size remove the disagreement."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2007.00703 fits five experiments jointly. Allowing for energy-scale errors makes them compatible (chi-squared falls from 302 to 170.5 for 155). It treats those errors simply, not as one shift per instrument."
+looked = "2026-12-26"
 context = "data indicate a higher flux and a harder spectrum"
+latest = ["2007.00703", "2510.03854"]
+flag = "Close to solved, and older than the source"
 
 [[problem]]
 id = "Q0560"
@@ -173,10 +182,12 @@ year = 2023
 cites = 684
 settled_by = "A search of the combined public pulsar timing data that compares ultralight dark matter, a lone black hole pair and noise on equal terms."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.02172 (Parkes and European data) and 2612.31329 (Parkes data) find no significant ultralight signal. We found no search of the combined worldwide data that also tests a lone black hole pair."
+looked = "2026-12-26"
 context = "we find in favour of the presence of ULDM signal is still inconclusive"
+latest = ["2605.02172", "2612.31329", "2605.05679"]
+flag = "The two null searches weaken the original bump"
 
 [[problem]]
 id = "Q0561"
@@ -189,10 +200,11 @@ year = 2017
 cites = 1491
 settled_by = "A comparison of the full spread of measured inner rotation speeds with simulated galaxies observed in the same way, for ordinary and for self-interacting dark matter."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Partial explanations compete. 2404.16247 blames non-circular gas motions for some variety, and 2407.15005 uses colliding dark matter. No single account is agreed."
+looked = "2026-12-26"
 context = "the spread in the velocity at 2 kpc is a factor of"
+latest = ["recid3033700", "2203.16652", "2404.16247", "2407.15005"]
 
 [[problem]]
 id = "Q0562"
@@ -205,10 +217,11 @@ year = 2017
 cites = 1491
 settled_by = "Simulations that follow the collapse accurately, compared with the measured central densities of dwarf galaxies, giving an upper limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Limits conflict. 2503.13650 disfavours more than about 0.2 cm2/g if the rate does not depend on speed, while 2510.05682 allows up to 200. No firm agreed maximum exists."
+looked = "2026-12-26"
 context = "cores needed to resolve dwarf-scale anomalies"
+latest = ["2510.05682", "2503.13650", "2407.15005", "2605.31335"]
 
 [[problem]]
 id = "Q0563"
@@ -221,10 +234,12 @@ year = 2017
 cites = 1491
 settled_by = "A scan of simulated cluster collisions over all types of dark matter scattering that finds the largest possible gap, or a proof of an upper limit."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1608.08630 finds gaps of at most about 20 kiloparsecs for equal-mass crashes. 2109.10035 and 2310.07769 add frequent gentle collisions and unequal masses. We found no scan of every scattering type giving a maximum."
+looked = "2026-12-26"
 context_after = "so large that the scattering depth approaches unity, in which case self-interactions enter the optically thick regime and merging"
+latest = ["1608.08630", "2109.10035", "2310.07769", "2605.00093"]
+flag = "1608.08630 is older than the source; the likely answer is no"
 
 [[problem]]
 id = "Q0564"
@@ -237,9 +252,11 @@ year = 2021
 cites = 247
 settled_by = "Simulations or an analytic argument, free of false break-up caused by limited resolution, that give the surviving fraction at each place in the galaxy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2207.11276 and astro-ph/0608580 combine star encounters and tides for small clumps, and 2601.19863 treats their dense centres. Survival at each place in the galaxy still rests on approximate models."
+looked = "2026-12-26"
+latest = ["2207.11276", "astro-ph/0608580", "2601.19863", "2512.13804", "2309.05707"]
+flag = "astro-ph/0608580 is older than the source"
 
 [[problem]]
 id = "Q0565"
@@ -252,10 +269,11 @@ year = 2021
 cites = 247
 settled_by = "A calculation that follows a smooth sheet of dark matter instead of separate particles and measures the mixing rate as resolution improves."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.09531 argues that the mixing time grows only slowly with particle number. 2309.05707 uses a sheet method for early clumps. We found no measured mixing rate that settles as resolution improves."
+looked = "2026-12-26"
 context = "it quantifies the divergence of orbits in phase space"
+latest = ["2611.09531", "2309.05707"]
 
 [[problem]]
 id = "Q0569"
@@ -268,10 +286,11 @@ year = 2021
 cites = 98
 settled_by = "A set of simulations with wave-like dark matter that calibrates the formula and shows its error across the scales used by lensing surveys."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2409.11469 calibrates a formula against simulations when up to about 30 percent of dark matter is wave-like, working best below 10 percent. We found no accurate formula for all fractions and masses."
+looked = "2026-12-26"
 context_after = "particularly important to search for evidence of sub-dominant ULAs"
+latest = ["2409.11469", "2209.13445", "2606.06599", "2606.06969"]
 
 [[problem]]
 id = "Q0570"
@@ -284,10 +303,11 @@ year = 2004
 cites = 6528
 settled_by = "A uniform reanalysis of public lensing and star-motion data for many clusters, compared with simulated clusters put through the same steps."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.33370 finds three clusters consistent with the standard steep profile. 2601.07909 finds clumps inside clusters denser than predicted, a different mismatch. We found no large uniform reanalysis with matched simulations."
+looked = "2026-12-26"
 context_after = "Gravitational lensing measurements appear to be in conflict with cuspy profiles"
+latest = ["2610.33370", "2601.07909"]
 
 [[problem]]
 id = "Q0571"
@@ -300,9 +320,11 @@ year = 2004
 cites = 6528
 settled_by = "A joint fit to public cosmic-ray, gamma-ray and pulsar halo data that rules out all but one source, using the same model of how particles spread through the galaxy."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2603.24394 finds that slow travel near two nearby pulsars keeps their share small over most energies. That weakens the simplest pulsar account, but no fit rules out all sources but one."
+looked = "2026-12-26"
+latest = ["2603.24394", "2602.20882"]
+flag = "2603.24394 is a recent preprint"
 
 [[problem]]
 id = "Q0572"
@@ -315,10 +337,12 @@ year = 2020
 cites = 1284
 settled_by = "A calculation of how efficiently the heavy quarks find and destroy each other once they are trapped in larger particles, including states with two or three of them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1811.08418 finds that late annihilation cuts such leftovers by up to 10,000 times, worked out for gluinos. 1802.07720 supports the large rate in a toy model. We found no dedicated calculation for axion heavy quarks."
+looked = "2026-12-26"
 context_after = "all estimates suggest that present concentrations would still be rather large, at least"
+latest = ["1811.08418", "1802.07720", "0712.2681", "1705.05370"]
+flag = "Main calculations are older than the source"
 
 [[problem]]
 id = "Q0573"
@@ -331,9 +355,11 @@ year = 2020
 cites = 1284
 settled_by = "Supernova simulations with axion cooling, convection and up-to-date nuclear reaction rates, fitted to the recorded neutrino arrival times with a full error estimate."
 also = ["2401.13728"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2611.33292 finds that one more nuclear reaction roughly doubles the axion output, so the limit still moves. We found no fit with convection, updated rates and full errors."
+looked = "2026-12-26"
+latest = ["2611.33292"]
+flag = "Recent preprint"
 
 [[problem]]
 id = "Q0574"
@@ -346,10 +372,11 @@ year = 2024
 cites = 246
 settled_by = "New models of the same stars with full errors on their inner layers, checked against published timing records, and a test for one axion coupling that fits them all."
 also = ["2003.01100"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2411.02492, a review, says the axion strength needed has shifted as models and data changed. We found no newer models of the same stars with full inner-layer errors."
+looked = "2026-12-26"
 context = "any putative deviation between standard stellar theory and observations is unlikely to be very specific"
+latest = ["2411.02492", "1205.6180"]
 
 [[problem]]
 id = "Q0575"
@@ -362,10 +389,11 @@ year = 2024
 cites = 246
 settled_by = "A fresh analysis of the public Chandra data with calibration errors included, followed by cooling models that fit superfluidity and axions together."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2508.15161 uses 25 years of a second camera's data and finds cooling of about 0.6 to 1.1 percent per decade, slower than earlier claims. Instrument effects remain."
+looked = "2026-12-26"
 context = "to contribute significantly after all, the constraint on the neutron coupling would improve, not diminish"
+latest = ["2508.15161"]
 
 [[problem]]
 id = "Q0576"
@@ -378,10 +406,12 @@ year = 2026
 cites = 0
 settled_by = "A calculation of the size of each effect for each axion mass, set beside the reach of pulsar timing, lensing and galaxy surveys."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2209.02741 works out the pulsar timing reach across a wide mass range, and 2605.02172 gives limits from data. We found no single comparison that adds lensing and galaxy surveys."
+looked = "2026-12-26"
 context = "The gravitational potential oscillates on all scales at twice the Compton frequency"
+latest = ["2209.02741", "2605.02172", "2607.24912"]
+flag = "Largely answered for pulsar timing before the source"
 
 [[problem]]
 id = "Q0577"
@@ -394,10 +424,12 @@ year = 2026
 cites = 0
 settled_by = "A model of field decay that fits the known pulsars of all ages, including the old recycled ones, and predicts the fields of the unseen majority."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2408.14786 fits ordinary pulsars with field decay over about 8 million years. 2510.15661 models recycled pulsars. We found no one model that fits both and predicts billion-year-old fields."
+looked = "2026-12-26"
 context = "If the field does not decay, the resonance remains outside most neutron stars and they could contribute"
+latest = ["2408.14786", "2404.03458", "2510.15661"]
+flag = "The source abstract is about white dwarfs, not neutron stars"
 
 [[problem]]
 id = "Q0582"
@@ -410,9 +442,10 @@ year = 2022
 cites = 63
 settled_by = "A joint fit to public gamma-ray spectra and flare times of several such quasars that tests an outer emission zone against axion-like particles with one set of values."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2211.03414 fits three bright quasars and finds no sign of axion-like particles. 2011.01073 finds mixed evidence on where the rays start. We found no joint fit testing both ideas together at the highest energies."
+looked = "2026-12-26"
+latest = ["2211.03414", "2411.08577", "2011.01073", "2403.13713", "1310.2829"]
 
 [[problem]]
 id = "Q0591"
@@ -425,9 +458,10 @@ year = 2018
 cites = 1127
 settled_by = "Models of star motions from Gaia and Hubble and of pulsar timing in several clusters, which separate dark matter from dead stars and give a detection or an upper limit."
 also = ["2203.07984"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2203.13735 models star motions in ten clusters, finds no evidence for dark matter and sets upper limits. We found no joint analysis that also uses pulsar timing."
+looked = "2026-12-26"
+latest = ["2203.13735", "2205.01270"]
 
 [[problem]]
 id = "Q0592"
@@ -440,9 +474,11 @@ year = 2022
 cites = 40
 settled_by = "A law derived from growth history that predicts packing in independent simulations over the full range of masses, times and types of dark matter."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "0811.0828 links packing to growth history across several universes, and 1407.4730 fits peak height to about 5 percent in the standard model. Different fits still disagree at the extremes."
+looked = "2026-12-26"
+latest = ["0811.0828", "1407.4730", "2506.03240"]
+flag = "Main formulas are older than the source"
 
 [[problem]]
 id = "Q0593"
@@ -455,10 +491,11 @@ year = 2018
 cites = 684
 settled_by = "A calculation with controlled errors for how the quark soup scatters neutrinos, plus an explanation of why the existing codes differ."
 also = ["1602.04816", "2405.17861"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2510.01907 refines the numbers, but we found no calculation of how the quark soup scatters neutrinos with controlled errors, and no full account of why codes differ."
+looked = "2026-12-26"
 context_after = "The biggest uncertainties probably come from hadronic contributions in the transition region between the quark and hadron phases of the primordial plasma"
+latest = ["2510.01907", "2609.31340"]
 
 [[problem]]
 id = "Q0594"
@@ -471,10 +508,12 @@ year = 2018
 cites = 684
 settled_by = "A statistical comparison of companion numbers, places and motions around many Milky Way lookalikes in public surveys and simulations, with the same selection rules."
 also = ["1602.04816", "2406.01705"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2404.14498 compares 101 similar galaxies. Our galaxy's companion count, spacing and quenching are within normal scatter, though not typical. The faintest companions and matched simulations are not covered there."
+looked = "2026-12-26"
 context_after = "any quantitative bounds based on the number of dark"
+latest = ["2404.14498"]
+flag = "Close to solved for the brighter companions"
 
 [[problem]]
 id = "Q0595"
@@ -487,10 +526,11 @@ year = 2024
 cites = 22
 settled_by = "A computer simulation of the theory's own equations from smooth beginnings to collapsed objects, checking which gravity law they follow."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched simulations of these theories. 2304.05134 solves only still, round objects. 2602.21975 simulates a different MOND model and gets too much structure. We found no simulation of this theory's own equations."
+looked = "2026-12-26"
 context = "the MOND terms will become relevant and the correspondence with"
+latest = ["2404.06584", "2304.05134", "2602.21975"]
 
 [[problem]]
 id = "Q0596"
@@ -503,9 +543,10 @@ year = 2011
 cites = 928
 settled_by = "A theory that derives the number from cosmology and predicts whether it changes with time, or measurements of distant galaxies showing that it does not follow the expansion."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1612.06329 gets the scale from ordinary halos, without explaining the match to cosmic expansion. 2604.22613 finds a larger scale in distant galaxies, using 79 galaxies and model-dependent mass estimates. We found no accepted derivation."
+looked = "2026-12-26"
+latest = ["2604.22613", "1612.06329"]
 
 [[problem]]
 id = "Q0597"
@@ -518,9 +559,11 @@ year = 2011
 cites = 928
 settled_by = "Simulations of particular clusters under MOND on their measured orbits, compared with published star speeds and set beside the same test for ordinary gravity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1404.2202 finds that ordinary gravity fits NGC 2419 far better, even with the outside pull included. 0911.4485 finds the data on Palomar 14 too few to decide. We found no recent joint test of many clusters."
+looked = "2026-12-26"
+latest = ["1404.2202", "0911.4485", "1101.1952"]
+flag = "0911.4485 and 1101.1952 are older than the source"
 
 [[problem]]
 id = "Q0598"
@@ -533,10 +576,11 @@ year = 2011
 cites = 928
 settled_by = "A collapse calculation or simulation of the polarised fluid from early-universe conditions, checking whether it stays spread out or clumps."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2209.07831 simulates this fluid and recovers the expected settled state, but it also develops an instability. We found no simulation of galaxies forming with it."
+looked = "2026-12-26"
 context_after = "The presence of this stationary DM fluid being necessary to reproduce Milgrom's law in stellar systems"
+latest = ["2209.07831"]
 
 [[problem]]
 id = "Q0599"
@@ -549,10 +593,11 @@ year = 2002
 cites = 720
 settled_by = "A theory in which that symmetry is basic and which gives the galaxy rule and one more testable prediction, or a proof that quantum effects or relativity must break it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "0810.4065 derives the low-acceleration rules from a scaling symmetry. 2601.04290 builds the wider symmetry into a relativistic theory, but is an unchecked preprint. We found no tested extra prediction."
+looked = "2026-12-26"
 context = "field equation in the MOND limit is conformally invariant in three spatial dimensions"
+latest = ["0810.4065", "2601.04290"]
 
 [[problem]]
 id = "Q0601"
@@ -565,7 +610,8 @@ year = 2020
 cites = 1715
 settled_by = "A reanalysis of public long-term quasar brightness records and of lensed quasar images that tests dark lenses against natural variation with realistic quasar sizes."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Disputed. 2311.08915 claims the flicker shows many compact dark lenses. 2409.04534 finds that lensing limits still exclude such objects as most of the dark matter, even if they cluster."
+looked = "2026-12-26"
 context = "his later analysis yielded a lower density"
+latest = ["2311.08915", "2409.04534"]

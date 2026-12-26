@@ -535,12 +535,14 @@
 <a id="q0636"></a>
 ### Q0636 · Can we ever rule out that neutrinos gave us our matter?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Heavy relatives of neutrinos may have made the excess of matter in the early universe, but they would be far too heavy to produce in a laboratory. Which set of possible measurements would kill the idea for good, for every version of it?
 - **In the authors' words:** "we do not know how to prove that leptogenesis is the correct theory, we might ask if there is any chance to falsify it" ... "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways" [0802.2962](https://arxiv.org/abs/0802.2962) (2008), Conclusions.
 - **What would settle it:** A proof that certain results on neutrino masses or lepton-number-breaking decays leave no room for any version, or an explicit version that escapes each one.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 1312.4447 and 1510.06305 show which lepton-number-breaking signals would rule out the high-energy versions. 2410.12180 gives a low-energy version that escapes. We found no test that kills every version. Looked on 2026-12-26.
+- **Later papers opened:** [1312.4447](https://arxiv.org/abs/1312.4447), [1510.06305](https://arxiv.org/abs/1510.06305), [2410.12180](https://arxiv.org/abs/2410.12180)
+- **Note from the check:** High-energy case answered after the source.
 
 <a id="q0777"></a>
 ### Q0777 · Would a backwards-in-time graviton leave a mark on the Big Bang's ripples?
