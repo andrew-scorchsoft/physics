@@ -778,10 +778,12 @@ year = 2021
 cites = 23
 settled_by = "A computer scan of these string models that finds an example with no light fractional charges, or rules them out in the class."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2604.07950 scans asymmetric Pati-Salam string models and finds non-supersymmetric examples with no light fractional charges, 138 in one class. This is a 2026 preprint, and we did not check its spectra independently."
+looked = "2026-12-26"
 context = "are expected to become super-heavy"
+latest = ["2604.07950", "2011.04113"]
+flag = "An existence answer; most scanned classes have none or few."
 
 [[problem]]
 id = "Q0952"
@@ -794,9 +796,10 @@ year = 2022
 cites = 86
 settled_by = "A calculation with the known particles that gives a unique value for the weak scale, or shows that it stays free."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.16731 proposes that the weak scale could be predicted from a scaling solution of quantum gravity. It depends on assumptions and is not an established calculation with a unique value."
+looked = "2026-12-26"
+latest = ["2601.16731", "2212.07456"]
 
 [[problem]]
 id = "Q0953"
@@ -809,10 +812,11 @@ year = 2020
 cites = 85
 settled_by = "A calculation of the full Higgs energy curve with gravity and all the known forces included."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2207.09817 follows the Standard Model with asymptotically safe gravity across all scales, and 2107.07949 finds the predicted Higgs mass depends on the top mass and dark fields. No full stability verdict from the complete energy curve found."
+looked = "2026-12-26"
 context = "it is not clear whether or not the SM Higgs potential remains stable when coupled to asymptotically safe gravity"
+latest = ["2207.09817", "2107.07949"]
 
 [[problem]]
 id = "Q1013"
@@ -825,7 +829,8 @@ year = 2004
 cites = 167
 settled_by = "A construction with proof of a compact G2 space with at least one conical point of the matter-carrying type."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2506.15482 says no compact G2 space with isolated conical singularities is known. No later construction with the matter-carrying type of point was found."
+looked = "2026-12-26"
 context = "This construction is very elegant, but like Joyce's construction produces smooth"
+latest = ["2506.15482"]

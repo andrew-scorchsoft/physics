@@ -865,10 +865,12 @@ year = 2019
 cites = 89
 settled_by = "The six-particle two-loop formula or the five-particle three-loop formula in maximal supergravity."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for the two-loop six-point and three-loop five-point maximal supergravity results. 2608.05973 builds the three-loop five-point integrand but not its integrated form, and 2612.39333 now supplies all two-loop six-point massless integrals. No integrated answer found."
+looked = "2026-12-26"
 context_after = "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes"
+latest = ["2608.05973", "2612.39333"]
+flag = "Now reachable: the needed integrals were published in December 2026."
 
 [[problem]]
 id = "Q1000"
@@ -881,10 +883,11 @@ year = 2022
 cites = 36
 settled_by = "An explicit five-loop arrangement found by computer algebra, or a proof that the needed equations have no solution."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No five-loop four-gluon form or no-go proof found. 2609.10693 shows an obstruction for six gluons at one loop in pure Yang-Mills, which is a different case, and 2608.05973 reaches only three loops at five points."
+looked = "2026-12-26"
 context = "known at the four-point level through four loops and for five-point amplitudes at least through two loops"
+latest = ["2609.10693", "2608.05973"]
 
 [[problem]]
 id = "Q1020"

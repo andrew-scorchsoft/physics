@@ -850,103 +850,115 @@
 <a id="q0966"></a>
 ### Q0966 · Do smooth, horizonless shapes contribute to string theory's count of black hole states?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A protected count of states can be found in two ways: from gravity, and from strings directly. New gravity solutions for this count include black rings, holes with several centres and shapes with no horizon at all. Which of them match terms in the string count?
 - **In the authors' words:** "It would be valuable to carry out a more precise comparison between the predictions for the gravitational index with asymptotically flat boundary conditions obtained here and computations of the corresponding microscopic index directly in string theory." ... "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral" [2602.13702](https://arxiv.org/abs/2602.13702) (2026), Supersymmetric on-shell action and holography.
 - **What would settle it:** A term-by-term comparison between the gravity solutions and the exact string count for one compactification.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.12650 builds saddles with bubbles and 2603.18138 gives a finer index for the D1-D5 theory. We found no term-by-term match between horizonless saddles and an exact string count. Looked on 2026-12-26.
+- **Later papers opened:** [2507.12650](https://arxiv.org/abs/2507.12650), [2603.18138](https://arxiv.org/abs/2603.18138), [2602.13702](https://arxiv.org/abs/2602.13702)
 
 <a id="q0967"></a>
 ### Q0967 · Does gravity still give exact black hole counts with less supersymmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** With the most supersymmetry allowed, gravity's sum over spacetimes gives exactly the whole number of black hole states that string theory finds. That needed one ingredient, the measure that weights each spacetime. Does the same measure work when there's less supersymmetry?
 - **In the authors' words:** "will be necessary to reproduce the sum in the Rademacher expansion" ... "it is an open question whether it gets corrections in situation with less supersymmetry" [2209.13602](https://arxiv.org/abs/2209.13602) (2022), The integration measure along the localization locus.
 - **What would settle it:** A derivation of the measure for a theory with half as much supersymmetry, checked against known exact counts.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.12550, a recent preprint, derives the OSV formula for N=2 supergravity from the gravitational path integral to all orders in derivatives. We did not find the exact measure checked against whole-number counts at half the supersymmetry. Looked on 2026-12-26.
+- **Later papers opened:** [2610.12550](https://arxiv.org/abs/2610.12550), [2211.06873](https://arxiv.org/abs/2211.06873)
 
 <a id="q0968"></a>
 ### Q0968 · Can gravity's exact count include groups of several black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In string theories with 16 supersymmetries, the count of certain black hole states includes groups of black holes bound together, and it jumps as conditions change. Gravity's sum over spacetimes gets the single black hole right. Can it also give the part from groups?
 - **In the authors' words:** "It would be interesting to understand whether the contribution of such configurations to the gravitational path integral can also be computed from asymptotic flat space and matched to the string theory answer." [2209.13602](https://arxiv.org/abs/2209.13602) (2022), Future directions.
 - **What would settle it:** A gravity calculation of the two-centre contribution, compared with the known exact formula.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2507.07166 finds multicentre saddles of the gravitational index in flat four-dimensional supergravity that account for wall-crossing jumps. We found no full comparison with the exact N=4 two-centre formula. Looked on 2026-12-26.
+- **Later papers opened:** [2507.07166](https://arxiv.org/abs/2507.07166), [2610.12550](https://arxiv.org/abs/2610.12550)
 
 <a id="q0970"></a>
 ### Q0970 · Does squeezing mass through a small enough hoop always make a black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** The hoop conjecture says a black hole forms whenever enough mass-energy fits inside a small enough ring, whichever way the ring is turned. Many arguments for a smallest possible length depend on it. Can it be stated precisely and proved for any shape of matter?
 - **In the authors' words:** "The Hoop conjecture is unproven, but we know from both analytical and numerical studies that it holds to very good precision." [1203.6191](https://arxiv.org/abs/1203.6191) (2012), The general relativistic Heisenberg microscope.
 - **What would settle it:** A proof with a clear definition of the mass and the ring, or a solution that beats the limit without forming a horizon.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No general proof or precise statement found. 2607.15761 reports compact light-pulse states exceeding the hoop limit, while 2611.13266 finds rotating dust obeys it within 14% with quasilocal mass. The verdict depends on which mass is used. Looked on 2026-12-26.
 - **Also named in:** [2305.04360](https://arxiv.org/abs/2305.04360)
+- **Later papers opened:** [2607.15761](https://arxiv.org/abs/2607.15761), [2611.13266](https://arxiv.org/abs/2611.13266), [2607.00390](https://arxiv.org/abs/2607.00390)
+- **Note from the check:** Badly put until the mass and hoop are defined..
 
 <a id="q0972"></a>
 ### Q0972 · Why does counting black hole states still work slightly away from perfect symmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Exact counts of black hole states rely on supersymmetry, which holds only for special cold black holes. Yet a simple formula from the matching quantum theory still gives the right heat behaviour a little above that point, where the protection should fail. What protects it?
 - **In the authors' words:** "The more important open problem is why the microscopic description of nearBPS black holes is even possible." [1907.02505](https://arxiv.org/abs/1907.02505) (2019), Summary and Outlook.
 - **What would settle it:** A symmetry argument that fixes the near-cold behaviour at strong force, or a correction that shows the match is accidental.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2203.01331 derives the near-BPS spectrum, including a gap, from the gravity path integral with an N=2 super-Schwarzian mode. We found no derivation from the strongly coupled field theory of why the simple formula works. Looked on 2026-12-26.
+- **Later papers opened:** [2203.01331](https://arxiv.org/abs/2203.01331)
 
 <a id="q0973"></a>
 ### Q0973 · Can long-distance quantum effects make a black hole's entropy infinite?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Quantum effects of light particles add long-range terms to the equations of gravity. With the first of these terms, a standard entropy formula gives an infinite answer for an ordinary black hole. Do the next terms cancel the infinity, or are such terms ruled out?
 - **In the authors' words:** "It is still an open question whether similar cubic and higher-order terms in the curvature expansion of the effective action could dramatically change this conclusion" ... "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action" [2303.17621](https://arxiv.org/abs/2303.17621) (2023), Abstract or front matter.
 - **What would settle it:** The entropy worked out with the full set of long-range terms known for a massless field.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched citers and several phrasings; no calculation with the full curvature expansion found. The source 2303.17621 itself says cubic and higher terms are an open question. 2501.14516 gets a finite entropy, but with a logarithmic form factor. Looked on 2026-12-26.
+- **Later papers opened:** [2303.17621](https://arxiv.org/abs/2303.17621), [2501.14516](https://arxiv.org/abs/2501.14516)
 
 <a id="q0975"></a>
 ### Q0975 · Does the rule for information escaping black holes hold beyond the simplest models?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** A formula with 'islands' inside a black hole gives the right history for information leaking out. It has been derived by summing over wormholes only in one very simple two-dimensional gravity. Can the same derivation be done in other theories, including ones where space is flat?
 - **In the authors' words:** "It remains an open question how to generalize the derivation for other theories of gravity, including non-JT 2D dilaton theories of gravity" [2111.06912](https://arxiv.org/abs/2111.06912) (2021), Discussion.
 - **What would settle it:** A derivation of the island formula in a solvable model other than the simplest one, such as a flat-space two-dimensional model.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2004.13857 builds replica wormholes in the flat-space RST model only locally near the surface. 2603.09763 solves the replica deformation globally to first order near n=1 for its eternal black hole. Finite n and evaporating holes remain. Looked on 2026-12-26.
+- **Later papers opened:** [2004.13857](https://arxiv.org/abs/2004.13857), [2603.09763](https://arxiv.org/abs/2603.09763), [2607.24883](https://arxiv.org/abs/2607.24883)
 
 <a id="q0976"></a>
 ### Q0976 · Why does hiding singularities need gravity to be the weakest force?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Strong electric fields in a curved box can expose a singularity, a point of infinite curvature, to outside view. That is prevented if there is a charged particle light enough that gravity is the weakest force on it, with exactly the same limit. Why should two separate ideas agree so precisely?
 - **In the authors' words:** "understand why there is such a close connection between cosmic censorship and weak gravity, two conjectures that appear totally unrelated" [1901.11096](https://arxiv.org/abs/1901.11096) (2019), Introduction and Summary.
 - **What would settle it:** A proof that links the two conditions for any such field, or an example where the limits come apart.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2612.08194 and 2607.16216 explore holographic links between the two conditions, and 2401.07866 tests excited scalar fields. None proves why the limits agree for a general field profile. Looked on 2026-12-26.
+- **Later papers opened:** [2612.08194](https://arxiv.org/abs/2612.08194), [2607.16216](https://arxiv.org/abs/2607.16216), [2401.07866](https://arxiv.org/abs/2401.07866)
 
 <a id="q0977"></a>
 ### Q0977 · Could unknown short-distance physics switch off a black hole's glow early?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Hawking's glow starts out as waves with wavelengths far shorter than any physics we have tested. Some models suggest that new effects at those lengths stop the glow long before the black hole has shrunk. Does string theory or another full theory really do this?
 - **In the authors' words:** "while such corrections are yet unknown, they may as well turn off Hawking radiation, and resolve the information paradox" [2411.01105](https://arxiv.org/abs/2411.01105) (2024), Introduction.
 - **What would settle it:** A reliable calculation of late radiation in string theory or another complete theory, for a black hole made by collapse.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2606.20314 finds the glow stops near the scrambling time in a nonlocal toy model inspired by string field theory, and 2604.04774 finds very long evaporation in a noncommutative model. Neither is a calculation in full string theory. Looked on 2026-12-26.
+- **Later papers opened:** [2606.20314](https://arxiv.org/abs/2606.20314), [2604.04774](https://arxiv.org/abs/2604.04774)
 
 <a id="q1007"></a>
 ### Q1007 · Can gravity hold itself up as a smooth lump with no black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** In five-dimensional supergravity, space can contain bubbles held up by magnetic-like flux, without any horizon. A proof shows many steady solutions exist, but they may need fake struts to stop them collapsing. Can the numbers be tuned to remove every strut?
 - **In the authors' words:** "The question of whether the solitons produced by this corollary can be balanced to cure all conical singularities, remains open." [1904.12425](https://arxiv.org/abs/1904.12425) (2019), Statement of Main Results.
 - **What would settle it:** A solution without struts or supersymmetry found numerically, or a proof that some strut always remains.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2510.05200 gives smooth, horizonless, non-supersymmetric rotating solutions of five-dimensional minimal supergravity, regular at the bubble, with one extra circle direction. That is a strut-free example. Several-bubble and fully five-dimensional flat cases were not checked. Looked on 2026-12-26.
+- **Later papers opened:** [2510.05200](https://arxiv.org/abs/2510.05200), [0909.3289](https://arxiv.org/abs/0909.3289)
+- **Note from the check:** One example settles existence only; 0909.3289 has smooth solitons older than the source..
 
 <a id="q1049"></a>
 ### Q1049 · Would collapsing matter settle into a black hole with no singularity and no heat?

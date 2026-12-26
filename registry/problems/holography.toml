@@ -1608,9 +1608,10 @@ year = 2019
 cites = 123
 settled_by = "A proof of the stronger limit suggested by numerics, about the central charge divided by 9.08, or a proof that it can't be reached this way."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2610.31413 still quotes the best proved limit as c/8.5 and the numerical one as about c/9.1. No argument replacing the geometric trick was found."
+looked = "2026-12-26"
+latest = ["2610.31413"]
 
 [[problem]]
 id = "Q0969"
@@ -1623,10 +1624,11 @@ year = 2020
 cites = 46
 settled_by = "A finite, well-defined version of the change in three or more dimensions, or a proof that infinities can't be removed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2510.01099, 2609.10684 and 2610.37776 study related deformations, but we found no finite-N definition in three or more dimensions and no proof against one."
+looked = "2026-12-26"
 context = "Similar ideas have been pursued in other dimensions"
+latest = ["2510.01099", "2609.10684", "2610.37776"]
 
 [[problem]]
 id = "Q0974"
@@ -1639,10 +1641,11 @@ year = 2020
 cites = 143
 settled_by = "A string calculation in this space in which contributions from linked worlds cancel exactly, or a second theory with the same gravity twin."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2609.16113 finds when gravity's sum can be read as an average, and 2611.23392 shows wormhole contributions depend on boundary conditions. No string calculation of exact cancellation in AdS5 found."
+looked = "2026-12-26"
 context = "There has not been any entirely satisfactory resolution to this puzzle."
+latest = ["2609.16113", "2611.23392", "2602.15120"]
 
 [[problem]]
 id = "Q0978"
@@ -1655,10 +1658,11 @@ year = 2024
 cites = 41
 settled_by = "A calculation in the twin theory that gives the missing infinities with the right strengths, or a proof that it can't."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.35495 finds the pole structure for any number of strings from differential equations, but matches the twin theory only for a subset of poles. The remaining residues are left to compute."
+looked = "2026-12-26"
 context = "is understood from the dual CFT perspective"
+latest = ["2609.35495", "2404.07296"]
 
 [[problem]]
 id = "Q0980"
@@ -1671,9 +1675,10 @@ year = 2023
 cites = 0
 settled_by = "A derivation of the splitting from the equations of motion, tested against a quantum theory where entanglement is known."
 also = ["1411.5579"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2009.11595 works out cubic theories and shows that different splittings disagree. 2410.18314 avoids the splitting problem for one brane-world setting. No general derivation tested against a known field theory found."
+looked = "2026-12-26"
+latest = ["2009.11595", "2410.18314"]
 
 [[problem]]
 id = "Q0981"
@@ -1686,9 +1691,10 @@ year = 2024
 cites = 6
 settled_by = "A cut-off and set of subtractions that give finite, cut-off-independent answers matching known collision rules."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2404.01113 and 2512.14818 give subtraction recipes, for gravity on hyperbolic slices and for scalar fields with scattering data. No agreed, unambiguous recipe reproducing gravitational scattering in general was found."
+looked = "2026-12-26"
+latest = ["2404.01113", "2512.14818", "2612.11897"]
 
 [[problem]]
 id = "Q0982"
@@ -1701,10 +1707,11 @@ year = 2024
 cites = 6
 settled_by = "A second, independent calculation of the count, for example from the energy response, in the four-dimensional case."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched celestial central charge with dimension, and citers of 2412.09485. No second calculation in dimensions that are multiples of four was found."
+looked = "2026-12-26"
 context = "at least up to the largest value we checked"
+latest = ["2412.09485"]
 
 [[problem]]
 id = "Q0983"
@@ -1717,10 +1724,11 @@ year = 2021
 cites = 117
 settled_by = "A solvable quantum model of de Sitter space where the size of the symmetry breaking can be computed with and without averaging."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched static patches, finite entropy, symmetry breaking and averaging. No solvable model measuring the breaking with and without averaging was found. 2512.13650 discusses a different symmetry, time reversal."
+looked = "2026-12-26"
 context = "although the coarse grained spectra must be the same to insure a universal semiclassical limit"
+latest = ["2512.13650"]
 
 [[problem]]
 id = "Q0984"
@@ -1733,10 +1741,11 @@ year = 2020
 cites = 26
 settled_by = "A general recipe that takes edge data and returns the local scale, tested on known curved spaces."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2212.10065 and 2112.11437 recover the metric in special cases, and 2610.38887 reconstructs small disturbances of AdS4. We found no general recipe for the local scale, or one covering extra dimensions."
+looked = "2026-12-26"
 context = "To completely determine the bulk geometry, one also needs to know the conformal factor."
+latest = ["2610.38887", "2212.10065", "2112.11437"]
 
 [[problem]]
 id = "Q0985"
@@ -1749,10 +1758,11 @@ year = 2022
 cites = 6
 settled_by = "A proof that a short certificate always exists, or a set of entanglement data with no solution and no such pattern."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2512.24490 settles questions for tree graphs and 2601.19979 uses a learned search. Neither proves that a short certificate always exists for planar graphs, or gives a case without one."
+looked = "2026-12-26"
 context = "it suffices to find straddling geodesics forming a graph that cannot be embedded onto"
+latest = ["2512.24490", "2601.19979"]
 
 [[problem]]
 id = "Q0986"
@@ -1765,9 +1775,10 @@ year = 2025
 cites = 6
 settled_by = "A proof for all regions, or a computer search that finds a pair of regions that breaks it."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2508.14478 only constrains its formula using these inequalities. 2511.16098 reports that a different, geodesic definition always violates the boosted version in the static patch, so the moving case is the natural test."
+looked = "2026-12-26"
+latest = ["2508.14478", "2511.16098"]
 
 [[problem]]
 id = "Q0991"
@@ -1780,9 +1791,10 @@ year = 2023
 cites = 17
 settled_by = "The spectrum of light strings and branes near that end, or a field theory calculation of what survives there."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2312.13370 leaves the far end of the family unresolved. 2407.11593 adds black holes across the same family but does not settle the endpoint. No later answer found."
+looked = "2026-12-26"
+latest = ["2312.13370", "2407.11593"]
 
 [[problem]]
 id = "Q1015"
@@ -1795,7 +1807,8 @@ year = 2019
 cites = 123
 settled_by = "An explicit two-dimensional theory with the required gap, or a consistency calculation that rules the gap out at large size."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.39930 builds partition functions with whole-number degeneracies and a gap at the black hole threshold for large c, so torus rules alone cannot forbid it. No full theory was built. Recent preprint."
+looked = "2026-12-26"
 context = "these would be theories of 'pure\" 3D gravity, consisting only of gravitons and BTZ black holes"
+latest = ["2609.39930", "2610.31413"]

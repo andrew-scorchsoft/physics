@@ -1138,9 +1138,10 @@ year = 2019
 cites = 123
 settled_by = "A proof using an explicit extremal functional, or a numerical search that finds a larger gap."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found."
+looked = "2026-12-26"
+latest = ["2307.01257"]
 
 [[problem]]
 id = "Q1003"
@@ -1153,9 +1154,10 @@ year = 2022
 cites = 88
 settled_by = "A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found."
+looked = "2026-12-26"
+latest = []
 
 [[problem]]
 id = "Q1033"

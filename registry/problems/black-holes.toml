@@ -1364,10 +1364,11 @@ year = 2026
 cites = 2
 settled_by = "A term-by-term comparison between the gravity solutions and the exact string count for one compactification."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2507.12650 builds saddles with bubbles and 2603.18138 gives a finer index for the D1-D5 theory. We found no term-by-term match between horizonless saddles and an exact string count."
+looked = "2026-12-26"
 context_after = "Such a comparison could shed light on the role (if any) of horizonless solitons in the gravitational path integral"
+latest = ["2507.12650", "2603.18138", "2602.13702"]
 
 [[problem]]
 id = "Q0967"
@@ -1380,10 +1381,11 @@ year = 2022
 cites = 113
 settled_by = "A derivation of the measure for a theory with half as much supersymmetry, checked against known exact counts."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.12550, a recent preprint, derives the OSV formula for N=2 supergravity from the gravitational path integral to all orders in derivatives. We did not find the exact measure checked against whole-number counts at half the supersymmetry."
+looked = "2026-12-26"
 context = "will be necessary to reproduce the sum in the Rademacher expansion"
+latest = ["2610.12550", "2211.06873"]
 
 [[problem]]
 id = "Q0968"
@@ -1396,9 +1398,10 @@ year = 2022
 cites = 113
 settled_by = "A gravity calculation of the two-centre contribution, compared with the known exact formula."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2507.07166 finds multicentre saddles of the gravitational index in flat four-dimensional supergravity that account for wall-crossing jumps. We found no full comparison with the exact N=4 two-centre formula."
+looked = "2026-12-26"
+latest = ["2507.07166", "2610.12550"]
 
 [[problem]]
 id = "Q0970"
@@ -1411,9 +1414,11 @@ year = 2012
 cites = 836
 settled_by = "A proof with a clear definition of the mass and the ring, or a solution that beats the limit without forming a horizon."
 also = ["2305.04360"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No general proof or precise statement found. 2607.15761 reports compact light-pulse states exceeding the hoop limit, while 2611.13266 finds rotating dust obeys it within 14% with quasilocal mass. The verdict depends on which mass is used."
+looked = "2026-12-26"
+latest = ["2607.15761", "2611.13266", "2607.00390"]
+flag = "Badly put until the mass and hoop are defined."
 
 [[problem]]
 id = "Q0972"
@@ -1426,9 +1431,10 @@ year = 2019
 cites = 59
 settled_by = "A symmetry argument that fixes the near-cold behaviour at strong force, or a correction that shows the match is accidental."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2203.01331 derives the near-BPS spectrum, including a gap, from the gravity path integral with an N=2 super-Schwarzian mode. We found no derivation from the strongly coupled field theory of why the simple formula works."
+looked = "2026-12-26"
+latest = ["2203.01331"]
 
 [[problem]]
 id = "Q0973"
@@ -1441,10 +1447,11 @@ year = 2023
 cites = 9
 settled_by = "The entropy worked out with the full set of long-range terms known for a massless field."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched citers and several phrasings; no calculation with the full curvature expansion found. The source 2303.17621 itself says cubic and higher terms are an open question. 2501.14516 gets a finite entropy, but with a logarithmic form factor."
+looked = "2026-12-26"
 context_after = "this is expected to come at the expense of fine-tuning infinitely many coefficients in the effective action"
+latest = ["2303.17621", "2501.14516"]
 
 [[problem]]
 id = "Q0975"
@@ -1457,9 +1464,10 @@ year = 2021
 cites = 31
 settled_by = "A derivation of the island formula in a solvable model other than the simplest one, such as a flat-space two-dimensional model."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2004.13857 builds replica wormholes in the flat-space RST model only locally near the surface. 2603.09763 solves the replica deformation globally to first order near n=1 for its eternal black hole. Finite n and evaporating holes remain."
+looked = "2026-12-26"
+latest = ["2004.13857", "2603.09763", "2607.24883"]
 
 [[problem]]
 id = "Q0976"
@@ -1472,9 +1480,10 @@ year = 2019
 cites = 62
 settled_by = "A proof that links the two conditions for any such field, or an example where the limits come apart."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2612.08194 and 2607.16216 explore holographic links between the two conditions, and 2401.07866 tests excited scalar fields. None proves why the limits agree for a general field profile."
+looked = "2026-12-26"
+latest = ["2612.08194", "2607.16216", "2401.07866"]
 
 [[problem]]
 id = "Q0977"
@@ -1487,9 +1496,10 @@ year = 2024
 cites = 6
 settled_by = "A reliable calculation of late radiation in string theory or another complete theory, for a black hole made by collapse."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2606.20314 finds the glow stops near the scrambling time in a nonlocal toy model inspired by string field theory, and 2604.04774 finds very long evaporation in a noncommutative model. Neither is a calculation in full string theory."
+looked = "2026-12-26"
+latest = ["2606.20314", "2604.04774"]
 
 [[problem]]
 id = "Q1007"
@@ -1502,9 +1512,11 @@ year = 2019
 cites = 8
 settled_by = "A solution without struts or supersymmetry found numerically, or a proof that some strut always remains."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2510.05200 gives smooth, horizonless, non-supersymmetric rotating solutions of five-dimensional minimal supergravity, regular at the bubble, with one extra circle direction. That is a strut-free example. Several-bubble and fully five-dimensional flat cases were not checked."
+looked = "2026-12-26"
+latest = ["2510.05200", "0909.3289"]
+flag = "One example settles existence only; 0909.3289 has smooth solitons older than the source."
 
 [[problem]]
 id = "Q1049"

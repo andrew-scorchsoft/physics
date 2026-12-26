@@ -542,22 +542,25 @@
 <a id="q0999"></a>
 ### Q0999 · Do gravity's collision formulas keep their unusual purity at higher precision?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In the most symmetric theories of gluons and gravity, collision formulas so far are built only from functions of the same level of complexity. For gravity there are hints that this must fail, because some pieces behave badly at very high energy. Does it fail, or do the bad pieces cancel?
 - **In the authors' words:** "Whether this property persists at higher numbers of loops or legs is an outstanding open question which the present work touches on." ... "Following common `integrand lore' that logarithmic singularities imply uniform transcendentality of amplitudes" [1901.08563](https://arxiv.org/abs/1901.08563) (2019), Leading singularities.
 - **What would settle it:** The six-particle two-loop formula or the five-particle three-loop formula in maximal supergravity.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for the two-loop six-point and three-loop five-point maximal supergravity results. 2608.05973 builds the three-loop five-point integrand but not its integrated form, and 2612.39333 now supplies all two-loop six-point massless integrals. No integrated answer found. Looked on 2026-12-26.
+- **Later papers opened:** [2608.05973](https://arxiv.org/abs/2608.05973), [2612.39333](https://arxiv.org/abs/2612.39333)
+- **Note from the check:** Now reachable: the needed integrals were published in December 2026..
 
 <a id="q1000"></a>
 ### Q1000 · Can the gluon formulas that make gravity be found at five loops?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Gluon collision formulas arranged in a special way can be squared to give graviton collisions. The arrangement is known up to four rounds of quantum correction, but nobody has found it at five or six. Does it exist there?
 - **In the authors' words:** "known at the four-point level through four loops and for five-point amplitudes at least through two loops" ... "finding the corresponding Jacobi-satisfying numerators remains a technically difficult open problem" [2211.00638](https://arxiv.org/abs/2211.00638) (2022), Introduction.
 - **What would settle it:** An explicit five-loop arrangement found by computer algebra, or a proof that the needed equations have no solution.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** No five-loop four-gluon form or no-go proof found. 2609.10693 shows an obstruction for six gluons at one loop in pure Yang-Mills, which is a different case, and 2608.05973 reaches only three loops at five points. Looked on 2026-12-26.
+- **Later papers opened:** [2609.10693](https://arxiv.org/abs/2609.10693), [2608.05973](https://arxiv.org/abs/2608.05973)
 
 <a id="q1020"></a>
 ### Q1020 · Can particle collision odds be read off as the volume of a shape?

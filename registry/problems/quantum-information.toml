@@ -685,9 +685,10 @@ year = 2024
 cites = 22
 settled_by = "A construction of such states with energy below the black hole threshold, or an efficient test that detects them."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The source 2411.04978 poses it. No construction below the black hole threshold, and no efficient test for low-energy states, was found."
+looked = "2026-12-26"
+latest = ["2411.04978"]
 
 [[problem]]
 id = "Q1059"

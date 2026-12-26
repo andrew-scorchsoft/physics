@@ -677,12 +677,13 @@
 <a id="q1016"></a>
 ### Q1016 · Does a different kind of brane rescue one string model of inflation?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In blow-up inflation, the early universe is driven by the shrinking of a small bump in string theory's hidden dimensions. Quantum corrections from strings on nearby branes seem to make the energy too steep. If a different kind of brane, called a Euclidean D3-brane, does the work, do those corrections go away?
 - **In the authors' words:** "will address the eta problem of blow-up inflation remains an open question that could be resolved by direct computation" [1404.2601](https://arxiv.org/abs/1404.2601) (2014), Blow-up Inflation.
 - **What would settle it:** A string calculation of the correction with Euclidean D3-branes in place of the usual ones, giving its size.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2502.14953 and the overview 2604.07288 treat loop corrections as generally present and build inflation from them. We found no string calculation of the correction with Euclidean D3-branes. Looked on 2026-12-26.
+- **Later papers opened:** [2604.07288](https://arxiv.org/abs/2604.07288), [2502.14953](https://arxiv.org/abs/2502.14953)
 
 <a id="q1026"></a>
 ### Q1026 · Do basic principles limit inflation when its fields ripple at different speeds?

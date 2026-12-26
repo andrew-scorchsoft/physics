@@ -1112,62 +1112,71 @@
 <a id="q0944"></a>
 ### Q0944 · How often can Newton's laws break down for five or more charges?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Newton's laws with inverse-square forces can break down, for instance if particles collide or are flung away infinitely fast. For up to four particles this is known to need starting conditions of zero probability. Is that also true for five or more?
 - **In the authors' words:** "An existence question arises in many physical theories and is often remarkably difficult" ... "is still an open problem for more than 4 particles" [0711.0035](https://arxiv.org/abs/0711.0035) (2007), Introduction.
 - **What would settle it:** A proof that breakdowns have probability zero for any number of particles, or a counterexample with nonzero probability.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.00876 shows singularities are improbable when the interacting subsystems have at most four particles, and 2609.00793 simplifies the proof that collisions have measure zero. The general case of five or more is stated as open. Looked on 2026-12-26.
+- **Later papers opened:** [2609.00876](https://arxiv.org/abs/2609.00876), [2609.00793](https://arxiv.org/abs/2609.00793)
 
 <a id="q0948"></a>
 ### Q0948 · Do the deeper rules of sphere packing carry over to quantum gravity?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** One method that limits how densely spheres can be packed is mathematically the same as one that limits three-dimensional quantum gravity. Both subjects also have stronger methods. Do the stronger methods match up too, so that a gain in one helps the other?
 - **In the authors' words:** "We do not know whether the additional constraints on CFTs, beyond the spinless modular bootstrap, have any relationship to the additional constraints on sphere packings that go beyond the Cohn-Elkies method." [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Discussion.
 - **What would settle it:** An exact map between a stronger sphere-packing bound and a stronger bound on two-dimensional quantum theories, or a clear mismatch.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2606.13771 applies bootstrap-style semidefinite bounds to lattices and gets sharp cases in 2, 4, 8 and 24 dimensions. It is not an exact map between stronger packing bounds and stronger quantum-theory bounds. Looked on 2026-12-26.
+- **Later papers opened:** [2606.13771](https://arxiv.org/abs/2606.13771), [2205.00025](https://arxiv.org/abs/2205.00025)
 
 <a id="q0961"></a>
 ### Q0961 · Can the 64 subsets of six things be drawn as nested balls?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Solved · Not started**
 
 - **The question:** A causal set is a list of which events come before which. The 64 subsets of six things, ordered by inclusion, form a small example that is suspected not to fit in any flat spacetime, of any dimension, which is the same as saying it can't be drawn as nested balls. Is that true?
 - **In the authors' words:** "of subsets of a 6-element set is not a sphere order in any dimension" ... "It is remarkable that this concrete question is apparently not easy to answer computationally" [1510.05612](https://arxiv.org/abs/1510.05612) (2015), Poisson processes in Lorentzian manifolds.
 - **What would settle it:** A computer-checked proof that no arrangement of balls has this pattern, or an arrangement that does.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.02329 proves that the 64 subsets of six things cannot be drawn as nested balls, so they do not embed in flat spacetime of any dimension. October 2026 preprint; we found no independent check. Looked on 2026-12-26.
+- **Later papers opened:** [2610.02329](https://arxiv.org/abs/2610.02329)
+- **Note from the check:** Recent unchecked preprint..
 
 <a id="q0988"></a>
 ### Q0988 · Are the jump numbers in string theory's sums always whole numbers?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The main sum of a simplified string theory never settles down, and repairing it produces a pattern of singular points. Each point carries a number, a Stokes constant, that turned out to be whole in every example tried. Is it always whole, and does it count something geometric?
 - **In the authors' words:** "we conjecture that the corresponding Stokes constants are integer invariants of the Calabi" [2104.07437](https://arxiv.org/abs/2104.07437) (2021), text.
 - **What would settle it:** High-precision calculations for new shapes that look for a non-integer, or a proof that ties the numbers to a known count of geometric objects.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2604.19731 ties the jump structure to wall-crossing of Donaldson-Thomas counts and matches values for local P2. The review 2611.15480 still calls the general relation conjectural. No non-integer example found. Looked on 2026-12-26.
+- **Later papers opened:** [2604.19731](https://arxiv.org/abs/2604.19731), [2611.15480](https://arxiv.org/abs/2611.15480)
 
 <a id="q1004"></a>
 ### Q1004 · Does quantum gravity prove an old conjecture about curved surfaces?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In string theory's hidden shapes, a class of surface that meets every curve non-negatively is called nef. Physics suggests that every such class contains a real surface, because every allowed charge should be carried by something. Mathematicians haven't proved this for three-dimensional Calabi-Yau shapes, so is it true?
 - **In the authors' words:** "we only need the nef condition in order to get a supergravity string in the geometric setting" ... "This conjecture is an open question of mathematics which has been discussed in the mathematics literature for several decades" [2004.14401](https://arxiv.org/abs/2004.14401) (2020), Supergravity strings from wrapped M5 branes.
 - **What would settle it:** A proof for the remaining cases, or a search through known Calabi-Yau shapes that finds a class with no surface.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2603.11173 finds classes in the effective cone with no holomorphic surface, but that concerns a wider cone than nef classes. No proof or nef counterexample found. Looked on 2026-12-26.
+- **Later papers opened:** [2603.11173](https://arxiv.org/abs/2603.11173)
+- **Note from the check:** Long-standing question in algebraic geometry..
 
 <a id="q1006"></a>
 ### Q1006 · Is the round four-sphere the only perfectly balanced shape of its kind?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** An Einstein space is one whose curvature is evenly balanced, like empty space with vacuum energy. The four-sphere matters because it's the leading shape in the quantum state count of an expanding universe. In many other dimensions, spheres can be bent into other balanced shapes, but is that possible in four?
 - **In the authors' words:** "it is not yet known whether there exists any Einstein metric other than the round four-sphere" [2309.02480](https://arxiv.org/abs/2309.02480) (2023), Introduction.
 - **What would settle it:** A proof that only the round shape works, or a second balanced shape found by computer and then confirmed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2605.24859 classifies closed four-dimensional Einstein spaces with at least three dimensions of symmetry, leaving only the round metric on the four-sphere in that class. Less symmetric metrics remain open. Looked on 2026-12-26.
+- **Later papers opened:** [2605.24859](https://arxiv.org/abs/2605.24859), [1801.10305](https://arxiv.org/abs/1801.10305)
+- **Note from the check:** A claimed two-symmetry result, 2610.12210, carries a withdrawal request, so it was not used..
 
 <a id="q1044"></a>
 ### Q1044 · Can a quantum counting formula be extended to mirror images of three-dimensional shapes?

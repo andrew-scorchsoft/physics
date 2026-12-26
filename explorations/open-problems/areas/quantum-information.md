@@ -430,12 +430,13 @@
 <a id="q0979"></a>
 ### Q0979 · Can nearly calm quantum states hide how entangled they are?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some quantum states look highly entangled but aren't, and no practical computation can tell. If holography is right, that makes the shape of space hard to read from its twin quantum theory. But the known examples hold so much energy that they might collapse into black holes, so do low-energy examples exist?
 - **In the authors' words:** "A natural open question is if our pseudoentanglement construction can be improved so that the pseudoentangled boundary state is also low-energy with respect to a given Hamiltonian." [2411.04978](https://arxiv.org/abs/2411.04978) (2024), Discussion sec:discussion.
 - **What would settle it:** A construction of such states with energy below the black hole threshold, or an efficient test that detects them.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source 2411.04978 poses it. No construction below the black hole threshold, and no efficient test for low-energy states, was found. Looked on 2026-12-26.
+- **Later papers opened:** [2411.04978](https://arxiv.org/abs/2411.04978)
 
 <a id="q1059"></a>
 ### Q1059 · Can any quantum link that beats Bell's test be turned into a secret code?

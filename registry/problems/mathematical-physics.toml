@@ -1795,10 +1795,11 @@ year = 2007
 cites = 24
 settled_by = "A proof that breakdowns have probability zero for any number of particles, or a counterexample with nonzero probability."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2609.00876 shows singularities are improbable when the interacting subsystems have at most four particles, and 2609.00793 simplifies the proof that collisions have measure zero. The general case of five or more is stated as open."
+looked = "2026-12-26"
 context = "An existence question arises in many physical theories and is often remarkably difficult"
+latest = ["2609.00876", "2609.00793"]
 
 [[problem]]
 id = "Q0948"
@@ -1811,9 +1812,10 @@ year = 2019
 cites = 123
 settled_by = "An exact map between a stronger sphere-packing bound and a stronger bound on two-dimensional quantum theories, or a clear mismatch."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2606.13771 applies bootstrap-style semidefinite bounds to lattices and gets sharp cases in 2, 4, 8 and 24 dimensions. It is not an exact map between stronger packing bounds and stronger quantum-theory bounds."
+looked = "2026-12-26"
+latest = ["2606.13771", "2205.00025"]
 
 [[problem]]
 id = "Q0961"
@@ -1826,10 +1828,12 @@ year = 2015
 cites = 10
 settled_by = "A computer-checked proof that no arrangement of balls has this pattern, or an arrangement that does."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "solved"
+state_note = "2610.02329 proves that the 64 subsets of six things cannot be drawn as nested balls, so they do not embed in flat spacetime of any dimension. October 2026 preprint; we found no independent check."
+looked = "2026-12-26"
 context = "of subsets of a 6-element set is not a sphere order in any dimension"
+latest = ["2610.02329"]
+flag = "Recent unchecked preprint."
 
 [[problem]]
 id = "Q0988"
@@ -1842,9 +1846,10 @@ year = 2021
 cites = 50
 settled_by = "High-precision calculations for new shapes that look for a non-integer, or a proof that ties the numbers to a known count of geometric objects."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2604.19731 ties the jump structure to wall-crossing of Donaldson-Thomas counts and matches values for local P2. The review 2611.15480 still calls the general relation conjectural. No non-integer example found."
+looked = "2026-12-26"
+latest = ["2604.19731", "2611.15480"]
 
 [[problem]]
 id = "Q1004"
@@ -1857,10 +1862,12 @@ year = 2020
 cites = 75
 settled_by = "A proof for the remaining cases, or a search through known Calabi-Yau shapes that finds a class with no surface."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2603.11173 finds classes in the effective cone with no holomorphic surface, but that concerns a wider cone than nef classes. No proof or nef counterexample found."
+looked = "2026-12-26"
 context = "we only need the nef condition in order to get a supergravity string in the geometric setting"
+latest = ["2603.11173"]
+flag = "Long-standing question in algebraic geometry."
 
 [[problem]]
 id = "Q1006"
@@ -1873,9 +1880,11 @@ year = 2023
 cites = 33
 settled_by = "A proof that only the round shape works, or a second balanced shape found by computer and then confirmed."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2605.24859 classifies closed four-dimensional Einstein spaces with at least three dimensions of symmetry, leaving only the round metric on the four-sphere in that class. Less symmetric metrics remain open."
+looked = "2026-12-26"
+latest = ["2605.24859", "1801.10305"]
+flag = "A claimed two-symmetry result, 2610.12210, carries a withdrawal request, so it was not used."
 
 [[problem]]
 id = "Q1044"

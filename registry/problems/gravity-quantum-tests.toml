@@ -408,9 +408,10 @@ year = 2022
 cites = 59
 settled_by = "A direct-action theory that reproduces full general relativity, including gravitational waves, or a proof that none can."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for direct-action forms of general relativity. 2607.21649 reviews the Hoyle-Narlikar theory and 2607.08134 discusses the idea conceptually. Neither gives a full direct-action version of general relativity with waves, or a no-go."
+looked = "2026-12-26"
+latest = ["2607.21649", "2607.08134"]
 
 [[problem]]
 id = "Q0936"
@@ -423,9 +424,10 @@ year = 2022
 cites = 17
 settled_by = "A proof of the conjecture for a simple quantum field, or an example where the extra data stays free."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2412.08402 proves a well-posed starting problem for a special class, and 2604.01047 studies linear instability. The conjecture of 2205.11671 for an ordinary quantum field without extra symmetry still has no proof that we found."
+looked = "2026-12-26"
+latest = ["2412.08402", "2604.01047", "2205.11671"]
 
 [[problem]]
 id = "Q0937"
@@ -438,10 +440,11 @@ year = 2020
 cites = 16
 settled_by = "A general construction of starting data that provably lead to finite energy density, or a proof that some spacetimes allow none."
 also = ["2110.01719", "2205.11671"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2406.01498 gives a condition on a single surface meant to capture the Hadamard property, and 2412.08402 proves well-posedness for a special class. No general construction of suitable starting data found."
+looked = "2026-12-26"
 context_after = "The upcoming work shows that it is in principle possible to prescribe initial data for a Klein-Gordon field"
+latest = ["2406.01498", "2412.08402", "2205.11671"]
 
 [[problem]]
 id = "Q0938"
@@ -454,9 +457,10 @@ year = 2022
 cites = 16
 settled_by = "An explicit reduced energy formula with second-order equations and sensible new solutions, or a proof that none is consistent."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched order reduction and runaway solutions in semiclassical stars. 2607.11737 was the closest recent paper opened. No halfway reduction with second-order equations, or proof against one, was found."
+looked = "2026-12-26"
+latest = ["2607.11737"]
 
 [[problem]]
 id = "Q0939"
@@ -469,9 +473,10 @@ year = 2025
 cites = 2
 settled_by = "A precise test on the state, such as a bound on its energy fluctuations, shown to control the error against a full quantum treatment."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2512.17789 renormalises stress-energy fluctuations and gives a criterion that some squeezed states fail. 2605.24103 proposes a test where the shortcut breaks. Neither proves a bound on the error against full quantum gravity."
+looked = "2026-12-26"
+latest = ["2512.17789", "2605.24103", "2509.02051"]
 
 [[problem]]
 id = "Q0940"
@@ -484,10 +489,11 @@ year = 2019
 cites = 55
 settled_by = "A derivation of the scaling for a many-particle body from one consistent deformed theory, which would show what existing pendulum limits really mean."
 also = ["1203.6191"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "1912.07093 proposes a different uncertainty rule that avoids the many-particle problem. We found no agreed derivation of the scaling from one deformed theory. 2510.00057 still proposes tests with kilogram-scale oscillators."
+looked = "2026-12-26"
 context = "have been derived for point particles and not for centre of mass (COM) modes of multi-particle objects"
+latest = ["1912.07093", "1908.11164", "2510.00057"]
 
 [[problem]]
 id = "Q0941"
@@ -500,9 +506,10 @@ year = 2017
 cites = 916
 settled_by = "The same two-mass calculation done in several quantum gravity theories, showing whether any difference from the standard answer survives."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only."
+looked = "2026-12-26"
+latest = ["2511.02683", "2401.14342", "2612.39828"]
 
 [[problem]]
 id = "Q0942"
@@ -515,10 +522,11 @@ year = 2017
 cites = 916
 settled_by = "An explicit pair of coordinate-independent gravitational quantities whose clash is needed for the entanglement."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2610.35253 proposes a phase witness that isolates the commutator of the gravitational field, and 2606.03671 studies light-cone shifts as noncommuting observables. We found no agreed coordinate-free pair shown to be needed for the entanglement."
+looked = "2026-12-26"
 context = "the conclusion is that the field must have at least two non-commuting observables"
+latest = ["2610.35253", "2606.03671"]
 
 [[problem]]
 id = "Q0943"
@@ -531,9 +539,10 @@ year = 2017
 cites = 4
 settled_by = "A derived set of equations that obeys Einstein's consistency conditions, or a proof that energy conservation always fails."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No consistent covariant derivation or no-go proof found. 1910.06473 discusses failure of energy conservation in semiclassical schemes, and 2302.10235 gives a related set of semiclassical equations without a full covariant derivation."
+looked = "2026-12-26"
+latest = ["2302.10235", "1910.06473", "1902.02188"]
 
 [[problem]]
 id = "Q1018"
@@ -546,7 +555,9 @@ year = 2017
 cites = 4
 settled_by = "The electric version written out in full, with its extra noise compared with existing atomic and charged-particle data."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched for classical electromagnetism with collapse or hybrid noise. 2203.01982 proves a decoherence and diffusion trade-off for any hybrid theory but applies it to gravity. No electric version with experimental limits found."
+looked = "2026-12-26"
 context = "we might consider a straightforward electrostatic analogue of TD's equation"
+latest = ["2203.01982"]
+flag = "The general trade-off in 2203.01982 may make this a short calculation."

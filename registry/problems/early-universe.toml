@@ -1078,9 +1078,10 @@ year = 2014
 cites = 689
 settled_by = "A string calculation of the correction with Euclidean D3-branes in place of the usual ones, giving its size."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2502.14953 and the overview 2604.07288 treat loop corrections as generally present and build inflation from them. We found no string calculation of the correction with Euclidean D3-branes."
+looked = "2026-12-26"
+latest = ["2604.07288", "2502.14953"]
 
 [[problem]]
 id = "Q1026"

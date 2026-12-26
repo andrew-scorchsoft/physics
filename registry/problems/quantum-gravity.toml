@@ -1953,9 +1953,10 @@ year = 2020
 cites = 159
 settled_by = "A spinning solution derived from the theory's effective equations, compared with the versions made by the trick."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2409.17099 and 2603.25084 still build spinning versions with the Newman-Janis trick, and 2207.03797 says a consistent construction is lacking. No solution derived from the theory's own equations found."
+looked = "2026-12-26"
+latest = ["2603.25084", "2409.17099", "2207.03797"]
 
 [[problem]]
 id = "Q0951"
@@ -1968,9 +1969,10 @@ year = 2022
 cites = 86
 settled_by = "Larger calculations with more matter interactions that show whether the limit stays put or disappears."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2302.10989 finds signs that the bound for a shift-symmetric scalar is a truncation artefact when more interactions are kept. We found no matching result for realistic matter with fermions and gauge fields."
+looked = "2026-12-26"
+latest = ["2302.10989", "2212.07456"]
 
 [[problem]]
 id = "Q0954"
@@ -1983,10 +1985,11 @@ year = 2019
 cites = 72
 settled_by = "The same measurable quantity, such as a scattering rate, computed with each method and compared."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "1710.02457 finds the same one-loop action in two formulations, and 2105.13886 and 2107.01371 give formal equivalence arguments for particular measures. 2610.03479 still expects differences in general. No measurable quantity compared across all methods."
+looked = "2026-12-26"
 context = "The unimodularity condition is imposed differently from the procedure we adopt in this work"
+latest = ["1710.02457", "2105.13886", "2107.01371", "2610.03479"]
 
 [[problem]]
 id = "Q0955"
@@ -1999,9 +2002,10 @@ year = 2006
 cites = 301
 settled_by = "A condition on states of quantum gravity that reduces to the known short-distance rule when spacetime is nearly classical."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched Hadamard conditions with background-independent and loop approaches. 2606.22767 examines why the short-distance rule is used on fixed spacetimes, and 2610.31214 builds states for linearised gravity. No full quantum gravity version found."
+looked = "2026-12-26"
+latest = ["2606.22767", "2610.31214"]
 
 [[problem]]
 id = "Q0956"
@@ -2014,10 +2018,12 @@ year = 2021
 cites = 11
 settled_by = "The authors' proposed numerical check: diagonalise the volume operator at a four-way junction and see whether the key numbers are nonzero."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "The proposed check was not found. 2606.18397 gives a faster way to apply the volume operator, and 2604.14067 finds physical states numerically in a simplified Euclidean model, so the test looks reachable now."
+looked = "2026-12-26"
 context = "a reasonable expectation that this constraint action does display propagation"
+latest = ["2606.18397", "2604.14067", "2603.29839"]
+flag = "Self-contained numerical check with new tools available."
 
 [[problem]]
 id = "Q0957"
@@ -2030,9 +2036,11 @@ year = 2024
 cites = 13
 settled_by = "A solution for collapse with pressure or a scalar field in these models that stays smooth, or a general proof that it can't."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2312.15505 already gives a covariant dust model with no singularity, by choosing a different metric factor. 2412.17678 finds a bounce with pressure, but not in a covariant version. Covariant pressure or scalar-field collapse not found."
+looked = "2026-12-26"
+latest = ["2412.18054", "2312.15505", "2412.17678"]
+flag = "An older paper avoids the singularity for dust, so the premise depends on the model."
 
 [[problem]]
 id = "Q0958"
@@ -2045,9 +2053,11 @@ year = 2024
 cites = 9
 settled_by = "A solution carried past the point where the shells cross, for example with shock-wave methods, that shows what lies beyond."
 also = ["2312.02032"]
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.18618 continues the collapse past shell crossings as a thin shell and finds a wormhole to another universe. 2505.01846 argues that a shock-wave treatment is unsuitable, so the outcome depends on the method."
+looked = "2026-12-26"
+latest = ["2601.18618", "2505.01846", "2605.07848"]
+flag = "Disputed between methods."
 
 [[problem]]
 id = "Q0959"
@@ -2060,9 +2070,10 @@ year = 2020
 cites = 3
 settled_by = "A derivation of Einstein's equations as the large-scale limit of causal set dynamics, or a proof that non-local terms survive."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "No derivation of Einstein's equations from causal set dynamics found. 2610.36695 proves curvature can be recovered from order and counting for points scattered in a fixed spacetime, which is about geometry, not dynamics."
+looked = "2026-12-26"
+latest = ["2610.36695"]
 
 [[problem]]
 id = "Q0960"
@@ -2075,10 +2086,12 @@ year = 2023
 cites = 1
 settled_by = "An exact or computer count of the triples for a flat horizon in 2+1 dimensions."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2404.11670 finds finite molecule numbers proportional to area by simulation in 2+1 and 3+1 dimensions, but with a different pattern. No count of the triples described in 2307.04150 was found."
+looked = "2026-12-26"
 context = "there are indications that the case"
+latest = ["2404.11670", "2307.04150"]
+flag = "Self-contained calculation; a triple pattern was already doubted there on qualitative grounds."
 
 [[problem]]
 id = "Q0962"
@@ -2091,10 +2104,11 @@ year = 2015
 cites = 10
 settled_by = "A proof that no such growth rule gives the scattered pattern, or an explicit rule that does."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched sequential growth with sprinkling and Minkowski space. The survey 1510.05612 poses it, and no published proof or explicit rule was found. One non-refereed preprint outside arXiv mentions a related growth law."
+looked = "2026-12-26"
 context = "random causal set whose distribution is that of a Poisson process in (to be specific) the future light cone of a point in"
+latest = ["1510.05612"]
 
 [[problem]]
 id = "Q0963"
@@ -2107,10 +2121,11 @@ year = 2020
 cites = 9
 settled_by = "A common set of test webs, with known answers where possible, on which all the published recipes are run and compared."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2612.06899 compares distance estimators on a suite of test spacetimes, 2610.36695 proves convergence for one curvature recipe, and 2610.03247 shows link-based measures can stay biased. No common benchmark of all recipes found."
+looked = "2026-12-26"
 context = "approaches to deriving quantum dynamics, etc.), there remain many details still to be clarified"
+latest = ["2612.06899", "2610.36695", "2610.03247"]
 
 [[problem]]
 id = "Q0964"
@@ -2123,9 +2138,10 @@ year = 2012
 cites = 20
 settled_by = "An exact solution of a standard magnet model on two-dimensional causal triangulations, checked against the computer results."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2501.17930 proves for frozen (quenched) causal triangulations that magnet exponents match the flat lattice, and 2504.01134 studies the interacting model approximately. No exact solution with matter acting back on geometry found."
+looked = "2026-12-26"
+latest = ["2501.17930", "2504.01134"]
 
 [[problem]]
 id = "Q0965"
@@ -2138,9 +2154,10 @@ year = 2026
 cites = 2
 settled_by = "A rule derived from the sum itself that agrees with exact answers in cases where a dual quantum theory is solved."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "2601.23197 finds the Kontsevich-Segal-Witten rule matches index convergence in AdS5, but 2609.35961 finds its full version too strict, and 2605.08335 proposes a weaker one. No rule derived from the sum itself."
+looked = "2026-12-26"
+latest = ["2601.23197", "2609.35961", "2605.08335"]
 
 [[problem]]
 id = "Q0971"
@@ -2153,9 +2170,11 @@ year = 2019
 cites = 50
 settled_by = "A gravity model with real waves in which both routes can be completed and compared."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "Searched reduced and Dirac quantisation with gravity, waves and information at the edge. No model with real waves completed and compared by both routes was found."
+looked = "2026-12-26"
+latest = []
+flag = "No recent paper opened on this question."
 
 [[problem]]
 id = "Q1017"
@@ -2168,9 +2187,10 @@ year = 2021
 cites = 10
 settled_by = "A rule based only on the web of points that gives entropy proportional to horizon size in several curved examples."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "open"
+state_note = "2606.00311 studies the spectrum used for the cut and 2602.16782 gives a covariant spectral entropy method. We found no rule from the web alone tested in several curved cases."
+looked = "2026-12-26"
+latest = ["2606.00311", "2602.16782", "2212.13586"]
 
 [[problem]]
 id = "Q1019"
@@ -2183,9 +2203,11 @@ year = 2015
 cites = 10
 settled_by = "A proved condition on a rule's numbers that decides whether such pinch points keep appearing."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
+state = "partly"
+state_note = "Rules equivalent to fixed-probability percolation have endless pinch points. The survey 1510.05612 gives a conjectured threshold for other rules but calls a proof work in progress. 2212.01149 studies such universes without a general condition."
+looked = "2026-12-26"
+latest = ["1510.05612", "2212.01149", "gr-qc/0209020"]
+flag = "The partial results are older than the source; the conjectured threshold is explicit."
 
 [[problem]]
 id = "Q1027"

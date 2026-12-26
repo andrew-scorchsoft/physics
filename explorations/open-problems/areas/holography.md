@@ -1001,130 +1001,143 @@
 <a id="q0949"></a>
 ### Q0949 · Can sphere packing geometry tighten the limit on the lightest black hole?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In three-dimensional gravity, consistency rules cap the mass of the lightest thing beyond gravitons. A geometric trick improves the matching limit for sphere packing, and computer results suggest a similar gain should exist for gravity. What replaces the trick there?
 - **In the authors' words:** "For the Virasoro bootstrap, we do not know of any analogue of spherical codes or the geometric argument above." [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Discussion.
 - **What would settle it:** A proof of the stronger limit suggested by numerics, about the central charge divided by 9.08, or a proof that it can't be reached this way.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2610.31413 still quotes the best proved limit as c/8.5 and the numerical one as about c/9.1. No argument replacing the geometric trick was found. Looked on 2026-12-26.
+- **Later papers opened:** [2610.31413](https://arxiv.org/abs/2610.31413)
 
 <a id="q0969"></a>
 ### Q0969 · Can you put a finite wall in quantum gravity's hologram in real dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In two dimensions, a special change to a quantum theory seems to match cutting off its curved-space twin at a finite wall. In our number of dimensions the same change is defined only when the theory has endlessly many parts, so gravity is classical. Does it make sense at finite size?
 - **In the authors' words:** "Similar ideas have been pursued in other dimensions" ... "it is still an open question how to define the deformation outside the semi-classical large" [2006.01835](https://arxiv.org/abs/2006.01835) (2020), Introduction.
 - **What would settle it:** A finite, well-defined version of the change in three or more dimensions, or a proof that infinities can't be removed.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2510.01099, 2609.10684 and 2610.37776 study related deformations, but we found no finite-N definition in three or more dimensions and no proof against one. Looked on 2026-12-26.
+- **Later papers opened:** [2510.01099](https://arxiv.org/abs/2510.01099), [2609.10684](https://arxiv.org/abs/2609.10684), [2610.37776](https://arxiv.org/abs/2610.37776)
 
 <a id="q0974"></a>
 ### Q0974 · Is our best theory of quantum gravity secretly an average of many theories?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** String theory in one curved space is believed to equal a single quantum theory, N=4 super Yang-Mills. But gravity includes wormholes that link separate worlds, which would make it an average over many theories. Do extra stringy effects remove the wormhole problem, or is the twin really one of many?
 - **In the authors' words:** "There has not been any entirely satisfactory resolution to this puzzle." ... "or whether this bulk theory is in fact dual to an ensemble of field theories with only one member of the ensemble being given by" [2010.06602](https://arxiv.org/abs/2010.06602) (2020), AdS/CFT and the factorisation problem.
 - **What would settle it:** A string calculation in this space in which contributions from linked worlds cancel exactly, or a second theory with the same gravity twin.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.16113 finds when gravity's sum can be read as an average, and 2611.23392 shows wormhole contributions depend on boundary conditions. No string calculation of exact cancellation in AdS5 found. Looked on 2026-12-26.
+- **Later papers opened:** [2609.16113](https://arxiv.org/abs/2609.16113), [2611.23392](https://arxiv.org/abs/2611.23392), [2602.15120](https://arxiv.org/abs/2602.15120)
 
 <a id="q0978"></a>
 ### Q0978 · What do extra infinities in a curved-space string theory mean for its twin?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** String theory in three-dimensional curved space has a proposed twin in two dimensions. Collision formulas on the string side become infinite at a grid of special energies, but the twin explains only one row of the grid. What produces the rest?
 - **In the authors' words:** "is understood from the dual CFT perspective" ... "it would be interesting to understand the roles that the poles" [2404.07296](https://arxiv.org/abs/2404.07296) (2024), Future directions.
 - **What would settle it:** A calculation in the twin theory that gives the missing infinities with the right strengths, or a proof that it can't.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2609.35495 finds the pole structure for any number of strings from differential equations, but matches the twin theory only for a subset of poles. The remaining residues are left to compute. Looked on 2026-12-26.
+- **Later papers opened:** [2609.35495](https://arxiv.org/abs/2609.35495), [2404.07296](https://arxiv.org/abs/2404.07296)
 
 <a id="q0980"></a>
 ### Q0980 · How do you measure entanglement when gravity has extra curvature terms?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** In holography, entanglement is the area of a surface in curved space. When the gravity theory has terms with curvature cubed or higher, the area formula gains corrections that can be split up in more than one way, giving different answers. Which way is right?
 - **In the authors' words:** "the determination of the correct splitting remains an open question in the case of cubic and higher curvature gravity" [2303.13711](https://arxiv.org/abs/2303.13711) (2023), Holographic Entanglement Entropy.
 - **What would settle it:** A derivation of the splitting from the equations of motion, tested against a quantum theory where entanglement is known.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2009.11595 works out cubic theories and shows that different splittings disagree. 2410.18314 avoids the splitting problem for one brane-world setting. No general derivation tested against a known field theory found. Looked on 2026-12-26.
 - **Also named in:** [1411.5579](https://arxiv.org/abs/1411.5579)
+- **Later papers opened:** [2009.11595](https://arxiv.org/abs/2009.11595), [2410.18314](https://arxiv.org/abs/2410.18314)
 
 <a id="q0981"></a>
 ### Q0981 · How do you remove the infinities in a hologram of flat space?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** Celestial holography describes our kind of nearly flat space by a theory on the sky. Raw answers contain infinities, and in curved-space holography there's a standard recipe to remove them without ambiguity. What is the recipe for flat space?
 - **In the authors' words:** "how to perform holographic renormalization remains a (perhaps the) major open question in celestial holography" [2412.09485](https://arxiv.org/abs/2412.09485) (2024), The replica trick in celestial holography.
 - **What would settle it:** A cut-off and set of subtractions that give finite, cut-off-independent answers matching known collision rules.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2404.01113 and 2512.14818 give subtraction recipes, for gravity on hyperbolic slices and for scalar fields with scattering data. No agreed, unambiguous recipe reproducing gravitational scattering in general was found. Looked on 2026-12-26.
+- **Later papers opened:** [2404.01113](https://arxiv.org/abs/2404.01113), [2512.14818](https://arxiv.org/abs/2512.14818), [2612.11897](https://arxiv.org/abs/2612.11897)
 
 <a id="q0982"></a>
 ### Q0982 · Does the hologram of flat space have nothing in it in some dimensions?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A number called the central charge usually counts how much is going on in a quantum theory. For the proposed hologram of flat space, a calculation gives zero whenever the hologram's dimension is a multiple of four, checked up to twenty. Is there really nothing there, or does the count miss something?
 - **In the authors' words:** "at least up to the largest value we checked" ... "This raises the tantalizing question of whether CCFTs with" [2412.09485](https://arxiv.org/abs/2412.09485) (2024), Results for EREs.
 - **What would settle it:** A second, independent calculation of the count, for example from the energy response, in the four-dimensional case.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched celestial central charge with dimension, and citers of 2412.09485. No second calculation in dimensions that are multiples of four was found. Looked on 2026-12-26.
+- **Later papers opened:** [2412.09485](https://arxiv.org/abs/2412.09485)
 
 <a id="q0983"></a>
 ### Q0983 · Do quantum effects make one observer's expanding universe differ from another's?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** A smooth expanding de Sitter universe looks the same to every observer. If each observer's region has a finite number of quantum states, that symmetry can't be exact, so different regions may have different laws of motion. Does averaging over many theories bring the symmetry back?
 - **In the authors' words:** "although the coarse grained spectra must be the same to insure a universal semiclassical limit" ... "it is an interesting conjecture that the symmetry-violation is washed out by some form of ensemble averaging" [2106.03964](https://arxiv.org/abs/2106.03964) (2021), Conclusion.
 - **What would settle it:** A solvable quantum model of de Sitter space where the size of the symmetry breaking can be computed with and without averaging.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched static patches, finite entropy, symmetry breaking and averaging. No solvable model measuring the breaking with and without averaging was found. 2512.13650 discusses a different symmetry, time reversal. Looked on 2026-12-26.
+- **Later papers opened:** [2512.13650](https://arxiv.org/abs/2512.13650)
 
 <a id="q0984"></a>
 ### Q0984 · Can the whole shape of space be read from its edge?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In holography, sharp signals in the edge theory reveal which points inside can be joined by light. That gives the shape of space up to an overall stretch at each point. How can the missing local scale be found from the edge in general, including when there are extra dimensions?
 - **In the authors' words:** "To completely determine the bulk geometry, one also needs to know the conformal factor." ... "This remains an open problem in general, however it is known how do to this for some special asymptotically AdS spacetimes" [2003.08409](https://arxiv.org/abs/2003.08409) (2020), Introduction.
 - **What would settle it:** A general recipe that takes edge data and returns the local scale, tested on known curved spaces.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2212.10065 and 2112.11437 recover the metric in special cases, and 2610.38887 reconstructs small disturbances of AdS4. We found no general recipe for the local scale, or one covering extra dimensions. Looked on 2026-12-26.
+- **Later papers opened:** [2610.38887](https://arxiv.org/abs/2610.38887), [2212.10065](https://arxiv.org/abs/2212.10065), [2112.11437](https://arxiv.org/abs/2112.11437)
 
 <a id="q0985"></a>
 ### Q0985 · Can a computer always prove that no flat map fits given entanglement data?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Entanglement amounts at the edge should tell you the shape of space inside, drawn as a network on a surface. When no such network exists, one tangled pattern of paths can prove it. Is there always such a proof, and can it be found quickly?
 - **In the authors' words:** "it suffices to find straddling geodesics forming a graph that cannot be embedded onto" ... "it is unclear whether such certificates exist whenever there is no embeddable graph" [2210.15601](https://arxiv.org/abs/2210.15601) (2022), Size Upper Bound for Embeddable Graphs.
 - **What would settle it:** A proof that a short certificate always exists, or a set of entanglement data with no solution and no such pattern.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2512.24490 settles questions for tree graphs and 2601.19979 uses a learned search. Neither proves that a short certificate always exists for planar graphs, or gives a case without one. Looked on 2026-12-26.
+- **Later papers opened:** [2512.24490](https://arxiv.org/abs/2512.24490), [2601.19979](https://arxiv.org/abs/2601.19979)
 
 <a id="q0986"></a>
 ### Q0986 · Does a proposed entanglement formula for our kind of universe obey quantum rules?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Any real entanglement measure must obey an inequality called strong subadditivity. A recent proposal defines entanglement for an observer in an expanding de Sitter universe and passes the cases tried so far. Does it obey the inequality for every pair of regions, including moving ones?
 - **In the authors' words:** "It would be interesting to examine the complete condition of the finite SSA using the proposed holographic entanglement entropy in static patch holography." [2508.14478](https://arxiv.org/abs/2508.14478) (2025), Finite entropy inequalities: bulk causality vs boundary causality.
 - **What would settle it:** A proof for all regions, or a computer search that finds a pair of regions that breaks it.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** 2508.14478 only constrains its formula using these inequalities. 2511.16098 reports that a different, geodesic definition always violates the boosted version in the static patch, so the moving case is the natural test. Looked on 2026-12-26.
+- **Later papers opened:** [2508.14478](https://arxiv.org/abs/2508.14478), [2511.16098](https://arxiv.org/abs/2511.16098)
 
 <a id="q0991"></a>
 ### Q0991 · Does a family of holographic theories go on forever or loop round?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some three-dimensional quantum theories come in families joined by a dial. In one family found from string theory, the gravity picture breaks down as the dial is turned to one end. Does the theory there become simple and free, as a leading conjecture suggests, or is the end only apparent?
 - **In the authors' words:** "so the question whether this conformal manifold is compact or whether it has a free locus remains open" [2312.13370](https://arxiv.org/abs/2312.13370) (2023), Introduction and summary.
 - **What would settle it:** The spectrum of light strings and branes near that end, or a field theory calculation of what survives there.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** The source 2312.13370 leaves the far end of the family unresolved. 2407.11593 adds black holes across the same family but does not settle the endpoint. No later answer found. Looked on 2026-12-26.
+- **Later papers opened:** [2312.13370](https://arxiv.org/abs/2312.13370), [2407.11593](https://arxiv.org/abs/2407.11593)
 
 <a id="q1015"></a>
 ### Q1015 · Can a universe contain nothing but gravity and black holes?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Partly solved · Not started**
 
 - **The question:** The simplest possible quantum gravity would have only gravitons and black holes, in three-dimensional curved space. Its twin would be a two-dimensional quantum theory with a large gap before the first heavy state, and none is known. Does one exist, or do consistency rules forbid it?
 - **In the authors' words:** "these would be theories of 'pure" 3D gravity, consisting only of gravitons and BTZ black holes" ... "It is an open question whether pure gravity exists as a quantum theory" [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Overview of existing bounds.
 - **What would settle it:** An explicit two-dimensional theory with the required gap, or a consistency calculation that rules the gap out at large size.
-- **Is it still open?** Later papers not checked yet.
+- **Is it still open?** 2609.39930 builds partition functions with whole-number degeneracies and a gap at the black hole threshold for large c, so torus rules alone cannot forbid it. No full theory was built. Recent preprint. Looked on 2026-12-26.
+- **Later papers opened:** [2609.39930](https://arxiv.org/abs/2609.39930), [2610.31413](https://arxiv.org/abs/2610.31413)

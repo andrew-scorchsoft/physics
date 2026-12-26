@@ -708,22 +708,23 @@
 <a id="q0950"></a>
 ### Q0950 · Is the simplest theory of fermions extreme in a wider sense?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** In one-dimensional quantum theories, consistency rules limit the gap to the first new state, and non-interacting fermions hold the record. The authors guess this still holds when the two ways of splitting a collision may contain different states. Is that right?
 - **In the authors' words:** "We conjecture that the s-channel gap in this more general problem is still maximized by the fermionic mean field theory" [1905.01319](https://arxiv.org/abs/1905.01319) (2019), Functionals for a generalized crossing equation.
 - **What would settle it:** A proof using an explicit extremal functional, or a numerical search that finds a larger gap.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched for mixed one-dimensional fermion bounds. 2307.01257 finds mixed-correlator bounds saturated by free bosonic fields, not the fermion statement asked here. No proof or counterexample found. Looked on 2026-12-26.
+- **Later papers opened:** [2307.01257](https://arxiv.org/abs/2307.01257)
 
 <a id="q1003"></a>
 ### Q1003 · Must every adjustable four-dimensional theory have a strong-weak mirror symmetry?
 
-**Not ranked · Unclear · Not started**
+**Not ranked · Still open · Not started**
 
 - **The question:** Some supersymmetric theories have a dial for the strength of their force and look the same at every scale. In famous cases, turning the dial to very strong gives back a weak theory, a symmetry called S-duality. Must that happen for all such theories?
 - **In the authors' words:** "it is an open question whether 4d SCFTs with conformal manifolds must admit a generalized S-duality group action" [2201.05093](https://arxiv.org/abs/2201.05093) (2022), Non-perturbative corrections to the variance.
 - **What would settle it:** A general argument from the geometry of the dial's range, or a theory with a dial and no such symmetry.
-- **Is it still open?** Later papers not checked yet. 
+- **Is it still open?** Searched S-duality with conformal manifolds, cusps and counterexamples, in INSPIRE and on the web. No general argument or theory without a dual weak point found. No recent paper naming the question was found. Looked on 2026-12-26.
 
 <a id="q1033"></a>
 ### Q1033 · Is there a critical state of matter that needs no tuning at all?
