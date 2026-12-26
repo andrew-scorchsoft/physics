@@ -48,3 +48,14 @@ All times 26 December 2026. Work by one AI agent. No specialist has read it.
 26. **Moving parts.** The rigid-body assumption isn't needed for the bound. While the copies are apart the loss acts on each side separately, and each is at least the uniform cluster's. Proof in the paper. Tested on 20 random small systems.
 27. **The referee's extra test** (0.4 to 1 MDa fringes) gives a factor of 140 with no model of the interferometer. It's sensitive to the heaviest and fastest clusters, because the gap there is only just wider than the cluster. So it's a check and not the headline.
 28. **Not refereed:** items 24 to 27 and the draft paper.
+
+## Fourth pass, after the third referee (26 December 2026)
+
+29. **Theorem 1 with moving parts was FALSE as worded.** Checked by our own argument. The proof shows that the trace norm of B falls. The contrast is |Tr B|, which is at most the trace norm, so the start needs the two to be equal. With B = |up><down| the trace is 0 and the trace norm is 1, and a flip on one side turns the trace into 1. If both paths share an internal state, B is a number times a positive matrix and the two are equal. So the referee's repair is right and enough. Item 26's test only looked at the trace norm, which is why it passed. `verify.py` now plants the counterexample and runs 300 random cases of each kind.
+30. **All seven required fixes and all the suggested ones are in.** Every quotation was found again in the arXiv source. Three small departures from the referee's wording:
+    - Table row 1 says "about 3 fm", not "3.4 fm". Our row uses nuclei with an rms radius of 3 fm. A uniform ball of 3.4 fm gives 1.7 x 10^17, the same power of ten.
+    - "Exact for free flight" also needs a beam that is incoherent across a grating period, and gratings that ignore the inside of the cluster. Both are now stated.
+    - The point where we differ from 2605.05375 also quotes its line that the wave noise "has at present only an upper bound".
+31. **Our own version of the referee's error test** gives a factor above 456 to 480 in 95% of draws (three seeds), and 469 with more draws. The referee has 454. The papers say "about 450".
+32. **Opened before citing:** 1601.03672 (source), 2603.26075 (source), 2511.10738 and 2611.38148 on heating (source). The Nature version of the sodium paper was read only through an automated reader on PubMed Central, because the publisher's page was down. It gives the same masses, contrasts, geometry and limit. It says that the source makes clusters beyond 1 MDa. The reader found no coherence length there, so that number is credited to the arXiv version.
+33. **Not refereed:** the wording of items 29 to 31 and of the draft paper as it now stands.

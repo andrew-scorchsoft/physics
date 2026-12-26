@@ -9,7 +9,7 @@
 - LIGO, Virgo and KAGRA see no hiss of gravitational waves, so the noise must be **weak**.
 - In 2025 a Vienna team made [clusters of about 7,500 sodium atoms interfere with themselves](https://arxiv.org/abs/2507.21211). If the noise is weak, the theory says those fringes should have been washed out. So the noise must be **strong**.
 
-The factor of 640 needs no guess about how a cluster's mass is arranged. Squashing or spreading the mass inside the cluster can only make things worse for the theory (claim 8). The range is 560 to 980, depending on which published numbers you choose. It's 1,850 with LIGO's other prior.
+The factor of 640 needs no guess about how a cluster's mass is arranged. Squashing or spreading the mass inside the cluster can only make things worse for the theory (claim 8). The range is 560 to 980, depending on which published numbers you choose. That isn't an error bar (see "The numbers"). It's 1,850 with LIGO's other prior.
 
 The authors' published window stays open for one reason. Their newest rule spreads the mass over the cluster's quantum wave, as wide in every direction as the grating period. That leaves a factor of 1.5 to 11. We don't think the rule follows from their own equations (claim 7).
 
@@ -17,7 +17,7 @@ A short [draft paper](paper/note.pdf) sets out this part alone.
 
 **The idea of the contradiction isn't ours.** [2603.29230](https://arxiv.org/abs/2603.29230) said this year that when interference and LIGO limits "are naively combined", the original model "is observationally excluded". What we add is the calculation for the real experiment, and a bound that holds for any arrangement of mass inside the cluster.
 
-**This applies to the theory with noise that is local and equally strong at every scale.** It doesn't rule out classical gravity in general. Two AI referees have checked it, and the second couldn't break the main claim. The bound for moving parts, the average over the beam and the new number (640) came after that, so nobody has refereed them. **No specialist has read any of it.**
+**This applies to the theory with noise that is local and equally strong at every scale.** The authors don't expect that. Of the total wave energy, [2605.05375](https://arxiv.org/abs/2605.05375) already says: "With scale-independent couplings, this would rule out the theory. However, asymptotic freedom causes the coupling to run". So our result is about a version its authors already doubt. It doesn't rule out classical gravity in general. Three AI referees have checked it. The third rebuilt the number from the source papers and got 643. It also found that our theorem for moving parts was **false** as first worded (claim 8). Only the AI that wrote the correction has checked the wording since. **No specialist has read any of it.**
 
 ![Least noise needed by the sodium fringes under six readings, divided by the most LIGO allows. Only the readings that spread the mass over a cube the size of the grating period fall in the range LIGO allows.](window.png)
 
@@ -27,7 +27,7 @@ D is the noise strength in the waves, 1/alpha in [2605.05375](https://arxiv.org/
 
 | Where the mass is taken to be | Uniform prior | Log-uniform prior |
 | --- | --- | --- |
-| In point-like nuclei | Short by 10^17 | Short by 4 x 10^17 |
+| In nuclei of about their real size (rms radius 3 fm) | Short by 10^17 | Short by 4 x 10^17 |
 | In nuclei averaged over their own vibration | Short by 2 x 10^5 | Short by 5 x 10^5 |
 | **Anywhere inside the cluster** | **Short by 640** | **Short by 1,850** |
 | 2402.17844's rule: nucleus x spread x spread | Short by 9 x 10^7 | Short by 3 x 10^8 |
@@ -38,6 +38,8 @@ D is the noise strength in the waves, 1/alpha in [2605.05375](https://arxiv.org/
 "Short by" means that the fringes need that much more noise than LIGO allows. Only the first row follows the action exactly. The second averages over each nucleus's vibration, which the action doesn't do. The third is the least decoherence possible for any mass kept inside the cluster (Cauchy-Schwarz). We count no loss at all while the two copies overlap.
 
 The sixth row has a range because the rule's D2 could mean the tensor noise or the scalar noise. 2605.05375 uses it both ways.
+
+"Spread" is the 133 nm grating period, as in 2511.10738. Our largest gap between the paths is 107 nm. With that and the uniform prior, the last two rows become 0.8 to 3 left and 6 left, and the fifth becomes short by 29. Rows 4 and 6 include the authors' factor N^(2/3), where N is the number of atoms. The others don't.
 
 **Why this used to say 820.** Our first version took a radius of exactly 4 nm and our own version of LIGO's limit. The experiment's supplement gives a density of 980 kg/m^3, which means 4.1 nm: that makes it 760. LIGO's limit through the published formula makes it 700, the second referee's number. Counting only the time when the two copies are clear of each other makes it 670 and covers any arrangement. Averaging over the beam's masses (143 to 197 kDa) and speeds (160 +/- 10 m/s) makes it 640.
 
@@ -50,7 +52,9 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 | Full positivity, beta at most alpha/4 | 720 |
 | Everything that lowers it at once, or raises it | 560, or 980 |
 
-**A check that uses no model of the interferometer.** No fringe pattern can have a contrast above 2. That alone caps the loss, and the contradiction is still a factor of 50. The same paper also shows fringes with a contrast of 0.66 for clusters of 0.4 to 1 MDa. Those give a factor of 140, if none is heavier than 1 MDa or faster than 170 m/s.
+**The range isn't an error bar.** It covers our choices. If all the missing contrast is blamed on gravity, and the experiment's stated errors are allowed for, the factor is still above about 450 in 95% of random draws.
+
+**A check with no model of the gratings' strength.** A sine wave fitted to counts can't have a contrast above 2, because counts can't be negative. That alone caps the loss, and the contradiction is still a factor of 50. The same paper also shows fringes with a contrast of 0.66 for clusters of 0.4 to 1 MDa. Those give a factor of 140, if none is heavier than 1 MDa or faster than 170 m/s. This one is fragile: it falls to 33 if clusters reach 1.1 MDa, and vanishes by 1.2 MDa.
 
 ## Exact claims
 
@@ -80,7 +84,9 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 **7. PROVED, for a slow rigid body: the wave-packet volume can't come from the action.** The proof is in the next section. The authors' own [2611.38148](https://arxiv.org/abs/2611.38148) treats rigid bodies this way, with the mass density fixed around the centre-of-mass operator and no packet volume.
 
 **8. No arrangement of the mass inside the cluster helps.**
-- **PROVED:** whenever the two copies are clear of each other, the loss is at least that of a uniform cluster of the same mass and volume. It holds even if the parts inside are moving.
+- **PROVED for a rigid body:** whenever the two copies are clear of each other, the loss is at least that of a uniform cluster of the same mass and volume.
+- **FALSE as first written, for moving parts:** "the contrast is at most its starting value times the loss, under any Hamiltonian". Take a uniform ball with a label that doesn't affect its density: up on one path, down on the other. The contrast is zero. Let one path flip its label, and the contrast rises from 0 to 0.549, for a loss exponent of 0.6. The third referee found this.
+- **PROVED for moving parts, corrected:** the ceiling holds if the inside starts in the same state on both paths. That is true here, because the paths start together. For any other start, the trace norm of the block that links the paths takes the place of the starting contrast. The proof is in the [draft paper](paper/note.pdf). No fresh referee has read its final wording.
 - **NUMERICAL:** put into the real experiment, that gives the factor of 640, or 1,850 with the other prior.
 
 **9. NUMERICAL: how much blur would save it.** Suppose gravity itself only feels mass blurred over some distance.
@@ -96,7 +102,7 @@ So a window from about 1 to 39 micrometres survives the limits we checked. This 
 
 The experimenters published how much extra loss their data allow, at 95%. It's a factor of exp(-0.34). Integrating out the gravitational field only adds more loss, so we left that out.
 
-LIGO limits alpha rather than alpha - beta. The theory needs alpha above 3 beta, which ties the two together within a factor of 1.5.
+LIGO limits alpha rather than alpha - beta. The theory needs alpha above 3 beta, which ties the two together within a factor of 1.5. Here we differ from 2605.05375. It leaves the scalar noise open under this condition alone. But the clusters test alpha - beta, not the scalar noise.
 
 **Two methods.** We also sent simulated waves through three gratings and a random potential. The fringe falls as the formula says, for a smooth ball. The spread-cubed rule predicts almost no change there, and it's off by a wide margin.
 
@@ -116,11 +122,11 @@ This assumes the noise strength doesn't depend on the expansion rate. The refere
 
 We've tried to be fair here. The authors have been open that this step is uncertain.
 
-- **[2203.01982](https://arxiv.org/abs/2203.01982) (2022)** takes size x size x spread, because "we could imagine measuring the y,z directions without effecting the coherence". It also says of the dependence on the packet: "one imagines that using a filter to create narrower wave-packets in an interference experiment is unlikely to change the decoherence rate." We agree with both.
+- **[2203.01982](https://arxiv.org/abs/2203.01982) (2022)** takes size x size x spread, because "we could imagine measuring the y,z directions without effecting the coherence". It also says of the dependence on the packet: "In most cases, one imagines that using a filter to create narrower wave-packets in an interference experiment is unlikely to change the decoherence rate." We agree with both.
 - **[2402.17844](https://arxiv.org/abs/2402.17844) (2024)** defines the volume as "the probability density over which the mass of the particle is distributed", and uses the size of a nucleus in one direction.
 - **[2511.10738](https://arxiv.org/abs/2511.10738) (2025)** moves to spread cubed. It calls the earlier choice an "unrealistic assumption", because longitudinal localisation would affect the pattern.
 
-Their objection to the 2024 choice is right: holding a cluster to the size of a nucleus would spread its speed by more than 180 m/s. But the experiment's coherence length of 160 to 350 femtometres shows that holding it to its own size, 8 nm, would do no harm.
+Their objection to the 2024 choice is right: holding a cluster to 10^-15 m, the size used in 2024, would spread its speed by more than 180 m/s. But the experiment's coherence length of 160 to 350 femtometres shows that holding it to its own size, 8 nm, would do no harm.
 
 The 2024 paper also saw what a smaller volume would mean. Localising to nucleons "would not in principle effect the experiment and would improve the bound to match the upper bound coming from precision gravity measurements."
 
@@ -130,7 +136,7 @@ The authors' [status update of 1 October 2026](https://superposer.substack.com/p
 
 ## What would keep the theory alive
 
-1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. 2402.17844 suggests that the diffusion may grow at short distances. At one loop, in the gravity sector, [quadratic gravity](https://arxiv.org/abs/1403.4226) changes D by about one part in 10^66 between the two, which is nothing. It would need some stronger effect, worth a factor of about 640. **This is the weakest point of our argument.**
+1. **The noise is stronger at short distances.** LIGO tests hundreds of kilometres and more, and the clusters test nanometres. The authors expect the noise to change with distance. 2605.05375 says so (quoted above), 2511.10738 lists "that the constants of the theory do not run with energy" among assumptions "unlikely to hold", and 2402.17844 suggests that the diffusion may grow at short distances. At one loop, in the gravity sector, [quadratic gravity](https://arxiv.org/abs/1403.4226) changes D by about one part in 10^66 between the two, which is nothing. It would need some stronger effect, worth a factor of about 640. **This is the weakest point of our argument.**
 2. **Gravity blurs mass over 1 to 39 micrometres.** See claim 9.
 3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, the comparison fails.
 4. **The noise hasn't been on for the whole history of the universe.** LIGO's limit weakens in proportion.
@@ -151,6 +157,7 @@ This matters only for the weakest reading, spread cubed.
 | [2203.01982](https://arxiv.org/abs/2203.01982) and [2307.02557](https://arxiv.org/abs/2307.02557) | The ultra-local, non-relativistic version is "already ruled out", from table-top noise and interference. | The relativistic family, where 2605.05375 finds the theory "viable given current observational bounds". |
 | [2511.10738v1](https://arxiv.org/abs/2511.10738) | Penington's argument: LIGO against a limit inferred from the LHC "leaves little apparent room". Expects heating to give the strongest bound in time. | A closed window without the LHC. |
 | [2611.38148v1](https://arxiv.org/abs/2611.38148) | Blur limited from both sides, for a related model. Leaves the sodium experiment out because it "lies outside our two-branch approximation". Treats rigid bodies with no packet volume. | The sodium calculation. |
+| [1601.03672](https://arxiv.org/abs/1601.03672) | Limits on collapse models from this kind of interferometer. The theory's loss is the CSL collapse model's with no smearing length. | The link to LIGO, and a bound with no smearing length. |
 | [2603.26075](https://arxiv.org/abs/2603.26075) | Treats the masses' positions as operators, as we do. Limits from LISA Pathfinder. | LIGO and interference. |
 | [2605.05375v2](https://arxiv.org/abs/2605.05375), "Waves in FLRW" | The wave spectrum, LIGO's limit, and a cut-off above 100 m without cosmic expansion. | The expanding background and a data fit. |
 | [2407.13820v2](https://arxiv.org/abs/2407.13820) | Positive phantom dust from scale noise. | The opposite sign for shape noise. |
@@ -162,7 +169,8 @@ This matters only for the weakest reading, spread cubed.
 - The average over the beam takes a flat spread of masses from 143 to 197 kDa and a bell curve of speeds, weighted by the paper's own fringe model. Only the third row of the table and the ball use it. The rest are for the mean cluster.
 - The allowed loss, 0.34, comes from a published limit on a slightly different kind of decoherence. We assume only that the total loss of fringe is what the data limit.
 - The spread of vibrating nuclei assumes a Debye temperature of 150 K, which we didn't check. Only the second row of the table uses it.
-- The clusters are taken to be round, with bulk density. A long thin cluster of the same volume would change the factor by a few per cent.
+- **Heating isn't used.** Local noise with no smearing also heats matter, and 2511.10738 expects heating "to give the most stringent bound".
+- The clusters are taken to be round and compact, at the density the experimenters give. A long thin cluster of the same volume would change the factor by a few per cent.
 - The X-ray limit in claim 9 was derived for a collapse model with the same kind of decoherence. 2402.17844 says the full theory "does not reduce to a Lindblad equation", so that step is less safe.
 - The expansion fit in claim 3 uses distances only.
 
@@ -181,6 +189,6 @@ It takes about a minute and needs NumPy, SciPy and SymPy.
 - `scripts/fit.py`, `fit.csv`: the fit to today's expansion.
 - `scripts/cutoffs.py`, `region.csv`, [`region.png`](region.png): the cut-off tests, in the weakest reading.
 - `scripts/phantom.py`: the sign of the phantom dust.
-- `REFEREE.md`, `REFEREE-2.md`, `scripts/referee*.py`: the two referees' reports, and their code.
+- `REFEREE.md`, `REFEREE-2.md`, `REFEREE-3.md`, `scripts/referee*.py`: the three referees' reports, and their code.
 
 **What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to a cluster.

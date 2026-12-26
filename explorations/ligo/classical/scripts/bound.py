@@ -10,11 +10,15 @@ rises evenly from 0 to s_max and falls back, the loss exponent is at least
 A uniform ball does slightly better than this because it also loses contrast while the copies overlap.
 
 The body need not be rigid. While the copies are apart the loss acts on the left and the right of
-the state separately, each time by at least exp(-K a (M^2/V) dt), whatever the parts are doing.
+the block B that links the paths, each time by at least exp(-K a (M^2/V) dt), whatever the parts are
+doing. So the trace norm of B falls at least that fast. The contrast is |Tr B|. It obeys the same
+ceiling IF THE INSIDE STARTS IN THE SAME STATE ON BOTH PATHS, because then the two are equal at the
+start. Our first wording left that condition out and was FALSE: see counterexample().
 
 Averages: the published allowed loss is one number for the whole beam. So we ask for the alpha at which
 the beam-averaged fringe falls as much as it does at the experiment's own 95% limit."""
 import csv, os
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")   # small matrices: extra threads only slow it down
 import numpy as np
 from scipy.optimize import brentq
 from scipy.special import jv, sici, spherical_jn
@@ -40,7 +44,7 @@ def per_alpha(M, v, rho=RHO, how="any", R=None):
     """Loss exponent per unit alpha. how='any': the theorem. 'ball': uniform ball."""
     R = radius(M, rho) if R is None else R
     dens = M/(4/3*np.pi*R**3); s = si.h/(M*v)*si.L/si.d; y = 2*R/s
-    gone = 1 - y if how == "any" else 1 - 3/8*y    # a ball's overlap 1 - 1.5t + .5t^3 averages 3/8
+    gone = np.maximum(0, 1 - y) if how == "any" else 1 - 3/8*y    # a ball's overlap 1 - 1.5t + .5t^3 averages 3/8
     return 2*si.K*(2/3)*dens*M*(2*si.L/v)*gone
 
 
@@ -52,15 +56,15 @@ def allowed(M, v, rho=RHO, tau=2.84e15, width=10e-9):
     return 2*np.sqrt(2/np.pi)*(3*si.hbar*M/(R*si.hbar/width*si.me))**2*si.L/(v*tau)*I
 
 
-def fringe(M, v, P=(62e-3, 15.2e-3, 68e-3), wy=(620e-6, 575e-6, 575e-6)):
-    """S_1 and S_0 of the quantum model in the paper's Methods, with its powers and beam heights."""
+def fringe(M, v, P=(62e-3, 15.2e-3, 68e-3), wy=(620e-6, 575e-6, 575e-6), vol=4.5):
+    """S_1 and S_0 of the quantum model in the paper's Methods, with its powers, beam heights and
+    polarisability per atom (vol, cubic angstroms). M and v can be arrays."""
     kDa = M/si.u/1e3; xi = si.L/(M*v*si.d**2/si.h)
     n0 = [8*(.537*kDa - 1.5)*1e-20*p*lamL/(np.sqrt(2*np.pi)*si.h*si.C*w*v) for p, w in zip(P, wy)]
-    pol = -4*np.pi*eps0*4.5e-30*M/si.MN
-    phi = np.sqrt(8/np.pi)*pol*P[1]/(si.hbar*si.C*eps0*wy[1]*v)
+    phi = np.sqrt(8/np.pi)*(-4*np.pi*eps0*vol*1e-30*M/si.MN)*P[1]/(si.hbar*si.C*eps0*wy[1]*v)
     def B(n, x, n0, phi):
-        co, io = phi*np.sin(np.pi*x), n0/2*np.cos(np.pi*x); q = complex(co**2 - io**2)
-        return np.exp(-n0/2)*(((co - io)/(co + io) + 0j)**(n/2)*jv(n, np.sign(co + io)*np.sqrt(q))).real
+        co, io = phi*np.sin(np.pi*x), n0/2*np.cos(np.pi*x)
+        return np.exp(-n0/2)*(((co - io)/(co + io) + 0j)**(n/2)*jv(n, np.sign(co + io)*np.sqrt(co**2 - io**2 + 0j))).real
     one = B(1, 0, n0[0], 0.)*B(2, xi, n0[1], phi)*B(1, 0, n0[2], 0.)
     return one, B(0, 0, n0[0], 0.)*B(0, 0, n0[1], phi)*B(0, 0, n0[2], 0.)
 
@@ -133,7 +137,7 @@ def blur(om25=7.5e-10):
 
 
 def no_model(vis, err, masses, fastest):
-    """Uses no interference model at all. The first harmonic of a non-negative signal has contrast
+    """Uses no model of the gratings' strength, only their spacing and an incoherent beam. The first harmonic of a non-negative signal has contrast
     2|S1|/S0 <= 2, so some cluster in the beam keeps at least (vis - 2 err)/2 of it. Returns the
     most loss allowed, the least loss the theorem gives at LIGO's ceiling for any cluster in the
     mass range up to the fastest speed, and their ratio."""
@@ -154,17 +158,78 @@ def step_by_step():
             ("averaged over the beam", factor())]
 
 
-def internal_motion(n=12, t=1., seed=2):
-    """Small test of the last step of the proof. n internal arrangements with random densities in a
-    fixed volume and a random Hamiltonian; two branches far apart. Returns the trace norm of the
-    off-diagonal block and the bound exp(-2 M^2/V t)."""
+def fast_tail():
+    """The same check for the 2025 run, letting every cluster above a cut-off speed keep a full
+    contrast of 2. Best cut-off. Speeds are a bell curve, 160 +/- 10 m/s."""
+    from scipy.stats import norm
+    best = 0
+    for cut in np.arange(175., 200., 1.):
+        free = norm.sf((cut - 160)/10); keep = (.04 - free)/(1 - free)
+        if keep > 0:
+            least = min(per_alpha(x*1e3*si.u, cut) for x in np.linspace(143, 197, 28))/ceiling(7.5e-10)
+            best = max(best, least/-np.log(keep))
+    return best
+
+
+def all_missing(draws=6000, seed=5):
+    """How much could the factor fall if the contrast expected with no loss is itself uncertain?
+    Draws the experiment's inputs within their stated errors (powers, beam heights, polarisability,
+    contrast 0.10 +/- 0.01) and blames ALL the missing contrast on gravity. Returns the 5% and 50%
+    points. A draw whose expected contrast is below the measured one allows no loss: factor infinite."""
+    r = np.random.default_rng(seed)
+    M, v = np.meshgrid(np.linspace(143, 197, 13)*1e3*si.u, 160 + 10*np.linspace(-2.5, 2.5, 11), indexing="ij")
+    w = np.exp(-((v - 160)/10)**2/2); k = per_alpha(M, v); out = []
+    for _ in range(draws):
+        n = r.normal(size=8)
+        one, nil = fringe(M, v, (62e-3 + 2e-3*n[0], 15.2e-3 + .3e-3*n[1], 68e-3 + 2e-3*n[2]),
+                          (620e-6 + 50e-6*n[3], 575e-6 + 50e-6*n[4], 575e-6 + 50e-6*n[5]), 4.5 + .5*n[6])
+        A = w*one; left = (.10 + .01*n[7])/(2*abs(A.sum())/(w*nil).sum())
+        if left >= 1: out.append(np.inf); continue
+        la = brentq(lambda y: (A*np.exp(-k*np.exp(y))).sum()/A.sum() - left, np.log(1e55), np.log(1e75))
+        out.append(1/np.exp(la)/ceiling(7.5e-10))
+    return np.percentile(out, [5, 50], method="lower")
+
+
+def other_spread():
+    """Table rows if 'spread' meant our largest gap (107 nm) and not the grating period (133 nm):
+    2022 volume, 2025 volume with the action's factors, 2025 rule as printed (two readings of D2)."""
+    v, x = window_rows(), si.d/si.SMAX
+    return v["v2022"]*x, v["v2025_action"]*x**3, v["v2025_tensor"]*x**3, v["v2025_scalar"]*x**3
+
+
+def counterexample(loss=.6):
+    """Why Theorem 1 needs the inside to start the same on both paths. A uniform ball carries a label
+    that doesn't change its density, up on one path and down on the other, so the contrast starts at 0.
+    One path's Hamiltonian then flips the label. Returns the contrast before and after, and the
+    corrected ceiling (starting trace norm times the loss)."""
     from scipy.linalg import expm
-    r = np.random.default_rng(seed); m = r.exponential(1, (n, 400)); m /= m.mean(1, keepdims=True)
-    N = np.diag((m**2).mean(1))                                  # int m^2 in units of M^2/V
-    H = r.standard_normal((n, n)); H = 5*(H + H.T)
-    left, right = expm((-1j*H - N)*t), expm((1j*H - N)*t)
-    psi = r.standard_normal(n) + 1j*r.standard_normal(n); psi /= np.linalg.norm(psi)
-    return np.linalg.svd(left @ np.outer(psi, psi.conj()) @ right, compute_uv=False).sum(), np.exp(-2*t)
+    B = np.array([[0, 1], [0, 0]], complex)                       # |up><down|, scaled so that 1 is full contrast
+    flip = expm(-.5j*np.pi*np.array([[0, 1], [1, 0]]))            # acts on the second path only
+    after = np.exp(-loss)*B @ flip.conj().T
+    return abs(np.trace(B)), abs(np.trace(after)), np.linalg.svd(B, compute_uv=False).sum()*np.exp(-loss)
+
+
+def internal_motion(n=5, seed=2, steps=60, dt=.02, shared=True):
+    """Random test of the corrected theorem. n internal arrangements with random densities on 6 cells,
+    time-dependent Hamiltonians that differ between the paths, copies overlapping for the first and last
+    third of the flight. Returns |Tr B| and the trace norm at the end, each over its own ceiling."""
+    from scipy.linalg import expm
+    r = np.random.default_rng(seed); m = r.exponential(1, (n, 6))**2; m /= m.sum(1, keepdims=True)
+    k = r.uniform(.5, 8); N = np.diag((m**2).sum(1)); V = 6       # M = 1, cells of unit volume
+    herm = lambda: (lambda x: x + x.conj().T)(r.normal(size=(n, n)) + 1j*r.normal(size=(n, n)))*r.uniform(0, 5)
+    h = [herm() for _ in range(4)]; A = r.normal(size=(n, n)) + 1j*r.normal(size=(n, n))
+    B = A @ A.conj().T if shared else A
+    norm = lambda x: np.linalg.svd(x, compute_uv=False).sum()
+    t0, b0, apart = abs(np.trace(B)), norm(B), 0
+    for i in range(steps):
+        H1, H2 = h[0] + np.cos(.2*i)*h[1], h[2] + np.sin(.3*i)*h[3]
+        if steps//3 <= i < 2*steps//3:
+            B = expm((-1j*H1 - k*N)*dt) @ B @ expm((-1j*H2 - k*N)*dt).conj().T; apart += dt
+        else:
+            far = np.roll(m, r.integers(0, 6), axis=1)
+            B = expm(-1j*H1*dt) @ (B*np.exp(-k*dt*((m[:, None] - far[None])**2).sum(2))) @ expm(1j*H2*dt)
+    cap = np.exp(-2*k/V*apart)
+    return abs(np.trace(B))/(t0*cap), norm(B)/(b0*cap)
 
 
 def table():
@@ -183,7 +248,7 @@ def figure():
     plt.rcParams.update({"font.family": "sans-serif", "mathtext.fontset": "dejavusans"})
     ink, teal, rust = "#173348", "#006B6B", "#A33F19"
     r = window_rows()
-    rows = [("Mass in the nuclei (the action, as written)", r["nuclei"], r["nuclei"]),
+    rows = [("Mass in the nuclei (rms radius 3 fm)", r["nuclei"], r["nuclei"]),
             ("Any mass kept inside the cluster (our bound)", r["any"], r["any"]),
             ("2024 rule: nucleus \u00d7 spread \u00d7 spread", r["v2024"], r["v2024"]),
             ("2022 volume: size \u00d7 size \u00d7 spread", r["v2022"], r["v2022"]),
@@ -220,8 +285,13 @@ if __name__ == "__main__":
     for c, x in window_rows().items(): print("%-14s needs/ceiling %.3g   ceiling/needs %.3g   log-uniform %.3g" % (c, x, 1/x, 2.6/7.5/x))
     print("next run:", next_run(), " blur (m), two priors:", blur(), blur(2.6e-10))
     print("overlap averages:", overlap_check())
-    print("no interference model (allowed, predicted, ratio): 2025 run", no_model(.10, .01, (143e3, 197e3), 180.))
+    print("no model of grating strength (allowed, predicted, ratio): 2025 run", no_model(.10, .01, (143e3, 197e3), 180.))
     print("                                  0.4 to 1 MDa fringes", no_model(.66, .09, (4e5, 1e6), 170.))
     for c, x in step_by_step(): print("  %-50s %.0f" % (c, x))
-    print("internal motion: block norm, bound:", internal_motion())
+    print("counterexample to the first wording: before, after, corrected ceiling:", counterexample())
+    print("shared start, worst of 60:", max(internal_motion(seed=q) for q in range(60)))
+    print("other starts, worst contrast over the old ceiling:", max(internal_motion(seed=q, shared=False)[0] for q in range(60)))
+    print("fast tail let off:", fast_tail(), " all missing contrast blamed on gravity (5%, 50%):", all_missing())
+    print("0.4 to 1.1 and 1.2 MDa:", no_model(.66, .09, (4e5, 1.1e6), 170.), no_model(.66, .09, (4e5, 1.2e6), 170.))
+    print("spread = 107 nm:", other_spread())
     figure()

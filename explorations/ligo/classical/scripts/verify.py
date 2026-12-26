@@ -1,5 +1,6 @@
 """Reruns the main numbers and checks them. About a minute. Prints PASS or FAIL per line."""
-import sys
+import os, sys
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 import cosmo, kill_test, modes, cutoffs, phantom, fit
 import interference as si
@@ -66,12 +67,22 @@ check("2025 volume, action's factors: 11 and 3.9 left", abs(1/v["v2025_action"]-
 bl = si.floor(si.points(np.hypot(si.zero_point(), si.SN)), eps)/bd.ceiling(7.5e-10); check("nuclei averaged over their vibration: short by 2 x 10^5", 1.5e5 < bl < 2e5, bl)
 check("floor used in cutoffs.py is the same number", abs(v["v2025_action"]*bd.ceiling(7.5e-10)/cutoffs.FLOOR_T-1) < .02)
 q1, q2 = bd.no_model(.10, .01, (143e3, 197e3), 180.), bd.no_model(.66, .09, (4e5, 1e6), 170.)
-check("no interference model: factor 50 (2025 run), 140 (0.4 to 1 MDa)", abs(q1[2]-52.5) < 1 and abs(q2[2]-138.5) < 2, (round(q1[2]), round(q2[2])))
+check("no model of grating strength: factor 50 (2025 run), 140 (0.4 to 1 MDa)", abs(q1[2]-52.5) < 1 and abs(q2[2]-138.5) < 2, (round(q1[2]), round(q2[2])))
+q3, q4 = bd.no_model(.66, .09, (4e5, 1.1e6), 170.), bd.no_model(.66, .09, (4e5, 1.2e6), 170.)
+check("the 140 is fragile: 33 if clusters reach 1.1 MDa, nothing at 1.2", abs(q3[2]-33) < 1 and q4[2] == 0, (round(q3[2]), round(q4[2])))
+check("letting the fastest clusters off still leaves 49", abs(bd.fast_tail()-49.1) < .5, round(bd.fast_tail(), 1))
+am = bd.all_missing(); check("all missing contrast blamed on gravity: above about 450 in 95% of draws, middle about 1,000", 440 < am[0] < 485 and 950 < am[1] < 1080, np.round(am))
+os_ = bd.other_spread(); check("spread of 107 nm: 2022 volume short by 29; 5.8 left; as printed 0.8 to 3.2 left", abs(os_[0]-29.1) < .3 and abs(1/os_[1]-5.83) < .05 and abs(1/os_[2]-.80) < .01 and abs(1/os_[3]-3.21) < .03, np.round([os_[0], 1/os_[1], 1/os_[2], 1/os_[3]], 2))
 rng = np.random.default_rng(3); worst = 9.
 for _ in range(200):                       # the inequality itself: random lumpy densities on a grid
     m = rng.exponential(1, 500)**rng.uniform(0, 4); worst = min(worst, (m**2).mean()/m.mean()**2)
 check("Cauchy-Schwarz on 200 random densities", worst >= 1, round(worst, 3))
-nrm = [bd.internal_motion(seed=k) for k in range(20)]; check("moving parts can't beat the bound (20 random cases)", all(a <= b for a, b in nrm), round(max(a/b for a, b in nrm), 3))
+# Theorem 1 with moving parts. Our first wording was FALSE. The counterexample is planted here for good.
+b0, b1, cap = bd.counterexample(); check("FALSE wording is caught: contrast rises from 0 to 0.549 above a claimed ceiling of 0", b0 < 1e-12 and abs(b1-np.exp(-.6)) < 1e-9)
+check("corrected ceiling (starting trace norm) holds, and is reached, in the counterexample", abs(b1/cap-1) < 1e-9, (round(b1, 3), round(cap, 3)))
+sh = np.array([bd.internal_motion(seed=k) for k in range(300)]); ot = np.array([bd.internal_motion(seed=k, shared=False) for k in range(300)])
+check("corrected theorem: 300 random cases starting the same on both paths", sh.max() <= 1, np.round(sh.max(0), 3))
+check("any other start: the trace norm keeps its ceiling, the contrast breaks the old one", ot[:, 1].max() <= 1 < ot[:, 0].max(), np.round(ot.max(0), 3))
 check("ball: formula in space and in wavenumber agree", abs(si.ball()/si.ball(1e-11)-1) < .03)
 b1, b2, b3 = bd.blur(), bd.blur(2.6e-10), si.blur_from_xrays(hi)
 check("blur must exceed 15 nm (sodium) and 1 micrometre (X-rays)", 1.45e-8 < b1 < 1.6e-8 and 2e-8 < b2 < 2.2e-8 and 1e-6 < b3 < 1.1e-6, (b1, b2, b3))

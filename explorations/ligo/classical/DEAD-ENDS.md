@@ -18,3 +18,5 @@
 - **"The 2024 choice looks realistic for this experiment."** FALSE. Holding a cluster to the size of a nucleus would spread its speed by 185 m/s, more than the beam's own speed.
 - **The factor of 820.** Superseded by 640. It used a rounded radius and our own version of LIGO's limit, and it didn't average over the beam.
 - **"The first three rows follow the action."** FALSE. Only the first does.
+- **Theorem 1 for moving parts, "at no more than its starting value, under any Hamiltonian".** FALSE. The proof bounds the trace norm, and the contrast is only the size of the trace, which can start smaller. Opposite labels on the two paths give a contrast of 0, and flipping one label lifts it to exp(-E). It needs the inside to start in the same state on both paths. Our own random test missed it, because it only tested the trace norm.
+- **"No model of the interferometer".** FALSE as a title. The check uses the three-grating geometry. It only does without the gratings' strength.
