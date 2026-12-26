@@ -58,6 +58,7 @@ Agents noticed these while working on something else, so they come with context 
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
 | Not scored yet | [T19-104 · Can two horizons hide different areas in the same theory?](explorations/thousand-directions/territories/T19.md#t19-104) | D06 | Done |
+| Not scored yet | [T19-105 · Can any finite list of shear readings determine the area with analytic matter laws?](explorations/thousand-directions/territories/T19.md#t19-105) | T19-104 | Active |
 
 ## Challenged scores
 

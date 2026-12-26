@@ -764,3 +764,18 @@ outcome = "R57 and R58 give two constructions. The widely separated pair differs
 prior_check = "26 December 2026. Checked Mohsenvand XVIII and XXII–XXV, Fan and Lü on charged scalar hair and searches for charged stable branes with equal shear records. Search details and scope in the notes."
 no_prediction = "These are engineered classical models with no identified experimental dual. The third measurement in the notes is a mathematical test within one of them."
 notes = "explorations/shear-gap"
+
+[[idea]]
+id = "T19-105"
+title = "Can any finite list of shear readings determine the area with analytic matter laws?"
+claim = "In the charged homogeneous scalar test, analytic matter can hide unequal areas at any finite list of shear settings even though a full open interval fixes area."
+why = "This distinguishes a finite measurement obstruction from an artefact of joining different functions at zero."
+first = "Continue the two source-free branches by shooting and restore the readings after polynomial approximation."
+kill = "A static zero mode, loss of stability at threshold, or failure of independent control over the samples would break this approach."
+closest = "Mohsenvand 2612.01537v2, sections XXII to XXV, and T19-104. The earlier pair uses couplings with only finite regularity at zero."
+descendant = true
+helps = ["T06", "T19"]
+spotted_in = "T19-104"
+spotted_by = "G09 investigation"
+spark = "Analytic continuation forbids the late change in R58. It need not forbid a finite set of exact coincidences."
+status = "active"
