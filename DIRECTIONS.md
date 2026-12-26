@@ -7,7 +7,7 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 26 | [D01 · Prove how compact a stable star can be](#d01) | Active | Is 0.354 really the limit for any stable star in which sound is slower than light? |
+| 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Active | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 24 | [D04 · The least squeezable star](#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
@@ -37,7 +37,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | ID | Importance ×2 | Tractable | Checkable | Data | Novel | Fit | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [D03](#d03) | 5 | 3 | 4 | 5 | 2 | 4 | **28** |
-| [D01](#d01) | 4 | 2 | 5 | 4 | 3 | 4 | **26** |
+| [D01](#d01) | 4 | 3 | 5 | 4 | 3 | 4 | **27** |
 | [D04](#d04) | 4 | 2 | 4 | 4 | 3 | 3 | **24** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
@@ -62,15 +62,15 @@ What mass and radius would prove that sound beats the 1/3 limit inside a neutron
 - **Grows from:** [D01](DIRECTIONS.md#d01), [C02](CLAIMS.md#c02)
 
 <a id="d01"></a>
-### D01 · Prove how compact a stable star can be
+### D01 · Prove how compact a star can be when sound is slower
 
-**26 out of 35 · Active**
+**27 out of 35 · Active**
 
-Is 0.354 really the limit for any stable star in which sound is slower than light?
+If sound inside a star never passes a given speed, how compact can the star be and stay stable?
 
-- **Why it matters:** Astronomers use the limit, but we've only found it described as unproven. A proof would mean anything more compact can't be an ordinary star.
-- **First step:** Put a trial function into Chandrasekhar's stability test, as G07 does for black branes.
-- **What would kill it:** A stable, causal star above the limit, or an existing proof. A December 2026 search found no proof, but others are working on it.
+- **Why it matters:** It would turn a star's measured size and mass into a minimum speed of sound inside it. The answer when sound can reach light speed has already been claimed by Maeda (see C02).
+- **First step:** Prove the case where the squared speed of sound is at most 1/3 of light's. Our calculations give a limit of about 0.271.
+- **What would kill it:** A stable star above the limit, or an earlier proof for slower sound.
 - **Grows from:** [G07](PAPERS.md#g07), [R23](RESULTS.md#r23), [C02](CLAIMS.md#c02)
 - **Working notes:** [explorations/star-compactness](explorations/star-compactness)
 

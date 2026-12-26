@@ -13,7 +13,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 - **In one family of black hole models, chaos must outrun sound.** If the black hole is stable and has no charge, there's an exact minimum speed. It's our strongest result, but it covers idealised models, not all of nature. [Read G07](papers/gravity/gravity-07/sound-sets-a-minimum-speed-for-chaos.pdf)
 - **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
-- **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Someone else [posted an example first](CLAIMS.md#c01).
+- **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Others [found examples first](CLAIMS.md#c01).
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
 
 ## Find your way around
@@ -81,7 +81,7 @@ These are the five highest scores out of 35.
 | Score | Direction | Status | The question |
 | ---: | --- | --- | --- |
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](DIRECTIONS.md#d03) | Next | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
-| 26 | [D01 · Prove how compact a stable star can be](DIRECTIONS.md#d01) | Active | Is 0.354 really the limit for any stable star in which sound is slower than light? |
+| 27 | [D01 · Prove how compact a star can be when sound is slower](DIRECTIONS.md#d01) | Active | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 24 | [D04 · The least squeezable star](DIRECTIONS.md#d04) | Idea | What's the smallest tidal deformability a stable star can have? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](DIRECTIONS.md#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](DIRECTIONS.md#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |

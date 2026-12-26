@@ -244,7 +244,7 @@ Every main claim we've made, including the ones that turned out to be wrong.
 **An evolutionary search over equations of state found no stable star more compact than the stiffest one allows (0.354 when sound can reach light speed).**
 
 - **Why:** Zero-frequency radial stability test with 6 or 12 adjustable sound speeds.
-- **Weak point:** A search, not a proof.
+- **Weak point:** A search, not a proof. Maeda posted a proof for sound up to light speed before we started (see C02).
 - **Used in:** [C02](CLAIMS.md#c02), [D01](DIRECTIONS.md#d01)
 - **Source:** [notes](explorations/star-compactness)
 

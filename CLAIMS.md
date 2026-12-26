@@ -33,7 +33,7 @@ Science moves when people check each other's work. This page records published c
 - **What they say:** Conjectures that, for any equation of state, the star with the maximum mass also has the maximum compactness. The authors say a general proof is lacking.
 - **What we found:** Matter with a strong phase transition can make a second family of lighter, smaller, stable stars that are more compact. If every stable star counts, the conjecture fails.
 - **In fairness:** All the models in their own sample obey it, and realistic counterexamples look rare. It may still hold within a single connected family of stars.
-- **Earlier work:** We weren't first. A clean counterexample was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026, before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture.
+- **Earlier work:** We weren't first. [Dylan Liu](https://doi.org/10.5281/zenodo.23432934) had already reported a twin star that breaks the conjecture by 18%. A simpler example was posted in the [key-problems repo](https://github.com/senamakel/key-problems) on 20 December 2026. Both came before ours. Similar stars also appear in [Christian, Zacchi and Schaffner-Bielich (2017)](https://arxiv.org/abs/1707.07524) and [Haque, Rezzolla and Mallick (2026)](https://arxiv.org/abs/2602.02654), though neither links them to this conjecture.
 - **Evidence:** [R24](RESULTS.md#r24)
 - **Check it yourself:** Run `python tools/checks/heaviest_star.py`. It works through the example from the key-problems repo using our own code.
 - **What would change our mind:** An error in the second family's stability test, or a scope that excludes separate stellar families.
@@ -46,8 +46,8 @@ Science moves when people check each other's work. This page records published c
 - **Source:** [Koranda, Stergioulas and Friedman (1997); discussed by Zhao and Lattimer (2018)](https://arxiv.org/abs/1808.02858), Zhao and Lattimer, near Eq. (21)
 - **What they say:** The most compact stable stars have the stiffest matter that causality allows, giving GM/Rc² of about 0.354. Zhao and Lattimer call this conjectured and not proven.
 - **What we found:** Our search over equations of state never beat it.
-- **In fairness:** This is support, not proof. We looked for a published proof and didn't find one, though we couldn't open every older paper.
-- **Earlier work:** [Urbano and Veermäe (2018)](https://arxiv.org/abs/1810.07137) also say a rigorous proof is missing. The best proved limit we found is 3/7, about 0.429, from [Heinzle (2007)](https://arxiv.org/abs/0708.3352).
+- **In fairness:** Our search is support, not proof. Maeda's proof is computer-assisted and hasn't been refereed, and we haven't checked it.
+- **Earlier work:** **Correction, 26 December 2026:** this page first said we'd found no proof. We'd missed one. [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted a proof of this limit on Zenodo on 13 December 2026. In 2018, [Urbano and Veermäe](https://arxiv.org/abs/1810.07137) had described a rigorous proof as missing.
 - **Evidence:** [R23](RESULTS.md#r23)
 - **What would change our mind:** One stable, causal star above the limit.
 
