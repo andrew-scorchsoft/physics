@@ -13,6 +13,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
 | [one-force](one-force) | Whether gravity depends on size or packing, or comes in two kinds | Done. One small window is still open |
 | [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
+| [critical-cloud](critical-cloud) | How tightly a gas cloud can be packed before it collapses | Main limit proved and refereed by AI. A stronger version is being checked |
+| [all-caps](all-caps) | The most compact stable star, for every limit on the speed of sound | Being checked |
 
 ## Start a new one
 
