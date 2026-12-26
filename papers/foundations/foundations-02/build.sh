@@ -2,7 +2,7 @@
 # Builds the PDF. Needs LaTeX.
 set -e
 cd "$(dirname "$0")"
-for i in 1 2 3; do pdflatex -interaction=nonstopmode -halt-on-error free-choice.tex > build.log; done
+for i in 1 2 3; do pdflatex -interaction=nonstopmode -halt-on-error independent-settings.tex > build.log; done
 grep -ai "overfull\|undefined" build.log || true
-mv free-choice.pdf free-choice-costs-half.pdf
-rm -f free-choice.aux free-choice.out build.log free-choice.log
+mv independent-settings.pdf independent-settings-cost-at-least-half.pdf
+rm -f independent-settings.aux independent-settings.out build.log independent-settings.log
