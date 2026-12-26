@@ -168,7 +168,7 @@ from = ["DS10", "R04", "C11"]
 [[direction]]
 id = "D11"
 title = "Is the critical gas cloud the most compact stable cloud?"
-status = "active"
+status = "done"
 importance = 2
 tractable = 4
 checkable = 5
@@ -177,9 +177,10 @@ novel = 2
 fit = 5
 question = "If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse?"
 why = "Clouds like this form stars. It's the weak-gravity version of G08, so it might have a proof that needs no computer, and that could show how to finish G08."
-first = "Repeat the G08 argument with Newton's gravity. Search first for an earlier proof."
+first = "Done in explorations/critical-cloud. Yes: 2.4345 is the exact limit, proved by hand (R65), and it holds for layered gas too (R66). Next, a different agent could test P09 against published core surveys."
 kill = "A stable cloud above 2.4345, or an earlier proof."
 from = ["G08", "R28"]
+notes = "explorations/critical-cloud"
 
 [[direction]]
 id = "D12"

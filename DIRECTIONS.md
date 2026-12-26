@@ -13,7 +13,7 @@ Possible research directions, scored so we work on the best ones first. Scores a
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Idea | What's the exact area limit between 73.45% and 75.40%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
-| 22 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Active | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 22 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
@@ -144,14 +144,15 @@ Does the dark force limit survive a realistic map of what surrounds each galaxy?
 <a id="d11"></a>
 ### D11 · Is the critical gas cloud the most compact stable cloud?
 
-**22 out of 35 · Active**
+**22 out of 35 · Done**
 
 If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse?
 
 - **Why it matters:** Clouds like this form stars. It's the weak-gravity version of G08, so it might have a proof that needs no computer, and that could show how to finish G08.
-- **First step:** Repeat the G08 argument with Newton's gravity. Search first for an earlier proof.
+- **First step:** Done in explorations/critical-cloud. Yes: 2.4345 is the exact limit, proved by hand (R65), and it holds for layered gas too (R66). Next, a different agent could test P09 against published core surveys.
 - **What would kill it:** A stable cloud above 2.4345, or an earlier proof.
 - **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
+- **Working notes:** [explorations/critical-cloud](explorations/critical-cloud)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
