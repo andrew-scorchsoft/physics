@@ -9,7 +9,7 @@ Newtonian gravity. A static ball of fluid with radius `R`, mass `M`, pressure `P
 - `P(rho)` is continuous and piecewise smooth, with `0 <= dP/drho <= s^2`, and the density may jump at finitely many pressures.
 - Radial perturbations follow the same `P(rho)`, and matter that crosses a jump converts at once.
 
-**Stability.** Let `W` be the second variation of the energy plus `P_ext` times the volume, written out in (5). A displacement is *allowed* if `xi -> 0` at the centre and both `W` and its kinetic norm are finite. A cloud is *unstable* if `W < 0` for some allowed radial displacement, *strictly stable* if `W > 0` for every one that isn't zero, and *marginal* if `W >= 0` and `W = 0` for some displacement that isn't zero. If `W < 0` the cloud really does run away: linear motion conserves kinetic energy plus `W`, and `4Gm/r^3 <= (16 pi/3) G rho_c` bounds `W` below by a multiple of the kinetic energy's norm, so the energy principle gives a perturbation that grows exponentially.
+**Stability.** Let `W` be the second variation of the energy plus `P_ext` times the volume, written out in (5). A displacement is *allowed* if `xi -> 0` at the centre and both `W` and its kinetic norm are finite. A cloud is *unstable* if `W < 0` for some allowed radial displacement, *strictly stable* if `W > 0` for every one that isn't zero, and *marginal* if `W >= 0` and `W = 0` for some displacement that isn't zero. The kinetic norm is `int rho xi^2 dV`. If `W < 0` the cloud really does run away. Take `W` as the actual second derivative of the energy, which is (5) times a positive constant. Linear motion conserves the kinetic energy plus `W/2`. Because `4Gm/r^3 <= (16 pi/3) G rho_c`, `W` is at least `-(16 pi/3) G rho_c` times the kinetic norm. So the energy principle gives a perturbation that grows exponentially.
 
 Density can't increase outwards. Let `m(r)` be the mass inside `r`, `x = ln r`, a prime be `d/dx`, and
 
@@ -17,7 +17,7 @@ Density can't increase outwards. Let `m(r)` be the mass inside `r`, `x = ln r`, 
 v = G m/(r s^2)      u = 4 pi r^3 rho/m      f = xi/r   (xi = radial displacement)
 ```
 
-Write the softness as a measure `mu` on `x`, with `d mu = (s^2/(dP/drho)) dx` where that's finite, plus a point mass at each density jump. The cap says `d mu >= dx`. Hydrostatic balance and the definition of mass give
+Write the softness as a measure `mu` on `x`, defined by `v d mu = -d ln rho`. Where `dP/drho > 0` this is `d mu = (s^2/(dP/drho)) dx`, and each density jump gives a point mass. Since `dP = -s^2 rho v dx`, the cap says `d mu >= dx`. Hydrostatic balance and the definition of mass give
 
 ```text
 v' = v(u-1),      du = u(3-u) dx - u v d mu,      dm = m u dx.                 (1)
