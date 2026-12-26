@@ -28,6 +28,14 @@ So we picked by four tests, before any scoring:
 | Q0214 · Why do some five-dimensional string theories always have an even number of forces? | 2309.15152 | A hidden consistency condition, or an odd example |
 | Q0282 · Is total energy still positive when light and electrons have negative energy in places? | 2612.03733 | Known energy limits for those fields |
 
+## What the search found
+
+| Problem | Verdict | Why |
+| --- | --- | --- |
+| [Q0070](q0070/SCREEN.md) | Dropped, KNOWN | Answered on Zenodo and GitHub in October and November 2026: there's exactly one. Our own numerical check agrees |
+| [Q0232](q0232/SCREEN.md) | Dropped | The source paper already proves the careful version. The general version looks false, though nobody has refereed our counterexamples |
+| Q0031, Q0059, Q0097, Q0214, Q0282, Q0389 | Being searched | |
+
 ## How we work
 
 1. **Search and try to kill.** One agent opens the source and the closest papers, then says whether the problem is open and worth it. It doesn't try to solve it.
