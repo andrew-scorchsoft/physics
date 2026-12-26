@@ -43,7 +43,9 @@ How much horizon entropy can\\shear measurements reveal?\par}
 \subsection*{Abstract}
 Can two charged black branes have different entropies even if an observer knows their mass, charge, chemical potential and the exact results of many shear experiments? We study this question in four-dimensional Einstein gravity with a Maxwell field and two neutral scalars. For any finite list of early optimal-work measurements, a common analytic action can admit two states with the same readings and a \textbf{3.0689\% difference in entropy density}. Both satisfy strict local thermodynamic and linear mode tests under the stated boundary conditions.
 
-Even adding finitely many exact nonzero frequency responses and their derivatives can leave a smaller ambiguity. For profiles analytic through the radial endpoints, the complex response on any infinite set of distinct frequencies in the closed upper half-plane fixes the area. With a bound on the radial metric coefficient we derive a two-frequency interval whose relative width shrinks quadratically at low imaginary frequency. For noisy work measurements we obtain matching worst-case error bounds and an explicit sampling rule.
+A single longer experiment separates these examples. With a bound on a radial metric coefficient, a prescribed cosine strain rate gives a two-sided entropy estimate from dissipated work. Its relative uncertainty falls as the inverse square of the duration for exact data. For each fixed geometry this rate minimises the leading excess of normalised work over horizon area.
+
+Any finite list of nonzero frequency responses and derivatives can still leave some ambiguity. For radially analytic profiles, the complex response on any infinite set of distinct frequencies in the closed upper half-plane fixes the area. We also derive worst-case bounds for noisy timing and an explicit sampling rule.
 
 \vspace{2mm}
 \includegraphics[width=\linewidth]{separation.pdf}
@@ -53,7 +55,7 @@ Even adding finitely many exact nonzero frequency responses and their derivative
 \newpage
 \section{An inverse experiment}\label{model}
 
-A low-frequency transport coefficient can measure a black brane's entropy density in Einstein gravity~\cite{il}. In practice the zero-frequency limit may be the quantity one cannot observe. Which finite measurements suffice, and how accurately? Two experiments probe different aspects of this question.
+A low-frequency transport coefficient can measure a black brane's entropy density in Einstein gravity~\cite{il}. In practice the zero-frequency limit may be the quantity one cannot observe. Which finite measurements suffice, and how accurately? We compare three ways to interrogate the same geometry.
 
 \paragraph{Work.}
 Impose a spatially uniform shear with unit total strain on the boundary. Minimise the injected work over pulses of duration $2z$. In the calibration of Mohsenvand~\cite{camera}, equations (134)--(136), the infimum is proportional to $1/(2\int_0^z b^2\,dx)$, with a common known wave normalisation. We use the inverse experiment
@@ -62,6 +64,9 @@ Impose a spatially uniform shear with unit total strain on the boundary. Minimis
  \tau(s)=z,\qquad C_0\tau_s=b^{-2}.
 \end{equation}
 Here $x$ is inward optical distance in the integral. The plot uses $s$, a dimensionless setting. Choosing $s$ fixes the target work. The reading is the half-duration needed to achieve it. Ideal optimisation, calibration and arbitrary pulse resolution are assumptions. We do not count the trials required to realise a reading.
+
+\paragraph{A fixed pulse.}
+One can instead specify the shape and duration of a strain ramp and measure its dissipative work once. Section~\ref{pulse} gives an explicit design with a bound on its error.
 
 \paragraph{Spectroscopy.}
 Supply the complex retarded shear response at chosen frequencies in common boundary units. These can be oscillatory probes or Laplace transforms of causal data. Finite frequency data can sample times long after a finite pulse experiment ends. We use the same subtraction convention throughout. A derivative at frequency zero is deliberately excluded.
@@ -87,7 +92,7 @@ The scalars have mass squared $-2$. Use dimension-one (alternative) quantisation
 The source-free trace identity in three boundary dimensions gives energy density $2C_0/(3A)$, enthalpy density $C_0/A$ and charge density $Q/A$. Measuring $T$ as well as $\mu$ would settle the question immediately.
 
 \paragraph{Reading guide.}
-Section~\ref{summary} separates the data regimes. Sections~\ref{build}--\ref{analytic} construct the examples and state the mode assumptions. Sections~\ref{spectrum}--\ref{soft} treat spectroscopy, with the two-probe formula in \eqref{bracket}. Section~\ref{sec:timing} gives the sampling rule for work, including the role of measurement error. Numerical checks and limitations close the paper.
+Section~\ref{summary} separates the data regimes. Sections~\ref{build}--\ref{analytic} construct the examples and state the mode assumptions. Sections~\ref{spectrum}--\ref{soft} treat spectroscopy, with the two-probe formula in \eqref{bracket}. Section~\ref{pulse} proves the single-pulse bound~\eqref{ramp}. Section~\ref{sec:timing} gives the sampling rule for work, including the role of measurement error. Numerical checks and limitations close the paper.
 \newpage
 \section{What is identifiable?}\label{summary}
 The hypotheses matter as much as the measurement count. Our main comparisons share $C_0,Q,g$ within each pair. The analytic law may be selected after the list, but the two states must solve the \emph{same} field equations with that law.
@@ -105,6 +110,8 @@ Finite work data in any bounded window plus finitely many nonzero frequencies an
 A positive gap remains possible. Its size can depend on the window, frequencies and spectral orders.\\[3pt]
 Any infinite set of distinct exact frequencies with $\mathrm{Im}\,\omega\ge0$ &
 For radially analytic profiles the full complex response on that set fixes $b(z)$ and the area.\\[3pt]
+One prescribed ramp with a prior $q_h\le K_q$ &
+A cosine strain rate of duration $2d$ yields an area interval of relative width $O(d^{-2})$ with exact work. It separates the first pair at $d=600$.\\[3pt]
 Two imaginary frequencies with a prior $q_h\le K_q$ &
 Equation~\eqref{bracket} gives an area interval at any positive scale $\kappa$. Its relative width is $O(\kappa^2)$.\\[3pt]
 Work only, with bounded $|\mathcal A^{(r)}(\xi)|$ for $0\le\xi\le e^{-1}$, $r\ge3$ &
@@ -126,6 +133,7 @@ Any estimator given the exact finite work transcript in the first row must retur
 \input{construction}
 \input{spectrum}
 \input{limits}
+\input{pulse}
 \input{timing}
 \input{discussion}
 \end{document}

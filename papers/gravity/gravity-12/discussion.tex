@@ -1,5 +1,5 @@
 \section{Interpretation and checks}\label{discussion}
-\paragraph{A worked measurement.}
+\paragraph{A worked frequency measurement.}
 Take $\kappa=0.0005$ and the input splines of Section~\ref{analytic}.
 Using the same $K_q=1.002$ for both, the pressure-subtracted data give
 the following estimates using the tighter interval. The endpoints are
@@ -60,8 +60,11 @@ Finite spectral interpolation is underdetermined in much broader
 settings~\cite{fei}. Our contribution is to realise the simultaneous
 constraints inside a common classical action with strict mode tests,
 and to bound what a different probe design can recover. The radial flow
-and horizon formula are known~\cite{il}. The interval in \eqref{bracket}
-uses a cancellation between two finite scales. Estimates of transport
+and horizon formula are known~\cite{il}. Equation~\eqref{bracket}
+uses a cancellation between two finite scales. The single-pulse result
+bounds normalised dissipation on both sides, using the spectral minimum
+and this cancellation. It complements the single-trial upper bound on
+area from the minimum raw work in \cite{camera}. Estimates of transport
 from a thermal operator expansion in specific models~\cite{rat} are
 compatible with the worst-case examples here.
 
@@ -72,7 +75,14 @@ contains \texttt{verify.py} (rational Bernstein signs), \texttt{recheck.py}
 identities, with two wrong-sign controls). Alongside this paper,
 \texttt{probes.py} computes the interval, integrates the radial admittance
 and canonical wave independently and tests a solvable wave and a charged
-reference geometry. The analytic transfer, endpoint arguments and
+reference geometry. The code in \texttt{pulse.py} checks the separation
+threshold using rational arithmetic. For the unit-horizon charged
+Reissner--Nordstr\"om example with $Q^2=4$, it calculates normalised
+work by real-frequency quadrature. At $d=1,4,16$ it gives approximately
+$3.23172,1.13764,1.00867$ respectively for area one. With a frequency
+cutoff of 32 and the leading large-frequency term integrated exactly,
+the two ways of evaluating $P_{1/d}$ agree within $3\times10^{-8}$.
+The analytic transfer, endpoint arguments and
 inference bounds are written proofs. The scripts do not certify them.
 OpenAI Codex and parallel AI agents developed the constructions, wrote
 and checked the code, drafted the text and challenged the arguments
@@ -80,19 +90,19 @@ under the author's direction. These checks do not replace specialist
 review.
 
 \paragraph{Conclusion.}
-Knowing a finite response vector exactly need not determine entropy.
-Knowing how the geometry approaches the horizon can make a small
-number of carefully placed probes informative. The distinction is
-quantitative. A finite list can leave an unknown positive gap, while
-two low-frequency measurements can force that gap below a chosen
-tolerance if the geometry and measurement errors permit it. Whether
-a fixed microscopic theory admits a comparable pair remains open.
+The two horizons can agree on any prescribed finite list of early
+optimal work readings. One sufficiently long cosine ramp separates them
+even with bounded readout error. Its normalised dissipation approaches
+area from above at the best leading rate for that observable. The
+finite-frequency ambiguity and the timing limits describe the price
+of restricting the experiment. Whether a fixed microscopic theory
+admits a comparable pair remains open.
 
-\newpage
+\medskip
 {\small
 \begin{thebibliography}{99}\setlength{\itemsep}{2pt}
 \bibitem{il} N. Iqbal and H. Liu, \emph{Universality of the hydrodynamic limit in AdS/CFT and the membrane paradigm}, \arx{0809.3808}.
-\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XVIII and XXII--XXV.
+\bibitem{camera} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}, Sections XVIII, XX and XXII--XXV, Appendix E.
 \bibitem{g04} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-04}{\emph{Two black branes, one shear response}}, Gravity 04, research draft (2026).
 \bibitem{g09} A. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/deb8907d9f2aa2e64a6692da4818ab0dfa8a3253/papers/gravity/gravity-09}{\emph{What can finite shear readings tell us about a horizon?}}, Gravity 09, research draft (2026).
 \bibitem{jrr} A. Jansen, A. Rostworowski and M. Rutkowski, \emph{Master equations and stability of Einstein-Maxwell-scalar black holes}, \arx{1909.04049v2}.
