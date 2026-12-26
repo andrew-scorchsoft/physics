@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **23 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **26 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 7 | 60.9 | 4.3 | 2.6 |
+| Held up | 8 | 58.2 | 4.4 | 2.4 |
 | Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
-| False | 5 | 57.0 | 4.0 | 2.2 |
+| False | 7 | 52.1 | 4.3 | 1.9 |
 | Already published | 5 | 64.0 | 3.6 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -44,7 +44,10 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](../../explorations/thousand-directions/territories/T15.md#t15-20) | 58 | 4 | 2 | False |
+| [T05-121 · One number for how much blur gravity can hide](../../explorations/thousand-directions/territories/T05.md#t05-121) | 40 | 5 | 1 | False |
 | [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
+| [T05-118 · How quickly can classical gravity's noise fade between a still field and a wave?](../../explorations/thousand-directions/territories/T05.md#t05-118) | 40 | 5 | 1 | False |
+| [T05-120 · LISA Pathfinder and LIGO already contradict unblurred classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-120) | 40 | 5 | 1 | Held up |
 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |
 | [T15-106 · Can a horizon with area steps still have memory?](../../explorations/thousand-directions/territories/T15.md#t15-106) | 40 | 4 | 1 | Already published |
 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](../../explorations/thousand-directions/territories/T15.md#t15-103) | 40 | 5 | 1 | Held up |
