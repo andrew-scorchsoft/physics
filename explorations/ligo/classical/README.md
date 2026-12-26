@@ -13,13 +13,13 @@
 
 **The condition is the weak point.** LIGO's waves are 10^7 metres long and atoms are 10^-10. That's one strength stretched over 17 powers of ten, and the authors don't expect it. But their [published window](https://arxiv.org/abs/2605.05375) makes the same kind of leap, from molecules to LIGO. If the strength is equal at every scale, heat closes that window, on the assumptions in claim 10. So this is about a version of the theory that they already doubt. It doesn't rule out classical gravity.
 
-**Letting the strength change with distance isn't enough by itself, if Newton's law holds inside nuclei.** Then copper should still gain at least 0.049 watts per kilogram, 5 x 10^8 times what we allow, however the noise changes (claim 11). That assumes a linear theory with no friction. Nobody has tested gravity inside nuclei, so this can also be read as "gravity's pull must fade below a few picometres". It's known in substance.
+**Letting the strength change with distance isn't enough by itself, if Newton's law holds inside nuclei.** Then copper should still gain at least 0.049 watts per kilogram, 5 x 10^8 times what we allow, however the noise changes (claim 11). That assumes a linear theory with no drag in the field. Nobody has tested gravity inside nuclei, so this can also be read as "gravity's pull must fade below a few picometres". It's known in substance.
 
 ![Least heat against the distance within which each atom's mass lies. At LIGO's cap the line is far above what cold copper shows until that distance reaches about 0.1 micrometres. At LISA Pathfinder's cap it's above until 0.7 nanometres.](heat.png)
 
 **Much of this isn't ours.** The heating formula, as a sum over particles, is [Piccione's](https://arxiv.org/abs/2511.00644). The authors [wrote in 2025](https://arxiv.org/abs/2511.10738) that they expect heating "to give the most stringent bound". [2603.29230](https://arxiv.org/abs/2603.29230) had already found the original model "observationally excluded" when interference and LIGO limits "are naively combined", and Penington set LIGO against particle collisions in 2024. Heat had been used against older models of classical gravity too, in [2109.14980](https://arxiv.org/abs/2109.14980) and [2402.17844](https://arxiv.org/abs/2402.17844). What we add is the numbers: the least heat at the strength LIGO and Pathfinder allow, and the sodium calculation.
 
-**How it was checked.** One AI worked out the heating blind, and a second tried to break it ([heating/](heating/REPORT.md)). Four AI referees attacked the sodium work, and another AI repeated it blind and got 637. Two wordings of the contrast theorem were **false** (claim 8). A [fifth referee](REFEREE-5.md) then read the whole paper cold and couldn't break either theorem. Its five fixes are in, and nobody has rechecked them. The argument that the field can't drain the heat away is that referee's own. One other AI has read it and agrees. **No specialist has read any of it.**
+**How it was checked.** One AI worked out the heating blind, and a second tried to break it ([heating/](heating/REPORT.md)). Four AI referees attacked the sodium work, and another AI repeated it blind and got 637. Two wordings of the contrast theorem were **false** (claim 8). A [fifth referee](REFEREE-5.md) then read the whole paper cold and couldn't break either theorem. Its five fixes are in, and nobody has rechecked them. The argument that the field can't drain the heat away is that referee's own. One other AI has read it and agrees. A [sixth referee](REFEREE-6.md) read the longer paper cold. It couldn't break the numbers of any theorem, but found our friction paragraph wrong. Its eight fixes are in. **No specialist has read any of it.**
 
 A short [draft paper](paper/note.pdf) sets out the heat and the sodium result.
 
@@ -114,13 +114,14 @@ The sixth row has a range because the rule's D2 could mean the tensor noise or t
 - **FALSE:** "a noise growth of about 640 would be enough". That's true for sodium only. Heat needs 6 x 10^12 at 3 angstroms.
 - **FALSE:** "cold atoms would need about 5 x 10^10", from the blur referee's report. See [DEAD-ENDS.md](DEAD-ENDS.md).
 
-**11. KNOWN in substance: a least heat for any noise.** Theorem 3 of the draft paper. If matter feels gravity only through a noisy classical field, linear in the matter, then the noise and the extra loss of coherence add up to at least 4 pi hbar G/k^2, whatever each does with wavelength and frequency. If each nucleus lies within a radius a, a cold solid then gains at least 3 hbar G/(2a^3) watts per kilogram.
-- **It assumes** a linear theory, Newton's law down to a, loss that is noise and not friction, forces that don't depend on velocity, and a solid in a thermal state.
-- **Copper,** nuclei within 6 fm: 0.049 W/kg, against the 10^-10 we allow. A gap of 5 x 10^8. The measured charge radius (3.90 fm, quoted in [1911.08765](https://arxiv.org/abs/1911.08765)) with a soft edge gives 0.075.
-- **Carbon-12** lifted to its 4.44 MeV state: at least 7 x 10^-16 per second for any shape within 4 fm, against 7 x 10^-36 allowed by [Borexino](https://arxiv.org/abs/0808.2868). A gap of 10^20.
-- **Weak points, worst first.** Nobody has tested gravity inside nuclei. Friction could hide it: some 10^4 to 10^5 extra downward jumps a second for carbon, and only about 0.01 per second for copper at 0.01 kelvin, though from something at least as cold. Kicks linked to the field's noise would break the floor ([2611.17642](https://arxiv.org/abs/2611.17642)). The published theory has neither.
-- **Credit.** The floor is [Tilloy and Diosi's](https://arxiv.org/abs/1706.01856), the trade-off is from [2203.01982](https://arxiv.org/abs/2203.01982), and the copper limit is [Vinante and Ulbricht's](https://arxiv.org/abs/2109.14980). The full list is in the paper. Ours is small: any dependence on frequency and wavelength, any thermal state, and the carbon number.
-- **Checked by** one blind derivation and one AI referee ([running/](../running/REFEREE.md)), and by our own code. Nobody has checked the paper's final wording.
+**11. KNOWN in substance: a least heat for any noise.** Theorem 3 of the draft paper. If matter feels gravity only through a noisy classical field, linear in the matter, then the noise and the extra loss of coherence add up to at least 4 pi hbar G/k^2, whatever each does with wavelength and frequency. If nuclei have root mean square radius s, a cold solid then gains at least 0.60 hbar G/s^3 watts per kilogram, to first order in the noise.
+- **It assumes** a linear theory, Newton's law down to s with no delay or drag, noise that is steady and the same everywhere and not linked to the extra loss, and a solid in a thermal state.
+- **Copper,** nuclei of rms radius up to 4.4 fm: 0.049 W/kg, against the 10^-10 we allow. A gap of 5 x 10^8. The measured charge radius is 3.90 fm (quoted in [1911.08765](https://arxiv.org/abs/1911.08765)).
+- **Carbon-12** lifted to its 4.44 MeV state: at least 3 x 10^-16 per second for a transition radius up to 4.5 fm, against 7 x 10^-36 allowed by [Borexino](https://arxiv.org/abs/0808.2868). A gap of 4 x 10^19. It takes the neutrons to move as the protons do. We haven't found a measured transition radius.
+- **Weak points, worst first.** Nobody has tested gravity inside nuclei. Friction could hide it, but only friction in the field's own response, still growing past 10^20 hertz. Drag from anything else doesn't stop the kicks. Noise linked to the kicks would break the floor ([2611.17642](https://arxiv.org/abs/2611.17642)). The published theory has neither.
+- **FALSE before:** "nuclei within 6 fm" (about 3% of real copper lies outside), and "slowing atoms by about 0.01 per second would hide copper". The sixth referee found both.
+- **Credit.** The floor is [Tilloy and Diosi's](https://arxiv.org/abs/1706.01856), the trade-off is from [2203.01982](https://arxiv.org/abs/2203.01982), and the copper limit is [Vinante and Ulbricht's](https://arxiv.org/abs/2109.14980), who had already found a cut-off of 4.6 picometres from it. The full list is in the paper. Ours is small: any dependence on frequency and wavelength, any thermal state, and the carbon number.
+- **Checked by** one blind derivation and two AI referees ([running/](../running/REFEREE.md), [REFEREE-6.md](REFEREE-6.md)), and by our own code. The theorem, proof, table and friction paragraph use the sixth referee's wording. Only the AI that wrote the draft has checked that.
 
 ## Why
 
@@ -167,7 +168,7 @@ The authors' [status update of 1 October 2026](https://superposer.substack.com/p
 3. **Noise in waves isn't tied to noise in Newton's potential.** It is in the theory's two-constant family. Outside it, LIGO says nothing about matter. Pathfinder against heat still does, and so does claim 11.
 4. **The noise hasn't been on for the whole history of the universe.** LIGO's limit weakens in proportion.
 5. **The linear theory doesn't hold.** 2605.05375 calls its own bounds "preliminary" for this reason. Oppenheim also [warns](https://superposer.substack.com/p/postquantum-gravity-a-status-update) that once the field is integrated out, "you don't get Markovian or even linear evolution on the quantum system".
-6. **Something drains the heat,** such as friction. To hold copper at 0.01 kelvin it would have to slow each atom at 150 per second or more at LIGO's cap, but only about 0.01 per second at claim 11's floor.
+6. **Something drains the heat,** such as friction. To hold copper at 0.01 kelvin it would have to slow each atom at 150 per second or more at LIGO's cap, and a real solid needs far more. Against claim 11 the friction must sit in the field's own response and keep growing past 10^20 hertz.
 
 ## What would close the last window?
 
@@ -219,7 +220,7 @@ It takes about half a minute, in up to 3 processes, and needs NumPy, SciPy and S
 - `scripts/fit.py`, `fit.csv`: the fit to today's expansion.
 - `scripts/cutoffs.py`, `region.csv`, [`region.png`](region.png): the cut-off tests, in the weakest reading.
 - `scripts/phantom.py`: the sign of the phantom dust.
-- `REFEREE.md`, `REFEREE-2.md` to `REFEREE-5.md`, `scripts/referee*.py`: the five referees' reports, and their code.
+- `REFEREE.md`, `REFEREE-2.md` to `REFEREE-6.md`, `scripts/referee*.py`: the six referees' reports, and their code.
 - `blind/`: a repeat of the calculation by an AI that hadn't seen ours.
 
 **What would change our mind.** A derivation of the wave-packet volume from the action, a reason why the couplings grow sharply at short distances, or an error in how the action's mass term applies to matter. For heat, a calculation showing that the field carries it away.

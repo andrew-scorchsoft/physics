@@ -159,15 +159,82 @@ def floor_real(rms=3.9022, edge=.55):
 def floor_width(seen=COLD): return (si.hbar*si.GN/(4*np.pi**.5*seen))**(1/3)   # Gaussian width; 2109.14980's own formula
 
 
-def carbon(size=4e-15):
-    """Carbon-12 lifted to 4.44 MeV. Least rate for any shape inside `size`; for a surface-peaked shape; what Borexino
-    allows; friction (jumps down per s) that would hide the two rates."""
-    q = (2*si.u)**2*39.7e-60; k = si.GN/si.hbar*4*np.pi/5*q               # B(E2) 0.00397 e2b2, 1312.5975; mass = 2u per proton
-    r = np.linspace(1e-3, 14, 40001); y = np.exp((r - 2.1)/.45); t = r*y/(1 + y)**2; dr = r[1] - r[0]
-    t /= np.trapezoid(t*r**4, r); inner = np.cumsum(t*r**4)*dr
-    real = k*2*np.trapezoid(t*inner/r, r)*1e75; least = k/size**5
+RMS = 15/(7*(7/3)**1.5)                      # 0.601: least heat is RMS hbar G/s^3 for nuclei of root mean square radius s
+def floor_rms(s): return RMS*si.hbar*si.GN/s**3
+
+
+def _shapes(seed, tries):
+    """Random lumpy shapes that are never negative, on a radius grid in fm."""
+    r = np.linspace(.005, 25, 5000); g = np.random.default_rng(seed)
+    for _ in range(tries):
+        t = np.interp(r, np.sort(g.uniform(0, 12, 7)), g.exponential(1, 7)*(g.random(7) > .3), right=0)
+        if t.sum() > 0: yield r, t
+
+
+def rms_bound(tries=1500):
+    """Least (int f^2) s^3 over 15/(14 pi (7/3)^1.5), for random shapes and for 1 - 3r^2/7s^2 (which should give 1)."""
+    def ratio(r, t):
+        d = r[1] - r[0]; M, s2, q = (t*r**2).sum(), (t*r**4).sum(), (t*t*r**2).sum()
+        return q/(4*np.pi*M*M*d)*(s2/M)**1.5/(15/(14*np.pi*(7/3)**1.5))
+    r = np.linspace(.005, 25, 5000)
+    return min(ratio(*x) for x in _shapes(1, tries)), ratio(r, np.clip(1 - (r/5)**2, 0, None))
+
+
+JUMP = 14/9*(7/9)**2.5                       # 0.830: least self-energy of a one-sign jump is JUMP (4 pi/5) Q^2/s^5
+def _pull(r, t):
+    a = t*r**4; a = a/a.sum(); c = np.cumsum(a) - a/2
+    return 2*(a*c/r**5).sum(), (a*r*r).sum()**.5                          # self-energy over (4 pi/5)Q^2, and s (weighted by r^4)
+
+
+def carbon(s=4.5e-15):
+    """Carbon-12 lifted to 4.44 MeV: least rate for a transition radius s; what Borexino allows; jumps down per s (friction in
+    the field) that hide it; least of self-energy/bound over random shapes; the same for r^2 out to an edge; s of three simple shapes.
+    Why 0.830: for a = t r^4 of total 1, the shape a ~ r^6 up to X makes the potential (3.5X^2 - 2.5r^2)/X^7 inside, and 1/r^5 lies
+    above that outside. The kernel is positive, so E[a] >= 2<potential, a> - E[best], which is 14/9/X^5 with X^2 = 9s^2/7."""
+    least = si.GN/si.hbar*4*np.pi/5*(2*si.u)**2*39.7e-60*JUMP/s**5       # B(E2) 0.00397 e2b2, 1312.5975; mass = 2u per proton
     seen = 1329/(488*86400*1e8/120.19*9*6.02214e23)                      # 0808.2868: 1,329 events, 488 days, 100 t of C9H12
-    return least, real, seen, (least/2)**2/seen, (real/2)**2/seen
+    w = min((lambda e, q: e*q**5/JUMP)(*_pull(*x)) for x in _shapes(2, 1500))
+    r = np.linspace(.0025, 14, 5600); e, q = _pull(r, np.where(r < 5, r*r, 0)); F = lambda c, z: r*np.exp((r - c)/z)/(1 + np.exp((r - c)/z))**2
+    return least, seen, least**2/seen, w, e*q**5/JUMP, [_pull(r, t)[1] for t in (r*r*np.exp(-(r/1.7)**2), F(2.36, .52), F(2.1, .45))]
+
+
+def up_down(tries=20000, seed=8):
+    """Least (rate up)(rate down)/floor^2 over random noise, loss and drag b = Im chi/Re chi, and the least rate up with b = 0 when
+    any amount of downward loss is added by a separate bath. Units hbar = Re chi = 1. For each sign of the frequency Sf >= |chi|^2/4S."""
+    g = np.random.default_rng(seed); b, S = 10**g.uniform(-3, 4, tries), 10**g.uniform(-5, 5, tries); need = (1 + b*b)/(4*S)
+    fu, fd = need*(1 + g.exponential(1, tries)), need*(1 + g.exponential(1, tries)*10**g.uniform(-2, 4, tries))
+    return ((S + fu - b)*(S + fd + b)).min(), (S + 1/(4*S)*(1 + g.exponential(1, tries))).min()
+
+
+COPPER = dict(m=63.546*si.u, debye=343.)     # Debye temperature as in scripts/referee6_friction.py; we haven't opened a source for it
+least_up = lambda b: 1/(np.sqrt(1 + b*b) + b)
+def field_drag():
+    """Drag in the field's response, Im chi/Re chi = w x lag, same at every wavelength. Returns the lag that leaves 1e-10 W/kg, that drag
+    on a FAST nucleus (per s), a function giving the heat left if it stops above w (rad/s), and the speed below which a nucleus barely feels it."""
+    M = COPPER["m"]; r = np.linspace(.01, 25, 2500)*1e-15; t = r*r/(1 + np.exp((r - 4.162e-15)/.57e-15)); t /= t.sum()
+    k = np.linspace(1e12, 1.2e16, 4000); q = k*k*np.array([(t*np.sinc(x*r/np.pi)).sum() for x in k])**2; w = si.hbar*k*k/2/M
+    P = si.hbar*si.GN/np.pi*q.sum()*(k[1] - k[0]); left = lambda lag, stop=np.inf: P*(q*np.where(w < stop, least_up(w*lag), 1)).sum()/q.sum()
+    a, b = 1e-14, 1e-8
+    for _ in range(60): m = (a*b)**.5; a, b = (m, b) if left(m) > COLD else (a, m)
+    return a, 2*(P*M/3)*a/si.hbar, lambda stop: left(a, stop), si.hbar/(2*M*6e-15)
+
+
+def warm_copper(T=300., lag=8.6e-12):
+    """Would that drag cool warm copper? Per kg: the classical formula (drag x thermal energy), and the sum over jumps, each nucleus
+    taken as nearly free with its true spread of speeds. A jump can only take energy out if hbar k < 2 M v, far below nuclear k."""
+    M, th = COPPER["m"], COPPER["debye"]; x = np.linspace(1e-6, 1, 4001); D = np.trapezoid(x**3/np.expm1(x*th/T), x)
+    s = (9/2*si.kB*th*(1/8 + D)*2/3/M)**.5; z = np.linspace(-9, 9, 4001); p = np.exp(-z*z/2)/np.sqrt(2*np.pi); k = np.geomspace(1e8, 1e14, 1500); o = []
+    for q in k:
+        w = q*s*z + si.hbar*q*q/2/M; b = abs(w)*lag; o.append(np.trapezoid(p*w*np.where(w < 0, np.sqrt(1 + b*b) + b, least_up(b)), z))
+    return 9*si.kB*th*D/M, -np.trapezoid(np.array(o)*2*M*si.GN/np.pi, k)
+
+
+def one_atom(q, lag=1e3, N=400):
+    """Exact check on one bound atom (hbar = M = frequency = 1) kicked by exp(iqx): energy lost at T = 2 with the least noise, over the
+    classical drag formula. It should be 1 for a kick longer than the atom's spread and fall fast for a shorter one."""
+    n = np.arange(N); a = np.diag(np.sqrt(n[1:]), 1); e, V = np.linalg.eigh((a + a.T)/2**.5); R = abs((V*np.exp(1j*q*e))@V.T)**2
+    p = np.exp(-n/2.); p /= p.sum(); d = n[None, :] - n[:, None]; b = abs(d)*lag; r = np.where(d > 0, least_up(b), np.sqrt(1 + b*b) + b); c = slice(0, N//3)
+    return -(p[c, None]*R[c]*d[c]*r[c]).sum()/(q*q*lag/np.expm1(.5))
 
 
 def figure():

@@ -1050,7 +1050,7 @@ spotted_in = "T05-113"
 spotted_by = "LIGO running agent"
 spark = "A referee showed that a record of the lowering operator obeys the trade-off and never excites the ground state. For noise with a sharp hole, only about 100 per second hides xenon's kicks. Copper at millikelvins looks much harder to hide, but nobody has done the sum."
 scores = [3, 4, 3, 4, 3, 3, 3, 2]
-scorer_notes = ["Cheap, and probably right, but not by the route given: the drag is hidden inside a vibrating solid, and it should show instead as warm matter cooling by itself."]
+scorer_notes = ["Cheap, and probably right, but not by the route given: the drag is hidden inside a vibrating solid, and it should show instead as warm matter cooling by itself.", "Later check by the paper's author, unrefereed: the warm-matter test gives 10^7 W/kg only for the 150 per second needed at LIGO's cap with atoms 3 angstroms wide. For the friction that would hide the 0.049 W/kg floor it gives about 2e-8 W/kg, so it doesn't close that way out."]
 scored_by = "independent scorer, LIGO round"
 
 [[idea]]
