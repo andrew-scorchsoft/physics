@@ -115,7 +115,7 @@ says = "Gives a sharp area limit in a broad class and asks how closely stable ch
 verdict = "partly-answered"
 strength = "proof"
 finding = "For Figure 53 the best limit in our homogeneous scalar test lies between 74.7664% and 75.09%, against 77.56% geometrically. Even a fixed theory can give different areas."
-evidence = ["R17", "R18", "R56", "R57", "R58"]
+evidence = ["R17", "R18", "R56", "R57", "R58", "R62", "R63", "R64"]
 fair = "The original limit isn't contradicted. The preprint also has the uncharged instability argument first."
 change = "A brane passing the stated test at or above 75.09% for these readings, or a failure of the reconstructed solutions."
 

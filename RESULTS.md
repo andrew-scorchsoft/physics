@@ -82,6 +82,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R56](#r56) | For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
 | [R57](#r57) | Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
 | [R58](#r58) | For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | ✅ Proved | 👀 Read only | [notes](explorations/shear-gap) |
+| [R62](#r62) | Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R63](#r63) | Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
+| [R64](#r64) | An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference. | ✅ Proved | 👀 Read only | [G09](PAPERS.md#g09) |
 
 ## Details
 
@@ -639,3 +642,36 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested.
 - **Used in:** [C08](CLAIMS.md#c08), [D06](DIRECTIONS.md#d06)
 - **Source:** [notes](explorations/shear-gap)
+
+<a id="r62"></a>
+### R62 · ✅ Proved
+
+**Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential.**
+
+- **Why:** Continue both solutions under changes of the law, control each sample, then restore the data exactly after polynomial approximation. Two specified readings alone also admit an analytic pair with a gap above 10.48 percentage points, with different chemical potentials.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The law can depend on the list. Only the homogeneous scalar form is tested. This is an existence proof. We give no explicit polynomial coefficients.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)
+
+<a id="r63"></a>
+### R63 · ✅ Proved
+
+**Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices.**
+
+- **Why:** Sontag's identification principle applies through the one free boundary parameter. For two different areas, the analytic curves cross only at isolated points.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is an application of a known principle. The exceptional set depends on the law, and the proof gives no tolerance to noise.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)
+
+<a id="r64"></a>
+### R64 · ✅ Proved
+
+**An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference.**
+
+- **Why:** Analytic continuation gives uniqueness. A change beyond the observing range, followed by analytic approximation preserving the two horizon radii, gives the sequence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The laws vary along this sequence. The area difference may shrink when the chosen range increases.
+- **Used in:** [C08](CLAIMS.md#c08)
+- **Source:** [G09](PAPERS.md#g09)

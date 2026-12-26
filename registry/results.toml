@@ -482,3 +482,30 @@ checked = "read"
 claim = "For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas."
 why = "Change one branch beyond the observed region and adjust two parameters to keep the horizon equation and the chemical potential. Strict stability inequalities on that region survive."
 weak = "The pair and theory may depend on the observation time. There is no fixed minimum difference in area here. Temperatures differ. Only the homogeneous scalar block is tested."
+
+[[result]]
+id = "R62"
+paper = "G09"
+status = "proved"
+checked = "read"
+claim = "Choose any finite list of shear settings and derivative orders. A common analytic law can give two horizons with different areas but the same answers, mass, charge and chemical potential."
+why = "Continue both solutions under changes of the law, control each sample, then restore the data exactly after polynomial approximation. Two specified readings alone also admit an analytic pair with a gap above 10.48 percentage points, with different chemical potentials."
+weak = "The law can depend on the list. Only the homogeneous scalar form is tested. This is an existence proof. We give no explicit polynomial coefficients."
+
+[[result]]
+id = "R63"
+paper = "G09"
+status = "proved"
+checked = "read"
+claim = "Fix the analytic law first. Almost every triple of exact shear settings separates unequal areas in the one-scalar class. Among isolated solutions almost every single setting suffices."
+why = "Sontag's identification principle applies through the one free boundary parameter. For two different areas, the analytic curves cross only at isolated points."
+weak = "This is an application of a known principle. The exceptional set depends on the law, and the proof gives no tolerance to noise."
+
+[[result]]
+id = "R64"
+paper = "G09"
+status = "proved"
+checked = "read"
+claim = "An exact open interval of shear readings fixes the area for analytic laws, yet on any fixed finite range two curves can be arbitrarily close with a fixed positive area difference."
+why = "Analytic continuation gives uniqueness. A change beyond the observing range, followed by analytic approximation preserving the two horizon radii, gives the sequence."
+weak = "The laws vary along this sequence. The area difference may shrink when the chosen range increases."

@@ -216,3 +216,17 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
 - **AI used:** Claude
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
+
+<a id="g09"></a>
+## G09 · What can finite shear readings tell us about a horizon?
+
+🟢 Current · 2026-12-26 · [PDF](papers/gravity/gravity-09/finite-shear-readings-and-horizon-area.pdf) · [Source and files](papers/gravity/gravity-09)
+
+Can two charged horizons obey the same analytic laws and give the same readings, yet have different areas?
+
+**Verdict:** Yes for any list chosen in advance. Fix the law first and almost every triple of exact settings separates unequal areas. Homogeneous scalar stability only.
+
+- **Builds on:** [G06B](PAPERS.md#g06b), [G05](PAPERS.md#g05)
+- **Results:** [R62](RESULTS.md#r62), [R63](RESULTS.md#r63), [R64](RESULTS.md#r64)
+- **AI used:** OpenAI Codex with parallel research and review agents
+- **Checks so far:** Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review.

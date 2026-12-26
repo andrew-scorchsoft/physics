@@ -211,3 +211,17 @@ verdict = "A computer-assisted proof of one case of a recognised conjecture, for
 builds_on = ["G07"]
 ai = "Claude"
 checks = "Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found."
+
+[[paper]]
+id = "G09"
+title = "What can finite shear readings tell us about a horizon?"
+date = "2026-12-26"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-09"
+pdf = "finite-shear-readings-and-horizon-area.pdf"
+summary = "Can two charged horizons obey the same analytic laws and give the same readings, yet have different areas?"
+verdict = "Yes for any list chosen in advance. Fix the law first and almost every triple of exact settings separates unequal areas. Homogeneous scalar stability only."
+builds_on = ["G06B", "G05"]
+ai = "OpenAI Codex with parallel research and review agents"
+checks = "Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review."
