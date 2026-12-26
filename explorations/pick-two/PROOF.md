@@ -22,6 +22,10 @@ and TV is at least this. Now average over u. For a fixed x with |**x**|/x0 = v <
 
 **Other dimensions.** In 2+1 the same proof gives (2/pi) arcsin(tanh(h/2)). In 1+1, c = +1 or -1, so links at the speed of light give nothing. An even spread over rapidities from -R to R changes by only h/2R, which goes to zero as R grows. **So 1+1 dimensions really are different.**
 
+**Scope.** Every observer must be judging the same links. If each observer has their own way of counting, as with particles in ordinary quantum theory, all of them can get the same finite answer. The quantum agent found this gap.
+
+**A shorter proof of the exact version** needs only three observers: see [quantum/PROOF.md](quantum/PROOF.md), Theorem 1. It carries over to superpositions of networks. The session's main agent read it and tested its angle step at random, but it has had no fresh referee.
+
 ## Theorem B. Pick two
 
 Let G be an infinite connected network in which every event has at least one outgoing link and at most k links in all. Let H be any group of symmetries of G that acts on link directions through Lorentz transformations: dir(g e) = rho(g) dir(e), with rho a homomorphism from H into the Lorentz group. Suppose the number |B(r)| of events within r steps of some event o grows slower than exponentially: |B(r)|^(1/r) tends to 1. Then in n+1 dimensions, n >= 2, rho(H) fixes a frame, or fixes a light-ray direction, or preserves a pair of them. In particular rho(H) isn't dense in the Lorentz group.
