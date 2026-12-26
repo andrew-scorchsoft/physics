@@ -2,7 +2,7 @@
 
 # Gaps in the Standard Model
 
-35 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0140"></a>
 ### Q0140 · What formula fixes how matter particles are normalised in string theory?
@@ -379,4 +379,44 @@
 - **The question:** Magic measures how far a quantum state is from ones that ordinary computers handle easily. For one group of starting spins, a proton hitting a neutron with momentum near 128 MeV gives no magic but the most entanglement. Is there a reason, or is it chance?
 - **In the authors' words:** "The physical meaning of this dip in the magic remains unclear" [2405.10268](https://arxiv.org/abs/2405.10268) (2024), The Magic in NN and YN scattering.
 - **What would settle it:** An explanation from the symmetries or range of the nuclear force that predicts the momentum, or a check showing that it moves freely when the force is changed.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0809"></a>
+### Q0809 · Is the third kind of neutrino the heaviest or the lightest?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Neutrinos come in three masses. We know the gaps between them but not whether the one that stands apart is heavier or lighter than the other two. Which order is right, and do neutrinos and antimatter neutrinos behave differently?
+- **In the authors' words:** "Important questions nevertheless remain open, including the neutrino mass ordering, which specifies the relative arrangement of the three masses" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), Introduction.
+- **What would settle it:** A joint analysis of public accelerator, reactor, atmospheric and cosmology data that favours one order strongly and holds up when any one data set is removed.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0817"></a>
+### Q0817 · How big is the next step in the muon's magnetism from light alone?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The muon's magnetism has been worked out from electrons, muons and light through five rounds of ever harder diagrams. The sixth round could be larger than the leftover error in the fifth. How big is it?
+- **In the authors' words:** "the size of the 12th-order term might be as large as" ... "it would be desirable to obtain at least a crude evaluation of this term" [1205.5370](https://arxiv.org/abs/1205.5370) (2012), Abstract or front matter.
+- **What would settle it:** An estimate of the main sixth-round diagrams, those with light scattering off light and extra electron loops, with an error bar.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0818"></a>
+### Q0818 · How do errors shrink as the grid gets finer in quark simulations?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Computers simulate quarks on a grid and then shrink the grid spacing to zero. The best muon predictions depend on how the error fades, which includes slow corrections with unknown powers. What are those powers for the most widely used type of quark grid?
+- **In the authors' words:** "with different values of the exponent" ... "is not yet known for our lattice action and observables" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Fit functions.
+- **What would settle it:** A calculation of these powers from the theory of the grid (Symanzik's theory) for so-called staggered quarks, followed by a refit of the published results.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0819"></a>
+### Q0819 · What rule governs grid errors at very short distances in quark simulations?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Simulating quarks on a grid gives errors that a general theory predicts for most quantities. For the very short-distance part of the muon's magnetism, no such theory exists, and people guess the formula. What is the right one?
+- **In the authors' words:** "there is no theory analogous to Symanzik's for the discretization errors of this short-distance quantity" [2407.10913](https://arxiv.org/abs/2407.10913) (2024), Short-distance window.
+- **What would settle it:** A derivation of how the error behaves as the grid shrinks, checked against simulations on very fine grids.
 - **Is it still open?** Later papers not checked yet.

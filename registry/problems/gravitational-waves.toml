@@ -278,22 +278,6 @@ state_note = "Later papers not checked yet."
 looked = "not yet"
 
 [[problem]]
-id = "Q0644"
-title = "Is there a quick route to how lost waves push on spinning black holes?"
-question = "When black holes fly past each other, the waves they lose push back on their motion. Without spin, a shortcut gives this push from just the energy and spin carried away. Does the shortcut still work when the black holes themselves are spinning?"
-quote = "It would be desirable to achieve the same in the presence of spin, building on the results of"
-paper = "2308.11470"
-where = "Conclusions"
-year = 2023
-cites = 47
-settled_by = "A derivation of the shortcut with spins included, checked against a direct calculation of the wave push-back."
-also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-context = "was adapted to the eikonal framework in , for the non-spinning case"
-
-[[problem]]
 id = "Q0645"
 title = "Do the equations for two spinning black holes fully respect relativity?"
 question = "Any correct description of two orbiting bodies must give consistent answers to observers moving at different speeds. This has been shown in a neat form at second order in the strength of gravity for bodies that do not spin. Can it be done for spinning ones?"
@@ -379,21 +363,6 @@ where = "Introduction"
 year = 2026
 cites = 3
 settled_by = "A count of the basic shapes needed across public simulations with tilted spins and unequal masses, with an explanation from the ringing tones."
-also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-
-[[problem]]
-id = "Q0652"
-title = "Would mergers really set off the extra vibrations predicted by other gravity theories?"
-question = "Many alternatives to Einstein's gravity add a new field, which gives a black hole extra ringing tones. Those tones only help us test the theory if a real merger makes them loud enough. Are they produced, and how strong are they?"
-quote = "The key question from the observational perspectives is that whether these additional dynamical degrees of freedom are excited or not in reality"
-paper = "2103.01249"
-where = "Isospectrality"
-year = 2021
-cites = 37
-settled_by = "Simulated mergers in a well-behaved alternative theory that measure the strength of the extra tones against detector noise."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
@@ -584,21 +553,6 @@ state_note = "Later papers not checked yet."
 looked = "not yet"
 
 [[problem]]
-id = "Q0675"
-title = "Can black holes in a giant's gas disc keep eating faster than light allows?"
-question = "Light from infalling gas pushes back, which sets a rough limit on how fast a black hole can grow, called the Eddington limit. Small black holes in the gas disc of a giant one may beat it for a while. Can they keep doing so, or do heat and jets cut off the supply?"
-quote = "Whether sustained super-Eddington accretion is possible in AGN disks is still an unresolved problem"
-paper = "2510.07952"
-where = "Caveats"
-year = 2025
-cites = 12
-settled_by = "Simulations with light, gas and jets that follow the feeding for long enough to show whether a rate above the limit lasts."
-also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-
-[[problem]]
 id = "Q0676"
 title = "Does a dark matter cloud make black holes merge sooner or later?"
 question = "If dark matter is a very light wave-like field, it can gather in clouds around black holes. In simulations, some clouds speed up a merger and others delay it, and the reason for the delay is not clear. Which effect wins over a full, long inspiral?"
@@ -633,7 +587,7 @@ looked = "not yet"
 id = "Q0678"
 title = "Could gas or dark matter around black holes fake a failure of Einstein's theory?"
 question = "Changes to Einstein's gravity would slightly shift the timing of a merger signal. So would gas, stars or dark matter near the black holes. If the two look alike, how could we ever claim that Einstein was wrong?"
-quote = "signatures of modified gravity are degenerate with environmental effects on"
+quote = "binaries is an open question"
 paper = "2510.20037"
 where = "Conclusions"
 year = 2025
@@ -643,7 +597,7 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
-context = "yield a similar"
+context = "models of modified gravity such as scalar Gauss-Bonnet gravity or effective field theories of gravity yield a similar"
 
 [[problem]]
 id = "Q0679"
@@ -661,22 +615,6 @@ state_note = "Later papers not checked yet."
 looked = "not yet"
 
 [[problem]]
-id = "Q0680"
-title = "How far out does the gas disc around two giant black holes reach?"
-question = "A pair of giant black holes is often surrounded by a gas disc that can shrink or widen their orbit. How big the disc is, and whether it has a definite edge, affects how fast they merge and how they look. Where does the disc end, and what decides it?"
-quote = "the existence and location of such an outer truncation radius are still open questions"
-paper = "2109.03262"
-where = "Interactions with the circumbinary disk"
-year = 2021
-cites = 169
-settled_by = "Models of large, self-gravitating discs that follow both gas and stars and show where the disc breaks up."
-also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-context = "beyond which the transport of angular momentum transitions from accretion torques to some other mechanism"
-
-[[problem]]
 id = "Q0681"
 title = "What makes gamma-ray bursts, and the glowing jets of quasars, shine?"
 question = "The jets from collapsing stars and giant black holes move at almost the speed of light. It is still not settled which process turns their energy into the gamma rays and X-rays we see, for example in the first flash of a burst. Which one is it?"
@@ -690,22 +628,6 @@ also = ["1104.0932"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
-
-[[problem]]
-id = "Q0682"
-title = "How many separate flows make the afterglow of a gamma-ray burst?"
-question = "After a gamma-ray burst, a glow lasts for days in X-rays, visible light and radio. Its ups and downs do not fit a single simple blast wave. How many separate streams of matter are glowing, and by which process does each one shine?"
-quote = "the number of distinct outflow components observed at any given phase of the afterglow evolution"
-paper = "1001.5122"
-where = "Uncertainties involving the emission mechanism"
-year = 2010
-cites = 0
-settled_by = "Fits of public multi-wavelength afterglow data that show how many streams are needed in each phase."
-also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-context = "The origin of the afterglow emission also remains a puzzle"
 
 [[problem]]
 id = "Q0683"
@@ -734,21 +656,6 @@ year = 2013
 cites = 1
 settled_by = "A fit of public X-ray data for many objects that tests both explanations using the same shape and the same timing delays."
 also = []
-state = "unclear"
-state_note = "Later papers not checked yet."
-looked = "not yet"
-
-[[problem]]
-id = "Q0685"
-title = "How does gas falling into a giant black hole launch a jet?"
-question = "Some giant black holes fire narrow jets at nearly the speed of light, and others with similar gas supplies do not. The jet's power may come from the disc, from the black hole's spin, or from magnetic field dragged inwards. What decides whether a jet forms?"
-quote = "the nature of the coupling between the accretion disk and the jet is still among the outstanding open questions in high-energy astrophysics"
-paper = "1309.5366"
-where = "Introduction"
-year = 2013
-cites = 1
-settled_by = "Simulations that link gas supply, spin and magnetic field to jet power, tested against measured jets of black holes of all sizes."
-also = ["1001.5122"]
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
@@ -815,17 +722,48 @@ state_note = "Later papers not checked yet."
 looked = "not yet"
 
 [[problem]]
-id = "Q0692"
-title = "How far wrong are the energies we give to cosmic rays seen from the ground?"
-question = "Ground detectors see only the shower a cosmic ray makes, and turn its size into an energy using simulations and a guess at the type of particle. Different experiments then disagree. Can the energy scale be fixed without that guess?"
-quote = "the reconstruction of the energy is typically strongly model-dependent"
-paper = "2202.11618"
-where = "Detection Techniques"
-year = 2022
-cites = 14
-settled_by = "A joint calibration of several experiments, for example using the Moon's shadow or satellite data, that brings their energy curves together."
+id = "Q0803"
+title = "Which part of a black hole fly-by truly conserves energy at fifth order?"
+question = "Fly-by calculations split the motion into a part that conserves energy and a part due to waves carrying energy away. At fifth order in the strength of gravity the usual rule for the split gives infinities, so a replacement rule was chosen because it gives finite answers. What is the physically right split?"
+quote = "We leave it to future work to elucidate this important question"
+paper = "2601.16256"
+where = "Abstract or front matter"
+year = 2026
+cites = 86
+settled_by = "A rule derived from a physical principle that gives a finite fifth-order result, and a check of whether it matches the chosen one."
 also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
-context = "shower fluctuations are much larger, making it difficult to interpret the data"
+context = "the physical motivation for this prescription is opaque and may not capture all conservative effects"
+
+[[problem]]
+id = "Q0805"
+title = "Why do pulsars slow down less sharply than a spinning magnet should?"
+question = "A spinning magnet in empty space loses speed at a rate that depends on its spin in a fixed way, summed up by a braking index of three. Well-measured isolated pulsars give values from about one to 2.8. What is missing from the model?"
+quote = "In spite of an extensive investigation of various modifications of the MDR model, no satisfactory explanation of observation has been found as of yet"
+paper = "1503.09110"
+where = "Introduction"
+year = 2015
+cites = 1
+settled_by = "One model of the magnetic field, particle wind and inner structure that fits the measured braking indices of all these pulsars."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0806"
+title = "Why do simulations give the Crab Nebula too weak a magnetic field?"
+question = "Three-dimensional simulations of the bubble around a young pulsar match its overall shape. When run forward to its true age, though, the magnetic field comes out much weaker than observed. What stops the real field from being used up so quickly?"
+quote = "Despite the important results introduced by this work, some problems are still unsolved"
+paper = "1610.07956"
+where = "A step forward: 3-D models"
+year = 2016
+cites = 62
+settled_by = "Simulations run to the full age of the nebula, with different rules for how magnetic energy is lost, that reproduce the observed field and glow."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context_after = "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally"

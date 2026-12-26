@@ -2,7 +2,7 @@
 
 # Gravitational waves and dense stars
 
-54 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+50 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0028"></a>
 ### Q0028 · Which rivals to Einstein's gravity give reliable predictions for black hole collisions?
@@ -188,16 +188,6 @@
 - **What would settle it:** A matching calculation that gives these numbers from the structure of a neutron star or black hole, beyond second order in spin.
 - **Is it still open?** Later papers not checked yet. 
 
-<a id="q0644"></a>
-### Q0644 · Is there a quick route to how lost waves push on spinning black holes?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** When black holes fly past each other, the waves they lose push back on their motion. Without spin, a shortcut gives this push from just the energy and spin carried away. Does the shortcut still work when the black holes themselves are spinning?
-- **In the authors' words:** "was adapted to the eikonal framework in , for the non-spinning case" ... "It would be desirable to achieve the same in the presence of spin, building on the results of" [2308.11470](https://arxiv.org/abs/2308.11470) (2023), Conclusions.
-- **What would settle it:** A derivation of the shortcut with spins included, checked against a direct calculation of the wave push-back.
-- **Is it still open?** Later papers not checked yet. 
-
 <a id="q0645"></a>
 ### Q0645 · Do the equations for two spinning black holes fully respect relativity?
 
@@ -257,16 +247,6 @@
 - **The question:** The signal after two black holes merge depends on their masses and spins, and mixes many tones. For untilted spins the paper finds that a few basic shapes describe nearly all cases. How many are needed in general, including tilted spins and very unequal masses, and why so few?
 - **In the authors' words:** "it remains unclear how many independent variations in the overall temporal structure arise from this dependence" [2612.05446](https://arxiv.org/abs/2612.05446) (2026), Introduction.
 - **What would settle it:** A count of the basic shapes needed across public simulations with tilted spins and unequal masses, with an explanation from the ringing tones.
-- **Is it still open?** Later papers not checked yet. 
-
-<a id="q0652"></a>
-### Q0652 · Would mergers really set off the extra vibrations predicted by other gravity theories?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** Many alternatives to Einstein's gravity add a new field, which gives a black hole extra ringing tones. Those tones only help us test the theory if a real merger makes them loud enough. Are they produced, and how strong are they?
-- **In the authors' words:** "The key question from the observational perspectives is that whether these additional dynamical degrees of freedom are excited or not in reality" [2103.01249](https://arxiv.org/abs/2103.01249) (2021), Isospectrality.
-- **What would settle it:** Simulated mergers in a well-behaved alternative theory that measure the strength of the extra tones against detector noise.
 - **Is it still open?** Later papers not checked yet. 
 
 <a id="q0660"></a>
@@ -390,16 +370,6 @@
 - **What would settle it:** Simulations of black hole pairs in a turbulent disc that measure how spins and orbits tilt, turned into a prediction for the merger catalogue.
 - **Is it still open?** Later papers not checked yet. 
 
-<a id="q0675"></a>
-### Q0675 · Can black holes in a giant's gas disc keep eating faster than light allows?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** Light from infalling gas pushes back, which sets a rough limit on how fast a black hole can grow, called the Eddington limit. Small black holes in the gas disc of a giant one may beat it for a while. Can they keep doing so, or do heat and jets cut off the supply?
-- **In the authors' words:** "Whether sustained super-Eddington accretion is possible in AGN disks is still an unresolved problem" [2510.07952](https://arxiv.org/abs/2510.07952) (2025), Caveats.
-- **What would settle it:** Simulations with light, gas and jets that follow the feeding for long enough to show whether a rate above the limit lasts.
-- **Is it still open?** Later papers not checked yet. 
-
 <a id="q0676"></a>
 ### Q0676 · Does a dark matter cloud make black holes merge sooner or later?
 
@@ -426,7 +396,7 @@
 **Not ranked · Unclear · Not started**
 
 - **The question:** Changes to Einstein's gravity would slightly shift the timing of a merger signal. So would gas, stars or dark matter near the black holes. If the two look alike, how could we ever claim that Einstein was wrong?
-- **In the authors' words:** "yield a similar" ... "signatures of modified gravity are degenerate with environmental effects on" [2510.20037](https://arxiv.org/abs/2510.20037) (2025), Conclusions.
+- **In the authors' words:** "models of modified gravity such as scalar Gauss-Bonnet gravity or effective field theories of gravity yield a similar" ... "binaries is an open question" [2510.20037](https://arxiv.org/abs/2510.20037) (2025), Conclusions.
 - **What would settle it:** A comparison of signals from several modified theories and several surroundings that finds a feature separating them, or shows there is none.
 - **Is it still open?** Later papers not checked yet. 
 
@@ -440,16 +410,6 @@
 - **What would settle it:** Computer simulations of mergers in magnetised gas across a range of mass ratios, boiled down to a simple formula for the power.
 - **Is it still open?** Later papers not checked yet. 
 
-<a id="q0680"></a>
-### Q0680 · How far out does the gas disc around two giant black holes reach?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** A pair of giant black holes is often surrounded by a gas disc that can shrink or widen their orbit. How big the disc is, and whether it has a definite edge, affects how fast they merge and how they look. Where does the disc end, and what decides it?
-- **In the authors' words:** "beyond which the transport of angular momentum transitions from accretion torques to some other mechanism" ... "the existence and location of such an outer truncation radius are still open questions" [2109.03262](https://arxiv.org/abs/2109.03262) (2021), Interactions with the circumbinary disk.
-- **What would settle it:** Models of large, self-gravitating discs that follow both gas and stars and show where the disc breaks up.
-- **Is it still open?** Later papers not checked yet. 
-
 <a id="q0681"></a>
 ### Q0681 · What makes gamma-ray bursts, and the glowing jets of quasars, shine?
 
@@ -460,16 +420,6 @@
 - **What would settle it:** A jet model that predicts the full spectrum, timing and light polarisation together and matches archive data for many bursts.
 - **Is it still open?** Later papers not checked yet. 
 - **Also named in:** [1104.0932](https://arxiv.org/abs/1104.0932)
-
-<a id="q0682"></a>
-### Q0682 · How many separate flows make the afterglow of a gamma-ray burst?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** After a gamma-ray burst, a glow lasts for days in X-rays, visible light and radio. Its ups and downs do not fit a single simple blast wave. How many separate streams of matter are glowing, and by which process does each one shine?
-- **In the authors' words:** "The origin of the afterglow emission also remains a puzzle" ... "the number of distinct outflow components observed at any given phase of the afterglow evolution" [1001.5122](https://arxiv.org/abs/1001.5122) (2010), Uncertainties involving the emission mechanism.
-- **What would settle it:** Fits of public multi-wavelength afterglow data that show how many streams are needed in each phase.
-- **Is it still open?** Later papers not checked yet. 
 
 <a id="q0683"></a>
 ### Q0683 · Do gamma-ray bursts track how fast the universe made stars?
@@ -490,17 +440,6 @@
 - **In the authors' words:** "The origin of the soft X-ray excess is still an open issue both in radio-quiet and radio-loud AGN" [1309.5366](https://arxiv.org/abs/1309.5366) (2013), X-ray observations.
 - **What would settle it:** A fit of public X-ray data for many objects that tests both explanations using the same shape and the same timing delays.
 - **Is it still open?** Later papers not checked yet. 
-
-<a id="q0685"></a>
-### Q0685 · How does gas falling into a giant black hole launch a jet?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** Some giant black holes fire narrow jets at nearly the speed of light, and others with similar gas supplies do not. The jet's power may come from the disc, from the black hole's spin, or from magnetic field dragged inwards. What decides whether a jet forms?
-- **In the authors' words:** "the nature of the coupling between the accretion disk and the jet is still among the outstanding open questions in high-energy astrophysics" [1309.5366](https://arxiv.org/abs/1309.5366) (2013), Introduction.
-- **What would settle it:** Simulations that link gas supply, spin and magnetic field to jet power, tested against measured jets of black holes of all sizes.
-- **Is it still open?** Later papers not checked yet. 
-- **Also named in:** [1001.5122](https://arxiv.org/abs/1001.5122)
 
 <a id="q0688"></a>
 ### Q0688 · Why does the number of cosmic rays suddenly fall faster at one energy?
@@ -543,12 +482,32 @@
 - **What would settle it:** An analysis of public shower-depth data that gives this ratio with energy for each collision model and says where they agree.
 - **Is it still open?** Later papers not checked yet. 
 
-<a id="q0692"></a>
-### Q0692 · How far wrong are the energies we give to cosmic rays seen from the ground?
+<a id="q0803"></a>
+### Q0803 · Which part of a black hole fly-by truly conserves energy at fifth order?
 
 **Not ranked · Unclear · Not started**
 
-- **The question:** Ground detectors see only the shower a cosmic ray makes, and turn its size into an energy using simulations and a guess at the type of particle. Different experiments then disagree. Can the energy scale be fixed without that guess?
-- **In the authors' words:** "shower fluctuations are much larger, making it difficult to interpret the data" ... "the reconstruction of the energy is typically strongly model-dependent" [2202.11618](https://arxiv.org/abs/2202.11618) (2022), Detection Techniques.
-- **What would settle it:** A joint calibration of several experiments, for example using the Moon's shadow or satellite data, that brings their energy curves together.
+- **The question:** Fly-by calculations split the motion into a part that conserves energy and a part due to waves carrying energy away. At fifth order in the strength of gravity the usual rule for the split gives infinities, so a replacement rule was chosen because it gives finite answers. What is the physically right split?
+- **In the authors' words:** "the physical motivation for this prescription is opaque and may not capture all conservative effects" ... "We leave it to future work to elucidate this important question" [2601.16256](https://arxiv.org/abs/2601.16256) (2026), Abstract or front matter.
+- **What would settle it:** A rule derived from a physical principle that gives a finite fifth-order result, and a check of whether it matches the chosen one.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0805"></a>
+### Q0805 · Why do pulsars slow down less sharply than a spinning magnet should?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A spinning magnet in empty space loses speed at a rate that depends on its spin in a fixed way, summed up by a braking index of three. Well-measured isolated pulsars give values from about one to 2.8. What is missing from the model?
+- **In the authors' words:** "In spite of an extensive investigation of various modifications of the MDR model, no satisfactory explanation of observation has been found as of yet" [1503.09110](https://arxiv.org/abs/1503.09110) (2015), Introduction.
+- **What would settle it:** One model of the magnetic field, particle wind and inner structure that fits the measured braking indices of all these pulsars.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0806"></a>
+### Q0806 · Why do simulations give the Crab Nebula too weak a magnetic field?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Three-dimensional simulations of the bubble around a young pulsar match its overall shape. When run forward to its true age, though, the magnetic field comes out much weaker than observed. What stops the real field from being used up so quickly?
+- **In the authors' words:** "Despite the important results introduced by this work, some problems are still unsolved" ... "the value of the magnetic field extrapolated to the actual age of the system appears to be well below what deduced observationally" [1610.07956](https://arxiv.org/abs/1610.07956) (2016), A step forward: 3-D models.
+- **What would settle it:** Simulations run to the full age of the nebula, with different rules for how magnetic energy is lost, that reproduce the observed field and glow.
 - **Is it still open?** Later papers not checked yet.

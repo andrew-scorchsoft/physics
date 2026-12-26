@@ -2,7 +2,7 @@
 
 # Black holes
 
-58 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+57 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0003"></a>
 ### Q0003 · Can spinning matter pass smoothly into a maximally spinning black hole?
@@ -615,16 +615,6 @@
 - **The question:** A new method picks coordinates in which a black hole's ringing tones stay finite right up to its edge. It fails when the black hole spins as fast as it can, because the horizon becomes mathematically harsher. Can the method be extended to that case?
 - **In the authors' words:** "Its extension to extremal black holes, which requires deciding how many irregular points the criterion admits, is left to future work" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Parameterized Field Regularization.
 - **What would settle it:** A finite form of the tones for a maximally spinning black hole that reproduces its known pitches, or a proof that this method cannot give one.
-- **Is it still open?** Later papers not checked yet. 
-
-<a id="q0656"></a>
-### Q0656 · Can the new equations for ringing charged, spinning black holes be made easy to solve?
-
-**Not ranked · Unclear · Not started**
-
-- **The question:** When a black hole has both charge and spin, ripples of light and gravity mix. Separate equations for the mix were found only in 2026, and for decades people used an approximation, the Dudley-Finley equation. Can the exact equations be written without infinities, and how good was the approximation?
-- **In the authors' words:** "relating them to the Dudley--Finley equation, is left to future work, although the height-function derivatives of" [2612.37839](https://arxiv.org/abs/2612.37839) (2026), Discussion.
-- **What would settle it:** A finite form of the exact equations, and a comparison of its tones with those from the older approximation over the range of charge and spin.
 - **Is it still open?** Later papers not checked yet. 
 
 <a id="q0657"></a>

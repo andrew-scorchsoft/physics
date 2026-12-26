@@ -566,3 +566,65 @@ also = []
 state = "unclear"
 state_note = "Later papers not checked yet."
 looked = "not yet"
+
+[[problem]]
+id = "Q0809"
+title = "Is the third kind of neutrino the heaviest or the lightest?"
+question = "Neutrinos come in three masses. We know the gaps between them but not whether the one that stands apart is heavier or lighter than the other two. Which order is right, and do neutrinos and antimatter neutrinos behave differently?"
+quote = "Important questions nevertheless remain open, including the neutrino mass ordering, which specifies the relative arrangement of the three masses"
+paper = "2610.23474"
+where = "Introduction"
+year = 2026
+cites = 1
+settled_by = "A joint analysis of public accelerator, reactor, atmospheric and cosmology data that favours one order strongly and holds up when any one data set is removed."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+
+[[problem]]
+id = "Q0817"
+title = "How big is the next step in the muon's magnetism from light alone?"
+question = "The muon's magnetism has been worked out from electrons, muons and light through five rounds of ever harder diagrams. The sixth round could be larger than the leftover error in the fifth. How big is it?"
+quote = "it would be desirable to obtain at least a crude evaluation of this term"
+paper = "1205.5370"
+where = "Abstract or front matter"
+year = 2012
+cites = 848
+settled_by = "An estimate of the main sixth-round diagrams, those with light scattering off light and extra electron loops, with an error bar."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "the size of the 12th-order term might be as large as"
+
+[[problem]]
+id = "Q0818"
+title = "How do errors shrink as the grid gets finer in quark simulations?"
+question = "Computers simulate quarks on a grid and then shrink the grid spacing to zero. The best muon predictions depend on how the error fades, which includes slow corrections with unknown powers. What are those powers for the most widely used type of quark grid?"
+quote = "is not yet known for our lattice action and observables"
+paper = "2407.10913"
+where = "Fit functions"
+year = 2024
+cites = 240
+settled_by = "A calculation of these powers from the theory of the grid (Symanzik's theory) for so-called staggered quarks, followed by a refit of the published results."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"
+context = "with different values of the exponent"
+
+[[problem]]
+id = "Q0819"
+title = "What rule governs grid errors at very short distances in quark simulations?"
+question = "Simulating quarks on a grid gives errors that a general theory predicts for most quantities. For the very short-distance part of the muon's magnetism, no such theory exists, and people guess the formula. What is the right one?"
+quote = "there is no theory analogous to Symanzik's for the discretization errors of this short-distance quantity"
+paper = "2407.10913"
+where = "Short-distance window"
+year = 2024
+cites = 240
+settled_by = "A derivation of how the error behaves as the grid shrinks, checked against simulations on very fine grids."
+also = []
+state = "unclear"
+state_note = "Later papers not checked yet."
+looked = "not yet"

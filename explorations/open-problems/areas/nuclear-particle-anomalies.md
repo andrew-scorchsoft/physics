@@ -2,7 +2,7 @@
 
 # Particle and nuclear puzzles
 
-11 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
+39 problems, best first. [Back to the full list](../../../OPEN-PROBLEMS.md)
 
 <a id="q0029"></a>
 ### Q0029 · Why do the highest-energy cosmic rays run out?
@@ -117,4 +117,286 @@
 - **The question:** When a very high-energy particle hits the air it makes a shower of particles, including muons, heavy cousins of the electron. Detectors count about 30% more muons than simulations predict. What is wrong with our picture of how particles collide at these energies?
 - **In the authors' words:** "there is the muon discrepancy that is still not understood" ... "An excess in the muon number of" [1903.06714](https://arxiv.org/abs/1903.06714) (2019), Hadronic Interactions at Ultrahigh Energies.
 - **What would settle it:** A change to the collision model that fixes the muon count without spoiling the depth of the showers or the collider data.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0804"></a>
+### Q0804 · Can a neutron star's resistance to spinning reveal a sudden change in its core?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** How hard a neutron star is to spin changes with its mass. In computer models, a sharper bend in this curve just before collapse to a black hole goes with a sudden change of state in the core. Is that link reliable enough to use on real stars?
+- **In the authors' words:** "NSs collapse to BHs because of a sudden decrease in" ... "the existence of a phase transition at those densities, but we leave further investigations of this to future work" [2305.07411](https://arxiv.org/abs/2305.07411) (2023), Phase Transition Feature Extraction.
+- **What would settle it:** A test over a wide range of matter models showing how often a sharp bend comes with a true change of state, and how often it misleads.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0807"></a>
+### Q0807 · Why do neutrino sources turn too few gallium atoms into germanium?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Strong radioactive sources placed beside tanks of gallium cause about a fifth fewer neutrino reactions than expected. Either neutrinos are vanishing, or the predicted reaction rate is wrong. Can nuclear physics alone explain the gap?
+- **In the authors' words:** "The deficit therefore persists under conventional capture calculations, while its nuclear interpretation remains open" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), The gallium anomaly.
+- **What would settle it:** Independent nuclear calculations of the gallium reaction rate, with honest error bars, that either remove the shortfall or rule out that way out.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0808"></a>
+### Q0808 · Can one idea explain all the odd neutrino results without breaking the others?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Several neutrino experiments see too many or too few events. A fourth, hidden neutrino can explain some of them but clashes with other data. Is there one explanation that fits everything, or are the oddities separate problems with separate causes?
+- **In the authors' words:** "Neutrino oscillations successfully describe flavor conversion across a wide range of experiments, yet the origin of several excesses and deficits remains unresolved" [2610.23474](https://arxiv.org/abs/2610.23474) (2026), Abstract or front matter.
+- **What would settle it:** A joint fit to all the public data that tests each proposed mechanism with the same assumptions and says which results must have an ordinary cause.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0810"></a>
+### Q0810 · Why do two ways of timing a neutron's life give different answers?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A free neutron lasts about 15 minutes. Counting the neutrons left in a bottle gives a life about nine seconds shorter than counting the protons made in a beam. Is one method missing something, or are some neutrons vanishing in an unknown way?
+- **In the authors' words:** "remains an open anomaly in nuclear and particle physics" [2611.29328](https://arxiv.org/abs/2611.29328) (2026), Abstract or front matter.
+- **What would settle it:** A combined reanalysis of the public bottle and beam results that finds an overlooked error, or a new decay that passes every other test.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [2302.07805](https://arxiv.org/abs/2302.07805), [2403.00914](https://arxiv.org/abs/2403.00914)
+
+<a id="q0811"></a>
+### Q0811 · Where do very slow neutrons go when they bounce off cold walls?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Neutrons moving slowly enough should bounce off clean, cold walls almost for ever. In practice about one in 100,000 disappears at each bounce, far more than theory says, and cooling the wall does not help. What is taking them?
+- **In the authors' words:** "The loss mechanism is still unknown, but inelastic up-scattering or quasi-elastic heating, and other proposed mechanisms seem to be ruled out" [2302.07805](https://arxiv.org/abs/2302.07805) (2023), More Puzzles in Neutron Lifetime and CKM Unitarity sec_morepuz.
+- **What would settle it:** A calculation of the wall's surface, including impurities and roughness, that gives the measured loss at all temperatures, or a clear failure of every ordinary cause.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0812"></a>
+### Q0812 · Why does a neutron lifetime experiment see several times too much background?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** One beam experiment that times the neutron's life counts stray events from neutrons scattered by its own gas. It sees about four times more of them than its simulation predicts. Do neutrons slip through gaps in the shielding, and does this shift the lifetime?
+- **In the authors' words:** "While the cause remains unclear, leakage of scattered neutrons through gaps in the" [2412.19519](https://arxiv.org/abs/2412.19519) (2024), Abstract or front matter.
+- **What would settle it:** A detailed simulation of the detector with its gaps that gives the measured background at both gas pressures.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0813"></a>
+### Q0813 · Why did older experiments make the proton look too big?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Newer measurements mostly say the proton is about 0.84 femtometres in radius, while many older ones, using electrons bounced off protons, gave about 0.88. Most now lean towards the smaller size. What exactly made the older results come out too large?
+- **In the authors' words:** "the puzzle remains unsolved, necessitating continued investigations and the development of new experimental approaches to reconcile the discrepancy" [2501.11195](https://arxiv.org/abs/2501.11195) (2025), Background of the Study.
+- **What would settle it:** A reanalysis of the published scattering data that finds the error or bias responsible and brings every data set into line.
+- **Is it still open?** Later papers not checked yet. 
+- **Also named in:** [1502.05314](https://arxiv.org/abs/1502.05314), [1301.0905](https://arxiv.org/abs/1301.0905)
+
+<a id="q0814"></a>
+### Q0814 · What is the exact shape of the proton's electric charge?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** To get the proton's size from electron scattering, you must extend the measured curve to a point that no experiment can reach. The answer depends on the shape assumed for the curve. Can theory fix the shape well enough to remove the guesswork?
+- **In the authors' words:** "must be fit with some functional form and then extrapolated to" ... "This has proven to be a challenge, as the true functional form of" [2304.10058](https://arxiv.org/abs/2304.10058) (2023), Motivation.
+- **What would settle it:** A form derived from the theory of quarks or from general principles that fits all the scattering data and gives one size whatever range is used.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0815"></a>
+### Q0815 · Why do tau particles and electron collisions disagree about pairs of pions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Pions made in tau particle decays and pions made in electron-positron collisions should be closely related. After known corrections they still differ, and the choice changes the predicted magnetism of the muon. Which correction is wrong?
+- **In the authors' words:** "data remains one of the unsolved problems" ... "that low energy hadronic cross--sections are sufficiently well under control" [0902.3360](https://arxiv.org/abs/0902.3360) (2009), Hadronic -Decays and Isospin Violations.
+- **What would settle it:** A calculation of the differences between charged and neutral pions, for example by computer simulation of quarks, that brings the two into line or shows one data set is wrong.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0816"></a>
+### Q0816 · How do pions really give off light?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** When collisions make pions, they also give off extra light that must be corrected for. The usual method treats each pion as a point with no parts, though it is made of quarks. How wrong is that, and does it matter for the muon's magnetism?
+- **In the authors' words:** "We should mention here once more that photon radiation by hadrons is poorly understood theoretically" [0902.3360](https://arxiv.org/abs/0902.3360) (2009), Hadronic -Decays and Isospin Violations.
+- **What would settle it:** A calculation that includes the pion's inner structure, compared with the data on pions made together with light.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0820"></a>
+### Q0820 · Which way round are the spins of two famous five-quark particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Two five-quark particles found at CERN, with masses near 4440 and 4457 MeV, look like loosely bound pairs of ordinary particles. Theory gives them spins 1/2 and 3/2, but which has which depends on how a very short-range force is treated. Which is right?
+- **In the authors' words:** "is in agreement with the analysis of the LHCb invariant mass distributions by the pionful EFT" ... "We note that whether to remove the delta term of the spin-spin interaction remains open" [2404.06399](https://arxiv.org/abs/2404.06399) (2024), text.
+- **What would settle it:** A calculation from the theory of quarks of the short-range force between the two parts, which would fix the order of the spins.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0821"></a>
+### Q0821 · What holds five-quark particles together at the shortest distances?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some five-quark particles look like two ordinary ones stuck together. At very short range, a model based on quarks gives a much stronger force than a model based on swapping heavy particles. Which picture is right?
+- **In the authors' words:** "is much stronger than that provided by the heavy meson exchanges" ... "The origin of such short-range interactions remains unclear" [2404.06399](https://arxiv.org/abs/2404.06399) (2024), Two-body decays.
+- **What would settle it:** A computer simulation from quark theory of the force between the two particles at short distances, compared with both models.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0822"></a>
+### Q0822 · What happens inside a heavy particle when it breaks into three pieces?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Many new four- and five-quark particles are spotted when a heavy particle breaks into three. How the weak force and the quarks shape that break-up is not known, so people fit it with a simple guess. Can it be worked out properly?
+- **In the authors' words:** "the internal mechanism of three-body weak decays is unknown" [2404.06399](https://arxiv.org/abs/2404.06399) (2024), Introduction.
+- **What would settle it:** A calculation of the three-way break-up from quark theory that predicts the spread of energies seen in the data without fitted constants.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0823"></a>
+### Q0823 · How do loosely bound particles survive being made in violent collisions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some exotic particles seem to be two ordinary ones barely holding on to each other. Yet they are made in high-energy proton collisions, where everything flies apart. By what steps do they form?
+- **In the authors' words:** "The intermediate processes of inclusive productions of hadronic molecules are unclear" [2404.06399](https://arxiv.org/abs/2404.06399) (2024), Production mechanisms.
+- **What would settle it:** A model of the last stage of the collision that predicts how many are made at each speed and matches the public collider data.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0824"></a>
+### Q0824 · Why does a strange four-quark particle get rarer in busier collisions?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The X(3872) contains at least four quarks and may be tiny or loosely spread out. In proton collisions that make many particles, fewer survive compared with a similar ordinary particle. Are they being knocked apart, and does this show how big they are?
+- **In the authors' words:** "Possible explanations involve break-up of the" ... "However, the exact interpretation is still unclear" [2403.04051](https://arxiv.org/abs/2403.04051) (2024), THE  STATE.
+- **What would settle it:** A collision calculation for both a compact and a spread-out version, compared with the measured drop.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0825"></a>
+### Q0825 · What are the new particles made only of charm quarks?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Pairs of charm particles made at the LHC pile up at certain energies, near 6.6, 6.9 and 7.3 GeV. These may be new particles made of four charm quarks, or side effects of how the pairs bounce off each other. How many real particles are there?
+- **In the authors' words:** "the nature of the observed four-quark mass structure is unclear" ... "Decomposition of the observed mass spectrum into resonant contributions is assumption-dependent" [2403.04051](https://arxiv.org/abs/2403.04051) (2024), HIDDEN DOUBLE CHARM TETRAQUARK CANDIDATES.
+- **What would settle it:** One analysis of the published LHCb, CMS and ATLAS spectra that obeys the rules of scattering and counts the true particle states.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0826"></a>
+### Q0826 · Are there tightly packed five-quark particles as well as loose ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The five-quark particles found so far look like two ordinary particles loosely stuck together. Five quarks packed in one tight bundle should also exist, but would last a shorter time and be harder to see. Are they hiding in the data?
+- **In the authors' words:** "matching compact pentaquark spectroscopy, exist is an open experimental question" [2403.04051](https://arxiv.org/abs/2403.04051) (2024), CONCLUSIONS.
+- **What would settle it:** A prediction of their masses and widths from quark theory, and a search for broad bumps in existing collision data.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0827"></a>
+### Q0827 · What is the six-quark particle called d*(2380) made of?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A short-lived particle found over ten years ago has the make-up of six quarks. It could be two heavy cousins of the proton stuck together, or one tight ball of six quarks. Which is it?
+- **In the authors' words:** "It is also important to investigate possible dibaryon states" ... "discovered over a decade ago, remains unclear" [2411.18257](https://arxiv.org/abs/2411.18257) (2024), The light flavor hadron production.
+- **What would settle it:** A calculation from quark theory that predicts its mass, short life and decay pattern for both pictures and compares them with the data.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0828"></a>
+### Q0828 · Which of the charm particles near 3.9 GeV are ordinary ones?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Theory says a charm quark and its antiparticle should form a set of three excited states near 3.9 GeV. Several particles have been seen there, but their mass gaps and decays do not fit. Which ones belong to the set, and what are the others?
+- **In the authors' words:** "The relation of these states to the radially excited charmonium triplet states" ... "The small mass gap between the" [2410.06923](https://arxiv.org/abs/2410.06923) (2024), Acknowledgments.
+- **What would settle it:** A joint analysis of the published decay data that treats all the overlapping states together and compares them with quark theory.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0829"></a>
+### Q0829 · How much of the double-charm four-quark particle is a tight bundle?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The longest-lived exotic particle known holds two charm quarks and two light antiquarks. It mostly looks like two ordinary particles loosely joined, but part of it may be a tight four-quark core. How large is that part?
+- **In the authors' words:** "allows for both diquark-antidiquark and molecule configurations, especially given the small binding energy observed" ... "a compact component may also be present and its size is a question for future studies" [2410.06923](https://arxiv.org/abs/2410.06923) (2024), Remarks.
+- **What would settle it:** A computer simulation from quark theory that measures the size of the tight part, along with a refit of the measured shape of its mass peak.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0830"></a>
+### Q0830 · Are some newly found particles just echoes of others bouncing around?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Experiments often explain each bump in their data by adding another new particle to the fit. Bumps can also appear when ordinary particles turn into one another and bounce off each other. How many of the claimed particles are real?
+- **In the authors' words:** "whether the inclusion of such multiple seed poles in the amplitude is indeed justified, or whether the observed structures could instead be explained by various multichannel re-scattering effects" [2603.09315](https://arxiv.org/abs/2603.09315) (2026), Introduction.
+- **What would settle it:** Refits of published data in which bouncing is treated fully, showing which bumps still need a new particle.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0831"></a>
+### Q0831 · Why does one exotic bottom particle avoid a decay it should favour?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Two exotic particles containing bottom quarks sit almost exactly at the energy of a pair of ordinary particles. The heavier one should often break into the lighter pair, yet almost no sign of that is seen. What is blocking it?
+- **In the authors' words:** "No satisfactory theoretical explanation to this observation has been suggested so far that could go beyond the unnatural light-quark spin symmetry" [2603.09315](https://arxiv.org/abs/2603.09315) (2026), Theoretical description and spin partners.
+- **What would settle it:** A calculation of the forces between these pairs from quark theory that gives the missing decay without assuming a special symmetry.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0832"></a>
+### Q0832 · Is one heavy bottom particle really two hiding close together?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** A particle made of a bottom quark and its antiparticle, near 10.9 GeV, breaks up in odd ways. One idea is that an exotic four-quark particle of almost the same mass sits right beside it. Do the data need two particles, or just one with a mixed make-up?
+- **In the authors' words:** "whether the data indeed support the co-existence of two different vector states with very close masses" [2603.09315](https://arxiv.org/abs/2603.09315) (2026), Theoretical description and spin partners.
+- **What would settle it:** A joint fit to the published electron-positron data near this energy, comparing one-particle and two-particle descriptions that obey the rules of scattering.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0833"></a>
+### Q0833 · What is the first charged four-quark charm particle?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** The Z(4430) has a charm quark, a charm antiquark and an electric charge, so it needs at least four quarks. It could be a tight bundle, a loose pair, an ordinary charm particle in a cloud, or just an effect of other particles bouncing. Which fits?
+- **In the authors' words:** "The amplitude analysis has established its spin--parity quantum numbers to be" ... "Despite extensive theoretical and experimental studies, the underlying nature of the" [2603.09315](https://arxiv.org/abs/2603.09315) (2026), Observation of T_c c1.
+- **What would settle it:** A fit to the published decay data that tests all four pictures with the same assumptions, including how its phase changes with energy.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0834"></a>
+### Q0834 · Is the odd 17 MeV signal in nuclei linked to four-quark particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Some nuclear experiments report a hint of a light particle, X17, with a mass near 17 MeV. A simple model of exotic charm particles needs an energy of nearly the same size. Is this chance, or do both come from the same quark effect?
+- **In the authors' words:** "This numerical proximity may therefore reflect common low-energy (four-quark) dynamics, although the microscopic connection remains to be established" [2610.15436](https://arxiv.org/abs/2610.15436) (2026), Abstract or front matter.
+- **What would settle it:** A calculation from quark theory that gives the energy scale in both cases, or one showing that the model's number can take other values.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0835"></a>
+### Q0835 · How does the nuclear force change an atom made of three odd particles?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** In an exotic atom, a particle such as a kaon replaces the electron. For two bodies, theory shows how a nearly bound nuclear state shifts the energy levels. What happens with three, such as a kaon and two protons?
+- **In the authors' words:** "The case of three-body exotic atoms with a combination of Coulomb interaction and short-range hadronic interaction remains to be clarified" [1606.08593](https://arxiv.org/abs/1606.08593) (2016), Dibaryons.
+- **What would settle it:** An accurate calculation of three charged bodies with an added short-range force, showing how the levels move as that force grows.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0836"></a>
+### Q0836 · Why do charm particles stop fitting the rules above a certain energy?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Below a certain mass, all the known particles made of a charm quark and its antiparticle fit a simple model. Above it they can fall apart into two charmed particles, and the model fails for most of them. What replaces it?
+- **In the authors' words:** "there are eight charmonium states below" ... "most of them are not understood, and even well-known states such as the" [1511.06779](https://arxiv.org/abs/1511.06779) (2015), Theory and Phenomenology.
+- **What would settle it:** A model or simulation that includes the break-up into pairs from the start and gives the measured masses and widths with few adjustable numbers.
+- **Is it still open?** Later papers not checked yet. 
+
+<a id="q0837"></a>
+### Q0837 · What causes the leftover pattern when two strange particles fly out together?
+
+**Not ranked · Unclear · Not started**
+
+- **The question:** Pairs of Lambda particles from heavy collisions show how strongly they attract each other, which matters for a possible six-quark particle. The fits also need an extra leftover term that nobody has explained. What makes it, and does it spoil the answer?
+- **In the authors' words:** "the data were analyzed within the LL model Eq" ... "a Gaussian term with two parameters taking account of the residual correlation at large" [1702.00486](https://arxiv.org/abs/1702.00486) (2017), correlation.
+- **What would settle it:** A simulation that tracks pairs coming from the decay of heavier particles and gives the leftover pattern, followed by a refit without the extra term.
 - **Is it still open?** Later papers not checked yet.
