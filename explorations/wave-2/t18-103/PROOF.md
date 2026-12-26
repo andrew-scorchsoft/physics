@@ -1,6 +1,6 @@
 # Proofs for T18-103
 
-No referee or specialist has checked this page. The steps are elementary, and `scripts/theorem.py` tests Theorem A by brute force.
+**An AI referee read this page line by line on 26 December 2026 ([REFEREE.md](REFEREE.md)). It derived Theorem A for itself first, and found no wrong step in Theorem A or its corollary. No specialist has checked it.** After the report we added the condition on rho4 for 2012.13686, narrowed the last section, and repeated a condition in the corollary. No second referee has read those changes. The steps are elementary, and `scripts/theorem.py` tests Theorem A by brute force.
 
 ## Set-up
 
@@ -47,6 +47,8 @@ In words: in this region the worst case always has a single triplet with Tr RR =
 
 ## Corollary (PROVED): closed form when a2 = l4 = 0
 
+This has the same shape as the rule of Bonilla, Fonseca and Valle (1508.02323, section 3) for one doublet and one triplet, and uses the same kind of argument.
+
 Put k = l3 - 2|l2|, d = |a3|/2 and m = a1 + a3/2. Under the conditions of Theorem A the potential has a floor exactly when
 
 1. l1 > 0 and l1 + k > 0,
@@ -58,7 +60,7 @@ Put k = l3 - 2|l2|, d = |a3|/2 and m = a1 + a3/2. Under the conditions of Theore
 - If k >= 0, both u-dependent terms fall as u grows, so the lowest value is g(1), which is line 2.
 - If k < 0, g is convex. Its slope vanishes where 4 r1 k² u² = d² (l1 + k + |k| u²). That point lies below u = 1 exactly when d² l1 < 4 r1 k². This also gives 4 r1 |k| > d², because l1 > |k|. The value there is line 3. Otherwise the lowest value is again g(1). ∎
 
-**When the end tests are enough.** If k >= 0, or if k < 0 and a1 + a3/2 >= 0, lines 1 and 2 decide. In the second case line 3 holds by itself. So in this region an error needs l3 < 2|l2| **and** a1 < -a3/2.
+**When the end tests are enough.** If k >= 0, or if k < 0 and a1 + a3/2 >= 0, lines 1 and 2 decide. In the second case line 3 holds by itself. So **when a2 = l4 = 0**, an error in this region needs l3 < 2|l2| **and** a1 < -a3/2. With l4 not zero that's FALSE: the plotted square of 1907.07153 in the table below has l3 = 3, l2 = 1/2 and l4 = -1/2, passes the list and has no floor.
 
 **The gap is still real there.** The first wave-1 counterexample (l1 = 1, l3 = -24/25, r1 = 1, r2 = 1/10, r3 = 3, a1 = -97/50, a3 = 31/10, the rest zero) meets every condition of Theorem A. It passes the published list and has no floor.
 
@@ -68,7 +70,7 @@ Each point below meets the conditions of Theorem A, and each has G >= 0 with F >
 
 - **1907.07153, benchmark of section 6.** a1 and a1 + a3 are positive, so G >= 0. And l4² = 1/4 < l1 (l3 - 2|l2|) = 2, so F > 0.
 - **1907.07153, eq. (7.1).** All printed couplings are zero or positive, with l2 = l4 = 0. F and G can't be negative.
-- **2012.13686, five benchmarks and the scan.** Here l2 = l3 = l4 = a2 = 0, so k = 0 and the end tests are complete. The list contains both.
+- **2012.13686, five benchmarks and the scan.** Here l2 = l3 = l4 = a2 = 0, so k = 0 and the end tests are complete. The list contains both. **This needs |r4| <= r2 + (r3 - 2 r1)/2.** The paper never prints r4 (rho4), but its Appendix B asks for exactly this, strictly. That allows |r4| up to 0.96 for BP1 to BP4 and 1.5 for BP5. `scripts/benchmarks.py` sets r4 = 0.
 
 `scripts/benchmarks.py` applies the same argument to 13 more printed points that didn't use the list. All have l2 = l4 = a1 = 0 and l3, a3 >= 0. Eight have a2 = 0, so F > 0 and G >= 0. Five have a2 not zero. There G >= -2|a2| e and F >= (l1 + l3) e², with F > 0 at e = 0, so r1 (l1 + l3) > a2² is enough, and all five pass.
 
@@ -89,4 +91,6 @@ Each line can be checked by hand. L = 0 throughout, and R = 0 unless given.
 
 ## The four-line rule isn't enough (PROVED)
 
-The rule l1 >= 0, r1 >= 0, r1 + r2 >= 0, r1 + 2 r2 >= 0 doesn't contain l4. At P = diag(1, -1), V4 = 4 (l1 + 2 l2 + l3 - 2 l4). Any point with 2 l4 > l1 + 2 l2 + l3 has no floor, whatever the r couplings are. `scripts/shortrule.py` gives one inside every limit printed in 2506.09319: l1 = 637/3000, l2 = 1/20, l3 = 1/10, l4 = 1/2, with V4 = -1763/750. Its l1 follows the paper's eq. (3.20) with 0.129 for the Standard Model coupling. A smaller value only makes V4 lower.
+The rule l1 >= 0, r1 >= 0, r1 + r2 >= 0, r1 + 2 r2 >= 0 doesn't contain l4. At P = diag(1, -1), V4 = 4 (l1 + 2 l2 + l3 - 2 l4). Any point with 2 l4 > l1 + 2 l2 + l3 has no floor, whatever the r couplings are. `scripts/shortrule.py` gives one inside every limit on the quartic couplings printed in 2506.09319, eqs. (5.5) to (5.9) and (5.11): l1 = 637/3000, l2 = 1/20, l3 = 1/10, l4 = 1/2, with V4 = -1763/750. Its l1 follows the paper's eq. (3.20) with 0.129 for the Standard Model coupling. A smaller value only makes V4 lower.
+
+**What this doesn't say.** An earlier version of this page said "inside every limit printed". That's FALSE: the point breaks eq. (5.4), a limit on the mass terms, which can't have been applied as printed (see the README). And the direction diag(1, -1) has kappa2 < 0. If kappa1, kappa2 and every quartic coupling are positive, every term of the paper's polynomial is positive and it can't fall.

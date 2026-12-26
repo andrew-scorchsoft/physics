@@ -8,7 +8,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas | Done, and open to new ideas |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
-| [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | In progress |
+| [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |
 | [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
 | [data-anomalies](data-anomalies) | Patterns in public data that don't fit | Done. No new physics, but two likely faults in widely used galaxy data |
 | [ligo](ligo) | What LIGO's public data say about five of our ideas | Finished and checked by AI. One draft paper |

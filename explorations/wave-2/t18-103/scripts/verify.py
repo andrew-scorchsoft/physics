@@ -55,7 +55,7 @@ for a3, lam, p, t in (('-4', '31/10', F(1, 18), F(4, 3)), ('-37/10', '13/5', F(1
 import shortrule
 print('4. The short four-line rule does not promise a floor')
 c = shortrule.point(); v = V4(c, M((1, 0), (0, -1)), O, O)
-check(f'2506.09319: a point inside every limit (5.4)-(5.11) with V4 = {v} < 0 at diag(1,-1)', shortrule.limits(c) and v < 0)
+check(f'2506.09319: a point inside every limit on the quartic couplings, (5.5)-(5.9) and (5.11), with V4 = {v} < 0 at diag(1,-1)', shortrule.limits(c) and v < 0)
 c, cs = shortrule.point2312(); v = V4(c, M((1, 0), (0, 1)), O, O)
 check(f'2312.11045: a point of the box in eq. (54) with 0 < l1 and V4 = {float(v):.3f} < 0 at diag(1,1)', 0 < c['l1'] < 4 and v < 0)
 import modelfile

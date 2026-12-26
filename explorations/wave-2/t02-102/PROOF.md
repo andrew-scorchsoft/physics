@@ -1,5 +1,7 @@
 # Proofs
 
+*26 December 2026. Written by one AI agent. A second AI agent read every proof line by line ([REFEREE.md](REFEREE.md)), rederived the main steps and found them correct. After that, three statements changed: the D = 4 condition under Hypothesis S_k and in Corollary 2, the full conditions in Corollary 1 item 1, and the wording of what Corollary 2 shows. The arguments themselves are as refereed, except the short remark that the graviton pole drops out, which the referee supplied. **No specialist has checked this.***
+
 ## Setting
 
 F(s,t) with s + t + u = 0 is the four-graviton amplitude with its supersymmetry factor removed (the full amplitude is roughly s^4 F). At low energy
@@ -26,7 +28,7 @@ These are the published rules (2406.12959, eq. 3.16). At t = 0 rule k would read
 
 int_0^eps q^(D-3) psi(q/eps) [sum over m < Lambda_i] dq -> int_0^eps q^(D-3) psi(q/eps) f_k(-q^2) dq.
 
-It holds, for example, if F/s^(2k) -> 0 at each small t < 0 along circles between the poles, and is bounded there by a constant times q^(-a) with a < D-2.
+It holds, for example, if F_0/s^(2k) -> 0 at each small t < 0 along circles between the poles, and is bounded there by a constant times q^(-a) with a < D-2. Here F_0 = F - kappa^2/(stu) is F with the graviton pole subtracted. The pole alone has a = 2, so in D = 4 the condition would fail for F itself and its smeared value is infinite. Nothing is lost by subtracting it: as kappa^2/(stu) = -kappa^2/(tw), its circle integral in rule k is exactly zero for k >= 0. For D >= 5 one can use F itself. "F/s^(2k) -> 0, smeared" below has this meaning.
 
 ## Theorem A (the forward limit comes for free)
 
@@ -141,16 +143,16 @@ X = 1/(1-s) + 1/(1-t) + 1/(1-u) - (s^2+t^2+u^2) is fully crossing symmetric, exc
 
 **Take a tree-level theory in flat 11D with full Lorentz symmetry, 32 supercharges, exactly one massless multiplet and a mass gap. By Bossard, Howe and Stelle (1009.0743, section 2) g2 = 0.**
 
-1. **If S_1 holds (F/s^2 -> 0, smeared), no massive state couples to two gravitons.** The same follows from the unsubtracted relation at each small t < 0 plus a forward amplitude bounded by some power of s. (Theorem A, or B with k = 1.)
+1. **If S_1 holds (F/s^2 -> 0, smeared), no massive state couples to two gravitons.** The same follows from the unsubtracted relation at each small t < 0, absolutely convergent and locally bounded there, plus a forward amplitude bounded by some power of s. (Theorem A, or B with k = 1.)
 2. **If the circle integrals themselves vanish, F = kappa^2/(stu) + g0. If F -> 0 as well, F = kappa^2/(stu).** (With no massive poles, F - kappa^2/(stu) is entire in s at fixed t and grows slower than s^2. So it's linear in s, and by s-u symmetry independent of s. By crossing it's a constant.)
 3. **If in addition s^2 F -> 0 at even one t < 0, as the literature assumes at every t < 0, then kappa = 0.** (kappa^2/(stu) falls only as 1/s^2.)
 
 So under the literature's own high-energy assumption there's no such theory with gravity in it.
 
-## Corollary 2 (the coupling must be a field, 4 <= D <= 11)
+## Corollary 2 (some coupling or mass must depend on a field, 4 <= D <= 11)
 
-**Take a tree-level theory with 32 supercharges in D dimensions, 4 <= D <= 11, one massless multiplet, a mass gap, and at least one massive state coupled to two gravitons. Suppose S_0 and S_1 hold, as they do if F -> 0 in the smeared sense. Then g0 and g2, measured in Planck units, can't both be independent of the scalar fields.**
+**Take a tree-level theory with 32 supercharges in D dimensions, 4 <= D <= 11, one massless multiplet, a mass gap, and at least one massive state coupled to two gravitons. Suppose S_0 and S_1 hold, as they do if F -> 0 in the smeared sense (in D = 4, with the graviton pole subtracted first, as above). Then g0 and g2, measured in Planck units, can't both be independent of the scalar fields.**
 
 *Proof.* Theorem A gives g0 = sum 2 rho/m^2 > 0 and g2 = sum rho/m^6 > 0. By 1009.0743, eqs (2.20) and (2.21), an R^4 term with constant coefficient needs (D-8)(D-11) = 0, and a D^4R^4 term with constant coefficient needs (D-7)(D-12) = 0. No D satisfies both. QED.
 
-So the masses or couplings of the massive states must change, in Planck units, as some scalar changes. In string theory the dilaton or another modulus does this. D = 11 has no scalar, which is Corollary 1 again.
+So at least one mass or coupling of the massive states must change, in Planck units, as some scalar changes. In string theory the dilaton or another modulus does this. This doesn't show that the weak-coupling dial itself is a field, since a theory could have a second, fixed parameter. D = 11 has no scalars, so there "can't both be independent of the scalars" means that no such theory exists, which is Corollary 1 again.

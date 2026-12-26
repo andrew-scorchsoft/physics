@@ -1,6 +1,6 @@
 # Proofs
 
-Written by an AI agent. No referee or specialist has read them.
+Written by an AI agent. An AI referee read them line by line on 26 December 2026 ([REFEREE.md](REFEREE.md)). It used Krein's and the Riesz theorem as known results and didn't look them up. Two passages changed after that, and nobody has rechecked them: "What this says about frame dragging" in section 4, and the first paragraph of the proof in section 5. No specialist has read any of it.
 
 Units have c = hbar = 1. The signature is (-,+,+,+) and p^2 = k^2 - w^2, so p^2 > 0 means spacelike. "Wave 1" means [the wave-1 proof](../../wave-1/t05-34/PROOF.md). "Traceless" means eta_{mu nu} b^{mu nu} = 0.
 
@@ -42,7 +42,7 @@ By causality, P_{J'+c} = P_{J'} for this record. So BC(P_J, P_J') >= exp(-e/2) f
 
 **It closes an escape.** Wave 1 listed infinite metric noise as a way out. For a causal theory it isn't one.
 
-**A caution.** The later source c exists on paper. It may have to be very large, last very long and be finely tuned. Theorem 1 is a consistency argument, not an experiment.
+**A caution.** The later source c exists on paper. It may have to be very large, last very long and be finely tuned. Theorem 1 is a consistency argument, not an experiment. Nothing says that c has positive energy either. A theory that promises finite decoherence only for sources with positive energy isn't covered.
 
 ## 3. Theorem 2: which decoherence can a classical recorder explain?
 
@@ -68,15 +68,36 @@ This doesn't contradict wave 1's A1(ii), which assumes that the metric responds 
 
 **What the example doesn't have is noise.** See section 5.
 
-**Frame dragging is safer ground than light bending.** By Theorem 1 a source and the same source with its spin reversed (it has the same trace) give the same law for the metric, linear or not. In a theory without a preferred direction, turning the experiment upside down reverses the average drag on a gyroscope in a polar orbit. So the drag equals minus itself, and is zero. (A steady planet is reached as in wave 1, by putting the opposite spin in a far-off shell.)
+### What this says about frame dragging
+
+*Rewritten after the referee's report. The earlier version left out the assumptions below.*
+
+A source and the same source with its spin reversed have the same trace. If both have compact support, Theorem 1 says that they give the same law for the metric, linear or not. So frame dragging doesn't depend on linearity, as light bending does.
+
+A steadily spinning planet doesn't have compact support. Total angular momentum is conserved, so the spin must be balanced by the opposite spin in a far-off shell, and both must be switched on at some early time. The stresses that do this reach outside the planet. To pass from there to the steady planet we need two assumptions that Theorem 1 doesn't make:
+
+1. *Nothing travels faster than light.* Section 1 assumes only that causes come first in time. With this, the shell can be too far off to matter.
+2. *Old transients fade.* The record must forget how the spin was switched on.
+
+Then the law of a gyroscope's drift doesn't depend on the direction of the planet's spin. To say more we need a third assumption:
+
+3. *The drift has an average, and the theory has no built-in direction.* Turning the experiment upside down then reverses the average drag on a gyroscope in a polar orbit. So the average equals minus itself, and is zero.
+
+**An average of zero isn't a reading of zero.** Suppose that the average drag is zero and that the noise in the yearly drift is Gaussian with size s, shared by all the gyroscopes. Then Gravity Probe B's -37.2 ± 7.2 milliarcseconds a year lies 37.2 / sqrt(7.2^2 + s^2) standard deviations from zero. That is 5.2 for s = 0, below 5 once s passes about 1.9, and below 1.96 (95% confidence) once s passes about 17.6. So the claim "Gravity Probe B rules this out, however large the noise" is FALSE. It rules out the quiet theories only.
 
 ## 5. Proposition 4: exactly invariant classical noise can't be squared
 
 **Proposition 4.** Let phi be a real Gaussian classical field with zero mean whose statistics are unchanged by translations, rotations and boosts, and whose spectral measure mu isn't concentrated at p = 0. Then its Wick square, tested on any non-zero smooth function f of compact support, has infinite variance.
 
-*Proof.* The variance is 2 times the integral of |f-hat(q + q')|^2 dmu(q) dmu(q'). Suppose that some ball B of spacelike momenta has finite mu x mu measure for q + q' in B. The same then holds for boosted copies of B, so for small balls around every point of the surfaces that B meets. Split that measure by the value of p = q + q'. For almost every p in B this leaves a finite measure on q, unchanged by the group that fixes p. That group is SO(2,1) and contains one-parameter subgroups that move every q off to infinity unless they fix it. A finite invariant measure can't charge such points (Poincare recurrence), so q is a multiple of p. So almost every pair (q, q') with sum in B lies on one line. But an invariant mu that isn't concentrated at 0 gives zero to every line through 0, because boosts and rotations make uncountably many copies of it. So almost no pair has its sum in B.
+*Proof.* The variance is 2 times the integral of |f-hat(q + q')|^2 dmu(q) dmu(q').
+
+First split off any lump at p = 0, which is a random constant added to the field. Write mu = c delta_0 + mu', where mu' gives no mass to p = 0. Then mu' is symmetric, Lorentz-invariant and not zero. The variance is at least the same integral with mu' in place of mu, because every term left out is positive or zero. So it is enough to show that the integral for mu' is infinite. From here on, mu stands for mu'. (*Added after the referee's report.* Without this step, pairs made of the lump and any q would lie on one line and have positive measure.)
+
+Suppose that some ball B of spacelike momenta has finite mu x mu measure for q + q' in B. The same then holds for boosted copies of B, so for small balls around every point of the surfaces that B meets. Split that measure by the value of p = q + q'. For almost every p in B this leaves a finite measure on q, unchanged by the group that fixes p. That group is SO(2,1) and contains one-parameter subgroups that move every q off to infinity unless they fix it. A finite invariant measure can't charge such points (Poincare recurrence), so q is a multiple of p. So almost every pair (q, q') with sum in B lies on one line. But an invariant mu with no mass at 0 gives zero to every line through 0, because boosts and rotations make uncountably many copies of it. So almost no pair has its sum in B.
 
 Let nu be the image of mu x mu under q + q'. It is Lorentz-invariant. So every ball of spacelike momenta has nu-measure zero or infinity. Its support does contain spacelike momenta: mu is symmetric, so if q is in its support then so is -Lambda q for every Lorentz transformation Lambda, and q - Lambda q is spacelike for an open set of Lambda. Take such a point p0. By invariance the whole surface p^2 = p0^2 is in the support, so every ball around every point of it has infinite measure. f-hat is analytic because f has compact support. If it vanished on that whole surface for every such p0, it would vanish on an open set, because the squares p0^2 that occur fill an interval: q - Lambda q takes a continuous range of lengths. So it is non-zero, hence bounded below, on some ball of infinite measure, and the variance is infinite. ∎
+
+**The exception.** If mu is only a lump at p = 0, the field is one random number, the same everywhere. Its square has finite variance.
 
 **Meaning.** A theory with this noise can't use products of the noisy field, such as d phi d phi, as an ordinary classical quantity. Proposition 3's metric uses phi and n in a less tame way still. So we don't know whether light bending survives once exactly invariant noise is switched on. That is open, not proved either way.
 

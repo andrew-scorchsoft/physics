@@ -1,5 +1,8 @@
 # DESI seems to disagree with us, but raw galaxy sizes back us
 
+> [!NOTE]
+> **Corrected the same day by [CHECK.md](CHECK.md).** A separate agent confirmed that the published copies run backwards. It also showed that DESI doesn't agree with those copies. The orange markers in DESI's figure show that its own distances have the right sign, so DESI must have used a different copy, most likely the authors' own database. The first explanation below, "the figure has the same slip", is **FALSE**.
+
 Added 26 December 2026, after [RESULT.md](RESULT.md). One agent did this, and nobody has refereed it.
 
 **The question.** We think about 34,000 Sloan distances in Cosmicflows-4 were entered with the wrong sign. DESI has since measured many of the same galaxies. Does it agree with the distances as listed, or with our corrected ones?

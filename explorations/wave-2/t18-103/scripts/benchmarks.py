@@ -3,7 +3,8 @@ Each is tested by a direct search over all 20 real field components (method 1) a
 by the reduced scan (method 2). 'proof' says whether a short argument settles it. Usage: python benchmarks.py"""
 import numpy as np
 from lrmodel import lowest, reduced, published_list, PLANTED
-def low_scalar(MH3, MHpp, MH2, MH1, vR=10e3):          # 2012.13686 Table 2 (masses in GeV), relations from its Table 5, turned into couplings
+def low_scalar(MH3, MHpp, MH2, MH1, vR=10e3):          # 2012.13686 Table 2 (masses in GeV), relations from its Table 5, turned into couplings.
+    # The paper never prints rho4. It is left at 0 here. Its Appendix B asks for |rho4| < rho2 + (rho3 - 2 rho1)/2, and the floor holds for any such value
     r1 = MH3**2/(2*vR**2); return dict(l1=.13, r1=r1, r2=MHpp**2/(2*vR**2), r3=2*r1 + 2*MH2**2/vR**2, a3=2*MH1**2/vR**2)
 B = {
  '1907.07153 sec. 6 benchmark':  dict(l1=1, l2=.5, l3=3, l4=-.5, r1=1, r2=.5, r3=3, r4=-.5, a1=.5, a3=.5),

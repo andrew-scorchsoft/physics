@@ -1,6 +1,7 @@
 """Check a saved solution at fresh momenta, using the older evaluation code (n4.py, n3.py), not the code that found it.
 The amplitude is Z1 = (sixteen-supercharge form with free numbers) minus twice a sum of twelve-supercharge
-local terms, chosen so that the total Z1 has no Levi-Civita term. Usage: certificate.py file.npz [points]"""
+local terms, chosen so that the total Z1 has no Levi-Civita term. Usage: certificate.py file.npz [points]
+The last line says whether the sixteen-supercharge part has reflection symmetry. The solutions in ../data don't have it."""
 import big; big.use_small_prime()
 import sys
 from n3 import dterm, drop
@@ -42,6 +43,15 @@ def check(o, pts):
         r = pre*h([s(5,6), s(1,6), s(1,2), s(2,3,4), s(3,4,5)], k.eps(1,2,5,6)*(1 if br == 0 else -1)) + sum(c*x for c, x in zip(o.G, o.g(k)))
         r += s(1,6)*s(2,4) % P*s(5,6) % P*inv(s(2,3,4)) % P*o.fv(s(1,6), s(5,6)) + s(1,2)*s(1,6) % P*s(3,5) % P*inv(s(3,4,5)) % P*o.fv(s(1,2), s(1,6)); pole &= r % P == 0
     return ward_ok, tot, pole
+def mirror(o, pts):
+    """reflection: Z1 at the reversed momenta must equal the component with reversed labels, which supersymmetry gets from the six cyclic images"""
+    ok = True; Ts = [shiftT(Z1T, r) for r in range(6)]+[tuple(tuple(sorted(7-l for l in t)) for t in Z1T)]
+    for _ in range(pts):
+        k = kin(6); nu = nubasis(k); v = null(np.array([quartic(k, T, nu) for T in Ts], dtype=object).T); c = [rnd() for _ in v]
+        z = [o.n4part(k.cyc(r)) for r in range(6)]+[o.n4part(Kin(k.la[::-1], k.lt[::-1]))]
+        ok &= sum(a*sum(x*y for x, y in zip(n, z)) for a, n in zip(c, v)) % P == 0
+    return ok
 if __name__ == "__main__":
     random.seed(987); o = Sol(load(sys.argv[1])); print("K", o.K, "label dropped", o.lab, "four-gluon numbers", o.a)
     print("Ward identity, no Levi-Civita term in total Z1, poles:", *check(o, int(sys.argv[2]) if len(sys.argv) > 2 else 20))
+    print("reflection symmetry of the sixteen-supercharge part:", mirror(o, 5))

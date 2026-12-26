@@ -65,3 +65,16 @@ Terms: Wick square of a Lorentz-invariant classical field; later intervention re
 ## 6. State at the end
 
 Theorem 1 and Propositions 3 to 5 are proved on paper by an AI, with no referee. The part most worth attacking is step 4 of Theorem 1 and the assumption of one D for every pair of sources. Suggested edits for whoever owns the wave-1 pages and the registry: R31's "finite noise" can be dropped if the bound holds for all pairs, "Infinite metric noise is an escape on paper" should be corrected, and light bending should always be tied to linear response.
+
+## 7. After the referee's report (26 December 2026)
+
+An AI referee read everything line by line and wrote REFEREE.md. The main theorem holds. Each correction was checked before it was made.
+
+- **Gravity Probe B.** Redid the sum: 37.2 / sqrt(7.2^2 + s^2) falls to 5 at s = 1.9 and to 1.96 at s = 17.6. "Excluded however noisy" is FALSE. README and PROOF section 4 now say so, and list the three assumptions behind "no average drag".
+- **Claim 4.** The proof failed for a field with a lump at p = 0. Split the lump off first. A field that is only a random constant is a real exception.
+- **2605.05375.** Opened again. Section IV does offer two versions, "either fixing" the vector modes "or setting it free", and the words "infinite diffusion in that region" are about the vector mode. The table now has a row for each.
+- **Positive energy.** Added as a way out.
+- **Earlier work.** Opened Pearle (quant-ph/9902046, abstract) and 2302.07283 (around eq 26). Both say what the referee says. Added both.
+- **verify.py.** One check's name promised more than it tested. Renamed it. No calculation changed. All checks pass.
+
+We disagreed with nothing in the report. Nobody has rechecked the new text.

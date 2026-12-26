@@ -74,3 +74,16 @@ Searched arXiv's API and the web for: classical versus quantum and decoherence i
 ## 11. State at the end
 
 Registry claim: PROVED on paper in the form of Theorem 1, by one AI, unrefereed. Corollaries 1 and 2 and Theorem 2: same status. The step most in need of a hostile reader is section 3, steps 2 to 4 (behaviour near eta = 0), and Lemma 2 part 2.
+
+## 12. After the referee's report (26 December 2026)
+
+An AI referee read the proof line by line and wrote REFEREE.md. Theorem 1 and its corollaries hold. Our reading of Theorem 2 didn't. Each correction was checked before it was made.
+
+- **"The gap is suppressed by exp(-k/2H)": FALSE in general.** Redid the Gaussian integral for a packet of width w. The amplitude per unit norm is about exp(-w^2/2), whatever k is. Our exponent came from choosing w = sqrt(k/H). Our own planted "fast" packet in section 4 had already hinted at this, and we missed it. The headline, the 1 mm figure and the sentence about laboratories are withdrawn or limited to that packet.
+- **The expanding half.** The referee's example answers the open question of section 9, if it holds. Redid the bound by hand with Bessel functions. The coefficients are bounded as claimed. Separate code gives 1.7443 for one value of the wave expansion against 1.7456 directly, with masses up to 60. One condition is missing from the report: the integral of G must be zero, so that M vanishes at large v as well. The referee's script already has it. The example is in PROOF section 5, marked as unchecked by any fresh referee.
+- **Corollary 1.** The statement in PROOF was right. The README left out two conditions, now added. The referee's counterexample without the shared symmetry is correct, and is recorded.
+- **Potentials.** Added the cohomology route as a likely one. Opened Gover and Peterson's introduction, which says what the referee quotes.
+- **Earlier work.** Opened Strohmaier and Witten (2303.16380), abstract and introduction, and added it.
+- **verify.py.** Section 5's labels now say which packet they are about. No calculation changed. All checks pass.
+
+We left `proposals.jsonl` as it was. Its claim, that a theory on the expanding half still can't respond, is false if the example holds.

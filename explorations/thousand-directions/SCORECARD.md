@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **23 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **34 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 7 | 60.9 | 4.3 | 2.6 |
-| Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
-| False | 5 | 57.0 | 4.0 | 2.2 |
+| Held up | 10 | 64.0 | 4.2 | 2.8 |
+| Wrong as written, but a corrected version holds | 9 | 69.3 | 3.7 | 2.9 |
+| False | 9 | 61.0 | 4.1 | 2.1 |
 | Already published | 5 | 64.0 | 3.6 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -28,21 +28,32 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T17-01 · One spinor of a big unified group can never give three families](../../explorations/thousand-directions/territories/T17.md#t17-01) | 80 | 5 | 3 | Wrong as written, but a corrected version holds |
 | [T04-01 · Positive probability forbids short-distance dimensional reduction, at every scale](../../explorations/thousand-directions/territories/T04.md#t04-01) | 80 | 5 | 3 | Held up |
 | [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](../../explorations/thousand-directions/territories/T05.md#t05-01) | 80 | 5 | 4 | Already published |
+| [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](../../explorations/thousand-directions/territories/T05.md#t05-08) | 78 | 5 | 2 | Wrong as written, but a corrected version holds |
+| [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](../../explorations/thousand-directions/territories/T02.md#t02-102) | 76 | 4 | 3 | Wrong as written, but a corrected version holds |
+| [T02-103 · Is twelve supercharges enough to force the open string?](../../explorations/thousand-directions/territories/T02.md#t02-103) | 76 | 4 | 3 | Held up |
 | [T18-01 · Can any three-point measurement prove something is quantum?](../../explorations/thousand-directions/territories/T18.md#t18-01) | 74 | 4 | 3 | Wrong as written, but a corrected version holds |
 | [T17-28 · Gravity can't be trapped on a wall in a world without gravity](../../explorations/thousand-directions/territories/T17.md#t17-28) | 73 | 3 | 3 | Already published |
+| [T05-106 · In an expanding universe, can a classical metric keep all the symmetries of de Sitter space?](../../explorations/thousand-directions/territories/T05.md#t05-106) | 73 | 4 | 4 | Held up |
+| [T05-118 · If a classical field keeps exact energy books, can matter move it at all?](../../explorations/thousand-directions/territories/T05.md#t05-118) | 72 | 5 | 1 | False |
 | [T06-07 · Only the trivial theory keeps every charged extremal horizon smooth](../../explorations/thousand-directions/territories/T06.md#t06-07) | 69 | 3 | 3 | Held up |
 | [T02-05 · Does half the supersymmetry still force the open string?](../../explorations/thousand-directions/territories/T02.md#t02-05) | 69 | 3 | 4 | Held up |
 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](../../explorations/thousand-directions/territories/T18.md#t18-25) | 69 | 4 | 3 | Held up |
+| [T17-101 · Can an SL-type group join gravity, forces and three families without anomalies?](../../explorations/thousand-directions/territories/T17.md#t17-101) | 68 | 3 | 3 | False |
 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](../../explorations/thousand-directions/territories/T02.md#t02-02) | 67 | 2 | 3 | Already published |
 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](../../explorations/thousand-directions/territories/T05.md#t05-34) | 65 | 2 | 3 | Wrong as written, but a corrected version holds |
+| [T05-107 · Can jumpy noise rescue a relativistic classical gravity?](../../explorations/thousand-directions/territories/T05.md#t05-107) | 65 | 3 | 3 | Wrong as written, but a corrected version holds |
+| [T05-119 · If the universe had a beginning, could a classical metric feel spin after all?](../../explorations/thousand-directions/territories/T05.md#t05-119) | 65 | 5 | 1 | False |
+| [T17-102 · Do complex rotation groups such as SO(14,C) allow more than one family per spinor?](../../explorations/thousand-directions/territories/T17.md#t17-102) | 65 | 4 | 3 | Held up |
 | [T05-22 · Short-range force data push gravity's smearing length below a tenth of a millimetre](../../explorations/thousand-directions/territories/T05.md#t05-22) | 64 | 3 | 3 | False |
 | [T05-101 · Could being watched by gravity be what slows time?](../../explorations/thousand-directions/territories/T05.md#t05-101) | 64 | 5 | 3 | Wrong as written, but a corrected version holds |
+| [T05-48 · If gravity entangles reversibly and is locally measurable, it must be a quantum system](../../explorations/thousand-directions/territories/T05.md#t05-48) | 63 | 2 | 3 | Wrong as written, but a corrected version holds |
 | [T15-25 · Are the ringdown limits on Gauss-Bonnet gravity inside the theory's own range?](../../explorations/thousand-directions/territories/T15.md#t15-25) | 63 | 4 | 3 | No answer |
 | [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |
 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](../../explorations/thousand-directions/territories/T05.md#t05-16) | 61 | 4 | 2 | False |
 | [T19-04 · D04: no stable causal star is harder to squeeze than tidal deformability 2.18](../../explorations/thousand-directions/territories/T19.md#t19-04) | 60 | 4 | 3 | Already published |
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
 | [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
+| [T18-103 · Do published left-right benchmark points and scans survive the corrected stability rule?](../../explorations/thousand-directions/territories/T18.md#t18-103) | 59 | 4 | 3 | False |
 | [T15-20 · The tidal reading that would prove a sub-solar object isn't a star](../../explorations/thousand-directions/territories/T15.md#t15-20) | 58 | 4 | 2 | False |
 | [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |

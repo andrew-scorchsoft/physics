@@ -8,5 +8,5 @@
 - **Three families with rank two, V x V-bar excluded, and no multiplet three times.** Impossible by counting: at most 32 spin-1/2 states and 45 are needed.
 - **SL(n,C) with n below 12 at rank two.** Exhaustive. Nothing, for any number of copies.
 - **No repeats at all, V = (2,1) + 5 + singlets, antisymmetric multiplets only.** Nothing with three families for n from 7 to 26. At most two copies: only n = 15, 16 and 17, up to n = 18.
-- **Right spins at rank two.** Impossible for every SL group.
-- **Right spins at rank three with V = (2,1) x 16.** Families come only in multiples of 3,584. With 5, 10, 15 or (4,2,1) in place of 16, none at all.
+- **Both spin rules at rank two.** Gauge bosons of whole-number spin, and fermions only in half-integer-spin multiplets: no families in any SL group. An earlier version said the gauge-boson rule alone was enough. That's **FALSE**: SL(32,C) with V = (2,1) x 16 and matter 28V + Λ²V* has 28 families. With that rule alone the number is even, so three is still impossible (the referee's argument, not checked by a fresh referee).
+- **Both spin rules at rank three with V = (2,1) x 16.** Families come only in multiples of 3,584. With 5, 10, 15 or (4,2,1) in place of 16, none at all.

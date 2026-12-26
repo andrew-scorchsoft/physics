@@ -35,9 +35,10 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **What we said doesn't fit:** DESI's Figure 15 agrees with the list as it stands.
 - **What we asked:** is this a real problem, or have we misunderstood something?
 - **What we offered:** the short script behind point 3. It's [raw_sizes.py](explorations/data-anomalies/matches/reversed-sloan-distances/scripts/raw_sizes.py).
-- **How sure we are:** fairly sure about the public copy. We don't know what the original table says, or why DESI's figure agrees. When we sent this, no second agent had checked point 3.
+- **How sure we were:** fairly sure about the public copy, but no second agent had checked point 3.
+- **What we've learned since:** a [separate check](explorations/data-anomalies/matches/reversed-sloan-distances/CHECK.md) confirmed the fault, in the journal's own table as well as VizieR's. DESI's figure fits only if DESI used a copy that's already right. So the likely answer is "our database was corrected, but the published copies weren't". If so, the useful request is to fix the published copies, and DESI's figure doesn't need another look.
 - **The details:** [DESI.md](explorations/data-anomalies/matches/reversed-sloan-distances/DESI.md) and [A02](ANOMALIES.md)
-- **If they agree:** correct the sign, then redo one cosmic flow measurement to see whether any conclusion changes. Check first whether someone is already doing it.
+- **If they agree:** ask whether a corrected table is public, and whether an erratum is planned. Then correct the sign, then redo one cosmic flow measurement to see whether any conclusion changes. Check first whether someone is already doing it.
 - **If they don't:** find out which step we got wrong, and mark A02 FALSE.
 
 ## When you add a message

@@ -59,3 +59,16 @@ I expected to prove it. Then I found the Weiss example: translation-invariant ra
 ## 8. State at the end
 
 Theorems 1 to 4 and Proposition 5: proved on paper by an AI, no referee. Registry claim as worded: open in one corner. Most worth attacking: Theorem 3, steps 5 to 7, and the assumption that decoherence depends only on the difference.
+
+## 9. After the referee's report (26 December 2026)
+
+An AI referee read the proofs line by line and wrote REFEREE.md. Theorems 1 to 4 hold. Each correction was checked before it was made.
+
+- **Section 0.** The product of a positive definite kernel and its conjugate is positive definite, so only the size of the coherence needs to depend on the difference. The extra assumption is gone.
+- **SO(2,1).** The referee's coin is a true counterexample for the full group. The proof uses the identity component, now written SO_0(2,1). The loose wording is marked FALSE.
+- **Theorem 3, steps 2, 4, 6 and 7.** Named the product theorem, covered larger sets by small ones, and replaced "equals" by "is at most", which is all step 7 needs. Redid the change of variables with p kept in K.
+- **Scope.** Jumps must not change along their own line, sheet or wall. Memoryless noise must be local and depend on the difference only. The ring result is numerical and for point-like jumps. The short answer no longer says "every kind of jump we'd call natural".
+- **Earlier work.** Opened Hossenfelder (section 3.3 and the discussion), Tumulka (section 3.3) and Jones and others (abstract). Added the last two.
+- **One point where we differ.** The referee says that Hossenfelder's "not normalizable" is about a photon's little group and not about boosts in general. That's right for section 3.3. But her discussion says of another model that its defects "inject momenta from the full Lorentz-group, which is no longer normalizable", and so need a cut-off. The README now gives both, each in its own context.
+
+`verify.py` wasn't changed except for the running time in its first line. It took just under two minutes with another script running, and passes. Nobody has rechecked the new text.

@@ -1,4 +1,4 @@
-"""Decisive checks for T02-103. Exact arithmetic modulo 4194301. About a minute and a half.
+"""Decisive checks for T02-103. Exact arithmetic modulo 4194301. About two minutes.
 verify.py --all also runs the other two inequivalent choices of supercharges (about ten minutes)."""
 import subprocess, sys, os
 env = dict(os.environ, OMP_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1"); here = os.path.dirname(os.path.abspath(__file__)); ALL = []
@@ -24,7 +24,8 @@ say("planted failure: leave out the collinear conditions and the relations disap
 o = sh("higher3.py", "3", "1")+sh("higher3.py", "4", "1")
 say("orders K = 3, 4 (six-scalar terms only): same free four-gluon numbers as with sixteen, namely 1 and 0", "free four-gluon numbers 1 of 2; relations: ['0 = (1) a30 + (-1/2) a31']" in o and "free four-gluon numbers 0 of 3" in o)
 o = [sh("certificate.py", os.path.join("..", "data", f"solution-K6-label{l}.npz"), "10") for l in (1, 2, 4)]
-say("order K = 6: saved solutions for labels 1, 2, 4 with f = (stu)^2 obeys Ward identity, has no Levi-Civita term in Z1, correct poles", all("four-gluon numbers [0, 0, 2097152, 3]" in x and "poles: True True True" in x for x in o))
+say("order K = 6: saved solutions for labels 1, 2, 4 with f = (stu)^2 obey Ward identity, have no Levi-Civita term in Z1 and have correct poles", all("four-gluon numbers [0, 0, 2097152, 3]" in x and "poles: True True True" in x for x in o))
+say("the same three solutions do NOT have reflection symmetry, so they only answer the question without it", all("sixteen-supercharge part: False" in x for x in o))
 if "--all" in sys.argv:
     for S in ("146", "356"):
         l, z, a = case(S); say(f"M legs {S}: no relation with Levi-Civita allowed; published values with parity of Z1", "contact 6 " in l and "on f: none" in l and all(x in z for x in PUB))
