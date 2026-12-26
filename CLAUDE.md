@@ -2,6 +2,13 @@
 
 You can work out the layout from `README.md`. This file only holds what you can't, or what past agents got wrong. Keep it short: add a line when an agent makes a new mistake, and delete a line once a check in `tools/` catches it.
 
+**Other sessions may be running that you can't see**
+- Run `python tools/active.py` before you choose any work, even if you're only told to "carry on". It lists recent unmerged branches and what they claim.
+- Don't do the same work as a live branch. Pick something else, or something that adds to it, and tell the user what you avoided. Never push to a branch another session is using.
+- Claim your work before you start: set the `status` of the idea or direction to `"active"`, commit and push. Work that isn't pushed is invisible to everyone else. Push again after each finding.
+- If a claim has had no commits for 3 days, treat it as abandoned. Read what it left before you take over.
+- When you finish or stop, change the status and write the `outcome`.
+
 **Before you start**
 - Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
 - Search the literature before you calculate. Several "new" ideas here turned out to be published already.
