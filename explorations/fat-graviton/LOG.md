@@ -23,3 +23,12 @@
 **Known weak points, listed first.** The formula is one guess at the shape. Sundrum gave a sketch, not an equation. His 20 micrometres is an order-of-magnitude argument.
 
 **Checks.** Plant a fat graviton and recover it. Compute the torque a second way. Give a fresh agent the question without the answer.
+
+## Step 1: reproduce the thesis. Passed on the third try
+
+1. **First try, failed.** The Yukawa strengths came out 1 to 1.5 of their error bars away, and chi-squared was 13 too high.
+2. **Cause one.** Gaps listed in the thesis table are 4.1 micrometres smaller than the same points in the paper's figure 5, for all 19 isolated points. That is what you'd get if the table left out the glue films, or allowed 10 rather than the fitted 14.1 for foil and glue. We don't know which, so we run both (cases A and B). With this fixed: 0.36 of an error bar away. Still a narrow fail against our limit of 0.3.
+3. **Cause two.** The thesis corrects for the pendulum hanging off centre, run by run, but doesn't list the distances. The fitted curve in figure 5 carries the correction. It takes four values, in four stretches of runs. We had looked it up by gap instead of by run.
+4. **Final.** Newton chi-squared 275.51 (published 274.99). Yukawa strengths from 10 to 200 micrometres agree to 0.05 of an error bar, and the error bars to 3%.
+
+We tuned these two things to match Newton's curve and the published Yukawa table. Neither was tuned to the fat graviton, which hadn't been run yet.

@@ -20,6 +20,18 @@ def yukawa_table():
     r = re.findall(r"^\s*(\d\.\d{4})\s+" + n + r" ± " + n + r"\s+" + n + r"\s+" + n + r"\s+" + n + r"\s+(\d{3}\.\d\d)", txt, re.M)
     return np.array([[f(x) for x in q] for q in r])
 
+def published_curves():
+    """The fitted Newton curves drawn in figure 5 of arXiv 2002.11761, read from the vector file fig5a.pdf in the
+    paper's source (set LEE_SRC to the unpacked folder). Returns gap (mm) and torque for 120, 18 and 54."""
+    t = subprocess.run(["pdftocairo", "-svg", os.environ["LEE_SRC"] + "/fig5a.pdf", "-"], capture_output=True, text=True, check=True).stdout
+    out = []
+    for m in re.finditer(r'<path([^>]*stroke-width="15"[^>]*)/>', t):
+        d = re.search(r' d="([^"]*)"', m.group(1)).group(1)
+        p = np.array([[float(a) for a in q.split()] for q in re.findall(r"[ML] ([-\d.]+ [-\d.]+)", d)])
+        if len(p) > 10:                       # axis marks: 1e-4 m at x = 1376.797, 1e-3 at 3333.242; 0 at y = 629.844, 0.5 fN m = 569.4
+            out.append((10 ** ((p[:, 0] - 1376.797) / 1956.445 - 1), (p[:, 1] - 629.844) / 1138.8))
+    return out
+
 if __name__ == "__main__":
     d = load(); t = yukawa_table()
     print(len(d["s"]), "runs, gaps", d["s"].min(), "to", d["s"].max(), "micrometres;", len(t), "Yukawa rows"); print(t[:3], t[-1])
