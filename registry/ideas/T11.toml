@@ -590,3 +590,18 @@ spotted_in = "explorations/wave-1/t05-101"
 spotted_by = "T05-101 team, wave 1"
 spark = "The referee's searches broke the limit easily with levels 0, 0, 1 but never at small slowdown with three different levels. A separate search with up to four jumps stopped at the same number."
 scored_by = "independent scorer, wave 1"
+
+[[idea]]
+id = "T11-102"
+status = "active"
+title = "What does a cosmic conspiracy cost? One bit per unit of entanglement"
+claim = "If Bell tests are explained by hidden variables that already know the detector settings, the least they must know per run, in bits, equals the evidence that run gives against ordinary hidden variables. For many copies of a pure entangled state, the most any test can demand is exactly one bit per unit of entanglement entropy."
+why = "Superdeterminism is usually argued about in words. This gives it a price, says no experiment can ever push that price above the entanglement used, and gives entanglement entropy a new meaning as the largest rate of evidence against local realism."
+first = "Prove the exact identity by tilting a local model. Then build a game on d-level entangled pairs that quantum players almost always win and classical players win with chance about 1/d."
+kill = "Numerically, the two sides of the identity differ for CHSH or the magic square. Or a classical strategy for the new game wins with chance d^-c for some c below 1 that doesn't approach 1 as d grows."
+closest = "Hall and later papers price measurement dependence in bits. Van Dam, Gill and Grunwald (quant-ph/0307125) price Bell evidence in bits. Khot-Vishnoi and Buhrman, Regev, Scarpa and de Wolf (1012.5043) have the nearest games. Search under way."
+descendant = false
+helps = ["T05", "T18", "T03"]
+spotted_in = "a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder"
+spotted_by = "session agent, 26 December 2026"
+spark = "The published least cost of faking CHSH and the published evidence rate of CHSH both start 0.046 bits, in two literatures that seem not to have compared notes."

@@ -54,6 +54,7 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Done |
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
+| Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Active |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-107 · Does a stepped horizon scramble if its drive reaches every state?](explorations/thousand-directions/territories/T15.md#t15-107) | T15-104 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |
