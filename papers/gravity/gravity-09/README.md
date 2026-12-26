@@ -8,13 +8,15 @@ Andrew Ward · 26 December 2026 · AI-assisted research draft for specialist rev
 
 In this class of charged planar black holes, our proposed answer is **no**. The same model can admit two solutions with different areas that agree at every measurement on the list, including any finite number of derivatives you request. Even the chemical potential can agree. An exact continuous curve on any open interval does determine area if the matter laws are analytic.
 
-The order of choices matters. The model can depend on your list. We have no example of a single analytic model defeating every list. Knowing the temperature as well as the chemical potential settles the question immediately in our normalisation.
+The order of choices matters. The model can depend on your list. If you fix the analytic model first, almost every choice of three exact settings separates all unequal areas in this one-scalar class. For isolated solutions even one generic setting suffices. Knowing the temperature as well as the chemical potential settles the question immediately in our normalisation.
 
 ## What goes beyond the earlier work
 
 [The earlier construction](../../../explorations/shear-gap/PAIRS.md) joined two laws across a vacuum using a finite number of matching derivatives. To make an exactly invisible change beyond a chosen depth, it used smooth functions that vanish throughout an open interval. An analytic function cannot do that unless it vanishes everywhere on its connected domain.
 
-Sections 6 to 9 show how to continue both solutions while changing the law. We approximate the potential and the logarithm of the Maxwell coupling by polynomials, then restore a finite set of data exactly. This also preserves the two-reading example with an area difference greater than 10.48 percentage points of the reference. That particular pair differs in chemical potential, and the area gap does not carry over to arbitrary numbers of readings.
+Sections 6 to 9 show how to continue both solutions while changing the law. We approximate the potential and the logarithm of the Maxwell coupling by polynomials, then restore a finite set of data exactly. This also preserves the two-reading example with an area difference greater than 10.48 percentage points of the reference. That particular pair differs in chemical potential, and we have no such quantitative guarantee for longer lists.
+
+Section 10 applies [Sontag’s identification principle](https://arxiv.org/abs/math/0111135) to the one free boundary coefficient. Its three-reading result has a direct proof that allows nearby boundary data to fail before forming a horizon. Almost every means the exceptional triples have measure zero. Even if a measurement distinguishes two states mathematically, the difference could be too small to resolve in practice.
 
 ## Check the result
 

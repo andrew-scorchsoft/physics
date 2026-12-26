@@ -40,7 +40,7 @@ What can finite shear readings\\tell us about a horizon?\par}
 Consider two planar black holes with equal mass and electric charge, governed by the same equations. An observer measures the least work needed to shear their boundaries at several pulse durations. Could different horizon areas still give exactly the same answers?
 
 \sub{The proposed answer}
-Yes. For any finite list of settings we construct a common real-analytic matter law and two solutions with different areas. They agree even in chemical potential and in any prescribed finite number of derivatives of the readings. The law may depend on the list. For analytic laws an exact curve on any open interval, however short, fixes the area uniquely.
+Yes. For any finite list of settings we construct a common real-analytic matter law and two solutions with different areas. They agree even in chemical potential and in any prescribed finite number of derivatives of the readings. The law may depend on the list. For analytic laws an exact curve on any open interval, however short, fixes the area uniquely. Fix the law first, and almost every triple of exact settings suffices.
 
 \includegraphics[width=\linewidth]{readings.pdf}
 {\small\color{ink}\textbf{\sffamily Figure 1.} A separate example with a large area difference. The horizontal axis is the work setting $X$. The two settings in Figure 53 of Mohsenvand~\cite{camera} agree. An intermediate setting distinguishes the horizons. The lines illustrate limiting profiles. The proof preserves the three marked readings in passing to analytic laws within the bounds in Section~\ref{fits}.\par}
@@ -73,7 +73,7 @@ A reading specifies a point on this increasing curve. Knowing the time at a chos
 
 Both constructions give nonnegative homogeneous scalar energy as defined in Section~\ref{seed}. The construction gives no area-gap bound independent of the observing range. Theorem A also holds for preassigned positive durations. Start with curves that agree up to and slightly past the last duration, then preserve the sampled points. The proofs construct smooth exteriors with initially $C^3$ matter laws, then change the laws and restore all the prescribed data exactly.
 
-\linebox{\textbf{Order of choices.} First choose the measurements. Then construct a law shared by a pair of solutions. We have not shown that a single analytic law defeats every possible choice of measurements.}
+\linebox{\textbf{Order of choices.} First choose the measurements. Then construct a law shared by a pair of solutions. If the law is fixed first, almost every triple of exact readings suffices. Section~\ref{fixed} gives the converse.}
 
 \newpage
 \section{Constructing the two branches}\label{seed}
@@ -198,6 +198,7 @@ Through $a$ the two optical geometries coincide. In particular they have the sam
 
 We therefore keep the two separate areas and the sampled data. We will allow the curves to differ between the samples. The main technical problem is that approximating the matter law alone need not preserve two regular solutions at the prescribed mass and flux. We address this before imposing any measurement constraints.
 \input{continuation}
+\input{fixed-law}
 
 \newpage
 \section{Checks, prior work and limits}\label{audit}
@@ -219,5 +220,6 @@ For fixed $M,Q$ in these units, knowing both $T$ and $\mu$ gives $b_h^2=4\pi T/(
 \bibitem{fan} Z.-Y. Fan and H. L\"u, \href{https://inspirehep.net/files/0ff64b69d8121bd9fe67ea7f1feb23dc}{\emph{Charged black holes with scalar hair}} (2015), Sections 1 and 6.
 \bibitem{g5} A. Ward, \emph{Stability and the butterfly velocity of black branes}, \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-05}{Gravity 05}, Sections 2--5, AI-assisted draft (2026).
 \bibitem{tref} L. N. Trefethen, \href{https://doi.org/10.1007/s10543-020-00802-7}{\emph{Quantifying the ill-conditioning of analytic continuation}}, BIT 60 (2020), 901--915.
+\bibitem{sontag} E. D. Sontag, \href{https://arxiv.org/abs/math/0111135}{\emph{For differential equations with $r$ parameters, $2r+1$ experiments are enough for identification}}, arXiv:math/0111135v2, Section 2, Theorem 2.
 \end{thebibliography}}
 \end{document}
