@@ -45,3 +45,9 @@ Take the pull that visible matter can't explain and call it the second force. If
 
 - **Second force:** extra pull grows as mass^0.42 (0.34 to 0.48); matched pairs give 0.40 (0.32 to 0.47). A planted additive force came back as 0.89 +- 0.06 and a planted 0.5 as 0.41 +- 0.05, so the method reads about 0.1 low. An additive force from visible matter is excluded. A square-root rule fits.
 - **Solar System, with sourced densities:** galaxy fits applied point by point change the Sun's pull at Saturn by 10^-5 to a factor of 3.8. The cluster fits pass if dust counts, but fail on gas alone. The 2016 paper already speculated about averaging over "tens of astronomical units or larger". A sharp averaging ball must reach past Saturn (9.6 AU); a bell curve needs only 1 to 2 AU.
+
+## Blind check of the galaxy test
+
+A fresh agent got the question but not our method or answer, and wrote its own code (`blind-check/`). It agrees: pull predicts missing mass best (typical miss 0.113 +- 0.007 dex), then enclosed density (0.153), local starlight density (0.154) and radius (0.223, nearly useless). Its best exponent is -0.09 +- 0.07, but moves between -0.26 and +0.23 with different choices, so trust the ranking more than the number.
+
+Its best objection: pull is itself a kind of packing. GM/R^2 is mass per unit **area**, up to a constant. So we've ruled against packing by volume, not packing in every sense.
