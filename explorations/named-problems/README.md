@@ -37,7 +37,7 @@ So we picked by four tests, before any scoring:
 | [Q0097](q0097/SCREEN.md) | Dropped, FALSE | A flat strip in four dimensions breaks the rule, using published formulas. Only one agent has checked the argument |
 | [Q0389](q0389/SCREEN.md) | Dropped as worded | The answer looks like no: single points on the edge can't make two particles flying apart. Most of this was published in autumn 2026. A small question is left over |
 | [Q0282](q0282/SCREEN.md) | Dropped | It follows in a paragraph from the source paper's own conjecture, and it would tell us little |
-| [Q0214](q0214/SCREEN.md) | **Active** | Nobody seems to have tried the two obvious routes: a non-cyclic orbifold that could give an odd number, and a hidden anomaly that could forbid one |
+| [Q0214](q0214/SCREEN.md) | **Active** | A hidden rule does seem to force an even number, but only [under assumptions](q0214/anomaly/REPORT.md) that we can show hold in 6 of the 12 known models checked. Now with referees. Another agent is trying to build an odd example |
 | [Q0031](q0031/SCREEN.md) | **Active** | The answer looks like yes: a stable example turned up in the search. Next is a proof, then a test on actual random webs |
 | [Q0059](q0059/SCREEN.md) | **Active** | The threshold isn't sharp. More important, the suppression seems to vanish if each web is counted once |
 
