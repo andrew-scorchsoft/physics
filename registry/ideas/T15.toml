@@ -700,6 +700,7 @@ no_prediction = "It says when a published limit can be trusted. It doesn't say w
 
 [[idea]]
 id = "T15-104"
+status = "done"
 title = "Does an evenly stepped horizon have to scramble?"
 claim = "Any evenly spaced horizon ladder with exp(A/4) states per level that reproduces classical absorption must lose its return at time T once a few area quanta are absorbed."
 why = "It decides whether gravitational waves can ever test equal area steps. If scrambling isn't forced, GW250114 already speaks against them."
@@ -711,20 +712,38 @@ helps = ["T01", "T12"]
 spotted_in = "T15-45"
 spotted_by = "moonshot agent"
 spark = "Two toy ladders with the same energies behaved oppositely. An oscillator moved by 36 levels kept its return fully (an identity), and random links between levels garbled it after about 2. A referee then showed hidden states aren't needed for that: one state per level with random links loses it just as fast."
+scores = [2, 5, 5, 5, 1, 2, 4, 2]
+scorer_notes = ["False as worded, by a short counterexample from this scorer that nobody has checked. Let the wave drive free oscillators at odd multiples of the basic frequency, and add decoupled states so that level N has exactly 2^N states. The needed numbers are whole and positive (computed to level 400). The response is the same at any drive strength, so the return survives. A second agent then proved the count for every level, and added that the return comes at half the return time and that with 2^N states this works for one or two wave channels only."]
+scored_by = "independent scorer, LIGO round"
+settled = true
+notes = "explorations/ligo/moonshot/CHECK-IDEAS.md"
+verdict = "false"
+outcome = "False as worded. A second agent proved that a ladder can have exactly the right number of states at each level and still send the wave back, however hard it's driven. The extra states just sit idle, so it's partly a trick. The better question is in T15-107."
+prior_check = "Closest papers opened on 26 December 2026 (2201.03245 and 2612.07567). We didn't search for earlier versions of the counterexample."
+no_prediction = "It shows that a general argument fails. It doesn't say how real horizons behave."
 
 [[idea]]
 id = "T15-105"
+status = "done"
 title = "Are the published line widths for spinning stepped horizons 40% too narrow?"
 claim = "With three neutrino families, the Hawking line width at the spin of merger remnants is 1.1 to 1.5 times the fit in arXiv:2007.13761."
 why = "Several papers use that fit to decide whether area steps are visible."
 first = "Compute photon, graviton and neutrino emission for a Kerr hole at spins 0.6 to 0.8 and compare with their equation (6)."
 kill = "The computed rate agrees with the fit to 5% at spin 0.67 with three families."
-closest = "arXiv:2007.13761 eq. (6), opened. No correction was found, but we only searched its citation list."
+closest = "arXiv:2007.13761 eq. (6), opened. No correction was found, but we only searched its citation list. Also 1909.01254, opened by the scorer."
 descendant = true
 helps = []
 spotted_in = "T15-45"
 spotted_by = "moonshot agent"
 spark = "At zero spin our rate is 1.40 times theirs. With two neutrino families it agrees to 2.4%."
+scores = [1, 5, 4, 3, 3, 2, 2, 1]
+scorer_notes = ["A standard calculation with a sharp test. But a 68-sun remnant has a Hawking temperature near 7e-14 eV, far below at least two neutrino masses, so three massless families is the wrong case for real mergers. At zero spin, photons and gravitons alone give 0.14 of the published fit, so the real lines would be narrower and not wider."]
+scored_by = "independent scorer, LIGO round"
+notes = "explorations/ligo/moonshot/CHECK-IDEAS.md"
+verdict = "held"
+outcome = "True as worded, but it's the wrong case for real black holes. With three neutrino families the rate is 1.26 to 1.09 times the published fit at spins from 0.6 to 0.8. A merger remnant is far too cold to emit at least two of those families, though, so real lines should be narrower than the fit, by 0.44 to 0.70 at spin 0.67. Nobody has refereed these numbers."
+prior_check = "Opened 2007.13761 and 1909.01254 on 26 December 2026. The second already leaves neutrinos out. We found no correction to the first, but only its citation list was searched."
+no_prediction = "The lines matter only if area comes in steps, and T15-45 already covers what that would look like."
 
 [[idea]]
 id = "T15-106"
@@ -747,3 +766,17 @@ settled = true
 notes = "explorations/ligo/moonshot"
 verdict = "known"
 outcome = "Dropped. With the assumptions in its kill test, this is Theorem 4 in our own notes, so the test can't fail. Without them it's false, because lines offset by half a step escape. Only a possible link to soft hair is open."
+
+[[idea]]
+id = "T15-107"
+title = "Does a stepped horizon scramble if its drive reaches every state?"
+claim = "Take an evenly spaced ladder with exp(A/4) states per level, driven through a fixed number of wave channels, whose drive links all the states at each level with comparable, random strength. It loses its coherent return once the drive has moved it by a few levels."
+why = "It decides whether gravitational waves can ever test equal area steps."
+first = "Simulate ladders with 2^N states at level N and random links of equal size, and measure how much of the return survives as the drive grows."
+kill = "Such a ladder that keeps more than half its return after being moved by ten levels."
+closest = "2201.03245 argues that merger emission washes the lines out. 2612.07567 proves the recurrence without strong driving. Both opened for T15-104."
+descendant = true
+helps = ["T01", "T12"]
+spotted_in = "T15-104"
+spotted_by = "checking agent, LIGO round"
+spark = "The counterexample to T15-104 works only because most of its states sit idle. In a toy with weak random links added, 0.89 of the response survived, against 0.93 with none, so the links have to be strong."

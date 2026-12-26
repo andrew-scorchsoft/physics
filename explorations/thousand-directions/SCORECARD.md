@@ -5,13 +5,13 @@
 We scored each idea before anyone worked on it. This compares those first scores with what happened.
 
 > [!NOTE]
-> **18 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
+> **20 finished ideas so far.** We only worked on ideas that scored well, so this can't show whether low scores were right. Don't change the rubric on fewer than about 20.
 
 | What happened | Ideas | Average total | Average chance of a result | Average novelty |
 | --- | ---: | ---: | ---: | ---: |
-| Held up | 6 | 61.2 | 4.2 | 2.5 |
+| Held up | 7 | 60.9 | 4.3 | 2.6 |
 | Wrong as written, but a corrected version holds | 5 | 68.4 | 3.8 | 3.0 |
-| False | 2 | 61.5 | 4.0 | 2.5 |
+| False | 3 | 54.3 | 4.3 | 2.0 |
 | Already published | 4 | 65.0 | 3.5 | 2.8 |
 | No answer | 1 | 63.0 | 4.0 | 3.0 |
 
@@ -40,6 +40,8 @@ We scored each idea before anyone worked on it. This compares those first scores
 | [T15-48 · When does the lightest merger beat the loudest one?](../../explorations/thousand-directions/territories/T15.md#t15-48) | 62 | 4 | 3 | False |
 | [T05-16 · Extra radiation at nucleosynthesis limits classical gravity better than LIGO](../../explorations/thousand-directions/territories/T05.md#t05-16) | 61 | 4 | 2 | False |
 | [T15-45 · Does a clean ringdown already rule out sharp area steps?](../../explorations/thousand-directions/territories/T15.md#t15-45) | 59 | 3 | 3 | Wrong as written, but a corrected version holds |
+| [T15-105 · Are the published line widths for spinning stepped horizons 40% too narrow?](../../explorations/thousand-directions/territories/T15.md#t15-105) | 59 | 5 | 3 | Held up |
+| [T15-104 · Does an evenly stepped horizon have to scramble?](../../explorations/thousand-directions/territories/T15.md#t15-104) | 40 | 5 | 1 | False |
 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](../../explorations/thousand-directions/territories/T15.md#t15-101) | 40 | 5 | 1 | Held up |
 | [T15-106 · Can a horizon with area steps still have memory?](../../explorations/thousand-directions/territories/T15.md#t15-106) | 40 | 4 | 1 | Already published |
 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](../../explorations/thousand-directions/territories/T15.md#t15-103) | 40 | 5 | 1 | Held up |

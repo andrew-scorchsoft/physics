@@ -35,16 +35,16 @@ Prasad, Sarkar and Sarkar searched GW250114 for a reflecting surface ([2610.1242
 
 ![Map of excluded step size against depth](results/depth_map.png)
 
-If the ladder answers from close to the light ring, so that travel time adds nothing, coherent steps from about 4.4 to 20.7 Planck areas clash with a published limit. Below that it depends on which published line widths you use, and **4 ln 2 is not safely excluded**. If the ladder sits a Planck length outside the horizon, travel adds 293 ms, every one of these returns falls after the search ends at 300 ms, and **none is excluded**. Only steps above about 34 are.
+If the ladder answers from close to the light ring, so that travel time adds nothing, coherent steps from about 4.4 to 20.7 Planck areas clash with a published limit. Below that it depends on the line widths. **4 ln 2 is excluded on our own count of what so cold a hole emits, but not on the widths in 1909.01254**, which its authors call a likely overestimate. Nobody has refereed our count, so we don't call 4 ln 2 safely excluded. If the ladder sits a Planck length outside the horizon, travel adds 293 ms, every one of these returns falls after the search ends at 300 ms, and **none is excluded**. Only steps above about 34 are.
 
 | Step, Planck areas | `T` | Return, widths from 2007.13761 | Return, widths from 1909.01254 | Excluded if the round trip to the ladder is | At Planck depth |
 | --- | --- | --- | --- | --- | --- |
-| 4 ln 2 = 2.8 | 89.6 ms | 44% | 0.2 to 2% | 0 to 210 ms with the first widths, **never** with the second | not excluded |
+| 4 ln 2 = 2.8 | 89.6 ms | 44% (three neutrino families; 69% by our count with none, 56% with one) | 0.6% (no neutrinos; a likely overestimate of the width) | 0 to 210 ms with the first widths or our count, **never** with the second | not excluded |
 | 4 ln 3 = 4.4 | 56.5 ms | 59% | 8 to 20% | 0 to 243 ms (only just, with the second) | not excluded |
 | 8 ln 2 = 5.5 | 44.8 ms | 66% | 20 to 36% | 0 to 255 ms | not excluded |
 | 8 pi = 25.1 | 9.9 ms | 91% | 93 to 95% | 2 to 290 ms | not excluded |
 
-Level width over spacing, for 4 ln 2: 0.13 in [2007.13761](https://arxiv.org/abs/2007.13761) (eq. 6, called an upper bound there), and 0.6 to 1.0 in [1909.01254](https://arxiv.org/abs/1909.01254) (eq. 13 and 25, with the spin factor read off fig. 1, and its zero-spin width called a likely overestimate). So neither settles it.
+Level width over spacing, for 4 ln 2: 0.13 in [2007.13761](https://arxiv.org/abs/2007.13761) (eq. 6, called an upper bound there), and 0.6 to 1.0 in [1909.01254](https://arxiv.org/abs/1909.01254) (eq. 13 and 25, with the spin factor read off fig. 1, and its zero-spin width called a likely overestimate). A hole this cold (about 7e-14 eV) can't emit at least two of the three neutrino families, which oscillation data put at 0.009 eV or heavier. Counting photons, gravitons and at most one light family gives 0.06 to 0.09 ([check](CHECK-IDEAS.md)). 1909.01254 already leaves neutrinos out. These are widths from Hawking emission alone.
 
 **Without the zero line** the return isn't a clean delayed copy, so the limit doesn't strictly carry over. A large share still comes back: for 4 ln 2 and the narrower widths, 0.42 of the height still matches a delayed copy, and for 8 ln 2 it's 0.60 (`results/zero_line.csv`, equal lines). For 8 pi, 0.72 is back before 9.9 ms and 0.70 after.
 
@@ -89,10 +89,11 @@ So linear, coherent response is an extra assumption, and nothing here supports i
 2. **Coherence is assumed, not derived.**
 3. **The conversion to signal strength is borrowed.** It comes from a small object falling into a large hole, matched to simulations. The authors list this as their main uncertainty.
 4. **The Planck-depth result sits close to an edge.** The search ends at 300 ms, and an 8 pi return from Planck depth arrives at 303 ms. A slightly longer search would test it.
-5. **The line widths are disputed.** At zero spin our own rate is 1.40 times the 2007.13761 fit. It matches to 2.4% with two neutrino families instead of three.
-6. **The spin factor for 1909.01254 was read off a figure.**
+5. **The line widths are disputed.** With three neutrino families, our rate is 1.40 times the 2007.13761 fit at zero spin and 1.22 times at 0.67. Two families match it within 5% at spins from 0 to 0.7. Real remnants emit at most one light family, which gives 0.44 to 0.70 of the fit at spin 0.67 (0.14 to 0.56 at zero spin), so real lines should be narrower.
+6. **The spin factor for 1909.01254 was read off a figure as 4.5.** We've since computed it as 4.47, and our values match their plotted points to 0.2%.
+7. **Light falling in isn't in any of these widths.** By a rough estimate, the hole absorbs about 10^29 photons a second from the microwave background, against about 4 that it emits. If each one spoiled the timing, no step size would send anything back. Nobody has worked out whether it would.
 
-**What would change our mind:** a model that meets all of Theorem 4's assumptions and still absorbs like a black hole past `T/2`, or a line-width calculation at spin 0.67 that settles 4 ln 2.
+**What would change our mind:** a model that meets all of Theorem 4's assumptions and still absorbs like a black hole past `T/2`, or a referee who finds our line widths at spin 0.67 wrong by a factor of 4.
 
 ## Is it a paper?
 
