@@ -1,0 +1,5 @@
+map,sample,galaxies,sky_cells,slope,error,slope_over_error,low95,high95
+2MPP_redshift,Sloan,14316,97,-0.3531,0.1464,-2.41,-0.640,-0.079
+2MPP_redshift,6dF,7031,187,+0.3237,0.1275,+2.54,+0.086,+0.588
+2MRS_redshift,Sloan,14316,97,-0.3762,0.1283,-2.93,-0.633,-0.132
+2MRS_redshift,6dF,7031,187,+0.6998,0.1431,+4.89,+0.434,+0.985

@@ -1,0 +1,59 @@
+question,group,mean_kms,error_kms,n
+old minus young,medians instead of means,10.27,0.73,1518 old 3688 young
+old minus young,redshift below 0.0999,11.53,0.65,759 old 2544 young
+old minus young,redshift above 0.0999,12.39,0.95,759 old 1144 young
+old minus young,Sloan_signal_to_noise below 24.9,10.09,0.72,759 old 3346 young
+old minus young,Sloan_signal_to_noise above 24.9,11.19,0.98,759 old 342 young
+old minus young,DESI_fibre_flux below 45.7,10.46,0.72,759 old 3479 young
+old minus young,DESI_fibre_flux above 45.7,10.90,1.17,759 old 209 young
+old minus young,plate below 855,9.97,0.77,750 old 2032 young
+old minus young,plate above 855,12.32,0.72,768 old 1656 young
+old minus young,sky_patch below 41,11.42,0.94,586 old 1445 young
+old minus young,sky_patch above 41,11.00,0.96,932 old 2243 young
+old minus young,separation below 0.0639,11.13,0.86,759 old 859 young
+old minus young,separation above 0.0639,10.78,0.78,759 old 2829 young
+old minus young,allowing for redshift; signal; brightness; dust; exposure,11.69,0.63,10797
+sign check: correlation of gas offset with DESI minus Sloan,D4000 1.0-1.4,-0.08,0.02,3532
+sign check: correlation of gas offset with DESI minus Sloan,D4000 1.6-2.1,0.07,0.03,1115
+gas minus Sloan,D4000 1.0-1.4,0.21,0.06,3465
+DESI minus Sloan same galaxies,D4000 1.0-1.4,-0.53,0.23,3477
+DESI minus gas,D4000 1.0-1.4,-0.75,0.24,3461
+gas minus Sloan,D4000 1.4-1.6,1.63,0.24,1581
+DESI minus Sloan same galaxies,D4000 1.4-1.6,-0.53,0.48,1614
+DESI minus gas,D4000 1.4-1.6,-1.68,0.54,1600
+gas minus Sloan,D4000 1.6-1.8,5.24,0.61,881
+DESI minus Sloan same galaxies,D4000 1.6-1.8,3.16,0.62,876
+DESI minus gas,D4000 1.6-1.8,-2.03,0.85,875
+gas minus Sloan,D4000 1.8-1.9,4.92,1.31,187
+DESI minus Sloan same galaxies,D4000 1.8-1.9,8.94,0.98,185
+DESI minus gas,D4000 1.8-1.9,4.16,1.33,185
+gas minus Sloan,D4000 1.9-2.1,4.94,2.26,65
+DESI minus Sloan same galaxies,D4000 1.9-2.1,10.94,2.08,67
+DESI minus gas,D4000 1.9-2.1,5.20,2.74,66
+gas minus Sloan all Sloan,D4000 1.0-1.4,0.20,0.01,195140
+gas minus Sloan all Sloan,D4000 1.4-1.6,1.63,0.03,87372
+gas minus Sloan all Sloan,D4000 1.6-1.8,5.08,0.08,46322
+gas minus Sloan all Sloan,D4000 1.8-1.9,6.71,0.18,10510
+gas minus Sloan all Sloan,D4000 1.9-2.1,7.78,0.30,4382
+gas minus Sloan all Sloan D4000>1.8,star speed 70-150,5.82,0.18,7470
+gas minus Sloan all Sloan D4000>1.8,star speed 150-200,7.41,0.28,5577
+gas minus Sloan all Sloan D4000>1.8,star speed 200-250,10.81,0.64,1611
+gas minus Sloan all Sloan D4000>1.8,star speed 250-400,14.84,2.03,236
+radio minus Sloan,D4000 1.0-1.4,1.45,1.76,93
+radio minus DESI,D4000 1.0-1.4,-0.13,1.71,89
+radio minus Sloan,D4000 1.4-1.8,4.16,3.67,35
+radio minus DESI,D4000 1.4-1.8,-5.22,2.77,33
+sign check on MaNGA: MaNGA gas minus Sloan against Sloan gas offset,D4000 over 1.6,0.33,0.03,883
+MaNGA minus Sloan,D4000 1.0-1.4,1.06,1.29,61
+MaNGA minus DESI,D4000 1.0-1.4,-1.03,1.31,61
+DESI minus Sloan,D4000 1.0-1.4,2.10,1.05,61
+MaNGA minus Sloan,D4000 1.8-2.1,11.89,0.77,143
+MaNGA minus DESI,D4000 1.8-2.1,-0.48,0.68,140
+DESI minus Sloan,D4000 1.8-2.1,12.12,0.85,142
+MaNGA minus Sloan,D4000>1.8 star speed 70-200,11.60,0.85,106
+MaNGA minus DESI,D4000>1.8 star speed 70-200,-1.09,0.71,103
+DESI minus Sloan,D4000>1.8 star speed 70-200,12.20,0.99,105
+MaNGA minus Sloan,D4000>1.8 star speed 200-400,16.43,1.82,25
+MaNGA minus DESI,D4000>1.8 star speed 200-400,5.80,2.69,27
+DESI minus Sloan,D4000>1.8 star speed 200-400,13.81,2.22,25
+km/s per 100 km/s of star speed,DESI minus Sloan,-1.10,1.31,3101

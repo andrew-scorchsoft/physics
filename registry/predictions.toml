@@ -52,3 +52,35 @@ rivals = "Mostly KNOWN. Schertler and co-authors proposed in 2000 that a lighter
 status = "waiting"
 date = "2026-12-26"
 by = "wave 1 predictions agent, repaired by a separate sceptic"
+
+[[prediction]]
+id = "P04"
+title = "If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts"
+expect = "Comparing listed distances with motions predicted from a map of galaxies (2M++) gives a slope of -0.73 +/- 0.19 for Sloan galaxies. A correct catalogue would give about +0.73. The 6dF control should give +0.86 +/- 0.22."
+because = "A02: the listed distances follow their source ratio with the wrong sign. This assumes the published match between the same Sloan galaxies and the motion map holds."
+where = "The 2M++ motion map in the public pvhub package."
+fails_if = "The Sloan slope falls outside -1.10 to -0.36, or is under three of its own errors below zero."
+rivals = "Any other fault that flips or scrambles the Sloan distances. A correct catalogue expects the opposite sign."
+status = "failed"
+outcome = "Failed as written. The slope was -0.35 +/- 0.15: negative, but too small and too uncertain. The control was weak too, at +0.32 +/- 0.13. A correct catalogue should have given a clearly positive slope, so this doesn't clear it either. A referee's own code gave -0.38 +/- 0.17. The prediction was saved before the test but not pushed first, so the order rests on file dates."
+from = ["A02"]
+date = "2026-12-26"
+by = "data search matching agent"
+tested_on = "2026-12-26"
+tested_by = "a separate testing agent"
+
+[[prediction]]
+id = "P05"
+title = "If older Sloan redshifts read low for old galaxies, DESI should show the same gap"
+expect = "DESI minus older Sloan redshifts, old galaxies minus young ones, is +15.1 +/- 5 km/s. It should also grow with the speed of the stars."
+because = "A03: MaNGA shows a gap of about 15 km/s. If the fault is in the older Sloan redshifts, any other good survey should show it."
+where = "DESI Data Release 1 redshifts for galaxies that also have older Sloan spectra."
+fails_if = "The gap is outside +10 to +20 km/s, or under five of its own errors above zero."
+rivals = "Any fault in the older Sloan redshifts that follows stellar age. The prediction doesn't pick out the cause."
+status = "passed"
+outcome = "Passed, but only just on size: +11.1 +/- 0.7 km/s. A referee's own code gave +10.3 +/- 0.7. The second part failed, because the gap didn't grow with star speed. The older Sloan redshifts are in both comparisons, so this isn't a fully independent test. The prediction was saved before the test but not pushed first, so the order rests on file dates."
+from = ["A03"]
+date = "2026-12-26"
+by = "data search matching agent"
+tested_on = "2026-12-26"
+tested_by = "a separate testing agent"

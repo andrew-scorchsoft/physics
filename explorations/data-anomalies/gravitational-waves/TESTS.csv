@@ -1,0 +1,48 @@
+id,question,statistic,expected,seen,p,how,n,first_pass_p,note
+S01,More events in the north or south?,mean sin(declination),0.006361,0.02857,0.4661,event-to-event scatter against simulated detections,168,0.2917,
+S02,More events near the celestial poles or equator?,mean sin^2(declination),0.3557,0.3614,0.6757,event-to-event scatter against simulated detections,168,0.6991,
+S03,Do events avoid or favour the plane of our Galaxy?,mean |sin(galactic latitude)|,0.4928,0.4839,0.6027,event-to-event scatter against simulated detections,168,0.758,
+S04,Do events favour the plane of the Solar System?,mean |sin(ecliptic latitude)|,0.518,0.5095,0.5899,event-to-event scatter against simulated detections,168,0.6452,
+S05,More events along our motion through the cosmic background?,mean cosine to CMB dipole,0.0001999,-0.0298,0.3564,event-to-event scatter against simulated detections,168,0.3667,
+S06,Is one side of the sky (in right ascension) busier?,length of mean equatorial direction,0.03851,0.03987,0.4228,"events held fixed to the Earth, clock times redrawn from simulated detections",168,0.4643,
+S08,Do events clump together on the sky?,sum of cubed cosines between average positions,6.602,-2.636,0.8055,"events held fixed to the Earth, clock times redrawn from simulated detections",168,0.7781,
+S09,Are heavy pairs on one side of the sky?,length of dipole (property times direction),0.02629,0.01572,0.8206,shuffled between events of the same run and similar loudness,168,0.8206,
+S10,Are spins different on one side of the sky?,length of dipole (property times direction),0.004041,0.002426,0.8376,shuffled between events of the same run and similar loudness,168,0.8446,
+O01,Right number of face-on and edge-on orbits?,mean |cos(viewing angle)|,0.7567,0.7544,0.7605,event-to-event scatter against simulated detections,168,0.7558,
+O02,Do orbits turn clockwise as often as anticlockwise?,mean sign of cos(viewing angle),0,-0.01951,0.5479,event-to-event scatter against simulated detections,168,0.5438,
+O03,Does the turning sense differ between north and south?,mean sign(cos angle) x sin(declination),0,0.01165,0.5712,event-to-event scatter against simulated detections,168,0.5676,
+O04,Is there a direction towards which orbits turn one way?,dipole of turning sense in right ascension,0.02514,0.04239,0.1074,turning sense flipped at random,168,0.1074,
+O05,Are orbits tilted a preferred way on the sky (1)?,mean cos(4 x polarisation angle),-0.00528,-0.005996,0.9243,event scatter against a two-detector simulation,168,0.9103,
+O07,Do the spin axes of all the pairs point the same way in space?,length of mean spin-axis vector (line-of-sight part),0.02496,0.03423,0.1829,axis reversed at random,168,0.0004998,"First version was wrong: it used the part of the axis lying on the sky, which is only known up to a reversal"
+T01,Do events favour a time of day?,Kuiper distance,0.09635,0.1362,0.0599,compared with times of simulated detections in the same run,163,0.03161,
+T02,Do events favour a time of the star clock?,Kuiper distance,0.09694,0.09598,0.4842,compared with times of simulated detections in the same run,163,0.4276,
+T03,Do events favour a day of the week?,Kuiper distance,0.09572,0.1299,0.06156,compared with times of simulated detections in the same run,163,0.2546,
+T04,Do events follow the Moon?,Kuiper distance,0.09621,0.08529,0.6606,compared with times of simulated detections in the same run,163,0.8935,
+T05,Do events follow the seasons?,Kuiper distance,0.09245,0.1149,0.1364,compared with times of simulated detections in the same run,163,0.228,
+T06,Do events come in quick bursts?,number of gaps under six hours,9.762,7,0.4515,compared with times of simulated detections in the same run,163,0.001998,"First version used simulated detections with clumpy dates, a fault in our download, now fixed"
+T09,Are neighbours in time alike in mass?,mean difference between consecutive events,0.8341,0.8292,0.9005,order shuffled within each run,168,0.8986,
+T10,Are neighbours in time alike in spin?,mean difference between consecutive events,0.08508,0.08229,0.3768,order shuffled within each run,168,0.3818,
+T11,Do masses drift with date?,rank trend within runs,0.04191,0.5905,0.6307,order shuffled within each run,168,0.6187,
+D01,Do the two LIGO sites match the predicted signal equally well?,"mean (H residual - L residual), signal-to-noise units",0,-0.08385,0.5512,event-to-event scatter,73,0.5518,
+D02,Is the signal phase shifted at Hanford relative to Livingston?,mean out-of-phase part (H - L),0,0.009262,0.8928,event-to-event scatter,73,0.8855,
+D03,Is the signal phase shifted at Virgo?,"mean out-of-phase part, signal-to-noise units",0,-0.01202,0.7047,event-to-event scatter,76,2.927e-08,"First version compared sizes, which noise always pushes up. Replaced by the out-of-phase part"
+D04,Does the disagreement between sites follow the time of day?,daily harmonic of (H - L) residual,0.1204,0.08456,0.6742,residuals shuffled,73,0.6692,
+D05,Is the split of signal between sites more uneven than expected?,spread of log(H/L) signal strength,0.2683,0.2322,0.1179,simulated detections in the same run,140,0.1419,
+D06,Do the events pull the amplitude calibration away from its measured value?,"largest average pull over 20 points, in sigma (L1_amplitude_6)",2.202,2.419,0.2819,sign of each event flipped,112,0.0004998,"First version assumed the calibration starts at zero. It starts at a measured value, now fetched for each event"
+P01,Right number of very loud events?,mean log(loudness/12) above 12,0.3692,0.3688,0.9016,simulated detections in the same run,45,0.9672,
+P02,Do masses repeat at a fixed ratio?,strongest periodicity in ln(chirp mass) (ratio 1.84),3.773,28.42,0.000999,drawn from a smoothed version of the same masses,168,0.000999,
+P03,"Do final pitches avoid the mains-power hum (60, 120, 180 Hz)?","events within 6% of a line, average per line",7.967,8.667,0.7353,simulated detections in the same run,168,0.6513,
+P04,Is spin linked to how unequal the pair is?,rank correlation of aligned spin and mass ratio,0.0001706,-0.003133,0.9645,shuffled between events of the same run and similar mass,168,0.9985,
+P05,Is spin linked to distance?,rank correlation of aligned spin and redshift,0.1186,0.2591,0.09095,simulated detections with measurement errors added,168,0.0009995,"First version shuffled events, which ignores selection and linked measurement errors"
+P06,Is the size of the spin (either way) linked to distance?,rank correlation of |spin offset| and redshift,-0.0003496,0.02313,0.7676,shuffled between events of the same run and similar mass,168,0.7456,
+P07,Is spin linked to viewing angle?,rank correlation of aligned spin and |cos angle|,0.001516,0.1373,0.1039,shuffled between events of the same run and similar mass,168,0.06597,
+P09,Is wobble (precession) linked to turning sense?,rank correlation of chi_p and turning sense,-0.001423,-0.08245,0.3188,shuffled between events of the same run and similar mass,168,0.3038,
+P11,Do the two spins favour an angle to each other?,length of mean angle vector,0.006286,0.01049,0.1119,angles rotated at random (flat prior),168,0.1159,
+P12,Do spins favour one part of their wobble?,length of mean angle vector,0.009888,0.01582,0.1264,angles rotated at random (flat prior),168,0.1389,
+X1,Is the repeat still there with plain released masses?,strongest periodicity in ln(chirp mass) (ratio 1.88),,16.26,0.000999,smoothed redraws of the same masses,168,,
+X2,Do masses sit on rungs a factor 1.84 apart?,"mean cosine, first rung 8.0",0.059,0.305,0.00005,smoothed redraws of the same masses,168,,Locked as L1. Hidden half p = 0.0046
+X3,"Do masses sit on the published ladder (7.5, factor 1.9)?",mean cosine,0.060,0.294,0.0002,smoothed redraws of the same masses,168,,
+X4,Is there a third peak near 14 Suns?,events in 12.8 to 16.5 out of 9.8 to 21.5,at most 0.32,15 of 34,0.101,binomial against flank density,34,,Locked in L3. Hidden half p = 0.745
+X5,Is there a fourth peak near 46 Suns?,events in 40 to 52 out of 33.5 to 60,at most 0.45,17 of 30,0.136,binomial against flank density,30,,Locked in L3. Hidden half p = 0.971
+X6,Are the half-way points empty?,"events near 10.2, 19.4 and 37.0",44.3,25,0.0001,smoothed redraws of the same masses,168,,Locked as L2. Hidden half p = 0.068
+X7,More events at weekends?,share on Saturday or Sunday (UTC),0.326,0.399,0.028,simulated detections in the same run,163,,Locked as L4. Hidden half p = 0.34

@@ -1,0 +1,36 @@
+data,test,trials,share_with_p_below_0.05,median_p
+scrambled,P02,60,0.067,0.633
+scrambled,S01,60,0.05,0.561
+scrambled,S02,60,0.033,0.497
+scrambled,S03,60,0.0,0.615
+scrambled,S04,60,0.05,0.492
+scrambled,S05,60,0.017,0.539
+scrambled,S06,60,0.05,0.505
+scrambled,S08,60,0.05,0.492
+scrambled,S09,60,0.067,0.575
+scrambled,S10,60,0.033,0.56
+scrambled,O01,60,0.05,0.451
+scrambled,O02,60,0.1,0.442
+scrambled,O03,60,0.05,0.469
+scrambled,O04,60,0.033,0.435
+scrambled,T01,60,0.05,0.472
+scrambled,T02,60,0.017,0.497
+scrambled,T03,60,0.05,0.488
+scrambled,T04,60,0.067,0.5
+scrambled,T05,60,0.017,0.474
+scrambled,T06,60,0.1,0.521
+scrambled,T09,60,0.017,0.478
+scrambled,T10,60,0.033,0.488
+scrambled,T11,60,0.05,0.561
+scrambled,P01,60,0.05,0.458
+scrambled,P03,60,0.0,0.684
+scrambled,P04,60,0.033,0.452
+scrambled,P05,60,0.017,0.595
+scrambled,P06,60,0.083,0.515
+scrambled,P07,60,0.067,0.412
+one side of the sky 60% busier than the other,S06,20,0.9,0.008
+65% of orbits anticlockwise,O02,20,0.95,0.0
+events twice as likely in one half of the day,T01,20,1.0,0.004
+northern events 1.5 times as likely,S01,20,0.65,0.037
+spin shifts by 0.05 for each doubling of distance,P05,20,1.0,0.007
+a third of masses stacked at a repeating ratio of 1.9,P02,20,1.0,0.003

@@ -10,7 +10,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | In progress |
 | [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
-| [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
+| [data-anomalies](data-anomalies) | Patterns in public data that don't fit | Done. No new physics, but two likely faults in widely used galaxy data |
 
 ## Start a new one
 

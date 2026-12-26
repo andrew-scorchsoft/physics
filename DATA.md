@@ -96,6 +96,17 @@ Version numbers and commits are in [registry/data.toml](registry/data.toml).
 - **Mass and radius of PSR J0740+6620:** Salmi et al. 2024, arXiv:2406.14466. Used in [gravity/gravity-08](papers/gravity/gravity-08).
 - **CAPD::DynSys:** Kapela, Mrozek, Wilczak & Zgliczyński 2021, arXiv:2010.07097. Used in [gravity/gravity-08/rebuild](papers/gravity/gravity-08/rebuild).
 
+## Sources listed elsewhere
+
+We used these for one search and stored only small results. Each list says who made the data and how to cite it.
+
+- [data-anomalies/expansion](explorations/data-anomalies/expansion/SOURCES.md)
+- [data-anomalies/galaxies](explorations/data-anomalies/galaxies/SOURCES.md)
+- [data-anomalies/gravitational-waves](explorations/data-anomalies/gravitational-waves/SOURCES.md)
+- [data-anomalies/high-energy-sky](explorations/data-anomalies/high-energy-sky/SOURCES.md)
+- [data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers/SOURCES.md)
+- [data-anomalies/pulsars-and-microwave-sky](explorations/data-anomalies/pulsars-and-microwave-sky/SOURCES.md)
+
 ## Published theory we lean on
 
 Each paper has its own reference list. [CLAIMS.md](CLAIMS.md) lists the published claims we tested.

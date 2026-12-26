@@ -1,5 +1,5 @@
 # Patterns in data that didn't fit when we first saw them. Keep the ones that faded.
-# status: open, weak, ordinary, known or gone.
+# status: open, fault, weak, ordinary, known or gone.
 # Each [[anomaly.match]] links to an idea in registry/ideas/. result: untested, passed, failed or inconclusive.
 # "passed" means the same explanation, with the same numbers, came true in a second, unrelated dataset, tested by a different agent.
 
@@ -14,3 +14,195 @@ earlier = "Dale et al. (2025), arXiv:2502.13846, Table 2. Ours is a separate con
 status = "ordinary"
 date = "2026-12-26"
 notes = "papers/dark-sector/observations/survey/witness"
+
+[[anomaly]]
+id = "A02"
+title = "About 34,000 Sloan galaxy distances in Cosmicflows-4 look reversed"
+status = "fault"
+what = "Galaxies that their source catalogue says are nearer than their redshift suggests are listed as farther away. Listed distance follows the source ratio with a slope of +4.98, where the source's formula gives -5. Southern (6dF) galaxies in the same table give -5.03. For the 45 galaxies in both surveys, the two sources agree with each other but the table enters them with opposite signs."
+data = "Cosmicflows-4 (VizieR J/ApJ/944/94), the Sloan peculiar velocity catalogue (Zenodo 6824749) and 6dF"
+odds = "Doesn't apply to the sign itself, which is a near-exact match across 34,045 rows and was found after the hidden run. Three separate pieces of AI-written code agree. The claim we locked was a smaller, related fault: hidden p = 0.017, or 1 after correcting for all 362 tests."
+ordinary = "This is itself an ordinary cause: probably a bookkeeping slip, not physics. The paper's own printed table shows it too, so VizieR didn't cause it. What counts against us: a test using galaxy motions failed to confirm it (see P04), one published comparison leans the other way, and we haven't seen the original table or asked the authors."
+earlier = "No correction notice found in a short search. The 2023 paper (arXiv:2209.11238) describes this step in words without giving the formula."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A03"
+title = "Older Sloan redshifts read low for galaxies full of old stars"
+status = "fault"
+what = "Catalogue redshifts are about right for young galaxies, but 10 to 15 km/s too low for old ones. The quoted error is about 4 km/s. MaNGA, DESI and radio surveys all show it."
+data = "Sloan main galaxy sample, MaNGA, ALFALFA, HI-MaNGA and DESI Data Release 1"
+odds = "Three locked claims passed on hidden data, at p = 0.01 or less after correcting for all 362 tests. A referee's own code gives +14.8 +/- 0.4 km/s against MaNGA and +10.3 +/- 0.7 against DESI."
+ordinary = "Probably the model spectra in the older Sloan software. That isn't shown. The DESI gap is smaller than the MaNGA one and doesn't grow with star speed as predicted, so one of the newer surveys may have a small fault too."
+earlier = "Partly known. Maddox et al. (arXiv:1305.6154) saw offsets linked to colour and an unexplained 7.3 km/s shift. We didn't find the trend with stellar age measured before, after a short search."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A04"
+title = "Dark Energy Survey supernovae sit west of their host galaxies"
+status = "ordinary"
+what = "Released supernova positions are shifted west of their hosts by 0.13 arcseconds in the middle of the range, and by up to 0.96 for some camera chips."
+data = "Dark Energy Survey 5-year supernova release, with Pan-STARRS as a check"
+odds = "5e-16 on the hidden half, still 2e-13 after correcting for all 362 tests."
+ordinary = "A fault in the released positions. It follows camera chip and season, not the sky. We saw no sign that it affects distances."
+earlier = "The likely cause is published: Kessler et al. 2015 (arXiv:1507.05137, section 3.2.1) used a rough star catalogue at the discovery stage."
+notes = "explorations/data-anomalies/expansion"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A05"
+title = "Repeat measurements of one supernova agree too well in Pantheon+"
+status = "known"
+what = "When two surveys measured the same supernova, the differences are far smaller than the published error table expects."
+data = "Pantheon+ supernova catalogue and its error table"
+odds = "2e-8 on the hidden half, 7e-6 after correcting for all 362 tests."
+ordinary = "The error table seems to leave out motion that both copies share, though the paper's equation 5 includes it."
+earlier = "Posted on skydex.org on 22 December 2026, four days before we looked. We read that post through an automated summary only."
+notes = "explorations/data-anomalies/expansion"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A06"
+title = "Too many extreme outliers among Pantheon+ supernovae"
+status = "known"
+what = "Distance residuals have heavier tails than a bell curve."
+data = "Pantheon+ supernova catalogue"
+odds = "0.0002 on the hidden half, 0.07 after correcting for all 362 tests."
+ordinary = "Uneven error bars between surveys explain about half. The Dark Energy Survey sample doesn't show it."
+earlier = "Dainotti et al. (arXiv:2303.06974) found the heavier tails first."
+notes = "explorations/data-anomalies/expansion"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A07"
+title = "Supernovae that fit the template badly look brighter"
+status = "weak"
+what = "In Pantheon+, a worse light-curve fit goes with a brighter distance residual."
+data = "Pantheon+ and Dark Energy Survey supernovae"
+odds = "0.0035 on the hidden half, but 1 after correcting for all 362 tests."
+ordinary = "It seems to follow how supernovae were chosen: it shows in 243 confirmed by spectrum, and not in 1,279 typed from light curves alone."
+earlier = "Not found as a trend across the whole sample. Scolnic et al. 2022 (arXiv:2112.03863, section 2.2) compared good and bad fits."
+notes = "explorations/data-anomalies/expansion"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A08"
+title = "Wiggles in galaxy rotation curves are weaker than the acceleration rule predicts"
+status = "known"
+what = "Bumps in how fast galaxies rotate are 0.38 as strong as the visible matter predicts, where 1.00 +/- 0.09 is expected."
+data = "SPARC rotation curves"
+odds = "0.001 on the hidden half, which is the smallest our simulations can give. 0.36 after correcting for all 362 tests."
+ordinary = "A smooth dark halo would give about 0.59. Telescope blurring could cover the rest, but we didn't model it. The test is weak: it caught a planted signal only 16% of the time."
+earlier = "Ko et al. 2025 (arXiv:2508.03569) found the same in substance. We read the abstract and searched the rest."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A09"
+title = "Outer stars read bluer than the centre in MaNGA galaxies"
+status = "known"
+what = "The average speed of a galaxy's two outer sides sits about 1.4 km/s below that of its centre, more so in tilted galaxies."
+data = "MaNGA galaxy survey"
+odds = "5e-5 on the hidden half, estimated from the size of the effect. 0.02 after correcting for all 362 tests."
+ordinary = "Most likely the analysis software."
+earlier = "Zhu et al. 2019 (arXiv:1901.05616) found a similar signal and called it likely spurious."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A10"
+title = "Hydrogen-rich neighbours share the same line width"
+status = "weak"
+what = "At a given hydrogen mass, neighbouring galaxies have slightly more similar line widths than chance: 0.049 against 0.004 +/- 0.015."
+data = "ALFALFA hydrogen survey"
+odds = "0.005 on the hidden half, but 1 after correcting for all 362 tests."
+ordinary = "Shared distance errors push the same way."
+earlier = "We didn't do a dedicated search for this one."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A11"
+title = "Star speeds in elliptical galaxies lean towards one side of the sky"
+status = "ordinary"
+what = "At fixed light, size and colour, star speeds differ very slightly between two sides of the sky: 0.0037 in log units, where chance gives 0.0009."
+data = "Sloan main galaxy sample"
+odds = "1e-8 on the hidden half, estimated from the size of the effect. 4e-6 after correcting for all 362 tests."
+ordinary = "It halves and changes direction when colour is left out, which points to small colour errors across the Sloan pictures."
+earlier = "We didn't do a dedicated search for this one."
+notes = "explorations/data-anomalies/galaxies"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A12"
+title = "Black hole pairs bunch up at masses that repeat by a factor of about 1.84"
+status = "known"
+what = "Chirp masses cluster near 8 and 28 Suns, with a gap between, as if on the rungs of a ladder."
+data = "LIGO, Virgo and KAGRA catalogue to GWTC-6.0"
+odds = "0.0046 on the hidden half, but 1 after correcting for all 362 tests."
+ordinary = "Two or three ordinary bumps do as well. A test for extra rungs failed on the hidden half (p = 0.96)."
+earlier = "Tiwari and Fairhurst (arXiv:2011.04502) reported the ladder first."
+notes = "explorations/data-anomalies/gravitational-waves"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A13"
+title = "Auger shower energies depend on where the shower lands"
+status = "gone"
+what = "Cosmic ray showers landing on one side of the array were given slightly higher energies."
+data = "Pierre Auger Observatory open data"
+odds = "0.018 on the hidden half, but 1 after correcting for all 362 tests. Not significant."
+ordinary = "The direction matches the slope of the ground. The extra evidence we had for that vanished once our referee allowed for which telescope site saw each shower."
+earlier = "The array's tilt is known (arXiv:2008.06486)."
+notes = "explorations/data-anomalies/high-energy-sky"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A14"
+title = "Particle resonance results scatter far beyond their error bars"
+status = "known"
+what = "Since 2010, results from partial-wave analyses miss the average of earlier ones by 2.27 times as much as they should."
+data = "Particle Data Group 2026 database"
+odds = "About 1e-4 on the hidden half, estimated from the size of the effect. 0.04 after correcting for all 362 tests."
+ordinary = "The quoted errors leave out the choice of model. The 654 results come from only 18 papers."
+earlier = "Vrana, Dytman and Lee (arXiv:nucl-th/9910012) said the input errors were underrepresented."
+notes = "explorations/data-anomalies/precision-numbers"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A15"
+title = "Guessed nuclear masses beat their stated errors"
+status = "ordinary"
+what = "When nuclei with estimated masses were later measured, the typical miss was smaller than the stated error."
+data = "Atomic Mass Evaluations from 1995 to 2020"
+odds = "0.00015 on the hidden half, 0.05 after correcting for all 362 tests."
+ordinary = "The table-makers are cautious on purpose. A few guesses miss badly, so the stated errors are about right overall."
+earlier = "Partly known: the table-makers' 2003 lecture (arXiv:nucl-ex/0302020, section 4.1) says their guesses mostly agreed with later measurements."
+notes = "explorations/data-anomalies/precision-numbers"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A16"
+title = "New particle results drift away from the earlier average"
+status = "ordinary"
+what = "Since 1990, newly published results disagree slightly more with earlier ones as the years go on."
+data = "Particle Data Group 2026 database"
+odds = "0.0005 on the hidden half, 0.18 after correcting for all 362 tests."
+ordinary = "Mostly bookkeeping. Old results that didn't fit were weeded out more often than recent ones. Putting them back more than halves the drift."
+earlier = "This exact drift not found. Bailey 2017 (arXiv:1612.00778) covers heavy tails in the same data."
+notes = "explorations/data-anomalies/precision-numbers"
+date = "2026-12-26"
+
+[[anomaly]]
+id = "A17"
+title = "Two pulsar teams disagree about the same pulsars"
+status = "known"
+what = "NANOGrav and European distances and sky motions for shared pulsars differ by more than their error bars allow."
+data = "NANOGrav 15-year and European Pulsar Timing Array DR2 tables"
+odds = "0.0007 on the hidden half after our referee allowed for linked errors. 0.25 after correcting for all 362 tests."
+ordinary = "Error bars slightly too small. Rounding in the published European values weakens it further."
+earlier = "Known in kind. Lam et al. (arXiv:2506.03597) explain the biggest gap, for J1455-3330."
+notes = "explorations/data-anomalies/pulsars-and-microwave-sky"
+date = "2026-12-26"

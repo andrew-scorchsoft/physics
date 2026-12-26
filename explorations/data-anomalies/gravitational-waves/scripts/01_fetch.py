@@ -92,10 +92,9 @@ if not os.path.exists(path):
     d = h['events']
     n = len(d)
     off, dt = d.id.get_offset(), d.dtype
-    get = lambda a: np.frombuffer(r._get(off + int(a) * dt.itemsize, off + int(a + 5000) * dt.itemsize), dt)
-    with ThreadPoolExecutor(6) as ex:                      # 1.0 million of 2.58 million rows
-        parts = list(ex.map(get, np.linspace(0, n - 5000, 200).astype(int)))
-    s = np.concatenate(parts)
+    # Rows are in time order. Thin slices (100 rows, under an hour) spread over the whole file keep
+    # the times smooth; our first version used 200 thick slices, which made them clumpy.
+    s = np.frombuffer(r.rows(off, dt.itemsize, np.linspace(0, n - 100, 5000).astype(int), 100), dt)
     np.savez_compressed(path, __n__=n, __total_generated__=h.attrs['total_generated'],
                         __time__=h.attrs['total_analysis_time'], **{c: s[c] for c in s.dtype.names})
     print('injections', n, r.nbytes / 1e6)
