@@ -70,6 +70,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R25](RESULTS.md#r25) If the squared speed of sound in a star never passes 1/3 of light's, a stable star has GM/Rc² below 0.270734, and no smaller limit works. | [C14](CLAIMS.md#c14) | None |
 | [R26](RESULTS.md#r26) For any sound speed cap between 1/3 and 1, the limit on a stable star's compactness is pinned down to within 0.0072. | [C02](CLAIMS.md#c02), [C14](CLAIMS.md#c14) | None |
 | [R28](RESULTS.md#r28) The most compact stable star turns into the critical gas cloud of star formation as its speed of sound falls. | None | [D11](DIRECTIONS.md#d11) |
+| [R59](RESULTS.md#r59) For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | [C15](CLAIMS.md#c15) | None |
 
 ## The thread running through it
 

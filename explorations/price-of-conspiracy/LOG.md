@@ -11,3 +11,5 @@ All entries 26 December 2026.
 7. **Blind check.** An agent given only the questions got the same three answers, with a different game for the hard step. See BLIND.md.
 8. **Referee.** A separate agent tried to break the proof and couldn't. It found seven things to fix, and we accepted all of them. The main ones: Theorem E's closing sentence forgot "if outcomes are local" and used a p-value read afterwards as if it were fixed in advance (103 bits should be 88), and the corollary read as stronger than the proof. The rewritten Theorem E part 2 follows the referee's own repair, so only its proposer and the author have checked it.
 9. **Experiments.** An agent opened each Bell paper and copied its p-value. See results/bell_tests.csv.
+10. **Literature.** The identity and the ceiling turned out to be published (2014 and 2015), so they're marked KNOWN. The many-copy limit answers a question from 2003, and no earlier answer turned up.
+11. **Scope corrected.** Hall and Branciard's paper showed that "superdeterminism" has stricter meanings that cost more. Our ceilings cover only the loosest kind. Logged as T11-103.

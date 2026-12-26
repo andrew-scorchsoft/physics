@@ -455,3 +455,30 @@ exploration = "explorations/fat-graviton"
 status = "false"
 claim = "The 2020 data limit the fat graviton to 0.033 mm."
 why = "We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source."
+
+[[result]]
+id = "R59"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "again"
+claim = "For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test."
+why = "The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route."
+weak = "The size needed is enormous. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more."
+
+[[result]]
+id = "R60"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1))."
+why = "It changes the noise in the Khot-Vishnoi game to the sign of a random sum. A referee redid every step and looked for ways to cheat."
+weak = "The proved bounds only say something for d above roughly 2 to the power of hundreds, so no computer has tested them there."
+
+[[result]]
+id = "R61"
+exploration = "explorations/price-of-conspiracy"
+status = "proved"
+checked = "read"
+claim = "If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more."
+why = "A valid p-value turns into a minimum number of bits by a short change-of-measure argument. A referee corrected our first version, which gave too many."
+weak = "It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions."

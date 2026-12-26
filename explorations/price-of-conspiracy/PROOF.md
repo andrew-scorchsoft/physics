@@ -1,17 +1,19 @@
 # Proofs
 
-Written by AI on 26 December 2026. **No specialist has read any of it.** See README.md for how it was checked and what was already known. Logs are base 2 and entropies are in bits, unless we write ln.
+Written by AI on 26 December 2026. **No specialist has read any of it.** See README.md for how it was checked and what was already known. **Theorems A and B are KNOWN.** Theorems C and D are ours as far as we can tell, and E we haven't found stated. Logs are base 2 and entropies are in bits, unless we write ln.
 
 ## 0. Setting
 
 Two parties get settings x, y with distribution μ(x,y) and give outcomes a, b with probabilities p(ab|xy). All sets are finite.
 
 - **Local model.** A hidden variable λ, independent of the settings, with p_L(ab|xy) = Σ_λ r(λ) P(a|x,λ) Q(b|y,λ). Call the set of these correlations LOC.
-- **Conspiratorial model.** The same, except that λ may depend on the settings: p(ab|xy) = Σ_λ q(λ|xy) P(a|x,λ) Q(b|y,λ). This covers superdeterminism, retrocausal models, and anything else where outcomes stay local but "statistical independence" fails. The cause of the dependence doesn't matter here.
+- **Conspiratorial model.** The same, except that λ may depend on the settings: p(ab|xy) = Σ_λ q(λ|xy) P(a|x,λ) Q(b|y,λ). The joint distribution of λ and the settings is unrestricted, which is formally the same as letting the settings influence λ. Hall and Branciard call that "retrocausal". Stricter kinds of conspiracy cost at least as much and sometimes more. For CHSH at the quantum maximum they find 0.046 bits when unrestricted, 0.080 for ordinary common causes, and 2 bits if λ fixes the settings outright, which is what they call superdeterministic. **So every lower bound here applies to all of them, and every upper bound only to the unrestricted kind.**
 - **Conspiracy cost.** C_μ(p) = the least mutual information I(λ;XY) of any conspiratorial model that gives p exactly at every setting with μ(xy) > 0. Settings that never occur don't count.
 - **Bell evidence.** E_μ(p) = min over p_L in LOC of Σ μ(xy) D(p(·|xy) ‖ p_L(·|xy)). Van Dam, Gill and Grunwald call this the statistical strength of the test. It's the average evidence per run, in bits, against the best local model.
 
-## 1. Theorem A: the conspiracy costs exactly what the evidence is worth
+## 1. Theorem A: the conspiracy costs exactly what the evidence is worth (KNOWN)
+
+This is Theorem 1 in Appendix B of Grudka and others, "Quantifying Contextuality" ([1209.3745](https://arxiv.org/abs/1209.3745), PRL 2014), in other words. They prove it for contextuality at any fixed distribution of settings, and Bell tests are a special case. They don't mention conspiracies about settings. We found the proof below before we found theirs.
 
 **Theorem A.** *C_μ(p) = E_μ(p), for every p and μ.*
 
@@ -27,9 +29,12 @@ Group the λ by the outcome they give at (x,y). Each group has total weight p_L(
 1. Nothing used two parties. Swap LOC for any set of correlations made by mixing a fixed list of allowed responses, such as many-party local models or noncontextual ones, and the same proof works.
 2. The second half says how a cheapest conspiracy works. Take the local model that fits best, then lean on the hidden values that happen to give the right answers.
 
-## 2. Theorem B: no conspiracy costs more than the entanglement
+## 2. Theorem B: no conspiracy costs more than the entanglement (KNOWN)
+
+Horodecki and Murta prove more than this ([1407.6999](https://arxiv.org/abs/1407.6999), Theorem 3), for many copies and with preparation allowed first.
 
 **Theorem B.** *If p comes from local measurements on a state ρ, then C_μ(p) ≤ E_R(ρ), the relative entropy of entanglement. For a pure state that is the entanglement entropy S.*
+
 
 **Proof.** Let σ be a separable state. The same measurements on σ give a local p_L. For each (x,y), D(p‖p_L) ≤ D(ρ‖σ), because measuring is a channel. Average over μ, minimise over σ, and use Theorem A. For pure states E_R = S (Vedral and Plenio, 1998). ∎
 

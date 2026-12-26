@@ -22,6 +22,7 @@ Science moves when people check each other's work. This page records published c
 | [C12](#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
 | [C14](#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
+| [C15](#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
 
 ## Details
 
@@ -194,3 +195,16 @@ Science moves when people check each other's work. This page records published c
 - **Earlier work:** [Yukie Maeda](https://doi.org/10.5281/zenodo.25156723) posted the light-speed case before us. [Enrique Cabrera Iglesias](https://doi.org/10.5281/zenodo.24958313) proved a weaker limit of 0.3 for the 1/3 cap without needing stability.
 - **Evidence:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26)
 - **What would change our mind:** A stable star above any value in the G08 table.
+
+<a id="c15"></a>
+### C15 · The mismatch between entanglement and Bell tests might vanish when many pairs are measured together
+
+👍 Supported, based on a written proof
+
+- **Source:** [Van Dam, Gill and Grunwald (2003)](https://arxiv.org/abs/quant-ph/0307125), Section VI
+- **What they say:** Less entangled states can give stronger Bell tests. The authors call it 'one possibility' that this disappears with joint measurements on several pairs, and define the many-copy limit without giving its value.
+- **What we found:** For pure states it does disappear. The many-copy limit is exactly the entanglement entropy.
+- **In fairness:** They raised it as a possibility, not a claim. The mismatch for single pairs is real and still stands.
+- **Earlier work:** [Horodecki and Murta](https://arxiv.org/abs/1407.6999) already proved that the limit can't be higher.
+- **Evidence:** [R59](RESULTS.md#r59)
+- **What would change our mind:** A mistake in the game behind R60, or a classical strategy that beats its bound.

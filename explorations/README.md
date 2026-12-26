@@ -14,7 +14,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
 | [one-force](one-force) | Whether gravity depends on size or packing, or comes in two kinds | Done. One small window is still open |
 | [fat-graviton](fat-graviton) | How big a graviton could be, from the sharpest short-range test | Done. The limit barely moved |
-| [price-of-conspiracy](price-of-conspiracy) | What a superdeterministic escape from Bell tests costs, in bits | In progress |
+| [price-of-conspiracy](price-of-conspiracy) | What it costs to fake a Bell test with hidden variables that know the settings | Done. One theorem that answers a 2003 question, refereed by AI |
 | [geometric-unity](geometric-unity) | Two quick checks on matter living on the space of all metrics | Two questions logged |
 
 ## Start a new one

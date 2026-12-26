@@ -79,6 +79,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R53](#r53) | Averaging density over a ball just wider than Saturn's orbit makes refracted gravity safe in the Solar System. | ❌ False |  | [notes](explorations/one-force) |
 | [R54](#r54) | In the 2020 University of Washington data, a fat graviton with the usual formula must be smaller than about 0.095 mm. Ordinary gravity fits best. | 🔢 Numerical |  | [notes](explorations/fat-graviton) |
 | [R55](#r55) | The 2020 data limit the fat graviton to 0.033 mm. | ❌ False |  | [notes](explorations/fat-graviton) |
+| [R59](#r59) | For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test. | ✅ Proved | ✍️ Worked out again | [notes](explorations/price-of-conspiracy) |
+| [R60](#r60) | There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1)). | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
+| [R61](#r61) | If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more. | ✅ Proved | 👀 Read only | [notes](explorations/price-of-conspiracy) |
 
 ## Details
 
@@ -603,3 +606,34 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** We miscopied the force formula, with the cube in the wrong place. A referee caught it by going back to the paper's source.
 - **Source:** [notes](explorations/fat-graviton)
+
+<a id="r59"></a>
+### R59 · ✅ Proved
+
+**For many copies of a pure entangled state measured together, the most evidence per copy that any Bell test can give against local hidden variables is exactly the entanglement entropy. That's also the least that hidden variables must know about the settings, per copy, to fake the best test.**
+
+- **Why:** The ceiling was known. We prove that it's reached, using the game in R60. An agent told only the question, with a hint about which games to try, found the same limit by another route.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The size needed is enormous. It covers pure states, and conspiracies linked to the settings in any way at all. Stricter kinds can cost more.
+- **Used in:** [C15](CLAIMS.md#c15)
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r60"></a>
+### R60 · ✅ Proved
+
+**There's a game on pairs of d-level entangled particles that quantum players win with chance tending to 1, while classical players win with chance at most d^(-1+o(1)).**
+
+- **Why:** It changes the noise in the Khot-Vishnoi game to the sign of a random sum. A referee redid every step and looked for ways to cheat.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proved bounds only say something for d above roughly 2 to the power of hundreds, so no computer has tested them there.
+- **Source:** [notes](explorations/price-of-conspiracy)
+
+<a id="r61"></a>
+### R61 · ✅ Proved
+
+**If outcomes are local, the 2018 quasar Bell test means that hidden variables held at least 43 bits about its settings, except for a 1 in 1,000 chance, and had to be linked to them 7.78 billion years ago or more.**
+
+- **Why:** A valid p-value turns into a minimum number of bits by a short change-of-measure argument. A referee corrected our first version, which gave too many.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It relies on the published p-value, which assumes that the photons caught were a fair sample. We only searched lightly for earlier versions.
+- **Source:** [notes](explorations/price-of-conspiracy)

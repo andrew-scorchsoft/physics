@@ -15,6 +15,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 - **There's a limit to how compact a stable star can be, and slower sound lowers it.** We have a computer-assisted proof for ordinary stars and ordinary gravity. The number was already known, but we haven't found an earlier proof for slower sound. [Read G08](papers/gravity/gravity-08/how-compact-can-a-star-be-if-sound-is-slow.pdf)
 - **Two measurements can limit the size of a horizon.** This partly answers a question from a 2026 preprint. [Read G06B](papers/gravity/gravity-06/two-shear-readings-and-the-horizon-area.pdf)
 - **The heaviest star isn't always the most compact.** We confirmed that some models break a recent conjecture. Others [found examples first](CLAIMS.md#c01).
+- **Entanglement sets the exact price of faking a Bell test.** Measure many pairs of a pure state together, and the evidence against hidden variables tops out at the entanglement entropy. This answers a question asked in 2003, but only AI has checked the proof. [Read the notes](explorations/price-of-conspiracy)
 - **We haven't found any evidence that entanglement causes dark matter or dark energy.** Our model survives only by looking almost identical to standard cosmology. [Read v12](papers/dark-sector/v12/entanglement-disequilibrium-dark-sector-v12.pdf)
 
 ## Find your way around
@@ -75,6 +76,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | [C12](CLAIMS.md#c12) | DESI's matter density from galaxy distances | DESI Collaboration (2025) | 🔁 Reproduced |
 | [C13](CLAIMS.md#c13) | An exact butterfly velocity formula that survives scalar hair | Feng and Lü (2017) | ⚠️ Disputed |
 | [C14](CLAIMS.md#c14) | The stiffest matter makes the most compact star, for any cap on the speed of sound | Urbano and Veermäe (2018) | 🧩 Partly answered |
+| [C15](CLAIMS.md#c15) | The mismatch between entanglement and Bell tests might vanish when many pairs are measured together | Van Dam, Gill and Grunwald (2003) | 👍 Supported |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.
