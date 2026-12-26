@@ -273,7 +273,7 @@ Every main claim we've made, including the ones that turned out to be wrong.
 **The heaviest star made from a given type of matter isn't always the most compact one.**
 
 - **Why:** 15 of 72 simple models, plus one realistic model: 2.02 suns at 13.0 km, against 1.94 suns at 10.5 km.
-- **Weak point:** Needs a strong phase transition. Only 1 of 1,860 random realistic models did it. Someone else posted a counterexample first (see C01).
+- **Weak point:** Needs matter that goes soft in the core and then stiff again. One of 1,860 random models did it, but most of those failed basic mass and radius checks, so that isn't a rate for realistic stars. Someone else posted a counterexample first (see C01).
 - **Used in:** [C01](CLAIMS.md#c01), [D02](DIRECTIONS.md#d02)
 - **Source:** [notes](explorations/star-compactness)
 

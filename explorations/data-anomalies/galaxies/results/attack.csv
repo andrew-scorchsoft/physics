@@ -1,0 +1,46 @@
+claim,check,result
+1-3,"new minus old redshift (km/s), old-star index D4000 1-1.4",-0.3+-0.3 (n=1870)
+1-3,"new minus old redshift (km/s), old-star index D4000 1.4-1.6",+2.5+-0.4 (n=1260)
+1-3,"new minus old redshift (km/s), old-star index D4000 1.6-1.8",+5.2+-0.3 (n=1050)
+1-3,"new minus old redshift (km/s), old-star index D4000 1.8-1.9",+8.5+-0.3 (n=752)
+1-3,"new minus old redshift (km/s), old-star index D4000 1.9-2.1",+14.5+-0.3 (n=1729)
+1-3,"same, galaxies without gas glow, star speed 50-100 km/s",+6.0+-0.4 (n=354)
+1-3,"same, galaxies without gas glow, star speed 100-150 km/s",+9.4+-0.4 (n=505)
+1-3,"same, galaxies without gas glow, star speed 150-200 km/s",+12.4+-0.4 (n=542)
+1-3,"same, galaxies without gas glow, star speed 200-250 km/s",+15.3+-0.4 (n=568)
+1-3,"same, galaxies without gas glow, star speed 250-400 km/s",+21.4+-0.6 (n=341)
+1-3,"same, no gas glow, star speed 150-250, redshift 0.02-0.04",+14.5+-0.6 (n=351)
+1-3,"same, no gas glow, star speed 150-250, redshift 0.04-0.06",+13.2+-0.6 (n=275)
+1-3,"same, no gas glow, star speed 150-250, redshift 0.06-0.08",+13.7+-0.6 (n=268)
+1-3,"same, no gas glow, star speed 150-250, redshift 0.08-0.15",+13.9+-0.7 (n=217)
+1-3,"same, no gas glow, old spectrum taken on days 0-52000",+13.1+-0.6 (n=349)
+1-3,"same, no gas glow, old spectrum taken on days 52000-52700",+12.8+-0.4 (n=653)
+1-3,"same, no gas glow, old spectrum taken on days 52700-53400",+13.1+-0.4 (n=786)
+1-3,"same, no gas glow, old spectrum taken on days 53400-60000",+10.7+-0.4 (n=609)
+1-3,typical quoted error of the old redshift (km/s),3.9
+1-3,"radio referee, young stars, D4000 < 1.4: radio minus old / radio minus new",+0.0+-0.5 (n=809) / +1.9+-0.4 (n=781)
+1-3,"radio referee, middle, 1.4-1.7: radio minus old / radio minus new",+4.9+-1.2 (n=263) / +2.7+-0.8 (n=258)
+1-3,"radio referee, old stars, over 1.7: radio minus old / radio minus new",+13.4+-2.3 (n=65) / +4.1+-1.4 (n=62)
+4,"SDSS galaxies: coefficient of the source ratio in the Cosmicflows-4 modulus, using own redshift (formula says -5)","+4.978, leftover scatter 0.0122 mag (n=34045)"
+4,"SDSS galaxies: coefficient of the source ratio in the Cosmicflows-4 modulus, using group redshift (formula says -5)","+4.970, leftover scatter 0.0195 mag (n=34045)"
+4,"SDSS galaxies: weight on own rather than group redshift (0 = group, 1 = own)",0.93
+4,"6dF galaxies: the same coefficient, using own redshift","-5.027, leftover scatter 0.0313 mag (n=7111)"
+4,"6dF galaxies: the same coefficient, using group redshift","-5.032, leftover scatter 0.0245 mag (n=7111)"
+4,raw SDSS photometry: change of Cosmicflows-4 modulus with log apparent size and log star speed (must be about -5 and +6),+4.98 and -5.41 (n=31711)
+4,"spiral distances against the elliptical distances around them within 20 Mpc, north (SDSS) (should be positive)",slope -0.09 +- 0.05 (n=6241)
+4,"spiral distances against the elliptical distances around them within 20 Mpc, south (6dF) (should be positive)",slope +0.32 +- 0.08 (n=2791)
+5,"wiggle strength, everything","+0.405, simulated +1.000 +- 0.102, p=0.003322, n=100"
+5,dropping the inner 1 disc length,"+0.440, simulated +1.006 +- 0.165, p=0.003322, n=77"
+5,dropping the inner 2 disc lengths,"+0.269, simulated +0.968 +- 0.265, p=0.01329, n=60"
+5,no bulge,"+0.406, simulated +0.998 +- 0.142, p=0.003322, n=71"
+5,with bulge,"+0.409, simulated +0.999 +- 0.133, p=0.003322, n=29"
+5,best data only (Q=1),"+0.361, simulated +1.006 +- 0.124, p=0.003322, n=72"
+5,strength expected if the unseen part is perfectly smooth (a plain dark halo),0.59
+7,line-width leftover for galaxies with 0-0 hydrogen neighbours within 1.5 Mpc,+0.0042 +- 0.0015 dex (n=13085)
+7,line-width leftover for galaxies with 1-2 hydrogen neighbours within 1.5 Mpc,-0.0042 +- 0.0021 dex (n=7966)
+7,line-width leftover for galaxies with 3-7 hydrogen neighbours within 1.5 Mpc,-0.0142 +- 0.0040 dex (n=2414)
+7,line-width leftover for galaxies with 8-19 hydrogen neighbours within 1.5 Mpc,+0.0016 +- 0.0080 dex (n=650)
+7,line-width leftover for galaxies with 20-998 hydrogen neighbours within 1.5 Mpc,+0.0331 +- 0.0129 dex (n=360)
+7,pair correlation away from crowded places (fewer than 8 neighbours),+0.044 +- 0.011 (n=9508)
+8,"dipole with colour used, all data","dipole 0.0048 dex, shuffled 0.0006, toward RA 218 Dec -47, p=0.0004998"
+8,same without using colour,"dipole 0.0024 dex, shuffled 0.0008, toward RA 203 Dec 17, p=0.0009995"

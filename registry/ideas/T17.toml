@@ -2,7 +2,7 @@
 
 [[idea]]
 id = "T17-01"
-status = "active"
+status = "done"
 title = "One spinor of a big unified group can never give three families"
 claim = "Put all left-handed matter in one half-spinor of any SO(p,q) containing Lorentz symmetry times SO(10), SU(5) or the Standard Model group, embedded in any way. The net number of standard families is then 0 or 1, never 3, because the family excess is an equivariant Euler class whose order of vanishing at the identity fixes the internal vector space to be exactly ten-dimensional."
 why = "Would close a whole route to joining gravity, forces and families, including the SO(3,11), SO(1,13) and SO(1,17) models, unless mirror families are removed by strong dynamics."
@@ -15,6 +15,7 @@ scores = [4, 5, 4, 5, 3, 3, 3, 3]
 scorer_notes = ["Euler-class argument checks out and gives a short proof. Fonseca 1504.03695 and Nesti-Percacci 0909.4537 treat only particular groups.", "Order-of-vanishing argument is right: excess of order 5 forces a ten-dimensional internal vector, then unique factorisation gives 0 or 1. Mirrors known in standard cases (0909.4537). All-embeddings version not found.", "Vanishing-order-five argument kills three families. But 0909.4537 counts two families for complex SO(1,13) spinors, so '0 or 1' needs fixing. That paper covers standard embeddings, not all."]
 outcome = "The original wording is false, because counting only spin-1/2 particles SO(7,15) gives 3 families and SO(3,19) gives 5. The corrected claim is proved: if the only unpaired matter is standard families, the group must have exactly 14 dimensions, and one irreducible multiplet holds one or two families, never three."
 prior_check = "Searched on 26 December 2026 for family unification, mirror families, fifth-order indices, gravity unification and E6 with Lorentz. Closest: 2611.24671 has the same argument without gravity, and Nesti and Percacci 0909.4537 list the four groups. We found no earlier version with gravity included."
+no_prediction = "It says that three families in one multiplet need something to deal with the leftovers. It doesn't say what the leftovers are, so it gives nothing to look for."
 
 [[idea]]
 id = "T17-02"

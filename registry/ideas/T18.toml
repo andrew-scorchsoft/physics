@@ -2,7 +2,7 @@
 
 [[idea]]
 id = "T18-01"
-status = "active"
+status = "done"
 title = "Can any three-point measurement prove something is quantum?"
 claim = "For any finite set of observables, all symmetrised correlators up to third order, plus every causal response function up to second order, can be reproduced by a causal classical system driven by noise. So no two- or three-point test, even one using the thermal (KMS) relations, can certify a quantum field, a graviton or a horizon."
 why = "Would sort many proposed quantum gravity signatures in one stroke: those below fourth order can't distinguish quantum from classical randomness."
@@ -15,6 +15,7 @@ scores = [3, 4, 4, 4, 3, 4, 4, 4]
 scorer_notes = ["Bednorz-Belzig covers third moments without responses. Adding causal responses looks new, provable in small discrete cases, and sorts many quantum signature proposals.", "Moment part is published: Bednorz et al. 1308.4239 show up to third order is classically reproducible. Adding causal response is new and probably true. Dichotomic tests such as Leggett-Garg fall outside it.", "Closest 1308.4239 already shows third-order correlators generally can't violate classical bounds. Adding causal responses is the new part and looks provable. KMS and state-dependent contextuality need care."]
 outcome = "A classical system can match every one-, two- and three-reading average and small-push response as closely as you like. It can match exactly only if no zero-spread combination of readings has a nonzero third moment."
 prior_check = "Searched on 26 December 2026 for classical models of response functions, double commutators and Lie-Poisson versions. Closest: 1308.4239 has the third-moment result and an exact model for separated observers, but no responses."
+no_prediction = "It limits what an argument can prove. Every three-reading measurement fits it, so none could prove it wrong."
 
 [[idea]]
 id = "T18-02"

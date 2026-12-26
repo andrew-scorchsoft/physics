@@ -1,6 +1,6 @@
 {"id": "R01", "reason": "The formula it rests on gives zero, so the claim failed before it could predict anything."}
 {"id": "R02", "reason": "A false step in our own algebra. Nothing in nature depends on it."}
-{"id": "R03", "reason": "It shows that expansion measurements can't tell these models from standard cosmology, so it predicts that distances alone will show nothing."}
+{"id": "R03", "reason": "It shows that a made-to-fit model can copy standard expansion exactly for a while, so distance measurements alone can't test it."}
 {"id": "R04", "reason": "Already tested and failed: the examples need a dark force over 100 times the survey ceiling."}
 {"id": "R05", "reason": "Already tested: the benchmark fits worse than standard cosmology, and changing the radius to fix that isn't a prediction."}
 {"id": "R06", "reason": "The model can't match standard cosmology exactly, but it can come so close (0.0008 points) that no survey could tell."}
@@ -22,6 +22,9 @@
 {"id": "R22", "reason": "It compares two kinds of model black brane, neither found in nature."}
 {"id": "T02-02", "reason": "It rules out a string formula in eleven dimensions, at energies no experiment can reach."}
 {"id": "T02-05", "reason": "It shows what a mathematical argument for strings needs. It doesn't say which particles exist."}
+{"id": "T04-01", "reason": "Nothing of ours: it has been known since 2010 that gravity made of healthy particles can't weaken at short range, and the link between lost dimensions and gravity's pull was published in 2012."}
 {"id": "T06-07", "reason": "The mark appears only on black holes carrying almost all the charge they can, and real ones are thought to be nearly neutral."}
+{"id": "T17-01", "reason": "It says that three families in one multiplet need something to deal with the leftovers. It doesn't say what the leftovers are, so it gives nothing to look for."}
 {"id": "T17-28", "reason": "It says that a graviton made at the edge of ordinary matter can't be exactly massless and exactly relativistic, but it gives no size for the effect, so no null result could prove it wrong."}
+{"id": "T18-01", "reason": "It limits what an argument can prove. Every three-reading measurement fits it, so none could prove it wrong."}
 {"id": "T18-25", "reason": "It finds which Higgs models have no lowest energy. None of the extra Higgs particles has been seen, so there's nothing to compare."}

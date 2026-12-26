@@ -8,6 +8,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas | Done, and open to new ideas |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
+| [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
 | [data-anomalies](data-anomalies) | Patterns in public data that nothing explains yet | In progress |
 
 ## Start a new one

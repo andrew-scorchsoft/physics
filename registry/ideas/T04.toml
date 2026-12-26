@@ -2,7 +2,7 @@
 
 [[idea]]
 id = "T04-01"
-status = "active"
+status = "done"
 title = "Positive probability forbids short-distance dimensional reduction, at every scale"
 claim = "If a Lorentz-invariant two-point function has a unit-weight massless pole and a positive spectral density, then the spectral dimension computed from its inverse propagator is at least d at every diffusion scale. So a flow from 4 to 2 needs lost positivity, broken Lorentz invariance or a different definition."
 why = "Would sort asymptotic safety, triangulations and nonlocal causal set models by which principle each gives up to reach dimension 2."
@@ -14,7 +14,8 @@ helps = ["T01", "T03", "T17", "T18"]
 scores = [3, 5, 5, 5, 3, 3, 3, 3]
 scorer_notes = ["Concavity plus integration by parts seems to prove it. 1605.08015 already notes the ultraviolet positivity conflict; scale-by-scale statement not found.", "I could prove it in lines: positivity makes the inverse propagator concave, then integrate by parts. Tension noted in 1605.08015 and 1507.00330, no bound found. Limits: 1810.03132 says dressed propagators evade it.", "I proved it in lines: inverse propagator is concave, so F>=xF', then integrate by parts; 300 random densities gave minimum 4.000. 1605.08015 states only the asymptotic tension. Gauge-dependent graviton densities limit reach."]
 outcome = "Proved for a scalar field or a single scalar form factor: the spectral dimension never drops below the real one, at any scale. It says nothing about the usual gauge-invariant operators or the graviton."
-prior_check = "Searched on 26 December 2026. Neighbouring papers (1005.1509, 1705.05417) have the short-distance or power-law versions. We found no earlier bound at every scale, and the novelty is small."
+prior_check = "Searched on 26 December 2026. Neighbouring papers (1005.1509, 1705.05417) have the short-distance or power-law versions. 1202.3151 already links lost dimensions to the pull of gravity. We found no earlier bound at every scale, and the novelty is small."
+no_prediction = "Nothing of ours: it has been known since 2010 that gravity made of healthy particles can't weaken at short range, and the link between lost dimensions and gravity's pull was published in 2012."
 
 [[idea]]
 id = "T04-02"

@@ -136,7 +136,7 @@ Work gets picked from these four lists, not from the overall ranking. Otherwise 
 
 | Score | Direction | Status |
 | ---: | --- | --- |
-| 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Active |
+| 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Done |
 | 76 | [T02-102 · Is every weakly coupled completion of eleven-dimensional supergravity ruled out, without assuming good behaviour at zero momentum transfer?](explorations/thousand-directions/territories/T02.md#t02-102) | Not started |
 | 70 | [T17-06 · Do unified curvature-squared actions ever land on the ghost-free list?](explorations/thousand-directions/territories/T17.md#t17-06) | Not started |
 | 69 | [T02-34 · Exact certificates that classical de Sitter on group manifolds always has a tachyon](explorations/thousand-directions/territories/T02.md#t02-34) | Not started |
@@ -183,7 +183,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 
 | Rank | Score | Direction | Kind | Status |
 | ---: | ---: | --- | --- | --- |
-| 1 | 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Core bet | Active |
+| 1 | 80 | [T17-01 · One spinor of a big unified group can never give three families](explorations/thousand-directions/territories/T17.md#t17-01) | Core bet | Done |
 | 2 | 79 | [T07-24 · Unification without new particles would predict fractional electric charge](explorations/thousand-directions/territories/T07.md#t07-24) | Quick win | Not started |
 | 3 | 78 | [T05-08 · If gravity conserves total momentum exactly, Newtonian attraction must entangle](explorations/thousand-directions/territories/T05.md#t05-08) | Quick win | Not started |
 | 4 | 77 | [T17-63 · Every anomaly-free particle family is a stack of SO(10) families](explorations/thousand-directions/territories/T17.md#t17-63) | Quick win | Not started |
@@ -1157,7 +1157,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 972 | 45 | [T11-24 · A pocket-sized game that needs infinitely many dimensions](explorations/thousand-directions/territories/T11.md#t11-24) | Core bet | Not started |
 | 973 | 41 | [T10-61 · No local conservation laws, yet perfect conduction](explorations/thousand-directions/territories/T10.md#t10-61) | Core bet | Not started |
 | 974 | 40 | [T02-02 · No eleven-dimensional tree-level string: does five- or six-point factorisation kill it?](explorations/thousand-directions/territories/T02.md#t02-02) | Core bet | Already known |
-| 975 | 40 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](explorations/thousand-directions/territories/T05.md#t05-34) | Core bet | Active |
+| 975 | 40 | [T05-34 · Finite heating, Lorentz symmetry and Newton's force: pick two](explorations/thousand-directions/territories/T05.md#t05-34) | Core bet | Done |
 | 976 | 40 | [T11-05 · Only linear quantum evolution agrees on every slicing of spacetime](explorations/thousand-directions/territories/T11.md#t11-05) | Core bet | Not started |
 | 977 | 40 | [T02-05 · Does half the supersymmetry still force the open string?](explorations/thousand-directions/territories/T02.md#t02-05) | Quick win | Done |
 | 978 | 40 | [T05-01 · Two flat plates shifted sideways can be entangled by unsmeared classical gravity](explorations/thousand-directions/territories/T05.md#t05-01) | Quick win | Already known |
@@ -1171,7 +1171,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 986 | 40 | [T12-27 · The Higgs field may break the derivation of gravity from entanglement](explorations/thousand-directions/territories/T12.md#t12-27) | Quick win | Not started |
 | 987 | 40 | [T02-29 · Does the skew-whiffed squashed seven-sphere hide a marginal operator?](explorations/thousand-directions/territories/T02.md#t02-29) | Quick win | Not started |
 | 988 | 40 | [T03-07 · Settle the six orphan entropy vectors of the six-party problem](explorations/thousand-directions/territories/T03.md#t03-07) | Quick win | Not started |
-| 989 | 40 | [T04-01 · Positive probability forbids short-distance dimensional reduction, at every scale](explorations/thousand-directions/territories/T04.md#t04-01) | Quick win | Active |
+| 989 | 40 | [T04-01 · Positive probability forbids short-distance dimensional reduction, at every scale](explorations/thousand-directions/territories/T04.md#t04-01) | Quick win | Done |
 | 990 | 40 | [T05-101 · Could being watched by gravity be what slows time?](explorations/thousand-directions/territories/T05.md#t05-101) | Quick win | Done |
 | 991 | 40 | [T05-33 · Lorentz-covariant memoryless classical gravity makes empty space glow](explorations/thousand-directions/territories/T05.md#t05-33) | Quick win | Not started |
 | 992 | 40 | [T17-03 · No single multiplet of gravity-plus-forces holds exactly three families](explorations/thousand-directions/territories/T17.md#t17-03) | Quick win | Not started |
@@ -1189,7 +1189,7 @@ Moonshot scores here leave out the cap for low chance of success. The full list 
 | 1004 | 40 | [T12-20 · Soft gravitons are too few to carry a black hole's information](explorations/thousand-directions/territories/T12.md#t12-20) | Quick win | Not started |
 | 1005 | 40 | [T15-42 · If every star has zero scalar charge, what can the extra scalar be?](explorations/thousand-directions/territories/T15.md#t15-42) | Quick win | Not started |
 | 1006 | 40 | [T17-26 · Non-local forces alone don't escape the Weinberg-Witten theorem](explorations/thousand-directions/territories/T17.md#t17-26) | Quick win | Not started |
-| 1007 | 40 | [T18-01 · Can any three-point measurement prove something is quantum?](explorations/thousand-directions/territories/T18.md#t18-01) | Building block | Active |
+| 1007 | 40 | [T18-01 · Can any three-point measurement prove something is quantum?](explorations/thousand-directions/territories/T18.md#t18-01) | Building block | Done |
 | 1008 | 40 | [T18-25 · Which published 'necessary and sufficient' stability rules for Higgs potentials are wrong?](explorations/thousand-directions/territories/T18.md#t18-25) | Building block | Done |
 | 1009 | 40 | [T20-12 · Protecting the axion is a shortest-vector problem from cryptography](explorations/thousand-directions/territories/T20.md#t20-12) | Quick win | Not started |
 | 1010 | 40 | [T02-26 · What finally kills the heterotic AdS7 vacuum on projective three-space?](explorations/thousand-directions/territories/T02.md#t02-26) | Quick win | Not started |

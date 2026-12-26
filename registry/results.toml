@@ -185,7 +185,7 @@ exploration = "explorations/star-compactness"
 status = "numerical"
 claim = "The heaviest star made from a given type of matter isn't always the most compact one."
 why = "15 of 72 simple models, plus one realistic model: 2.02 suns at 13.0 km, against 1.94 suns at 10.5 km."
-weak = "Needs a strong phase transition. Only 1 of 1,860 random realistic models did it. Someone else posted a counterexample first (see C01)."
+weak = "Needs matter that goes soft in the core and then stiff again. One of 1,860 random models did it, but most of those failed basic mass and radius checks, so that isn't a rate for realistic stars. Someone else posted a counterexample first (see C01)."
 
 [[result]]
 id = "R25"

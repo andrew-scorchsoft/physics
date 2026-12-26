@@ -383,7 +383,7 @@ scorer_notes = ["Lorentz-invariant white noise is known to heat the vacuum (Bedi
 
 [[idea]]
 id = "T05-34"
-status = "active"
+status = "done"
 title = "Finite heating, Lorentz symmetry and Newton's force: pick two"
 claim = "No Gaussian classical-quantum theory of a linearised metric can be Lorentz invariant, reproduce Newton's attraction between slow masses, and give a finite heating rate to a free relativistic particle without a preferred frame or a frequency cut-off."
 why = "Moonshot. A no-go of this strength would end relativistic classical gravity as a fundamental theory."
@@ -755,7 +755,6 @@ scored_by = "independent scorer, who didn't see the results"
 notes = "explorations/wave-1/t05-101"
 outcome = "False as written. Watching alone can slow some clocks while scrambling them less than we claimed. The limit does hold for a two-level clock under steady watching, where matching Earth's full slowdown would scramble it in about 10 picoseconds. A weaker limit, averaged over all modes, holds for any number of levels. Clocks with spare levels, or a very fast hidden stop-start, escape it, but nothing explains why gravity would slow every clock alike. Two separate AI referees checked the proofs."
 prior_check = "Searched on 26 December 2026 by the explorer, scorer, referee and settling agent. We found no earlier statement of the two-level limit, the averaged limit or the example with nothing destroyed. The mechanisms are known, including that a watched two-level system runs slow (Goan and Milburn cond-mat/0103005). Textbooks on nuclear magnetic resonance are the likeliest place to find the two-level limit, and weren't checked."
-no_prediction = "The steady-watching version is already ruled out by existing clocks, so it's no longer a prediction. The fast stop-start version does predict something, and that's been proposed as its own idea."
 
 [[idea]]
 id = "T05-102"
