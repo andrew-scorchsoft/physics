@@ -32,7 +32,7 @@ Nobody writes "empty space lights up" until 1 to 4 are passed.
 
 | Job | Told our answer? | Report |
 | --- | --- | --- |
-| Full search | Yes | [PRIOR-WORK.md](PRIOR-WORK.md) |
+| Full search | Yes | [PRIOR-WORK.md](PRIOR-WORK.md). **Partly known.** We found no earlier rate, so test 1 isn't met. It doubts the judge's steep growth can last |
 | Work out the rate from the papers | No | [blind](blind/REPORT.md) |
 | Break it: tests 3 and 4 | Yes | [break](break/REPORT.md) |
 

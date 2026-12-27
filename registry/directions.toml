@@ -1894,4 +1894,4 @@ from = ["R100", "R101", "R166"]
 notes = "explorations/points-glow/README.md"
 spark = "Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run."
 closest = "Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings."
-searched = "27 December 2026, by the judge: citation lists of four papers and text searches of about ten. The full search is under way."
+searched = "27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points."

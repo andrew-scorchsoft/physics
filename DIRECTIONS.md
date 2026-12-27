@@ -860,7 +860,7 @@ On a random, relativistic web of points, no rule conserves energy and momentum. 
 - **What would kill it:** Someone has the rate already. Or it comes from switching on and off, is only a change of description, or happens on a regular lattice too. Thresholds are frozen in the notes.
 - **Grows from:** [R100](RESULTS.md#r100), [R101](RESULTS.md#r101), [R166](RESULTS.md#r166)
 - **What we saw:** Three agents working apart ran into versions of this on 27 December 2026. The judge then ran the published rules on up to 7,000 points, and the rate per volume kept rising. That's one rough run.
-- **Closest published work:** Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings. Searched: 27 December 2026, by the judge: citation lists of four papers and text searches of about ten. The full search is under way.
+- **Closest published work:** Zalel (2607.04980, section 2) says particle production can happen in the interacting theory, but gives no rate. Albertini, Dowker, Nasiri and Zalel (2402.08555) ask for averages of diagrams over many sprinklings. Searched: 27 December 2026, a full search: arXiv, INSPIRE (13 citation lists), Zenodo, GitHub and the web. No earlier rate, bound or scaling found for fields that live on the points.
 - **Working notes:** [explorations/points-glow/README.md](explorations/points-glow/README.md)
 
 <a id="d31"></a>
