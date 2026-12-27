@@ -1,0 +1,147 @@
+\newpage
+\section{The longitudinal form}\label{input}
+We start from the source-free spatial form of G12~\cite[Section 3]{g12}, in the scalar, electric and gravitational order. For real master fields $\Psi=(\psi_1,\psi_2,\psi_3)^{\mathsf T}$ and spatial wave number $K>0$ put
+\[
+ t=Q/\sqrt Z,\quad a=-C_b=t^2/q,\quad m=K^2/q,\quad
+ \Delta=m+bC,\quad D=q\Delta,\qquad S=p^2,\quad \ell=q_b/q .
+\]
+Use the following matrices, writing $L$ for the connection in the derivative square,
+\[
+ L=\begin{pmatrix}
+ b-p_b/p&-bKtp/(2D)&K^2p/(2D)\\
+ -bKtp/(2D)&-t_b/t-bt^2/D&Kt/D\\
+ K^2p/(2D)&Kt/D&Cq/D
+ \end{pmatrix},\qquad
+ T=\begin{pmatrix}1/p&0&0\\0&K/t&0\\0&-btK/D&K^2/D\end{pmatrix}.
+\]
+Let $N$ be symmetric with entries
+\begin{align*}
+ N_{11}&=(bvS)_b-b^2vS-P_b+E,\qquad
+ P=2[(1+s)C+ba],\quad s=b^2 S/4,\\
+ N_{22}&=a,\qquad N_{33}=\Delta,\qquad N_{23}=0,\qquad
+ N_{12}=b(a_b+\ell a),\\
+ N_{13}&=-bS(v-bC+mSv/(4\Delta))/2,\\
+ E&=Sm\left[1-\frac{b^3 S C}{2\Delta}+\frac{b v S_b}{2\Delta}
+          +\frac{S v(b^2m S+2b^2a+2m)}{8\Delta^2}\right].
+\end{align*}
+With time dependence $e^{\nu t_{\rm time}}$, the master equation has potential $T^{\mathsf T}NT-(vL)_b+v L^2$. For $\operatorname{Re}\nu>0$ the ingoing condition gives decay at the horizon. At the boundary the necessary Robin condition is $\Psi_b(0)=-L(0)\Psi(0)$. Integration by parts then gives, for complex modes with the real form extended by adding the two real components,
+\begin{equation}\label{energy}
+ -\nu^2\int_0^h|\Psi|^2\,\frac{\D b}{v}
+ =\int_0^h\left[v|\Psi_b+L\Psi|^2+(T\Psi)^\dagger N(T\Psi)\right]\D b .
+\end{equation}
+This use of the boundary condition is essential. Dropping the boundary term from the undeformed potential by itself would give a different test. Nonnegativity of the right side forces $-\nu^2$ real and nonnegative for any nonzero growing solution, which is impossible.
+
+\subsection{Why a different estimate is needed}
+The earlier pointwise sufficient test included $1-2s-v\max(0,-S_b)/(2C)>0$. For constant $s=\eta$ it reads $1-2\eta-4\eta v/(Cb^3)>0$. At $b/h=\eta$ in the G15 tail, $v/b^3$ is of order $\eta^{-3+\eta}$, so the test fails for small $\eta$. This failure concerns the estimate. It gives no negative trial for~\eqref{energy}.
+
+\newpage
+\section{Two identities for the same energy}\label{identities}
+A dot means $b\,\D/\D b$. Write the integrand on the right of~\eqref{energy} per $\D\log b$ as $\mathcal Q$. Define
+\[
+ A=ba=-\dot C,\quad V=v/b^3,\quad d=\Delta/b,\quad r=m/\Delta,\quad
+ d=\frac C{1-r},\quad 0<r<1 .
+\]
+For the three masters use
+\[
+ y=\psi_1/p,\qquad z=K\psi_2/t,\qquad G=b\psi_3/2,\qquad
+ B=b(T\Psi)_3/2=rG-\frac{A}{2d}z .
+\]
+The change of variables is invertible at every open exterior point for fixed $K>0$. Introduce the three derivative expressions and their weighted sum
+\begin{align*}
+ X&=\dot y+B-rs y,& J&=\dot z+2B-2rs y,& U&=\dot G-B+rs y,\\
+ \mathcal D&=4VsX^2+\frac{VA}{rd}J^2+4VU^2 .
+\end{align*}
+Here $U$ in the derivative square is a trial expression, distinct from the scalar potential of the background. Putting $B$ into the last two expressions accounts for the electric field in both.
+
+\subsection{An identity useful near the horizon}
+The first total derivative gives
+\begin{align}
+ \mathcal Q&=\mathcal Q_o+\dot F_0,\qquad
+ F_0=bv(S+rS^2/4)y^2 ,\label{first}\\
+ \mathcal Q_o&=\mathcal D+4dB^2+8sCy B+
+ (4srd-4s^2Cr-\dot P)y^2
+ +2[\dot A+(s-1)A]yz+A z^2 .\nonumber
+\end{align}
+For a direct check, the scalar derivative in the original square is $p(\dot y+b^2y+B)/b$. Expanding it, the $b^2y$ terms combine with $(bvS)_b-b^2vS$ and the $v$ part of $N_{13}$ to give the first piece of $\dot F_0$. Subtract the second piece, using $\dot v=s v-b^3 C$ and
+\[
+ \dot r=r(1-r)(A/C-1-s).
+\]
+It removes the term with $S_b$ in $E$, supplying the derivative cross term $-8Vs^2 r y\dot y$ needed to complete $X^2$. The other derivative squares are unchanged.
+
+Completing the $B$ square once more gives a useful alternate expression,
+\begin{equation}\label{outer}
+ \mathcal Q_o=\mathcal D+4d(B+sCy/d)^2
+ +(4srd-\dot P-4s^2 C)y^2+2[\dot A+(s-1)A]yz+A z^2 .
+\end{equation}
+At each fixed $K>0$, $F_0$ tends to zero at both endpoints. At zero the fields and $p,t$ are regular with $p(0),t(0)>0$. At the simple horizon $v$ tends to zero and a growing ingoing mode decays.
+
+\newpage
+\section{Controlling rapid background variation}\label{inner}
+Near the boundary, the derivatives of $P$ and $A$ in~\eqref{outer} can have either sign. Set
+\[
+ \beta=\frac r{2-r},\qquad \gamma=\frac{(1+\beta)(1-r)}2,\qquad
+ F_1=2Cs y^2+2A(y^2-yz)-2C\beta G^2 .
+\]
+Then $\mathcal Q_i=\mathcal Q_o+\dot F_1$ has the following form,
+\begin{align}
+ \mathcal Q_i={}&\mathcal D+\mathcal H+
+ [4(Cs+A)y-2Az]X-2AyJ-4C\beta G U,\label{qi}\\
+ \mathcal H={}&4srd(y+\gamma G)^2+C W G^2+
+ A[(z-y-\beta G)^2+(y-\beta G)^2],\nonumber\\
+ W={}&4r^2/(1-r)-4\beta r+2\beta_r r(1-r).\nonumber
+\end{align}
+To see the cancellation, first add the derivative of $2Cs y^2+2A(y^2-yz)$ to~\eqref{first}'s expression for $\mathcal Q_o$. Replace $\dot y,\dot z$ using $X,J$. Besides the derivative squares and their $X,J$ cross terms in~\eqref{qi}, this leaves
+\[
+ 4srd y^2+4Csr yG+4dr^2 G^2-2Ar zG+A(2y^2-2yz+z^2).
+\]
+Now subtract the derivative of $2C\beta G^2$ using $\dot G=U+B-rs y$. The choice $2\beta_r=(1+\beta)^2$ completes the $s$ square. The terms proportional to $A$ become the last two squares in $\mathcal H$ since $\beta(1-r)-r=-\beta$ and $\beta-\beta_r r(1-r)=\beta^2$.
+
+\subsection{An estimate independent of the wave number}
+Suppose on an interval
+\begin{equation}\label{small}
+ A\le C,\qquad \epsilon=\max\left\{\frac{C^2 s}{AV},\frac{A}{sV},\frac C V\right\}\le1/64 .
+\end{equation}
+Since $W=4r^2/[(1-r)(2-r)]+4r(1-r)/(2-r)^2\ge r$, we have
+\[
+ CrG^2\le\mathcal H,\qquad Ay^2\le2\mathcal H,\qquad Az^2\le6\mathcal H .
+\]
+For the last bound write $z=(z-y-\beta G)+(y-\beta G)+2\beta G$ and use $A\beta^2\le Cr$. Minimising in $X,J,U$ loses at most
+\[
+ \frac{[2(Cs+A)y-Az]^2}{4Vs}+\frac{Ard}{V}y^2+\frac{C^2\beta^2}V G^2 .
+\]
+The first term is bounded by $[8C^2 s/(AV)+11 A/(sV)]\mathcal H$ by squaring sums. For the second use $y^2\le2(y+\gamma G)^2+2(1-r)^2G^2$ to obtain $[A/(2sV)+2A/V]\mathcal H$. The last costs at most $(C/V)\mathcal H$. Thus the total loss is at most $(45/2)\epsilon\mathcal H$, and $\mathcal Q_i\ge\mathcal H/2$. In particular there is no need to bound $s$ by a small number in~\eqref{small}.
+
+\newpage
+\section{A sufficient test for every positive momentum}\label{test}
+Choose $0<b_-<b_+<h$. The following conditions depend only on the background.
+\begin{enumerate}
+ \item On $0<b\le b_+$ impose~\eqref{small}.
+ \item On $b_-\le b\le h$ impose
+ \begin{equation}\label{outertest}
+ -\dot P-4s^2 C\ge 3A/4,\qquad |\dot A+(s-1)A|\le9A/16 .
+ \end{equation}
+ \item On the overlap $[b_-,b_+]$ require $Cs\le A$ and $\log(b_+/b_-)\ge64$.
+\end{enumerate}
+The numerical constants are sufficient. We do not optimise the overlap width. From~\eqref{outer} and~\eqref{outertest},
+\[
+ \mathcal Q_o\ge A(y^2+z^2)/4
+\]
+on the second interval. Indeed after subtracting that lower bound the remaining matrix in $(y,z)$ has diagonal entries at least $A/2,3A/4$ and squared off-diagonal at most $81A^2/256<3A^2/8$.
+
+\subsection{The cost of changing between the two identities}
+Let $\chi=1$ up to $b_-$, then decrease linearly in $\log b$ to zero at $b_+$ and stay zero thereafter. Thus $-1/64\le\dot\chi\le0$ almost everywhere. The exact identity is
+\[
+ \mathcal Q=\chi\mathcal Q_i+(1-\chi)\mathcal Q_o+\dot\chi F_1
+                +\frac{\D}{\D\log b}(F_0-\chi F_1).
+\]
+There are no jumps at the corners. The last term integrates to zero since $F_1$ vanishes at the boundary ($s=O(b^2)$, $A=O(b)$ and $G=O(b)$), and $\chi$ vanishes near the horizon.
+
+On the overlap the gravitational part of $\dot\chi F_1$ is favourable. From $Cs\le A$ we obtain
+\[
+ F_1\le 5Ay^2+Az^2\le16\mathcal H .
+\]
+Consequently $\mathcal Q_i+\dot\chi F_1\ge(1/2-16/64)\mathcal H$ there, while $\mathcal Q_o+\dot\chi F_1\ge(1/4-5/64)A(y^2+z^2)$. The convex combination is nonnegative. Outside the overlap the relevant estimate holds without any loss.
+
+\take{\textbf{Conclusion.}\enspace For a background passing these three tests, the right side of~\eqref{energy} is nonnegative at every $K>0$. In particular it excludes growing longitudinal modes in the stated domain. The tests involve neither a lowest positive momentum nor a high-frequency cutoff.}
+
+The derivative and pointwise identities hold for smooth real trials. Summing over real and imaginary parts and taking endpoint limits suffices for the decaying ingoing solutions in~\eqref{energy}. The argument handles $K$ one fixed positive value at a time. We do not exchange the limit $K\to0$ with the radial integral.
