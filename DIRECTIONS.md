@@ -995,11 +995,13 @@ For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a gr
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
 - **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
-- **First step:** Differentiate the resolvent and the ordered isometry in the profile and project onto the angular harmonic before estimating. For the continuous mean the rotation by π/2 also exchanges the two signs of the profile, so start with the second variation there.
-- **What would kill it:** A diverging upper bound is insufficient. Require a nonzero coefficient with a controlled remainder or a wider rigorous stability interval.
+- **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
+- **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
+- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
-- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR5.md for Poisson perturbations and common-noise comparisons.
+- **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
+- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
 
 ## Add a direction
 
