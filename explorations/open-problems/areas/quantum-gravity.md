@@ -265,8 +265,8 @@
 - **The question:** In a simple two-dimensional closed universe that ends in a crunch, what an observer measures grows without limit near the end. Do very small effects from spacetimes with extra handles or wormholes make the answer finite?
 - **In the authors' words:** "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Discussion.
 - **What would settle it:** Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch.
-- **Is it still open?** Searched JT closed universes, crunches and matrix models. 2505.20390 and 2611.03789 study non-perturbative or exact closed-universe states, but no all-orders two-point function near the crunch was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (we're on it)
+- **Is it still open?** 2505.20390 and 2611.03789 study exact closed-universe states, but no all-orders two-point function near the crunch was found. We showed that exact energy statistics can't stop the growth for paths round one loop (R112). What's left is paths that thread through handles in other ways, which the source doesn't fully define. [Our notes](../../dominoes/k10/REPORT.md) Looked on 2026-12-26.
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (ruled out)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2.5. First calculation: evaluate the exact matrix-model two-point function at late times near the crunch. One toy model.
 - **Later papers opened:** [2505.20390](https://arxiv.org/abs/2505.20390), [2611.03789](https://arxiv.org/abs/2611.03789)
 
@@ -381,7 +381,7 @@
 - **In the authors' words:** "determine the precise dimension of the Hilbert space" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Observers in de-Sitter space.
 - **What would settle it:** An exact calculation of the rank of the matrix of state overlaps with the observer included.
 - **Is it still open?** The source 2501.02632 estimates order exp(2 S0) for de Sitter JT gravity and leaves the exact size open. 2511.09624 recovers the area law for de Sitter by counting. No exact rank found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (we're on it)
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (ruled out)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3. Says how finite an expanding universe is, in one toy model. The exact rank needs a non-perturbative definition first.
 - **Later papers opened:** [2501.02632](https://arxiv.org/abs/2501.02632), [2511.09624](https://arxiv.org/abs/2511.09624)
 

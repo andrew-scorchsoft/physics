@@ -14,7 +14,6 @@ What single piece of research would move the most problems at once? [How we work
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
 | [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | We're on it | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. |
-| [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | We're on it | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. |
 | [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
 | [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
 | [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
@@ -28,6 +27,7 @@ What single piece of research would move the most problems at once? [How we work
 | [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
 | [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
 | [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Done | All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md). |
+| [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Ruled out | Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md). |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
 | [K07 · One solver for how curved spaces with a single special direction vibrate](#k07) | Ruled out | Someone else answered its main target, the Page space, in November 2026. What's left is too loosely linked to count. |
 
@@ -102,24 +102,6 @@ In a flat spot during inflation, random kicks decide how long each patch keeps e
 | [Q0629 · Can inflation make many black holes without going on forever somewhere?](../../explorations/open-problems/areas/early-universe.md#q0629) | Settle it | Endless inflation needs a rate of 3 or less, while plenty of black holes only needs a rate below about 36 in the simplest flat spot. A scan of realistic shapes would give an explicit example in the gap or show why none exists. |
 | [Q0630 · How many black holes from inflation hide a baby universe inside?](../../explorations/open-problems/areas/early-universe.md#q0630) | Narrow it | The same decay rate gives the share of patches still inflating long after their neighbours stop, which are the candidates for hidden baby universes. Joining them to Einstein's equations is still needed. |
 | [Q0349 · How many black holes would a bump during inflation really make?](../../explorations/open-problems/areas/early-universe.md#q0349) | Narrow it | With the noise changed for unusual motion energy, the solver gives the true spread of ripples for a bump. The collapse step would still use a standard threshold. |
-
-<a id="k10"></a>
-## K10 · Exact numbers for closed two-dimensional universes with an observer
-
-**Value 0.2 · reach 0.6 · our chance 2 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach.
-
-- **What would change if it worked:** It would show in one solvable model whether quantum gravity softens the end of a universe.
-- **First step:** Write the observer's two-point function (2501.02632, eq. 6.12) in the energy basis, and test whether the winding paths can be written with two energies only.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Best physics question here, but the divergences come partly from very short distances, which random-matrix effects may not touch. Crowded. Worth a two-day feasibility test. Already out there: Searched the text of 2501.02632 (sections 6.1 and 7) and 2612.37835 (no result near the crunch). Abstracts opened: 2505.20390, 2611.03789, 2511.09624, 2608.26253, 2412.14014, 2511.01400.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?](../../explorations/open-problems/areas/quantum-gravity.md#q0064) | Settle it | Replacing the step-by-step sum with the exact two-energy statistics gives the observer's two-point function near the crunch, which is what the source asks for. The long winding paths may need extra care. |
-| [Q0066 · How many quantum states can an observer in an expanding universe access?](../../explorations/open-problems/areas/quantum-gravity.md#q0066) | Narrow it | The same method gives the size of the state space once a rule for the expanding case and an energy window are chosen. The answer depends on that choice. |
 
 <a id="k12"></a>
 ## K12 · Open code to follow round charged black holes from outside to inner edge
@@ -268,6 +250,24 @@ A black hole's entropy can be read from a special solution of some algebraic equ
 | [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
 | [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
 | [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
+
+<a id="k10"></a>
+## K10 · Exact numbers for closed two-dimensional universes with an observer
+
+**Value 0.2 · reach 0.6 · our chance 2 out of 5 · ruled out**
+
+Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md).
+
+Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach.
+
+- **What would change if it worked:** It would show in one solvable model whether quantum gravity softens the end of a universe.
+- **First step:** Write the observer's two-point function (2501.02632, eq. 6.12) in the energy basis, and test whether the winding paths can be written with two energies only.
+- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: Best physics question here, but the divergences come partly from very short distances, which random-matrix effects may not touch. Crowded. Worth a two-day feasibility test. Already out there: Searched the text of 2501.02632 (sections 6.1 and 7) and 2612.37835 (no result near the crunch). Abstracts opened: 2505.20390, 2611.03789, 2511.09624, 2608.26253, 2412.14014, 2511.01400.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0064 · Do tiny quantum gravity effects tame the end of a closed universe?](../../explorations/open-problems/areas/quantum-gravity.md#q0064) | Settle it | Replacing the step-by-step sum with the exact two-energy statistics gives the observer's two-point function near the crunch, which is what the source asks for. The long winding paths may need extra care. |
+| [Q0066 · How many quantum states can an observer in an expanding universe access?](../../explorations/open-problems/areas/quantum-gravity.md#q0066) | Narrow it | The same method gives the size of the state space once a rule for the expanding case and an energy window are chosen. The answer depends on that choice. |
 
 <a id="k14"></a>
 ## K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?

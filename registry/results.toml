@@ -954,3 +954,12 @@ checked = "again"
 claim = "With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer."
 why = "Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers."
 weak = "The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure."
+
+[[result]]
+id = "R112"
+exploration = "explorations/dominoes/k10"
+status = "proved"
+checked = "again"
+claim = "In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop."
+why = "The levels only change how likely each size of universe is, and that weight can't be negative. The growth happens at any fixed size, so nothing cancels it."
+weak = "It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory."

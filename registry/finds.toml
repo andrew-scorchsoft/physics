@@ -814,6 +814,19 @@ paper = "no"
 paper_note = "The effect can't be measured and the general formula is known."
 tell = "Its five authors. Not yet: we haven't seen the journal's own version of the formula."
 
+[[find]]
+id = "N59"
+title = "Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster."
+use = "People studying closed universes in this model can skip this route and look at paths that thread through handles."
+size = "small"
+results = ["R112"]
+closest = "https://arxiv.org/abs/2501.02632 gives the leading formula and asks whether finer corrections help. https://arxiv.org/abs/2602.22153 has similar measurements near a crunch, with no growth law."
+ours = "The growth law, a proof that no spread of levels can cancel it for paths round one loop, and how much faster it gets with exact statistics."
+search = "full"
+searched = "All 102 papers citing the source by title and abstract, the text of 13, arXiv, Zenodo, GitHub and the web on 27 December 2026."
+paper = "no"
+paper_note = "A clear dead end in one toy model. It leaves the source's question open."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."

@@ -81,6 +81,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N58](#n58) | A published hint that squeezed gravitational waves can restore quantum behaviour comes from a slip in one integral. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N59](#n59) | Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster. | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -835,6 +836,19 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** Its five authors. Not yet: we haven't seen the journal's own version of the formula.
 - **The full record:** [R110](RESULTS.md#r110), [R111](RESULTS.md#r111)
 - **The full record:** [C21](CLAIMS.md#c21)
+
+<a id="n59"></a>
+### N59 · Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster.
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** People studying closed universes in this model can skip this route and look at paths that thread through handles.
+- **Closest earlier work:** https://arxiv.org/abs/2501.02632 gives the leading formula and asks whether finer corrections help. https://arxiv.org/abs/2602.22153 has similar measurements near a crunch, with no growth law.
+- **What we add:** The growth law, a proof that no spread of levels can cancel it for paths round one loop, and how much faster it gets with exact statistics.
+- **What we searched:** All 102 papers citing the source by title and abstract, the text of 13, arXiv, Zenodo, GitHub and the web on 27 December 2026.
+- **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
+- **Paper:** A clear dead end in one toy model. It leaves the source's question open.
+- **The full record:** [R112](RESULTS.md#r112)
 
 ## What we left out, and why
 

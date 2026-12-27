@@ -135,6 +135,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R109](#r109) | For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k02) |
 | [R110](#r110) | Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k01) |
 | [R111](#r111) | With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k01) |
+| [R112](#r112) | In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dominoes/k10) |
 
 ## Details
 
@@ -1226,3 +1227,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure.
 - **Source:** [notes](explorations/dominoes/k01)
+
+<a id="r112"></a>
+### R112 · ✅ Proved
+
+**In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop.**
+
+- **Why:** The levels only change how likely each size of universe is, and that weight can't be negative. The growth happens at any fixed size, so nothing cancels it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory.
+- **Source:** [notes](explorations/dominoes/k10)

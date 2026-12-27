@@ -11,7 +11,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 6 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 7 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
@@ -19,7 +19,6 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 0.4 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
 | 0.3 | [How longest chains through random spacetime points vary and spread](explorations/open-problems/DOMINOES.md#k03) | 2 | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. | We're on it |
 | 0.3 | [One number for both runaway inflation and rare black holes in the early universe](explorations/open-problems/DOMINOES.md#k06) | 3 | 4 | It would show whether the recent claim that black hole dark matter from inflation drags in endless inflation is a real obstacle or only a feature of the models tested. | We're on it |
-| 0.2 | [Exact numbers for closed two-dimensional universes with an observer](explorations/open-problems/DOMINOES.md#k10) | 2 | 2 | It would show in one solvable model whether quantum gravity softens the end of a universe. | We're on it |
 | 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs |
 | 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs |
 | 0.1 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. | Up for grabs |
