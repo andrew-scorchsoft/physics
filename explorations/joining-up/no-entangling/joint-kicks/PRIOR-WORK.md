@@ -9,6 +9,8 @@
 | Piece | Status |
 | --- | --- |
 | The inequality with B = 1 | **KNOWN.** Rahaman, Jaques and Paulsen, [1801.05542](https://arxiv.org/abs/1801.05542) (opened by [the parent's search](../SEARCH-FINAL.md)) |
+| The inequality with two operators | **KNOWN too.** Added 27 December 2026 after [the paper's separate search](../../paper/SEARCH.md): Verch and Werner, [quant-ph/0403089](https://arxiv.org/abs/quant-ph/0403089), Definition 3.1, had it for quantum fields in 2005. The mapping to ours was done by hand and hasn't been refereed |
+| An effect that's rare in empty space and violent elsewhere | **The idea is KNOWN.** Unruh and Wald, [hep-th/9503024](https://arxiv.org/abs/hep-th/9503024), 1995. Theirs has one system and no pull |
 | The two-operator form, (1), and its split into (2) | We didn't find it written out. It's the same standard argument, so **treat (1) as known** |
 | "A relativistic, non-zero rate must be infinite" | **KNOWN.** See below |
 | Joint kicks for slow matter that can't entangle | **KNOWN.** Carney and Taylor, [2301.08378](https://arxiv.org/abs/2301.08378) |
