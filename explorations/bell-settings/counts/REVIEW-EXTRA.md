@@ -1,6 +1,6 @@
 # D119 · Checks of the block restriction and the independent calculation
 
-I checked [BLOCKS.md](BLOCKS.md) and [BLIND.md](BLIND.md) at `1e87eca` with both arguments in view. The bounds hold in their stated experiments. This is an AI mathematical check. No specialist has reviewed it. The block result assumes the cited Wasserstein theorem. I checked its statement and application, without independently verifying its proof.
+I checked [BLOCKS.md](BLOCKS.md) and [BLIND.md](BLIND.md) at `cdd404b` with both arguments in view. The bounds hold in their stated experiments. This is an AI mathematical check. No specialist has reviewed it. The block result assumes the cited Wasserstein theorem. I checked its statement and application, without independently verifying its proof.
 
 ## Does Bob's choice of partition leak into Alice's local law?
 
