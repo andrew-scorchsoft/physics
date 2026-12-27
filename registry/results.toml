@@ -1229,3 +1229,32 @@ checked = "read"
 claim = "Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing."
 why = "Recompensate the last integral, control its mixed drift and use a change of intensity on the ordered remainder. An auxiliary density comparison gives an absolute mean shift Oη(L^(−1+η)) for every η > 0."
 weak = "This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only."
+
+[[result]]
+id = "R205"
+paper = "G21"
+exploration = "explorations/detector-threshold/TILT.md"
+status = "numerical"
+claim = "At R = 4, T = 1, L = 2 for the aligned quartic pair, simultaneous 99% confidence bounds put the population variance saving at 8.91–9.08% for eight angles and 8.73–8.90% for two. The perpendicular pair captures 97.34–98.65% of the eight-angle saving."
+why = "A bounded estimator inserts one or two endpoint pairs and sometimes two positive paths. The signed solver still counts all paths. An analytic cutoff allowance and product tests applied to 32 million fresh draws include rare amplitudes. Recompilation reproduced all blocks."
+weak = "Sampling inference under independent draws and exact arithmetic. Computational checks do not enclose floating-point error or protect against generator defects. This is one finite geometry away from the logarithmic band."
+
+[[result]]
+id = "R206"
+paper = "G21"
+exploration = "explorations/detector-threshold/HARMONICS.md"
+status = "proved"
+checked = "read"
+claim = "At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts."
+why = "A polynomial bounds the surviving Fourier modes. Conditional last-vertex moments and a tail bound control the signed response, and a restricted event bounds the single variance below. Together with R205 even the best deterministic unit-mass angular average misses 10% at 99% confidence."
+weak = "The incremental bound is deterministic and computer assisted. The absolute percentage saving still uses R205. The result concerns deterministic linear weights and a specific density. AI review only."
+
+[[result]]
+id = "R207"
+paper = "G21"
+exploration = "explorations/detector-threshold/DENSITY.md"
+status = "proved"
+checked = "read"
+claim = "For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4)."
+why = "Couple the two point sets, compare their damped resolvents and sum the differences of all ordered operations. The first two radial cancellations control the mean. The constant-density comparison follows by exact rescaling."
+weak = "The sufficient range requires a smooth fixed profile. The uniform example uses much larger amplitudes and gives no onset for a pure quadrupole. AI review only."

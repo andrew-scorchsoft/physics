@@ -254,6 +254,7 @@ template<int N> void run(int L,uint64_t base,int blocks,int n,int route,ofstream
     }
 }
 
+#ifndef G21_TILT
 int main(int argc,char** argv){
     if(argc!=8){
         cerr<<"Arguments: L first_seed blocks samples_per_block route N check_file_or_dash_for_timing\n";
@@ -277,3 +278,4 @@ int main(int argc,char** argv){
     default:return 5;
     }
 }
+#endif

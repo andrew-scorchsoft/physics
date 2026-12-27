@@ -1000,7 +1000,7 @@ verdict = "G21 v4 distinguishes anisotropic response from a perturbation of poin
 [[direction]]
 id = "D77"
 title = "Can the finite angular saving be bounded including unseen tails?"
-status = "next"
+status = "done"
 question = "For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?"
 why = "First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule."
 first = "Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction."
@@ -1009,11 +1009,14 @@ from = ["G21", "R194", "R201", "R202"]
 spark = "The two samplers agree on a gain near 9%, yet the bounded conditional score exceeds 52%. A sufficiently small number of high-amplitude events could change the variance verdict."
 closest = "G21 v4 measures the full variance empirically. R202 bounds a different geometry and scale. The ultrasound coherence factor alone does not control this variance."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on finite angular tests and signed paths."
+notes = "explorations/detector-threshold"
+outcome = "R205 and R206. The 99% interval for eight orientations is 8.91–9.08%. Two capture 97.34–98.65% of that reduction. Continuous averaging adds less than 0.002 percentage points deterministically."
+verdict = "D77 settled statistically under the stated model. The original 10% target is excluded even for the best deterministic unit-mass angular average. No real-world prediction follows."
 
 [[direction]]
 id = "D78"
 title = "Which intensity changes move the wave transition?"
-status = "idea"
+status = "done"
 question = "For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?"
 why = "Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself."
 first = "Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator."
@@ -1022,3 +1025,19 @@ from = ["G21", "R203", "R204"]
 spark = "With a growing more slowly than √log L the full point-pattern score can separate the laws while all scalar thresholds have vanishing power above size."
 closest = "G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale."
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores."
+notes = "explorations/detector-threshold"
+outcome = "R207. Stability through a ≤ L^(1−δ) in absolute value for smooth profiles. A uniform multiplier 1+b/X changes the limiting spread by exp(γb/4)."
+verdict = "PARTIAL. The smooth result goes beyond the square root of log L. D80 retains the question of where a nonconstant profile really changes the law."
+
+[[direction]]
+id = "D80"
+title = "When does a transverse quadrupole move the wave threshold?"
+status = "next"
+question = "For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change."
+why = "First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect."
+first = "Differentiate the resolvent and the ordered isometry in the profile and project onto the angular harmonic before estimating. For the continuous mean the rotation by π/2 also exchanges the two signs of the profile, so start with the second variation there."
+kill = "A diverging upper bound is insufficient. Require a nonzero coefficient with a controlled remainder or a wider rigorous stability interval."
+from = ["G21", "R203", "R204", "R207"]
+spark = "The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes."
+closest = "G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for Poisson perturbations and common-noise comparisons."

@@ -193,8 +193,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D77 · Can the finite angular saving be bounded including unseen tails?](DIRECTIONS.md#d77) 🌱 Ours | Not linked to one yet |
-| [D78 · Which intensity changes move the wave transition?](DIRECTIONS.md#d78) 🌱 Ours | Not linked to one yet |
+| [D80 · When does a transverse quadrupole move the wave threshold?](DIRECTIONS.md#d80) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
