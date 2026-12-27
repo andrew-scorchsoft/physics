@@ -1654,7 +1654,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
-- **Used in:** [D74](DIRECTIONS.md#d74)
+- **Used in:** [D74](DIRECTIONS.md#d74), [D79](DIRECTIONS.md#d79)
 - **Source:** [notes](explorations/horizon-information/events.md)
 
 <a id="r175"></a>
@@ -1780,6 +1780,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Used in:** [D79](DIRECTIONS.md#d79)
 - **Source:** [notes](explorations/horizon-information/equivalence.md)
 
 <a id="r200"></a>
