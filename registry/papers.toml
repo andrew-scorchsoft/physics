@@ -359,6 +359,21 @@ checks = "Separate derivations of the large-slope scaling. Critical readings of 
 leaves_open = "Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?"
 
 [[paper]]
+id = "G18"
+title = "The finite Bethe–Cardy correction for orthogonal and symplectic groups"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-18"
+pdf = "finite-bethe-cardy-correction.pdf"
+summary = "Why do three different families of black hole index calculations look identical? After removing the dimension and centre terms, one contribution approaches an explicit common series exponentially quickly with rank."
+verdict = "A proposed proof for one orbit at equal angular fugacities. A finite-rank calculation separates B and D. The leading entropy formula stays unchanged. No outside specialist review."
+builds_on = []
+ai = "OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review"
+checks = "Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation."
+leaves_open = "Do B and C agree on this orbit at every finite rank? What sets the leading exponentially small discrepancy with D? Can another sector cancel or dominate this contribution?"
+
+[[paper]]
 id = "G19"
 title = "Bounded forces and charged horizons"
 date = "2026-12-27"

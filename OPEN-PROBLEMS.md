@@ -186,6 +186,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
 | [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
+| [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 | [D53 · Bound the second derivatives in the charged horizon problem](DIRECTIONS.md#d53) 🌱 Ours | Not linked to one yet |
 
 ## By area

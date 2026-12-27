@@ -35,10 +35,10 @@ why = "The published number could wrongly rule out signals. A short comment is d
 needs = "Ask the authors first."
 
 [[write]]
-title = "Three unproved steps in a black hole count"
+title = "When the inverse bound in a black hole count fails for mixed matter"
 finds = ["N57"]
-why = "It answers three questions that a December 2026 paper lists as unproved, with short proofs."
-needs = "Check for a new version of that paper first, since its authors may be proving the same steps."
+why = "G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails."
+needs = "Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source."
 
 [[find]]
 id = "N01"
@@ -790,7 +790,7 @@ ours = "Uniqueness near the origin for every group, a simple test for the bound 
 search = "full"
 searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the proofs. Some citing papers were checked by title only."
 paper = "worth writing"
-paper_note = "A short technical note. It tidies up a derivation and doesn't change the entropy."
+paper_note = "G18 credits this parallel calculation. Its mixed-matter test and exceptional points remain separate from that paper."
 tell = "The three authors, who list these steps as unproved. Nobody has written to them. It answers their question in print, so it could be worth a short email if Andrew agrees."
 
 [[find]]
@@ -1048,6 +1048,68 @@ searched = "27 December 2026. G17 search plus full-text arXiv, web, references, 
 paper = "G17"
 paper_note = "The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments."
 notes = "papers/gravity/gravity-17"
+
+[[find]]
+id = "N72"
+title = "Only one physical solution reaches the origin in the interior Cardy regime at each rank."
+use = "People following branches of Bethe equations can rule out extra contributions splitting away from the root walls near this saddle."
+size = "small"
+results = ["R131"]
+closest = "Eghrari, Fazzi and Krawczyk (2612.35637), §§3.1.4 and D.3.3, report low-rank evidence. The affine weight count itself is standard."
+ours = "The strip argument overlaps with N57. The companion calculation also gives an explicit sufficient condition for a rank-independent strip and cutoff."
+search = "full"
+searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md and origin.md for the closest sources, searches and limits."
+paper = "G18"
+paper_note = "Proposition 2 gives the fixed-rank result. The companion origin note supplies the uniform version."
+notes = "explorations/bethe-cardy"
+tell = "Directly relevant to the authors of 2612.35637. No contact."
+
+[[find]]
+id = "N73"
+title = "A bounded inverse for both model families and a Fourier test for further unitary quivers."
+use = "Researchers can justify the large-rank Newton step at fixed interior potentials or look for a singular block before doing a large solve."
+size = "useful"
+results = ["R132", "R133"]
+closest = "Assumption (A) after (B.39) in 2612.35637. Mamroud (2212.11925) already diagonalised the unitary example. The quiver Hilbert matrix is also known."
+ours = "An independent maximum-norm proof of the two examples in N57, plus a sufficient path-count test for oriented unitary quivers."
+search = "full"
+searched = "27 December 2026. Independent searches of arXiv, the web, GitHub and indexed Zenodo records. See prior-work.md and quivers.md in the notes."
+paper = "G18"
+paper_note = "Section 3 covers B, C and D. The wider unitary and Laufer results are in the companion notes."
+notes = "explorations/bethe-cardy"
+
+[[find]]
+id = "N74"
+title = "The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank."
+use = "Researchers computing black hole indices can calculate the correction without solving a sequence of large systems. It gives a target for comparison with gravity."
+size = "useful"
+results = ["R135"]
+closest = "The authors of 2612.35637 found numerical agreement. Mamroud (2212.11925) obtained the absence of further inverse powers for unitary contributions."
+ours = "Equation (2) of limit.md and an exponential estimate for the displaced orbit. A diagonal term in the determinant cancels a term needed to evaluate the sine product. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. Searches for finite corrections, all orders in rank, orthogonal and symplectic indices, the displaced orbit and the source by name and identifier. See prior-work.md for the limits."
+paper = "G18"
+paper_note = "Theorem 1 and its proof in sections 3 to 9. Dominance remains open."
+notes = "explorations/bethe-cardy"
+tell = "Relevant to the authors and users of 2612.35637. No contact."
+
+[[find]]
+id = "N75"
+title = "A cancellation argument for the wider class once the inverse is controlled."
+use = "The remaining task for other matter is to verify one inverse estimate. The close pairs in the vector product can then be handled together."
+size = "small"
+results = ["R134"]
+closest = "Appendix B.2 of 2612.35637 leaves an error of order rank times log rank."
+ours = "A second derivation of the cancellation in N57, using smooth spacing and a direct estimate of the trace and squared matrix entries. N74 evaluates the remaining term for B, C and D."
+search = "full"
+searched = "27 December 2026. See explorations/bethe-cardy/prior-work.md, including the follow-up search on the actual cancellation."
+paper = "G18"
+paper_note = "Section 5 proves the exact identity for three adjoints. The companion cancellation note gives the wider conditional result."
+notes = "explorations/bethe-cardy"
+
+[[skip]]
+result = "R136"
+why = "A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result."
 
 [[find]]
 id = "N82"

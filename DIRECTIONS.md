@@ -51,6 +51,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
+| Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Idea | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 
 ## How scoring works
@@ -688,6 +689,21 @@ Under D37 assumptions with a potential floor, do uniform real-line bounds on bot
 - **What we saw:** Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join.
 - **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G19 prior work includes prescribed lists, bounded gauge derivatives and limiting electric profiles.
 - **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="d47"></a>
+### D47 · Do the B and C contributions agree exactly at finite rank?
+
+**Not scored yet · Idea**
+
+For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch?
+
+- **Why it matters:** This would distinguish a duality acting on one individual contribution from one requiring a sum over many solutions.
+- **First step:** Compare the rank-three and rank-four series expansions through the first terms that depend on grid length, following the branch from small angular potential.
+- **What would kill it:** A verified nonzero coefficient in their difference, or a pole on one side with no counterpart on the other.
+- **Grows from:** [G18](PAPERS.md#g18), [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
+- **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
+- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
 
 <a id="d53"></a>
 ### D53 · Bound the second derivatives in the charged horizon problem

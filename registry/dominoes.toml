@@ -26,19 +26,19 @@ helps = [
 [[domino]]
 id = "K02"
 standing = "done"
-standing_note = "All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. Another session worked on the same steps separately and reached matching answers for the two examples in the paper (branch `research/k02-bethe-cardy`). [Our proofs](../dominoes/k02/PROOFS.md)."
-opportunity = "The three listed steps are done for the cases stated. The big question left is whether this one solution dominates the count."
-who = "Mathematical physicists who count black hole states. They can cite a proof instead of a numerical check, though they still have to assume that this solution dominates."
+standing_note = "[R107–R109](../dominoes/k02/PROOFS.md) cover the three steps under the stated hypotheses. The [parallel calculation](../bethe-cardy/README.md) gives matching results for both examples. [Gravity 18](../../PAPERS.md#g18) goes further for B, C and D with an explicit common remainder and an exponential error bound. AI readers checked both derivations. No specialist has reviewed them."
+opportunity = "Can another orbit or a continuous family compete with this contribution? At finite rank, do B and C give exactly the same term?"
+who = "Mathematical physicists counting supersymmetric black hole states can compute one correction without solving a large system at each rank."
 title = "Prove the missing steps in a black hole count, for every gauge group"
-work = "A black hole's entropy can be read from a special solution of some algebraic equations. The December 2026 paper that does this for general theories leaves three steps unproved. All three appear to follow from textbook facts about symmetry groups, at the point where the solution is a multiple of one special vector. Write the proofs out and have fresh referees attack them."
+work = "An affine weight count controls the branches approaching the origin. Small matrices test the inverse bound at large rank, and a cancellation on the displaced solution keeps the remainder bounded wherever that test passes. The B, C and D calculation also evaluates the remainder in the limit."
 chance = 5
-matters = "It would turn a numerically checked black hole entropy formula for general holographic theories into a theorem on these points, though the entropy itself would not change and dominance of the solution stays assumed."
-first_step = "Write out the level-zero counting proof of uniqueness, then the Fredholm-limit proof of the bound, and check both against Table 7 and the paper's numerics."
-checked = "One agent proposed it. A different agent then tried to break it: every link kept. Its view: Strongest entry in this batch: I would do it first. Risks are being scooped by the authors, a gap in the small-parameter limits, and modest importance because it is rigour, not new physics. Already out there: Opened 2612.35637 (source: Assumption A, the cancellation and uniqueness are all listed as unproved or conjectured). INSPIRE shows 2608.18209 and 2612.11902 nearby by title only; no proof found."
+matters = "The calculation removes a technical assumption for the two examples of arXiv:2612.35637. It leaves the leading entropy unchanged and does not establish dominance."
+first_step = "Compare the finite-rank expansions in [D47](../../DIRECTIONS.md#d47) and identify the leading modes distinguishing D from the other two series."
+checked = "Separate AI referees checked the proofs. Earlier unitary calculations already cover part of the cancellation. Direct products, modular sums and higher precision separate the common large-rank limit from exact equality across all three series. See the two investigations for the source searches and numerical tests."
 helps = [
-  { id = "Q0243", how = "settles", why = "In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol." },
-  { id = "Q0242", how = "settles", why = "Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit)." },
-  { id = "Q0244", how = "settles", why = "The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing." },
+  { id = "Q0243", how = "settles", why = "R108 tests small matrices for mixed matter. R132 and R133 give an independent bound for the source examples and a criterion for unitary quivers. The test can fail at exceptional parameters in other theories." },
+  { id = "Q0242", how = "settles", why = "R107 and R131 show that exactly one regular affine orbit reaches the origin at every fixed rank in the interior Cardy limit." },
+  { id = "Q0244", how = "settles", why = "R109 and R134 give a bounded remainder under the stated inverse bound. R135 evaluates it for B, C and D up to exponentially small errors in rank." },
 ]
 
 [[domino]]
