@@ -58,9 +58,10 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
-| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Active | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
-| Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Active | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
-| Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Active | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
+| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
+| Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
+| Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
+| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
 
 ## How scoring works
 
@@ -810,13 +811,14 @@ With finite errors in angular diameter distance and redshift drift over a finite
 <a id="d70"></a>
 ### D70 · Does the geometry react before the two pulses meet?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?
 
 - **Why it matters:** Large linear gradients from bounded energy could be cut off by the very change of geometry they generate. This decides what an interior observer could see.
 - **First step:** Use spherical symmetry and evolve the scalar and area radius on intersecting null surfaces. Compare the change of the spherical mass and the location of the collision with the unperturbed minimum of −f.
 - **What would kill it:** Reject a claimed threshold if it depends on the null coordinate scale or compares the waves at events the perturbed clocks cannot reach.
+- **How it ended:** R195–R197 and R200. Smooth interior pulses separate the gradient and mass scales. Reversing one sign preserves the limiting mass and the ideal detector energy statistics while changing a measured phase. A tiny extra gap mass can prevent the collision.
 - **Grows from:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
 - **What we saw:** The invariant gradient grows at least as 1/λ, and the background metric coefficient at the meeting point has magnitude λ². The linear calculation freezes the geometry.
 - **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
@@ -825,13 +827,14 @@ In R189, what incident amplitude as a function of λ separates perturbative tran
 <a id="d74"></a>
 ### D74 · What has to change for a shrinking sphere to start expanding again?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray?
 
 - **Why it matters:** Switching the sign of the radial metric coefficient across a horizon can look like a change of time direction. An observable should decide which reversals really happened.
 - **First step:** Test ratios on a positive-radius segment, allow arbitrary endpoint slopes and compare with integrated null focusing.
 - **What would kill it:** An affine rescaling that changes the bound, a smooth cheaper profile, or a hidden use of a centre crossing would defeat the proposed test.
+- **How it ended:** R198. A finite radius record bounds the negative null curvature needed for repeated reversals. The one-sided control problem has a published solution under a different name.
 - **Grows from:** [R173](RESULTS.md#r173), [R174](RESULTS.md#r174)
 - **What we saw:** Andrew asked whether successive black holes alternate space and time, and whether a past horizon can resemble the beginning of a universe.
 - **Closest published work:** Bronnikov and Zaslavskii 0710.5618 on a null beginning. Borissova et al. 2606.22404 on defocusing. Searched: 27 December 2026. See the horizon notes on repeated horizons, finite samples and integrated null convergence.
@@ -840,17 +843,33 @@ Can finite area readings bound the negative null convergence needed for repeated
 <a id="d75"></a>
 ### D75 · How much expanding space can be copied inside a trapped region if we also match waves?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation?
 
 - **Why it matters:** A single signal can be reproduced by changing a clock. Adding independent probes tests whether there is an intrinsic limit on the imitation.
 - **First step:** Let the sphere radius vary freely on the two-dimensional de Sitter metric. Impose the optical and wave conditions and check trapping and an exterior completion.
 - **What would kill it:** A coordinate-dependent width, missing null direction, or failure of a smooth black-hole completion invalidates a proposed sharp limit.
+- **How it ended:** R199. Constant curvature is necessary for the full match. The flat exponential example has a sharp width and no independent duration bound. A finite-error test survives with the radial metric fixed.
 - **Grows from:** [R171](RESULTS.md#r171), [R185](RESULTS.md#r185)
 - **What we saw:** Andrew asked which changes to clocks and rulers are equivalent to expansion and whether there is a maximum observable rate. R171 distinguishes its own two geometries with a wave.
 - **Closest published work:** The de Sitter geometry, conformal frame changes and regular black holes with de Sitter cores are established. See the horizon notes. Searched: 27 December 2026. Checked clock units, static and time-dependent spherical models, optical degeneracy and de Sitter cores. No claim of priority.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d76"></a>
+### D76 · How much mass remains between two pulses sent from one exterior?
+
+**Not scored yet · Idea**
+
+For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?
+
+- **Why it matters:** This decides whether large interior gradients in R195 can actually be prepared from the outside or whether the geometry changes too soon.
+- **First step:** Propagate one pulse first. Fix the exterior time normalisation, measure both directional fluxes on the entry sphere, and use their signed balance to estimate the weighted mass on the long collar before scheduling a second pulse.
+- **What would kill it:** A uniform positive lower bound proportional to ε² on the weighted mass for every admissible preparation with that scattered flux would exclude this route. A bound on unsigned incident energy alone is insufficient.
+- **Grows from:** [R189](RESULTS.md#r189), [R195](RESULTS.md#r195), [R196](RESULTS.md#r196)
+- **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
+- **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
+- **Working notes:** [explorations/horizon-information/timing.md](explorations/horizon-information/timing.md)
 
 ## Add a direction
 

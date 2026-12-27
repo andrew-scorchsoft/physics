@@ -66,6 +66,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N97](#n97) | Stability and duration limit how much nested marginal area can accumulate. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N104](#n104) | Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small. | 🔗 Conditional | 🔍 Light search | Worth a paper |
 | [N105](#n105) | Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N109](#n109) | Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N111](#n111) | Even matching both light directions and a spherical wave equation can hide trapping below a sharp width. | ✅ Proved | 🔍 Light search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -105,6 +107,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N98](#n98) | A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N103](#n103) | A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N110](#n110) | Finite radius measurements on one ray give a sharp cost for repeated defocusing. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -117,7 +120,7 @@ The strongest case comes first. None of these is ready yet.
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
-| **What radial clocks can and cannot tell us about a horizon** | [N96](#n96), [N104](#n104) | A construction, a partial converse and a failure test through transverse tides and scalar waves address one question. | A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Use the magnetic duration and pulse results. Separate the conditional radiative estimates from the main theorem. |
+| **What radial clocks can and cannot tell us about a horizon** | [N96](#n96), [N104](#n104), [N111](#n111) | A construction, a partial converse and a failure test through transverse tides and scalar waves address one question. | A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Include the two-direction width test, the magnetic duration and the pulse results. Separate the conditional radiative estimates from the main theorem. |
 
 ## Details
 
@@ -1186,6 +1189,47 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
 - **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
 
+<a id="n109"></a>
+### N109 · Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing backreaction can compare a local curvature diagnostic with spherical mass, timing and the response of a falling clock in the same nonlinear solution.
+- **Closest earlier work:** Crossing null shells have the mass product. Bonanno et al. studied approximate scalar crossflow near a Cauchy horizon. Marolf and Ori analysed short interior shocks. See the comparison in collision.md.
+- **What we add:** We found no earlier example in the sources checked that controls the two smooth pulse scales, dependence on gap mass and opposite radial kicks at fixed limiting mass in this single-horizon background family.
+- **What we searched:** 27 December 2026. See PRIOR.md and the D70 notes on crossflow, mass inflation, geodesic deviation and shock heating.
+- **Paper:** First establish which gap masses arise from a single exterior. A prescribed interior collision cannot answer that question.
+- **The full record:** [R195](RESULTS.md#r195), [R196](RESULTS.md#r196), [R197](RESULTS.md#r197)
+- **Working notes:** [explorations/horizon-information/collision.md](explorations/horizon-information/collision.md)
+
+<a id="n110"></a>
+### N110 · Finite radius measurements on one ray give a sharp cost for repeated defocusing.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers studying repeated bounces can test proposed radius records without inferring endpoint slopes or counting coordinate horizons.
+- **Closest earlier work:** Dmitruk and Samylovskiy solve the capped one-sided problem for a rocket under quadratic drag. The focusing equation and the need for negative null convergence are known.
+- **What we add:** We found no earlier example in the sources checked of the sharp repeated radius-ratio estimate with arbitrary slopes, unequal intervals and a smooth geometric limit.
+- **What we searched:** 27 December 2026. See reversal.md for the searches in geometry, integral inequalities and optimal control.
+- **Weak point:** An estimate along one ray before a caustic. It does not count horizons or construct stable matter.
+- **Paper:** A geometric application of known control theory. Check the literature on signed potentials before treating the application as distinct.
+- **The full record:** [R198](RESULTS.md#r198)
+- **Working notes:** [explorations/horizon-information/reversal.md](explorations/horizon-information/reversal.md)
+
+<a id="n111"></a>
+### N111 · Even matching both light directions and a spherical wave equation can hide trapping below a sharp width.
+
+✅ Proved · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Researchers inferring spacetime from clocks can check whether adding local optics and a radial wave potential makes the sign of the sphere expansion identifiable.
+- **Closest earlier work:** Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established.
+- **What we add:** We found no earlier example in the sources checked combining this restricted experiment with a sharp final laboratory width, a finite-error obstruction and an exterior completion.
+- **What we searched:** 27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation.
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Paper:** Use with R171 as a stronger test. Make the distinction between the reduced operator and physical signals explicit.
+- **The full record:** [R199](RESULTS.md#r199)
+- **Working notes:** [explorations/horizon-information/equivalence.md](explorations/horizon-information/equivalence.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -1206,6 +1250,7 @@ Every result that still stands is either above or here.
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
+| [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |

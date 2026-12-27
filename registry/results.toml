@@ -1338,3 +1338,57 @@ checked = "read"
 claim = "In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required."
 why = "Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data."
 weak = "A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open."
+
+[[result]]
+id = "R195"
+exploration = "explorations/horizon-information/collision.md"
+status = "proved"
+checked = "read"
+claim = "For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero."
+why = "Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law."
+weak = "The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole."
+
+[[result]]
+id = "R196"
+exploration = "explorations/horizon-information/timing.md"
+status = "proved"
+checked = "read"
+claim = "At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass."
+why = "Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay."
+weak = "Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass."
+
+[[result]]
+id = "R197"
+exploration = "explorations/horizon-information/tides.md"
+status = "proved"
+checked = "read"
+claim = "At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P."
+why = "The scalar interference enters radial geodesic deviation with its sign. Integrating on the central geodesic gives the transfer per unit separation. Two grid sizes and both signs test the limiting values."
+weak = "An infinitesimal laboratory, a fixed sample of the collision and a family of backgrounds. It is not an escape criterion for a finite system."
+
+[[result]]
+id = "R198"
+exploration = "explorations/horizon-information/reversal.md"
+status = "proved"
+checked = "read"
+claim = "On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem."
+why = "Split at minima, control the logarithmic derivative on each half, sum over unknown lengths and smooth limiting profiles. The capped half problem is known from rocket optimisation."
+weak = "An estimate along one ray before a caustic. It does not count horizons or construct stable matter."
+
+[[result]]
+id = "R199"
+exploration = "explorations/horizon-information/equivalence.md"
+status = "proved"
+checked = "read"
+claim = "With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H."
+why = "The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result."
+weak = "Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate."
+
+[[result]]
+id = "R200"
+exploration = "explorations/horizon-information/quantum.md"
+status = "conditional"
+checked = "read"
+claim = "For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states."
+why = "The radial wave functions are complex conjugates. Coordinate integrals check the first 32 number probabilities and a smooth prescribed pulse tests convergence to the limiting shear."
+weak = "Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics."

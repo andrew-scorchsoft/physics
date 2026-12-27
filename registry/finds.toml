@@ -1149,9 +1149,9 @@ notes = "explorations/horizon-information"
 
 [[write]]
 title = "What radial clocks can and cannot tell us about a horizon"
-finds = ["N96", "N104"]
+finds = ["N96", "N104", "N111"]
 why = "A construction, a partial converse and a failure test through transverse tides and scalar waves address one question."
-needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Use the magnetic duration and pulse results. Separate the conditional radiative estimates from the main theorem."
+needs = "A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Include the two-direction width test, the magnetic duration and the pulse results. Separate the conditional radiative estimates from the main theorem."
 
 [[find]]
 id = "N97"
@@ -1226,3 +1226,49 @@ searched = "27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angul
 paper = "maybe"
 paper_note = "Keep separate from the magnetic model. Test whether the geometry changes before the large-gradient regime can be reached."
 notes = "explorations/horizon-information/incoming.md"
+
+[[find]]
+id = "N109"
+title = "Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick."
+use = "Researchers testing backreaction can compare a local curvature diagnostic with spherical mass, timing and the response of a falling clock in the same nonlinear solution."
+size = "useful"
+results = ["R195", "R196", "R197"]
+closest = "Crossing null shells have the mass product. Bonanno et al. studied approximate scalar crossflow near a Cauchy horizon. Marolf and Ori analysed short interior shocks. See the comparison in collision.md."
+ours = "We found no earlier example in the sources checked that controls the two smooth pulse scales, dependence on gap mass and opposite radial kicks at fixed limiting mass in this single-horizon background family."
+search = "light"
+searched = "27 December 2026. See PRIOR.md and the D70 notes on crossflow, mass inflation, geodesic deviation and shock heating."
+paper = "maybe"
+paper_note = "First establish which gap masses arise from a single exterior. A prescribed interior collision cannot answer that question."
+notes = "explorations/horizon-information/collision.md"
+
+[[find]]
+id = "N110"
+title = "Finite radius measurements on one ray give a sharp cost for repeated defocusing."
+use = "Researchers studying repeated bounces can test proposed radius records without inferring endpoint slopes or counting coordinate horizons."
+size = "small"
+results = ["R198"]
+closest = "Dmitruk and Samylovskiy solve the capped one-sided problem for a rocket under quadratic drag. The focusing equation and the need for negative null convergence are known."
+ours = "We found no earlier example in the sources checked of the sharp repeated radius-ratio estimate with arbitrary slopes, unequal intervals and a smooth geometric limit."
+search = "light"
+searched = "27 December 2026. See reversal.md for the searches in geometry, integral inequalities and optimal control."
+paper = "maybe"
+paper_note = "A geometric application of known control theory. Check the literature on signed potentials before treating the application as distinct."
+notes = "explorations/horizon-information/reversal.md"
+
+[[find]]
+id = "N111"
+title = "Even matching both light directions and a spherical wave equation can hide trapping below a sharp width."
+use = "Researchers inferring spacetime from clocks can check whether adding local optics and a radial wave potential makes the sign of the sphere expansion identifiable."
+size = "useful"
+results = ["R199"]
+closest = "Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established."
+ours = "We found no earlier example in the sources checked combining this restricted experiment with a sharp final laboratory width, a finite-error obstruction and an exterior completion."
+search = "light"
+searched = "27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation."
+paper = "worth writing"
+paper_note = "Use with R171 as a stronger test. Make the distinction between the reduced operator and physical signals explicit."
+notes = "explorations/horizon-information/equivalence.md"
+
+[[skip]]
+result = "R200"
+why = "The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find."

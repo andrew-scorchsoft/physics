@@ -177,6 +177,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R187](#r187) | For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/infall.md) |
 | [R188](#r188) | One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/hedgehog.md) |
 | [R189](#r189) | In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/incoming.md) |
+| [R195](#r195) | For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/collision.md) |
+| [R196](#r196) | At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/timing.md) |
+| [R197](#r197) | At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tides.md) |
+| [R198](#r198) | On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/reversal.md) |
+| [R199](#r199) | With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/equivalence.md) |
+| [R200](#r200) | For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/quantum.md) |
 
 ## Details
 
@@ -1721,5 +1727,67 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open.
-- **Used in:** [D70](DIRECTIONS.md#d70)
+- **Used in:** [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76)
 - **Source:** [notes](explorations/horizon-information/incoming.md)
+
+<a id="r195"></a>
+### R195 · ✅ Proved
+
+**For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero.**
+
+- **Why:** Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/collision.md)
+
+<a id="r196"></a>
+### R196 · ✅ Proved
+
+**At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass.**
+
+- **Why:** Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/timing.md)
+
+<a id="r197"></a>
+### R197 · ✅ Proved
+
+**At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P.**
+
+- **Why:** The scalar interference enters radial geodesic deviation with its sign. Integrating on the central geodesic gives the transfer per unit separation. Two grid sizes and both signs test the limiting values.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An infinitesimal laboratory, a fixed sample of the collision and a family of backgrounds. It is not an escape criterion for a finite system.
+- **Source:** [notes](explorations/horizon-information/tides.md)
+
+<a id="r198"></a>
+### R198 · ✅ Proved
+
+**On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem.**
+
+- **Why:** Split at minima, control the logarithmic derivative on each half, sum over unknown lengths and smooth limiting profiles. The capped half problem is known from rocket optimisation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An estimate along one ray before a caustic. It does not count horizons or construct stable matter.
+- **Source:** [notes](explorations/horizon-information/reversal.md)
+
+<a id="r199"></a>
+### R199 · ✅ Proved
+
+**With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H.**
+
+- **Why:** The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Source:** [notes](explorations/horizon-information/equivalence.md)
+
+<a id="r200"></a>
+### R200 · 🔗 Conditional
+
+**For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states.**
+
+- **Why:** The radial wave functions are complex conjugates. Coordinate integrals check the first 32 number probabilities and a smooth prescribed pulse tests convergence to the limiting shear.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics.
+- **Source:** [notes](explorations/horizon-information/quantum.md)
