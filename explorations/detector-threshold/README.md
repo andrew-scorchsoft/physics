@@ -1,6 +1,6 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72 and D73 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77 and D78 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
 
@@ -96,6 +96,12 @@ For the original cubes, [the separation certificate](SEPARATION.md) proves a rat
 * [Directional weights and receiver corrections](ANISOTROPY.md) restore the signal for a lab-fixed quadrupole response, with a [numerical certificate](check_anisotropy.py) that its amplitude is nonzero. The quadrupole alone has a later transition and a faster angular decorrelation.
 * [Density changes](LOCAL.md) treat weak deviations of the geometry itself. A known spatial profile can be detected in the points while the scalar threshold law remains unchanged in the logarithmic band. The [follow-up search](PRIOR4.md) distinguishes these results from established symmetry, coherence and change-of-measure methods.
 
+## The finite ceiling and the smooth stability range
+
+The [bounded sampler](TILT.md) uses two paths to give rare high-amplitude configurations more weight during sampling. A correction accounts for the change of law. At the primary setting the 99% interval for the eight-angle population saving is 8.91–9.08%. An independent [Fourier and count certificate](HARMONICS.md) limits the extra saving from continuous rotation to less than 0.002 percentage points. The result resolves the 10% question at this density in the stated statistical sense.
+
+The [smooth density proof](DENSITY.md) couples the complete reading under a growing class of perturbations. A uniform rescaling provides an explicit example outside that range where the width of the noise changes by an order-one factor. See [precedents and limitations](PRIOR5.md).
+
 ## Checks and limits
 
 Run the following from the repository root. Use Python 3.10 or later with assertions enabled, python-flint 0.9.0 for the certificates, and NumPy and SciPy for the separate numerical quadratures.
@@ -120,14 +126,18 @@ python explorations/detector-threshold/check_average.py
 python explorations/detector-threshold/rotation_reading.py
 python explorations/detector-threshold/check_bracket.py
 python explorations/detector-threshold/check_anisotropy.py --check
+python explorations/detector-threshold/check_harmonics.py --check
+python explorations/detector-threshold/check_tilt.py
 # Optional full Monte Carlo replay, requires g++ with C++17
 python explorations/detector-threshold/finite_sample.py
 python explorations/detector-threshold/angle_sample.py
 python explorations/detector-threshold/angle_sample.py --connections
+# A new output directory and about 1 GB of scratch space
+python explorations/detector-threshold/check_tilt.py /tmp/g21-tilt --run
 ~~~
 
 The [pattern check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) and [follow-up](PRIOR2.md) include inaccessible work. Additional readers checked the two integrations, paired law, geometric cutoff, finite-size inequalities and conditional propagation estimate.
 
 ## What remains open
 
-How much can unseen tails move the finite variance estimates? Can one narrow the full crossing bracket to help calibrate simulations? Which larger perturbations of the density move the scalar transition? See [D77 and D78](../../DIRECTIONS.md#d77).
+How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations? How large must a transverse quadrupole be to move the scalar transition? See [D80](../../DIRECTIONS.md#d80).

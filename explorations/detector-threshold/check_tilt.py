@@ -76,4 +76,3 @@ if __name__=='__main__':
         root=Path(sys.argv[1])
         if '--run' in sys.argv:generate(root)
         analyse(root)
-
