@@ -80,7 +80,7 @@ The method isn't ours either. For the wave equation in $1+1$ dimensions with noi
 \sub{What we add}
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item A proof of growth for every $D\ge2$ and a wide class of weights that depend on order alone (Theorem~2). The main step is that noise in the \emph{counts} of elements can't cancel noise in their \emph{positions}, because the steps on either side of an element can be boosted apart.
-\item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4).
+\item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4), and the exact rate when true volumes replace counts (Proposition~B4).
 \item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
 \end{enumerate}
 We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
@@ -185,14 +185,16 @@ The proof (Appendix~C) starts from an exact scaling: every averaged difference $
 
 Kaneko found two operators, with 6 and 8 layers, whose averages are stable numerically. Khedayr~\cite{khedayr} has since proved it for the first. For these, $s_*/2$ is 1.259 and 1.040. We got the same values by three numerical routes. \lab{NUMERICAL}
 
-\textbf{Limits.} We don't know how small $\eps_0$ is, and it's likely to be very small. So the theorem gives no bound at any particular $\eps$. That the true rate equals $\frac12s_*\sqrt\eps$ in the limit is a \lab{CONJECTURE}. No simulation has tested the square-root law for the mean square at weak noise. For a different signal, above its onset, Kaneko found a rate that rises ``roughly linearly'' with $\eps$ (see below).
+\textbf{Limits.} We don't know how small $\eps_0$ is, and it's likely to be very small. So the theorem gives no bound at any particular $\eps$. That the true rate equals $\frac12s_*\sqrt\eps$ in the limit is a \lab{CONJECTURE}. (With volumes in place of counts it's proved, in Appendix~B7.) No simulation has tested the square-root law for the mean square at weak noise. For a different signal, above its onset, Kaneko found a rate that rises ``roughly linearly'' with $\eps$ (see below).
 
 \sub{Is there a threshold? Kaneko's simulations}
 Kaneko~\cite{kaneko} started a field at 1 on an early layer of a sprinkled region and stepped it forward. For the two stable operators the signal grew when $\eps\ge0.1$ and fell when $\eps\le0.03$, with an onset at about 0.03 to 0.05. They were careful to add that whether the decay lasts ``is not settled by these simulations''. By Theorem~2 and Corollary~3, the mean square of the response to a source grows at every $\eps$ in the end. (Their starting layer isn't literally such a source.) The two fit together, because of what the signal is.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Their signal suppresses the noise.} It's the median of $\phi$ over the elements in a central tube and a short time bin, averaged over sprinklings. That keeps the average field, which falls, and removes most of the noise until the noise dominates.
-\item \textbf{Single elements already grow, in their own data.} They published one raw run, with $\eps=0.03$ and three sprinklings. We get their signal rates from it, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. But over the last four of their seven time windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.07$ to $+0.10$. It falls at first, along with the average, so over all seven windows the rates are only $+0.04$ to $+0.06$ and about zero. Kaneko notes that the last window is noisier because the tube narrows. Without it, windows 4 to 6 give $+0.10$ to $+0.11$ and $+0.05$ to $+0.08$. \lab{NUMERICAL}
+\item \textbf{Single elements already grow, in their own data.} They published one raw run, with $\eps=0.03$ and three sprinklings. We get their signal rates from it, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. But over the last four of their seven time windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.06$ to $+0.10$. It falls at first, along with the average, so over all seven windows the rates are only $+0.04$ to $+0.06$ and about zero. Kaneko notes that the last window is noisier because the tube narrows. Without it, windows 4 to 6 give $+0.10$ to $+0.11$ and $+0.05$ to $+0.08$. \lab{NUMERICAL}
 \item \textbf{Volumes instead of counts.} Kaneko also replaced each count weight by its average for the true volume. That leaves only noise in the elements' positions. Single elements still rise in all three sprinklings, at $+0.07$ to $+0.09$ and $+0.04$ to $+0.05$ over the same four windows. (Without the last window it's $+0.06$ to $+0.08$ and $+0.02$ to $+0.05$. Over all seven it's $+0.02$ to $+0.04$, and about zero.) So counts make the noise stronger, as Kaneko suggested. \lab{NUMERICAL} But for a unit source, position noise is enough on its own to make the mean square grow in the end. \lab{PROVED} With volume weights nothing can cancel the noise, and the proof of Theorem~2 gets shorter (Appendix~B7).
+\item \textbf{With volumes the rate is exact.} Proposition~B4 gives it at every $\eps$. \lab{PROVED} For 6 layers the root mean square grows at 0.120, 0.198, 0.334 and 0.520 per $\ell_k$ at $\eps=0.01$, 0.03, 0.1 and 0.3. For 8 layers it's 0.100, 0.168, 0.287 and 0.452. \lab{NUMERICAL} As $\eps\to0$ the rate approaches $\frac12s_*\sqrt\eps$, so with volumes the bound in Theorem~4 is the true rate. These are late-time rates for a unit source. Rates fitted over a short run are lower. 
+\item \textbf{Their run can't show that the growth is exponential.} An AI agent who hadn't seen our result analysed it again. The rise survived a fixed tube, wider and narrower tubes, dropping the largest values, and using the whole region instead of a tube. But a power of time fits nearly as well as an exponential, and with very narrow tubes the rise is lost in one or two sprinklings. \lab{NUMERICAL}
 \item \textbf{We get the same signal from our own program.} With Kaneko's definitions, a separately written simulation gives $+0.37\pm0.04$ and $+0.25\pm0.05$ at $\eps=0.1$ (Kaneko: $+0.38$ and $+0.29$), and $+0.96\pm0.07$ and $+0.82\pm0.06$ at $\eps=0.3$ ($+0.91$ and $+0.78$). For the smaller region at $\eps=0.03$ it gives $-0.17\pm0.03$ and $-0.18\pm0.07$ ($-0.24$ and $-0.30$), about two errors higher than Kaneko's. Each error is the scatter of three or four batches of Kaneko's size. \lab{NUMERICAL}
 \item \textbf{Single elements rise in our own runs too, but not at the weakest noise.} At $\eps=0.03$ in the larger region we ran six new sprinklings. Over the last four windows single elements rise in all six, at $+0.13$ and $+0.09$ on average with counts, and at $+0.10$ and $+0.07$ with volumes. In the smaller region the rates are $+0.05$ and $+0.02$ with counts, and $+0.01$ and $-0.02$ with volumes. At $\eps=0.01$, in the smaller region, they still fall in all three sprinklings, at $-0.10$ and $-0.14$ with counts. The theorem says that they must turn up later, in mean square, for a compact source. No run has shown that. \lab{NUMERICAL}
 \end{itemize}
@@ -309,7 +311,7 @@ So with a force that binds, even a mass that's built in doesn't seem to keep the
 \item \textbf{Does noise break up every bound state on a fixed sprinkling?} One simulated well suggests so, very slowly. A proof would use the averaged response with the well included, in place of $h$.
 \item \textbf{Does a sum over causal sets cancel the growth?}
 \item \textbf{Do typical values have to grow, or only the mean square?}
-\item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise?}
+\item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise when the weights use counts?} It is when they use volumes.
 \end{enumerate}
 
 \sub{What would change our mind}
@@ -407,6 +409,25 @@ Work in the frame of $\hat n$. Take $\zeta_2\in C_+$ but with energy in $[E_1,E_
 This isn't a case of Theorem~2, because $w(V)$ depends on more than the causal order.
 
 \emph{Proof.} Now $U$ isn't random, and adding an element doesn't change it. So an added element changes only the chains that pass through it, and $\E D_{z_1}\!\cdots D_{z_n}\phi(x)=\prod_ig(\zeta_i)$ exactly, with $g=w+w*w+\cdots$. If $g$ were zero almost everywhere, so would be $w=g-g*w$. So for some $\kk>0$ and $0<\alpha<\beta$, $|g|\ge\kk$ on a set of proper times in $[\alpha,\beta]$ of positive measure. Let $C_\pm$ be the steps defined under ``Boosting neighbours apart'' above, but only those whose proper time lies in that set. Their volume $W$ still tends to infinity with $E$. B5 now applies with $\kk^{4N}$ in place of $\frac14(\kk/2)^{4N}$, and $E$ chosen so that $\kk^2W>1$. \qed
+
+\thm{Proposition B4.} \lab{PROVED} \emph{Let $U$ be as in Proposition~B3, at any density $\rho$. Let $G(s)=\int g^2e^{-sx^0}d^Dx$ over the forward light cone. Then $M=\E\,\phi^2$ obeys $M=g^2+\rho\,g^2*M$ exactly, and}
+\[
+ \lim_{\tau\to\infty}\frac{\ln M}\tau=s_1,\qquad s_1=\inf\{s>0:\rho\,G(s)\le1\},\qquad 0<s_1<\infty .
+\]
+
+\emph{Proof.} Put the product formula above into (\ref{chaos}). The $n!$ orderings cancel the $1/n!$, so $M=\sum_{m\ge1}\rho^{m-1}(g^2)^{*m}$, which gives the equation.
+
+\emph{Range of $s_1$.} $w$ is bounded, so $\int|w|e^{-sx^0}d^Dx$ is finite for $s>0$ and tends to 0 as $s$ grows. So $|g|$ is at most exponential in $\tau$, and $G$ is finite for large $s$ and tends to 0. $G$ decreases strictly where it's finite. As $s\to0$ it tends to $\int g^2d^Dx$, which is infinite, because $g$ isn't zero on a set of proper times of positive measure and the boosts at each proper time have infinite volume.
+
+\emph{Upper bound.} Let $s>s_1$, so that $\rho\,G(s)<1$. Then $g^2e^{-sx^0}$ is bounded: $w^2$ is, and by Cauchy--Schwarz $(w*g)^2e^{-sx^0}\le\int w^2e^{-sy^0}d^Dy\;G(s)$, while $g=w+\rho\,w*g$. So $(g^2)^{*m}\le C\,G(s)^{m-1}e^{s\tau}$ at $x=(\tau,\vec0)$, and $M\le C'e^{s\tau}$.
+
+\emph{Lower bound.} Let $0<s<s_1$, so that $\rho\,G(s)>1$. Restrict $\rho\,g^2e^{-sx^0}$ to the set where $x^0\le L$ and $|g|\le L$, with $L$ so large that its integral $q$ is still above 1. Divided by $q$, it's a bounded probability density with compact support and mean $(a,\vec0)$. By the local limit theorem its $N$-fold convolution at $(\tau,\vec0)$, with $N=\lfloor\tau/a\rfloor$, is at least $CN^{-D/2}$. So $M\ge C''e^{s\tau}q^NN^{-D/2}\ge C''e^{s\tau}$ for large $\tau$. \qed
+
+\emph{Smeared operators.} In $D=4$, take $w=\eps\bar f(V)$ and $\rho=1/\eps$. Then $\rho\,g^2=\eps\,\hat r^2$, and $s_1$ solves
+\[
+ \eps\,\frac{4\pi}{s}\int_0^\infty\tau^2K_1(s\tau)\,\hat r(\tau)^2d\tau=1
+\]
+if $\hat r$ grows more slowly than any exponential. If $s_*$ is finite too, $zK_1(z)\le1$ and $zK_1(z)\to1$ as $z\to0$ give $s_1/\sqrt\eps\to s_*$ as $\eps\to0$. We found the root for the rates in Section~5, and checked them by stepping $M$ forward in time. \lab{NUMERICAL}
 
 \section{Proof of Theorem 4}
 We use units with $\ell_k=1$, so $\rho=1/\eps$, and write $V=\pi\tau^4/24$.

@@ -13,7 +13,7 @@ One raw run is published: ε = 0.03, n_k = 3000, three sprinklings. `their_data.
 | | 6 layers | 8 layers |
 | --- | --- | --- |
 | Signal, all windows (matches the paper) | −0.08 | −0.12 |
-| Single elements, last four windows, each sprinkling | +0.11, +0.15, +0.11 | +0.07, +0.10, +0.08 |
+| Single elements, last four windows, each sprinkling | +0.11, +0.15, +0.11 | +0.06, +0.10, +0.08 |
 | The same with true volumes for counts | +0.09, +0.07, +0.07 | +0.05, +0.05, +0.04 |
 
 The rise is smaller without the last window, and over all seven windows it's about zero for 8 layers. So this is a hint from three sprinklings, not a proof. The proof is in the paper.
