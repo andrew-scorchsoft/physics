@@ -130,6 +130,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
 | [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
+| [R117](#r117) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R118](#r118) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R119](#r119) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [G14](PAPERS.md#g14) |
+| [R120](#r120) | In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
+| [R121](#r121) | One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
+| [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 
 ## Details
 
@@ -897,7 +903,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows. Mohsenvand (Section XX) already has an uncharged example that one frequency combination can't settle, even at fixed temperature.
-- **Used in:** [D28](DIRECTIONS.md#d28)
+- **Used in:** [D28](DIRECTIONS.md#d28), [D32](DIRECTIONS.md#d32), [D34](DIRECTIONS.md#d34)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r79"></a>
@@ -908,6 +914,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The energy of each real wave projection increases inwards. A second argument controls the difference of two imaginary-frequency radial flows. The existing two-frequency area ceiling is due to Mohsenvand.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The quantitative lower bounds use a cap on q at the horizon, a known nonextremal parameter g and the massless shear wave equation. Frequency resolution or long causal records are required.
+- **Used in:** [D32](DIRECTIONS.md#d32)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r80"></a>
@@ -918,6 +925,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Compare two positive spectral weights after subtracting the area. The cosine weight is bounded by four times the two-exponential weight. A compactness argument and the first Dirichlet eigenvalue give the leading optimum.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes calibrated linear response, subtraction of reversible work and a known radial bound for the finite-duration error. The numbers are in model units. The optimum concerns a quotient of work and squared rate norm. Mohsenvand already gives two-sided area intervals from several optimised pulses, and those can converge faster.
+- **Used in:** [D32](DIRECTIONS.md#d32), [D33](DIRECTIONS.md#d33)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r81"></a>
@@ -1185,3 +1193,67 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
 - **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
 - **Source:** [notes](explorations/open-problems)
+
+<a id="r117"></a>
+### R117 · 🔗 Conditional
+
+**In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units.**
+
+- **Why:** A common disc free of poles controls interpolation. Two horizon constructions match the error rates even with the entire noisy response on the allowed frequencies. A separate agent given the question alone recovered both orders.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The sampling design counts readings and places no limit on time. It assumes the G12 wave and stability framework.
+- **Used in:** [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34)
+- **Source:** [G14](PAPERS.md#g14)
+
+<a id="r118"></a>
+### R118 · 🔗 Conditional
+
+**Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed.**
+
+- **Why:** A scalar trial starting at any depth bounds the optical distance to an exponential tail. A weighted radial flow estimate controls the response there. This also gives finite-pulse error bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates.
+- **Used in:** [D35](DIRECTIONS.md#d35)
+- **Source:** [G14](PAPERS.md#g14)
+
+<a id="r119"></a>
+### R119 · 🔢 Numerical
+
+**A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast.**
+
+- **Why:** Time-domain propagation on three grids and a separate frequency integration agree on both sides of the decision threshold.
+- **Weak point:** Two input splines before analytic transfer. The harmonic was selected on these examples. No rigorous global minimum duration or laboratory test.
+- **Used in:** [D33](DIRECTIONS.md#d33)
+- **Source:** [G14](PAPERS.md#g14)
+
+<a id="r120"></a>
+### R120 · 🔗 Conditional
+
+**In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area.**
+
+- **Why:** One radial inequality bounds the endpoint data. Analytic matching near any proposed accumulation gives a family along which a fixed-charge variation forces constant area. A finite local partition of the matching set extends this to several active fields.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires nonextremality, the source-free expansion, the stated inequality, finitely many canonical neutral scalars and analyticity with positive gauge coupling through the closed field range. This does not count states or give a uniform gap.
+- **Used in:** [D34](DIRECTIONS.md#d34), [D35](DIRECTIONS.md#d35), [D37](DIRECTIONS.md#d37)
+- **Source:** [G14](PAPERS.md#g14)
+
+<a id="r121"></a>
+### R121 · 🔗 Conditional
+
+**One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member.**
+
+- **Why:** Prescribe a new charged tail after crossing the earlier field range. Correct all finite shooting equations after analytic approximation. A sum of small corrections preserves every match and both local tests in one limiting action.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The construction requires an unbounded field range, a potential unbounded below and temperature growing without bound. It leaves nonzero momenta open. A higher-entropy competitor at fixed mass and charge has a different chemical potential. No outside specialist review.
+- **Used in:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Source:** [G15](PAPERS.md#g15)
+
+<a id="r122"></a>
+### R122 · 🔗 Conditional
+
+**On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known.**
+
+- **Why:** The even-part estimate behind R118 bounds the dissipative response by 16 times frequency times area divided by 15. All sufficiently small areas fit. A nonzero estimate on that record has unbounded relative error, while always returning zero attains one.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only dissipative data in the stated band, correlated adversarial errors before division by frequency and no temperature reading. The absolute area error still has a linear upper bound in the noise on this sequence.
+- **Source:** [G15](PAPERS.md#g15)

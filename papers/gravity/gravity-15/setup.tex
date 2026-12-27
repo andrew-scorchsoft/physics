@@ -1,0 +1,62 @@
+\newpage
+\section{One theory and one boundary condition}\label{setup}
+The finite-area argument in Gravity 14 (G14)~\cite{g14} uses compact bounds on both ends of the radial problem. In particular, for $S=\phi_b^2$ it assumes
+\begin{equation}\label{point}
+ 1-b^2 S/2-\frac{v}{2C}\max(0,-S_b)>0 .
+\end{equation}
+This is one ingredient of a sufficient longitudinal mode test in Gravity 12 (G12)~\cite{g12}. Here we ask whether the nonnegative homogeneous scalar form alone suffices to obtain the same finiteness, retaining the theory, boundary and regularity assumptions of G14. We allow the field to explore the full domain of the couplings.
+
+\subsection{Conventions and equations}
+Set the AdS radius to one. Use the action and radial coordinate
+\begin{align*}
+ I&=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}
+  \left[R_{\rm sc}-\tfrac12(\partial\phi)^2-U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4 x,\\
+ \D s^2&=b^{-2}\left[-f\D t^2+\frac{\D b^2}{q^2 f}+\D{\bf x}^2\right].
+\end{align*}
+Write $v=q f$, $D=q^2 f$, $K=1/Z$ and $X=U+Q^2b^4K/2$. A dot denotes $b\,\D/\D b$ and subscripts denote partial derivatives. With $p=\phi_b$, $e=bp$, $u=e^2/4$, $R=b^3/q$ and $C=-q f_b/b^2$, the background equations~\cite{g05,g14} read
+\begin{align}
+ \dot q=uq,\quad \dot f=-RC,\quad C_b=-Q^2K/q,\quad
+ X&=2D(u-3)-2qb^3 C ,\label{geom}\\
+ \dot D=(3+u)D+X/2,\qquad
+ b^2D p_b&=X_\phi-b(D+X/2)p .\label{rad}
+\end{align}
+The electric potential is $A_t=(C-g)/Q$ with $g=C(h)$. We require $q(0)=f(0)=1$, $C(0)=C_0$, $\phi=\alpha b+O(b^3)$ and smooth endpoints. The exterior has $f>0$ until a simple zero at $h$, with $q_h=q(h)>0$. Use
+\[
+ C_0=2,\quad Q=1,\quad g=1,\qquad
+ U=-6-\phi^2+O(\phi^4),\quad K=1+O(\phi^2).
+\]
+The relations $A_G\varepsilon=2C_0/3$, $A_G\rho_{\rm charge}=Q$, $Q\mu=C_0-g$ and $4\pi T=gh^2$ give the data on the first page.
+
+\take{\textbf{Theorem.}\enspace There are entire functions $U,Z$, real on the real line with $Z>0$ there, admitting solutions of these equations and boundary conditions with $h_{j+1}>2h_j$. Each has $p>0$ throughout $[0,h_j]$ and nonnegative homogeneous scalar form as defined in Section~\ref{form}. We may also require a positive definite local energy Hessian in entropy and charge density.}
+
+\newpage
+\section{The test and the construction strategy}\label{form}
+At fixed electric flux the constrained homogeneous scalar operator acting on the perturbation $\chi$ is~\cite{g05,g12}
+\[
+ \mathcal L\chi=-(bn\chi_b)_b+
+ \left[\frac{X_{\phi\phi}}{q b^4}-(ne^2/2)_b\right]\chi,\qquad n=v/b^3 .
+\]
+For optical distance $\D z=\D b/v$ the canonical variable is $\chi/b$, with Neumann boundary condition at zero. Take the usual half-line form closure from smooth functions compactly supported towards the horizon and free at the outer boundary. Equivalently start with a Neumann operator core. The potential is regular at zero and decays at the simple horizon under the expansions above.
+
+Since $p>0$, write $\chi=eY$. Direct substitution of~\eqref{geom}--\eqref{rad} gives $e\mathcal L e=2bC_{bb}-(Ce^2/2)_b=-P_b$, with
+\[
+ P=2[(1+u)C-\dot C],\quad P(0)=4,\qquad
+ L_s=bn e^2=4u q f/b^2 .
+\]
+The form on real trials becomes
+\begin{equation}\label{energy}
+ \mathcal E[Y]=\int_0^h\left(L_s Y_b^2-P_b Y^2\right)\D b .
+\end{equation}
+Indeed the product rule in the canonical variable gives the kinetic weight $v p^2$. The surface term vanishes because $p_b(0)=0$. Thus every scalar trial is covered. Real and imaginary parts add for a complex trial.
+
+\subsection{Why a whole sequence is possible}
+Choose two real functions $A,B$ of the field, with
+\begin{equation}\label{parameters}
+ W(0)=1,\qquad W_\phi=\tfrac14\phi\exp(\phi^2 A),\qquad
+ U=8W_\phi^2-6W^2,\qquad K=\exp(\phi^2 B).
+\end{equation}
+These formulae enforce both vacuum expansions and $W_\phi>0$ for $\phi>0$. For entire $A,B$ real on the real line they give entire $W,U,K,Z$. Begin with $A=B=0$.
+
+In each step, take the current analytic law and protect all fields used by previous solutions. A large new $\alpha$ lets the next solution traverse that range at very small $b$. Beyond it we prescribe $u$ and $C$, recover the law smoothly, and check that it still has representation~\eqref{parameters}. This last requirement is crucial. Without it the next step might fail to reach large fields.
+
+An analytic law cannot change only beyond a fixed field value. We therefore approximate each smooth extension by analytic increments, simultaneously restoring all finite matching conditions exactly. At the limit both the couplings and every labelled solution converge. Only the whole sequence of different labels escapes compact sets.
