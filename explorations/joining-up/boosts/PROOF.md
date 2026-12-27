@@ -52,6 +52,8 @@ A trace-only force escapes Theorem 1 if all matter with a trace is massive. That
 
 *Proof.* N_i ± F_i >= 0. So Tr[(N1+F1)X(N2+F2)X^+] + Tr[(N1-F1)X(N2-F2)X^+] >= 0, which gives one sign. Use (N1+F1), (N2-F2) and (N1-F1), (N2+F2) for the other. ∎
 
+*Note added later: for a mix of spins use pairs of spin 4 and above, with the absolute value inside the integral. See [glow, section 5](../glow/PROOF.md).*
+
 **Theorem 2 (PROVED for the example below; for other matter it needs the stated amplitude to be non-zero).** Suppose that F isn't zero. Let X(p1, p2 -> f) be the connected amplitude for two kicks of spacelike momentum p1, p2 to make a state f from the vacuum. If Tr(F1 X F2 X^+) isn't zero for an open set of p1, p2, f, the vacuum makes matter at an infinite rate, whatever the noise.
 
 *Proof.* F_j is analytic for p^2 > 0 (causality and Lorentz covariance), so it isn't zero there for almost every p^2. By Lemma 1 the final states of matter with exactly two quanta of B have, at lowest order, probability
@@ -81,6 +83,8 @@ checked against direct integration to 0.1%. So changing gravity at short distanc
 **Corollary (PROVED at lowest order, apart from the gap noted below, for matter that contains light and a massive scalar with trace coupling).** Take any linear Gaussian classical gravity on flat space, unchanged by translations, in which matter feels the record itself. Suppose its *average* response is causal and Lorentz covariant, and gives a static 1/r force at some range. Then the vacuum emits matter at an infinite rate, for every choice of noise and decoherence.
 
 *Proof.* If F_2 isn't zero, then either Theorem 1 gives infinity, or F_2 is a sum of odd powers of Q and the 1/r part is in the trace channel. If F_0 isn't zero, Theorem 2 gives infinity. ∎
+
+*Note added later: a repaired proof is in [glow, section 5](../glow/PROOF.md), not yet refereed.*
 
 **A gap.** If both parts are present, with F_2 a sum of odd powers of Q, Theorem 2 needs the full Tr(F1 X F2 X^+), including its spin-2 pieces, to be non-zero somewhere. The example shows that only for a pure trace force. An exact cancellation at every momentum looks very unlikely, but we haven't excluded it. Einstein's own response (Theorem 1) and trace-only forces (the example) don't have this gap.
 
@@ -125,6 +129,6 @@ So a classical metric with a definite value at every point, and relativistic sta
 
 - Gravity whose average pull itself breaks relativity at high boosts. This is the main way out, and section 4 says where it must start for one simple cut-off.
 - Theories where gravity follows an average of the quantum state, or decoherence reads the state (not linear in the state).
-- Noise linked to the record so that the two cancel on matter, or extra drag on matter. Then (1) fails. The "cold medium" in [quiet-vacuum](../../quiet-vacuum/escape/REPORT.md) does this.
+- Noise linked to the record so that the two cancel on matter, or extra drag on matter. Then (1) fails. (**FALSE for drag alone,** see [glow, Lemma 1](../glow/PROOF.md).) The "cold medium" in [quiet-vacuum](../../quiet-vacuum/escape/REPORT.md) does this.
 - Non-Gaussian noise, curved space, and strong coupling.
 - Subtracting the vacuum's glow by hand.
