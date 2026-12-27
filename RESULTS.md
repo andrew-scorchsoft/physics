@@ -294,6 +294,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R261](#r261) | In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/detproof.md) |
 | [R262](#r262) | Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | ✅ Proved | 👀 Read only | [G31](PAPERS.md#g31) |
 | [R263](#r263) | For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/observers/signed.md) |
+| [R288](#r288) | On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R289](#r289) | If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit. | ✅ Proved | ✍️ Worked out again | [F05](PAPERS.md#f05) |
+| [R290](#r290) | If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | ✅ Proved | 👀 Read only | [F05](PAPERS.md#f05) |
+| [R291](#r291) | At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/counts/BLIND.md) |
 
 ## Details
 
@@ -3066,3 +3070,44 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied.
 - **Used in:** [D109](DIRECTIONS.md#d109)
 - **Source:** [notes](explorations/horizon-information/observers/signed.md)
+
+<a id="r288"></a>
+### R288 · ✅ Proved
+
+**On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob.**
+
+- **Why:** One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Noise is added once to the count. This does not model faulty gates or a noisy source.
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r289"></a>
+### R289 · ✅ Proved
+
+**If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit.**
+
+- **Why:** Unbalanced rotations wash out under the normalised trace. Balanced rotations retain a fourth-order term. A cubic response uses three controlled selections of the band reflections.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A sufficient constant only. Assumes ideal gates, clean workspace and joint control on Bob’s side.
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r290"></a>
+### R290 · ✅ Proved
+
+**If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n.**
+
+- **Why:** Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Used in:** [D120](DIRECTIONS.md#d120)
+- **Source:** [F05](PAPERS.md#f05)
+
+<a id="r291"></a>
+### R291 · ✅ Proved
+
+**At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats.**
+
+- **Why:** Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c.
+- **Source:** [notes](explorations/bell-settings/counts/BLIND.md)

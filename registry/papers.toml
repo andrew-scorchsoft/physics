@@ -627,3 +627,18 @@ leaves_open = "How many points suffice in practice? Can one optimise the weights
 builds_on = ["G26"]
 ai = "OpenAI Codex with parallel AI literature searches, derivation and adversarial checks"
 checks = "Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review."
+
+[[paper]]
+id = "F05"
+title = "How precisely must one count to see a Bell violation?"
+date = "2026-12-27"
+line = "foundations"
+status = "current"
+folder = "papers/foundations/foundations-05"
+pdf = "counter.pdf"
+summary = "One lab sees a single noisy count from many perfect Bell pairs. Can the other lab rescue the signal by measuring its halves jointly?"
+verdict = "A fixed CHSH gap survives count uncertainty at a small multiple of the fourth root of the pair count. Faster growing noise hides all evidence. With independent blocks of bounded size, any diverging count noise suffices. Ideal operations and one Gaussian counter. No specialist review."
+leaves_open = "How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?"
+builds_on = ["F04"]
+ai = "OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks"
+checks = "Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant."

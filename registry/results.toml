@@ -2404,3 +2404,39 @@ checked = "read"
 claim = "For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained."
 why = "Minimise over log slopes segment by segment with a Pinney test function. The nodal multiplier gives the ground-state identity. Enlarge the collars and smooth while fixing all increments."
 weak = "Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."
+
+[[result]]
+id = "R288"
+paper = "F05"
+status = "proved"
+checked = "again"
+claim = "On n ideal Bell pairs, if Alice observes only a spin count with independent Gaussian noise of standard deviation s, the full statistical strength is at most √(3n)/(12 s² ln 2) bits, uniformly over axes and all joint measurements by Bob."
+why = "One spin-coherent measurement supplies a common classical variable. Its simulated component differs from the sharp component by mean square j/3 in sector j, and the mean total spin is at most √(3n)/2."
+weak = "Noise is added once to the count. This does not model faulty gates or a noisy source."
+
+[[result]]
+id = "R289"
+paper = "F05"
+status = "proved"
+checked = "again"
+claim = "If s is at most 0.05 times the fourth root of n, two perpendicular axes and alternating count bands give limiting inferior CHSH above 2.10 with a collective binary measurement by Bob. The measurement has a polynomial ideal circuit."
+why = "Unbalanced rotations wash out under the normalised trace. Balanced rotations retain a fourth-order term. A cubic response uses three controlled selections of the band reflections."
+weak = "A sufficient constant only. Assumes ideal gates, clean workspace and joint control on Bob’s side."
+
+[[result]]
+id = "R290"
+paper = "F05"
+status = "proved"
+checked = "read"
+claim = "If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n."
+why = "Condition on block spins, couple conditional spin means and residual fluctuations to a common Gaussian vector, then compare shifted detector laws."
+weak = "Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient."
+
+[[result]]
+id = "R291"
+exploration = "explorations/bell-settings/counts/BLIND.md"
+status = "proved"
+checked = "read"
+claim = "At fixed s=c n^(1/4), the limiting upper bound on the best worst-setting KL is √(2/π)(1+8c⁴)exp(−8c⁴)/(6c²) nats."
+why = "Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution."
+weak = "Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c."

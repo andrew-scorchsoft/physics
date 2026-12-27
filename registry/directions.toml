@@ -1869,7 +1869,7 @@ searched = "27 December 2026. See observers/signprior.md and lastprior.md."
 [[direction]]
 id = "D119"
 title = "When do macroscopic counters hide every Bell signal?"
-status = "active"
+status = "done"
 question = "Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?"
 why = "Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this."
 first = "Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence."
@@ -1877,3 +1877,21 @@ kill = "A positive limiting witness under growing count uncertainty disproves un
 from = ["F04"]
 notes = "explorations/bell-settings/counts"
 spark = "F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector."
+closest = "Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity."
+searched = "27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md."
+outcome = "R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur."
+verdict = "A limit on observing nonlocality under a measurement restriction. No universal quantum computer size ceiling."
+
+[[direction]]
+id = "D120"
+title = "How many qubits must the other laboratory measure together?"
+status = "idea"
+question = "In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?"
+why = "It would turn an observer limit into a resource estimate for collective readout."
+first = "Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds."
+kill = "A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap."
+from = ["F05", "R290"]
+notes = "explorations/bell-settings/counts/BLOCKS.md"
+spark = "A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n."
+closest = "Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts."
+searched = "27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality."
