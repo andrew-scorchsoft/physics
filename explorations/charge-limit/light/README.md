@@ -149,3 +149,32 @@ NUMERICAL, one code. The agent wasn't shown the prediction. [Its report](REPORT.
 **Why it matters.** Our reason for heavy particles failing is the large black hole rule, which only asks for more than the weak gravity charge above Δ = 5.45. A peak above 1 at Δ = 5 would mean the weak gravity charge can fall short there too, for some fields. Then our rule would be missing something.
 
 **What would kill it:** a search at Δ = 6 that stalls below 1. Then 1 might be a real ceiling after all, and our heavy results near it would need another look.
+
+### How the heavier-particle test went, 27 December 2026
+
+**All three predictions we made came out right, but only two were real tests.** The Δ = 7 one was nearly certain already: our separate heavy-particle code had seen that branch turn back at the weak gravity charge, and we should have said so. The agent wasn't told any of them. NUMERICAL, one code, three grids for each peak unless we say so. No specialist has checked it. [Report](REPORT.md) (last section), [logs and best fields](runs/heavier-climb).
+
+| Δ | Edge field | Peak, as a share of the weak gravity charge | Prediction |
+| --- | --- | --- | --- |
+| 4 | best found | 0.98990, nearly stalled | Stays below 1: **right so far** |
+| 5 | best found | 0.99795, stalled | None made |
+| 5 | second search, from 1/r⁴ | 0.99776, still creeping up when stopped (one grid) | None made |
+| 6 | plain 1/r⁸ | 0.99990 | |
+| 6 | best found | **1.00178**, stalled | Past 1 by at least 0.001: **right** |
+| 7 | plain 1/r⁸ | **1.00218** | Above 1: **right**, but expected |
+
+- **One isn't a ceiling.** The peak passes it somewhere between Δ = 5 and 6 with the best fields found. Nothing in between was run.
+- **It fits the large black hole rule,** which only asks for more than the weak gravity charge above Δ = 5.45. Below that, nothing we found goes over 1. That's support, not proof: the searches are local, so a better field at Δ = 5 could have been missed, and 0.998 leaves little room.
+- **The better fields** have a weak, wide tail, about 2% of the peak height at five times the core's size. At Δ = 6 a field that is positive everywhere already gives 1.00145.
+
+**What happens at exactly the weak gravity charge** (Δ = 6, a field from partway up the search, with strength measured against that field's own peak):
+
+- The solutions with the particle, followed up from where they begin, turn back at 0.9917. A second family exists above 1.0077.
+- **In the gap between, about 1.6% wide, we found no static solution with the particle.** The branches we could follow all lead away from it. That there are none is only a CONJECTURE, because a family joined to neither would have been missed.
+- **We can't say that nothing smooth exists there.** The solution without the particle is still there up to at least 0.9995, about half the gap. It should be unstable (ARGUED), and nobody tested that inside the gap.
+
+**Has a second code seen it?** Partly.
+
+- **Δ = 7: yes, for the part that matters.** The [separate heavy-particle code](../heavy/repeat/REPORT.md) had already followed the plain 1/r⁸ field at exactly the weak gravity charge. Its solutions turn back at 7.3148, and these turn back at 7.312, which is 0.04% apart. That code was written from scratch, by an agent who hadn't seen our answer. So the weak gravity charge isn't enough to carry this branch through. The height of the peak, 1.00218, is still from one code.
+- **Δ = 6 with the better field: no.** That overshoot is only 0.18%, so it needs its own check. The separate code does agree that the plain 1/r⁸ field just gets through at Δ = 6.
+- **Δ = 4 and 5: no.**

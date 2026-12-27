@@ -4,6 +4,7 @@
 
 **Where it stands, 27 December 2026.** The match between the two ideas was reported as exact. In our calculations it isn't, on either side:
 - **Light particles** (Δ = 2, the 2017 paper's own example) need slightly *less* than the weak gravity charge: 0.982 at most, for that edge field. [Details](light/README.md). Three codes agree, and three published curves disagree. A search over many other edge fields [stalled at 0.987](light/README.md#how-that-went-27-december-2026), on one code.
+- **In between,** the same search peaks at 0.990 for Δ = 4 and 0.998 for Δ = 5, then passes 1 for Δ = 6 (1.0018) and Δ = 7 (1.0022). We predicted the first, and both that go past 1. A second code agrees that Δ = 7 falls short. The other heights rest on one. [Details](light/README.md#how-the-heavier-particle-test-went-27-december-2026).
 - **Heavy particles** (Δ above about 5.45) need *more*: at that charge the solutions run out, and the charge that's enough seems to lie between 1.126 and 1.139 for Δ = 8. [Details](#why-heavy-particles-run-out-two-calculations-agree).
 
 NUMERICAL, with no specialist's check. It's about static solutions, not about what happens in time. It doesn't show that either idea is wrong.

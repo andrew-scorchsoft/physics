@@ -347,3 +347,105 @@ Checks before trusting it:
 - For the ring, flat-top and two-bump fields the tops rest on one grid each.
 
 Files: `search.py` (climb), `topa.py` (top in a), `auto.py` and `homo2.py` (move between edge fields), `n1.py`, `n1b.py`, `n1exp.py`, `ir1.py`, `ir2.py` (n = 1), `dhomo.py` (move between Deltas).
+
+---
+
+# Edge-field climbs at larger Delta, and Delta = 7
+
+## Short answer
+
+- **Delta = 6: a better edge field takes the top past the bound.** From the n = 8 top at 0.99990 the climb rises to **1.00178** and stalls there. Three grids agree (NUMERICAL).
+- **At q_W itself, the branch from the onset folds for that kind of field.** I followed it directly from the onset to the fold, and checked the fold on three grids.
+- **Past that fold I found no way back at the same field.** There is a second family of smooth solutions with a scalar at q_W, but only at slightly larger amplitude. Between the two is a gap, about 1.6 per cent wide in amplitude, where the only static solution I found at q_W is the one with no scalar.
+- **Delta = 5: the climb stalls below the bound,** at 0.99795 (three grids).
+- **Delta = 7, n = 8: the top is above the bound,** at 1.00218 (three grids), and the q_W branch folds, at a = 7.312.
+- **Delta = 4: the climb has nearly stalled at 0.9899** (three grids).
+- So with the best fields I found the crossing sits between Delta = 5 and 6, instead of just above 6 with n = 8. The place in between is not computed.
+
+| Delta | field | top, q/q_W | grids |
+|---|---|---|---|
+| 4 | n = 8 | 0.98566 | three (last section) |
+| 4 | climbed | 0.98990 | 90x36, 98x38, 122x50: 0.989896, 0.989895, 0.989897 |
+| 5 | n = 8 | 0.99513 | three (last section) |
+| 5 | n = 4 | 0.99544 at a = 4.90 | one, 104x42 |
+| 5 | climbed | 0.99795 | 90x36, 98x38, 122x50 all 0.997954 |
+| 6 | n = 8 | 0.99990 | three (last section) |
+| 6 | climbed | **1.00178** | 90x36, 98x38, 122x50: 1.001785, 1.001785, 1.001786 |
+| 7 | n = 8 | **1.00218** at a = 7.376 | 90x38, 104x42, 122x50: 1.002178, 1.002179, 1.002178 |
+
+DeTurck norm squared (away from the axis points) is below 1e-6 at all of these tops except the Delta = 4 climbed one, where it is a few 1e-6. The scalar has one sign throughout.
+
+## How the climbs went
+
+- Same method as before: nineteen terms, of which nine combinations are resolved. The change is `climb2.py`. At larger Delta the hump is very sharp in amplitude (curvature -15 at Delta = 4, about -30 at 5 and -35 to -55 at 6, in ln a), so the first version kept falling off the ridge. The new version puts the amplitude back at its own top after every change of shape, and works out in advance how the amplitude has to move.
+- **Delta = 6:** 0.99990, 1.00003, 1.00081, 1.00124, 1.00135, 1.00145, 1.00157, 1.00164, 1.00174, 1.00178. The last step gained 4e-5 and the remaining slope was 7e-4 per unit relative change of field, so I expect at most a few 1e-5 more here (ARGUED). I stopped it there, so "stalls" means the gains had become tiny, not that the slope was exactly zero.
+- **Delta = 5:** 0.99513, 0.99745, 0.99771, 0.99791, 0.99795, 0.99795. The last step gained 1e-6, with the predicted gain also about zero. This one really has stopped.
+- **Delta = 4:** 0.98566, 0.98669, 0.98805, 0.98923, 0.98978, 0.98984, 0.98990. The last step gained 5e-5.
+- The climbs are local. They say nothing about a separate, higher peak elsewhere among edge fields.
+- **Second start at Delta = 5, from n = 4.** I used Delta = 5 because the open question is whether another shape gets it over the bound. It went 0.99544, 0.99602, 0.99675, 0.99750, 0.99776 and I stopped it there for time, on one grid. The gains and the slope were shrinking in the same way as in the first climb, so it looks set to end near the same height, about 0.998 (ARGUED). It gives no sign of a crossing at Delta = 5, but it had not finished.
+
+**What the better fields look like.** A core much like n = 8 but slightly wider, plus **a weak, wide positive tail**: about 2 per cent of the peak value at five times the core radius. The last few steps at Delta = 5 and 6 also add a slightly negative ring just outside the core.
+
+| Delta | peak value of mu | value at r = 5, over peak | most negative value, over peak |
+|---|---|---|---|
+| 4, climbed | 7.49 | 0.014 | none |
+| 5, climbed | 6.88 | 0.022 | -0.020 at r = 1.5 |
+| 6, climbed | 6.60 | 0.024 | -0.024 at r = 1.5 |
+
+- **The negative ring is not needed for the crossing.** At Delta = 6 a field that is positive everywhere already gives 1.00145. (Tiny negative values, below 1e-4 of the peak, appear at r above 100 in some earlier fields.)
+- The tail does most of the work: it grows steadily through the early steps, while q rises.
+
+Best Delta = 6 field, as a sum of terms c(1+(r/b)^2)^(-n/2), listed as [c, b, n]:
+
+    [[8.6988, 1, 8], [-0.5188, 0.18, 4], [-0.6807, 0.25, 4], [-0.7099, 0.35, 4], [-0.4449, 0.5, 4], [0.1003, 0.71, 4], [0.5599, 1, 4], [0.4186, 1.41, 4], [-0.4128, 2, 4], [-1.0011, 2.83, 4], [-0.3827, 4, 4], [0.6597, 5.66, 4], [0.3756, 8, 4], [-0.5393, 11.3, 4], [0.0285, 16, 4], [0.5864, 22.6, 4], [-0.5297, 32, 4], [0.2416, 45, 4], [-0.0358, 64, 4]]
+
+The coefficients nearly cancel in places, so use the solution files for exact work: `sol/K6B.pkl`, `sol/K5B.pkl` and `sol/K4B.pkl`.
+
+## Delta = 6 at q_W exactly: what happens past the fold
+
+Here the field shape is fixed at the climb's fifth step (its top is 1.00157, enough to be above the bound), and a is the amplitude relative to that top. The charge is exactly q_W.
+
+| piece | what I followed | result |
+|---|---|---|
+| 1. From the onset up | scalar peak 0.016 at a = 0.9195, up to 0.571 | **folds at a = 0.99166.** Grids 90x36, 98x38, 104x42: 0.991655, 0.991659, 0.991655 |
+| 2. Past that fold | scalar peak 0.57 up to 0.83, K from 1e4 to 1.5e6 | **a falls all the way,** to 0.9356. It is slowing but had not turned |
+| 3. From larger amplitude down | from a = 1.05 | a second family, smooth. **It folds at a = 1.0077.** Grids 110x42 and 126x48: 1.00767 and 1.00761. A third, coarser one (98x38) also turned, at about 1.0078, but was poorly resolved, so I count this as two grids |
+| 4. Past that fold | two more points on each grid | a starts to rise again |
+| 5. Same field, a = 1, past the fold in q | from q/q_W = 1.00178 (best field), K from 2e4 to 2e5 | **q rises all the way,** to 1.0052 and faster at each step |
+| 6. No scalar | from the onset up in a | **still there at a = 0.9995,** inside the gap, on three grids (lapse factor Q0 at the axis dip 0.1330, 0.1329 and 0.1329) |
+
+My reading:
+
+- **"This branch folds at q_W" is NUMERICAL.** The branch joined to the onset ends at a = 0.9917 and turns back.
+- **"No smooth solution with a scalar at q_W" is not true at every amplitude.** Family 3 gives them for a above 1.0077, and pieces 1 and 2 for a below 0.9917.
+- **In the gap, 0.9917 < a < 1.0076, I found none with a scalar.** Pieces 2, 4 and 5 all move away from the gap as K grows. None turned back into it as far as I could resolve. That supports "q_W isn't enough in the gap", but it is only evidence from the branches I could reach (CONJECTURE). A family not joined to these would have been missed.
+- **There is still a static solution in the gap: the one with no scalar.** The gap lies above the onset amplitude (0.9194), so that solution should be unstable to the scalar at q_W (ARGUED). It is therefore not a safe resting place, but a static solution does exist there. So the accurate statement is about solutions with a scalar, or about stable ones. I did not test stability beyond the onset itself.
+- The same holds for n = 8 at Delta = 7: its top at 7.376 is below the published hairless a_max of 7.97.
+- I can only vouch for the hairless solution up to a = 0.9995, which covers about half the gap. Whether it reaches the top of the gap is open: extrapolating the dip suggests its own fold is near a = 1.01.
+- **Past the fold is not a proven ending.** Piece 2 stops because the grid stops resolving it (DeTurck norm squared 3e-4 at the last point), not because the solution ends. It could still turn at higher K.
+- At Delta = 5 and 4 the climbed tops are below q_W, so the question does not arise there.
+
+## Delta = 7, n = 8
+
+I carried the Delta = 6 solution at q/q_W = 1.01 to Delta = 7 in steps of 0.25, moved to a = 7.37, lowered q through the fold and then found the top in a. The top is 1.00218 at a = 7.376, with K = 2.5e4 and scalar peak 0.59. 
+
+I also checked q_W directly. The branch at q/q_W = 1 was picked up at a = 7.15, where the scalar peak is 0.297, and followed up in amplitude. **It folds at a = 7.312** (slope positive at a scalar peak of 0.502, negative at 0.525). Two finer grids (106x42, 120x48), restarted next to the fold, turn between the same two points. I did not follow it down to the onset at this Delta; at a = 7.15 it is the ordinary low-scalar branch.
+
+The n = 8 tops now read 0.9822, 0.98566, 0.99513, 0.99990, 1.00218 at Delta = 2, 4, 5, 6, 7. The gain per unit of Delta is falling (0.0095, 0.0048, 0.0023).
+
+## What failed
+
+- The first climbs (`search.py`) stopped making progress at 1.00135 and 0.99745. I replaced the stepping method and went on from there.
+- One run of the hairless branch by arclength failed, because my arclength only measures the scalar. Plain steps in amplitude worked up to a = 0.9995. Beyond that the constraint error grew fast, so I count nothing past it.
+- The hairless solutions have larger constraint error than the rest near the axis points (3e-3 to 2e-2). Away from the axis it is 1.5e-5, 9e-5 and 1.2e-3 on the three grids. I trust that they exist, less so their curvature.
+- For the second family at q_W, one regrid gave a poor point (3e-3), so I redid its fold on two finer grids.
+- The first try at an n = 4 start for Delta = 5 began at too large an amplitude (5.15) and lost resolution before its fold. I restarted it at 4.88.
+- An attempt to clear up my own jobs with a broad process command was blocked by the permission system before it ran. Nothing was stopped by it. Earlier in this round I also paused one of my own queue scripts after finding its number by name. Every job I stopped or paused was my own, and I should have used the logged number that time too.
+
+## Limits of this section
+
+- Nine resolved combinations of edge field, all smooth and symmetric about the axis.
+- Stability was not tested, and nothing was evolved in time.
+- No specialist has checked any of this.
+
+Files: `climb2.py` (climb with the amplitude kept at its top), `qw.py` (at q_W from the onset or from above), `fq.py` (past the fold in q), `wfold.py`, `wfold2.py`, `wturn.py`, `wturn7.py` (folds at q_W on several grids), `bare7.py`, `bare8.py` (no scalar), `dh2.py`, `qtop.py` (Delta = 7).
