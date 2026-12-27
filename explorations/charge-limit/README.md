@@ -103,8 +103,34 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **Also running, 27 December 2026:**
 - **Time:** has anyone followed this through time already, and could we?
-- **Why:** which condition really decides whether things stay smooth, worked out by argument. That agent writes its prediction down before it sees our numbers.
+- **Why:** finished, see below.
 - **Fermions:** do charged particles like electrons, which can't pile into one state, protect as well as the ones tested so far?
+
+## Why that charge? A partial answer
+
+**27 December 2026. One agent, not refereed.** [Report](why/REPORT.md), and [its prediction](why/PREDICTION.frozen.md), written before it opened our numbers. It wasn't fully blind, because its instructions listed the possible conditions.
+
+Two different things have to hold for smooth solutions to carry on at any strength (CONJECTURE):
+
+1. **A small charged lump has to hold together.** For matter treated as charged dust, that needs more electric push than gravity: a short proof, PROVED for dust only and possibly known already. The edge of the universe adds a little trapping energy, which turns the condition into roughly the weak gravity charge (ARGUED). It's only sharp for heavy particles.
+2. **A wide, even middle has to hold together** once the field is very strong. That needs the stricter large black hole condition from our first prediction. In quick one-dimensional runs, nothing weaker was enough (NUMERICAL, one method).
+
+**What it would mean.** For light particles the second condition asks for less, so only the first matters, and it happens to sit close to the weak gravity charge. The 2017 paper showed full solutions only for a light particle. So the match would be partly explained and partly an accident of which case was tested.
+
+**How its prediction did against our earlier runs**
+
+| It said | Our runs |
+| --- | --- |
+| Δ = 8 and Δ = 10 stop at the weak gravity charge | Right |
+| Δ = 8 stops near strength 9 | **Wrong.** It stops at 7.245 |
+| Δ = 6 stops at the weak gravity charge | **Not seen** up to 7.73 |
+| Δ = 8 at 1.05 and 1.10 times that charge also stops | Not seen up to 8.27 and 9.18, so undecided |
+
+**What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
+- Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test.
+- Δ = 8 at 1.05 and 1.10 times the charge should end at higher strength.
+
+We found no earlier version of this explanation, after searching 201 papers that cite the originals, arXiv, Zenodo and the web on 27 December 2026. It was mostly a keyword search, so it isn't a full one.
 
 ## What each outcome would mean
 
