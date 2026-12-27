@@ -53,7 +53,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
-| Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Idea | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Active | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
 
 ## How scoring works
 
@@ -725,7 +725,7 @@ Under D42 with the Maxwell coefficient bounded above and away from zero, do glob
 <a id="d57"></a>
 ### D57 · Can the fourth derivatives stay bounded in the charged horizon problem?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas?
 

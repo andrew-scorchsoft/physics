@@ -781,7 +781,7 @@ verdict = "conditional"
 [[direction]]
 id = "D57"
 title = "Can the fourth derivatives stay bounded in the charged horizon problem?"
-status = "idea"
+status = "active"
 question = "With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas?"
 why = "The same electric correction that restores the energy margin in G20 drives the fourth derivative of the gauge coefficient out of bounds. A higher-order calculation could distinguish a limitation of this estimate from a genuine restriction on the action."
 first = "Retain the next term in both the radial background and the wave energy. Test whether a correction proportional to k still gives a positive margin and whether the joins can keep four field derivatives bounded."
