@@ -87,4 +87,3 @@ This is a positive multiple, to relative error $o(1)$, of $L^{-2}X^{3/2}M_L^2$. 
 ## Inverting the formula
 
 The [saddle estimate](PROFILE.md) gives $\log I(a,x)=-2(\log x-\log\log x)^2+O(\log x)$. Hence the proposed shift in (2) is $O(\log^2 x)$. On the mass of a face integral, $d=O(\log x/x)$ with probability tending to one. Changing $x$ by $O(\log^2 x)$ changes the integrand there by a factor $1+o(1)$. Apply the same concentration at both arguments, on one common interval $d\le C\log x/x$, to control both tails relatively. The power of $x$ changes by $1+o(1)$ too. Thus on substituting the proposed centre plus any fixed $s$ in (1), the standard deviation tends to $e^{\gamma s}$. Strict monotonicity traps the exact centre between the proposed centre plus or minus any positive constant, proving (2).
-

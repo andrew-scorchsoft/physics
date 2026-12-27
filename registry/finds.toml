@@ -948,9 +948,9 @@ result = "R144"
 why = "Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed."
 
 [[write]]
-title = "Can a smooth detector recover a wave on one causal set?"
-finds = ["N78", "N79", "N81", "N84"]
-why = "The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives recovery and N84 closes the probability gap for all fixed powers."
+title = "How do fixed weights and direct links compare with the G21 detector?"
+finds = ["N78", "N79"]
+why = "G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus."
 needs = "Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
 
 [[write]]
@@ -969,8 +969,8 @@ closest = "Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.
 ours = "One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources."
 search = "full"
 searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed."
-paper = "worth writing"
-paper_note = "Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
 tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."
 
 [[find]]
@@ -983,6 +983,20 @@ closest = "N81 gives the mean-square transition and one sufficient escape range.
 ours = "A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources."
 search = "full"
 searched = "27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material."
-paper = "worth writing"
-paper_note = "Combine with N81. Include a separate proof of the short-interval law and state the remaining uncertainty over critical constants."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
 tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact."
+
+[[find]]
+id = "N87"
+title = "One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime."
+size = "useful"
+results = ["R158", "R159"]
+use = "Researchers can distinguish typical propagation failure from rare samples and compare smoothing schedules in a model where the mean wave stays correct throughout."
+closest = "G13 identifies growth for point sources in a different order of limits. Pitchford's two-dimensional action has its own Gaussian threshold. Bai's public metadata describes response thinning and finite detectors."
+ours = "A relative variance asymptotic with a signed endpoint integral, an additive o(1) crossing and a Gaussian limit for the whole sampled inverse in one joint limit. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits."
+paper = "G21"
+paper_note = "One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band."
+tell = "Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material."

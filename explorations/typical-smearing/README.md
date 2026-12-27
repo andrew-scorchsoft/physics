@@ -70,6 +70,6 @@ The last script requires `python-flint==0.9.0`. [The switch test](check_switch.p
 
 Independent AI readers checked the operator estimates, stochastic integrals, selection of hidden points, treatment of paths across them and the shorter time regime. The [search record](PRIOR.md) credits earlier results and identifies inaccessible material. We found no earlier example of this combined probability bound in the sources checked. This is a working proof awaiting outside specialist review. It gives no direct astronomical prediction or exclusion of causal-set theory.
 
-## What remains open
+## Subsequent result
 
-[The next question](../../DIRECTIONS.md#d52) is whether the mean-square transition has a leading constant. [The corresponding probability question](../../DIRECTIONS.md#d54) is whether the two thresholds coincide at that precision. A divergence of variance still cannot settle the probability question inside the band.
+[The detector transition](../detector-threshold) answers D52 and D54 for these same windows. The [combined paper](../../papers/gravity/gravity-21) derives the centre to additive $o(1)$ and finds a Gaussian law for the entire detector on the transition scale. The numerical onset and the effect of other pulse shapes remain open.

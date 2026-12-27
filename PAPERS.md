@@ -306,7 +306,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124)
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical growth is exponential (D40), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts.
-- **Questions it raised:** [D40](DIRECTIONS.md#d40), [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Questions it raised:** [D40](DIRECTIONS.md#d40)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F.
 
@@ -370,3 +370,19 @@ What Bell tests lose when the two sides choose their settings independently, and
 - **Questions it raised:** [D23](DIRECTIONS.md#d23), [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
+
+<a id="g21"></a>
+## G21 · When a wave survives on a random spacetime
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+
+For one six-layer causal-set inverse we locate the smearing threshold between a reliable wave reading and a typical failure. The signed reading has a Gaussian law in the transition limit, even though the same random points set every weight and feed the detector.
+
+**Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
+
+- **Builds on:** [G13](PAPERS.md#g13)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+- **What it leaves open:** Can the endpoint integral and finite-density errors be enclosed well enough to plan a simulation? What changes for rounded windows?
+- **Questions it raised:** [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59)
+- **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Finite tests cover contacts, switches and 177,138 patterns, with two numerical checks of the projected limiting coefficient.

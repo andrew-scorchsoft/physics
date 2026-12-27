@@ -1081,3 +1081,23 @@ checked = "read"
 claim = "The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T."
 why = "Use six switches near the logarithmic scale, including two inside the windows. A short evolution controls the fields arriving at the outside switches. The degree-six coefficient survives count changes and interference from other groups. Combine with the four-switch estimates and R149."
 weak = "The constants in the sufficient conditions differ. The proof does not decide whether the variance and probability thresholds coincide to leading constant, or imply a physical observation. AI review only."
+
+[[result]]
+id = "R158"
+paper = "G21"
+exploration = "explorations/detector-threshold/LOCATION.md"
+status = "proved"
+checked = "read"
+claim = "For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*)."
+why = "Retain the signed changes of counts on both ends. Low frequencies of the tilted pulses determine their norms, and a projected renewal density determines their transverse overlap."
+weak = "One linear inverse on one pulse family. The integral in K is not numerically enclosed and the remainder is asymptotic. The spectral estimate is computer-assisted. AI review only."
+
+[[result]]
+id = "R159"
+paper = "G21"
+exploration = "explorations/detector-threshold/GAUSSIAN.md"
+status = "proved"
+checked = "read"
+claim = "In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery."
+why = "Estimate weighted squares of the causal integrals on one Poisson process to prove concentration of the conditional variance. Transfer to the full reading by the all-order estimate. R154 supplies escape far above the band."
+weak = "The Gaussian assertion is local to the stated band. This is convergence in probability over sprinklings, with no assertion about almost sure convergence along a coupled refinement or a real-world observation. AI review only."

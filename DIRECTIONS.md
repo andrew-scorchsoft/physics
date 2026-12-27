@@ -67,8 +67,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
-| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Active | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
-| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Active | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
+| Not yet | [D58 · Can the detector crossing be tested at a feasible density?](#d58) | Idea | For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation? |
+| Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Idea | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
 
 ## How scoring works
 
@@ -803,32 +805,62 @@ For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading conv
 <a id="d52"></a>
 ### D52 · Where is the centre of the mean-square transition?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
 
 - **Why it matters:** First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
 - **First step:** Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends.
 - **What would kill it:** Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION.
+- **How it ended:** R158. The limit in the stated apparatus convention is (R+1)/(2√R λ*), with λ* about 1.259324. G21 also gives the centre to additive o(1) using the signed endpoint integral.
 - **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
 - **What we saw:** TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T.
 - **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
-- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d54"></a>
 ### D54 · Does the typical detector fail at the mean-square critical constant?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?
 
 - **Why it matters:** The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime.
 - **First step:** Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each.
 - **What would kill it:** A uniform interval bound covering every divergent-variance sequence would exclude a gap. A single sequence with diverging variance and convergence in probability would establish one.
+- **How it ended:** R159. There is no such gap. Across the logarithmic band the standardised whole detector has a normal limit. Recovery in probability and in mean square are equivalent for every allowed schedule.
 - **Grows from:** [G13](PAPERS.md#g13), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
 - **What we saw:** LOG pays a polynomial price to keep six specified bits. TRANSITION constrains the width in variance but gives no lower bound for a typical sample in that band.
 - **Closest published work:** Kim and Yi (2009.09658) separate the probability and variance thresholds of a different stochastic equation. D51 controls only the order of the two thresholds here. Searched: 27 December 2026. See the final logarithmic-scale search in typical-smearing/PRIOR.md and the comparison in smearing-limit/PRIOR.md.
-- **Working notes:** [explorations/typical-smearing](explorations/typical-smearing)
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d58"></a>
+### D58 · Can the detector crossing be tested at a feasible density?
+
+**Not scored yet · Idea**
+
+For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation?
+
+- **Why it matters:** First priority after G21. The asymptotic centre gives a simulation target, but no error bar at accessible densities.
+- **First step:** First enclose the step integral using the damped rest-frame bounds in PROFILE. Then compare the projected renewal sum with its limiting gamma series using explicit tails.
+- **What would kill it:** If the first certified density makes the full apparatus computationally infeasible, give that bound and identify which remainder prevents a useful test. A leading exponential alone cannot count as a successful prediction.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+- **What we saw:** The limiting coefficient λ* is enclosed in an interval of width 2 × 10⁻⁹, but the factor m includes a signed count change that survives even at low frequency.
+- **Closest published work:** G13 Appendix J and its interval calculation concern point growth. They do not enclose a sampled detector prefactor. Searched: 27 December 2026. See detector-threshold/PRIOR.md including the explicit crossing search.
+
+<a id="d59"></a>
+### D59 · How much does detector shape change the threshold?
+
+**Not scored yet · Idea**
+
+Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre?
+
+- **Why it matters:** Second priority after G21. It distinguishes what comes from propagation from what the chosen profile imposes.
+- **First step:** Keep the exponential of minus log squared distance to a face, first on two balls. Compare the transverse width of the tilted mass with the L times square root of X scale of the central steps.
+- **What would kill it:** If the two transverse scales coincide or their order reverses, a replacement by the local fourth moment of the transverse pulse must be justified afresh.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158)
+- **What we saw:** In LOCATION the fourth power of the transverse pulse appears because the central displacement is much narrower than a flat face.
+- **Closest published work:** Known lognormal saddle estimates control scalar integrals. G21 uses two flat faces and two unscaled transverse profiles at each end. Searched: 27 December 2026. See detector-threshold/PRIOR.md on other smooth profiles and detector geometry.
 
 ## Add a direction
 

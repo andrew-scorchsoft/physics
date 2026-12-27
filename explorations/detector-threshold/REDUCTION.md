@@ -130,4 +130,3 @@ $$
 $$
 
 All intermediate positions between contributing endpoints lie in the causal hull, so the full convolution applies. The squared envelope has integral $O(L^2)$ up to powers of $X$, by the radial estimate in [the Gaussian proof](GAUSSIAN.md). Integrate $z,q$ first, use $\epsilon\|v\|_1\le\Lambda^2$, and bound the remaining volume by $O(T^4)$. Hence $\mathbb EF^2\lesssim_* b^4 L^2$. The [lower estimate](LOWER.md) gives the reverse inequality up to powers of $X$. In particular (1) is small relative to the standard deviation of the approximation. The term without exponential growth is negligible even at the smallest fixed positive $X/\log T$.
-

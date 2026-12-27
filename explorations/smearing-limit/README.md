@@ -60,7 +60,6 @@ python explorations/smearing-limit/check_contacts.py
 
 The [literature review](PRIOR.md) separates the known thinning formula, spectral representation and moment cancellation from the question about the recursive inverse on one sample. We found no earlier example of the combined bounds in the accessible sources. Related material by Bai is embargoed, and the search records other access limits. No outside specialist has checked these arguments.
 
-## What remains open
+## Subsequent result
 
-1. [D52](../../DIRECTIONS.md#d52) asks for the location of the mean-square transition. Does the ratio of its centre to $\log T$ tend to a constant for this rule and apparatus?
-2. [D54](../../DIRECTIONS.md#d54) asks whether typical failure starts at the very same constant.
+[The detector transition](../detector-threshold) answers D52 and D54 for these same windows. The [combined paper](../../papers/gravity/gravity-21) derives the centre to additive $o(1)$ and finds a Gaussian law for the entire detector on the transition scale. The numerical onset and the effect of other pulse shapes remain open.

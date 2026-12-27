@@ -357,3 +357,18 @@ leaves_open = "With independent settings, the most evidence per run lies somewhe
 builds_on = ["F01"]
 ai = "Claude"
 checks = "Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read."
+
+[[paper]]
+id = "G21"
+title = "When a wave survives on a random spacetime"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-21"
+pdf = "when-a-wave-survives.pdf"
+summary = "For one six-layer causal-set inverse we locate the smearing threshold between a reliable wave reading and a typical failure. The signed reading has a Gaussian law in the transition limit, even though the same random points set every weight and feed the detector."
+verdict = "A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only."
+leaves_open = "Can the endpoint integral and finite-density errors be enclosed well enough to plan a simulation? What changes for rounded windows?"
+builds_on = ["G13"]
+ai = "OpenAI Codex with parallel derivations, searches and separate proof readers"
+checks = "Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Finite tests cover contacts, switches and 177,138 patterns, with two numerical checks of the projected limiting coefficient."

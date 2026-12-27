@@ -149,6 +149,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R152](#r152) | For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/POINT.md) |
 | [R153](#r153) | For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/GEOMETRY.md) |
 | [R154](#r154) | The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/README.md) |
+| [R158](#r158) | For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R159](#r159) | In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -1410,3 +1412,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The constants in the sufficient conditions differ. The proof does not decide whether the variance and probability thresholds coincide to leading constant, or imply a physical observation. AI review only.
 - **Used in:** [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
 - **Source:** [notes](explorations/typical-smearing/README.md)
+
+<a id="r158"></a>
+### R158 · ✅ Proved
+
+**For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*).**
+
+- **Why:** Retain the signed changes of counts on both ends. Low frequencies of the tilted pulses determine their norms, and a projected renewal density determines their transverse overlap.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One linear inverse on one pulse family. The integral in K is not numerically enclosed and the remainder is asymptotic. The spectral estimate is computer-assisted. AI review only.
+- **Used in:** [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r159"></a>
+### R159 · ✅ Proved
+
+**In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery.**
+
+- **Why:** Estimate weighted squares of the causal integrals on one Poisson process to prove concentration of the conditional variance. Transfer to the full reading by the all-order estimate. R154 supplies escape far above the band.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The Gaussian assertion is local to the stated band. This is convergence in probability over sprinklings, with no assertion about almost sure convergence along a coupled refinement or a real-world observation. AI review only.
+- **Used in:** [D58](DIRECTIONS.md#d58)
+- **Source:** [G21](PAPERS.md#g21)

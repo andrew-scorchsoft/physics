@@ -34,6 +34,7 @@ flowchart TD
     G13["G13<br/>Noise on causal sets"]
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
+    G21["G21<br/>Wave detection threshold"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -68,6 +69,7 @@ flowchart TD
   G12 --> G15
   G14 --> G15
   F01 --> F02
+  G13 --> G21
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -140,6 +142,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R149](RESULTS.md#r149) With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave. | None | [D51](DIRECTIONS.md#d51) |
 | [R152](RESULTS.md#r152) For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works. | None | [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54) |
 | [R154](RESULTS.md#r154) The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | None | [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54) |
+| [R158](RESULTS.md#r158) For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*). | None | [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59) |
+| [R159](RESULTS.md#r159) In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery. | None | [D58](DIRECTIONS.md#d58) |
 
 ## The thread running through it
 
