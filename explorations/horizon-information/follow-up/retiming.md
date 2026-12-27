@@ -1,6 +1,6 @@
 # D83 · A retimed encounter at the minimum of the original lapse
 
-**Claim for review.** In the single angular theory of [Gravity 27 v1, §2](../manuscripts/pulses/body.tex) with an allowed smooth continuation (take the exact inverse-square tail), there is a sequence of smooth one-exterior preparations with incident energy tending to zero for which at the marked radius $b=1/2$,
+**Claim for review.** In the single angular theory of [Gravity 27 v1, §2](https://github.com/andrew-scorchsoft/physics/blob/8bd36e0bfee858949c279d3076d26aa6f3859f31/explorations/horizon-information/manuscripts/pulses/body.tex) with an allowed smooth continuation (take the exact inverse-square tail), there is a sequence of smooth one-exterior preparations with incident energy tending to zero for which at the marked radius $b=1/2$,
 $$
  -(\nabla\chi)^2\ \ge c_* \epsilon^{p-1}\to\infty,\qquad
  1/2<p<1 .
@@ -36,7 +36,7 @@ For $v\le C_0/\epsilon$ with any fixed $C_0$ (including a fixed extra width for 
 $$
  |\mathcal I'|\le |a|+(2r_h)^{-1}\int_0^v |a| .
 $$
-This follows by the positive comparison for $r\phi$ in [v1](../manuscripts/pulses/positive.tex). It gives $O(\epsilon)$ before and $O(\epsilon^p)$ after the second onset. Hence $I\lesssim \epsilon^{2p-1}=o(1)$, improving the bootstrap. On the first bump a fixed amount of $\int a^2/\epsilon^2$ yields $M(1)\gtrsim\epsilon^2$ by the tube formula. Exterior continuation is legitimate: the same comparison bounds $\phi$ outside $R$, then $\theta=a+\int_R^r c_\xi\phi\,d\xi-c\phi$ is bounded there. On $[r_s,R]$ use the redshift estimates and radial integral. Transport of $r\tau$ gives finite bounds for each fixed $\epsilon$.
+This follows by the positive comparison for $r\phi$ in [v1](https://github.com/andrew-scorchsoft/physics/blob/8bd36e0bfee858949c279d3076d26aa6f3859f31/explorations/horizon-information/manuscripts/pulses/positive.tex). It gives $O(\epsilon)$ before and $O(\epsilon^p)$ after the second onset. Hence $I\lesssim \epsilon^{2p-1}=o(1)$, improving the bootstrap. On the first bump a fixed amount of $\int a^2/\epsilon^2$ yields $M(1)\gtrsim\epsilon^2$ by the tube formula. Exterior continuation is legitimate: the same comparison bounds $\phi$ outside $R$, then $\theta=a+\int_R^r c_\xi\phi\,d\xi-c\phi$ is bounded there. On $[r_s,R]$ use the redshift estimates and radial integral. Transport of $r\tau$ gives finite bounds for each fixed $\epsilon$.
 
 ## 2. Positive transport inside
 
