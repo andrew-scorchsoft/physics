@@ -1,15 +1,15 @@
-# Proof: gravity that can't entangle, with a relativistic average law, makes the vacuum glow without limit
+# Proof: gravity that can't entangle, with a relativistic average law, makes the vacuum glow without limit, at first order
 
-**27 December 2026. AI work. Refereed, with repairs that nobody else has read. No specialist has checked it.** [The referee](REFEREE.md) says it stands with changes. A [blind solver](blind/REPORT.md) reached the same theorem from the question alone. The changes are in, and [listed at the end](#8-what-changed-after-the-referee). They need a fresh reader.
+**27 December 2026. AI work. Refereed twice by AI agents. No specialist has checked it.** The [first referee](REFEREE.md) and the [second](REFEREE-2.md) both say that it stands with changes. A [blind solver](blind/REPORT.md) reached the same theorem from the question alone. The second referee's wording repairs are in, and [listed at the end](#8-what-changed-since-the-second-referee). They add no new mathematics.
 
 | Part | Label |
 | --- | --- |
 | Section 2: the four-rate lemma | PROVED at first order. **KNOWN for two qubits and for two oscillators.** For general systems it's the same short argument |
-| Section 3: the lemma for fields | PROVED at first order, given the setting. **Rewritten since the referee** |
-| Section 4: the least glow, and the main theorem | PROVED at first order, given the setting. **The sharp bound and the last step are new since the referee** |
+| Section 3: the lemma for fields | PROVED at first order, given the setting. Refereed |
+| Section 4: the least glow, and the main theorem | PROVED at first order, given the setting. Refereed |
 | Section 5: which assumptions do the work, with counterexamples | PROVED at first order. The totals in 5.2 are NUMERICAL |
 | Section 6: an exact inequality | **KNOWN mathematics.** Its use here isn't ours either: the blind solver found it |
-| Kicks that act on both species at once | **Open** for relativistic matter |
+| The theorem with kicks that act on both species at once | **FALSE without causality** ([joint-kicks](joint-kicks/PROOF.md), section 3). Open with it |
 
 Units hbar = c = 1. Signature (-,+,+,+). For timelike P, s = -P² > 0. "Future" means positive energy. G_i below is always a rate, never Newton's constant.
 
@@ -78,8 +78,8 @@ It's two bounds of a known kind, added. In words: *if 1 pushes 2, then 2 must so
 
 T(P) isn't an oscillator, and a steady rate can't be expanded in endless space. This order of limits deals with both.
 
-1. **Box first.** Multiply every kernel by f(x) f(y), with f smooth, 1 inside the box and 0 far away. Suppose the rate is finite, or there's nothing to prove. Let ε → 0 at fixed box. The test vectors have exactly zero weight in the input, so (3) and its partner hold with the boxed kernels.
-2. **Packets.** Choose a patch A of future timelike momenta with s in the common range. Let a = ∫ phi_1(x) e·T_1(x)|0>, where phi_1's momenta lie in A and e is a direction in spin space, at rest with P. Take b likewise for species 2. In momentum, <a|T_1|0> is phi_1* R_1. It's smooth because R_1 is, so the packet fades fast in space and in time. T is Hermitian, so <0|T_1|a> is its conjugate: *the same packet describes emission and absorption.* a is exactly at right angles to the vacuum, because A doesn't contain P = 0.
+1. **Box first.** Multiply every kernel by f(x) f(y), with f smooth, 1 inside the box and 0 far away. Suppose that the rate is finite and can be expanded, as item 2 of section 1 says. Let ε → 0 at fixed box. The test vectors have exactly zero weight in the input, so (3) and its partner hold with the boxed kernels.
+2. **Packets.** Choose a patch A of momenta with its closure inside the future cone and the common range, so that the totals are finite. Let a = ∫ phi_1(x) e·T_1(x)|0>, where phi_1's momenta lie in A and e is a direction in spin space, at rest with P. Take b likewise for species 2. In momentum, <a|T_1|0> is phi_1* R_1. It's smooth because R_1 is, so the packet fades fast in space and in time. T is Hermitian, so <0|T_1|a> is its conjugate: *the same packet describes emission and absorption.* The packets carry a factor R_i, which is smooth and positive, so we divide it out. a is exactly at right angles to the vacuum, because A doesn't contain P = 0.
 3. **Then let the box grow.** The packets fade before they reach its walls, so f drops out.
 4. **Patches.** Each chance is >= 0 for every packet in A. A linear form that's >= 0 on every smooth function >= 0 is a measure. So G_i and A_i are measures on A, for each direction e. Now take any smooth psi inside A with |psi| <= 1. Write it as phi_1 phi_2*, with |phi_1|² <= |psi| and |phi_2|² as close as we like to |psi|. Then (3) and its partner bound the pull, the direct force and the shared noise, smeared with psi, by the measures of A. Subtract as in section 2, and take the best psi:
 
@@ -93,6 +93,8 @@ T(P) isn't an oscillator, and a steady rate can't be expanded in endless space. 
 `field.py` checks this on a small field: two scalars on a ring, T = :chi²:, 49 states, a finite time window and memory. With the least noise that (2) allows, no input entangles. With 0.8 of it, a pair next to a vacuum does. The vacuum next to a vacuum never does.
 
 ## 4. The main theorem
+
+*In one line: the glow can't be both finite and first order in gravity's strength.*
 
 **Lemma 2 (PROVED).** For either sign of D_1,
 
@@ -116,19 +118,21 @@ The referee found this form, and we checked the proof line by line. It replaces 
 
 `floor.py` reaches (6) by brute force to 1 part in 10¹¹. The first case is the glow result's own floor. *The second is new to us: pure friction, F = i|F|, was dark there, and here it must glow at |F|/4.*
 
-**Theorem (PROVED at first order. Refereed, with repairs that nobody else has read).** Take the setting in section 1. Suppose that, in one spin part j,
+**Theorem (PROVED at first order. Refereed).** Take the setting in section 1. Suppose that, in one spin part j,
 
 - the pull F_21 is causal, relativistic and not zero
 - the drag D_1 on the species that pushes is relativistic
 - both species have smooth, positive pair strengths on a common range of s.
 
-**Then no such theory makes matter from the vacuum at a finite rate,** summed over both species.
+**Then no such theory makes matter from the vacuum at a finite rate,** summed over both species, **if that rate can be expanded to first order in ε, as assumption 2 says.** A rate that goes as the square root of ε, say, isn't ruled out.
 
 *Proof.*
 
 - *The pull reaches the range.* F_21's spin-j part f(z), z = P², is analytic away from z <= 0, because it's causal and relativistic. If its edge value on the cut were zero over a whole stretch of s, we could join f to zero across that stretch, and the joined function would be analytic. It would then be zero everywhere. So F_21 isn't zero on the common range.
-- *One patch.* Choose a small patch A there with c = |F_21|(A) > 0. Let R_1 and R_2 be at least r > 0 on it. If F_21 isn't a measure on A, then (4') says that the noise on A is infinite, and we're done.
-- *Every boost of it.* There are endlessly many boosts L_n whose patches L_n A don't overlap. F_21 and D_1 are relativistic, and are plain numbers in spin space. So |F_21|(L_n A) = c and D_1(L_n A) = D_1(A) for every n. By (4') and (5), each patch glows at a rate of at least r [sqrt(D_1(A)² + c²) - D_1(A)]/(2 pi)⁴. That's the same positive number every time. The sum is infinite. ∎
+- *One patch.* Choose a small patch A there with c = |F_21|(A) > 0. Let R_1 and R_2 be at least r > 0 on it. The noise totals on A are finite, so by (4') F_21 is a measure there, and c is finite too.
+- *Every boost of it.* There are endlessly many boosts L_n whose patches L_n A don't overlap. F_21 and D_1 are relativistic, and are plain numbers in spin space. So |F_21|(L_n A) = c and D_1(L_n A) = D_1(A) for every n. By (4') and (5), each patch glows at a rate of at least r [sqrt(D_1(A)² + c²) - D_1(A)]/(2 pi)⁴. That's the same positive number every time. The sum is infinite, which contradicts a finite rate. ∎
+
+*Why chances are enough.* (3) bounds the chance of ending in one packet. Packets from patches that don't overlap are orthogonal, so these chances add up to at most the chance that anything is made. Infinite chance means infinite number and energy. Rare, huge bursts can get round the inequality in section 6, but not this one.
 
 The noise may have any frame, any spikes, and any ties between species.
 
@@ -162,7 +166,7 @@ with the same [ ... ] as in (7).
 | "Can't entangle" for excited matter | A cold common bath: dark | PROVED |
 | A pull that isn't zero | Drag alone can be dark | KNOWN (see [SEARCH.md](SEARCH.md)) |
 | Linear in the state, or subtracting the vacuum by hand | Nothing here applies | |
-| Kicks on one species at a time | Open for relativistic matter. See 5.3 | |
+| Kicks on one species at a time | Finite glow, in a model that isn't shown to be causal. See 5.3 | PROVED for separate packets |
 
 ### 5.1 The best counterexample: gravity that acts only on particles already there
 
@@ -178,6 +182,7 @@ Write T_i = S_i + (the part that makes or absorbs pairs), for a *free* massive f
 **Is it really relativistic? Only shown at first order.** Diósi ([2206.05701](https://arxiv.org/abs/2206.05701)) takes apart a similar idea of Poulin's, with memoryless noise built from the positive- and negative-frequency parts of a field. They show that it isn't Lorentz invariant, "undermined by the non-locality" of those parts. Here's how far that reaches us.
 
 - *Their direct disproof doesn't.* Poulin's jumps use the field's momentum pi, which isn't a scalar. So a particle of energy E decays at a rate that grows as E, where time dilation needs 1/E. S_i is a scalar, or a proper tensor. Its kick rate times E is the same at every speed, as above.
+- *Their general argument reaches further.* If the state decays step by step, two observers' "states now" differ by some decay, so no unitary boost links them (their section III and figure 1). That bites on any step-by-step version of ours. It doesn't bite on one map from before the box to after it, which is all we claim.
 - *At first order the whole map can be covariant (PROVED).* S_1 and S_2 commute, so the direct force needs no time order. For the noise, choose K = (1/2) ∫∫ M(x-y) S(y) S(x), with no time order either. Every piece is then a scalar kernel times scalar operators, so a boost of the input just boosts the output, in a boosted box.
 - *That is a choice.* Build the step from noise acting moment by moment, and K comes out time-ordered. The difference is a one-species term with M(x-y) [S(x), S(y)], which doesn't vanish outside the light cone. **So a frame does get in, even at first order,** as a shift in a particle's energy. In a model with one space dimension, energy times shift is 0.279, 0.452 and 0.278 at momenta 0, m and 3m (NUMERICAL, `repairs.py`). A scalar shift would be constant. It doesn't touch the vacuum, the rates or the pull between species, and a one-species term of our own choosing cancels it.
 - *Beyond first order,* the steps themselves have to be put in order, and S(x) and S(y) don't commute outside the light cone. We have no covariant version. **Whether one exists is open.** Weinberg's warning about locality, which Diósi cites, suggests not.
@@ -219,7 +224,11 @@ Over all pairs with s > 4 m², c = 0.01 and strength s², the total is 123 in th
 
 Suppose a kick is a joint operation, such as "a flash happens where species 2 is, and pushes species 1". Then the noise on 1 in the presence of matter can differ from the noise in the vacuum, and (3) says nothing about the vacuum directly. If the kicks are local operators, the vacuum can't be exactly dark: by the Reeh-Schlieder theorem, a local operator that leaves the vacuum alone is just a number (PROVED).
 
-For slow matter such models exist. Tilloy's flashes ([1709.03809](https://arxiv.org/abs/1709.03809), equations 7 to 9) each act on one particle and then push all the others. Carney and Taylor ([2301.08378](https://arxiv.org/abs/2301.08378)) build a version of any potential in which "the interaction generates no entanglement". Neither is relativistic. **For relativistic matter it's open whether the glow must be infinite.** This is the largest gap in the theorem.
+For slow matter such models exist. Tilloy's flashes ([1709.03809](https://arxiv.org/abs/1709.03809), equations 7 to 9) each act on one particle and then push all the others. Carney and Taylor ([2301.08378](https://arxiv.org/abs/2301.08378)) build a version of any potential in which "the interaction generates no entanglement". Neither is relativistic. **For relativistic matter the theorem fails if joint kicks are allowed and nothing else is asked.** [Rare, violent flashes](joint-kicks/PROOF.md) keep the pull and the pusher's drag relativistic, can't entangle, and make a finite glow. They act on whole packets, and nobody has shown that the average law can be causal. **Whether a causal version exists is open.** This is the largest gap.
+
+- *What's refereed.* The second referee checked the flash example for separate packets. They also sketch a version for free fields, unchanged by shifts, with a pull that's linear for every input. **That version is unrefereed,** and we don't rely on it.
+- *What it breaks.* Section 5.1 is dark because its pull vanishes at timelike P. The flashes have a pull there. So they break the second half of the proof, "a relativistic pull on one patch, plus relativistic drag, means infinite glow". That half needs one-species kicks.
+- *What survives.* [joint-kicks](joint-kicks/PROOF.md) has an exact lower bound on the glow for such kicks, under stronger assumptions.
 
 ### 5.4 Is it physical that Einstein's response is real at timelike P?
 
@@ -239,7 +248,9 @@ The [blind solver](blind/REPORT.md) (step 4) found a second route. Start species
 
 **What it adds.** Let X destroy one packet of species 1, so X|0> = 0. Then
 
-  chance of finding the packet, from the vacuum >= || E*(X)⁺ |0> ||².
+  <X⁺X>, from the vacuum, >= || E*(X)⁺ |0> ||².
+
+If X = |0><a|, the left side is the chance of finding the packet. If X is a field operator such as ab, it's the average number of *pairs*, roughly the average of N², not N.
 
 The right side is set by how species 1's average answers to species 2. *A receiver that answers must sometimes answer when nothing is there.* This needs no weak coupling, no list of operators and no word about noise or drag.
 
@@ -247,26 +258,27 @@ The right side is set by how species 1's average answers to species 2. *A receiv
 
 - *It needs the helper.* A plain swap never entangles a product of pure states and leaves the vacuum dark, yet it breaks (8). So (8) doesn't follow from assumption 6. A short step doesn't need the helper: excited inputs do the job in section 2.
 - *It's second order in the pull,* where (4) is first order.
-- **It doesn't show that the receiver alone glows without limit.** At first order, a loud source can leave the receiver with a finite total. (8) gives "infinite for the receiver" only if its exact response, with drag and noise included, is the same for every boosted packet. We haven't assumed that. Boosted packets also stretch in time, so count them per unit of space-time.
+- **It doesn't show that the receiver glows without limit.** At first order, a loud source can leave it with a finite total. Beyond that, "the same exact response for every boosted packet" isn't enough either. For X = |0><a| it's impossible, since the squares add up to at most 1. For X = ab it makes the average of N² infinite, but N can stay finite for bosons ([joint-kicks](joint-kicks/PROOF.md), section 3). Fermions, or bosons with one more condition, do glow without limit (section 4 there). Count packets per unit of space, not space-time.
+
+An earlier version said that a uniform exact response does give an infinite number for the receiver. For bosons that's FALSE. The [blind report](blind/REPORT.md), step 4, and the [first referee](REFEREE.md) say the same thing, and the second referee's verdict replaces theirs.
 
 ## 7. Weakest steps
 
-1. **Assumption 4.** Kicks act on one species at a time, through local operators. Sections 5.1 and 5.3 show that both halves matter.
+1. **Assumption 4.** Kicks act on one species at a time, through local operators. Sections 5.1 and 5.3 show that both halves matter: drop either one, and a finite or dark vacuum is possible, though neither example is shown to be causal.
 2. **"The average law" includes self-drag.** That's a choice. Someone who means only the pull between species can escape through 5.2.
-3. **First order only.** "Infinite" means that the lowest order has no finite rate. If drag isn't small like the pull, the glow first shows up at order F²/D instead.
+3. **First order only.** "Infinite" means that a finite rate and a first-order expansion can't both hold. If drag isn't small like the pull, the glow first shows up at order F²/D instead.
 4. **The box.** We assume that the expansion holds inside it, and that gravity still can't entangle there. Switching gravity on and off could in principle spoil that.
 
-## 8. What changed after the referee
+## 8. What changed since the second referee
 
-**Nobody else has read these. Each needs a fresh reader.**
+The [second referee](REFEREE-2.md) read everything that changed after the first. We used their repair text. **Only these lines are new since then, and nobody has reread them in place:**
 
-1. Section 1: the box in item 2, no entangling in the box in item 6, and item 8 on pair strengths.
-2. Section 3, items 1 to 4, with the patch inequality (4').
-3. The sharp form (5) and its proof. It's the referee's, checked by us.
-4. The theorem's third condition, its wording ("no finite rate") and its proof, now by patches. Also (7), and the wider wording on other operators.
-5. Section 2: the paragraph on drag and Angeli's thesis, and the credit to Benatti, Gebbia and Pisoni.
-6. Section 5.1: the reply to Diósi, and "at first order".
-7. Section 5.2: the runaway, the gentler drag, the totals and stress tensors. One table entry was slightly off (0.441, now 0.440).
-8. Section 5.3: the credits. Section 6: all of it.
+1. Section 3, items 1 and 2: finite totals on a patch, and dividing out R_i.
+2. Section 4: the summary line, "if that rate can be expanded to first order", why F_21 is a measure on A, and "why chances are enough".
+3. Section 5.1: the bullet on Diósi's general argument.
+4. Section 5.3, and the table rows on joint kicks.
+5. Section 6: "<X⁺X>" in place of "chance", and the last bullet, which was FALSE.
+
+The referee also offers three new arguments of their own: a form of the theorem that needs no expansion for the vacuum as a whole, the free-field flash model, and a weaker condition for bosons. **Nobody has refereed those, and nothing here uses them.** Nobody has searched for earlier work on the joint-kick results.
 
 Scripts: `four_rates.py`, `field.py`, `floor.py`, `particle_only.py`, `repairs.py` and the older `two_modes.py`. They take about a minute in all. `outputs.txt` holds the last run.

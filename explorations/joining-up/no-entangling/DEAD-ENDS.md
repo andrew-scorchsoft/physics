@@ -11,11 +11,13 @@ What failed or had to change, kept so that nobody repeats it. 27 December 2026.
 - **"Pure friction is still an exception."** FALSE here, though true for the glow result at order G. A cold common bath entangles excited matter.
 - **"Light must glow."** Not shown. Only the two species together have a floor. Light can be quiet if the other is loud.
 - **"The unequal threshold isn't written out anywhere."** FALSE. Mari, Zippilli and Vitali have it in their supplement, equations S.25 and S.33.
-
 - **"Choose one: a rest frame in the average law, a breach of causality, or a glow without limit."** FALSE as worded. It left out kicks on both species at once, and gravity that isn't linear in the state.
 - **"Gravity on existing particles only is relativistic, noise included."** Too strong. It's shown at first order only, and only if a one-species energy shift is chosen to suit. Diósi's objection to a similar model may bite beyond that ([section 5.1](PROOF.md#51-the-best-counterexample-gravity-that-acts-only-on-particles-already-there)).
 - **"Drag lowers the noise."** FALSE in general. It lowers the least rate of kicks that add energy, at timelike momentum. The total noise goes up, as Angeli's thesis found for masses on springs.
-- **"The receiver alone must glow without limit."** Not shown. A loud source can leave it with a finite total at first order.
+- **"If the receiver's exact response is the same for every boosted packet, it makes infinitely many particles."** FALSE for bosons. The exact inequality bounds pairs, roughly the average of N², not N. Rare, violent flashes keep N finite ([joint-kicks](joint-kicks/PROOF.md)). We said this in section 6, and so did the blind report and the first referee. At first order it isn't shown either, because a loud source can leave the receiver with a finite total.
+- **"The exact inequality bounds the chance of finding a packet."** True only for X = |0><a|. For a field operator such as ab, it bounds the number of pairs.
+- **"The theorem holds for kicks on both species at once."** FALSE if causality isn't asked for, by the same flashes. With causality it's open.
+- **"The rate can't be finite", full stop.** Too strong. It can't be both finite and first order in gravity's strength.
 
 ## Steps in the first proof that needed repair
 
