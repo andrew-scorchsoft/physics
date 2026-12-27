@@ -6,7 +6,7 @@ Hold a source and a detector still. Send the same smooth pulse, and make the und
 
 **Two mechanisms give different answers.** In flat 3+1 dimensional spacetime the direct massless link rule gives the continuum reading in mean square. For a class of rules that repeatedly update the field from earlier points, the very same apparatus gives a signed sum that escapes every fixed power of the density in probability. A large point reading alone would leave open the possibility of cancellation in the sum.
 
-The recursive result assumes the same nonzero, real, exponentially count-decaying coefficients at every density. This includes fixed finite layers. Many physically interesting prescriptions change the weights as the density increases. We have not ruled those out. None of this predicts an observable astronomical signal, excludes causal-set theory or establishes a full theory of matter.
+The recursive result assumes the same nonzero, real, exponentially count-decaying coefficients at every density. This includes fixed finite layers. Many physically interesting prescriptions change the weights as the density increases. The [D49 calculation](../smearing-limit) now gives examples of both recovery and failure with changing weights. None of this predicts an observable astronomical signal, excludes causal-set theory or establishes a full theory of matter.
 
 ## Where to start
 
@@ -38,4 +38,4 @@ python explorations/finite-detectors/check_direct.py
 
 ## What remains open
 
-[The highest priority from this review](../../DIRECTIONS.md#d49) is to change the smearing as the point density rises. One needs a correct continuum mean **and** control of the probability of large absolute errors in the sampled inverse. We have no useful numerical onset scale for the recursive result.
+[D49](../smearing-limit) takes up the changing smearing question. For the six-layer example in unit window coordinates, the mean-square error diverges at $h=\ell^{3/4}$. [D51](../typical-smearing) shows that a typical reading there also fails. The leading transition constant remains [open](../../DIRECTIONS.md#d52). We have no useful numerical onset scale for the recursive result.

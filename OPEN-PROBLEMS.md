@@ -192,8 +192,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
-| [D49 · Can changing the smearing recover a reliable wave?](DIRECTIONS.md#d49) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
+| [D80 · When does a transverse quadrupole move the wave threshold?](DIRECTIONS.md#d80) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

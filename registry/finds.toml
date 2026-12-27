@@ -948,13 +948,213 @@ result = "R144"
 why = "Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed."
 
 [[write]]
-title = "Can a smooth detector recover a wave on one causal set?"
+title = "How do fixed weights and direct links compare with the G21 detector?"
 finds = ["N78", "N79"]
-why = "The same finite apparatus distinguishes two mechanisms in the continuum limit. The proof allows cancellation between all pairs."
-needs = "Have a specialist check the point estimate and endpoint conditioning. Separate fixed weights from fixed physical smearing length and treat the exact rate as conditional."
+why = "G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus."
+needs = "Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
 
 [[write]]
 title = "How much randomness does a Bell test need?"
 finds = ["N80"]
 why = "The two complementary lower bounds quantify the setting cost between the F01 and F02 cases."
 needs = "Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions."
+
+[[find]]
+id = "N81"
+title = "One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases."
+size = "useful"
+results = ["R147", "R148", "R149"]
+use = "Causal-set researchers can choose a density-dependent smoothing rule with a convergence guarantee and separate a mean-square test from a typical measurement."
+closest = "Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.1622) give smearing. Canli studies a single application, the action and the mean inverse. G13 treats point growth at fixed weights."
+ours = "One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
+tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."
+
+[[find]]
+id = "N84"
+title = "A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors."
+size = "useful"
+results = ["R152", "R153", "R154"]
+use = "Researchers testing scalar propagation on a causal set can distinguish a harmless rare-event explanation from a failure on almost all samples. They can choose a smoothing schedule with a guarantee for a fixed smooth detector."
+closest = "N81 gives the mean-square transition and one sufficient escape range. G13 treats fixed weights. Work by Canli on single-application fluctuations and earlier estimates for direct links use different observables."
+ours = "A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material."
+paper = "G21"
+paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
+tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact."
+
+[[find]]
+id = "N87"
+title = "One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime."
+size = "useful"
+results = ["R158", "R159"]
+use = "Researchers can distinguish typical propagation failure from rare samples and compare smoothing schedules in a model where the mean wave stays correct throughout."
+closest = "G13 identifies growth for point sources in a different order of limits. Pitchford's two-dimensional action has its own Gaussian threshold. Bai's public metadata describes response thinning and finite detectors."
+ours = "A relative variance asymptotic with a signed endpoint integral, an additive o(1) crossing and a Gaussian limit for the whole sampled inverse in one joint limit. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits."
+paper = "G21"
+paper_note = "One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band."
+tell = "Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material."
+
+[[find]]
+id = "N88"
+title = "How often interval counts and exact volume give different verdicts on the same wave"
+size = "useful"
+results = ["R160"]
+use = "Researchers can isolate the extra noise of intrinsic interval weights on a fixed sample. Four coupled solves give a cancellation test without fitting the absolute noise scale."
+closest = "Kaneko compares weight rules numerically in a different initial-layer experiment. G13 concerns point growth. Bai's public description covers thinning and response information."
+ours = "We found no earlier example of this joint Gaussian quadratic for the two sampled windows. It predicts which samples pass and sets a variance floor in this family of linear combinations."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the comparison and access limits."
+paper = "G21"
+paper_note = "Version 2, Section 9. The reference implementation is for supplied small configurations only."
+tell = "Relevant to Kaneko's numerical comparison. M04 already concerns G13. Hold any follow-up pending review."
+
+[[find]]
+id = "N89"
+title = "Two detector shapes can fall on opposite sides of the same smearing schedule"
+size = "useful"
+results = ["R161"]
+use = "A simulation can hold the centre separation and coordinate widths fixed while testing whether the longest available proper time predicts recovery."
+closest = "Flat windows in G21 v1, known random-flight limits and known curvature dependence of ordinary convex overlap."
+ours = "We found no earlier example for this inverse of the positive-curvature law and relative overlap factor. It changes the leading proper time and the size of the correction."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md."
+paper = "G21"
+paper_note = "Version 2, Section 8. The pulses have distinct continuum targets."
+tell = "Useful to designers of finite-source simulations. No additional contact proposed."
+
+[[find]]
+id = "N90"
+title = "A finite test for one propagation error and a warning about the asymptotic crossing"
+size = "useful"
+results = ["R162", "R163"]
+use = "A researcher can check radial truncation without a full sprinkling and rule out misleading simulation targets before committing compute."
+closest = "Random-flight conditioning, renewal limits and scalar saddle estimates are established. G21 v1 gives the limiting curve without finite error control."
+ours = "We found no earlier example for this observable of a bound for the radial loss with its leading coefficient or an interval test of the inversion error. The full finite detector remains open."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR2.md for the conditional calculation and prior comparisons."
+paper = "G21"
+paper_note = "Version 2, Section 10. The resource lower bound applies only to the stated direct test."
+tell = "For researchers planning simulations. No outreach proposed."
+
+[[find]]
+id = "N106"
+title = "An interval-count penalty is visible even on small samples of the full wave detector"
+size = "useful"
+results = ["R190", "R191", "R192"]
+use = "Simulation authors can test the actual signed recursion at feasible point counts, reproduce a bounded comparison and exclude an interval of smearing scales for a unit crossing."
+closest = "Kaneko already compared count and volume rules in a different experiment. Overlapping intervals, shared endpoints, Riesz convolutions and diamond antichains have established uses."
+ours = "We found no earlier example for this inverse of a finite variance ratio bound, a certified interval with no crossing and a reproducible matched test using both sampled windows."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and the linked earlier comparisons."
+paper = "G21"
+paper_note = "Version 3, Section 12. The finite trials do not test the transition law."
+tell = "Useful for researchers comparing causal-set propagators. M04 concerns G13. Hold further outreach pending review."
+
+[[find]]
+id = "N107"
+title = "A quarter turn can reverse detector recovery at fixed longest proper time"
+size = "useful"
+results = ["R193"]
+use = "One can isolate the role of geometric overlap from the exponential rate by turning the receiver without moving the centres."
+closest = "Known finite-type cap estimates and Gaussian beam overlaps have related angular scalings. N89 changes the longest proper time as well as the overlap."
+ours = "We found no earlier example of this relative overlap calculation for the full inverse or its paired recovery and escape example. The crossover is uniform down to angles of order X^(−1/4)."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md on quartic tips and rotation."
+paper = "G21"
+paper_note = "Version 3, Section 9. Turning both windows together instead motivates N108."
+tell = "For researchers choosing finite pulse shapes. No further outreach proposed."
+
+[[find]]
+id = "N108"
+title = "Many orientations on one sprinkling recover the same signal when a single orientation fails"
+size = "useful"
+results = ["R194"]
+use = "A simulation can keep the same vertices, interval counts and target, average paired orientations, and use the covariance law to choose a grid near the point of diminishing returns."
+closest = "Group averaging is classical. Symmetry-related lattice estimators include correlation sums, and thin-tube angular overlaps have logarithmic costs. None of these alone fixes the covariance of the signed inverse."
+ours = "We found no earlier example of this angular covariance coefficient, grid law and resulting recovery schedule for the specified two-window detector."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and angular comparison and limits of the search."
+paper = "G21"
+paper_note = "Version 3, Sections 9 and 10. The co-rotation result is the main practical extension. Its finite-density performance remains open."
+tell = "Of possible use to researchers testing fluctuations on individual causal sets. Seek independent assessment before considering a separate follow-up to M04."
+
+[[skip]]
+result = "R201"
+why = "Finite benchmark of R194. The bounded coherence statistic is established and the empirical variance ratio has no bound on unseen tails."
+
+[[find]]
+id = "N112"
+title = "A finite scale where the full cube noise must cross one"
+size = "small"
+results = ["R202"]
+use = "Separates an explicit existence statement from extrapolation of the limiting curve. Run ratios allow many insertions without accumulating a prohibitive absolute cancellation error."
+closest = "D49 used alternating paths asymptotically. Polymer partition estimates already control signed runs by ratios."
+ours = "We found no earlier example of this explicit sufficient T and bound in X for the complete count inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on near-null paths and signed runs."
+paper = "G21"
+paper_note = "Version 4, Section 15. The interval is much too wide to calibrate a simulation."
+tell = "For work on finite causal-set fluctuations. No separate contact planned."
+
+[[find]]
+id = "N113"
+title = "A directional component stays measurable after the ordinary angular mean fails"
+size = "useful"
+results = ["R203"]
+use = "Recover a specified lab response without discarding directional information. A second receiver weighting uses already computed fields and avoids the leading variance penalty of scalar demodulation."
+closest = "Fourier demodulation, group averages and constrained linear estimators are established. The unweighted co-rotation in R194 incurs a logarithmic cost."
+ours = "We found no earlier example of this noise coefficient, removal of the logarithm and later crossing for a co-rotating quadrupole of the same inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on directional response and angular localisation."
+paper = "G21"
+paper_note = "Version 4, Section 16. The delayed loss concerns the quadrupole itself."
+tell = "For researchers choosing detector responses. Include in a review of the combined paper."
+
+[[find]]
+id = "N114"
+title = "A change visible in the points can leave wave thresholds unchanged"
+size = "useful"
+results = ["R204"]
+use = "Distinguishes a change in the measurement from weak inhomogeneity of the point process. Identifies a range where the whole geometry and a scalar wave threshold have different detection power."
+closest = "Poisson perturbation, affine composition bounds and tests losing power under alternatives are known. The nominal detector result alone gives no moment transfer."
+ours = "We found no earlier example for the full inverse of the variance, normal and absolute mean bounds for these growing scores."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR4.md on local alternatives, composition norms and growing scores."
+paper = "G21"
+paper_note = "Version 4, Section 17. The statement concerns threshold tests on the standardised scalar."
+tell = "For researchers modelling inhomogeneous sprinklings. No separate contact planned."
+
+[[find]]
+id = "N115"
+title = "How much all the angles can save on a finite sample"
+size = "useful"
+results = ["R205", "R206"]
+use = "For one feasible detector setting, evaluate two perpendicular pairs before spending time on finer grids. The signed covariance sampler controls rare paths and can be compared with ordinary sampling."
+closest = "Poisson insertion, shared-vertex decompositions of two polymer paths, group projection and bounded product tests all have precedents. R201 only estimated the variance ratio."
+ours = "We found no earlier example of this bounded path-pair estimator for the complete count inverse or the all-count angular residual bound. Together they exclude the proposed 10% saving in this class at 99% confidence."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for signed path and sampling comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 14. The computer-assisted residual bound is separate from the confidence calculation."
+tell = "For researchers simulating fluctuations of signed inverses on one point set. Retain for specialist review."
+
+[[find]]
+id = "N116"
+title = "A stability range for smooth changes in sprinkling density"
+size = "useful"
+results = ["R207"]
+use = "Separate the power of a point-pattern test from the robustness of the wave threshold, even when the full sample readily distinguishes the two intensities."
+closest = "Thinning couplings and perturbations of Poisson expectations are established. R204 controls sublogarithmic score energy without fixed smoothness."
+ours = "We found no earlier example of the polynomial stability range for this full causal-set inverse at fixed nominal calibration. The homogeneous rescaling is a direct control calculation."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR5.md for intensity and common-noise comparisons."
+paper = "G21"
+paper_note = "Version 5, Section 17. The sharp scale of a spatially varying response remains open."
+tell = "For work on inhomogeneous sprinklings. No separate contact planned."

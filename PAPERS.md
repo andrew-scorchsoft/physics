@@ -306,7 +306,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124)
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical growth is exponential (D40), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts.
-- **Questions it raised:** [D40](DIRECTIONS.md#d40), [D49](DIRECTIONS.md#d49)
+- **Questions it raised:** [D40](DIRECTIONS.md#d40)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F.
 
@@ -370,3 +370,19 @@ What Bell tests lose when the two sides choose their settings independently, and
 - **Questions it raised:** [D23](DIRECTIONS.md#d23), [D50](DIRECTIONS.md#d50)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.
+
+<a id="g21"></a>
+## G21 · When a wave survives on a random spacetime
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-21/when-a-wave-survives.pdf) · [Source and files](papers/gravity/gravity-21)
+
+For a six-layer causal-set inverse we locate a sharp Gaussian transition. Averaging aligned pulse pairs at several orientations on one sample can recover the same signal where a single orientation fails. Finite tests compare weights and angular grids. Co-rotating a quadrupole delays its loss, and weak changes visible in the points can leave the detector threshold law intact.
+
+**Verdict:** A specialist result for one linear rule and a fixed family of smooth pulses. The mean alone misses the transition. The manuscript uses linked technical supplements and has had AI review only.
+
+- **Builds on:** [G13](PAPERS.md#g13)
+- **Results:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159), [R160](RESULTS.md#r160), [R161](RESULTS.md#r161), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192), [R193](RESULTS.md#r193), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R205](RESULTS.md#r205), [R206](RESULTS.md#r206), [R207](RESULTS.md#r207)
+- **What it leaves open:** Where does the first cube crossing occur? When does a transverse quadrupole in the point intensity change the wave law? How do finite rotation gains evolve towards the transition?
+- **Questions it raised:** [D80](DIRECTIONS.md#d80)
+- **AI used:** OpenAI Codex with parallel derivations, searches and separate proof readers
+- **Checks so far:** Separate readers checked the count expansion, conditional variance, projection, endpoint limit and assembled proof. Reran the mean and rate interval checks. Version 2 adds separate checks of the spectral and real-space integrals, paired law, curvature, conditional propagation and inversion error. Version 3 adds full finite bounds, 9,060,352 matched draws including repeats, and independent checks of rotation, angular covariance, saturation and the complete draft. Version 4 adds 6,864,896 angular draws and full replays, a finite crossing bracket with 257,114 pattern checks, a directional response certificate and independent AI checks of the intensity change. Version 5 adds 32 million tilted draws, exact replay, independently checked log products, an all-count angular certificate and a review of the smooth coupling.
