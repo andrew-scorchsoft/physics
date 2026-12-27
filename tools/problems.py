@@ -28,7 +28,7 @@ PULL = {"settles": 1, "narrows": 0.5, "tool": 0.25}
 BY = {p["id"]: p for p in ALL}
 # A linked problem counts by how big a step it would be (payoff, turned from 1-5 into 0-1), not by how easy it is.
 reach = lambda d: sum(PULL[h["how"]] * (BY[h["id"]]["scores"][0] - 1) / 4 for h in d["helps"] if "scores" in BY[h["id"]] and BY[h["id"]]["state"] != "solved")
-STAND = {"open": "Up for grabs", "active": "We're on it", "done": "Done", "out": "Ruled out"}
+STAND = {"open": "Up for grabs, not fully searched", "small": "Up for grabs, small gain", "active": "We're on it", "done": "Done", "taken": "Already published", "out": "Ruled out"}
 stand = lambda d: d.get("standing", "open")
 value = lambda d: reach(d) * d["chance"] / 5
 link = lambda p, up="": f'[{p["id"]} · {p["title"]}]({up}{HOME}/areas/{p["area"]}.md#{p["id"].lower()})'
@@ -60,7 +60,7 @@ def pages():
          "> [!NOTE]\n> **\"Still open\" means we looked and found no answer.** It isn't a guarantee. Do a full search before you start on one. The scores are AI judgement calls, so small gaps mean nothing.\n",
          f"[How we built this]({HOME}/README.md) · [The rubric]({HOME}/RUBRIC.md) · [Raw data](registry/problems) · [The 1,000 ideas we retired](IDEAS.md)\n",
          "## Top 100\n", "🏁 means other AI teams may already be on it.\n", "| Rank | Score | Problem | Named in | Status |", "| ---: | ---: | --- | --- | --- |"]
-    doms = sorted(DOM, key=lambda d: (-value(d), d["id"])); live = [d for d in doms if stand(d) in ("open", "active")]; shut = [d for d in doms if d not in live]
+    doms = sorted(DOM, key=lambda d: (-value(d), d["id"])); live = [d for d in doms if stand(d) in ("open", "small", "active")]; shut = [d for d in doms if d not in live]
     nshut = f" {len(shut)} more turned out to be published or not to work, and they're listed there too." if shut else ""
     if doms:
         o[4:4] = ["## Dominoes: one piece of work, many problems\n", f"[Where each opportunity lies, with every link explained]({HOME}/DOMINOES.md).{nshut} **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.\n", "| Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |", "| ---: | --- | ---: | ---: | --- | --- |"] + [f'| {value(d):.1f} | [{d["title"]}]({HOME}/DOMINOES.md#{d["id"].lower()}) | {len(d["helps"])} | {d["chance"]} | {d["matters"]} | {STAND[stand(d)]} |' for d in live] + [""]
@@ -93,7 +93,7 @@ def pages():
         w += ["## At a glance\n", "**Before you start on one, search again.** Many of our best-looking ideas have turned out to be published already. What would change matters more than the value.\n", "| The work | Status | Our chance (1 to 5) | What would change if it worked |", "| --- | --- | ---: | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["chance"]} | {d["matters"]} |' for d in live] + [""]
         if shut: w += ["**Ruled out or finished**\n", "| The work | Status | Why |", "| --- | --- | --- |"] + [f'| [{d["id"]} · {d["title"]}](#{d["id"].lower()}) | {STAND[stand(d)]} | {d["standing_note"]} |' for d in shut] + [""]
         for d in live + shut:
-            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5 · {STAND[stand(d)].lower()}**\n', *([d["standing_note"] + "\n"] if d.get("standing_note") else []), d["work"] + "\n", f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
+            w += [f'<a id="{d["id"].lower()}"></a>', f'## {d["id"]} · {d["title"]}\n', f'**Value {value(d):.1f} · reach {reach(d):.1f} · our chance {d["chance"]} out of 5 · {STAND[stand(d)].lower()}**\n', *([d["standing_note"] + "\n"] if d.get("standing_note") else []), d["work"] + "\n", *([f'- **Where the opportunity is:** {d["opportunity"]}'] if d.get("opportunity") else []), *([f'- **Who could use it:** {d["who"]}'] if d.get("who") else []), f'- **What would change if it worked:** {d["matters"]}', f'- **First step:** {d["first_step"]}', f'- **Checked:** {d["checked"]}\n', "| Problem | What the work would do | How |", "| --- | --- | --- |"]
             w += [f'| {link(BY[h["id"]], "../../")} | {dict(settles="Settle it", narrows="Narrow it", tool="Give a tool")[h["how"]]} | {h["why"]} |' for h in d["helps"]] + [""]
         out[f"{HOME}/DOMINOES.md"] = "\n".join(w)
     out["OPEN-PROBLEMS.md"] = "\n".join(o + [""])

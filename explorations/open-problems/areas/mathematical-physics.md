@@ -25,7 +25,7 @@
 - **In the authors' words:** "even though the exact value of $\beta_d$ is unknown, by knowing that it is smaller than one" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Proper times in Minkowski spacetimes.
 - **What would settle it:** A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it.
 - **Is it still open?** Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03)
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (already published)
 - **Also named in:** [1510.05612](https://arxiv.org/abs/1510.05612)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4.5. First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power.
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
@@ -153,7 +153,7 @@
 - **In the authors' words:** "in general for the part that comes from the matter" ... "What remains to be proved is the part that comes from the vector multiplets and from the Jacobian, whose terms of order" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not.
 - **Is it still open?** The source leaves an error of order N log N in general, and its numerical fits for three other families of groups show no such term. 2608.18209 studies those groups too. No general proof was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2608.18209](https://arxiv.org/abs/2608.18209)
 
@@ -226,7 +226,7 @@
 - **In the authors' words:** "so that uniqueness holds among those that could" ... "We conjecture that the solution over the origin is unique, up to" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Numerical evidence.
 - **What would settle it:** A proof of uniqueness for every rank, or a second solution found at some higher rank.
 - **Is it still open?** The source follows solutions at low rank and conjectures uniqueness at every rank. 2612.11902 finds complete solution sets at low rank only. No proof or second solution was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 4.5, suits ai agents 4.5, worth it even if we fall short 3. First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 
@@ -572,7 +572,7 @@
 - **In the authors' words:** "That a solution of the BAEs lies next to the basic one is proved for" ... "but we have not proved it" [2612.35637](https://arxiv.org/abs/2612.35637) (2026), Outlook.
 - **What would settle it:** A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not.
 - **Is it still open?** The source states this bound as an unproved assumption that was checked numerically. No later proof was found; the source is from December 2026. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02)
+- **Dominoes that would move it:** [Prove the missing steps in a black hole count, for every gauge group](../DOMINOES.md#k02) (up for grabs, small gain)
 - **Scores:** step towards unification 1, chance of real progress by ai agents 3, clear finish line 5, do physicists want it? 1, how sure are we that it's open? 5, suits ai agents 4, worth it even if we fall short 2. First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion.
 - **Later papers opened:** [2612.35637](https://arxiv.org/abs/2612.35637), [2612.11902](https://arxiv.org/abs/2612.11902)
 - **Note from the check:** Source is only days or weeks old.
@@ -1201,7 +1201,7 @@
 - **In the authors' words:** "It would be interesting to show either analytically or numerically that there is a single unstable tensor mode in the geometry" [2504.00900](https://arxiv.org/abs/2504.00900) (2025), Rotating black holes and the Page metric.
 - **What would settle it:** A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof.
 - **Is it still open?** Exactly one. 2504.00900 asked for it, and a computer-assisted proof was posted on GitHub and Zenodo in November 2026 (10.5281/zenodo.24638248), after a numerical answer in October. No outside referee. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems). Looked on 2026-12-27.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 2. First calculation: separate the Lichnerowicz operator by symmetry sector and solve the radial eigenvalue problems. Finite, but only one saddle.
 
 <a id="q0174"></a>

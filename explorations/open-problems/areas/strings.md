@@ -13,6 +13,7 @@
 - **In the authors' words:** "constraining the index of the sublattice is one of the most important open questions of research in the WGC" [2102.01111](https://arxiv.org/abs/2102.01111) (2021), Phenomenological Implications.
 - **What would settle it:** A proof of a limit on the spacing, or a family of string universes where it grows without end.
 - **Is it still open?** 2502.14951 and 2603.04494 relate the spacing to magnetic charges and symmetry structure. We found no universal limit and no family of examples where it grows without end. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Look for missing light particles in unfolded hidden spaces](../DOMINOES.md#k16) (up for grabs, small gain)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 4.5, do physicists want it? 4.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: scan string orbifolds for growing sublattice spacing. A runaway family would weaken a main swampland tool.
 - **Later papers opened:** [2603.04494](https://arxiv.org/abs/2603.04494), [2502.14951](https://arxiv.org/abs/2502.14951)
 
@@ -38,6 +39,7 @@
 - **In the authors' words:** "we speculate that violations of the LWGC are somehow linked to orbifolding" [2108.08309](https://arxiv.org/abs/2108.08309) (2021), Conclusions and Future Directions.
 - **What would settle it:** A proof for hidden spaces where every loop can be shrunk, or one such space that breaks the rule, found by counting its wrapped membranes.
 - **Is it still open?** 2502.14951 links the known failures to fractional monopoles, and 2603.04494 suggests a limit on how badly the rule can fail. Neither proves the case with no folds. Looked on 2026-12-26.
+- **Dominoes that would move it:** [Look for missing light particles in unfolded hidden spaces](../DOMINOES.md#k16) (up for grabs, small gain)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 4, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 3.5, suits ai agents 5, worth it even if we fall short 3.5. First calculation: membrane counts on many simply connected Calabi-Yau spaces, looking for charge directions that break the rule.
 - **Later papers opened:** [2502.14951](https://arxiv.org/abs/2502.14951), [2603.04494](https://arxiv.org/abs/2603.04494)
 
@@ -87,7 +89,7 @@
 - **In the authors' words:** "there are subtleties in applying the electric WGC to these compactifications" ... "all have more than one axion; secondly, it is unclear whether bare contributions to the instanton potential should be accounted for in the discussion" [2505.15884](https://arxiv.org/abs/2505.15884) (2025), Axion from p-form field.
 - **What would settle it:** A precise many-axion version of the rule, tested against the known list of string models, that either holds in all of them or fails in a controlled one.
 - **Is it still open?** 2609.32063 discusses the rule for several axion pairs, and 2605.22912 sharpens the single-axion bound. We found no many-axion rule tested against the list of string models. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11)
+- **Dominoes that would move it:** [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](../DOMINOES.md#k11), [Test the many-axion rules on a public database of hidden shapes](../DOMINOES.md#k17) (up for grabs, small gain)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: test candidate many-axion rules across the public Calabi-Yau database. A clean failure would be informative.
 - **Later papers opened:** [2609.32063](https://arxiv.org/abs/2609.32063), [2605.22912](https://arxiv.org/abs/2605.22912), [2605.05305](https://arxiv.org/abs/2605.05305)
 
@@ -125,7 +127,7 @@
 - **In the authors' words:** "the potential cannot be put in a symmetric form with the techniques used in the other cases" ... "together with a final statement on the stability region allowed by this sector" [2511.04367](https://arxiv.org/abs/2511.04367) (2025), Comments on Low--Lying Modes and the Issue of Stability.
 - **What would settle it:** A numerical solution of the three linked vibration equations with the correct boundary conditions, showing whether any mode grows.
 - **Is it still open?** Searched for a numerical solution of the three linked equations. 2309.04026 covers most of the other vibrations, and we found nothing later than the source. Looked on 2026-12-26.
-- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (ruled out)
+- **Dominoes that would move it:** [One solver for how curved spaces with a single special direction vibrate](../DOMINOES.md#k07) (already published)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 5, clear finish line 5, do physicists want it? 2, how sure are we that it's open? 4.5, suits ai agents 4, worth it even if we fall short 2.5. First calculation: solve the three linked radial equations as an eigenvalue problem. Small, clear and checkable, but concerns one special vacuum.
 - **Later papers opened:** [2309.04026](https://arxiv.org/abs/2309.04026), [2511.04367](https://arxiv.org/abs/2511.04367)
 - **Note from the check:** Small numerical job.
