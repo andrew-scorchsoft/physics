@@ -656,4 +656,4 @@ verdict = "At fourth-root count noise, blocks holding a vanishing fraction of th
 leaves_open = "Is the n^(-1/6) ln^2 n term real? What fraction must Bob join at a given noise constant, and is there an exact two-halves threshold (D127)? Do clean ancillas without feedback beat the depth bounds (D128)? Overlapping blocks or a little shared entanglement? A fixed-fraction test that converges fast enough for a real experiment?"
 builds_on = ["F05"]
 ai = "Claude Code with parallel AI literature searches, two independent derivations, numerical checks and separate AI referees"
-checks = "Main theorem derived twice by different routes; each written proof read by one independent AI referee; small-case numerics by two methods. The condensed paper text is under separate review. No specialist or proof assistant."
+checks = "Theorem 1 worked out again by two independent AI referees, the second also reading the condensed paper text; its o(n) conclusion found a second time by another route for product measurements. Theorem 3 and Propositions 4 and 5 worked out again by one referee. Lemma S and the two-halves bound have no separate check. No specialist or proof assistant."
