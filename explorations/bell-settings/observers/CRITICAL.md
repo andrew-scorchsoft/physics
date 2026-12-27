@@ -23,7 +23,7 @@ Rigorous interval now: $0.288\le c_*\le0.55$, where the numbers come from ordina
 | For $c\ge0.55$ every two-setting CHSH value is at most $2+o(1)$, uniformly over all rules. By hand: $c\ge0.585$. | PROVED by the referee, one-dimensional integrals by computer, not yet refereed. We checked it. |
 | The same for $c\ge0.62$, or $c\ge0.67$ by hand. | PROVED here, refereed |
 | In those ranges one local model reproduces, up to $o(1)$, all of Bob's collective measurements at once for the chosen pair of rules. The relative-entropy evidence goes to zero. | PROVED, refereed |
-| For $c\le0.288$ one square wave per axis has limiting CHSH above 2. Foundations 05 had $0.05$. | PROVED by the referee, double-precision eigenvalues, not interval arithmetic, not yet refereed. We checked the proof, LOWCHECK |
+| For $c\le0.288$ one square wave per axis has limiting CHSH above 2. Foundations 05 had $0.05$. | PROVED by the referee, double-precision eigenvalues, not interval arithmetic, not yet refereed. We checked the proof and the number. |
 | For $c\le0.1$ a written-out test does so. | PROVED here, with a computed series, refereed |
 | Square waves with long periods violate CHSH in the limit for every $c<0.2909$. | NUMERICAL, three codes |
 | The two-setting critical constant is exactly this $c_*\approx0.2909$, set by a single sign corner. | CONJECTURE |
@@ -148,9 +148,9 @@ This theorem fixes Alice's two rules. It does not give a local model for her ful
 
 **PROVED by the referee, $c\le0.288$. Double-precision eigenvalues, not interval arithmetic. Not yet refereed.** One square wave per axis is enough. The proof has two ideas. First, $S_k$ at noise variance $v$ is at least $S_{k+\delta}$ at variance $v+\delta/2$, by adding a vacuum oscillator with the opposite commutator. So finitely many sectors bound the whole average from below. Second, at rational sectors averaging over phases inside the trace norm gives one finite matrix and a lower bound with no discretisation error. The referee's values are $2.0016$ at $c=0.28$ (period 34), $2.0004$ at $0.285$ (period 34) and $2.00002$ at $0.288$ (period 42).
 
-**Our check.** We followed the proof and found no error. The margin at $0.288$ is only $2\times10^{-5}$, far above rounding error but not certified by intervals. LOWDETAIL
+**Our check.** We followed the proof and found no error. Our own code, with a different choice of sectors, gives the lower bounds $2.0003$ at $c=0.28$ and $2.00035$ at $0.285$, both at period 34. At $0.288$ and period 42 our first three choices of sectors were too coarse and fell just below 2, which is inconclusive. A finer choice of 2572 sectors gave $2.00034$. That margin is far above rounding error, but it is not certified by intervals. These were scratch runs of up to half an hour and are not in our script. Our verdict: correct, awaiting an independent referee.
 
-**PROVED (computed series), $c\le0.1$.** Use the cubic Bob observables of SPIN.md with $t=1.87\,n^{-1/4}$. With $w_k=8/(\pi^2k^2)$ on positive odd $k$ and $d=1.87c$, the same Fourier calculation gives
+**PROVED (computed series), $c\le0.1$.** This is now superseded in range, but the test is explicit. Use the cubic Bob observables of SPIN.md with $t=1.87\,n^{-1/4}$. With $w_k=8/(\pi^2k^2)$ on positive odd $k$ and $d=1.87c$, the same Fourier calculation gives
 $$\liminf S_n\ge\frac14\Big(9\sum_kw_ke^{-d^2k^2/2}-\sum_{k,l}w_kw_le^{-d^2k^2/2}e^{-1.87^4k^2l^2/8}\Big).$$
 At $c=0.1$ this is at least $2.0009$, tails included. Smaller $c$ is easier because Alice can add noise herself.
 
