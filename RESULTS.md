@@ -130,9 +130,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R104](#r104) | One four-dimensional Weyl fermion in the doublet of the quaternion group Q8 has a mod 2 global anomaly, so the number of such doublets must be even. | ✅ Proved | 👥 Found twice | [notes](explorations/named-problems/q0214/anomaly) |
 | [R105](#r105) | Counting each two-layer causal set once, the path sum grows like exp(rn²) for couplings between pi/3 and 2pi/3, with an exact formula for r. Lopsided three-layer sums with labelled elements grow too, with the full four-dimensional action. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/q0059/solve) |
 | [R106](#r106) | In flat discrete spacetime, getting the number of points right in every region, to within the usual logarithmic error, doesn't fix elapsed time exactly. Extra points along one line make the longest chain too long by a power of the logarithm of the density. | ✅ Proved | ⚪ No separate check | [notes](explorations/open-problems) |
-| [R115](#r115) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear) |
-| [R116](#r116) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear/STABILITY.md) |
-| [R117](#r117) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [notes](explorations/noisy-shear/PULSES.md) |
+| [R117](#r117) | In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear) |
+| [R118](#r118) | Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed. | 🔗 Conditional | 👀 Read only | [notes](explorations/noisy-shear/STABILITY.md) |
+| [R119](#r119) | A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast. | 🔢 Numerical |  | [notes](explorations/noisy-shear/PULSES.md) |
 
 ## Details
 
@@ -431,6 +431,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A record of spin-2 sources would need decoherence that is negative for some of them. Two AI referees checked the main steps.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Weak fields around flat space only. R82 is a stronger version, and R83 closes most of the heavy-tailed noise loophole. The light-bending part needs the response to be linear. The key symmetry step was already known (arXiv 2203.13187).
+- **Used in:** [D21](DIRECTIONS.md#d21)
 - **Source:** [notes](explorations/wave-1/t05-34)
 
 <a id="r32"></a>
@@ -469,6 +470,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Explicit construction, with the exact condition for a perfect match.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The classical system is built for the purpose and isn't meant to be natural.
+- **Used in:** [D30](DIRECTIONS.md#d30)
 - **Source:** [notes](explorations/wave-1/t18-01)
 
 <a id="r36"></a>
@@ -479,6 +481,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Explicit supersymmetric interactions that leave the numbers free and still obey the rule.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The rule is applied to one six-scalar amplitude. Applying it to all of them might restore some or all of the values.
+- **Used in:** [D27](DIRECTIONS.md#d27)
 - **Source:** [notes](explorations/wave-1/t02-05)
 
 <a id="r37"></a>
@@ -585,6 +588,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The published formula expands in a quantity that is about 30 where the limit is set, and it needs to be small. Two separate codes agree.
 - **Weak point:** The number depends strongly on gamma: at 0.99 it is 4.9e-6. No physicist has checked it, and the paper's authors haven't been asked.
+- **Used in:** [D26](DIRECTIONS.md#d26)
 - **Source:** [notes](explorations/ligo/corrections)
 
 <a id="r48"></a>
@@ -594,6 +598,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Searches over nuclear matter with jumps in density. Two agents' codes agree on the slow case, and the referees found nothing that beats the fast one.
 - **Weak point:** A search, not a proof. It needs nuclear matter trusted to about 0.85 of saturation. Much of the fast half was published for two nuclear models in 2015 (1501.07902).
+- **Used in:** [D22](DIRECTIONS.md#d22)
 - **Source:** [notes](explorations/ligo/tidal)
 
 <a id="r49"></a>
@@ -603,6 +608,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A map for five nuclear models and six trusted densities. A referee's own code agrees on all 30 fast values to about 0.001.
 - **Weak point:** One family of matter, so every fast figure is only an upper limit. The first wording was false, because an early change of form also makes separate, ordinary-sized stars. The loophole itself is Essick's (2405.05395).
+- **Used in:** [D22](DIRECTIONS.md#d22)
 - **Source:** [notes](explorations/ligo/tidal)
 
 <a id="r50"></a>
@@ -830,7 +836,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** This is Urbano and Veermäe's 2018 conjecture. A hand proof reduces it to one condition, and two programs by different agents confirm that condition for every cap with every rounding error bounded. One referee re-derived the whole hand part, and a second read what changed after that.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** No specialist has checked it. It leaves out slow phase changes, rotation, crusts and magnetic fields. Maeda proved the light-speed case first, with much the same method. We couldn't open Hartle's 1978 review, which may cover general caps.
-- **Used in:** [C14](CLAIMS.md#c14)
+- **Used in:** [C14](CLAIMS.md#c14), [D22](DIRECTIONS.md#d22)
 - **Source:** [G10](PAPERS.md#g10)
 
 <a id="r73"></a>
@@ -841,6 +847,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two polynomial splines satisfy strict inequalities checked by two independent exact calculations. Analytic approximation and a finite linear correction preserve both horizons and the chosen data. A single smooth law can match the entire early curve.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Assumes the classical work calibration and source-free mode domain. The analytic action can depend on the measurements. Temperatures differ. No nonlinear stability, phase preference or microscopic model is claimed. Larger gaps were already known for uncharged examples, where the states with scalar matter are unstable (Mohsenvand 2612.01537v2, Sections XVIII to XXIII). What we add is charge with linear stability.
+- **Used in:** [D28](DIRECTIONS.md#d28)
 - **Source:** [notes](explorations/stable-shear)
 
 <a id="r74"></a>
@@ -871,6 +878,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two simple local models can't both do badly. Correlated settings can reach the full entropy for many copies of a pure state (R60), so independence costs at least half. It answers T11-105 with a no.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The proof leans on a published recovery theorem that we didn't re-prove. The true limit may be lower than half.
+- **Used in:** [D23](DIRECTIONS.md#d23)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
 <a id="r77"></a>
@@ -881,6 +889,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** So for many copies of a pure state, tests with independent settings can demand at least a sixth of the entanglement. For six pairs the best classical score is exactly 46 of 81, by two separate computer searches.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Perfect games with independent settings, and exponentially small classical scores, were already known. We don't know the true rate, and for odd k we have no matching strategy.
+- **Used in:** [D23](DIRECTIONS.md#d23)
 - **Source:** [notes](explorations/price-of-conspiracy)
 
 <a id="r78"></a>
@@ -891,7 +900,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent changes beyond the work window adjust each spectral datum. Analytic approximation and a fixed point restore exact equality. At unbounded frequencies the expansion fixes every boundary derivative of the wave potential.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The common law can depend on the experiment. The gap can shrink with the frequency list. The uniqueness statement uses the full complex response on the closed upper half-plane in one contact convention and analyticity through the radial endpoints. No noise guarantee follows. Mohsenvand (Section XX) already has an uncharged example that one frequency combination can't settle, even at fixed temperature.
-- **Used in:** [D32](DIRECTIONS.md#d32), [D34](DIRECTIONS.md#d34)
+- **Used in:** [D28](DIRECTIONS.md#d28), [D32](DIRECTIONS.md#d32), [D34](DIRECTIONS.md#d34)
 - **Source:** [G12](PAPERS.md#g12)
 
 <a id="r79"></a>
@@ -934,6 +943,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A later source can undo almost all the lost coherence, so nothing about spin was ever written down. A second agent, given only the question and the assumptions, proved the same thing.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The demand that the rule be relativistic and quadratic for every pair does most of the work, and few published theories meet it. A preferred frame, or noise that depends on matter, escapes. Gravity Probe B's frame dragging rules out only the quieter theories of this kind.
+- **Used in:** [D21](DIRECTIONS.md#d21)
 - **Source:** [notes](explorations/wave-2/break-t05-34)
 
 <a id="r83"></a>
@@ -1013,6 +1023,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Exact arithmetic modulo two primes gives the published numbers, 2/5 and 1/10. A referee's separate program agrees at a third prime.
 - **Weak point:** It isn't a written proof. It needs an extra symmetry among the supercharges, and fails without it. We don't know whether the match breaks at higher order.
+- **Used in:** [D27](DIRECTIONS.md#d27)
 - **Source:** [notes](explorations/wave-2/t02-103)
 
 <a id="r91"></a>
@@ -1092,6 +1103,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The leak is a traceless tensor, and boosting it can only make its time part bigger. A referee rebuilt it, and a separate simulation agrees.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor.
+- **Used in:** [D29](DIRECTIONS.md#d29)
 - **Source:** [notes](explorations/blurry-network/leak)
 
 <a id="r99"></a>
@@ -1101,6 +1113,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Finite regions were already known to rule out exact symmetry. In every version we could calculate, blur left the hidden frame visible once particles interact.
 - **Weak point:** Regions that aren't definite are a possible way out. So is symmetry that's only approximate.
+- **Used in:** [D29](DIRECTIONS.md#d29)
 - **Source:** [notes](explorations/blurry-network)
 
 <a id="r100"></a>
@@ -1111,7 +1124,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved the same theorem, and a referee checked every step.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. Growth of a typical value isn't proved. Kaneko saw the growth in simulations first (zenodo.23091783) and asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19)
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -1122,6 +1135,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Other order-only kernels are a conjecture. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. The search for earlier work was light.
+- **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
 <a id="r102"></a>
@@ -1131,7 +1145,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** It's an asymmetric orbifold of a five-torus by the quaternion group. A second agent rebuilt it with its own code and got the same spectrum and anomaly class.
 - **Weak point:** Perturbative only. A first model with 11 turned out to be a bug and is marked FALSE. We found no earlier string example, but a published six-dimensional theory with no known string origin would give the same content.
-- **Used in:** [C18](CLAIMS.md#c18)
+- **Used in:** [C18](CLAIMS.md#c18), [D19](DIRECTIONS.md#d19)
 - **Source:** [notes](explorations/named-problems/q0214/orbifold)
 
 <a id="r103"></a>
@@ -1142,7 +1156,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A mod 2 anomaly counts the gauginos, hyperinos and gravitino. The model in R102 obeys it wherever we found that symmetry, and a separate recount agrees.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It assumes no hidden gapped sector. The core count was published for theories without gravity (2305.08185). It says nothing where the symmetry is absent.
-- **Used in:** [C18](CLAIMS.md#c18)
+- **Used in:** [C18](CLAIMS.md#c18), [D19](DIRECTIONS.md#d19)
 - **Source:** [notes](explorations/named-problems/q0214/anomaly)
 
 <a id="r104"></a>
@@ -1153,7 +1167,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** There's an explicit flat five-dimensional space where that fermion has exactly one zero mode. A blind agent proved it three ways.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The mathematics behind it is mostly known, and an even number was already an old rule of thumb. We couldn't open the 1990s source that the published opposite statement cites.
-- **Used in:** [C17](CLAIMS.md#c17)
+- **Used in:** [C17](CLAIMS.md#c17), [D20](DIRECTIONS.md#d20)
 - **Source:** [notes](explorations/named-problems/q0214/anomaly)
 
 <a id="r105"></a>
@@ -1177,8 +1191,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
 - **Source:** [notes](explorations/open-problems)
 
-<a id="r115"></a>
-### R115 · 🔗 Conditional
+<a id="r117"></a>
+### R117 · 🔗 Conditional
 
 **In the G12 class, the best worst-case error in horizon area scales as δ log(1/δ) from real shear frequencies and δ log²(1/δ) from positive imaginary frequencies alone. Each response value has absolute error at most δ in fixed units.**
 
@@ -1188,8 +1202,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [D33](DIRECTIONS.md#d33), [D34](DIRECTIONS.md#d34)
 - **Source:** [notes](explorations/noisy-shear)
 
-<a id="r116"></a>
-### R116 · 🔗 Conditional
+<a id="r118"></a>
+### R118 · 🔗 Conditional
 
 **Under the homogeneous scalar stability and boundary conditions, the mass and thermal enthalpy parameters alone give a disc around zero free of shear poles. No separate cap on the horizon radial coefficient is needed.**
 
@@ -1198,8 +1212,8 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates.
 - **Source:** [notes](explorations/noisy-shear/STABILITY.md)
 
-<a id="r117"></a>
-### R117 · 🔢 Numerical
+<a id="r119"></a>
+### R119 · 🔢 Numerical
 
 **A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast.**
 

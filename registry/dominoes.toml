@@ -154,7 +154,7 @@ matters = "It would show whether the weak gravity rule protects hidden singulari
 first_step = "Reproduce the published maximum field strength of 0.678 (1702.05490) with a static solver, then add the leading four-field term."
 checked = "One agent proposed it. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Two real gaps with one solver, and a result either way says something. Hard two-dimensional numerics near a singularity. I would do this second. Already out there: Searched the text of 1702.05490. Abstracts opened: 1709.07880 (spinless cure, matching the weak gravity charge), 2207.11703 (spin-one cure), 2401.07866, 1912.11161, 2612.08194. INSPIRE searches found no fermion or correction version."
 helps = [
-  { id = "Q0885", how = "settles", why = "A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question." },
+  { id = "Q0885", how = "narrows", why = "A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It can't settle it: the solutions don't change with time, and the paper asks about spinning particles of the other kind. It treats the particles in bulk, which a critic may question." },
   { id = "Q0891", how = "settles", why = "Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first." },
 ]
 
@@ -278,4 +278,19 @@ checked = "One agent proposed it. No second agent has tested the links. Closest:
 helps = [
   { id = "Q0357", how = "narrows", why = "A rule that fails in a trusted example is out. Passing doesn't prove a rule." },
   { id = "Q0318", how = "narrows", why = "The same data gives the longest distance the axions can roll, which is what many-axion inflation needs. It says nothing about models outside the database." },
+]
+
+[[domino]]
+id = "K18"
+standing = "active"
+standing_note = "We're on it now: [the notes](../charge-limit/README.md) and [what we predict](../charge-limit/PREDICTION-THROATS.md)."
+title = "Which charge rule keeps a strongly driven universe smooth?"
+work = "Find where static solutions stop for heavy and light particles, and decide whether the rule for small black holes or the rule for large flat ones sets the end point. Then check whether those solutions are stable."
+chance = 3
+matters = "If the large black hole rule wins, people could no longer quote the 2017 match as support for the usual form of the weak gravity rule. They'd have to say which form it supports. It wouldn't show that a singularity is exposed."
+first_step = "Look for a wobble that goes unstable before the solutions end, at lowest energy 8 and the weak gravity charge. If there is one, the end points don't matter."
+checked = "One agent proposed it and a different one tried to break it. Cut Q0885: how spinless particles end says nothing about particles with spin. That needs a separate calculation with different matter, so only the solver is shared, and it's already listed under K09. Q0882 survives only if you accept hidden singularities as the judge between versions of the rule. Q0976 can't go above 'narrows' while the calculation is static. Read our notes on 1709.07880, 1509.01647, 2503.05862 and 2201.08380, not the papers again. A light arXiv search found no rival."
+helps = [
+  { id = "Q0976", how = "narrows", why = "It gives cases where the solutions stop although the weak gravity charge is met, so the two limits don't match exactly for heavy particles in static solutions. Settling it needs to show what happens over time." },
+  { id = "Q0882", how = "narrows", why = "Several versions of the rule compete in a universe with an edge. If smoothness follows the large black hole version, that's one physical reason to prefer it. One simple model can't show that it holds in every theory." },
 ]

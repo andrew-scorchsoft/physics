@@ -836,11 +836,11 @@ result = "R50"
 why = "Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best."
 
 [[find]]
-id = "N61"
+id = "N62"
 title = "The accuracy limit for measuring a horizon from noisy shear depends on which frequencies you can use."
 use = "Researchers extracting viscosity or entropy from gravity models can choose a set of frequencies and calculate the worst error before collecting data."
 size = "useful"
-results = ["R115", "R116"]
+results = ["R117", "R118"]
 closest = "Iqbal and Liu (0809.3808) give the horizon law and radial flow. Mohsenvand (2612.01537v2) gives bounds for work and frequency combinations. Riesz interpolation and Chebyshev differentiation already give the sampling weights."
 ours = "We found no earlier example matching both error rates with charged horizon pairs in one analytic action per pair. A scalar stability test can replace a supplied radial cap. The action can vary with the noise level."
 search = "full"
@@ -850,11 +850,11 @@ paper_note = "A potential follow-up to G12. The question of time and trial costs
 notes = "explorations/noisy-shear"
 
 [[skip]]
-result = "R117"
+result = "R119"
 why = "A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model."
 
 [[write]]
 title = "How accurately can noisy shear measurements reveal a horizon? (Gravity 14 in preparation)"
-finds = ["N61"]
+finds = ["N62"]
 why = "A measurement strategy and a matching limit in the same gravity class. Real and Laplace readings lose different amounts of precision."
 needs = "Check the analytic transfer and stability assumptions independently, distinguish fixed laws from laws varying with the noise, and keep finite-time costs separate."

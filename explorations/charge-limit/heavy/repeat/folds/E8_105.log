@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "../folds/run.py", line 3, in <module>
+    tag=sys.argv[1]; Dl=float(sys.argv[2]); qq=float(sys.argv[3]); opt=eval('dict(%s)'%sys.argv[4]); av=opt.pop('av',[5.,6.,6.5,7.,7.4]); kw=dict(nw=24,ns=66,s0=-4.,s1=7.,kap=5.,sc=.4,L=.9,sP=.4); kw.update(opt.pop('kw',{}))
+                                                                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 1
+SyntaxError: keyword argument repeated: dlim

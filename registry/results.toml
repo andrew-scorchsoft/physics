@@ -911,7 +911,7 @@ why = "Add evenly spaced points along one straight path to a random sprinkling. 
 weak = "Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly."
 
 [[result]]
-id = "R115"
+id = "R117"
 exploration = "explorations/noisy-shear"
 status = "conditional"
 checked = "read"
@@ -920,7 +920,7 @@ why = "A common disc free of poles controls interpolation. Two horizon construct
 weak = "The lower examples use G12 parameters and one analytic law per pair that may change with δ. Freely chosen frequencies can approach zero. The bound counts readings and places no limit on time. It assumes the G12 wave and stability framework."
 
 [[result]]
-id = "R116"
+id = "R118"
 exploration = "explorations/noisy-shear/STABILITY.md"
 status = "conditional"
 checked = "read"
@@ -929,7 +929,7 @@ why = "A scalar trial starting at any depth bounds the optical distance to an ex
 weak = "Requires the G05 dilation trial in the scalar form domain, positive g and the G12 massless homogeneous shear equation. Excluding a disc does not bound all decay rates."
 
 [[result]]
-id = "R117"
+id = "R119"
 exploration = "explorations/noisy-shear/PULSES.md"
 status = "numerical"
 claim = "A cosine strain rate at half-duration 12 separates the two G12 input splines with normalised work error 0.010. At 10.8 a 15% third harmonic raises the gap from 0.01976 to 0.02022 but lowers the raw work contrast."

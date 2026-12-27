@@ -73,6 +73,7 @@ A fully specified quantum model, an energy test for entanglement and a new fit t
 
 - **Builds on:** [DS11](PAPERS.md#ds11)
 - **Results:** [R06](RESULTS.md#r06), [R07](RESULTS.md#r07)
+- **What it leaves open:** The paper doesn't show that its dark fluid could be seen: its approximation error is up to sixteen times the physical effect it looked for. It leaves open whether the model stays stable as structure grows, and whether anything in quantum gravity could justify the very uneven energies it needs. It also leaves open whether an argument from entanglement would ever pick out these two fields.
 - **Questions it raised:** [D09](DIRECTIONS.md#d09)
 - **AI used:** AI-assisted; systems not named in the paper
 - **Checks so far:** Internal checks, including a second integration method.
@@ -88,6 +89,7 @@ What small spheres can and can't tell you about the shape of spacetime.
 
 - **Builds on:** [ORIGINAL](PAPERS.md#original)
 - **Results:** [R08](RESULTS.md#r08)
+- **What it leaves open:** The paper shows that a single number can't record which way a passing gravitational wave stretches space. It leaves open which quantum information does carry that direction. A proposed rule would have to give opposite answers for the two signs of a weak wave, and correctly predict a fourth observer it hadn't seen.
 - **Questions it raised:** [D08](DIRECTIONS.md#d08)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal numerical checks.
@@ -103,6 +105,7 @@ The least energy needed to explain a short recording of a quantum system.
 
 - **Builds on:** [G01](PAPERS.md#g01)
 - **Results:** [R09](RESULTS.md#r09), [R10](RESULTS.md#r10)
+- **What it leaves open:** The paper's energy identity holds only for one simple kind of motion in one kind of model. Its attempt to turn the full constraint into a quantum theory lost all motion as the grid was refined, so a different construction is still needed. It also leaves open which measurements could tell apart quantum theories that agree on every two-point test.
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal numerical checks.
 
@@ -118,6 +121,7 @@ Two recordings of different lengths can reveal the geometry between two depths.
 - **Builds on:** [G02](PAPERS.md#g02)
 - **Corrected by:** [G04B](PAPERS.md#g04b)
 - **Results:** [R11](RESULTS.md#r11), [R12](RESULTS.md#r12)
+- **What it leaves open:** All the test data came from geometries the authors had already chosen, so nothing independent supports the picture. It leaves open whether the paper's consistency check would pass for a quantum theory defined without a geometry. The next real test is a nonlinear one, such as how two crossing shear packets affect each other.
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal numerical checks.
 
@@ -132,6 +136,7 @@ Two black branes that look identical to one experiment but scramble information 
 
 - **Builds on:** [G03](PAPERS.md#g03)
 - **Results:** [R13](RESULTS.md#r13)
+- **What it leaves open:** Two charged horizons can give the same shear response, but the paper doesn't show that either is the state a real system would settle into. Other competing states and large disturbances haven't been checked. It also leaves open whether a geometry inferred from data in a known quantum theory would correctly predict something it wasn't fitted to.
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Exact positivity certificates, conditional on published master equations.
 
@@ -147,6 +152,7 @@ Controls for G03 and G04, including published graphene measurements.
 - **Builds on:** [G03](PAPERS.md#g03), [G04](PAPERS.md#g04)
 - **Corrects:** [G03](PAPERS.md#g03)
 - **Results:** [R14](RESULTS.md#r14)
+- **What it leaves open:** The companion found that a non-gravitational noisy fluid passes one of its tests, so that test can't single out gravity. No single material has yet had both time-dependent signals measured, which is the experiment it asks for. The published data it used can rule out simple models but can't confirm the full picture.
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal checks, with graph readings from published figures.
 
@@ -161,6 +167,7 @@ If a black brane is stable, how slowly can chaos spread, and how big can its hor
 
 - **Builds on:** [G04](PAPERS.md#g04)
 - **Results:** [R15](RESULTS.md#r15)
+- **What it leaves open:** The stability results cover particular fields and classical motion. A wider theory can add an unstable direction that the one-field test never sees, and the paper gives only a static sign of this, not a growth rate. It also leaves open how close stable charged states can come to its limit on horizon area.
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Internal checks. The area bound was re-derived by a second AI system.
 
@@ -175,6 +182,7 @@ Count how often a field crosses zero and you know how many fast instabilities th
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R16](RESULTS.md#r16)
+- **What it leaves open:** The exact count of fast instabilities holds for one field on a fixed background, for disturbances with no variation along the horizon. Adding another field can add any finite number of further fast instabilities. The paper leaves open what replaces the rule when charge, a moving geometry or waves along the horizon are included, and it says nothing about quantum chaos.
 - **Questions it raised:** [D07](DIRECTIONS.md#d07)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra
 - **Checks so far:** Two independent numerical methods.
@@ -190,6 +198,7 @@ Two measurements limit both the size of a horizon and how much of its energy is 
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R17](RESULTS.md#r17), [R18](RESULTS.md#r18)
+- **What it leaves open:** The paper finds a stable state with 73.5% of the reference area, but doesn't prove that this is the largest possible. Its laws were chosen to fit and don't come from a deeper theory. Other fields, or disturbances that vary along the horizon, could still make it unstable.
 - **Questions it raised:** [D06](DIRECTIONS.md#d06)
 - **AI used:** GPT-6.3 Astra Pro and GPT-6.3 Astra. Claude checked it and found the stable example
 - **Checks so far:** Re-derived by a second AI system.
@@ -205,6 +214,7 @@ In a family of black hole models, stability forces chaos to spread faster than s
 
 - **Builds on:** [G05](PAPERS.md#g05)
 - **Results:** [R19](RESULTS.md#r19), [R20](RESULTS.md#r20)
+- **What it leaves open:** The rule that chaos spreads at least as fast as sound fails for charged systems near zero temperature. The paper doesn't know the best possible limit for charged systems. Corrections to Einstein's gravity, magnetic fields, broken symmetry and real quantum matter such as the quark-gluon plasma are outside the proof.
 - **Questions it raised:** [D05](DIRECTIONS.md#d05), [D06](DIRECTIONS.md#d06)
 - **AI used:** Claude
 - **Checks so far:** Three fresh AI referees, one reading the finished paper cold. 476 stable test cases, none below the limit.
@@ -220,6 +230,7 @@ If sound in a star never passes a set speed, the star can only be so compact bef
 
 - **Builds on:** [G07](PAPERS.md#g07)
 - **Results:** [R25](RESULTS.md#r25), [R26](RESULTS.md#r26), [R27](RESULTS.md#r27), [R28](RESULTS.md#r28)
+- **What it leaves open:** The exact limit was proved only when the squared speed of sound is capped at a third of light's. The later paper G10 deals with the other caps. Stars whose matter changes form slowly, stars that spin, and stars with magnetic fields or solid crusts are still open.
 - **AI used:** Claude
 - **Checks so far:** Two AI referees attacked it, another AI rewrote the main computer check from scratch and it passed at all 18 caps, and a fourth read the finished paper cold. No fatal errors found.
 
@@ -234,6 +245,7 @@ Can two charged horizons obey the same analytic laws and give the same readings,
 
 - **Builds on:** [G06B](PAPERS.md#g06b), [G05](PAPERS.md#g05)
 - **Results:** [R62](RESULTS.md#r62), [R63](RESULTS.md#r63), [R64](RESULTS.md#r64)
+- **What it leaves open:** Two different horizons can agree on any finite list of shear readings, but the shared law has no explicit formula and no useful limit on how complicated it must be. The paper doesn't prove that the pair is stable against every disturbance. It also doesn't claim that other measurements would fail to tell them apart, and temperature does.
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Separate agents checked the shooting, stability, restoration of exact data and fixed-law argument. Symbolic identities, integer bounds and independent numerical integrations passed. No specialist review.
 
@@ -248,6 +260,7 @@ Whatever limit you put on the speed of sound, the stiffest matter allowed makes 
 
 - **Builds on:** [G08](PAPERS.md#g08), [G11](PAPERS.md#g11)
 - **Results:** [R72](RESULTS.md#r72)
+- **What it leaves open:** The limit is proved for every cap on the speed of sound, but only if matter changes form quickly compared with a star's wobble. For slow changes below light speed there's no proof either way. Spin, magnetic fields, solid crusts and matter whose make-up can't adjust in time are also left open.
 - **AI used:** Claude
 - **Checks so far:** Two programs by different AI agents each confirm the computer part. One AI referee re-derived the hand proof, another read the finished paper cold, and others read the fixes. No fatal errors found.
 
@@ -262,6 +275,7 @@ If sound in a gas cloud never passes a set speed, no arrangement of the gas beat
 
 - **Builds on:** [G08](PAPERS.md#g08)
 - **Results:** [R65](RESULTS.md#r65), [R66](RESULTS.md#r66)
+- **What it leaves open:** The limit counts only gas pressure, so real clouds held up by spin, turbulence or magnetic fields need more. The paper can't promise that an average temperature would do in place of the hottest one. It also leaves its test on observed gas cores to be done, and only extreme cores could decide it.
 - **AI used:** Claude
 - **Checks so far:** Another AI, given only the question, found its own proof. Three AI referees re-derived ours, one read the finished paper cold, and one read the fixes. No fatal errors found. Nobody has read the last wording changes.
 
@@ -276,6 +290,7 @@ Two charged horizons can hide a 3.0689% entropy difference from any chosen finit
 
 - **Builds on:** [G04](PAPERS.md#g04), [G09](PAPERS.md#g09)
 - **Results:** [R78](RESULTS.md#r78), [R79](RESULTS.md#r79), [R80](RESULTS.md#r80), [R81](RESULTS.md#r81)
+- **What it leaves open:** One long test separates the paired horizons, but the smallest number of tests, and the sharp limit on area, aren't known. The laws that make the pairs work can depend on the list of tests. Whether any fixed microscopic theory contains such a pair is still open.
 - **Questions it raised:** [D32](DIRECTIONS.md#d32)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** Independent derivations of the spectral and pulse bounds. Separate readers examined the mode assumptions, timing proof and analytic continuation. Exact spline signs, symbolic identities, wave integration and a frequency quadrature test parts of the argument.
@@ -289,6 +304,7 @@ How many bits hidden variables must know about the settings to fake quantum enta
 
 **Verdict:** For many copies of a pure state the price is exactly the entanglement entropy, and a published Clifford-only game makes it large with tens of pairs. Both need correlated settings. No specialist has checked the proofs.
 
+- **What it leaves open:** The paper doesn't know whether its game is as strong as it could be, or whether a perfect game can give close to one bit of evidence per pair at a size someone could build. The price of a conspiracy that works only through ordinary common causes is unknown. So is the limit for impure, noisy entangled states.
 - **AI used:** Claude
 - **Checks so far:** Five fresh AI agents: two refereed the early proofs, one got the many-copy limit without seeing our answer, one read the paper cold, and one checked the final bound. No broken step found. Only wording has changed since.
 
@@ -302,5 +318,7 @@ What Bell tests lose when the two sides choose their settings independently, and
 **Verdict:** Independent settings can demand at most half the entanglement, and at least a sixth. A simulation says a 20-pair test should work on a current machine, but nobody has run it. No specialist has checked the proofs.
 
 - **Builds on:** [F01](PAPERS.md#f01)
+- **What it leaves open:** With independent settings, the most evidence per run lies somewhere between a sixth and a half of the entanglement, and the paper can't say where. The true classical score of its game isn't known either. It also leaves open whether any game with independent settings clearly beats simple repeated tests at 20 pairs, and nobody has yet run the experiment it proposes.
+- **Questions it raised:** [D23](DIRECTIONS.md#d23)
 - **AI used:** Claude
 - **Checks so far:** Two fresh AI agents: one refereed the proofs and found a limit on our own game, and one read the paper cold and repeated the simulation. No broken step found. Nobody has checked the changes made after the cold read.

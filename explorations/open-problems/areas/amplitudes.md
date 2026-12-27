@@ -116,6 +116,7 @@
 - **What would settle it:** A deformed formula that splits correctly for five, six and more particles, or a proof that only the string's own formula does.
 - **Is it still open?** With maximal supersymmetry and extra assumptions, six-point consistency leaves only the Veneziano form (2609.29919). 2610.10712 finds many all-multiplicity completions once spectrum conditions are dropped. No general answer without supersymmetry. These are recent preprints. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Test deformed string formulas with more than four colliding particles](../DOMINOES.md#k15)
+- **Our own questions that would move it:** [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](../../../DIRECTIONS.md#d27) 🌱 Ours
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 2.5, suits ai agents 4.5, worth it even if we fall short 4. First calculation: impose five- and six-point factorisation on wider deformed ansatze. Recent papers have covered part.
 - **Later papers opened:** [2609.29919](https://arxiv.org/abs/2609.29919), [2610.10712](https://arxiv.org/abs/2610.10712), [2612.00152](https://arxiv.org/abs/2612.00152)
 
