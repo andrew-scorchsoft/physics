@@ -1,8 +1,12 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102 and D103 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104 and D105 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
+
+**Version 10.** The [test plan](PLAN104.md) covers joint observations and the cost of a duration measurement. The [mixed covariance](JOINT104.md) agrees for the Figure 7 pair through the first correction, even with both views on one sample. See the [independent argument](REF104.md) and [literature search](PRIOR104.md).
+
+For a fixed time-odd quadrupole a [five-setting scan](SCAN105.md) estimates the squared rms duration. The [sampling theorem](SAMPLING105.md) separates bias from sampling error. Compare the [designs](DESIGN105.md) with the [reproduction script](check_design105.py). The [finite obstruction](LIMIT105.md) explains why no finite budget suffices uniformly. See the [search](PRIOR105.md) and separate checks of the [scan](REFSCAN105.md), [sampling law](REFSAMPLE105.md), [calculations](REFDESIGN105.md) and [obstruction](REFLIMIT105.md).
 
 **Version 9.** A [quarter turn](TURN103.md) separates the Figure 6 histories. [Two separations](TWO103.md) determine the centred coordinate-axis family through the first correction. A [different pair](ALLVIEWS103.md) still agrees through this order for all separate views with the complete perturbation in the gap. See the [review](REF103.md), [independent cancellation argument](ALLREF103.md), [algebra checks](check_views103.py) and [prior work](PRIOR103.md).
 
