@@ -142,3 +142,19 @@ Committed before running it. CONJECTURE. Δ = 8 with this edge field (n = 8):
 - **At 1.12,** they end in a throat of radius 2.137, at a strength well above 15.2.
 
 **What would kill it:** at 1.16 or 1.20 the solutions turn back, end in a throat or blow up at any strength we can reach. Then the large black hole charge isn't enough either, and only the throat explanation survives.
+
+## How the deciding test went, 27 December 2026
+
+NUMERICAL. The agent who ran it wasn't told what we expected. [Its report, under "Higher charges"](heavy/repeat/REPORT.md#higher-charges). No referee has checked this part.
+
+| Charge ÷ weak gravity charge | We predicted | What happened | |
+| --- | --- | --- | --- |
+| 1.20 | Carries on past strength 25 | Carried on to 49.8, or 44.7 on three grids | Right |
+| 1.16 | Carries on past strength 25 | Carried on to 48.4, or 38.5 on three grids | Right |
+| 1.16 and 1.20 | The middle settles towards the flat solution, not a round throat | No round throat. The region above the star matches the flat solution's scaling to about 2%. But the very bottom isn't flat: it's a small, nearly round star that stops changing | Partly right |
+| 1.12 | Ends well above strength 15.2 | Reached 22.17, with an estimated end at 22.5 ± 0.3 | Looks right. The end is an estimate |
+| 1.12 | Throat radius 2.137 | 2.26 in the longest throat, heading for about 2.30 | **Not confirmed.** It's 6% to 8% too big |
+
+- **The bigger claim survived its best chance to fail.** Nothing folded, ended or blew up at 1.16 or 1.20, out to more than three times the strength where the ending at 1.10 is. That's strong support, not a proof. No calculation like this can show that solutions never end.
+- **The miss at 1.12 needs explaining.** Our radius is for a perfectly round throat. This one is still 15% too wide at its equator, and big throats need enormous length to become round. The same thing may be behind the 0.6% miss at 1.10. That explanation came after the result, so it doesn't count until it's tested. If the throat got round and stayed at 2.30, point 4 would be wrong for large throats.
+- **Where exactly the switch happens is still a CONJECTURE.** Nothing was run between 1.12 and 1.16. The line is 1.139.

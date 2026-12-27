@@ -1,0 +1,6 @@
+start regauge Rc ratio 1.084 ok True
+  change 0.222
+H112 #0 W0/Rc=-0.43 Rc=2.246e-03 tl=7e-05 nR=135 a=19.095644 q=1.12000 K=180.581 (R=0.5774) K0=71.586 xi2=5.8e-04 F2=6.8562 phi=0.20119 phi0=0.18710 lapse=9.628e-09 lap0=1.758e-08 minat W=-0.0010
+  node -> reject dl=0.300
+H112 #1 W0/Rc=-0.43 Rc=1.909e-03 tl=7e-05 nR=135 a=19.327682 q=1.12000 K=180.122 (R=0.5792) K0=71.595 xi2=6.1e-04 F2=6.8452 phi=0.20119 phi0=0.18724 lapse=4.616e-09 lap0=8.426e-09 minat W=-0.0008
+  dl 0.15 change 0.84 lag 0.08 Rc ratio 1.226 slopes [ 7.296 -1.826  0.    -1.811 -1.811] time 34

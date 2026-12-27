@@ -1,0 +1,4 @@
+start regauge Rc ratio 1.088 ok True
+  change 0.223
+I112 #0 W0/Rc=-0.44 Rc=1.936e-03 tl=7e-05 nR=138 a=19.328720 q=1.12000 K=180.315 (R=0.5786) K0=71.535 xi2=6.0e-04 F2=6.8459 phi=0.20119 phi0=0.18700 lapse=4.6e-09 lap0=8.426e-09 minat W=-0.0009
+  node -> reject dl=0.180

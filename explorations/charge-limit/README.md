@@ -132,13 +132,16 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 **What we can say now.** For heavy particles, the weak gravity charge isn't enough to keep solutions with no black hole going at every strength, on the family that starts from the bare solution. At exactly that charge the family turns back. With a little more charge it ends in a throat.
 
 **What we can't say yet:**
-- **That the larger charge is enough.** "No throat" doesn't mean "carries on", because solutions can end in other ways. We conjecture that it's enough. Our runs above the line stop at strength 11.8, and the ending at 1.10 times the charge is at about 15.2, so they don't test it.
+- **That the larger charge is always enough.** "No throat" doesn't mean "carries on", because solutions can end in other ways. We conjecture that it's enough, and the test below supports that for one particle and one edge field.
 - **That the larger charge is needed.** There could be separate families we haven't found.
 - **That anything is exposed.** Curvature scalars stay finite at the throat endings, though tidal forces probably grow without limit (ARGUED). Solutions probably carry on with a black hole hovering above the edge. So this isn't evidence against censorship or against weak gravity. The 2017 authors raise the same possibility themselves, for charges below the weak gravity one.
 
 **New support from the referee.** When the field is very strong, the middle looks flat, and that flat problem is easy. Solutions with no black hole appear there from 1.145 times the weak gravity charge at Δ = 8, and not at 1.14 or below. The line is 1.139. Δ = 10 fits too. NUMERICAL, one code.
 
-**The deciding test.** Follow Δ = 8 at 1.16 or 1.20 times the charge well past strength 15.2. [What we expect](PREDICTION-THROATS.md#the-deciding-test-27-december-2026), committed before running it.
+**The deciding test, done on 27 December 2026.** NUMERICAL, not refereed. We committed [what we expected](PREDICTION-THROATS.md#the-deciding-test-27-december-2026) first, for Δ = 8, and the agent wasn't told it:
+- **Above the line, at 1.16 and 1.20 times the weak gravity charge, the solutions carry on.** They reach strengths of 48.4 and 49.8 without ending, more than three times the ending at 1.10. A small star at the bottom stops changing, while the space above it keeps growing at the rate the flat solution predicts, to about 2%.
+- **Below the line, at 1.12, a throat grows again,** and seems to end near strength 22.5.
+- **One number missed.** We predicted a throat radius of 2.137 at 1.12, and the longest throat has 2.26. It isn't round yet, which may be why. [All the scores](PREDICTION-THROATS.md#how-the-deciding-test-went-27-december-2026).
 
 **It explains somebody else's numbers.** A 2012 paper on heavy charged stars ([1209.2378](https://arxiv.org/abs/1209.2378)) found largest masses and a starting charge that it didn't explain. We predicted that the masses were throat endings. An agent who wasn't told found just that, and our round problem gives the same sizes to about four figures. It also gives the paper's starting charge: 0.5576 against 0.558. [Details](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026). NUMERICAL, not refereed.
 
