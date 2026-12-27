@@ -57,11 +57,12 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
-| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Active | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
 | Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
 | Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
-| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
+| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Active | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
+| Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Active | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
 
 ## How scoring works
 
@@ -796,7 +797,7 @@ Can a fixed matter model with a well-posed evolution and controlled perturbation
 <a id="d64"></a>
 ### D64 · Do imperfect clock data still constrain a black hole's radial geometry?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?
 
@@ -859,7 +860,7 @@ What limits the size of a radial laboratory that agrees with exponential expansi
 <a id="d76"></a>
 ### D76 · How much mass remains between two pulses sent from one exterior?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?
 
@@ -870,6 +871,21 @@ For the nonlinear one-exterior version of R189, can an early pulse seed an oppos
 - **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
 - **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
 - **Working notes:** [explorations/horizon-information/timing.md](explorations/horizon-information/timing.md)
+
+<a id="d79"></a>
+### D79 · Can noisy physical wave readings certify that a sphere is trapped?
+
+**Not scored yet · Active**
+
+Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate?
+
+- **Why it matters:** Matching reduced operators in R199 omits the radius that relates a measured field to its reduced variable. This could leave a practical way to detect a difference.
+- **First step:** Consider two characteristic input profiles on a finite diamond. Compare the radius information in the two output amplitudes with indistinguishable pairs satisfying the same energy condition.
+- **What would kill it:** A protocol using the unknown radius in its source calibration is circular. Equal output for one pair of probes does not rule out every protocol.
+- **Grows from:** [R199](RESULTS.md#r199), [R174](RESULTS.md#r174)
+- **What we saw:** The proposed synthesis needs one common observation model. Matching a single horizon and matching radial waves were different experiments.
+- **Closest published work:** Dafermos equation (16) gives the physical scalar equation. See the measurement notes for the distinction from boundary inverse problems. Searched: 27 December 2026. Searched spherical scalar waves, trapped surface reconstruction, null expansions, characteristic inverse problems and optical distances.
+- **Working notes:** [explorations/horizon-information/PAPER-PLAN.md](explorations/horizon-information/PAPER-PLAN.md)
 
 ## Add a direction
 

@@ -191,6 +191,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](DIRECTIONS.md#d64) 🌱 Ours | Not linked to one yet |
 | [D76 · How much mass remains between two pulses sent from one exterior?](DIRECTIONS.md#d76) 🌱 Ours | Not linked to one yet |
+| [D79 · Can noisy physical wave readings certify that a sphere is trapped?](DIRECTIONS.md#d79) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
