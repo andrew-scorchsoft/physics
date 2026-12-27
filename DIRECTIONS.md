@@ -56,7 +56,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
-| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Idea | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
+| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Active | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 
 ## How scoring works
@@ -776,7 +776,7 @@ Does a fixed exterior bound the number or total area of stable nested marginal s
 <a id="d63"></a>
 ### D63 · Can a stable matter theory reproduce the radial clock construction?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?
 

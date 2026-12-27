@@ -827,7 +827,7 @@ verdict = "A classical inverse problem with sharp model limits. It does not esta
 [[direction]]
 id = "D63"
 title = "Can a stable matter theory reproduce the radial clock construction?"
-status = "idea"
+status = "active"
 question = "Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?"
 why = "The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation."
 first = "Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse."
