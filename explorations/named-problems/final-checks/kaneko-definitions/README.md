@@ -15,7 +15,7 @@ One raw run is published: ε = 0.03, n_k = 3000, three sprinklings. `their_data.
 | Signal, all windows (matches the paper) | −0.08 | −0.12 |
 | Signal, last four windows | +0.22 | +0.16 |
 | Signal, windows 4 to 6 (without the last) | +0.10 | −0.00 |
-| Signal with true volumes, last four windows | −0.36 | −0.09 |
+| Signal with true volumes, last four windows | −0.35 | −0.09 |
 | Single elements, last four windows, each sprinkling | +0.11, +0.15, +0.11 | +0.06, +0.10, +0.08 |
 | The same with true volumes for counts | +0.09, +0.07, +0.07 | +0.05, +0.05, +0.04 |
 

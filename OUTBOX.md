@@ -67,7 +67,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 
 - **To:** Shigeo Kaneko, who wrote [the 2026 paper on causal set d'Alembertians](https://doi.org/10.5281/zenodo.23091783). We used the address printed on it.
 - **Subject line:** Open problem 4 and the late rise in your ε = 0.03 run
-- **What we sent:** a short message with the [Gravity 13](papers/gravity/gravity-13/README.md) PDF attached, in the version with the variance bounds (PR 29).
+- **What we sent:** a short message with the [Gravity 13](papers/gravity/gravity-13/README.md) PDF attached, version 2. Version 3 adds the point about the last window, below, and changes no theorem.
 - **What we said**
     1. We get their published rates, −0.08 and −0.12, from their raw run at a smearing of 0.03. Fitting only the last four time windows gives +0.22 and +0.16. The rms of single field values rises over those windows too, in all three sprinklings.
     2. That could be a transient, so the run doesn't settle whether the noise must grow.
