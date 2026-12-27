@@ -193,7 +193,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D76 · How much mass remains between two pulses sent from one exterior?](DIRECTIONS.md#d76) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D80 · When does a transverse quadrupole move the wave threshold?](DIRECTIONS.md#d80) 🌱 Ours | Not linked to one yet |
+| [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

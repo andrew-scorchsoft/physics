@@ -1,9 +1,6 @@
 \subsection{How much further does stability extend for smooth profiles?}
-The preceding argument does not exploit spatial smoothness. For a fixed
-smooth $g_0$ on a neighbourhood of the hull, take $g=a g_0$. We can
-allow every $|a|\le L^{1-\delta}$ with \emph{fixed} $0<\delta<1$.
-In particular this permits powers of $L$ in place of the earlier
-$o(\sqrt{\log L})$ bound on $|a|$.
+For fixed $g_0$ smooth near the hull, take $g=a g_0$. We may allow
+$|a|\le L^{1-\delta}$ for any fixed $0<\delta<1$.
 
 \defn{Smooth comparison.}
 Put $U=|a|/(LT^2)$. For the nominal and changed readings $S,S'$ in
@@ -13,12 +10,7 @@ the logarithmic band with means $\mu,\mu'$, there is a coupling with
  \|(S'-\mu')-(S-\mu)\|_2
     &\le L^{-1+o(1)} e^{\gamma X}(U L^2+\sqrt U).
 \end{align*}
-Use the respective geometry's boost, duration and rate. The nominal
-standard deviation is $L^{-1+o(1)}e^{\gamma X}$. Both errors are
-little-oh of this deviation. Thus the perturbed reading keeps the
-nominally standardised Gaussian limit and the first two limiting
-moments. The estimate does not locate the first nonzero response to a
-larger quadrupole.
+With the appropriate boost and rate for each geometry, both errors are small compared with the nominal standard deviation $L^{-1+o(1)}e^{\gamma X}$. Hence the nominally standardised Gaussian limit and its first two moments persist.
 
 \paragraph{Proof outline.}
 Share points by thinning one marked Poisson process at levels one
@@ -52,9 +44,4 @@ real $b$ it follows that
  \frac{\sd S'}{\sd S}\longrightarrow e^{\gamma b/4},\qquad
  \mu'-\mu=\frac{3b S_0}{2X}+O(X^{-2}+T^{-2}).
 \]
-Indeed the effective $X$ is $X+b/4+O(1/X)$ and the tilted face
-integrals have ratios tending to one at bounded offsets. For cubes at
-$X=X_*(T)+s$ the limiting variance becomes $e^{2\gamma(s+b/4)}$.
-The mean still tends to the same continuum value. This perturbation
-is much larger than the sufficient smooth range. A spatial quadrupole
-has no such constant rescaling.
+The effective $X$ is $X+b/4+O(1/X)$. At bounded offsets the face integrals have ratios tending to one. Thus the cube variance at $X=X_*(T)+s$ tends to $e^{2\gamma(s+b/4)}$.

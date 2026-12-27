@@ -93,6 +93,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N115](#n115) | How much all the angles can save on a finite sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N116](#n116) | A stability range for smooth changes in sprinkling density | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N121](#n121) | A wider stability range for a directional density change | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1610,6 +1611,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Candidate extension after version 5. The first nonzero quadrupole response remains open.
 - **Who might want to know:** Potential use in nonuniform sprinkling simulations. Await the response calculation and specialist review.
 - **The full record:** [R216](RESULTS.md#r216)
+
+<a id="n122"></a>
+### N122 · Wave fluctuations reveal which transverse axis is denser
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers simulating propagation on nonuniform causal sets can predict the scale at which a transverse density change alters noise, and compare weighted readings from one evolution.
+- **Closest earlier work:** Renewal perturbations, Gaussian classification by variance and isometry for disjoint gains have established precedents. R207 gives an exact control for constant density.
+- **What we add:** We found no earlier example of the joint transverse response law for this sampled inverse or the associated sharp sign comparison for exchange-invariant receiver spans.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and PRIOR80.md.
+- **Paper:** Version 6, Section 18. The Gaussian design is an application of the joint law.
+- **Who might want to know:** Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation.
+- **The full record:** [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
 
 ## What we left out, and why
 

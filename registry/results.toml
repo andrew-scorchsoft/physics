@@ -1766,3 +1766,23 @@ checked = "read"
 claim = "For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged."
 why = "The zero-frequency parts of the diamond and vertex changes cancel exactly. A weighted sum over orders and a shared Poisson coupling control the complete signed reading."
 weak = "Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X."
+
+[[result]]
+id = "R217"
+paper = "G21"
+exploration = "explorations/detector-threshold/RESPONSE.md"
+status = "proved"
+checked = "read"
+claim = "For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one."
+why = "The first variation of the squared mass per visit tends to one half. A projected local limit keeps the small probability of reaching the receiver as the changes accumulate. All leading paths sample one transverse position on the pulse scale. A mixed second moment transfers the Gaussian law."
+weak = "Conditional on the homogeneous results and their coefficient bounds. Fixed b, nominal calibration, smooth cube pulses and a fixed finite set of gains. No finite-density rate or uniqueness of the perturbed crossing. Separate AI checks only."
+
+[[result]]
+id = "R218"
+paper = "G21"
+exploration = "explorations/detector-threshold/READOUT.md"
+status = "proved"
+checked = "read"
+claim = "The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability."
+why = "Disjoint gains become independent in the Gaussian limit. The gain pairs see opposite changes in noise. A comparison with independent chi-squares gives the guarantee, and adding Gaussian noise to extreme pairs gives the upper bound."
+weak = "The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only."

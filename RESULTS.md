@@ -223,6 +223,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R206](#r206) | At the same finite quartic setting, replacing the eight-angle grid by continuous rotation saves less than 0.002 additional percentage points of single-orientation variance, including all amplitudes and counts. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R207](#r207) | For fixed smooth profiles g₀ the full signed inverse with nominal weights keeps its nominally standardised limiting law and moments for intensity ρ(1 + a g₀/√ρ) with |a| ≤ L^(1−δ) for every fixed 0 < δ < 1 in the logarithmic band. For a uniform multiplier 1+b/X the limiting standard deviation ratio is exp(γb/4). | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 | [R216](#r216) | For the G21 cube detector with nominal calibration, a relative density perturbation s·4(z²−y²) with s = o(X^(-11/4)) preserves the asymptotic variance ratio of one and the centred Gaussian limit. The mean changes by O(s), so the limiting recovery probability at any fixed crossing offset is unchanged. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/QUADRUPOLE.md) |
+| [R217](#r217) | For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
+| [R218](#r218) | The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability. | ✅ Proved | 👀 Read only | [G21](PAPERS.md#g21) |
 
 ## Details
 
@@ -2259,3 +2261,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Depends on the homogeneous variance and Gaussian results. AI review only. This is a sufficient range for cubes. It leaves the first change in variance open, including the conjecture for s = b/X.
 - **Source:** [notes](explorations/detector-threshold/QUADRUPOLE.md)
+
+<a id="r217"></a>
+### R217 · ✅ Proved
+
+**For cubes, a transverse intensity multiplier 1+bQ/X with Q of degree at most two gives a joint centred Gaussian limit for fixed smooth receiver gains. In units of the homogeneous scalar variance the covariance for f,g tends to the p⁴-weighted average of fg exp(γbQ/2). A nonzero fixed quadrupole 4b(z²−y²)/X increases the limiting variance ratio and shifts the transition. Smaller orders preserve the ratio of one.**
+
+- **Why:** The first variation of the squared mass per visit tends to one half. A projected local limit keeps the small probability of reaching the receiver as the changes accumulate. All leading paths sample one transverse position on the pulse scale. A mixed second moment transfers the Gaussian law.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the homogeneous results and their coefficient bounds. Fixed b, nominal calibration, smooth cube pulses and a fixed finite set of gains. No finite-density rate or uniqueness of the perturbed crossing. Separate AI checks only.
+- **Used in:** [D87](DIRECTIONS.md#d87)
+- **Source:** [G21](PAPERS.md#g21)
+
+<a id="r218"></a>
+### R218 · ✅ Proved
+
+**The ordinary cube reading has identical laws for opposite signs of a transverse density quadrupole. Odd gains on disjoint mirrored regions give an exactly centred sign test on one sample. With R=4, b=±1 and eight pairs supported beyond contrast 1/4, its limiting success probability is at least 95.3%. The corresponding Gaussian design supremum for exchange-invariant spans is a beta probability.**
+
+- **Why:** Disjoint gains become independent in the Gaussian limit. The gain pairs see opposite changes in noise. A comparison with independent chi-squares gives the guarantee, and adding Gaussian noise to extreme pairs gives the upper bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The test assumes signed spatial readouts, no added noise and fixed gains before taking the limit. The upper bound concerns only the limiting Gaussian experiment with exchange-invariant gain spans and equal priors. No performance guarantee for a finite sprinkling. AI review only.
+- **Used in:** [D87](DIRECTIONS.md#d87)
+- **Source:** [G21](PAPERS.md#g21)

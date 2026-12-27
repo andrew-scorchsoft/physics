@@ -17,6 +17,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
+- [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87)
 
 ## All candidates
 
@@ -97,7 +98,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
-| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Active | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 
 ## How scoring works
 
@@ -1293,18 +1295,33 @@ For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a gr
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
 - **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
 - **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
 - **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
-- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
+- **How it ended:** R216 gave a stability window. R217 locates the cube variance response at relative order 1/X. R218 extracts its sign using mirrored gains even though the original reading cannot.
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
 - **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
-- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
+- **Working notes:** [explorations/detector-threshold/RESPONSE.md](explorations/detector-threshold/RESPONSE.md)
+
+<a id="d87"></a>
+### D87 · When can the mirrored sign test work on a finite sprinkling?
+
+**Not scored yet · Next**
+
+Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?
+
+- **Why it matters:** The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density.
+- **First step:** Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model.
+- **What would kill it:** If empty supports or the necessary gain swamp the contrast at feasible densities, rule out that design in the tested regime. A Gaussian-limit calculation alone is insufficient.
+- **Grows from:** [G21](PAPERS.md#g21), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
+- **What we saw:** The ideal eight-pair example gives a 95.3% limiting guarantee, but the positive region carries just 0.33% of the transverse fourth-power weight.
+- **Closest published work:** Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests.
+- **Working notes:** [explorations/detector-threshold/READOUT.md](explorations/detector-threshold/READOUT.md)
 
 ## Add a direction
 
