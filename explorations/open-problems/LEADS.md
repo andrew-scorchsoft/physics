@@ -78,4 +78,6 @@ The original note, before those fixes:
 
 ## From screening "Can waves on a discrete spacetime evolve without blowing up?"
 
+**Overtaken by our own other session,** which found a simpler stable rule, with a proof, and showed that the randomness of a single set still makes waves grow. Use its work on the branch `claude/zen-cray-84ghwm`, not this.
+
 [Q0031](areas/quantum-gravity.md#q0031) (NUMERICAL, unrefereed). A 2014 paper, [1403.1622](https://arxiv.org/abs/1403.1622), looked for a stable four-dimensional wave rule of this kind on random points and couldn't find one. A random search found one that uses six layers of points: a = -1.4875748 and b = (1.4389745, -15.694585, 48.047031, -78.745594, 70.79272, -25.838547), in that paper's notation. It has the right smooth limit and no growing waves, and a second way of calculating it agrees. Stable ones also turned up for every number of layers tried from 8 to 17. It isn't proved, and it only covers the average over many random sets of points, not a single one. The scripts are [here](leads/Q0031).

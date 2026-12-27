@@ -700,13 +700,14 @@ year = 2023
 cites = 40
 settled_by = "A proof of the pattern from consistency conditions, or a model with an odd number or a larger one."
 also = ["2406.00129"]
-state = "open"
-state_note = "Searched for bounds on five-dimensional gauge fields. 2004.14401 derives limits from consistency conditions, but we found neither a proof of the even-number pattern nor a counterexample."
-looked = "2026-12-26"
-latest = ["2309.15152", "2004.14401"]
+state = "partly"
+state_note = "The even pattern isn't a law: one model has 7 vector fields, and it survived an independent rebuild. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
+latest = []
 scores = [3, 3, 4, 2, 4, 4, 4]
 scorers = 1
 score_note = "First calculation: enumerate asymmetric orbifolds without hypermultiplets and look for an odd rank. Tests whether string patterns are gravity laws."
+status = "active"
 
 [[problem]]
 id = "Q0215"

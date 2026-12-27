@@ -2,7 +2,7 @@
 
 **Built on 26 December 2026.** This replaces [our 1,000 retired ideas](../../IDEAS.md) with problems that published papers say are unsolved. [See the ranked list](../../OPEN-PROBLEMS.md).
 
-| | |
+| When first built | |
 | --- | ---: |
 | Papers read, across 17 areas | 1,794 |
 | Problems picked | 1,061 |

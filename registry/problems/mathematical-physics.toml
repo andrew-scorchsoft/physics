@@ -131,10 +131,10 @@ year = 2025
 cites = 37
 settled_by = "A computation of the full spectrum of the Lichnerowicz operator on the Page metric across all symmetry sectors, or a proof."
 also = []
-state = "open"
-state_note = "2412.19879 recomputes the known negative mode more precisely, and 2310.10109 proves the metric is unstable. Neither shows it is the only negative mode across all symmetry sectors."
-looked = "2026-12-26"
-latest = ["2412.19879", "2310.10109", "2504.00900"]
+state = "solved"
+state_note = "Exactly one. 2504.00900 asked for it, and a computer-assisted proof was posted on GitHub and Zenodo in November 2026 (10.5281/zenodo.24638248), after a numerical answer in October. No outside referee. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
+latest = []
 scores = [2, 4, 5, 2, 4, 5, 2]
 scorers = 1
 score_note = "First calculation: separate the Lichnerowicz operator by symmetry sector and solve the radial eigenvalue problems. Finite, but only one saddle."
@@ -633,6 +633,8 @@ latest = ["2612.03733"]
 scores = [2.5, 3.5, 4, 1, 4.5, 3.5, 3.5]
 scorers = 2
 score_note = "First calculation: averaged energy bounds for free Maxwell and Dirac fields along the needed curves. A technical extension."
+status = "dropped"
+outcome = "Dropped by another session: it follows in a paragraph from the source paper's own conjecture, and would tell us little."
 
 [[problem]]
 id = "Q0325"

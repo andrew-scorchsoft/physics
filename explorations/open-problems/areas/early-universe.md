@@ -56,7 +56,7 @@
 <a id="q0629"></a>
 ### Q0629 · Can inflation make many black holes without going on forever somewhere?
 
-**67 out of 100 · rank 96 · Still open · Not started**
+**67 out of 100 · rank 95 · Still open · Not started**
 
 - **The question:** A flat spot in inflation's energy curve can produce black holes for dark matter. It may also make parts of space inflate without end, so that ordinary predictions lose their meaning. Can a flat spot give many black holes and avoid this?
 - **In the authors' words:** "If eternal inflation is a problem, this sets limits on model building" ... "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question" [2507.15522](https://arxiv.org/abs/2507.15522) (2025), Conclusions.
@@ -69,7 +69,7 @@
 <a id="q0008"></a>
 ### Q0008 · Can a special quantum vacuum create cosmic ripples without inflation?
 
-**66 out of 100 · rank 118 · Still open · Not started**
+**66 out of 100 · rank 116 · Still open · Not started**
 
 - **The question:** The Sorkin-Johnston state is a way of picking out one preferred vacuum for a quantum field in any spacetime. In some expanding universes it has correlations on scales larger than the horizon, with no burst of inflation. Could these match the pattern seen in the cosmic microwave background?
 - **In the authors' words:** "It would be interesting to explore the phenomenological consequences of these findings regarding the SJ state" [2311.14881](https://arxiv.org/abs/2311.14881) (2023), Primordial Quantum Fluctuations.
@@ -80,7 +80,7 @@
 <a id="q0777"></a>
 ### Q0777 · Would a backwards-in-time graviton leave a mark on the Big Bang's ripples?
 
-**66 out of 100 · rank 132 · Still open · Not started**
+**66 out of 100 · rank 130 · Still open · Not started**
 
 - **The question:** Adding curvature-squared terms makes gravity better behaved at high energy, but brings in a heavy partner of the graviton with negative energy, which can act as if time runs backwards. Einstein's gravity sets a smallest possible three-point pattern in the early universe's ripples. Does this particle change it?
 - **In the authors' words:** "whether the massive spin-2 graviton ghost predicted by quadratic gravity (including conformal gravity) induces acausal effects that modify the minimal gravitational floor of primordial non-Gaussianities" [2510.05204](https://arxiv.org/abs/2510.05204) (2025), Conclusions.
@@ -92,7 +92,7 @@
 <a id="q0625"></a>
 ### Q0625 · Can pure logic rule out theories of an expanding universe?
 
-**66 out of 100 · rank 144 · Partly solved · Not started**
+**66 out of 100 · rank 142 · Partly solved · Not started**
 
 - **The question:** Computers have mapped which theories of critical materials are possible using only symmetry and positive probabilities. In an expanding universe, fewer quantities are known to be positive. Can a similar search still give firm limits there?
 - **In the authors' words:** "The consequences of the positivity of this spectral density have not been fully explored" ... "whether an analogue of the numerical conformal bootstrap can be formulated to constrain theories in de Sitter space" [2203.08121](https://arxiv.org/abs/2203.08121) (2022), Nonperturbative Implications of Unitarity.
@@ -104,7 +104,7 @@
 <a id="q0613"></a>
 ### Q0613 · Is there a hidden source of matter in bubbles of the early universe?
 
-**66 out of 100 · rank 158 · Partly solved · Not started**
+**66 out of 100 · rank 156 · Partly solved · Not started**
 
 - **The question:** Growing bubbles during a change of phase may have made more matter than antimatter. One much-used source of the imbalance turned out to vanish in the first approximation. Does it return at the next one, when heat and mixing between particle types are included?
 - **In the authors' words:** "it remains an open question whether thermal effects can induce non-trivial flavor dynamics and generate a non-zero source term at higher order in the gradient expansion" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), The vev-insertion expansion (VIA).
@@ -117,7 +117,7 @@
 <a id="q1026"></a>
 ### Q1026 · Do basic principles limit inflation when its fields ripple at different speeds?
 
-**65 out of 100 · rank 185 · Still open · Not started**
+**65 out of 100 · rank 183 · Still open · Not started**
 
 - **The question:** Causality and conservation of probability limit which low-energy theories can come from a sensible high-energy one. The usual argument assumes that all ripples share one top speed. During inflation, different fields can ripple at different speeds. Is there a version that still works?
 - **In the authors' words:** "arguably the most pressing open question is to determine whether positivity arguments can be constructed in theories with multiple distinct speeds of sound" [2210.10791](https://arxiv.org/abs/2210.10791) (2022), Conclusions.
@@ -129,7 +129,7 @@
 <a id="q0622"></a>
 ### Q0622 · What equations govern quantum loops of heavy particles in an expanding universe?
 
-**65 out of 100 · rank 192 · Partly solved · Not started**
+**65 out of 100 · rank 189 · Partly solved · Not started**
 
 - **The question:** Pairs of heavy particles that briefly appear during inflation leave faint marks on the sky. For ordinary massless-like particles, neat equations give the result. What are the equations when the particles can have any mass?
 - **In the authors' words:** "a bubble formed by scalars with generic mass in an FRW universe, the differential equations are not known" [2503.08775](https://arxiv.org/abs/2503.08775) (2025), Conclusions and Future Work.
@@ -142,7 +142,7 @@
 <a id="q0054"></a>
 ### Q0054 · Does the bounce follow from full loop quantum gravity?
 
-**64 out of 100 · rank 209 · Partly solved · Not started**
+**64 out of 100 · rank 206 · Partly solved · Not started**
 
 - **The question:** Loop quantum cosmology applies the ideas of loop quantum gravity to a perfectly even universe and finds a bounce in place of the Big Bang. The simplification is made before quantising. Does the full theory give the same bounce when it describes a universe that is even on large scales?
 - **In the authors' words:** "the connection between LQC and the full theory of LQG has been a long-term open problem" [2101.07659](https://arxiv.org/abs/2101.07659) (2021), Introduction.
@@ -155,7 +155,7 @@
 <a id="q0053"></a>
 ### Q0053 · Does loop quantum cosmology always replace the Big Bang with a bounce?
 
-**64 out of 100 · rank 212 · Partly solved · Not started**
+**64 out of 100 · rank 209 · Partly solved · Not started**
 
 - **The question:** Simple models from loop quantum gravity turn the Big Bang into a bounce from an earlier contracting universe. The result can depend on mathematical choices made when quantising. Is a bounce unavoidable, or only a result of certain choices?
 - **In the authors' words:** "It therefore remains unclear how generic bounces in loop quantum cosmology are, and by extension bounces of black-hole interiors" [2009.13565](https://arxiv.org/abs/2009.13565) (2020), Modifications suggested by loop quantum cosmology.
@@ -167,7 +167,7 @@
 <a id="q0360"></a>
 ### Q0360 · Could the early universe's patterns reveal a whole ladder of unification particles?
 
-**64 out of 100 · rank 217 · Still open · Not started**
+**64 out of 100 · rank 214 · Still open · Not started**
 
 - **The question:** If the forces unite in a small extra dimension, new heavy particles come in evenly spaced ladders of mass. One rung could have left a wiggle in the pattern of cosmic ripples from inflation. What would the pattern look like if several rungs were produced at once, and could it be recognised as a ladder?
 - **In the authors' words:** "It would be interesting for future work to consider the case where more than one of the lowest lying KK modes are accessible" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Realising the chemical potential coupling.
@@ -179,7 +179,7 @@
 <a id="q0620"></a>
 ### Q0620 · Does a probability rule for the early universe survive when inflation has a rhythm?
 
-**64 out of 100 · rank 245 · Still open · Not started**
+**64 out of 100 · rank 242 · Still open · Not started**
 
 - **The question:** Odds must add up to one, and this gives a strict rule for the patterns left by smooth inflation. If inflation had a regular wobble, a changed rule was proposed and checked only in the simplest cases. Does it hold at every level of precision?
 - **In the authors' words:** "It would be interesting to check this modified relation to all orders in perturbation theory, but we will leave that for the future" [2311.01395](https://arxiv.org/abs/2311.01395) (2023), Cosmological optical theorem.
@@ -191,7 +191,7 @@
 <a id="q0606"></a>
 ### Q0606 · Do quantum corrections stay small when several fields make black holes?
 
-**64 out of 100 · rank 252 · Still open · Not started**
+**64 out of 100 · rank 249 · Still open · Not started**
 
 - **The question:** With only one field driving inflation, some calculations find that quantum effects block the making of heavy primordial black holes. With two or more fields, large ripples can arise in another way. Do quantum corrections stay under control there?
 - **In the authors' words:** "it would be interesting to extend our computations to multi-field inflation" [2301.10000](https://arxiv.org/abs/2301.10000) (2023), Conclusion.
@@ -204,7 +204,7 @@
 <a id="q0584"></a>
 ### Q0584 · How often do primordial black holes of mixed sizes merge?
 
-**63 out of 100 · rank 280 · Still open · Not started**
+**63 out of 100 · rank 277 · Still open · Not started**
 
 - **The question:** The formula for how often disturbed pairs of early-universe black holes merge assumes they all weigh the same. Real formation would give a wide range of masses. What is the merger rate then?
 - **In the authors' words:** "binaries are not expected to be disrupted" ... "It is still unclear how this formula and results are generalized to any broad PBH mass distribution" [2310.19857](https://arxiv.org/abs/2310.19857) (2023), Merging rates of disrupted binaries.
@@ -217,7 +217,7 @@
 <a id="q0621"></a>
 ### Q0621 · Can basic principles predict the marks of a sudden bump during inflation?
 
-**62 out of 100 · rank 325 · Partly solved · Not started**
+**62 out of 100 · rank 322 · Partly solved · Not started**
 
 - **The question:** Symmetry and simple rules can fix the patterns left by smooth inflation without following it in detail. A sudden step or bump breaks the symmetry. Can the same method still give the pattern linking three points in the sky?
 - **In the authors' words:** "it would be interesting to apply the lessons learned here to other patterns of scale-invariance breaking, like sharp potential steps or bumps" [2311.01395](https://arxiv.org/abs/2311.01395) (2023), Conclusions.
@@ -229,7 +229,7 @@
 <a id="q1051"></a>
 ### Q1051 · Is a mismatch between two sky surveys misleading us about inflation?
 
-**62 out of 100 · rank 334 · Still open · Not started · Others may be racing for it**
+**62 out of 100 · rank 331 · Still open · Not started · Others may be racing for it**
 
 - **The question:** A number called the spectral index says how the size of early ripples depends on scale, and it tests models of inflation. Its best value shifts when galaxy distance data are added to the microwave background, because the two disagree slightly. Is the shift real, an error in one dataset, or new physics?
 - **In the authors' words:** "The resolution of the BAO-CMB tension remains an open question, and so too does the fate of" [2507.12459](https://arxiv.org/abs/2507.12459) (2025), Discussion.
@@ -241,7 +241,7 @@
 <a id="q0624"></a>
 ### Q0624 · What does 'odds add up to one' mean for the whole universe's quantum state?
 
-**61 out of 100 · rank 363 · Still open · Not started**
+**61 out of 100 · rank 360 · Still open · Not started**
 
 - **The question:** For weak forces in an expanding universe, the rule that all probabilities sum to one gives simple cutting rules, step by step. Is there one exact statement for the full quantum state that also holds for strong forces?
 - **In the authors' words:** "we can refer to the collective constraints coming from the cosmological cutting rules as a" ... "An open problem is that of finding a non-perturbative formulation of such a result in terms of the full wavefunction" [2203.08121](https://arxiv.org/abs/2203.08121) (2022), Cosmological Optical Theorem and Cutting Rules.
@@ -253,7 +253,7 @@
 <a id="q0636"></a>
 ### Q0636 · Can we ever rule out that neutrinos gave us our matter?
 
-**61 out of 100 · rank 364 · Partly solved · Not started**
+**61 out of 100 · rank 361 · Partly solved · Not started**
 
 - **The question:** Heavy relatives of neutrinos may have made the excess of matter in the early universe, but they would be far too heavy to produce in a laboratory. Which set of possible measurements would kill the idea for good, for every version of it?
 - **In the authors' words:** "we do not know how to prove that leptogenesis is the correct theory, we might ask if there is any chance to falsify it" ... "future neutrino experiments could weaken the case for leptogenesis, or even falsify it, in two main ways" [0802.2962](https://arxiv.org/abs/0802.2962) (2008), Conclusions.
@@ -266,7 +266,7 @@
 <a id="q0631"></a>
 ### Q0631 · How do you work out odds in a universe that never stops growing?
 
-**60 out of 100 · rank 416 · Still open · Not started**
+**60 out of 100 · rank 413 · Still open · Not started**
 
 - **The question:** If inflation goes on forever, everything that can happen does so endlessly often. The chance of any result then depends on how you count. Is there one right way to count?
 - **In the authors' words:** "Probabilities in eternal inflation are traditionally defined as limiting frequency distributions, but a unique and unambiguous probability measure remains elusive" [2205.11524](https://arxiv.org/abs/2205.11524) (2022), Abstract or front matter.
@@ -279,7 +279,7 @@
 <a id="q0362"></a>
 ### Q0362 · Can cosmic ripples reveal the exact spin of a superheavy particle?
 
-**60 out of 100 · rank 435 · Partly solved · Not started**
+**60 out of 100 · rank 432 · Partly solved · Not started**
 
 - **The question:** Heavy particles made during inflation could leave a pattern in the way cosmic ripples line up in triangles. The pattern can show that the particle's spin is odd, but its shape seems to blur whether the spin is one or higher. Is there any measurable quantity that fixes the spin?
 - **In the authors' words:** "it would be interesting to explore the possibility of determining the spin of a particle observed in cosmological collider physics" [2409.07524](https://arxiv.org/abs/2409.07524) (2024), Discussion.
@@ -291,7 +291,7 @@
 <a id="q0346"></a>
 ### Q0346 · Could the Higgs field have doomed the universe just after inflation?
 
-**60 out of 100 · rank 448 · Still open · Not started**
+**60 out of 100 · rank 445 · Still open · Not started**
 
 - **The question:** The Higgs field may sit in a state that is not the deepest possible. In some histories the universe passes through a stage after inflation when fast-moving energy makes the Higgs unstable and violently shaken. Simulations so far ignore quantum tunnelling: does it, or the heat that follows, rule out more of these histories?
 - **In the authors' words:** "it would be interesting to extend our understanding of vacuum stability during kination beyond the classical framework" [2402.06000](https://arxiv.org/abs/2402.06000) (2024), Conclusions.
@@ -303,7 +303,7 @@
 <a id="q0605"></a>
 ### Q0605 · How large are quantum corrections if the universe stayed hot during inflation?
 
-**60 out of 100 · rank 452 · Still open · Not started**
+**60 out of 100 · rank 449 · Still open · Not started**
 
 - **The question:** In warm inflation, a bath of particles is present while space expands quickly. The ripples that seed galaxies come mostly from heat. How big is the first quantum correction to them, and does it limit how many black holes could form?
 - **In the authors' words:** "It would be interesting to study the quantum one-loop effects and renormalization of the primordial power spectrum at a finite temperature in the framework of warm inflation" [2301.10000](https://arxiv.org/abs/2301.10000) (2023), Conclusion.
@@ -315,7 +315,7 @@
 <a id="q0216"></a>
 ### Q0216 · Could string theory let a universe grow as a bubble out of nothing?
 
-**59 out of 100 · rank 484 · Still open · Not started**
+**59 out of 100 · rank 481 · Still open · Not started**
 
 - **The question:** A 'bubble of something' is a universe that appears from nothing, with an edge where the extra dimensions end. It needs an end-of-the-world brane with positive tension. The string example built so far keeps supersymmetry, which leaves its tension too low. Can a long-lived one with positive tension be built?
 - **In the authors' words:** "D5 branes which are part of our ETW construction are wrapped on cycles that are distinct from the special lagrangian 3-cycles of the O5-planes" ... "still cancelling the O5-tadpole and ensuring a sufficiently metastable or long-lived ETW brane is an open question" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), The ETW brane.
@@ -327,7 +327,7 @@
 <a id="q0633"></a>
 ### Q0633 · Can a new universe really be born by tunnelling out of a small bubble?
 
-**59 out of 100 · rank 488 · Partly solved · Not started**
+**59 out of 100 · rank 485 · Partly solved · Not started**
 
 - **The question:** Quantum theory seems to let a small bubble of false vacuum tunnel into a new inflating universe hidden behind a black hole. The solution behind this claim has a badly behaved point where space folds over. Is the process real?
 - **In the authors' words:** "though the interpretation of its singular instanton remains an open question" ... "It is also violated by the mechanism of nucleating localized, high-energy regions proposed recently" [2205.11524](https://arxiv.org/abs/2205.11524) (2022), Detailed balance and downward approximation.
@@ -340,7 +340,7 @@
 <a id="q0634"></a>
 ### Q0634 · Does a limit on negative energy forbid some stories of the early universe?
 
-**59 out of 100 · rank 497 · Partly solved · Not started**
+**59 out of 100 · rank 494 · Partly solved · Not started**
 
 - **The question:** Some early-universe models need matter that breaks a common rule about positive energy for a while. A newer rule limits such breaking when it is averaged along a light ray. Which of these models does it rule out?
 - **In the authors' words:** "the interplay between such a classical NEC-violating background and its superimposed quantum fluctuations could introduce novel stochastic dynamics" ... "A detailed evaluation of how the SNEC restricts these classical scenarios and their associated stochastic behaviors remains an intriguing direction for future work" [2606.08003](https://arxiv.org/abs/2606.08003) (2026), Conclusion and Discussion.
@@ -353,7 +353,7 @@
 <a id="q0615"></a>
 ### Q0615 · Can one event make both all the matter and detectable gravitational waves?
 
-**59 out of 100 · rank 506 · Partly solved · Not started**
+**59 out of 100 · rank 503 · Partly solved · Not started**
 
 - **The question:** If the Higgs field switched on violently, it could have made the excess of matter and also waves for the LISA detector to hear. In the simplest model the two do not happen together. Do they in any other model?
 - **In the authors' words:** "the generated baryon asymmetry is much smaller than the observed value" ... "It is still an open question whether the same conclusion holds for other models for EW baryogenesis" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Gravitational waves and EWBG.
@@ -366,7 +366,7 @@
 <a id="q0628"></a>
 ### Q0628 · Do cosmic walls and strings trigger the early universe's change of phase?
 
-**59 out of 100 · rank 507 · Partly solved · Not started**
+**59 out of 100 · rank 504 · Partly solved · Not started**
 
 - **The question:** Theories with extra Higgs fields can leave sheets or threads of trapped energy. New bubbles may form on these far sooner than in empty space. How much would this change the matter made and the gravitational waves?
 - **In the authors' words:** "while the impact of topological defects may play an interesting role in the dynamics of phase transitions and electroweak baryogenesis, this is beyond the present goal of our code and is left for future work" [2404.19037](https://arxiv.org/abs/2404.19037) (2024), Discrete Symmetries.
@@ -379,7 +379,7 @@
 <a id="q0566"></a>
 ### Q0566 · How should simulations start when gas and dark matter stream past each other?
 
-**59 out of 100 · rank 516 · Still open · Not started**
+**59 out of 100 · rank 513 · Still open · Not started**
 
 - **The question:** After the Big Bang, ordinary gas moved relative to dark matter, which affects the first stars and galaxies. The recipe for setting up simulations includes this only to first approximation. What is the correct recipe at the next orders?
 - **In the authors' words:** "enables an extension of Lagrangian Perturbation theory for multiple fluids" ... "The inclusion of relative velocities beyond linear order in the ICs is however still an unsolved problem" [2112.05165](https://arxiv.org/abs/2112.05165) (2021), Baryons.
@@ -391,7 +391,7 @@
 <a id="q0635"></a>
 ### Q0635 · Is a stable Higgs a tougher test than making enough matter?
 
-**58 out of 100 · rank 540 · Still open · Not started**
+**58 out of 100 · rank 537 · Still open · Not started**
 
 - **The question:** One small extension of known physics adds heavy neutrinos and a new force to explain why matter exists. The authors guess that keeping empty space stable up to the highest energies limits the theory more than making the right amount of matter does. Is that always so?
 - **In the authors' words:** "We conjecture that vacuum stability and perturbativity generally impose stronger constraints than leptogenesis does" [2612.40851](https://arxiv.org/abs/2612.40851) (2026), Abstract or front matter.
@@ -403,7 +403,7 @@
 <a id="q0585"></a>
 ### Q0585 · Can sharp turns during inflation make black holes without breaking the maths?
 
-**58 out of 100 · rank 561 · Still open · Not started**
+**58 out of 100 · rank 558 · Still open · Not started**
 
 - **The question:** If the field that drove inflation swerved sharply, it would create larger ripples in space, and some could collapse into black holes. The same swerve makes the ripples interact strongly. Can enough black holes form while the calculation can still be trusted?
 - **In the authors' words:** "an important open question is whether the inevitably present non-Gaussianities of the curvature fluctuations in these models" [2310.19857](https://arxiv.org/abs/2310.19857) (2023), Turns in multi-field inflation.
@@ -416,7 +416,7 @@
 <a id="q0217"></a>
 ### Q0217 · Which rule gives the correct odds for a universe appearing from nothing?
 
-**57 out of 100 · rank 570 · Partly solved · Not started**
+**57 out of 100 · rank 567 · Partly solved · Not started**
 
 - **The question:** The Hartle-Hawking and Linde-Vilenkin rules for a universe's creation from nothing give opposite signs in the exponent, so they favour opposite kinds of universe. For the bubble of something, only the Hartle-Hawking type has been worked out. What does a calculation in real time give?
 - **In the authors' words:** "matches that of Hartle-Hawking, which is a straightforward consequence of our euclidean approach" ... "can be implemented and shown to produce a positive exponent" [2310.06021](https://arxiv.org/abs/2310.06021) (2023), Creation/decay rates.
@@ -428,7 +428,7 @@
 <a id="q0614"></a>
 ### Q0614 · How do uneven particle speeds change the making of matter?
 
-**57 out of 100 · rank 593 · Still open · Not started**
+**57 out of 100 · rank 590 · Still open · Not started**
 
 - **The question:** In the hot early universe, a process called the sphaleron could turn an imbalance between particle types into extra matter. Its rate is known only when the particles have ordinary thermal speeds. What is it when bubble walls disturb those speeds?
 - **In the authors' words:** "a more precise determination of the distribution function does not necessarily translate to a more precise determination of the baryon yield (yet), as it is unclear how the full distribution function couples to the sphaleron rate" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), Summary of sec:bubbles.
@@ -440,7 +440,7 @@
 <a id="q0602"></a>
 ### Q0602 · Why does one number decide which dense patches collapse into black holes?
 
-**57 out of 100 · rank 597 · Partly solved · Not started**
+**57 out of 100 · rank 594 · Partly solved · Not started**
 
 - **The question:** In the early universe, whether a dense patch became a black hole seems to depend on a certain average of its density, almost whatever its shape. Nobody knows why. Is there a reason, and does it hold for lopsided patches and real random ripples?
 - **In the authors' words:** "why the volume average of the compaction function has a critical threshold which does not depend on the profile" ... "we believe the calculation of the PBH abundance in the standard scenario is still an open issue which deserves further study" [2403.02907](https://arxiv.org/abs/2403.02907) (2024), What is the  abundance of PBHs?.
@@ -454,7 +454,7 @@
 <a id="q0589"></a>
 ### Q0589 · Do violent bubble collisions in the early universe really make black holes?
 
-**56 out of 100 · rank 630 · Partly solved · Not started**
+**56 out of 100 · rank 627 · Partly solved · Not started**
 
 - **The question:** If the early universe changed phase very late, some patches would lag behind and might collapse into black holes. How many form depends on whether the energy released by the bubbles acts like radiation or like slow matter. Which is it, and how does the black hole count change?
 - **In the authors' words:** "scalar waves are expected to be relativistic" ... "A detailed study of the dynamics and its implications for the formation of PBHs is postponed to future work" [2305.04942](https://arxiv.org/abs/2305.04942) (2023), Radiation energy.
@@ -467,7 +467,7 @@
 <a id="q0617"></a>
 ### Q0617 · Can the matter we are made of come from very fast bubbles?
 
-**55 out of 100 · rank 682 · Still open · Not started**
+**55 out of 100 · rank 679 · Still open · Not started**
 
 - **The question:** In some theories where the Higgs is made of smaller parts, the early universe changed phase through bubbles growing at nearly the speed of light. Particles then have little time to drift ahead of the wall and create extra matter. Does enough still form?
 - **In the authors' words:** "may give rise to very large bubble wall velocities" ... "It remains to be seen if the baryon asymmetry can be efficiently generated under such circumstances" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), CTP formalism and Green's functions.
@@ -479,7 +479,7 @@
 <a id="q0583"></a>
 ### Q0583 · When did black holes from the Big Bang pair up?
 
-**55 out of 100 · rank 692 · Partly solved · Not started**
+**55 out of 100 · rank 689 · Partly solved · Not started**
 
 - **The question:** If black holes formed in the first second, some would pair up straight away and others only much later inside dense clusters. Which kind causes most of the collisions we could detect today? The limits on such black holes as dark matter depend on it.
 - **In the authors' words:** "it remains unclear which binary formation channel (early or late) is dominant in the solar-mass range" ... "Another complication is that the perturbation of early binaries and their formation by three-body capture may significantly contribute to the merger rate" [2306.03903](https://arxiv.org/abs/2306.03903) (2023), Merger Rate of Compact Binaries.
@@ -492,7 +492,7 @@
 <a id="q0349"></a>
 ### Q0349 · How many black holes would a bump during inflation really make?
 
-**55 out of 100 · rank 699 · Still open · Not started**
+**55 out of 100 · rank 696 · Still open · Not started**
 
 - **The question:** A small bump in the energy landscape of inflation can cause dense spots that collapse into black holes soon after the Big Bang. The number made depends hugely on how rare extreme spots are, and most estimates assume a simple bell curve. How does the count change with the true curve when the field also has unusual motion energy?
 - **In the authors' words:** "we have not taken the effect of non-Gaussianity (brought by the bump in the potential and non-canonical kinetic term) into account on the PBHs abundance" [2309.01239](https://arxiv.org/abs/2309.01239) (2023), PBHs mass spectrum.
@@ -505,7 +505,7 @@
 <a id="q0632"></a>
 ### Q0632 · Can empty space jump to a state of higher energy, and how often?
 
-**54 out of 100 · rank 717 · Partly solved · Not started**
+**54 out of 100 · rank 714 · Partly solved · Not started**
 
 - **The question:** In an endlessly growing universe, bubbles of new space form by quantum tunnelling, usually to lower energy. Jumps upwards may also happen, and they decide which kinds of universe are common. Does the usual rate formula hold for them?
 - **In the authors' words:** "but whether it applies to 'upward" transitions is an open question" ... "For most of our analysis we will remain agnostic about the nature of transition rates" [2205.11524](https://arxiv.org/abs/2205.11524) (2022), Vacuum dynamics as absorbing Markov process.
@@ -517,7 +517,7 @@
 <a id="q0616"></a>
 ### Q0616 · Can electron-like particles have created the universe's excess of matter?
 
-**54 out of 100 · rank 727 · Partly solved · Not started**
+**54 out of 100 · rank 724 · Partly solved · Not started**
 
 - **The question:** One idea places the needed difference between matter and antimatter in particles such as the tau, a heavy cousin of the electron. Two calculations of similar kind disagree on whether it makes enough. Which one is right?
 - **In the authors' words:** "although it is unclear to us how this avoids the more pessimistic conclusions of" ... "The electron EDM only constrains one combination of CPV phases" [2508.09989](https://arxiv.org/abs/2508.09989) (2025), CTP formalism and Green's functions.
@@ -530,7 +530,7 @@
 <a id="q0603"></a>
 ### Q0603 · Would black holes from the Big Bang gather into tight clusters?
 
-**53 out of 100 · rank 784 · Partly solved · Not started**
+**53 out of 100 · rank 781 · Partly solved · Not started**
 
 - **The question:** If black holes formed in the first second, they may be scattered at random or bunched together. Bunching changes how often they merge and which limits on them apply. How bunched would they be at birth, and how would the bunches change over time?
 - **In the authors' words:** "Another open issue worth mentioning is the clustering of PBHs" ... "It may significantly affect the merger rates of coalescing binaries" [2403.02907](https://arxiv.org/abs/2403.02907) (2024), What is the effect of   PBH clustering?.
@@ -543,7 +543,7 @@
 <a id="q1050"></a>
 ### Q1050 · Could ancient magnetic fields explain why two measures of cosmic expansion disagree?
 
-**53 out of 100 · rank 788 · Partly solved · Not started**
+**53 out of 100 · rank 785 · Partly solved · Not started**
 
 - **The question:** Magnetic fields from the early universe would clump ordinary matter before the first atoms formed. Atoms would then form sooner, shrinking the ruler used to measure expansion. Is the effect large enough to bring the two measurements together without spoiling other data?
 - **In the authors' words:** "it remains an open question whether PMFs will play a key role in resolving the Hubble tension" [2307.05475](https://arxiv.org/abs/2307.05475) (2023), Introduction.
@@ -556,7 +556,7 @@
 <a id="q1052"></a>
 ### Q1052 · Can inflation start in a universe that is already very lumpy?
 
-**52 out of 100 · rank 799 · Partly solved · Not started**
+**52 out of 100 · rank 796 · Partly solved · Not started**
 
 - **The question:** Inflation is meant to explain why the universe is so smooth, yet many calculations begin with a nearly smooth patch. Simulations with uneven starts look hopeful but cover few cases. Which kinds of lumpy beginning still lead to inflation, and how typical are they?
 - **In the authors' words:** "the major challenge left for inflation is to better determine the conditions under which it can naturally start from highly inhomogeneous initial conditions" [1902.03951](https://arxiv.org/abs/1902.03951) (2019), Conclusions.
@@ -568,7 +568,7 @@
 <a id="q0623"></a>
 ### Q0623 · What theory lies behind a new exact solution for an expanding universe?
 
-**52 out of 100 · rank 806 · Still open · Not started**
+**52 out of 100 · rank 803 · Still open · Not started**
 
 - **The question:** Consistency rules for quantum fields in an expanding universe have an explicit solution built from known special functions. Nobody knows which physical theory, if any, it describes. Is there one?
 - **In the authors' words:** "it would be interesting to find an interpretation of this solution in terms of a known CFT, holographic, or otherwise" [2305.08939](https://arxiv.org/abs/2305.08939) (2023), Conclusions.
@@ -579,7 +579,7 @@
 <a id="q0630"></a>
 ### Q0630 · How many black holes from inflation hide a baby universe inside?
 
-**52 out of 100 · rank 812 · Partly solved · Not started**
+**52 out of 100 · rank 809 · Partly solved · Not started**
 
 - **The question:** In some models, rare patches of space keep inflating while the space around them stops. From outside such a patch looks like a black hole, but inside it may be a whole growing universe. What share of the black holes are like this?
 - **In the authors' words:** "It would be interesting to study the fractal structure of the eternally inflating PBH models in more detail" ... "of PBHs contains a baby universe, and what is the detailed space-time structure at the interface" [2507.15522](https://arxiv.org/abs/2507.15522) (2025), Conclusions.
@@ -592,7 +592,7 @@
 <a id="q0587"></a>
 ### Q0587 · Could unusual ripples from inflation explain galaxies that formed too early?
 
-**51 out of 100 · rank 839 · Partly solved · Not started**
+**51 out of 100 · rank 836 · Partly solved · Not started**
 
 - **The question:** If very large ripples were more common after inflation than the usual bell curve allows, massive early galaxies and giant clusters would be easier to make. Can this explain them without spoiling the well-measured pattern of galaxies nearby?
 - **In the authors' words:** "It remains to be shown whether such large deviation from the" ... "to test the enhanced exponential tails that" [2310.19857](https://arxiv.org/abs/2310.19857) (2023), El Gordo cluster and enhanced Halo Mass Functions.
@@ -605,7 +605,7 @@
 <a id="q0619"></a>
 ### Q0619 · Could magnetic monopoles help to make matter during a violent early change?
 
-**51 out of 100 · rank 843 · Still open · Not started**
+**51 out of 100 · rank 840 · Still open · Not started**
 
 - **The question:** Magnetic monopoles can make or destroy protons when particles hit them. In a calm early universe this makes no net matter. Near fast bubble walls the particles are disturbed, so could a permitted number of monopoles make all the matter we see?
 - **In the authors' words:** "during which the plasma is driven out of equilibrium in the vicinity of the expanding bubble walls" ... "Whether dyon catalysis in such a background can generate the observed asymmetry for an allowed abundance of monopoles is left for future work" [2612.18980](https://arxiv.org/abs/2612.18980) (2026), Conclusions.
@@ -617,7 +617,7 @@
 <a id="q0610"></a>
 ### Q0610 · How can we clean three-point patterns in galaxy maps?
 
-**51 out of 100 · rank 849 · Partly solved · Not started**
+**51 out of 100 · rank 846 · Partly solved · Not started**
 
 - **The question:** Inflation may have left a faint pattern linking galaxies three at a time. Uneven observing, dust and gaps in the map leave similar marks. What is a reliable way to remove them without erasing the real signal?
 - **In the authors' words:** "exquisite control of the large-scale systematics for the power spectrum and bispectrum constraints has to be achieved" ... "it is still an open problem how to best handle observational and instrumental effects in the bispectrum" [2203.08128](https://arxiv.org/abs/2203.08128) (2022), Large-Scale Structure.
@@ -630,7 +630,7 @@
 <a id="q0612"></a>
 ### Q0612 · Could the universe's lost quantum nature come back after inflation?
 
-**50 out of 100 · rank 861 · Partly solved · Not started**
+**50 out of 100 · rank 858 · Partly solved · Not started**
 
 - **The question:** During inflation, large ripples became so entangled with small ones that they acted like ordinary classical waves. The effect that drove this shrinks again afterwards. Do the ripples stay classical until they form galaxies, or can some quantum nature return?
 - **In the authors' words:** "One open issue concerns post-inflationary evolution of the reduced density matrix" ... "super-Hubble evolution during inflation acts to diagonalize the density matrix in a field basis" [2211.11046](https://arxiv.org/abs/2211.11046) (2022), Open questions.
@@ -643,7 +643,7 @@
 <a id="q1016"></a>
 ### Q1016 · Does a different kind of brane rescue one string model of inflation?
 
-**49 out of 100 · rank 896 · Still open · Not started**
+**49 out of 100 · rank 893 · Still open · Not started**
 
 - **The question:** In blow-up inflation, the early universe is driven by the shrinking of a small bump in string theory's hidden dimensions. Quantum corrections from strings on nearby branes seem to make the energy too steep. If a different kind of brane, called a Euclidean D3-brane, does the work, do those corrections go away?
 - **In the authors' words:** "will address the eta problem of blow-up inflation remains an open question that could be resolved by direct computation" [1404.2601](https://arxiv.org/abs/1404.2601) (2014), Blow-up Inflation.
@@ -655,7 +655,7 @@
 <a id="q0845"></a>
 ### Q0845 · Did the early universe make twisted magnetic fields when the Higgs switched on?
 
-**49 out of 100 · rank 906 · Partly solved · Not started**
+**49 out of 100 · rank 903 · Partly solved · Not started**
 
 - **The question:** When the Higgs field switched on, it probably left behind tangled magnetic fields. Whether they survived until today depends on whether the field lines twist more one way than the other, but the standard picture has no source for a preferred twist. How large a twist appears once left-right lopsided physics, from matter particles or new forces, is included?
 - **In the authors' words:** "if parity violation from the fermionic sector or extensions of the standard model can be incorporated in the Kibble mechanism, that can then be used to study the generation of helical magnetic fields" [2108.05357](https://arxiv.org/abs/2108.05357) (2021), Conclusions.
@@ -668,7 +668,7 @@
 <a id="q0467"></a>
 ### Q0467 · How strong would gravitational waves from an early hidden strong force be?
 
-**47 out of 100 · rank 934 · Partly solved · Not started**
+**47 out of 100 · rank 931 · Partly solved · Not started**
 
 - **The question:** A hidden cousin of the strong force could have changed phase suddenly in the early universe and made gravitational waves. The signal depends on how the hot fluid stores heat, flows and pushes on growing bubbles. What are these properties?
 - **In the authors' words:** "a better understanding of the thermodynamic and kinetic properties of the strongly coupled plasma that can have a significant effect on the dynamics" [2508.10091](https://arxiv.org/abs/2508.10091) (2025), Abstract or front matter.
@@ -680,7 +680,7 @@
 <a id="q0611"></a>
 ### Q0611 · Which ripples made the early universe stop acting like a quantum system?
 
-**46 out of 100 · rank 948 · Partly solved · Not started**
+**46 out of 100 · rank 945 · Partly solved · Not started**
 
 - **The question:** Tiny ripples in the early universe may have acted as surroundings that washed out the quantum nature of larger ones. Current sums ignore how the ripples about as big as the horizon change with time. Does including that alter how fast quantum behaviour was lost?
 - **In the authors' words:** "need not be a good approximation for modes with" ... "Our calculations shed some light on the validity of this approximation, though the issue remains a partially open problem" [2211.11046](https://arxiv.org/abs/2211.11046) (2022), Curvature perturbation and self-interactions.
@@ -693,7 +693,7 @@
 <a id="q0567"></a>
 ### Q0567 · Do galaxies line up with the cosmic web as their dark matter does?
 
-**46 out of 100 · rank 954 · Partly solved · Not started**
+**46 out of 100 · rank 951 · Partly solved · Not started**
 
 - **The question:** Dark matter halos tend to point along the great filaments of matter around them. If galaxies do the same, they imitate the lensing signal used to weigh the universe. How much of the halos' alignment do the galaxies inside them keep?
 - **In the authors' words:** "the impact it leaves on galaxies and dark matter haloes is still a matter of ongoing research" ... "note that the degree to which correlations found in dark matter carry over to galaxies is still unclear" [2112.05165](https://arxiv.org/abs/2112.05165) (2021), Cosmic web classification.
@@ -705,7 +705,7 @@
 <a id="q1067"></a>
 ### Q1067 · How hot did the universe get after inflation if its fields were badly clumped?
 
-**43 out of 100 · rank 980 · Partly solved · Not started**
+**43 out of 100 · rank 977 · Partly solved · Not started**
 
 - **The question:** After inflation, its energy had to turn into a hot soup of particles. In many models the field first breaks into dense clumps, and then the usual temperature estimate doesn't apply. The temperature affects how inflation is tested and how matter was made. How is it calculated?
 - **In the authors' words:** "The calculation of the reheating temperature in such models with highly inhomogeneous scalar field configurations remains an open challenge." [1907.04402](https://arxiv.org/abs/1907.04402) (2019), Non-perturbative effects.
@@ -717,7 +717,7 @@
 <a id="q0590"></a>
 ### Q0590 · Can black holes made just after inflation keep a fast spin?
 
-**34 out of 100 · rank 1023 · Still open · Not started**
+**34 out of 100 · rank 1020 · Still open · Not started**
 
 - **The question:** Black holes that form while the early universe acts like cold matter may start out spinning quickly, but swallowing more matter that does not spin slows them down. Does the matter-like phase end soon enough for them to stay fast?
 - **In the authors' words:** "to the small spins generic to collapse out of a radiation background" ... "whether the metric-preheating instability ends early enough to avoid this washout remains an open question" [2612.40664](https://arxiv.org/abs/2612.40664) (2026), Spin Distribution.

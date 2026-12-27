@@ -15,10 +15,10 @@ tidy = lambda s: re.sub(r"\\(?:ac|acp|acs|gls|glspl|mbox|textrm|textsc|underline
 q = lambda s: json.dumps(s, ensure_ascii=False)
 
 papers = {(p := json.loads(l))["arxiv"]: p for l in open(sys.argv[1])}
-old = {}
+old, work = {}, {}   # work: notes on what we did, kept when the files are rebuilt
 for f in (ROOT / "registry/problems").glob("*.toml"):
     import tomllib
-    for p in tomllib.loads(f.read_text()).get("problem", []): old[(p["paper"], p["title"])] = p["id"]
+    for p in tomllib.loads(f.read_text()).get("problem", []): old[(p["paper"], p["title"])] = p["id"]; work[p["id"]] = {k: p[k] for k in ("status", "outcome", "verdict") if k in p}
 n = max([int(i[1:]) for i in old.values()] + [0]); refused, rows, seen = [], [], set()
 for f in sorted(Path(sys.argv[2]).glob("*.jsonl")):
     for l in f.read_text().splitlines():
@@ -41,7 +41,7 @@ for r in rows:
         d = found[r["id"]]; r.update(state=d["state"], state_note=d["state_note"], looked=d.get("looked", "2026-12-26"), latest=d.get("latest", []))
         if d.get("flag"): r["flag"] = d["flag"]
 marks = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}   # id -> scores, score_note, scorers, race
-for r in rows: r.update(marks.get(r["id"], {}))
+for r in rows: r.update(marks.get(r["id"], {})); r.update(work.get(r["id"], {}))
 for a, name in AREAS.items():
     g = sorted((r for r in rows if r["area"] == a), key=lambda r: r["id"])
     if g: (ROOT / f"registry/problems/{a}.toml").write_text(f"[area]\nname = {q(name)}\n" + "".join("\n[[problem]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in r.items() if k != "area") for r in g))

@@ -1212,6 +1212,7 @@ latest = ["2207.11703", "2401.07866"]
 scores = [3, 3, 4, 3, 3, 3, 4]
 scorers = 1
 score_note = "First calculation: add a charged fermion to the known static counterexample. Links hidden singularities to weak gravity, though quantum fermions complicate it."
+status = "active"
 
 [[problem]]
 id = "Q0888"
@@ -1254,6 +1255,7 @@ flag = "Could share one numerical code with Q0885"
 scores = [3, 3, 4, 3, 4, 3.5, 4]
 scorers = 2
 score_note = "First calculation: static charged solutions with the integrated-out corrections included. Full time evolution is harder."
+status = "active"
 
 [[problem]]
 id = "Q0895"
@@ -1508,6 +1510,7 @@ latest = ["2612.08194", "2607.16216", "2401.07866"]
 scores = [4, 3, 4, 4, 4, 3.5, 4]
 scorers = 2
 score_note = "First calculation: vary the field profile and matter content numerically, looking for a case where the two limits separate."
+status = "active"
 
 [[problem]]
 id = "Q0977"

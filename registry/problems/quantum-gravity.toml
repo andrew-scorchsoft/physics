@@ -265,14 +265,15 @@ year = 2019
 cites = 284
 settled_by = "Finding a causal set wave operator in four dimensions with no growing modes, or proving that every one in the known family has them."
 also = []
-state = "open"
-state_note = "Searched causal set d'Alembertians and stability. 2506.18745 builds a local operator that converges in flat spacetime but its abstract claims nothing on growing modes. 1403.1622 found evidence the original 4D operator is unstable."
-looked = "2026-12-26"
+state = "partly"
+state_note = "On average yes: there is a stable example. On single random sets of points the waves still grow in every case tested, because of the randomness. One AI referee checked both. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
 context = "An infinite family of non-local d'Alembertians has been constructed by and shown to give the right continuum limit"
-latest = ["2506.18745", "1403.1622"]
+latest = []
 scores = [2.5, 4, 4.5, 3, 3.5, 4.5, 4]
 scorers = 2
 score_note = "First calculation: scan the known operator family for growing roots of its Laplace transform. A clear numerical job."
+status = "active"
 
 [[problem]]
 id = "Q0032"
@@ -498,14 +499,15 @@ year = 2024
 cites = 6
 settled_by = "An exact asymptotic evaluation of the sum over two-layer sets just below the threshold, or an improved bound."
 also = ["1902.00391"]
-state = "open"
-state_note = "Searched layered-set suppression and papers citing the source. 2311.18238 completes the proof of suppression above an order-one multiple of the Planck scale. Nothing found that settles what happens below the bound."
-looked = "2026-12-26"
+state = "partly"
+state_note = "The published threshold isn't sharp, and rare webs can carry the sum (10.5281/zenodo.23128024, October 2026). The typical case is open. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
 context_after = "so two-layer causal sets are suppressed by a factor of order"
-latest = ["2311.18238"]
+latest = []
 scores = [2.5, 3.5, 4.5, 2, 4, 4, 3]
 scorers = 2
 score_note = "First calculation: numerically evaluate the two-layer sum just below the threshold. Clear answer, one model."
+status = "active"
 
 [[problem]]
 id = "Q0061"

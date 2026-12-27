@@ -51,7 +51,7 @@ Some theories add random noise to quantum physics, to explain why big objects ar
 
 - **What would change if it worked:** People building collapse models and theories of classical gravity would stop looking for a memoryless relativistic version and would have to put memory or non-locality in from the start.
 - **First step:** Write the vacuum argument carefully for smeared local noise operators: energy gain per unit volume is zero or infinite, zero means the vacuum is untouched, and a local operator that leaves the vacuum alone is a constant.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: every link kept. Its view: A short proof looks reachable and covers interacting fields. Weakness: many experts already believe it, and the 2023 thesis must be credited. I would do it second or third. Already out there: Opened 2206.05701 (disproves one proposal, says none should exist), 2012.02627 (one simple collapse operator, signalling or infinite energy), 2312.04069 (a non-local free example that escapes), 2512.19346 (gives the noise memory). Tian Wang's 2023 Caltech thesis (opened) already concludes that Lorentz symmetry and non-unitary field theory clash, by arguments about generators, not a vacuum-heating theorem.
+- **Checked:** **Later screened and refused:** 1709.03219 (2017, section IV) already has the main theorem, and it covers fields that interact. See SCREEN.md. Two agents proposed it separately. A different agent then tried to break it: every link kept. Its view: A short proof looks reachable and covers interacting fields. Weakness: many experts already believe it, and the 2023 thesis must be credited. I would do it second or third. Already out there: Opened 2206.05701 (disproves one proposal, says none should exist), 2012.02627 (one simple collapse operator, signalling or infinite energy), 2312.04069 (a non-local free example that escapes), 2512.19346 (gives the noise memory). Tian Wang's 2023 Caltech thesis (opened) already concludes that Lorentz symmetry and non-unitary field theory clash, by arguments about generators, not a vacuum-heating theorem.
 
 | Problem | What the work would do | How |
 | --- | --- | --- |
@@ -142,23 +142,6 @@ In a flat spot during inflation, random kicks decide how long each patch keeps e
 | [Q0630 · How many black holes from inflation hide a baby universe inside?](../../explorations/open-problems/areas/early-universe.md#q0630) | Narrow it | The same decay rate gives the share of patches still inflating long after their neighbours stop, which are the candidates for hidden baby universes. Joining them to Einstein's equations is still needed. |
 | [Q0349 · How many black holes would a bump during inflation really make?](../../explorations/open-problems/areas/early-universe.md#q0349) | Narrow it | With the noise changed for unusual motion energy, the solver gives the true spread of ripples for a bump. The collapse step would still use a standard threshold. |
 
-<a id="k07"></a>
-## K07 · One solver for how curved spaces with a single special direction vibrate
-
-**Value 0.3 · reach 0.4 · our chance 4 out of 5**
-
-Some important curved spaces are symmetric in every direction but one. Their vibrations reduce to a few linked equations along that direction, with awkward end points. The simplest patterns are known, but the ones that spin around the space are not. Build one tested solver, finish the Page space from quantum gravity first, then reuse it on two problems from string theory.
-
-- **What would change if it worked:** If the Page space has exactly one unstable direction, its contribution to the sum over universes is real and positive, which feeds the live debate on what the de Sitter path integral counts.
-- **First step:** Reproduce the known negative mode of the Page space, then add the first sector that spins and remove the unphysical relabelling modes.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Three jobs sharing a method, but the first is well posed, reachable in days and wanted. Do Q0070 alone first. Main risk is spurious solutions; chance 4 is for Q0070 only. Already out there: Opened 2412.19879 (scalar spectrum, one negative mode in the most symmetric tensor sector) and 2504.00900 (conjectures there is only one and asks for a check). Titles of the 3 and 37 citing papers show no later full count. 2511.04367 leaves the three-field sector to future work.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0070 · Does the Page geometry have exactly one unstable direction?](../../explorations/open-problems/areas/mathematical-physics.md#q0070) | Settle it | Running every symmetry sector up to a proved cut-off counts all unstable directions of the Page space, which is exactly the stated test. |
-| [Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?](../../explorations/open-problems/areas/strings.md#q0903) | Give a tool | That problem is also three linked equations on an interval, so the solver carries over. The ends are singular and the answer depends on which end conditions are allowed, which the solver cannot decide. |
-| [Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?](../../explorations/open-problems/areas/holography.md#q0864) | Narrow it | It gives the pure shape vibrations of one Y(p,q) space. The full table also needs the vibrations mixed with other fields, which is a much larger job. |
-
 <a id="k10"></a>
 ## K10 · Exact numbers for closed two-dimensional universes with an observer
 
@@ -222,6 +205,23 @@ String theory's formula for four colliding particles can be bent into other shap
 | --- | --- | --- |
 | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](../../explorations/open-problems/areas/amplitudes.md#q0148) | Narrow it | It would show which wider bespoke formulas still fail when several particles share a mass. An empty list would leave higher numbers and wider families. |
 | [Q0440 · What does it mean when a tower of particles piles up at one mass?](../../explorations/open-problems/areas/strings.md#q0440) | Narrow it | The formula whose masses pile up can be given the same test. Its known many-particle version breaks at five particles in that range (2311.04130), so the question is whether another version works. |
+
+<a id="k07"></a>
+## K07 · One solver for how curved spaces with a single special direction vibrate
+
+**Value 0.1 · reach 0.1 · our chance 4 out of 5**
+
+Some important curved spaces are symmetric in every direction but one. Their vibrations reduce to a few linked equations along that direction, with awkward end points. The simplest patterns are known, but the ones that spin around the space are not. Build one tested solver, finish the Page space from quantum gravity first, then reuse it on two problems from string theory.
+
+- **What would change if it worked:** If the Page space has exactly one unstable direction, its contribution to the sum over universes is real and positive, which feeds the live debate on what the de Sitter path integral counts.
+- **First step:** Reproduce the known negative mode of the Page space, then add the first sector that spins and remove the unphysical relabelling modes.
+- **Checked:** **Overtaken:** its main target, the Page space, was answered in November 2026 by someone else. Two agents proposed it separately. A different agent then tried to break it: 1 link cut, the rest kept. Its view: Three jobs sharing a method, but the first is well posed, reachable in days and wanted. Do Q0070 alone first. Main risk is spurious solutions; chance 4 is for Q0070 only. Already out there: Opened 2412.19879 (scalar spectrum, one negative mode in the most symmetric tensor sector) and 2504.00900 (conjectures there is only one and asks for a check). Titles of the 3 and 37 citing papers show no later full count. 2511.04367 leaves the three-field sector to future work.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0070 · Does the Page geometry have exactly one unstable direction?](../../explorations/open-problems/areas/mathematical-physics.md#q0070) | Settle it | Running every symmetry sector up to a proved cut-off counts all unstable directions of the Page space, which is exactly the stated test. |
+| [Q0903 · Is a string universe without supersymmetry stable against its last untested wobble?](../../explorations/open-problems/areas/strings.md#q0903) | Give a tool | That problem is also three linked equations on an interval, so the solver carries over. The ends are singular and the answer depends on which end conditions are allowed, which the solver cannot decide. |
+| [Q0864 · What are the full vibration patterns of string theory's less symmetric hidden shapes?](../../explorations/open-problems/areas/holography.md#q0864) | Narrow it | It gives the pure shape vibrations of one Y(p,q) space. The full table also needs the vibrations mixed with other fields, which is a much larger job. |
 
 <a id="k13"></a>
 ## K13 · Hunt for a two-person Bell inequality that quantum theory cannot break
