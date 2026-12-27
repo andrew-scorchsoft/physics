@@ -152,12 +152,22 @@ None of this says whether a result matters, or whether specialists already know 
 | [R138](#r138) | The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 | [R139](#r139) | The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 | [R125](#r125) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
+| [R128](#r128) | For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta. | 🔗 Conditional | 👀 Read only | [G17](PAPERS.md#g17) |
+| [R129](#r129) | For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction. | 🔗 Conditional | 👀 Read only | [G17](PAPERS.md#g17) |
+| [R130](#r130) | A selected R128 catalogue admits a common noisy dissipative shear record for infinitely many states on every fixed bounded frequency band of positive length. Almost every single frequency controls area error linearly. With geometric gaps, the best worst-case area error is proportional to the noise even with the full band. | 🔗 Conditional | 👀 Read only | [G17](PAPERS.md#g17) |
 | [R131](#r131) | In the interior Cardy regime of K02, at every finite rank exactly one physical Bethe orbit approaches the origin. The small-parameter threshold can be chosen uniformly in the stated classical families. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/origin.md) |
 | [R132](#r132) | At fixed interior chemical potentials, Assumption (A) of arXiv:2612.35637 holds at sufficiently large rank in all four classical series of maximally supersymmetric Yang–Mills theory and in Laufer’s unequal-rank example. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/inverse.md) |
 | [R133](#r133) | For fixed special-unitary quivers with adjoints, oriented bifundamentals and comparable node sizes, Assumption (A) is equivalent to nonsingularity of one node-sized matrix per positive Fourier frequency. | ✅ Proved | 👀 Read only | [notes](explorations/bethe-cardy/quivers.md) |
 | [R134](#r134) | For the classical nodes and matter specified in K02, Assumption (A) suffices for the bounded remainder in (B.75) on the displaced orbit. R132 supplies it in both examples of the source. | 🔗 Conditional | 👀 Read only | [notes](explorations/bethe-cardy/cancellation.md) |
 | [R135](#r135) | For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | ✅ Proved | 👀 Read only | [G18](PAPERS.md#g18) |
 | [R136](#r136) | Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | 🔢 Numerical | ✍️ Worked out again | [G18](PAPERS.md#g18) |
+| [R178](#r178) | Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
+| [R151](#r151) | For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | 🔗 Conditional | 👀 Read only | [G19](PAPERS.md#g19) |
+| [R179](#r179) | The prescribed positive-limit area lists of R178 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | 🔗 Conditional | 👀 Read only | [G20](PAPERS.md#g20) |
+| [R180](#r180) | For any fixed E,Q,μ with Q,μ>0 and g=3E/2−Qμ>0, one pair of even entire couplings per prescribed list realises the planar areas in G22 Section 2. Every positive derivative of the potential, Maxwell coefficient and reciprocal vanishes at infinity and is absolutely integrable. The homogeneous form and local Hessian pass. All-momentum mode exclusion assumes G16. | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
+| [R181](#r181) | Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1). | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
+| [R182](#r182) | The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c). | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
+| [R183](#r183) | With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests. | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
 | [R126](#r126) | Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R127](#r127) | For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/final-checks/typical-values) |
 | [R140](#r140) | Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
@@ -1495,6 +1505,38 @@ None of this says whether a result matters, or whether specialists already know 
 - **Used in:** [D37](DIRECTIONS.md#d37)
 - **Source:** [G16](PAPERS.md#g16)
 
+<a id="r128"></a>
+### R128 · 🔗 Conditional
+
+**For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta.**
+
+- **Why:** Vary the boundary slope exponentially in the reciprocal tail exponent to hit each fixed horizon. The scalar range grows while the warp factor remains bounded. A weighted real-line estimate preserves both global potential bounds through analytic approximation and exact matching.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the G15 shooting and matching argument and G16 physical mode reduction. Potential derivatives and the inverse gauge coupling can diverge. The law depends on the sequence. No global preference, nonlinear stability or specialist review.
+- **Used in:** [D42](DIRECTIONS.md#d42)
+- **Source:** [G17](PAPERS.md#g17)
+
+<a id="r129"></a>
+### R129 · 🔗 Conditional
+
+**For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction.**
+
+- **Why:** An infinite list forces boundary slopes to escape. A zero-crossing test makes the limiting neutral scalar monotone. Comparing the bounded superpotentials orders the possible finite endpoints, each isolated from the left. At most one parameter per ray can reach infinite field.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One particular line through potential space. Uses the analytic continuation argument in G14 and the constrained homogeneous form, not just a tangent trial inequality for turning profiles. Finiteness allows empty sets and does not imply uniqueness.
+- **Used in:** [D42](DIRECTIONS.md#d42)
+- **Source:** [G17](PAPERS.md#g17)
+
+<a id="r130"></a>
+### R130 · 🔗 Conditional
+
+**A selected R128 catalogue admits a common noisy dissipative shear record for infinitely many states on every fixed bounded frequency band of positive length. Almost every single frequency controls area error linearly. With geometric gaps, the best worst-case area error is proportional to the noise even with the full band.**
+
+- **Why:** The unit-flux boundary amplitudes converge to a universal function of frequency times area. Keep approximation errors smaller than each local area gap. Analyticity excludes only countably many tones from the separation estimate. Midpoints between consecutive curves supply the geometric lower bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The observer knows the selected list. Errors are bounded before division by frequency, can be correlated across the band and exclude a temperature reading. No uniform rate over all theories or extra solutions of the same theory.
+- **Source:** [G17](PAPERS.md#g17)
+
 <a id="r131"></a>
 ### R131 · ✅ Proved
 
@@ -1556,6 +1598,83 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Numerical branch tracking at the stated inputs. A different orbit or convention would need a fresh comparison. This qualifies an exact finite-rank reading of the numerical observation, without contradicting the bounded remainder.
 - **Used in:** [C22](CLAIMS.md#c22), [D47](DIRECTIONS.md#d47)
 - **Source:** [G18](PAPERS.md#g18)
+
+<a id="r178"></a>
+### R178 · 🔗 Conditional
+
+**Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum.**
+
+- **Why:** An almost linear electric profile cancels the steep force term. A smaller quadratic correction keeps the increasing superpotential root and the scalar energy positive. A third total derivative joins the G16 estimates. Real-line derivative control survives exact analytic matching.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The action depends on the list. Uses the G15 and G17 existence arguments and the G16 physical mode assumptions. The gauge coefficient has unbounded second derivative. No nonlinear stability, global preference or outside specialist review.
+- **Used in:** [D53](DIRECTIONS.md#d53)
+- **Source:** [G19](PAPERS.md#g19)
+
+<a id="r151"></a>
+### R151 · 🔗 Conditional
+
+**For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5.**
+
+- **Why:** A return near the boundary would cost too much increase of the warp factor. Summed variation bounds then keep the field large on fixed interior intervals. Integrating the squared scalar momentum gives the limiting electric and metric profiles without assuming convergence of the derivatives of the couplings.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence.
+- **Used in:** [D53](DIRECTIONS.md#d53)
+- **Source:** [G19](PAPERS.md#g19)
+
+<a id="r179"></a>
+### R179 · 🔗 Conditional
+
+**The prescribed positive-limit area lists of R178 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units.**
+
+- **Why:** A varying scalar slope cancels both the leading change of force and the leading scalar term in the wave estimate. A smaller electric correction restores strict positivity. An estimate weighted by the cubed radius controls the reconstruction, and subtracting the electric tangent before joining the old law prevents derivative loss.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review.
+- **Used in:** [D57](DIRECTIONS.md#d57)
+- **Source:** [G20](PAPERS.md#g20)
+
+<a id="r180"></a>
+### R180 · 🔗 Conditional
+
+**For any fixed E,Q,μ with Q,μ>0 and g=3E/2−Qμ>0, one pair of even entire couplings per prescribed list realises the planar areas in G22 Section 2. Every positive derivative of the potential, Maxwell coefficient and reciprocal vanishes at infinity and is absolutely integrable. The homogeneous form and local Hessian pass. All-momentum mode exclusion assumes G16.**
+
+- **Why:** Centring the electric slope matches the incoming superpotential to an exponential reference up to errors smaller than every power. Moving the gauge limit at each finite step makes the costs in absolute integral summable even for slowly converging lists.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses G15 shooting and the G16 physical reduction for the coupled test. The field range escapes and the derivative bounds depend on order. There is no claim of nonlinear stability or an observational prediction.
+- **Used in:** [D68](DIRECTIONS.md#d68)
+- **Source:** [G22](PAPERS.md#g22)
+
+<a id="r181"></a>
+### R181 · 🔗 Conditional
+
+**Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1).**
+
+- **Why:** The limiting electric cost equals the scalar stiffness at the thermodynamic threshold. Retaining the electric derivative square and redistributing the scalar energy gives strict estimates above it. A variation preserving the mass integral supplies a fifth independent matching condition.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The temperature still distinguishes areas. Equal isothermal susceptibility and equal heat capacity per entropy follow from the same derivative. The numerical check replaces the boundary segment by a jump. Earlier draft dependencies and no outside specialist review.
+- **Used in:** [D67](DIRECTIONS.md#d67)
+- **Source:** [G22](PAPERS.md#g22)
+
+<a id="r182"></a>
+### R182 · 🔗 Conditional
+
+**The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c).**
+
+- **Why:** The first law gives the determinant. Pairing the charge variation and the dilation in the constrained scalar form gives a strict determinant inequality without dividing by the scalar slope.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the fixed-action branch and undeformed source condition. The constant solution, if compatible with the data, attains the upper endpoint. Sharpness of the separate horizon slope bound is unknown.
+- **Used in:** [D69](DIRECTIONS.md#d69)
+- **Source:** [G22](PAPERS.md#g22)
+
+<a id="r183"></a>
+### R183 · 🔗 Conditional
+
+**With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests.**
+
+- **Why:** A signed curvature adjustment keeps scalar stiffness positive. A constrained electric and gravitational trial has energy D_Q−t²/(2c) plus an integrated error of order momentum squared. The half-line Robin variational principle gives a negative eigenvalue.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The trial uses the G16 master form with strictly positive scalar slope. Physical reconstruction of negative master eigenmodes is separate. At equality the leading wave test is inconclusive.
+- **Used in:** [D69](DIRECTIONS.md#d69)
+- **Source:** [G22](PAPERS.md#g22)
 
 <a id="r126"></a>
 ### R126 · ✅ Proved

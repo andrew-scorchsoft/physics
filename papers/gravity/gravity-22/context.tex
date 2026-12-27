@@ -1,0 +1,96 @@
+\newpage
+\section{What a negative trial implies}\label{spectral}
+For a fixed $p_m>0$ the G16 longitudinal operator in optical distance is a half-line matrix Schr\"odinger operator with real symmetric Robin matrix, bounded potential and potential tending to zero at the horizon. Indeed the coefficients in the G16 representation are regular for $p>0$ and fixed momentum, and the optical potential has an overall factor $qf$. The Robin trace term is infinitesimally form bounded by the one-dimensional trace estimate. A negative trial gives a negative eigenvalue of this master operator. To see this, take a normalised minimising sequence for the negative infimum. It is bounded in $H^1$. Along a weakly convergent subsequence the trace and potential terms converge by local compactness and decay. The weak limit has energy at most the infimum and norm at most one. Negativity forces norm one and attainment. This gives growth in the master problem. Inferring a physical growing perturbation would also require sufficiency of the endpoint and reconstruction conditions in this direction.
+
+\subsection{Comparison with charge diffusion}
+The sign has a hydrodynamic explanation. Use pressure $\Pi$ and Landau-frame dissipative conductivity $\sigma_{\rm el}$ scaled consistently with $E,Q$. Where $(T,\mu)$ are good coordinates, the Gibbs relation and planar scaling give $\Pi=E/2$, sound speed squared $1/2$ and
+\[
+ C_{\rm hyd}=T E_T+\mu E_\mu=3E=2gc,\qquad
+ \upsilon=E_\mu=2Q .
+\]
+Here $E_\mu$ is at fixed temperature. By Section~\ref{example},
+\[
+ C_{\rm hyd}\chi_T-\upsilon^2=\frac{4Q^2}{2cD_Q-t^2}.
+\]
+Where the one-charge first-order diffusion formula of Gladden et al.~\cite[(2.39)--(2.41)]{gl} applies, this gives
+\[
+ D_{\rm diff}=\frac{(E+\Pi)\sigma_{\rm el}}{(C_{\rm hyd}\chi_T-\upsilon^2)/2}
+ =\frac{\sigma_{\rm el}gc}{2Q^2}(2cD_Q-t^2).
+\]
+Thus the sign for positive conductivity agrees with the variational threshold. Maeda et al.~\cite[(IV.15)]{ma} exhibit vanishing diffusion at a critical line in a different charged AdS model. The master trial in Section~\ref{long} needs no hydrodynamic expansion or conductivity input. The positive side also requires control outside the hydrodynamic regime.
+
+\newpage
+\section{Scope and relation to earlier work}
+\subsection{Relation to other examples}
+Mohsenvand~\cite[Sections XXIII and XXV]{moh} presents a countable neutral family with two scalar fields and discusses the stability question for charged profiles. Promsiri et al.~\cite[Section III]{pr} study scalarised charged planar solutions, with mass and chemical potential read from the shot. Mahapatra et al.~\cite[p.~7]{mah} explain how changing the reconstruction functions generally changes the action. The common action is an essential restriction here.
+
+An isentropic slope below one in logarithmic units already follows from Astefanesei et al.~\cite[Appendix A.1]{ast} in a dilaton example with asymptotically flat geometry with negative fixed-potential heat capacity. Keir~\cite[Section 10]{keir} relates thermodynamic instability to long-wavelength instability for charged branes in a different asymptotic setting. Donos and Gauntlett~\cite[after (2.19)]{dg} exhibit a throat mass bound violated only at nonzero wave number. These comparisons motivate checking finite wavelengths separately.
+
+\subsection{What the same boundary data can hide}
+The freedom comes from moving to larger scalar amplitudes and sampling a new field interval on each branch. The coupling functions settle to constants along both real rays, but convergence alone places no common bound on the sampled range. This leaves room for independent changes in the charge derivative. The mass-preserving direction in Section~\ref{fifth} keeps this freedom after analytic correction.
+
+The distinction between the tests is consequential. A measurement of $E,Q,\mu$ fixes $T H_A$ exactly, so one further temperature measurement determines $H_A$. In contrast, the fixed-area inverse susceptibility can agree across infinitely many areas, even with the full set of positive energy tests. If one imposes only the homogeneous scalar test, the derivative can even become arbitrarily negative.
+
+\subsection{Checks and limitations}
+The symbolic checks cover local algebra. Independent AI-assisted derivations and critical readings tested the static and wave estimates and analytic matching. They do not certify the infinite induction or establish the G16 physical assumptions. The literature notes accompanying this version record the comparisons and limits of the search. We found no earlier example with the joint conditions in that search. The argument establishes neither nonlinear stability nor global thermodynamic preference. It makes no prediction about astronomical black holes.
+
+\newpage
+\normalsize
+\section*{A numerical check near the lower endpoint}
+For each input ratio take $\Lambda=1.01\Lambda_*$. The auxiliary profile uses $s=-\log x$ and replaces the short boundary segment by jumps $\Delta P=2ck$, $\Delta u=k$. With $y=kZ_s$ and flux $F_{\rm num}=4nG^2\dot y$, the original static equation has $F_{\rm num}=0$ at the horizon and $F_{\rm num}+2cy=-k$ at the truncated boundary. A separate quadrature evaluates the original form on $Y=1/G$, including the boundary jump. Neither calculation uses the completed square.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rllrr@{}}
+\toprule
+$t$ & $k$ & Intervals & Scaled response & $\mathcal E[1/G]/k^2$\\
+\midrule
+$1/2$ & $10^{-5}$ & 20,000 & 0.08517493 & 5.42397334\\
+      & $10^{-6}$ & 10,000 & 0.08517677 & 5.42399714\\
+      & $10^{-6}$ & 20,000 & 0.08517679 & 5.42399730\\
+      & Limit & & 0.08517699 & 5.42400000\\
+\midrule
+$1$   & $10^{-5}$ & 20,000 & 0.25298459 & 3.71850164\\
+      & $10^{-6}$ & 10,000 & 0.25298759 & 3.71851621\\
+      & $10^{-6}$ & 20,000 & 0.25298771 & 3.71851682\\
+      & Limit & & 0.25298805 & 3.71851852\\
+\midrule
+$3$   & $10^{-5}$ & 20,000 & 1.13033498 & 2.91198973\\
+      & $10^{-6}$ & 10,000 & 1.13034110 & 2.91199540\\
+      & $10^{-6}$ & 20,000 & 1.13034129 & 2.91199891\\
+      & Limit & & 1.13034188 & 2.91200000\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The script \texttt{check\_static.py} truncates the profile at $s=50$ and the static integration at $s=38$. The scaled response is $(Q^2/g)(\partial_Q\mu)_h$. These checks concern the limiting coefficients. They have no certified error bounds and do not simulate the final matched action.
+
+At $t=1$, $k=10^{-6}$ and 20,000 intervals, four further runs targeting $-1$, $1/4$, $1/3$ and $0.9$ give $-0.99999855$, $0.24999967$, $0.33333298$ and $0.89999986$. The second run tests convergence to the marginal value. Its finite-$k$ sign cannot resolve the marginal wave problem.
+
+\section*{What remains open}
+At $D_Q=t^2/(2c)$ the local Hessian has a zero eigenvalue. The long-wavelength trial loses its leading term, while the proof of sufficiency needs a strictly positive surplus. Can the longitudinal form remain nonnegative at every momentum at this marginal value? The answer would test the role of higher spatial derivatives in the marginal case.
+
+The Gaussian approximation controls successive complex discs. It gives no common bound near the moving supports in a strip. Would requiring $U,Z,1/Z$ bounded throughout $|\operatorname{Im}\phi|<a$ for some fixed $a>0$ force finitely many areas? Such a bound constrains growth across derivative orders.
+
+\newpage
+\large
+\section*{References}
+\begingroup
+\renewcommand{\refname}{}
+\vspace*{-6mm}
+\normalsize\begin{thebibliography}{99}
+\setlength{\itemsep}{4pt}
+\bibitem{g15} A. Ward, \repo{papers/gravity/gravity-15}{\emph{Infinitely many horizon areas}}, Gravity 15, research draft (2026). Sections 2--3, 7--11 give the scalar form, inverse equations, shooting charts, analytic matching and charge derivative.
+\bibitem{g16} A. Ward, \repo{papers/gravity/gravity-16}{\emph{Mode stability at every wavelength}}, Gravity 16, research draft (2026). Sections 2--4 and 8--9 give the master system, energy identities and domain assumptions. See the \repo{explorations/stable-shear/jrr}{Gravity 12 field-equation supplement}.
+\bibitem{g19} A. Ward, \repo{papers/gravity/gravity-19}{\emph{Bounded forces and charged horizons}}, Gravity 19, research draft (2026). Sections 2--12 give the earlier construction. Sections 13--16 treat the limiting area and second derivatives.
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}. Sections XXIII and XXV, especially (188)--(190) and Figure 58.
+\bibitem{pr} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti de Sitter charged black holes in Einstein-Maxwell-Scalar theory}, \arx{2302.04654}. Equations (23), (28), (32) and Section III.
+\bibitem{g20} A. Ward, \repo{papers/gravity/gravity-20}{\emph{Charged horizons with vanishing derivatives}}, Gravity 20, research draft (2026). Sections 3--5 and 8--14 give the earlier joins, wave estimate and fourth-derivative obstruction.
+\bibitem{mah} S. Mahapatra, S. Priyadarshinee, G. N. Reddy and B. Shukla, \emph{Exact topological charged hairy black holes in AdS Space in $D$-dimensions}, \arx{2004.00921}, p.~7, discussion following (2.21).
+\bibitem{ast} D. Astefanesei, D. Choque, F. G\'omez and R. Rojas, \emph{Thermodynamically stable asymptotically flat hairy black holes with a dilaton potential}, \arx{1901.01269}. Appendix A.1, equations (A.1)--(A.4).
+\bibitem{keir} J. Keir, \emph{Stability, Instability, Canonical Energy and Charged Black Holes}, \arx{1306.6087}. Section 10.
+\bibitem{dg} A. Donos and J. P. Gauntlett, \emph{Holographic charge density waves}, \arx{1303.4398}. Section 2, equations (2.18)--(2.19) and subsequent example.
+\bibitem{gl} L. Gladden, V. Ivo, P. K. Kovtun and A. O. Starinets, \emph{Hydrodynamics with multiple charges and holography}, \arx{2507.21346}. Equations (2.39)--(2.41).
+\bibitem{ma} K. Maeda, M. Natsuume and T. Okamura, \emph{Dynamic critical phenomena in the AdS/CFT duality}, \arx{0809.4074}. Section IV.A.
+\end{thebibliography}
+\endgroup

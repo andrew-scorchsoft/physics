@@ -1,0 +1,93 @@
+\newpage
+\section{Uniform disturbances and thermodynamics}\label{scalar}
+The estimates here concern one smooth step. Strict inequalities at that step will persist at the nearby exact analytic matches. Put
+\[
+ P=2[(1+u)C+A],\qquad L_s=vp^2,\qquad
+ \mathcal E[Y]=\int_0^h(L_s |Y_b|^2-P_b|Y|^2)\,\D b .
+\]
+This is the G15 homogeneous scalar form for $\delta\phi=bpY$ with the zero quadratic source. On the polynomial segment
+\[
+ E=A-\dot A=2\varepsilon x^2,\qquad
+ -\dot P=2(kA+E),\qquad
+ 4-P=2k(1+\varepsilon)x+2(1-k)\varepsilon x^2-4k .
+\]
+In particular $4-P(b_*)\sim2k^{19/20}$. The integral $I=\int_0^{b_*}\D b/L_s$ now need not be small, so the original maximum bound on $|4-P|$ loses too much. Use instead
+\[
+ J_s=\int_0^{b_*}(4-P)^2\frac{\D b}{L_s},\qquad
+ N^2=\int_0^{b_*}L_s |Y_b|^2\D b .
+\]
+Since $\D b/L_s=R\,\D\log b/(4uf)$, the part through $b_2$ costs less than every power of $k$. On $[b_2,b_*]$, $f\ge1/2$, $|4-P|=O(k^{19/20})$. Hence
+\[
+ I=O(k^{-2/5}),\qquad J_s=O(k^{3/2}),\qquad
+ \int_0^{b_*}u^2\frac{\D b}{L_s}=O(k^{8/5}).
+\]
+Write $Y_*=Y(b_*)$. On the prefix $|Y|\le|Y_*|+\sqrt I N$. Integration by parts against $P-4$ has a cross term of magnitude at most $2\sqrt{J_s}N(|Y_*|+\sqrt I N)$. The outer part is nonnegative. Thus
+\[
+ \mathcal E[Y]\ge a_0N^2+a_1|Y_*|^2,\qquad
+ a_0=\tfrac12-2\sqrt{I J_s},\quad a_1=4-P(b_*)-2J_s .
+\]
+Both are strictly positive. Together with $-P_b>0$ on $[b_*,h]$ this also excludes a nonzero regular static kernel at fixed charge and area.
+
+\subsection{The electric susceptibility}
+Use the G15 static operator $\mathcal T Y=-(L_sY_b)_b-P_bY$ with Neumann data at zero and regularity at $h$. Since $u=k$ after the pivot, integration by parts bounds $|\langle u_b,Y\rangle|$ by $k|Y_*|+O(k^{4/5})N$. Hence
+\[
+ \langle u_b,\mathcal T^{-1}u_b\rangle\le k^2/a_1+O(k^{8/5})/a_0=o(1).
+\]
+The G15 fixed-law identity gives $(\partial_Q\mu)_h=1-(4-P(h)+4k)/4-o(1)\to1$ since $A(h)=1-\varepsilon$. The strict bound above $1/2$ suffices for the positive definite two-variable energy Hessian by G15, Sections 10--11. Its static inverse is continuous at each match by the absence of a kernel and the endpoint shooting charts.
+
+\newpage
+\section{An intermediate energy identity for waves}\label{mid}
+The all-momentum test of Gravity 16 (G16)~\cite{g16} cannot be applied unchanged. It asks for a near-horizon scalar coefficient at least $3A/4$, whereas $-\dot P/A\to0$ for the present profile. We use the two identities of G16 with an additional scalar derivative between them.
+
+\subsection{Input from the master system}
+For each fixed positive wave number $K_{\rm sp}$ let $m=K_{\rm sp}^2/q$, $r=m/(m+bC)$, $D=C/(1-r)$ and $V_c=v/b^3$. We use the scalar, electric and gravitational variables $Y,Z_m,G$ denoted $y,z,G$ in G16, Section 3. In terms of its masters these are $\psi_1/p$, $K_{\rm sp}\psi_2/(Q/\sqrt Z)$ and $b\psi_3/2$. Define
+\[
+ B_m=rG-AZ_m/(2D),\qquad X_m=\dot Y+B_m-ruY .
+\]
+For real trials the longitudinal energy per $\D\log b$ after dropping the endpoint derivative $\dot F_0$ of G16 is
+\begin{align*}
+ \mathcal Q_o={}&\mathcal D+4D(B_m+uCY/D)^2+
+ (4urD-\dot P-4u^2 C)Y^2\\
+ &+2[\dot A+(u-1)A]YZ_m+AZ_m^2,\qquad
+ \mathcal D\ge4V_c uX_m^2 .
+\end{align*}
+The second identity $\mathcal Q_i=\mathcal Q_o+\dot F_1$ uses
+\[
+ F_1=2CuY^2+2A(Y^2-YZ_m)-2C\frac{r}{2-r}G^2 .
+\]
+G16, Section 4 gives $\mathcal Q_i\ge AZ_m^2/12$ when $A\le C$ and
+\begin{equation}\label{inner}
+ \max\{C^2u/(AV_c),\,A/(uV_c),\,C/V_c\}\le1/64 .
+\end{equation}
+Through $b_0$, $A\asymp b$, $u\asymp\alpha^2b^2$ and $V_c\asymp b^{-3}$. Through the joins $A\asymp b$, $k\le u\le1$, $V_c\asymp b^{-3}$. The three suprema on these pieces vanish as $k\to0$. On $x_2\le x\le k$, $x^{-k}\le x_2^{-k}=O(1)$ and their bounds are $O(k x^2),O(x^4/k),O(x^3)$. Thus~\eqref{inner} holds strictly up to $x=k$.
+
+\subsection{The extra derivative}
+For a scalar coefficient $a_m\ge0$ put $\mathcal Q_m=\mathcal Q_o+\dot{(a_mY^2)}$. Substituting $\dot Y=X_m-B_m+ruY$ costs at most $a_m^2Y^2/(4V_c u)$ from completing the $X_m$ square. In the $B_m$ square the shift replaces $uC$ by $uC-a_m/4$, leaving $(2a_m uC-a_m^2/4)Y^2/D$. The term $2a_mruY^2$ is favourable.
+
+\newpage
+\section{Joining the energy estimates}\label{wave}
+Since $D\ge C$, spending half of $AZ_m^2$ on the mixed term gives
+\begin{align}
+ \mathcal Q_m&\ge AZ_m^2/2+\mathcal M Y^2,\nonumber\\
+ \mathcal M&=-\dot P-4u^2 C+\dot a_m-\frac{a_m^2}{4C}
+ -\frac{a_m^2}{4V_c u}-\frac{2[\dot A+(u-1)A]^2}{A} .\label{margin}
+\end{align}
+Set the $a_m$ losses to zero wherever $a_m$ vanishes identically, including near $h$. On $x_a=e^{-100}k\le x\le x_*$ take
+\[
+ a_m=10k+k^{3/2}\log(x/k).
+\]
+Taper this linearly in $\log x$ to zero on $[x_*,2x_*]$ and keep it zero thereafter. Up to $2x_*$ it is nonnegative and $O(k)$. On the polynomial profile $|\dot A+(k-1)A|=|kA-E|$, so
+\[
+ 2(kA-E)^2/A\le 2(k+E/A)(kA+E)=o(kA+E)
+\]
+uniformly. Up to $x_*$, $1/V_c=O(x^3)$ and the remaining losses are $O(k^2+k^{8/5})=o(k^{3/2})$. They are covered by $\dot a_m=k^{3/2}$. On the taper $|\dot a_m|=O(k)$ and $E\ge2k^{19/20}$ covers this cost and the other losses. Beyond it the same $E$ bound suffices. This gives $\mathcal M>0$ with strict margins on each closed piece.
+
+\subsection{Cost of the switch}
+Let $\rho$ be one through $x_a$, decrease linearly in $\log x$ to zero at $k$, then remain zero. The combined density is
+\[
+ \mathcal Q_o+\frac{\D}{\D\log b}\{\rho F_1+(1-\rho)a_mY^2\}
+ =\rho\mathcal Q_i+(1-\rho)\mathcal Q_m+\dot\rho(F_1-a_mY^2).
+\]
+Only the product $(1-\rho)a_m$ is needed before $x_a$, where it is zero. On the overlap $A\le1.5k$ and $a_m\ge9k$ for small $k$. Thus $2Ck+3A<a_m$ and $F_1-a_mY^2\le AZ_m^2$. The switch costs at most $AZ_m^2/100$, less than either available lower bound.
+
+The added primitive is continuous at every corner. It vanishes at zero by regularity and near $h$ by construction. G16's source-free Robin condition and ingoing decay remove the remaining endpoint terms for a growing mode. The nonnegative integral, summed over real and imaginary parts, cannot equal $-\nu^2$ times a positive norm for $\operatorname{Re}\nu>0$. G16, Section 9 separately covers transverse modes and the zero-momentum electric, metric and constraint sectors. Section~\ref{scalar} handles the uniform scalar.

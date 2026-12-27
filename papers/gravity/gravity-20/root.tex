@@ -1,0 +1,86 @@
+\newpage
+\section{Entering the positive square root}\label{entry}
+Reconstruct $U=-2q^2[(3-u)f+R(C+A/4)]$. Use G19, Sections 4--5, with
+\[
+ y=W/q,\quad T=(3-u)F-R(C+A/4),\quad V=3(y^2-1)+T,
+ \qquad W_\phi^2=q^2(u+V)/4 .
+\]
+The positive-root equation is $\dot y=\sqrt{u(u+V)}-uy$. The exact cancellation in G19 gives
+\begin{align*}
+ B&=\frac{y-1+F/2}{R}-\frac C6-\frac{2-C}{24},\qquad B(0)=0,\\
+ \dot B&=\frac{3(y-1)^2/2+\sqrt{u(u+V)}-u-V/2}{R}.
+\end{align*}
+For $|V|\le u/2$ the last three numerator terms together are $O(V^2/u)$.
+
+\subsection{The prefix and the very small part of the target}
+Through $x_2$, while $|B|\le k$, $|y-1|+|V|=O(R)$ since $F/R$ is bounded. Before the join $u\asymp(\alpha b)^2$ with fixed-stage constants. On the joins $u\ge k$. Thus the supremum and log integral of $R/u$ here are smaller than every power of $k$. This closes the bootstrap and gives $B(x_2)$ smaller than every power too.
+
+On $[x_2,k^2]$ put $R_2=R(x_2)$. Differentiation and rearrangement give
+\begin{align}
+ \dot T&=-\dot u F+kRA(G^2+H)/4,\label{Tdot}\\
+ \frac{y-1}{R}
+ &=B-\frac{T}{2(3-u)R}
+   +\frac{3(2-C-A)-u(3C+2)}{24(3-u)} .\label{algebra}
+\end{align}
+Here $A=O(x^{1-4k})$, $2-C-A=k\int_0^x HJ\,\D s=O(kx^{1-4k})$. Since $\dot u=O(kx^3)$ and $\dot R=(3-u)R$,
+\[
+ |T|\lesssim kR x^{1-4k}+O(R_2),\qquad
+ |y-1|+|V|\lesssim kR+O(R_2)
+\]
+while $|B|\le k$. Thus $|V|<k/2$ and integrating $|\dot B|$ gives $|B|\lesssim kR+O(R_2/k)$ plus the negligible initial value. This again prevents a first exit.
+
+At $x=k^2$, $R=(12/5)x^3(1+O(k|\log k|))$. Equation~\eqref{algebra} yields
+\[
+ (y-1)/(kR)=-1/9+O(k),\qquad T/(kR)=O(k).
+\]
+All terms containing $R_2$ stay negligible after division at this radius.
+
+\newpage
+\section{Control through and beyond the horizon}\label{root}
+Let $D=4W_\phi^2/(kq^2)=G^2+V/k$ on the target. The initial term $G^2-1=8x^3/5+O(x^4)$ at $x=k^2$ cancels the leading $6(y-1)/k$ from Section~\ref{entry}. Hence
+\[
+ d=(D-1)/x^3=O(k|\log k|)\qquad(x=k^2).
+\]
+We need a rate. Uniform convergence of $D$ alone would lose a field derivative.
+
+\subsection{A regular equation for the error}
+The exact system is
+\begin{align}
+ \dot y&=k(G\sqrt D-G^2y),\nonumber\\
+ \dot D&=\dot{(G^2)} f+6y(G\sqrt D-G^2y)+RA(G^2+H)/4 .\label{flow}
+\end{align}
+With $y=1$, $f=f_0$, $R=R_0$ and $A=x$, the second right side is identically
+\[
+ 6G(\sqrt D-1)+3\delta x^5G/5 .
+\]
+This follows by substituting $f_0G$ from Section~\ref{profile}.
+
+On $[k^2,x_c]$ we have $J=1+O(k|\log k|)$ and $R/R_0=1+O(k|\log k|)$. Moreover $T=O(kx^3)$ by~\eqref{Tdot} and the initial estimate. While $|d|\le1/4$ we have $D>1/2$ and $y-1=O(kx^3)$ by $3(y^2-1)=k(D-G^2)-T$ and continuity from the positive branch. Subtract the preceding limiting expression and divide by $x^3$. This gives
+\[
+ \dot d=\left(\frac{6G}{\sqrt D+1}-3\right)d+O(k|\log k|+\delta x^2).
+\]
+The coefficient is $O(x^3)$ under the bootstrap. Its absolute log integral is bounded. Gronwall gives $d=O(k\log^2 k+\delta)=O(\delta)$, closing the estimate.
+
+\subsection{Three log derivatives}
+Thus $D-1=O(\delta)$ through $x_c$. The same bound holds for its first three log derivatives. Indeed~\eqref{flow} and its first two differentiations give this successively. The coefficients $f,R,A$ differ from their limits through two log derivatives by $O(k|\log k|)$, $y-1$ and its first two log derivatives are $O(k)$, and the limiting right side vanishes identically at $D=1,\delta=0$. On $[x_2,k^2]$ the same conclusion follows from $D-1=O(x^3+R+R_2/k)$ and~\eqref{flow}, with the negligible initial errors of Section~\ref{entry}. In particular the root remains strictly positive for $b>0$ through the collar.
+
+\newpage
+\section{Control in field distance}\label{curv}
+Write $w=W_\phi$ and $B_w=w^2$. We track $w$ through two derivatives and $B_w$ through three. This suffices for $U=8B_w-6W^2$. In the following bounds $o(1)$ denotes decay along the successive modified intervals, choosing the old cutoff large and then $k$ sufficiently small at each step.
+
+\subsection{On the target}
+We have $w=q\sqrt{kD}/2$. All first three log derivatives of $q$ are $O(k)$, and $\partial_\phi=(2\sqrt k\,G)^{-1}\partial_{\log x}$. Section~\ref{root} gives, uniformly on $[x_2,x_c]$,
+\[
+ w=O(\sqrt k),\quad \partial_\phi^m w=O(\sqrt k\,\delta k^{-m/2}),\qquad
+ \partial_\phi^m B_w=O(k\delta k^{-m/2})\quad(1\le m\le3).
+\]
+Thus $w,w_\phi,w_{\phi\phi}\to0$ and $B_w$ tends to zero through order three. The last step uses $\delta/\sqrt k\to0$. By~\eqref{logK} the first three derivatives of $\log K$ are $O(\sqrt k),O(\delta),O(\delta/\sqrt k)$.
+
+\subsection{Both joins}
+On the scalar join $K$ is the old law. On the electric join $x$ is exponentially small and $\partial_\phi=(2\sqrt k G)^{-1}\partial_{\log x}$. In~\eqref{mix} all field derivatives of $\omega$ through order three are bounded. The first three of $q$ are $O(\sqrt k)$ there. On the support of derivatives of the switch the log radius since $b_1$ exceeds $\gamma/\sqrt k$ for a fixed $\gamma>0$. With $s=\log(b/b_1)$, write $J_e=K_{\rm old}(\phi)/q$. Then
+\[
+ j_{\rm ext}(s)=e^{-s}j_{\rm ext}(0)+\int_0^s e^{r-s}J_e(r)\,\D r .
+\]
+Log derivatives of $J_e$ of orders $m=1,2,3$ are $O(k^{m/2})$ by the old tail bounds and exponential smallness of $\dot G,\ddot G$. Differentiating the convolution in the lag variable gives the same bounds for $j_{\rm ext}$, up to exponentially small endpoint terms. For $j_p$ use $j_p=h^{-1}\int_0^1 J(vx)\,\D v$ and $\dot J=-kHJ$ with $H=5/3+O(x)$, its positive log derivatives $O(x)$. Thus both averages have bounded field derivatives through order three on that support. Since $\partial_\phi^m\dot\omega=O(\sqrt k)$ for $0\le m\le3$, the last term of~\eqref{mix} is $O(\sqrt k)$ in $C^3$ there. The value mismatch of the other two terms is treated in Section~\ref{match}.
+
+On the joins $V$ and its first three log derivatives are $O(R)$ up to fixed-stage polynomial factors in $1/k$. Differentiate its definition and the root equation successively, using $u\ge k$, $|V|<u/2$ and $\dot y=u(1-y)+V/(\sqrt{1+V/u}+1)$. Bounds on the charge derivatives also follow directly from~\eqref{mix}. Thus $w=qe/4$ up to errors negligible through three field derivatives. Use $q_\phi=qe/4$ and the field interpolation of Section~\ref{ramp} to conclude that $w$ and $B_w$ have the required decay there.

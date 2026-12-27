@@ -35,7 +35,11 @@ flowchart TD
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
+    G17["G17<br/>Bounded potential"]
     G18["G18<br/>Finite Bethe correction"]
+    G19["G19<br/>Bounded forces"]
+    G20["G20<br/>Vanishing derivatives"]
+    G22["G22<br/>Identical response"]
     G21["G21<br/>Wave detection threshold"]
   end
   subgraph foundations["Quantum foundations"]
@@ -73,6 +77,21 @@ flowchart TD
   G12 --> G16
   G14 --> G16
   G15 --> G16
+  G14 --> G17
+  G15 --> G17
+  G16 --> G17
+  G14 --> G19
+  G15 --> G19
+  G16 --> G19
+  G17 --> G19
+  G15 --> G20
+  G16 --> G20
+  G17 --> G20
+  G19 --> G20
+  G15 --> G22
+  G16 --> G22
+  G19 --> G22
+  G20 --> G22
   F01 --> F02
   G13 --> G21
   classDef failed stroke:#c0392b,stroke-width:2px
@@ -141,8 +160,17 @@ Red outline: failed. Dashed outline: superseded.
 | [R124](RESULTS.md#r124) Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | None | [D40](DIRECTIONS.md#d40), [D43](DIRECTIONS.md#d43) |
 | [R110](RESULTS.md#r110) Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | [C21](CLAIMS.md#c21) | None |
 | [R125](RESULTS.md#r125) The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | None | [D37](DIRECTIONS.md#d37) |
+| [R128](RESULTS.md#r128) For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta. | None | [D42](DIRECTIONS.md#d42) |
+| [R129](RESULTS.md#r129) For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction. | None | [D42](DIRECTIONS.md#d42) |
 | [R135](RESULTS.md#r135) For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
 | [R136](RESULTS.md#r136) Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
+| [R178](RESULTS.md#r178) Given any strictly increasing list above one with finite limit L, one even entire action realises all cubed horizon coordinates equal to 12/5 times the listed numbers at the same mass, charge and chemical potential. The potential stays between −6L² and −2. The Maxwell coefficient and its reciprocal stay between positive constants. All three slopes vanish at large field magnitude. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at every real momentum. | None | [D53](DIRECTIONS.md#d53) |
+| [R151](RESULTS.md#r151) For an infinite sequence of distinct areas with C₀ = 2 and Q = g = 1, a potential floor, bounded potential derivative and bounded reciprocal Maxwell coefficient, assume monotone scalars or nonnegative full homogeneous form. On a subsequence whose limiting neutral field runs to infinity, the potential tends to −6L² with L > 1. If the reciprocal coefficient has a limit it must equal L/h, where the limiting horizon coordinate satisfies h³ = 12L/5. | None | [D53](DIRECTIONS.md#d53) |
+| [R179](RESULTS.md#r179) The prescribed positive-limit area lists of R178 can be realised in one even entire action per list with the same bounds, inputs, local tests and conditional mode exclusion. The first three derivatives of the potential, Maxwell coefficient and reciprocal now all tend to zero on both real rays. The fixed-area electric susceptibility tends to one in the stated units. | None | [D57](DIRECTIONS.md#d57) |
+| [R180](RESULTS.md#r180) For any fixed E,Q,μ with Q,μ>0 and g=3E/2−Qμ>0, one pair of even entire couplings per prescribed list realises the planar areas in G22 Section 2. Every positive derivative of the potential, Maxwell coefficient and reciprocal vanishes at infinity and is absolutely integrable. The homogeneous form and local Hessian pass. All-momentum mode exclusion assumes G16. | None | [D68](DIRECTIONS.md#d68) |
+| [R181](RESULTS.md#r181) Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1). | None | [D67](DIRECTIONS.md#d67) |
+| [R182](RESULTS.md#r182) The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c). | None | [D69](DIRECTIONS.md#d69) |
+| [R183](RESULTS.md#r183) With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests. | None | [D69](DIRECTIONS.md#d69) |
 | [R126](RESULTS.md#r126) Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | None | [D41](DIRECTIONS.md#d41) |
 | [R127](RESULTS.md#r127) For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | None | [D41](DIRECTIONS.md#d41) |
 | [R140](RESULTS.md#r140) Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | None | [D48](DIRECTIONS.md#d48) |

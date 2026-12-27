@@ -1,0 +1,61 @@
+\newpage
+\section{Closing the law past each horizon}\label{collar}
+Let $\psi=\phi(h)$. Since $G-1=O(x^3)$ and $\log(b_1/b_0)=O(1/\sqrt k)$,
+\[
+ \psi=\phi(b_1)+2\sqrt k\int_{x_1}^1 G\,\D\log x
+       =2\tau/\sqrt k+O(1).
+\]
+For each fixed step this tends to infinity. The target extends smoothly by field distance at least $c\sqrt k$ past $\psi$ for a fixed $c>0$ since $x_c>1$. A direct blend to the old law on this short interval could introduce large derivatives.
+
+\subsection{Two different continuations}
+Put $z=\phi-\psi$. Choose a smooth nondecreasing $\eta$ on $[0,\infty)$ equal to its argument near zero and equal to a fixed value in $(0,c)$ for large argument, and let $s=\sqrt k\,\eta(z/\sqrt k)$. Continue $w$ and $\mathcal K=\log K$ for $z\ge0$ by
+\[
+ \widetilde w(z)=w(\psi+s),\qquad
+ \widetilde{\mathcal K}(z)=\mathcal K(\psi)+\mathcal K_\phi(\psi) z+
+   [\mathcal K(\psi+s)-\mathcal K(\psi)-\mathcal K_\phi(\psi)s].
+\]
+These agree with the target in a neighbourhood of the horizon. For $\widetilde w$ the bounds of Section~\ref{curv} persist since $\partial_z^m s=O(k^{(1-m)/2})$. For $\mathcal K$ it is essential to remove the tangent before freezing. The bracket and its derivatives of orders $m\le3$ are $O(\delta k^{1-m/2})$ by Taylor's formula and~\eqref{logK}. The tangent itself has slope $O(\sqrt k)$.
+
+On $1\le z\le2$ blend these two extensions into $w_{\rm old},\mathcal K_{\rm old}$ with a fixed smooth switch. On this interval the old tails and their derivatives, after subtracting the constant limits, are negligible to every order at this step. The extended $w$ is constant $O(\sqrt k)$ there. Thus $w$ remains positive with $w,w_\phi,w_{\phi\phi}$ and $B_w$ through three derivatives tending to zero. The electric mismatch tends to zero along steps as shown next.
+
+\subsection{Bounds and strict conditions}
+Integrate $w$ to recover $W$ and set $a=\phi^{-2}\log(4w/\phi)$ and $c(\phi)=\phi^{-2}\mathcal K$ on the modified range. The smooth increments in $a,c$ have compact support beyond $S_j$ and are reflected evenly. The shift in $W$ can persist beyond the support. At the horizon $W=q_h y\to L_j$ by Section~\ref{root}. The remaining increase is $O(\sqrt k)$ plus the old integrated tail, hence $\sup W<L_{j+1}$ for small $k$. On the modified exterior $u\le1$ implies $-U/2\ge2f+b^3\ge3/2$ as in G19. Beyond it $W\ge1$ and $B_w$ small give $\sup U<-2$ together with the old strict bound.
+
+\newpage
+\section{One analytic action for the entire list}\label{match}
+At stage $j$ choose the cutoff $S_j>j$ increasing, past the earlier protected field intervals and twice the protected complex radius plus one. Above it require the old $W$ within $1/j$ of $\ell_j=\sup W_{\rm old}$ and $w_{\rm old},\mathcal K_{\rm old}-\log\kappa$ smaller than $1/j$ through three derivatives. Choose $\xi_0$ next, then $k<1/j$ as small as necessary for the stage, including all strict tests and making all fixed-stage vanishing errors smaller than $1/j$. With $L_0=1$, also retain
+\begin{equation}\label{keep}
+ \psi>j,\qquad W(\psi)>(L_{j-1}+L_j)/2,\qquad
+  \partial_\phi^4\mathcal K(\psi)>j .
+\end{equation}
+The last condition follows by differentiating~\eqref{logK} twice more at $x=1$,
+\[
+ \partial_\phi^4\mathcal K(\psi)=\frac{2367}{65536}\frac{\delta}{k}.
+\]
+It concerns the smooth step. The strict inequality survives the correction below.
+
+\subsection{Check the whole modified region}
+The middle condition gives $\ell_j\to L$. Monotonicity, the estimate on the old wall at $b_0$, and $q_h-L_j\to0$ give $q\to L$ uniformly on the successive modified exteriors. In particular $k\log(1/x_1)\le\log(q_h/q(b_1))\to0$ since $G\ge1$. Thus $J\to1$ uniformly on $[x_1,1]$ along stages, though at fixed stage its value near $x_1$ need not tend to one. Hence $K_p\to\kappa$ there. In~\eqref{mix} the mismatch of values now vanishes. Together with Section~\ref{curv} this gives $\mathcal K\to\log\kappa$ through three derivatives across the switch. The continuation of Section~\ref{collar} preserves that conclusion.
+
+All constants in the tail estimates can be taken uniform after the indicated choices. On the joins any fixed-stage loss multiplied by an exponentially small radius or memory term is made smaller than $1/j$ by reducing $k$. The bounds on $q_h,h$ depend only on $L$. The old field derivatives are small by the cutoff. On the target the estimates of Sections~\ref{entry}--\ref{root} involve only the fixed function $G$, these bounded quantities and negligible prefix errors. Consequently on the entire ray above $S_j$ at the smooth step,
+\[
+ \|w\|_{C^2}+\|B_w\|_{C^3}+\|\mathcal K-\log\kappa\|_{C^3}\le\epsilon_j,
+ \qquad \epsilon_j\to0 .
+\]
+This includes the untouched parts of that ray. It remains to restore analyticity while preserving exact solutions.
+
+\newpage
+\section{Restoring all matches}\label{analytic}
+We use the analytic matching lemma and induction of G15, Sections 7--9, with the real-line control of G17, Sections 5 and 7. We spell out the additional requirements. At each fixed finite stage the labels $\alpha_i,h_i$ are held fixed. Each match equates $(\phi,p,q,f)$ from the boundary and the regular horizon at an ordinary interior slice. For the added label choose its slice past $S_j$. The G15 inverse construction there uses $e>0$, $C_b<0$ and the strictly positive root on a compact segment. It supplies four independent variations of the residual using smooth local changes to the law and a terminal scalar variation. They preserve earlier matches because of the support restriction. Reflection has no effect on the positive ray. The joint derivative is invertible by its block form.
+
+\subsection{Derivative control during the correction}
+Convolve the compact smooth increments and new directions with narrow Gaussians. For the errors relative to the smooth step require, besides local $C^{10}$ convergence,
+\[
+ \|\phi^2\Delta a\|_{C^3(\R)}+\|\phi^2\Delta c\|_{C^3(\R)}\to0 .
+\]
+This follows by convolving the derivatives too and using Gaussian decay outside twice the support radius. The G15 finite matching correction has coefficients tending to zero since the residual maps converge in $C^1$ near the invertible match. Its directions have bounded weighted norms at this fixed step. Thus the same convergence holds after correction. The factors for $w,B_w$ are $\exp(\phi^2\Delta a),\exp(2\phi^2\Delta a)$, while $\mathcal K$ changes additively by $\phi^2\Delta c$. Make the change in the three norms of Section~\ref{match} below $2^{-j}$ on the whole real line. Control $W$ by integrating the relative error against the integrable smooth $w$ on the positive ray. Preserve $\sup W<L_{j+1}$ and $\sup U<-2$.
+
+\subsection{Open tests and the limit}
+Keep~\eqref{keep}, slope positivity, simple exteriors, the two positive scalar coefficients, susceptibility above $1/2$ and within $1/j$ of one, the strict inner and overlap inequalities and the margin $\mathcal M>(\delta k/2)x^2$ on every closed piece. Here $a$ in the trial is frozen as a function of $x$. Writing $f=(1-x)\tilde f$ with $\tilde f>0$ continuous in the endpoint charts, the term $a^2/(V_cu)=(1-x)[a/(1-x)]^2 R/(\tilde f u)$ stays continuous at $1$. At zero use the ratios of G16, Section 8. The G15 charts give openness at each fixed label. No uniform spectral gap is assumed.
+
+Use summable tolerances in the earlier real neighbourhoods and complex errors below $2^{-j}$ on increasing discs as in G15. The limit is entire and all matches are exact. Above $S_j$ a later smooth step either keeps a point or replaces it by that step's tail bounds. Hence the final three norms there are $O(\sup_{i\ge j}\epsilon_i+2^{-j})$. Now $W\to L$ by monotonicity and~\eqref{keep}. Differentiating $8B_w-6W^2$ and $\exp(\pm\mathcal K)$ proves the asserted limits on both rays. Positivity and continuity give the global two-sided bounds for $K,Z$. \hfill$\square$
