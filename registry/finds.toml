@@ -2220,3 +2220,31 @@ searched = "27 December 2026. Pre-proof and final checks including arXiv, web an
 paper = "maybe"
 paper_note = "Keep as a note until the smearing class or a matter model supplies a direct application."
 notes = "explorations/horizon-information/observers/signed.md"
+
+[[find]]
+id = "N161"
+title = "A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement"
+size = "useful"
+results = ["R288", "R289", "R291"]
+use = "Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits."
+closest = "Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source."
+ours = "Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning."
+paper = "F05"
+paper_note = "The variance-adjusted comparison and a second witness are in the accompanying notes."
+notes = "explorations/bell-settings/counts"
+
+[[find]]
+id = "N162"
+title = "Independent measurements on small blocks cannot rescue a noisy counter"
+size = "small"
+results = ["R290"]
+use = "Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available."
+closest = "Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate."
+ours = "A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement."
+search = "full"
+searched = "27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations."
+paper = "F05"
+paper_note = "The main fourth-root bounds do not depend on the recent transport preprint."
+notes = "explorations/bell-settings/counts/BLOCKS.md"

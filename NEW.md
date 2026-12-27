@@ -123,6 +123,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N146](#n146) | Two identical incident pulses can give finite transverse focusing at vanishing energy. | ✅ Proved | 🔎 Full search | In [G30](PAPERS.md#g30) |
 | [N147](#n147) | Order among successors measures a missing null expansion. | ✅ Proved | 🔎 Full search | In [G31](PAPERS.md#g31) |
 | [N148](#n148) | A finite convex test gives the sharp signed focusing threshold. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N161](#n161) | A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
 
 ## Small, but we found nobody who'd done it
 
@@ -174,6 +175,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
 
 ## Papers worth writing next
 
@@ -2189,6 +2191,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a note until the smearing class or a matter model supplies a direct application.
 - **The full record:** [R263](RESULTS.md#r263)
 - **Working notes:** [explorations/horizon-information/observers/signed.md](explorations/horizon-information/observers/signed.md)
+
+<a id="n161"></a>
+### N161 · A fourth-root resolution scale for a single noisy counter facing a collective Bell measurement
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Designers of many-pair Bell tests can distinguish the count resolution needed for a signal from the precision needed to resolve individual qubits.
+- **Closest earlier work:** Roditi 2611.07776 uses perpendicular periodic bins for collective spins. Barchielli and Gregoratti 1912.09758 give a spin measurement kernel. Bartlett and Wiseman quant-ph/0303140 decompose the same pair source.
+- **What we add:** Uniform noisy full-record bounds and an unfiltered construction matching the power across the independent Bell-pair ensemble. We found no earlier example in the sources searched.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md and both pre-proof reviews, including spin measurements, counting noise, macroscopic locality and periodic binning.
+- **Paper:** The variance-adjusted comparison and a second witness are in the accompanying notes.
+- **The full record:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R291](RESULTS.md#r291)
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="n162"></a>
+### N162 · Independent measurements on small blocks cannot rescue a noisy counter
+
+✅ Proved · 🔎 Full search · In [F05](PAPERS.md#f05)
+
+- **Who could use it:** Bell experiment designers can exclude a restricted readout architecture even when all its raw results are available.
+- **Closest earlier work:** Navascués and Wunderlich 0907.0372 give a limiting classical field. Fang et al. 2610.35354 give the transport estimate.
+- **What we add:** A common simulation with full outcomes on one side and a question-dependent partition. We found no earlier example of this block requirement.
+- **What we searched:** 27 December 2026. See bell-settings/counts/FINAL-SEARCH.md on one-sided approaches, block measurement and Gaussian approximations.
+- **Weak point:** Assumes Fang et al. 2610.35354 Theorem 2.1. No adaptive or overlapping blocks. The lower requirement need not be sufficient.
+- **Paper:** The main fourth-root bounds do not depend on the recent transport preprint.
+- **The full record:** [R290](RESULTS.md#r290)
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
 
 ## What we left out, and why
 

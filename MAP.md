@@ -56,6 +56,7 @@ flowchart TD
     F02["F02<br/>Independent settings"]
     F03["F03<br/>Shared Bell settings"]
     F04["F04<br/>Noisy Pauli tests"]
+    F05["F05<br/>Counting resolution"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -117,6 +118,7 @@ flowchart TD
   F01 --> F04
   F02 --> F04
   G26 --> G31
+  F04 --> F05
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -268,6 +270,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R261](RESULTS.md#r261) In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | None | [D107](DIRECTIONS.md#d107) |
 | [R262](RESULTS.md#r262) Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | None | [D108](DIRECTIONS.md#d108) |
 | [R263](RESULTS.md#r263) For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | None | [D109](DIRECTIONS.md#d109) |
+| [R290](RESULTS.md#r290) If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | None | [D120](DIRECTIONS.md#d120) |
 
 ## The thread running through it
 

@@ -65,6 +65,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
 | Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
+| Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
+| Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Idea | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -829,6 +831,37 @@ In the matched cloud model, if m grows as a to a fixed power α between zero and
 - **What we saw:** BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target.
 - **Closest published work:** Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open. Searched: 27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures.
 - **Working notes:** [explorations/joining-up/d101/FINAL-SEARCH.md](explorations/joining-up/d101/FINAL-SEARCH.md)
+
+<a id="d119"></a>
+### D119 · When do macroscopic counters hide every Bell signal?
+
+**Not scored yet · Done**
+
+Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?
+
+- **Why it matters:** Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this.
+- **First step:** Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence.
+- **What would kill it:** A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone.
+- **How it ended:** R288–291 and F05. The fourth root of the pair count is the resolution scale when one arm has a Gaussian-blurred counter and the other is unrestricted. Independent bounded blocks on the other arm lose the signal at any diverging blur.
+- **Grows from:** [F04](PAPERS.md#f04)
+- **What we saw:** F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector.
+- **Closest published work:** Roditi 2611.07776 uses periodic spin bins and a different source. Barchielli and Gregoratti 1912.09758 compare marginal spin measurements. Poh et al. 1704.00969 use parity. Searched: 27 December 2026. Independent searches of macroscopic locality, spin measurements, periodic bins, covariant comparisons and Gaussian approximation. See bell-settings/counts/FINAL-SEARCH.md.
+- **Working notes:** [explorations/bell-settings/counts](explorations/bell-settings/counts)
+
+<a id="d120"></a>
+### D120 · How many qubits must the other laboratory measure together?
+
+**Not scored yet · Idea**
+
+In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)?
+
+- **Why it matters:** It would turn an observer limit into a resource estimate for collective readout.
+- **First step:** Try products of mesoscopic band observables and test their correlation with Alice’s periodic answer. Check whether discarded information about the phase of each block compounds.
+- **What would kill it:** A uniform divergence bound tending to zero for all sublinear blocks, or one explicit sublinear construction with a fixed positive gap.
+- **Grows from:** [F05](PAPERS.md#f05), [R290](RESULTS.md#r290)
+- **What we saw:** A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n.
+- **Closest published work:** Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts. Searched: 27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality.
+- **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

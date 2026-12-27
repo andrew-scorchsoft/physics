@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,array,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=23mm,top=23mm,bottom=23mm,headheight=15pt,headsep=10mm]{geometry}
+\definecolor{ink}{HTML}{173348}
+\definecolor{teal}{HTML}{006B6B}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={How precisely must one count to see a Bell violation?},pdfauthor={Andrew Ward},pdfsubject={One noisy counter and a collective measurement}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Quantum foundations}
+\fancyhead[R]{\small\sffamily\color{teal}FOUNDATIONS\enspace / \enspace 05}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.17}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\newcommand{\sub}[1]{\subsection*{#1}}
+\newcommand{\figcap}[2]{\par{\small\color{ink}\textbf{\sffamily Figure #1.} #2\par}}
+\newcommand{\tagline}[1]{\par\medskip{\color{teal}\hrule height .65pt}\smallskip{\sffamily\color{ink}#1\par}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\ifXeTeX
+\DeclareFontFamily{TU}{dtext}{}
+\DeclareFontShape{TU}{dtext}{m}{n}{<->"[lmroman10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{b}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{bx}{n}{<->"[lmroman10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dtext}{m}{it}{<->"[lmroman10-italic]:mapping=tex-text;"}{}
+\DeclareFontFamily{TU}{dhead}{}
+\DeclareFontShape{TU}{dhead}{m}{n}{<->"[lmsans10-regular]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{b}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\DeclareFontShape{TU}{dhead}{bx}{n}{<->"[lmsans10-bold]:mapping=tex-text;"}{}
+\renewcommand\rmdefault{dtext}\renewcommand\sfdefault{dhead}
+\fi
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newcommand{\pre}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\setcounter{secnumdepth}{0}
+\begin{document}
+\raggedbottom
+{\sffamily\small\bfseries\color{teal}RESEARCH DRAFT\enspace / \enspace QUANTUM FOUNDATIONS 05}
+\par\vspace{6mm}
+{\sffamily\fontsize{26}{30}\selectfont\bfseries\color{ink}How precisely must one count\\ to see a Bell violation?\par}
+\vspace{3mm}
+{\sffamily\large Andrew Ward\hfill 27 December 2026\par}
+\tagline{RESEARCH DRAFT\quad / \quad A ONE-SIDED RESOLUTION LAW}
+
+Alice receives one half of each of $n$ ideal Bell pairs. She chooses an axis, counts how many results point up and gets back one noisy number. Bob can use any measurement on his halves. How much uncertainty in Alice's counter is enough to hide every Bell signal in this experiment?
+
+\section{The fourth root of the number of pairs}
+
+Write $s$ for the standard deviation of independent Gaussian error added once to the total, in counts. We obtain two bounds on the same experiment.
+
+\textbf{An upper limit for every measurement.} If $s/n^{1/4}$ diverges, a single classical model approximates the full answer laws uniformly in the settings, even in relative entropy. Alice can process her reading however she likes. The upper limit holds even if Bob measures all his qubits together.
+
+\textbf{A signal at the fourth-root scale.} At $s\le0.05n^{1/4}$ two perpendicular axes and alternating bands of counts suffice for a persistent violation of the Clauser--Horne--Shimony--Holt (CHSH) inequality. Its local ceiling is 2. We give Bob a binary measurement and a circuit for implementing it. The constants do not identify an optimal threshold.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Pairs & Noise in counts & Band width in counts & Calculated CHSH\\
+\midrule
+1,078 & 0.2865 & 9 & 2.18049\\
+8,316 & 0.4775 & 15 & 2.13690\\
+87,292 & 0.8594 & 27 & 2.11985\\
+946,902 & 1.5597 & 49 & 2.11543\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These are calculations at $s=0.05n^{1/4}$ using the integer periods below. No hardware data were used. The limit of this construction is about 2.11359.
+
+\textbf{What changes if Bob cannot combine his qubits?} If Bob measures independent disjoint blocks of bounded size, any diverging count error suffices for vanishing evidence. At the noise scale in the table, a persistent signal requires at least order $\sqrt n/\log n$ qubits in the largest block in that model. This additional result uses a recent probability preprint.
+
+\tagline{AI-assisted working paper. No external specialist has reviewed these proofs. The limits concern the information accessible to specified instruments. They impose no upper size limit on quantum computation.}
+\newpage
+
+\section{Experiment}\label{experiment}
+
+Start with \(n\) independent copies of the standard two-qubit Bell state. On question \(a\) (a unit vector) Alice observes just
+
+\[
+ Y_a=J_a+N,\qquad J_a=\tfrac12\sum_{i=1}^n a\cdot\sigma^{(i)},\qquad N\sim N(0,s^2).
+\]
+
+Here \(J_a\) stands for its measured eigenvalue, the number of plus outcomes minus \(n/2\). A standard deviation of one means uncertainty of one count. The error is independent and added once to the total. Bob has an arbitrary finite measurement on all his halves for each question \(b\). No communication. Use any finite question lists and any joint law independent of the state, apparatus noise and hidden randomness. They may change with \(n\). Keep every trial. Put
+
+\[
+ K=\inf_{Q\ {\rm local}}\mathbb E_{a,b} D_2(P_{ab}\Vert Q_{ab}),
+\]
+
+with ordinary relative entropy in bits on complete answers. A single local model uses shared randomness independent of questions and a response at each site depending only on that randomness and the local question. Upper bounds automatically cover all local processing of the answers.
+
+\subsection{Uniform upper bound for unrestricted Bob}\label{uniform-upper-bound-for-unrestricted-bob}
+
+For \(s>0\), \[
+ K\le\frac{\mathbb E j}{6s^2\ln 2}\le\frac{\sqrt{3n}}{12s^2\ln2},
+\] where \(j\) is Alice's total spin in the maximally mixed marginal. In particular the entire evidence goes to zero for \(s/n^{1/4}\to\infty\).
+
+\textbf{Proof.} Measure \(j\) and in the spin-\(j\) factor make the coherent-state measurement \((2j+1)|j,u\rangle\langle j,u|\,du/(4\pi)\) on the sphere (identity on multiplicity). The resolution of identity follows by rotation invariance and trace. Share \(j,u\) beforehand from its marginal distribution. Bob samples from his conditional quantum state given this measurement using his actual question. This is a valid local model because the parent measurement has no dependence on Alice's question. Alice outputs \(j(a\cdot u)\) plus fresh Gaussian noise.
+
+For fixed \(a\), integrating out azimuth makes this procedure diagonal in the \(J_a\) basis. Thus the local joint law, including Bob's output, can equivalently be generated from the true sharp record \((j,m,B)\), \(m=J_a\), by replacing \(m\) with \(jz\) where \(z=a\cdot u\) is drawn conditionally on \(j,m\), then adding Gaussian noise. Indeed the spin coherent vector is a product of \(2j\) identical spinors in the symmetric subspace. The squared overlap with \(m\) equals \[
+ {2j\choose j+m}[(1+z)/2]^{j+m}[(1-z)/2]^{j-m}.
+\] Together with the factor \((2j+1)/2\) this gives the conditional density in \(z\). This diagonal identity holds for the measurement effects, hence also in joint probabilities with any Bob effect. Resolving \(j\) first leaves Alice's count statistics with Bob unchanged since it commutes with each component.
+
+Conditionally on \(j\), \(z\) is uniform on \([-1,1]\) and \(m\) uniform on its \(2j+1\) values before conditioning on Bob. Reversing the conditional above gives \(m+j\) binomial with \(2j\) trials of probability \((1+z)/2\). Thus \(jz\) is its centred conditional mean and \(\mathbb E[(m-jz)^2|j]=\mathbb E[j(1-z^2)/2]=j/3\), including the trivial sector. Compare Gaussians with these two means on the same latent \((j,m,B,z)\) and discard the latent variables other than \(B\). Data processing costs at most this mean squared difference divided by \(2s^2\ln2\). Finally \(\mathbb E j(j+1)=3n/4\) by expanding the three squared components in the maximally mixed state. This proves the bound.
+
+\section{A matching power with two questions per side}\label{a-matching-power-with-two-questions-per-side}
+
+For any sequence \(0\le s\le0.05\,n^{1/4}\), a two-setting CHSH test has limiting inferior CHSH value greater than \(2.10\). This includes detectors whose noise grows without bound in single-count units. No party receives \(j\). This is an order-of-growth result. It does not locate a critical constant.
+
+Use \(t=2 n^{-1/4}\) and \(f(u)=\mathrm{sign}(\cos u)\) with any fixed tie sign. Alice returns \(f(tY_a)\) for \(a=x,z\). Put \[
+ A=f(tJ_x),\quad B=f(tJ_z),\quad C_\pm=A\pm B,\qquad
+ D_\pm=3C_\pm/4-C_\pm^3/16.
+\] Bob measures the binary observables \(D_\pm^T\), meaning effects \((I\pm D_\pm^T)/2\) for each choice, with transpose in the computational product basis. These are legal because the cubic increases from \(-1\) to \(1\) on \([-2,2]\). This is a collective measurement. The proof assigns it no gate cost.
+
+Write \(\tau\) for normalised trace. Pass to any subsequence on which \(ts\to d\le0.1\). Write \(g_n(u)=\mathbb E f(u+tsZ)\) with \(Z\) standard normal. Since \(A^2=B^2=I\) we have \(D_++D_-=(9A-BAB)/8\) and \(D_+-D_-=(9B-ABA)/8\). The two axes are unitarily interchangeable. By the maximally entangled trace identity the CHSH expression is \[
+ S_n=(9r_n-u_n)/4,\qquad
+ r_n=\tau[g_n(tJ_x)A],\qquad
+ u_n=\tau[g_n(tJ_x)BAB].
+\]
+
+\textbf{The four-factor trace.} Let \(U=\exp(itJ_x)\) and \(V=\exp(itJ_z)\). For fixed integers \(k,l,h,q\), \[
+ \tau(U^k V^l U^h V^q)\longrightarrow
+ \mathbf1_{k+h=l+q=0}\,\exp(-2 k^2 l^2).
+\] Indeed the trace factors into the \(n\)th power of \[
+ \cos(kt/2)\cos(ht/2)\cos((l+q)t/2)
+ -\sin(kt/2)\sin(ht/2)\cos((l-q)t/2)
+\] by multiplying the single-qubit rotations. Unless both sums vanish the base is \(1-((k+h)^2+(l+q)^2)t^2/8+O(t^4)\). Otherwise it is \(1-2\sin^2(kt/2)\sin^2(lt/2)\), giving the stated fourth-order limit.
+
+For Fourier coefficients \(f_k\) with normalised circle measure this yields \[
+ r_n\to r=\sum_k |f_k|^2 e^{-d^2 k^2/2},\qquad
+ u_n\to\sum_{k,l}|f_k|^2 |f_l|^2 e^{-d^2 k^2/2} e^{-2k^2l^2}\le e^{-2} r .
+\] Here \(f_0=0\) and \(\sum_k|f_k|^2=1\). To justify the limits, replace \(f\) in every occurrence, including inside the noise average, by its degree-\(M\) Fejér mean. These polynomials have norm at most one. For fixed \(M\) the finite Fourier calculation applies. The wrapped spectral measure of \(tJ_x\) or \(tJ_z\) under \(\tau\) tends weakly to uniform since each nonzero Fourier coefficient \(\cos(kt/2)^n\) tends to zero. Adding \(tsZ\) preserves this convergence. The squared error of the polynomial at fixed \(M\) is bounded with only finitely many discontinuities, so the trace mean square errors tend to the circle errors (or are bounded by them in limsup after averaging the noise, by Jensen). Telescoping the product and using trace Cauchy--Schwarz bounds the error by the sum of the root mean square errors. Let \(M\) grow and use \(L^2\) convergence and summability of the squared coefficients.
+
+For a uniform phase, a shift by \(v\) flips the sign with probability at most \(|v|/\pi\). Thus \(r\ge1-2d\sqrt{2/\pi}/\pi\), and \[
+ \liminf S_n\ge (9-e^{-2})(1-0.2\sqrt{2/\pi}/\pi)/4>2.10 .
+\] This holds on every convergent noise subsequence. With uniform independent questions the win rate is \(1/2+S_n/8\), while local players win with probability at most \(3/4\). Data processing to the win flag gives \(\liminf K\ge d_2(0.7625\Vert0.75)>0\), with \(d_2\) binary relative entropy. This is total evidence. We make no claim of an extensive rate.
+\section{Implementing Bob's binary measurement}\label{implementing-bobs-binary-measurement}
+
+The cubic observable in the preceding experiment need not be diagonalised. This is a small application of the established polynomial transformation method of \href{https://arxiv.org/pdf/1806.01838}{Gilyén et al.}, implemented here directly. We count ideal gates, with controlled phases of fixed angles available, all-to-all connectivity and clean local workspace on Bob's side. Alice still uses only the blurred counter.
+
+For Bob's choice of sign \(b=\pm1\), set \(C=(A+bB)/2\), \(F=(A-bB)/2\). Then \(C^2+F^2=I\) and \(CF=-FC\). All matrices \(A,B\) are real symmetric for the \(x,z\) axes, so the transpose of the target polynomial is itself. Prepare one selector qubit in zero and use \[
+ R=(H\otimes I)\operatorname{diag}(A,bB)(H\otimes I)
+   =\begin{pmatrix}C&F\\F&C\end{pmatrix},
+ \qquad P=\operatorname{diag}(e^{i\phi},e^{-i\phi}),\quad\phi=\pi/6,
+\] where \(H\) is the Hadamard. The zero-to-zero block of \(U=e^{-2i\phi} R P R P R\) is \[
+ C^3+e^{-2i\phi}(CF^2+F^2C)+e^{-4i\phi}FCF
+ =C^3+(2e^{-2i\phi}-e^{-4i\phi})C(I-C^2).
+\] Its Hermitian part is \(C^3+\tfrac32 C(I-C^2)=(3C-C^3)/2=D_b\) exactly. Use a second qubit in the plus state to control \(U\) and measure that qubit in the \(X\) basis. The expectation is the real part of the block expectation on any input, so both outcome probabilities are correct. Include the scalar phase on the controlled branch.
+
+Choose an integer period \(L\) with \(L/(\pi n^{1/4})\to1\) and \(t=2\pi/L\). The trace proof is unchanged since \(nt^2\to\infty\), \(nt^4\to16\) and \(\limsup ts\le0.1\) in the stated regime. A basis rotation and a reversible sum of plus bits implement each reflection. For Hamming count \(k\) of plus bits use the centred count \(k-n/2\), so a comparison of \(4k-2n\) modulo \(4L\) with \(L,3L\) determines the sign, with a fixed tie convention. Apply a sign and reverse the arithmetic and rotation. A balanced binary tree adding pairs of partial counts uses \(O(n)\) gates and workspace, since at level \(r\) it uses \(O(n/2^r)\) additions of \(O(r)\) bits. Even a sequential table of \(O(n)\) equality checks on the final register uses only \(O(n\log n)\) gates. Controlling a constant number of these reflections and rotations preserves this polynomial bound. This does not account for gate errors or geometric routing.
+\section{What if Bob can only join small groups?}\label{what-if-bob-can-only-join-small-groups}
+
+Keep the same source and counter. For each question Bob may choose a different partition of his qubits into disjoint blocks of at most \(k\) qubits. He makes an arbitrary joint measurement on each block independently and keeps \textbf{every} outcome. Classical postprocessing and shared mixtures of such strategies are allowed. No adaptation between blocks or shared entangled ancillas. This note assumes the Wasserstein bound of \href{https://arxiv.org/pdf/2610.35354\#page=4}{Fang, Su, Wang and Wang, Theorem 2.1}, a recent preprint.
+
+\textbf{Claim.} With \(M_k=\min\{k^2/4,2k(1+\ln(6n))\}\), \[
+ K\le\frac{(14\sqrt{M_k}+\sqrt{3k/4})^2}{2s^2\ln 2}.
+\] Thus if \(s\) diverges every fixed block size loses all evidence, however slowly the noise grows. At \(s=0.05n^{1/4}\), the CHSH gap above requires at least order \(\sqrt n/\log n\) qubits per largest block within this architecture. This is not a lower bound on circuit depth.
+
+\subsection{Coupling to a common classical field}\label{coupling-to-a-common-classical-field}
+
+We use the following consequence of the cited theorem. Independent centred vectors of support diameter at most \(D\) in dimension \(d\) have a sum that can be coupled to a Gaussian of the same covariance with mean squared distance at most \(4dD^2\). In the covariance eigenbasis, undo the theorem's square-root normalisation and bound the squared length of each independent-copy difference by \(D^2\). The expected squared differences in coordinate \(i\) sum to twice its variance, cancelling the denominator. Delete deterministic coordinates.
+
+Fix a Bob setting and its partition. Let the block sizes be \(n_i\). For the analysis record Alice's total spin \(j_i\) on each corresponding block. These projections commute with her count for every axis, even though she does not know Bob's partition. They refine the \emph{law}, without requiring Alice to perform any extra operation. The sectors are independent. Write \[
+ R=\max_i j_i,\qquad v=\sum_i j_i(j_i+1)/3 .
+\] Conditional on the sector list the blocks remain independent. Let \(B\) be the complete vector of Bob's answers. Let \(m_i\) be the three-vector of mean spin on Alice's block conditioned on its sector and Bob's block answer. Then \(|m_i|\le j_i\). Conditional only on the sectors the vectors are independent and centred, since Alice's sector marginal is maximally mixed. Couple their sum \(m\) to a Gaussian \(G\) of matching covariance \(C\) at mean squared cost at most \(48R^2\), using diameter \(2R\). Retain \(B\) by sampling from its conditional law given \(m\) and sectors. This joint law does not depend on Alice's axis.
+
+For each axis \(a\), Alice's sharp count given \(B\) and sectors is a sum of independent spin measurements with mean \(a\cdot m\) and variance \(V_a=\sum_i V_{ia}\). By total variance its average conditional variance given the sectors is \(\bar V_a=v-a^TCa\), since a maximally mixed spin has isotropic component variance \(j_i(j_i+1)/3\). In particular \(vI-C\) is positive semidefinite. Draw \(H\) independently of \((B,m,G)\) given the sectors with Gaussian law of covariance \(vI-C\) and zero mean. Then \(G+H\) has Gaussian covariance \(vI\).
+
+For this fixed axis couple the sharp count to \(a\cdot m+\sqrt{V_a} Z\) at root mean squared cost at most \(4R\) by the scalar estimate. Here \(Z=a\cdot H/\sqrt{\bar V_a}\) when \(\bar V_a>0\) and any independent standard normal otherwise. Use the coupling conditional on \(B\), sectors and \(G\), which leaves this normal's law unchanged. Replacing \(\sqrt{V_a}\) by \(\sqrt{\bar V_a}\) costs at most \(R\), since \(0\le V_{ia}\le j_i^2\) and conditional independence before revealing \(B\) gives \[
+ \mathbb E[(\sqrt{V_a}-\sqrt{\bar V_a})^2\mid (j_i)]
+ \le {\operatorname{Var}(V_a\mid(j_i))\over\bar V_a}\le R^2
+\] when the denominator is positive, with zero cost otherwise. Replacing \(m\) by \(G\) costs at most \(\sqrt{48}R\). Thus the total conditional root mean square cost is below \(14R\) for \(R>0\) and zero at zero.
+
+Rescale \(G+H\) to a vector \(T\) of covariance \((n/4)I\), drawing a fresh such Gaussian at \(v=0\). Its marginal law is exactly the same for all sectors and Bob settings. For each direction the rescaling costs mean square \[
+ \mathbb E(\sqrt v-\sqrt{n/4})^2\le 4\operatorname{Var}(v)/n\le 3k/4.
+\] Indeed \(v\) is the expected sum of squared block counts along any fixed axis given the sectors. Before revealing them each centred block count has fourth moment \((3n_i^2-2n_i)/16\) by expanding a Rademacher sum. Independence and variance contraction under conditioning give the estimate and \(\mathbb E v=n/4\).
+
+We have \(R\le k/2\). Conditional on \(j_i\), a sharp block count is uniform on the spin levels, so with probability at least \(1/3\) its magnitude is at least \(j_i/2\) (count the levels). Hoeffding for the unconditional count and a union bound give \(\Pr(R^2>r)\le6n\exp(-r/(2k))\). Integrating the minimum of one and this expression yields \(\mathbb E R^2\le M_k\).
+
+The local model shares \(T\). Alice returns \(a\cdot T\) plus fresh detector noise, while Bob samples \(B\) from the constructed conditional law given \(T\) for his setting. Only the \textbf{comparison} of Alice's true count with the simulated one used \(a\). The law of \((T,B)\) never used it. The root mean square error before noise is at most \(14\sqrt{M_k}+\sqrt{3k/4}\) by the triangle inequality. Comparing equal-width Gaussian shifts with identical \(B\) as in the preceding experiment proves the claim. Randomised block choices may be conditioned on and then mixed by convexity.
+
+\section{What this adds}
+
+The macroscopic locality construction of Navascu\'es and Wunderlich [1] supplies a shared Gaussian limit for repeated measurements. Poh et al. [2] show how exact parity can survive aggregation. Neither weak convergence at fixed settings nor a result for two locally repeated measurements gives the one-sided guarantee here. The classical alternative can use unlimited common randomness. The Gaussian readout error enters the target law. A local explanation need only reproduce the resulting data.
+
+The spin decomposition of many Bell pairs is standard [3]. Coarse spin measurements already have a distinguished scale $\sqrt j$ for spin $j$ [4--6]. For our source, $j$ is typically of order $\sqrt n$. This suggests the exponent. Roditi [7] uses periodic sign-of-cosine observables with a collective spin representation and studies a heralded state. We use all sectors of the original Bell pairs without selecting runs. To test whether it is attainable, we use the fourth-order term in the rotation trace to build two incompatible band measurements. The classical comparison controls the complete record with the same count noise model. We found no earlier example of this combination in the searches documented with the paper on 27 December 2026.
+
+\section{What remains open}
+Can a fixed multiple of $n^{1/4}$ erase every limiting violation? Can measurements on sublinear disjoint blocks still give a persistent signal, or does Bob need a block containing a fixed fraction of his qubits? Does the witness survive errors in Bob's implementation?
+
+\section{Sources and checks}
+{\small
+[1] M. Navascu\'es and H. Wunderlich, sections III--IV and Appendix A, \arx{0907.0372}.
+
+[2] H. S. Poh et al., section II C and Appendix A, \arx{1704.00969}.
+
+[3] S. D. Bartlett and H. M. Wiseman, equations (11)--(15), \arx{quant-ph/0303140}.
+
+[4] J. Kofler and \v C. Brukner, equations (2)--(5), \arx{1009.2654}.
+
+[5] L. Dammeier, R. Schwonnek and R. F. Werner, Lemma 10, \arx{1505.00049}.
+
+[6] A. Barchielli and M. Gregoratti, Theorem 1 and equation (31), \arx{1912.09758}. See also A. Garg, \arx{1811.12247}, for a different detector model.
+
+[7] Roditi, sections 2 and 4--6, \arx{2611.07776}. See also \arx{2610.23264} for oscillator quadratures.
+
+\textbf{Checks.} Independent AI work recovered the exponent by a second measurement construction. The repository includes separate mathematical reviews, a finite trace calculation checked against spin matrices at small sizes and spin flips at larger sizes, and a stronger large-noise estimate. The block argument takes the stated Wasserstein inequality as an input. Numerical checks use floating point and do not certify a proof.
+}
+\end{document}

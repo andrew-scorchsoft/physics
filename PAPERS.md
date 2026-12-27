@@ -639,3 +639,19 @@ Do relations between the successors of a marked point reveal whether a second li
 - **What it leaves open:** How many points suffice in practice? Can one optimise the weights or infer the labels independently?
 - **AI used:** OpenAI Codex with parallel AI literature searches, derivation and adversarial checks
 - **Checks so far:** Two symbolic calculations reproduce the response and a separate reading checks the boundary terms and conditional sampling. No observational test or external specialist review.
+
+<a id="f05"></a>
+## F05 · How precisely must one count to see a Bell violation?
+
+🟢 Current · 2026-12-27 · [PDF](papers/foundations/foundations-05/counter.pdf) · [Source and files](papers/foundations/foundations-05)
+
+One lab sees a single noisy count from many perfect Bell pairs. Can the other lab rescue the signal by measuring its halves jointly?
+
+**Verdict:** A fixed CHSH gap survives count uncertainty at a small multiple of the fourth root of the pair count. Faster growing noise hides all evidence. With independent blocks of bounded size, any diverging count noise suffices. Ideal operations and one Gaussian counter. No specialist review.
+
+- **Builds on:** [F04](PAPERS.md#f04)
+- **Results:** [R288](RESULTS.md#r288), [R289](RESULTS.md#r289), [R290](RESULTS.md#r290)
+- **What it leaves open:** How large must the blocks be (D120)? Is there a finite critical multiple? Can a local circuit tolerate measurement errors?
+- **Questions it raised:** [D120](DIRECTIONS.md#d120)
+- **AI used:** OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks
+- **Checks so far:** Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant.
