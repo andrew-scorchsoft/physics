@@ -322,7 +322,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
 - **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
-- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
 
@@ -338,7 +338,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
-- **Questions it raised:** [D37](DIRECTIONS.md#d37), [D46](DIRECTIONS.md#d46)
+- **Questions it raised:** [D46](DIRECTIONS.md#d46)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
@@ -354,9 +354,23 @@ Can waves that redistribute charge eliminate the infinite choice of horizon area
 - **Builds on:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15)
 - **Results:** [R125](RESULTS.md#r125)
 - **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?
-- **Questions it raised:** [D37](DIRECTIONS.md#d37)
 - **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
 - **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
+
+<a id="g17"></a>
+## G17 · Infinitely many areas with a bounded potential
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-17/infinitely-many-areas-with-a-bounded-potential.pdf) · [Source and files](papers/gravity/gravity-17)
+
+A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure.
+
+**Verdict:** Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16)
+- **Results:** [R128](RESULTS.md#r128), [R129](RESULTS.md#r129), [R130](RESULTS.md#r130)
+- **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?
+- **AI used:** OpenAI Codex with parallel construction, obstruction, search and review agents
+- **Checks so far:** Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments.
 
 <a id="g18"></a>
 ## G18 · The finite Bethe–Cardy correction for orthogonal and symplectic groups
@@ -372,6 +386,52 @@ Why do three different families of black hole index calculations look identical?
 - **Questions it raised:** [D47](DIRECTIONS.md#d47)
 - **AI used:** OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review
 - **Checks so far:** Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation.
+
+<a id="g19"></a>
+## G19 · Bounded forces and charged horizons
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-19/bounded-forces-and-charged-horizons.pdf) · [Source and files](papers/gravity/gravity-19)
+
+One analytic action permits infinitely many charged horizon areas at the same mass, charge and chemical potential even when the potential, Maxwell coefficient and its reciprocal are bounded and all three slopes tend to zero. The limiting couplings determine the limiting area on an escaping scalar ray.
+
+**Verdict:** Conditional answer to D42. Uses G15 and G17 shooting arguments and G16 mode assumptions. The scalar range and gauge curvature remain unbounded. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17)
+- **Results:** [R178](RESULTS.md#r178), [R151](RESULTS.md#r151)
+- **What it leaves open:** Can infinitely many areas persist if both the scalar potential and the Maxwell coefficient also have bounded second derivatives on the real field line?
+- **AI used:** OpenAI Codex with parallel construction, obstruction, literature and review agents
+- **Checks so far:** Independent approaches and critical readings of the profile, wave energy, matching and no-return argument. SymPy verifies local identities, including a new square completion and the limiting constants. The existence proof and physical mode hypotheses need specialist scrutiny.
+
+<a id="g20"></a>
+## G20 · Charged horizons with vanishing derivatives
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-20/charged-horizons-with-vanishing-derivatives.pdf) · [Source and files](papers/gravity/gravity-20)
+
+One analytic action still permits infinitely many charged horizon areas at the same mass, charge and chemical potential when the first three derivatives of the potential, Maxwell coefficient and its reciprocal all tend to zero at large field magnitude.
+
+**Verdict:** Conditional answer to D53. Uses earlier construction and mode arguments. The fourth derivative of the Maxwell coefficient is unbounded. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G17](PAPERS.md#g17), [G19](PAPERS.md#g19)
+- **Results:** [R179](RESULTS.md#r179)
+- **What it leaves open:** Can infinitely many areas persist with the same bounds and globally bounded fourth derivatives of both couplings?
+- **AI used:** OpenAI Codex with parallel derivation, obstruction, prior-work and review agents
+- **Checks so far:** Separate readings of root positivity, derivative estimates, the energy bound and analytic matching. SymPy verifies the two cancellations, horizon derivatives and inherited local identities. The analytic limits are written arguments.
+
+<a id="g22"></a>
+## G22 · Charged horizons with identical response
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-22/charged-horizons-with-identical-response.pdf) · [Source and files](papers/gravity/gravity-22)
+
+One analytic action can realise infinitely many charged planar areas with the same energy, flux, chemical potential and charge response. The full open interval of responses is attainable, with integrable coupling derivatives of every positive order.
+
+**Verdict:** Version 2 answers D57 and D67 conditionally. The sharp range at unit inputs is (1/4, 1). Temperature distinguishes the areas. The all-wavelength mode conclusion assumes the G16 physical reduction and boundary conditions. No external specialist review.
+
+- **Builds on:** [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [G19](PAPERS.md#g19), [G20](PAPERS.md#g20)
+- **Results:** [R180](RESULTS.md#r180), [R181](RESULTS.md#r181), [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
+- **What it leaves open:** At a singular Hessian can the longitudinal energy stay nonnegative at every momentum? Does bounded continuation to a fixed complex strip force finitely many areas?
+- **Questions it raised:** [D68](DIRECTIONS.md#d68), [D69](DIRECTIONS.md#d69)
+- **AI used:** OpenAI Codex with parallel derivations and critical readings
+- **Checks so far:** Independent derivations of the necessary bounds, critical readings of shooting, coupled inequalities and analytic correction, exact SymPy checks and 13 numerical cases on the auxiliary profile with a collapsed boundary interval. The full proof has no formal verification.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

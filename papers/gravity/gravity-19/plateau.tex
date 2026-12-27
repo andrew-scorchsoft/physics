@@ -1,0 +1,87 @@
+\newpage
+\section{A necessary condition on the limiting couplings}\label{necessary}
+Why does the construction use $12/5$? Consider any theory in the one-scalar setting of Section~\ref{setup}, with $U\ge-M$, bounded $U_\phi$ and bounded $K=1/Z$. Take an infinite sequence of pairwise distinct areas, keeping $C_0=2$, $Q=g=1$. Assume monotone profiles or nonnegativity of the full homogeneous scalar form. At a turn we require the full form in $\delta\phi/b$ of G15, Section 2. The restricted trials $\delta\phi=bpY$ alone would lose information there. The following implication uses G17, Sections 9--10, independently of the preceding construction.
+
+\subsection{Which escape is being considered?}
+By the horizon constraint and $1=\int_0^h b^2 C/q\,\D b$,
+\[
+ h^3\ge3/2,\qquad h^3/3\le q_h\le M/(2h^3).
+\]
+Hence $h$ stays in a compact subinterval of $(0,\infty)$ and $1\le q\le q_{\max}$ uniformly. G17 uses the analytic matching result of Gravity 14~\cite{g14} to deduce $|\alpha|\to\infty$. On a subsequence reflect the field and both couplings if necessary so that $\alpha>0$. At fixed $\xi=\alpha b$ the shots converge locally to a strictly increasing neutral solution with
+\[
+ W=q_{\rm wall},\qquad W_\phi>0,\qquad U=8W_\phi^2-6W^2,\qquad
+ W=1+\phi^2/8+O(\phi^4).
+\]
+For possibly turning profiles this uses the zero-crossing argument of G17 with the full form. The neutral field can end at a finite stationary point of $U$, or run to infinity. We treat the second case only.
+
+\subsection{The potential must approach a constant}
+Write $L=\lim_{\phi\to\infty}W(\phi)\le q_{\max}$. Since $W$ increases, $L>1$ and $W_\phi$ is integrable. Differentiating the neutral identity gives
+\[
+ \left|\frac{\D}{\D\phi}\sqrt{1+W_\phi^2}\right|
+ =\frac{|U_\phi+12WW_\phi|}{16\sqrt{1+W_\phi^2}}\le\mathrm{const}.
+\]
+If $W_\phi$ exceeded a fixed positive threshold arbitrarily far out, the Lipschitz bound would give disjoint intervals of fixed length on which it exceeded half that threshold. Thus $W_\phi\to0$ and $U\to-6L^2$.
+
+\take{\textbf{Plateau condition.}\quad Suppose also $K(\phi)\to\kappa$ on this ray. Every accumulation point $h_\infty$ along this subsequence then satisfies
+\[
+ h_\infty^3=12L/5,\qquad \kappa=L/h_\infty .
+\]
+In particular a zero limiting reciprocal coupling cannot support this type of escape. The next two sections prove the assertion.}
+
+\newpage
+\section{The scalar stays far out on interior intervals}\label{return}
+For monotone profiles the local convergence to an unbounded neutral field suffices. Given any threshold, the scalar has exceeded it by a fixed $\xi$ and stays above it. We give an argument which also permits the scalar on the charged solutions to turn around. It uses $W$ only on the chosen positive ray.
+
+From the constraint, with $e=b\phi_b$,
+\begin{equation}\label{loweru}
+ u=3+\frac{U+ b^4K/2+2qb^3C}{2q^2 f}
+ \ \ge\ 3\left(1-\frac{W(\phi)^2}{q^2 f}\right),\qquad
+ \D\log q=\frac{\sqrt u}{2}\,|\D\phi| .
+\end{equation}
+The differential statement is along increasing $b$. Let $h_j\to h_\infty$ along the subsequence. We claim that $\phi_j\to+\infty$ uniformly on $[b_0,h_j]$ for each fixed $0<b_0<h_\infty$.
+
+\subsection{A return cannot occur arbitrarily near the boundary}
+Pick a large threshold $T$ with
+\[
+ T>\frac2{\sqrt3}\operatorname{arcosh}(q_{\max}/L)+1 .
+\]
+First cross $T+1$ on the outgoing neutral approximation and follow it further, to a fixed scaled radius where $q$ is arbitrarily close to $L$ and the scalar remains above $T+1$. Suppose first returns to $T$ after this prefix occur at $b_j\to0$. During the crossing down through $[T,T+1]$, $f\to1$ uniformly since $1-f\le2b^3/3$, while $W\le W(T+1)<L$. By taking the prefix sufficiently long we have $q\ge L-\delta$ thereafter, with $\delta$ arbitrarily small. Hence~\eqref{loweru} gives $u\ge c_T>0$ during this crossing, with $c_T$ independent of sufficiently small $\delta$. Its cost in $\log q$ is at least $\sqrt{c_T}/2$. In particular $q(b_j)\ge L+\eta_T$ for some $\eta_T>0$.
+
+If $L+\eta_T>q_{\max}$ we are done. Otherwise take a fixed small radius $b_T$ such that $f\ge f_{\min}>0$ up to $b_T$ and $a=L/\sqrt{f_{\min}}<L+\eta_T$. From $b_j$ through $b_T$, as long as $\phi\ge0$, $u\ge3(1-a^2/q^2)>0$ uniformly. Total field variation there is at most
+\[
+ \frac2{\sqrt3}\int_a^{q_{\max}}\frac{\D q}{\sqrt{q^2-a^2}}
+ =\frac2{\sqrt3}\operatorname{arcosh}(q_{\max}/a)<T .
+\]
+The field cannot exit the positive ray. But then $\int_{b_j}^{b_T}u\,\D\log b$ diverges, impossible for bounded $q$.
+
+\subsection{A useful consequence}
+For each fixed large $T$ the first return radii have positive lower limit (take infinity for no return). Thus for some $\rho_T>0$ we have $\phi_j\ge T$ on $[\xi_T/\alpha_j,\rho_T]$ eventually, with $\xi_T$ the end of the fixed prefix. This alone would allow a gradual return over many decades in radius. The following bound rules it out.
+
+\newpage
+\section{The limiting radial equations}\label{limit}
+Fix \emph{one} such threshold and a small radius $b_c<h_\infty$ below which the field stays positive after the neutral prefix, with $f\ge1/2$. On that interval set $w=q^2-L^2$. Then~\eqref{loweru} gives
+\[
+ \dot w=2q^2 u\ge6w-6L^2(1/f-1)\ge6w-c b^3 .
+\]
+Integrate backwards from $b_c$ to get $w(b)\le c' b^3$, with constants independent of the label. For any fixed $b>0$ the neutral prefix gives $\liminf_j q_j(b)\ge L$. Thus on any fixed dyadic interval $[b/2,b]\subset(0,b_c]$,
+\[
+ \limsup_j\int_{b/2}^b |\D\phi_j|
+ \le 2\sqrt{\log 2\,\limsup_j\log(q_j(b)/q_j(b/2))}\le c'' b^{3/2}.
+\]
+Sum first over finitely many such intervals starting at $b_c$ and going down. The bound on the limiting variation is independent of their number by geometric summation. At a sufficiently small fixed dyadic endpoint the fields eventually exceed any prescribed higher threshold by Section~\ref{return}. Hence $\phi_j(b_c)\to\infty$. On any interval from a fixed positive radius through the horizon, the same Cauchy--Schwarz bound with $q_{\max}$ gives bounded total variation. This proves the claim.
+
+\subsection{An integral identity with no derivative limit}
+Set $n=v/b^3$. The radial scalar equation gives $(ne)_b=X_\phi/(qb^4)$, hence
+\begin{equation}\label{identity}
+ [(ne)^2]_b=\frac{2f}{b^6}\left(\frac{\D X}{\D b}-2b^3 K\right).
+\end{equation}
+On $[b_0,h_j]$, $X-X_\infty\to0$ uniformly for $X_\infty=-6L^2+b^4\kappa/2$, and $K\to\kappa$. Integrate from the regular horizon where $ne=0$, subtracting $X_\infty'=2b^3\kappa$. Integration by parts on $X-X_\infty$ works uniformly because $f/b^6$ is positive decreasing with bounded variation there. Thus $ne\to0$ uniformly. No convergence of $K_\phi$ is assumed.
+
+On compact interior slabs $n$ stays away from zero. Hence $e\to0$ and $q$ has constant subsequential limit, necessarily $L$ by the bounds on $w$ at small fixed $b$. Bounded $K$ and $q\ge1$ give a uniform Lipschitz bound on $C$. Passing to the limit in its integral and the one for $f$ by dominated convergence yields
+\[
+ C(b)\longrightarrow 2-\kappa b/L,\qquad
+ 1=\kappa h_\infty/L,\qquad
+ 1=\int_0^{h_\infty} b^2(2-\kappa b/L)\,\D b/L
+   =5h_\infty^3/(12L).
+\]
+This proves Section~\ref{necessary}. In fact the horizon constraint gives $q_j(h_j)\to(6L^2-\kappa h_\infty^4/2)/(2h_\infty^3)=L$. Monotonicity gives uniform convergence of $q_j$ to $L$ on $[b_0,h_j]$ and Cauchy--Schwarz gives vanishing scalar variation there. The boundary still has $q_j(0)=1$.

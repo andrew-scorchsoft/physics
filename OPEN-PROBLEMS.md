@@ -184,8 +184,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 | [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
-| [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
+| [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](DIRECTIONS.md#d68) 🌱 Ours | Not linked to one yet |
+| [D69 · Can a marginal charged brane pass the full longitudinal energy test?](DIRECTIONS.md#d69) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
 | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](DIRECTIONS.md#d64) 🌱 Ours | Not linked to one yet |

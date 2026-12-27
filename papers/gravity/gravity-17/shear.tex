@@ -1,0 +1,94 @@
+\newpage
+\section{A common limiting shear response}\label{shear}
+We now impose further open conditions at each step of Section~\ref{analytic}. They give an inference result for the selected sequence with the action and catalogue known. Use the real dissipative shear response in G14, Section 1. With $\D z=\D b/(qf)$, $z(0)=0$ and time dependence $e^{-i\omega t}$, the ingoing shear wave satisfies
+\[
+ (b^{-2}F_z)_z+\omega^2 b^{-2}F=0 .
+\]
+Here $F$ denotes the wave. With unit boundary source its expansion is $1+\omega^2z^2/2+B_\omega z^3+O(z^4)$ and the reading is $y(\omega)=3\operatorname{Im} B_\omega$.
+
+\subsection{A continuity statement for a singular limit}
+Normalise instead to unit ingoing amplitude at the horizon. Put $x=b/h$, $a=z_x=h/(q f)$ and $P=x^{-2}F_z/(i\omega)$, extending the system through zero frequency. Then
+\[
+ Y=\binom{F}{P},\qquad Y_x=i\omega a M Y,\qquad
+ M=\begin{pmatrix}0&x^2\\x^{-2}&0\end{pmatrix},\qquad
+ e^{-i\omega z}Y\to\binom11 .
+\]
+For real $\omega$ the conserved flux is $\operatorname{Re}(\overline F P)=1$. At $x=0$ it equals $|F(0)|^2 h^2(3\operatorname{Im} B_\omega)/\omega$ for nonzero frequency, using the unit-source coefficient. Thus for $F(0)\ne0$, taking zero frequency by continuity,
+\begin{equation}\label{flux}
+ y(\omega)=\frac{\omega H}{|F(0,\omega)|^2},\qquad H=h^{-2}.
+\end{equation}
+
+Suppose positive $a$'s converge pointwise on $(0,1)$ to a positive limit, with the common bound $a\le c/(1-x)$ and divergent optical distances at the horizon. We show that $F(0,\omega)$ converges uniformly on compact real bands, remains nonzero for the limit, and is real analytic in frequency, also for the limit.
+
+\subsection{From the horizon to $x=1/2$}
+Let $J$ be the matrix exchanging the two components. For $D=e^{-i\omega zJ}Y$ we have
+\[
+ D_x=i\omega a\,e^{-i\omega zJ}(M-J)e^{i\omega zJ}D,\qquad D(1)=\binom11 .
+\]
+Since $M-J=O(1-x)$ here and $z\le-c\log(1-x)$, the coefficient has an integrable majorant on every bounded complex frequency set with $2c|\operatorname{Im}\omega|$ bounded strictly below one. Dominated convergence gives convergence in radial $L^1$ uniformly on these sets. The ordered integral series from the endpoint converges by the exponential series bound, giving holomorphic dependence and convergence of $Y(1/2)$.
+
+\newpage
+\section{Why the boundary layer does not spoil the limit}\label{response}
+Write $b_c=1/2$ for the cut in $x$. Integrate the two components towards zero and eliminate $P$ to obtain
+\begin{align*}
+ F(x)={}&F(b_c)-i\omega P(b_c)\int_x^{b_c} t^2a(t)\,\D t\\
+ &-\omega^2\int_x^{b_c}\frac{a(r)}{r^2} F(r)
+                      \left(\int_x^r t^2 a(t)\,\D t\right)\D r .
+\end{align*}
+The kernel is bounded by a constant times $r$ on bounded frequency sets. The kernel differences converge to zero in the integral over $r$ of the supremum for $0\le x\le r$, by dominated convergence for $a$ and the inner primitive. The same ordered integral argument gives convergence through $x=0$ and holomorphy near every real frequency. Since $P=O(1/x)$, $F(x)-F(0)=O(x^2)$. A zero $F(0)$ would contradict unit flux. At $\omega=0$ the continued system gives $F=1$. This proves the continuity statement. We only evaluate the limiting transfer function, without interpreting the limit as an exterior with the original boundary normalisation.
+
+\subsection{Applying the statement at a single step}
+From $f(b)\ge(h^3-b^3)/(3q_h)$ the required common bound holds along the smooth shots. For every fixed $0<x<1$,~\eqref{F} and~\eqref{qh} give
+\[
+ q(hx)\longrightarrow L_n,\qquad
+ f(hx)\longrightarrow f_0(x)=1-\frac{21}8 x^3
+                \left(\frac23-\frac{2\sqrt x}{7}\right),\qquad
+ a(x)\longrightarrow \frac{21H_n}{8f_0(x)} .
+\]
+Here $f_0>0$ up to a simple zero at one. The limiting system depends on $\omega,H_n$ only through their product. By~\eqref{flux} the limiting reading at this step is
+\[
+ Y_0(\omega,H_n)=\omega H_n R_0(\omega H_n),
+ \qquad R_0(0)=1 ,
+\]
+where $R_0$ is real analytic on the real axis, given by the reciprocal squared boundary modulus with $a=21/(8f_0)$. This is the same function at every step.
+
+Let $d_n=\inf_{j\ne n}|H_j-H_n|>0$. In the smooth construction take $k$ sufficiently small to impose
+\begin{equation}\label{error}
+ \sup_{0\le\omega\le n}|y_n(\omega)-Y_0(\omega,H_n)|<2^{-n}d_n .
+\end{equation}
+This condition is open at the match by the same continuity argument for nearby profiles at fixed $h_n$. Preserve it in Section~\ref{analytic}. Only one bounded band is imposed per label.
+
+\subsection{A numerical check of the limiting profile}
+For $s=\omega H$, integrate the linear system and, separately, its Riccati equation for $P/F$ with $a=21/(8f_0)$. At the boundary these give $1/|F|^2$ and $\operatorname{Re}(P/F)$, respectively. With cuts at $10^{-8}$ and $1-10^{-8}$ the code gives the following rounded values.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+$s$ & 0 & 0.1 & 0.5 & 1 & 2\\
+\midrule
+Linear & 1.00000 & 1.04732 & 2.30525 & 7.03151 & 27.59446\\
+Riccati & 1.00000 & 1.04732 & 2.30525 & 7.03151 & 27.59446\\
+\bottomrule
+\end{tabular}
+\end{center}
+This tests the normalisation. It provides no error enclosure for the limiting argument.
+
+\newpage
+\section{Infinite ambiguity with a linear error bound}\label{rate}
+Fix any finite band $I=[a,b]$ with $0\le a<b$. Suppose the absolute error in $y$ is at most $\delta$ at each frequency, allowing arbitrary correlations. By~\eqref{error} the readings converge uniformly on $I$ to $Y_0(\cdot,H_\infty)$. For every $\delta>0$ this one record therefore fits infinitely many distinct states. In contrast with the vanishing-area examples, it has a positive slope at zero when continued there.
+
+\subsection{One frequency separates areas quantitatively}
+Except for at most countably many choices $\omega_*\in I$, there is a constant $c_*>0$ such that for all distinct labels $i,j$
+\begin{equation}\label{compare}
+ c_*|H_i-H_j|\le|y_i(\omega_*)-y_j(\omega_*)|
+ \le\|y_i-y_j\|_{\infty,I}\le C_I |H_i-H_j| .
+\end{equation}
+To choose the frequency, avoid zeros of each pairwise difference, each $y_i-Y_0(\cdot,H_\infty)$, and $\partial_H Y_0(\cdot,H_\infty)$. These are real analytic and none vanishes identically. Their slopes at zero are respectively $H_i-H_j$, $H_i-H_\infty$ and one. Thus this choice works even in a band away from zero.
+
+For sufficiently late labels the mean value theorem bounds the difference of the two model readings below by a positive constant times the area gap at $\omega_*$. On the whole band the derivative in $H$ is uniformly bounded for $H_\infty\le H\le H_1$. The two errors in~\eqref{error} sum to at most $(2^{-i}+2^{-j})|H_i-H_j|$ for late labels. For each of the finitely many earlier labels the limiting reading at $\omega_*$ is separated from its own, as is the limiting area. Combining these comparisons proves~\eqref{compare}.
+
+\subsection{A sharp rate on a geometric list}
+Any label consistent with one such tone has area error at most $2\delta/c_*$. Conversely, prescribe $H_n=H_\infty+c\,2^{-n}$ with $c>0$ small enough that $L_1>1$. Consecutive gaps halve. For small $\delta$ choose a gap between $\delta/C_I$ and $2\delta/C_I$. The midpoint of the two entire curves fits both labels and forces error at least $\delta/(2C_I)$ for one of them.
+
+\take{On this known list the best worst-case area error has order $\delta$ even if the observer can read the whole band. The same order holds for relative error because the areas stay bounded away from zero. Exact label recovery still has no positive uniform noise threshold.}
+
+The constants may depend on the list, band and chosen tone. This is an existence statement for a known catalogue. It gives no procedure for enumerating all states of a supplied law.

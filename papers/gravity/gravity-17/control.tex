@@ -1,0 +1,86 @@
+\newpage
+\section{A bound on the whole real field line}\label{global}
+The inequality $U\ge-6W^2$ helps only if $W$ stays bounded everywhere. The finite-stage gap $L_{n+1}-L_n$ pays for three changes. We choose a small enough old tail beyond $S_0$, a small enough $k$, then a sufficiently short smooth collar.
+
+\subsection{Cutting off the smooth change}
+Write $\epsilon=(L_{n+1}-L_n)/5$. Take $S_0$ so large that
+\[
+ \int_{S_0}^\infty (W_{\rm old})_\phi\,\D\phi<\epsilon,\qquad
+ 0<(W_{\rm old})_\phi<1/4\quad(\phi>S_0).
+\]
+The choice precedes the join in Section~\ref{smooth}. Choose $k$ with $|W(\psi)-L_n|<\epsilon$. On the modified part through the horizon $u\le1$, $C\ge1$, $\dot C<0$, $q\ge1$. Hence~\eqref{reconstruct} gives
+\[
+ -U/2\ge2f+b^3\ge2\max(0,1-2b^3/3)+b^3\ge3/2 .
+\]
+The positive branch of~\eqref{ode} continues smoothly a short way beyond $h$. Recover $A=\phi^{-2}\log(4W_\phi/\phi)$ and $B=\phi^{-2}\log(1/Z)$ on the modified range. They agree with the old functions on an initial collar by uniqueness. Beyond $\psi$ blend them smoothly back to the old pair.
+
+During this blend $W_\phi$ lies between the old and continued derivatives by geometric interpolation. Make the collar so short that $W$ gains less than $\epsilon$, the continued potential is below $-5/2$ and $6(W_{\rm cont}^2-W(\psi)^2)<1/4$. Because the blended $W$ is at least $W(\psi)$, the continued derivative would give $U<-9/4$ there, and the old derivative gives $U\le-11/2$. The larger derivative bounds the actual potential from above. Beyond the collar the old derivative applies. The negative ray obeys the same bounds by reflection. Thus the smooth stage has
+\[
+ \sup_{\R}W<L_n+3\epsilon<L_{n+1},\qquad \sup_{\R}U<-2 .
+\]
+
+\subsection{A global tolerance for the analytic correction}
+If $\sup_{\R}\phi^2|\Delta A|\le\zeta$, the new derivative differs by a factor between $e^{-\zeta}$ and $e^\zeta$. Integrating outwards from zero gives the same bounds for the ratio of the two $W$'s on either ray. In particular
+\[
+ \|\Delta U\|_\infty
+ \le (e^{2\zeta}-1)\sup_{\R}(8W_\phi^2+6W^2)
+ \le 12L_{n+1}^2(e^{2\zeta}-1).
+\]
+We used $U<0$ at the smooth stage. Arbitrarily small $\zeta$ will keep both strict margins. Local convergence on field intervals alone would not give this step.
+
+\newpage
+\section{Which stability estimates survive?}\label{stable}
+We check the simultaneous limit in Section~\ref{tune} against G15 and G16. To avoid confusing the power exponent with spatial momentum we write the latter as $K_{\rm sp}$. Neither stability test requires an increasing unbounded sequence of horizon coordinates.
+
+\subsection{Uniform perturbations and local thermodynamics}
+In G15, Sections 2 and 6, the homogeneous scalar form after setting $\delta\phi=bpY$ is
+\[
+ \int_0^h(vp^2|Y_b|^2-P_b|Y|^2)\,\D b,\qquad
+ P=2[(1+u)C-\dot C] .
+\]
+On the power segment $P=4(1+k)-(1+2k)\sqrt x$, so $-P_b>0$ and $4-P(b_*)\sim\sqrt k$. On $[0,b_*]$, $M=\max |P-4|=O(1)$, $f\ge1/2$ and
+\[
+ I_*=\int_0^{b_*}\frac{\D b}{vp^2}=\int_0^{b_*}\frac{R}{4uf}\,\D\log b=O(k^2)
+\]
+by~\eqref{budget}. Thus both G15 coefficients $1/2-2MI_*$ and $4-P(b_*)-2M^2I_*$ are positive. This gives the nonnegative scalar form. The same bounds and bounded $\sup u$ in G15, Sections 10--11 give $(\partial\mu/\partial Q)_h=3/4-k/2-O(k^{3/2})>1/2$ along the local branch. The determinant test there gives the positive energy Hessian.
+
+\subsection{Coupled longitudinal disturbances}
+For G16, Section 5 put $D_c=-\dot C$ and $V_c=v/b^3$. Through $b_+=\sqrt k\,h$ we require $D_c<C$ and each of
+\[
+ C^2 u/(D_cV_c),\qquad D_c/(u V_c),\qquad C/V_c
+\]
+below $1/64$. On the prefix $D_c\asymp b$, $u\asymp\alpha^2 b^2$, $V_c\asymp b^{-3}$. The ratios are $O(\alpha^2 b^4),O(b^2/\alpha^2),O(b^3)$. On the join $c/\alpha\le D_c\le c'\alpha^{-1/2}$ by the switch sign and the bounded $\xi\chi_\xi$. Since $u\ge k$ there and $V_c\asymp\alpha^3$, all three ratios vanish uniformly. On $x_1\le x\le\sqrt k$ they are
+\[
+ O(kx^{d-1/2}),\qquad O(x^{d+1/2}/k),\qquad O(x^d).
+\]
+On $k\le x\le1$ we have $D_c=\sqrt x/2$ and
+\[
+ \frac{-\dot P-4u^2 C}{D_c}\ge1+2k-16k^{3/2}>\tfrac34,\qquad
+ \frac{|\dot D_c+(u-1)D_c|}{D_c}=|k-1/2|<\tfrac9{16}.
+\]
+Also $Cu/D_c\le4\sqrt k<1$ and $\log(b_+/b_*)>64$ for small enough $k$. These are precisely the overlap and outer tests. G16 thus excludes growth at every $K_{\rm sp}>0$ under its physical mode assumptions, including the separate transverse calculation. At zero momentum G16, Section 9 also gives the fixed-charge reduction, residual metric constraints and nonnegative electric and shear forms.
+
+\newpage
+\section{All the exact matches in one analytic law}\label{analytic}
+Use G15, Sections 7--9, with fixed $\alpha_j,h_j$ once selected. For each label vary the terminal scalar $\psi_j$ and the common law. Match $(\phi,p,q,f)$ on an ordinary interior slice between the two endpoint shots. The constraint determines $C$ there. The boundary expansion and regular horizon charts give continuously differentiable residuals in real $C^{10}$ law norms and the terminal scalars.
+
+The four right-inverse directions of G15 for a smooth addition use fields above $S_0$ and the new terminal scalar. In brief one changes the slice data, blends $bp,C$ back to the reference and varies a bump in $C$ to restore the integral for $f$. The inverse law is then recovered with~\eqref{reconstruct}. This only needs strict local continuation of the increasing branch and an ordinary slice beyond $S_0$. Both hold here. Old residuals and their old derivative rows stay fixed. The joint derivative in all directions is block triangular with invertible diagonal blocks.
+
+\subsection{Approximation with a real-line bound}
+Reflect every new smooth increment and law direction evenly. This leaves all positive-ray derivatives of the matching map unchanged. Convolve each component by
+\[
+ a_\sigma(z)=\frac1{\sqrt\pi\sigma}\int_{\R}a(t)e^{-(z-t)^2/\sigma^2}\,\D t .
+\]
+As in G15 they are entire and converge in $C^{10}$ on compact real intervals. On a protected complex disc $|z|\le r$ they tend to zero when $S_0>2r+1$. In addition,
+\[
+ \sup_{\phi\in\R}\phi^2|a_\sigma(\phi)-a(\phi)|\longrightarrow0 .
+\]
+Indeed outside twice a fixed radius containing the support, bound the convolution by $\|a\|_1 e^{-\phi^2/(4\sigma^2)}/(\sqrt\pi\sigma)$. On the remaining compact set use uniform convergence.
+
+The finite matching map in the approximated directions converges in $C^1$ near zero to the smooth one. Its invertible derivative gives an exact correction with coefficients tending to zero, by the contraction argument of G15. All directions have bounded weighted norm at this stage, including the older Gaussian directions. Thus the correction can meet Section~\ref{global}'s global tolerance and any fixed complex-disc tolerance at once. The corrected derivative remains invertible by continuity. The corrected $A$ again has the required finite-stage form.
+
+\subsection{The limit}
+By endpoint continuity in G15 and G16, the strict tests in Section~\ref{stable}, including susceptibility above $1/2$, persist at matches in a small closed neighbourhood. The exact power profile need not persist. Include any extra strict conditions specified below. For a ball of radius $\delta_j$ chosen after step $j$, bound the increment at step $n>j$ there by $2^{-(n-j+1)}\delta_j$ in the real law and terminal data. Bound the law increments by $2^{-n}$ on growing complex discs of radii at least $n$. These are finitely many requirements per step. The limit pair is entire and retains each exact match inside its own ball. Pointwise passage of $1\le W<L_{n+1}$ and $U<-2$ gives
+\[
+ 1\le W\le L,\qquad -6L^2\le U\le-2\quad\text{on }\R .
+\]

@@ -61,11 +61,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
-| Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
+| Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
@@ -73,9 +74,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 | Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
+| Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Done | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
 | Not yet | [D58 · Can the detector crossing be tested at a feasible density?](#d58) | Done | For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation? |
 | Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Done | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
 | Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
@@ -83,6 +86,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
 | Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
 | Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
+| Not yet | [D67 · How low can the common charge response be with the coupled mode test?](#d67) | Done | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
+| Not yet | [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d68) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
+| Not yet | [D69 · Can a marginal charged brane pass the full longitudinal energy test?](#d69) | Idea | At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum? |
 | Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
 | Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Done | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
 | Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Done | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
@@ -702,17 +708,18 @@ Can a fixed analytic theory still have infinitely many areas at the same three i
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?
 
 - **Why it matters:** A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area.
 - **First step:** Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data.
 - **What would kill it:** Compactness of all shooting data under this hypothesis, or a fixed bounded-below law with a sequence accumulating at positive area.
+- **How it ended:** Yes, conditionally. R128 gives a prescribed positive-limit sequence with a bounded potential. R129 restores finiteness under a specific perturbation. R130 gives a sharp linear noise rate for a chosen geometric list.
 - **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121), [R125](RESULTS.md#r125)
 - **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
-- **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review.
-- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+- **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searched again for positive limiting areas, prescribed sequences, ordered perturbations, neutral limits and noisy shear. See the G17 prior-work record.
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
@@ -777,6 +784,22 @@ Under R126 does the logarithm of the magnitude divided by proper time converge i
 - **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
 - **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d42"></a>
+### D42 · Bound the scalar force and inverse gauge coupling
+
+**Not scored yet · Done**
+
+Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?
+
+- **Why it matters:** G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential.
+- **First step:** Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities.
+- **What would kill it:** A finiteness theorem under the two additional bounds, or one action realising infinitely many distinct areas while meeting them.
+- **How it ended:** No, conditionally. R178 realises an infinite list even with bounded couplings and first derivatives tending to zero. R151 constrains the limiting area on an escaping ray.
+- **Grows from:** [G17](PAPERS.md#g17), [R128](RESULTS.md#r128), [R129](RESULTS.md#r129)
+- **What we saw:** Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join.
+- **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G19 prior work includes prescribed lists, bounded gauge derivatives and limiting electric profiles.
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
 
 <a id="d43"></a>
 ### D43 · Can a finite detector average away the growth of a causal-set wave?
@@ -889,6 +912,22 @@ With the D49 pulses and D equal to the full window time span, let x₀(T) be the
 - **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
 - **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
+<a id="d53"></a>
+### D53 · Bound the second derivatives in the charged horizon problem
+
+**Not scored yet · Done**
+
+Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas?
+
+- **Why it matters:** The scalar force and gauge slope can both vanish at infinity in G19. The rapid change in slope, which affects the linearised equations, remains uncontrolled.
+- **First step:** Try a fixed small pivot with electric curvature proportional to k and a longer logarithmic ramp for the scalar slope. Control two field derivatives on both joins and collars before analytic matching.
+- **What would kill it:** A finiteness theorem under these bounds, or one analytic law with infinitely many distinct areas satisfying all the bounds and the homogeneous test.
+- **How it ended:** No, conditionally. R179 gives an infinite list with all derivatives of orders one through three tending to zero, retaining the earlier local tests and conditional mode exclusion.
+- **Grows from:** [G19](PAPERS.md#g19), [R178](RESULTS.md#r178), [R151](RESULTS.md#r151)
+- **What we saw:** Section 16 shows that the reciprocal Maxwell coefficient has unbounded second derivative at the matched horizons. Reducing the quadratic correction loses the sign estimate at the shrinking pivot.
+- **Closest published work:** Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data. Searched: 27 December 2026. G20 search included bounded curvature, vanishing derivatives through third order and higher regularity conditions.
+- **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
+
 <a id="d54"></a>
 ### D54 · Does the typical detector fail at the mean-square critical constant?
 
@@ -935,6 +974,22 @@ For the two lists in G13 Theorem 15, does the liminf equal the limsup for every 
 - **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
 - **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d57"></a>
+### D57 · Can the fourth derivatives stay bounded in the charged horizon problem?
+
+**Not scored yet · Done**
+
+With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas?
+
+- **Why it matters:** The same electric correction that restores the energy margin in G20 drives the fourth derivative of the gauge coefficient out of bounds. A higher-order calculation could distinguish a limitation of this estimate from a genuine restriction on the action.
+- **First step:** Retain the next term in both the radial background and the wave energy. Test whether a correction proportional to k still gives a positive margin and whether the joins can keep four field derivatives bounded.
+- **What would kill it:** A finiteness theorem under these hypotheses, or one matched infinite family satisfying all of them and the homogeneous test.
+- **How it ended:** No, conditional on the earlier construction. R180 gives decay and absolute integrability at every positive derivative order in one action. R181 also prescribes the local fixed-area response at each label.
+- **Grows from:** [G20](PAPERS.md#g20), [R179](RESULTS.md#r179)
+- **What we saw:** G20 Sections 12 and 14 give a fourth derivative of log K proportional to k to the power −1/3 at the smooth horizon and preserve divergence at the exact matches.
+- **Closest published work:** Cadoni and Pani (1102.3820, Section 5) use quadratic laws outside the global bounds. Brihaye et al. (2504.01255, Section 2) use a bounded potential with a charged complex scalar and spherical horizon. Searched: 27 December 2026. G20 prior-work record covers fourth derivatives, Lipschitz control of third derivatives and bounds at every finite order.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
 
 <a id="d58"></a>
 ### D58 · Can the detector crossing be tested at a feasible density?
@@ -1046,6 +1101,52 @@ With finite errors in angular diameter distance and redshift drift over a finite
 - **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
 - **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
 - **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d67"></a>
+### D67 · How low can the common charge response be with the coupled mode test?
+
+**Not scored yet · Done**
+
+Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum?
+
+- **Why it matters:** The homogeneous form and the positive Hessian permit this range. A higher threshold from a true growing mode would reveal a restriction missed by those two tests.
+- **First step:** Keep the electric and gravitational squares together in G22 v1 Sections 14–16. Test momenta comparable to the shrinking scalar stiffness, then check the mode assumptions.
+- **What would kill it:** Cover the entire interval by a valid coupled estimate, or exhibit a genuine instability and distinguish a restriction of the chosen profile from a universal one.
+- **How it ended:** Yes under G16. R181 realises the full open interval for arbitrary nonextremal positive inputs. R182 gives necessary bounds and R183 separates the homogeneous and long-wavelength tests. Formerly D61 on this branch, renumbered to avoid the independent G21 entry.
+- **Grows from:** [G22](PAPERS.md#g22), [R181](RESULTS.md#r181)
+- **What we saw:** The bound 67/92 came from a sufficient inequality in G22 v1. Its Section 23 reached 1/4 with the static tests alone.
+- **Closest published work:** Donos and Gauntlett (1303.4398, discussion after 2.19) find finite-momentum instabilities despite a zero-momentum test, in a different setting. Searched: 27 December 2026. G22 search covered local thermodynamics, stability at nonzero momentum, equal responses and isentropic permittivity.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d68"></a>
+### D68 · Does bounded analytic continuation to a fixed strip restore finiteness?
+
+**Not scored yet · Idea**
+
+Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur?
+
+- **Why it matters:** An estimate coupling all derivative orders could restrict the repeated adjustments that separate the areas. Real-line integrability at every fixed order does not give such an estimate.
+- **First step:** Estimate the norm on the strip of each analytic matching correction, including the fifth direction. Compare exponential decay from moving the support with growth from shrinking Gaussian width.
+- **What would kill it:** Construct a single such bounded-strip theory meeting the same independent response tests, or prove compactness of the escaping sequence under the additional bound.
+- **Grows from:** [G22](PAPERS.md#g22), [R180](RESULTS.md#r180)
+- **What we saw:** G22 v2 Section 26 controls changes on growing compact discs. It gives no strip bound near the moving support of a correction.
+- **Closest published work:** Hoischen approximation in Burke (2016, Theorem 1.2) controls increasing real derivative orders and interpolation. This does not give the required uniform strip bound or the integrated gravitational matches. Searched: 27 December 2026. G22 approximation and black-brane searches plus bounded holomorphic strip, nonuniqueness, charged scalar couplings and susceptibility.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d69"></a>
+### D69 · Can a marginal charged brane pass the full longitudinal energy test?
+
+**Not scored yet · Idea**
+
+At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum?
+
+- **Why it matters:** The Hessian then has a zero eigenvalue. The leading diffusive sign vanishes and the strict margin used in the construction disappears. A marginal example would separate positivity of the wave energy from strict local convexity.
+- **First step:** Compute the first nonzero momentum correction after minimising the coupled energy about the static charge variation. Control the boundary interval b of order momentum squared and check the other two channels before drawing a sign conclusion.
+- **What would kill it:** Exhibit a regular exterior with the exact response and a valid completion at every momentum, or prove a negative direction for every such exterior.
+- **Grows from:** [G22](PAPERS.md#g22), [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
+- **What we saw:** G22 v2 Sections 17 and 28 realise the equality for the homogeneous test and identify the vanishing term in the longitudinal trial.
+- **Closest published work:** Maeda et al. (0809.4074, IV.15) have zero diffusion on a critical line with a different gauge coupling. Gladden et al. (2507.21346, 2.41) fix the leading sign. Neither decides this full form. Searched: 27 December 2026. AdS critical dynamics, marginal stability, diffusion and correlated stability. See G22 signed-response literature note.
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
 
 <a id="d70"></a>
 ### D70 · Does the geometry react before the two pulses meet?

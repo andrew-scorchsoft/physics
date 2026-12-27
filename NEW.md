@@ -56,8 +56,16 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N67](#n67) | Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas. | 🔗 Conditional | 🔎 Full search | In [G16](PAPERS.md#g16) |
+| [N69](#n69) | A potential floor still permits infinitely many charged horizon areas above zero. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
+| [N70](#n70) | One perturbation restores finiteness outside a countable set of parameters. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
+| [N71](#n71) | A noisy shear tone can estimate area accurately while infinitely many labels remain possible. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
 | [N73](#n73) | A bounded inverse for both model families and a Fourier test for further unitary quivers. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N74](#n74) | The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
+| [N100](#n100) | Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
+| [N83](#n83) | The limiting couplings constrain the only possible area on an escaping ray. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
+| [N86](#n86) | An infinite charged area list survives even when three derivatives of the couplings vanish at infinity. | 🔗 Conditional | 🔎 Full search | In [G20](PAPERS.md#g20) |
+| [N101](#n101) | Even a shared local charge response and integrable coupling derivatives of all orders leave infinitely many charged areas. | 🔗 Conditional | 🔎 Full search | In [G22](PAPERS.md#g22) |
+| [N102](#n102) | The exact charge response interval and the limits of a spatially uniform test | 🔗 Conditional | 🔎 Full search | In [G22](PAPERS.md#g22) |
 | [N68](#n68) | Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
@@ -1017,6 +1025,48 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R125](RESULTS.md#r125)
 - **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
 
+<a id="n69"></a>
+### N69 · A potential floor still permits infinitely many charged horizon areas above zero.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Researchers studying horizon reconstruction can distinguish bounds on the range of areas from bounds on their number.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Sections XXII–XXV) gives a neutral inference bound and a single smooth two-field example with positive limiting area and radial growth. Blázquez-Salcedo (1710.10011, Figure 1) discusses equal-charge and equal-mass pairs with masses varying between branch points.
+- **What we add:** We found no earlier example prescribing a positive-limit sequence in one analytic law with a bounded negative potential, one neutral scalar, the same three fixed inputs, a positive local Hessian and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references, recent preprints and a repeat search for the stronger prescribed sequence. See G17.
+- **Weak point:** Uses the G15 shooting and matching argument and G16 physical mode reduction. Potential derivatives and the inverse gauge coupling can diverge. The law depends on the sequence. No global preference, nonlinear stability or specialist review.
+- **Paper:** The earlier mode and existence arguments need specialist review. No calibrated astrophysical prediction.
+- **The full record:** [R128](RESULTS.md#r128)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="n70"></a>
+### N70 · One perturbation restores finiteness outside a countable set of parameters.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Analysts can test whether multiplicity of charged horizons persists under a change in the scalar potential.
+- **Closest earlier work:** Faulkner, Horowitz and Roberts (1006.2387, Section 4) compare superpotentials at a fixed bulk potential. Bea and Mateos (1805.01806, Figure 16) study tuning of neutral flows.
+- **What we add:** We found no earlier countability theorem connecting fixed-input charged horizon areas to ordered limiting neutral flows along this specified variation of the bulk potential.
+- **What we searched:** 27 December 2026. G17 search plus targeted checks for critical superpotentials, ordered perturbations, tuned source-free flows and countability, including recent arXiv, GitHub and Zenodo.
+- **Weak point:** One particular line through potential space. Uses the analytic continuation argument in G14 and the constrained homogeneous form, not just a tangent trial inequality for turning profiles. Finiteness allows empty sets and does not imply uniqueness.
+- **Paper:** A restriction on one direction of perturbation. It does not assign a probability to the set of theories.
+- **The full record:** [R129](RESULTS.md#r129)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="n71"></a>
+### N71 · A noisy shear tone can estimate area accurately while infinitely many labels remain possible.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Inverse-problem researchers can test the distinction between identifying a state and estimating a continuous observable.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) derive the horizon transport law. Yan et al. (2004.12112) invert finite bands of complex viscosity numerically. G14 gives different uniform rates over wider classes.
+- **What we add:** We found no earlier construction with positive limiting area, uniform ambiguity in a bounded band, and a matching linear worst-case rate from almost any one tone on a known geometric list.
+- **What we searched:** 27 December 2026. G17 search plus full-text arXiv, web, references, indexed GitHub and Zenodo checks for noisy spectral inversion, finite measurements and deterministic optimal recovery.
+- **Weak point:** The observer knows the selected list. Errors are bounded before division by frequency, can be correlated across the band and exclude a temperature reading. No uniform rate over all theories or extra solutions of the same theory.
+- **Paper:** The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments.
+- **The full record:** [R130](RESULTS.md#r130)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
 <a id="n72"></a>
 ### N72 · Only one physical solution reaches the origin in the interior Cardy regime at each rank.
 
@@ -1073,6 +1123,74 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Section 5 proves the exact identity for three adjoints. The companion cancellation note gives the wider conditional result.
 - **The full record:** [R134](RESULTS.md#r134)
 - **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="n100"></a>
+### N100 · Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas.
+
+🔗 Conditional · 🔎 Full search · In [G19](PAPERS.md#g19)
+
+- **Who could use it:** Researchers modelling charged horizons can distinguish pointwise control of the action and its first derivatives from control of the number of admissible states.
+- **Closest earlier work:** G17 needs a divergent force and reciprocal coupling. Mohsenvand (2612.01537v2, Section XXIII) gives a neutral two-field family with radial instability. Promsiri et al. (2302.04654, Section III) study charged planar scalarisation with a bounded reciprocal coefficient.
+- **What we add:** We found no earlier fixed-action example with a prescribed positive-limit list, these global bounds and the same three inputs passing both local tests and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, recent preprints and references. Repeated for the prescribed sequence, analytic law and gauge derivative. See G19.
+- **Weak point:** The action depends on the list. Uses the G15 and G17 existence arguments and the G16 physical mode assumptions. The gauge coefficient has unbounded second derivative. No nonlinear stability, global preference or outside specialist review.
+- **Paper:** Conditional on the earlier construction and mode reduction. No calibrated observational prediction or outside specialist review.
+- **The full record:** [R178](RESULTS.md#r178)
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="n83"></a>
+### N83 · The limiting couplings constrain the only possible area on an escaping ray.
+
+🔗 Conditional · 🔎 Full search · In [G19](PAPERS.md#g19)
+
+- **Who could use it:** A mismatch rules out this way of obtaining an infinite list without solving every charged boundary problem.
+- **Closest earlier work:** Goldstein et al. (0911.3586, Section 2.2) consider an extremal horizon with a running scalar. Blázquez-Salcedo et al. (2011.01326, Figure 2) find a limiting electrovacuum exterior with a double zero.
+- **What we add:** We found no prior result imposing this relation for a fixed-input nonextremal sequence with an escaping neutral limit, including the case of turning charged profiles under the full scalar test.
+- **What we searched:** 27 December 2026. G19 prior work and separate searches for limiting electrovacuum exteriors, radial identities, running scalars, attractors and finite-area limits.
+- **Weak point:** Relies on G14 and G17 for the neutral limiting solution. The relation applies on the selected escaping ray. Finite stationary endpoints and a reciprocal coefficient without a limit require separate arguments. The necessary condition alone does not give existence.
+- **Paper:** The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint.
+- **The full record:** [R151](RESULTS.md#r151)
+- **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="n86"></a>
+### N86 · An infinite charged area list survives even when three derivatives of the couplings vanish at infinity.
+
+🔗 Conditional · 🔎 Full search · In [G20](PAPERS.md#g20)
+
+- **Who could use it:** Researchers testing gravity inverse problems can exclude divergent second derivatives in the linearised equations as a necessary source of the ambiguity.
+- **Closest earlier work:** G19 loses second-derivative control. Cadoni and Pani (1102.3820, Section 5) consider quadratic couplings outside the global bounds. Mohsenvand (2612.01537v2, Section XXIII) has a neutral two-field family with radial instability.
+- **What we add:** We found no earlier single-action example prescribing such a list with a potential floor, bounded positive gauge coefficient and reciprocal, decay through third order, the local tests and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web and full-text arXiv searches, recent papers, references, indexed GitHub and Zenodo. Repeated for derivative decay through third order, bounded fourth derivatives and all-orders conditions. See G20.
+- **Weak point:** Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review.
+- **Paper:** A mathematical construction relying on earlier research drafts. The theory may depend on the prescribed sequence.
+- **The full record:** [R179](RESULTS.md#r179)
+- **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
+
+<a id="n101"></a>
+### N101 · Even a shared local charge response and integrable coupling derivatives of all orders leave infinitely many charged areas.
+
+🔗 Conditional · 🔎 Full search · In [G22](PAPERS.md#g22)
+
+- **Who could use it:** Researchers inferring horizon areas can distinguish information supplied by static electric response from the temperature and absolute entropy. A proposed finiteness theorem can be tested against a single analytic action with bounded total variation at every fixed derivative order.
+- **Closest earlier work:** G20 has an unbounded fourth derivative. Mohsenvand (2612.01537v2, Sections XXIII and XXV) has a neutral two-scalar family with radial instability. Promsiri et al. (2302.04654, Section III) read off mass and chemical potential from the planar solutions.
+- **What we add:** We found no earlier example combining the prescribed positive-limit areas, one analytic action with these global bounds, the local tests and the same adjustable charge response. The all-momentum conclusion relies on G16.
+- **What we searched:** 27 December 2026. Web and arXiv, related references and citations, recent material and indexed GitHub and Zenodo. Repeated for integrability, fixed-entropy permittivity and identical thermodynamic responses. See G22.
+- **Paper:** G22 v2 Sections 13–22 treat the static limit, the coupled energy and the fifth matching direction. Sections 23–27 pass to one action. No specialist review.
+- **The full record:** [R180](RESULTS.md#r180), [R181](RESULTS.md#r181)
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="n102"></a>
+### N102 · The exact charge response interval and the limits of a spatially uniform test
+
+🔗 Conditional · 🔎 Full search · In [G22](PAPERS.md#g22)
+
+- **Who could use it:** Researchers testing charged brane stability can compare a fixed-area derivative and the horizon slope with necessary inequalities, and test proposed converses on examples with opposing long-wavelength signs.
+- **Closest earlier work:** G15 already gives the thermodynamic determinant and the monotone charge variation. Gladden et al. (2507.21346, 2.41) predict the leading diffusion sign. Maeda et al. (0809.4074, IV.15) have a critical point in another model.
+- **What we add:** We found no earlier example with the full independent signed list under one analytic law, or the same strict two-trial bound including scalar turns. For monotone profiles a bulk trial recovers the thermodynamic threshold directly.
+- **What we searched:** 27 December 2026. Isentropic response, scalar turns, correlated stability, canonical energy, charge diffusion, finite momentum and signed susceptibility. Web, arXiv, citations, recent material, indexed GitHub and Zenodo. See G22.
+- **Paper:** Sections 3–5, 17 and 28–29 of v2. Physical interpretation depends on the master system and endpoint assumptions. No observational prediction.
+- **The full record:** [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
+- **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
 
 <a id="n68"></a>
 ### N68 · Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one.
