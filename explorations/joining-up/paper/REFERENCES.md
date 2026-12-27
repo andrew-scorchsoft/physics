@@ -1,8 +1,8 @@
 # References for the paper
 
-**27 December 2026. AI work.** 59 entries. Each one was opened: we downloaded the text and read the part that we cite, not always the whole paper. Authors and titles were copied from arXiv's own records by script, or from Crossref or Zenodo where there's no arXiv number. Titles are as on arXiv, with the published title noted where it differs. What each paper says, with quotations: [SEARCH.md](SEARCH.md).
+**27 December 2026. AI work.** 77 entries. Each one was opened: we downloaded the text and read the part that we cite, not always the whole paper. Authors and titles were copied from arXiv's own records by script, or from Crossref or Zenodo where there's no arXiv number. Titles are as on arXiv, with the published title noted where it differs. What each paper says, with quotations: [SEARCH.md](SEARCH.md).
 
-"A" to "D" are the paper's first four claims. "E" to "G" are the three from the second search: the exact theorem, causal flashes, and delay against pulsars.
+"A" to "D" are the paper's first four claims. "E" to "G" are the three from the second search: the exact theorem, causal flashes, and delay against pulsars. "H" to "K" are from the third, and there the last column says so if we read only an abstract or introduction.
 
 ## Relativity, collapse and the vacuum
 
@@ -93,6 +93,31 @@
 | Matteo Fadel, Andrea Vinante | Probing gravity at megahertz frequencies with levitated rotors | [2611.06893](https://arxiv.org/abs/2611.06893) | arXiv only, as far as we found | G: a proposed laboratory test of a delay in gravity |
 | Guy D. Moore, Ann E. Nelson | Lower Bound on the Propagation Speed of Gravity from Gravitational Cherenkov Radiation | [hep-ph/0106220](https://arxiv.org/abs/hep-ph/0106220) | JHEP 09 (2001) 023 | Cosmic rays against gravity slower than light. For the sound-cone law. Abstract and introduction only |
 
+## Fixed-Q² dispersion relations, slow sound and entangling (third search)
+
+"H" to "K" are from [the third search](SEARCH.md#third-search-proposition-4-and-the-slow-sound-cone).
+
+| Authors | Title | arXiv | Published | What we cite it for |
+| --- | --- | --- | --- | --- |
+| J. Gasser, M. Hoferichter, H. Leutwyler, A. Rusetsky | Cottingham formula and nucleon polarizabilities | [1506.06747](https://arxiv.org/abs/1506.06747) | Eur. Phys. J. C 75, 375 (2015), with an erratum in 80, 353 (2020) that we didn't open | H: the identity of Proposition 4, for a nucleon at rest. Equation (2) |
+| Marco Cè, Tim Harris, Harvey B. Meyer, Arianna Toniato | Deep inelastic scattering on the quark-gluon plasma | [2012.07522](https://arxiv.org/abs/2012.07522) | JHEP 03 (2021) 035 | H: the same identity for a relativistic medium, at imaginary momenta. Equation (37). arXiv lists the authors in another order |
+| Harvey B. Meyer | Euclidean correlators at imaginary spatial momentum and their relation to the thermal photon emission rate | [1807.00781](https://arxiv.org/abs/1807.00781) | Eur. Phys. J. A 54, 192 (2018) | H: the relation at Q² = 0, from causality |
+| Andrei Parnachev | Thermal deep inelastic scattering, universality and complex geodesics | [2611.21127](https://arxiv.org/abs/2611.21127) | arXiv only, as far as we found | H: a recent use of a relation of this kind. Introduction and Appendix D only |
+| J. Bros, H. Epstein | Microcausality and Energy-Positivity in all frames imply Lorentz Invariance of dispersion laws | [hep-th/0204118](https://arxiv.org/abs/hep-th/0204118) | arXiv only, as far as we found | H: nothing absorbed below light speed means a relativistic spectrum |
+| Elias Kiritsis | Lorentz violation, Gravity, Dissipation and Holography | [1207.2325](https://arxiv.org/abs/1207.2325) | JHEP 01 (2013) 030 | H: dissipation as a generic feature of broken Lorentz symmetry. Section 6 |
+| Paolo Creminelli, Alessandro Longo, Borna Salehian, Ahmadullah Zahed | Analyticity and positivity of Green's functions without Lorentz | [2512.10843](https://arxiv.org/abs/2512.10843) | arXiv only, as far as we found | H: causal responses with a preferred frame, along straight lines. Section 5 |
+| Maxim Pospelov, Yanwen Shang | On Lorentz violation in Horava-Lifshitz type theories | [1010.5249](https://arxiv.org/abs/1010.5249) | Phys. Rev. D 85, 105001 (2012), as "Lorentz violation in Hořava-Lifshitz-type theories" | I: relativity broken only in gravity, and what leaks into matter. Abstract and introduction only |
+| Joshua W. Elliott, Guy D. Moore, Horace Stoica | Constraining the New Aether: Gravitational Cherenkov Radiation | [hep-ph/0505211](https://arxiv.org/abs/hep-ph/0505211) | JHEP 08 (2005) 066 | I: cosmic rays against slow waves in Einstein-aether theory. Abstract and introduction only |
+| Lasha Berezhiani, Giordano Cintia, Valerio De Luca, Justin Khoury | Superfluid Dark Matter | [2505.23900](https://arxiv.org/abs/2505.23900) | Phys. Rep. 1172, 1-72 (2026) | I: Landau's rule in a real gravitating medium. Section 2 only |
+| Mohammad F. Maghrebi, Ramin Golestanian, Mehran Kardar | Quantum Cherenkov Radiation and Non-contact Friction | [1304.4909](https://arxiv.org/abs/1304.4909) | Phys. Rev. A 88, 042509 (2013) | I: friction only above a threshold speed. Abstract only |
+| Ekta Panwar, Anubhav Chaturvedi | The speed limit of gravitational entanglement and the cost of noise | [2611.21546](https://arxiv.org/abs/2611.21546) | arXiv only, as far as we found | J: entangling rate against noise, for slow masses |
+| Alfred Li, Daisuke Miki, Yanbei Chen | Universal Bound for Entanglement Generation | [2605.26215](https://arxiv.org/abs/2605.26215) | arXiv only, as far as we found | J: when any entanglement can form in white noise. Abstract and introduction only |
+| Lorenzo Braccini, Emanuele Panella, Alessio Serafini, Sougato Bose, Jonathan Oppenheim | Millimetre-scale experiments can test the quantum nature of spacetime | [2611.38148](https://arxiv.org/abs/2611.38148) | arXiv only, as far as we found | J: pull, noise and entangling for memoryless classical gravity. Abstract and introduction only |
+| Ryo Namiki | Schmidt-number benchmarks for continuous-variable quantum devices | [1511.03321](https://arxiv.org/abs/1511.03321) | Phys. Rev. A 93, 052336 (2016) | J: response limits graded by how much coherence a channel carries. Abstract and introduction only |
+| Philip Pearle | Stress Tensor for Quantized Random Field and Wave Function Collapse | [0804.3427](https://arxiv.org/abs/0804.3427) | Phys. Rev. A 78, 022107 (2008) | K: a collapse noise with its own energy, but no equation of motion. Abstract only |
+| Andrea Smirne, Bassano Vacchini, Angelo Bassi | Dissipative extension of the Ghirardi-Rimini-Weber model | [1408.6115](https://arxiv.org/abs/1408.6115) | Phys. Rev. A 90, 062135 (2014) | K: a collapse noise with a temperature. Abstract only |
+| Santiago Agüí Salcedo, Thomas Colas, Lennard Dufner, Enrico Pajer | An Open System Approach to Gravity | [2507.03103](https://arxiv.org/abs/2507.03103) | arXiv only, as far as we found | K: a framework for gravity in an unknown medium. Abstract only |
+
 ## Worth citing, but not opened
 
 Don't quote these, or say what's in them, until someone has read them.
@@ -108,7 +133,9 @@ Don't quote these, or say what's in them, until someone has read them.
 | H. J. Borchers, "Über die Vollständigkeit lorentzinvarianter Felder in einer zeitartigen Röhre", Nuovo Cimento 19, 787-793 (1961), doi 10.1007/BF02733373 | Paywalled. Strohmaier and Witten credit it for the tube theorem |
 | Huzihiro Araki, "A generalization of Borchers theorem", Helv. Phys. Acta 36 (1963), p. 132 | Not opened: the archive asks for a human check. Credited beside Borchers |
 | T. Van Flandern, Phys. Lett. A 250, 1 (1998), on the speed of gravity | Known only through Carlip |
+| W. N. Cottingham, "The neutron proton mass difference and electron scattering experiments" (1963) | Details from INSPIRE. Credited by 1506.06747 for the formula that uses fixed-Q² dispersion relations |
+| H. J. Borchers, D. Buchholz, "The Energy Momentum Spectrum in Local Field Theories With Broken Lorentz Symmetry", Commun. Math. Phys. 97, 169 (1985) | Abstract only. Bros and Epstein give a new proof of its result |
 
 ## Opened, and left out
 
-Useful if a referee asks: 0902.2361, 0908.2415, 1502.05031, 1706.01856, 1709.03809, 2301.10261, 2302.03075, 2401.05514, 2511.00852, 2511.10738, 2602.19377, 2601.10354, 2603.11204, 2612.00097, 0805.0806, gr-qc/9408037, gr-qc/0403053, hep-ph/0311312, quant-ph/0302031 and quant-ph/0605001.
+Useful if a referee asks: 0902.2361, 0908.2415, 1502.05031, 1706.01856, 1709.03809, 2301.10261, 2302.03075, 2401.05514, 2511.00852, 2511.10738, 2602.19377, 2601.10354, 2603.11204, 2612.00097, 0805.0806, gr-qc/9408037, gr-qc/0403053, hep-ph/0311312, quant-ph/0302031 and quant-ph/0605001. From the third search, mostly abstracts: 1203.0254, 1907.05459, 2112.00450, 2309.09884, 2604.04222, 2611.17407, 2611.31247, 2611.38176, 2612.26691, 2205.08403, 2206.02506, 2511.06392, 1412.6723, 1809.04989, astro-ph/9711196 and quant-ph/0310059.

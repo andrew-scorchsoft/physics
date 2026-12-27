@@ -1,6 +1,6 @@
 # Referee's report: must a dark vacuum brake something?
 
-*Note added later the same day. [The whole-paper referee](../../paper/REFEREE.md) found two gaps here. The identity in section 4 also needs g to have a static limit. And "under 3%" holds only at well-chosen boosts of about 10¹² to 10¹⁶ if the pull on light is trusted only down to 40 micrometres. The paper has the repaired wording.*
+*Note added later the same day. [The whole-paper referee](../../paper/REFEREE.md) found two gaps here. The identity in section 4 also needs g to have a static limit. And "under 3%" holds only at well-chosen boosts of about 10¹² to 10¹⁶ if the pull on light is trusted only down to 40 micrometres. The paper has the repaired wording. A later search also found that the identity is KNOWN: it's the once-subtracted dispersion relation at fixed k² - w² ([search](../../paper/SEARCH.md#h-the-identity-is-a-known-one)). So "we found no earlier example" of it, below, is out of date.*
 
 **27 December 2026. One AI referee, who wrote none of it. No specialist has checked this.** It covers [section 4 of the sound-cone report](../REFEREE-SOUND.md#4-why-such-a-law-must-have-a-slow-branch-mine). I derived parts (a), (b) and (d) from the definitions before I read them. My code is in this folder and shares nothing with the other folders, except the rough ultraviolet sky levels, which I marked. **Anything marked [mine] is unrefereed.**
 
