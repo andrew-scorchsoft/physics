@@ -173,8 +173,14 @@ NUMERICAL, one code. The agent wasn't shown the prediction. [Its report](REPORT.
 - **In the gap between, about 1.6% wide, we found no static solution with the particle.** The branches we could follow all lead away from it. That there are none is only a CONJECTURE, because a family joined to neither would have been missed.
 - **We can't say that nothing smooth exists there.** The solution without the particle is still there up to at least 0.9995, about half the gap. It should be unstable (ARGUED), and nobody tested that inside the gap.
 
-**Has a second code seen it?** Partly.
+**Has a second code seen it?** Yes, for both peaks above 1. The [separate heavy-particle code](../heavy/repeat/REPORT.md) was written from scratch by an agent who hasn't seen this one or its numbers. We gave it the Δ = 6 field and nothing else. NUMERICAL.
 
-- **Δ = 7: yes, for the part that matters.** The [separate heavy-particle code](../heavy/repeat/REPORT.md) had already followed the plain 1/r⁸ field at exactly the weak gravity charge. Its solutions turn back at 7.3148, and these turn back at 7.312, which is 0.04% apart. That code was written from scratch, by an agent who hadn't seen our answer. So the weak gravity charge isn't enough to carry this branch through. The height of the peak, 1.00218, is still from one code.
-- **Δ = 6 with the better field: no.** That overshoot is only 0.18%, so it needs its own check. The separate code does agree that the plain 1/r⁸ field just gets through at Δ = 6.
-- **Δ = 4 and 5: no.**
+| Δ | Edge field | First code | Second code |
+| --- | --- | --- | --- |
+| 6 | best found | 1.001785 | **1.001784** ± 0.000005 |
+| 7 | plain 1/r⁸ | 1.002178 | **1.002184** ± 0.000005 |
+
+- **The overshoot is tiny, but it's real in these equations.** The two codes agree at least 300 times more closely than the size of the overshoot. The second also found both peaks again in a different coordinate system.
+- **At exactly the weak gravity charge, the Δ = 6 branch turns back,** at 0.9912 of the peak field's strength. The plain 1/r⁸ field at Δ = 6 doesn't. So whether that charge is enough depends on the shape of the edge field.
+- **What wasn't blind:** the second agent already knew from its own earlier work that the Δ = 7 branch turns back. The height was blind.
+- **The peaks at Δ = 4 and 5 still rest on one code.**
