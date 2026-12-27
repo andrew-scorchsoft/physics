@@ -1,0 +1,420 @@
+\begin{abstract}
+Two freely falling clocks can separate exponentially while every sphere of symmetry they traverse shrinks in both future null directions. We ask when an entire radial laboratory in such a region can agree with an expanding Friedmann--Lema\^{\i}tre--Robertson--Walker spacetime. We fix the radial metric and match both radial optical focusing coefficients and the reduced spherical scalar wave equation. This requires constant spacetime curvature in the reference cosmology. In flat exponential slicing a closed laboratory with comoving ends admits a strictly future trapped match precisely when its final proper width is less than $2c/H$. The examples have smooth asymptotically flat black-hole exteriors satisfying the dominant energy condition. We also give a finite-error obstruction for a known radial metric. If we omit the wave coefficient, the width restriction disappears. Equality of reduced wave equations leaves physical amplitudes undetermined.
+\end{abstract}
+
+\section{One pulse, three interpretations}
+
+Choose units with $c=G=1$ and take the expansion rate $H=1$. In the radial metric
+\[
+   h=-dT^2+e^{2T}dX^2,
+\]
+a source at $X=1.8$ sends a pulse at $T=0$ to a clock at $X=1.2$. Arrival occurs at $T_f=\log(5/2)$. The receiver measures $40\%$ of the emitted frequency. By reception the distance between the clocks on a common $T$ slice has grown from $0.6$ to $1.5$.
+
+\begin{center}
+\begin{tikzpicture}[x=2.9cm,y=3.0cm,font=\small\sffamily]
+\fill[mist] (-1,0) -- plot[domain=0:1.17,samples=50] ({-exp(-\x)},\x)
+-- plot[domain=1.17:0,samples=50] ({exp(-\x)},\x) -- cycle;
+\foreach \sign in {-1,1}{
+\draw[thick,teal] plot[domain=0:1.17,samples=50] ({\sign*exp(-\x)},\x);
+\draw[ink,thick] ({\sign*.3},0)--({\sign*.3},.916291);
+}
+\draw[ink!65,dashed] (-.4,.916291)--(.4,.916291);
+\draw[thick,rust,->] plot[domain=0:.916291,samples=50] ({exp(-\x)-.7},\x);
+\fill[rust] (.3,0) circle (2pt);
+\fill[rust] (-.3,.916291) circle (2pt);
+\draw[ink!60,->] (-1.07,0)--(1.13,0) node[right] {$X$};
+\draw[ink!60,->] (-1.07,0)--(-1.07,1.2) node[above] {$T$};
+\node[below] at (-.3,0) {$1.2$};
+\node[below] at (.3,0) {$1.8$};
+\node[left,rust] at (-.42,.916291) {arrival};
+\node[above right,rust] at (.32,0) {emission};
+\node[anchor=west,text width=6.3cm,align=left,ink] at (1.44,.54)
+{The shaded patch admits a trapped realisation away from the curved edges. Its edges obey $|X-1.5|=e^{-T}$. The vertical lines are the two clocks. The pulse stays inside the patch over the full flight.};
+\end{tikzpicture}
+\end{center}
+
+The same pulse fits an expanding de Sitter universe, a trapped region with different sideways tides and a second trapped region with \emph{identical} tides on all radial clocks. The last construction imposes a width restriction. For instance, extending these same two clock records to $T=2$ would give a width $0.6e^2>2$. The first trapped construction still works there. The second cannot cover the extended rectangle with the stronger data.
+
+\newpage
+\section{Which observations are being compared?}
+
+Work on a closed rectangle $[T_i,T_f]\times[X_-,X_+]$ of positive duration and coordinate width $L=X_+-X_->0$. All fields are smooth on a neighbourhood. Write
+\begin{equation}
+ g=h+R^2 d\Omega^2,\quad h=-dT^2+a(T)^2dX^2,\quad
+ R>0,\quad a>0,\quad H=\dot a/a>0.
+ \label{eq:metric}
+\end{equation}
+Here $d\Omega^2$ is the unit two-sphere metric. A dot denotes $d/dT$. The expanding reference has $R_0=a S_k(X)$ with $S_k''=-k S_k$, $(S_k')^2=1-kS_k^2$ and $S_k>0$ on the interval. The reference and candidate radii need not share a polar origin. We identify their radial frames
+\[
+ n=\partial_T,\quad s=a^{-1}\partial_X,\quad \ell_\pm=n\pm s .
+\]
+This fixes the normalisation of the two future null directions. The expansions of the \emph{marked symmetry spheres} are $2\ell_\pm(R)/R$. Strict future trapping means
+\begin{equation}
+ R_T<-|R_X|/a.
+ \label{eq:trap}
+\end{equation}
+The expanding reference fails this condition since $(R_0)_T=H R_0>0$. The metric $h$ fixes all radial geodesics. In particular, the lines of constant $X$ and angles are geodesic clocks with proper time $T$.
+
+\smallskip
+{\small
+\begin{tabular}{@{}p{.24\linewidth}p{.33\linewidth}p{.35\linewidth}@{}}
+\toprule
+\textbf{Data} & \textbf{Meaning} & \textbf{Access assumed}\\
+\midrule
+Time and frequency & Emission and arrival labels, ratio of frequencies & Direct pulses between clocks, including feasible return trips\\[4pt]
+Beam size & Angular diameter distance of an infinitesimal transverse source & A calibrated source and a direct image before a caustic\\[4pt]
+Local optics & Jacobi coefficients for both radial directions & A family of null pencils with known affine normalisation\\[4pt]
+Wave term & Local coefficient for $\psi=R\phi$ & Supplied reduced operator, beyond measurements of a few pulses\\
+\bottomrule
+\end{tabular}\par}
+
+The identification holds the comoving clock congruence and its synchronisation fixed. Neither the orientation of the polar origin relative to the clock labels nor a measurement of the absolute sphere area forms part of the data. In particular a narrow beam has a vertex at the receiver. The outgoing null expansion of a whole symmetry sphere is a different initial-value problem.
+
+\subsection{The three coefficients}
+
+Let $\nabla$ and $\Box_h$ refer to $h$, and set $M_{ab}=\nabla_a\nabla_b R/R$. For a radial null tangent $l$ parallel along its ray, the screen has rotational symmetry. Varying the angular position of the ray gives a Jacobi field of length proportional to $R$. Thus, with the usual unit-frequency normalisation at a vertex, angular diameter distance $D$ obeys
+\[
+ D''=M(l,l)D,\qquad D(0)=0,\quad D'(0)=1 .
+\]
+Primes here differentiate along affine distance from the vertex. This compares narrow beams about the chosen ray. Measuring $D$ need not give the radius of the whole sphere. See \cite{serbenta} for a wider treatment of optical observables.
+
+\newpage
+For a spherically symmetric, minimally coupled massless field, the volume factor $R^2$ in the wave operator gives \cite[eq.~(16)]{dafermos}
+\begin{equation}
+ \Box_h\phi+2\nabla\log R\cdot\nabla\phi=0,\qquad
+ (\Box_h-U)\psi=0,\quad \psi=R\phi,\quad U=\Box_h R/R .
+ \label{eq:wave}
+\end{equation}
+Define $N_\pm=M(\ell_\pm,\ell_\pm)$. The two optical coefficients and the wave coefficient determine $M$ pointwise, since
+\begin{equation}
+ M_{nn}=\tfrac14(N_++N_--2U),\quad
+ M_{ss}=\tfrac14(N_++N_-+2U),\quad
+ M_{ns}=\tfrac14(N_+-N_-).
+ \label{eq:invert}
+\end{equation}
+We call equality of $h,N_\pm,U$ throughout the rectangle a \emph{strong match}. A match of $h$ and $N_\pm$ alone suffices for the clock and beam comparisons. Both tests prescribe more than a finite list of arrival and distance readings.
+
+\section{What an expanding reference must satisfy}
+
+\begin{theorem}\label{th:rigid}
+A strong match to a strictly future trapped rectangle requires $\dot H=k/a^2$ on its time interval. The reference spacetime has constant sectional curvature there. If the condition fails anywhere, every strong match has $R_T=HR$ everywhere on the rectangle.
+\end{theorem}
+
+\begin{proof}
+In the reference frame
+\[
+ M^0_{nn}=\ddot a/a,\qquad M^0_{ns}=0,\qquad
+ M^0_{ss}=-(H^2+k/a^2).
+\]
+Introduce $W=aR_T-\dot a R$ and $P=R/a$. The $nn$, $ns$ and $ss$ components of $M=M^0$ give, respectively,
+\begin{equation}
+ W_T=0,\qquad W_X=0,\qquad P_{XX}+kP=HW.
+ \label{eq:exact}
+\end{equation}
+For example, $a^2 M_{ss}R=R_{XX}-a\dot a R_T$. Since $P_T=W/a^2$, time differentiation of the last equation gives $W(\dot H-k/a^2)=0$. Trapping forces $W<-aHR<0$. The two FLRW sectional curvatures $\ddot a/a$ and $H^2+k/a^2$ then coincide, and their common value has zero derivative. If the condition fails, the constant $W$ vanishes.
+\end{proof}
+
+This exact obstruction also follows from known symmetry identities. By the calculation of He, Petersen and Wylie \cite[Lemma 3.1]{hpw}, $R_0\nabla R-R\nabla R_0$ is Killing for $h$. The local identity works in either signature. Its time component is $-S_k W$. Substitution into the radial Killing equations of Aldrovandi, Cuzinatto and Medeiros \cite[eqs.~(5), (6), (12), (15)--(16)]{aldro} gives the same obstruction, using their radial coordinate $S_k(X)$ wherever regular. Our use of \eqref{eq:exact} below is quantitative. It permits a sharp width calculation and an integral inequality that tolerates imperfect agreement.
+
+For example, a spatially flat expanding reference with strictly decreasing $H$ fails the exact test on every interval. Any strong match has $R_T=HR$, so the two expansions sum to $4H>0$. No choice of the matter stress in the candidate can make both negative.
+
+\newpage
+\section{A sharp width for the stronger experiment}
+
+Take $k=0$, $a=e^{HT}$ and constant $H>0$. Let $a_f=a(T_f)$. Write $D_f=a_f L$ for the length of the radial segment on the final common clock slice. It differs from the angular diameter distance $D$ of a signal.
+
+\begin{theorem}\label{th:width}
+A closed comoving rectangle admits a strong match in which all marked symmetry spheres are strictly future trapped if and only if
+\[
+                       D_f<2/H .
+\]
+Every such rectangle admits examples inside an asymptotically flat black hole satisfying the dominant energy condition. The examples can have angular sectional curvature unequal to that of the reference throughout the experiment.
+\end{theorem}
+
+\begin{proof}[Proof of the local statement]
+The time equation $P_T=W/a^2$ with $W<0$ constant gives $P=-W/(2Ha^2)+F(X)$. The spatial equation $F''=HW$ then gives the complete family by completing the square,
+\begin{equation}
+ HR=A/a+a(B-Ax^2),\qquad x=H(X-X_c),\quad A=-W/2>0,
+ \label{eq:family}
+\end{equation}
+with real constants $B,X_c$. Conversely, direct substitution gives $M=-H^2 h$ for every positive radius of this form. Put $Z=a|x|$. Since
+\[
+ \frac{aHR}{A}=1-Z^2+\frac{Ba^2}{A},\qquad
+ \frac{a}{A}\left(R_T+\frac{|R_X|}{a}\right)=
+      \frac{Ba^2}{A}-(1-Z)^2 ,
+\]
+positivity and trapping are jointly equivalent to
+\begin{equation}
+                 Z^2-1< Ba^2/A < (1-Z)^2 .
+ \label{eq:ineq}
+\end{equation}
+The lower bound is strictly below the upper bound only for $Z<1$. At $T_f$, both endpoints must lie within $1/(a_f H)$ of the same $X_c$, proving necessity. Equality fails even if only the two endpoints at the final time are tested for trapping within this solution family.
+
+Conversely take $X_c$ at the midpoint. If $D_f<2/H$, then $Z\le Z_{\max}=HD_f/2<1$ on the entire rectangle. Set $B=0$ to satisfy \eqref{eq:ineq}. More generally, prescribe any $C\in[0,1]$, put $B=C/(4A)$, and choose $A$ large enough that
+\[
+                  \frac{\sqrt C\,a_f}{2A}<1-Z_{\max}.
+\]
+Then \eqref{eq:ineq} holds everywhere. The next section gives the global completion.
+\end{proof}
+
+\take{In ordinary units the supremum of the final width is $2c/H$. The bound leaves the duration unrestricted if the starting width can be chosen small enough. It concerns a region on a common time slice. A single receiver samples a past light cone.}
+
+\newpage
+\section{Placing the rectangle inside a black hole}
+
+\subsection{Coordinates on the whole rectangle}
+
+Equation \eqref{eq:family} has the first integral
+\begin{equation}
+  |\nabla R|_h^2+H^2 R^2=C=4AB,\qquad
+  f(R)=|\nabla R|_h^2=C-H^2R^2.
+ \label{eq:integral}
+\end{equation}
+This is the usual integral for $\nabla^2 R=-H^2Rh$ \cite[Lemma 3.1 and \S4]{bg}. Its derivative vanishes by that Hessian equation. Evaluating at $x=0$ gives $4AB$. Strict trapping makes $f<0$.
+
+To show that one static-form chart accommodates the whole experiment, take $0\le C\le1$. On the trapped branch, for every fixed $R>\sqrt C/H$ and every $x\in\mathbb R$ the unique solution with $R_T<0$ is
+\[
+ a=\frac{2A}{HR+\sqrt{H^2R^2-C+4A^2x^2}}.
+\]
+Indeed this root has $R_T=-\sqrt{H^2R^2-C+4A^2x^2}$, hence $R_T<-|R_X|/a$. The branch has global coordinates $(R,X)$ on a product of two intervals. With $p=R_T$ and $q_x=R_X/a$, define
+\[
+ dt=\frac{q_x\,dT+ap\,dX}{f}.
+\]
+The one-form is closed since $\Box_h R=-2H^2R=f'(R)$, and the domain is simply connected. At fixed $R$ one has $dt/dX=-a/p>0$, so the resulting $(t,R)$ coordinates are injective. Substitution gives
+\begin{equation}
+                 h=-f\,dt^2+dR^2/f.
+ \label{eq:static}
+\end{equation}
+Here $t$ is spacelike. For $0<C<1$ the local lapse also follows from the de Sitter global monopole metric \cite[eq.~(8)]{mello} with the solid-angle factor squared equal to $C$, after changing to areal radius and rescaling time.
+
+\subsection{A common exterior construction}
+
+For any lapse in \eqref{eq:static} put $q=1-f-Rf'$ and $m=R(1-f)/2$. With zero explicit cosmological constant, Einstein's equation yields
+\begin{equation}
+ q=2m',\qquad 8\pi\rho=q/R^2,\qquad
+ p_r=-\rho,\qquad 8\pi p_\perp=-q'/(2R).
+ \label{eq:energy}
+\end{equation}
+The radial block of the stress tensor equals $-\rho h$. These eigenvalue statements hold also when $R$ is timelike. The dominant energy condition reduces to $2q\ge |Rq'|$. For \eqref{eq:integral}, $q=1-C+3H^2R^2$ satisfies it. We include the effective vacuum term in this stress throughout.
+
+\newpage
+\begin{proof}[Completion of Theorem~\ref{th:width}]
+Choose $R_b$ larger than every sampled radius. There $f<0$, $q>1$ and $\sigma=Rq'/q$ lies in $[0,2]$. Choose a short interval starting at $R_b$. On that interval prescribe the logarithmic slope of the continued $q$ to be
+\[
+   (1-\chi)\frac{6H^2 R^2}{1-C+3H^2R^2}-2\chi ,
+\]
+where the smooth step $\chi$ increases from zero to one and is flat at both ends. Integrate from $q(R_b)$. This preserves $|Rq'|\le 2q$. Taking the transition short enough keeps $q>1$ throughout, since $q(R)\ge q(R_b)(R_b/R)^2$. Thereafter continue with slope $-2$.
+
+Integrate $(Rf)'=1-q$ using the interior value at $R_b$. The function $Rf$ starts negative, decreases and then increases to infinity, since on the tail $q$ decreases through one to zero. There is precisely one additional positive root $R_h$, simple. The mass has a finite limit because $q=O(R^{-2})$. The end is asymptotically flat with a positive finite mass and a non-vacuum tail.
+
+Use the ingoing extension $h=-f\,dv^2+2\,dv\,dR$, locally $dv=dt+dR/f$. The future orientation agrees with decreasing $R$ in the trapped patch. Every future causal curve with $dv>0$ obeys $dR/dv\le f/2$ and a future curve with $dv=0$ points inward. Thus no signal from the patch crosses $R_h$ outwards. Outgoing radial light rays from $R>R_h$ escape to the chosen infinity. This identifies the future event horizon relative to that end.
+\end{proof}
+
+For $C=0$ there is no positive inner zero and the centre is singular. For $C>0$ the inner zero is at $\sqrt C/H$. No stability of an inner horizon is assumed. De Sitter centres and transitions are established constructions \cite{dymnikova,conboy}. Conboy and Lake discuss failure of dominant energy near an exact Schwarzschild match. The exterior here allows $q$ to decay over an infinite tail.
+
+\subsection{A measurement missing from the radial data}
+
+The mixed sectional curvatures follow from the warped product identity $R_{aI bJ}=-M_{ab}\delta_{IJ}$ in an orthonormal angular frame. Indeed the radial change of the angular metric gives $\Gamma^I_{aJ}=(\partial_a\log R)\delta^I_J$ and $\Gamma^a_{IJ}=-R\nabla^a R\,\Omega_{IJ}$ in product coordinates. These also give the angular sectional curvature
+\[
+       K_{\rm ang}=\frac{1-|\nabla R|_h^2}{R^2}
+                   =H^2+\frac{1-C}{R^2}.
+\]
+For a radial velocity $u$, the transverse acceleration in each angular direction per unit separation is $M(u,u)$. The radial acceleration only involves the sectional curvature of $h$. Therefore every radial freely falling observer measures the reference tidal accelerations, even when $K_{\rm ang}$ differs.
+
+\newpage
+Boost a radial observer $u$ in one angular direction $e_1$, giving $u'=\gamma(u+ve_1)$ with $\gamma=(1-v^2)^{-1/2}$. The stretching acceleration per unit length in the remaining angular direction $e_2$ is
+\[
+ -\mathrm{Riem}(u',e_2,u',e_2)
+   =\gamma^2(H^2-v^2 K_{\rm ang})
+   =H^2-\gamma^2v^2(1-C)/R^2.
+\]
+For $C<1$ a sideways motion can therefore reveal the difference. For $C=1$ the full local curvature tensor is that of de Sitter space. A local isometry need not identify the two independently marked families of spheres, and the initial relative velocities of neighbouring angular clocks may differ. De Sitter itself admits trapped surfaces \cite{ellis}. A local experiment cannot determine the entire future extension.
+
+\section{A tolerance test at fixed radial metric}
+
+The wave and optical data need only be close to their reference values for a practical ambiguity. Differentiating a measured discrepancy could amplify noise. A weak form of \eqref{eq:exact} avoids differentiating the error in the final bound.
+
+\begin{proposition}\label{prop:bound}
+Keep $h$ fixed as in \eqref{eq:metric}. For a strictly future trapped rectangle suppose
+$|M_{ij}-M^0_{ij}|\le\epsilon$ in the $(n,s)$ frame. This follows, for instance, from absolute errors at most $\epsilon$ in each of $N_+,N_-,U$ by \eqref{eq:invert}. With $\Delta T=T_f-T_i$, $H_i=H(T_i)$ and $H_f=H(T_f)$ one has
+\begin{align}
+ \left|\int_{T_i}^{T_f}(\dot H-k/a^2)\,dT\right|
+ &\le\epsilon\left(\frac1{H_i}+\frac1{H_f}+\Delta T+
+             \frac2L\int_{T_i}^{T_f}\frac{dT}{aH}\right)
+       +2\epsilon^2\int_{T_i}^{T_f}\frac{dT}{H^2} .
+ \label{eq:bound}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Set $E_{ij}=R(M_{ij}-M^0_{ij})$. In place of \eqref{eq:exact} we have
+\[
+ W_T=aE_{nn},\quad W_X=a^2 E_{ns},\quad
+ P_{XX}+kP=HW+aE_{ss}.
+\]
+Differentiate the last equation with respect to $T$ and substitute $P_T=W/a^2$. Division by $W$ and the product rule give
+\[
+ \dot H-\frac{k}{a^2}
+ =\partial_X\!\left(\frac{E_{ns}}{W}\right)
+  -\partial_T\!\left(\frac{aE_{ss}}{W}\right)
+  +a^2\frac{E_{ns}^2-E_{ss}E_{nn}}{W^2}
+  -Ha\frac{E_{nn}}{W}.
+\]
+Integrate over the rectangle with measure $dX\,dT$ and divide by $L$. Since $|W|>aHR$, the two spatial boundary values contribute at most $(2\epsilon/L)\int dT/(aH)$ and the temporal ones at most $\epsilon(1/H_i+1/H_f)$. The remaining terms give \eqref{eq:bound}.
+\end{proof}
+
+\newpage
+For $k=0$ the left side of \eqref{eq:bound} is $|H_f-H_i|$. For example, use dimensionless variables $a=T$ on $1\le T\le2$ with $L=1$. Then $H=1/T$ and
+\[
+                     \tfrac12\le 6\epsilon+\tfrac{14}{3}\epsilon^2 .
+\]
+Even $\epsilon=0.07$ is too small to accommodate a trapped match. Any subrectangle gives a necessary test, useful if the integral on the left cancels. This is a uniform coefficient bound. It gives neither an optimal tolerance nor a way to obtain these coefficients from a finite set of noisy clock readings.
+
+\section{Without the wave term, any finite width works}
+
+It is instructive to remove just one of the three scalar coefficients. The following construction keeps both optical directions and illustrates the cost in curvature and lifetime.
+
+\begin{theorem}\label{th:clock}
+Fix $H>0$ in flat de Sitter slicing. Every compact radial comoving rectangle admits a match of $h$ and $N_\pm$ entirely inside a black hole with a smooth asymptotically flat exterior satisfying the dominant energy condition. Every direct radial clock exchange and direct infinitesimal angular diameter distance contained in the rectangle agrees. The spacetime can depend on the rectangle.
+\end{theorem}
+
+\begin{proof}
+Choose $0<\alpha<d$ with $\alpha^2+d^2<1$ and set $b=d/H$. For $0<R\le b$ use the static form \eqref{eq:static} with
+\begin{equation}
+             f=\alpha^2-H^2(b-R)^2,\qquad
+             R_h=b-\alpha/H .
+ \label{eq:weak}
+\end{equation}
+The constant, linear and quadratic terms in $1-f$ belong to the multi-component Kiselev family \cite[\S4]{boonserm}. We apply the energy test to their sum. With $z=HR$ and $J=1-\alpha^2+d^2$, equation \eqref{eq:energy} gives
+\begin{align*}
+ q&=J-4dz+3z^2,\\
+ 2q-zq_z&=2J-4dz\ \ge 2(1-\alpha^2-d^2),\\
+ 2q+zq_z&=2J-12dz+12z^2\ \ge 2(1-\alpha^2)-d^2 .
+\end{align*}
+Thus $2q>|Rq'|$ on this interval. At $b$ one has $q=1-\alpha^2<1$. Blend the analytic logarithmic slope smoothly to $-2$ just beyond $b$ as in the preceding completion, keeping its magnitude at most two. A transition width $\delta$ small enough that $(1-\alpha^2)(1+\delta/b)^2<1$ ensures $q<1$ there and on the tail. Now $(Rf)'=1-q>0$ for $R>b$. Since $f(b)=\alpha^2>0$, there is no further zero and the mass tends to a finite limit. The same ingoing causal argument identifies $R_h$ as a future event horizon. The centre is singular.
+
+\newpage
+On the patch use ingoing coordinates $(v,R)$, and put $y=Y e^{HT}$. The transformation
+\begin{equation}
+ R=b-\alpha y,\qquad
+ v=\frac{T-H^{-1}\log(1+Hy)}{\alpha}
+ \label{eq:change}
+\end{equation}
+gives $-f\,dv^2+2\,dv\,dR=-dT^2+e^{2HT}dY^2$ directly, including at $Hy=1$. The interior is $1<Hy<d/\alpha$. Translate the comoving labels by setting $Y=X+\xi$ with $H(X_-+\xi)e^{HT_i}>1$. Fix $d=1/2$ and take $\alpha$ small enough that $H(X_++\xi)e^{HT_f}<d/\alpha$. The entire rectangle is strictly trapped. Translation preserves the radial metric.
+
+For a warped metric with \eqref{eq:static}, radial null geodesics have affine $R$ by conservation of Killing energy and the null condition \cite{jacobson}. Thus $N_\pm=0$, as in de Sitter. In particular every direct radial pencil has $D$ equal to the affine distance from the vertex in unit-frequency normalisation. Direct timings and frequency ratios agree by equality of $h$.
+\end{proof}
+
+\subsection{Clocks, beams and duration}
+
+For labels $X_e>X_o$, emission at $T_e$ and reception at $u$, integrating the radial null equation and differentiating with respect to arrival time gives
+\[
+ e^{-HT_e}=e^{-Hu}+H(X_e-X_o),\qquad
+ w=\frac{dT_e}{du}=e^{H(T_e-u)} .
+\]
+Along the ray the frequency is proportional to $e^{-HT}$ by conservation of radial momentum for $h$. Unit received frequency therefore gives
+\[
+                    D=\int_{T_e}^u e^{H(T-u)}\,dT=(1-w)/H .
+\]
+The same formula uses the absolute label difference in the opposite direction. The construction copies all feasible exchanges, including reflections, with no inference that signals can escape the black hole.
+
+Each constant-$Y$ clock takes $H^{-1}\log(d/\alpha)$ from horizon to singularity. Indeed $Hy$ increases from $1$ to $d/\alpha$. Even an arbitrary timelike path inside \eqref{eq:weak} has $d\tau_{\rm proper}\le -dR/\sqrt{-f}$, which gives at most $H^{-1}\operatorname{arcosh}(d/\alpha)$ by integration. Making $\alpha$ small can accommodate a long \emph{finite} experiment. Every particular clock still runs out of time in that interior.
+
+\subsection{The missing coefficient}
+
+For \eqref{eq:weak}, $\Box_hR=f'=2H^2(b-R)$. The spherical wave coefficient and the transverse geodesic acceleration per unit separation on the specified clocks are
+\[
+ U=\frac{2\alpha H^2 y}{b-\alpha y}>0,\qquad
+ \frac{R_{TT}}R=-\frac{\alpha H^2y}{b-\alpha y}<0 .
+\]
+In the expanding reference the corresponding values are $-2H^2$ and $H^2$. Both optical contractions can vanish while the Hessian trace differs. Indeed \eqref{eq:invert} identifies the trace as precisely the information required to recover the missing components in this example.
+
+\newpage
+\section{A separate experiment with a static receiver}
+
+Theorems \ref{th:width} and \ref{th:clock} assume that the radial metric is supplied. When could observations constrain it? For comparison take a static receiver outside the hole. The following argument uses a continuum of emitters and the null convergence condition. Redshift drift and distance have been studied as reconstruction data for spherically symmetric cosmologies \cite{uzan}. Our receiver looks along one direction in a static patch.
+
+Use $h=-F(x)dt^2+dx^2/F(x)$ on $0\le x<x_m$ with $F(0)=1$, $F>0$ and smooth positive radius $r(x)$. Here $x$ increases from the receiver towards the emitters. For light with unit frequency at the receiver, $x$ is affine distance. Assume $D(0)=0$, $D'(0)=1$ and no caustic. Radial null convergence gives $D''=(r''/r)D\le0$ by the radial Jacobi equation, since the radial null Ricci contraction equals $-2r''/r$.
+
+\begin{proposition}\label{prop:static}
+Suppose that, at every $0<x<x_m$, the signal from a receding geodesic emitter has redshift $z>0$ and drift $dz/du$ in reception proper time $u$, satisfying
+\[
+            dz/du=Hz,\qquad HD=z/(1+z)
+\]
+for a common constant $H>0$. If $z\to\infty$ as $x\to x_m$, then $x_m=1/H$, $D=x$, $F=1-H^2x^2$ and $r=b_0+s_0 x$ for constants $b_0,s_0$. Every sampled emitter has specific energy one.
+\end{proposition}
+
+\begin{proof}
+Use emitter proper time $\tau$, energy $E=F\,dt/d\tau$ and $v=dx/d\tau=\sqrt{E^2-F}>0$. Reception time is emission coordinate time plus $\int_0^x ds/F(s)$. Hence
+\[
+ w=\frac{d\tau}{du}=\frac1{1+z}=E-v,\qquad
+ \frac1{1+z}\frac{dz}{du}=-\frac{dw}{d\tau}=-F'/2.
+\]
+This derivative follows the same emitter. Different emitters can have different energies.
+
+Write $y=HD=1-w$. The two prescribed laws imply $F'=-2H^2D$. Concavity gives $D'\le1$ and makes the following deficit nonnegative and non-decreasing,
+\[
+      Q=1-F-y^2=2H^2\int_0^x D(t)(1-D'(t))\,dt .
+\]
+But $0\le Q\le1-y^2\to0$ at the far endpoint. Thus $D'=1$ throughout. It follows that $x_m=1/H$, $F=1-H^2x^2$ and $r''=0$. Finally $F=2Ew-w^2$ forces $E=1$.
+\end{proof}
+
+For the resulting $F$, a positive radius at the static receiver precludes an exact match of $U$ to the de Sitter value all the way to the horizon. In fact for \emph{any} $r>0$ extending smoothly to $1/H$, $U=(Fr')'/r$ gives
+\[
+   [F(xr'-r)]'=xr(U+2H^2),\qquad
+   \int_0^{1/H} xr(U+2H^2)\,dx=r(0)>0.
+\]
+This receiver lies on a finite-area sphere. At a regular de Sitter centre $r(0)=0$. The strong trapped laboratory in Theorem \ref{th:width} contains no such static receiver. The two tests have different domains and different boundary data.
+
+\newpage
+\section{Reproducible example and scope}
+
+Return to the first pulse. Its arrival time is $0.916290732\ldots$ and its angular diameter distance is $0.6$. The following radii refer to the entire marked spheres of the emitter at emission and the receiver at reception. These are different events on different clocks.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Geometry & Radius function, $a=e^T$ & Emission & Reception\\
+\midrule
+Expanding reference & $aX$ & $1.8$ & $3.0$\\
+Clock and beam match & $1/2-aX/32$ & $0.44375$ & $0.40625$\\
+Strong match & $1/a-a(X-1.5)^2$ & $0.91$ & $0.175$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last row has $A=1$, $B=C=0$ and $Z_{\max}=0.75$. It realises the interior of the shaded region in the opening diagram on the sampled rectangle. Its angular curvature exceeds the reference by $1/R^2$, while every radial observer measures the reference tidal accelerations. Along the pulse $R$ is affine. The same measured $D$ in each row is compatible with very different changes of $R$.
+
+\subsection{Independent checks}
+
+The accompanying scripts use Python with SciPy and SymPy. From the research note directory \texttt{explorations/horizon-information}, run
+\begin{verbatim}
+python radial_check.py
+python equivalence_check.py
+\end{verbatim}
+The first integrates timelike and null geodesics in ingoing coordinates, locates their intersections and evaluates frequency by scalar product. It obtains the pulse readings above for $\alpha=1/32,1/128,1/1024$ to absolute error below $10^{-9}$. It integrates a second Jacobi solution for the distance. The second script checks the Hessian, error identity, first integral, energy formulae and width conditions for $C=0,1/2,1$ including points close to the width limit. The global existence and necessity statements rely on the analytic arguments.
+
+\subsection{What remains open}
+
+The examples answer a restricted identifiability question. The matter is specified by the Einstein tensor and satisfies the dominant energy condition. No fixed dynamical action, stable collapse or evaporation history follows. The width theorem is an exact restriction for one family of data. It gives no upper bound on the expansion rate of the Universe.
+
+Even at exact agreement of $U$, the original scalar field $\phi$ in \eqref{eq:wave} can carry information about $\nabla\log R$ through its amplitude. An experiment that specifies source and detector operations must use the same physical calibration in each geometry. Assuming identical initial data for $\psi$ may silently change the preparation of $\phi$. A useful next question is which detector records can identify the signs of the two expansions with finite sampling and uncertain amplitude. A second question is how \eqref{eq:bound} changes when clocks only bound the radial metric itself.
+
+\newpage
+\begin{thebibliography}{10}
+\small
+\setlength{\itemsep}{3pt}
+\bibitem{serbenta} J. Serbenta and M. Korzy\'nski, \emph{Bilocal geodesic operators in static spherically-symmetric spacetimes}, \arx{2111.02880}.
+\bibitem{dafermos} M. Dafermos, \emph{Stability and instability of the Cauchy horizon for the spherically symmetric Einstein--Maxwell--scalar field equations}, \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v158-n3-p03.pdf}{Annals of Mathematics \textbf{158} (2003), 875--928}.
+\bibitem{hpw} C. He, P. Petersen and W. Wylie, \emph{Warped product rigidity}, \arx{1110.2455}.
+\bibitem{aldro} R. Aldrovandi, R. R. Cuzinatto and L. G. Medeiros, \emph{Primeval symmetries}, \arx{gr-qc/0509003}.
+\bibitem{bg} M. Bertola and D. Gouthier, \emph{Rigidification of pseudo-Riemannian manifolds by an elliptic equation}, \arx{math/0204335}.
+\bibitem{mello} E. R. Bezerra de Mello, \emph{Vacuum polarization by a scalar field in de Sitter spacetime in the presence of global monopole}, \arx{0905.1615}.
+\bibitem{dymnikova} I. Dymnikova, \emph{Spherically symmetric space-time with the regular de Sitter center}, \arx{gr-qc/0304110}.
+\bibitem{conboy} S. Conboy and K. Lake, \emph{Smooth transitions from Schwarzschild vacuum to de Sitter space}, \arx{gr-qc/0504036}.
+\bibitem{ellis} G. F. R. Ellis, \emph{Closed trapped surfaces in cosmology}, \arx{gr-qc/0304039}.
+\bibitem{boonserm} P. Boonserm, T. Ngampitipan, A. Simpson and M. Visser, \emph{Decomposition of total stress-energy for the generalised Kiselev black hole}, \arx{1910.08008}.
+\bibitem{jacobson} T. Jacobson, \emph{When is $g_{tt}g_{rr}=-1$?}, \arx{0707.3222}.
+\bibitem{uzan} J.-P. Uzan, C. Clarkson and G. F. R. Ellis, \emph{Time drift of cosmological redshifts as a test of the Copernican principle}, \arx{0801.0068}.
+\end{thebibliography}
