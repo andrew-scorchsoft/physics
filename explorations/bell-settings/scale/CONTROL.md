@@ -9,11 +9,11 @@ $$
  \liminf I/n\ge\max\{1-2\delta,\ t(1-(t+3)\delta)/2\},\qquad
  \liminf b/n\ge t(1-(t+2)\delta).
 $$
-Rearrange the bounds on any subsequence of bounded cost per pair. The logarithmic terms divided by $n$ go to zero there. A shared seed from which the settings are produced independently conditional on the seed has entropy at least $I$ by data processing. The columns cannot be added.
+Rearrange the bounds on any subsequence of bounded cost per pair. The logarithmic terms divided by $n$ go to zero there. A shared seed from which the settings are produced independently conditional on the seed has entropy at least $I$ by data processing. The columns cannot be added. At 90% we use the stronger width bound from D45, since each marginal entropy is at least the mutual information plus the evidence.
 
 | Target fraction of one bit per pair | Shared bits per pair, at least | Fixed-width bits per pair on each side, at least | Even $t$ for shared, width |
 |---:|---:|---:|---:|
-| 90% | 0.8 | 1.6 | D45, 4 |
+| 90% | 0.8 | 1.7 | D45, D45 |
 | 95% | 1.8 | 4 | 8, 8 |
 | 99% | 11.76 | 24 | 48, 50 |
 | 99.9% | 124.251 | 249 | 498, 500 |
