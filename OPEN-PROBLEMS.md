@@ -193,7 +193,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
 | [D46 · Can a horizon change state before shear reveals its area?](DIRECTIONS.md#d46) 🌱 Ours | Not linked to one yet |
 | [D50 · Can short Bell questions extract nearly one bit per pair?](DIRECTIONS.md#d50) 🌱 Ours | Not linked to one yet |
-| [D51 · Can a typical detector still be right when the variance diverges?](DIRECTIONS.md#d51) 🌱 Ours | Not linked to one yet |
 | [D52 · Where is the centre of the mean-square transition?](DIRECTIONS.md#d52) 🌱 Ours | Not linked to one yet |
 | [D54 · Does the typical detector fail at the mean-square critical constant?](DIRECTIONS.md#d54) 🌱 Ours | Not linked to one yet |
 

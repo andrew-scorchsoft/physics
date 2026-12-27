@@ -16,7 +16,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D52 · Where is the centre of the mean-square transition?](#d52)
 
 ## All candidates
 
@@ -67,9 +66,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
-| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Active | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
-| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Next | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
-| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Idea | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
+| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Active | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Active | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 
 ## How scoring works
 
@@ -788,7 +787,7 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?
 
@@ -804,7 +803,7 @@ For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading conv
 <a id="d52"></a>
 ### D52 · Where is the centre of the mean-square transition?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
 
@@ -819,7 +818,7 @@ With the D49 pulses and D equal to the full window time span, let x₀(T) be the
 <a id="d54"></a>
 ### D54 · Does the typical detector fail at the mean-square critical constant?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?
 

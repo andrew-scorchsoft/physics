@@ -840,7 +840,7 @@ searched = "27 December 2026. See bell-settings/PRIOR.md."
 [[direction]]
 id = "D51"
 title = "Can a typical detector still be right when the variance diverges?"
-status = "active"
+status = "done"
 question = "For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?"
 why = "First priority after D49. A few very large readings can dominate a variance. The answer decides whether the mean-square threshold is too pessimistic for a detector on one spacetime."
 first = "At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events."
@@ -856,7 +856,7 @@ verdict = "Worth writing with D49. AI review only. D52 is next, followed by D54 
 [[direction]]
 id = "D52"
 title = "Where is the centre of the mean-square transition?"
-status = "next"
+status = "active"
 question = "With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?"
 why = "First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test."
 first = "Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends."
@@ -870,7 +870,7 @@ searched = "27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresho
 [[direction]]
 id = "D54"
 title = "Does the typical detector fail at the mean-square critical constant?"
-status = "idea"
+status = "active"
 question = "In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?"
 why = "The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime."
 first = "Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each."
