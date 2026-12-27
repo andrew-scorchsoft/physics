@@ -1,0 +1,24 @@
+DIM=1 T=16 cut=12.6 seeds=20000 points~119 sec/seed 0.0000 window misses 0
+DIM=1 T=32 cut=15.9 seeds=20000 points~470 sec/seed 0.0001 window misses 0
+DIM=1 T=64 cut=20 seeds=20000 points~1688 sec/seed 0.0005 window misses 0
+DIM=1 T=128 cut=25.2 seeds=20000 points~5830 sec/seed 0.0016 window misses 0
+DIM=1 T=256 cut=31.7 seeds=16000 points~19240 sec/seed 0.0056 window misses 0
+DIM=2 T=16 cut=7.6 seeds=20000 points~846 sec/seed 0.0006 window misses 0
+DIM=2 T=32 cut=9 seeds=20000 points~5068 sec/seed 0.0030 window misses 0
+DIM=2 T=64 cut=10.6 seeds=10000 points~26767 sec/seed 0.0202 window misses 0
+DIM=3 T=8 cut=5.4 seeds=20000 points~499 sec/seed 0.0008 window misses 0
+DIM=3 T=16 cut=6.2 seeds=10000 points~4895 sec/seed 0.0087 window misses 0
+DIM=1 T=512 cut=40 seeds=8000 points~64842 sec/seed 0.0142 window misses 0
+DIM=2 T=128 cut=12.5 seeds=4000 points~135831 sec/seed 0.0931 window misses 0
+DIM=3 T=32 cut=7 seeds=4000 points~41403 sec/seed 0.1044 window misses 0
+DIM=1 T=1024 cut=50.4 seeds=3000 points~208785 sec/seed 0.0437 window misses 0
+DIM=2 T=256 cut=14.8 seeds=1000 points~672703 sec/seed 0.4814 window misses 0
+DIM=3 T=64 cut=8 seeds=700 points~325366 sec/seed 0.9076 window misses 0
+DIM=1 T=2048 cut=63.5 seeds=1500 points~671554 sec/seed 0.1575 window misses 0
+DIM=3 T=128 cut=9.1 seeds=150 points~2400543 sec/seed 9.4424 window misses 0
+DIM=2 T=512 cut=17.4 seeds=220 points~3245866 sec/seed 3.0201 window misses 0
+DIM=1 T=4096 cut=80 seeds=500 points~2147702 sec/seed 0.5532 window misses 0
+DIM=1 T=8192 cut=100.8 seeds=160 points~6873206 sec/seed 1.9726 window misses 0
+DIM=2 T=1024 cut=20.6 seeds=40 points~15591018 sec/seed 21.3432 window misses 0
+DIM=3 T=128 cut=9.1 seeds=80 points~2399402 sec/seed 9.3202 window misses 0
+finished

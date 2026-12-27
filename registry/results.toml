@@ -984,6 +984,119 @@ why = "Arrange many successive bends and rule out jumps across them. Control eve
 weak = "The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review."
 
 [[result]]
+id = "R107"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "Close to the high-temperature limit, the equations used to count a supersymmetric black hole's states have exactly one relevant solution near the origin, for every gauge group of any fixed size."
+why = "The solutions sit next to a lattice. A counting fact about Lie algebras leaves one that isn't on a mirror line, and those on mirror lines contribute nothing."
+weak = "How close you must be to the limit depends on the size of the group. It doesn't show that this solution dominates the count. The three-dimensional version was known."
+
+[[result]]
+id = "R108"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "The bound assumed in 2612.35637 holds for large groups at every coupling outside a fixed set of isolated points, given by small explicit determinants. The set is empty for the maximally supersymmetric theory with orthogonal and symplectic groups and for Laufer's theory, but not for every theory in the class."
+why = "At large size the matrix turns into a small block for each frequency, and the bound fails only where a block is singular."
+weak = "The example where it fails is probably a free theory at low energies, and the paper's leading result survives there. We have no interacting example with a known gravity twin."
+
+[[result]]
+id = "R109"
+exploration = "explorations/dominoes/k02"
+status = "proved"
+checked = "again"
+claim = "For general gauge groups, that solution's contribution to a supersymmetric black hole's count has no correction growing like N log N or N. What's left is given by an exact formula and stays bounded as N grows."
+why = "One piece cancels through a known product of sines. The other cancels through the equation that the solution itself obeys."
+weak = "It covers small coupling, or large N wherever R108's bound holds. The cancellation was already known for chains of equal SU(N) groups (2007.12604). The leading entropy doesn't change."
+
+[[result]]
+id = "R110"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "blind"
+claim = "Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength."
+why = "For each frequency the total is minus the square of one number. The paper's own last appendix agrees, but the formula in its main text doesn't match it."
+weak = "It covers the paper's own model, not the spinning particle's full motion. We read the arXiv versions, not the journal's pages. The rate at a single moment can still change sign."
+
+[[result]]
+id = "R111"
+exploration = "explorations/dominoes/k01"
+status = "proved"
+checked = "again"
+claim = "With the same strength of background waves at every frequency, the blur a fixed loop suffers from gravitational waves doesn't change if the loop is run more slowly. A warm bath of gravitons gives the same total blur to every observer."
+why = "Both follow from a published general formula: one by rescaling time, the other because every piece of it looks the same to all observers."
+weak = "The paths must be fixed in advance and the waves weak. The first needs averaged wave phases, and the second an ordinary thermal bath. The effect is far too small to measure."
+
+[[result]]
+id = "R112"
+exploration = "explorations/dominoes/k10"
+status = "proved"
+checked = "again"
+claim = "In a two-dimensional toy universe that ends in a crunch, putting in the exact spread of energy levels can't stop an observer's two-point function growing without limit, for paths that wind round one loop."
+why = "The levels only change how likely each size of universe is, and that weight can't be negative. The growth happens at any fixed size, so nothing cancels it."
+weak = "It extends the published leading-order formula and needs a heavy enough observer and equal starting and ending states. Paths that thread through handles in other ways aren't covered, so it doesn't settle the full theory."
+
+[[result]]
+id = "R113"
+exploration = "explorations/dominoes/k08"
+status = "proved"
+checked = "again"
+claim = "We know exactly when three-group members of a conjectured family of holographic entropy rules are true, in two cases: every superbalanced member, and every balanced (α,1;β) member with the purifier in B."
+why = "Where they're true, they are sums of rules already proved. Where they're false, a simple star-shaped network breaks them."
+weak = "None gives a new independent rule. We first said a 2020 theorem already implied that for most of them, but 2611.21726 has refuted that theorem. Balanced members with no group of one, and most with four or more groups, are still undecided."
+
+[[result]]
+id = "R114"
+exploration = "explorations/dominoes/k08"
+status = "proved"
+checked = "blind"
+claim = "The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise."
+why = "A star-shaped network with one region of weight 3 gives 31 on the side that should be larger, against 33. At t = 0 the rule is a sum of three known ones."
+weak = "It's one small member with four groups. An earlier search missed the counterexample because it only tried weights up to 2."
+
+[[result]]
+id = "R115"
+exploration = "explorations/dominoes/k06"
+status = "proved"
+checked = "blind"
+claim = "On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick."
+why = "The slowest rate at which such a region stops inflating can't exceed a simple limit set only by the distance from the bottom of the dip to the top of the next hump. Steep-sided dips reach that limit."
+weak = "It uses the usual simplified equation for quantum kicks, which may fail for very rare paths. It isn't proved once the field's momentum is included. The limit was already published for one shape of dip."
+
+[[result]]
+id = "R116"
+exploration = "explorations/dominoes/k06"
+status = "numerical"
+claim = "Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30."
+why = "Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum."
+weak = "It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known."
+
+[[result]]
+id = "R137"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled."
+why = "Four large exact simulations agree, and the method matched brute force on every point tested. With three dimensions, anything from about 0.15 to 0.22 fits."
+weak = "The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program."
+
+[[result]]
+id = "R138"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran."
+why = "Intervals of up to 280 million points' worth, and a referee's separate code, give the same widths. The ends are more pointed than an ellipsoid's."
+weak = "The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached."
+
+[[result]]
+id = "R139"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one."
+why = "Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes."
+weak = "The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way."
+
+[[result]]
 id = "R125"
 paper = "G16"
 status = "conditional"

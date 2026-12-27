@@ -1,0 +1,40 @@
+\newpage
+\section{What the construction still needs}\label{next}
+The first derivatives tend to zero, yet the law can have sharp changes in slope over small field intervals. In the smooth step $q=q_h x^k$ near $x=1$ and $\partial_\phi=(2\sqrt k)^{-1}\partial_{\log x}$. Hence
+\[
+ K_{\phi\phi}(\psi)=
+ \frac{q_h}{4kh}\big[(1+\varepsilon)k^2-2\varepsilon(k+1)^2\big]\longrightarrow-\infty
+ \qquad(k\downarrow0).
+\]
+The strict inequalities in~\eqref{protect} preserve unbounded curvature at the matched horizons in the final analytic law. Since $Z=1/K$ and $K$ is bounded above and away from zero, $Z_{\phi\phi}$ is unbounded as well.
+
+\take{\textbf{Next question.}\quad Suppose both $U_{\phi\phi}$ and $Z_{\phi\phi}$ are bounded too. Can the list still be infinite? For the present polynomial, taking $\varepsilon=O(k)$ to bound the horizon curvature would lose the dominance of $\varepsilon x_*^2$ over $k$ at the pivot. This identifies a failure of this proof. A fixed small pivot and a longer transition in the scalar slope are worth testing. Such a proof would also have to control second derivatives on both joins and collars.}
+
+\subsection{Relation to earlier work}
+Mohsenvand~\cite[Sections XXII--XXV]{moh} gives a neutral countable family at one mass with positive limiting area and radial growth. Promsiri et al.~\cite{pr} study charged planar scalarisation with bounded reciprocal coupling. The simultaneous mass and chemical potential constraints and the single action for the entire list matter here.
+
+Infinite-field neutral flows have precedents~\cite{knp}. Goldstein et al.~\cite{gold} consider a running scalar with finite limiting transverse size at an extremal horizon. Blázquez-Salcedo et al.~\cite{critical} find a limiting electrovacuum exterior in a scalarised branch with a double zero. In Section~\ref{limit} each state has the same charge and the limiting horizon is simple. The scalar runs out to infinity while its variation on every fixed exterior interval away from the boundary tends to zero.
+
+\subsection{Checks and limitations}
+The accompanying SymPy script tests local identities and reuses the Gravity 15--17 algebra checks. Separate AI-assisted readings examined the joins, mode estimates, matching and no-return argument. These checks do not construct the limiting law numerically or verify the existence proof mechanically. The prior-work record gives the search scope. We found no earlier result combining these restrictions. Priority and the analytical dependencies remain open to specialist scrutiny.
+
+The perturbation argument of Gravity 17 still applies. For this even example, adding any positive multiple of $1-\exp(-\phi^4)$ to $U$ restores finiteness within the full homogeneous test. Bounded first derivatives permit multiplicity but give no guarantee of its persistence.
+
+\newpage
+\section*{References}
+\begingroup
+\renewcommand{\refname}{}
+\vspace*{-6mm}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{8pt}
+\bibitem{g14} A. Ward, \repo{papers/gravity/gravity-14}{\emph{What noise hides about a horizon}}, Gravity 14, research draft (2026). Sections 3--5 give compactness and analytic matching.
+\bibitem{g15} A. Ward, \repo{papers/gravity/gravity-15}{\emph{Infinitely many horizon areas}}, Gravity 15, research draft (2026). Sections 2--11 give the reconstruction, endpoint charts, analytic correction and susceptibility.
+\bibitem{g16} A. Ward, \repo{papers/gravity/gravity-16}{\emph{Mode stability at every wavelength}}, Gravity 16, research draft (2026). Sections 2--9 give the master variables, mode assumptions and endpoint terms. See also the \repo{explorations/stable-shear/jrr}{Gravity 12 field-equation supplement}.
+\bibitem{g17} A. Ward, \repo{papers/gravity/gravity-17}{\emph{Infinitely many areas with a bounded potential}}, Gravity 17, research draft (2026). Sections 3--8 give the finite-limit construction. Sections 9--11 treat escape and perturbations.
+\bibitem{moh} M. Mohsenvand, \emph{Gravitational Camera: A Thought Experiment}, \arx{2612.01537v2}. Sections XXII--XXV, especially (186) and (188)--(190).
+\bibitem{pr} C. Promsiri, T. Tangphati, E. Hirunsirisawat and S. Ponglertsakul, \emph{Scalarization of planar anti de Sitter charged black holes in Einstein-Maxwell-Scalar theory}, \arx{2302.04654}. Equations (23), (32) and Section III.
+\bibitem{knp} E. Kiritsis, F. Nitti and L. Silva Pimenta, \emph{Exotic RG Flows from Holography}, \arx{1611.05493}. Section 4.1.1.
+\bibitem{gold} K. Goldstein, S. Kachru, S. Prakash and S. P. Trivedi, \emph{Holography of Charged Dilaton Black Holes}, \arx{0911.3586}. Sections 2.2--2.2.1.
+\bibitem{critical} J. L. Blázquez-Salcedo, S. Kahlen and J. Kunz, \emph{Critical solutions of scalarized black holes}, \arx{2011.01326}. Section 3 and Figure 2.
+\end{thebibliography}
+\endgroup

@@ -869,6 +869,7 @@ score_note = "First calculation: solve wall profiles and seeded bubbles in a two
 
 [[problem]]
 id = "Q0629"
+status = "done"
 title = "Can inflation make many black holes without going on forever somewhere?"
 question = "A flat spot in inflation's energy curve can produce black holes for dark matter. It may also make parts of space inflate without end, so that ordinary predictions lose their meaning. Can a flat spot give many black holes and avoid this?"
 quote = "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question"
@@ -878,14 +879,15 @@ year = 2025
 cites = 13
 settled_by = "A scan of the shape of the flat spot with the published test for endless inflation, giving an example or a proof that the two always come together."
 also = []
-state = "open"
-state_note = "2512.04986 and 2606.30087 study black holes and relics from flat spots. We found no scan with the endless-inflation test and no proof that the two always come together."
+state = "partly"
+state_note = "Our answer, checked only by AI: yes if the energy curve always slopes downhill, no if it has a real dip. It rests on a simplified equation for quantum noise, which may not hold for very rare paths."
 looked = "2026-12-26"
 context = "If eternal inflation is a problem, this sets limits on model building"
-latest = ["2512.04986", "2606.30087", "2602.08338"]
+latest = ["2507.15522", "2612.03968"]
 scores = [2, 4.5, 4, 2, 4.5, 4, 3]
 scorers = 6
 score_note = "Scan the flat-spot shape, solve the stochastic inflation test, and compute black hole numbers. Cheap and decisive for a class."
+outcome = "Answered by us on the source's own test (R115 and R116). A published curve that always slopes downhill makes many black holes and passes easily. A real dip always fails, unless it's narrower than about two-thirds of a quantum kick. Better noise for rare paths is what's missing. [Full account](../../dominoes/k06/REPORT.md)"
 
 [[problem]]
 id = "Q0630"

@@ -1,0 +1,180 @@
+
+==== 1+1:  T n | L/T err | sd(L) err | skew err | kurt err
+  16  4000 | 1.19664 0.00197 | 1.9916 0.0232 | +0.331 0.045 | +0.359 0.117
+  32  4000 | 1.27284 0.00124 | 2.5044 0.0295 | +0.308 0.041 | +0.187 0.101
+  64  4000 | 1.32440 0.00079 | 3.1813 0.0346 | +0.250 0.042 | +0.027 0.110
+ 128  4000 | 1.35608 0.00049 | 3.9911 0.0467 | +0.221 0.047 | +0.209 0.116
+ 256  4000 | 1.37656 0.00032 | 5.1434 0.0568 | +0.251 0.040 | +0.055 0.078
+ 512  4000 | 1.39063 0.00020 | 6.3234 0.0711 | +0.231 0.033 | -0.018 0.060
+4096   250 | 1.40795 0.00019 | 12.5456 0.5984 | +0.154 0.157 | +0.252 0.288
+widths: | mean r mid | mean r all | rms total (levels) | rms centre | rms inner | mean|dev| inner | pts/level
+  16 1.5007(0.0129) | 1.2277(0.0084) | 1.8157(0.0142) | 1.6017(0.0155) | 0.8551(0.0144) | 0.4527(0.0095) | 1.8708(0.0141)
+  32 2.3283(0.0201) | 1.8702(0.0130) | 2.8413(0.0223) | 2.6166(0.0234) | 1.1075(0.0200) | 0.5504(0.0124) | 1.8871(0.0139)
+  64 3.6417(0.0354) | 2.8951(0.0229) | 4.4704(0.0399) | 4.1695(0.0416) | 1.6122(0.0311) | 0.7696(0.0178) | 1.9500(0.0128)
+ 128 5.8215(0.0533) | 4.5523(0.0327) | 7.1586(0.0608) | 6.8046(0.0618) | 2.2234(0.0529) | 0.9651(0.0249) | 1.9521(0.0123)
+ 256 9.0945(0.0946) | 7.1272(0.0593) | 11.2659(0.1073) | 10.8304(0.1103) | 3.1019(0.0888) | 1.2325(0.0375) | 1.9664(0.0119)
+ 512 14.3572(0.1382) | 11.1097(0.0847) | 17.7127(0.1531) | 17.1959(0.1553) | 4.2472(0.1471) | 1.5524(0.0551) | 1.9672(0.0108)
+4096 57.4137(2.2111) | 44.7676(1.3927) | 70.5625(2.4506) | 69.3441(2.5196) | 13.0548(1.9256) | 3.9138(0.7246) | 2.0156(0.0375)
+local exponents
+ 16- 32 0.634(0.018) | 0.607(0.014) | 0.646(0.016) | 0.708(0.019) | 0.373(0.036) | 0.282(0.044) | 0.013(0.015) || beta 0.331(0.024)
+ 32- 64 0.645(0.019) | 0.630(0.015) | 0.654(0.017) | 0.672(0.019) | 0.542(0.038) | 0.484(0.047) | 0.047(0.014) || beta 0.345(0.023)
+ 64-128 0.677(0.019) | 0.653(0.015) | 0.679(0.018) | 0.707(0.019) | 0.464(0.044) | 0.327(0.050) | 0.002(0.013) || beta 0.327(0.024)
+128-256 0.644(0.020) | 0.647(0.016) | 0.654(0.018) | 0.671(0.020) | 0.480(0.054) | 0.353(0.058) | 0.011(0.013) || beta 0.366(0.023)
+256-512 0.659(0.020) | 0.640(0.016) | 0.653(0.019) | 0.667(0.020) | 0.453(0.065) | 0.333(0.067) | 0.001(0.012) || beta 0.298(0.023)
+512-4096 0.667(0.019) | 0.670(0.015) | 0.665(0.017) | 0.671(0.018) | 0.540(0.073) | 0.445(0.091) | 0.012(0.009) || beta 0.329(0.024)
+limit fit T>=16:  v=1.4130(0.0002) chi2=40.0/5  v=1.4140(0.0002) chi2=4.3/4
+limit fit T>=32:  v=1.4132(0.0002) chi2=19.5/4  v=1.4140(0.0003) chi2=4.3/3
+limit fit T>=64:  v=1.4134(0.0002) chi2=13.2/3  v=1.4141(0.0003) chi2=3.4/2
+limit fit T>=128:  v=1.4137(0.0002) chi2=3.6/2  v=1.4139(0.0003) chi2=2.6/1
+limit fit T>=256:  v=1.4139(0.0002) chi2=1.0/1
+profile p from <r^2> ~ [s(1-s)]^(2p), and centre only; bins with .05<s<.95 / .1<s<.9 ; edge exponent from s<.15
+  16  total 0.738 centre 0.768 | total 0.738 centre 0.768 | edge nan
+  32  total 0.701 centre 0.741 | total 0.701 centre 0.741 | edge nan
+  64  total 0.679 centre 0.710 | total 0.670 centre 0.697 | edge 0.577
+ 128  total 0.666 centre 0.684 | total 0.662 centre 0.679 | edge 0.621
+ 256  total 0.636 centre 0.650 | total 0.620 centre 0.631 | edge 0.626
+ 512  total 0.635 centre 0.647 | total 0.629 centre 0.640 | edge 0.614
+4096  total 0.604 centre 0.608 | total 0.591 centre 0.592 | edge 0.614
+
+==== 2+1:  T n | L/T err | sd(L) err | skew err | kurt err
+   8  4000 | 1.07475 0.00198 | 1.0042 0.0119 | +0.270 0.051 | +0.239 0.186
+  16  4000 | 1.21095 0.00117 | 1.1878 0.0132 | +0.257 0.041 | +0.115 0.080
+  32  4000 | 1.29821 0.00072 | 1.4482 0.0171 | +0.283 0.049 | +0.219 0.134
+  64  1500 | 1.35326 0.00071 | 1.7617 0.0344 | +0.373 0.063 | +0.286 0.157
+ 128   500 | 1.38770 0.00070 | 2.0015 0.0666 | +0.339 0.121 | +0.222 0.275
+ 256   400 | 1.40866 0.00046 | 2.3804 0.0917 | +0.564 0.137 | +0.549 0.350
+widths: | mean r mid | mean r all | rms total (levels) | rms centre | rms inner | mean|dev| inner | pts/level
+   8 1.1994(0.0065) | 1.0390(0.0046) | 1.3053(0.0063) | 1.0435(0.0077) | 0.7842(0.0074) | 0.5439(0.0076) | 2.8837(0.0324)
+  16 1.7945(0.0105) | 1.5090(0.0069) | 1.9754(0.0107) | 1.6480(0.0127) | 1.0891(0.0111) | 0.7350(0.0109) | 3.1382(0.0385)
+  32 2.6586(0.0157) | 2.1867(0.0101) | 2.9508(0.0163) | 2.5641(0.0185) | 1.4603(0.0172) | 0.9463(0.0150) | 3.3037(0.0391)
+  64 3.9360(0.0380) | 3.1939(0.0241) | 4.3803(0.0396) | 3.8482(0.0430) | 2.0924(0.0430) | 1.3045(0.0353) | 3.5213(0.0700)
+ 128 6.2662(0.1139) | 4.9843(0.0731) | 6.9736(0.1185) | 6.3300(0.1252) | 2.9261(0.1027) | 1.7402(0.0792) | 3.6375(0.1079)
+ 256 9.4513(0.1832) | 7.4259(0.1104) | 10.5337(0.1943) | 9.7428(0.2090) | 4.0046(0.1812) | 2.2279(0.1305) | 3.7269(0.1292)
+local exponents
+  8- 16 0.581(0.011) | 0.538(0.009) | 0.598(0.010) | 0.659(0.015) | 0.474(0.020) | 0.434(0.029) | 0.122(0.024) || beta 0.242(0.024)
+ 16- 32 0.567(0.012) | 0.535(0.009) | 0.579(0.011) | 0.638(0.015) | 0.423(0.022) | 0.365(0.031) | 0.074(0.025) || beta 0.286(0.024)
+ 32- 64 0.566(0.016) | 0.547(0.013) | 0.570(0.015) | 0.586(0.019) | 0.519(0.034) | 0.463(0.045) | 0.092(0.033) || beta 0.283(0.033)
+ 64-128 0.671(0.030) | 0.642(0.024) | 0.671(0.028) | 0.718(0.033) | 0.484(0.059) | 0.416(0.076) | 0.047(0.052) || beta 0.184(0.056)
+128-256 0.593(0.038) | 0.575(0.030) | 0.595(0.036) | 0.622(0.042) | 0.453(0.083) | 0.356(0.107) | 0.035(0.066) || beta 0.250(0.075)
+limit fit T>=8:  v=1.4332(0.0004) chi2=143.0/4  v=1.4413(0.0008) chi2=0.0/3
+limit fit T>=16:  v=1.4353(0.0005) chi2=38.3/3  v=1.4413(0.0011) chi2=0.0/2
+limit fit T>=32:  v=1.4369(0.0006) chi2=6.0/2  v=1.4412(0.0018) chi2=0.0/1
+limit fit T>=64:  v=1.4383(0.0008) chi2=0.2/1
+profile p from <r^2> ~ [s(1-s)]^(2p), and centre only; bins with .05<s<.95 / .1<s<.9 ; edge exponent from s<.15
+   8  total 0.710 centre 0.929 | total 0.710 centre 0.929 | edge nan
+  16  total 0.638 centre 0.703 | total 0.638 centre 0.703 | edge nan
+  32  total 0.616 centre 0.666 | total 0.616 centre 0.666 | edge nan
+  64  total 0.594 centre 0.630 | total 0.587 centre 0.619 | edge 0.520
+ 128  total 0.611 centre 0.638 | total 0.609 centre 0.628 | edge 0.554
+ 256  total 0.591 centre 0.618 | total 0.585 centre 0.613 | edge 0.554
+
+==== 3+1:  T n | L/T err | sd(L) err | skew err | kurt err
+   8  4000 | 1.03022 0.00146 | 0.7391 0.0091 | +0.307 0.041 | +0.293 0.105
+  16  3000 | 1.17327 0.00098 | 0.8563 0.0116 | +0.400 0.041 | +0.205 0.096
+  32   500 | 1.26275 0.00138 | 0.9867 0.0336 | +0.475 0.162 | +0.489 0.666
+widths: | mean r mid | mean r all | rms total (levels) | rms centre | rms inner | mean|dev| inner | pts/level
+   8 1.3081(0.0048) | 1.1589(0.0037) | 1.3772(0.0045) | 1.0227(0.0065) | 0.9224(0.0065) | 0.7096(0.0076) | 4.4729(0.0619)
+  16 1.8866(0.0086) | 1.6166(0.0057) | 2.0058(0.0085) | 1.5620(0.0115) | 1.2584(0.0108) | 0.9460(0.0122) | 5.1887(0.0888)
+  32 2.7199(0.0312) | 2.2731(0.0209) | 2.9170(0.0317) | 2.3624(0.0420) | 1.7112(0.0379) | 1.2561(0.0411) | 5.6356(0.2330)
+local exponents
+  8- 16 0.528(0.008) | 0.480(0.007) | 0.542(0.008) | 0.611(0.014) | 0.448(0.016) | 0.415(0.024) | 0.214(0.032) || beta 0.212(0.026)
+ 16- 32 0.528(0.018) | 0.492(0.014) | 0.540(0.017) | 0.597(0.028) | 0.443(0.034) | 0.409(0.051) | 0.119(0.065) || beta 0.205(0.053)
+profile p from <r^2> ~ [s(1-s)]^(2p), and centre only; bins with .05<s<.95 / .1<s<.9 ; edge exponent from s<.15
+   8  total 0.258 centre 0.706 | total 0.258 centre 0.706 | edge nan
+  16  total 0.565 centre 0.628 | total 0.565 centre 0.628 | edge nan
+  32  total 0.565 centre 0.610 | total 0.565 centre 0.610 | edge nan
+
+1+1 T=  16 n=4000: rms 0.855(0.014)  mean of per-sprinkling rms 0.569  mean|dev| 0.453(0.009)  median 0.327(0.009) | share of the variance from the widest 5%: 0.41
+1+1 T=  32 n=4000: rms 1.107(0.019)  mean of per-sprinkling rms 0.723  mean|dev| 0.550(0.011)  median 0.389(0.008) | share of the variance from the widest 5%: 0.47  local exponents 0.37(0.03) 0.28(0.04) 0.25(0.05)
+1+1 T=  64 n=4000: rms 1.612(0.034)  mean of per-sprinkling rms 1.014  mean|dev| 0.770(0.019)  median 0.491(0.010) | share of the variance from the widest 5%: 0.51  local exponents 0.54(0.04) 0.48(0.05) 0.34(0.04)
+1+1 T= 128 n=4000: rms 2.223(0.053)  mean of per-sprinkling rms 1.313  mean|dev| 0.965(0.026)  median 0.603(0.012) | share of the variance from the widest 5%: 0.60  local exponents 0.46(0.05) 0.33(0.05) 0.30(0.04)
+1+1 T= 256 n=4000: rms 3.102(0.088)  mean of per-sprinkling rms 1.703  mean|dev| 1.232(0.039)  median 0.714(0.014) | share of the variance from the widest 5%: 0.67  local exponents 0.48(0.05) 0.35(0.06) 0.24(0.04)
+1+1 T= 512 n=4000: rms 4.247(0.127)  mean of per-sprinkling rms 2.198  mean|dev| 1.552(0.050)  median 0.886(0.015) | share of the variance from the widest 5%: 0.74  local exponents 0.45(0.06) 0.33(0.06) 0.31(0.04)
+1+1 T=4096 n=250: rms 13.055(1.643)  mean of per-sprinkling rms 5.835  mean|dev| 3.914(0.634)  median 1.956(0.148) | share of the variance from the widest 5%: 0.84  local exponents 0.54(0.06) 0.44(0.08) 0.38(0.04)
+2+1 T=   8 n=4000: rms 0.784(0.007)  mean of per-sprinkling rms 0.611  mean|dev| 0.544(0.007)  median 0.554(0.017) | share of the variance from the widest 5%: 0.21
+2+1 T=  16 n=4000: rms 1.089(0.012)  mean of per-sprinkling rms 0.846  mean|dev| 0.735(0.011)  median 0.682(0.022) | share of the variance from the widest 5%: 0.23  local exponents 0.47(0.02) 0.43(0.03) 0.30(0.06)
+2+1 T=  32 n=4000: rms 1.460(0.016)  mean of per-sprinkling rms 1.116  mean|dev| 0.946(0.014)  median 0.810(0.024) | share of the variance from the widest 5%: 0.26  local exponents 0.42(0.02) 0.36(0.03) 0.25(0.06)
+2+1 T=  64 n=1500: rms 2.092(0.040)  mean of per-sprinkling rms 1.557  mean|dev| 1.304(0.033)  median 0.981(0.046) | share of the variance from the widest 5%: 0.29  local exponents 0.52(0.03) 0.46(0.04) 0.28(0.08)
+2+1 T= 128 n=500: rms 2.926(0.114)  mean of per-sprinkling rms 2.112  mean|dev| 1.740(0.089)  median 1.221(0.066) | share of the variance from the widest 5%: 0.33  local exponents 0.48(0.06) 0.42(0.08) 0.32(0.10)
+2+1 T= 256 n=400: rms 4.005(0.179)  mean of per-sprinkling rms 2.759  mean|dev| 2.228(0.130)  median 1.397(0.123) | share of the variance from the widest 5%: 0.35  local exponents 0.45(0.09) 0.36(0.11) 0.19(0.15)
+3+1 T=   8 n=4000: rms 0.922(0.007)  mean of per-sprinkling rms 0.771  mean|dev| 0.710(0.008)  median 0.829(0.013) | share of the variance from the widest 5%: 0.15
+3+1 T=  16 n=3000: rms 1.258(0.012)  mean of per-sprinkling rms 1.049  mean|dev| 0.946(0.014)  median 1.120(0.029) | share of the variance from the widest 5%: 0.16  local exponents 0.45(0.02) 0.41(0.03) 0.43(0.04)
+3+1 T=  32 n=500: rms 1.711(0.038)  mean of per-sprinkling rms 1.415  mean|dev| 1.256(0.042)  median 1.478(0.096) | share of the variance from the widest 5%: 0.17  local exponents 0.44(0.04) 0.41(0.05) 0.40(0.10)
+
+2+1 T=512, 14 sprinklings, tube: L/T 1.4209(13)
+cut DIM=2 T=128 cuts 12.5 0 points 135917 549074 seeds=60 L differs: 0 bundle differs: 0 mean r2 30.2700 30.2700 largest loss in bundle 6.97
+cut DIM=3 T=32 cuts 7 0 points 41558 137601 seeds=60 L differs: 0 bundle differs: 0 mean r2 6.2693 6.2693 largest loss in bundle 5.62
+
+th_2_256.shape by step number, rms, s > 0.031: p = 0.544(0.011) chi2 3, ellipsoid chi2 56 on 14
+th_2_256.shape by step number, rms, s > 0.125: p = 0.554(0.030) chi2 3, ellipsoid chi2 10 on 11
+th_2_256.shape by time, mean radius, s > 0.031: p = 0.576(0.010) chi2 5, ellipsoid chi2 181 on 14
+th_2_256.shape by time, mean radius, s > 0.125: p = 0.566(0.027) chi2 2, ellipsoid chi2 14 on 11
+th_2_256.shape by time, rms, s > 0.031: p = 0.582(0.009) chi2 4, ellipsoid chi2 232 on 14
+th_2_256.shape by time, rms, s > 0.125: p = 0.574(0.026) chi2 2, ellipsoid chi2 22 on 11
+th_3_32.shape by step number, rms, s > 0.031: p = 0.442(0.007) chi2 32, ellipsoid chi2 222 on 14
+th_3_32.shape by step number, rms, s > 0.125: p = 0.492(0.013) chi2 6, ellipsoid chi2 6 on 11
+th_3_32.shape by time, mean radius, s > 0.031: p = 0.584(0.005) chi2 8, ellipsoid chi2 694 on 14
+th_3_32.shape by time, mean radius, s > 0.125: p = 0.582(0.012) chi2 4, ellipsoid chi2 111 on 11
+th_3_32.shape by time, rms, s > 0.031: p = 0.596(0.005) chi2 15, ellipsoid chi2 1016 on 14
+th_3_32.shape by time, rms, s > 0.125: p = 0.588(0.010) chi2 4, ellipsoid chi2 151 on 11
+th_3_64.shape by step number, rms, s > 0.031: p = 0.472(0.015) chi2 4, ellipsoid chi2 18 on 14
+th_3_64.shape by step number, rms, s > 0.125: p = 0.480(0.028) chi2 1, ellipsoid chi2 2 on 11
+th_3_64.shape by time, mean radius, s > 0.031: p = 0.570(0.008) chi2 7, ellipsoid chi2 256 on 14
+th_3_64.shape by time, mean radius, s > 0.125: p = 0.536(0.022) chi2 3, ellipsoid chi2 8 on 11
+th_3_64.shape by time, rms, s > 0.031: p = 0.578(0.008) chi2 8, ellipsoid chi2 337 on 14
+th_3_64.shape by time, rms, s > 0.125: p = 0.542(0.025) chi2 3, ellipsoid chi2 10 on 11
+
+1+1 T = 32 | by step number (rms) smin .031 0.482, .125 0.506 | by time (mean radius) smin .031 0.730, .125 0.684
+1+1 T = 64 | by step number (rms) smin .031 0.524, .125 0.550 | by time (mean radius) smin .031 0.676, .125 0.658
+1+1 T = 128 | by step number (rms) smin .031 0.560, .125 0.570 | by time (mean radius) smin .031 0.650, .125 0.632
+1+1 T = 256 | by step number (rms) smin .031 0.578, .125 0.572 | by time (mean radius) smin .031 0.636, .125 0.608
+1+1 T = 512 | by step number (rms) smin .031 0.596, .125 0.602 | by time (mean radius) smin .031 0.630, .125 0.618
+1+1 T = 1024 | by step number (rms) smin .031 0.604, .125 0.598 | by time (mean radius) smin .031 0.626, .125 0.618
+1+1 T = 2048 | by step number (rms) smin .031 0.608, .125 0.600 | by time (mean radius) smin .031 0.620, .125 0.614
+1+1 T = 4096 | by step number (rms) smin .031 0.578, .125 0.530 | by time (mean radius) smin .031 0.582, .125 0.540
+1+1 T = 8192 | by step number (rms) smin .031 0.634, .125 0.660 | by time (mean radius) smin .031 0.628, .125 0.640
+2+1 T = 32 | by step number (rms) smin .031 0.442, .125 0.476 | by time (mean radius) smin .031 0.632, .125 0.600
+2+1 T = 64 | by step number (rms) smin .031 0.500, .125 0.524 | by time (mean radius) smin .031 0.602, .125 0.594
+2+1 T = 128 | by step number (rms) smin .031 0.528, .125 0.542 | by time (mean radius) smin .031 0.592, .125 0.580
+2+1 T = 256 | by step number (rms) smin .031 0.564, .125 0.584 | by time (mean radius) smin .031 0.598, .125 0.610
+2+1 T = 512 | by step number (rms) smin .031 0.554, .125 0.494 | by time (mean radius) smin .031 0.574, .125 0.524
+2+1 T = 1024 | by step number (rms) smin .031 0.530, .125 0.478 | by time (mean radius) smin .031 0.546, .125 0.486
+3+1 T = 32 | by step number (rms) smin .031 0.432, .125 0.472 | by time (mean radius) smin .031 0.574, .125 0.546
+3+1 T = 64 | by step number (rms) smin .031 0.470, .125 0.502 | by time (mean radius) smin .031 0.556, .125 0.548
+3+1 T = 128 | by step number (rms) smin .031 0.524, .125 0.526 | by time (mean radius) smin .031 0.560, .125 0.528
+
+corr between times
+[[ 1.    0.96  0.34  0.03 -0.02  0.33  0.76]
+ [ 0.96  1.    0.53  0.16  0.06  0.45  0.87]
+ [ 0.34  0.53  1.    0.62  0.51  0.4   0.58]
+ [ 0.03  0.16  0.62  1.    0.8   0.68  0.41]
+ [-0.02  0.06  0.51  0.8   1.    0.74  0.34]
+ [ 0.33  0.45  0.4   0.68  0.74  1.    0.75]
+ [ 0.76  0.87  0.58  0.41  0.34  0.75  1.  ]]
+16 per-seed power b 0.1711 +- 0.0015
+   beta 0.1500 const -0.085 chi2 38.86/5
+   beta 0.1583 const -0.047 chi2 31.88/5
+   beta 0.1667 const -0.013 chi2 26.34/5
+   beta 0.1750 const 0.018 chi2 22.42/5
+   beta 0.1845 const 0.050 chi2 19.86/5
+   beta 0.1950 const 0.082 chi2 19.48/5
+   beta 0.2050 const 0.109 chi2 21.58/5
+   beta 0.2200 const 0.145 chi2 29.35/5
+23 per-seed power b 0.1747 +- 0.0018
+   beta 0.1500 const -0.123 chi2 2.18/4
+   beta 0.1583 const -0.079 chi2 3.27/4
+   beta 0.1667 const -0.038 chi2 4.94/4
+   beta 0.1750 const -0.002 chi2 7.16/4
+   beta 0.1845 const 0.035 chi2 10.41/4
+   beta 0.1950 const 0.072 chi2 14.89/4
+   beta 0.2050 const 0.104 chi2 20.02/4
+   beta 0.2200 const 0.146 chi2 29.33/4
+32 per-seed power b 0.1711 +- 0.0023
+   beta 0.1500 const -0.111 chi2 0.38/3
+   beta 0.1583 const -0.064 chi2 0.11/3
+   beta 0.1667 const -0.021 chi2 0.01/3
+   beta 0.1750 const 0.017 chi2 0.09/3
+   beta 0.1845 const 0.056 chi2 0.40/3
+   beta 0.1950 const 0.096 chi2 1.00/3
+   beta 0.2050 const 0.129 chi2 1.84/3
+   beta 0.2200 const 0.174 chi2 3.58/3
