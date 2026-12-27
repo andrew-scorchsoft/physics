@@ -1898,6 +1898,7 @@ spark = "A single collective circuit works. The comparison with a Gaussian field
 closest = "Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts."
 searched = "27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality."
 
+[[direction]]
 id = "D113"
 title = "Is there a sharp limit on the charge that any edge field can demand?"
 status = "idea"

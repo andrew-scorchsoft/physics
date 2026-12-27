@@ -643,6 +643,7 @@ builds_on = ["F04"]
 ai = "OpenAI Codex with independent AI searches, derivations, numerical and mathematical checks"
 checks = "Independent proof of the exponent, separate reviews, finite traces by two methods and 48 circuit effects. The block section assumes Fang et al. Theorem 2.1. No specialist or proof assistant."
 
+[[paper]]
 id = "G32"
 title = "How much charge keeps a driven universe smooth?"
 date = "2026-12-27"

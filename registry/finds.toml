@@ -2249,6 +2249,7 @@ paper = "F05"
 paper_note = "The main fourth-root bounds do not depend on the recent transport preprint."
 notes = "explorations/bell-settings/counts/BLOCKS.md"
 
+[[find]]
 id = "N152"
 title = "The charge needed to keep space smooth misses the weak gravity value"
 size = "main"

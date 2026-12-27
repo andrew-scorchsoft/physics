@@ -20,6 +20,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
 | [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N152](#n152) | The charge needed to keep space smooth misses the weak gravity value | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
+| [N153](#n153) | Heavy particles run into an endless throat, up to the large black hole charge | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Useful to people in the field
 
@@ -176,6 +178,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
 | [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N162](#n162) | Independent measurements on small blocks cannot rescue a noisy counter | ✅ Proved | 🔎 Full search | In [F05](PAPERS.md#f05) |
+| [N154](#n154) | Two published families of charged stars end in endless throats | 🔢 Numerical | 🔎 Full search | In [G32](PAPERS.md#g32) |
 
 ## Papers worth writing next
 
@@ -2218,6 +2221,44 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** The main fourth-root bounds do not depend on the recent transport preprint.
 - **The full record:** [R290](RESULTS.md#r290)
 - **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="n152"></a>
+### N152 · The charge needed to keep space smooth misses the weak gravity value
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People who quote the match as evidence for the weak gravity conjecture. They'd have to explain a near miss, not an equality.
+- **Closest earlier work:** Crisford, Horowitz and Santos (1709.07880) found the match. Horowitz and Santos (1901.11096) see solutions turn back only when a dilaton is added.
+- **What we add:** We found no earlier example of a peak below the weak gravity charge in the original model, or above it for heavier particles.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/light/PRIOR-WORK.md, and explorations/charge-limit/PRIOR-WORK-NEW-POINTS.md.
+- **Paper:** Results 1 and 2.
+- **Who might want to know:** The authors of 1709.07880, 2008.02513 and 2401.07866. Nobody has been written to. The likely fault is in shared coordinates, and we haven't shown it on their own grids.
+- **The full record:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272)
+
+<a id="n153"></a>
+### N153 · Heavy particles run into an endless throat, up to the large black hole charge
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** People deciding which version of the weak gravity rule makes sense in a universe with an edge, and anyone solving for charged stars there.
+- **Closest earlier work:** The two charge conditions and their crossing are published (0901.1160, 1509.01647, 2503.05862). Stars that end in a throat are known in other models (1301.2452, 1309.2911, 2610.27246).
+- **What we add:** We found no earlier example of this range of charges for heavy particles, of what sets the throat's size, or of either under a localised edge field.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Result 3 and Section 4.
+- **The full record:** [R273](RESULTS.md#r273), [R274](RESULTS.md#r274)
+
+<a id="n154"></a>
+### N154 · Two published families of charged stars end in endless throats
+
+🔢 Numerical · 🔎 Full search · In [G32](PAPERS.md#g32)
+
+- **Who could use it:** Authors who map charged stars. It says where a curve goes after it seems to stop.
+- **Closest earlier work:** 2007.15017 has a branch with a finite largest mass in another model. 2209.07978 shows throat-like stars at a smaller charge.
+- **What we add:** We found no earlier explanation of these two curves.
+- **What we searched:** 27 December 2026. See explorations/charge-limit/PRIOR-WORK-FINAL.md.
+- **Paper:** Section 5.
+- **Who might want to know:** The authors of 1209.2378 and 2209.07978. Neither paper calls its curve a puzzle, so it isn't worth an email on its own.
+- **The full record:** [R275](RESULTS.md#r275), [R276](RESULTS.md#r276)
 
 ## What we left out, and why
 

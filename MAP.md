@@ -50,6 +50,7 @@ flowchart TD
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
     G31["G31<br/>Second expansion"]
+    G32["G32<br/>Charge that keeps space smooth"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -271,6 +272,10 @@ Red outline: failed. Dashed outline: superseded.
 | [R262](RESULTS.md#r262) Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | None | [D108](DIRECTIONS.md#d108) |
 | [R263](RESULTS.md#r263) For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | None | [D109](DIRECTIONS.md#d109) |
 | [R290](RESULTS.md#r290) If Bob measures independent disjoint blocks of at most k qubits, even retaining every answer, the full evidence is O(min(k²,k log n)/s²). A persistent gap at fixed positive fourth-root noise requires k at least order √n/log n. | None | [D120](DIRECTIONS.md#d120) |
+| [R270](RESULTS.md#r270) For the lightest particle tested (lowest energy 2) and an edge field fading as 1/r^8, the critical charge peaks at 0.982 of the weak gravity charge near strength 9.8 and falls to 0.960 by strength 12. | [C24](CLAIMS.md#c24) | None |
+| [R271](RESULTS.md#r271) For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | None | [D113](DIRECTIONS.md#d113) |
+| [R272](RESULTS.md#r272) The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | [C24](CLAIMS.md#c24) | [D113](DIRECTIONS.md#d113) |
+| [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
 
 ## The thread running through it
 

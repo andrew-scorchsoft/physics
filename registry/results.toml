@@ -2441,6 +2441,7 @@ claim = "At fixed s=c n^(1/4), the limiting upper bound on the best worst-settin
 why = "Match detector variance conditionally on the coherent direction and pay the simpler bound in the tail of the total spin distribution."
 weak = "Upper bound for each fixed positive c. Does not decide whether every signal disappears at a finite c."
 
+[[result]]
 id = "R270"
 paper = "G32"
 exploration = "explorations/charge-limit/light/README.md"
