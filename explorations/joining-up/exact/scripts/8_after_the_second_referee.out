@@ -1,0 +1,18 @@
+A. M = 2: 2 modes h, 2 modes g, species 2 has O and 4 excited states. Cut-off 7 quanta per mode, burst size n = 0.15
+   as we printed it, <aa> ~ e^{-iu}: least eigenvalue of 'do nothing' 0.60; responses [0. 0. 0. 0.]; vacuum glow per mode [0.03 0.03 0.03 0.03]
+      own mode with psi_ij there [0.03 0.03 0.03 0.03] (no extra heat); a mode the cell doesn't touch 0.0000 (its glow is switched off); between cells 0.0e+00
+   repaired,          <aa> ~ e^{+iu}: least eigenvalue of 'do nothing' 0.60; responses [0.0587 0.0587 0.0587 0.0587]; vacuum glow per mode [0.03 0.03 0.03 0.03]
+      own mode with psi_ij there [0.03 0.03 0.03 0.03] (no extra heat); a mode the cell doesn't touch 0.0000 (its glow is switched off); between cells 0.0e+00
+   formula: r = 0.0587, glow = 0.0300
+
+B. Two qubits start in |00>. The field jumps 0->1 with (a1+ + a2+), 0->2 with (a1+ - a2+), equal rates. Then species 1 turns if z = 2.
+   summed over the field: |shared version - separate version| = 8.881784197001252e-16 (so no shared loss of coherence in total)
+   field forgotten, before the turn: 0.0000;  after it: -0.5000  (least partial-transpose eigenvalue; -0.5 is a Bell state). Trace 1.0000
+
+C. Map from species 2 to species 1, species 1 starting in its vacuum, the field at rest. Test Y + (i/2)(J + X J X^T) >= 0.
+   watches the sum     : worst -0.1331, fails at 0.1% of 19507 random settings; legal check +5.5e-05
+   each kind on its own: worst +0.0001, fails at 0.0% of 19507 random settings; legal check +1.2e-04
+
+D. leaky bosons, kap = 0.5, c = 0.3: closed-form limit of N/T = 0.02622
+
+E. response at rest, no leak, T = 200, cell this far from the end: {0: 0.7898, 5: 1.1679, 10: 1.4178, 20: 1.5692, 40: 1.5784, 100: 1.5784}

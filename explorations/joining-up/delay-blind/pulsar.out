@@ -1,0 +1,33 @@
+A. self-drag formula, three ways (n=1 polytrope, G=M=R=1; lag d)
+   lag 0.01: force/(M d) = 1.6448   local formula 1.6449   ( GM/R^3 = 1, ratio pi^2/6 = 1.6449)
+   lag 0.1: force/(M d) = 1.6291   local formula 1.6449   ( GM/R^3 = 1, ratio pi^2/6 = 1.6449)
+   lag 0.5: force/(M d) = 1.3106   local formula 1.6449   ( GM/R^3 = 1, ratio pi^2/6 = 1.6449)
+   lag 1.0: force/(M d) = 0.7026   local formula 1.6449   ( GM/R^3 = 1, ratio pi^2/6 = 1.6449)
+   Monte Carlo over mass elements, lag .1: 1.6422 +- 0.0111
+B. two bodies integrated with lagged pulls (expansion to first order in T replaced by explicit lag v T)
+   m=0.5,0.5 T=1e-05 drag=(0,0) e=0: Pdot = 9.4159e-05, formula 9.4248e-05
+   m=0.7,0.3 T=1e-05 drag=(0,0) e=0: Pdot = 7.9106e-05, formula 7.9168e-05
+   m=0.5,0.5 T=0 drag=(1e-06,1e-06) e=0: Pdot = -1.8846e-05, formula -1.8850e-05
+   m=0.7,0.3 T=0 drag=(1e-06,3e-07) e=0: Pdot = -9.6123e-06, formula -9.6133e-06
+   m=0.7,0.3 T=0 drag=(1e-06,3e-07) e=0.3: Pdot = -9.6076e-06, formula -9.6133e-06
+C. what a delay does to neutron stars:  g = Gam/T
+   1.29 Msun, R=10 km: GM/R^3 = 1.71e+08 /s^2;  n=1 profile x1.645 = 2.82e+08
+   1.29 Msun, R=11.36 km: GM/R^3 = 1.17e+08 /s^2;  n=1 profile x1.645 = 1.92e+08
+   1.29 Msun, R=12 km: GM/R^3 = 9.91e+07 /s^2;  n=1 profile x1.645 = 1.63e+08
+   1.29 Msun, R=13 km: GM/R^3 = 7.79e+07 /s^2;  n=1 profile x1.645 = 1.28e+08
+   1.29 Msun, R=14 km: GM/R^3 = 6.24e+07 /s^2;  n=1 profile x1.645 = 1.03e+08
+   1.29 Msun, R=15 km: GM/R^3 = 5.07e+07 /s^2;  n=1 profile x1.645 = 8.34e+07
+D. limits on T.   Drag:  Pdot = -3 P (Gam1 m2 + Gam2 m1)/M  (any eccentricity)
+   J0737-3039A/B    drag allowed |dPdot| < 1.6e-16  -> Gam_eff < 6.1e-21 /s,  T < 9.8e-29 s   95%, eqs (47),(48) of 2112.06795
+   B1913+16         drag allowed |dPdot| < 1.2e-14  -> Gam_eff < 1.4e-19 /s,  T < 2.1e-27 s   2 sigma, 1606.02744: 0.9983(16)
+   J1713+0747       drag allowed |dPdot| < 2.7e-13  -> Gam_eff < 1.5e-20 /s,  T < 1.3e-27 s   2 sigma, 1802.09206: residual 0.03(15)e-12, pulsar only
+   J0437-4715       drag allowed |dPdot| < 7.8e-14  -> Gam_eff < 5.3e-20 /s,  T < 5.7e-27 s   2 sigma, 2407.07132 Shklovskii vs VLBI distance, pulsar only
+   mutual lag alone in J0737: Pdot=+6.69e-03 T -> T < 2.4e-14 s; ratio drag/lag = 2.5e+14
+E. ordinary bodies
+   Sun g = 6.0e-06 /s^2 (n=3 model, 15.3 x GM/R^3), Earth g ~ 1.8e-06, 0.6 Msun white dwarf g ~ 2.3e-01
+   Earth's year: a drift like Gdot/G ~ 1e-13/yr gives Gam < 3e-21 /s -> T < 2e-15 s
+   Sun pulled back at 370 km/s relative to planets: a = 2.2 T m/s^2
+F. at the least delays the glow allows
+   40 um: T=3.90e-21 s: neutron star Gam=2.4e-13/s, e-folding 1.3e+05 yr; J0737 Pdot = -6.4e-09 vs measured -1.2478e-12; ratio T_min/T_max = 4.0e+07
+   10 um: T=1.87e-20 s: neutron star Gam=1.2e-12/s, e-folding 2.7e+04 yr; J0737 Pdot = -3.1e-08 vs measured -1.2478e-12; ratio T_min/T_max = 1.9e+08
+   1 m: T=2.60e-26 s: neutron star Gam=1.6e-18/s, e-folding 2.0e+10 yr; J0737 Pdot = -4.3e-14 vs measured -1.2478e-12; ratio T_min/T_max = 2.7e+02

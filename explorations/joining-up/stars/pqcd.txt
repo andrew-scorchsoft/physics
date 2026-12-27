@@ -1,0 +1,6 @@
+xpsi s 1.0 x 0.333 chi2 4.22 centre of heaviest star: mu 1628 MeV n/n0 5.5 p 361 MeV/fm3 p/eps 0.333 | needs 1120 <= 3462 <= 5115, n<=4.05/fm3: True | second solver at 1.4: R 11.355 vs 11.355, Lambda 292.6 vs 292.6
+   layers beyond n0 (p MeV/fm3, eps, dp/deps): [(2.2, 153.0, 0.594), (2.8, 154.0, 0.797), (8.8, 400.0, 1.0), (27.8, 419.0, 1.0), (195.4, 586.0, 0.333)]
+brandes s 1.0 x 0.333 chi2 2.93 centre of heaviest star: mu 1631 MeV n/n0 5.3 p 347 MeV/fm3 p/eps 0.333 | needs 1070 <= 3476 <= 5101, n<=4.06/fm3: True | second solver at 1.4: R 11.634 vs 11.634, Lambda 324.8 vs 324.8
+   layers beyond n0 (p MeV/fm3, eps, dp/deps): [(2.2, 153.0, 1.0), (8.6, 283.0, 0.341), (11.3, 384.0, 0.947), (28.6, 403.0, 1.0), (187.0, 561.0, 0.333)]
+xpsi s 0.333 x None chi2 11.99 centre of heaviest star: mu 1496 MeV n/n0 5.8 p 287 MeV/fm3 p/eps 0.262 | needs 1398 <= 3536 <= 5628, n<=3.72/fm3: True | second solver at 1.4: R 11.964 vs 11.964, Lambda 498.7 vs 498.7
+   layers beyond n0 (p MeV/fm3, eps, dp/deps): [(2.2, 242.0, 0.333), (10.9, 268.0, 0.333), (68.6, 441.0, 0.333), (287.8, 1099.0, 0.333)]

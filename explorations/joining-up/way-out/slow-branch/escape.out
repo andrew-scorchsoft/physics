@@ -1,0 +1,19 @@
+c = 0.9, a = 1.5e-08 m, D = 1e+04 m, e = 1e-05: leading form is 0.10 m x Z(1), so no leading drag
+   largest |g| - 1 at 4e6 real momenta: 0.0e+00
+   in the tube, 2e6 points: least |1+a Zc q| = 1.000, largest |g| - 1 = -1.7e-10
+   Im g/k at speed 0.5, k = 1e-03/D: +5.8e-16 m (leading coefficient 0.10 m)
+   Im g/k at speed 0.5, k = 1e-06/D: +5.8e-16 m (leading coefficient 0.10 m)
+   Im g/k at speed 0.95, k = 1e-03/D: +1.3e-11 m (leading coefficient 0.10 m)
+   Im g/k at speed 0.95, k = 1e-06/D: +1.6e-14 m (leading coefficient 0.10 m)
+   Im g/k at speed 0.95, k = 1/mm: +4.1e-08 m: the drag is there, for small things
+   Newton at rest, 1-g(0,k) at 1/k = 10 cm, 1 mm, 52 um: ['1.2400e-05', '2.4997e-04', '4.6140e-03'] (1e-5 of it is a change of G)
+   glow over the measured sky, worst photon energy: 0.00 (must be < 1)
+Things faster than c, hidden drag at c = 0.99, 0.9999 (n = 8,8; a = 44 nm, the most that Newton allows).  Power = (2 G m^4/(pi E^2 v)) int k dk int_c^v dx x Im g/(1-x^2)
+   c = 0.99: proton 1e20 eV, 100 Mpc: at most 1e-46 of its energy
+   c = 0.99: LHC proton, 10 h: at most 3e-37 of its energy
+   c = 0.99: electron 1 TeV, 1 kpc: at most 5e-41 of its energy
+   c = 0.99: electron 100 MeV in a neutron star, 1e10 yr: at most 3e-23 of its energy
+   c = 0.9999: proton 1e20 eV, 100 Mpc: at most 1e-44 of its energy
+   c = 0.9999: LHC proton, 10 h: at most 2e-35 of its energy
+   c = 0.9999: electron 1 TeV, 1 kpc: at most 4e-39 of its energy
+   c = 0.9999: electron 100 MeV in a neutron star, 1e10 yr: at most 3e-22 of its energy

@@ -1,0 +1,12 @@
+random entanglement-breaking maps: max LHS/RHS = 0.0624 (must be <=1)
+coherent transfer (entangling) LHS, RHS = (np.float64(1.0), np.float64(0.0)) -> inequality fails, as it should
+
+violent family: click with prob p in vacuum and A in psi, effect |v><v|, v=(sqrt p, sqrt A);
+a click displaces mode g=h by +-alpha.  C=sqrt(pA)alpha^2 held at 0.1, A=0.1
+   p        <N>_vac    <N^2>-type p*alpha^4   <n>_psi      C^2/(<n>_vac(1+n_psi))
+   1e-01   1.000e-01   1.000e-01       1.000e-01           0.091
+   1e-03   1.000e-02   1.000e-01       1.000e+00           0.500
+   1e-05   1.000e-03   1.000e-01       1.000e+01           0.909
+   1e-07   1.000e-04   1.000e-01       1.000e+02           0.990
+   1e-09   1.000e-05   1.000e-01       1.000e+03           0.999
+   1e-11   1.000e-06   1.000e-01       1.000e+04           1.000

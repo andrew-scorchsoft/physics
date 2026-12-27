@@ -1,0 +1,11 @@
+c_s = 1-1e-02: least a = 1.0e-08 m, cap 4.4e-08 m
+c_s = 1-1e-03: least a = 1.8e-08 m, cap 4.4e-08 m
+c_s = 1-1e-04: least a = 3.0e-08 m, cap 4.4e-08 m
+c_s = 1-1e-05: least a = 5.1e-08 m, cap 4.4e-08 m
+c_s = 1-1e-06: least a = 9.5e-08 m, cap 4.4e-08 m
+Newton today, 4.5e-4 at 1 mm: a < 4.4e-08 m
+Newton 3e-5 at 1 mm: a < 2.9e-09 m
+Newton 2e-6 at 1 mm: a < 2.0e-10 m
+planets: 1/r^2 term r0 = 32a/pi turns an orbit by 2 pi r0/p; Einstein's is 2 pi (3GM/c^2)/p.  Ratio for the Sun 1e-10, for the Earth 3e-05, at the cap
+orbiting pairs: sound/gravitational waves ~ (8a/c_s)(2 Omega)/c_s^5; double pulsar 1.3e-4 needs c_s > 1.1e-03
+early universe: the pull is Einstein's only while H < c_s/(16 a); for c_s = 0.1, a = 0.65 nm that is H < 1.9 eV, temperature below about 4e+04 GeV

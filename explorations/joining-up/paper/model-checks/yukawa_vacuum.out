@@ -1,0 +1,26 @@
+1. Noise is never below the pull, whatever D0 is (D2 = 1/D0, the least allowed)
+   s=   4.5  min over D0 of N/|F| = 2.000000
+   s=    10  min over D0 of N/|F| = 2.000000
+   s=   100  min over D0 of N/|F| = 2.000000
+
+2. Pairs made per volume and time with 4.5 < s < 10, total boost up to rapidity Y (D0=D2=1)
+   Y=1  2.731
+   Y=2  39.09   x14.3
+   Y=4  2488   x63.7
+   Y=6  1.366e+05   x54.9
+   Y=8  7.458e+06   x54.6
+   It grows as exp(2Y): no finite total.
+
+3. The same by brute force in a boosted frame: count pairs in a momentum box |p1|,|p2| < L
+   L=  5  0.02215 +- 5e-05
+   L= 10  0.09959 +- 0.0005
+   L= 20  0.418 +- 0.006
+   L= 40  1.692 +- 0.05
+   It grows as L^2, as it must: exp(2Y) with L ~ exp(Y).
+
+4. A particle already there, at rest: total rate of being kicked, up to final momentum L
+   L=   10  356.7
+   L=  100  3.146e+04
+   L= 1000  3.142e+06
+   Each two-body scattering probability is finite and covariant, as the paper finds.
+   It's the sum over what else can happen that has no limit.

@@ -1,0 +1,18 @@
+CHECK 0. closed form of the default filter: |step - (1-5x)/(1-x)^5| = 5.551115123125783e-17
+  low-frequency expansion, g2-1 over (w tau)^2 (should be 10): (9.999895000500914+0.03999977599838944j) ; Im part over (w tau)^3: 39.99977599838944
+  largest |g2| on the real axis: 1.553 (m2=2), plain delay 1.000
+
+CHECK 1 (algebra, all frames at once). Forward tube: p = a + i b, b inside the forward cone.
+  least Re sqrt(p^2)/|sqrt(p^2)| = 1.7e-07 (>0: p^2 never on the cut)
+  least Re(1 - i w tau) = 1.000045 (>=1: no pole).  largest |h1| = 0.999901, |h2| = 0.999921
+
+CHECK 2 (independent, brute-force Fourier). Response in a frame moving at speed v to a point flash, 1+1 dims.
+  Kernel of g1(p^2) g2(w) / (p^2 + M^2) in (t', x'), summed on a contour w = u + i eta; share of |K| outside the light cone
+   v=0.00: largest |K| inside 1.26e-01, outside 3.5e-06; late/early growth inside |K e^(eta t)|: t=5:4.0e-01 t=10:6.3e-01 t=18:4.6e-01
+   v=0.60: largest |K| inside 1.05e-01, outside 3.7e-06; late/early growth inside |K e^(eta t)|: t=5:5.0e-01 t=10:6.8e-01 t=18:5.9e-01
+   v=0.95: largest |K| inside 3.18e-02, outside 4.2e-06; late/early growth inside |K e^(eta t)|: t=5:2.3e-01 t=10:5.0e-01 t=18:7.1e-01
+   control: a spatial Gaussian smear exp(-k^2) in place of g2 (not causal)
+   largest inside 2.28e-01, outside 1.8e-01
+
+CHECK 3. Positivity with the least noise: M = D = |F|/2.
+  least eigenvalue of [[M, F/2],[F*/2, D]] over |F|: -3.3e-16 (0 = just allowed)

@@ -1,0 +1,21 @@
+A. Two equal-mass fields that mix (a relativistic, unitary law). Per mode a beam splitter a1 -> cos a1 + sin a2.
+   Species 1 stays dark, response r = sin(theta). Then add classical noise: random shifts of a1 with <n> = n_c.
+   n_c/r^2   n(vac)    |Tr a L(|psi><O|)|^2   least eigenvalue of the partial transpose (qubit helper)
+    0.00   0.00000     0.15165              -7.58e-02
+    0.25   0.03791     0.15165              -5.28e-02
+    0.50   0.07582     0.15165              -3.28e-02
+    0.90   0.13648     0.15165              -5.87e-03
+    1.00   0.15165     0.15165              -1.06e-15
+    1.10   0.16681     0.15165              -1.51e-15
+    2.00   0.30329     0.15165              +7.69e-12
+   The inequality n(vac) >= r^2 fails exactly while a qubit can still get entangled. The full vacuum glow of a law that
+   just can't entangle is r^2 at every momentum, so mixing two fields by classical means would glow without limit.
+
+B. The pair law that needs the assumption: psi = one quantum (or pair) of species 2, turned into a pair of species 1
+   angle 0.100: response^2 0.0100, n_h(vac) 0.0e+00, bound 0.0e+00, least eig: QM order -2.8e-18, transposed -0.005
+   angle 0.500: response^2 0.2298, n_h(vac) 0.0e+00, bound 0.0e+00, least eig: QM order +0.0e+00, transposed -0.115
+   angle 1.571: response^2 1.0000, n_h(vac) 0.0e+00, bound 0.0e+00, least eig: QM order +0.0e+00, transposed -0.500
+
+C. The swap, without a helper: products stay products, but
+   response^2 = 1 and n(vac) = 0. With a qubit beside species 2 the output is a Bell pair, least eigenvalue -0.5:
+   [-0.5  0.5  0.5  0.5]

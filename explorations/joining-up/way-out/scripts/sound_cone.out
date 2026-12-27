@@ -1,0 +1,33 @@
+1. FORWARD TUBE.  a million random points, w = (r + i)*size, |Im k| < Im w
+   c_s = 0.5: least Re Z/|Z| = 2.5e-04 (never negative), largest |g| = 0.999824
+   c_s = 0.1: least Re Z/|Z| = 2.5e-04 (never negative), largest |g| = 0.999003
+
+2. SECOND METHOD.  1/(1+aZ) as a wave of speed c_s on a half-line: u_tt = c_s^2(u_yy - k^2 u), u - a u_y = S(t) at y = 0.  Local, so causal by construction.
+   w = 0.1, k = 1.0, a = 0.5, c_s = 0.5: simulated 0.6714+0.0000j, formula 0.6712+0.0000j   <- slower than c_s: no lag
+   w = 0.3, k = 1.0, a = 0.5, c_s = 0.5: simulated 0.7144-0.0000j, formula 0.7143+0.0000j   <- slower than c_s: no lag
+   w = 0.8, k = 1.0, a = 0.5, c_s = 0.5: simulated 0.7190+0.4495j, formula 0.7194+0.4493j
+   w = 0.9, k = 1.0, a = 2.0, c_s = 0.3: simulated 0.0301+0.1707j, formula 0.0303+0.1714j
+
+3. THE SMALLEST a THE SKY ALLOWS.  Newton's pull changes by about -(4 n a/pi)/r.  Limit 4.5e-4 at 1 mm on a 1/r^2 potential (hep-ph/0611223) means 4 n a/pi < 4.5e-7 m
+   softening     c_s     n    a (m)      delay for light n a/c_s   shift 4na/pi (m)   Newton at 52 um    at 1 mm
+   none        0.50     8  2.6e-09   1.4e-16 s   2.7e-08   -5.2e-04   -2.7e-05
+   none        0.50    12  1.9e-09   1.5e-16 s   2.9e-08   -5.7e-04   -2.9e-05
+   none        0.10     8  6.5e-10   1.7e-16 s   6.7e-09   -1.3e-04   -6.7e-06
+   none        0.10    12  4.2e-10   1.7e-16 s   6.4e-09   -1.2e-04   -6.4e-06
+   none        0.01     8  6.6e-11   1.8e-16 s   6.8e-10   -1.3e-05   -6.8e-07
+   none        0.01    12  4.2e-11   1.7e-16 s   6.4e-10   -1.2e-05   -6.4e-07
+   40 um       0.50     8  1.4e-13   7.5e-21 s   1.4e-12   -2.8e-08   -1.4e-09
+   40 um       0.50    12  1.1e-13   9.0e-21 s   1.7e-12   -3.3e-08   -1.7e-09
+   40 um       0.10     8  2.5e-14   6.5e-21 s   2.5e-13   -4.8e-09   -2.5e-10
+   40 um       0.10    12  2.0e-14   7.9e-21 s   3.0e-13   -5.8e-09   -3.0e-10
+   40 um       0.01     8  2.4e-15   6.5e-21 s   2.5e-14   -4.8e-10   -2.5e-11
+   40 um       0.01    12  2.0e-15   7.9e-21 s   3.0e-14   -5.8e-10   -3.0e-11
+
+4. A STAR.  Self-force on a uniform motion v along x, all k: drag is the odd part, Im g at w = k.v
+   v = 0.001, c_s = 0.1: largest |Im g| over directions = 0.0e+00
+   v = 0.05, c_s = 0.1: largest |Im g| over directions = 0.0e+00
+   v = 0.3, c_s = 0.1: largest |Im g| over directions = 1.1e-01
+   in orbit, sound carried off/gravitational waves ~ (delay) Omega/c_s^5: least c_s for 1.3e-4, delay 2e-15 s: 1.6e-03;  double pulsar orbit speed about 1e-3
+
+5. OVERSHOOT CAN BE TINY.  g(w) = h(w) (1-i w b t0)/(1-i w t0), b = 1+T/t0: no term linear in w, |g| <= b
+   T = 5e-21 s, t0 = 5e-07 s: overshoot 1e-14; star (w about 194/s) feels the delay times (w t0)^2 = 4.7e-29 s, limit 1e-28 s

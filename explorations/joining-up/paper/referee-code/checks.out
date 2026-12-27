@@ -1,0 +1,41 @@
+A. eq (hyper) on three laws; left side, right side
+   sound a=.3,cs=.4               M=1.0 alpha=0.7: 0.188515 0.188515
+   sound a=.3,cs=.4               M=2.5 alpha=1.5: 0.094125 0.094125
+   damped filter 1/(1-iw)^2       M=1.0 alpha=0.7: 0.803374 0.803374
+   damped filter 1/(1-iw)^2       M=2.5 alpha=1.5: 0.978880 0.978880
+   overshooting (1-5x)/(1-x)^5    M=1.0 alpha=0.7: 0.264074 0.264074
+   overshooting (1-5x)/(1-x)^5    M=2.5 alpha=1.5: 0.859021 0.859021
+   a bounded, causal law with no static limit: cos(3 log(1-iw..)-like) -> 0.5+0.02 Re-type (-iw)^{3i}+(-iw)^{-3i}
+     values at w=1e-3,1e-4,1e-5,1e-6:  ['0.3672', '0.1437', '0.0548', '0.1339'] max |g| <=  0.945
+B. Pulsar
+   lighter star: rho=2.16e+17, T_d < 1.01e-28 s
+   heavier: rho=2.31e+17, T_d < 9.46e-29 s
+   mean: rho=2.24e+17, T_d < 9.78e-29 s
+   tuning at hbar/tau = 3e4 eV with T=1e-28 s: 4.6e-09;  with 9.5e-29 and 2.76e4: 4.0e-09;  at 1e-4 eV 1.5e-17
+C. Lemma 1 on random PPT-with-qubit maps (measure and prepare, plus random mixtures)
+   largest left/right of (ineq): 0.293 (must be <= 1)
+   'change in <a_h>' read as <a_h>_psi - <a_h>_0: test for psi, then displace. n_h = 0 in the vacuum, change = alpha. So (rate) fails for that reading.
+D. Appendix C algebra with truncated matrices
+   weight*kappa^2 - lam(X+d+B+B/d): 1.7763568394002505e-15
+   species 2: residual 3.4684476073050936e-15
+E. Lemma 3, eq (sharp): brute minimum over rates / bound
+   1.0000 (must be >= 1)
+F. Light: pair amplitudes of T_ij at rest, sum of squares over polarisations
+   2.0 s^2 -> x 1/8pi x 1/2 = 1.000 s^2/8pi
+G. Slow-sound filter: sky
+   c_s=.1 a=0.40 nm: rounded UV sky 4.32e+01 at 110 eV; X-ray sky 1.5e-02; H ionisation 1.8e-11/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 4.1e-06
+   c_s=.1 a=0.65 nm: rounded UV sky 1.04e+00 at 90 eV; X-ray sky 4.7e-05; H ionisation 1.3e-12/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 6.6e-06
+   c_s=.1 a=0.90 nm: rounded UV sky 7.36e-02 at 60 eV; X-ray sky 9.5e-07; H ionisation 1.5e-13/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 9.2e-06
+   c_s=.1 a=1.10 nm: rounded UV sky 1.44e-02 at 49 eV; X-ray sky 8.6e-08; H ionisation 3.6e-14/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 1.1e-05
+   c_s=.1 a=1.50 nm: rounded UV sky 1.16e-03 at 40 eV; X-ray sky 2.1e-09; H ionisation 3.5e-15/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 1.5e-05
+   c_s=.1 a=2.00 nm: rounded UV sky 1.11e-04 at 26 eV; X-ray sky 6.6e-11; H ionisation 4.4e-16/s (measured 6-8e-14; Hu et al 2e-14); Newton at 1 mm 2.0e-05
+   c_s = 0.99998, n=(12,.5), l0=(12.5) a:
+     l0=5.5e-07 m, Newton share at 1 mm 3.5e-04 (limit 4.5e-4): UV sky 8.30e-01, X 3.7e-03, H ionisation 1.1e-14/s
+     l0=7.0e-07 m, Newton share at 1 mm 4.5e-04 (limit 4.5e-4): UV sky 1.42e-01, X 4.3e-04, H ionisation 3.3e-15/s
+H. Drag of a star faster than the sound: (1/v)dv/dt = 4piG rho/3 * 8a/(c c_s) * (M^2-1)^1.5/M^3 at the least a for c_s=.003 (.019 nm)
+   M=1.1: slows with e-time 37.1 yr (to c_s, not to rest)
+   M=1.3: slows with e-time 10.3 yr (to c_s, not to rest)
+   M=2: slows with e-time 4.1 yr (to c_s, not to rest)
+   M=3: slows with e-time 3.2 yr (to c_s, not to rest)
+   merger at v=.2-.3 with c_s=.1, a=.65 nm: M=2.5, rate 1.9e-08 /s: real but small
+I. Smoothness: L with cT L^-3 (R/pi)^2: next term equal / a tenth, R=10,14 km: ['0.82 cm', '0.38 cm', '1.02 cm', '0.48 cm']

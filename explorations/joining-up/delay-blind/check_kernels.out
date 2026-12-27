@@ -1,0 +1,21 @@
+L=4e-05 m
+   single bump t^2 exp(-t/tau): T = 5.06e-21 s = 1.28 x the lower bound
+   single bump t^5 exp(-t/tau): T = 5.57e-21 s = 1.41 x the lower bound
+   single bump t^11 exp(-t/tau): T = 7.78e-21 s = 1.97 x the lower bound
+   single bump t^29 exp(-t/tau): T = 1.12e-20 s = 2.84 x the lower bound
+   exponential kernel at 100 x bound: glow/sky = 4.0e+15;  sharp delay at 100 x bound: 2.6e+25
+   at a tenth of the bound, best of these bumps gives glow/sky = 6.7e+03
+L=1e-05 m
+   single bump t^2 exp(-t/tau): T = 2.43e-20 s = 1.30 x the lower bound
+   single bump t^5 exp(-t/tau): T = 2.71e-20 s = 1.45 x the lower bound
+   single bump t^11 exp(-t/tau): T = 3.75e-20 s = 2.00 x the lower bound
+   single bump t^29 exp(-t/tau): T = 5.35e-20 s = 2.86 x the lower bound
+   exponential kernel at 100 x bound: glow/sky = 2.1e+17;  sharp delay at 100 x bound: 6.4e+27
+   at a tenth of the bound, best of these bumps gives glow/sky = 8.2e+03
+L=1 m
+   single bump t^2 exp(-t/tau): T = 3.39e-26 s = 1.29 x the lower bound
+   single bump t^5 exp(-t/tau): T = 3.91e-26 s = 1.49 x the lower bound
+   single bump t^11 exp(-t/tau): T = 5.25e-26 s = 2.00 x the lower bound
+   single bump t^29 exp(-t/tau): T = 7.50e-26 s = 2.86 x the lower bound
+   exponential kernel at 100 x bound: glow/sky = 1.5e+03;  sharp delay at 100 x bound: 6.6e+07
+   at a tenth of the bound, best of these bumps gives glow/sky = 4.2e+04

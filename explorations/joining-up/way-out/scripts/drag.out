@@ -1,0 +1,25 @@
+CHECK, uniform sphere, G = M = R = 1, speed v, delay kernel h(t) of 1/(1-i w tau)^4 (T = 4 tau)
+  v tau = 0.01: force/M = -0.03880 +- 0.00003;  formula -(4 pi/3) rho 4 v tau = -0.04000
+  v tau = 0.03: force/M = -0.10978 +- 0.00009;  formula -(4 pi/3) rho 4 v tau = -0.12000
+
+mass-weighted density of a 1.4 Msun, 12 km star taken as 5e17 kg/m^3 (uniform would be 3.8e+17)
+ 1/tau (eV)   T = 4 tau (s)   stopping time of a neutron star (yr)   deceleration at 370 km/s (m/s^2)
+    1e+01      2.63e-16       8.61e-01       1.36e-02
+    1e+02      2.63e-17       8.61e+00       1.36e-03
+    1e+03      2.63e-18       8.61e+01       1.36e-04
+    1e+04      2.63e-19       8.61e+02       1.36e-05
+    1e+05      2.63e-20       8.61e+03       1.36e-06
+    1e+06      2.63e-21       8.61e+04       1.36e-07
+    1e+09      2.63e-24       8.61e+07       1.36e-10
+    1e+11      2.63e-26       8.61e+09       1.36e-12
+    1e+12      2.63e-27       8.61e+10       1.36e-13
+
+What a bound on a star's deceleration a at speed v says: 1/T > (4 pi G/3) rho v/a
+  a < 1e-10: T < 1.9e-24 s, hbar/T > 3.4e+08 eV
+  a < 1e-12: T < 1.9e-26 s, hbar/T > 3.4e+10 eV
+  a < 1e-13: T < 1.9e-27 s, hbar/T > 3.4e+11 eV
+
+Flat filter: a = (4 pi G/5) 40 tau^3 v^3 <|grad rho|^2>/<rho>, |grad rho|^2/rho ~ 3 rho/(R d), R = 12 km, skin d = 100 m
+  1/tau = 1e+01 eV: a = 1.2e-28 m/s^2
+  1/tau = 1e+03 eV: a = 1.2e-34 m/s^2
+  1/tau = 1e+05 eV: a = 1.2e-40 m/s^2

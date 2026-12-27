@@ -44,7 +44,7 @@ Proofs are in [PROOF.md](PROOF.md). "Rank at most two" means the vector V, its s
 | **PROVED** | If all gauge bosons have whole-number spin *and* fermions may sit only in multiplets of half-integer spin, anomaly-free fermions of rank at most two give no families in any SL group. |
 | **PROVED**, by the referee | With the gauge-boson rule alone, clean and anomaly-free matter of rank at most two has an even number of families, so never three. Without anomaly cancellation this is FALSE. The agent that made the corrections read this argument and agrees. So does a [second checker](../RECHECK.md) who rebuilt it. |
 | **PROVED** | Going to higher rank, SL(7,C) with V + Λ²V* + Λ³V holds one SU(5) family. SL(16,C) with V + Λ²V + Λ³V + Λ⁴V + 2Λ⁵V* + Λ⁶V holds three, with nothing repeated three times. Both mix spins. |
-| **PROVED** | With both spin rules, rank three does allow families: SL(32,C) has an anomaly-free set with 3,584 of them. Whether three is possible is **open**. |
+| **PROVED** | With both spin rules, rank three does allow families: SL(32,C) has an anomaly-free set with 3,584 of them. **Update, 27 December 2026:** three is impossible at every rank ([proof](../../joining-up/one-group/README.md)). Smaller sets exist, down to 512 at this rank. |
 
 ## The smallest example
 

@@ -1,0 +1,16 @@
+A. lam=1 sig=.5 Om=1 t=1.5, field forgotten (page: 0.4728 and 0.8722)
+    shared legal 0.5000   after partial transpose 0.4728
+    own    legal 1.0068   after partial transpose 0.8722
+    shared field's whole path known: legal 0.5000   after partial transpose 0.3369
+    own    field's whole path known: legal 0.5000   after partial transpose 0.5918
+    scan of 144 settings, field forgotten: least value, shared 0.4052 at lam,sig,Om,t=(2, 3, 1, 1);  own 0.5028
+B. species 2 starts in a squeezed pair with a helper (strength z), species 1 in ITS vacuum. Keep species 1 and the helper only. Settings from helper_search.py
+    shared (legal, after partial transpose) at z = 0.3, 0.8, 1.5, 3: [(np.float64(0.5341), np.float64(0.4732)), (np.float64(0.7341), np.float64(0.41)), (np.float64(1.2901), np.float64(0.3713)), (np.float64(2.9056), np.float64(0.3574))]
+    own    (legal, after partial transpose) at z = 0.3, 0.8, 1.5, 3: [(np.float64(0.5512), np.float64(0.5281)), (np.float64(0.8695), np.float64(0.6375)), (np.float64(1.8586), np.float64(0.735)), (np.float64(5.5508), np.float64(0.7734))]
+C. two qubits from |00>, jump operators a+ on each. Outcome z=1: a1+ + a2+ ; z=2: a1+ - a2+ . Rates 1/2.
+    total loss of coherence has no shared part: True
+    least eigenvalue of the partial transpose. z known: -0.5 -0.5  z forgotten: 0.0  z forgotten, but a field-dependent H_1(z) has turned qubit 1 first: -0.5
+D. split of W = [[w,u,v],[u+,A,0],[v+,0,B]]
+    4000 random W with zero modes, corner as small as is legal: least eigenvalues of W and of its two parts -4e-16, -4e-16
+    passes the condition            60 random laws: least eigenvalue, field's end value known 1.5e-03, forgotten 7.8e-03 (trace error 7e-16)
+    jumps that act on L+M together  60 random laws: least eigenvalue, field's end value known -5.9e-02, forgotten -1.2e-02 (trace error 1e-15)

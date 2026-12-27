@@ -2,8 +2,8 @@
 
 V = (2,1)A + (1,2)B.  Basis: V, the three rank-three symmetry types, and the products
 L2 or S2 with V*, W = V-bar or W*.  Solves "unpaired part = one clean family" together
-with cubic cancellation, over the fractions.  A coefficient 1/3584 means families come in
-multiples of at least 3584.   Run:  python rank3.py     (about 5 seconds)
+with cubic cancellation, over the fractions.  A coefficient 1/3584 was read as families coming in
+multiples of at least 3584. FALSE: an exact set has 512 (joining-up/one-group/scripts/check_512.py).   Run:  python rank3.py     (about 5 seconds)
 """
 from fractions import Fraction as F
 from core import *

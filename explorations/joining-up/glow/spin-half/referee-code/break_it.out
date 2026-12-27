@@ -1,0 +1,16 @@
+4. First-order strengths from the pair amplitude at rest, T_ij, integrated over directions
+  Dirac: |T_0a|/|T_ij| 3e-16, R2 = 46.702717, R0 = 4.593333; proof's (s-4)(8+3s)/6 = 46.702717, 2(s-4)/3 = 4.593333
+  light: |T_0a|/|T_ij| 3e-16, R2 = 237.184200, R0 = 0.000000; 2 s^2 = 237.184200
+  Proca: |T_0a|/|T_ij| 6e-16, R2 = 366.589550, R0 = 29.010700; 
+5. Can any mix at each kick make t vanish? Functions t_ij(n) for (f2,f0) x (f2,f0), each scaled to 1: least/greatest singular value, and
+   the least |t|-integral over all mixes, relative to the greatest, free at both kicks
+  Dirac: least singular ratio 1.1e-02, least integral ratio 9.7e-02
+  light: f0 parts relative to f2 part 5e-15; f2 bound non-zero in all 12: True
+  Proca: least singular ratio 6.4e-04, least integral ratio 1.2e-01
+6. Tuned mix f0 = f2 (8 - 3x)/2 for Dirac: |t| integral, no double pole expected, relative to f2=f0=1 with the same f2
+   ratios [0.989 0.99  1.011 1.054 1.094 0.986 0.989 0.99  1.1   0.991]
+7. Bound against a framed noise: N = |F| dressed with extra positive parts and rest frames; chance / bound >= 1
+   least chance/bound at any direction: 1.048012  (only the conserved part of F matters: error 8e-11)
+8. Vector contact operators: J >= 3 share of A_a A_b, F_ab F_cd with all indices free
+  light: FF 4e-15
+  Proca: FF 4e-15, AA 5e-15

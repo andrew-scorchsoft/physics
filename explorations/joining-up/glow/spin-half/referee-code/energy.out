@@ -1,0 +1,11 @@
+spin-summed |X|^2 over phase space, all J, and J>=3 share (pair mass in electron masses)
+  M=2.5: 0.16927  J>=3 0.001
+  M=4: 0.37250  J>=3 0.022
+  M=8: 0.46916  J>=3 0.198
+  M=20: 0.66764  J>=3 0.519
+energy at 1 GeV, eV/cm^3: all J 8.011769945177132  x0.55: 4.406473469847423
+critical density 4.8 keV/cm^3 passed at GeV: all J 3.4561550158361816  x0.55: 3.882326020372107  x0.1: 5.410213542396035
+kicks between 52 and 104 micrometres only: 9.726285966763147
+2e-7 electrons per cm^3 (one electron a pair) passed at GeV: 2.056600216770713
+electron energy whose mean scattered microwave photon is 3 keV, GeV: 0.962646060471088 ; cooling time Gyr: 1.2404329267914724
+boost of a 52 micrometre kick in a 1 GeV pair: 131760998926.756
