@@ -1,0 +1,69 @@
+\newpage
+\section{The inverse experiment}\label{model}
+Take a fluid with a planar gravitational description. Drive a small shear at zero spatial momentum and measure the dissipative stress. With the conventions below, the initial slope of the dissipative response is proportional to the entropy density. A finite difference over a small frequency interval reduces the bias, but dividing a measurement error by the same small interval amplifies it. We ask how much of this trade-off survives the best possible choice of many frequencies.
+
+\subsection{Geometry and known quantities}
+Use AdS radius one and write $A_G=16\pi G_4$. Our conventions follow Gravity 12 (G12)~\cite{g12}. The action, with neutral canonical scalars, and the metric in optical distance $z$ are
+\[
+ I=A_G^{-1}\int\!\sqrt{-\det g_{\mu\nu}}\,
+ \left[R-\tfrac12|\partial\phi|^2-U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\,\D^4 x,
+ \qquad
+ \D s^2=b^{-2}[f(-\D t^2+\D z^2)+\D\mathbf x^2].
+\]
+Here $b$ increases from zero to $h$ as $z$ goes from zero to infinity. A prime on an optical function denotes $\D/\D z$ and a subscript $b$ denotes $\D/\D b$. Set
+\[
+ v=b'=q f,\qquad C=-q f_b/b^2,\qquad C_0=C(0),\qquad
+ g=C(h)>0,\qquad \A=b^{-2},\qquad H=h^{-2}.
+\]
+We require smooth profiles up to each radial endpoint, $q(0)=f(0)=1$, $b=z+O(z^3)$, $q_b\ge0$, $C_b\le0$ and a simple horizon $v(h)=0$, $v_b(h)=-g h^2$. Thus $f>0$ before $h$. The electric flux $Q>0$ obeys $C_b=-Q^2/(q Z)$ with $Z>0$. For the source-free quantisation below,
+\[
+ A_G\varepsilon=2C_0/3,\quad A_G\rho_{\rm charge}=Q,\quad
+ Q\mu=C_0-g,\quad 4\pi T=g h^2,\quad A_G s_{\rm entropy}=4\pi H .
+\]
+We supply $C_0,Q,g$ exactly. A temperature measurement would give $H=g/(4\pi T)$, so we withhold it. The observer does not receive the scalar expectation values, the occupied axis or a measurement of a frequency derivative.
+
+\subsection{Response and noise}
+For time dependence $e^{-i\omega t}$ use the ingoing massless shear solution with unit source,
+\[
+ (\A F')'+\omega^2\A F=0,\qquad
+ F=1+\omega^2 z^2/2+B(\omega)z^3+O(z^4).
+\]
+Write $\mathcal B=3B$ after the static and local subtractions in G12. In the horizon transport law~\cite{il}, $\mathcal B(\omega)=i\omega H+O(\omega^2)$. The two experiments supply, respectively,
+\[
+ y_R(\omega)=\im\mathcal B(\omega),\quad\omega>0,\qquad
+ y_L(\kappa)=-\mathcal B(i\kappa),\quad\kappa>0 .
+\]
+Each value may be wrong by at most $\delta$. The bound applies \emph{before} division by the frequency. Errors may be correlated across every reading. Laplace values are freely chosen transforms of causal data. They need not coincide with thermal Matsubara frequencies. Both designs can require long records.
+
+\newpage
+\section{Two ways to hold a theory fixed}\label{statement}
+An observer can know the action for the current experiment while seeking a guarantee that works for many actions. A guarantee for a single action as precision improves is a different question. The order of the quantifiers changes the answer.
+
+\subsection{The uniform question}
+Fix $Q^2=18$, $g=3/25$ and
+\[
+ C_0=29099934053735072928737/1945764026641845703125
+ \simeq14.955531 .
+\]
+These are the inputs to the certified examples in G12. Consider analytic actions with two consistent scalar axes. On each occupied axis only one scalar varies,
+\[
+ U=-6-\phi^2+O(\phi^4),\qquad Z=1+O(\phi^2),\qquad
+ \phi=\alpha b+O(b^3).
+\]
+The last condition is the zero quadratic source in alternative quantisation. Require the strict G12 tests specified in Section~\ref{seeds} and $q_h=q(h)\le K_q=1.002$. The couplings are real analytic on a neighbourhood of the field ranges of the states in question. We impose no common analytic norm or polynomial degree.
+
+For $i=R,L$ let $\mathcal R_i(\delta)$ be the infimum, over deterministic strategies, of the supremum absolute error in $H$ over this class and all allowed reading errors. The strategy may use the law, choose frequencies adaptively and use any finite number of readings depending on $\delta$. We use fixed boundary units in logarithms. Changing the positive reference unit does not affect an order as $\delta\downarrow0$.
+
+\take{\textbf{Theorem 1 \quad Uniform recovery.}\enspace For sufficiently small noise,
+\[
+ \mathcal R_R(\delta)\asymp\delta\log(1/\delta),\qquad
+ \mathcal R_L(\delta)\asymp\delta\log^2(1/\delta).
+\]
+The constants are independent of the noise. The same orders hold without a supplied cap under the scalar form hypothesis of Section~\ref{stab}, retaining the G12 examples.}
+
+Sections~\ref{disc}--\ref{design} give nonadaptive upper bounds with $O(\log(1/\delta))$ points. Sections~\ref{seeds}--\ref{laplace} construct lower pairs with one shared action per pair. Even the entire noisy complex response on the closed upper half-plane cannot improve the real-tone order. The Laplace obstruction applies only on the positive imaginary ray.
+
+\subsection{The single-law question}
+\take{\textbf{Theorem 2 \quad Finite area set.}\enspace Fix one theory, a finite set of consistent one-scalar axes and any fixed $C_0,Q,g>0$. Assume the boundary and regularity conditions above, analytic couplings with $Z>0$ through the closure of the scalar values across the family, and inequality~\eqref{first}. Then the set of possible $H$ is finite. A known catalogue of these areas permits exact identification below a law-dependent positive noise threshold.}
+
+Only one of the sufficient G12 longitudinal inequalities enters Theorem 2. We do not require all static solutions to be isolated. The proof occupies the next three pages.

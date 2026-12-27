@@ -1,0 +1,98 @@
+\newpage
+\section{Compact bounds from one radial inequality}\label{fixed}
+We start with the fixed-law result because it determines what the lower examples must do. Work on one axis and put $p=\phi_b$, $S=p^2$. The background equations give $(\log q)_b=bS/4$. Assume the following inequality throughout the open exterior,
+\begin{equation}\label{first}
+ 1-\frac{b^2 S}{2}-\frac{v}{2C}\max(0,-S_b)>0 .
+\end{equation}
+It is one sufficient-test ingredient in the longitudinal perturbation calculation of G12. Treating it as a hypothesis matters. We have no argument that every physically stable solution must satisfy it.
+
+\subsection{The field cannot run arbitrarily far}
+Define $m=C/q$, $a=(3/C_0)^{1/3}$ and $I_b^{\,0}=\int_b^h m(t)\,\D t$ (the subscript here denotes the lower endpoint). Then $0<m\le C_0$ and
+\[
+ f(b)=\int_b^h t^2m(t)\,\D t,\qquad 1=f(0)\le C_0 h^3/3 .
+\]
+In particular $h\ge a$. By~\eqref{first}, $S\le2/b^2$ and $f S_b\ge -2m+b^2m S$. Since $f_b=-b^2m$, this gives $(f S)_b\ge-2m$. Integrating to the regular horizon yields $fS\le2I_b^{\,0}$.
+
+The apparent divergence of $2/b^2$ at the outer boundary is removable in this estimate. For $0\le b<a$,
+\[
+ f(b)\ge C_0(a^3-b^3)/3,\qquad
+ a^2 I_b^{\,0}-f(b)
+ =\int_b^h(a^2-t^2)m(t)\,\D t
+ \le C_0\int_b^a(a^2-t^2)\,\D t .
+\]
+Dividing the second bound by $f$, using the first on the nonnegative remainder, gives $I_b^{\,0}/f\le3/(a^2+ab+b^2)$. Thus
+\begin{equation}\label{S}
+ S(b)\le
+ \begin{cases}
+ 6/(a^2+ab+b^2),&0\le b\le a,\\
+ 2/b^2,&a\le b\le h .
+ \end{cases}
+\end{equation}
+Integrating $bS/4$ and using $\int_0^1 x/(1+x+x^2)\,\D x=(\log 3)/2-\pi/(6\sqrt3)$ gives
+\[
+ q_h\le c\sqrt{h/a},\qquad c=3^{3/4}e^{-\pi/(4\sqrt3)} .
+\]
+As $1=\int_0^h t^2 C/q\,\D t\ge gh^3/(3q_h)$, we obtain
+\begin{equation}\label{compact}
+ 1\le h/a\le R_*=(c C_0/g)^{2/5},\quad q_h\le K_*=c\sqrt{R_*},\quad
+ |\phi|\le\sqrt6+\sqrt2\log R_* .
+\end{equation}
+The last bound follows by integrating $|p|$. For Theorem 1's parameters, $h<4.679$, $q_h<4.096$ and $|\phi|<5.390$. These bounds require no prior cap. They suffice for compact bounds on endpoint data. A limiting solution may still lose a strict inequality, so isolated solutions inside a strict class would not alone prove finiteness.
+
+\newpage
+\section{Matching two analytic families}\label{charts}
+Suppose distinct areas accumulate on one axis. By~\eqref{compact} take a sequence with $\alpha$, $h$, $\psi=\phi(h)$ and $q_h$ converging. Write $h_*$ for its limiting horizon. We will construct analytic solution maps on open neighbourhoods of the limiting parameters, including values where the stability test might fail.
+
+\subsection{From the boundary}
+Set $D=qv=q^2 f$ and $X(b,\phi)=U(\phi)+Q^2 b^4/(2Z(\phi))$. At fixed $Q$ the reduced equations of G12 are
+\begin{equation}\label{radial}
+ \phi_b=p,\quad bD_b=(3+b^2p^2/4)D+X/2,\quad
+ b^2D p_b=X_\phi-b(D+X/2)p .
+\end{equation}
+The integration of $(\log q)_b=b p^2/4$ starts at $q(0)=1$. Near zero set $\phi=b A$, $r=A_b$, $D=1+\phi^2/4+b^3 w$ and $X(b,b A)=-6-b^2 A^2+b^4 V_0(b,A)$. The absence of a cubic term makes $V_0$ analytic. Substitution gives $p=A+br$ and
+\begin{align*}
+ w_b&=r^2/4+p^2 A^2/16+b p^2 w/4+V_0/2,\\
+ D r_b&=(V_0)_A+(A^2/4-bw-b^2V_0/2)p-(b A^2/2+2b^2 w)r .
+\end{align*}
+These are ordinary analytic equations with initial values $(A,r,w)=(\alpha,0,-C_0/3)$. Indeed $q=1+\alpha^2 b^2/8+O(b^4)$ and $f=1-C_0b^3/3+O(b^4)$.
+
+Fix a slice $b_*<h_*$ close to $h_*$. On every $[\epsilon,b_*]$ with $\epsilon>0$ the sequence eventually obeys
+\[
+ \frac{g(h^3-b_*^3)}{3K_*}\le D\le K_*^2 .
+\]
+The bounds on $\phi,p$ and the analytic extension assumption keep the trajectories in a compact subset of the ordinary equation domain. Uniform local existence at zero, continuous dependence and continuation on this compact interval give an analytic map $\mathcal U(\alpha)=(D,\phi,p)(b_*)$ near the limit. More explicitly, a convergent subsequence of trajectories exists by bounded derivatives on $[\epsilon,b_*]$. Uniqueness identifies it with the solution from the limiting initial data. Analytic dependence along this solution follows by finitely many local continuations.
+
+\subsection{From the horizon}
+Put $\xi=b-h$ and $D=\xi d$. At $\xi=0$, the regular values are
+\[
+ \phi=\psi,\qquad d_0=X(h,\psi)/(2h),\qquad p_0=2 X_\phi(h,\psi)/(hX(h,\psi)).
+\]
+Along the sequence $X(h,\psi)=-2q_h g h^3$ stays strictly negative through the limit. This is the nondegeneracy needed by the horizon chart.
+
+\newpage
+\section{Why an accumulating family cannot change area}\label{finite}
+Subtract the three regular values from $(\phi,d,p)$ and call the result $y$. Equation~\eqref{radial} becomes $\xi y_\xi=Ny+F(\xi,y)$, with $F(\xi,0)=O(\xi)$ and $F_y(0,0)=0$. The first row of $N$ is zero, its bottom right block is $-I_2$, and only the remaining first-column entries can be nonzero. In the last row the numerator for $p$ vanishes at the regular values, so varying $d$ contributes zero there. Hence $N^2=-N$.
+
+For nearby complex $h,\psi$ the equation
+\[
+ y(\xi)=\int_0^1 t^{-N} F(t\xi,y(t\xi))\,\frac{\D t}{t},
+ \qquad t^{-N}=I+(1-t)N
+\]
+contracts on a sufficiently large fixed ball of $\sup |y|/|\xi|$ for small enough $|\xi|$. Indeed the matrix is bounded, the forcing is $O(t|\xi|)$ and the Lipschitz constant of $F$ in $y$ tends uniformly to zero. Iteration gives joint analyticity and uniqueness of the regular germ. Every regular solution in the sequence agrees locally with its germ, then by continuation up to the common slice.
+
+Write $\mathcal T(h,\psi)$ for $(D,\phi,p)$ there. At the slice $b=h_*$ the limiting Jacobian of its first two components with respect to $(h,\psi)$ is
+\[
+ \begin{pmatrix}-d_0&0\\-p_0&1\end{pmatrix}.
+\]
+It remains invertible at $b_*$ sufficiently close below $h_*$. The horizon family is therefore a graph $p=P(D,\phi)$. Matching reduces to one real analytic equation
+$\mathcal U_p(\alpha)-P(\mathcal U_D(\alpha),\mathcal U_\phi(\alpha))=0$.
+Distinct areas give distinct $\alpha$ by boundary uniqueness. Accumulation forces an analytic arc of matches by the one-variable identity theorem.
+
+\subsection{The fixed-charge variation}
+On this arc use a dot for parameter variation at fixed $b$ and put $n=v/b^3$, $e=bp$, $\chi=\dot\phi$. Equations~\eqref{radial} give $2n_b=X/(qb^4)$, $(ne)_b=X_\phi/(qb^4)$ and $(\dot{\log q})_b=e\chi_b/2$. Therefore
+\[
+ [\dot n-n(e\chi/2-\dot{\log q})]_b=0 .
+\]
+At zero, $n=b^{-3}+\alpha^2/(8b)-C_0/3+O(b)$ and $e\chi/2-\dot{\log q}=\alpha\dot\alpha b^2/4+O(b^4)$. The constant is $-\dot C_0/3=0$. At the horizon $\dot n(h)=-n_b(h)\dot h=g\dot h/h$. Hence $\dot h=0$. Here $g$ may vary along the arc but stays positive locally. The arc need not meet any stability test. This contradicts the distinct areas and proves finiteness on each of the finitely many axes.
+
+For a known finite set of areas, let $\Delta_H$ be the smallest positive gap. A singleton needs no data. Otherwise Section~\ref{design} with cap $K_*$ brings uniform error below $\Delta_H/2$ for sufficiently small $\delta$. Rounding then gives the exact area. Section~\ref{numbers} gives a one-reading version. Neither the gap nor a catalogue enumeration algorithm is supplied.
