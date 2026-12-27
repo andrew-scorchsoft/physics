@@ -15,8 +15,8 @@ In the register, R212 now states the floor and R215 the readings at the cutoff. 
 ## How the changes were checked
 
 - **Gravity 27.** [A fresh AI referee](referees/G27-v2.md) saw only the paper. It rederived the displayed steps, checked the constants with its own code and found no error in the theorems. It caught one false sentence in the introduction and several gaps in wording. All are fixed. The fixes themselves are short and haven't had another referee.
-- **Gravity 24 and 26.** [Another fresh AI referee](referees/G24-v2-G26-v2.md) rederived every numbered result and found no error in them. It caught two wrong statements in Gravity 24 about what would settle the question. The missing number tells you whether a sphere is trapped or the time-reverse of trapped, not which. And one pair of neighbouring clocks isn't enough. SECONDLOOK
-- **Prior work.** [A separate search](literature/MERGED-NOTE-AND-FINISHED-PULSES.md) found more sources to credit. The angle in the absorption floor is the known norm of a Volterra operator. The stress in Gravity 24 is exactly that of a model by Grumiller. Some queries failed and some older papers weren't opened. The page lists them.
+- **Gravity 24 and 26.** [Another fresh AI referee](referees/G24-v2-G26-v2.md) rederived every numbered result and found no error in them. It caught two wrong statements in Gravity 24 about what would settle the question. The missing number tells you whether a sphere is trapped or the time-reverse of trapped, not which. And one pair of neighbouring clocks isn't enough. Both are fixed. The referee then checked the changed passages, found them right apart from small wording points, and those are fixed too.
+- **Prior work.** [A separate search](literature/MERGED-NOTE-AND-FINISHED-PULSES.md) found more sources to credit. The angle in the absorption floor is the known norm of a Volterra operator. The sideways pressure in Gravity 24 is exactly that of a model by Grumiller. Some queries failed and some older papers weren't opened. The page lists them.
 
 ## What is still not done
 
