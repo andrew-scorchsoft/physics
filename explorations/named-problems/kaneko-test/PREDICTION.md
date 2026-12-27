@@ -56,3 +56,17 @@ These are not what he should measure. His window is too short.
 3. At ε = 0.03 single elements should be flat or rising by the end of his n_k = 3000 window, while the tube median still falls.
 
 **What would count against us:** a true-volume rate far above the volume-only columns, a full-operator rate well below them at ε ≥ 0.1, or an onset that doesn't move with size.
+
+## Added at 01:01 UTC, 27 December 2026, still before opening his table: our own runs of his set-up
+
+Our solver (`layer.c`, `sim.py`, `sim.out`), same guesses for the tube and fit. Slope of the median-tube signal over window centres 3.1 to the end. ± is the spread over sprinklings, not the error of the mean.
+
+| ε, n_k (sprinklings) | K=5 count | K=5 volume | K=7 count | K=7 volume | BD count |
+| --- | --- | --- | --- | --- | --- |
+| 0.3, 3000 (8) | 0.84 ± 0.04 | 0.42 ± 0.04 | 0.71 ± 0.04 | 0.34 ± 0.05 | 0.81 ± 0.05 |
+| 0.1, 3000 (6) | 0.30 ± 0.07 | 0.21 ± 0.06 | 0.24 ± 0.07 | 0.14 ± 0.06 | 0.35 ± 0.06 |
+| 0.1, 1000 (8) | 0.34 ± 0.09 | 0.17 ± 0.08 | 0.27 ± 0.09 | 0.12 ± 0.07 | 0.40 ± 0.12 |
+| 0.03, 3000 (1) | −0.06 | −0.17 | −0.14 | −0.18 | 0.23 |
+| 0.03, 1000 (6) | −0.06 ± 0.05 | −0.13 ± 0.05 | −0.10 ± 0.05 | −0.19 ± 0.06 | 0.21 ± 0.03 |
+
+Single-element rms at ε = 0.03, n_k = 3000, last four windows: K=5 +0.11, K=7 +0.07 (count weights, one sprinkling). So we predict the field is already growing where the tube median still falls.

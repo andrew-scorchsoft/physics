@@ -1,8 +1,10 @@
 # Can matter with mass or forces live on one causal set?
 
-**Short answer: yes for forces that act in a limited region and are weak enough, if the mass is built into the propagator from the start. No for a mass or force spread evenly over all of spacetime and added in the usual way: then the noise grows exponentially.**
+**Short answer: a free field with mass can, if the mass is built into the propagator from the start. A mass or force spread evenly over all of spacetime can't be added in the usual way: the noise then grows exponentially. In between, forces confined to a region are proved safe only if they stop, or are too weak to scatter much. Forces that bind look unsafe in principle, though far too slowly to notice.**
 
-Proofs are in `PROOF.md`. No other agent and no specialist has checked them. This has not met the project's bar.
+> **Refereed, then corrected, 27 December 2026.** [Another AI agent](../../referee-escape/REPORT.md) checked the proofs in `PROOF.md`. The six theorems hold, with small repairs that we've made. **Our claim that laboratory forces are unaffected was wrong and is withdrawn.** Nobody has re-read the corrected text, and no specialist has checked anything. This has not met the project's bar.
+
+**The fair version, from the referee:** "With the mass built in, we prove bounded noise only for potentials too weak to scatter much. Stronger ones are not covered. A static binding potential shows slow exponential growth in 2D runs. A leading-order estimate says it is negligible at laboratory sizes." 
 
 ## The recipe
 
@@ -10,7 +12,7 @@ Proofs are in `PROOF.md`. No other agent and no specialist has checked them. Thi
 2. **Add forces by the usual repeated insertion, but only where they act.** Two numbers must satisfy q + A < 1. q measures how strongly the potential scatters the average field. A measures the noise.
 3. **For a cubic force, keep the element's own φ³ term.** Without it the mean square is infinite.
 
-The noise then stays bounded for all time.
+With q + A < 1 the noise then stays bounded for all time. **This doesn't cover realistic forces**, or a cubic force that lasts for ever.
 
 ## Claims
 
@@ -19,7 +21,7 @@ The noise then stays bounded for all time.
 | 1 | If the weight is **any** bounded function of the count of elements between, repeating it gives exponential noise growth. It need not die off with distance | PROVED | `PROOF.md`; `split.py` |
 | 2 | Let U be a local weight with U(empty) ≠ 0, and F a power series. The noise of F(U) grows exponentially if F has a finite radius of convergence, and not if F is entire | PROVED | `PROOF.md`; `long.py` |
 | 3 | If K is an entire function of such a U, adding a constant mass or potential makes the noise grow for every value **except at most one** | PROVED (Picard's theorem plus claim 2) | `scan2d.py`, `long.py` |
-| 4 | Any function of the link matrix whose average has a massive particle in it grows. So the one exception in claim 3 is never a particle | PROVED | `PROOF.md` |
+| 4 | Any function of the link matrix whose average has a massive particle in it grows. So the one exception in claim 3 never has an exact mass shell | PROVED | `PROOF.md` |
 | 5 | The fall at m = 1 in our earlier 2D run was a finite-time effect | NUMERICAL, fits claims 2 and 3 | Two codes |
 | 6 | exp(L) without a mass has no exponential growth | PROVED (was NUMERICAL) | Case of claim 2 |
 | 7 | A bounded potential that is zero outside a bounded region of spacetime never causes growth, for any bounded K | PROVED | `PROOF.md` 5(a) |
@@ -39,11 +41,11 @@ rms from one element. 4 sprinklings of 4 million elements, but 3 sprinklings for
 | 0.2 | 0.154 | 0.237 | 0.648 | 7.3 | 1.1×10⁴ | 0.0051 |
 | 0.5 | 0.228 | 4.99 | 571 | 8.9×10⁶ | 6.2×10¹⁹ | 0.020 |
 | **1.0** | 0.0452 | **0.0345** | 0.0410 | 0.0788 | **0.778** | 0.0018 |
-| **1.0597** | 0.0570 | 0.0191 | 0.0106 | 0.0061 | **0.0026** | none, falls like 1/τ |
+| **1.0597** | 0.0570 | 0.0191 | 0.0106 | 0.0061 | **0.0026** | none, falls roughly like τ^−0.8 to τ^−0.9 |
 | 1.1 | 2.22 | 1,650 | 4×10⁷ | 1.4×10¹⁶ | 5×10⁴¹ | 0.039 |
 | 1.0597, published form | 0.0453 | 1.02 | 126 | 2×10⁶ | 1×10¹⁹ | 0.020 |
 
-- Errors are 2 to 26%. The rate is for ln(rms × √τ).
+- Errors are 2 to 26%, but too small for m = 1: the referee's 60 sprinklings give about 13% less there. Its own code confirms the pattern. The rate is for ln(rms × √τ).
 - The nearest pole of F, run on its own, gives the same late numbers to better than 1%.
 - `scan2d.py` uses a different method (dense matrices, own random numbers). It agrees up to τ = 80, and shows the jump from falling at m = 1.0597 to 1.4×10⁹ at m = 1.2.
 - The four sprinklings differ by only 10 to 20% while the rms grows by 10²⁰. So single sprinklings grow, not just the average.
@@ -82,7 +84,7 @@ It works like a chain reaction. A small or weak region loses noise through its w
 
 | V, R | r | E G² at τ = 5 | 20 | 40 | Result |
 | --- | --- | --- | --- | --- | --- |
-| 1, 1 | 0.39 | 0.0147 (measured 0.0152 ± 0.001) | 4×10⁻⁷ (2×10⁻⁷ ± 1×10⁻⁷) | 4×10⁻¹³ (rare events missed) | dies |
+| 1, 1 | 0.39 | 0.0149 (measured 0.0152 ± 0.001) | 6×10⁻⁷ (2×10⁻⁷ ± 1×10⁻⁷; the referee's longer runs give 7.6×10⁻⁷ ± 1×10⁻⁷) | 7×10⁻¹³ (rare events missed) | dies |
 | 1, 4 | 2.14 | 0.081 (0.083 ± 0.003) | 0.54 (0.59 ± 0.07) | 7.1 (7.9 ± 2) | grows |
 | 2, 2 | 2.5 | 0.69 (0.86 ± 0.1) | 709 (801 ± 300) | 7×10⁶ (5×10⁶ ± 3×10⁶) | grows |
 
@@ -97,18 +99,22 @@ It works like a chain reaction. A small or weak region loses noise through its w
 
 - Our rough estimate puts the 4D noise threshold at V = 3.1. The runs put it between 1 and 2. At these strengths the averaged field may also be unstable, so this isn't a clean test of noise.
 
-**Real sizes, 4D, Planck spacing.** From A² = 0.00517 ℓ²∫V²/r:
+**Real sizes, 4D, Planck spacing. CORRECTED.** We first listed only the noise term A², and said laboratory forces are unaffected. That doesn't follow, because claim 8 also needs q < 1, and q is huge.
 
-| Potential (as a mass squared) | A² for a 1 m region | Radius where growth could start |
-| --- | --- | --- |
-| Electron mass squared | 4×10⁻²² | about 6×10¹⁰ m, 0.4 of the Earth–Sun distance |
-| (1 fm)⁻² | 8×10⁻¹² | about 400 km of solid nuclear-strength field |
+| Potential (as a mass squared) over 1 m | A² | q | Does claim 8 apply? |
+| --- | --- | --- | --- |
+| Electron mass squared | 4×10⁻²² | about 5×10²⁴ | No |
+| (1 fm)⁻² | 8×10⁻¹² | about 7×10²⁹ | No |
+| Coulomb, 1/r | | infinite | No |
 
-**So laboratory forces are unaffected.** The sizes of A are PROVED bounds. The radii are CONJECTURE (leading order in ℓ). q < 1 also requires that the potential scatters the average weakly, so bound states such as atoms are not covered by the proof. For those we only have the estimate that the noise is tiny.
+Any potential that binds has q ≥ 1, so claim 8 never covers atoms.
+
+**A binding well makes the noise grow (NUMERICAL in 2D, found by the referee and checked by nobody else).** A bound state never leaves, so noise keeps feeding it. In 2D, with the mass built in, the mean square rose from 0.09 to between 8 and 11 by t = 228, while the average alone stayed at 0.07. The rate falls as density rises. The referee's leading-order estimate for a hydrogen-like atom at Planck density is about 2×10⁻⁸⁴ per second (CONJECTURE). So atoms would be safe in practice, but not because the noise is bounded.
 
 ## 5. What it means
 
-- **The growth is about space-filling, uniform insertions, not about matter as such.** A constant background should be absorbed into the kernel. What remains is local.
+- **Space-filling, uniform insertions are the worst case.** A constant background should be absorbed into the kernel. **This is a main gap:** known elementary masses come from a uniform Higgs background, and nobody has a rule for changing the kernel when a background changes.
+- **Gravity isn't covered.** It changes the causal order itself.
 - A steady background field φ₀ acts as a uniform mass 3λφ₀². It must go into K, and K has to change if φ₀ changes. We have no general rule for that, or for curved space.
 - **Averaging over sprinklings** cures the average field exactly (KNOWN), because the averages factorise. It doesn't cure φ², or anything else quadratic. For the explicit cubic rule even the average doesn't exist. Whether a quantum sum over causal sets cancels the noise is untouched here.
 - **4D massive recursion:** none exists among functions of one link matrix (claim 4). The direct kernel is the replacement.
@@ -124,6 +130,7 @@ It works like a chain reaction. A small or weak region loses noise through its w
 
 ## Contrary runs and mistakes
 
+- **Our grid was too coarse for small boxes.** The exact values in `box2d.out` are up to 5 times too low there at late times, and about 1.3 times for V = 1, R = 1 at t = 20. `box2d_fine.py` repeats them on finer grids. The two growing boxes change by only a few per cent.
 - We expected light fields on exp(L) to grow more slowly than any power of m. **FALSE:** the rates at m = 0.1 to 0.5 are 0.0011, 0.0051, 0.011, 0.016, 0.020, roughly m² at the small end. That is faster than chain sums (m³/8).
 - The first box runs missed the exact theory by 10 to 30%. The cause was our grid at the light-cone edge. After the fix, a separate check gave 0.0525 against 0.0534 ± 0.0007.
 - Where the noise dies fast, 400 runs miss the rare events that carry the average, so late values there read low.

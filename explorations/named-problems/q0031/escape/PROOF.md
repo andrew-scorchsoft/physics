@@ -1,6 +1,6 @@
 # Proofs
 
-Nobody has checked these except the agent that wrote them. "Step 1" to "Step 5" and (H) mean `../no-go/PROOF.md`.
+[Another AI agent](../../referee-escape/REPORT.md) checked these. The theorems hold, and we've made its small repairs. Nobody has re-read the repairs, and no specialist has checked anything. "Step 1" to "Step 5" and (H) mean `../no-go/PROOF.md`.
 
 **Setting.** Poisson sprinkling of density ρ (set to 1 unless shown), dimension D ≥ 2. K is a retarded kernel that depends only on the order between two elements. The field with a potential is φ = K(J − Vφ/ρ), so its response is G_V = K(1 + VK/ρ)⁻¹. For constant V = m² this is a mass. Write u = value of a weight when nothing lies between, V(ζ) for interval volume, and D_A for the alternating sum over adding the points A.
 
@@ -33,7 +33,7 @@ The same proof covers a sum of a bounded count function and weights obeying (H),
 - **if F is entire, E|F(U)(x,0)|² grows more slowly than e^{στ} for every σ > 0;**
 - **if R is finite, it grows exponentially: lim sup ln(E|F(U)|²)/τ > 0.**
 
-*Entire case.* For every ε > 0, |F_k| ≤ C_ε ε^k. So |F(U)(x,0)| ≤ C_ε S, where S sums (εM)^k over all chains of k steps. S is the constant-weight recursion with a = εM. Its mean square obeys m = ḡ² + ḡ²∗m exactly (`../../blind-noise/REPORT.md`, Result 1). By scaling, ḡ = a f(a^{1/D}τ) with f ≤ const·e^{cs}. Hence ∫ḡ² e^{−λt}d^Dx = a Ψ(λa^{−1/D}) with Ψ(3c) finite. Take λ = 3c a^{1/D}. For small a this integral is below 1, so ∫m e^{−λt} is finite. m is increasing in τ, so m grows no faster than e^{λτ}. λ → 0 as ε → 0. ∎
+*Entire case.* For every ε > 0, |F_k| ≤ C_ε ε^k. So |F(U)(x,0)| ≤ C_ε S, where S sums (εM)^k over all chains of k steps. S is the constant-weight recursion with a = εM. Its mean square obeys m = ḡ² + ḡ²∗m exactly (`../../blind-noise/REPORT.md`, Result 1). By scaling, ḡ = a f(a^{1/D}τ) with f ≤ const·e^{cs}. Hence ∫ḡ² e^{−λt}d^Dx = a Ψ(λa^{−1/D}) with Ψ(3c) finite. Take λ = 3c a^{1/D}. For small a this integral is below 1, so ∫m e^{−λt} is finite. m is increasing in τ (all its terms are positive, and a longer interval contains a boosted copy of a shorter one), so m grows no faster than e^{λτ}. λ → 0 as ε → 0. ∎
 
 *Singular case.*
 
@@ -67,7 +67,7 @@ The same proof covers a sum of a bounded count function and weights obeying (H),
 - **2D, C(exp(L) − 1), C = e^γ/2:** the missed value is −C. The exception is m² = ρ/C = 2e^{−γ}ρ = 1.1229ρ, and there G = C(1 − exp(−L)).
 - **2D, the published form C exp(L)** ([2604.24812](https://arxiv.org/abs/2604.24812), eq. 46): the missed value is 0, so no finite mass is an exception.
 
-## Theorem 4. The exception is never a particle
+## Theorem 4. The exception never has an exact mass shell
 
 **Take U = L, the link matrix, D ≥ 2. If F is entire, the average of F(L), as far as it is F(L̄(p)), has no pole at any p² = −m² ≠ 0. So any function of L whose average has a massive mass shell grows.**
 
@@ -107,4 +107,4 @@ For the direct massive kernel (links plus −mJ₁(mτ_n)/4πτ_n) use the decre
 
 *Proof.* Put k mutually unrelated elements just above 0 and one element z₁ above them all. Then φ(z₁) grows like k. Fix k so large that |φ(z₁)| exceeds a threshold Φ. Above z₁ put a chain z₂ ≺ … ≺ z_n ≺ x of links and nothing else. Each new value is −(λ/ρ)K(empty)φ³ of the last one, plus terms smaller by a factor that Φ controls. So ln|φ(x)| ≥ const·3^n. Such arrangements have probability at least e^{−const·n ln n}. The sum over n diverges. ∎
 
-**Cure.** Keep the element's own term: φ(x) + (aλ/ρ)φ(x)³ = (KJ)(x) − (λ/ρ)Σ_{y≺x}K φ(y)³, with aλ > 0. Then |φ(x)|³ ≤ (ρ/aλ)|KJ| + (M/a)Σ_{y≺x}|φ(y)|³. So Σ|φ|³ grows by at most a factor 1 + M/a per element. If λ(x) is zero outside a bounded region, every moment is finite and bounded in x, as in 5(a). ∎
+**Cure.** Keep the element's own term: φ(x) + (aλ/ρ)φ(x)³ = (KJ)(x) − (λ/ρ)Σ_{y≺x}K φ(y)³, with aλ > 0. Then λ(x)|φ(x)|³ ≤ (ρ/a)|KJ| + (M/a)Σ_{y≺x}λ(y)|φ(y)|³. So Σλ|φ|³ grows by at most a factor 1 + M/a per element. (Corrected: we first summed |φ|³ without λ, which fails near the edge of the region.) If λ(x) is zero outside a bounded region, every moment is finite and bounded in x, as in 5(a). ∎
