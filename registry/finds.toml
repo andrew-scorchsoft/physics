@@ -1838,3 +1838,31 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE
 paper = "G21"
 paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
 tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."
+
+[[find]]
+id = "N140"
+title = "For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other."
+size = "main"
+results = ["R248", "R250", "R251", "R252", "R254"]
+use = "People designing collective Bell tests can separate what the two setting generators must coordinate from how much local randomness they need."
+closest = "R146 requires linear shared information. Kotowski and Oszmaniec (2501.09339) imply a logarithmic evidence deficit without pricing the questions. Dinitz, Kortsarz and Raz (1203.0224) already sample edges in constraint systems."
+ours = "A superlinear mutual information requirement, a matching leading conditional cost using F01, and a bound for entanglement of formation without a rank restriction. We found no earlier example of these bounds."
+search = "full"
+searched = "27 December 2026. Separate pre-proof and final searches of arXiv, the web, indexed GitHub and Zenodo, including input compression, relative entropy, game rounding and Schmidt decompositions. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "The necessity proof stands independently of the earlier F01 construction. Only the conditional cost example needs its game."
+notes = "explorations/bell-settings/short"
+
+[[find]]
+id = "N141"
+title = "Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension."
+size = "useful"
+results = ["R249"]
+use = "Bell inequality designers can rule out reductions to polynomial question counts that aim to retain both win guarantees."
+closest = "Buhrman et al. (1012.5043) give the win guarantees. Junge, Oikhberg and Palazuelos (1603.02581) compress a ratio of biases."
+ours = "A lower bound on each question count given the classical and quantum win probabilities. We found no earlier example at this scale."
+search = "full"
+searched = "27 December 2026. Searches of positive games, bias versus value, dimension bounds, short codes and low soundness on arXiv, the web, GitHub and Zenodo. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "Section 6 gives the trade-off and its application. The bound is consistent with the published bias result."
+notes = "explorations/bell-settings/short/PROOF.md"

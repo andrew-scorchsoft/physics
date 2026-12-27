@@ -1132,7 +1132,7 @@ closest = "Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) d
 searched = "27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web."
 notes = "explorations/bell-settings"
 outcome = "R146 bounds the mutual information and both conditional entropies, also for mixed states."
-verdict = "A short companion to F02. Attainability with short questions remains open in D50."
+verdict = "A short companion to F02. D50 later ruled out a linear question budget at rate one."
 
 [[direction]]
 id = "D46"
@@ -1178,7 +1178,7 @@ verdict = "A positive continuum limit and a two-sided mean-square scale. G21 com
 [[direction]]
 id = "D50"
 title = "Can short Bell questions extract nearly one bit per pair?"
-status = "active"
+status = "done"
 importance = 3
 tractable = 2
 checkable = 4
@@ -1186,14 +1186,16 @@ data = 2
 novel = 4
 fit = 4
 question = "Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?"
-why = "Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target."
+why = "Second priority from this review. The explicit F01 questions use exponentially many bits. D45 gave only a linear necessary cost. A logarithmic loss in evidence is the sharper target."
 first = "Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly."
 kill = "A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively."
 from = ["F01", "F02", "R146"]
-notes = "explorations/bell-settings"
+notes = "explorations/bell-settings/short"
 spark = "BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction."
 closest = "Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings."
-searched = "27 December 2026. See bell-settings/PRIOR.md."
+searched = "27 December 2026. See bell-settings/short/FINAL-SEARCH.md and the two independent pre-proof searches."
+outcome = "No. F03 and R248–R254. The mutual information between the questions must grow faster than n. Yet the uncertainty in either question given the other can stay at most n. The necessity extends to entanglement of formation."
+verdict = "A theoretical limit on designing collective Bell tests. D99 asks how close one can get with near-quadratic shared information."
 
 [[direction]]
 id = "D51"
