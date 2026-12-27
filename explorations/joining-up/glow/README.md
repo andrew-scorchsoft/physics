@@ -1,5 +1,7 @@
 # Classical gravity: the hidden rest frame has to sit in the average pull
 
+> **Changes are on the way.** A [final referee](REFEREE-FINAL.md) found the main proofs sound but four things wrong here. The setting must say that any other noise is independent of the record, or there's a counterexample. Equation (3) is wrong for noise from decoherence, though the theorem can be repaired. The tests at 52 micrometres are of the pull between masses, not on light. And "at least 25 powers of ten" is the figure for any mix, not for the trace-only pull.
+
 **27 December 2026. AI work, checked by other AI agents. No specialist has checked it. It doesn't meet the project's bar.** It answers part of a question that Mario Caponi left open on 11 December 2026: open question 4 of [Zenodo 25095780](https://zenodo.org/records/25095780). He argues, tentatively, that if gravity comes from a classical record, then causality forces empty space to glow. We support that, work out the least glow, and ask who has to break relativity to keep it finite.
 
 ## The short answer

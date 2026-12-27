@@ -1,0 +1,5 @@
+A. pairs from two equal kicks at rest: record noise / D noise = 0.5817   expected (X0-2)/X0 = 0.5775
+B. least value / bound: 0.9999999999999996   (R2 / 2 r^2 R0 is always 1.0 : the two are equal, so the sum is 2|F2| R2 at EVERY phase)
+C. a=1.00: 1.815000 1.815000   28.830000 28.830000
+C. a=0.33: 1.815000 1.815000   1.333333 1.333333
+C. a=-1.00: 1.815000 1.815000   52.920000 52.920000
