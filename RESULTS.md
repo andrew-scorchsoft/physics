@@ -175,6 +175,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R170](#r170) | Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly. | 🔢 Numerical |  | [notes](explorations/joining-up/stars) |
 | [R176](#r176) | If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength. | ✅ Proved | 👥 Found twice | [notes](explorations/joining-up/no-entangling) |
 | [R177](#r177) | If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/no-entangling/joint-kicks) |
+| [R219](#r219) | At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/exact) |
+| [R220](#r220) | Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost. | ✅ Proved | ✍️ Worked out again | [notes](explorations/joining-up/causal-flashes) |
+| [R221](#r221) | Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out) |
+| [R222](#r222) | A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out) |
+| [R223](#r223) | If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked. | 🔢 Numerical |  | [notes](explorations/joining-up/way-out/slow-branch) |
 
 ## Details
 
@@ -1683,7 +1688,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Not entangling sets a least amount of random kicking, fixed by the pull and the drag. If those look the same at every boost, so does the least kicking, and there's no top boost. An agent given only the question proved the same thing another way, and two referees passed it.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Flat space, weak forces, and each random kick acts on one kind of matter through local operators. Drag with a preferred frame, or gravity that acts only on particles already there, gets round it. Lab tests of entanglement can't reach the energies it needs. The key inequality was known for simple systems.
-- **Used in:** [D65](DIRECTIONS.md#d65)
+- **Used in:** [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89)
 - **Source:** [notes](explorations/joining-up/no-entangling)
 
 <a id="r177"></a>
@@ -1693,6 +1698,56 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The flashes are built from whole wave packets, and nobody has shown that they can be causal. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
+- **Weak point:** The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating.
 - **Used in:** [D65](DIRECTIONS.md#d65)
 - **Source:** [notes](explorations/joining-up/no-entangling/joint-kicks)
+
+<a id="r219"></a>
+### R219 · ✅ Proved
+
+**At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T.**
+
+- **Why:** Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
+- **Used in:** [D89](DIRECTIONS.md#d89)
+- **Source:** [notes](explorations/joining-up/exact)
+
+<a id="r220"></a>
+### R220 · ✅ Proved
+
+**Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost.**
+
+- **Why:** The model is written down and its algebra was checked with explicit matrices. It looks far into the past, which makes false alarms rare if the pushing matter has mass. A referee checked it, and an agent given only the question reached the same answer.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A first-order toy model with scalar fields, not gravity. The mean square of the glow is infinite. The price assumes that the pull comes from kicks in a region that doesn't grow. That looking back makes false alarms rare was known.
+- **Source:** [notes](explorations/joining-up/causal-flashes)
+
+<a id="r221"></a>
+### R221 · 🔢 Numerical
+
+**Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28.**
+
+- **Why:** Less glow means more delay, by a sum rule, and a late pull brakes neutron stars. Several agents got the number with separate code, one from the question alone.
+- **Weak point:** It trusts Einstein's pull on light down to 40 micrometres, which nobody has tested, and uses a weak-field formula for neutron stars. A clock that falls with the star escapes, and so do filters that depend on wavelength in a rough way. The braking and the need for no average delay were known (Yang and others, Caponi).
+- **Source:** [notes](explorations/joining-up/way-out)
+
+<a id="r222"></a>
+### R222 · 🔢 Numerical
+
+**A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law.**
+
+- **Why:** The response is written down. It's causal and never stronger than Einstein's. Two referees tried to break it. One found that our earlier length, 0.65 nanometres, would ionise hydrogen too fast, and we corrected it.
+- **Weak point:** It's a formula written by hand, not a theory. It needs a preferred frame, and nobody knows if it's stable once matter reacts back, or how much of the broken relativity leaks into matter.
+- **Used in:** [D88](DIRECTIONS.md#d88)
+- **Source:** [notes](explorations/joining-up/way-out)
+
+<a id="r223"></a>
+### R223 · 🔢 Numerical
+
+**If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked.**
+
+- **Why:** A known dispersion relation ties the braking to the difference between the pull at rest and the pull that the sky allows for fast pairs of light. Three agents and our own code checked the relation.
+- **Weak point:** The braking can hide at 0.99998 of light speed, where nothing dense moves, so no measurement has to see it. The sky part is a numerical bound and trusts the pull on light down to 40 micrometres.
+- **Used in:** [D88](DIRECTIONS.md#d88)
+- **Source:** [notes](explorations/joining-up/way-out/slow-branch)

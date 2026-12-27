@@ -11,12 +11,6 @@
 # Say "we found no earlier example". Don't upgrade search or paper without doing the work.
 
 [[write]]
-title = "What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum"
-finds = ["N91", "N99"]
-why = "Two theorems make one point: a preferred frame in the noise isn't enough, it has to be in the average law. One closes a repair that a 2026 paper sketched. The other answers part of what a 2022 community paper asked for."
-needs = "Write it, keep to lowest order in the title, and get a fresh referee for the merged text. Search again, separately, for the joint-kicks part. The flash model and its exact floor get one section, not the headline."
-
-[[write]]
 title = "Checking published stability rules for Higgs models"
 finds = ["N10", "N11"]
 why = "A practical list of rules to avoid, with exact examples, plus one complete rule to use."
@@ -1149,9 +1143,9 @@ closest = "Caponi (Zenodo 25095780) argues tentatively that such a theory must g
 ours = "Only the average has to be relativistic for the rate to be infinite, whatever frame the noise has. The second-order version covers electrons and any mix of pulls. We found no earlier example."
 search = "full"
 searched = "27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, with citing papers read by title. The electron version wasn't searched separately. See glow/SEARCH-FINAL.md."
-paper = "worth writing"
-paper_note = "Best joined with the no-entangling version."
-tell = "Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested until the paper is written and refereed."
+paper = "G23"
+paper_note = "It's Theorem 3 of the paper."
+tell = "Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested: the paper (G23) is written, but no specialist has checked it."
 
 [[find]]
 id = "N92"
@@ -1215,6 +1209,46 @@ closest = "Fabiano and others (2603.26075) have the least noise for slow masses.
 ours = "The step from 'can't entangle' and a relativistic average law to a runaway vacuum, in field theory and with drag included. Also the flash model that shows where it stops working. We found no earlier example."
 search = "full"
 searched = "27 December 2026, twice, by a separate agent: INSPIRE, arXiv, Zenodo, GitHub and the web. See no-entangling/SEARCH.md and SEARCH-FINAL.md. The joint-kicks part had only a short search, by its own author."
-paper = "worth writing"
-paper_note = "One paper with N91. A referee would accept the pair as a regular specialist article after minor changes, not a letter."
-tell = "A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested until the paper is written and refereed."
+paper = "G23"
+paper_note = "It's Theorem 2 of the paper."
+tell = "A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested: the paper (G23) is written, but no specialist has checked it."
+
+[[find]]
+id = "N123"
+title = "At any strength, gravity that can't entangle matter and responds the same way at every speed fills empty space with particles."
+use = "People who build theories of gravity that isn't quantum, and people who study noise in relativistic field theory. It removes the escape of making gravity's random kicks rare and violent, unless heat pays for it."
+size = "useful"
+results = ["R219"]
+closest = "Verch and Werner (quant-ph/0403089) have the inequality. Falcone and Conti (2509.11599) have a response paid for by false alarms, for local detectors. Myrvold and Piccione have the case of relativistic noise."
+ours = "The sum over boosts for an agent that can't entangle, at any strength. We found no earlier example."
+search = "full"
+searched = "27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md."
+paper = "G23"
+paper_note = "It's Theorem 1 of the paper."
+
+[[find]]
+id = "N124"
+title = "A causal model of random flashes that pushes matter in a relativistic way, entangles nothing and keeps empty space's average glow finite, with the price it has to pay."
+use = "People who build collapse models and want a relativistic one that includes a pull."
+size = "useful"
+results = ["R220"]
+closest = "Unruh and Wald (hep-th/9503024) have the idea of effects that are rare in the vacuum and violent elsewhere. Buchholz and Roberts (1304.2794) credit the look-back fact to Sadowski and Woronowicz."
+ours = "The model, and the bound on heat plus loss of coherence. We found no earlier example."
+search = "full"
+searched = "27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md."
+paper = "G23"
+paper_note = "It's section 5 of the paper."
+
+[[find]]
+id = "N125"
+title = "A least delay for classical gravity from the dark night sky, which the double pulsar rules out by a factor of millions, and what still escapes."
+use = "People who propose delayed or filtered gravity, or measure a delay in the laboratory. It says which kinds pulsars already exclude."
+size = "useful"
+results = ["R221", "R222", "R223"]
+closest = "Yang and others (1504.02545) have the braking and the pulsar limits. Caponi's note (Zenodo 25095781) has the need for no average delay and the forced amplification. The dispersion relation is standard (1506.06747, 2012.07522)."
+ours = "The least delay in seconds, the filter with slow sound, and the step from a dark sky and Newton's law to braking. We found no earlier example of these."
+search = "full"
+searched = "27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md."
+paper = "G23"
+paper_note = "It's section 6 of the paper."
+tell = "Fadel and Vinante (2611.06893) propose measuring a delay in gravity at megahertz rates. No email suggested: the limit depends on what kind of delay it is, and we haven't read their paper in full."

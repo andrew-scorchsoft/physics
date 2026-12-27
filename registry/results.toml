@@ -1317,4 +1317,46 @@ status = "proved"
 checked = "again"
 claim = "If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds."
 why = "The flash model is explicit and a referee checked it with separate code. The floor follows from an exact inequality for anything that can't entangle, plus a count of packets."
-weak = "The flashes are built from whole wave packets, and nobody has shown that they can be causal. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating."
+weak = "The flashes here are built from whole wave packets. R220 has causal ones. The floor assumes a uniform exact response, a helper system beside the source and, for bosons, limited heating."
+
+[[result]]
+id = "R219"
+exploration = "explorations/joining-up/exact"
+status = "proved"
+checked = "again"
+claim = "At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T."
+why = "Not being able to entangle puts the vacuum's own glow above the square of the response. Boosted copies need their share too, and there's no top boost. Three referees worked it out again with their own algebra or code."
+weak = "Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005)."
+
+[[result]]
+id = "R220"
+exploration = "explorations/joining-up/causal-flashes"
+status = "proved"
+checked = "again"
+claim = "Rare, violent flashes that hit two kinds of matter at once can respect cause and effect, entangle nothing, have a relativistic pull and drag, and still make particles from empty space at a finite average rate. The price is that heat plus loss of coherence must grow faster than the square of the boost."
+why = "The model is written down and its algebra was checked with explicit matrices. It looks far into the past, which makes false alarms rare if the pushing matter has mass. A referee checked it, and an agent given only the question reached the same answer."
+weak = "A first-order toy model with scalar fields, not gravity. The mean square of the glow is infinite. The price assumes that the pull comes from kicks in a region that doesn't grow. That looking back makes false alarms rare was known."
+
+[[result]]
+id = "R221"
+exploration = "explorations/joining-up/way-out"
+status = "numerical"
+claim = "Suppose that gravity is a classical field with independent noise, and that a causal filter on a cosmic clock acts on its pull and never makes it stronger than Einstein's. Then keeping the night sky dark needs an average delay of at least 5.9 x 10^-22 seconds. The double pulsar allows about 1 x 10^-28."
+why = "Less glow means more delay, by a sum rule, and a late pull brakes neutron stars. Several agents got the number with separate code, one from the question alone."
+weak = "It trusts Einstein's pull on light down to 40 micrometres, which nobody has tested, and uses a weak-field formula for neutron stars. A clock that falls with the star escapes, and so do filters that depend on wavelength in a rough way. The braking and the need for no average delay were known (Yang and others, Caponi)."
+
+[[result]]
+id = "R222"
+exploration = "explorations/joining-up/way-out"
+status = "numerical"
+claim = "A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law."
+why = "The response is written down. It's causal and never stronger than Einstein's. Two referees tried to break it. One found that our earlier length, 0.65 nanometres, would ionise hydrogen too fast, and we corrected it."
+weak = "It's a formula written by hand, not a theory. It needs a preferred frame, and nobody knows if it's stable once matter reacts back, or how much of the broken relativity leaks into matter."
+
+[[result]]
+id = "R223"
+exploration = "explorations/joining-up/way-out/slow-branch"
+status = "numerical"
+claim = "If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked."
+why = "A known dispersion relation ties the braking to the difference between the pull at rest and the pull that the sky allows for fast pairs of light. Three agents and our own code checked the relation."
+weak = "The braking can hide at 0.99998 of light speed, where nothing dense moves, so no measurement has to see it. The sky part is a numerical bound and trusts the pull on light down to 40 micrometres."

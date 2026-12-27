@@ -187,8 +187,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D47 · Do the B and C contributions agree exactly at finite rank?](DIRECTIONS.md#d47) 🌱 Ours | Not linked to one yet |
 | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](DIRECTIONS.md#d48) 🌱 Ours | Not linked to one yet |
 | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS.md#d56) 🌱 Ours | Not linked to one yet |
-| [D65 · Can causal flashes keep empty space quiet if gravity can't entangle?](DIRECTIONS.md#d65) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285), [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) |
 | [D66 · Does the evidence for a negative trace anomaly in neutron stars survive a change of prior?](DIRECTIONS.md#d66) 🌱 Ours | Not linked to one yet |
+| [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](DIRECTIONS.md#d88) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
+| [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](DIRECTIONS.md#d89) 🌱 Ours | [Q0285 · Which theories with classical gravity and quantum matter make sense?](explorations/open-problems/areas/gravity-quantum-tests.md#q0285) |
 
 ## By area
 

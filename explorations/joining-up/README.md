@@ -10,7 +10,7 @@ We looked for places where our own results, put together, answer a question that
 
 | If gravity... | ...and this looks the same at every speed | Then |
 | --- | --- | --- |
-| can't entangle, at any strength ([exact](exact/README.md)) | its response to matter in superposition with nothing (not zero), and the extra heat | the particles made in a run of length T number at least of order T³, switching included |
+| can't entangle, at any strength ([exact](exact/README.md), R219) | its response to matter in superposition with nothing (not zero), and the extra heat | the particles made in a run of length T number at least of order T³, switching included |
 | can't entangle, is weak, with no joint kicks ([no-entangling](no-entangling/README.md), R176) | pull and drag | empty space can't make particles at a rate that's both finite and first order |
 | is a classical field with otherwise independent noise ([glow](glow/README.md), R164 to R166) | pull | empty space makes light at an infinite rate |
 
@@ -20,11 +20,11 @@ We looked for places where our own results, put together, answer a question that
 
 | Way out | What we found |
 | --- | --- |
-| [Rare, violent flashes](causal-flashes/README.md) that hit both kinds of matter | They *can* respect cause and effect, and keep the average glow finite. The price is heat that grows without limit in fast matter's surroundings. A first-order toy model, not gravity |
-| [A pull that arrives late](way-out/README.md), on a cosmic clock | A dark sky needs a delay about six million times longer than the double pulsar allows, if Einstein's pull on light holds down to 40 micrometres |
+| [Rare, violent flashes](causal-flashes/README.md) that hit both kinds of matter (R220) | They *can* respect cause and effect, and keep the average glow finite. The price is heat that grows without limit in fast matter's surroundings. A first-order toy model, not gravity |
+| [A pull that arrives late](way-out/README.md), on a cosmic clock (R221) | A dark sky needs a delay about six million times longer than the double pulsar allows, if Einstein's pull on light holds down to 40 micrometres |
 | A finely tuned filter with no average delay | Survives, but has to be tuned to about five parts in a billion or better |
-| [A medium with slow sound](way-out/README.md) | Survives without tuning. It's a response written by hand, not a theory |
-| [Must something still brake?](way-out/slow-branch/REPORT.md) | Yes, if the pull is never stronger than Einstein's. But it can hide at speeds so near light's that nothing we know of would show it |
+| [A medium with slow sound](way-out/README.md) (R222) | Survives without tuning. It's a response written by hand, not a theory |
+| [Must something still brake?](way-out/slow-branch/REPORT.md) (R223) | Yes, if the pull is never stronger than Einstein's. But it can hide at speeds so near light's that nothing we know of would show it |
 
 ## The other three pairings
 
@@ -47,6 +47,10 @@ Each folder has a `DEAD-ENDS.md`. The ones worth knowing:
 - **"Noise is otherwise free" in the glow result.** FALSE. Noise tied to the record gets round it.
 - **"3,584 is the smallest number of families"** in [an earlier folder](../wave-2/t17-101/README.md). FALSE. An exact set has 512.
 - **"Today's stars are nowhere near" the 0.3126 limit.** FALSE. We'd missed a new radius.
+
+## What it leaves open
+
+[D88](../../DIRECTIONS.md#d88): can a real medium keep space dark without braking slow stars? [D89](../../DIRECTIONS.md#d89): how much entangling must gravity be capable of? The paper lists four more. [D66](../../DIRECTIONS.md#d66) is about neutron stars.
 
 ## How it was done
 

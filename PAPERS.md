@@ -373,6 +373,19 @@ Why do three different families of black hole index calculations look identical?
 - **AI used:** OpenAI Codex with parallel literature searches, derivations, numerical checks and proof review
 - **Checks so far:** Separate readers checked the assembled proof, including the endpoint multiplicities and the Jacobian. Two methods agree in 48 cases. Independent product calculations cover ranks 3 and 200 and a high-precision rank-four difference. Twelve synthetic grids test the diagonal cancellation.
 
+<a id="g23"></a>
+## G23 · A quiet vacuum or a relativistic average
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-23/quiet-vacuum-or-relativistic-average.pdf) · [Source and files](papers/gravity/gravity-23)
+
+If gravity isn't quantum it has to jostle matter at random. This asks whether a preferred state of rest can hide in that jostling, and finds that for two wide kinds of theory it can't: either gravity's average effects show it too, or empty space fills with particles.
+
+**Verdict:** Three theorems in flat space, two of them at lowest order. They narrow what a non-quantum gravity can look like, and list the ways out, some of which survive every test we tried. They don't show that gravity is quantum. No specialist has checked the proofs.
+
+- **What it leaves open:** Can a real medium, and not just a formula, keep space dark without braking slow stars? Is there a full theory whose pull is Einstein's and whose drag has a rest frame? Can flashes driven by energy keep slow matter cool? For pairs of particles, does a steady response force a steady glow? And how much entangling does gravity need, for a given pull, if space is to stay dark?
+- **AI used:** Claude, with parallel agents for proofs, searches and checks
+- **Checks so far:** Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search.
+
 <a id="f01"></a>
 ## F01 · The price of a conspiracy
 

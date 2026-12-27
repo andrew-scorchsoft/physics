@@ -36,6 +36,7 @@ flowchart TD
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
     G18["G18<br/>Finite Bethe correction"]
+    G23["G23<br/>Quiet vacuum"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -149,8 +150,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R156](RESULTS.md#r156) Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | None | [D56](DIRECTIONS.md#d56) |
 | [R169](RESULTS.md#r169) If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside. | None | [D66](DIRECTIONS.md#d66) |
 | [R170](RESULTS.md#r170) Whether today's star data disfavour sound slower than 1/3 of light's speed squared depends on whose radius for PSR J0437-4715 you use: the best fit gets worse by about 7 in chi-squared with one team's, and by 1 to 2 with two others. Nothing in the best fits needs a negative trace anomaly. | None | [D66](DIRECTIONS.md#d66) |
-| [R176](RESULTS.md#r176) If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength. | None | [D65](DIRECTIONS.md#d65) |
+| [R176](RESULTS.md#r176) If a weak force between two kinds of matter can't entangle them, its average pull is causal and relativistic, and so is the drag on the kind that pushes, then it can't make particles from empty space at a rate that is both finite and first order in its strength. | None | [D65](DIRECTIONS.md#d65), [D89](DIRECTIONS.md#d89) |
 | [R177](RESULTS.md#r177) If one random kick may hit both kinds of matter at once, that argument fails: rare, violent flashes give a relativistic pull, no entangling and a finite glow. An exact floor still holds, and it grows as the cube of the top boost up to which relativity holds. | None | [D65](DIRECTIONS.md#d65) |
+| [R219](RESULTS.md#r219) At any strength, if an agent can't entangle two kinds of matter, and its response to matter in superposition with empty space isn't zero and is as strong, with no more extra heat, at every boost, then empty space makes at least of order T cubed particles per unit volume in a run of length T. For single bosons that respond throughout the run, the number at each momentum also grows at least in proportion to T. | None | [D89](DIRECTIONS.md#d89) |
+| [R222](RESULTS.md#r222) A pull that acts through a medium with sound slower than light can keep empty space dark without fine tuning and without braking anything slower than that sound. For sound at a tenth of light speed and a length of 1.5 nanometres it passes the measured sky and Newton's law. | None | [D88](DIRECTIONS.md#d88) |
+| [R223](RESULTS.md#r223) If gravity is a classical field with independent noise, and one causal filter, the same in all directions, acts on its whole pull and never makes it stronger than Einstein's, then a dark sky and Newton's law at a millimetre together mean that something slower than light must be braked. | None | [D88](DIRECTIONS.md#d88) |
 
 ## The thread running through it
 

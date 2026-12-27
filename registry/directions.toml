@@ -815,7 +815,7 @@ searched = "27 December 2026. See weak/wprior.md and the earlier D48 search on s
 [[direction]]
 id = "D65"
 title = "Can causal flashes keep empty space quiet if gravity can't entangle?"
-status = "active"
+status = "done"
 question = "If one random kick can hit two kinds of matter at once, is there a causal, local theory that can't entangle them, has a relativistic average law and makes particles from empty space at a finite rate? Or does causality forbid it?"
 why = "It's the largest gap in R176. The newest models of classical gravity use exactly such kicks. A proof that causality forbids it would leave non-entangling gravity with no quiet, relativistic version. An example would show how to build one."
 first = "Take the flash model behind R177 and ask whether its rare, violent flashes can be made from local field operators. Test whether causality limits how much heat fast matter can cause, since that is the condition the flashes break."
@@ -829,6 +829,8 @@ helps = [
   { id = "Q0285", how = "narrows", why = "It would settle whether any relativistic rule that can't entangle keeps empty space quiet, at least in flat space." },
   { id = "Q0286", how = "narrows", why = "Flashes are a collapse law, so a proof either way tells people whether that route to relativity is open." },
 ]
+outcome = "It depends on what the average law includes. If only the pull and the drag have to be relativistic, yes, at first order: there's an explicit causal model with a finite average glow (R220). If heat and loss of coherence have to be relativistic too, no. The model is a toy with scalar fields, and its mean square is infinite."
+verdict = "The gap in R176 is real, but it has a price that can be stated. No model of gravity itself does this yet. Not a breakthrough. No specialist has checked it."
 
 [[direction]]
 id = "D66"
@@ -843,3 +845,37 @@ notes = "explorations/joining-up/stars"
 spark = "CHECK.md: in an imitation of their method, changing only the prior moved the factor from 1.4 to 2.6 while the best fits stayed level. It never reached their 5.6, so it doesn't settle the matter."
 closest = "Essick and others (2305.07411) give the general warning about priors. We found no best-fit test of the sign."
 searched = "27 December 2026, in stars/CHECK.md."
+
+[[direction]]
+id = "D88"
+title = "Can a real medium keep a classical gravity's vacuum dark without braking slow stars?"
+status = "idea"
+question = "Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it?"
+why = "It's the way out that survived every test in Gravity 23 without fine tuning, but it's only a formula. A working medium would be a non-quantum gravity that keeps space dark at lowest order. A proof that none exists would close the last untuned filter we know."
+first = "Take the slow-sound filter in R222, write it as a chain of ordinary waves, give those waves energy and let them gravitate. Then check the sign of the energy they exchange with a slow star, and work out how much broken relativity leaks into matter."
+kill = "The medium has runaway solutions for every choice of sound speed, or the leak into matter beats the published limits."
+from = ["R222", "R223"]
+notes = "explorations/joining-up/way-out"
+spark = "The sound-cone referee found that the filter gives energy to some sources and takes it from others, and couldn't tell whether matter plus medium is stable."
+closest = "Pospelov and Shang (1010.5249) work out the leak into matter when only quantum gravity breaks relativity. Pearle (0804.3427) has collapse noise that carries energy, but with no equation of motion. Einstein-aether and superfluid models are real media, but none is joined to a classical-record theory."
+searched = "27 December 2026, in joining-up/paper/SEARCH.md, claims I and K. No example and no no-go found."
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would add a working classical theory to the list, or cross one route off it." },
+]
+
+[[direction]]
+id = "D89"
+title = "How much entangling must gravity be capable of if empty space is to stay dark?"
+status = "idea"
+question = "Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull?"
+why = "Experiments will measure how much two masses entangle, not just whether they do. A formula that trades entangling against glow would turn a measured amount into a statement about the vacuum. It would also show whether a slightly non-quantum gravity is any safer than a fully classical one."
+first = "Take the key inequality behind R219 and allow the partial transpose to fail by a fixed amount. Work out the one-oscillator example first, then add up over boosts."
+kill = "An arbitrarily small amount of entangling already allows a perfectly dark vacuum with the full pull."
+from = ["R219", "R176"]
+notes = "explorations/joining-up/exact"
+spark = "Lemma 1 of Gravity 23 uses the test for no entangling as a yes or no. The one-oscillator example meets its bound exactly, so any slack must come from entangling."
+closest = "Fabiano and others (2603.26075) and Panwar and Chaturvedi (2611.21546) trade entangling against noise for slow masses. Namiki (1511.03321) bounds how good a channel can be if it carries only a few levels of coherence."
+searched = "27 December 2026, in joining-up/paper/SEARCH.md, claim J. Partly answered for slow masses. We found nobody who asks it for relativistic fields and the vacuum."
+helps = [
+  { id = "Q0285", how = "narrows", why = "It would say how close to classical gravity can be, not only whether it's classical." },
+]

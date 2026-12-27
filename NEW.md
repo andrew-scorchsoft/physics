@@ -62,9 +62,12 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
-| [N91](#n91) | Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit. | 🔢 Numerical | 🔎 Full search | Worth a paper |
+| [N91](#n91) | Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit. | 🔢 Numerical | 🔎 Full search | In [G23](PAPERS.md#g23) |
 | [N92](#n92) | One simple group can hold gravity, the forces and an odd number of families with ordinary spins only if its cubic index is odd, or it's Spin(3,11) or Spin(7,7). | ✅ Proved | 🔎 Full search | Maybe a paper |
-| [N99](#n99) | Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N99](#n99) | Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum. | ✅ Proved | 🔎 Full search | In [G23](PAPERS.md#g23) |
+| [N123](#n123) | At any strength, gravity that can't entangle matter and responds the same way at every speed fills empty space with particles. | ✅ Proved | 🔎 Full search | In [G23](PAPERS.md#g23) |
+| [N124](#n124) | A causal model of random flashes that pushes matter in a relativistic way, entangles nothing and keeps empty space's average glow finite, with the price it has to pay. | ✅ Proved | 🔎 Full search | In [G23](PAPERS.md#g23) |
+| [N125](#n125) | A least delay for classical gravity from the dark night sky, which the double pulsar rules out by a factor of millions, and what still escapes. | 🔢 Numerical | 🔎 Full search | In [G23](PAPERS.md#g23) |
 
 ## Small, but we found nobody who'd done it
 
@@ -112,7 +115,6 @@ The strongest case comes first. None of these is ready yet.
 
 | Paper | Built from | Why | What it needs first |
 | --- | --- | --- | --- |
-| **What gravity gives up if it isn't quantum: a relativistic average or a quiet vacuum** | [N91](#n91), [N99](#n99) | Two theorems make one point: a preferred frame in the noise isn't enough, it has to be in the average law. One closes a repair that a 2026 paper sketched. The other answers part of what a 2022 community paper asked for. | Write it, keep to lowest order in the title, and get a fresh referee for the merged text. Search again, separately, for the joint-kicks part. The flash model and its exact floor get one section, not the headline. |
 | **Checking published stability rules for Higgs models** | [N10](#n10), [N11](#n11) | A practical list of rules to avoid, with exact examples, plus one complete rule to use. | Tell the authors first, check the journal versions we couldn't open, and get our reading of the 2025 erratum checked. |
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
@@ -1108,14 +1110,14 @@ The strongest case comes first. None of these is ready yet.
 <a id="n91"></a>
 ### N91 · Classical gravity can't hide its preferred frame in the noise alone: if the average pull is relativistic, empty space glows without limit.
 
-🔢 Numerical · 🔎 Full search · Worth a paper
+🔢 Numerical · 🔎 Full search · In [G23](PAPERS.md#g23)
 
 - **Who could use it:** People building classical-quantum theories of gravity. One published repair puts the frame in the noise only, and this says that isn't enough.
 - **Closest earlier work:** Caponi (Zenodo 25095780) argues tentatively that such a theory must glow. Pearle, Myrvold, and Piccione and Bassi had the fully relativistic case. Oppenheim and Sajjad (2605.05375, Appendix C) sketch the repair.
 - **What we add:** Only the average has to be relativistic for the rate to be infinite, whatever frame the noise has. The second-order version covers electrons and any mix of pulls. We found no earlier example.
 - **What we searched:** 27 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web, with citing papers read by title. The electron version wasn't searched separately. See glow/SEARCH-FINAL.md.
-- **Paper:** Best joined with the no-entangling version.
-- **Who might want to know:** Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested until the paper is written and refereed.
+- **Paper:** It's Theorem 3 of the paper.
+- **Who might want to know:** Answers part of open question 4 in Caponi's note of 11 December 2026. No email suggested: the paper (G23) is written, but no specialist has checked it.
 - **The full record:** [R164](RESULTS.md#r164), [R165](RESULTS.md#r165), [R166](RESULTS.md#r166)
 
 <a id="n92"></a>
@@ -1173,15 +1175,54 @@ The strongest case comes first. None of these is ready yet.
 <a id="n99"></a>
 ### N99 · Gravity that can't entangle matter has to give up a relativistic average law, exact causality, single kicks or a quiet vacuum.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G23](PAPERS.md#g23)
 
 - **Who could use it:** People who build models of gravity that can't entangle. They can say which way out they take, and write down the drag that most models leave out.
 - **Closest earlier work:** Fabiano and others (2603.26075) have the least noise for slow masses. Benatti, Gebbia and Pisoni (2305.05008) and Mari, Zippilli and Vitali (2504.05998) have the key inequality for simple systems. Carney (2108.06320) covers gravity that does entangle.
 - **What we add:** The step from 'can't entangle' and a relativistic average law to a runaway vacuum, in field theory and with drag included. Also the flash model that shows where it stops working. We found no earlier example.
 - **What we searched:** 27 December 2026, twice, by a separate agent: INSPIRE, arXiv, Zenodo, GitHub and the web. See no-entangling/SEARCH.md and SEARCH-FINAL.md. The joint-kicks part had only a short search, by its own author.
-- **Paper:** One paper with N91. A referee would accept the pair as a regular specialist article after minor changes, not a letter.
-- **Who might want to know:** A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested until the paper is written and refereed.
+- **Paper:** It's Theorem 2 of the paper.
+- **Who might want to know:** A 2022 community paper by Carney and others (2203.11846) asks for no-go theorems of this kind. No email suggested: the paper (G23) is written, but no specialist has checked it.
 - **The full record:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177)
+
+<a id="n123"></a>
+### N123 · At any strength, gravity that can't entangle matter and responds the same way at every speed fills empty space with particles.
+
+✅ Proved · 🔎 Full search · In [G23](PAPERS.md#g23)
+
+- **Who could use it:** People who build theories of gravity that isn't quantum, and people who study noise in relativistic field theory. It removes the escape of making gravity's random kicks rare and violent, unless heat pays for it.
+- **Closest earlier work:** Verch and Werner (quant-ph/0403089) have the inequality. Falcone and Conti (2509.11599) have a response paid for by false alarms, for local detectors. Myrvold and Piccione have the case of relativistic noise.
+- **What we add:** The sum over boosts for an agent that can't entangle, at any strength. We found no earlier example.
+- **What we searched:** 27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md.
+- **Weak point:** Flat space. The cubic count includes particles made by switching the force on and off. For pairs, a steady long-run rate isn't shown. The response is exact and end to end, so it can't be read off from Newton's law. The key inequality was known (Verch and Werner, 2005).
+- **Paper:** It's Theorem 1 of the paper.
+- **The full record:** [R219](RESULTS.md#r219)
+
+<a id="n124"></a>
+### N124 · A causal model of random flashes that pushes matter in a relativistic way, entangles nothing and keeps empty space's average glow finite, with the price it has to pay.
+
+✅ Proved · 🔎 Full search · In [G23](PAPERS.md#g23)
+
+- **Who could use it:** People who build collapse models and want a relativistic one that includes a pull.
+- **Closest earlier work:** Unruh and Wald (hep-th/9503024) have the idea of effects that are rare in the vacuum and violent elsewhere. Buchholz and Roberts (1304.2794) credit the look-back fact to Sadowski and Woronowicz.
+- **What we add:** The model, and the bound on heat plus loss of coherence. We found no earlier example.
+- **What we searched:** 27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md.
+- **Weak point:** A first-order toy model with scalar fields, not gravity. The mean square of the glow is infinite. The price assumes that the pull comes from kicks in a region that doesn't grow. That looking back makes false alarms rare was known.
+- **Paper:** It's section 5 of the paper.
+- **The full record:** [R220](RESULTS.md#r220)
+
+<a id="n125"></a>
+### N125 · A least delay for classical gravity from the dark night sky, which the double pulsar rules out by a factor of millions, and what still escapes.
+
+🔢 Numerical · 🔎 Full search · In [G23](PAPERS.md#g23)
+
+- **Who could use it:** People who propose delayed or filtered gravity, or measure a delay in the laboratory. It says which kinds pulsars already exclude.
+- **Closest earlier work:** Yang and others (1504.02545) have the braking and the pulsar limits. Caponi's note (Zenodo 25095781) has the need for no average delay and the forced amplification. The dispersion relation is standard (1506.06747, 2012.07522).
+- **What we add:** The least delay in seconds, the filter with slow sound, and the step from a dark sky and Newton's law to braking. We found no earlier example of these.
+- **What we searched:** 27 December 2026, by an agent that wrote none of it: arXiv, INSPIRE, citing papers, Zenodo, GitHub and the web. The last three gave little. See joining-up/paper/SEARCH.md.
+- **Paper:** It's section 6 of the paper.
+- **Who might want to know:** Fadel and Vinante (2611.06893) propose measuring a delay in gravity at megahertz rates. No email suggested: the limit depends on what kind of delay it is, and we haven't read their paper in full.
+- **The full record:** [R221](RESULTS.md#r221), [R222](RESULTS.md#r222), [R223](RESULTS.md#r223)
 
 ## What we left out, and why
 
