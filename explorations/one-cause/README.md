@@ -29,6 +29,6 @@ Written down before any work.
 | --- | --- |
 | Full search for earlier work | Yes |
 | Solve the general question from scratch | No |
-| Try to break the link | Yes |
+| [Try to break the link](break/REPORT.md) | Yes. **Verdict: kill it.** They share one known line and little else |
 
 At the same time, three more agents are looking sideways across everything in the repo. That's in [look-sideways](../look-sideways/README.md).
