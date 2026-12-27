@@ -1,4 +1,4 @@
-"""Checks for GENERAL.md (D122). Needs numpy only. Runs in under two minutes.
+"""Checks for GENERAL.md (D122). Needs numpy only. Runs in under two minutes on a free core.
 
 1  spin-block formula against brute force on 2^n dimensions
 2  counts along x,y: finite n against the limiting two-mode squeezed state
@@ -7,6 +7,7 @@
 5  coherent-state kernel, its error and the uniform bound
 6  group commutator traces used in the two lower bounds
 7  mirrored test for noisy pairs
+8  algebra of mirrored observables, and the block form in the corollary
 """
 import numpy as np
 from math import lgamma, erf
@@ -181,4 +182,55 @@ for v in (1., .99, .9):
     psi = (u * np.sqrt(np.maximum(e, 0))).reshape(2, 2, 4)        # A,B,E
     M = psi.transpose(0, 2, 1).reshape(8, 2); R = M @ M.conj().T
     print("   v=%.2f" % v, [round(np.linalg.norm(np.kron(a, np.eye(4)) @ R - R @ np.kron(a, np.eye(4))), 5) for a in (X, Y)])
+print("8  algebra of mirrored observables: dimension, and whether counts along x,y,z give a fourth-root window")
+def algebra(rho_ab, da):
+    """orthonormal basis of {a on supp rho_A : [a, rho_AE]=0}, mirrored partners on B, mismatch of the block form"""
+    db = len(rho_ab) // da
+    e, u = np.linalg.eigh(rho_ab); k = e > 1e-12
+    psi = (u[:, k] * np.sqrt(e[k])).reshape(da, db, -1)
+    ra = np.einsum('abe,cbe->ac', psi, psi.conj()); w, v = np.linalg.eigh(ra); v = v[:, w > 1e-10]
+    psi = np.einsum('ai,abe->ibe', v.conj(), psi); d, dE = v.shape[1], psi.shape[2]
+    M = psi.transpose(0, 2, 1).reshape(d * dE, db); R = M @ M.conj().T
+    L = np.array([(np.kron(E, np.eye(dE)) @ R - R @ np.kron(E, np.eye(dE))).ravel()
+                  for E in np.eye(d * d).reshape(d * d, d, d)]).T
+    g, V = np.linalg.eigh(L.conj().T @ L)
+    B = [V[:, i].reshape(d, d) for i in range(d * d) if g[i] < 1e-14]
+    ra = v.conj().T @ np.einsum('abe,cbe->ac', np.einsum('ia,abe->ibe', v, psi), np.einsum('ia,abe->ibe', v, psi).conj()) @ v
+    phi, bad, mir = psi.transpose(1, 0, 2).reshape(db, d * dE), 0., []
+    for a in B:                                             # solve a psi = b psi for b on B
+        T = np.einsum('ij,jbe->bie', a, psi).reshape(db, d * dE)
+        b = T @ np.linalg.pinv(phi, rcond=1e-9); bad = max(bad, np.linalg.norm(b @ phi - T)); mir.append(b)
+    for a in B:                                             # <a^+ b_j> = tr(rho_A a^+ a_j), tracial
+        for a2, b2 in zip(B, mir):
+            c = np.einsum('ibe,ij,bc,jce->', psi.conj(), a.conj().T, b2, psi)
+            bad = max(bad, abs(c - np.trace(ra @ a.conj().T @ a2)), abs(np.trace(ra @ (a.conj().T @ a2 - a2 @ a.conj().T))))
+    return B, v, bad
+s0 = np.eye(2); sx, sy, sz = 2 * X, 2 * Y, np.diag([1., -1.])
+P = np.outer(bell, bell); W = np.eye(4) / 4
+flag = lambda ps, rs: sum(np.kron(p * r, np.diag(np.eye(len(ps))[i])) for i, (p, r) in enumerate(zip(ps, rs)))
+pauli = np.kron(s0, sx) @ P @ np.kron(s0, sx); deph = .85 * P + .15 * np.kron(s0, sz) @ P @ np.kron(s0, sz)
+up = np.zeros((3, 2)); up[0, 0] = up[1, 1] = 1; U = np.kron(up, s0)
+gone = np.kron(np.diag([0, 0, 1.]), s0 / 2); keep = U @ P @ U.T
+spin = lambda a, d: a / 2 if d == 2 else np.block([[a / 2, np.zeros((2, 1))], [np.zeros((1, 2)), np.zeros((1, 1))]])
+for name, r, d, dim, win in (("perfect", P, 2, 4, True), ("visibility 0.99", .99 * P + .01 * W, 2, 1, False),
+        ("1% replaced, told", flag((.99, .01), (P, W)), 2, 1, False), ("30% Pauli, told", flag((.7, .3), (P, pauli)), 2, 4, True),
+        ("z dephased", deph, 2, 2, False), ("30% lost, told", flag((.7, .3), (keep, gone)), 3, 5, True),
+        ("30% lost, not told", .7 * keep + .3 * gone, 3, 1, False)):
+    B, v, bad = algebra(r, d)
+    q = [v.conj().T @ spin(a, d) @ v for a in (sx, sy, sz)]
+    inside = [np.linalg.norm(a - sum(np.vdot(b, a) * b for b in B)) < 1e-6 for a in q]
+    w = any(inside[i] and inside[j] and np.linalg.norm(q[i] @ q[j] - q[j] @ q[i]) > 1e-6 for i in range(3) for j in range(i))
+    print("   %-20s dim %d  window %-5s  mismatch %.0e" % (name, len(B), w, bad))
+    assert len(B) == dim and w == win and bad < 1e-6
+# random state with hidden blocks d=1,2,3; multiplicity spaces of dimension 2 entangled with B and mixed
+def haar(d): return np.linalg.qr(rng.normal(size=(d, d)) + 1j * rng.normal(size=(d, d)))[0]
+T = np.zeros((12, 12 * 3), complex).reshape(12, 12, 3); o = 0
+for pk, dk in ((.2, 1), (.3, 2), (.5, 3)):
+    sig = rng.normal(size=(2, 2, 3)) + 1j * rng.normal(size=(2, 2, 3)); sig /= np.linalg.norm(sig)
+    for i in range(dk):
+        T[o + 2 * i:o + 2 * i + 2, o + 2 * i:o + 2 * i + 2] = np.sqrt(pk / dk) * sig
+    o += 2 * dk
+T = np.einsum('ia,jb,abe->ije', haar(12), haar(12), T).reshape(144, 3)
+B, v, bad = algebra(T @ T.conj().T, 12)
+print("   random blocks 1,2,3   dim %d  mismatch %.0e" % (len(B), bad)); assert len(B) == 14 and bad < 1e-6
 print("all checks passed")
