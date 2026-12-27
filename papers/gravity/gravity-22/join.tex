@@ -5,7 +5,7 @@ Use even functions $a_f,\mathcal K$ with $\mathcal K(0)=0$ and set
  W(0)=1,\quad w=W_\phi=\tfrac14\phi e^{\phi^2 a_f},\qquad
  U=8w^2-6W^2,\qquad K=e^{\mathcal K}.
 \]
-Initially take $\mathcal K=0$ and $a_f$ a sufficiently negative constant that $\sup W<L_1$ and $\sup U<-2$. On each finite step $w$ and $\mathcal K'$ and all their derivatives have rapidly decreasing tails. We explain how to preserve this in Section~\ref{limit}.
+Put $L_0=1$, $d_i=\log(L_i/h_i)$ with $h_i^3=12L_i/5$, including $i=0$. Initially take $\mathcal K=d_0(1-e^{-\phi^2})$ and $a_f$ a sufficiently negative constant that $\sup W<L_1$ and $\sup U<-2$. On each finite step $w$ and $\mathcal K'$ and all their derivatives have rapidly decreasing tails. We explain how to preserve this in Section~\ref{limit}.
 
 At step $j$ fix $h^3=12L_j/5$ and suppose $\ell_j=\sup W_{\rm old}<L_j$. Protect a field interval through $S_j$ containing the previous matches. Use $\alpha=\exp(\tau/k)$, with $\tau$ in a fixed compact subinterval of $(0,\infty)$ at this step. A quantity called negligible below is $O_M(k^M)$ for every fixed $M$ at a fixed step, uniformly over these $\tau$.
 
@@ -85,4 +85,4 @@ Write $v=\phi-\psi\ge0$. Continue $W_*$ exponentially and $\mathcal K_\phi$ by~\
  \frac{\D Y}{\D s}=
  \frac{(3-k)(Y^2-1)}{2(\sqrt{1+3(Y^2-1)/k}+Y)} .
 \]
-On $0\le s\le1$, the initially negligible $Y-1$ stays negligible by the same first-exit argument with $|Y-1|\le k^2$. Differentiation costs at most polynomial factors. Set the extended slope to $w_*+(1-\chi(s))(W_\phi-w_*)$ on this interval and to $w_*$ afterwards. This agrees smoothly through the horizon, remains positive and preserves all the bounds. From $v=1$ to $2$ blend this slope into $w_{\rm old}$ and $\mathcal K$ into the constant $d_j=\log(L_j/h_j)$ with a fixed smooth switch. Recover $W$ by integrating the resulting slope.
+On $0\le s\le1$, the initially negligible $Y-1$ stays negligible by the same first-exit argument with $|Y-1|\le k^2$. Differentiation costs at most polynomial factors. Set the extended slope to $w_*+(1-\chi(s))(W_\phi-w_*)$ on this interval and to $w_*$ afterwards. This agrees smoothly through the horizon, remains positive and preserves all the bounds. From $v=1$ to $2$ blend this slope into $w_{\rm old}$ and $\mathcal K$ into $\mathcal K_{\rm old}+d_j-\mathcal K_{\rm old}(+\infty)$ with a fixed smooth switch. Recover $W$ by integrating the resulting slope.

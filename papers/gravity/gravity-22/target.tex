@@ -1,6 +1,6 @@
 \newpage
 \section{An auxiliary exterior specified by an integral equation}\label{target}
-Work in $x=b/h\in(0,1]$ and use $\dot{\ }=x\partial_x$. At a smooth step take $0<k\ll1$, $\delta=k^\gamma$ and $\eta=\delta/\sqrt k$, with $1/2<\gamma<1$ fixed. We want a segment with an exponential potential and a slowly varying electric slope. Its lower end will be joined to the old solution. The following integral construction defines the segment all the way down to $x=0$ for calculation only.
+Work in $x=b/h\in(0,1]$ and use $\dot{\ }=x\partial_x$. At a smooth step take $0<k\ll1$, $\delta=\Lambda k$ and $\eta=\Lambda\sqrt k$. All small-$k$ estimates are uniform on each fixed compact interval of $\Lambda\ge1024$. We want a segment with an exponential potential and a slowly varying electric slope. Its lower end will be joined to the old solution. The following integral construction defines the segment all the way down to $x=0$ for calculation only.
 
 \subsection{Electric law}
 For a continuous trial $1\le G\le2$ on $[0,1]$, let
@@ -91,4 +91,4 @@ By dominated convergence $J\to1$ in $L^1$, $C_p\to2-x$, $r\to x^3$ and $m(0)\to5
 \[
  G_0(x)=1+\frac{4x^3}{5+5x+5x^2-3x^3}.
 \]
-This convergence holds in $C^1$ on each $[\epsilon,1]$ by the endpoint bounds and compactness. The endpoint averages give $G_0(1)=4/3$ and $c=O(\sqrt k)$ follows from $|\sin L_x|\le 2\sqrt k|\log x|$. Retaining the full integral equation at positive $k$ avoids differentiating a truncated small-$k$ expansion with respect to the field. Each such derivative could otherwise lose a power of $1/\sqrt k$.
+This convergence holds in $C^1$ on each $[\epsilon,1]$ by the endpoint bounds and compactness. The endpoint averages give $G_0(1)=4/3$ while $c=O(\sqrt k)$ follows from $|\sin L_x|\le 2\sqrt k|\log x|$. Retaining the full integral equation at positive $k$ avoids differentiating a truncated small-$k$ expansion with respect to the field. Each such derivative could otherwise lose a power of $1/\sqrt k$.
