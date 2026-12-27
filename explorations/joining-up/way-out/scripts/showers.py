@@ -2,7 +2,7 @@
 
 A. THE POISSON BOUND.  Z(p) = -i w chi(p).  If the hidden medium is locally passive, Re Z >= 0 in the forward tube, so
      Re Z(iY,0) >= int P_Y(q) w D(q) d^4q,   P_Y = (8/pi^3) Y^4 / |q^2 - (w+iY)^2|^4.
-   Checks the kernel (norm; reproduces a known function) and shows that D ~ k^4 rho(s) breaks passivity.
+   Checks the kernel (norm; reproduces a known function) and shows that D ~ k^4 rho(s) breaks passivity in the sense of PROOF.md section 7 (the medium itself is sound).
 B. AIR SHOWERS.  The drag that lets matter hand momentum P to the medium also acts in every collision.
    D = (8 pi G/s) Dh(s,k).  A collision emits  dn/dlnk = N_s(k) B,   N_s = int ds Dh/(pi s),
    where B is the number of gravitons per unit ln k that Einstein's theory gives, B = (4G/pi)|t|(ln(S/|t|)+1).

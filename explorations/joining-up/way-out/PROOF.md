@@ -1,15 +1,15 @@
 # Working: which ways out of the glow survive?
 
-**27 December 2026. AI work, written by one agent. Nobody has refereed it. No specialist has checked it.** It uses the two theorems in [glow](../glow/PROOF.md) and [no-entangling](../no-entangling/PROOF.md).
+**27 December 2026. AI work, written by one agent. [One AI referee](REFEREE.md) has read it, and the repairs are in ([list](#11-what-changed-since-the-referee)). Nobody has refereed the repairs. No specialist has checked any of it.** It uses the two theorems in [glow](../glow/PROOF.md) and [no-entangling](../no-entangling/PROOF.md).
 
 | Part | Label |
 | --- | --- |
-| Section 2: how fast the average must fall | PROVED at lowest order, not refereed |
-| Section 3: an explicit pull that is causal, stable and quiet | PROVED at lowest order, not refereed. The totals are NUMERICAL |
+| Section 2: how fast the average must fall | PROVED at lowest order. Read by one AI referee |
+| Section 3: an explicit pull that is causal, stable and quiet | PROVED at lowest order, as a response to a given source. Read by one AI referee. The totals are NUMERICAL |
 | Section 4: known physics | NUMERICAL, simple estimates |
-| Section 5: a delay drags moving stars, and pulsars forbid it | The drag formula is KNOWN. The clash with the glow is PROVED given the sky and pulsar numbers, which are NUMERICAL |
-| Section 7: drag that never hands energy back can't help | PROVED at first order, given the setting, not refereed |
-| Section 8: drag that does help would empty air showers | NUMERICAL, order of magnitude |
+| Section 5: a delay drags moving stars, and pulsars forbid it | The drag formula is KNOWN. The clash with the glow is PROVED given the setting, the two leaps and a weak-field star. The sky and pulsar numbers are NUMERICAL. Proposition 3 is the referee's, checked by the author, not by a second referee |
+| Section 7: a medium driven by the stress itself can't help | PROVED at first order, given the setting. Read by one AI referee. The repaired definition hasn't been refereed |
+| Section 8: would drag that helps empty air showers? | A remark. NUMERICAL, order of magnitude |
 
 Units hbar = c = 1. Signature (-,+,+,+). p = (w, k) in the cosmic rest frame, p² = k² - w², s = -p² for timelike p. F = (8 pi G/p²) g(p) times Einstein's tensor structure, so g = 1 is Einstein's average. "Forward tube" means complex p whose imaginary part is a future timelike vector.
 
@@ -24,7 +24,7 @@ Units hbar = c = 1. Signature (-,+,+,+). p = (w, k) in the cosmic rest frame, p�
 
 *Proof.* d⁴P = (k/2) ds dw dΩ, and the least rate is |F| - Im F times a function of s. ∎
 
-So **the average must fall faster than w⁻² (number) or w⁻³ (energy) at high boost, or turn into pure friction.** That's a condition only at high boost. Below any chosen boost the law can be as close to a relativistic one as you like. It can't be *exactly* relativistic on an open patch of real momenta, because the two analytic functions would then agree everywhere.
+So **on average over w, the average must fall faster than w⁻² (number) or w⁻³ (energy) at high boost, or turn into pure friction.** (A finite integral still allows thin spikes.) That's a condition only at high boost. Below any chosen boost the law can be as close to a relativistic one as you like. It can't be *exactly* relativistic on an open patch of real momenta, because the two analytic functions would then agree everywhere.
 
 ## 3. A law that works
 
@@ -45,7 +45,7 @@ Multiplying by a number that depends on p keeps the source conserved, so the law
 
 **Checks (`law.py`).** *Method 1:* a million random points in the tube, with no pole or branch cut met. *Method 2, sharing no steps:* the response to a flash, summed directly in a frame moving at 0, 0.6 and 0.95 of light speed. It leaks outside the light cone by 4 x 10⁻⁶ or less, against 0.03 to 0.13 inside, and doesn't grow. A Gaussian smear in space, as a control, leaks 0.18. [Gavassino](https://arxiv.org/abs/2111.05254) (Theorem 2) has the general statement that a causal theory stable in one frame is stable in all.
 
-**What this doesn't show.** It's the open response, at lowest order. We haven't kept matter's effect on itself exactly. On timelike p the least noise is the relativistic spin-2 size times |g|. On spacelike p it must use the sum of squares |T_ab|² in the cosmic frame, since the relativistic size has no fixed sign there.
+**What this doesn't show.** "Stable" means as a response to a given source, at lowest order. Matter's effect on itself isn't included. On timelike p the least noise is the relativistic spin-2 size times |g|. On spacelike p it must use the sum of squares |T_ab|² in the cosmic frame, since the relativistic size has no fixed sign there.
 
 **How high can the clock cut-off be?** `glow_limit.py` adds up the light since redshift 1 and compares it with the X-ray and gamma-ray sky used for the [glow result](../glow/PROOF.md#7-numbers-from-light-at-order-g). Below 3 keV it uses rounded levels from Hill, Masui and Scott ([1802.03694](https://arxiv.org/abs/1802.03694)). The ultraviolet part is poorly known. With sharp cut-offs it returns the earlier 0.7 MeV.
 
@@ -77,37 +77,58 @@ For softening below about a nanometre, electron pairs also matter, and this filt
 
 Yang and others ([1504.02545](https://arxiv.org/abs/1504.02545), equations 3.1 and 3.2) have this for a uniform sphere, and used binary pulsars to limit T. We derived it before finding their paper, and checked it on overlapping spheres with the full delay kernel (`drag.py`). Diósi ([1209.2110](https://arxiv.org/abs/1209.2110)) proposed the same delay kernel, saw that it depends on the frame, and removed that by hand.
 
-**Proposition 3 (PROVED given the sky limit).** Let g2 be the transform of any kernel h(t) >= 0 with total 1 and mean delay T: *a filter that only delays*. Then |1 - g2(w)| <= wT. For w < 1/(4T) that puts Re g2 above 3/4 and |Im g2| below 1/4, so |g2| + Im g2 is above 1/2. The sky limit then bounds T from below. ∎ (This takes g1 as a sharp, real cut-off in s. The phase of a smooth g1 could change the number a little.)
+**The delay needed.** T is the filter's average delay, the limit of (1 - g2(iy))/y as y → 0.
 
-| Softening | Least delay | Neutron star at 370 km/s |
+**Proposition 3 (the referee's. PROVED given the sky limit and the setting below).** Let g2 be any causal filter with g2(0) = 1 and |g2(w)| <= 1 at every real w: *gravity is never stronger than Einstein's at any frequency.* Its kernel can change sign. Then
+
+  T >= (2/pi) ∫ (1 - sqrt(2f)) dw/w², over the w where 2f < 1, with f = |g2| + Im g2,
+
+and the sky holds f down, so T can't be small.
+
+*Proof.* The light made is proportional to f. Since f (|g2| - Im g2) = (Re g2)² and |g2| - Im g2 <= 2, we have Re g2 <= sqrt(2f). Next, g2 is causal, so it's bounded by 1 in the upper half-plane too. There 1 - Re g2 is bounded, harmonic and never negative, so Poisson's formula gives (1 - g2(iy))/y = (2/pi) ∫ (1 - Re g2) dw/(w² + y²) over w > 0. Let y → 0. The integrand only grows, so T = (2/pi) ∫ (1 - Re g2) dw/w². Put in the bound on Re g2, and drop the w where 2f > 1. ∎
+
+*The number.* For each photon energy the sky gives a limit on a weighted sum of f, and sqrt(f) is concave. So the least T is a convex problem, and its dual gives a safe bound for any choice of weights. The author's code (`no_overshoot.py`) shares nothing with the referee's.
+
+| Pull on light holds down to | Least average delay | Over the double pulsar's limit |
 | --- | --- | --- |
-| 40 micrometres | 2.6 x 10⁻²² s | brakes at 1.3 x 10⁻⁸ m/s², stops in 900,000 years |
-| 10 micrometres | 1.2 x 10⁻²¹ s | brakes at 6 x 10⁻⁸ m/s², stops in 180,000 years |
+| **40 micrometres** | **5.9 x 10⁻²² s** | 1.3 x 10⁷ |
+| 10 micrometres | 2.8 x 10⁻²¹ s | 6 x 10⁷ |
+| 1 metre | 4.0 x 10⁻²⁷ s | 90 |
 
-(Star's <rho> = 5 x 10¹⁷ kg/m³. Our own four-stage delay needs T >= 6 x 10⁻²⁰ s at 10 micrometres.)
+All three agree with the referee's. The upper and lower ends of the calculation meet to three figures for the first two. For 1 metre only the lower one has settled, and that's the one we need.
 
-**What pulsars allow.**
+**Status: checked by the author, not by a second referee.**
 
-- *Double pulsar.* Drag at rate Gamma shrinks an orbit as dP/dt = -3 Gamma P. (We checked the 3 by integrating an orbit.) Kramer and others ([2112.06795](https://arxiv.org/abs/2112.06795)) find that the orbit's decay agrees with Einstein to 1.3 x 10⁻⁴ (95%), on -1.248 x 10⁻¹² every 8,835 s. So **T < 4 x 10⁻²⁹ s.**
-- *Pulsar with a white dwarf.* J1713+0747 limits a steady push on the pulsar along its cosmic velocity, through alpha_3 < 4 x 10⁻²⁰ ([1802.09206](https://arxiv.org/abs/1802.09206)). At 370 km/s that's 10⁻¹² m/s², so T < 2 x 10⁻²⁶ s.
+**What it says about survivors.** With the pulsar limit below, *any filter of this kind that darkens space must overshoot.* **At some frequency the pull is stronger than Einstein's average.** In our example |g2| peaks at 1.55. That frequency can be far out of reach.
 
-**The delay needed is about six million times the delay allowed, or more.** Even if Einstein's pull on light were trusted only above 1 metre, where the glow result allows 80 GeV, the delay needed would be 2 x 10⁻²⁷ s, still about 50 times too long. The star's density and strong gravity could shift this by a few, not by millions.
+**Proposition 3a (our earlier version, "Proposition 3" in the referee's report. PROVED given the same).** Let g2 be the transform of any kernel h(t) >= 0 with total 1 and mean delay T: *a filter that only delays*. Then |1 - g2(w)| <= wT. For w < 1/(4T) that puts Re g2 above 3/4 and |Im g2| below 1/4, so f is above 1/2. The sky limit then gives T >= 2.6 x 10⁻²² s at 40 micrometres and 1.2 x 10⁻²¹ s at 10. ∎ It's weaker, but it bounds g2 at each frequency, which the next part needs. It also holds for a kernel h(t, x) >= 0 spread in space inside the light cone with no preferred direction: for timelike p the phase wt - k·x is never negative, and its mean is wT (the referee's remark).
 
-*A caution on Yang and others' numbers.* Their table I gives a tighter limit, about 10⁻³⁵ s for the Hulse-Taylor pulsar. We can't reproduce it. Their energy loss (equation 3.8) has one power of the speed, where their force times the speed gives two. Their gravitational-wave power (3.9, marked as approximate) is about 290 times below the standard quadrupole formula. Together that's a factor of about 3 x 10⁵. We may have misread them. We use our own number, which is weaker.
+**The setting.** This is for matter that feels a classical record, with one filter for spin 2 and spin 0, on one fixed cosmic frame that stars don't drag along. It uses the glow result's two leaps, from masses to light and from static to changing fields. If either leap fails, the glow of pions at order G² still needs T >= 6 x 10⁻²⁵ s, about 14,000 times what the double pulsar allows (referee's argument, not refereed). In more detail:
 
-**So the surviving filter must have T = 0 to about one part in a few million.** It's also forced to overshoot. For any causal filter with g2(0) = 1 that falls away at high w,
+- *Classical records only.* In the no-entangling theorem light alone has no floor on its glow, so these numbers don't follow. If nobody could see the glow at all, the critical density would still need T >= 3 x 10⁻²⁵ s, some 7,000 times too long. (Our figure, for light made since redshift 1. The referee has 5 x 10⁻²⁵ s for a longer time without redshift.) That needs a species light enough to be made, and no extra relativistic drag.
+- *Without light.* The pion argument takes a filter of the form g1(p²) g2(w) that only delays. If wT <= 1/4, each of the two kicks keeps at least 3/4 of its strength, so the [glow of pions](../glow/PROOF.md#6-the-size-of-the-order-g²-glow) keeps 9/16. The referee finds the budget passed by 0.272 GeV, and we've checked the step from there to T. It treats pions as points, the noise as Gaussian and uniform, and the pull as trace-only. Any mix with Newton's pull changes it by a few per cent. It isn't shown for the wider class of Proposition 3.
+- *A fixed frame.* If dense matter drags the clock's rest frame along inside it, there's no brake. Diósi's choice of the source's own frame is the extreme case. That's a separate way out, and we haven't studied it.
+- *One filter for both spins.* Let spin 2 lag by T2 and spin 0 by T0. Slow masses feel (4/3) T2 - (1/3) T0, which is **zero if T0 = 4 T2**, with both kernels positive. Light feels T2 alone. A star's pressure spoils the cancelling by something like 10% or more, so neutron stars still seem to close it, but that's an estimate. A delay in only one of the two spins gives no cancelling.
+- *g1 is a sharp, real cut-off in s.* We guess that the phase of a smooth g1 changes the number only a little.
 
-  T = (2/pi) ∫ (1 - Re g2) dw/w² (KNOWN mathematics),
+**What pulsars allow.** (Star's <rho> = 5 x 10¹⁷ kg/m³.)
 
-so T = 0 needs Re g2 > 1 somewhere. **At some frequency the pull is stronger than Newton's.** In our example |g2| peaks at 1.55. That frequency can be far out of reach.
+- *Double pulsar.* Drag at rate Gamma shrinks an orbit as dP/dt = -3 Gamma P. (We checked the 3 by integrating an orbit, and so did the referee.) Kramer and others ([2112.06795](https://arxiv.org/abs/2112.06795)) find that the orbit's decay agrees with Einstein to 1.3 x 10⁻⁴ (95%), on -1.248 x 10⁻¹² every 8,835 s. So **T < 4.4 x 10⁻²⁹ s.** The stars' masses come from effects that this drag doesn't touch.
+- *Pulsar with a white dwarf.* J1713+0747: the measured drift of its eccentricity limits a steady push in the plane of the orbit to about 10⁻¹² m/s² ([1802.09206](https://arxiv.org/abs/1802.09206)). At 370 km/s that gives T < 2 x 10⁻²⁶ s. (Their alpha_3 is a push at right angles to the velocity and the spin, their equation 16. Ours is along the velocity, so the eccentricity is what carries over, not alpha_3.)
 
-The next term, 40 (w tau)³, brakes a neutron star by about 10⁻³⁶ m/s² or less.
+**The delay needed is about 13 million times the delay allowed,** or about six million by Proposition 3a. At the least delay a neutron star at 370 km/s would brake at about 3 x 10⁻⁸ m/s². Even if Einstein's pull on light were trusted only above 1 metre, the delay would be 90 times too long (40 times by Proposition 3a, where the sky allows 95 GeV). The star's density could shift this by a few. We expect the same of strong gravity, but no full theory exists to check it.
+
+*Yang and others* used the same drag to limit T from binary pulsars in 2015. We use our own estimate, which is weaker than their table I.
+
+**How finely tuned is the survivor?** Its own clock is tau. **The average delay must vanish to about two parts in a billion of the filter's own time at the top of the window, and to a few parts in 10¹⁸ at the bottom.** (1.8 x 10⁻⁹ at 1/tau = 28 keV, 1.3 x 10⁻¹⁷ at 2 x 10⁻⁴ eV, 7 x 10⁻¹⁸ at 10⁻⁴ eV.)
+
+**The next term,** 40 (w tau)³, gives a = (4 pi G/5) 40 tau³ v³ ∫|∇rho|²/M. It brakes a neutron star at 370 km/s by about 10⁻⁴⁰ to 10⁻³⁹ m/s² at the top of the window. At the bottom it's large enough for the double pulsar to see: 4 to 15 x 10⁻¹⁵ m/s² at 10⁻⁴ eV. So the double pulsar needs **1/tau above about 2 x 10⁻⁴ eV.** The referee finds 1.6 to 2.5 x 10⁻⁴ for three density profiles. We find 1.6 to 1.9 x 10⁻⁴ for three others, if the pair drifts at 370 km/s in the plane of its orbit, and 1.0 to 1.2 x 10⁻⁴ if it doesn't drift at all.
 
 ## 6. Which data bound the surviving law?
 
 | Measurement | Number, as published | Does it apply? |
 | --- | --- | --- |
-| Neutron star drag | Section 5 | **Yes.** It kills delays, not the flat law |
+| Neutron star drag | Section 5 | **Yes.** It kills delays. For the flat law it sets the bottom edge, 1/tau above about 2 x 10⁻⁴ eV |
 | Short-range gravity | Range below 38.6 micrometres at gravity's strength | **Yes.** It caps the softening length near 10 micrometres |
 | X-ray and gamma-ray sky | [astro-ph/9903492](https://arxiv.org/abs/astro-ph/9903492), [1410.3696](https://arxiv.org/abs/1410.3696) | **Yes.** It caps 1/tau |
 | Heat and X-rays from Diósi-Penrose noise | Size above 2.5 x 10⁻¹⁰ m from germanium ([2202.01343](https://arxiv.org/abs/2202.01343)), about 10⁻¹³ m from a neutron star ([1901.05477](https://arxiv.org/abs/1901.05477)) | **Yes for the heat**: slow matter feels the same noise. The germanium test needs noise at 19 keV and above, which small tau⁻¹ removes. At 10 micrometres the heating is 10⁻⁵⁷ W per nucleon |
@@ -118,40 +139,51 @@ The next term, 40 (w tau)³, brakes a neutron star by about 10⁻³⁶ m/s² or 
 | Fast particles | A 10²⁰ eV proton over 100 Mpc | **No.** The noise spreads its energy by 2 x 10⁻⁵ and turns it by 10⁻¹¹ rad (`window.py`, leading logarithm) |
 | Friction on particles in empty space | Liberati and Maccione, [1309.7296](https://arxiv.org/abs/1309.7296) | **No.** They limit viscosity of space for free particles. Our Im F acts only through gravity |
 
-**The bottom edge.** A lab at 52 micrometres moves through the cosmic frame, so its sources have w up to 5 x 10⁻⁶ eV. A 1% change follows if 1/tau is about 10⁻⁴ eV. So with 1/kap = 10 micrometres, **1/tau can lie anywhere from about 10⁻⁴ eV to 3 x 10⁴ eV.**
+**The bottom edge.** A lab at 52 micrometres moves through the cosmic frame, so its sources have w up to 5 x 10⁻⁶ eV. A 1% change follows if 1/tau is about 10⁻⁴ eV. The double pulsar is slightly tighter (section 5). So with 1/kap = 10 micrometres, **1/tau can lie anywhere from about 2 x 10⁻⁴ eV to 3 x 10⁴ eV.**
 
-## 7. Second theorem: a drag that never gives back can't help
+## 7. Second theorem: a medium driven by the stress itself can't help
 
 Here the pull stays relativistic at every boost. To make the glow finite, the drag D must grow faster than w² ([section 5.2](../no-entangling/PROOF.md#52-drag-with-a-frame)).
 
-**Locally passive** means: start the hidden medium at rest. For any source history phi, and any point, the work done on the medium inside that point's past light cone, ∫ phi d(chi*phi)/dt, is never negative, perhaps after adding a finite number of local contact terms with finite strengths to chi. In words, no region ever gives back more energy than it took.
+**Locally passive** means: start the hidden medium at rest. For any source history phi, and any point, the work ∫ phi d(chi*phi)/dt inside that point's past light cone is never negative, perhaps after adding to chi a finite number of local contact terms that conserve energy (real, with an even number of derivatives). *This books the work against the source itself.* It isn't a test of whether the medium is sound: see the end of this section. (An odd number of time derivatives must be left out. The drag c w⁵ is itself such a term, and would pass as passive.)
 
-**Theorem 4 (PROVED at first order, not refereed).** Take the setting of the no-entangling theorem. Suppose the pull F_21 is causal, relativistic and not zero, and the drag on the pushing species is an ordinary function that comes from a locally passive medium. Then the glow is infinite *whatever frame the drag has*. Made with total energy up to K, it grows at least in proportion to K.
+**Theorem 4 (PROVED at first order. Read by one AI referee, but the repaired definition and wording since then haven't been).** Take the setting of the no-entangling theorem. Suppose the pull F_21 is causal, relativistic and not zero. Suppose the drag on the pushing species is an ordinary function: a part from a medium that's locally passive for all sources, conserved or not, plus perhaps a part that depends on s alone. Then the glow is infinite *whatever frame the drag has*. Made with total energy up to K, it grows at least in proportion to K.
 
 *Proof, for one scalar source.*
 
-1. *Z = -i w chi has Re Z >= 0 in the tube.* Use phi = Re(e^{i theta} e^{ip·x}) with p in the tube, which dies away into the past. Averaged over theta, the work inside the past cone of the origin is a positive number times Re Z(p). Contact terms add nothing to Re Z at real p, so carry them along.
+1. *Z = -i w chi has Re Z >= 0 in the tube.* Use phi = Re(e^{i theta} e^{ip·x}) with p in the tube, which dies away into the past. Averaged over theta, the work inside the past cone of the origin is a positive number times Re Z(p). The allowed contact terms add nothing to Re Z at real p, so carry them along.
 2. *The Poisson bound.* For Y > 0,
 
   Re Z(iY, 0) >= ∫ d⁴q P_Y(q) w D(q), P_Y = (8/pi³) Y⁴/|k² - (w + iY)²|⁴.
 
   For bounded functions this is Poisson's formula for the light cone (KNOWN). Apply it to Z/(1 + eps Z), which is bounded, and let eps → 0 (Fatou).
-3. *On a band of s,* P_Y falls no faster than w⁻⁴, and d⁴q = (k/2) ds dw dΩ. The left side is finite, so **∫ ds dΩ ∫ dw D/w² is finite.**
+3. *On a band of s,* P_Y falls no faster than w⁻⁴, and d⁴q = (k/2) ds dw dΩ. The left side is finite, so **∫ ds dΩ ∫ dw D/w² is finite.** A part of D that depends on s alone obeys this too.
 4. *Glow against drag.* By inequality (5) there, the glow is at least F²/(2D + |F|). |F| is fixed at each s, so B = 2D + |F| also has ∫ B dw/w² finite. By Cauchy and Schwarz,
 
   (∫^K w dw/B) (∫ B dw/w²) >= (∫^K w^(-1/2) dw)² ≈ 4K. ∎
 
-*For stress tensors* we need the medium to be passive for all sources, conserved or not. Then the sum of D over a fixed set of tensors obeys step 3. The two spin-2 directions at right angles to the boost have fixed size, so step 4 works for them.
+*For stress tensors* the sum of D over a fixed set of tensors obeys step 3. The two spin-2 directions at right angles to the boost have fixed size, so step 4 works for them. Asking for "conserved or not" is a real restriction, since gravity's sources are conserved.
 
 `showers.py` checks that the kernel adds up to 1 and reproduces a known function.
 
-**The gap in it.** Passivity *in total* isn't enough. Take
+**What it separates.** Not sound media from unsound ones, as this page first said. It separates **media driven by the stress itself** from **media driven by its derivatives**. That's close to counting powers of w.
+
+**Simple friction can't.** If the medium responds to matter's stress itself, not to its derivatives, and is passive in that sense, the glow is still infinite. A medium that responds to space derivatives of the stress gets round this. It can be perfectly sound, and we give one:
 
   chi = 8 pi G (k²/E²)²/[sqrt(p²)(kap + sqrt(p²))].
 
-It's causal, being four space derivatives of a relativistic causal kernel. Its drag is D = (8 pi G/s) (k/E)⁴ kap sqrt(s)/(s + kap²) for timelike p, and **zero for spacelike p, so a lone particle feels no friction.** Its total energy bill is never negative. But Re Z changes sign in the tube, so it isn't locally passive. With it the glow is finite: E can be up to 40 keV at 10 micrometres (`drag_law.py`). This is an explicit escape for the second theorem at first order. Section 8 is about whether nature allows it. Kept exactly, coupling matter to space derivatives of another field changes the fastest signal speed, so we don't expect it to stay causal (CONJECTURE).
+- *It's causal,* being four space derivatives of a relativistic causal kernel.
+- *It's sound* (the referee's point). It's a medium of free fields Phi with positive weights, driven through the second space derivative of phi. The energy put into Phi inside any past cone is ∫ (∇²phi) dPhi/dt, which is the fields' own energy, so it's never negative. Our definition books ∫ phi d(∇²Phi)/dt instead. That differs by terms on the cone's surface, which is why Re Z changes sign in the tube and the theorem doesn't apply.
+- *Its drag* is D = (8 pi G/s) (k/E)⁴ kap sqrt(s)/(s + kap²) for timelike p, and **zero for spacelike p, so a lone particle feels no friction.**
+- *With it the glow is finite.* E can be up to 40 keV at 10 micrometres (`drag_law.py`).
 
-## 8. Any drag that hides the glow would empty air showers
+This is an explicit escape for the second theorem at first order. Section 8 gives a reason to doubt it. Kept exactly, coupling matter to space derivatives of another field changes the fastest signal speed, so we don't expect it to stay causal (CONJECTURE).
+
+*Before anyone writes this up:* steps 1 and 2 are the known theory of passive systems on a cone. Vladimirov's work on it must be opened, and we haven't.
+
+## 8. Would drag that hides the glow empty air showers?
+
+**A remark, to order of magnitude: a reason to doubt this escape, not a limit.** If hadrons feel the same drag, a rough estimate suggests that very energetic cosmic rays would lose nearly all their energy in each collision. Its weak points are listed at the end.
 
 **The idea.** Drag is how matter hands momentum P to the medium. The same number D(P) sets how often the vacuum hands it back, and how much a *collision* radiates into the medium. Hiding the glow at energy k needs a huge D there. Then every collision at energy k radiates away.
 
@@ -159,9 +191,9 @@ It's causal, being four space derivatives of a relativistic causal kernel. Its d
 
   **∫ s ds |g|²/(2 Dh) >= (∫ |g| ds)²/(2 pi N).**  (2)
 
-The left side is the glow. So a dark vacuum means loud collisions, whatever the drag looks like in s.
+The left side is the glow. So a dark vacuum means loud collisions, whatever the drag looks like in s, as far as first order can be trusted.
 
-**Cosmic rays.** Auger has recorded a shower of (8.5 ± 0.4) x 10¹⁹ eV by its light in the air ([2008.06486](https://arxiv.org/abs/2008.06486)). So hadrons at such energies don't lose nearly everything in each collision, and N B can't be far above 1. Take |t| = (0.5 GeV)². `showers.py` then finds the least glow, against the 5.8 x 10⁻⁷ eV/cm³ that gamma rays allow ([1603.03989](https://arxiv.org/abs/1603.03989)).
+**Cosmic rays.** Auger has recorded a shower of (8.5 ± 0.4) x 10¹⁹ eV by its light in the air ([2008.06486](https://arxiv.org/abs/2008.06486)). That suggests that hadrons at such energies don't lose nearly everything in each collision, so that N B can't be far above 1. Take |t| = (0.5 GeV)². `showers.py` then finds the least glow, against the 5.8 x 10⁻⁷ eV/cm³ that gamma rays allow ([1603.03989](https://arxiv.org/abs/1603.03989)).
 
 | Shower energy used | Pull relativistic at lengths above 10 micrometres | Above 40 micrometres |
 | --- | --- | --- |
@@ -171,19 +203,40 @@ The left side is the glow. So a dark vacuum means loud collisions, whatever the 
 
 At 10¹⁹ eV it stops working if the pull on light is relativistic only at lengths above 0.2 mm (1 mm at 10²⁰ eV).
 
-**Assumptions.** (a) The drag is the same for hadrons as for light. The theorem needs it on light. If light alone had it, light's stress isn't conserved when it's made or absorbed, and a rough estimate gives far *more* radiation, not less (CONJECTURE). (b) The soft formula is stretched to quanta carrying much of the energy. (c) The pull on light at pair masses up to kap is the pull tested between masses. That's the same two leaps as in the [glow numbers](../glow/PROOF.md#7-numbers-from-light-at-order-g). (d) First order in G. When N B is large the first order fails, but the loss of energy doesn't. (e) Refraction by the microwave background isn't included.
+**Assumptions and weak points.** (a) The drag is the same for hadrons as for light. The theorem needs drag only on the species that pushes. If light alone had it, light's stress isn't conserved when it's made or absorbed, and a rough estimate gives far *more* radiation, not less (CONJECTURE). (b) The soft formula is used where nothing is soft: only quanta with nearly all the energy matter, because the glow goes as K³. (c) The pull on light at pair masses up to kap is the pull tested between masses. That's the same two leaps as in the [glow numbers](../glow/PROOF.md#7-numbers-from-light-at-order-g). (d) It uses first order in G where that has failed. Hiding the glow needs 10³ to 10⁵ quanta per collision. (e) It rests on one decade of energy: at 40 micrometres and 10¹⁸ eV the glow is only about at the limit. (f) Seeing such showers isn't yet a limit, since lost energy could just mean a bigger primary. It needs the shower's shape, or the flux. (g) Refraction by the microwave background isn't included. (h) We haven't searched for the argument under its likely names.
 
 The noise |F| in section 3 also makes collisions radiate, but with N of 10 or so at most. That's 10³⁶ times less.
 
 ## 9. Weakest steps
 
-1. **Section 8, assumption (a).** Drag on light but not on hadrons isn't properly excluded.
-2. **Section 7** needs *local* passivity. A medium can be sound in total and still fail it. Nobody has tried to break the theorem.
-3. **The flat law is a construction, not a theory.** We know no reason why the delay should vanish, and nobody has kept the back-reaction exactly.
+1. **Proposition 3 is one referee's idea, checked only by the author.** Its setting is narrow: classical records, one filter for both spins, a frame that stars don't carry, and two leaps.
+2. **The flat law is a construction, not a theory.** We know no reason why the delay should vanish, and nobody has kept the back-reaction exactly.
+3. **Theorem 4 says less than it first seemed to.** A sound medium driven by derivatives of the stress escapes it. Only section 8's rough remark counts against that escape.
 4. The pulsar limit uses a weak-field formula on strong-field stars.
 
 ## 10. What it leaves open
 
-- Is there a reason, such as a symmetry, for the average delay to vanish? Without one, the surviving law is tuned to one part in a few million.
+- Is there a reason, such as a symmetry, for the average delay to vanish? Without one, this way out is tuned to two parts in a billion at best.
 - Does any clock-based theory in print predict a delay T? If so, pulsars test it now.
 - Can a drag on light alone be made consistent?
+- Does the medium in section 7 stay causal once it acts back on matter?
+- Can the clock's rest frame be carried along by dense matter without spoiling causality? That would remove the brake.
+
+## 11. What changed since the referee
+
+The [referee's report](REFEREE.md) quotes the page as it was before. The author checked each repair before making it. **Nobody has refereed the changes.**
+
+| Item | Change |
+| --- | --- |
+| Main delay result | Now Proposition 3, the referee's: any causal filter that's never stronger than Einstein's. The author rechecked the proof and got 5.9 x 10⁻²² s with separate code. The proof here drops the need for a finite average of \|h\| t, since Poisson's formula gives the sum rule directly. The old one is 3a |
+| Its setting | Records only, one fixed frame, one filter for both spins (with the T0 = 4 T2 loophole), two leaps, and the pion fallback |
+| Tuning | "One part in a few million" was **FALSE**. It's 2 parts in 10⁹ to 7 in 10¹⁸ |
+| The cubic term | "10⁻³⁶ m/s² or less" was **FALSE** low in the window. The double pulsar sets the bottom edge |
+| J1713+0747 | "Along its cosmic velocity, through alpha_3" was **FALSE**. alpha_3 pushes at right angles |
+| 1 metre fallback | 95 GeV and 40 times, not 80 GeV and 50. By Proposition 3 it's 90 |
+| Theorem 4 | The definition's hole is closed (even contact terms only). "Never gives back" and "ordinary friction can't" were **FALSE** as readings. It separates driving by the stress from driving by its derivatives |
+| Showers | Now a remark |
+| Yang and others | Credited, with a neutral line on the numbers |
+| Proposition 1, "stable" | Wording |
+
+**Where the author differs, slightly.** The pion fallback is argued only for filters that only delay, not for all of Proposition 3's. For a glow nobody sees, redshift gives 3 x 10⁻²⁵ s, not 5. And the double pulsar's lower edge drops to about 10⁻⁴ eV if the pair hardly drifts through the cosmic frame.
