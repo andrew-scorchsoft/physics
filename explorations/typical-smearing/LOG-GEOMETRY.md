@@ -44,7 +44,7 @@ $$
 
 The four outer steps from $P$ through $w$ to $p$ and from $q$ through $v$ to $Q$ are null at these reference positions. The reference displacements from $P$ to $p$, $q$ to $Q$, and $w$ to $v$ are uniformly timelike. The four internal points lie outside the two windows, as their first spatial coordinates are $5R/16$, $R/2$, $R/2$, $11R/16$. Within each of the six layers the reference points in distinct groups are simultaneous, with spatial separation bounded below for fixed $m$, uniformly in $\xi$. This only requires the lower bound $1/8$ on every transverse radius.
 
-Choose small fixed neighbourhoods, depending on $m,R$, so that these strict margins persist. Any two points of distinct groups in the same layer then have spacelike distance greater than $B$ in smearing units for all large $L$. Choose the spatial projections of the central boxes for groups $i\ne j$ disjoint for both $p$ and $q$, even as $\xi$ tends to zero. All other roles have disjoint time ranges across roles. Thus no candidate has two labels. We allow causal relations across different layers in different groups.
+Choose small fixed neighbourhoods, depending on $m,R$, so that these strict margins persist. Any two points of distinct groups in the same layer then have spacelike distance greater than $B$ in smearing units for all large $L$. Choose the spatial projections of the central boxes for groups $i\ne j$ disjoint for both $p$ and $q$, even as $\xi$ tends to zero. All other roles have disjoint time ranges across roles. Thus no selected candidate has two labels. We allow causal relations across different layers in different groups.
 
 Use the following integration parameters for group $i$.
 

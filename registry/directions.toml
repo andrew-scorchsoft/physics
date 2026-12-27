@@ -814,8 +814,8 @@ notes = "explorations/smearing-limit"
 spark = "FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε."
 closest = "Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate."
 searched = "27 December 2026. See smearing-limit/PRIOR.md, including its follow-up searches and access limits."
-outcome = "R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. The intermediate probability question moves to D51."
-verdict = "A positive continuum limit and a two-sided mean-square scale. Worth a paper with D43. D51 is the priority and D52 asks for a sharper constant."
+outcome = "R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. D51 covers the full remaining power range."
+verdict = "A positive continuum limit and a two-sided mean-square scale. Worth a paper with D43. The D51 extension leaves D52 on the location of the transition."
 
 [[direction]]
 id = "D50"
@@ -846,21 +846,37 @@ why = "First priority after D49. A few very large readings can dominate a varian
 first = "At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events."
 kill = "A variance bound alone cannot decide this. A fractional-moment bound tending to zero would rule out typical escape at that power. A lower bound on the probability of fixed absolute error would rule out recovery."
 from = ["G13", "R147", "R148", "R149"]
-notes = "explorations/smearing-limit"
+notes = "explorations/typical-smearing"
 spark = "LOWER uses averaged mixed differences. ESCAPE uses actual coefficients after revealing points, losing a factor ε⁴ in the four-edge estimate."
 closest = "Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights."
-searched = "27 December 2026. See smearing-limit/PRIOR.md on weak noise, lower bounds and probability."
+searched = "27 December 2026. See typical-smearing/PRIOR.md on weak noise, growth, fluctuations and probability."
+outcome = "R152 to R154. At h = ℓ^(3/4) the reading escapes every polynomial interval in probability. This holds for every fixed power above 2/3 up to 1, and the probability transition agrees with the mean-square order even at logarithmic scale."
+verdict = "Worth writing with D49. AI review only. D52 is next, followed by D54 on whether the constants agree."
 
 [[direction]]
 id = "D52"
 title = "Where is the centre of the mean-square transition?"
-status = "idea"
+status = "next"
 question = "With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?"
-why = "Second priority after D49. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test."
-first = "Estimate the growth of the squared mixed differences at orders proportional to log T. Compare the estimate with alternating directions in LOWER and the exponential weight in PROOF, retaining the signs between visits and changes of counts."
+why = "First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test."
+first = "Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends."
 kill = "Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION."
-from = ["G13", "R147", "R148"]
+from = ["G13", "R147", "R148", "R152", "R154"]
 notes = "explorations/smearing-limit"
 spark = "TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T."
 closest = "G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows."
 searched = "27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit."
+
+[[direction]]
+id = "D54"
+title = "Does the typical detector fail at the mean-square critical constant?"
+status = "idea"
+question = "In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?"
+why = "The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime."
+first = "Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each."
+kill = "A uniform interval bound covering every divergent-variance sequence would exclude a gap. A single sequence with diverging variance and convergence in probability would establish one."
+from = ["G13", "R148", "R152", "R154"]
+notes = "explorations/typical-smearing"
+spark = "LOG pays a polynomial price to keep six specified bits. TRANSITION constrains the width in variance but gives no lower bound for a typical sample in that band."
+closest = "Kim and Yi (2009.09658) separate the probability and variance thresholds of a different stochastic equation. D51 controls only the order of the two thresholds here."
+searched = "27 December 2026. See the final logarithmic-scale search in typical-smearing/PRIOR.md and the comparison in smearing-limit/PRIOR.md."

@@ -18,7 +18,7 @@ We take norms over the full spacetime of the output and over all inserted marks,
 
 $$
  B_m H(x;z_1,\ldots,z_m)
- =P_v\left[\int H(u)g_m(v-u)\prod_{j=1}^m\mathbf1_{u\prec z_j\prec v}\,d^4u\right](x) .
+ =P_v\left[\int H(u)g_m(v-u)\prod_{j=1}^m\mathbf1_{u\prec z_j\prec v}\,d^4u\right]\!(x) .
 $$
 
 Here $P_v$ acts on the $v$ variable. Write $A_m$ for the corresponding kernel with a unit atom at $u=0$. An atom from a preceding visit at $y$ has instead the translate of $A_m$ multiplied by the incoming value $H(y)$. The ordinary output of a visit is $V_1H(x;y)=R(x-y)H(y)$. All these definitions exclude the factors $\epsilon^{1/2}=L^{-1}$ per mark in the square root of the Poisson isometry.

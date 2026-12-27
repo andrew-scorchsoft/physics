@@ -146,6 +146,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R147](#r147) | The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3). | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/PROOF.md) |
 | [R148](#r148) | For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/LOWER.md) |
 | [R149](#r149) | With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/ESCAPE.md) |
+| [R152](#r152) | For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/POINT.md) |
+| [R153](#r153) | For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/GEOMETRY.md) |
+| [R154](#r154) | The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | ✅ Proved | 👀 Read only | [notes](explorations/typical-smearing/README.md) |
 
 ## Details
 
@@ -1362,7 +1365,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Use about log(D/h) inserted points with alternating directions. Placing the first and last near time faces controls paths that bypass either one. The signed contribution survives all subdivisions. TRANSITION uses log convexity of the exact variance series and R147 to control the width.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** No leading constant for the transition location. A divergent second moment can be carried by rare samples. AI review only.
-- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52)
+- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
 - **Source:** [notes](explorations/smearing-limit/LOWER.md)
 
 <a id="r149"></a>
@@ -1372,6 +1375,38 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Track the loss of ε⁴ in the G13 v4 four-edge argument, then use a sequence of alternating bends directly between two extreme sampled endpoints. The full mixed coefficient forces both endpoints despite summing over both windows.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Only a sufficient range for typical escape. For h = ℓ^α the interval 2/3 < α < 79/80 remains open in probability. The construction is asymptotic and depends on G13 Appendix F. AI review only.
+- **Weak point:** Only a sufficient range for typical escape. R153 covers the remaining probability interval 2/3 < α < 79/80. The construction is asymptotic and depends on G13 Appendix F. AI review only.
 - **Used in:** [D51](DIRECTIONS.md#d51)
 - **Source:** [notes](explorations/smearing-limit/ESCAPE.md)
+
+<a id="r152"></a>
+### R152 · ✅ Proved
+
+**For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works.**
+
+- **Why:** COUNTS compares all orders of the actual inverse with a predictable stochastic integral on the same Poisson process. POINT shows that its conditional variance concentrates. The comparison and the variance estimates are integrated over spacetime.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The law is averaged over a stated range of displacements. The conclusion does not establish a Gaussian detector or a pointwise limit for every fixed displacement. The mathematical arguments have only AI review.
+- **Used in:** [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Source:** [notes](explorations/typical-smearing/POINT.md)
+
+<a id="r153"></a>
+### R153 · ✅ Proved
+
+**For the fixed D43 pulses and G13 six-layer rule with h = ℓ^α in window units, every 2/3 < α < 1 gives escape in probability from intervals of any polynomial radius in density, uniformly in their centre. In particular a typical reading fails at α = 3/4 even though its mean tends to the correct wave.**
+
+- **Why:** Expose positions before hidden presence bits. The random point pair in R152 supplies a large contribution between two pairs of near-null empty links. Estimate every path that skips either central mark before selecting a group. Control the signed detector by anti-concentration.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The growth bound is asymptotic for a fixed separation and specific smooth pulses. It does not give a practical onset density. AI review only.
+- **Source:** [notes](explorations/typical-smearing/GEOMETRY.md)
+
+<a id="r154"></a>
+### R154 · ✅ Proved
+
+**The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T.**
+
+- **Why:** Use six switches near the logarithmic scale, including two inside the windows. A short evolution controls the fields arriving at the outside switches. The degree-six coefficient survives count changes and interference from other groups. Combine with the four-switch estimates and R149.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants in the sufficient conditions differ. The proof does not decide whether the variance and probability thresholds coincide to leading constant, or imply a physical observation. AI review only.
+- **Used in:** [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
+- **Source:** [notes](explorations/typical-smearing/README.md)

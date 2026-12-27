@@ -949,9 +949,9 @@ why = "Short conditional consequence of the point-rate result on a separate bran
 
 [[write]]
 title = "Can a smooth detector recover a wave on one causal set?"
-finds = ["N78", "N79", "N81"]
-why = "The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives a positive recovery theorem alongside the failure cases."
-needs = "Check the angular estimates, endpoint conditioning and ordered differences with a specialist. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
+finds = ["N78", "N79", "N81", "N84"]
+why = "The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives recovery and N84 closes the probability gap for all fixed powers."
+needs = "Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
 
 [[write]]
 title = "How much randomness does a Bell test need?"
@@ -972,3 +972,17 @@ searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv
 paper = "worth writing"
 paper_note = "Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet."
 tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."
+
+[[find]]
+id = "N84"
+title = "A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors."
+size = "useful"
+results = ["R152", "R153", "R154"]
+use = "Researchers testing scalar propagation on a causal set can distinguish a harmless rare-event explanation from a failure on almost all samples. They can choose a smoothing schedule with a guarantee for a fixed smooth detector."
+closest = "N81 gives the mean-square transition and one sufficient escape range. G13 treats fixed weights. Work by Canli on single-application fluctuations and earlier estimates for direct links use different observables."
+ours = "A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material."
+paper = "worth writing"
+paper_note = "Combine with N81. Include a separate proof of the short-interval law and state the remaining uncertainty over critical constants."
+tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact."

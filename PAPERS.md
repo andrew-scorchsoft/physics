@@ -306,7 +306,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124)
 - **What it leaves open:** Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical growth is exponential (D40), what survives detector averaging, and whether the weak-noise rate is exact when the weights use counts.
-- **Questions it raised:** [D40](DIRECTIONS.md#d40), [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52)
+- **Questions it raised:** [D40](DIRECTIONS.md#d40), [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F.
 

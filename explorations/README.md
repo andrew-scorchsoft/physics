@@ -4,7 +4,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
-| [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Next test](../DIRECTIONS.md#d51) |
+| [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | All fixed powers classified in probability. [Next test](../DIRECTIONS.md#d52) |
+| [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |
 | [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |
 | [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Working proof. [Next test](../DIRECTIONS.md#d50) |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
