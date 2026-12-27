@@ -1,0 +1,7 @@
+k= 0.24 failed Cholesky at []
+k= 0.1 failed Cholesky at []
+k= 0.03 failed Cholesky at []
+k= 0.01 failed Cholesky at []
+k= 0.001 failed Cholesky at []
+k= 1e-05 failed Cholesky at []
+k= 1e-08 failed Cholesky at []
