@@ -1,14 +1,25 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 9 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 10 · 27 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102 and D103. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90, D91, D102, D103, D104 and D105. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 10
+
+[Version 9](https://github.com/andrew-scorchsoft/physics/blob/405203c05b30e590c4c5088cb548f60c701b39f1/papers/gravity/gravity-21/when-a-wave-survives.pdf) left open what happens when two views share all the same random points. [Section 22](scan.tex), pp. 47–50, answers that question through the first correction. It also gives a simpler way to estimate one timing statistic.
+
+* **Joint readings.** The Figure 7 histories agree through order $1/X$ even in the [mixed covariance](../../../explorations/detector-threshold/JOINT104.md) of two poses on one sample. This includes axes approaching each other, with the full perturbation inside both gaps. A higher order or a different statistic might distinguish them.
+* **One separation.** [Five ordinary variances](../../../explorations/detector-threshold/SCAN105.md) at three offsets along one orientation and two along the other recover the squared rms duration of a fixed time-odd quadrupole in the limit. Figure 8 shows where to place the windows.
+* **Precision.** The [sampling proof](../../../explorations/detector-threshold/SAMPLING105.md) and [numerical comparison](../../../explorations/detector-threshold/DESIGN105.md) count independent samples, including calibration. At 1% relative read noise this scan reaches 95% limiting accuracy between the two known Figure 6 alternatives at about $166 X^2$ independent samples. The single turned variance reaches it at about $314 X^2$. These are sufficient budgets for the specified decision rules. Estimating an unknown duration is harder. The onset of these estimates remains unknown.
+* **A finite limit.** For any fixed finite budget, [two smooth histories](../../../explorations/detector-threshold/LIMIT105.md) with the same peak and energy and different squared durations can have arbitrarily close reading laws. Their time scales shrink as the budget grows.
+
+The [proof index](../../../explorations/detector-threshold) links the separate AI checks, literature comparisons and test plan. No independent specialist has reviewed these claims.
 
 ## What changed in version 9
 
@@ -125,6 +136,7 @@ python explorations/detector-threshold/check_tilt.py
 python explorations/detector-threshold/check_response.py
 python explorations/detector-threshold/check_noise87.py
 python explorations/detector-threshold/check_views103.py
+python explorations/detector-threshold/check_design105.py
 python explorations/detector-threshold/check_pixels102.py
 python explorations/detector-threshold/replicate102.py
 python explorations/detector-threshold/check_odd91.py

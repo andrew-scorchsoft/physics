@@ -197,8 +197,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](DIRECTIONS.md#d97) 🌱 Ours | [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) |
 | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](DIRECTIONS.md#d98) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
-| [D104 · Can two views of the same random spacetime separate the matched histories?](DIRECTIONS.md#d104) 🌱 Ours | Not linked to one yet |
-| [D105 · How many independent samples would resolve the duration of an interior change?](DIRECTIONS.md#d105) 🌱 Ours | Not linked to one yet |
+| [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](DIRECTIONS.md#d114) 🌱 Ours | Not linked to one yet |
+| [D115 · How fine must the sampling be for a bounded family of time profiles?](DIRECTIONS.md#d115) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

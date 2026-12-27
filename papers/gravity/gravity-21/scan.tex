@@ -1,0 +1,148 @@
+\clearpage
+\section{Joint measurements and timing precision}\label{sec:scan}
+
+\subsection{Can two receivers on the same sample do better?}
+
+Two random variables can have identical variances and different correlations. To test the ambiguity in Figure~7, put both experiments on the \emph{same} Poisson sample. For a history $C$ let
+\[
+ K_C=\frac{\operatorname{Cov}_C(S_1,S_2)}{\sigma_1\sigma_2},
+\]
+with the actual population means subtracted. Each $\sigma_j$ is the homogeneous standard deviation with gain one at that pose.
+
+\defn{Theorem 12 (mixed views).}
+Use the same $T,L$ for both readings. Fix their separations $R_j\ge4$ and their smooth transverse gains. The poses may rotate and translate with $X$ within a compact set, keeping all pulses strictly inside both gaps by a common margin. Use the same laboratory field as in Theorem 11, with its spatial polynomial valid near all hulls. In the logarithmic band,
+\[
+                 K_{C_1}-K_{C_2}=O(X^{-3/2}).
+\]
+This applies entry by entry to any fixed finite array. For two fixed distinct directed axes, or two different fixed separations, each $K_C$ is already exponentially small in $X$.
+
+\defn{Why fixed angles lose the correlation.}
+Write $D_j=2\sqrt{R_j}$, $\mathbf e_j$ for the directed axis and
+\[
+ u_j=D_j^{-1}(R_j+1,(R_j-1)\mathbf e_j),\qquad
+ \tau^2=(1+u_1\cdot u_2)/2
+\]
+with the Minkowski product. The retained marks form a causal chain, so both time orderings agree. The Poisson isometry pairs the same visits. Their two damping exponents add. In the rest frame of $u_1+u_2$ the effective damping parameter is $\lambda_L\tau$. The central step has mass at most $\tau^{-2}+O(1/X)$. When $\tau>1$ stays fixed, order $X$ such steps suppress even the absolute overlap exponentially. The extreme orders are exponentially small separately.
+
+\defn{Why nearly parallel views still miss the difference.}
+For $\tau$ near one this argument is insufficient. In the \src{JOINT104}{mixed calculation} we retain both signed ends and permute the homogeneous increments at fixed total displacement in all four coordinates. Along the actual line $p$ between the two inner marks put $D(a)=\nabla G(p(a))$. A matrix that enters the correction is
+\[
+ \int_0^1\!\!\int_0^1(\min(a,c)-ac)D(a)D(c)^\top\,da\,dc .
+\]
+For each pulse the line integral vanishes in a neighbourhood of both tips. Differentiating in each tip gives $\int aD=\int(1-a)D=0$ for that pulse. Its primitive has zero mean and vanishes outside its own interval. The matrix is the sum of the integrals of the outer products of these primitives, pulse by pulse. Every entry is polynomial of degree at most four in each pulse's offset before summation. Figure~7 therefore matches the whole matrix. The \src{REF104}{separate calculation} checks the same cancellation directly in the double integral.
+
+\take{Even a strong correlation can carry the same first correction for both histories. This does not identify the full laws, or rule out a test at higher order.}
+
+\clearpage
+\subsection{A duration measurement using ordinary readings}
+
+For a smooth odd $H(s)$ in the gap, take the quadrupole of Theorem~10. The squared rms duration of its time profile is
+\[
+ r=a_2/a_0,\qquad a_j=b^2\int s^j H(s)^2\,ds,\qquad a_0>0.
+\]
+Instead of fitting all six quantities on page~45, keep the separation fixed and move the two windows together. This requires access to displaced apertures.
+
+\begin{center}
+\begin{tikzpicture}[x=4.95cm,y=.57cm,font=\sffamily\small]
+\foreach \off/\axis in {0/x,1.73/y}{
+ \begin{scope}[shift={(\off,0)}]
+ \node[anchor=west,ink] at (0,3.55) {Along $\axis$};
+ \draw[->,ink!60] (-.15,-.05)--(-.15,2.92) node[above] {$z$};
+ \draw[ink!35] (0,-.26)--(0,2.72) (1,-.26)--(1,2.72);
+ \node[below,ink] at (0,-.25) {Source};
+ \node[below,ink] at (1,-.25) {Receiver};
+ \end{scope}
+}
+\foreach \xx/\yy/\lab/\col in {0/0/0/teal,0/1.697/0.707/teal,0/2.4/1/teal,1.73/0/0/rust,1.73/2.140/0.891/rust}{
+ \draw[\col,thick,->] (\xx,\yy)--({\xx+.976},\yy);
+ \fill[\col] (\xx,\yy) circle (2.5pt);
+ \fill[\col] ({\xx+1},\yy) circle (2.5pt);
+ \node[anchor=west,ink] at ({\xx+1.01},\yy) {$\lab$};
+}
+\end{tikzpicture}
+\end{center}
+{\small\sffamily\color{ink}\textbf{Figure 8.} Five settings at $R=4$. The numbers give common sideways displacements in window widths, rounded for display. Each row supplies an ordinary variance from repeated samples. The arrows identify pairs of windows, without specifying a propagation path.\par}
+
+\medskip
+\defn{Theorem 13 (one separation).}
+In the logarithmic band $X\asymp\log T$, write $V_i(d)$ for the variance along axis $i$ at displacement $d$ in lab $z$. Let $u=((R-1)/(R+1))^2$, $w=1-u$, $B=3-u$, $e=(2-u)/2$, $\alpha=\gamma/(R+1)$, $\mu=\langle z^2\rangle$ and $p_0=b^2\int\psi^2$. For fixed $t>0$ put
+\[
+ D_i(t)=\frac{X}{\alpha\sigma_0^2}\frac{V_i(\sqrt t)-V_i(0)}{t}.
+\]
+The \src{SCAN105}{displaced variance calculation} gives
+\begin{align*}
+ D_x(t)&=-B(t+4\mu)a_0+4wp_0+O(X^{-1/2}),\\
+ D_y(t)&=-B(t+6\mu)a_0+2Bu a_2+2(2-u)wp_0+O(X^{-1/2}).
+\end{align*}
+Choose $0<l<v$ and $t=e(v+4\mu)-6\mu>0$. Figure~8 uses $l=1/2$, $v=1$. Then
+\[
+ a_{0,X}=\frac{D_x(l)-D_x(v)}{B(v-l)},\qquad
+ a_{2,X}=\frac{D_y(t)-eD_x(v)}{2Bu}
+\]
+give $a_j+O(X^{-1/2})$ for $j=0,2$. Their ratio cancels the common calibration. The implicit constant depends on the profile.
+
+\defn{Proof outline.}
+Time and axial reversal still interchange the ordinary end pulses. Use the even response with $z$ replaced by $z+d$. The mean change of $((z+d)^2-y^2)^2$ is $t^2+4\mu t$, while that of $(z+d)^4$ is $t^2+6\mu t$. For the rate, separate the transverse factors while retaining the exact longitudinal endpoints. Permuting the steps and reflecting transverse increments cancels the potentially larger linear error from the end depths. The \src{REFSCAN105}{rate check} details the remaining empirical moment estimates.
+
+\clearpage
+\subsection{How many independent samples?}
+
+Each variance difference is small compared with the underlying variance. A weak Gaussian limit for one reading need not control the accuracy of a sample variance. Rare extreme observations could still matter when the number of samples grows with $X$.
+
+\defn{Theorem 14 (sampling the first correction).}
+Keep $X\asymp\log T$. Use a fixed smooth perturbation with zero line averages at the chosen pose and fixed smooth gains $f_i$, with $f_0=1$. Assume a finite first correction $B_X=X(C_p-C_h)/\sigma_0^2\to B$ for the signal and homogeneous covariance matrices. Take independent realisations within and across groups $g=p,h$, observing all gains together on each realisation. Add independent Gaussian noise with known variance per channel, with standard deviation divided by $\sigma_0$ tending to $\tau_{gi}<\infty$. Use separate sample means, unbiased sample covariances and subtract the known noise variances. Let $n_g/X^2\to c_g>0$ with finite $c_g$. Then
+\[
+ \frac{X(\widehat C_p-\widehat C_h)}{\widehat C_{h,00}}-B
+ \ \Longrightarrow\ \mathcal N(0,V),\qquad
+ \Sigma_{g,ij}=\langle f_i f_j\rangle+\mathbf1_{i=j}\tau_{gi}^2,
+\]
+\[
+ V_{ij,kl}=\sum_g\frac{\Sigma_{g,ik}\Sigma_{g,jl}+\Sigma_{g,il}\Sigma_{g,jk}}{c_g}.
+\]
+A nonpositive divisor signals failed calibration, with probability tending to zero. If both $n_g/X^2$ grow without bound, the estimate converges in probability to $B$.
+
+\defn{Why the sampling law applies.}
+The \src{SAMPLING105}{proof} approximates the normalised reading in root mean square to $O(1/X)$ by freezing the radial visit at its starting density. Concentration of the last bracket and bounds on the jumps give convergence of fourth moments for this approximation. Splitting mixed products at amplitude $\sqrt X$ transfers the centred sampling fluctuations to the actual inverse. We keep the true population contrast throughout. The \src{REFSAMPLE105}{review} gives a counterexample to relying on weak convergence alone.
+
+\subsection{An example of the cost}
+
+Use Figure~8 with five independent signal groups and one common reference group. Write $N$ for the total number of independent realisations, divided equally, $N/X^2\to C$. Give each channel read noise with limiting $\tau=0.01$. The standard deviations in the limiting law for the two moment errors are $6.3813/\sqrt C$ and $3.8425/\sqrt C$ respectively. The errors are uncorrelated for this choice of offsets.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Target for this scan & Sufficient $C$ in the limit\\
+\midrule
+95\% correct between the two specified Figure~6 shapes, $a_0=1$ & 166\\
+95\% probability of absolute error at most $0.1$ in $a_2$ & 5,672\\
+At least 95\% within $0.1$ in squared duration, $a_0\ge1$ & 178,294\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The \src{DESIGN105}{design comparison} specifies the bump, the midpoint decision and the conservative simultaneous interval for the ratio. It also propagates the errors of the six earlier quantities. Multiply $C$ by $X^2$ to count independent realisations, including the reference. These estimates give no guarantee at a specified finite density.
+
+\clearpage
+\subsection{Why smoothness alone cannot guarantee a measurement}
+
+The previous two theorems keep the history fixed as the apparatus parameters change. A different question is whether some finite budget will give a prescribed precision for \emph{every} smooth history of a given strength. We can answer this second question directly from the finite point process.
+
+\defn{Theorem 15 (a finite obstruction).}
+Fix a finite apparatus, a finite number $n$ of independent signal samples and an enclosing box of time length $B$ and spatial volume $V$. The density scale is $\rho$. Assume the common gap contains the four intervals below and both windows are outside them. There are pairs of smooth odd profiles with equal fixed positive energy and peak, with squared durations differing by $0.9821$ in squared window units, whose entire reading laws can be made arbitrarily close in total variation. All the gains and poses on each sample may be used together. Assume the common amplitude is small enough to keep the two intensities positive.
+
+\defn{A family of examples.}
+Use the four intervals of half-width $\delta=0.22$ centred at $\pm d_i$, $d_1=0.50$, $d_2=1.11$. For history $i$, divide its positive interval into $m$ equal cells of width $q=2\delta/m$ with centres $d_i+u_j$. In each cell put a fixed-amplitude copy of the same nonzero smooth even pulse, rescaled to the cell and vanishing near the boundary. Require zero integral and reflect the whole positive half oddly. The copies have disjoint supports. Their integrated squares sum to a constant independent of $m$. The second moment of their squared profile divided by this constant is $d_i^2$ plus the same within-interval contribution for both histories, since $\sum_j u_j=0$.
+
+\defn{Couple both histories to the same points.}
+At fixed spatial position every cell keeps its total intensity. Redistribute each homogeneous time by the inverse cumulative distribution of its changed cell. This gives the required Poisson law, fixes the points in both windows and moves a time by at most $q$. A causal relation can change only for an original pair satisfying
+\[
+ \big|\, |t-t'|-|\mathbf x-\mathbf x'|\,\big|\le 2q .
+\]
+For given $t,\mathbf x,\mathbf x'$ this restricts $t'$ to total length at most $8q$. Counting unordered Poisson pairs bounds the probability of any such pair across $n$ draws. Otherwise all order relations, counts, chains and endpoint factors agree under both maps. Thus
+\[
+ \operatorname{TV}(P_1^{\rm read},P_2^{\rm read})\le 4n\rho^2 BV^2q .
+\]
+The \src{LIMIT105}{finite proof} also gives a separate worst-case bound using random signs when exact interior coordinates are supplied. That general statistical obstruction has precedents. The direct coupling above applies to two specified histories observed through the inverse. The \src{REFLIMIT105}{review} checks both distinctions.
+
+\take{\textbf{The order of the limits matters.} Given a fixed profile, increasing $X$ and sampling sufficiently often resolves its squared duration in this model. Given any finite budget, a sufficiently fine profile can still defeat that measurement. A useful uniform forecast would have to restrict the allowed time scales.}

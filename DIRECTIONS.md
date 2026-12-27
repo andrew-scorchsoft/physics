@@ -15,8 +15,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D104 · Can two views of the same random spacetime separate the matched histories?](#d104)
-- [D105 · How many independent samples would resolve the duration of an interior change?](#d105)
+- [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114)
+- [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -57,8 +57,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Done | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Done | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
-| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Next | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
-| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Next | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
+| Not yet | [D104 · Can two views of the same random spacetime separate the matched histories?](#d104) | Done | For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations? |
+| Not yet | [D105 · How many independent samples would resolve the duration of an interior change?](#d105) | Done | For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration? |
+| Not yet | [D114 · Can a higher covariance correction distinguish the Figure 7 pair?](#d114) | Next | For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order? |
+| Not yet | [D115 · How fine must the sampling be for a bounded family of time profiles?](#d115) | Next | For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -672,32 +674,64 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 <a id="d104"></a>
 ### D104 · Can two views of the same random spacetime separate the matched histories?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For the Figure 7 profiles of G21, does a mixed covariance across two overlapping cube experiments have a profile-dependent term through order 1/X after normalising by the homogeneous standard deviations?
 
 - **Why it matters:** First theoretical priority. R258 rules out a distinction at this order from every within-view covariance. A mixed term is a genuinely different measurement.
 - **First step:** Bound the normalised overlap of the two homogeneous path kernels for fixed distinct axes. If it vanishes too rapidly, test axes approaching each other at the width of the projected path fluctuations. Keep both changes strictly inside the gap.
 - **What would kill it:** An overlap bound of smaller order than 1/X for the changed kernels rules out that angle regime. Reject endpoint leakage, disjoint hulls and mere recombinations of transverse gains in a single view.
+- **How it ended:** R277. The normalised mixed covariance difference is O(X^(-3/2)) for the matched pair even as the axes converge. At fixed different directions or different fixed separations each normalised overlap decays exponentially.
 - **Grows from:** [G21](PAPERS.md#g21), [R258](RESULTS.md#r258)
 - **What we saw:** The permutation proof cancels the linear response with two common endpoints. Mixed kernels can have different endpoint weights, projected directions and overlap.
-- **Closest published work:** The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md for covariance identities, angular bounds and tilted transmission correlations. Refresh the search before proof.
-- **Working notes:** [explorations/detector-threshold/ALLVIEWS103.md](explorations/detector-threshold/ALLVIEWS103.md)
+- **Closest published work:** The G21 angular law treats quartic pulses rotated about one common axis. Fixed-angle decay for those pulses does not settle the mixed cube estimate. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR104.md for the new search on mixed views and tilted transmission correlations.
+- **Working notes:** [explorations/detector-threshold/JOINT104.md](explorations/detector-threshold/JOINT104.md)
 
 <a id="d105"></a>
 ### D105 · How many independent samples would resolve the duration of an interior change?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For a fixed error budget, can a receiver estimate the second moment of the squared profile with controlled finite-X bias and variance, including homogeneous calibration?
 
 - **Why it matters:** First practical priority. The six identifiable statistics could require more precision than the simulated apparatus can supply.
 - **First step:** Start with the scalar Figure 6 distinction and the centred squared-coordinate gain. Compare with the two-separation inversion using a common peak and read noise budget. Propagate calibration uncertainty and covariance between gains before fitting anything.
 - **What would kill it:** Do not infer sampling precision from a Gaussian weak limit or a better matrix condition number alone. If finite-X bias can dominate at the proposed scale, report the unresolved bias separately.
+- **How it ended:** R278 to R281. A translated pair of windows at one separation gives five variances. For fixed profiles the scaled bias is O(X^(-1/2)) and independent groups proportional to X squared give fixed limiting precision. At any finite budget smooth histories with the same peak and energy can defeat the measurement.
 - **Grows from:** [G21](PAPERS.md#g21), [R255](RESULTS.md#r255), [R256](RESULTS.md#r256), [R257](RESULTS.md#r257)
 - **What we saw:** A power-basis measurement matrix has condition number about 2.59 million. Orthonormal gains and rescaled columns improve the number but also transform errors.
-- **Closest published work:** Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR103.md for stability, dependent errors and finite covariance estimation. Refresh on robust estimation before testing.
-- **Working notes:** [explorations/detector-threshold/TWO103.md](explorations/detector-threshold/TWO103.md)
+- **Closest published work:** Finite Gaussian covariance bounds and orthogonal-polynomial receivers have precedents. The G21 first correction uses a difference of two calibrated covariances multiplied by X. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR105.md for the search on covariance estimation, finite bounds and detection.
+- **Working notes:** [explorations/detector-threshold/DESIGN105.md](explorations/detector-threshold/DESIGN105.md)
+
+<a id="d114"></a>
+### D114 · Can a higher covariance correction distinguish the Figure 7 pair?
+
+**Not scored yet · Next**
+
+For a fixed oblique cube pose with a common gap, does the difference for the matched pair have a nonzero coefficient at order X^(-2) or an intermediate order?
+
+- **Why it matters:** The first correction cancels even for joint readings. A nonzero next term would identify a scale and a choice of pose at which the ambiguity lifts.
+- **First step:** Start with one tilted view away from time reversal symmetry. At fixed total displacement expand the third and fourth products of the pulse sum, retaining the local step and signed end corrections at the same precision.
+- **What would kill it:** Reject a formal coefficient if the finite endpoint depths, omitted kernels or conditional moment remainders can be as large. If all tensors reduce to matched powers again, record the cancellation.
+- **Grows from:** [G21](PAPERS.md#g21), [R277](RESULTS.md#r277)
+- **What we saw:** The first correction only needs a matrix of integrals of gradient primitives. Products of three or four visits could raise the degree in the offsets.
+- **Closest published work:** Matched power constructions and higher expansions for bridges are known. R277 only controls an O(X^(-3/2)) remainder. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR104.md and PRIOR105.md for angle and higher covariance searches. Refresh on higher conditional expansions before proof.
+- **Working notes:** [explorations/detector-threshold/JOINT104.md](explorations/detector-threshold/JOINT104.md)
+
+<a id="d115"></a>
+### D115 · How fine must the sampling be for a bounded family of time profiles?
+
+**Not scored yet · Next**
+
+For a given energy floor, derivative bounds, gap margin and read noise, can one give a calculable finite density and sample count for a specified error in squared duration?
+
+- **Why it matters:** The estimators work for each fixed smooth profile but arbitrarily fine oscillations can defeat any finite budget. A simulator needs a bound with an actual onset.
+- **First step:** Fix R=4 and a bounded class containing the two specified Figure 6 alternatives. Bound the end depth and permutation errors with explicit constants. Then propagate a truncated covariance bound through both moment estimates including the reference.
+- **What would kill it:** Reject bounds that hide dependence on the chosen profile, use a known population divisor, assume a fourth moment for the full inverse without proof or permit denominator errors as large as the energy floor.
+- **Grows from:** [G21](PAPERS.md#g21), [R278](RESULTS.md#r278), [R279](RESULTS.md#r279), [R281](RESULTS.md#r281)
+- **What we saw:** The unknown bias constant in the offset calculation and the finite time transport example leave a gap between pointwise recovery and an implementable guarantee.
+- **Closest published work:** Finite covariance bounds and quadratic functional minimax rates are known. The count inverse has a growing variance and a signed endpoint contribution. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR105.md for finite covariance estimation, time regularity and quadratic functionals. Refresh on quantitative Poisson approximation before proof.
+- **Working notes:** [explorations/detector-threshold/LIMIT105.md](explorations/detector-threshold/LIMIT105.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

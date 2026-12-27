@@ -1992,3 +1992,45 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR103.md on
 paper = "G21"
 paper_note = "Version 9, Section 21, Theorems 10 and 11. Full proofs and independent AI checks in the linked notes."
 tell = "The linear cancellation and limits on separate views merit specialist scrutiny. Mixed measurements remain open."
+
+[[find]]
+id = "N155"
+title = "The ambiguity survives joint readings of the same spacetime"
+size = "useful"
+results = ["R277"]
+use = "Researchers choosing paired wave measurements can exclude the first mixed covariance correction as a way to distinguish the matched histories."
+closest = "Poisson covariance identities, overlaps of tilted measures and angular correlations are known. R258 treated each view separately."
+ours = "We found no earlier example of the uniform cancellation for two poses of this count inverse on one sample, including axes that approach one another."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR104.md for retarded propagation, shared marks, transmission correlations and the follow-up search."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 12. Separate check in REF104."
+tell = "The bound uses earlier estimates for this inverse. A higher correction may separate the histories."
+
+[[find]]
+id = "N156"
+title = "A duration measurement at one separation and its sampling cost"
+size = "useful"
+results = ["R278", "R279", "R280"]
+use = "A simulator with access to transverse shifts can estimate the squared duration using ordinary variances and budget for reference samples."
+closest = "Moment recovery, aperture scans and Gaussian covariance errors are known. R257 recovers more quantities at two separations without propagating sample errors."
+ours = "We found no earlier example of the translated five-setting measurement or a transfer of its sampling law to this inverse with a noisy reference."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md for wave measurements, quadratic statistics, fourth moments and displaced apertures."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorems 13 and 14 and Figure 8. Pointwise estimates only."
+tell = "The numerical costs are conditional on the model and normalisation. No physical sensitivity forecast follows."
+
+[[find]]
+id = "N157"
+title = "A change of duration that can preserve every order reading"
+size = "useful"
+results = ["R281"]
+use = "The coupling specifies why a simulation needs to limit temporal variation before it can promise uniform precision."
+closest = "Failure of uniform quadratic estimation without smoothness control is known. Statistical Lorentzian geometry uses distributions of finite orders."
+ours = "We found no earlier example of this explicit coupling of two specified smooth histories with the same peak and energy, separated squared durations and arbitrarily close laws for the whole count receiver."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR105.md and LIMIT105.md for statistical geometry, mixture lower bounds and order probabilities."
+paper = "G21"
+paper_note = "Version 10, Section 22, Theorem 15. Separate check in REFLIMIT105."
+tell = "The counterexample varies the profiles with the finite budget. Estimation at a fixed profile can still be consistent."
