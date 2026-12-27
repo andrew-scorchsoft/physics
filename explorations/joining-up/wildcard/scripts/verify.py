@@ -35,7 +35,7 @@ def grad(f, x, y, h=1e-5):      # hyperbolic |grad log f|, and D f / f
 X, Y = np.meshgrid(np.linspace(0, .5, 61), np.geomspace(.866, 40, 200)); w = X**2+Y**2 >= 1
 g, l = grad(E_fourier, X[w], Y[w])
 check("IIB: eigenvalue 3/4", abs(l-.75).max() < 1e-3, abs(l-.75).max())
-check("IIB: slope < 3/2 everywhere (Theorem 2)", g.max() < 1.5, f"max {g.max():.4f}")
+check("IIB: slope < 3/2 everywhere (Theorem 3)", g.max() < 1.5, f"max {g.max():.4f}")
 
 # --- random positive solutions: E = sum c_i P(tau, xi_i)^{3/2} ----------------------------
 def P(x, y, xi): return y/((x-xi)**2+y*y)
@@ -107,4 +107,59 @@ from scipy.special import i1
 yy = np.linspace(1, 6, 60)
 bad = E_fourier(.5, yy)-1e-9*np.sqrt(yy)*i1(2*np.pi*yy)*1.0
 check("a growing Fourier mode as small as 1e-9 turns E negative by y = 6", bad.min() < 0, f"{bad.min():.3g}")
+# =========================================================================================
+# Added in the revision. No referee has read the checks below.
+# --- D=9 from eq. (5.40) of 1505.05861: f = e^{-9s/14} F + C e^{6s/7} ----------------------
+C9 = 2*np.pi**2/3
+def f9(s, x, y): return np.exp(-9*s/14)*E_fourier(x, y)+C9*np.exp(6*s/7)
+def d(f, h): return (f(h)-f(-h))/(2*h)
+def d2(f, h): return (f(h)+f(-h)-2*f(0))/h**2
+err = 0
+for s0, x0, y0 in ((.3, .2, 1.1), (-1., .4, 1.5), (2., .1, .95)):
+    f0 = f9(s0, x0, y0); fs = d(lambda h: f9(s0+h, x0, y0), 1e-4); h = 1e-3
+    lap = y0*y0*(d2(lambda e: f9(s0, x0+e, y0), h)+d2(lambda e: f9(s0, x0, y0+e), h))
+    fx = lambda s: d(lambda e: f9(s, x0+e, y0), 1e-4); fy = lambda s: d(lambda e: f9(s, x0, y0+e), 1e-4)
+    err = max(err, abs(lap+fs/2-3*f0/7)/f0, abs(d2(lambda h: f9(s0+h, x0, y0), h)-3*fs/14-27*f0/49)/f0,
+              abs(d(lambda h: fx(s0+h), 1e-3)+9/14*fx(s0))/f0, abs(d(lambda h: fy(s0+h), 1e-3)+9/14*fy(s0))/f0)
+check("D=9: (5.42) obeys all three equations (5.40)", err < 1e-5, err)
+# exponents from dimensional reduction alone: n extra dimensions open at rate sqrt(n/((D+n-2)(D-2)))
+rate = lambda n: (n/((9+n-2)*7))**.5
+check("D=9: exponents 9/14 and 6/7 = opening one and two extra dimensions, no string input",
+      abs(9/14*7**.5/3*s2/6-rate(1)) < 1e-12 and abs(6/7*7**.5/3*s2/6-rate(2)) < 1e-12, (rate(1), rate(2)))
+check("D=9: both ways down have combined rate sqrt(2/63)",
+      abs(np.hypot(3/(2*7**.5), .5)*s2/6-(2/63)**.5) < 1e-12)
+a1 = b1 = 0                                 # slope for random positive F and C
+for _ in range(300):
+    k = rng.integers(1, 5); F = make(rng.exponential(size=k), rng.standard_cauchy(k)); c = rng.exponential()
+    G = lambda n, x, y: n**(-3/7)*F(x, y)+c*n**(4/7)
+    a1 = max(a1, slope9(G, np.exp(rng.normal(size=300)*3), rng.normal(size=300)*2, np.exp(rng.normal(size=300)), 1e-6).max())
+check("D=9: slope <= 1/sqrt(7) for random F, C >= 0", a1 <= 7**-.5+1e-4, a1)
+G = lambda n, x, y: n**(-3/7)*y**1.5-.1*n**(4/7)
+n = np.exp(rng.uniform(-3, 1.5, 4000)); y = np.exp(rng.uniform(0, 1, 4000)); w = G(n, 0*y, y) > 0
+check("D=9 planted failure: C < 0 breaks the bound", slope9(G, n[w], 0*y[w], y[w], 1e-7).max() > .5)
+check("1009.0743 (2.6): geometric Laplacian is 4/7 on the C term but 15/14 on the F term",
+      abs(7/4*(4/7)**2-4/7) < 1e-12 and abs(7/4*(3/7)**2+3/4-15/14) < 1e-12)
+
+# --- one direction: Lebesgue-a.e. ray gives e^{r/2}, an atom gives e^{3r/2}, Cantor in between
+def ray(mu_pts, mu_w, th, r):               # sum of P^{3/2} at distance r from the disc centre towards th
+    d_ = np.sin((mu_pts-th)/2); q = np.exp(-r)
+    return (mu_w*(q/(q*q*np.cos((mu_pts-th)/2)**2+d_**2))**1.5).sum()
+pts = np.array([0.]); 
+for j in range(14): pts = np.concatenate([pts, pts+2*3.**-(j+1)])
+wts = np.ones(len(pts))/len(pts); R = np.linspace(2, 12, 6)
+g = [np.log(ray(pts, wts, pts[k], R[-1])/ray(pts, wts, pts[k], R[0]))/(R[-1]-R[0]) for k in rng.integers(0, len(pts), 40)]
+check("one-direction step: rays into the support of a Cantor measure grow at least as e^{r/2}", min(g) > .5, (min(g), max(g)))
+o = [np.log(ray(pts, wts, t, 12)/ray(pts, wts, t, 9))/3 for t in rng.uniform(2, 6, 20)]
+check("... and rays that miss the support fall (e^{-3r/2}): a direction must be chosen", max(o) < -1.4, max(o))
+u_ = np.linspace(0, 2*np.pi, 400001)[:-1]
+check("uniform measure: every ray grows at exactly 1/2", abs(np.log(ray(u_, 1/len(u_), 1., 9)/ray(u_, 1/len(u_), 1., 7))/2-.5) < 1e-2)
+
+# --- assumption 5 against weakly coupled strings, by direct residues (units M_s = 1) -------
+def low_cut(T):                             # sum of poles 1..T over the pole at 0; high precision, big cancellations
+    mp.mp.dps = 60; T = mp.mpf(T); q = 30*T*mp.mpc(1, .25)
+    c = [mp.binomial(T, n)**2*(1/(q-n)+1/(T-q-n)) for n in range(int(T)+1)]
+    return float((sum(c[1:])/c[0]).real)
+v = [low_cut(T) for T in (1, 5, 20, 40.5)]
+check("assumption 5 fails in string theory: the low cut cancels the graviton pole (-1 = complete)", max(v) < -.9 and max(abs(q+1) for q in v[:3]) < 1e-12, v)
+
 print("ALL PASS" if ok else "SOMETHING FAILED")

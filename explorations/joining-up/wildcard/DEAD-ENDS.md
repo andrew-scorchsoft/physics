@@ -2,7 +2,7 @@
 
 | # | Link | Quickest kill | Verdict |
 |---|---|---|---|
-| 1 | R89 (positivity) + R40 (Laplace equations): limits on the space of vacua | Someone has it, or the actual string coefficient breaks the bounds | **Survived.** See `README.md` |
+| 1 | Positivity + supersymmetry's equation, prompted by R89 and R40: limits on the space of vacua | Someone has it, or the actual string coefficient breaks the bounds | **Survived in part.** See `README.md` and the failures below |
 | 2 | R59, R76 + R41, R45, P01: fewest runs for *any* gravity-entanglement test, and the best run length | Already published | Alive. Reasoned only, not calculated or searched. The number of runs is set by the relative entropy of entanglement of the state, so the best run should be shorter than the time to reach full entanglement |
 | 3 | R46, P06 (horizon steps) + R45, R111: do steps stop a black hole destroying superpositions? | Already published | Half is published (Fahn and Pesci, 2507.16911 and 2507.18709, known to us through our own notes). Dropped |
 | 4 | R35 + R85, R92: single-system tests up to third order cannot show gravity is quantum | Already known | The substance is known (1311.4558, 1308.4239; from search notes, not reopened). Dropped |
@@ -21,6 +21,13 @@ Rows 2 to 14 were killed or parked by argument and by reading our notes, not by 
 
 ## Failures inside link 1
 
-- **"The space is non-compact in every dimension from 4 to 10, using tree level only."** FALSE as an argument: the string coupling is one of the moduli in low dimensions, so tree level cannot hold across the whole space. Now claimed for D = 9 and 10 only.
-- **"Unitarity forces the emergent string rate for any duality group."** FALSE: for an infinite-area space there are positive solutions with rate 1/sqrt(72). Finite area is needed.
-- **First version of `verify.py`** had half the right instanton term. A comparison with the published string minimum, 0.1389, and a direct lattice sum both caught it.
+- **Assumption 5, "at low enough energy the graviton pole beats everything else, uniformly over vacua".** FALSE in string theory, found by the referee. At weak coupling, string states below any fixed energy cancel the graviton pole. So the claim that E always has a floor above zero is withdrawn. Restricting the assumption to small E makes it say the same as the conclusion. *What it points to:* any argument for a floor must allow the string scale to fall below every fixed energy.
+- **"The two facts together show the space of vacua is not compact."** FALSE as a description. The equation alone does it, for any non-zero E.
+- **"Several string conjectures become theorems."** Overclaimed, and removed. The results are about the scale defined by E, and the main bound was already known in far limits.
+- **R40 and R89 as the source of the two facts.** Wrong. They concern eleven dimensions and weakly coupled theories. They only prompted the idea.
+- **"String theory is not assumed" in nine dimensions.** Wrong. The first version's equation was read off from the string answer. The better source, 1505.05861, still fixes five numbers by matching to string theory.
+- **"One far limit in IIA must open an eleventh dimension."** Overclaimed. Only the rate is fixed.
+- **"The space is non-compact in every dimension from 4 to 10, using tree level only."** FALSE as an argument: the string coupling is one of the moduli in low dimensions, so tree level cannot hold across the whole space. In D = 8 it now follows from the full equation. In D <= 7 the sign of the eigenvalue flips and the argument stops.
+- **"Unitarity forces the emergent string rate for any duality group."** FALSE: with infinite area there are positive solutions with rate 1/sqrt(72), and that slow rate is the rule there.
+- **"Supersymmetry and positivity force finite area."** FALSE: the rotation-symmetric solution on the whole hyperbolic plane obeys both.
+- **First version of `verify.py`** had half the right instanton term. The published string minimum, 0.1389, and a direct lattice sum both caught it.

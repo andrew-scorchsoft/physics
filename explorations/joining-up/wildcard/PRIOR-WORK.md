@@ -1,22 +1,41 @@
 # What was already known
 
-Searched on 27 December 2026: arXiv (listing search), INSPIRE (citation lists, papers citing two of the key papers at once, and full-text search), Zenodo and general web search. We searched for the idea under several names: species scale, distance conjecture, R^4 coefficient, Eisenstein series, Laplace equation, maximum principle, positive eigenfunctions, Harnack, dispersion relation, compact or finite-volume moduli space. **We found no earlier example** of positivity being combined with the Laplace equation to limit the space of vacua. Full-text search is patchy, and some arXiv queries came back empty, perhaps from rate limits.
+Searched on 27 December 2026. This page covers our own search and takes in the corrections from `SEARCH.md`, a separate and wider one (INSPIRE citation lists and full text, arXiv, Zenodo, GitHub and the web).
 
-| Paper | How read | What it has | What it lacks |
+**We found no earlier example** of positivity from unitarity being combined with the supersymmetry equation to limit the space of vacua. Full-text search is patchy. Both halves are in recent papers, so search again before any write-up.
+
+## The closest papers
+
+| Paper | How we read it | What it has | What it lacks |
 |---|---|---|---|
-| Aoufia, Castellano, Ibanez, 2506.03253 | opened, key sections | The closest. Uses the Laplace equation to restrict how fast the cutoff falls, assuming duality and an exponential form at large distance. Says an independent reason for that form would "motivate the Distance Conjecture". | No positivity. No uniqueness, non-compactness or interior bound. |
-| 2310.07213 | abstract, skimmed | "Evidence", from string examples, for slope at most 1/sqrt(D-2) everywhere. | No proof. |
-| Green and Sethi, hep-th/9808061 | opened | Proves the Laplace equation from supersymmetry. Uniqueness "if we assume power law behavior". | That assumption is what Theorem 4 removes. |
-| Wang and Yin, 1502.03810 | opened, closing sections | The same equation from amplitudes, "no longer depend on string theory". | No positivity. |
-| Armanini, Guerrieri, Haring, 2612.37743 | opened, first half and outlook | E >= 0 in D = 9, 10, 11 from a dispersion relation. Numerical minimum in each dimension. Mentions the species bound. | No use of the Laplace equation to limit the space of vacua. |
-| Guerrieri, Penedones, Vieira, 2102.02847 | opened, eq. 8 and App. C | E >= 0 and an earlier numerical minimum in D = 10. | Same. |
-| Caron-Huot and others, 2102.08951 | opened, one section | "rigorous bound" g0 >= 0, and an upper limit at weak coupling. | Same. |
-| Bossard, Howe, Stelle, 1009.0743 | opened, sec. 2 | Laplace equations; the coefficient cannot be constant. | Same. |
-| Aoufia and others, 2607.20603 | introduction, keyword search | Laplace equations for tower masses, *assuming* the emergent string conjecture. | Opposite direction. |
-| Mohseni, 2612.11903 | introduction, keyword search | Maximum principle for the known string functions, to find critical points. | Starts from string theory's answer. |
-| 2412.03640 | keyword search | Finite volume of moduli space as a principle; maximum principle for other quantities. | Different input. |
-| 2303.13580, 2306.16450 | abstracts, parts | Limits on the slope from black hole entropy or entropy bounds. | Different input, less sharp, or asymptotic. |
+| Aoufia, Castellano, Ibanez, 2506.03253 | opened, sections 3.1 to 3.3 and the conclusion | **The number 1/sqrt(D-2), from the same equations, in D = 10 and 9.** In D = 10 the bound "is respected for all solutions of the Laplace equation", for power-law forms. In D = 9 it has **the circle of exponents** (3.26), the bound (3.27) and Figure 3: "we recover the upper bound". | Positivity, the interior, non-compactness, uniqueness. It assumes a power-law form and that duality survives. |
+| Ibanez, 2604.27835 (review) | opened, the section on these equations | Repeats the above, with the circle as eq. (14) and Figure 1. Says the distance conjecture in IIB "may be considered a consequence of the above Laplace equation". Asks why the equations hold at all. | Same. |
+| Wang and Yin, 1505.05861 | opened, sections 3.1, 4.2, 5 and 5.4 | **The nine-dimensional equations (5.40) and their solution (5.42).** "We emphasize that (5.42) is entirely a consequence of supersymmetry." All five numbers are matched to string tree level and one loop. | Positivity, cutoff, distances. Missing from our first version. |
+| Borbely, Bull. Austral. Math. Soc. 57 (1998) 253 | opened, statement and introduction | **Theorem 3 as mathematics**: the sharp slope bound for positive solutions, with the sharp case. | Physics. |
+| Sullivan, J. Diff. Geom. 25 (1987) 327 | opened, Theorems 2.11 to 2.14 (rough scanned text) | **Theorem 2.11**: every positive solution on hyperbolic space is a unique positive mix of Poisson-kernel powers. Used in Theorems 2(b), 3 and 6. | Physics. |
+| Calderon-Infante, Castellano, Herraez, Ibanez, 2306.16450 | opened, abstract and eqs. (1.3) and (2.30) onwards | **Exactly our guaranteed rate**, 1/sqrt((D-1)(D-2)), proposed as the minimum in *every* infinite-distance direction, from an entropy bound. Our first version called this paper "less sharp". That was wrong. | A proof, and anything about the interior. We get one direction, or the nearest vacua, not every direction. |
+| 2310.07213 | abstract, and parts by keyword | Proposes slope at most 1/sqrt(D-2) everywhere. Checks it on string examples: "strong evidence". | A proof. |
+| Mohseni, 2612.11903 | opened, introduction and section 3 | Eq. (3.7): the slope bound 3/2 **for the actual string function**, credited there to an earlier paper, 2510.19927, which we have not opened. | Other solutions, positivity from unitarity. |
+| 2508.18401 | opened, abstract and introduction | **Proves the distance conjecture for "essentially all" locally symmetric spaces**, given a volume condition and mild conditions on the spectrum. It is about actual light states, so it is stronger than ours there. | It starts from a non-compact space, and the volume condition is an input. |
+| 2412.03640 | by keyword | Argues for finite volume, or growth no faster than flat space, from finite amplitudes. | Our inputs. |
 
-**Known, not ours:** the Laplace equation, E >= 0, the value 1/sqrt(D-2), and the gradient estimate as a type of mathematics. **What we add:** putting positivity and the Laplace equation together, and what follows from the pair.
+## Where the inputs come from
 
-Not opened, so check before relying on this: the citation lists beyond their titles, textbook sources on positive eigenfunctions, and 2405.11611.
+| Paper | How we read it | What it gives |
+|---|---|---|
+| Green and Sethi, hep-th/9808061 | opened, section 2 | The D = 10 equation. Uniqueness "if we assume that f has a power law behavior near the boundary". |
+| Wang and Yin, 1502.03810 | opened | The same equation from amplitudes, with a stated conjecture about vertices. |
+| Green, Russo, Vanhove, 1001.2535 | opened, sections 3 and 6 | Equations in D = 9 and below, read off from string coefficients. "We do not have a general proof." |
+| Armanini, Guerrieri, Haring, 2612.37743 | opened, main text | E >= 0 in D = 9, 10, 11 (eq. 11), and numerical minima. No definite sign for D <= 8. |
+| Guerrieri, Penedones, Vieira, 2102.02847 | opened, eq. 8 and appendix C | E >= 0 in D = 10. |
+| Caron-Huot and others, 2102.08951 | opened, one section | Positivity and an upper limit at weak coupling. |
+| Bossard, Howe, Stelle, 1009.0743 | opened, section 2 | E cannot be constant. **It clashes with the 6/7 equation in D = 9**: its operator is the geometric Laplacian, with eigenvalue 4/7, tested on one term only. See `PROOF.md`. |
+
+## So what is added
+
+- Positivity in place of an assumed form at large distance.
+- The slope bound for any positive E, any duality group or none, and every vacuum, not only far limits.
+- The guaranteed fall and non-compactness, written as deductions.
+- The link between infinite area and the slow rate.
+
+The mathematics is classical or close to it. Specialists in hyperbolic surfaces may well know the statements about Eisenstein series. We did not find the finished statement in print.
