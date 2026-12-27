@@ -1815,3 +1815,15 @@ notes = "explorations/joining-up/d101/FINAL-SEARCH.md"
 spark = "BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target."
 closest = "Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open."
 searched = "27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures."
+
+[[direction]]
+id = "D119"
+title = "When do macroscopic counters hide every Bell signal?"
+status = "active"
+question = "Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts?"
+why = "Andrew asked whether a resource-limited observer sees classical behaviour as the system grows. Fixed-axis weak convergence alone does not settle this."
+first = "Search macroscopic locality, many-box locality, parity and quantitative normal approximations. Test nearly parallel axes and lattice effects before claiming convergence."
+kill = "A positive limiting witness under growing count uncertainty disproves uniform washing out. Exact counts retaining parity would disprove dilution by aggregation alone."
+from = ["F04"]
+notes = "explorations/bell-settings/counts"
+spark = "F04 gives opposite limits for two tests on the same state. Ask about every postprocessing of a restricted detector."
