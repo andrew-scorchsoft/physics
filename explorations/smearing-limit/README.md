@@ -4,6 +4,8 @@ D49 · 27 December 2026 · Working proofs, checked by AI only
 
 **Yes, changing the smearing can recover the wave.** The same recursive rule that failed with fixed weights in [D43](../finite-detectors/FIXED.md) works for a range of density-dependent weights. The smoothing length can still go to zero in physical units. How fast it goes to zero matters.
 
+**Follow-up.** [D51](../typical-smearing) now closes the middle row of the original table below and locates the transition in probability up to constant factors.
+
 ## The experiment
 
 A smooth source emits a pulse. A smooth receiver sits a fixed distance away along a light ray. Populate flat four-dimensional spacetime with a Poisson process of density $\rho=\ell^{-4}$. The two windows, every intermediate step and the counts inside those steps all use the same points. The experiment gives **one signed number** on each sample.
@@ -15,10 +17,10 @@ In units of the [fixed window width](../finite-detectors/FIXED.md) take $h=\ell^
 | Choice as $\ell\to0$ | Mean-square error | Reading on one random sample |
 | --- | --- | --- |
 | $0<\alpha\le2/3$, for example $h=\ell^{2/3}$ | Tends to zero | Converges in probability to the continuum pulse |
-| $2/3<\alpha<79/80$, for example $h=\ell^{3/4}$ | Diverges | Open. Rare events might dominate the error |
+| $2/3<\alpha<79/80$, for example $h=\ell^{3/4}$ | Diverges | D49 alone was inconclusive. [D51 proves escape](../typical-smearing) |
 | $79/80\le\alpha\le1$, for example $h=\ell^{0.99}$ | Diverges | Magnitude beats every fixed power of density in probability |
 
-The boundary $2/3$ for pure powers in mean square is exact. The bound $79/80$ for escape is only sufficient. **The middle row is a limitation of the proof.** The table gives no estimate of the density at which an experiment or simulation would start to show these effects.
+The boundary $2/3$ for pure powers in mean square is exact. The bound $79/80$ for escape is only sufficient. **The middle row was a limitation of the original proof.** The table gives no estimate of the density at which an experiment or simulation would start to show these effects.
 
 ## A finer test than powers
 
@@ -60,5 +62,5 @@ The [literature review](PRIOR.md) separates the known thinning formula, spectral
 
 ## What remains open
 
-1. [D51](../../DIRECTIONS.md#d51) is the priority. For $h=\ell^{3/4}$, do most readings still approach the continuum pulse while rare events drive up the variance? Or do typical readings already fail? This would distinguish two very different physical interpretations.
-2. [D52](../../DIRECTIONS.md#d52) asks for the location of the mean-square transition. Does the ratio of its centre to $\log T$ tend to a constant for this rule and apparatus?
+1. [D52](../../DIRECTIONS.md#d52) asks for the location of the mean-square transition. Does the ratio of its centre to $\log T$ tend to a constant for this rule and apparatus?
+2. [D54](../../DIRECTIONS.md#d54) asks whether typical failure starts at the very same constant.

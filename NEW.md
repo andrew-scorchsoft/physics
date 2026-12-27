@@ -55,6 +55,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N79](#n79) | A finite source and detector give a critical Poisson law for direct links. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N80](#n80) | A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N81](#n81) | One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N84](#n84) | A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -99,7 +100,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
-| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79), [N81](#n81) | The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives a positive recovery theorem alongside the failure cases. | Check the angular estimates, endpoint conditioning and ordered differences with a specialist. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
+| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79), [N81](#n81), [N84](#n84) | The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives recovery and N84 closes the probability gap for all fixed powers. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 
 ## Details
@@ -935,6 +936,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet.
 - **Who might want to know:** Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach.
 - **The full record:** [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
+
+<a id="n84"></a>
+### N84 · A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Researchers testing scalar propagation on a causal set can distinguish a harmless rare-event explanation from a failure on almost all samples. They can choose a smoothing schedule with a guarantee for a fixed smooth detector.
+- **Closest earlier work:** N81 gives the mean-square transition and one sufficient escape range. G13 treats fixed weights. Work by Canli on single-application fluctuations and earlier estimates for direct links use different observables.
+- **What we add:** A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources.
+- **What we searched:** 27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material.
+- **Paper:** Combine with N81. Include a separate proof of the short-interval law and state the remaining uncertainty over critical constants.
+- **Who might want to know:** Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact.
+- **The full record:** [R152](RESULTS.md#r152), [R153](RESULTS.md#r153), [R154](RESULTS.md#r154)
 
 ## What we left out, and why
 

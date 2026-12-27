@@ -16,7 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D51 · Can a typical detector still be right when the variance diverges?](#d51)
+- [D52 · Where is the centre of the mean-square transition?](#d52)
 
 ## All candidates
 
@@ -67,8 +67,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
-| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Next | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
-| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Idea | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Active | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Next | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Idea | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 
 ## How scoring works
 
@@ -258,7 +259,7 @@ For a stable-mean smeared recursion, which density-dependent choices of the nonl
 - **Why it matters:** First priority from the detector and Bell review. Fixed coefficients fail on this apparatus, while direct links work. Changing the coefficients with density is the main escape still to test.
 - **First step:** Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse.
 - **What would kill it:** If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases.
-- **How it ended:** R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. The intermediate probability question moves to D51.
+- **How it ended:** R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. D51 covers the full remaining power range.
 - **Grows from:** [G13](PAPERS.md#g13), [R142](RESULTS.md#r142), [R145](RESULTS.md#r145)
 - **What we saw:** FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε.
 - **Closest published work:** Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate. Searched: 27 December 2026. See smearing-limit/PRIOR.md, including its follow-up searches and access limits.
@@ -787,32 +788,48 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?
 
 - **Why it matters:** First priority after D49. A few very large readings can dominate a variance. The answer decides whether the mean-square threshold is too pessimistic for a detector on one spacetime.
 - **First step:** At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events.
 - **What would kill it:** A variance bound alone cannot decide this. A fractional-moment bound tending to zero would rule out typical escape at that power. A lower bound on the probability of fixed absolute error would rule out recovery.
+- **How it ended:** R152 to R154. At h = ℓ^(3/4) the reading escapes every polynomial interval in probability. This holds for every fixed power above 2/3 up to 1, and the probability transition agrees with the mean-square order even at logarithmic scale.
 - **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
 - **What we saw:** LOWER uses averaged mixed differences. ESCAPE uses actual coefficients after revealing points, losing a factor ε⁴ in the four-edge estimate.
-- **Closest published work:** Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights. Searched: 27 December 2026. See smearing-limit/PRIOR.md on weak noise, lower bounds and probability.
-- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+- **Closest published work:** Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights. Searched: 27 December 2026. See typical-smearing/PRIOR.md on weak noise, growth, fluctuations and probability.
+- **Working notes:** [explorations/typical-smearing](explorations/typical-smearing)
 
 <a id="d52"></a>
 ### D52 · Where is the centre of the mean-square transition?
 
-**Not scored yet · Idea**
+**Not scored yet · Next**
 
 With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
 
-- **Why it matters:** Second priority after D49. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
-- **First step:** Estimate the growth of the squared mixed differences at orders proportional to log T. Compare the estimate with alternating directions in LOWER and the exponential weight in PROOF, retaining the signs between visits and changes of counts.
+- **Why it matters:** First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
+- **First step:** Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends.
 - **What would kill it:** Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION.
-- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148)
+- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
 - **What we saw:** TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T.
 - **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
 - **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+
+<a id="d54"></a>
+### D54 · Does the typical detector fail at the mean-square critical constant?
+
+**Not scored yet · Idea**
+
+In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?
+
+- **Why it matters:** The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime.
+- **First step:** Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each.
+- **What would kill it:** A uniform interval bound covering every divergent-variance sequence would exclude a gap. A single sequence with diverging variance and convergence in probability would establish one.
+- **Grows from:** [G13](PAPERS.md#g13), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
+- **What we saw:** LOG pays a polynomial price to keep six specified bits. TRANSITION constrains the width in variance but gives no lower bound for a typical sample in that band.
+- **Closest published work:** Kim and Yi (2009.09658) separate the probability and variance thresholds of a different stochastic equation. D51 controls only the order of the two thresholds here. Searched: 27 December 2026. See the final logarithmic-scale search in typical-smearing/PRIOR.md and the comparison in smearing-limit/PRIOR.md.
+- **Working notes:** [explorations/typical-smearing](explorations/typical-smearing)
 
 ## Add a direction
 

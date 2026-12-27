@@ -38,4 +38,4 @@ python explorations/finite-detectors/check_direct.py
 
 ## What remains open
 
-[D49](../smearing-limit) takes up the changing smearing question. For the six-layer example in unit window coordinates, the mean-square error diverges at $h=\ell^{3/4}$. Whether a typical reading still recovers the pulse there is [the next question](../../DIRECTIONS.md#d51). We have no useful numerical onset scale for the recursive result.
+[D49](../smearing-limit) takes up the changing smearing question. For the six-layer example in unit window coordinates, the mean-square error diverges at $h=\ell^{3/4}$. [D51](../typical-smearing) shows that a typical reading there also fails. The leading transition constant remains [open](../../DIRECTIONS.md#d52). We have no useful numerical onset scale for the recursive result.
