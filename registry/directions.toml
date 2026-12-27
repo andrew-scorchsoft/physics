@@ -1536,7 +1536,7 @@ searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreacti
 [[direction]]
 id = "D93"
 title = "When do separate field tests work simultaneously?"
-status = "idea"
+status = "active"
 question = "For a local field interaction in a fixed run, does a dark vacuum and a nonzero vacuum-to-pair response give a positive density of disjoint receiver and reference pairs with a uniform negative partial-transpose eigenvalue in one preparation?"
 why = "That would force an extensive log-negativity even with correlated errors. The ordinary negativity count alone permits a channel that can send only logarithmically many qubits."
 first = "In a massive lattice field with finite propagation speed, approximate the preparations and readouts by operators in separated regions. Bound the sum of the effects of all remote preparations on one witness uniformly in the box size, then examine the continuum limit."
@@ -1550,7 +1550,7 @@ searched = "27 December 2026, d89/FINAL-SEARCH.md. We found no earlier example d
 [[direction]]
 id = "D94"
 title = "Does the vacuum–pair interference signal survive gravitational radiation?"
-status = "idea"
+status = "active"
 question = "For finite-time dressed preparations with a physical phase reference, how much of the tree-level conversion of one Maxwell pair into another remains in the receiver coherence after unresolved gravitons are discarded, uniformly for boosts that fit?"
 why = "An ordinary scattering probability cannot guarantee the nonzero amplitude required by D89. Soft radiation may distinguish the vacuum and pair branches."
 first = "Include a source and reference to balance four-momentum between branches. Compute the soft-state overlap for a narrow spin-two packet, first at fixed resolution, then with the infrared cutoff tied to the run time."
