@@ -1704,3 +1704,17 @@ searched = "27 December 2026. See manuscripts/signals/search.md in the horizon e
 paper = "G28"
 paper_note = "The synthesis supplies its own result for a common local class. Source preparation from a single exterior remains open."
 notes = "explorations/horizon-information/manuscripts/signals/search.md"
+
+[[find]]
+id = "N122"
+title = "Wave fluctuations reveal which transverse axis is denser"
+size = "useful"
+results = ["R217", "R218"]
+use = "Researchers simulating propagation on nonuniform causal sets can predict the scale at which a transverse density change alters noise, and compare weighted readings from one evolution."
+closest = "Renewal perturbations, Gaussian classification by variance and isometry for disjoint gains have established precedents. R207 gives an exact control for constant density."
+ours = "We found no earlier example of the joint transverse response law for this sampled inverse or the associated sharp sign comparison for exchange-invariant receiver spans."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and PRIOR80.md."
+paper = "G21"
+paper_note = "Version 6, Section 18. The Gaussian design is an application of the joint law."
+tell = "Relevant to researchers simulating smeared wave propagation. A practical comparison still needs finite-density validation."

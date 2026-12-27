@@ -17,7 +17,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
-- [D80 · When does a transverse quadrupole move the wave threshold?](#d80)
+- [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87)
 
 ## All candidates
 
@@ -99,13 +99,14 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Done | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
 | Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Done | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
 | Not yet | [D79 · Can noisy physical wave readings certify that a sphere is trapped?](#d79) | Done | Given calibrated scalar field amplitudes and the radial metric, what precision is needed to sign both null expansions of a marked sphere? Does more precise optical and wave coefficient information change the error rate? |
-| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Next | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
+| Not yet | [D80 · When does a transverse quadrupole move the wave threshold?](#d80) | Done | For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change. |
 | Not yet | [D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?](#d81) | Idea | Fix a positive energy in units of the initial horizon radius. Are the two leading constants of R215 still attainable as the advanced-time window grows? |
 | Not yet | [D82 · Can one exterior supply the two independent probes for a trapping test?](#d82) | Idea | In a specified exterior and trapped extension, can bounded incoming data from a single exterior give two independent local probe responses with a uniform lower bound on their smallest singular value? |
 | Not yet | [D83 · Can a retimed pulse still produce a large interior gradient?](#d83) | Idea | In the angular model of R211, what growth of the invariant scalar gradient can two incoming pulses achieve if the second is timed using the changed mass? |
 | Not yet | [D84 · Can one fixed matter theory hide the sign of trapping?](#d84) | Idea | Can two smooth spherical solutions of the same specified action agree on the radial metric, reduced wave potential, optical coefficients and intrinsic null record of Gravity 28 while one transverse expansion changes sign? |
 | Not yet | [D85 · What do a few uncertain horizon areas tell us about future accretion?](#d85) | Idea | Over all admissible histories through finitely many affine cut intervals, what lower bound on future peak mass influx survives in the Vaidya model of Gravity 26? |
 | Not yet | [D86 · How fast must accretion be able to change to copy a horizon?](#d86) | Idea | For the exact history in Gravity 26, how does a fixed upper bound on the absolute second advanced-time derivative of mass change the least possible peak influx and the last feasible cut? |
+| Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Next | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 
 ## How scoring works
 
@@ -1319,18 +1320,18 @@ Given calibrated scalar field amplitudes and the radial metric, what precision i
 <a id="d80"></a>
 ### D80 · When does a transverse quadrupole move the wave threshold?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For smooth g₀ = 4(z²−y²) on the hull and nominal weights, find a leading change in the variance for a larger perturbation, or extend the proven stability range to the scale of that change.
 
 - **Why it matters:** First priority after G21 v5. A spatially varying perturbation has zero on the central axis. A uniform calibration shift need not predict its effect.
 - **First step:** At s = b/X test the proposed cube variance ratio in QUADRUPOLE.md. Freeze the density along visits and keep a long homogeneous stretch to bound the endpoint overlap.
 - **What would kill it:** Require an error small relative to the overlap. A step estimate in total variation alone cannot establish the proposed response.
-- **How it ended:** R216 gives stability for cube density amplitudes o(X^(-11/4)). The scale 1/X and the proposed transverse average of the local variance factor remain open.
+- **How it ended:** R216 gave a stability window. R217 locates the cube variance response at relative order 1/X. R218 extracts its sign using mirrored gains even though the original reading cannot.
 - **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204), [R207](RESULTS.md#r207)
 - **What we saw:** The homogeneous control changes the standard deviation by exp(γb/4) at multiplier 1+b/X, while a smooth quadrupole is stable at much smaller amplitudes.
 - **Closest published work:** G21 v5 proves coupling bounds for smooth profiles and exact rescaling for a constant. Neither gives the first surviving quadrupole term. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR80.md for the comparison with earlier results.
-- **Working notes:** [explorations/detector-threshold/QUADRUPOLE.md](explorations/detector-threshold/QUADRUPOLE.md)
+- **Working notes:** [explorations/detector-threshold/RESPONSE.md](explorations/detector-threshold/RESPONSE.md)
 
 <a id="d81"></a>
 ### D81 · Does a fixed incident energy change the minimum fraction a black hole absorbs?
@@ -1421,6 +1422,21 @@ For the exact history in Gravity 26, how does a fixed upper bound on the absolut
 - **What we saw:** The smoothing argument in Gravity 26 leaves the derivative of the influx uncontrolled even when the influx itself is capped.
 - **Closest published work:** The positive-vacuum Vaidya construction compared in manuscripts/records/search.md allows a freely chosen influx. Gravity 26 bounds its height. Searched: 27 December 2026. Checked the same Vaidya and horizon continuation literature as D85 for a rate-of-change constraint. A wider optimal-control search is needed before pursuing a priority claim.
 - **Working notes:** [explorations/horizon-information/ORIGINS.md](explorations/horizon-information/ORIGINS.md)
+
+<a id="d87"></a>
+### D87 · When can the mirrored sign test work on a finite sprinkling?
+
+**Not scored yet · Next**
+
+Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision?
+
+- **Why it matters:** The asymptotic test uses weak parts of the pulse and exact arithmetic. Its limiting accuracy may be misleading at finite density.
+- **First step:** Start with a single odd pair. Separate support occupancy from propagation error. Bound ties and the error of comparing squared outputs, then test the same gains on paired finite simulations with a fixed noise model.
+- **What would kill it:** If empty supports or the necessary gain swamp the contrast at feasible densities, rule out that design in the tested regime. A Gaussian-limit calculation alone is insufficient.
+- **Grows from:** [G21](PAPERS.md#g21), [R217](RESULTS.md#r217), [R218](RESULTS.md#r218)
+- **What we saw:** The ideal eight-pair example gives a 95.3% limiting guarantee, but the positive region carries just 0.33% of the transverse fourth-power weight.
+- **Closest published work:** Gaussian variance tests compare idealised channels. G21 v6 proves only fixed-gain weak convergence for this spatial comparison. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR_RESPONSE.md and the follow-up search on finite density, spatial resolution, normal approximation and quadrupole sign tests.
+- **Working notes:** [explorations/detector-threshold/READOUT.md](explorations/detector-threshold/READOUT.md)
 
 ## Add a direction
 

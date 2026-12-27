@@ -1,21 +1,29 @@
 # When a wave survives on a random spacetime
 
-Andrew Ward · Gravity 21 · Version 5 · 27 December 2026 · AI-assisted research draft
+Andrew Ward · Gravity 21 · Version 6 · 27 December 2026 · AI-assisted research draft
 
 [when-a-wave-survives.pdf](when-a-wave-survives.pdf) · [Main source](manuscript.tex) · [Technical proof index](../../../explorations/detector-threshold) · [Prior work](../../../explorations/detector-threshold/PRIOR.md)
 
 If a source sends a pulse across a random spacetime, can a detector see the right signal on one sample? In this model the average signal looks right across the entire experiment. A typical reading can still miss the target by an arbitrarily large amount.
 
-The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77 and D78. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
+The paper combines D49, D51, D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78 and D80. For two fixed smooth windows and a particular six-layer inverse in flat four-dimensional spacetime, the answer depends on how quickly the smearing length $h$ shrinks relative to the spacing $\ell$. In window units, $h=\ell^{2/3}$ works and $h=\ell^{3/4}$ fails. Theorems 1 and 2 locate the transition more precisely and give the limiting probability of recovering the pulse within any prescribed tolerance. Figure 1 shows that probability.
 
 The leading rate is the same coefficient that enters the [point-response calculation](https://github.com/andrew-scorchsoft/physics/blob/aa4f310207e9d24cb5d54a240def3fe4d145db28/papers/gravity/gravity-13/why-noise-blows-up.pdf) in a different order of limits. Here all points belong to the same sample, including those in the two windows. Count changes at the ends survive in the prefactor. The growth uses the maximum proper time across the windows.
+
+## What changed in version 6
+
+[Version 5](https://github.com/andrew-scorchsoft/physics/blob/b4b5ebcb7e36bb229f9055eec79ede26a36ebaec/papers/gravity/gravity-21/when-a-wave-survives.pdf) left the onset of a transverse density response open. Section 18, pp. 35–37, answers it for the cubes.
+
+* **When does density matter?** Theorem 6 gives the [joint Gaussian law](../../../explorations/detector-threshold/RESPONSE.md) for a fixed family of smooth receiver gains. A relative quadrupole of size $b/X$ changes the limiting variance by a finite factor while leaving the limiting mean unchanged. The proof controls [each visit](../../../explorations/detector-threshold/COLUMNS.md) and compares two stochastic integrals [on the same sample](../../../explorations/detector-threshold/NORMAL_RESPONSE.md).
+* **Which axis is denser?** The original scalar gives identical distributions for the two signs. [Mirrored gains](../../../explorations/detector-threshold/READOUT.md) use the fluctuations to identify the sign. Figure 4 illustrates eight pairs with an asymptotic success bound of 95.3% for $R=4$, $b=\pm1$. The bound assumes ideal signed readouts. No finite-density accuracy follows.
+* **How was this checked?** [Prior work](../../../explorations/detector-threshold/PRIOR_RESPONSE.md) covers propagation, weighted paths and Gaussian testing. Separate AI checks covered the column estimates, projected densities, common noise and sign comparison. An independent path calculation recovered the exponent. Two integrations checked each displayed numerical comparison.
 
 ## What changed in version 5
 
 [Version 4](https://github.com/andrew-scorchsoft/physics/blob/14dd704ca69325d30b07d6135088e4d260dfecc8/papers/gravity/gravity-21/when-a-wave-survives.pdf) left two questions about the limiting result. The [search record](../../../explorations/detector-threshold/PRIOR5.md) puts these extensions in context.
 
 * **§14. How much can more angles buy?** The [bounded sampling experiment](../../../explorations/detector-threshold/TILT.md) puts the eight-angle population gain between 8.91% and 9.08% at joint 99% confidence. A separate [deterministic calculation](../../../explorations/detector-threshold/HARMONICS.md) bounds the extra gain from continuous rotation by 0.002 percentage points. At R = 4, T = 1 and L = 2, even the best deterministic unit-mass angular average misses 10% on the confidence event. The perpendicular pair captures over 97.3% of the available saving. We used 32 million new draws and repeated the computation from source. The intervals assume independent draws and exact arithmetic.
-* **§17. Which changes of point density matter?** A [coupling of the complete signed readings](../../../explorations/detector-threshold/DENSITY.md) extends the stability range for fixed smooth profiles to score amplitudes up to L raised to any fixed power below one. A much larger constant change moves the transition by an explicit amount. The corresponding onset for a pure spatial quadrupole remains [D80](../../../DIRECTIONS.md#d80).
+* **§17. Which changes of point density matter?** A [coupling of the complete signed readings](../../../explorations/detector-threshold/DENSITY.md) extends the stability range for fixed smooth profiles to score amplitudes up to L raised to any fixed power below one. A much larger constant change moves the transition by an explicit amount. The corresponding cube question became [D80](../../../DIRECTIONS.md#d80).
 
 These are AI-assisted mathematical results and simulation bounds. No independent specialist has verified them.
 
@@ -85,6 +93,7 @@ python explorations/detector-threshold/check_bracket.py
 python explorations/detector-threshold/check_anisotropy.py --check
 python explorations/detector-threshold/check_harmonics.py --check
 python explorations/detector-threshold/check_tilt.py
+python explorations/detector-threshold/check_response.py
 # Optional full Monte Carlo replay, requires g++ with C++17
 python explorations/detector-threshold/finite_sample.py
 python explorations/detector-threshold/angle_sample.py
@@ -99,4 +108,4 @@ Separate AI readers considered the arguments, including a final review of the as
 
 ## What remains open
 
-The priority is to find a controlled response to a larger transverse density quadrupole. How the finite angular gain approaches the transition is also unresolved. The first cube crossing between the exclusion and existence bounds is unresolved. This model gives no direct astronomical prediction.
+The priority is to [test finite density and precision](../../../DIRECTIONS.md#d87) for the mirrored readout. How the finite angular gain approaches the transition is also unresolved. The first cube crossing between the exclusion and existence bounds is unresolved. This model gives no direct astronomical prediction.
