@@ -991,3 +991,30 @@ checked = "read"
 claim = "The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122."
 why = "Two exact total derivatives give complementary lower bounds on the coupled longitudinal energy. A logarithmic transition between them has a controlled cost. Strict inequalities independent of momentum survive the analytic corrections. G12 and G15 cover the transverse and homogeneous sectors."
 weak = "Assumes the G12 reconstruction modulo gauge and endpoint conditions and the G15 existence argument. The potential is unbounded below. Mode exclusion gives no uniform decay, nonlinear stability or global thermodynamic preference. No outside specialist review."
+
+[[result]]
+id = "R128"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "For any increasing sequence above one with finite limit L, one even analytic action can realise all the corresponding cubed horizon coordinates (21/8 times each number). The area densities approach a positive limit at fixed mass, charge and chemical potential with −6L² ≤ U ≤ −2 everywhere. The G15 local tests pass and the G16 mode assumptions exclude growing Fourier modes at all real momenta."
+why = "Vary the boundary slope exponentially in the reciprocal tail exponent to hit each fixed horizon. The scalar range grows while the warp factor remains bounded. A weighted real-line estimate preserves both global potential bounds through analytic approximation and exact matching."
+weak = "Uses the G15 shooting and matching argument and G16 physical mode reduction. Potential derivatives and the inverse gauge coupling can diverge. The law depends on the sequence. No global preference, nonlinear stability or specialist review."
+
+[[result]]
+id = "R129"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "For analytic scalar potentials bounded below in the stated one-field problem, adding θ times 1 − exp(−φ⁴) leaves only finitely many fixed-input areas except at most countably many θ, assuming nonnegative full homogeneous scalar form. Every positive θ restores finiteness for the even R128 construction."
+why = "An infinite list forces boundary slopes to escape. A zero-crossing test makes the limiting neutral scalar monotone. Comparing the bounded superpotentials orders the possible finite endpoints, each isolated from the left. At most one parameter per ray can reach infinite field."
+weak = "One particular line through potential space. Uses the analytic continuation argument in G14 and the constrained homogeneous form, not just a tangent trial inequality for turning profiles. Finiteness allows empty sets and does not imply uniqueness."
+
+[[result]]
+id = "R130"
+paper = "G17"
+status = "conditional"
+checked = "read"
+claim = "A selected R128 catalogue admits a common noisy dissipative shear record for infinitely many states on every fixed bounded frequency band of positive length. Almost every single frequency controls area error linearly. With geometric gaps, the best worst-case area error is proportional to the noise even with the full band."
+why = "The unit-flux boundary amplitudes converge to a universal function of frequency times area. Keep approximation errors smaller than each local area gap. Analyticity excludes only countably many tones from the separation estimate. Midpoints between consecutive curves supply the geometric lower bound."
+weak = "The observer knows the selected list. Errors are bounded before division by frequency, can be correlated across the band and exclude a temperature reading. No uniform rate over all theories or extra solutions of the same theory."

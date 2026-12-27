@@ -189,8 +189,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D31 · Does noise slowly break up every bound state on a random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
 | [D36 · Test the charged sequence at nonzero momentum](DIRECTIONS.md#d36) 🌱 Ours | Not linked to one yet |
-| [D37 · Bound the potential below in the finite-area question](DIRECTIONS.md#d37) 🌱 Ours | Not linked to one yet |
 | [D40 · Is the typical exponential rate positive for signed count weights?](DIRECTIONS.md#d40) 🌱 Ours | Not linked to one yet |
+| [D42 · Bound the scalar force and inverse gauge coupling](DIRECTIONS.md#d42) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

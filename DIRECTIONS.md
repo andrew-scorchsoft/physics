@@ -46,10 +46,11 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Idea | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
-| Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
+| Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Idea | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 
 ## How scoring works
 
@@ -611,17 +612,18 @@ Can a fixed analytic theory still have infinitely many areas at the same three i
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?
 
 - **Why it matters:** A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area.
 - **First step:** Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data.
 - **What would kill it:** Compactness of all shooting data under this hypothesis, or a fixed bounded-below law with a sequence accumulating at positive area.
+- **How it ended:** Yes, conditionally. R128 gives a prescribed positive-limit sequence with a bounded potential. R129 restores finiteness under a specific perturbation. R130 gives a sharp linear noise rate for a chosen geometric list.
 - **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121), [R125](RESULTS.md#r125)
 - **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
-- **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review.
-- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+- **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searched again for positive limiting areas, prescribed sequences, ordered perturbations, neutral limits and noisy shear. See the G17 prior-work record.
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
@@ -669,6 +671,21 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d42"></a>
+### D42 · Bound the scalar force and inverse gauge coupling
+
+**Not scored yet · Idea**
+
+Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?
+
+- **Why it matters:** G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential.
+- **First step:** Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities.
+- **What would kill it:** A finiteness theorem under the two additional bounds, or one action realising infinitely many distinct areas while meeting them.
+- **Grows from:** [G17](PAPERS.md#g17), [R128](RESULTS.md#r128), [R129](RESULTS.md#r129)
+- **What we saw:** Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join.
+- **Closest published work:** Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion. Searched: 27 December 2026. G17 prior work and targeted searches for bounded gauge coupling and potential derivative, charged planar uniqueness and scalar hair.
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
 
 ## Add a direction
 

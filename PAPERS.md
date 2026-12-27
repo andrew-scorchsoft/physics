@@ -322,7 +322,7 @@ Real oscillations and Laplace probes have different precision limits for recover
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12)
 - **Results:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119), [R120](RESULTS.md#r120)
 - **What it leaves open:** Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?
-- **Questions it raised:** [D33](DIRECTIONS.md#d33), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D33](DIRECTIONS.md#d33)
 - **AI used:** OpenAI Codex with parallel research and review agents
 - **Checks so far:** An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation.
 
@@ -338,7 +338,7 @@ Can stability against spatially uniform scalar disturbances force a finite list 
 - **Builds on:** [G05](PAPERS.md#g05), [G12](PAPERS.md#g12), [G14](PAPERS.md#g14)
 - **Results:** [R121](RESULTS.md#r121), [R122](RESULTS.md#r122)
 - **What it leaves open:** Would stability at every spatial momentum or a lower bound on the potential restore finiteness?
-- **Questions it raised:** [D36](DIRECTIONS.md#d36), [D37](DIRECTIONS.md#d37)
+- **Questions it raised:** [D36](DIRECTIONS.md#d36)
 - **AI used:** OpenAI Codex with parallel derivation, literature and review agents
 - **Checks so far:** Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument.
 
@@ -354,9 +354,24 @@ Can waves that redistribute charge eliminate the infinite choice of horizon area
 - **Builds on:** [G12](PAPERS.md#g12), [G14](PAPERS.md#g14), [G15](PAPERS.md#g15)
 - **Results:** [R125](RESULTS.md#r125)
 - **What it leaves open:** With the potential bounded below, can infinitely many distinct horizon areas still accumulate at a positive value?
-- **Questions it raised:** [D37](DIRECTIONS.md#d37)
 - **AI used:** OpenAI Codex with parallel derivation, numerical, literature and review agents
 - **Checks so far:** Exact algebra against the original perturbation matrices. Separate readings of the inequalities, endpoints and their preservation in the analytic construction. The 707 finite-element checks cover only a truncated power segment.
+
+<a id="g17"></a>
+## G17 · Infinitely many areas with a bounded potential
+
+🟢 Current · 2026-12-27 · [PDF](papers/gravity/gravity-17/infinitely-many-areas-with-a-bounded-potential.pdf) · [Source and files](papers/gravity/gravity-17)
+
+A bounded scalar potential permits infinitely many charged horizon areas approaching a positive limit at the same mass, charge and chemical potential. A specified small perturbation restores finiteness. We also quantify what a single noisy shear tone can measure.
+
+**Verdict:** Conditional answer to D37. The potential derivative and inverse gauge coupling are unbounded. The mode statement assumes G16. No nonlinear stability claim or outside specialist review.
+
+- **Builds on:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16)
+- **Results:** [R128](RESULTS.md#r128), [R129](RESULTS.md#r129), [R130](RESULTS.md#r130)
+- **What it leaves open:** Do bounded potential derivative and bounded inverse gauge coupling together restore finiteness when the potential is bounded below?
+- **Questions it raised:** [D42](DIRECTIONS.md#d42)
+- **AI used:** OpenAI Codex with parallel construction, obstruction, search and review agents
+- **Checks so far:** Separate derivations of the large-slope scaling. Critical readings of the global bound, matching, perturbation ordering and spectral limit. Exact local algebra and two integrations of the limiting wave equation. The scripts do not prove the analytic arguments.
 
 <a id="f01"></a>
 ## F01 · The price of a conspiracy

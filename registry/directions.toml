@@ -673,7 +673,7 @@ verdict = "conditional"
 [[direction]]
 id = "D37"
 title = "Bound the potential below in the finite-area question"
-status = "idea"
+status = "done"
 question = "If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?"
 why = "A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area."
 first = "Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data."
@@ -681,8 +681,10 @@ kill = "Compactness of all shooting data under this hypothesis, or a fixed bound
 from = ["G14", "G15", "G16", "R120", "R121", "R125"]
 spark = "Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary."
 closest = "Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls."
-searched = "27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review."
-notes = "papers/gravity/gravity-15"
+searched = "27 December 2026. Searched again for positive limiting areas, prescribed sequences, ordered perturbations, neutral limits and noisy shear. See the G17 prior-work record."
+notes = "papers/gravity/gravity-17"
+outcome = "Yes, conditionally. R128 gives a prescribed positive-limit sequence with a bounded potential. R129 restores finiteness under a specific perturbation. R130 gives a sharp linear noise rate for a chosen geometric list."
+verdict = "conditional"
 
 [[direction]]
 id = "D38"
@@ -729,3 +731,17 @@ notes = "explorations/named-problems/final-checks/typical-values"
 spark = "Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks."
 closest = "Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question."
 searched = "See the 27 December 2026 search on growth rates in typical-values/PRIOR.md."
+
+[[direction]]
+id = "D42"
+title = "Bound the scalar force and inverse gauge coupling"
+status = "idea"
+question = "Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?"
+why = "G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential."
+first = "Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities."
+kill = "A finiteness theorem under the two additional bounds, or one action realising infinitely many distinct areas while meeting them."
+from = ["G17", "R128", "R129"]
+spark = "Section 8 gives separate divergences of the horizon potential derivative and the inverse gauge coupling at the inner end of the join."
+closest = "Kiritsis, Nitti and Silva Pimenta (1611.05493, Section 4.1.1) analyse special neutral flows at field infinity under specified asymptotics. D42 concerns a charged family with no prescribed tail expansion."
+searched = "27 December 2026. G17 prior work and targeted searches for bounded gauge coupling and potential derivative, charged planar uniqueness and scalar hair."
+notes = "papers/gravity/gravity-17"

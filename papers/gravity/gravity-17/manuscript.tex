@@ -1,0 +1,72 @@
+\input{style}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill GRAVITY 17\quad / \quad RESEARCH DRAFT}
+\vspace{9mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Infinitely many areas with a\\bounded potential\par}
+\vspace{3mm}
+{\sffamily\fontsize{15}{19}\selectfont\color{teal}Charged planar horizons, a positive accumulation point\\and a perturbation that restores finiteness\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 27 December 2026\enspace $\cdot$\enspace AI-assisted mathematical research\par}
+\vspace{4mm}
+{\color{teal}\hrule height 1pt}
+
+\subsection*{Abstract}
+A lower bound on the scalar potential puts a positive lower bound on the area density of a charged planar horizon at fixed mass density, charge density and chemical potential in the setting considered here. Does it also leave only finitely many possible areas? We construct a counterexample in four-dimensional Einstein--Maxwell gravity with one neutral scalar.
+
+One analytic law contains a prescribed sequence of distinct areas approaching a positive limit. The potential is bounded on the entire real field line. All temperatures stay finite. Each member has a nonnegative homogeneous scalar form and a positive local energy Hessian. Under the mode reduction and endpoint assumptions of Gravity 16, each also excludes exponentially growing Fourier modes at every real spatial momentum.
+
+The phenomenon is sensitive to the potential. Along an explicit one-parameter variation of any admissible potential bounded below, at most countably many parameter values can admit infinite area lists with nonnegative homogeneous form. For our even example every positive parameter restores finiteness within this class.
+
+\take{\textbf{What an observer could tell.}\quad With any positive absolute noise allowance on any fixed bounded frequency band, infinitely many states can fit a common dissipative shear record. Yet on a suitably chosen geometric list a single well-chosen tone determines area with error proportional to the noise. Even the entire band cannot improve the order of that guarantee.}
+
+\subsection*{Scope}
+The result concerns specially designed couplings, source-free alternative quantisation and an existence construction. The scalar range, potential derivative and inverse gauge coupling are unbounded. We give no nonlinear stability or global equilibrium theorem. The proofs build on earlier research drafts and have no outside specialist review.
+
+\newpage
+\section{The question at fixed thermodynamic data}\label{setup}
+Take unit AdS radius, two planar spatial coordinates, $A_G=16\pi G_4$ and action
+\[
+ I=\frac1{A_G}\int\sqrt{-\det g_{\mu\nu}}\,
+ \left[R_{\rm sc}-\tfrac12(\partial\phi)^2-U(\phi)-\tfrac14 Z(\phi)\mathcal F^2\right]\D^4x .
+\]
+Use $\D s^2=b^{-2}[-f\D t^2+\D b^2/(q^2f)+\D\mathbf x^2]$ and $A_t=(C-g)/Q$. Write $p=\phi_b$, $u=b^2p^2/4$, $v=qf$, $R=b^3/q$ and $\dot X=b\,\D X/\D b$ on background functions. With electric flux $Q$, the equations used below are
+\begin{align*}
+ \dot q&=uq,\qquad \dot f=-RC,\qquad C_b=-Q^2/(qZ),\\
+ X&=U+Q^2 b^4/(2Z)=2q^2 f(u-3)-2qb^3C,\\
+ b^2q^2 f p_b&=X_\phi-b(q^2 f+X/2)p .
+\end{align*}
+At zero require $q=f=1$, $C=C_0$ and $\phi=\alpha b+O(b^3)$ with fixed flat boundary and electric sources. Take $U=-6-\phi^2+O(\phi^4)$, $Z=1+O(\phi^2)$ and dimension-one quantisation without cubic deformation. The smooth exterior has $q>0$, $f>0$ up to its first simple zero at $h$, and $g=C(h)>0$.
+
+\take{\textbf{Construction theorem.}\quad Prescribe any $1<L_1<L_2<\cdots\to L<\infty$. There are even entire $U,Z$, real on $\R$, with $Z>0$ and $-6L^2\le U\le-2$ on $\R$, admitting a sequence with $p>0$,
+\[
+ C_0=2,\quad Q=g=1,\quad h_j^3=\tfrac{21}8 L_j,\quad
+ H_j=h_j^{-2}\downarrow H_\infty=(8/(21L))^{2/3}>0 .
+\]
+The homogeneous scalar form is nonnegative and the local energy Hessian in entropy and charge density is positive definite. Subject to the physical mode assumptions of Gravity 16, no source-free ingoing Fourier mode grows exponentially at any real wave number.}
+
+Here $A_G\varepsilon=2C_0/3$, $A_G\rho_{\rm charge}=Q$, $\mu=(C_0-g)/Q$, $4\pi T=gh^2$ and $A_G s_{\rm entropy}=4\pi H$. One action is chosen for the whole prescribed sequence. It may have additional solutions. Temperature would identify area directly.
+
+Gravity 14 (G14)~\cite{g14} proves finiteness with an extra radial inequality. Gravity 15 (G15)~\cite{g15} and Gravity 16 (G16)~\cite{g16} instead send $h$ to infinity, forcing $U$ down without bound. We use their shooting and stability arguments with a different limit. Sections~\ref{escape}--\ref{rigid} address sensitivity to changes of the potential. Sections~\ref{shear}--\ref{rate} treat noisy measurements.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\fill[mist] (0,0) rectangle (2,.8);
+\draw[ink,->] (-.6,.3)--(12.9,.3);
+\foreach \i in {1,...,8}{
+ \fill[teal] ({24/(2^\i)},.3) circle (2.4pt);}
+\foreach \x/\l in {12/0.520,6/0.510,3/0.505,1.5/0.5025}{
+ \node[above,teal] at (\x,.44){$\l$};}
+\draw[rust,thick] (0,-.05)--(0,.8);
+\node[below right,rust] at (-.25,-.08){Limit $0.500$};
+\node[below left,ink] at (12.9,-.08){Area density $H$};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{\sffamily\color{ink}Figure 1.}\enspace A permitted prescription $H_j=0.500+0.040\,2^{-j}$, shown for the first eight labels. Set $L_j=8/(21H_j^{3/2})$. The theorem realises all labels in one law. It does not require a state at the limiting area.}
+\input{construction}
+\input{control}
+\input{limits}
+\input{rigidity}
+\input{shear}
+\input{context}
+\end{document}

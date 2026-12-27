@@ -52,6 +52,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N65](#n65) | With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N66](#n66) | For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N67](#n67) | Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas. | 🔗 Conditional | 🔎 Full search | In [G16](PAPERS.md#g16) |
+| [N69](#n69) | A potential floor still permits infinitely many charged horizon areas above zero. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
+| [N70](#n70) | One perturbation restores finiteness outside a countable set of parameters. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
+| [N71](#n71) | A noisy shear tone can estimate area accurately while infinitely many labels remain possible. | 🔗 Conditional | 🔎 Full search | In [G17](PAPERS.md#g17) |
 
 ## Small, but we found nobody who'd done it
 
@@ -892,6 +895,48 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A conditional result about planar AdS horizons. Its physical scope depends on the earlier perturbation reduction. The analytic matching and mode domain need outside review.
 - **The full record:** [R125](RESULTS.md#r125)
 - **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
+
+<a id="n69"></a>
+### N69 · A potential floor still permits infinitely many charged horizon areas above zero.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Researchers studying horizon reconstruction can distinguish bounds on the range of areas from bounds on their number.
+- **Closest earlier work:** Mohsenvand (2612.01537v2, Sections XXII–XXV) gives a neutral inference bound and a single smooth two-field example with positive limiting area and radial growth. Blázquez-Salcedo (1710.10011, Figure 1) discusses equal-charge and equal-mass pairs with masses varying between branch points.
+- **What we add:** We found no earlier example prescribing a positive-limit sequence in one analytic law with a bounded negative potential, one neutral scalar, the same three fixed inputs, a positive local Hessian and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web, full-text arXiv, indexed GitHub and Zenodo, references, recent preprints and a repeat search for the stronger prescribed sequence. See G17.
+- **Weak point:** Uses the G15 shooting and matching argument and G16 physical mode reduction. Potential derivatives and the inverse gauge coupling can diverge. The law depends on the sequence. No global preference, nonlinear stability or specialist review.
+- **Paper:** The earlier mode and existence arguments need specialist review. No calibrated astrophysical prediction.
+- **The full record:** [R128](RESULTS.md#r128)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="n70"></a>
+### N70 · One perturbation restores finiteness outside a countable set of parameters.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Analysts can test whether multiplicity of charged horizons persists under a change in the scalar potential.
+- **Closest earlier work:** Faulkner, Horowitz and Roberts (1006.2387, Section 4) compare superpotentials at a fixed bulk potential. Bea and Mateos (1805.01806, Figure 16) study tuning of neutral flows.
+- **What we add:** We found no earlier countability theorem connecting fixed-input charged horizon areas to ordered limiting neutral flows along this specified variation of the bulk potential.
+- **What we searched:** 27 December 2026. G17 search plus targeted checks for critical superpotentials, ordered perturbations, tuned source-free flows and countability, including recent arXiv, GitHub and Zenodo.
+- **Weak point:** One particular line through potential space. Uses the analytic continuation argument in G14 and the constrained homogeneous form, not just a tangent trial inequality for turning profiles. Finiteness allows empty sets and does not imply uniqueness.
+- **Paper:** A restriction on one direction of perturbation. It does not assign a probability to the set of theories.
+- **The full record:** [R129](RESULTS.md#r129)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="n71"></a>
+### N71 · A noisy shear tone can estimate area accurately while infinitely many labels remain possible.
+
+🔗 Conditional · 🔎 Full search · In [G17](PAPERS.md#g17)
+
+- **Who could use it:** Inverse-problem researchers can test the distinction between identifying a state and estimating a continuous observable.
+- **Closest earlier work:** Iqbal and Liu (0809.3808) derive the horizon transport law. Yan et al. (2004.12112) invert finite bands of complex viscosity numerically. G14 gives different uniform rates over wider classes.
+- **What we add:** We found no earlier construction with positive limiting area, uniform ambiguity in a bounded band, and a matching linear worst-case rate from almost any one tone on a known geometric list.
+- **What we searched:** 27 December 2026. G17 search plus full-text arXiv, web, references, indexed GitHub and Zenodo checks for noisy spectral inversion, finite measurements and deterministic optimal recovery.
+- **Weak point:** The observer knows the selected list. Errors are bounded before division by frequency, can be correlated across the band and exclude a temperature reading. No uniform rate over all theories or extra solutions of the same theory.
+- **Paper:** The two integration methods test the limiting profile. The rate relies on the written transfer and separation arguments.
+- **The full record:** [R130](RESULTS.md#r130)
+- **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
 
 ## What we left out, and why
 
