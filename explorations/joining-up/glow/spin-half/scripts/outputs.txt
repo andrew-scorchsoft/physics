@@ -84,3 +84,15 @@ pair mass 6.0: direct / formula = 1.0020
 K = 1.8e+08 eV: energy 1.067e-03 (referee's code) and 1.067e-03 eV/cm^3
 K = 1.0e+09 eV: energy 8.039e+00 (referee's code) and 8.039e+00 eV/cm^3
 K = 3.5e+09 eV: energy 5.143e+03 (referee's code) and 5.144e+03 eV/cm^3
+### repairs.py
+1. 16 gamma products; largest J >= 3 share for any of them and any index
+   0 derivatives of one field relative to the other: 9e-15
+   1 derivatives of one field relative to the other: 2e-14
+   2 derivatives of one field relative to the other: 1e+00
+2. J >= 3 share, spin 1
+   massive A A: 6e-15
+   massive F F: 6e-15
+   light   F F: 6e-15
+3. a: (x**2 - 2*x + 8/3, -2/3)  b: [-5*x*(x + 4)/6, -x*(x + 4)/6]  off-diagonal: (0, 0)
+   minus the formulas in PROOF.md: [0, 0, 0, 0, 0]
+4. F2 R2 + F0 R0 in the tuned case: 0

@@ -207,7 +207,7 @@ F2 can't vanish on a stretch of s, because an analytic function whose boundary v
 **Not covered.**
 
 - **Composite scalars, only partly.** For a pion, xi and the vertex depend on Q². Steps 1 to 3 still work if the amplitude is analytic out to the pole and A isn't identically zero. That holds for a 1/r pull with f2 and f0 finite at small Q. Step 4 fails.
-- **Spin-1/2 matter isn't in this proof.** [spin-half](spin-half/PROOF.md) does electrons, light and massive spin 1. **A referee is reading it now.** Pearle ([2007](https://arxiv.org/abs/quant-ph/0611212), section 6.3) already had fermion pairs from two spacelike kicks, for a scalar coupling.
+- **Spin-1/2 matter isn't in this proof.** [spin-half](spin-half/PROOF.md) does electrons, light and massive spin 1. [A referee](spin-half/REFEREE.md) says it stands, with a repair that a second referee hasn't read. Pearle ([2007](https://arxiv.org/abs/quant-ph/0611212), section 6.3) already had fermion pairs from two spacelike kicks, for a scalar coupling.
 - **Strongly non-Gaussian noise.** Its fourth moment enters at the same order, and Lemma 4 says nothing about it.
 - A massless scalar with xi = 1/6 doesn't feel f0.
 

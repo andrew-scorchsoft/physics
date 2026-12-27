@@ -24,7 +24,7 @@ If gravity is a classical field, its pull on matter needs a least amount of nois
 
 All proofs are at lowest order. "Infinite" means that it has no finite rate in unlimited time.
 
-**Electrons.** [spin-half](spin-half/README.md) extends (b2) to electrons and light. **A referee is reading it now**, so we don't rely on it here.
+**Electrons.** [spin-half](spin-half/README.md) extends (b2) to electrons and light. [A referee](spin-half/REFEREE.md) found no hole in the result, and supplied a missing step that nobody else has read yet. We don't rely on it here.
 
 ## The numbers, with their assumptions
 
