@@ -797,7 +797,7 @@ verdict = "conditional"
 [[direction]]
 id = "D61"
 title = "How low can the common charge response be with the coupled mode test?"
-status = "idea"
+status = "active"
 question = "Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum?"
 why = "The homogeneous form and the positive Hessian permit this range. A higher threshold from a true growing mode would reveal a restriction missed by those two tests."
 first = "Keep the electric and gravitational squares together in G22 Sections 14–16. Test momenta comparable to the shrinking scalar stiffness, then check any proposed negative direction in the unreduced system."

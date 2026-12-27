@@ -54,7 +54,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 | Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Done | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
-| Not yet | [D61 · How low can the common charge response be with the coupled mode test?](#d61) | Idea | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
+| Not yet | [D61 · How low can the common charge response be with the coupled mode test?](#d61) | Active | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
 | Not yet | [D62 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d62) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
 
 ## How scoring works
@@ -743,7 +743,7 @@ With the G20 bounds and decay through third order, do globally bounded fourth de
 <a id="d61"></a>
 ### D61 · How low can the common charge response be with the coupled mode test?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum?
 
