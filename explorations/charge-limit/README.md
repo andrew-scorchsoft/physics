@@ -79,7 +79,7 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 | What we said | What happened |
 | --- | --- |
 | Above Δ = 5.45, smooth solutions end at some finite strength | **Right for Δ = 8 and 10.** They end at strengths of 7.245 and 7.169. **Not seen at Δ = 6,** which was followed to 7.73 without ending. Light particles (Δ = 2) carry on past 14 |
-| They end with an endless throat | **FALSE.** The solutions turn back on themselves, with finite curvature |
+| They end with an endless throat | **FALSE for these,** which turn back on themselves with finite curvature. True for others found later, see the repeat below |
 | With enough extra charge, they don't end | **Holds as far as we looked.** At Δ = 8, 15% and 20% extra got past strengths of 10 and 11.8 |
 | At Δ = 8 the dividing line is 1.14 times the weak gravity charge | **Not settled.** The early ending is already gone by 1.02. The agent argues that solutions between about 1.02 and 1.12 end later, at higher strength than it could reach |
 
@@ -97,9 +97,32 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - **Whether one forms isn't known.** By the agent's energy estimate, the smooth solution at its end already has slightly less energy than every black hole without the particle, so it shouldn't be able to turn into one of those (ARGUED). Only a small black hole with the particle around it might be reachable, and the energy gap there is no bigger than the error.
 - **Its check against a published curve** is close but not exact: the same shape, shifted by about 0.3% in strength. The cause wasn't found.
 
-**So this isn't evidence against censorship.** What we can say, if the ending at Δ = 8 survives the repeat, is that the weak gravity charge doesn't guarantee a *smooth* solution with no black hole. We can't say that it fails to hide singularities, or that it's enough to. Only following the real thing through time would settle that.
+**So this isn't evidence against censorship.** The ending at Δ = 8 has survived the repeat, below. What we can say is that the weak gravity charge doesn't guarantee a *smooth* solution with no black hole. We can't say that it fails to hide singularities, or that it's enough to. Only following the real thing through time would settle that.
 
-**Next:** the repeat of the Δ = 8 ending with the other code is running, by an agent that hasn't been told the answer. If the ending holds, the next step is a calculation that follows the field through time as it's slowly turned up.
+## The independent repeat
+
+**27 December 2026. NUMERICAL. A second agent wrote its own code and wasn't told the answers.** [Report](heavy/repeat/REPORT.md).
+
+**The two agree.** At exactly the weak gravity charge:
+
+| Particle | First agent: solutions turn back at | Repeat |
+| --- | --- | --- |
+| Δ = 6 | not seen, followed to 7.73 | not seen, followed to 12.11 |
+| Δ = 7 | not run | 7.315 |
+| Δ = 8 | 7.245 | 7.247 |
+| Δ = 10 | 7.169 | 7.171 |
+
+**It also found things the first agent couldn't reach:**
+- **A separate family of solutions** at Δ = 8 and the weak gravity charge. It runs from strength 7.366 to 9.137, and doesn't join the first one. Nothing was found in between, but the gap wasn't searched fully.
+- **A tiny bit more charge joins the two families up.** That happens between 1.003 and 1.005 times the weak gravity charge.
+- **Those longer families do end in an endless throat.** The ending strength is 9.264 at 1.005 times the charge, 9.677 at 1.02 and about 10.73 at 1.05. At 1.10 it was still going at 14.45. Only the one at 1.02 was checked on three grids.
+- **Nothing blows up at those endings.** Seen from outside, the star has sunk so far down that it looks like a small charged black hole.
+
+**So our first prediction was partly right after all.** We'd marked "they end with an endless throat" as FALSE. That's still true of the first family at exactly the weak gravity charge, which turns back. But the throat endings are real, and at 1.05 times the charge the solutions do end, as the explanation below said they should.
+
+**A new prediction, committed before testing.** The throat endings may explain where the large black hole rule comes in: [what we predict, and what would kill it](PREDICTION-THROATS.md). Three agents are on it.
+
+**Still unexplained.** Both codes give a peak curvature about 1.9 times a published curve, and both run past a published maximum strength for one field. In the repeat, the solutions themselves match the paper to within about 1%, so the difference seems to be in how curvature is measured or drawn.
 
 **Also running, 27 December 2026:**
 - **Time:** finished, see below.
@@ -125,7 +148,7 @@ Two different things have to hold for smooth solutions to carry on at any streng
 | Δ = 8 and Δ = 10 stop at the weak gravity charge | Right |
 | Δ = 8 stops near strength 9 | **Wrong.** It stops at 7.245 |
 | Δ = 6 stops at the weak gravity charge | **Not seen** up to 7.73 |
-| Δ = 8 at 1.05 and 1.10 times that charge also stops | Not seen up to 8.27 and 9.18, so undecided |
+| Δ = 8 at 1.05 and 1.10 times that charge also stops | **Right at 1.05,** near 10.73 in the repeat (one grid). At 1.10 it was still going at 14.45, so undecided |
 
 **What would test it next,** written down on 27 December 2026 before we'd seen any runs of these:
 - Δ = 2 at 0.97 of the weak gravity charge: smooth solutions should come *back* at strengths well above 10. The usual reading of the 2017 paper says they shouldn't. This is the sharpest test.
@@ -142,7 +165,7 @@ We found no earlier version of this explanation, after searching 201 papers that
 - **Another method might, but it's a long shot.** The agent puts our chance of a convincing answer at 10% to 15%. The hard part is writing code that stays stable, not computer time.
 - **Do this first:** check whether the smooth solutions are stable, by looking for small wobbles that grow. It needs only a few hours of computing. If they're unstable *before* the point where they end, our claim changes.
 
-**A limit on our wording.** Only solutions connected to the starting point have been followed. A separate smooth family at stronger fields hasn't been ruled out.
+**A limit on our wording.** We guessed that a separate smooth family might exist at stronger fields. The repeat found one. There could be others.
 
 ## Do particles like electrons protect too?
 
