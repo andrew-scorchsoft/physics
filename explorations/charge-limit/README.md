@@ -30,6 +30,18 @@ We wrote these down before running any of them.
 4. **The smooth solutions aren't stable,** or something else, such as a different kind of black hole, takes over first.
 5. **It isn't surprising.** The 2017 paper may already say its match only holds for faster-fading fields, or give a reason why 1/r is special. We need its exact wording.
 
+## Where the tests stand
+
+| Test | Result |
+| --- | --- |
+| 1. Already published? | **Mostly no.** We found nobody who had put a charged particle in a 1/r field with gravity included. A 2019 thesis says this gap exists. [Full search](PRIOR-WORK.md) |
+| 2. A blind second solution | Running |
+| 3. The full calculation with a smooth centre | Running |
+| 4. Is it stable, and is the horizon really smooth? | **The main worry.** Similar solutions without the particle can look fine but tear a falling observer apart at the horizon ([1504.03723](https://arxiv.org/abs/1504.03723)). Ours may do the same. Both running agents are checking |
+| 5. Is it surprising? | **Partly.** The 2017 paper calls the limit "both necessary and sufficient", but only "for this class of examples", which means fields that fade faster than 1/r. Two later reviews quote the match as exact. A mismatch for light particles would bear on those, but most papers only use the other half: that enough charge fixes the problem. Our result leaves that half alone |
+
+**Dropped:** the idea that a small correction to electromagnetism makes things worse (Q0891). That's KNOWN in a closely related form, for fields that fade faster ([1906.00235](https://arxiv.org/abs/1906.00235), Table 1).
+
 ## What each outcome would mean
 
 - **The match fails for 1/r fields.** The agreement isn't a general law, and it's weaker evidence for the weak gravity conjecture than people say. That wouldn't show the conjecture is false.
