@@ -1,40 +1,54 @@
 # K06: can an inflection-point model make all the dark matter as black holes without inflating forever?
 
-27 December 2026. Done by one agent. **No referee and no specialist has checked any of it.** Definitions and earlier work are in [PRIOR-WORK.md](PRIOR-WORK.md).
+27 December 2026. A fresh AI referee [derived both bounds before seeing ours and rebuilt the example](REFEREE.md). The answer held, but our safety margin was overstated and one number was wrong. This page has the corrections. Nobody has checked `cusp.py`, which was added afterwards, and no specialist has checked anything. Definitions and earlier work are in [PRIOR-WORK.md](PRIOR-WORK.md), and a second search on the final claims is in [PRIOR-WORK-2.md](PRIOR-WORK-2.md).
 
 ## Answer
 
 The question is from arXiv:2507.15522 (Tomberg and Dimopoulos): "Whether a non-eternal inflection point model can produce a high abundance of PBHs is an open question." Their test is that inflation is eternal when the lowest rate λ₁ is 3 or less.
 
-- **Yes, if the potential always slopes downhill.** We built a smooth example. It fits the CMB numbers we checked, makes all the dark matter as black holes of about 2e20 g, and has λ₁ = 46 over the full range. (NUMERICAL, with a proved lower bound of 46.18 for the source's equation.)
-- **No, for the authors' own shape, a minimum followed by a maximum, unless the pair is less than 0.64 of one quantum kick apart.** (PROVED for the source's equation.) Their three examples are 2,700 to 156,000 kicks apart.
+- **Yes, if the potential always slopes downhill.** A potential published this month by others ([2612.03968](https://arxiv.org/abs/2612.03968)), with about a third of the dark matter as black holes, has λ₁ of about 89 from the CMB scale to the end. Our own smooth example can be tuned to make all the dark matter for any one counting recipe. Then λ₁ is between 46 and 650 in our nine counts. A Gaussian-window Press-Schechter count gives 17 (δ_c = 0.45) or 8 (0.55). With noise computed along the background path these fall by 2 to 3 times, and the last is then at the border. (NUMERICAL, with proved lower bounds for the source's equation.)
+- **No, for the authors' own shape, a minimum followed by a maximum, unless the pair is less than 0.64 of one quantum kick apart.** (PROVED for the source's equation.) Their three examples are about 2,700 to 165,000 kicks apart, using H/2π and their rounded parameters.
 
-So eternal inflation is a feature of having a real dip, not of making black holes. **This does not meet the project's bar.** It answers a question the authors asked, under the assumptions below. It is not a step towards unification.
+On this test, black hole dark matter doesn't force eternal inflation. A dip wider than 0.64 of a kick does. So does any wide enough stretch with a slope well below √6 σ, dip or not. *An earlier version said eternal inflation is a feature of having a dip. That was FALSE as worded.* **This does not meet the project's bar.** It answers a question the authors asked, under the assumptions below. It is not a step towards unification.
 
 Notation: M_Pl = 1, σ = H/2π is one quantum kick per e-fold, and s = −d(ln V)/dφ is the slope, which is also the slow-roll speed per e-fold.
 
 ## Kill tests, in the order we ran them
 
-1. **Is it already answered?** We read Silva Dias (DOI 10.65932/car-2026-1-1) as a web page. The word "eternal" does not appear. It assumes a rate of exactly 3 as a benchmark and solves no potential. Not an answer. We did no other new literature search beyond PRIOR-WORK.md.
+1. **Is it already answered?** We read Silva Dias (DOI 10.65932/car-2026-1-1) as a web page. The word "eternal" does not appear. It assumes a rate of exactly 3 as a benchmark and solves no potential. Not an answer. A [second search](PRIOR-WORK-2.md) found nobody who answers the question, but much of A and B rests on published pieces.
 2. **Does the rate survive the full range?** Yes. The bound in A below settles it without solving anything.
 3. **Do the light holes kill it?** They kill the plain two-slope model (arXiv:2209.14183 says so). Here the floor lasts only a few e-folds, so they don't.
 4. **Do momentum and the true noise kill it?** Not in the tests we could do. See "What isn't shown".
 
 ## A. A minimum slope is enough
 
+**The bound is KNOWN in substance.** [gr-qc/0608019](https://arxiv.org/abs/gr-qc/0608019) has the test through the lowest energy of the matching quantum problem, and the maths is a case of the "Main Lemma" in [math/0208034](https://arxiv.org/abs/math/0208034). What we add is a short exact proof with no slope-derivative term.
+
 **Claim (PROVED for the source's equation).** If s ≥ s_min > 0 and σ ≤ σ_max over the range, then λ₁ ≥ s_min²/(2σ_max²).
 
 *Proof.* Let L g = s g′ + ½σ²g″ and f = exp(−κ(φ − φ_end)) with κ > 0. Then f ≥ 1 in the range and L f = (−κs + ½κ²σ²) f ≤ −λ f, with λ = κs_min − ½κ²σ_max². So e^{λN} f(φ_N) can only fall on average, and P(still inflating at N) ≤ f(φ₀) e^{−λN}. A reflecting or absorbing wall at the CMB end keeps this true, since f′ < 0 there. Choose κ = s_min/σ_max². ∎
 
 - So the simple rule holds: **a slope that never drops below √6 σ (slow-roll power below 1/6) rules out eternal inflation**. The v″ correction we expected is not needed. The slow-roll criterion itself is KNOWN (arXiv:0802.1067). The method is a standard one.
-- **With momentum (PROVED for friction 3 and field noise σ).** Take dφ = π dN + σdW and dπ = −3(π − s)dN. Then Z = φ + π/3 obeys dZ = s dN + σdW exactly, so the same proof works with f = exp(−κZ), as long as |π| is bounded, which it is while inflating (|π| < √6). The entry speed drops out. We dropped terms of relative size ε/3, which is about 1e-4 at the kink and far smaller on the floor.
-- With other noise, replace σ² by the variance of the noise in Z.
+- **With momentum (PROVED for field noise σ).** With φ′ = π and π′ = −(3 − π²/2)(π − s), the variable Z = φ + (1/√6) ln[(√6 + π)/(√6 − π)] obeys dZ = s dN + σdW exactly. So the same proof works with f = exp(−κZ), as long as |π| is bounded, which it is while inflating (|π| < √2). The entry speed drops out. (The leading form, φ + π/3, is KNOWN from [2101.05741](https://arxiv.org/abs/2101.05741). The exact form is the referee's.)
+- **With other noise,** κ has to vary along the potential. If S² is the variance of the noise in Z, then λ₁ ≥ min over φ of [κs − ½S²κ² + ½S²κ′]. Putting S² straight into the simple bound is useless over the full range, because the noise grows on the final ramp.
 
-## B. The example
+## B. The examples
+
+**One we didn't design.** The "smoothed cusp" of [2612.03968](https://arxiv.org/abs/2612.03968) always slopes downhill, has n_s = 0.976 and r = 0.031 by its authors' numbers, and makes about 32% of the dark matter as black holes. They don't mention eternal inflation. We rebuilt it from the printed formula in slow roll (`cusp.py`, NUMERICAL):
+
+| Their threshold | Our peak power, theirs | Slowest slope, in σ | λ₁, CMB scale to the end |
+|---|---|---|---|
+| 0.45 | 0.0029, 0.0039 | 18.4 | 170 |
+| 0.55 (the main case) | 0.0056, 0.0055 | 13.4 | 89 |
+| 0.60 | 0.0086, 0.0078 | 10.8 | 58 |
+
+Each rate sits between the proved bound and the rate on a window, which agree to 0.2 or better. Slow roll gets n_s wrong here (0.92 for the main case), because the potential has a step near the CMB scale. That changes the overall height a little, not the answer. Only the main case fits the CMB.
+
+**One tuned to all the dark matter.** It's a step onto a sloping floor, much like [2209.14183](https://arxiv.org/abs/2209.14183) with a smooth end.
 
 s(φ) = [C₀ + C₁√((φ + 0.7)² + 0.09)]·½[1 − tanh((φ − φ₁)/w)] + s_f + κw₂ ln(1 + e^{(φ − φ₂)/w₂})
 
-That is a CMB slope, a smooth step down to a small floor s_f, then a smooth ramp that ends inflation. C₀ = 0.00774, C₁ = 0.0161, φ₁ = 0.86, w = 0.002, κ = 1, w₂ = 1e-5. The other numbers are in `tuned.json`. V has true inflection points (V″ = 0) but no point with V′ = 0.
+That is a CMB slope, a smooth step down to a small floor s_f, then a smooth ramp that ends inflation. C₀ = 0.00774, C₁ = 0.0161, φ₁ = 0.86, w = 0.002, κ = 1, w₂ = 1e-5. The other numbers are in `tuned.json`. V has true inflection points (V″ = 0) but no point with V′ = 0. It has no minimum after inflation either, so reheating isn't modelled.
 
 Background and linear perturbations are solved exactly in linear theory (`model.py`). n_s = 0.970, r = 0.0032, and 51 or 54 e-folds after the pivot. Halving the step twice changes f_PBH by less than 0.1%.
 
@@ -58,9 +72,22 @@ We retuned the floor to make f_PBH ≈ 1 (0.91 to 1.08) for nine ways of countin
 
 **No cut at the CMB scale is needed.** Continued upwards, this potential reaches Planck density at φ = −54, and the same type of bound gives λ₁ ≥ 38.9 for everything below that. We don't claim the formula is physical over such a range.
 
-**How far from eternal?** In this family, lowering the floor until (min s/σ)²/2 = 3 gives f_PBH between 6e11 and 1e17. Black holes overproduce long before eternal inflation starts. (NUMERICAL, using linear perturbations past where they are reliable.)
+**The count matters a lot.** No single model here makes all the dark matter except by one chosen recipe: under another recipe the same model can be out by many orders of magnitude. The referee retuned it for plain Press-Schechter counts too:
+
+| Count | Peak power | λ₁ | With path noise, cut-off 0.5 / 0.1 |
+|---|---|---|---|
+| Top-hat, δ_c = 0.45 | 0.0045 | 271 | not run |
+| Top-hat, δ_c = 0.55 | 0.0066 | 181 | not run |
+| Gaussian window, δ_c = 0.45 | 0.048 | 17.0 | 6.5 / 10.1 |
+| Gaussian window, δ_c = 0.55 | 0.071 | 7.7 | 2.9 / 6.7 |
+
+The last row pairs a window with a threshold meant for a different one, so it's arguably inconsistent, but people do use it. In short, λ₁ is about 1/(2 × floor power). The model is safe if the peak power needed is well under 1/6. Exponential tails lower the power needed, so they help.
+
+**How far from eternal?** In this family, lowering the floor until (min s/σ)²/2 = 3 gives f_PBH between about 4e3 and 1e17 depending on the count, in this family only. Black holes overproduce before eternal inflation starts. (NUMERICAL, using linear perturbations past where they are reliable.)
 
 ## C. Why a real dip fails
+
+**What's KNOWN.** The source already has the number 0.641σ for a parabola, calls eternal inflation "guaranteed" at the minima of its three models, and "likely" in general. We found no earlier example of Claim 1, which covers any shape and any depth, or of Claim 2.
 
 All for the source's equation with constant σ. Cutting the range with absorbing walls can only raise λ₁, so an upper bound on a piece is an upper bound on the whole.
 
@@ -74,48 +101,50 @@ All for the source's equation with constant σ. Cutting the range with absorbing
 
 So λ₁ > 3 needs |(ln V)″| above 2.66 within one kick of *every* stationary point, and above 2.99 within 1.5 kicks. This covers minima, maxima and exactly flat inflection points.
 
-**Claim 3, with momentum (PROVED if the slope limit holds everywhere; the cut to a finite window is argued, not proved).** If |s| ≤ η|φ − φ₀| with η < 3, then λ₁ ≤ 3η/(3 − η), which is below 3 for η < 3/2.
+**Claim 3, with momentum (CONJECTURE: a sketch, for a very wide window).** *An earlier version called this proved when the slope limit holds everywhere. That says nothing, because then nothing ever leaves.* The [referee sketches a repair](REFEREE.md) that nobody has checked. For a pure hilltop with momentum the true border is a curvature of 6, not 3. If |s| ≤ η|φ − φ₀| with η < 3, then λ₁ ≤ 3η/(3 − η), which is below 3 for η < 3/2.
 
-*Proof.* Put φ₀ = 0 and add a push u to the noise. Paths that never leave under the push give λ₁ ≤ ½⟨u²⟩. Choose σu = −s − cZ, so Z settles to variance σ²/2c. From dπ = −3(π − s)dN, |π| ≤ |s| in root mean square. With φ = Z − π/3 this gives |s| ≤ η′|Z|, η′ = η/(1 − η/3). The cost is at most (η′ + c)²/4c, which is η′ at c = η′. ∎
+*Sketch.* Put φ₀ = 0 and add a push u to the noise. Paths that never leave under the push give λ₁ ≤ ½⟨u²⟩. Choose σu = −s − cZ, so Z settles to variance σ²/2c. From dπ = −3(π − s)dN, |π| ≤ |s| in root mean square. With φ = Z − π/3 this gives |s| ≤ η′|Z|, η′ = η/(1 − η/3). The cost is at most (η′ + c)²/4c, which is η′ at c = η′.
 Cutting to a window of half-width R should add corrections of order exp(−η′R²/σ²).
 
-**Checks (NUMERICAL, `nogo.py`).** None of 580 random dips broke Claim 1, or Claim 2 in 2,922 windows. The widest non-eternal dip was 0.19σ, so the bounds are safe but loose.
+**Checks (NUMERICAL, `nogo.py`).** None of 580 random dips broke Claim 1, or Claim 2 in 2,922 windows. The widest non-eternal dip we drew was 0.19σ, but the length bound is sharp: the referee's steep-walled dips reach 0.997 of it.
 
 **The loophole.** We put a real minimum and maximum into the tuned model:
 
 | Minimum to maximum, in σ | λ₁, source's equation | Rate with momentum | Largest change in P(k) |
 |---|---|---|---|
-| 0.13 | 7.9 | 50, near the dip only | 0.1% |
+| 0.13 | 7.9 | 10.2 | 0.1% |
 | 0.26 | 2.6 | 4.2 | 0.3% |
 | 0.52 | 0.62 | 1.3 | 0.6% |
 | 1.04 | 0.08 | 0.26 | 1.2% |
 
-The simulations put an exit wall a few σ past the dip, where the slope is about 10σ again.
+The simulations put an exit wall a few σ past the dip, where the slope is about 10σ again. *An earlier version gave 50 for the first momentum rate. That was FALSE: the simulation hadn't settled. The 10.2 is the referee's, from a grid and a simulation.*
 
 So a non-eternal model with a dip does exist on paper. But the dip is narrower than one kick, changes the spectrum by about 0.1%, and needs |(ln V)″| of about 70 there. It is a ripple on a sloping floor, not the authors' kind of model.
 
 ## Momentum and noise (`momentum.py`)
 
 - **Momentum, NUMERICAL.** Simulating field and momentum together gives 46.193 and 73.623, the same as with one variable. The dip runs come back to the one-variable answer when friction is turned up to 60: within 16% for the narrowest dip and 3% from 0.52σ up.
-- **Noise, NUMERICAL.** Using the noise computed from the exact modes along the background path, at cut-offs 0.5, 0.1 and 0.01, the rate falls to 17.6 to 21.8 (first row) and 28 to 32 (compaction > 0.587). Still far above 3.
+- **Noise, NUMERICAL.** Using the noise computed from the exact modes along the background path, at cut-offs 0.5, 0.1 and 0.01, the rate falls to 17.6 to 21.8 (first row) and 28 to 32 (compaction > 0.587). Those are for a window round the floor. The referee's full-range bound gives 17.5 to 20.7 for the first row. See the table in B for a harsher count that falls to the border.
 
 ## What isn't shown
 
+- **Whether this equation can be trusted so deep in the tail.** [2111.09332](https://arxiv.org/abs/2111.09332) and [2212.02535](https://arxiv.org/abs/2212.02535) argue that it may not be. The test is reasonable for lingering on the floor, and says nothing about the fast entry that makes the peak.
 - **The true noise on rare paths.** It depends on each path's own history. We used H/2π, or the noise along the background path. Paths that linger on the floor should settle to H/2π, but we argue that rather than prove it.
 - **The black hole count.** Every method here is a simple estimate. They disagree widely, which is why there are nine. None uses a full simulation of the tail or of collapse. Our result needs only that the true count wants a peak power well below 1/6.
 - **Loop corrections**, which are debated for sharp steps, and gravity's back-reaction.
 - **Naturalness.** φ₂ must be set to about 1e-5 in φ, and s_f is put in by hand. Nothing explains the shape.
 - **CMB fit.** We checked amplitude, tilt and r at the pivot, not a likelihood.
+- **What "inflection point" means.** If it means a maximum beside a minimum, as the source's abstract says, the answer is simply no.
 - **Claims 1 and 2 with momentum.** The simulated border is near 0.3σ for one dip shape. There is no proof.
 
 ## What it rules out, and what next
 
 - It rules out the idea that black hole dark matter from single-field inflation must bring eternal inflation with it.
 - It rules out saving the usual minimum-then-maximum models by tuning, unless the dip shrinks below a kick.
-- Next: a fresh referee for A and C, then a new literature search on the final claims. After that, noise computed along each path would test the biggest gap.
+- Next: noise computed along each path would test the biggest gap.
 
 **Would the authors find their question answered?** We think so: yes for sloping inflection points, no for real dips. They may say their "inflection point" always means a dip, in which case C is the answer and B shows how to avoid it.
 
 ## Files
 
-`model.py` (potential, background, perturbations), `pbh.py` (tuning, writes `tuned.json`), `rate.py` (full-range rate), `momentum.py`, `nogo.py`, `extras.py` (Planck density, eternal border, light holes). Output is in `results.out`. Set `OPENBLAS_NUM_THREADS=1`. Each run takes under two minutes if you pass a few convention names at a time.
+`model.py` (potential, background, perturbations), `pbh.py` (tuning, writes `tuned.json`), `rate.py` (full-range rate), `cusp.py` (the published potential), `momentum.py`, `nogo.py`, `extras.py` (Planck density, eternal border, light holes). Output is in `results.out`. Set `OPENBLAS_NUM_THREADS=1`. Each run takes under two minutes if you pass a few convention names at a time.
