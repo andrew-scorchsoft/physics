@@ -133,7 +133,7 @@ Items 1 and 2 on their own are a modest extension of well-studied phase diagrams
 
 **Who would care:** the authors of 1709.07880 and 1901.11096, people working on the weak gravity conjecture in AdS (2503.05862 and 2402.04552), and the small group that studies charged stars in AdS. Physicists outside those groups probably wouldn't change what they do.
 
-**A cheap test.** Repeat the uniform-source problem at mL = 10 and q = 0.584 and 0.60 in the units of 1209.2378. If its largest masses turn out to be throat endings, that links the new claim to published numbers.
+**A cheap test.** Repeat the uniform-source problem at mL = 10 and q = 0.584 and 0.60 in the units of 1209.2378. If its largest masses turn out to be throat endings, that links the new claim to published numbers. **Done on 27 December 2026: they are.** [Report](paper-2012/REPORT.md), and [how the prediction did](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026).
 
 **What a referee would say we should have cited**
 

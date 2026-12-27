@@ -140,6 +140,8 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 
 **The deciding test.** Follow Δ = 8 at 1.16 or 1.20 times the charge well past strength 15.2. [What we expect](PREDICTION-THROATS.md#the-deciding-test-27-december-2026), committed before running it.
 
+**It explains somebody else's numbers.** A 2012 paper on heavy charged stars ([1209.2378](https://arxiv.org/abs/1209.2378)) found largest masses and a starting charge that it didn't explain. We predicted that the masses were throat endings. An agent who wasn't told found just that, and our round problem gives the same sizes to about four figures. It also gives the paper's starting charge: 0.5576 against 0.558. [Details](PREDICTION-THROATS.md#the-extra-test-on-the-2012-paper-passed-27-december-2026). NUMERICAL, not refereed.
+
 **What's known already.** The stability formula, and stars that end this way in related settings, are published. We found nobody using them to say where heavy particles run out, or linking them to a localised edge field.
 
 **Still unexplained.** Both codes give a peak curvature about 1.9 times a published curve, and both run past a published maximum strength for one field. In the repeat, the solutions themselves match the paper to within about 1%, so the difference seems to be in how curvature is measured or drawn.

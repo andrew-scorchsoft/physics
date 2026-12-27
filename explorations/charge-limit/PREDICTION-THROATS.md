@@ -111,6 +111,28 @@ The measurements came in about 15 minutes after the numbers above were committed
 - **"The ending is a horizon and not a blow-up"** should say that curvature scalars stay finite. Tidal forces at the horizon probably grow without limit.
 - **This tests one calculation against another** that uses the same equations. It backs our explanation, not a claim about nature.
 
+## The extra test on the 2012 paper: passed, 27 December 2026
+
+NUMERICAL. We said that the unexplained largest masses in [1209.2378](https://arxiv.org/abs/1209.2378) (Hu, Liu and Pando Zayas) would turn out to be throat endings. An agent who wasn't told that worked out where the paper's solutions end. [Its report](paper-2012/REPORT.md). They do end that way: a frozen star, with an extremal charged black hole outside it.
+
+Then we ran our own round problem for the paper's particle (Δ = 11.61). It's a different method and different code, and the agent hadn't seen it. The charge is in the paper's units, where the weak gravity charge is 0.5806.
+
+| Charge | Ending size, round problem | Ending size, the agent | Largest mass, both | Largest mass plotted in the paper |
+| --- | --- | --- | --- | --- |
+| 0.56 | 0.2927 | 0.2927 | 3.43 | 3.35 |
+| 0.57 | 0.3579 | 0.3579 | 4.496 | |
+| 0.58 | 0.4167 | 0.4167 | 5.613 | 5.45 |
+| 0.60 | 0.5249 | 0.5249 | 8.141 | 7.74 |
+| 0.65 | 0.8361 | 0.8361 | 20.05 | |
+| 0.68 | 1.2294 | 1.2294 (partly fitted) | 49.45 | |
+| 0.70 | 2.1038 | 2.1038 (partly fitted) | 207.3 | |
+| 0.71 | 4.917 | not reached | 2426 | |
+
+- **The paper's plotted masses are 1% to 5% low.** They're the last points computed. The solutions run a little further.
+- **The bottom of the window explains another number in the paper.** It says a second branch appears at a charge it calls q1, and plots it from 0.558. Throat endings in our round problem start at 0.5576. The agent put the branch's start between 0.557 and 0.558.
+- **The top fits too.** The size, and so the largest mass, heads to infinity at 0.7124, the large black hole line. We followed it directly to 0.7115, where the mass is about 10,700. The agent found no ending at 0.72 or 0.75.
+- **What this doesn't show.** That paper's edge has the same strength everywhere, so this says nothing new about localised fields. Both calculations use the same equations. That lighter particles have stars that grow without limit above some charge was known months earlier ([1112.3979](https://arxiv.org/abs/1112.3979)), and so was the condition at the top ([0901.1160](https://arxiv.org/abs/0901.1160)). No referee has checked this part, and it still needs its own full search.
+
 ## The deciding test, 27 December 2026
 
 Committed before running it. CONJECTURE. Δ = 8 with this edge field (n = 8):
