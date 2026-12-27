@@ -101,6 +101,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N119](#n119) | Self-gravity never lowers the least fraction of a scalar pulse that a black hole absorbs. | ✅ Proved | 🔎 Full search | In [G27](PAPERS.md#g27) |
 | [N122](#n122) | Wave fluctuations reveal which transverse axis is denser | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1818,8 +1820,35 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of this timelike covariance rule for the sampled inverse, the associated bounded-gain comparison or these finite endpoint controls.
 - **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR87.md and PRIOR_RESPONSE.md.
 - **Paper:** Version 7, Section 19. Theorem 7 gives the interior response. The readout bounds and finite test state separate regimes.
-- **Who might want to know:** Useful to researchers comparing simulated propagation and point data. The accessible finite tests have yet to resolve a propagation-only signal.
+- **Who might want to know:** Useful to researchers comparing simulated propagation and point data. The low-density tests in version 7 did not resolve a propagation-only signal. See R244 for a different contrast and higher density.
 - **The full record:** [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226)
+
+<a id="n138"></a>
+### N138 · Reading a change strictly inside the gap from one finite wave sample
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Simulators can distinguish information carried through the gap from information already present in endpoint samples and test when output noise makes that impossible.
+- **Closest earlier work:** Gaussian coupling bounds, logarithmic compression and product combining are known. Earlier sampled wave work studies phase correlations and endpoint noise.
+- **What we add:** We found no earlier example of this finite interior axis comparison, independent replication and receiver-wide numerical ceiling for the specified inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR90.md, including the follow-up search on the final designs.
+- **Weak point:** Specific large directional contrast, ideal smooth weights and labelled axes. The primary broad energy intervals include 55%. The numerical bounds cover sampling error only, with separate coverage per experiment. No minimum density or physical noise calibration.
+- **Paper:** Version 8, Section 20. Fixed finite contrasts, distinct from the limiting theorem.
+- **Who might want to know:** Applicable to causal-set simulations. The read-noise scales and contrast are illustrative, with no astronomical prediction.
+- **The full record:** [R244](RESULTS.md#r244)
+
+<a id="n139"></a>
+### N139 · Which time information survives when the average density change vanishes?
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers can choose receiver gains for a time moment and separate changes that this class of covariance measurements cannot locate.
+- **Closest earlier work:** Gradient moments in propagation and squared primitives in diffusion are known. R224 gives only a segment average in the leading law.
+- **What we add:** We found no earlier example of the two first covariance corrections, with signed end counts retained, or the resulting three-statistic equivalence for this inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR91.md and the comparisons with background-field propagation and renewal theory.
+- **Paper:** Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91.
+- **Who might want to know:** A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny.
+- **The full record:** [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 
 ## What we left out, and why
 

@@ -1851,4 +1851,32 @@ search = "full"
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md and PRIOR_RESPONSE.md."
 paper = "G21"
 paper_note = "Version 7, Section 19. Theorem 7 gives the interior response. The readout bounds and finite test state separate regimes."
-tell = "Useful to researchers comparing simulated propagation and point data. The accessible finite tests have yet to resolve a propagation-only signal."
+tell = "Useful to researchers comparing simulated propagation and point data. The low-density tests in version 7 did not resolve a propagation-only signal. See R244 for a different contrast and higher density."
+
+[[find]]
+id = "N138"
+title = "Reading a change strictly inside the gap from one finite wave sample"
+size = "useful"
+results = ["R244"]
+use = "Simulators can distinguish information carried through the gap from information already present in endpoint samples and test when output noise makes that impossible."
+closest = "Gaussian coupling bounds, logarithmic compression and product combining are known. Earlier sampled wave work studies phase correlations and endpoint noise."
+ours = "We found no earlier example of this finite interior axis comparison, independent replication and receiver-wide numerical ceiling for the specified inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md, including the follow-up search on the final designs."
+paper = "G21"
+paper_note = "Version 8, Section 20. Fixed finite contrasts, distinct from the limiting theorem."
+tell = "Applicable to causal-set simulations. The read-noise scales and contrast are illustrative, with no astronomical prediction."
+
+[[find]]
+id = "N139"
+title = "Which time information survives when the average density change vanishes?"
+size = "useful"
+results = ["R245", "R246", "R247"]
+use = "Researchers can choose receiver gains for a time moment and separate changes that this class of covariance measurements cannot locate."
+closest = "Gradient moments in propagation and squared primitives in diffusion are known. R224 gives only a segment average in the leading law."
+ours = "We found no earlier example of the two first covariance corrections, with signed end counts retained, or the resulting three-statistic equivalence for this inverse."
+search = "full"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and the comparisons with background-field propagation and renewal theory."
+paper = "G21"
+paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
+tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."

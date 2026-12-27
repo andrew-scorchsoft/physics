@@ -198,9 +198,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D84 · Can one fixed matter theory hide the sign of trapping?](DIRECTIONS.md#d84) 🌱 Ours | Not linked to one yet |
 | [D85 · What do a few uncertain horizon areas tell us about future accretion?](DIRECTIONS.md#d85) 🌱 Ours | Not linked to one yet |
 | [D86 · How fast must accretion be able to change to copy a horizon?](DIRECTIONS.md#d86) 🌱 Ours | Not linked to one yet |
-| [D90 · Can an interior change be detected at finite density with unchanged windows?](DIRECTIONS.md#d90) 🌱 Ours | Not linked to one yet |
-| [D91 · What remains when all the segment averages vanish?](DIRECTIONS.md#d91) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
+| [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
+| [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

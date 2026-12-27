@@ -1522,7 +1522,7 @@ verdict = "NUMERICAL finite test at admissible lower contrasts. No significant o
 [[direction]]
 id = "D90"
 title = "Can an interior change be detected at finite density with unchanged windows?"
-status = "active"
+status = "done"
 question = "For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise?"
 why = "First priority for G21 after D87. A successful control would establish that propagation alone carries usable information in an attainable regime."
 first = "Choose an admissible smooth bump with a transverse cutoff outside the aperture. Compute its exact segment average and bound the information in the accessible interior points before choosing the density and a fixed smooth approximation to the eight bands. Predeclare the comparison before sampling."
@@ -1530,13 +1530,15 @@ kill = "Check that all intensities are nonnegative and both endpoint laws identi
 from = ["G21", "R224", "R225", "R226"]
 spark = "The smooth interior example preserves the limiting signal, while every low-density outside-only interval includes chance. The original polynomial reaches 25 far outside the aperture."
 closest = "R224 gives a limiting response. R225 optimises for positive noise after the limit. R226 tests an abrupt control with a different contrast."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md on finite Poisson tests, propagation, readout noise and interior changes."
-notes = "explorations/detector-threshold/BULK.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md for the search before the tests and follow-up on compression, coupling and the final designs."
+notes = "explorations/detector-threshold/FINITE90.md"
+outcome = "R244. The initial directional test missed 55%. At density 64 a planned secondary comparison using equal bands and logarithms reached 57.48% and 57.03% with a separate solver. Both primary intervals at 64 included 55%."
+verdict = "NUMERICAL at 90% peak contrast and a read noise SD of 1e-10 with smooth gains. At SD 0.0096 the upper confidence limit was 50.28% over disjoint peak-one gains. Pixel size, minimum density and physical calibration remain open."
 
 [[direction]]
 id = "D91"
 title = "What remains when all the segment averages vanish?"
-status = "active"
+status = "done"
 question = "For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation."
 why = "This decides whether the same receiver can recover any longitudinal information beyond the leading segment average."
 first = "Compare profiles with zero integral and different first time moments. Separate tilted face displacements, fluctuations of the path and the second variation of the frozen visit before expanding."
@@ -1544,8 +1546,10 @@ kill = "An expansion of the exponential alone cannot decide this. Require a smal
 from = ["G21", "R224"]
 spark = "Opposite interior profiles can have identical leading laws even though their intensity fields differ on an open set."
 closest = "Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints."
-searched = "27 December 2026. See explorations/detector-threshold/PRIOR87.md for transport and bridge comparisons. Refresh the subleading asymptotic search before attempting a proof."
-notes = "explorations/detector-threshold/BULK.md"
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md on projected renewal steps, propagation, time moments and squared primitives."
+notes = "explorations/detector-threshold/MOMENTS91.md"
+outcome = "R245–R247. The first sign contrast for reversal-odd profiles measures a time moment. The average over signs gives two further statistics for a separable profile. For a time-odd quadrupole they exhaust the first correction, yet disjoint time profiles can agree."
+verdict = "PROVED subject to the earlier G21 estimates. Population covariances with fixed smooth transverse gains in the logarithmic band. No finite reconstruction error bound. AI review only."
 
 [[direction]]
 id = "D92"
@@ -1560,3 +1564,31 @@ notes = "explorations/horizon-information/independent-review/editorial/SENIOR.md
 spark = "In the independent review of Gravity 27, a pulse three horizon radii long reflected 3.903e-5 of its energy when weak and 4.098e-5 when stronger, read at the instant it ended. Read later, 120 random pulses showed no such drop in absorption."
 closest = "De Cesare and Oliveri 2305.04970 give the mass gain for long pulses at second order only. Guzmán and Lora-Clavijo 1201.3598 evolve pulses with self-gravity and see no dependence on strength, but at two strengths and to about one per cent. D81 asks about the best pulses at fixed energy, not every pulse."
 searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreaction and Einstein-scalar mass bounds, plus the papers citing 2305.04970, gr-qc/9712022 and 1201.3598. The mathematical literature on scalar collapse was not searched fully."
+
+[[direction]]
+id = "D102"
+title = "What contrast can a pixelated receiver detect at a calibrated noise level?"
+status = "next"
+question = "With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?"
+why = "First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes."
+first = "Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver."
+kill = "If the coupled Gaussian bound excludes 55%, report that exclusion for the chosen budget. Reject an apparent gain that uses endpoint information, extra independent samples per decision or a noise scale chosen after seeing the answers."
+from = ["G21", "R244"]
+spark = "The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096."
+closest = "R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing."
+notes = "explorations/detector-threshold/FINITE90.md"
+
+[[direction]]
+id = "D103"
+title = "Can a second window geometry distinguish changes at different times with the same three statistics?"
+status = "idea"
+question = "Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?"
+why = "This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply."
+first = "Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting."
+kill = "Discard any geometry that samples the perturbation at either end. If the averages and first corrections depend only on the same three statistics throughout the proposed family, state that obstruction."
+from = ["G21", "R245", "R246", "R247"]
+spark = "Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry."
+closest = "R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry."
+searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof."
+notes = "explorations/detector-threshold/MOMENTS91.md"

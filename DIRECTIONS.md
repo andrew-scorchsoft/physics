@@ -15,6 +15,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -53,6 +54,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 19 | [D46 · Can a horizon change state before shear reveals its area?](#d46) | Next | On a finite patch, can the time needed to tell two charged horizons apart by shear exceed the lifetime of the less favoured state? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
+| Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
+| Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -109,8 +112,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D87 · When can the mirrored sign test work on a finite sprinkling?](#d87) | Done | Can a fixed mirrored cube design distinguish the signs of bQ/X at accessible finite parameters, with a stated bound on the error and on the required readout precision? |
 | Not yet | [D88 · Can a real medium keep a classical gravity's vacuum dark without braking slow stars?](#d88) | Idea | Is there a medium with its own energy and equations of motion that softens the pull of a classical theory of gravity for fast pairs of light, leaves slow bodies alone, and stays stable when matter reacts back on it? |
 | Not yet | [D89 · How much entangling must gravity be capable of if empty space is to stay dark?](#d89) | Idea | Our theorem covers forces that can't entangle at all. If a force between two kinds of matter can entangle a little, how small can the vacuum's glow be, for a given relativistic pull? |
-| Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Active | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
-| Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Active | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
+| Not yet | [D90 · Can an interior change be detected at finite density with unchanged windows?](#d90) | Done | For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise? |
+| Not yet | [D91 · What remains when all the segment averages vanish?](#d91) | Done | For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation. |
 | Not yet | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](#d92) | Idea | Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field? |
 
 ## How scoring works
@@ -626,6 +629,36 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **What we saw:** R100's own weak point says 'a sum over causal sets might avoid it'. explorations/named-problems/q0031/escape/REPORT.md, section 5, notes that ordinary averaging fixes the average field but not its square, and that a quantum sum 'is untouched here'.
 - **Closest published work:** arXiv 2306.04800 (parts read) says that a full sum over causal sets and fields 'is beyond our current understanding'. arXiv 2407.03395 (parts read) works out ordinary averages and variances over webs, not a quantum sum. Searched: 27 December 2026, a light search. The web, arXiv and Zenodo for causal sets with noise, sums over histories and averages over sprinklings. No calculation of this found.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d102"></a>
+### D102 · What contrast can a pixelated receiver detect at a calibrated noise level?
+
+**Not scored yet · Next**
+
+With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?
+
+- **Why it matters:** First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes.
+- **First step:** Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver.
+- **What would kill it:** If the coupled Gaussian bound excludes 55%, report that exclusion for the chosen budget. Reject an apparent gain that uses endpoint information, extra independent samples per decision or a noise scale chosen after seeing the answers.
+- **Grows from:** [G21](PAPERS.md#g21), [R244](RESULTS.md#r244)
+- **What we saw:** The smooth equal-band logarithmic comparison reached 57.03% on replication at noise SD 1e-10. The upper confidence bound for all disjoint peak-one designs fell to 50.28% at SD 0.0096.
+- **Closest published work:** R225 compares ideal gains in a Gaussian limit. R244 keeps noise positive on a finite sample but allows exact transverse coordinates. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR90.md on finite readout, spatial resolution and noise. Extend the search to calibrated pixel models before testing.
+- **Working notes:** [explorations/detector-threshold/FINITE90.md](explorations/detector-threshold/FINITE90.md)
+
+<a id="d103"></a>
+### D103 · Can a second window geometry distinguish changes at different times with the same three statistics?
+
+**Not scored yet · Idea**
+
+Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?
+
+- **Why it matters:** This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply.
+- **First step:** Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting.
+- **What would kill it:** Discard any geometry that samples the perturbation at either end. If the averages and first corrections depend only on the same three statistics throughout the proposed family, state that obstruction.
+- **Grows from:** [G21](PAPERS.md#g21), [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
+- **What we saw:** Two disjoint pairs of smooth bumps have identical first corrections for every fixed pair of smooth transverse gains in one geometry.
+- **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
+- **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -1513,32 +1546,34 @@ Our theorem covers forces that can't entangle at all. If a force between two kin
 <a id="d90"></a>
 ### D90 · Can an interior change be detected at finite density with unchanged windows?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a smooth density change confined to the gap and bounded in peak contrast, at what density can a fixed finite-resolution receiver beat 55% with stated read noise?
 
 - **Why it matters:** First priority for G21 after D87. A successful control would establish that propagation alone carries usable information in an attainable regime.
 - **First step:** Choose an admissible smooth bump with a transverse cutoff outside the aperture. Compute its exact segment average and bound the information in the accessible interior points before choosing the density and a fixed smooth approximation to the eight bands. Predeclare the comparison before sampling.
 - **What would kill it:** Check that all intensities are nonnegative and both endpoint laws identical. Stop if a bound using the complete accessible point pattern misses the target, or if precision and computation make the test infeasible.
+- **How it ended:** R244. The initial directional test missed 55%. At density 64 a planned secondary comparison using equal bands and logarithms reached 57.48% and 57.03% with a separate solver. Both primary intervals at 64 included 55%.
 - **Grows from:** [G21](PAPERS.md#g21), [R224](RESULTS.md#r224), [R225](RESULTS.md#r225), [R226](RESULTS.md#r226)
 - **What we saw:** The smooth interior example preserves the limiting signal, while every low-density outside-only interval includes chance. The original polynomial reaches 25 far outside the aperture.
-- **Closest published work:** R224 gives a limiting response. R225 optimises for positive noise after the limit. R226 tests an abrupt control with a different contrast. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR87.md on finite Poisson tests, propagation, readout noise and interior changes.
-- **Working notes:** [explorations/detector-threshold/BULK.md](explorations/detector-threshold/BULK.md)
+- **Closest published work:** R224 gives a limiting response. R225 optimises for positive noise after the limit. R226 tests an abrupt control with a different contrast. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR90.md for the search before the tests and follow-up on compression, coupling and the final designs.
+- **Working notes:** [explorations/detector-threshold/FINITE90.md](explorations/detector-threshold/FINITE90.md)
 
 <a id="d91"></a>
 ### D91 · What remains when all the segment averages vanish?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For G equal to a time derivative of a compact bump times the quadrupole, find the first surviving covariance correction, or prove a stronger cancellation.
 
 - **Why it matters:** This decides whether the same receiver can recover any longitudinal information beyond the leading segment average.
 - **First step:** Compare profiles with zero integral and different first time moments. Separate tilted face displacements, fluctuations of the path and the second variation of the frozen visit before expanding.
 - **What would kill it:** An expansion of the exponential alone cannot decide this. Require a smaller remainder on the complete inverse, including the end counts.
+- **How it ended:** R245–R247. The first sign contrast for reversal-odd profiles measures a time moment. The average over signs gives two further statistics for a separable profile. For a time-odd quadrupole they exhaust the first correction, yet disjoint time profiles can agree.
 - **Grows from:** [G21](PAPERS.md#g21), [R224](RESULTS.md#r224)
 - **What we saw:** Opposite interior profiles can have identical leading laws even though their intensity fields differ on an open set.
-- **Closest published work:** Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR87.md for transport and bridge comparisons. Refresh the subleading asymptotic search before attempting a proof.
-- **Working notes:** [explorations/detector-threshold/BULK.md](explorations/detector-threshold/BULK.md)
+- **Closest published work:** Transport attenuation uses integrated profiles, while the sampled inverse uses timelike variance paths with fluctuating endpoints. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md on projected renewal steps, propagation, time moments and squared primitives.
+- **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
 
 <a id="d92"></a>
 ### D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?
