@@ -50,7 +50,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
-| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Idea | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
+| Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Active | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 
 ## How scoring works
 
@@ -675,7 +675,7 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 <a id="d42"></a>
 ### D42 · Bound the scalar force and inverse gauge coupling
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?
 

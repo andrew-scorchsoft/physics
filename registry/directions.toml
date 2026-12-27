@@ -735,7 +735,7 @@ searched = "See the 27 December 2026 search on growth rates in typical-values/PR
 [[direction]]
 id = "D42"
 title = "Bound the scalar force and inverse gauge coupling"
-status = "idea"
+status = "active"
 question = "Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas?"
 why = "G17 keeps the potential finite but needs steep field dependence and a gauge coupling that approaches zero. This question tests whether those features are essential."
 first = "Use the G17 neutral limit to constrain the regularity of the far-field potential. Check whether a smoother replacement for the square-root charge profile can retain the superpotential barrier and mode inequalities."
