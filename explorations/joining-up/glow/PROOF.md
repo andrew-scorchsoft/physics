@@ -48,6 +48,8 @@ So 4 (v⁺Mv)(v⁺(D - |Im g|)v) >= |v⁺Fv|², in shorthand for one direction v
 - **Infinite N.** Then the glow is bigger, not smaller.
 - **Dressing the vacuum** changes a finite amount. It can't cancel a steady rate.
 
+**On the light cone** *(added 27 December 2026, from [another referee](../way-out/REFEREE-SOUND.md))*. |1/p²| adds up to infinity across p² = 0. So with Einstein's exact response no *steady* noise can reach |F| there. A run of finite length, or a tiny damping of gravitational waves, turns that into a logarithm. The results below use the bound only away from p² = 0, so they don't change.
+
 ## 3. Order G: light
 
 **Lemma 2 (KNOWN physics).** T makes pairs of photons of invariant mass sqrt(s) from the vacuum with total strength s²/(8 pi). It's shared equally by the five spin-2 directions. None is in the trace.

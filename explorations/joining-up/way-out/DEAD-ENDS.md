@@ -4,7 +4,7 @@
 
 | Tried | What happened | What it rules out |
 | --- | --- | --- |
-| **A plain delay on the cosmic clock** | Moving neutron stars brake. The delay needed to keep space dark is millions of times what pulsars allow ([section 5](PROOF.md#5-a-plain-delay-is-dead)) | Every causal filter *of frequency alone* that never makes gravity stronger than Einstein's, positive kernel or not. With wavelength too, only filters that are smooth out to about a centimetre. This is for classical records, one fixed cosmic frame, and one filter for both spins |
+| **A plain delay on the cosmic clock** | Moving neutron stars brake. The delay needed to keep space dark is millions of times what pulsars allow ([section 5](PROOF.md#5-a-plain-delay-is-dead)) | Every causal filter *of frequency alone* that never makes gravity stronger than Einstein's, positive kernel or not. With wavelength too, only filters that are smooth out to about half a centimetre. That a delay needs to average zero, because of the double pulsar, is KNOWN from Caponi's note. The number is ours This is for classical records, one fixed cosmic frame, and one filter for both spins |
 | **A damped heavy partner,** g = kap²/(p² + kap² - i gam w) | Causal and stable, and it looks natural. But it has a delay T = gam/kap² at long range, so pulsars kill it. It also has a resonance at s = kap² that makes slow pairs very bright | The simplest "field with friction" |
 | **g = kap/(kap + sqrt(p²)) alone** | Changes Newton's law by 1/(kap r), far beyond 52 micrometres | Softening that isn't flat at long range |
 | **Smearing in space at one instant** | Leaks outside the light cone (0.18 against 0.23 inside, `law.py`) | A Gaussian cut-off in k as a causal way out |
@@ -15,8 +15,12 @@
 
 ## Wordings to avoid
 
-- **"Every law that's never stronger than Einstein's is closed by pulsars"** and **"what's left must be finely tuned".** FALSE. A medium with its own speed of sound is late for light and has no lag at all for stars ([section 5](PROOF.md#5-a-plain-delay-is-dead), unrefereed).
-- **"The overshoot is a real price."** Too strong. One part in 10¹⁴ is enough.
+- **"Every law that's never stronger than Einstein's is closed by pulsars"** and **"what's left must be finely tuned".** FALSE. A medium with its own speed of sound is late for light and has no lag at all for stars ([section 5](PROOF.md#5-a-plain-delay-is-dead)). A referee couldn't break it.
+- **"The overshoot is a real price."** Too strong. One part in 10¹⁴ is enough. Caponi's note already says it can be as small as you like.
+- **"We found no earlier link between the delay, the glow and pulsars"** and **"we showed that a zero-delay filter must amplify".** FALSE. Both are in Caponi's note, [Zenodo 25095781](https://zenodo.org/records/25095781), section 2.
+- **"The filter must be smooth out to 1 to 2 centimetres."** FALSE. About half a centimetre. We'd left out the size of the star's density gradients.
+- **"The sound-cone law is stable."** Not shown. It's bounded as a response to a given source, but it gives energy to some sources.
+- **"N = |F| is a steady noise everywhere."** FALSE on the light cone, where it adds up to a logarithm. Harmless for pairs of light.
 - **"Data close the way out."** FALSE. They close filters that never overshoot. A pull with almost exactly zero average delay is open, and so is drag through derivatives of the stress.
 - **"Pulsar limits on alpha_1 and alpha_2 test this."** Hardly. The effect falls with size, and theirs doesn't.
 - **"Ordinary friction can't help"** and **"a medium that never hands energy back can't help".** FALSE. A sound medium of free fields, driven through space derivatives of the stress, never hands energy back and does help.
@@ -27,7 +31,7 @@
 - **"Every filter that only delays is closed."** Too wide without its setting. If spin 0 lags four times as long as spin 2, slow masses don't brake.
 - **"Any drag that hides the glow would empty air showers."** Too strong. It's an order-of-magnitude reason for doubt.
 - **"The last way out."** At least four are open: a sound cone, the tuned filter, drag through derivatives, and a frame that matter carries along.
-- **"We found the drag on moving stars."** It's KNOWN: Yang and others, 2015.
+- **"We found the drag on moving stars."** It's KNOWN: Yang and others, 2015, and Caponi, 2026.
 - **"The prediction was blind."** It wasn't. Everyone knows that old pulsars move.
 
 ## Slips on the way
