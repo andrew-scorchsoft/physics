@@ -1,0 +1,256 @@
+######## g24_lp.py
+exact match H=1,k=0: smallest singular values/largest [9.65978999e-05 8.70168308e-05 2.30278335e-18 1.58513165e-18
+ 4.13424051e-19] => dimension 3 family
+width test, 3-parameter family by LP (all A,B,X_c at once), max trapping margin t with |R|<=1
+  D_f H=1 duration 0.3  best margin 4.293e-01  D_f H=1 duration 3  best margin 2.491e-02
+  D_f H=1.9 duration 0.3  best margin 3.803e-02  D_f H=1.9 duration 3  best margin 2.490e-03
+  D_f H=1.99 duration 0.3  best margin 3.714e-03  D_f H=1.99 duration 3  best margin 2.489e-04
+  D_f H=1.999 duration 0.3  best margin 3.705e-04  D_f H=1.999 duration 3  best margin 2.489e-05
+  D_f H=2 duration 0.3  best margin -0.000e+00  D_f H=2 duration 3  best margin -0.000e+00
+  D_f H=2.001 duration 0.3  best margin -0.000e+00  D_f H=2.001 duration 3  best margin -0.000e+00
+  D_f H=2.05 duration 0.3  best margin -0.000e+00  D_f H=2.05 duration 3  best margin -0.000e+00
+  D_f H=3 duration 0.3  best margin -0.000e+00  D_f H=3 duration 3  best margin -0.000e+00
+minimum uniform error eps* for a trapped match (LP bisection) vs bound of Prop. bound
+  a=T,k=0,1..2,L=1                     eps* = 0.2373 (deg 5) 0.2266 (deg 7);  necessary bound eps >= 0.0785
+  a=T,k=0,1..2,L=4                     eps* = 0.9023 (deg 5) 0.8984 (deg 7);  necessary bound eps >= 0.1006
+  a=T,k=1,1..2,L=1                     eps* = 0.8345 (deg 5) 0.7881 (deg 7);  necessary bound eps >= 0.1493
+  a=T^(2/3),k=0,1..2,L=2               eps* = 0.1465 (deg 5) 0.1431 (deg 7);  necessary bound eps >= 0.0435
+  a=e^T,k=0,0..1,D_f=2.5 (de Sitter)   eps* = 0.4824 (deg 5) 0.4663 (deg 7);  necessary bound eps >= 0.0000
+de Sitter reference (a=e^T, T in [0,1]) just past the critical width: eps* (upper estimate, deg 6)
+  D_f H=1.9 eps* <= 0.0005
+  D_f H=2.02 eps* <= 0.0269
+  D_f H=2.1 eps* <= 0.1245
+  D_f H=2.25 eps* <= 0.2769
+[exit 0 , 42 s]
+
+######## g25_laws.py
+lam=0 R/R*=0.9 s=0.0313 kappa(FD) in [0.000124,1.000000] min u 0.00317 min(W-|P|) -5.29e-23 min(xu-h) 1.5e-09 roots [0.3] lapse err 6.0e-11
+     L=2.49999  supremum 3.00000  fixed-law bound 2.94092
+lam=0 R/R*=0.99 s=0.0033 kappa(FD) in [0.0001352,1.000000] min u 0.00427 min(W-|P|) -5.29e-23 min(xu-h) 1.6e-09 roots [0.33] lapse err 7.3e-11
+     L=2.94116  supremum 3.00000  fixed-law bound 2.99323
+lam=0 R/R*=0.999 s=0.0003 kappa(FD) in [0.0001363,1.000564] min u 0.00441 min(W-|P|) -2.26e-11 min(xu-h) 1.7e-09 roots [0.333] lapse err 7.4e-11
+     L=2.99400  supremum 3.00000  fixed-law bound 2.99921
+lam=0.5 R/R*=0.9 s=0.0397 kappa(FD) in [0.0001463,1.000000] min u 0.00277 min(W-|P|) 1.77e-09 min(xu-h) 8.9e-10 roots [0.36     0.864417] lapse err 5.5e-11
+     L=3.57141  supremum 5.00000  fixed-law bound 4.71620
+lam=0.5 R/R*=0.99 s=0.0042 kappa(FD) in [0.0001598,1.000000] min u 0.004 min(W-|P|) 2.12e-09 min(xu-h) 1.1e-09 roots [0.396    0.730157] lapse err 6.7e-11
+     L=4.80766  supremum 5.00000  fixed-law bound 4.96611
+lam=0.5 R/R*=0.999 s=0.0004 kappa(FD) in [0.0001612,1.000564] min u 0.00416 min(W-|P|) 2.17e-09 min(xu-h) 1.1e-09 roots [0.3996   0.717871] lapse err 6.8e-11
+     L=4.98005  supremum 5.00000  fixed-law bound 4.99629
+lam=0.9 R/R*=0.9 s=0.0510 kappa(FD) in [0.0001722,1.000000] min u 0.00229 min(W-|P|) 1.04e-09 min(xu-h) 5.2e-10 roots [0.428571 0.600388] lapse err 7.8e-11
+     L=6.99994  supremum 21.00000  fixed-law bound 14.46784
+lam=0.9 R/R*=0.99 s=0.0055 kappa(FD) in [0.0001888,1.000000] min u 0.00364 min(W-|P|) 1.36e-09 min(xu-h) 6.8e-10 roots [0.471429 0.533465] lapse err 9.5e-11
+     L=17.49968  supremum 21.00000  fixed-law bound 19.95928
+lam=0.9 R/R*=0.999 s=0.0005 kappa(FD) in [0.0001905,1.000564] min u 0.00383 min(W-|P|) 1.41e-09 min(xu-h) 7.0e-10 roots [0.475714 0.527882] lapse err 9.6e-11
+     L=20.58779  supremum 21.00000  fixed-law bound 20.88592
+lam=1 R=0.45 s=0.0550 kappa(FD) in [0.0001804,1.000000] min u 0.00214 min(W-|P|) 8.78e-10 min(xu-h) 4.4e-10 roots [0.45     0.561811] lapse err 8.6e-11
+     L=9.9999 fixed-law bound 39.3539
+lam=1 R=0.495 s=0.0000 kappa(FD) in [2.525e-05,1.000000] min u 0.0037 min(W-|P|) 1.25e-09 min(xu-h) 6.3e-10 roots [0.495    0.505018] lapse err 1.0e-10
+     L=99.9897 fixed-law bound 39169.2758
+ONE law lam=1.05 Q=0.990000 s=0.0145 kappa(FD) in [0.0002914,1.000000] min u 0.00246 min(W-|P|) 4.95e-10 min(xu-h) 2.5e-10 roots [0.533206 0.736762] lapse err 1.2e-10
+     L=6.332 b/alpha=6.332 expected roots 0.533206 0.733206
+ONE law lam=1.05 Q=0.999900 s=0.0145 kappa(FD) in [0.0002914,1.000000] min u 0.00246 min(W-|P|) 4.95e-10 min(xu-h) 2.5e-10 roots [0.626364 0.646364] lapse err 1.7e-10
+     L=63.632 b/alpha=63.636 expected roots 0.626364 0.646364
+ONE law lam=1.05 Q=0.999996 s=0.0145 kappa(FD) in [0.0002914,1.000000] min u 0.00246 min(W-|P|) 4.95e-10 min(xu-h) 2.5e-10 roots [0.634395 0.638395] lapse err 1.7e-10
+     L=318.089 b/alpha=318.197 expected roots 0.634395 0.638395
+ONE law lam=1.5 Q=0.990000 s=0.5077 kappa(FD) in [0.0002914,1.000000] min u 1.09e-05 min(W-|P|) 2.20e-12 min(xu-h) 1.1e-12 roots [0.533206 0.734319] lapse err 1.2e-10
+     L=6.332 b/alpha=6.332 expected roots 0.533206 0.733206
+ONE law lam=1.5 Q=0.999900 s=0.5077 kappa(FD) in [0.0002914,1.000000] min u 1.09e-05 min(W-|P|) 2.20e-12 min(xu-h) 1.1e-12 roots [0.626364 0.646364] lapse err 1.7e-10
+     L=63.632 b/alpha=63.636 expected roots 0.626364 0.646364
+ONE law lam=1.5 Q=0.999996 s=0.5077 kappa(FD) in [0.0002914,1.000000] min u 1.09e-05 min(W-|P|) 2.20e-12 min(xu-h) 1.1e-12 roots [0.634395 0.638395] lapse err 1.7e-10
+     L=318.089 b/alpha=318.197 expected roots 0.634395 0.638395
+[exit 0 , 11 s]
+
+######## g25_loss.py
+C=1.1 mu=0.25 bound 0.102760 | al=1e-01 early shell 0.217918, max 0.217918, min 1.8e-12, late shell 1.8e-12, optimised nan | al=1e-02 early shell 0.110449, max 0.110449, min 4.3e-12, late shell 4.3e-12, optimised nan | al=1e-03 early shell 0.102941, max 0.102941, min 2.7e-11, late shell 2.7e-11, optimised 0.099402 | al=1e-04 early shell 0.102354, max 0.102354, min 1.5e-10, late shell 1.5e-10, optimised nan
+C=1.1 mu=3 bound 0.832344 | al=1e-01 early shell 0.961355, max 0.961355, min 1.8e-12, late shell 1.8e-12, optimised nan | al=1e-02 early shell 0.879659, max 0.879659, min 4.3e-12, late shell 4.3e-12, optimised nan | al=1e-03 early shell 0.833514, max 0.833514, min 2.7e-11, late shell 2.7e-11, optimised 0.825146 | al=1e-04 early shell 0.829997, max 0.829997, min 1.5e-10, late shell 1.5e-10, optimised nan
+C=2 mu=0.25 bound 0.040822 | al=1e-01 early shell 0.122286, max 0.122286, min 1.8e-12, late shell 1.8e-12, optimised nan | al=1e-02 early shell 0.046339, max 0.046339, min 3.5e-12, late shell 3.5e-12, optimised nan | al=1e-03 early shell 0.040946, max 0.040946, min 1.7e-11, late shell 1.7e-11, optimised 0.038649 | al=1e-04 early shell 0.040563, max 0.040563, min 1.0e-10, late shell 1.0e-10, optimised nan
+C=2 mu=3 bound 0.405465 | al=1e-01 early shell 0.532946, max 0.532946, min 1.8e-12, late shell 1.8e-12, optimised nan | al=1e-02 early shell 0.450627, max 0.450627, min 3.5e-12, late shell 3.5e-12, optimised nan | al=1e-03 early shell 0.406566, max 0.406566, min 1.7e-11, late shell 1.7e-11, optimised 0.395974 | al=1e-04 early shell 0.403303, max 0.403303, min 1.0e-10, late shell 1.0e-10, optimised nan
+C=5 mu=0.25 bound 0.008299 | al=1e-02 early shell 0.011620, max 0.011620, min 3.0e-12, late shell 3.0e-12, optimised nan | al=1e-03 early shell 0.008366, max 0.008366, min 8.1e-12, late shell 8.1e-12, optimised 0.007525 | al=1e-04 early shell 0.008181, max 0.008181, min 5.4e-11, late shell 5.4e-11, optimised nan
+C=5 mu=3 bound 0.095310 | al=1e-02 early shell 0.127721, max 0.127721, min 3.0e-12, late shell 3.0e-12, optimised nan | al=1e-03 early shell 0.096069, max 0.096069, min 8.1e-12, late shell 8.1e-12, optimised 0.075116 | al=1e-04 early shell 0.094017, max 0.094017, min 5.4e-11, late shell 5.4e-11, optimised nan
+[exit 0 , 80 s]
+[exit 0 , 55 s]
+
+######## g25_table.py
+alpha=0.01 thin-shell loss to r=0: mine 0.046772915  paper 0.046772916
+alpha=0.001 thin-shell loss to r=0: mine 0.041255441  paper 0.041255441
+alpha=0.0001 thin-shell loss to r=0: mine 0.040862467  paper 0.040862467
+alpha=1e-05 thin-shell loss to r=0: mine 0.040826001  paper 0.040826001
+explicit law: lambda 2.1756907865548462663 k 0.25238470082296050512 (paper 2.1756907866, 0.2523847008)
+
+######## g26_rates.py
+y_b=4 mine L_b 0.00723881 F_b 0.01293151 F* 0.01271456 2term 0.01136409 paper (0.00723881, 0.01293151, 0.01271456, 0.01136409) bracket ok True coef 0.132737
+y_b=3 mine L_b 0.02130297 F_b 0.00702287 F* 0.02211749 2term 0.02208531 paper (0.02130297, 0.00702287, 0.02211749, 0.02208531) bracket ok True coef 0.104113
+y_b=2.8 mine L_b 0.32901623 F_b 0.00522509 F* 0.32905070 2term 0.32905064 paper (0.32901623, 0.00522509, 0.3290507, 0.32905064) bracket ok True coef 0.100162
+y_b=2.791 mine L_b 3.74610659 F_b 0.00514232 F* 3.74610955 2term 3.74610955 paper (3.74610659, 0.00514232, 3.74610955, 3.74610955) bracket ok True coef 0.100014
+second coefficient, high precision Taylor in advanced time: (F*-L_b)/(A x_b)
+  y_b=2.795 x_b=2.210e-03 coef 0.100079507
+  y_b=2.791 x_b=3.879e-04 coef 0.1000138724
+  y_b=2.7902 x_b=2.296e-05 coef 0.10000082
+adversarial rate histories: least peak that still stops the ray below R_N
+  y_b=4 random min F/F*=1.03458, optimised 1.001325, constant history 1.000007
+  y_b=3 random min F/F*=1.50866, optimised 1.000007, constant history 1.000007
+  y_b=2.8 random min F/F*=1.09289, optimised 1.025050, constant history 1.000007
+
+######## g26_completion.py
+F*=0.02211749 F_b=0.00702287
+F/F*=1.01: stops at R_f=0.57709139 < R_N=0.57735027, 9 Lambda m_f^2=0.999999, m(b)=0.16664>0, max rate/F*=1.010000, min P on way -8.5e-17
+   neighbour 0.0001 ends at r=0.578 v=100000.0
+   neighbour -0.0001 ends at r=0.020 v=2354.5
+F/F*=1.001: stops at R_f=0.57732449 < R_N=0.57735027, 9 Lambda m_f^2=1.000000, m(b)=0.16664>0, max rate/F*=1.001000, min P on way 1.2e-17
+   neighbour 0.0001 ends at r=0.577 v=100000.0
+   neighbour -0.0001 ends at r=0.020 v=5438.1
+F/F*=0.99 fails, P=0 only beyond R_N: R=0.577607
+[exit 0 , 10 s]
+
+######## g27_kernel_laplace.py
+0.5 Laplace 0.26543838 time-domain 0.26543837
+1 Laplace 0.28033763 time-domain 0.28033763
+3 Laplace 0.33361495 time-domain 0.33361494
+10 Laplace 0.43430717 time-domain 0.43430716
+30 Laplace 0.48124760 time-domain 0.48124759
+100 Laplace 0.49476950 time-domain 0.49478543
+[exit 0 , 19 s]
+
+######## g27_linear_norm.py
+k(1e-09) 0.2500000000 0.2500000000 0.2500000000
+k(0.5) 0.2654119739 0.2654119739 0.2654119739
+k(1) 0.2803317501 0.2803317501 0.2803317501
+k(3) 0.3335958753 0.3335958753 0.3335958753
+k(10) 0.4342076342 0.4342076342 0.4342076342
+k(30) 0.4812462212 0.4812462214 0.4812462214
+k(100) 0.4947687167 0.4947723074 0.4947721884
+k(1000) 0.4994846627 0.4995053925 0.4994987838
+k(10000) 0.4999430450 0.4999595916 0.4999227365
+    d    d^2rho_h  d^2rho_h/2 Richardson otherkern | bound  | zero-end: h/2 Rich otherkern
+    0.1 0.0097531 0.0097531 0.0097531 0.0097531 | 0.009393 | 0.009996 0.009996 0.009996
+      1 0.7791542 0.7791542 0.7791542 0.7791542 | 0.575394 | 0.999262 0.999262 0.999262
+      3 4.3019303 4.3019303 4.3019303 4.3019303 | 2.354942 | 8.844678 8.844678 8.844678
+     10 11.3572381 11.3572380 11.3572380 11.3572380 | 5.714836 | 69.719173 69.719172 69.719172
+     30 11.8481507 11.8481506 11.8481505 11.8481505 | 8.087150 | 117.609081 117.609076 117.609076
+    100 10.7151921 10.7151919 10.7151919 10.7151919 | 9.277524 | 94.853253 94.853248 94.853248
+    300 10.2161008 10.2161006 10.2161005 10.2161001 | 9.666098 | 85.672344 85.672339 85.672350
+   1000 9.9956165 9.9956163 9.9956163 9.9956160 | 9.807883 | 82.361245 82.361240 82.361246
+   3000 9.9185769 9.9185769 9.9185769 9.9185757 | 9.848966 | 81.345627 81.345627 81.345656
+  10000 9.8866333 9.8866333 9.8866333 9.8866324 | 9.863406 | 80.955942 80.955942 80.955964
+[exit 0 , 7 s]
+
+######## g27_trial_values.py
+10 [11.67731771 73.65525859]
+100 [10.71674175 94.92158715]
+1000 [ 9.9957147  82.36420089]
+10000 [ 9.88663688 80.95602534]
+[exit 0 , 2 s]
+
+######## g27_nonlinear.py
+Table of the manuscript (fraction M/I)
+1 paper 0.9999036 bondi ['0.99990360', '0.99990360'] double-null ['0.99990360', '0.99990360']
+4 paper 0.9949708 bondi ['0.99497079', '0.99497079'] double-null ['0.99497079', '0.99497079']
+12 paper 0.9337218 bondi ['0.93372186', '0.93372186'] double-null ['0.93372186', '0.93372186']
+60 paper 0.0618711 bondi ['0.06186755', '0.06186754'] double-null []
+longer / stronger pulses, sin^p: double-null vs spectral Bondi
+  T=20 amp=0.04 I=0.003609  dn 0.406431365  bondi 0.406431365
+  T=30 amp=0.04 I=0.005414  dn 0.243300178  bondi 0.243300170
+  T=6 amp=0.3 I=0.07383  dn 0.628942156  bondi 0.628942156
+  T=6 amp=1 I=0.8203  dn 0.750442516  bondi 0.750442504
+
+######## g27_optimum_forward.py
+free-end d=3 I=2.09e-06 rho=0.47799225  (M/I)/rho: double-null 1.0000015  bondi 1.0000015
+free-end d=3 I=0.0209 rho=0.47799225  (M/I)/rho: double-null 1.0150910  bondi 1.0150910
+free-end d=3 I=0.628 rho=0.47799225  (M/I)/rho: double-null 1.3993862  bondi 1.3993862
+free-end d=10 I=8.8e-06 rho=0.11357238  (M/I)/rho: double-null 1.0000047  bondi 1.0000047
+free-end d=10 I=0.088 rho=0.11357238  (M/I)/rho: double-null 1.0493100  bondi 1.0493100
+free-end d=10 I=2.64 rho=0.11357238  (M/I)/rho: double-null 4.8688534  bondi 4.8688534
+free-end d=20 I=3.28e-05 rho=0.03045813  (M/I)/rho: double-null 1.0000088  bondi 1.0000081
+free-end d=20 I=0.328 rho=0.03045813  (M/I)/rho: double-null 1.0904330  bondi 1.0904324
+free-end d=20 I=9.85 rho=0.03045813  (M/I)/rho: double-null 24.9383394  bondi nan
+zero-end d=3 I=1.02e-06 rho=0.98274199  (M/I)/rho: double-null 1.0000001  bondi 1.0000001
+zero-end d=3 I=0.0102 rho=0.98274199  (M/I)/rho: double-null 1.0010227  bondi 1.0010227
+zero-end d=3 I=0.305 rho=0.98274199  (M/I)/rho: double-null 1.0139068  bondi 1.0139069
+zero-end d=10 I=1.43e-06 rho=0.69719175  (M/I)/rho: double-null 1.0000013  bondi 1.0000013
+zero-end d=10 I=0.0143 rho=0.69719175  (M/I)/rho: double-null 1.0136042  bondi 1.0136042
+zero-end d=10 I=0.43 rho=0.69719175  (M/I)/rho: double-null 1.3009197  bondi 1.3009196
+zero-end d=20 I=3.46e-06 rho=0.28906630  (M/I)/rho: double-null 1.0000034  bondi 1.0000033
+zero-end d=20 I=0.0346 rho=0.28906630  (M/I)/rho: double-null 1.0357896  bondi 1.0357896
+zero-end d=20 I=1.04 rho=0.28906630  (M/I)/rho: double-null 2.7305890  bondi 2.7305889
+
+######## g27_attack.py
+linear optimum fed to the nonlinear tube code
+  V=    3 M=1e-06 d=3.00000 I=2.0921e-06  flux/mass resid -5.2e-11  (M/I)/rho(d)=1.0000015  bound ok True
+  V=    3 M=0.001 d=3.00128 I=0.0020896  flux/mass resid 2.2e-13  (M/I)/rho(d)=1.0015070  bound ok True
+  V=    3 M=0.01 d=3.01259 I=0.020675  flux/mass resid -4.4e-13  (M/I)/rho(d)=1.0149511  bound ok True
+  V=    3 M=0.1 d=3.10529 I=0.18849  flux/mass resid -2.9e-12  (M/I)/rho(d)=1.1381189  bound ok True
+  V=   10 M=1e-06 d=10.00001 I=8.8049e-06  flux/mass resid 7.7e-11  (M/I)/rho(d)=1.0000051  bound ok True
+  V=   10 M=0.001 d=10.01193 I=0.0087815  flux/mass resid 9.8e-12  (M/I)/rho(d)=1.0047053  bound ok True
+  V=   10 M=0.01 d=10.11776 I=0.085762  flux/mass resid 8.2e-12  (M/I)/rho(d)=1.0473693  bound ok True
+  V=   10 M=0.1 d=11.03221 I=0.69601  flux/mass resid -6.8e-12  (M/I)/rho(d)=1.5002034  bound ok True
+  V=   30 M=1e-06 d=30.00010 I=7.5961e-05  flux/mass resid 2.4e-07  (M/I)/rho(d)=1.0000112  bound ok True
+  V=   30 M=0.001 d=30.09956 I=0.075642  flux/mass resid 2.5e-07  (M/I)/rho(d)=1.0111968  bound ok True
+  V=   30 M=0.01 d=30.99394 I=0.72904  flux/mass resid 3.4e-07  (M/I)/rho(d)=1.1153844  bound ok True
+  V=   30 M=0.1 d=39.52047 I=5.4382  flux/mass resid -6.9e-08  (M/I)/rho(d)=2.4870619  bound ok True
+  V=  100 M=1e-06 d=100.00111 I=0.00093322  flux/mass resid 3.1e-05  (M/I)/rho(d)=1.0000616  bound ok True
+  V=  100 M=0.001 d=101.11938 I=0.92472  flux/mass resid 3.1e-05  (M/I)/rho(d)=1.0326583  bound ok True
+  V=  100 M=0.01 d=111.70495 I=8.5775  flux/mass resid 3.0e-05  (M/I)/rho(d)=1.3666953  bound ok True
+  V=  100 M=0.1 d=259.34535 I=61.451  flux/mass resid 1.2e-05  (M/I)/rho(d)=10.6676015  bound ok True
+optimised profiles (4 random starts, 7 modes)
+  V=3 M=0.0001 -> d=3.0001 I=0.0002092 min (M/I)/rho(d)=1.000155  (coarse 1.000155)
+  V=3 M=0.01 -> d=3.0125 I=0.02067 min (M/I)/rho(d)=1.014933  (coarse 1.014933)
+  V=3 M=0.1 -> d=3.1021 I=0.1886 min (M/I)/rho(d)=1.136577  (coarse 1.136577)
+  V=3 M=0.5 -> d=3.2576 I=0.7474 min (M/I)/rho(d)=1.487855  (coarse 1.487855)
+  V=10 M=0.0001 -> d=10.0012 I=0.0008802 min (M/I)/rho(d)=1.000504  (coarse 1.000504)
+  V=10 M=0.01 -> d=10.1172 I=0.08576 min (M/I)/rho(d)=1.047263  (coarse 1.047263)
+  V=10 M=0.1 -> d=10.9911 I=0.6981 min (M/I)/rho(d)=1.485888  (coarse 1.485888)
+  V=10 M=0.5 -> d=12.5589 I=1.943 min (M/I)/rho(d)=3.397499  (coarse 3.397499)
+  V=30 M=0.0001 -> d=30.0100 I=0.007593 min (M/I)/rho(d)=1.001162  (coarse 1.001135)
+  V=30 M=0.01 -> d=30.9895 I=0.729 min (M/I)/rho(d)=1.115182  (coarse 1.115143)
+  V=30 M=0.1 -> d=38.8404 I=5.331 min (M/I)/rho(d)=2.446462  (coarse 2.446400)
+  V=30 M=0.5 -> d=42.5432 I=7.916 min (M/I)/rho(d)=9.968656  (coarse 9.968282)
+[exit 0 , 18 s]
+
+######## g27_attack_compact.py
+free-end d=3 I=0.0001 linear d^2rho=4.30193  min nonlinear (M/I)/rho=1.000074 (fine grid 1.000074)
+free-end d=3 I=0.1 linear d^2rho=4.30193  min nonlinear (M/I)/rho=1.071958 (fine grid 1.071958)
+free-end d=10 I=0.0001 linear d^2rho=11.35724  min nonlinear (M/I)/rho=1.000122 (fine grid 1.000122)
+free-end d=10 I=0.1 linear d^2rho=11.35724  min nonlinear (M/I)/rho=1.056092 (fine grid 1.056092)
+free-end d=30 I=0.0001 linear d^2rho=11.84815  min nonlinear (M/I)/rho=1.001484 (fine grid 1.000906)
+free-end d=30 I=0.1 linear d^2rho=11.84815  min nonlinear (M/I)/rho=1.016267 (fine grid 1.015823)
+free-end d=60 I=0.0001 linear d^2rho=11.12182  min nonlinear (M/I)/rho=1.044314 (fine grid 1.015849)
+free-end d=60 I=0.1 linear d^2rho=11.12182  min nonlinear (M/I)/rho=1.049674 (fine grid 1.021881)
+zero-end d=3 I=0.0001 linear d^2rho=8.84468  min nonlinear (M/I)/rho=1.000013 (fine grid 1.000013)
+zero-end d=3 I=0.1 linear d^2rho=8.84468  min nonlinear (M/I)/rho=1.007584 (fine grid 1.007584)
+zero-end d=10 I=0.0001 linear d^2rho=69.71917  min nonlinear (M/I)/rho=1.000133 (fine grid 1.000133)
+zero-end d=10 I=0.1 linear d^2rho=69.71917  min nonlinear (M/I)/rho=1.091294 (fine grid 1.091294)
+zero-end d=30 I=0.0001 linear d^2rho=117.60908  min nonlinear (M/I)/rho=1.001042 (fine grid 1.000561)
+zero-end d=30 I=0.1 linear d^2rho=117.60908  min nonlinear (M/I)/rho=1.071016 (fine grid 1.070573)
+zero-end d=60 I=0.0001 linear d^2rho=103.53071  min nonlinear (M/I)/rho=1.013595 (fine grid 1.003139)
+zero-end d=60 I=0.1 linear d^2rho=103.53071  min nonlinear (M/I)/rho=1.039016 (fine grid 1.028162)
+[exit 0 , 46 s]
+
+######## g27_fixed_energy.py
+I=0.1000 d=10.138 (M/I)/rho(d)=1.05555  excess*d/I=5.631  d^2 M/I=12.0365  resid 8e-12
+I=0.1000 d=30.132 (M/I)/rho(d)=1.01484  excess*d/I=4.471  d^2 M/I=12.0193  resid -4e-08
+I=0.1000 d=100.120 (M/I)/rho(d)=1.00347  excess*d/I=3.476  d^2 M/I=10.7516  resid 1e-05
+I=0.1000 d=300.115 (M/I)/rho(d)=1.00105  excess*d/I=3.166  d^2 M/I=10.2268  resid -2e-05
+I=0.9983 d=11.525 (M/I)/rho(d)=1.83053  excess*d/I=9.588  d^2 M/I=21.5390  resid -1e-11
+I=1.0000 d=31.383 (M/I)/rho(d)=1.16283  excess*d/I=5.110  d^2 M/I=13.7214  resid -5e-09
+I=1.0000 d=101.212 (M/I)/rho(d)=1.03536  excess*d/I=3.579  d^2 M/I=11.0858  resid 1e-05
+I=1.0000 d=301.159 (M/I)/rho(d)=1.01064  excess*d/I=3.204  d^2 M/I=10.3237  resid -2e-05
+
+######## g28_protocol.py
+exact inversion error (no noise):  ['1.4e-11', '1.5e-13', '1.2e-12']
+worst error /(delta/h+eta h): [(0.4, 1.0, np.float64(1.356)), (0.4, 0.1, np.float64(1.304)), (0.4, 0.01, np.float64(1.298)), (0.2, 1.0, np.float64(1.159)), (0.2, 0.1, np.float64(1.147)), (0.2, 0.01, np.float64(1.145)), (0.1, 1.0, np.float64(1.08)), (0.1, 0.1, np.float64(1.077)), (0.1, 0.01, np.float64(1.077)), (0.05, 1.0, np.float64(1.045)), (0.05, 0.1, np.float64(1.044)), (0.05, 0.01, np.float64(1.044)), (0.02, 1.0, np.float64(1.025)), (0.02, 0.1, np.float64(1.025)), (0.02, 0.01, np.float64(1.025))]
+rate E=delta+sqrt(delta eta)+eta h0, h=min(.4,max(h0,sqrt(delta/eta)))
+  budget q=None fitted exponents delta^0.5024 eta^0.4980  theory delta^0.5000 eta^0.5000 ; err/E in [1.87,2.02]
+  budget q=1 fitted exponents delta^0.5024 eta^0.4980  theory delta^0.5000 eta^0.5000 ; err/E in [1.87,2.02]
+  budget q=2 fitted exponents delta^0.4047 eta^0.5961  theory delta^0.4000 eta^0.6000 ; err/E in [2.03,2.10]
+  budget q=inf fitted exponents delta^0.3407 eta^0.6606  theory delta^0.3333 eta^0.6667 ; err/E in [2.03,2.35]
+  min-size regime h0=.1: err/(eta h0)= [np.float64(1.094), np.float64(1.093), np.float64(1.093)]
+  best h/sqrt(delta/eta)=1.03  error/sqrt(delta eta)=2.038
+  best h/sqrt(delta/eta)=1.03  error/sqrt(delta eta)=2.026
+  best h/sqrt(delta/eta)=1.03  error/sqrt(delta eta)=2.038
+  best h/sqrt(delta/eta)=1.03  error/sqrt(delta eta)=2.026
+lower-bound pairs: max |output difference|/(2 delta), separation/sqrt(delta eta), max|M|/eta, min f<0
+   delta=0.001 eta=1 : 0.050 0.0500 0.077
+   delta=0.0001 eta=0.1 : 0.050 0.0500 0.077
+   delta=1e-05 eta=0.1 : 0.050 0.0500 0.077
+[exit 0 , 25 s]
+

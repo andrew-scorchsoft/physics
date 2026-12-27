@@ -2477,7 +2477,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Integrate a radial flux inequality at fixed radius and estimate the exterior tail. A linear inverse construction and a finite-time small-amplitude limit give the matching power. Two-resolution evolution checks examples.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Smooth characteristic data and normalisation at infinity. The sharp power concerns an infimum allowing arbitrarily small energies, not a fixed energy or the eventual absorbed fraction.
-- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
 <a id="r213"></a>
@@ -2509,7 +2509,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A positive comparison and small-amplitude limit give the operator identity. For compact support, transfer the endpoint constraint to a mean constraint and solve the resulting Rayleigh problem. A separate linear solver tests both constants.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The energy has a fixed finite positive ceiling with no positive lower limit. The compact condition concerns the incident field itself. Both energies refer to the same advanced-time window.
-- **Used in:** [D81](DIRECTIONS.md#d81)
+- **Used in:** [D81](DIRECTIONS.md#d81), [D92](DIRECTIONS.md#d92)
 - **Source:** [G27](PAPERS.md#g27)
 
 <a id="r217"></a>
