@@ -1,0 +1,2 @@
+/home/user/physics/explorations/named-problems/final-checks/kaneko-definitions/rerun.py:27: RuntimeWarning: Mean of empty slice
+  R=[one(90000+1000*b+s) for s in range(B)]; sig=np.nanmean([x[0] for x in R],0)

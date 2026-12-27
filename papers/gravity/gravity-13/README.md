@@ -1,0 +1,45 @@
+# Why noise blows up on a random spacetime, and how to stop it
+
+Andrew Lee Ward · 27 December 2026 · AI-assisted working paper for external review
+
+[Gravity 13 (PDF)](why-noise-blows-up.pdf)
+
+Some physicists suspect that space and time are made of separate points, scattered at random. A wave crossing such a spacetime gets jostled by the scatter. Does the jostling stay small?
+
+1. **For a wide class of rules it doesn't.** Take flat spacetime, and a wave rule that works out each value from earlier ones. Averaged over all the ways the points could fall, the noise grows exponentially, however gentle it is at first.
+2. **The average field won't warn you.** We give two fields in one space dimension with exactly the same average. The noise dies away in one and explodes in the other. The only difference is how the mass was put in.
+3. **There's a way out, for a free field.** Build the mass into the rule from the start. Adding it one collision at a time almost always fails.
+
+**What isn't ours.** [Shigeo Kaneko](https://doi.org/10.5281/zenodo.23091783) saw this growth in simulations in October 2026, showed that noise in the counts is the main contributor, and asked for the cause. [Balan and Ndongo](https://arxiv.org/abs/1505.04167) had proved a cousin of the growth theorem in one space dimension. We add a proof for every dimension from two up, the reason, and the way out. We found no earlier example of those.
+
+**No specialist has checked this.** AI wrote it and AI refereed it. It's a useful result for people who build discrete spacetime theories, not a breakthrough.
+
+## Limits to know about
+
+- Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
+- It's about the mean square, not a typical value.
+- The square-root law for weak noise is proved only as a lower bound, in the limit. No simulation has tested it.
+- **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
+
+## Check it
+
+You need Python 3 with NumPy, SciPy, mpmath and Matplotlib, a C++ compiler, and LaTeX for the PDF.
+
+```bash
+cd ../../../explorations/named-problems/final-checks
+cat numerics/README.md               # what each script checks
+cd numerics && python3 theory2d.py   # the exact numbers in Theorem 1
+python3 figure.py figure.pdf         # the figure
+```
+
+| Folder or file | What it holds |
+| --- | --- |
+| `noise.tex`, `*.pdf`, `build.sh` | The paper |
+| [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
+| [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
+
+## What to try to break
+
+1. **Theorem 2.** Find a rule in the class whose mean square stays bounded.
+2. **Theorem 6(b)**, the most intricate proof. Find a power series with a finite radius of convergence whose noise doesn't grow.
+3. **Our claim that nobody had this before.** We couldn't search MathSciNet, and the literature on random wave equations is large.
