@@ -1568,7 +1568,7 @@ searched = "27 December 2026. Web and arXiv for nonlinear absorption, backreacti
 [[direction]]
 id = "D102"
 title = "What contrast can a pixelated receiver detect at a calibrated noise level?"
-status = "next"
+status = "active"
 question = "With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test?"
 why = "First priority for G21 simulations. The observed gain could depend on exceptionally fine spatial weighting or access to extremely small amplitudes."
 first = "Specify the pixel response and noise scale relative to a homogeneous calibration sample. Bound the best attainable accuracy before choosing the contrast grid. Freeze a rule, check a fresh test sample and replicate with a second solver."
@@ -1582,7 +1582,7 @@ notes = "explorations/detector-threshold/FINITE90.md"
 [[direction]]
 id = "D103"
 title = "Can a second window geometry distinguish changes at different times with the same three statistics?"
-status = "idea"
+status = "active"
 question = "Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap?"
 why = "This would tell experimenters when an extra viewing angle supplies information that no extra smooth transverse gain in the original geometry can supply."
 first = "Keep the perturbation fixed in lab coordinates. Compute its averages along a tilted family of timelike segments, preserving the gap. Test first whether the polynomial quadrupole forces all translations of the paired bumps to agree even after tilting."
