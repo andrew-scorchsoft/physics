@@ -53,6 +53,8 @@ flowchart TD
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
     F02["F02<br/>Independent settings"]
+    F03["F03<br/>Shared Bell settings"]
+    F04["F04<br/>Noisy Pauli tests"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -109,6 +111,10 @@ flowchart TD
   G27 --> G28
   G27 --> G29
   G27 --> G30
+  F01 --> F03
+  F02 --> F03
+  F01 --> F04
+  F02 --> F04
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -249,6 +255,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R245](RESULTS.md#r245) For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | None | [D103](DIRECTIONS.md#d103) |
 | [R246](RESULTS.md#r246) For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | None | [D103](DIRECTIONS.md#d103) |
 | [R247](RESULTS.md#r247) For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | None | [D103](DIRECTIONS.md#d103) |
+| [R264](RESULTS.md#r264) In the exact half-overlap game with any independent-of-settings Pauli error law, full statistical strength is within log₂ 6 bits of divergence from independent uniform answers. A fixed score reaches within log₂ 7 bits of optimum for known noise. | None | [D110](DIRECTIONS.md#d110) |
 
 ## The thread running through it
 

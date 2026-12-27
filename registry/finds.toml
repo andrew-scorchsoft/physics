@@ -1964,3 +1964,59 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR91.md and
 paper = "G21"
 paper_note = "Version 8, Theorems 8 and 9. See also the axial example in EVEN91 and the reconstruction argument in MOMENTS91."
 tell = "A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny."
+
+[[find]]
+id = "N140"
+title = "For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other."
+size = "main"
+results = ["R248", "R250", "R251", "R252", "R254"]
+use = "People designing collective Bell tests can separate what the two setting generators must coordinate from how much local randomness they need."
+closest = "R146 requires linear shared information. Kotowski and Oszmaniec (2501.09339) imply a logarithmic evidence deficit without pricing the questions. Dinitz, Kortsarz and Raz (1203.0224) already sample edges in constraint systems."
+ours = "A superlinear mutual information requirement, a matching leading conditional cost using F01, and a bound for entanglement of formation without a rank restriction. We found no earlier example of these bounds."
+search = "full"
+searched = "27 December 2026. Separate pre-proof and final searches of arXiv, the web, indexed GitHub and Zenodo, including input compression, relative entropy, game rounding and Schmidt decompositions. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "The necessity proof stands independently of the earlier F01 construction. Only the conditional cost example needs its game."
+notes = "explorations/bell-settings/short"
+
+[[find]]
+id = "N141"
+title = "Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension."
+size = "useful"
+results = ["R249"]
+use = "Bell inequality designers can rule out reductions to polynomial question counts that aim to retain both win guarantees."
+closest = "Buhrman et al. (1012.5043) give the win guarantees. Junge, Oikhberg and Palazuelos (1603.02581) compress a ratio of biases."
+ours = "A lower bound on each question count given the classical and quantum win probabilities. We found no earlier example at this scale."
+search = "full"
+searched = "27 December 2026. Searches of positive games, bias versus value, dimension bounds, short codes and low soundness on arXiv, the web, GitHub and Zenodo. See bell-settings/short/FINAL-SEARCH.md."
+paper = "F03"
+paper_note = "Section 6 gives the trade-off and its application. The bound is consistent with the published bias result."
+notes = "explorations/bell-settings/short/PROOF.md"
+
+[[find]]
+id = "N149"
+title = "A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount"
+size = "useful"
+results = ["R264", "R265", "R266"]
+use = "Bell experiment designers can estimate when the full disagreement pattern is informative and when changing measurements matters more than increasing size."
+closest = "Bankston 2212.09933 defines the game. Hayashi and Tan 1504.02536 give the transition against uniform output. Rao gives concentration for repeated games."
+ours = "We found no earlier example of the full noisy comparison against all local strategies for this game, including the matching decay order above the threshold."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/FINAL-SEARCH.md and the pre-proof reviews of games, random maps and measurement controls."
+paper = "F04"
+paper_note = "AI-reviewed research draft. No experimental data or universal size limit."
+notes = "explorations/bell-settings/scale"
+
+[[find]]
+id = "N150"
+title = "A necessary loss from finite control and noise in uncorrected Bell measurements"
+size = "small"
+results = ["R267"]
+use = "A restriction on programmable measurement circuits without resets."
+closest = "Beigi and Mehrabi 2610.28902 give the entropy inequality. F03 gives the cost of measurement choices."
+ours = "Combining both gives a deficit uniform over circuit depth. We found no earlier example in this restricted Bell model."
+search = "full"
+searched = "27 December 2026. See bell-settings/scale/PRIOR-CONTROL.md and FINAL-SEARCH.md."
+paper = "no"
+paper_note = "Short corollary under a different hardware model. Keep separate from F04."
+notes = "explorations/bell-settings/scale/CONTROL.md"
