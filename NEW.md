@@ -54,6 +54,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N78](#n78) | A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N79](#n79) | A finite source and detector give a critical Poisson law for direct links. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N80](#n80) | A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N81](#n81) | One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases. | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -98,7 +99,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
-| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79) | The same finite apparatus distinguishes two mechanisms in the continuum limit. The proof allows cancellation between all pairs. | Have a specialist check the point estimate and endpoint conditioning. Separate fixed weights from fixed physical smearing length and treat the exact rate as conditional. |
+| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79), [N81](#n81) | The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives a positive recovery theorem alongside the failure cases. | Check the angular estimates, endpoint conditioning and ordered differences with a specialist. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 
 ## Details
@@ -921,6 +922,19 @@ The strongest case comes first. None of these is ready yet.
 - **Weak point:** The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation.
 - **Paper:** A short companion to F02. Include the finite-size ceiling from the published white-noise model.
 - **The full record:** [R146](RESULTS.md#r146)
+
+<a id="n81"></a>
+### N81 · One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases.
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Causal-set researchers can choose a density-dependent smoothing rule with a convergence guarantee and separate a mean-square test from a typical measurement.
+- **Closest earlier work:** Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.1622) give smearing. Canli studies a single application, the action and the mean inverse. G13 treats point growth at fixed weights.
+- **What we add:** One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources.
+- **What we searched:** 27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed.
+- **Paper:** Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet.
+- **Who might want to know:** Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach.
+- **The full record:** [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
 
 ## What we left out, and why
 

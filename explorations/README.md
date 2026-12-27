@@ -4,7 +4,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
-| [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Next test](../DIRECTIONS.md#d49) |
+| [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Next test](../DIRECTIONS.md#d51) |
+| [finite-detectors](finite-detectors) | What a finite source and receiver measure on one random spacetime | Two propagation laws, working proofs. [Changing smearing](smearing-limit) |
 | [bell-settings](bell-settings) | How much information Bell settings must share and keep unpredictable | Working proof. [Next test](../DIRECTIONS.md#d50) |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |

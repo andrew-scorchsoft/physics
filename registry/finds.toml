@@ -949,12 +949,26 @@ why = "Short conditional consequence of the point-rate result on a separate bran
 
 [[write]]
 title = "Can a smooth detector recover a wave on one causal set?"
-finds = ["N78", "N79"]
-why = "The same finite apparatus distinguishes two mechanisms in the continuum limit. The proof allows cancellation between all pairs."
-needs = "Have a specialist check the point estimate and endpoint conditioning. Separate fixed weights from fixed physical smearing length and treat the exact rate as conditional."
+finds = ["N78", "N79", "N81"]
+why = "The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives a positive recovery theorem alongside the failure cases."
+needs = "Check the angular estimates, endpoint conditioning and ordered differences with a specialist. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional."
 
 [[write]]
 title = "How much randomness does a Bell test need?"
 finds = ["N80"]
 why = "The two complementary lower bounds quantify the setting cost between the F01 and F02 cases."
 needs = "Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions."
+
+[[find]]
+id = "N81"
+title = "One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases."
+size = "useful"
+results = ["R147", "R148", "R149"]
+use = "Causal-set researchers can choose a density-dependent smoothing rule with a convergence guarantee and separate a mean-square test from a typical measurement."
+closest = "Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.1622) give smearing. Canli studies a single application, the action and the mean inverse. G13 treats point growth at fixed weights."
+ours = "One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources."
+search = "full"
+searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed."
+paper = "worth writing"
+paper_note = "Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet."
+tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."

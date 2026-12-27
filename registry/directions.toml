@@ -742,7 +742,7 @@ closest = "Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson 
 searched = "27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web."
 notes = "explorations/finite-detectors"
 outcome = "R142 and R143. Even a fixed smooth apparatus can fail as density rises. R144 gives the fixed-density rate conditional on G13 v6."
-verdict = "Worth writing with the direct control. Keep changing smearing open in D49."
+verdict = "Worth writing with the direct control. D49 gives recovery and failure regimes for changing smearing."
 
 [[direction]]
 id = "D44"
@@ -798,7 +798,7 @@ searched = "27 December 2026. Holographic nucleation, work thermometry, shear an
 [[direction]]
 id = "D49"
 title = "Can changing the smearing recover a reliable wave?"
-status = "active"
+status = "done"
 importance = 3
 tractable = 3
 checkable = 4
@@ -810,10 +810,12 @@ why = "First priority from the detector and Bell review. Fixed coefficients fail
 first = "Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse."
 kill = "If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases."
 from = ["G13", "R142", "R145"]
-notes = "explorations/finite-detectors"
+notes = "explorations/smearing-limit"
 spark = "FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε."
 closest = "Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate."
-searched = "27 December 2026. See finite-detectors/CONTINUUM-PRIOR.md."
+searched = "27 December 2026. See smearing-limit/PRIOR.md, including its follow-up searches and access limits."
+outcome = "R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. The intermediate probability question moves to D51."
+verdict = "A positive continuum limit and a two-sided mean-square scale. Worth a paper with D43. D51 is the priority and D52 asks for a sharper constant."
 
 [[direction]]
 id = "D50"
@@ -834,3 +836,31 @@ notes = "explorations/bell-settings"
 spark = "BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction."
 closest = "Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings."
 searched = "27 December 2026. See bell-settings/PRIOR.md."
+
+[[direction]]
+id = "D51"
+title = "Can a typical detector still be right when the variance diverges?"
+status = "next"
+question = "For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?"
+why = "First priority after D49. A few very large readings can dominate a variance. The answer decides whether the mean-square threshold is too pessimistic for a detector on one spacetime."
+first = "At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events."
+kill = "A variance bound alone cannot decide this. A fractional-moment bound tending to zero would rule out typical escape at that power. A lower bound on the probability of fixed absolute error would rule out recovery."
+from = ["G13", "R147", "R148", "R149"]
+notes = "explorations/smearing-limit"
+spark = "LOWER uses averaged mixed differences. ESCAPE uses actual coefficients after revealing points, losing a factor ε⁴ in the four-edge estimate."
+closest = "Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights."
+searched = "27 December 2026. See smearing-limit/PRIOR.md on weak noise, lower bounds and probability."
+
+[[direction]]
+id = "D52"
+title = "Where is the centre of the mean-square transition?"
+status = "idea"
+question = "With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?"
+why = "Second priority after D49. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test."
+first = "Estimate the growth of the squared mixed differences at orders proportional to log T. Compare the estimate with alternating directions in LOWER and the exponential weight in PROOF, retaining the signs between visits and changes of counts."
+kill = "Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION."
+from = ["G13", "R147", "R148"]
+notes = "explorations/smearing-limit"
+spark = "TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T."
+closest = "G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows."
+searched = "27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit."

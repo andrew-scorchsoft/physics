@@ -16,6 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
+- [D51 · Can a typical detector still be right when the variance diverges?](#d51)
 
 ## All candidates
 
@@ -30,7 +31,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Active | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
-| 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Active | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
+| 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
@@ -66,6 +67,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
+| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Next | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Idea | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 
 ## How scoring works
 
@@ -248,17 +251,18 @@ If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the
 <a id="d49"></a>
 ### D49 · Can changing the smearing recover a reliable wave?
 
-**23 out of 35 · Active**
+**23 out of 35 · Done**
 
 For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows?
 
 - **Why it matters:** First priority from the detector and Bell review. Fixed coefficients fail on this apparatus, while direct links work. Changing the coefficients with density is the main escape still to test.
 - **First step:** Fix the G13 six-layer family and normalisation. With point spacing ℓ and nonlocality length ℓ_k, test ε = (ℓ/ℓ_k)^4 as both lengths shrink. Bound the bias of the mean and the probability of absolute error separately on the FIXED pulse.
 - **What would kill it:** If the mean alone fails on the proposed path, reject that path before analysing noise. A sharp existing single-sprinkling convergence theorem would settle the covered cases.
+- **How it ended:** R147 to R149. Yes for the G13 example. In fixed window units h = ℓ^α gives mean-square recovery for 0 < α ≤ 2/3 and divergent variance for 2/3 < α ≤ 1. Typical readings escape for 79/80 ≤ α ≤ 1. The intermediate probability question moves to D51.
 - **Grows from:** [G13](PAPERS.md#g13), [R142](RESULTS.md#r142), [R145](RESULTS.md#r145)
 - **What we saw:** FIXED uses one weight sequence at every density. The constants in the point estimate are not uniform in ε.
-- **Closest published work:** Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate. Searched: 27 December 2026. See finite-detectors/CONTINUUM-PRIOR.md.
-- **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+- **Closest published work:** Benincasa and Dowker (1001.2725, p. 3) vary density for a prescribed field. Aslanbeigi et al. (1403.1622, Appendix D) give the smearing rule. Neither is this sampled inverse estimate. Searched: 27 December 2026. See smearing-limit/PRIOR.md, including its follow-up searches and access limits.
+- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
 
 <a id="d02"></a>
 ### D02 · Repair the 'heaviest is most compact' rule
@@ -779,6 +783,36 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 - **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
 - **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
 - **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+
+<a id="d51"></a>
+### D51 · Can a typical detector still be right when the variance diverges?
+
+**Not scored yet · Next**
+
+For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?
+
+- **Why it matters:** First priority after D49. A few very large readings can dominate a variance. The answer decides whether the mean-square threshold is too pessimistic for a detector on one spacetime.
+- **First step:** At ε = ℓ compare the typical size and the second moment of a block of order log(D/h) inserted points. Seek either a probability bound for a large mixed coefficient after conditioning, or a fractional-moment estimate for the error on the complement of rare events.
+- **What would kill it:** A variance bound alone cannot decide this. A fractional-moment bound tending to zero would rule out typical escape at that power. A lower bound on the probability of fixed absolute error would rule out recovery.
+- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
+- **What we saw:** LOWER uses averaged mixed differences. ESCAPE uses actual coefficients after revealing points, losing a factor ε⁴ in the four-edge estimate.
+- **Closest published work:** Kim and Yi (2009.09658) separate probability and variance thresholds in a different stochastic equation. G13 treats fixed weights. Searched: 27 December 2026. See smearing-limit/PRIOR.md on weak noise, lower bounds and probability.
+- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+
+<a id="d52"></a>
+### D52 · Where is the centre of the mean-square transition?
+
+**Not scored yet · Idea**
+
+With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
+
+- **Why it matters:** Second priority after D49. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
+- **First step:** Estimate the growth of the squared mixed differences at orders proportional to log T. Compare the estimate with alternating directions in LOWER and the exponential weight in PROOF, retaining the signs between visits and changes of counts.
+- **What would kill it:** Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION.
+- **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148)
+- **What we saw:** TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T.
+- **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
+- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
 
 ## Add a direction
 

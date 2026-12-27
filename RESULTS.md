@@ -143,6 +143,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R144](#r144) | Assuming the signed point-rate limit in Gravity 13 v6, the log of one plus the absolute fixed-density detector reading divided by the square root of distance approaches the point rate times the square root of twice the largest positive sampled retarded gap, with zero for no gap. | 🔗 Conditional | 👀 Read only | [notes](explorations/finite-detectors/RATE.md) |
 | [R145](#r145) | For the direct massless link kernel between two fixed spacetime volumes with nonzero far-field signal, the distance-scaled reading recovers the continuum limit in probability exactly when density to the power 3/2 divided by distance diverges in fixed units. At finite positive limiting scale the link count tends to a Poisson law and bounded continuous signed marks give a compound Poisson sum. | ✅ Proved | 👀 Read only | [notes](explorations/finite-detectors/DIRECT.md) |
 | [R146](#r146) | With finite settings and outcomes, a Bell test with statistical strength E on a state of entanglement of formation S needs at least 2E minus S bits of mutual information between settings. Each setting must also retain at least log₂((2^S−1)/(2^(S−E)−1)) bits of conditional entropy given the other, for S positive. | ✅ Proved | 👀 Read only | [notes](explorations/bell-settings/BOUNDS.md) |
+| [R147](#r147) | The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3). | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/PROOF.md) |
+| [R148](#r148) | For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/LOWER.md) |
+| [R149](#r149) | With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave. | ✅ Proved | 👀 Read only | [notes](explorations/smearing-limit/ESCAPE.md) |
 
 ## Details
 
@@ -1339,3 +1342,36 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The state is independent of the settings, measurements are local and all trials count. The bounds are necessary and need not be sharp. The synthetic tests do not compute entanglement of formation.
 - **Used in:** [D50](DIRECTIONS.md#d50)
 - **Source:** [notes](explorations/bell-settings/BOUNDS.md)
+
+<a id="r147"></a>
+### R147 · ✅ Proved
+
+**The G13 six-layer sampled inverse with the stated exact rational coefficients recovers the retarded wave in mean square on fixed smooth windows in flat 3+1 dimensions. With spacing ℓ, smearing h tending to zero and fixed duration D it suffices that Dℓ²/h³ ≤ c log(D/h) for a sufficiently small positive c. This includes h = (Dℓ²)^(1/3).**
+
+- **Why:** MEAN certifies the mean and its tail. PROOF sums the Poisson differences over all orders, with a signed angular integral inside the inverse and an overlap bound at the detector. KERNEL gives simultaneous convergence for bounded smooth test classes and an almost sure version on geometric sequences.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only AI readers checked the analytic estimates. The interval certificate and the finite contact tests are rerunnable. This is weak convergence on smooth probes, with no estimate of practical onset or pointwise recovery.
+- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52)
+- **Source:** [notes](explorations/smearing-limit/PROOF.md)
+
+<a id="r148"></a>
+### R148 · ✅ Proved
+
+**For the two D43 pulses the variance diverges if x = Dℓ²/h³ ≥ C log(D/h) eventually for sufficiently large C. At fixed h the transition between any two positive fixed variance levels has width of order one in x. For pure powers of ℓ in window units the mean-square boundary is exactly 2/3.**
+
+- **Why:** Use about log(D/h) inserted points with alternating directions. Placing the first and last near time faces controls paths that bypass either one. The signed contribution survives all subdivisions. TRANSITION uses log convexity of the exact variance series and R147 to control the width.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No leading constant for the transition location. A divergent second moment can be carried by rare samples. AI review only.
+- **Used in:** [D51](DIRECTIONS.md#d51), [D52](DIRECTIONS.md#d52)
+- **Source:** [notes](explorations/smearing-limit/LOWER.md)
+
+<a id="r149"></a>
+### R149 · ✅ Proved
+
+**With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave.**
+
+- **Why:** Track the loss of ε⁴ in the G13 v4 four-edge argument, then use a sequence of alternating bends directly between two extreme sampled endpoints. The full mixed coefficient forces both endpoints despite summing over both windows.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only a sufficient range for typical escape. For h = ℓ^α the interval 2/3 < α < 79/80 remains open in probability. The construction is asymptotic and depends on G13 Appendix F. AI review only.
+- **Used in:** [D51](DIRECTIONS.md#d51)
+- **Source:** [notes](explorations/smearing-limit/ESCAPE.md)
