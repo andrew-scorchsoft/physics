@@ -4,17 +4,17 @@
 
 [Read the paper](quiet-vacuum-or-relativistic-average.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/joining-up/README.md) · [Search for earlier work](../../../explorations/joining-up/paper/SEARCH.md)
 
-If gravity isn't quantum, it has to jostle matter at random. If that jostling looks the same to every observer, it makes particles out of empty space without limit. The tempting repair is to give only the *jostling* a preferred state of rest, and keep gravity's *average* pull just as Einstein has it.
+If gravity isn't quantum but still acts linearly on quantum states, it has to jostle matter at random. If that jostling looks the same to every observer, and has no memory, it makes particles out of empty space without limit. The tempting repair is to give only the *jostling* a preferred state of rest, and keep gravity's *average* pull just as Einstein has it.
 
 **We show that this repair isn't enough, for two wide kinds of theory.** The least jostling is fixed by the average effect. So if the average looks the same to every observer, the least jostling does too. (For Theorem 1 the "average effect" is a response to matter in superposition with nothing. An agent that first checks whether anything is there escapes it.)
 
 | | Gravity... | What must look the same to every observer | Then |
 | --- | --- | --- | --- |
-| Theorem 1 | can't entangle, at any strength | its response to a superposition of matter and empty space, and the extra heat | the particles made in a run of length T number at least of order T³ |
+| Theorem 1 | can't entangle, at any strength | its response to a superposition of matter and empty space (not zero), and the extra heat | the particles made per unit volume in a run of length T number at least of order T³ |
 | Theorem 2 | can't entangle, is weak, and never gives two kinds of matter one joint kick | pull and drag | the rate can't be both finite and first order |
 | Theorem 3 | is a classical field with otherwise independent noise | pull (not pure friction) | light is made at an infinite rate |
 
-The paper also lists the ways out, with an example of each that we know. One meets data. If the pull is only *late*, on a cosmic clock, the delay that keeps space dark is millions of times longer than the double pulsar allows. That holds if Einstein's pull on light holds down to 40 micrometres. The filters we know that survive are finely tuned, or act through a medium whose sound is slower than light.
+The paper also lists the ways out, with an example of each that we know. One meets data. If the pull is only *late*, on a cosmic clock, and never stronger than Einstein's, the delay that keeps space dark is millions of times longer than the double pulsar allows. That holds if Einstein's pull on light holds down to 40 micrometres. The filters we know that survive are finely tuned, or act through a medium whose sound is slower than light.
 
 ## What isn't ours
 
