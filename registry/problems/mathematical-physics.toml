@@ -547,14 +547,15 @@ cites = 0
 settled_by = "A proof of uniqueness for every rank, or a second solution found at some higher rank."
 also = []
 state = "partly"
-state_note = "Proved by us for every gauge group near the high-temperature limit, checked only by AI. The limit needed depends on the group's size. We found no earlier proof."
-looked = "2026-12-26"
+state_note = "R107 and R131 give one physical orbit at each fixed rank in the interior Cardy limit. The chiral arguments must stay away from the chamber walls. Only AI readers have checked the proofs."
+looked = "2026-12-27"
 context = "so that uniqueness holds among those that could"
 latest = ["2612.35637", "2612.11902"]
 scores = [1.5, 3.5, 5, 1, 4.5, 4.5, 3]
 scorers = 2
 score_note = "First calculation: homotopy search for a second solution at higher rank. Technical support for one counting method."
-outcome = "Answered by us (R107). There is exactly one relevant solution near the origin for every group, once you're close enough to the limit. Whether it dominates the count is still open. [Full account](../../dominoes/k02/PROOFS.md)"
+outcome = "All logarithm branches near the origin reduce to one regular affine orbit. See the [group argument](../../dominoes/k02/PROOFS.md) and an [independent proof including a uniform version](../../bethe-cardy/origin.md)."
+verdict = "Proved in the stated limit. There is no global uniqueness claim."
 
 [[problem]]
 id = "Q0243"
@@ -569,8 +570,8 @@ cites = 0
 settled_by = "A proof that the inverse of the matrix stays below a fixed bound at every size, or a size at which it does not."
 also = []
 state = "partly"
-state_note = "We proved when the bound holds, checked only by AI: at large size, everywhere except a fixed set of isolated points, which is empty for the theory the source tested."
-looked = "2026-12-26"
+state_note = "R108 gives a test for the specified mixed matter, with possible exceptions. R132 verifies the uniform large-rank bound in both source examples and R133 gives a criterion for oriented unitary quivers."
+looked = "2026-12-27"
 context = "That a solution of the BAEs lies next to the basic one is proved for"
 latest = ["2612.35637", "2612.11902"]
 flag = "Source is only days or weeks old"
@@ -578,7 +579,8 @@ scores = [1, 3, 5, 1, 5, 4, 2]
 scorers = 1
 score_note = "First calculation: matrix inverse norm at large sizes, then bound its symbol. A technical gap that affects no conclusion."
 race = true
-outcome = "Answered by us (R108). The bound holds at large size outside a fixed set of isolated points. That set is empty for the theory the source tested, but one theory in its class has such points. [Full account](../../dominoes/k02/PROOFS.md)"
+outcome = "Small matrices control the inverse. The example in R108 exhibits failure at exceptional points for other matter. See the [general test](../../dominoes/k02/PROOFS.md), [example proofs](../../bethe-cardy/inverse.md) and [unitary quivers](../../bethe-cardy/quivers.md)."
+verdict = "Proved for sufficiently large rank in the examples. No bound uniform up to a chemical-potential wall."
 
 [[problem]]
 id = "Q0244"
@@ -593,14 +595,15 @@ cites = 0
 settled_by = "A proof that the terms growing like N log N cancel for general gauge theories of this type, or a theory where they do not."
 also = []
 state = "partly"
-state_note = "2007.12604 already showed the cancellation for chains of equal SU(N) groups. We proved it for the other groups in the source's class, checked only by AI."
-looked = "2026-12-26"
+state_note = "R109 and R134 give a bounded remainder on the displaced orbit under the inverse condition. The cancellation for chains of equal SU(N) groups was already known from 2007.12604."
+looked = "2026-12-27"
 context = "in general for the part that comes from the matter"
 latest = ["2612.35637", "2608.18209", "2007.12604"]
 scores = [2, 3, 5, 1, 4, 5, 4]
 scorers = 1
 score_note = "First calculation: check cancellation of the dangerous terms numerically for each gauge group family, then prove by asymptotics."
-outcome = "Answered by us (R109). No term grows like N log N or N, and what's left has an exact formula. It needs small coupling, or large N wherever R108's bound holds. [Full account](../../dominoes/k02/PROOFS.md)"
+outcome = "The [general argument](../../dominoes/k02/PROOFS.md) controls the large terms at small angular parameter or where the large-rank inverse stays bounded. R135 and [Gravity 18](../../../papers/gravity/gravity-18/) give the common B, C and D limit with exponentially small errors in rank. [Independent calculations](../../bethe-cardy/README.md)"
+verdict = "Conditional for general matter. Proved for the two examples on one orbit. Dominance remains open."
 
 [[problem]]
 id = "Q0246"

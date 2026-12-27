@@ -35,6 +35,7 @@ flowchart TD
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
     G16["G16<br/>All wavelengths"]
+    G18["G18<br/>Finite Bethe correction"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -138,6 +139,14 @@ Red outline: failed. Dashed outline: superseded.
 | [R124](RESULTS.md#r124) Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | None | [D40](DIRECTIONS.md#d40) |
 | [R110](RESULTS.md#r110) Squeezed gravitational waves can't make a quantum superposition sharper over a closed loop in the model of 2309.07236. The total blur has the same sign at every angle and strength. | [C21](CLAIMS.md#c21) | None |
 | [R125](RESULTS.md#r125) The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | None | [D37](DIRECTIONS.md#d37) |
+| [R135](RESULTS.md#r135) For the B, C and D series in K02, the finite correction on the displaced orbit tends to the same explicit series on each fixed sheet, with error exponentially small in rank at fixed interior parameters. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
+| [R136](RESULTS.md#r136) Using (3.15) at ε = 1 on the positive sheet, the real part of the correction in (3.12) is about −1.05210549 for B at rank four and −1.21784531 for D at rank four. The difference is visible before taking the large-rank limit. | [C22](CLAIMS.md#c22) | [D47](DIRECTIONS.md#d47) |
+| [R126](RESULTS.md#r126) Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | None | [D41](DIRECTIONS.md#d41) |
+| [R127](RESULTS.md#r127) For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | None | [D41](DIRECTIONS.md#d41) |
+| [R140](RESULTS.md#r140) Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | None | [D48](DIRECTIONS.md#d48) |
+| [R150](RESULTS.md#r150) At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively. | None | [D48](DIRECTIONS.md#d48), [D55](DIRECTIONS.md#d55) |
+| [R155](RESULTS.md#r155) For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | None | [D56](DIRECTIONS.md#d56) |
+| [R156](RESULTS.md#r156) Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | None | [D56](DIRECTIONS.md#d56) |
 
 ## The thread running through it
 

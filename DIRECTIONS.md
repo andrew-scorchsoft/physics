@@ -40,7 +40,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
-| Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
+| Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -49,7 +49,12 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
+| Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
+| Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
+| Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 
 ## How scoring works
 
@@ -516,17 +521,17 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
 <a id="d31"></a>
-### D31 · Does noise slowly break up every bound state on a random spacetime?
+### D31 · Does noise break up a bound state on a typical random spacetime?
 
 **Not scored yet · Idea**
 
-If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?
+If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average?
 
 - **Why it matters:** Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see.
 - **First step:** Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities.
-- **What would kill it:** One well that binds where the mean square stays bounded, in a proof or in long runs.
+- **What would kill it:** One well that binds where the mean square stays bounded, or where the median over webs stops rising while the mean square grows, in a proof or in long runs.
 - **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
-- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
+- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density. A later check of 6,000 webs (explorations/named-problems/final-checks/numerics/well_quantiles.out) found that rare webs drive this: by t = 228 the median had only gone from 0.087 to 0.124, and 1% of the webs supplied 64% of the mean.
 - **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
@@ -633,7 +638,7 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **Why it matters:** A model with a good mean and growing variance could still work for most observers if a few exceptional samples carried all the noise.
 - **First step:** Audit the law after adding points and the independence after conditioning. Try to bound the probability in any fixed interval.
 - **What would kill it:** A nonzero smeared kernel leaving positive probability in a fixed bounded range along an unbounded sequence of times, or a failure of the conditioning argument.
-- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open.
+- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. R126 later gave a positive exponential lower bound.
 - **Grows from:** [R100](RESULTS.md#r100), [G13](PAPERS.md#g13)
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
@@ -658,17 +663,96 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
 
 - **Why it matters:** This separates growth on the exponential scale of the variance from slower amplification in most samples.
 - **First step:** Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing.
 - **What would kill it:** An admissible nonzero weight with log magnitude divided by T tending to zero in probability.
+- **How it ended:** Yes, in the precise lower-bound sense asked here. R126 gives a uniform bound O(T^−1/8) on interval probabilities at an exponential scale. R127 obtains a deterministic limiting log rate for bounded nonnegative weights.
 - **Grows from:** [R124](RESULTS.md#r124), [G13](PAPERS.md#g13)
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d41"></a>
+### D41 · Does the signed point response have a deterministic limiting log rate?
+
+**Not scored yet · Done**
+
+Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?
+
+- **Why it matters:** A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth.
+- **First step:** Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel.
+- **What would kill it:** Two subsequences with separated typical log rates at the same density and weight.
+- **How it ended:** Yes. Theorem 13 in G13 version 6 gives a deterministic, strictly positive and finite rate in probability. R140 also gives a formula and upper bounds. R141 checks which quantity Kaneko measured.
+- **Grows from:** [R126](RESULTS.md#r126), [R127](RESULTS.md#r127), [G13](PAPERS.md#g13)
+- **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
+- **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d47"></a>
+### D47 · Do the B and C contributions agree exactly at finite rank?
+
+**Not scored yet · Idea**
+
+For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch?
+
+- **Why it matters:** This would distinguish a duality acting on one individual contribution from one requiring a sum over many solutions.
+- **First step:** Compare the rank-three and rank-four series expansions through the first terms that depend on grid length, following the branch from small angular potential.
+- **What would kill it:** A verified nonzero coefficient in their difference, or a pole on one side with no counterpart on the other.
+- **Grows from:** [G18](PAPERS.md#g18), [R135](RESULTS.md#r135), [R136](RESULTS.md#r136), [C22](CLAIMS.md#c22)
+- **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
+- **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
+- **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="d48"></a>
+### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
+
+**Not scored yet · Next**
+
+For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?
+
+- **Why it matters:** A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions.
+- **First step:** Keep the phase and sign of the first skipped-mark kernel in Appendix I and combine it with the term visiting that mark. For the lower bound quantify the errors in (H9).
+- **What would kill it:** A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach.
+- **How it ended:** Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03.
+- **Grows from:** [R140](RESULTS.md#r140), [R150](RESULTS.md#r150), [G13](PAPERS.md#g13)
+- **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
+- **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d55"></a>
+### D55 · What is the leading weak-noise point rate with signed count weights?
+
+**Not scored yet · Done**
+
+Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?
+
+- **Why it matters:** A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations.
+- **First step:** Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits.
+- **What would kill it:** A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison.
+- **How it ended:** Yes for both exact lists in Section 5. R155 and R156 identify s*/2 for the typical rate as well as both RMS exponents. G13 Theorem 15 gives certified intervals.
+- **Grows from:** [G13](PAPERS.md#g13), [R150](RESULTS.md#r150)
+- **What we saw:** The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit.
+- **Closest published work:** See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a. Searched: See the G13 and D51 searches on weak noise, count corrections and retarded point responses.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d56"></a>
+### D56 · Does the root mean square have a limiting rate at fixed weak noise?
+
+**Not scored yet · Idea**
+
+For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε?
+
+- **Why it matters:** R155 controls only the leading term of both. Existence at fixed noise would allow a sharp comparison with the typical rate in R140.
+- **First step:** Pair the ordered expansions and split at their first common visited mark. Try to bound the signed remainder with no common visit using D51's expansion in blocks of one or two changed edges. Check whether the resulting renewal kernel has a unique leading singularity.
+- **What would kill it:** The remainder needs an integrable bound after damping, uniformly in the order. If that works, test for other singularities at the same real part. A pair of distinct subsequential log rates would refute the claim.
+- **Grows from:** [G13](PAPERS.md#g13), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
+- **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
+- **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
 
 ## Add a direction
 
