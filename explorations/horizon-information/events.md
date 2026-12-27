@@ -4,7 +4,7 @@
 
 Imagine receiving the area of every round section of a growing event horizon. Someone has even marked equal steps of an affine parameter along its light rays, so an arbitrary change of clock cannot disguise the growth. Could you tell a black hole gaining mass from the limit of what an observer can ever see in an expanding universe?
 
-**Sometimes the two records agree exactly.** Below a sharp radius, even the stress tensor restricted to the horizon agrees in the example below. Sending light in the other future null direction separates the two cases immediately. Near the limiting radius there is a cost to matching the record. A black hole that has copied a fixed stretch of cosmic history needs an increasingly intense future burst of accretion.
+**Sometimes the two records agree exactly.** Below a sharp radius, even the pullback of the matter stress tensor to the horizon agrees in the example below. Sending light in the other future null direction separates the two cases immediately. Near the limiting radius there is a cost to matching the record. A black hole that has copied a fixed stretch of cosmic history needs an increasingly intense future burst of accretion.
 
 This is a test for proposed reconstructions of spacetime from horizon data. It does not put a universe inside a black hole. We compare two solutions of Einstein's equations. Their sources differ. We have no microscopic model of information storage and make no claim of priority. No specialist has checked these arguments.
 
@@ -109,7 +109,7 @@ $$
 
 To see this choose $C/J\to0^+$, $\eta=\sqrt{\Delta/R_N}$, and a target deceleration $D=(1+\eta)p^2/(2\Delta)$. A constant $-R''=D$ for time $p/D$ would consume radius $p^2/(2D)=\Delta/(1+\eta)$. We can smooth both ends within the remaining margin.
 
-In detail, use a transition width $w=\eta^2 p/D$. Over the first $w$ blend the cosmic deceleration smoothly into $D$ with a flat-ended monotone step. Hold $D$ for a time $l$, then blend it into zero over another $w$. The cosmic deceleration stays bounded near the crossing. For small $\Delta$ both transitions lie in $[0,D]$. Choose $l$ so the integral of the deceleration is exactly $p$. This gives $p/D-2w\le l\le p/D$. The remaining slope stays nonnegative, is at most $p$ during the first transition, and thereafter lies below a line of slope $-D$ starting at $p$ at time $w$ until the final transition. The total growth is at most $p^2/(2D)+2pw<\Delta$ for sufficiently small $\eta$. Thus the smoothed continuation qualifies. During it $S=J+C+O(p/D)$ and $R\ge R_b$, so $F_{\rm peak}\le (J+C+O(p/D))^2 D/(4R_b)$. Dividing by $L_b$ proves the limit. There is no assertion of exact optimality at fixed $b$.
+In detail, use a transition width $w=\eta^2 p/D$. Over the first $w$ blend the cosmic deceleration smoothly into $D$ with a flat-ended monotone step. Hold $D$ for a time $l$, then blend it into zero over another $w$. The cosmic deceleration stays bounded near the crossing. For small $\Delta$ both transitions lie in $[0,D]$. Choose $l$ so the integral of the deceleration is exactly $p$. This gives $p/D-2w\le l\le p/D$. The remaining slope stays nonnegative, is at most $p$ during the first transition, and thereafter lies below a line of slope $-D$ starting at $p$ at time $w$ until the final transition. The total growth is at most $p^2/(2D)+2pw<\Delta$ for sufficiently small $\eta$. Thus the smoothed continuation qualifies. During it $S=J+C+O(p/D)$ and $R\ge R_b$, so $F_{\rm peak}\le (J+C+O(p/D))^2 D/(4R_b)$. Dividing by $L_b$ proves the limit. The [finite-radius calculation](events_optimum.md) gives the exact infimum at fixed $b$.
 
 The divergence concerns **future** accretion for an increasingly long matched record. It does not require an infinite total mass or a flash on the observed interval. Allowing the starting cut to move with the ending cut can shrink $J$ and removes the stated inference.
 
@@ -141,4 +141,4 @@ Run [events_check.py](events_check.py) with Python. It checks the symbolic ident
 
 ## What remains open
 
-At a given subcritical ending radius, what is the smallest possible peak mass rate with the whole measured record fixed? Can angular shear or additional matter stresses evade the divergence under a comparable geometric flux constraint? These are questions about the inverse problem in classical gravity. Neither result predicts a new signal in telescope data.
+How much does a limit on the rate of change of the influx increase the infimum? Can angular shear or additional matter stresses evade the divergence under a comparable geometric flux constraint? These are questions about the inverse problem in classical gravity. Neither result predicts a new signal in telescope data.

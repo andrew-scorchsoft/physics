@@ -1,6 +1,6 @@
 # How unevenly can a round marginal surface grow?
 
-**D60 · Written proof for one first variation. No separate check yet.** A numerical relativist tracking a black hole can compute the change in area across a marginal surface. Can they use a patch of fast growth to locate the incoming matter?
+**D60 · Written proof for one first variation. A second AI reader checked the proof.** A numerical relativist tracking a black hole can compute the change in area across a marginal surface. Can they use a patch of fast growth to locate the incoming matter?
 
 Even perfectly uniform infall can give uneven growth if neighbouring surfaces advance by different amounts of time at different angles. In the round model below, the local growth rate has a lower bound of **about 41.18% of the mean**. If the dipole and quadrupole of the rate vanish, the bound rises to **about 84.22%**. Both constants are sharp as infima. These are ratios of local fractional area rates at a common starting sphere. Neither constant is an information density.
 
@@ -29,7 +29,7 @@ For instance, $B=1+a\cos\theta$ with $|a|<1$ gives $C=2\dot M(1+a\cos\theta/3)$.
 
 **Local existence.** Prescribe graphs $v=v_0+\lambda B(\Omega)$ and $r=R+w(\lambda,\Omega)$. The outgoing expansion is a smooth map of $\lambda,w$ near the initial graph from $\mathbb R\times C^{2,\alpha}$ to $C^{0,\alpha}$ for $0<\alpha<1$ and smooth $B$. Its derivative in $w$ is $R^{-2}(1-\Delta)$, invertible by elliptic theory on the sphere. The implicit function theorem gives a local family with $w(0)=0$, $\partial_\lambda w(0)=C$. The positive kernel below gives $C>0$, so $X^2=2BC>0$ there. These leaves form a locally spacelike tube. To extend their labels to local spacelike time slices, prescribe a time covector on the tube with value one on the parameter velocity and zero on the two leaf directions. Its component along the timelike normal to the tube is free. Choose this large enough to make the covector timelike, and extend the time function linearly in proper normal distance in a small collar. This construction imposes no global slicing or outermost condition.
 
-For a weak disturbance of Schwarzschild the same operator appears at leading nonzero order when the normal frame approaches the one above. In that approximation $F=B R^2(\|\sigma_\ell\|^2+8\pi T_{\ell\ell})$ to that order. Shear enters quadratically. This follows by expanding the same variation equation about $C=0$. Positivity requires nonnegative effective flux. Angularly varying geometry, normal connection and mixed stress generally change the operator. In Vaidya the angular variation in $F$ comes entirely from $B$.
+For a weak disturbance of Schwarzschild the same operator appears at leading nonzero order when the normal frame approaches the one above. In that approximation $F=B R^2(\|\sigma_\ell\|^2+8\pi T_{\ell\ell})$ to that order. Shear enters quadratically. This follows by expanding the same variation equation about $C=0$. The bounds below assume nonnegative effective flux with positive mean. Positive growth alone does not imply nonnegative flux. For example a signed source $1+2\cos\theta$ gives a positive response $1+(2/3)\cos\theta$. Angularly varying geometry, normal connection and mixed stress generally change the operator. In Vaidya the angular variation in $F$ comes entirely from $B$.
 
 ## Sharp lower bounds
 
