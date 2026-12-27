@@ -1,69 +1,60 @@
-# If it can't entangle, and its effect looks the same to everyone, the vacuum glows without limit
+# If it can't entangle, and its effect looks the same to everyone, there's no limit to what empty space makes
 
-**27 December 2026. AI work, not yet refereed. No specialist has checked it.** The full proof is in [PROOF.md](PROOF.md).
+**27 December 2026. AI work. No specialist has checked it.** [One AI referee](REFEREE.md) passed the core and found two headlines false as worded. This version repairs them. Proof: [PROOF.md](PROOF.md).
 
 ## The answer
 
-*Two kinds of matter interact through any agent that's linear in the quantum state, in flat space, for a time T. Species 1 starts empty. Suppose that*
+> **Theorem (PROVED).** Species 1 is a free field in d space dimensions, massive, or massless with d >= 2. It starts in its vacuum. L_T takes the starting state of species 2 to the state of species 1 after a time T. Suppose that
+>
+> 1. L_T is linear, a legal quantum map, and can't entangle species 1 with a qubit that starts entangled with species 2
+> 2. it's unchanged by shifts in space, and so is species 2's vacuum
+> 3. for one state of species 2 and one or two packets of species 1 with bounded momenta, the response is at least r > 0 and the extra heat at most d, at every boost and turn that fits in the run.
+>
+> Then the particles of species 1 made from empty space, per unit volume, number at least **C(T² - t₀²)^{d/2}**, with C > 0. For d >= 2 the number per unit time has no limit as T grows. *The count includes particles made by switching the interaction on and off.*
 
-1. *the agent can't entangle species 1 with "species 2 plus one qubit"*
-2. *it's unchanged by shifts in space*
-3. *what species 2's starting state **changes** in species 1's particles looks the same to every inertial observer, for every packet that has time to respond, and isn't zero. For pairs of bosons that includes the extra heat.*
+That's T³ in three dimensions. Assumption 3 needn't mention heat for fermion pairs or single bosons.
 
-*Then the particles of species 1 made from empty space, per unit volume, number at least a constant times T³ (T² in two space dimensions, T in one).*
+> **Proposition (PROVED).** For bosons, suppose that a one-point response isn't zero, and is the same at every boost and turn that fits and every time in half of the run. Let species 2's state have a bounded density in energy and momentum. Then each mode of energy E holds at least a constant times T/E particles. So **no finite steady rate is possible in any dimension.** Switching can't fake this.
 
-*If each mode also fills steadily, with switching on and off adding little, **the steady rate is infinite in every dimension.***
-
-**PROVED**, given those assumptions. Nothing is assumed about the noise, the kicks, the strength or the mass. The noise can have a rest frame.
+The vacuum's own noise can have a rest frame, and nothing is assumed about the kicks or the strength.
 
 ## Why it's true
 
-- If the agent can't entangle, every response of species 1 costs particles in empty space: **response² <= n₁(1 + n₂ + extra heat)**. n₁ and n₂ count the particles made from the vacuum in two packets. *This inequality is KNOWN: it's a case of [Verch and Werner's](https://arxiv.org/abs/quant-ph/0403089).*
-- If the response is the same at every speed, so is the price, and there's no end to the speeds.
+- If the law can't entangle, a response costs particles in empty space: **response² <= n₁(1 + n₂ + extra heat)**. n₁ and n₂ count what the vacuum makes in two packets. *This is KNOWN: a case of [Verch and Werner's](https://arxiv.org/abs/quant-ph/0403089) condition.*
+- The same response at every speed means the same price, and there's no end to the speeds.
 
-## Numbers
+## What was wrong
 
-| Case | Result |
-| --- | --- |
-| Known only up to boost Γ, one-point response r, three dimensions | At least r² (Γ² - 1)^{3/2}/(6 pi² <E^{-3}>) particles per unit volume |
-| How badly relativity must fail | The sum over boosts of **response²/(1 + extra heat)** must be finite. In three dimensions it must fall faster than 1/boost² |
-
-## What we corrected
-
-- **"Local and not zero" isn't enough for a steady glow.** The response has to reach real particles. If species 2 has a single, different mass, the steady glow is zero.
-- **T³ on its own doesn't prove a steady glow.** In that same example, switching on and off gives T³ too. So "no steady, finite rate" on the joint-kicks page needs one more assumption.
-- **Mass isn't needed.** This count covers massless particles in two or more dimensions.
-- **The blind solver's extra assumption (H5) can go here.** Their stronger bound on each mode still needs it, for boson pairs.
+- **"The steady rate is infinite in every dimension" was FALSE as worded.** Modes can fill up and stop. If the bosons leak away, the number per unit time stays at 0.026 in one dimension, with all three assumptions true.
+- **T³ doesn't prove a steady glow.** Switching alone can make it.
+- **For pairs, a steady rate isn't proved.** Even if the pair response holds throughout the run, a model of separate modes fills only as the square root of T. *Unrefereed.*
 
 ## What sits just outside
 
-- **Dark:** an ordinary quantum force (it entangles), swapping the two species (it needs the helper to be caught), pushing by the average (not linear).
-- **Finite:** drag with a rest frame (the response isn't the same for everyone), and rare, violent flashes (for bosons, the extra heat isn't).
-
-Species 2's drag is included, because the response runs from its *starting* state to the end.
+- **Dark:** an ordinary quantum force (it entangles), swapping the species (only the helper qubit catches it), pushing by the average (not linear).
+- **Finite:** drag with a rest frame, and rare, violent flashes, whose extra heat grows with speed.
 
 ## It isn't the known "nothing or infinitely much"
 
-That argument assumes the glow itself looks the same to everyone, and allows "nothing". Ours lets the glow have any frame, the response rules out "nothing", and it needs "can't entangle". They share the endless range of boosts, known since 1990.
+That argument, known since at least 1999, assumes that the glow itself looks the same to everyone, and allows "nothing". Ours lets the glow have any frame, and the response rules out "nothing".
 
 ## What it says about gravity
 
-If gravity is linear, unchanged by shifts, can't entangle and reaches real pairs, then either its exact effect on empty space has a rest frame, in the response or the heat, or the vacuum glows without limit. *It doesn't say which.* This is flat space with free outgoing particles. Orbits and lab tests don't probe this response.
+If gravity obeys the three assumptions, then in three dimensions the number made per unit time has no limit, switching included. To avoid that, a law that keeps 1 and 2 needs a rest frame in the response or in the extra heat, or no such response at all.
+
+**"Classical" doesn't mean "can't entangle".** A classical field that watches the *total* stress of two species can entangle them. Memoryless classical laws obey assumption 1 if the species share no loss of coherence, have no direct link and start uncorrelated with the field. If a law breaks assumption 1, this theorem says nothing about it. This is flat space with free outgoing particles.
 
 ## Who could use it
 
-People who build relativistic models of classical gravity or collapse. **It doesn't meet the project's bar.** We found no earlier example of joining the two known pieces this way, after [a full search](../paper/SEARCH.md) of the older wording and only eight narrow arXiv searches of this one.
+People who build relativistic models of classical gravity. **It doesn't meet the project's bar.** We found no earlier example of joining the known pieces this way, after [a full search](../paper/SEARCH.md) of the older wording and only eight arXiv searches of this one.
 
 ## Weakest steps
 
-1. Assumption 3 is about the exact response, at every speed. We can't derive it from "the pull is Einstein's".
-2. Going from a run to a steady rate assumes steady filling.
-3. We have no example with ordinary interacting particles.
+1. Assumption 3 is about the exact response, at every speed. It doesn't follow from "the pull is Einstein's".
+2. We have no example with ordinary interacting particles.
 
 ## What it leaves open
 
-- Can a local, causal law with an exactly relativistic response hide in the heat alone, beyond first order?
-- For boson pairs in one space dimension, can the rate stay finite if modes don't fill steadily?
-- How much entangling must an agent do to keep the vacuum dark, for a given response?
+If a law runs the same way at all times, must boson pair modes fill in proportion to T?
 
-Failed ideas: [DEAD-ENDS.md](DEAD-ENDS.md). Scripts and output: `scripts/`.
+Failed ideas: [DEAD-ENDS.md](DEAD-ENDS.md).
