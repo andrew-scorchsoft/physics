@@ -1,0 +1,8 @@
+sigma = 0.0: pairs per length and time, formula 4.137e-05, field evolution 4.172e-05 +- 2.6e-07
+sigma = 0.4: pairs per length and time, formula 2.549e-05, field evolution 2.553e-05 +- 1.8e-07
+sigma = 0.8: pairs per length and time, formula 8.577e-06, field evolution 8.644e-06 +- 8.6e-08
+White noise, finer lattices (length 12, noise strength fixed): the rate has no limit
+   spacing 1.0000: 1+1 rate/D0 = 0.083  (grows as log^2 here, as W^4 in 3+1)
+   spacing 0.2500: 1+1 rate/D0 = 0.200  (grows as log^2 here, as W^4 in 3+1)
+   spacing 0.0625: 1+1 rate/D0 = 0.364  (grows as log^2 here, as W^4 in 3+1)
+   spacing 0.0156: 1+1 rate/D0 = 0.577  (grows as log^2 here, as W^4 in 3+1)
