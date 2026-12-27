@@ -2359,3 +2359,48 @@ checked = "read"
 claim = "For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside."
 why = "Away from the caps the observed displacement is smooth, limiting the gain from any measurement. Inside, angular harmonics restricted to the caps retain the finer estimation scale. A separate check reproduced the increment estimates and numerical limits."
 weak = "Fixed opposite caps, full polarisations and the matched model of R286. The case of reaching w exactly at each finite a is open. A momentum-space aperture is an idealisation."
+
+[[result]]
+id = "R259"
+exploration = "explorations/horizon-information/observers/settled.md"
+status = "proved"
+checked = "read"
+claim = "At each exact positive energy the long-pulse minimum fraction times d² in unit initial radius tends to 4π² or 16π² with return, at every delay with ds tending to infinity and at final marginal mass. A fixed positive derivative ceiling permits the same minima. A strict scaled quotient ceiling above the Dirichlet threshold forces the same asymptote even at switch-off."
+why = "Transfer the flux to a large fixed sphere. Subtract a slowly varying term in the energy identity. The remaining feedback has coefficient approaching one half uniformly in time."
+weak = "Spherical massless scalar and smooth G29 exterior. No per-waveform comparison or global settlement theorem."
+
+[[result]]
+id = "R260"
+exploration = "explorations/horizon-information/observers/budgetcheck.md"
+status = "proved"
+checked = "read"
+claim = "At fixed energy E and unscaled ceiling B on the squared derivative integral, ds approaching finite γ gives the minimum of 4∫u′² + γu(1)² + E u(1)⁴/(2B) at unit norm, with u(0)=0 and zero mean for return. Every optimal sequence after sign choice has the same rescaled exponential terminal deficit."
+why = "Separate the slow and terminal intervals. Apply the half-line trace inequality and tune smooth approximate deficits with slack. Complete the square against a Robin eigenproblem."
+weak = "G29 stopped inputs, unit radius. The waveform statement is asymptotic."
+
+[[result]]
+id = "R261"
+exploration = "explorations/horizon-information/observers/detproof.md"
+status = "proved"
+checked = "read"
+claim = "In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral."
+why = "Extend the collar estimates, follow a nonzero interval of outgoing labels, shoot for a fixed entry frame and bound the first moment. The rotation Jacobi field gives the velocity law."
+weak = "The background and timing vary. No convergence of the coefficient, finite-body estimate, singularity or nonspherical stability is established."
+
+[[result]]
+id = "R262"
+paper = "G31"
+status = "proved"
+checked = "read"
+claim = "Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable."
+why = "Vary the cap pair and interval volumes. A primitive of fixed sign gives the all-n result. Use conditional colouring at two scales."
+weak = "Regular four-dimensional slab, complete caps and marked sides. The sign of an integral does not fix every local sign. No finite-density calibration."
+
+[[result]]
+id = "R263"
+exploration = "explorations/horizon-information/observers/signed.md"
+status = "proved"
+checked = "read"
+claim = "For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained."
+why = "Minimise over log slopes segment by segment with a Pinney test function. The nodal multiplier gives the ground-state identity. Enlarge the collars and smooth while fixing all increments."
+weak = "Spherical geometry, smooth positive radius through both endpoints and all compactly supported tests. No quantum state or matter equation is supplied."

@@ -2150,3 +2150,73 @@ searched = "27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md for two sea
 paper = "maybe"
 paper_note = "With N136 as an information-recovery problem. Assess the phase reference, mode access and duration before proposing an experimental gravity paper."
 notes = "explorations/joining-up/d101"
+
+[[find]]
+id = "N144"
+title = "The fixed-load absorption coefficients survive to the limiting marginal mass."
+use = "Scattering analysts can remove the arbitrary deadline in a minimum-absorption problem."
+size = "useful"
+results = ["R259"]
+closest = "De Cesare and Oliveri §IV (2305.04970) predict the functional. Malec (gr-qc/9712022) treats backscatter. G29 stops at bounded delay."
+ours = "We found no earlier example of an exact-energy upper construction for the full nonlinear tail at this order in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/tailprior.md, tailproof.md and lastprior.md. Coverage is incomplete."
+paper = "G29"
+paper_note = "Supplement on final absorption."
+notes = "explorations/horizon-information/observers/settled.md"
+
+[[find]]
+id = "N145"
+title = "A derivative budget adds a quartic endpoint cost and forces an exponential switch."
+use = "Pulse optimisation can distinguish the cost of stopping from absorption during the delay."
+size = "useful"
+results = ["R260"]
+closest = "Boni and Carlone (2211.12062), (9), and Holmer and Liu (1510.03491), Proposition 1.3, give the trace mechanism. G29 gives the transfer."
+ours = "We found no earlier example of the terminal law and necessary switch in this gravitational problem in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/budgetcheck.md, tailprior.md and lastprior.md. Coverage is incomplete."
+paper = "G29"
+paper_note = "Included with final absorption to separate the two derivative budgets."
+notes = "explorations/horizon-information/observers/budgetcheck.md"
+
+[[find]]
+id = "N146"
+title = "Two identical incident pulses can give finite transverse focusing at vanishing energy."
+use = "Interior-stability researchers can separate invariant curvature, peak frame components and relative motion."
+size = "useful"
+results = ["R261"]
+closest = "Eilon (1612.06931) studies shock widths. Bhattacharjee et al. (1905.12905) study prescribed impulses. G30 gives a pointwise example."
+ours = "We found no earlier example of the combined equal-waveform preparation, uniform extension and fixed-window response in this theory in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/detprior.md and lastprior.md. Coverage is incomplete."
+paper = "G30"
+paper_note = "Supplement to G30. Retain the quiet extension and distinction between time averaging and spatial extent."
+notes = "explorations/horizon-information/observers/detproof.md"
+
+[[find]]
+id = "N147"
+title = "Order among successors measures a missing null expansion."
+use = "Causal-set researchers can use existing counts to test for trapping and distinguish matched spherical records."
+size = "useful"
+results = ["R262"]
+closest = "Barton et al. 1909.08620 give ordinary counts. Candidate 10.5281/zenodo.24759406 gives the defect and thinning. Homšak and Veroni code 72eebab counts both HRV types."
+ours = "We found no earlier example of this curvature response, all-n rank test or complementary expansion estimator in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/orderprior.md, orderfinal.md, nodensity.md and massprior.md. Coverage is incomplete."
+paper = "G31"
+paper_note = "Separate draft because the rank and sampling calculations apply beyond the original matched horizons."
+notes = "explorations/horizon-information/observers/geometry.md"
+
+[[find]]
+id = "N148"
+title = "A finite convex test gives the sharp signed focusing threshold."
+use = "Researchers testing energy assumptions can exclude whole classes of interpolation even with compensation."
+size = "useful"
+results = ["R263"]
+closest = "Fliss and Rolph §4.1 (2610.38713) give spectral positivity. Damanik and Remling use paired log derivatives. The inverse-cube segment solution is classical."
+ours = "We found no earlier example of this finite necessary and sufficient test with arbitrary radius boxes and collar lengths in the sources checked."
+search = "full"
+searched = "27 December 2026. Pre-proof and final checks including arXiv, web and indexed repositories in observers/signprior.md and lastprior.md. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Keep as a note until the smearing class or a matter model supplies a direct application."
+notes = "explorations/horizon-information/observers/signed.md"

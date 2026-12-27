@@ -49,6 +49,7 @@ flowchart TD
     G28["G28<br/>Measuring trapping"]
     G29["G29<br/>Fixed-energy absorption"]
     G30["G30<br/>Retimed pulses"]
+    G31["G31<br/>Second expansion"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -115,6 +116,7 @@ flowchart TD
   F02 --> F03
   F01 --> F04
   F02 --> F04
+  G26 --> G31
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -263,6 +265,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R285](RESULTS.md#r285) For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE). | None | [D116](DIRECTIONS.md#d116) |
 | [R286](RESULTS.md#r286) Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a. | None | [D118](DIRECTIONS.md#d118) |
 | [R287](RESULTS.md#r287) For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside. | None | [D118](DIRECTIONS.md#d118) |
+| [R261](RESULTS.md#r261) In the G30 family with an extended quiet cone one can retime two identical profiles to give bounded scalar-gradient invariant, order ε⁻² angular tidal peak and bounded nonzero impulse. Fixed proper-time readings detect a relative velocity decrease for infinitesimally separated initially comoving particles. Radial excess vanishes in time integral. | None | [D107](DIRECTIONS.md#d107) |
+| [R262](RESULTS.md#r262) Splitting the ordinary two-successor count fails at first order. Comparable pairs work for every fixed n≥3. A closed HRV works with two mixed successors. Its stripped response is 11/300 and cancels that of the open count. One labelled sample suffices asymptotically for the integrated complementary expansion. At unknown constant density the signs and spherical compactness are still estimable. | None | [D108](DIRECTIONS.md#d108) |
+| [R263](RESULTS.md#r263) For positive radius intervals on an affine ray with fixed end collars a quadratic-form bound on null Ricci curvature is feasible at positive Q exactly when a minimum over log radii of a maximum over nodal weights is strictly negative. A positive threshold is unattained. | None | [D109](DIRECTIONS.md#d109) |
 
 ## The thread running through it
 
