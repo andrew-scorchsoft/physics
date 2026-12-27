@@ -78,6 +78,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N53](#n53) | Charged model black holes that pass every stability test we ran can spread chaos more slowly than the standard charged black hole. | 🔢 Numerical | ⚠️ Not searched yet | Too small for a paper |
 | [N54](#n54) | If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
+| [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -791,6 +792,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A one-line correction. The authors haven't been told.
 - **Who might want to know:** Its authors. No email planned: it's one sentence about one example.
 - **The full record:** [C07](CLAIMS.md#c07)
+
+<a id="n56"></a>
+### N56 · If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor.
+
+✅ Proved · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** People working on causal sets, a theory of discrete spacetime, now know that a condition on time has to be assumed separately or replaced.
+- **Closest earlier work:** Basu, Sidoravicius and Sly showed that extra points on a diagonal lengthen the longest chain (https://arxiv.org/abs/1408.3464), which is most of the idea in two dimensions. The author who asked the question has since found a route that avoids it (https://arxiv.org/abs/2610.36695).
+- **What we add:** An explicit example, with a proof, for flat spacetime of any dimension from two up. It answers a question left open in https://arxiv.org/abs/2607.05840, whose main theorem isn't affected.
+- **What we searched:** INSPIRE, arXiv, the web and GitHub on 26 December 2026. Zenodo wasn't searched.
+- **Weak point:** Low importance. Nobody but the referee who made the repairs has checked them. It tests what 2607.05840's time condition was meant to say, because random points fail it as printed. Counting still fixes time roughly.
+- **Paper:** It's one short example, and the author no longer needs the condition.
+- **The full record:** [R106](RESULTS.md#r106)
 
 ## What we left out, and why
 

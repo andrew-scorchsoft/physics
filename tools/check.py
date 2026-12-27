@@ -3,12 +3,12 @@ import re, subprocess, sys, tomllib
 from pathlib import Path
 from urllib.parse import unquote
 
-import ideas
+import ideas, problems
 
 ROOT = Path(__file__).resolve().parents[1]; bad = []
 LIMIT = 1_000_000   # bytes. Link to bigger files at their source instead.
 files = [f for f in ROOT.rglob("*") if f.is_file() and ".git" not in f.relative_to(ROOT).parts and "__pycache__" not in f.parts]
-ids = []; bad += ideas.problems()
+ids = []; bad += ideas.problems() + problems.problems()
 for n in ("papers", "results", "claims", "directions"):
     rows = next(iter(tomllib.loads((ROOT / f"registry/{n}.toml").read_text()).values())); ids += [r["id"] for r in rows]
     for r in rows:
@@ -25,6 +25,7 @@ for f in files:
     if f.suffix not in {".md", ".py", ".tex", ".txt", ".toml", ".csv", ".json", ".yml", ".cff", ".ini", ".dat"}: continue
     t = f.read_text(errors="replace")
     for m in re.findall(r"(?<![\w.])[\w.+-]+@[\w-]+\.(?:com|org|net|edu|ac\.uk|co\.uk|uk|de)\b", t): bad.append(f"{rel}: email address {m}")
+    if re.search(r"^(<{7}|>{7}) ", t, re.M): bad.append(f"{rel}: unfinished merge")
     if f.name != "check.py":
         for m in set(re.findall(r"/home/user/|/root/|/tmp/claude", t)): bad.append(f"{rel}: private path {m}")
     if f.suffix == ".md":

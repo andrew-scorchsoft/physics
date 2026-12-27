@@ -1,0 +1,828 @@
+[area]
+name = "Particle and nuclear puzzles"
+
+[[problem]]
+id = "Q0029"
+title = "Why do the highest-energy cosmic rays run out?"
+question = "The number of cosmic rays drops sharply at the very highest energies. Is this because their sources cannot accelerate particles any further, or do collisions with background light on the way here also play a large part?"
+quote = "it is still unclear whether it is due almost entirely to the maximum injection rigidity of the source or both effects contribute"
+paper = "2111.05659"
+where = "Ultra-high-energy cosmic rays"
+year = 2021
+cites = 644
+settled_by = "Measuring the mix of nuclei and the arrival directions above the cutoff well enough to separate the two effects."
+also = []
+state = "open"
+state_note = "2507.08573 and 2412.13077 use the mix of nuclei and arrival directions to study the cutoff. No measurement separating source limits from losses on the way was found."
+looked = "2026-12-26"
+context = "data is complicated by propagation effects"
+latest = ["2507.08573", "2412.13077"]
+scores = [1, 1, 2, 5, 4, 1, 3]
+scorers = 1
+score_note = "Needs cosmic ray observatory data on composition above the cutoff."
+
+[[problem]]
+id = "Q0312"
+title = "Why do neutrino collisions with nuclei make a surprising number of pions?"
+question = "When neutrinos hit nuclei they often knock out light particles called pions. Theory predicted fewer than the MiniBooNE experiment counted, and no single model has easily matched all experiments. What is missing: the first collision, or what happens to the pion on its way out of the nucleus?"
+quote = "significant discrepancies between data and theoretical predictions exist and have not yet been understood"
+paper = "1403.2673"
+where = "Concluding remarks"
+year = 2014
+cites = 174
+settled_by = "One model, with stated uncertainties, that fits the published pion data from several experiments at once, or proof that the data disagree."
+also = []
+state = "partly"
+state_note = "One model has been compared with several experiments, but the data do not fit together well: 2507.20539 finds MINERvA wants minimal nuclear effects and MicroBooNE maximal. 2604.20508 compares two models with T2K, MINERvA and MiniBooNE."
+looked = "2026-12-26"
+context_after = "state of the art microscopic approaches fail to describe"
+latest = ["2507.20539", "2604.20508"]
+scores = [1, 1, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Datasets disagree with each other and nuclear models need expert tuning."
+
+[[problem]]
+id = "Q0313"
+title = "What made the extra electron-like flashes in the MiniBooNE neutrino experiment?"
+question = "MiniBooNE recorded more low-energy events that look like electrons than expected. One suspect was single flashes of light made when neutrinos bounce off nuclei, but calculations say there are too few. What else explains the excess: an underestimated background, or new particles?"
+quote = "observed at MiniBooNE, which remains an open question"
+paper = "1403.2673"
+where = "NC photon emission"
+year = 2014
+cites = 174
+settled_by = "A single explanation that fits the energies and angles of the events and also agrees with later neutrino experiments."
+also = []
+state = "open"
+state_note = "MicroBooNE excludes the single light sterile neutrino explanation (2512.07159), and 2610.17207 still calls the MiniBooNE excess unexplained while testing which dark-sector models survive. No single accepted explanation was found."
+looked = "2026-12-26"
+context = "the predictions based on the models of Refs are compatible with the MiniBooNE determination"
+latest = ["2512.07159", "2610.17207", "2609.26965"]
+scores = [3, 2, 3, 5, 5, 2, 4]
+scorers = 1
+score_note = "A real anomaly, but the answer sits in new detector data that collaborations hold."
+
+[[problem]]
+id = "Q0314"
+title = "Do two neutrino experiments at different energies agree about how neutrinos hit nuclei?"
+question = "MiniBooNE, at lower energy, saw more simple neutrino collisions with nuclei than NOMAD's higher-energy data suggest. Collisions with pairs of protons and neutrons raise the lower-energy count, but should also act at higher energy. Can one description fit both?"
+quote = "This brings us to a question that remains open: the compatibility of MiniBooNE results with the NOMAD one"
+paper = "1403.2673"
+where = "The high E_ > 1~GeV region"
+year = 2014
+cites = 174
+settled_by = "One calculation, including collisions with pairs and each experiment's selection rules, that reproduces both datasets or shows they conflict."
+also = []
+state = "partly"
+state_note = "2407.21587 and 2611.10465 are the closest later papers opened. Multi-nucleon collisions explain much of the low-energy excess, but no single calculation covering both experiments with their selection rules was found."
+looked = "2026-12-26"
+latest = ["2407.21587", "2611.10465"]
+flag = "Older NOMAD comparisons were not all opened"
+scores = [1, 3, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: run one public event generator against both datasets. Narrow and dated."
+
+[[problem]]
+id = "Q0452"
+title = "Why do Lambda particles come out of collisions spinning the same way?"
+question = "When unpolarised protons collide, the Lambda particles produced have spins that line up strongly in one sideways direction. Simple theory expected almost no effect, and the puzzle has lasted about 50 years. Where does the spin come from?"
+quote = "One of the outstanding puzzles in nuclear and particle physics is the large transverse"
+paper = "2506.05499"
+where = "Abstract or front matter"
+year = 2025
+cites = 57
+settled_by = "A calculation from quark theory that fits the size, direction and energy dependence of the effect across the existing data sets."
+also = []
+state = "open"
+state_note = "Searched for quark-level calculations that fit Lambda polarisation over size, direction and energy. None was found that covers the existing data sets."
+looked = "2026-12-26"
+latest = []
+scores = [1, 2, 2, 4, 5, 1, 4]
+scorers = 1
+score_note = "Half-century puzzle needing non-perturbative quark input."
+
+[[problem]]
+id = "Q0505"
+title = "Why do predictions of the muon's magnetism disagree with each other?"
+question = "The muon's magnetism is measured extremely well. Predictions need the effect of quarks, taken either from electron-positron collision data or from computer simulation, and these give different answers. Older and newer collision data also clash: which input is wrong, and why?"
+quote = "Since these tensions between the different SM predictions are not understood yet"
+paper = "2309.03870"
+where = "Anomalous magnetic moment of the muon (a_)"
+year = 2023
+cites = 97
+settled_by = "A reanalysis that finds the source of the mismatch between collision data sets, or independent simulations that isolate the energy range responsible."
+also = []
+state = "partly"
+state_note = "2612.23117 finds that other collision data prefer the larger cross-sections, favouring CMD-3, but says better formalism is needed. No agreed source of the mismatch was found."
+looked = "2026-12-26"
+context = "which would render the SM prediction closer to the measurement"
+latest = ["2612.23117", "2603.12929", "2607.06352", "2601.11966", "2603.03835"]
+scores = [2, 2, 4, 5, 2, 2, 5]
+scorers = 1
+score_note = "Very important puzzle, but it turns on experimental systematics that large collaborations control."
+
+[[problem]]
+id = "Q0659"
+title = "Can quark matter appear in light neutron stars without breaking nuclear theory?"
+question = "One analysis of neutron star data finds matter changing to a quark core in stars as light as a quarter to half the Sun's mass. That is close to the density inside ordinary nuclei, where a well-tested theory of nuclear forces (chiral effective theory) applies. Do the two fit together?"
+quote = "The compatibility of such an early onset with"
+paper = "2612.19195"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A joint analysis that uses the nuclear theory's error bands and the star data together, and reports whether an early change survives."
+also = []
+state = "open"
+state_note = "Searched for joint fits with nuclear theory bands and star data. 2606.06378 combines them but favours a jump above the densities in stars, and doesn't test a change in very light stars."
+looked = "2026-12-26"
+context = "so that the transitions found here are not covered by this classification"
+latest = ["2606.06378"]
+scores = [1, 3, 4, 2, 5, 3, 4]
+scorers = 1
+score_note = "First calculation: Bayesian fit of a phase-change equation of state with chiral theory bands and public star data."
+
+[[problem]]
+id = "Q0663"
+title = "How does heat change the matter in merging neutron stars?"
+question = "Before they merge, neutron stars are effectively cold. Afterwards the remains are extremely hot, and heat adds pressure that can mimic stiffer matter. How can the effect of heat be separated from the properties of the cold matter in merger signals?"
+quote = "the importance of disentangling thermal effects from the cold EOS in future work"
+paper = "1904.10002"
+where = "Introduction"
+year = 2019
+cites = 117
+settled_by = "Calculations of hot dense matter from nuclear theory, put into merger simulations that vary only the heat part and show its mark on the signal."
+also = []
+state = "partly"
+state_note = "2302.11359 varies only the heat part in merger simulations and finds its mark could be measured for strong signals after the merger. A full link to nuclear theory was not found."
+looked = "2026-12-26"
+latest = ["2302.11359", "2512.05118"]
+scores = [2, 1, 3, 4, 2, 1, 4]
+scorers = 1
+score_note = "Needs large merger simulations and nuclear theory; the useful first test is already published."
+
+[[problem]]
+id = "Q0664"
+title = "How much energy does it cost to have more neutrons than protons?"
+question = "Nuclear matter prefers equal numbers of neutrons and protons, and the price of an imbalance is called the symmetry energy. How fast that price rises with density largely sets the size of a neutron star, but different experiments and methods disagree. What is the true value?"
+quote = "Matter with nonzero isospin asymmetry remains unknown, largely due to the uncertainty in the symmetry energy"
+paper = "2007.05116"
+where = "Symmetry energy effects on neutron star structure"
+year = 2020
+cites = 87
+settled_by = "A single analysis of nuclear experiments, theory and neutron star data that explains the conflicts and agrees on how fast it rises."
+also = []
+state = "partly"
+state_note = "2602.22722 claims to reconcile two conflicting nuclear skin measurements, giving a wider range for the slope. No single agreed value was found."
+looked = "2026-12-26"
+latest = ["2602.22722"]
+scores = [1, 2, 3, 5, 2, 2, 4]
+scorers = 1
+score_note = "Large nuclear teams are on it, and the answer waits for better data."
+
+[[problem]]
+id = "Q0665"
+title = "Can the crust of a neutron star store enough spin to explain pulsar glitches?"
+question = "Pulsars slow down steadily but sometimes jump to a faster spin. The jump is thought to come from frictionless neutrons in the crust. The crust's lattice may drag most of them along, leaving too little spin stored, so must the core be involved too?"
+quote = "However, this is an open problem, and more detailed work has to be done"
+paper = "2007.05116"
+where = "Pulsar glitch and glitch crisis"
+year = 2020
+cites = 87
+settled_by = "An agreed calculation of how strongly the crust lattice drags the neutrons, compared with the measured glitches of pulsars such as Vela."
+also = []
+state = "partly"
+state_note = "Recent calculations, summarised in 2612.39276, find that over 90% of the unbound crust neutrons can flow freely once a missing effect is included, up from under 10%. An agreed comparison with measured glitches was not found."
+looked = "2026-12-26"
+context = "there is no need to invoke the core superfluid"
+latest = ["2503.21635", "2605.25600", "2612.39276"]
+scores = [1, 2, 3, 3, 3, 1, 4]
+scorers = 1
+score_note = "Nuclear superfluid calculations are specialist and still changing; matters only to neutron star physics."
+
+[[problem]]
+id = "Q0686"
+title = "Why do the biggest cosmic-ray showers contain too many muons?"
+question = "When a very high-energy particle hits the air it makes a shower of particles, including muons, heavy cousins of the electron. Detectors count about 30% more muons than simulations predict. What is wrong with our picture of how particles collide at these energies?"
+quote = "there is the muon discrepancy that is still not understood"
+paper = "1903.06714"
+where = "Hadronic Interactions at Ultrahigh Energies"
+year = 2019
+cites = 319
+settled_by = "A change to the collision model that fixes the muon count without spoiling the depth of the showers or the collider data."
+also = []
+state = "partly"
+state_note = "2508.07105 claims an updated collision model solves the problem, but it is a proceedings paper. 2612.36949 finds the latest models shrink the muon shortfall without removing it."
+looked = "2026-12-26"
+context_after = "An excess in the muon number of"
+latest = ["2508.07105", "2612.36949"]
+scores = [1, 1, 3, 5, 2, 1, 3]
+scorers = 1
+score_note = "Needs new collider and air-shower data, and big teams are on it."
+
+[[problem]]
+id = "Q0804"
+title = "Can a neutron star's resistance to spinning reveal a sudden change in its core?"
+question = "How hard a neutron star is to spin changes with its mass. In computer models, a sharper bend in this curve just before collapse to a black hole goes with a sudden change of state in the core. Is that link reliable enough to use on real stars?"
+quote = "the existence of a phase transition at those densities, but we leave further investigations of this to future work"
+paper = "2305.07411"
+where = "Phase Transition Feature Extraction"
+year = 2023
+cites = 72
+settled_by = "A test over a wide range of matter models showing how often a sharp bend comes with a true change of state, and how often it misleads."
+also = []
+state = "open"
+state_note = "Searched for moment of inertia curves and sudden core changes. Only the source 2305.07411 was found, with no wide test over matter models."
+looked = "2026-12-26"
+context = "NSs collapse to BHs because of a sudden decrease in"
+latest = ["2305.07411"]
+scores = [1, 5, 3, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: solve slow-rotation star equations for thousands of public and random matter models and count false alarms. Quick but narrow."
+
+[[problem]]
+id = "Q0807"
+title = "Why do neutrino sources turn too few gallium atoms into germanium?"
+question = "Strong radioactive sources placed beside tanks of gallium cause about a fifth fewer neutrino reactions than expected. Either neutrinos are vanishing, or the predicted reaction rate is wrong. Can nuclear physics alone explain the gap?"
+quote = "The deficit therefore persists under conventional capture calculations, while its nuclear interpretation remains open"
+paper = "2610.23474"
+where = "The gallium anomaly"
+year = 2026
+cites = 1
+settled_by = "Independent nuclear calculations of the gallium reaction rate, with honest error bars, that either remove the shortfall or rule out that way out."
+also = []
+state = "partly"
+state_note = "Disputed. One calculation says a rate about 20% lower removes the gap (2512.20560); a shell-model test finds no such drop (2611.09788); others also keep the anomaly (2507.13103, 2610.22219)."
+looked = "2026-12-26"
+latest = ["2512.20560", "2611.09788", "2507.13103", "2610.22219"]
+scores = [2, 2, 3, 3, 3, 2, 4]
+scorers = 1
+score_note = "Decides if sterile neutrinos are hinted at, but reliable germanium nuclear calculations are specialist and disputed."
+
+[[problem]]
+id = "Q0808"
+title = "Can one idea explain all the odd neutrino results without breaking the others?"
+question = "Several neutrino experiments see too many or too few events. A fourth, hidden neutrino can explain some of them but clashes with other data. Is there one explanation that fits everything, or are the oddities separate problems with separate causes?"
+quote = "Neutrino oscillations successfully describe flavor conversion across a wide range of experiments, yet the origin of several excesses and deficits remains unresolved"
+paper = "2610.23474"
+where = "Abstract or front matter"
+year = 2026
+cites = 1
+settled_by = "A joint fit to all the public data that tests each proposed mechanism with the same assumptions and says which results must have an ordinary cause."
+also = []
+state = "open"
+state_note = "Searched for joint fits to all the odd neutrino results. A 2026 study finds one extra neutrino can't describe MiniBooNE and MicroBooNE together (2609.26965). No single explanation that fits everything was found."
+looked = "2026-12-26"
+latest = ["2609.26965"]
+scores = [2, 3, 2, 5, 5, 1, 4]
+scorers = 1
+score_note = "First calculation: global fit of public anomaly data, but experimental likelihoods are complicated and big groups do this."
+
+[[problem]]
+id = "Q0810"
+title = "Why do two ways of timing a neutron's life give different answers?"
+question = "A free neutron lasts about 15 minutes. Counting the neutrons left in a bottle gives a life about nine seconds shorter than counting the protons made in a beam. Is one method missing something, or are some neutrons vanishing in an unknown way?"
+quote = "remains an open anomaly in nuclear and particle physics"
+paper = "2611.29328"
+where = "Abstract or front matter"
+year = 2026
+cites = 0
+settled_by = "A combined reanalysis of the public bottle and beam results that finds an overlooked error, or a new decay that passes every other test."
+also = ["2302.07805", "2403.00914"]
+state = "open"
+state_note = "Searched for reanalyses of bottle and beam lifetimes. J-PARC's electron-counting beam result sits nearer the bottle value (2412.19519), but a November 2026 paper still calls the puzzle open (2611.29328)."
+looked = "2026-12-26"
+latest = ["2412.19519", "2611.29328"]
+scores = [2, 2, 3, 5, 5, 2, 3]
+scorers = 6
+score_note = "Published data can be recombined, but the cause probably needs new experiments or unreleased beam details."
+
+[[problem]]
+id = "Q0811"
+title = "Where do very slow neutrons go when they bounce off cold walls?"
+question = "Neutrons moving slowly enough should bounce off clean, cold walls almost for ever. In practice about one in 100,000 disappears at each bounce, far more than theory says, and cooling the wall does not help. What is taking them?"
+quote = "The loss mechanism is still unknown, but inelastic up-scattering or quasi-elastic heating, and other proposed mechanisms seem to be ruled out"
+paper = "2302.07805"
+where = "More Puzzles in Neutron Lifetime and CKM Unitarity sec_morepuz"
+year = 2023
+cites = 13
+settled_by = "A calculation of the wall's surface, including impurities and roughness, that gives the measured loss at all temperatures, or a clear failure of every ordinary cause."
+also = []
+state = "open"
+state_note = "Searched for ultracold neutron wall losses, impurities and roughness. No calculation explaining the measured loss at all temperatures was found after the source 2302.07805."
+looked = "2026-12-26"
+latest = ["2302.07805"]
+scores = [1, 1, 3, 2, 4, 1, 3]
+scorers = 1
+score_note = "Surface physics needing experiments and materials modelling."
+
+[[problem]]
+id = "Q0812"
+title = "Why does a neutron lifetime experiment see several times too much background?"
+question = "One beam experiment that times the neutron's life counts stray events from neutrons scattered by its own gas. It sees about four times more of them than its simulation predicts. Do neutrons slip through gaps in the shielding, and does this shift the lifetime?"
+quote = "While the cause remains unclear, leakage of scattered neutrons through gaps in the"
+paper = "2412.19519"
+where = "Abstract or front matter"
+year = 2024
+cites = 25
+settled_by = "A detailed simulation of the detector with its gaps that gives the measured background at both gas pressures."
+also = []
+state = "open"
+state_note = "Searched for simulations of the J-PARC background excess. A July 2026 journal paper (INSPIRE 3187398, abstract only) says pressure-dependent detector effects could shift the lifetime, but gives no simulation with the gaps included."
+looked = "2026-12-26"
+latest = ["2412.19519"]
+scores = [1, 1, 4, 2, 4, 1, 2]
+scorers = 1
+score_note = "Needs the experiment's own detector model and data."
+
+[[problem]]
+id = "Q0813"
+title = "Why did older experiments make the proton look too big?"
+question = "Newer measurements mostly say the proton is about 0.84 femtometres in radius, while many older ones, using electrons bounced off protons, gave about 0.88. Most now lean towards the smaller size. What exactly made the older results come out too large?"
+quote = "the puzzle remains unsolved, necessitating continued investigations and the development of new experimental approaches to reconcile the discrepancy"
+paper = "2501.11195"
+where = "Background of the Study"
+year = 2025
+cites = 6
+settled_by = "A reanalysis of the published scattering data that finds the error or bias responsible and brings every data set into line."
+also = ["1502.05314", "1301.0905"]
+state = "partly"
+state_note = "Dispersion fits to the older scattering data also give 0.840 fm (2202.08626), which points to how the radius was extracted. No agreed single error is named, and a 2025 review still calls it unresolved (2501.11195)."
+looked = "2026-12-26"
+latest = ["2202.08626", "2211.05419", "2501.11195", "2604.15546"]
+flag = "Part of the answer is older than the source paper."
+scores = [1, 3, 2, 3, 3, 2, 4]
+scorers = 1
+score_note = "First calculation: refit public scattering data with several extraction methods to isolate bias. Community mostly regards it as settled."
+
+[[problem]]
+id = "Q0814"
+title = "What is the exact shape of the proton's electric charge?"
+question = "To get the proton's size from electron scattering, you must extend the measured curve to a point that no experiment can reach. The answer depends on the shape assumed for the curve. Can theory fix the shape well enough to remove the guesswork?"
+quote = "This has proven to be a challenge, as the true functional form of"
+paper = "2304.10058"
+where = "Motivation"
+year = 2023
+cites = 8
+settled_by = "A form derived from the theory of quarks or from general principles that fits all the scattering data and gives one size whatever range is used."
+also = []
+state = "partly"
+state_note = "2109.12961 uses general principles to fix the curve, fits the scattering data and gives a radius near 0.840 fm. Whether this removes all the guesswork is still debated."
+looked = "2026-12-26"
+context = "must be fit with some functional form and then extrapolated to"
+latest = ["2109.12961"]
+flag = "The partial answer is older than the source."
+scores = [2, 2, 4, 4, 2, 3, 2]
+scorers = 1
+score_note = "Dispersive fits already fix the shape closely; argument is now about data."
+
+[[problem]]
+id = "Q0815"
+title = "Why do tau particles and electron collisions disagree about pairs of pions?"
+question = "Pions made in tau particle decays and pions made in electron-positron collisions should be closely related. After known corrections they still differ, and the choice changes the predicted magnetism of the muon. Which correction is wrong?"
+quote = "data remains one of the unsolved problems"
+paper = "0902.3360"
+where = "Hadronic -Decays and Isospin Violations"
+year = 2009
+cites = 1330
+settled_by = "A calculation of the differences between charged and neutral pions, for example by computer simulation of quarks, that brings the two into line or shows one data set is wrong."
+also = []
+state = "partly"
+state_note = "2607.00564 sets out a lattice calculation of the corrections, 2605.12205 finds tau data broadly agree with lattice results, and 2610.28506 studies pion coupling differences. The wrong correction is not agreed."
+looked = "2026-12-26"
+context_after = "that low energy hadronic cross--sections are sufficiently well under control"
+latest = ["2607.00564", "2605.12205", "2610.28506"]
+scores = [1, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Matters for muon magnetism, but needs lattice calculations of isospin corrections."
+
+[[problem]]
+id = "Q0816"
+title = "How do pions really give off light?"
+question = "When collisions make pions, they also give off extra light that must be corrected for. The usual method treats each pion as a point with no parts, though it is made of quarks. How wrong is that, and does it matter for the muon's magnetism?"
+quote = "We should mention here once more that photon radiation by hadrons is poorly understood theoretically"
+paper = "0902.3360"
+where = "Hadronic -Decays and Isospin Violations"
+year = 2009
+cites = 1330
+settled_by = "A calculation that includes the pion's inner structure, compared with the data on pions made together with light."
+also = []
+state = "partly"
+state_note = "2207.03495 includes the pion structure using general principles, and 2603.28621 and 2609.00912 extend this to the collision programs. The full effect on the measured data is still being worked out."
+looked = "2026-12-26"
+latest = ["2207.03495", "2603.28621", "2607.24642", "2609.00912"]
+scores = [2, 2, 3, 4, 3, 2, 4]
+scorers = 1
+score_note = "Important for the muon puzzle, but specialist dispersive groups and detector programs are already doing it."
+
+[[problem]]
+id = "Q0820"
+title = "Which way round are the spins of two famous five-quark particles?"
+question = "Two five-quark particles found at CERN, with masses near 4440 and 4457 MeV, look like loosely bound pairs of ordinary particles. Theory gives them spins 1/2 and 3/2, but which has which depends on how a very short-range force is treated. Which is right?"
+quote = "We note that whether to remove the delta term of the spin-spin interaction remains open"
+paper = "2404.06399"
+where = "text"
+year = 2024
+cites = 254
+settled_by = "A calculation from the theory of quarks of the short-range force between the two parts, which would fix the order of the spins."
+also = []
+state = "partly"
+state_note = "2609.19749 assigns spin 1/2 to the 4440 state and 3/2 to the 4457 state, but within a model. 2608.25106 shows limits from interference. No calculation from quark theory or measurement was found."
+looked = "2026-12-26"
+context = "is in agreement with the analysis of the LHCb invariant mass distributions by the pionful EFT"
+latest = ["2609.19749", "2608.25106"]
+scores = [1, 1, 4, 3, 2, 1, 2]
+scorers = 1
+score_note = "Needs a hard lattice calculation or new spin measurements."
+
+[[problem]]
+id = "Q0821"
+title = "What holds five-quark particles together at the shortest distances?"
+question = "Some five-quark particles look like two ordinary ones stuck together. At very short range, a model based on quarks gives a much stronger force than a model based on swapping heavy particles. Which picture is right?"
+quote = "The origin of such short-range interactions remains unclear"
+paper = "2404.06399"
+where = "Two-body decays"
+year = 2024
+cites = 254
+settled_by = "A computer simulation from quark theory of the force between the two particles at short distances, compared with both models."
+also = []
+state = "open"
+state_note = "Searched for lattice forces between charmed baryons and anticharmed mesons at short range. Physical-point lattice work covers only the simpler anticharmed meson plus nucleon (2603.12251), while quark-model work still mixes both pictures (2609.19749)."
+looked = "2026-12-26"
+context = "is much stronger than that provided by the heavy meson exchanges"
+latest = ["2603.12251", "2609.19749"]
+scores = [1, 1, 3, 3.5, 4, 1, 2.5]
+scorers = 6
+score_note = "Needs lattice forces between charmed baryons and mesons, which requires supercomputer time."
+
+[[problem]]
+id = "Q0822"
+title = "What happens inside a heavy particle when it breaks into three pieces?"
+question = "Many new four- and five-quark particles are spotted when a heavy particle breaks into three. How the weak force and the quarks shape that break-up is not known, so people fit it with a simple guess. Can it be worked out properly?"
+quote = "the internal mechanism of three-body weak decays is unknown"
+paper = "2404.06399"
+where = "Introduction"
+year = 2024
+cites = 254
+settled_by = "A calculation of the three-way break-up from quark theory that predicts the spread of energies seen in the data without fitted constants."
+also = []
+state = "open"
+state_note = "Searched for three-body weak decays worked out from quark theory. Found only fits and rescattering models with adjustable constants, such as 2408.11454. No calculation without fitted inputs turned up."
+looked = "2026-12-26"
+latest = ["2408.11454"]
+scores = [1, 1, 2, 2, 3, 1, 2]
+scorers = 1
+score_note = "No method exists to compute three-body decays from quark theory, and the goal is vague."
+
+[[problem]]
+id = "Q0823"
+title = "How do loosely bound particles survive being made in violent collisions?"
+question = "Some exotic particles seem to be two ordinary ones barely holding on to each other. Yet they are made in high-energy proton collisions, where everything flies apart. By what steps do they form?"
+quote = "The intermediate processes of inclusive productions of hadronic molecules are unclear"
+paper = "2404.06399"
+where = "Production mechanisms"
+year = 2024
+cites = 254
+settled_by = "A model of the last stage of the collision that predicts how many are made at each speed and matches the public collider data."
+also = []
+state = "open"
+state_note = "Searched for production models of X(3872) and Tcc in proton collisions. A 2026 cascade and coalescence study (2605.19550) finds the predicted spectra depend strongly on the assumed structure, so how they form isn't settled."
+looked = "2026-12-26"
+latest = ["2605.19550"]
+scores = [1, 2, 3, 4, 3, 2, 3]
+scorers = 1
+score_note = "Hadron production models depend on assumed structure; nothing here bears on fundamentals."
+
+[[problem]]
+id = "Q0824"
+title = "Why does a strange four-quark particle get rarer in busier collisions?"
+question = "The X(3872) contains at least four quarks and may be tiny or loosely spread out. In proton collisions that make many particles, fewer survive compared with a similar ordinary particle. Are they being knocked apart, and does this show how big they are?"
+quote = "However, the exact interpretation is still unclear"
+paper = "2403.04051"
+where = "THE  STATE"
+year = 2024
+cites = 41
+settled_by = "A collision calculation for both a compact and a spread-out version, compared with the measured drop."
+also = []
+state = "partly"
+state_note = "2006.15044 finds the drop favours a compact particle, while 2012.13499 fits the same data with a loosely bound one. The two disagree, so size is not settled."
+looked = "2026-12-26"
+context = "Possible explanations involve break-up of the"
+latest = ["2006.15044", "2012.13499"]
+flag = "Both calculations are older than the source and they disagree."
+scores = [1, 2, 2, 3, 2, 2, 4]
+scorers = 1
+score_note = "Hadron physics with competing models and tunable break-up rates."
+
+[[problem]]
+id = "Q0825"
+title = "What are the new particles made only of charm quarks?"
+question = "Pairs of charm particles made at the LHC pile up at certain energies, near 6.6, 6.9 and 7.3 GeV. These may be new particles made of four charm quarks, or side effects of how the pairs bounce off each other. How many real particles are there?"
+quote = "the nature of the observed four-quark mass structure is unclear"
+paper = "2403.04051"
+where = "HIDDEN DOUBLE CHARM TETRAQUARK CANDIDATES"
+year = 2024
+cites = 41
+settled_by = "One analysis of the published LHCb, CMS and ATLAS spectra that obeys the rules of scattering and counts the true particle states."
+also = []
+state = "partly"
+state_note = "2602.02252 reports three states, each above five sigma, that interfere, and 2506.07944 favours spin 2. In 2411.12062 the true states depend on the model used."
+looked = "2026-12-26"
+context_after = "Decomposition of the observed mass spectrum into resonant contributions is assumption-dependent"
+latest = ["2506.07944", "2602.02252", "2411.12062"]
+scores = [1, 3, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: unitary coupled-channel fit to published spectra, counting poles. Past fits show the count depends on the model."
+
+[[problem]]
+id = "Q0826"
+title = "Are there tightly packed five-quark particles as well as loose ones?"
+question = "The five-quark particles found so far look like two ordinary particles loosely stuck together. Five quarks packed in one tight bundle should also exist, but would last a shorter time and be harder to see. Are they hiding in the data?"
+quote = "matching compact pentaquark spectroscopy, exist is an open experimental question"
+paper = "2403.04051"
+where = "CONCLUSIONS"
+year = 2024
+cites = 41
+settled_by = "A prediction of their masses and widths from quark theory, and a search for broad bumps in existing collision data."
+also = []
+state = "open"
+state_note = "2609.19749 gives a model with both compact and loose five-quark states. No search for broad bumps in existing collision data was found."
+looked = "2026-12-26"
+latest = ["2609.19749", "2403.04051"]
+scores = [1, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Broad bumps need collider data access and unreliable quark models."
+
+[[problem]]
+id = "Q0827"
+title = "What is the six-quark particle called d*(2380) made of?"
+question = "A short-lived particle found over ten years ago has the make-up of six quarks. It could be two heavy cousins of the proton stuck together, or one tight ball of six quarks. Which is it?"
+quote = "discovered over a decade ago, remains unclear"
+paper = "2411.18257"
+where = "The light flavor hadron production"
+year = 2024
+cites = 54
+settled_by = "A calculation from quark theory that predicts its mass, short life and decay pattern for both pictures and compares them with the data."
+also = []
+state = "open"
+state_note = "Searched for lattice and effective-theory work on d*(2380). Lattice results use heavy pions (2006.00856), and a 2026 effective theory gets the binding of two Deltas within 14% (2605.31578). Neither compares both pictures, including width and decays."
+looked = "2026-12-26"
+context = "It is also important to investigate possible dibaryon states"
+latest = ["2006.00856", "2605.31578"]
+scores = [1, 1, 3, 3, 4, 1, 3]
+scorers = 1
+score_note = "Needs lattice calculations at physical masses."
+
+[[problem]]
+id = "Q0828"
+title = "Which of the charm particles near 3.9 GeV are ordinary ones?"
+question = "Theory says a charm quark and its antiparticle should form a set of three excited states near 3.9 GeV. Several particles have been seen there, but their mass gaps and decays do not fit. Which ones belong to the set, and what are the others?"
+quote = "The relation of these states to the radially excited charmonium triplet states"
+paper = "2410.06923"
+where = "Acknowledgments"
+year = 2024
+cites = 36
+settled_by = "A joint analysis of the published decay data that treats all the overlapping states together and compares them with quark theory."
+also = []
+state = "open"
+state_note = "Searched for assignments of the 2P charmonium states. Joint fits exist but disagree: one makes X(3915) and X(3960) a spin-2 state and a molecule (2212.00631), others favour different quark-model assignments (2402.02765)."
+looked = "2026-12-26"
+context_after = "The small mass gap between the"
+latest = ["2212.00631", "2402.02765", "2602.19887"]
+scores = [1, 2, 3, 3, 4, 3, 3]
+scorers = 1
+score_note = "Overlapping states and unpublished event data make any assignment model-dependent."
+
+[[problem]]
+id = "Q0829"
+title = "How much of the double-charm four-quark particle is a tight bundle?"
+question = "The longest-lived exotic particle known holds two charm quarks and two light antiquarks. It mostly looks like two ordinary particles loosely joined, but part of it may be a tight four-quark core. How large is that part?"
+quote = "a compact component may also be present and its size is a question for future studies"
+paper = "2410.06923"
+where = "Remarks"
+year = 2024
+cites = 36
+settled_by = "A computer simulation from quark theory that measures the size of the tight part, along with a refit of the measured shape of its mass peak."
+also = []
+state = "open"
+state_note = "Searched for the compact share of Tcc. One refit finds compact and molecular solutions fit LHCb data equally well (2511.13003); another finds over 95% molecular (2609.08289). No lattice measurement of the core found."
+looked = "2026-12-26"
+context = "allows for both diquark-antidiquark and molecule configurations, especially given the small binding energy observed"
+latest = ["2511.13003", "2609.08289"]
+scores = [1, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Refits of the peak already disagree, and a firm answer needs lattice work."
+
+[[problem]]
+id = "Q0830"
+title = "Are some newly found particles just echoes of others bouncing around?"
+question = "Experiments often explain each bump in their data by adding another new particle to the fit. Bumps can also appear when ordinary particles turn into one another and bounce off each other. How many of the claimed particles are real?"
+quote = "whether the inclusion of such multiple seed poles in the amplitude is indeed justified, or whether the observed structures could instead be explained by various multichannel re-scattering effects"
+paper = "2603.09315"
+where = "Introduction"
+year = 2026
+cites = 26
+settled_by = "Refits of published data in which bouncing is treated fully, showing which bumps still need a new particle."
+also = []
+state = "partly"
+state_note = "Refits with rescattering included exist for single particles: Zc(3900) and Zcs(3985) still need real poles (2604.25607), and LHCb kept Z(4430) in a new channel (2511.20428). No survey of all claimed particles found."
+looked = "2026-12-26"
+latest = ["2604.25607", "2511.20428", "2603.09315"]
+flag = "Broad programme, not a single question."
+scores = [1, 2, 2, 4, 3, 3, 4]
+scorers = 1
+score_note = "Broad programme needing unpublished event data, with no single answer."
+
+[[problem]]
+id = "Q0831"
+title = "Why does one exotic bottom particle avoid a decay it should favour?"
+question = "Two exotic particles containing bottom quarks sit almost exactly at the energy of a pair of ordinary particles. The heavier one should often break into the lighter pair, yet almost no sign of that is seen. What is blocking it?"
+quote = "No satisfactory theoretical explanation to this observation has been suggested so far that could go beyond the unnatural light-quark spin symmetry"
+paper = "2603.09315"
+where = "Theoretical description and spin partners"
+year = 2026
+cites = 26
+settled_by = "A calculation of the forces between these pairs from quark theory that gives the missing decay without assuming a special symmetry."
+also = []
+state = "partly"
+state_note = "Lattice-guided Born-Oppenheimer work reports a sign that the missing decay follows from the mix of two tetraquark configurations (2603.29581). The authors call the evidence early, and it's a conference paper."
+looked = "2026-12-26"
+latest = ["2603.29581", "2601.03697"]
+scores = [1, 1, 3, 3, 3, 1, 3]
+scorers = 1
+score_note = "Needs lattice forces between bottom mesons, and an explanation is emerging."
+
+[[problem]]
+id = "Q0832"
+title = "Is one heavy bottom particle really two hiding close together?"
+question = "A particle made of a bottom quark and its antiparticle, near 10.9 GeV, breaks up in odd ways. One idea is that an exotic four-quark particle of almost the same mass sits right beside it. Do the data need two particles, or just one with a mixed make-up?"
+quote = "whether the data indeed support the co-existence of two different vector states with very close masses"
+paper = "2603.09315"
+where = "Theoretical description and spin partners"
+year = 2026
+cites = 26
+settled_by = "A joint fit to the published electron-positron data near this energy, comparing one-particle and two-particle descriptions that obey the rules of scattering."
+also = []
+state = "open"
+state_note = "Searched for coupled-channel fits near 10.9 GeV. A unitary fit to all the electron-positron data exists (2204.11915), but it didn't compare one state with two. No later test found."
+looked = "2026-12-26"
+latest = ["2204.11915", "2603.09315"]
+scores = [1, 3, 3, 2, 4, 2, 3]
+scorers = 1
+score_note = "First calculation: fit published cross-sections with one and two poles. Stays inside bottom-quark spectroscopy."
+
+[[problem]]
+id = "Q0833"
+title = "What is the first charged four-quark charm particle?"
+question = "The Z(4430) has a charm quark, a charm antiquark and an electric charge, so it needs at least four quarks. It could be a tight bundle, a loose pair, an ordinary charm particle in a cloud, or just an effect of other particles bouncing. Which fits?"
+quote = "Despite extensive theoretical and experimental studies, the underlying nature of the"
+paper = "2603.09315"
+where = "Observation of T_c c1"
+year = 2026
+cites = 26
+settled_by = "A fit to the published decay data that tests all four pictures with the same assumptions, including how its phase changes with energy."
+also = []
+state = "open"
+state_note = "Searched for Z(4430) fits that test all four pictures. LHCb saw it again in a second decay and studied its make-up (2511.20428), and a molecular model exists (2601.20740). No like-for-like comparison found."
+looked = "2026-12-26"
+context = "The amplitude analysis has established its spin--parity quantum numbers to be"
+latest = ["2511.20428", "2601.20740"]
+scores = [1, 3, 3, 3, 4, 2, 2]
+scorers = 1
+score_note = "First calculation: refit published amplitude and phase points with four line shapes. Full event data is not public, so the answer may stay unclear."
+
+[[problem]]
+id = "Q0834"
+title = "Is the odd 17 MeV signal in nuclei linked to four-quark particles?"
+question = "Some nuclear experiments report a hint of a light particle, X17, with a mass near 17 MeV. A simple model of exotic charm particles needs an energy of nearly the same size. Is this chance, or do both come from the same quark effect?"
+quote = "This numerical proximity may therefore reflect common low-energy (four-quark) dynamics, although the microscopic connection remains to be established"
+paper = "2610.15436"
+where = "Abstract or front matter"
+year = 2026
+cites = 0
+settled_by = "A calculation from quark theory that gives the energy scale in both cases, or one showing that the model's number can take other values."
+also = []
+state = "open"
+state_note = "Searched for links between X17 and exotic charm particles. Only the source (2610.15436) was found, which notes the numbers are close but derives neither. It has no citing papers yet."
+looked = "2026-12-26"
+latest = ["2610.15436"]
+flag = "Rests on a possible numerical coincidence."
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "Two numbers being close is weak evidence of a link, and quark theory cannot be computed simply here."
+
+[[problem]]
+id = "Q0835"
+title = "How does the nuclear force change an atom made of three odd particles?"
+question = "In an exotic atom, a particle such as a kaon replaces the electron. For two bodies, theory shows how a nearly bound nuclear state shifts the energy levels. What happens with three, such as a kaon and two protons?"
+quote = "The case of three-body exotic atoms with a combination of Coulomb interaction and short-range hadronic interaction remains to be clarified"
+paper = "1606.08593"
+where = "Dibaryons"
+year = 2016
+cites = 215
+settled_by = "An accurate calculation of three charged bodies with an added short-range force, showing how the levels move as that force grows."
+also = []
+state = "partly"
+state_note = "1609.09350 shows how levels rearrange for three identical charged particles with an added short-range force. The mixed case of a kaon and two protons was not found worked out this way."
+looked = "2026-12-26"
+latest = ["1609.09350", "1411.2411", "1201.3173"]
+scores = [1, 4, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: few-body variational solution with Coulomb plus a tunable short-range force, following level rearrangement."
+
+[[problem]]
+id = "Q0836"
+title = "Why do charm particles stop fitting the rules above a certain energy?"
+question = "Below a certain mass, all the known particles made of a charm quark and its antiparticle fit a simple model. Above it they can fall apart into two charmed particles, and the model fails for most of them. What replaces it?"
+quote = "most of them are not understood, and even well-known states such as the"
+paper = "1511.06779"
+where = "Theory and Phenomenology"
+year = 2015
+cites = 101
+settled_by = "A model or simulation that includes the break-up into pairs from the start and gives the measured masses and widths with few adjustable numbers."
+also = []
+state = "partly"
+state_note = "2606.06180 fits one family of states between 4.1 and 4.6 GeV with break-up into pairs included. No model covering all the states with few adjustable numbers was found."
+looked = "2026-12-26"
+context = "there are eight charmonium states below"
+latest = ["2606.06180"]
+scores = [1, 1, 2, 3, 3, 1, 2]
+scorers = 1
+score_note = "Hadron spectroscopy with coupled channels needs many inputs, and \"few adjustable numbers\" is arguable."
+
+[[problem]]
+id = "Q0837"
+title = "What causes the leftover pattern when two strange particles fly out together?"
+question = "Pairs of Lambda particles from heavy collisions show how strongly they attract each other, which matters for a possible six-quark particle. The fits also need an extra leftover term that nobody has explained. What makes it, and does it spoil the answer?"
+quote = "a Gaussian term with two parameters taking account of the residual correlation at large"
+paper = "1702.00486"
+where = "correlation"
+year = 2017
+cites = 211
+settled_by = "A simulation that tracks pairs coming from the decay of heavier particles and gives the leftover pattern, followed by a refit without the extra term."
+also = []
+state = "open"
+state_note = "1905.07209 fits Lambda pairs from smaller collisions. No simulation explaining the leftover term in heavy collisions was found."
+looked = "2026-12-26"
+context = "the data were analyzed within the LL model Eq"
+latest = ["1905.07209"]
+scores = [1, 1, 3, 3, 4, 1, 2]
+scorers = 1
+score_note = "Needs full heavy-ion event simulations and raw detector details."
+
+[[problem]]
+id = "Q0924"
+title = "Why do light nuclei nearly look the same at different scales?"
+question = "Protons and neutrons attract each other with almost exactly the strength at which a two-particle bound state is on the edge of forming. This gives light nuclei an approximate repeating pattern at different sizes. Does it follow from the theory of quarks, or is it an accident of the quark masses?"
+quote = "it is unclear how the symmetry emerges in QCD"
+paper = "2003.09974"
+where = "Unclear naturalness?"
+year = 2020
+cites = 39
+settled_by = "Lattice calculations of nuclear forces at several quark masses that show when and why the near-critical strength appears."
+also = []
+state = "open"
+state_note = "Searched for the quark-level cause of the near-critical force. 2511.12522 and 2504.13353 show how it simplifies nuclear forces but don't derive it. We found no conclusive lattice study."
+looked = "2026-12-26"
+latest = ["2511.12522", "2504.13353"]
+scores = [1, 1, 2, 3, 4, 1, 3]
+scorers = 1
+score_note = "Needs large lattice QCD runs at several quark masses. The answer is about nuclear forces only."
+
+[[problem]]
+id = "Q0925"
+title = "What repeating energy pattern do five or more nucleons follow?"
+question = "Three particles that barely attract can form an endless ladder of bound states, each larger by the same factor. For identical bosons, the number of ladders doubles with each added particle, for unknown reasons. What is the pattern for five or more particles with four kinds of spin and charge, like nucleons?"
+quote = "four-component fermions the pattern of towers is not known"
+paper = "2003.09974"
+where = "Unraveling unnaturalness"
+year = 2020
+cites = 39
+settled_by = "Precise few-body calculations for five and six nucleon-like particles at the critical strength."
+also = []
+state = "open"
+state_note = "Searched for five and six nucleon-like particles at critical strength. Studies near that limit cover up to four and some six-body nuclei (1903.08900, 1910.12627) without giving a general pattern."
+looked = "2026-12-26"
+context = "The replicating towers are a reflection of DSI"
+latest = ["1903.08900", "1910.12627"]
+scores = [1, 2.5, 4.5, 2, 3.5, 2.5, 3.5]
+scorers = 2
+score_note = "Five and six body calculations at critical strength are heavy for four cores, and the answer stays inside few-body physics."
+
+[[problem]]
+id = "Q1046"
+title = "Could a hidden conducting layer inside neutron stars leave a visible sign?"
+question = "Deep inside a neutron star, matter may change into a form where quarks pair up. New arguments say the boundary between the two must carry special surface particles that conduct heat in an unusual sideways manner. Would this change how the star cools, spins or shakes?"
+quote = "It is an interesting open question whether such anomalous surface layers inside dense stars have observable consequences."
+paper = "2312.16898"
+where = "Implications for the QCD Phase Diagram and Neutron Stars"
+year = 2023
+cites = 27
+settled_by = "A calculated size for the layer's effect on cooling, spin or vibration, compared with what telescopes can measure."
+also = []
+state = "open"
+state_note = "Searched neutron stars with domain walls, colour superconductors, anomaly inflow and thermal Hall terms. No calculated size for cooling, spin or vibration effects was found."
+looked = "2026-12-26"
+latest = ["2312.16898"]
+flag = "Nothing found beyond the source, in INSPIRE or a web search."
+scores = [2, 3, 3, 2, 4, 3, 4]
+scorers = 1
+score_note = "Estimate surface heat flow and compare it with bulk cooling rates. Probably far too small to see, which is still an answer."

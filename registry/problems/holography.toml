@@ -1,0 +1,1856 @@
+[area]
+name = "Holography"
+
+[[problem]]
+id = "Q0012"
+title = "Why does gravity pick out surfaces of extreme entropy?"
+question = "In holography, entropy is found by choosing a surface where the sum of area and quantum entropy is stationary. The entropy of a gravitating region can also be defined from its algebra of observables, meaning the set of things measurable there. What feature of these algebras forces the surface to be the stationary one?"
+quote = "it would be interesting to understand the extremization procedure in terms of some property of these von Neumann algebras"
+paper = "2306.01837"
+where = "Holographic applications"
+year = 2023
+cites = 197
+settled_by = "A derivation of the quantum extremal surface rule in real time from properties of the gravitational algebras."
+also = []
+state = "open"
+state_note = "Searched gravitational algebras and extremal surfaces. 2512.04435 builds algebras for regions bounded by extremal surfaces, taking those surfaces as given. No derivation of extremality found."
+looked = "2026-12-26"
+latest = ["2512.04435"]
+scores = [4, 2, 3, 4, 4, 3, 3]
+scorers = 1
+score_note = "Would explain a central holographic rule, but needs a new idea in operator algebras."
+
+[[problem]]
+id = "Q0065"
+title = "How does a hologram describe someone living inside it?"
+question = "Holography describes a space with gravity using a theory on its boundary. That works well for measurements made from the edge. How does the boundary theory encode what a person inside sees, for example in a closed universe or behind a horizon?"
+quote = "Most notably, it is unclear how to holographically describe the experience of a bulk observer in generic settings"
+paper = "2501.02632"
+where = "Lessons for holography"
+year = 2025
+cites = 102
+settled_by = "A precise dictionary giving an inside observer's measurements from boundary data, tested in a model that can be solved."
+also = []
+state = "open"
+state_note = "Proposals exist: 2503.09681 builds an observer rule into holographic maps and 2512.17993 refines what each observer can test. The rules differ between groups, and no agreed dictionary was found."
+looked = "2026-12-26"
+latest = ["2503.09681", "2512.17993"]
+scores = [4, 1, 2, 5, 4, 2, 3.5]
+scorers = 2
+score_note = "A central question, but there is no agreed definition of an inside observer and no first calculation that would settle it."
+
+[[problem]]
+id = "Q0075"
+title = "How does gravity encode information in regions that change with time?"
+question = "In holography, a region of space with gravity can hold information about a larger region called its entanglement wedge. This has been derived for general gravitating regions only when nothing changes with time. What is the right derivation in a changing spacetime?"
+quote = "An important direction for future work is the open problem of extending our methods to time-dependent settings"
+paper = "2506.10064"
+where = "Time Dependence"
+year = 2025
+cites = 17
+settled_by = "A path integral derivation for time-dependent spacetimes that yields a definite wedge and the expected entropy inequalities."
+also = []
+state = "partly"
+state_note = "2609.10684 proposes a path integral for gravitating regions. In a class of examples it gives the maximin surface, as the time-dependent proposal predicts. A general derivation is not claimed."
+looked = "2026-12-26"
+latest = ["2609.10684", "2605.28958"]
+scores = [3, 2, 3, 3, 2, 2, 3]
+scorers = 1
+score_note = "Needs a new path integral derivation. A competing proposal already covers a class of examples."
+
+[[problem]]
+id = "Q0076"
+title = "Can a protected state count reveal black holes surrounded by orbiting gas?"
+question = "The superconformal index is a count of special states in a gauge theory that can be computed exactly and that also counts black holes. Fast-spinning black holes are thought to become a black hole plus a rotating cloud of gas, called a grey galaxy. Does the index at fixed rotation potential show this change?"
+quote = "It would be highly desirable to see an explicit phase transition in the superconformal index"
+paper = "2602.05979"
+where = "Discussion"
+year = 2026
+cites = 13
+settled_by = "Evaluating the index at large size near the edge of its convergence region, or finding the matching geometries in imaginary time."
+also = []
+state = "partly"
+state_note = "2502.01614 evaluates the index at small N and sees deviations from black hole entropy at unequal spins. 2501.17217 conjectures the large-N formula. Imaginary-time geometries for these states are still lacking, says 2602.05979."
+looked = "2026-12-26"
+latest = ["2502.01614", "2501.17217", "2602.05979"]
+scores = [2.5, 3, 4, 3, 3, 4.5, 3.5]
+scorers = 2
+score_note = "First calculation: expand the exact index at higher rank and look for a transition at fixed rotation potential."
+
+[[problem]]
+id = "Q0078"
+title = "Can a four-dimensional calculation really capture an eleven-dimensional quantum correction?"
+question = "A known quantum correction in M-theory comes, in eleven dimensions, from a single 'ghost' field, a bookkeeping device needed for consistency. Redoing it in four dimensions needs infinitely many fields and their ghosts. Does this give the same answer, and why should it be trusted?"
+quote = "it is still unclear to us why such an analysis is justified"
+paper = "2312.08909"
+where = "Outlook"
+year = 2023
+cites = 64
+settled_by = "A complete four-dimensional sum including ghosts that gives the known coefficient, with a proof that the two orders of calculation agree."
+also = []
+state = "partly"
+state_note = "2606.01167 sums the full Kaluza-Klein tower in four-dimensional language and recovers the known quarter log N, from a two-form ghost mode. It verifies part of its regularisation in examples and says it has no general proof."
+looked = "2026-12-26"
+context = "repeat our 4d KK supergravity analysis to account for the contribution of these 'KK ghosts' to the coefficient of the"
+latest = ["2606.01167"]
+scores = [2, 2, 4, 2, 2, 4, 2]
+scorers = 1
+score_note = "The sum has already been done and matches; only the justification for the method is left."
+
+[[problem]]
+id = "Q0081"
+title = "Can a theory on the edge of flat space produce graviton scattering by itself?"
+question = "Taking a known example of holography and flattening the curved space gives graviton scattering in our kind of empty space. It is written in terms of a strange boundary theory where light does not move, called Carrollian. Can that boundary theory be defined and used on its own to calculate the same scattering?"
+quote = "it is still unclear how to obtain the scattering amplitudes of this paper from a 3D Carrollian boundary theory from first principles"
+paper = "2504.10291"
+where = "Conclusion"
+year = 2025
+cites = 51
+settled_by = "A definition of the boundary theory from which at least a four-graviton amplitude is calculated without using the curved-space theory."
+also = []
+state = "open"
+state_note = "2604.22582 studies a Carrollian version of ABJM theory, while 2512.05072 argues such boundary theories must be non-local. No theory was found that produces a four-graviton amplitude on its own."
+looked = "2026-12-26"
+latest = ["2512.05072", "2604.22582"]
+scores = [4, 1, 4, 4, 4, 2, 3]
+scorers = 1
+score_note = "Nobody has a flat-space boundary theory that computes graviton scattering on its own; no first step known."
+
+[[problem]]
+id = "Q0082"
+title = "Does the edge of flat space have more symmetry than its curved-space parent?"
+question = "Flattening curved-space holography gives a boundary theory with one kind of rotation symmetry among its supersymmetries. The flat-space gravity theory has a larger one. Does the boundary theory gain the larger symmetry, going from SO(8) to SU(8) in the main example?"
+quote = "It would be interesting to investigate whether the"
+paper = "2504.10291"
+where = "Superconformal Carrollian algebra"
+year = 2025
+cites = 51
+settled_by = "The extra symmetry generators found in the boundary theory, or a correlation function that breaks the larger symmetry."
+also = []
+state = "open"
+state_note = "Searched Carrollian ABJM and enhanced rotation symmetry. 2604.22582 and 2603.28269 are the closest papers opened. Neither abstract gives the extra SU(8) generators or a correlator that breaks the symmetry."
+looked = "2026-12-26"
+context_after = "in order to make contact with the algebra at the boundary"
+latest = ["2604.22582", "2603.28269"]
+scores = [3, 3, 4, 2, 5, 4, 2]
+scorers = 1
+score_note = "First calculation: take the flat limit of known stress-tensor multiplet correlators and test their components for SU(8) relations."
+
+[[problem]]
+id = "Q0083"
+title = "Have all the spacetimes that make up a black hole's exact count been found?"
+question = "A protected count of states in the theory dual to M-theory can be written as a sum over many spacetimes, each labelled by a pair of whole numbers. Is the known list complete, and does the full sum give the exact count?"
+quote = "we do not know if this is an exhaustive set of saddles"
+paper = "2301.00763"
+where = "Introduction and summary of results"
+year = 2023
+cites = 48
+settled_by = "A formula for the count whose terms each match one spacetime, checked against exact values at small sizes."
+also = []
+state = "partly"
+state_note = "2610.27097 finds all solutions of the matching equations for a related count up to N = 21, some with no known gravity partner. This suggests the known list is incomplete, but no full formula matched to spacetimes was found."
+looked = "2026-12-26"
+context_after = "the observation that the index is arranged as a sum over such saddles with a number-theoretic constraint on"
+latest = ["2610.27097", "2512.19946"]
+flag = "Rests on a recent preprint"
+scores = [2.5, 3, 4, 3, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: match numerical solutions of the matching equations at small sizes to known spacetimes. Recent work has begun this."
+
+[[problem]]
+id = "Q0085"
+title = "Do branes wrapped around spinning black holes match the dual theory's exact count?"
+question = "Branes wrapped inside certain black holes give definite predictions for tiny corrections to a count of states. The matching quantum theory has an exact formula for that count. For black holes with two different spins, does the formula give the same corrections?"
+quote = "and unequal angular momenta these give predictions and it would be interesting to derive this from the Bethe-ansatz formula"
+paper = "2612.17254"
+where = "Black saddle"
+year = 2026
+cites = 3
+settled_by = "The tiny corrections extracted from the exact formula for unequal spins and compared with the brane predictions."
+also = []
+state = "open"
+state_note = "2402.03977 studies the exact formula with unequal spins and finds large extra terms whose cancellation is not understood. The source itself says deriving its unequal-spin predictions from that formula would be interesting."
+looked = "2026-12-26"
+context = "the flat-connection phase of the"
+latest = ["2402.03977", "2104.13932", "2612.17254"]
+scores = [2.5, 4, 4.5, 2.5, 4.5, 4, 2.5]
+scorers = 2
+score_note = "First calculation: expand the exact formula numerically at unequal spins and compare the tiny corrections with brane predictions."
+
+[[problem]]
+id = "Q0086"
+title = "Which quantum theories have a gravity twin?"
+question = "Holography says some theories of forces are exactly the same as string theory in a space with one more dimension. Does every such theory have a string twin when it has many colours, or only special ones? What decides it?"
+quote = "have exact holographic duals is an interesting open problem"
+paper = "1608.02963"
+where = "Introduction"
+year = 2016
+cites = 55
+settled_by = "A general construction of the string theory from the force theory, or a proof that some theory has no twin."
+also = ["2306.16687"]
+state = "open"
+state_note = "This is a broad, long-standing question. Searches for a general construction or a proof that some theory has no string twin found nothing. Known cases, such as two-dimensional Yang-Mills (2506.21663), are special."
+looked = "2026-12-26"
+context = "The holographic duality can be understood as a precise string reformulation of the large-"
+latest = ["2506.21663"]
+flag = "Very broad: settling it needs a general theorem."
+scores = [5, 1, 2, 5, 4, 2, 2]
+scorers = 1
+score_note = "Would decide how general holography is, but needs a sweeping theorem nobody knows how to begin."
+
+[[problem]]
+id = "Q0087"
+title = "Why do brane calculations disagree with exact results for large charges?"
+question = "Wilson loops track a charge carried round a closed path. For very large charges they are described by a brane in curved space. The main term agrees with an exact formula, but the first quantum corrections reported so far do not. Which side is missing something?"
+quote = "It would be very interesting to resolve this apparent contradiction"
+paper = "1608.02963"
+where = "Higher representations and D-branes"
+year = 2016
+cites = 55
+settled_by = "A complete calculation, including the brane's effect on the space around it, that matches the exact correction."
+also = []
+state = "partly"
+state_note = "2610.20493 redoes the exact side and confirms the mismatch for both kinds of brane, pointing to the gravity side. The missing piece may be the brane's effect on space, which has not been calculated."
+looked = "2026-12-26"
+context = "expansion on the matrix-model side contains some subtle contributions which have been overlooked, or the backreaction of the D-branes on the geometry"
+latest = ["2610.20493", "1404.4952", "1708.05778"]
+scores = [2, 2, 5, 3, 3, 3, 2]
+scorers = 1
+score_note = "Clean mismatch, but the missing brane back-reaction calculation is hard and specialists have failed for years."
+
+[[problem]]
+id = "Q0088"
+title = "Can the exact solution for particle energies also give their interactions?"
+question = "In the theory N=4 super Yang-Mills with many colours, a set of equations called the quantum spectral curve gives the energy of every state at any coupling strength. The other basic data describe how three states interact. Can the same equations give those too?"
+quote = "A longstanding open problem is to find out whether the QSC can provide a new approach to computing 3-point structure constants in"
+paper = "1911.13065"
+where = "From the QSC to correlators: example"
+year = 2019
+cites = 38
+settled_by = "A formula in terms of the spectral curve's functions that matches known three-state interactions at weak and strong coupling."
+also = ["2103.15800"]
+state = "partly"
+state_note = "2611.21843 writes structure constants using only quantum spectral curve data and matches weak and strong coupling, for two protected operators and one Konishi-type state. It rests on a conjectured formula. Cases with two or three unprotected operators remain."
+looked = "2026-12-26"
+latest = ["2611.21843", "2504.07922", "2611.41892"]
+flag = "Preprint from November 2026"
+scores = [2, 2, 4, 4, 2, 3, 4]
+scorers = 1
+score_note = "A preprint already covers the simplest case, and the general case is a specialist programme."
+
+[[problem]]
+id = "Q0089"
+title = "Can one formula tell how a state's energy changes as the coupling changes?"
+question = "For N=4 super Yang-Mills, exact equations give a state's energy at one coupling strength at a time. The rate at which it changes with coupling equals a basic interaction strength. Can that rate be found from the solution at a single coupling?"
+quote = "At present it is not yet known how to compute"
+paper = "1911.13065"
+where = "From the QSC to correlators: example"
+year = 2019
+cites = 38
+settled_by = "A closed formula using the functions at one coupling, tested against the numerical slope for simple states."
+also = []
+state = "open"
+state_note = "Searched for slopes and structure constants from the quantum spectral curve. The source reports it only for special cusps in the ladder limit. 2611.41892 treats fishnet theories and 2611.21843 only correlators with two protected operators, not this one."
+looked = "2026-12-26"
+context_after = "for the cusped Wilson line setup this was done in in the ladders limit which we are considering"
+latest = ["1911.13065", "2611.41892", "2611.21843"]
+scores = [2, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: fit numerical slopes from the spectral curve against candidate formulas. Specialist but testable."
+
+[[problem]]
+id = "Q0093"
+title = "What wall breaks supersymmetry in a tiny three-dimensional holographic universe?"
+question = "Some string theories in highly curved three-dimensional space match many copies of a simple theory plus a 'wall' that stops strings escaping. In one version the wall should break supersymmetry by itself, leaving massless particles behind. Which operator describes it?"
+quote = "find the spacetime wall operator for chiral GSO 0 with the requisite properties"
+paper = "2109.00065"
+where = "Deviation from holomorphy for general operators"
+year = 2021
+cites = 78
+settled_by = "An explicit operator with the right symmetries whose correlation functions agree with the string calculation."
+also = []
+state = "open"
+state_note = "Searched later work on symmetric orbifolds deformed by a wall. 2505.09226, 2504.20227 and 2607.12103 develop related duals, but we saw no operator for the supersymmetry-breaking wall in their abstracts."
+looked = "2026-12-26"
+latest = ["2505.09226", "2504.20227", "2312.05317", "2607.12103"]
+flag = "Checked at abstract level only"
+scores = [2, 2, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "A specialist operator search in one worldsheet duality, checkable but with few people asking."
+
+[[problem]]
+id = "Q0094"
+title = "What do strings that don't wind mean in highly curved three-dimensional space?"
+question = "In a set of very curved three-dimensional string universes, the holographic match has been worked out for strings that wind round the edge. Strings that do not wind seem to repeat part of the same information. What are they in the boundary theory?"
+quote = "One of the remaining open problems is the role played by worldsheet operators in the zero winding sector"
+paper = "2109.00065"
+where = "Deviation from holomorphy for general operators"
+year = 2021
+cites = 78
+settled_by = "A complete dictionary for the non-winding strings, or a proof that each equals a winding one."
+also = []
+state = "open"
+state_note = "2612.16036 and 2612.17034 write wound-string correlators in terms of unwound ones, which helps on the string side. We found no complete boundary dictionary for the unwound strings."
+looked = "2026-12-26"
+latest = ["2612.16036", "2612.17034"]
+scores = [2, 2, 3, 2, 3, 2, 3]
+scorers = 1
+score_note = "Needs a full worldsheet dictionary, and specialists are advancing on it."
+
+[[problem]]
+id = "Q0095"
+title = "Does a proposed exact match for very curved string universes pass detailed tests?"
+question = "A duality has been proposed between strings in extremely curved three-dimensional space and a deformed set of identical copies of a simple theory. It was built from the list of states. Do interactions between three or more strings also agree?"
+quote = "It would be interesting to compute such correlators and test this expectation"
+paper = "2109.00065"
+where = "Deviation from holomorphy for general operators"
+year = 2021
+cites = 78
+settled_by = "The same three- and four-point functions calculated on both sides, beyond those used to set up the proposal."
+also = ["2404.07296"]
+state = "partly"
+state_note = "2504.20227 matches three-point functions for the superstring at second order in the deformation, and 2510.15732 matches part of the four-point functions. A complete match was not found."
+looked = "2026-12-26"
+context = "to be unique given the features of the model that have already been deduced from the bulk analysis"
+latest = ["2504.20227", "2510.15732", "2312.05317"]
+scores = [3, 2.5, 4, 3.5, 3, 4, 4.5]
+scorers = 2
+score_note = "A checkable exact duality, but further correlators need high-order perturbation theory that specialists are already pushing."
+
+[[problem]]
+id = "Q0096"
+title = "What causes the tiny effects that ordinary calculations miss in this string duality?"
+question = "String calculations usually miss effects as small as an exponential of one over the string coupling. In a proposed dual theory made of p copies of a simple system, these would be of size exp(-square root of p). What in the dual theory produces them?"
+quote = "It would be interesting to understand their origin in this theory"
+paper = "2109.00065"
+where = "Deviation from holomorphy for general operators"
+year = 2021
+cites = 78
+settled_by = "A set of solutions in the copied theory whose size and strength match branes in the string theory."
+also = []
+state = "open"
+state_note = "Searched for D-brane and instanton effects in the deformed orbifold. 2110.05509 matches D-branes with boundary states at k = 1, but that is a different background. No solutions with the required size were found."
+looked = "2026-12-26"
+context = "is reproduced by the boundary theory we have proposed, such effects should go like"
+latest = ["2110.05509", "2506.15776"]
+scores = [2.5, 2, 3, 2.5, 3.5, 3, 2.5]
+scorers = 2
+score_note = "Needs new non-perturbative solutions in a deformed orbifold theory. No clear starting calculation, and a narrow audience."
+
+[[problem]]
+id = "Q0103"
+title = "What makes a quantum state describe a smooth spacetime?"
+question = "Only some states of a holographic theory look like a smooth curved space. Several tests are known that every such state must pass, including special entropy inequalities and few low-energy states. Which set of tests is enough to guarantee a smooth space?"
+quote = "but it remains to be seen whether this list is sufficient"
+paper = "1609.01287"
+where = "Local quenches"
+year = 2016
+cites = 431
+settled_by = "A list of conditions with a proof that any state passing them has a spacetime obeying Einstein's equations."
+also = []
+state = "open"
+state_note = "Searched conditions for smooth spacetime duals and geometric states. We found necessary tests but no list proved sufficient. 2512.24490 concerns which entropy patterns simple graphs can realise."
+looked = "2026-12-26"
+context = "the full set of criteria which are necessary and sufficient for one to trust the geometric description"
+latest = ["2512.24490"]
+scores = [3.5, 1.5, 3, 5, 4, 2.5, 4]
+scorers = 2
+score_note = "Fundamental to emergent space, but proving a list of conditions sufficient is close to proving holography."
+
+[[problem]]
+id = "Q0107"
+title = "Which strengths of force make a quantum theory turn into gravity?"
+question = "A theory with a gravity twin must have few states at low energy and a rapid rise later. This is a statement about its spectrum, not about the dials that define it. For which values of its couplings and particle content does a theory pass this test?"
+quote = "This remains as of this writing an interesting open question"
+paper = "1609.01287"
+where = "Criteria for geometric duals"
+year = 2016
+cites = 431
+settled_by = "A region of couplings in a definite family of theories shown to have few enough low-energy states, and a proof that others do not."
+also = []
+state = "open"
+state_note = "Searched for sparse spectrum, large gap and deformed symmetric orbifold work. Conditions on the spectrum are known, but we found no map from couplings to that condition for a definite family of theories."
+looked = "2026-12-26"
+context = "translate the spectral bound into a statement about a statement of the QFT parameter/moduli space"
+latest = []
+scores = [3.5, 2, 2.5, 4, 4, 3, 3.5]
+scorers = 2
+score_note = "Asks for a map from couplings to gravity duals. Known criteria exist, but strong coupling blocks the calculation."
+
+[[problem]]
+id = "Q0110"
+title = "Does a junction in a quantum network always lose complexity at low energies?"
+question = "For a quantum system with an edge, a number called g counts the edge's states and always falls as you look at lower energies. Several wires meeting at a node form a network, which also has a gravity description. Is there a matching number for the node that always falls?"
+quote = "Resolving these questions remains a compelling task for future investigations"
+paper = "2611.32224"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A definition of the number for networks with a proof that it decreases, or an example in which it rises."
+also = []
+state = "partly"
+state_note = "2601.21206 defines network entropies and checks, partly numerically, that two of them fall in gravity models. We found no proof for general networks and no counterexample."
+looked = "2026-12-26"
+context = "identifying the precise analogue of the boundary central charge from the numerical network HEE, determining the correct form of the g-function"
+latest = ["2601.21206"]
+flag = "The groups count covers one team only"
+scores = [2, 3, 4, 1, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: random holographic networks with thin branes, checking whether the candidate number ever rises."
+
+[[problem]]
+id = "Q0112"
+title = "Are two rival versions of flat-space holography the same theory in disguise?"
+question = "Celestial holography rewrites physics in flat space as a theory on the sphere of the night sky. One version uses scattering of real particles, and another uses correlations of fields taken to the edge. For massless particles, how do you get the first from the second?"
+quote = "see if the two prescriptions for celestial correlators can be related and how the S-matrix is embedded within celestial correlators"
+paper = "2301.01810"
+where = "Conclusions"
+year = 2023
+cites = 68
+settled_by = "An explicit formula that extracts massless scattering from the field version, checked on simple diagrams."
+also = []
+state = "partly"
+state_note = "2310.02186 and 2406.06690 relate the two versions for massless particles by an explicit transform. 2410.20296 finds soft terms that are usually dropped, so the general statement does not look finished."
+looked = "2026-12-26"
+latest = ["2310.02186", "2406.06690", "2410.20296"]
+scores = [2, 3, 4, 3, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: apply the published transform to exchange diagrams and keep the dropped soft terms."
+
+[[problem]]
+id = "Q0114"
+title = "Can one celestial theory handle both spins of graviton at once?"
+question = "Gravitons come in left- and right-handed kinds. In celestial holography each kind alone gives a neat infinite symmetry algebra, called w(1+infinity). Nobody has fitted both into one consistent theory, although real gravity contains both. Can it be done?"
+quote = "These cases correspond to OPEs derived respectively from holomorphic and anti-holomorphic collinear limits, which have not been understood simultaneously in the celestial theory"
+paper = "2302.06661"
+where = "Introduction"
+year = 2023
+cites = 49
+settled_by = "One consistent algebra or set of product rules containing both kinds, matched to a scattering process that uses both."
+also = ["2606.24285"]
+state = "partly"
+state_note = "2604.12854 builds a closed mixed-helicity algebra for gravity when one helicity is restricted to the wedge sector, using a shadow charge. Its abstract notes known difficulties in combining both sectors, and claims no unrestricted algebra."
+looked = "2026-12-26"
+context = "a puzzle arises about how to consider the self-dual and anti-self-dual cases simultaneously"
+latest = ["2604.12854"]
+scores = [3.5, 2, 4, 3.5, 3, 4, 3.5]
+scorers = 2
+score_note = "Needed if celestial holography is to describe real gravity, but known obstructions block a simple combined algebra."
+
+[[problem]]
+id = "Q0117"
+title = "What does a famous strong-weak swap mean for gluon scattering?"
+question = "Some gluon scattering can be written using Liouville theory, a two-dimensional theory with a dial b. Swapping b for 1/b leaves that theory unchanged and exchanges weak with strong coupling. Does this swap correspond to anything in real gluon scattering?"
+quote = "whose celestial meaning is not yet understood"
+paper = "2606.24285"
+where = "Finite central charge and PDEs"
+year = 2026
+cites = 14
+settled_by = "Scattering amplitudes at finite b written out in both forms, with a physical reading of the swap, or proof that it has none."
+also = []
+state = "open"
+state_note = "2612.34264, 2604.27736 and 2409.05936 study the Liouville description of gluon scattering, including beyond small b. None was seen to give a meaning for swapping b and 1/b."
+looked = "2026-12-26"
+context = "Closely related Liouville-based constructions of MHV leaf amplitudes and graviton amplitudes suggest possible extensions beyond gauge-theory shockwaves"
+latest = ["2612.34264", "2604.27736", "2409.05936"]
+scores = [2, 2, 2, 2, 4, 3, 2]
+scorers = 1
+score_note = "What the swap 'means' is open to interpretation."
+
+[[problem]]
+id = "Q0121"
+title = "Does gravity's newly found infinite symmetry predict anything about gravitons?"
+question = "Low-energy gravitons in flat space seem to obey an infinite set of symmetries, called w(1+infinity). A symmetry should tie different measurements together. What does this one say about ordinary gravity, including quantum loops, beyond what is already known?"
+quote = "for gravity in AFS remains a fascinating open problem"
+paper = "2107.02075"
+where = "Holographic symmetry algebras"
+year = 2021
+cites = 392
+settled_by = "A relation between graviton amplitudes that follows from the symmetry and was not known before, tested at one loop."
+also = ["2605.16641"]
+state = "open"
+state_note = "Searched for loop-level consequences of the w(1+infinity) symmetry. Recent work (2609.13381, 2604.12854) studies the algebra itself. We found no new relation between graviton amplitudes tested at one loop."
+looked = "2026-12-26"
+context = "A similar analysis can be done for gravitons, where the analog of was identified with a"
+latest = ["2609.13381", "2204.05301", "2604.12854"]
+scores = [3.5, 2, 3, 4.5, 4, 3, 3.5]
+scorers = 2
+score_note = "Tests whether the symmetry has content. Relations at tree level seem to repeat soft theorems, and no one-loop target is named."
+
+[[problem]]
+id = "Q0124"
+title = "How do you rebuild events inside flat space from data on the sky?"
+question = "Celestial holography stores physics in flat spacetime as a theory on a sphere at infinity. In curved-space holography there is a recipe for finding a field at a point inside from data on the edge. What is the recipe here?"
+quote = "The problem of bulk reconstruction from celestial data is largely unsolved"
+paper = "2608.07568"
+where = "Key Results and Open Challenges"
+year = 2026
+cites = 0
+settled_by = "An explicit formula for a field at a point inside, using celestial data only, that gives the right commutation rules."
+also = []
+state = "open"
+state_note = "2312.13574 and 2204.13133 rebuild free fields from data on the null edge, and 2608.08593 maps the curved-space recipe to flat space. No formula using only celestial data for interacting fields was found."
+looked = "2026-12-26"
+latest = ["2312.13574", "2204.13133", "2608.08593"]
+scores = [3, 2, 3, 3, 5, 3, 3]
+scorers = 1
+score_note = "No agreed formula even for interacting fields in simple cases."
+
+[[problem]]
+id = "Q0125"
+title = "What quantum theory is the twin of an expanding de Sitter universe?"
+question = "Our universe is heading towards de Sitter space, an empty expanding space with a horizon around every observer. Several proposals place its twin theory on a future boundary, on a horizon or on a timelike wall. Which is right, and are they equivalent?"
+quote = "Yet the nature of its holographic dual remains unresolved"
+paper = "2608.01729"
+where = "Abstract or front matter"
+year = 2026
+cites = 6
+settled_by = "One theory defined without gravity that gives both the horizon entropy and the correlations of fields in three or more dimensions."
+also = ["2511.16098"]
+state = "open"
+state_note = "Several rival proposals remain, on the future boundary, the horizon and elsewhere. 2508.14478 still works on entropy rules without a known twin. No theory meeting both tests in three or more dimensions was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2509.02775"]
+scores = [5, 1, 2, 5, 5, 1, 3]
+scorers = 1
+score_note = "Central to quantum gravity in our universe, but decades of rival proposals and no agreed test calculation."
+
+[[problem]]
+id = "Q0126"
+title = "What are the quantum bits on the horizons of an expanding universe?"
+question = "One proposal says all of de Sitter space is encoded by quantum systems on two screens at the horizons of opposite observers. The size of these systems should match the horizon's area. What are they made of, and what are their laws of motion?"
+quote = "The precise microscopic nature of the theory living on the screens is not known"
+paper = "2305.12861"
+where = "Location of the dual holographic system"
+year = 2023
+cites = 30
+settled_by = "A definite quantum system whose number of states and time evolution match de Sitter space in at least one dimension above two."
+also = []
+state = "open"
+state_note = "Searched static patch holography. Recent work (2508.14478, 2604.00108) studies entropy rules. No definite quantum system matching de Sitter space above two dimensions was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2604.00108"]
+scores = [4, 1, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "No candidate theory above two dimensions, so nothing definite can be calculated."
+
+[[problem]]
+id = "Q0128"
+title = "Can the entropy rules proposed for de Sitter space be derived from gravity?"
+question = "For saddle-shaped spaces, the rule that entropy equals the area of a surface has been derived by adding up copies of spacetime. For expanding universes, similar rules have been guessed. Can the same method derive them, and does it choose between rival guesses?"
+quote = "from first principles, by studying the replica path integral in this time-dependent cosmological context"
+paper = "2305.12861"
+where = "Entropy of two arcs on both screens in  dS_3"
+year = 2023
+cites = 30
+settled_by = "A calculation with copies of de Sitter space showing which surface sets the entropy, including the exterior region."
+also = []
+state = "partly"
+state_note = "2508.14478 applies the copies method to the static patch in three dimensions, 2601.08756 uses real-time copies and 2509.02775 the future boundary. No single derivation settling the rival rules, including the exterior, was found."
+looked = "2026-12-26"
+latest = ["2508.14478", "2601.08756", "2509.02775"]
+scores = [3.5, 2.5, 3, 4, 3, 3.5, 3.5]
+scorers = 2
+score_note = "Would settle rival entropy rules for expanding space, but the copies method there is itself disputed."
+
+[[problem]]
+id = "Q0129"
+title = "Is there a full gravity twin for a solvable model of random particles?"
+question = "The SYK model of randomly interacting particles acts like a simple black hole at low temperature. At higher temperature the match with simple gravity fails, and many more fields are needed. Is there a definite two-dimensional gravity or string theory equal to it at every temperature?"
+quote = "It is an open question whether the SYK model admits a bulk dual description beyond the low-temperature limit"
+paper = "2306.16687"
+where = "The SYK model thermal state"
+year = 2023
+cites = 16
+settled_by = "A two-dimensional theory with stated interactions that reproduces the model's two- and four-point functions at any temperature."
+also = []
+state = "open"
+state_note = "Searched for a complete gravity or string dual of SYK. 2607.05258 studies its signals away from low temperature and hints at a geometry. No two-dimensional theory reproducing the four-point functions was found."
+looked = "2026-12-26"
+latest = ["2607.05258"]
+scores = [4, 2, 3, 4, 4, 2, 2]
+scorers = 1
+score_note = "An exact gravity twin would be a major model of holography, but no candidate theory reproduces the four-point data."
+
+[[problem]]
+id = "Q0130"
+title = "Does an emergent dimension inherit a strict speed limit?"
+question = "A recipe can build an extra dimension of space from the correlations of a simple quantum theory. If the original theory has a strict speed of light in several dimensions, does the space it builds have one too, or can signals in it leak outside the light cone?"
+quote = "an open question is whether the emergent bulk also has strict light cone"
+paper = "2306.16687"
+where = "Discussion and Conclusions"
+year = 2023
+cites = 16
+settled_by = "A proof that the built space respects a light cone for given correlations, or a relativistic example in which it does not."
+also = []
+state = "open"
+state_note = "Searched for light cones in emergent dimensions. 2602.20295 rebuilds geometry from two-point functions of a theory with time only, and 2408.12642 defines a causal depth. Neither settles the relativistic higher-dimensional question."
+looked = "2026-12-26"
+latest = ["2408.12642", "2602.20295"]
+scores = [2, 3, 5, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: run the entanglement-based lattice construction for a relativistic free field and measure leakage outside the cone."
+
+[[problem]]
+id = "Q0132"
+title = "Is there a practical recipe for the hidden part of a holographic region?"
+question = "Part of the edge of a holographic universe encodes a deep region inside, sometimes including the inside of a black hole. Existing recipes prove this but use imaginary time and are hard to apply. Is there an explicit recipe using only real time?"
+quote = "Bulk reconstruction for general entanglement wedges is an interesting open problem in AdS/CFT"
+paper = "2403.02377"
+where = "Discussion"
+year = 2024
+cites = 8
+settled_by = "A real-time formula that rebuilds an operator behind a horizon, tested in a solvable model."
+also = []
+state = "open"
+state_note = "Searched entanglement wedge reconstruction, modular flow and python's lunch. No explicit real-time formula for an operator behind a horizon, tested in a solvable model, was found."
+looked = "2026-12-26"
+latest = []
+flag = "Few relevant search hits, so weak evidence"
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Important for black hole interiors, but no real-time formula is suggested by existing work."
+
+[[problem]]
+id = "Q0134"
+title = "Which operators create particles in three-dimensional flat-space holography?"
+question = "In ordinary two-dimensional scale-free theories, each state is matched by an operator at a point. Real particles in three-dimensional flat space belong to a different kind of symmetry family, called an induced representation, with no such match known. Is there one?"
+quote = "it remains unclear how to populate these representations with operators, as there are no established state-operator correspondences"
+paper = "2505.20084"
+where = "Operator reconstruction"
+year = 2025
+cites = 21
+settled_by = "A construction giving an operator for each state in these families, with the correct two-point functions."
+also = ["2312.13574"]
+state = "partly"
+state_note = "2612.35754 builds Carrollian operators for massive spinning particles in three dimensions and extracts amplitudes from them. Other families, and full agreement with two-point functions of a boundary theory, were not confirmed."
+looked = "2026-12-26"
+latest = ["2612.35754", "2610.07548", "2603.11993"]
+flag = "Rests on a December 2026 preprint"
+scores = [2, 3, 3, 2, 2, 4, 3]
+scorers = 1
+score_note = "First calculation: build operators for one induced representation and check two-point functions. A December preprint has much of it."
+
+[[problem]]
+id = "Q0135"
+title = "How do you count what a holographic theory contains while its universe changes?"
+question = "In steady situations, entanglement entropy can count how many independent ingredients a theory has at each scale, and the count falls towards low energy. When the spacetime is changing, no such count has been established. Is there one that behaves properly?"
+quote = "Measuring degrees of freedom in time-dependent backgrounds is an especially important open problem"
+paper = "0705.0016"
+where = "Introduction"
+year = 2007
+cites = 2301
+settled_by = "A quantity defined for changing spacetimes that is proved to fall steadily with scale and to give the known count at rest."
+also = []
+state = "partly"
+state_note = "1805.08891 explains area laws in changing spacetimes by discarding low-energy data, with a full account in two boundary dimensions. We found no general proved count that falls with scale and matches the known one at rest."
+looked = "2026-12-26"
+latest = ["1805.08891", "2008.01755"]
+scores = [3, 1, 2, 4, 3, 2, 3]
+scorers = 1
+score_note = "Deep question, yet no candidate quantity is named and experts have tried for nearly two decades."
+
+[[problem]]
+id = "Q0136"
+title = "Which modified theories of gravity can have a sensible quantum twin?"
+question = "Changing Einstein's equations often adds 'ghost' particles, which would give negative probabilities in the twin quantum theory. Some modified theories escape because a change of variables hides the problem. What is the exact condition that separates the healthy theories?"
+quote = "explore the most general requirements for a bulk theory to admit a unitary dual CFT"
+paper = "1508.00766"
+where = "Construction of the most general gravitational model"
+year = 2015
+cites = 12
+settled_by = "A test on the gravity equations proved to be both necessary and sufficient for positive probabilities in the twin theory."
+also = []
+state = "open"
+state_note = "2404.10128 builds a family of three-dimensional theories where the ghosts drop out. We found no condition proved both necessary and sufficient for general modified gravity."
+looked = "2026-12-26"
+latest = ["2404.10128"]
+scores = [3, 2, 4, 2, 3, 2, 4]
+scorers = 1
+score_note = "General necessary and sufficient test is far off. Known examples are three-dimensional."
+
+[[problem]]
+id = "Q0149"
+title = "Can a quantum theory have a few light operators and a huge gap above?"
+question = "A universe with extra dimensions far smaller than its own curvature would be described by a boundary quantum theory with very few simple operators and then an arbitrarily large gap. No such boundary theory is known. Can one exist?"
+quote = "would imply a parametrically large gap in conformal dimensions between a few low-lying operators and an infinite number of others and it is unclear if CFT's with such properties can exist"
+paper = "2311.12105"
+where = "Introduction"
+year = 2023
+cites = 67
+settled_by = "An explicit family of such theories with a gap that grows without limit, or a proof that the gap is bounded."
+also = ["2305.01722"]
+state = "partly"
+state_note = "2612.27348 gives AdS4 gravity solutions with an unbounded spin-two gap, which is the gravity side. No explicit boundary theory was found. 2509.25313 argues such theories conflict with holography, and 2612.24438 disputes a related no-go, so it stays contested."
+looked = "2026-12-26"
+latest = ["2612.27348", "2509.25313", "2512.11031", "2612.24438"]
+scores = [4.5, 1.5, 4, 5, 4, 2.5, 3.5]
+scorers = 2
+score_note = "Decides whether scale-separated vacua exist, but nobody has a handle on building or excluding such boundary theories."
+
+[[problem]]
+id = "Q0155"
+title = "Which string theory matches many identical copies of any topological theory?"
+question = "An exact match is claimed between a simple string theory in three curved dimensions and many identical copies of a trivial theory on its edge. Can the match be extended when each copy is any topological quantum field theory, meaning one that depends only on shape and not on distance?"
+quote = "explore whether a similar construction could be used to find worldsheet duals to symmetric orbifolds of arbitrary TQFTs"
+paper = "2612.15662"
+where = "Conclusions and discussion"
+year = 2026
+cites = 1
+settled_by = "A string theory for a non-trivial example whose correlation functions equal those of the copies at every order."
+also = []
+state = "open"
+state_note = "Searched symmetric products of topological theories and their string duals. Nothing beyond the source, a December 2026 paper, was found."
+looked = "2026-12-26"
+latest = []
+scores = [2, 2, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "Extends one new exact duality; no clear starting example."
+
+[[problem]]
+id = "Q0166"
+title = "Where does the random-looking noise of quantum chaos come from in gravity?"
+question = "In simple models, gravity reproduces only the average over many quantum theories. A single chaotic theory also has erratic, noise-like fluctuations on top of that average. What in the gravity description produces the noise for one particular theory?"
+quote = "it is an important open problem to explain where the random noise comes from in the gravitational description"
+paper = "2102.12355"
+where = "Introduction"
+year = 2021
+cites = 103
+settled_by = "A gravity or string calculation that reproduces the detailed fluctuations of one definite boundary theory."
+also = []
+state = "open"
+state_note = "Recent papers such as 2608.02743, 2512.13807 and 2605.28748 separate or filter out the erratic part. We found none that calculates it from gravity for one definite boundary theory."
+looked = "2026-12-26"
+latest = ["2608.02743", "2512.13807", "2605.28748"]
+scores = [4, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Deep question about what gravity describes; only toy models give a first calculation, and those exist already."
+
+[[problem]]
+id = "Q0168"
+title = "Why does the classical part of a string calculation match gravity's energy exactly?"
+question = "For the simplest strings in three-dimensional curved space, the string answer equals the boundary theory's answer if the classical part takes a particular exponential form. That form was checked when the boundary is a doughnut. Is it true for boundaries with any number of holes?"
+quote = "but we do not know a general argument for this formula"
+paper = "2102.12355"
+where = "Full string partition function"
+year = 2021
+cites = 103
+settled_by = "A derivation of the classical part for boundaries with two or more holes, agreeing with the proposed formula or correcting it."
+also = []
+state = "open"
+state_note = "Searched papers citing the source for the classical part with more than one hole. 2012.01445 covers higher-genus worldsheets, a different question from boundaries with several holes. No derivation was found."
+looked = "2026-12-26"
+context = "this formula is very close to the partition function of the symmetric orbifold"
+latest = ["2012.01445", "2207.01293"]
+scores = [2, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "A clean formula to derive, but higher-genus covering maps need specialist machinery with no quick first test."
+
+[[problem]]
+id = "Q0169"
+title = "What do extra singular points in a string calculation mean in space and time?"
+question = "Adding up tensionless strings in three-dimensional curved space gives infinities at special settings, most of which signal a smooth spacetime forming. Some extra ones appear when the internal four-dimensional doughnut has certain shapes. What spacetime, if any, do these represent?"
+quote = "We do not know how to interpret these singularities from a semiclassical bulk perspective"
+paper = "2102.12355"
+where = "Condensation"
+year = 2021
+cites = 103
+settled_by = "A gravity solution matching each extra singular point, or a proof that no spacetime corresponds to it."
+also = []
+state = "open"
+state_note = "Searched papers citing the source for the extra poles and their spacetime meaning. Nothing on them was found."
+looked = "2026-12-26"
+context = "there is a singularity appearing from a large number of excited tensionless strings"
+latest = ["2207.01293"]
+scores = [2, 2, 4, 1, 4, 3, 2]
+scorers = 1
+score_note = "Singularities at special torus shapes may have no gravity meaning. No candidate solution to test."
+
+[[problem]]
+id = "Q0171"
+title = "Does a hot gauge theory's pressure change smoothly from weak to strong coupling?"
+question = "In the theory called N=4 super Yang-Mills, the heat content at very strong coupling is three quarters of its value at zero coupling. Both ends are known, with small corrections. Is there one smooth function of the coupling joining them, and what is it?"
+quote = "actually exists is an important open problem"
+paper = "1604.05421"
+where = "(3+1)-d SYM and precision test of AdS_5/CFT_4 correspondence"
+year = 2016
+cites = 43
+settled_by = "A controlled calculation at intermediate coupling, on a lattice or by exact methods, matching both known ends or finding a jump."
+also = ["hep-th/9905111", "hep-th/9711200"]
+state = "partly"
+state_note = "2604.05919 takes the weak-coupling series to its last calculable order, and 2105.02101 joins both ends with a smooth fitted function. That is interpolation. We found no controlled result at intermediate coupling."
+looked = "2026-12-26"
+context = "that the free energy density takes the form of"
+latest = ["2604.05919", "2105.02101"]
+scores = [2, 1, 4, 4, 3, 2, 3]
+scorers = 1
+score_note = "Intermediate coupling needs lattice simulations of a supersymmetric theory far beyond this machine."
+
+[[problem]]
+id = "Q0173"
+title = "Can the shape of a black hole be read straight from its matrix description?"
+question = "One of the simplest examples of holography describes a black hole by a set of large matrices changing in time. By tracking a single light particle, represented by one matrix entry, can you rebuild the space around the black hole from the matrices alone?"
+quote = "It can answer a long-standing problem -- the bulk geometry from gauge theory"
+paper = "1604.05421"
+where = "(0+1)-d SYM and IIA superstring/M-theory"
+year = 2016
+cites = 43
+settled_by = "A simulation in which the force on the probe gives the expected black hole geometry within stated errors."
+also = []
+state = "partly"
+state_note = "1709.01932 tests the method in a lattice simulation and shows it works at high temperature, where string corrections are large. The clean black hole regime is not shown. We found no later simulation reaching it."
+looked = "2026-12-26"
+context = "it should be possible to read off the black hole geometry from matrices"
+latest = ["1709.01932"]
+scores = [3, 1, 3, 3, 3.5, 1.5, 3]
+scorers = 2
+score_note = "Reaching the clean black hole regime needs large lattice simulations beyond four cores."
+
+[[problem]]
+id = "Q0202"
+title = "Which membranes explain the exact formulas for complicated Wilson loops?"
+question = "Wilson loops track the effect of carrying a charge round a closed path. In the theory dual to M-theory in four curved dimensions, exact formulas are known for many kinds of charge. Which membranes in eleven dimensions reproduce the formulas for the more complicated charges?"
+quote = "explain these results directly from the gravitational theory through a correct embedding of M2-branes"
+paper = "2505.21633"
+where = "Wilson loops"
+year = 2025
+cites = 44
+settled_by = "An explicit set of membrane shapes whose quantum contribution equals the known formulas, including the shifted partition functions."
+also = []
+state = "open"
+state_note = "2609.07928, 2511.04596 and 2609.14497 treat the half-supersymmetric loop in the simplest representation. No membrane shapes giving the formulas for more complicated charges were found."
+looked = "2026-12-26"
+context = "Similar expressions for Wilson loops in other representations are available in the literature"
+latest = ["2609.07928", "2511.04596", "2609.14497", "2509.16545"]
+scores = [2, 3, 4, 2, 5, 3, 3]
+scorers = 1
+score_note = "First calculation: classify supersymmetric membrane embeddings with multiple windings and compare exponents with the exact formulas."
+
+[[problem]]
+id = "Q0227"
+title = "Is there only one correct way to blur a quantum theory into smooth gravity?"
+question = "Ordinary gravity seems to match a quantum theory whose fine details have been averaged away. Several ways of averaging have been proposed. Is one of them the correct one, or can different averages give the same gravity?"
+quote = "point out that several open questions remain"
+paper = "2601.22077"
+where = "Introduction"
+year = 2026
+cites = 4
+settled_by = "A calculation in which two averaging rules give different predictions that can be compared with gravity, or a proof that they always agree at the level gravity can see."
+also = []
+state = "partly"
+state_note = "2609.20697 argues that a gravity path integral has a unique completion, with averaging appearing as a projection. 2609.16113 gives exact conditions for it to be a true average. Neither compares rival averages against gravity."
+looked = "2026-12-26"
+context_after = "is the maximal ignorance prescription the single 'correct\" way of ensemble-averaging the boundary theory"
+latest = ["2609.20697", "2609.16113"]
+flag = "Recent preprints"
+scores = [3, 2, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "Recent preprints circle this; comparing averages needs a case where gravity can tell them apart."
+
+[[problem]]
+id = "Q0228"
+title = "Why does chaos appear at energies too low for a large black hole?"
+question = "Some quantum theories have an equivalent description as gravity in a box-like universe. Small, unstable black holes in that universe imply that the quantum theory has chaotic states at fairly low energies. What in the quantum theory itself makes those states chaotic?"
+quote = "The existence of chaotic sectors in CFTs for conformal dimensions in the small, unstable black hole range, well below the threshold for large black holes, is mysterious from the CFT point of view"
+paper = "2601.22077"
+where = "Introduction"
+year = 2026
+cites = 4
+settled_by = "A derivation from the quantum theory alone, or numerical evidence of random-matrix statistics among operators in that energy range."
+also = []
+state = "partly"
+state_note = "2612.23141 finds random-matrix-like level repulsion among near-BPS states at small N in deformations of Sym^N(T^4). It fades towards Poisson as N grows. No derivation for small-black-hole energies in a large-N holographic theory was found."
+looked = "2026-12-26"
+latest = ["2612.23141"]
+flag = "Preprint from December 2026"
+scores = [3, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Links gravity to chaos in quantum theories, but large-N evidence is much harder than the small-N work done."
+
+[[problem]]
+id = "Q0229"
+title = "How long does a spread-out cloud take to form a small black hole?"
+question = "In a universe with a reflecting boundary, matter spread thinly should eventually clump into a small black hole by chance or by gravity. Nobody has a reliable estimate of how long that takes, or how much of the matter ends up inside. What is the time, as a function of the energy and the strength of gravity?"
+quote = "this is not very practical, as we do not know the timescale for black hole formation"
+paper = "2601.22077"
+where = "Other ways to create an AdS black hole microstate"
+year = 2026
+cites = 4
+settled_by = "A formula or simulation giving the formation time for generic diffuse starting states, checked against a second method."
+also = []
+state = "open"
+state_note = "Searched gravitational collapse, black hole nucleation and small black holes in anti-de Sitter space, plus one web search. No formula or simulation for generic spread-out matter was found."
+looked = "2026-12-26"
+context = "any high-energy state with an initially diffuse distribution of energy in the bulk suffices"
+latest = []
+flag = "Search returned little, so weak evidence"
+scores = [2, 3, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: simulate particle clouds or scalar shells in a reflecting box and fit formation time to energy."
+
+[[problem]]
+id = "Q0230"
+title = "Does a black hole test found in a simple model survive strong forces?"
+question = "In gravity, signals sent between two points are weaker when a black hole is present than when the same energy is held by ordinary hot gas or other states. A toy model without forces shows the same ordering. Does the ordering remain when the particles interact strongly, as they must for the match with gravity to hold?"
+quote = "It would be interesting to see if this hierarchy persists at strong coupling"
+paper = "2601.22077"
+where = "Two-point functions"
+year = 2026
+cites = 4
+settled_by = "A calculation of the two-point signals at strong coupling, for example in a solvable two-dimensional theory, that keeps or breaks the ordering."
+also = []
+state = "open"
+state_note = "Searched for two-point signals comparing black hole and thermal gas states at strong coupling. Nothing beyond the source was found."
+looked = "2026-12-26"
+context = "we get the same hierarchy of two-point function as expected from the bulk side, despite our toy model being free"
+latest = []
+flag = "Few relevant search hits, so weak evidence"
+scores = [2, 2, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "Two-point functions at strong coupling in the right states are known only in limits, so testing is hard."
+
+[[problem]]
+id = "Q0232"
+title = "Do black holes always make distant signals as weak as they can be?"
+question = "The link between measurements at two points seems to be weakest when a given amount of energy sits in a black hole, compared with other arrangements of the same energy. Is that a general law? If so, what principle forces it?"
+quote = "It would be interesting to see whether there is a more general principle at play causing two-point functions in a black hole background to have the smallest magnitude possible at fixed energies"
+paper = "2601.22077"
+where = "Discussion"
+year = 2026
+cites = 4
+settled_by = "A proof that the black hole gives the minimum for a wide class of states at fixed energy, or an example that gives a smaller signal."
+also = []
+state = "solved"
+state_note = "The careful version is proved in the source paper itself, 2601.22077. The general version looks false, but nobody has refereed our counterexamples. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
+latest = []
+scores = [2.5, 3.5, 4, 2, 4.5, 3.5, 3.5]
+scorers = 7
+score_note = "Compare two-point functions in black holes, stars and other known geometries at equal energy. One smaller signal kills the rule."
+
+[[problem]]
+id = "Q0237"
+title = "Do wrapped branes explain every term in the black hole state count?"
+question = "A protected count of states in a well-studied quantum theory grows fast enough to explain black hole entropy. Some of its terms can be sorted by how many branes, or tiny membranes, are wrapped inside the matching string universe. Does that sorting account for the entire count, or are other string objects needed at high charge?"
+quote = "Whether this organizational pattern continues to hold for the complete"
+paper = "2308.05191"
+where = "Introduction"
+year = 2023
+cites = 31
+settled_by = "A proof that the brane expansion equals the full count for any size of the theory, or a specific term that it misses."
+also = []
+state = "partly"
+state_note = "2612.04522 derives the brane expansion from branes for the simplest protected count, building on a known general formula for some matrix models. We found no proof that wrapped branes account for the whole black hole count."
+looked = "2026-12-26"
+context_after = "for such charges the number (counted with signs) of"
+latest = ["2612.04522", "2611.18539", "2611.17274", "2611.21754"]
+scores = [2.5, 2.5, 4.5, 3.5, 3, 4.5, 4]
+scorers = 2
+score_note = "Checks at low rank are possible, but a proof for the whole count, black holes included, is hard."
+
+[[problem]]
+id = "Q0238"
+title = "What are the two families of states behind a black hole's count?"
+question = "At large charge, the protected count of states in N=4 Yang-Mills theory is dominated by a pair of mirror-image contributions that match a black hole. The pair suggests that the states split into two groups under a hidden two-valued symmetry. Which actual states are in each group?"
+quote = "What are the two groups of 1/16 BPS states that carry charge"
+paper = "2308.05191"
+where = "Introduction"
+year = 2023
+cites = 31
+settled_by = "An explicit operator in the quantum theory that acts with values plus and minus one on these states and explains the two contributions."
+also = []
+state = "open"
+state_note = "Searched index, cohomology and non-graviton state papers. 2511.09519 and 2506.13887 study which states survive, but no operator splitting the dominant states into two groups was found."
+looked = "2026-12-26"
+context = "they provide two different interpretations of the very same contributions to the index at large charges of order"
+latest = ["2512.19946", "2511.09519", "2506.13887"]
+scores = [2, 2, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Explicit operators at large charge are out of reach and small charges may not show the split."
+
+[[problem]]
+id = "Q0239"
+title = "What does counting high-charge states look like once forces are switched on?"
+question = "The best checks of black hole entropy use a count that does not change when forces are switched on. The true count does change. How does the full count of nearly protected states in N=4 Yang-Mills theory behave at large charge when the forces are not zero?"
+quote = "It would be very interesting to study the large charge expansion of the partition function at non-vanishing coupling"
+paper = "2308.05191"
+where = "State-counting at large charges"
+year = 2023
+cites = 31
+settled_by = "The first few terms of the large-charge expansion at non-zero coupling, compared with the gravity prediction for almost-extremal black holes."
+also = []
+state = "open"
+state_note = "2306.04673 calculates many one-loop energies and finds hints of a gap, at small rank. We found no large-charge expansion of the full count with forces switched on."
+looked = "2026-12-26"
+latest = ["2306.04673", "2512.19946"]
+scores = [3, 2, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "One-loop energies at small rank are computable; the large-charge limit with forces on is far beyond."
+
+[[problem]]
+id = "Q0240"
+title = "How do you add continuous families of solutions into the black hole count?"
+question = "A state count that matches black holes can be written as a sum over solutions of certain algebraic equations. For three or more colours, some solutions come in continuous families, and the usual formula breaks down for them. What is the right contribution of each family?"
+quote = "Their contribution to the index does not vanish, and how to compute it in general is not known"
+paper = "2612.35637"
+where = "Introduction and results"
+year = 2026
+cites = 0
+settled_by = "A general formula for the families that reproduces the directly computed count for several gauge groups."
+also = []
+state = "partly"
+state_note = "2612.11902 classifies continuous families for several gauge groups and finds what they add in some examples. 2506.15296 shows that they are needed. No general formula was found."
+looked = "2026-12-26"
+context = "to which the Bethe Ansatz formula does not apply as it stands"
+latest = ["2612.11902", "2506.15296"]
+scores = [3, 3, 4, 2, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: compute the SU(3) or SU(4) index directly by residues and compare with isolated solutions to infer family contributions."
+
+[[problem]]
+id = "Q0241"
+title = "What in the quantum theory matches a black hole wrapped in branes?"
+question = "In some string universes, branes can sit in a stable cloud around a black hole. The matching quantum theory has a state count that should know about them. Which solutions of its equations describe the cloud?"
+quote = "What these configurations correspond to in the index at fixed chemical potentials, and among the solutions of the BAEs, is not known"
+paper = "2612.35637"
+where = "Introduction and results"
+year = 2026
+cites = 0
+settled_by = "A set of solutions whose contribution matches the energy and charge of the black hole with its brane cloud."
+also = []
+state = "open"
+state_note = "2611.08618 and 2610.27097 find dressed black holes in the related three-dimensional counts, the second through explicit solutions. 2501.17217 covers the four-dimensional gravity side. No matching solutions for the four-dimensional count were found."
+looked = "2026-12-26"
+context = "D3-branes wrapped on a non-contractible three-cycle sit stably around the Gutowski--Reall black hole"
+latest = ["2611.08618", "2610.27097", "2501.17217", "2612.35637"]
+scores = [2.5, 3, 4, 1.5, 4.5, 4, 2]
+scorers = 2
+score_note = "First calculation: numerical Bethe solutions at small size for branches matching the brane cloud. Interesting mainly to index specialists."
+
+[[problem]]
+id = "Q0271"
+title = "Do false signals of a singularity always come from light bouncing at the centre?"
+question = "In theories with a gravity twin, a black hole's singularity can leave marks in measurable signals. Some calculations also show false marks that cancel out in the end, and these seem to match paths that bounce at the centre in a way that real light cannot. Is that always where false marks come from?"
+quote = "It would be interesting to understand whether the phantom points always arise as fictitious singularities corresponding to piecewise null geodesics"
+paper = "2603.15598"
+where = "Phantom singularities and k"
+year = 2026
+cites = 42
+settled_by = "A general proof linking the two, or an example of a false mark with no such path."
+also = []
+state = "open"
+state_note = "2611.18520, 2611.13261 and 2603.13469 study false singularity marks and bouncing light paths in more cases. No general proof of the link, or example without such a path, was found."
+looked = "2026-12-26"
+latest = ["2611.18520", "2611.13261", "2603.13469"]
+scores = [2, 2, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "Requires general asymptotic analysis; case-by-case tests are already being published."
+
+[[problem]]
+id = "Q0272"
+title = "What signal would prove that a black hole has a singularity inside?"
+question = "Some quantum theories describe a black hole completely from outside. Certain spikes in their signals usually mean there is a singularity inside, but at least one black hole breaks the rule. Is there any outside signal that appears if, and only if, there is a singularity?"
+quote = "The most important question that remains open is what precisely are the unique and unambiguous signatures of the black hole singularities"
+paper = "2603.15598"
+where = "Discussion"
+year = 2026
+cites = 42
+settled_by = "A precise signal with a proof that it appears exactly when curvature blows up inside, tested on the known awkward examples."
+also = ["hep-th/0506202", "2102.11891"]
+state = "open"
+state_note = "2610.30915, 2611.10998 and 2609.31309 test proposed signals, and 2609.31309 argues they vanish at finite gravitational strength. No signal proved to appear exactly when there is a singularity was found."
+looked = "2026-12-26"
+latest = ["2610.30915", "2611.10998", "2609.31309"]
+scores = [3, 2, 4, 4, 4, 3, 4]
+scorers = 1
+score_note = "Testing proposed signals on known awkward black holes is feasible; an if-and-only-if proof isn't likely."
+
+[[problem]]
+id = "Q0273"
+title = "Do singularity signals survive in more complicated black holes?"
+question = "For simple black holes, light bouncing off the singularity leaves two sets of marks in the outside theory: real ones and false ones that cancel out. Charged, spinning or less symmetric black holes have a different structure inside. Which marks survive for them?"
+quote = "What precisely is the situation for other, more complicated black holes remains an open, but important question"
+paper = "2603.15598"
+where = "Discussion"
+year = 2026
+cites = 42
+settled_by = "The full pattern of marks worked out for at least one charged and one spinning black hole, both by formula and by numerical integration."
+also = []
+state = "partly"
+state_note = "The marks have been worked out for charged black holes in 2611.10998, a charged brane in 2610.30134 and a spinning (Kerr) case in 2611.03791. We did not confirm that each gives both real and false marks numerically."
+looked = "2026-12-26"
+context = "which are eliminated by the integration over"
+latest = ["2611.10998", "2610.30134", "2611.03791"]
+flag = "Recent preprints, abstract level only"
+scores = [2, 3, 4, 2, 2, 4, 4]
+scorers = 1
+score_note = "First calculation: large-frequency numerical correlators for charged black branes compared with bouncing geodesics. Recent papers cover much of it."
+
+[[problem]]
+id = "Q0275"
+title = "What does the inside volume of a charged black hole mean to its hologram?"
+question = "In holography, the volume of certain surfaces inside a black hole is thought to measure how complex a quantum state is. In charged black holes some of these surfaces run along time, not across space. What do they measure in the matching quantum theory?"
+quote = "While it is perhaps not surprising that timelike extremal surfaces are sensitive to timelike singularities, their dual interpretation remains unclear"
+paper = "2504.10194"
+where = "Reissner-Nordstr\\\"o"
+year = 2025
+cites = 3
+settled_by = "A quantity defined in the quantum theory that reproduces the volume of these surfaces in one solvable case."
+also = []
+state = "open"
+state_note = "Searched for timelike extremal surfaces in charged black holes and their boundary meaning. 2604.20170 studies complexity near extremality but does not define this boundary quantity."
+looked = "2026-12-26"
+latest = ["2604.20170"]
+scores = [2, 2, 3, 1, 4, 2, 3]
+scorers = 1
+score_note = "Needs a new boundary quantity to be invented before anything can be checked."
+
+[[problem]]
+id = "Q0280"
+title = "Does the 'know as little as possible' rule predict quantum gravity's stranger spacetimes?"
+question = "A recent rule says that ordinary gravity follows if you assume a quantum theory is as random as it can be, given what you can measure. It reproduces some wormholes that solve Einstein's equations. Does it also give the right weight to spacetimes that do not solve them, which matter for quantum effects?"
+quote = "It would be interesting to further explore the consequences of this ansatz to off-shell gravitational configurations"
+paper = "2311.08132"
+where = "Discussion"
+year = 2023
+cites = 71
+settled_by = "A comparison of the rule's prediction with an exact gravity calculation for such a wormhole, in two or three dimensions."
+also = []
+state = "open"
+state_note = "Searched maximum-ignorance rules and off-shell wormholes. 2609.31825 studies random-matrix statistics in two-dimensional theories. No comparison of the rule's weights with an exact off-shell gravity result was found."
+looked = "2026-12-26"
+latest = ["2311.08132", "2609.31825"]
+scores = [3, 3, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: apply the maximum-ignorance weight to the two-boundary wormhole and compare with the exact two- and three-dimensional results."
+
+[[problem]]
+id = "Q0389"
+title = "Can every particle state be made by acting at one point on spacetime's edge?"
+question = "In ordinary conformal theories every quantum state corresponds to an operator placed at a point, which makes them very solvable. A proposed theory living at the light-like edge of flat space lacks a proof of this. Does the correspondence hold there?"
+quote = "Proving or disproving this constitutes an open problem of prime importance"
+paper = "2311.09869"
+where = "Carrollian conformal Ward identities"
+year = 2023
+cites = 76
+settled_by = "A proof for the theory of massless particles at the edge of flat space, or a state that no local operator can create."
+also = []
+state = "partly"
+state_note = "The answer looks like no: single points on the edge of flat space can't make two particles flying apart. Most of this was published in autumn 2026. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
+context = "Here we do not claim that any state can be represented by a local operator insertion on"
+latest = []
+scores = [3, 3, 4, 3, 3, 3, 2]
+scorers = 1
+score_note = "First calculation: list states of the free Carrollian theory by symmetry labels and look for ones no local operator makes."
+status = "dropped"
+outcome = "Screened by another session. As worded the answer looks like no, and most of that was published in autumn 2026. A small question is left over. [Full account](../../named-problems/README.md)"
+
+[[problem]]
+id = "Q0390"
+title = "What stops the edge theory of flat space from being inconsistent?"
+question = "In normal conformal theories, demanding that probabilities are positive puts lower limits on certain numbers called scaling dimensions. The theories proposed for the edge of flat space can have negative ones. Is there a matching limit there, and what is it?"
+quote = "whether unitarity imposes any bounds on their scaling dimensions, remains an important open question"
+paper = "2612.35754"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A derivation of the allowed scaling dimensions from positive probabilities in flat space, tested on known massive and massless examples."
+also = []
+state = "open"
+state_note = "Searched for unitarity bounds in Carrollian and flat-space edge theories. The source from this month is the latest paper found that raises it."
+looked = "2026-12-26"
+context = "does not, by itself, imply an inconsistency with the unitarity of the underlying massive bulk theory"
+latest = ["2612.35754"]
+scores = [3, 3, 3.5, 1.5, 5, 3.5, 4]
+scorers = 2
+score_note = "First calculation: impose positive norms on massive and massless flat-space states and read off allowed dimensions. Fresh, but raised by one paper."
+
+[[problem]]
+id = "Q0441"
+title = "Can string theory reproduce an exact result near a wall in a gluon theory?"
+question = "Put a wall in the most symmetric gluon theory and some quantities, normally zero, take definite values near it. They have been worked out on the gluon side even when symmetry gives no protection. Can the matching string calculation be done for such an unprotected case?"
+quote = "an open problem is to perform a string theoretical computation of the one-point function of a non-protected operator"
+paper = "1810.05697"
+where = "Outlook"
+year = 2018
+cites = 139
+settled_by = "A string calculation of one unprotected value at strong coupling that agrees with the exact gluon-side formula."
+also = []
+state = "open"
+state_note = "Searched for string calculations of unprotected one-point functions at a wall. 2004.09514 gives exact gauge-side results and 2507.15462 more overlaps; no matching string calculation for an unprotected case was found."
+looked = "2026-12-26"
+context = "a closed expression has not yet been found except in the case of chiral primaries"
+latest = ["2004.09514", "2507.15462"]
+scores = [2, 1, 4, 3, 4, 2, 2]
+scorers = 1
+score_note = "A hard strong-coupling string calculation that experts have left undone since 2018."
+
+[[problem]]
+id = "Q0492"
+title = "Is gravity still the square of gluon physics in a curved box?"
+question = "In flat space, graviton collisions come from squaring gluon collisions, even with some quantum corrections. In the curved space used for holography this has been seen only without quantum corrections. Does it continue to work with them?"
+quote = "the existence of a double copy relation at loop levels is currently a completely open question"
+paper = "2202.08475"
+where = "Open problems"
+year = 2022
+cites = 140
+settled_by = "A one-loop graviton result in anti-de Sitter space written as a square of gluon results, or a proof that no such form exists."
+also = ["2608.23686"]
+state = "open"
+state_note = "Searched for one-loop double copy in anti-de Sitter space in several wordings, on INSPIRE and the web. Only tree-level results turned up."
+looked = "2026-12-26"
+context = "there has been much evidence for color-kinematic duality and double copy in AdS space at tree level"
+latest = []
+scores = [3, 2, 4, 3, 4, 4, 2]
+scorers = 1
+score_note = "Clear test, but one-loop graviton results in curved space are hard to bring to a comparable form."
+
+[[problem]]
+id = "Q0516"
+title = "What is the full answer for the second exact probe of holography?"
+question = "In the best-understood holographic theory, two averaged quantities can be calculated exactly. The first is known completely, including tiny effects of strings and branes. For the second, only part of the expansion for many colours is understood: what is the whole of it?"
+quote = "Another important open problem is understanding the complete large"
+paper = "2405.10204"
+where = "Conclusions"
+year = 2024
+cites = 17
+settled_by = "A complete expansion with all exponentially small terms that respects the strong-weak symmetry and matches exact values for few colours."
+also = []
+state = "open"
+state_note = "Searched for a complete expansion of the second integrated correlator. 2310.12322 (older than the source) gives any order in inverse colours; exponentially small terms were found only for other correlators, as in 2602.06727."
+looked = "2026-12-26"
+context_after = "non-holomorphic Eisenstein series, we believe that"
+latest = ["2310.12322", "2602.06727", "2611.13086"]
+scores = [2, 3, 4, 3, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: fit a duality-symmetric ansatz to exact values at two to five colours. Same method worked for the first quantity."
+race = true
+
+[[problem]]
+id = "Q0578"
+title = "What do the hidden 'skipped' points in a hot quantum system mean?"
+question = "In theories with a gravity twin, special values exist where the system's response has no single answer. For energy flow, such points reveal how fast chaos spreads. What do the same points tell us for every other quantity?"
+quote = "This is an interesting and important open question"
+paper = "2101.01892"
+where = "Pole-skipping and the complex plane"
+year = 2021
+cites = 100
+settled_by = "A derivation that links the points for charge, momentum or matter fields to something measurable, or an example showing that no such link exists."
+also = []
+state = "open"
+state_note = "Searched for the meaning of pole-skipping points outside the energy channel. 2610.31752 still separates universal from non-universal points, and 2512.11024 treats only the stress tensor in one space dimension."
+looked = "2026-12-26"
+context = "it is still not clear which physical observables are related with the pole-skipping points in the cases apart from energy density"
+latest = ["2610.31752", "2512.11024"]
+scores = [2, 3, 3, 3, 4, 4, 4]
+scorers = 1
+score_note = "First calculation: find skipped points for charge and matter fields in several models and test links to measurable rates."
+
+[[problem]]
+id = "Q0579"
+title = "Why do two different kinds of spreading hit the same speed limit?"
+question = "In a gravity model of a crystal at low temperature, the crystal's own shifts and its heat spread out at rates tied to chaos by exactly the same number. Is that an accident of the model, or a general rule for strongly interacting matter?"
+quote = "It would be interesting to understand if this is just a coincidence or there is some deeper physics behind"
+paper = "2101.01892"
+where = "Bounds on thermal and crystal diffusion"
+year = 2021
+cites = 100
+settled_by = "A proof that any system with the same low-temperature geometry gives this number, or a variation of the model in which the two numbers differ."
+also = []
+state = "open"
+state_note = "Searched for crystal diffusion bounds tied to chaos. 2104.13084 finds the same lower bound for heat and crystal diffusion with other symmetry breaking and a magnetic field, but only within axion models, with no general proof."
+looked = "2026-12-26"
+context = "which is the same value as the thermal diffusion in the EXB case"
+latest = ["2104.13084"]
+scores = [1, 3, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: alter the model's couplings and see if the two rates split. A detail of one model family."
+
+[[problem]]
+id = "Q0580"
+title = "Can a gravity model fully explain the odd behaviour of strange metals?"
+question = "Some metals, including high-temperature superconductors, have an electrical resistance and a response to magnetic fields that change with temperature in unusual ways. Gravity models copy this only if the charges are too few to bend the extra-dimensional space. Does the match survive when they do bend it?"
+quote = "The realisation of strange metal scalings using holography beyond the probe approximation is still an open question"
+paper = "2101.01892"
+where = "The scalings of strange metals"
+year = 2021
+cites = 100
+settled_by = "A full black hole solution, including the charges' own gravity, that gives these temperature laws together, or a proof that none can."
+also = []
+state = "solved"
+state_note = "2611.22985 builds a black hole model with full back-reaction giving linear resistivity and a quadratic inverse Hall angle together. It holds only in a finite temperature window, not at the lowest temperatures. Recent preprint, unchecked; not withdrawn."
+looked = "2026-12-26"
+latest = ["2611.22985"]
+
+[[problem]]
+id = "Q0581"
+title = "Why do so many superconductors obey one simple rule, called Homes' law?"
+question = "Across many superconductors, the density of superconducting charge at zero temperature is a fixed number times the critical temperature times the normal conductivity just above it. Simple gravity models fail to give the same number for every material. What ingredient would?"
+quote = "There is an interesting open problem regarding holographic superconductors"
+paper = "2101.01892"
+where = "Superconductivity"
+year = 2021
+cites = 100
+settled_by = "A gravity model in which that number stays fixed as impurity strength varies, with an explanation of why."
+also = []
+state = "partly"
+state_note = "2112.01153 finds that strong momentum relaxation gives Homes' law together with linear resistivity in one family of gravity models. A general reason for the rule was not found."
+looked = "2026-12-26"
+context_after = "In high-temperature superconductors and some conventional superconductors, there is a universal property called"
+latest = ["2112.01153"]
+scores = [2, 3, 3, 3, 2, 3, 3]
+scorers = 1
+score_note = "First calculation: vary impurity strength in a holographic superconductor. Gives one more model rather than a reason."
+
+[[problem]]
+id = "Q0704"
+title = "Can a field without its own equation of motion still carry local energy?"
+question = "Generalised free fields appear on the edge of holographic universes when gravity is switched off. They don't interact, yet obey no ordinary wave equation, so it's unclear how much energy sits at each point. When can a local energy be defined on curved spacetime?"
+quote = "it would be interesting to determine under which assumptions on the generalized free field one can define a local quantum stress-energy tensor"
+paper = "2612.38554"
+where = "Generalized free fields"
+year = 2026
+cites = 0
+settled_by = "A set of conditions on the field with a constructed, conserved local energy, or a proof that none exists for a given class."
+also = []
+state = "open"
+state_note = "Searched for local stress tensors of generalised free fields in curved space. Nothing beyond the source thesis 2612.38554, from this month, was found."
+looked = "2026-12-26"
+latest = ["2612.38554"]
+scores = [2, 2, 4, 2, 5, 3, 2]
+scorers = 1
+score_note = "A thesis question in algebraic field theory; free scalar in flat space already shows the obstruction."
+
+[[problem]]
+id = "Q0781"
+title = "How do quantum corrections change entanglement shared by three or more regions?"
+question = "In holography, entanglement among several regions is given by the smallest web of surfaces stretched through a higher-dimensional space. The authors conjecture that quantum effects are included by minimising the web's area plus the entanglement of matter in the space, at every order. Is that right?"
+quote = "we conjecture a formula that is valid to all orders in"
+paper = "2304.06082"
+where = "Quantum correction"
+year = 2023
+cites = 68
+settled_by = "A derivation of the formula from the gravity path integral, or a worked example where it fails."
+also = []
+state = "open"
+state_note = "2606.04470 shows that a related minimal-web formula fails in random tensor networks for higher replica numbers, a warning rather than an answer. No gravity derivation of the quantum version was found."
+looked = "2026-12-26"
+latest = ["2606.04470", "2604.13261", "2612.38772"]
+scores = [3, 2, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "A gravity path integral proof is hard, and random tensor network checks already hint at trouble."
+
+[[problem]]
+id = "Q0782"
+title = "Is there a quantum error-correcting code behind entanglement of three regions?"
+question = "Holographic space acts like a code: a point inside can be rebuilt from some regions of the edge and not others. With three regions, a web of surfaces splits the inside into three parts. What kind of code matches that split?"
+quote = "It would be very interesting to find this new notion of multi-partite quantum error correction."
+paper = "2304.06082"
+where = "Application to bulk reconstruction"
+year = 2023
+cites = 68
+settled_by = "A definition of a three-party code with a proof that it's equivalent to the three-party entropy formula."
+also = []
+state = "open"
+state_note = "Searched for tripartite holographic codes and multi-entropy codes. 2609.38815 and 2606.04470 work nearby, but no three-party code with an equivalence proof was found."
+looked = "2026-12-26"
+latest = ["2609.38815", "2606.04470"]
+scores = [2.5, 2, 3, 2.5, 4, 3, 2.5]
+scorers = 6
+score_note = "Both the code and the right three-party entropy are undefined. Toy tensor networks could test guesses."
+
+[[problem]]
+id = "Q0784"
+title = "What does shared entanglement mean between two regions separated by time?"
+question = "Reflected entropy measures how correlated two regions are, by adding a mirror copy of the system. When the regions lie at different times, the object that replaces the quantum state is no longer an ordinary one, so the mirror trick breaks. Is there a proper definition for that case?"
+quote = "it remains unclear how to generalize the definition of reflected entropy based on purification to the timelike case"
+paper = "2508.05158"
+where = "Summary and discussion"
+year = 2025
+cites = 21
+settled_by = "A definition that works for any quantum system and matches the known geometric quantity in holographic theories."
+also = []
+state = "open"
+state_note = "Searched for time-separated reflected entropy and Schwinger-Keldysh states. 2508.20397 and 2612.40867 define objects that replace the quantum state across time, but no matching mirror-copy definition was found."
+looked = "2026-12-26"
+latest = ["2508.05158", "2508.20397", "2612.40867"]
+scores = [2, 2, 3, 2, 4, 3, 3]
+scorers = 1
+score_note = "A definition rather than a calculation; many variants could be proposed."
+
+[[problem]]
+id = "Q0785"
+title = "What does a slice of time on the edge know about the space inside?"
+question = "In holography, a region of the edge at one moment encodes a definite part of the space inside, called its entanglement wedge. A similar wedge can be drawn for a stretch of time, but it doesn't seem to encode its contents in the usual way. What does it tell you?"
+quote = "to further investigate the new potential role of timelike entanglement wedges in holography"
+paper = "2508.05158"
+where = "Summary and discussion"
+year = 2025
+cites = 21
+settled_by = "A theorem saying which inside quantities can be rebuilt from data on a time strip, and how that relates to this wedge."
+also = []
+state = "partly"
+state_note = "2212.13266 gives a general duality between edge operator algebras and parts of the inside, which covers time strips. What the wedge drawn for a time stretch itself means was not found settled."
+looked = "2026-12-26"
+context = "the timelike entanglement wedge does not appear to serve the same role as its spacelike counterpart"
+latest = ["2212.13266", "2412.21058", "2508.05158"]
+flag = "The partial answer is older than the source."
+scores = [2, 2, 2, 3, 3, 3, 3]
+scorers = 1
+score_note = "The algebraic half is known; what the drawn wedge means is an interpretive question."
+
+[[problem]]
+id = "Q0790"
+title = "Why is a black hole's growth delayed when you disturb it?"
+question = "A small early disturbance of a black hole delays the growth of its interior, an effect called the switchback. The same delay should appear when you count the steps needed to build a quantum state. Which ways of measuring the length of the shortest path produce it, and why?"
+quote = "a comprehensive picture of the emergence of the switchback effect from the complexity geometry is still lacking and is an open question for future research"
+paper = "2503.10753"
+where = "Constraints on the cost function from expected time dynamics"
+year = 2025
+cites = 165
+settled_by = "A theorem stating which distance rules on quantum operations always give the delay found in black holes."
+also = []
+state = "partly"
+state_note = "2510.17975 shows the delay appears in one spreading measure for a solvable model, and 2503.20943 studies the gravity side. No theorem on which distance rules always give it was found."
+looked = "2026-12-26"
+latest = ["2510.17975", "2503.20943", "2503.10753"]
+scores = [2, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "General theorem over loosely defined distance rules. Small examples exist already."
+
+[[problem]]
+id = "Q0791"
+title = "Is there a real speed limit on how fast black holes compute?"
+question = "Lloyd's bound says that a system's energy limits how many simple operations it can do per second. Black holes were thought to reach it, but the assumptions behind the bound don't fit their case. What's the correct limit on how fast their complexity grows?"
+quote = "the adaptation of Lloyd's bound to holographic complexity is an open problem"
+paper = "2503.10753"
+where = "Time-dependent properties of the holographic proposals"
+year = 2025
+cites = 165
+settled_by = "A bound proved for the right kind of quantum evolution and checked against the growth rate of several black holes."
+also = []
+state = "open"
+state_note = "Searched for corrected Lloyd bounds and limits on complexity growth. 2312.12349 finds models that break the usual bound, and the review 2503.10753 lists the right bound as open."
+looked = "2026-12-26"
+latest = ["2503.10753", "2312.12349"]
+scores = [2, 2, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "No agreed definition of complexity, so no clean first calculation for the bound."
+
+[[problem]]
+id = "Q0793"
+title = "Does complexity match across a hologram once quantum effects are included?"
+question = "In a solvable model, the volume inside a two-dimensional black hole equals the complexity of a matching quantum system. The first quantum correction looks as if it comes from the complexity of fields inside the space. Is that exactly what it is?"
+quote = "the correction exhibits a behavior compatible with the expectations for the spread complexity of bulk quantum fields, but a precise relation remains unknown"
+paper = "2503.10753"
+where = "Spread complexity in double-scaled SYK model equals wormhole length"
+year = 2025
+cites = 165
+settled_by = "A calculation of the complexity of the fields inside, compared term by term with the known correction."
+also = []
+state = "open"
+state_note = "2606.20220 extends the match between complexity and wormhole length to higher quantum order. No separate calculation of the complexity of fields inside, compared term by term, was found."
+looked = "2026-12-26"
+latest = ["2503.10753", "2606.20220"]
+scores = [2, 3, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: compute spread complexity of a free field on the two-dimensional background and compare one term."
+
+[[problem]]
+id = "Q0854"
+title = "What does gravity's law for small regions say in the hologram's language?"
+question = "In gravity, a small change to a ball-shaped region ties together its edge area, its largest inner volume and the vacuum energy. In the hologram these should be entanglement, something like computational complexity, and the number of basic ingredients. Is there one equation in the quantum theory linking all three?"
+quote = "It would be interesting to find a variational relation in the CFT between these quantities dual to the bulk area, maximal volume, and the thermodynamic volume of the maximal slice."
+paper = "1908.05469"
+where = "Future research directions"
+year = 2019
+cites = 9
+settled_by = "A derivation, inside the quantum theory alone, of the equation matching the first law of causal diamonds."
+also = []
+state = "partly"
+state_note = "2008.12673 derives the matching equation in a two-dimensional quantum theory, linking entropy, complexity and central charge. It assumes complexity equals volume and treats one family of states."
+looked = "2026-12-26"
+latest = ["2008.12673"]
+flag = "Close to solved in the lowest dimension; the higher-dimensional version is only proposed"
+scores = [3, 2, 4, 2, 3, 3, 3]
+scorers = 1
+score_note = "Done in two dimensions if complexity equals volume. Higher dimensions need a field theory definition of complexity that nobody agrees on."
+
+[[problem]]
+id = "Q0864"
+title = "What are the full vibration patterns of string theory's less symmetric hidden shapes?"
+question = "In holography, each vibration of the hidden dimensions matches a quantity in a quantum theory. New methods give the whole list for very symmetric shapes, but they don't reach famous families such as the ones called Y(p,q). What is the full list for those?"
+quote = "Understanding these KK spectra in detail is an important open problem in the application of supergravity to the holographic study of"
+paper = "2012.07089"
+where = "Discussion"
+year = 2020
+cites = 29
+settled_by = "A complete table of vibration energies for one of the Y(p,q) spaces, checked against the known protected quantities."
+also = []
+state = "partly"
+state_note = "1201.5394 finds the simple scalar vibrations for Y(p,q) and 1311.4550 the protected list. We found no complete table including unprotected vibrations."
+looked = "2026-12-26"
+latest = ["1201.5394", "1311.4550"]
+flag = "Both partial answers are older than the source"
+scores = [1.5, 3.5, 4.5, 3, 3, 4.5, 4]
+scorers = 2
+score_note = "First calculation: numerically solve the coupled vibration equations on one Y(p,q) space. Useful, but stays inside one model family."
+
+[[problem]]
+id = "Q0865"
+title = "Why are some unprotected quantities in a strongly coupled theory suspiciously simple?"
+question = "In a strongly coupled quantum theory called Leigh-Strassler, some quantities have simple fractional values with no known reason. They may be leftovers of protected quantities that merged as the theory's adjustable forces were changed. Checking needs the matching gravity solutions with the forces changed, and those aren't known."
+quote = "this analysis is unfortunately out of reach"
+paper = "2012.07089"
+where = "The full KK spectrum"
+year = 2020
+cites = 29
+settled_by = "The missing gravity solutions, even as a numerical or step-by-step expansion, and how the simple values shift along them."
+also = []
+state = "open"
+state_note = "Searched for gravity solutions along the theory's adjustable forces. Recent papers study its partition function (2611.33072) and its field theory side (2601.02692), not the simple fractions."
+looked = "2026-12-26"
+context = "one has to analyze the operator spectrum along the full LS conformal manifold"
+latest = ["2611.33072", "2601.02692"]
+flag = "May need the perturbation method in 2607.24914"
+scores = [1, 3, 4, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: second-order perturbation around the known gravity solution. Heavy algebra that explains a few numbers in one theory."
+
+[[problem]]
+id = "Q0879"
+title = "Is one simple gauge theory secretly a string theory with fewer than ten dimensions?"
+question = "Most known holographic pairs involve string theory in ten dimensions. One four-dimensional theory with some supersymmetry has just the right balance of particles to match a gravity theory with fewer dimensions. Does its list of protected quantities fit that idea?"
+quote = "It would be interesting to look into this more closely; a good starting point would be to study the BPS spectrum of this and other related models."
+paper = "1906.01477"
+where = "Abstract or front matter"
+year = 2019
+cites = 75
+settled_by = "The theory's protected spectrum at strong force, checked for the gaps and patterns expected of a gravity twin."
+also = []
+state = "open"
+state_note = "0912.4918 lists the protected spectrum and proposes a string dual in fewer dimensions. We searched for a strong-force check of the gaps and found none."
+looked = "2026-12-26"
+context = "we have a possible candidate for a large"
+latest = ["0912.4918"]
+flag = "The spectrum half was already done in 2009"
+scores = [2, 2, 3, 3, 3, 3, 3]
+scorers = 1
+score_note = "Half was done in 2009. The strong-force check of the gaps has no direct method beyond special protected quantities."
+
+[[problem]]
+id = "Q0882"
+title = "What does 'gravity is the weakest force' mean in a curved, box-like universe?"
+question = "The weak gravity conjecture says some charged particle must repel itself more strongly than gravity pulls it together. In the box-like universes used in holography, several different statements all reduce to this rule when the box is huge. Which one is right, and can the matching quantum theory prove it?"
+quote = "so the proper formulation of the WGC in AdS remains an open problem"
+paper = "2201.08380"
+where = "WGC in asymptotically AdS spacetimes"
+year = 2022
+cites = 325
+settled_by = "A single inequality on charges and energies that holds in every known holographic theory, ideally with a proof."
+also = []
+state = "partly"
+state_note = "2503.05862 and 2511.21809 propose one form of the rule, and 2301.08262 disproves the general quantum-theory version. 2612.08194 links it to stability of the matching theory. No proven common rule was found."
+looked = "2026-12-26"
+latest = ["2503.05862", "2511.21809", "2301.08262", "2206.06703", "2612.08194"]
+flag = "The disproof has no known gravity twin"
+scores = [3, 2.5, 3, 5, 3, 3.5, 4]
+scorers = 2
+score_note = "Needed to test weak gravity with holography, but rival forms persist and one general version is already disproved."
+
+[[problem]]
+id = "Q0890"
+title = "Is there a true lower limit on how runny a fluid can be?"
+question = "Holography once suggested that no fluid can have a ratio of stickiness to entropy below a certain value, but later examples went slightly lower. Rules about energy and black hole entropy seem to give a new, lower floor in some cases. Do they give one for every consistent theory?"
+quote = "To what extent this can be done generically is still an open question."
+paper = "1912.11161"
+where = "Discussion"
+year = 2019
+cites = 83
+settled_by = "A proof of a lowest ratio from general rules on gravity's corrections, or a consistent theory in which the ratio goes to zero."
+also = []
+state = "open"
+state_note = "Searched for a universal lower bound on viscosity over entropy. We found case-by-case results and no proof or zero-ratio example (2202.10473, 2510.21602)."
+looked = "2026-12-26"
+context = "it is at least in principle possible to bound"
+latest = ["1005.5274", "2202.10473", "2510.21602"]
+scores = [3, 2, 4, 4, 4, 3, 4]
+scorers = 1
+score_note = "A universal floor would link gravity's consistency to fluids, but strong groups have only case-by-case bounds and no route to a full proof."
+
+[[problem]]
+id = "Q0933"
+title = "Does a quantum model of tiny branes become scale-free at the lowest energies?"
+question = "A model made of large matrices describes D0-branes, and is also a leading candidate definition of M-theory. String corrections to gravity suggest that at very low energy the model should look the same at every scale. Does it?"
+quote = "It would be interesting to find further quantitative evidence for this proposal from the field theory side."
+paper = "2310.04488"
+where = "Conclusions"
+year = 2023
+cites = 51
+settled_by = "Computer simulations or exact calculations of the matrix model at very low temperature that show, or rule out, the scale-free pattern."
+also = []
+state = "open"
+state_note = "Simulations agree with gravity at the lowest temperatures reached (2210.04881), and 2611.25022 computes the next correction. We found no test of scale-free behaviour below that."
+looked = "2026-12-26"
+context = "of IR superconformal behaviour in the worldvolume theory on the D0-brane"
+latest = ["2210.04881", "2611.25022", "2611.14512"]
+scores = [3, 2, 4, 4, 4, 2, 4]
+scorers = 1
+score_note = "Tests a leading definition of M-theory, but very low temperature simulations with large matrices need far more than 4 cores."
+
+[[problem]]
+id = "Q0949"
+title = "Can sphere packing geometry tighten the limit on the lightest black hole?"
+question = "In three-dimensional gravity, consistency rules cap the mass of the lightest thing beyond gravitons. A geometric trick improves the matching limit for sphere packing, and computer results suggest a similar gain should exist for gravity. What replaces the trick there?"
+quote = "For the Virasoro bootstrap, we do not know of any analogue of spherical codes or the geometric argument above."
+paper = "1905.01319"
+where = "Discussion"
+year = 2019
+cites = 123
+settled_by = "A proof of the stronger limit suggested by numerics, about the central charge divided by 9.08, or a proof that it can't be reached this way."
+also = []
+state = "open"
+state_note = "2610.31413 still quotes the best proved limit as c/8.5 and the numerical one as about c/9.1. No argument replacing the geometric trick was found."
+looked = "2026-12-26"
+latest = ["2610.31413"]
+scores = [2.5, 2, 5, 3, 5, 4, 2.5]
+scorers = 2
+score_note = "A clean bound on three-dimensional gravity. The missing geometric trick needs an idea, not computing."
+race = true
+
+[[problem]]
+id = "Q0969"
+title = "Can you put a finite wall in quantum gravity's hologram in real dimensions?"
+question = "In two dimensions, a special change to a quantum theory seems to match cutting off its curved-space twin at a finite wall. In our number of dimensions the same change is defined only when the theory has endlessly many parts, so gravity is classical. Does it make sense at finite size?"
+quote = "it is still an open question how to define the deformation outside the semi-classical large"
+paper = "2006.01835"
+where = "Introduction"
+year = 2020
+cites = 46
+settled_by = "A finite, well-defined version of the change in three or more dimensions, or a proof that infinities can't be removed."
+also = []
+state = "open"
+state_note = "2510.01099, 2609.10684 and 2610.37776 study related deformations, but we found no finite-N definition in three or more dimensions and no proof against one."
+looked = "2026-12-26"
+context = "Similar ideas have been pursued in other dimensions"
+latest = ["2510.01099", "2609.10684", "2610.37776"]
+scores = [3, 1, 3, 4, 4, 2, 3]
+scorers = 1
+score_note = "Would give holography with a finite wall in our dimensions, but controlling the infinities has beaten experts for years."
+
+[[problem]]
+id = "Q0974"
+title = "Is our best theory of quantum gravity secretly an average of many theories?"
+question = "String theory in one curved space is believed to equal a single quantum theory, N=4 super Yang-Mills. But gravity includes wormholes that link separate worlds, which would make it an average over many theories. Do extra stringy effects remove the wormhole problem, or is the twin really one of many?"
+quote = "or whether this bulk theory is in fact dual to an ensemble of field theories with only one member of the ensemble being given by"
+paper = "2010.06602"
+where = "AdS/CFT and the factorisation problem"
+year = 2020
+cites = 143
+settled_by = "A string calculation in this space in which contributions from linked worlds cancel exactly, or a second theory with the same gravity twin."
+also = []
+state = "open"
+state_note = "2609.16113 finds when gravity's sum can be read as an average, and 2611.23392 shows wormhole contributions depend on boundary conditions. No string calculation of exact cancellation in AdS5 found."
+looked = "2026-12-26"
+context = "There has not been any entirely satisfactory resolution to this puzzle."
+latest = ["2609.16113", "2611.23392", "2602.15120"]
+scores = [5, 1, 3, 5, 4, 2, 3]
+scorers = 1
+score_note = "Would settle whether quantum gravity means one theory or an average, but exact wormhole cancellation in string theory is out of reach."
+
+[[problem]]
+id = "Q0978"
+title = "What do extra infinities in a curved-space string theory mean for its twin?"
+question = "String theory in three-dimensional curved space has a proposed twin in two dimensions. Collision formulas on the string side become infinite at a grid of special energies, but the twin explains only one row of the grid. What produces the rest?"
+quote = "it would be interesting to understand the roles that the poles"
+paper = "2404.07296"
+where = "Future directions"
+year = 2024
+cites = 41
+settled_by = "A calculation in the twin theory that gives the missing infinities with the right strengths, or a proof that it can't."
+also = []
+state = "partly"
+state_note = "2609.35495 finds the pole structure for any number of strings from differential equations, but matches the twin theory only for a subset of poles. The remaining residues are left to compute."
+looked = "2026-12-26"
+context = "is understood from the dual CFT perspective"
+latest = ["2609.35495", "2404.07296"]
+scores = [2, 3, 5, 3, 3, 5, 2]
+scorers = 1
+score_note = "Compute the remaining residues in the twin theory by perturbation theory and compare. Finite algebra in one well-studied example."
+
+[[problem]]
+id = "Q0980"
+title = "How do you measure entanglement when gravity has extra curvature terms?"
+question = "In holography, entanglement is the area of a surface in curved space. When the gravity theory has terms with curvature cubed or higher, the area formula gains corrections that can be split up in more than one way, giving different answers. Which way is right?"
+quote = "the determination of the correct splitting remains an open question in the case of cubic and higher curvature gravity"
+paper = "2303.13711"
+where = "Holographic Entanglement Entropy"
+year = 2023
+cites = 0
+settled_by = "A derivation of the splitting from the equations of motion, tested against a quantum theory where entanglement is known."
+also = ["1411.5579"]
+state = "partly"
+state_note = "2009.11595 works out cubic theories and shows that different splittings disagree. 2410.18314 avoids the splitting problem for one brane-world setting. No general derivation tested against a known field theory found."
+looked = "2026-12-26"
+latest = ["2009.11595", "2410.18314"]
+scores = [3, 3, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "Derive the cubic splitting perturbatively and test on a solvable theory. Useful tool, though field redefinitions blur what is right."
+
+[[problem]]
+id = "Q0981"
+title = "How do you remove the infinities in a hologram of flat space?"
+question = "Celestial holography describes our kind of nearly flat space by a theory on the sky. Raw answers contain infinities, and in curved-space holography there's a standard recipe to remove them without ambiguity. What is the recipe for flat space?"
+quote = "how to perform holographic renormalization remains a (perhaps the) major open question in celestial holography"
+paper = "2412.09485"
+where = "The replica trick in celestial holography"
+year = 2024
+cites = 6
+settled_by = "A cut-off and set of subtractions that give finite, cut-off-independent answers matching known collision rules."
+also = []
+state = "partly"
+state_note = "2404.01113 and 2512.14818 give subtraction recipes, for gravity on hyperbolic slices and for scalar fields with scattering data. No agreed, unambiguous recipe reproducing gravitational scattering in general was found."
+looked = "2026-12-26"
+latest = ["2404.01113", "2512.14818", "2612.11897"]
+scores = [3, 2, 3, 4, 3, 3, 4]
+scorers = 1
+score_note = "Would put flat-space holography on firm ground, but recipes compete and full gravity is hard."
+
+[[problem]]
+id = "Q0982"
+title = "Does the hologram of flat space have nothing in it in some dimensions?"
+question = "A number called the central charge usually counts how much is going on in a quantum theory. For the proposed hologram of flat space, a calculation gives zero whenever the hologram's dimension is a multiple of four, checked up to twenty. Is there really nothing there, or does the count miss something?"
+quote = "This raises the tantalizing question of whether CCFTs with"
+paper = "2412.09485"
+where = "Results for EREs"
+year = 2024
+cites = 6
+settled_by = "A second, independent calculation of the count, for example from the energy response, in the four-dimensional case."
+also = []
+state = "open"
+state_note = "Searched celestial central charge with dimension, and citers of 2412.09485. No second calculation in dimensions that are multiples of four was found."
+looked = "2026-12-26"
+context = "at least up to the largest value we checked"
+latest = ["2412.09485"]
+scores = [3, 3, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "Compute a second charge measure for the four-dimensional hologram and compare. Finite, though raised mainly by one paper."
+
+[[problem]]
+id = "Q0983"
+title = "Do quantum effects make one observer's expanding universe differ from another's?"
+question = "A smooth expanding de Sitter universe looks the same to every observer. If each observer's region has a finite number of quantum states, that symmetry can't be exact, so different regions may have different laws of motion. Does averaging over many theories bring the symmetry back?"
+quote = "it is an interesting conjecture that the symmetry-violation is washed out by some form of ensemble averaging"
+paper = "2106.03964"
+where = "Conclusion"
+year = 2021
+cites = 117
+settled_by = "A solvable quantum model of de Sitter space where the size of the symmetry breaking can be computed with and without averaging."
+also = []
+state = "open"
+state_note = "Searched static patches, finite entropy, symmetry breaking and averaging. No solvable model measuring the breaking with and without averaging was found. 2512.13650 discusses a different symmetry, time reversal."
+looked = "2026-12-26"
+context = "although the coarse grained spectra must be the same to insure a universal semiclassical limit"
+latest = ["2512.13650"]
+scores = [3, 2, 2, 3, 4, 3, 3]
+scorers = 1
+score_note = "No accepted model of de Sitter space to compute in, so any toy answer would be argued over."
+
+[[problem]]
+id = "Q0984"
+title = "Can the whole shape of space be read from its edge?"
+question = "In holography, sharp signals in the edge theory reveal which points inside can be joined by light. That gives the shape of space up to an overall stretch at each point. How can the missing local scale be found from the edge in general, including when there are extra dimensions?"
+quote = "This remains an open problem in general, however it is known how do to this for some special asymptotically AdS spacetimes"
+paper = "2003.08409"
+where = "Introduction"
+year = 2020
+cites = 26
+settled_by = "A general recipe that takes edge data and returns the local scale, tested on known curved spaces."
+also = []
+state = "open"
+state_note = "2212.10065 and 2112.11437 recover the metric in special cases, and 2610.38887 reconstructs small disturbances of AdS4. We found no general recipe for the local scale, or one covering extra dimensions."
+looked = "2026-12-26"
+context = "To completely determine the bulk geometry, one also needs to know the conformal factor."
+latest = ["2610.38887", "2212.10065", "2112.11437"]
+scores = [3, 2, 4, 2, 4, 3, 3]
+scorers = 1
+score_note = "Real link between edge data and bulk shape, but no obvious general route once extra dimensions enter."
+
+[[problem]]
+id = "Q0985"
+title = "Can a computer always prove that no flat map fits given entanglement data?"
+question = "Entanglement amounts at the edge should tell you the shape of space inside, drawn as a network on a surface. When no such network exists, one tangled pattern of paths can prove it. Is there always such a proof, and can it be found quickly?"
+quote = "it is unclear whether such certificates exist whenever there is no embeddable graph"
+paper = "2210.15601"
+where = "Size Upper Bound for Embeddable Graphs"
+year = 2022
+cites = 6
+settled_by = "A proof that a short certificate always exists, or a set of entanglement data with no solution and no such pattern."
+also = []
+state = "open"
+state_note = "2512.24490 settles questions for tree graphs and 2601.19979 uses a learned search. Neither proves that a short certificate always exists for planar graphs, or gives a case without one."
+looked = "2026-12-26"
+context = "it suffices to find straddling geodesics forming a graph that cannot be embedded onto"
+latest = ["2512.24490", "2601.19979"]
+scores = [1.5, 3.5, 5, 1.5, 4, 5, 2.5]
+scorers = 2
+score_note = "First calculation: random entropy data tested for planar networks and tangled certificates. Finite search, but a narrow graph question."
+
+[[problem]]
+id = "Q0986"
+title = "Does a proposed entanglement formula for our kind of universe obey quantum rules?"
+question = "Any real entanglement measure must obey an inequality called strong subadditivity. A recent proposal defines entanglement for an observer in an expanding de Sitter universe and passes the cases tried so far. Does it obey the inequality for every pair of regions, including moving ones?"
+quote = "It would be interesting to examine the complete condition of the finite SSA using the proposed holographic entanglement entropy in static patch holography."
+paper = "2508.14478"
+where = "Finite entropy inequalities: bulk causality vs boundary causality"
+year = 2025
+cites = 6
+settled_by = "A proof for all regions, or a computer search that finds a pair of regions that breaks it."
+also = []
+state = "open"
+state_note = "2508.14478 only constrains its formula using these inequalities. 2511.16098 reports that a different, geodesic definition always violates the boosted version in the static patch, so the moving case is the natural test."
+looked = "2026-12-26"
+latest = ["2508.14478", "2511.16098"]
+scores = [2, 5, 5, 2, 4, 4.5, 2]
+scorers = 2
+score_note = "First calculation: search boosted region pairs numerically for a violation. A single counterexample would settle one proposal."
+
+[[problem]]
+id = "Q0991"
+title = "Does a family of holographic theories go on forever or loop round?"
+question = "Some three-dimensional quantum theories come in families joined by a dial. In one family found from string theory, the gravity picture breaks down as the dial is turned to one end. Does the theory there become simple and free, as a leading conjecture suggests, or is the end only apparent?"
+quote = "so the question whether this conformal manifold is compact or whether it has a free locus remains open"
+paper = "2312.13370"
+where = "Introduction and summary"
+year = 2023
+cites = 17
+settled_by = "The spectrum of light strings and branes near that end, or a field theory calculation of what survives there."
+also = []
+state = "open"
+state_note = "The source 2312.13370 leaves the far end of the family unresolved. 2407.11593 adds black holes across the same family but does not settle the endpoint. No later answer found."
+looked = "2026-12-26"
+latest = ["2312.13370", "2407.11593"]
+scores = [3, 2, 4, 2, 4, 3, 2]
+scorers = 1
+score_note = "Tests the distance conjecture for field theories. The far end is strongly coupled in both pictures, so no easy handle."
+
+[[problem]]
+id = "Q1015"
+title = "Can a universe contain nothing but gravity and black holes?"
+question = "The simplest possible quantum gravity would have only gravitons and black holes, in three-dimensional curved space. Its twin would be a two-dimensional quantum theory with a large gap before the first heavy state, and none is known. Does one exist, or do consistency rules forbid it?"
+quote = "It is an open question whether pure gravity exists as a quantum theory"
+paper = "1905.01319"
+where = "Overview of existing bounds"
+year = 2019
+cites = 123
+settled_by = "An explicit two-dimensional theory with the required gap, or a consistency calculation that rules the gap out at large size."
+also = []
+state = "partly"
+state_note = "2609.39930 builds partition functions with whole-number degeneracies and a gap at the black hole threshold for large c, so torus rules alone cannot forbid it. No full theory was built. Recent preprint."
+looked = "2026-12-26"
+context = "these would be theories of 'pure\" 3D gravity, consisting only of gravitons and BTZ black holes"
+latest = ["2609.39930", "2610.31413"]
+scores = [4, 1, 4, 5, 3, 2, 2]
+scorers = 1
+score_note = "A central question about whether gravity can stand alone, but famous, hard and pursued by strong groups."

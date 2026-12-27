@@ -6,10 +6,14 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | --- | --- | --- |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
-| [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas | Done, and open to new ideas |
+| [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |
+| [next-round](next-round) | Why we retired them: 21 of the best checked, none worth a round | Finished |
+| [charge-limit](charge-limit) | Whether hiding singularities really needs gravity to be the weakest force | In progress |
+| [open-problems](open-problems) | Problems that physicists say are open, in their own words | [Ranked list](../OPEN-PROBLEMS.md) |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |
 | [quiet-vacuum](quiet-vacuum) | Can non-quantum gravity leave empty space quiet? | Finished. It can; the narrower theorem was already known |
+| [half-quantum](half-quantum) | If gravity's waves are quantum, must its pull be too? | Closed early. Known in outline, and our sharper wording was wrong |
 | [named-problems](named-problems) | Solving problems that published papers say are open | Finished: eight screened, three answered in part (R100 to R105) |
 | [predictions](predictions) | What our results say we should see. The survivors are in [PREDICTIONS.md](../PREDICTIONS.md) | Done for the first wave |
 | [data-anomalies](data-anomalies) | Patterns in public data that don't fit | Done. No new physics, but two likely faults in widely used galaxy data |

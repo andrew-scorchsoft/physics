@@ -766,6 +766,19 @@ paper = "no"
 paper_note = "A one-line correction. The authors haven't been told."
 tell = "Its authors. No email planned: it's one sentence about one example."
 
+[[find]]
+id = "N56"
+title = "If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor."
+use = "People working on causal sets, a theory of discrete spacetime, now know that a condition on time has to be assumed separately or replaced."
+size = "small"
+results = ["R106"]
+closest = "Basu, Sidoravicius and Sly showed that extra points on a diagonal lengthen the longest chain (https://arxiv.org/abs/1408.3464), which is most of the idea in two dimensions. The author who asked the question has since found a route that avoids it (https://arxiv.org/abs/2610.36695)."
+ours = "An explicit example, with a proof, for flat spacetime of any dimension from two up. It answers a question left open in https://arxiv.org/abs/2607.05840, whose main theorem isn't affected."
+search = "light"
+searched = "INSPIRE, arXiv, the web and GitHub on 26 December 2026. Zenodo wasn't searched."
+paper = "no"
+paper_note = "It's one short example, and the author no longer needs the condition."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."

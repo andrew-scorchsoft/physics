@@ -1,0 +1,1044 @@
+[area]
+name = "Foundations of quantum theory"
+
+[[problem]]
+id = "Q0063"
+title = "What does it mean for quantum events to respect cause and effect?"
+question = "Bell's condition says how probabilities behave if influences never travel faster than light, and quantum physics breaks it. What is the matching condition for quantum theory itself? It is needed to write down laws for a growing discrete quantum universe."
+quote = "it is proving difficult to find the required Quantum Bell Causality condition"
+paper = "gr-qc/0508109"
+where = "The quantum case"
+year = 2005
+cites = 79
+settled_by = "A condition on quantum histories that all of relativistic quantum theory obeys, that rules out stronger correlations, and that gives a workable growth law."
+also = []
+state = "partly"
+state_note = "2603.25503 tests three ways of writing quantum Bell causality for growing causal sets. The two natural ones force the operators to commute, and a third gives only partial constraints. No condition that all relativistic quantum theory obeys was found."
+looked = "2026-12-26"
+latest = ["2603.25503"]
+scores = [3, 2, 3, 3, 3, 4, 5]
+scorers = 1
+score_note = "Needed for quantum causal sets, but twenty years of attempts found only conditions that are too strong or too weak."
+
+[[problem]]
+id = "Q0300"
+title = "Can a lab copy of a black hole tell us about real ones?"
+question = "Labs make copies of black hole horizons using flowing water, cold atoms or light, and these seem to glow as Hawking predicted. The maths is alike, but the copies are not made of gravity. Under what conditions does a result in the copy count as evidence about real black holes?"
+quote = "it remains unclear, per definition, whether the same physics applies to the case involving actual gravity"
+paper = "1706.05677"
+where = "Proposed tests of Quantized Gravity"
+year = 2017
+cites = 240
+settled_by = "A theorem that Hawking's glow does not depend on small-scale physics for a class that includes both, or an example where it does."
+also = []
+state = "open"
+state_note = "1604.05932 argues that analogue experiments can count as evidence if Hawking radiation is universal, but a 2025 paper (INSPIRE record 2943827) calls such universality arguments broadly unconvincing. No theorem covering both cases was found."
+looked = "2026-12-26"
+context = "Physical systems used to generate event horizons and to detect quantum physics there are nonlinear optics and flowing water"
+latest = ["1604.05932"]
+flag = "Partly a philosophical question"
+scores = [2, 1, 2, 3, 4, 2, 2]
+scorers = 1
+score_note = "Partly philosophical; universality theorems cover only classes that exclude unknown quantum gravity."
+
+[[problem]]
+id = "Q0306"
+title = "Where does quantum theory's rule for probabilities come from?"
+question = "Quantum theory gives the chance of each result as the square of a number called the amplitude. In the many-worlds view every result happens, so it is unclear what a chance even means. Can the rule be derived from the rest of the theory without assuming it in disguise?"
+quote = "the origin of the Born probability rule continues to be not understood, and as of now is essentially added as a postulate"
+paper = "1204.4325"
+where = "Decoherence + Many-Worlds"
+year = 2012
+cites = 1080
+settled_by = "A derivation whose assumptions are all listed and agreed not to contain the rule, or a proof that some extra assumption is always needed."
+also = []
+state = "open"
+state_note = "Many derivations exist, all contested. 2603.06211 argues that additivity is an indispensable assumption in five major derivations, including the many-worlds one. No agreed assumption-free derivation was found."
+looked = "2026-12-26"
+latest = ["2603.06211", "2504.06495", "1405.7907"]
+scores = [3, 1, 2, 5, 4, 1, 2]
+scorers = 1
+score_note = "A very old interpretation dispute; people will not agree on which assumptions are innocent."
+
+[[problem]]
+id = "Q0307"
+title = "What causes the random noise in theories where quantum states really collapse?"
+question = "Some theories say quantum states collapse because of a random field that fills space. The noise is put in by hand. Can it be derived from known physics, such as gravity or the early universe, with the right strength and without breaking current experimental limits?"
+quote = "An outstanding open question with regard to the dynamical reduction models is the origin of the random noise, or the randomly fluctuating classical scalar field, which induces collapse"
+paper = "1204.4325"
+where = "Quantum theory is an approximation to a more general theory"
+year = 2012
+cites = 1080
+settled_by = "A derivation that predicts the noise's strength and spectrum, compared with existing limits from X-ray and cold-atom experiments."
+also = ["1706.05677"]
+state = "partly"
+state_note = "2605.29374 constructs candidate noise correlators from trace dynamics that avoid present limits, but says itself that it is conditional and not a parameter-free derivation. No derivation from known physics was found."
+looked = "2026-12-26"
+latest = ["2605.29374", "2610.10569"]
+scores = [3, 2, 4, 4, 3, 3, 3]
+scorers = 1
+score_note = "A derivation from known physics needs a new idea; comparing candidates with limits is easy but done."
+
+[[problem]]
+id = "Q0308"
+title = "Can a collapse theory obey relativity without giving infinite answers?"
+question = "Collapse theories explain why large objects are never seen in two places at once. The simplest version that obeys Einstein's relativity makes infinite energy out of nothing. A version on a grid of points avoids this, so do the infinities stay away as the grid is made finer?"
+quote = "it would be important to understand if, in the continuum limit, one can get rid of the divergences which plague the relativistic CSL model"
+paper = "1204.4325"
+where = "Generalizations of the CSL model and relativistic models"
+year = 2012
+cites = 1080
+settled_by = "A limit of the grid model that is finite and keeps relativity for interacting fields, or a proof that the infinities always return."
+also = ["0711.0035"]
+state = "partly"
+state_note = "Several relativistic models avoid some infinities. 2507.06954 uses noise with memory, and 2610.10980 needs new physical states and still calls a field theory version open. 2012.02627 rules out a simple version. No finite limit of the grid model was found."
+looked = "2026-12-26"
+latest = ["2507.06954", "2610.10980", "2012.02627", "2506.07959"]
+scores = [2, 2, 4, 4, 3, 3, 4]
+scorers = 1
+score_note = "A free or simple interacting grid model can be tested, but the relativistic limit is contested."
+
+[[problem]]
+id = "Q0309"
+title = "Why would quantum randomness grow with the size of an object?"
+question = "In a theory called Trace Dynamics, quantum mechanics is an average over deeper motion, like temperature is for atoms. Leftover jitters could make large objects act classically, but only if the jitters matter more for larger things. Why should they?"
+quote = "Why the effect of stochasticity must be larger for larger systems remains to be understood"
+paper = "1204.4325"
+where = "Stochastic modification of the Schr\\\"o"
+year = 2012
+cites = 1080
+settled_by = "A derivation from the deeper theory showing how the jitter scales with the number of particles."
+also = []
+state = "open"
+state_note = "2609.10571 and 2610.10569 are the latest trace dynamics papers opened. No derivation of how the noise grows with particle number was found."
+looked = "2026-12-26"
+context = "fluctuations around equilibrium correspond to stochastic modifications of quantum theory"
+latest = ["2609.10571", "2610.10569"]
+scores = [2, 1, 3, 2, 2, 2, 2]
+scorers = 1
+score_note = "Belongs to one speculative theory, with no agreed starting calculation."
+
+[[problem]]
+id = "Q0503"
+title = "Could odd neutrino and quark results mean that quantum probabilities are slightly wrong?"
+question = "Several experiments on particles changing type disagree with each other. One idea is that the rule for quantum probabilities, the Born rule, fails a little at high energy. If so, why would it show up only where the weak force acts?"
+quote = "Why Born violations might affect this sector in particular is, again, a question for future work"
+paper = "2612.40078"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A worked model that predicts the size and pattern of violations, tested on the existing neutrino and quark data and on processes without the weak force."
+also = []
+state = "open"
+state_note = "Searched for Born-rule violation in neutrino and quark data. Only the source from this month addresses it."
+looked = "2026-12-26"
+context = "All of the cited anomalies involve weak interactions"
+latest = ["2612.40078"]
+scores = [1, 2, 3, 1, 5, 2, 2]
+scorers = 1
+score_note = "A speculative idea that nobody else asks about, with weak data support."
+
+[[problem]]
+id = "Q0608"
+title = "How did the early universe pick one pattern out of all quantum possibilities?"
+question = "The seeds of galaxies are thought to be quantum jitters, which describe every possible pattern at once. Yet we see one sky, and there was no observer or laboratory then. What turned possibilities into one actual pattern?"
+quote = "How a single outcome is produced still continues to be an open question, that in cosmology takes the name of"
+paper = "1605.01615"
+where = "The issue of the quantum to classical transition for inflationary perturbations"
+year = 2016
+cites = 449
+settled_by = "A consistent account that gives one outcome in an expanding universe and predicts a difference in the sky, or a proof that the rival accounts can never be told apart."
+also = ["2308.01383", "2510.26378", "2405.15796"]
+state = "open"
+state_note = "Searched for accounts of how quantum fluctuations become one classical sky. Rival proposals exist and no agreed test was found."
+looked = "2026-12-26"
+context_after = "CMB maps bring information about a measurement that had to take place in the early Universe"
+latest = []
+flag = "Partly a question of interpretation, so it may not be settleable by data."
+scores = [3, 1, 2, 5, 4, 1, 2]
+scorers = 1
+score_note = "Mostly an interpretation question with rival accounts that may never be separated by data."
+
+[[problem]]
+id = "Q0721"
+title = "Do blurred position measurements explain why six-level quantum systems are special?"
+question = "If position and momentum are measured with coarse pixels, an even number of outcomes seems to allow at most three mutually unbiased measurements. Six-level quantum systems also seem to be stuck at three. Do both limits have the same cause?"
+quote = "for discrete systems remains and open question at the moment"
+paper = "2002.03233"
+where = "Further perspectives I"
+year = 2020
+cites = 183
+settled_by = "A proof that turns one limit into the other, or a demonstration that the two arguments can't be linked."
+also = []
+state = "open"
+state_note = "Searched for links between coarse-grained and six-level limits and found only older papers. The six-level limit of three now has a proof (2611.06917), but nothing found ties it to the coarse-grained case."
+looked = "2026-12-26"
+context = "since the systems of even dimension behave like the continuous ones"
+latest = ["2611.06917"]
+scores = [1, 2, 3, 2, 4, 3, 2]
+scorers = 1
+score_note = "A bridge between two results that may have no common cause, with little at stake for physics."
+
+[[problem]]
+id = "Q0729"
+title = "What is the right way to define a fast particle's spin?"
+question = "Several rival formulas exist for the spin of a particle moving near light speed, and they can predict different results for entangled pairs. Which one matches what a real detector measures?"
+quote = "the study of the relativistic behavior of the spin operator, a fundamental question in QM that is still open"
+paper = "2406.04402"
+where = "Abstract or front matter"
+year = 2025
+cites = 84
+settled_by = "A derivation from a realistic model of a spin measurement, with predictions for fast particle pairs that separate the rival formulas."
+also = ["2008.03317"]
+state = "open"
+state_note = "Searched for detector-based derivations of relativistic spin. A 2012 paper derives one for Stern-Gerlach magnets (1208.6434), but no agreement or test that separates the rival formulas was found."
+looked = "2026-12-26"
+latest = ["1208.6434", "2406.04402"]
+scores = [2, 3, 3, 4, 4, 3, 3]
+scorers = 1
+score_note = "First calculation: model a relativistic Stern-Gerlach measurement of an entangled pair. People may dispute the detector model."
+
+[[problem]]
+id = "Q0732"
+title = "Do generalised measurements ever reveal more quantum steering than ordinary ones?"
+question = "Steering means that measuring one particle seems to change the state of its distant partner. For some pairs of two-level systems, every ordinary measurement can be explained without it. Does the explanation then always survive the most general measurements quantum theory allows?"
+quote = "Whether this implication holds for arbitrary two-qubit states remains open."
+paper = "2612.28059"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A proof for all two-qubit states, or a state where only a generalised measurement shows steering."
+also = []
+state = "partly"
+state_note = "2607.27757 proves ordinary measurements suffice for all qubit pairs whose halves look fully random. For other qubit pairs it gives only a sufficient condition. Preprint."
+looked = "2026-12-26"
+context = "the existence of an LHS model for all projective measurements implies the existence of one for all POVMs"
+latest = ["2607.27757", "2612.03902"]
+scores = [1, 3, 5, 3, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: semidefinite search over two-qubit states for a gap between ordinary and general measurements. Abstract."
+race = true
+
+[[problem]]
+id = "Q0733"
+title = "Can unusual measurements expose nonlocality that all standard ones miss?"
+question = "Mix a perfectly entangled pair of qubits with noise, and at some level a classical story explains every standard measurement. At that same noise level, can a more general measurement still break a Bell inequality, the test that rules out classical stories?"
+quote = "it is unknown whether non-projective POVMs can reveal nonlocality at a visibility for which an LHV model exists for all projective measurements"
+paper = "2612.28059"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "A classical model covering all measurements up to the same noise level, or a Bell violation using a generalised measurement beyond it."
+also = []
+state = "solved"
+state_note = "2612.41286 proves that, for a maximally entangled qubit pair mixed with white noise, generalised measurements reveal nothing beyond standard ones at the threshold. Computer-assisted preprint, days old."
+looked = "2026-12-26"
+latest = ["2612.41286", "2612.28059"]
+flag = "Solved for white noise, which is how the question is worded."
+
+[[problem]]
+id = "Q0734"
+title = "How much quantum nonlocality does the simplest Bell test miss?"
+question = "The CHSH test is the simplest check for correlations that no classical story can explain. In a random sample of two-qubit states, every state shown to be nonlocal also broke the CHSH limit. How large is the set of nonlocal states that CHSH misses?"
+quote = "It would be interesting to better understand the power of the CHSH inequality to detect the nonlocality of two-qubit states"
+paper = "2612.28059"
+where = "Discussion"
+year = 2026
+cites = 0
+settled_by = "Good upper and lower bounds on the share of two-qubit states that are nonlocal but never break the CHSH limit."
+also = []
+state = "open"
+state_note = "Searched for the share of nonlocal states that CHSH misses. The source (2612.28059) found none in its sample and left about 10% of states undecided. No better bounds found."
+looked = "2026-12-26"
+latest = ["2612.28059"]
+scores = [2, 4, 4, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: sample two-qubit states and optimise tests with more settings plus local-model checks."
+
+[[problem]]
+id = "Q0735"
+title = "Can three yes-or-no detectors in a triangle show quantum behaviour?"
+question = "Three people sit at the corners of a triangle, and each pair shares its own independent source of particles. Each person makes one fixed measurement with only two outcomes. Can entanglement ever give results that independent classical sources can't?"
+quote = "in the triangle network with no inputs and binary outputs, the conjecture that the local and quantum sets are identical remains open"
+paper = "2104.10700"
+where = "Conclusions and open problems"
+year = 2021
+cites = 278
+settled_by = "A quantum set-up with two outcomes each that beats every classical model, or a proof that none exists."
+also = []
+state = "solved"
+state_note = "2605.00981 gives a quantum set-up in the triangle with no inputs and two outcomes that no classical model matches. The quantum model reproduces the target to machine precision, so part of it is numerical."
+looked = "2026-12-26"
+latest = ["2605.00981"]
+flag = "Preprint with a numerical step."
+
+[[problem]]
+id = "Q0736"
+title = "Can quantum theory reach the no-faster-than-light limit in a triangle network?"
+question = "In a triangle of three people and three independent sources, simply banning faster-than-light signals and allowing copies of the network puts a cap on correlations. One hypothetical device would reach the cap in a simple symmetric case. Can a quantum source and measurement behave like that device?"
+quote = "It is not yet known whether this building block can be realised in quantum theory."
+paper = "2104.10700"
+where = "Inflation"
+year = 2021
+cites = 278
+settled_by = "An explicit quantum realisation of the device, or a proof that quantum theory stays strictly below the cap."
+also = []
+state = "solved"
+state_note = "2305.03745 shows by quantum inflation that no quantum triangle reaches this device's value: quantum stays below 0.4067, against a cap of 0.4142. The bound comes from a computer optimisation."
+looked = "2026-12-26"
+context = "a unique building block composed of a nonlocal source and a measurement device"
+latest = ["2305.03745"]
+
+[[problem]]
+id = "Q0737"
+title = "What is the exact limit on correlations in a network of independent sources?"
+question = "Even without quantum theory, a ban on faster-than-light signals limits how well distant people connected by separate sources can agree. Known tests catch some impossible patterns. Is there a simple test that catches all of them and nothing else?"
+quote = "whether it is possible to obtain simple and computable necessary and sufficient conditions that characterise the most general correlations achievable in networks"
+paper = "2104.10700"
+where = "Inflation"
+year = 2021
+cites = 278
+settled_by = "A finite, computable set of conditions proved to be exact for some network with a loop, such as the triangle, or a proof that none exists."
+also = []
+state = "open"
+state_note = "Searched for exact no-signalling limits in the triangle. Only outer bounds and a conjecture for the classical symmetric set were found (2503.16654). No exact no-signalling set or impossibility proof."
+looked = "2026-12-26"
+latest = ["2503.16654", "2305.03745"]
+scores = [1.5, 1.5, 3.5, 3.5, 4, 3.5, 3]
+scorers = 2
+score_note = "Well-known hard problem on network correlations, with no route to exact conditions and no gravity link."
+
+[[problem]]
+id = "Q0738"
+title = "Do clashing measurements always lead to Bell nonlocality once enough people share?"
+question = "Some quantum measurements can't be carried out together. For two-level systems, any such clashing set has been shown to break a Bell inequality when enough people use it. Is that still true for systems with three or more levels?"
+quote = "to generalize our results beyond qubits without the assumption of non-existence of NPT bound entangled states"
+paper = "2403.10564"
+where = "Abstract or front matter"
+year = 2024
+cites = 20
+settled_by = "A proof for all dimensions, or a clashing set of measurements that never breaks a Bell inequality with any number of people."
+also = []
+state = "partly"
+state_note = "2508.14421 shows incompatible measurements in every dimension give nonlocality when the inputs are quantum states. For ordinary Bell tests beyond qubits, no proof or counterexample was found."
+looked = "2026-12-26"
+latest = ["2508.14421", "2403.10564"]
+scores = [2, 2, 4, 2, 2, 3, 3]
+scorers = 1
+score_note = "All-dimensions proof is tied to the famous bound-entanglement question. Special measurement families are the only reachable part."
+
+[[problem]]
+id = "Q0739"
+title = "Which many-particle states turn clashing measurements into a Bell test?"
+question = "It's proved that any set of clashing measurements on qubits breaks some Bell inequality if enough particles are shared. The proof doesn't say which shared state to use. Would a well-known family, such as GHZ or Dicke states, always do?"
+quote = "An immediate open question is to identify the multiparticle quantum states"
+paper = "2403.10564"
+where = "Abstract or front matter"
+year = 2024
+cites = 20
+settled_by = "An explicit family of states proved to work for every clashing set of qubit measurements, or a set for which that family fails."
+also = []
+state = "open"
+state_note = "Searched for explicit states, including GHZ and Dicke states, that work for every clashing qubit set. Found none; the source (2403.10564) proves only that some state exists."
+looked = "2026-12-26"
+context_after = "Can they be restricted to specific known families of states, such as GHZ states or Dicke states?"
+latest = ["2403.10564"]
+scores = [1, 4, 5, 2, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: test GHZ and Dicke states on nearly compatible qubit measurements and look for a failure."
+race = true
+
+[[problem]]
+id = "Q0740"
+title = "Does quantum theory break every essential two-person Bell inequality?"
+question = "The limits on classical correlations between two people form a many-sided shape, and each face is a basic Bell inequality. Does quantum theory cross every one of these faces, apart from the trivial ones? With three or more people, some faces are never crossed."
+quote = "whether there exist facet inequalities in the bipartite case (different than the positivity ones) that are not violated by any quantum behaviors"
+paper = "1303.2849"
+where = "Facet Bell inequalities"
+year = 2013
+cites = 2995
+settled_by = "A proof that quantum theory violates every non-trivial two-person face, or an example it respects."
+also = []
+state = "partly"
+state_note = "One class is settled: faces where one party has two settings with two and any number of outcomes are all violated by two qubits (2612.25647, recent preprint). The general two-party case isn't proved."
+looked = "2026-12-26"
+latest = ["2612.25647", "2004.07673"]
+scores = [1.5, 3, 5, 4, 4, 4.5, 3]
+scorers = 2
+score_note = "First calculation: list facets for larger settings and test each for quantum violation. One unviolated facet settles it."
+race = true
+
+[[problem]]
+id = "Q0741"
+title = "Exactly how much noise makes an entangled pair look classical?"
+question = "Add noise to a perfectly entangled pair of qubits and at some point no Bell test on a single pair can show that it's quantum. The exact noise level isn't known, only bounds on either side. What is it?"
+quote = "it is not known whether the nonlocality of the state"
+paper = "1303.2849"
+where = "Single-copy nonlocality"
+year = 2013
+cites = 2995
+settled_by = "Matching upper and lower bounds from a classical model and an explicit Bell inequality."
+also = ["2409.03739"]
+state = "partly"
+state_note = "A December 2026 preprint proves the threshold is exactly 1/K_G(3), even for generalised measurements (2612.41286). The number itself is still only known between bounds."
+looked = "2026-12-26"
+context = "extended the result of Werner to the most general (non-sequential) quantum measurements"
+latest = ["2612.41286", "2612.28059"]
+flag = "Now equals finding Grothendieck's constant of order three."
+scores = [1, 2, 5, 4, 3, 3, 4]
+scorers = 1
+score_note = "Threshold now equals a Grothendieck constant of order three, so only bound tightening by polytope search remains."
+race = true
+
+[[problem]]
+id = "Q0742"
+title = "Do many copies of any entangled state always reveal nonlocality?"
+question = "Some entangled pairs behave classically in every Bell test done on one pair at a time. For some of these, testing several copies together reveals nonlocality. Does this work for every such entangled state?"
+quote = "Whether superactivation of nonlocality is possible for any entangled state admitting a local model is an interesting open question."
+paper = "1303.2849"
+where = "Multi-copy nonlocality"
+year = 2013
+cites = 2995
+settled_by = "A proof covering all entangled states, or an entangled state with a classical model for any number of copies."
+also = []
+state = "partly"
+state_note = "Two independent December 2026 preprints prove it for every distillable state, which covers all entangled qubit pairs (2612.24527, 2612.26335). Bound entangled states are still not covered."
+looked = "2026-12-26"
+latest = ["2612.24527", "2612.26335"]
+scores = [1.5, 1.5, 4.5, 4.5, 3, 2.5, 2.5]
+scorers = 2
+score_note = "Only bound entangled states remain, and those are the hard part. Little bearing on unification."
+race = true
+
+[[problem]]
+id = "Q0743"
+title = "What is the exact largest gap between quantum and classical correlations?"
+question = "In Bell tests with yes-or-no answers, where only agreement or disagreement counts, quantum theory can beat classical physics by a limited factor. That limit is Grothendieck's constant, which lies between about 1.68 and 1.78. What is its exact value?"
+quote = "Although the exact value of the latter is not known, it is proven that"
+paper = "1303.2849"
+where = "Grothendieck's constant and Bell inequalities with unbounded violation"
+year = 2013
+cites = 2995
+settled_by = "A proof of the exact value, or much tighter bounds on both sides."
+also = []
+state = "partly"
+state_note = "The exact value is unknown, but 2026 preprints narrowed the bounds: at least 6 pi/11, about 1.7136 (2608.11195), and at most about 1.7799 (2610.24417)."
+looked = "2026-12-26"
+latest = ["2608.11195", "2609.20074", "2610.24417"]
+scores = [1, 2, 5, 4, 4, 3.5, 3.5]
+scorers = 2
+score_note = "Decades-old constant with fresh bounds from strong groups. An exact value is out of reach."
+race = true
+
+[[problem]]
+id = "Q0744"
+title = "Can one classical bit imitate any pair of entangled qubits?"
+question = "For a perfectly entangled pair of qubits, classical devices can copy all standard measurement results if they share random numbers and send one bit. Partly entangled pairs look less quantum, yet no exact one-bit recipe is known for all of them. Is one bit always enough?"
+quote = "it is not known whether a single bit of communication would suffice"
+paper = "1303.2849"
+where = "Other quantum states"
+year = 2013
+cites = 2995
+settled_by = "An exact one-bit protocol for every two-qubit pure state, or a proof that some state needs more."
+also = []
+state = "partly"
+state_note = "Weakly entangled pairs need only one bit, and one three-valued message works for every pair (2207.12457). One bit for all pairs has only numerical support, and no later proof was found."
+looked = "2026-12-26"
+context = "A case of particular interest is that of partially entangled qubit states"
+latest = ["2207.12457", "2308.10771"]
+scores = [1, 2, 5, 4, 3, 3.5, 2.5]
+scorers = 2
+score_note = "Clean, well-known question. Numerics already support yes, so only an exact protocol or proof is left."
+race = true
+
+[[problem]]
+id = "Q0745"
+title = "Does entanglement across a whole group always show in a Bell test?"
+question = "A noise-free state of many particles can be entangled in a way that involves all of them at once. Can measurements on one copy always give correlations that can't be explained by nonlocal links inside smaller groups? It's known for some families, but there's no general proof."
+quote = "It is however not known whether all pure genuine multipartite entangled state are genuine multipartite nonlocal."
+paper = "1303.2849"
+where = "Multipartite nonlocality vs multipartite entanglement"
+year = 2013
+cites = 2995
+settled_by = "A proof for all pure states and any number of particles, or a state whose results always split into smaller groups."
+also = ["2603.17783"]
+state = "solved"
+state_note = "2612.27125 proves that every pure state entangled across the whole group shows genuine group nonlocality from single-copy local measurements, for any finite dimension. Recent preprint, read at abstract level."
+looked = "2026-12-26"
+latest = ["2612.27125", "2510.13296"]
+
+[[problem]]
+id = "Q0746"
+title = "Is the simplest Bell test the only one that perfectly detects clashing measurements?"
+question = "In the CHSH test, two yes-or-no measurements break the classical limit exactly when they can't be carried out together. For other games of the same type, the two properties are measured by two different mathematical sizes (norms). Can those sizes ever match for any game other than CHSH and its variants?"
+quote = "The question whether the two norms can be equal (using other methods) is open."
+paper = "2205.12668"
+where = "Conclusion"
+year = 2022
+cites = 8
+settled_by = "Another game where the two norms are proved equal, or a proof that CHSH-type games are the only ones."
+also = []
+state = "open"
+state_note = "Searched for later work on the two norms. The source (2205.12668) proves only CHSH-type games meet its sufficient condition, which isn't the same as the norms never matching. No follow-up found."
+looked = "2026-12-26"
+context = "cannot be shown to be equal using a simple chain of inequalities"
+latest = ["2205.12668"]
+scores = [1, 3, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: numerical search over small XOR games for equal norms. Tidy mathematics with little physics at stake."
+race = true
+
+[[problem]]
+id = "Q0752"
+title = "Why do imperfect quantum observers disagree about what is entangled?"
+question = "Two quantum observers can split the same world into parts differently, so one sees entanglement where the other sees none. With perfect frames of reference, that's just a relabelling with a simple classical picture. Is the same true when the frames are small and imperfect?"
+quote = "it is still an open question whether subsystem relativity for non-ideal frames, that is, frames that do not carry a representation in"
+paper = "2402.10267"
+where = "Conclusion"
+year = 2024
+cites = 76
+settled_by = "A proof that the classical relabelling picture covers imperfect frames, or an example with no classical counterpart."
+also = []
+state = "partly"
+state_note = "Small, imperfect frames do behave differently: 2512.19343 finds back-reaction and restricted states, and 2612.29554 finds extra information. Neither says whether a classical relabelling picture can cover them."
+looked = "2026-12-26"
+latest = ["2512.19343", "2612.29554"]
+scores = [1, 2, 3, 2, 3, 3, 3]
+scorers = 1
+score_note = "Interpretive question about reference frames; small examples are computable but the disputed meaning is loose."
+
+[[problem]]
+id = "Q0754"
+title = "Can an observer with an imperfect clock really carry out every allowed measurement?"
+question = "An observer inside a quantum system can only measure things relative to something else, such as a clock. With an imperfect clock, combining measurements seems on paper to reveal extra information. Can every such combination be done as a real sequence of steps?"
+quote = "Whether sequences of relational operations can realize every effect in the algebra generated by relational operators remains open."
+paper = "2612.29554"
+where = "Discussion and Outlook"
+year = 2026
+cites = 0
+settled_by = "A recipe that turns every allowed measurement into a sequence of relative ones, or an example that no sequence can produce."
+also = []
+state = "open"
+state_note = "Searched for ways to build every measurement from relative steps with an imperfect clock. The source (2612.29554) shows sequences give some extra information, but not every case. It's nine days old."
+looked = "2026-12-26"
+latest = ["2612.29554", "2512.19343"]
+scores = [2, 3, 4, 1, 5, 4, 4]
+scorers = 1
+score_note = "First calculation: small finite-dimensional clock model, compute effects reachable by sequences and compare with the algebra."
+
+[[problem]]
+id = "Q0756"
+title = "How do two quantum observers compare notes when no reversible link exists?"
+question = "In some theories of quantum reference frames, two observers' descriptions of the same event can't be linked by a reversible change of viewpoint. Is there another rule, perhaps one that loses information, that still takes you from one view to the other?"
+quote = "Whether an alternative, possibly non-unitary, transformation could be derived in this case, and how, remains an open question."
+paper = "2612.27338"
+where = "Collaboration helps"
+year = 2026
+cites = 0
+settled_by = "An explicit rule linking the two views in such a theory, or a proof that none exists."
+also = []
+state = "partly"
+state_note = "An operational framework already gives a frame-change rule that isn't always reversible (2303.14002, compared in 2508.09540). Whether it works in the setting of the source (2612.27338) wasn't shown."
+looked = "2026-12-26"
+context = "they do not find a general unitary relation between the states they reconstruct"
+latest = ["2303.14002", "2508.09540", "2612.27338"]
+flag = "A partial answer is older than the source."
+scores = [1.5, 2.5, 3, 1, 2.5, 3, 2.5]
+scorers = 2
+score_note = "Asked once in a new paper, with no clear test of which rule counts. Existing frameworks partly answer it."
+
+[[problem]]
+id = "Q0757"
+title = "Can a large enough quantum reference frame for spacetime be used without wearing out?"
+question = "A good quantum compass can be used over and over with almost no damage. That's been proved for finite systems. Does it hold for infinite ones, which you need for frames that fix position, speed and time in relativity?"
+quote = "It would be interesting to know whether similar results can be derived for infinite dimensional systems."
+paper = "2301.09877"
+where = "Discussion and outlook"
+year = 2023
+cites = 14
+settled_by = "A proof for the symmetry group of special relativity, or an example where use always damages the frame."
+also = []
+state = "open"
+state_note = "Searched for reusable frames for infinite and relativistic symmetries. Recent work covers compact groups (2612.29838) or entanglement helpers (2510.26432). No proof for the symmetry group of relativity found."
+looked = "2026-12-26"
+context_after = "allow for the treatment of unitary representations of non-compact and non-abelian groups"
+latest = ["2612.29838", "2510.26432", "2301.09877"]
+scores = [2, 3, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: bound the damage for large frames of the Lorentz group using known finite proofs."
+
+[[problem]]
+id = "Q0758"
+title = "Must a perfect quantum battery and clock be able to hide its own use?"
+question = "A quantum reference frame that can drive any change in a system very accurately hardly changes when it's used. Does the same hold in quantum thermodynamics, where the helper supplies energy and timing at a fixed temperature?"
+quote = "We have left the corresponding statement for the resource theory of athermality as an open problem"
+paper = "2301.09877"
+where = "Discussion and outlook"
+year = 2023
+cites = 14
+settled_by = "A proof that any helper able to drive every change under thermal rules is almost unchanged, or a counterexample."
+also = []
+state = "open"
+state_note = "Searched for a thermodynamic version of the low-damage result. 2006.16290 shows any state can act as a helper in thermodynamics, given many copies, which is a different claim. No proof or counterexample found."
+looked = "2026-12-26"
+context = "a quantum reference frame that can implement any unitary transformation to high accuracy on a given system must automatically be"
+latest = ["2006.16290", "2301.09877"]
+scores = [2, 2, 4, 2, 4, 3, 2]
+scorers = 1
+score_note = "Abstract resource-theory proof with no numerical handle."
+
+[[problem]]
+id = "Q0759"
+title = "What is the smallest proof that quantum results aren't fixed in advance?"
+question = "The Kochen-Specker theorem says that measurement results can't all be set beforehand regardless of what else is measured. It's proved with a finite set of directions that can't be consistently labelled yes or no. In three dimensions the smallest set has between 25 and 31 directions, so what is the exact number, there and in five dimensions?"
+quote = "The exact minima in dimensions three and five remain open."
+paper = "2612.27917"
+where = "Conclusion and Discussion"
+year = 2026
+cites = 0
+settled_by = "A computer-checked search that rules out all smaller sets, or a smaller set found explicitly."
+also = []
+state = "open"
+state_note = "Searched for smaller sets and better bounds in three dimensions. The lower limit of 25 now has a computer-checked proof (2611.35799), but the range up to 31 remains."
+looked = "2026-12-26"
+latest = ["2612.27917", "2611.35799"]
+scores = [1, 2, 5, 3, 5, 4, 4]
+scorers = 1
+score_note = "Exhaustive search from 25 to 31 vectors is beyond four cores; only bound improvements are realistic."
+race = true
+
+[[problem]]
+id = "Q0760"
+title = "What is the least information needed to show that quantum results depend on context?"
+question = "Arrange an odd number of yes-or-no measurements in a ring, so that only neighbours can be done together. Quantum results can break the classical limit for the ring, at a cost measured in bits. The exact cost is known for rings of five, so what is it for seven or more?"
+quote = "a sharp deficit bound for general odd cycles in arbitrary dimension, and the extension to higher-rank or unsharp measurements remain open"
+paper = "2612.25405"
+where = "Conclusion"
+year = 2026
+cites = 0
+settled_by = "A formula with proof for every odd ring, matching or improving the numerical upper bounds for seven and nine."
+also = []
+state = "open"
+state_note = "Searched for the exact cost for rings of seven or more. Found only a paper on a different entropy measure (2604.23898). The source is from December 2026 and has no follow-up."
+looked = "2026-12-26"
+latest = ["2604.23898"]
+scores = [1, 4, 5, 1, 4, 5, 4]
+scorers = 1
+score_note = "First calculation: numerically minimise the deficit for seven and nine rings, then guess and prove the formula."
+race = true
+
+[[problem]]
+id = "Q0761"
+title = "What is the simplest test that shows quantum weirdness in every state?"
+question = "Some sets of measurements contradict classical ideas whatever state the system is in. The leading candidate for the simplest one uses 13 directions in three dimensions. Is it really the smallest when all kinds of measurement are allowed?"
+quote = "the smallest scenario for state-independent contextuality is not known"
+paper = "2102.13036"
+where = "Summary and outlook"
+year = 2021
+cites = 356
+settled_by = "A proof that no smaller set works for any kind of ideal measurement, or a smaller set."
+also = []
+state = "partly"
+state_note = "For ordinary directions, 13 is proved smallest in any dimension (1606.01848). For ideal measurements of any rank only a lower bound of 9 is proved (2011.04048), and a 2025 paper says 10 suffice (2506.15071)."
+looked = "2026-12-26"
+latest = ["1606.01848", "2011.04048", "2506.15071"]
+flag = "The rank-one part was answered before the source."
+scores = [1, 2, 5, 4, 3, 4, 4]
+scorers = 1
+score_note = "A finite but enormous search over measurement graphs. Clean, with little reach into gravity."
+race = true
+
+[[problem]]
+id = "Q0762"
+title = "Which experiments would be as far from classical physics as possible?"
+question = "Draw a graph whose dots are possible events and whose lines join events that can't both happen. Two standard numbers for the graph give the quantum and classical limits. It's known that their ratio can grow almost as fast as the number of dots, so which graphs do it?"
+quote = "but a family of graphs with this property is not yet known"
+paper = "2102.13036"
+where = "Summary and outlook"
+year = 2021
+cites = 356
+settled_by = "An explicit family of graphs with a proof that the quantum-to-classical ratio grows this fast."
+also = []
+state = "open"
+state_note = "Searched for explicit graphs with near-linear quantum-to-classical ratios. Found only small-graph and numerical studies, and no family with a proof. The source review (2102.13036) still states it as open."
+looked = "2026-12-26"
+latest = ["2102.13036"]
+scores = [1, 4, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: derandomised products of explicit graphs, checking the ratio of Lovasz number to independence number. Pure combinatorics."
+race = true
+
+[[problem]]
+id = "Q0763"
+title = "Does a classical machine need more memory to imitate quantum contextuality?"
+question = "Measuring a quantum system several times can give results that depend on which measurements are done together. A classical machine can copy this if it has enough memory. When only compatible measurements are allowed, does it ever need more memory than the quantum system can hold?"
+quote = "it is not known whether there is a quantum advantage regarding the cost when simulating a sequential implementation of quantum contextuality by means of a classical finite state machine"
+paper = "2102.13036"
+where = "Summary and outlook"
+year = 2021
+cites = 356
+settled_by = "A set of compatible measurements where the classical memory needed is proved larger than the quantum one, or a proof that this never happens."
+also = []
+state = "solved"
+state_note = "2506.06869 proves that imitating all 15 two-qubit Pauli measurements, using only compatible sequences, needs at least 2.58 bits. That exceeds the two bits the system can hold."
+looked = "2026-12-26"
+latest = ["2506.06869", "2102.13036"]
+
+[[problem]]
+id = "Q0764"
+title = "Does the pilot-wave theory predict different tunnelling times from standard quantum theory?"
+question = "In Bohm's pilot-wave theory, particles always have definite positions, guided by a wave. It's built to agree with ordinary quantum theory, but quantities like the time a particle takes to cross a barrier have no agreed formula in the standard theory. Do the two theories ever give different numbers?"
+quote = "The former is an open problem in Bohmian mechanics, in relation to Bell experiments and tunneling times"
+paper = "2102.13036"
+where = "Relation with different notions of hidden-variable models"
+year = 2021
+cites = 356
+settled_by = "A calculation that includes the clock and detector and shows either exact agreement or a definite difference."
+also = []
+state = "open"
+state_note = "Searched for arrival and tunnelling times in pilot-wave theory. 2405.04607 argues real detectors change the paths, so claimed differences fail; 2604.17507 still builds on them. The dispute continues."
+looked = "2026-12-26"
+context = "whether some proposed hidden-variable theories predict deviations from quantum mechanics"
+latest = ["2405.04607", "2604.17507"]
+scores = [2, 3, 3, 4, 3, 3, 3]
+scorers = 1
+score_note = "First calculation: simulate particle, clock and detector together and compare arrival times. Including the detector probably forces agreement."
+
+[[problem]]
+id = "Q0765"
+title = "Is every test of quantum superposition also a test of contextuality?"
+question = "Some inequalities, drawn as graphs, use only the overlaps between states to detect superposition without choosing a basis. A few of them also prove that a system can't be explained by a classical model of its preparations. Is that true for every inequality of this kind?"
+quote = "event graph inequality can be interpreted as a preparation noncontextuality inequality with respect to the construction of the scenarios we have considered here"
+paper = "2210.05624"
+where = "Discussion and future work"
+year = 2022
+cites = 47
+settled_by = "A general construction that turns every such inequality into a contextuality test, or one that can't be turned."
+also = []
+state = "partly"
+state_note = "2209.02670 shows some of these inequalities also test preparation contextuality, and 2605.14395 treats cycle graphs. A proof for every graph wasn't found."
+looked = "2026-12-26"
+latest = ["2209.02670", "2605.14395"]
+scores = [1, 3, 5, 1, 3, 4, 2]
+scorers = 1
+score_note = "First calculation: polytope and semidefinite checks on small graph inequalities for one that cannot be turned. Stays inside foundations."
+race = true
+
+[[problem]]
+id = "Q0766"
+title = "How can an experiment prove that nature isn't classical if some measurements are missing?"
+question = "Tests of a strong form of non-classical behaviour, called generalised contextuality, assume that the lab can tell apart everything that matters. No experiment can guarantee that. Is there a weaker condition that can be checked in a lab and still makes the verdict reliable?"
+quote = "whether one can find other sufficient conditions, and which of these conditions might be easiest to test experimentally"
+paper = "2409.13024"
+where = "Future directions"
+year = 2024
+cites = 23
+settled_by = "A testable condition with a proof that verdicts are correct whenever it holds."
+also = []
+state = "open"
+state_note = "Searched for a condition a lab can check. The source itself weakens the assumption to measurements and states being complete for each other (2409.13024). 2512.10000 reworks the framework, but gives no certain lab check."
+looked = "2026-12-26"
+context = "this condition is not something one can experimentally guarantee"
+latest = ["2409.13024", "2512.10000"]
+scores = [2, 2, 3, 3, 4, 2, 3]
+scorers = 1
+score_note = "Needs a new conceptual condition, not a calculation, and labs would still have to accept it."
+
+[[problem]]
+id = "Q0767"
+title = "Do some proofs of quantum contextuality work only with complex numbers?"
+question = "One compact proof that quantum results aren't fixed in advance uses 21 directions grouped into 7 measurements in six dimensions. Every known version uses complex numbers. Can the same pattern be drawn with real numbers only?"
+quote = "based on many other failed attempts to generate real coordinatization of 21-7, we conjecture that it might have only complex ones"
+paper = "2108.00967"
+where = "subsec:6d"
+year = 2021
+cites = 18
+settled_by = "Real coordinates for the pattern, or an exact algebraic proof that none exist."
+also = []
+state = "solved"
+state_note = "No real version exists. 2612.27917 (December 2026, unreviewed preprint) proves every 21-direction set of this kind in six dimensions matches the known complex one, and that one can't be made real. We also have a short direct proof, checked by a fresh AI agent. It's in LEADS.md."
+looked = "2026-12-26"
+latest = ["2612.27917"]
+scores = [1, 5, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: exact polynomial equations for the 21 directions over real numbers, solved by algebra or shown impossible."
+race = true
+
+[[problem]]
+id = "Q0770"
+title = "Can events in nature happen without any definite order?"
+question = "Quantum theory seems to allow set-ups where it's undefined which of two events came first. Some of these would break causal inequalities, limits that hold whenever there's a definite order. Can any physical process between separate labs, with or without gravity, really do that?"
+quote = "Whether correlations violating causal inequalities are realizable in nature is an open question."
+paper = "1404.0721"
+where = "Abstract or front matter"
+year = 2014
+cites = 42
+settled_by = "A physical protocol with a proven violation using well-separated labs, or a principle that rules out all such processes."
+also = ["2405.00767", "2105.02304", "2403.02749", "2105.13369", "2608.16694", "2510.08507", "2404.05319"]
+state = "open"
+state_note = "Searched for physical protocols and no-go proofs. The 2026 review (2606.19438) says none of the known realisable processes breaks causal inequalities, and 2502.15579 also calls realisability open."
+looked = "2026-12-26"
+latest = ["2606.19438", "2502.15579"]
+scores = [3.5, 1.5, 3.5, 5, 5, 2.5, 3.5]
+scorers = 2
+score_note = "Deep link between causality and quantum theory, named widely, but realisability needs a new physical principle."
+
+[[problem]]
+id = "Q0771"
+title = "Can a universe where time comes from clocks contain a causal loop?"
+question = "In the Page-Wootters picture, time isn't basic and comes from comparing quantum clocks. A famous thought-up process lets three people influence each other in a loop without contradiction. Can that process, run in reverse, exist in the clock picture?"
+quote = "Determining whether this process can be realized in this framework remains an open problem left for future work."
+paper = "2105.02304"
+where = "About an exotic process"
+year = 2021
+cites = 37
+settled_by = "A global state with three clocks that reproduces the process, or a proof that the framework forbids it."
+also = []
+state = "open"
+state_note = "Searched for the three-party loop process in the clock picture. 2502.15579 simulates it with controlled orders and special inputs, but calls physical realisability open. No clock-based construction or no-go proof found."
+looked = "2026-12-26"
+context = "for how to describe the reverse Lugano process within our non-causal Page-Wootters framework"
+latest = ["2502.15579", "2606.19438"]
+scores = [2, 4, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: write a three-clock global state for the known loop process, or show numerically that none fits."
+
+[[problem]]
+id = "Q0772"
+title = "Are there limits on cause and effect that even order-free quantum theory obeys?"
+question = "Causal inequalities hold whenever events have a definite order. Quantum processes without a definite order break many of them. Is there a basic inequality of this kind that no quantum process can break?"
+quote = "whether there exist examples of tight causal inequalities with no quantum ICO violation"
+paper = "2403.02749"
+where = "Biased LGYNI correlations"
+year = 2024
+cites = 22
+settled_by = "An inequality that forms a true face of the definite-order set with a proof that quantum processes respect it, or a proof that all faces are crossed."
+also = []
+state = "open"
+state_note = "Searched for causal inequalities that quantum processes always respect. The 2026 review says several faces are violated but not all are known to be (2606.19438). No proof either way."
+looked = "2026-12-26"
+latest = ["2606.19438", "2403.02749"]
+scores = [1.5, 3.5, 5, 2.5, 5, 5, 3]
+scorers = 2
+score_note = "First calculation: list facets of small definite-order sets and bound quantum violations by semidefinite programming."
+race = true
+
+[[problem]]
+id = "Q0773"
+title = "If time could run either way inside labs, would anything be impossible?"
+question = "Some devices make sense run forwards or backwards. If labs hold only such devices, and nothing fixes the order of the labs, then with a few settings any pattern of results is possible. Is that still true with four or more settings?"
+quote = "whether there are non-trivial constraints on the correlations generated in bistochastic classical and quantum theory in general scenarios"
+paper = "2403.02749"
+where = "Reaching the algebraic maximum in certain scenarios"
+year = 2024
+cites = 22
+settled_by = "A construction giving every pattern for any number of settings, or a pattern proved impossible."
+also = []
+state = "open"
+state_note = "Searched for follow-ups on two-way devices. The published source proves it only for up to three settings (2403.02749). A later paper cites it as covering every inequality (2406.18489), but adds no proof."
+looked = "2026-12-26"
+latest = ["2403.02749", "2406.18489"]
+scores = [2, 4, 5, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: linear and semidefinite searches for two labs with four settings. Clean, but abstract."
+
+[[problem]]
+id = "Q0774"
+title = "Is a lack of causal order useless when you only have two tries?"
+question = "Suppose a box performs one of several known quantum operations and you must guess which. With three uses, strategies without a definite order can beat all ordered ones. With only two uses, is that advantage always zero?"
+quote = "such an advantage is, indeed, not possible for any number"
+paper = "2105.13369"
+where = "Conclusion"
+year = 2021
+cites = 61
+settled_by = "A proof that ordered strategies are always as good with two uses, or a set of operations where they aren't."
+also = []
+state = "open"
+state_note = "Searched for two-use discrimination of quantum operations. The 2026 review says the usefulness of indefinite order with two uses is still an open problem (2606.19438)."
+looked = "2026-12-26"
+context = "general strategies was found in scenarios involving discrimination of unitary channels using only"
+latest = ["2606.19438"]
+scores = [1.5, 3, 5, 3, 5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: search small channel sets by semidefinite programming for a two-use gap. Clean, but far from gravity."
+race = true
+
+[[problem]]
+id = "Q0775"
+title = "Does the benefit of undefined causal order grow with more tries?"
+question = "When you identify an unknown quantum operation, using it in sequence beats using it in parallel, and dropping a fixed order altogether can do better still. The gaps are known only for two or three uses. How do they grow as the number of uses rises?"
+quote = "An open question of our work is how these strategy gaps would scale with larger values of"
+paper = "2105.13369"
+where = "Conclusion"
+year = 2021
+cites = 61
+settled_by = "Exact growth rates for the gaps, or a proof that they stay bounded."
+also = []
+state = "open"
+state_note = "Searched for how the gaps grow with the number of uses. The 2026 review (2606.19438) covers only small numbers of uses, and no growth rate or bound was found."
+looked = "2026-12-26"
+context_after = "the advantage of sequential over parallel strategies and of general over sequential strategies"
+latest = ["2606.19438"]
+scores = [1, 2, 5, 2, 4, 4, 3]
+scorers = 1
+score_note = "Asymptotic strategy gaps are semidefinite problems that explode in size; growth proofs need new ideas."
+
+[[problem]]
+id = "Q0780"
+title = "What odds should you give when there will be several copies of you?"
+question = "Duplicated observers turn up in thought experiments, in many-worlds quantum theory and in endless universes. A common rule gives each copy equal odds of being you. Can that rule be derived in general, or does it clash with other reasonable rules when the copies have different futures or are infinitely many?"
+quote = "It is unclear though whether (or, at the very least, not self-evident that) the uniform distribution is what we should assign in all other cases."
+paper = "2402.08727"
+where = "Restriction r:A"
+year = 2024
+cites = 15
+settled_by = "A theorem showing which rule follows from clearly stated principles, or a proof that no rule satisfies them all."
+also = []
+state = "open"
+state_note = "Searched for theorems on odds among copies. Found competing philosophical arguments, but no general derivation or clash theorem. The source (2402.08727) states the puzzle without solving it."
+looked = "2026-12-26"
+context = "involves only very few (two) copies of an agent, with the property that the future observations of each copy"
+latest = ["2402.08727"]
+flag = "Partly philosophical, so hard to settle."
+scores = [1, 2, 2, 2, 4, 2, 2]
+scorers = 1
+score_note = "Partly philosophical, so the answer depends on the principles chosen."
+
+[[problem]]
+id = "Q0802"
+title = "How does a measurement change a quantum field without outrunning light?"
+question = "In ordinary quantum theory a measurement updates the state everywhere at once. For quantum fields in spacetime, the simple version of that rule can lead to signals faster than light. What rule gives the right odds for several measurements in a row and never does so?"
+quote = "A major part of the problem is the lack of a consistent relativistic rule for state update after measurements."
+paper = "2411.11631"
+where = "The Quantum Temporal Probabilities approach"
+year = 2024
+cites = 2
+settled_by = "An update rule for general field measurements proved to respect causality and to match standard results at low speed."
+also = ["2506.18906"]
+state = "partly"
+state_note = "2511.21644 gives a test for which local operations respect causality, using a local scattering matrix. Which update rule applies to general field measurements still depends on the framework chosen."
+looked = "2026-12-26"
+latest = ["2511.21644"]
+scores = [3, 2, 3, 3, 3, 4, 3]
+scorers = 1
+score_note = "Foundational for quantum field measurements, but rival frameworks each give their own update rule."
+
+[[problem]]
+id = "Q1058"
+title = "Do two copies always expose links that are too strong for quantum physics?"
+question = "Some imaginary devices share links stronger than quantum physics allows, yet send no signals. One simple rule about exclusive events is broken by two copies of the best-known such device. Is it broken by two copies of every extreme device shared by two people?"
+quote = "We conjecture that in bipartite Bell scenarios, two copies of any nonlocal ENS box always violate some"
+paper = "2601.08924"
+where = "text"
+year = 2026
+cites = 0
+settled_by = "A search through the known lists of such devices that finds an exception, or a proof that there are none."
+also = []
+state = "open"
+state_note = "The source (2601.08924, updated October 2026) finds every box it tested fails with two copies and calls the general claim a conjecture. Searched exclusivity principle and local orthogonality; found no proof or exception."
+looked = "2026-12-26"
+latest = ["2601.08924"]
+scores = [1, 4, 5, 1, 5, 5, 2]
+scorers = 1
+score_note = "Run two copies through published lists of extreme boxes and test exclusivity cliques. Finite search, but only a narrow foundations result."
+race = true
+
+[[problem]]
+id = "Q1060"
+title = "Can an ordinary circuit imitate two events with no fixed order?"
+question = "In a 'quantum switch', two operations happen in both orders at once. With perfect operations, an ordinary circuit can copy the result if one of them is used an extra time. With general, noisy operations, is any finite number of extra uses enough to copy it exactly?"
+quote = "for general quantum channels it is still unknown whether the quantum switch can be deterministically simulated with a finite number of copies of each channel"
+paper = "2506.04607"
+where = "Concept"
+year = 2025
+cites = 1
+settled_by = "A circuit that works with some fixed number of uses, or a proof that no finite number is enough."
+also = []
+state = "solved"
+state_note = "2611.10615 and 2611.16229 independently prove that no circuit with finitely many calls reproduces the switch exactly for all channels, even on one qubit. Approximation is possible, with matching bounds. Both are recent preprints; 2611.10615 reports computer-checked proofs."
+looked = "2026-12-26"
+latest = ["2611.10615", "2611.16229"]
+
+[[problem]]
+id = "Q1061"
+title = "How strongly can three people sharing only pairwise quantum links beat classical limits?"
+question = "In a triangle, each pair of people shares its own quantum source and no source reaches all three. Two famous three-person tests have proved upper limits in this setting that are higher than any strategy found. Do the true maximum values equal the best known strategies?"
+quote = "It is an open question whether, when increasing the inflation and NPO hierarchies, one will find that the values for"
+paper = "1909.10519"
+where = "Optimization of linear functionals"
+year = 2019
+cites = 128
+settled_by = "A larger computer calculation that lowers the upper limits to the known values, or a better quantum strategy."
+also = []
+state = "open"
+state_note = "Source limits are 3.085 and 4.405. Searched Mermin and Svetlichny with triangle networks. 2609.19310 lists completeness only for tree networks, and 2605.00981 treats a different triangle test. No tighter limit or better strategy found."
+looked = "2026-12-26"
+context = "respectively, by considering explicit bipartite quantum correlations"
+latest = ["1909.10519", "2605.00981"]
+scores = [1, 3, 5, 1, 4, 3, 3]
+scorers = 1
+score_note = "Run a higher inflation level with symmetry reduction, and see-saw searches for better strategies. Memory may stop it."
+race = true
+
+[[problem]]
+id = "Q1062"
+title = "Can one finite experiment close almost every loophole in Bell's theorem?"
+question = "Hidden-cause theories can survive Bell tests if the settings aren't quite free, or if the two sides secretly influence each other. A known quantum test rules out all such theories short of complete cheating, but only as the number of outcomes grows without limit. Is there a test with finitely many settings and outcomes that does the same?"
+quote = "We leave as an open question whether there is a finite input-output quantum correlation that proves"
+paper = "2402.00801"
+where = "Result 1: Quantum correlations that cannot be simulated if there is arbitrarily "
+year = 2024
+cites = 26
+settled_by = "A specific finite test with a proof, or a proof that an unlimited number is needed."
+also = []
+state = "partly"
+state_note = "2512.18513 shows a two-setting, two-outcome test on two qubits beats any chosen incomplete relaxation of both assumptions. The qubit state must be retuned as the relaxation grows, so one fixed experiment that beats all of them is still missing."
+looked = "2026-12-26"
+context = "We also illustrate by an explicit example that this condition is not sufficient."
+latest = ["2512.18513", "2402.00801"]
+flag = "Solved if a finite scenario with adjustable state counts as the answer."
+scores = [2, 3, 5, 1, 3, 4, 2]
+scorers = 1
+score_note = "Search small Bell scenarios for a correlation that beats all partial relaxations by linear programming. A proof is the hard part."
+race = true
+
+[[problem]]
+id = "Q1068"
+title = "Are some processes without definite order impossible to expose from their results alone?"
+question = "Quantum theory allows processes in which two people's actions have no definite order. Some never break a limit on results that would prove it, unless the two also share extra entanglement. Is there one that stays hidden even with that help?"
+quote = "the existence of a causally nonseparable bipartite process matrix that cannot be certified in a device-independent way even when extended by entanglement"
+paper = "1903.10526"
+where = "Semi-device-independent"
+year = 2019
+cites = 46
+settled_by = "An explicit two-person process proved to stay hidden with any shared entanglement, or a proof that entanglement always exposes it."
+also = []
+state = "partly"
+state_note = "1604.03391 already gave numerical evidence for two-person processes that obey every causal limit even with shared entanglement, but no proof. No later explicit proof or general activation theorem was found, including in 2609.22998."
+looked = "2026-12-26"
+latest = ["1604.03391", "1903.10526", "2609.22998"]
+flag = "The numerical evidence predates the source; what is missing is a proof."
+scores = [1, 3, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "Take the numerical candidate process and seek an exact certificate by semidefinite programming. Useful only within one subject."
+
+[[problem]]
+id = "Q1070"
+title = "Does needing too many labels always reveal truly quantum behaviour?"
+question = "Give a label to each of a set of quantum yes-or-no tests, so that tests which exclude each other never share one. Some sets need more labels than the quantum system has levels. Must some quantum state then give results that can't be explained as facts fixed in advance?"
+quote = "We do not know whether representational contextuality implies logical contextuality of some state"
+paper = "2607.00507"
+where = "Relation to Previous Work"
+year = 2026
+cites = 3
+settled_by = "A computer search of known sets of tests that finds a counterexample, or a general proof."
+also = []
+state = "open"
+state_note = "The source (2607.00507) says it does not know whether this always gives logical contextuality for some state, though it does in the examples examined. 2607.04289 adds new high-label sets but no proof or counterexample was seen."
+looked = "2026-12-26"
+latest = ["2607.00507", "2607.04289"]
+flag = "Needs the source's precise wording: logical contextuality of some state for the same set of tests."
+scores = [1, 5, 5, 1, 5, 4, 2]
+scorers = 1
+score_note = "Loop over known vector sets with high chromatic number and test every state condition. A single failure settles it."
+race = true

@@ -1,0 +1,736 @@
+[area]
+name = "Quantum information and physics"
+
+[[problem]]
+id = "Q0097"
+title = "Does entanglement across time obey the same key rule as entanglement across space?"
+question = "Entanglement entropy between regions of space obeys a basic inequality called strong subadditivity. Extending it to regions separated in time gives complex numbers. In holographic theories the real part seems to keep the inequality. Does it in every quantum field theory?"
+quote = "It would be very interesting to understand if this subadditivity is a feature of holographic setups, or extends to the analytic continuation of entanglement entropy in general quantum field theories"
+paper = "2507.17847"
+where = "Outlook"
+year = 2025
+cites = 43
+settled_by = "A proof from general principles, or a simple theory such as free particles in which the inequality fails."
+also = []
+state = "solved"
+state_note = "No. A flat strip in four dimensions already breaks the rule, using formulas published in 2408.15752 and 2302.11695. One AI agent worked this out and nobody has checked it. Found by another of our sessions, on its branch claude/zen-cray-84ghwm (explorations/named-problems)."
+looked = "2026-12-27"
+latest = []
+scores = [2, 4, 4.5, 3, 3.5, 4.5, 2.5]
+scorers = 2
+score_note = "First calculation: free fermions or a lattice chain, checking the real part of time-like entropy for violations."
+
+[[problem]]
+id = "Q0098"
+title = "Can entanglement across time be defined and measured in a chain of spins?"
+question = "Entanglement across time has been defined by rotating a region of space into a region of time in smooth theories. Real materials are made of discrete parts with no exact light cone. Does the definition survive in a chain of quantum spins, and does it match other proposals?"
+quote = "study the analytic continuation pursued in the present paper from the perspective of quantum many-body systems"
+paper = "2507.17847"
+where = "Outlook"
+year = 2025
+cites = 43
+settled_by = "A spin chain calculation that tends to the smooth theory's known complex value as the spacing shrinks."
+also = []
+state = "partly"
+state_note = "2612.40867 and 2609.10967 find that a lattice of free bosons matches the smooth theory, including the imaginary part. We found no such match for an interacting spin chain. 2611.13085 uses another definition for free fermions."
+looked = "2026-12-26"
+latest = ["2612.40867", "2609.10967", "2611.13085"]
+scores = [2, 4, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: continue interval entropies of a small interacting spin chain and compare with the complex value."
+
+[[problem]]
+id = "Q0100"
+title = "Can one class of checks be dropped when testing holographic entropy rules?"
+question = "A computer test for entropy inequalities in holography looks for a map between strings of zeros and ones. Some strings match no real region of space. In every known case, leaving those out makes no difference. Is that always true?"
+quote = "We leave the proof of this statement for future work"
+paper = "2403.13283"
+where = "Aside: Unphysical H_M Vertices"
+year = 2024
+cites = 17
+settled_by = "A proof that the unphysical strings never add a condition, or an inequality where they do."
+also = []
+state = "partly"
+state_note = "2612.19239 proves that a check on physical strings always extends to all strings if maps may take fractional values. For the usual zero-or-one maps it says the answer is unknown. It also gives a counterexample to 2506.18086, which claimed more."
+looked = "2026-12-26"
+context = "the contraction conditions following from unphysical bitstrings are always strictly weaker than the rest, and thus redundant"
+latest = ["2612.19239", "2506.18086", "2403.13283"]
+flag = "December 2026 preprint, not independently checked"
+scores = [1, 3, 5, 2, 3, 5, 2]
+scorers = 1
+score_note = "First calculation: search small inequalities for one where unphysical strings block the zero-one map."
+race = true
+
+[[problem]]
+id = "Q0101"
+title = "How much can six regions share at once in a holographic universe?"
+question = "Six-party information measures correlation shared by six regions together, after taking out all smaller groupings. With five of the regions fixed, the sixth can be chosen to make it as large as possible in a holographic theory. Is there an exact general limit?"
+quote = "we do not know its exact general upper bound except in some special"
+paper = "2505.11059"
+where = "Entanglement wedge connectivity in upper bound configurations"
+year = 2025
+cites = 13
+settled_by = "A formula for the limit for any five regions, with a choice of the sixth that reaches it."
+also = []
+state = "open"
+state_note = "Searched for six-party information, holographic upper bounds and conditional mutual information. The source bounds some families, but we found no exact general limit."
+looked = "2026-12-26"
+context_after = "for which entropy combinations could we fix the (dis)connectivity properties of the related entanglement wedges in the maximum configuration"
+latest = ["2505.11059"]
+scores = [2, 3, 5, 2, 4, 5, 3]
+scorers = 1
+score_note = "First calculation: maximise six-party information over small holographic graphs and guess the formula."
+
+[[problem]]
+id = "Q0102"
+title = "Do holographic entropy rules still apply when spacetime is changing?"
+question = "For spacetimes that do not change in time, a large set of inequalities limits how different regions can be entangled. The proofs do not carry over to changing spacetimes such as a forming black hole. Do all the same inequalities hold there?"
+quote = "a rigorous proof of all holographic entropy inequalities in a general bulk spacetime without any topological or geometrical restrictions remains an open question"
+paper = "2505.11059"
+where = "Conclusion and discussion"
+year = 2025
+cites = 13
+settled_by = "A general proof for changing spacetimes, or one that breaks a known inequality."
+also = ["1609.01287", "2203.07117"]
+state = "partly"
+state_note = "2407.07165 proves it for simple 2+1 dimensional bulks and reports extensive numerical tests with no violation. 2601.09987 shows a wide class of inequalities pass a related light-cone test. No general proof found."
+looked = "2026-12-26"
+latest = ["2407.07165", "2601.09987", "2602.04888", "2601.09989", "2508.21823", "2502.09894"]
+scores = [2.5, 2.5, 5, 4.5, 3.5, 4.5, 3]
+scorers = 2
+score_note = "Numerical hunts have found no violation, so a proof is needed. Tightens holographic constraints without choosing between theories."
+race = true
+
+[[problem]]
+id = "Q0105"
+title = "Which energy condition on spacetime matches the basic inequality of quantum entropy?"
+question = "Strong subadditivity is a law obeyed by all quantum entropies. In three-dimensional holographic space, its version for tiny regions looks like a rule that energy seen by light rays is positive. That link fails in higher dimensions. What takes its place?"
+quote = "ascertain what is the connection between the infinitesimal form of strong subadditivity encoded in the entanglement density and constraints on geometry"
+paper = "1609.01287"
+where = "Criteria for geometric duals"
+year = 2016
+cites = 431
+settled_by = "A statement about matter or curvature in higher dimensions shown to be equivalent to the inequality for tiny regions."
+also = []
+state = "partly"
+state_note = "1412.5472 maps the inequality for tiny regions to a statement about integrated null energy in the gravity dual. We found no local condition proved equivalent to it in higher dimensions."
+looked = "2026-12-26"
+latest = ["1412.5472", "1304.3398"]
+flag = "1412.5472 predates the source"
+scores = [3, 2, 4, 3, 3, 3, 3]
+scorers = 1
+score_note = "Would link quantum entropy to spacetime energy conditions; one integrated version exists and the local one resists."
+
+[[problem]]
+id = "Q0108"
+title = "What are all the entropy rules for six regions in a holographic universe?"
+question = "In spaces with a gravity twin, the entanglement entropies of several regions obey extra inequalities. All are known for up to five regions. For six regions, 1877 new independent ones have been found by computer search. Is that the full list, and what is the pattern for any number?"
+quote = "A complete characterization of the HEC for six(and higher)-regions remains an open problem"
+paper = "2408.04741"
+where = "Introduction"
+year = 2024
+cites = 9
+settled_by = "A list with a proof that every point it allows is reached by some geometry, or a rule that generates all of them."
+also = ["1609.01287"]
+state = "partly"
+state_note = "2409.17317 gives an algorithm for generating inequalities and 2612.19239 a general test that every true one passes. 2601.19979 realised three of six doubtful six-region rays. We found no proven complete six-region list."
+looked = "2026-12-26"
+latest = ["2409.17317", "2612.19239", "2601.19979", "2601.02472"]
+scores = [1.5, 2, 5, 3.5, 4, 5, 4.5]
+scorers = 2
+score_note = "First calculation: realise the remaining doubtful rays. Proving completeness is a huge computation."
+race = true
+
+[[problem]]
+id = "Q0109"
+title = "Which of the generalised doughnut-shaped entropy inequalities are true?"
+question = "Two infinite families of holographic entropy inequalities can be drawn as tilings of a doughnut surface or a projective plane. A wider family with more adjustable numbers has been conjectured. It is proved for some values and seems to fail for others. For exactly which values does it hold in holographic theories?"
+quote = "We conjecture a multi-parameter generalization of the toric inequalities of"
+paper = "2408.04741"
+where = "Abstract or front matter"
+year = 2024
+cites = 9
+settled_by = "A proof giving the full set of valid parameter values, with a geometry that breaks the inequality for each of the rest."
+also = []
+state = "open"
+state_note = "Searched for toric and projective-plane entropy inequalities and papers on holographic entropy inequalities since 2024. Only the source, which proves some parameter ranges, addresses the wider family."
+looked = "2026-12-26"
+latest = ["2408.04741"]
+scores = [1.5, 4, 5, 1.5, 4, 5, 4]
+scorers = 2
+score_note = "First calculation: test the conjecture by contraction maps and random graph geometries across parameters. Finite but narrow."
+race = true
+
+[[problem]]
+id = "Q0127"
+title = "Does a solvable quantum model confirm the entropy rule for expanding universes?"
+question = "A model of many randomly interacting particles, in a special limit called double-scaled SYK, may describe two-dimensional de Sitter space. A separate rule, the bilayer proposal, predicts the entanglement entropy of parts of the system on the horizons. Do the model's entropies agree?"
+quote = "compute the entropies of subsystems in this double-scaling limit of the SYK model"
+paper = "2305.12861"
+where = "Preference for the bilayer over the monolayer proposal"
+year = 2023
+cites = 30
+settled_by = "The entropy of a fraction of the particles calculated in the special limit and compared with the bilayer rule."
+also = []
+state = "open"
+state_note = "2511.03779 calculates an entropy between the two halves of the model and links it to horizons, using a different definition. We found no entropy for a fraction of the particles compared with the bilayer rule."
+looked = "2026-12-26"
+latest = ["2511.03779", "2508.14478"]
+scores = [3, 3.5, 4, 2, 4, 4, 3]
+scorers = 2
+score_note = "First calculation: exact subsystem entropy in small models and by chord counting, compared with the bilayer curve."
+
+[[problem]]
+id = "Q0131"
+title = "Does a quantum field's own inner clock leave anything standing still?"
+question = "Every region of a quantum field has a natural flow in time, called modular flow, set by its entanglement. A new way to locate events inside a black hole relies on this flow leaving nothing unchanged except certain expected operators. Is this true for typical states in holographic theories?"
+quote = "It is unclear to us whether this is true in general"
+paper = "2403.02377"
+where = "Bulk reconstruction for full-rank codes"
+year = 2024
+cites = 8
+settled_by = "A proof that no extra fixed quantities exist for a stated class of states, or an example with one."
+also = []
+state = "open"
+state_note = "Searched recent modular flow papers. 2608.29329 studies how entropy changes under the flow. No proof, or example of an extra fixed operator, was found for typical holographic states."
+looked = "2026-12-26"
+context_after = "there appear to be no general theorems about when modular flow in quantum field theory is ergodic"
+latest = ["2608.29329"]
+scores = [2, 2, 3, 1, 4, 2, 2]
+scorers = 1
+score_note = "'Typical holographic state' is undefined, and proofs need operator algebra methods."
+
+[[problem]]
+id = "Q0712"
+title = "Can a shape alone decide how hard a quantum computation is to simulate?"
+question = "Some quantum gates can be made by summing a topological theory over a curved shape. How hard they are to simulate is measured by magic, but the current measure depends on an adjustable setting. Is there a version that depends only on the shape and the loops in it?"
+quote = "Whether or not a genuinely topological magic measure exists, stable under homeomorphisms and solely dependent on the topology of the manifold and Wilson loop insertion, remains unknown."
+paper = "2604.14271"
+where = "Discussion"
+year = 2026
+cites = 5
+settled_by = "A measure proved unchanged by any smooth reshaping and shown to track the difficulty of simulation, or a proof that none exists."
+also = []
+state = "open"
+state_note = "Searched for shape-only measures of magic. Only the source (2604.14271, April 2026) was found to discuss it, with no follow-up."
+looked = "2026-12-26"
+latest = ["2604.14271"]
+scores = [1, 2, 3, 1, 4, 3, 2]
+scorers = 1
+score_note = "Definition hunt from one recent paper, with little at stake."
+
+[[problem]]
+id = "Q0713"
+title = "Which curved shape computes a key three-qubit logic gate?"
+question = "A topological theory called SU(2) at level 3 should be able to produce the Toffoli gate by summing over some three-dimensional shape. The shape is argued to exist, at least to any accuracy you like, but nobody has written it down. What is it, and do the unwanted outcomes cancel?"
+quote = "and identify the details of this leakage cancellation as an open problem"
+paper = "2604.14271"
+where = "Logical Encoding and Structure of the Toffoli Manifold"
+year = 2026
+cites = 5
+settled_by = "An explicit recipe for the shape as surgery on a knot, with a calculation showing how well the unwanted parts cancel."
+also = []
+state = "open"
+state_note = "Searched for an explicit shape giving the Toffoli gate. Only the source (2604.14271) was found. No surgery recipe located."
+looked = "2026-12-26"
+context = "all leakage components throughout the operation must cancel by destructive interference"
+latest = ["2604.14271"]
+scores = [1, 3, 4, 1, 5, 4, 3]
+scorers = 1
+score_note = "First calculation: numerical search over surgery words in SU(2) level 3 for a Toffoli approximation. Little physics follows."
+
+[[problem]]
+id = "Q0714"
+title = "Can one topological theory produce every gate a quantum computer needs?"
+question = "Different topological theories produce different hard-to-simulate gates when summed over shapes. The known examples each need their own theory and their own way of storing qubits. Can a single theory with one encoding make them all?"
+quote = "or whether each non-Clifford operation necessarily requires a different topological theory, remains an open problem"
+paper = "2604.14271"
+where = "Discussion"
+year = 2026
+cites = 5
+settled_by = "One theory and one encoding with explicit shapes for the Ising, Toffoli and T gates, or a proof that this is impossible."
+also = []
+state = "open"
+state_note = "Searched for one topological theory giving all the gates. Only the source (2604.14271) was found on this exact question."
+looked = "2026-12-26"
+latest = ["2604.14271"]
+scores = [1, 3, 4, 1, 4, 4, 2]
+scorers = 1
+score_note = "First calculation: enumerate small manifold sums for a few finite-group theories and list the gates reached."
+race = true
+
+[[problem]]
+id = "Q0715"
+title = "Does the type of a topological theory limit which quantum gates it allows?"
+question = "Quantum gates are ranked in levels by how hard they are to run and protect from errors. In simple topological gauge theories, a number that labels the theory seems to decide which level it can reach. What is the exact rule?"
+quote = "the cohomological data of the topological action constrains the level of the Clifford hierarchy accessible to the theory, an observation that would be interesting to make precise"
+paper = "2604.14271"
+where = "Discussion"
+year = 2026
+cites = 5
+settled_by = "A theorem linking the label of each theory to the highest level of gate it can produce."
+also = []
+state = "open"
+state_note = "Searched for rules linking gauge-theory type to gate level. 2511.02900 gives examples and proposes a bound on gate level for twisted theories, but no exact theorem was found."
+looked = "2026-12-26"
+latest = ["2511.02900", "2604.14271"]
+scores = [1.5, 3, 4, 2, 4, 4, 3.5]
+scorers = 2
+score_note = "First calculation: compute gate levels for small twisted gauge theories by label and fit a rule. Clean, but not about gravity."
+race = true
+
+[[problem]]
+id = "Q0719"
+title = "Does a perfectly symmetric quantum measurement exist in every dimension?"
+question = "In a quantum system with d levels, can you always find d squared measurement directions that all overlap equally? These sets are called SIC measurements, and Zauner conjectured that they exist for every d. Examples are known in many dimensions, but there is no general proof."
+quote = "the general conjecture of Zauner remains unproven"
+paper = "2002.03233"
+where = "Existence of SIC POVMs"
+year = 2020
+cites = 183
+settled_by = "A proof that such a set exists in every dimension or in an infinite family of dimensions, or a dimension with none."
+also = []
+state = "solved"
+state_note = "A Lean-checked proof for every dimension is public (github.com/Hertaspace/sic-povm-lean, November 2026), building on 2609.21892. It's unrefereed and I didn't re-run it. 2611.01524, from weeks earlier, still called it open."
+looked = "2026-12-26"
+latest = ["2609.21892", "2609.39192", "2611.01524"]
+flag = "The full proof is a code repository, not an arXiv paper."
+
+[[problem]]
+id = "Q0720"
+title = "How many perfectly complementary measurements does a six-level quantum system have?"
+question = "Two measurements are mutually unbiased when knowing one result tells you nothing about the other. A system with six levels could in principle have seven such measurements, but nobody has found more than three. Is three the maximum?"
+quote = "but otherwise the number of existing MUBs remains unknown"
+paper = "2002.03233"
+where = "MUBs in dimension six"
+year = 2020
+cites = 183
+settled_by = "A proof that no fourth measurement exists in dimension six, or an explicit example of one."
+also = []
+state = "solved"
+state_note = "2611.06917 gives a computer-assisted proof that no fourth such measurement exists in dimension six, and it cites an earlier independent proof from September 2026. Neither is refereed yet."
+looked = "2026-12-26"
+context_after = "but up till now only solutions containing three bases were found"
+latest = ["2611.06917", "2608.18053"]
+
+[[problem]]
+id = "Q0722"
+title = "Is there entanglement that fails a standard test yet can never be purified?"
+question = "Some weakly entangled states can never be turned into perfect entangled pairs, however many copies you have. All proven examples pass one simple test, called positive partial transpose. Is there a state that fails the test and still can't be purified?"
+quote = "The existence of NPT bound entangled states is a longstanding important open problem in quantum information"
+paper = "2403.10564"
+where = "Abstract or front matter"
+year = 2024
+cites = 20
+settled_by = "A proof that some state failing the test can't be distilled from any number of copies, or a method that distils all of them."
+also = ["2002.03233"]
+state = "solved"
+state_note = "2611.34921 proves such states exist in every local dimension of three or more, with certificates a computer can check. Recent preprint, not refereed."
+looked = "2026-12-26"
+latest = ["2611.34921"]
+
+[[problem]]
+id = "Q0723"
+title = "Can a quantum computer quickly find hidden symmetries among shuffles?"
+question = "Shor's algorithm works by finding a hidden repeating pattern in a simple group of symmetries. Is there a fast quantum algorithm for the same task when the symmetries are all the ways of shuffling n objects? It would also decide quickly whether two networks are the same."
+quote = "The main open problem in the field is finding an efficient quantum algorithm for the symmetric group"
+paper = "quant-ph/0411037"
+where = "The Quantum Fourier Transform over Z"
+year = 2004
+cites = 65
+settled_by = "A polynomial-time quantum algorithm, or a proof that a broad class of quantum methods can't do it."
+also = []
+state = "open"
+state_note = "No fast algorithm for the full problem found. A December 2026 preprint decides network sameness quickly on a quantum computer, but only when each point has few links (2612.37693)."
+looked = "2026-12-26"
+latest = ["2612.37693"]
+scores = [1, 1, 5, 5, 5, 1, 3]
+scorers = 1
+score_note = "Famous algorithm problem that has resisted decades of effort."
+
+[[problem]]
+id = "Q0724"
+title = "Is there a fast quantum Fourier transform for every finite symmetry group?"
+question = "The quantum Fourier transform sorts a state by how it changes under a group of symmetries, and it drives many quantum algorithms. Fast circuits exist for many groups. Does every finite group have one, with a size that grows only polynomially with the number of qubits?"
+quote = "Efficient QFT quantum circuits are not known for all finite groups."
+paper = "quant-ph/0411037"
+where = "A Note on Probabilistic Algorithms"
+year = 2004
+cites = 65
+settled_by = "A general construction of fast circuits, or a family of groups for which none can exist."
+also = []
+state = "open"
+state_note = "Searched for general fast transforms. Work covers specific families: shuffles (2612.17325) and continuous matrix groups (2612.37677). 2608.28573 says few non-abelian finite families are done."
+looked = "2026-12-26"
+latest = ["2612.17325", "2612.37677", "2608.28573"]
+scores = [1, 1, 5, 3, 5, 2, 4]
+scorers = 1
+score_note = "Famous algorithm problem over all finite groups. No link to gravity."
+
+[[problem]]
+id = "Q0725"
+title = "Can every noisy quantum process be split evenly into simple ones?"
+question = "A quantum channel describes how noise changes a state. The Audenaert-Ruskai conjecture says that any channel with a d-level output is an equal mixture of d channels, each needing at most d basic operations. It's known to be true for two-level outputs."
+quote = "We conjecture that this result extends to arbitrary CPT maps."
+paper = "0708.1902"
+where = "Extreme points of CPT maps"
+year = 2007
+cites = 25
+settled_by = "A proof for all output dimensions, or a channel that can't be split this way."
+also = []
+state = "partly"
+state_note = "2607.23066 proves the strong form for qubit inputs and some other classes, and the weak form for all three-level channels. The general conjecture isn't settled. Preprint."
+looked = "2026-12-26"
+latest = ["2607.23066"]
+scores = [1, 3, 5, 2.5, 3.5, 4.5, 3]
+scorers = 2
+score_note = "First calculation: search numerically for a four-level channel that resists the split. Clean, but far from gravity or unification."
+race = true
+
+[[problem]]
+id = "Q0726"
+title = "Which numbers fully describe a pair of electrons taken from a crowd?"
+question = "The energy of many electrons depends only on the state of a typical pair of them. The rules for which pair states are possible can't depend on how the single-electron states are labelled. What is a smallest complete list of label-free quantities for a pair of identical particles?"
+quote = "we consider only one which may be amenable to quantum information theorists"
+paper = "0708.1902"
+where = "Local invariants for N-representability"
+year = 2007
+cites = 25
+settled_by = "An explicit minimal set of invariants with a proof that it's complete."
+also = []
+state = "open"
+state_note = "Searched for label-free invariants of two-electron states, using several names. Nothing relevant found on arXiv, so other fields' literature may hold more. No later paper opened that names it."
+looked = "2026-12-26"
+context_after = "basis used to write the density matrix, i.e., the solution can be expressed"
+latest = []
+flag = "Thin literature. Standard invariant theory may already give an answer."
+scores = [1, 3, 5, 1, 3, 5, 3]
+scorers = 1
+score_note = "First calculation: standard invariant theory for small orbital numbers by computer algebra. A chemistry tool."
+
+[[problem]]
+id = "Q0768"
+title = "Can every truly quantum state be refined into fuel for a quantum computer?"
+question = "Easy quantum operations become a full quantum computer when supplied with special 'magic' states. For systems with an odd number of levels, the states that can be simulated easily are known exactly. Can every other state be purified into useful magic, or are some useless in between?"
+quote = "While substantial progress in this direction has been made, it is still an open problem."
+paper = "1401.4174"
+where = "Abstract or front matter"
+year = 2014
+cites = 639
+settled_by = "A purification method that works for all states outside the easy set, or a state proved impossible to purify."
+also = []
+state = "solved"
+state_note = "Two recent preprints show some states outside the easy set can't be purified (2612.01428, a preliminary draft, and 2611.41046). Free noncontextual helper states change this (2612.13818)."
+looked = "2026-12-26"
+context = "Proving this conjecture would require proving that any state"
+latest = ["2612.01428", "2611.41046", "2612.13818"]
+flag = "The answer is no, under standard easy operations."
+
+[[problem]]
+id = "Q0769"
+title = "Is contextuality the ingredient that makes qubit computers fast?"
+question = "For quantum systems with an odd prime number of levels, being useful for computing goes hand in hand with contextuality, where results depend on what else is measured. For ordinary qubits the link breaks, because even easy operations show contextuality. Is there a refined version that singles out the useful cases?"
+quote = "it is a pressing open question whether a suitable operationally-motivated refinement or quantification of contextuality can align more precisely with the potential to provide a quantum speed-up"
+paper = "1401.4174"
+where = "Abstract or front matter"
+year = 2014
+cites = 639
+settled_by = "A definition of contextuality for qubits that is proved to be present exactly when efficient classical simulation fails."
+also = ["2102.13036"]
+state = "open"
+state_note = "Searched for a qubit definition matching hardness exactly. 2612.13818 covers only odd prime levels, and 2611.34872 finds multi-qubit states that can't be purified. No proved match for qubits."
+looked = "2026-12-26"
+latest = ["2612.13818", "2611.34872"]
+scores = [2, 1, 4, 5, 4, 3, 3]
+scorers = 1
+score_note = "Hard computing foundations question with many failed refinements; little tie to gravity."
+
+[[problem]]
+id = "Q0783"
+title = "Do standard entanglement measures capture everything about many-party states?"
+question = "Entanglement among many parties can be described by quantities that don't change when each party acts alone. The usual ones multiply copies of the state together. Another type, tensor eigenvalues, generalises the eigenvalues of a matrix, so can those be built from the usual ones?"
+quote = "We do not know whether it is possible to express those in terms of simple products of"
+paper = "2304.06082"
+where = "Classification of multi-partite entanglement measures"
+year = 2023
+cites = 68
+settled_by = "An explicit formula for tensor eigenvalues from products of copies of the state, or a proof that none exists."
+also = []
+state = "open"
+state_note = "Searched for formulas linking tensor eigenvalues to copy-based invariants. Recent invariant papers (2604.02269, 2612.12047) don't make the link. No formula or impossibility proof found."
+looked = "2026-12-26"
+context = "local unitary invariants such as the so-called tensor eigenvalues"
+latest = ["2604.02269", "2612.12047"]
+scores = [1, 3, 5, 2, 4, 5, 2]
+scorers = 1
+score_note = "First calculation: compare tensor eigenvalue polynomials with trace invariants for small tensors using computer algebra."
+
+[[problem]]
+id = "Q0786"
+title = "What are the rules for converting one many-party entangled state into another?"
+question = "For two parties, one short list of numbers decides whether local operations and phone calls can turn one pure entangled state into another. For three or more, that list isn't enough. Can the theory of symmetry between copies of a state supply the missing conditions?"
+quote = "it would be central to extend our approach to the multipartite case, where not all entanglement monotones are determined by the spectrum of the reduced states"
+paper = "2610.37785"
+where = "Conclusions"
+year = 2026
+cites = 0
+settled_by = "A complete set of conversion conditions for three-party pure states, at least for many copies, with proof."
+also = []
+state = "open"
+state_note = "Searched for complete three-party conversion rules. Found bounds on rates (1709.09693) and new partial conditions (2604.02269), but no complete set."
+looked = "2026-12-26"
+latest = ["1709.09693", "2604.02269"]
+scores = [2, 1, 4, 4, 4, 2, 4]
+scorers = 1
+score_note = "A complete set of conditions is a famous hard problem. Partial conditions keep appearing."
+
+[[problem]]
+id = "Q0787"
+title = "Is there a finite set of building blocks for three-way entanglement?"
+question = "With two parties, many copies of any noise-free entangled state can be converted into standard pairs and back with almost no loss. With three parties, no finite list of standard states is known that does the same. Does one exist?"
+quote = "It is currently an open question whether under LOCC operations any finite MREGS actually exists."
+paper = "quant-ph/0504163"
+where = "Infinite dimensional systems"
+year = 2007
+cites = 1110
+settled_by = "A finite list with proof that every three-party pure state can be made from it and turned back, or a proof that no such list exists."
+also = []
+state = "solved"
+state_note = "Two independent December 2026 preprints prove that no finite list works for three-party pure states (2612.22293 and 2612.23769, the second with a Lean check). Not refereed yet."
+looked = "2026-12-26"
+latest = ["2612.22293", "2612.23769"]
+
+[[problem]]
+id = "Q0788"
+title = "Can losing one qubit destroy a huge amount of usable entanglement?"
+question = "Some ways of measuring entanglement can collapse when a single qubit is lost. It isn't known whether this can happen to the amount of perfect entanglement, or secret key, that two people can extract when both can send messages. Can it?"
+quote = "it is unknown whether the Distillable entanglement or Distillable Key are lockable"
+paper = "quant-ph/0504163"
+where = "Summary, Conclusions, and Open Problems"
+year = 2007
+cites = 1110
+settled_by = "A family of states where losing one qubit costs an unlimited amount, or a proof that the loss is always limited."
+also = []
+state = "solved"
+state_note = "2612.26590 shows that discarding one classical bit per copy can cut two-way distillable entanglement and secret key by arbitrarily large amounts. Recent preprint, read at abstract level."
+looked = "2026-12-26"
+latest = ["2612.26590"]
+
+[[problem]]
+id = "Q0789"
+title = "How quickly do ordinary random quantum circuits become fully scrambled?"
+question = "Random gates laid out like brickwork soon look like a perfectly random operation. Special layouts are proved to do this in a time that grows only with the logarithm of the number of qubits. Does the plain brickwork layout do it just as fast?"
+quote = "Improving the design depth of random quantum circuits in a standard brickwork layout to the same near optimal scaling is currently an open problem."
+paper = "2503.10753"
+where = "Linear growth of approximate circuit complexity"
+year = 2025
+cites = 165
+settled_by = "A proof of logarithmic depth for standard brickwork circuits, or a proof that they need longer."
+also = []
+state = "partly"
+state_note = "2612.34759 proves plain one-dimensional brickwork matches random operations to second order in logarithmic depth, and 2612.39505 treats two dimensions. Higher orders aren't proved. Recent preprints."
+looked = "2026-12-26"
+latest = ["2612.34759", "2612.39505"]
+scores = [1, 2, 5, 5, 1, 3, 4]
+scorers = 1
+score_note = "Partly proved in December 2026, and top theorists are racing on it."
+race = true
+
+[[problem]]
+id = "Q0795"
+title = "Do all measures of quantum 'magic' fill up in the same universal way?"
+question = "Magic is the ingredient that makes a quantum state hard to simulate. As random hard gates are added to an easy circuit, one family member of a set of magic measures is proved to saturate along a universal curve. Do all the others?"
+quote = "We believe universality holds for all"
+paper = "2406.04190"
+where = "Discussion"
+year = 2024
+cites = 77
+settled_by = "A formula for the saturation curve of every measure in the family, or one that doesn't follow it."
+also = []
+state = "partly"
+state_note = "The source (2406.04190) finds a universal curve per measure, with details that depend on which one. 2506.02127 gives exact results for a family of measures, but in odd-level systems. No full qubit formula found."
+looked = "2026-12-26"
+context = "strong indications of universality numerically for"
+latest = ["2406.04190", "2506.02127"]
+scores = [1, 3, 4, 3, 3, 4, 4]
+scorers = 1
+score_note = "First calculation: simulate doped Clifford circuits for several stabiliser entropies and compare saturation curves."
+
+[[problem]]
+id = "Q0797"
+title = "Why can a more complex quantum state become simple faster?"
+question = "In the Mpemba effect, a system that starts further from equilibrium gets there first. Simulations show the same thing for measures of quantum complexity, such as magic. What theory explains when it happens?"
+quote = "This is a particularly challenging task, as the systems considered here offer no immediate connection to physical degrees of freedom"
+paper = "2509.22176"
+where = "Conclusion"
+year = 2025
+cites = 63
+settled_by = "An analytic result that predicts, from the starting state alone, whether two complexity curves will cross."
+also = []
+state = "partly"
+state_note = "2610.08769 predicts a crossing in one localised model, and 2605.04155 shows the starting charge spread alone doesn't decide it. No general rule from the starting state was found."
+looked = "2026-12-26"
+context = "calls for an analytical framework that can provide a physical understanding"
+latest = ["2605.04155", "2610.08769"]
+scores = [1, 2, 3, 3, 3, 2, 3]
+scorers = 1
+score_note = "A general predictive rule looks unlikely; more examples add little."
+
+[[problem]]
+id = "Q0798"
+title = "Does a sudden jump in quantum complexity survive noise?"
+question = "Adding a few hard gates to an easy quantum circuit causes a sharp change in how quickly magic, the ingredient that makes circuits hard to simulate, builds up. That's shown for perfect gates. Is the change still sharp when every gate has errors?"
+quote = "It remains to be seen whether the observed dynamical transition of magic persists under noisy evolution, or if it is qualitatively altered by different error channels"
+paper = "2506.02127"
+where = "Discussion and conclusion"
+year = 2025
+cites = 48
+settled_by = "An exact or large-scale numerical result for random circuits with noise, showing whether the transition stays, moves or smooths out."
+also = []
+state = "partly"
+state_note = "2609.16160 finds noise creates easy-to-simulate phases in circuits with added hard gates, and 2603.00235 solves noisy encoding circuits. The fate of the original sharp change isn't settled directly."
+looked = "2026-12-26"
+latest = ["2609.16160", "2603.00235", "2610.22318"]
+scores = [1, 3, 3, 3, 3, 3, 4]
+scorers = 1
+score_note = "First calculation: simulate noisy doped Clifford circuits at moderate sizes and scale the transition."
+
+[[problem]]
+id = "Q0799"
+title = "Why are paired particles in a nucleus so simple to describe?"
+question = "When particles in a nucleus pair up as in a superfluid, their joint state can be written very compactly. Yet the usual measures of quantum complexity, including entanglement and magic, are all large. What makes the state simple?"
+quote = "the underlying microscopic mechanism for compression of the many-body state in the pairing regime remains unclear"
+paper = "2610.31792"
+where = "Summary and Conclusions"
+year = 2026
+cites = 1
+settled_by = "A measure that is small for paired states, with a proof that it limits the size of the description."
+also = []
+state = "open"
+state_note = "Searched for a measure that is small for paired states. The source (2610.31792, October 2026) was the only relevant paper found, and it leaves the question open."
+looked = "2026-12-26"
+latest = ["2610.31792"]
+scores = [1, 3, 3, 1, 4, 4, 3]
+scorers = 1
+score_note = "First calculation: test bond dimension and Gaussian-type measures on paired states. Useful to nuclear theorists only."
+
+[[problem]]
+id = "Q0801"
+title = "Is roughly counting quantum states easier than counting them exactly?"
+question = "Many physics quantities, such as the entropy or heat capacity of a cold material, amount to roughly counting the low-energy states of a system. Exact counting is as hard as the hardest classical counting problems. Is rough counting truly easier?"
+quote = "Nevertheless we conjecture that quantum approximate counting is not"
+paper = "2302.11454"
+where = "Abstract or front matter"
+year = 2023
+cites = 30
+settled_by = "A proof that rough quantum counting sits below exact counting under standard assumptions, or a reduction showing it's just as hard."
+also = []
+state = "open"
+state_note = "Searched for the complexity of rough quantum counting. 2410.23811 shows the usual classical route fails when gates are treated as black boxes. No proof puts it below exact counting."
+looked = "2026-12-26"
+context = "because quantum exact counting is as hard as classical exact counting"
+latest = ["2410.23811", "2411.02602"]
+scores = [1, 1, 5, 3, 4, 2, 2]
+scorers = 1
+score_note = "A complexity theory conjecture needing a deep proof or new reduction."
+
+[[problem]]
+id = "Q0840"
+title = "How sharp can a scanning light microscope get before quantum physics stops it?"
+question = "Quantum theory sets a limit on how precisely any detector can recover an image from faint light. That limit hasn't been worked out for microscopes that scan a focused beam or patterned light over the sample. What is it, how close do ordinary cameras come, and would sorting the light by its wave shape (the SPADE method) do better?"
+quote = "The quantum bound, the relative efficiency of direct imaging, and the possible enhancement by SPADE or even more exotic methods are all fascinating open questions."
+paper = "2607.21524"
+where = "sec_confocal"
+year = 2026
+cites = 2
+settled_by = "A calculation of the quantum limit for scanned illumination, compared with the precision of direct imaging and of mode sorting."
+also = []
+state = "open"
+state_note = "Searched for the quantum limit with scanned light. 2101.03649 simulates a scanning microscope with mode sorting, without the quantum limit. 2508.01026 gives limits for a different imaging method."
+looked = "2026-12-26"
+context = "Illustration of incoherent imaging with structured illuminations; confocal microscopy is an example."
+latest = ["2101.03649", "2508.01026"]
+flag = "Not a unification problem; a short, well-defined calculation"
+scores = [1, 4.5, 4.5, 1.5, 4.5, 4, 3.5]
+scorers = 2
+score_note = "First calculation: quantum Fisher information for a scanned Gaussian beam. Quick, but it has nothing to do with unification."
+
+[[problem]]
+id = "Q0841"
+title = "Can four-dimensional black hole charges be read as a mixed quantum state?"
+question = "The formulas for some string theory black holes match formulas for entangled quantum bits. In five dimensions the black hole's charges can be read as a density matrix, which describes a mixed quantum state, and that removes some oddities of the original match. Is there a similar reading for four-dimensional black holes?"
+quote = "Unfortunately, we do not know how to proceed with the new interpretation"
+paper = "0809.4685"
+where = "D=4 and Freudenthal triples M"
+year = 2008
+cites = 138
+settled_by = "An explicit map from the four-dimensional charges to a density matrix that reproduces the entropy formula, or a proof that no such map respects the symmetries."
+also = []
+state = "open"
+state_note = "Searched for a mixed-state reading of four-dimensional charges. 2408.08429 still matches them to three entangled quantum bits."
+looked = "2026-12-26"
+context = "black hole charges are described by the Freudenthal triple system"
+latest = ["2408.08429", "1612.02480"]
+scores = [1, 4, 4, 2, 3, 4, 3]
+scorers = 1
+score_note = "First calculation: use representation theory to test whether any symmetric map to a density matrix exists. Finite, but mostly a mathematical curiosity."
+
+[[problem]]
+id = "Q0979"
+title = "Can nearly calm quantum states hide how entangled they are?"
+question = "Some quantum states look highly entangled but aren't, and no practical computation can tell. If holography is right, that makes the shape of space hard to read from its twin quantum theory. But the known examples hold so much energy that they might collapse into black holes, so do low-energy examples exist?"
+quote = "A natural open question is if our pseudoentanglement construction can be improved so that the pseudoentangled boundary state is also low-energy with respect to a given Hamiltonian."
+paper = "2411.04978"
+where = "Discussion sec:discussion"
+year = 2024
+cites = 22
+settled_by = "A construction of such states with energy below the black hole threshold, or an efficient test that detects them."
+also = []
+state = "open"
+state_note = "The source 2411.04978 poses it. No construction below the black hole threshold, and no efficient test for low-energy states, was found."
+looked = "2026-12-26"
+latest = ["2411.04978"]
+scores = [3, 2, 4, 3, 4, 3, 3]
+scorers = 1
+score_note = "Links complexity and holography. Known constructions use huge energy, and a low-energy version needs a new idea."
+
+[[problem]]
+id = "Q1059"
+title = "Can any quantum link that beats Bell's test be turned into a secret code?"
+question = "Two people can share a secret key using untrusted devices if their results break Bell's limit. In the standard method, where both announce their settings, some such results are useless. If only one person announces theirs, does every Bell-breaking link give a key?"
+quote = "Whether a secure key can be distilled from all nonlocal correlations using these protocols is an open question that deserves further investigation."
+paper = "2103.02639"
+where = "Abstract or front matter"
+year = 2021
+cites = 49
+settled_by = "A key rate above zero proved for all Bell-breaking results, or a specific one for which an attack leaves no key."
+also = []
+state = "open"
+state_note = "The source 2103.02639 found no vanishing upper limit for the one-announcement method and left it open. Searched one-way announcements, attacks and small-nonlocality keys. Later work covers special families, not all Bell-breaking results."
+looked = "2026-12-26"
+context = "for this protocol we were not able to find an upper bound that vanishes in the nonlocal regime"
+latest = ["2103.02639"]
+scores = [1, 3, 5, 2, 4, 3, 2]
+scorers = 1
+score_note = "Search numerically for attacks on weakly Bell-breaking results with one announcement. A proof for all results is harder."
+race = true
+
+[[problem]]
+id = "Q1063"
+title = "Is a strange quantum feature essential for a fully error-proof quantum computer?"
+question = "No single error-correcting code allows every operation in the safest, piece-by-piece way, so designers switch between codes. In one widely used family, any scheme that manages it must show contextuality: results can't be read as facts fixed in advance. Is this true of every such scheme?"
+quote = "The general case remains open"
+paper = "2502.02553"
+where = "Necessity of Strong Contextuality for Universal Transversal Gates from Code-Swit"
+year = 2025
+cites = 7
+settled_by = "A proof for all switching schemes, or one scheme with every operation and no contextuality."
+also = []
+state = "open"
+state_note = "Searched contextuality with code switching and fault tolerance; found no general proof or contextuality-free switching scheme. 2610.06730 reaches universal gates on one code with no switching, so it sidesteps this question and may weaken its importance."
+looked = "2026-12-26"
+context = "noncontextuality of a subsystem code strictly limits the possibility of assembling a universal transversal gate set through code-switching"
+latest = ["2502.02553", "2610.06730"]
+scores = [1, 3, 4, 2, 3, 3, 2]
+scorers = 1
+score_note = "Search small code-switching schemes for one without contextuality. Newer one-code methods sidestep the question."

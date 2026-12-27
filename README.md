@@ -27,7 +27,8 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 | See what we think is new, big or small, and who could use it | [NEW.md](NEW.md) |
 | Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
 | See which published claims we support or dispute | [CLAIMS.md](CLAIMS.md) |
-| Browse 1,000 ranked ideas for what's next | [IDEAS.md](IDEAS.md) |
+| See which open problems we're choosing from | [explorations/open-problems](explorations/open-problems/README.md) |
+| See where one result could move several open problems | [The dominoes](explorations/open-problems/DOMINOES.md) |
 | See odd patterns in real data, and what might explain them | [ANOMALIES.md](ANOMALIES.md) |
 | See what we expect to be found, written down first | [PREDICTIONS.md](PREDICTIONS.md) |
 | Pick up a question that grew from our own results | [DIRECTIONS.md](DIRECTIONS.md) |
@@ -97,7 +98,7 @@ This repo holds all of it: the papers, code, data sources, working notes, dead e
 
 ## What we might try next
 
-We now work from [1,000 ranked ideas](IDEAS.md) across all of physics. The table below is the older list, which only covers questions that grew out of our own results. These are its five highest scores out of 35.
+We now pick work from [problems that physicists say are open](explorations/open-problems/README.md), in their own words. We tried [1,000 ideas of our own](IDEAS.md) first, and [retired them](explorations/next-round/README.md). The table below is an older list still, which only covers questions that grew out of our own results. These are its five highest scores out of 35.
 
 <!-- directions:start -->
 | Score | Direction | Status | The question |

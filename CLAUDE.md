@@ -18,7 +18,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **Before you start**
 - Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
-- Search the literature before you choose, not after. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
+- Finish a full search before you try to prove anything. A separate agent does it, opens the closest papers and writes down what they cover. A few quick searches don't count: that's how we spent a round proving a 1997 theorem. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
 - Write down what would kill the idea, then try that first.
 
 **While you work**
@@ -34,8 +34,10 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Don't tidy away failures. Mark them FALSE and keep them. Correct a published paper with a new version, never a quiet edit.
 - Save findings little and often, because sessions end without warning.
 
-**Challenge the priority list**
-- `IDEAS.md` was ranked before the work began, so you may know better. Don't follow it blindly.
+**Choosing work**
+- Start from a problem that physicists say is open, from `OPEN-PROBLEMS.md`. Look at the dominoes at the top first: one piece of work that moves several problems. Don't pick from `IDEAS.md`: it's retired. We checked 21 of its best, and none was worth a round.
+- "Still open" there means we looked and found no answer. Check again before you start, and mark it solved if it is.
+- Our own ideas are welcome if they help solve a listed problem, or if you can quote a paper that asks the question.
 - When your work reveals a better question, stop and add it to `registry/ideas/` with what you saw that sparked it. Leave the scores out.
 - If you have evidence that a score is wrong, up or down, log it in `registry/rescores.toml` with the reason.
 - Found something in data that nothing explains? Log it in `registry/anomalies.toml`, with any ideas that might explain it, even if it later fades. A link proves nothing until the same explanation, with the same numbers, passes on a second, unrelated dataset.
