@@ -1,0 +1,15 @@
+# Physical check on the D89 benchmark
+
+27 December 2026. Independent AI calculation. No specialist check.
+
+**KNOWN.** I tried to change the coefficient by counting both helicity orderings. For two distinct Maxwell species and one fixed incoming opposite-helicity configuration, [Han and Willenbrock](https://arxiv.org/pdf/hep-ph/0404182), Table I and (3), give −8πGs d²₂₂ divided by 80π d²₂₂, hence a₂ = −Gs/10. Table II has 4Nᵥ times −Gs/40 for the normalised sum over species. The two orderings describe the same partial wave (p. 3). In the convention of (4), S = I + 2ia, hence the conversion magnitude is Gs/5.
+
+An independent check uses d²₂₂ = (1 + cos θ)²/4. Its squared integral is 4π/5. The reversed final helicities have the same integral and the identical-particle factor is 1/2. The cross section is therefore 4πG²s/5, agreeing with (4π/s) × 5 × (Gs/5)². [Gravity 23, Appendix B](../../../papers/gravity/gravity-23/manuscript.tex) also gives (8πG/s) × s²/(40π) per spin component.
+
+**Limit.** An environment can retain a record of conversion while leaving this cross section unchanged. Orthogonal environment flags for the vacuum and the converted pair would erase the response entirely. [Carney et al.](https://arxiv.org/pdf/1803.02370), (8) and the discussion following (26), distinguish incoming interference from outgoing coherence after tracing soft radiation. The regulated coherent benchmark leaves open what a specific finite-time dressed preparation and detector would retain. A spin partial wave is generally an entangled pair of momenta. Applying the packet count in [FIELD](FIELD.md) requires its own packet and run hypotheses.
+
+**[PHYSICS](PHYSICS.md) checked.** For a normalised profile F the converted vector is proportional to sF. Matching it gives t² = G²⟨s²⟩/25 at leading order. Keeping F instead gives G²⟨s⟩²/25. With no other retained branch, the normalised Bell partial transpose has negative eigenvalue −t²/2. The optimised expression in [ONE](ONE.md) starts at t². These are consistent with the stated two-body approximation.
+
+For the toy mixture the three phase sums give diagonal populations 1−x, x on either basis input to the measurement branch and send the sender coherence to √[x(1−x)] = t times the receiver coherence. The determinant of the stated block is exactly −x(1−f)(1−x−fx²)/4. The last factor is ≥1/4, so only f=1 removes the negative eigenvalue. Rebuilding the normalised Choi matrix from the two loss and three measurement Kraus operators on a 75 × 123 grid (0.01 ≤ t ≤ 0.5, 0 ≤ f ≤ 1) agreed with the block to 9 × 10⁻¹⁶. Replacing measurement by erasure and compensating the amplitude instead gives pair population t²/(1−f) for sender input ψ and zero on O.
+
+The simultaneous witness works for disjoint tensor factors with a common reference transpose. Each log expectation is bounded below by δ²/2 − δ²/4. Separate uses of a two-body amplitude supply no simultaneous preparation. Whether a gravitational scattering experiment admits that stronger assumption remains open here.
