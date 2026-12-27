@@ -19,4 +19,6 @@ Andrew asked for one more check. Three agents each got a question, but not our a
 
 - [Kaneko's run](double-check/kaneko-run.md): the rise in single elements is real, and it's in the noise. The run can't tell an exponential from a power of time. One number in our paper was rounded unfairly, and is corrected.
 - [The rate with true volumes](double-check/volume-rate.md): there's an exact formula, now Proposition B4 in the paper.
-- Whether weak noise must grow at all: still running.
+- [Whether weak noise must grow](double-check/does-weak-noise-grow.md): yes. The agent proved it for a point source and for a compact source, at every noise strength, with a block argument of its own.
+
+**A lead, checked by nobody.** The same agent also gives a proof that typical values grow, not just the mean square: for a point source, the chance that the field stays below any fixed size goes to zero. The paper lists that as open. It isn't in the paper, and it needs its own referee first.
