@@ -417,6 +417,128 @@ Three grids, at throats slightly shorter than those:
 
 **Process note.** One core, one job at a time, with the running job paused while I measured, apart from a few short scripts.
 
+## Two more edge fields at 1.12 q_W
+
+Added in a fifth follow-up: Delta = 8, q = 1.12 q_W, zero temperature, mu = a (1 + r^2)^(-n/2) with n = 6 and n = 12. All NUMERICAL unless marked. The same agent and the same code as before, and nobody has refereed it. A prediction for these runs exists. I have not opened it, and I had seen no numbers for n = 6 or 12. I did know my own n = 3 and n = 8 results.
+
+### Short answer
+
+| n | what happens | largest a reached | redshift there | a at the end |
+|---|---|---|---|---|
+| 6 | no fold. A round-ish throat forms, as at n = 8 | 18.455 | 7.9e-16 | still rising, 0.06 per e-fold of redshift and slowing |
+| 12 | no fold. The same | 28.077 | 1.5e-15 | still rising, 0.09 per e-fold and slowing |
+
+- Neither carries on as at 1.15. The local power of the redshift in a runs away (-37, -67 and -143 at redshifts 2e-6, 1e-9 and 4e-13 for n = 6, and -260 at the last step for n = 12), where at 1.15 it levels off near -17.
+- a rises at every step from the onset (5.288 for n = 6, 7.930 for n = 12). It never turns back.
+- **Extrapolated, not reached:** n = 6 ends at a = 18.95 (+0.35, -0.15) with r = 2.29 (+0.05, -0.02). n = 12 ends at a = 28.9 (+0.7, -0.2) with r = 2.355 (+0.06, -0.02).
+
+### n = 6
+
+r is the area radius where it changes least along the throat. "Pole to pole" and "equator" are lengths divided by the value for a round sphere of the same area. Coarse grid (40 angular points).
+
+| a | redshift | r | pole to pole | equator | e-folds with r steady to 1% | peak K |
+|---|---|---|---|---|---|---|
+| 11.633 | 1.1e-3 | 1.283 | 0.970 | 1.073 | 0.4 | 195 |
+| 13.044 | 6.7e-5 | 1.480 | 0.957 | 1.096 | 0.9 | 189 |
+| 14.351 | 2.5e-6 | 1.663 | 0.948 | 1.112 | 2.0 | 186 |
+| 15.543 | 6.5e-8 | 1.828 | 0.942 | 1.123 | 3.6 | 183 |
+| 16.575 | 1.2e-9 | 1.971 | 0.938 | 1.131 | 5.7 | 182 |
+| 17.113 | 9.3e-11 | 2.045 | 0.936 | 1.134 | 7.3 | 181 |
+| 17.562 | 6.6e-12 | 2.106 | 0.935 | 1.136 | 9.1 | 180 |
+| 17.758 | 1.7e-12 | 2.133 | 0.935 | 1.136 | 10.1 | 179 |
+| 18.076 | 1.1e-13 | 2.176 | 0.935 | 1.137 | 12.2 | 179 |
+| 18.211 | 2.6e-14 | 2.194 | 0.935 | 1.137 | 13.4 | 179 |
+| 18.326 | 6.0e-15 | 2.210 | 0.936 | 1.136 | 14.6 | 179 |
+| 18.394 | 2.2e-15 | 2.219 | 0.936 | 1.136 | 15.5 | 179 |
+| 18.455 | 7.9e-16 | 2.227 | 0.936 | 1.135 | 16.4 | 179 |
+
+### n = 12
+
+| a | redshift | r | pole to pole | equator | e-folds with r steady to 1% | peak K |
+|---|---|---|---|---|---|---|
+| 17.569 | 1.5e-3 | 1.303 | 0.962 | 1.091 | 0.4 | 191 |
+| 20.344 | 3.0e-5 | 1.565 | 0.944 | 1.122 | 1.3 | 185 |
+| 22.294 | 9.4e-7 | 1.749 | 0.936 | 1.138 | 2.5 | 182 |
+| 24.070 | 2.1e-8 | 1.915 | 0.930 | 1.149 | 4.2 | 179 |
+| 25.595 | 3.5e-10 | 2.056 | 0.926 | 1.157 | 6.4 | 178 |
+| 26.247 | 4.0e-11 | 2.116 | 0.925 | 1.159 | 7.7 | 178 |
+| 26.813 | 4.4e-12 | 2.168 | 0.925 | 1.161 | 9.2 | 177 |
+| 27.084 | 1.3e-12 | 2.193 | 0.924 | 1.162 | 10.1 | 177 |
+| 27.421 | 2.1e-13 | 2.224 | 0.924 | 1.162 | 11.4 | 176 |
+| 27.706 | 3.5e-14 | 2.250 | 0.925 | 1.162 | 12.8 | 176 |
+| 27.876 | 9.5e-15 | 2.266 | 0.925 | 1.162 | 13.9 | 176 |
+| 28.077 | 1.5e-15 | 2.284 | 0.925 | 1.161 | 15.5 | 176 |
+
+### At the asked-for redshifts
+
+Interpolated along the coarse run. The last n = 12 entry is a step of 0.4 e-folds beyond the last solution.
+
+| redshift | n = 6: a, r | n = 8: a, r | n = 12: a, r |
+|---|---|---|---|
+| 1e-10 | 17.099, 2.043 | 20.47, 2.066 | 25.986, 2.092 |
+| 3e-12 | 17.678, 2.122 | 21.18, 2.148 | 26.899, 2.176 |
+| 1e-13 | 18.085, 2.177 | 21.68, 2.206 | 27.547, 2.236 |
+| 3e-14 | 18.198, 2.192 | 21.82, 2.221 | 27.726, 2.252 |
+| 1e-15 | 18.442, 2.226 | 22.12, 2.256 | 28.112, 2.287 |
+
+The redshift is the square root of -g_tt at the bottom, in boundary time, the same as in every section above.
+
+### Grids
+
+Each solution was solved again on a finer grid (50 angular points, radial step 0.05, against 40 and 0.06), at the same central lapse. The last column is the change in a after correcting for the small change in redshift. A rougher grid (32 points, 0.075) is there to show the trend.
+
+| n | redshift | a: rough / coarse / fine | r: coarse / fine | peak K: coarse / fine | fine minus coarse in a |
+|---|---|---|---|---|---|
+| 6 | 9.3e-11 | 17.1149 / 17.1131 / 17.1146 | 2.0445 / 2.0446 | 180.7 / 182.9 | +0.0003 |
+| 6 | 1.7e-12 | 17.7593 / 17.7580 / 17.7582 | 2.1326 / 2.1326 | 179.5 / 182.2 | +0.0005 |
+| 6 | 1.1e-13 | 18.0776 / 18.0755 / 18.0761 | 2.1758 / 2.1759 | 179.1 / 181.8 | +0.0002 |
+| 6 | 2.6e-14 | 18.2128 / 18.2106 / 18.2111 | 2.1942 / 2.1943 | 179.0 / 181.6 | +0.0003 |
+| 6 | 2.2e-15 | 18.3966 / 18.3943 / 18.3942 | 2.2192 / 2.2191 | 179.0 / 181.3 | -0.0002 |
+| 12 | 4.0e-11 | 26.2492 / 26.2473 / 26.2490 | 2.1162 / 2.1164 | 177.5 / 179.5 | +0.0004 |
+| 12 | 4.4e-12 | 26.8149 / 26.8129 / 26.8142 | 2.1683 / 2.1684 | 176.7 / 179.1 | +0.0005 |
+| 12 | 2.1e-13 | 27.4242 / 27.4214 / 27.4227 | 2.2241 / 2.2242 | 176.5 / 178.6 | +0.0007 |
+| 12 | 3.5e-14 | 27.7091 / 27.7062 / 27.7071 | 2.2502 / 2.2502 | 176.4 / 178.3 | +0.0005 |
+| 12 | 1.5e-15 | 28.0807 / 28.0772 / 28.0779 | 2.2841 / 2.2841 | 176.3 / 177.9 | +0.0006 |
+
+- **Where the grids disagree: peak K.** The fine grid reads it 1 to 1.5% higher, and it was still moving. I would not quote it to better than about 2%. It sits near the far side of the axis, well away from the throat.
+- a agrees to 0.002, r to 0.0002, and the pole and equator lengths to 0.0002.
+- The largest squared DeTurck vector is 2e-3 on the coarse grid and 3e-4 or less on the fine one, again out in the far corner.
+- The last n = 6 solution (7.9e-16) is on the coarse grid only. The two deepest solutions are at the edge of double precision: the search for the bottom of the lapse is becoming noisy there. I stopped because the next steps were failing. That is a limit of the numbers, not an ending.
+- These re-solves start from the coarse solution, so they test the grid. They are not a separate climb from the onset.
+
+### The star, and the radius the stability test sees
+
+- The star at the bottom is the same for n = 6, 8 and 12: scalar 0.2012, q^2 A^2/h 42.535, and K 77.04 to 77.05 at the centre.
+- The area radius at a given redshift is not the same. It grows with n, as does the out-of-roundness.
+- **The radius the stability test sees is the same for all three, to 0.008 at redshift 1e-8 and to 0.004 from 1e-10 down:**
+
+| redshift | n = 6 | n = 8 | n = 12 | spread in area radius over the same three |
+|---|---|---|---|---|
+| 1e-8 | 1.795 | 1.801 | 1.793 | 0.04 |
+| 1e-10 | 1.886 | 1.884 | 1.882 | 0.05 |
+| 3e-12 | 1.945 | 1.945 | 1.941 | 0.05 |
+| 1e-13 | 1.991 | 1.991 | 1.990 | 0.06 |
+| 3e-14 | 2.006 | 2.005 | 2.005 | 0.06 |
+| 2e-15 | 2.036 | 2.035 | 2.033 | 0.06 |
+
+- The same method as before, unchanged. Reading the number off the scalar's own fall-off gives the same to 0.005.
+- So the scalar fixes the throat it needs, and the edge field decides what shape the throat has. This is partly built in (ARGUED): the star and the length of the throat must fit the scalar's own wave along it, and that does not know about the edge.
+- The smallest allowed radius is 2.1365. The area radius passed it for all three, but by this fairer measure none has passed it yet.
+
+### How I extrapolated
+
+I fitted a and r against the log of the redshift, from redshift 1e-9 down, with four forms: one over the length squared, a free power, one falling exponential, and two. For n = 6 they give a from 18.89 to 19.82 and r from 2.285 to 2.41. For n = 12 they give a from 28.79 to 30.27 and r from 2.349 to 2.48.
+
+- As a test I fitted only solutions above redshift 1e-13 and predicted the last one. Every form overshot: by 0.014 to 0.08 in a for n = 6, and by 0.02 to 0.10 for n = 12. Two exponentials did best. So I lean to the low end of the fits, with a longer error upwards.
+- The errors are my judgement. The throat is still well out of round, and rounding is slow, so a late change of course is possible. I have allowed for that only roughly.
+- The same fits to n = 8 give a = 22.63 to 23.7 and r = 2.31 to 2.44. That fits my earlier 22.8 +- 0.5 and 2.32 +- 0.06.
+- The end radii for n = 6, 8 and 12 come out in order (about 2.29, 2.32, 2.355), but the errors overlap. I cannot say whether they end at one radius or three.
+
+### What this leaves open
+
+- Do the throats at 1.12 q_W all end at one radius? At 1.02 and 1.05 q_W, n = 3 and n = 8 did, but there the throats were nearly round.
+- n = 3 at 1.12 should give a rounder throat, so it would be a sharp test.
+
 ## Light scalar check
 
 Added in a third follow-up. Delta = 2, n = 8, zero temperature, charge lowered at fixed a. All NUMERICAL. One agent, not refereed.

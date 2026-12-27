@@ -260,6 +260,25 @@ NUMERICAL. A fresh referee, who had seen all of our numbers, set out to break th
 
 The agent that runs it won't be told these numbers.
 
+### How that test went, 27 December 2026
+
+**The new rule passes, and the round problem fails again.** NUMERICAL. The agent wasn't told our numbers and used a different code from the referee's. [Its report](heavy/repeat/REPORT.md#two-more-edge-fields-at-112-q_w).
+
+| Edge field | Round problem's ending | Strength reached, still rising | The referee's ending | The agent's own guess at the ending |
+| --- | --- | --- | --- | --- |
+| 1/r⁶ | 17.792 | **18.455** | 18.835 | 18.95 (+0.35, −0.15) |
+| 1/r¹² | 26.48 | **28.077** | 28.68 | 28.9 (+0.7, −0.2) |
+
+- **Both go past the round problem's number and stay below the referee's.** Neither turns back, and an endless throat is forming in both. Two grids agree on the strength to 0.001.
+- **The sharper numbers pass too.** For 1/r⁶, the strength is 17.79 when the clock runs at about 1.2e-12, against our 3e-12 within a factor of 5. It's 18.26 at about 1.3e-14, against 3e-14 within a factor of 10.
+- **The guessed endings fit,** though 28.68 is right at the lower edge of the agent's range. We said we wouldn't score guesses, so this is only a cross-check.
+
+**What it doesn't settle:**
+- **One shared, larger size would also fit.** The referee's rule gives slightly different sizes for each field, from 2.28 to 2.34. If they all ended at about 2.3 instead, these runs couldn't tell. So the reason for the size is still ARGUED.
+- The rival, that the field is simply stronger in some places, isn't touched.
+
+**Something nobody expected.** The star at the bottom is the same for all three edge fields. So is the throat's size *as the particle feels it*, to about 0.004, even though the throats have different shapes. By that measure, none has yet passed our smallest size, 2.1365. It looks as if the star fixes how big the throat has to feel, and the edge field only decides its shape (ARGUED).
+
 ## Where exactly the line is: less sure than we said, 27 December 2026
 
 We'd said the ending strength grows without limit exactly at 1.1388 times the weak gravity charge at Δ = 8. For the throat alone, it does. But the referee followed its rule, with the outside included, to bigger throats:
@@ -274,3 +293,15 @@ The two don't come together as the throat grows, at least up to size 3. NUMERICA
 - **Still stands:** no ending of this kind can sit above 1.1388. The solutions at 1.15 fit that.
 - **Now only a CONJECTURE:** that the endings carry on right up to 1.1388. With a localised edge field they could stop anywhere from 1.126 to 1.139. If the difference stayed as it is, it would be about 1.135.
 - **What this doesn't touch:** at the weak gravity charge itself, and up to 1.12, heavy particles still run out.
+
+## A test on somebody else's curve, written down before running it, 27 December 2026
+
+[2209.07978](https://arxiv.org/abs/2209.07978) (2022) built round charged stars in the same kind of universe, with a particle at Δ = 6. One of its curves, at its charge setting e = 0.45, simply stops, and the paper doesn't say why. By our conversion that's 1.006 times the weak gravity charge, just inside the range where we say heavy particles run out (1 to 1.041 at Δ = 6). Its particle also interacts with itself, which ours doesn't, so this checks whether our rule reaches beyond our own set-up.
+
+**Prediction (CONJECTURE), before anyone reruns it:**
+1. At e = 0.45 the curve ends with an endless throat.
+2. The throat's size is at least our smallest one: 1.415 times the size of the universe's curvature scale, which is **6.00 in the paper's units**. We expect it within 2% of that, because the particle fades to almost nothing far down the throat, where its self-interaction stops mattering.
+3. At e = 0.5, which is above the range, the solutions carry on with no throat of this kind.
+4. At e = 0.4, below the weak gravity charge, there's no such ending. The curve spirals, as the paper shows.
+
+**What would kill it:** an ending at e = 0.45 with a size below 6.00, or no throat at all, or a throat ending at e = 0.5.
