@@ -11,7 +11,7 @@ Here $q$ counts **either** particle outside, unlike the single-particle tail in 
 
 ## Bounds and sharp regime
 
-**PROVED in this model, pending independent check.** Take the worst trace distance including a reference. Put $c(q)=1-\sqrt{1-q}$ and
+**PROVED in this model, see [the independent check](GENERAL-REVIEW.md).** Take the worst trace distance including a reference. Put $c(q)=1-\sqrt{1-q}$ and
 
 $$
  D(q,b)=\max_{0\le t\le1}
