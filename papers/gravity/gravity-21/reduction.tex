@@ -1,0 +1,140 @@
+\section{From the sampled inverse to a stochastic integral}\label{sec:reduction}
+
+Adding a point changes the reading in two ways. A chain can visit the point, or an edge can pass over it and acquire a different weight. In the leading term every interior mark is a visit. At either end we must add both contributions \emph{before} squaring. We work in the logarithmic band and write $\lesssim_*$ for an inequality up to a factor $C X^C$, with constants uniform in the band.
+
+\subsection{The exact expansion}
+
+Write $Y=S/(\kappa T^{-6})$ and let $\Delta_z Y=Y(N+\delta_z)-Y(N)$. On $\mathcal B$ set
+\[
+ M(dz)=\eps\widetilde N(dz)=\eps N(dz)-dz,\qquad
+ F_n(z_1,\ldots,z_n)=\eps^{-n}\E\Delta_{z_1}\cdots\Delta_{z_n}Y .
+\]
+Here $dz$ denotes four-dimensional volume. Since $Y$ is square integrable, Last and Penrose \cite[Theorem~1.3]{lp} give the following $L^2$ expansion on the original process,
+\begin{equation}\label{eq:chaos}
+ Y-\E Y=\sum_{n\ge1}\int_{t_1<\cdots<t_n}
+ F_n(z_1,\ldots,z_n)\,M(dz_1)\cdots M(dz_n),\qquad t_i=z_i^0 .
+\end{equation}
+Symmetry cancels the factorial on ordering by time. Different orders are orthogonal and each squared norm is $\eps^n$ times the squared kernel norm on the ordered region.
+
+To track the powers of $\eps$, follow \sm{PROOF}{the sampling proof, \S2}. A mark outside the chain and its open edge intervals cancels from the mixed difference. The mean edge weight at Poisson mean $V/\eps$ is $\eps k(V)$. Differentiation in that mean takes one forward difference, so $m$ marks inside the edge give $\eps^{1+m}k^{(m)}(V)$. Distinct edge interiors are disjoint. For $s$ visited marks and $j$ ordinary vertices, Poisson integration over the latter gives
+\[
+ \underbrace{\eps}_{\text{prefactor}}
+ \underbrace{\eps^{s+j-1}}_{\text{edges}}
+ \underbrace{\eps^{n-s}}_{\text{differences}}
+ \underbrace{\eps^{-j}}_{\text{vertices}}=\eps^n .
+\]
+Thus $F_n$ has no remaining density factor at fixed $T$. A changed edge contains one consecutive block of marks, ordered by time but possibly spacelike to each other.
+
+Weight every displacement $y$ by $e^{-\lambda_L y^0/L}$ and put
+\[
+ \begin{aligned}
+ P&=I+\RR*, &J_*(z)&=e^{-\lambda_L z^0/L}J_T(z),
+ &W_*(q)&=e^{-\lambda_L(DT-q^0)/L}W_T(q),\\
+ &&h_J&=L^{-2}P J_*, &h_W&=L^{-2}P^*W_* .
+ \end{aligned}
+\]
+The weights telescope to $e^{-\lambda_L DX}$ for every chain. An ordinary density $g$ of chain ends starts at $L^2h_J$. At a visit $z$ it produces the atom $g(z)\delta_z$ and the density $g(z)\RR(\,\cdot-z)$. For a changed edge spanning $m$ marks define
+\[
+ (B_m g)(x;z_1,\ldots,z_m)=
+ P_b\!\left[\int g(u)e^{-\lambda_L(b^0-u^0)/L}
+ k^{(m)}(V(b-u))\prod_{i=1}^m\mathbf1_{\{u\prec z_i\prec b\}}\,du\right]\!(x).
+\]
+Here $P_b$ acts in $b$. If a visit starts this edge directly, its atom replaces $g(u)\,du$. The identity in $P_b$ allows the far tip to start another edge, coincide with a visit or reach the receiver. Pair the final state, including any atom, with $W_*$. Splitting at visits and changed edges gives each pattern once. Local absolute convergence justifies summing the ordinary stretches at fixed order.
+
+\subsection{Two signed kernels}
+
+For $z\prec x$ set $A(z,x)=\RR(x-z)h_J(z)+(B_1 h_J)(x;z)$. Define $B(q,p)$ for $p\prec q$ by reversing time in this formula with input $h_W$, mark $q$ and output $p$. Both kernels vanish elsewhere. Write $A_y(z)=A(z,z+y)$, $B_y(q)=B(q,q-y)$. For $y\succ0$ let
+\[
+ D_\xi(y)=\int_{a\succ0} e^{-i\xi\cdot a-\lambda_L(a^0+y^0)/L}
+                 k'(V(a+y))\,da
+\]
+and extend by zero. With the Euclidean Fourier phase $e^{-i\xi\cdot z}$ at fixed $y$, substitution of $a=z-u$ gives
+\begin{equation}\label{eq:mult}
+ \widehat A_y(\xi)=\widehat h_J(\xi)\chi_{L,\xi}(y),\qquad
+ \chi_{L,\xi}=\RR+D_\xi+\RR*D_\xi,\qquad \chi_L=\chi_{L,0}.
+\end{equation}
+For $t=y^0$, $s=y^2$ on the entire future cone, uniformly in real $\xi$,
+\begin{equation}\label{eq:env}
+ |\chi_{L,\xi}(y)|\le C e^{-ct/L}
+ \left[(1+s)^{-1}+e^{-cs^2}\min\{L^2,L/t,1/s\}\right].
+\end{equation}
+Omit $1/s$ at $s=0$. Indeed \pt{COUNTS}{the count estimates, \S2, (2)} bound $D_\xi$ by the second term without the $L^2$ cap and $\RR*D_\xi$ by the first. The cap follows from $(a+y)^2\ge a^2+s$ and integration of $e^{-c a^0/L-c(a^2)^2}$ on the cone. The decay of $r$ controls the visit.
+
+Multiplying the right side of \eqref{eq:env} by $C X^C$ gives a common envelope $E(y)$ for $|A_y(z)|$, $|B_y(q)|$ and $|\RR(y)|$. Indeed $\|\RR\|_1=O(L^2)$ by radial integration. In coordinates scaled by $T$ the tilted pulses have fixed compact support and derivatives of each fixed order bounded by a polynomial in $X$. Applying $L^{-2}P$ or its adjoint preserves the derivative bounds in $L^\infty$ and $L^2$. In particular
+\[
+ \|h_J\|_2+\|h_W\|_2\lesssim_* L^2,\qquad
+ \|\widehat h_J\|_1+\|\widehat h_W\|_1\lesssim_*1 .
+\]
+The second estimate follows from Cauchy--Schwarz with the scaled $H^3$ norm and dilation invariance of the Fourier $L^1$ norm. Now apply Fourier inversion.
+
+\subsection{The approximation on one sample}
+
+Take all stochastic integrals on $\mathcal B$ in strict time order, writing $z<x$ for $z^0<x^0$. Define
+\begin{equation}\label{eq:stochastic}
+ \begin{aligned}
+ H(x)&=\int_{z<x}\big[A(z,x)+\RR(x-z)H(z)\big]\,M(dz),\\
+ Z(q)&=\int_{p<q}B(q,p)H(p)\,M(dp),\qquad F=\int Z(q)\,M(dq).
+ \end{aligned}
+\end{equation}
+For fixed $L$ the kernels are bounded. The ordered mass of $|M|^{\otimes j}$ is at most $(\eps N(\mathcal B)+|\mathcal B|)^j/j!$. Iteration thus gives a unique bounded path with all moments finite. Restricting successive times, including the output time, to distinct ordered cells of a refining dyadic partition gives predictable approximations converging by the same bound.
+
+We claim that
+\begin{equation}\label{eq:reduction}
+ \big\|S-\E S-\kappa T^{-6}L^4 e^{\lambda_L DX}F\big\|_{L^2(\Omega)}
+ \ \lesssim_*\ L^{-1}+L^{-2}e^{\lambda_L DX}.
+\end{equation}
+The retained variance has the exact form
+\begin{equation}\label{eq:VF}
+ \begin{aligned}
+ V_F=\E F^2
+ &=\eps^3\int A(z,p)^2 B(q,p)^2\,dz\,dp\,dq\\
+ &\quad+\eps^4\int A(z,x)^2 v(p-x) B(q,p)^2\,dz\,dx\,dp\,dq .
+ \end{aligned}
+\end{equation}
+Indeed the first term has a single common visit. With $j\ge1$ steps between visits $x,p$, orthogonality and the isometry give $\eps^{j-1}(\RR^2)^{*j}$ inside the second integral. Their sum is $v$. Causality keeps every intermediate point in the hull, so these are full convolutions.
+
+\subsection{Proof of the error estimate}
+
+\paragraph{Before the last operation.}
+Include $L^{-1}=\sqrt\eps$ per mark in operator norms, denoting these weighted operators by bars. Take $L^2$ over all marks and the ordinary output on full spacetime. Causality already orders different blocks, so there is no intermediate cut that could affect Fourier estimates. The three operations are a visit with ordinary propagation $\bar V$, a changed edge $\bar B_m$ from an ordinary density and a visit combined with a changed edge starting at its atom $\bar C_m$. There is no initial atom.
+
+With $\beta=\|\RR\|_2/L$, \pt{COUNTS}{the count estimates, \S\S1, 4--5} give
+\[
+ \begin{aligned}
+ \|\bar V\|&=\beta,\quad \|\bar B_1\|\le C,
+ &\|\bar B_1\bar V\|+\|\bar B_1^2\|&\le C\Lambda^2/L,\\
+ \|\bar B_m\|&\le C^m\Lambda L^{1-m}\quad(m\ge2),
+ &\|\bar C_m\|&\le C^m\Lambda L^{-m}\quad(m\ge1).
+ \end{aligned}
+\]
+We sum norms over patterns, keeping signs inside each operation. Read the prefix before the terminal operation backwards. Remove its last operation, taking a final $\bar B_1$ together with its predecessor if present. Apart from a visit and a lone initial $\bar B_1$, the sum of the costs of all possible removals is at most
+\[
+ d=\sum_{j\ge2}C^j\Lambda^2 L^{-\max(j-2,1)}=O(\Lambda^2/L).
+\]
+Since $1-\beta\asymp\Lambda^{-2}$, the sum over all prefixes is at most $(1+C)/(1-\beta-d)\lesssim_*1$. Marking one exceptional removal gives a bound $O(d/(1-\beta-d)^2)\lesssim_* L^{-1}$ for all prefixes except a possibly empty string of visits optionally preceded by one $\bar B_1$.
+
+\paragraph{At the receiver.}
+In units of $L^2$, including each operation's mark factors, the bounds of \sm{PROOF}{the sampling proof, \S4} are
+\[
+\begin{array}{ll}
+ \text{visit, including receiver contact} & \lesssim_* L^{-1}\\
+ \text{ordinary changed edge, one mark} & \lesssim_* L^{-1}\\
+ \text{ordinary changed edge, }m\ge2 & \lesssim_* C^m L^{1-m}\\
+ \text{visit starting a changed edge, }m\ge1 & \lesssim_* C^m L^{-m}.
+\end{array}
+\]
+Here the time limit is $DT$ and the backward field is $L^2h_W$. For the single mark, multiply $h_W(T\,\cdot)$ by a fixed smooth cutoff equal to one on the scaled hull. Its $H^5$ bound gives a Fourier $L^1$ bound with weight $1+|\xi|^2$ up to powers of $X$. The \sm{TERMINAL}{single-mark receiver estimate} allows the extra bounded time damping and uses $\int_0^\infty p^2 k'(\pi p^2/24)\,dp=0$. The other estimates use absolute values.
+
+All terminals together cost $\lesssim_* L^{-1}$ in these units. The last two rows summed from $m=3$ and $m=2$ respectively cost $\lesssim_* L^{-2}$. Since the starting norm is $\lesssim_* L^4$, these tails and all exceptional prefixes contribute $\lesssim_* L^4$ before restoring $\kappa T^{-6}e^{\lambda_L DX}$.
+
+\paragraph{Reversing a two-mark edge.}
+For $n\ge4$ one further case needs a saving. An ordinary two-mark terminal after a remaining prefix must follow a visit. Its starting tip lies strictly after that visit, since direct contact was counted in $\bar C_2$. Reverse the chain from $L^2h_W$. The first operation is now $\bar B_2$ with only the propagated part of $P$ leading to the visit. Its norm is $O(\Lambda/L)$ since \pt{COUNTS}{the overlap proof, \S4} bounds the two parts separately. The remaining visits and possible final single count change cost $\lesssim_* L^{-1}$ in terminal units by the same sums in reverse. When a single count change remains, allow that edge to start at the last visit or strictly after it, preserving both parts of the original $P$. This gives the same $\lesssim_* L^4$ error.
+
+\paragraph{Identifying what remains.}
+Marks $2,\ldots,n-1$ are now visits. Splitting at the first and last of them sums all endpoint choices, giving the weighted kernel
+\[
+ L^4 A(z_1,z_2)\left[\prod_{i=2}^{n-2}\RR(z_{i+1}-z_i)\right]B(z_n,z_{n-1})
+\]
+before the isometry factors. These are exactly the orders $n\ge4$ of $L^4 F$. Its third order also consists of genuine patterns, split at one common visit.
+
+For orders one to three use damping length $DT$, so removing the weight costs a constant. By \sm{PROOF}{the sampling proof, \S\S3--4} each interior mark costs $O(T/L)$ and the last operation still saves $L^{-1}$ up to powers of $X$. The starting and terminal units $T^4$ and $T^2$ cancel $T^{-6}$. Thus each pattern, including those retained at order three, costs $\lesssim_* L^{-1}$ in physical root mean square. Restoring the factors at higher orders proves \eqref{eq:reduction}.

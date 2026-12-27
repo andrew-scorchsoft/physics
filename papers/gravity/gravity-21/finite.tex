@@ -1,0 +1,77 @@
+
+\section{How far the limit is from a simulation}\label{sec:finite}
+A formula with additive $o(1)$ error in the crossing can still be a poor guide to the density to simulate. For cubes at $R=4$ we can isolate one source of this problem without any detector data. Let $P_T$ denote the leading expression in \eqref{eq:asym}, including the count factor. Write
+\[
+ H(z)=\tfrac94\log z-\log[K I(a_0,z)I(a_1,z)],\qquad
+ \log P_T(z)=\gamma z-\log T-H(z).
+\]
+Set $x=\log T/\gamma$ and $Y=x+H(x)/\gamma$ as in \eqref{eq:centre}. The error in using this first iterate in place of the rising root of $P_T=1$ admits the exact test
+\begin{equation}\label{eq:gap}
+ -\log P_T(Y)=H(Y)-H(x).
+\end{equation}
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Three questions at $T=100$, $R=4$} & \textbf{Crossing in $X$}\\
+\midrule
+Evaluate the explicit asymptotic centre $Y$ & $(4.919,4.928)$\\
+Solve the leading standard deviation equation & $(8.479,8.493)$\\
+Locate the true unit crossing at this smearing scale & unknown\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\defn{Finite obstruction.}
+The gap \eqref{eq:gap} exceeds ten throughout $2\le T\le10^{10}$ and two throughout $2\le T\le10^{1120}$. Thus on the latter range, wherever $Y\le T$, the two assertions
+\[
+ |\log\sigma_T(Y)|\le1,\qquad
+ |\log P_T(Y)-\log\sigma_T(Y)|\le1
+\]
+cannot both hold. This conclusion does not identify which assertion fails.
+
+To see how to certify whole ranges, let $E_i,V_i$ be the mean and variance of $d$ under the integrand defining $I(a_i,z)$ after normalisation. Then
+\[
+ H'(z)=9/(4z)+2\sum_i a_i E_i,\qquad
+ H''(z)=-9/(4z^2)-4\sum_i a_i^2 V_i .
+\]
+In particular $H$ is increasing and concave. On a panel $x\in[l,r]$ with $H(l)>0$, the gap is at least $H(r+H(l)/\gamma)-H(r)$. The \src{FINITE}{finite-size certificate} bounds the right side with interval quadrature, including the uncertainty in $K$ and $\lambda_*$. It uses $0.0002310<K<0.0002412$ and 19 panels through $x=512$.
+
+For a numerical target iterate $Y_{n+1}=x+H(Y_n)/\gamma$ from $Y_1=Y$. The same bounds give $Y>1$ for $T\ge2$. Since $E_i\le1/2$, the map is increasing and contracts on $[Y,\infty)$ with derivative at most $\alpha=1/2+9/(4\gamma Y)<1$. The rising root lies between $Y_n$ and $Y_n+(Y_{n+1}-Y_n)/(1-\alpha)$. Check that it is admissible. This only controls inversion of the leading formula.
+
+\subsection{The cost of sampling that target}
+For an illustrative cut $\eps\le0.01$, so $L\ge10$, require $|\log P_T(X)|\le1$ on the rising branch. Necessarily $X>8.13$. Indeed $X>0.4$ by $H'$, while
+$\gamma X-H(X)-\log(10X)$ is a convex upper bound on $\log P_T(X)$ below $-1$ at both $0.4$ and $8.13$. Thus $\rho=L^6X^4>4.36\times10^9$. A lower sum for the volume of the causal hull gives more than 80 in window units. Direct sampling of the whole hull therefore requires over $3.49\times10^{11}$ points \emph{in expectation}. This is a cost for a specific test of the approximation. It supplies no lower bound for a different algorithm or for reaching the actual transition.
+
+\subsection{A finite correction we can isolate}
+A way around part of this cost is to condition the middle of the chain on its two longitudinal coordinates. This gives an exact conditional test of the propagation calculation. It also identifies a correction that can be large despite the accuracy of the exponential coefficient.
+
+Write $u=t/L$, $b=\xi/L$, $d=\sqrt{u^2-b^2}$ for $u>|b|$, $z=L^2d^2$ and $q=\lambda_* d$. Here $I_j$ denotes the modified Bessel function. With the \emph{same} damping on both sides, the central density integrated over the two transverse coordinates is
+\begin{equation}\label{eq:bridge}
+ v_\parallel(t,\xi)=2\lambda_*^2 e^{-2\lambda_L u}I_0(2q)(1-\Delta).
+\end{equation}
+The fraction $\Delta$ lost by the finite radial cutoff has a probability interpretation. Draw $k\ge0$ with mass $q^{2k}/(k!^2 I_0(2q))$ and put $n=k+1$. Given $n$, draw two independent uniform probability vectors $U,V$ on the $n$-component simplex and independent $S_i$ with density $\pi r(\sqrt{s})^2/(2\lambda_*^2)$ on $s>0$. Then
+\[
+ \Delta=\Pr\{\text{some } S_i>zU_i V_i\}.
+\]
+Indeed the positive null increments in each coordinate must sum to $u+b$ and $u-b$ respectively. Integrating the transverse radius of one step gives the cumulative probability at the product of these increments times $L^2$. The damping depends only on their sums. Each simplex has volume equal to its sum to the power $k$ divided by $k!$, giving the weights in \eqref{eq:bridge}. This construction also retains the transverse displacement by drawing independent uniform angles with radii $\sqrt{zU_iV_i-S_i}$ on success.
+
+Write $N=\E n$, $m_s=\E S_i$ and $g_0(w)=w(1-\log w)$ on $(0,1)$, extended continuously by zero at zero and one above one. The \src{BRIDGE}{finite propagation proof} gives
+\[
+ \Delta\le\frac{m_s}{z I_0(2q)}
+ +N g_0\!\left(\frac{m_s\lambda_*^2}{L^2}(1+1/N)\right),\qquad
+ 4.062<m_s<4.082 .
+\]
+For $k\ge1$, a coordinate dominates a uniform variable divided by $k$. The distribution function of the product of two uniforms is $g_0$. Apply the union bound, concavity and $\E[nk^2]=q^2(N+1)$, using Markov's inequality separately at $k=0$. For $d\asymp\log L$, the matching lower estimate gives
+$\Delta=2m_s\lambda_*^2(N+1)\log L/L^2+O(N/L^2)$.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{At $d=32$} & $L=10$ & $L=100$ & $L=500$\\
+\midrule
+Fraction lost $\Delta$ & $>72\%$ & $<22.7\%$ & $<1.3\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\color{ink}\sffamily\textbf{Table 2.} Certified one-sided bounds for one central kernel at a fixed displacement. The full reading also integrates over both signed ends and a range of displacements.\par}

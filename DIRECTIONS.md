@@ -16,7 +16,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D52 · Where is the centre of the mean-square transition?](#d52)
+- [D77 · Can the finite angular saving be bounded including unseen tails?](#d77)
 
 ## All candidates
 
@@ -67,9 +67,18 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
-| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Active | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
-| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Next | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
-| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Idea | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
+| Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
+| Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
+| Not yet | [D54 · Does the typical detector fail at the mean-square critical constant?](#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
+| Not yet | [D58 · Can the detector crossing be tested at a feasible density?](#d58) | Done | For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation? |
+| Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Done | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
+| Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Done | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
+| Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
+| Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Done | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
+| Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Done | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
+| Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Done | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
+| Not yet | [D77 · Can the finite angular saving be bounded including unseen tails?](#d77) | Next | For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two? |
+| Not yet | [D78 · Which intensity changes move the wave transition?](#d78) | Idea | For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band? |
 
 ## How scoring works
 
@@ -788,7 +797,7 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80?
 
@@ -804,32 +813,174 @@ For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading conv
 <a id="d52"></a>
 ### D52 · Where is the centre of the mean-square transition?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it?
 
 - **Why it matters:** First priority after D51. The width between two fixed variance levels stays bounded while the centre moves. The leading constant would tell a simulation which coefficient to test.
 - **First step:** Use the sharp all-visited comparison in D51 COUNTS at orders proportional to log T. Determine how averaging over the two ends changes the leading power, including cancellations from changing counts at the ends.
 - **What would kill it:** Different subsequential limits for the same pulse would rule out a single leading constant. Changing the variance level by a fixed factor cannot change the answer by TRANSITION.
+- **How it ended:** R158. The limit in the stated apparatus convention is (R+1)/(2√R λ*), with λ* about 1.259324. G21 also gives the centre to additive o(1) using the signed endpoint integral.
 - **Grows from:** [G13](PAPERS.md#g13), [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
 - **What we saw:** TRANSITION controls the width by convexity but locates the centre only between two unspecified multiples of log T.
 - **Closest published work:** G13 Appendix C is a lower estimate for the point response with successive limits. It does not determine this joint limit between sampled windows. Searched: 27 December 2026. See smearing-limit/PRIOR.md on logarithmic thresholds, growth exponents and the joint limit.
-- **Working notes:** [explorations/smearing-limit](explorations/smearing-limit)
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
 
 <a id="d54"></a>
 ### D54 · Does the typical detector fail at the mean-square critical constant?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability?
 
 - **Why it matters:** The first priority is D52, locating the variance transition. This comparison would decide whether that location predicts reliability on a single random spacetime.
 - **First step:** Compare the exponential rate supplied by the weighted point estimate with the growth needed to overcome the cost of selecting six individual points. Try to recover the contribution of whole angular patches rather than one tuple in each.
 - **What would kill it:** A uniform interval bound covering every divergent-variance sequence would exclude a gap. A single sequence with diverging variance and convergence in probability would establish one.
+- **How it ended:** R159. There is no such gap. Across the logarithmic band the standardised whole detector has a normal limit. Recovery in probability and in mean square are equivalent for every allowed schedule.
 - **Grows from:** [G13](PAPERS.md#g13), [R148](RESULTS.md#r148), [R152](RESULTS.md#r152), [R154](RESULTS.md#r154)
 - **What we saw:** LOG pays a polynomial price to keep six specified bits. TRANSITION constrains the width in variance but gives no lower bound for a typical sample in that band.
 - **Closest published work:** Kim and Yi (2009.09658) separate the probability and variance thresholds of a different stochastic equation. D51 controls only the order of the two thresholds here. Searched: 27 December 2026. See the final logarithmic-scale search in typical-smearing/PRIOR.md and the comparison in smearing-limit/PRIOR.md.
-- **Working notes:** [explorations/typical-smearing](explorations/typical-smearing)
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d58"></a>
+### D58 · Can the detector crossing be tested at a feasible density?
+
+**Not scored yet · Done**
+
+For R = 4, enclose the signed endpoint integral m and bound the finite-T error in the predicted variance-one crossing of G21. How large must T be to locate it to one e-fold of standard deviation?
+
+- **Why it matters:** First priority after G21. The asymptotic centre gives a simulation target, but no error bar at accessible densities.
+- **First step:** First enclose the step integral using the damped rest-frame bounds in PROFILE. Then compare the projected renewal sum with its limiting gamma series using explicit tails.
+- **What would kill it:** If the first certified density makes the full apparatus computationally infeasible, give that bound and identify which remainder prevents a useful test. A leading exponential alone cannot count as a successful prediction.
+- **How it ended:** PARTIAL. R160 encloses the signed mass between 5.23 and 5.46 and gives the paired law. R162 rules out simultaneous one-log-unit accuracy of the two predictions over a long finite range. R163 bounds the finite radial error.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+- **What we saw:** The limiting coefficient λ* is enclosed in an interval of width 2 × 10⁻⁹, but the factor m includes a signed count change that survives even at low frequency.
+- **Closest published work:** G13 Appendix J and its interval calculation concern point growth. They do not enclose a sampled detector prefactor. Searched: 27 December 2026. See detector-threshold/PRIOR.md and PRIOR2.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d59"></a>
+### D59 · How much does detector shape change the threshold?
+
+**Not scored yet · Done**
+
+Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre?
+
+- **Why it matters:** Second priority after G21. It distinguishes what comes from propagation from what the chosen profile imposes.
+- **First step:** Keep the exponential of minus log squared distance to a face, first on two balls. Compare the transverse width of the tilted mass with the L times square root of X scale of the central steps.
+- **What would kill it:** If the two transverse scales coincide or their order reverses, a replacement by the local fourth moment of the transverse pulse must be justified afresh.
+- **How it ended:** R161. The transition stays Gaussian in the logarithmic band for balls and the stated class of positively curved tips. The proper separation and boundary cost change.
+- **Grows from:** [G21](PAPERS.md#g21), [R158](RESULTS.md#r158)
+- **What we saw:** In LOCATION the fourth power of the transverse pulse appears because the central displacement is much narrower than a flat face.
+- **Closest published work:** Known lognormal saddle estimates control scalar integrals. G21 uses two flat faces and two unscaled transverse profiles at each end. Searched: 27 December 2026. See detector-threshold/PRIOR2.md and ROUNDED.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d61"></a>
+### D61 · How accurate is the paired comparison before the limiting regime?
+
+**Not scored yet · Done**
+
+At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit?
+
+- **Why it matters:** First priority after G21 v2. A ratio may cancel the shared geometry and be cheaper to validate than an absolute crossing. It would make the comparison useful for choosing a simulation.
+- **First step:** Condition on both null sums as in BRIDGE. Integrate the resulting bounded transverse expectation with the finite signed endpoints. Use a common denominator to bound the ratio and separately bound the discarded patterns.
+- **What would kill it:** If the ends or discarded terms dominate, isolate the first one, bound its size and stop treating the central estimate as an error bar for the detector.
+- **How it ended:** PARTIAL. R190–R192. For R = 4 the full ratio exceeds 2.03 on 1 ≤ T,L ≤ 1.01. The unit crossing is impossible for 1 ≤ T ≤ 2.5. The three small-sample comparisons were run and reproduced.
+- **Grows from:** [G21](PAPERS.md#g21), [R160](RESULTS.md#r160), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
+- **What we saw:** At separation 32L and L = 10 the radial cutoff alone removes over 72% of the ideal central density, while both weights use that same central kernel.
+- **Closest published work:** G21 v2 bounds the inversion and radial errors separately. The exact finite detector crossing and covariance remain unknown. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and BRIDGE.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d62"></a>
+### D62 · What happens at a smooth detector tip with a flat direction?
+
+**Not scored yet · Done**
+
+If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change?
+
+- **Why it matters:** Second priority after G21 v2. This would separate the general role of proper time from the restrictions needed for a curvature formula.
+- **First step:** Keep the two flat directions aligned across the tips. Rescale the quartic coordinate by T X^(−1/4) and keep propagation at L √X. Prove a relative bound for the resulting small overlap.
+- **What would kill it:** If a second saddle or a Fourier tail is comparable with the proposed overlap, the local quartic formula is insufficient.
+- **How it ended:** R193 and R194. A relative quarter turn can reverse the answer at fixed longest proper time. Joint rotations preserve the continuum signal and let a grid recover it where an individual orientation fails.
+- **Grows from:** [G21](PAPERS.md#g21), [R161](RESULTS.md#r161)
+- **What we saw:** Positive curvature makes the three spatial widths match those of propagation. Smooth strict convexity allows a broader width, so a bounded absolute error may swamp the signal.
+- **Closest published work:** G21 v2 and ROUNDED cover the nondegenerate case. Classical convex overlap asymptotics do not give the signed propagated detector. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR2.md, PRIOR3.md and ROUNDED.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d71"></a>
+### D71 · How much does turning the two pulses together help at finite density?
+
+**Not scored yet · Done**
+
+For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?
+
+- **Why it matters:** First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool.
+- **First step:** Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial.
+- **What would kill it:** If the gain is smaller than the sampling or tail uncertainty, give that limit. If total compute dominates, compare at equal cost with independent samples where those are available.
+- **How it ended:** NUMERICAL. R201. The primary 9.050% variance drop missed 10%, with a box repeat of 9.021%. Two angles captured about 98% of the observed gain of sixteen. The conditional bounded statistic passed at 52.23%.
+- **Grows from:** [G21](PAPERS.md#g21), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R194](RESULTS.md#r194)
+- **What we saw:** The limiting per-reading covariance falls as the inverse scaled angle, but that angular scale moves very slowly with density. A strict finite reduction need not be large.
+- **Closest published work:** G21 v3 proves the asymptotic grid law and a strict projection inequality. The cube simulation measures another effect. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md and AVERAGE.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d72"></a>
+### D72 · Can one bracket the actual full crossing beyond the excluded scales?
+
+**Not scored yet · Done**
+
+At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?
+
+- **Why it matters:** Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close.
+- **First step:** Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows.
+- **What would kill it:** If absolute chain majorants grow faster than the included signed sum can control, quantify the obstruction and stop using this route.
+- **How it ended:** R202. At every T ≥ 100,000 there is a full unit crossing, with explicit endpoints in X. Summing runs between visits avoids exponential loss from subtracting all changed-count contributions at once.
+- **Grows from:** [G21](PAPERS.md#g21), [R162](RESULTS.md#r162), [R163](RESULTS.md#r163), [R190](RESULTS.md#r190), [R191](RESULTS.md#r191)
+- **What we saw:** A count-aware path bound excludes every unit crossing up to T = 2.5. An antichain event supplies a finite lower bound but does not yet reach one.
+- **Closest published work:** G21 v3, Sections 12 and 13. The proof of eventual existence does not locate a finite crossing. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABSOLUTE.md and SEPARATION.md.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d73"></a>
+### D73 · How sensitive is angular averaging to a weak preferred direction?
+
+**Not scored yet · Done**
+
+If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?
+
+- **Why it matters:** This checks which symmetry assumptions are essential before adapting the same-sample construction.
+- **First step:** Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic.
+- **What would kill it:** If the variation changes the leading growth rate, repeat the comparison in the shifted band before claiming a gain.
+- **How it ended:** R203 and R204. A fixed lab quadrupole creates a bias. Signed weights or a second readout recover the target. The quadrupole alone loses the angular logarithm. Some changes detectable from the complete point pattern leave the normalised scalar threshold law unchanged.
+- **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194)
+- **What we saw:** Co-rotation preserves the target exactly in the symmetric model. A preferred direction may cause an orientation average to estimate a different quantity.
+- **Closest published work:** Group averaging and approximate symmetry are established. The signed causal inverse also has a rapidly changing variance near the threshold. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and inverse searches. Additional searches for angular averaging of causal-set waves with anisotropic density found no earlier example for this detector.
+- **Working notes:** [explorations/detector-threshold](explorations/detector-threshold)
+
+<a id="d77"></a>
+### D77 · Can the finite angular saving be bounded including unseen tails?
+
+**Not scored yet · Next**
+
+For the R = 4 quartic pair at T = 1 and L = 2, can the population gain of eight orientations be certified above or below 10%, and how much is captured by two?
+
+- **Why it matters:** First priority after G21 v4. This would turn a reproducible empirical comparison into a reliable design rule.
+- **First step:** Bound the signed difference of the dispersion and 0.1 times the second moment on the same configurations. Use the positive phase increments to isolate the extra cost of higher harmonics, keeping the mean correction.
+- **What would kill it:** If the residual tail bound exceeds the measured margin of about one percentage point, report the resulting interval and identify the event class preventing a decision.
+- **Grows from:** [G21](PAPERS.md#g21), [R194](RESULTS.md#r194), [R201](RESULTS.md#r201), [R202](RESULTS.md#r202)
+- **What we saw:** The two samplers agree on a gain near 9%, yet the bounded conditional score exceeds 52%. A sufficiently small number of high-amplitude events could change the variance verdict.
+- **Closest published work:** G21 v4 measures the full variance empirically. R202 bounds a different geometry and scale. The ultrasound coherence factor alone does not control this variance. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on finite angular tests and signed paths.
+
+<a id="d78"></a>
+### D78 · Which intensity changes move the wave transition?
+
+**Not scored yet · Idea**
+
+For ρ(1 + a g₀/√ρ) with a fixed bounded quadrupole g₀, how fast can a grow before the nominal variance or mean changes by an order-one fraction in the logarithmic band?
+
+- **Why it matters:** Second priority after G21 v4. Locate the boundary between a geometry detectable only by a richer observation and a change that matters to the scalar wave threshold itself.
+- **First step:** Test a proportional to √log L. Retain explicit constants in the two remainder exponents and compare with a direct calculation using the perturbed compensator.
+- **What would kill it:** A loss of a likelihood bound alone is no evidence of a change of law. Require a controlled response or a wider interval of stability.
+- **Grows from:** [G21](PAPERS.md#g21), [R203](RESULTS.md#r203), [R204](RESULTS.md#r204)
+- **What we saw:** With a growing more slowly than √log L the full point-pattern score can separate the laws while all scalar thresholds have vanishing power above size.
+- **Closest published work:** G21 v4 controls sublogarithmic score energy. General Poisson perturbation and affine composition estimates by themselves do not give the response scale. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR4.md on changing intensity and growing scores.
 
 ## Add a direction
 

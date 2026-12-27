@@ -34,6 +34,7 @@ flowchart TD
     G13["G13<br/>Noise on causal sets"]
     G14["G14<br/>Noisy shear"]
     G15["G15<br/>Infinite area list"]
+    G21["G21<br/>Wave detection threshold"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -68,6 +69,7 @@ flowchart TD
   G12 --> G15
   G14 --> G15
   F01 --> F02
+  G13 --> G21
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -140,6 +142,19 @@ Red outline: failed. Dashed outline: superseded.
 | [R149](RESULTS.md#r149) With the D43 smooth pulses, for every fixed positive power of density the probability of a reading in an interval of that radius tends to zero uniformly in its centre and in ℓ^(1/20) ≤ ε ≤ 1 in window units. This includes h = ℓ^0.99, where ε tends to zero and the mean tends to the correct wave. | None | [D51](DIRECTIONS.md#d51) |
 | [R152](RESULTS.md#r152) For the six-layer point response at unit smearing length, put L = ε^(−1/2). At times of order L log² L and near-rest displacements sampled independently in the stated cylinder, the exponentially damped response in units of its specified fluctuation scale tends in law to a standard Gaussian. A shorter cylinder at sufficiently large multiples of L log L also works. | None | [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54) |
 | [R154](RESULTS.md#r154) The transition in probability for these pulses has the same order as the mean-square transition. Write T = 1/h, X = ℓ²/h³ in window units. If X ≥ C log T eventually, intervals of radius 1/ℓ capture vanishing probability uniformly in the centre. If X/log T diverges, this holds for every polynomial radius. R147 gives recovery below a sufficiently small multiple of log T. | None | [D52](DIRECTIONS.md#d52), [D54](DIRECTIONS.md#d54) |
+| [R158](RESULTS.md#r158) For the two smooth pulses and six-layer sampled inverse, let T = 1/h, X = ℓ²/h³ in window units. In the logarithmic band the standard deviation is asymptotic to K exp(2√R λ* X) I₀ I₁ / (T X^(9/4)) with K positive and explicit. The variance-one centre is located to additive o(1). In D52 units its leading coefficient is (R+1)/(2√R λ*). | None | [D58](DIRECTIONS.md#d58), [D59](DIRECTIONS.md#d59) |
+| [R159](RESULTS.md#r159) In the entire logarithmic band the signed reading, centred and divided by its standard deviation, converges in law to a standard normal. At any fixed offset s from the unit crossing the limiting standard deviation is exp(2√R λ* s). For every allowed schedule recovery in probability is equivalent to mean-square recovery. | None | [D58](DIRECTIONS.md#d58) |
+| [R160](RESULTS.md#r160) Interpolate the six-layer weights between volume and count on one sample. The mean stays fixed. In the logarithmic band the centred readings scaled by the volume standard deviation converge as a curve to one Gaussian quadratic. The limiting count-to-volume standard deviation ratio lies between 5.23 and 5.46. At the volume tolerance crossing, 57.5–58.4% of samples pass only with volume in the limit. | None | [D61](DIRECTIONS.md#d61) |
+| [R161](RESULTS.md#r161) The Gaussian transition extends to the specified smooth pulses with two isolated positively curved tips. The logarithmic correction changes from four to two in the stated units. At R = 4 and X = 0.22 log T the balls recover their continuum average while the cubes escape every bounded interval on the same sample. | None | [D62](DIRECTIONS.md#d62) |
+| [R162](RESULTS.md#r162) At R = 4 the explicit asymptotic centre misses the leading curve by more than two log units of standard deviation throughout 2 ≤ T ≤ 10^1120. With ε ≤ 0.01, a direct full-hull test within one log unit of the rising unit crossing of that curve needs over 349 billion expected points. | None | [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72) |
+| [R163](RESULTS.md#r163) Conditioning on the two longitudinal null sums gives an exact finite central propagation density. At longitudinal proper separation 32L the relative radial loss at fixed tilt exceeds 72% for L = 10 and is below 1.3% for L = 500. At separation of order L log L its order is (log L)²/L² with an explicit leading coefficient. | None | [D61](DIRECTIONS.md#d61), [D72](DIRECTIONS.md#d72) |
+| [R190](RESULTS.md#r190) On the full sampled cube detector at R = 4, for all 1 ≤ T,L ≤ 1.01, count weights give over 2.03 times the standard deviation of volume weights with the same mean. | None | [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72) |
+| [R191](RESULTS.md#r191) At R = 4 and 1 ≤ T ≤ 2.5 the full count variance stays below 0.65 ε at all allowed densities. In 1 ≤ T ≤ 1.01 it is below 1.6 × 10⁻¹³ ε. There is no unit crossing here. | None | [D71](DIRECTIONS.md#d71), [D72](DIRECTIONS.md#d72) |
+| [R194](RESULTS.md#r194) Rotate both quartic windows together, preserving the target and finite mean. On one sample the uniform angular average has asymptotic variance Dₐ log(r)/r times the individual variance, r = X^(1/4). A grid of ⌈r⌉ angles matches that leading variance. The average can recover the common continuum value while a prescribed individual reading escapes every bounded interval. | None | [D71](DIRECTIONS.md#d71), [D73](DIRECTIONS.md#d73), [D77](DIRECTIONS.md#d77) |
+| [R201](RESULTS.md#r201) For aligned quartic pulses at R = 4, T = 1 and L = 2, eight common rotations reduced empirical variance by 9.050% and 9.021% in two independent sampling runs. Both missed the declared 10% benchmark. The conditional mean of the bounded dispersion fraction was 52.23% in the primary run. | None | [D77](DIRECTIONS.md#d77) |
+| [R202](RESULTS.md#r202) For the full count inverse with the R = 4 cubes, every T ≥ 100,000 admits a unique unit standard deviation crossing between 10⁻¹⁰ T⁻³ and [4 log²(80T) + 15 log T + 60]/0.015. | None | [D77](DIRECTIONS.md#d77) |
+| [R203](RESULTS.md#r203) A fixed quadrupolar gain shifts the directional target by δq with 0.054 < q/s < 0.063. Signed angular weights restore it at three times the leading uniform variance. Reweighting retained receiver values restores it at the original leading variance. The separately averaged co-rotating quadrupole variance is asymptotic to Dₐ σ²/(4a r⁵), with no angular logarithm. | None | [D78](DIRECTIONS.md#d78) |
+| [R204](RESULTS.md#r204) Change the Poisson intensity to ρ(1 + g/√ρ) in a fixed box, keeping nominal weights. In the logarithmic band with ‖g‖₂² = o(log L) and ‖g/√ρ‖∞ = o(1), nominally standardised readings keep the normal limit and first two limiting moments, even for profiles distinguishable from the full point pattern with both error probabilities vanishing. | None | [D78](DIRECTIONS.md#d78) |
 
 ## The thread running through it
 

@@ -54,8 +54,17 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N78](#n78) | A growing number of samples in a fixed smooth detector need not suppress the noise in a recursive causal-set wave. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N79](#n79) | A finite source and detector give a critical Poisson law for direct links. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N80](#n80) | A Bell experiment above half the entanglement budget needs settings that are both correlated and partly unpredictable. | ✅ Proved | 🔎 Full search | Worth a paper |
-| [N81](#n81) | One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases. | ✅ Proved | 🔎 Full search | Worth a paper |
-| [N84](#n84) | A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors. | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N81](#n81) | One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N84](#n84) | A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N87](#n87) | One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime. | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N88](#n88) | How often interval counts and exact volume give different verdicts on the same wave | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N89](#n89) | Two detector shapes can fall on opposite sides of the same smearing schedule | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N90](#n90) | A finite test for one propagation error and a warning about the asymptotic crossing | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N106](#n106) | An interval-count penalty is visible even on small samples of the full wave detector | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N107](#n107) | A quarter turn can reverse detector recovery at fixed longest proper time | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N108](#n108) | Many orientations on one sprinkling recover the same signal when a single orientation fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N113](#n113) | A directional component stays measurable after the ordinary angular mean fails | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
+| [N114](#n114) | A change visible in the points can leave wave thresholds unchanged | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Small, but we found nobody who'd done it
 
@@ -89,6 +98,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N54](#n54) | If hot gluons lose energy the way simple gravity models do, published computer simulations limit how sticky they can be, but only loosely. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N55](#n55) | A published formula for how hot one standard charged black hole is seems to have a slip, and putting it right reverses the sentence that rests on it. | 📊 Possible fault in published work | ⚠️ Not searched yet | Too small for a paper |
 | [N56](#n56) | If spacetime is made of scattered points, counting the points in every region doesn't pin down elapsed time exactly: it can still be out by a slowly growing factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N112](#n112) | A finite scale where the full cube noise must cross one | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
 
 ## Papers worth writing next
 
@@ -100,7 +110,7 @@ The strongest case comes first. None of these is ready yet.
 | **What relativity costs a classical theory of gravity** | [N04](#n04) | Four linked proofs make one point: such a theory can't sense spin unless it gives something up. | Fix the wording so it only claims what the assumptions allow, and give the earlier papers their credit up front. |
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
-| **Can a smooth detector recover a wave on one causal set?** | [N78](#n78), [N79](#n79), [N81](#n81), [N84](#n84) | The same finite apparatus distinguishes fixed weights, shrinking smearing and direct links. N81 gives recovery and N84 closes the probability gap for all fixed powers. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
+| **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 
 ## Details
@@ -927,28 +937,165 @@ The strongest case comes first. None of these is ready yet.
 <a id="n81"></a>
 ### N81 · One recursive wave law can recover the continuum or give a wildly wrong reading, even while its average is right in both cases.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
 
 - **Who could use it:** Causal-set researchers can choose a density-dependent smoothing rule with a convergence guarantee and separate a mean-square test from a typical measurement.
 - **Closest earlier work:** Sorkin (gr-qc/0703099) asks about the noise. Aslanbeigi et al. (1403.1622) give smearing. Canli studies a single application, the action and the mean inverse. G13 treats point growth at fixed weights.
 - **What we add:** One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources.
 - **What we searched:** 27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed.
-- **Paper:** Lead with the simultaneous limit and give the failure regimes separately. There is no sharp probability threshold yet.
+- **Paper:** G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements.
 - **Who might want to know:** Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach.
 - **The full record:** [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
 
 <a id="n84"></a>
 ### N84 · A typical wave reading fails beyond the same power of the spacing that separates small and large mean-square errors.
 
-✅ Proved · 🔎 Full search · Worth a paper
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
 
 - **Who could use it:** Researchers testing scalar propagation on a causal set can distinguish a harmless rare-event explanation from a failure on almost all samples. They can choose a smoothing schedule with a guarantee for a fixed smooth detector.
 - **Closest earlier work:** N81 gives the mean-square transition and one sufficient escape range. G13 treats fixed weights. Work by Canli on single-application fluctuations and earlier estimates for direct links use different observables.
 - **What we add:** A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources.
 - **What we searched:** 27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material.
-- **Paper:** Combine with N81. Include a separate proof of the short-interval law and state the remaining uncertainty over critical constants.
+- **Paper:** G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements.
 - **Who might want to know:** Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact.
 - **The full record:** [R152](RESULTS.md#r152), [R153](RESULTS.md#r153), [R154](RESULTS.md#r154)
+
+<a id="n87"></a>
+### N87 · One smooth detector has a sharp threshold with a Gaussian transition on a random spacetime.
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers can distinguish typical propagation failure from rare samples and compare smoothing schedules in a model where the mean wave stays correct throughout.
+- **Closest earlier work:** G13 identifies growth for point sources in a different order of limits. Pitchford's two-dimensional action has its own Gaussian threshold. Bai's public metadata describes response thinning and finite detectors.
+- **What we add:** A relative variance asymptotic with a signed endpoint integral, an additive o(1) crossing and a Gaussian limit for the whole sampled inverse in one joint limit. We found no earlier example in the accessible sources.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits.
+- **Paper:** One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band.
+- **Who might want to know:** Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material.
+- **The full record:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
+
+<a id="n88"></a>
+### N88 · How often interval counts and exact volume give different verdicts on the same wave
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Researchers can isolate the extra noise of intrinsic interval weights on a fixed sample. Four coupled solves give a cancellation test without fitting the absolute noise scale.
+- **Closest earlier work:** Kaneko compares weight rules numerically in a different initial-layer experiment. G13 concerns point growth. Bai's public description covers thinning and response information.
+- **What we add:** We found no earlier example of this joint Gaussian quadratic for the two sampled windows. It predicts which samples pass and sets a variance floor in this family of linear combinations.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md for the comparison and access limits.
+- **Weak point:** Computer-assisted. True volume requires the embedding. The variance floor covers mean-preserving linear combinations in this family. No finite-density accuracy claim or observation. AI review only.
+- **Paper:** Version 2, Section 9. The reference implementation is for supplied small configurations only.
+- **Who might want to know:** Relevant to Kaneko's numerical comparison. M04 already concerns G13. Hold any follow-up pending review.
+- **The full record:** [R160](RESULTS.md#r160)
+
+<a id="n89"></a>
+### N89 · Two detector shapes can fall on opposite sides of the same smearing schedule
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulation can hold the centre separation and coordinate widths fixed while testing whether the longest available proper time predicts recovery.
+- **Closest earlier work:** Flat windows in G21 v1, known random-flight limits and known curvature dependence of ordinary convex overlap.
+- **What we add:** We found no earlier example for this inverse of the positive-curvature law and relative overlap factor. It changes the leading proper time and the size of the correction.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md and ROUNDED.md.
+- **Weak point:** The pulse averages differ. This result covers the logarithmic band and positive curvature at the tips. Strict convexity alone is insufficient for the proof. AI review only.
+- **Paper:** Version 2, Section 8. The pulses have distinct continuum targets.
+- **Who might want to know:** Useful to designers of finite-source simulations. No additional contact proposed.
+- **The full record:** [R161](RESULTS.md#r161)
+
+<a id="n90"></a>
+### N90 · A finite test for one propagation error and a warning about the asymptotic crossing
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A researcher can check radial truncation without a full sprinkling and rule out misleading simulation targets before committing compute.
+- **Closest earlier work:** Random-flight conditioning, renewal limits and scalar saddle estimates are established. G21 v1 gives the limiting curve without finite error control.
+- **What we add:** We found no earlier example for this observable of a bound for the radial loss with its leading coefficient or an interval test of the inversion error. The full finite detector remains open.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR2.md for the conditional calculation and prior comparisons.
+- **Paper:** Version 2, Section 10. The resource lower bound applies only to the stated direct test.
+- **Who might want to know:** For researchers planning simulations. No outreach proposed.
+- **The full record:** [R162](RESULTS.md#r162), [R163](RESULTS.md#r163)
+
+<a id="n106"></a>
+### N106 · An interval-count penalty is visible even on small samples of the full wave detector
+
+🔢 Numerical · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Simulation authors can test the actual signed recursion at feasible point counts, reproduce a bounded comparison and exclude an interval of smearing scales for a unit crossing.
+- **Closest earlier work:** Kaneko already compared count and volume rules in a different experiment. Overlapping intervals, shared endpoints, Riesz convolutions and diamond antichains have established uses.
+- **What we add:** We found no earlier example for this inverse of a finite variance ratio bound, a certified interval with no crossing and a reproducible matched test using both sampled windows.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR3.md and the linked earlier comparisons.
+- **Paper:** Version 3, Section 12. The finite trials do not test the transition law.
+- **Who might want to know:** Useful for researchers comparing causal-set propagators. M04 concerns G13. Hold further outreach pending review.
+- **The full record:** [R190](RESULTS.md#r190), [R191](RESULTS.md#r191), [R192](RESULTS.md#r192)
+
+<a id="n107"></a>
+### N107 · A quarter turn can reverse detector recovery at fixed longest proper time
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** One can isolate the role of geometric overlap from the exponential rate by turning the receiver without moving the centres.
+- **Closest earlier work:** Known finite-type cap estimates and Gaussian beam overlaps have related angular scalings. N89 changes the longest proper time as well as the overlap.
+- **What we add:** We found no earlier example of this relative overlap calculation for the full inverse or its paired recovery and escape example. The crossover is uniform down to angles of order X^(−1/4).
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR3.md on quartic tips and rotation.
+- **Weak point:** These two relative angles generally have different continuum signals. The example concerns asymptotic schedules and finite-order tips. AI review only.
+- **Paper:** Version 3, Section 9. Turning both windows together instead motivates N108.
+- **Who might want to know:** For researchers choosing finite pulse shapes. No further outreach proposed.
+- **The full record:** [R193](RESULTS.md#r193)
+
+<a id="n108"></a>
+### N108 · Many orientations on one sprinkling recover the same signal when a single orientation fails
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** A simulation can keep the same vertices, interval counts and target, average paired orientations, and use the covariance law to choose a grid near the point of diminishing returns.
+- **Closest earlier work:** Group averaging is classical. Symmetry-related lattice estimators include correlation sums, and thin-tube angular overlaps have logarithmic costs. None of these alone fixes the covariance of the signed inverse.
+- **What we add:** We found no earlier example of this angular covariance coefficient, grid law and resulting recovery schedule for the specified two-window detector.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR3.md for the group and angular comparison and limits of the search.
+- **Weak point:** The rate is asymptotic in the logarithmic band. The experiment requires transverse symmetry and coordinates to place the windows. No useful finite-density size of the gain or observational constraint is claimed. AI review only.
+- **Paper:** Version 3, Sections 9 and 10. The co-rotation result is the main practical extension. Its finite-density performance remains open.
+- **Who might want to know:** Of possible use to researchers testing fluctuations on individual causal sets. Seek independent assessment before considering a separate follow-up to M04.
+- **The full record:** [R194](RESULTS.md#r194)
+
+<a id="n112"></a>
+### N112 · A finite scale where the full cube noise must cross one
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Separates an explicit existence statement from extrapolation of the limiting curve. Run ratios allow many insertions without accumulating a prohibitive absolute cancellation error.
+- **Closest earlier work:** D49 used alternating paths asymptotically. Polymer partition estimates already control signed runs by ratios.
+- **What we add:** We found no earlier example of this explicit sufficient T and bound in X for the complete count inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on near-null paths and signed runs.
+- **Weak point:** Wide interval. Neither the first T admitting a crossing nor the crossing at T = 100 is known. Uses the earlier ordered expansion and rate enclosure. AI review only.
+- **Paper:** Version 4, Section 15. The interval is much too wide to calibrate a simulation.
+- **Who might want to know:** For work on finite causal-set fluctuations. No separate contact planned.
+- **The full record:** [R202](RESULTS.md#r202)
+
+<a id="n113"></a>
+### N113 · A directional component stays measurable after the ordinary angular mean fails
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Recover a specified lab response without discarding directional information. A second receiver weighting uses already computed fields and avoids the leading variance penalty of scalar demodulation.
+- **Closest earlier work:** Fourier demodulation, group averages and constrained linear estimators are established. The unweighted co-rotation in R194 incurs a logarithmic cost.
+- **What we add:** We found no earlier example of this noise coefficient, removal of the logarithm and later crossing for a co-rotating quadrupole of the same inverse.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on directional response and angular localisation.
+- **Weak point:** Specific aligned quartic pulses, fixed lab gain model and logarithmic band. Scalar optimality concerns deterministic weights reproducing the harmonic on the same grid or circle. AI review only.
+- **Paper:** Version 4, Section 16. The delayed loss concerns the quadrupole itself.
+- **Who might want to know:** For researchers choosing detector responses. Include in a review of the combined paper.
+- **The full record:** [R203](RESULTS.md#r203)
+
+<a id="n114"></a>
+### N114 · A change visible in the points can leave wave thresholds unchanged
+
+✅ Proved · 🔎 Full search · In [G21](PAPERS.md#g21)
+
+- **Who could use it:** Distinguishes a change in the measurement from weak inhomogeneity of the point process. Identifies a range where the whole geometry and a scalar wave threshold have different detection power.
+- **Closest earlier work:** Poisson perturbation, affine composition bounds and tests losing power under alternatives are known. The nominal detector result alone gives no moment transfer.
+- **What we add:** We found no earlier example for the full inverse of the variance, normal and absolute mean bounds for these growing scores.
+- **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR4.md on local alternatives, composition norms and growing scores.
+- **Weak point:** This compares scalar thresholds. A fixed modulation or a change in the propagation rule is outside the argument. AI review only.
+- **Paper:** Version 4, Section 17. The statement concerns threshold tests on the standardised scalar.
+- **Who might want to know:** For researchers modelling inhomogeneous sprinklings. No separate contact planned.
+- **The full record:** [R204](RESULTS.md#r204)
 
 ## What we left out, and why
 
@@ -967,6 +1114,7 @@ Every result that still stands is either above or here.
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
+| [R201](RESULTS.md#r201) | Finite benchmark of R194. The bounded coherence statistic is established and the empirical variance ratio has no bound on unseen tails. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |
