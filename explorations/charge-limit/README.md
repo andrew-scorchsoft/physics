@@ -72,6 +72,25 @@ Nothing in that argument needs the field to fade as 1/r. Any smooth edge field h
 - The throat isn't the end: a black hole forms there, hidden as usual, and solutions carry on with it inside. Then nothing is exposed, and the rule survives in a weaker form.
 - Someone has already pointed this out.
 
+## How the prediction did
+
+**Tested 27 December 2026 by an agent that wasn't told the prediction.** NUMERICAL, one agent, one code. [Report](heavy/REPORT.md). All of this is for the field that fades fastest (n = 8), at exactly the weak gravity charge unless it says otherwise.
+
+| What we said | What happened |
+| --- | --- |
+| Above Δ = 5.45, smooth solutions end at some finite strength | **Right for Δ = 8 and 10.** They end at strengths of 7.245 and 7.169. **Not seen at Δ = 6,** which was followed to 7.73 without ending. Light particles (Δ = 2) carry on past 14 |
+| They end with an endless throat | **FALSE.** The solutions turn back on themselves, with finite curvature |
+| With enough extra charge, they don't end | **Holds as far as we looked.** At Δ = 8, 15% and 20% extra got past strengths of 10 and 11.8 |
+| At Δ = 8 the dividing line is 1.14 times the weak gravity charge | **Not settled.** The early ending is already gone by 1.02. The agent argues that solutions between about 1.02 and 1.12 end later, at higher strength than it could reach |
+
+**It differs from what the 2017 paper says in passing.** That paper shows full solutions for Δ = 2 and says "other values of n and Delta have similar conclusions". At Δ = 8 and 10 our runs don't agree.
+
+**The strongest objection.** Ending isn't the same as exposing a singularity. Without the particle, small black holes that hover above the edge are known to exist at strengths above 6.99 ([1412.1830](https://arxiv.org/abs/1412.1830)). So at 7.245 an ordinary black hole could form and hide everything, and the rule would survive after all. The agent thinks that's the likely outcome, but it couldn't build such a solution. **Until that's settled, we can't say the weak gravity charge isn't enough.** We can only say that it doesn't guarantee a smooth ending.
+
+**One loose end is half tied.** This second code also runs past the published maximum strengths for two fields, as the first did. So the published table may be a little low, though we haven't shown that.
+
+**Next:** repeat the Δ = 8 ending with the other code, without telling that agent the answer, and try to build the hovering black hole with the particle around it.
+
 ## What each outcome would mean
 
 - **The match fails for 1/r fields.** The agreement isn't a general law, and it's weaker evidence for the weak gravity conjecture than people say. That wouldn't show the conjecture is false.
