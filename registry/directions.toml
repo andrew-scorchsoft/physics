@@ -733,7 +733,7 @@ verdict = "A specialist advance for the point-source model. No exact signed rate
 [[direction]]
 id = "D41"
 title = "Does the signed point response have a deterministic limiting log rate?"
-status = "idea"
+status = "active"
 question = "Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?"
 why = "A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth."
 first = "Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel."

@@ -50,7 +50,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
-| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Idea | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Active | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 
 ## How scoring works
 
@@ -674,7 +674,7 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?
 
