@@ -46,7 +46,7 @@ Our Theorem 1 supports that argument and puts a size on the glow. It adds one re
 | Tilloy and Diósi's Newtonian model, and other slow-mass models | **No** | The average pull isn't relativistic |
 | Gravity that follows an average of the quantum state | **No** | Not linear in the quantum state |
 | Collapse models with no pull | **No** | F = 0, so there's no floor |
-| Vaidhyanathan and Milburn, [2512.19346](https://arxiv.org/abs/2512.19346) | **Being checked separately** | |
+| Vaidhyanathan and Milburn, [2512.19346](https://arxiv.org/abs/2512.19346) | **Too open to say.** Section XIV is an outline, with no average pull written down | If the clock smears the average pull, the pull has a frame and the glow is finite, as we would expect. If not, it is infinite. [Working](VAIDHYANATHAN-MILBURN.md), not refereed |
 | Models that subtract the vacuum's glow ([Piccione 2610.10980](https://arxiv.org/abs/2610.10980), [Gundhi, Diósi and Carlesso 2507.06954](https://arxiv.org/abs/2507.06954); opened earlier, not again) | **No** | They give up positivity on ordinary states, or drop the term |
 | Pearle's model without time-ordering | **No** | It isn't causal in our sense |
 
