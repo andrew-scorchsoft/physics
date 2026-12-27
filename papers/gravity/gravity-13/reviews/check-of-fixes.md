@@ -287,3 +287,7 @@ It should also say that nothing in Kaneko's results is wrong. A shorter version,
 - The runs at ε = 0.03, n_k = 3000 and at ε = 0.01, which hadn't finished.
 - The full text of Agnese and of the two Boguñá–Krioukov papers, and any version of Dalang and Mueller.
 - Whether someone else already has these results. I ran no new search, including for Proposition B3.
+
+## Added by the author after this check
+
+All the changes asked for in section 6 were made. Then three simulations finished, so one bullet was added to Section 5, "Single elements rise in our own runs too, but not at the weakest noise". Its numbers come from `a.out`, `d0.out`, `e0.out` and `e1.out` in `explorations/named-problems/final-checks/kaneko-definitions`. Section 5's title was shortened too. No referee has read that bullet.
