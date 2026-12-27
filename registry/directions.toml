@@ -1568,7 +1568,7 @@ verdict = "Park the full finite-time Maxwell question. The leading-soft calculat
 [[direction]]
 id = "D100"
 title = "How large must a coherent vacuum and pair detector be?"
-status = "idea"
+status = "active"
 question = "For a fixed smooth two-particle packet in a massive free scalar field, what physical radius is necessary and sufficient for deterministic coherent transfer of the vacuum and pair qubit to a probe at trace error ε, with bounded mean energy per device?"
 why = "The simultaneous test needs errors of order t² for amplitude t. A growing detector radius can make the guaranteed density very small."
 first = "Fix a packet, an energy budget and a causal control window scaling with the radius. Compare a complementary-region false-click bound with a smooth probe construction. Test transfer on an entangled input and require bounds uniform as a short-distance cutoff is removed."
@@ -1582,7 +1582,7 @@ searched = "27 December 2026. See d93/FINAL-SEARCH.md on localised states, detec
 [[direction]]
 id = "D101"
 title = "How far can access to gravitational radiation reduce the number of angular modes needed?"
-status = "idea"
+status = "active"
 question = "If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows?"
 why = "This distinguishes genuine recovery of a phase from keeping a tiny, unusually coherent subset of events."
 first = "In the matched cloud model trace the inaccessible modes. Let each measurement outcome on the accessible modes choose a different rank-r comparison and phase. Optimise the weighted sum with all outcomes counted, then restrict the aperture and duration."
