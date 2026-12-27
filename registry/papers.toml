@@ -299,6 +299,36 @@ checks = "Two referees read the finished paper cold, half each. They found no er
 leaves_open = "Whether any quiet rule can handle a mass that changes from place to place, as a Higgs field needs. Whether noise breaks up every bound state on one fixed random spacetime (D31). Whether a quantum sum over many of them cancels the growth. Whether typical values must grow, and whether the weak-noise rate is exact when the weights use counts."
 
 [[paper]]
+id = "G14"
+title = "What noise hides about a horizon"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-14"
+pdf = "noisy-shear-and-horizon-area.pdf"
+summary = "Real oscillations and Laplace probes have different precision limits for recovering horizon entropy. In one fixed theory satisfying extra conditions, a single precise reading can identify the area from a known finite list."
+verdict = "Matching error orders in a class of charged models. Each hard pair shares an analytic action, which can change with the noise. Finiteness in a fixed action needs a radial inequality and analyticity through the field range. No specialist review."
+builds_on = ["G05", "G12"]
+ai = "OpenAI Codex with parallel research and review agents"
+checks = "An independent derivation recovered both noise orders. Separate readers checked the response estimates, analytic approximation, fixed-law argument and several-field extension. Symbolic algebra, exact input tests and two wave methods check components of the calculation."
+leaves_open = "Can scalar stability alone replace the pointwise radial inequality for a fixed theory? What accuracy survives a fixed total observation time with errors in raw work?"
+
+[[paper]]
+id = "G15"
+title = "Infinitely many horizon areas"
+date = "2026-12-27"
+line = "gravity"
+status = "current"
+folder = "papers/gravity/gravity-15"
+pdf = "infinitely-many-horizon-areas.pdf"
+summary = "Can stability against spatially uniform scalar disturbances force a finite list of horizon areas? One analytic theory admits infinitely many at the same mass, charge and chemical potential, even with a positive local energy Hessian."
+verdict = "A proposed counterexample to D35. The scalar potential runs to arbitrarily negative values. Finite-wavelength stability remains open. The earlier finiteness theorem uses an extra inequality. No specialist review."
+builds_on = ["G05", "G12", "G14"]
+ai = "OpenAI Codex with parallel derivation, literature and review agents"
+checks = "Separate readers derived the scalar form, checked the large-slope limit, analytic matching, static response, energy Hessian and shear conclusion. SymPy checks local identities and signs. Existence rests on the written argument."
+leaves_open = "Would stability at every spatial momentum or a lower bound on the potential restore finiteness?"
+
+[[paper]]
 id = "F01"
 title = "The price of a conspiracy"
 date = "2026-12-26"

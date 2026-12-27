@@ -1,0 +1,187 @@
+\newpage
+\section{Which horizons enter the lower bounds?}\label{seeds}
+The lower bounds require pairs with different areas in a \emph{single} action at each noise level. We use the construction and strict reference margins of G12~\cite[Sections 3--4]{g12}. We specify the tests here because the examples must continue to pass them as the displacement moves towards the horizon.
+
+\subsection{Strict tests in Theorem 1}
+On each occupied axis put $u=-C_b$, $\ell=q_b/q$, $e=b\phi_b$ and
+\[
+ P=e^2 C/2+2bu+2C,\qquad
+ \mathcal M=(bvS)_b-b^2vS-P_b,\qquad S=\phi_b^2 .
+\]
+Require $S,u>0$, inequality~\eqref{first} and
+\[
+ D_*=\mathcal M-\frac{b^2(u_b+\ell u)^2}{u}
+       -\frac{b S^2}{4C}\big[(1+S/4)v+bC\big]^2>0 .
+\]
+For the inactive scalar use the second field derivatives along its direction, evaluated on the occupied axis. Dividing its fluctuation by $b$ gives wave potential $vW_\perp+k^2 f$ at spatial momentum $k$, with the test
+\[
+ W_\perp=\frac{2v}{b^2}-\frac{v_b}{b}
+       +\frac{U_{\perp\perp}}{qb^2}
+       +\frac{b^2 C_b}{2}\frac{Z_{\perp\perp}}{Z}>0 .
+\]
+The local thermodynamic tests are
+\[
+ \frac{(e^2)_b}{b}>0,\qquad \mathcal M>\frac g2(e^2)_b,\qquad
+ Q\mu+h u(h)-g e^2(h)/2-(Q\mu)^2/C_0>0 .
+\]
+Use the closed interval with removable limits. The growing-mode interpretation assumes G12's linearised equations, gauge domain, regular ingoing condition and source-free data, including its longitudinal Robin condition and no finite cubic boundary deformation. These sufficient tests give no global phase comparison.
+
+\subsection{One action for two profiles}
+Fix G12's analytic replacement of branch I as profile 1, with $h_1=1$. On both axes keep $q=(1-b^2/1000)^{-1}$, $\phi(0)=0$ and $\phi_b=\sqrt{0.008q}$. Recover $C=(\ell v-v_b)/b^2$. On axis $j$, monotonicity defines analytic functions of the field from analytic radial speeds by
+\[
+ Z_j=\frac{Q^2}{qu_j},\qquad
+ U_j=2q(bv_{j,b}-3v_j)-\frac{Q^2b^4}{2 Z_j}.
+\]
+Take $Z=Z_1(\phi_1)Z_2(\phi_2)$ and $U=U_1(\phi_1)+U_2(\phi_2)+6+500000\phi_1^2\phi_2^2$. Thus $U_{\perp\perp}=-2+10^6\phi^2$ and $Z_{\perp\perp}/Z=Z_{\rm other}''(0)$, with the double prime here a field derivative. Both axes retain the vacuum coefficients of branch I. In particular the spectator test on the reference stays unchanged. G12's background identities give both solutions with $A_t=(C-g)/Q$.
+
+\newpage
+\section{Comparing two responses at every frequency}\label{comparewaves}
+Write $V_j=b_j''/b_j=v_jv_{j,b}/b_j$ and $W=V_2-V_1$. For now take profile 1 fixed and let profile 2 tend to it locally in potential, with $V_j,V'_j,V''_j$ bounded by a common decaying exponential. We use the Jost solution of G12~\cite[Section 5]{g12}, denoting its amplitude here by $D_j$,
+\[
+ J_j=e^{i\omega z}D_j,\qquad
+ D_j(z)=1+\int_z^\infty
+ \frac{e^{2i\omega(t-z)}-1}{2i\omega}V_j(t)D_j(t)\,\D t .
+\]
+For $\omega\ne0$, $w_j=F_j'/(\omega^2 b_j)=J_j/J_j(0)$ solves $-w_j''+V_j w_j=\omega^2 w_j$ with $w_j(0)=1$ and $\mathcal B_j=\omega^2w_j'(0)$. This follows by differentiating $F_j=b_j'w_j-b_jw_j'$ and using the boundary expansion. The derivative of $w_1 w_2'-w_1'w_2$ is $Ww_1w_2$. The Wronskian vanishes at infinity by the common ingoing phase and decay of $D_j'$. Hence, without conjugation,
+\begin{equation}\label{twowaves}
+ \mathcal B_2-\mathcal B_1
+ =-\frac{\omega^2}{J_1(0,\omega)J_2(0,\omega)}
+  \int_0^\infty e^{2i\omega z}D_1D_2 W\,\D z .
+\end{equation}
+
+\subsection{Control at the origin}
+For $\im\omega\ge0$ the kernel is bounded by $t-z$. Ordered integration gives $|D_j|\le\exp\int_z^\infty(t-z)|V_j(t)|\,\D t$. The bound $(t-z)e^{2\sigma(t-z)}$ for $\im\omega\ge-\sigma$ with small $\sigma>0$ gives locally uniform convergence of $J_2(0,\cdot)$ to $J_1(0,\cdot)$ across the real axis by dominated convergence of the series.
+
+At zero $J_j(z,0)=b_j(z)/h_j$. The real-frequency flux Wronskian of $\overline{J_j},J_j$ equals $2i\omega$. Since $J_j'(0,0)=1/h_j$ and $\overline{J_j(z,\omega)}=J_j(z,-\omega)$ for real $\omega$, its linear term gives $\partial_\omega J_j(0,0)=-ih_j$. Flux excludes other real zeros. In the open upper half-plane a Dirichlet zero would give a decaying eigenfunction with $\omega^2\ge0$ by the form $\int|J_j'-(b_j'/b_j)J_j|^2\,\D z$, impossible there. Cauchy's formula permits division of $J_j(0,\omega)$ by $\omega$ through zero with locally uniform convergence.
+
+\subsection{Control at infinity}
+The kernel is also bounded by $1/|\omega|$ in the closed upper half-plane. Thus $D_j=1+O(|\omega|^{-1})$ uniformly at large frequency. Combining the two regions gives, for sufficiently close profiles,
+\begin{equation}\label{denoms}
+ \frac{|\omega|^2}{|J_1(0,\omega)J_2(0,\omega)|}
+ \lesssim 1+|\omega|^2,\qquad \im\omega\ge0 ,
+\end{equation}
+with the limiting quotient at zero. Here and below $\lesssim$ absorbs constants independent of the frequency and the small perturbation.
+
+\newpage
+\section{Keeping analyticity and controlling high frequencies}\label{transfer}
+Suppose $W(0)=W'(0)=0$. The two factors of frequency in~\eqref{denoms} would make a direct absolute estimate useless at large $|\omega|$. Differentiate the integral for $D_j$ to obtain
+\[
+ D_j'(z)=-\int_z^\infty e^{2i\omega(t-z)}V_j(t)D_j(t)\,\D t .
+\]
+This first bounds $D_j'$ uniformly. Integrating once by parts bounds $|\omega D_j'|$ because $V_jD_j$ is bounded and $(V_jD_j)'$ has bounded integral in absolute value. Hence $D_j''=V_jD_j-2i\omega D_j'$ is bounded too.
+
+Set $G=D_1D_2 W$. Both $G$ and $G'$ vanish at zero and tend to zero at infinity. Integrating twice by parts in~\eqref{twowaves} bounds its integral by $\|G''\|_1/(4|\omega|^2)$. Using the direct bound at $|\omega|\le1$ yields
+\begin{equation}\label{wavebound}
+ \sup_{\im\omega\ge0}|\mathcal B_2-\mathcal B_1|
+ \lesssim \|W\|_{W^{2,1}}:=\sum_{r=0}^2\|\partial_z^r W\|_1 .
+\end{equation}
+This estimate uses the convergence and envelope assumptions of Section~\ref{comparewaves}.
+
+\subsection{Changing a smooth example into an analytic one}
+Each construction below first changes the speed smoothly away from the boundary. At a fixed displacement, write its reciprocal as in G12,
+\[
+ \frac1{v(b)}=\frac1{g h^2(h-b)}+T_7(b)+b^8 R(b),
+\]
+where $T_7$ is the Taylor polynomial of the regular part at zero. Approximate smooth $R$ in $C^6[0,h]$ by polynomials, integrating approximants of its sixth derivative. An error $\xi$ changes $v$ to $v/(1+b^8\xi v)$. The new speed is analytic through the horizon, with unchanged zero and slope. The change in $C$ is $O(\|\xi\|_{C^6}b^5)$ with differentiated bounds. Thus $C_0,Q,g$, the vacuum terms and $Z_j''(0)$ stay fixed. All strict tests persist by continuity, including the removable limits.
+
+In the optical coordinate, $V,V',V''$ converge locally by the speed equation and the matched Taylor coefficients. The ratio $v/(h-b)$ stays uniformly positive in a fixed horizon neighbourhood. Entry into that neighbourhood takes bounded optical time at fixed displacement, giving a common exponential tail for $h-b$. Applying $v\partial_b$ up to twice to $vv_b/b$ gives the same envelope. Dominated convergence yields $W^{2,1}$ convergence. Apply~\eqref{wavebound} with the smooth displaced profile as the fixed one. Matching the boundary coefficients removes both boundary terms. The additional response error can be arbitrarily small, without a degree bound uniform in the displacement.
+
+\newpage
+\section{A small change across a long optical interval}\label{broad}
+The \repo{explorations/noisy-shear/LOWER.md}{broad displacement argument} spreads the area change over a length $L$. For the reference, integrating $1/v_1$ after removing its horizon pole and inverting shows that $1-b_1$ is analytic in $e^{-gz}$ near the horizon, with positive linear coefficient. Thus $b_1'\asymp e^{-gz}$ and every fixed positive derivative order is $O(e^{-gz})$ there. Extend $v_1$ analytically just beyond one.
+
+Choose a smooth nondecreasing step $\theta$ from zero to one on $[1,2]$, constant outside. Let $L$ tend to infinity and put
+\[
+ \theta_L(z)=\theta(z/L),\quad a=e^{-12gL},\quad h_2=1+a,\quad
+ \tau(0)=0,\quad \tau'=1+(h_2^2-1)\theta_L,\quad
+ b_2=b_1(\tau)+a\theta_L .
+\]
+This increasing profile agrees with the reference up to $L$. Beyond $2L$, $v_2(b)=h_2^2 v_1(b-a)$ exactly. The rescaling gives the required slope $-g h_2^2$ and keeps $C(h_2)=g$.
+
+\subsection{The cost in radial derivatives}
+On the transition set $r=b_1(\tau)$. Then
+\[
+ b_2'-v_1(b_2)=(\tau'-1)v_1(r)+a\theta_L'+v_1(r)-v_1(r+a\theta_L).
+\]
+This and its first three optical derivatives are $O(a)$. Since $\tau\le2L+O(aL)$ there, $b_2'\gtrsim e^{-2gL}$ and $b_2^{(k)}/b_2'$ stays bounded for $2\le k\le4$. Applying $(b_2')^{-1}\partial_z$ up to three times costs at most a factor of order $e^{6gL}$. The exact tail costs $O(a)$, hence $\|v_2-v_1\|_{C^3[0,h_2]}\lesssim a e^{6gL}=o(1)$. This gives $C^2$ control of $C$ away from the unchanged boundary. All strict tests survive on the moving interval and $q(h_2)<1.002$.
+
+\subsection{The gain in optical derivatives}
+Use $b_2''=b_1''(\tau)\tau'^2+b_1'(\tau)\tau''+a\theta_L''$. For $z\ge L$ both denominators exceed $1/2$. In $W$ the term $a\theta_L''/b_2$ has $W^{2,1}$ norm $O(a/L)$ by scaling. All remaining differences through two derivatives are $O(a(1+z)e^{-gz})$ by $0\le\tau-z\lesssim az$ and the reference bounds. Their integral is $o(a/L)$. The common exponential envelope holds since $a\le e^{-6gz}$ on the transition.
+
+Apply~\eqref{wavebound} and approximate analytically within $a/L$ in response. For some fixed $K$ choose $L$ continuously by
+\[
+ \sup_{\im\omega\ge0}|\mathcal B_2-\mathcal B_1|\le K e^{-12gL}/L=2\delta .
+\]
+Then $L\sim\log(1/\delta)/(12g)$ and $H_1-H_2\sim2a\asymp\delta\log(1/\delta)$.
+
+\newpage
+\section{Signed displacements for imaginary frequencies}\label{signed}
+A Laplace probe weights successive depths by powers of a real number in $[0,1]$. The \repo{explorations/noisy-shear/IMAGINARY.md}{signed construction} exploits cancellation on that interval. We must pay for both the large coefficients and the conversion to radial derivatives. Reset the scales to
+\[
+ n=\lfloor\log(1/\delta)/24\rfloor,\quad d=1/g,\quad L=4dn,\quad L_+=5dn,
+ \qquad \Delta=c\delta n^2,\quad E=\Delta e^{2n},
+\]
+with $0<c\le1$ to be chosen. For the Chebyshev polynomial $T_n$ put
+\[
+ P_n(x)=\frac{1-T_n(2x-1)}{2n^2(1-x)}
+       =\sum_{r=0}^{n-1}p_r x^r .
+\]
+Since $T_n'(1)=n^2$, $P_n(1)=1$, while $|(1-x)P_n(x)|\le n^{-2}$ throughout $[0,1]$. The coefficient sum in absolute value of $T_n(2x-1)$ is at most $7^n$ by the recurrence with multipliers $4x-2,-1$ and initial norms $1,3$. Division by $1-x$ takes partial sums, so $\sum|p_r|\le(1+7^n)/(2n)\le e^{2n}$.
+
+Choose a nonnegative smooth $\varrho$ compactly supported in $(0,d)$ of integral one. Put
+\[
+ j(0)=0,\qquad j'(z)=\Delta\sum_{r=0}^{n-1}p_r\varrho(z-L-rd).
+\]
+Then $j=0$ through $L$ and $j=\Delta$ from $L_+$ onwards. Also $\|j\|_\infty\le E$ and $\|j^{(k)}\|_\infty+\|j^{(k)}\|_1\lesssim_k E$ for fixed $k\ge1$.
+
+\subsection{Correcting the horizon slope}
+Take $h_2=1+\Delta$, $b_2=b_1+j+s$. For $t=z-L_+\ge0$ define
+\[
+ s(L_++t)=\chi(t)[b_1(L_++h_2^2t)-b_1(L_++t)],\qquad
+ |s^{(k)}(L_++t)|\lesssim_k\Delta(1+t)e^{-5n-gt}.
+\]
+Here $s=0$ earlier and $\chi$ steps smoothly from zero to one on $[0,1]$. The estimate follows by varying $h_2^2$ from one. Beyond $L_++1$, $v_2(b)=h_2^2 v_1(b-\Delta)$ exactly.
+
+On $[L,L_++1]$, $E e^{5n}\to0$ gives $b_2'\asymp b_1'\gtrsim e^{-5n}$ and bounded derivative ratios as in Section~\ref{broad}. The residual $b_2'-v_1(b_2)$ through three optical derivatives is $O(E)$. Thus $b_2$ increases and
+\[
+ \|v_2-v_1\|_{C^3[0,h_2]}\lesssim E e^{15n}+\Delta\lesssim n^2e^{-7n}.
+\]
+Again the boundary data, horizon slope condition, strict tests and cap hold.
+
+\newpage
+\section{What the Laplace probes can see}\label{laplace}
+The signed polynomial controls one term of the scattering integral. Its coefficients grow so quickly that a linearised calculation alone could miss a larger response. We estimate the rest in the exact identity~\eqref{twowaves}.
+
+\subsection{The nonlinear error}
+The potential difference vanishes through $L$. Beyond it write
+\[
+ W=j''+R,\qquad R=(b_2^{-1}-1)j''+\frac{s''}{b_2}
+             -\frac{b_1''(j+s)}{b_1 b_2}.
+\]
+Both denominators are bounded away from zero and $|1-b_2|\lesssim e^{-4n}+E$. By the derivative estimates and $\int_L^\infty |b_1''|\,\D z\lesssim e^{-4n}$,
+\[
+ \|R\|_1\lesssim E e^{-4n}+E^2,\qquad \|W\|_1\lesssim E.
+\]
+The common exponential bound $|V_j|\lesssim e^{-gz}$ also holds through two derivatives, since $E\ll e^{-5n}$ on the transition and the later tail is exact. At $\omega=i\kappa$ the ordered series gives $|D_j-1|\lesssim e^{-gz}$ for $z\ge L$. Thus replacing $D_1D_2 W$ by $j''$ in~\eqref{twowaves} costs at most a constant times
+\[
+ (1+\kappa^2)e^{-2\kappa L}(E e^{-4n}+E^2)
+ \lesssim\Delta e^{-2n}+\Delta^2 e^{4n}=o(\delta)
+\]
+in response, uniformly for $\kappa>0$, by~\eqref{denoms}.
+
+\subsection{The surviving term}
+Integrating once by parts gives
+\[
+ \int_L^\infty e^{-2\kappa z}j''(z)\,\D z
+ =2\kappa\Delta e^{-2\kappa L}P_n(e^{-2\kappa d})
+       \int_0^d e^{-2\kappa t}\varrho(t)\,\D t .
+\]
+Use $(1-e^{-u})^{-1}\le1+1/u$ for $u>0$. The polynomial estimate and~\eqref{denoms} bound the contribution by
+\[
+ K\frac{\Delta}{n^2}(1+\kappa^2)e^{-2\kappa L}(2\kappa+1/d)
+ \le K' c\delta .
+\]
+Choose $c$ so this is at most $\delta/2$. For small noise the smooth pair then differs by at most $\delta$ on the entire ray. Section~\ref{transfer} permits another $\delta$ of error in passing to the analytic action. The area gap stays $1-(1+\Delta)^{-2}\ge\Delta\asymp\delta\log^2(1/\delta)$.
+
+\paragraph{Conclusion of Theorem 1.}
+For each pair the pointwise midpoint of the two response curves lies within $\delta$ of either curve, even for complex values in Section~\ref{broad}. The known action and thermodynamic inputs coincide. An adaptive strategy therefore receives identical replies at every step and incurs at least half the area gap on one state. Together with Sections~\ref{design}--\ref{interpolation} this proves both orders. The signed cancellation only controls the positive imaginary ray.
