@@ -63,6 +63,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N74](#n74) | The displaced B, C and D orbits share an explicit finite correction up to exponentially small errors in rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N82](#n82) | Bounded scalar force and bounded electric coupling still permit infinitely many horizon areas. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
 | [N83](#n83) | The limiting couplings constrain the only possible area on an escaping ray. | 🔗 Conditional | 🔎 Full search | In [G19](PAPERS.md#g19) |
+| [N86](#n86) | An infinite charged area list survives even when three derivatives of the couplings vanish at infinity. | 🔗 Conditional | 🔎 Full search | In [G20](PAPERS.md#g20) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1114,6 +1115,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** The endpoint restriction is conditional on the G17 neutral limit. The proof does not treat a finite stationary endpoint.
 - **The full record:** [R151](RESULTS.md#r151)
 - **Working notes:** [papers/gravity/gravity-19](papers/gravity/gravity-19)
+
+<a id="n86"></a>
+### N86 · An infinite charged area list survives even when three derivatives of the couplings vanish at infinity.
+
+🔗 Conditional · 🔎 Full search · In [G20](PAPERS.md#g20)
+
+- **Who could use it:** Researchers testing gravity inverse problems can exclude divergent second derivatives in the linearised equations as a necessary source of the ambiguity.
+- **Closest earlier work:** G19 loses second-derivative control. Cadoni and Pani (1102.3820, Section 5) consider quadratic couplings outside the global bounds. Mohsenvand (2612.01537v2, Section XXIII) has a neutral two-field family with radial instability.
+- **What we add:** We found no earlier single-action example prescribing such a list with a potential floor, bounded positive gauge coefficient and reciprocal, decay through third order, the local tests and the stated mode exclusion.
+- **What we searched:** 27 December 2026. Web and full-text arXiv searches, recent papers, references, indexed GitHub and Zenodo. Repeated for derivative decay through third order, bounded fourth derivatives and all-orders conditions. See G20.
+- **Weak point:** Depends on the earlier analytic matching and physical mode hypotheses. The scalar range and the fourth derivative of the Maxwell coefficient are unbounded. No uniform gap, nonlinear stability, direct observational prediction or outside specialist review.
+- **Paper:** A mathematical construction relying on earlier research drafts. The theory may depend on the prescribed sequence.
+- **The full record:** [R157](RESULTS.md#r157)
+- **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
 
 ## What we left out, and why
 

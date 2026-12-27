@@ -30,3 +30,5 @@ The script runs the inherited local checks and tests exact algebra. It cannot ce
 ## Open question
 
 Can the same phenomenon occur with globally bounded second derivatives of the potential and Maxwell coefficient? [Section 16](context.tex) shows where the present example violates the extra restriction.
+
+**Follow-up.** [Gravity 20](../gravity-20/) gives a conditional negative answer to D53. The first three derivatives of the couplings can tend to zero at both ends of the real field line.
