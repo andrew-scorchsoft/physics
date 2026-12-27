@@ -3,6 +3,8 @@
 
 [[domino]]
 id = "K01"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "One formula for how graviton noise blurs any quantum object"
 work = "Random gravitational waves should slowly blur a quantum object that is in two places at once. For noise with bell-curve statistics the blur is one integral: the strength of the waves at each frequency and direction, times how differently the two histories stir them. Write it once for any conserved energy and momentum, any wave state and any timing, then read off the special cases."
 chance = 5
@@ -147,6 +149,8 @@ helps = [
 
 [[domino]]
 id = "K10"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "Exact numbers for closed two-dimensional universes with an observer"
 work = "Two-dimensional gravity can be rewritten as a problem about large random grids of numbers, which makes every handle and wormhole computable at once. Put the exact grid statistics into the published formulas for an observer in a closed universe. Follow what the observer sees near the final crunch, and count the states they can reach."
 chance = 2
@@ -201,6 +205,8 @@ helps = [
 
 [[domino]]
 id = "K14"
+standing = "active"
+standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
 title = "Does gravity's infinite symmetry survive one loop with both graviton spins?"
 work = "At the simplest level gravitons obey an infinite set of symmetries, but most results use gravitons of one handedness and leave out quantum loops. Take known one-loop graviton amplitudes with both kinds of graviton. Bring gravitons close together or to low energy in different orders, and check whether the symmetry's product rules still agree with each other."
 chance = 2

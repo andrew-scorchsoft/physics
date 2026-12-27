@@ -212,7 +212,7 @@
 - **In the authors' words:** "The fate of this infinite-dimensional algebra at loop-level remains an open question" ... "only the leading soft theorem in QED and gravity is all-loop exact while" [2403.13053](https://arxiv.org/abs/2403.13053) (2024), Introduction.
 - **What would settle it:** The commutators of the corrected low-energy operators at one loop in gravity, showing a closed algebra or its failure.
 - **Is it still open?** 2310.16687 finds that a wedge algebra survives at one loop, and 2111.10392 (older) shows no correction in self-dual gravity. Full one-loop gravity with its logarithms was not found settled. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14)
+- **Dominoes that would move it:** [Does gravity's infinite symmetry survive one loop with both graviton spins?](../DOMINOES.md#k14) (we're on it)
 - **Also named in:** [1405.1410](https://arxiv.org/abs/1405.1410)
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 2.5, clear finish line 4, do physicists want it? 3.5, how sure are we that it's open? 3.5, suits ai agents 4, worth it even if we fall short 3.5. First calculation: commutators of the known one-loop corrected soft operators, checking whether they close.
 - **Later papers opened:** [2310.16687](https://arxiv.org/abs/2310.16687), [2111.10392](https://arxiv.org/abs/2111.10392), [2601.05951](https://arxiv.org/abs/2601.05951), [2311.01364](https://arxiv.org/abs/2311.01364), [2603.26459](https://arxiv.org/abs/2603.26459)
@@ -266,7 +266,7 @@
 - **In the authors' words:** "whether this accumulation of divergences can be resolved by non-perturbative corrections remains to be seen" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Discussion.
 - **What would settle it:** Computing the observer's two-point function to all orders, or exactly from the dual matrix model, close to the crunch.
 - **Is it still open?** Searched JT closed universes, crunches and matrix models. 2505.20390 and 2611.03789 study non-perturbative or exact closed-universe states, but no all-orders two-point function near the crunch was found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10)
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (we're on it)
 - **Scores:** step towards unification 2.5, chance of real progress by ai agents 4, clear finish line 4.5, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 2.5. First calculation: evaluate the exact matrix-model two-point function at late times near the crunch. One toy model.
 - **Later papers opened:** [2505.20390](https://arxiv.org/abs/2505.20390), [2611.03789](https://arxiv.org/abs/2611.03789)
 
@@ -381,7 +381,7 @@
 - **In the authors' words:** "determine the precise dimension of the Hilbert space" [2501.02632](https://arxiv.org/abs/2501.02632) (2025), Observers in de-Sitter space.
 - **What would settle it:** An exact calculation of the rank of the matrix of state overlaps with the observer included.
 - **Is it still open?** The source 2501.02632 estimates order exp(2 S0) for de Sitter JT gravity and leaves the exact size open. 2511.09624 recovers the area law for de Sitter by counting. No exact rank found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10)
+- **Dominoes that would move it:** [Exact numbers for closed two-dimensional universes with an observer](../DOMINOES.md#k10) (we're on it)
 - **Scores:** step towards unification 3, chance of real progress by ai agents 2.5, clear finish line 4.5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3. Says how finite an expanding universe is, in one toy model. The exact rank needs a non-perturbative definition first.
 - **Later papers opened:** [2501.02632](https://arxiv.org/abs/2501.02632), [2511.09624](https://arxiv.org/abs/2511.09624)
 
