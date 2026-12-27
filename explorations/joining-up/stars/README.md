@@ -1,106 +1,107 @@
 # What one star can prove about dense matter, with no assumed model
 
-27 December 2026. AI-made. No specialist has checked it, and no second agent has refereed it yet.
+27 December 2026, corrected the same day. AI-made. Two other AI agents refereed the limit, and a third rechecked the data. No specialist has.
 
 ## The answer
 
-**A new rung on the ladder.** If pressure never passes a third of energy density inside a star (physicists say its "trace anomaly" is never negative), and sound never beats light, then a stable star has `GM/(Rc²)` of at most **0.3126**. So a slowly spinning star above that would prove a negative trace anomaly, with no model of the matter assumed.
+**One star could prove that pressure beats a third of energy density inside it.** Hermann Bondi had the idea first, in 1964. If density never rises outwards and is always at least three times the pressure, he showed that `GM/(Rc²)` stays below 0.319 ([paper](https://doi.org/10.1098/rspa.1964.0234)). We've read only his abstract. A more compact star must break one of those conditions.
 
-**Today's stars are nowhere near it.** They don't need a negative trace anomaly at all. The best fit that forbids one is as good as the best fit that allows one, to within 0.2 in chi-squared, for each set of radii we tried.
+**We tighten his number by 2% to 3%.** If sound can't beat light either, and the star is stable, the limit is **0.312583**. Physicists call the sign of `eps - 3p` the sign of the "trace anomaly", and argue about whether it can go negative.
 
-**The speed of sound is different.** One set of radii does push against the 1/3 limit, by about 8 in chi-squared. Other teams' radii for the same pulsars don't. So the answer now turns on how X-ray pulses are modelled, more than on which model of dense matter you pick.
+**One pulsar may already be close.** PSR J1614-2230's first X-ray radius puts 14% of its probability past 0.3126. That proves nothing yet: the source is faint and only one team has measured it.
 
-Has this met the project's bar? No. It's a useful step in a narrow field.
+**Today's data don't settle either big question:**
+- **Does sound beat 1/3 of light's speed squared?** One set of X-ray radii says probably. Rival radii for the same pulsar don't.
+- **Does the trace anomaly go negative?** The best fits with and without it are equally good.
+
+This doesn't meet the project's bar. It's a useful step in a narrow field.
 
 ## The ladder
 
-| Compactness `GM/(Rc²)` above | What it proves, somewhere inside | Status |
+| `GM/(Rc²)` above | Somewhere inside the star | Status |
 | ---: | --- | --- |
-| 0.2707 | (speed of sound)² beats 1/3 | PROVED (R25, R72) |
-| **0.3126** | **pressure beats a third of energy density** | **Follows from one sign condition ([PROOF.md](PROOF.md)). That sign is NUMERICAL, with a clear margin** |
-| 0.3333 | (speed of sound)² beats 0.72, and light can circle the star | PROVED (R27, R72) |
+| 0.2707 | sound squared beats 1/3 | PROVED (R25, R72) |
+| **0.312583** | **pressure beats a third of energy density** | **PROVED, computer-assisted ([PROOF.md](PROOF.md)). Rests on R72** |
+| 0.3333 | sound squared beats 0.72, and light can circle the star | PROVED (R27, R72) |
 | 0.3540 | no such star | PROVED (Maeda, R72) |
 
-All of these are for round stars that don't spin, perfect fluids, fast phase changes and Einstein's gravity.
+**The new rung in full.** A perfect-fluid star with `0 <= dp/deps <= 1`, `p <= eps/3` everywhere and fast phase changes, that isn't unstable to radial motion, has `GM/(c²R) < 0.312583`. A strictly stable star with 0.3125826 exists. Two independent programs prove the key condition and `< 0.31259`. One of them proves the last digit.
 
-**Why 0.3126 matters.** Published work reads the trace anomaly off a star's compactness, using a relation that nearly all sampled models follow. [Podkowka, Mendes and Poisson](https://arxiv.org/abs/1807.01565) put the change of sign at 0.262 (+0.011, -0.017). That's a fair summary of the models they sampled, but it isn't a proof. A stable star can be as compact as 0.3126 and never cross zero.
+So a star above the rung breaks at least one of those conditions, or Einstein's gravity. The proof ignores spin. For our stiffest star, spin raises the limit a little: to about 0.3128 at 346 turns a second, which moves the radius by under 10 m (NUMERICAL). Use 0.313 for a real pulsar.
 
 ## Which mass and radius would do it? (D03)
 
-Least radius in km. A star below the line proves the claim. The last three columns trust the SLy nuclear model up to that many times normal nuclear density. NUMERICAL, apart from the two "no nuclear input" formulas.
+A star smaller than this proves the claim. Radii in km.
 
-| Claim | Mass (Suns) | No nuclear input | 0.5 | 1 | 1.5 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| sound² beats 1/3 | 1.4 | 7.64 | 7.92 | 8.10 | 8.35 |
-| | 2.0 | 10.91 | 11.30 | 11.46 | 11.58 |
-| | 2.073 | 11.31 | 11.71 | 11.87 | 11.95 |
-| | 2.35 | 12.82 | 13.27 | 13.38 | any (max 2.11) |
-| trace anomaly negative | 1.4 | 6.61 | 6.79 | 6.92 | 7.12 |
-| | 2.0 | 9.45 | 9.70 | 9.85 | 10.05 |
-| | 2.073 | 9.79 | 10.05 | 10.20 | 10.41 |
-| | 2.35 | 11.10 | 11.39 | 11.54 | 11.72 |
+| Mass (Suns) | Sound² beats 1/3: no nuclear input | the same, SLy trusted to saturation | Trace anomaly negative: no nuclear input | the same, SLy trusted to saturation |
+| ---: | ---: | ---: | ---: | ---: |
+| 1.4 | 7.64 | 8.1 | 6.61 | 6.9 |
+| 1.937 (J1614) | 10.57 | 11.2 | 9.15 | 9.6 |
+| 2.0 | 10.91 | 11.5 | 9.45 | 9.9 |
+| 2.073 (J0740) | 11.31 | 11.9 | 9.79 | 10.2 |
 
-With no nuclear input the lines are `R = 5.454 km` and `R = 4.724 km` per solar mass. Other nuclear models move the "1" column by up to 0.4 km ([rmin.csv](rmin.csv)).
+The "no nuclear input" lines are 5.454 and 4.724 km per solar mass, straight from the ladder. The SLy lines are NUMERICAL, and include the star's whole crust. [rmin.csv](rmin.csv) has other nuclear models, but it cuts off the outer crust, so its radii are up to 0.06 km small for SLy.
 
-**How far off is the best star?** This uses the public samples for PSR J0740+6620, not quoted intervals.
+**How close are real stars?** Shares of the public samples. They depend on each paper's priors, so they aren't proofs.
 
-| Analysis | Median compactness | Share past 0.2707 | Share past the line, trusted to 1 x | Share past 0.3126 |
-| --- | ---: | ---: | ---: | ---: |
-| [Salmi 2024](https://arxiv.org/abs/2406.14466) | 0.245 | 6% | 25% | 0 |
-| [Huang, December 2026](https://arxiv.org/abs/2612.13835), adds radio polarisation | 0.264 | 28% | 69% | 0.0004% |
-
-The mass error counts too: 0.07 Suns moves the 0.2707 line by 0.38 km. With today's mass error and a radius good to 2%, this pulsar would need a radius of about 10 km to prove fast sound at three sigma with no nuclear physics. These shares are posterior probabilities, so they depend on each paper's priors. They aren't proofs.
+| Star | Radius (km) | Past 0.2707 | Past 0.3126 |
+| --- | --- | ---: | ---: |
+| J1614 ([Mauviard, August 2026](https://arxiv.org/abs/2609.00172)) | 10.06 (+1.25, -0.87) | 68% | 14% |
+| J0740 ([Salmi 2024](https://arxiv.org/abs/2406.14466)) | 12.49 (+1.28, -0.88) | 6% | 0 |
+| J0740 ([Huang, December 2026](https://arxiv.org/abs/2612.13835), adds radio data) | 11.59 (+0.64, -0.57) | 28% | 0.0004% |
 
 ## All the stars together
 
-For each cap we searched for the matter that fits best, then compared the best fits. This is a likelihood ratio, so no prior on matter comes in. The data are J0740, J0437, J0614, J0030, GW170817's tides and the mass of J1614. Nuclear matter is trusted to saturation. Lower is better.
+For each limit we searched for the matter that fits best, then compared the best fits. No prior on matter comes in. The gap is how much worse the fit gets, in chi-squared, if sound squared can't pass 1/3. NUMERICAL, with fast phase changes.
 
-| Radii used | sound² ≤ 1/3 | sound² ≤ 1 | sound² ≤ 1 and no negative trace anomaly |
+| Radii used for J0437 and J0614 | Our gap | The checker's gap | Checker's, with J1614's radius |
 | --- | ---: | ---: | ---: |
-| Stammler 2026 (J0437), Mauviard 2025 (J0614) | 11.99 | 4.24 | 4.22 |
-| the same, with Huang's J0740 | 10.64 | 3.10 | 3.17 |
-| Choudhury 2024 (J0437), Mauviard 2025 (J0614) | 9.11 | 4.19 | not run |
-| Miller 2025 (J0437), Miller 2026 (J0614) | 4.58 | 3.78 | 3.77 |
-| Qi 2026 (J0437), Miller 2026 (J0614) | 6.63 | 4.95 | 4.90 |
+| [Stammler](https://arxiv.org/abs/2610.41846), [Mauviard](https://arxiv.org/abs/2506.14883) | 7.7 | 7.2 | 7.2 |
+| [Choudhury](https://arxiv.org/abs/2407.06789), Mauviard | 4.9 | 5.8 | 6.9 |
+| [Miller](https://arxiv.org/abs/2512.08790), [Miller](https://arxiv.org/abs/2609.00965) | 0.9 | 1.9 | 3.6 |
+| [Qi](https://arxiv.org/abs/2605.05429), Miller | 1.8 | 1.5 | 4.3 |
 
-- **Sound.** The gap is 7.7 in the first row and 0.8 in the fourth. The measured radii of J0437 disagree: 11.35 (+0.40, -0.39) km from [Stammler](https://arxiv.org/abs/2610.41846) and 13.25 (+0.34, -0.35) km from [Qi](https://arxiv.org/abs/2605.05429).
-- **The gap grows with trust in nuclear theory.** In the first row it's 5.4, 7.7, 10.7 and 22 for 0.5, 1, 1.5 and 2 times saturation. It's 6.3 to 19 across three nuclear models at saturation.
-- **Trace anomaly.** [Brandes and Weise](https://arxiv.org/abs/2412.05923) report Bayes factors of 5.6, or 10.9 with one more pulsar, in favour of a negative value (their eq. 7). With a similar data set (`brandes` in [joint.txt](joint.txt)) our gap is 0.2 or less. So we think that preference comes from how much of the prior each side fills, not from a better fit. This isn't a rerun of their analysis: we used a later radius for J0030, and trusted nuclear matter to a slightly lower density.
-- **Our best fit with no negative trace anomaly can still join perturbative QCD** at high density, by the integral test of [Komoltsev and Kurkela](https://arxiv.org/abs/2111.05350) ([pqcd.txt](pqcd.txt)).
+We used quoted intervals and one nuclear model. The checker used full samples where they exist, and let nuclear theory vary, so prefer those numbers.
+
+- **What does a gap of 7 to 8 mean?** The checker made 4,000 fake data sets in which 1/3 is true, for each of three sets of radii. With the first row's radii, 1.2% had a gap as big as the real one (8.1 by the method used there), and 2.3% passed 7.1. So it turns up about once in 30 to 80 tries. Worth noticing, not proof.
+- **A gap of 1 to 2 means nothing.** The middle fake data set gives about 1.5.
+- **More trust in nuclear theory widens it.** In our first row, the gap is 5.4, 7.7, 10.7 and 22 if theory holds to 0.5, 1, 1.5 and 2 times saturation. At saturation, three nuclear models give 6.3 to 19.
+- **J0437 matters most.** Its published radius runs from 11.35 to 14.12 km, from overlapping data. The fakes don't cover that kind of modelling error.
+- **The trace anomaly.** Forbidding a negative one costs 0.2 or less in our fits. The checker found 0.1 or less in most mixes, and 0.5 at worst.
+
+[Brandes and Weise](https://arxiv.org/abs/2412.05923) report Bayes factors of 5.6 to 10.9 for a negative trace anomaly. That answers a different question: which side fits better on average over a prior, not which has the better best fit. They made no mistake that we know of. In the checker's imitation of their method, the factor changes by about two with the prior alone. It never reached 5.6, so we can't say how much of their figure comes from the prior.
+
+## What was checked, and what changed
+
+| Part | Checked by | Changed since? |
+| --- | --- | --- |
+| The limit and its proof | [First referee](REFEREE.md), then a [second](REFEREE-2.md) with a separate program | Yes. We put in the text repairs they asked for. Nobody has reread the merged version |
+| The data and who came first | [Data check](CHECK.md) | Yes. We reran the Miller and Qi rows with the right radii, and added J1614 and Bondi. We then found and fixed a wrong error bar the check had missed, on Huang's J0740. No gap in the table uses it |
+
+What we got wrong is marked FALSE in [DEAD-ENDS.md](DEAD-ENDS.md). R72 has its own referees, and no specialist has checked it either.
 
 ## What came from where
 
-| Result | What it gives |
-| --- | --- |
-| R25, R72 | The 1/3 rung, and the proof method the new rung extends |
-| R27 | The light-ring rung |
-| R23 | The kind of search that found nothing better than 0.312583 |
-| R48, R49 | The radius and tide floors behind the joint fit, and the warning about slow phase changes |
+- **R25, R72:** the 1/3 rung, the method of proof, and the certificate for the simplest stars.
+- **R27:** the light-ring rung.
+- **R48, R49:** the joint fit's code, and the warning that slow phase changes would weaken it a lot.
 
-## Weak points
+## What this leaves open
 
-1. **The new rung rests on a sign checked by ordinary numerics**, not with bounded rounding errors.
-2. **Nobody has refereed it.** The argument is short, but it leans on R72's.
-3. **Slow phase changes** let the floors in the joint fit drop a long way (R48), so the 7.7 needs fast ones.
-4. **Spin is ignored.** J0740 spins 346 times a second. [Mendes and co-authors](https://arxiv.org/abs/2407.20345) find that equatorial compactness falls with spin at fixed central pressure, which suggests our lines err on the safe side. We haven't shown it.
-5. **The joint fit uses quoted intervals** as split normal curves, not full samples, and takes GW170817's two stars as equal.
-6. A likelihood ratio on an edge like this doesn't turn neatly into "sigma". The square root of 7.7 is 2.8, as a rough guide only.
-
-## What it leaves open
-
-- Does 0.3126 survive spin?
-- Can the sign condition be proved with bounded rounding, as was done for R72?
-- Why do X-ray teams disagree by 2 km on J0437? That now decides whether we can say sound beats 1/3.
+1. **What does Bondi's full paper say?** We find a star at 0.3228 that seems to meet his conditions, above his 0.319. Does he assume something more?
+2. **Is J1614 really that small?** A second team's radius, good to 0.5 km, would test the 1/3 rung with no nuclear theory.
+3. **Why do X-ray teams get 11.35 to 14.12 km for J0437?** They disagree about its non-thermal X-rays. Fitting all the models to one data set would show how much that matters.
+4. **Does the evidence for a negative trace anomaly survive a change of prior?** Rerun Brandes and Weise's own code with a flat prior on sound squared, and report the best fit on each side.
+5. **Does the limit hold for slow phase changes?** Without stability we find 0.3170, but only by searching one family of stars.
+6. **Can the key condition be proved by hand?** That would cover every pair of limits on sound and pressure at once.
 
 ## Check it
 
 ```bash
 cd scripts
-python3 trace.py     # the 0.3126, two codes and a free search (20 s)
-python3 hyp.py       # the sign condition (10 s)
-python3 ladder.py    # the mass-radius lines (2 min)
-python3 joint.py SLy 1 xpsi 1/3        # one entry of the joint table (10 s)
+python3 trace.py                       # the limit, two codes and a free search (20 s)
+python3 joint.py SLy 1 xpsi 1/3        # one entry of the joint fit (10 s)
 python3 joint.py SLy 1 xpsi 1 1/3      # the same with p <= eps/3
 ```
 
-`gwlike.py` and `samples.py` need public data files, named at the top of each. More: [PROOF.md](PROOF.md), [PRIOR-WORK.md](PRIOR-WORK.md), [DEAD-ENDS.md](DEAD-ENDS.md).
+Proof programs: [`referee-code`](referee-code) and [`referee-code-2`](referee-code-2). Data check: [`check-code`](check-code). Earlier work: [PRIOR-WORK.md](PRIOR-WORK.md).

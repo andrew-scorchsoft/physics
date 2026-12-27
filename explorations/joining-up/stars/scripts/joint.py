@@ -6,8 +6,8 @@ from trace import star
 from caps import nuclear,MU,KMU,RHOS
 H=os.path.dirname(os.path.abspath(__file__)); G=np.genfromtxt(os.path.join(H,'../gw170817_likelihood.csv'),delimiter=',',names=True)
 S={'J0740 Salmi24':(2.073,.069,.069,12.49,.88,1.28),'J0437 Choudhury24':(1.418,.037,.037,11.36,.63,.95),'J0437 Stammler26':(1.377,.034,.038,11.35,.39,.40),
-   'J0437 Miller25':(1.418,.044,.044,13.45,1.65,1.65),'J0437 Qi26':(1.38,.03,.03,13.25,.35,.34),'J0740 Huang26':(2.069,.069,.069,11.587,.40,.44),
-   'J0952 optical':(2.35,.17,.17,11.5,1e3,1e3),'J0614 Mauviard25':(1.44,.07,.06,10.29,.86,1.01),'J0614 Miller26':(1.44,.07,.06,11.325,1.445,1.445),
+   'J0437 Miller25':(1.43,.04,.04,14.12,2.22,1.36),'J0437 Qi26':(1.38,.03,.03,13.25,.35,.34),'J0740 Huang26':(2.069,.069,.069,11.587,.57,.64),
+   'J0952 optical':(2.35,.17,.17,11.5,1e3,1e3),'J0614 Mauviard25':(1.44,.07,.06,10.29,.86,1.01),'J0614 Miller26':(1.44,.07,.07,11.16,1.27,1.61),
    'J0030 Kini26':(1.43,.17,.20,12.68,1.04,1.31)}
 SETS={'xpsi':['J0740 Salmi24','J0437 Stammler26','J0614 Mauviard25','J0030 Kini26'],'xpsi24':['J0740 Salmi24','J0437 Choudhury24','J0614 Mauviard25','J0030 Kini26'],
       'qi':['J0740 Salmi24','J0437 Qi26','J0614 Miller26','J0030 Kini26'],'miller':['J0740 Salmi24','J0437 Miller25','J0614 Miller26','J0030 Kini26'],'brandes':['J0740 Salmi24','J0437 Choudhury24','J0952 optical','J0030 Kini26'],'huang':['J0740 Huang26','J0437 Stammler26','J0614 Mauviard25','J0030 Kini26'],'gwonly':['J0740 Salmi24']}
