@@ -10,7 +10,7 @@
 - The cure is not simply "use links". Johnston's massless 4D propagator is fine, because nothing is repeated. His **massive** propagator is a repeated sum, and it grows.
 - There are Lorentz-invariant rules that do not grow. We found two kinds. Both avoid a local field equation.
 
-No specialist has checked this. Proofs are in `PROOF.md`. This has not met the project's bar.
+**A second agent, given only the question, proved the same theorem on its own** ([blind report](../../blind-noise/REPORT.md)), by the same mechanism. It also gives an exact 2D growth rate for constant weights. Both agents are the same kind of AI, so they could share a blind spot. No specialist has checked this. Proofs are in `PROOF.md`. This has not met the project's bar.
 
 | # | Claim | Label | How checked |
 | --- | --- | --- | --- |
