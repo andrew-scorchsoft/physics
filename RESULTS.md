@@ -140,6 +140,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R126](#r126) | Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R127](#r127) | For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/final-checks/typical-values) |
+| [R140](#r140) | Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R141](#r141) | For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
 
 ## Details
 
@@ -1291,7 +1293,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Take mixed differences at a guarded midpoint. Preserve jumps over boundary marks in each child. Dropping a selection indicator before Poisson insertion gives a comparison with independent children conditional on their geometry. For the capped logarithm the second moment of a shortfall contracts by 5/6. Separate AI readers checked the proof and the quantitative refinement.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** An exponential lower bound in probability. No exact limiting log rate for signed weights, practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review.
+- **Weak point:** An exponential lower bound in probability. R140 establishes convergence for signed weights. No practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review.
 - **Used in:** [D41](DIRECTIONS.md#d41)
 - **Source:** [G13](PAPERS.md#g13)
 
@@ -1305,3 +1307,24 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Joining paths this way fails with signs. This result does not identify the exponent numerically or prove almost sure convergence along the entire observation ray. A separate AI reader checked the proof.
 - **Used in:** [D41](DIRECTIONS.md#d41)
 - **Source:** [notes](explorations/named-problems/final-checks/typical-values)
+
+<a id="r140"></a>
+### R140 · ✅ Proved
+
+**Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively.**
+
+- **Why:** Transfer a large interior response to boundary differences using a backwards stopping rule and separated paths. Repeated splitting then compares long intervals with averages of independent copies at a shorter scale. Fresh AI readers rechecked the proof after a correction to the neighbour test. Integer and decimal bounds agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review.
+- **Used in:** [D48](DIRECTIONS.md#d48)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r141"></a>
+### R141 · 🔢 Numerical
+
+**For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight.**
+
+- **Why:** Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth.
+- **Source:** [G13](PAPERS.md#g13)

@@ -733,7 +733,7 @@ verdict = "A specialist advance for the point-source model. No exact signed rate
 [[direction]]
 id = "D41"
 title = "Does the signed point response have a deterministic limiting log rate?"
-status = "idea"
+status = "done"
 question = "Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?"
 why = "A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth."
 first = "Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel."
@@ -742,4 +742,20 @@ from = ["R126", "R127", "G13"]
 notes = "explorations/named-problems/final-checks/typical-values"
 spark = "R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality."
 closest = "Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions."
-searched = "See the 27 December 2026 D40 search in typical-values/PRIOR.md."
+searched = "See the 27 December 2026 D41 search in typical-values/PRIOR.md."
+outcome = "Yes. Theorem 13 in G13 version 6 gives a deterministic, strictly positive and finite rate in probability. R140 also gives a formula and upper bounds. R141 checks which quantity Kaneko measured."
+verdict = "A useful result about a point response. The value at a given smearing is still unknown, as is the time needed to see it. AI review only."
+
+[[direction]]
+id = "D48"
+title = "Can we bound the signed point growth rate tightly at fixed smearing?"
+status = "next"
+question = "For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?"
+why = "A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions."
+first = "Make the errors in (H9) explicit to turn finite log averages into lower bounds. For an upper bound keep cancellations within time slabs before applying absolute values across slabs."
+kill = "A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach."
+from = ["R140", "G13"]
+notes = "explorations/named-problems/final-checks/typical-values"
+spark = "Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths."
+closest = "Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge."
+searched = "See the 27 December 2026 D41 search in typical-values/PRIOR.md and bounds.md."

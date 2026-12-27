@@ -18,11 +18,14 @@ Some physicists suspect that space and time are made of separate points, scatter
 
 Section 8 fixes a single late observation point. In four-dimensional Minkowski spacetime with fixed density and nonzero exponentially decaying count weights, the magnitude of the point response exceeds $e^{\sigma T}$ for some $\sigma>0$ with probability tending to one. Theorem 12 also allows the interval to be centred anywhere, including at the mean. This includes each fixed nontrivial smearing in equation (4). For a sampled compact source the conclusion requires at least one active point. Without that condition the limiting probability of a small response is exactly the probability of missing the source.
 
+For the point source, Theorem 13 gives a deterministic positive finite rate $g$. For every $\delta>0$ the magnitude lies between $e^{(g-\delta)T}$ and $e^{(g+\delta)T}$ with probability tending to one. This includes signed weights. At fixed weights, multiplying the density by 16 doubles the rate. Varying the smearing changes the weights too.
+
 ## Versions
 
 All are from 27 December 2026. No theorem's statement has been withdrawn.
 
-- **Version 5, this one.** Section 8 gives Theorem 12. [Appendix G](rate.tex) treats signed weights by splitting the interval and retaining the effects of paths that jump over boundary points. See the [review](reviews/referee-6.md) and the [separate limiting-rate proof for nonnegative weights](../../../explorations/named-problems/final-checks/typical-values/NONNEGATIVE.md).
+- **Version 6, this one.** [Appendix H](limit.tex) proves Theorem 13 and gives a formula and [upper bounds](../../../explorations/named-problems/final-checks/typical-values/bounds.md). [Matched fits](../../../explorations/named-problems/final-checks/typical-values/comparison.md) show how signs affect Kaneko’s finite-time statistic. See the [review and corrections](reviews/referee-7.md).
+- **[Version 5](https://github.com/andrew-scorchsoft/physics/blob/5688867d22191612dc70b026f0e71640331d1578/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 gives Theorem 12. [Appendix G](rate.tex) treats signed weights by splitting the interval and retaining the effects of paths that jump over boundary points. See the [review](reviews/referee-6.md) and the [separate limiting-rate proof for nonnegative weights](../../../explorations/named-problems/final-checks/typical-values/NONNEGATIVE.md).
 - **[Version 4](https://github.com/andrew-scorchsoft/physics/blob/716d035/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 and Appendix F give two bounds on the probability of a small field. The [checks](reviews/referee-5.md) cover both the four-edge construction and the argument with many successive bends. [Working notes and prior work](../../../explorations/named-problems/final-checks/typical-values/README.md).
 - **[Version 3](https://github.com/andrew-scorchsoft/physics/blob/7f9da1c/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 5 now says that the late rise in Kaneko's signal leans on the last time window, which Kaneko had already explained, and that we don't explain the onset they saw. The other changes are small points of wording. A [fourth referee](reviews/referee-4.md) checked the version 2 corrections and asked for these.
 - **[Version 2](https://github.com/andrew-scorchsoft/physics/blob/7a8d39e/papers/gravity/gravity-13/why-noise-blows-up.pdf), the one emailed to Kaneko.** It corrected a false inequality in the proof of Theorem 4, gave Theorem 2 and Corollary 3 for the variance as well as the mean square, and compared the same time windows for both measures of Kaneko's run.
@@ -31,7 +34,7 @@ All are from 27 December 2026. No theorem's statement has been withdrawn.
 ## Limits to know about
 
 - Flat spacetime and a classical field only. Summing over many causal sets, as a quantum theory would, might cancel the growth.
-- The exponential bound gives no numerical rate, onset time or prediction for the median signal in Kaneko’s tube. Convergence of the log rate for signed weights remains open.
+- We have no tight numerical value for the signed rate, onset time or prediction for the median signal in Kaneko’s tube. The proof concerns convergence in probability. Only the regularised log rate has a moment convergence statement.
 - The square-root law for weak noise is proved only as a lower bound, in the limit, when the weights use counts. With true volumes it's exact. No simulation has tested it.
 - **Forces aren't solved.** We can prove safety only for forces that stop, or that barely scatter the field. A force that binds seems to make the noise grow, very slowly.
 
@@ -43,6 +46,8 @@ You need Python 3 with NumPy, SciPy, mpmath and Matplotlib, a C++ compiler, and 
 cd ../../../explorations/named-problems/final-checks
 python3 typical-values/check_switches.py
 python3 typical-values/check_split.py
+python3 -I typical-values/bounds.py
+python3 -I typical-values/check_upper.py
 cat numerics/README.md               # what each script checks
 cd numerics && python3 theory2d.py   # the exact numbers in Theorem 1
 python3 figure.py figure.pdf         # the figure
@@ -50,7 +55,7 @@ python3 figure.py figure.pdf         # the figure
 
 | Folder or file | What it holds |
 | --- | --- |
-| `noise.tex`, `typical.tex`, `rate.tex`, `*.pdf`, `build.sh` | The paper |
+| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `*.pdf`, `build.sh` | The paper |
 | [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
 | [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
 
@@ -60,4 +65,5 @@ python3 figure.py figure.pdf         # the figure
 2. **Theorem 6(b)**, the most intricate proof. Find a power series with a finite, non-zero radius of convergence whose noise doesn't grow.
 3. **Theorem 10.** Look for a way to jump over a mark in Appendix F.6, or a dependence on a hidden coin in the tests of F.7.
 4. **Theorem 12.** Check whether dropping the selection indicator in (G6) really gives the required independent child laws and whether the errors contract in G.6.
-5. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.
+5. **Theorem 13.** Test the exposure order in H.6, including which events remain measurable, and the uniformity of both endpoint transfers in H.7.
+6. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.

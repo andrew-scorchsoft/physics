@@ -916,3 +916,21 @@ searched = "27 December 2026. The G13 searches and the D40 update in typical-val
 paper = "G13"
 paper_note = "Version 5, Theorem 12 and Appendix G. The nonnegative limit proof is in the separate NONNEGATIVE.md note."
 tell = "Relevant to Kaneko's open problem 4. See M04 for the scope of the original message."
+
+[[find]]
+id = "N77"
+title = "The log magnitude of a signed point response grows at a deterministic rate in probability."
+use = "Causal-set researchers can compare repeated fixed-endpoint simulations with a common exponent and test upper bounds at fixed smearing."
+size = "useful"
+results = ["R140"]
+closest = "N68 gave a positive lower bound. Medina-Espinosa and Moreno Flores study complex path sums on trees, with independent subtrees and assumptions excluding atoms."
+ours = "The limit holds in four-dimensional Minkowski space for any nonzero exponentially decaying real count weights, allowing cancellations, discrete laws and intersecting paths. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. The G13 searches, typical-values/PRIOR.md and bounds.md cover arXiv, indexed Zenodo material, GitHub and the web, including quenched growth, random signs, complex weights and causal-set propagators."
+paper = "G13"
+paper_note = "Version 6, Theorem 13 and Appendix H. R141 illustrates why Kaneko’s statistic requires a separate analysis."
+tell = "Relevant to Kaneko’s open problem 4. The existing correspondence in M04 predates this result."
+
+[[skip]]
+result = "R141"
+why = "A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate."
