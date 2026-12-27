@@ -136,7 +136,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R120](#r120) | In a fixed analytic theory satisfying the stated scalar and radial conditions, only finitely many horizon areas occur at fixed mass, charge and chemical potential. Given the area list, one sufficiently precise shear reading identifies the area. | 🔗 Conditional | 👀 Read only | [G14](PAPERS.md#g14) |
 | [R121](#r121) | One analytic Einstein–Maxwell theory with one neutral scalar admits a sequence of regular charged planar horizons with the same mass, charge and chemical potential. The area densities tend to zero. The homogeneous scalar form is nonnegative and the local energy Hessian can be positive definite on every member. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
 | [R122](#r122) | On the R121 sequence, for every positive absolute noise allowance, a zero record of dissipative shear throughout a fixed low-frequency band fits infinitely many states. The best worst-case relative area error is 100% even with the action and labelled sequence known. | 🔗 Conditional | 👀 Read only | [G15](PAPERS.md#g15) |
-| [R124](#r124) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
+| [R123](#r123) | In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R124](#r124) | Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R125](#r125) | The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122. | 🔗 Conditional | 👀 Read only | [G16](PAPERS.md#g16) |
 
 ## Details
 
@@ -1127,8 +1129,8 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. It's the mean square: growth of a typical value isn't proved. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
-- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
 <a id="r101"></a>
@@ -1259,8 +1261,30 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only dissipative data in the stated band, correlated adversarial errors before division by frequency and no temperature reading. The absolute area error still has a linear upper bound in the noise on this sequence.
 - **Source:** [G15](PAPERS.md#g15)
 
+<a id="r123"></a>
+### R123 · ✅ Proved
+
+**In four-dimensional flat spacetime with fixed Poisson density, step forward with any nonzero real sequence of weights decaying exponentially in the interval count. For a unit point source, the probability that the response lies in any interval of radius L is at most C(1+L) times proper time to the power −2/3 at late times. For a compact source the probability of staying within a fixed distance of zero tends to the probability of sampling no active source point.**
+
+- **Why:** Thin independent groups of points with fair coins. With many separated groups the effect of changing three points together survives any signs of the weights. A fresh reader checked the proof. Two exact calculations also agree on 512 finite configurations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants can be very large. This does not give an exponential rate for typical values, an onset time, or a prediction for a spatially averaged signal. The compact-source bound is conditional on the sampled configuration.
+- **Used in:** [D39](DIRECTIONS.md#d39)
+- **Source:** [G13](PAPERS.md#g13)
+
 <a id="r124"></a>
-### R124 · 🔗 Conditional
+### R124 · ✅ Proved
+
+**Under R123, the point response at proper time T has probability at most C T^−0.005 of lying in any interval of radius exp(0.1 T^0.01 log T) at late times. In particular its magnitude beats every fixed power in probability. For a sampled compact source the same escape holds conditional on a nonempty active sample, with 0.09 in the exponent.**
+
+- **Why:** Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Used in:** [D40](DIRECTIONS.md#d40)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r125"></a>
+### R125 · 🔗 Conditional
 
 **The R121 sequence can be chosen to exclude exponentially growing source-free ingoing Fourier modes at every real spatial momentum, retaining the positive local energy Hessian. Infinitely many horizon area densities still fit the same three thermodynamic inputs and the noisy shear record of R122.**
 

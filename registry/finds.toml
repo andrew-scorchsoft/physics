@@ -41,12 +41,12 @@ use = "People building discrete spacetime theories, called causal sets, can see 
 size = "main"
 results = ["R100"]
 closest = "Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models."
-ours = "A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It gives a reason for the growth that Kaneko saw. It covers the mean square, not a typical value."
+ours = "A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It isolates a mechanism for mean-square growth in a different source model. See N65 and N66 for typical values."
 search = "full"
 searched = "27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations."
 paper = "G13"
 paper_note = "It's the paper's main theorem."
-tell = "Kaneko, who asked for the reason behind the growth. A short email is drafted for Andrew to decide on."
+tell = "Kaneko received version 2. See M04 in OUTBOX.md."
 
 [[find]]
 id = "N02"
@@ -876,11 +876,39 @@ paper_note = "A narrow negative result about two local stability tests. G16 subs
 notes = "papers/gravity/gravity-15"
 
 [[find]]
+id = "N65"
+title = "With four-dimensional smeared wave rules, even the median size of the point response eventually exceeds a constant times proper time to the power 2/3."
+use = "Researchers simulating causal-set waves can distinguish a typical instability from rare events that inflate a variance."
+size = "useful"
+results = ["R123"]
+closest = "Gravity 13 established a variance bound. Section 7 of its independent check proposed divergence in probability. Kaneko (Zenodo 23091783, open problem 4) studied finite windows with a different signal and initial layer."
+ours = "An independent proof with an interval-probability bound and an exact limiting probability for compact sources. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. Separate searches of arXiv, GitHub, indexed Zenodo records and the web for typical growth, random waves and concentration bounds. The closest articles and limitations are listed in the working note. No exhaustive priority claim."
+paper = "G13"
+paper_note = "Version 4, Section 8 and Appendix F.1–F.5 and F.9."
+tell = "Relevant to Kaneko’s open problem 4, with different observables. No additional outreach."
+
+[[find]]
 id = "N66"
+title = "For four-dimensional smeared wave rules, typical point responses eventually beat every fixed power of elapsed time."
+use = "Researchers testing the stability of a causal-set inverse can rule out polynomial amplification as the entire long-time effect, even with signed weights."
+size = "useful"
+results = ["R124"]
+closest = "N65 controls polynomial intervals. Grebennikov (arXiv 2610.08708, Theorem 1.2) gives interval bounds with exponential dependence on polynomial degree. Kaneko’s finite tube signal is a different observable."
+ours = "The product argument for many bends gives a stretched exponential lower scale with a polynomial bound on the failure probability. We found no earlier example in the sources checked."
+search = "full"
+searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits."
+paper = "G13"
+paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
+tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+
+[[find]]
+id = "N67"
 title = "Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas."
 use = "Researchers studying inference of horizon entropy can separate the effect of linear mode stability from stronger assumptions about the radial profile or a lower bound on the scalar potential."
 size = "useful"
-results = ["R124"]
+results = ["R125"]
 closest = "Mohsenvand (2612.01537v2, Sections XXIII and XXV) gives a radially unstable neutral family and discusses charged stability. Donos and Gauntlett (1303.4398, Section 2) exhibit finite-momentum instabilities in related theories. Matrix completion for coupled systems is established in 1809.00795 and 1909.04049."
 ours = "We found no earlier example combining one analytic law, a neutral scalar, fixed mass density, charge density and chemical potential, infinitely many areas, a positive local Hessian and exclusion of growing Fourier modes at every real momentum under these boundary conditions."
 search = "full"

@@ -45,8 +45,11 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
-| Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
+| Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Idea | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Idea | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
+| Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 
 ## How scoring works
 
@@ -592,14 +595,14 @@ In a fixed analytic theory with the boundary conditions of G14, does nonnegativi
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum
 
-**Not scored yet · Done**
+**Not scored yet · Idea**
 
 Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum?
 
 - **Why it matters:** Stability against uniform changes misses waves that redistribute energy or charge. Those waves might rule out the G15 mechanism.
 - **First step:** Test the coupled longitudinal equations on the smooth G15 tail, starting near the join. Look for a growing mode that persists through the analytic corrections.
 - **What would kill it:** A theorem forcing compact shooting data from full stability, or a proof of all-momentum stability for one fixed-law sequence.
-- **How it ended:** Yes, conditional on the G12 mode domain and G15 construction. R124 excludes growing Fourier modes at every wave number on a sequence in one analytic theory. The potential is unbounded below.
+- **How it ended:** Yes, conditional on the G12 mode domain and G15 construction. R125 excludes growing Fourier modes at every wave number on a sequence in one analytic theory. The potential is unbounded below.
 - **Grows from:** [G12](PAPERS.md#g12), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
 - **What we saw:** The G15 homogeneous form and local Hessian pass even though one pointwise condition in the G12 longitudinal test fails.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about charged stable profiles. His common smooth family is neutral and radially unstable. Searched: 27 December 2026. Reviewed finite-momentum instabilities, coupled master systems, boundary conditions and multiplicity. Repeated for the final all-momentum claim in G16.
@@ -615,10 +618,57 @@ If the scalar potential is bounded below, can infinitely many areas still occur 
 - **Why it matters:** A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area.
 - **First step:** Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data.
 - **What would kill it:** Compactness of all shooting data under this hypothesis, or a fixed bounded-below law with a sequence accumulating at positive area.
-- **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121), [R124](RESULTS.md#r124)
+- **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121), [R125](RESULTS.md#r125)
 - **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
 - **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review.
 - **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="d38"></a>
+### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
+
+**Not scored yet · Done**
+
+Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation.
+
+- **Why it matters:** A model with a good mean and growing variance could still work for most observers if a few exceptional samples carried all the noise.
+- **First step:** Audit the law after adding points and the independence after conditioning. Try to bound the probability in any fixed interval.
+- **What would kill it:** A nonzero smeared kernel leaving positive probability in a fixed bounded range along an unbounded sequence of times, or a failure of the conditioning argument.
+- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open.
+- **Grows from:** [R100](RESULTS.md#r100), [G13](PAPERS.md#g13)
+- **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
+- **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d39"></a>
+### D39 · How fast does a typical signed point response grow?
+
+**Not scored yet · Done**
+
+Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign?
+
+- **Why it matters:** A typical rate would tell causal-set wave modellers whether polynomial amplification can account for the large late fields in this source model.
+- **First step:** Test a chain of nearly null segments for mixed differences that factor across many junctions.
+- **What would kill it:** A kernel with polynomially tight typical responses, or bypass terms or conditioning errors of the same order as the proposed product.
+- **How it ended:** R124. The probability of falling inside any interval of radius exp(0.1 T^0.01 log T) is O(T^−0.005). This rules out every fixed polynomial scale for the point response.
+- **Grows from:** [R123](RESULTS.md#r123), [G13](PAPERS.md#g13)
+- **What we saw:** The four-edge argument gives many independent switches. A product of increasing degree must survive the cancellations between chains.
+- **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, asks about a different finite-time observable. Searched: See typical-values/PRIOR.md for the search on rate bounds and related work.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d40"></a>
+### D40 · Is the typical exponential rate positive for signed count weights?
+
+**Not scored yet · Idea**
+
+Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
+
+- **Why it matters:** This separates growth on the exponential scale of the variance from slower amplification in most samples.
+- **First step:** Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing.
+- **What would kill it:** An admissible nonzero weight with log magnitude divided by T tending to zero in probability.
+- **Grows from:** [R124](RESULTS.md#r124), [G13](PAPERS.md#g13)
+- **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
+- **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction
 
