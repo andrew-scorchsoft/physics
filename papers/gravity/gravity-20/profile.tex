@@ -1,0 +1,69 @@
+\newpage
+\section{A profile with two cancellations}\label{profile}
+At stage $j$ fix $h^3=12L_j/5$. Use $x=b/h$ and $\dot{\ }=\D/\D\log x$. First specify the part from an exponentially small $x_2$ to $1$, with a short extension to $x_c=11/10$. Write
+\[
+ f_0=1-\tfrac85 x^3+\tfrac35 x^4,\quad R_0=\tfrac{12}5x^3,\quad
+ G=\frac{1-4x^3/5-x^4/5}{f_0}
+   =1+\frac{4x^3}{5+5x+5x^2-3x^3}.
+\]
+The second expression removes the singularity at $1$. For $0<k\ll1$ set $\delta=k^{2/3}$ and take
+\begin{align}
+ e&=2\sqrt k\,G,\quad u=kG^2,\qquad
+ H=G^2+(2/3+\delta x)G,\label{target}\\
+ J(x)&=N_k\exp\!\left(k\int_x^1 H(s)\,\D\log s\right),\qquad
+ \int_0^1 J\,\D x=1,\nonumber\\
+ C&=2-\int_0^x J\,\D s,\quad A=-\dot C=xJ,\quad K=qJ/h .\label{charge}
+\end{align}
+Here and below integrals of $J$ use the dummy argument of integration. The integral from zero defines a target. The actual profiles near zero use the old law. On $[0,1]$, $1\le G\le4/3$, $0<H\le4$, so $N_k=1+O(k)$ and $J\le x^{-4k}$. On the target,
+\begin{equation}\label{logK}
+ \dot A=(1-kH)A,\qquad (\log K)_\phi=-\tfrac12\sqrt k(2/3+\delta x),
+ \qquad (\log K)_{\phi\phi}=-\delta x/(4G).
+\end{equation}
+
+\subsection{Why this particular rational function?}
+For the limiting electric profile $C=2-x$, the metric has $f=f_0$. A nearly constant scalar force and logarithmic electric slope suggest requiring the scalar equation to give
+\[
+ \dot{(f_0G)}-3f_0G=-3-x^4/5 .
+\]
+The solution regular at the horizon has the numerator in $G$ above. This choice cancels the leading field dependence of the force. It also makes the leading scalar part of the wave energy a square, leaving no strict margin. The $\delta x$ term supplies the margin. We need $k|\log k|\ll\delta\ll\sqrt k$ to control stability and three derivatives simultaneously. The square root in the reconstruction requires a separate argument.
+
+\newpage
+\section{Joining the old law at very small radius}\label{ramp}
+Use the G19 representation with even $a,c$,
+\[
+ W(0)=1,\quad W_\phi=\tfrac14\phi e^{\phi^2 a},\quad U=8W_\phi^2-6W^2,
+ \qquad K=e^{\phi^2 c}.
+\]
+Initially $a=-a_*$, $c=(\log\kappa)(1-e^{-\phi^2})/\phi^2$ with removable value at zero. Choose $a_*>0$ large so $\sup W<L_1$ and $\sup U<-2$. At a finite stage the old $a,c$ differ from these functions by Gaussian convolutions of compact smooth increments. Thus $W_\phi$ and $K-\kappa$ and their derivatives decay rapidly on the ray. Assume $\sup W_{\rm old}=\ell<L_j$ and $\sup U_{\rm old}<-2$.
+
+Set $\alpha=\exp(\tau/k)$ for $\tau$ in a compact positive interval to be fixed. By G15 and G19 the old boundary solution at fixed $\xi=\alpha b$ tends smoothly on compact positive intervals to the neutral wall with $q=W$, $e=4W_\phi/W$ and $\phi\sim\xi$ at zero. It reaches every finite positive field. Choose $\xi_0$ so the wall is past the protected field cutoff $S_j$ of Section~\ref{match}. Keep the old shot up to $b_0=\xi_0/\alpha$.
+
+\subsection{Use field distance to change the slope}
+A short switch in $\log b$ can cost powers of $1/e$ in field derivatives. Instead interpolate as a function of the field itself. Put $\phi_0=\phi(b_0)$ and use a smooth switch $\chi$ from zero to one on $[0,1]$, constant near each end. For $s=\phi-\phi_0\in[0,1]$ take
+\[
+ e=(1-\chi(s)) e_{\rm old}(\phi)+2\sqrt k\,\chi(s),
+ \qquad \D\log b=\D\phi/e,\qquad \D\log q=e\,\D\phi/4 .
+\]
+The old slope as a function of $\phi$ exists here by smooth convergence along a sufficiently long, fixed neutral interval and strict wall monotonicity. All its first three field derivatives and its value can be made arbitrarily small by taking $\xi_0$ far out, then $k$ small. At this fixed stage it has a positive lower bound, so $e\ge2\sqrt k$ on the join. The log radius cost is at most $1/(2\sqrt k)$.
+
+Over one more unit of log radius with local coordinate $s'\in[0,1]$ put $e=2\sqrt k[1+\chi(s')(G(x)-1)]$. Call the endpoint $b_1$ and use~\eqref{target} thereafter. The correction and its first three field derivatives are negligible since $x$ is exponentially small. Thus $\log(b_1/b_0)=O(k^{-1/2})$. The limiting gain in $\log q$ through the join is at most the integral of the wall slope divided by four over the unit field interval. This gives $q(b_1)\to\bar q\le\ell<L_j$, uniformly in $\tau$, with a common limit independent of $\tau$.
+
+\newpage
+\section{Electric transition and exact radius}\label{switch}
+Through the ramp and a second interval ending at $b_2=b_1 e^{1/\sqrt k}$ continue $C_{\rm ext}$ with $C_{{\rm ext},b}=-K_{\rm old}(\phi)/q$. On $[b_1,b_2]$ blend this into the target $C_p$ of~\eqref{charge} using $\omega=\chi(\sqrt k\log(b/b_1))$. Use the target alone after $b_2$. Put $x_i=b_i/h$. Both radii vanish faster than any power of $k$, uniformly on a compact positive $\tau$ interval.
+
+With $j_i=(2-C_i)/b$ for $i=p,\mathrm{ext}$ we have exactly
+\begin{equation}\label{mix}
+ K=(1-\omega)K_{\rm old}+\omega K_p+q\dot\omega(j_p-j_{\rm ext}),\qquad K_p=qJ/h .
+\end{equation}
+During the switch $J$ lies between positive constants since $k|\log x_1|$ is bounded. The same holds for $q$ and $K_{\rm old}$ at this stage. The averages $j_i$ are bounded, since $j_p\le J(x)/(h(1-4k))$ and $j_{\rm ext}$ averages $K_{\rm old}/q$. Thus $K>0$ for small $k$. Section~\ref{curv} treats the derivatives. In particular $C$ decreases and $1\le C\le2$ up to $h$.
+
+\subsection{Tune the mass integral}
+Use $F=1-f$ and $\lambda=h^3/q_h$. On the target
+\[
+ q_h=q_1\exp\!\left(k\int_{x_1}^1G^2\,\D\log x\right)\to\bar q e^\tau,\qquad
+ R=\lambda x^3\exp\!\left(k\int_x^1G^2\,\D\log s\right).
+\]
+Indeed $G^2-1=O(x^3)$ at zero and $k\log(b_1/b_0)=o(1)$. Then $F(h)=\int_0^h RC\,\D\log b$ tends to $5h^3/(12\bar q e^\tau)$. The prefix costs $O(b_2^3)$ and the rest admits the integrable majorant $O(x^{3-2k})$. Choose $\tau$ endpoints strictly bracketing $\log(L_j/\bar q)$ inside $(0,\infty)$. Continuity gives an exact root $F(h)=1$, with $C(h)=1$, $f>0$ before $h$ and a simple zero there.
+
+At any such root $\lambda=12/5+O(k)$. Indeed $\int_0^1|J-1|\,\D x=O(k)$, so $C_p=2-x+O(k)$ uniformly. In the mass integral the exponential differs from one by at most $2k|\log x|x^{-2k}$. These estimates are uniform in $\delta$, with negligible prefix errors. Consequently $q_h\to L_j$ at each step and on the target $R,f,A,C$ tend uniformly to $R_0,f_0,x,2-x$ including the short continuation beyond $1$. Their first log derivatives converge too, by the equations. For $A$ use $x|J-1|=O(k)$.
