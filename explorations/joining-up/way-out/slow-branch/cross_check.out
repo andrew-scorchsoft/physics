@@ -1,0 +1,15 @@
+gam 1e+04 to 3e+05: ell0 >= 1.1e-06 m from photons at 4e+03 eV (section 4: 0.32 um); length of those pairs, hbar c/sqrt(s) ~ 1e-06 m
+gam 1e+06 to 3e+07: ell0 >= 7.9e-06 m from photons at 8e+04 eV (section 4: 2.3 um); length of those pairs, hbar c/sqrt(s) ~ 6e-06 m
+gam 1e+08 to 3e+09: ell0 >= 6.8e-05 m from photons at 1e+06 eV (section 4: 20 um); length of those pairs, hbar c/sqrt(s) ~ 5e-05 m
+gam 1e+10 to 3e+11: ell0 >= 5.6e-04 m from photons at 1e+07 eV (section 4: 170 um); length of those pairs, hbar c/sqrt(s) ~ 4e-04 m
+gam 1e+12 to 3e+13: ell0 >= 4.8e-03 m from photons at 1e+08 eV (section 4: 1.4 mm); length of those pairs, hbar c/sqrt(s) ~ 5e-03 m
+Harnack kernels: ratio/R max 1.0  ratio*R min 1.0
+Dual against the earlier referee's primal, their problem (T flat over the window; they get 6.6e-22 s for gam 1e8 to 3e9, 1.1e-19 s for 1e4 to 3e5):
+   1e+08 to 3e+09: 6.4e-22 s
+   1e+04 to 3e+05: 1.1e-19 s
+Fastest hiding place: least ell0 of [1+aZ(c)]^-n1 [1+aZ(1)]^-n2, Newton allows 7.1e-7 m (68%)
+   gam_c = 100: ell0 = 4.3e-07 m, n = (12, 0.5)
+   gam_c = 150: ell0 = 5.2e-07 m, n = (12, 0.5)
+   gam_c = 200: ell0 = 6.0e-07 m, n = (12, 0.5)
+   gam_c = 300: ell0 = 7.1e-07 m, n = (12, 0.5)
+   gam_c = 500: ell0 = 9.0e-07 m, n = (12, 0.5)
