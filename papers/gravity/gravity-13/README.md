@@ -20,11 +20,14 @@ Section 8 fixes a single late observation point. In four-dimensional Minkowski s
 
 For the point source, Theorem 13 gives a deterministic positive finite rate $g$. For every $\delta>0$ the magnitude lies between $e^{(g-\delta)T}$ and $e^{(g+\delta)T}$ with probability tending to one. This includes signed weights. At fixed weights, multiplying the density by 16 doubles the rate. Varying the smearing changes the weights too.
 
+For the two rules at $\epsilon=0.03$, Theorem 14 bounds $g\ell_k$ by 1.38 for six layers and 1.28 for eight. Both bounds also control the upper exponential rate of the root mean square and, almost surely, the upper rate over all late times on one fixed ray. These separate ceilings cannot tell us which actual rate is larger.
+
 ## Versions
 
 All are from 27 December 2026. No theorem's statement has been withdrawn.
 
-- **Version 6, this one.** [Appendix H](limit.tex) proves Theorem 13 and gives a formula and [upper bounds](../../../explorations/named-problems/final-checks/typical-values/bounds.md). [Matched fits](../../../explorations/named-problems/final-checks/typical-values/comparison.md) show how signs affect Kaneko’s finite-time statistic. See the [review and corrections](reviews/referee-7.md).
+- **Version 7, this one.** [Appendix I](signed.tex) keeps cancellations in the mean and accounts for shared points between intervals. [Certificates and limits](../../../explorations/named-problems/final-checks/typical-values/d48.md) · [Review](reviews/referee-8.md).
+- **[Version 6](https://github.com/andrew-scorchsoft/physics/blob/d2c138b19a08a9a396eb5bb5d239da213886c84e/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix H](limit.tex) proves Theorem 13 and gives a formula and [upper bounds](../../../explorations/named-problems/final-checks/typical-values/bounds.md). [Matched fits](../../../explorations/named-problems/final-checks/typical-values/comparison.md) show how signs affect Kaneko’s finite-time statistic. See the [review and corrections](reviews/referee-7.md).
 - **[Version 5](https://github.com/andrew-scorchsoft/physics/blob/5688867d22191612dc70b026f0e71640331d1578/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 gives Theorem 12. [Appendix G](rate.tex) treats signed weights by splitting the interval and retaining the effects of paths that jump over boundary points. See the [review](reviews/referee-6.md) and the [separate limiting-rate proof for nonnegative weights](../../../explorations/named-problems/final-checks/typical-values/NONNEGATIVE.md).
 - **[Version 4](https://github.com/andrew-scorchsoft/physics/blob/716d035/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 8 and Appendix F give two bounds on the probability of a small field. The [checks](reviews/referee-5.md) cover both the four-edge construction and the argument with many successive bends. [Working notes and prior work](../../../explorations/named-problems/final-checks/typical-values/README.md).
 - **[Version 3](https://github.com/andrew-scorchsoft/physics/blob/7f9da1c/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Section 5 now says that the late rise in Kaneko's signal leans on the last time window, which Kaneko had already explained, and that we don't explain the onset they saw. The other changes are small points of wording. A [fourth referee](reviews/referee-4.md) checked the version 2 corrections and asked for these.
@@ -55,7 +58,7 @@ python3 figure.py figure.pdf         # the figure
 
 | Folder or file | What it holds |
 | --- | --- |
-| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `*.pdf`, `build.sh` | The paper |
+| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `*.pdf`, `build.sh` | The paper |
 | [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
 | [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
 
@@ -66,4 +69,5 @@ python3 figure.py figure.pdf         # the figure
 3. **Theorem 10.** Look for a way to jump over a mark in Appendix F.6, or a dependence on a hidden coin in the tests of F.7.
 4. **Theorem 12.** Check whether dropping the selection indicator in (G6) really gives the required independent child laws and whether the errors contract in G.6.
 5. **Theorem 13.** Test the exposure order in H.6, including which events remain measurable, and the uniformity of both endpoint transfers in H.7.
-6. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.
+6. **Theorem 14.** Check the skipped marks in I.1, the shared volume in I.3 and the Poisson comparison converting the integral to a pointwise estimate in I.4.
+7. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.

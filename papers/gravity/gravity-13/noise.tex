@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 6\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 7\quad\textperiodcentered\quad AI-assisted manuscript}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -36,7 +36,7 @@
 \newcommand{\re}{\operatorname{Re}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V6 / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V7 / \quad DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
@@ -47,7 +47,7 @@
 \vspace{4mm}
 \textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, the logarithm of the magnitude of a point response, divided by the elapsed proper time, settles on a positive number in probability. This holds even when different paths can cancel.
 
-\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions the typical lower bound above holds for any non-zero, exponentially decaying sequence of count weights, even with changing signs (Theorem~12). \lab{PROVED} Theorem~13 establishes convergence of the log rate. Appendix~H gives upper bounds.
+\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions the typical lower bound above holds for any non-zero, exponentially decaying sequence of count weights, even with changing signs (Theorem~12). \lab{PROVED} Theorem~13 establishes convergence of the log rate. Appendix~I bounds the rate for two rules.
 
 \textbf{2. The average doesn't tell you.} In $1+1$ dimensions we give two fields of mass $m$ with exactly the same average. In one, the mass is built into a bounded kernel, and the mean square dies away. In the other it's added by repeated insertion, and the mean square grows. Its rate is close to $m^3/4\rho$ when $m^2$ is much smaller than the density of points, $\rho$. \lab{PROVED}
 
@@ -336,7 +336,16 @@ Thus for any fixed $\delta>0$, the magnitude lies between $e^{(g-\delta)T}$ and 
 
 For positive weights one can join large paths through actual sprinkled points. With signs even one intervening point can spoil this argument. For example $U(0)=1$, $U(1)=-1$ gives a direct term of $-1$ and an indirect term of $+1$. Appendix~H works backwards from a large response to find many chances to transmit it across a short extra portion of the interval. This lets us compare a long response with averages of independent shorter log magnitudes. A subsequence approaching the largest limiting mean then forces the same rate at every sufficiently large duration.
 
-Equation (H10) expresses $g$ as a limit of finite integrals. Equation (H11) gives computable upper bounds. At $\eps=0.03$ the count rules in Section~5 give $0<g\ell_k<2.04$ and $0<g\ell_k<1.91$ for six and eight layers respectively. The bounds are loose. We have no precise numerical value, error estimate for the finite-duration approximation, or onset time. The conclusion concerns a unit point source. Kaneko's initial layer and signed tube median remain separate questions.
+Equation (H10) expresses $g$ as a limit of finite integrals. The absolute-weight bound (H11) gives $g\ell_k<2.04$ for six layers and $g\ell_k<1.91$ for eight at $\eps=0.03$. Appendix~I improves both bounds by keeping cancellations in the mean and measuring how much two causal intervals overlap.
+
+\thm{Theorem 14 (upper bounds).} \lab{PROVED, computer-assisted} \emph{At $\eps=0.03$ the two count rules in Section~5 satisfy}
+\[
+ 0<g\ell_k<1.38\quad\text{(six layers)},\qquad
+ 0<g\ell_k<1.28\quad\text{(eight layers)}.
+\]
+\emph{The upper bounds also hold for the upper log rate of the root mean square, and almost surely for the upper log rate along a fixed observation ray.}
+
+These are ceilings. The smaller ceiling for eight layers does not establish that its actual rate is lower. We have no precise numerical value or onset time. The conclusion concerns a unit point source. Kaneko's initial layer and signed tube median remain separate questions.
 
 \section{Limits, checks and open questions}
 \sub{What this doesn't cover}
@@ -352,6 +361,7 @@ Equation (H10) expresses $g$ as a limit of finite integrals. Equation (H11) give
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Proofs.} AI reviewers found a gap and later an incorrect angle bound in the proof of Theorem~4. Both were fixed. Other corrections concerned Theorem~6(b), a false side claim about escape and a remark on binding potentials. A separate argument recovered Theorem~2 and Corollary~3 for four-dimensional smeared operators.
 \item \textbf{Typical values.} Independent AI readers checked the conditioning and jumps over marks in Appendices~F and G. Exact finite calculations checked the four-edge identity in 512 cases and the product in (G5) in 24. These test local algebra only. The review of Appendix~H found a missing margin at one tip and an angle condition that needed a frame specified. Both have been corrected.
+\item \textbf{Upper bounds.} Separate AI readers checked the ordered differences and shared volume in Appendix~I. A second integration checked the certified sums numerically.
 \item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs for Table~1 and the binding well agree within the precision reported. A separate simulation matched Proposition~B4 within about $1\%$.
 \item \textbf{Earlier work.} The source checks led to 17 requested corrections. Some later sources could be checked only from the abstract. Details are in the review records.
 \item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
@@ -596,6 +606,8 @@ This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|
 \input{rate.tex}
 \newpage
 \input{limit.tex}
+\newpage
+\input{signed.tex}
 \newpage
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
 \bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.

@@ -58,6 +58,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N67](#n67) | Excluding growing waves of every wavelength still leaves infinitely many charged horizon areas. | 🔗 Conditional | 🔎 Full search | In [G16](PAPERS.md#g16) |
 | [N68](#n68) | Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -1007,6 +1008,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Version 6, Theorem 13 and Appendix H. R141 illustrates why Kaneko’s statistic requires a separate analysis.
 - **Who might want to know:** Relevant to Kaneko’s open problem 4. The existing correspondence in M04 predates this result.
 - **The full record:** [R140](RESULTS.md#r140)
+
+<a id="n82"></a>
+### N82 · Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers simulating the two count rules now have explicit ceilings on RMS growth and on almost every fixed observation ray at smearing 0.03.
+- **Closest earlier work:** N77 gave upper bounds of 2.04 and 1.91. Even optimising the absolute-weight family in (H11) cannot get below 1.93419 and 1.82486. Existing positive lattice and tree arguments use different independence assumptions.
+- **What we add:** We bound the signed rules by 1.38 and 1.28 and show how far this particular sufficient test can go. We found no earlier matching estimates in the sources checked.
+- **What we searched:** 27 December 2026. The D48 search in typical-values/d48prior.md and the earlier G13 searches cover arXiv, web, GitHub and indexed Zenodo records, including signed paths, Poisson differences and causal-set fluctuations.
+- **Weak point:** These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review.
+- **Paper:** Version 7, Theorem 14 and Appendix I. The companion calculation includes both rounding directions and the limits of the sufficient test.
+- **Who might want to know:** Relevant to users of the six- and eight-layer rules. This does not settle the initial-layer signal question.
+- **The full record:** [R150](RESULTS.md#r150)
 
 ## What we left out, and why
 

@@ -1143,3 +1143,13 @@ checked = "again"
 claim = "For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight."
 why = "Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits."
 weak = "A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth."
+
+[[result]]
+id = "R150"
+paper = "G13"
+exploration = "explorations/named-problems/final-checks/typical-values"
+status = "proved"
+checked = "read"
+claim = "At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively."
+why = "Separate ordinary vertices, visited marks and skipped marks in the Poisson differences. Keep the mean convolution signed and integrate the volume common to two causal intervals. Poisson mass comparison and Mecke convert the integrated estimate to point and ray bounds. Separate readers audited the argument and the integer certificates. Independent numerical quadrature checked the sums."
+weak = "These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review."

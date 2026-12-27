@@ -51,7 +51,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
-| Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Active | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
+| Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 
 ## How scoring works
 
@@ -692,16 +692,17 @@ Under R126 does the logarithm of the magnitude divided by proper time converge i
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
 
-**Not scored yet · Active**
+**Not scored yet · Next**
 
 For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?
 
 - **Why it matters:** A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions.
-- **First step:** Make the errors in (H9) explicit to turn finite log averages into lower bounds. For an upper bound keep cancellations within time slabs before applying absolute values across slabs.
+- **First step:** Keep the phase and sign of the first skipped-mark kernel in Appendix I and combine it with the term visiting that mark. For the lower bound quantify the errors in (H9).
 - **What would kill it:** A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach.
-- **Grows from:** [R140](RESULTS.md#r140), [G13](PAPERS.md#g13)
+- **How it ended:** Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03.
+- **Grows from:** [R140](RESULTS.md#r140), [R150](RESULTS.md#r150), [G13](PAPERS.md#g13)
 - **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
-- **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md and bounds.md.
+- **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 ## Add a direction

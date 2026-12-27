@@ -1038,3 +1038,17 @@ tell = "Relevant to Kaneko’s open problem 4. The existing correspondence in M0
 [[skip]]
 result = "R141"
 why = "A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate."
+
+[[find]]
+id = "N82"
+title = "Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third."
+use = "Researchers simulating the two count rules now have explicit ceilings on RMS growth and on almost every fixed observation ray at smearing 0.03."
+size = "useful"
+results = ["R150"]
+closest = "N77 gave upper bounds of 2.04 and 1.91. Even optimising the absolute-weight family in (H11) cannot get below 1.93419 and 1.82486. Existing positive lattice and tree arguments use different independence assumptions."
+ours = "We bound the signed rules by 1.38 and 1.28 and show how far this particular sufficient test can go. We found no earlier matching estimates in the sources checked."
+search = "full"
+searched = "27 December 2026. The D48 search in typical-values/d48prior.md and the earlier G13 searches cover arXiv, web, GitHub and indexed Zenodo records, including signed paths, Poisson differences and causal-set fluctuations."
+paper = "G13"
+paper_note = "Version 7, Theorem 14 and Appendix I. The companion calculation includes both rounding directions and the limits of the sufficient test."
+tell = "Relevant to users of the six- and eight-layer rules. This does not settle the initial-layer signal question."

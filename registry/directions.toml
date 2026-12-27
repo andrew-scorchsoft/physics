@@ -751,13 +751,15 @@ verdict = "A useful result about a point response. The value at a given smearing
 [[direction]]
 id = "D48"
 title = "Can we bound the signed point growth rate tightly at fixed smearing?"
-status = "active"
+status = "next"
 question = "For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?"
 why = "A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions."
-first = "Make the errors in (H9) explicit to turn finite log averages into lower bounds. For an upper bound keep cancellations within time slabs before applying absolute values across slabs."
+first = "Keep the phase and sign of the first skipped-mark kernel in Appendix I and combine it with the term visiting that mark. For the lower bound quantify the errors in (H9)."
 kill = "A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach."
-from = ["R140", "G13"]
+from = ["R140", "R150", "G13"]
 notes = "explorations/named-problems/final-checks/typical-values"
 spark = "Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths."
 closest = "Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge."
-searched = "See the 27 December 2026 D41 search in typical-values/PRIOR.md and bounds.md."
+searched = "See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md."
+outcome = "Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03."
+verdict = "The gap below 0.1 remains open. A lower sum for the sufficient test does not bound the rate from below."

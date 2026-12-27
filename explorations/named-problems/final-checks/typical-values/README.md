@@ -1,8 +1,12 @@
 # How often can the field stay small?
 
-Gravity 13 follow-up · D38–D41 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
+Gravity 13 follow-up · D38–D41 and D48 · 27 December 2026 · AI-assisted mathematical working note, no specialist review
 
 [Original question and proposed Theorem C](../double-check/does-weak-noise-grow.md) · [Audit of Section 7](AUDIT.md) · [Literature check](PRIOR.md) · [Gravity 13](../../../../papers/gravity/gravity-13/README.md)
+
+## Upper bounds in version 7
+
+[Theorem 14, proof and certificates](d48.md) give $g\ell_k<1.38$ for K5 and $g\ell_k<1.28$ for K7 at $\epsilon=0.03$. The bounds also hold for the upper rate of the root mean square and almost surely for the upper rate along one ray. The [absolute-weight calculation](d48direct.md) stops above 1.93 and 1.82 respectively. The improvement uses the signed mean and shared interval volume. The true rates remain unknown. [Review record](../../../../papers/gravity/gravity-13/reviews/referee-8.md).
 
 ## Limiting rate in version 6
 
@@ -14,7 +18,7 @@ $$
 
 The rate using $\log(1+|F_T|)$ converges in every finite $L^p$ for $p\ge1$. The proof transfers a large interior response to the boundary differences used in Appendix G, then compares long intervals with averages of independent shorter ones. [Review record](../../../../papers/gravity/gravity-13/reviews/referee-7.md).
 
-Equation (H10) gives a limit of finite integrals. At fixed weights $g$ scales as $\rho^{1/4}$. At $\varepsilon=0.03$ the [certified upper bounds](bounds.md) on $g\ell_k$ are 2.04 for six layers and 1.91 for eight. Finding a tight bracket remains open. The [matched fits](comparison.md) isolate the effect of changing the order of taking magnitudes and medians in a finite run. The archive contains initial-layer fields and cannot identify $g$.
+Equation (H10) gives a limit of finite integrals. At fixed weights $g$ scales as $\rho^{1/4}$. At $\varepsilon=0.03$ the [original certified upper bounds](bounds.md) on $g\ell_k$ are 2.04 for six layers and 1.91 for eight. Finding a tight bracket remains open. The [matched fits](comparison.md) isolate the effect of changing the order of taking magnitudes and medians in a finite run. The archive contains initial-layer fields and cannot identify $g$.
 
 ## Exponential lower bound in version 5
 
