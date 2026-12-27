@@ -1,0 +1,74 @@
+== small_systems.py
+1. Random maps
+  d=(2,2) product joint kicks, 700 maps: least PT eigenvalue -4.7e-16; worst margin I0 +9.8e-05, I1 +1.3e-03
+  d=(2,2) entangled joint kicks at the PPT edge, 700 maps: worst margin I0 +5.2e-03, I1 +1.4e-02; before the noise they fail in 480, 229
+  d=(3,3) product joint kicks, 700 maps: least PT eigenvalue -4.3e-16; worst margin I0 +3.0e-03, I1 +4.4e-03
+  d=(3,3) entangled joint kicks at the PPT edge, 700 maps: worst margin I0 +5.9e-02, I1 +4.5e-02; before the noise they fail in 418, 34
+  d=(3,2) product joint kicks, 700 maps: least PT eigenvalue -3.3e-16; worst margin I0 +5.8e-03, I1 +4.5e-03
+  d=(3,2) entangled joint kicks at the PPT edge, 700 maps: worst margin I0 +7.6e-02, I1 +3.1e-02; before the noise they fail in 365, 108
+2. Swap
+  swap: response r = 1.000, glow = 0.000; product stays product, but with a helper the least PT eigenvalue is -1.000
+3. The bound is the best possible (two-level species, convex programme)
+  r=0.05: least glow over ALL non-entangling channels 0.002506, r^2 = 0.002500, (1-sqrt(1-4r^2))/2 = 0.002506
+  r=0.1: least glow over ALL non-entangling channels 0.010102, r^2 = 0.010000, (1-sqrt(1-4r^2))/2 = 0.010102
+  r=0.3: least glow over ALL non-entangling channels 0.100000, r^2 = 0.090000, (1-sqrt(1-4r^2))/2 = 0.100000
+  r=0.45: least glow over ALL non-entangling channels 0.282055, r^2 = 0.202500, (1-sqrt(1-4r^2))/2 = 0.282055
+== rare_flashes.py
+Small system, exact (Fock space cut at 60 a mode). R = 0.1
+   d      response   vacuum->pair |<0|Es(X)|1>|   glow <n>   <X+X>    heat with matter   bound R^2/(1+heat)
+  1.00   0.100000   (other entry 3.5e-17)   0.009902   0.010098   0.0099   0.009902
+  0.50   0.100000   (other entry 3.1e-17)   0.009629   0.010371   0.0385   0.009629
+  0.20   0.100000   (other entry 4.2e-17)   0.008284   0.011716   0.2071   0.008284
+  0.10   0.100000   (other entry 3.9e-17)   0.006180   0.013820   0.6180   0.006180
+  0.05   0.100000   (other entry 5.9e-17)   0.003904   0.016096   1.5616   0.003904
+
+Packets at boost g, about g^3 cells per unit volume in each doubling of g, d = 0.5/g^5. Closed form: n = (sqrt(1+4x^2)-1)/2, <X+X> = n(2n+1)
+   boost    response    glow <n>    <X+X>     glow x cells(g^3)
+     1    0.100      9.629e-03   0.0104    9.629e-03
+     2    0.100      1.445e-03   0.0186    1.156e-02
+     4    0.100      4.871e-05   0.0200    3.117e-03
+     8    0.100      1.526e-06   0.0200    7.812e-04
+    16    0.100      4.768e-08   0.0200    1.953e-04
+    32    0.100      1.490e-09   0.0200    4.883e-05
+  The last column falls, so the number made is finite; energy per shell carries one more power of g, falls as 1/g, and adds up too.
+  <X+X> never falls below R^2 = 0.01: the exact inequality holds. The price is the heat x n in matter, which grows as g^5.
+
+If species 1 is made of fermions, n <= 1 a mode, so x <= 1/2, d >= 2R and the glow can't be hidden:
+  d=0.20  x=0.500  glow 0.0200  >= R^2 = 0.0100
+  d=0.30  x=0.333  glow 0.0115  >= R^2 = 0.0100
+  d=0.50  x=0.200  glow 0.0104  >= R^2 = 0.0100
+  d=1.00  x=0.100  glow 0.0101  >= R^2 = 0.0100
+
+The two species' own pair amplitudes (drag), same kicks, exact operators, cut at 14 a mode:
+  d=1.00: species 1 keeps 1.000400 of its amplitude (1 + glow = 1.000400); species 2 keeps 0, whatever d
+  d=0.50: species 1 keeps 1.000399 of its amplitude (1 + glow = 1.000399); species 2 keeps 0, whatever d
+  d=0.20: species 1 keeps 1.000396 of its amplitude (1 + glow = 1.000396); species 2 keeps 0, whatever d
+  d=0.10: species 1 keeps 1.000385 of its amplitude (1 + glow = 1.000385); species 2 keeps 0, whatever d
+== other_models.py
+1. Section 5.2 of the parent proof, kept exactly: drag D = c w^5 on both species, pull F = 1/s, noise G = sqrt(D^2+F^2)-D
+   w = energy of a boosted pair packet at s = 5, one packet long (time 1 in its own frame, boost in ours)
+     boost     drag       response r    glow nu     r^2      nu >= r^2
+      1.0       0.559   1.136e-01   4.178e-02   1.290e-02   True
+      1.5       4.245   5.072e-04   1.110e-03   2.573e-07   True
+      2.0      17.889   1.129e-16   6.316e-05   1.274e-32   True
+      3.0     135.841   5.843e-178   2.285e-06   0.000e+00   True
+      5.0    1746.928   0.000e+00   2.862e-07   0.000e+00   True
+     10.0   55901.699   0.000e+00   1.789e-08   0.000e+00   True
+   The pull is the same at every boost. The exact response isn't: the drag kills it.
+
+2. Weak coupling and long times: average glow rate over the first 1/(2D), two-way pull, against r^2/t (one-way pull: r^2/t = F^2/(2eD))
+   D=0.05: glow rate 0.07813 >= r^2/t 0.02605   (one-way: 0.03679)
+   D=0.20: glow rate 0.02984 >= r^2/t 0.00901   (one-way: 0.00920)
+   D=1.00: glow rate 0.00631 >= r^2/t 0.00184   (one-way: 0.00184)
+
+3. Flashes on slow matter: species 2 in {no particle, particle left, particle right}, species 1 in {none, L, R}
+   push on 1 when 2 is left, right: [-0.3865  0.3865] (a real pull)
+   response of 1's empty state to 2, any observable: 1.1e-16; so r = 0, glow = 0, and the inequality says 0 <= 0
+== packets.py
+norm 0.0315, sum of sigma_j 0.0656, support in rapidity +-1.32
+lattice step in the packet's frame 0.8362
+  boost gamma=     1.0: 801 shifts, largest eigenvalue of the sum = 0.4207
+  boost gamma=     1.5: 801 shifts, largest eigenvalue of the sum = 0.9628
+  boost gamma=    10.1: 801 shifts, largest eigenvalue of the sum = 1.6332
+  boost gamma=   201.7: 801 shifts, largest eigenvalue of the sum = 1.6581
+Bounded: it levels off as the boost grows. So  number >= (sum over packets)/C.
