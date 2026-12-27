@@ -19,6 +19,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N04](#n04) | If gravity isn't quantum, obeys relativity exactly and doesn't completely wipe out quantum superpositions, then under our assumptions it can't sense which way a planet spins. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N05](#n05) | In a family of idealised black hole models without charge, stability alone forces chaos to spread faster than sound, and we have the exact minimum speed. | ✅ Proved | 🔍 Light search | In [G07](PAPERS.md#g07) |
 | [N06](#n06) | In the published copies of a widely used list of galaxy distances, about 34,000 Sloan galaxies seem to have their distances adjusted the wrong way. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
+| [N140](#n140) | For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
 
 ## Useful to people in the field
 
@@ -112,9 +113,11 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N126](#n126) | A wave can reveal a density change between two unchanged windows | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N138](#n138) | Reading a change strictly inside the gap from one finite wave sample | 🔢 Numerical | 🔎 Full search | In [G21](PAPERS.md#g21) |
 | [N139](#n139) | Which time information survives when the average density change vanishes? | ✅ Proved | 🔎 Full search | In [G21](PAPERS.md#g21) |
-| [N149](#n149) | How much of a pair must a detector reach to recover its phase? | ✅ Proved | 🔎 Full search | Worth a paper |
-| [N150](#n150) | The energy distribution sets the best detection curve in a receding wedge | ✅ Proved | 🔎 Full search | Worth a paper |
-| [N151](#n151) | Trading access to low-frequency radiation for fewer angular comparison modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N141](#n141) | Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension. | ✅ Proved | 🔎 Full search | In [F03](PAPERS.md#f03) |
+| [N149](#n149) | A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount | ✅ Proved | 🔎 Full search | In [F04](PAPERS.md#f04) |
+| [N158](#n158) | How much of a pair must a detector reach to recover its phase? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N159](#n159) | The energy distribution sets the best detection curve in a receding wedge | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N160](#n160) | Trading access to low-frequency radiation for fewer angular comparison modes | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -165,6 +168,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N120](#n120) | Two calibrated readings recover both null expansions with matching worst-case noise orders. | ✅ Proved | 🔍 Light search | In [G28](PAPERS.md#g28) |
 | [N130](#n130) | One exterior can excite both local probe directions, with a sharp loss at small scales. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N137](#n137) | A reference delay can change the soft record even for a compact difference of stresses | 🔗 Conditional | 🔎 Full search | Too small for a paper |
+| [N150](#n150) | A necessary loss from finite control and noise in uncorrected Bell measurements | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -180,8 +184,8 @@ The strongest case comes first. None of these is ready yet.
 | **How do fixed weights and direct links compare with the G21 detector?** | [N78](#n78), [N79](#n79) | G21 covers shrinking smearing. A companion comparison could put fixed weights and direct links on the same finite apparatus. | Seek outside review of the Fourier bounds, martingale approximation and selection of hidden points. Compare with Bai when accessible. Treat the separate fixed-density rate as conditional. |
 | **How much randomness does a Bell test need?** | [N80](#n80) | The two complementary lower bounds quantify the setting cost between the F01 and F02 cases. | Recheck priority for both inequalities, include the convex-roof extension and separate entropy costs from the number of possible questions. |
 | **How much entanglement does a quiet vacuum require?** | [N127](#n127), [N128](#n128), [N135](#n135) | The sharp correction to a PPT test and the field counterexample together show exactly where the intuition of adding a small amount of entanglement to the glow fails. | Keep the known finite-code results separate, check the bosonic domains and volume limits with specialists, and distinguish one-use transmission from a physical rate. No claim about measured slow masses. |
-| **The best vacuum test in a growing region** | [N150](#n150) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
-| **Recovering a pair from a local part of a quantum field** | [N149](#n149) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
+| **The best vacuum test in a growing region** | [N159](#n159) | A receiver's achievable signal probability at a specified exponentially small vacuum budget reads out an ordinary energy distribution. A coherent version attains amplitude damping on a two-state code. | Specialist check of the modular limit, attribution against the relative modular testing literature and the scope of the conformal application. Keep wedge and bounded-region claims distinct. |
+| **Recovering a pair from a local part of a quantum field** | [N158](#n158) | The lower bound covers every allowed receiver. The upper construction prices leakage of one and two particles separately and tests a causal implementation. | Specialist review of the many-mode estimates and field energy, and careful separation of logical gates, distributed probes and collected memories. |
 
 ## Details
 
@@ -2017,8 +2021,62 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** A possible use is choosing what to measure in simulated inhomogeneous evolution. The subleading asymptotics need external scrutiny.
 - **The full record:** [R245](RESULTS.md#r245), [R246](RESULTS.md#r246), [R247](RESULTS.md#r247)
 
+<a id="n140"></a>
+### N140 · For a Bell test to extract nearly one bit of evidence per pair, the two measurement settings must share more and more information per pair. One bit per pair can suffice for the uncertainty left in either setting given the other.
+
+✅ Proved · 🔎 Full search · In [F03](PAPERS.md#f03)
+
+- **Who could use it:** People designing collective Bell tests can separate what the two setting generators must coordinate from how much local randomness they need.
+- **Closest earlier work:** R146 requires linear shared information. Kotowski and Oszmaniec (2501.09339) imply a logarithmic evidence deficit without pricing the questions. Dinitz, Kortsarz and Raz (1203.0224) already sample edges in constraint systems.
+- **What we add:** A superlinear mutual information requirement, a matching leading conditional cost using F01, and a bound for entanglement of formation without a rank restriction. We found no earlier example of these bounds.
+- **What we searched:** 27 December 2026. Separate pre-proof and final searches of arXiv, the web, indexed GitHub and Zenodo, including input compression, relative entropy, game rounding and Schmidt decompositions. See bell-settings/short/FINAL-SEARCH.md.
+- **Paper:** The necessity proof stands independently of the earlier F01 construction. Only the conditional cost example needs its game.
+- **The full record:** [R248](RESULTS.md#r248), [R250](RESULTS.md#r250), [R251](RESULTS.md#r251), [R252](RESULTS.md#r252), [R254](RESULTS.md#r254)
+- **Working notes:** [explorations/bell-settings/short](explorations/bell-settings/short)
+
+<a id="n141"></a>
+### N141 · Keeping both win probabilities of a standard Khot–Vishnoi Bell game at the same entanglement budget requires more than polynomially many questions in the local dimension.
+
+✅ Proved · 🔎 Full search · In [F03](PAPERS.md#f03)
+
+- **Who could use it:** Bell inequality designers can rule out reductions to polynomial question counts that aim to retain both win guarantees.
+- **Closest earlier work:** Buhrman et al. (1012.5043) give the win guarantees. Junge, Oikhberg and Palazuelos (1603.02581) compress a ratio of biases.
+- **What we add:** A lower bound on each question count given the classical and quantum win probabilities. We found no earlier example at this scale.
+- **What we searched:** 27 December 2026. Searches of positive games, bias versus value, dimension bounds, short codes and low soundness on arXiv, the web, GitHub and Zenodo. See bell-settings/short/FINAL-SEARCH.md.
+- **Weak point:** A ratio of biases alone is different. The entropy of very rare questions can be small even when their number is large. See the counterexample in the D50 review.
+- **Paper:** Section 6 gives the trade-off and its application. The bound is consistent with the published bias result.
+- **The full record:** [R249](RESULTS.md#r249)
+- **Working notes:** [explorations/bell-settings/short/PROOF.md](explorations/bell-settings/short/PROOF.md)
+
 <a id="n149"></a>
-### N149 · How much of a pair must a detector reach to recover its phase?
+### N149 · A noisy Bell measurement can lose evidence exponentially while another on the same pairs retains a linear amount
+
+✅ Proved · 🔎 Full search · In [F04](PAPERS.md#f04)
+
+- **Who could use it:** Bell experiment designers can estimate when the full disagreement pattern is informative and when changing measurements matters more than increasing size.
+- **Closest earlier work:** Bankston 2212.09933 defines the game. Hayashi and Tan 1504.02536 give the transition against uniform output. Rao gives concentration for repeated games.
+- **What we add:** We found no earlier example of the full noisy comparison against all local strategies for this game, including the matching decay order above the threshold.
+- **What we searched:** 27 December 2026. See bell-settings/scale/FINAL-SEARCH.md and the pre-proof reviews of games, random maps and measurement controls.
+- **Paper:** AI-reviewed research draft. No experimental data or universal size limit.
+- **The full record:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **Working notes:** [explorations/bell-settings/scale](explorations/bell-settings/scale)
+
+<a id="n150"></a>
+### N150 · A necessary loss from finite control and noise in uncorrected Bell measurements
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** A restriction on programmable measurement circuits without resets.
+- **Closest earlier work:** Beigi and Mehrabi 2610.28902 give the entropy inequality. F03 gives the cost of measurement choices.
+- **What we add:** Combining both gives a deficit uniform over circuit depth. We found no earlier example in this restricted Bell model.
+- **What we searched:** 27 December 2026. See bell-settings/scale/PRIOR-CONTROL.md and FINAL-SEARCH.md.
+- **Weak point:** Assumes the cited entropy theorem, unitaries between layers and no fresh ancillas, resets or error correction. No matching construction.
+- **Paper:** Short corollary under a different hardware model. Keep separate from F04.
+- **The full record:** [R267](RESULTS.md#r267)
+- **Working notes:** [explorations/bell-settings/scale/CONTROL.md](explorations/bell-settings/scale/CONTROL.md)
+
+<a id="n158"></a>
+### N158 · How much of a pair must a detector reach to recover its phase?
 
 ✅ Proved · 🔎 Full search · Worth a paper
 
@@ -2027,11 +2085,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example matching a general two-particle receiver lower bound with a local construction under the stated shell conditions, or giving these radius-dependent inhomogeneous energy estimates for the transfer pulse.
 - **What we searched:** 27 December 2026. See d100/SEARCH.md, FINAL-SEARCH.md and GENERAL-SEARCH.md for opened sources and retrieval gaps.
 - **Paper:** A specialist result on locality and transfer. A causal device satisfying a throughout energy budget in three dimensions remains open.
-- **The full record:** [R264](RESULTS.md#r264), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **The full record:** [R282](RESULTS.md#r282), [R283](RESULTS.md#r283), [R284](RESULTS.md#r284)
 - **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
 
-<a id="n150"></a>
-### N150 · The energy distribution sets the best detection curve in a receding wedge
+<a id="n159"></a>
+### N159 · The energy distribution sets the best detection curve in a receding wedge
 
 ✅ Proved · 🔎 Full search · Worth a paper
 
@@ -2041,11 +2099,11 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 27 December 2026. See d100/MODULAR-SEARCH.md and SEARCH.md, including the follow-up on bounded diamonds.
 - **Weak point:** Requires the stated vacuum representation and modular flow. The coherent construction assumes irreducible access and a signal orthogonal to vacuum. Arbitrary algebraic operations, with no energy or convergence rate guarantee. A bounded massive diamond inherits the wedge upper bound only.
 - **Paper:** The law for growing wedges and conformal diamonds is the strongest candidate. Do not assume the same constant for a massive bounded diamond.
-- **The full record:** [R267](RESULTS.md#r267)
+- **The full record:** [R285](RESULTS.md#r285)
 - **Working notes:** [explorations/joining-up/d100](explorations/joining-up/d100)
 
-<a id="n151"></a>
-### N151 · Trading access to low-frequency radiation for fewer angular comparison modes
+<a id="n160"></a>
+### N160 · Trading access to low-frequency radiation for fewer angular comparison modes
 
 🔗 Conditional · 🔎 Full search · Maybe a paper
 
@@ -2054,7 +2112,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example giving the matching rank law for this kernel with arbitrary soft measurements, the subband penalty or the incident-mass threshold for two caps.
 - **What we searched:** 27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md for two searches, references and gaps.
 - **Paper:** With N136 as an information-recovery problem. Assess the phase reference, mode access and duration before proposing an experimental gravity paper.
-- **The full record:** [R268](RESULTS.md#r268), [R269](RESULTS.md#r269)
+- **The full record:** [R286](RESULTS.md#r286), [R287](RESULTS.md#r287)
 - **Working notes:** [explorations/joining-up/d101](explorations/joining-up/d101)
 
 ## What we left out, and why

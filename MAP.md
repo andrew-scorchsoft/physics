@@ -53,6 +53,8 @@ flowchart TD
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
     F02["F02<br/>Independent settings"]
+    F03["F03<br/>Shared Bell settings"]
+    F04["F04<br/>Noisy Pauli tests"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -109,6 +111,10 @@ flowchart TD
   G27 --> G28
   G27 --> G29
   G27 --> G30
+  F01 --> F03
+  F02 --> F03
+  F01 --> F04
+  F02 --> F04
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -251,11 +257,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R245](RESULTS.md#r245) For a smooth gap profile G odd under reversal of lab time and axial position, the ordinary reading has the same law at both signs. At relative intensity ±bG/X, the first sign-dependent covariance contrast is bR/X times the transverse gradient pairing with the centred first moment of G on the timelike segments, in homogeneous variance units. | None | [D103](DIRECTIONS.md#d103) |
 | [R246](RESULTS.md#r246) For a smooth gap perturbation of zero segment average the mean of the two opposite-sign covariance matrices has an explicit first correction of relative order 1/X, possibly zero. A profile vanishing pointwise on every central segment can raise the ordinary variance at that order. | None | [D103](DIRECTIONS.md#d103) |
 | [R247](RESULTS.md#r247) For a fixed calibrated time-odd quadrupole, three cross covariances determine all first corrections for smooth transverse gains. Two profiles with disjoint time supports can agree through this order for every such gain pair. | None | [D103](DIRECTIONS.md#d103) |
-| [R265](RESULTS.md#r265) For a fixed symmetric Schwartz pair in the three-dimensional massive free field let q and b be the annihilation-wavefunction probabilities of either and both particles outside the radius. If these tails are stable across the specified buffer, the optimal reference-assisted trace error is D(q,b)+o(q). It ranges from q/4+o(q) when b=o(q) to q+o(q) when b/q tends to one. | None | [D111](DIRECTIONS.md#d111) |
-| [R266](RESULTS.md#r266) A smooth compact field-copy rotation transfers a ball of radius R with arbitrarily small fixed fractional enlargement. Mean free energy stays uniformly bounded throughout in one and two spatial dimensions, and after switch-off in three. During this pulse the three-dimensional vacuum free energy diverges logarithmically with the output momentum cutoff. | None | [D111](DIRECTIONS.md#d111) |
-| [R267](RESULTS.md#r267) For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE). | None | [D110](DIRECTIONS.md#d110) |
-| [R268](RESULTS.md#r268) Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a. | None | [D112](DIRECTIONS.md#d112) |
-| [R269](RESULTS.md#r269) For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside. | None | [D112](DIRECTIONS.md#d112) |
+| [R264](RESULTS.md#r264) In the exact half-overlap game with any independent-of-settings Pauli error law, full statistical strength is within log₂ 6 bits of divergence from independent uniform answers. A fixed score reaches within log₂ 7 bits of optimum for known noise. | None | [D110](DIRECTIONS.md#d110) |
+| [R283](RESULTS.md#r283) For a fixed symmetric Schwartz pair in the three-dimensional massive free field let q and b be the annihilation-wavefunction probabilities of either and both particles outside the radius. If these tails are stable across the specified buffer, the optimal reference-assisted trace error is D(q,b)+o(q). It ranges from q/4+o(q) when b=o(q) to q+o(q) when b/q tends to one. | None | [D117](DIRECTIONS.md#d117) |
+| [R284](RESULTS.md#r284) A smooth compact field-copy rotation transfers a ball of radius R with arbitrarily small fixed fractional enlargement. Mean free energy stays uniformly bounded throughout in one and two spatial dimensions, and after switch-off in three. During this pulse the three-dimensional vacuum free energy diverges logarithmically with the output momentum cutoff. | None | [D117](DIRECTIONS.md#d117) |
+| [R285](RESULTS.md#r285) For a wedge whose edge recedes by R, allow a vacuum click probability at most exp(−2πRE). At a continuity energy E>0 the optimal signal click probability tends to p=Pr(H>E) in the fixed signal state. The limiting best qubit coherence is √p. In conformal diamonds with geometric flow the budget giving the same law is exp(−πRE). | None | [D116](DIRECTIONS.md#d116) |
+| [R286](RESULTS.md#r286) Let a be the full soft logarithmic parameter and b the accessible part. For m≥1 optimally chosen complex radiation modes the least hard comparison rank retaining a fixed joint fringe fraction has order a ln a divided by 1+b ln(2+min(m,b)). With b=a a single mode reduces the order to ln a. | None | [D118](DIRECTIONS.md#d118) |
+| [R287](RESULTS.md#r287) For two opposite open caps of available radiation directions the threshold for bounded hard comparison rank with full frequency access and arbitrarily many soft modes equals the incident hard probability w in the caps. Below w the full-view order holds. Above w the rank grows as ln a even with unlimited access inside. | None | [D118](DIRECTIONS.md#d118) |
 
 ## The thread running through it
 

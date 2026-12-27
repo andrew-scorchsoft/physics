@@ -13,7 +13,6 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
-- [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
@@ -36,7 +35,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
-| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Next | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
+| 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? And does the star become unstable before that point? |
@@ -58,9 +57,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D101 · How far can access to gravitational radiation reduce the number of angular modes needed?](#d101) | Done | If the two-path experiment can measure m orthogonal one-graviton modes, what rank r of angular comparison retains a fixed fraction of the incident interference per trial as the soft band grows? |
 | Not yet | [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](#d102) | Next | With a fixed pixel grid, input precision and total noise budget, can one distinguish which axis is denser strictly inside the gap at a lower peak contrast than the D90 test? |
 | Not yet | [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](#d103) | Idea | Can a second source and receiver geometry separate the disjoint time profiles of G21 Figure 6 through a leading or first covariance term, while both changes remain strictly in the gap? |
-| Not yet | [D110 · What energy distribution does a large bounded detector see in a massive field?](#d110) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
-| Not yet | [D111 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d111) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
-| Not yet | [D112 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d112) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
+| Not yet | [D106 · When does increasing the size of a Bell experiment wash out the evidence?](#d106) | Done | How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows? |
+| Not yet | [D110 · Can an efficient referee keep the evidence in a noisy Pauli test?](#d110) | Idea | For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model? |
+| Not yet | [D116 · What energy distribution does a large bounded detector see in a massive field?](#d116) | Idea | For a massive scalar field and a fixed central signal, what is the best limiting acceptance in a radius-R diamond with vacuum budget exp(−2πRE)? |
+| Not yet | [D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?](#d117) | Idea | Can a local smooth interaction transfer the vacuum and pair qubit into a bounded memory in time proportional to the receiver radius while keeping mean canonical free energy bounded at every time in three spatial dimensions? |
+| Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -126,6 +127,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](#d96) | Idea | For the G30 family, bound an integral of the measured tidal tensor on a timelike geodesic through the crossing, with a smooth proper-time response fixed in advance. How much growth is possible with equal amplitudes or under nonspherical perturbations? |
 | Not yet | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](#d97) | Idea | For a labelled round cut, does splitting the two-successor count into chains and incomparable pairs recover the missing first-order combination and its sign on one Poisson sample? |
 | Not yet | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](#d98) | Idea | On a caustic-free spherical null ray with known collars, what is the least quadratic-form bound Q compatible with a set of alternating radius intervals at given affine labels? |
+| Not yet | [D99 · How much shared randomness is enough for near-maximal Bell evidence?](#d99) | Idea | Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions? |
 
 ## How scoring works
 
@@ -380,17 +382,18 @@ The smallest known string models with eight supersymmetries have two photon-like
 <a id="d50"></a>
 ### D50 · Can short Bell questions extract nearly one bit per pair?
 
-**22 out of 35 · Next**
+**22 out of 35 · Done**
 
 Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting?
 
-- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. The new necessary cost is only linear. A logarithmic loss in evidence is the sharper target.
+- **Why it matters:** Second priority from this review. The explicit F01 questions use exponentially many bits. D45 gave only a linear necessary cost. A logarithmic loss in evidence is the sharper target.
 - **First step:** Try to compress the F01 question distribution. Prove that the quantum success remains near one and that the best local win probability is at most 2^(−n+o(n)), or bound the relative entropy directly.
 - **What would kill it:** A method preserving only the ratio of game biases does not suffice. A general superlinear entropy lower bound would settle the question negatively.
+- **How it ended:** No. F03 and R248–R254. The mutual information between the questions must grow faster than n. Yet the uncertainty in either question given the other can stay at most n. The necessity extends to entanglement of formation.
 - **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [R146](RESULTS.md#r146)
 - **What we saw:** BOUNDS section 4 gives at least 2n−o(n) bits per setting versus 2^n−n bits in the F01 construction.
-- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/PRIOR.md.
-- **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+- **Closest published work:** Junge, Oikhberg and Palazuelos (1603.02581) compress for bias ratio. Kotowski and Oszmaniec (2501.09339) imply a logarithmic loss even with unrestricted settings. Searched: 27 December 2026. See bell-settings/short/FINAL-SEARCH.md and the two independent pre-proof searches.
+- **Working notes:** [explorations/bell-settings/short](explorations/bell-settings/short)
 
 <a id="d05"></a>
 ### D05 · The true minimum speed of chaos with charge
@@ -651,7 +654,7 @@ For a fixed smooth two-particle packet in a massive free scalar field, what phys
 - **Why it matters:** The simultaneous test needs errors of order t² for amplitude t. A growing detector radius can make the guaranteed density very small.
 - **First step:** Fix a packet, an energy budget and a causal control window scaling with the radius. Compare a complementary-region false-click bound with a smooth probe construction. Test transfer on an entangled input and require bounds uniform as a short-distance cutoff is removed.
 - **What would kill it:** A known detector theorem gives this cost, or the energy and control budget excludes arbitrarily accurate transfer at any radius.
-- **How it ended:** R264–R267. Buffered bounds for general smooth pairs, with sharp error under the shell conditions. A compact field smear costs logarithmic radius. A causal field-copy pulse fails the three-dimensional free-energy budget during switching. A separate law gives the optimal detection curve in wedges and conformal diamonds.
+- **How it ended:** R282–R285. Buffered bounds for general smooth pairs, with sharp error under the shell conditions. A compact field smear costs logarithmic radius. A causal field-copy pulse fails the three-dimensional free-energy budget during switching. A separate law gives the optimal detection curve in wedges and conformal diamonds.
 - **Grows from:** [D93](DIRECTIONS.md#d93), [R239](RESULTS.md#r239)
 - **What we saw:** LOCAL uses pointwise unitary approximation with no radius estimate. At fixed radius, taking false clicks to zero can erase the response.
 - **Closest published work:** Falcone and Conti 2509.11599 and 2601.10354 bound clicks at fixed region. Fewster and collaborators 2203.09529 analyse asymptotic measurements. Neither gives this deterministic qubit cost. Searched: 27 December 2026. See d100/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README.
@@ -667,7 +670,7 @@ If the two-path experiment can measure m orthogonal one-graviton modes, what ran
 - **Why it matters:** This distinguishes genuine recovery of a phase from keeping a tiny, unusually coherent subset of events.
 - **First step:** In the matched cloud model trace the inaccessible modes. Let each measurement outcome on the accessible modes choose a different rank-r comparison and phase. Optimise the weighted sum with all outcomes counted, then restrict the aperture and duration.
 - **What would kill it:** An existing recovery theorem gives the joint trade, or a bounded number of accessible modes already suffices for fixed r without discarding runs.
-- **How it ended:** R268–R269. One complex mode lowers the comparison rank from order a ln a to ln a at full bandwidth. Fixed rank requires polynomially many accessible radiation modes. With two open caps their incident probability sets the threshold for bounded rank.
+- **How it ended:** R286–R287. One complex mode lowers the comparison rank from order a ln a to ln a at full bandwidth. Fixed rank requires polynomially many accessible radiation modes. With two open caps their incident probability sets the threshold for bounded rank.
 - **Grows from:** [D94](DIRECTIONS.md#d94), [R241](RESULTS.md#r241)
 - **What we saw:** PACKET needs order a ln a comparison modes when all radiation is lost. The radiation records the angle even when it cannot distinguish the two species at that angle.
 - **Closest published work:** Åberg quant-ph/0612146 treats filtered interference. Miatto and collaborators 1410.2313 optimise visibility with partial environment access. The two constraints act together here. Searched: 27 December 2026. See d101/SEARCH.md and FINAL-SEARCH.md and the focused searches linked from its README.
@@ -703,8 +706,39 @@ Can a second source and receiver geometry separate the disjoint time profiles of
 - **Closest published work:** R224 uses one family of segments. R247 proves the equivalence for one time-odd quadrupole and one geometry. Searched: 27 December 2026. See explorations/detector-threshold/PRIOR91.md for moment and propagation comparisons. Extend to restricted-angle measurements and joint window geometries before attempting a proof.
 - **Working notes:** [explorations/detector-threshold/MOMENTS91.md](explorations/detector-threshold/MOMENTS91.md)
 
+<a id="d106"></a>
+### D106 · When does increasing the size of a Bell experiment wash out the evidence?
+
+**Not scored yet · Done**
+
+How much statistical strength per physical pair survives phase noise, restricted readout and a finite classical control budget as a register grows?
+
+- **Why it matters:** Andrew asked whether the cost in F03 implies a maximum size for quantum computers. Separate an obstruction to this test from decoherence and from a limit on useful computation.
+- **First step:** Search noise and parallel repetition results. Compare fixed local noise with noise growing with register size and with correlated phase errors at identical single-pair visibility.
+- **What would kill it:** A scalable family with positive evidence per pair rules out universal dilution. Equal local noise with different collective evidence rules out a threshold from that noise alone.
+- **How it ended:** R264–R267. The same noisy pairs give exponentially vanishing total evidence in one test and linear evidence in another. No universal size threshold follows. F04 treats the measurements, and CONTROL.md gives a separate restriction on circuit depth.
+- **Grows from:** [F01](PAPERS.md#f01), [F02](PAPERS.md#f02), [F03](PAPERS.md#f03)
+- **What we saw:** D50 limits optimal evidence at fixed shared bits per pair. Does any realistic constraint force the rate to zero?
+- **Closest published work:** Bankston 2212.09933 gives the perfect game. Hayashi and Tan 1504.02536 give a transition against uniform output. Rao gives exponential concentration for repeated games. Searched: 27 December 2026. See bell-settings/scale/PRIOR-PHASE.md, PRIOR-CONTROL.md and FINAL-SEARCH.md, including Clifford games, noise, repetition, statistical strength and random maps.
+- **Working notes:** [explorations/bell-settings/scale](explorations/bell-settings/scale)
+
 <a id="d110"></a>
-### D110 · What energy distribution does a large bounded detector see in a massive field?
+### D110 · Can an efficient referee keep the evidence in a noisy Pauli test?
+
+**Not scored yet · Idea**
+
+For fixed independent phase noise below the F04 threshold, can a referee evaluating the observed settings and answers in polynomial time attain the full leading expected log score against every local model?
+
+- **Why it matters:** It would separate useful statistical evidence from evidence requiring an expensive classical calculation to extract.
+- **First step:** Look for a structured set of commuting observables where the probabilities can be summed cheaply, then check if both the classical bound and collision estimate survive the change of setting law.
+- **What would kill it:** A proof in an explicit referee model that all efficient scores lose a positive fraction of the evidence. Slow evaluation of one proposed score alone does not settle it.
+- **Grows from:** [F04](PAPERS.md#f04), [R264](RESULTS.md#r264)
+- **What we saw:** The score reaches a constant gap for known noise, but evaluating its sum over compatible errors directly can require exponentially many terms.
+- **Closest published work:** Bankston 2212.09933 checks exact agreement. F01 allows a short list of errors. Neither scores arbitrary extensive noise at the F04 rate. Searched: 27 December 2026. Bell statistical strength, noisy Pauli games, efficient scoring and classical referees on the web and arXiv, plus the D106 search notes. No full complexity review.
+- **Working notes:** [explorations/bell-settings/scale/SCORE.md](explorations/bell-settings/scale/SCORE.md)
+
+<a id="d116"></a>
+### D116 · What energy distribution does a large bounded detector see in a massive field?
 
 **Not scored yet · Idea**
 
@@ -713,13 +747,13 @@ For a massive scalar field and a fixed central signal, what is the best limiting
 - **Why it matters:** A wedge gives an upper bound. The bounded conformal diamond has a different scale. An answer for massive matter would price a finite region directly.
 - **First step:** In one space dimension test the rescaled vacuum modular flow on central packets using the interval kernel. Control frequencies of order mR before passing to the limit. Compare the two endpoints and the conformal scale.
 - **What would kill it:** Existing work already supplies the strong rescaled flow limit, or different central packets exclude a single multiple of physical time translation.
-- **Grows from:** [D100](DIRECTIONS.md#d100), [R267](RESULTS.md#r267)
+- **Grows from:** [D100](DIRECTIONS.md#d100), [R285](RESULTS.md#r285)
 - **What we saw:** WEDGE converts a scaled modular flow limit into a detection law. The wedge and conformal diamond exponents differ by a factor of two.
 - **Closest published work:** Arias and Fondevila 2611.21739 give the massive interval spectral representation. Their endpoint limit does not establish the required central scaling. Searched: 27 December 2026. See d100/MODULAR-SEARCH.md on recent interval, modular energy and hypothesis testing results.
 - **Working notes:** [explorations/joining-up/d100/MODULAR-SEARCH.md](explorations/joining-up/d100/MODULAR-SEARCH.md)
 
-<a id="d111"></a>
-### D111 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?
+<a id="d117"></a>
+### D117 · Can a causal three-dimensional receiver keep energy bounded while collecting a pair?
 
 **Not scored yet · Idea**
 
@@ -728,13 +762,13 @@ Can a local smooth interaction transfer the vacuum and pair qubit into a bounded
 - **Why it matters:** An energy bound after switch-off need not hold while switching. The local tests in D93 require actual devices.
 - **First step:** Separate a distributed field transfer from subsequent collection. Compare a smeared bilinear coupling with the local rotation and test its energy-weighted pair kernel at intermediate times before removing a cutoff.
 - **What would kill it:** A known finite-energy implementation or a general lower bound preventing every coupling in the specified class.
-- **Grows from:** [D100](DIRECTIONS.md#d100), [R265](RESULTS.md#r265), [R266](RESULTS.md#r266)
+- **Grows from:** [D100](DIRECTIONS.md#d100), [R283](RESULTS.md#r283), [R284](RESULTS.md#r284)
 - **What we saw:** The field-copy pulse has a uniform endpoint estimate but a divergent intermediate vacuum free energy. The algebraic decoder leaves the control network unpriced.
 - **Closest published work:** Fewster 2508.21426 transfers a local algebra. Graham and Rejzner 2612.11197 study a compactly smeared coupling. The joint energy and collection cost remains unresolved. Searched: 27 December 2026. See d100/FINAL-SEARCH.md on pulse energy, detector collection and alternative couplings.
 - **Working notes:** [explorations/joining-up/d100/FINAL-SEARCH.md](explorations/joining-up/d100/FINAL-SEARCH.md)
 
-<a id="d112"></a>
-### D112 · How much fringe can one angular mode recover with a fractional power of the radiation modes?
+<a id="d118"></a>
+### D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?
 
 **Not scored yet · Idea**
 
@@ -743,7 +777,7 @@ In the matched cloud model, if m grows as a to a fixed power α between zero and
 - **Why it matters:** The rank order alone cannot tell whether a particular fixed-rank receiver retains ten per cent or ninety per cent.
 - **First step:** Compare a posterior from low-multipole quadrature data with an upper bound from the inaccessible high multipoles. Include the cost of every trial and try to resolve the cap threshold at equality.
 - **What would kill it:** The existing ensemble optimisation yields the limiting fraction explicitly, or sequences with the same exponent give different limiting fractions for the same packet.
-- **Grows from:** [D101](DIRECTIONS.md#d101), [R268](RESULTS.md#r268), [R269](RESULTS.md#r269)
+- **Grows from:** [D101](DIRECTIONS.md#d101), [R286](RESULTS.md#r286), [R287](RESULTS.md#r287)
 - **What we saw:** BLIND attains rank one at high polynomial access. TRADE forces polynomial access but does not fix its exponent at a given target.
 - **Closest published work:** Gao and Adesso 2611.33955 give the ensemble optimisation. Extracting a sharp value for this family of angular soft clouds remains open. Searched: 27 December 2026. See d101/FINAL-SEARCH.md on restricted steering, rank, singular angular localisation and apertures.
 - **Working notes:** [explorations/joining-up/d101/FINAL-SEARCH.md](explorations/joining-up/d101/FINAL-SEARCH.md)
@@ -1777,6 +1811,21 @@ On a caustic-free spherical null ray with known collars, what is the least quadr
 - **What we saw:** The earlier reversal calculation uses the negative part. The finite-cut calculation shows that freedom between observations can erase an obstruction.
 - **Closest published work:** Freivogel et al. 2012.11569 apply smeared bounds to wormholes and evaporation. Check the Jacobi formulation in 2610.38713 before attempting the sharp interpolation. Searched: 27 December 2026. Preliminary search on smeared energy, Harnack inequalities and null-ray geometry. Coverage limits in connections.md.
 - **Working notes:** [explorations/horizon-information/follow-up/connections.md](explorations/horizon-information/follow-up/connections.md)
+
+<a id="d99"></a>
+### D99 · How much shared randomness is enough for near-maximal Bell evidence?
+
+**Not scored yet · Idea**
+
+Is there a test on n Bell pairs with n minus O(log n) bits of statistical strength and only O(n²/log n) bits of mutual information between questions?
+
+- **Why it matters:** This would match the necessary shared cost up to constants and decide whether near-optimal evidence can be obtained with vastly less coordination than in F01.
+- **First step:** First try to reach the logarithmic evidence deficit even with unrestricted questions. Then track the entropy of the questions themselves. Use the positive score bound in the D50 proof to reject proposed games early.
+- **What would kill it:** A larger unavoidable deficit, or a shared information lower bound growing faster than n²/log n for every logarithmic deficit, rules out this target. Merely shortening the list of partners per question leaves the shared cost untouched.
+- **Grows from:** [F01](PAPERS.md#f01), [F03](PAPERS.md#f03)
+- **What we saw:** D50 forces a shared cost of order at least n²/log n at this deficit, while edge sampling already lets each question given the other use at most n bits at a weaker deficit.
+- **Closest published work:** Kotowski and Oszmaniec 2501.09339 give a logarithmic obstruction via a noisy local model. F01 reaches a sublinear deficit with much larger question budgets. Junge, Oikhberg and Palazuelos 1603.02581 preserve a bias ratio. Searched: 27 December 2026. See bell-settings/short/FINAL-SEARCH.md, including game compression, classical success exponents, Pauli games, positive functionals and degree reduction.
+- **Working notes:** [explorations/bell-settings/short/SHARED.md](explorations/bell-settings/short/SHARED.md)
 
 ## Add a direction
 
