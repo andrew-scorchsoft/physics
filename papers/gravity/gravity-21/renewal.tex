@@ -1,0 +1,61 @@
+\section{How much of the detector the wave reaches}\label{sec:renewal}
+
+Project onto time and the longitudinal spatial coordinate. Write $d=(d_\parallel,d_\perp)$ and let $v_\parallel(t,\xi)=\int v(t,\xi,d_\perp)\,d^2d_\perp$. We need its density, since a total integrated energy estimate loses the angular fraction of paths that reach the second window.
+
+\subsection{Projected propagation}
+Uniformly in $\xi$ we have $v_\parallel(t,\xi)=O(\Lambda^2)$, improving to $O(X^{-1/2})$ on $DT/2\le t\le DT$. Whenever $t/(LX)\to D$ and $\xi/(L\sqrt X)\to0$,
+\begin{equation}\label{eq:renewal}
+ \sqrt X\,v_\parallel(t,\xi)\longrightarrow
+ C_D=\sqrt{\lambda_*^3/(\pi D)} .
+\end{equation}
+In the same limit the part from $|d_\perp|>K' L\sqrt X$, multiplied by $\sqrt X$, tends to zero in limsup as $K'\to\infty$.
+
+To prove this set $\delta=\Lambda^{-2}$ and let $U=y/L$ under the probability density $\eps a(y)/(1-\delta)$ in $y$. Integration of the transverse radius gives the density of $U_\parallel$,
+\[
+ f_L(u,b)=\frac{\pi e^{-2\lambda_L u}}{1-\delta}\,
+ \mathbf1_{u>|b|}\int_0^{u^2-b^2}L^2r(L\sqrt s)^2\,ds .
+\]
+This tends in $L^1$ with all fixed moments to $2\lambda_*^2 e^{-2\lambda_*u}\mathbf1_{u>|b|}$. In the limit $u+b$ and $u-b$ are independent exponentials of rate $\lambda_*$. Hence $\mu_L=\E U^0\to\mu=1/\lambda_*$ and the limiting covariance is $\nu I_2$ with $\nu=1/(2\lambda_*^2)$. With two-dimensional convolutions,
+\[
+ v_\parallel(t,\xi)=\sum_{n\ge1}(1-\delta)^n f_L^{*n}(t/L,\xi/L).
+\]
+Indeed the projection contributes $L^{-2}$, exactly cancelling $\eps^{-1}$. Uniform boundedness of $f_L$ gives the global estimate.
+
+The densities $f_L^{*n}$ are bounded by $C/n$. For $L,n\to\infty$, centring the sum and dividing it by $\sqrt n$ gives uniform convergence of densities to the normal density $\varphi$ of covariance $\nu I_2$. For detail, the characteristic functions have a common Gaussian modulus bound near zero by the covariance and bounded third moments. Outside each such neighbourhood the moduli are bounded by $\theta<1$ for large $L$ by $L^1$ convergence and decay of the limiting transform. Their squared integrals are uniformly bounded by Plancherel. The outer part of the rescaled Fourier inversion costs $O(n\theta^{n-2})$. The inner part uses the centred Taylor expansion with Gaussian domination.
+
+At $u=t/L$ set $d=|u-n\mu_L|$. Splitting the sum into two nearly equal groups, at least one group has time deviation at least $d/2$. Use the uniform exponential moment of time to bound its probability, and bound the other projected density by $C/n$. This gives
+\[
+ f_L^{*n}(u,b)\le(C/n)\exp[-c\min(d^2/n,d)] .
+\]
+For $n=1$ this follows from the displayed density. For $u\asymp X$ the sum is $O(X^{-1/2})$. Outside a band of $H\sqrt{n_0}$ about $n_0=u/\mu_L$ the rescaled tail vanishes as $H\to\infty$. Inside, the factors $(1-\delta)^n$ tend uniformly to one. Under the hypotheses of \eqref{eq:renewal}, the limit of $\sqrt{n_0}\,v_\parallel$ is therefore
+$\int_{\mathbb R}\varphi(-\mu s,0)\,ds=1/(\mu\sqrt{2\pi\nu})$, proving \eqref{eq:renewal}. For the transverse tail split the central terms into halves again. A large transverse sum requires one half to exceed $K'\sqrt X/2$ in scaled units. Its probability is $O(n/((K')^2 X))$ by symmetry and the second moment. With the other density bounded by $C/n$, the rescaled central contribution is at most $C_H/(K')^2$ as required.
+
+\subsection{Assembly of the prefactor}
+Put $y=x-z$, $y'=q-p'$ for end steps with visits $x,p'$ and marks $z,q$. Use $A_y(z)=A(z,z+y)$ and $B_{y'}(q)=B(q,q-y')$. The central displacement is $d=q-z-y-y'$. For an endpoint $U_y(z)$ use the norm
+\[
+ \mathcal U(U)^2=\sum_{|\alpha|\le2} T^{2|\alpha|}
+       \int |\partial_{z_\perp}^\alpha U_y(z)|^2\,dz\,dy .
+\]
+On $d^0\ge DT/2$ the four-point term of \eqref{eq:VF} with endpoints $U,U'$ is at most
+\begin{equation}\label{eq:sob}
+ C\eps^4 X^{-1/2}T^{-2}\,\mathcal U(U)^2\|U'\|_2^2 .
+\end{equation}
+Take the supremum of $|U_y(z)|^2$ in $z_\perp$ and integrate $v(d)$ over that variable. The scaled Sobolev embedding in two dimensions supplies $T^{-2}$. Either endpoint can supply the supremum.
+
+On the complementary region one end uses at least $DT/4$ of time. Halve the damping rate throughout that end, extracting an exponential $e^{-cX}$ by telescoping. The norms $\mathcal U$ with the reduced damping are $O(LT^2)$ by the uniform multiplier bound and the unchanged transverse derivatives. Use the global projected bound $O(\Lambda^2)$ in \eqref{eq:sob}. The short central part is then negligible compared with $L^{-2} X^{3/2}M_L^2$ since $M_L/T^2=X^{-O(\log X)}$. The same applies to the constant-input replacements by their exponential step tails and the tilted pulses. The three-mark term is negligible on this scale by the fixed-order bound in Section~\ref{sec:reduction}, after removing the physical prefactor.
+
+By \eqref{eq:profile}, $\mathcal U(A)$ and $\mathcal U(B)$ are $O(LT\sqrt{M_L})$, and the replacement errors are $o(LT\sqrt{M_L})$. Thus \eqref{eq:sob} and the triangle inequality in the weighted $L^2$ norm allow both replacements at a cost $o(L^{-1}X^{3/4}M_L)$ in root mean square. For the resulting product integrate $z_\perp,q_\perp$ first. Their contribution, including the central kernel, is
+\[
+ T^2\int v(d)\,P_\perp((d_\perp+y_\perp+y'_\perp)/T)\,d^2d_\perp,\qquad
+ P_\perp(b)=\int p(\zeta)^2p(\zeta+b)^2\,d^2\zeta .
+\]
+Normalise each squared longitudinal profile by $M_L$ and each squared step by $\|\chi_L\|_2^2$. In this product measure the longitudinal deviations are $O(L\log X)$ with probability tending to one, and step times over $L$ are tight. Thus $d^0/(LX)\to D$ and $d^1/(L\sqrt X)\to0$ in probability. By \eqref{eq:renewal} and transverse tightness the last display divided by $T^2X^{-1/2}$ tends to $C_D P_\perp(0)$ in probability. The projected bound on the retained region permits passage to the expectation. Consequently
+\[
+ V_F\sim\eps^4 C_0^4(mL^2)^2 M_L^2 T^2 X^{-1/2} C_D\int p^4.
+\]
+In particular $V_F=L^{2+o(1)}$. Restoring $\kappa T^{-6}L^4 e^{\lambda_LDX}$ in standard deviation yields \eqref{eq:asym} with
+\begin{equation}\label{eq:K}
+ K=\kappa C_0^2 m\bigg(C_D\int_{\mathbb R^2}p^4\bigg)^{1/2}.
+\end{equation}
+The error in \eqref{eq:reduction} is relatively $L^{o(1)}(L^{-1}+e^{-\gamma X})=o(1)$. Matching the transverse positions gives $\int p^4$ here. Treating the ends as independent transverse averages would give a different constant.
+

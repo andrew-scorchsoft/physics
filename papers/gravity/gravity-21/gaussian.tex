@@ -1,0 +1,181 @@
+\section{Why the detector fluctuation is Gaussian}\label{sec:gauss}
+
+A few exceptional sprinklings could account for a large variance. To rule this out we reveal
+the points in time order and track how much conditional variance the last integral
+$F=\int Z(q)\,M(dq)$ accumulates. Its predictable quadratic variation, or bracket, is
+$Q_F=\eps\int_{\mathcal B} Z(q)^2\,dq$, with $\E Q_F=V_F=\E F^2$. We will prove
+\begin{equation}\label{eq:bracketbounds}
+ \sup_{\mathcal B}\E H^4+\sup_{\mathcal B}\E Z^4\le L^{o(1)},
+ \qquad \Var Q_F\le L^{2+o(1)} .
+\end{equation}
+Since $V_F\ge L^{2-o(1)}$, the bracket then concentrates about its mean and the fourth
+moments control the jumps. Both estimates allow the two signed ends and the interior to
+use the same points.
+
+\subsection{How much two translated cones overlap}
+
+Take the right side of \eqref{eq:env} times a factor $L^{o(1)}$ large enough to
+bound $|A_y(z)|,|B_y(q)|$ and $|\RR(y)|$. Call this envelope $E$, restricted to
+future displacements of duration $t\le U=DT\le L^{1+o(1)}$ and zero elsewhere. For
+$\Phi_f(d)=\int_{\Rfour}|f(y)f(y-d)|\,dy$ we need
+\begin{equation}\label{eq:envnorm}
+ \|E\|_1,\ \|E\|_2^2\le L^{2+o(1)},\qquad
+ \|E\|_4^4,\ \|\Phi_E\|_2^2\le L^{4+o(1)} .
+\end{equation}
+In squared proper time $s=t^2-|\mathbf y|^2$, the radial volume element is at most
+$2\pi t\,dt\,ds$. Up to the common prefactor, $E$ is bounded on the cone by
+\[
+ g(s)=\mathbf1_{[0,U^2]}(s)
+ \left[e^{-cs^2}\min(L^2,1/s)+(1+s)^{-1}\right].
+\]
+Its integral in $s$ is $O(\log(2+L+U))$, giving the first bound. For $j=2,4$ the
+term $(1+s)^{-1}$ with damping costs $O(L^2)$ in the integral of its $j$th power.
+For the other term use $\int_0^\infty\min(m,1/s)^j\,ds\le C_j m^{j-1}$, retaining
+the time dependence of $m$. The remaining integral satisfies
+\[
+ \int_0^\infty t e^{-ct/L}\min(L^2,L/t)^{j-1}\,dt
+ \le C_j\left(L^{2j-4}+L^{j-1}\int_{1/L}^\infty t^{2-j}e^{-ct/L}\,dt\right).
+\]
+This is $O(L^2)$ for $j=2$ and $O(L^4)$ for $j=4$, including arbitrarily short links.
+
+For the overlap, two future shells of fixed squared proper times have convolution
+density at most $\pi/2$. Indeed, in the rest frame of their sum $y=(\mu,\mathbf0)$
+write $r=|\mathbf z|$, $s_1=z^2$ and $s_2=(y-z)^2$. Then
+$d^4z=r\,ds_1\,ds_2\,d\Omega/(4\mu)$ with $r\le\mu/2$. Integrating against
+$g(s_1)g(s_2)$ therefore gives $\|E*E\|_\infty\le L^{o(1)}$. This convolution
+has support of volume $O(U^4)$. Plancherel gives
+$\|\Phi_E\|_2^2=\|E*E\|_2^2$ since $E\ge0$, proving \eqref{eq:envnorm}.
+
+\subsection{A bound for weighted squares}
+
+All unqualified integrals below run over $\mathcal B$. The absolute bounds following
+\eqref{eq:stochastic} justify interchanging integrals at fixed $L$.
+
+For any of our predictable integrands $f$, let $I=\int f\,dM$, write $I_{<p}$ for its value
+just before time $p^0$ and put $Q=\eps\int f^2\,dp$. Squaring across jumps gives
+\begin{equation}\label{eq:jumpidentity}
+ I^2-Q=2\int I_{<p}f(p)\,M(dp)+\eps\int f(p)^2\,M(dp).
+\end{equation}
+By the isometry $\E I^2=\E Q$, the second moments of the two terms are bounded
+by $4\E[(I^*)^2Q]$ and $\eps^3\int\E f^4\,dp$, where $I^*$ is the running
+absolute supremum. Conditioning at the first crossing of $u$ on a finite grid gives
+$u\Pr(I^*>u)\le\E[|I|\mathbf1_{\{I^*>u\}}]$ for the grid maximum. Integrate
+against $4u^2\,du$, use H\"older and refine the grid to obtain Doob's bound
+$\|I^*\|_{L^4(\Omega)}\le(4/3)\|I\|_{L^4(\Omega)}$.
+Cauchy--Schwarz now bounds the first term's second moment by $C(\E I^4\,\E Q^2)^{1/2}$.
+Absorbing a small multiple of $\E I^4$ gives
+\begin{equation}\label{eq:jumpfour}
+ \E I^4\le C\left(\E Q^2+\eps^3\int\E f^4\,dp\right).
+\end{equation}
+
+The coefficient of $\E Q^2$ in \eqref{eq:jumpfour} need not be close to one.
+To avoid paying it at every visit we estimate the effect of averaging the difference
+$I^2-Q$ over output positions. For $Y=H,Z$ let $Q_Y(x)$ be the bracket at fixed output $x$ and set
+$\Delta_Y=Y^2-Q_Y$. Write $P_4=1+\sup_{\mathcal B}\E H^4$. For every bounded
+deterministic weight $w$, extended by zero, we claim
+\begin{equation}\label{eq:weightedsquares}
+ \E\left|\int w\Delta_Y\right|^2
+ \le L^{o(1)}P_4\left(\|w\|_2^2+L\|w\|_\infty\|w\|_2\right).
+\end{equation}
+Each integrand defining $Y(x)$ has at most two terms $k(x,p)\xi(p)$ with
+$|k(x,p)|\le E(x-p)$ and $\xi=1$ or $H$. Put
+\[
+ C_w(p,u)=\int |w(x)| E(x-p) E(x-u)\,dx,\qquad b_w(p)=C_w(p,p).
+\]
+After integrating \eqref{eq:jumpidentity} against $w(x)$, the term with $f^2$
+has second moment at most $C P_4\eps^3\|b_w\|_2^2$ by the isometry. The other
+term is a sum of integrals of the form
+\[
+ \int \xi(p) I_p\,M(dp),\qquad
+ I_p=\int_{u<p}c(p,u)\chi(u)\,M(du),\qquad |c(p,u)|\le C_w(p,u),
+\]
+up to constant factors, with $c$ deterministic and $\chi=1$ or $H$.
+The isometry and Cauchy--Schwarz bound each second moment by
+$\eps P_4^{1/2}\int(\E I_p^4)^{1/2}\,dp$ even when $\xi(p)$ and $I_p$ depend
+on exactly the same past. By \eqref{eq:jumpfour} and Minkowski's inequality for
+the bracket,
+\[
+ (\E I_p^4)^{1/2}\le C P_4^{1/2}
+ \left[\eps\int C_w(p,u)^2\,du+
+ \eps^{3/2}\left(\int C_w(p,u)^4\,du\right)^{1/2}\right].
+\]
+Bound $C_w^4$ by $\|C_w\|_\infty^2 C_w^2$ and apply Cauchy--Schwarz in $p$.
+The full second moment is thus bounded by
+\[
+ C P_4\left(\eps^3\|b_w\|_2^2+\eps^2\|C_w\|_2^2+
+ \eps^{5/2}|\mathcal B|^{1/2}\|C_w\|_\infty\|C_w\|_2\right).
+\]
+Young's inequality gives $\|b_w\|_2\le\|w\|_2\|E\|_2^2$, and
+$\|C_w\|_\infty\le\|w\|_\infty\|E\|_2^2$. Expanding the square and extending
+the $p,u$ integrals to all spacetime gives
+\[
+ \|C_w\|_2^2\le\int_{\Rfour}\Phi_w(d)\Phi_E(d)^2\,dd
+ \le\|w\|_2^2\|\Phi_E\|_2^2.
+\]
+Now \eqref{eq:envnorm}, $\eps=L^{-2}$ and $|\mathcal B|\le L^{4+o(1)}$
+give \eqref{eq:weightedsquares}.
+
+\subsection{Fourth moments and the last bracket}
+
+Set $\mathcal Kf(x)=\eps\int a(x-p)f(p)\,dp$ with $a=\RR^2$, and
+$\mathcal G=(I-\mathcal K)^{-1}$. Both $\mathcal G$ and $\mathcal G^*$ have
+$L^\infty$ operator norm at most $\Lambda^2$ since
+$\eps\|a\|_1=1-\Lambda^{-2}$. Compensation gives $\E H=0$, so the isometry
+gives $\E H^2=\eps\int A(p,\cdot)^2\,dp+\mathcal K\E H^2$ and hence
+$\sup\E H^2\le\Lambda^2\eps\|E\|_2^2\le L^{o(1)}$.
+Before taking expectations the same expansion reads
+\[
+ Q_H=d+\mathcal K H^2=\mathcal Gd+\mathcal G\mathcal K\Delta_H,\qquad
+ d(x)=\eps\int\left[A(p,x)^2+2A(p,x)\RR(x-p)H(p)\right]dp .
+\]
+The second moment bound and Minkowski's inequality give
+$\sup_x\|d(x)\|_{L^2(\Omega)}\le L^{o(1)}$, also true for $\mathcal Gd$.
+By positivity, a row $w$ of $\mathcal G\mathcal K$ is bounded by a translate and reflection of
+$\sum_{n\ge1}(\eps a)^{*n}$ on full spacetime. Thus
+\[
+ \|w\|_1\le\Lambda^2,\qquad
+ \|w\|_\infty\le\eps\|a\|_\infty\Lambda^2\le L^{-2+o(1)},\qquad
+ \|w\|_2\le L^{-1+o(1)} .
+\]
+Equation \eqref{eq:weightedsquares} gives
+$\sup\E|\mathcal G\mathcal K\Delta_H|^2\le L^{-2+o(1)}P_4$. The jump term in
+\eqref{eq:jumpfour} for $H$ costs at most $C\eps^3\|E\|_4^4P_4$,
+of the same order. Hence $P_4\le L^{o(1)}+L^{-2+o(1)}P_4$, which closes
+the bound. For $Z$, use \eqref{eq:jumpfour} directly with
+$\sup\E Q_Z^2\le P_4\eps^2\|E\|_2^4$ and the same jump bound.
+
+For the last bracket define
+\[
+ w(p)=\eps\int B(q,p)^2\,dq,\quad
+ w'=\mathcal G^*w,\quad
+ w''(p)=2\eps\int w'(x)A(p,x)\RR(x-p)\,dx .
+\]
+All three supremum norms are at most $L^{o(1)}$. Since $\int Q_Z=\int w H^2$,
+centring $H^2=\mathcal G(\Delta_H+d)$ gives the exact identity
+\[
+ \int (Z^2-\E Z^2)=\int\Delta_Z+\int w'\Delta_H+\int w'' H .
+\]
+Each of the first two terms has second moment at most $L^{4+o(1)}$
+by \eqref{eq:weightedsquares}. In the third substitute the defining integral
+for $H$ and apply the isometry. Its second moment is at most
+$C\eps|\mathcal B|\|w''\|_\infty^2\|E\|_1^2(1+\sup\E H^2)\le L^{6+o(1)}$.
+Multiplication by $\eps^2$ proves \eqref{eq:bracketbounds}.
+
+\paragraph{The normal limit.}
+The martingale ending at $F/\sqrt{V_F}$ has terminal bracket $Q_F/V_F\to1$
+in mean square. Its jumps $j$ satisfy
+$\E\sum j^2=1$ and
+$\E\sum j^4=\eps^3 V_F^{-2}\int\E Z^4\le L^{-6+o(1)}$.
+Thus $\E\sum|j|^3=o(1)$ by Cauchy--Schwarz.
+Stop when the continuous bracket reaches two, an event of vanishing probability.
+For the stopped martingale $I_t$ and bracket $V_t$, apply the jump formula to
+$\exp(iu I_t+u^2 V_t/2)$ for fixed real $u$. The linear term has mean zero by
+compensation and the quadratic jump term cancels the $dV_t$ term in expectation.
+The remaining error per jump is bounded by $C_u|j|^3$ since $V_t\le2$.
+The terminal exponential therefore has expectation $1+o(1)$. The stopped
+bracket is bounded and converges in probability to one, so removing the stop
+gives
+\begin{equation}\label{eq:Fgauss}
+ \E e^{iu F/\sqrt{V_F}}\longrightarrow e^{-u^2/2},
+ \qquad F/\sqrt{V_F}\ \Longrightarrow\ \mathcal N(0,1).
+\end{equation}

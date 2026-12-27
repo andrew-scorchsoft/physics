@@ -1,0 +1,36 @@
+
+\subsection{How to read the threshold}
+For a prescribed tolerance $b>0$, define the crossing $X_b$ by $\sigma_T(X_b)=b$. Choosing $b$ as a fraction of $S_0$ gives a relative error test. In the limit $X_b=X_*+\gamma^{-1}\log b+o(1)$. At a displacement $u=\gamma(X-X_b)$ tending to any fixed real number, the probability of an error no larger than $b$ tends to
+\[
+ \Pr\{|Z|\le e^{-u}\}=2\Phi(e^{-u})-1,\qquad Z\sim\mathcal N(0,1).
+\]
+Here $\Phi$ is the standard normal distribution function. At $R=4$ the leading coefficient $1/\gamma$ is approximately $0.198519$. Moving $X$ by that amount changes the limiting noise scale by a factor of $e$. Using only $(\log T)/\gamma$ for the centre would miss the entire transition at this resolution.
+
+\begin{center}
+\begin{tikzpicture}[x=3.08cm,y=3.35cm,font=\small\sffamily]
+\foreach \y/\lbl in {0/0,.25/25,.50/50,.75/75,1/100}{
+ \draw[ink!16] (-2,\y)--(2,\y);
+ \node[left,ink] at (-2,\y) {\lbl\%};}
+\draw[ink!55,dashed] (0,0)--(0,1);
+\foreach \x in {-2,-1,0,1,2} \node[below,ink] at (\x,0) {$\x$};
+\draw[teal,very thick] plot coordinates {(-2.00,1.000000) (-1.95,1.000000) (-1.90,1.000000) (-1.85,1.000000) (-1.80,1.000000) (-1.75,1.000000) (-1.70,1.000000) (-1.65,1.000000) (-1.60,0.999999) (-1.55,0.999998) (-1.50,0.999993) (-1.45,0.999980) (-1.40,0.999950) (-1.35,0.999885) (-1.30,0.999757) (-1.25,0.999518) (-1.20,0.999100) (-1.15,0.998412) (-1.10,0.997337) (-1.05,0.995732) (-1.00,0.993438) (-0.95,0.990282) (-0.90,0.986091) (-0.85,0.980698) (-0.80,0.973955) (-0.75,0.965740) (-0.70,0.955965) (-0.65,0.944577) (-0.60,0.931563) (-0.55,0.916949) (-0.50,0.900795) (-0.45,0.883192) (-0.40,0.864255) (-0.35,0.844121) (-0.30,0.822939) (-0.25,0.800867) (-0.20,0.778066) (-0.15,0.754697) (-0.10,0.730914) (-0.05,0.706866) (0.00,0.682689) (0.05,0.658512) (0.10,0.634449) (0.15,0.610601) (0.20,0.587060) (0.25,0.563903) (0.30,0.541196) (0.35,0.518996) (0.40,0.497346) (0.45,0.476284) (0.50,0.455838) (0.55,0.436027) (0.60,0.416865) (0.65,0.398362) (0.70,0.380518) (0.75,0.363335) (0.80,0.346806) (0.85,0.330923) (0.90,0.315676) (0.95,0.301052) (1.00,0.287037) (1.05,0.273614) (1.10,0.260768) (1.15,0.248481) (1.20,0.236733) (1.25,0.225508) (1.30,0.214787) (1.35,0.204550) (1.40,0.194780) (1.45,0.185458) (1.50,0.176566) (1.55,0.168086) (1.60,0.160002) (1.65,0.152297) (1.70,0.144954) (1.75,0.137957) (1.80,0.131291) (1.85,0.124942) (1.90,0.118895) (1.95,0.113137) (2.00,0.107653)};
+\foreach \x/\y/\labeltext in {-1/.993438/99.3,0/.682689/68.3,1/.287037/28.7}{
+ \fill[rust] (\x,\y) circle(2.3pt);
+ \node[above right,ink] at (\x,\y) {\labeltext\%};}
+\node[below,ink] at (0,-.14) {Scaled distance from the tolerance crossing \quad $u=\gamma(X-X_b)$};
+\end{tikzpicture}
+\end{center}
+{\small\color{ink}\sffamily\textbf{Figure 1.} Limiting probability that a single reading is within tolerance. The curve evaluates the normal law. It contains no finite-density simulation data.\par}
+
+\subsection{Geometry and the growth rate}
+Boost along axis one at speed $V_b$. In the longitudinal plane the extreme points in laboratory coordinates are $(-1/2,1/2)$ and $(R+1/2,R-1/2)$. Their separation becomes $(D,0)$, since $(R+1)^2-(R-1)^2=4R$. The boosted time span bounds every proper separation and is attained on the closures at matching transverse positions. After translation and dilation to smearing units the two supports lie in $[0,DT]$, ordered in time. Call the transformed pulses $J_T,W_T$. Fix a box $\mathcal B$ of diameter $O(T)$ containing the entire causal hull on this slab. The intensity is now $1/\eps$.
+
+Write $\Lambda=\log L$. In the logarithmic band $X\asymp\Lambda$, choose $\lambda_L$ by
+\[
+ \RR(y)=e^{-\lambda_L y^0/L}r(y),\qquad a=\RR^2,\qquad
+ \eps\|a\|_1=1-\Lambda^{-2},\qquad v=\sum_{n\ge1}\eps^{n-1}a^{*n}.
+\]
+The left side of the normalisation decreases continuously with the positive rate. In the radial integral at proper time $s$, replacing $\sqrt{(t^2-s^2)_+}$ by $t$ costs at most $s$. Thus at any rate $\lambda$ in a fixed compact positive interval the left side is $\lambda_*^2/\lambda^2+O(L^{-1})$. This proves existence and uniqueness for large $L$ and $\lambda_L=\lambda_*+O(\Lambda^{-2})$. Restoring the exponential therefore costs $e^{\gamma X}(1+o(1))$.
+
+The proof separates three issues. We retain the exact dependence on counts at both ends, compute the variance of the resulting integral, then control its random conditional variance. The last step is what permits an inference about one sprinkling.
+
