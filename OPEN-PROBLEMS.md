@@ -202,6 +202,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D109 · What survives a minimum averaging length?](DIRECTIONS.md#d109) 🌱 Ours | Not linked to one yet |
 | [D120 · How many qubits must the other laboratory measure together?](DIRECTIONS.md#d120) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
+| [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 
 ## By area
 

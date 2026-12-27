@@ -68,6 +68,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D118 · How much fringe can one angular mode recover with a fractional power of the radiation modes?](#d118) | Idea | In the matched cloud model, if m grows as a to a fixed power α between zero and one, what limiting fraction of the incident fringe can one adaptive angular comparison mode recover? |
 | Not yet | [D119 · When do macroscopic counters hide every Bell signal?](#d119) | Done | Can one bound full statistical strength uniformly over measurement axes, including axes varying with system size, when an observer receives only noisy counts? |
 | Not yet | [D120 · How many qubits must the other laboratory measure together?](#d120) | Idea | In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed CHSH gap using independent disjoint blocks of size o(n)? |
+| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Idea | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -880,6 +881,22 @@ In F05 at count noise 0.05 times the fourth root of n, can Bob maintain a fixed 
 - **What we saw:** A single collective circuit works. The comparison with a Gaussian field rules out blocks smaller than order √n/log n.
 - **Closest published work:** Navascués and Wunderlich 0907.0372 establish a limiting Gaussian model for repeated measurements. Roditi 2611.07776 uses collective observables. Neither controls Bob’s block size for these noisy counts. Searched: 27 December 2026. See counts/FINAL-SEARCH.md on one-sided measurements, correlation depth, block measurements, Gaussian limits and macroscopic locality.
 - **Working notes:** [explorations/bell-settings/counts/BLOCKS.md](explorations/bell-settings/counts/BLOCKS.md)
+
+<a id="d124"></a>
+### D124 · Does a charged star in an uneven, accelerating trap give the exact gap?
+
+**Not scored yet · Idea**
+
+Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?
+
+- **Why it matters:** We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong.
+- **First step:** Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7.
+- **What would kill it:** The first shift has the wrong sign, or doesn't put the crossing of the weak gravity charge just above 6.
+- **Grows from:** [G32](PAPERS.md#g32), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
+- **What we saw:** explorations/charge-limit/why-close/REPORT.md: the leftover error is the same for every edge shape at lowest energy 4 to 6, so it belongs to the star and not to the edge.
+- **Closest published work:** 1709.07880, section V (opened), suggests a small charged black hole as the reason but calculates nothing. 1412.1830 (opened) has the hovering condition. Searched: 27 December 2026. The full search in explorations/charge-limit/why-close/PRIOR-WORK.md.
+- **Published problems it would move:** [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) (narrow it: It asks why the two limits agree so closely. This would calculate the difference.)
+- **Working notes:** [explorations/charge-limit/why-close](explorations/charge-limit/why-close)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

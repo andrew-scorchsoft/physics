@@ -276,6 +276,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R271](RESULTS.md#r271) For lowest energy 2, no shape of edge field tried pushes the peak of the critical charge above 0.98704 of the weak gravity charge. | None | [D113](DIRECTIONS.md#d113) |
 | [R272](RESULTS.md#r272) The peak of the critical charge passes the weak gravity charge for heavier particles: 1.00218 at lowest energy 7 with a 1/r^8 field, and 1.00178 at lowest energy 6 with a better field. | [C24](CLAIMS.md#c24) | [D113](DIRECTIONS.md#d113) |
 | [R273](RESULTS.md#r273) For lowest energy 8 and charges from 1.005 to 1.12 times the weak gravity charge, the smooth static solutions end at a finite field strength in an endless throat. At 1.15 and above, no end was found up to strength 35. | [C24](CLAIMS.md#c24) | None |
+| [R292](RESULTS.md#r292) In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | None | [D124](DIRECTIONS.md#d124) |
+| [R293](RESULTS.md#r293) Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | None | [D124](DIRECTIONS.md#d124) |
 
 ## The thread running through it
 

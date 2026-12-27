@@ -305,6 +305,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R274](#r274) | A round star in an endless throat, with no edge, gives the throat radius of those endings to about 0.1% up to 1.05 times the weak gravity charge. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
 | [R275](#r275) | The largest masses of the second branch in Hu, Liu and Pando Zayas (2012) are endless-throat endings. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
 | [R276](#r276) | In the self-interacting model of Brihaye, Console and Hartmann (2022), the curve that stops at e = 0.45 turns back and ends in an endless throat of radius 7.348. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R292](#r292) | In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field. | ✅ Proved | ✍️ Worked out again | [G32](PAPERS.md#g32) |
+| [R293](#r293) | Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R294](#r294) | For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4. | 🔢 Numerical |  | [G32](PAPERS.md#g32) |
+| [R295](#r295) | In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3). | ✅ Proved | ✍️ Worked out again | [notes](explorations/no-levitation/README.md) |
 
 ## Details
 
@@ -3185,3 +3189,43 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two programs, the second a referee's with a different method. Throats exist up to e²/α = 13/6, the large black hole condition, and none was found just above it.
 - **Weak point:** Our predicted radius, 6.00, was wrong. With a stronger self-interaction the throats stop at a lower charge, so the condition isn't general.
 - **Source:** [G32](PAPERS.md#g32)
+
+<a id="r292"></a>
+### R292 · ✅ Proved
+
+**In a static, electrically driven AdS4 space with no scalar, at any point where a tiny lump with mass equal to charge can rest, the three curvatures of the trap holding it add up to exactly 3, whatever the edge field.**
+
+- **Why:** Two lines from Maxwell's and Einstein's static equations. Checked with computer algebra and on exact solutions that aren't round.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It doesn't say that each curvature is positive, so a trap has to be checked separately. With no cosmological constant, Kunduri and Lucietti (1712.02668) have an equivalent equation.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r293"></a>
+### R293 · 🔢 Numerical
+
+**Two effects, one below the weak gravity charge and one above it, multiply to within 0.8% of the measured peaks of the critical charge for a 1/r^8 field, from lowest energy 2 to 7.**
+
+- **Why:** Predictions were frozen before any measured peak was opened: 0.9870, 0.9939, 0.9967, 0.9985 and 0.9996 against 0.9822, 0.9857, 0.9951, 0.9999 and 1.0022. Nothing is fitted.
+- **Weak point:** Multiplying the effects is a guess. It puts the crossing of the weak gravity charge near 8, not just above 6, and its one new test was off by about 1.4 points. It doesn't cover a dilaton.
+- **Used in:** [D124](DIRECTIONS.md#d124)
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r294"></a>
+### R294 · 🔢 Numerical
+
+**For a massless charged scalar in global AdS5, the two families of stars merge at e^2 = 10.531309, not at 32/3. For heavy scalars the ratio of merger charge to balance charge tends to 1 + c/Δ, with c = -0.1063 in AdS5 and +0.0514 in AdS4.**
+
+- **Why:** Shooting and collocation agree to about ten digits, and a referee's own code gives the same. The reduced heavy equations were derived twice and give the same c as the full ones.
+- **Weak point:** The value was already in print in other units (1301.2452). The heavy expansion is formal, not rigorous.
+- **Source:** [G32](PAPERS.md#g32)
+
+<a id="r295"></a>
+### R295 · ✅ Proved
+
+**In a static, purely electric region with one Maxwell field, no matter and zero or positive cosmological constant, a point charge with charge at least its mass has no strict minimum of energy to rest at, and if the constant Λ is positive it drifts off at a rate of at least √(Λ/3).**
+
+- **Why:** Its energy obeys an elliptic equation with the right sign everywhere, so the strong maximum principle forbids a minimum. Tested on a charged C-metric, a charged Curzon solution and others.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Magnetic fields, a second Maxwell field, matter at the point and rotation are outside it. The equal case with no Λ is known (1712.02668 and Rauch 2014). Nobody has checked the referee's extra steps on borderline cases and on the exact threshold.
+- **Source:** [notes](explorations/no-levitation/README.md)

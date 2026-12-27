@@ -663,10 +663,10 @@ One lab sees a single noisy count from many perfect Bell pairs. Can the other la
 
 A charged particle can stop an unhidden singularity from forming in a box-like universe, and the charge needed was reported to be exactly the one the weak gravity conjecture asks for. This checks that match for more particles and more shapes of field.
 
-**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It doesn't show an exposed singularity. No specialist review.
+**Verdict:** The match is close but not exact. Light particles need slightly less than the weak gravity charge, and heavy ones need more, because a condition from large black holes takes over. Numerical, and only for solutions that don't change with time. It gives a partial reason for the closeness, built on a rule for the trap that holds a small charged lump. It doesn't show an exposed singularity. No specialist review.
 
-- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276)
-- **What it leaves open:** Are these static solutions stable, and what do they turn into when they run out? Why is the charge needed so close to the weak gravity value? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
-- **Questions it raised:** [D113](DIRECTIONS.md#d113)
+- **Results:** [R270](RESULTS.md#r270), [R271](RESULTS.md#r271), [R272](RESULTS.md#r272), [R273](RESULTS.md#r273), [R274](RESULTS.md#r274), [R275](RESULTS.md#r275), [R276](RESULTS.md#r276), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293), [R294](RESULTS.md#r294)
+- **What it leaves open:** Are these static solutions stable, and what do they turn into when they run out? What sets the exact gap from the weak gravity value, and why does the match survive a dilaton? Is there a sharp ceiling over every shape of edge field? Do particles like electrons behave the same way when the field fades fast?
+- **Questions it raised:** [D113](DIRECTIONS.md#d113), [D124](DIRECTIONS.md#d124)
 - **AI used:** Claude
 - **Checks so far:** The turnover for light particles comes from three programs, and the peaks above the weak gravity charge from two. A referee rebuilt the heavy-particle throats, and another the 2022 star. Some numbers rest on one program, and the paper says which.
