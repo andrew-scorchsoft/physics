@@ -1,6 +1,6 @@
 # What the mirrored receiver sees at finite density
 
-D87 · 27 December 2026 · NUMERICAL · [Test plan](TESTS.md#d87-finite-mirrored-readouts) · [Search and interval method](PRIOR87.md) · [Ideal design](READOUT.md)
+D87 · 27 December 2026 · NUMERICAL · [Plan committed before sampling](https://github.com/andrew-scorchsoft/physics/blob/28e1134bef7a39aa3cef5ce99bd25a4860396d2d/explorations/detector-threshold/TESTS.md#d87-finite-mirrored-readouts) · [Search and interval method](PRIOR87.md) · [Ideal design](READOUT.md)
 
 **The predeclared five percentage point advantage fails at all tested settings.** The primary noiseless statistic beats chance by only $0.0969\pm0.0159$ percentage points. When the two endpoint windows have identical laws under both signs, none of the 20 comparisons separates from chance. We cannot attribute the full-model advantage to propagation alone. The [smooth interior result](BULK.md) addresses this distinction in the limit.
 
