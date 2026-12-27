@@ -1,0 +1,9 @@
+(3), (4): largest left/right, random: [0.059 0.485]
+   gradient search on (3): 0.367
+   gradient search on (4): 0.888
+(5): largest left/right: 0.013
+Flash model, sums over frames up to boost 10, 100, 1000, 10000 (du = sinh^2 deta dOmega):
+   a = 1.8: number      32.6       90.8        183        329 | energy       148   2.61e+03   4.17e+04   6.61e+05 | mean SQUARE of number, rate d^2 x (1/d)^2       606   6.28e+04   6.28e+06   6.28e+08
+   a = 2.2: number      19.7       34.3       43.5       49.3 | energy      77.6        604   3.92e+03   2.49e+04 | mean SQUARE of number, rate d^2 x (1/d)^2       606   6.28e+04   6.28e+06   6.28e+08
+   a = 3.2: number      7.26       7.88       7.92       7.92 | energy      19.7       34.3       43.5       49.3 | mean SQUARE of number, rate d^2 x (1/d)^2       606   6.28e+04   6.28e+06   6.28e+08
+   a = 4: number      4.13       4.19       4.19       4.19 | energy      8.61       9.74       9.86       9.87 | mean SQUARE of number, rate d^2 x (1/d)^2       606   6.28e+04   6.28e+06   6.28e+08

@@ -1,0 +1,14 @@
+1. (7), random Hermitian C, E, O: 3.0e-14   trace lost: 9.0e-16
+   kappa equals d^2/2 + (C^2+E^2)/8 + (i/4) C E, that is E strictly before C: 1.8e-15
+2. d=0.5: per unit (d+B)+(d+B)/4, <q^2> moves by 0.323965, wanted 4 lambda h^2/d = 0.324000; <q> by -3.3e-05
+2. d=0.1: per unit (d+B)+(d+B)/4, <q^2> moves by 1.619943, wanted 4 lambda h^2/d = 1.620000; <q> by -3.3e-05
+3. N's reading must not depend on what M does. Columns: largest change made by M | the reading itself
+   M after E, before C. N feels C, not the push                               1.7e-16 | 0.029
+   same, M between two halves of C (M in the past of one, N the future of another) 2.8e-16 | 0.032
+   M between two halves of E, N spacelike to C                                1.1e-16 | 0.006
+   M before all of E and C, N feels neither C nor the push                    2.2e-16 | 0.006
+   M after everything it can feel, N feels the push too                       1.6e-16 | 0.078
+   Checks that the test can fail:
+   same as line 1 but H left out                                              2.9e-02 | 0.030
+   M BEFORE E, and N feels C (M is then in N's past: a signal is allowed)     5.3e-02 | 0.032
+   M between E and C, N feels the push (M in N's past if M felt by C: allowed) 2.1e-02 | 0.065
