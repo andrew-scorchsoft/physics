@@ -1635,7 +1635,7 @@ verdict = "PROVED subject to the earlier G21 estimates. Population covariances w
 [[direction]]
 id = "D92"
 title = "Does self-gravity ever lower the share of a pulse that a black hole absorbs?"
-status = "idea"
+status = "active"
 question = "Send a finished spherical pulse of a massless scalar field at a Schwarzschild black hole. Is the fraction finally absorbed, with full self-gravity, always at least the fraction found for the same pulse as a test field?"
 why = "R212 and R215 compare only the best possible pulses. A statement for each pulse would turn calculations that ignore self-gravity into guaranteed lower bounds for this field."
 first = "Search for a counterexample with two independent codes: pulses 10 to 100 horizon radii long, very low reflection, energy comparable to the hole's mass, read well after the pulse ends. Only then try a proof."
@@ -1841,7 +1841,7 @@ searched = "27 December 2026. See observers/detprior.md and lastprior.md."
 [[direction]]
 id = "D108"
 title = "How many events resolve the second expansion?"
-status = "idea"
+status = "active"
 question = "Can one give a usable finite-density error bound for mixed counts with incomplete or statistically inferred labels?"
 why = "The counts exist in simulation code. Large weights could make sign recovery impractical."
 first = "Calculate the leading covariance on a regular round cut. Separate loss of a label from unknown global scale."
