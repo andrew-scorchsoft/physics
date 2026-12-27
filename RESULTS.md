@@ -168,6 +168,31 @@ None of this says whether a result matters, or whether specialists already know 
 | [R181](#r181) | Set t=Qμ/g and c=1+t. In R180 the scaled fixed-area inverse susceptibility D_Q=(Q²/g)(∂μ/∂Q)_h can be prescribed independently at every label in (t²/(2c), t), including a common value. In unit inputs this is (1/4, 1). | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
 | [R182](#r182) | The interval in R181 is necessary for a nonconstant scalar on a regular differentiable branch with nonnegative homogeneous form and a positive definite local energy Hessian. This includes turning profiles. Writing u_h=(h φ_b(h))²/4 gives the further necessary bound u_h<t(2+t)/(4c). | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
 | [R183](#r183) | With only the homogeneous form required, every finite D_Q<t can be prescribed independently on the same allowed area list in one action. At D_Q<t²/(2c) a monotone exterior with a regular charge variation has a negative longitudinal master eigenvalue at every sufficiently small positive momentum. Labels strictly above the threshold can simultaneously pass the full tests. | 🔗 Conditional | 👀 Read only | [G22](PAPERS.md#g22) |
+| [R126](#r126) | Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R127](#r127) | For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | ✅ Proved | 👀 Read only | [notes](explorations/named-problems/final-checks/typical-values) |
+| [R140](#r140) | Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R141](#r141) | For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R150](#r150) | At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
+| [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R171](#r171) | Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/radial.md) |
+| [R172](#r172) | The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/redshift.md) |
+| [R173](#r173) | Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/nesting.md) |
+| [R174](#r174) | A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/events.md) |
+| [R175](#r175) | In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/angular.md) |
+| [R184](#r184) | In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/scalar.md) |
+| [R185](#r185) | For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/matter.md) |
+| [R186](#r186) | For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/perturbations.md) |
+| [R187](#r187) | For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/infall.md) |
+| [R188](#r188) | One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/hedgehog.md) |
+| [R189](#r189) | In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/incoming.md) |
+| [R195](#r195) | For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/collision.md) |
+| [R196](#r196) | At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/timing.md) |
+| [R197](#r197) | At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tides.md) |
+| [R198](#r198) | On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/reversal.md) |
+| [R199](#r199) | With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/equivalence.md) |
+| [R200](#r200) | For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/quantum.md) |
 
 ## Details
 
@@ -1158,7 +1183,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Boosts give noise infinitely many places to enter, and far-boosted steps can't cancel each other. A blind agent proved a narrower version. The proof of the rate had a gap and was replaced. A fresh referee then read every step of the final proofs and found no gap. Later, an agent given only the question for smeared operators in four dimensions proved the growth its own way.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Used in:** [C19](CLAIMS.md#c19), [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31), [D38](DIRECTIONS.md#d38)
 - **Source:** [notes](explorations/named-problems/q0031/no-go)
 
@@ -1169,7 +1194,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Repeating a weight sums a power series, and the noise grows exactly when that series has a singularity at a finite point. A fresh referee read every step of the final proofs and found no gap.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
 - **Used in:** [D17](DIRECTIONS.md#d17), [D18](DIRECTIONS.md#d18), [D31](DIRECTIONS.md#d31)
 - **Source:** [notes](explorations/named-problems/q0031/escape)
 
@@ -1308,7 +1333,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Arrange many successive bends and rule out jumps across them. Control every adjacent pair by R123 and Poisson insertion before selection. Large products survive signed cancellations by exposing one box at a time. Two fresh AI readers checked Appendix F.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Used in:** [D40](DIRECTIONS.md#d40)
 - **Source:** [G13](PAPERS.md#g13)
 
@@ -1620,3 +1645,268 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The trial uses the G16 master form with strictly positive scalar slope. Physical reconstruction of negative master eigenmodes is separate. At equality the leading wave test is inconclusive.
 - **Used in:** [D69](DIRECTIONS.md#d69)
 - **Source:** [G22](PAPERS.md#g22)
+
+<a id="r126"></a>
+### R126 · ✅ Proved
+
+**Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability.**
+
+- **Why:** Take mixed differences at a guarded midpoint. Preserve jumps over boundary marks in each child. Dropping a selection indicator before Poisson insertion gives a comparison with independent children conditional on their geometry. For the capped logarithm the second moment of a shortfall contracts by 5/6. Separate AI readers checked the proof and the quantitative refinement.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An exponential lower bound in probability. R140 establishes convergence for signed weights. No practical onset time, conclusion about a median over a tube, or uniform estimate as smearing varies. No specialist review.
+- **Used in:** [D41](DIRECTIONS.md#d41)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r127"></a>
+### R127 · ✅ Proved
+
+**For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one.**
+
+- **Why:** Use actual sprinkled points with good forward connections. Apply the subadditive ergodic theorem to minus the log between successive such points. A second moment bound on pairs with nearly fixed proper separation transfers the upper estimate to prescribed endpoints.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Joining paths this way fails with signs. This result does not identify the exponent numerically or prove almost sure convergence along the entire observation ray. A separate AI reader checked the proof.
+- **Used in:** [D41](DIRECTIONS.md#d41)
+- **Source:** [notes](explorations/named-problems/final-checks/typical-values)
+
+<a id="r140"></a>
+### R140 · ✅ Proved
+
+**Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively.**
+
+- **Why:** Transfer a large interior response to boundary differences using a backwards stopping rule and separated paths. Repeated splitting then compares long intervals with averages of independent copies at a shorter scale. Fresh AI readers rechecked the proof after a correction to the neighbour test. Integer and decimal bounds agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review.
+- **Used in:** [D48](DIRECTIONS.md#d48)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r141"></a>
+### R141 · 🔢 Numerical
+
+**For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight.**
+
+- **Why:** Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth.
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r150"></a>
+### R150 · ✅ Proved
+
+**At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively.**
+
+- **Why:** Separate ordinary vertices, visited marks and skipped marks in the Poisson differences. Keep the mean convolution signed and integrate the volume common to two causal intervals. Poisson mass comparison and Mecke convert the integrated estimate to point and ray bounds. Separate readers audited the argument and the integer certificates. Independent numerical quadrature checked the sums.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review.
+- **Used in:** [D48](DIRECTIONS.md#d48), [D55](DIRECTIONS.md#d55)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r155"></a>
+### R155 · ✅ Proved
+
+**For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units.**
+
+- **Why:** The visited-step norm in D51 tends to s*/(2λ) under a time discount of λ√ε. The all-order estimate on changes in counts gives an integrable second moment just above that threshold. A Poisson mass comparison controls every fixed time. Theorem 4 supplies the lower bound. A reverse norm inequality gives a quantitative remainder for the limsup. Separate readers audited the link and the integer enclosures for both kernels.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The proof depends on the D49 and D51 working estimates linked in Appendix J. The quantitative error is for the limsup only. It does not establish equality of the fixed-noise RMS exponents. No specialist review.
+- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r156"></a>
+### R156 · ✅ Proved
+
+**Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate.**
+
+- **Why:** Two sets of empty pairs transfer D51's Gaussian estimate from a random displacement to prescribed endpoints. Time discounting makes every skipped-point error smaller than the retained scale. The midpoint comparison accumulates the errors on a geometrically shrinking branch. Independent readers tested the insertion law, shifts, overlaps, anti-concentration and accumulated loss. The four-point identity passed 768 exact finite tests.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review.
+- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r157"></a>
+### R157 · 🔢 Numerical
+
+**For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε.**
+
+- **Why:** 120 sprinklings at each noise level, with errors from resampling them. A second program that shares no code gives the same RMS at two settings within the errors, and the mean follows the exact averaged response.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r171"></a>
+### R171 · ✅ Proved
+
+**Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ.**
+
+- **Why:** The two radial metrics agree in freely falling coordinates. Radial pencils have zero tidal focusing. The separate static converse in rigidity.md shows what exact de Sitter distance and drift force under null convergence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only direct radial signals, clock times and infinitesimal beam distances match. The stress is engineered, the lifetime is finite and the hole does not evaporate. No specialist review.
+- **Used in:** [D63](DIRECTIONS.md#d63), [D64](DIRECTIONS.md#d64), [D75](DIRECTIONS.md#d75)
+- **Source:** [notes](explorations/horizon-information/radial.md)
+
+<a id="r172"></a>
+### R172 · ✅ Proved
+
+**The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive.**
+
+- **Why:** Exact light travel derivatives give opposite curvature signs despite possible agreement of the leading exponential. The note gives a three-epoch error test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires known types of motion and geometry. R171 defeats a general inference. It does not measure Hawking radiation.
+- **Used in:** [D64](DIRECTIONS.md#d64)
+- **Source:** [notes](explorations/horizon-information/redshift.md)
+
+<a id="r173"></a>
+### R173 · ✅ Proved
+
+**Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units.**
+
+- **Why:** The spacing and time constants are sharp in their separate classes. The first follows by comparing shell density to its mean. The second counts downward crossings of the horizon time curve.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs.
+- **Used in:** [C23](CLAIMS.md#c23), [D74](DIRECTIONS.md#d74)
+- **Source:** [notes](explorations/horizon-information/nesting.md)
+
+<a id="r174"></a>
+### R174 · ✅ Proved
+
+**A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum.**
+
+- **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
+- **Used in:** [D74](DIRECTIONS.md#d74)
+- **Source:** [notes](explorations/horizon-information/events.md)
+
+<a id="r175"></a>
+### R175 · ✅ Proved
+
+**In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%.**
+
+- **Why:** The screened spherical Green function has positive Taylor coefficients. Two projected moments give an error-tolerant test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The outgoing lapse matters. Even uniform infall gives uneven growth under changed slicing. These are local variations, not finite-time evolution.
+- **Source:** [notes](explorations/horizon-information/angular.md)
+
+<a id="r184"></a>
+### R184 · ✅ Proved
+
+**In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class.**
+
+- **Why:** The trace-free angular Einstein equation controls the scalar's angular gradient by the two mixed electromagnetic components. A displaced polar origin in an Einstein static solution realises equality.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data.
+- **Source:** [notes](explorations/horizon-information/scalar.md)
+
+<a id="r185"></a>
+### R185 · ✅ Proved
+
+**For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws.**
+
+- **Why:** Transverse pressure is strictly increasing with field magnitude. A per-law gap excludes the threshold. A smooth Maxwell completion with a self-dual action supplies the examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sharpness at zero vacuum energy uses different laws. The long positive-vacuum family varies classical flux, has two horizons and uses separate minimally coupled light signals. No collapse result.
+- **Used in:** [D75](DIRECTIONS.md#d75)
+- **Source:** [notes](explorations/horizon-information/matter.md)
+
+<a id="r186"></a>
+### R186 · 🔗 Conditional
+
+**For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters.**
+
+- **Why:** Both shifted mass matrices have a gap uniform in angular momentum near the limiting geometry. A time rescaling controls their integrated variation. The dipole variables are checked separately against the constraints.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the master reduction. The estimate controls its variables for prescribed data in the clock coordinates. It does not give uniform metric reconstruction, exterior preparation or nonlinear stability.
+- **Source:** [notes](explorations/horizon-information/perturbations.md)
+
+<a id="r187"></a>
+### R187 · ✅ Proved
+
+**For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H.**
+
+- **Why:** The forced geodesic equation bounds all pulse shapes. A smooth sequence attains the limit even as the peak dust tide vanishes. Thin shell quadrature and proper-time evolution check it.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A bound relative to a specific initial geodesic and family of spacetimes with classical null dust. It makes no evaporation or generic accretion claim.
+- **Source:** [notes](explorations/horizon-information/infall.md)
+
+<a id="r188"></a>
+### R188 · ✅ Proved
+
+**One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point.**
+
+- **Why:** A sequence of scalar minima sets the radial scale. A shear invariant controls both angular speeds while leaving the stress on the background unchanged.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The asymptotic scalar changes along the family. The action is defined for positive X and degenerates at the vacuum limit. No formation or coupled mode stability claim.
+- **Used in:** [D70](DIRECTIONS.md#d70)
+- **Source:** [notes](explorations/horizon-information/hedgehog.md)
+
+<a id="r189"></a>
+### R189 · ✅ Proved
+
+**In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required.**
+
+- **Why:** Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open.
+- **Used in:** [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/incoming.md)
+
+<a id="r195"></a>
+### R195 · ✅ Proved
+
+**For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero.**
+
+- **Why:** Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/collision.md)
+
+<a id="r196"></a>
+### R196 · ✅ Proved
+
+**At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass.**
+
+- **Why:** Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/timing.md)
+
+<a id="r197"></a>
+### R197 · ✅ Proved
+
+**At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P.**
+
+- **Why:** The scalar interference enters radial geodesic deviation with its sign. Integrating on the central geodesic gives the transfer per unit separation. Two grid sizes and both signs test the limiting values.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An infinitesimal laboratory, a fixed sample of the collision and a family of backgrounds. It is not an escape criterion for a finite system.
+- **Source:** [notes](explorations/horizon-information/tides.md)
+
+<a id="r198"></a>
+### R198 · ✅ Proved
+
+**On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem.**
+
+- **Why:** Split at minima, control the logarithmic derivative on each half, sum over unknown lengths and smooth limiting profiles. The capped half problem is known from rocket optimisation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An estimate along one ray before a caustic. It does not count horizons or construct stable matter.
+- **Source:** [notes](explorations/horizon-information/reversal.md)
+
+<a id="r199"></a>
+### R199 · ✅ Proved
+
+**With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H.**
+
+- **Why:** The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Source:** [notes](explorations/horizon-information/equivalence.md)
+
+<a id="r200"></a>
+### R200 · 🔗 Conditional
+
+**For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states.**
+
+- **Why:** The radial wave functions are complex conjugates. Coordinate integrals check the first 32 number probabilities and a smooth prescribed pulse tests convergence to the limiting shear.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics.
+- **Source:** [notes](explorations/horizon-information/quantum.md)

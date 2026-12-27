@@ -40,7 +40,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | 19 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](#d26) | Idea | One popular extension of Einstein's gravity adds a new field tied to curvature. The limit on it from 'no signal may arrive early' depends hugely on how close the test wave sits to the top of a black hole's barrier. Is there a version of the test that gives one definite number? |
 | 19 | [D28 · Can a horizon in real string theory hide its size from a finite set of flow tests?](#d28) | Dropped | We built pairs of charged horizons with different sizes that give identical answers to any chosen finite list of shearing tests. Their laws were made to order. Does any theory actually derived from string theory contain such a pair, with one law fixed in advance? |
 | 17 | [D18 · Does a quantum sum over discrete spacetimes cancel the noise that wrecks each one?](#d18) | Dropped | On a single random web of points, waves that obey relativity exactly grow without limit. Causal set theory really calls for a quantum sum over many webs. Does that sum cancel the growth in things you can measure, such as the size of the field squared? |
-| Not yet | [D31 · Does noise slowly break up every bound state on a random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own? |
+| Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -49,14 +49,25 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Idea | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
+| Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D55 · What is the leading weak-noise point rate with signed count weights?](#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
+| Not yet | [D56 · Does the root mean square have a limiting rate at fixed weak noise?](#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |
 | Not yet | [D57 · Can the fourth derivatives stay bounded in the charged horizon problem?](#d57) | Done | With the G20 bounds and decay through third order, do globally bounded fourth derivatives of both the scalar potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | [D60 · How much can a growing horizon tell us about the inside?](#d60) | Done | Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift? |
+| Not yet | [D63 · Can a stable matter theory reproduce the radial clock construction?](#d63) | Done | Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171? |
+| Not yet | [D64 · Do imperfect clock data still constrain a black hole's radial geometry?](#d64) | Idea | With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument? |
 | Not yet | [D67 · How low can the common charge response be with the coupled mode test?](#d67) | Done | Can every prescribed fixed-area inverse susceptibility strictly between 1/4 and 1 occur in the G22 construction while excluding growing modes at every momentum? |
 | Not yet | [D68 · Does bounded analytic continuation to a fixed strip restore finiteness?](#d68) | Idea | Add a uniform bound on U, Z and 1/Z throughout some complex strip about the real field axis to the G22 hypotheses. Can infinitely many areas still occur? |
 | Not yet | [D69 · Can a marginal charged brane pass the full longitudinal energy test?](#d69) | Idea | At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior with nonnegative homogeneous form have nonnegative longitudinal form at every nonzero momentum? |
+| Not yet | [D70 · Does the geometry react before the two pulses meet?](#d70) | Done | In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point? |
+| Not yet | [D74 · What has to change for a shrinking sphere to start expanding again?](#d74) | Done | Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray? |
+| Not yet | [D75 · How much expanding space can be copied inside a trapped region if we also match waves?](#d75) | Done | What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation? |
+| Not yet | [D76 · How much mass remains between two pulses sent from one exterior?](#d76) | Idea | For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ? |
 
 ## How scoring works
 
@@ -523,17 +534,17 @@ On a single random web of points, waves that obey relativity exactly grow withou
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
 <a id="d31"></a>
-### D31 · Does noise slowly break up every bound state on a random spacetime?
+### D31 · Does noise break up a bound state on a typical random spacetime?
 
 **Not scored yet · Idea**
 
-If spacetime is one fixed random web of points, does a wave held in a well always get noisier without limit, even when the wave is quiet on its own?
+If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average?
 
 - **Why it matters:** Atoms are bound states. If noise always wins, one fixed web can't hold an atom for ever, however fine it is, and only a quantum sum over webs could save it. The rate would be far too slow to see.
 - **First step:** Try to prove it in two dimensions. Use the averaged response with the well included, in place of the free one, in the equation for the mean square. Then check the predicted rate against simulations at three densities.
-- **What would kill it:** One well that binds where the mean square stays bounded, in a proof or in long runs.
+- **What would kill it:** One well that binds where the mean square stays bounded, or where the median over webs stops rising while the mean square grows, in a proof or in long runs.
 - **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
-- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density.
+- **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density. A later check of 6,000 webs (explorations/named-problems/final-checks/numerics/well_quantiles.out) found that rare webs drive this: by t = 228 the median had only gone from 0.087 to 0.124, and 1% of the webs supplied 64% of the mean.
 - **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
 
@@ -641,7 +652,7 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **Why it matters:** A model with a good mean and growing variance could still work for most observers if a few exceptional samples carried all the noise.
 - **First step:** Audit the law after adding points and the independence after conditioning. Try to bound the probability in any fixed interval.
 - **What would kill it:** A nonzero smeared kernel leaving positive probability in a fixed bounded range along an unbounded sequence of times, or a failure of the conditioning argument.
-- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. The typical exponential rate remains open.
+- **How it ended:** R123. Section 7 holds for a point source. A separate argument gives a polynomial lower scale and covers every nonempty finite sample of a compact source. R126 later gave a positive exponential lower bound.
 - **Grows from:** [R100](RESULTS.md#r100), [G13](PAPERS.md#g13)
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
@@ -666,16 +677,33 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one?
 
 - **Why it matters:** This separates growth on the exponential scale of the variance from slower amplification in most samples.
 - **First step:** Try a recursion that controls jumps over a fixed-size block without discarding all long edges globally. Test a finite signed layer rule before general smearing.
 - **What would kill it:** An admissible nonzero weight with log magnitude divided by T tending to zero in probability.
+- **How it ended:** Yes, in the precise lower-bound sense asked here. R126 gives a uniform bound O(T^−1/8) on interval probabilities at an exponential scale. R127 obtains a deterministic limiting log rate for bounded nonnegative weights.
 - **Grows from:** [R124](RESULTS.md#r124), [G13](PAPERS.md#g13)
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d41"></a>
+### D41 · Does the signed point response have a deterministic limiting log rate?
+
+**Not scored yet · Done**
+
+Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant?
+
+- **Why it matters:** A limit would let simulations estimate a reproducible rate at fixed smearing and compare it with variance growth.
+- **First step:** Test whether the comparison of boundary differences in Appendix G admits an upper estimate with sublinear loss. Start with a two-layer signed kernel.
+- **What would kill it:** Two subsequences with separated typical log rates at the same density and weight.
+- **How it ended:** Yes. Theorem 13 in G13 version 6 gives a deterministic, strictly positive and finite rate in probability. R140 also gives a formula and upper bounds. R141 checks which quantity Kaneko measured.
+- **Grows from:** [R126](RESULTS.md#r126), [R127](RESULTS.md#r127), [G13](PAPERS.md#g13)
+- **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
+- **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
 
 <a id="d42"></a>
@@ -709,6 +737,22 @@ For the orbit reaching the origin, do the B and C series give the same contribut
 - **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
 - **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
 
+<a id="d48"></a>
+### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
+
+**Not scored yet · Next**
+
+For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1?
+
+- **Why it matters:** A quantitative bracket would give a target for independent point-source simulations and help separate typical growth from rare-event contributions.
+- **First step:** Keep the phase and sign of the first skipped-mark kernel in Appendix I and combine it with the term visiting that mark. For the lower bound quantify the errors in (H9).
+- **What would kill it:** A lower error bound exceeding the entire bracket for every feasible slab size would rule out that approach.
+- **How it ended:** Partial. R150 gives upper bounds 1.38 and 1.28 at ε = 0.03. Refining the same sufficient test can improve either bound by at most 0.03.
+- **Grows from:** [R140](RESULTS.md#r140), [R150](RESULTS.md#r150), [G13](PAPERS.md#g13)
+- **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
+- **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
 <a id="d53"></a>
 ### D53 · Bound the second derivatives in the charged horizon problem
 
@@ -725,6 +769,37 @@ Under D42 with the Maxwell coefficient bounded above and away from zero, do glob
 - **Closest published work:** Promsiri et al. (2302.04654, Section III) use a growing Maxwell coefficient. The extremal limiting analysis of Goldstein et al. (0911.3586, Section 2.2) has different horizon data. Searched: 27 December 2026. G20 search included bounded curvature, vanishing derivatives through third order and higher regularity conditions.
 - **Working notes:** [papers/gravity/gravity-20](papers/gravity/gravity-20)
 
+<a id="d55"></a>
+### D55 · What is the leading weak-noise point rate with signed count weights?
+
+**Not scored yet · Done**
+
+Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero?
+
+- **Why it matters:** A matching bound would identify the scale of the instability for researchers varying smearing in point-source simulations.
+- **First step:** Combine the weighted point recursion in D51 with Appendix I.4 of G13. Check normalisations, summation over every order, and the order of limits.
+- **What would kill it:** A restriction to finite windows, a missing term from a skipped vertex, or a different resolvent normalisation could invalidate the comparison.
+- **How it ended:** Yes for both exact lists in Section 5. R155 and R156 identify s*/2 for the typical rate as well as both RMS exponents. G13 Theorem 15 gives certified intervals.
+- **Grows from:** [G13](PAPERS.md#g13), [R150](RESULTS.md#r150)
+- **What we saw:** The mass of the visited term in D51 equals the transform of the kernel in Proposition B4. D51 studies a different detector limit.
+- **Closest published work:** See G13 Theorem 4 and Proposition B4 and the D51 point estimates at ffd790a. Searched: See the G13 and D51 searches on weak noise, count corrections and retarded point responses.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
+<a id="d56"></a>
+### D56 · Does the root mean square have a limiting rate at fixed weak noise?
+
+**Not scored yet · Idea**
+
+For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε?
+
+- **Why it matters:** R155 controls only the leading term of both. Existence at fixed noise would allow a sharp comparison with the typical rate in R140.
+- **First step:** Pair the ordered expansions and split at their first common visited mark. Try to bound the signed remainder with no common visit using D51's expansion in blocks of one or two changed edges. Check whether the resulting renewal kernel has a unique leading singularity.
+- **What would kill it:** The remainder needs an integrable bound after damping, uniformly in the order. If that works, test for other singularities at the same real part. A pair of distinct subsequential log rates would refute the claim.
+- **Grows from:** [G13](PAPERS.md#g13), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
+- **What we saw:** In Appendix J.3 the reverse triangle inequality gives a quantitative estimate for the upper exponent only. Every pair with no common visit must skip each mark in at least one of the two expansions.
+- **Closest published work:** Proposition B4 treats the true-volume case, where the squared kernel already gives a positive renewal equation. The count corrections need not have one sign. Searched: 27 December 2026. See weak/wprior.md and the earlier D48 search on signed moments and shared intervals.
+- **Working notes:** [explorations/named-problems/final-checks/typical-values/weak](explorations/named-problems/final-checks/typical-values/weak)
+
 <a id="d57"></a>
 ### D57 · Can the fourth derivatives stay bounded in the charged horizon problem?
 
@@ -740,6 +815,53 @@ With the G20 bounds and decay through third order, do globally bounded fourth de
 - **What we saw:** G20 Sections 12 and 14 give a fourth derivative of log K proportional to k to the power −1/3 at the smooth horizon and preserve divergence at the exact matches.
 - **Closest published work:** Cadoni and Pani (1102.3820, Section 5) use quadratic laws outside the global bounds. Brihaye et al. (2504.01255, Section 2) use a bounded potential with a charged complex scalar and spherical horizon. Searched: 27 December 2026. G20 prior-work record covers fourth derivatives, Lipschitz control of third derivatives and bounds at every finite order.
 - **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d60"></a>
+### D60 · How much can a growing horizon tell us about the inside?
+
+**Not scored yet · Done**
+
+Does a fixed exterior bound the number or total area of stable nested marginal spheres? Can a record of growth distinguish a black hole from a cosmological horizon, or localise a disturbance? Can freely falling clocks inside see a cosmological redshift?
+
+- **Why it matters:** A numerical horizon finder can report several surfaces. We need a test of what their areas, lifetimes and angular response can actually measure.
+- **First step:** Check collapse models against prior work on multiple marginal tubes. Test finite time resolution and distinguish an event horizon from a marginal surface on a slice.
+- **What would kill it:** Reject examples with shell crossings, changes visible in the common exterior, a wrong stability sign, or an identification of marginal surfaces with separate event horizons. Check global endpoints for event horizon matches.
+- **How it ended:** R171–R175. Any finite experiment with freely falling radial clocks in exponential expansion can be copied inside a specially constructed black hole. Transverse tides and wave equations differ. Separate bounds cover nested surfaces, angular growth and matching horizon histories.
+- **Grows from:** [G12](PAPERS.md#g12)
+- **What we saw:** Andrew asked what happens when a black hole grows around another one. G12 asks what a finite measurement can recover. Here the measurement and spacetime are different.
+- **Closest published work:** Booth et al. (gr-qc/0506119) on trapped tubes and Ashtekar and Krishnan (gr-qc/0407042) on dynamical horizons. Searched: 27 December 2026. See the D60 search record and individual proofs.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d63"></a>
+### D63 · Can a stable matter theory reproduce the radial clock construction?
+
+**Not scored yet · Done**
+
+Can a fixed matter model with a well-posed evolution and controlled perturbations realise long finite intervals of the radial behaviour in R171?
+
+- **Why it matters:** The example specifies stress from geometry. A matter theory would tell us if a real instability prevents the imitation.
+- **First step:** Test magnetic nonlinear electrodynamics on the radial interval. Check the characteristic speeds and the transition to the exterior before studying collapse.
+- **What would kill it:** A forced loss of hyperbolicity or an exponentially growing physical mode would rule out that realisation.
+- **How it ended:** R184–R189. One fixed magnetic action works for long experiments with sufficient positive vacuum energy and passes a conditional linear test. A sharp infall bound measures what a falling clock loses. A different flat action works locally but admits large linear amplification from one exterior.
+- **Grows from:** [R171](RESULTS.md#r171)
+- **What we saw:** The radial pressure equals minus the density throughout the example. This saturates one energy inequality and does not imply stability.
+- **Closest published work:** Boonserm et al. 1910.08008 discuss matter decompositions of Kiselev metrics. Searched: 27 December 2026. See PRIOR.md for the geometry and limitations of the search. No claim that all candidate matter theories are unstudied.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d64"></a>
+### D64 · Do imperfect clock data still constrain a black hole's radial geometry?
+
+**Not scored yet · Idea**
+
+With finite errors in angular diameter distance and redshift drift over a finite interval, what best bound on affine focusing survives the R171 inverse argument?
+
+- **Why it matters:** This would tell simulation users when differentiating an observed clock record is worthwhile and when an apparent distinction is just noise.
+- **First step:** Replace each distance and drift by an interval, propagate the error in the integrated deficit in rigidity.md, and test sharpness against positive concave distance functions.
+- **What would kill it:** Two smooth null-convergent examples with arbitrarily close data but a fixed large difference in focusing would rule out uniform recovery in that regime.
+- **Grows from:** [R171](RESULTS.md#r171), [R172](RESULTS.md#r172)
+- **What we saw:** The exact estimate weakens at the last sampled radius and the clock curvature test loses contrast at small frequencies.
+- **Closest published work:** Uzan, Clarkson and Ellis 0801.0068 use distance and drift in cosmology. R171 uses a different static comparison. Searched: 27 December 2026. Searches on optical distance, drift and static spherical inverse problems. See PRIOR.md.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
 
 <a id="d67"></a>
 ### D67 · How low can the common charge response be with the coupled mode test?
@@ -786,6 +908,69 @@ At the exact G22 threshold D_Q=t²/[2(1+t)], can a monotone charged exterior wit
 - **What we saw:** G22 v2 Sections 17 and 28 realise the equality for the homogeneous test and identify the vanishing term in the longitudinal trial.
 - **Closest published work:** Maeda et al. (0809.4074, IV.15) have zero diffusion on a critical line with a different gauge coupling. Gladden et al. (2507.21346, 2.41) fix the leading sign. Neither decides this full form. Searched: 27 December 2026. AdS critical dynamics, marginal stability, diffusion and correlated stability. See G22 signed-response literature note.
 - **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
+
+<a id="d70"></a>
+### D70 · Does the geometry react before the two pulses meet?
+
+**Not scored yet · Done**
+
+In R189, what incident amplitude as a function of λ separates perturbative transmission from order-one backreaction at the meeting point?
+
+- **Why it matters:** Large linear gradients from bounded energy could be cut off by the very change of geometry they generate. This decides what an interior observer could see.
+- **First step:** Use spherical symmetry and evolve the scalar and area radius on intersecting null surfaces. Compare the change of the spherical mass and the location of the collision with the unperturbed minimum of −f.
+- **What would kill it:** Reject a claimed threshold if it depends on the null coordinate scale or compares the waves at events the perturbed clocks cannot reach.
+- **How it ended:** R195–R197 and R200. Smooth interior pulses separate the gradient and mass scales. Reversing one sign preserves the limiting mass and the ideal detector energy statistics while changing a measured phase. A tiny extra gap mass can prevent the collision.
+- **Grows from:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
+- **What we saw:** The invariant gradient grows at least as 1/λ, and the background metric coefficient at the meeting point has magnitude λ². The linear calculation freezes the geometry.
+- **Closest published work:** Dafermos and Shlapentokh-Rothman 1512.08260 treat linear blueshift at Kerr horizons. This example has no inner horizon. Searched: 27 December 2026. D63 PRIOR.md records searches on counterpropagating waves, inner horizons and mass inflation. We found no treatment of this particular family.
+- **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
+
+<a id="d74"></a>
+### D74 · What has to change for a shrinking sphere to start expanding again?
+
+**Not scored yet · Done**
+
+Can finite area readings bound the negative null convergence needed for repeated contractions and expansions on one radial light ray?
+
+- **Why it matters:** Switching the sign of the radial metric coefficient across a horizon can look like a change of time direction. An observable should decide which reversals really happened.
+- **First step:** Test ratios on a positive-radius segment, allow arbitrary endpoint slopes and compare with integrated null focusing.
+- **What would kill it:** An affine rescaling that changes the bound, a smooth cheaper profile, or a hidden use of a centre crossing would defeat the proposed test.
+- **How it ended:** R198. A finite radius record bounds the negative null curvature needed for repeated reversals. The one-sided control problem has a published solution under a different name.
+- **Grows from:** [R173](RESULTS.md#r173), [R174](RESULTS.md#r174)
+- **What we saw:** Andrew asked whether successive black holes alternate space and time, and whether a past horizon can resemble the beginning of a universe.
+- **Closest published work:** Bronnikov and Zaslavskii 0710.5618 on a null beginning. Borissova et al. 2606.22404 on defocusing. Searched: 27 December 2026. See the horizon notes on repeated horizons, finite samples and integrated null convergence.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d75"></a>
+### D75 · How much expanding space can be copied inside a trapped region if we also match waves?
+
+**Not scored yet · Done**
+
+What limits the size of a radial laboratory that agrees with exponential expansion on its clocks, optics, tidal accelerations and reduced spherical wave equation?
+
+- **Why it matters:** A single signal can be reproduced by changing a clock. Adding independent probes tests whether there is an intrinsic limit on the imitation.
+- **First step:** Let the sphere radius vary freely on the two-dimensional de Sitter metric. Impose the optical and wave conditions and check trapping and an exterior completion.
+- **What would kill it:** A coordinate-dependent width, missing null direction, or failure of a smooth black-hole completion invalidates a proposed sharp limit.
+- **How it ended:** R199. Constant curvature is necessary for the full match. The flat exponential example has a sharp width and no independent duration bound. A finite-error test survives with the radial metric fixed.
+- **Grows from:** [R171](RESULTS.md#r171), [R185](RESULTS.md#r185)
+- **What we saw:** Andrew asked which changes to clocks and rulers are equivalent to expansion and whether there is a maximum observable rate. R171 distinguishes its own two geometries with a wave.
+- **Closest published work:** The de Sitter geometry, conformal frame changes and regular black holes with de Sitter cores are established. See the horizon notes. Searched: 27 December 2026. Checked clock units, static and time-dependent spherical models, optical degeneracy and de Sitter cores. No claim of priority.
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="d76"></a>
+### D76 · How much mass remains between two pulses sent from one exterior?
+
+**Not scored yet · Idea**
+
+For the nonlinear one-exterior version of R189, can an early pulse seed an opposite flux of order ε² while the corrected mass in R196 stays of order λ² during the required delay when ε is much larger than λ?
+
+- **Why it matters:** This decides whether large interior gradients in R195 can actually be prepared from the outside or whether the geometry changes too soon.
+- **First step:** Propagate one pulse first. Fix the exterior time normalisation, measure both directional fluxes on the entry sphere, and use their signed balance to estimate the weighted mass on the long collar before scheduling a second pulse.
+- **What would kill it:** A uniform positive lower bound proportional to ε² on the weighted mass for every admissible preparation with that scattered flux would exclude this route. A bound on unsigned incident energy alone is insufficient.
+- **Grows from:** [R189](RESULTS.md#r189), [R195](RESULTS.md#r195), [R196](RESULTS.md#r196)
+- **What we saw:** The collision calculation needs an undisturbed gap. The delay bound with ongoing flux gives a quantitative way to test that assumption.
+- **Closest published work:** The linear scattering in R189 and the crossing-shell and Cauchy-horizon calculations compared in collision.md each leave out one part of the test. Searched: 27 December 2026. See D70 in PRIOR.md on smooth scalar crossflow, interior scattering and mass changes. We found no answer for this angular theory in the sources checked.
+- **Working notes:** [explorations/horizon-information/timing.md](explorations/horizon-information/timing.md)
 
 ## Add a direction
 

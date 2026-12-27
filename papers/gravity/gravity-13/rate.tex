@@ -1,0 +1,127 @@
+\section{Exponential growth in probability}
+
+We prove the following strengthening of Theorem~10.
+
+\thm{Theorem 12.} \emph{Under exactly the point-source assumptions of Theorem~10 there is a constant $\sigma>0$ such that}
+\[
+ \sup_{a\in\mathbb R}
+ \Pr\{|F_T-a|\le e^{\sigma T}\}=O(T^{-1/8}).
+\]
+\emph{The weights can have either sign. Under the assumptions of Corollary~11, for some $\sigma'>0$ the limiting probability of magnitude at most $e^{\sigma't}$ is $e^{-\rho|A|}$. Conditional on a nonempty active sample it is zero.}
+
+For the point source we use F.1--F.5 only. The strategy is to split a long interval near its midpoint. The two shorter responses will multiply. To get a linear lower bound on the logarithm we need to keep almost all the proper time in the split, and to avoid multiplying a fixed probability loss at every generation. We shall compare distributions of bounded logarithms, then bound the second moment of a shortfall. The cutoffs are local to each comparison.
+
+\sub{G.1. Keeping the boundary terms}
+The main difficulty is a path jumping across the point where we wish to split. We keep the dependence on two boundary points as part of the random variable.
+
+Take a core interval $I(l,r)$ of proper duration $S$. Optionally extend its left end to $u\prec l$ and its right end to $v\succ r$. Each added step has squared proper time in $[1,2]$, with arbitrary boost. At an unextended end set $u=l$ or $v=r$. In each added open interval prescribe exactly $k=\min\{j:U(j)\ne0\}$ distinct points in its central third diamond as in F.3, and no others. Elsewhere in $I(u,v)$ take an ordinary Poisson process of density $\rho$.
+
+Start with the chain sum from $u$ to $v$. At each extended end toggle the corresponding point $l$ or $r$ and take the present-minus-absent difference, taking the mixed difference if both ends are extended. Call the result $G$. With no extensions this is $F_S$. The choices of endpoints and prescribed points are called the geometry. All bounds below are uniform in this geometry.
+
+In the expansion over possible chains a toggled point can affect a term as a vertex or through an interval count. Thus each contributing chain has all its vertices comparable with every toggled point. Its random vertices lie in the core. \emph{Counts still include all points in the open edge interval}, even those incomparable with a toggled point. In particular we need the Poisson process on the extended diamond.
+
+Let $G_R$ use only edges of proper time below $R$. Uniformly for $S$ large,
+\[
+ \E |G-G_R|\le C\exp(CS-cR^4). \tag{G1}
+\]
+Indeed restrict to comparable chains before bounding the at most four terms of the difference. There are boundedly many choices of the fixed vertices, including those in the added intervals. Integrate the random core vertices by Mecke. For the first discarded edge the free Poisson volume is at least its volume minus the two prescribed interval volumes, hence at least $\pi R^4/24-O(1)$. Extra fixed points only reduce the envelope $Bq^j$. The remaining bound is the integral of $B^{n+O(1)}$ over ordered $n$-tuples in the core with intensity factors. F.1 bounds the sum by $Ce^{CS}$. In particular no boosted exterior duration enters this estimate.
+
+\sub{G.2. A uniform estimate at the bottom scale}
+For any real $a$ and $L\ge0$,
+\[
+ \Pr\{|G-a|\le L\}\le C(1+L)S^{-2/3}. \tag{G2}
+\]
+Repeat F.2--F.5 in the core rest frame with $h=S^{1/3}$, $R=h/10$. Use independent candidate and background processes in the core and the ordinary process elsewhere outside the prescribed intervals. Choose the angular patch so that the first step stays away from the incoming exterior spatial direction and the last step stays away from the outgoing exterior direction, where present. For example take a small cap about a unit vector orthogonal to both exterior spatial vectors. A zero spatial vector imposes no restriction.
+
+For an exterior step $e$ and its adjacent core step $d$ this gives $e\cdot d\ge c e^0 d^0\ge cS$. Hence any edge bypassing a toggled endpoint in a chain sensitive to all the marks is also discarded. Indeed it spans at least the last and first thirds of the adjacent steps, as in F.4. The same holds when several marks are skipped. With all marks visited, subdivisions of any of these steps give zero by minimality of $k$. The triple difference is therefore $U(k)^{4+j}$ with $j$ the number of extensions. The other estimates of F.2--F.5 involve only the core, and (G1) removes the cutoff. This proves (G2).
+
+\sub{G.3. Independent tests near the middle}
+Return to the core rest frame and use the same $h,R$. Place $J\asymp S$ spatial centres on a grid of spacing $100h$ inside a cube of side $S^{2/3}$ centred on the time axis. At each centre seek a triple $y,z,w$ as follows. Put $y,w$ in unit four-cubes at that spatial centre with centre times $S/2-2h,S/2+2h$. Require $y\prec z\prec w$ with both squared step lengths in $[1,2]$. All possible triples and their two inner diamonds fit in disjoint blocks of temporal and spatial radii $10h$ about the centres at time $S/2$. Distinct blocks have mutual spacelike distance greater than $R$. All blocks are in the core. Uniformly for these triples the two child core durations obey
+\[
+ S_1=\tau(l,y),\quad S_2=\tau(w,r),\qquad
+ S/2-C S^{1/3}\le S_i\le S/2 . \tag{G3}
+\]
+This follows by squaring, since the spatial offsets are $O(S^{2/3})$.
+
+Split the process in the core as in F.3. Require the three vertices to be candidates. In each of the two inner open intervals require exactly $k$ background points in the central third diamond, no other background points and no candidates. Impose no condition on the outer steps. Write $N$ for the number of such triples in one block. Its mean $\nu$ satisfies $c\le\nu\le C$, and $\E N^2\le C$. Indeed for fixed $y,w$ the $z$ volume is comparable to one by the rest-frame Jacobian in F.2, now using all angles. Every partial section is bounded since the outer cubes have volume one. The two inner tests have probabilities bounded below in the insertion integral. The matching argument of F.3 gives the second moment.
+
+Set $A_0=\lceil S^{1/4}\rceil$. When $N\le A_0$ select each possible triple with probability $1/A_0$, mutually exclusively, leaving the remaining probability for no selection. When $N>A_0$ select none. Use independent extra randomness in each block. These choices precede thinning. The number $M$ of selected triples is a sum of independent indicators. With $m_0=J\nu/A_0\asymp S^{3/4}$,
+\[
+ m_0(1-C/A_0)\le\E M\le m_0,\qquad
+ \Pr\{M<(1-2S^{-1/8})m_0\}=O(S^{-1/2}). \tag{G4}
+\]
+Use $\E[N\,1_{\{N>A_0\}}]\le \E N^2/A_0$ and Chebyshev. The normalisation tending to one in (G4) will matter.
+
+\sub{G.4. A product of two boundary differences}
+Reveal everything except the thinning coins on the selected triples. As in F.4, $G_R$ is a constant plus a sum of separate eight-entry tables. For one selected triple its full difference is
+\[
+       \Delta_y\Delta_z\Delta_w G_R=G_{1,R}\,G_{2,R}. \tag{G5}
+\]
+Here the left child has core $(l,y)$, inherits the old left end and has right extension from $y$ to $z$. The right child has core $(w,r)$, left extension from $z$ to $w$ and the old right end. Both use the parent's cutoff for this identity.
+
+Indeed each contributing chain must account for $y,z,w$. If it bypasses $z$, the edge crosses at least the last third of $y$ to $z$ and first third of $z$ to $w$, giving proper time at least $\tau(y,w)/3>R$. Thus only chains visiting $z$ remain. Their sum splits there, since no left edge can see a right vertex or conversely. Taking the remaining differences gives (G5). Neither $y$ nor $w$ has been assumed to be a vertex. This is precisely why the children have extensions.
+
+We now specify the law used for comparison. In one block integrate a candidate triple by Mecke with its inner tests, including the prescribed background positions, and divide by $\nu$. Mix these probability measures equally over the $J$ blocks. Call the resulting random geometry law $Q$. Conditional on this geometry take independent children with the laws of G.1. The old prescriptions remain fixed. This gives the inserted-triple law when all other candidates have ordinary fair coins. Indeed the two extended open diamonds $I(u,z)$ and $I(z,v)$ are disjoint, the two tested intervals become prescribed buffers and the rest is unrestricted Poisson. There is no conditioning on selection in $Q$.
+
+For any $D>0$ call a selected triple bad when its absolute difference in (G5) is at most $D$. Then
+\[
+ \E\,\#\{\text{bad selected triples}\}
+ \le m_0\,\Pr_Q\{|G_{1,R}G_{2,R}|\le D\}. \tag{G6}
+\]
+To see this, give all candidates independent coins. A triple's mixed difference ignores its own coins. It also ignores all other selected coins by block separation. Thus we can compute it with ordinary coins elsewhere, sum over all tested triples with selection factor $1_{\{N\le A_0\}}/A_0$, then drop the indicator. Mecke gives (G6). The inequality avoids treating a selected triple as an unbiased sample.
+
+\sub{G.5. Comparing distributions}
+Let $L\ge1$ and use $D=32L$. Each of the $s$ tables with difference above $D$ in magnitude has range above $8L$. The extreme-pair argument of F.5 bounds the conditional probability of $|G_R-a|\le L+1$ by $C/\sqrt{1+s}$, since $2(L+1)<8L$. For $M\ge1$ this probability is at most
+\[
+ 1-s/M+C M^{-1/4}.
+\]
+For $s<\sqrt M$ use the trivial bound one, and otherwise use the preceding estimate. Average on the high-count event in (G4), bound the expected bad count by (G6), and add the exceptional probability. The factor $1/(1-2S^{-1/8})$ costs only $O(S^{-1/8})$ in probability. By (G1) the parent and both children can each be untruncated with absolute error at most one except with probability $O(\exp(-cS^{4/3}))$. For the children this is under $Q$ and uses (G3). By (G2) either child has magnitude below two with probability $O(S^{-2/3})$. Otherwise truncation preserves at least half its magnitude. We obtain uniformly in $a,L$,
+\[
+ \Pr\{|G-a|\le L\}
+ \le \Pr_Q\{|G_1G_2|\le128L\}+C S^{-1/8}. \tag{G7}
+\]
+Thus the comparison has an additive probability error and coefficient one on the child probability.
+
+\sub{G.6. Accumulating the errors}
+For $b>0$ put
+\[
+ X=\min\{1,\log(\max(1,|G-a|))/(bS)\},\qquad
+ Z=(X_1+X_2)/2,
+\]
+where the children use their own durations, the same $b$ and centre zero. For $0\le x<1$, apply (G7) with $L=e^{bSx}$. Outside the small-child event above, $\log|G_i|\ge bS_i X_i$. By (G3),
+\[
+ \Pr\{X\le x\}\le \Pr_Q\{Z\le x+d_S\}+C S^{-1/8},
+ \qquad d_S=C S^{-2/3}+\frac{\log128}{bS}. \tag{G8}
+\]
+Integrating gives $\E X\ge\E_Q Z-d_S-C S^{-1/8}$. The constants are independent of $b$.
+
+Choose a large fixed $B_0$ and $b=\log B_0/(12B_0)$. On $B_0\le S\le 3B_0$ we have $e^{bS}\le B_0^{1/4}$, so (G2) gives $\E X\ge1-O(B_0^{-5/12})$. Above this range split until the child duration is in the range. For large $B_0$ each child lies between $S/3$ and $S/2$. The expectation at each split is bounded below by the smaller child expectation (infimum over allowed geometries), less the displayed errors. Along every branch the total loss is at most
+\[
+ C\big(B_0^{-1/8}+ B_0^{-2/3}+1/(bB_0)\big)
+\]
+by geometric summation backwards from the last split. Choose $B_0$ so large that $\E X\ge3/4$ uniformly for $S\ge B_0$. Fix it from now on.
+
+We finish by bounding the shortfall $Y=(5/8-X)_+$, where $x_+=\max(x,0)$. Markov's inequality applied to $1-X$ gives $\Pr(Y>0)\le2/3$. Cauchy--Schwarz thus gives $(\E Y)^2\le(2/3)\E Y^2$. Write $H(S)$ for the supremum of $\E Y^2$ over geometries and centres at duration $S$.
+
+Integrate (G8) against $2(5/8-x)$ on $[0,5/8]$. The shift contributes at most $C d_S$ by the Lipschitz bound on $(5/8-x)_+^2$ for $x\ge0$, using $(Z-d_S)_+$ in place of $Z$. Since $b$ is fixed, convexity gives
+\[
+ \E Y^2\le \E_Q[(5/8-Z)_+^2]+O(S^{-1/8})
+ \le \tfrac14\E_Q[(Y_1+Y_2)^2]+O(S^{-1/8}).
+\]
+Conditional on geometry the children are independent. In the cross term,
+$2\E Y_1\,\E Y_2\le(2/3)(\E Y_1^2+\E Y_2^2)$ with expectations at that fixed geometry. Thus
+\[
+ H(S)\le \tfrac56\sup_{S/3\le u\le S/2} H(u)+C S^{-1/8}.
+\]
+Since $(5/6)3^{1/8}<1$, induction on successively doubled upper limits gives $H(S)\le C' S^{-1/8}$. Indeed take $C'$ large enough on $[B_0,3B_0]$ and at least $C/(1-(5/6)3^{1/8})$. Finally $\Pr\{X\le1/2\}\le64H(S)$. This proves the point assertion with $\sigma=b/2$, even with the prescribed extensions. \qed
+
+\sub{G.7. Compact sources}
+Fix a finite nonempty source configuration. Use $p$, its angular patch and $T=t+O(1)$ from F.9, translating $p$ to the origin. Apply F.2--F.3 with an \emph{auxiliary} endpoint at $(T/2,\mathbf0)$, not inserted in the process. Use $h=(T/2)^{1/3}$ and $R=h/10$. Keep the geometric restrictions on all four steps but test the central backgrounds and absence of other candidates only on the first three, ending at $w$. Each group has expected count bounded below and bounded second moment. The variance bound for the total count still holds, since the only remaining overlap between groups is in the initial diamonds. As in F.3 the number of occupied groups tends to infinity in probability. Other sources are spacelike to $y$ and absent from these three intervals by F.9.
+
+Select one triple per occupied group before thinning. For the response at the \emph{actual} endpoint $x=(T,\mathbf0)$ the mixed difference of the truncated field in that group equals
+\[
+ J_p\,U(k)^2\,G_R^{\rm right}.
+\]
+Indeed every contributing chain must start at $p$. The bends force visits to $y,z$, while the first two steps cannot be subdivided. The right child starts at $z$, has left toggle $w$, core $(w,x)$ and no right extension. The open interval from $z$ to $w$ is prescribed as required. Its core duration is at least $T/2$ for all large $T$, since $w^0/T\to1/4$ and $|\mathbf w|/T\to1/4$. The other fixed sources are outside this child.
+
+Take $\sigma'=\sigma/4$. To count failures give every candidate an ordinary independent coin and compute each tested triple's difference by varying its three bits. For selected triples the values of all selected bits are immaterial by separation. The expected number of \emph{all} tested triples whose absolute difference is at most $32e^{\sigma't}$ is $o(m)$, where $m\asymp T^{4/3}$ is the group count. Indeed apply Mecke before selection as in (G6). For each inserted triple the tests on the first two steps are outside the right child. The third prescribes its buffer. Thus (G1) and G.6 bound the failure probability by $o(1)$ uniformly over these geometries for each fixed configuration, since $J_p U(k)^2\ne0$. Each group costs a bounded integral. By the same variance bound and $N^2\le M\sum_i N_i^2$ as in F.3, $m/M$ is bounded in probability on $M>0$ and $\Pr(M=0)\to0$. Hence the number of selected large differences tends to infinity in probability. The extreme-pair bound of G.5 and the finite-source truncation estimate of F.9 now give the assertion. Conditioning on the active sample and applying dominated convergence as in F.9 leaves precisely the empty-source probability. \qed

@@ -10,7 +10,7 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink}Andrew Ward\enspace / \enspace Discrete spacetime}
 \fancyhead[R]{\small\sffamily\color{teal}GRAVITY\enspace / \enspace 13}
-\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 4\quad\textperiodcentered\quad AI-assisted manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}27 December 2026, version 9\quad\textperiodcentered\quad AI-assisted manuscript}
 \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
 \setlength{\emergencystretch}{1.6em}
@@ -36,7 +36,7 @@
 \newcommand{\re}{\operatorname{Re}}
 \begin{document}
 \raggedbottom\thispagestyle{empty}
-{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V4 / \quad DECEMBER 2026}
+{\sffamily\small\bfseries\color{teal}AI-ASSISTED RESEARCH DRAFT\hfill GRAVITY 13\quad / V9 / \quad DECEMBER 2026}
 
 \vspace{8mm}
 {\sffamily\bfseries\fontsize{27}{32}\selectfont\color{ink}Why noise blows up on a\\random spacetime, and how to stop it\par}
@@ -45,13 +45,13 @@
 \vspace{4mm}
 {\large Andrew Ward\par}
 \vspace{4mm}
-\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Each step jostles the wave a little. Could a handful of extreme cases account for all the growth in the mean square? In four dimensions, for the smeared rules we study, even the median size of the response to a point source eventually beats every fixed power of time.
+\textbf{In plain words.} Imagine a wave crossing a spacetime made of points scattered at random. Could a handful of extreme cases explain why the root mean square grows so fast? For two four-dimensional wave rules, we find that a typical point response grows at the same leading exponential rate in the weak-noise limit. Reducing the noise parameter by a factor of four halves that rate to leading order.
 
-\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each field value depend linearly on earlier values. In any dimension $D\ge2$, for the class in Section~2 with an average weight not identically zero, the point response has variance growing at least exponentially. Corollary~3 extends this to compact sources. In $3+1$ dimensions we also bound the probability of a small response for non-zero, exponentially decaying count weights. See Section~8. \lab{PROVED} The typical exponential rate remains open.
+\textbf{1. Two measures of growth.} On a Poisson sprinkling of flat spacetime, let each value depend linearly on earlier values. In any dimension $D\ge2$, the point response has exponentially growing variance for the class in Section~2 with nonzero mean weight. Corollary~3 extends this to compact sources. In four dimensions the log magnitude per unit time converges in probability for nontrivial exponentially decaying count weights, even with changes of sign (Theorem~13). Theorem~15 gives the leading rate for two such rules. \lab{PROVED, computer-assisted}
 
 \textbf{2. The average doesn't tell you.} In $1+1$ dimensions we give two fields of mass $m$ with exactly the same average. In one, the mass is built into a bounded kernel, and the mean square dies away. In the other it's added by repeated insertion, and the mean square grows. Its rate is close to $m^3/4\rho$ when $m^2$ is much smaller than the density of points, $\rho$. \lab{PROVED}
 
-\textbf{3. Escape is rare, and we can say when.} Suppose the response is a power series in one such weight, the weight isn't zero when nothing lies between, and the series has a non-zero radius of convergence. If that radius is infinite, the noise stays below every exponential. If it's finite, the noise outgrows some exponential, again and again. So for a wide class of quiet kernels, adding a uniform mass by insertion spoils them at every value of the mass, with at most one exception. \lab{PROVED}
+\textbf{3. Escape is rare, and we can say when.} Suppose the response is a power series in one such weight, the weight isn't zero when nothing lies between, and the series has a non-zero radius of convergence. If that radius is infinite, the noise stays below every exponential. If it's finite, the noise outgrows some exponential, again and again. So for a wide class of quiet kernels, adding a uniform mass by insertion spoils them at every value of the mass for which the sum is defined, with at most one exception. \lab{PROVED}
 
 \tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Gupta~\cite{gupta} and Kaneko~\cite{kaneko} saw fields grow in simulations in September and October 2026, and Kaneko asked for the reason. The results concern classical fields in flat spacetime. The typical bound concerns a single observation point. Kaneko measured a different signal.}
 
@@ -80,9 +80,9 @@ The method isn't ours either. For the wave equation in $1+1$ dimensions with noi
 \sub{What we add}
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item A proof of growth for every $D\ge2$ and a wide class of weights that depend on order alone (Theorem~2). The main step is that noise in the \emph{counts} of elements can't cancel noise in their \emph{positions}, because the steps on either side of an element can be boosted apart.
-\item A lower bound on how fast it grows for smeared operators in $D=4$, in the limit of weak noise (Theorem~4), and the exact rate, in mean square, when true volumes replace counts (Proposition~B4).
+\item A general lower bound at weak noise in $D=4$ (Theorem~4). For the six- and eight-layer rules, the leading rate is exact both for typical magnitudes and for the root mean square (Theorem~15). With true volumes, Proposition~B4 gives the full mean-square rate.
 \item An exact pair of fields with the same average and opposite behaviour (Theorem~1), and a test for which functions of a weight are safe (Theorems 6 to 8).
-\item A bound on the chance of a small field in four dimensions, even for weights of changing sign (Theorem~10). It applies to every fixed smearing in (4).
+\item A deterministic limiting log rate in probability for signed point responses in four dimensions (Theorem~13), with interval bounds (Theorems~10 and 12). These apply to every fixed non-trivial smearing in~(\ref{smeared}).
 \end{enumerate}
 We found no earlier example of these after searching arXiv, INSPIRE, Zenodo, OpenAlex, GitHub and the web on 27 December 2026. We had no access to MathSciNet. We saw one GitHub repository with a relevant name whose contents we couldn't open (it's listed in the search records). The literature on random operators is large, and we can't claim to have covered it.
 
@@ -143,7 +143,7 @@ For small $m\ell$, the leading variance of $K$ is $\mu J_1(m\tau)^2/4$. Its stan
 You can also mix the two. Put $m_0^2$ in the kernel, $K=\frac12L_n(m_0^2/2\rho)$, and insert the remaining $m^2-m_0^2$. The average is still exactly $\frac12J_0(m\tau)$. By Theorem~2 the noise grows exponentially for \emph{any} non-zero amount inserted. In our runs at $\tau=40$, with $m=1$, inserting a quarter of $m^2$ multiplied the root mean square by about 4.6. Inserting all of it multiplied it by about 280. \lab{NUMERICAL}
 
 \section{Why the noise always wins}
-\thm{Theorem 2.} \lab{PROVED} \emph{Let $D\ge2$ and let $U=\tilde U+k(n)$ be in the class above, whose average $\Ub$ isn't identically zero. Then there are $\sigma,C>0$ with}
+\thm{Theorem 2.} \lab{PROVED} \emph{Let $D\ge2$ and let $U=\tilde U+k(n)$ be in the class above, whose average $\Ub$ isn't identically zero. Then there are $\sigma,C>0$, depending on $D$, $\rho$ and $U$, with}
 \[
  \E\,\phi(x)^2\ge \operatorname{Var}\phi(x)\ge C\,e^{\sigma\tau}\qquad\text{\emph{for all large }}\tau.
 \]
@@ -184,22 +184,51 @@ Their average is $\eps\bar f(V)$ with $\bar f=\sum_kb_ke^{-V}V^k/k!$. Let $\hat 
 
 The proof (Appendix~C) starts from an exact scaling: every averaged difference $\E D^n\phi$ is $\eps^{n+1}$ times something that doesn't depend on $\eps$.
 
-Kaneko found two operators, with 6 and 8 layers, whose averages are stable numerically. Khedayr~\cite{khedayr} has since proved it for the first. For these, $s_*/2$ is 1.259 and 1.040. We got the same values by three numerical routes. \lab{NUMERICAL}
+Kaneko found two operators, with 6 and 8 layers, whose averages are stable numerically. Khedayr~\cite{khedayr} has since proved stability for the first. Appendix~J checks both lists and identifies the coefficient in Theorem~4 for the actual random counts.
 
-\textbf{Limits.} We don't know how small $\eps_0$ is, and it's likely to be very small. So the theorem gives no bound at any particular $\eps$. That the true rate equals $\frac12s_*\sqrt\eps$ in the limit is a \lab{CONJECTURE}. (With volumes in place of counts it's proved, in Appendix~B7.) No simulation has tested the square-root law for the mean square at weak noise. For a different signal, above its onset, Kaneko found a rate that rises ``roughly linearly'' with $\eps$ (see below).
+\sub{When the lower bound is sharp}
+\thm{Theorem 15.} \lab{PROVED, computer-assisted} \emph{Use either list of signed coefficients in Appendix~J. Write $g$ for the typical log rate in Theorem~13, and $\gamma_-,\gamma_+$ for the liminf and limsup of $\log\E|\phi|^2/(2\tau)$ at late times. In units $\ell_k=1$,}
+\[
+ \boxed{\displaystyle\lim_{\eps\downarrow0}\frac{g}{\sqrt\eps}
+ =\lim_{\eps\downarrow0}\frac{\gamma_-}{\sqrt\eps}
+ =\lim_{\eps\downarrow0}\frac{\gamma_+}{\sqrt\eps}
+ =\frac{s_*}{2}.}
+\]
+\emph{The coefficient lies in $[1.259323971,1.259323973]$ for six layers and $[1.039822804,1.039822806]$ for eight.}
+
+This orders the actual rates for sufficiently weak noise. It also tells us why averaging each edge weight at its true volume gives the right leading RMS rate. In the expansion by inserted points, paths that pass through every inserted point set the leading scale. The changes to the weights of paths that skip those points are smaller in a weighted integral. Appendix~J converts that integral bound to a bound at one receiver. For typical values it takes a further step. Randomly placed pairs of points inside the interval transmit a large fluctuation to the prescribed receiver, despite cancellation. The proof also needs five working notes, which are kept with the paper as a \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-13/supplement}{supplement}.
+
+\textbf{Limits.} This gives the leading term as $\eps$ tends to zero. We do not know how small $\eps$ needs to be for a useful approximation. The two rates could differ at a fixed $\eps$. The proof's margins are only powers of $\log(1/\eps)$, so it says nothing about $\eps$ near 0.01 to 0.3, the range that has been simulated. Our own runs show that the law isn't a good guide there (Table~1).
+
+\noindent\begin{minipage}{\linewidth}
+\tabcap{1}{Growth of a unit point response in $D=4$ with count weights: slope of the log against proper time from $\tau=4$ to 7, per $\ell_k$, over 120 sprinklings at each $\eps$. The errors come from resampling the sprinklings. These are short-run slopes, not late-time rates. \lab{NUMERICAL}}
+\begin{center}\small
+\begin{tabular}{@{}lcccccc@{}}\toprule
+ & \multicolumn{3}{c}{Six layers} & \multicolumn{3}{c}{Eight layers}\\
+$\eps$ & RMS & Median & $\frac12s_*\sqrt\eps$ & RMS & Median & $\frac12s_*\sqrt\eps$\\\midrule
+0.05 & $0.22\pm0.02$ & $0.17\pm0.04$ & 0.28 & $0.17\pm0.02$ & $0.18\pm0.04$ & 0.23\\
+0.1 & $0.32\pm0.03$ & $0.37\pm0.05$ & 0.40 & $0.27\pm0.02$ & $0.33\pm0.04$ & 0.33\\
+0.2 & $0.53\pm0.02$ & $0.56\pm0.04$ & 0.56 & $0.41\pm0.02$ & $0.43\pm0.04$ & 0.47\\
+0.3 & $0.81\pm0.03$ & $0.80\pm0.04$ & 0.69 & $0.66\pm0.03$ & $0.65\pm0.04$ & 0.57\\\bottomrule
+\end{tabular}\end{center}
+\end{minipage}
+
+\medskip
+The median and the root mean square grow together in these runs, and the median stays near two-thirds of the root mean square, as it would for a Gaussian. So rare samples aren't what drives the growth over these times. But from $\eps=0.1$ to 0.3 the slope rises about 2.5 times, where $\sqrt\eps$ would give 1.73. Kaneko's rates rise 2.4 and 2.7 times over the same range, and they described the rise as roughly linear. So that behaviour isn't special to their signal, and Theorem~15 doesn't explain it. \lab{NUMERICAL}
 
 \sub{Is there a threshold? Kaneko's simulations}
 Kaneko~\cite{kaneko} started a field at 1 on an early layer of a sprinkled region and stepped it forward. For the two stable operators the signal grew when $\eps\ge0.1$ and fell when $\eps\le0.03$, with an onset at about 0.03 to 0.05. They were careful to add that whether the decay lasts ``is not settled by these simulations''. By Theorem~2 and Corollary~3, the mean square of the response to a source grows at every $\eps$ in the end. (Their starting layer isn't literally such a source.) The two don't conflict: the runs are finite, and their signal isn't a mean square. But we don't explain why the onset falls where it does.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{The choice of window matters.} Kaneko's signal is the median of $\phi$ over the elements in a central tube and a short time bin, averaged over sprinklings. In their published run, with count weights at $\eps=0.03$, fitting just the last four windows gives positive rates even for this signal ($+0.22$, $+0.16$). But that leans on the last window. Kaneko had already pointed out the rise there, and put it down to the narrowing region. Without it, windows 4 to 6 give $+0.10$ and $0.00$. With volume weights the signal falls over the last four windows ($-0.35$, $-0.09$). \lab{NUMERICAL}
+\item \textbf{Where signs matter.} Keep the same seven windows, tube and three sprinklings at $\eps=0.03$. With counts, replacing each bin median of $\phi$ by the bin median of $|\phi|$ changes the six-layer slope from $-0.08$ to $+0.06$ per $\ell_k$. Taking the absolute value \emph{after} each bin median but before averaging gives $-0.02$. For eight layers the three slopes in the same order are $-0.12$, $0.00$ and $-0.09$. This measures the effect of signs within bins and across samples in this run. It does not determine an asymptotic point-source rate, and with three sprinklings the scatter between batches is about 0.1. \lab{NUMERICAL}
 \item \textbf{Element RMS rises late.} They published one raw run, with $\eps=0.03$ and three sprinklings. Over all seven windows we recover their signal rates, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. Over the last four windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.06$ to $+0.10$. Over all seven windows the element rates are $+0.04$ to $+0.06$ and about zero. Kaneko notes that the last window is noisier because the tube narrows. Without it, windows 4 to 6 give $+0.10$ to $+0.11$ and $+0.05$ to $+0.08$. \lab{NUMERICAL}
 \item \textbf{Volumes instead of counts.} Kaneko also replaced each count weight by its average for the true volume. That leaves only noise in the elements' positions. Single elements still rise in all three sprinklings, at $+0.07$ to $+0.09$ and $+0.04$ to $+0.05$ over the same four windows. (Without the last window it's $+0.06$ to $+0.08$ and $+0.02$ to $+0.05$. Over all seven it's $+0.02$ to $+0.04$, and about zero.) So counts make the noise stronger, as Kaneko suggested. \lab{NUMERICAL} But for a unit source, position noise is enough on its own to make the mean square grow in the end. \lab{PROVED} With volume weights nothing can cancel the noise, and the proof of Theorem~2 gets shorter (Appendix~B7).
-\item \textbf{With volumes the rate is exact.} Proposition~B4 gives it at every $\eps$. \lab{PROVED} For 6 layers the root mean square grows at 0.120, 0.198, 0.334 and 0.520 per $\ell_k$ at $\eps=0.01$, 0.03, 0.1 and 0.3. For 8 layers it's 0.100, 0.168, 0.287 and 0.452. \lab{NUMERICAL} As $\eps\to0$ the rate approaches $\frac12s_*\sqrt\eps$, so with volumes the bound in Theorem~4 is the true rate. These are late-time rates for a unit source. Rates fitted over a short run are lower: from $\tau=2.5$ to 11.25 at $\eps=0.1$, the exact root mean square gives 0.23 and 0.19. Kaneko's signal, over a finite run, gave at most 0.12 there with volumes.
+\item \textbf{With volumes the rate is exact.} Proposition~B4 gives it at every $\eps$. \lab{PROVED} For 6 layers the root mean square grows at 0.120, 0.198, 0.334 and 0.520 per $\ell_k$ at $\eps=0.01$, 0.03, 0.1 and 0.3. For 8 layers it's 0.100, 0.168, 0.287 and 0.452. \lab{NUMERICAL} As $\eps\to0$ the rate approaches $\frac12s_*\sqrt\eps$, so with volumes the bound in Theorem~4 is the true \emph{leading} rate. At the values of $\eps$ listed here $\frac12s_*\sqrt\eps$ is only an approximation, and not a lower bound: for 6 layers at $\eps=0.3$ it's 0.690, against the exact 0.520. These are late-time rates for a unit source. Rates fitted over a short run are lower: from $\tau=2.5$ to 11.25 at $\eps=0.1$, the exact root mean square gives 0.23 and 0.19. Kaneko's signal, over a finite run, gave at most 0.12 there with volumes.
 \item \textbf{Their run can't show that the growth is exponential.} An AI agent who hadn't seen our result analysed it again. The rise survived a fixed tube, wider and narrower tubes, dropping the largest values, and using the whole region instead of a tube. But at late times a power of proper time fits nearly as well as an exponential. And with very narrow tubes, if the last window is left out too, the rise is lost in one or two sprinklings. \lab{NUMERICAL}
-\item \textbf{We get the same signal from our own program.} With Kaneko's definitions, a separately written simulation gives $+0.37\pm0.04$ and $+0.25\pm0.05$ at $\eps=0.1$ (Kaneko: $+0.38$ and $+0.29$), and $+0.96\pm0.07$ and $+0.82\pm0.06$ at $\eps=0.3$ ($+0.91$ and $+0.78$). For the smaller region at $\eps=0.03$ it gives $-0.17\pm0.03$ and $-0.18\pm0.07$ ($-0.24$ and $-0.30$), about two errors higher than Kaneko's. Each error is the scatter of three or four batches of Kaneko's size. \lab{NUMERICAL}
+\item \textbf{We get the same signal from our own program.} With Kaneko's definitions, a separately written simulation gives $+0.37\pm0.04$ and $+0.25\pm0.05$ at $\eps=0.1$ (Kaneko: $+0.38$ and $+0.29$), and $+0.96\pm0.07$ and $+0.82\pm0.06$ at $\eps=0.3$ ($+0.91$ and $+0.78$). For the smaller region at $\eps=0.03$ it gives $-0.17\pm0.03$ and $-0.18\pm0.07$ ($-0.24$ and $-0.30$), about two errors higher than Kaneko's. Each error is the scatter of three or four batches of Kaneko's size. In the larger region at $\eps=0.03$, the setting of the published run, we ran only two batches. They gave $+0.03$ and $-0.07$ for 6 layers (Kaneko: $-0.08$) and $-0.08$ and $-0.21$ for 8 ($-0.12$). So three sprinklings don't settle even the sign of the 6-layer rate there. \lab{NUMERICAL}
 \item \textbf{Single elements rise in our own runs too, but not at the weakest noise.} At $\eps=0.03$ in the larger region we ran six new sprinklings. Over the last four windows single elements rise in all six, at $+0.13$ and $+0.09$ on average with counts, and at $+0.10$ and $+0.07$ with volumes. In the smaller region the rates are $+0.05$ and $+0.02$ with counts, and $+0.01$ and $-0.02$ with volumes. At $\eps=0.01$, in the smaller region, they still fall in all three sprinklings, at $-0.10$ and $-0.14$ with counts. The theorem says that they must turn up later, in mean square, for a compact source. No run has shown that. \lab{NUMERICAL}
 \end{itemize}
-This answers part of Kaneko's open problem. Of the three causes they suggested, amplification by random weights is enough on its own, in mean square, with no unstable average and no edge effects needed: the averages here are stable, and the field at $x$ uses only elements between the source and $x$. We don't have their other quantities: the onset of their signal, the exact rate at a given $\eps$ when the weights use counts, or how it depends on the size of the region.
+This bears on Kaneko's open problem, but doesn't settle it. Of the three causes they suggested, amplification by random weights is enough on its own to make the late mean square grow for a compact source, with no unstable average and no edge effects needed: the averages here are stable, and the field at $x$ uses only elements between the source and $x$. We haven't separated the three causes in their finite runs, whose signal and starting layer are both different. Nor do we have their other quantities: the onset of their signal, the exact rate at a given $\eps$ when the weights use counts, or how it depends on the size of the region.
 
 \needspace{8\baselineskip}
 \section{How to stop it}
@@ -216,7 +245,7 @@ In $D=2$, $K=\frac12L_n(\mu)$ gives a free massive field with exactly the right 
 \begin{equation}\label{k4}
  K_m=\frac{\sqrt\rho}{2\pi\sqrt6}\,[\,n=0\,]-\frac{m\,J_1(m\tau_n)}{4\pi\tau_n},\qquad \tau_n=\Big(\frac{24n}{\pi\rho}\Big)^{1/4}.
 \end{equation}
-The first term is Johnston's massless propagator~\cite{johnston}. $K_m$ is bounded, so Proposition~5 applies. But in $D=4$ its average is only \emph{approximately} the continuum one. The largest error in the second term, compared with its size at $\tau=0$, which is $m^2/8\pi$, is 0.009 at $m\ell=0.3$ and 0.09 at $m\ell=1$. \lab{NUMERICAL} No bounded weight that depends on order alone can make it exact. The average of such a weight is analytic in $V$ at $V=0$, and the continuum function contains $\tau^2\propto\sqrt V$.
+The first term is Johnston's massless propagator~\cite{johnston}. $K_m$ is bounded, so Proposition~5 applies. But in $D=4$ its average is only \emph{approximately} the continuum one. The largest error in the second term, compared with its size at $\tau=0$, which is $m^2/8\pi$, is 0.009 at $m\ell=0.3$ and 0.09 at $m\ell=1$. \lab{NUMERICAL} No bounded weight that depends only on the order of the elements between $y$ and $x$ can make it exact. The average of such a weight is analytic in $V$ at $V=0$, and the continuum function contains $\tau^2\propto\sqrt V$.
 
 \sub{When is a stepped rule safe?}
 Many rules can be written as a power series in one weight. Repeated insertion is the geometric series. The exponential of the link matrix, studied by Hinrichsen and Kastrati~\cite{hk}, is another. There's a clean test. For a matrix $U$ of weights, let $F(U)=\sum_kF_kU^k$. Between two given elements this is a finite sum.
@@ -242,7 +271,7 @@ A mass is the case $\lambda=-m^2/\rho$. Examples:
 \end{itemize}
 
 \noindent\begin{minipage}{\linewidth}
-\tabcap{1}{Root mean square of the last example in $D=2$, $\rho=1$, from a unit source. New runs with fresh random numbers: 60 sprinklings up to $\tau=500$, then 8 up to $\tau=1500$. An earlier program written by a different AI agent gives the same pattern. \lab{NUMERICAL}}
+\tabcap{2}{Root mean square of the last example in $D=2$, $\rho=1$, from a unit source. New runs with fresh random numbers: 60 sprinklings up to $\tau=500$, then 8 up to $\tau=1500$. Separate programs give the same pattern, but not the same digits: at $m=1.1$ their late values differ from these by a factor of about 2. The last two columns rest on 8 sprinklings. \lab{NUMERICAL}}
 \begin{center}\small
 \begin{tabular}{@{}lcccc@{}}\toprule
 Mass & $\tau=230$ & 490 & 990 & 1470\\\midrule
@@ -283,13 +312,14 @@ In fact there's evidence the other way. A bound state never leaves the well, so 
 
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item At $\rho=1$ the mean square in the well rises from 0.095 to $12.8\pm4.4$ by $t=228$. The bound state's average alone would keep it near 0.07. Two runs of a separate program, written by a referee, gave $13.9\pm3.1$ and $15.7\pm3.5$. \lab{NUMERICAL}
-\item The growth rate is about $0.03/\rho$. Fitted rates times $\rho$ are 0.025, 0.024, 0.032 and 0.033 at $\rho=1,2,4,8$. Heavy tails make each uncertain by perhaps 20\%. The referee found 0.023 at $\rho=1$ and 2. \lab{NUMERICAL}
+\item \textbf{Rare sprinklings carry that growth.} We ran 6,000 new sprinklings at $\rho=1$. By $t=228$ the mean square had reached $11.2\pm1.3$, but the \emph{median} over sprinklings had only gone from 0.087 to 0.124. One per cent of the sprinklings supplied 64\% of the mean. In 1,500 longer runs the median was still only 0.27 at $t=456$, where the mean was in the thousands. With tails like these, the quoted errors understate the uncertainty. \lab{NUMERICAL}
+\item The growth rate of the mean square is about $0.03/\rho$. Fitted rates times $\rho$ are 0.025, 0.024, 0.032 and 0.033 at $\rho=1,2,4,8$. Heavy tails make each uncertain by perhaps 20\%. The referee found 0.023 at $\rho=1$ and 2. \lab{NUMERICAL}
 \item A leading-order estimate gives $0.029/\rho$. It must include the noise in the kernel as well as in the potential. Leaving that out gives half as much. \lab{CONJECTURE}
 \end{itemize}
-So with a force that binds, even a mass that's built in doesn't seem to keep the noise bounded.
+So with a force that binds, even a mass that's built in doesn't seem to keep the \emph{mean square} bounded. That isn't the same as saying that a typical sprinkling breaks up the bound state. In these runs the typical field hardly grew. The median does rise slowly, and we can't say whether it goes on rising.
 
 \section{Can rare samples explain the growth?}
-A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. The next result rules out even polynomially bounded typical magnitudes for a class of four-dimensional rules. Rare samples could still explain the exponential \emph{rate} of the mean square.
+A mean square can grow exponentially even if almost every sample is zero. For example, give the field the value $e^T$ with probability $e^{-T}$ and zero otherwise. Its mean square is $e^T$. Theorem~10 gives quantitative bounds on small values. Theorem~12 then rules out anything that extreme for the four-dimensional rules below. Rare samples might still make the mean square grow faster than the square of a typical magnitude.
 
 \thm{Theorem 10 (a point source).} \lab{PROVED} \emph{Fix $D=4$, a Poisson density $\rho>0$ and units of time and field. Use rule~(\ref{rule}) with real weights depending only on the interval count, $U\not\equiv0$ and $|U(j)|\le Bq^j$ for $B\ge1$, $0<q<1$. Insert a unit source at 0 and observe at $x=(T,\mathbf0)$. Write $F_T=\phi(x)$. For all sufficiently large $T$ and all $L\ge0$,}
 \begin{align}
@@ -312,40 +342,75 @@ One large path tells us little. Other paths can cancel it, and adding one point 
 
 This concerns one late observation on a random sprinkling. It gives neither eventual growth at every time on one sample nor a bound for Kaneko's median over a tube with early-layer data.
 
+\sub{How much of the growth is typical?}
+\thm{Theorem 12 (exponential lower bound).} \lab{PROVED} \emph{Under the hypotheses of Theorem~10, for some $\sigma>0$,}
+\[
+ \sup_{a\in\mathbb R}
+ \Pr\{|F_T-a|\le e^{\sigma T}\}=O(T^{-1/8}).
+\]
+\emph{For the sampled source in Corollary~11 we can take $L(t)=e^{\sigma't}$ for some $\sigma'>0$, retaining exactly the same empty-source probability in the limit.}
+
+For a point source take $a=0$ or $a=\E F_T$. Both the magnitude and the absolute deviation from the mean exceed an exponential with probability tending to one. Every fixed positive percentile of the magnitude eventually exceeds that threshold. In the other direction F.1, bounding every weight by $B$, gives $\E|F_T|\le C e^{CT}$, so a sufficiently large exponential is an upper bound with probability tending to one.
+
+\textbf{Why a different proof helps.} In Appendix~F each bend costs a little probability. With a number of bends proportional to time the errors overwhelm that estimate. Appendix~G instead splits the interval in two, then repeats the comparison at shorter durations. Paths can jump over a proposed split. We keep their contributions at the two edges of each smaller problem. This lets us compare the logarithm of the response with the sum of two independent logarithms for fixed split geometry. Halving the duration keeps the total error under control.
+
+\sub{Does a typical point response have a definite rate?}
+\thm{Theorem 13 (signed weights).} \lab{PROVED} \emph{Under the point-source hypotheses of Theorem~10 there is a deterministic $g=g(\rho,U)$ with $0<g<\infty$ such that}
+\[
+ \frac{\log |F_T|}{T}\longrightarrow g\quad\text{in probability}.
+\]
+\emph{With $\log(1+|F_T|)$ in the numerator, convergence also holds in every finite $L^p$, $p\ge1$.} We take $\log0=-\infty$ in the first statement. Here $g$ is a number, distinct from the mean response function in~(\ref{avg}).
+
+Thus for any fixed $\delta>0$, the magnitude lies between $e^{(g-\delta)T}$ and $e^{(g+\delta)T}$ with probability tending to one. This does not fix the sign, the fluctuations about this scale or the growth rate of the mean square. Nor does the proof say how late is late enough. Its estimates only take effect at astronomically large $T$, far beyond any simulation.
+
+For positive weights one can join large paths through actual sprinkled points. With signs even one intervening point can spoil this argument. For example $U(0)=1$, $U(1)=-1$ gives a direct term of $-1$ and an indirect term of $+1$. Appendix~H works backwards from a large response to find many chances to transmit it across a short extra portion of the interval. This lets us compare a long response with averages of independent shorter log magnitudes. A subsequence approaching the largest limiting mean then forces the same rate at every sufficiently large duration.
+
+Equation (H10) expresses $g$ as a limit of finite integrals. The absolute-weight bound (H11) gives $g\ell_k<2.04$ for six layers and $g\ell_k<1.91$ for eight at $\eps=0.03$. Appendix~I improves both bounds by keeping cancellations in the mean and measuring how much two causal intervals overlap.
+
+\thm{Theorem 14 (upper bounds).} \lab{PROVED, computer-assisted} \emph{At $\eps=0.03$ the two count rules in Section~5 satisfy}
+\[
+ 0<g\ell_k<1.38\quad\text{(six layers)},\qquad
+ 0<g\ell_k<1.28\quad\text{(eight layers)}.
+\]
+\emph{The upper bounds also hold for the upper log rate of the root mean square, and almost surely for the upper log rate along a fixed observation ray.}
+
+These are ceilings at $\eps=0.03$, and probably very loose ones. With volumes in place of counts the exact RMS rates there are 0.198 and 0.168, about seven times lower. We cannot infer which actual rate is lower there, even though Theorem~15 orders them for sufficiently small $\eps$. Kaneko's initial layer and signed tube median remain separate questions.
+
 \section{Limits, checks and open questions}
 \sub{What this doesn't cover}
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Flat spacetime only.} The growth uses steps with enormous boosts. Curvature, a finite age, or any failure of Lorentz symmetry at extreme boosts could cut it off.
 \item \textbf{A classical field on a fixed sprinkling.} In a quantum theory of causal sets one sums over orders, and the noise might cancel. At any finite order in a mass or coupling, nothing here grows exponentially. The growth belongs to the full sum.
-\item \textbf{Typical growth.} Section~8 needs a decaying count weight in four dimensions. The variance result has wider scope.
+\item \textbf{Typical growth.} Section~8 assumes an exponentially decaying count weight in four dimensions. The variance result has wider scope.
 \item \textbf{A uniform background.} Most known elementary masses come from a uniform Higgs field. Our cure needs that mass inside the kernel, and we know no rule for changing the kernel when the background changes.
 \item \textbf{Other kernels.} That \emph{every} quiet kernel that depends on order alone is spoiled by some uniform mass is a \lab{CONJECTURE}. We cover bounded functions of the count and entire functions of one weight.
 \end{itemize}
 
 \sub{How it was checked}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item \textbf{Proofs.} AI agents that hadn't seen our reasoning tried to break earlier versions. They found that the first proof of Theorem~4 had a gap, and that a side claim about escape was false. The proof here is a new one. Two more agents then read this paper cold, half each. They found no error in a theorem. They found one constant with too wide a range, in the proof of Theorem~6(b), and one false remark, about potentials that bind. They also asked for missing conditions and more careful wording. A further agent checked the changes made after that, including Proposition~B3, and found no error in the mathematics. Proposition~B4 was added later. Another fresh agent found no error in it, and its own simulation matched the formula for $\E\,\phi^2$ within about 1\%. One more agent was given only the question, for smeared operators in $D=4$. It reached the conclusions of Theorem~2 and Corollary~3 with its own proof. A later review found a false inequality in the proof of Theorem~4, for obtuse angles, that all of these had missed. The theorem stands. A further agent checked that correction, and the others made with it, and found no error in the mathematics.
-\item \textbf{Typical values.} Separate AI checks examined the angular packing, conditioning, possible jumps over several bends and the accumulation of errors in Appendix~F. Two ways of evaluating the four-edge identity agree in 512 finite cases. That calculation checks the algebra only.
-\item \textbf{Exact formulas.} We compared Theorem~1 with direct simulation at five times, from $\tau=6$ to 60. All ten numbers agree within their errors.
-\item \textbf{Simulations.} AI agents wrote separate programs for Table~1 and for the binding well. For Table~1 they agree on the pattern. For the well they agree on the numbers within their errors, where both were run.
-\item \textbf{Earlier work.} Two AI agents searched, one for each half of the paper. A third opened every source then in the list, except the one marked, and asked for 17 corrections. Sources added after that were checked by other agents, some of them from the abstract only.
+\item \textbf{Proofs.} AI reviewers found a gap and later an incorrect angle bound in the proof of Theorem~4. Both were fixed. Other corrections concerned Theorem~6(b), a false side claim about escape and a remark on binding potentials. A separate argument recovered Theorem~2 and Corollary~3 for four-dimensional smeared operators.
+\item \textbf{Typical values.} Independent AI readers checked the conditioning and jumps over marks in Appendices~F and G. Exact finite calculations checked the four-edge identity in 512 cases and the product in (G5) in 24. These test local algebra only. The review of Appendix~H found a missing margin at one tip and an angle condition that needed a frame specified. Both have been corrected.
+\item \textbf{Rates.} Separate AI readers checked Appendix~I, the use of the linked estimates in Appendix~J, the jumps over the selected points, and the accumulation of errors. Integer interval calculations enclose the two coefficients. The four-point identity passed 768 exact tests.
+\item \textbf{Simulations.} Theorem~1 agrees with simulations at five times. Separate programs reproduce the pattern in Table~2, though late values at $m=1.1$ differ by a factor of about 2. They agree on the binding well within the errors quoted. A separate simulation matched Proposition~B4 within about $1\%$. Two programs that share no code agree on the point responses behind Table~1.
+\item \textbf{The whole of version 8.} Five fresh AI referees took one block of proofs each, and found no error in a theorem. They did find claims that went further than the evidence, above all about bound states. Version 9 corrects those.
+\item \textbf{Earlier work.} The source checks led to 17 requested corrections. Some later sources could be checked only from the abstract. Details are in the review records.
 \item \textbf{Nobody outside this project, and no specialist, has checked anything here.}
 \end{itemize}
 
 \sub{What this leaves open}
 \begin{enumerate}\setlength{\itemsep}{1pt}
 \item \textbf{Is there a quiet rule for a mass that changes from place to place?} That's what a Higgs field would need. We have one only for a mass that never changes.
-\item \textbf{Does noise break up every bound state on a fixed sprinkling?} One simulated well suggests so, very slowly. A proof would use the averaged response with the well included, in place of $h$.
+\item \textbf{Does noise break up a bound state on a \emph{typical} sprinkling?} In one simulated well the mean square grows, but rare sprinklings drive it, and the median hardly moves. A proof for the mean square would use the averaged response with the well included, in place of $h$.
 \item \textbf{Does a sum over causal sets cancel the growth?}
-\item \textbf{Does $|\phi|$ exceed $e^{cT}$ with probability tending to one for some $c>0$ in Theorem~10? What survives averaging over a detector?}
-\item \textbf{Is $\frac12s_*\sqrt\eps$ the true rate at weak noise when the weights use counts?} It is when they use volumes.
+\item \textbf{At fixed smearing, is there a gap between the typical and RMS rates?} Does the RMS rate itself converge?
+\item \textbf{How does a finite detector change the rate?} Theorem~15 concerns an inserted point source and one inserted receiver.
 \end{enumerate}
 
 \sub{What would change our mind}
-A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~1 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
+A rule in the class of Section~2, with an average that isn't identically zero, whose mean square can be shown to stay bounded would refute Theorem~2. (A long run that stays quiet isn't enough, as Table~2 shows.) Either half of Theorem~1 can be tested in an afternoon: at $m=\rho=1$ and $\tau=24$, it predicts mean squares of 0.00395 and 3.91 for two fields with the same average. An earlier paper with any of these results would change what we claim as ours.
 
 \sub{Code and records}
-The code, referee reports, search records and failed attempts are in the public repository, in \texttt{explorations/named-problems/}. The final checks are in \texttt{final-checks/} there.
+See the \href{https://github.com/andrew-scorchsoft/physics/tree/main/papers/gravity/gravity-13}{paper and review records} and the \href{https://github.com/andrew-scorchsoft/physics/tree/main/explorations/named-problems/final-checks/typical-values}{typical-value checks and non-negative case}.
 
 \newpage
 \appendix
@@ -428,7 +493,7 @@ $(\chi_+*\chi_-)/W^2$ is a bounded probability density with compact support. By 
 \sub{B6. Smooth sources (Corollary 3)}
 Let $\bar\phi=\E\phi$. If $\bar\phi$ were zero almost everywhere, then so would be $J=\bar\phi-\Ub*\bar\phi$. So there is a compact set of positive volume on which $|\bar\phi|\ge\kk'>0$. Take $z_1$ in it. A chain that starts at a point of $\operatorname{supp}J$ not at or before $z_1$ doesn't contribute to $D_{z_1}$. So region~1 becomes the part of the past of $z_1$ that is at or after $\operatorname{supp}J$, whose volume is bounded. The sum of averaged pieces that reach $u$ there is $\bar\phi(u)$, which is bounded, and $c_2=\bar\phi(z_1)$.
 
-Work in the frame of $\hat n$. Take $\zeta_2\in C_+$ but with energy in $[E_1,E_1^2]$, and later steps alternately in $C_-$ and $C_+$ as before, with $E$ chosen so that their own jump terms add up to at most $\theta/2$. For jumps out of region~1, let $u=z_1-p$. The points with $\tau(p)<\delta$ have small measure. The rest lie in a compact set inside the open light cone, so $p\cdot\zeta\ge a_\delta\zeta^0$ for every causal $\zeta$. As in Lemma~B2, the norms of these jumps satisfy $\sum_mb^m\eta^{(1)}_m\to0$ as $E_1\to\infty$ with $E$ fixed. (For $m=1$ use $p\cdot q$. For $m\ge2$ use $\tau^2\ge2p\cdot\zeta_2$, and for $m\ge3$ also $\tau\ge a_3mE$, so that Lemma~B1 bounds the tail of the sum.) Choose $E_1$ so that they add at most $\theta/2$. Then B4 runs from $c_2$, and in B5 the first two steps shift $x$ by a bounded amount. The added point $z_1$ ensures positive order in (\ref{chaos}), so this again bounds the variance. \qed
+Work in the frame of $\hat n$. Take $\zeta_2\in C_+$ but with energy in $[E_1,E_1^2]$, and later steps alternately in $C_-$ and $C_+$ as before, with $E$ chosen so that their own jump terms add up to at most $\theta/2$ and so that $\sum_mb^m\kk_m(a_3mE)$, used below, converges. For jumps out of region~1, let $u=z_1-p$. The points with $\tau(p)<\delta$ have small measure. The rest lie in a compact set inside the open light cone, so $p\cdot\zeta\ge a_\delta\zeta^0$ for every causal $\zeta$. As in Lemma~B2, the norms of these jumps satisfy $\sum_mb^m\eta^{(1)}_m\to0$ as $E_1\to\infty$ with $E$ fixed. (For $m=1$ use $p\cdot q$. For $m\ge2$ use $\tau^2\ge2p\cdot\zeta_2$, and for $m\ge3$ also $\tau\ge a_3mE$, so that Lemma~B1 bounds the tail of the sum.) Choose $E_1$ so that they add at most $\theta/2$. Here $a_3$ and $b$ don't depend on $J$, and only $E_1$ does, which is why $\sigma$ doesn't. Then B4 runs from $c_2$, and in B5 the first two steps shift $x$ by a bounded amount. The added point $z_1$ ensures positive order in (\ref{chaos}), so this again bounds the variance. \qed
 
 \sub{B7. Weights that depend on the true volume}
 \thm{Proposition B3.} \lab{PROVED} \emph{Let $U(y,x)=w(V)$, where $V$ is the volume of the interval from $y$ to $x$, and $w$ is bounded, measurable and non-zero on a set of positive measure. Then the mean square of the response to a unit source grows exponentially, as in Theorem~2.}
@@ -567,6 +632,14 @@ This increases with $r$, and $w(2\ell)=1.1635$ by numerical integration. If $|P|
 
 \newpage
 \input{typical.tex}
+\newpage
+\input{rate.tex}
+\newpage
+\input{limit.tex}
+\newpage
+\input{signed.tex}
+\newpage
+\input{weak.tex}
 \newpage
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
 \bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.

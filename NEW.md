@@ -66,6 +66,16 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N86](#n86) | An infinite charged area list survives even when three derivatives of the couplings vanish at infinity. | 🔗 Conditional | 🔎 Full search | In [G20](PAPERS.md#g20) |
 | [N101](#n101) | Even a shared local charge response and integrable coupling derivatives of all orders leave infinitely many charged areas. | 🔗 Conditional | 🔎 Full search | In [G22](PAPERS.md#g22) |
 | [N102](#n102) | The exact charge response interval and the limits of a spatially uniform test | 🔗 Conditional | 🔎 Full search | In [G22](PAPERS.md#g22) |
+| [N68](#n68) | Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N77](#n77) | The log magnitude of a signed point response grows at a deterministic rate in probability. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N82](#n82) | Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N85](#n85) | Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise. | ✅ Proved | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N96](#n96) | Inside a black hole, radial clocks can agree exactly with exponential cosmic expansion for any chosen finite experiment. | ✅ Proved | 🔍 Light search | Worth a paper |
+| [N97](#n97) | Stability and duration limit how much nested marginal area can accumulate. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N104](#n104) | Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small. | 🔗 Conditional | 🔍 Light search | Worth a paper |
+| [N105](#n105) | Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N109](#n109) | Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N111](#n111) | Even matching both light directions and a spherical wave equation can hide trapping below a sharp width. | ✅ Proved | 🔍 Light search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -103,6 +113,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N59](#n59) | Exact energy statistics don't tame the crunch at the end of a two-dimensional toy universe. They make the growth there faster. | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N72](#n72) | Only one physical solution reaches the origin in the interior Cardy regime at each rank. | ✅ Proved | 🔎 Full search | In [G18](PAPERS.md#g18) |
 | [N75](#n75) | A cancellation argument for the wider class once the inverse is controlled. | 🔗 Conditional | 🔎 Full search | In [G18](PAPERS.md#g18) |
+| [N98](#n98) | A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N103](#n103) | A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N110](#n110) | Finite radius measurements on one ray give a sharp cost for repeated defocusing. | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -115,6 +128,7 @@ The strongest case comes first. None of these is ready yet.
 | **Quaternion symmetry: an anomaly and an odd string model** | [N08](#n08), [N09](#n09), [N31](#n31) | All three come from the same small symmetry group, and one answers a published question. | Wait for the authors' reply on the anomaly, open the 1990s source they cite, and get the string model beyond a computer calculation. |
 | **A comment on one gravitational-wave limit** | [N12](#n12) | The published number could wrongly rule out signals. A short comment is drafted. | Ask the authors first. |
 | **When the inverse bound in a black hole count fails for mixed matter** | [N57](#n57) | G18 treats the displaced B, C and D orbit. N57 also covers general mixed matter and an example in which the inverse condition fails. | Check whether an interacting holographic example can have an exceptional point. Compare R108 with the unitary criterion in R133 and recheck the latest source. |
+| **What radial clocks can and cannot tell us about a horizon** | [N96](#n96), [N104](#n104), [N111](#n111) | A construction, a partial converse and a failure test through transverse tides and scalar waves address one question. | A systematic check against related Nariai, Kiselev and optical inverse results and independent specialist criticism. Include the two-direction width test, the magnetic duration and the pulse results. Separate the conditional radiative estimates from the main theorem. |
 
 ## Details
 
@@ -127,7 +141,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Kaneko (https://doi.org/10.5281/zenodo.23091783, not peer reviewed) saw the growth in four-dimensional simulations and asked for the mechanism. Gupta saw it in two dimensions a week earlier (a GitHub report, not peer reviewed). Balan and Ndongo (https://arxiv.org/abs/1505.04167) proved a cousin in one space dimension. Pearle (https://arxiv.org/abs/1412.6723) has a similar argument about boosts, for collapse models.
 - **What we add:** A proof for flat spacetime of any dimension from two up, for a wide class of weights that depend only on causal order, and a lower bound on the rate at weak noise. It isolates a mechanism for mean-square growth in a different source model. See N65 and N66 for typical values.
 - **What we searched:** 27 December 2026: INSPIRE citing lists, about 110 papers searched by text, arXiv, the web, Zenodo and GitHub, then a second full search by another agent. No MathSciNet, one GitHub repository we couldn't open, and we can't claim to have covered the large literature on random wave equations.
-- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123 and R124 address typical values for a narrower class in four dimensions. With counts, the square-root law is only a lower bound and hasn't been tested by simulation. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
+- **Weak point:** Flat space, a classical field and exact Lorentz symmetry at enormous boosts. This result concerns the mean square. R123, R124 and R126 address typical values for a narrower class in four dimensions. With general count weights this gives a lower bound. R155 and R156 give the sharp leading term for two rules. Simulations from ε = 0.05 to 0.3 (R157) don't reach the weak-noise limit. The form of the exact rate is standard in other fields. Gupta (September 2026) and Kaneko (October 2026, zenodo.23091783) saw growth in simulations first, and Kaneko asked for the reason. Similar ideas are known in 1+1 dimensions and for collapse models. A sum over causal sets might avoid it.
 - **Paper:** It's the paper's main theorem.
 - **Who might want to know:** Kaneko received version 2. See M04 in OUTBOX.md.
 - **The full record:** [R100](RESULTS.md#r100)
@@ -203,7 +217,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** https://arxiv.org/abs/2604.24812 (section V) adds mass to a causal set wave by repeated insertion, and studies averages only. Kastrati (https://arxiv.org/abs/2608.18753) suggests comparing the variance of such propagators as a next step. Bhatt (https://doi.org/10.5281/zenodo.23029357, not peer reviewed) shows infinite variance for a massive spin one-half field, for a different reason. https://arxiv.org/abs/1701.07212 builds massive fields from massless ones and says 'we have not analysed the fluctuations'.
 - **What we add:** An exact pair of fields with the same average and opposite noise, and proofs of when the noise grows, for weights that count the elements in between and for functions of one weight. Other kinds are a conjecture. Realistic forces aren't covered.
 - **What we searched:** 27 December 2026: a full search by a separate agent, of arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web, with the closest papers opened. No MathSciNet. Work on random scatterers is a large field that we can't claim to have covered.
-- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the noise grow in simulations.
+- **Weak point:** Other order-only kernels are a conjecture. In four dimensions the cure gives the right average only approximately. Forces are proved safe only if they stop or barely scatter the field, which real ones don't. A well that binds made the mean square grow in simulations, but rare sprinklings drove it and the median hardly moved.
 - **Paper:** It's the half of the paper that says how to stop the noise.
 - **The full record:** [R101](RESULTS.md#r101)
 
@@ -972,7 +986,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** N65 controls polynomial intervals. Grebennikov (arXiv 2610.08708, Theorem 1.2) gives interval bounds with exponential dependence on polynomial degree. Kaneko’s finite tube signal is a different observable.
 - **What we add:** The product argument for many bends gives a stretched exponential lower scale with a polynomial bound on the failure probability. We found no earlier example in the sources checked.
 - **What we searched:** 27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits.
-- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. This leaves open a typical positive exponential rate. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
+- **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Paper:** Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9.
 - **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
 - **The full record:** [R124](RESULTS.md#r124)
@@ -1158,6 +1172,182 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R182](RESULTS.md#r182), [R183](RESULTS.md#r183)
 - **Working notes:** [papers/gravity/gravity-22](papers/gravity/gravity-22)
 
+<a id="n68"></a>
+### N68 · Even with signed weights, the magnitude of the four-dimensional point response exceeds an exponential with probability tending to one.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers studying stability can test a single late point response against a positive lower rate. A tube median with initial data requires a separate analysis.
+- **Closest earlier work:** N66 gave a stretched exponential scale. Positive propagators admit path concatenation, and complex path sums on trees have known growth laws. Neither argument transfers directly to these signed interval counts.
+- **What we add:** A uniform bound over interval centres for signed, exponentially decaying count weights. The companion note obtains a deterministic log rate for bounded nonnegative weights without requiring decay. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. The G13 searches and the D40 update in typical-values/PRIOR.md cover arXiv, the web, indexed Zenodo records and GitHub, including signed random paths, quenched growth and stochastic wave equations.
+- **Paper:** Version 5, Theorem 12 and Appendix G. The nonnegative limit proof is in the separate NONNEGATIVE.md note.
+- **Who might want to know:** Relevant to Kaneko's open problem 4. See M04 for the scope of the original message.
+- **The full record:** [R126](RESULTS.md#r126), [R127](RESULTS.md#r127)
+
+<a id="n77"></a>
+### N77 · The log magnitude of a signed point response grows at a deterministic rate in probability.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Causal-set researchers can compare repeated fixed-endpoint simulations with a common exponent and test upper bounds at fixed smearing.
+- **Closest earlier work:** N68 gave a positive lower bound. Medina-Espinosa and Moreno Flores study complex path sums on trees, with independent subtrees and assumptions excluding atoms.
+- **What we add:** The limit holds in four-dimensional Minkowski space for any nonzero exponentially decaying real count weights, allowing cancellations, discrete laws and intersecting paths. We found no earlier example in the sources checked.
+- **What we searched:** 27 December 2026. The G13 searches, typical-values/PRIOR.md and bounds.md cover arXiv, indexed Zenodo material, GitHub and the web, including quenched growth, random signs, complex weights and causal-set propagators.
+- **Weak point:** Theorem 13 gives a limit of finite integrals without a usable estimate of the error. The upper bounds discard cancellations. No almost sure limit, initial-layer or detector result, observational prediction or specialist review.
+- **Paper:** Version 6, Theorem 13 and Appendix H. R141 illustrates why Kaneko’s statistic requires a separate analysis.
+- **Who might want to know:** Relevant to Kaneko’s open problem 4. The existing correspondence in M04 predates this result.
+- **The full record:** [R140](RESULTS.md#r140)
+
+<a id="n82"></a>
+### N82 · Keeping signs in the mean and measuring shared interval volume tightens point-response bounds by about a third.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers simulating the two count rules now have explicit ceilings on RMS growth and on almost every fixed observation ray at smearing 0.03.
+- **Closest earlier work:** N77 gave upper bounds of 2.04 and 1.91. Even optimising the absolute-weight family in (H11) cannot get below 1.93419 and 1.82486. Existing positive lattice and tree arguments use different independence assumptions.
+- **What we add:** We bound the signed rules by 1.38 and 1.28 and show how far this particular sufficient test can go. We found no earlier matching estimates in the sources checked.
+- **What we searched:** 27 December 2026. The D48 search in typical-values/d48prior.md and the earlier G13 searches cover arXiv, web, GitHub and indexed Zenodo records, including signed paths, Poisson differences and causal-set fluctuations.
+- **Weak point:** These are upper bounds at one smearing. We have no numerical lower bound on the typical rate and no almost sure limit. The bounds do not order the actual rates or predict the signed median for an initial layer. No specialist review.
+- **Paper:** Version 7, Theorem 14 and Appendix I. The companion calculation includes both rounding directions and the limits of the sufficient test.
+- **Who might want to know:** Relevant to users of the six- and eight-layer rules. This does not settle the initial-layer signal question.
+- **The full record:** [R150](RESULTS.md#r150)
+
+<a id="n85"></a>
+### N85 · Two signed wave rules have the same leading rate for a typical point and the root mean square at weak noise.
+
+✅ Proved · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** Researchers testing the two rules can compare the log magnitude at a single receiver with an explicit coefficient. At sufficiently weak noise the six-layer rule grows faster than the eight-layer rule.
+- **Closest earlier work:** Theorem 4 gives a lower bound on the second moment. Proposition B4 gives the true-volume rate. D51 provides a weighted point estimate and a Gaussian limit with a random displacement. Stochastic waves and complex polymers have related moment or typical rates with different independence assumptions.
+- **What we add:** We found no earlier example in the sources checked of matching leading typical and RMS rates with these shared count changes. We pass to prescribed points, control all later deterministic times and enclose both coefficients using integer arithmetic.
+- **What we searched:** 27 December 2026. See typical-values/weak/wprior.md for full text and web searches including arXiv, GitHub and indexed Zenodo records, the nearest proofs and an embargoed item we could not check.
+- **Paper:** Version 8, Theorem 15 and Appendix J. The linked D49 and D51 working proofs are dependencies. No specialist review.
+- **Who might want to know:** Relevant to Kaneko and others simulating the two kernels. This concerns the magnitude of a point response, with no conclusion on the onset in a finite tube.
+- **The full record:** [R155](RESULTS.md#r155), [R156](RESULTS.md#r156)
+
+<a id="n96"></a>
+### N96 · Inside a black hole, radial clocks can agree exactly with exponential cosmic expansion for any chosen finite experiment.
+
+✅ Proved · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Relativists testing what redshift, drift, radar and optical distance actually identify can try the explicit example and the static converse.
+- **Closest earlier work:** Generalised Kiselev lapses, the Nariai radial geometry, affine null optics and cosmological drift reconstruction are known. See the D60 comparisons.
+- **What we add:** We found no earlier example in the sources checked combining this asymptotically flat completion, finite interior matching, static converse and wave obstruction.
+- **What we searched:** 27 December 2026. D60 PRIOR.md covers arXiv, recent web results and indexed GitHub and Zenodo material. No exhaustive citation census.
+- **Paper:** A short classical inverse-problem paper could lead with the exact imitation and its limits. The claims concern one radial line and an engineered stress. No claim of a cosmological model or evaporation.
+- **The full record:** [R171](RESULTS.md#r171), [R172](RESULTS.md#r172)
+- **Working notes:** [explorations/horizon-information](explorations/horizon-information)
+
+<a id="n97"></a>
+### N97 · Stability and duration limit how much nested marginal area can accumulate.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Numerical relativists can use the explicit examples to test horizon finders close to a degenerate root.
+- **Closest earlier work:** Booth et al. already have multiple simultaneous marginal spheres. Hsu and Reeb give nested bridges at fixed exterior mass in time-symmetric data.
+- **What we add:** We found no earlier example in the sources checked combining smooth accumulation with these sharp spacing and integrated duration bounds.
+- **What we searched:** 27 December 2026. See D60 PRIOR.md on stability, duration, area estimates and dust.
+- **Weak point:** Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs.
+- **Paper:** Potential short note on sharp bounds, separate from R171. Check generalisations and priority.
+- **The full record:** [R173](RESULTS.md#r173)
+- **Working notes:** [explorations/horizon-information/nesting.md](explorations/horizon-information/nesting.md)
+
+<a id="n98"></a>
+### N98 · A finite record of an expanding cosmic horizon can fix a minimum peak accretion rate for a matching black hole.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing characteristic reconstruction can compare exact affine data with a controlled completion cost.
+- **Closest earlier work:** The positive-Λ area bound and the Vaidya metric are established. A single null metric is generally insufficient.
+- **What we add:** We found no earlier example in the sources checked with the same prescribed record and exact mass-rate infimum.
+- **What we searched:** 27 December 2026. See D60 events.md on Vaidya, area bounds and flux.
+- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
+- **Paper:** An idealised classical reconstruction with an exact threshold. No observational claim.
+- **The full record:** [R174](RESULTS.md#r174)
+- **Working notes:** [explorations/horizon-information/events_optimum.md](explorations/horizon-information/events_optimum.md)
+
+<a id="n103"></a>
+### N103 · A curvature test excludes the spherical radial clock geometry even if the scalar and gauge fields hide each other's asymmetry.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers reconstructing matter from spherical geometries can test a proposed scalar and Maxwell source without assuming that either field inherits rotations.
+- **Closest earlier work:** Smolić studies a single scalar and Barjašić et al. study electromagnetic symmetry inheritance. See scalar.md.
+- **What we add:** We found no earlier example in the sources checked of this mixed pointwise inequality with a saturating solution.
+- **What we searched:** 27 December 2026. See scalar.md and PRIOR.md on symmetry inheritance and mixed sources.
+- **Weak point:** Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data.
+- **Paper:** Could be a lemma in a paper on the clock geometry. Check related Rainich criteria first.
+- **The full record:** [R184](RESULTS.md#r184)
+- **Working notes:** [explorations/horizon-information/scalar.md](explorations/horizon-information/scalar.md)
+
+<a id="n104"></a>
+### N104 · Threefold radial expansion is the sharp flat magnetic limit. In a positive vacuum the loss of clock time from a critical pulse can still be small.
+
+🔗 Conditional · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Relativists can distinguish a local clock match from a match supported by one magnetic theory, then test which observations change under infall.
+- **Closest earlier work:** Halilsoy et al. have the lapse. Russo and Townsend supply the causal completion machinery. Wang and Wu give the generalised Vaidya class. See PRIOR.md for the wave results.
+- **What we add:** We found no earlier example in the sources checked combining the sharp clock and vacuum thresholds, the fixed-law realisation and a sharp proper-time loss under infall.
+- **What we searched:** 27 December 2026. See D63 in PRIOR.md and the individual notes on magnetic models, Nariai and null pulses.
+- **Paper:** Use the duration bound and the infall calculation with R171. Keep the longer radiative analysis separate until the reduction and the dipole comparison are checked.
+- **The full record:** [R185](RESULTS.md#r185), [R186](RESULTS.md#r186), [R187](RESULTS.md#r187)
+- **Working notes:** [explorations/horizon-information/matter.md](explorations/horizon-information/matter.md)
+
+<a id="n105"></a>
+### N105 · Bounded incident scalar energy can yield large invariant gradients at a regular interior slice in a single-horizon family.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing uniform black-hole stability can separate linear amplification at regular points from singular behaviour at a Cauchy horizon.
+- **Closest earlier work:** Bahamonde supplies background equations for angular maps. Dafermos and Shlapentokh-Rothman use translated radiation in Kerr. Kehle and Shlapentokh-Rothman study interior scattering.
+- **What we add:** We found no earlier example in the sources checked of this fixed action, long radial experiment and one-sided compact input yielding this invariant bound without an inner horizon.
+- **What we searched:** 27 December 2026. See PRIOR.md, hedgehog.md and incoming.md on angular fields, scattering and blueshift.
+- **Paper:** Keep separate from the magnetic model. Test whether the geometry changes before the large-gradient regime can be reached.
+- **The full record:** [R188](RESULTS.md#r188), [R189](RESULTS.md#r189)
+- **Working notes:** [explorations/horizon-information/incoming.md](explorations/horizon-information/incoming.md)
+
+<a id="n109"></a>
+### N109 · Smooth scalar pulses in a trapped region separate the scales for a large gradient, a mass jump and a measurable tidal kick.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing backreaction can compare a local curvature diagnostic with spherical mass, timing and the response of a falling clock in the same nonlinear solution.
+- **Closest earlier work:** Crossing null shells have the mass product. Bonanno et al. studied approximate scalar crossflow near a Cauchy horizon. Marolf and Ori analysed short interior shocks. See the comparison in collision.md.
+- **What we add:** We found no earlier example in the sources checked that controls the two smooth pulse scales, dependence on gap mass and opposite radial kicks at fixed limiting mass in this single-horizon background family.
+- **What we searched:** 27 December 2026. See PRIOR.md and the D70 notes on crossflow, mass inflation, geodesic deviation and shock heating.
+- **Paper:** First establish which gap masses arise from a single exterior. A prescribed interior collision cannot answer that question.
+- **The full record:** [R195](RESULTS.md#r195), [R196](RESULTS.md#r196), [R197](RESULTS.md#r197)
+- **Working notes:** [explorations/horizon-information/collision.md](explorations/horizon-information/collision.md)
+
+<a id="n110"></a>
+### N110 · Finite radius measurements on one ray give a sharp cost for repeated defocusing.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers studying repeated bounces can test proposed radius records without inferring endpoint slopes or counting coordinate horizons.
+- **Closest earlier work:** Dmitruk and Samylovskiy solve the capped one-sided problem for a rocket under quadratic drag. The focusing equation and the need for negative null convergence are known.
+- **What we add:** We found no earlier example in the sources checked of the sharp repeated radius-ratio estimate with arbitrary slopes, unequal intervals and a smooth geometric limit.
+- **What we searched:** 27 December 2026. See reversal.md for the searches in geometry, integral inequalities and optimal control.
+- **Weak point:** An estimate along one ray before a caustic. It does not count horizons or construct stable matter.
+- **Paper:** A geometric application of known control theory. Check the literature on signed potentials before treating the application as distinct.
+- **The full record:** [R198](RESULTS.md#r198)
+- **Working notes:** [explorations/horizon-information/reversal.md](explorations/horizon-information/reversal.md)
+
+<a id="n111"></a>
+### N111 · Even matching both light directions and a spherical wave equation can hide trapping below a sharp width.
+
+✅ Proved · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Researchers inferring spacetime from clocks can check whether adding local optics and a radial wave potential makes the sign of the sphere expansion identifiable.
+- **Closest earlier work:** Aldrovandi et al. and the Killing field identity of He et al. imply the exact compatibility restriction. De Sitter cores and angular deficits are established.
+- **What we add:** We found no earlier example in the sources checked combining this restricted experiment with a sharp final laboratory width, a finite-error obstruction and an exterior completion.
+- **What we searched:** 27 December 2026. See PRIOR.md and equivalence.md on conformal frames, warps, de Sitter regions, optical degeneracy and wave propagation.
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Paper:** Use with R171 as a stronger test. Make the distinction between the reduced operator and physical signals explicit.
+- **The full record:** [R199](RESULTS.md#r199)
+- **Working notes:** [explorations/horizon-information/equivalence.md](explorations/horizon-information/equivalence.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -1175,6 +1365,10 @@ Every result that still stands is either above or here.
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
+| [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
+| [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
+| [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
+| [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
 | [R23](RESULTS.md#r23) | It was a search for counterexamples, and proofs by Maeda and by us (R72) have replaced it. |
 | [R24](RESULTS.md#r24) | Dylan Liu and the key-problems repo both posted counterexamples before us. |
 | [R28](RESULTS.md#r28) | It follows quickly from known physics and we claim no priority. The proof that grew out of it is R65. |
