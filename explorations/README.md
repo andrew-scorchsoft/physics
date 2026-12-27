@@ -8,6 +8,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |
 | [next-round](next-round) | Why we retired them: 21 of the best checked, none worth a round | Finished |
+| [charge-limit](charge-limit) | Whether hiding singularities really needs gravity to be the weakest force | In progress |
 | [open-problems](open-problems) | Problems that physicists say are open, in their own words | [Ranked list](../OPEN-PROBLEMS.md) |
 | [wave-1](wave-1) | The first eleven ideas from that list | Finished and refereed by AI |
 | [wave-2](wave-2) | Whether gravity must be quantum, and four other bets | Finished. Mostly closes routes; nothing meets the bar |
@@ -23,6 +24,9 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [price-of-conspiracy](price-of-conspiracy) | What it costs to fake a Bell test with hidden variables that know the settings | Done. Two theorems, refereed by AI, and [a paper](../papers/foundations/foundations-01) |
 | [geometric-unity](geometric-unity) | Two quick checks on matter living on the space of all metrics | Two questions logged |
 | [plasma-shear](plasma-shear) | Whether hot gluons lose energy the way a black hole does | Closed. A loose cap on viscosity, too weak to test gravity models |
+| [pick-two](pick-two) | Whether networks like Wolfram's can obey relativity | Finished. Not exactly, but perhaps at large scales |
+| [branch-tax](branch-tax) | Whether many quantum branches cost a quantum computer accuracy | Finished. No sign of it at 56 qubits |
+| [blurry-network](blurry-network) | Whether a network that's blurry about its links can obey relativity | Finished for now. Not in any version we could calculate |
 
 ## Start a new one
 

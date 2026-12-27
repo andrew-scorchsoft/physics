@@ -1,0 +1,42 @@
+fidelity estimates, N <= 40:   N  d  mirror  linear-XEB  likelihood-XEB
+  16 12 main   0.784(0.013)  0.800(0.045)  0.807(0.030)
+  24 12 main   0.650(0.015)  0.663(0.040)  0.670(0.030)
+  32 12 main   0.576(0.016)  0.564(0.044)  0.568(0.039)
+  40  8 later  0.600(0.015)  0.632(0.049)  0.571(0.036)
+  40 10 later  0.518(0.016)  0.450(0.048)  0.447(0.041)
+  40 12 later  0.476(0.016)  0.457(0.040)  0.441(0.036)
+  40 14 later  0.374(0.015)  0.397(0.036)  0.390(0.034)
+  40 16 later  0.305(0.015)  0.368(0.038)  0.332(0.031)
+  40 18 later  0.289(0.014)  0.266(0.039)  0.264(0.039)
+  40 20 later  0.261(0.014)  0.302(0.048)  0.286(0.039)
+  40 12 main   0.501(0.016)  0.426(0.039)  0.446(0.035)
+  linear 1A e1, N<=40                                       6.14e-04 +- 3.0e-04  z= 2.06  95% upper  1.10e-03 (safer 1.10e-03) chi2 5.0, 8 df
+  linear 1A d>=10 e1, N<=40                                 7.47e-04 +- 3.0e-04  z= 2.46  95% upper  1.25e-03 (safer 1.25e-03) chi2 3.0, 7 df
+  linear 1B e1, N<=40                                       3.80e-05 +- 3.3e-04  z= 0.12  95% upper  5.76e-04 (safer 5.76e-04) chi2 6.0, 8 df
+  linear 1B d>=10 e1, N<=40                                 1.75e-04 +- 3.2e-04  z= 0.54  95% upper  7.08e-04 (safer 7.08e-04) chi2 3.8, 7 df
+  likelihood 1A e1, N<=40                                   8.01e-04 +- 2.3e-04  z= 3.50  95% upper  1.18e-03 (safer 1.18e-03) chi2 2.9, 8 df
+  likelihood 1A d>=10 e1, N<=40                             8.47e-04 +- 2.4e-04  z= 3.52  95% upper  1.24e-03 (safer 1.24e-03) chi2 2.6, 7 df
+  likelihood 1B e1, N<=40                                   2.07e-04 +- 2.6e-04  z= 0.81  95% upper  6.29e-04 (safer 6.29e-04) chi2 3.4, 8 df
+  likelihood 1B d>=10 e1, N<=40                             2.58e-04 +- 2.6e-04  z= 0.98  95% upper  6.93e-04 (safer 6.93e-04) chi2 3.0, 7 df
+  mirror, same settings 1A e1, N<=40                        4.66e-04 +- 1.0e-04  z= 4.65  95% upper  6.31e-04 (safer 6.31e-04) chi2 21.1, 8 df
+  mirror, same settings 1A d>=10 e1, N<=40                  4.19e-04 +- 1.1e-04  z= 3.97  95% upper  5.92e-04 (safer 5.92e-04) chi2 19.1, 7 df
+  mirror, same settings 1B e1, N<=40                       -1.18e-04 +- 1.6e-04  z=-0.75  95% upper  1.42e-04 (safer 2.60e-04) chi2 20.5, 8 df
+  mirror, same settings 1B d>=10 e1, N<=40                 -1.61e-04 +- 1.7e-04  z=-0.96  95% upper  1.15e-04 (safer 2.76e-04) chi2 18.8, 7 df
+  linear XEB: excess per gate over the parts, N<=40         5.47e-05 +- 1.6e-04  z= 0.34  95% upper  3.20e-04 (safer 3.20e-04) 
+  likelihood XEB: excess per gate over the parts, N<=40     1.20e-04 +- 1.6e-04  z= 0.76  95% upper  3.79e-04 (safer 3.79e-04) 
+
+Independent code for 1A: per-circuit likelihood, Nelder-Mead
+  e1 = [-7.73037998e-04  3.26464347e-03  8.61722642e-07]
+
+Correlated memory faults: loss of the all-right fraction per layer, depth <= 32, against independent qubits with the same per-qubit average
+  N=16 main  all-right 0.0029 independent 0.0034 ratio 0.83 +- 0.34
+  N=24 main  all-right 0.0052 independent 0.0050 ratio 1.04 +- 0.07
+  N=32 main  all-right 0.0125 independent 0.0154 ratio 0.81 +- 0.08
+  N=40 main  all-right 0.0108 independent 0.0112 ratio 0.96 +- 0.14
+  N=40 later all-right 0.0161 independent 0.0214 ratio 0.75 +- 0.09
+  N=48 main  all-right 0.0173 independent 0.0184 ratio 0.94 +- 0.12
+  N=56 main  all-right 0.0174 independent 0.0215 ratio 0.81 +- 0.21
+  weighted mean ratio 0.91 +- 0.04
+  2A at N=56 if memory loss is scaled by that ratio         1.04e-04 +- 1.4e-04  z= 0.74  95% upper  3.35e-04 (safer 3.35e-04) 
+
+implied circuit-to-circuit spread in error rate: 0.11 (fraction)

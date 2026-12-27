@@ -1,0 +1,56 @@
+A. Theorem 5 constants. gap function g(s)-s, g(s)=s sqrt(4-s^2)
+  max 0.73802 at s=1.0756; threshold e0=0.24601
+  e=0.001: null rotations within s1=0.0030 of doing nothing
+  e=0.01: null rotations within s1=0.0300 of doing nothing
+  e=0.05: null rotations within s1=0.1509 of doing nothing
+  e=0.1: null rotations within s1=0.3073 of doing nothing
+  e=0.2: null rotations within s1=0.6816 of doing nothing
+  e=0.24: null rotations within s1=0.9422 of doing nothing
+  40000 random spectra: least slack of the inequality 0.0003 (must be >=0)
+B. states needed to hold a link and all its boosts to rapidity h, missing weight t^2 (truncate spins at L)
+  blur parameter s=0 (0 = sharpest used, 1 = link can't tell observers apart); overlap at h=1: 0.8509
+    h=2 sum=1.000000 D(t2=.1)=      25 D/e^2h=0.4579   D(t2=.01)=      100 D/e^2h=1.8316
+    h=3 sum=1.000000 D(t2=.1)=     196 D/e^2h=0.4858   D(t2=.01)=      625 D/e^2h=1.5492
+    h=4 sum=1.000008 D(t2=.1)=    1296 D/e^2h=0.4348   D(t2=.01)=     4761 D/e^2h=1.5971
+    h=5 sum=1.000015 D(t2=.1)=    9604 D/e^2h=0.4360   D(t2=.01)=    34225 D/e^2h=1.5538
+    h=6 sum=1.000023 D(t2=.1)=   71289 D/e^2h=0.4380   D(t2=.01)=   253009 D/e^2h=1.5545
+  blur parameter s=0.5 (0 = sharpest used, 1 = link can't tell observers apart); overlap at h=1: 0.8868
+    h=2 sum=1.000000 D(t2=.1)=      25 D/e^2h=0.4579   D(t2=.01)=       81 D/e^2h=1.4836
+    h=3 sum=1.000000 D(t2=.1)=     144 D/e^2h=0.3569   D(t2=.01)=      576 D/e^2h=1.4278
+    h=4 sum=1.000000 D(t2=.1)=    1024 D/e^2h=0.3435   D(t2=.01)=     3969 D/e^2h=1.3315
+    h=5 sum=1.000000 D(t2=.1)=    7396 D/e^2h=0.3358   D(t2=.01)=    29241 D/e^2h=1.3275
+    h=6 sum=1.000000 D(t2=.1)=   54289 D/e^2h=0.3336   D(t2=.01)=   216225 D/e^2h=1.3285
+  blur parameter s=0.9 (0 = sharpest used, 1 = link can't tell observers apart); overlap at h=1: 0.9705
+    h=2 sum=1.000000 D(t2=.1)=       4 D/e^2h=0.0733   D(t2=.01)=       36 D/e^2h=0.6594
+    h=3 sum=1.000000 D(t2=.1)=      36 D/e^2h=0.0892   D(t2=.01)=      256 D/e^2h=0.6346
+    h=4 sum=1.000000 D(t2=.1)=     196 D/e^2h=0.0658   D(t2=.01)=     1849 D/e^2h=0.6203
+    h=5 sum=1.000000 D(t2=.1)=    1369 D/e^2h=0.0622   D(t2=.01)=    13225 D/e^2h=0.6004
+    h=6 sum=1.000000 D(t2=.1)=   10201 D/e^2h=0.0627   D(t2=.01)=    96721 D/e^2h=0.5943
+  blur parameter s=0.98 (0 = sharpest used, 1 = link can't tell observers apart); overlap at h=1: 0.9938
+    h=2 sum=1.000000 D(t2=.1)=       1 D/e^2h=0.0183   D(t2=.01)=        9 D/e^2h=0.1648
+    h=3 sum=1.000000 D(t2=.1)=       1 D/e^2h=0.0025   D(t2=.01)=       81 D/e^2h=0.2008
+    h=4 sum=1.000000 D(t2=.1)=       4 D/e^2h=0.0013   D(t2=.01)=      484 D/e^2h=0.1624
+    h=5 sum=1.000000 D(t2=.1)=      16 D/e^2h=0.0007   D(t2=.01)=     3600 D/e^2h=0.1634
+    h=6 sum=1.000000 D(t2=.1)=     100 D/e^2h=0.0006   D(t2=.01)=    26569 D/e^2h=0.1632
+   large-h formula for s=0: D/e^2h = k^2/4: {0.1: 0.4348, 0.01: 1.5516}
+C. lower bound D >= 27/(512 pi) Lam^2 (1-e^2/2-sqrt(eta))^2, s=0 link: Lam=k0 e^h, eta=1-K(k0)
+  e=0: D >= 3.16e-04 e^(2h) at k0=0.460
+  e=0.1: D >= 3.06e-04 e^(2h) at k0=0.452
+  e=0.3: D >= 2.34e-04 e^(2h) at k0=0.392
+  e=0.7: D >= 5.94e-05 e^(2h) at k0=0.217
+  e=1.0: D >= 6.95e-06 e^(2h) at k0=0.102
+D. test of the bound with one null direction: S = best average overlap any unitary boost can reach; bound S^2 <= 16 pi D/(3 Lam)
+  Lam=100 D=25: S even 0.634 log-spaced 0.569 random 0.457; bound 1.000
+  Lam=100 D=50: S even 0.916 log-spaced 0.931 random 0.705; bound 1.000
+  Lam=100 D=100: S even 0.998 log-spaced 0.996 random 0.869; bound 1.000
+  Lam=400 D=25: S even 0.200 log-spaced 0.361 random 0.135; bound 1.000
+  Lam=400 D=50: S even 0.361 log-spaced 0.605 random 0.331; bound 1.000
+  Lam=400 D=100: S even 0.676 log-spaced 0.773 random 0.499; bound 1.000
+  Lam=400 D=200: S even 0.924 log-spaced 0.932 random 0.728; bound 1.000
+  Lam=400 D=400: S even 0.999 log-spaced 0.999 random 0.908; bound 1.000
+  Lam=1600 D=25: S even 0.129 log-spaced 0.171 random 0.052; bound 0.512
+  Lam=1600 D=50: S even 0.095 log-spaced 0.416 random 0.087; bound 0.724
+  Lam=1600 D=100: S even 0.238 log-spaced 0.424 random 0.147; bound 1.000
+  Lam=1600 D=200: S even 0.390 log-spaced 0.451 random 0.333; bound 1.000
+  Lam=1600 D=400: S even 0.682 log-spaced 0.519 random 0.487; bound 1.000
+  Lam=1600 D=800: S even 0.927 log-spaced 0.928 random 0.689; bound 1.000

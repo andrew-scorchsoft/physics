@@ -79,16 +79,31 @@ Agents noticed these while working on something else, so they come with context 
 | 40 | [T15-101 · Map the scalar Gauss-Bonnet causality bound over gamma with full mixing](explorations/thousand-directions/territories/T15.md#t15-101) | explorations/ligo/corrections | Done |
 | 40 | [T15-106 · Can a horizon with area steps still have memory?](explorations/thousand-directions/territories/T15.md#t15-106) | T15-45 | Dropped |
 | 40 | [T15-103 · Do quartic limits from light binaries survive a cap set by the smaller black hole?](explorations/thousand-directions/territories/T15.md#t15-103) | explorations/ligo/corrections | Done |
+| Not scored yet | [T04-102 · Can a finite network ever look the same to every moving observer?](explorations/thousand-directions/territories/T04.md#t04-102) | Andrew's question about Wolfram's ruliad | Done |
+| Not scored yet | [T04-103 · Can Wolfram's models have both relativity and quantum outcomes?](explorations/thousand-directions/territories/T04.md#t04-103) | Andrew's question about Wolfram's ruliad | Done |
+| Not scored yet | [T04-104 · Can a network that's blurry about its own links obey relativity exactly?](explorations/thousand-directions/territories/T04.md#t04-104) | T04-102 | Done |
+| Not scored yet | [T04-105 · Can a simple rule grow a network with relativity at large scales?](explorations/thousand-directions/territories/T04.md#t04-105) | T04-102 | Not started |
+| Not scored yet | [T04-106 · Does a frame that jitters at the network's own spacing still leak?](explorations/thousand-directions/territories/T04.md#t04-106) | T04-104 | Not started |
 | Not scored yet | [T05-112 · Can blurry gravity save a classical spacetime?](explorations/thousand-directions/territories/T05.md#t05-112) | T05-16 | Done |
 | Not scored yet | [T05-120 · Can non-quantum gravity live with quantum matter and still leave empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-120) | explorations/wave-2/t05-107 | Done |
 | Not scored yet | [T05-121 · Can one universal rule for quantum outcomes keep empty space quiet?](explorations/thousand-directions/territories/T05.md#t05-121) | explorations/quiet-vacuum | Not started |
+<<<<<<< HEAD
 | Not scored yet | [T05-133 · If gravity obeys relativity and empty space doesn't glow, must its pull create quantum links?](explorations/thousand-directions/territories/T05.md#t05-133) | explorations/half-quantum | Done |
+=======
+| Not scored yet | [T05-130 · Can any gravity that isn't quantum avoid heating matter?](explorations/thousand-directions/territories/T05.md#t05-130) | T05-113 | Done |
+| Not scored yet | [T05-131 · How fast has Newton's pull been shown to act?](explorations/thousand-directions/territories/T05.md#t05-131) | T05-130 | Not started |
+| Not scored yet | [T05-132 · Do two-body noise tests of classical gravity need a third body?](explorations/thousand-directions/territories/T05.md#t05-132) | T05-130 | Not started |
+| Not scored yet | [T05-133 · Do cold neutron stars rule out the last blurred classical gravity we built?](explorations/thousand-directions/territories/T05.md#t05-133) | T05-113 | Not started |
+| Not scored yet | [T05-134 · Would friction from gravity itself have stopped the Earth by now?](explorations/thousand-directions/territories/T05.md#t05-134) | T05-113 | Not started |
+| Not scored yet | [T05-135 · Does the published formula for slow matter in postquantum gravity give twice Newton's pull?](explorations/thousand-directions/territories/T05.md#t05-135) | T05-16 | Not started |
+>>>>>>> origin/main
 | Not scored yet | [T11-102 · What does a cosmic conspiracy cost? One bit per unit of entanglement](explorations/thousand-directions/territories/T11.md#t11-102) | a session asked to think like the child of Eric Weinstein and Sabine Hossenfelder | Done |
 | Not scored yet | [T11-103 · Does a conspiracy with an ordinary common cause still cost only one bit per unit of entanglement?](explorations/thousand-directions/territories/T11.md#t11-103) | explorations/price-of-conspiracy | Not started |
 | Not scored yet | [T11-104 · A one-run Bell test that needs only Clifford operations](explorations/thousand-directions/territories/T11.md#t11-104) | explorations/price-of-conspiracy | Done |
 | Not scored yet | [T11-105 · Is entanglement still the exact price when the two settings are independent?](explorations/thousand-directions/territories/T11.md#t11-105) | explorations/price-of-conspiracy | Done |
 | Not scored yet | [T11-106 · Play the Clifford game on a real quantum computer](explorations/thousand-directions/territories/T11.md#t11-106) | explorations/price-of-conspiracy | Done |
 | Not scored yet | [T11-107 · How much of the entanglement can a Bell test with independent settings use?](explorations/thousand-directions/territories/T11.md#t11-107) | explorations/price-of-conspiracy | Not started |
+| Not scored yet | [T11-108 · Is there a hidden tax on having many quantum branches?](explorations/thousand-directions/territories/T11.md#t11-108) | Andrew's question about Wolfram and quantum computers | Done |
 | Not scored yet | [T13-101 · Does gravity care how closely matter is packed? A test with galaxies and the Solar System](explorations/thousand-directions/territories/T13.md#t13-101) | explorations/one-force | Done |
 | Not scored yet | [T15-108 · Is the compactness limit the same for slow phase changes, at every sound speed cap?](explorations/thousand-directions/territories/T15.md#t15-108) | D12 | Not started |
 | Not scored yet | [T16-101 · Does the sharpest short-range test leave any room for gravity that fades close up?](explorations/thousand-directions/territories/T16.md#t16-101) | explorations/one-force | Done |

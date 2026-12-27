@@ -1,0 +1,18 @@
+x -> x,x (pure tree)
+   steps 15, events 32767, running total [1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767]
+   faster than any fixed power so far 2.00; links per event at most 1 in, 2 out
+{x,y} -> {x,z},{z,y}
+   steps 15, events 32767, running total [1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767]
+   faster than any fixed power so far 2.00; links per event at most 1 in, 2 out
+Wolfram's {x,y},{x,z} -> {x,z},{x,w},{y,w},{z,w}
+   steps 17, events 36419, running total [1, 3, 6, 11, 22, 41, 76, 140, 260, 481, 896, 1659, 3080, 5701, 10561, 19620]
+   faster than any fixed power so far 1.85; links per event at most 2 in, 4 out
+Wolfram's {x,y},{x,z} -> {x,y},{x,w},{y,w},{z,w}
+   steps 17, events 35445, running total [1, 3, 6, 12, 22, 40, 75, 138, 257, 476, 883, 1630, 3022, 5591, 10351, 19154]
+   faster than any fixed power so far 1.85; links per event at most 2 in, 4 out
+{x,y},{z,y} -> {x,z},{y,z},{w,z}
+   steps 30, events 24757, running total [1, 2, 4, 6, 9, 13, 19, 26, 36, 50, 69, 93, 128, 177, 239, 327]
+   faster than any fixed power so far 1.36; links per event at most 2 in, 3 out
+{x,y,y},{z,x,u} -> {y,v,y},{y,z,v},{u,v,v} (Wolfram, three-place edges)
+   steps 300, events 300, running total [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+   power 1.00; links per event at most 2 in, 3 out

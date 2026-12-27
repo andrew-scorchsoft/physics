@@ -1,0 +1,13 @@
+A. C(r)=gd(r)/sinh r  vs 2-D momentum integral (p, cos)
+  r=0.5000  closed 0.92186798  integral 0.92186798
+  r=1.0986  closed 0.69547141  integral 0.69547141
+  r=2.0000  closed 0.35892210  integral 0.35892210
+  r=4.0000  closed 0.05621743  integral 0.05621743
+B. three observers at 120 degrees; T_u=|phi(f_u)|; E_i=[T_i<=T_o]
+  v=0.6: mean K MC 1.5003 quad 1.500000;  P(1 and 2) MC 0.2516 quad 0.2516;  P(K=0..3) MC [0.1524 0.2973 0.448  0.1024] quad [0.1524 0.2976 0.4476 0.1024]
+  v=0.81: mean K MC 1.5006 quad 1.500000;  P(1 and 2) MC 0.2925 quad 0.2921;  P(K=0..3) MC [0.2026 0.2684 0.355  0.1741] quad [0.2027 0.2683 0.3553 0.1737]
+  v=0.9: mean K MC 1.5002 quad 1.500000;  P(1 and 2) MC 0.3106 quad 0.3106;  P(K=0..3) MC [0.224  0.2599 0.3081 0.208 ] quad [0.224  0.2599 0.3082 0.2079]
+  v=0.99: mean K MC 1.5005 quad 1.500000;  P(1 and 2) MC 0.3311 quad 0.3307;  P(K=0..3) MC [0.247  0.2509 0.2565 0.2455] quad [0.2469 0.2513 0.2566 0.2452]
+  v=0.9999: mean K MC 1.4988 quad 1.500000;  P(1 and 2) MC 0.3328 quad 0.3333;  P(K=0..3) MC [0.2503 0.2501 0.25   0.2496] quad [0.25   0.25   0.2501 0.2499]
+C. oscillator reading: Q=phi(f), P=phi(df/dt); k=<[Q,P]>/i; nu=sqrt(QQ PP)/k; mean N=nu-1/2
+  mean N = 0.06418958; exact 1/sqrt(pi)-1/2 = 0.06418958; P(N=n)=(1-x)x^n, x=0.060318

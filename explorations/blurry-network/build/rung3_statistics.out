@@ -1,0 +1,29 @@
+h=2 e^2h=55: quadrature error of exact overlaps 4.1e-04
+   D=   25: overlap error rms 0.165 worst of 4498500 pairs 0.642  sqrt(4 ln N/D)=1.132;  best boost S=0.901
+   D=   50: overlap error rms 0.135 worst of 4498500 pairs 0.543  sqrt(4 ln N/D)=0.800;  best boost S=0.946
+   D=  100: overlap error rms 0.077 worst of 4498500 pairs 0.327  sqrt(4 ln N/D)=0.566;  best boost S=0.969
+   D=  200: overlap error rms 0.047 worst of 4498500 pairs 0.221  sqrt(4 ln N/D)=0.400;  best boost S=0.986
+   D=  400: overlap error rms 0.037 worst of 4498500 pairs 0.195  sqrt(4 ln N/D)=0.283;  best boost S=0.992
+   D=  800: overlap error rms 0.024 worst of 4498500 pairs 0.112  sqrt(4 ln N/D)=0.200;  best boost S=0.997
+   D= 1600: overlap error rms 0.017 worst of 4498500 pairs 0.093  sqrt(4 ln N/D)=0.141;  best boost S=0.998
+h=3 e^2h=403: quadrature error of exact overlaps 1.9e-03
+   D=   25: overlap error rms 0.187 worst of 17997000 pairs 0.858  sqrt(4 ln N/D)=1.180;  best boost S=0.620
+   D=   50: overlap error rms 0.145 worst of 17997000 pairs 0.662  sqrt(4 ln N/D)=0.834;  best boost S=0.737
+   D=  100: overlap error rms 0.097 worst of 17997000 pairs 0.466  sqrt(4 ln N/D)=0.590;  best boost S=0.822
+   D=  200: overlap error rms 0.067 worst of 17997000 pairs 0.310  sqrt(4 ln N/D)=0.417;  best boost S=0.892
+   D=  400: overlap error rms 0.047 worst of 17997000 pairs 0.222  sqrt(4 ln N/D)=0.295;  best boost S=0.942
+   D=  800: overlap error rms 0.034 worst of 17997000 pairs 0.171  sqrt(4 ln N/D)=0.209;  best boost S=0.969
+   D= 1600: overlap error rms 0.024 worst of 17997000 pairs 0.123  sqrt(4 ln N/D)=0.147;  best boost S=0.985
+full-size check: keep the top D principal directions instead (h=3): best boost S, share of weight kept
+   D=25: S=0.636 kept 0.709
+   D=100: S=0.856 kept 0.917
+   D=400: S=0.972 kept 0.993
+   D=800: S=0.992 kept 0.999
+h=4, e^2h=2981, 60000 sphere points, 40000 observers, in batches
+   D=   25 D/e^2h=0.008: overlap error rms 0.202 worst 0.939;  best boost S=0.358
+   D=   50 D/e^2h=0.017: overlap error rms 0.142 worst 0.662;  best boost S=0.435
+   D=  100 D/e^2h=0.034: overlap error rms 0.100 worst 0.480;  best boost S=0.531
+   D=  200 D/e^2h=0.067: overlap error rms 0.070 worst 0.333;  best boost S=0.636
+   D=  400 D/e^2h=0.134: overlap error rms 0.050 worst 0.273;  best boost S=0.737
+   D=  800 D/e^2h=0.268: overlap error rms 0.035 worst 0.197;  best boost S=0.829
+   D= 1600 D/e^2h=0.537: overlap error rms 0.025 worst 0.122;  best boost S=0.899

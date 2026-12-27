@@ -1,0 +1,9 @@
+gauss  R=0.25  X=(2.068-0.253j)   at rest 2.0000
+gauss  R=0.50  X=(2.214-0.582j)   at rest 2.0000
+gauss  R=1.00  X=(2.667-1.535j)   at rest 2.0000
+power  R=0.25  X=(1.959-0.217j)   at rest 1.8889
+power  R=0.50  X=(2.125-0.509j)   at rest 1.8889
+power  R=1.00  X=(2.657-1.417j)   at rest 1.8889
+mix    R=0.25  X=(2.546-0.426j)   at rest 2.5000
+mix    R=0.50  X=(2.589-0.921j)   at rest 2.5000
+mix    R=1.00  X=(2.697-2.017j)   at rest 2.5000
