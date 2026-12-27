@@ -1,0 +1,18 @@
+5d-111p isometries of I tried 6 lattice candidates 84
+Counter({('1', 'i'): 4, ('1', 'j'): 4, ('1', 'k'): 4, ('jk', 'i+j'): 4, ('jk', 'i-j'): 4, ('jk', 'j+k'): 4, ('jk', 'j-k'): 4, ('jk', 'k+i'): 4, ('jk', 'k-i'): 4, ('ki', 'i+j'): 4, ('ki', 'i-j'): 4, ('ki', 'j+k'): 4, ('ki', 'j-k'): 4, ('ki', 'k+i'): 4, ('ki', 'k-i'): 4, ('ij', 'i+j'): 4, ('ij', 'i-j'): 4, ('ij', 'j+k'): 4, ('ij', 'j-k'): 4, ('ij', 'k+i'): 4, ('ij', 'k-i'): 4})
+0 nV 11 nH 0 right rotations available {('jk', 'i+j'): 4, ('jk', 'j+k'): 4, ('jk', 'k-i'): 4, ('ki', 'i+j'): 4, ('ki', 'j+k'): 4, ('ki', 'k-i'): 4, ('ij', 'i+j'): 4, ('ij', 'j+k'): 4, ('ij', 'k-i'): 4}
+2 nV 11 nH 0 right rotations available {('jk', 'i-j'): 4, ('jk', 'j-k'): 4, ('jk', 'k-i'): 4, ('ki', 'i-j'): 4, ('ki', 'j-k'): 4, ('ki', 'k-i'): 4, ('ij', 'i-j'): 4, ('ij', 'j-k'): 4, ('ij', 'k-i'): 4}
+8 nV 11 nH 0 right rotations available {('jk', 'i-j'): 4, ('jk', 'j+k'): 4, ('jk', 'k+i'): 4, ('ki', 'i-j'): 4, ('ki', 'j+k'): 4, ('ki', 'k+i'): 4, ('ij', 'i-j'): 4, ('ij', 'j+k'): 4, ('ij', 'k+i'): 4}
+10 nV 11 nH 0 right rotations available {('jk', 'i+j'): 4, ('jk', 'j-k'): 4, ('jk', 'k+i'): 4, ('ki', 'i+j'): 4, ('ki', 'j-k'): 4, ('ki', 'k+i'): 4, ('ij', 'i+j'): 4, ('ij', 'j-k'): 4, ('ij', 'k+i'): 4}
+17 nV 7 nH 0 right rotations available {('1', 'j'): 4}
+19 nV 7 nH 0 right rotations available {('1', 'j'): 4}
+20 nV 7 nH 0 right rotations available {('1', 'i'): 4}
+21 nV 7 nH 0 right rotations available {('1', 'k'): 4, ('jk', 'i+j'): 4, ('jk', 'i-j'): 4, ('ki', 'i+j'): 4, ('ki', 'i-j'): 4, ('ij', 'i+j'): 4, ('ij', 'i-j'): 4}
+22 nV 7 nH 0 right rotations available {('1', 'i'): 4, ('jk', 'j+k'): 4, ('jk', 'j-k'): 4, ('ki', 'j+k'): 4, ('ki', 'j-k'): 4, ('ij', 'j+k'): 4, ('ij', 'j-k'): 4}
+23 nV 7 nH 0 right rotations available {('1', 'k'): 4}
+25 nV 7 nH 0 right rotations available {('1', 'j'): 4, ('jk', 'k+i'): 4, ('jk', 'k-i'): 4, ('ki', 'k+i'): 4, ('ki', 'k-i'): 4, ('ij', 'k+i'): 4, ('ij', 'k-i'): 4}
+27 nV 7 nH 0 right rotations available {('1', 'j'): 4, ('jk', 'k+i'): 4, ('jk', 'k-i'): 4, ('ki', 'k+i'): 4, ('ki', 'k-i'): 4, ('ij', 'k+i'): 4, ('ij', 'k-i'): 4}
+28 nV 7 nH 0 right rotations available {('1', 'i'): 4}
+29 nV 7 nH 0 right rotations available {('1', 'k'): 4}
+30 nV 7 nH 0 right rotations available {('1', 'i'): 4, ('jk', 'j+k'): 4, ('jk', 'j-k'): 4, ('ki', 'j+k'): 4, ('ki', 'j-k'): 4, ('ij', 'j+k'): 4, ('ij', 'j-k'): 4}
+31 nV 7 nH 0 right rotations available {('1', 'k'): 4, ('jk', 'i+j'): 4, ('jk', 'i-j'): 4, ('ki', 'i+j'): 4, ('ki', 'i-j'): 4, ('ij', 'i+j'): 4, ('ij', 'i-j'): 4}

@@ -1,6 +1,8 @@
 # Does an SU(2)_R anomaly fix the parity of n_V? (Q0214)
 
-26 December 2026. One agent. **No referee has checked any of this.**
+26 December 2026. One agent. A hostile AI referee has since checked parts of it (`../../referee-parity/REPORT.md`). No specialist has.
+
+> **Read with `RECONCILE.md`, added 27 December 2026.** Q8 orbifolds with n_V = 7 and no hypers at a generic point have been found. They lack the R-symmetry there. Where it appears, extra hypers make n_V + n_H even. Corrections below are marked **FALSE** or **Corrected**.
 
 ## Answer in short
 
@@ -25,7 +27,7 @@ Setting: flat 5d supergravity, 8 supercharges, no massless hypers, only abelian 
 
 **Second version.** Replace A1 by: the gauge group contains V4 = Z2 x Z2 rotations in SO(3)_R, extended by (-1)^F in the way Q8 extends V4, and possibly also by massless U(1)s. The same result follows, from a different manifold (X in section 2).
 
-**With hypers.** At a point fixed by such a V4, the hyperinos fall into n_H copies of rho. The condition becomes n_V + n_H even. Away from such points nothing is said. That is why the h11 = 13, h21 = 0 example quoted in [2309.15152](https://arxiv.org/abs/2309.15152) is no contradiction. SU(2)_R acts on hyper scalars, so without hypers it cannot be broken by them.
+**With hypers.** At a point fixed by such a V4, the hyperinos fall into n_H copies of rho. The condition becomes n_V + n_H even. Away from such points nothing is said. That is why the h11 = 13, h21 = 0 example quoted in [2309.15152](https://arxiv.org/abs/2309.15152) is no contradiction. SU(2)_R acts on hyper scalars, so without hypers it cannot be broken by them. **Corrected:** an R-symmetry that also acts on vector moduli can be broken by those, and this happens in the n_V = 7 orbifold. "Massless" must include charged multiplets. A hyper only counts if the centre of Q8 acts trivially on its scalars.
 
 ## 2. The index
 
@@ -119,7 +121,7 @@ Our reading of the A2 x A2 heterotic twist is a diagram flip on each left A2. It
 | 9d on HP2 x T2, fermions only | would be inconsistent | heterotic exists | shows A3 matters |
 | M-theory on Calabi-Yau, at V4 points | h11 + h21 even | see below | pass |
 
-For 16 supercharges the doublet group must be replaced by the order-32 group in USp(4). Q8 alone gives no condition there, contrary to the screener's table, which assumed a full SU(2).
+For 16 supercharges the doublet group must be replaced by the order-32 group in USp(4). **FALSE:** "Q8 alone gives no condition there, contrary to the screener's table, which assumed a full SU(2)." The referee showed that a Q8 in one SU(2) factor, with the 4 equal to rho plus two singlets, gives n_V odd.
 
 **Calabi-Yau test.** In M-theory on Y, i is a holomorphic involution with Omega to -Omega, and j is an antiholomorphic one combined with C to -C. Their lifts form Q8. With n_V = h11 - 1 and n_H = h21 + 1, the prediction is h11 + h21 even.
 
@@ -147,7 +149,7 @@ So known cyclic examples are even for reasons that do not need the anomaly. The 
 
 ## 8. What it predicts
 
-- Any type II orbifold on the D4 lattice by left-multiplication Q8, keeping right-multiplication Q8 as a symmetry, must have n_V even in 5d. The untwisted sector has n_V = 5. So the twisted sectors must supply an odd number, or the orbifold is inconsistent. An odd total with the right-hand Q8 intact would refute A2, A3 or A4, or this work.
+- Any type II orbifold on the D4 lattice by left-multiplication Q8, keeping right-multiplication Q8 as a symmetry, must have n_V even in 5d. The untwisted sector has n_V = 5. So the twisted sectors must supply an odd number, or the orbifold is inconsistent. An odd total with the right-hand Q8 intact would refute A2, A3 or A4, or this work. **Corrected:** the total must include twisted hypers and charged states. Tested in `RECONCILE.md`: no odd case found in consistent lifts.
 - The "real magical" theory (n_V = 5) cannot have a gauged Q8 in SU(2)_R acting trivially on the vectors.
 
 ## 9. Prior work
