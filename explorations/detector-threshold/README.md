@@ -67,7 +67,29 @@ For $X/\log T\to 1/\gamma$, take the left and right secants at $y=\log X$ of wid
 
 Monotonicity and comparison with arbitrary fixed shifts give vanishing or diverging variance at offsets tending to minus or plus infinity, respectively. Vanishing variance gives recovery by the mean estimate. In the divergent case inside the logarithmic band, standardise and use uniform convergence of distribution functions to the continuous normal limit. Intervals of fixed length shrink to length zero in these units. Beyond the band use [D51](../typical-smearing) for $X\ge C\log T$ with its sufficiently large $C$. Finally any sequence of offsets failing to tend to minus infinity has a subsequence tending to a finite offset or plus infinity, excluding convergence in probability. This also proves the equivalence for arbitrary sequences.
 
+## From the leading constant to an explicit crossing
+
+The argument above stands independently of this refinement. An alternative [projected renewal proof](CENTRE.md) first gives bounded additive error. We then compute [the signed response at each end](PROFILE.md), retaining the count changes, and combine it with the transverse overlap in [the relative variance formula](LOCATION.md). With $x=\log T/\gamma$ the resulting crossing is
+
+$$
+ X_*=x+\gamma^{-1}\left[\tfrac94\log x-\log\big(K I(a_0,x)I(a_1,x)\big)\right]+o(1).
+$$
+
+All constants and integrals are defined in [LOCATION](LOCATION.md). Substituting this predicted centre for the implicit one leaves the fixed-shift law unchanged. No fit to a detector simulation is involved.
+
+## Checks and limits
+
+Run the following from the repository root. The spectral calculation uses python-flint 0.9.0. The other checks use the Python standard library.
+
+~~~sh
+python explorations/smearing-limit/check_mean.py
+python explorations/smearing-limit/check_contacts.py
+python explorations/typical-smearing/check_switch.py
+python explorations/detector-threshold/check_patterns.py
+~~~
+
+The [last check](check_patterns.py) enumerates 177,138 patterns through order 11 and tests the projected coefficient for the limiting step distribution by two methods. It does not test finite-density accuracy. Separate AI readers examined the reduction, noncancellation, fourth moments, centre, two-dimensional projection and the endpoint approximation. The review caught a factor of two in an intermediate limiting density, corrected before using it here. No outside specialist has checked the combined argument. The [search record](PRIOR.md) includes inaccessible work.
+
 ## What remains open
 
-Equation (2) still has an unbounded additive uncertainty. Can the normalisation, the smoothed endpoint integrals and the sum over central step counts be evaluated to relative error $o(1)$ to predict the location within one transition width? The [prior work search](PRIOR.md) includes the known scalar saddle estimate that may help. The exact location and the four-face correction should also be tested separately for other pulse shapes.
-
+How do rounded pulse supports change the four-face correction and the limiting width? Can the endpoint integral $m$ and the finite-density remainder be bounded tightly enough to choose a feasible numerical test? The leading constant alone cannot answer that question.

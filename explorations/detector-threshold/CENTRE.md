@@ -45,7 +45,7 @@ $$
  (\log x)^2+2p_i(x-1-\log x).
 $$
 
-On $[1/2,2]$, $x-1-\log x$ is comparable to $(x-1)^2$. Outside, it is bounded below by a positive constant on the left and a positive multiple of $x$ on the right. The omitted cost is $O(p_i d_i^*)=o(1)$ on $[1/2,2]$. Thus in the square integral the variable $y=\sqrt{p_i}(x-1)$ has limiting integrand $e^{-2y^2}$ after removing the squared maximum. The bounds give integrable domination on the central region and negligible tails. Multiplying the two integrals proves (2). In particular the whole profile is bounded by $C m_X$, and on
+On $[1/2,2]$, $x-1-\log x$ is comparable to $(x-1)^2$. Outside, it is bounded below by a positive constant on the left and a positive multiple of $x$ on the right. The omitted cost is $O(p_i d_i^*)=o(1)$ on $[1/2,2]$. Thus in the square integral the variable $y=\sqrt{p_i}(x-1)$ has limiting integrand $e^{-2y^2}$ after removing the squared maximum. The bounds give integrable domination on the central region and negligible tails. Multiplying the two integrals proves (2). In particular the longitudinal profile $j_L$ is bounded by $C m_X$, and on
 
 $$
  |d_i-d_i^*|\le C_0\sqrt w/X\qquad (i=0,1)

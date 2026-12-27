@@ -8,7 +8,7 @@ A large second moment could come from a few exceptional sprinklings. To test thi
 
 In this lemma $D$ denotes the integration box and $R$ denotes the damped propagation kernel $\mathcal R$ of [the reduction](REDUCTION.md). The two letters have different meanings in the geometry of that note.
 
-Let $L\to\infty$, $\epsilon=L^{-2}$, $\delta=(\log L)^{-2}$. Use a space-time box $D\subset\mathbb R^4$ of volume at most $L^{4+o(1)}$. Write $N$ for a Poisson measure on $D$ of intensity $\epsilon^{-1}dx$, and $\widetilde N=N-\epsilon^{-1}dx$. Coordinates in integrals are four-dimensional. Write $p<x$ for strict time order. The deterministic measurable real kernels $A(z,x), B(q,p), R(x-z)$ are bounded for each fixed $L$ and vanish unless $z<x$, $p<q$, $z<x$ respectively. Assume $R$ is defined on all space-time, with
+Let $L\to\infty$, $\epsilon=L^{-2}$, $\delta=(\log L)^{-2}$. Use a space-time box $D\subset\mathbb R^4$ of volume at most $L^{4+o(1)}$. Write $N$ for a Poisson measure on $D$ of intensity $\epsilon^{-1}dx$, and $\widetilde N=N-\epsilon^{-1}dx$. Coordinates in integrals are four-dimensional. Write $p<x$ for strict time order. The deterministic jointly Borel real kernels $A(z,x), B(q,p), R(x-z)$ are bounded for each fixed $L$ and vanish unless $z<x$, $p<q$, $z<x$ respectively. Assume $R$ is defined on all space-time, with
 
 $$
  a=R^2,\qquad \epsilon\|a\|_1=1-\delta,\qquad \|a\|_\infty\le L^{o(1)}.

@@ -19,7 +19,7 @@ $$
  K=\kappa C_0^2 m \left(C_D\int_{\mathbb R^2}p^4\right)^{1/2}.
 $$
 
-The [profile calculation](PROFILE.md) expresses $m$ by a fixed positive integral independent of $T$ and $L$. Uniformly on compact positive bands of $X/\log T$,
+The [profile calculation](PROFILE.md) expresses $m$ (there called $\mu_A$) by a fixed positive integral independent of $T$ and $L$. Uniformly on compact positive bands of $X/\log T$,
 
 $$
  \sigma_T(X)=(1+o(1))\frac{K e^{\gamma X}}{T X^{9/4}}
