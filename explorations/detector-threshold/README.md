@@ -1,8 +1,14 @@
 # What a detector sees at the transition
 
-D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78 and D80 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
+D52, D54, D58, D59, D61, D62, D71, D72, D73, D77, D78, D80, D87, D90 and D91 · 27 December 2026 · [Combined paper and PDF](../../papers/gravity/gravity-21) · AI review only
 
 A single sample recovers the continuum pulse up to a sharp threshold. Near that threshold the **whole signed detector reading** has a Gaussian limit after centring and scaling. A growing variance here really does mean that a typical reading loses the signal. The threshold depends on the longest proper time across the two windows, even though the line between their centres is null.
+
+**Version 8.** A smooth change strictly between identical endpoint samples can be detected in a [finite experiment](FINITE90.md) and a [separate replication](REPLICATE90.md) at high contrast and low read noise. The [initial protocol](PLAN90.md), [higher density protocol](HIGH90.md) and [search](PRIOR90.md) distinguish the primary tests from the secondary logarithmic comparison.
+
+When the segment averages vanish, the [odd correction](ODD91.md) recovers a time moment under reversal. The [even correction](EVEN91.md) yields two more statistics for a separable profile. [Three cross covariances](MOMENTS91.md) suffice for the calibrated time-odd quadrupole, yet two disjoint time profiles can agree through this order. See the [prior work](PRIOR91.md), [proof checks](REF91.md) and [version 7 review](REVIEW7.md).
+
+**Version 7.** The [segment rule](BULK.md) extends the cube law to smooth space-time changes. A wave can carry the sign in the limit even when the two windows have identical point laws. The [finite controls](FINITE87.md) missed the five percentage point target at accessible densities. The [precision calculation](NOISE87.md) bounds the performance of fixed disjoint mirrored gains in the Gaussian limit. See the [search](PRIOR87.md), [trial plan](TESTS.md#d87-finite-mirrored-readouts), [block summaries](check_sign.py), [independent solver](check_sign_trace.py) and [noise integration](check_noise87.py).
 
 **Version 6.** A transverse density change of relative order $1/X$ changes the noise seen by the cube detector. For a quadrupole, the unweighted scalar is exactly blind to the denser axis. The [joint law](RESPONSE.md) gives a [sign test from mirrored parts of the receiver](READOUT.md).
 
@@ -132,6 +138,10 @@ python explorations/detector-threshold/check_average.py
 python explorations/detector-threshold/rotation_reading.py
 python explorations/detector-threshold/check_bracket.py
 python explorations/detector-threshold/check_anisotropy.py --check
+python explorations/detector-threshold/check_odd91.py
+python explorations/detector-threshold/check_interior.py
+python explorations/detector-threshold/check_higher.py
+python explorations/detector-threshold/replicate90.py
 python explorations/detector-threshold/check_harmonics.py --check
 python explorations/detector-threshold/check_tilt.py
 # Optional full Monte Carlo replay, requires g++ with C++17
@@ -146,4 +156,4 @@ The [pattern check](check_patterns.py) enumerates 177,138 patterns through order
 
 ## What remains open
 
-How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations? How accurately can a finite receiver distinguish the two axes under an explicit precision constraint? See [D87](../../DIRECTIONS.md#d87).
+[D102](../../DIRECTIONS.md#d102) asks what a pixelated receiver could distinguish at a calibrated noise level. [D103](../../DIRECTIONS.md#d103) asks whether a second geometry can distinguish the disjoint histories in Figure 6. How does the finite angular gain approach the transition? Can one narrow the full crossing bracket to calibrate simulations?

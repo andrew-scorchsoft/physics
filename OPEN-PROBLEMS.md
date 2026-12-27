@@ -196,8 +196,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D96 · Does the large interior curvature survive averaging by a freely falling detector?](DIRECTIONS.md#d96) 🌱 Ours | Not linked to one yet |
 | [D97 · Can one extra causal order relation reveal the other expansion of a horizon?](DIRECTIONS.md#d97) 🌱 Ours | [Q0963 · Which ways of measuring a discrete spacetime can be trusted?](explorations/open-problems/areas/quantum-gravity.md#q0963) |
 | [D98 · Can finite radius readings exclude repeated reversals under a signed energy bound?](DIRECTIONS.md#d98) 🌱 Ours | Not linked to one yet |
-| [D87 · When can the mirrored sign test work on a finite sprinkling?](DIRECTIONS.md#d87) 🌱 Ours | Not linked to one yet |
 | [D92 · Does self-gravity ever lower the share of a pulse that a black hole absorbs?](DIRECTIONS.md#d92) 🌱 Ours | Not linked to one yet |
+| [D102 · What contrast can a pixelated receiver detect at a calibrated noise level?](DIRECTIONS.md#d102) 🌱 Ours | Not linked to one yet |
+| [D103 · Can a second window geometry distinguish changes at different times with the same three statistics?](DIRECTIONS.md#d103) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
