@@ -952,7 +952,7 @@ verdict = "G21 v3 gives the angular correlation scale, coefficient and optimal a
 [[direction]]
 id = "D71"
 title = "How much does turning the two pulses together help at finite density?"
-status = "next"
+status = "active"
 question = "For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?"
 why = "First priority after G21 v3. A usable gain at feasible densities would turn the recovery theorem into a practical tool."
 first = "Use the exact variance drop as half a mean squared difference between two orientations, with the same counts. Integrate over the two-endpoint configurations first. Bound the omitted tail independently before running a matched trial."
@@ -965,7 +965,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md and 
 [[direction]]
 id = "D72"
 title = "Can one bracket the actual full crossing beyond the excluded scales?"
-status = "idea"
+status = "active"
 question = "At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?"
 why = "Second priority after G21 v3. The finite exclusion and the eventual crossing leave a gap that an extrapolation cannot close."
 first = "Track exact signed contributions for small shared interior posets. Use weighted chain bounds only on the remaining paths. Check whether the gap narrows faster than the enumeration cost grows."
@@ -978,7 +978,7 @@ searched = "27 December 2026. See explorations/detector-threshold/PRIOR3.md, ABS
 [[direction]]
 id = "D73"
 title = "How sensitive is angular averaging to a weak preferred direction?"
-status = "idea"
+status = "active"
 question = "If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?"
 why = "This checks which symmetry assumptions are essential before adapting the same-sample construction."
 first = "Prescribe a quadrupolar perturbation of the source or the response with a known first variation. Compare the uniform grid to a weighted grid preserving that harmonic."

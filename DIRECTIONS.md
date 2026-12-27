@@ -16,7 +16,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D03 · Use one star to test the speed of sound in dense matter](#d03)
 - [D50 · Can short Bell questions extract nearly one bit per pair?](#d50)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
-- [D71 · How much does turning the two pulses together help at finite density?](#d71)
 
 ## All candidates
 
@@ -74,9 +73,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D59 · How much does detector shape change the threshold?](#d59) | Done | Replace the two cubical supports in G21 by smooth strictly convex supports with unique opposing extreme points. Does the same Gaussian transition survive and how does curvature change its centre? |
 | Not yet | [D61 · How accurate is the paired comparison before the limiting regime?](#d61) | Done | At R = 4 can one certify a finite range where the ratio of count and volume standard deviations exceeds two, then locate the full unit crossing to one log unit? |
 | Not yet | [D62 · What happens at a smooth detector tip with a flat direction?](#d62) | Done | If one principal curvature vanishes and the leading cost in its direction is quartic, how do the power of X and the Gaussian crossing change? |
-| Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Next | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
-| Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Idea | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
-| Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Idea | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
+| Not yet | [D71 · How much does turning the two pulses together help at finite density?](#d71) | Active | For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost? |
+| Not yet | [D72 · Can one bracket the actual full crossing beyond the excluded scales?](#d72) | Active | At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists? |
+| Not yet | [D73 · How sensitive is angular averaging to a weak preferred direction?](#d73) | Active | If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction? |
 
 ## How scoring works
 
@@ -907,7 +906,7 @@ If one principal curvature vanishes and the leading cost in its direction is qua
 <a id="d71"></a>
 ### D71 · How much does turning the two pulses together help at finite density?
 
-**Not scored yet · Next**
+**Not scored yet · Active**
 
 For the quartic pair at R = 4, can a small grid on the same sample cut variance materially at a density where there is appreciable relative error? How many directions justify their cost?
 
@@ -921,7 +920,7 @@ For the quartic pair at R = 4, can a small grid on the same sample cut variance 
 <a id="d72"></a>
 ### D72 · Can one bracket the actual full crossing beyond the excluded scales?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance from both sides tightly enough to bracket a unit crossing when it exists?
 
@@ -935,7 +934,7 @@ At fixed T above 2.5 for the R = 4 cubes, can one enclose the count variance fro
 <a id="d73"></a>
 ### D73 · How sensitive is angular averaging to a weak preferred direction?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 If a small anisotropy changes the continuum signal, when does the bias of a rotation average outweigh its variance reduction?
 
