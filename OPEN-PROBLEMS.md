@@ -11,13 +11,12 @@ Each one comes from a paper whose authors say it's still open, with their words 
 
 ## Dominoes: one piece of work, many problems
 
-[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 9 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
+[Where each opportunity lies, with every link explained](explorations/open-problems/DOMINOES.md). 10 more turned out to be published or not to work, and they're listed there too. **The top one isn't automatically the best.** Adding up lots of small problems can beat one big one, so read the last column.
 
 | Value | The work | Problems it would move | Our chance (1 to 5) | What would change if it worked | Status |
 | ---: | --- | ---: | ---: | --- | --- |
 | 0.4 | [Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](explorations/open-problems/DOMINOES.md#k11) | 3 | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. | Up for grabs |
 | 0.4 | [Can charged fermions or tiny corrections hide an exposed singularity?](explorations/open-problems/DOMINOES.md#k09) | 2 | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. | We're on it |
-| 0.3 | [How longest chains through random spacetime points vary and spread](explorations/open-problems/DOMINOES.md#k03) | 2 | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. | We're on it |
 | 0.2 | [Open code to follow round charged black holes from outside to inner edge](explorations/open-problems/DOMINOES.md#k12) | 2 | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. | Up for grabs |
 | 0.1 | [Test deformed string formulas with more than four colliding particles](explorations/open-problems/DOMINOES.md#k15) | 2 | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. | Up for grabs |
 | 0.1 | [Hunt for a two-person Bell inequality that quantum theory cannot break](explorations/open-problems/DOMINOES.md#k13) | 3 | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. | Up for grabs |
@@ -74,7 +73,7 @@ Each one comes from a paper whose authors say it's still open, with their words 
 | 44 | 70 | [Q0218 · What is the full list of six-dimensional string universes with sixteen supersymmetries?](explorations/open-problems/areas/strings.md#q0218) | [2502.19468](https://arxiv.org/abs/2502.19468) (2025) | Not started |
 | 45 | 70 | [Q0102 · Do holographic entropy rules still apply when spacetime is changing?](explorations/open-problems/areas/quantum-information.md#q0102) 🏁 | [2505.11059](https://arxiv.org/abs/2505.11059) (2025) | Not started |
 | 46 | 70 | [Q0986 · Does a proposed entanglement formula for our kind of universe obey quantum rules?](explorations/open-problems/areas/holography.md#q0986) | [2508.14478](https://arxiv.org/abs/2508.14478) (2025) | Not started |
-| 47 | 70 | [Q0058 · How much does the longest chain through random spacetime points vary?](explorations/open-problems/areas/mathematical-physics.md#q0058) 🏁 | [2401.17376](https://arxiv.org/abs/2401.17376) (2024) | Active |
+| 47 | 70 | [Q0058 · How much does the longest chain through random spacetime points vary?](explorations/open-problems/areas/mathematical-physics.md#q0058) 🏁 | [2401.17376](https://arxiv.org/abs/2401.17376) (2024) | Done |
 | 48 | 69 | [Q0369 · What principle fixes the masses and mixings of quarks and leptons?](explorations/open-problems/areas/unification.md#q0369) | [2404.06520](https://arxiv.org/abs/2404.06520) (2024) | Not started |
 | 49 | 69 | [Q0286 · Can quantum states collapse in a way that respects relativity and keeps gravity classical?](explorations/open-problems/areas/gravity-quantum-tests.md#q0286) | [2201.10452](https://arxiv.org/abs/2201.10452) (2022) | Not started |
 | 50 | 69 | [Q0883 · Does quantum gravity limit how strongly charged a Higgs-like field can be?](explorations/open-problems/areas/quantum-gravity.md#q0883) | [2201.08380](https://arxiv.org/abs/2201.08380) (2022) | Not started |

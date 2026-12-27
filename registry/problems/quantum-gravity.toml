@@ -513,7 +513,7 @@ outcome = "Answered in part by another session (R105). The published threshold i
 
 [[problem]]
 id = "Q0061"
-status = "active"
+status = "done"
 title = "What shape do the straightest paths trace out in discrete spacetime?"
 question = "In a random discrete spacetime many longest paths can join the same two events, and together they fill a tube. In small simulations the tube is widest in the middle, like an ellipsoid. Does the shape hold for very long time spans, and how does the width grow?"
 quote = "The question of whether this result holds for large intervals is still open"
@@ -523,8 +523,8 @@ year = 2026
 cites = 0
 settled_by = "Larger simulations or a scaling argument that give the tube's shape and width as the interval grows."
 also = []
-state = "open"
-state_note = "Searched causal set geodesics and longest-path fluctuations. Nothing found beyond the November 2026 source, 2611.09056."
+state = "partly"
+state_note = "2611.09056 measured the width up to about a million points. Our larger runs support the surface-growth powers and rule out an exact ellipsoid at the sizes tested. Very large sizes are still open."
 looked = "2026-12-26"
 context_after = "Our results come from simulations; for example, in"
 latest = ["2611.09056"]
@@ -532,6 +532,7 @@ flag = "Closely linked to Q0058: both concern longest paths among random points"
 scores = [2, 4, 4, 1, 4, 4, 4]
 scorers = 1
 score_note = "First calculation: longest-chain simulations over growing intervals and a fitted width exponent, helped by known percolation results."
+outcome = "Answered in part by us (R118). The width grows as surface-growth theory predicts, and the ends are more pointed than an ellipsoid's. Much of the width is the whole bundle wandering. [Full account](../../dominoes/k03/BUNDLE.md)"
 
 [[problem]]
 id = "Q0064"

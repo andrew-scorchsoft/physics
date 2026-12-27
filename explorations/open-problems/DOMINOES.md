@@ -12,7 +12,6 @@ What single piece of research would move the most problems at once? [How we work
 | --- | --- | ---: | --- |
 | [K11 · Extend the positive-path-integral argument for weak gravity to mixed forces and scalars](#k11) | Up for grabs | 2 | It would tell string theorists which mixed form of the weak gravity rule to trust, but only as far as they accept wormhole sums as evidence. |
 | [K09 · Can charged fermions or tiny corrections hide an exposed singularity?](#k09) | We're on it | 2 | It would show whether the weak gravity rule protects hidden singularities in general or only through particles that can pile into one state. |
-| [K03 · How longest chains through random spacetime points vary and spread](#k03) | We're on it | 4 | People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice. |
 | [K12 · Open code to follow round charged black holes from outside to inner edge](#k12) | Up for grabs | 3 | It would mostly confirm what the linear theory already predicts, so few physicists would change their minds unless the rates disagreed. |
 | [K15 · Test deformed string formulas with more than four colliding particles](#k15) | Up for grabs | 2 | It would strengthen or weaken the case that string theory is the only consistent formula of its kind. |
 | [K13 · Hunt for a two-person Bell inequality that quantum theory cannot break](#k13) | Up for grabs | 2 | An uncrossed two-person face would be a real surprise about where quantum theory stops, but the likely result is more of the same. |
@@ -25,6 +24,7 @@ What single piece of research would move the most problems at once? [How we work
 | [K05 · Finite limits on light's self-interaction with gravity in four dimensions](#k05) | Ruled out | The finite number depends on how far apart the walls are, so it isn't a limit for ordinary empty space. |
 | [K04 · Prove memoryless noise can't obey relativity in any local quantum field theory](#k04) | Ruled out | A 2017 paper already has the main theorem, and it covers fields that interact ([1709.03219](https://arxiv.org/abs/1709.03219), section IV). |
 | [K02 · Prove the missing steps in a black hole count, for every gauge group](#k02) | Done | All three steps are proved, one of them with a condition (R107 to R109). Three AI referees checked them and no specialist has. The entropy formula doesn't change, and we found out late that part of the third step was already known. [Our proofs](../dominoes/k02/PROOFS.md). |
+| [K03 · How longest chains through random spacetime points vary and spread](#k03) | Done | Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R117 to R119). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md). |
 | [K06 · One number for both runaway inflation and rare black holes in the early universe](#k06) | Done | Yes for curves that always slope downhill, no for curves with a real dip (R115, R116). Parts of this were already published, and it rests on a simplified equation for quantum noise. [Our report](../dominoes/k06/REPORT.md). |
 | [K10 · Exact numbers for closed two-dimensional universes with an observer](#k10) | Ruled out | Exact energy statistics can't stop the growth at the crunch, and they make it faster (R112). They only change how likely each size of universe is, and the growth happens at any size. Q0064 stays open, because paths that thread through handles weren't covered. [Our notes](../dominoes/k10/REPORT.md). |
 | [K14 · Does gravity's infinite symmetry survive one loop with both graviton spins?](#k14) | Ruled out | Already published. [2211.06417](https://arxiv.org/abs/2211.06417) shows the one-loop products of both kinds of graviton don't form a consistent chiral algebra near self-dual gravity, and [2407.13558](https://arxiv.org/abs/2407.13558) covers the lowest order, where they do. We checked the lowest order on six- and seven-particle amplitudes and it holds. [Our notes](../dominoes/k14/REPORT.md). |
@@ -65,24 +65,6 @@ In a box-like universe, a strong enough electric field at the edge makes a singu
 | --- | --- | --- |
 | [Q0885 · Can spinning charged particles stop naked singularities from forming?](../../explorations/open-problems/areas/black-holes.md#q0885) | Settle it | A fluid of charged spin-half particles in the same set-up shows whether singular solutions still appear. It treats the particles in bulk, which a critic may question. |
 | [Q0891 · Can tiny corrections to Einstein's equations hide exposed singularities?](../../explorations/open-problems/areas/black-holes.md#q0891) | Settle it | Adding the corrections left by a heavy charged particle shows whether the singularity goes while they are still small. The likely answer is that they become large first. |
-
-<a id="k03"></a>
-## K03 · How longest chains through random spacetime points vary and spread
-
-**Value 0.3 · reach 0.4 · our chance 4 out of 5 · we're on it**
-
-Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md).
-
-Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows.
-
-- **What would change if it worked:** People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice.
-- **First step:** Write the front-only program for two space dimensions and beat our quick runs by a factor of 1,000 in points.
-- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: One clean job that finishes two listed problems on this machine. The likely answer, the known surface-growth powers, is unsurprising. I would do this first. Already out there: Opened 2611.09056 (states the surface-growth link, first widths, up to about a million points) and 2607.05840. Abstracts opened: 1603.09199, 2401.17376, gr-qc/0702140. INSPIRE and web searches found no measured length exponent above one space dimension.
-
-| Problem | What the work would do | How |
-| --- | --- | --- |
-| [Q0058 · How much does the longest chain through random spacetime points vary?](../../explorations/open-problems/areas/mathematical-physics.md#q0058) | Settle it | The spread of chain length against point density is the exponent asked for, and precise simulation is an accepted answer. |
-| [Q0061 · What shape do the straightest paths trace out in discrete spacetime?](../../explorations/open-problems/areas/quantum-gravity.md#q0061) | Settle it | The same runs give the bundle's shape and width at far longer times, and surface-growth theory predicts the width power independently. |
 
 <a id="k12"></a>
 ## K12 · Open code to follow round charged black holes from outside to inner edge
@@ -212,6 +194,24 @@ A black hole's entropy can be read from a special solution of some algebraic equ
 | [Q0243 · Can a numerical bound behind a black hole entropy formula be proved?](../../explorations/open-problems/areas/mathematical-physics.md#q0243) | Settle it | In the large-size limit the matrix has eigenvalues prod(1-y_a^n)/(1-q^n), which never vanish in the black hole region, so its inverse is bounded. This covers the famous theory (N=4) with the B, C and D groups; other matter needs the same step with a matrix symbol. |
 | [Q0242 · Do the equations behind a black hole's count have only one relevant solution?](../../explorations/open-problems/areas/mathematical-physics.md#q0242) | Settle it | Near the origin the equations become linear, so solutions correspond to regular weights at level zero, and there is exactly one of those for every simple group. This is the uniqueness the source conjectures (small-parameter limit). |
 | [Q0244 · Does the large-size black hole formula hold for every gauge group?](../../explorations/open-problems/areas/mathematical-physics.md#q0244) | Settle it | The force-particle factor equals h^rank times a constant by a known identity, and the constant part of the matrix determinant is also h^rank, so the N log N terms cancel group by group whatever the matter is. Bounds on the leftover corrections still need writing. |
+
+<a id="k03"></a>
+## K03 · How longest chains through random spacetime points vary and spread
+
+**Value 0.3 · reach 0.4 · our chance 4 out of 5 · done**
+
+Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R117 to R119). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md).
+
+Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows.
+
+- **What would change if it worked:** People who work on discrete spacetime would know how accurately it can keep time, though most physicists would not notice.
+- **First step:** Write the front-only program for two space dimensions and beat our quick runs by a factor of 1,000 in points.
+- **Checked:** Two agents proposed it separately. A different agent then tried to break it: 2 links cut, the rest kept. Its view: One clean job that finishes two listed problems on this machine. The likely answer, the known surface-growth powers, is unsurprising. I would do this first. Already out there: Opened 2611.09056 (states the surface-growth link, first widths, up to about a million points) and 2607.05840. Abstracts opened: 1603.09199, 2401.17376, gr-qc/0702140. INSPIRE and web searches found no measured length exponent above one space dimension.
+
+| Problem | What the work would do | How |
+| --- | --- | --- |
+| [Q0058 · How much does the longest chain through random spacetime points vary?](../../explorations/open-problems/areas/mathematical-physics.md#q0058) | Settle it | The spread of chain length against point density is the exponent asked for, and precise simulation is an accepted answer. |
+| [Q0061 · What shape do the straightest paths trace out in discrete spacetime?](../../explorations/open-problems/areas/quantum-gravity.md#q0061) | Settle it | The same runs give the bundle's shape and width at far longer times, and surface-growth theory predicts the width power independently. |
 
 <a id="k06"></a>
 ## K06 · One number for both runaway inflation and rare black holes in the early universe

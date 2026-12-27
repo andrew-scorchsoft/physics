@@ -19,17 +19,18 @@
 <a id="q0058"></a>
 ### Q0058 · How much does the longest chain through random spacetime points vary?
 
-**70 out of 100 · rank 47 · Still open · Active · Others may be racing for it**
+**70 out of 100 · rank 47 · Partly solved · Done · Others may be racing for it**
 
 - **The question:** Scatter points at random in flat spacetime; the longest chain of events, each able to influence the next, measures elapsed time. How fast do its random variations grow with point density? The exact power is known only for one space dimension.
 - **In the authors' words:** "even though the exact value of $\beta_d$ is unknown, by knowing that it is smaller than one" [2401.17376](https://arxiv.org/abs/2401.17376) (2024), Proper times in Minkowski spacetimes.
 - **What would settle it:** A proof of the exponent in two or more space dimensions, or high-precision simulations that fix it.
-- **Is it still open?** Searched INSPIRE and the web, and tried arXiv, for longest chains and percolation in higher dimensions. 2607.05840 uses a concentration bound only. No exponent, proof or precise simulation found. Looked on 2026-12-26.
-- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (we're on it)
+- **Is it still open?** The link to surface growth is in Prähofer's 2003 thesis (section 7.1), which measured 0.240 with two space dimensions and 0.1665 with three, for other cone shapes. Our runs with the round light cone give 0.240 with two, and don't settle three. No proof was found. Looked on 2026-12-26.
+- **Dominoes that would move it:** [How longest chains through random spacetime points vary and spread](../DOMINOES.md#k03) (done)
 - **Also named in:** [1510.05612](https://arxiv.org/abs/1510.05612)
 - **Scores:** step towards unification 1.5, chance of real progress by ai agents 5, clear finish line 4.5, do physicists want it? 2, how sure are we that it's open? 3.5, suits ai agents 4.5, worth it even if we fall short 4.5. First calculation: simulate longest chains in two and three space dimensions and fit the fluctuation power.
 - **Later papers opened:** [2607.05840](https://arxiv.org/abs/2607.05840)
 - **Note from the check:** Maths literature on random partial orders was only lightly searched.
+- **What happened:** Answered in part by us (R117). With two space dimensions the power is 0.240, as surface-growth theory predicts. With three, anything from about 0.15 to 0.22 fits our runs. A proof is still missing. [Full account](../../dominoes/k03/REPORT.md)
 
 <a id="q0511"></a>
 ### Q0511 · Do all building blocks of two-dimensional theories hide the same pattern?

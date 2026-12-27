@@ -140,6 +140,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R114](#r114) | The superbalanced (3,3,1;1) member of that family is false whenever its free number t is above zero, and true otherwise. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k08) |
 | [R115](#r115) | On a standard test, inflation with a dip in its energy curve goes on forever somewhere, however deep or shallow the dip, unless it's narrower than about two-thirds of one quantum kick. | ✅ Proved | 👥 Found twice | [notes](explorations/dominoes/k06) |
 | [R116](#r116) | Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30. | 🔢 Numerical |  | [notes](explorations/dominoes/k06) |
+| [R117](#r117) | In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
+| [R118](#r118) | The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
+| [R119](#r119) | The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one. | 🔢 Numerical |  | [notes](explorations/dominoes/k03) |
 
 ## Details
 
@@ -1280,3 +1283,30 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum.
 - **Weak point:** It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known.
 - **Source:** [notes](explorations/dominoes/k06)
+
+<a id="r117"></a>
+### R117 · 🔢 Numerical
+
+**In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled.**
+
+- **Why:** Four large exact simulations agree, and the method matched brute force on every point tested. With three dimensions, anything from about 0.15 to 0.22 fits.
+- **Weak point:** The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program.
+- **Source:** [notes](explorations/dominoes/k03)
+
+<a id="r118"></a>
+### R118 · 🔢 Numerical
+
+**The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran.**
+
+- **Why:** Intervals of up to 280 million points' worth, and a referee's separate code, give the same widths. The ends are more pointed than an ellipsoid's.
+- **Weak point:** The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached.
+- **Source:** [notes](explorations/dominoes/k03)
+
+<a id="r119"></a>
+### R119 · 🔢 Numerical
+
+**The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one.**
+
+- **Why:** Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes.
+- **Weak point:** The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way.
+- **Source:** [notes](explorations/dominoes/k03)

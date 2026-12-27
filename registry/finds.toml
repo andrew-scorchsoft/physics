@@ -855,6 +855,20 @@ paper = "maybe"
 paper_note = "A short note could answer the authors' question. It needs quantum noise worked out along each path first."
 tell = "Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them."
 
+[[find]]
+id = "N62"
+title = "How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make."
+use = "People working on causal sets, a theory of discrete spacetime, get better numbers for how accurately counting steps measures time. One suggested shortcut, the same time constant in every dimension, fails."
+size = "useful"
+results = ["R117", "R118", "R119"]
+closest = "Prähofer's 2003 thesis (https://edoc.ub.uni-muenchen.de/1381/) measured the variation for other cone shapes. https://arxiv.org/abs/2611.09056 measured the width at smaller sizes, and https://arxiv.org/abs/2401.17376 suggests the equal constants in a footnote."
+ours = "Runs with the round light cone in two and three space dimensions, at sizes well beyond the published ones, the shape against time, how much of the width is wandering, and a bound showing the constants differ."
+search = "full"
+searched = "INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the runs. Several arXiv abstract searches came back empty, so a miss is possible."
+paper = "maybe"
+paper_note = "A short numerical note. It confirms expected powers, and three space dimensions would need much longer runs."
+tell = "The authors of 2611.09056, whose question it partly answers. No email planned: their conclusions stand."
+
 [[skip]]
 result = "R03"
 why = "The potential is built backwards to fit, for our own model that we've since replaced, and no search was recorded."

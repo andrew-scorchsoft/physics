@@ -38,8 +38,8 @@ helps = [
 
 [[domino]]
 id = "K03"
-standing = "active"
-standing_note = "Claimed on 27 December 2026. Work is in [explorations/dominoes](../dominoes/README.md)."
+standing = "done"
+standing_note = "Two space dimensions are settled as far as simulation can: chains vary and spread as surface-growth theory predicts. Three aren't (R117 to R119). An earlier note here said nobody had measured the length power above one space dimension. That was wrong: a 2003 thesis had. [Our report](../dominoes/k03/REPORT.md)."
 title = "How longest chains through random spacetime points vary and spread"
 work = "Scatter points at random in spacetime and find the longest chain in which each event can influence the next. Its length measures elapsed time. Simulate much longer chains in two and three space dimensions by keeping only a moving front of points, and measure both how much the length varies and how wide the bundle of best chains grows."
 chance = 4

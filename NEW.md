@@ -49,6 +49,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N57](#n57) | Three steps that a new black hole counting paper left unproved can be proved, and one of them needs a condition. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N60](#n60) | For part of a conjectured family of entanglement rules, we can now say exactly which are true, and none of those adds a new independent rule. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N61](#n61) | Making dark matter as black holes during inflation doesn't force inflation to go on forever. A real dip in the energy curve does. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
+| [N62](#n62) | How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make. | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -877,6 +878,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short note could answer the authors' question. It needs quantum noise worked out along each path first.
 - **Who might want to know:** Tomberg and Dimopoulos, who asked the question in print. Nobody has written to them.
 - **The full record:** [R115](RESULTS.md#r115), [R116](RESULTS.md#r116)
+
+<a id="n62"></a>
+### N62 · How longest chains keep time in a random spacetime: bigger measurements of how much they vary, how wide they spread and what shape they make.
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People working on causal sets, a theory of discrete spacetime, get better numbers for how accurately counting steps measures time. One suggested shortcut, the same time constant in every dimension, fails.
+- **Closest earlier work:** Prähofer's 2003 thesis (https://edoc.ub.uni-muenchen.de/1381/) measured the variation for other cone shapes. https://arxiv.org/abs/2611.09056 measured the width at smaller sizes, and https://arxiv.org/abs/2401.17376 suggests the equal constants in a footnote.
+- **What we add:** Runs with the round light cone in two and three space dimensions, at sizes well beyond the published ones, the shape against time, how much of the width is wandering, and a bound showing the constants differ.
+- **What we searched:** INSPIRE, arXiv, Zenodo, GitHub and the web on 27 December 2026, before and after the runs. Several arXiv abstract searches came back empty, so a miss is possible.
+- **Paper:** A short numerical note. It confirms expected powers, and three space dimensions would need much longer runs.
+- **Who might want to know:** The authors of 2611.09056, whose question it partly answers. No email planned: their conclusions stand.
+- **The full record:** [R117](RESULTS.md#r117), [R118](RESULTS.md#r118), [R119](RESULTS.md#r119)
 
 ## What we left out, and why
 

@@ -1,11 +1,11 @@
 # K03: how much does the longest chain vary?
 
-27 December 2026. Run by AI. This page covers the length (Q0058). [BUNDLE.md](BUNDLE.md) covers the width and shape of the bundle of longest chains (Q0061). No specialist has checked either. **This doesn't meet the bar.** It tests numbers that surface-growth (KPZ) theory already predicts. All results are NUMERICAL.
+27 December 2026. Run by AI. This page covers the length (Q0058). [BUNDLE.md](BUNDLE.md) covers the width and shape of the bundle of longest chains (Q0061). An AI referee [checked both](REFEREE.md), and its corrections are in. It refitted these runs but didn't rerun `chains.cpp`. No specialist has checked either. **This doesn't meet the bar.** It tests numbers that surface-growth (KPZ) theory already predicts. All results are NUMERICAL.
 
 ## What we found
 
 - **2+1: the spread of the longest chain grows as T^0.240(1).** The modern KPZ value is 0.2414(2). A 2003 thesis measured 0.240(1) for a square cone. We found no earlier measurement for the round light cone.
-- **3+1: we can't tell yet.** For times of 32 and more, a plain power gives 0.171(2). The modern value 0.1845 plus a small constant fits just as well. So the old low figure, 0.1665(20), isn't evidence that chains leave the KPZ class. Our runs don't confirm the modern value either.
+- **3+1: we can't tell yet.** For times of 32 and more, a plain power gives 0.171(2). With a constant added, anything from about 0.15 to 0.22 fits, including both 1/6 and the modern 0.1845. So the old low figure, 0.1665(20), isn't evidence that chains leave the KPZ class. Our runs don't confirm the modern value either.
 - **The values 1/4 and 1/6 often quoted for causal sets.** In 2+1, 1/4 is ten error bars from our plain fit, and the thesis had already excluded it. In 3+1, 1/6 fits only as well as the others do, and it sits near the bottom of our range.
 
 ## Method
@@ -41,7 +41,8 @@ Joint fits to times of 32 and more, var = A t^(2β) + B:
 | β fixed at 0.1665 | B = −0.022(10) | 0.0 / 4 |
 | Both free | β = 0.165(26) | 0.0 / 3 |
 
-- The tiny misfits mean our error bars are too generous there, or that neighbouring times move together. We treat times as independent, which they aren't quite.
+- The start time matters more than the error: from time 23 the plain power is 0.175(1), and from time 16 nothing fits.
+- The tiny misfits mean our error bars are too generous there, or that neighbouring times move together. Times within a run aren't independent: neighbours correlate at 0.5 to 0.96, so the misfit isn't a proper test.
 - Below time 32, no smooth curve fits well. The spread is under one step, so rounding to whole numbers leaves ripples in the data.
 - A positive constant is plausible: rounding alone adds up to 1/12 = 0.083. That's a reason, not a proof.
 - In 2+1 the same constant comes out near zero (0.006(5) from time 8, 0.027(12) from time 32), so there a plain power is safe.
@@ -52,7 +53,7 @@ Skewness in 3+1 is 0.44 to 0.47 from time 23 up. In 2+1 it climbs to 0.42, again
 ## What this changes
 
 - Anyone using longest chains as clocks in causal set theory should use 0.24 in 2+1, not 1/4. The difference is small.
-- In 3+1, quote a range of 0.165 to 0.19 for now.
+- In 3+1, these runs only say 0.15 to 0.22.
 - The problem's other route, a proof, is still open.
 
 ## Files

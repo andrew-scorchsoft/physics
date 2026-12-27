@@ -998,3 +998,27 @@ status = "numerical"
 claim = "Inflation can make a large share of dark matter as black holes without going on forever, if its energy curve always slopes downhill. A curve published in December 2026 passes the standard test by a factor of about 30."
 why = "Its slope never gets small enough for quantum kicks to win. Two sets of code agree on the rate, and theirs matches the published spectrum."
 weak = "It covers the stretch from the scales seen in the cosmic microwave background to the end of inflation. With harsher ways of counting black holes, our own tuned curve comes close to the border. The slope test itself was known."
+
+[[result]]
+id = "R117"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "In random spacetimes with two space dimensions, the spread of the longest chain grows as elapsed time to the power 0.240, give or take 0.001. That matches surface-growth theory, not the 1/4 often quoted. With three space dimensions the power isn't settled."
+why = "Four large exact simulations agree, and the method matched brute force on every point tested. With three dimensions, anything from about 0.15 to 0.22 fits."
+weak = "The same power was measured in 2003 for a square-shaped cone. A referee refitted the data but didn't rerun the program."
+
+[[result]]
+id = "R118"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The bundle of longest chains between two events widens as surface-growth theory predicts, within about 0.02 in the power. Drawn against time, it isn't an exact ellipsoid at any size we ran."
+why = "Intervals of up to 280 million points' worth, and a referee's separate code, give the same widths. The ends are more pointed than an ellipsoid's."
+weak = "The power still drifts with size when there are three space dimensions. The shape may change at sizes nobody has reached."
+
+[[result]]
+id = "R119"
+exploration = "explorations/dominoes/k03"
+status = "numerical"
+claim = "The constant that turns chain length into elapsed time isn't the same in every dimension. With two space dimensions it's at most 0.700, against 0.707 with one."
+why = "Joining chains end to end shows that average length per unit time can only rise towards its limit. With two space dimensions it's already past the one-dimensional value, in two separate codes."
+weak = "The bound comes from a simulated average, so it carries a small statistical error. Older published numbers already pointed this way."
