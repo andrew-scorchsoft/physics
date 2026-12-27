@@ -8,6 +8,8 @@ Suppose two people falling through a black hole exchange light signals. Could th
 
 [Read the construction](radial.md) · [Check the converse](rigidity.md) · [Follow the fading clock](redshift.md)
 
+[Proposed paper structure and next experiments](PAPER-PLAN.md)
+
 > [!IMPORTANT]
 > The model requires a specially chosen distribution of matter with radial tension. It describes neither an ordinary Schwarzschild hole nor an evaporating one. The work includes explicit matter models, linear estimates and a nonlinear interior collision. Formation by collapse and nonlinear stability remain open. No specialist has checked this work.
 
