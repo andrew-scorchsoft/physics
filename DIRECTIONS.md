@@ -603,10 +603,11 @@ Can a fixed analytic theory still have infinitely many areas at the same three i
 - **Why it matters:** Stability against uniform changes misses waves that redistribute energy or charge. Those waves might rule out the G15 mechanism.
 - **First step:** Test the coupled longitudinal equations on the smooth G15 tail, starting near the join. Look for a growing mode that persists through the analytic corrections.
 - **What would kill it:** A theorem forcing compact shooting data from full stability, or a proof of all-momentum stability for one fixed-law sequence.
+- **How it ended:** Yes, conditional on the G12 mode domain and G15 construction. R125 excludes growing Fourier modes at every wave number on a sequence in one analytic theory. The potential is unbounded below.
 - **Grows from:** [G12](PAPERS.md#g12), [G15](PAPERS.md#g15), [R121](RESULTS.md#r121)
 - **What we saw:** The G15 homogeneous form and local Hessian pass even though one pointwise condition in the G12 longitudinal test fails.
-- **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about charged stable profiles. His common smooth family is neutral and radially unstable. Searched: 27 December 2026. Searches for charged brane multiplicity, dynamical stability and fixed thermodynamic data in the G15 review.
-- **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+- **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about charged stable profiles. His common smooth family is neutral and radially unstable. Searched: 27 December 2026. Reviewed finite-momentum instabilities, coupled master systems, boundary conditions and multiplicity. Repeated for the final all-momentum claim in G16.
+- **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
@@ -615,10 +616,10 @@ Can a fixed analytic theory still have infinitely many areas at the same three i
 
 If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions?
 
-- **Why it matters:** A potential floor excludes the G15 runaway. It bounds the horizon coordinate but could leave accumulation at positive area.
+- **Why it matters:** A potential floor excludes the G15 runaway even after G16 rules out growing Fourier modes on a selected sequence. It bounds the horizon coordinate but could leave accumulation at positive area.
 - **First step:** Rescale by the boundary scalar slope and classify neutral limiting walls with bounded warp derivative q. Check whether the charged problem can match their far end repeatedly at the same data.
 - **What would kill it:** Compactness of all shooting data under this hypothesis, or a fixed bounded-below law with a sequence accumulating at positive area.
-- **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121)
+- **Grows from:** [G14](PAPERS.md#g14), [G15](PAPERS.md#g15), [G16](PAPERS.md#g16), [R120](RESULTS.md#r120), [R121](RESULTS.md#r121), [R125](RESULTS.md#r125)
 - **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
 - **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searches for potential floors, designer-gravity bounds, analytic shooting and fixed-action finiteness in the G15 review.
 - **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)

@@ -1,0 +1,98 @@
+\newpage
+\section{Passing the test on a new exterior}\label{extend}
+We now strengthen the choice of parameters in each smooth step of G15~\cite[Sections 3--6]{g15}. Denote its small exponent by $\eta$, its rescaled radial coordinate by $\xi=\alpha b$ and its two law functions by $A_0,B_0$. Start from any current law in that construction,
+\[
+ W_0(0)=1,\quad (W_0)_\phi=\phi\exp(\phi^2 A_0)/4,\quad
+ U_{\rm pot}=8(W_0)_\phi^2-6W_0^2,\quad Z=\exp(-\phi^2 B_0).
+\]
+The constants in the next estimates can depend on the current law. Fix the old field range to protect, then choose $\eta$ sufficiently small, then $\alpha$ sufficiently large for this $\eta$.
+
+\subsection{Through the old field range}
+At fixed $\xi$ the limiting neutral solution has $q=W_0$, $f=1$ and
+$\D\phi/\D\log\xi=4(W_0)_\phi/W_0$. It starts with slope one and crosses every finite positive field at finite $\xi$. Choose $0<\xi_0<\xi_1$ on it with $\phi(\xi_0)$ beyond the protected range. Put $b_i=\xi_i/\alpha$. By regular convergence in the boundary chart and then on compact intervals, the old charged shot has $p/\alpha$ bounded above and away from zero through $b_1$. The same bounds hold for $a=1/(qZ)$ and $v$. Consequently on $0<b\le b_0$,
+\[
+ s\asymp\alpha^2 b^2,\quad A\asymp b,\quad C=2-O(b),\quad V\asymp b^{-3}.
+\]
+The three ratios in~\eqref{small} are respectively $O(\alpha^2 b^4),O(b^2/\alpha^2),O(b^3)$. Their suprema tend to zero.
+
+\subsection{The join and the exact horizon}
+Blend $s$ to the constant $\eta$ on $[b_0,b_1]$ by a fixed smooth nondecreasing switch in $\xi$, flat in end collars. Beyond $b_1$ take $s=\eta$ and
+\[
+ x=b/h,\quad d_0=3-\eta,\quad q=q_1(b/b_1)^\eta,\quad
+ h^{d_0}=q_1 b_1^{-\eta}\lambda,\quad C=2-\sqrt x ,
+\]
+where $q_1=q(b_1)$. Use the same switch on the join for $C$. As in G15 choose $\lambda$ so that $f(h)=0$. In fact on the tail
+\[
+ 1-f=\lambda x^{d_0}\left(\frac2{d_0}-\frac{\sqrt x}{d_0+1/2}\right)
+ +O(x_1^{d_0}),\qquad x_1=b_1/h\asymp\alpha^{-3/d_0}.
+\]
+The error is constant in $x$ and uniform for $\lambda$ near the reciprocal of the bracket at one. Varying $\lambda$ across that value gives the root, with $\lambda$ bounded above and away from zero.
+
+Throughout the join $\sqrt{x}$ dominates the old $O(1/\alpha)$ drop in $C$. Thus the switch derivative contributes nonnegatively to $A$. The convex combination of the other two contributions gives $A\ge c/\alpha$ for some $c>0$. Also $A=O(\alpha^{-1}+\sqrt{x_1})$, $V\asymp\alpha^3$ and $s$ is bounded above and away from zero at fixed $\eta$. All three ratios again tend uniformly to zero.
+
+\newpage
+\section{An overlap inside the charged tail}\label{overlap}
+Choose $\eta<e^{-128}$ and decrease it further whenever necessary at this step. Increase $\alpha$ so that $x_1<\eta$. Use the following two radii,
+\[
+ b_-=\eta h,\qquad b_+=\sqrt\eta\,h,\qquad
+ \log(b_+/b_-)=-\tfrac12\log\eta>64 .
+\]
+These extreme scale separations simplify an existence proof. A numerical example at accessible scales need not meet the same sufficient conditions.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+ \fill[mist] (6,0) rectangle (10,1.9);
+ \draw[ink,->] (0,0)--(14.2,0);
+ \foreach \x/\l in {1/{b_0},3/{b_1},6/{b_-},10/{b_+},14/{h}}{
+ \draw[ink] (\x,.08)--(\x,-.09) node[below] {$\l$};}
+ \draw[teal,very thick,<-] (0,1.46)--(10,1.46);
+ \draw[teal,thick] (10,1.32)--(10,1.6);
+ \node[above,teal] at (3,1.48){First test};
+ \draw[rust,very thick] (6,.56)--(14,.56);
+ \draw[rust,thick] (6,.42)--(6,.70) (14,.42)--(14,.70);
+ \node[above,rust] at (12,.58){Second test};
+ \node[ink] at (8,1.03){Overlap};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{\sffamily\color{ink}Figure 1.}\enspace Schematic in $\log b$. Both estimates hold in the shaded region. The first continues to $b=0$ at infinite logarithmic distance to the left.}
+
+\subsection{First test on the power segment}
+For $x_1\le x\le\sqrt\eta$ we have $f\ge 1/2$ by Section~\ref{extend}, so
+\[
+ V^{-1}=\lambda x^{d_0}/f,\qquad A=\sqrt{x}/2<C .
+\]
+The three ratios are bounded respectively by constants times
+\[
+ \eta x^{d_0-1/2},\qquad x^{d_0+1/2}/\eta,\qquad x^{d_0}.
+\]
+Each bound tends to zero uniformly as $\eta\downarrow0$. Even the middle one is at most $\eta^{3/4-\eta/2}$ up to a bounded factor. Together with the prefix and join this gives~\eqref{small} strictly.
+
+\subsection{Second test and overlap}
+On $\eta\le x\le1$ we have $\dot A=A/2$ and $P=4(1+\eta)-(1+2\eta)\sqrt x$. Therefore
+\[
+ \frac{-\dot P-4s^2 C}{A}\ge1+2\eta-16\eta^{3/2},
+ \qquad \frac{|\dot A+(s-1)A|}{A}=|\eta-1/2|,\qquad
+ \frac{Cs}{A}\le4\sqrt\eta .
+\]
+This gives~\eqref{outertest} and the overlap condition, both strictly. The pivot $b_-$ is also the one used in G15 for the homogeneous scalar estimate. Its superpotential continuation, homogeneous test and local Hessian estimates allow the same order of choices. At fixed $\eta>0$, $h$ still grows without bound with $\alpha$.
+
+\newpage
+\section{Keeping all wavelengths in one analytic theory}\label{analytic}
+A smooth extension only proves something about a finite list. We must keep the conditions of Section~\ref{test} through the analytic approximation and the limit. The key is that the estimates no longer contain $K$. We only need strict inequalities for continuous functions on compact radial intervals for each individual exterior.
+
+\subsection{Openness at the two ends}
+Keep $h,\alpha,b_-,b_+$ fixed for each label. On the first interval extend the three ratios to $b=0$ by writing them as
+\[
+ \frac{C^2 b^4 p^2}{4av},\qquad
+ \frac{4b^2 a}{p^2 v},\qquad \frac{C b^3}{v}.
+\]
+Here $a,p,v$ have positive minima on $[0,b_+]$. At the other end~\eqref{outertest} involves no division by $v$ and $A$ has a positive minimum on $[b_-,h]$. The matched profiles $p,p_b,q,f,C,C_b,C_{bb}$ depend continuously up to the endpoints on the two law functions in the real $C^{10}$ norm and the terminal scalar, by the G15 shooting charts and $C_b=-1/(qZ)$. Thus all strict conditions persist at nearby matches, including those with a perturbed tail.
+
+\subsection{Applying the matching argument}
+For clarity, the finite residual for one label is the difference of $(\phi,p,q,f)$ on an ordinary slice reached from each end. The constraint then matches $C$. G15~\cite[Sections 7--9]{g15} supplies four independent smooth directions for the new residual using fields above the protected range and a variable terminal scalar. The old rows are unchanged in the old directions and vanish in the new ones. The enlarged derivative is invertible.
+
+Approximate the smooth increments and new directions by entire Gaussian convolutions as in G15. They approach the required real functions in $C^{10}$ on the relevant intervals and become arbitrarily small on the protected complex disc. A finite correction using the invertible derivative restores all matches exactly. By openness we may impose the tests here alongside the earlier strict conditions when choosing that approximation.
+
+After stage $j$ take a closed ball of radius $\delta_j$ inside the resulting neighbourhood for the first $j$ labels. On their real intervals and terminal scalars, bound each later increment at stage $n$ by $2^{-(n-j+1)}\delta_j$. Also bound the law increment by $2^{-n}$ on the growing protected complex disc. Only finitely many tolerances apply at any one step. The limit is entire, with every match inside its own ball.
+
+\take{This preserves the inequalities for \emph{all} positive wave numbers on every labelled exterior. Neither a common radial margin across labels nor convergence of a sequence of mode spectra is needed.}
