@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [horizon-information](horizon-information) | Can clocks inside a black hole see cosmic expansion? | D60. Exact radial examples, limits from waves and transverse motion, and sharp bounds for nested marginal spheres |
 | [sound-and-chaos](sound-and-chaos) | How fast chaos can spread in a stable black brane | Led to [G07](../papers/gravity/gravity-07). The charged case is parked |
 | [star-compactness](star-compactness) | How compact a stable star can be | Led to [G08](../papers/gravity/gravity-08). The "heaviest star" question is still open |
 | [thousand-directions](thousand-directions) | How we picked and scored 1,000 ideas of our own | Retired |

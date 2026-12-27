@@ -166,6 +166,23 @@ None of this says whether a result matters, or whether specialists already know 
 | [R155](#r155) | For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R156](#r156) | Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | ✅ Proved | 👀 Read only | [G13](PAPERS.md#g13) |
 | [R157](#r157) | For a unit point source in four dimensions with count weights, the median and the root mean square grow together over proper times 4 to 7, at ε = 0.05, 0.1, 0.2 and 0.3. The median stays near two-thirds of the root mean square. From ε = 0.1 to 0.3 the RMS slope rises about 2.5 times, faster than √ε. | 🔢 Numerical | ✍️ Worked out again | [G13](PAPERS.md#g13) |
+| [R171](#r171) | Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/radial.md) |
+| [R172](#r172) | The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/redshift.md) |
+| [R173](#r173) | Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/nesting.md) |
+| [R174](#r174) | A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/events.md) |
+| [R175](#r175) | In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/angular.md) |
+| [R184](#r184) | In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/scalar.md) |
+| [R185](#r185) | For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/matter.md) |
+| [R186](#r186) | For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/perturbations.md) |
+| [R187](#r187) | For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/infall.md) |
+| [R188](#r188) | One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/hedgehog.md) |
+| [R189](#r189) | In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/incoming.md) |
+| [R195](#r195) | For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/collision.md) |
+| [R196](#r196) | At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/timing.md) |
+| [R197](#r197) | At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/tides.md) |
+| [R198](#r198) | On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/reversal.md) |
+| [R199](#r199) | With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H. | ✅ Proved | 👀 Read only | [notes](explorations/horizon-information/equivalence.md) |
+| [R200](#r200) | For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states. | 🔗 Conditional | 👀 Read only | [notes](explorations/horizon-information/quantum.md) |
 
 ## Details
 
@@ -1595,3 +1612,182 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Short runs at noise well above the limit in R155 and R156, so it doesn't test them. These are slopes over a short stretch, not late-time rates.
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r171"></a>
+### R171 · ✅ Proved
+
+**Any finite radial clock experiment in flat-slicing de Sitter can be copied entirely inside a suitably chosen asymptotically flat black hole satisfying the dominant energy condition. Transverse tides and the reduced scalar wave equation differ.**
+
+- **Why:** The two radial metrics agree in freely falling coordinates. Radial pencils have zero tidal focusing. The separate static converse in rigidity.md shows what exact de Sitter distance and drift force under null convergence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only direct radial signals, clock times and infinitesimal beam distances match. The stress is engineered, the lifetime is finite and the hole does not evaporate. No specialist review.
+- **Used in:** [D63](DIRECTIONS.md#d63), [D64](DIRECTIONS.md#d64), [D75](DIRECTIONS.md#d75)
+- **Source:** [notes](explorations/horizon-information/radial.md)
+
+<a id="r172"></a>
+### R172 · ✅ Proved
+
+**The square root of the logarithmic frequency decay rate is convex in frequency ratio for radial infall observed statically in Schwarzschild and concave for comoving clocks in flat dust plus positive vacuum energy wherever the rate is positive.**
+
+- **Why:** Exact light travel derivatives give opposite curvature signs despite possible agreement of the leading exponential. The note gives a three-epoch error test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires known types of motion and geometry. R171 defeats a general inference. It does not measure Hawking radiation.
+- **Used in:** [D64](DIRECTIONS.md#d64)
+- **Source:** [notes](explorations/horizon-information/redshift.md)
+
+<a id="r173"></a>
+### R173 · ✅ Proved
+
+**Smooth marginally bound dust collapse can have infinitely many strictly stable inner marginal spheres on one regular slice. For non-increasing density the inner area sum weighted by dimensionless stability is at most half the outer area. With ordered focusing times the integrated inner count is at most 4M/3 and the integrated area fraction at most 4M/9 in geometrised units.**
+
+- **Why:** The spacing and time constants are sharp in their separate classes. The first follows by comparing shell density to its mean. The second counts downward crossings of the horizon time curve.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the specified spherical slicing and dust proper time. Stability concerns variations on a slice. These spheres are not independent black holes or additive entropy reservoirs.
+- **Used in:** [C23](CLAIMS.md#c23), [D74](DIRECTIONS.md#d74)
+- **Source:** [notes](explorations/horizon-information/nesting.md)
+
+<a id="r174"></a>
+### R174 · ✅ Proved
+
+**A finite event-horizon record from flat dust plus positive Λ has a matching ingoing Vaidya–de Sitter black hole settling to a subextreme exterior exactly when its final measured radius is below 1/√Λ. The required peak future mass rate has an exact infimum.**
+
+- **Why:** The reconstruction matches affine cuts, metric and pulled-back stress. The other light expansion has opposite sign. A comparison equation in events_optimum.md gives the exact flux test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific matter models, smooth continuous record, same Λ and chosen future completion class. No identification of the two spacetimes.
+- **Used in:** [D74](DIRECTIONS.md#d74)
+- **Source:** [notes](explorations/horizon-information/events.md)
+
+<a id="r175"></a>
+### R175 · ✅ Proved
+
+**In the specified first variation on a round Vaidya marginal sphere, the fractional area rate is at least 41.18% of its mean. With zero dipole and quadrupole the sharp infimum is about 84.22%.**
+
+- **Why:** The screened spherical Green function has positive Taylor coefficients. Two projected moments give an error-tolerant test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The outgoing lapse matters. Even uniform infall gives uneven growth under changed slicing. These are local variations, not finite-time evolution.
+- **Source:** [notes](explorations/horizon-information/angular.md)
+
+<a id="r184"></a>
+### R184 · ✅ Proved
+
+**In spherical four-dimensional Einstein gravity with one real scalar and one Maxwell field of positive kinetic coupling, |R−2U| ≤ 2√(Rkk Rll) for opposite radial null vectors with k·l = −1 in the stated normalisation. The quadratic clock region of R171 is impossible in that class.**
+
+- **Why:** The trace-free angular Einstein equation controls the scalar's angular gradient by the two mixed electromagnetic components. A displaced polar origin in an Einstein static solution realises equality.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Does not require field symmetry. Does require the specified matter content. The finite-error test needs curvature as well as beam data.
+- **Source:** [notes](explorations/horizon-information/scalar.md)
+
+<a id="r185"></a>
+### R185 · ✅ Proved
+
+**For the R171 quadratic clock geometry with the stated magnetic branch, the sharp separation factor supremum at zero vacuum energy is three. At fixed H a single law can realise arbitrarily long finite matches for some family of solutions exactly when Λ/H² > 1, in the sense of existence over laws.**
+
+- **Why:** Transverse pressure is strictly increasing with field magnitude. A per-law gap excludes the threshold. A smooth Maxwell completion with a self-dual action supplies the examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Sharpness at zero vacuum energy uses different laws. The long positive-vacuum family varies classical flux, has two horizons and uses separate minimally coupled light signals. No collapse result.
+- **Used in:** [D75](DIRECTIONS.md#d75)
+- **Source:** [notes](explorations/horizon-information/matter.md)
+
+<a id="r186"></a>
+### R186 · 🔗 Conditional
+
+**For one R185 family, the two radiative master systems have a positive static operator and an interior energy bound proportional to exp(−T) in comoving measure, uniform over harmonics and interval length on the specified shrinking range of parameters.**
+
+- **Why:** Both shifted mass matrices have a gap uniform in angular momentum near the limiting geometry. A time rescaling controls their integrated variation. The dipole variables are checked separately against the constraints.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the master reduction. The estimate controls its variables for prescribed data in the clock coordinates. It does not give uniform metric reconstruction, exterior preparation or nonlinear stability.
+- **Source:** [notes](explorations/horizon-information/perturbations.md)
+
+<a id="r187"></a>
+### R187 · ✅ Proved
+
+**For an R185 clock starting at b−r = Cα, C > 1 fixed, the sharp limiting loss of remaining proper time under nonnegative spherical null infall up to the mass that closes the static interval is log(1 + 1/[4C(1+C)])/H.**
+
+- **Why:** The forced geodesic equation bounds all pulse shapes. A smooth sequence attains the limit even as the peak dust tide vanishes. Thin shell quadrature and proper-time evolution check it.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A bound relative to a specific initial geodesic and family of spacetimes with classical null dust. It makes no evaporation or generic accretion claim.
+- **Source:** [notes](explorations/horizon-information/infall.md)
+
+<a id="r188"></a>
+### R188 · ✅ Proved
+
+**One angular map and scalar action admits asymptotically flat, single-horizon black holes fitting arbitrarily long finite R171 radial experiments in a different quadratic patch. A locally symmetric hyperbolic reduction exists near each regular point.**
+
+- **Why:** A sequence of scalar minima sets the radial scale. A shear invariant controls both angular speeds while leaving the stress on the background unchanged.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The asymptotic scalar changes along the family. The action is defined for positive X and degenerates at the vacuum limit. No formation or coupled mode stability claim.
+- **Used in:** [D70](DIRECTIONS.md#d70)
+- **Source:** [notes](explorations/horizon-information/hedgehog.md)
+
+<a id="r189"></a>
+### R189 · ✅ Proved
+
+**In R188, smooth compact scalar radiation from one past null infinity with uniformly bounded incident energy can give an invariant timelike gradient of order at least H/λ on a regular interior slice as λ tends to zero. No past horizon input is required.**
+
+- **Why:** Part of an early pulse scatters into the opposite null direction and meets a late pulse. A time primitive and a finite first moment of the exterior wave potential control the incident data.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A linear estimate over a family of eternal backgrounds. Horizon pulse separation grows like 1/(Hλ). It leaves nonlinear backreaction and any instability at a fixed parameter open.
+- **Used in:** [D70](DIRECTIONS.md#d70), [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/incoming.md)
+
+<a id="r195"></a>
+### R195 · ✅ Proved
+
+**For the two smooth interior pulses in the R188 action with the prescribed undisturbed gap, the invariant squared scalar gradient on the overlap has size ε²/λ² and the excess spherical mass has size ε² + ε⁴/λ², uniformly as both parameters tend to zero.**
+
+- **Why:** Evolve the metric and scalar together from constrained trapped data. Control propagation over a long interval and the leading flux coefficients in both directions. Refining the grid checks the mass law.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pulses start inside. This proves neither access from the single exterior in R189 nor a singularity in a fixed hole.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/collision.md)
+
+<a id="r196"></a>
+### R196 · ✅ Proved
+
+**At fixed initial proper separation the R195 fronts in a constant-scalar gap fail to meet at positive radius above a critical added mass asymptotic to 3bλ²/2. A long delay with continued flux also requires a small weighted mean of a corrected mass.**
+
+- **Why:** Compare the remaining conformal travel time with the imposed separation. On a dynamical collar a test-function estimate bounds the delay.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Specific synchronisation and geometry. Incident energy alone does not yet give the needed bound on the corrected mass.
+- **Used in:** [D76](DIRECTIONS.md#d76)
+- **Source:** [notes](explorations/horizon-information/timing.md)
+
+<a id="r197"></a>
+### R197 · ✅ Proved
+
+**At amplitude proportional to √λ, reversing one R195 pulse preserves the limiting mass increase b³P²/2 and the transverse kicks −P while reversing the radial kick of magnitude 2P.**
+
+- **Why:** The scalar interference enters radial geodesic deviation with its sign. Integrating on the central geodesic gives the transfer per unit separation. Two grid sizes and both signs test the limiting values.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An infinitesimal laboratory, a fixed sample of the collision and a family of backgrounds. It is not an escape criterion for a finite system.
+- **Source:** [notes](explorations/horizon-information/tides.md)
+
+<a id="r198"></a>
+### R198 · ✅ Proved
+
+**On a positive-radius radial null segment with n measured high-low-high dips of ratio at least ρ, affine length times integrated negative null Ricci curvature is at least 8n²F(ρ), sharply. A version with a peak limit follows from an optimal control problem.**
+
+- **Why:** Split at minima, control the logarithmic derivative on each half, sum over unknown lengths and smooth limiting profiles. The capped half problem is known from rocket optimisation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An estimate along one ray before a caustic. It does not count horizons or construct stable matter.
+- **Source:** [notes](explorations/horizon-information/reversal.md)
+
+<a id="r199"></a>
+### R199 · ✅ Proved
+
+**With the radial metric fixed, matching both radial optical coefficients and the reduced spherical wave equation in a future trapped rectangle requires constant curvature of the expanding FLRW reference. In flat de Sitter slicing the sharp final width condition is D < 2c/H.**
+
+- **Why:** The data determine the normalised Hessian of the sphere radius. Integrability, a finite-error test, the explicit trapped interval and an exterior completion give the result.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Restricted radial measurements. Amplitudes and more general observers can distinguish examples. The width bound puts no universal ceiling on the expansion rate.
+- **Source:** [notes](explorations/horizon-information/equivalence.md)
+
+<a id="r200"></a>
+### R200 · 🔗 Conditional
+
+**For three equal-frequency ground-state oscillator modes in R197, the limiting joint bare-energy distribution agrees for both signs and the mean total excitation is 3Δm/(b³ω²). A phase-sensitive radial quadrature distinguishes the states.**
+
+- **Why:** The radial wave functions are complex conjugates. Coordinate integrals check the first 32 number probabilities and a smooth prescribed pulse tests convergence to the limiting shear.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes the stated pointlike tidal Hamiltonian and readout. No detector backreaction, quantum gravity or evaporation dynamics.
+- **Source:** [notes](explorations/horizon-information/quantum.md)
