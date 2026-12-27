@@ -52,26 +52,29 @@
 
 \textbf{3. Escape is rare, and we can say when.} If the response is a power series in one such weight, its noise grows exponentially exactly when the series has a finite radius of convergence. So for a wide class of quiet kernels, adding a uniform mass by insertion spoils them at every value of the mass, with at most one exception. \lab{PROVED}
 
-\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Kaneko~\cite{kaneko} saw it in simulations in October 2026 and asked for the reason. Everything here is for flat spacetime, a classical field, and the mean square over sprinklings, not a typical value. It's a specialist result about which field rules to avoid, not evidence for or against discrete spacetime.}
+\tagline{\textbf{Status.} AI systems found the arguments, wrote the code and checked the proofs. \textbf{No specialist has checked any of it.} The growth isn't our discovery: Gupta~\cite{gupta} and Kaneko~\cite{kaneko} saw fields grow in simulations in September and October 2026, and Kaneko asked for the reason. Everything here is for flat spacetime, a classical field, and the mean square over sprinklings, not a typical value. It's a specialist result about which field rules to avoid, not evidence for or against discrete spacetime.}
 
 \newpage
 \section{Who asked, and what is new here}
 In causal set theory, spacetime is a set of elements with a causal order. The usual stand-in for flat spacetime is a \emph{sprinkling}: elements scattered by a Poisson process with density $\rho$. A field on it can't use nearest neighbours, because each element has infinitely many, spread over all boosts. So rules for waves add up contributions from many earlier elements, with weights that depend on the order~\cite{sorkin}.
 
-Averaged over sprinklings, several of these rules agree with ordinary wave equations. Whether the noise on a sprinkling stays small has been an open question for as long as the rules have existed.
+Averaged over sprinklings, several of these rules agree with ordinary wave equations~\cite{sorkin,bd,johnston,asl}. Whether the noise on a sprinkling stays small has been an open question for as long as the rules have existed.
 
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item \textbf{Sorkin}~\cite{sorkin} posed it for the discrete wave operator, and smeared the operator to tame the noise. Averaging over many Planck lengths might keep the noise in the field small, he wrote, but ``if this is true, it remains to be demonstrated.''
-\item \textbf{Johnston}~\cite{johnston,thesis} built massive propagators by summing over chains. Small runs suggested that the noise falls as the density rises, but ``further work is needed to check whether this behaviour holds for large density sprinklings into large spacetime volumes''.
-\item \textbf{X, Dowker and Surya}~\cite{xds} wrote of their massive Green functions that ``we have not analysed the fluctuations''.
-\item \textbf{Kaneko}~\cite{kaneko} is the closest work to ours. They stepped a field forward with smeared operators in $D=4$ whose averages are stable. They saw growth at strong noise and decay at weak noise. They found that noise in the interval counts was ``the main contributor'', but that the comparison ``does not identify the mechanism''. They asked for the mechanism, the rate and the onset as an open problem. \textbf{So the effect is Kaneko's. What we add is a proof, a mechanism, and the finding that in mean square there is no onset.} Section~5 compares the two.
-\item \textbf{Tsilioukas and others}~\cite{tsil} saw the variance of a wave grow ``faster than linearly'' in $D=2$, and couldn't tell whether that was a transient or an instability. \textbf{Canli}~\cite{canli} lists as open what can be proved about a stable operator ``on a single sprinkled causal set''.
-\item \textbf{Kastrati}~\cite{kastrati} asked for ``a systematic comparison of variance'' between propagators of this kind. Hinrichsen and Kastrati~\cite{hk} had added mass to one by repeated insertion, and studied its average.
-\item \textbf{Bhatt}~\cite{bhatt} showed that a massive spin-$\frac12$ propagator on a sprinkling can have the right average and an infinite variance. The cause there is a weight that is unbounded near the light cone. Our weights are bounded and every variance is finite. The question is how it grows.
+\item \textbf{Sorkin}~\cite{sorkin} posed it for the discrete wave operator, and smeared the operator to tame the noise. Averaging over many Planck lengths might keep the noise in the field small, Sorkin wrote, but ``if this is true, it remains to be demonstrated.''
+\item \textbf{Johnston}~\cite{johnston,thesis} built massive propagators by summing over chains in $D=2$, and over chains of links in $D=4$. Small runs suggested that the noise falls as the density rises in $D=2$, and is small at high density in $D=4$. For $D=4$, ``further work is needed to check whether this behaviour holds for large density sprinklings into large spacetime volumes''.
+\item \textbf{X, Dowker and Surya}~\cite{xds} studied the average of Green functions of this kind. They wrote that ``we have not analysed the fluctuations'', and that they hoped to.
+\item \textbf{Kaneko}~\cite{kaneko} is the closest work to ours. They stepped a field forward with smeared operators in $D=4$ whose averages are stable. They saw growth at strong noise and decay at weak noise. Their comparison ``points to'' noise in the interval counts as ``the main contributor'', but ``does not identify the mechanism''. They listed amplification by the random weights as one of three possible causes, and asked for the causes to be separated, and for the rate and the onset, as an open problem. \textbf{So the effect isn't ours. What we add is a proof, a mechanism, and the finding that in mean square there is no onset.} Section~5 compares the two.
+\item \textbf{Gupta}~\cite{gupta} had stepped a field forward in $D=2$ with the unsmeared operator, and saw it grow ``exponentially (from $O(1)$ to $O(10^{25})$)''. The report suggests that ``noise is amplified multiplicatively across the many `generations' of causal depth in the set'', and cures it by changing the rule. We haven't tested whether this is the same effect.
+\item \textbf{Tsilioukas and others}~\cite{tsil} stepped a wave forward in $D=2$ with a smeared operator. The correlated part of the variance of its phase grew ``faster than linearly''. Their region was too small to tell whether that was ``a transient, a diffusion or an instability''. \textbf{Canli}~\cite{canli} lists as open what can be proved about a stable operator ``on a single sprinkled causal set''.
+\item \textbf{Kastrati}~\cite{kastrati} suggested ``a systematic comparison of variance'' between propagators of this kind as a next step. Hinrichsen and Kastrati~\cite{hk} had added mass to one by repeated insertion, and studied its average.
+\item \textbf{Bhatt}~\cite{bhatt} built a massive spin-$\frac12$ propagator on a sprinkling with the right average, and showed that every term in it after the first has infinite variance. The cause there is a weight that is unbounded near the light cone. Our weights are bounded and every variance is finite. The question is how it grows.
 \end{itemize}
 
+Others have worked out the noise from applying such an operator once, to a given field (\cite{khedayr,agnese}, for example). Here the noise feeds back into the field.
+
 \sub{Neighbours in other fields}
-The method isn't ours either. For the wave equation in $1+1$ dimensions with noise built from a Poisson process, Balan and Ndongo~\cite{bn} proved exponential growth of the mean square at every noise strength. Their argument is the renewal equation we use in Section~3. Lifschitz and Pittel (1981), as stated in~\cite{hs}, found how the second moment of the number of increasing subsequences of a random permutation grows. Those are chains in a $D=2$ interval, and the algebra of Section~3 with weight $+1$ at each step gives their rate. There the average grows too. Pearle~\cite{pearle} and Myrvold~\cite{myrvold} used the infinite range of boosts against Lorentz-invariant collapse models. There it makes the rate of energy production infinite at once. Here everything is finite, and the same freedom drives a feedback. A noisy mass is known to speed up the growth of fields after inflation~\cite{zanchin}, and calm averages with growing energy are known for waves in media that vary at random in time~\cite{pierrat}.
+The method isn't ours either. For the wave equation in $1+1$ dimensions with noise built from a Poisson process, Balan and Ndongo~\cite{bn} proved exponential growth of the mean square at every noise strength, for a field that starts at rest with a positive value everywhere. Their argument is the renewal equation we use in Section~3. Dalang and Mueller~\cite{dm} proved growth with no threshold in three space dimensions, for Gaussian noise that picks out a frame. Lifschitz and Pittel (1981), as stated in~\cite{hs}, found how the second moment of the number of increasing subsequences of a random permutation grows. Those are chains in a $D=2$ interval, and the algebra of Section~3 with weight $+1$ at each step gives their rate. There the average grows too. Pearle~\cite{pearle} and Myrvold~\cite{myrvold} used the infinite range of boosts to show that a Lorentz-invariant collapse model can't create any particles from empty space. If it did, the rate of energy production would be infinite at once. (Models that avoid this exist, Pearle's among them.) Bogu\~n\'a and Krioukov~\cite{bk} describe the same infinite space of boosts for the links of a sprinkling. Here everything is finite, and the same freedom drives a feedback. A noisy mass is known to speed up the growth of fields after inflation~\cite{zanchin}, and calm averages with growing energy are known for waves in media that vary at random in time (\cite{pierrat}, and earlier work cited there).
 
 \sub{What we add}
 \begin{enumerate}\setlength{\itemsep}{1pt}
@@ -96,7 +99,7 @@ We take $U=\tilde U+k(n)$, where
 \item $\tilde U$ is \emph{local}: $|\tilde U|\le Ae^{-\gamma\lambda}$, where $\lambda$ is the length of the longest chain between $y$ and $x$. This must hold for every order, not just on average;
 \item $k(n)$ is any bounded function of the number $n$ of elements in between.
 \end{itemize}
-Every causal set d'Alembertian with finitely many layers is covered, sharp or smeared~\cite{sorkin,asl}. So are Johnston's sums over chains ($U$ constant) and over links ($U$ is zero unless nothing lies between).
+Every d'Alembertian of the layered kind introduced by Sorkin is covered, if it has finitely many layers before smearing, whether it's sharp or smeared~\cite{sorkin,asl}. The local d'Alembertian of Bogu\~n\'a and Krioukov (\arx{2506.18745}) is built differently and isn't covered. So are Johnston's sums over chains ($U$ constant) and over links ($U$ is zero unless nothing lies between).
 
 \sub{Averages are easy}
 In a chain $0\prec y_1\prec\dots\prec x$, the intervals between neighbours don't overlap, so what they contain is independent. So $\E\phi$ is obtained by replacing $U$ with its average $\Ub(\tau)$ and adding up repeated convolutions:
@@ -163,7 +166,7 @@ A point source is an idealisation. The result doesn't depend on it.
 \end{itemize}
 
 \section{How fast, for smeared operators in four dimensions}
-Sorkin's smeared operators spread each layer over a longer length $\ell_k>\ell$. Let $\eps=(\ell/\ell_k)^4$. In units where $\ell_k=1$ the density is $1/\eps$, and for fixed numbers $b_0,\dots,b_{L-1}$, not all zero, the weights are
+Smeared operators spread each layer over a longer length $\ell_k>\ell$. Sorkin~\cite{sorkin} introduced them, and the general form is in~\cite[Appendix~D]{asl}. Let $\eps=(\ell/\ell_k)^4$. In units where $\ell_k=1$ the density is $1/\eps$, and for fixed numbers $b_0,\dots,b_{L-1}$, not all zero, the weights are
 \begin{equation}\label{smeared}
  U_\eps(n)=\eps\sum_{k<L}b_k\binom nk\eps^k(1-\eps)^{n-k}.
 \end{equation}
@@ -177,7 +180,7 @@ Their average is $\eps\bar f(V)$ with $\bar f=\sum_kb_ke^{-V}V^k/k!$. Let $\hat 
 
 The proof (Appendix~C) starts from an exact scaling: every averaged difference $\E D^n\phi$ is $\eps^{n+1}$ times something that doesn't depend on $\eps$.
 
-For Kaneko's two operators whose averages are stable, which have 6 and 8 layers, $s_*/2$ is 1.259 and 1.040. We got the same values by three numerical routes. \lab{NUMERICAL}
+Kaneko found two operators, with 6 and 8 layers, whose averages are stable numerically. Khedayr~\cite{khedayr} has since proved it for the first. For these, $s_*/2$ is 1.259 and 1.040. We got the same values by three numerical routes. \lab{NUMERICAL}
 
 \textbf{Limits.} We don't know how small $\eps_0$ is, and it's likely to be very small. So the theorem gives no bound at any particular $\eps$. That the true rate equals $\frac12s_*\sqrt\eps$ in the limit is a \lab{CONJECTURE}. No simulation has tested the square-root law.
 
@@ -185,11 +188,11 @@ For Kaneko's two operators whose averages are stable, which have 6 and 8 layers,
 Kaneko~\cite{kaneko} started a field at 1 on an early layer of a sprinkled region and stepped it forward. For the two stable operators the signal grew when $\eps\ge0.1$ and fell when $\eps\le0.03$. They were careful to add that whether the decay lasts ``is not settled by these simulations''. By Theorem~2 and Corollary~3, the mean square of the response to a source grows at every $\eps$ in the end. (Their starting layer isn't literally such a source.) The two fit together, because of what the signal is.
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Their signal suppresses the noise.} It's the median of $\phi$ over the elements in a central tube and a short time bin, averaged over sprinklings. That keeps the average field, which falls, and removes most of the noise until the noise dominates.
-\item \textbf{Single elements already grow, in their own data.} They published one raw run, with $\eps=0.03$ and three sprinklings. We get their signal rates from it, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. But over the last four of their seven time windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.07$ to $+0.10$. \lab{NUMERICAL}
-\item \textbf{Volumes instead of counts.} Kaneko also replaced each count weight by its average for the true volume. That leaves only noise in the elements' positions. Single elements still rise in all three sprinklings, at $+0.07$ to $+0.09$ and $+0.04$ to $+0.05$. So counts make the noise stronger, as Kaneko concluded, but position noise is enough on its own. That's the noise our proof uses. \lab{NUMERICAL}
+\item \textbf{Single elements already grow, in their own data.} They published one raw run, with $\eps=0.03$ and three sprinklings. We get their signal rates from it, $-0.08$ and $-0.12$ per $\ell_k$ for 6 and 8 layers. But over the last four of their seven time windows, the root mean square of single elements in the same tube \emph{rises} in all three sprinklings, at $+0.11$ to $+0.15$ and $+0.07$ to $+0.10$. It falls at first, along with the average, so over all seven windows the rates are only $+0.04$ to $+0.06$ and about zero. Kaneko notes that the last window is noisier because the tube narrows. Without it, windows 4 to 6 give $+0.10$ to $+0.11$ and $+0.05$ to $+0.08$. \lab{NUMERICAL}
+\item \textbf{Volumes instead of counts.} Kaneko also replaced each count weight by its average for the true volume. That leaves only noise in the elements' positions. Single elements still rise in all three sprinklings, at $+0.07$ to $+0.09$ and $+0.04$ to $+0.05$ over the same four windows. So counts make the noise stronger, as Kaneko concluded, but position noise is enough on its own. That's the noise our proof uses. \lab{NUMERICAL}
 \end{itemize}
 %KTABLE
-This answers part of Kaneko's open problem. Random weights alone are enough, in mean square, with no unstable average and no edge effects needed: the average is stable, and the field at $x$ uses only elements between the source and $x$. We don't have their other quantities: the exact rate at a given $\eps$, or how it depends on the size of the region.
+This answers part of Kaneko's open problem. Of the three causes they suggested, amplification by random weights is enough on its own, in mean square, with no unstable average and no edge effects needed: the average is stable, and the field at $x$ uses only elements between the source and $x$. We don't have their other quantities: the exact rate at a given $\eps$, or how it depends on the size of the region.
 
 \section{How to stop it}
 \sub{Don't iterate}
@@ -226,7 +229,7 @@ Part (a) is the kind of statement one expects from operator theory. Part (b) is 
 A mass is the case $\lambda=-m^2/\rho$. Examples:
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Johnston's massive propagator in $D=4$.} $K$ is a multiple of the link matrix $L$, so every mass grows. Theorem~2 gives more here: growth at every large $\tau$. (At fixed density the average grows as well. We find about $0.61\,m^3\ell^2$ for small $m\ell$, \lab{NUMERICAL}. Johnston's claim is for the limit of infinite density, so this doesn't contradict it.)
-\item \textbf{The published massive propagator built on $\frac12e^{\gamma_{\rm E}}\exp(L)$ in $D=2$}~\cite[eq.~46]{hk}. The exponential never takes the value 0, which corresponds to no finite mass. So every mass grows. The authors studied averages, at small mass and short times, where the growth is far too small to see.
+\item \textbf{The published massive propagator built on $\frac12e^{\gamma_{\rm E}}\exp(L)$ in $D=2$}~\cite[eq.~46]{hk}. The exponential never takes the value 0, which corresponds to no finite mass. So every mass grows. The authors studied averages, and their massive run has $m^2/\rho=0.005$ and $m\tau\le10$, where the growth is far too small to see.
 \item \textbf{The same with the identity removed, $K=C(e^L-1)$ with $C=\frac12e^{\gamma_{\rm E}}$.} The missing value is $-C$, so the one safe mass is $m^2=\rho/C=1.1229\,\rho$. There the response is $C(1-e^{-L})$.
 \end{itemize}
 
@@ -499,21 +502,27 @@ From its series, $\sup H\le\sup h/(1-S)$. By Minkowski's inequality, \[ \sup_x\B
 \newpage
 \begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
 \bibitem{kaneko} S. Kaneko, \emph{Renewal structure and critical dimension of causal set d'Alembertians} (2 October 2026, not peer reviewed), Sections 6 and 7. \zen{23091783}.
-\bibitem{sorkin} R. D. Sorkin, \emph{Does locality fail at intermediate length-scales?} \arx{gr-qc/0703099}, p.~10.
+\bibitem{gupta} S. Gupta, \emph{Discrete d'Alembertian and wave propagation on a causal set: a first numerical study} (25 September 2026, not peer reviewed), Section 2.4. \href{https://github.com/pikaism/Causal-set-wave}{GitHub}.
+\bibitem{sorkin} R. D. Sorkin, \emph{Does locality fail at intermediate length-scales?} In D. Oriti (ed.), \emph{Approaches to Quantum Gravity} (Cambridge University Press, 2009), 26--43. \arx{gr-qc/0703099}, p.~10 of the arXiv version.
 \bibitem{johnston} S. Johnston, \emph{Particle propagators on discrete spacetime}, Class. Quantum Grav. \textbf{25}, 202001 (2008). \arx{0806.3083}, Section 3.3.
 \bibitem{thesis} S. P. Johnston, \emph{Quantum fields on causal sets}, PhD thesis, Imperial College London (2010). \arx{1010.5514}, Sections 3.8 and 7.2.
 \bibitem{xds} N. X, F. Dowker and S. Surya, \emph{Scalar field Green functions on causal sets}, Class. Quantum Grav. \textbf{34}, 124002 (2017). \arx{1701.07212}.
 \bibitem{tsil} S. A. Tsilioukas, E. N. Saridakis, S. Basilakos and A. Paliathanasis, \emph{Can gravitational waves probe causal set discreteness? From particle swerves to motional narrowing}. \arx{2612.35925}, Section IV A.
 \bibitem{canli} A. Canli, \emph{Stable averaged causal set d'Alembertians in every dimension, and a bounded Green function in four dimensions}, version 2.3 (25 December 2026, not peer reviewed), open question 1. \href{https://github.com/arhancanli/quantavane-stable-causal-set-dalembertian}{GitHub}.
+\bibitem{khedayr} A. M. Khedayr, \emph{A stable smeared causal-set d'Alembertian in four dimensions: computer-assisted proofs, curvature coupling and fluctuations}, version 3 (10 December 2026, not peer reviewed). \zen{25056533}.
+\bibitem{agnese} S. Agnese, \emph{Local fluctuations of the Benincasa--Dowker operator in four-dimensional Minkowski spacetime} (25 December 2026, not peer reviewed). \zen{25634202}.
 \bibitem{kastrati} A. Kastrati, \emph{Effective curvature coupling of link-based causal set propagators in 1+1 dimensions}. \arx{2608.18753}, Section VI.
 \bibitem{hk} H. Hinrichsen and A. Kastrati, \emph{Link-based causal set propagators in 1+1 dimensions}, Phys. Rev. D \textbf{114}, 036016 (2026). \arx{2604.24812}.
 \bibitem{bhatt} A. Bhatt, \emph{The retarded Dirac propagator as a sprinkling mean: spinor chains on causal sets in 1+1 dimensions} (29 September 2026, not peer reviewed), Proposition 10.1. \zen{23029357}.
 \bibitem{bn} R. M. Balan and C. B. Ndongo, \emph{Intermittency for the wave equation with L\'evy white noise}, Stat. Probab. Lett. \textbf{109}, 214 (2016). \arx{1505.04167}, Theorem 1.1(c).
 \bibitem{hs} S. Hossein and S. Starr, \emph{About the moments of the generalized Ulam problem}. \arx{2404.05860}, Section 2.3. The result is from V. Lifschitz and B. Pittel, J. Combin. Theory A \textbf{31}, 1 (1981), which we couldn't open.
-\bibitem{pearle} P. Pearle, \emph{A relativistic dynamical collapse model}, Phys. Rev. D \textbf{91}, 105012 (2015). \arx{1412.6723}, Section I.
-\bibitem{myrvold} W. C. Myrvold, \emph{Relativistically invariant Markovian dynamical collapse theories must employ nonstandard degrees of freedom}, Phys. Rev. A \textbf{96}, 062116 (2017). \arx{1709.03219}, Section III.
-\bibitem{zanchin} V. Zanchin, A. Maia Jr., W. Craig and R. Brandenberger, \emph{Reheating in the presence of noise}. \arx{hep-ph/9709273}, Theorem 4.
-\bibitem{pierrat} R. Pierrat, J. Rocha and R. Carminati, \emph{Causality and instability in wave propagation in random time-varying media}. \arx{2410.18576}.
+\bibitem{pearle} P. Pearle, \emph{Relativistic dynamical collapse model}, Phys. Rev. D \textbf{91}, 105012 (2015). \arx{1412.6723}, Section I.
+\bibitem{myrvold} W. C. Myrvold, \emph{Relativistic Markovian dynamical collapse theories must employ nonstandard degrees of freedom}, Phys. Rev. A \textbf{96}, 062116 (2017). \arx{1709.03219}, Section III.
+\bibitem{zanchin} V. Zanchin, A. Maia Jr., W. Craig and R. Brandenberger, \emph{Reheating in the presence of noise}, Phys. Rev. D \textbf{57}, 4651 (1998). \arx{hep-ph/9709273}, eq. (12).
+\bibitem{pierrat} R. Pierrat, J. Rocha and R. Carminati, \emph{Causality and instability in wave propagation in random time-varying media}, Phys. Rev. Lett. \textbf{134}, 233801 (2025). \arx{2410.18576}.
+\bibitem{dm} R. C. Dalang and C. Mueller, \emph{Intermittency properties in a hyperbolic Anderson problem}, Ann. Inst. H. Poincar\'e Probab. Statist. \textbf{45}, 1150 (2009), Theorem 4.1 (read in the authors' preprint).
+\bibitem{bk} M. Bogu\~n\'a and D. Krioukov, \emph{Sampling biases in sprinkled causal sets}. \arx{2610.03247}.
+\bibitem{bd} D. M. T. Benincasa and F. Dowker, \emph{The scalar curvature of a causal set}, Phys. Rev. Lett. \textbf{104}, 181301 (2010). \arx{1001.2725}.
 \bibitem{asl} S. Aslanbeigi, M. Saravani and R. D. Sorkin, \emph{Generalized causal set d'Alembertians}, JHEP 06 (2014) 024. \arx{1403.1622}.
 \bibitem{lp} G. Last and M. D. Penrose, \emph{Poisson process Fock space representation, chaos expansion and covariance inequalities}, Probab. Theory Relat. Fields \textbf{150}, 663 (2011). \arx{0909.3205}, Theorem 1.1.
 \bibitem{dlmf} \emph{NIST Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/18.14.E8}{eq. 18.14.8}.

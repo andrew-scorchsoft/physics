@@ -10,7 +10,7 @@ Some physicists suspect that space and time are made of separate points, scatter
 2. **The average field won't warn you.** We give two fields in one space dimension with exactly the same average. The noise dies away in one and explodes in the other. The only difference is how the mass was put in.
 3. **There's a way out, for a free field.** Build the mass into the rule from the start. Adding it one collision at a time almost always fails.
 
-**What isn't ours.** [Shigeo Kaneko](https://doi.org/10.5281/zenodo.23091783) saw this growth in simulations in October 2026, showed that noise in the counts is the main contributor, and asked for the cause. [Balan and Ndongo](https://arxiv.org/abs/1505.04167) had proved a cousin of the growth theorem in one space dimension. We add a proof for every dimension from two up, the reason, and the way out. We found no earlier example of those.
+**What isn't ours.** [Shigeo Kaneko](https://doi.org/10.5281/zenodo.23091783) saw this growth in simulations in October 2026, found signs that noise in the counts is the main contributor, and asked for the cause. [Shivangi Gupta](https://github.com/pikaism/Causal-set-wave) had seen a field blow up in one space dimension a week earlier, and suggested that noise was being multiplied. [Balan and Ndongo](https://arxiv.org/abs/1505.04167) had proved a cousin of the growth theorem in one space dimension. We add a proof for every dimension from two up, the reason, and the way out. We found no earlier example of those.
 
 **No specialist has checked this.** AI wrote it and AI refereed it. It's a useful result for people who build discrete spacetime theories, not a breakthrough.
 
